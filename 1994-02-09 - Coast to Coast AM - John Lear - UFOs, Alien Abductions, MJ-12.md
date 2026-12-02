@@ -1,6 +1,6 @@
 **Program:** Coast to Coast AM  
 **Date:** 1994-02-09  
-**Recording date:** Unverified; mixed-era/composite source, supplied catalogue date retained  
+**Recording date:** Composite. The opening matches the John Lear recording filed as September 3, 1993. Later excerpts match the September 2, 1994 broadcast. February 9, 1994 is the supplied catalogue date. The assembly date is unknown.  
 **Host:** Art Bell  
 **Guest:** John Lear  
 **Topics:** UFOs, Alien Abductions, MJ-12  

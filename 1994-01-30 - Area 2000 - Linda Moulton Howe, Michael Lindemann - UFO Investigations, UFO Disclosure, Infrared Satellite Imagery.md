@@ -737,10 +737,6 @@ That's why our American public is open to labeling the Davidians as cult people,
 
 They can lay labels on things, and that kind of disinformation campaign would be very, very terrible.
 
-
-
-[01:03:07] [Speech unclear, 01:03:07.500-01:03:27.240]
-
 [01:03:27] Michael Lindemann:  
 And yet, we do know that there have been some hoaxes, and even they have done some hoaxes. But some people more clever than they have done other hoaxes, which are quite impressive.
 
