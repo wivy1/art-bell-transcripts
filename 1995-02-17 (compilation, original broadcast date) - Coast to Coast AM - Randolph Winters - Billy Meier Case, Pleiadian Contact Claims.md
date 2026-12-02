@@ -3,7 +3,6 @@
 **Host:** Art Bell  
 **Guest:** Randolph Winters  
 **Topics:** Billy Meier Case, Pleiadian Contact Claims  
-**Recording date:** Bell's February 17 interview starts mid-answer and cuts away before his promised return. At 01:26:22 the recording switches to a separate, undated Talk 102 interview already in progress. It ends mid-sentence. The compilation and its rebroadcast notices are undated.  
 
 [00:00:02] Randolph Winters:  
 …together when they've reentered, but it's so fast, he says, you can't even feel it. You can't tell most of the time that anything has happened.
@@ -53,7 +52,7 @@ Have you seen them?
 Yeah. What I've seen is about six or seven pictures of them around the house, out in front of the house, and standing by a craft. In all the pictures, the face is blacked out. He's done that some with like a blotter or something like that. What
 
 [00:03:09] Art Bell:  
-do they look like otherwise?
+Do they look like otherwise?
 
 [00:03:11] Randolph Winters:  
 Just like us, they're human, just like we are. They're telling us that's the reason they even take an interest in us. That our forefathers were also their forefathers. That we have common ancestry way back, and that once we leave Earth and have the technology to do it, we will discover that the human form, variations of the human form, just like ours, proliferates all over the universe. The human form is a very common natural part of the evolution of the universe. We'll find them everywhere.
@@ -76,7 +75,7 @@ Yes, there are. The first pictures are what's commonly known as the variation on
 Right.
 
 [00:05:00] Randolph Winters:  
-It's it's really kind of interesting that here's this man in Switzerland that has this wonderful opportunity in life to do this. And would you believe he's taking all those pictures that you've seen are all the 1,200 pictures over the years he shot them with a little forty-dollar camera that he found in a trash can.
+It's really kind of interesting that here's this man in Switzerland that has this wonderful opportunity in life to do this. And would you believe he's taking all those pictures that you've seen are all the 1,200 pictures over the years he shot them with a little forty-dollar camera that he found in a trash can.
 
 He was poor, didn't have any money, and when they told him he's going to be able to take pictures, he's only got one arm. He had lost his arm in a bus accident. Found this camera damaged in a trash can that someone had discarded. Liked it because it has a little wheel on the back that he can advance the film.
 
@@ -131,7 +130,7 @@ Yeah. Yeah. During that time period, Stevens and some other people from Genesis 
 So, in effect, a lot of work was done and thousands of dollars were put into all sorts of thermograms, edge enhancement scans. You know, they did everything they could with the knowledge that they had, and the photos came out real. And plus, we also have to remember that they're all shot by a one-armed man and a farm in Switzerland who can barely run a camera,
 
 [00:11:38] Art Bell:  
-right?
+Right?
 
 [00:11:39] Randolph Winters:  
 And doesn't have the sophistication or the knowledge to be able to fool people at this level. And these were all shot in 1975 and 1978, long before we had digitizing and computer equipment. You know, that would make it simple to fake something these days.
@@ -209,10 +208,10 @@ Almost a commune.
 Yeah, kind of is that kind of situation, which is not uncommon actually in Switzerland. It's very common in the hills for several people to be living in big farms, but
 
 [00:16:30] Art Bell:  
-sure,
+Sure,
 
 [00:16:31] Randolph Winters:  
-his situation was more like a commune in that all the people that were there were there because of him and to support his work.
+His situation was more like a commune in that all the people that were there were there because of him and to support his work.
 
 [00:16:38] Art Bell:  
 Some some might even say cult.
@@ -300,7 +299,7 @@ I would say so. If we were to go to a Pleiadian world and go to a classroom, say
 Yes.
 
 [00:23:06] Randolph Winters:  
-we just don't really have a clue where the heck we are, what's going on. So for our listeners out there, let's say if they had a blank paper laying in front of them, they took a pencil, and if they drew an egg shape of an egg on a piece of paper, that the universe, if you could fly outside of it, is egg-shaped. And then, if you could take that egg, say, and cut it in half, like you might just slice the thing right in half and take the top off, so you could look down inside and see what's in there.
+We just don't really have a clue where the heck we are, what's going on. So for our listeners out there, let's say if they had a blank paper laying in front of them, they took a pencil, and if they drew an egg shape of an egg on a piece of paper, that the universe, if you could fly outside of it, is egg-shaped. And then, if you could take that egg, say, and cut it in half, like you might just slice the thing right in half and take the top off, so you could look down inside and see what's in there.
 
 [00:23:34] Art Bell:  
 Right.
@@ -402,7 +401,7 @@ The first thing you experience when the material body shuts down is your spiritu
 So the connection then is to the creation itself,
 
 [00:33:54] Randolph Winters:  
-right? And he says the creation then creates all things, but it is not something that needs to be worshipped. There's no value judgments there. It's just a very peaceful, loving place. This is where we go when we die, when we go over to the other side.
+Right? And he says the creation then creates all things, but it is not something that needs to be worshipped. There's no value judgments there. It's just a very peaceful, loving place. This is where we go when we die, when we go over to the other side.
 
 [00:34:10] Art Bell:  
 There are no value judgments.
@@ -717,10 +716,10 @@ And there was a man on the air that claimed he was in touch with extraterrestria
 Yeah,
 
 [00:59:26] Caller 2 (John):  
-and
+And
 
 [00:59:28] Art Bell:  
-he, he probably caused the current baseball strike, huh?
+He, he probably caused the current baseball strike, huh?
 
 [00:59:31] Caller 2 (John):  
 Well, he, he made a prediction that the Miami Dolphins would become the most winningest team in, in the history of football.
@@ -903,7 +902,7 @@ So I've kept my mind open to it, and I've closed the gap, I guess you might say,
 All right. Yeah, that, that really was the question. East of the Rock- first-time callers, area 702-727-1222. Okay, we're going to have to- Sorry
 
 [01:14:55] Randolph Winters:  
-about the last.
+About the last.
 
 [01:14:56] Art Bell:  
 Yeah, we're going to have to start all over again here because I had to take that out. Your first name is Jack, and you're calling from where, Jack?
@@ -947,7 +946,7 @@ Pure triangle, huh?
 Pure triangle. It had two white lights on the back of the triangle as it progressed from the rear, actually coming from a easterly direction to a westerly direction, roughly, and a strobing red light in the front. It made no noise. It was utterly silent, and it was not flying. I was in the Air Force. I know flying. I know aerodynamics. It was floating, and it raised the hair on the back of my neck. But I did. It's my one big sighting. It was about a year and a half ago, and I, as I said, I'd swear on a stack of Bibles about what I saw. So
 
 [01:18:04] Randolph Winters:  
-yeah, we were talking a moment ago about truth to all of this, and I think one thing we should tell all of our listeners: there are many things flying in the sky these days. Some ours, some theirs, some unknown. But yeah, our skies are filled with all sorts of technologies, and we're about to have a big awakening.
+Yeah, we were talking a moment ago about truth to all of this, and I think one thing we should tell all of our listeners: there are many things flying in the sky these days. Some ours, some theirs, some unknown. But yeah, our skies are filled with all sorts of technologies, and we're about to have a big awakening.
 
 [01:18:21] Art Bell:  
 Linda Howe, who was on my Dreamland program last week, Randolph, did you happen to hear it?
@@ -1021,7 +1020,7 @@ No, it's not. It may have been accidental, or I don't know why they would have d
 I believe that after the incident, the Russians tore apart all the control panels, all of the launch sequence computers, and found absolutely, of course, nothing. Mm hmm. And that one scared me. That that is not a friendly act. So -
 
 [01:25:35] Randolph Winters:  
-no, it's not.
+No, it's not.
 
 [01:25:36] Art Bell:  
 That goes toward your, your - All right, we're going to pause right here, Randolph. Stay right there. We are now at the top of yet another hour. Some of you, sadly, will no doubt leave us at this hour and miss what is to come. For those of you that must leave, have a wonderful holiday weekend. For those of you that will be back, there is more. I'm Art Bell and this is Coast to Coast AM. It's a holiday weekend. We're taking a bit of a different turn. My guest is Randolph Winters with the story of Billy Meier. We'll be back.
@@ -1054,7 +1053,7 @@ Well, and the name of the book is The Pleiadian -
 Pleiadian Mission. He says that they come from a small cluster of stars that we call the Pleiades, and that's in the Taurus section of the sky for people that might be looking out there. Right. And there are seven little stars out there that kind of look like a mini Dipper, very small. And he says that they come from that area of the sky. There's one of the stars in the Pleiades is called Taygeta, and he says they come from that area. It's about 500 light-years away. And
 
 [01:28:33] Unknown Speaker 1:  
-has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
+Has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
 
 [01:28:45] Randolph Winters:  
 No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest - just sharing it with other people and what it does to you know to to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all of that or anything. I went there out of my own curiosity.
@@ -1075,7 +1074,7 @@ twenty-six. It's
 thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batten experience on Talk One
 
 [01:31:40] Unknown Speaker 1:  
-and Two. See, I like the - I like this kind of music, and I like to hear that the the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
+And Two. See, I like the - I like this kind of music, and I like to hear that the the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
 
 [01:32:07] Randolph Winters:  
 Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it it definitely changes your consciousness even to read it and to experience what's in there.

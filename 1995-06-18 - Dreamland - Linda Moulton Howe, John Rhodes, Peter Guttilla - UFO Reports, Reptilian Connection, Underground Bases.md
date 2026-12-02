@@ -2,7 +2,6 @@
 **Date:** 1995-06-18  
 **Host:** Art Bell  
 **Guests:** Linda Moulton Howe, John Rhodes  
-**Contributors:** Peter Guttilla (recorded investigator and interviewee), Jim Metzner (recorded feature presenter)  
 **Topics:** UFO Reports, Reptilian Connection, Underground Bases  
 
 [00:00:12] Art Bell:  
@@ -21,7 +20,7 @@ Hi, Art. Well, one of the mysteries long associated with the animal mutilation p
 Right.
 
 [00:02:25] Linda Moulton Howe:  
-has been the Bigfoot or Sasquatch creature.
+Has been the Bigfoot or Sasquatch creature.
 
 [00:02:28] Art Bell:  
 We've never talked about it.
@@ -431,7 +430,7 @@ And when you look at the connections between the the Sumerian texts talking abou
 Huh, Eden.
 
 [00:39:09] John Rhodes:  
-Right, Eden. And these types of little pieces of information are all over the place, and it's just a matter of being able to make the connections. I believe that one reason that it's really interesting to note that amongst many of the religious cultures of the world, it's it's a common rule or law, religious law, that they are not allowed to draw or make anything that of that which is in heaven.
+Right, Eden. And these types of little pieces of information are all over the place, and it's just a matter of being able to make the connections. I believe that one reason that it's really interesting to note that amongst many of the religious cultures of the world, it's a common rule or law, religious law, that they are not allowed to draw or make anything that of that which is in heaven.
 
 [00:39:37] Art Bell:  
 All right, John, we've got a pause here at the top of the hour. Okay, we'll be back. Relax for a few moments. Eden. That's- boy, that's quite a jump, huh? A little emphasis, but big meaning. We'll be right back. As we can, reminding you, the East of the Rockies line is 1-800-825-50.
@@ -449,7 +448,7 @@ Well, I know that the underground hum that's been heard, like in Taos,
 Yes.
 
 [00:41:02] John Rhodes:  
-is not limited to just the Taos area, but has actually been heard in different countries around the world as well. And it's been happening for longer than most people realize. My own idea of what it may be. We've heard the theories about using ELF and loop antennas to be able to communicate, you know, through the water and over the atmosphere with submarines around the world.
+Is not limited to just the Taos area, but has actually been heard in different countries around the world as well. And it's been happening for longer than most people realize. My own idea of what it may be. We've heard the theories about using ELF and loop antennas to be able to communicate, you know, through the water and over the atmosphere with submarines around the world.
 
 [00:41:23] Art Bell:  
 That is correct.
@@ -482,7 +481,7 @@ In other words, as we look at genetic connection, I think the the facts are is c
 Oh, absolutely.
 
 [00:45:00] Art Bell:  
-but genetically not so close to reptilians.
+But genetically not so close to reptilians.
 
 [00:45:05] John Rhodes:  
 Well, like I said, the connection is definitely there to reptilians. I'm not saying the primary connection or the most evidentiary one is, or the most dominant connection is. I do believe, like the caller had or had called in or faxed in, that yes, there is a high degree of connection with regular mammals like the the primitive apes.
@@ -607,7 +606,7 @@ And one other thing I have available, in case people are interested in, is I've 
 That's right.
 
 [00:53:24] John Rhodes:  
-to go to a psychiatrist to get hypnosis, so I've used some very ancient metaphysical tones that correspond with the chakra, and I've gotten together with a very famous hypnosis hypnotist out here in Las Vegas by the name of Helen Balcom.
+To go to a psychiatrist to get hypnosis, so I've used some very ancient metaphysical tones that correspond with the chakra, and I've gotten together with a very famous hypnosis hypnotist out here in Las Vegas by the name of Helen Balcom.
 
 [00:53:40] Art Bell:  
 Right.
@@ -679,7 +678,7 @@ Excellent point. That's an excellent point, and I think the best thing we could 
 All right, hold that thought. We'll be right back to you. I want to remind everybody our bulletin board service is up with putting-
 
 [00:57:56] John Rhodes:  
-the modern religion, but the one we can most identify with is the Christian religion for the majority of people.
+The modern religion, but the one we can most identify with is the Christian religion for the majority of people.
 
 [00:58:02] Caller 2:  
 That's right.
@@ -695,7 +694,7 @@ There are many ancient religions that talk about these reptilians being undergro
 Okay, in that case, John, this question may answer itself. It's from John up in Seattle, Washington. Given their underground status as of now, how did they survive the catastrophe that wiped out all other higher reptile life forms millions of years ago? And that kind of answers itself, I guess.
 
 [00:59:54] John Rhodes:  
-Right. If there's something happening on the surface, the immediate response is to try and go underground. Not only with our own government like they're doing now, but it's it's shown back in very medieval pictures, and it's even reported back in the times like the Velikovsky, you know, series of when they said that the great, you know, the stars fell from heaven and that the great earthquake. There's many depictions of people running for caves. If there was a more highly evolved form of intelligence in the age of the dinosaur, then perhaps their immediate instinct was to run for cover as well.
+Right. If there's something happening on the surface, the immediate response is to try and go underground. Not only with our own government like they're doing now, but it's shown back in very medieval pictures, and it's even reported back in the times like the Velikovsky, you know, series of when they said that the great, you know, the stars fell from heaven and that the great earthquake. There's many depictions of people running for caves. If there was a more highly evolved form of intelligence in the age of the dinosaur, then perhaps their immediate instinct was to run for cover as well.
 
 When you start going underground, there are natural aquifers of fresh water traveling in great rivers in some cases. When this happens, it releases highly charged positive ions into the air, as well as releases highly- a high energy, excuse me, a high content of oxygen, so there's you can live down in these areas. There's radium that lines the walls of some of these caves, which gives off a constant light, and there's also many other minerals within the earth itself that you could actually grow from.
 
@@ -759,7 +758,7 @@ And during these times, these things will be revealed, as will the reptilian lif
 Oh, yes.
 
 [01:05:43] John Rhodes:  
-the astronomical calendar. But then also there are many relations between him and what we know of as the Christ. As a matter of fact, some people, like the the Mormons of today's religions, believe that Quetzalcoatl was Christ reincarnate because he was just so benevolent in a very violent area?
+The astronomical calendar. But then also there are many relations between him and what we know of as the Christ. As a matter of fact, some people, like the the Mormons of today's religions, believe that Quetzalcoatl was Christ reincarnate because he was just so benevolent in a very violent area?
 
 Anyway, through my research, I've realized through studying ancient archaeology and architecture, like in The Art and Architecture of Ancient America by George Kubler, he says that the most ancient of all archaeological ruins that are circular in formation are the result of the presence of the cult of Quetzalcoatl. That being, Quetzalcoatl means the feathered serpent, the being of the feathered serpent.
 
@@ -793,7 +792,7 @@ But also remember Mexico City sits atop an ancient city of Mexico called Tenocht
 Of course,
 
 [01:08:49] John Rhodes:  
-right?
+Right?
 
 [01:08:50] Art Bell:  
 Yes.
@@ -905,7 +904,6 @@ All right.
 [01:18:08] John Rhodes:  
 Well, I believe that there are those that are benevolent, and I think those there are those that are evil. It is the common law of nature, and it cannot be disregarded that there's the positive and negative polarity of absolutely everything. Even an atom has a positive and negative pole to it.
 
-[01:18:25] John Rhodes:  
 So when you're talking about human nature, as well as nature of a living life form, I think that we are able to fluctuate between the negative and the positive polarities of whether we want to be good or evil, as matter of free will.
 
 Just as there are some people who may live in foreign countries under a crazy dictator who support perhaps you know public executions of large masses of people. There are those beings like Mother Teresa, and I think that's- I think you bring up a very good point. And that point is, is this great deceit that we come into that everybody's worried about, is that we're- we have to look within ourselves and know within ourselves exactly who or what we're looking at. They say there's an old saying: is know thee by thy deeds. You know, know know somebody by what they're doing, not by what they're saying or what they look like.
@@ -997,7 +995,7 @@ Yes, sir. Art, several weeks ago you had a UFO guest on that talked about UFOs, 
 John?
 
 [01:25:00] John Rhodes:  
-well, I don't have any knowledge of that particular incident. As far as reports of them having the remains of human beings on board, it's quite possible. I wouldn't say I wouldn't say that they were the cause of that person's demise, but they could have been.
+Well, I don't have any knowledge of that particular incident. As far as reports of them having the remains of human beings on board, it's quite possible. I wouldn't say I wouldn't say that they were the cause of that person's demise, but they could have been.
 
 [01:25:19] Art Bell:  
 All right, I'm going to ask you about two. I'm going to give you two weird questions. You can ignore them if you like. We mentioned Journey to the Center of the Earth earlier. If you had an opportunity, John, to travel very, very deeply into the earth, if you found a porthole that would take you there, would you go?
@@ -1026,7 +1024,7 @@ It sure is.
 It appears from what I've been able to see that, as far as tectonic plate shift and earthquakes, most earthquakes happen on a fairly shallow level, and there is a theory out that the deeper you go, the actual it is safer for you to be, and that if anything did shift over you, with the current technology, with like the nuclear boring tunnel boring machines that they have, that you could just drill your way out. As far as as far as the as far as the screams and everything, had
 
 [01:27:33] Art Bell:  
-you ever heard that report? Yeah,
+You ever heard that report? Yeah,
 
 [01:27:34] John Rhodes:  
 I'd heard the report. I mean, did they drill through the the ceiling of hell?
@@ -1064,7 +1062,6 @@ Yeah, it's great.
 [01:28:16] Art Bell:  
 It is great. It's a lot of fun.
 
-[01:28:17] Art Bell:  
 And if you ever get a, do you ever stay up late?
 
 [01:28:20] John Rhodes:  
@@ -1080,10 +1077,10 @@ I do enjoy your shows.
 Okay, well then maybe maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll we'll do a show.
 
 [01:28:38] John Rhodes:  
-I I think that could be possible.
+I think that could be possible.
 
 [01:28:40] Art Bell:  
-It is fascinating, John, because of the I I think there's a natural human curiosity about what is below us. We almost know more about what is above us at this point than what is below us, don't we?
+It is fascinating, John, because of the I think there's a natural human curiosity about what is below us. We almost know more about what is above us at this point than what is below us, don't we?
 
 [01:28:53] John Rhodes:  
 Yes, and it's been very difficult for researchers such as Tal and Cherry Hinkle and and Bill Hamilton and the others to be able to put this word out about we have to start looking underneath our feet.
@@ -1156,7 +1153,7 @@ I mean, a lot of us don't understand that. We can give lip service to, "Oh yeah,
 I agree.
 
 [01:32:18] John Rhodes:  
-and its muscular structure is so much more. I mean, more, much more profound than you could ever imagine. You'd feel so small and out of control that the first thing that goes is your knees. So, no, I wouldn't say that I'd be open for just anybody. I still feel that that's a violation.
+And its muscular structure is so much more. I mean, more, much more profound than you could ever imagine. You'd feel so small and out of control that the first thing that goes is your knees. So, no, I wouldn't say that I'd be open for just anybody. I still feel that that's a violation.
 
 However, I believe that if we call upon our divine being within us during that time of an abduction, we can actually command in the name of that power within us for it to stop. I would not say that we're all victims. I think that many people, starting at childhood, give permission initially to be abducted because they have no fear and they have this great wonderment. And children do.
 
@@ -1172,7 +1169,7 @@ And I'd like to take this opportunity to really thank you very much for all the 
 John, I
 
 [01:34:09] John Rhodes:  
-will be remembered.
+Will be remembered.
 
 [01:34:10] Art Bell:  
 Thank you. I, I live on limbs. John Rhodes, we'll have you back. Thanks for being here.
@@ -1186,7 +1183,6 @@ Take care. Remember, our bulletin board number is area code 702-727-1709. To get
 [01:34:39] Unknown Speaker 7:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see.
 
-[01:35:00] Unknown Speaker 7:  
 Please join us again next week at this time for Dreamland.
 
 [01:35:55] Unknown Speaker 7:  
@@ -1218,7 +1214,7 @@ Well, no, I believe that that could be utilizing some sort of [unclear: Rayian] 
 But
 
 [01:40:03] John Rhodes:  
-yeah, from my own perspective, I think the Earth is somewhat of a living organism, and just as a human being goes in to get needles put into their head through acupuncture to relieve certain stresses and strains, I think that it's very possible to do that to the Earth. However, it's only a temporary remedy. The overall problem has to be cured; otherwise, the remedy itself won't last.
+Yeah, from my own perspective, I think the Earth is somewhat of a living organism, and just as a human being goes in to get needles put into their head through acupuncture to relieve certain stresses and strains, I think that it's very possible to do that to the Earth. However, it's only a temporary remedy. The overall problem has to be cured; otherwise, the remedy itself won't last.
 
 [01:40:25] Art Bell:  
 All right. Here's a fax. “Dear Art, greetings from a fellow Gemini. Your guest is interesting about the reptilian-human connection. Whenever you have a guest about alien species or ancient history, I frequently recall the five-part two-hour movie named V. The movie was on TV back when I had a TV. It's about an aliens coming to Earth to help us with many of our problems. But as the story progressed, one investigative reporter had a suspicion that all was not as rosy as they put out for one aspect. Even though they looked human, the investigative reporter found out that beneath the disguise, they were reptilian who ate mammals, including humans. Have you and/or your guest seen the movie?”
@@ -1227,16 +1223,16 @@ All right. Here's a fax. “Dear Art, greetings from a fellow Gemini. Your guest
 Yes, I have seen the series and the film. I've also seen very many other reptilian forms recently come into the media in order to make us either afraid or love them. And the case such as E.T., we were made to feel very good and secure about the alien that is what we could resent you know refer to as like a gray,
 
 [01:41:38] Art Bell:  
-yeah, but
+Yeah, but
 
 [01:41:38] John Rhodes:  
-small and not intimidating,
+Small and not intimidating,
 
 [01:41:40] Art Bell:  
-or even cute. You know, they managed to get E.T. cute,
+Or even cute. You know, they managed to get E.T. cute,
 
 [01:41:45] John Rhodes:  
-right? And one scene, as a matter of fact, in that movie, it was even cuddled up with all bears.
+Right? And one scene, as a matter of fact, in that movie, it was even cuddled up with all bears.
 
 [01:41:49] Art Bell:  
 That's right. That's right. Cute. You know, it loves children, dogs, that kind of thing. But somehow, I get the feeling that a lot of- well, for example, the report Linda did before you came on the air. Did you hear that sound?
@@ -1342,7 +1338,7 @@ What, John? John, all right. I'm sorry to stop you again, but what about the gig
 Yes, but at the same time, even paleontologists today, some paleontologists are starting to think twice as to whether all the dinosaurs back in the and in the age of the dinosaurs were in fact cold-blooded.
 
 [01:50:56] Art Bell:  
-Oh, you're right. I've heard that. You're you're absolutely right. That's been some of the later news. I'm I'm sorry I didn't recall that. Thank you.
+Oh, you're right. I've heard that. You're you're absolutely right. That's been some of the later news. I'm sorry I didn't recall that. Thank you.
 
 [01:51:04] John Rhodes:  
 And according to Dale Russell, who's a scientist, anthropological scientist with the Canadian National Museum of Natural Science in Canada, he said that a dinosaur by the name of Stenonychosaurus inequalis, if it had not undergone such a catastrophic change as apparently took place and killed out the dinosaur age, that because of its brain-to-body mass ratio, which was extremely close to those of primitive mammals, and the fact that it was bipedal, that if it had been allowed to evolve as the as the dominant species that it was heading towards being, that nowadays it would have resembled that of a walking, talking, what we consider through looking at the abduction report, reptilian being.
@@ -1359,7 +1355,7 @@ Well, I know that the underground hum that's been heard, like in Taos,
 Yes.
 
 [01:53:08] John Rhodes:  
-is not limited to just the Taos area, but has actually been heard in different countries around the world as well. And it's been happening for longer than most people realize.
+Is not limited to just the Taos area, but has actually been heard in different countries around the world as well. And it's been happening for longer than most people realize.
 
 My own idea of what it may be, we've heard the theories about using ELF and loop antennas to be able to communicate, you know, through the water and over the atmosphere with submarines around the world.
 
@@ -1519,7 +1515,7 @@ And we designed this self-hypnosis tape that teaches people how to get themselve
 All right. If it's not,
 
 [02:06:07] John Rhodes:  
-go ahead.
+Go ahead.
 
 [02:06:08] Art Bell:  
 I was going to say, if it's not $90 an hour, how much is?

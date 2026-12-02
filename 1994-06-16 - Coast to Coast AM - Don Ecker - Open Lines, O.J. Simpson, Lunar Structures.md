@@ -300,7 +300,7 @@ Right, and I have the same question like you did. Why is he over there and not o
 That's- Wouldn't they
 
 [00:32:34] Caller 4 (Gary):  
-let him in?
+Let him in?
 
 [00:32:35] Art Bell:  
 That's the way I read it.
@@ -464,7 +464,7 @@ Wait a minute. There's also- you missed one. There's a new disease
 Oh, there's a new one. Yeah.
 
 [00:38:20] Art Bell:  
-where you can get it by touching the person's skin. Now, don't forget that one.
+Where you can get it by touching the person's skin. Now, don't forget that one.
 
 [00:38:24] Caller 6:  
 Well, for crying out loud, secondhand smoke. What, do these people in Washington go around sniffing smokers' secondhand smoke and saying, "God, I don't like the smell"?
@@ -613,7 +613,7 @@ Well, I've received some stuff, but I don't yet have the video, and I think the 
 Oh. Oh, I see.
 
 [00:47:09] Art Bell:  
-to everybody. There are going to be a hundred people that are going to get it, and I know I'm going to be one of the first.
+To everybody. There are going to be a hundred people that are going to get it, and I know I'm going to be one of the first.
 
 [00:47:14] Caller 9:  
 Right. And if I recall, he was saying that you were going to possibly get it this week. And to be honest with you, I don't think I've been able to concentrate on anything but this.
@@ -676,7 +676,7 @@ I'm calling to see if you're aware of our federal government's plans to incorpor
 Oh, yes.
 
 [00:49:15] Caller 10 (Carter):  
-the DEA, the INS, etc.
+The DEA, the INS, etc.
 
 [00:49:17] Art Bell:  
 Yes.
@@ -954,7 +954,7 @@ I'm calling about smoking and lung cancer. Now, our government seems to think th
 That's right.
 
 [00:57:04] Caller 14 (Nancy):  
-to stop smoking.
+To stop smoking.
 
 [00:57:05] Art Bell:  
 Yes.
@@ -1226,7 +1226,7 @@ I have one of those myself.
 Yeah,
 
 [01:08:22] Caller 17 (Coyote):  
-keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a, as a real dark Nevada night. Same in Colorado. I think she's right on.
+Keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a, as a real dark Nevada night. Same in Colorado. I think she's right on.
 
 [01:08:36] Art Bell:  
 Well, she gave me more that impression than that of a, a hustler of some kind who wanted money, or, you know, I think she, she really did give me the impression she wanted her good name back.
@@ -1262,7 +1262,7 @@ You know, I, I, I agree with you. You know, the woman's point of view is, is inc
 Well, they can see through things. I mean, for example, when a woman cries, you know, I kind of go soft, and that seems to sort of obliterate anything else that I might have been thinking about and, and worrying about. Anything that-
 
 [01:09:42] Caller 17 (Coyote):  
-your intellect might have been doing.
+Your intellect might have been doing.
 
 [01:09:44] Art Bell:  
 That's, that's right.
@@ -1539,7 +1539,7 @@ And like the smokers, for example, I don't smoke cigarettes. I don't drink alcoh
 Yes.
 
 [01:18:40] Caller 20 (Jefferson):  
-and they can put in it what they want. And also, I'd like to tell our politicians, there's another quote that, quote, 'Liberty is the only thing you cannot have unless you're willing to give it to others.' So I'm more or less- I take a tolerant type of leaning. You know, the government can't be church, and we shouldn't get our morals from them. We should be- we should get it from ourselves. And it's not utopia down here, and freedom has its rough edges. But man, give me freedom and liberty any day.
+And they can put in it what they want. And also, I'd like to tell our politicians, there's another quote that, quote, 'Liberty is the only thing you cannot have unless you're willing to give it to others.' So I'm more or less- I take a tolerant type of leaning. You know, the government can't be church, and we shouldn't get our morals from them. We should be- we should get it from ourselves. And it's not utopia down here, and freedom has its rough edges. But man, give me freedom and liberty any day.
 
 [01:19:06] Art Bell:  
 Well, I guess I again have some sort of middle view because I think with respect to cigarettes, which are a legal commodity, perhaps somewhat deadly but legal, and marijuana, which is probably not as harmful as the drug people make it out to be and probably ought to be decriminalized.
@@ -1705,7 +1705,7 @@ That's just my opinion, because I mean, I- unfortunately, being a conservative, 
 Right?
 
 [01:30:29] Caller 21 (John):  
-they throw their arms up in the air. But if the normal press would just spend half their time on it, digging into the mystery around Vince Foster's death or the possible felonies that were committed by Bill Clinton in Travelgate, be- it'd be ridiculous.
+They throw their arms up in the air. But if the normal press would just spend half their time on it, digging into the mystery around Vince Foster's death or the possible felonies that were committed by Bill Clinton in Travelgate, be- it'd be ridiculous.
 
 [01:30:44] Art Bell:  
 Well, with the special prosecutor looking into all this, it's sort of temporarily silenced it. But trust me.
@@ -1948,7 +1948,7 @@ Hi.
 Got through the first try. I'm so happy because I wanted to answer that guy that just called. Ronald Reagan was a good man who did a good job, and he's responsible for everything bad that's ever happened since the creation of the world,
 
 [01:42:38] Art Bell:  
-including the potholes in the road.
+Including the potholes in the road.
 
 [01:42:40] Caller 24 (Val):  
 Yeah, and, you know, the fact that I get nosebleeds from my allergies, that's all his fault, and so I don't know where this guy gets off, you know, saying that all of a sudden- Well, I mean, I guess I do because the liberals all do it, but all of a sudden, because it's Bill Clinton, and we love liberals, then, you know, we're gonna- all of a sudden now it's just been invented.
@@ -1972,7 +1972,7 @@ Well, look, they're going to be showing that interview. I guarantee they're goin
 Oh, yeah.
 
 [01:43:13] Art Bell:  
-see it somewhere for me.
+See it somewhere for me.
 
 [01:43:15] Caller 24 (Val):  
 We have time for a name, real quick, for Clinton's foreign policy?
@@ -2125,7 +2125,7 @@ All right. Well, there-
 Seems to me-
 
 [01:49:54] Art Bell:  
-there's a challenge. Let's see what people say. See you later.
+There's a challenge. Let's see what people say. See you later.
 
 [01:49:56] Art Bell:  
 On the toll-free line, you're on the air.
@@ -2140,10 +2140,10 @@ Thank you.
 I wanted to answer the socialist also. It seems that maybe the Republicans are fighting for money, but the difference is they're fighting for their own money and the right to earn it. The Democrats are fighting for-
 
 [01:50:19] Art Bell:  
-our money,
+Our money,
 
 [01:50:20] Caller 26:  
-other people's money.
+Other people's money.
 
 [01:50:21] Art Bell:  
 That's exactly right.
@@ -2155,7 +2155,7 @@ I did see the interview tonight on- with Sam Donaldson.
 Oh, yes, yes, yes,
 
 [01:50:31] Caller 26:  
-yes. And I just wanted to say, as a woman and as a Republican conservative, someone who really would love to see Bill Clinton out of office, I had to say that she was very believable.
+Yes. And I just wanted to say, as a woman and as a Republican conservative, someone who really would love to see Bill Clinton out of office, I had to say that she was very believable.
 
 [01:50:48] Art Bell:  
 Oh, she was very-
@@ -2164,7 +2164,7 @@ Oh, she was very-
 Absolutely,
 
 [01:50:50] Caller 26:  
-yes.
+Yes.
 
 [01:50:50] Art Bell:  
 Well, your qualifying remark made me think you were about to say just exactly the opposite.
@@ -2194,7 +2194,7 @@ I think that even helped it more. Truly. Oh, we're in Foley country up here in S
 Yes,
 
 [01:52:09] Caller 26:  
-and we have a couple of really conservative candidates running against him this year. This is his last year in office, I think. We have an attorney, George Nethercutt, who's running. Also, Duane Alton, who is a local tire store owner, who is the- a sponsor for Rush Limbaugh, running.
+And we have a couple of really conservative candidates running against him this year. This is his last year in office, I think. We have an attorney, George Nethercutt, who's running. Also, Duane Alton, who is a local tire store owner, who is the- a sponsor for Rush Limbaugh, running.
 
 [01:52:30] Art Bell:  
 Oh, I see.
@@ -2278,7 +2278,7 @@ Birthday, birthday. You see, it doesn't work. You can't take the happy out of it
 You have-
 
 [01:53:54] Caller 27 (Dan):  
-to leave happy in it.
+To leave happy in it.
 
 [01:53:56] Art Bell:  
 Well, what if it isn't, though? I mean, what if it isn't to the person allegedly celebrating?
@@ -2302,7 +2302,7 @@ Absolutely, but of course, the media is extremely competitive, and I'm glad that
 Oh, me too.
 
 [01:55:08] Caller 27 (Dan):  
-not controlled.
+Not controlled.
 
 [01:55:09] Art Bell:  
 No, it is not.
@@ -2391,7 +2391,7 @@ I was also impressed that they contacted the gal that worked with her, and that 
 Right, right. Yeah, that's-
 
 [01:58:49] Art Bell:  
-kind of impressive.
+Kind of impressive.
 
 [01:58:50] Caller 28 (Phil the Apache):  
 Oh yeah. Well, anyway, Art, I want to wish you a happy birthday. The fabulous Fairlings are going to sing you a happy birthday at the Corbett Club at Grand Plaza every night.
@@ -2526,7 +2526,7 @@ Speak stickly and carry a big soft.
 I-
 
 [02:03:08] Caller 30:  
-still think, I think that embodies it as well as any. Regarding the Paula Jones interview, I agree with your characterization of it. I think Sam Donaldson looked pretty much like the Prince of Darkness sitting there in that chair.
+Still think, I think that embodies it as well as any. Regarding the Paula Jones interview, I agree with your characterization of it. I think Sam Donaldson looked pretty much like the Prince of Darkness sitting there in that chair.
 
 [02:03:24] Art Bell:  
 Yes.
@@ -2535,7 +2535,7 @@ Yes.
 And do you-
 
 [02:03:26] Art Bell:  
-think you're more important than the country?
+Think you're more important than the country?
 
 [02:03:28] Caller 30:  
 More important than the country? Can you imagine someone asking him that as he was zeroing in on Reagan or Bush on Iran-Contra or something? If someone told Sam, "Why?" [unclear: I think in Sam], the president's a busy man.
@@ -2643,7 +2643,7 @@ Hey, is it true? I've just heard on the last break, 3 o'clock break.
 Yes.
 
 [02:08:52] Caller 31:  
-that they got the murder weapon at O.J. Simpson?
+That they got the murder weapon at O.J. Simpson?
 
 [02:08:55] Art Bell:  
 Oh, was that on the news at 3 o'clock? What newscast do you listen to, sir?
@@ -2664,7 +2664,7 @@ And it was found in Chicago?
 They didn't say that, and they said it was there. That lady's blood was on it,
 
 [02:09:23] Art Bell:  
-and O.J.
+And O.J.
 
 [02:09:23] Caller 31:  
 Simpson's fingerprints.
@@ -2691,13 +2691,13 @@ Some reason he went there personally, probably to pick it up.
 Maybe. Yeah, absolutely. You know-
 
 [02:09:47] Caller 31:  
-because they can do pretty much anything over the phone, but he probably personally wanted to do that. And you know, Art, what I don't like about this whole thing-
+Because they can do pretty much anything over the phone, but he probably personally wanted to do that. And you know, Art, what I don't like about this whole thing-
 
 [02:09:57] Art Bell:  
 What?
 
 [02:09:59] Caller 31:  
-is, you know, if it was me or you, they'd have us in jail. That we wouldn't be walking around the funeral. They would have us in jail, just under suspicion alone.
+Is, you know, if it was me or you, they'd have us in jail. That we wouldn't be walking around the funeral. They would have us in jail, just under suspicion alone.
 
 [02:10:11] Art Bell:  
 I would say the inclination of the police in the case of Simpson would be to, yes, be much more careful.
@@ -2715,7 +2715,7 @@ Well, you know something else? That lady who was killed, now she must have knew 
 Yeah,
 
 [02:11:11] Caller 31:  
-and that boy put up such a terrific fight.
+And that boy put up such a terrific fight.
 
 [02:11:14] Art Bell:  
 That's- that's what they said. Yes, he really did fight.
@@ -2771,7 +2771,7 @@ My two points I want to make up are, one, you had about the ethical question abo
 Yes.
 
 [02:13:34] Caller 32 (Dan):  
-and whether or not they could be innocent or guilty.
+And whether or not they could be innocent or guilty.
 
 [02:13:39] Art Bell:  
 Well, my question was whether a lawyer who knew his client was guilty, maybe even whose client had admitted, "Yes, I did the deed," how that lawyer could go out and defend that person, trying to get an acquittal.
@@ -2786,7 +2786,7 @@ Yeah, but he quit, gave the reason, and it's a reasonable one. He was his friend
 And-
 
 [02:14:06] Art Bell:  
-and personally involved, and that is a reason to opt out.
+And personally involved, and that is a reason to opt out.
 
 [02:14:10] Caller 32 (Dan):  
 Okay. Second point is, you earlier in the week you were mentioning about another- the body count in Arkansas.
@@ -2807,7 +2807,7 @@ Oh, okay. So I have a premise for you. When people write books, fiction,
 Yes.
 
 [02:14:40] Caller 32 (Dan):  
-they normally take some facts, change names, change locations, but just to make the book interesting.
+They normally take some facts, change names, change locations, but just to make the book interesting.
 
 [02:14:50] Art Bell:  
 Yes.
@@ -2981,7 +2981,7 @@ Hey, you might be jumping to conclusions on this story. They say there's no sign
 It could be. It could be. Well, that's-
 
 [02:22:39] Caller 35 (Mark):  
-what the news is saying.
+What the news is saying.
 
 [02:22:41] Art Bell:  
 I see. Well, actually, let's hope for that because then she's probably still alive, huh?
@@ -3093,7 +3093,7 @@ Yes, Mark. And-
 I talked- as soon as I saw it hit the 11 o'clock local news. Sir, they gave the police number to call if he had any information. I called the detectives and told them I would volunteer in the morning, and they're taking numbers for what they call a group, you know, combing-
 
 [02:30:10] Art Bell:  
-through. Sure, to go out and spread out, and yes, I understand. Listen, I really can't let you call back.
+Through. Sure, to go out and spread out, and yes, I understand. Listen, I really can't let you call back.
 
 [02:30:16] Caller 38 (Mark):  
 Okay, well, I just thought you'd like- the update is that they still have 80 police officers at that site that that gentleman was talking about.
@@ -3118,7 +3118,7 @@ I had a couple of things. I watched that story on Paula, and the thing that fasc
 Oh, yes.
 
 [02:31:34] Caller 39:  
-was what caused her to have to come forward because it had destroyed most of her credibility.
+Was what caused her to have to come forward because it had destroyed most of her credibility.
 
 [02:31:38] Art Bell:  
 Well, yeah, I really thought that that too made sense. In other words, she was depicted as somebody who who had sex with a guy, and so you can imagine if you were Paula and you had said all this to your family and friends, they knew the story, right?
@@ -3142,7 +3142,7 @@ And I had thought that before.
 Mister- Mister-
 
 [02:32:10] Caller 39:  
-that I'd heard that.
+That I'd heard that.
 
 [02:32:11] Art Bell:  
 "Mr. Donaldson, what's a conservative?"
@@ -3320,7 +3320,7 @@ It would have been maybe a tragic mistake. Maybe he thought he was seeing someth
 Yeah, I mean, jeez, I mean, with all the evidence, the way it's coming out, you know, it's really, like I say, strange. You know, in the beginning, I was trying to think of- you know, I didn't want to believe it at all that he would do something like that. You know, I was kind of like you. You know, maybe he's being framed, because this is just coming down so, you know, so perfectly to-
 
 [02:38:49] Caller 41 (Tad):  
-to corner him. But, you know, if this last piece of information is true, then, jeez, you know, tomorrow might be a big day with this story, too.
+To corner him. But, you know, if this last piece of information is true, then, jeez, you know, tomorrow might be a big day with this story, too.
 
 [02:39:01] Art Bell:  
 Yeah, it's going to be a big story, not just today, but it's going to be a big story. I mean, imagine the trial.

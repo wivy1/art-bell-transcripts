@@ -2,9 +2,7 @@
 **Date:** 1994-11-13  
 **Host:** Art Bell  
 **Guest:** James W. Deardorff  
-**Contributors:** Linda Moulton Howe (correspondent), Mike Harris (recorded witness)  
 **Topics:** Animal Mutilations, Talmud of Jmmanuel, Extraterrestrials and the Bible  
-**Recording date:** Selected recording carries repeat-air notices. The original opening and sign-off survive, with a clipped return near 00:40:35. The repeat date and omitted material are unknown.  
 
 [00:00:09] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
@@ -80,7 +78,7 @@ It was blue like the sky, but slightly darker.
 Okay,
 
 [00:09:42] Mike Harris:  
-it stationary. I don't think you would have noticed it too much.
+It stationary. I don't think you would have noticed it too much.
 
 [00:09:47] Linda Moulton Howe:  
 Okay. So this blue was moving against the blue sky. And what was the shape of this darker blue?
@@ -128,7 +126,7 @@ The helicopters were like escorting both sides of it. The helicopters were defin
 Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not-
 
 [00:12:00] Art Bell:  
-you, Linda, what an absolutely fascinating report. Now, the way I understood it was a large section of dark blue moving against a blue sky.
+You, Linda, what an absolutely fascinating report. Now, the way I understood it was a large section of dark blue moving against a blue sky.
 
 [00:12:17] Linda Moulton Howe:  
 Right.
@@ -219,7 +217,7 @@ Billy Meier.
 Billy Meier.
 
 [00:21:32] James W. Deardorff:  
-huh. And that got me interested in looking into more and more things, and I came across this document called the Testament of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more the ring of proof to it.
+Huh. And that got me interested in looking into more and more things, and I came across this document called the Testament of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more the ring of proof to it.
 
 [00:22:04] Art Bell:  
 How did you, Jim? How did you come upon this document? How did you get it?
@@ -352,7 +350,7 @@ Yeah. Well, to get to the easiest things, perhaps the UFO-like aspect of the Sta
 Absolutely.
 
 [00:29:25] James W. Deardorff:  
-they don't have that word.
+They don't have that word.
 
 [00:29:26] Art Bell:  
 Right, a bright star in the sky, or seemingly a star, but, of course, moved. And so traditionally, if that were seen today, it would certainly, certainly be called a UFO.
@@ -469,7 +467,7 @@ Well, there's another one.
 Yeah, that's another big one. Yeah,
 
 [00:37:08] Art Bell:  
-it sure is. Reincarnation and karma.
+It sure is. Reincarnation and karma.
 
 [00:37:11] James W. Deardorff:  
 Yeah. You've had, I think, aspects of that on your- from your shows before.
@@ -581,10 +579,7 @@ Well, roughly in then, but it's too indefinite. It could be another 10 years aft
 The, the Earth changes that many-
 
 [00:45:13] James W. Deardorff:  
-Speakers-
-
-[00:45:14] James W. Deardorff:  
-Floods and all that, and perhaps even man-made war that probably would have a nuclear weapon involved. There's that- a hint of that in there, without, of course, the word nuclear or anything being there. So you have to say,
+Speakers- floods and all that, and perhaps even man-made war that probably would have a nuclear weapon involved. There's that- a hint of that in there, without, of course, the word nuclear or anything being there. So you have to say,
 
 [00:45:47] Art Bell:  
 Obviously, all of this then, I guess, puts you right in line with listening to and studying what a lot of abductees have to say.
@@ -831,7 +826,7 @@ On the wild card line, you're on the air with Professor Deardorff. Hi.
 Good evening, Art. Good evening, Professor. Good
 
 [01:01:59] James W. Deardorff:  
-evening.
+Evening.
 
 [01:01:59] Caller 3:  
 I find some of your your explanations for Christ interesting. It would, as a matter of fact, explain Immaculate Conception, Resurrection, and most of the miracles that he performed in front of people, and I was wondering if you had any ideas on, on- you said that he lived his life out in India.
@@ -943,7 +938,6 @@ Thank you.
 [01:09:43] Caller 5:  
 And Professor Deardorff, I'm enjoying your presentation very much.
 
-[01:09:47] Caller 5:  
 And my question is: Is there anything in the Talmud of Jmmanuel that speaks to the the Gnostic belief that the agency in the Old Testament wasn't the true God, that he was the demiurge?
 
 [01:10:02] James W. Deardorff:  
@@ -958,7 +952,7 @@ The Talmud of Jmmanuel would indicate that the Father concept was a concept fed 
 It would indicate that maybe percent of what Jesus purports to say in the Gospels weren't his true sayings at all, because they were so often heretical one way or another. They had to be altered. That's why the scholarly group called the Jesus Seminar- they've come up with a similar conclusion, but they would disagree on which verses are true and which are false relative to the account of man.
 
 [01:11:40] Art Bell:  
-Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to-to change to fit nicely into the little box that makes him comfortable, and so I'm I'm terribly afraid that some early scholars may have done exactly that.
+Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to-to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
 
 [01:12:09] James W. Deardorff:  
 That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel John, other places, like in Matthew, God is pictured as as a male, you know, on a throne and being a sort of a human and not, not spirit.
@@ -967,7 +961,7 @@ That's why we have this contradiction, even in the New Testament, some places me
 Again, more of an image that we would tend to be comfortable with,
 
 [01:12:31] James W. Deardorff:  
-or an extraterrestrial type image.
+Or an extraterrestrial type image.
 
 [01:12:33] Art Bell:  
 Yes, on the wild card line, you're on the air with Professor Deardorff. Good evening.
@@ -1085,7 +1079,7 @@ Was it telling Emmanuel himself?
 Yes.
 
 [01:21:28] James W. Deardorff:  
-huh. Oh no, that's another long story. One of his disciples penned it. Most of it in India, apparently, and only later, after Jmmanuel's death, did his eldest son carry back the long story. Then several scrolls were apparently a copy along with it back to Palestine. The copies, one copy was probably distributed around and helped get Gnosticism going, which flourished in the second century. And the other copy was the one that was encased in resin and hidden in the original tomb site.
+Huh. Oh no, that's another long story. One of his disciples penned it. Most of it in India, apparently, and only later, after Jmmanuel's death, did his eldest son carry back the long story. Then several scrolls were apparently a copy along with it back to Palestine. The copies, one copy was probably distributed around and helped get Gnosticism going, which flourished in the second century. And the other copy was the one that was encased in resin and hidden in the original tomb site.
 
 [01:22:06] Art Bell:  
 With regard to that one, professor, was the original Talmud ever carbon dated before it was destroyed?
@@ -1126,10 +1120,10 @@ Why don't Why don't you give your email address for starters, Professor? What is
 Okay, it's D E
 
 [01:24:00] James W. Deardorff:  
-a r d o r j, d
+A r d o r j, d
 
 [01:24:02] Art Bell:  
-do that again, please.
+Do that again, please.
 
 [01:24:04] James W. Deardorff:  
 D as in dog.
@@ -1162,10 +1156,10 @@ Yes.
 And that is your internet. That's
 
 [01:24:44] James W. Deardorff:  
-internet.
+Internet.
 
 [01:24:45] Art Bell:  
-address. Okay. Well, that that will help some. I would not advise you to give you give out a telephone number on the air. You would live to regret that one, Professor.
+Address. Okay. Well, that that will help some. I would not advise you to give you give out a telephone number on the air. You would live to regret that one, Professor.
 
 [01:24:56] James W. Deardorff:  
 Okay.
@@ -1236,10 +1230,10 @@ Death, and that going into that coma state, and then with the technology they ha
 Yes, I'm pretty well convinced of that. But let me add that if you look a little bit more into the idea that he did go to India in his youth and learned all about meditation, he could have very well learned about the deepest state of meditation called samadhi,
 
 [01:29:55] Caller 9 (Fernando):  
-yes,
+Yes,
 
 [01:29:55] James W. Deardorff:  
-which is sort of like an out-of-body experience, a very extended one. So he probably was sort of out of body when he was in that comatose state.
+Which is sort of like an out-of-body experience, a very extended one. So he probably was sort of out of body when he was in that comatose state.
 
 [01:30:02] Art Bell:  
 Exactly. All right, thank you, caller. Professor, I must say that I'm pleasantly surprised. I thought by this time this evening you would be the one being crucified, and it has not not not at all worked out that way.
@@ -1318,7 +1312,7 @@ Lord Merit. I think it's Meritrea. I might be pronouncing it incorrectly.
 I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India. Oh
 
 [01:34:31] Caller 12:  
-yeah, you're familiar with L. Ron Hubbard and the Dianetic theory.
+Yeah, you're familiar with L. Ron Hubbard and the Dianetic theory.
 
 [01:34:34] James W. Deardorff:  
 That I've looked into it a little bit. I do think he had a few little things that he was correct on. Reincarnation being one of them, but I wouldn't go along with much of the rest.
@@ -1442,7 +1436,7 @@ Wild Flower Press. The telephone number 1-800-366-0264.
 All right, and an address,
 
 [01:45:00] James W. Deardorff:  
-post office box 726, Newberg, Oregon. That's Newberg, N-E-W-B-E-R-G, Oregon. That's O-R, 97132.
+Post office box 726, Newberg, Oregon. That's Newberg, N-E-W-B-E-R-G, Oregon. That's O-R, 97132.
 
 [01:45:20] Art Bell:  
 Okay, that's post office box 726, Newberg, N-E-W-B-E-R-G, Oregon 97132, and those letters would get to you.
@@ -1492,7 +1486,7 @@ Well, I just thought it was an interesting coincidence that I had read this docu
 It is.
 
 [01:48:39] Caller 17:  
-and listening to your show tonight.
+And listening to your show tonight.
 
 [01:48:40] Art Bell:  
 It is. Thank you very much for that. Interesting, professor. A lot of support for what you've said coming from all kinds of different sources.
@@ -1537,7 +1531,7 @@ No, and what does this have to do with the subject we're discussing?
 So actually, I've never even heard of this Phrack Magazine, but anyone who wants to tune right into Internet and tune into their alternate UFO section can say whatever they want, of course, and everyone's free then to read it and comment upon it. Don't have to be a hacker for that.
 
 [01:52:11] James W. Deardorff:  
-huh.
+Huh.
 
 [01:52:11] Art Bell:  
 Toll free line. You're on the air with Professor Deardorff. Hello.
@@ -1668,7 +1662,7 @@ There is a lot of difference. I was looking at this.
 Okay, we're we're way out of time, so I'm afraid I'm afraid we'll just have to it'll have to suffice by saying just say
 
 [01:58:46] James W. Deardorff:  
-there's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
+There's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
 
 [01:58:50] Art Bell:  
 All right, Professor, we're out of time. I want to thank you for being on the program, and it was it was a fascinating session, and we will do this again sometime. But we're flat out of time. Gotta go.

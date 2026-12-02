@@ -46,7 +46,7 @@ Oh yes,
 And he was there basically living rent free to do some restoration, renovation on this old building. And this is a guy who watched, you know, the hockey games. It didn't care about ghost stories. Didn't believe in that sort of thing. But as he and his wife were living there for a while, they began to see more and more evidence of what I guess you would call poltergeist activity. And this was in the
 
 [00:16:20] Art Bell:  
-pranks, things flying around. That's
+Pranks, things flying around. That's
 
 [00:16:21] Caller 1:  
 Yes, absolutely. They would be watching a hockey game, and his wife would be cooking some spaghetti sauce in the kitchen, and they'd be watching together. She'd come out and she'd leave the wooden spoon in the pot, and they'd hear this clatter in the kitchen, and they both run out there, and the spoon would be across the room, and spaghetti sauce would be all over the place. And then they began hearing footsteps in the upper story of the inn at all hours of the day and night, and would rush upstairs to see who was there because this was generally in the off season when they didn't have any people renting rooms and so forth, and there was never anyone there.
@@ -930,7 +930,6 @@ In other words, they figured that you had some precognition.
 [01:19:39] Caller 17:  
 Yeah, they said after the first time they figured they were they were afraid of up anybody's name.
 
-[01:19:43] Caller 17:  
 So it's just a short little story.
 
 [01:19:45] Art Bell:  
@@ -1719,7 +1718,7 @@ So we have no idea how the hammer or who threw the hammer, but it went across th
 Unmistakable message. Nevertheless,
 
 [02:15:03] Caller 29:  
-nevertheless.
+Nevertheless.
 
 [02:15:04] Art Bell:  
 Thank you very much for your call. And adding to our list of incredible stories this morning, some of these have been truly incredible. And I'm going to have to sit down and listen to a tape of this program myself. We'll be right back. Good morning, first time caller line. You're on the air.
@@ -1998,7 +1997,6 @@ And friend and I had just were moving into an apartment, and the apartment had o
 [02:28:58] Art Bell:  
 Sure.
 
-[02:29:00] Art Bell:  
 And I can imagine BBs on a fridge.
 
 [02:29:02] Caller 34:  
@@ -2026,7 +2024,7 @@ And you know, I told him, I says, hey, turn on the lights, you know, and he hear
 And yeah,
 
 [02:30:11] Caller 34:  
-and that was it.
+And that was it.
 
 [02:30:12] Art Bell:  
 And you say the bed moved like a like ocean waves.
@@ -2047,7 +2045,7 @@ Been going on? We never thought
 We'd fall in. You know the spirit.
 
 [02:32:57] Unknown Speaker 2:  
-me
+Me
 
 [02:33:18] Art Bell:  
 Some of the stories this morning. Why I'm telling you? Really, you have all done very well this morning, and there's still a bit more to come. So, here we go. Line two, you're on the air.
@@ -2393,7 +2391,6 @@ I see. Well, I appreciate the information. I find it a little unsettling, though
 [02:49:59] Caller 41 (Mark):  
 Yeah.
 
-[02:50:00] Caller 41 (Mark):  
 Okay, just want to let you know.
 
 [02:50:00] Art Bell:  

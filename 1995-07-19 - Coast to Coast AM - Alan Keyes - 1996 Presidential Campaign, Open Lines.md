@@ -3,7 +3,6 @@
 **Host:** Art Bell  
 **Guest:** Alan Keyes  
 **Topics:** 1996 Presidential Campaign, Open Lines  
-**Recording date:** References to the day's news are consistent with the July 19 broadcast night extending past midnight into July 20.  
 
 [00:00:25] Art Bell:  
 From the High Desert and the Great American Southwest, and great it is in a beautiful night. I bid you welcome from Tahiti in the Hawaiian Islands, east to the Caribbean and the U.S. Virgin Islands, north to we believe the North Pole, and south down into northern South America. This is Coast to Coast AM. I calculated, even though the borders have extended, we still were in and out of overcoasts. So I guess it works.
@@ -116,10 +115,10 @@ And yet it's increasingly clear that those problems are related to phenomena tha
 How how
 
 [00:10:18] Unknown Speaker 2:  
-is
+Is
 
 [00:10:18] Alan Keyes:  
-the line in the speech that was very much, I think, on the minds of people who responded to it?
+The line in the speech that was very much, I think, on the minds of people who responded to it?
 
 [00:10:23] Art Bell:  
 How do you believe the definition of freedom has been corrupted?
@@ -182,7 +181,7 @@ That's not true. The only way they reach that figure is by including as pro-choi
 Okay, but
 
 [00:15:01] Alan Keyes:  
-they are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans. Right. And when you count them as pro-life, over fifty percent of the American people are pro-life.
+They are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans. Right. And when you count them as pro-life, over fifty percent of the American people are pro-life.
 
 [00:15:14] Art Bell:  
 All right. But but would they not? Would that not, two, that full two-thirds number be realized when people looked at your very strict definition of pro-life?
@@ -244,13 +243,13 @@ It doesn't make any sense. This whole UN policy of maintaining a military imbala
 Even
 
 [00:19:56] Alan Keyes:  
-doesn't make any sense.
+Doesn't make any sense.
 
 [00:19:57] Art Bell:  
 Yeah, it doesn't. Even the liberal Joe Biden was up standing on the floor yesterday, similar, saying genocide, genocide, genocide. It is genocide, and if anything, I almost feel part of it. And, well,
 
 [00:20:11] Alan Keyes:  
-see, I think they've been set up, though. In a situation like that, the worst thing that you can do is to leave one side disarmed in the face of the other, so that it cannot defend itself, even when it has the will and moral wherewithal, which I think the Bosnians certainly do.
+See, I think they've been set up, though. In a situation like that, the worst thing that you can do is to leave one side disarmed in the face of the other, so that it cannot defend itself, even when it has the will and moral wherewithal, which I think the Bosnians certainly do.
 
 [00:20:27] Art Bell:  
 So then, how is the president's position morally defended? Period.
@@ -294,10 +293,10 @@ Congressman Mfume, who heads the Black Caucus yesterday, said, quote, "Senator D
 Well, as I just said, I think if you are worried about the disadvantages that have resulted from past patterns of discrimination, the usual argument made for affirmative action,
 
 [00:26:09] Art Bell:  
-that's correct,
+That's correct,
 
 [00:26:09] Alan Keyes:  
-then target those disadvantages. Go to those areas where you have low-income people, where you have poor educational systems, where you have you know people who have been you know deprived maybe in in terms of educational opportunities in the past, and target those disadvantages.
+Then target those disadvantages. Go to those areas where you have low-income people, where you have poor educational systems, where you have you know people who have been you know deprived maybe in in terms of educational opportunities in the past, and target those disadvantages.
 
 But the mere fact that my children, for instance, are black children, should not mean that in spite of their you know favorable economic circumstances, they get special privileges in the society and special consideration. It is wrong.
 
@@ -471,7 +470,7 @@ I recently downloaded all five pictures of the alien bodies supposedly obtained 
 
 Wow. Next item. This is a newspaper article, I presume, from New Mexico. I think probably from New Mexico, written by Leslie, believe it is. Journal staff writer. It is either the scoop of the century, or a very gruesome hoax. After watching a grainy 15-minute film purporting to show the autopsy of a space alien captured in the Roswell incident in 1947, U.S. Representative Steven Schiff is unsure. The New Mexico Republican is not exactly endorsing the footage, reportedly taken by a U.S. Army photographer on the Roswell Army Airfield in 1947. But on the other hand, he's also not dismissing it as bunk either. He said, quote, "There's one thing for sure. If this is a hoax, it certainly was elaborately done. It looked real to me." End quote. If the footage is verifiable, it would be the first hard evidence that it was a UFO, not an Air Force experiment gone awry, as the government contends. And there's a lot more to the article, but the bottom line, obviously, to it is that Congressman Schiff is very interested in the film. Now, as you know, we interviewed Ray Santilli, the man who is in possession of that film, and in fact, then the next night repeated that interview that was last night. Now the night before, God, the days just run together. And I thought that he was, Mr. Santilli, that is, was very credible, not because he's in the UFO community, and maybe because of that, but because he just ran into the film. He just ran into the film, and he's dealing with it the way he does everything. That's his business, you know. He's in the business, and so somehow his falling into it when he was in search of early film from Presley's career, I don't know. It just sort of makes sense. His attitude about it sort of makes sense to me.
 
-Now, I'm going to repeat this only once, maybe once more during the morning. There are two ways for you to see these photographs. The first way is if you own a computer and you know how to download, you can call our bulletin board, which is available 24 hours a day. There are five photographs entitled Roswell One.GIF through Five, and you can see them that way. Or they are now in the hands of our publishers of the newsletter. That's right. They've already got the photographs, and they're being set up, and they're going to be printed in our newsletter. Our newsletter is many of you already get it, so you've got it made. Is $29.95 for a full year. A full year comes to you every month without fail. It is getting to be a significant newsletter. We cover things on this program, things that we do on Dreamland. The whole spectrum is in the newsletter. Lots of photographs. We've gone to color. You're going to love it. Anyway, the Roswell photographs, by special permission from Ray Santilli, are going to be published in the next newsletter, and it's it's a go into press. So if you order now, you will get that one. I'm telling you, I'm telling you, jump on the newsletter now. If you don't have a computer, if you can't get them that way, then get them this way.
+Now, I'm going to repeat this only once, maybe once more during the morning. There are two ways for you to see these photographs. The first way is if you own a computer and you know how to download, you can call our bulletin board, which is available 24 hours a day. There are five photographs entitled Roswell One.GIF through Five, and you can see them that way. Or they are now in the hands of our publishers of the newsletter. That's right. They've already got the photographs, and they're being set up, and they're going to be printed in our newsletter. Our newsletter is many of you already get it, so you've got it made. Is $29.95 for a full year. A full year comes to you every month without fail. It is getting to be a significant newsletter. We cover things on this program, things that we do on Dreamland. The whole spectrum is in the newsletter. Lots of photographs. We've gone to color. You're going to love it. Anyway, the Roswell photographs, by special permission from Ray Santilli, are going to be published in the next newsletter, and it's a go into press. So if you order now, you will get that one. I'm telling you, I'm telling you, jump on the newsletter now. If you don't have a computer, if you can't get them that way, then get them this way.
 
 Back in a moment with the rest of the news.
 
@@ -549,7 +548,7 @@ Right. Really.
 Well,
 
 [01:02:32] Caller 1:  
-someone called in and said, you know, that.
+Someone called in and said, you know, that.
 
 [01:02:33] Art Bell:  
 You know, female. Thank you. Female is our perception, right? We define that by the difference - the differences between men and women, human beings, right? But who's to say that a creature from anywhere else would be sexually defined in the same manner we are? That's very presumptuous. Yeah.
@@ -703,13 +702,13 @@ Well, I have never, never thought highly of Koresh at any time. It still does no
 No, it...
 
 [01:15:34] Caller 4 (Jerry):  
-does, and I do question total validity of her comments that that poor girl today. She may be being manipulated right now, and a lot of those graphic terms he was using, I think, were used to score political points more than anything else.
+Does, and I do question total validity of her comments that that poor girl today. She may be being manipulated right now, and a lot of those graphic terms he was using, I think, were used to score political points more than anything else.
 
 [01:15:51] Art Bell:  
 Well, of course, everything, Jerry, is political. Well,
 
 [01:15:54] Caller 4 (Jerry):  
-it, I, you know, my, I have less doubts about how this thing is going to go on based on kind of what happened today, the fireworks today. It's, it's so, it's so highly charged, and to bring this poor girl out as your, you know, prima facie number one witness was, I think, really a pathetic ploy, and it showed the Republicans were not ready to deal with it because they wouldn't touch her with a ten-foot pole.
+It, I, you know, my, I have less doubts about how this thing is going to go on based on kind of what happened today, the fireworks today. It's, it's so, it's so highly charged, and to bring this poor girl out as your, you know, prima facie number one witness was, I think, really a pathetic ploy, and it showed the Republicans were not ready to deal with it because they wouldn't touch her with a ten-foot pole.
 
 [01:16:18] Art Bell:  
 Well, and I understand that. Thank you very much, Jerry. Of course, they couldn't, and I think he's right. I think they were indeed not prepared for it at all.
@@ -737,7 +736,7 @@ I do this.
 Anyway, one of the interesting characteristics that we found in molecular clouds, we've actually found amino acids,
 
 [01:18:10] Art Bell:  
-the building blocks of life.
+The building blocks of life.
 
 [01:18:11] Caller 5 (Doctor Bob):  
 Right. Also, amino acids are very prevalent in the solar system.
@@ -795,21 +794,21 @@ Put in Hooked on Phonics and beyond phonics, so the kids come out learning. You 
 I know
 
 [01:21:07] Caller 6:  
-it would be great.
+It would be great.
 
 And another thing, people can buy land, but then what happens when they come in and start the farming? If they run over a rat, or they come up with this phony fairy shrimp? The fairy shrimp used to be sold in comic books as what was the name of those little shrimp? Little
 
 [01:21:23] Art Bell:  
-monkeys, little shrimp,
+Monkeys, little shrimp,
 
 [01:21:24] Caller 6:  
 Sea-Monkeys or
 
 [01:21:25] Art Bell:  
-something. Whatever, yeah,
+Something. Whatever, yeah,
 
 [01:21:26] Caller 6:  
-yeah, and they found all over the world.
+Yeah, and they found all over the world.
 
 [01:21:29] Art Bell:  
 Oh, you're not talking about the little seahorse things, are you?
@@ -835,7 +834,7 @@ No, no, you've got it backwards.
 Yeah, yeah,
 
 [01:22:06] Art Bell:  
-yeah. It's a good question.
+Yeah. It's a good question.
 
 [01:22:08] Caller 6:  
 Yeah, NAMBLA,
@@ -850,7 +849,7 @@ Yeah, use the BTF.
 Wants
 
 [01:22:14] Caller 6:  
-the BTF go on something like this.
+The BTF go on something like this.
 
 [01:22:14] Art Bell:  
 You know, that's a really good question. I don't have a really good answer.
@@ -912,7 +911,7 @@ I have no idea on a question like that.
 Dan, Dan,
 
 [01:23:50] Unknown Speaker 5:  
-good question.
+Good question.
 
 [01:23:50] Caller 7 (Bryce):  
 Yes.
@@ -1026,7 +1025,7 @@ Yes.
 Gang members? Gang-
 
 [01:37:45] Caller 8 (Travis):  
-activity on base.
+Activity on base.
 
 [01:37:46] Art Bell:  
 On base.
@@ -1096,7 +1095,7 @@ All right, thank you. Well, you know there is something to that. At that moment,
 West of the Rockies, you're on the air. Good morning. Hello,
 
 [01:41:02] Caller 10:  
-west of the Rockies.
+West of the Rockies.
 
 [01:41:03] Art Bell:  
 That's - well, aren't you west of the Rockies?
@@ -1138,7 +1137,7 @@ Oh, I know. They were just metal casings.
 Well, so
 
 [01:41:44] Caller 10:  
-anything against the law having metal casings? I don't think.
+Anything against the law having metal casings? I don't think.
 
 [01:41:46] Art Bell:  
 I've got one of them myself.
@@ -1192,7 +1191,7 @@ There is still racism out there.
 The problem, Charles, is that the president's position
 
 [01:45:01] Caller 11 (Charles):  
-means don't understand that concept. I know that's over your head. I know that your basic concept of justice means just that - just us, just us, right-wing white people.
+Means don't understand that concept. I know that's over your head. I know that your basic concept of justice means just that - just us, just us, right-wing white people.
 
 [01:45:11] Art Bell:  
 Really?
@@ -1207,7 +1206,7 @@ Hello, how do we do that?
 I think we do that by keeping the doors of education open that Republicans, extremists Republicans like yourself, want to want to close by cutting education. And I think we do that by certainly opening some doors to some federal contracts. Again,
 
 [01:45:44] Art Bell:  
-wait a minute, wait a minute. Oh, but wait a minute now. That's a quota, if not a preference.
+Wait a minute, wait a minute. Oh, but wait a minute now. That's a quota, if not a preference.
 
 [01:45:48] Caller 11 (Charles):  
 I love it when you when you when you bring your voice up a few octaves. That means you're trying to make a weird conservative point.
@@ -1260,7 +1259,7 @@ Well, good evening to you, Charlie, and I'll make you a deal right up front.
 DJ, I
 
 [01:49:18] Caller 12 (DJ):  
-won't call you any names.
+Won't call you any names.
 
 [01:49:19] Art Bell:  
 Well, he can't cut a deal like that.
@@ -1284,7 +1283,7 @@ Don't we have minority representation in the Congress? Don't we have minority re
 You can say we have some, but
 
 [01:50:08] Caller 12 (DJ):  
-don't we have minorities in the presidential cabinet?
+Don't we have minorities in the presidential cabinet?
 
 [01:50:12] Caller 11 (Charles):  
 Actually, that's not that's not as true as it used to be. Thanks to some thanks to the Supreme Court ruling, and the president is doing his job for the minorities here. You asked the question.
@@ -1295,7 +1294,7 @@ The problem is, is that when a when a Black person is going to qualify, say, as 
 Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism. Not...
 
 [01:51:06] Caller 11 (Charles):  
-whatever the hell it's called. We have to protect certain people in our society. Why?
+Whatever the hell it's called. We have to protect certain people in our society. Why?
 
 [01:51:12] Caller 12 (DJ):  
 Why do they deserve preferential treatment over anyone else? Are men created equal? Why? This is what this is what I don't understand about this. According to the Constitution of the United States of America, all men are created equal.
@@ -1322,7 +1321,7 @@ It has always been there, and it will always be there.
 These people are don't think it's
 
 [01:51:46] Unknown Speaker 8:  
-that.
+That.
 
 [01:51:46] Caller 12 (DJ):  
 What do they know or not? It doesn't make any difference.
@@ -1384,7 +1383,7 @@ If you look, if you look at someone happens to be less than fifty percent, does 
 If you look at every single law enforcement agency, and I've done this in Southern California,
 
 [01:54:34] Caller 12 (DJ):  
-and you will find a person of color in every single one.
+And you will find a person of color in every single one.
 
 [01:54:37] Caller 11 (Charles):  
 If you the majority of people at the power structure and all- most of the supervisors are white men, I took a- I took a fireman's test about four years ago. I didn't even talk to a- I didn't- I wasn't interviewed by a black person. I didn't see a black man.
@@ -1510,7 +1509,7 @@ I'm really stuck on this piece of music. This has happened to me with more Cusco
 That
 
 [02:09:25] Art Bell:  
-nice.
+Nice.
 
 Anyway, welcome back. Final live hour. Then those radio stations that go on and take the- a repeat of the first portion of the show that many times has been missed will get a repeat of the interview with Ambassador Keyes, presidential candidate Alan Keyes, very dynamic individual, and one station that is going to be carrying that. There's a big surprise.
 
@@ -1582,7 +1581,7 @@ Okay. I don't know what you've done when you were in that state, so it's a littl
 Well, it's not. I'm not asking. It's not a matter of what was done.
 
 [02:12:32] Unknown Speaker 10:  
-huh.
+Huh.
 
 [02:12:32] Art Bell:  
 It's a matter of that loss of control. I'm just asking you: Have you ever been to that state? That kind of loss of total control. And you, you said no.
@@ -1744,7 +1743,7 @@ And a lot of it happened because there was a Cold War with Russia and the federa
 And the consequence was that some of these people overspent, which is a normal human characteristic when you have good times. Wheat went to five dollars a bushel, and no one ever thought it ever go that high. And so, when the subsidies were taken off, the heavy loans and mortgages against the farm tried to be foreclosed, and the sheriff would come out to try to collect the property. And all-
 
 [02:17:51] Art Bell:  
-so, what was the result of this? I mean, was there a gigantic clash?
+So, what was the result of this? I mean, was there a gigantic clash?
 
 [02:17:56] Caller 15 (George):  
 No, I don't know.
@@ -1777,10 +1776,10 @@ Yes, and I went over to the band for that radio station in Utah, and lo and beho
 It's kind of a minor cheat to, to do it that way, but it's
 
 [02:19:35] Caller 16:  
-it's, I believe, as we say, within the boundary of the law.
+It's, I believe, as we say, within the boundary of the law.
 
 [02:19:39] Art Bell:  
-Well, it's it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, what's on your mind?
+Well, it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, what's on your mind?
 
 [02:19:44] Caller 16:  
 I want to talk about this fourteen-year-old girl and and her situation of making the accusation against David Koresh.
@@ -1789,7 +1788,7 @@ I want to talk about this fourteen-year-old girl and and her situation of making
 Yes, huh.
 
 [02:19:58] Caller 16:  
-to my knowledge, and and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
+To my knowledge, and and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
 
 [02:20:08] Art Bell:  
 No, no, no, no.
@@ -1801,7 +1800,7 @@ It's just her evidence. Correct?
 That's right.
 
 [02:20:12] Caller 16:  
-Yeah. We're entering into an area where, if right now, if I said over the air, excuse me, Mr. Art Bell, I'm I'm bringing you to court because you sexually molested me. What weight would that have?
+Yeah. We're entering into an area where, if right now, if I said over the air, excuse me, Mr. Art Bell, I'm bringing you to court because you sexually molested me. What weight would that have?
 
 [02:20:25] Art Bell:  
 Well, I doubt that it would get to court because, in order to make that accusation, you would have to go to the police, then ultimately the district attorney, who would make, bring charges against me if there was sufficient evidence. If not, it would never get to court.
@@ -1810,7 +1809,7 @@ Well, I doubt that it would get to court because, in order to make that accusati
 But
 
 [02:20:47] Art Bell:  
-so we're we're not discussing a court matter here.
+So we're we're not discussing a court matter here.
 
 [02:20:50] Caller 16:  
 We bet, but somehow because a girl is making an accusation, that's all it is.
@@ -1846,7 +1845,7 @@ Well, no, you.
 No,
 
 [02:21:31] Art Bell:  
-you don't, though.
+You don't, though.
 
 [02:21:31] Caller 16:  
 Well,
@@ -1858,18 +1857,18 @@ I'm allowed to think anything. I'm allowed to think anything I want. I didn't sa
 You said that it influenced
 
 [02:21:46] Art Bell:  
-my opinion. My opinion of David Koresh. That's correct. I stand by that.
+My opinion. My opinion of David Koresh. That's correct. I stand by that.
 
 [02:21:51] Caller 16:  
 Exactly. And what I'm saying is, is that we have to be disciplined against that. And the reason is
 
 [02:21:55] Art Bell:  
-no, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I I admit it.
+No, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I I admit it.
 
 East of the Rockies, you're on the air. Hello. Oh,
 
 [02:22:40] Caller 17 (Old Joe):  
-good morning.
+Good morning.
 
 [02:22:41] Art Bell:  
 Where are you?
@@ -1890,7 +1889,7 @@ Old Joe.
 And
 
 [02:22:48] Art Bell:  
-how how old are you, Joe?
+How how old are you, Joe?
 
 [02:22:49] Caller 17 (Old Joe):  
 Oh God, my bones hurt. I'm old, but I'm just barely fifty-nine.
@@ -1899,7 +1898,7 @@ Oh God, my bones hurt. I'm old, but I'm just barely fifty-nine.
 Fifty-nine. You're not old, Joe.
 
 [02:22:54] Caller 17 (Old Joe):  
-I know. I'm I'm going over the hump this fall.
+I know. I'm going over the hump this fall.
 
 [02:22:59] Art Bell:  
 Anyway, what's on your mind?
@@ -1908,19 +1907,19 @@ Anyway, what's on your mind?
 Well, one of the main differences between the Mexican population and the American population, as far as formatting a revolution is concerned, is that
 
 [02:23:12] Art Bell:  
-you didn't call earlier, did you? No. No. Sounds like an extension of my earlier call.
+You didn't call earlier, did you? No. No. Sounds like an extension of my earlier call.
 
 [02:23:17] Caller 17 (Old Joe):  
 And
 
 [02:23:19] Unknown Speaker 11:  
-so
+So
 
 [02:23:19] Art Bell:  
-the difference is
+The difference is
 
 [02:23:20] Caller 17 (Old Joe):  
-the difference is that we're not disarmed yet.
+The difference is that we're not disarmed yet.
 
 [02:23:24] Art Bell:  
 Well, that's true.
@@ -1929,16 +1928,16 @@ Well, that's true.
 And
 
 [02:23:27] Caller 17 (Old Joe):  
-and
+And
 
 [02:23:28] Art Bell:  
-for that matter, the Mexicans are not really. There's a lot of guns in Mexico, sir. I mean, they're
+For that matter, the Mexicans are not really. There's a lot of guns in Mexico, sir. I mean, they're
 
 [02:23:32] Unknown Speaker 13:  
-they're
+They're
 
 [02:23:32] Caller 17 (Old Joe):  
-also is unreported revolution.
+Also is unreported revolution.
 
 [02:23:36] Art Bell:  
 All right. Well, thank you. Yeah, that's true. There's a lot of guns in Mexico. What, what do the people think? There are no guns in Mexico? Wrong. Oh. Now there are fewer guns to the north in Canada. I wouldn't say they've been exactly disarmed either, but pretty well along the way up there. There's a lot of guns in Mexico. Plenty of guns.
@@ -1996,16 +1995,16 @@ On my KDXU line, you're on the air. Are you, are you there? No.
 East of the Rockies, you're on the air. Good morning,
 
 [02:25:31] Caller 20:  
-sir Out of Nye. Good morning, Mr. Sky.
+Sir Out of Nye. Good morning, Mr. Sky.
 
 [02:25:33] Art Bell:  
 I'm New Orleans. Yes,
 
 [02:25:35] Caller 20:  
-yes, sir. Boy, Charlie the Liberal had me laughing earlier. I tell you,
+Yes, sir. Boy, Charlie the Liberal had me laughing earlier. I tell you,
 
 [02:25:39] Art Bell:  
-oh, one that was a good one.
+Oh, one that was a good one.
 
 [02:25:40] Caller 20:  
 One, who was that guy in Phoenix?
@@ -2026,7 +2025,7 @@ Yes, he's playing that role.
 Oh, I see. In order to actually help the conservative cause, don't think that hasn't occurred to me. But the trouble is, he does it too well. Yeah.
 
 [02:26:26] Caller 20:  
-you can tell it's him to the core.
+You can tell it's him to the core.
 
 [02:26:28] Art Bell:  
 Yeah, that's it. It really is to the core. All right, sir. Thank you. No, I believe that. I used to think Charlie was actually trying to do damage to the Democrats with his rhetoric, and one might imagine that. But no, I'll tell you, it's the truth. He believes, incredibly as it may seem, what he mouths.
@@ -2046,12 +2045,12 @@ This is David. Morning again. I was listening to Charlie's debate a little bit, 
 And
 
 [02:27:27] Caller 21 (David):  
-that's what he was was he was talking about. So his the idea is is now is to focus on you know on people that that are handicapped or something like that. That's what you know it was arisen for in the first place.
+That's what he was was he was talking about. So his the idea is is now is to focus on you know on people that that are handicapped or something like that. That's what you know it was arisen for in the first place.
 
 [02:27:43] Art Bell:  
 All right, sir. Thank you. No, it wasn't. It was originally to correct past discrimination, severe discrimination, and I think that affirmative action at one time was justified. I think that time is over, and I think the focus now should be clearly on equal rights and equal opportunity. And I can't recall who said it, but whoever he was, he was correct. I have no objection to laws that demand equal opportunity, opportunity, chance, competitive, fair ground. I support that sort of thing, and but not preferential treatment, and I can't see how you can have your cake and eat it too unless you're Bill Clinton. In other words, we shouldn't have quotas, we shouldn't have preferences, but we should have affirmative action. That's a ridiculous statement on the face of it. Affirmative action is quotas and preference, or it is nothing but two words: affirmative action, and means nothing. So yeah, you're darn right. I enjoyed hearing Charlie Wiggle; was very, very entertaining. There's simply no case there.
 
-We're going to break here at the bottom of the hour. I want one more call from a listener to KDXU in St. George, Utah, which slipped in as an affiliate, eight ninety on the dial, big signal, on the west of the Rockies line, one eight hundred six one eight eight two five five.
+We're going to break here at the bottom of the hour. I want one more call from a listener to KDXU in St. George, Utah, which slipped in as an affiliate, eight ninety on the dial, big signal, on the west of the Rockies line, 1-800-618-8255.
 
 [02:30:20] Art Bell:  
 Good morning, everybody. Open line on Screen Talk Radio. This is it from Breen Marie in San Francisco. For what it's worth, I can hear St. George here in San Francisco. Congratulations, and yes, I've been so angry I've lost complete control, only for a few seconds at a time. But there is a state of being that is blinding. Fortunately, most of us can avoid that frame of mind for long periods of time. Apparently, Susan Smith cannot. It really is a very interesting topic.
@@ -2065,7 +2064,7 @@ Oh, thank you. Glad I was able to get get through.
 Well, it's because I held this line open. So you're the last one who's made it through without competition from the rest of the West. But I wanted to celebrate, you know, the new station.
 
 [02:31:27] Caller 22:  
-huh. Okay. Well, you have a good a talk radio station going on. Your signal's loud and clear.
+Huh. Okay. Well, you have a good a talk radio station going on. Your signal's loud and clear.
 
 [02:31:36] Art Bell:  
 Oh, I'll bet it is. They're running ten thousand watts on eight ninety, and that that that gets around.
@@ -2141,7 +2140,7 @@ Yeah.
 Say, listen. I haven't heard you make mention of any title suggestions for your book. I mean,
 
 [02:35:52] Art Bell:  
-well, you know why? Because I don't want to get that started. Oh, I. I'll run one by you. All right. Okay. That I thought of. What do you think of The Art of Talk?
+Well, you know why? Because I don't want to get that started. Oh, I. I'll run one by you. All right. Okay. That I thought of. What do you think of The Art of Talk?
 
 [02:36:06] Caller 23:  
 That's great.
@@ -2163,7 +2162,7 @@ Hello.
 I've been trying to get a hold of you for two weeks. It's finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been
 
 [02:37:32] Art Bell:  
-well. It's like, see, now you started on the air, and and and you can't get it stopped.
+Well. It's like, see, now you started on the air, and and and you can't get it stopped.
 
 [02:37:36] Caller 24:  
 Inside, Inside the Bell.
@@ -2216,7 +2215,7 @@ So I called up to find out, you know, the price, and they said it was $29.95. Pl
 Of course, CDs though. You're buying CDs. CDs.
 
 [02:39:18] Caller 24:  
-yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the, pay the shipping and handling, for the, for the pair through off the special you're running, it costs more.
+Yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the, pay the shipping and handling, for the, for the pair through off the special you're running, it costs more.
 
 [02:39:34] Art Bell:  
 Well, that shouldn't be.
@@ -2257,13 +2256,13 @@ Sure. Where are you?
 Owensboro, Kentucky. Okay. The thing about it is that I had a problem with is when they had the videographer on there or the photographer on there,
 
 [02:40:33] Art Bell:  
-yes,
+Yes,
 
 [02:40:33] Caller 25:  
-shooting the camcorder,
+Shooting the camcorder,
 
 [02:40:35] Art Bell:  
-yes.
+Yes.
 
 [02:40:35] Caller 25:  
 That was pretty late in the afternoon, and wouldn't you think Dennis Fung had done been through there and everything? Just one thing to bring up to the viewers, and might want to think about it for today before they start watching it.
@@ -2322,13 +2321,13 @@ But while I watched it, it affected me, and it affected the way I think about Ko
 East of the Rockies, you're on the air. Hi,
 
 [02:44:57] Caller 27 (John):  
-hello, Art.
+Hello, Art.
 
 [02:44:58] Art Bell:  
 Hello,
 
 [02:44:59] Caller 27 (John):  
-hey, this Art?
+Hey, this Art?
 
 [02:45:00] Art Bell:  
 Yes, where where are you?
@@ -2429,7 +2428,7 @@ Yes.
 That businesses should be encouraged. They should have the spirit, and they should have the goals to do what is right, and that is to hire some minorities that are qualified, because otherwise, many minorities
 
 [02:47:21] Art Bell:  
-don't do it. You know, Doc. You know what that is? That's the, that's the thousand points of light.
+Don't do it. You know, Doc. You know what that is? That's the, that's the thousand points of light.
 
 [02:47:28] Caller 28 (Doctor Democrat):  
 Exactly.
@@ -2462,12 +2461,11 @@ Yes, sir.
 I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities? Burner
 
 [02:48:06] Unknown Speaker 17:  
-doll.
+Doll.
 
 [02:48:06] Art Bell:  
 That's not an issue, believe me.
 
-[02:48:08] Art Bell:  
 So you're saying they'll burn our cities?
 
 [02:48:10] Caller 28 (Doctor Democrat):  
@@ -2476,7 +2474,7 @@ Republicans are trying to divide us.
 [02:48:12] Art Bell:  
 All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, sir, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
 
-But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm I'm sorry, Doc. I I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
+But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
 
 East of the Rockies, you're on the air. Hello. Going once, going twice, going three times, gone like the wind. On the wild card line, you're on the air. Hi.
 
@@ -2514,7 +2512,7 @@ Well, it's somewhere between myth and truth. Maybe there's a germ of truth in it
 Uh-huh, and
 
 [02:50:15] Art Bell:  
-because I was doing talk radio the night it ran on AP, so I heard it. They claim they lowered this microphone down ground, the deepest hole ever drilled, and they heard all this screaming and yelping and human agony and misery and thousands of voices in agony, and that's what I know.
+Because I was doing talk radio the night it ran on AP, so I heard it. They claim they lowered this microphone down ground, the deepest hole ever drilled, and they heard all this screaming and yelping and human agony and misery and thousands of voices in agony, and that's what I know.
 
 [02:50:33] Caller 29 (Kathy):  
 Wow. Well, you don't know where the, where the hole was, where the place was?

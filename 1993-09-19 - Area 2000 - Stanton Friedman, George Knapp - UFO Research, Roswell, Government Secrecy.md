@@ -2,7 +2,6 @@
 **Date:** 1993-09-19  
 **Host:** Art Bell  
 **Guest:** Stanton Friedman  
-**Contributors:** George Knapp  
 **Topics:** UFO Research, Roswell, Government Secrecy  
 
 [00:00:00] Unknown Speaker 1:  
@@ -136,7 +135,6 @@ Great time zones.
 [00:14:38] Art Bell:  
 Yeah. Yeah. As a matter of fact, it's a better connection than I've had with some people a time zone or two away. So I'm thankful.
 
-[00:14:45] Art Bell:  
 And Mr. Friedman, I'm an extremely great collaborator with you. And of course, as you know, the station which we're broadcasting is very much adjacent to the site of Area 51, and there was a big deal with rumors, or I'm sure you well know the story, and George indicated the two of you had some disagreement on the credibility of the Roswell story. What are your comments?
 
 [00:15:11] Stanton Friedman:  
@@ -491,7 +489,6 @@ If you have a question for Mr. Friedman, here are the ways to contact us in the 
 
 The wildcard direct lines are area code 702-385-7214. And if you have never called the program at all, we have a first time caller line which is area code 702-385-7213 or a 7213. And we'll get to the phones in just a moment. Mr. Friedman, are you still there?
 
-[00:55:12] Art Bell:  
 Good. there are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
 
 [00:55:34] Stanton Friedman:  
@@ -1096,7 +1093,7 @@ Yeah, there's a strange situation in Ontario, Canada, where there were witnesses
 And the confusion is that you know the tape was sent anonymously, and the name guy's name used or person's name, I don't know, was man or woman, was Guardian, and so Unsolved Mysteries and one of the other news magazine sort of shows, showed the footage. I've talked to one of the major researchers, Dr. Bruce Maccabee, an optical physicist,
 
 [01:39:09] Art Bell:  
-and a guest on my show a couple of weeks ago.
+And a guest on my show a couple of weeks ago.
 
 [01:39:12] Stanton Friedman:  
 And I consider Bruce one of the top researchers in the world, frankly, and a man of complete integrity. He's very impressed with the footage and how difficult it would be to fake it. And nobody, I haven't heard anybody say that they were impressed with the Guardian material. So we've got this strange situation of interesting footage and lousy stories.

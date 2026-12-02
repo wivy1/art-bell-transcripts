@@ -595,7 +595,7 @@ Well, that's a tough one, but judging from the past, I would venture to guess th
 Right.
 
 [01:10:04] Chad Deetken:  
-whatever reason. I think there's going to be more of that. We're going to get more information, and we may hopefully get closer to what the purpose of these are and where they're coming from.
+Whatever reason. I think there's going to be more of that. We're going to get more information, and we may hopefully get closer to what the purpose of these are and where they're coming from.
 
 [01:10:16] Art Bell:  
 Well, perhaps you're right. Perhaps up until now it's been to get our attention, and maybe once our attention is fully focused, we'll begin to see some sort of message. Or, but documentably, you're suggesting every year we're getting more crop circles. That too is very interesting.
@@ -706,7 +706,6 @@ In the metropolitan area of Las Vegas, the number is 383-8255 or 8255. Toll free
 
 With all the long distance lines, please allow them to ring until they're answered. We'll come to you as soon as we can. If you're disconnected, pick it up and try again.
 
-[01:19:57] Art Bell:  
 Chad, are you there?
 
 [01:19:58] Chad Deetken:  
@@ -750,7 +749,7 @@ Well, it's difficult to deal with the unknown. First of all, we have literally s
 But I would just say again that since crop circles were known before 1970, the late 1970s, we have some cases, including in Canada. It's hard to imagine that this sort of technology, even if it exists today, which I highly doubt, and most of us doubt this, that it would have existed back then. And one might guess, though, that if it did exist,
 
 [01:22:57] Art Bell:  
-farmers' fields might be a pretty good place to test it.
+Farmers' fields might be a pretty good place to test it.
 
 [01:23:02] Chad Deetken:  
 Yes, they would, but why continue for 15, 20 years?
@@ -916,7 +915,7 @@ I think your best source would be Colin Andrews,
 Colin,
 
 [01:32:48] Chad Deetken:  
-who lives in Connecticut.
+Who lives in Connecticut.
 
 [01:32:50] Caller 4:  
 And you had said once before that there's been other studies on this. What actual messages have they come up with, or what sentences have they come up with? Because I've come up with at least one.

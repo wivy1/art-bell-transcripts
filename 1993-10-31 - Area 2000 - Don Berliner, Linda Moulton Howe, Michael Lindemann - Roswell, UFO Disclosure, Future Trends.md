@@ -213,7 +213,7 @@ Well, that's it. Short of say the president announcing something, Don, I've thou
 Right,
 
 [00:22:11] Art Bell:  
-which has a million theories, just like the UFO business does. If Don Berliner or anybody else came out with yet another, you would purported to be the truth, and you would have a film and you have trajectories showing how the bullet went and all the rest of it. It would be Don when all was said and done, still just one more theory thrown onto the pile, and even if it were the absolute truth, it would be lost in the shuffle.
+Which has a million theories, just like the UFO business does. If Don Berliner or anybody else came out with yet another, you would purported to be the truth, and you would have a film and you have trajectories showing how the bullet went and all the rest of it. It would be Don when all was said and done, still just one more theory thrown onto the pile, and even if it were the absolute truth, it would be lost in the shuffle.
 
 [00:22:39] Michael Lindemann:  
 It could be lost in the shuffle. That is correct. Obviously, if it came from the lips of the president or secretary of defense or somebody like that,
@@ -463,7 +463,7 @@ I don't know how we would make one of those, frankly. But just because I don't k
 Right,
 
 [00:45:36] Don Berliner:  
-and is twenty-five, twenty-eight year old technology, and Lockheed's stealth fighter. which has been around for quite a few years, so we have to have more advanced types of aircraft. And who knows what we've learned in the past couple of decades that has been kept secret.
+And is twenty-five, twenty-eight year old technology, and Lockheed's stealth fighter. which has been around for quite a few years, so we have to have more advanced types of aircraft. And who knows what we've learned in the past couple of decades that has been kept secret.
 
 [00:46:02] Art Bell:  
 Well, is it your view that we are privy to some alien technology?
@@ -799,7 +799,7 @@ Well, I won't go that far. You go much more than a hundred years back, and it's 
 But certainly, starting with the 1897 airship wave, which was from coast to coast, something was going on-something as yet unexplained-
 
 [01:10:42] Art Bell:  
-an intriguing area of study.
+An intriguing area of study.
 
 [01:10:44] Don Berliner:  
 Oh, yeah, intriguing.
@@ -1161,10 +1161,10 @@ I won't get into religious matters. They're too sticky, and so
 Well
 
 [01:32:55] Don Berliner:  
-people are welcome to interpret religious writings as they wish.
+People are welcome to interpret religious writings as they wish.
 
 [01:33:03] Art Bell:  
-would it be your view? A lot of people suggest that the aliens, in effect, are our creators. Would you lean toward that view?
+Would it be your view? A lot of people suggest that the aliens, in effect, are our creators. Would you lean toward that view?
 
 [01:33:14] Don Berliner:  
 No, it's certainly a possibility, but again, where's the evidence of it? They don't look all that much like us, and there are general similarities. Yeah.

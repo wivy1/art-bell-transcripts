@@ -2,7 +2,6 @@
 **Date:** 1994-07-31  
 **Host:** Art Bell  
 **Guest:** Linda Moulton Howe  
-**Contributor:** Eli Hronich (recorded interviewee)  
 **Topics:** Cattle Mutilations, Crop Circles, UFO Reports  
 
 [00:00:02] Unknown Speaker 1:  
@@ -33,7 +32,6 @@ Now, I'm going to request you to do that. Tell us who you are and why you're doi
 [00:02:10] Linda Moulton Howe:  
 All right.
 
-[00:02:10] Linda Moulton Howe:  
 Well, my- I guess my journey into all of these unexplained phenomena began back in 1979. I was director of special projects at the CBS affiliate in Denver. Had been a television producer for ten years by then, having graduated from Stanford University with a master's degree in communications, in which I did my master's film on both science and medical projects at Stanford University, and went on in my television career to do live studio programs, documentaries, and news reports about science, medicine, and the environment.
 
 And that's what led me in the fall of 1979 to start investigating the strange bloodless deaths of animals, especially cattle, throughout the United States, Canada, and other parts of the world, all found with essentially the same parts taken: an ear missing, an eye taken, the jawbone stripped. Sometimes the teeth and jawbone removed in very smooth oval cuts. The genitals removed in male or female, almost 100 percent of the time, and the rectums poured out. And sometimes even the tails of these animals removed in a vertical smooth cut at the base of the spine. And in many of the cases, probably another majority excision was the removal of tongues in a very smooth vertical cut deep within the throat of an animal, something that predators do not do. And all of this added up together to a mystery that seemed to have something to do with a contamination, perhaps in the environment.
@@ -74,7 +72,6 @@ Sure.
 [00:12:06] Linda Moulton Howe:  
 And he had several large cartons, cartons with full file folders on the floor of his office. Every one of them was a mutilation report. They- out of all of those reports, they had only tried to get tissue from 19 animals - there were hundreds of files - 19 animals to the Colorado State University pathology lab up there for any kind of necropsy or tissue analysis. And out of those 19, I believe over half were- the official word on the report was "cut with a sharp instrument."
 
-[00:12:52] Linda Moulton Howe:  
 There was no other delineation on those reports back then. That was in the '70s.
 
 [00:12:56] Art Bell:  
@@ -161,7 +158,7 @@ All those [unclear: bastards] were all exactly the same. They had- anus was scor
 So, so when you
 
 [00:22:54] Linda Moulton Howe:  
-come upon one of these animals now, after these eleven, like you said today, when you see one, you know what you're looking at. What do you say to people who argue it must be predator?
+Come upon one of these animals now, after these eleven, like you said today, when you see one, you know what you're looking at. What do you say to people who argue it must be predator?
 
 [00:23:08] Eli Hronich:  
 I don't argue with them. You know, you have to see to believe it. I guess I don't- you know, I've seen a- I've been in this business all my life. I'm 45 years old, and I know what a critter looks like when he dies from natural causes, lightning or whatever. And the first thing you see is they peck the eye out, and there's blood all over their face, and their tongue's usually hanging out, and maybe the birds might peck on it or something, but it's not cut off down at the larynx.
@@ -254,7 +251,7 @@ Isn't that something? I guess animals have senses and so forth that we, we're no
 Well, maybe. I- and
 
 [00:29:54] Linda Moulton Howe:  
-if there is any scientist listening to our program who has any ideas about how we could further investigate some aspects like this one, "Why would predators not touch an animal?" I am certainly happy to hear from anyone because that's what we're trying to do.
+If there is any scientist listening to our program who has any ideas about how we could further investigate some aspects like this one, "Why would predators not touch an animal?" I am certainly happy to hear from anyone because that's what we're trying to do.
 
 We've had resistance in the past to any kind of scientific investigation because professionals did not want to get involved, afraid that their reputations would be damaged. Now I think there's too much history on this, and there are too many files, and there's too much evidence, and I am beginning to see more and more interest by professionals. So anyone listening who has any idea how- what more we can do, please get in touch with me. And this might be a good point, Art, to give my address.
 
@@ -323,10 +320,7 @@ Right.
 When is the day going to come, and how's it going to happen that we'll finally be able to identify what's going on here?
 
 [00:39:01] Linda Moulton Howe:  
-Oh,
-
-[00:39:01] Linda Moulton Howe:  
-I wish I knew, and wish that it would happen sooner or later, because I really do feel that we are on the brink of a revolution, as we've discussed sometimes in the past on Dreamland, that the revolution involves simply accepting the fact that we're not alone in the universe, and believe it or not, even though the listeners to Dreamland may not feel that that is a major step forward, the truth is that over 90% of the planet is really not paying attention to much of this.
+Oh, I wish I knew, and wish that it would happen sooner or later, because I really do feel that we are on the brink of a revolution, as we've discussed sometimes in the past on Dreamland, that the revolution involves simply accepting the fact that we're not alone in the universe, and believe it or not, even though the listeners to Dreamland may not feel that that is a major step forward, the truth is that over 90% of the planet is really not paying attention to much of this.
 
 [00:39:36] Art Bell:  
 That's right.
@@ -414,7 +408,7 @@ Yes, and they should be back Tuesday, and then they'll be out to you and to Mr. 
 Wonderful. That's
 
 [00:47:31] Linda Moulton Howe:  
-great. And is this a story that, depending upon how everything looks in the further discussion, we might be able to report some excerpts from it on the air later on?
+Great. And is this a story that, depending upon how everything looks in the further discussion, we might be able to report some excerpts from it on the air later on?
 
 [00:47:41] Caller 1 (Denise):  
 That will be fine.
@@ -558,7 +552,7 @@ All right, Linda Moulton Howe, hold it right there. We're at the bottom of the h
 Kingdom of Nye,
 
 [01:01:51] Ross Mitchell:  
-we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702, 727-1222, 702-727-1222, or the wild card line at area code 702, 727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+We continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702, 727-1222, 702-727-1222, or the wild card line at area code 702, 727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:02:21] Art Bell:  
 Now again, here I am. My guest is Linda Moulton Howe. Back to her in just a moment.
@@ -617,7 +611,7 @@ Still, wouldn't it be strange, Linda, if in the end all of this circled back to 
 Right. It would be very ironic if, in the end-
 
 [01:07:30] Linda Moulton Howe:  
-of concern, both by ETs and humans.
+Of concern, both by ETs and humans.
 
 [01:07:33] Art Bell:  
 Yes, it would be. All right, first-time caller line. You're on the air with Linda Moulton Howe. Hi, where are you calling from, please?
@@ -773,7 +767,7 @@ I do believe in Jesus Christ, and I think that it's all tied in. I believe that 
 Right.
 
 [01:16:14] Caller 7 (Martin):  
-give you a call, but-
+Give you a call, but-
 
 [01:16:15] Linda Moulton Howe:  
 Yeah, yeah, you call me. Yeah, call me or write me, and I'll make a point here because Art and Dreamland listeners know that I played an interview excerpt. I think it was in April. In fact, I know it was April, from a conversation that I did with Robert Emenegger, who was the author of UFOs, Past, Present, and Future in 1974, and was involved with that documentary production with Allan Sandler.
@@ -917,7 +911,7 @@ I think this caller falls in that kind of a category because when you do deal wi
 That's right.
 
 [01:28:14] Linda Moulton Howe:  
-or the physical impacts in some of the abduction cases, not all. Physical traces in backyards as well as cereal crop fields. There's much that is measured, is analyzed, can be picked up and handled in a lab, and that's what I and a few others have been trying to do.
+Or the physical impacts in some of the abduction cases, not all. Physical traces in backyards as well as cereal crop fields. There's much that is measured, is analyzed, can be picked up and handled in a lab, and that's what I and a few others have been trying to do.
 
 So when people get so enraged when we are talking about evidence, it suggests to me that when you're actually facing harder facts and not speculation, that some people become more upset because it's harder to deny.
 

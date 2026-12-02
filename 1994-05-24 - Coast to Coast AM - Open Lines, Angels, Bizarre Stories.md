@@ -88,7 +88,7 @@ Nothing.
 No, you're not going to
 
 [00:22:34] Caller 1:  
-that. The mark will be so close on your right hand or forehead.
+That. The mark will be so close on your right hand or forehead.
 
 [00:22:37] Art Bell:  
 Mm-hmm.
@@ -187,7 +187,7 @@ It was a guy angel.
 Yeah, held my head in his lap and was singing. And then the ambulances got there, and he just kind of he was gone. Anyhow, later I asked my father about him, and he you know he said what man. But
 
 [00:26:14] Art Bell:  
-well, I'll ask you what all the critics ask: Is it possible that you were under a stressful condition, hallucinating?
+Well, I'll ask you what all the critics ask: Is it possible that you were under a stressful condition, hallucinating?
 
 [00:26:23] Caller 2:  
 I really-it was just too real.
@@ -214,7 +214,7 @@ Yeah.
 But it just-it seems like there's too many stories.
 
 [00:27:00] Caller 2:  
-That's it, and you know, that that's that's exactly my point. I mean, I can see the skeptic's point of view, but you know, until you've experienced it, it's it's just it's it's too real, and you know, too many people experience the same kinds of feelings. You know what I'm saying? It's almost like with the UFOs and aliens. You know, all these people that describe the exact same thing that they've never met. You know, it's kind of almost like the same scenario.
+That's it, and you know, that that's that's exactly my point. I mean, I can see the skeptic's point of view, but you know, until you've experienced it, it's just it's too real, and you know, too many people experience the same kinds of feelings. You know what I'm saying? It's almost like with the UFOs and aliens. You know, all these people that describe the exact same thing that they've never met. You know, it's kind of almost like the same scenario.
 
 [00:27:25] Art Bell:  
 I appreciate your call, sir.
@@ -228,7 +228,7 @@ Take care. Well, there you have it. There's the story about an angel. Now, what 
 There was a story also on the program last night about a little little girl, little girl who was dying of cancer, and she'd gone through the usual chemotherapy, I'm sure, and radiation therapy, and you know the god awful stuff they put you through, and her body was wrecked, and she was in the process of dying, and everybody knew it, and she was visited by a series of angels, a whole series of angels, and the angels took her to heaven, and showed her what it was going to be like, and then finally one angel came, which assisted her. She said, or was going to, or I guess did assist her in dying. and so do you believe in all that stuff, or is it the concoction of a mind facing something that is so fearful, so unknown, that the mind itself, the id, concocts a story that it will be comfortable with? What do you think the truth is? On the wild card line, you're on the air. Good morning.
 
 [00:29:11] Caller 3:  
-hello.
+Hello.
 
 [00:29:11] Art Bell:  
 Hi.
@@ -408,7 +408,7 @@ Well, illegal immigration, it does hurt the country.
 Yes,
 
 [00:34:43] Caller 4:  
-but that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, " Those who trade rights for security, neither ask nor deserve either of them."
+But that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, " Those who trade rights for security, neither ask nor deserve either of them."
 
 [00:35:01] Art Bell:  
 Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating the government period would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about three billion dollars a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
@@ -491,10 +491,10 @@ Salem, Oregon. Well, I really appreciate your call and your point of view, and I
 Well, you can know that you're right too because that tingling that went up and down your spine-
 
 [00:38:56] Art Bell:  
-yes
+Yes
 
 [00:38:56] Caller 5:  
-that's the ringing the bell of truth in your heart.
+That's the ringing the bell of truth in your heart.
 
 [00:39:00] Art Bell:  
 Well, well, maybe. Maybe I'm not sure about that. All right, thank you very much for the call. I'm not sure about that because I've had similar tinglings when I've seen ghost stories. It is a kind of a thing that occurs in me when, to use the street jargon, I'm kind of freaked out a little bit, and it's the familiar tingle of the unknown mixed with a little bit of fear and a lot of other things. So I'm not sure that I agree, and like so many things in my life, I don't know, and so I can't say for sure. I hope that it is true. I hope that I hope there are angels,And I suspect there may be, but I'm not positive. But then I guess that's what it's all about, and that's why we investigate areas like this. And that, by the way, is what Dreamland on Sunday evenings is all about. We'll be back.
@@ -613,7 +613,7 @@ I really believe the last lady that you just talked to, she spoke about that the
 Right,
 
 [00:50:27] Caller 7 (Jerry):  
-and I kind of sort of believe along that line that the God, I believe in God, believe in pretty fundamental Bible believing, believe that God created the angels and below him and man's created below the angels, and that we are spiritual beings with a body and.
+And I kind of sort of believe along that line that the God, I believe in God, believe in pretty fundamental Bible believing, believe that God created the angels and below him and man's created below the angels, and that we are spiritual beings with a body and.
 
 [00:50:49] Art Bell:  
 But angels are not the departed.
@@ -628,7 +628,7 @@ Right.
 They are. It's kind of like their. I believe that their spirits are immortal, as are ours,
 
 [00:51:02] Art Bell:  
-and yet, sir, a lot of the angels that appear to people come as visions of the departed relatives and so forth.
+And yet, sir, a lot of the angels that appear to people come as visions of the departed relatives and so forth.
 
 [00:51:10] Caller 7 (Jerry):  
 Yeah, and there's there's a lot of it to me that is a mystery, as it is with you.
@@ -637,7 +637,7 @@ Yeah, and there's there's a lot of it to me that is a mystery, as it is with you
 Yes,
 
 [00:51:16] Caller 7 (Jerry):  
-but at the same time, I really believe, from just my own digging through the Bible, that there's a there's two forces out there. If you believe like I do, and I'm a real believer in the whole conspiracy theory that there is there's a battle going on out there, and the Bible says that that it's a spiritual battle. It's not something that's fought in with our flesh and bones, but it's a spiritual thing that's going on.
+But at the same time, I really believe, from just my own digging through the Bible, that there's a there's two forces out there. If you believe like I do, and I'm a real believer in the whole conspiracy theory that there is there's a battle going on out there, and the Bible says that that it's a spiritual battle. It's not something that's fought in with our flesh and bones, but it's a spiritual thing that's going on.
 
 [00:51:48] Art Bell:  
 Well, I do think that the lady who said that we are much more spiritual than we imagine or know, I think she's right.
@@ -829,7 +829,7 @@ Oh, you turned her in.
 Yeah,
 
 [01:00:33] Art Bell:  
-vengeance is mine, saith the caller. I've got to run. Thank you, sir. Coming up on the bottom of the hour.
+Vengeance is mine, saith the caller. I've got to run. Thank you, sir. Coming up on the bottom of the hour.
 
 [01:01:16] Art Bell:  
 Welcome back to the best talk radio in the nighttime. Couple of faxes, both of them good. Listen to this from Joe at KCMO. Unbelievable. That's Kansas City, Art. Sci-fi virus. CNN today carried a story of a sci-fi like E. coli virus that killed six people in, I believe, Scotland. Death within 24 hours of contraction. It liquidates one inch of muscle or fat per hour. They have been amputating limbs in a futile attempt to stop it. This is even more eerie to me than an atomic war. Is it possible this is ecologically produced or released by accident from one of these experimental labs that really don't exist?
@@ -969,13 +969,13 @@ It's extremely dangerous, and you have you have some fringes out here that want 
 All right,
 
 [01:08:49] Caller 11:  
-and you know, go off the deep end, arresting people or putting them on trial when they have no authority to do this.
+And you know, go off the deep end, arresting people or putting them on trial when they have no authority to do this.
 
 [01:08:55] Art Bell:  
 Right,
 
 [01:08:56] Caller 11:  
-and it's kind of scary. You know, it's it's getting real scary, and you hear more and more people taking up this thought.
+And it's kind of scary. You know, it's getting real scary, and you hear more and more people taking up this thought.
 
 [01:09:03] Art Bell:  
 And everybody who would who would fight our government one way or the other, and the government-in other words, every side in in what would amount to a war-would claim they're doing it for the Constitution.
@@ -1020,10 +1020,10 @@ I actually, I was the guy I think who brought it up. Are you? Or in other words,
 Yeah, I think we are. I think I think all the major religions, if you study religion at all, teach that you know Hinduism talks about the Kali Yuga. We're in the dark age right now. Christianity talks about you know the end end of the world. You know, as far as the
 
 [01:10:44] Art Bell:  
-yes,
+Yes,
 
 [01:10:45] Caller 12 (Bryce):  
-and Buddhism has the same kind of things, and American Indians have the same kind of things. I think you know all all the traditional religions point to that that kind of de evolution. I don't think evolution's ever been proven. The one thing that people people seem to be getting into. Well, the one guy that wrote the book Genesis Revisited.
+And Buddhism has the same kind of things, and American Indians have the same kind of things. I think you know all all the traditional religions point to that that kind of de evolution. I don't think evolution's ever been proven. The one thing that people people seem to be getting into. Well, the one guy that wrote the book Genesis Revisited.
 
 [01:11:09] Art Bell:  
 Well, that's kind of depressing. I mean, we're getting dumber. We're getting less civilized. We're getting less, and that's that's depressing.
@@ -1044,7 +1044,7 @@ Didn't have the feel of handwork, good, solid American product.
 Not even Americans, so much as human, you know, as human spirit behind it. And it's quantity versus quality, you know. And
 
 [01:12:21] Art Bell:  
-well, I tell you, sir, it is. It is. I say to you, it is depressing.
+Well, I tell you, sir, it is. It is. I say to you, it is depressing.
 
 [01:12:25] Caller 12 (Bryce):  
 Well, all this talk about, you know, beings from other planets and yes, and all this other stuff about Sumerians and we're genetically encoded and all this stuff.
@@ -1110,10 +1110,10 @@ Bye bye. There are some days when I believe that But everything can be pulled ou
 I have another news flash for you. Since you've been talking about rotten flesh all night,
 
 [01:16:25] Art Bell:  
-yeah,
+Yeah,
 
 [01:16:26] Caller 14:  
-yeah, I was the one that called you up and brought it to your attention. This is Reno Koh.
+Yeah, I was the one that called you up and brought it to your attention. This is Reno Koh.
 
 [01:16:33] Art Bell:  
 Yes, ma'am.
@@ -1143,7 +1143,7 @@ Nathaniel Urshan. He's the general superintendent of the United Pentecostal Chur
 Well, that's a remarkable story.
 
 [01:19:18] Caller 14:  
-And it's it's true, if you want to believe it or not. But I just wanted to let you know.
+And it's true, if you want to believe it or not. But I just wanted to let you know.
 
 [01:19:24] Art Bell:  
 Well, I appreciate the story. It's interesting. Thank you.
@@ -1191,22 +1191,22 @@ Called you to give you some information. This comes from some guy running named 
 Figures. Yeah,
 
 [01:21:08] Caller 15:  
-also I was going to tell you Art I really do disagree with you about what happened to Beckman I mean that's outrageous that he didn't get his day in court after eighteen years
+Also I was going to tell you Art I really do disagree with you about what happened to Beckman I mean that's outrageous that he didn't get his day in court after eighteen years
 
 [01:21:18] Art Bell:  
-well he may yet get his day in court
+Well he may yet get his day in court
 
 [01:21:20] Caller 15:  
 I know and I'm hoping big time I'm praying for the guy I mean this you know the Seventh Amendment guarantees everyone in this country the right on a civil suit of over twenty dollars the right to a jury trial and he was never given that
 
 [01:21:34] Art Bell:  
-oh I certainly agree with that aspect
+Oh I certainly agree with that aspect
 
 [01:21:36] Caller 15:  
 But he still got title to that property
 
 [01:21:40] Art Bell:  
-well I don't know about that they they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
+Well I don't know about that they they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
 
 [01:21:48] Caller 15:  
 Ah, boy! I tell you, I hope so, and I hope he he gets triple damages for what they've done to him.
@@ -1303,7 +1303,7 @@ Well, I agree with that. It works both ways. I think they're going to use it aga
 But you know,
 
 [01:31:21] Caller 16 (Dave):  
-they're doing some good and they're doing some bad.
+They're doing some good and they're doing some bad.
 
 [01:31:22] Art Bell:  
 Somehow, I guess. Yeah, but what I'm saying is, the some of the community blows this all up out of proportion, and pretty soon we we have the police knocking on people's doors randomly, asking to search and then threatening if they don't get it. Now that would be horrible.
@@ -1383,16 +1383,16 @@ I believe that he's come up with this based on calculations with regard to refle
 Well, no, I I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the the moon explorations,
 
 [01:34:58] Art Bell:  
-yes,
+Yes,
 
 [01:34:59] Caller 17 (Greg):  
-with the the Apollos and whatnot,
+With the the Apollos and whatnot,
 
 [01:35:02] Art Bell:  
-yes,
+Yes,
 
 [01:35:03] Caller 17 (Greg):  
-he was saying with a home computer where you can enhance the picture, you will see these things clearly. And what he said led him there was the
+He was saying with a home computer where you can enhance the picture, you will see these things clearly. And what he said led him there was the
 
 [01:35:13] Art Bell:  
 Clementine pictures.
@@ -1410,16 +1410,16 @@ Right.
 And he used those same calculations on the pictures on the moon. So it's going to be very interesting to see what he actually has.
 
 [01:35:44] Caller 17 (Greg):  
-Oh, I'm looking forward to hearing everything he's got. In fact, listening to your show has put so many of your guests on my must-read list, and I'm actually going through that book he wrote about Mars right now, and it's it's absolutely fascinating. Another point was it's on the side of the moon that is always facing us because technically there is no dark side because it's like every two weeks that side of the moon will be illuminated but there's basically one side that is always away from us
+Oh, I'm looking forward to hearing everything he's got. In fact, listening to your show has put so many of your guests on my must-read list, and I'm actually going through that book he wrote about Mars right now, and it's absolutely fascinating. Another point was it's on the side of the moon that is always facing us because technically there is no dark side because it's like every two weeks that side of the moon will be illuminated but there's basically one side that is always away from us
 
 [01:36:15] Art Bell:  
-right
+Right
 
 [01:36:16] Caller 17 (Greg):  
 And he says this city is is like smack dab in the middle like where you'd want it to be to look straight down on us
 
 [01:36:22] Art Bell:  
-all right well we'll we'll all know soon thank you very much for the call and we'll be back in flash.On the wild card line, you're on the air. Hello.
+All right well we'll we'll all know soon thank you very much for the call and we'll be back in flash.On the wild card line, you're on the air. Hello.
 
 [01:36:50] Caller 18 (Bob):  
 Good morning, Art. This is Bob from Sacramento.
@@ -1455,7 +1455,7 @@ Did he?
 Yeah, and this guy has all kind of all. He's quoting a lot of people, and he's here. There's a lot of books out there with.
 
 [01:37:38] Art Bell:  
-Well, I'm I'm sure that Haiti is a drop-off point, a a transshipment point for cocaine. I I doubt there's any. I I don't argue that with you.
+Well, I'm sure that Haiti is a drop-off point, a a transshipment point for cocaine. I I doubt there's any. I I don't argue that with you.
 
 [01:37:48] Caller 18 (Bob):  
 He he said there's a ton of cocaine coming into America, every month.
@@ -1494,7 +1494,7 @@ Well, if anything happens in Haiti, it will be a one-day thing like Grenada.
 Well, I
 
 [01:38:33] Caller 18 (Bob):  
-it'll be for show only.
+It'll be for show only.
 
 [01:38:34] Art Bell:  
 It better be. It better be a one-day thing. That's what I would say.
@@ -1569,7 +1569,7 @@ Well, not if you allow them in. In other words, it seems reasonable to me. The p
 Well, in that yes, in that case, I can see that is reasonable. But
 
 [01:42:33] Art Bell:  
-well, that is what they're doing.
+Well, that is what they're doing.
 
 [01:42:34] Caller 20 (Craig):  
 The people are saying no, and and then if the parents are saying no, and then they're saying they're going to put them on a list. That that seems unreasonable to me.
@@ -1646,7 +1646,7 @@ Yes.
 And and you know, to speak of him not as a talk show host but just as a person,
 
 [01:45:48] Art Bell:  
-right?
+Right?
 
 [01:45:49] Caller 21 (Tony):  
 I have done volunteer work for him and have met him personally on a couple of occasions. I think that he he probably fits a description which is socially liberal but fiscally conservative. For example, his idea of the flat tax.
@@ -1664,10 +1664,10 @@ It is. It really is, and I've I've been a fan of it for a long, long time.
 Yeah. So that that's what I would define a new temper.
 
 [01:46:12] Art Bell:  
-I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I I guess even politically, I'm fairly conservative, but but not far right wing by a long shot.
+I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but but not far right wing by a long shot.
 
 [01:46:27] Caller 21 (Tony):  
-Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.
+Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.
 
 [01:46:45] Art Bell:  
 Yeah, that's I think that's really stupid. We're going to just ruin another economy that's teetering anyway. If we're going to do this, and we might as well do it. And if we're going to do it, we ought to do it with enough force to do it without getting a lot of people hurt and get it done quickly. Having said that, I'm not in favor of doing it.
@@ -1699,85 +1699,85 @@ Okay.
 [01:47:49] Art Bell:  
 Thanks. Bye. So I'm not sure what that means. Maybe it means that people in the middle have a lot in common. I don't know. On the wild card line, you're on the air. Hello.
 
-[01:48:00] Caller 22 (Charlie Liberal):  
+[01:48:00] Caller 22 (Charlie):  
 Ah, this is Charlie Liberal in California.
 
 [01:48:03] Art Bell:  
 Yes.
 
-[01:48:04] Caller 22 (Charlie Liberal):  
-first of all, if you any guy that agrees with everything you say is not a new Democrat. You might be a new Neanderthal, but he's definitely not a new Democrat. There is a difference between Democrat and Republican.
+[01:48:04] Caller 22 (Charlie):  
+First of all, if you any guy that agrees with everything you say is not a new Democrat. You might be a new Neanderthal, but he's definitely not a new Democrat. There is a difference between Democrat and Republican.
 
 [01:48:16] Art Bell:  
 Ah, in your ear, Charlie.
 
-[01:48:18] Caller 22 (Charlie Liberal):  
+[01:48:18] Caller 22 (Charlie):  
 Democrats support the the middle class and social and social involvement of the government. Republicans don't because they're selfish. And if you you know, I mean, obviously this guy's a right winger trying to pretend to be a Democrat.
 
 [01:48:30] Art Bell:  
-I'm I'm not I'm not Charlie Charlie I'm I'm not selfish.
+I'm not I'm not Charlie Charlie I'm not selfish.
 
-[01:48:34] Caller 22 (Charlie Liberal):  
+[01:48:34] Caller 22 (Charlie):  
 Well, I mean, I mean, you personally might not be, but I mean, let's face it, the policy of the Republicans is selfish.
 
 [01:48:40] Art Bell:  
 No, it's not.
 
-[01:48:41] Caller 22 (Charlie Liberal):  
+[01:48:41] Caller 22 (Charlie):  
 Well, we obviously disagree on that. Just like you, just just like you say, our our policies are socialist.
 
 [01:48:46] Art Bell:  
 Well, you call you call names. Well, let me hear you document it. What is selfish about conservative ideology?
 
-[01:48:52] Caller 22 (Charlie Liberal):  
+[01:48:52] Caller 22 (Charlie):  
 Oh no! Oh, not supporting med a health care for working people who don't have it. Not supporting expanding welfare training. We could go on and on and on for days on that.
 
 [01:49:05] Art Bell:  
 Well, we could, but I I I would say that conservatives are merely not stupid.
 
-[01:49:10] Caller 22 (Charlie Liberal):  
+[01:49:10] Caller 22 (Charlie):  
 No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
 
 [01:49:25] Art Bell:  
 St Louis.
 
-[01:49:26] Caller 22 (Charlie Liberal):  
+[01:49:26] Caller 22 (Charlie):  
 But I honestly don't believe that it's gone far enough, which is what the problem is. When you get situations like that, people are afraid to go out of their houses. You've got people shooting randomly. As far as I'm concerned, they live in a state of siege. And when you live in a state of siege, I believe that it has to be rectified by any means necessary. And by any means necessary means just that.
 
 [01:49:50] Art Bell:  
 Well, isn't that like saying the end justifies the means, Charlie?
 
-[01:49:53] Caller 22 (Charlie Liberal):  
+[01:49:53] Caller 22 (Charlie):  
 In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house six o'clock in the in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:50:06] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means, because the means is anti-communist.
 
-[01:50:22] Caller 22 (Charlie Liberal):  
+[01:50:22] Caller 22 (Charlie):  
 Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the the gun owners. Excuse me, gun nuts.
 
 [01:50:45] Art Bell:  
 So, if that means a virtual police state, case raw.
 
-[01:50:48] Caller 22 (Charlie Liberal):  
+[01:50:48] Caller 22 (Charlie):  
 I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Jennifer. You might not know this, but Gennifer Flowers came out with some some tapes that she's selling for twenty bucks, and
 
 [01:51:03] Art Bell:  
-you mean conversations with the guy who sounds just like Bill Clinton?
+You mean conversations with the guy who sounds just like Bill Clinton?
 
-[01:51:06] Caller 22 (Charlie Liberal):  
+[01:51:06] Caller 22 (Charlie):  
 Yeah, right. But any anyway, let me just let me just say that, and it's kind of familiar because you know I I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
 
 [01:51:37] Art Bell:  
 Oh well, then you mean that you buy into all Jennifer Flowers' story then?
 
-[01:51:43] Caller 22 (Charlie Liberal):  
+[01:51:43] Caller 22 (Charlie):  
 Well, some of it, but like I said, there's a rumor out. Jennifer Flowers apparently is.
 
 [01:51:48] Art Bell:  
 Well, then we have a real problem. Which girlfriend do we believe?
 
-[01:51:52] Caller 22 (Charlie Liberal):  
+[01:51:52] Caller 22 (Charlie):  
 Well, Gennifer Flowers apparently getting some. She's going to get some females together. They're going to go down to Washington with arms, and they're going to take some people hostage.
 
 [01:52:01] Art Bell:  
@@ -1986,13 +1986,13 @@ Yeah.
 Well, you're doing that sort of. I mean, you'd have a nice, clear. Well, okay. As
 
 [01:58:13] Caller 25 (Ron):  
-they come in clear.
+They come in clear.
 
 [01:58:15] Art Bell:  
 As you will,
 
 [01:58:16] Caller 25 (Ron):  
-but they keep going on with this hot talk, KVI hot talk.
+But they keep going on with this hot talk, KVI hot talk.
 
 [01:58:20] Art Bell:  
 Well, so it is hot talk.
@@ -2001,7 +2001,7 @@ Well, so it is hot talk.
 Like they're the greatest thing in the world, and I just kind of
 
 [01:58:23] Art Bell:  
-they are.
+They are.
 
 [01:58:24] Caller 25 (Ron):  
 Get it to me.
@@ -2031,10 +2031,10 @@ Yes, I'm glad you enjoyed it.
 And because I'm a Betty Eadie fan, oh
 
 [01:58:51] Art Bell:  
-yeah, yeah, you're not going to want to miss the one. Well, really, anything I've got coming up. You know, I've got Preston Nichols coming up on Friday night, Saturday morning,
+Yeah, yeah, you're not going to want to miss the one. Well, really, anything I've got coming up. You know, I've got Preston Nichols coming up on Friday night, Saturday morning,
 
 [01:58:59] Caller 25 (Ron):  
-and you've been talking about him for quite a while now.
+And you've been talking about him for quite a while now.
 
 [01:59:01] Art Bell:  
 That's right. And Tom Van Flandern this coming Sunday. He wrote Dark Matter and Missing Planets. He is a astronomer.
@@ -2067,7 +2067,7 @@ Well, or the other way around. If if they disagree with you violently, political
 Because I don't agree with absolutely everything you say,
 
 [02:00:04] Art Bell:  
-right?
+Right?
 
 [02:00:05] Caller 25 (Ron):  
 But a lot of it. But I wanted to comment on that program on Dateline NBC tonight. I've read a lot of these type of books and and and listened to a lot of different Laura Lee show and your show and Dreamland et cetera, and heard a lot of different you know discussions on this. It was it was very good. I thought it was well done. Patty Duke was a great host for that. She you know she brought a level of sincerity across. One thing that upsets me though is it seems so unfair. Now doesn't it seem to you a little bit that God is a little bit politically incorrect?
@@ -2126,7 +2126,7 @@ Yeah, but for some reason, I can't get my conscious mind to accept that, even th
 Well, I'm with you, and if I
 
 [02:02:16] Caller 25 (Ron):  
-entertain it as a theory, and you know, I can say, okay, that's a possibility, but I still can't get my conscious mind to say, okay.
+Entertain it as a theory, and you know, I can say, okay, that's a possibility, but I still can't get my conscious mind to say, okay.
 
 [02:02:22] Art Bell:  
 And I wouldn't, I wouldn't, if I were you, if I were in your wheelchair, so to speak, I'd, I'd be fighting right to the end, trying to do something about it.
@@ -2285,7 +2285,7 @@ Yes.
 That right away Linda would not. I mean, she she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bill Gates, who is, I guess, applauded her work. But whenever he. Yeah,
 
 [02:13:30] Art Bell:  
-they've had a feud going for a while now.
+They've had a feud going for a while now.
 
 [02:13:32] Caller 27:  
 I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of a work, not necessarily antagonistic towards her her perspective. But
@@ -2297,7 +2297,7 @@ Well, yes, I've had a number of people on in that category. Quite a number, actu
 I see. Is there anybody particular names that come to mind? Anybody that
 
 [02:13:59] Art Bell:  
-well, yeah, sure. There was the talk host down in Dallas that I had on not long ago. He was on for several hours, and you know,
+Well, yeah, sure. There was the talk host down in Dallas that I had on not long ago. He was on for several hours, and you know,
 
 [02:14:12] Caller 27:  
 I think I caught the tail end of that show.
@@ -2364,7 +2364,7 @@ That's very true. And if you have that problem, then maybe you should shut your 
 Yeah, basically, I agree with that.
 
 [02:17:59] Caller 28:  
-and also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the the bottom line or the the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
+And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the the bottom line or the the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
 
 [02:18:21] Art Bell:  
 Well, I I don't concede that our agreement in those areas makes me one. I I rather would like to believe it makes him a conservative.
@@ -2564,7 +2564,7 @@ C. Crane.
 Five seven one one five seven. Okay, KFI
 
 [02:27:19] Art Bell:  
-now. KVI. Okay, KVI.
+Now. KVI. Okay, KVI.
 
 [02:27:21] Caller 30:  
 Okay.
@@ -2616,10 +2616,10 @@ We may, you may, yes.
 Yes, sir. Now, when Mister Reagan, let me start with him when he was elected elected the governor of California. One of the first things that that gentleman did that affected my children,
 
 [02:29:28] Art Bell:  
-yes,
+Yes,
 
 [02:29:29] Caller 30:  
-that affected anybody's children, he cut funds for children in schools.
+That affected anybody's children, he cut funds for children in schools.
 
 [02:29:35] Art Bell:  
 You're talking about the lunch.
@@ -2646,7 +2646,7 @@ Yes, sir.
 I had a comment on Linda Thompson and her tape and some of the things that people have been mentioning, including your caller here a little while ago about some of the technical things aspects of it, especially the part of where the track vehicle backs out of the building and there's a supposed flame there, which has also been called a reflection or a vidicon tube camera flare,
 
 [02:30:47] Art Bell:  
-or a piece of drywall wall board hanging from it. Yes.
+Or a piece of drywall wall board hanging from it. Yes.
 
 [02:30:52] Caller 31:  
 Right. Well, I have access to an ADO 2000. I don't know if you know what that is. It's a digital video effects unit.
@@ -2703,7 +2703,7 @@ Well, I know, but there's enough of the video there that, as I watched it, you c
 Of course,
 
 [02:32:45] Caller 31:  
-we can't question that aspect of it.
+We can't question that aspect of it.
 
 [02:32:48] Art Bell:  
 I I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
@@ -2851,7 +2851,7 @@ Oh yes.
 He's developing a whole wonderful Haiti policy here.
 
 [02:38:45] Art Bell:  
-yeah, they must have a policy. There is there is no retreat too great.
+Yeah, they must have a policy. There is there is no retreat too great.
 
 [02:38:50] Caller 33 (Stan):  
 All right, I waited for. Take me off the. I need to speak to you off the air. I'll hold until the. Yeah, I'll hold on my dime. It's very important.
@@ -2875,7 +2875,7 @@ Yes, sir.
 Mount Rainier, Washington, and I was calling to say in regards to angels, and I am actually an angel. I believe I am, and
 
 [02:39:56] Art Bell:  
-why do you? Wait a minute! Wait a minute! Wait a minute! Why do you believe? I can't let that go by. Why do you believe you're an angel?
+Why do you? Wait a minute! Wait a minute! Wait a minute! Why do you believe? I can't let that go by. Why do you believe you're an angel?
 
 [02:40:03] Caller 34:  
 Well, okay, let's put it as what you would say a holy spirit.
@@ -2931,10 +2931,10 @@ Oh, that's even worse.
 Yeah, but anyway, what I'm saying is that now that you see Jesus and Mary and God aren't the only ones who have Holy Spirits. We all have Holy Spirits. I'm sure I've heard the speed of thought of what of what that of what that word was conducted to me, and and I had no control over it. It wasn't human power that brought me back to life. But anyway, you're gonna
 
 [02:42:39] Art Bell:  
-who who wait a minute who verified you died?
+Who who wait a minute who verified you died?
 
 [02:42:44] Caller 34:  
-myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I I stopped all human thought.
+Myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I I stopped all human thought.
 
 [02:42:56] Art Bell:  
 All right, sir. All right. Well, I've really got to run along, but I I'm beginning to see some holes in this story. You see a few holes there. Flopping around on the floor. There was no doctor in attendance. I'm not saying people don't flop after they're dead, but for the most part they don't. The most part they're dead. So it it may it may have been that you did not clinically expire. It may be that in your own mind you died. And I'm not fully disputing your story. I'm just saying that as it went on there, I began to see a few holes developing. On the wild card line, you're on the air. Hello.
@@ -2958,13 +2958,13 @@ And I want to talk to you about gold.
 Ah,
 
 [02:43:46] Caller 35:  
-you've been asking somebody
+You've been asking somebody
 
 [02:43:47] Art Bell:  
-probably
+Probably
 
 [02:43:47] Caller 35:  
-about gold.
+About gold.
 
 [02:43:48] Art Bell:  
 Gold, yes, gold.

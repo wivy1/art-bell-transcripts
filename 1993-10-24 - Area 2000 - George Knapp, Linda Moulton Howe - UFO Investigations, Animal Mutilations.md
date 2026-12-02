@@ -2,7 +2,6 @@
 **Date:** 1993-10-24  
 **Host:** Art Bell  
 **Guest:** George Knapp  
-**Contributors:** Linda Moulton Howe  
 **Topics:** UFO Investigations, Animal Mutilations  
 
 [00:00:01] Unknown Speaker 1:  
@@ -116,7 +115,7 @@ Hey, Art. How you doing?
 Fine. It is kind of a cross we've made here. What kind
 
 [00:17:22] George Knapp:  
-of weird? Yeah, but it's a real nice place out here.
+Of weird? Yeah, but it's a real nice place out here.
 
 [00:17:23] Art Bell:  
 Oh, it's beautiful [unclear: and cross]. And as a matter of fact, keep your eyes open out there.
@@ -591,7 +590,7 @@ How can you get a non-believer to become a believer?
 [01:01:34] George Knapp:  
 Well, that's a tough one. I think it has to be a relatively slow process. You don't try to convert them like you would convert someone religiously. You just show them some of the best information.
 
-I would start with there's a couple of books. Any of the books by Jacques Vallee, Timothy Good's book "Above Top Secret" is a good place to start, and let them delve into it themselves. I mean, people have to reach this conclusion on their own. I think most people would reach the same conclusion that I've reached if they take the time to do it, but it's not something that happens overnight.
+I would start with there's a couple of books. Any of the books by Jacques Vallée, Timothy Good's book "Above Top Secret" is a good place to start, and let them delve into it themselves. I mean, people have to reach this conclusion on their own. I think most people would reach the same conclusion that I've reached if they take the time to do it, but it's not something that happens overnight.
 
 [01:02:04] Art Bell:  
 By the way, where does your career go from here when you're finished producing this long series that you're now doing? What do you see ahead for George Knapp?
@@ -697,7 +696,7 @@ Experience the atmosphere is now hostile to them, and they'll be suited when the
 Well, you know what we're what we've been hearing, and I think what I discussed last week, Art, is that again and again there seems to be some kind of a growing sense of urgency as I travel around the country and speaking not only to researchers but just members of general public, abductees are getting messages. Regular people have got a real uneasy sense that something is happening. Clearly, there are changes occurring in our planet. The crop circles. People like Colin Andrews, who are doing research on that, feel that whatever
 
 [01:11:31] Art Bell:  
-something or another.
+Something or another.
 
 [01:11:33] Caller 4:  
 When I wanted further information, he I assumed it was male that was communicating with me. Only the visor across the eyes, only a very narrow from temple to temple, seemed to be an energy emanating from them. That there was no time he had to communicate with us, and that was it. I'll hang up and let you- listen to you. Thank you.
@@ -938,7 +937,7 @@ Thank you, sir. Bye-bye. Line one. Good evening. You're on the air with George K
 Yes, I was wondering if you could give me some information on number one, Project Blue Book, exactly what it is, how it pertains to the government, and number two,
 
 [01:24:26] Art Bell:  
-what it was.
+What it was.
 
 [01:24:27] Caller 10:  
 What it was? No, I'm sorry, I didn't know they closed it.
@@ -996,7 +995,7 @@ Right.
 Almost in a lot of ways seem to be androids or some kind of machines that are directed by other intelligences, often humanoid type intelligences that that look just like us. Perhaps
 
 [01:28:19] Art Bell:  
-a race of android type creatures left in the area to keep track,
+A race of android type creatures left in the area to keep track,
 
 [01:28:24] George Knapp:  
 Sure, or to do the dirty work to go down and collect the samples to have the asked to play with these other strange-looking hybrid beings because that's not something that these others seem to understand. The individuality point is exhibited in a lot of the stories told by the [unclear: XRPs]. Obviously, we have something they don't.
@@ -1124,7 +1123,7 @@ Well, if all this comes to be true and you're still part of it when it comes dow
 I don't. I don't know about that. I just know it'll it has to roll from holy hell with this
 
 [01:35:24] Art Bell:  
-to a country. Get online too. Good evening. You're on the air with George.
+To a country. Get online too. Good evening. You're on the air with George.
 
 [01:35:27] Caller 14:  
 Hi, Art. How you doing?
@@ -1156,7 +1155,6 @@ It's so easy for the government to cut 20 million to Bosnia or something, you kn
 [01:36:21] George Knapp:  
 I don't even want to get into that.
 
-[01:36:23] George Knapp:  
 I just think it's important to have fundamental scientific research going on.
 
 [01:36:26] Caller 14:  
@@ -1202,7 +1200,7 @@ You have. What do you- How accurate is it, do you think?
 Well, again, that's put together by some people here in Nevada that I had some brief contact with. There's a lot of stuff in there. It's a it's a big book and it's very
 
 [01:37:38] Caller 15:  
-very lengthy. Yes,
+Very lengthy. Yes,
 
 [01:37:39] George Knapp:  
 I think it's like a lot of other things in the UFO field that there's- it's a mixture of stuff that can be supported and stuff that's a lot of speculation and it's important for the reader to know the difference between the two. It's- I can't tell you page for page what what's true and what's not because I don't know I have access to all that information. But

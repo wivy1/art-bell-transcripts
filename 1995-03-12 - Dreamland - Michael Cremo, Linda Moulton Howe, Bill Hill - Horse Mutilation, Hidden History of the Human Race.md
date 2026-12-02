@@ -2,7 +2,6 @@
 **Date:** 1995-03-12  
 **Host:** Art Bell  
 **Guest:** Michael Cremo  
-**Contributors:** Linda Moulton Howe (correspondent), Bill Hill (recorded witness)  
 **Topics:** Horse Mutilation, Hidden History of the Human Race  
 
 [00:00:01] Art Bell:  
@@ -217,7 +216,7 @@ That's right. In other words, I'll give you some examples-
 All right.
 
 [00:17:04] Michael Cremo:  
-of how this process of what we would call knowledge filtration has been going on for about 150 years. Now I can give you examples going all the way back to the 19th century, all the way up to the present. Let's start with the present.
+Of how this process of what we would call knowledge filtration has been going on for about 150 years. Now I can give you examples going all the way back to the 19th century, all the way up to the present. Let's start with the present.
 
 In 1979, Mary Leakey, who is one of the most famous archaeologists of this century,
 
@@ -225,7 +224,7 @@ In 1979, Mary Leakey, who is one of the most famous archaeologists of this centu
 Indeed.
 
 [00:17:27] Michael Cremo:  
-she discovered in Africa, in a country called Tanzania, some human footprints. And every expert who has looked at these prints has said they are no different than the footprints that you or I might make if we were walking on a beach today.
+She discovered in Africa, in a country called Tanzania, some human footprints. And every expert who has looked at these prints has said they are no different than the footprints that you or I might make if we were walking on a beach today.
 
 The unusual thing about these prints, however, is that they were found in rock that is 3.6 million years old. Now, you know, I just told you the standard scientific doctrine is that humans capable of making such prints have only been around for about 100,000 years.
 
@@ -426,7 +425,7 @@ Well, how could they have gotten it that wrong? I mean, Jesus viewed himself the
 Oh, Son of God is that. That's
 
 [00:36:51] Art Bell:  
-fine. That's fine.
+Fine. That's fine.
 
 [00:36:51] Michael Cremo:  
 Yes, I think he would. He would have said, "We're all sons of God." Of course, he's a very special one, being given so much power to teach about these things on this planet.
@@ -541,7 +540,7 @@ Because the geologist can tell them how old the strata of the Earth were in whic
 Yes,
 
 [00:51:15] Michael Cremo:  
-and she and three of her colleagues dated that site with four different methods, and each of the methods gave an age of about 250,000 years, which is unusual for two reasons. First of all, no human beings should have been in existence 250,000 years ago, anatomically modern human beings like us.
+And she and three of her colleagues dated that site with four different methods, and each of the methods gave an age of about 250,000 years, which is unusual for two reasons. First of all, no human beings should have been in existence 250,000 years ago, anatomically modern human beings like us.
 
 [00:51:41] Art Bell:  
 Indeed.
@@ -566,7 +565,7 @@ So what did she do? Change it all?
 What did she do? No, she-
 
 [00:52:58] Art Bell:  
-still
+Still
 
 [00:52:58] Michael Cremo:  
 She still maintains- still, she is still sticking by her guns, and she and I were both actually on a show called Sightings a couple of weeks.
@@ -586,7 +585,7 @@ Harvard. He's been a guest on the program.
 Right. Now, here's what's happened to him recently. We've received some communication from his his attorneys, who have told us that he is- of course, you know what he does. He he he has investigated reports of alien abductions of people under hypnosis,
 
 [00:53:45] Art Bell:  
-and
+And
 
 [00:53:45] Michael Cremo:  
 And Harvard University has convened a secret academic committee, and the report that this committee is delivering has said that he is acting irresponsibly as a scholar,
@@ -642,12 +641,12 @@ A very good evening to you. Been very interested. I've been following your progr
 I picked you up in my car. I don't have a phone there. I can't get it in my house, but that's where I'm calling you from. I
 
 [00:56:43] Art Bell:  
-understand,
+Understand,
 
 [00:56:44] Caller 1 (Ed):  
-my friend. I have something that perhaps you'll laugh. But about a year ago, I came across a series of books beginning in 1982, published by a credentialed person in Southern California who is a transcriber.
+My friend. I have something that perhaps you'll laugh. But about a year ago, I came across a series of books beginning in 1982, published by a credentialed person in Southern California who is a transcriber.
 
-The astounding thing about it is, and I'm I'm shaking to even tell you this because I don't expect it to be believed, but there has been in print now since 1991 something called the New Revelation of the Lord Jesus Christ. It is 760-odd pages. In quotes, it's not a channel job.
+The astounding thing about it is, and I'm shaking to even tell you this because I don't expect it to be believed, but there has been in print now since 1991 something called the New Revelation of the Lord Jesus Christ. It is 760-odd pages. In quotes, it's not a channel job.
 
 [00:57:22] Art Bell:  
 All right, can you give us a brief idea of what it is about?
@@ -892,7 +891,7 @@ Now, those footprints were discovered in Cambrian shale in Utah, and that rock i
 Something was wearing shoes.
 
 [01:12:25] Michael Cremo:  
-on the, on the, on the surface of the Earth at all. Maybe there would have been some marine creatures, just life in the ocean.
+On the, on the, on the surface of the Earth at all. Maybe there would have been some marine creatures, just life in the ocean.
 
 [01:12:34] Art Bell:  
 Michael, what about-
@@ -1075,7 +1074,7 @@ Yes, I have. Of course, that anagram you're talking about is OOPArt, out-of-plac
 Michael, how do they generally dismiss what you're calling OOPArt? How do they dismiss it? As I
 
 [01:22:22] Michael Cremo:  
-understand, yes, out-of-place artifacts.
+Understand, yes, out-of-place artifacts.
 
 [01:22:23] Art Bell:  
 Yeah, that's right. I mean, do they call it fantasy of people at the time or what?
@@ -1331,7 +1330,7 @@ Okay, so Steve, I think we have become conditioned to what I would call the line
 Yes, of course.
 
 [01:41:29] Michael Cremo:  
-where we think that everything goes from the simple to the more complex without a break. In other words, if it was older, it must be simpler, and if it's more, if it's newer, it's more advanced. And in the future, things are going to become more and more advanced.
+Where we think that everything goes from the simple to the more complex without a break. In other words, if it was older, it must be simpler, and if it's more, if it's newer, it's more advanced. And in the future, things are going to become more and more advanced.
 
 This idea of cyclical time that I was talking about may be a more accurate reflection of what happens over the long term in human history. And as I was suggesting just a moment ago, we may be in a little bit of a of a downswing right at the moment. Now, as far as what you were mentioning, Art-
 
@@ -1433,13 +1432,13 @@ We might not have a disagreement if if we see what what the process is, if you'r
 Bible?
 
 [01:49:24] Michael Cremo:  
-in the- in, in the, the-
+In the- in, in the, the-
 
 [01:49:25] Art Bell:  
 Bible?
 
 [01:49:26] Michael Cremo:  
-the Darwinian textbook.
+The Darwinian textbook.
 
 [01:49:27] Art Bell:  
 Or- oh, Darwinian or the Bible. So it argues. It argues with both, and and I take it, caller, you're uncomfortable with that.
@@ -1471,7 +1470,7 @@ Okay.
 Do you find more fanatical resistance to your hypothetical, or I guess you could even suggest the evidence of the evolution of the human being? Do you find more exception to it from the scientific or religious community?
 
 [01:51:48] Michael Cremo:  
-You know, it's it's very interesting that I've been finding that I've been able to go all over the world, and I have been- I've been able to make these presentations to- I've been on Christian radio shows and television radio shows, and I find they're very receptive to the fact that I disagree with Darwinian evolution.
+You know, it's very interesting that I've been finding that I've been able to go all over the world, and I have been- I've been able to make these presentations to- I've been on Christian radio shows and television radio shows, and I find they're very receptive to the fact that I disagree with Darwinian evolution.
 
 [01:52:15] Art Bell:  
 Okay, the question again. From which camp do you think you find more stringent objection, scientific or religious?

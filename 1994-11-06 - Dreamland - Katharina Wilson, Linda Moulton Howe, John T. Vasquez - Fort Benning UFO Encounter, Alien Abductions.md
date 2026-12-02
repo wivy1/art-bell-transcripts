@@ -2,7 +2,6 @@
 **Date:** 1994-11-06  
 **Host:** Art Bell  
 **Guest:** Katharina Wilson  
-**Contributors:** Linda Moulton Howe (correspondent), John T. Vasquez (recorded eyewitness)  
 **Topics:** Fort Benning UFO Encounter, Alien Abductions  
 
 [00:00:16] Art Bell:  
@@ -43,19 +42,13 @@ And by this time it was already coming down to Charlie Company, and it was just 
 Do you remember going to black, or your body moving, or did you?
 
 [00:04:34] John T. Vasquez:  
-No,
-
-[00:04:35] John T. Vasquez:  
-it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness. I mean, crossly, somehow falling asleep.
+No, it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness. I mean, crossly, somehow falling asleep.
 
 [00:04:49] Linda Moulton Howe:  
 And the sound of your commander's voice as he was speaking from the podium?
 
 [00:04:54] John T. Vasquez:  
-I, I didn't
-
-[00:04:55] John T. Vasquez:  
-hear him at all.
+I, I didn't hear him at all.
 
 [00:04:56] Linda Moulton Howe:  
 Okay.
@@ -514,7 +507,7 @@ Well, not really. They haven't sat me down and said, "Okay, Katharina, we want y
 Mm-hmm.
 
 [00:46:30] Katharina Wilson:  
-have pretty much had to experience and, you know, sort out, assimilate all the things that have happened to me and tried to figure out what's going on myself. It's- you know, I am not one of the people that get a lot of answers told to me. I mean, they don't just sit me down and tell me things. It's- I have to learn it for myself and figure it out for myself.
+Have pretty much had to experience and, you know, sort out, assimilate all the things that have happened to me and tried to figure out what's going on myself. It's- you know, I am not one of the people that get a lot of answers told to me. I mean, they don't just sit me down and tell me things. It's- I have to learn it for myself and figure it out for myself.
 
 I do believe that there is there is quite a bit of information that I am not remember- conscious- remembering consciously that I think that they probably have told me more as to the whys, you know, of what they're doing than I'm consciously remembering.
 
@@ -624,7 +617,7 @@ Right.
 He diagnosed me as you know a normal person without- I mean, he said, you're you're okay. There's nothing psychologically wrong with you. You have some problems with self-esteem. Let's see. We did- But
 
 [00:57:39] Art Bell:  
-not. But not a paranoid schizophrenic.
+Not. But not a paranoid schizophrenic.
 
 [00:57:41] Katharina Wilson:  
 Oh, no, no, no. There wasn't. There was no classification. He said I was okay. I was normally functioning. I had low self-esteem, and that I had, you know, unsure about what I want, what I wanted to do with my career, because that was a rough time for me when I wasn't playing music anymore.
@@ -869,7 +862,7 @@ Well, I'm sure there are some people, Katharina, who listen to this and think, "
 [01:12:56] Katharina Wilson:  
 Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
 
-It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's it's the biggest story that you know the the biggest event that that humankind has ever had to look at.
+It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the the biggest event that that humankind has ever had to look at.
 
 [01:13:40] Art Bell:  
 But you're you're not thoroughly convinced, are you, that it's real, or are you? I don't -
@@ -898,7 +891,7 @@ Well, it's called it's called an open mind, Katharina.
 Yeah, well, I guess
 
 [01:14:44] Art Bell:  
-on the wild card. But right,
+On the wild card. But right,
 
 [01:14:45] Katharina Wilson:  
 I really you know I believe that this is a real phenomenon affecting us worldwide.
@@ -1023,7 +1016,7 @@ Leaving not just your bed, really, but your body as well.
 Sometimes I think these are astral-
 
 [01:22:24] Art Bell:  
-projections.
+Projections.
 
 [01:22:26] Katharina Wilson:  
 Projections.
@@ -1129,7 +1122,7 @@ Yeah, it is. It's a good question. I think I think some of the people that have 
 I think many of the children and adolescents that are disappearing are probably done by a family member, and, you know, we're going to find them one day. And unfortunately, I think there is another percentage that that have been murdered. You know,
 
 [01:30:40] Katharina Wilson:  
-bring them back. Yeah, I think that's that's that's happening. I think that accounts for some of the missing people, but certainly not all of them.
+Bring them back. Yeah, I think that's happening. I think that accounts for some of the missing people, but certainly not all of them.
 
 [01:30:48] Art Bell:  
 I'm going to kind of add up a lot of questions that S in Santa Barbara has here, and simply ask you: Have you ever wondered, Katharina, whether you might be an alien?
@@ -1140,10 +1133,10 @@ Well, yes. Gee, I'm gonna I'm gonna get kicked out of MUFON for that one. No, ac
 And my mother just out of the blue blurted out, "Well, your father was an alien. Your father was probably an alien." And-
 
 [01:31:53] Art Bell:  
-you know,
+You know,
 
 [01:31:54] Unknown Speaker 1:  
-oh,
+Oh,
 
 [01:31:54] Katharina Wilson:  
 I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have, I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
@@ -1338,10 +1331,10 @@ Hi. Gosh, of all the guests that I've heard, nothing personal, young lady, but y
 There was a Twilight Zone episode about 20 years ago in which the aliens landed on Earth, and there was a wonderful- oh, you know. Of course, there are some people that reacted violently, but most people were very accepting, and they said, "Well, well, we're here to serve man. We're here to serve man." And at the very end of the hour episode, the- they left behind a book. Oh, the cookbook! Right? No one could translate it. One man did, and everyone had left, and it turned out to be a cookbook. And I can't get that image out of my mind. Serve-
 
 [01:40:53] Katharina Wilson:  
-humans, yeah,
+Humans, yeah,
 
 [01:40:54] Caller 8 (Patty):  
-yeah. Boy, the only other comment I'd like you to to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
+Yeah. Boy, the only other comment I'd like you to to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
 
 [01:41:17] Katharina Wilson:  
 Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and and and studying the the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.
@@ -1385,7 +1378,7 @@ Well, that's a lot of questions. Was the child a hybrid? Do you think without a 
 No, I- My personal opinion about life is that if there's a life, there's a soul. Now, to me, the the gray was alive. Gray, you know, was a life force. The the little child was alive. He had a life force. It was almost like a sharing or a like the gray was contributing his life force, and there were- it made the blonde, the little kid, the blonde-haired boy more than what he was before. Like he had more energy. He was a he was more of a whatever you know a person if you want to say
 
 [01:45:43] Art Bell:  
-yes.
+Yes.
 
 [01:45:43] Katharina Wilson:  
 But it wasn't. I did feel that the gray's body then did not have a life to it; that that soul was gone.

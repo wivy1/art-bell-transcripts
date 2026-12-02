@@ -2,7 +2,6 @@
 **Date:** 1994-01-16  
 **Host:** Art Bell  
 **Guests:** John Altshuler  
-**Contributors:** Shawn Anderson, Bill Clinton, LeRoy Walker, Chuck Kelly, Ken Giglio, Bill Cormier  
 **Topics:** Animal Mutilations  
 
 [00:00:00] Art Bell:  
@@ -49,7 +48,7 @@ Well, she came to me having heard my name and having heard that I was that I had
 Yes,
 
 [00:05:01] John Altshuler:  
-and she called and she introduced herself and to her credentials and so on and what her interests were, and I refused to see her, which was the right decision, I can tell you, because at that time my my last desire was to be involved in any form of press in any way, absolutely. That was not my goal. I really like to remain in a low profile situation and to do my work without fanfare, but just to do it quietly and to do it honestly and to report what I find.
+And she called and she introduced herself and to her credentials and so on and what her interests were, and I refused to see her, which was the right decision, I can tell you, because at that time my my last desire was to be involved in any form of press in any way, absolutely. That was not my goal. I really like to remain in a low profile situation and to do my work without fanfare, but just to do it quietly and to do it honestly and to report what I find.
 
 But anyway, she was persistent, and one day she turned up in my driveway.
 
@@ -57,7 +56,7 @@ But anyway, she was persistent, and one day she turned up in my driveway.
 Oh,
 
 [00:05:58] John Altshuler:  
-and she said, " Look, I'd like to talk for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
+And she said, " Look, I'd like to talk for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
 
 After a period of time, I felt a little bit more comfortable with her and was, in fact, convinced that Linda would not do anything to publicize anything that would be detrimental to me, to my work, my reputation, and so I felt that I could trust her enough to be relatively candid, not completely so, but relatively so, and relatively open, which I was.
 
@@ -87,7 +86,7 @@ And the examples, or a number of them, would include, would include one that the
 Is that typical, Doctor? More so than not, that they're found in
 
 [00:10:50] John Altshuler:  
-never case. I have I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
+Never case. I have I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
 
 [00:11:04] Art Bell:  
 Right.
@@ -102,10 +101,10 @@ No, nothing that predator, as far as you know, could even do.
 I think you know, predator may have may may drink blood for sure and tear the meat, but what a predator will do as a rule will be, in fact, to go to the soft portions of the animal, the underbelly,
 
 [00:11:53] Art Bell:  
-yes,
+Yes,
 
 [00:11:54] John Altshuler:  
-even the eye, perhaps, and so on. But they will tear the tissue, and generally the tissue will be quite ragged. The area of penetration. It was pretty clear to me that they lost. They don't. They don't hold the bite. The sharpness. It doesn't seem like a practical way to do it.
+Even the eye, perhaps, and so on. But they will tear the tissue, and generally the tissue will be quite ragged. The area of penetration. It was pretty clear to me that they lost. They don't. They don't hold the bite. The sharpness. It doesn't seem like a practical way to do it.
 
 [00:12:13] Art Bell:  
 Now, Doctor, are there frequently more than one animal in these trackless situations where they're way out in the middle of nowhere? Have there been multiple attacks? In other words, many dead animals, or typically one?
@@ -122,10 +121,10 @@ All right, Doctor. Tissue samples or even organs removed. Little this, I suppose
 That's really a very good question. I wish I could give you an answer. I can't. I can only tell you that that the incisions that have been made in some of the animals clearly could cause death. For example, in the in the horse that had been killed up in Alamosa,
 
 [00:14:24] Art Bell:  
-yes,
+Yes,
 
 [00:14:25] John Altshuler:  
-the part of the animal that had been denuded from tissue was in the neck and what we referred to as the mediastinum, a portion of the chest, and that clearly would cause an animal to die. But it was in a bloodless area, bloodless field, which is really, to me, remains probably the single most enigmatic aspect of the entire event. The fact that it just isn't blood, trackless. You can say, well, maybe somebody is very, very good, and can come up inside, exiting from the seat of the claw, so to speak. But how they take blood away is really enigmatic.
+The part of the animal that had been denuded from tissue was in the neck and what we referred to as the mediastinum, a portion of the chest, and that clearly would cause an animal to die. But it was in a bloodless area, bloodless field, which is really, to me, remains probably the single most enigmatic aspect of the entire event. The fact that it just isn't blood, trackless. You can say, well, maybe somebody is very, very good, and can come up inside, exiting from the seat of the claw, so to speak. But how they take blood away is really enigmatic.
 
 Another very unusual finding, and one that is consistent and seems to present itself many times, is the denudation of tissue from bone. In other words, the removal of tissue from part of the skeleton, leaving the skeleton white and clean.
 
@@ -161,7 +160,7 @@ Speculation. I have heard people continuously and seem to be curious in their as
 Yes,
 
 [00:18:49] John Altshuler:  
-using them for nutrition.
+Using them for nutrition.
 
 [00:18:50] Art Bell:  
 If that were the intent, Doctor, would those samples be typical of what you would want for that sort of research?
@@ -173,7 +172,7 @@ That also is a is a very difficult question to answer, and the only reason I say
 All right,
 
 [00:19:41] John Altshuler:  
-these particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
+These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
 
 Why specific organs are taken around the anogenital area, tongue, and the eye and so on? Why these? I don't really know. The question can come up over and over and over again. Why is this going on?
 
@@ -183,7 +182,7 @@ There really are a number of factors that we have to consider. Number one is tha
 Well, I think you dismissed the predator theory pretty well. But
 
 [00:21:18] John Altshuler:  
-not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact there. There are a lot of them that are in fact petrified. I went down to a few in Los Alamos. Clearly, there was there was odd.
+Not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact there. There are a lot of them that are in fact petrified. I went down to a few in Los Alamos. Clearly, there was there was odd.
 
 Then the one for cult behavior. I am continually in the process of trying to learn more about cults because I know precious little about them, and there isn't that much known about them except the fact that when cult sacrifices take place, they generally go for two areas. From what I've been able to learn, one of them is the heart, and the second are the sex organs, because it gives courage and special powers for the cultist to be able to be involved in eating or raising the blood of the animal that is being sacrificed.
 
@@ -195,7 +194,7 @@ I know that in India, about a year ago, I received a call from I think it was an
 As a matter of interest, in that case, since it is documented, what manner of mutilation was there? Were you able to do that? No. It would be interesting to know if the same charged incident was by each or each. Well,
 
 [00:23:30] John Altshuler:  
-no, but there's a piece of a cloud, and he said that each cloud that he was caught in because he was interested in seeing how the mutilation would be the shortest of this part of it, outside of the ocean, had any relationship to what he had seen in England, and these were clear-cut mutilations that flood all over the place, and you personally went to a human dissection or something without having a lot of blood, just cannot be done. Then I know it, because it is. I'd sure like to know how to do it.
+No, but there's a piece of a cloud, and he said that each cloud that he was caught in because he was interested in seeing how the mutilation would be the shortest of this part of it, outside of the ocean, had any relationship to what he had seen in England, and these were clear-cut mutilations that flood all over the place, and you personally went to a human dissection or something without having a lot of blood, just cannot be done. Then I know it, because it is. I'd sure like to know how to do it.
 
 [00:24:04] Art Bell:  
 So, probably not the cults then.
@@ -207,7 +206,7 @@ Well, you know, there may be a number of cases, but what I'm really trying to co
 Yes. I take it then, in the last few years, you are frequently called when one of these comes up. You mentioned going once to Oklahoma. Do you generally get there far after the fact, too much after the fact, to come to good conclusions? Or
 
 [00:24:59] John Altshuler:  
-well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're they're losing substantial amount of investment when they
+Well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're they're losing substantial amount of investment when they
 
 [00:25:31] Art Bell:  
 And I'm sure they have no interest in publicity over the matter at all.
@@ -238,7 +237,7 @@ Absolutely, unquestionably, absolutely. I think you hit the nail squarely on the
 It's a threat. Look, let's face it. It is a threat to anyone who is in a position of either requiring continuation of tenders or in a position of balance where they where they could be ridiculed and criticized, and I can't blame them because it is in fact a it is a frightening place to be. Situation where one could be attacked,
 
 [00:29:34] Art Bell:  
-and that really hasn't changed, has it?
+And that really hasn't changed, has it?
 
 [00:29:37] John Altshuler:  
 It's changed a lot. I mean, if it hasn't changed a lot, don't think I'd be here talking to you.
@@ -278,7 +277,7 @@ Well, that's remarkable.
 I think that, but yet I would defy you to find any physician who has had any experience to go into the doctor's lounge, surgery, or anywhere else and say, " Guess what? This is what I believe, or this is what I saw, or this is what I've done." I'd never do it, and I don't know anybody of my colleagues, any of them, that would, because it is a threat, and I think
 
 [00:33:01] Art Bell:  
-sure, good way to end a career.
+Sure, good way to end a career.
 
 [00:33:03] John Altshuler:  
 Well, it it leads to a lack of credibility, and that's why I have persisted, and I have been absolutely dogmatic in my own presentations of saying these are the data, these are the findings. You come to your own conclusions. I'm not going to tell you what they are. Yeah, this is up to you. And I do that tonight, as I have done it every other time.
@@ -450,7 +449,7 @@ I have not been able to do any immunologic studies on the blood because it's alw
 But only in the localized area. In other words,
 
 [00:50:35] John Altshuler:  
-absolutely only in the localized area.
+Absolutely only in the localized area.
 
 [00:50:40] Art Bell:  
 What about other things at the site where the animals are found? Have you noted any other unusual occurrences or changes or things in the area where the animals found anything other than the changes in the animal itself?
@@ -511,7 +510,7 @@ They're not multi fractured. Their carcasses with bones broken from head to toe.
 And in one case that I know during therapy, the witness actually saw killing and torturing of the animal and described it with some emotion in terms of torturing of the animal. And you know, I don't know whether to believe that or not. I see the tape. You know, it's possible. I'm not denying that it could well be true, but I'm not saying that I know for sure it is.
 
 [00:55:25] Art Bell:  
-All right. You mentioned black helicopters, and we have a lot of them here in Nevada. Many black unmarked helicopters that zip about, and I see many of them in the little valley where I live, which is close to the test site, not or rather what's what's called Area 51. And I'm I'm curious. This moves into the who's doing it category, and the one aspect we did not cover that you offered up was the possibility that our own government, for some unknown reason, is doing all of this. Have you seen any any evidence that would lead you to that conclusion?
+All right. You mentioned black helicopters, and we have a lot of them here in Nevada. Many black unmarked helicopters that zip about, and I see many of them in the little valley where I live, which is close to the test site, not or rather what's what's called Area 51. And I'm curious. This moves into the who's doing it category, and the one aspect we did not cover that you offered up was the possibility that our own government, for some unknown reason, is doing all of this. Have you seen any any evidence that would lead you to that conclusion?
 
 [00:56:10] John Altshuler:  
 Well, I have to behave as a creature of logic. I think you would be the one that really should be interviewed by me regarding unmarked helicopters. You seem to know a lot more about it than I do.
@@ -573,7 +572,7 @@ I have seen a number of subjects with these scoop-like marks on their ankles and
 My suspicion, from looking at them and looking at them carefully, is that one would find that the covering, the epithelium, or the covering over the area of scoop excision would not be abnormal. The only abnormality that I would hello
 
 [01:03:51] Art Bell:  
-hello.
+Hello.
 
 [01:03:51] John Altshuler:  
 No, I thought you were. I was cut off.
@@ -606,7 +605,7 @@ I would say that is yes. Now, out of all these that have done, not all of them h
 Is there anything at all being published in this area, Doctor?
 
 [01:05:56] John Altshuler:  
-Well, not really. I'm I'm currently writing a technical book to do this and is a labor of intensity a lot of work.
+Well, not really. I'm currently writing a technical book to do this and is a labor of intensity a lot of work.
 
 [01:06:19] Art Bell:  
 How do you feel about doing that again from from from the aspect of your career your ongoing career?
@@ -648,7 +647,7 @@ I would like. It would be great.
 Have you, other than this program, that you now done any public work like this? Have you appeared on radio or television? Otherwise,
 
 [01:09:39] John Altshuler:  
-yes.
+Yes.
 
 [01:09:43] Art Bell:  
 And in such rare instances, people do come to you after these sorts of appearances?
@@ -799,7 +798,7 @@ There never has been any contact with the with anybody in these helicopters or o
 Not contact, but I do know ranchers that have shot. In fact, I've met ranchers that have shot at the helicopter and have heard their bullets hit the helicopter, so they know they've hit him, but they've never crashed, and
 
 [01:18:02] Art Bell:  
-gee, that's quite an action to take. I mean, one one would presume, even without a tail number, that it's a terrestrial origin of the craft, and pull out your gun and start firing at the thing is quite incredible.
+Gee, that's quite an action to take. I mean, one one would presume, even without a tail number, that it's a terrestrial origin of the craft, and pull out your gun and start firing at the thing is quite incredible.
 
 [01:18:14] John Altshuler:  
 Well, you know, the ranchers were very upset about this. Back in the early '70s, when there were quite a few of the mutilations taking place in Las Animas County, down in Colorado, the ranchers would shoot at any airplane that flew by.
@@ -859,7 +858,7 @@ Deer have clearly been involved. All right. Fine. Let's keep moving. Good evenin
 Hello, hello,
 
 [01:22:36] John Altshuler:  
-hello.
+Hello.
 
 [01:22:37] Caller 6:  
 No where at all.
@@ -948,10 +947,10 @@ Correct.
 All right, Doctor. Now, with regard to your question,
 
 [01:26:30] John Altshuler:  
-yes,
+Yes,
 
 [01:26:30] Art Bell:  
-it is so odd that predators have not approached the carcass. Have you tried anything of that sort?
+It is so odd that predators have not approached the carcass. Have you tried anything of that sort?
 
 [01:26:36] John Altshuler:  
 Well, I haven't personally tried it, but I will I will tell you that the following tale. I don't know of anybody that has taken the animals after they've been found dead and moved them to a another area that is known to be loaded with predators to see if they'd come near the animal. I don't know anybody that's ever done that, and that really is not a bad idea. I think that's certainly a thing that should be done.
@@ -959,7 +958,7 @@ Well, I haven't personally tried it, but I will I will tell you that the followi
 However, I know of one of the more recent mutilations that took place in Colorado in the Alamosa area with cattle. It was in a ranch where this particular rancher has now lost seven seven cows, which has been an expensive and devastating event for him. And the last one, there were coyotes that came within I don't know what the range I can't give the exact feet, but very close to the carcass. Maybe twenty or thirty people would not go to the carcass itself, and they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite
 
 [01:28:01] Art Bell:  
-well? Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first time caller line. You're on the air with Dr. Altshuler.
+Well? Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first time caller line. You're on the air with Dr. Altshuler.
 
 [01:28:10] Caller 10:  
 Yes. Hi. Oh. I'll tell you. I think that the government is doing it, and the reason I say that is because I know that they have UFOs because I was stationed at Dugway Proving Ground, and there's a mountain there called B Mountain, and I used to see the UFOs go down behind B Mountain.

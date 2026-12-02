@@ -2,7 +2,6 @@
 **Date:** 1994-07-24  
 **Host:** Art Bell  
 **Guest:** John Zajac  
-**Contributors:** Linda Moulton Howe (correspondent), Andrew Ingersoll (recorded interviewee)  
 **Topics:** Jupiter Impacts, Near-Earth Asteroids, Great Pyramid of Giza  
 
 [00:00:00] Art Bell:  
@@ -291,7 +290,7 @@ I'm, I'm just curious, John. If you were to do projections,
 Yeah.
 
 [00:24:47] Art Bell:  
-as they do with nuclear warfare, right? And this were to occur, based on current technology, right? How many people, if anybody, would survive?
+As they do with nuclear warfare, right? And this were to occur, based on current technology, right? How many people, if anybody, would survive?
 
 [00:24:58] John Zajac:  
 Maybe, you know, handfuls of people would survive. Let me give you a for instance. For instance, in the, in the American arsenal, we talk about having 10,000 nuclear weapons, thermonuclear weapons. The Russians claim to have 9,000 or 10,000, but our resources suggest perhaps 40,000. However, the average size of the American arsenal is about half a megaton. It's roughly a little bit bigger than that, approaching one megaton for the Russians.
@@ -366,7 +365,7 @@ Here comes the kicker. In 1989, yes, there were three, but in 1990 there were si
 Yes.
 
 [00:34:53] John Zajac:  
-to build a number of inexpensive, short-sighted telescopes to, quote unquote, look for the killer asteroid. Now it was believed at the time that that study was started that there were 40 pieces of space junk, at least a half mile in diameter, that were known to cross the Earth's orbit. And there were, except that in the first two years of study, they found 25,000 more.
+To build a number of inexpensive, short-sighted telescopes to, quote unquote, look for the killer asteroid. Now it was believed at the time that that study was started that there were 40 pieces of space junk, at least a half mile in diameter, that were known to cross the Earth's orbit. And there were, except that in the first two years of study, they found 25,000 more.
 
 [00:35:20] Art Bell:  
 Oh.
@@ -414,7 +413,7 @@ Will it intensify? Oh, that that would mean that the likelihood would be numeric
 It seems to me it would be numerically much higher if that is true. You're saying that we may be in a period of increased frequency of these objects making close passes. It would
 
 [00:39:01] John Zajac:  
-certainly seem so. We saw no record of it till 1989. Every year since then, we've seen, you know, a high number. A high number three is a high number when you haven't seen it for hundreds of years. That the closest one was just 1993. Time, time to be paying attention.
+Certainly seem so. We saw no record of it till 1989. Every year since then, we've seen, you know, a high number. A high number three is a high number when you haven't seen it for hundreds of years. That the closest one was just 1993. Time, time to be paying attention.
 
 However, look at the logistical problem we're talking about.
 
@@ -707,7 +706,6 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [01:01:38] Art Bell:  
 It is.
 
-[01:01:38] Art Bell:  
 Good evening, everybody. I'm Art Bell. My guest is John Zajac. He is the author of The Delicate Balance and a physicist.
 
 And we've been talking about the possibility of collisions on Earth, and now we're beginning to talk about the Great Pyramid. And we're going to have to try and condense it, John, into something less than an hour now because I do want to get the telephones open, but I also want the story on the pyramid. So I want a lot of things here, John. Probably my cake and eat it, too.
@@ -881,7 +879,7 @@ And what I want to state is that what happened is, is that he who broke the grea
 Okay.
 
 [01:15:54] John Zajac:  
-okay, which he calls the sacred Jewish inch. Okay, one might call it the sacred Israeli inch for slightly more accuracy, but he calls the sacred Jewish inch
+Okay, which he calls the sacred Jewish inch. Okay, one might call it the sacred Israeli inch for slightly more accuracy, but he calls the sacred Jewish inch
 
 [01:16:03] Art Bell:  
 Or the ancient inch
@@ -1495,7 +1493,7 @@ Message directed at a religious figure?
 Yeah, I have a problem with the term religion in that...
 
 [01:58:06] John Zajac:  
-spiritual.
+Spiritual.
 
 [01:58:07] Caller 14 (Martin):  
 I mean, okay, there you go.
@@ -1576,5 +1574,4 @@ Well,
 [02:01:01] Art Bell:  
 All right.
 
-[02:01:03] Art Bell:  
 Thank you, John. John Zajac, and I'm sorry.

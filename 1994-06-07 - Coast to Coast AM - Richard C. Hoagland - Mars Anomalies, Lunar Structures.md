@@ -116,7 +116,7 @@ It's a very tiny, but it's a vacuum tube TV camera. Now the modern TV cameras th
 Yes,
 
 [00:10:02] Richard C. Hoagland:  
-and you have in your studio cameras, top of the line, and you have in your space missions, those are not vidicons; those are solid-state CCDs, charge-coupled devices. They're chips.
+And you have in your studio cameras, top of the line, and you have in your space missions, those are not vidicons; those are solid-state CCDs, charge-coupled devices. They're chips.
 
 [00:10:16] Art Bell:  
 Right.
@@ -128,7 +128,7 @@ Look, ma, no moving parts, no vacuum tubes. Right. All done with chips. The chip
 Right
 
 [00:10:39] Richard C. Hoagland:  
-is enormous compared to the. I mean, bottom line is the modern technology is a thousand times better than what was sent to Mars.
+Is enormous compared to the. I mean, bottom line is the modern technology is a thousand times better than what was sent to Mars.
 
 [00:10:49] Art Bell:  
 Wow!
@@ -339,7 +339,7 @@ No. You're right. I see them only. Images. I see them only of Earth, Richard. Yo
 Mars. You know you see the volcanoes. We have recreated our own version with Cydonia and Dr. Carlotto and the imaging technologies at TASC, The Analytic Sciences Corporation in Reading when Mark worked there. But think back, we had three extraordinary mapping cameras on Apollos 15, 16, and 17. These were 24-inch aerial reconnaissance cameras used by the military, you know, to photograph the heck out of Cuba and pinpoint the missile silos loaded with the best high-resolution aerial film that American technology could provide. They mapped stunning orbit after orbit after orbit after orbit of the moon. And have you seen one frame that you
 
 [00:28:25] Art Bell:  
-mentioned? Now that you mention it, no. So where is all this stuff?
+Mentioned? Now that you mention it, no. So where is all this stuff?
 
 [00:28:29] Richard C. Hoagland:  
 Well, they dare not show it to you because it contains evidence, stunning evidence of artificial structures that they, and we'll get to who they might be, have not wanted you to see for thirty years. Brookings has been in full force, and we have been living a lie, Art, and that's what I showed the crowd at Ohio State University, and that's why they gave me a standing ovation because we've finally broken the lie.
@@ -378,10 +378,10 @@ Good question. I have not been able to get the data into the hands of our comput
 But
 
 [00:29:59] Richard C. Hoagland:  
-you don't want to wake up the lion,
+You don't want to wake up the lion,
 
 [00:30:01] Art Bell:  
-so you did do it, though.
+So you did do it, though.
 
 [00:30:02] Richard C. Hoagland:  
 We did do it, and we're that's why we're delaying. If we didn't want to include that, we could probably have this thing ready in a week or so.
@@ -390,7 +390,7 @@ We did do it, and we're that's why we're delaying. If we didn't want to include 
 Okay,
 
 [00:30:09] Richard C. Hoagland:  
-but I want to wait about two or three weeks so that Carlotto can take the stereo, the three-dimensional, two different missions, five different geometries, three different lightings that we've got of some of these objects, and literally create the 3D so that you will fly around the several thousand foot high crystalline skyscrapers we have found standing on the moon.
+But I want to wait about two or three weeks so that Carlotto can take the stereo, the three-dimensional, two different missions, five different geometries, three different lightings that we've got of some of these objects, and literally create the 3D so that you will fly around the several thousand foot high crystalline skyscrapers we have found standing on the moon.
 
 [00:30:33] Art Bell:  
 How high, Richard?
@@ -402,13 +402,13 @@ Several thousand feet.
 Several thousand feet,
 
 [00:30:39] Richard C. Hoagland:  
-and we have them on photographs from two different archives, three different technologies, you know, what is it now? Two, three different missions. Okay, I have to keep track of the numbers here.
+And we have them on photographs from two different archives, three different technologies, you know, what is it now? Two, three different missions. Okay, I have to keep track of the numbers here.
 
 [00:30:52] Art Bell:  
 Yeah,
 
 [00:30:53] Richard C. Hoagland:  
-there is no doubt. The geologists of our team, most of whom had not seen what I have been working on, because I've been holding it very close to the vest. They, some of them, were able to assemble at Ohio State on Thursday night. They were absolutely blown away. They were they were boggled because they know that this is not what the geology of the Moon should look like. It just doesn't look like that, boys and girls.
+There is no doubt. The geologists of our team, most of whom had not seen what I have been working on, because I've been holding it very close to the vest. They, some of them, were able to assemble at Ohio State on Thursday night. They were absolutely blown away. They were they were boggled because they know that this is not what the geology of the Moon should look like. It just doesn't look like that, boys and girls.
 
 And the amazing thing to me, more so than the artifacts, is how they've kept the secret. And that, to me, is going to be the most amazing puzzle of all this because I can't imagine that we're the first to have seen this. I do know that our technology is a lot better on one desk than all of NASA had when these photographs were taken.
 
@@ -429,7 +429,7 @@ Right.
 Well,
 
 [00:32:44] Art Bell:  
-but we're not certainly the only nation to do careful photographic work of the moon.
+But we're not certainly the only nation to do careful photographic work of the moon.
 
 [00:32:50] Richard C. Hoagland:  
 Well, yes, we are.
@@ -788,7 +788,7 @@ And when you scan them and put them up on the computer and enlarge them, lo and 
 Now, what makes this pretty interesting is that this crater, at certain times, is the closest crater to Earth on the moon. It is in the center of the lunar disk. It's right smack dab center of the visible side of the moon facing the Earth as the moon orbits around the Earth in about a month. It's the place where if you were putting something for intelligence on Earth to see when it developed telescopes, Art - that's
 
 [00:50:20] Art Bell:  
-where you'd put it.
+Where you'd put it.
 
 [00:50:20] Richard C. Hoagland:  
 That's where you'd put it. So, of course, this is kind of interesting. Now, when we did the computer processing, what you can do in the computer is you can measure very carefully light values. If you've been looking at your GIF images,
@@ -797,7 +797,7 @@ That's where you'd put it. So, of course, this is kind of interesting. Now, when
 Yes,
 
 [00:50:33] Richard C. Hoagland:  
-you know you can call up what's called a histogram.
+You know you can call up what's called a histogram.
 
 [00:50:35] Art Bell:  
 Yes, absolutely.
@@ -821,7 +821,7 @@ Well, on the rim of the crater, we can look at the brightness of the rim in vari
 Right,
 
 [00:50:53] Richard C. Hoagland:  
-and you have the clock at let's say midnight with the hands directly up. Right. Three o'clock would be with the hands at right angles. Six o'clock would be the hands opposite, and so on and so forth. Think of a clock face. All right.
+And you have the clock at let's say midnight with the hands directly up. Right. Three o'clock would be with the hands at right angles. Six o'clock would be the hands opposite, and so on and so forth. Think of a clock face. All right.
 
 [00:51:04] Art Bell:  
 Okay.
@@ -956,7 +956,7 @@ Anyway, the bottom line is we can prove that someone has faked the data. Someone
 Yes,
 
 [00:57:57] Richard C. Hoagland:  
-would you pay hundreds of dollars for a blank frame?
+Would you pay hundreds of dollars for a blank frame?
 
 [00:57:59] Art Bell:  
 No, I wouldn't.
@@ -1100,7 +1100,7 @@ Well, that I presume, as we move through this process. Remember, this is the beg
 Yes,
 
 [01:02:19] Richard C. Hoagland:  
-we'll find out. Let me tell you how we're going to find out. Within 48 hours of my address at Ohio State, I got a call from a very well-connected intelligence source.
+We'll find out. Let me tell you how we're going to find out. Within 48 hours of my address at Ohio State, I got a call from a very well-connected intelligence source.
 
 [01:02:34] Art Bell:  
 Ah,
@@ -1254,7 +1254,7 @@ Okay. Next week, no, two weeks from now, I am coming to your part of the country
 Right,
 
 [01:12:03] Richard C. Hoagland:  
-indicate that in fact this is quite possible, and I believe that the four worlds of the Hopi reflect the idea of four previous epochs where civilization rose to a remarkable height, and then something happened.
+Indicate that in fact this is quite possible, and I believe that the four worlds of the Hopi reflect the idea of four previous epochs where civilization rose to a remarkable height, and then something happened.
 
 [01:12:19] Art Bell:  
 There you go, Richard.
@@ -1291,7 +1291,7 @@ Well, the connection is that some prior civilization,
 Right,
 
 [01:14:01] Art Bell:  
-may have constructed the things that you're seeing on the moon. Okay, and that in fact, as you follow the logic, the question is what happened to that civilization? Okay, okay. It then becomes apparent that you know another polar shift is coming, and that's - it's not good news.
+May have constructed the things that you're seeing on the moon. Okay, and that in fact, as you follow the logic, the question is what happened to that civilization? Okay, okay. It then becomes apparent that you know another polar shift is coming, and that's - it's not good news.
 
 [01:14:17] Richard C. Hoagland:  
 What we're looking at is if, and now we're really at the boundary of speculation.
@@ -1331,7 +1331,7 @@ Right.
 Guess what, Doctor Blacic's first material of choice for building an American lunar base on the moon is
 
 [01:15:55] Art Bell:  
-glass.
+Glass.
 
 [01:15:56] Richard C. Hoagland:  
 Of course. You know why? First of all, because it's incredibly abundant. About two thirds of the lunar surface is silicon and oxygen, which is silicon dioxide, better known as quartz, better known as sand, better known as glass. Guys, if you apply some heat to it.
@@ -1394,7 +1394,7 @@ Geometric fragments of glass reflecting in the sun, with shadows and 3D structur
 Yes, I have. But wait a minute, there is no air on the moon, so suspended, but perhaps
 
 [01:18:04] Richard C. Hoagland:  
-suspended by the structure.
+Suspended by the structure.
 
 [01:18:05] Art Bell:  
 I see. All right. Oh, I've got you. All right.
@@ -1410,7 +1410,7 @@ In fact, one of our plans, and the reason that I'm now casting around for how to
 Yes,
 
 [01:19:00] Richard C. Hoagland:  
-we are planning to go. The technology exists, Art, that we can get the money and build a spacecraft and simply go. If the Pentagon can go with Clementine, 75 million, and Universal can build a Back to the Future ride a few miles away from you for 40 million, you think we can get the resources to go and take some incredible pictures and maybe rove around with a robot?
+We are planning to go. The technology exists, Art, that we can get the money and build a spacecraft and simply go. If the Pentagon can go with Clementine, 75 million, and Universal can build a Back to the Future ride a few miles away from you for 40 million, you think we can get the resources to go and take some incredible pictures and maybe rove around with a robot?
 
 [01:19:20] Art Bell:  
 Oh, I think so.
@@ -1457,7 +1457,7 @@ Yes.
 Once that is circulating, and once they decide that we're for real, and this data is there, and the geologists are right,
 
 [01:21:24] Art Bell:  
-it will help them decide.
+It will help them decide.
 
 [01:21:26] Richard C. Hoagland:  
 It will help them a lot decide. Not the least of which is for the people listening to this program tonight to just help them decide as well.
@@ -1472,7 +1472,7 @@ Letters, phone calls, faxes. Tell Mr. Clinton that he can be the John Kennedy he
 Did you see
 
 [01:21:44] Richard C. Hoagland:  
-the Kennedy dream and resume the vision.
+The Kennedy dream and resume the vision.
 
 [01:21:46] Art Bell:  
 Yes, did you see the 60 Minutes piece on the Clintons this last Sunday?
@@ -1514,7 +1514,7 @@ That's what representative democracy is supposed to be, isn't it?
 Yes,
 
 [01:22:33] Richard C. Hoagland:  
-the will of the people. Well, people, do you want to see what's there or don't you? It's that simple.
+The will of the people. Well, people, do you want to see what's there or don't you? It's that simple.
 
 [01:22:41] Art Bell:  
 You think everybody's ready for it, Richard?
@@ -1624,7 +1624,7 @@ Kind of metaphorical for NASA. Anyway, on the left hand side of the full moon, w
 Which is
 
 [01:28:12] Richard C. Hoagland:  
-the geometry of the circumscribed tetrahedron. The way the planetary physics works.
+The geometry of the circumscribed tetrahedron. The way the planetary physics works.
 
 [01:28:18] Art Bell:  
 Oh yes.
@@ -1700,7 +1700,7 @@ $300,000 a year.
 Why in the world would they turn it off while it was three
 
 [01:32:33] Richard C. Hoagland:  
-hundred? I'll tell you why I think, Art. It's because the seismic data is a major clue to artificial structures on the moon. Your listener with his fax is on to it.
+Hundred? I'll tell you why I think, Art. It's because the seismic data is a major clue to artificial structures on the moon. Your listener with his fax is on to it.
 
 Let me try to explain this because this is important because we have not only looked at the pictures, we've also looked at all of the other correlative data sets, all of the other you know instrument readings and observations, and we've got one hell of a picture, which is converging on. We've got it. We've got it nailed. There are things there that are not natural, and they're large and they're extensive and they affected the seismic instrument readings.
 
@@ -1710,7 +1710,7 @@ And this is how it worked during the several years the network survived, that it
 Yes,
 
 [01:33:23] Richard C. Hoagland:  
-from '69 to 1977, when they suddenly turned them off. All right. Miles and miles and miles of computer tape are recorded of instrument readings from five or six sites around the front side of the Moon where the Apollo astronauts had left these instruments.
+From '69 to 1977, when they suddenly turned them off. All right. Miles and miles and miles of computer tape are recorded of instrument readings from five or six sites around the front side of the Moon where the Apollo astronauts had left these instruments.
 
 [01:33:40] Art Bell:  
 Yeah, it'd be a lot of data.
@@ -1722,13 +1722,13 @@ That's right. They recorded internal quakes. They recorded external meteor impac
 Right,
 
 [01:34:03] Richard C. Hoagland:  
-and transferred everything to come home,
+And transferred everything to come home,
 
 [01:34:05] Art Bell:  
 I recall
 
 [01:34:06] Richard C. Hoagland:  
-they left the ascent stage, which was the top of the lunar module in orbit. It then could be commanded by radio to deorbit and impact on the moon. And the idea was, on Earth, when you're doing seismic surveys, you need a powerful source of sound waves. If you wait for a natural earthquake, you may wait a long time. So what do you do in the oil business? You create your own earthquake.
+They left the ascent stage, which was the top of the lunar module in orbit. It then could be commanded by radio to deorbit and impact on the moon. And the idea was, on Earth, when you're doing seismic surveys, you need a powerful source of sound waves. If you wait for a natural earthquake, you may wait a long time. So what do you do in the oil business? You create your own earthquake.
 
 [01:34:30] Art Bell:  
 Sure.
@@ -1778,7 +1778,7 @@ You basically got instantaneous profile, or not instantaneous, but with the soun
 Right,
 
 [01:35:59] Richard C. Hoagland:  
-you get a beautiful mapping of the surface composition and velocity and structure and all that of the moon. Well, the first one they did this with, which was Apollo 11, the damn moon rang for over an hour.
+You get a beautiful mapping of the surface composition and velocity and structure and all that of the moon. Well, the first one they did this with, which was Apollo 11, the damn moon rang for over an hour.
 
 [01:36:14] Art Bell:  
 Oh.
@@ -1896,10 +1896,10 @@ Well, they're boggled because, I frankly think they're more boggled by the polit
 Yes, Ohio. 2001,
 
 [01:40:50] Richard C. Hoagland:  
-boys and girls. Well,
+Boys and girls. Well,
 
 [01:40:52] Art Bell:  
-it's not far from the obelisk, is it?
+It's not far from the obelisk, is it?
 
 [01:40:54] Richard C. Hoagland:  
 Well, did you know, by the way, and here's a cute little thing, that Arthur's original idea for the monolith in 2001. Remember the teaching machine?
@@ -1945,7 +1945,7 @@ Well, we have some models, and they're just the beginnings of models, and they'r
 Yes,
 
 [01:43:25] Richard C. Hoagland:  
-and that's what I'm going to sit down with the Hopi and talk about, and in the sense that the essence of good science is prediction. What I'm hoping will happen is I will lay out our model for what I think happened.
+And that's what I'm going to sit down with the Hopi and talk about, and in the sense that the essence of good science is prediction. What I'm hoping will happen is I will lay out our model for what I think happened.
 
 [01:43:38] Art Bell:  
 All right, Richard.
@@ -2019,13 +2019,13 @@ As soon as you have one bona fide, replicable, agreed upon extraterrestrial arti
 Yes,
 
 [01:48:26] Richard C. Hoagland:  
-suddenly E.T.s go from being, you know, sightings material,
+Suddenly E.T.s go from being, you know, sightings material,
 
 [01:48:30] Art Bell:  
 Yes,
 
 [01:48:31] Richard C. Hoagland:  
-to being New York Times material and general science discussion.
+To being New York Times material and general science discussion.
 
 [01:48:34] Art Bell:  
 Are we close to that?
@@ -2055,7 +2055,7 @@ And at some point, there will be. You know, this avalanche is going to take off 
 All right, very quickly because I promised the lines. When the Eagle is seen on the Moon, part of the
 
 [01:49:25] Richard C. Hoagland:  
-really interesting fax. Really interesting. Isn't quite as mysterious as that. I have had my eye on the Hopi for some time because I've been looking at the geophysics. You know, if I have a very, how should I say, at one sense utilitarian view of the usefulness of science, I think science should be in service to mankind, to humankind. And the idea that we could develop a physics, you know, decode these monuments, decode a physics, and then not put it to use, seems to me kind of silly.
+Really interesting fax. Really interesting. Isn't quite as mysterious as that. I have had my eye on the Hopi for some time because I've been looking at the geophysics. You know, if I have a very, how should I say, at one sense utilitarian view of the usefulness of science, I think science should be in service to mankind, to humankind. And the idea that we could develop a physics, you know, decode these monuments, decode a physics, and then not put it to use, seems to me kind of silly.
 
 [01:49:59] Art Bell:  
 Right.
@@ -2138,7 +2138,6 @@ All right. First time caller line. You're on the air with Richard C. Hoagland. H
 [01:54:17] Caller 2 (Theodore):  
 Yes.
 
-[01:54:17] Caller 2 (Theodore):  
 This is Theodore in Tacoma, Washington.
 
 [01:54:19] Art Bell:  
@@ -2256,16 +2255,16 @@ Oh, you can. Very important. Well, then let's stop and do it.
 Well. People need to look to the National Space Science Data Center. They need to order the Apollo 10 sequence that was photographed in the Ukert region, which is AS10-32-4809 through AS10-32-4822. The words 4809, 10, 11, 12, 13, 14, right, et cetera, in sequence,
 
 [01:56:43] Art Bell:  
-right,
+Right,
 
 [01:56:44] Richard C. Hoagland:  
-in sequence. What you want ideally is to request order eight by ten negatives,
+In sequence. What you want ideally is to request order eight by ten negatives,
 
 [01:56:51] Art Bell:  
-eight by ten negatives,
+Eight by ten negatives,
 
 [01:56:52] Richard C. Hoagland:  
-eight by ten negatives. Now, computer persons pay very careful attention. You want to go to a local photographic supply facility, good photolab, photo shop. If you have a friend with a darkroom, you're in clover.
+Eight by ten negatives. Now, computer persons pay very careful attention. You want to go to a local photographic supply facility, good photolab, photo shop. If you have a friend with a darkroom, you're in clover.
 
 You want to make sectional enlargements of your negatives into very large prints. We've been using 20-by-24 print enlargements. Okay.
 
@@ -2495,13 +2494,13 @@ The film in the spacecraft were destroyed. That film is somewhere lying in a cra
 Right,
 
 [02:08:56] Richard C. Hoagland:  
-which are used to correct out any geometric irregularities. This is where things get really interesting. On the photo we've been getting from Washington, the shard, the mile and a half tower, cut off at the knees like the World Trade Tower, lopped off in a nuclear war,
+Which are used to correct out any geometric irregularities. This is where things get really interesting. On the photo we've been getting from Washington, the shard, the mile and a half tower, cut off at the knees like the World Trade Tower, lopped off in a nuclear war,
 
 [02:09:13] Art Bell:  
 Yes,
 
 [02:09:13] Richard C. Hoagland:  
-has one of these little registration marks right above it, sitting in the dark lunar sky, to the left of this glass cubical tower complex, located a few miles to the south. When I examined the photograph that Joe Gill sent me from the one in Hawaii, the little registration mark has moved to the south of the tower, seven miles to the south on the image.
+Has one of these little registration marks right above it, sitting in the dark lunar sky, to the left of this glass cubical tower complex, located a few miles to the south. When I examined the photograph that Joe Gill sent me from the one in Hawaii, the little registration mark has moved to the south of the tower, seven miles to the south on the image.
 
 [02:09:39] Art Bell:  
 Good lord, how can that?
@@ -2543,7 +2542,7 @@ Tampering, plus confirmation that this tower and the shard exist on two pictures
 Sure,
 
 [02:11:34] Richard C. Hoagland:  
-and freely gave them out. I mean, I've got a book that weighs 25 pounds, is about two feet by one foot. All right, enormous scale. You know, will give you a hernia carrying it around. It's everything you ever wanted to know about the Lunar Orbiter missions. It's got stunning photo after photo after photo after photo after photo inside.
+And freely gave them out. I mean, I've got a book that weighs 25 pounds, is about two feet by one foot. All right, enormous scale. You know, will give you a hernia carrying it around. It's everything you ever wanted to know about the Lunar Orbiter missions. It's got stunning photo after photo after photo after photo after photo inside.
 
 [02:11:53] Art Bell:  
 Early, early PR investment.
@@ -2555,7 +2554,7 @@ Early 1967, this came out.
 Yeah,
 
 [02:11:57] Richard C. Hoagland:  
-blue cover, gold embossed. I mean, the first cabin you got it from the U.S. Government Printing Office. You paid all of get this, 19 bucks for this priceless, priceless document.
+Blue cover, gold embossed. I mean, the first cabin you got it from the U.S. Government Printing Office. You paid all of get this, 19 bucks for this priceless, priceless document.
 
 One of our Mars mission members tried to get a copy because he's an amateur astronomer of this same catalog in the last half year. What he got, they charged him $85 for, and guess what, Art?
 
@@ -2691,7 +2690,7 @@ Okay.
 But it gets you an awful lot of increased resolution. But I know why they stayed up above 400 miles. Now,
 
 [02:17:17] Art Bell:  
-why?
+Why?
 
 [02:17:17] Richard C. Hoagland:  
 Because some of this stuff sticks up above 70 miles, and they would get whacked. It is a prayer, Art, that we didn't kill the astronauts. I will show you when you see the video. You will see something sailing by outside the window. We call the castle that is big enough and close enough to see the pigeons on it.
@@ -2708,7 +2707,7 @@ When it was new, this was a stunning, wondrous tour de force in architecture. It
 Well, I'd call this
 
 [02:18:21] Richard C. Hoagland:  
-amount of erosion we're seeing.
+Amount of erosion we're seeing.
 
 [02:18:23] Art Bell:  
 I'd call this a mega cover up, is what I'd call it.
@@ -2764,7 +2763,6 @@ Exactly.
 [02:20:30] Richard C. Hoagland:  
 So guess what BMDO did the morning that Clementine on May 3 was designed to leave lunar orbit? It announced it was closing down operations. It was killing the program. It was pulling the plug financially. New York Times boys and girls, I've got the clippings there on the video. You'll see them.
 
-[02:20:48] Richard C. Hoagland:  
 And it was only two senators and a congressman who hit the war path when they heard this that saved the program, because by Wednesday morning they had forced General O'Neill, head of BMDO to recant and somehow find $3.2 million to keep Clementine going to the Geographos rendezvous in August. On Saturday, a bad day for spacecraft in space. By the way, remember it was Saturday.
 
 [02:21:14] Art Bell:  
@@ -2795,7 +2793,7 @@ Well, yes, we do. We have Voyager and we have Galileo.
 All right,
 
 [02:22:10] Richard C. Hoagland:  
-and then we have Hubble and we have all the. I mean, this is a huge array of stuff. But this is what's really important. Why did why when they couldn't kill it financially? Don't you think it's cute that a couple days later they have a computer problem and it dies and disappears?
+And then we have Hubble and we have all the. I mean, this is a huge array of stuff. But this is what's really important. Why did why when they couldn't kill it financially? Don't you think it's cute that a couple days later they have a computer problem and it dies and disappears?
 
 [02:22:26] Art Bell:  
 Why would you think they would want to do that. In other words, they were leaving the moon. They were going on to investigate something that presumably doesn't have these structures on it. Why would they do it?
@@ -2813,13 +2811,13 @@ Well, there is a rumor. There was a rumor. Some of our team saw and heard a West
 Quickly
 
 [02:22:57] Richard C. Hoagland:  
-on NBC by Tom Brokaw that the next destination after the moon for
+On NBC by Tom Brokaw that the next destination after the moon for
 
 [02:23:02] Art Bell:  
 Mars
 
 [02:23:03] Richard C. Hoagland:  
-was Cydonia on Mars.
+Was Cydonia on Mars.
 
 [02:23:04] Art Bell:  
 Mars, Richard, hold on, we'll be right back. This is Coast to Coast AM. I'm Art Bell. We'll be right back. All right, now back to Richard C. Hoagland. Richard, you're back on the air.
@@ -3029,7 +3027,7 @@ We will.
 Are you? You're going to suggest this to him, and of course
 
 [02:30:51] Richard C. Hoagland:  
-we already did. I actually had a colleague of mine send a fax to his office, suggesting during Clementine that there was some work on anomalous photometric properties that predicted curious scattering.
+We already did. I actually had a colleague of mine send a fax to his office, suggesting during Clementine that there was some work on anomalous photometric properties that predicted curious scattering.
 
 [02:31:06] Caller 5 (Matt):  
 Yes.
@@ -3104,7 +3102,7 @@ Yeah. We will make sure.
 Well, I'd check it early in the morning. It'll already be full. All right. Fax number for Richard C. Hoagland, area code 201-271-1703. On the wild card
 
 [02:33:35] Richard C. Hoagland:  
-mission.
+Mission.
 
 [02:33:36] Art Bell:  
 Oh, right. On the wild card line, you're on the air with Richard C. Hoagland.
@@ -3209,7 +3207,7 @@ All right, on the wild card line, you're on the air with Richard C. Hoagland. He
 Good morning, Art. This is Greg KVI
 
 [02:39:07] Art Bell:  
-in Seattle.
+In Seattle.
 
 [02:39:07] Caller 8 (Greg):  
 Yes, Tacoma actually.
@@ -3227,7 +3225,7 @@ Thank you.
 In your book, you laid out three possibilities of the origin of the monuments of Mars, and it seems now that you're kind of changing your mind on that. That you're opening yourself up to the possibility of maybe there was a technical civilization here before
 
 [02:39:31] Richard C. Hoagland:  
-on Mars. You mean?
+On Mars. You mean?
 
 [02:39:32] Caller 8 (Greg):  
 No, here.
@@ -3276,7 +3274,7 @@ All right. Good. The provisional dating. Now everybody hold on to your seats. Be
 Oh yes,
 
 [02:41:28] Richard C. Hoagland:  
-yes. It almost entered.
+Yes. It almost entered.
 
 [02:41:30] Art Bell:  
 Yes.
@@ -3292,10 +3290,10 @@ Now, why do I pick that time? Now, right away, that means they're not human. The
 Well, of the pond
 
 [02:42:23] Richard C. Hoagland:  
-scum
+Scum
 
 [02:42:23] Art Bell:  
-of the present generation of humans.
+Of the present generation of humans.
 
 [02:42:26] Richard C. Hoagland:  
 Well, but let's keep that for a moment on the shelf. All right, getting out here, and I didn't pick the half billion year thing just by accident. If the erosional curves are real, and if this stuff is that awesomely, achingly, incredibly old, that means this. These guys were there when life on Earth was not. Now look at the coincidence, because that half-billion-year time frame is suddenly when life on Earth took a dramatic, and startling, and stunning upturn.
@@ -3409,7 +3407,7 @@ Well, I don't because it's just a name. All right.
 Well,
 
 [02:50:11] Richard C. Hoagland:  
-it is. It means someone who has spent a lot of time getting to be an expert. And I used to take it as a kind of a weird compliment because when my friends were running around dissipating, I was looking at lunar data and now is paying off.
+It is. It means someone who has spent a lot of time getting to be an expert. And I used to take it as a kind of a weird compliment because when my friends were running around dissipating, I was looking at lunar data and now is paying off.
 
 [02:50:25] Art Bell:  
 Well, all right, Richard, I don't like it. I don't like nerd. It's insulting and it doesn't do justice to the work that's been done by the individual who has the knowledge that's being scoffed at. I don't like nerd. Hello there, on the wild card line, you're on the air with Richard C. Hoagland.
@@ -3436,13 +3434,13 @@ Wait, well, one of the problems that we're going to have is now separating on th
 Right. It's a hex. The hexagon is the center of the cube, which is the key part to my theory. Well, the
 
 [02:51:45] Richard C. Hoagland:  
-of course, is two interlocked tetrahedra.
+Of course, is two interlocked tetrahedra.
 
 [02:51:47] Caller 9 (Gary):  
 Yeah, and you know, twenty-seven
 
 [02:51:49] Richard C. Hoagland:  
-lines on the general cubic surface, hyperdimensional solution by Coxeter and others.
+Lines on the general cubic surface, hyperdimensional solution by Coxeter and others.
 
 [02:51:54] Caller 9 (Gary):  
 Right now, the thing I want to point out is that the reason I think the government wants to suppress this data immensely is the fact that if you have access to the unified field theory, you understand how systems work, and if you apply that to sociology, you understand that the chaos in this country is artificially created so that the forms of order basically have all the power and can control what goes on. So it's a power thing; it's retaining power to suppress this. And I think that it would it's in their best interest to try and keep it from the public so they don't think about.
@@ -3487,7 +3485,7 @@ And we have not been able to say anything because I have had to build the airtig
 Well, I certainly, I absolutely agree, Richard. That if you had come out and you weren't ready, it would have been disastrous, even to a future look into this. Yep. And so,
 
 [02:53:23] Richard C. Hoagland:  
-well, see, this, by the way, is why all those kooky idiotic books by Cooper and others about the insanity going on the moon have all been disinformation. We have been subjected to a absolutely brilliant disinformation campaign from the day that Armstrong stepped foot on the moon, which basically had the effect of marginalizing and segregating various parts of the population. There's a whole cadre of books that basically the bottom line is we never went there. It was all done in a hangar in Phoenix.
+Well, see, this, by the way, is why all those kooky idiotic books by Cooper and others about the insanity going on the moon have all been disinformation. We have been subjected to a absolutely brilliant disinformation campaign from the day that Armstrong stepped foot on the moon, which basically had the effect of marginalizing and segregating various parts of the population. There's a whole cadre of books that basically the bottom line is we never went there. It was all done in a hangar in Phoenix.
 
 [02:53:51] Art Bell:  
 Right. Well, obscuring reality with the fantastic. Yes.
@@ -3538,7 +3536,7 @@ Hi, Kevin.
 Hi. Listen, I've got a bunch of notes here, and I was curious, Mr. Hoagland. Good evening or good morning. I was wondering if you could tell me again the equilateral triangles in relationship to the clock again,
 
 [02:54:58] Richard C. Hoagland:  
-the relationship to the clock.
+The relationship to the clock.
 
 [02:55:00] Caller 10 (Kevin):  
 Yeah, you were saying that one triangle was.
@@ -3556,7 +3554,7 @@ And then the other triangle, which is formed by taking the bright highlight part
 Okay,
 
 [02:55:41] Richard C. Hoagland:  
-and you'll see this on the video very clearly because we did a false color. We substituted color for grayscale.
+And you'll see this on the video very clearly because we did a false color. We substituted color for grayscale.
 
 [02:55:47] Caller 10 (Kevin):  
 Well, that was what I thought you had said, and I had drawn that out. And oddly enough, that appears to me similar to the Star of David.
@@ -3568,19 +3566,19 @@ Exactly, the flag of Israel.
 So that's
 
 [02:55:57] Richard C. Hoagland:  
-a two-dimensional tetrahedron, you know, interlocked tetrahedron.
+A two-dimensional tetrahedron, you know, interlocked tetrahedron.
 
 [02:56:01] Caller 10 (Kevin):  
 So given everything that you said so far, if you were to try to communicate with some species or something in the future,
 
 [02:56:09] Richard C. Hoagland:  
-right?
+Right?
 
 [02:56:10] Caller 10 (Kevin):  
 Let's say you would try and draw something was that was for sure not occur in nature, which would be a circle, and any given straight line actually doesn't occur in nature as well as I know,
 
 [02:56:24] Richard C. Hoagland:  
-or repetitive straight lines in any geometric pattern.
+Or repetitive straight lines in any geometric pattern.
 
 [02:56:27] Caller 10 (Kevin):  
 So the Star of David. But when you said that, I'm like, oh man.
@@ -3589,7 +3587,7 @@ So the Star of David. But when you said that, I'm like, oh man.
 If you're not familiar with our Mars work, you have to see the UN briefing. It's not just a geometry; it's a specific geometry designed to communicate a specific level of information
 
 [02:56:45] Caller 10 (Kevin):  
-that that cannot occur naturally.
+That that cannot occur naturally.
 
 [02:56:47] Richard C. Hoagland:  
 That's right.
@@ -3607,7 +3605,7 @@ At about twelve o'clock local time.
 Okay, so you missed my
 
 [02:57:08] Caller 10 (Kevin):  
-which is about an hour, I believe, after you started.
+Which is about an hour, I believe, after you started.
 
 [02:57:10] Richard C. Hoagland:  
 Yeah, you missed my discussion. The Brookings report. What we have found is a NASA study that was commissioned very early in NASA's history, a few months after it was formed in '58, which basically told the agency that if they discovered artifacts or evidence of ETs, they should hush them up because if they didn't, they might destroy civilization. Exactly. So we've had this ticking logical time bomb at the heart of the edifice. So we have a whole bunch of honest, visionary, dedicated people, and deep inside, they're serving a structure which basically can't fulfill their dreams because if it does, they've been told they will destroy that which they hold most dear.
@@ -3662,7 +3660,7 @@ I don't have it in front of me.
 All right,
 
 [02:59:35] Richard C. Hoagland:  
-but it's so easy to find.
+But it's so easy to find.
 
 [02:59:36] Art Bell:  
 Okay. On the wildcard line, you're on the air with Richard C. Hoagland. Hello.
@@ -3740,28 +3738,27 @@ Tell you what, Richard. A lot of people listening do know Mr. Gates.
 Well, if Mr. Gates wants to go down in history as opening the system
 
 [03:01:19] Caller 12 (James):  
-exactly
+Exactly
 
 [03:01:20] Richard C. Hoagland:  
-and providing a renaissance for the American century, this is the way to do it.
+And providing a renaissance for the American century, this is the way to do it.
 
-[03:01:25] Richard C. Hoagland:  
 The space program, gentlemen, was stillborn. The Kennedy vision never got off the launching pad. It was choked off by a bunch of timid wimps.
 
 [03:01:33] Caller 12 (James):  
 Right,
 
 [03:01:34] Richard C. Hoagland:  
-and we've got to take it back.
+And we've got to take it back.
 
 [03:01:35] Caller 12 (James):  
 There's two things that come to mind in listening to your
 
 [03:01:39] Art Bell:  
-very quickly, caller. Yes,
+Very quickly, caller. Yes,
 
 [03:01:41] Caller 12 (James):  
-about one in Genesis, it talks about the Lord looked down and he saw that there was nothing impossible for man when he was watching them build the Tower of Babel, and that they were using very advanced materials like bituminous byproducts for the mortar and whatever else, and that by scrambling their tongues and whatever else like that, they had to disband their project. And also another.
+About one in Genesis, it talks about the Lord looked down and he saw that there was nothing impossible for man when he was watching them build the Tower of Babel, and that they were using very advanced materials like bituminous byproducts for the mortar and whatever else, and that by scrambling their tongues and whatever else like that, they had to disband their project. And also another.
 
 [03:02:00] Art Bell:  
 All right, there won't, caller. There's not going to be time. Thank you, and Richard, I want you to hold on for a moment.
@@ -3772,7 +3769,7 @@ It'll be back now to Richard C. Hoagland. Richard, mm-hmm. You ready?
 I guess
 
 [03:02:11] Art Bell:  
-you're holding up.
+You're holding up.
 
 [03:02:12] Richard C. Hoagland:  
 I think so.
@@ -3892,10 +3889,10 @@ And he said, " Yes. Are you aware, Art, that Buzz Aldrin is publishing with anot
 No, my God, really, really,
 
 [03:06:44] Richard C. Hoagland:  
-really,
+Really,
 
 [03:06:45] Art Bell:  
-he's in the middle of that now.
+He's in the middle of that now.
 
 [03:06:46] Richard C. Hoagland:  
 Yep. Now, what do you suppose that's all about?
@@ -3942,7 +3939,6 @@ Yeah, it's late. It's right. Hello, on the wild card line, you're on the air wit
 [03:07:56] Caller 15 (Jason):  
 Hello, Art. Hello, Richard.
 
-[03:07:57] Caller 15 (Jason):  
 This is Jason Bellingham.
 
 [03:07:59] Art Bell:  
@@ -3976,7 +3972,7 @@ Yeah, funny chemistry was the was the. Although, if you actually look at the det
 You're not,
 
 [03:08:51] Richard C. Hoagland:  
-and no one has had the temerity, the chutzpah, to basically ask them what's really going on to show us the data. When you look at those experiments, they did not duplicate Levin's curves or Oyama's curves or some of the other real experiments from Mars. They came close, but in this game, close is no cigar. If we just came close, what do you think they would do to us?
+And no one has had the temerity, the chutzpah, to basically ask them what's really going on to show us the data. When you look at those experiments, they did not duplicate Levin's curves or Oyama's curves or some of the other real experiments from Mars. They came close, but in this game, close is no cigar. If we just came close, what do you think they would do to us?
 
 [03:09:17] Richard C. Hoagland:  
 You got to have it, and they didn't have it. But they lived on their reputation, and until they killed seven human beings, all right, which was an agency disaster of the first magnitude, we basically let them have a free ride.
@@ -4078,7 +4074,7 @@ Yes, George. What's his name? Leonard. George Leonard. I unfortunately think I t
 I don't know,
 
 [03:12:36] Richard C. Hoagland:  
-but I've got it here with his photographs. I think that, frankly, looking at those pictures, there's nothing there. I think that's part of the disinformation. If it isn't, I think Mr. Leonard was incredibly naive, and I think what he interprets as what he calls them X beams and drillers and all that is massive mega engineering that no one in the right mind would ever have proposed.
+But I've got it here with his photographs. I think that, frankly, looking at those pictures, there's nothing there. I think that's part of the disinformation. If it isn't, I think Mr. Leonard was incredibly naive, and I think what he interprets as what he calls them X beams and drillers and all that is massive mega engineering that no one in the right mind would ever have proposed.
 
 But in looking at his photographs, they're so bad in quality compared to what we've got, and plus the technology, all he had was basically prints from NASA headquarters or from Goddard, and then he would photographically enlarge them.
 
@@ -4155,7 +4151,7 @@ Oh yes, absolutely. I mean, you ought to have Bruce Cornett on from Lamont. He's
 All right. Well, this story is important enough, so when you get them the data that you feel would convince them,
 
 [03:18:25] Richard C. Hoagland:  
-they're going to get they're going to get their video the same as you're going to get.
+They're going to get they're going to get their video the same as you're going to get.
 
 [03:18:28] Art Bell:  
 I understand, but theirs is a scientific look, mine is just a look, and so you get.

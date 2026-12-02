@@ -847,7 +847,7 @@ All right, I have a question for you, caller, just before he answers. If you wer
 What would I do
 
 [00:44:22] Art Bell:  
-after having had your first experience? Yeah, what would you do?
+After having had your first experience? Yeah, what would you do?
 
 [00:44:25] Caller 15:  
 Take precautions. I don't know.
@@ -2039,7 +2039,7 @@ How you doing? I have a question for Mr. Templar. I wonder if he knows what year
 Well, obviously that's a
 
 [01:46:33] Art Bell:  
-trick question.
+Trick question.
 
 [01:46:35] James S. Templar:  
 That's obviously I know what year we're living in. What point is that?

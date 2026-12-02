@@ -367,7 +367,7 @@ So, since there is, I'm very favorable toward the evidence that there is a geome
 What do we know about Mars's past scientifically? In other words, you said there was water on the planet at one time, or there was evidence there was water. What about atmosphere? Is there any way to know what once was?
 
 [00:41:38] Stanley McDaniel:  
-I have to bow out on that. When I'm not an expert planetologist on Mars, that wasn't my job here with this document. But I believe that it's it's understood that there may have been more atmosphere on Mars in the past. There have been some articles come out on this recently, speculating about possible warm periods with more atmosphere and conditions that could promote life, but I don't have the data enough to say whether or not there was a richer atmosphere.
+I have to bow out on that. When I'm not an expert planetologist on Mars, that wasn't my job here with this document. But I believe that it's understood that there may have been more atmosphere on Mars in the past. There have been some articles come out on this recently, speculating about possible warm periods with more atmosphere and conditions that could promote life, but I don't have the data enough to say whether or not there was a richer atmosphere.
 
 [00:42:11] Art Bell:  
 All right, let's deal with NASA a little bit. They claim, I guess, that the face on Mars is a trick of light and shadow.
@@ -430,7 +430,7 @@ Well, they have not seemed very sincere throughout all of this. I'm curious, wit
 I take exception to that characterization. Running about the nation, well,
 
 [00:49:57] Art Bell:  
-electronically and doing interviews.
+Electronically and doing interviews.
 
 [00:49:58] Stanley McDaniel:  
 Every time anybody mentions Richard C. Hoagland, there's been an effort to build up an image that Richard C. Hoagland is somehow the bad boy. I don't know how that gets out, but I have dealt with this man for over a year, and I don't find him to be
@@ -746,7 +746,7 @@ It was Richard C. Hoagland's view again that it might even be sending pictures b
 Right.
 
 [01:22:47] Art Bell:  
-that might check on signals that are coming back.
+That might check on signals that are coming back.
 
 [01:22:49] Stanley McDaniel:  
 Could have, it could have begun taking photographs as early as November 8, I believe, based on the data up to the moment that we lost it.
@@ -758,7 +758,7 @@ Let's approach it from this angle: if you were in NASA and you wanted to do the 
 Well, the argument against that is that it takes too many people to run the mission, and therefore it couldn't be hidden. I don't know how that would be given the government's activities. It's possible. I think that a whole clandestine operation could be underground, underneath JPL or somewhere. Or at
 
 [01:23:49] Art Bell:  
-perhaps another large Earth station somewhere else on Earth.
+Perhaps another large Earth station somewhere else on Earth.
 
 [01:23:54] Stanley McDaniel:  
 Yeah, who knows? I mean, if there was a deliberate need to do that, it certainly could be done. I imagine.

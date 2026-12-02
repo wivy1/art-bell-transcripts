@@ -2,9 +2,7 @@
 **Date:** 1994-09-18  
 **Host:** Art Bell  
 **Guest:** David Scott  
-**Contributors:** Linda Moulton Howe (correspondent and recorded interviewer), R. W. Whitfield (apparent inserted interview excerpt)  
 **Topics:** Alien Abductions, Souls and Spirits, Life After Death  
-**Recording date:** The opening affiliate announcements also survive in the September 25 recording. This cut includes an apparent R. W. Whitfield excerpt of unknown original date and ends during the David Scott interview.  
 
 [00:00:00] Art Bell:  
 Things in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
@@ -256,7 +254,7 @@ Yes, that's- that's very true. This- this Earth itself is a spirit realm. You se
 That's right.
 
 [00:29:28] David Scott:  
-and that the ones closest to the Earth were the darker realms. People who have seen ghosts, yes, I believe that there are spirits trapped here on Earth, and what traps them here is their unwillingness to give up the temporal cravings, the appetites that we are all endowed with, that they are still attached to the things of this Earth.
+And that the ones closest to the Earth were the darker realms. People who have seen ghosts, yes, I believe that there are spirits trapped here on Earth, and what traps them here is their unwillingness to give up the temporal cravings, the appetites that we are all endowed with, that they are still attached to the things of this Earth.
 
 [00:29:53] Art Bell:  
 Well, that implies some kind of choice.
@@ -279,10 +277,10 @@ Without your ongoing knowledge that that is occurring? I mean, you're just sitti
 And that's- it's very possible. Now, you see, again, though, I have to say here that if you are being challenged by a spirit from a dark realm, it's because of your choices that you've made. If you're so focused on spiritual matters and if you pursue a spiritual path, you're protected from these things yourself by your own will. You see,
 
 [00:31:18] Art Bell:  
-and
+And
 
 [00:31:19] David Scott:  
-but most people they- they seem to live their lives in such a way as to negate any possibility of a hereafter or a life after death or any consequences thereafter, or any blessings thereafter, and we merrily go along with the flow.
+But most people they- they seem to live their lives in such a way as to negate any possibility of a hereafter or a life after death or any consequences thereafter, or any blessings thereafter, and we merrily go along with the flow.
 
 [00:31:38] Art Bell:  
 David, let me ask you about the nature of the soul, since it is apparently the thing that traverses from one existence to another. I guess- is it?
@@ -387,7 +385,7 @@ Would you describe what your- what you believe and the avenues you pursue as kin
 New Age
 
 [00:38:51] Art Bell:  
-type. New Age, yeah.
+Type. New Age, yeah.
 
 [00:38:52] David Scott:  
 Ah, geez, I have a real problem with that. Yes, New Age philosophy and New Age thought is truly the popular thing now, and specifically, it's popular for people who want to justify- Oh, I'm trying to say this in a nice way. Trying to justify their current lifestyle. Instead of calling on their Heavenly Father, they- they call on the universal intelligence. Instead of following after one perfect man, they say, you know, "You create your own reality," and everyone, you know, there- there are great teachers throughout the world: Buddha, Gandhi, you know, all these things.
@@ -487,10 +485,10 @@ All right. Well, I'm a big boy. I can face up to facts the way they- they really
 Okay. Let's- let's step into- into what
 
 [00:46:32] Art Bell:  
-what
+What
 
 [00:46:33] Unknown Speaker 2:  
-we mean by there's no- by change. All right, all right. We know for a fact now the Hubble-
+We mean by there's no- by change. All right, all right. We know for a fact now the Hubble-
 
 [00:46:56] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Four. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -577,7 +575,7 @@ Yes. But I choose, and I- you apparently do as well, to try to pursue the truth.
 [00:54:00] David Scott:  
 As I have pursued it, which is empirical, relating everything to myself. Of course, you have to you have to gather evidence from other people's experience, but then you have to compare it with what your experience has been in life. If you choose to live your life in such a way as to be open to the possibility that there is a spiritual level of mankind, evidence will be presented to you throughout your lifetime that you are a spiritual being. On the other hand, if you don't believe those things, you're not going to find evidence for it.
 
-Sort of like when a physicist tries to determine whether or not light is a wave or a particle. They have experiments that show that light is both a wave and a particle. But now what they're discovering is, is that when you go into the experiment, you will find precisely what it is that you're looking for. So one scientist who feels it's a wave will prove it's a wave, and one scientist who thinks it's a particle will prove that it's a particle. You see, it's it's just a matter of what you are going into with your personal prejudices or your personal bias. That's the best I can do.
+Sort of like when a physicist tries to determine whether or not light is a wave or a particle. They have experiments that show that light is both a wave and a particle. But now what they're discovering is, is that when you go into the experiment, you will find precisely what it is that you're looking for. So one scientist who feels it's a wave will prove it's a wave, and one scientist who thinks it's a particle will prove that it's a particle. You see, it's just a matter of what you are going into with your personal prejudices or your personal bias. That's the best I can do.
 
 [00:55:11] Art Bell:  
 All right, let's go to the telephone if you wouldn't mind, David, and let's begin to take some questions. This is, if anything, certainly a fascinating, absolutely a fascinating topic. Are you up for that?
@@ -902,7 +900,7 @@ That realm is pretty much described as one that has halls of learning. It is a r
 It's sort of like let's say you live in this world here, but it's continual light. Everything is in perfect order. There is no sadness. There is no despair. There's no depression. You're free to choose the path of learning that you want to learn.
 
 [01:15:31] David Scott:  
-The halls of learning are fascinating to me. Where Betty Eadie describes them a little bit in her book, Dannion Brinkley in his book, Saved by the Light, describes them a little bit, and what you find is is that it's pretty much the same way here. Only there's there it's it's perfection, it's continual summertime. Does that get close to answering your question?
+The halls of learning are fascinating to me. Where Betty Eadie describes them a little bit in her book, Dannion Brinkley in his book, Saved by the Light, describes them a little bit, and what you find is is that it's pretty much the same way here. Only there's there it's perfection, it's continual summertime. Does that get close to answering your question?
 
 [01:16:02] Art Bell:  
 It sounds a little like you're going to a very warm, light library.
@@ -986,7 +984,7 @@ Well, I wanted to be heard of Subud because we found Subud in England and brough
 Okay, apparently the
 
 [01:19:47] Caller 8 (Bob):  
-way of of letting people experience the union with with life force or spirit.
+Way of of letting people experience the union with with life force or spirit.
 
 [01:19:55] Art Bell:  
 All right. Well, I guess we both don't know what you mean. Sorry, Bob. On the toll-free line, you're on the air with David Scott. Hi.
@@ -1018,10 +1016,10 @@ And I kind of believe that that everybody that was ever around is coming back to
 All right.
 
 [01:20:52] Unknown Speaker 5:  
-certainly a possibility that
+Certainly a possibility that
 
 [01:20:55] Art Bell:  
-that they're going to get everybody back in the pool for the big event?
+That they're going to get everybody back in the pool for the big event?
 
 [01:20:59] David Scott:  
 Yeah, it's certainly a possibility, but that's again out of my realm of understanding.
@@ -1381,7 +1379,7 @@ Oh yes.
 I've studied the Bible and other religions, and so we have a lot in common. I also had a near-death experience. I don't know if I've described that to you, Art,
 
 [01:45:15] Art Bell:  
-but you know, no, you're not. Go right ahead if you'd like.
+But you know, no, you're not. Go right ahead if you'd like.
 
 [01:45:19] Caller 16 (Martin):  
 Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about ten feet above my- my body, around the ceiling. That was my vantage point.
@@ -1524,7 +1522,7 @@ But it doesn't matter. It really doesn't matter. The point being is that what I'
 I understand.
 
 [01:53:01] David Scott:  
-or dogma, because the spiritual experience goes beyond religion.
+Or dogma, because the spiritual experience goes beyond religion.
 
 [01:53:05] Art Bell:  
 How, though, as a matter of curiosity, do you think the Mormon Church would react to what you're saying? That answers it very well, David. Stand by. We're at the bottom of the hour, and we'll be right back. You're listening to Dreamland on the CBC Radio Network. We're talking about what may or may not come after. David Scott says he thinks he knows, and he's been telling us about it, and will continue that process.
@@ -1898,7 +1896,6 @@ I'm a creator, or I understand some of the the Orthodox Jews refer to the Master
 [02:11:28] David Scott:  
 Or the Great I Am.
 
-[02:11:31] David Scott:  
 Yeah. You know, it's interesting that some of the things that you were saying. Every man or woman on this planet can know the truth for themselves, and I would highly encourage them to seek the truth on their own and to never ever accept one man or woman's word for it. You can go to your father or mother or the Great I Am and find the truth for yourself. The Spirit of the Lord will reveal to you anything that you want to know.
 
 [02:12:02] Caller 27:  

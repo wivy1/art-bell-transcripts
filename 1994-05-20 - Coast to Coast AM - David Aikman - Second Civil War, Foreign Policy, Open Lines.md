@@ -110,10 +110,10 @@ That's right.
 So that's hanging, and then of course there's Haiti. I believe at midnight tonight, the sanctions, which ABC yesterday called a big blunt instrument,
 
 [00:08:38] David Aikman:  
-right,
+Right,
 
 [00:08:39] Art Bell:  
-will descend on Haiti, allowing only food, medicine, and that's it. Right. In.
+Will descend on Haiti, allowing only food, medicine, and that's it. Right. In.
 
 [00:08:43] David Aikman:  
 Yes.
@@ -140,7 +140,7 @@ Well, that's a very good question, Art, and the answer has to start with the fac
 Yes,
 
 [00:11:05] David Aikman:  
-you may recall.
+You may recall.
 
 [00:11:06] Art Bell:  
 I do.
@@ -174,10 +174,10 @@ Basically, Mr. Farrakhan, rather calmly and rationally, told Barbara Walters tha
 Well, that's quite extraordinary,
 
 [00:14:10] Art Bell:  
-and of course
+And of course
 
 [00:14:11] David Aikman:  
-we know what the consequences would be.
+We know what the consequences would be.
 
 [00:14:12] Art Bell:  
 Yes, and so. there is that aspect. Then there is the financial aspect. I believe this country is headed towards some sort of a fall off the cliff somewhere down the line economically if we don't begin really doing something about the debt. And we have reduced, of course, the percentage of growth of the deficit. But people don't really understand. We're just reducing the growth of it, and perhaps pushing the date back a little bit by which collapse would occur. But we have not yet solved the problem by a long shot.
@@ -201,19 +201,19 @@ Because every time I actually set out to write, you know, the events that led up
 Well, how would you, if you were trying to entice somebody to read your book,
 
 [00:16:02] David Aikman:  
-right?
+Right?
 
 [00:16:03] Art Bell:  
 What would you tell them about it, or what particular review do you like? There are several on your book,
 
 [00:16:12] David Aikman:  
-right? I think what I'd like to do is to say this is not so much a prophecy as a warning. These are events that could plausibly happen, I believe, at the chain of a certain series of circumstances, which many people are saying will in fact happen, like Iran acquiring nuclear weapons. In fact, one of the points in the book, Art, that I think you had noticed earlier, was that this was the first work of fiction, and maybe the first work of non-fiction, that projects what Russia would be like if the ultra-nationalist Vladimir Zhirinovsky were in charge.
+Right? I think what I'd like to do is to say this is not so much a prophecy as a warning. These are events that could plausibly happen, I believe, at the chain of a certain series of circumstances, which many people are saying will in fact happen, like Iran acquiring nuclear weapons. In fact, one of the points in the book, Art, that I think you had noticed earlier, was that this was the first work of fiction, and maybe the first work of non-fiction, that projects what Russia would be like if the ultra-nationalist Vladimir Zhirinovsky were in charge.
 
 [00:16:53] Art Bell:  
 Yes,
 
 [00:16:54] David Aikman:  
-and I had no idea when I wrote the book that he would do as well as he did in the elections. But I'm not surprised in a way.
+And I had no idea when I wrote the book that he would do as well as he did in the elections. But I'm not surprised in a way.
 
 [00:17:02] Art Bell:  
 The word is that his popularity, to some degree, has faded. I don't know whether that's accurate or not. Do you?
@@ -225,7 +225,7 @@ Yes, I think he probably has definitely gone down somewhat, but the point of the
 Well, that's kind of ominous. How he will do to some degree depends on how Mr. Yeltsin does,
 
 [00:17:52] David Aikman:  
-right?
+Right?
 
 [00:17:52] Art Bell:  
 And how's he doing?
@@ -381,7 +381,7 @@ Well, I think that's a very accurate observation. I don't think Washington has a
 Yes,
 
 [00:30:31] David Aikman:  
-they are second nature, and you enjoy them, and the vast majority of people use them in a very proper and appropriate way. The other thing, of course, is that I don't think people in America's cities, and of course this covers Washington, are aware of the extent to which this sense of being drawn into a sort of international economic web, for many people, especially independent business types, has very sinister kind of overtones.
+They are second nature, and you enjoy them, and the vast majority of people use them in a very proper and appropriate way. The other thing, of course, is that I don't think people in America's cities, and of course this covers Washington, are aware of the extent to which this sense of being drawn into a sort of international economic web, for many people, especially independent business types, has very sinister kind of overtones.
 
 [00:31:04] Art Bell:  
 Well, it does. What do you think George Bush meant when he talked about the new world order? And I note that we've not really heard those words from the lips of our new president.
@@ -467,10 +467,10 @@ What is your question, sir?
 Well, the question here is in foreign policy, where these real severe things are taking place, the American people do want do not want the military youth now. At the same time that this happens, they are closing up military bases now. This is with Time Magazine, and if they would print in Time Magazine, right, the amount of people, foreign people, foreign people that we have now, presently, undocumented foreign people in the United States. That's part of policy. I would buy the magazine. Secondly,
 
 [00:39:37] David Aikman:  
-well, actually,
+Well, actually,
 
 [00:39:37] Art Bell:  
-all right, thank you.
+All right, thank you.
 
 [00:39:39] David Aikman:  
 I appreciate that comment because actually we had a special issue on the entire spectrum of immigration, including very, very extensive coverage on illegal immigration or undocumented immigration, as it's sometimes called, a few months ago last year. So I don't think we've shied away from this topic and the considerable threat that many Americans, justifiably, I think, feel that it poses to their way of life.
@@ -498,7 +498,6 @@ If you do that, you change the ground rules, and the other side gets no less nas
 [00:42:31] Art Bell:  
 Mm-hmm.
 
-[00:42:31] Art Bell:  
 Larry Nichols is the name I was trying to think of.
 
 [00:42:34] David Aikman:  
@@ -673,7 +672,7 @@ Well, but even his name isn't listed in all movies he's done. When you look up a
 Well, that's
 
 [00:55:46] Caller 7 (Brian):  
-blacklisted.
+Blacklisted.
 
 [00:55:47] David Aikman:  
 That's because it's not a general release movie.
@@ -691,7 +690,7 @@ I know that. Yes, I'm aware of that. So I had to offer a reward here locally to 
 Well, maybe you should set up in business. That's
 
 [00:56:03] Caller 7 (Brian):  
-very welcome.
+Very welcome.
 
 [00:56:04] Art Bell:  
 Any questions, Brian?
@@ -859,10 +858,10 @@ I'm calling to ask you a couple of questions, David. well, the Waco story is so 
 Yeah,
 
 [01:04:01] Caller 11:  
-that's outrageous. I cannot believe that someone is not. We've got still got innocent people in jail here,
+That's outrageous. I cannot believe that someone is not. We've got still got innocent people in jail here,
 
 [01:04:09] David Aikman:  
-right?
+Right?
 
 [01:04:09] Caller 11:  
 And no one is, you know, bringing this to light in the national media. It's like they, there's, in my opinion, there's no doubt there is a huge cover-up going on in this story, and it's outrageous that our attorney general is a criminal, a huge criminal, and I think that you know what's going to happen is if another instance like this happens again in you know art you were telling about Beckman that's a big story
@@ -978,7 +977,7 @@ No, I didn't mean it from the point of view of.
 I understand.
 
 [01:14:32] David Aikman:  
-bearing arms advocates, I certainly understand that point of view. But I think, from the other point of view, getting back to what we were talking about earlier, you have many people who believe that as long as they have a peaceful life, as they understand that, they don't care what kind of powers the government has. And you know, if you're living in a big city, you feel pretty helpless anyway.
+Bearing arms advocates, I certainly understand that point of view. But I think, from the other point of view, getting back to what we were talking about earlier, you have many people who believe that as long as they have a peaceful life, as they understand that, they don't care what kind of powers the government has. And you know, if you're living in a big city, you feel pretty helpless anyway.
 
 So you tend to want Big Brother to come and keep the streets clean, and you don't mind too much if he takes away your rights because you don't really know what rights are.
 
@@ -1840,7 +1839,7 @@ Okay, so I was just curious, being part of the mainstream or with a large magazi
 All right, it's a good question, David. Red Beckman is a tax protester,
 
 [02:02:23] David Aikman:  
-right?
+Right?
 
 [02:02:24] Art Bell:  
 In Montana, and then there, of course, there's Randy Weaver in Idaho, and there's the Waco, Texas, business. What about the mainstream press and these kind of things?
@@ -2041,7 +2040,7 @@ How long would he be able to hide that? How long was he able to hide that?
 Well, see, if you I suppose if you have to wear it for quite a while before you get that hole to where it won't close up. So that was a real hard thing to do to keep taking it out and trying to put it
 
 [02:21:01] Art Bell:  
-also been very painful.
+Also been very painful.
 
 [02:21:03] Caller 31:  
 It was. It got infected, and that's how I found out.
@@ -2086,7 +2085,7 @@ Well, it goes beyond crude. It's beyond the pale.
 Yeah,
 
 [02:22:13] Caller 31:  
-and I really, I just can't imagine that. Here's a woman he didn't know before, and all of a sudden he drops his trousers.
+And I really, I just can't imagine that. Here's a woman he didn't know before, and all of a sudden he drops his trousers.
 
 [02:22:21] Art Bell:  
 Yeah, I know, I know.
@@ -2268,7 +2267,7 @@ Oh.
 And then actually Tuesday morning we begin the live stuff. But
 
 [02:32:10] Caller 2 (Sunshine):  
-okay, okay, I'll accept.
+Okay, okay, I'll accept.
 
 [02:32:12] Art Bell:  
 Okay, good.
@@ -2514,7 +2513,7 @@ Well, let's see. I suppose Castro might join in.
 Yeah,
 
 [02:42:37] Art Bell:  
-and there are some others.
+And there are some others.
 
 [02:42:39] Caller 36 (Leonard):  
 But do those guys even get together with one another? I wonder if there's even a possibility of them working with one another. If there's a
@@ -2532,7 +2531,7 @@ They could get together in a cartel and simply publicly announce they are renegi
 Really,
 
 [02:43:31] Art Bell:  
-sure.
+Sure.
 
 [02:43:32] Caller 36 (Leonard):  
 Oh, see, I've been a big fan of Dan Quayle's for a long time, and they had a good program on him on Nightline tonight. Did you get a chance to see it?
@@ -2957,7 +2956,7 @@ No, no, it wasn't. That was during Desert Storm.
 Yeah, but that was
 
 [03:00:56] Caller 45 (The Conservative Nightmare):  
-after the taxes.
+After the taxes.
 
 [03:00:57] Art Bell:  
 It was after the taxes. Well, that's true, isn't it? You're right. You're right.
@@ -3114,7 +3113,7 @@ Well, I was. If I had been president, I would not have pardoned
 Richard Nixon was a president,
 
 [03:06:04] Caller 47 (Nick the Radical):  
-but he had that power to continue the government of the United States as a democracy. You've got to have the power.
+But he had that power to continue the government of the United States as a democracy. You've got to have the power.
 
 [03:06:12] Caller 44:  
 Yeah, we need to start being like a democracy and stop having the people on your side telling us what we're going to do, every move we're going to make, what we're going to eat, what we're going to drink, how we're going to live.
@@ -3330,7 +3329,7 @@ Oliver North has the right to run for senator in that state, Virginia, wherever.
 Okay, yeah,
 
 [03:13:45] Caller 47 (Nick the Radical):  
-he has that right.
+He has that right.
 
 [03:13:46] Caller 44:  
 People who have done things wrong, they should run for senator.

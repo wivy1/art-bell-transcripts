@@ -537,7 +537,7 @@ You're you're coming at this from sort of a new age perspective.
 [00:38:43] Lori Toye:  
 I truly am, and I'm probably coming at it in a in in working at a blend of philosophy and science, and then also spirituality. I wouldn't call it religion; I call it spirituality.
 
-It's kind of interesting. I've I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
+It's kind of interesting. I've I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
 
 For instance, now I'm not going to get into Darwin, although we could get into it later, but years and years and years ago, and I'm going to share a little bit of of what what is our what is myth or storytelling, as I understand it from the background that I have, is that mankind was asexual. And mankind was like this primal glob ooze.
 
@@ -607,7 +607,7 @@ Everyone's saying the same thing. It's just how it's said.
 
 You know, everyone has an ear that can only hear things a certain way. and and with New Age, it's just said to reach a group of people, and it seems like right now it's enjoying a time where people can hear hear it that way, whereas before, like you know, in the year one thousand, people were hearing the message of the Crusade.
 
-it just depends on the it's it's the language it's it's whatever it is, and and what we're talking about there, and I'm gonna put some more New Age stuff out there.
+it just depends on the it's the language it's whatever it is, and and what we're talking about there, and I'm gonna put some more New Age stuff out there.
 
 We're talking about Satsva, and Satsva in the Tibetan Buddhist tradition means
 
@@ -659,7 +659,7 @@ We're going to go back to Lori Toye, and I'm going to have her briefly catch us 
 
 The first time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. Seven zero two seven two seven twelve ninety five.
 
-Toll free from the rest of the country. You can call at 1-800-618-8255. One eight hundred six one eight eight two five five. In just one moment, Lori Toye. Hi Lori.
+Toll free from the rest of the country. You can call at 1-800-618-8255. 1-800-618-8255. In just one moment, Lori Toye. Hi Lori.
 
 [00:49:58] Lori Toye:  
 Hi Art.
@@ -1004,7 +1004,7 @@ But the Native Americans have always talked about all the vortexes on the planet
 All right, Lori, I'm going to ask you to hold on while we do another bottom of the hour thing here. Relax and we'll come right back to you. My guest is Lori Toye. We're talking about Earth changes as represented on a map called I Am America, and believe me, it should be called I Am What's Left of America. But Lori says it doesn't have to be. I'm Art Bell with Lori Toye, and we're talking about prophecy and America's future. We'll be back.
 
 [01:07:51] Ross Mitchell:  
-To talk with Art Bell, first-time callers dial 702-727-1222. Seven zero two seven two seven one two two two. This is Coast to Coast AM on the CBC Radio Network,
+To talk with Art Bell, first-time callers dial 702-727-1222. 702-727-1222. This is Coast to Coast AM on the CBC Radio Network,
 
 [01:08:13] Art Bell:  
 And we're talking about prophecy. My guest is Lori Toye, and she has had a vision. She has been asked to bring us her her vision in the form of a map, depicting the way things may be, might be, but according to Lori, don't have to be. It's intriguing. It's I am America, or as I keep saying, what's left of America if all of this happens. Lori, are you there?
@@ -2076,7 +2076,7 @@ But I would like you to just consider a couple of things.
 
 Our world has many diverse beliefs, just as there are many diverse flowers, many diverse trees, many diverse types of minerals and rocks. Do you think that the Creator or the Source or the God of the creation wouldn't allow for such variety because it does exist? Do you think that any of these individuals, through all the eons of time, have been any less inspired than any others?
 
-It's it's my opinion. If you were a rose gardener, for example, you would probably think that carnations or tulips or daffodils were not worthy of the name flower.
+It's my opinion. If you were a rose gardener, for example, you would probably think that carnations or tulips or daffodils were not worthy of the name flower.
 
 [02:03:53] Art Bell:  
 Right.
@@ -2150,7 +2150,7 @@ There's too much light. I don't understand that. What do you mean?
 [02:08:10] Lenard Toye:  
 Well, for example, it is referred to in in many of the scriptural texts, including our Christian Bible, which which I have read and which I don't discount in any way, shape, or form. Completely accept that angels exist, that great beings of light exist, that there are there are great teachers. Jesus speaks of seeing Moses and many many other teachers in his visions.
 
-Well, it's it's my experience that these types of experiences do in fact happen. They're not necessarily the everyday kind of experience, but they do happen.
+Well, it's my experience that these types of experiences do in fact happen. They're not necessarily the everyday kind of experience, but they do happen.
 
 And so anything that Lori would present to me, I really wouldn't discount at all.
 

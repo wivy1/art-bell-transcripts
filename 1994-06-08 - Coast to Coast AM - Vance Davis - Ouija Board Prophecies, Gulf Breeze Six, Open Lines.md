@@ -115,7 +115,7 @@ So, what were you investigating besides the Ouija board? I mean, how did it begi
 Well, we were investigating the garbage, basically the charlatans, the fakers,
 
 [00:06:16] Art Bell:  
-right?
+Right?
 
 [00:06:17] Vance Davis:  
 You know, tarot cards, stuff like that, and whether they had any concept. Right.
@@ -136,7 +136,7 @@ Well, basically, to finish our research, we were spending most of the time toget
 After a while. Yeah. So, all right. So, you were ready to bring this thing to a conclusion. By the way, before we continue, what had you concluded
 
 [00:07:08] Vance Davis:  
-over the what we? Oh, over that.
+Over the what we? Oh, over that.
 
 [00:07:10] Art Bell:  
 Yeah.
@@ -214,7 +214,7 @@ And never once an interesting side of this. When we've had Catholic Church offic
 Not one
 
 [00:10:19] Vance Davis:  
-of eight sessions. Not one miss. Not miss. One misspelled word.
+Of eight sessions. Not one miss. Not miss. One misspelled word.
 
 [00:10:22] Art Bell:  
 Are you much at spelling?
@@ -235,7 +235,7 @@ Have you ever tried the trick of taking your hand and somebody else's hand and h
 Correct. Yes, I have. I have done that.
 
 [00:10:57] Unknown Speaker 1:  
-huh.
+Huh.
 
 [00:10:58] Vance Davis:  
 Really weird feeling.
@@ -286,7 +286,7 @@ We basically asked who she was, where she was,
 And what else?
 
 [00:12:40] Vance Davis:  
-and why. Why are they contacting us? Why were they talking to us? And we were basically given the answer because we wouldn't listen any other way.
+And why. Why are they contacting us? Why were they talking to us? And we were basically given the answer because we wouldn't listen any other way.
 
 [00:12:52] Art Bell:  
 That's interesting.
@@ -298,7 +298,7 @@ We were praying about things.
 Surprised you
 
 [00:12:56] Vance Davis:  
-weren't listening. I guess
+Weren't listening. I guess
 
 [00:12:57] Art Bell:  
 I'm surprised you didn't get a flippant. Well, you called us.
@@ -310,7 +310,7 @@ Well, actually, they didn't. We called them.
 No, that's
 
 [00:13:04] Vance Davis:  
-we put our hands on the board.
+We put our hands on the board.
 
 [00:13:05] Art Bell:  
 Exactly what I mean. Yeah. So all right. So you quit for the night, and everybody said to everybody else what we're going to do this again, or we're messing where we oughtn't to be.
@@ -322,7 +322,7 @@ I think we discussed every aspect of it, and one of the biggest aspects is shoul
 I understand that,
 
 [00:13:35] Vance Davis:  
-and our interest kind of got a hold of us. If you know what I mean,
+And our interest kind of got a hold of us. If you know what I mean,
 
 [00:13:38] Art Bell:  
 I do. By the way, you guys were involved in fairly sensitive stuff, weren't you?
@@ -352,7 +352,7 @@ Yes, we had. All right. Actually, talked to the people we were going to go visit
 All right. Well, we've jumped ahead, so
 
 [00:14:26] Vance Davis:  
-okay.
+Okay.
 
 [00:14:26] Art Bell:  
 Back to it. So then, ending the first session, you made a date to get together again, or what?
@@ -395,7 +395,7 @@ When was this supposed to occur?
 This is supposed to occur because we wanted something quick that we could that would be reported in the paper,
 
 [00:16:32] Art Bell:  
-right?
+Right?
 
 [00:16:32] Vance Davis:  
 And it was supposed to happen within the next thirty days.
@@ -458,7 +458,7 @@ We were given predictions that would occur over the next ten years.
 Oh,
 
 [00:18:27] Vance Davis:  
-over the next seven, six, seven sessions.
+Over the next seven, six, seven sessions.
 
 [00:18:33] Art Bell:  
 Interesting. Yes. Interesting.
@@ -476,7 +476,7 @@ Well, one of them was aired going ahead today. One of them was aired on Sighting
 Oh,
 
 [00:18:49] Vance Davis:  
-that was an explosion in New York City in 1993.
+That was an explosion in New York City in 1993.
 
 [00:18:53] Art Bell:  
 I'll tell you, you're not the only one to have predicted that.
@@ -598,7 +598,7 @@ Prediction. Even Nostradamus said this in her original writings. Said that his w
 Okay,
 
 [00:26:29] Vance Davis:  
-so predictions are very changeable. I don't think Earth changes are very changeable. We don't have the technology to change them. If you know what I mean. But political, social, those things-they very well could be changed if people would do something about it.
+So predictions are very changeable. I don't think Earth changes are very changeable. We don't have the technology to change them. If you know what I mean. But political, social, those things-they very well could be changed if people would do something about it.
 
 [00:26:48] Art Bell:  
 Those things that are in the area of human beings' exercise of free will.
@@ -697,7 +697,7 @@ It was a it was a priest in in the in a release in in Georgia a preacher there.
 All right,
 
 [00:31:33] Vance Davis:  
-in the army.
+In the army.
 
 [00:31:33] Art Bell:  
 All right. Why did you guys and a gal go to Georgia? First of all, I mean, why?
@@ -739,7 +739,7 @@ Well, towards actually, we're heading to Gulf Breeze. Gulf Breeze, visit a coupl
 Right,
 
 [00:33:29] Vance Davis:  
-and we're told in the prophecies that gun laws would be passed, that other rights would be taken, that all this stuff would be taken away. In my mind, I felt we had a domestic enemy working within the government, and I wanted to be. We wanted to make an impact to let people know that things were going on, or things could go on, that weren't right.
+And we're told in the prophecies that gun laws would be passed, that other rights would be taken, that all this stuff would be taken away. In my mind, I felt we had a domestic enemy working within the government, and I wanted to be. We wanted to make an impact to let people know that things were going on, or things could go on, that weren't right.
 
 [00:33:52] Art Bell:  
 All right, why couldn't you do that from Germany?
@@ -748,10 +748,10 @@ All right, why couldn't you do that from Germany?
 Well, if you go to your chain of command and tell them you've been talking with the Ouija board,
 
 [00:33:59] Art Bell:  
-yeah, I've got you,
+Yeah, I've got you,
 
 [00:34:00] Vance Davis:  
-and you've done research.
+And you've done research.
 
 [00:34:01] Art Bell:  
 I'm with you.
@@ -868,7 +868,7 @@ Five days.
 Yeah,
 
 [00:37:32] Art Bell:  
-not long. And so you knew by then they were hot on your trail, or they were going to try to be.
+Not long. And so you knew by then they were hot on your trail, or they were going to try to be.
 
 [00:37:37] Vance Davis:  
 Well, we knew that they would soon because by three days, some people hadn't shown up for work.
@@ -991,10 +991,10 @@ And under what conditions were you discharged?
 Well, this is the interesting part. They never charged us with AWOL. They charged us. They never charged us with failure to repair. In other words, failure to report to work. On my DD-214,
 
 [00:45:53] Art Bell:  
-yeah,
+Yeah,
 
 [00:45:54] Vance Davis:  
-it says unsatisfactory performance.
+It says unsatisfactory performance.
 
 [00:45:58] Art Bell:  
 Unsatisfactory performance.
@@ -1079,7 +1079,6 @@ I'm like everybody else, and I just want to know what's going on and basically t
 [00:48:57] Art Bell:  
 Basically, all right, Vance. Every line is ringing, so let's go.
 
-[00:49:00] Art Bell:  
 Let's see what we've got out there on the wild card line. You're on the air with Vance Davis. Hello,
 
 [00:49:04] Caller 1 (Randy):  
@@ -1161,10 +1160,10 @@ Yeah, we were already ready to go, and at the same time inside, it felt like we 
 Yes, I do. But it does, you know, the whole thing absolutely doesn't make sense. You guys, sensitive, sensitive positions in Germany. You get up, get on an airplane, take off. They catch you. You feed them what to them must be a totally cockamamie story about Ouija boards and
 
 [00:51:35] Vance Davis:  
-predictions,
+Predictions,
 
 [00:51:35] Art Bell:  
-predictions and catastrophes, and you tell the military that sort of thing usually, and you're going to be making big rocks into little rocks for a long time.
+Predictions and catastrophes, and you tell the military that sort of thing usually, and you're going to be making big rocks into little rocks for a long time.
 
 [00:51:44] Vance Davis:  
 Yeah, and you know what's interesting on my statement that they released, I gave them a couple predictions.
@@ -1316,7 +1315,7 @@ No, Art. I wondered. I'm not a big Pat Robertson fan. I did get the readout from
 Predictions on the computer. Yes,
 
 [00:55:47] Caller 3:  
-and he said June something or other 1995. And I just wanted maybe somebody who's trying to cash in on that. But six and a half hours ago, since South America is east of Eastern Standard Time, it could already have been June 9th. And I haven't heard of anything that big in the fact that it's 400 miles underground. Is
+And he said June something or other 1995. And I just wanted maybe somebody who's trying to cash in on that. But six and a half hours ago, since South America is east of Eastern Standard Time, it could already have been June 9th. And I haven't heard of anything that big in the fact that it's 400 miles underground. Is
 
 [00:56:07] Art Bell:  
 No, it is. It is not June 9th. There.
@@ -1331,10 +1330,10 @@ Oh well, it's it isn't it the night after midnight.
 No. Well, actually, yes. It is now the ninth. That's right. It
 
 [00:56:21] Caller 3:  
-happened
+Happened
 
 [00:56:21] Vance Davis:  
-before that.
+Before that.
 
 [00:56:22] Caller 3:  
 And South America is east of Eastern Standard Time. It six and a half hours ago. I don't know. Might have been.
@@ -1477,10 +1476,10 @@ And also, because I believe that you asked for Jesus Christ's protection, you go
 Yeah, we felt it. Maybe so. Most people complain, Art, that when they do this,
 
 [01:00:31] Art Bell:  
-yes,
+Yes,
 
 [01:00:32] Vance Davis:  
-they get very, very tired. We were ready to go out for more. We were very energized.
+They get very, very tired. We were ready to go out for more. We were very energized.
 
 [01:00:37] Caller 4 (Carrie):  
 You had some good entities coming.
@@ -1492,7 +1491,7 @@ Yeah, we weren't tired at all.
 All right, ma'am. Thank you. Yeah, it's just that I think a lot of people who are Christians would say, "You being a Christian, why would you dabble with this in the first place? What were you doing? I mean, you should have known better." All the rest of that's
 
 [01:00:56] Vance Davis:  
-an interest to find out how, you know, how fake it is or whatever. But also to the point, Art, that I believe both sides can probably use these devices. And if we were supposed to listen and wake up, what thing that God wouldn't use that to make us wake up?
+An interest to find out how, you know, how fake it is or whatever. But also to the point, Art, that I believe both sides can probably use these devices. And if we were supposed to listen and wake up, what thing that God wouldn't use that to make us wake up?
 
 [01:01:16] Art Bell:  
 Well, I'll give you something to think about, Vance.
@@ -1504,7 +1503,7 @@ Okay, please do.
 Suppose the government has been working in areas like this,
 
 [01:01:23] Vance Davis:  
-like E.O.F.
+Like E.O.F.
 
 [01:01:24] Art Bell:  
 Well, like experiments with the same kind of thing that you were doing.
@@ -1691,7 +1690,7 @@ Well, we were told a lot of things about the Pope that he'll turn the next Pope 
 Really,
 
 [01:10:26] Vance Davis:  
-some form of power. We don't know what
+Some form of power. We don't know what
 
 [01:10:28] Art Bell:  
 The Antichrist is already in power in Europe.
@@ -1757,10 +1756,10 @@ And now, what is it? I heard Japan is threatening to pull money out.
 The only thing the circuit breakers do, Vance, to finish off on that subject,
 
 [01:12:19] Vance Davis:  
-okay,
+Okay,
 
 [01:12:19] Art Bell:  
-is to cause people to take a moment out to think about what they're doing.
+Is to cause people to take a moment out to think about what they're doing.
 
 [01:12:23] Vance Davis:  
 Oh, okay.
@@ -1917,7 +1916,7 @@ Thank you.
 And Vance, I wanted to ask. I agree with you on some of the things about the various things occurring that we can affect or change. One concern that I've had is on the health care bill that presently is underway, and particularly as I have looked at it, the mental health portion of that bill.
 
 [01:18:27] Unknown Speaker 2:  
-huh.
+Huh.
 
 [01:18:28] Caller 10:  
 And I was wondering if you could remark on that.
@@ -1997,7 +1996,7 @@ The thing is, when you try to, and I'm glad you brought this up. I would like ev
 I'll say,
 
 [01:21:17] Vance Davis:  
-you know, you can't do it. You can't. I can't even do it.
+You know, you can't do it. You can't. I can't even do it.
 
 [01:21:20] Art Bell:  
 All right, caller, we're short on time, and we're going to have to go. Any final points?
@@ -2136,7 +2135,7 @@ Well, I'm told that all the time. That's because a telephone gives you a very li
 Absolutely,
 
 [01:29:21] Art Bell:  
-that's the difference.
+That's the difference.
 
 [01:29:22] Caller 13 (Mike):  
 Well, the reason I called, I've been trying to get a hold of you for about three weeks or so, and I thought you would probably be interested. I lived through necrotizing fasciitis, October of '92.
@@ -2169,7 +2168,7 @@ Absolutely.
 Speech, yeah. Yeah,
 
 [01:30:45] Caller 13 (Mike):  
-and at that time, there weren't any cases around that anybody knew of. They had me in ICU for 22 days. Of course, I was completely out of it.
+And at that time, there weren't any cases around that anybody knew of. They had me in ICU for 22 days. Of course, I was completely out of it.
 
 [01:31:02] Art Bell:  
 Did they actually say strep? Did they actually say streptococcus A?
@@ -2184,7 +2183,7 @@ I'm exercising a healthy amount of skepticism about their assurances. In other w
 Well, I'm beginning to wonder now too. You know, mine, like I say, was in October of '92,
 
 [01:31:55] Art Bell:  
-right?
+Right?
 
 [01:31:55] Caller 13 (Mike):  
 And I didn't hear anything more in the news or anything for about a year, and then all of a sudden, I started seeing little stories here and there.
@@ -2444,7 +2443,7 @@ I'm not exactly sure why. But anyway, the letter goes on and continues to
 Yeah.
 
 [01:40:16] Caller 15:  
-to say some of the stances that the NRA, the upcoming a lot of legislation that's coming as far as the Senate and the House.
+To say some of the stances that the NRA, the upcoming a lot of legislation that's coming as far as the Senate and the House.
 
 [01:40:24] Art Bell:  
 Yes.
@@ -2456,7 +2455,7 @@ And you know, and that's all straightforward and stuff, and that they want my co
 I disagree with you. I get I get
 
 [01:40:55] Caller 15:  
-their Second Amendment right.
+Their Second Amendment right.
 
 [01:40:56] Art Bell:  
 All right, I get. Look, I get letters from the NRA all the time.
@@ -2680,16 +2679,15 @@ Well, you never know what's going to happen anyway.
 Well, you never know, but I mean, you're only around here in life one time, so what if you're wrong?
 
 [01:50:43] Caller 18:  
-huh. And there's a group of Orthodox Jews who say the Messiah will be here any minute.
+Huh. And there's a group of Orthodox Jews who say the Messiah will be here any minute.
 
-[01:50:47] Caller 18:  
 I mean, you know, it's kind of amazing, though.
 
 [01:50:48] Art Bell:  
 I know, and there are people saying that the Antichrist is alive now.
 
 [01:50:52] Art Bell:  
-huh. I've heard it all.
+Huh. I've heard it all.
 
 [01:50:54] Caller 18:  
 But I mean, I've never heard it like this before.
@@ -2922,7 +2920,7 @@ Reno, Nevada.
 Ah, Pahrump, Nevada. Glad
 
 [01:59:54] Caller 21:  
-to. KOH.
+To. KOH.
 
 [01:59:56] Caller 21:  
 My house. I got a assembly bill here from California.
@@ -3090,7 +3088,7 @@ Well, that doesn't surprise me. That's another thing on this last newscast. Now 
 Well, this Fort Huachuca. They're specialists in satellite communication,
 
 [02:08:16] Art Bell:  
-right?
+Right?
 
 [02:08:17] Caller 24:  
 So, you know, and it's all coming together. It's just, you know, first going to Haiti to train the men, you know, to get a foothold.
@@ -3237,7 +3235,7 @@ Because I honestly believe that there will come a time. You know, if people want
 Would you
 
 [02:14:13] Caller 25 (Charlie):  
-like help? That's how,
+Like help? That's how,
 
 [02:14:14] Art Bell:  
 Charlie, Charlie, would you like to live forever?
@@ -3318,7 +3316,7 @@ Okay. What? All right. Another question is: What is a sovereign state, and what 
 Well, what is a sovereign state? A sovereign state, as I mentioned it a little while ago, applies to North Korea. They are a sovereign state.
 
 [02:18:43] Art Bell:  
-huh. Sovereign nation.
+Huh. Sovereign nation.
 
 [02:18:44] Caller 26 (Sean):  
 Does that mean that they just don't pay taxes, or I'm not sure on that? I've heard.
@@ -3519,7 +3517,7 @@ Well, I mean, it just goes in through the ear. You get the idea.
 Okay. Well, I mean
 
 [02:27:25] Art Bell:  
-a real long needle inserts it.
+A real long needle inserts it.
 
 [02:27:29] Caller 29:  
 Are you referring to the same thing that's supposed to be implanted on people's foreheads and on the back of their hand?
@@ -3552,13 +3550,13 @@ And what exactly is on this chip?
 Critical information about you. Track tracking
 
 [02:28:23] Caller 29:  
-security number address.
+Security number address.
 
 [02:28:24] Art Bell:  
 That's right. Tracking
 
 [02:28:25] Caller 29:  
-like that.
+Like that.
 
 [02:28:25] Art Bell:  
 It's and more. Tracking information.
@@ -3701,13 +3699,13 @@ Well, we're not going to have time for the other one. That one's bad enough.
 The other one talks about cataclysms and war. I tell you,
 
 [02:34:33] Art Bell:  
-really,
+Really,
 
 [02:34:33] Caller 30:  
-all talks about people getting healed all over the nation. The hospitals opening up and
+All talks about people getting healed all over the nation. The hospitals opening up and
 
 [02:34:38] Art Bell:  
-really,
+Really,
 
 [02:34:39] Caller 30:  
 Oh yes, it wouldn't take that long.
@@ -3751,7 +3749,7 @@ That doesn't sound lakes, air, atmosphere on the moon.
 I know it's pretty hard to believe,
 
 [02:37:03] Art Bell:  
-and I don't believe it.
+And I don't believe it.
 
 [02:37:04] Caller 31 (Dan):  
 And now, George Adamski was saying that there was bases on the moon in his books that he wrote way back in the fifth.
@@ -3877,10 +3875,10 @@ Well, taken off it has because I've had a lot of I finally came on with it this 
 Well, a lot of people got involved in it after you know after the fact, and also leading up to it. Like this Kim Clement, he's an evangelist from South Africa, and you heard a little bit about
 
 [02:43:14] Art Bell:  
-yes
+Yes
 
 [02:43:15] Caller 33:  
-what he had to say earlier. Yes, he also in addition to that he talked about the Great Death, which would occur 20 months after Clinton took office. And if you do the math and everything, the day he was inaugurated, it worked out to be mid June. So there's a lot of these things coming together, and it. I think come this time tomorrow morning, a lot of people are going to be having a little different attitude.
+What he had to say earlier. Yes, he also in addition to that he talked about the Great Death, which would occur 20 months after Clinton took office. And if you do the math and everything, the day he was inaugurated, it worked out to be mid June. So there's a lot of these things coming together, and it. I think come this time tomorrow morning, a lot of people are going to be having a little different attitude.
 
 [02:43:38] Art Bell:  
 All right, sir.

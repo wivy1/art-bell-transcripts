@@ -1,0 +1,1870 @@
+**Program:** Coast to Coast AM  
+**Date:** 1997-01-28  
+**Host:** Art Bell  
+**Guest:** Scott Portzline  
+**Topics:** Three Mile Island, Nuclear Terrorism, Open Lines  
+
+[00:00:16] Art Bell:  
+From the high desert and the Great American Southwest, I bid you good evening, good morning, as the case may be, across all these many time zones, from the Asian and Hawaiian island chains, visions of hammocks, native girls, and all that, all the way east to the Caribbean, similar visions. U.S. Virgin Islands, South into South America, and north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and it is great to be here. We're going to talk about something from our childhood. Some of us. How many of you remember Three Mile Island? Well, I do. I sure do. Some of it is fairly vague, but I was close to Three Mile Island at the time. And what I remember, what I remember, are lies. Now we've got somebody who knows about Three Mile Island. He's in Harrisburg, Pennsylvania, and that's who we're going to interview. His name is Scott Portzline. But I'm going to sort of test my memories on the subject, and I was living near the Pennsylvania Maryland border at the time. And I remember the news when it began to break. I wonder if you do, any of you who are old enough. And I remember that they began to tell us there was a minor, a very minor problem at Three Mile Island. And that news continued and was repeated again and again. A very calming report. Yes, there is a small problem at Three Mile Island. Nothing to worry about. Not to worry. Well, it was not a small problem, and what I recall at the time is that we were lied to. But maybe my memory is faulty. That's what I remember from Three Mile Island when I was a child, that we were lied to. How about you? Accidents? I think Scott believes we were lied to. We'll find out. Coming up. All right. Again, with respect, before we get to Scott, with respect to the internet, the all-consuming internet, I want to share this with you. I want to be sure you know about it. We talked about it extensively last night and may well later tonight. It is a medical study from 1907, thought long lost. It is a most most remarkable medical study that would appear to confirm the existence of the soul. You can read about six human case studies, which show an absolute and instantaneous weight loss at the precise instant of clinical death. It is a most remarkable article, and I ask you to go on up to the internet and read it. My web address is www. artbell. That's a r t b e l l no space. dot com. That's www. artbell. dot com on the internet. And before we go to Scott, and while we're on the subject of the internet, I want to try to play you something kind of cute somebody sent me earlier today about the internet. Check this out. Let's try it here. Let's see. There we go. No, it's not going to play. Some reason. Oh, I see why it's not going to play. Let's stop it and try it again. Computers, wonderful computers. Let me see here. This should allow us to play it. All right, let me try it one more time. To the tune of Gilligan's Island.
+
+[00:05:01] Unknown Speaker 1:  
+I
+
+[00:05:01] Unknown Speaker 2:  
+Should
+
+[00:05:01] Unknown Speaker 3:  
+Like to hear a tale
+
+[00:05:10] Unknown Speaker 4:  
+About my virtual trip. It started from my I P N with a simple little click. I tried to surf the internet, but things did not go well. I
+
+[00:05:12] Unknown Speaker 5:  
+Wound up in
+
+[00:05:54] Art Bell:  
+Hear it? I thought somebody said that to me, and so I thought I would pass it on to you. Ah, the good old internet. But that is a most serious article up there now. Please, please check it out. All right, now to something very serious indeed. Scott Portzline has researched the Three Mile Island nuclear accident-that I guess ought to be in quotes-for thirteen years, covering more than thirty thousand pages of documents, testimony, memorandums, and hours of taped depositions obtained at the National Archives and other public document rooms. He has found sufficient evidence to suggest that the accident was no accident. He says there are documents which indicate a cult. Get this: a cult was planning to sabotage the plant months before the accident, and include the date of the planned attack. There's been more than 150 acts of sabotage at U.S. commercial nuclear plants, and he is familiar with many of them. In 1993, he testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, and the Advisory Committee on Reactor Safeguards following a vehicle intrusion at Three Mile Island, which the New York Times reported, and said his research showed how ordinary citizens can use publicly available documents to prepare an act of sabotage against a nuclear plant. Portzline says public documents become a how-to book in the hands of a saboteur. His testimony and video presentation exposed the serious lack of security at commercial nuclear plants. Just ten months before the intrusion, he warned an NRC advisory panel that the security at Three Mile Island was woefully inadequate. In the past, he has been reluctant to speak out about the problems so as not to give people ideas. But recent events have caused him to go public, and here he is, Scott Portzline. Hi, Scott.
+
+[00:08:15] Scott Portzline:  
+Hi Art. Very pleased and happy to be on your network.
+
+[00:08:18] Art Bell:  
+Happy to have you. I, as I said at the beginning of the program, I was close by or not that far away when Three Mile Island occurred, and my memory of it is anger. I remember being angry about what was reported as the whole thing came down, and then later the slowly leaking reality of what had happened and the real danger. Now, I guess all I can say is Scott, tell us what you know.
+
+[00:08:52] Scott Portzline:  
+Well, you had every right to be angry during the first day of the accident, which was Wednesday, March 28, 1979. The utility GPU and Metropolitan Edison were constantly downplaying the incident, saying it's just an incident, a very minor thing. Meanwhile, the reactor was highly out of control. In fact, it was out of control for approximately twelve hours, and they had no idea of how they were going to get it under control or the condition exactly of the fuel, which was melting. In fact, fuel melted twice. So the press releases and conferences that started that morning were a pack of lies. And to some degree, the public relations people for GPU knew that they were lying. See, I had every right to be angry. In fact, the press over the next 48 hours, became so upset with GPU that they would literally go on the radio and television in this area, saying, " Here's what the company is saying, and here's something different that the Nuclear Regulatory Commission is saying. You decide which is best for you."
+
+[00:10:02] Art Bell:  
+Yes. Can you tell us before we get into motivation or whether it might have been sabotage or whatever? Can you give us a chronology of what actually happened at Three Mile Island? Technically, what occurred?
+
+[00:10:20] Scott Portzline:  
+Sure. I could go into a great deal of technical analysis,
+
+[00:10:25] Art Bell:  
+But now keep it so we can understand it. But in other words, the chronology of the accident, how it proceeded.
+
+[00:10:33] Scott Portzline:  
+[passage omitted] the reactor.
+
+[00:11:23] Art Bell:  
+So in other words, if I've got this straight, a valve that should have closed instead remained open. The coolant escaped, and that caused the first trip. In other words, an automatic shutdown of the turbine. Is that correct?
+
+[00:11:39] Scott Portzline:  
+Well, the trip caused the pressure to go up in the reactor. The trip of the turbine and the trip of the reactor is the first events that
+
+[00:11:47] Art Bell:  
+Happened. What caused the turbine to trip?
+
+[00:11:50] Scott Portzline:  
+[passage omitted]
+
+[00:12:03] Art Bell:  
+Okay, so that tripped, then that caused the coolant problem.
+
+[00:12:09] Scott Portzline:  
+[passage omitted]
+
+[00:12:25] Art Bell:  
+Okay, so we start to lose coolant. At that point, the reactor should have been scrambling, shouldn't it? In other words, shutting itself down.
+
+[00:12:35] Scott Portzline:  
+Yes, and it was, but the temperatures are so high, and the nuclear reaction continues on for about an hour and a half because of the residual neutrons that are still going through the control rods and in the water itself.
+
+[00:12:54] Art Bell:  
+Okay. All right. So then, where was the danger? It should have, in an hour and a half, safely shut down, right?
+
+[00:13:03] Scott Portzline:  
+[passage omitted]
+
+[00:13:25] Art Bell:  
+[passage omitted]
+
+[00:13:44] Scott Portzline:  
+[passage omitted]
+
+[00:14:05] Art Bell:  
+What are the reactor people doing while all this is going on? The personnel?
+
+[00:14:09] Scott Portzline:  
+Well, they're confused. In fact, they're so confused. I would hate to have been a reactor operator on that day. you would have had to want to run home because nothing made sense. Your control panel was giving you certain information that was incorrect and inaccurate. Their manuals on how to take the reactor down during this process didn't describe the situation that they were seeing, and nothing they knew to do was helping. They'd adjust something, think they have it under control, and 15 minutes later, be the exact opposite or just going haywire again. So they had a great deal of trouble, especially during the first few hours, understanding what was happening.
+
+[00:14:49] Art Bell:  
+[passage omitted]
+
+[00:15:06] Scott Portzline:  
+[passage omitted]
+
+[00:15:35] Art Bell:  
+Would those valves under all normal conditions be open?
+
+[00:15:40] Scott Portzline:  
+They're required to be open.
+
+[00:15:42] Art Bell:  
+Required to be open. So that means somebody had to shut them.
+
+[00:15:47] Scott Portzline:  
+[passage omitted]
+
+[00:15:56] Art Bell:  
+Uh huh. So in all the years, while the plant is operational, so that I've got this straight in my mind, those valves would absolutely always be open.
+
+[00:16:09] Scott Portzline:  
+[passage omitted]
+
+[00:16:19] Art Bell:  
+I know they keep or they should keep very careful records at a nuclear power plant, right? Yes. So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test.
+
+[00:16:37] Scott Portzline:  
+Yeah, in fact, there was a test just two days prior. That's why some of the investigators continued to assume that these workers forgot to open them. Both of the workers testified that they clearly remember opening the valves, and I forget the whether the paperwork showed that or not. I think they threw the paperwork away.
+
+[00:16:58] Art Bell:  
+They threw it away.
+
+[00:17:00] Scott Portzline:  
+There was a lot of paperwork missing on this accident, and I think that's what happened to that paperwork also.
+
+[00:17:06] Art Bell:  
+Indeed. So, meanwhile, the reactor is what begins to happen. You know, I saw. I'm not an expert in this area. I saw China Syndrome with Jane Fonda, I think it was. Wasn't Jane Fonda? Yeah, I think she was. Yeah, and and so I know. I guess a little bit about what can begin to happen, and I guess the material can get so hot with no coolant that it could literally drop through the entire containment and begin to go down, sink into the ground-a total meltdown.
+
+[00:17:43] Scott Portzline:  
+Yes.
+
+[00:17:43] Art Bell:  
+Is that what was beginning?
+
+[00:17:45] Scott Portzline:  
+Oh, absolutely. In fact, it wasn't until oh, I'd say four or five years ago that one of the laboratories in Idaho that works with nuclear discovered that we were saved by good fortune or luck, if you want to call it that, because the fuel started to melt at the top of the core. [passage omitted] And we had a situation where nobody knew for years that the fuel was melting on the bottom of the core. I think more than 50 percent of that core collapsed to the bottom of the reactor, [passage omitted] and it would have been just a terrible instantaneous catastrophe at that point.
+
+[00:19:30] Art Bell:  
+Well, actually, I would like to know what would have occurred had that occurred, and we'll ask you about that. I'm not sure anybody really knows, but I guess they have studied such a possibility. We're talking with Scott Portzline, who has testified before many people who wanted to know about this kind of thing, and now you about Three Mile Island, about what really happened at Three Mile Island. There'll be more of it in a moment.
+
+[00:20:40] Art Bell:  
+Once again, here I am. Scott Portzline is my guest from Harrisburg, Pennsylvania. He's talking about Three Mile Island. If you really, if you want to know what actually happened there, and stay tuned. Back now to Scott Portzline. Scott, yes. Just theoretically, if everything had gone instead of in a lucky direction, but it had gone wrong, and there had been a full meltdown through the containment, what would have happened?
+
+[00:21:35] Scott Portzline:  
+That was discussed in a report by a man named Rasmussen, who, right before the accident, a week before, withdrew his report, stating that he could not determine whether it was accurate, and that the chance of these consequences were greater or less. But the consequences could be the state of an area the size of the state of Pennsylvania, coincidentally, could be rendered useless, and could kill 130,000 people.
+
+[00:22:08] Art Bell:  
+How close to that did we get?
+
+[00:22:10] Scott Portzline:  
+Within half an hour, according to the Rogovin Commission. Rogovin Commission was an independent NRC panel put together to analyze the accident. The
+
+[00:22:21] Art Bell:  
+American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors, with poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
+
+[00:22:51] Scott Portzline:  
+No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the ' 60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
+
+[00:23:09] Art Bell:  
+Whoa! So
+
+[00:23:11] Scott Portzline:  
+You could have a steam explosion, as I described earlier, or the overpressurization, they the NRC thought they would just have this minor leak, but you could have a sudden release of radioisotopes into the atmosphere and cause the death of 130,000 people.
+
+[00:23:27] Art Bell:  
+And it would be, I suppose, a horrible death. Would they die immediately or slowly or?
+
+[00:23:36] Scott Portzline:  
+The people close to the plant, some of those would die rather rapidly within a day or two.
+
+[00:23:42] Unknown Speaker 5:  
+A day or two.
+
+[00:23:43] Scott Portzline:  
+Yeah, and then some would linger for up to a year.
+
+[00:23:49] Art Bell:  
+Could that still happen today?
+
+[00:23:51] Scott Portzline:  
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, [passage omitted] Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+
+[00:24:24] Art Bell:  
+You lose the wires, you lose the control.
+
+[00:24:27] Scott Portzline:  
+Yes.
+
+[00:24:32] Art Bell:  
+You don't think Three Mile Island was an accident?
+
+[00:24:35] Scott Portzline:  
+No. There's quite a bit of evidence to suggest that there should have been a sabotage investigation. In fact, the FBI was requested to do an investigation, but I first learned about this right after I came home from Thule, Greenland. I was in a band; we were entertaining the troops in Thule, Greenland, who were looking for a lost nuclear bomb. And the bomb went through the ice after an air crash.
+
+[00:25:08] Art Bell:  
+You know, I heard about that. Broken Arrow, wasn't it? Some sort of broken arrow, or some there was some sort of accident. And I recall that a nuclear device was lost.
+
+[00:25:22] Scott Portzline:  
+Yeah, I can't remember the name, but a B-52 crashed about seven miles from Thule, Greenland. The fire melted the ice, and they lost at least one nuclear bomb, which went to the bottom of the ocean there, which wouldn't have been that deep. Nonetheless, they couldn't find it immediately. And in 1979, when Greenland was about to be become independent from Denmark, one of the conditions was that the United States was going to try to find that nuclear bomb, which they did. Of course, we were hearing all these reports, and I have pictures of the Navy SEAL divers, and all of these things didn't exist. You know, this was all a figment of our imagination.
+
+[00:26:02] Art Bell:  
+I remember hearing about it, though. Nonetheless, I heard about it. So, how do you imagine the sabotage at Three Mile Island occurred?
+
+[00:26:15] Scott Portzline:  
+Well, what we think happened was somebody associated with the cult was involved in disabling equipment and possibly even triggering the accident at the time that they wanted.
+
+[00:26:28] Art Bell:  
+A cult?
+
+[00:26:30] Scott Portzline:  
+Yes, there was a cult in the Harrisburg area, even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for especially molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
+
+[00:27:39] Art Bell:  
+All right.
+
+[00:27:40] Scott Portzline:  
+This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania.
+
+[00:27:53] Art Bell:  
+Right.
+
+[00:27:55] Scott Portzline:  
+This paper has read a letter written by a named lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County Courthouse. The letter warns of danger and says, " Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
+
+[00:28:47] Art Bell:  
+Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
+
+[00:28:55] Scott Portzline:  
+I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it. But in their report, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the first of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
+
+[00:29:44] Art Bell:  
+Ah, and which do you think it is?
+
+[00:29:47] Scott Portzline:  
+I can't tell. I can't tell. It might have just been miscommunication.
+
+[00:29:53] Art Bell:  
+Huh. how long did it take them to clean up Three Mile
+
+[00:30:00] Scott Portzline:  
+They finished cleaning up about two years ago.
+
+[00:30:03] Art Bell:  
+Two years. Oh my gosh.
+
+[00:30:05] Scott Portzline:  
+But it's not totally cleaned up. We still have 20 tons of debris in that core.
+
+[00:30:10] Art Bell:  
+20 tons.
+
+[00:30:10] Scott Portzline:  
+Yeah. It's basically a waste site now, and probably will be, as long as I'm alive.
+
+[00:30:20] Art Bell:  
+While we're on the subject of waste, this is taking pretty far afield, but I live out here in the Nevada desert near Mercury and the Test Site Area 51. This area, and not all that far from an area where they're talking about storing permanent waste. And every nuclear reactor, I guess, in the country now has an awful lot of waste waiting, doesn't it?
+
+[00:30:48] Scott Portzline:  
+Oh yes. In fact, they're starting to store and untested and unproven, I should say, and never went through the government regulatory process. Dry cask is what they're called. Dry cask storage, and that could be a disaster.
+
+[00:31:02] Art Bell:  
+Why?
+
+[00:31:04] Scott Portzline:  
+Because there's no water inside these to keep it cool. They literally can reach temperatures where they can catch on fire.
+
+[00:31:11] Art Bell:  
+Catch on fire?
+
+[00:31:12] Scott Portzline:  
+Yeah. Also, they're exposed to the elements and acts of sabotage.
+
+[00:31:18] Art Bell:  
+Well, there was the next question, and I hesitate to ask you publicly, but since you're going to talk about it, I will ask you: If you Scott were a bad guy and you wanted to sabotage a nuclear plant and cause an accident the magnitude of or greater than Three Mile Island. How hard would it be?
+
+[00:31:41] Unknown Speaker 6:  
+It's
+
+[00:31:42] Scott Portzline:  
+Very simple. [passage omitted] And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
+
+[00:32:16] Art Bell:  
+Insiders.
+
+[00:32:16] Scott Portzline:  
+[passage omitted]
+
+[00:32:26] Art Bell:  
+To
+
+[00:32:28] Scott Portzline:  
+Control your plant.
+
+[00:32:30] Art Bell:  
+[passage omitted]
+
+[00:32:47] Scott Portzline:  
+[passage omitted]
+
+[00:33:28] Art Bell:  
+[passage omitted]
+
+[00:33:47] Scott Portzline:  
+I don't know enough about the weaponry, but I have been told that it could.
+
+[00:33:55] Art Bell:  
+It would be very difficult for a terrorist, short of a biological attack, to kill that many people with any sort of conventional bomb. But here we've got all of these nuclear plants just sitting there, waiting. What should be done?
+
+[00:34:12] Scott Portzline:  
+Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of on blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. [passage omitted]
+
+[00:35:00] Art Bell:  
+Good Lord.
+
+[00:35:00] Scott Portzline:  
+[passage omitted]
+
+[00:35:30] Art Bell:  
+Oh boy
+
+[00:35:31] Scott Portzline:  
+[passage omitted]
+
+[00:35:43] Art Bell:  
+What would you have
+
+[00:35:45] Scott Portzline:  
+[passage omitted]
+
+[00:36:01] Art Bell:  
+Is that plutonium?
+
+[00:36:03] Scott Portzline:  
+Oh, well, there be some plutonium there. At that point, you have more than 240 nuclear elements. So you go right down the list: strontium, plutonium, uranium, krypton, xenon, and
+
+[00:36:17] Art Bell:  
+And
+
+[00:36:17] Scott Portzline:  
+You know 240.
+
+[00:36:18] Art Bell:  
+So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
+
+[00:36:28] Scott Portzline:  
+[passage omitted]
+
+[00:36:40] Art Bell:  
+Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas or what they already know about this?
+
+[00:37:15] Scott Portzline:  
+Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. [passage omitted] The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, it wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to say that the information I had given them was accurate. They were familiar with me from my testimonies and that they would seriously consider activating the plan. They did not do it.
+
+[00:38:37] Art Bell:  
+They didn't do it.
+
+[00:38:38] Scott Portzline:  
+So I'm speaking out publicly. If we can't trust our government and the FBI to communicate properly, then we as citizens have to take things in our own hands and try to effect change.
+
+[00:38:49] Art Bell:  
+Well, there are plenty of people who hate our guts, and I'm sure that nuclear plants and particularly storage of materials be a very, as you say, a very attractive target.
+
+[00:39:03] Scott Portzline:  
+Oh yes.
+
+[00:39:04] Art Bell:  
+Why has it not yet happened? Why have we been lucky?
+
+[00:39:08] Scott Portzline:  
+The United States has been lucky. There's been attacks on nuclear plants already. In fact, we destroyed Iraq's the Iraqi nuclear plant during the Gulf War. And a few days after the Three Mile Island accident, so-called, the French construction a company had the reactor being built in France bound for Iraq was destroyed by the Mossad. And the Mossad used the Three Mile Island accident as a cover. As they telephoned the press over there and said that environmentalists, we an environmentalist group, have destroyed this to try to prevent future air strikes. But it was actually an intelligence operation from Israel.
+
+[00:39:52] Art Bell:  
+Really?
+
+[00:39:52] Scott Portzline:  
+So yeah. So Iraq definitely has incentives to kill us and do so with a nuclear attack, such as this. The Physicians for Social Responsibility call nuclear plants landmines waiting to be stepped upon.
+
+[00:40:14] Art Bell:  
+Then, you know, in my mind, all I can see is this horrible tragedy occurring, and lots of good Senate testimony by people like yourself after the fact. That's what I'm worried about. After the fact. All right, Scott. Hold hold on. We're going to break here at the top of the hour. When we come back, you might get a bit of that testimony that you gave ready, and we'll play it on the air. How would that be?
+
+[00:40:39] Scott Portzline:  
+Okay. The clips that I have are other testimonies, but that's what we'll do.
+
+[00:40:42] Art Bell:  
+All right. Good, Scott. We'll be right back. Stay right where you are, everybody. Scott Portzline is my guest. We're talking about things nuclear, things not so nice. Stay right where you are.
+
+[00:41:26] Art Bell:  
+My guest is Scott Portzline from Harrisburg, Pennsylvania. He has been investigating the accident question mark We'll treat it fairly at Three Mile Island for many, many years, ever since it has occurred. He has testified about it before the NRC. He has testified before the the U.S. Senate in Pennsylvania, not U.S. Senate, but the Pennsylvania Senate. And I'm reading now from his website, [passage omitted] Reading from his, the threat of nuclear terrorism most often brings images of a city totally flattened and incinerated by a nuclear bomb. While the press continues to focus on the problems associated with stolen weapons-grade nuclear materials, particularly those originating from the former Soviet Union, the greater threat may actually be an attack against a nuclear power plant. Terrorists would be able to skip the formidable task of assembling or stealing a nuclear bomb. There are more than a few terrorist experts who believe that a nuclear power plant will be successfully assaulted before terrorists ever have the ability to deliver a nuclear weapon. Considering the fact that a nuclear plant houses more than a thousand times, I said a thousand times, the radiation has released in an atomic burst. The magnitude of a single attack could reach beyond one hundred thousand deaths and the immediate loss of tens of billions of dollars, the land and properties destroyed, your insurance will not cover it. By the way, would remain useless for decades, and would become a stark monument reminding the world of the terrorist ideology. And that's just a portion of what's on his website. I suggest you go take a look. [passage omitted] Back now to Scott Portzline. Scott, here. just theoretically, if everything had gone instead of in a lucky direction, but it had gone wrong, and there had been a full meltdown through the containment, what would have happened?
+
+[00:44:50] Scott Portzline:  
+That was discussed in a report by a man named Rasmussen, who, right before the accident, a week before, withdrew his report, stating that he could not determine whether it was accurate, and that the chance of these consequences were greater or less, but the consequences could be the state of an area the size of the state of Pennsylvania, coincidentally, could be rendered useless, and could kill 130,000 people.
+
+[00:45:22] Art Bell:  
+How close to that did we get?
+
+[00:45:25] Scott Portzline:  
+Within half an hour, according to the Rogovin Commission. Rogovin Commission was an independent NRC panel put together to analyze the accident.
+
+[00:45:36] Art Bell:  
+The American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors With poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
+
+[00:46:06] Scott Portzline:  
+No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the ' 60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
+
+[00:46:24] Art Bell:  
+Whoa!
+
+[00:46:25] Scott Portzline:  
+So you could have a steam explosion, as I described earlier, or the overpressurization, they the NRC thought they would just have this minor leak, but you could have a sudden release of radioisotopes into the atmosphere and cause the death of 130,000 people.
+
+[00:46:42] Art Bell:  
+And it would be, I suppose, a horrible death. Would they die immediately or slowly or?
+
+[00:46:51] Scott Portzline:  
+The people close to the plant, some of those would die rather rapidly, within a day or two.
+
+[00:46:57] Art Bell:  
+A day or two.
+
+[00:46:57] Scott Portzline:  
+Yeah, and then some would linger for up to a year.
+
+[00:47:04] Art Bell:  
+Could that still happen today?
+
+[00:47:06] Scott Portzline:  
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, [passage omitted] Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+
+[00:47:39] Art Bell:  
+You lose the wires, you lose the control.
+
+[00:47:42] Scott Portzline:  
+Yes.
+
+[00:47:47] Art Bell:  
+You don't think Three Mile Island was an accident?
+
+[00:47:50] Scott Portzline:  
+No. There's quite a bit of evidence to suggest that there should have been a sabotage investigation. In fact, the FBI was requested to do an investigation, but I first learned about this right after I came home from Thule, Greenland. I was in a band; we were entertaining the troops in Thule, Greenland who were looking for a lost nuclear bomb. And the bomb went through the ice after an air crash.
+
+[00:48:23] Art Bell:  
+You know, I heard about that. A broken arrow, wasn't it? Some sort of broken arrow, or some there was some sort of accident. And I recall that a nuclear device was lost.
+
+[00:48:37] Scott Portzline:  
+Yeah, I can't remember the name, but a B-52 crashed about seven miles from Thule, Greenland. The fire melted the ice, and they lost at least one nuclear bomb, which went to the bottom of the ocean there, which wouldn't have been that deep. Nonetheless, they couldn't find it immediately. And in 1979, when Greenland was about to be become independent from Denmark, one of the conditions was that the United States was going to try to find that nuclear bomb, which they did. Of course, we were hearing all these reports, and I have pictures of the Navy SEAL divers and all of these things didn't exist. You know, this was all a figment of our imagination.
+
+[00:49:17] Art Bell:  
+I remember hearing about it, though. Nonetheless, I heard about it. So, how do you imagine the sabotage at Three Mile Island occurred?
+
+[00:49:29] Scott Portzline:  
+Well, what we think happened was somebody associated with the cult was involved in disabling equipment and possibly even triggering the accident at the time that they wanted.
+
+[00:49:43] Art Bell:  
+A cult?
+
+[00:49:44] Scott Portzline:  
+Yes, there was a cult in the Harrisburg area even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975, and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, owner before April of 1979. One of the relatives sent a portion of the letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you. This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald, was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania. This paper has read a letter written by and named the lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area, and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County courthouse. The letter warns of danger and says, " Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
+
+[00:52:01] Art Bell:  
+Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
+
+[00:52:10] Scott Portzline:  
+I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it, but in their reports, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the 1st of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
+
+[00:52:59] Art Bell:  
+Uh huh. And which do you think it is?
+
+[00:53:01] Scott Portzline:  
+I can't tell. I can't tell. It might have just been miscommunication.
+
+[00:53:08] Art Bell:  
+Uh huh. How long did it take them to clean up Three Mile Island?
+
+[00:53:14] Scott Portzline:  
+They finished cleaning up about two years ago.
+
+[00:53:17] Art Bell:  
+About two years. Oh my gosh!
+
+[00:53:19] Scott Portzline:  
+But it's not totally cleaned up. We still have 20 tons of debris in that core.
+
+[00:53:24] Art Bell:  
+20 tons.
+
+[00:53:25] Scott Portzline:  
+Yeah. It's basically a waste site now, and probably will be, as long as I'm alive.
+
+[00:53:35] Art Bell:  
+While we're on the subject of waste, this is taking pretty far afield, but I live out here in the Nevada desert near Mercury and the Test Site Area 51, this area, and not all that far from an area where they're talking about storing permanent waste. And every nuclear reactor, I guess, in the country now has an awful lot of waste waiting, doesn't it?
+
+[00:54:02] Scott Portzline:  
+Oh yes, in fact they're starting to store it in untested and unproven, I should say, and never went through the government regulatory process. Dry cask is what they're called, dry cask storage, and that could be a disaster.
+
+[00:54:17] Art Bell:  
+Why?
+
+[00:54:19] Scott Portzline:  
+Because there's no water inside these to keep it cool. They literally can reach temperatures where they can catch on fire.
+
+[00:54:26] Art Bell:  
+Catch on fire?
+
+[00:54:27] Scott Portzline:  
+Yeah. Also, they're exposed to the elements and acts of sabotage.
+
+[00:54:33] Art Bell:  
+Well, there was the next question, and I hesitate to ask you publicly, but since you're going to talk about it, I will ask you: If you Scott were a bad guy and you wanted to sabotage a nuclear plant and cause an accident the magnitude of or greater than Three Mile Island. How hard would it be?
+
+[00:54:57] Scott Portzline:  
+It's very simple. [passage omitted] And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
+
+[00:55:30] Art Bell:  
+Insiders,
+
+[00:55:31] Scott Portzline:  
+[passage omitted]
+
+[00:55:45] Art Bell:  
+[passage omitted]
+
+[00:56:02] Scott Portzline:  
+[passage omitted]
+
+[00:56:43] Art Bell:  
+[passage omitted]
+
+[00:57:01] Scott Portzline:  
+I don't know enough about the weaponry, but I have been told that it could.
+
+[00:57:10] Art Bell:  
+It would be very difficult for a terrorist, short of a biological attack, to kill that many people with any sort of conventional bomb. But here we've got all of these nuclear plants just sitting there, waiting. What should be done?
+
+[00:57:26] Scott Portzline:  
+Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of bomb blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. [passage omitted]
+
+[00:58:14] Art Bell:  
+Good Lord.
+
+[00:58:15] Scott Portzline:  
+[passage omitted]
+
+[00:58:45] Art Bell:  
+Of
+
+[00:58:45] Scott Portzline:  
+[passage omitted]
+
+[00:58:58] Art Bell:  
+What would you have?
+
+[00:59:00] Scott Portzline:  
+[passage omitted]
+
+[00:59:16] Art Bell:  
+Is that plutonium?
+
+[00:59:18] Scott Portzline:  
+Well, there be some plutonium there. At that point, you have more than 240 nuclear elements. You can go right down the list: strontium, plutonium, uranium, krypton, xenon, and and you know 240.
+
+[00:59:33] Art Bell:  
+So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
+
+[00:59:43] Scott Portzline:  
+[passage omitted]
+
+[00:59:54] Art Bell:  
+Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas, or would they already know about this?
+
+[01:00:29] Scott Portzline:  
+Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. [passage omitted] The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to state that the the information I had given them was accurate.
+
+[01:01:44] Art Bell:  
+Scott, I'd like to get phone lines open here shortly, but I would like to ask you a couple of things. One is what you know about Chernobyl. I've heard so many rumors. 60 Minutes did a really frightening program on what's going on inside that sarcophagus they've built over Chernobyl. What's going on there? Do you know? I
+
+[01:02:29] Scott Portzline:  
+Don't know a great deal about it, but there's definitely a danger of the fuel melting and heating up and catching on fire and more releases. They're having troubles with the dust blowing out of the sarcophagus, and unfortunately, the Ukrainian government continues to hold this over our heads, asking us for more money. And they promise to shut down the other Chernobyl reactors. We give them money, then they reopen the reactors. And a friend of mine just did visit Chernobyl, and also a doctor from Penn State University visited Chernobyl, and she set off a radiation alarm when she came back to the United States. So it's a dangerous place to be.
+
+[01:03:14] Art Bell:  
+All right, not a good place to be, and something awful could still occur there. I'm much more concerned, though, about right here at home. Here's somebody who says, " Please ask your guests to comment on the following. It almost appears at times like our government seems to purposely allow these terrible things to occur in order to support crackdowns, which of course could result in calls for temporary, but never to be rescinded, infringements of our constitutional rights."
+
+[01:03:45] Scott Portzline:  
+Have to agree with that. It seems that way. I have a hard time believing that that happens. But when I know about radiation experiments and corn flakes that are radioactive and things like this, then nothing would surprise me. In fact, if the FBI spent more time on the telephone calling the NRC in Three Mile Island about the location of the training camp, they might have to spend less time tapping our telephones.
+
+[01:04:10] Art Bell:  
+All right. Let's try a few phone calls and see what's on the minds of the audience. East of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:04:19] Caller 1:  
+Hello. Hello. Yes, I wanted to ask Scott a couple questions. Go ahead. Where Where are you, sir? I'm in St. Louis. All right. Go Scott? Yeah. Scott? Yeah. Was Governor Thornburgh in Harrisburg on the day
+
+[01:04:38] Unknown Speaker 7:  
+That
+
+[01:04:39] Scott Portzline:  
+The catastrophe occurred? I can't recall if he was here, but he definitely ordered a meeting with the GPU executives and NRC within the first forty-eight hours. So I'm within the first forty-eight hours. See, my hometown is a hundred miles due north of Harrisburg, Scranton, Wilkes-Barre. I'm in southern New York. Okay, just west of Corning. Okay, Corning, New York. If the prevailing winds had been due north, my hometown could have been sent into oblivion for the next thousand years. Well, that's absolutely true. In fact, radiation did go northward, and it set off radiation alarms in Maine.
+
+[01:05:23] Art Bell:  
+In Maine?
+
+[01:05:24] Scott Portzline:  
+Yes. Absolutely. That evidence was ruled out of the court records because it couldn't be proven that that radiation came from Three Mile Island. But you don't just have a radiation alarm going off for no reason. Something must cause it, and that was the most plausible explanation. Yet nobody could prove it.
+
+[01:05:44] Art Bell:  
+With respect to the possibility of terrorism against one of our plants, what you're discussing is incredibly sensitive. How do you think a nuclear, a regulatory people who might be listening this morning are going to feel about what you're saying.
+
+[01:06:01] Scott Portzline:  
+Well, I've been advised by Carlisle Michelson. He's a systems analyst with the Tennessee Valley Authority. He's done studies at the Los Alamos Laboratory, Sandia National Laboratories, and the Reactor Safeguards Committee. And he has advised me not to make too much of a stink in the public because there's not much we can do about it. But that my concerns are legitimate. So there are people who have actually already advised me not to discuss this publicly.
+
+[01:06:31] Art Bell:  
+In other words, don't talk about it because what you're saying is is true, but there's not a damn thing we can do about it.
+
+[01:06:40] Scott Portzline:  
+Yeah. What happens? The NRC loads the committees with favorable votes and favorable recommendations, and so you have good people at the NRC who are outnumbered by people who are willing to toe the company line.
+
+[01:06:54] Art Bell:  
+All right, west of the Rockies, you're on the air with Scott Portzline. Hi. Hi. Where are you, sir? Los Angeles.
+
+[01:07:03] Caller 2:  
+Okay. How can anybody who wants to be prepared for events like these disasters going to be able to make preparations? Does it mean that you have to find out where all the locations are, make sure that you're not downwind of something, and then move off the property?
+
+[01:07:22] Art Bell:  
+Well,
+
+[01:07:22] Caller 2:  
+That
+
+[01:07:22] Art Bell:  
+Kind of depends which way the wind's blowing at any given moment. But good question. How do you prepare, Scott? If you were going to advise somebody like this man individually. What do you say?
+
+[01:07:32] Scott Portzline:  
+Well, in actuality, we are all downwind of some hazard or another, whether it's a toxic waste site or a nuclear plant. The Nuclear Regulatory Commission, for years, has dismissed our need for potassium. I think it's called potassium iodide, and that would prohibit the uptake of radioactive iodine into our thyroid gland.
+
+[01:07:56] Unknown Speaker 8:  
+That's
+
+[01:07:56] Scott Portzline:  
+The only thing that you can do to protect yourself besides running away from the direction of the release.
+
+[01:08:05] Art Bell:  
+Very strange. All right, first time caller line. You're on the air with Scott Portzline. Hi.
+
+[01:08:10] Caller 3:  
+Hi. I'm calling from North Virginia. Thank you, Art, for having Scott on, I lived in the twenty mile radius of Three Mile Island when it had when its occurrence was our experience, and I wanted to mention that we left the area and got to Springfield, Virginia, in the D.C. area, and felt relieved that we had gotten there, only to learn we would have needed to be beyond Atlanta to have been safe had the worst scenario been the case. So the reports about Maine sound quite believable to my ear, and and I I hope that everyone who might be tempted to be critical of this gentleman and his courageous efforts to let the American people know what indeed the realities are. I hope that somehow, perhaps through your wonderful, wonderful office of art, we might know how we can address this nationwide. Something in the future that we might be able to do and have the impetus through your program, even.
+
+[01:09:18] Art Bell:  
+Well, I guess that's what we're doing right now, and it's going to frighten a lot of people. I don't want to frighten people unnecessarily, but on the other hand, I'd rather be talking about this now than after something awful happens.
+
+[01:09:31] Caller 3:  
+Exactly.
+
+[01:09:32] Art Bell:  
+All right.
+
+[01:09:33] Scott Portzline:  
+We need to contact our legislators, state and federal legislators. We, our inspector, he is my senator, and he's quite a bit involved with terrorism and the abuse of power with the FBI. Yet I sat in his office and had to basically threaten to expose their lack of concern in handling the documents I was giving them with exposure to national news media, and that was the only way they were even willing to listen to what I had to say. But it still went in one ear and out the other. So it's very difficult. That's why I'm going to the public. The public needs to do the work now and contact their legislators and let people know that this is a vital matter
+
+[01:10:16] Scott Portzline:  
+Of national security.
+
+[01:10:18] Art Bell:  
+Well, it absolutely is, and I want to remind everybody in the audience right now: [passage omitted] And back to the lines, I guess. West of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:10:46] Caller 4 (Pete):  
+Hi. Good evening, Art. This is Pete in Portland.
+
+[01:10:48] Art Bell:  
+Yes.
+
+[01:10:49] Caller 4 (Pete):  
+And I would like to talk about the Trojan nuclear power plant here that has been.
+
+[01:10:56] Art Bell:  
+Ah, Pete, you're a real old hand at this. Turn your radio off, please.
+
+[01:10:59] Caller 4 (Pete):  
+Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was decommissioned a few years ago because of cracks in their fueling tubes, and they're now planning on taking the whole reactor, filling it with foam concrete and then shipping it by barge up to Hanford. Well, what I'm worried about is the fact that there's still almost certainly spent fuel rods in a cooling pool at the Trojan site that are ostensibly going to stay there because there's no site yet selected to ship any fuel rods to. Do
+
+[01:11:35] Art Bell:  
+You know what he's talking about?
+
+[01:11:37] Scott Portzline:  
+Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the only industry that was allowed to build the house before they could design the outhouse. In other words, they couldn't come up with an explanation for what to do with the waste. And the spent fuel is very dirty and much more highly radioactive than brand new fuel units. There's been crashes of trucks carrying new fuel, and just last week there was a crash in Minnesota carrying a radioactive turbine diaphragm. And or no, that that was actually the blade from the turbine crashed right into a bridge. The crash that happened with the new fuel, the driver didn't even have a driver, a valid driver's license. So, I followed a just the last year I followed a truck hauling nuclear waste [passage omitted] in a 55 mile an hour zone, doing 72 miles per hour. Got all the license number on the cab, the trailer, everything I could get. Stopped a sheriff, reported it to the sheriff that he needs to catch up with this trucker and bring it in, reported it to the NRC and Department of Transportation. Never did find anybody who followed up on it.
+
+[01:12:47] Art Bell:  
+Great. East of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:12:51] Caller 5:  
+Yes, sir. How you doing, John? In Houston. Hi, John. Yes, there's one. Is he make a comment about the all the activity, like the fault lines, stuff there in California and everything, you know, unsettling volcanic activity out there, seismic activity. What do you think that would be on the nuclear plants? All right, it
+
+[01:13:12] Art Bell:  
+Is a reasonable question, John. Seismic activity, Scott. How many nuclear reactors do we have in this country that are in seismically unsafe locations?
+
+[01:13:24] Scott Portzline:  
+I can't answer that question, and I don't know a great deal about the safety aspects of of nuclear plants. I've spent many years going into great detail about sabotage. But what I do know is I see reports every week from the NRC saying that certain equipment at this or that plant, and the names of plants all around the country, have not had sufficient checks for a certain piece of equipment against an earthquake, and things will shake apart. In fact, there's just a fine issue today against a nuclear power plant. I can't name it, so I won't. Where they they altered their plan and did not take into account what would happen if the dam on the river broke due to an earthquake and the water level went down, and they would lose the river water intake because of that earthquake.
+
+[01:14:12] Art Bell:  
+Mm-hmm. West of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:14:17] Caller 6 (Lenny):  
+Hi, Art. This is Lenny from Burlington.
+
+[01:14:20] Art Bell:  
+Yes, sir. Burlington,
+
+[01:14:22] Caller 6 (Lenny):  
+Vermont or California, Washington. Washington. Yeah, I talked to you once before about Pax River used to work in a nuclear power plant.
+
+[01:14:30] Art Bell:  
+Yes,
+
+[01:14:30] Caller 6 (Lenny):  
+Sir. Your man obviously doesn't know anything about nuclear power plants. All right.
+
+[01:14:36] Art Bell:  
+How so?
+
+[01:14:38] Caller 6 (Lenny):  
+Simple fact is most of them are underground. Most of the plant is underground. They're not the containment structure will definitely withstand a 747. Oh, excuse me, get my breath here.
+
+[01:14:52] Art Bell:  
+I think that's what he said.
+
+[01:14:53] Caller 6 (Lenny):  
+Yeah, I agree with him about that. And some things I agree with him on.
+
+[01:14:57] Art Bell:  
+But what do you disagree on?
+
+[01:14:59] Caller 6 (Lenny):  
+What about the reactor is not stainless steel. It's carbon steel. I've I personally did actually work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island. Right. I went to work at Calvert Cliffs right after Three Mile Island. They instituted well, let's put it this way: there are three
+
+[01:15:24] Unknown Speaker 3:  
+[passage omitted] Everything is redundant as I'll get out. Chernobyl proved that the China syndrome is not true. It
+
+[01:15:35] Caller 6 (Lenny):  
+Will not melt down through the earth. The containment structures will hold. No, he didn't say that. I did. Oh, I'm sorry. I called. By By the way, I called Chernobyl two weeks before it happened. A friend of mine said, " When's it going to happen?" I said, " Well, every day that they run, there's an accident waiting to happen." Well, you heard his description. I'm sure of of what occurred at Three Mile Island. Right. Do you disagree with me? Well, I tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The. All
+
+[01:16:08] Art Bell:  
+Right. You didn't let me finish my my question. Do you disagree with the chronology of the way he described that accident or whatever it was
+
+[01:16:17] Caller 6 (Lenny):  
+Occurred? Well, it was an accident. There there was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
+
+[01:16:33] Caller 6 (Lenny):  
+The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically
+
+[01:17:09] Scott Portzline:  
+Reactor coolant. So let me prove to your caller that I do know what I'm talking about. Okay, prove it. I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, [passage omitted] I agree with that. Am I accurate?
+
+[01:17:54] Caller 6 (Lenny):  
+Yes, on that you're accurate. Okay, and the fact the guy that did it is now an instructor teaching how not to do it?
+
+[01:18:00] Scott Portzline:  
+Right,
+
+[01:18:00] Unknown Speaker 3:  
+Just like the. Are you talking about these? Are you talking
+
+[01:18:04] Scott Portzline:  
+About Bill Zayway or what's this man's name?
+
+[01:18:06] Caller 6 (Lenny):  
+He looks like a Beverly Hillbillies. I don't remember his name. Yeah,
+
+[01:18:09] Scott Portzline:  
+That's Bill Zayway.
+
+[01:18:10] Caller 6 (Lenny):  
+Yeah, chewed tobacco.
+
+[01:18:11] Scott Portzline:  
+Right.
+
+[01:18:11] Caller 6 (Lenny):  
+Bib overalls, yeah. And
+
+[01:18:13] Scott Portzline:  
+Stainless steel?
+
+[01:18:14] Caller 6 (Lenny):  
+Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, [passage omitted] Well, you don't do, and also there's also,
+
+[01:18:30] Unknown Speaker 3:  
+No, no, sir. [passage omitted] It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared
+
+[01:18:54] Caller 6 (Lenny):  
+Each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
+
+Right. That's what I've been talking about. Yeah, and I agree with that. All right, then where is it you disagree? I disagree about the plant being unsafe. They really are. There was
+
+[01:19:27] Scott Portzline:  
+An accident. It was unsafe.
+
+[01:19:30] Caller 6 (Lenny):  
+Here, I mean, I heard about this plot, you know,
+
+[01:19:33] Scott Portzline:  
+And a cult down the street. That's all bull. You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to Dawson County detectives. They all are incredulous.
+
+[01:19:47] Caller 6 (Lenny):  
+I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He
+
+[01:19:57] Scott Portzline:  
+Didn't believe. So there are obviously human errors that happened during that accident, but no one knows how it started. [passage omitted] Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
+
+[01:20:19] Art Bell:  
+All right, look.
+
+[01:20:20] Scott Portzline:  
+Let me just say one
+
+[01:20:21] Caller 6 (Lenny):  
+More thing. No, wait, wait.
+
+[01:20:22] Art Bell:  
+The controversy, one side or the other, about whether it was sabotage or an accident. The fact is, it happened.
+
+[01:20:28] Caller 6 (Lenny):  
+Yes, that's point one. Sure. All right.
+
+[01:20:30] Art Bell:  
+Point two is Scott is saying that dry storage of spent fuel.
+
+[01:20:36] Caller 6 (Lenny):  
+They don't dry store spent fuel. Is always, always, and I am qualified, a new fuel inspector. You're not going to pick up any radiation from that. What he's talking about on the cast, they shipped nuclear fuel bundles and cast. Right. They tested these casks with plane wrecks, hit impact from a train, impact from a semi truck. Okay, that's new fuel. It's not radioactive until you put it in the reactor. Then it reacts with all the rest of it, and it gets hot. Yes, yes, yes.
+
+[01:21:08] Art Bell:  
+Okay, but what Scott was saying is that in an intentional act of terrorism, there is still terrible danger.
+
+[01:21:15] Caller 6 (Lenny):  
+Oh sure. Oh sure, no doubt about that. And spent
+
+[01:21:18] Scott Portzline:  
+Fuel is the weak point. And these cans, by the way, have just been found to have faults, and they are no longer approved by the NRC. What's that now? The cans have just been found to have faults and are no longer approved. They're shipping. You're double checking that. You need to stay current. I have
+
+[01:21:34] Art Bell:  
+Been stay current, man. All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with a hundred thousand people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
+
+[01:22:35] Art Bell:  
+My guest is Scott Portzline. For thirteen years, he has studied the Three Mile Island accident slash sabotage, whatever it was. That's controversial. Not controversial, apparently, is the threat to our nuclear facilities from those who would do us damage. And there are many of those people in the world. If you have questions for Scott on these subjects, we'll do another hour coming up. right, back now to Scott Portzline. Scott knows about things nuclear. He's been looking into Three Mile Island for 13 years, covering more than 30,000 pages of documents, testimony, memorandums. He has testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, the Advisory Committee on Reactor Safeguards. Following a vehicle intrusion at Three Mile Island, he has his own website. We have a link to that website, and if you want to see something that will chill your bones, go on up to my website now, and link. You'll see the link to Scott's right there. In the meantime, back now to Scott. Are you there?
+
+[01:24:18] Scott Portzline:  
+Yes, I am.
+
+[01:24:19] Art Bell:  
+Right, Scott. No guarantees on the audience. These are open lines, so. Oh, that's
+
+[01:24:25] Scott Portzline:  
+Fine. I get my dander up because when somebody accuses me, not know what I'm talking about. I definitely don't know all the safety issues, but as you saw, we ended up agreeing on more things than we disagreed. And he started out with an absurd statement that most plants are built underground. I don't know of one.
+
+[01:24:42] Art Bell:  
+Okay. First time caller line. You're on the air with Scott Portzline. Hi. Hi, Doctor Scott. Hi, Art. Not, not Doctor, just Scott Portzline. Okay, Scott, I'm calling from Central Florida. I think Art, your dad lives down here, doesn't he? Ah, close. Yes. Yeah, I just, you know, was
+
+[01:25:00] Caller 7:  
+Just recently taking a trip up Crystal River, here in Central Florida. And what's going on down here? Like no one even talks about, you know.
+
+[01:25:14] Caller 8:  
+Well, what is the hurricane?
+
+[01:25:15] Caller 7:  
+Well, no, no, with the manatees. Well, the hurricane, of course, but with the manatees, and you know, they come here in the winter to, you know, go through the outflow and hang out. But you know that's just you know good for them. What's going on down here is like no one even thinks about, you know. And what happened in Three Mile Island? If it happens here, what kind of ecological disaster is that? Sir.
+
+[01:25:46] Scott Portzline:  
+Well, plants are designed to release radiation on a regular basis, and there are limits and sets, set guidelines on how much radiation can be released. Some of this is in the form of water, and who knows what health effects these have? And it's very difficult to prove all of these things. But any plant that has an accident can render huge amounts of geographic areas useless. And in fact, Florida is targeted by Cuba, their fighter jets and bomber jets have programmed into their targeting the nuclear plant in Florida.
+
+[01:26:25] Art Bell:  
+Really?
+
+[01:26:26] Scott Portzline:  
+Yes.
+
+[01:26:27] Art Bell:  
+Well, that certainly would make inverted sense, I'm
+
+[01:26:31] Scott Portzline:  
+Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, [passage omitted] There's a ten thousand dollar reward if anybody knows who did that. I
+
+[01:27:07] Art Bell:  
+Take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
+
+[01:27:18] Scott Portzline:  
+Yes, that's my concern. I'm convinced there's going to be another accident too, but I can't think of anything more terrifying than one successful attack against a U.S. plant, because automatically you think, well, what about the plant I live near?
+
+[01:27:31] Art Bell:  
+Of course. Wildcard line, you're on the air with Scott Portzline in Harrisburg, Pennsylvania.
+
+[01:27:36] Caller 9 (Jim):  
+Hi, this is Jim, and I used to work at Hanford in the mid ' 80s.
+
+[01:27:40] Art Bell:  
+Yes, Jim,
+
+[01:27:41] Caller 9 (Jim):  
+And I have friends who have been there recently working at the Whoop's plant, and I got to tell you, there is we already had an accident there which was covered up.
+
+[01:27:53] Scott Portzline:  
+That's right, and he even had a deliberate release in the 40s.
+
+[01:27:57] Caller 9 (Jim):  
+Well, we had at the Whoop's plant, they released, excuse me, they had a runaway, and it only the first one only lasted about two and a half minutes. Slow down, a runaway. Watch. That means the reactor got away from them. It's called a power excursion. About four years ago. Oh. And the problem was the core that they loaded in there was an anomaly in it, and one gentleman had calculated for it and said, I can't prove it, but we shouldn't start up. They overrode him, and it got away from him for about two and a half minutes. And because it's only about oh four percent nuclear fuel rich, instead of having a blowup, it petered out. They tried it a second time, and it got away from them again. And it took them. They canned the guy. It took them two and a half years to repeat his calculations. Say, well, he might have been right, but they went ahead and made this little jargony report, put it in, buried in a local paper, and the NRC approved it so that nobody except a nuclear engineer would understand what that really meant. Now, the reason why this is so dangerous is one of my friends discovered on a routine inspection [passage omitted] But he was demoted and demoted and demoted. It would have been fired, except he got a lawyer. And then finally, he left and got a job in a computer chip industry. And another one of my friends, these are good Christian people. They worked in the nuclear industry for over ten years each. He had found out [passage omitted] He was canned. This
+
+[01:30:31] Scott Portzline:  
+Happens on a monthly basis, by the way, where engineers realize these things, and the most of the time, the utilities quiet them and demote them and punish them.
+
+[01:30:44] Art Bell:  
+East of the Rockies, you're on the air with Scott Portzline. Hello. Hi, this is Rick from
+
+[01:30:48] Caller 10 (Rick):  
+Plattsburgh.
+
+[01:30:49] Art Bell:  
+Hello, Rick.
+
+[01:30:50] Caller 10 (Rick):  
+I first let me say, love your show, and I just got on the net. You're my number one bookmark.
+
+[01:30:57] Art Bell:  
+Thank you.
+
+[01:30:58] Caller 10 (Rick):  
+I I work in a hydro generation plant, and I I'm going to say right off the bat, I don't know a whole lot about nuclear reactors or or the way that that is done, but I can give testimony to what an earlier caller, the nuclear guy, was saying about protection equipment. In our in the electric industry, there are especially in my job, there are two different types of of human protection Or noting of protection equipment. One is electrical, and the other is mechanical. They have what they call a mechanical tagging list. And what we have to do, what that means is, is when a valve is closed or a mechanical device is altered in any way, changed from an on position, for example, to an off position or an open to a closed position, a tag is always written out and a form is filled out, indicating for the next person coming along, in case the equipment is down for a long period of time, what the position is of that piece of equipment. Right. Now, when I first started listening to the show, and and you started explaining the scenario of events. I can only attest to what we do here. That that sheet is kept in the plant. For that sheet to come up missing is very suspicious to me.
+
+[01:32:29] Scott Portzline:  
+Oh, there's documents that say that many of the documents, original plant accident documents, are gone, and they should have been kept there. But what happened was the NRC didn't send out its investigators for two weeks, so they lost a lot of that. In fact, I'll read it to you from the official report. The formal IE investigation, IE means Office of Investigation and Enforcement, into the TMI accident was not initiated at the site until April 10th, 1979, two weeks after the accident, members of the investigation team have stated that a trained investigator should have been dispatched with the initial response team to organize and retain portions of the supportive evidence, notes, logs, etc., which were lost during the initial days of the accident. In fact, they also say that the investigators had no training in investigative techniques or knowledge of the laws of evidence or criminal procedures.
+
+[01:33:29] Art Bell:  
+Well,
+
+[01:33:30] Scott Portzline:  
+They wouldn't have known sabotage or criminal evidence if it hit them between the eyes. It seems like.
+
+[01:33:34] Art Bell:  
+Right. Somebody could argue. Look, Three Mile Island is ancient history, and to some degree, I would agree with that. And I understand that you've had reason to investigate it for many years. I'm concerned with now, with all of these millions of people who live close to plants. And if there's not sufficient security at those plants, if somebody with a truck bomb or a handheld rocket of some kind could create an accident, accident hell, create an act of sabotage, terrorism that would kill a hundred thousand people, then we need to do something about it.
+
+[01:34:14] Scott Portzline:  
+Oh, we absolutely do. Let's talk about Nowville by the insiders. Currently at Three Mile Island, there's a man working there who's a convicted sex crime. He calls himself a bad boy. He was there at the time of the accident, and in his deposition, he calls himself a bad boy, and what he admitted to doing was breaking into a woman's home on three separate occasions, stealing her lingerie, masturbating on the lingerie. The court prosecuted him and ordered him into psychiatric therapy, an electronic ankle bracelet to monitor his whereabouts. And
+
+[01:34:50] Art Bell:  
+You're saying this person, without naming him, please,
+
+[01:34:53] Scott Portzline:  
+No,
+
+[01:34:53] Art Bell:  
+Is still employed at Three Mile Island.
+
+[01:34:56] Scott Portzline:  
+He was employed there wearing his ankle bracelet while the court saw fit to keep him away from people. The plant said you can keep working here. Absolutely, the fitness for duty programs are ineffective to some degree.
+
+[01:35:12] Art Bell:  
+Just listen to some degree.
+
+[01:35:15] Scott Portzline:  
+They do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies [passage omitted]
+
+[01:35:40] Art Bell:  
+Great.
+
+[01:35:41] Scott Portzline:  
+[passage omitted]
+
+[01:35:42] Art Bell:  
+Wildcard line, you're on the air with Scott Portzline. Hello.
+
+[01:35:45] Caller 11:  
+Yes, sit down, gentlemen. Where
+
+[01:35:48] Art Bell:  
+Are you, Miss?
+
+[01:35:49] Caller 11:  
+I'm in Las Vegas. All right. All right. I'm not what is conveniently and arbitrarily called a conspiracy nut or anything, and I want to preface what I'm about to say with a disclaimer, I am not encouraging anyone to smoke. So now we got that out of the way. I've been this is partly research, 50% research and 50% woman's intuition. Looking at the timeline of Three Mile Island, as well as all the casks in various facilities that are leaking radiation, by the way, material. I'm noticing that suddenly you mentioned how there was inconclusive evidence, so they threw all this stuff out of court. And yet, look how quickly they came up with conclusive evidence about secondhand smoke. What I think is that they are using that as a mask, okay? Because of the timeline after Three Mile Island, all of this junk that's coming out into the atmosphere, they're not telling us about. Better that we blame secondhand smoke than radiation, and we sue the cigarette companies instead of the government. The reason I say that is we've got like a lot less people smoking in this country now, and yet the incidence of leukemia and lung cancer has gone dramatically up.
+
+[01:37:06] Art Bell:  
+Yes, I know.
+
+[01:37:06] Caller 11:  
+Yes, and so what my suggestion is that they are using the secondhand smoke conclusively. Or if they throw the other evidence out about the radiation, you won't even listen to it. There's something highly suspicious about that. If you look back at the time when they started leaning on the secondhand smoke, it coincides with right after Three Mile Island, plus all of this waste material that's escaping in so many facilities, I really think people should think about that. It won't be the first time we were duped,
+
+[01:37:37] Art Bell:  
+Bamboozled. All right, thank you.
+
+[01:37:39] Scott Portzline:  
+Your caller offers a great deal of insight there, Art. Yeah, it may not just be a simple conspiracy, but the timing does reflect the fact that there's been a great deal of radiation released around the world with the atmospheric bomb testing going back into the 40s. Which had to be stopped. That's how serious it was. You know, the military can get away with a lot of things. So when they make the military change their procedures, it had to be serious. When they used to do testing, the Rochester, New York Kodak plant actually had film destroyed from fallout, at least on one occasion that I know of.
+
+[01:38:14] Art Bell:  
+Film destroyed from
+
+[01:38:15] Scott Portzline:  
+Yeah. The radioactive particles will leave a streak on the film as it ionizes the film.
+
+[01:38:19] Art Bell:  
+Uh huh. East of the Rockies, you're on there with Scott Portzline. Where are you calling from?
+
+[01:38:24] Caller 12 (Will):  
+Hi, Will W T D Y Madison, Wisconsin.
+
+[01:38:27] Art Bell:  
+Yes, Will.
+
+[01:38:27] Caller 12 (Will):  
+A friend of mine and I were in Sweden and Finland at the time when Chernobyl blew up. Clouds went over us. Tragically, the rain fell in the mountains of Sweden and northern Finland. The lapps had to destroy their reindeer. They couldn't sell their meat.
+
+[01:38:42] Scott Portzline:  
+Yes, sir. They
+
+[01:38:42] Caller 12 (Will):  
+Became very poor. Russia, the nuclear power plants in Russia are walking time bombs. They have taken over, bought nuclear plants from them, and they have found minute fracture cracks in their containment vessels, the Finns have had to redo them all over again. It is a hideous disaster, and there are people in Russia don't give a darn. They'll let those power plants blow.
+
+[01:39:11] Art Bell:  
+Well, he has a unfortunately a very good point.
+
+[01:39:15] Scott Portzline:  
+Yeah, the real gambling is not going on in Las Vegas. It's going on in the Soviet Union, and it's going on at all the nuclear plants.
+
+[01:39:22] Art Bell:  
+All right, wildcard line, you're on the air with Scott Portzline. Hello. Good morning, Art and
+
+[01:39:27] Unknown Speaker 9:  
+Scott. Hi. You know, I accept the concern for all this nuclear waste that's left around. I've myself been to Rancho Seca a few times, which is a closed nuclear facility, and they run you through the gauntlet coming and going to see if anything's coming in or going out. What about all the waste that's been dumped into the oceans.
+
+[01:39:47] Scott Portzline:  
+I don't know a great deal about that subject. I only know that the Soviets have dumped a tremendous amount. Well, that, and
+
+[01:39:53] Unknown Speaker 9:  
+We
+
+[01:39:53] Scott Portzline:  
+Have one
+
+[01:39:54] Unknown Speaker 9:  
+Nuclear ex-Soviet submarine that they know is leaking right now from the missiles on board. That's correct. Yeah, they're torpedoes. That's correct. We have quite a few that we've dumped there off the coast of New Jersey in the one trench out there. Quite a bit of that stuff was dumped in just mere 55-gallon drums. I know that. But also, Art, I need to give you a number if you want to cut me off or whatever. I'm going to have to give it to you anyway for you to check on something.
+
+[01:40:21] Art Bell:  
+Well, you mean a phone number?
+
+[01:40:23] Unknown Speaker 9:  
+Yes.
+
+[01:40:23] Art Bell:  
+No, not not on the air, sir. I'm glad to put you on hold because I'm coming up to a break here. Okay. All right.
+
+[01:40:31] Unknown Speaker 9:  
+That's fine.
+
+[01:40:31] Art Bell:  
+So I'm going to put you on hold. Stay there, and I'll get back to you in a moment. Scott, hold on. We're at a break point here. We will continue to take calls for Scott Portzline for the next 30 minutes. So if you have questions, and I can see you do, by the way, the lines are going. Come now.
+
+[01:41:28] Art Bell:  
+Once again, here I am. Any of you with questions for Scott Portzline, come now. Back now to Scott Portzline. Scott, are you there?
+
+[01:41:56] Scott Portzline:  
+Yes, I am.
+
+[01:41:57] Art Bell:  
+All right. Back to the lines. Let's see what we've got. First-time caller line. You're on the air with Scott Portzline. Hi.
+
+[01:42:04] Caller 13:  
+Well, hi, Scott. Yes. I wanted to ask that 85 percent release. Yes. What was the measurement of that? I don't
+
+[01:42:13] Art Bell:  
+Know. Where are you, Miss?
+
+[01:42:15] Caller 13:  
+Oh, I'm calling you from Azabaster.
+
+[01:42:17] Art Bell:  
+All right.
+
+[01:42:18] Scott Portzline:  
+All I know is it was ruled illegal by the United States District Court.
+
+[01:42:22] Caller 13:  
+Okay. I'm concerned. Is in fact, I'm part of a task force that's investigating the radiation releases from Amchitka Island off the Aleutian Chain.
+
+[01:42:37] Scott Portzline:  
+Not familiar with that. I know who would be. The Nuclear Information Resource Services in Washington D.C. And you can get to them through a link on my page. Okay,
+
+[01:42:48] Caller 13:  
+But we're doing-we are the task force who's doing the investigation. We just, in fact, we just met with a committee today. Oh, great! We have an ongoing investigation right now. Well, what do you know? Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings. Is that a military reactor? Ah, no. Those were the three atomic test sites that were actually the creation of the Spartan Warhead. Oh, okay. And these were the largest ever conducted by the United States. But so these are
+
+[01:43:28] Scott Portzline:  
+These
+
+[01:43:28] Caller 13:  
+Test sites are leaking. It's an environment, right? And they are they are leaking, definitely. All right.
+
+[01:43:34] Art Bell:  
+Well, I hope you will keep Scott informed, and definitely please keep me informed. Wildcard line, you're on the air with Scott Portzline. Hi.
+
+[01:43:42] Caller 14:  
+How you doing, Art? Nice to meet you, Scott. Real quick, I'm in Arizona, Phoenix, right now. Two questions. One on the topic. We have a nuclear power plant here west of Phoenix called Palo Verde.
+
+[01:43:54] Scott Portzline:  
+Palo Verde, [passage omitted] Yes,
+
+[01:44:02] Caller 14:  
+Sir. Unless last year we had a problem with some cooling rods, I believe.
+
+[01:44:05] Scott Portzline:  
+That's right.
+
+[01:44:06] Caller 14:  
+Real quick, I'll mention a few questions. I'll let you get on with the show. Did do you know of anything about the cooling rods, is there how they contain that? And then the system on the wild card line, real quick. Art, I last year I lived in Sedona for a year. Not to mention anything about the aliens, but I do have a question: if you have anything, any knowledge on the underground base north of Sedona?
+
+[01:44:35] Art Bell:  
+No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him? I believe that problem
+
+[01:44:46] Scott Portzline:  
+Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. and I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. [passage omitted] So I think that's what that problem was, and and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And and sometimes what the new industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
+
+[01:45:46] Art Bell:  
+Uh huh. And what was that about power lines cut?
+
+[01:45:50] Scott Portzline:  
+I believe it was 1986. A group of saboteurs. It's the only incident I know of in the United States where they weren't members of the nuclear industry sabotaging a plant. They deliberately, well, I'd rather not say how they did it. [passage omitted] They were trying to send a message that they were against nuclear power, and I think that's a very poor way to do it.
+
+[01:46:32] Art Bell:  
+East of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:46:35] Caller 15 (Mike):  
+Hey, all right, this is Mike from Milwaukee.
+
+[01:46:37] Art Bell:  
+Hello, Mike.
+
+[01:46:38] Caller 15 (Mike):  
+Yeah, I got
+
+[01:46:39] Caller 15 (Mike):  
+A few questions for you, Scott.
+
+[01:46:40] Scott Portzline:  
+Okay.
+
+[01:46:42] Caller 15 (Mike):  
+Did you know anything about the Sheboygan, Wisconsin, power plant,
+
+[01:46:48] Scott Portzline:  
+Nuclear power plant? Is that Point Beach? Yes, I believe that's the one. I don't know too much about it. Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion. Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cap. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. [passage omitted] Why we seem to be going in reverse? Why is it? Money. It's always money. You have to have a certain amount of guards. You have to have a lot of time spent on security, going checking these people and using metal detectors and logging them in buildings and out of buildings, and it takes a lot of time and slows down work. They don't want to slow down work. They want to be more competitive with the other electrical generators.
+
+[01:48:55] Art Bell:  
+West of the Rockies, you're on the air with Scott Portzline. Hello.
+
+[01:48:58] Caller 16 (Marianne):  
+Hi, it's Marianne in Clear Lake, California.
+
+[01:49:01] Art Bell:  
+Hello there.
+
+[01:49:02] Caller 16 (Marianne):  
+Scott, I just wanted to say you're a very courageous person. You know, there have been people murdered over this. We've seen movies about them, et cetera. I have a question. Well, one little question before my main question. I was out of the room an hour ago, and your answer was something about the thyroid gland, and I didn't hear the question.
+
+[01:49:21] Scott Portzline:  
+I believe they were talking about what can you do to protect yourself.
+
+[01:49:25] Caller 16 (Marianne):  
+Uh huh.
+
+[01:49:26] Scott Portzline:  
+And there's potassium iodide, which the President's Commission after the Three Mile Island accident suggested that we should all have that made available to us. It's very cheap, and just last month, or within the last couple of weeks, forget which it was, a lawyer for the NRC again is recommending that this be distributed in our nation.
+
+[01:49:47] Caller 16 (Marianne):  
+Okay, thank you. My my main thing I wanted to ask was when I was between like the fifth and the eighth grade, I I lived in Las Vegas, Nevada, and I remember my bedroom lighting up brighter than sunlight at about four or five o'clock in the morning, and then later when the sun came up, we walked outside and we looked at this mushroom cloud going over to the east, and I wondered if one of these explodes, what's the difference? Do you know? Can you compare what it is like compared to what we were exposed to at that time, and of course we were told this was okay, and at that time we all believed our government. What is the what is the difference in the exposure?
+
+[01:50:26] Art Bell:  
+Oh, it really is a good question. A nuclear detonation of the type that we had above ground here in Nevada, not far from where I am, compared to the possibility of a breach or a major breach at a nuclear power plant. Yes, what would be the the difference?
+
+[01:50:45] Scott Portzline:  
+First of all, the main difference is there's no chance of a nuclear explosion at a commercial nuclear power plant. Understood. That could only happen at the enrichment plants, and they're very careful with that. Although they do have problems and they do have fires every now and The primary difference is the initial burst. If it were above ground, the direct shine of radiation, it would be an enormous amount. And then for the first few hours, it's quite a large amount of radiation. But at a nuclear power plant, you have more than a thousand times the radioactive source term contained in these plants compared to one single burst. So over the long run, especially, there's just no comparison to the radioactive damage that can happen. So that's that's what is hard to get into a lot of people's head. So I appreciate
+
+[01:51:35] Art Bell:  
+That question. All right, good. I appreciate it too. First time caller line, you're on the air with Scott Portzline. Hi.
+
+[01:51:42] Caller 17:  
+Hi, Tom from Kansas. Hi, Tom. I just had a couple of couple of things. [passage omitted] That's not true.
+
+[01:52:02] Scott Portzline:  
+[passage omitted]
+
+[01:52:13] Caller 17:  
+[passage omitted]
+
+[01:52:20] Scott Portzline:  
+[passage omitted]
+
+[01:52:29] Caller 17:  
+[passage omitted]
+
+[01:52:54] Art Bell:  
+[passage omitted]
+
+[01:53:02] Caller 17:  
+[passage omitted]
+
+[01:53:36] Unknown Speaker 10:  
+One.
+
+[01:53:38] Art Bell:  
+Okay. All right. Thank you very much, caller. Wildcard line, you're on. Whoops, would have been on the air. East of the Rockies, you're on the air with Scott Portzline. Hello. Oh,
+
+[01:53:48] Caller 18 (Nate):  
+Let me turn off the
+
+[01:53:50] Art Bell:  
+Radio. That's good. Yes, hello.
+
+[01:53:52] Caller 18 (Nate):  
+Yeah, this is Nate in Centennial.
+
+[01:53:55] Art Bell:  
+Centennial, where is that?
+
+[01:53:56] Caller 18 (Nate):  
+San Antonio, Texas. Oh,
+
+[01:53:58] Art Bell:  
+Okay. Oh, San Antonio.
+
+[01:53:59] Caller 18 (Nate):  
+Yeah, sorry. I'm sorry. Oh, that this isn't what I was calling about, but that thing that fell from the sky.
+
+[01:54:04] Art Bell:  
+Yes.
+
+[01:54:05] Caller 18 (Nate):  
+That's part of a Saturn rocket, they said.
+
+[01:54:07] Art Bell:  
+Now they're saying a Saturn rocket. All right. Well, I appreciate that information, sir. Western Rockies, you're on the air with Scott Portzline. Hello.
+
+[01:54:14] Caller 19:  
+Hello. I have a couple. Turn
+
+[01:54:16] Art Bell:  
+Your radio off, please.
+
+[01:54:17] Caller 19:  
+It's going. I have a bit of information that may be pertinent to some of the statements made today, like radiation sickness. I understand can be very well taken care of with a simple miso soup, which was determined after we dropped some bombs on Japan. And as far as storing nuclear waste, I don't see how anything with a half life of a hundred thousand years could possibly be called economical.
+
+[01:54:47] Scott Portzline:  
+Yeah, he raised an incredibly good point. Even a moral issue: is it right for our generation to benefit from electricity generated by nuclear plant that will require our future generations' grandchildren, we couldn't even count, to pay to maintain the waste? So, in other words, they're paying for a hundred thousand years plus for the electricity we generated now.
+
+[01:55:09] Art Bell:  
+That is a good question. That really is a good question. A hundred thousand years. How dare we do something that's going to last a hundred thousand years?
+
+[01:55:21] Scott Portzline:  
+What if the Egyptians put something in those pyramids that we are constantly spending a billion dollars a year to maintain? We'd be mad at them, wouldn't we?
+
+[01:55:29] Art Bell:  
+Ah,That's an understatement. First time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
+
+[01:55:36] Caller 20 (Clark):  
+Art. To tell you to speak with you and your guest, this is Clark from Chicago.
+
+[01:55:40] Art Bell:  
+Yes, Clark.
+
+[01:55:40] Caller 20 (Clark):  
+I'm a truck driver over the road. I drive a tanker, and about a year and a half ago, I delivered down in the southeast to a nuclear power plant. Now, you know, a lot of these trucking companies are hurting for people, and I could imagine them hiring some people that have some untoward intentions toward our country. [passage omitted]
+
+[01:56:35] Scott Portzline:  
+No, I think what you're describing is the air exchange. I'm really not sure what you're describing.
+
+[01:56:42] Caller 20 (Clark):  
+Okay, but it it was these things that have like steam coming out of them. I guess there's like water that still drains down through them.
+
+[01:56:49] Scott Portzline:  
+Yeah,
+
+[01:56:49] Caller 20 (Clark):  
+That sounds like something to
+
+[01:56:50] Scott Portzline:  
+Do with the pumping of the intake water supply through the river, lake, ocean,
+
+[01:56:54] Caller 20 (Clark):  
+Etc. Yeah. Well, you know, they put me through this rigorous screening. I had to go through a metal detector. They they searched my truck. In fact, the lady that was searching my truck said that you know some truck drivers come through with a bad attitude and they figure, well, heck, you know this is all we got to do all day, and you're trying to get out of here. But you know, it was just amazing how I had one person that was literally with me the whole time. That's good. I'm sorry. That's good. That's the way it should be. Oh, hey, you know, because I was kind of saying, you mean there are people in this country or in the world that would want to do this to
+
+[01:57:26] Scott Portzline:  
+Us? It happens every other month. There's an insider act of sabotage every other month.
+
+[01:57:31] Art Bell:  
+Every other month?
+
+[01:57:33] Scott Portzline:  
+Yes.
+
+[01:57:34] Art Bell:  
+At some plant somewhere in this country?
+
+[01:57:36] Scott Portzline:  
+In this country. It can be security guards. It can be reactor operators. It can be anybody.
+
+[01:57:44] Art Bell:  
+Where do you get that information?
+
+[01:57:46] Scott Portzline:  
+At the NRC public document rooms, also from the Union of Concerned Scientists, who was headed up for the nuclear division by a former NRC inspector named Robert Pollard.
+
+[01:57:59] Art Bell:  
+East of the Rockies, you're on the air with Scott Portzline. Hello.
+
+[01:58:02] Caller 21 (Ed):  
+Hi, this is Ed Milwaukee.
+
+Yes, hi.
+
+I was wondering if you were how you would be able to get some information and how you could stop leakage from nuclear plants.
+
+[01:58:13] Art Bell:  
+All right. Well, Scott, do you send out any information to people, or do you want to make a recommendation to people, or do you have a contact number or address or what?
+
+[01:58:24] Scott Portzline:  
+Yeah, I would contact the Nuclear Information Resource Services. If they don't have the information, they know who would they're in Washington D.C. and I could probably well I don't have my Rolodex in front of me so you could get to them through my link on the page and I don't have a I have some answers to the safety issues but I don't have the expertise I need to discuss all of them.
+
+[01:58:45] Art Bell:  
+Do you have on on your web page is there a way to send you email?
+
+[01:58:49] Scott Portzline:  
+Yes.
+
+[01:58:50] Art Bell:  
+All right, so they can go to your web page and they can send you email from there. That's at least one way to get hold of you. West of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:58:59] Caller 20 (Clark):  
+Morning. Good
+
+[01:58:59] Caller 22 (Andy):  
+Morning,
+
+[01:59:00] Caller 22 (Andy):  
+Andy in Southern California.
+
+[01:59:03] Art Bell:  
+Hi, Andy.
+
+[01:59:03] Caller 22 (Andy):  
+One question: What about time and distance in case of a nuclear meltdown at a plant?
+
+Good question.
+
+[01:59:10] Scott Portzline:  
+Sure. One thing you might need to do is run as fast as you can.
+
+[01:59:16] Art Bell:  
+There any? I guess it would depend on the speed of the wind, direction of the wind, all kinds of things. So it's a hard question to answer.
+
+[01:59:26] Scott Portzline:  
+It is because you could actually be traveling in the direction of the wind. The wind literally carries the radiation in plumes, so you could literally have radiation on one side of the street be at higher levels than radiation on the other side of the street. Sorry.
+
+[01:59:43] Caller 22 (Andy):  
+Well, I'm talking about you know distance, also. You know how
+
+[01:59:48] Art Bell:  
+Far? Well, what do you mean how far? How far are you from a plant? at Oaktree. Which is how far? All about sixty miles. Sixty miles.
+
+[01:59:58] Scott Portzline:  
+Well, I'd start to get a little bit comfortable around that distance. The truth is, you know, the size of the state of Pennsylvania. I think that's 240 miles across. I'm not even sure of that, but judging from the turnpike signs, when I'm in Philadelphia, Pittsburgh is about that far away. All right. I don't know how far the
+
+[02:00:17] Art Bell:  
+Blowout
+
+[02:00:19] Scott Portzline:  
+From Chernobyl circled the globe.
+
+[02:00:21] Art Bell:  
+It sure did. East of the Rockies, you're on the air with Scott Portzline. Hi. Yeah, how's it going? It's going.
+
+[02:00:27] Caller 23 (Joe):  
+Yeah. This is Joe from Milwaukee. Yes. Yes, I was wondering, how how would be that somebody could get in from? I mean,
+
+[02:00:39] Art Bell:  
+Through a truck
+
+[02:00:40] Scott Portzline:  
+Through
+
+[02:00:40] Art Bell:  
+The border like that. All right. Well, I'll tell you what. [passage omitted] Can I
+
+[02:00:50] Scott Portzline:  
+Describe the intrusion? Do I have time to do that?
+
+[02:00:52] Art Bell:  
+Yes, sure.
+
+[02:00:53] Scott Portzline:  
+[passage omitted]
+
+[02:01:52] Art Bell:  
+All right, I think you answered that perfectly, Scott. Scott, thank you for being with us this morning. You have informed many, many people. Thank you, my friend.
+
+[02:02:02] Scott Portzline:  
+Oh, thank you very much.
+
+[02:02:03] Art Bell:  
+Take care. That's Scott Portzline in Harrisburg, Pennsylvania. Open lines just ahead.
+
+[02:02:32] Art Bell:  
+That's exactly what it is. Good morning, everybody. I'm Art Bell. A couple of hours of absolutely open lines yet ahead, and I'm going to read something to you again because so many of you have requested it. It is with regard to Telstar 401. That was a major geosynchronous satellite that appears to be gone, and what I'm reading you, so that you know, is from Stanton Friedman. Stanton is a nuclear physicist. It was printed through the J. Allen Hynek Center for UFO Studies. Scientists at AT&T are still scratching their heads, wondering what might have happened to their multi-million dollar geosynchronous communication satellite Telstar 401, that disappeared from its Earth orbit early Saturday. Let me repeat that: disappeared from its Earth orbit Saturday. No signs of impending problems were detected. All circuits were functioning normally when suddenly all signals coming from the bird simply stopped, the North American Air Defense Command, located in Colorado Springs, Colorado, did report a large unknown object near the position of Telstar 401 moments before the satellite quit working. " Quote: It looked like a large meteor closing in on 401," said NORAD commander Major General John Yancey Jr. However, on the next sweep of the tracking radar, there was nothing there-no meteor, no satellite, no debris. We don't know what happened, but if the two bodies had collided, we would expect to see some debris left behind. NORAD is responsible for tracking objects in space and knows the location of tons of space debris as small as a few centimeters in size. And that, folks, is from Stanton Friedman. Other sources are indicating there was some sort of solar flare or storm that knocked out the satellite. But I must tell you, in similar, very nearby geosynchronous orbits, there are many, many satellites. And such a storm, it seems to me, would have affected them as well. Now I know Stanton quite well, and I'll try and get in touch with him and find out more about this for you. But it is most curious, and I've heard no report indicating that 401 is still there, but simply radio dead or television dead, as you wish. The Simpson jury finally got the O.J. Simpson case. They retired, deliberated for about ninety minutes, did not reach a verdict, and will resume that tomorrow. A little bit of a scare earlier in the day. It was very interesting. I was watching CNN, and a couple of jurors were called into the judge's chambers, and there was some speculation that the whole trial might be down the tubes. That was not the case. Close, but not the case. President Clinton held a news conference yesterday in which he admitted that with regard to campaign finance, there were mistakes made, and you can translate that in the way it ought to be translated. When a politician says mistakes were made, it's usually pretty serious. The FBI carried out coast-to-coast raids as part of an undercover U.S. investigation of computer software privacy, make that piracy, a code-named " Cyber Strike," which probably did not involve a lot of privacy. The search warrants allege violations of U.S. code against copyright infringement, and we all know a lot of that is going on on the internet. In Peru, they are blasting the rebels holding the hostages now with music, and it seems like in every and apparently, let's see, what kind of music? Oh, there was a musical battle, and it seems as though in every kind of standoff of this sort, they end up doing exactly that-blasting music at the people-and it never works. It was done in Panama, was done in Waco, now is being done in Peru, and music never seems to make anybody give up ever. So I wonder why they do it. That two-foot diameter metal ball that came down in Texas, according to a caller, now is said to be part of some U.S. rocket. And if that was the case, then you would think the Air Force would keep the piece. Maybe not. I don't know. First they said it was part of somebody's propane tank or something, and now they're saying it was part of a rocket. Well, which is it? A propane tank would explode, and you would presume it would throw something some distance. But certainly, the object that we've got the photograph on the web page looks as though it reentered the atmosphere, and now the story early is that it did. Interesting shift. So in a moment, we're going to go to open lines. Everybody, hang tight. Anything you want to talk about? Fair game. That's the way it works here. We don't screen calls. We just pick them up. So, belt in and prepare yourself. All right, to the phones. West of the Rockies, you're on the air. Hi. Hello,
+
+[02:09:30] Caller 24 (Robert):  
+Art.
+
+[02:09:31] Art Bell:  
+Hi, sir.
+
+[02:09:31] Caller 24 (Robert):  
+This is Robert from King Valley. Yes, sir. I've been listening to the program. I was with Michael Douglas, Jim Nelson, in the making of the China Syndrome.
+
+[02:09:41] Art Bell:  
+Oh, really?
+
+[02:09:42] Caller 24 (Robert):  
+Yes, sir. At the time we made that movie at the old Columbia Studios, it was ten days prior the release of the film was ten days prior to the Three Mile Island accident, and three days after we released the film, nuclear physicist came on the news and said that the chances of something occurring like we depicted in that movie, the chances were one in ten million. Well, seven days after he made the statement, the Three Mile Island accident occurred, which was far worse.
+
+[02:10:17] Art Bell:  
+I remember that coincidence. Yes. Yes,
+
+[02:10:19] Caller 24 (Robert):  
+Sir. Well, we we were not stating in the film prior or after that that type of an accident could occur. We were trying to alarm the people to the fact that there could be accidents. And as far as this gentleman earlier, your guest Scott, he is correct as far as the cover up of accidents. I'm in the process now of preparing to come out with a, I wouldn't call it a sequel. Jim Bridges, who wrote the screenplay, he is deceased. But we gathered sufficient evidence, information. We think that it's important to bring out new evidence in a new film as to what is occurring. We feel that we have now reached a point with research that we need to replace these nuclear power plants.
+
+[02:11:16] Art Bell:  
+Well, I'll look forward to your progress, and I hope you'll keep us informed. I thought what Scott had to say was very, very important, and I am personally a lot more concerned. You know, there are safety issues that are valid. Yes, sir. But boy, I'll tell you, if somebody really sets out to, I mean, you worry about somebody bringing a nuclear weapon into the U.S. I think this is a much bigger worry, and that is intentional sabotage or, worse yet, terrorism at a plant.
+
+[02:11:53] Caller 24 (Robert):  
+I believe this is the only warfare that this country has to be alarmed of today.
+
+[02:11:57] Art Bell:  
+I appreciate your call, sir. Thank you, and that's why I thought this was a very important program. First-time caller line, you're on the air. Hello. No, I think we just missed somebody. Sorry about that. East of the Rockies, you're on the air.
+
+[02:12:14] Caller 25:  
+Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a couple quick ones. This is Ed from Rocky again. Yes. I'm wondering, how you like that Super Bowl? I loved it. Packers really took care of business, didn't they? Yes. Okay. yeah, I was wondering if you do that Chupacabra voice.
+
+[02:12:36] Art Bell:  
+Chupacabra? Oh, you mean the, the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
+
+[02:13:01] Caller 26:  
+Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. [passage omitted] I know.
+
+[02:13:31] Unknown Speaker 11:  
+Because it wouldn't just be the wind that took the radiation with the water. The
+
+[02:13:35] Caller 26:  
+Water.
+
+[02:13:36] Art Bell:  
+Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done thirteen years of research as he has. but I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
+
+[02:14:28] Caller 27 (Dorothy):  
+Hello.
+
+[02:14:28] Art Bell:  
+Yes,
+
+[02:14:29] Caller 27 (Dorothy):  
+You're on the air. Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
+
+[02:15:15] Art Bell:  
+Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please. Turn your. Hi there. Hi. Hang on, let me
+
+[02:16:23] Caller 28:  
+Turn you off.
+
+[02:16:25] Art Bell:  
+I've got something wrong with this phone line. There, I'm going to move on. That's a bad phone line. Wildcard line, you're on the air.
+
+[02:16:34] Caller 29:  
+KQED, Southern California.
+
+[02:16:35] Art Bell:  
+Well, there she is. Hello.
+
+[02:16:37] Caller 29:  
+Hey, you know, you're not kidding about that telescope. They don't sneeze.
+
+[02:16:41] Art Bell:  
+That's
+
+[02:16:42] Caller 29:  
+Right. You're gone. That's
+
+[02:16:43] Art Bell:  
+Right.
+
+[02:16:44] Caller 29:  
+I really hated that. That's why I gave it up. Really? Well, you know, I kept fumbling around in the dark. I would trip over my tripod, and and it was awful.
+
+[02:16:53] Art Bell:  
+Yeah, there's a lot of that that goes on. But there are also very satisfying moments.
+
+[02:16:58] Caller 29:  
+Well, I love looking at the moon, and that's the only thing I was looking at, and so I
+
+[02:17:03] Art Bell:  
+Bought binoculars.
+
+[02:17:03] Caller 29:  
+Well, I'll
+
+[02:17:04] Art Bell:  
+Tell you what, binoculars are good, and particularly for comet hunting, binoculars are actually better.
+
+[02:17:11] Caller 29:  
+Really?
+
+[02:17:12] Art Bell:  
+Yeah, they really are.
+
+[02:17:14] Caller 29:  
+Well, listen. When you log onto a chat room, how do people not troll you?
+
+[02:17:19] Unknown Speaker 12:  
+Well,
+
+[02:17:20] Art Bell:  
+Because I say so.
+
+[02:17:22] Caller 29:  
+Yeah, but there's people who call themselves that, though, and
+
+[02:17:25] Art Bell:  
+I know. Well, how do you know? Imitators, imitators, imitators.
+
+[02:17:30] Caller 29:  
+Listen, I have an idea. You know, the EPA is really very ineffective concerning toxic waste. Yes. Well, I thought, why don't we just pay the mafia to dump it properly?
+
+[02:17:41] Caller 29:  
+We, you know, I because I'm a very big fan of private sector.
+
+[02:17:44] Art Bell:  
+Well, because they can't make money that way.
+
+[02:17:47] Caller 29:  
+Make up what they can make money.
+
+[02:17:49] Unknown Speaker 13:  
+There,
+
+[02:17:50] Art Bell:  
+There is there. The mafia has really moved in on the toxic waste disposal business, and
+
+[02:17:57] Caller 29:  
+No, but we need to
+
+[02:17:58] Art Bell:  
+Set something up. You can be, you can be pretty sure that they're not taking care of it the way you would have it done.
+
+[02:18:03] Caller 29:  
+Pay them to take care of it the way we'd have it done.
+
+[02:18:06] Art Bell:  
+Pretty much midnight dump where you can.
+
+[02:18:09] Caller 29:  
+Well, they should stop that. You know, we're going to have to start taking care of this now because the Environmental Protection Agency is a big blowout. It didn't work. No. Not only have the mafia dumping radiation in the ocean. In fact, it's kind of a joke. It makes us look really stupid.
+
+[02:18:25] Art Bell:  
+Well, in a lot of respects, we are.
+
+[02:18:29] Caller 29:  
+I know. We need to start taking care of Earth now, and I want to know what you would do to make the private corporations, you know, take care of the Earth properly. What we could do as a private sector. Well,
+
+[02:18:41] Art Bell:  
+We'd have to start changing a lot of things. Scott Portzline brought up a good point. Consider the morality of generating electricity today and enjoying it at a cheap rate, but at the cost of a hundred thousand years of guarding these materials. We are going to be cursed by our children's children's children.
+
+[02:19:08] Caller 29:  
+That's exactly right. And we have no place to put our trash.
+
+[02:19:11] Art Bell:  
+Yeah.
+
+[02:19:12] Caller 29:  
+We should stop making it. You know what are we going to do with all that nuclear waste? We blow it out into space. You know what happened if there really were aliens? We blew our nuclear waste out into space. They would come and bomb us. So there's those piggy trashy Earthlings.
+
+[02:19:27] Art Bell:  
+Maybe they'd simply send it back our way. well,
+
+[02:19:30] Caller 29:  
+We would deserve it too. All
+
+[02:19:32] Art Bell:  
+Right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.
+
+[02:19:57] Caller 30 (Mike):  
+Hey, how's it going, right? This is Mike from the Rockies again.
+
+[02:19:59] Art Bell:  
+Hi, Mike. You didn't call earlier, did you?
+
+[02:20:02] Caller 30 (Mike):  
+Oh, yeah, I called
+
+[02:20:03] Art Bell:  
+Him. No, just one call per show. I say again, west of the Rockies, you're on the air. yes,
+
+[02:20:09] Caller 31 (Stu):  
+This is Stu in Phoenix.
+
+[02:20:10] Art Bell:  
+Hi, Stu. Yeah,
+
+[02:20:11] Caller 31 (Stu):  
+Just a step away from the Three Mile Island program for a minute. I tried to call you last night. Somebody had apparently emailed you about TV program dealing with the essence of the soul.
+
+[02:20:25] Art Bell:  
+That's correct. Yes,
+
+[02:20:26] Caller 31 (Stu):  
+I think the program he was questioning or wondering about was an episode of In Search of, which was hosted by Leonard Nimoy.
+
+[02:20:37] Art Bell:  
+Right.
+
+[02:20:37] Caller 31 (Stu):  
+Yes, and on that show they showed an actual photograph that was taken at the moment of death, which showed Daisy something floating
+
+[02:20:48] Art Bell:  
+Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They they mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
+
+[02:21:17] Unknown Speaker 14:  
+You're
+
+[02:21:19] Art Bell:  
+Exactly right, and I wonder about a lot of things. I wonder about, for example, in this 1907 medical report. I think there is enough evidence that there should have been more recent experiments trying to either duplicate or knock down this, but there haven't been, not that I know of. Yes, well, that's probably
+
+[02:21:45] Caller 31 (Stu):  
+Due to the fact that, as I've said before, science is a religion, and anything that flies in the face of the high priests of science, what they prefer to believe, they don't want
+
+[02:21:55] Art Bell:  
+To mess with. You're exactly right. Thank you very much, sir. Okay, take care. We'll be right back.
+
+[02:22:30] Art Bell:  
+Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the ' 60s and ' 70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that.Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
+
+[02:24:20] Caller 32 (PJ):  
+Hi. Hi, Art. It's PJ from Canyon Country.
+
+[02:24:23] Art Bell:  
+Yes, sir.
+
+[02:24:23] Caller 32 (PJ):  
+One thing I'd like to bring up is the fact that in America we have a lot of different types of nuclear power plants. Right. Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that so that it can be solved easier.
+
+[02:24:49] Art Bell:  
+So, kind of like with the Apollo 13 disaster, they were able to go to a simulator and precisely duplicate the problem and solve it in that way. Right. Sure, I follow.
+
+[02:25:02] Caller 32 (PJ):  
+Yeah,
+
+[02:25:03] Caller 32 (PJ):  
+I'd just like to see nuclear power be done away with, but I don't know.
+
+[02:25:09] Art Bell:  
+Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello. Yes.
+
+[02:26:01] Unknown Speaker 15:  
+Good
+
+[02:26:02] Unknown Speaker 16:  
+Evening. Good evening.
+
+[02:26:03] Caller 33 (Jerry):  
+Yeah, my name is Jerry. I'm calling from Salem.
+
+[02:26:05] Art Bell:  
+Yes, sir.
+
+[02:26:06] Caller 33 (Jerry):  
+Yeah, some folks from New Zealand was calling about a satellite that they was paying for that was being, I guess, all the information was being sent there. I read in the Oregonian about a week before they was asking about it.
+
+[02:26:22] Art Bell:  
+Sir, I'm not. I don't know what you're talking about.
+
+[02:26:24] Caller 33 (Jerry):  
+Well, there there was a satellite the United States launched, and the people in New Zealand were complaining and and having riots, I guess, and protesting that they were paying like millions of dollars for this satellite. And what it was was an X-ray satellite. They didn't know what it was doing.
+
+[02:26:42] Art Bell:  
+Brian, there's something about this.
+
+[02:26:43] Caller 33 (Jerry):  
+Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't I don't know what they want to look like. But anyway, I saw Hale Bopp through my new telescope. You did? Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
+
+[02:27:43] Art Bell:  
+Well, that and the sound dying rabbits and hard metal bands and that kind of stuff. Yeah, I believe
+
+[02:27:50] Caller 33 (Jerry):  
+They're playing Tibetan music. I was watching that Waco, Texas siege live with a friend of mine who is. Well,
+
+[02:27:57] Art Bell:  
+None of none of that has ever worked. I mean, I've seen them try it again and again and again. It has not flushed out one bad guy yet. No, it hasn't. But I imagine they
+
+[02:28:05] Caller 33 (Jerry):  
+Get a little stressed out, though. Make it a little hard for them to think that.
+
+[02:28:09] Art Bell:  
+Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hear a trigger. I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi. Hi, Art. Steve from South Dakota. Hi, Steve. Haven't talked to you for a couple of weeks. Yes. How are How are you and your school getting along? very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity. Great. I was out looking at
+
+[02:29:10] Caller 34 (Steve):  
+The moon tonight. It's you know last quarter moon, right? It's three degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
+
+[02:29:30] Art Bell:  
+I I can do
+
+[02:29:31] Caller 34 (Steve):  
+It without that.
+
+[02:29:32] Art Bell:  
+Oh, you can't? Yeah, I I had a chance to get a motor drive and turned it down. I I I don't mind adjusting it. I kind of like that actually. Okay, okay. I don't mind. Have you talked to Richard lately?
+
+[02:29:45] Caller 34 (Steve):  
+Ah, no. Okay. Not the last couple weeks. Well, he's been real busy with his, you know, trying to get his, you know, newsletter in order here.
+
+[02:29:53] Art Bell:  
+Richard will come to me when he has information he wants to get on the air. Right, right. Well, it's been nice talking to you. Take care, Steve, and thank you. Wildcard line, you're on the air. Hi. Hello there. Hello. Turn your radio off, please. No, you're the same guy who called earlier with a bad phone line, aren't you? Yeah, yeah,
+
+[02:30:14] Caller 9 (Jim):  
+We got a bad
+
+[02:30:15] Art Bell:  
+Wire.
+
+[02:30:16] Unknown Speaker 17:  
+All right, that's better. Go
+
+[02:30:16] Caller 9 (Jim):  
+Ahead. Yeah, you were talking about toxic waste being released into the atmosphere, and I've myself being homeless in the Pacific Northwest witnessed tanker trucks back down to the ocean releasing fluid into the water. I know. Yeah, let's say that that let's say that I were an unscrupulous businessman, and you were a corporation. I'll go. Yeah, I'll get rid of your toxic waste for this amount of
+
+[02:30:50] Art Bell:  
+Price. I'll go, sir. I'll go further than that with you. Listen on the air. In a lot of areas of the country, what we have always known as the mafia, organized crime, has moved from the traditional areas that organized crime was in to the waste and toxic waste disposal business. A lot of you listening know that I'm right. And what do you suppose people in organized crime would do with toxic waste. You think they would dispose of it in a proper manner?
+
+[02:31:45] Unknown Speaker 18:  
+Right.
+
+[02:31:46] Art Bell:  
+West of the Rockies,
+
+[02:31:47] Unknown Speaker 19:  
+You're on the air. Hello. Hi,
+
+[02:31:48] Caller 9 (Jim):  
+Art.
+
+[02:31:48] Caller 35 (Sam):  
+Hello. Hi, this is Sam from Hawaii again. Yes. I talked to you yesterday. Yes, Sam.
+
+Yeah.
+
+I wanted to discuss some possibilities. since you're very open-minded. Go ahead. well, I was just talking to you about this book I read about the extraterrestrial king Akunatan about Egypt. Yes. And I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O B O P P.
+
+[02:32:22] Art Bell:  
+B
+
+[02:32:22] Caller 35 (Sam):  
+O P P.
+
+[02:32:24] Art Bell:  
+P P like
+
+[02:32:26] Caller 35 (Sam):  
+Bob.
+
+[02:32:26] Art Bell:  
+Yes. B O P P. Bop. Like a bop on the
+
+[02:32:31] Caller 35 (Sam):  
+Head. Oh, bop. Okay. Yes. Hale Bob. Yes. I know I'm so green. I'm just learning about this stuff. So I was wondering how they all connect and if. As far as I know, they don't. No. Well. Well, if they do, tell me how. Well, well, I was reading this this book. Right. By Daniel Blair Stewart. Right. I think you might find it interesting. It's a nonfiction nonfiction book, and you know how you read a book, and it seems more real than reading something that is fiction. Yes. Well, this book really tickled something inside of me, and something that you were discussing about about Egypt and what they will find in the tomb. Yes. Once they uncover it, well, in this book, it explains some some things and possibilities what they might find. Like what? Like they will probably find like the king still there in meditation.
+
+[02:33:41] Art Bell:  
+Well, if you listen very carefully, Richard Hoagland, the last time he was on, suggested they have already found the statue of a black man holding an ankh. That was how long ago was that? About three weeks. Has it been three weeks? I would say.
+
+First time caller line, you're on the air. Hi.
+
+[02:34:12] Caller 36 (BJ):  
+Hi, Art. This is BJ in West Covina, California.
+
+[02:34:14] Art Bell:  
+Good evening.
+
+[02:34:14] Caller 36 (BJ):  
+Good evening. I was listening earlier tonight, and I was going to mention that I had read something about the drummer of Iron Butterfly disappearing. The bass. Exactly when it was. Actually, the bass player. Uh huh. Yes. it a little bit before that that a local broadcaster near area, Billy Goodman, who was UFO reporter, also disappeared? And I was wondering if you know about that. No, he didn't disappear. He's in New England. Oh, he didn't. He's in New England. Oh, is
+
+[02:34:44] Art Bell:  
+He? Yes.
+
+[02:34:45] Caller 36 (BJ):  
+Oh, okay. Has been there now for years. Oh well, great. Great. I had whatever I had read then was obviously misinformation.
+
+[02:34:53] Art Bell:  
+Right.
+
+[02:34:55] Caller 36 (BJ):  
+Your interviewee tonight, he mentioned something about potassium iodide.
+
+[02:35:00] Art Bell:  
+Yes. Yes, as a something you would take if you were exposed to radiation. Yes. Oh, as a barrier to say iodine entering the glandular system. I I don't know the medical side of it, but I've heard that that is correct. Uh huh. Well, thank you, Art. Have a good night. You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air. Hi, Art. this
+
+[02:35:26] Caller 37 (Doc):  
+Is Doc from Denton, Texas.
+
+[02:35:27] Art Bell:  
+Yes,
+
+[02:35:27] Caller 37 (Doc):  
+Sir. I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, [passage omitted] How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. [passage omitted] In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
+
+[02:38:21] Art Bell:  
+Why would they want to take a chance at hovering in such a public location?
+
+[02:38:26] Caller 37 (Doc):  
+Because they they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them. You've got a very good point there. And I have one question for you. Yes. The man on the time machines. Yes. I sent away for a catalog. Yes. Have you gotten yours yet? I am dying to see this. I want to know more about it. Yes, I've
+
+[02:38:49] Art Bell:  
+Got it here.
+
+[02:38:49] Caller 37 (Doc):  
+Okay. And are they? They're not that expensive. Does it look practical? Look, I
+
+[02:38:56] Art Bell:  
+Don't have the slightest idea. I just had them on the air, and the catalog is real. I've got one here. I can't tell you about the machine. I don't have a slightest idea. How do I do? Oh,
+
+[02:39:05] Caller 37 (Doc):  
+I thought maybe it had pictures in it or something. Oh, it it does. It's got diagrams. Oh, really? Oh, yeah. And have you ordered one? Are you planning on to? No. No?
+
+[02:39:14] Art Bell:  
+Not me.
+
+[02:39:14] Caller 37 (Doc):  
+No interdimensional travel in your piece?
+
+[02:39:16] Art Bell:  
+Oh well, on the other hand, if I if I get word that a bunch of my listeners seem to have traveled successfully, then you bet I'll order one.
+
+[02:39:24] Caller 37 (Doc):  
+Well, if I get one, I'll be more than happy to be one of those judges for
+
+[02:39:28] Art Bell:  
+You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First time caller line. You're on the air. Hi. Good morning, Art. Good morning.
+
+[02:39:41] Unknown Speaker 20:  
+Art,
+
+[02:39:42] Caller 38:  
+I'm a truck driver. Okay. And every time I come home, my sister, my sister-in-law has something new to tell me. And a couple weeks ago, they were looking through Time Magazine or Newsweek, and there was something about a scientist said that in the year 2000, such a date, there was going to be some kind of solar flare that was going to basically shut down everything electrical on the planet.
+
+[02:40:02] Art Bell:  
+Well, now I don't know about that, but there is predicted to be solar activity around the year 2000 that will be threatening to long electric lines, satellites, that sort of thing. Yes.
+
+[02:40:14] Caller 38:  
+I was just wondering if something like that would occur, be an electromagnetic pulse or something of that nature. What would that do to a nuclear reactor?
+
+[02:40:21] Art Bell:  
+I don't have that answer. I don't know. Just a question. I I wish I had the answer for you. I I don't know. I doubt that there would be a problem. The problem is obvious for satellites; they don't have the protection that we do in the atmosphere. Even with that protection, long electric lines are indeed subject to surges from sun activity, from flare activity. It is very, very interesting. East of the Rockies, you're on the air. Hi.
+
+[02:40:59] Caller 39:  
+Good morning, Art.
+
+[02:40:59] Art Bell:  
+Good morning to you. Where are you?
+
+[02:41:01] Caller 39:  
+Joplin, Missouri.
+
+[02:41:02] Art Bell:  
+All right. Joplin, Missouri. Cool. All right. Look, the program. I'm sorry to say, is over. It's over. You get the honors. Say it. Say it.
+
+[02:41:12] Caller 39:  
+Okay. The Martin Bell, and real quickly, good night, America. Good night, working South America around the world.

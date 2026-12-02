@@ -33,7 +33,7 @@ Can you explain to our listeners what those projects are?
 Project Moon Dust is the Air Force's overall field exploitation program for the recovery of failed, lost, or abandoned spacecraft.
 
 [00:06:52] Clifford Stone:  
-is the Air Force's actual attempt to go out and recover the space debris.
+Is the Air Force's actual attempt to go out and recover the space debris.
 
 [00:07:01] Linda Moulton Howe:  
 So what you're saying, it could be satellites from, let's say, the Soviet Union that came down, or there was actually a category of unknown objects?
@@ -98,7 +98,7 @@ Now, where were you serving in the military in December of 1980 when this strang
 I was stationed right there at Hanau, Germany,
 
 [00:11:58] Linda Moulton Howe:  
-and stationed in Germany, with this strange event taking place at Bentwaters Air Force Base in England, how did you become involved in the investigation?
+And stationed in Germany, with this strange event taking place at Bentwaters Air Force Base in England, how did you become involved in the investigation?
 
 [00:12:07] Clifford Stone:  
 Once again, with my friend.
@@ -146,13 +146,13 @@ Okay, let's try to talk about what you know from your experiences there in Decem
 The descriptions was of entities that seemed to pop out of the ship with no opening being seen, appearing to be
 
 [00:14:20] Linda Moulton Howe:  
-coming through the walls of the ship.
+Coming through the walls of the ship.
 
 [00:14:23] Clifford Stone:  
 Well, light as they would put a flash bulb type flash, they were there on top of the ship or coming up behind the ship when they could see a
 
 [00:14:33] Linda Moulton Howe:  
-flash of light and then a being would be there.
+Flash of light and then a being would be there.
 
 [00:14:35] Clifford Stone:  
 Right.
@@ -200,10 +200,10 @@ Mm-hmm.
 And situation, I think everyone needs to know, is that even if you get out and you start talking,
 
 [00:16:18] Linda Moulton Howe:  
-meaning out of the military,
+Meaning out of the military,
 
 [00:16:20] Clifford Stone:  
-out of the military, oh, there's certain things you feel safe to talk about. There's other things that you don't feel real comfortable talking about because they're not concerned about what you might say. They're concerned more about what you can prove. And when it gets to the point of you get into an area of being able to prove certain things, that's where they get concerned. And they have forms that you sign for confidential, secret, top secret. You sign what's called a standard form 4190, or a standard form 312, which is a non-disclosure statement. They can do bad things to you if you go ahead and discuss that material, but not as bad as if you discuss sensitive compartmented information.
+Out of the military, oh, there's certain things you feel safe to talk about. There's other things that you don't feel real comfortable talking about because they're not concerned about what you might say. They're concerned more about what you can prove. And when it gets to the point of you get into an area of being able to prove certain things, that's where they get concerned. And they have forms that you sign for confidential, secret, top secret. You sign what's called a standard form 4190, or a standard form 312, which is a non-disclosure statement. They can do bad things to you if you go ahead and discuss that material, but not as bad as if you discuss sensitive compartmented information.
 
 The 312 is only about a page long. are privy to what's called sensitive compartmented information, extremely sensitive information, which falls under the special access program, then you sign what's called a standard form 4193, and it's roughly five to six pages long. And what they can do to you there is much much greater than what they can do to you on merely breaking information that might be confidential, secret, or top secret.
 
@@ -253,7 +253,7 @@ Bentwaters appears to be a serious enough incident that it launched a number of 
 All right,
 
 [00:22:53] Art Bell:  
-all right. All right, take care. Thank you.
+All right. All right, take care. Thank you.
 
 [00:22:54] Linda Moulton Howe:  
 Yeah. Bye bye.
@@ -310,7 +310,7 @@ Well, according to Dr. Frank Tipler, he says that yes, this could be done. He sa
 No,
 
 [00:27:58] Marc Davenport:  
-I think that it's it's obvious that these people in these UFOs, their technology is so far advanced from ours that you know they make us look foolish sometimes. And I think that their technology is advanced enough that they have learned how to do this more easily than using things like neutron stars. I think they have learned enough about physics to be able to do it much more easily than that.
+I think that it's obvious that these people in these UFOs, their technology is so far advanced from ours that you know they make us look foolish sometimes. And I think that their technology is advanced enough that they have learned how to do this more easily than using things like neutron stars. I think they have learned enough about physics to be able to do it much more easily than that.
 
 [00:28:23] Art Bell:  
 Let me back up with you a little bit. What is it? Is it any one thing, or is it many things? What convinces you that this whole UFO phenomenon is real-that we really are being visited? If, if I were to ask you for the best evidence that you have, or what convinced you, what would you say?
@@ -324,7 +324,7 @@ We have not only things like burned circles of grass and soil that's been calcif
 So it is the weight of a lot of evidence. And
 
 [00:29:30] Marc Davenport:  
-there is a tremendous amount of evidence to show that UFOs are real.
+There is a tremendous amount of evidence to show that UFOs are real.
 
 [00:29:34] Art Bell:  
 By the way, Marc, you are in right now, Gulf Breeze, Florida. Is that correct?
@@ -391,7 +391,7 @@ Right. That's right. Yeah.
 So how in the world could that ever be done?
 
 [00:33:55] Marc Davenport:  
-Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
+Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
 
 When you slam on the brakes because someone turns and tries to do the fly still buzzes around, totally unconcerned about what's happening outside, even though the air outside is rushing by at 65 miles an hour.
 
@@ -413,7 +413,7 @@ Yes, it does. It does. But according, now this is quantum physics. This is not s
 Well, then, I once saw an intriguing movie about time in which it was kind of a romance, and I can't recall the name of it. I keep thinking of Time After Time, but that wasn't the one in which a man thought himself, literally thought himself into the past, and what you have just described would seem possible, if what you're saying is correct, that would seem possible that you could in with your own mind if you knew how to do it, travel in time. How do you react to that?
 
 [00:37:44] Marc Davenport:  
-I think it could be possible. I've I've recently been reading a book called The Holographic Universe by Michael Talbot, in which he describes something similar to that. Dr. Fred Alan Wolf has a book called Parallel Universes, in which he describes what quantum physicists are finding out about the nature of universe and about time. And what they are finding out is that when they do studies with photons and studies with subatomic particles, the observer, during in their experiments, actually flavors the experiment, or actually determines what happens in the experiment. It's it's hard to describe, but they've done experiments to show that actually it is our own mental processes that are creating the outcome of some of these experiments. And so, what they're what they're extrapolating from that is that collectively and individually, we actually create our own reality. And of course, if we are not the only beings in this universe, if there are others, then they're probably helping us and working with us and against as far as that creation is concerned. Now, I know that's a pretty abstract way of thinking about things, but once again, this isn't something far out, New Age. This is this is quantum physics.
+I think it could be possible. I've I've recently been reading a book called The Holographic Universe by Michael Talbot, in which he describes something similar to that. Dr. Fred Alan Wolf has a book called Parallel Universes, in which he describes what quantum physicists are finding out about the nature of universe and about time. And what they are finding out is that when they do studies with photons and studies with subatomic particles, the observer, during in their experiments, actually flavors the experiment, or actually determines what happens in the experiment. It's hard to describe, but they've done experiments to show that actually it is our own mental processes that are creating the outcome of some of these experiments. And so, what they're what they're extrapolating from that is that collectively and individually, we actually create our own reality. And of course, if we are not the only beings in this universe, if there are others, then they're probably helping us and working with us and against as far as that creation is concerned. Now, I know that's a pretty abstract way of thinking about things, but once again, this isn't something far out, New Age. This is this is quantum physics.
 
 And what's what what I've learned is that ufologists don't know about quantum physics. Physicists don't know about ufology, and the metaphysicians, the people who have been studying metaphysics and telling us for centuries that this is the way things are happening, don't know about either one of them, haven't until recently, and they seem to all be converging on this one point. And the point is that spacetime can be warped, can be distorted, it can be changed. It is elastic, linear.
 
@@ -421,7 +421,7 @@ And what's what what I've learned is that ufologists don't know about quantum ph
 Well, then it seems to me we could perhaps yield a very great deal by getting these groups together for sort of a let's talk about it sort of session. Has anybody done that, or is that underway now? Or
 
 [00:40:04] Marc Davenport:  
-well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically. receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very very recent, not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
+Well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically. receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very very recent, not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
 
 [00:40:51] Art Bell:  
 I know, but you know, Marc, more and more with the people that I've interviewed, like yourself, in the last couple of months, I've found people turning to this same sort of area. So there is a movement underway in the UFO community, and not by everybody, but by now I think more significant numbers than ever. And you're about the fourth or fifth guest I've had that's talked about this sort of area. So you're beginning to get some company.
@@ -451,7 +451,7 @@ At that time, we had been studying these things for many years already, 15 or 17
 
 That was about the same time that Betty and Barney Hill were abducted in New Hampshire, and Betty asked her captors where they were from, and they showed her a star map. And Marjorie Fish, of course, compared the stars' positions in that map. Betty drew a representation of it under hypnosis, and Marjorie compared those with known star patterns, and she thought that maybe they came from the reticulum system, Zeta One or Zeta Two Reticuli.
 
-Well, that that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallee has has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
+Well, that that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallée has has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
 
 [00:44:07] Art Bell:  
 Is that so? They do.
@@ -475,7 +475,7 @@ I don't have the numbers in front of me, but I think it's enough to be significa
 All right, a lot of
 
 [00:45:11] Marc Davenport:  
-the also goes into other things like they're seen more often in July than in September than other months, often on the twenty fourth and any other particular day of the month, and so forth.
+The also goes into other things like they're seen more often in July than in September than other months, often on the twenty fourth and any other particular day of the month, and so forth.
 
 We also found in many cases the UFOs are seen in one particular state and not in neighboring states, as if they're observing state boundaries. And some of these things indicate to me that these things might possibly be human oriented. They might be from our own future, for instance. In those cases, they would have reason to observe our own times and our own calendars and our own state boundaries and our maps and so forth, they would be able to breathe with us. They would be able to walk in our gravity without problems. They would breathe our air without worrying about viruses and so forth. But people from other planets probably would not. They would be probably fried to death trying to breathe our air for fear of viruses.
 
@@ -508,10 +508,10 @@ Now there are two ways to get to the other end. You can draw a line along the le
 Now a lot of people who have been contacted and claim to have been taken aboard these ships say exactly that. They say that they have been trained. They have been taught what the nature of time is, and they say that that they that the people use analogies. For instance, Leah Haley, who you may have heard of,
 
 [00:48:40] Art Bell:  
-yes,
+Yes,
 
 [00:48:40] Marc Davenport:  
-was told that that time that spacetime, you can think of it as a slinky, the child's toy.
+Was told that that time that spacetime, you can think of it as a slinky, the child's toy.
 
 [00:48:48] Art Bell:  
 Oh yes.
@@ -532,10 +532,10 @@ All right. You mentioned the fact there was research in this area going on. Do y
 Well, the scientists believe that.
 
 [00:50:16] Marc Davenport:  
-out. He says that if you could appear from a time machine, devices that enable conscious beings to travel in time by the force of metaphysical principles, if parallel worlds exist, and then he says, assuming that the general theory of relativity is correct, then time machines and parallel universes must exist. And he goes on to talk more about this. Now,
+Out. He says that if you could appear from a time machine, devices that enable conscious beings to travel in time by the force of metaphysical principles, if parallel worlds exist, and then he says, assuming that the general theory of relativity is correct, then time machines and parallel universes must exist. And he goes on to talk more about this. Now,
 
 [00:50:41] Art Bell:  
-boy, I'd sure love to know the how far it's been developed and what's been done.
+Boy, I'd sure love to know the how far it's been developed and what's been done.
 
 [00:50:45] Marc Davenport:  
 Well, Carroll Alley, Oleg Jakubowicz, and William Wickes verified the existence of backward through time travel at the University of Maryland in 1985. They performed some photon experiments. You may have heard of this, where they had. an experimental setup where they had two slots, and they passed a photon through one or the other slot, and they didn't determine which one it was until after until the very last nanosecond.
@@ -625,7 +625,7 @@ Yeah, and my hypothesis is that possibly some of these things are from our own f
 Yes,
 
 [00:57:38] Marc Davenport:  
-happen to you? Would you cease to exist? Well, we're not really sure if, according to quantum physics, there are parallel universes, so it could be that you only cease to exist in that one particular universe that you did that action.
+Happen to you? Would you cease to exist? Well, we're not really sure if, according to quantum physics, there are parallel universes, so it could be that you only cease to exist in that one particular universe that you did that action.
 
 But we don't really know what paradoxes could happen, and so if people do develop the ability to travel through time, and some some people claim that we already have done that, then there's going to have to be some sort of control. There'll have to be some sort of call it a cosmic police force, if you will, that will have to go back and fix the things that people mess up.
 
@@ -675,10 +675,10 @@ And though, even though it's sort of an open secret, the fact of the matter is t
 [01:02:32] Marc Davenport:  
 Oh, absolutely. But it's interesting, you know, the U-2 spy plane did not exist according to the government years after the thing was was flown and even been captured. The X-71 Blackbird did not exist officially, and in fact, Area 51 does not exist officially. If you try to delve into the official records and find out about that area in Nevada, where these planes were developed, and where now we're talking about the Aurora plane that's Mach seven or something like that is is supposedly being developed. They don't even admit that the facility exists.
 
-So it is a standard government procedure to lie about things like this. It's it's standard procedure, and of course you're talking about the people who are injected with radiation. It's common knowledge that the CIA for years gave people LSD. They have our government has
+So it is a standard government procedure to lie about things like this. It's standard procedure, and of course you're talking about the people who are injected with radiation. It's common knowledge that the CIA for years gave people LSD. They have our government has
 
 [01:03:32] Art Bell:  
-yes. But my point was until they wanted us to know it.
+Yes. But my point was until they wanted us to know it.
 
 [01:03:35] Marc Davenport:  
 Yes, we didn't know it.
@@ -687,7 +687,7 @@ Yes, we didn't know it.
 We didn't know it,
 
 [01:03:38] Marc Davenport:  
-and God only knows what it is that they're keeping from us that they don't want us to know. The government is very good at keeping secrets. The Manhattan Project, for instance, was kept a secret, and we have all sorts of technology of weaponry that is secret.
+And God only knows what it is that they're keeping from us that they don't want us to know. The government is very good at keeping secrets. The Manhattan Project, for instance, was kept a secret, and we have all sorts of technology of weaponry that is secret.
 
 [01:03:55] Art Bell:  
 Well,
@@ -720,7 +720,7 @@ And at first, Budd Hopkins did not realize this when the girl came to him and to
 And the interesting part about this to me is that Bud has been criticized for accepting some of the testimony in this, for the reason that there is a dock that should be in view of the apartment. It's a dock where workers. I think it's a newspaper place where newspapers are made, and these workers should should have been out on the dock at that time, and they should have been able to see this thing. If my hypothesis is correct, it could be that one of these UFOs could be right in front of your eyes, and if it's encased in this field, enveloped in it,
 
 [01:07:23] Art Bell:  
-it would be invisible.
+It would be invisible.
 
 [01:07:24] Marc Davenport:  
 Could be invisible under certain conditions. It could be invisible, so that the people who are in other directions and who were at different at further distances or nearer distances may have been able to see something there, whereas the dock workers may have seen nothing.
@@ -731,7 +731,7 @@ Recently, Bob Lazar, who says that he was, you know, employed to reverse enginee
 Right,
 
 [01:08:17] Marc Davenport:  
-he says that he's seen this from actual experience. So it could be that it's something like that did happen.
+He says that he's seen this from actual experience. So it could be that it's something like that did happen.
 
 There's another case that Bud's working on right now, the so-called Washburn family in Australia, where a man was taking photographs of his family on the beach, and they disappeared. And during their disappearance, apparently they were abducted for a period of a couple of hours. Meanwhile, nobody on the beach noticed anything, even though the father was down there, frozen in time with his finger on the shutter of the camera. And so once again, you have a situation where nobody really saw anything, and nevertheless, the abduction did occur. So it could be that it isn't that so much that they're that they are invisible, but they appear to be invisible because you can see right in front of me, right in front of me.
 
@@ -747,7 +747,7 @@ Now, some of the points that I've tried to make is that UFOs appear to have the 
 Do they shift through it? Do they shift through those spectrums, or are they in all spectrums simultaneously?
 
 [01:10:50] Marc Davenport:  
-Well, at times they shift from one to the other. At times they're radiating different spectrums at once. It's it's kind of a an electromagnetic soup of all different sorts of things. But it appears to me that it could be that almost all of this radiation, you see, electromagnetic waves, whether it be radio waves or gamma rays or anything in between are exactly the same, except for the wavelength.
+Well, at times they shift from one to the other. At times they're radiating different spectrums at once. It's kind of a an electromagnetic soup of all different sorts of things. But it appears to me that it could be that almost all of this radiation, you see, electromagnetic waves, whether it be radio waves or gamma rays or anything in between are exactly the same, except for the wavelength.
 
 In other words, the frequency, the distance between one sine wave peak and the next. And so, if these things are surrounded by this field that warps spacetime, then they could have just simple heat being radiated from them. And as it goes through that field, the field itself could have a Doppler effect on it. It could actually change the wavelength of that so that it's a different frequency.
 
@@ -782,10 +782,10 @@ For a long time, people thought that these things were magnets, and they were tr
 Only, but the field-it's been calculated how strong the field would have to be to do that. And in order to do that, you know, when they when these things stop cars, for instance, on a highway,
 
 [01:14:42] Art Bell:  
-right,
+Right,
 
 [01:14:43] Marc Davenport:  
-and the magnetic field would have to be so strong that it would not only leave residual magnetism, it would not only leave a signature in the metal, but it would also bend the metal itself. It would blow out all the circuits in all the radios, and incidentally, it would blow out the fuses in power grids that were nearby, and so forth.
+And the magnetic field would have to be so strong that it would not only leave residual magnetism, it would not only leave a signature in the metal, but it would also bend the metal itself. It would blow out all the circuits in all the radios, and incidentally, it would blow out the fuses in power grids that were nearby, and so forth.
 
 [01:15:04] Art Bell:  
 Almost like the EMF effect.
@@ -821,13 +821,13 @@ Well, I can't speak for them. I'm sure that every power company is different, an
 So it it slows
 
 [01:19:06] Marc Davenport:  
-down tremendously, so that
+Down tremendously, so that
 
 [01:19:08] Art Bell:  
-so to us it disappears.
+So to us it disappears.
 
 [01:19:10] Marc Davenport:  
-Yeah, the lights go out. There is electricity flowing, but it's flowing very sluggishly. Instead of flowing like water, it's it's flowing like honey or molasses.
+Yeah, the lights go out. There is electricity flowing, but it's flowing very sluggishly. Instead of flowing like water, it's flowing like honey or molasses.
 
 [01:19:18] Art Bell:  
 All right, hold that thought, Marc, for just a second while I ID the radio station.
@@ -836,7 +836,7 @@ All right, hold that thought, Marc, for just a second while I ID the radio stati
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas
 
 [01:19:31] Art Bell:  
-with Area 2000 for a Sunday evening. I'm Art Bell. Good evening. My guest is Marc Davenport. We're talking about time, visitors from time, UFOs, how they travel, how they do what they do, and what might be. All right, Marc, are you still there?
+With Area 2000 for a Sunday evening. I'm Art Bell. Good evening. My guest is Marc Davenport. We're talking about time, visitors from time, UFOs, how they travel, how they do what they do, and what might be. All right, Marc, are you still there?
 
 [01:19:48] Marc Davenport:  
 Yes, I am.
@@ -895,7 +895,7 @@ Well, this is being done now. There's a there's a man named Derrel Sims who is t
 Oh, we darn. And
 
 [01:27:16] Marc Davenport:  
-his message is Derrel sent me.
+His message is Derrel sent me.
 
 [01:27:20] Art Bell:  
 Derrel sent me.
@@ -941,7 +941,7 @@ Now that's that's been seen in that area by many many people. As far as why it's
 Oh yes,
 
 [01:31:09] Marc Davenport:  
-could be something of our own. You know, if Lazar and others are are telling the truth about the fact that we are reverse engineering these things, then it's very possible that we could have figured out how they work and how to get them to stay in the air, and we could have built our own. Or it could be that these are simply from some different place, as I said once again, millions of different places they could be coming from, or as Carl Sagan would say, billions of different places.
+Could be something of our own. You know, if Lazar and others are are telling the truth about the fact that we are reverse engineering these things, then it's very possible that we could have figured out how they work and how to get them to stay in the air, and we could have built our own. Or it could be that these are simply from some different place, as I said once again, millions of different places they could be coming from, or as Carl Sagan would say, billions of different places.
 
 [01:31:39] Art Bell:  
 Do you, by the way, do you have any? I ask a lot of people about Carl Sagan when they mention him. He, of course, has kind of turned, as it were. And what do you think about Mr. Sagan?
@@ -979,7 +979,7 @@ Well, if that if that were the case, then he probably should just not write an a
 Trying to be kind here,
 
 [01:33:29] Marc Davenport:  
-but I do think that the government cover up is is rapidly breaking apart, and I think part of the reason for that is that I don't really think that that our government intended to keep this the secret forever, and I think it isn't that they wanted us not to know anything about it. I think it's that they didn't want us to know too much too soon, and I think that they have changed now from a policy of complete cover-up to a policy of education.
+But I do think that the government cover up is is rapidly breaking apart, and I think part of the reason for that is that I don't really think that that our government intended to keep this the secret forever, and I think it isn't that they wanted us not to know anything about it. I think it's that they didn't want us to know too much too soon, and I think that they have changed now from a policy of complete cover-up to a policy of education.
 
 And I think you're seeing that now in all of all forms of media. You will see little hints now and again that that these things are coming that we all need to be prepared for it.
 
@@ -1103,7 +1103,7 @@ For instance, the photon belt I think was a big scare last year or maybe the yea
 Would you think the motive would be to confuse? In other words, if you send a bunch of people up to the mountaintop, waiting for the saucers to land, and they don't land, the tendency of people is to just laugh it off, of course, and laugh at the person who went, and laugh at the whole idea, and it makes the whole thing a little more laughable and more easily concealed.
 
 [01:41:30] Marc Davenport:  
-Well, I prefer to think that it's that people are not able to interpret the information that they're picking up on. You know, there are a lot of people who are clairvoyant or clairaudient and so forth, and they're able to pick up on information, and sometimes they get it right, and sometimes they don't, and they're you know they're the first to tell you that it's it's not really an exact science. It's not there's no there's not always a good interpretation, and I think that there is information there, whether it's coming from the collective unconscious, or whether it's coming from ETs, or whether it's coming from something else, from from spirits or whatever.
+Well, I prefer to think that it's that people are not able to interpret the information that they're picking up on. You know, there are a lot of people who are clairvoyant or clairaudient and so forth, and they're able to pick up on information, and sometimes they get it right, and sometimes they don't, and they're you know they're the first to tell you that it's not really an exact science. It's not there's no there's not always a good interpretation, and I think that there is information there, whether it's coming from the collective unconscious, or whether it's coming from ETs, or whether it's coming from something else, from from spirits or whatever.
 
 There is information there, but interpreting it and turning it into words and actual predictions is very, very difficult. And I think that that's that's probably more of the problem rather than than deliberate deceit. I can't see any reason for that because if they wanted to conceal themselves, they could probably just not say anything, and it would probably work just as well.
 
@@ -1131,7 +1131,7 @@ All right. Well, thank you for the story, Marc. That sounds different then, but 
 [01:44:58] Marc Davenport:  
 I think that some elements of the U.S. government know one heck of a lot more about the technology than they're telling us. Because I think as early as 1947, when one of these things crashed near Corona, and it was the people from Roswell Army Airfield recovered the debris and the and the object. I think since that time we've been studying these things very closely and trying to duplicate them. And it's very possible that we could have had some success at that.
 
-There are a lot of stories that we have been given technology in exchange for other things. It's it's possible that that could have happened. It would, as we said at the first of the program, it would follow the general modus operandi of our government. That's just exactly how the military works. It keeps things secret as long as it can to keep them out of the hands of the enemy.
+There are a lot of stories that we have been given technology in exchange for other things. It's possible that that could have happened. It would, as we said at the first of the program, it would follow the general modus operandi of our government. That's just exactly how the military works. It keeps things secret as long as it can to keep them out of the hands of the enemy.
 
 [01:45:56] Art Bell:  
 Marc, we're out of time. We're out of time. I have to stop. I have no choice. But what I am going to ask is that you hold on the line for a moment, because I want to talk to you about doing another show. So would you be kind enough to do that?

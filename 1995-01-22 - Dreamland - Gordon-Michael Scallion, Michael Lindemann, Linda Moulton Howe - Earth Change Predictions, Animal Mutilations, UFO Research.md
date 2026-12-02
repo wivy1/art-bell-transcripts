@@ -2,7 +2,6 @@
 **Date:** 1995-01-22  
 **Host:** Art Bell  
 **Guests:** Gordon-Michael Scallion, Michael Lindemann  
-**Contributor:** Linda Moulton Howe (correspondent)  
 **Topics:** Earth Change Predictions, Animal Mutilations, UFO Research  
 
 [00:00:06] Art Bell:  
@@ -141,7 +140,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's there's some part of their their background that just will not let them use that gift. And so I I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's there's some part of their their background that just will not let them use that gift. And so I I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -188,7 +187,7 @@ No, I do not.
 [00:18:43] Art Bell:  
 In other words, okay, good.
 
-I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's it's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I, I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
+I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I, I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
 
 There must be a terrible, weighty feeling of responsibility to to be able to diagnose people's ills, or even more so now, being able to predict earth changes. It must be a crushing responsibility. Have you learned to deal with it?
 
@@ -252,7 +251,7 @@ All right, that helps us judge what we're going to hear. That's incredible. That
 Right.
 
 [00:23:47] Art Bell:  
-and I'm not going to read them. I'll I'll allow you to to go ahead and give us the highlights or the stuff that's really important to know.
+And I'm not going to read them. I'll I'll allow you to to go ahead and give us the highlights or the stuff that's really important to know.
 
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
@@ -467,7 +466,7 @@ My sense is is that I expected that to go off last year, the last quarter of las
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?
 
 [00:45:56] Gordon-Michael Scallion:  
-Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe, was in that range. Anyway, they had a tremendous quake there, so it's an area that's that's that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
+Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe, was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
 
 [00:46:41] Art Bell:  
 You additionally see political changes. You see eventually thirteen states seceding from the Union, beginning with Texas. Is that correct?
@@ -524,7 +523,7 @@ Yes,
 That's what this is, Gordon?
 
 [00:51:34] Gordon-Michael Scallion:  
-No, it begins at Armageddon. You know, it's it's it's from the biblical text and from the from from both testaments, but most of most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see just of the future. I see of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
+No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see just of the future. I see of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
@@ -540,7 +539,7 @@ Plus, we're going to have a record of of the people who built them, where they c
 You predict twelve volcanoes worldwide are going to go off. Twelve new
 
 [00:53:56] Gordon-Michael Scallion:  
-ones,
+Ones,
 
 [00:53:57] Art Bell:  
 Yes. Twelve new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with twelve volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
@@ -564,7 +563,7 @@ The some of the things that that I'm saying are, you know, people will will hear
 I guess I'm asking, representing that group, and asking.
 
 [00:56:42] Gordon-Michael Scallion:  
-I I think that the most important thing that people can do is is pretty much what your show is about. It's it's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from from fiction and and and and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
+I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from from fiction and and and and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
 
 I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
 
@@ -584,7 +583,7 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 We
 
 [00:58:54] Gordon-Michael Scallion:  
-look at Manhattan themselves. And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
+Look at Manhattan themselves. And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
 You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to to maybe be away that day or or to pay attention to your dreams that that are constantly giving us guidance.
 
@@ -636,7 +635,7 @@ Okay. Good evening.
 Take care. Well, there's a lot for you all to think about, Gordon-Michael Scallion, and I guess I have no comments on the predictions made. Are they really not needed, are they? Good evening. I'm Art Bell, and this is Dreamland. We'll be back.
 
 [01:03:22] Ross Mitchell:  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free one eight hundred six one eight eight two five five one eight hundred six one eight eight two five five. First time callers, area code seven zero two seven two seven one two two two, or the wildcard line at seven zero two seven two seven one two nine five. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:03:46] Art Bell:  
 It certainly is. Good evening. Dreamland underway for a Sunday night. Gordon-Michael Scallion was our first guest. That hour and a half speaks for itself.
@@ -672,7 +671,7 @@ The research that we've been doing will also become part of the dialogue and the
 Yes.
 
 [01:07:06] Linda Moulton Howe:  
-And I would just say that I I think that we share a goal, which I know that our Dreamland listeners do, is that if in a year from now we have a crossroads for reporting for people to interact on in an electronic way in computers about unusual phenomena, and they know that when they plug in to ISCNI, they are plugging in to some of the most reliable and up-to-date information of the hard news instead of speculation, then we will, I think, be achieving one of our goals, and that would be a crossroads that people can come to, report, and get reliable information.
+And I would just say that I think that we share a goal, which I know that our Dreamland listeners do, is that if in a year from now we have a crossroads for reporting for people to interact on in an electronic way in computers about unusual phenomena, and they know that when they plug in to ISCNI, they are plugging in to some of the most reliable and up-to-date information of the hard news instead of speculation, then we will, I think, be achieving one of our goals, and that would be a crossroads that people can come to, report, and get reliable information.
 
 [01:07:50] Art Bell:  
 Excellent. All right, Linda. Where, with regard to animal mutilations, having established that you know it's not predators, where do you go next? Where does the research head from here?
@@ -846,13 +845,13 @@ Well, I I would have to comment like this. Number one, there is a strong likelih
 Yes,
 
 [01:25:55] Michael Lindemann:  
-but we know that we live in a an earthquake zone that is overdue for major quakes. One of the one of the things they pointed out is that over the last century, there has been only one quake in Southern California measuring seven plus, and that happened a year and a half ago, the Landers quake, which was mysteriously non-destructive.
+But we know that we live in a an earthquake zone that is overdue for major quakes. One of the one of the things they pointed out is that over the last century, there has been only one quake in Southern California measuring seven plus, and that happened a year and a half ago, the Landers quake, which was mysteriously non-destructive.
 
 [01:26:13] Art Bell:  
 Yes,
 
 [01:26:14] Michael Lindemann:  
-because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
+Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
 On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can that we can corroborate going back close to a billion years in terms of what we know about the the the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
@@ -866,10 +865,10 @@ Well, there is a great deal of seismic activity on the planet, and I, you know, 
 As one who studies human behavior,
 
 [01:28:56] Michael Lindemann:  
-yes,
+Yes,
 
 [01:28:57] Art Bell:  
-just for a second, playing with the idea that Mr. Scallion's predictions are accurate, should such a major earth change occur, what would you predict, Michael, with regard to a social behavior?
+Just for a second, playing with the idea that Mr. Scallion's predictions are accurate, should such a major earth change occur, what would you predict, Michael, with regard to a social behavior?
 
 [01:29:14] Michael Lindemann:  
 Well, there will be several things that have to be taken into account. What we've seen in Kobe, Japan, is a good example. In fact, we saw here last year with the quake that happened literally one year ago, the Northridge quake, which was, which is said to be a six point seven. The Kobe quake, therefore, about five or six times more powerful.
@@ -914,7 +913,7 @@ What I do think there would be, though, is over time, as days tick by, as resour
 Yes,
 
 [01:32:40] Michael Lindemann:  
-they discover the very first thing they find out is there is no way out of town because everyone's trying to leave at the same time, and so lots of cars are having accidents, lots of cars are running out of gas, lots of cars are overheating, and what happens is the freeways, which are half devastated to begin with, become clogged with useless vehicles, and that becomes a very big problem.
+They discover the very first thing they find out is there is no way out of town because everyone's trying to leave at the same time, and so lots of cars are having accidents, lots of cars are running out of gas, lots of cars are overheating, and what happens is the freeways, which are half devastated to begin with, become clogged with useless vehicles, and that becomes a very big problem.
 
 [01:32:59] Art Bell:  
 All right, Michael. I'm going to ask you to comment on this. I've heard reports and rumors, and I don't know what you want to call them, that a certain degree of ability to forecast earthquakes is now present. With that as the the working hypothesis here, if the authorities were to learn, say, 12 hours or even 24 hours ahead of time that there was going to be a Scallion-sized earthquake in the Los Angeles area, would it be worth warning the people?
@@ -925,7 +924,7 @@ Very, very hard call. I think the 12-hour time frame is right on the edge of alm
 Now, if there were if there was an 80 percent or a 90 percent chance that the earthquake would hit in six hours, I think it would be highly risky to try to pull off an evacuation like that, and if I were in the situation of having to make that call, it would be a very hard day. I don't know if it would make sense.
 
 [01:34:39] Art Bell:  
-So, in other words, you might actually get more people killed by by trying to evacuate in in the short term than you would by just saying nothing. And I I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
+So, in other words, you might actually get more people killed by by trying to evacuate in in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
 
 [01:34:57] Michael Lindemann:  
 I think that they would. I think the window of six hours or so is too short. If it starts to turn into twenty four hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were when we were kids, we find out in the aftermath. Right. It was all it was all baloney.
@@ -934,7 +933,7 @@ I think that they would. I think the window of six hours or so is too short. If 
 So, in other words, you would be faced with a horrid decision. In other words, you would think, well, I could warn them and get people off, terrible locations, get people off the side of cliffs, at least that sort of thing. But you wouldn't be able to do that because there'd be no way to avoid starting the panic that we're talking about here, and the balance would be in more lives lost there. So you would make the decision not to say a word. What a godforsaken decision that would be!
 
 [01:35:56] Michael Lindemann:  
-It'd be a very, very hard decision. Again, I think it has a lot to do with time frame. I think it has a lot to do with what the prediction really is, where they think the thing is going to hit. I'm not aware that that they have the kind of predicting capability that you say. Although I have heard rumors to that effect, as you have, I know that they're looking for a bigger window of warning than six to twelve hours. That's that. That's the very the most difficult place or time frame to make the call because it's like you're you're you're damned if you do, damned if you don't.
+It'd be a very, very hard decision. Again, I think it has a lot to do with time frame. I think it has a lot to do with what the prediction really is, where they think the thing is going to hit. I'm not aware that that they have the kind of predicting capability that you say. Although I have heard rumors to that effect, as you have, I know that they're looking for a bigger window of warning than six to twelve hours. That's that. That's the very the most difficult place or time frame to make the call because it's like you're damned if you do, damned if you don't.
 
 [01:36:32] Art Bell:  
 Boy, is there any way to weave these coming predicted Earth changes by Scallion and others into the whole UFO phenomenon, which you have accurately said will be one gigantic story and one great effect on mankind. Both would seem to have a great effect on mankind. Is there any way to weave the two together?
@@ -1287,7 +1286,6 @@ It always is a pleasure, and we will have you back again soon. We'll contact you
 [01:59:39] Michael Lindemann:  
 Would appreciate it and look forward to it.
 
-[01:59:42] Michael Lindemann:  
 Thanks again.
 
 [01:59:42] Art Bell:  

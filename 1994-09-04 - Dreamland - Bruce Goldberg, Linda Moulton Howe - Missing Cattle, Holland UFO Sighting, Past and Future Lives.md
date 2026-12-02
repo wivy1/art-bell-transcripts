@@ -2,9 +2,7 @@
 **Date:** 1994-09-04  
 **Host:** Art Bell  
 **Guest:** Bruce Goldberg  
-**Contributor:** Linda Moulton Howe (correspondent)  
 **Topics:** Missing Cattle, Holland UFO Sighting, Past and Future Lives  
-**Recording date:** Original Sunday broadcast date. Selected replay layer undated.  
 
 [00:00:10] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
@@ -190,7 +188,7 @@ And then you might be able to use it further.
 You can depend on that. All
 
 [00:13:33] Linda Moulton Howe:  
-right.
+Right.
 
 [00:13:35] Art Bell:  
 Yeah, I would very much appreciate a copy of that. And Linda, one more, one more item. Gee, that was exciting. The other item is that tape which I had sent to you.
@@ -250,7 +248,7 @@ I certainly am here. It's a pleasure to reincarnate with you.
 Oh yes, reincarnate with us. What they
 
 [00:24:46] Bruce Goldberg:  
-call in football a three-peat.
+Call in football a three-peat.
 
 [00:24:48] Bruce Goldberg:  
 That's right.
@@ -280,7 +278,7 @@ Doctor John Mack was set up. A lady came and told him a story, and he made it pa
 Okay,
 
 [00:28:32] Art Bell:  
-and I'm just wondering what, how can you know for sure that she did not research this lady's life and and get the facts?
+And I'm just wondering what, how can you know for sure that she did not research this lady's life and and get the facts?
 
 [00:28:42] Bruce Goldberg:  
 Because the only way she was not a member of the family. Okay, that that's a given. She was from a totally different part of the country. And even if she did research the facts, you see, I'll accept that premise. The problem here is that this is now one of the most documented cases of the century. It's even better than the Bridey Murphy case because now we have the real. We call her Ivy. Is it not her real name? But that's what I call her. If she did research the facts, she would have given all the information that was in the newspaper reports, including the false data of her age and the son's name. It's true. She could not possibly have known that.
@@ -365,7 +363,7 @@ While I was being trained, one of the psychiatrists who was training me, he said
 Yes.
 
 [00:36:20] Bruce Goldberg:  
-When I got back, though, so testing the hypothesis, you don't just read about hypnosis; you have to do it. It's a very clinical and very hands-on approach, if you will. So using hypnosis on my, this was not really a patient; she was a friend of mine, a colleague, if you will. Later on, she simply said, look, if you're going to do hypnosis, why don't you do it with me? I think this is kind of fun. I'd like to try it. Just you know, it's it's relaxing. It's automatically a positive thing to do. So I think the worst I could do is just learn a few techniques, and you know, if I failed, whatever it's a friend of mine. No harm, no foul, as they say.
+When I got back, though, so testing the hypothesis, you don't just read about hypnosis; you have to do it. It's a very clinical and very hands-on approach, if you will. So using hypnosis on my, this was not really a patient; she was a friend of mine, a colleague, if you will. Later on, she simply said, look, if you're going to do hypnosis, why don't you do it with me? I think this is kind of fun. I'd like to try it. Just you know, it's relaxing. It's automatically a positive thing to do. So I think the worst I could do is just learn a few techniques, and you know, if I failed, whatever it's a friend of mine. No harm, no foul, as they say.
 
 [00:36:51] Art Bell:  
 I would think anybody would volunteer for it would automatically be considered to be a good prospect, wouldn't they?
@@ -401,7 +399,7 @@ Basically, I like to think of myself as not really solving people's problems or 
 Exactly.
 
 [00:41:05] Bruce Goldberg:  
-you know, this is this is the thing that said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
+You know, this is this is the thing that said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
 
 [00:41:27] Art Bell:  
 All right, well that's how it all happened. Hold on, doctor, we'll be right back to you. My guest is Doctor Bruce Goldberg. He'll be back in a second.
@@ -409,7 +407,7 @@ All right, well that's how it all happened. Hold on, doctor, we'll be right back
 What does happen to us? Past lives, future lives. Are there rules to reincarnation? Is everybody reincarnated? What's the deal? Well,
 
 [00:43:52] Bruce Goldberg:  
-the deal is actually more fully explained. I'll summarize it for you. But in my older my older book, Past Lives, Future Lives, the Ballantine publication, I go. There's a chapter where I talk about what happens in between lives and how you choose your next life. And in fact, there are techniques and tapes that are available that people can actually go through that experience. I call that the superconscious and the soul plane. We can talk about that later too.
+The deal is actually more fully explained. I'll summarize it for you. But in my older my older book, Past Lives, Future Lives, the Ballantine publication, I go. There's a chapter where I talk about what happens in between lives and how you choose your next life. And in fact, there are techniques and tapes that are available that people can actually go through that experience. I call that the superconscious and the soul plane. We can talk about that later too.
 
 But basically, what happens is that when the soul, you have to understand the soul is equivalent to this radio signal. This radio signal is electromagnetic radiation. Television signal is also the same kind of radiation. It's harmless radiation.
 
@@ -429,7 +427,7 @@ Well, interestingly, there was a man named MacDougall in the early part of the c
 Yes,
 
 [00:45:19] Bruce Goldberg:  
-there was about a three quarter of an ounce of difference in the weight.
+There was about a three quarter of an ounce of difference in the weight.
 
 [00:45:22] Art Bell:  
 Oh my!
@@ -462,10 +460,10 @@ Would you lie? Would you lie here while you die, please?
 I don't think you're going to see too many ads in the paper. Please sign up and you know call this number 1-800-DEAD. You know
 
 [00:46:01] Art Bell:  
-how many? Do you know how many individuals were involved in that study? I
+How many? Do you know how many individuals were involved in that study? I
 
 [00:46:04] Bruce Goldberg:  
-really don't. I read the original study years ago, about twenty years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was it was a real bona fide study, and it can be.
+Really don't. I read the original study years ago, about twenty years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was it was a real bona fide study, and it can be.
 
 [00:46:16] Art Bell:  
 That's incredible. All right, we're at the top of the hour, so I've got to pause here. Dr. Bruce Goldberg is my guest. Past lives, future lives-that incidentally, title of a book he's also written. We'll be back.
@@ -483,7 +481,7 @@ We were talking about the idea of an in-between life state, and I was referring 
 Exactly.
 
 [00:47:36] Bruce Goldberg:  
-in neurology or medicine, we refer to this as the alpha brainwave level, which has been documented since the early '50s. Well, as it turns out, what happens is that there is a rather standard scenario that occurs during the in-between life experience. But first, let me just go back to the scientific aspect of this. We can weigh the soul; it's approximately three quarters of an ounce, as was done in the early 1900s. We can photograph it. Kirlian photography, developed by the Russian researcher Kirlian in the early '40s, shows that you know you can take if the human aura or the soul that you can actually photograph.
+In neurology or medicine, we refer to this as the alpha brainwave level, which has been documented since the early '50s. Well, as it turns out, what happens is that there is a rather standard scenario that occurs during the in-between life experience. But first, let me just go back to the scientific aspect of this. We can weigh the soul; it's approximately three quarters of an ounce, as was done in the early 1900s. We can photograph it. Kirlian photography, developed by the Russian researcher Kirlian in the early '40s, shows that you know you can take if the human aura or the soul that you can actually photograph.
 
 [00:48:09] Art Bell:  
 All right, I have a question about that. What is Kirlian photography actually taking a picture of? In other words, I can imagine that a human body would have an aura of a thermal energy around it, or even some kind of very weak electromagnetic energy. What is it photographing?
@@ -507,7 +505,7 @@ Electromagnetic radiation is what it's measuring. That's the bottom line.
 Electromagnetic radiation. But
 
 [00:49:14] Bruce Goldberg:  
-there's no there's no transformer pumping up the voltage. It's not becoming a 100,000-watt signal from 50,000 watts.
+There's no there's no transformer pumping up the voltage. It's not becoming a 100,000-watt signal from 50,000 watts.
 
 [00:49:19] Art Bell:  
 Yeah.
@@ -525,7 +523,7 @@ Well, I mean, you know, you have to understand when they take these photographs.
 Right. I've just never understood Kirlian photography. What kind of special process is being used? What What kind of photograph? Not just regular. Well, we're
 
 [00:49:54] Bruce Goldberg:  
-going to have to reincarnate the late Doctor Kirlian to find out because I've never done the procedure. I've just seen the photographs.
+Going to have to reincarnate the late Doctor Kirlian to find out because I've never done the procedure. I've just seen the photographs.
 
 [00:49:58] Art Bell:  
 All right.
@@ -753,7 +751,7 @@ There's also something called electronic voice phenomena, where you can have a r
 Yes,
 
 [01:21:58] Bruce Goldberg:  
-and they are. What's even more significant are the apparitions that are perceived. There's a woman who died in Chicago, by this cemetery or by this large gated house, and she appears every so often every number of years. There are many stories of that, many well documented also that have been documented by TV cameras as well as by by Polaroid films, which you can't you know fudge real well if you know the UFO literature.
+And they are. What's even more significant are the apparitions that are perceived. There's a woman who died in Chicago, by this cemetery or by this large gated house, and she appears every so often every number of years. There are many stories of that, many well documented also that have been documented by TV cameras as well as by by Polaroid films, which you can't you know fudge real well if you know the UFO literature.
 
 [01:22:21] Art Bell:  
 That's right.
@@ -792,7 +790,7 @@ Were you very close with your father?
 Yes,
 
 [01:23:36] Bruce Goldberg:  
-because you see, this is. I tell you, I asked that because a poltergeist or someone who's recently crossed into spirit will usually communicate only with one member of the family. They may communicate with others, but they usually pick the person they feel closest to to relay their last messages or their advice or their their the presence that they are going on to a bigger to a bigger place. And obviously, he chose you rather than your mother. Did she have this experience?
+Because you see, this is. I tell you, I asked that because a poltergeist or someone who's recently crossed into spirit will usually communicate only with one member of the family. They may communicate with others, but they usually pick the person they feel closest to to relay their last messages or their advice or their their the presence that they are going on to a bigger to a bigger place. And obviously, he chose you rather than your mother. Did she have this experience?
 
 [01:24:01] Art Bell:  
 Ah, no, he's not there now.
@@ -803,7 +801,7 @@ He's not there, but probably didn't. So he probably chose him. So this is very c
 People, you know, one of the things I deal with in my Los Angeles office here are bereavement issues. A lot of my patients are middle-aged people who have teenage sons or daughters who who either were killed or murdered or died by accident or parents or or or loved ones, grandparents, and they can't get over the bereavement, which has depression and many other characteristics. Not only can they do that by by accessing them in their superconscious level, but they can also perceive future lives with them, so that-
 
 [01:24:31] Art Bell:  
-so then is the plane kind of like jail where you're allowed to make one phone call?
+So then is the plane kind of like jail where you're allowed to make one phone call?
 
 [01:24:34] Bruce Goldberg:  
 Well, it's not quite. You have more than one phone call, and I wouldn't like to consider it jail, which is a confinement. It's sort of like a place, and it's not a purgatory either.
@@ -857,7 +855,7 @@ Okay. Well, basically, the reason I mentioned is because there was a scene at th
 Well, I'm a Cancer also, so that might have.
 
 [01:28:15] Bruce Goldberg:  
-Well, that's very good. Okay, the moon's your planet, and that's that's that's a double influence, and an eclipse makes it like a quintennial influence. Okay.
+Well, that's very good. Okay, the moon's your planet, and that's a double influence, and an eclipse makes it like a quintennial influence. Okay.
 
 [01:28:20] Caller 3:  
 You know, I've done, I've had plenty of out of body experiences also, but this was, I was.
@@ -872,7 +870,7 @@ Eyes opened up. They had a scalpel over me, ready to cut open my chest and do op
 What happened during that that time that you were out? Now,
 
 [01:28:54] Caller 4:  
-very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
+Very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
 
 [01:29:16] Bruce Goldberg:  
 You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is is is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
@@ -886,10 +884,10 @@ And Art, you know, when he was explaining to you about the helicopter and trying
 That's a good analogy. It's a
 
 [01:30:22] Caller 4:  
-very good analogy. Instead of using letters in a book, if you if you put that as energy itself and just
+Very good analogy. Instead of using letters in a book, if you if you put that as energy itself and just
 
 [01:30:27] Bruce Goldberg:  
-absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
+Absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
 
 [01:30:33] Caller 4:  
 Yeah, that was just my simplest way to explain it to people because I haven't told too many people because they think I'm a little screwy.
@@ -898,13 +896,13 @@ Yeah, that was just my simplest way to explain it to people because I haven't to
 Well, you know, I say I very much appreciate your call for two reasons. One, it was a beautiful experience, and secondly, since since you're from Missouri and you like to be shown, I appreciate your mentality behind this. I really is
 
 [01:30:49] Art Bell:  
-very thanks. Thank you very much, ma'am.
+Very thanks. Thank you very much, ma'am.
 
 [01:30:51] Caller 4:  
 Okay, thanks. Bye
 
 [01:30:52] Art Bell:  
-bye. That was a good one too.
+Bye. That was a good one too.
 
 [01:30:54] Bruce Goldberg:  
 That was a very good one. But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can
@@ -980,7 +978,7 @@ In fact, if you do it via tapes like the tapes I was talking about, there's alwa
 So you're
 
 [01:35:40] Bruce Goldberg:  
-perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
+Perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
 
 And have you had some experiences that that that have you had out other experiences that you can recall, Jennifer, that you're referring to?
 
@@ -1018,7 +1016,7 @@ I'm calling from Salt Lake. My name's Barbara.
 Salt Lake, okay.
 
 [01:37:41] Caller 7 (Barbara):  
-huh. I wanted to ask the doctor an interesting question. Is it Kirlian photography?
+Huh. I wanted to ask the doctor an interesting question. Is it Kirlian photography?
 
 [01:37:46] Bruce Goldberg:  
 Yeah, Kirlian photography developed by a Russian physicist in Kirlian in the early '40s.
@@ -1033,7 +1031,7 @@ It's a very good question. The problem is that I don't know of any technology wh
 Okay,
 
 [01:38:25] Art Bell:  
-but surely they've done Kirlian photography of dead bodies.
+But surely they've done Kirlian photography of dead bodies.
 
 [01:38:29] Bruce Goldberg:  
 Oh, oh, sure. I mean, Kirlian photography of a dead animal or plant will show nothing.
@@ -1071,7 +1069,7 @@ It didn't do anything. But he said it stood there staring at it. He said it had 
 Yeah,
 
 [01:39:51] Caller 8 (Robert):  
-and my older brother, you know, my one brother, told everybody.
+And my older brother, you know, my one brother, told everybody.
 
 [01:39:54] Art Bell:  
 All right, we're going to have to hold it there. We're getting some weird kind of echo with demons.
@@ -1085,10 +1083,10 @@ Second, if it's assuming this wasn't a dream or hallucination, which doesn't see
 Right,
 
 [01:40:28] Bruce Goldberg:  
-it was just there staring at.
+It was just there staring at.
 
 [01:40:30] Art Bell:  
-perceive, I guess, as a result of their environmental conditioning, they might perceive it to be a demon or an angel or any number of things.
+Perceive, I guess, as a result of their environmental conditioning, they might perceive it to be a demon or an angel or any number of things.
 
 [01:40:41] Bruce Goldberg:  
 Right. I mean, see, to me, I don't even like, for example, like the concept of angels is another one I have a problem with. In the sense that I'm not saying there aren't spirit entities that are what you would call angels, but I I wouldn't call them angels. I would call them masters or guides or a representation of your own superconscious. I don't. I don't. I've never myself had a patient describe a winged entity with a chubby little cheek, you know, floating around.
@@ -1161,7 +1159,7 @@ Call
 Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers 702-727-1222. 702-727-1222. Or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network,
 
 [01:45:01] Art Bell:  
-from an area just adjacent to Area 51, the High Desert. This is Dreamland. I'm Art Bell, and in a moment I've got a fax here for Dr. Goldberg that I find fascinating, and I bet he will too. And we'll get back to him in just a moment. And now the fax that I wanted to read to Dr. Goldberg. Although I have been a meditator for over 30 years, I still have not been able to figure out recurring this recurring enigma. Perhaps you can shed some light on it for me.
+From an area just adjacent to Area 51, the High Desert. This is Dreamland. I'm Art Bell, and in a moment I've got a fax here for Dr. Goldberg that I find fascinating, and I bet he will too. And we'll get back to him in just a moment. And now the fax that I wanted to read to Dr. Goldberg. Although I have been a meditator for over 30 years, I still have not been able to figure out recurring this recurring enigma. Perhaps you can shed some light on it for me.
 
 Before I go to sleep, my body stays on the bed, and I go through my third eye and start shooting out into space, where I'm traveling through millions of stars, I come to a clearing where it is light, where there is some sort of huge crystalline appearing structure. I go inside the structure, and there are many of what I'll call high beings in there. It's like a meeting of some kind. I am then outside the structure. Don't remember what went on inside, although I know I've been inside. Then I return to my body, and bed. Any ideas about this? Is my higher mind protecting me from something? And if it is, why would I go in the first place?
 
@@ -1202,7 +1200,7 @@ That's right. Last Friday night, a young man was killed by lightning here in Pho
 Yes. Now
 
 [01:49:32] Caller 11 (Fritz):  
-this man had a premonition that something will happening with that lightning will happen somewhere in his life. Explain this karmic incident.
+This man had a premonition that something will happening with that lightning will happen somewhere in his life. Explain this karmic incident.
 
 [01:49:39] Bruce Goldberg:  
 Well, basically, if he had the premonition of it, I mean that's a progression. That's what you know people do with. They can be trained to do in my office when I work with my patients. When they perceive their future, they can perceive actual the choices and select it. If he perceived that and he decided that that was his fate. Remember, you choose your death.
@@ -1231,13 +1229,13 @@ What I say is basically, I call what I do. This is my demographic technique. Whe
 So maybe, maybe if he's lucky, in the next life, his call will be friendlier,
 
 [01:51:41] Bruce Goldberg:  
-or even more, even better.
+Or even more, even better.
 
 [01:51:42] Art Bell:  
 Maybe if he
 
 [01:51:43] Bruce Goldberg:  
-sees the light, he'll be, he'll be a little bit more shall we say attuned in this life and maybe kind of like open up a little bit more.
+Sees the light, he'll be, he'll be a little bit more shall we say attuned in this life and maybe kind of like open up a little bit more.
 
 [01:51:49] Art Bell:  
 All right, on the toll-free line, you're on the air with Doctor Goldberg.
@@ -1260,16 +1258,16 @@ Did you also see the parallel frequencies or the other options?
 Well, you had us go through the five different frequencies,
 
 [01:52:45] Bruce Goldberg:  
-right?
+Right?
 
 [01:52:45] Caller 13 (Joyce):  
 And I did do that, and I picked the one that was the highest,
 
 [01:52:51] Bruce Goldberg:  
-right?
+Right?
 
 [01:52:51] Caller 13 (Joyce):  
-that I saw as the highest, and can't say that I've really seen a a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
+That I saw as the highest, and can't say that I've really seen a a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
 
 [01:53:03] Bruce Goldberg:  
 See, that that's the point that you say future lives. You really were referring to age progression in this life, I assume.
@@ -1281,7 +1279,7 @@ No, you had us go into like a future.
 No, I did, but I mean what you're referring to right now. In order to see a change in this life,
 
 [01:53:15] Caller 13 (Joyce):  
-in this lifetime, right?
+In this lifetime, right?
 
 [01:53:16] Bruce Goldberg:  
 If you're perceiving a future life, then what you're focusing in on is really that future life. And yes, you can raise your- what you will manifest in this life will be a spiritual uplifting. Right. But you won't necessarily know where you are because you're now focusing in on the future life, not the future of this life. You see?
@@ -1336,7 +1334,7 @@ Jody.
 Could memories of a past life be just memories of a progenitor or ancestor that have passed down through the DNA, like know, ability
 
 [01:55:06] Bruce Goldberg:  
-or suggestibility? It's a very good question, and I hear it a lot. We call that the genetic lineage theory. But let me tell you the problem here.
+Or suggestibility? It's a very good question, and I hear it a lot. We call that the genetic lineage theory. But let me tell you the problem here.
 
 The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was was was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
 
@@ -1361,7 +1359,7 @@ Yes.
 If you are to be reincarnated, how come abortion is considered such a big issue in this country? If you're just going to simply going to be reborn somewhere else,
 
 [01:56:53] Bruce Goldberg:  
-abortion is considered a big issue. Has nothing to do with really a reincarnation. It's a issue because it's an issue. As as is gun control as is everything else in the world I can think of.
+Abortion is considered a big issue. Has nothing to do with really a reincarnation. It's a issue because it's an issue. As as is gun control as is everything else in the world I can think of.
 
 It's simply an issue that has been based upon society's mentality. Religion has a lot to do with it. You know there is a correlation between this country's belief, which is only 40% reincarnation, and the theological systems, which which do not like the belief in reincarnation, even though it's a part of all religions, because it conflicts with the self interests of if you believe in reincarnation, what do you need a church for? You see, so it's simply a political issue, or it's a- it has nothing to do with the reality of the universe's function.
 
@@ -1506,10 +1504,10 @@ Yes, yes, sir.
 I've done some research on the theory about the Druids and the kundalini, which is a druid belief of antimatter body that- The
 
 [02:03:26] Bruce Goldberg:  
-kundalini is an Eastern approach. It's not a Druid approach. It goes back to the ancient Indians. I mean, we're talking like India Indians. Many, many, many. Like you know about? Yeah,
+Kundalini is an Eastern approach. It's not a Druid approach. It goes back to the ancient Indians. I mean, we're talking like India Indians. Many, many, many. Like you know about? Yeah,
 
 [02:03:35] Caller 18:  
-it was brought by the Aryans. Anyway, what I was calling about is that they built, they- that as they conquered the chakras, they built up a- their solar body. It was sort of depicted in the second volume of Martian Chronicles.
+It was brought by the Aryans. Anyway, what I was calling about is that they built, they- that as they conquered the chakras, they built up a- their solar body. It was sort of depicted in the second volume of Martian Chronicles.
 
 [02:03:53] Bruce Goldberg:  
 Well, the Martian Chronicles is a fiction thing, but by Ray Bradbury. Do you have a question that is based on nonfiction?
@@ -1521,7 +1519,7 @@ Yeah, we're very short on time.
 Okay, the kundalini. You conquered the chakras, and you showed a different sort of
 
 [02:04:07] Bruce Goldberg:  
-vortexes. You don't conquer them. You simply have them.
+Vortexes. You don't conquer them. You simply have them.
 
 [02:04:11] Unknown Speaker 9:  
 All right, all right.

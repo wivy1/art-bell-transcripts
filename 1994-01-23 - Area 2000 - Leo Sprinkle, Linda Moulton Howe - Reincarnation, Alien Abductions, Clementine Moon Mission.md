@@ -27,7 +27,6 @@ And while I have been gone the last week and a half, I have been trying to catch
 
 Clementine was designed and built by the Ballistic Missile Defense Organization, also known as BMDO, which was formerly known as the Strategic Defense Initiative, or our Star Wars SDI program, which has now evolved and changed its name to the Ballistic Missiles Defense Organization.
 
-[00:02:53] Linda Moulton Howe:  
 The Clementine mission is to map the entire surface of the moon and to study an asteroid called 1620 Geographos, I think that a very interesting footnote is that in the current Astronomy magazine they make the point that we have a clearer surface mapping of the planet Venus than we do of our own moon, which is only 240 million miles away.
 
 And it's also been a question in my mind: what stops our returning to the moon to do further exploration and mapping after the Apollo program ended in the '60s to the early '70s?
@@ -180,7 +179,7 @@ And so I kept trying to read and learn more that I could, and including Stevenso
 Doctor, if I can stop you for just a second, you said you regress patients, and then they, and you've noted they went or seem to go into prior lives. What led you to that conclusion, and how did that occur? If you were not setting out in a hypnotic session to do that,
 
 [00:17:50] Leo Sprinkle:  
-well, for example, a young man asked me if I could help him figure out why he was afraid of dogs, and so I said, well, sure, we can provide you with hypnotic suggestions to go back to age ten or eight, six, four. Find out if you were bitten by a dog or barked by a dog or some kind of traumatic event, and we can explore it to help you to ease the fear or the anguish about the experience, and then release yourself from this fear, which is standard practice for people with phobic reactions.
+Well, for example, a young man asked me if I could help him figure out why he was afraid of dogs, and so I said, well, sure, we can provide you with hypnotic suggestions to go back to age ten or eight, six, four. Find out if you were bitten by a dog or barked by a dog or some kind of traumatic event, and we can explore it to help you to ease the fear or the anguish about the experience, and then release yourself from this fear, which is standard practice for people with phobic reactions.
 
 [00:18:20] Art Bell:  
 Sure.
@@ -218,7 +217,7 @@ And even though there's a doubt and uncertainty about the images, it's quite app
 How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, become consciously aware of aspects of a prior life? I say again, conscious. People
 
 [00:22:47] Leo Sprinkle:  
-report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called " Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
+Report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called " Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
 
 So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. Stevenson, professor of psychiatry at University Virginia, he's skeptical of use of hypnosis for adults.
 
@@ -252,7 +251,7 @@ So, whether it's true or not, I like the philosophy of reincarnation.
 Well, it is, it is, it is a nice one. When you say we get it back, do you mean in this lifetime or all
 
 [00:26:00] Leo Sprinkle:  
-necessarily? It seems like it's a long-range justice.
+Necessarily? It seems like it's a long-range justice.
 
 [00:26:03] Art Bell:  
 Yeah.
@@ -272,7 +271,7 @@ But then the later Christians, in time of Rome, 523 A.D., it seemed as if the ch
 I guess in one sense, one could imagine that the behavior in this lifetime, to connect it with something you said earlier, could in effect produce a heaven or a hell in the next lifetime or some succeeding lifetime,
 
 [00:27:44] Leo Sprinkle:  
-or in this lifetime, you know, Jesus was quoted as saying to the woman at the well, " The kingdom of heaven is within." It may well be that we create within ourselves, each lifetime, what our concepts are about heaven and hell.
+Or in this lifetime, you know, Jesus was quoted as saying to the woman at the well, " The kingdom of heaven is within." It may well be that we create within ourselves, each lifetime, what our concepts are about heaven and hell.
 
 [00:27:59] Art Bell:  
 Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP. Yeah.
@@ -461,7 +460,7 @@ In fact, I went into kind of a little depression and lost my scholarship, and I 
 But then in '56, when my wife and I saw a glowing light or an object over Boulder after the sun had gone down, well, then it moved, and I stopped the car. We got out, and it hovered and moved just below the Flatirons, the Rocky Mountain foothills, and no sound. So I knew it was no airplane or no helicopter, and it couldn't be a star or a planet below the horizon. So, so after that second sighting, I knew that flying saucers were real. I'm slow, but I've had two sightings, and I started to read reports, Frank Edwards, Keyhoe, and others. And
 
 [00:47:45] Art Bell:  
-it really sounds as though it had a very profound effect on your life.
+It really sounds as though it had a very profound effect on your life.
 
 [00:47:48] Leo Sprinkle:  
 That's right, uh huh. And I've gone even farther in a little paper where I think that it had a psychological analysis. That it that it has.
@@ -477,7 +476,7 @@ Yeah, I think that that's part of the plan. There's a guy named Deardorff, Dr. J
 and he argues that the ET strategy for Earth would be to puzzle people and to provide information without physical evidence, so that they have to grapple philosophical with the experiences
 
 [00:49:01] Art Bell:  
-and the motivation.
+And the motivation.
 
 [00:49:03] Leo Sprinkle:  
 The motivation is twofold: to get the information out to the general public, so that the public becomes aware of the ET presence, and yet minimize the interest of the conventional scientist and the conventional official. That way, the dominant culture remains unaware of the ET presence, even though most people, you know, average woman and man is aware that ETs are here.
@@ -523,7 +522,7 @@ That sounds like a good scenario.
 Yes, I can also see the possibility that think tanks could be set up and the UN could be involved, so that all nations would be in on the game plan
 
 [00:53:16] Art Bell:  
-exactly, as we head toward the new one world whatever it's going to be.
+Exactly, as we head toward the new one world whatever it's going to be.
 
 [00:53:21] Art Bell:  
 All right, Doctor, we are at the top of the hour, so I'm going to ask you to hold on.
@@ -532,7 +531,7 @@ All right, Doctor, we are at the top of the hour, so I'm going to ask you to hol
 All right,
 
 [00:53:25] Art Bell:  
-and we'll do a little news and come right back.
+And we'll do a little news and come right back.
 
 [00:53:27] Leo Sprinkle:  
 Thank you,
@@ -627,7 +626,7 @@ Some people give themselves terrible suggestions. Say, " I'm going to put this w
 I do that all the time,
 
 [00:59:37] Leo Sprinkle:  
-and of course, that means that they won't find it either. And then later, they forget about it. If they give themselves a suggestion, " I'm going to put this where nobody else will find it," but I'll be able to remember where it is, then they've given themselves a suggestion. They'll be able to recall where they put it.
+And of course, that means that they won't find it either. And then later, they forget about it. If they give themselves a suggestion, " I'm going to put this where nobody else will find it," but I'll be able to remember where it is, then they've given themselves a suggestion. They'll be able to recall where they put it.
 
 [00:59:50] Art Bell:  
 So, even even in that apparent conscious state, you can do that.
@@ -643,7 +642,7 @@ On the other hand, other people give themselves a suggestion: " I'm going to kee
 All right, doctor. So then, could somebody, for example, give themselves a suggestion that they would see a UFO or have an ESP experience, or something else of that sort,
 
 [01:00:49] Leo Sprinkle:  
-right?
+Right?
 
 [01:00:49] Art Bell:  
 And make it so.
@@ -668,10 +667,10 @@ A lot of people, a lot of researchers now in these fields, tell me that they hav
 Well, that's what I used to think too. Back in the '60s, I was involved along with Dr. Jim Harder with the Aerial Phenomena Research Organization. We were talking to people in the '60s and 70s, and of course now, Dr. Jim Harder is interested in the statements by various people who mentally contact what seem to be ETs about
 
 [01:02:45] Art Bell:  
-exactly
+Exactly
 
 [01:02:46] Leo Sprinkle:  
-other civilizations. And I'm interested in what people say about science and reincarnation, so that it's kind of fascinating. Back in the '60s, there were some people who didn't like our work in regard to UFO contactees and experiences, and now, and now this is considered big stuff. And we were too far out in those days. Now we're too far because we're listening to what people say about their communications.
+Other civilizations. And I'm interested in what people say about science and reincarnation, so that it's kind of fascinating. Back in the '60s, there were some people who didn't like our work in regard to UFO contactees and experiences, and now, and now this is considered big stuff. And we were too far out in those days. Now we're too far because we're listening to what people say about their communications.
 
 Giles Hamilton works with people who describe what seem to be communications with ETs.
 
@@ -802,7 +801,7 @@ One would think, because of social pressure, that anybody having an experience w
 Well, millions of people, according to estimates, have had these experiences, and of course, we know that there are some things that people are willing to talk about. You know, it used to be bad when I was a kid for people to talk about their illnesses. As I got older, it became popular for people to talk about their illnesses. Especially,
 
 [01:15:24] Art Bell:  
-as a matter of fact, for many, it's a hobby.
+As a matter of fact, for many, it's a hobby.
 
 [01:15:25] Leo Sprinkle:  
 Right, and so I've joked about the idea that formerly used to be people say, " What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, " What? You mean you haven't had a sighting?" It becomes socially acceptable.
@@ -973,7 +972,7 @@ You know, if someone says, " I'm never going to take another bite of lasagna eve
 Instincts. I'd like to pounce on that one. It's good one. Would you say that instincts are in fact not something carried deep in a genetic makeup someplace, but instincts are in fact in animals evidence of some sort of reincarnation
 
 [01:31:41] Leo Sprinkle:  
-or morphic morphogenic field, like Rupert Sheldrake has hypothesized.
+Or morphic morphogenic field, like Rupert Sheldrake has hypothesized.
 
 It seems as if the evidence is very impressive to biologists that information in the cell doesn't always reside in the cell. It seems to come from outside, and so genetics may be important in terms of some of the conditions under which critters develop.
 
@@ -996,7 +995,7 @@ All right, doctor, I would like to open some phone lines and expose you to the A
 Really,
 
 [01:33:20] Art Bell:  
-you can handle that. All right, let's give out the numbers. Then here they are. In the metropolitan area of Las Vegas, it is 383-8255, 8255.
+You can handle that. All right, let's give out the numbers. Then here they are. In the metropolitan area of Las Vegas, it is 383-8255, 8255.
 
 Toll free outside the state, you're welcome at 1-800-338-8255.
 
@@ -1035,7 +1034,7 @@ All right. Go ahead, sir.
 Yes. So I was wondering on the UFOs that you see those often out here in Nevada, or
 
 [01:35:58] Art Bell:  
-you're asking who?
+You're asking who?
 
 [01:35:59] Leo Sprinkle:  
 I see them often out there. No, I'm not out there very often. But a lot of people who out there, yes, every place on the planet has had many UFO sightings reported by various people. North Pole, South Pole, every every major continent.
@@ -1163,7 +1162,7 @@ I do have a question, Doctor Sprinkle. I met you at the university in July of 19
 Oh yeah.
 
 [01:42:13] Caller 6:  
-But I have a question. I just finished reading Revelations by Jacques Vallee, and he notes in there that while he was doing an investigation in France, a person he was working with confronted a French military person, and that French military person just basically flat out told him, you know, we created this. It's a diversion, and we're doing studies on social engineering. I was wondering if I could get an opinion on that.
+But I have a question. I just finished reading Revelations by Jacques Vallée, and he notes in there that while he was doing an investigation in France, a person he was working with confronted a French military person, and that French military person just basically flat out told him, you know, we created this. It's a diversion, and we're doing studies on social engineering. I was wondering if I could get an opinion on that.
 
 [01:42:46] Art Bell:  
 All right, thank you, caller. Listen on the air.
@@ -1218,7 +1217,7 @@ You have been a pleasure to interview.
 Well, thank you. It's been a pleasure to talk with you,
 
 [01:45:42] Art Bell:  
-and I would like to do it again sometime.
+And I would like to do it again sometime.
 
 [01:45:44] Leo Sprinkle:  
 Well, thank you very much.

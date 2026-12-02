@@ -132,7 +132,7 @@ Can I help you? Okay.
 In advance,
 
 [00:19:32] Caller 2 (Andrea):  
-slowly dissipated.
+Slowly dissipated.
 
 [00:19:34] Art Bell:  
 Maybe it was shocked.
@@ -403,7 +403,7 @@ Yeah, we were staying at a at a friend's house. Me and my mom were staying at a 
 Yes.
 
 [00:39:08] Caller 7:  
-for a while.
+For a while.
 
 [00:39:08] Art Bell:  
 Right.
@@ -611,7 +611,7 @@ And then my sister spoke up, and we're pretty close, and she said, in all seriou
 Yes.
 
 [00:52:09] Caller 10:  
-and one of them is in her- one of her children's bedrooms. Her other son Casey is seven years old, and she would see this figure in there, and she- and the first couple of times she would think it was Casey, and she would look in there and she saw this small child dressed in sort of- with a strange hat and suspenders, and sitting on the floor playing. And she would- and she went into the- to look into the doorway and said, "Casey." And then Casey would say, "What, Mommy?" Or whatever. He'd be like in the kitchen or the living room, down the hallway, the other side of the house. And she turned around, and there would be Casey. And then she would look back, and the figure would be gone.
+And one of them is in her- one of her children's bedrooms. Her other son Casey is seven years old, and she would see this figure in there, and she- and the first couple of times she would think it was Casey, and she would look in there and she saw this small child dressed in sort of- with a strange hat and suspenders, and sitting on the floor playing. And she would- and she went into the- to look into the doorway and said, "Casey." And then Casey would say, "What, Mommy?" Or whatever. He'd be like in the kitchen or the living room, down the hallway, the other side of the house. And she turned around, and there would be Casey. And then she would look back, and the figure would be gone.
 
 And she's also seen one other figure in the hallway. She has her bedroom right off the hall, and she leaves the door open most of the time. And she would see this figure like when she was reading a book in bed or whatever, and she would just, like, out of the corner of her eye, notice this man with a dark beard. And then she would look up, and it'd be there for an instant, and then it would just disappear.
 
@@ -766,7 +766,7 @@ And this is perhaps yet the best example of what I was telling you about. If thi
 From
 
 [00:59:41] Ross Mitchell:  
-the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+The Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:59:48] Art Bell:  
 Good morning. Welcome back. This is the best talk radio in the nighttime, the largest, fastest-growing nighttime talk radio program. And this morning, we're talking about ghosts. If you have a story, we'd love to hear it. If not, sit back, dim the lights, and prepare yourself.
@@ -1182,7 +1182,7 @@ Well, the second story has to do with a place in Tennessee called Cookeville, an
 It was when it was real hot. And the first night, I got up to go to the restroom. It was about one or two in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the, the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my my friend about it,
 
 [01:18:58] Art Bell:  
-right?
+Right?
 
 [01:18:58] Caller 17:  
 And she said, 'Probably just somebody outside,' and I said, 'Okay.'
@@ -1219,7 +1219,7 @@ Well, we moved. We, we got the heck out of there, but that trailer definitely ha
 I know they know. Sir, I've got to go. Thank you. Thank you very much for the call. Have a good morning. This is Ghost to Ghost AM.
 
 [01:20:36] Ross Mitchell:  
-the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
+The Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:20:45] Art Bell:  
 Good morning. Those stations just joining us, you have missed two hours of pure ghost stories. We will continue in a moment.
@@ -1415,7 +1415,7 @@ Well, there's six different ghosts, and it took me about 20 years of research to
 It's always an early death, unexpected death,
 
 [01:32:37] Caller 20 (Henry):  
-violent death by fire, both cases.
+Violent death by fire, both cases.
 
 [01:32:38] Art Bell:  
 Oh boy!
@@ -2004,7 +2004,7 @@ It happened to my wife before we got married. She was living in Massachusetts, a
 Sure.
 
 [02:16:36] Caller 30 (Ray):  
-rocking chair. And she's blind, and she had her guide dog with her. And she reached out. She finally got up enough nerve. She was listening to this for quite a little while, and she got up enough nerve to reach out to touch to see if the chair was- was really there. And the minute she reached out, it stopped and it was gone.
+Rocking chair. And she's blind, and she had her guide dog with her. And she reached out. She finally got up enough nerve. She was listening to this for quite a little while, and she got up enough nerve to reach out to touch to see if the chair was- was really there. And the minute she reached out, it stopped and it was gone.
 
 [02:16:58] Art Bell:  
 How weird.
@@ -2074,7 +2074,7 @@ I cannot imagine that you- you know, that that would not change your life in som
 Well, yeah, of course it did, Art. I mean, I mean, there was immediate, tangible evidence that I stopped at-
 
 [02:21:36] Art Bell:  
-life. I understand, I understand, sir. I've got to go. I'm at a break. Thank you very much for the call. There's another one.
+Life. I understand, I understand, sir. I've got to go. I'm at a break. Thank you very much for the call. There's another one.
 
 [02:22:11] Ross Mitchell:  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
@@ -2150,7 +2150,7 @@ And he's up here in Seattle, and I says, "Well, I hope your week is going better
 And I found out when I got up there that she had actually died, you know, just about that same time that my friend got hit in the head, and that a few- you know, not long after she died, my stepbrother's wife gave birth to a baby girl just a few minutes after she died, about, you know, one or two floors above her in the same hospital, and you know, and then I was the one that called my father, and I don't know. To me, it was just kind of a-
 
 [02:27:16] Art Bell:  
-strange time.
+Strange time.
 
 [02:27:18] Caller 32 (Greg):  
 Very strange.
@@ -2251,7 +2251,7 @@ I'm 23 now, but at the time I was about 12 years old, and my family and I moved 
 Yes.
 
 [02:30:59] Caller 34 (Rusty):  
-of rock. Well, that was how- our basement was full of that. It was actually, if you were small enough, you could get back and, like, go into caves and stuff in our house, the basement.
+Of rock. Well, that was how- our basement was full of that. It was actually, if you were small enough, you could get back and, like, go into caves and stuff in our house, the basement.
 
 [02:31:07] Art Bell:  
 Wow.
@@ -2309,7 +2309,7 @@ And her house was buried on Chalmette Battlefield, and her mother and father wil
 Yes.
 
 [02:33:26] Caller 35 (Kevin):  
-and he has this stereo hooked up to his TV. Well, it wasn't on at the time, but about halfway through the movie, the stereo just blast on out of nowhere, and I mean it's really loud.
+And he has this stereo hooked up to his TV. Well, it wasn't on at the time, but about halfway through the movie, the stereo just blast on out of nowhere, and I mean it's really loud.
 
 [02:33:40] Art Bell:  
 Right.
@@ -2678,13 +2678,13 @@ And well, a couple days later, all the employees were talking about some strange
 Right.
 
 [02:55:12] Caller 41 (John):  
-and well, even within that week, still, five of us decided to find out what was going on, so we brought a tape recorder and set it in one of the theaters, and left that theater and shut the light off,
+And well, even within that week, still, five of us decided to find out what was going on, so we brought a tape recorder and set it in one of the theaters, and left that theater and shut the light off,
 
 [02:55:28] Art Bell:  
 Right.
 
 [02:55:28] Caller 41 (John):  
-and we went in the other theater to clean for a while, and took us about an hour to clean. And went back to that theater to pick up the tape recorder. Went outside and listened to it, and we heard the chair go down and spring right back up by itself.
+And we went in the other theater to clean for a while, and took us about an hour to clean. And went back to that theater to pick up the tape recorder. Went outside and listened to it, and we heard the chair go down and spring right back up by itself.
 
 [02:55:46] Art Bell:  
 Huh.
@@ -2992,7 +2992,7 @@ And I still don't know how they didn't hear us screaming. But the strangest thin
 And-
 
 [03:20:20] Caller 47 (David):  
-he experienced the Wind River turnaround. He said it's a real common experience of many people in that area. But for the rest that trip- it lasted 35 days- the forest just seemed somehow darker and more sinister. I noticed the trees were black and the scary mosses hanging down everywhere.
+He experienced the Wind River turnaround. He said it's a real common experience of many people in that area. But for the rest that trip- it lasted 35 days- the forest just seemed somehow darker and more sinister. I noticed the trees were black and the scary mosses hanging down everywhere.
 
 [03:20:38] Art Bell:  
 It's what you were looking for.

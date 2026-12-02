@@ -247,7 +247,7 @@ That's worldwide, right?
 Worldwide.
 
 [00:20:55] Art Bell:  
-huh. All right, Lindsey. Hold on. We're going to take a bottom of the hour break. You won't hear anything for a while. Don't let that bother you. Lindsey Williams is my guest. The subject: new diseases. You're listening to the CBC Radio Network.
+Huh. All right, Lindsey. Hold on. We're going to take a bottom of the hour break. You won't hear anything for a while. Don't let that bother you. Lindsey Williams is my guest. The subject: new diseases. You're listening to the CBC Radio Network.
 
 [00:21:31] Ross Mitchell:  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
@@ -272,7 +272,7 @@ Bob Lee from radio station KSL in Salt Lake City called me today, and he said, "
 Oh,
 
 [00:23:13] Lindsey Williams:  
-a pneumonic agency was the one that announced it, and since it spread into China, of course, naturally we'll never get any information out it out of it.
+A pneumonic agency was the one that announced it, and since it spread into China, of course, naturally we'll never get any information out it out of it.
 
 [00:23:23] Art Bell:  
 Yeah, that is news. I'd not heard that, Lindsey.
@@ -284,10 +284,10 @@ That just today came over the wires of CBS, and I guess he picked it up off of t
 Yeah,
 
 [00:23:32] Lindsey Williams:  
-and he said an asymptomatic person can be traveling from China or from India to America. By the time they get here, could be contagious with this and spread it all across this land, and it is a drastic thing. Now,
+And he said an asymptomatic person can be traveling from China or from India to America. By the time they get here, could be contagious with this and spread it all across this land, and it is a drastic thing. Now,
 
 [00:23:47] Art Bell:  
-how quickly does it spread, Lindsey?
+How quickly does it spread, Lindsey?
 
 [00:23:50] Lindsey Williams:  
 Oh, it's airborne. Now, the old bubonic - let's see, bubonic plague had to be spread by contact. This new type of plague, which is not called - is called pneumonic plague, is airborne, and the New York Times on September 27, [unclear: nineteen and ninety eight], says pneumonic plague, which affects the respiratory system, is generally regarded as a public health emergency. And then it goes on down to say the startling one: health officials around the world, including those in the United States, have long been known to lie about confirmed outbreaks of communicable diseases. And that's in that tabloid of New York Times.
@@ -392,25 +392,25 @@ Now there is one that I've been very impressed with recently that a company has 
 What's DHEA? What is that?
 
 [00:37:23] Lindsey Williams:  
-Well, it's it's the thing that causes children to be protected more so than older people.
+Well, it's the thing that causes children to be protected more so than older people.
 
 [00:37:31] Art Bell:  
 Yes,
 
 [00:37:33] Lindsey Williams:  
-it's a youth miracle, so to speak, that is in this body naturally.
+It's a youth miracle, so to speak, that is in this body naturally.
 
 [00:37:37] Art Bell:  
 Youth juice,
 
 [00:37:39] Lindsey Williams:  
-yeah,
+Yeah,
 
 [00:37:39] Art Bell:  
-youth juice,
+Youth juice,
 
 [00:37:40] Lindsey Williams:  
-right? And it seems that the gland begins to produce it again when a certain formula of- Well, I think they use the Mexican yam when it's given, and it in turn activates the DHEA, which enables the immune system to protect itself.
+Right? And it seems that the gland begins to produce it again when a certain formula of- Well, I think they use the Mexican yam when it's given, and it in turn activates the DHEA, which enables the immune system to protect itself.
 
 [00:37:57] Art Bell:  
 I've got you. All right. How is anybody able to document an improvement or a degradation of the immune system until something hits you? How do you know?
@@ -478,7 +478,6 @@ Thank you.
 [00:42:16] Art Bell:  
 All right.
 
-[00:42:16] Art Bell:  
 My guest is Lindsey Williams. He's here talking about new diseases and the possibility that one day we could all wake up dead. You remember that expression? Hope I don't wake up dead in the morning. Well, I hope I don't either, and I hope you don't. We'll find out how we can avoid it and talk more about it next.
 
 [00:42:53] Ross Mitchell:  
@@ -492,7 +491,7 @@ All right, back now to Lindsey Williams. Lindsey, here's a fax from Honolulu, Ha
 "In 1986, BSE, a slow-moving virus that causes a brain disease like scrapie in sheep, was found in British cattle. There may be a lag time of four to five years in cattle between infection and symptoms. An article in Nature, 15 March 1990, claimed that laboratory mice contracted BSE after eating infected cattle tissue. Have Britons eaten this infected meat or dairy product? BSE may not be destroyed by cooking. Scrapie can survive a temperature of three hundred and sixty degrees centigrade. It would be no surprise to discover that BSE could as well. If Britons have consumed BSE through infected cattle, what is their probable prognosis? And can this happen again with another disease? As far as I know, there is no known treatment for BSE. BSE is one hundred percent fatal." I-
 
 [00:44:57] Lindsey Williams:  
-would say that this is very similar to Ebola, and they say that there is no known drug that will touch it.
+Would say that this is very similar to Ebola, and they say that there is no known drug that will touch it.
 
 [00:45:05] Art Bell:  
 That's right.
@@ -527,10 +526,10 @@ All right. It was a story about a doctor in the rainforest doing a bunch of rese
 Oh, very serious, because many of the substances that we use in modern-day medicine even come from the rainforest. I think I saw, I believe I did see that program, and they said something about 40 percent, if I remember correctly. And don't quote me on this because I'm speaking without having the periodical in front of me. But something like 40 percent of the substances used, even in modern-day medicine, come from the results of leaves, bark, trees,
 
 [00:49:40] Art Bell:  
-yes,
+Yes,
 
 [00:49:40] Lindsey Williams:  
-and from the rainforest. And they think that possibly, if we ever discover something to build the immune system to overcome all of these others, that we will probably find it in that place.
+And from the rainforest. And they think that possibly, if we ever discover something to build the immune system to overcome all of these others, that we will probably find it in that place.
 
 [00:49:51] Lindsey Williams:  
 So cutting them down is very dangerous. We are diminishing the oxygen supply in the world. Understand that the oxygen level has fallen something like two to three points since they started keeping records of it.
@@ -648,7 +647,7 @@ All right. This- the first newspaper was dated August the 31st, and the second o
 Of this- of this year?
 
 [01:02:14] Lindsey Williams:  
-nineteen ninety-three, and the second one is dated October the 27th, 1993. Just a two-month period, and it's spreading in the schools. Of course, you probably noticed in- let me dig it out here right quick- in, what was it? Time magazine. In their article, they talked about the outbreak of tuberculosis in a certain area of California. Let me read this one. Newspaper accounts publicized a startling flare-up of tuberculosis that was first detected last year in a high school in Westminster, California. Now, this is right out of the Newsweek or Time magazine.
+Nineteen ninety-three, and the second one is dated October the 27th, 1993. Just a two-month period, and it's spreading in the schools. Of course, you probably noticed in- let me dig it out here right quick- in, what was it? Time magazine. In their article, they talked about the outbreak of tuberculosis in a certain area of California. Let me read this one. Newspaper accounts publicized a startling flare-up of tuberculosis that was first detected last year in a high school in Westminster, California. Now, this is right out of the Newsweek or Time magazine.
 
 [01:02:53] Art Bell:  
 All right, Lindsey. At that point, I've got to hold you up for a moment. Relax. We'll be back to you after the bottom out of the hour break. Lindsey Williams, my guest. His book is "You Can Live!" He talks about new diseases, and we're going to continue doing that. Is this appropriate bumper music or what? We're coming back from the break, and we'll open the telephone lines. Stay right where you are. You're listening to the CBC Radio Network.
@@ -790,7 +789,7 @@ Hello. This is Sarah from Columbia, Missouri.
 Columbia, Missouri. Yes.
 
 [01:11:02] Caller 3 (Sarah):  
-huh. What would you do about premenstrual syndrome?
+Huh. What would you do about premenstrual syndrome?
 
 [01:11:05] Art Bell:  
 PMS. Yeah, that's a good question. Actually, that's a big problem in society, Lindsey. PMS really is. Any comments on it?
@@ -1090,7 +1089,7 @@ I I had to leave him totally because he said the same thing to me that your dent
 Okay.
 
 [01:35:57] Caller 8 (Ron):  
-that there's nothing wrong with them, etc.
+That there's nothing wrong with them, etc.
 
 [01:35:59] Art Bell:  
 So, well, I don't want to name, but I mean, how did you finally find somebody?
@@ -1285,7 +1284,7 @@ The videotape is twenty-five dollars.
 Twenty-five bucks.
 
 [01:47:30] Lindsey Williams:  
-and four dollars for postage, packaging, and handling. And you can get it from the following address if you wish. Just write to Video.
+And four dollars for postage, packaging, and handling. And you can get it from the following address if you wish. Just write to Video.
 
 [01:47:37] Art Bell:  
 I'll tell you, Lindsey. Is there a phone number?
@@ -1309,7 +1308,7 @@ Our phone number is 800-321-2900, and that is a 24-hour line. There are people s
 All right,
 
 [01:48:02] Lindsey Williams:  
-and there'll be two things given to them with the videotape. Number one, a copy of my book, "You Can Live," and also a condensed where people can find help. We're intentionally doing this because so many people have asked tonight, "Where can we find an answer to all of this?"
+And there'll be two things given to them with the videotape. Number one, a copy of my book, "You Can Live," and also a condensed where people can find help. We're intentionally doing this because so many people have asked tonight, "Where can we find an answer to all of this?"
 
 [01:48:20] Art Bell:  
 That's right.
@@ -1376,7 +1375,7 @@ All right, dear Art, please ask your guest to comment on the swine flu vaccinati
 Well, swine flu vaccine, I think, could possibly be answered by the doctors. Talk on my video about vaccinations. I should maybe I should go to well. If I let me dig through something here, I have a statement that is to be signed by a company in Utah, and they were urging all of their employees to get the flu shot last year,
 
 [01:54:21] Unknown Speaker 3:  
-right?
+Right?
 
 [01:54:21] Lindsey Williams:  
 But they would not give it to them unless they would sign a certain statement. And I'm digging through here trying to find that statement. And when a person reads it, they realize quickly that if they didn't think something was wrong with it, they would have never asked to do it. Right?
@@ -1394,7 +1393,7 @@ All right, but but Lindsey, yeah, let me lay it out on the table here. You say a
 You're right. Right, really, I- that of statement would could be construed a lot of ways negatively. I would say this: listen to your doctor; he knows your system. But at the same time, go find an alternative method of doing it. And
 
 [01:56:29] Art Bell:  
-they are out there. All right. I just wanted to drag that from you on the toll-free line. You're on the air with Lindsey Williams. Hello. Well, no, you're not. Wild card line. You're on the air with Lindsey Williams. Good morning.
+They are out there. All right. I just wanted to drag that from you on the toll-free line. You're on the air with Lindsey Williams. Hello. Well, no, you're not. Wild card line. You're on the air with Lindsey Williams. Good morning.
 
 [01:56:41] Caller 13:  
 Hi, Mr. Williams. I was wondering, do you remember what happened to the Indians in the 18th and 19th centuries?
@@ -1412,7 +1411,7 @@ All right. Yeah, they came in contact with white men and new diseases all of a s
 Well, I think what you mentioned a moment ago, Art, that when we're not out in public as much as some people might be, and you've said you haven't had a cold for a long time-
 
 [01:57:23] Art Bell:  
-that's right
+That's right
 
 [01:57:23] Lindsey Williams:  
 -and we don't come in contact with certain diseases. But that's what we are facing right now: is new mutated diseases that our bodies have not built up an immune system or have not built up antibodies against. And there again, if that immune system is not strong, we definitely are in trouble. But if it is strong, at least we have
@@ -1478,7 +1477,7 @@ Yeah, that's right.
 Yes, in fact, there are articles coming out now on that subject in the medical periodicals on HIV. And if we had, you know, we had another hour, but anyway,
 
 [02:00:23] Art Bell:  
-we do have another hour. You want to stay around?
+We do have another hour. You want to stay around?
 
 [02:00:26] Lindsey Williams:  
 Oh, I'll be glad to stay with you.
@@ -1544,7 +1543,7 @@ Well, then why the hell don't you call Stephen Hawking?
 Well, what I'm saying is,
 
 [02:01:57] Art Bell:  
-well, you're not saying anything at all of value. I'm going to keep waiting. I know I'm going to give, I'm going to give him another chance. Give us something of value, or I'm going to -
+Well, you're not saying anything at all of value. I'm going to keep waiting. I know I'm going to give, I'm going to give him another chance. Give us something of value, or I'm going to -
 
 [02:02:05] Caller 16 (Craig):  
 Well, okay. I hear someone calling in from - sending a fax in from Portland. They - what they do is make a reference to the swine flu, which is a reference to the CIA putting a carcinogen in the pigs, so that -
@@ -1565,4 +1564,4 @@ Yeah, real quick.
 All right, I've got it. We've got to go, Lindsey. We'll be back right after the news. This is -
 
 [02:03:05] Unknown Speaker 4:  
-oh, oh. Oh, oh, oh.
+Oh, oh. Oh, oh, oh.

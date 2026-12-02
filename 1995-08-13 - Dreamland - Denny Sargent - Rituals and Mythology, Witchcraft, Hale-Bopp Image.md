@@ -188,7 +188,7 @@ This is eclectic ritualism, and this I think, to be honest with you, is the grea
 I know that's-
 
 [00:09:11] Denny Sargent:  
-what. I mean, yoga classes are being held at my Lutheran church.
+What. I mean, yoga classes are being held at my Lutheran church.
 
 [00:09:14] Art Bell:  
 As I said, that's what's bothering me more than anything else, Denny, is that so many of these people are seeing and saying so many similar things that individually you can dismiss them, collectively you do so at your own peril.

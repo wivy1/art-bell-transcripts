@@ -32,7 +32,7 @@ I consider myself semi-retired. I've been forced to be semi-retired.
 Okay,
 
 [00:02:30] Preston Nichols:  
-my own business now.
+My own business now.
 
 [00:02:31] Art Bell:  
 You have your own business. All right. Yeah. You want to tell us what kind of business?
@@ -47,7 +47,7 @@ Very good. All right, Preston. What in the world is or was? Is the Montauk Proje
 Yes,
 
 [00:02:58] Art Bell:  
-it is.
+It is.
 
 [00:02:58] Preston Nichols:  
 It is. Mhm.
@@ -216,7 +216,7 @@ That's HF, is correct. Right. But so it's not.
 And that's the same, similar type of modulation scheme
 
 [00:13:30] Art Bell:  
-is it?
+Is it?
 
 [00:13:31] Preston Nichols:  
 Again, it's a pulse with a chirp inside the pulse.
@@ -233,13 +233,13 @@ And when that first appeared on the air, I called the FCC and asked them what it
 I see, and so then you're saying that with the right kind of pulse in the right frequency range,
 
 [00:14:05] Preston Nichols:  
-not the frequency range, how you hop from frequency to frequency. Remember, you're building essentially a hologram, a holographic type information packet out of delta frequency information and delta amplitude information and delta phase. Of course, phase and frequency is the same. Remember, you're dealing here with very fast deltas. You have to integrate this into essentially a random ordered white noise pattern, built very much on fractals.
+Not the frequency range, how you hop from frequency to frequency. Remember, you're building essentially a hologram, a holographic type information packet out of delta frequency information and delta amplitude information and delta phase. Of course, phase and frequency is the same. Remember, you're dealing here with very fast deltas. You have to integrate this into essentially a random ordered white noise pattern, built very much on fractals.
 
 [00:14:40] Art Bell:  
 All right. Let's assume then that all of this, which is going to begin to get above some of their heads and perhaps mine as well, all of this would affect a biological entity. How would
 
 [00:14:49] Preston Nichols:  
-it's a very unique type of radio signal?
+It's a very unique type of radio signal?
 
 [00:14:52] Art Bell:  
 The next question is, how would you make it specific to any particular biological entity, particularly at a distance?
@@ -265,19 +265,19 @@ They had a group of sensors that picked up his holographic thought patterns, pro
 Oh, that's incredible. Oh, I see. All right, so that's how you got into this. Yeah, you were actually
 
 [00:16:24] Preston Nichols:  
-essentially built a mind amplifier.
+Essentially built a mind amplifier.
 
 [00:16:26] Art Bell:  
 Yeah, I understand a mind amplifier,
 
 [00:16:28] Preston Nichols:  
-and you led to all sorts of things, including mind control, precipitation of objects. You know, there was all sorts of things that were done from this.
+And you led to all sorts of things, including mind control, precipitation of objects. You know, there was all sorts of things that were done from this.
 
 [00:16:37] Art Bell:  
 Well, let's
 
 [00:16:38] Preston Nichols:  
-say able to create an object out of the background ether, because if a person sitting at the input of this could visualize that object in their artificial reality or virtual reality, this equipment had the capability of making it real.
+Say able to create an object out of the background ether, because if a person sitting at the input of this could visualize that object in their artificial reality or virtual reality, this equipment had the capability of making it real.
 
 We're talking probably at least a hundred million watts continuous, not pulsed power that they had out there. If the thing was modified to what's known as beam use, which had a hundred megawatt continuous power.
 
@@ -338,7 +338,7 @@ Preston Nichols is my guest. He's a man who was involved in the Montauk Project,
 This is a fax that came. Actually, it's not. It came to me on America Online, on a computer service, Internet, and it was Greg in San Diego. Your guest tonight has remarked that a particular technology had to be reduced to accommodate humans. Could he elaborate on that statement without violating the secrecy agreement with the government? In other words, is there anything at all that you can tell us about the adaptation of the technology to be biologically friendly?
 
 [00:23:34] Preston Nichols:  
-Well, let's say first that there are three levels of stealth. The first two we hear about quite often, which is the radar cross section, which is how much radar signal does the thing reflect. The second level is absorbing the radar signal. Now, if you've seen a picture or seen a stealth bomber or stealth fighter, you'll know darn well it's a huge pancake and it's it's got gives a lot of radar cross section.
+Well, let's say first that there are three levels of stealth. The first two we hear about quite often, which is the radar cross section, which is how much radar signal does the thing reflect. The second level is absorbing the radar signal. Now, if you've seen a picture or seen a stealth bomber or stealth fighter, you'll know darn well it's a huge pancake and it's got gives a lot of radar cross section.
 
 [00:24:01] Art Bell:  
 Yes.
@@ -373,13 +373,13 @@ It has a lot to do with the alpha beta gamma rhythms in the brain. Now the other
 Yes,
 
 [00:25:55] Preston Nichols:  
-but either one can be just as dangerous, especially when you're using pulsed magnetic fields, like they were using to bend space time to the point where they're just outside of our continuum. So the thing was somewhat invisible, either radar or fully invisible.
+But either one can be just as dangerous, especially when you're using pulsed magnetic fields, like they were using to bend space time to the point where they're just outside of our continuum. So the thing was somewhat invisible, either radar or fully invisible.
 
 [00:26:11] Art Bell:  
 So you could get different levels of stealth depending on
 
 [00:26:15] Preston Nichols:  
-yes, yes, you can.
+Yes, yes, you can.
 
 [00:26:17] Art Bell:  
 Huh?
@@ -415,7 +415,7 @@ Now we've also knows that there's all sorts of activity. They have what we belie
 Asbestos
 
 [00:27:25] Preston Nichols:  
-around the facility, there's these elevated pipes that they use to carry hot water, which have asbestos jacket. Even to this day, they haven't taken that off, and that's the easiest thing to get off.
+Around the facility, there's these elevated pipes that they use to carry hot water, which have asbestos jacket. Even to this day, they haven't taken that off, and that's the easiest thing to get off.
 
 [00:27:36] Preston Nichols:  
 And probably some of the most dangerous, as the wind blows, that asbestos is powdering and being blown all over the place. So if they were really removing asbestos, have been one of the first things they would have gotten to.
@@ -438,7 +438,7 @@ We know that there's a particle accelerator out at Montauk as well.
 Uh huh. Is there anything else at Montauk that would justify that kind of a power to it on the ground, above ground? In other words,
 
 [00:28:27] Preston Nichols:  
-it's a bunch of derelict buildings. Nichols. One building is being used as essentially the state park police cop lives there. Now, what the hell is he going to use that kind of power?
+It's a bunch of derelict buildings. Nichols. One building is being used as essentially the state park police cop lives there. Now, what the hell is he going to use that kind of power?
 
 And secondly, there's a state of New York Parks Commission maintenance garage, motor pool maintenance garage. They have this one garage with these three huge transformers. I've heard anywhere from one and a half megawatts to ten megawatts going in. Now, even if they put in a megawatt of power, there'd be enough heat created to burn that building down.
 
@@ -446,7 +446,7 @@ And secondly, there's a state of New York Parks Commission maintenance garage, m
 So,
 
 [00:29:05] Preston Nichols:  
-you know, what are they doing with this power going in that building? I say it's going underground.
+You know, what are they doing with this power going in that building? I say it's going underground.
 
 [00:29:09] Art Bell:  
 Well, wouldn't it be now?
@@ -455,7 +455,7 @@ Well, wouldn't it be now?
 Also,
 
 [00:29:11] Art Bell:  
-well, wait a minute. Wouldn't it be possible, Preston, literally follow the power lines and find out if and where they go underground.
+Well, wait a minute. Wouldn't it be possible, Preston, literally follow the power lines and find out if and where they go underground.
 
 [00:29:21] Preston Nichols:  
 Well, the one power line goes under the ground at the place where the maintenance garage is.
@@ -487,10 +487,10 @@ I understand. What do you think they are doing there?
 Some sort of something going into the electromagnetics of the planet itself. It's been suggested that the planet is tilting, and that's what they're trying on tilting on the axis, and that's what they're trying to prevent. Who knows? What they're doing is up to a lot of speculation and conjecture. All I can tell you is, if you go out there at the right time, you'll pick up a very slow pulse transmission between Again,
 
 [00:30:47] Art Bell:  
-oh, it's
+Oh, it's
 
 [00:30:47] Preston Nichols:  
-still out there. I got recordings of it, and also you'll pick up a very complex data transmission at 173 megahertz, which is in the guard band of channel seven. That's why they can't watch channel seven. If you de-emphas these transmissions, it goes right to the old base.
+Still out there. I got recordings of it, and also you'll pick up a very complex data transmission at 173 megahertz, which is in the guard band of channel seven. That's why they can't watch channel seven. If you de-emphas these transmissions, it goes right to the old base.
 
 [00:31:10] Art Bell:  
 Well, isn't that something?
@@ -553,7 +553,7 @@ Yes.
 Any living creature is
 
 [00:33:46] Preston Nichols:  
-much more complex with much more detail.
+Much more complex with much more detail.
 
 [00:33:48] Art Bell:  
 Exactly.
@@ -595,13 +595,13 @@ And there's rumors that this may have even ripped open hyperspace enough to allo
 Wow,
 
 [00:35:56] Preston Nichols:  
-that has made a major rip in space time between forty three and eighty three, no question.
+That has made a major rip in space time between forty three and eighty three, no question.
 
 [00:36:02] Art Bell:  
 Another person
 
 [00:36:03] Preston Nichols:  
-to come in through that, I don't know.
+To come in through that, I don't know.
 
 [00:36:05] Art Bell:  
 Another person who sent me a fax wanted to know if any of this technology is alien technology.
@@ -701,7 +701,7 @@ They told me that we were working on equipment to interface human beings to tech
 I should say, I should say, but you were actually working on the pulsing of the signal that would carry a transmission, not so much-that is to affect other human beings, right? Where you
 
 [00:40:55] Preston Nichols:  
-were, I didn't realize this until later on in the project. This is what they were really doing. At that time, I was so involved in it, I couldn't see myself getting out of it easily.
+Were, I didn't realize this until later on in the project. This is what they were really doing. At that time, I was so involved in it, I couldn't see myself getting out of it easily.
 
 [00:41:07] Art Bell:  
 Well, it seems to me that's a very, very dangerous technology. Very dangerous.
@@ -812,7 +812,7 @@ Radiation sickness for a while.
 Preston, I know this that they have considered using nuclear explosions or controlled explosions in satellites to focus beams. Is that
 
 [00:48:42] Preston Nichols:  
-to focus a laser?
+To focus a laser?
 
 [00:48:43] Art Bell:  
 Yeah.
@@ -944,7 +944,7 @@ In in consider the power of one neutron, sir, accelerated to the speed of light.
 That's right. And when you have that much, something like a
 
 [00:52:29] Preston Nichols:  
-megawatt.
+Megawatt.
 
 [00:52:31] Caller 1:  
 That's right, and when you have that much power, you can consider what one ounce of real matter versus one ounce of antimatter could do. And somewhere in our future, this is our new power source.
@@ -962,10 +962,10 @@ Oh yeah, I've seen evidence of it.
 God, you know, they talk about the danger of a nuclear plant going south and a meltdown, but if you
 
 [00:53:02] Preston Nichols:  
-one of these accelerators goes south,
+One of these accelerators goes south,
 
 [00:53:03] Art Bell:  
-well, that was my question, Preston. If one of these were to go south, it seems to me the planet could the planet would sort of blink out.
+Well, that was my question, Preston. If one of these were to go south, it seems to me the planet could the planet would sort of blink out.
 
 [00:53:13] Preston Nichols:  
 It might. We've often been, you know, friends of mine and myself, the nuclear physicists. Have often been joking.
@@ -1038,15 +1038,15 @@ All right, back to the telephone lines, and let's see what questions everybody h
 Hello, Leonard. This is Leonard from Albany, Oregon, and I've been listening to you and your guest. And the one thing you said just before the news, we're talking about all the bad things going on around the country. You know the shootings and the mindless crimes and that kind of thing. But what I'm wondered about is actually changing the mind of people so that they might vote in a in a
 
 [00:56:50] Art Bell:  
-certain way
+Certain way
 
 [00:56:51] Caller 3 (Leonard):  
-in a certain way. You know, like and I've wondered about that sometimes when the polls, you know, say so-and-so is way ahead, and here comes a competitor charging out of the woodwork. You know, with no apparent change in his campaign tactics, and all of a sudden, and I know there's, you know, the science, the surveys, even the most scientific ones, have a margin of error. But sometimes it just almost looks like unexplainable, and I'm wondering if they're already doing something like that.
+In a certain way. You know, like and I've wondered about that sometimes when the polls, you know, say so-and-so is way ahead, and here comes a competitor charging out of the woodwork. You know, with no apparent change in his campaign tactics, and all of a sudden, and I know there's, you know, the science, the surveys, even the most scientific ones, have a margin of error. But sometimes it just almost looks like unexplainable, and I'm wondering if they're already doing something like that.
 
 If that might be an explanation for
 
 [00:57:27] Art Bell:  
-all right, all right. It is a good question, Preston. Do you think? I mean, something that specific, trying to get somebody to vote or act in a certain way. It certainly is possible, from what you've been telling us, right?
+All right, all right. It is a good question, Preston. Do you think? I mean, something that specific, trying to get somebody to vote or act in a certain way. It certainly is possible, from what you've been telling us, right?
 
 [00:57:40] Preston Nichols:  
 It's possible, and what he's saying might be correct. I really don't know. I don't know where they're using this stuff tonight.
@@ -1060,8 +1060,7 @@ Yes, my name is Charlie. I've had two quick questions for you, sir. The first th
 [00:58:27] Preston Nichols:  
 Not impossible. It's just you become part of history.
 
-[00:58:31] Preston Nichols:  
-and you really can't affect history because you become part of it.
+And you really can't affect history because you become part of it.
 
 [00:58:36] Caller 4 (Charlie):  
 Wouldn't you have to? Wouldn't it mean that there would have to be almost two different? Is it possible that there might be two realities, parallel realities?
@@ -1081,7 +1080,7 @@ There are some people that say what you think up in your mind is a parallel real
 Ah, that's very that's very interesting. One last point. Now, I had been in a debate with a fellow. I think it was a Christian or something. Anyway, he was under the impression that the Earth was very young, about six thousand years old.
 
 [00:59:42] Caller 4 (Charlie):  
-clarify this up. You're a scientist.
+Clarify this up. You're a scientist.
 
 [00:59:45] Preston Nichols:  
 I don't know where he got that from.
@@ -1137,7 +1136,7 @@ And he said that you would use a picture, and you would put it in between the tw
 This sounds like a radionics device.
 
 [01:01:28] Caller 5:  
-maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a ninety percent kill rate just by consciously focusing on the picture.
+Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a ninety percent kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
 Yeah, this is typical radionics. Yeah.
@@ -1149,7 +1148,7 @@ All right, thank you.
 All right, to answer the man's first question,
 
 [01:01:53] Art Bell:  
-age regression.
+Age regression.
 
 [01:01:54] Preston Nichols:  
 Age, not age, age, a g e. Right. We're talking of.
@@ -1172,7 +1171,7 @@ So again, I'm not going to say it's impossible, but also I think it's a quite fa
 Yeah, you betcha. Look, if it is possible to travel in time,
 
 [01:03:48] Preston Nichols:  
-and I don't know how to do age regression.
+And I don't know how to do age regression.
 
 [01:03:50] Art Bell:  
 Right, I was going to say, I was going to ask you, Preston, if it's possible to travel in time, and I went back to say 1950, my chronological age at the end of the travel would still be what it is at the just roughly the moment I left, wouldn't it?
@@ -1184,13 +1183,13 @@ Yes, exactly. This is why I think if you're going to do age regression, you got 
 Through the DNA,
 
 [01:04:11] Preston Nichols:  
-somehow change the differentiation to go back to the genome that you were replicating when you were like 20 years old. Let's say.
+Somehow change the differentiation to go back to the genome that you were replicating when you were like 20 years old. Let's say.
 
 [01:04:21] Art Bell:  
 Well, that
 
 [01:04:21] Preston Nichols:  
-would be if the body would grow young.
+Would be if the body would grow young.
 
 [01:04:23] Art Bell:  
 That would be a very delicate genetic manipulation, indeed, wouldn't it?
@@ -1202,7 +1201,7 @@ It may be electromagnetic.
 Electromagnetic,
 
 [01:04:31] Preston Nichols:  
-because it's being suggested by a lot of learned geneticists that Dr. Glen Rein is showing a lot of research that subtle or quantum electromagnetic waves do affect the way the double helix is wrapped up in the spiral.
+Because it's being suggested by a lot of learned geneticists that Dr. Glen Rein is showing a lot of research that subtle or quantum electromagnetic waves do affect the way the double helix is wrapped up in the spiral.
 
 [01:04:48] Art Bell:  
 All right, Preston, hold it right there. We'll be back after the bottom of the hour break. Preston Nichols is my guest.
@@ -1245,7 +1244,7 @@ I'm in Youngstown, Ohio.
 Okay.
 
 [01:07:41] Caller 6:  
-And now I'm 28 years old, and I'm I'm intelligent. I know for a fact that I've got a 138 IQ, borderline genius. Yet at the same time, I've always wondered why I was never in tune with what was going on politically. I never could quite understand the political process.
+And now I'm 28 years old, and I'm intelligent. I know for a fact that I've got a 138 IQ, borderline genius. Yet at the same time, I've always wondered why I was never in tune with what was going on politically. I never could quite understand the political process.
 
 [01:08:05] Unknown Speaker 1:  
 You're not the only one.
@@ -1272,7 +1271,7 @@ Well, what I'm saying is, well, you, you, you, you're talking about mind control
 This is what a lot of people say because they're completely blind. Completely blind. What's happening? There's a lot going on. Uh huh. In fact,
 
 [01:09:09] Caller 6:  
-we'll fix this. Art was talking about the people just all of a sudden shooting.
+We'll fix this. Art was talking about the people just all of a sudden shooting.
 
 It confounds me how how I was so blind until I moved out of Suffolk County until I moved off of Long Island really. Now I'm just here.
 
@@ -1317,7 +1316,7 @@ Today it is.
 Today it is because
 
 [01:11:08] Art Bell:  
-oh great.
+Oh great.
 
 [01:11:08] Preston Nichols:  
 See, before you used to go in with a signature to a non-physical mind. Today they're using a particle beam to modulate the particle interchange between the synaptic interchanges in the brain, either re-patterns or modulate patterns on the brain.
@@ -1338,7 +1337,7 @@ What do you have to consider? What is the synaptic interchange? It's essentially
 Yes, yes, no, that's true. No, it's absolutely true. On the
 
 [01:11:45] Preston Nichols:  
-if you can create interference from one particle to another particle,
+If you can create interference from one particle to another particle,
 
 [01:11:49] Art Bell:  
 I've got you. All right, I've got a caller on the wild card line. You're on the air with Preston Nichols. Hello.
@@ -1522,7 +1521,7 @@ Yeah. The closest thing there was an old Star Trek episode where Captain Kirk wo
 Now I will say I don't drink, I don't use drugs, I don't do any of that stuff. I also don't hallucinate.
 
 [01:17:32] Preston Nichols:  
-they they were.
+They they were.
 
 [01:17:33] Art Bell:  
 Have you ever have you ever been under the care of a psychiatrist?
@@ -1534,7 +1533,7 @@ No.
 No. All right, I just had to add that one in there. So in other words,
 
 [01:17:40] Preston Nichols:  
-that's a valid question.
+That's a valid question.
 
 [01:17:42] Art Bell:  
 Well, I mean, some of this you've got to admit, Preston, it's wild stuff.
@@ -1566,10 +1565,8 @@ This is called weather war.
 [01:18:35] Caller 10 (Sean):  
 Weather war. Yeah, I've read about it in the book called The Third Millennium.
 
-[01:18:39] Caller 10 (Sean):  
 Are you familiar with that book?
 
-[01:18:43] Caller 10 (Sean):  
 I think it is correct. Okay, that's all I want to
 
 [01:18:45] Art Bell:  
@@ -1597,7 +1594,7 @@ I see.
 All right,
 
 [01:19:34] Preston Nichols:  
-and that's not natural.
+And that's not natural.
 
 [01:19:36] Art Bell:  
 Not natural. No, it is not natural. You're right about that.
@@ -1648,7 +1645,7 @@ Isn't anybody checking what's going on? I mean, if Area 51 exists, there's got t
 Well,
 
 [01:20:53] Caller 11:  
-you know, that's that's are the senators aware of this?
+You know, that's that's are the senators aware of this?
 
 [01:20:57] Art Bell:  
 All right, all right. Hold on a second. That's a good question. All I can tell you is this: I don't know about what Preston's saying, but I can tell you darn well, Area 51 does exist. Billions do go into it, and that's a fact. And so, Preston, what about the money angle in Montauk?
@@ -1697,7 +1694,7 @@ Yes, it does.
 Well, for example, perhaps not just the shootings, the mindless headshaker shootings that are going on, but society's behavior in general
 
 [01:24:24] Preston Nichols:  
-is strange.
+Is strange.
 
 [01:24:24] Art Bell:  
 Is very strange indeed, and is deteriorating, in my view, and the view of most others who stand back and view it.
@@ -2060,7 +2057,7 @@ Well, I don't know. Is it worth pointing out? Is it really worth you know, ad na
 Probably machetes.
 
 [01:54:45] Art Bell:  
-machete wounds. Yeah, that's right. So if you want to kill, you're going to find a way to kill, even if it's by the tens or hundreds of thousands, gun or no gun. It's human behavior, and I get so tired of preaching that.
+Machete wounds. Yeah, that's right. So if you want to kill, you're going to find a way to kill, even if it's by the tens or hundreds of thousands, gun or no gun. It's human behavior, and I get so tired of preaching that.
 
 [01:55:00] Caller 16 (Gary):  
 Yeah, you know, and it would just create a black market in the United States if they eradicated guns.
@@ -2096,13 +2093,13 @@ Very good. Just calling to remind everyone that you know this guy called the pre
 When the and the and the real strings are are being pulled by
 
 [01:56:11] Caller 17 (Bronx Brother):  
-the corporations of America, not the mom and pop shops. Yeah, the mom and pop ones, but the big guys,
+The corporations of America, not the mom and pop shops. Yeah, the mom and pop ones, but the big guys,
 
 [01:56:19] Art Bell:  
-the big ones,
+The big ones,
 
 [01:56:20] Caller 17 (Bronx Brother):  
-the guys that have foot in the bill for the senators, the congressmen, and the president, and they're just there to take the heat for the corporations.
+The guys that have foot in the bill for the senators, the congressmen, and the president, and they're just there to take the heat for the corporations.
 
 [01:56:29] Caller 17 (Bronx Brother):  
 But but that's all aside. That's an aside. That's you know, and like I say, divide and conquer. If they can keep us thinking liberal, conservative, boom, they've divided us. So they're doing what they want to do, no matter what, and we're just sitting around debating liberal, conservative.
@@ -2154,7 +2151,7 @@ Your challenge was with regard to.
 Oh,
 
 [01:58:53] Art Bell:  
-the stars, right?
+The stars, right?
 
 [01:58:54] Caller 18 (Jason):  
 Right. Exactly.
@@ -2261,7 +2258,7 @@ That's what I'm afraid of.
 But it wouldn't surprise me, and I'm afraid the situation in Korea is deteriorating quickly, and I don't know how long Goodtime Bill can keep from a confrontation with regard to Korea. But I think not much longer.
 
 [02:02:57] Art Bell:  
-huh. Thank you.
+Huh. Thank you.
 
 [02:02:57] Caller 20 (Lynn):  
 You're welcome.
@@ -2299,10 +2296,10 @@ Boy, I'll tell you, you're right about that. Everything points toward the year 2
 Yeah, this is Marie in Marysville, and when he was talking to him about the reversal, he mentioned that
 
 [02:04:33] Art Bell:  
-yes,
+Yes,
 
 [02:04:34] Caller 22 (Marie):  
-it's happened before quite a few times on the plate magnetic, the north and south.
+It's happened before quite a few times on the plate magnetic, the north and south.
 
 [02:04:40] Art Bell:  
 How do we know that?
@@ -2373,28 +2370,28 @@ Yes.
 Clinton, I guess, signed that order banning all guns and ammunition
 
 [02:07:15] Art Bell:  
-from China.
+From China.
 
 [02:07:15] Caller 23 (Pat):  
 Yeah, it's going to dry it up to some extent, but there are other countries like Egypt, Yugoslavia, and other places that you'll be still be able to get ammunition from
 
 [02:07:30] Art Bell:  
-well, the main supplier has definitely been China.
+Well, the main supplier has definitely been China.
 
 [02:07:34] Caller 23 (Pat):  
 Yeah,
 
 [02:07:34] Art Bell:  
-and I've seen a lot of ammo out there and been in a lot of gun stores.
+And I've seen a lot of ammo out there and been in a lot of gun stores.
 
 [02:07:37] Caller 23 (Pat):  
 Well, it's pretty much dried up here in Albuquerque. It's dried up to about five boxes per customer. Most places,
 
 [02:07:46] Art Bell:  
-rather, and
+Rather, and
 
 [02:07:49] Caller 23 (Pat):  
-it's in. Well, you know, it's just something. You know, if you have any, it's best not to go out and just you know plink with it because you may need it somewhat sometime down the road.
+It's in. Well, you know, it's just something. You know, if you have any, it's best not to go out and just you know plink with it because you may need it somewhat sometime down the road.
 
 [02:07:59] Art Bell:  
 Well, I certainly agree with that. I tell you, this latest thing has made me sick.
@@ -2526,7 +2523,7 @@ Oh, okay.
 Yes,
 
 [02:17:58] Caller 25:  
-but Anyway, you mentioned that you know, economic wise, we needed to go ahead and trade with China. Now, I don't, I don't disagree with that necessarily.
+But Anyway, you mentioned that you know, economic wise, we needed to go ahead and trade with China. Now, I don't, I don't disagree with that necessarily.
 
 [02:18:11] Art Bell:  
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
@@ -2570,7 +2567,7 @@ Well, I like the way back down, Saddam Hussein, with our military. If Clinton ha
 Mr. President, Mr. President,
 
 [02:21:30] Caller 25:  
-if my president's words stood for something, if people knew that the United States stand for something, I mean, we're not going to back down. They wouldn't call our bluff because they know that we meant business.
+If my president's words stood for something, if people knew that the United States stand for something, I mean, we're not going to back down. They wouldn't call our bluff because they know that we meant business.
 
 [02:21:41] Art Bell:  
 Why don't you be a politician? You don't answer the question.
@@ -2595,7 +2592,7 @@ Just fine.
 Well, I tell you, if I was president, the first thing I'd set in stone is I'd be the only one using the presidential helicopter. And you know, it's like I told you yesterday. It's hard enough to hide one of them monsters on a golf course,
 
 [02:23:09] Art Bell:  
-but two of them, yeah.
+But two of them, yeah.
 
 [02:23:10] Caller 26 (Rob):  
 We're going to have. They must have parked that one behind the country club.
@@ -2618,7 +2615,7 @@ You know, it's hard to salute somebody in golf shoes.
 Yeah, but
 
 [02:23:45] Caller 26 (Rob):  
-just will and take them serious.
+Just will and take them serious.
 
 [02:23:47] Art Bell:  
 I mean, doing the Marine thing. God bless the Marines. But he was standing there stiff boy in that salute, and it was it was like the president himself was right there.
@@ -2630,7 +2627,7 @@ Oh well, he was doing his job, wasn't he?
 Yeah,
 
 [02:23:58] Caller 26 (Rob):  
-you got it. You got to give him that.
+You got it. You got to give him that.
 
 If I could, I'd I'd like to take a minute and issue kind of you know kind of a stern warning to people that have sons and daughters in the military. What they share with you in confidence needs to stay that way. I can't stress this enough.
 
@@ -2681,7 +2678,7 @@ All righty, go right ahead.
 Well, the thing goes that there's a ton of cocaine flowing out of Haiti into America every month, and the Bank of Miami had the greatest cash reserve of any bank in the states, and now that cash reserve has transferred over to the Los Angeles banks because of NAFTA, and now.
 
 [02:26:59] Art Bell:  
-wait a minute. What would NAFTA have to do with it?
+Wait a minute. What would NAFTA have to do with it?
 
 [02:27:02] Caller 27 (Bob):  
 The NAFTA has to do with the Mexican truckers coming through without being stopped.
@@ -2699,7 +2696,7 @@ What money laundering? You mean? Are you talking? Are you talking about drug mon
 Yes.
 
 [02:27:17] Caller 27 (Bob):  
-huh. And you know, you think about a ton of cocaine coming out of Haiti every month. That's big bucks.
+Huh. And you know, you think about a ton of cocaine coming out of Haiti every month. That's big bucks.
 
 [02:27:22] Art Bell:  
 That's big bucks. Yes.
@@ -2726,7 +2723,7 @@ Ah, bah humbug.
 Listen,
 
 [02:27:38] Art Bell:  
-you know, I think some look.
+You know, I think some look.
 
 [02:27:40] Caller 27 (Bob):  
 It'll turn your head around.
@@ -2735,13 +2732,13 @@ It'll turn your head around.
 Yeah, all right. Well, I think definitely the CIA was involved in some of that from South America, but it was
 
 [02:27:47] Caller 27 (Bob):  
-the Nicaraguan army was armed with drug money.
+The Nicaraguan army was armed with drug money.
 
 [02:27:51] Art Bell:  
 All right,
 
 [02:27:51] Caller 27 (Bob):  
-you have the best talk show on the air.
+You have the best talk show on the air.
 
 [02:27:53] Art Bell:  
 Thank you, Bob.
@@ -2841,10 +2838,10 @@ It could be now. Whether he can keep his seat all that time is a political quest
 Right now, did you hear about Bob Barker?
 
 [02:33:52] Art Bell:  
-what did I hear about Bob? He had an affair
+What did I hear about Bob? He had an affair
 
 [02:33:56] Caller 29 (Doctor Democrat):  
-with Dian Parkinson.
+With Dian Parkinson.
 
 [02:33:57] Art Bell:  
 Yeah, allegedly, and she is going to sue him. Is that right?
@@ -2908,7 +2905,7 @@ Okay, it's a Sony ICF-SW.
 Yes. SW
 
 [02:36:14] Caller 30:  
-one.
+One.
 
 [02:36:15] Art Bell:  
 Right.
@@ -2987,7 +2984,7 @@ Well, that's exactly what has shaped our Haitian policy is a hunger strike. And 
 That's right, and of course, it's always good to get the country get some extra votes, especially if you're slipping a little bit. And but timing's important there, you know. And
 
 [02:39:14] Art Bell:  
-what do you think of the prospect of Hillary Clinton as president?
+What do you think of the prospect of Hillary Clinton as president?
 
 [02:39:19] Caller 33 (Stan):  
 Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite some time ago, I said to you, I said, you know, Art, I had this terrible, terrible thought, and you said, what was that? I said, well, eight years of Clinton, eight years of Gore, eight years of Hillary.
@@ -2999,7 +2996,7 @@ I just think you've got the order wrong.
 Back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's that's amazing. Well,
 
 [02:39:46] Art Bell:  
-even contemplating eight years of Hillary Clinton.
+Even contemplating eight years of Hillary Clinton.
 
 [02:39:50] Caller 33 (Stan):  
 And it is a horrible thought, isn't it?
@@ -3075,10 +3072,10 @@ Okay.
 I just, I just think you might get some interesting responses. I think a lot of people think of the Bible as nothing but a sort of a sanctimonious bunch of fairy tales or something, and I just thought it might be kind of interesting. It might get people to thinking that there might be some answers in that book to our problems that we're facing,
 
 [02:41:54] Art Bell:  
-all right,
+All right,
 
 [02:41:54] Caller 34 (Larry):  
-crime and all this other stuff.
+Crime and all this other stuff.
 
 [02:41:56] Art Bell:  
 All right. Thank you very much.
@@ -3147,10 +3144,10 @@ These are not idle threats, sir.
 Well,
 
 [02:44:26] Caller 35:  
-these are not idle threats. That's exactly. Chinese American and all kinds of weapons used and turned upon each other. If you attempt to take weapons,
+These are not idle threats. That's exactly. Chinese American and all kinds of weapons used and turned upon each other. If you attempt to take weapons,
 
 [02:44:38] Caller 32 (Charlie, Big C):  
-let me assure you.
+Let me assure you.
 
 [02:44:38] Caller 35:  
 Why don't you go ahead and exercise the same rights or exercise the same restrictions on the other constitutional rights? What is going to happen? What are you going to start making a law about? Which church you're going to go to or can't go to?
@@ -3207,7 +3204,7 @@ Not an American.
 You are asked
 
 [02:46:29] Caller 35:  
-by definition, he was not a he was not considered part of a part of the militia.
+By definition, he was not a he was not considered part of a part of the militia.
 
 [02:46:35] Caller 32 (Charlie, Big C):  
 Why not? Oswald's an American citizen, isn't he?
@@ -3228,10 +3225,10 @@ Well, let me let me put it this way: Are gangbangers a part of the militia?
 What gangbangers are you talking about? The ones
 
 [02:46:50] Caller 35:  
-or the lady
+Or the lady
 
 [02:46:52] Caller 32 (Charlie, Big C):  
-gangbanger?
+Gangbanger?
 
 [02:46:52] Caller 35:  
 Does the paragliding?
@@ -3266,7 +3263,7 @@ I believe it's going to be the other way around, sir. You guys are going to be t
 Obviously, you're sleeping, sir. Look at the numbers. Look at what's happening
 
 [02:48:00] Caller 35:  
-the numbers.
+The numbers.
 
 [02:48:01] Caller 32 (Charlie, Big C):  
 Look at what happened. Look at what happened with the ban on assault weapons. If I'd have said five years ago that we could get a ban on assault weapons, you'd have said I was crazy. And you know what? You'd have been right. But what's happening is as those numbers are slowly turning around, sir.
@@ -3281,7 +3278,7 @@ We can talk about it.
 In the past three,
 
 [02:48:24] Caller 32 (Charlie, Big C):  
-we can talk about it.
+We can talk about it.
 
 [02:48:25] Caller 35:  
 In the past few months alone, the rate of gun sales and gun ammunition in this country has surpassed the rate of it for the several previous years combined.
@@ -3299,7 +3296,7 @@ No, we're not having extremists, sir.
 But the tide-
 
 [02:48:50] Caller 35:  
-the people that are-the people that are buying the guns are the and weapons are people who would never have thought about buying a weapon before.
+The people that are-the people that are buying the guns are the and weapons are people who would never have thought about buying a weapon before.
 
 [02:49:00] Caller 32 (Charlie, Big C):  
 Sir, the inevitable-they will die. The inevitable tide is turning. You don't. And I'm. You want to know something? I'm happy that you do not see that the tide is turning because when because by the time you realize that it's going to be too late for you. And I think that'll be and I think that'll be best for this country. You're going to wake up. You're going to wake up.
@@ -3323,7 +3320,7 @@ You're the one who is. You're the one who is calling on government time and gove
 Well, I mean, paid vacation
 
 [02:49:51] Caller 35:  
-and government expense. When I work for private enterprise,
+And government expense. When I work for private enterprise,
 
 [02:49:55] Caller 32 (Charlie, Big C):  
 I'm still doing my job. But let's not make me the issue. The issue.
@@ -3379,7 +3376,7 @@ Come on, put up or shut up.
 You something your timetable is obviously different from mine. I'm not saying I'm not saying the American people are going to have. I am not saying that the American people
 
 [02:51:10] Caller 35:  
-turned their weapons in the state of California.
+Turned their weapons in the state of California.
 
 [02:51:12] Caller 32 (Charlie, Big C):  
 I am no, but I'm not saying the American people are going to wake up tomorrow.
@@ -3393,7 +3390,7 @@ Let me tell you something. I can give you a perfect example.
 Perfect example was the civil rights movement in the 1960s. Somebody had gone if somebody out of 1962 had been told that you could go into the South right now and a black guy could go and do anything he basically wanted in the South, that person would have told you that you're crazy. That was only 25, 30 years ago,
 
 [02:51:45] Caller 35:  
-the right to keep their arms is also a civil right.
+The right to keep their arms is also a civil right.
 
 [02:51:49] Caller 32 (Charlie, Big C):  
 I can guarantee you.
@@ -3408,7 +3405,7 @@ The right to have a weapon and the right to protect yourself is an inalienable r
 Yeah, but
 
 [02:52:00] Caller 35:  
-what are you going to do, Charlie?
+What are you going to do, Charlie?
 
 [02:52:01] Caller 32 (Charlie, Big C):  
 But you want to know?

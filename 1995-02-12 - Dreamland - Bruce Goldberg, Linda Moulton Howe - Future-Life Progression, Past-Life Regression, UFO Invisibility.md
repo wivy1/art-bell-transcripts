@@ -2,9 +2,7 @@
 **Date:** 1995-02-12  
 **Host:** Art Bell  
 **Guest:** Bruce Goldberg  
-**Contributor:** Linda Moulton Howe (correspondent)  
 **Topics:** Future-Life Progression, Past-Life Regression, UFO Invisibility  
-**Recording date:** Original broadcast February 12, 1995. Date of the selected affiliate replay is unestablished.  
 
 [00:00:49] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily walked. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
@@ -55,7 +53,7 @@ Oh my! Shades of the Philadelphia experiment.
 He is
 
 [00:07:05] Unknown Speaker 1:  
-an engineer. Had been an engineer since college. Ended up in management in probably by the time he was in his 40s, and somehow got associated with the CIA. He was in Washington, D.C., and very smart man. And my husband had been an engineer, and so we we would talk engineering. I had a little concept of what he was discussing. It was fun, and then once we got into some of the things that, you know, well, gee, you're going off to Vienna and you're going off here and there, you're doing a lot of top secret things, aren't you? And he'd kid me a little bit and say, no, of course not, Linda, I wouldn't ever be able to do anything like that. And just, you know, enough so I began to realize that he was involved in some things with the CIA, technical type of things that really were none of my business, and so I probably shouldn't pursue it.
+An engineer. Had been an engineer since college. Ended up in management in probably by the time he was in his 40s, and somehow got associated with the CIA. He was in Washington, D.C., and very smart man. And my husband had been an engineer, and so we we would talk engineering. I had a little concept of what he was discussing. It was fun, and then once we got into some of the things that, you know, well, gee, you're going off to Vienna and you're going off here and there, you're doing a lot of top secret things, aren't you? And he'd kid me a little bit and say, no, of course not, Linda, I wouldn't ever be able to do anything like that. And just, you know, enough so I began to realize that he was involved in some things with the CIA, technical type of things that really were none of my business, and so I probably shouldn't pursue it.
 
 One night, however, after many, many months of just kidding around, he said to me, okay, tell you what, I'll discuss something with you that's very interesting that I've been involved in for a while, and obviously this is something for you alone, and we were in an area where no one else would have heard. And he told me, were working on a very top secret airplane that would be invisible. It would fly over, you would not see it, you would not hear it. Everyone knows there's technology that can, I guess, inhibit sound. That's not a problem. But is there something that literally someone can walk in front of you or something that passes in front and you won't see it? I said, well, how on earth does that work? And he said, well, it's altering of the cones and the rods in your eyes when it passes by. And I don't really know the technology, but taking a picture or whatever else, you know, you've got to have the lens working and and all the little mechanisms have to be working to receive the light into the eyes so that it registers. And something cuts off the light. I don't know. You'd have to ask an engineer how that works, but that is indeed the way they would do it. So it's there. It flies by. It, it doesn't do anything to itself. It does something to your cones and your rods so that you cannot receive the light to see it. Remember him telling me that there was indeed a project and it did indeed work. So whatever the reasons and the plans for it, I don't know.
 
@@ -207,7 +205,7 @@ So what I did was I found out that about 80 percent of these of these people sho
 Now you know I don't read the papers every day, but you know I don't remember one. In fact, the nuclear war is going on right now on a certain frequency. We're not on that frequency. That's how similar and how different they are. It's on the same. It's on the same longitude, latitude. It's on the same, shall we say, dimension, if you will, out there. Except the parallel universe that it represents, which is proven by, by the way, by quantum physics since 1957. We know about parallel universes that has been documented at Princeton University, of all places, that they are that off. Just like a radio frequency is, if you change your dial, you're a hair off. You get a different frequency. You get a different show coming in.
 
 [00:23:51] Art Bell:  
-All right. Well, you're you're you're in California, right?
+All right. Well, you're in California, right?
 
 [00:23:53] Bruce Goldberg:  
 I'm in Los Angeles, right?
@@ -270,7 +268,7 @@ Well, it is. In fact, you know, in my older book, Past Lives, Future Lives, I ta
 Actually, there are quite some number. I've been reading a book called "You Don't Have to Die," and I can't remember the name of the author, but there were a lot of similar cases documented in there of people who have literally actually brought themselves out of the AIDS classification by raising their T4 count,
 
 [00:29:30] Bruce Goldberg:  
-and also people who have remissed cancer tumors. Because see, the research today, I had a call from an old friend from NIH, and she wants me to work on a research project with her, one of the grants in the future in reference to my my techniques, just just as more of a theoretical backup. And I said fine, but what they're doing is now they find that the classic AIDS research isn't working, just as in Mary's case, she had to be pulled off the drug because it wasn't working.
+And also people who have remissed cancer tumors. Because see, the research today, I had a call from an old friend from NIH, and she wants me to work on a research project with her, one of the grants in the future in reference to my my techniques, just just as more of a theoretical backup. And I said fine, but what they're doing is now they find that the classic AIDS research isn't working, just as in Mary's case, she had to be pulled off the drug because it wasn't working.
 
 What they're doing now is they're using the cancer research because in cancer, you know, the problem with cancer is that the T lymphocytes, which fight cancer for the most part, they won't attack their own cells. That's why cancer, which is nothing but a normal cell that has become abnormal, the immune system doesn't attack its own. So that's why people these tumors grow and grow and grow. And they're trying to use some of the ways to stimulate the cancer immune system to deal with AIDS.
 
@@ -287,7 +285,7 @@ No, you don't.
 I don't have a picture in the attic with a sneer on it either. You know, it's done by alpha techniques.
 
 [00:32:00] Art Bell:  
-Okay, listen. I'm I'm curious. As you progress somebody toward a future life, wouldn't it be possible to discern their rough date of death?
+Okay, listen. I'm curious. As you progress somebody toward a future life, wouldn't it be possible to discern their rough date of death?
 
 [00:32:09] Bruce Goldberg:  
 Oh, sure. You can get the. In fact, you can get the exact date of death. Actually.
@@ -314,7 +312,7 @@ Oh, oh, sure. Oh, as a matter of fact, I had. I'll tell you a very interesting c
 Okay, hold on. That's that's a good hook. Let me take a break here. We'll be right back with Dr. Goldberg.
 
 [00:33:23] Bruce Goldberg:  
-I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a of a car. You just you just progress yourself into the future.
+I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a of a car. You just you just progress yourself into the future.
 
 Well, as it turned out, he chose that ideal future, and then I moved to the West Coast and I didn't hear from him for a few years. And finally, he called me, and he said, you know, doctor, my life has completely turned around. Everything is fine. I said, well, how is your wife? And he said, oh, well, that's one thing I have to tell you. She did die in February. This is about a year or two before that, in in the Capital Beltway on a snowy night, just like he perceived in his in his age progression.
 
@@ -397,7 +395,7 @@ Make something, sure. This is before she got her briefs, but the point here abou
 Now, when they do actually come true, like a precognitive dream, or when you re-dream about a past experience that actually documents and lays out as a past life regression, that's fine. You're getting a nice scenario coming in. But most dreams are just absolute nothing. But you might say the mind doodling at night. They really don't mean- They're not necessarily the heart's want. I mean, I-
 
 [00:40:36] Art Bell:  
-have said that the random firing of synapses.
+Have said that the random firing of synapses.
 
 [00:40:39] Bruce Goldberg:  
 Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out of body experiences, are when people are floating in the air and they they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
@@ -613,7 +611,7 @@ All right, let's go to the phones. I promised. Call the wild card lines, area 70
 Okay,
 
 [00:58:07] Art Bell:  
-so let's just say this is Rod. Where are you calling from, Rod?
+So let's just say this is Rod. Where are you calling from, Rod?
 
 [00:58:10] Caller 1 (Rod):  
 This is Rod calling from Round Lake Beach, Illinois.
@@ -714,7 +712,7 @@ Right? Do you- do you find yourself actually in different physical positions, li
 No.
 
 [01:04:06] Bruce Goldberg:  
-Okay. Because you actually can sleepwalk, even as an adult. It's it's rare, but it does happen.
+Okay. Because you actually can sleepwalk, even as an adult. It's rare, but it does happen.
 
 [01:04:10] Caller 3 (Rensel):  
 Well, the dream I come back to the bed, and it it's a recurring dream.
@@ -732,7 +730,7 @@ Okay.
 All right. I'll add something, Doctor. My younger sister did exactly that when she was young. It was absolutely frightening. She would get up in the middle of the night, and she would walk. In by the way, whatever she was dressed in,
 
 [01:04:36] Bruce Goldberg:  
-right?
+Right?
 
 [01:04:37] Art Bell:  
 She would walk. It was really eerie and really scary.
@@ -764,10 +762,10 @@ You'd have physical signs. Right. Yeah.
 Okay. Let's let's move on. You're on the air, coast to coast, with Dr. Bruce Goldberg. Good evening. No, you're not. Let's see here. Lost in
 
 [01:05:43] Unknown Speaker 3:  
-a
+A
 
 [01:05:43] Bruce Goldberg:  
-dream.
+Dream.
 
 [01:05:43] Art Bell:  
 Yeah, that's lost in a dream. Dr. Bruce Goldberg is my guest, and you're on the air. Hello.
@@ -849,7 +847,7 @@ Oh yes, I was wondering. Oh, you know how all science fact has proven that the B
 Well, when you say the Bible is wrong, I I don't know what you specifically mean. I
 
 [01:10:41] Caller 5 (Saul):  
-mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're etc. etc. You know.
+Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're etc. etc. You know.
 
 [01:10:55] Bruce Goldberg:  
 Well, you have to understand. You know, to me, I I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four and five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
@@ -931,7 +929,7 @@ The light people basically are extraterrestrials, if you will, who actually came
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
 
 [01:15:19] Ross Mitchell:  
-five 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+Five 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:15:35] Art Bell:  
 Indeed, it is Sunday night. Dreamland underway. East of the Rockies, east of Rockies only. It's 1-800-825-5033, 1-800-825-5033.
@@ -1060,13 +1058,13 @@ Wow.
 But which isn't much for a lot of part of the country, but Northwest we don't get. It
 
 [01:27:13] Bruce Goldberg:  
-keeps you listening to the radio, however.
+Keeps you listening to the radio, however.
 
 [01:27:15] Caller 9 (Tim):  
 Yes. At home, warm and listening to the radio. What's
 
 [01:27:18] Bruce Goldberg:  
-your question, Tim?
+Your question, Tim?
 
 [01:27:19] Caller 9 (Tim):  
 I've got two things. One is how do I find a good person in the area for regression, and the second is sometimes I'll be asleep and I'll just wake up like bolt upright and just wondering what causes that.
@@ -1128,7 +1126,7 @@ Dr. Goldberg, what can you tell us about your patients' progressions and their t
 Okay,
 
 [01:29:41] Caller 10 (Jim):  
-our place in the universe.
+Our place in the universe.
 
 [01:29:42] Bruce Goldberg:  
 Talking about the extraterrestrial contact then.
@@ -1137,7 +1135,7 @@ Talking about the extraterrestrial contact then.
 Yeah.
 
 [01:29:45] Bruce Goldberg:  
-All right. Well, basically, if you're looking for the extraterrestrials to hold a press conference at the UN, very quickly it's not going to happen. It's it's about the 24th century when the extraterrestrials make the regular contact that will make them a part of our society.
+All right. Well, basically, if you're looking for the extraterrestrials to hold a press conference at the UN, very quickly it's not going to happen. It's about the 24th century when the extraterrestrials make the regular contact that will make them a part of our society.
 
 [01:29:59] Art Bell:  
 How do you know? How do you know that?
@@ -1393,7 +1391,7 @@ What I'm saying is that my point here is that here you've done three hours of a 
 But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
 
 [01:46:48] Art Bell:  
-good point.
+Good point.
 
 [01:46:49] Bruce Goldberg:  
 Things can happen.
@@ -1426,16 +1424,16 @@ And in talking about dreams, there was one though that had occurred to me though
 Well, is this a repeated story or or a segment after a segment after a segment here?
 
 [01:47:29] Caller 14 (Todd):  
-well actually, let me go into it though with you. Basically, what it is is all I can say though is it was started out with my watching a musical group perform live though that I knew from back in the late 60s.
+Well actually, let me go into it though with you. Basically, what it is is all I can say though is it was started out with my watching a musical group perform live though that I knew from back in the late 60s.
 
 [01:47:44] Bruce Goldberg:  
 All right,
 
 [01:47:46] Caller 14 (Todd):  
-and then it shifts to where they they have finished performing though, and one of the members comes down and just by coincidence, I remember this person dying a few years ago anyway, or quite a few years ago,
+And then it shifts to where they they have finished performing though, and one of the members comes down and just by coincidence, I remember this person dying a few years ago anyway, or quite a few years ago,
 
 [01:48:01] Bruce Goldberg:  
-did they die in a dream?
+Did they die in a dream?
 
 [01:48:02] Caller 14 (Todd):  
 No.
@@ -1489,7 +1487,7 @@ And I don't know why though, but something just compelled me to.
 Well, this is like this is
 
 [01:49:16] Bruce Goldberg:  
-like a medium of communication. Apparently, I think what you're having here is a little bit different than your usual dream.
+Like a medium of communication. Apparently, I think what you're having here is a little bit different than your usual dream.
 
 I think this person is is actually quite possibly trying to communicate with you. What, what I can suggest, there is an out-of-body experience tape that- if you call my 1-800-527-6248 number-
 

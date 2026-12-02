@@ -3,7 +3,6 @@
 **Host:** Art Bell  
 **Guest:** Michael H. Brown  
 **Topics:** Christian Faith, Prophecy, Open Lines  
-**Recording date:** Original Friday-night broadcast continued into Saturday morning. The subsequent Somewhere in Time replay date is unconfirmed.  
 
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition, a Friday night, Saturday morning edition of Coast to Coast AM live out across this great land, across all these time zones, from Christmas Island and Tahiti in the Hawaiian Islands, east into the Caribbean, south into northern South America, and of course north to the North Pole. Fair coverage, huh? Good to be here, everybody.
@@ -12,7 +11,6 @@ And we are going to take a bit of a, a turn, as I do so many times on this progr
 
 We are going to have a guest tonight. His name is Michael Brown, and he will come from the Christian perspective. He has written a book called The Final Hour. Michael is an investigative journalist. He actually broke the Love Canal story. You remember that. And now, author, I think two times over at least since then, will tell you about his books. But this should reach out and grab you.
 
-[00:01:55] Art Bell:  
 The reports come from deep in the former Soviet Union, where towering apparitions of Jesus and Mary seem to announce the fall of communism. From the damp, windswept peat of Ireland, where visions are given of the crucifixion. From war-torn Yugoslavia, where the Virgin has appeared since 1981, and a mountainside in Venezuela, where the sun pulses and spins and throws off colors of great splendor. During the past century, and especially the last ten years, we on Earth have been experiencing a major supernatural episode. Reports of unusual events, spiritual events, coming from every habitable continent.
 
 That's a bit of a teaser, and he will explain what he means, and we will talk of many things in a few moments when Michael Brown is here. I think you're going to enjoy it. I think I am too. I am not a Catholic, but I've always thought Catholicism a beautiful, truly beautiful religion, and in just a moment we will embark and find out the Catholic view of what's going on in the world. And you all know with predictions and prophecy, and these are things we're going to touch on.
@@ -177,7 +175,7 @@ I, I dreamt that I was on this, like a hospital gurney, and there were these lum
 Really?
 
 [00:16:00] Michael H. Brown:  
-with their hands over me, as if they were like healing me or delivering me or something. And and my feet were towards the door of my apartment. I lived [unclear: the ninetieth and third] on a 12th floor of a luxury apartment building.
+With their hands over me, as if they were like healing me or delivering me or something. And and my feet were towards the door of my apartment. I lived [unclear: the ninetieth and third] on a 12th floor of a luxury apartment building.
 
 And I had awakened because they had shown me this face materialize on my door, and it was this elongated face with very pointy chin, stereotypical demonic face, you know, with a goatee, you know, the classic sunken jowls and so forth, staring at me, and it was a very living face and etched face on my door, and it was the most terrifying thing I've ever seen in my life. It made anything like the mafia seem like kids' play.
 
@@ -248,7 +246,7 @@ Well, geez, to me, there's so much evidence. I guess life itself is the best ind
 
 Like I said, I did a book called "A Search for Eve," which was on these theories of evolution. I went to Africa, I went to cave sites in Israel, I went to DNA laboratories in Berkeley, out in your neck of the woods, and also out to Hawaii, looking at all this evidence.
 
-And what I found, really, Art, is that is that scientists have no idea what happened or how this could happen. They all they they may pretend in some of these textbooks that they understand evolution, but they really don't. And and so I I think that the miracle of life itself is the best evidence of God.
+And what I found, really, Art, is that is that scientists have no idea what happened or how this could happen. They all they they may pretend in some of these textbooks that they understand evolution, but they really don't. And and so I think that the miracle of life itself is the best evidence of God.
 
 [00:25:34] Art Bell:  
 How long do you think we've been on Earth? Man, that is.
@@ -284,7 +282,7 @@ I think all we have to do is look around us right now in American society to see
 Oh, yes.
 
 [00:27:58] Michael H. Brown:  
-and just a lot of bizarre events going on that I think are leading up to some type of high point event. I think that we're seeing a rise in societal manifestations of actual metaphysical evil. I don't want to use too many polysyllabic words here.
+And just a lot of bizarre events going on that I think are leading up to some type of high point event. I think that we're seeing a rise in societal manifestations of actual metaphysical evil. I don't want to use too many polysyllabic words here.
 
 [00:28:16] Art Bell:  
 All right, what what does The Final Hour mean?
@@ -424,7 +422,7 @@ I saw the sun do stuff that I didn't think the sun could do. I realized this is 
 A disc?
 
 [00:39:42] Michael H. Brown:  
-like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
+Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
 And I think really the most impressive the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and and and buggy or horses to cart around their firewood.
 
@@ -630,7 +628,7 @@ Those people were the hitchhikers?
 Yes, sir.
 
 [00:58:15] Michael H. Brown:  
-Not the ones I interviewed. No, but you know, I can't speak for for the others who are claiming this. Often, it seems like a rehashed myth. In other words, often you you can't get to the base of the rumor of these hitchhikers because they're really just inaccurately reporting a story they heard, you know, thirdhand from somebody who also heard it thirdhand. So it's it's often just a rumor. But there have been some cases that are that I believe are legitimate.
+Not the ones I interviewed. No, but you know, I can't speak for for the others who are claiming this. Often, it seems like a rehashed myth. In other words, often you you can't get to the base of the rumor of these hitchhikers because they're really just inaccurately reporting a story they heard, you know, thirdhand from somebody who also heard it thirdhand. So it's often just a rumor. But there have been some cases that are that I believe are legitimate.
 
 [00:58:46] Art Bell:  
 All right, Michael, hold on. We'll get back to you in just a moment.
@@ -739,7 +737,7 @@ Oh, I believe so. Yes, they're doing.
 I've seen a lot of stories, Michael. They've had a lot of shows on about angels, guardian angels, that sort of thing. You believe in those?
 
 [01:09:42] Michael H. Brown:  
-I do. I I believe they're all around, and I and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I I believe that this this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
+I do. I believe they're all around, and I and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I believe that this this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
 
 [01:10:05] Art Bell:  
 Okay, I'm going to tell you something, and I'm going to stick to my story here. Over the years, I've done programs with a fellow named John Lear. He is the son of Bill Lear, who invented the Learjet. He is a ufologist. He studied UFOs for a long time, and he has come in recent years to the spiritual side of the question with regard to UFOs. And he thinks, in fact, that they may be demonic in nature.
@@ -771,7 +769,7 @@ Well, it was, again, it was- I was getting too close for, for comfort,
 And-
 
 [01:13:21] Michael H. Brown:  
-and I don't want to see other people go through the same turmoil that I had to go through to get out of it.
+And I don't want to see other people go through the same turmoil that I had to go through to get out of it.
 
 [01:13:28] Art Bell:  
 All right, east of the Rockies, you're on the air with Michael Brown. Good morning. Hello there.
@@ -792,7 +790,7 @@ Okay, go ahead.
 I had a question actually about the trumpets of Jericho or something like that.
 
 [01:13:45] Michael H. Brown:  
-of Gabriel.
+Of Gabriel.
 
 [01:13:46] Art Bell:  
 Gabriel, yes.
@@ -835,11 +833,10 @@ And she says that when the first secret unfolds, a lot of people will just- and 
 And then, then his third great miracle, and then later on, she says that the the especially the ninth and tenth secrets have to do with very grave events for the world. And now again, like you very astutely pointed out, a lot of these prophecies can be conditional, and but these Medjugorje secrets seem to involve something of of rather unprecedented proportion.
 
 [01:17:08] Art Bell:  
-Well, I just know I feel it. I'm not a particularly religious person. I should tell you, Michael. I I guess I'm agnostic, but I feel something, and a lot of other people in the audience feel something coming.
+Well, I just know I feel it. I'm not a particularly religious person. I should tell you, Michael. I guess I'm agnostic, but I feel something, and a lot of other people in the audience feel something coming.
 
 And this seems to jive with what you're saying, jive with what Gordon Michael Scallion and others are saying. And as I listen to you talk about an event followed by another larger event, and recalling what Gordon Michael Scallion said, you're both walking down exactly the same path from different perspectives, and that sort of scares me a little.
 
-[01:17:45] Art Bell:  
 Let's get back to phones. We got so many calls here. West of the Rockies, you're on the air with Michael Brown.
 
 [01:17:51] Caller 4 (Tom):  
@@ -957,7 +954,7 @@ No, I have- I've never seen an apparition. I've seen manifestations of the Virgi
 Oh,
 
 [01:30:13] Michael H. Brown:  
-way in the hinterlands. I mean, in peasant villages back before the fall of communism, villages that don't have telephones, don't have radio, don't have newspapers, and yet in village after village, widely separated, remote villages, they were all reporting phenomena back in 1987 with the Virgin Mary and with visions of Jesus that seemed to portend some major event, which perhaps ended up being the fall of communism, and some unsettling prophecies about a great future war that may well involve the Soviet Union and China.
+Way in the hinterlands. I mean, in peasant villages back before the fall of communism, villages that don't have telephones, don't have radio, don't have newspapers, and yet in village after village, widely separated, remote villages, they were all reporting phenomena back in 1987 with the Virgin Mary and with visions of Jesus that seemed to portend some major event, which perhaps ended up being the fall of communism, and some unsettling prophecies about a great future war that may well involve the Soviet Union and China.
 
 I'm very, I'm very concerned about the former republics of the Soviet Union. I'm very concerned about the Islamic element there. I'm very concerned even about Turkey, which isn't part of the Soviet Union, but can cause a lot of Islamic unrest in the Soviet Union and in China.
 
@@ -1058,7 +1055,7 @@ Maybe you're talking about UFOs.
 Well, and that there is no choice. In other words -
 
 [01:38:34] Caller 7:  
-that there is no choice.
+That there is no choice.
 
 [01:38:36] Art Bell:  
 That these individuals are predestined to be as they are. Is that what you say?
@@ -1102,7 +1099,7 @@ Ontario. Yes.
 Yeah, for Canada, there. Yeah, I just had a question, or actually a comment, I guess, for Michael there. This is about all the Bible, the Book of Revelations. There, it had this thing that was mentioned a couple times about this Babylon the Great thing, eh? And I just wondered if Michael, Mr. Brown, there knew anything about that, what that was, or anything.
 
 [01:42:45] Michael H. Brown:  
-Well, certainly, if you look in the Book of Revelation and you see the reference there to to Babylon, it's it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
+Well, certainly, if you look in the Book of Revelation and you see the reference there to to Babylon, it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
 
 [01:43:00] Art Bell:  
 Yes.
@@ -1120,7 +1117,7 @@ I, I find it - I find it peculiar that, you know, that it strikes the way it doe
 It does, but as you mentioned, of course, it takes with it innocence -
 
 [01:44:14] Michael H. Brown:  
-as all chastisement does.
+As all chastisement does.
 
 [01:44:17] Art Bell:  
 Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter. They reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in in in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
@@ -1303,7 +1300,7 @@ Well, I think I'm beginning to get a little of you through WOAI.
 Garbled,
 
 [02:06:28] Caller 12 (Leonard):  
-and I can't get much. But one thing is beginning to come through loud and clear.
+And I can't get much. But one thing is beginning to come through loud and clear.
 
 [02:06:32] Art Bell:  
 Yes.
@@ -1341,10 +1338,10 @@ Okay, I was going to talk about the- ask about the National Guard deal there in 
 Well, it's being debated mightily, and I can tell you, I yesterday I took call after call after call from New Orleans, and seven out of ten, maybe eight out of ten, wanted the National Guard there now.
 
 [02:08:29] Caller 13:  
-Yeah. Well, I'm calling a Kansas City, and it's it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't I don't know how how it is compared to New Orleans though. But-
+Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't I don't know how how it is compared to New Orleans though. But-
 
 [02:08:43] Art Bell:  
-well, I think New Orleans is just up at the head of the parade right now. There's lots of other cities that are marching not very far behind.
+Well, I think New Orleans is just up at the head of the parade right now. There's lots of other cities that are marching not very far behind.
 
 [02:08:51] Caller 13:  
 Well, I know when I was in the service out there in Colorado Springs, the Fort Carson, I understood that right there, Colorado Springs is like the hub for the Midwest coming from Mexico, as I understood. I never, I don't know for certain, but that's what my understanding was.
@@ -1365,7 +1362,7 @@ Well, I'm sorry, but it's true.
 I see. All right, my friend. Thank you. Good-
 
 [02:09:27] Caller 13:  
-talk to you.
+Talk to you.
 
 [02:09:28] Art Bell:  
 Yep. Take care. That Kansas City, KCMO, Kansas City. What's a big radio station? On the first-time caller line, you're on the air.
@@ -1380,7 +1377,7 @@ Utah, yes, sir. KCNR, it's Salt Lake City.
 Yeah.
 
 [02:09:46] Unknown Speaker 3:  
-huh.
+Huh.
 
 [02:09:46] Caller 14:  
 And I was just wondering, what kind of mood are you in tonight?
@@ -1510,16 +1507,12 @@ Yeah,
 I know. I
 
 [02:12:44] Art Bell:  
-know.
+Know.
 
 [02:12:44] Caller 16:  
-know. Okay, but when the Antichrist comes back, he's going to pretend to be Jesus Christ himself. He's not going to come back making war.
+Know. Okay, but when the Antichrist comes back, he's going to pretend to be Jesus Christ himself. He's not going to come back making war.
 
-[02:12:54] Caller 16:  
-Oh,
-
-[02:12:55] Caller 16:  
-come back and say, "Worship me," and all that.
+Oh, come back and say, "Worship me," and all that.
 
 [02:12:57] Art Bell:  
 I'm sure that's right. I mean, if he came down and said, "Here I am. I'm the Antichrist. I'm the devil. I'm the guy you feared all your life. Follow me." Well, he's not going to get a lot of followers, is it?
@@ -1598,7 +1591,7 @@ Somebody threw a bottle of beer at President Clinton.
 Yes,
 
 [02:15:03] Caller 18:  
-but he's able to dodge. It was draft beer.
+But he's able to dodge. It was draft beer.
 
 [02:15:08] Art Bell:  
 Then you know something like that is almost like violence. Just like that is almost violent.
@@ -1755,7 +1748,6 @@ But they were interviewing this guy in the inner city, and he just looked into t
 
 And there are a lot of people out there, maybe numerically more than in New Orleans right now than elsewhere, without any reverence or any care for life at all. They just don't care, and it's really hard to imagine, for a lot of us to imagine, not caring for life. We care for ours and those of our loved ones so much that it's almost impossible to contemplate somebody who would not care for life at all, and yet, in increasing numbers, we've got them with us today. Yeah, what Mr. Brown had to say was important.
 
-[02:25:49] Art Bell:  
 West of the Rockies, you're on the air.
 
 [02:25:52] Caller 21:  

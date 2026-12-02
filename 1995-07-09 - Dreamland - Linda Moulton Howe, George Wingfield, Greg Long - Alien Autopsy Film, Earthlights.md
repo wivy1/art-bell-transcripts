@@ -102,7 +102,6 @@ And the color of the mass taken from the skull appears very dark on the film, wh
 [00:15:28] Art Bell:  
 That's right.
 
-[00:15:28] Art Bell:  
 Gee, we we seem to go up and down and up and down on this thing. First, people seem to be leaning toward it as a fraud, but after listening to the two of you this evening, it sounds like. Well, it sounds like.
 
 [00:15:43] Linda Moulton Howe:  
@@ -200,7 +199,7 @@ That's true.
 Why is it that this first release of something that purports to be sixteen millimeter film and photographs of a non-human being from a crash disk and retrieval somewhere in the summer of forty-seven-in this case, it seems to be June, not July-why would it not look like anything that anybody else has ever described? This is very, very puzzling. If it is even supposed to be a hoax,
 
 [00:27:50] Art Bell:  
-it is. All right. Well, we've got to go, but I want to thank both of you for the update. And without having been at MUFON, you have given us the best word picture we could possibly have obtained. Thank you.
+It is. All right. Well, we've got to go, but I want to thank both of you for the update. And without having been at MUFON, you have given us the best word picture we could possibly have obtained. Thank you.
 
 [00:28:02] Unknown Speaker 2:  
 Thank you very much.
@@ -384,12 +383,12 @@ This is a recording that was made by a UFO researcher named David Jacobson, and 
 Yes,
 
 [00:51:48] Greg Long:  
-and has had them all analyzed and has shown clearly that it's not an owl. They do share the same frequency band and similarities, and they seem to be the same sound.
+And has had them all analyzed and has shown clearly that it's not an owl. They do share the same frequency band and similarities, and they seem to be the same sound.
 
 Now, the the interesting thing about this particular tape that you have is that it was recorded in April of 1975, and at the same time in the same month on the Yakima Indian Reservation, which would have been several hundred miles to the east, Bill Vogel was receiving reports of beeping sounds. And in fact, I interviewed a witness on the reservation who himself had heard these. I found it's extremely interesting because here we have independent witnesses, we had a recording, and then most recently, as I mentioned, there have been some other recordings that have surfaced of the same of the same sound. So, yes,
 
 [00:52:36] Art Bell:  
-but it appears to be associated with something that he's seeing. I mean, clearly from what he said, he was seeing. He said an object.
+But it appears to be associated with something that he's seeing. I mean, clearly from what he said, he was seeing. He said an object.
 
 [00:52:48] Greg Long:  
 Well, I don't. I'm not certain whether he really saw an object or not. I I think he might have only gotten part of the narrative. He was attempting to find an object. It was located somewhere above him in the trees. They attempted to see it, but I don't believe actually they ever saw it.
@@ -439,7 +438,7 @@ And as they were driving away, they heard a beeping sound, which seemed to be co
 You've given us a lot of evidence suggesting both natural and unnatural. You're the guy who has studied this for so long. What is your best guess?
 
 [00:57:34] Greg Long:  
-Well, my best guess is that we that we really don't have an answer. And I mean, I I think that it's worth testing testing the tectonic strain theory of UFOs further. That's my specific goal. I now have amassed thousands of reports from newspaper sources and from investigators' files and articles. There's enough data now that we can look at these cluster areas and look at the seismic records and see if we can see a direct correlation in time with objects and with earthquakes. Michael Persinger's work is very, very compelling and very interesting.
+Well, my best guess is that we that we really don't have an answer. And I mean, I think that it's worth testing testing the tectonic strain theory of UFOs further. That's my specific goal. I now have amassed thousands of reports from newspaper sources and from investigators' files and articles. There's enough data now that we can look at these cluster areas and look at the seismic records and see if we can see a direct correlation in time with objects and with earthquakes. Michael Persinger's work is very, very compelling and very interesting.
 
 The problem is with Yakima, he never really showed any direct correspondence in time between an earthquake and a ball of light. That is, when an earthquake occurs, there should be a ball of light. Well, he never found that. He's found an interesting pattern in which balls of light would appear about six months after a low-level earthquake. They never could match the two together.
 
@@ -447,7 +446,7 @@ The problem is with Yakima, he never really showed any direct correspondence in 
 All right, Greg, hold it right there. We'll be right back with you. I know there will be a lot of people who will have reports for you. People who have seen balls of light or even beings of light. Because we have had many, many, many such reports. So it is an interesting area to look into, and we'll do more of it in a moment. many many
 
 [00:59:18] Greg Long:  
-get in touch with George Wingfield who was on earlier with Linda Moulton Howe. I know that he has some reports of balls of light and associated with those. There are some news clippings I have from several years ago in which observers had reported some some orange balls of light. That's fascinating. There may be something going on there. Sort of opens a Pandora's box now.
+Get in touch with George Wingfield who was on earlier with Linda Moulton Howe. I know that he has some reports of balls of light and associated with those. There are some news clippings I have from several years ago in which observers had reported some some orange balls of light. That's fascinating. There may be something going on there. Sort of opens a Pandora's box now.
 
 Not only do we have earthquakes, but we have sometimes the Bigfoot associated with ball of light sightings. We have abductions, and now we have corn crop circles. So
 
@@ -463,7 +462,6 @@ Where are you, sir?
 [01:00:05] Caller 1:  
 I'm in Lexington, Kentucky.
 
-[01:00:07] Caller 1:  
 All right. It's interesting that you happen to mention Bigfoot because that was what my question was about.
 
 [01:00:12] Art Bell:  
@@ -494,7 +492,7 @@ But the answer to your caller's question about whether Bigfoot is or whether we 
 Ah,
 
 [01:02:55] Greg Long:  
-and has published a book called Bigfoot Prints and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last...
+And has published a book called Bigfoot Prints and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last...
 
 [01:03:06] Art Bell:  
 Oh, he would be very interesting. Can you get me contact information for him?
@@ -512,10 +510,7 @@ Hi. How you doing?
 Okay. Where are you?
 
 [01:04:17] Caller 2 (Jim):  
-My name is
-
-[01:04:17] Caller 2 (Jim):  
-Jim, and I'm in Mesa, Arizona.
+My name is Jim, and I'm in Mesa, Arizona.
 
 [01:04:19] Art Bell:  
 All right, Jim.
@@ -536,7 +531,7 @@ Interesting, you would say that. You say it just poofed out.
 It just blinked out. Just blinked
 
 [01:05:29] Art Bell:  
-out. All right.
+Out. All right.
 
 [01:05:29] Greg Long:  
 Yes, that is that is interesting, Art, because the balls of light that were observed on the Yakama Indian Reservation were either hovering or moving slowly, and typically went out like a light switch being thrown.
@@ -545,10 +540,7 @@ Yes, that is that is interesting, Art, because the balls of light that were obse
 All right. Let me read you this from Vincent in Kent, Washington. Art, I lived in Yakima, 1973 to '83. I operated the City of Yakima Senior Center from '73 to '75. Some of the old timers told me about these balls of light. The ones who saw them thought they were balls of flames. Sometimes they would float over north, float north over, I believe it's Ahtanum Ridge, from the reservation. Ahtanum, yeah. Ahtanum Ridge, from the reservation to the city of Yakima. Some said they saw them bounce on the ground, and some just went poof, and they went out like a candle going out. Some thought they even started fires. That's Vince and Kent.
 
 [01:06:33] Greg Long:  
-Well, that's
-
-[01:06:33] Greg Long:  
-very interesting. I hope I can hope I can talk to Vince. I'd like to know more about what he knows.
+Well, that's very interesting. I hope I can hope I can talk to Vince. I'd like to know more about what he knows.
 
 [01:06:40] Art Bell:  
 Well, toward that end, I try to allow my guests to always do this. The ones who don't pipe up first. I know you've got a book, and so tell them how to get your book. And if you would like, now I caution my guests because there's a lot of people out there, Greg. I know. If you would like to supply a phone number or an address for people to contact you, you are welcome to do so.
@@ -655,7 +647,7 @@ Well, that's interesting.
 Yeah,
 
 [01:14:39] Greg Long:  
-you know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the the trees.
+You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the the trees.
 
 So there seems to be some some compelling connection between balls of light and and aliens, if you will, or the abduction scenario, what have you.
 
@@ -728,10 +720,10 @@ Talk is cheap, so get your money's worth. We're Talk One O Two.
 [Bumper music]
 
 [01:22:03] Ross Mitchell:  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at one eight hundred six one eight eight two five five one eight hundred six one eight T A L K. First time callers, area code seven zero two seven two seven one two two two seven zero two seven two seven one two two two or the wildcard line at area code seven zero two seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:22:34] Art Bell:  
-Thank you and welcome back. Greg Long is my guest. For nineteen years, he's been researching balls of light, and it's it's almost hard for me to imagine somebody spending that number of years on it, and yet so many have seen them. So many of you have seen them that I well maybe I can understand it. At any rate, back to him and a bunch of faxes here in a moment.
+Thank you and welcome back. Greg Long is my guest. For nineteen years, he's been researching balls of light, and it's almost hard for me to imagine somebody spending that number of years on it, and yet so many have seen them. So many of you have seen them that I well maybe I can understand it. At any rate, back to him and a bunch of faxes here in a moment.
 
  The C. Crane Company has got GE Super Three radios in, and I'll tell you the Super series of GE threes. I'm not going to go through the whole history, but they are the most sensitive front-end AM radios that I think are sold any anywhere. They're just absolutely incredible. The GE3, when it first came out, was a big disappointment. Everybody went, “Wow.” We thought it would be an improvement over the other great GE series, and it wasn't. Well, they got recalled, and whatever was wrong, they fixed it, and it is truly super.
 
@@ -802,7 +794,7 @@ There are accounts in the UFO literature of balls that do follow automobiles for
 The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for thirty minutes, I would tend to think they would have driven off the road. So
 
 [01:29:33] Caller 6 (Dorothy):  
-well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to forty five minutes.
+Well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to forty five minutes.
 
 [01:29:43] Art Bell:  
 All right, all right. Thank you, Greg. Are there a lot of reports of disruptions of vehicles operation? In other words, engines stopping that sort of thing associated with the appearance of the balls?
@@ -811,7 +803,7 @@ All right, all right. Thank you, Greg. Are there a lot of reports of disruptions
 You know, Mark Rodeghier, who is the scientific director of the Center for UFO Studies, looked at that very question about vehicle interference, and he took a database of several hundred reports and looked at correlations between UFOs and car stoppages. You know, engines going out of that kind of thing. He did notice that there was a subset of ball of light phenomena that seemed to be associated with that, but the preponderance of of car stoppages really were more structured-looking objects.
 
 [01:30:26] Art Bell:  
-Interesting, because Greg, I've been hearing reports lately that scientists have actually developed some sort of device that can produce an EMF type pulse that can stop a car. I mean, they're doing research so that you know, police, in instead of having a high-speed car chase, can point this at a car and stop the engine. So you know it's it's not outrageous apparently that there would be this sort of energy possible.
+Interesting, because Greg, I've been hearing reports lately that scientists have actually developed some sort of device that can produce an EMF type pulse that can stop a car. I mean, they're doing research so that you know, police, in instead of having a high-speed car chase, can point this at a car and stop the engine. So you know it's not outrageous apparently that there would be this sort of energy possible.
 
 [01:30:54] Greg Long:  
 Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or or beam of energy and disable you know engines and people.
@@ -840,7 +832,6 @@ Oh yeah, it's Ray Lynch. It's Ray Lynch does it. It's called “The Oh of Pleasu
 [01:32:15] Caller 7:  
 Ooh, okay. All right.
 
-[01:32:18] Caller 7:  
 Question for Greg Long. Yes, or not a question. You were talking about ghost lights.
 
 Back in the late fifties, down around Carthage, Joplin, Missouri, they had some ghost lights out in the hinterlands. Even had a little telescope set up. You can put a quarter in and view them. And we had a kid there in high school named Bill Underwood who made that his science project, and he studied them and used very powerful refractive optics and resolved the images of the ghost lights. And it turned out that they were made by headlights on a highway, some miles away.
@@ -852,10 +843,10 @@ Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been 
 That might not explain everything. Excuse me. That might not explain everything, but
 
 [01:33:31] Greg Long:  
-no, no, it would tend to explain some of these that that tend to to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
+No, no, it would tend to explain some of these that that tend to to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
 
 [01:33:44] Art Bell:  
-question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?
+Question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?
 
 [01:34:00] Greg Long:  
 Well, you know, Art, the problem with that is not being able to do the seismic the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
@@ -863,10 +854,10 @@ Well, you know, Art, the problem with that is not being able to do the seismic t
 The ones that follow automobiles for a period of time, the ones that are dividing and merging together and entering other objects. I have some cases where where balls of light are ejected from other objects,
 
 [01:34:47] Art Bell:  
-exactly,
+Exactly,
 
 [01:34:47] Greg Long:  
-and descend to the ground or move toward the observer. You know, that's another question.
+And descend to the ground or move toward the observer. You know, that's another question.
 
 I do think that there is a probably a fairly significant body of UFO reports that are in the ball of light category that ultimately will be explained as being natural. The problem, though, as we've mentioned throughout the show, is balls of light that are associated with craft-like objects or abductions or close encounters and that kind of thing.
 
@@ -888,14 +879,14 @@ Yes, I am.
 Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
 
 [01:39:29] Greg Long:  
-Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's it's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
+Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
 You know, in my study, I did uncover sightings that these fire lookouts had of of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 
 But if we're dealing with a phenomenon that at its source is energy, and there is the capability of disguise itself too, and that's the kind of latest thinking that Whitley Strieber has. You know, we have a phenomenon that is vastly more complex and much more frustrating, maybe impossible to be explained. So,
 
 [01:40:55] Art Bell:  
-under the circumstances, manned might not be the right word. Staffed. Greg Long, where are you calling from, please?
+Under the circumstances, manned might not be the right word. Staffed. Greg Long, where are you calling from, please?
 
 [01:41:02] Caller 8:  
 Pennsylvania.
@@ -922,7 +913,7 @@ White.
 White,
 
 [01:41:58] Caller 8:  
-like a, and edges had like a static discharge appearance, like as if, like as if it were electric.
+Like a, and edges had like a static discharge appearance, like as if, like as if it were electric.
 
 [01:42:06] Greg Long:  
 That's right. Do you have any memory of what the weather was like?
@@ -931,7 +922,7 @@ That's right. Do you have any memory of what the weather was like?
 It was clear.
 
 [01:42:13] Art Bell:  
-It was clear. Okay, that's interesting. That's a good report. Thank you. We're so far out of time, Greg. But I guess the reports. You know, on the other hand, I do understand why you're studying this. It's such an incredible phenomenon, and it's it's so widespread. That story, I guess, is fairly typical. Ball lightning, clear weather, energy. What's your best guess?
+It was clear. Okay, that's interesting. That's a good report. Thank you. We're so far out of time, Greg. But I guess the reports. You know, on the other hand, I do understand why you're studying this. It's such an incredible phenomenon, and it's so widespread. That story, I guess, is fairly typical. Ball lightning, clear weather, energy. What's your best guess?
 
 [01:42:39] Greg Long:  
 Well, you put me on the spot, Art.
@@ -945,16 +936,16 @@ Well, my conclusion is after these many years of studying this is that indeed th
 You know, we talk about technological devices, triangles, and spacecraft, and that kind of thing. Yes. Remarkably, my research has uncovered a significant number of photographs of balls of light, not only in this country but in other countries, such as the Hessdalen sightings in Norway in the late 1980s, as an example. There really is a lot of good photographic evidence, so I have to conclude that balls of light, spheres of light, are real, definitely real. I think there's some subcategories in which some of these things are
 
 [01:43:24] Art Bell:  
-divine. Divine, real for me. Real, you mean?
+Divine. Divine, real for me. Real, you mean?
 
 [01:43:26] Greg Long:  
 Well, you
 
 [01:43:27] Unknown Speaker 10:  
-mean
+Mean
 
 [01:43:27] Art Bell:  
-really?
+Really?
 
 [01:43:28] Greg Long:  
 They are made of matter. That is, they they they they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other and other countries independently of each other.

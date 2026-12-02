@@ -46,7 +46,7 @@ I think I have to blame my partner Don Schmitt for that. He's the director of sp
 Right.
 
 [00:05:14] Kevin Randle:  
-and he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then twelve years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of of the people we would be interviewing.
+And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then twelve years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of of the people we would be interviewing.
 
 So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
 
@@ -93,7 +93,7 @@ From what we understand, that's exactly what they're doing. They're looking at t
 We have we have records from flight crew members, for example, their their personal flight logs showing some of these flights. So we can document some of this ourselves. And and so from what we understand, the GAO investigation is going to look for those sorts of things, look to see what kind of records should have been. What
 
 [00:09:20] Art Bell:  
-about for, yeah? What about, for example, cargo manifests?
+About for, yeah? What about, for example, cargo manifests?
 
 [00:09:24] Kevin Randle:  
 Well, unfortunately, we're dealing with an event that took place 47 years ago, and the records aren't as complete as we'd like them to be. For example, I was able to get the morning reports. I asked for the morning reports for the entire 509th Bomb Group. What I got was the 509th Headquarters Company, and when I went back with a FOIA request with a more specific request outlining the specific other units, they said those records don't exist.
@@ -117,7 +117,7 @@ We have eyewitnesses who were there, who were on the site. Said, this is, "I was
 But we have others, for example, Master Sergeant Louis Rickett, who was the NCOIC of the Counterintelligence Corps, the sergeant in charge, if you will,
 
 [00:11:17] Art Bell:  
-it'd be good.
+It'd be good.
 
 [00:11:18] Kevin Randle:  
 He came forward, corroborated some of that testimony for it. We have Major Edwin Easley, the Provost Marshal, who talked about the creatures, who talked about the site north of Roswell, who gave us good ideas of what was going on on the site. So we have a wide range of individuals that can provide us with eyewitness testimony that leads us to the conclusion that what was found was extraterrestrial. Edwin Easley, as I said, told me specifically that it was extraterrestrial in origin.
@@ -225,7 +225,7 @@ If you go back to the Las Vegas Sun for, I believe it's April 19, 1962, the bann
 Well, oh, as it detonated, as it actually...
 
 [00:20:02] Kevin Randle:  
-exploded in the sky.
+Exploded in the sky.
 
 [00:20:03] Art Bell:  
 Exploded in the sky. Okay, well, meteorites, returning meteorites, and so forth, do that sort of thing. What makes it a UFO crash?
@@ -249,7 +249,7 @@ Not not from that at this point.
 All right, so then...
 
 [00:20:41] Kevin Randle:  
-we're going to research.
+We're going to research.
 
 There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
@@ -257,7 +257,7 @@ There's another case from Ubatuba, Brazil, in 1957 where bits of metal were pick
 All right, so all right, we're at the bottom of the hour, Kevin. We got to pause here. So, in, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
 
 [00:21:14] Kevin Randle:  
-absolutely. Yes.
+Absolutely. Yes.
 
 [00:21:15] Art Bell:  
 All right, hold on, Kevin. We'll be right back to you. This is Coast to Coast AM from the High Desert.
@@ -789,7 +789,7 @@ Did exist.
 Well, I'm sure, caller. I'm sure he will follow up on it. So we'll get -
 
 [01:00:32] Kevin Randle:  
-absolutely.
+Absolutely.
 
 [01:00:32] Art Bell:  
 All right, good.
@@ -967,7 +967,7 @@ Oh, sure. It wouldn't be any different than some of the physicals that we go thr
 Well,
 
 [01:08:24] Caller 10:  
-and I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of of aliens in the news. Uh huh. Secret. I would think.
+And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of of aliens in the news. Uh huh. Secret. I would think.
 
 [01:08:38] Art Bell:  
 Well, what would your what do you what? All right, all right. What do you think, Kevin?
@@ -975,7 +975,7 @@ Well, what would your what do you what? All right, all right. What do you think,
 [01:08:42] Kevin Randle:  
 I - the problem is we we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for for that kind of a speculation.
 
-And I'm I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
+And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
 
 [01:09:09] Art Bell:  
 All right, on the wild card line, you're on the air with Kevin Randle. Hi.
@@ -1016,7 +1016,7 @@ Well, my question would be, how does he relate it to the the crash at Roswell? I
 The best evidence we had is that there was no flash. There was a streak of light that was seen, but the the the people who saw it were were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
 
 [01:10:48] Art Bell:  
-Well, I'm I'm worried that he would make that leap of of faith, I guess.
+Well, I'm worried that he would make that leap of of faith, I guess.
 
 [01:10:53] Kevin Randle:  
 Yeah, I agree. I agree.
@@ -1051,7 +1051,7 @@ But I think the difference is when we're talking about a UFO, it's very close to
 I'm afraid -
 
 [01:12:23] Kevin Randle:  
-combination of all of that.
+Combination of all of that.
 
 [01:12:25] Art Bell:  
 Yeah, that really is true. People have - I've had one UFO sighting, Kevin. I had no camera. People called me up later and said, "Well, how come you didn't have a camera?" Well, because I don't carry a camera around as a normal part of my life. And even if I'd had one, the chances of getting it out in the dark situation I was in, getting it focused and getting anything at all usable would be slim and none.
@@ -1062,7 +1062,7 @@ Yeah, I think people also overlooked that if you're trying to photograph an obje
 There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with with the technology available today, you can fake things so many different ways, and it's impossible to to detect.
 
 [01:13:17] Art Bell:  
-It's it's absolutely true, and so photographic evidence or the value of it is diminishing as we begin to deal with each pixel.
+It's absolutely true, and so photographic evidence or the value of it is diminishing as we begin to deal with each pixel.
 
 [01:13:27] Kevin Randle:  
 Yeah, right.
@@ -1097,7 +1097,7 @@ All right, good. On the wild card line, you're on the air with Kevin Randle. Hel
 Good morning, Art. Good morning, Kevin. Good -
 
 [01:14:53] Kevin Randle:  
-morning.
+Morning.
 
 [01:14:54] Caller 13:  
 Kevin. I have a question about the movie that I saw quite a few years ago called - it was either Hangar 18 or Hangar 19. Hangar 18.
@@ -1124,7 +1124,7 @@ Shuttle, yes. And the astronauts were involved trying to track it down when they
 But it's all fiction.
 
 [01:15:47] Caller 13:  
-No, okay. Yeah, it's it's a very interesting program you're on, and I hope we can blow the lid off it. They did have an Encounters program on, and also X-Files followed up and mentioned at Roswell tonight.
+No, okay. Yeah, it's a very interesting program you're on, and I hope we can blow the lid off it. They did have an Encounters program on, and also X-Files followed up and mentioned at Roswell tonight.
 
 [01:16:00] Art Bell:  
 Oh, no kidding!
@@ -1258,7 +1258,7 @@ Oh, absolutely correct. And I haven't, I haven't really looked into that. I'm, I
 I see.
 
 [01:21:11] Kevin Randle:  
-what I've been told.
+What I've been told.
 
 [01:21:11] Art Bell:  
 All right, on the toll-free line, you're on the air with Kevin Randle. Hi.
@@ -1276,7 +1276,7 @@ And I had occasion about a week ago to see some incredible videos. I guess they'
 Yes.
 
 [01:21:48] Caller 17:  
-that went across the whole part of the continent that followed the the solar eclipse.
+That went across the whole part of the continent that followed the the solar eclipse.
 
 [01:21:55] Art Bell:  
 As a matter of fact, I've heard the same rumors. Thank you, ma'am, that there are a lot of pictures that have come from Mexico. Do you know anything about that, Kevin?
@@ -1482,7 +1482,7 @@ No, but what Bill Clinton is saying is that it's, it's a right, but it's irrespo
 All right,
 
 [01:50:56] Caller 19 (Charlie):  
-well, that he's crossed. I think, Art - I think he's crossed over that line, and I think what Bill Clinton is saying is we need to push Rush Limbaugh back a little, and we absolutely must stop the religious right. And I think the people like yourself, well, you're an extremist, but I mean, normal people, even in the Republican Party, should fear the religious Bible thumpers from getting into the political ring.
+Well, that he's crossed. I think, Art - I think he's crossed over that line, and I think what Bill Clinton is saying is we need to push Rush Limbaugh back a little, and we absolutely must stop the religious right. And I think the people like yourself, well, you're an extremist, but I mean, normal people, even in the Republican Party, should fear the religious Bible thumpers from getting into the political ring.
 
 [01:51:23] Art Bell:  
 All right, thank you. Well, that's a point of view. I'll accept that it's a point of view. Not one I share, but it's a point of view. The question is how you quote knock or push people like Rush Limbaugh back. See, what you're ignoring is that he's now on, what, 600 and some odd radio stations? So how do you push him back, Charles? You might wish him back, but I don't know about pushing him back, unless you want to regulate, unless you want to tamper around under the hood with the First Amendment a little bit, maybe a - re-gap the plugs in the First Amendment engine. Is that what you want to do, Charles?
@@ -1660,7 +1660,7 @@ Uh-huh. Well, you know what is amazing to me? Him being the president of the Uni
 Yeah,
 
 [02:00:18] Caller 21 (Otis):  
-who is he?
+Who is he?
 
 [02:00:19] Art Bell:  
 I kind of wonder. I kind of wonder about the same thing, my friend. Thank you.
@@ -2000,10 +2000,10 @@ Because he worked on the Project Blue Book.
 Well, why would that- well, so-
 
 [02:17:24] Caller 25 (Christine):  
-you know,
+You know,
 
 [02:17:25] Art Bell:  
-well, he knew too much, or his wife knew too much?
+Well, he knew too much, or his wife knew too much?
 
 [02:17:27] Caller 25 (Christine):  
 He knew too much,
@@ -2043,7 +2043,7 @@ Yeah, more bombastic babble.
 Anyway, the jury forewoman said the government in the trial tampered with evidence and withheld evidence, and there's a rumor, and I'm praying to God it's true, that Gerry Spence is going to be involved in an appeal in the Waco case. So
 
 [02:18:56] Art Bell:  
-that would make sense.
+That would make sense.
 
 [02:18:57] Caller 26:  
 Yeah, the Clinton- there's a new video out. I have not seen it, called The Clinton Chronicles.
@@ -2076,7 +2076,7 @@ If he edited-
 I know.
 
 [02:19:39] Caller 26:  
-the Clinton piece the way he wanted to,
+The Clinton piece the way he wanted to,
 
 [02:19:41] Art Bell:  
 Yes, he admits it.
@@ -2133,7 +2133,7 @@ As a matter of fact, just yesterday on local radio, some woman thought I was a c
 You're absolutely right.
 
 [02:22:37] Caller 27 (Nathan):  
-Congressman. And I think that that I'm sorry, I'm losing my my track here, but I think that I'm I'm upset by this notion that I'm somehow a fascist or something. I don't support the fairness doctrine for television or talk radio.
+Congressman. And I think that that I'm sorry, I'm losing my my track here, but I think that I'm upset by this notion that I'm somehow a fascist or something. I don't support the fairness doctrine for television or talk radio.
 
 [02:22:56] Art Bell:  
 All right, how did you read the president's comments yesterday?
@@ -2250,7 +2250,7 @@ It better not be.
 Well, Out of
 
 [02:28:30] Caller 29 (Virginia):  
-luck, right?
+Luck, right?
 
 [02:28:31] Art Bell:  
 Well, that's right. But I mean, how else do you read- not very far between the lines in the president's remarks yesterday.
@@ -2719,7 +2719,7 @@ Hopefully.
 Yeah, hopefully it's in trouble. The president is a
 
 [02:43:28] Caller 34:  
-police state empowerment bill, and it will empowerment a police state quite a bit if it ever gets through. And I hope it won't. It looks like...
+Police state empowerment bill, and it will empowerment a police state quite a bit if it ever gets through. And I hope it won't. It looks like...
 
 [02:43:42] Art Bell:  
 Well, if it dies, it's not going to die because it's a police state bill. It's going to die because there are things in it that the Republicans will not swallow and will not allow, and it will be talked to death.

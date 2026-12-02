@@ -2,7 +2,6 @@
 **Date:** 1994-08-28  
 **Host:** Art Bell  
 **Guest:** Kevin Randle  
-**Contributors:** Linda Moulton Howe (correspondent), Heidi Hammel (recorded interviewee), Frank Borman (recorded NASA excerpt)  
 **Topics:** Missing Cattle and Crop Circles, Shoemaker-Levy 9, Roswell UFO Crash  
 
 [00:00:00] Art Bell:  
@@ -25,7 +24,7 @@ Well, reports about several phenomena have crossed my desk this week. One is a n
 Seventeen? Did you say 1,700? Seventeen
 
 [00:01:52] Linda Moulton Howe:  
-hundred.
+Hundred.
 
 [00:01:52] Art Bell:  
 Wow.
@@ -138,7 +137,7 @@ Mysteries about Jupiter are still not all resolved. And at the end of September,
 All right. Well, it would be interesting to know A, how deep they really did go, and B, Richard Hoagland, who's been on the program, has, has speculated a number of times that the black spots were carbon, and they seem disinclined to be very interested in talking about the black spots. Have you noticed? Well,
 
 [00:14:46] Linda Moulton Howe:  
-he said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
+He said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
 
 [00:15:08] Art Bell:  
 All right, well, Linda, gee, a wonderful report, and I was hoping to get some follow up, and I hope there'll be more on the collisions. I've been fascinated by that.
@@ -193,7 +192,7 @@ Well, all right, I don't know what to do about that or say about that. It's, it'
 Oh, absolutely.
 
 [00:18:41] Art Bell:  
-they feel these things are somehow flying around up there with- even though we don't have reports of harm coming to anybody, somehow people feel they're trying to do harm to them.
+They feel these things are somehow flying around up there with- even though we don't have reports of harm coming to anybody, somehow people feel they're trying to do harm to them.
 
 All right, Kevin, stand by. We'll take a break here at the bottom of the hour. It'll be about four minutes, and we'll come back and find out if we can really get the truth about the UFO crash at Roswell, which again is considered to be the, the incident here on Earth with perhaps the best documentation to prove that they really have or are here- have been here or are here. We'll be back.
 
@@ -337,7 +336,7 @@ Yeah, that's a very good question, and we simply don't have the answer to that q
 Yes,
 
 [00:27:28] Kevin Randle:  
-we have a number of witnesses leading us, telling us those things. There are questions we don't have the answers to because we don't- we haven't got to the internal workings of this thing.
+We have a number of witnesses leading us, telling us those things. There are questions we don't have the answers to because we don't- we haven't got to the internal workings of this thing.
 
 [00:27:38] Art Bell:  
 All right. The creatures that they showed in the movie, how did they arrive at how to make those creatures look in the movie?
@@ -416,13 +415,13 @@ Who made that announcement? How high did that go?
 The the
 
 [00:35:47] Art Bell:  
-the original announcement that a UFO crashed.
+The original announcement that a UFO crashed.
 
 [00:35:50] Kevin Randle:  
 It went all the way to the president. I mean, the president
 
 [00:35:54] Art Bell:  
-knew. The president knew.
+Knew. The president knew.
 
 [00:35:55] Kevin Randle:  
 There's no question. Edwin Easley, the provost marshal, told me one of the reasons he didn't like talking about this, was because he promised the president he wouldn't talk about it. Now I don't know whether Easley told the president personally, told Truman personally, he wouldn't talk about it, or Truman's representative in New Mexico. But it's in essence the same thing. Easley felt that he had promised the president he would not talk about it.
@@ -455,7 +454,7 @@ Robert Smith, for example, who was a sergeant, helped load some of the debris on
 Yes, they showed that on the movie. And
 
 [00:37:47] Kevin Randle:  
-and that's a very easy one to show because I mean it's something that's so unusual that that sticks in the mind. A awful lot of people talked about that one. A Mac, a Bill Brazel, the son of the man who found a Mac Brazel, played by Dwight Yoakam in the movie, had a piece of that foil that he talked about and he liked it too because it would unfold itself.
+And that's a very easy one to show because I mean it's something that's so unusual that that sticks in the mind. A awful lot of people talked about that one. A Mac, a Bill Brazel, the son of the man who found a Mac Brazel, played by Dwight Yoakam in the movie, had a piece of that foil that he talked about and he liked it too because it would unfold itself.
 
 Frankie Rowe, who was whose father was a firefighter in Roswell, when a state trooper brought a piece of debris by the firehouse. Saw that kind of debris. Sally Tadolini, who was a neighbor of the Brazels, saw the piece of debris that Bill Brazel brought by, and she was impressed with it because she just spent all day ironing and thought it'd be wonderful to have fabric that wouldn't wrinkle.
 
@@ -502,7 +501,7 @@ I.
 I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
 
 [00:42:30] Kevin Randle:  
-of course, naturally. As I say, the best evidence we have in its eyewitness testimony is that the crash took place between 11:17, 11:27 p.m. on July 4th.
+Of course, naturally. As I say, the best evidence we have in its eyewitness testimony is that the crash took place between 11:17, 11:27 p.m. on July 4th.
 
 July 5th, the military moves in, cordons off the area, recovers the craft, recovers five alien bodies.
 
@@ -559,7 +558,7 @@ All right, but I assume because it was Showtime, there will not be a video casse
 No, there are plans to market it as a video cassette,
 
 [00:47:38] Art Bell:  
-but it's not out there yet.
+But it's not out there yet.
 
 [00:47:39] Kevin Randle:  
 But it's not out there yet. Absolutely correct.
@@ -624,19 +623,19 @@ All right, good enough. Back to the lines on the toll-free line. You're on the a
 Hi,
 
 [00:51:48] Art Bell:  
-yes. Yes, ma'am. Turn your radio off, please.
+Yes. Yes, ma'am. Turn your radio off, please.
 
 [00:51:50] Unknown Speaker 3:  
 Radio
 
 [00:51:51] Art Bell:  
-off. Off.
+Off. Off.
 
 [00:51:51] Caller 4 (Allison):  
 Hi,
 
 [00:51:52] Art Bell:  
-yes.
+Yes.
 
 [00:51:52] Caller 4 (Allison):  
 I had a question for Kevin Randle.
@@ -696,7 +695,7 @@ You can't you can't prosecute somebody for inventing a tale of a flying saucer i
 I see.
 
 [00:53:44] Kevin Randle:  
-And and I think it's it's sort of the same thing with with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the at the moment, is just to leave us alone. 
+And and I think it's sort of the same thing with with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the at the moment, is just to leave us alone. 
 
 There was a movie out a number of years ago where the reporter discovered a real live vampire, and he told told the vampire, "I'm going to tell the world you exist." And the vampire said to him, "Go ahead, nobody will believe you anyway." And I think that's kind of where we are in the UFO phenomenon. The government's attitude is, "Well, go ahead, nobody will believe you anyway." But eventually, we will. 
 
@@ -730,7 +729,7 @@ Our book, because we were very careful in listing the sources, footnoting everyt
 You are listening to North America
 
 [00:58:16] Kevin Randle:  
-to make money, but they had actually done a lot of research into it and come to these startling conclusions, if you will. 
+To make money, but they had actually done a lot of research into it and come to these startling conclusions, if you will. 
 
 So what we have to do is convince the media and convince the public this is an area of legitimacy. It's not the area of crackpots and drunks and and that sort of thing. And I did a radio program just last week, and someone called in with his UFO sighting. And the host said, "Well, what were you drinking?" I thought, "Well, that's that's interesting because here we have the same problem we've always had. If you see a flying saucer, you must be drinking something.
 
@@ -788,7 +787,7 @@ Hello, Steve.
 Yeah, I got two questions for you. One for your guest is why isn't there a possibility that that was a smaller craft that collided with and caused that size of debris field? And number two is on your alien photo. Have you passed it off to marine biologists? Because I believe what's your- yeah, that photo you have is of a devilfish or a- it's called a devilfish or a skate.
 
 [01:02:38] Art Bell:  
-Well, look, the photo is soon going to be available to everybody, marine biologists, you, everybody else. So until we until you see it, it's it's kind of a hard call, isn't it?
+Well, look, the photo is soon going to be available to everybody, marine biologists, you, everybody else. So until we until you see it, it's kind of a hard call, isn't it?
 
 [01:02:48] Caller 6 (Steve):  
 Well, you described, and what you described, I just thought that a seashell store up here.
@@ -838,7 +837,6 @@ Best evidence we have, again, eyewitness testimony. There's an impact site close
 
 Now, on the debris field, we don't have the range of debris you'd expect if a craft had come apart, if an airplane had come apart. You'd have a wide range of debris, but there only seems to be three or four different items that were found there.
 
-[01:06:11] Kevin Randle:  
 The wires, the fibers that were described by Bill Brazel as monofilament fishing line, that but apparently were fiber optics. Some lightweight metal that had the density of balsa wood, and this lead foil or aluminum foil type stuff that when you wadded it up it would unfold itself. 
 
 On the impact site, we've got a craft that is heel-shaped, about 25 feet long, maybe 15 to 20 feet wide, and five alien bodies.
@@ -876,7 +874,7 @@ I think that's part of it. I think part of it is the natural inertia of the gove
 I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologist, economist, theologian. What would happen if if there was a confrontation between people of Earth and an alien
 
 [01:07:53] Art Bell:  
-race?
+Race?
 
 [01:07:54] Kevin Randle:  
 Right. Not necessarily face to face, but through radio astronomy, and they determined it would be disastrous for our society. We believe that the reason it was originally classified was they didn't know what they were dealing with. There's a line in the Roswell movie that I absolutely love, where they're sitting around talking about this, and one of the generals said, "Well, the people would think that we're not in control of the skies," and the Secretary of Defense says, "And they'd be right," and so that may be part of it as well. 
@@ -1097,7 +1095,7 @@ No, we're going to have to hold it there, Kevin. We'll come back to that point. 
 Yes, I am. All right. Is there anything that I have neglected thus far to ask you about that really is important to get out? I
 
 [01:22:11] Kevin Randle:  
-think one of the things we need to look at is the emergent theory that what was found at Roswell, specifically on the Mac Brazel debris field, was nothing more extraordinary than a Project Mogul balloon. That seems to be the latest theory that surfaced in the last few weeks.
+Think one of the things we need to look at is the emergent theory that what was found at Roswell, specifically on the Mac Brazel debris field, was nothing more extraordinary than a Project Mogul balloon. That seems to be the latest theory that surfaced in the last few weeks.
 
 [01:22:28] Art Bell:  
 What is a- what is a Project Mogul balloon?
@@ -1276,7 +1274,7 @@ Well, first of all, we've already sort of done that. Clearly, stuff was missed b
 
 We performed what would be the first scientific expedition to the the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the the the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
-The one thing we have to remember is this is a working ranch. We had to dodge the cattle and the sheep that were on the ranch because it's it's a working ranch, and there's only certain times of the year we get access to the property to do so.
+The one thing we have to remember is this is a working ranch. We had to dodge the cattle and the sheep that were on the ranch because it's a working ranch, and there's only certain times of the year we get access to the property to do so.
 
 [01:36:25] Art Bell:  
 What is the attitude of the present property owner?
@@ -1471,7 +1469,7 @@ All right, thank you.
 Part one is we don't know that the entire world governments are covering it up. It may be just our government who is in possession of the information. But it's a good question. You know, is there some kind of conspiracy among the governments to keep this hushed up? Clearly,
 
 [01:48:32] Art Bell:  
-well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how how could all of these governments worldwide be covering it up?
+Well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how how could all of these governments worldwide be covering it up?
 
 [01:48:43] Kevin Randle:  
 And then the answer is the Belgians, of course, were were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at at the UFO phenomenon.
@@ -1541,7 +1539,6 @@ I always like to ask UFO investigators this, and I'm going to ask you: If if you
 [01:52:24] Kevin Randle:  
 I have my first question is, "Prove it that that going that those those events are going to happen." And my second question to them is, what happens if one lands tomorrow at the United Nations and you can no longer control the information? Isn't it better for me to provide the people with the answer that yes, one crashed in Roswell 47 years ago, that that UFOs do exist, and they sit back and they say, well, it happened 47 years ago, it hasn't affected my life. Why should I panic?
 
-[01:52:58] Kevin Randle:  
 But if one lands there tomorrow, they no longer have that cushion. Isn't it better for me to continue on with my investigation and provide that cushion rather than leaving it in the hands of somebody else that may change everything tomorrow and may cause a disaster for our civilization?
 
 [01:53:14] Art Bell:  
@@ -1593,7 +1590,7 @@ Yes. Yeah, that may explain it right there. But frankly, we don't have a good an
 All right, good. On the wildcard line, you're on the air with Kevin Randle. Good evening. Good
 
 [01:55:26] Caller 24 (Dennis):  
-evening, Art. Dennis, calling from Portland.
+Evening, Art. Dennis, calling from Portland.
 
 [01:55:28] Art Bell:  
 Hi, Dennis.
@@ -1653,7 +1650,7 @@ The information is on Dateline NBC on Tuesday. The Clementine people were on. Ye
 They have seen what? Ice
 
 [01:57:10] Caller 25 (Kim):  
-formations.
+Formations.
 
 [01:57:11] Art Bell:  
 What they're calling ice. Yes, sir. A crystalline substance.
@@ -1683,7 +1680,7 @@ It was on last
 Tuesday. Last Tuesday, they found. And I
 
 [01:57:32] Caller 25 (Kim):  
-confirm that that was on because I saw it as well. Yeah. It was fascinating.
+Confirm that that was on because I saw it as well. Yeah. It was fascinating.
 
 [01:57:36] Art Bell:  
 Well, well, well. All right, and you had a question.

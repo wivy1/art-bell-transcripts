@@ -32,7 +32,7 @@ That invader, which was called in the ancient texts by the Sumerians Nibiru, whi
 Yes.
 
 [00:03:37] Zecharia Sitchin:  
-because to that planet and whoever might be on it, one orbit is just one year, and that explains such of the problems as the so-called immortality of the gods from Greek mythology, etc.
+Because to that planet and whoever might be on it, one orbit is just one year, and that explains such of the problems as the so-called immortality of the gods from Greek mythology, etc.
 
 So that planet became a member, and according to the Sumerians, the twelfth member of the solar system because they counted the sun. They said this is the family of the sun. They included the moon as a member in its own right for reasons that are given in those ancient texts. And ten planets, the nine we know about, and one more that was member. So, though from our astronomical viewpoint, it would be the tenth planet. It is the planet which is the twelfth member.
 
@@ -82,7 +82,7 @@ That it appeared beyond almost where the Neptune is, and it was already extremel
 Yes.
 
 [00:09:00] Zecharia Sitchin:  
-because then it stands when they begin, and then material begins to evaporate, etcetera. Now, out there, it is not evaporating yet, and already it is extremely bright, tens and even hundreds of times more bright than, for example, Halley's comet was.
+Because then it stands when they begin, and then material begins to evaporate, etcetera. Now, out there, it is not evaporating yet, and already it is extremely bright, tens and even hundreds of times more bright than, for example, Halley's comet was.
 
 [00:09:22] Art Bell:  
 Yes.
@@ -108,7 +108,7 @@ and I don't think it's Nibiru because Nibiru, according to all the sources, incl
 President,
 
 [00:11:21] Zecharia Sitchin:  
-besides of Jupiter, certainly
+Besides of Jupiter, certainly
 
 [00:11:23] Art Bell:  
 Yes. [unclear: President],
@@ -333,7 +333,7 @@ And finally, why? Why would anybody keep coming and visiting our planet unless t
 And you also
 
 [00:37:35] Zecharia Sitchin:  
-why, when, from where, by whom?
+Why, when, from where, by whom?
 
 [00:37:36] Art Bell:  
 Yes, and you will also answer them. I take it and take questions. You're going to be. We've got to go. We're out of time. But you're going to be at Las Vegas Cashman Field Center Saturday, November 18th at two o'clock in the afternoon at the Whole Life Expo, correct?
@@ -345,7 +345,7 @@ Thank you for mentioning it.
 All right, and I will also give the number so people can pre-register. It's 1-800-332-0099. That's 1-800-332-0099. And we just- we did not have enough time, Doctor Sitchin. So you promise to come back,
 
 [00:38:11] Zecharia Sitchin:  
-and we'll deal with the issue of time.
+And we'll deal with the issue of time.
 
 [00:38:13] Art Bell:  
 The issue of time, Dr. Sitchin. It has been a great honor to have you on the program, and I look forward to your coming back.
@@ -357,6 +357,3 @@ Thank you very much.
 Take care, my friend. Bye bye. Dr. Zecharia Sitchin. And we got- fortunately we were able to cover a lot of things that I wanted to cover, not nearly as much as I wanted to cover, but many of the current events that I'm sure you wanted answers from Dr. Sitchin about. So there you've got it.
 
 Again, he's going to be in Las Vegas on Saturday, November 18th, and the pre-register number is 1-800-332-0099. In some markets, it's arrivederci. For the rest of you, we'll be right back.
-
-[00:39:03] Unknown Speaker 1:  
-the one who's running away.

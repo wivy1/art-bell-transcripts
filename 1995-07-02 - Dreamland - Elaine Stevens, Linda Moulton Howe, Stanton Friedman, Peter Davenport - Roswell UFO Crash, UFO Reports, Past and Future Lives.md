@@ -2,9 +2,7 @@
 **Date:** 1995-07-02 (programme date)  
 **Host:** Art Bell  
 **Guest:** Elaine Stevens  
-**Contributors:** Linda Moulton Howe (prerecorded correspondent), Stanton Friedman (prerecorded interview guest), Peter Davenport (live UFO report guest)  
 **Topics:** Roswell UFO Crash, UFO Reports, Past and Future Lives  
-**Recording date:** The selected recording contains a Mutual News bulletin likely aired July 9, 1995. Its insertion or rebroadcast history is unresolved. The recording ends before the sign-off.  
 
 [00:00:12] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
@@ -260,7 +258,7 @@ Well, thank you very much. Thank you for having me.
 Elaine, first of all, you may want to comment before we get into anything else on some of what you've heard here at the beginning of the program. We appear to be going through a real flurry of UFO activity in the country right now.
 
 [00:28:19] Elaine Stevens:  
-which is very interesting to me. A lot of the people that I have worked with in hypnosis, in either doing past life regression session with them. In one instance, I was doing what I call a hair of self session, where the person was seeking guidance from within themselves. And in many, many cases, people will spontaneously remember contact that they've had, either earlier in this life or, strangely enough, even in past lives.
+Which is very interesting to me. A lot of the people that I have worked with in hypnosis, in either doing past life regression session with them. In one instance, I was doing what I call a hair of self session, where the person was seeking guidance from within themselves. And in many, many cases, people will spontaneously remember contact that they've had, either earlier in this life or, strangely enough, even in past lives.
 
 [00:28:52] Art Bell:  
 All right. Well, I'm really curious about that. How do you bump into that? In other words, I assume that normally when you do hypnotherapy, you're doing it for rather mundane reasons, you know, to help them quit smoking or to lose weight or something like that. Happens. Right. How do you suddenly either bump into somebody's past life or, even more interestingly, some sort of contact with ETs?
@@ -340,7 +338,7 @@ They say that about ten percent of the population has the ability to achieve wha
 So, in other words, out of thirty, they find several really good,
 
 [00:34:10] Elaine Stevens:  
-really good subjects. Then that's who they do their show with.
+Really good subjects. Then that's who they do their show with.
 
 [00:34:13] Art Bell:  
 I've got you. So then, it is the people themselves that are able to go into a deeper state, rather than the ability of the hypnotherapist to take everybody to that same state.
@@ -407,7 +405,7 @@ Yes. Think of what happens to prisoners of war. Think of the, the way their mind
 Patty Hearst,
 
 [00:41:24] Elaine Stevens:  
-yeah, yeah, Patty Hearst, when when when she was held captive, I think
+Yeah, yeah, Patty Hearst, when when when she was held captive, I think
 
 [00:41:27] Art Bell:  
 They call it the Stockholm syndrome.
@@ -437,7 +435,7 @@ Okay.
 You know, I say that, I mouth that, but really, you know, I love my cigarettes. I, I really don't, and so you could hypnotize me till the cows come home,
 
 [00:43:17] Elaine Stevens:  
-and, and no change would be effected.
+And, and no change would be effected.
 
 [00:43:19] Art Bell:  
 Well, then what are you really doing? Because unless I've made up my mind that I really want to quit, when I come to you, you can't get me to quit.
@@ -452,7 +450,7 @@ I don't mean to be so rough on you here, but
 Well, no, that's okay. I worked with a woman one time, really a woman that was lying in a hospital bed, and she had had one foot amputated, and the other foot was next, and the her she was a smoker, and her physician said, "You have got to stop, right? Because that creates a problem with blood flow,
 
 [00:43:51] Art Bell:  
-right?
+Right?
 
 [00:43:51] Elaine Stevens:  
 It constricts veins."
@@ -461,13 +459,13 @@ It constricts veins."
 I know. And she
 
 [00:43:53] Elaine Stevens:  
-even with that motivation, I mean, we, we're, we're talking about a woman with one foot missing and another about to be chopped off.
+Even with that motivation, I mean, we, we're, we're talking about a woman with one foot missing and another about to be chopped off.
 
 [00:44:00] Art Bell:  
 Still, she smoked,
 
 [00:44:01] Elaine Stevens:  
-and still she smoked. I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh, I said if you would like, I would be happy to bring my equipment to the hospital."
+And still she smoked. I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh, I said if you would like, I would be happy to bring my equipment to the hospital."
 
 [00:44:23] Art Bell:  
 All right, Elaine, we'll have. We've got to hold the story right there.
@@ -540,10 +538,10 @@ And first off, our culture is frightened to death of death. We fear death as tho
 Well, it's because we think it's terminal. Another word,
 
 [00:50:40] Elaine Stevens:  
-exactly
+Exactly
 
 [00:50:41] Art Bell:  
-the great blackness.
+The great blackness.
 
 [00:50:42] Elaine Stevens:  
 The great blackness. But what I've discovered in guiding people through their own death experience in a previous lifetime is that there's always. I don't care if they die peacefully at home in their bed, surrounded by family who are there to nurture and love them through the experience, or if they die in a battlefield run through by a sword, or are trampled by wild horses, it doesn't matter how they die.
@@ -580,7 +578,7 @@ And I asked him, "What? Where's your heart? Where's your head? I feel badly that
 Yeah.
 
 [00:52:15] Elaine Stevens:  
-it's light, and then it's dark. There will be nothing."
+It's light, and then it's dark. There will be nothing."
 
 [00:52:18] Art Bell:  
 Yeah.
@@ -600,7 +598,7 @@ I know that.
 As best you know, Elaine.
 
 [00:52:51] Art Bell:  
-huh. What does happen when you die? When that final breath leaves your body?
+Huh. What does happen when you die? When that final breath leaves your body?
 
 [00:52:55] Elaine Stevens:  
 Mm
@@ -673,7 +671,7 @@ I hope out of that body. I will assume out of that body, and perhaps I would lov
 Yes,
 
 [00:56:07] Elaine Stevens:  
-and that's an incredible life-changing experience of its own. Story certainly makes you applaud science and the things we can do to help people now. The story also makes me think we must have incredible assistance from many levels that we cannot even imagine to be able to do such a thing with someone.
+And that's an incredible life-changing experience of its own. Story certainly makes you applaud science and the things we can do to help people now. The story also makes me think we must have incredible assistance from many levels that we cannot even imagine to be able to do such a thing with someone.
 
 [00:56:31] Art Bell:  
 Yes. All right. Again, you, as a practice, take people into past lives in order to help them with current lives.
@@ -688,10 +686,10 @@ You said earlier that it doesn't matter how somebody died, whether it was peacef
 Oh, no, I would say I live in Virginia City, Nevada. Ah
 
 [00:57:31] Art Bell:  
-ha
+Ha
 
 [00:57:31] Elaine Stevens:  
-ha!
+Ha!
 
 [00:57:33] Art Bell:  
 There is a famous ghost up near you.
@@ -702,7 +700,7 @@ Lots and lots of famous ghosts. I live in a house that was built in the 1800s, a
 I think that what happens at a soul level is that if there is a trauma at the time of death, or as you say, if there is a longing for a person or a place,
 
 [00:57:55] Art Bell:  
-yes,
+Yes,
 
 [00:57:56] Elaine Stevens:  
 I think that at a soul level that person is trapped at the earth plane level. One of the things that happened to me when I first began to become more intuitive-
@@ -711,10 +709,10 @@ I think that at a soul level that person is trapped at the earth plane level. On
 So, in other words, Elaine, there are exceptions to what you said earlier. Not everybody has a peaceful transition, apparently, or at least it doesn't sound like to me. If you're stuck down here with a chain rattling behind.
 
 [00:58:18] Elaine Stevens:  
-But but I think that I think that you can do work with a ghost, and you can direct them to the light, to to a higher level of consciousness,
+But I think that I think that you can do work with a ghost, and you can direct them to the light, to to a higher level of consciousness,
 
 [00:58:30] Art Bell:  
-really?
+Really?
 
 [00:58:31] Elaine Stevens:  
 Oh yes, and and a great deal of work like that is done.
@@ -739,7 +737,7 @@ But the real clue, there's another clue that's more important than historical da
 Yes.
 
 [01:00:30] Elaine Stevens:  
-when we have lived and experienced things at many levels.
+When we have lived and experienced things at many levels.
 
 [01:00:35] Art Bell:  
 Well, I guess a person would ask this about death: if it is not the end, Elaine.
@@ -786,7 +784,7 @@ Oh,
 They- which kind of frightens me. I think, did we really destroy it
 
 [01:03:47] Art Bell:  
-by 2300?
+By 2300?
 
 [01:03:49] Elaine Stevens:  
 Uh huh.
@@ -795,7 +793,7 @@ Uh huh.
 Now you say many are not on this planet,
 
 [01:03:52] Elaine Stevens:  
-but and and then the other question is, is this just a possibility that's afforded to people at that point?
+But and and then the other question is, is this just a possibility that's afforded to people at that point?
 
 [01:03:59] Art Bell:  
 I talk to people like you probably heard Gordon Michael Scallion.
@@ -858,7 +856,7 @@ Okay, but but but at 2300, you see a very controlled life, but you you do see a 
 Yes,
 
 [01:07:14] Art Bell:  
-with with more of them gone than here.
+With with more of them gone than here.
 
 [01:07:19] Elaine Stevens:  
 It's hard to tell sometimes exactly where they are. The technology is so incredibly advanced. The capabilities, you know, that have been developed are so advanced, and some of them are here. It's very, very different than what we can even conceive of now.
@@ -922,7 +920,7 @@ And traum- very traumatic, and it's somehow affecting me in this life. When you 
 What happens is, I, number one, can't make you relive it. You will only relive or remember
 
 [01:11:56] Art Bell:  
-what I want to.
+What I want to.
 
 [01:11:57] Elaine Stevens:  
 Yeah, what what you can handle.
@@ -934,7 +932,7 @@ All right, how will that help me?
 It'll help you because knowledge is always power. And once you have that memory at a conscious level, it's only what we don't know of that controls us with fear. But once something is conscious, the fear is diffused, and somehow magically - and I wish I could tell you exactly how it works - but I can assure you that once you have the memory at a conscious level,
 
 [01:12:23] Art Bell:  
-you can deal with it.
+You can deal with it.
 
 [01:12:24] Elaine Stevens:  
 Is gone.
@@ -943,10 +941,10 @@ Is gone.
 You can suddenly deal with it. No, that suddenly
 
 [01:12:26] Elaine Stevens:  
-deal
+Deal
 
 [01:12:27] Art Bell:  
-with that does make sense.
+With that does make sense.
 
 [01:12:28] Elaine Stevens:  
 Yeah.
@@ -979,7 +977,7 @@ Psychic, yes, it is.
 So,
 
 [01:13:06] Elaine Stevens:  
-but I have never been able to allow or encourage someone to levitate, and that would really be fun.
+But I have never been able to allow or encourage someone to levitate, and that would really be fun.
 
 [01:13:15] Art Bell:  
 Ah, it sure would, caller. Thank you. That was a very, very good question, and and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These, these kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
@@ -990,7 +988,7 @@ In other words, in other words, are they coming or going?
 Oh, I think they're coming. We live in a very technologically oriented world, and we have removed ourselves from that aspect of our being. And with awareness and consciousness, we can remember. That's another gift of remembering a past life, is you can remember skills and abilities. Yeah,
 
 [01:14:20] Art Bell:  
-but why? It seems to me we're we're masking them. You mentioned your computer.
+But why? It seems to me we're we're masking them. You mentioned your computer.
 
 [01:14:24] Elaine Stevens:  
 Oh, we do.
@@ -1097,7 +1095,7 @@ Yes, there is a process involved. It seems from many of the sessions I've done t
 Yes,
 
 [01:23:42] Elaine Stevens:  
-and the lessons that need to be learned are discussed, and the person chooses the group of people they will have as family, as friends, people who will affect them deeply, and they put themselves back into a situation where all of that is possible.
+And the lessons that need to be learned are discussed, and the person chooses the group of people they will have as family, as friends, people who will affect them deeply, and they put themselves back into a situation where all of that is possible.
 
 [01:24:00] Art Bell:  
 All right, now I'm going to get you into trouble. I'm sure.
@@ -1123,7 +1121,6 @@ All right, back to the phones. East of the Rockies, you're on the air with Elain
 [01:24:48] Caller 3:  
 Yes, hello.
 
-[01:24:48] Caller 3:  
 I'm calling from Austin, Texas.
 
 [01:24:50] Art Bell:  
@@ -1139,7 +1136,7 @@ To a form of perfection or godliness or whatever.
 Well,
 
 [01:25:16] Elaine Stevens:  
-this is a schoolhouse. I kind of view these lives that we live as an opportunity to learn. It's a schoolhouse.
+This is a schoolhouse. I kind of view these lives that we live as an opportunity to learn. It's a schoolhouse.
 
 [01:25:24] Art Bell:  
 It's a schoolhouse. Toward the eventual goal of perfection. Yes. All right. Now, now his first question.
@@ -1181,13 +1178,13 @@ Okay, thank you.
 All right, it is an answer. In other words, we don't know the composition. There are a lot of people, Elaine, who believe that the world has had at various times civilizations on it, been populated to the degree we are now, or even to a greater degree, and they have literally disappeared.
 
 [01:26:56] Elaine Stevens:  
-vanished. Exactly,
+Vanished. Exactly,
 
 [01:26:57] Art Bell:  
-vanished. So you think that could be
+Vanished. So you think that could be
 
 [01:27:00] Elaine Stevens:  
-That it makes more sense to me than anything else. But obviously, we have no way of proving that. It's it's one more interesting theory.
+That it makes more sense to me than anything else. But obviously, we have no way of proving that. It's one more interesting theory.
 
 [01:27:09] Art Bell:  
 West of the Rockies. Hi, you're on the air with Elaine Stevens.
@@ -1225,7 +1222,7 @@ And then, when we live the present, the conscious, we are in turmoil and do not 
 Well, we could do that over the air. We could do that without the court reporter, perhaps.
 
 [01:28:29] Caller 4:  
-right. Well, anyway, does all this take this lightly?
+Right. Well, anyway, does all this take this lightly?
 
 [01:28:33] Art Bell:  
 I understand. Does this come, sir? Does this come to a point? Do you have a question for her?
@@ -1234,7 +1231,7 @@ I understand. Does this come, sir? Does this come to a point? Do you have a ques
 What does she feel about the idea of, like I said, the the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. We like so we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
 
 [01:29:03] Art Bell:  
-Well, if you can't put it together, then then we're having a hard time getting it. I'm I'm not clear on the question. Are you Elaine?
+Well, if you can't put it together, then then we're having a hard time getting it. I'm not clear on the question. Are you Elaine?
 
 [01:29:08] Elaine Stevens:  
 No, I'm not yet.
@@ -1245,7 +1242,6 @@ I said this is a little more involved than just a three-minute over-the-air.
 [01:29:15] Art Bell:  
 All right.
 
-[01:29:15] Art Bell:  
 I'll tell you what. Do this, Elaine. He needs to write you a letter or get his thoughts together. Talk to you in some other way. Now, obviously, you've got a book, “Whispers of the Mind.” That's a great title, by the way.
 
 [01:29:33] Elaine Stevens:  
@@ -1264,7 +1260,7 @@ You conjured very well.
 Thank you.
 
 [01:29:58] Art Bell:  
-All right, I'm I'm writing a book myself, and I'm trying to think of a title, and it's no easy job.
+All right, I'm writing a book myself, and I'm trying to think of a title, and it's no easy job.
 
 [01:30:02] Elaine Stevens:  
 No, it's not.
@@ -1285,19 +1281,19 @@ I'm sorry.
 I'm going to let you give out your phone number, but I want you to be aware that you're giving this number to a lot of people, so won't
 
 [01:30:48] Elaine Stevens:  
-that be fun?
+That be fun?
 
 [01:30:49] Art Bell:  
 Go right ahead. The phone number is
 
 [01:30:53] Elaine Stevens:  
-area code seven zero two.
+Area code seven zero two.
 
 [01:30:55] Art Bell:  
 Yes.
 
 [01:30:56] Elaine Stevens:  
-three two two.
+Three two two.
 
 [01:30:57] Art Bell:  
 Uh-huh.
@@ -1393,7 +1389,7 @@ Yeah, I bet. Most of us on the planet lead fairly mundane lives. I mean, very fe
 Thank God.
 
 [01:34:06] Art Bell:  
-or President Clinton. Maybe we just learned about your politics. I didn't hear no God after that. Or, for that matter, any other.
+Or President Clinton. Maybe we just learned about your politics. I didn't hear no God after that. Or, for that matter, any other.
 
 [01:34:15] Elaine Stevens:  
 I thought I better shut up.
@@ -1420,7 +1416,7 @@ And some of us love to have those egos fed, spoon-fed, minute by minute. And if 
 Yes.
 
 [01:35:18] Elaine Stevens:  
-we're very happy to pay them a lot of money to hear that.
+We're very happy to pay them a lot of money to hear that.
 
 [01:35:20] Art Bell:  
 That's right. We just soak that right up. All right, Elaine, that's a good answer to the question. Stay right where you are. We'll be right back. Elaine Stevens is my guest. 
@@ -1535,10 +1531,10 @@ The G. Gordon Liddy Show, only on Talk One Hundred and Two.
 The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the
 
 [01:43:14] Unknown Speaker 6:  
-call,
+Call,
 
 [01:43:16] Ross Mitchell:  
-we continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
+We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [01:43:26] Art Bell:  
 We do, and the let's see. I guess the only number I need to get out again is our East of the Rockies number. It's not normally on the tapes for Dreamland. If you're East of the Rockies, it's 1-800-825-5033, 1-800-825-5033. Our bulletin board service, open 24 hours a day, 24 hours a day, is area code 702-727-1709, 702-727-1709. 
@@ -1564,7 +1560,7 @@ Of course, of course.
 Well,
 
 [01:47:19] Elaine Stevens:  
-with intelligent life, I presume he means from other planetary systems.
+With intelligent life, I presume he means from other planetary systems.
 
 [01:47:24] Art Bell:  
 I certainly presume that. Yes.
@@ -1587,7 +1583,7 @@ And in this lifetime, he was directed at a subconscious level to do a sculpture 
 Well, so when you said, "Of course," what you really meant is we've been in contact for a long time,
 
 [01:48:41] Elaine Stevens:  
-forever. Yeah.
+Forever. Yeah.
 
 [01:48:42] Art Bell:  
 All right, dear Art. This is from Wally in Albuquerque. Please ask Elaine, and and I'm going to try again on this one too. Why it is that by and large we don't have any memories of past lives in our conscious minds? We hear talk of reincarnating because we need more experience in one realm or another. Who says we need more experience in one area or another? And if we don't consciously remember past lives, how do we know what we're supposed to be working on? 
@@ -1607,7 +1603,7 @@ You know, you said it can't be like throwing a switch off. You know, you die, bo
 Well,
 
 [01:50:28] Art Bell:  
-which is it?
+Which is it?
 
 [01:50:29] Elaine Stevens:  
 Tough one, tough one, pushing me to the wall.
@@ -1622,7 +1618,7 @@ Okay, I think that consciousness can mean many things, and I, I have consciousne
 I know, but you've dug them out
 
 [01:50:50] Elaine Stevens:  
-exactly, and I've done so because because it's helpful to me in the present.
+Exactly, and I've done so because it's helpful to me in the present.
 
 [01:50:56] Art Bell:  
 Well, all right. Is, would you advise the average person who's having an average life and they're okay, you know, no horrible habits or anything, nothing really wrong? Is there any reason for them to go rummaging back into past lives?
@@ -1656,13 +1652,13 @@ I don't get it either.
 Meaning that that if things from the very first, if if we descended from one being,
 
 [01:53:01] Elaine Stevens:  
-oh,
+Oh,
 
 [01:53:01] Art Bell:  
-oh, I see,
+Oh, I see,
 
 [01:53:03] Caller 7 (Bob):  
-and we're that is passed down and passed down.
+And we're that is passed down and passed down.
 
 [01:53:05] Art Bell:  
 In other words, like a giant tree.
@@ -1686,10 +1682,10 @@ Sure.
 And if we will just remember that knowledge erases fear, how could our mind? If you broke your arm a month ago,
 
 [01:54:09] Art Bell:  
-yes,
+Yes,
 
 [01:54:10] Elaine Stevens:  
-you would not be able to recreate with your mind the pain from that that you experienced at the moment of the break.
+You would not be able to recreate with your mind the pain from that that you experienced at the moment of the break.
 
 [01:54:17] Art Bell:  
 That's. I did break my arms.
@@ -1698,7 +1694,7 @@ That's. I did break my arms.
 Oh dear!
 
 [01:54:23] Art Bell:  
-many years ago, but but you really are correct. I remember, of course, the occasion and the pain, but I cannot.
+Many years ago, but but you really are correct. I remember, of course, the occasion and the pain, but I cannot.
 
 [01:54:30] Elaine Stevens:  
 You can't recreate it.
@@ -1707,7 +1703,7 @@ You can't recreate it.
 No, that's true. That's true
 
 [01:54:33] Elaine Stevens:  
-because your mind is designed to protect you. And and and the same thing holds true. I can't go rummaging in your mind, nor can you, and discover things that would be hurtful to you now. Your mind is designed. It is. It is designed by something far beyond what we can even conceive of to protect us and to support us and to help us. 
+Because your mind is designed to protect you. And and and the same thing holds true. I can't go rummaging in your mind, nor can you, and discover things that would be hurtful to you now. Your mind is designed. It is. It is designed by something far beyond what we can even conceive of to protect us and to support us and to help us. 
 
 And the minute we set up this, oh, what if I remember I'm Attila the Hun? Or what if I remember these horrible things?
 
@@ -1736,7 +1732,7 @@ What about heal and cleanse?
 What about if you? Yeah.
 
 [01:55:58] Elaine Stevens:  
-kill you
+Kill you
 
 [01:55:58] Art Bell:  
 What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the the big arm came down about two inches above my, my elbow and broke my arm, but good. Compound fracture.
@@ -1787,10 +1783,10 @@ Okay. Good.
 And I'm curious. Spend
 
 [01:56:54] Elaine Stevens:  
-your time
+Your time
 
 [01:56:54] Caller 8 (Bonnie):  
-as to how unusual that is. Is there like a percentage of people that you have worked with that that have have experienced that?
+As to how unusual that is. Is there like a percentage of people that you have worked with that that have have experienced that?
 
 [01:57:04] Elaine Stevens:  
 It's very unusual, Bonnie, because what happens is we connect to the past life generally at a in an emotional level, as opposed to as I said, a historical data level.
@@ -1804,7 +1800,7 @@ Yeah, I had to try that much of one study. Sure, it was for real.
 Yeah,
 
 [01:57:51] Caller 8 (Bonnie):  
-and I was able to verify this one. But I had one more quick question. I am one of those people that can be dropped down into the subnambulistic state.
+And I was able to verify this one. But I had one more quick question. I am one of those people that can be dropped down into the subnambulistic state.
 
 [01:58:01] Elaine Stevens:  
 Uh huh.
@@ -1852,7 +1848,7 @@ And then, as he got involved emotionally in what was happening again, he would b
 See, I consider that to be you could do enough research to know that person couldn't speak German. And I'm telling you, if I suddenly started hearing German, the hairs on the back of my neck would go. They
 
 [01:59:09] Elaine Stevens:  
-did. They did. The hairs on the back of my neck stood straight out.
+Did. They did. The hairs on the back of my neck stood straight out.
 
 [01:59:13] Art Bell:  
 All right, east of the Rockies, you're on the air with Elaine Stevens. Hi. Hi. I can barely hear you.
@@ -1870,7 +1866,7 @@ Oklahoma.
 Oklahoma. Okay. What's your question,
 
 [01:59:24] Unknown Speaker 8:  
-huh?
+Huh?
 
 [01:59:24] Caller 9:  
 What is your guest? What are his beliefs about abortion?

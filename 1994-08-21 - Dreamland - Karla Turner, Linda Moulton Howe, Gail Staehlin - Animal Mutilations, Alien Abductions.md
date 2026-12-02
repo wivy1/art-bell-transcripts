@@ -2,7 +2,6 @@
 **Date:** 1994-08-21  
 **Host:** Art Bell  
 **Guest:** Karla Turner  
-**Contributors:** Linda Moulton Howe (field correspondent), Gail Staehlin (recorded interviewee)  
 **Topics:** Animal Mutilations, Alien Abductions  
 
 [00:00:15] Unknown Speaker 1:  
@@ -209,7 +208,7 @@ So my address- it's Linda Moulton Howe, and it's Post Office Box 538 in Huntingd
 All right. All right. Well, I hope that if anybody has anything, they'll whip it right off to you. And I've got a couple of things headed your way as well, Linda. All right,
 
 [00:11:16] Linda Moulton Howe:  
-and I am trying to make sure that we're covering a lot of waterfronts. I had mentioned last week about Jupiter, and I do intend to do an update. In fact, there was a meeting in Europe this week with one of the scientists from MIT that I'll be interviewing, and I, I wanted to keep up with the current headlines now, and since they haven't finished this meeting, I think that by next Sunday we should have an even better overview.
+And I am trying to make sure that we're covering a lot of waterfronts. I had mentioned last week about Jupiter, and I do intend to do an update. In fact, there was a meeting in Europe this week with one of the scientists from MIT that I'll be interviewing, and I, I wanted to keep up with the current headlines now, and since they haven't finished this meeting, I think that by next Sunday we should have an even better overview.
 
 And I'll still keep trying to update on what happens in northern New Mexico, crop circles, and all these other subjects.
 
@@ -411,7 +410,7 @@ But one thing we have- whatever one's approach may have been to this phenomenon 
 How long do you think we have been visited on this earth?
 
 [00:30:49] Karla Turner:  
-Well, you had. I can give you a personal opinion. I can't give you a statement based on data. Personally, I I think it may well have been for centuries, if not more than that.
+Well, you had. I can give you a personal opinion. I can't give you a statement based on data. Personally, I think it may well have been for centuries, if not more than that.
 
 [00:31:02] Art Bell:  
 Uh-huh.
@@ -819,7 +818,7 @@ Going back to what we were talking about even earlier, if these interloping farm
 I'm afraid I do. All right,
 
 [01:01:38] Karla Turner:  
-and then this being what they propose to do, the, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
+And then this being what they propose to do, the, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
 
 And if that were the case, and you knew that your cows were waking up in this manner, wouldn't it be one of the things you would want them to very much believe? Something you would want to instill in them very deeply to de-emphasize the value of their physical nature and physical existence. Wouldn't, if this is a product you are using in some way, wouldn't you want it to not have placing, be placing a great emphasis on its physical nature?
 
@@ -1029,7 +1028,7 @@ Well, I have very, very close friends, and myself, I have telepathic abilities, 
 All right, I- I do agree, but Dr. Turner, I- I've got to admit I'm one of the ones not very comfortable with the way you're laying it out. I- I don't know why. It's just- it kind of puts me on edge. I guess- I guess I-
 
 [01:14:51] Karla Turner:  
-wish I could give you a beautiful picture. I just don't have one.
+Wish I could give you a beautiful picture. I just don't have one.
 
 [01:14:54] Art Bell:  
 Oh no, I'm not asking you to do that. I'm- I'm- I'm just saying that my reaction to it, and I deal with this material all the time. My reaction is kind of an uncomfortable one.
@@ -1041,7 +1040,7 @@ In what sense, are?
 I guess in there- in- in the way you're describing what you think their intentions toward us may be. It's-
 
 [01:15:13] Karla Turner:  
-you're uncomfortable in that it doesn't fit what you know. Are it's uncomfortable because it would imply something you wouldn't like. I don't understand. That's what I was.
+You're uncomfortable in that it doesn't fit what you know. Are it's uncomfortable because it would imply something you wouldn't like. I don't understand. That's what I was.
 
 [01:15:21] Art Bell:  
 Yeah, I guess it would imply something that I wouldn't like. That I- that I'm just not comfortable with. That we are to them perhaps as cows are to us.
@@ -1080,10 +1079,10 @@ I see people waking up to some of the illusions while they're still in the exper
 Now, if we suddenly develop the the for instance, the visual ability to see the ultraviolet and the infrared spectrum with our own eyes,
 
 [01:17:44] Art Bell:  
-yeah,
+Yeah,
 
 [01:17:45] Karla Turner:  
-you know that would be a change. That would be a transitional, a new phase or a new a new level of our perceptive ability. That's what I'm talking about.
+You know that would be a change. That would be a transitional, a new phase or a new a new level of our perceptive ability. That's what I'm talking about.
 
 [01:17:53] Art Bell:  
 All right, all right. Back to the phones. A lot of people want to talk to you on the wild card line. You're on the air with Dr. Turner. Where are you calling from, please?
@@ -1098,7 +1097,7 @@ Okay.
 Doctor Turner, yes, I have had an experience, like when your husband said that he was driving in the car, and with his parents or something, with his
 
 [01:18:12] Karla Turner:  
-father.
+Father.
 
 [01:18:13] Caller 5:  
 Yeah, and I, I don't know how to describe it, but I've had a really similar experience, right down to the scar on the back of my leg. Mm. And I was wondering, aside from insatiable curiosity, is there more, like altruistic reason you can give me for pursuing something like this, and what I should do?
@@ -1126,7 +1125,7 @@ The second thing is that if we are truly going through this transitional process
 Yeah,
 
 [01:19:36] Karla Turner:  
-well, that's very important. But if you're not being pushed, if you're not being stressed, I don't see what purpose will serve by doing this. You will change your life so dramatically with this knowledge if you uncovering that. I sleep a lot better. Right, and you can never you can never forget it once you have uncovered it.
+Well, that's very important. But if you're not being pushed, if you're not being stressed, I don't see what purpose will serve by doing this. You will change your life so dramatically with this knowledge if you uncovering that. I sleep a lot better. Right, and you can never you can never forget it once you have uncovered it.
 
 So if you're not prepared for a real alteration in in your life, I don't see why you would want to pursue it.
 
@@ -1140,10 +1139,7 @@ I won't say damaging, but I think frustrating. As far as being, she said, Now, i
 Well, I'm remembering Close Encounters of the Third Kind when it began make mounds of potatoes and became obsessed with it. Then
 
 [01:20:30] Karla Turner:  
-you
-
-[01:20:30] Karla Turner:  
-really don't have a choice. That's what I was telling her. If it, if it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
+You really don't have a choice. That's what I was telling her. If it, if it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
 
 [01:20:53] Art Bell:  
 All right, Doctor Turner, stand by. We'll come back to you. Break time. You're listening to Dreamland, kind of a disturbing one on the CBC Radio Network.
@@ -1195,10 +1191,10 @@ Perhaps the examination would possibly lead to an employment of some type.
 Well,
 
 [01:23:42] Caller 6 (Dee):  
-that
+That
 
 [01:23:42] Karla Turner:  
-it was just an extraordinarily strange situation of three women abducted: two were examined, and one went to work.
+It was just an extraordinarily strange situation of three women abducted: two were examined, and one went to work.
 
 [01:23:48] Art Bell:  
 All right, thank you, ma'am. Doctor Turner, stay good and close to your telephone for us.
@@ -1269,10 +1265,10 @@ So there's no, there's no sense of what they're trying to achieve with that kind
 Well, I can see a number of reasons they might want to, but again, we're theorizing: to bond us in a certain subordinate position, to convince us on some level that this a benevolent interference, to elicit more cooperation from us. If you're bonded by sharing offspring, that's a pretty close bond. It
 
 [01:27:08] Art Bell:  
-sure
+Sure
 
 [01:27:09] Karla Turner:  
-is. You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the in the setup from their point of view.
+Is. You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the in the setup from their point of view.
 
 [01:27:19] Art Bell:  
 All right, on the wild card line, you're on the air with Dr. Turner. Good evening.
@@ -1324,7 +1320,7 @@ I agree with you entirely. There are two things going on in the abduction field 
 However, I would point this out also: it is the minority, as far as I can tell, of abductees who actually need medically trained mental health professionals to assist them in coping. Most of us have had this since our early childhood. We have already found coping mechanisms, or we wouldn't have reached adulthood. Saneless. It is the minority, or it is at very temporary times, that people go through so much stress or so much discomfort that they need professional help. For the most part, we cope very well. Thank
 
 [01:31:17] Art Bell:  
-you. It's funny. I'm trying to analyze my own feelings, Doctor Turner, about why this, the scenario, I guess, the way you've laid it out, disturbs me so. And he was talking about fear. I guess a little bit of this to me, if this is true, I feel a little bit of that fear.
+You. It's funny. I'm trying to analyze my own feelings, Doctor Turner, about why this, the scenario, I guess, the way you've laid it out, disturbs me so. And he was talking about fear. I guess a little bit of this to me, if this is true, I feel a little bit of that fear.
 
 [01:31:38] Karla Turner:  
 I understand. I have felt it myself, and I don't know anyone involved in this, even if they think it's the most wonderful thing that happened, has not felt some fear at some point. All I can say is that fear does you no good. You have to get it out of your system. The sooner, the better. Fear impedes you from having the ability to assess things in a rational manner on an intuitive manner.
@@ -1472,10 +1468,10 @@ Yes, sir.
 I know a lot about the subject of UFOs, and I know quite a bit. I can tell you this. I think the only way that we'll be able to find out about what is really going on is we change our concept, as regards the world of our environment. You know, a fundamental change in the way we see things. And I also wanted to add that I'm sure your guest probably knows about this that certain mushrooms that contain psilocybin can also create - I don't know if you call it a- I guess you would call it a hallucination. The same sort of
 
 [01:42:25] Art Bell:  
-altered state
+Altered state
 
 [01:42:27] Caller 13:  
-that UFOs produce.
+That UFOs produce.
 
 [01:42:28] Art Bell:  
 Yes. All right. Some sort of altered state, Doctor.
@@ -1567,7 +1563,7 @@ And that was in regards to the angels part. I'd done a little bit of research my
 Well, and by the literal definition of the term, it's messenger. So an angel or a demon is if someone perceives that they're getting some message from something or somebody,
 
 [01:48:44] Karla Turner:  
-right?
+Right?
 
 [01:48:44] Caller 16:  
 Based on their own perspective, if they have a positive or a negative reaction to it, that will become an angel or a demon. I think that yeah. If you remember, was that I can remember a couple instances, but not nothing specific. But it was like they telepathically communicated to whoever they were speaking to, and one of the first comments that was communicated was "Fear not" type of a thing, like "Don't stress out over the situation and just kind of go with whatever's happening," you know.
@@ -1622,7 +1618,7 @@ All right, on the wild card line, you're on the air with Doctor Turner. Good eve
 Hi, Art. This is Jim and Chico from the Cape. Hi
 
 [01:52:59] Art Bell:  
-there.
+There.
 
 [01:53:00] Caller 17 (Jim):  
 I had an off the wall question. Has the guest ever looked into whether the abductions are with people that are like healthy genetically, like have no health problems in their family and so forth, or does it matter?

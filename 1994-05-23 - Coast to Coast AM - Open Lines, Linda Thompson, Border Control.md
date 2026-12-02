@@ -74,7 +74,7 @@ Would you support a movement like that here?
 Well, there's you know benefits and risks with anything. It's a double-edged sword with any kind of technology, and I think that's what we'll be facing with issuing a national ID card. Is that there would be the benefit?
 
 [00:05:50] Art Bell:  
-Well, I already got that, sir. I'm I'm asking you my question. Answer that. Would you support throwing anybody who is not a citizen out?
+Well, I already got that, sir. I'm asking you my question. Answer that. Would you support throwing anybody who is not a citizen out?
 
 [00:05:56] Caller 1:  
 I would support that in the sense that we are subsidizing a lot of people who are getting benefits that other people are bearing the burden of that.
@@ -122,7 +122,7 @@ It's Leonard in South Dakota.
 Right. Your question about a peaceful march on Washington
 
 [00:08:04] Art Bell:  
-wasn't my question, Leonard.
+Wasn't my question, Leonard.
 
 [00:08:06] Caller 3 (Leonard):  
 Well, somebody's.
@@ -307,7 +307,7 @@ Oh, they are.
 Yeah, you've got a really tough line to follow with one guy we lost from seven to eleven, but he supported Linda Thompson, and so did another real late night one. And they were
 
 [00:13:15] Art Bell:  
-they were supporting an armed march on Washington to capture congressmen and hang them.
+They were supporting an armed march on Washington to capture congressmen and hang them.
 
 [00:13:21] Caller 5:  
 Well, I don't believe that they believe that she was really serious about the lamp posts and whatnot. But onward and upward, I'd really like to see people support her on this march without the guns. I never agreed with going.
@@ -484,7 +484,7 @@ No, we don't.
 I think so. No,
 
 [00:24:05] Art Bell:  
-no, we don't, sir. The tree, no, no, sir. The tree is our Constitution.
+No, we don't, sir. The tree, no, no, sir. The tree is our Constitution.
 
 [00:24:09] Caller 7 (Bob):  
 I agree. Okay, I'm talking about the government.
@@ -502,7 +502,7 @@ Through what?
 Okay, sir, sir,
 
 [00:24:34] Art Bell:  
-sir. Through what means?
+Sir. Through what means?
 
 [00:24:36] Caller 7 (Bob):  
 Through the means of getting, you get 38 states to pass a resolution. 25 states have initiative measures whereby they can pass by getting things onto the ballot just by signatures.
@@ -511,7 +511,7 @@ Through the means of getting, you get 38 states to pass a resolution. 25 states 
 Yes,
 
 [00:24:53] Caller 7 (Bob):  
-they can get the resolution enacted for that state.
+They can get the resolution enacted for that state.
 
 [00:24:57] Art Bell:  
 Are you? Are you? Listen, sir. Are you talking about the ultimatum resolution?
@@ -636,7 +636,7 @@ Yeah, we will. But you know, I mean, at what point are we going to decide that t
 I think it's interesting. Art, have you noticed? It seems to be women that are more behind Linda than men. I don't know what that means, but it's
 
 [00:30:53] Art Bell:  
-an interesting observation. Yes.
+An interesting observation. Yes.
 
 [00:30:56] Caller 9 (Denise):  
 Yeah. Well, I have noticed that, and I don't know. I mean, the New World Order is in our front yard, and at what point do we say, " Okay, it's time to take up arms"?
@@ -964,7 +964,7 @@ Art Bell. Yes. Hi. What time is it there?
 What time is it here? It's ten after one in the morning on the West Coast.
 
 [00:44:21] Caller 14:  
-Okay, I'm listening to you on like three different channels and it's it's delayed. I'm really surprised I got in.
+Okay, I'm listening to you on like three different channels and it's delayed. I'm really surprised I got in.
 
 [00:44:27] Art Bell:  
 Where are you?
@@ -1050,7 +1050,7 @@ Without a warrant for your arrest or without due process of law.
 Yes,
 
 [00:50:02] Caller 15 (Tony):  
-right.
+Right.
 
 [00:50:03] Art Bell:  
 Precisely. They get up to the edge of it with the knock and talk, but again, it's not strictly unconstitutional. They're up to the edge on everything. If they walk over, it's a different story.
@@ -1119,7 +1119,7 @@ Well, I don't think so. Not that I know of.
 I don't know. It just seems like
 
 [00:52:10] Art Bell:  
-second. All right, listen on the air, please. Secondhand smoking, secondhand smoke is a very important issue because only with secondhand smoke can they pass the kind of restrictive smoking legislation that they're now passing. Only with the issue of secondhand smoke, and this is what the tobacco companies wisely have decided to attack. Now you may choose not to believe it, but the tobacco companies are releasing studies Reynolds just did, showing that if you live with somebody who is a smoker and you are not, you take in through secondhand smoke the equivalent of a cigarette or a cigarette and a half in a month. In one month, and I say again, to put it in perspective, imagine this: to live in Los Angeles every day and breathe the air is equivalent to a pack or two of cigarettes per day. So what are they doing with secondhand smoke? They're using it as a way to launch restrictive legislation against smoking. Period.
+Second. All right, listen on the air, please. Secondhand smoking, secondhand smoke is a very important issue because only with secondhand smoke can they pass the kind of restrictive smoking legislation that they're now passing. Only with the issue of secondhand smoke, and this is what the tobacco companies wisely have decided to attack. Now you may choose not to believe it, but the tobacco companies are releasing studies Reynolds just did, showing that if you live with somebody who is a smoker and you are not, you take in through secondhand smoke the equivalent of a cigarette or a cigarette and a half in a month. In one month, and I say again, to put it in perspective, imagine this: to live in Los Angeles every day and breathe the air is equivalent to a pack or two of cigarettes per day. So what are they doing with secondhand smoke? They're using it as a way to launch restrictive legislation against smoking. Period.
 
 Because of his campaign promise to cut the budget, remember the budget deficit. Ronald Reagan formed the Grace Commission back in the early 1980s. The commission's task was to uncover government waste at every level to report back to the president and Congress on how to cut spending. Well, they did that. The Grace Commission discovered that taxpayers' money was going for everything from $436 hammers to funding a study to find out the average length of airline stewardesses' noses. Why would they want to know the average length of an airline stewardess's nose?
 
@@ -1198,7 +1198,7 @@ Well, I don't know because how can military people kill vets, their own vets?
 Well, I think
 
 [00:55:45] Caller 17:  
-how old were one vet?
+How old were one vet?
 
 [00:55:46] Art Bell:  
 I think that it would be very difficult, and for that matter, if Linda marching Linda Thompson goes marching off as to war with a bunch of women and maybe even children, it's also going to be very damn difficult, and it's going to be a tragedy.
@@ -1210,7 +1210,7 @@ Well, I want to alert you to one other thing here. Here it says that whenever an
 Yes, oh yes, and
 
 [00:56:13] Caller 17:  
-institute a new government.
+Institute a new government.
 
 [00:56:14] Art Bell:  
 Mm-hmm.
@@ -1234,7 +1234,7 @@ This is out of the Declaration.
 Oh, forget. You tell me. What is the absolute despotism you're talking about? No, don't laugh.
 
 [00:56:44] Caller 17:  
-Well, well, it's it's it's.
+Well, well, it's it's.
 
 [00:56:47] Art Bell:  
 It's what?
@@ -1294,7 +1294,7 @@ Well, they've been seen. We had a couple of days ago. There were there was betwe
 Well, they come through here all the time. U.S. Army usually or
 
 [00:58:31] Caller 18 (Kamala):  
-well, these have got UN right on them.
+Well, these have got UN right on them.
 
 [00:58:33] Art Bell:  
 UN on them, huh? Where do you think these tanks are going?
@@ -1387,7 +1387,7 @@ I have never seen such a disaster in my life for the United States because they 
 Of course,
 
 [01:03:48] Caller 19:  
-of course they will, and they can build anything they want in Brazil.
+Of course they will, and they can build anything they want in Brazil.
 
 [01:03:50] Art Bell:  
 No, of course.
@@ -1533,7 +1533,7 @@ Well, you haven't answered my question. My first question, which is, does an abs
 Well, you have a right to a trial by jury,
 
 [01:09:25] Caller 20:  
-and that's what the king didn't give the colonists, and that's why they abolished that government.
+And that's what the king didn't give the colonists, and that's why they abolished that government.
 
 [01:09:30] Art Bell:  
 All right, now I'll try again. Do you pay taxes?
@@ -1586,10 +1586,10 @@ Are you talking about the Kentucky farmers that are growing marijuana?
 No,
 
 [01:11:57] Art Bell:  
-no
+No
 
 [01:11:58] Caller 21:  
-tobacco.
+Tobacco.
 
 [01:11:59] Art Bell:  
 That's mostly in the Carolinas, and I guess some in Kentucky.
@@ -1604,7 +1604,7 @@ Oh, I see. I see.
 Yeah,
 
 [01:12:06] Art Bell:  
-and they were talking about smoking.
+And they were talking about smoking.
 
 [01:12:07] Caller 21:  
 Well, no, they were showing. Well, on Nightline, right?
@@ -1616,13 +1616,13 @@ Yeah.
 It was showing Kentucky farmers. I don't know what part Kentucky. It was showing, and they said they can't grow anything else, and
 
 [01:12:22] Art Bell:  
-other than tobacco, you mean?
+Other than tobacco, you mean?
 
 [01:12:24] Caller 21:  
 Right. And you know the the this these environments these
 
 [01:12:29] Art Bell:  
-environmentalists Is that what you're saying environmentalists?
+Environmentalists Is that what you're saying environmentalists?
 
 [01:12:32] Caller 21:  
 Yeah. Yeah.
@@ -1762,7 +1762,7 @@ I mean, like, why do we need to know the average length of an airline stewardess
 Well,
 
 [01:17:20] Art Bell:  
-if it was legs they were doing, that'd be a different story. But noses.
+If it was legs they were doing, that'd be a different story. But noses.
 
 [01:17:24] Caller 24 (Greg):  
 Guys on the thing looking at him or something. I don't know. Anyway, I'm only 19 years old, and I've got some problems with getting money for going to college.
@@ -1822,7 +1822,7 @@ It's because you don't have a job.
 Anyway,
 
 [01:18:28] Art Bell:  
-banks hate people who don't have jobs.
+Banks hate people who don't have jobs.
 
 [01:18:31] Caller 24 (Greg):  
 Well, that's another thing.
@@ -1857,7 +1857,7 @@ And I heard something about the Clementine.
 Yes,
 
 [01:19:32] Caller 25 (Mike):  
-being something's gone wrong with it or something.
+Being something's gone wrong with it or something.
 
 [01:19:34] Art Bell:  
 That is correct.
@@ -1998,7 +1998,7 @@ All right. Well, what is it tonight?
 Well, see, some people might have interpreted that I was drilling Charlie. You know,
 
 [01:24:33] Art Bell:  
-drilling him.
+Drilling him.
 
 [01:24:34] Caller 27 (Jeremiah):  
 Yeah.
@@ -2404,123 +2404,123 @@ No, me too. Listen, I've got to run. Thank you very much for the call. We're goi
 [01:41:54] Art Bell:  
 On the or on the toll free line, rather, you're on the air. Hello.
 
-[01:41:58] Caller 33 (Socialist from Kansas City):  
+[01:41:58] Caller 33:  
 Good morning, Mister Bell. This is a socialist from Kansas City.
 
 [01:42:00] Art Bell:  
 Kansas City, yes, indeed.
 
-[01:42:03] Caller 33 (Socialist from Kansas City):  
+[01:42:03] Caller 33:  
 How you doing, buddy?
 
 [01:42:04] Art Bell:  
 I'm fine.
 
-[01:42:05] Caller 33 (Socialist from Kansas City):  
+[01:42:05] Caller 33:  
 Hey, listen. These, I don't know. This Linda Thompson stuff. These guys are boring. I can't believe that. I'm not sure whether they're gun nuts or religious nuts, but they're totally out of touch with reality, and it's boring. They're stupid. You got to move on. You don't agree?
 
 [01:42:27] Art Bell:  
 No.
 
-[01:42:28] Caller 33 (Socialist from Kansas City):  
+[01:42:28] Caller 33:  
 No.
 
 [01:42:28] Art Bell:  
 I mean, I don't agree that they're boring. They're anything but. Some of it is dangerous. Some of it might be downright stupid. But the complaints are very legitimate.
 
-[01:42:41] Caller 33 (Socialist from Kansas City):  
+[01:42:41] Caller 33:  
 Oh come on, Mr. Bell.
 
 [01:42:43] Art Bell:  
 Oh come on, Mr. Caller.
 
-[01:42:45] Caller 33 (Socialist from Kansas City):  
+[01:42:45] Caller 33:  
 They're taking our guns away. I don't know about that Waco thing.
 
 [01:42:48] Art Bell:  
 You don't.
 
-[01:42:49] Caller 33 (Socialist from Kansas City):  
+[01:42:49] Caller 33:  
 Well, there was a mistake made. I think they were up against.
 
 [01:42:53] Art Bell:  
 What about the what about the what about the Idaho thing?
 
-[01:42:57] Caller 33 (Socialist from Kansas City):  
+[01:42:57] Caller 33:  
 Oh, I better hadn't call me on that. I don't. I haven't read about it.
 
 [01:43:00] Art Bell:  
 I haven't read about it, huh? Randy Weaver, you don't know about that? You're not even well enough informed that you know what happened up in Idaho. You mean?
 
-[01:43:07] Caller 33 (Socialist from Kansas City):  
+[01:43:07] Caller 33:  
 I haven't been following it. He's he's been armed up there for quite a while, hasn't he?
 
 [01:43:11] Art Bell:  
 Randy Weaver?
 
-[01:43:12] Caller 33 (Socialist from Kansas City):  
+[01:43:12] Caller 33:  
 Yeah.
 
 [01:43:13] Art Bell:  
 Well, they accused him. Let me catch you up a little bit. All that was over a shotgun that was supposedly about an eighth of an inch too short. They shot Randy Weaver's wife while she was holding the child. Her child shot her through the head.
 
-[01:43:28] Caller 33 (Socialist from Kansas City):  
+[01:43:28] Caller 33:  
 Is he the tax protester?
 
 [01:43:30] Art Bell:  
 No.
 
-[01:43:31] Caller 33 (Socialist from Kansas City):  
+[01:43:31] Caller 33:  
 Oh, oh, oh! I recall the case you're talking about. Yeah.
 
 [01:43:33] Art Bell:  
 Do you?
 
-[01:43:34] Caller 33 (Socialist from Kansas City):  
+[01:43:34] Caller 33:  
 Yeah, I do now. That several months ago, right?
 
 [01:43:36] Art Bell:  
 Yes.
 
-[01:43:37] Caller 33 (Socialist from Kansas City):  
+[01:43:37] Caller 33:  
 Yeah. All there's some overreaction.
 
 [01:43:43] Art Bell:  
 Over
 
-[01:43:43] Caller 33 (Socialist from Kansas City):  
+[01:43:43] Caller 33:  
 Overreaction of these agencies.
 
 [01:43:45] Art Bell:  
 Yeah.
 
-[01:43:45] Caller 33 (Socialist from Kansas City):  
+[01:43:45] Caller 33:  
 You know, one person, two persons, three persons. They're trying to make more money. You know, they want to be the prosecutor or something like that, and they overreact. You know, they're trying to make a name. There's no government-wide conspiracy to take people's guns away. You know, that's like Waco. I think that was an overreaction. That they knew those people were heavily armed, and they knew that they were breaking the law.
 
 [01:44:11] Art Bell:  
 Just a little mistake burned eighty something people to death. A little mistake.
 
-[01:44:15] Caller 33 (Socialist from Kansas City):  
+[01:44:15] Caller 33:  
 It got out of hand, but Koresh, you know, he takes some responsibility. Probably eighty thirty, eighty twenty, or seventy thirty. You know,
 
 [01:44:22] Art Bell:  
-really,
+Really,
 
-[01:44:23] Caller 33 (Socialist from Kansas City):  
-first rate.
+[01:44:23] Caller 33:  
+First rate.
 
 Listen, Mister, I called. I hope you don't mind me changing over here, but this something's been bothering me. I want to talk to you about. I don't really understand how this, how our Federal Reserve system works. You know, the independence of the Fed, but I do know that our economy was starting to pick up, and people were starting to get jobs again. And now they've they've shut this economy down with these
 
 [01:44:45] Art Bell:  
 No
 
-[01:44:45] Caller 33 (Socialist from Kansas City):  
-high interest rates. Well, no, they haven't shut it down. They controlled it. Now Reagan and your philosophy of laissez-faire government interference in the marketplace. I don't know where this all sets with your people's ideology, and what is the purpose? We didn't have any inflation. Why are they Why are they turning down the heat when we don't have any inflation?
+[01:44:45] Caller 33:  
+High interest rates. Well, no, they haven't shut it down. They controlled it. Now Reagan and your philosophy of laissez-faire government interference in the marketplace. I don't know where this all sets with your people's ideology, and what is the purpose? We didn't have any inflation. Why are they Why are they turning down the heat when we don't have any inflation?
 
 [01:45:07] Art Bell:  
 Well, it's a preventative move. It's like preventative medicine. Even though there is no apparent inflation, they want to keep it that way. Now, it's a slightly controversial move, but the Fed's move lately with respect to managing the economy have been pretty good.
 
-[01:45:21] Caller 33 (Socialist from Kansas City):  
+[01:45:21] Caller 33:  
 Okay, if I might make a point, they want to keep see the inflation wasn't going up. What was going What was happening was the unemployment rate was going down. Here's a perfect example of the ruling elite controlling unemployment.
 
 See, if they can keep so many unemployed, then they can keep asking for twenty five for a job. See, or four fifty, or five dollars, or five fifty, or five seventy-five. See, they keep all these people willing to work for low wages if they can keep so many millions of people unemployed. I, you know, if you believe in this laissez-faire.
@@ -2528,13 +2528,13 @@ See, if they can keep so many unemployed, then they can keep asking for twenty f
 [01:45:59] Art Bell:  
 Well, the president that you so admire commented on the raising of the interest rates the other day by the Fed that he didn't think it would affect the economy at all. That's your idol. So there you go.
 
-[01:46:09] Caller 33 (Socialist from Kansas City):  
+[01:46:09] Caller 33:  
 Oh, I don't. Well, you've got a moderate capitalist there that you're calling my idol. You know, he's a lot better off than Reagan. I must admit, but he's a moderate capitalist. You know, he isn't really oh down there for the downtrodden. You know, he's for the ruling
 
 [01:46:27] Art Bell:  
-ruling elite. You got you've got to say ruling elite.
+Ruling elite. You got you've got to say ruling elite.
 
-[01:46:31] Caller 33 (Socialist from Kansas City):  
+[01:46:31] Caller 33:  
 Well, he, you know, what can I say, Mr. Bell?
 
 [01:46:36] Art Bell:  
@@ -2567,7 +2567,7 @@ A gentleman that was involved in a deep water incident called up.
 Yes.
 
 [01:47:31] Unknown Speaker 1:  
-huh.
+Huh.
 
 [01:47:31] Caller 34:  
 And he made it known that he had some audio tapes of a hypnotic regression session.
@@ -2605,7 +2605,7 @@ I'm just kind of I'm I guess I'd be considered under the generation X, and I'm g
 I spent some time in Mexico this past spring, and I don't know it. It seems like such a nice place to be compared to the United States anymore. There's so many regulations and controls they're trying to put over us, and I don't know. I don't want to be frustrated. I like
 
 [01:48:45] Art Bell:  
-would you? Why would you think that Mexico is a paradise of government compared to the United States? It is not. Mexico is one of the most corrupt countries in the world. Mexico is ruled by bribery. You do business by bribery. If you're frustrated here and don't like this, you'd really hate that.
+Would you? Why would you think that Mexico is a paradise of government compared to the United States? It is not. Mexico is one of the most corrupt countries in the world. Mexico is ruled by bribery. You do business by bribery. If you're frustrated here and don't like this, you'd really hate that.
 
 [01:49:05] Caller 35 (Dave):  
 Yeah, I met. I wasn't really into the government when I was down there. Just kind of, I mingled with the local people. I was in Ensenada actually, and it just seemed like a fairly carefree way of life. No one really bothered you. You could just kind of, you could make it if you wanted to, or if not, you could just.
@@ -2666,7 +2666,7 @@ Yeah, be willing to give up anything and everything.
 Yep,
 
 [01:51:56] Caller 36 (Sam):  
-yep. Yeah, listening to oh Linda, of course I sure a lot in heart and spirit with what she's saying, but I think that what we're really seeing is just total. We're at a critical mass where we're about to implode on ourselves. I mean, you look at the Federal Reserve, you look at the Clintons, you look at everything going about, and it's it's almost at a point just to jump ship and each man for himself. I'm afraid that's what's going to happen.
+Yep. Yeah, listening to oh Linda, of course I sure a lot in heart and spirit with what she's saying, but I think that what we're really seeing is just total. We're at a critical mass where we're about to implode on ourselves. I mean, you look at the Federal Reserve, you look at the Clintons, you look at everything going about, and it's almost at a point just to jump ship and each man for himself. I'm afraid that's what's going to happen.
 
 Only because you know you have educational system just falling to pieces and all that, and I don't know what to say other than just Americans to try and keep as much together and try to keep the faith in the country. But there's got to be something bigger and better, which you know that's got to be God Almighty. But you know that's that's where we're all left with.
 
@@ -2808,7 +2808,7 @@ Helicopters.
 Black choppers in uniform, wearing
 
 [01:56:29] Caller 38:  
-blue berets.
+Blue berets.
 
 [01:56:30] Art Bell:  
 UN troops everywhere, closing in. Tanks on trains. Yep.
@@ -2853,7 +2853,7 @@ So they've gone home peacefully.
 As far as I know,
 
 [01:57:30] Art Bell:  
-they didn't. They didn't try to take over anything while they were there.
+They didn't. They didn't try to take over anything while they were there.
 
 [01:57:34] Caller 38:  
 Well, I think they tried to look up some of the older ladies that they met over here in World War II when they were picking up.
@@ -2931,7 +2931,7 @@ So now you're calling me on pain medication.
 Well, I'm all right. The
 
 [01:59:04] Art Bell:  
-what? What are you going to be calling me from an oxygen tent next?
+What? What are you going to be calling me from an oxygen tent next?
 
 [01:59:06] Caller 39:  
 Oh, I hope not.
@@ -3027,7 +3027,7 @@ Crystal clear.
 Great.
 
 [02:00:54] Unknown Speaker 2:  
-huh.
+Huh.
 
 [02:00:54] Caller 40 (Don):  
 I didn't get to listen to it that much because I fell asleep, but it was great that it was there.
@@ -3189,7 +3189,7 @@ Well, if I had that, if I had the basic amount of income that I have here in the
 Well, sure, yeah, that's
 
 [02:04:36] Caller 41 (Sean):  
-a lot.
+A lot.
 
 [02:04:36] Art Bell:  
 That's true, but if wishes were fishes, I mean, you wouldn't. You know, the jobs there are not as plentiful as they are here. Nobody, you have not noticed, Sean. Too many people breaking out of the United States and running across the border into the middle of traffic in Mexico to get entrance.
@@ -3198,7 +3198,7 @@ That's true, but if wishes were fishes, I mean, you wouldn't. You know, the jobs
 Oh yeah, but I mean,
 
 [02:04:56] Art Bell:  
-why? Why do you suppose that is?
+Why? Why do you suppose that is?
 
 [02:04:58] Caller 41 (Sean):  
 Well, I mean, a lot of people want to go down there and make some money.
@@ -3234,10 +3234,10 @@ Well, Sean,
 I'd love to do that, but
 
 [02:05:35] Art Bell:  
-if wishes were fishes,
+If wishes were fishes,
 
 [02:05:37] Caller 41 (Sean):  
-well, if wishes were fishes, yes, but exactly. I mean, it's really hard these days to keep a job in the United States.
+Well, if wishes were fishes, yes, but exactly. I mean, it's really hard these days to keep a job in the United States.
 
 I mean, look at the EPA, what they're saying, what we cannot do and cannot do, and what we can do, and then look at my guess.
 
@@ -3383,7 +3383,7 @@ Yeah, and another thing was all all today I had heard about this England, a it w
 Oh gee, sounds like
 
 [02:11:09] Caller 43:  
-that was all over the news today on
+That was all over the news today on
 
 [02:11:11] Caller 43:  
 ABC.
@@ -3628,7 +3628,7 @@ I know they don't.
 Or night,
 
 [02:20:19] Caller 46:  
-but you never know what they might be doing though.
+But you never know what they might be doing though.
 
 [02:20:21] Art Bell:  
 Well, that's right. It could be something totally devious too.
@@ -3733,7 +3733,7 @@ Also, on the magazine issue that the gentleman has brought up earlier,
 Yes,
 
 [02:23:51] Caller 47 (Jeff):  
-underneath the new people crime bill that we have, they all that magazines that hold more than ten rounds are considered weapons.
+Underneath the new people crime bill that we have, they all that magazines that hold more than ten rounds are considered weapons.
 
 [02:24:02] Art Bell:  
 Considered weapons?
@@ -3891,10 +3891,10 @@ Okay, I'll agree with that distinction. All I'm saying is that if this bill that
 House and Senate,
 
 [02:28:45] Caller 50:  
-both the House and the Senate, then if a filibuster doesn't work or if Jack Brooks is able to stop this in committee, it will become law. And if you count on if they reclassified and you
+Both the House and the Senate, then if a filibuster doesn't work or if Jack Brooks is able to stop this in committee, it will become law. And if you count on if they reclassified and you
 
 [02:29:02] Art Bell:  
-well, if yes, if yes, if yes, that's right. Thank you very much for the call. If that happens, if the leaked supposed memo is true, and if they really go out and take guns, then we have a different situation, surely. But the if is an important part. On the first time caller line, you're on the air.
+Well, if yes, if yes, if yes, that's right. Thank you very much for the call. If that happens, if the leaked supposed memo is true, and if they really go out and take guns, then we have a different situation, surely. But the if is an important part. On the first time caller line, you're on the air.
 
 [02:29:23] Caller 51 (Greta):  
 Hello, Art. This is Greta from Honolulu.
@@ -3966,7 +3966,7 @@ Many
 I had chills up my spine.
 
 [02:31:02] Art Bell:  
-people have done it, ma'am.
+People have done it, ma'am.
 
 [02:31:04] Caller 51 (Greta):  
 It's just incredible.
@@ -4040,7 +4040,6 @@ Yeah. What better publicity could you have nationwide?
 [02:33:53] Art Bell:  
 I don't know.
 
-[02:33:54] Art Bell:  
 I don't know.
 
 [02:33:55] Caller 52:  
@@ -4148,7 +4147,6 @@ Well, hello, Joellen. How's Albany, Georgia, this morning?
 [02:38:18] Caller 54 (Joellen):  
 Oh, it's cool and it feels great.
 
-[02:38:20] Caller 54 (Joellen):  
 Got the windows open, enjoying the weather.
 
 [02:38:22] Art Bell:  

@@ -5,7 +5,7 @@
 **Topic:** Alien Abductions  
 
 [00:01:15] Ross Mitchell:  
-the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+The Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:01:46] Art Bell:  
 Now again, here I am. My guest is Harvard professor John Mack, and we'll get back to him in just a moment. I would say a million questions to ask. We'll never have time for all of them. I do promise you, we will get the telephone lines open shortly. So stay right where you are, Harvard professor John Mack. Doctor Mack.
@@ -71,10 +71,7 @@ Well, that may be. In other words, it may be that the ones where the parents com
 Huh. Well, all right. I would very much like to get to the telephones, which we'll do shortly. But Dr. Mack, I would like to. I guess I'd like to first ask you about your critics and what you would like to say to your critics. You're in a very prestigious position. You've really got your neck out. What made you stick your neck out, and now that it's out, how do you handle your critics?
 
 [00:13:38] John Mack:  
-Well,
-
-[00:13:38] John Mack:  
-I get criticized from all sorts of directions. I mean, the most serious critics are the ones that say that you can't prove this with physical evidence. Therefore, you can't claim that anything extraordinary is going on here. And my answer to that is that we have to expand our notions of evidence.
+Well, I get criticized from all sorts of directions. I mean, the most serious critics are the ones that say that you can't prove this with physical evidence. Therefore, you can't claim that anything extraordinary is going on here. And my answer to that is that we have to expand our notions of evidence.
 
 As, my strong suit, as I said earlier, is clinical diagnosis. As, when you have thousands of people reporting in great detail, very, very similar accounts, which they themselves are skeptical about. They themselves have not, as the woman that we talked about earlier, have not read about this. They are doubters and they're troubled when they hear that somebody else has had the experience. It shocks them. When you hear, and, and the narratives are spoken about reluctantly, when you hear something like that, you know that you're dealing with something that occurred, something that that happened to people. That's not the way psychosis works or dreams work or displacements from other kind of traumas. This is something happened.
 
@@ -89,7 +86,7 @@ So when these beings show up as real and enter our physical world, and actually,
 In other words, the UFO may be observed in the community by, when the abductee hasn't seen it themselves. In other words, a neighbor. I have cases where a neighbor says, "You know, there was a funny-looking craft over your house." And the person, "Oh my God!" I, and they've had an abduction experience. Or a famous case up our way where a UFO was tracked by virtually all the media in a northeasterly direction, and, and abductees reporting their experiences that coincided with the media tracking of the UFOs. In other words, you've got to take this entire set of phenomena
 
 [00:17:09] Art Bell:  
-together.
+Together.
 
 [00:17:09] John Mack:  
 Together, if you're going to account for this, just to single out some sort of psychological aspect of the person misses much of of the phenomenon. So, and my critics tend to do that. In other words, they say, "Well, I'm just sort of gullible about believing these people." Well, it's not a matter of believing them. It's a matter of, of the fact that the, the most, the most economical explanation of, of what the person is reporting is that they're telling the truth. And even if the truth isn't supposed to be, the fact that something can't exist doesn't keep it from happening.
@@ -134,7 +131,7 @@ I have been accused of influencing people, for instance, and woman that transcri
 All right, doctor, we've...
 
 [00:21:17] John Mack:  
-influenced anybody.
+Influenced anybody.
 
 [00:21:18] Art Bell:  
 Doctor, we've got to break off there, Harvard professor John Mack. Right back.
@@ -162,7 +159,7 @@ And there may be cases where, you know, I, I did hear of one case where a airpla
 No, I don't...
 
 [00:23:36] John Mack:  
-recollection of, of people that, that studied it, but I don't think it's... it's not well corroborated, and I, I don't really believe that there are, there is any evidence that, that those are abduction cases.
+Recollection of, of people that, that studied it, but I don't think it's... it's not well corroborated, and I, I don't really believe that there are, there is any evidence that, that those are abduction cases.
 
 [00:23:50] Art Bell:  
 One last, last question, then we'll go to phones. If you were faced with an abduction yourself, Doctor Mack, with all you know about abductions, would you submit to it given choice, or would you run like hell?
@@ -177,7 +174,7 @@ So you might submit to it, but not tell anybody.
 Yeah, I suppose. If you admit you've had, you've had these experiences...
 
 [00:24:46] Art Bell:  
-that's right.
+That's right.
 
 [00:24:46] John Mack:  
 It's another way of disqualifying you.
@@ -267,7 +264,7 @@ Something like that. There is something in the state of mind, the receptivity, t
 All right, all right. Thank you very much. Doctor, can- have you made any determination about how many different types of beings have been described to you?
 
 [00:30:28] John Mack:  
-To me, about five kinds. But but there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for twenty years.
+To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for twenty years.
 
 Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the the other beings on the ships. But I, I mean, I, I'm not an alien demographer.
 
@@ -295,7 +292,7 @@ Now, that's a very good question, and the fact that there, as far as we can tell
 There are people that have had very disrupted, unhappy lives from- or from working-class families, but there are also cases from very wealthy families, professional families where have been very loving, intact families, as in the case of the businessman that I talked about earlier- was the chapter in, in my book. There's every type of profession represented, including psychiatrists, diplomats.
 
 [00:32:26] Art Bell:  
-All right, so it's it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
+All right, so it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
 
 [00:32:32] John Mack:  
 Well, it depends. Thomas Bullard found more men in his survey. Other people have found more women. It seems fairly equal. I think that that men may have somewhat more trouble reporting their experiences because there's a a little bit more shame connected with it.
@@ -364,13 +361,13 @@ Well, he's gone now, but that, that was the basis of his question. 'Could they b
 [00:36:32] John Mack:  
 Yeah, the other dimension. That was your question. Yeah, I mean, this whole dimension thing is, is - I mean, increasingly physicists are talking. You know, we talk about string theory and talk about you know. There's a physicist, Ron Bryan, who sees in subatomic particles that you can't account for all of them within the physics, the subatomic physics that we have in the four-dimensional universe that we need additional dimensions and that there, Fred Alan Wolf has the guy named [unclear: Penanski] who's who's written a book about other dimensions that these beings could come from. That was originally Jacques Vallée's idea that that they exist in a parallel universe that they pass into our universe so that they again that would tend to go against trying to you know locate that they're from this or that planet or this or that star in, in our - in one or another galaxy. May be that, that they exist in some dimension that we don't even understand.
 
-Abductees will often say, by the way, during their experiences, as they would call their experiences, this is not occurring in spacetime as as I know it, and it's hard for them. They become, they find that very difficult to put into words. But the the message is consistent that this is not happening in our spacetime universe to them. That, that one woman put it, all time dimensions collapse into one, one time or something like that. In other words, that we don't have language for it, but that, that there, that the altered state alters the sense as they would call the experience, alters the sense of space and time. And I I think that's a much underappreciated fact. Those - we're, we're too ready to try to see this thing literally as occurring in our physical universe, rather than expanding our notions of reality to other other dimensions, other other possible universes that that are not simply our physical four-dimensional.
+Abductees will often say, by the way, during their experiences, as they would call their experiences, this is not occurring in spacetime as as I know it, and it's hard for them. They become, they find that very difficult to put into words. But the the message is consistent that this is not happening in our spacetime universe to them. That, that one woman put it, all time dimensions collapse into one, one time or something like that. In other words, that we don't have language for it, but that, that there, that the altered state alters the sense as they would call the experience, alters the sense of space and time. And I think that's a much underappreciated fact. Those - we're, we're too ready to try to see this thing literally as occurring in our physical universe, rather than expanding our notions of reality to other other dimensions, other other possible universes that that are not simply our physical four-dimensional.
 
 [00:38:34] Art Bell:  
 All right. Well, while we're on that subject, I interviewed Mr. Monroe from the Monroe Institute a few weeks ago, and he talks a great deal about out-of-body travel, which is clearly some sort of altered state. And I wonder if it has any relationship to either the altered states that we've been examining tonight, or whether the process, the out-of-body process, also has some relationship to what we're discussing.
 
 [00:39:03] John Mack:  
-The argument against that that Budd Hopkins and others have used is that the people are really gone. In other words, it's it's not just out-of-body experiences. He puts, it's out-of-the-house experience.
+The argument against that that Budd Hopkins and others have used is that the people are really gone. In other words, it's not just out-of-body experiences. He puts, it's out-of-the-house experience.
 
 [00:39:16] Art Bell:  
 They're physically gone.
@@ -401,7 +398,7 @@ Good. I remember reading a long time ago, and I've been trying to find it. Carl 
 [00:40:37] John Mack:  
 Yeah, he wrote a - this was before the abduction syndrome had been identified, but he, he, he wrote about flying saucers and saw them as as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by by people. So it breaks down the barrier between the the spiritual, the the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.
 
-I I think one of the one of the most extraordinary aspects of this, and I think one of the things that's kind of gotten going back to my critics, [unclear: forgotten] people so mad is that there's kind of a we've created a kind of sacred barrier between the you know spiritual domain and the physical domain, as if they should never meet. You know, it's kind of like separation of church and state. And in fact, I've even been accused of breaking down the distinction of church and state and opening the doors to fascism by by my saying that this is both spiritual and physical at the in the at the same time. In other words, that this does that it it it crosses that sacred barrier. Something that should be in the unseen realm should be in the spiritual realm should be mythic, should be beings that are part of the imagination, or that we would study in departments of anthropology. But that it shows up in this hard-edged way in our physical world - that's a, that's a, that's a crime against humanity from the standpoint of the Western worldview.
+I think one of the one of the most extraordinary aspects of this, and I think one of the things that's kind of gotten going back to my critics, [unclear: forgotten] people so mad is that there's kind of a we've created a kind of sacred barrier between the you know spiritual domain and the physical domain, as if they should never meet. You know, it's kind of like separation of church and state. And in fact, I've even been accused of breaking down the distinction of church and state and opening the doors to fascism by by my saying that this is both spiritual and physical at the in the at the same time. In other words, that this does that it it it crosses that sacred barrier. Something that should be in the unseen realm should be in the spiritual realm should be mythic, should be beings that are part of the imagination, or that we would study in departments of anthropology. But that it shows up in this hard-edged way in our physical world - that's a, that's a, that's a crime against humanity from the standpoint of the Western worldview.
 
 [00:42:18] Art Bell:  
 Do you think you're beginning to cross that barrier, Doctor, because of hard evidence in your research, or because of a kind of desperation to explain the inexplicable?
@@ -424,7 +421,7 @@ Okay.
 All right, Doctor Mack, stay right there. Professor, Harvard professor John Mack is my guest. Fascinating session. Still plenty of time to get in if you would like to. We've got another hour to go. You're listening to a Sunday evening Dreamland on the CBC Radio Network.
 
 [00:45:20] Ross Mitchell:  
-with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+With your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:45:49] Art Bell:  
 Now, once again, here I am. My guest is Harvard professor John Mack, and we're talking about human abductions by aliens. And we'll get back to Doctor Mack in just a moment.
@@ -499,7 +496,7 @@ Well, in other words, that we are alone, that we are the only intelligence. That
 I think that's well put. In other words, that the burden of proof is always put on the-
 
 [00:51:49] Art Bell:  
-that's right.
+That's right.
 
 [00:51:49] John Mack:  
 On somebody that says that there is other intelligence in the universe. Whereas that seems to me it ought to be the other way around.
@@ -511,7 +508,7 @@ Well, or at least equally challenged.
 Yeah,
 
 [00:51:58] Unknown Speaker 2:  
-absolutely.
+Absolutely.
 
 [00:51:59] John Mack:  
 I mean, I think that a-that an 'I don't know' attitude might be the healthiest one.
@@ -667,13 +664,10 @@ I think it would be hard to... I mean, Michael Sabom, who's a cardiologist who s
 I mean, it's the near-death experience has a whole lot of elements to it which are difficult to explain purely in terms of the phenomenon of the dying brain, and I, I mean the the consistency with which people report complex, extremely powerful, vivid encounters with light and with relatives and with beings down this tunnel, which they experience as altogether in a reality. I don't know. I mean, it doesn't... Just, why would the dying brain necessarily throw off that kind of experience? We don't know. We don't have much other evidence of a dying brain creating that kind of complex and and replicable experience. So I don't know. I mean, I...
 
 [01:04:06] Art Bell:  
-I guess I'm I'm reaching out looking for some commonality in these varying described altered states. I wonder if there is any commonality in them.
+I guess I'm reaching out looking for some commonality in these varying described altered states. I wonder if there is any commonality in them.
 
 [01:04:16] John Mack:  
-Well,
-
-[01:04:16] John Mack:  
-I think that they all they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
+Well, I think that they all they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
 
 [01:04:57] Art Bell:  
 Dr. Mack, what do you think, as you look down the research road, will finally put this thing in a box so that we can understand it? Will anything ever do that? Will it be physical evidence, or do you think that these alternative areas of research will finally prove to be the key to unlock all this?
@@ -682,7 +676,7 @@ Dr. Mack, what do you think, as you look down the research road, will finally pu
 Well, I mean,
 
 [01:05:22] John Mack:  
-that's a very good question. I think we need to study how this shows up in other countries, how widespread it is. I think if we create an atmosphere in which people feel free to speak up to report their experiences, increasingly, where abductees are are are not so afraid as they are now that they're going to be... lose their jobs or be humiliated, that will help because we'll have more cases. I think if I'd like to see many more clinicians, psychiatrists come into this. I'm increasingly getting letters from psychiatrists and psychologists who have cases and who are beginning to recognize this and not try to put people into particular pigeonholes.
+That's a very good question. I think we need to study how this shows up in other countries, how widespread it is. I think if we create an atmosphere in which people feel free to speak up to report their experiences, increasingly, where abductees are are are not so afraid as they are now that they're going to be... lose their jobs or be humiliated, that will help because we'll have more cases. I think if I'd like to see many more clinicians, psychiatrists come into this. I'm increasingly getting letters from psychiatrists and psychologists who have cases and who are beginning to recognize this and not try to put people into particular pigeonholes.
 
 I think we need to establish once and for all that if that can be done, that there is no obvious psychological explanation for this, doing, by doing careful personality assessment, some of that has been done.
 
@@ -708,10 +702,7 @@ Yes, ma'am.
 Doctor Mack, has any abductee that you've ever discussed abduction with ever told you that a medical doctor has advised them that they, during a skull X-ray or isotope scan, had had laser surgery on their skull, without...
 
 [01:08:22] John Mack:  
-I'm not on the
-
-[01:08:22] John Mack:  
-skull, but I I've certainly had situations where somebody had, say, an implant in the nose, or a one man who had a very a major kind of cut in his nose following an abduction, and then it healed up in a couple of days. And a man looked in his nose and said, "There must be some extraordinary surgery went on here." You know, I mean, that this this was healed up so fast, or there people be asked, "Have you had any surgery?" In other cases, "Have you had any surgery done to your mouth?"
+I'm not on the skull, but I I've certainly had situations where somebody had, say, an implant in the nose, or a one man who had a very a major kind of cut in his nose following an abduction, and then it healed up in a couple of days. And a man looked in his nose and said, "There must be some extraordinary surgery went on here." You know, I mean, that this this was healed up so fast, or there people be asked, "Have you had any surgery?" In other cases, "Have you had any surgery done to your mouth?"
 
 [01:09:01] Caller 12:  
 I had this kind of question asked me in 1976 during the isotope scan, and I had no skin scar, but I was shown an incision that the doctor claimed was a... or shown, you know, the isotope scan thing on the whatever those right things was during the scan that I had a size of about a half dollar circle on my right skull.
@@ -854,7 +845,7 @@ It depends who makes it public. I mean, again, you know, what would be a smoking
 
 Now, for that to be acceptable, the pedigree of the object has to be impeccable. In other words, it has to be studied. It has to be clear that it wasn't made by somebody, and that that would take a great deal of time. But that that object seems very promising. It was, you know, it was shown on the television program Encounters, and it's been studied in Germany, and yet it's gotten very little attention.
 
-I mean, I I think that this thing is, it's going to move not just with the physical evidence, because there's a great deal of resistance to accepting the whole phenomenon, but also to the, to the state of consciousness of the culture, as the... there's the willingness of the culture to acknowledge that something's going on.
+I mean, I think that this thing is, it's going to move not just with the physical evidence, because there's a great deal of resistance to accepting the whole phenomenon, but also to the, to the state of consciousness of the culture, as the... there's the willingness of the culture to acknowledge that something's going on.
 
 I mean, the crop formations is a good example. I mean, some of them are extraordinarily subtle and interesting, and complex, and, and involve this strange laying down of the, of the wheat in, in, in very regular patterns, with the wheat stalks burned and swollen at exactly the same place, all of them. I mean, and yet in spite of these, they can be complex symbols which have fractal-like formations in them and, and extraordinary beauty. And yet the British public, for instance, where the most complex ones have been found, is told constantly that, that this is a hoax and it's not real. And, and yet the evidence seems from people like Colin Andrews and George Wingfield that, that the evidence is overwhelming that there's some mysterious intelligence at work here, but we're not ready to accept it. So I think that this field will progress as much through our openness to accepting it, the shift in our consciousness around such phenomena, as it will in terms of the physical evidence. They'll go together.
 

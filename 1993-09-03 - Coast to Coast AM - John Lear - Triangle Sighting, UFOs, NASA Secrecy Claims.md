@@ -74,7 +74,7 @@ And then when they're in the briefing room, they say, "Hey man, guess what? Art 
 Yeah.
 
 [00:12:32] John Lear:  
-saw me flying. I guess I'm an alien, huh?" And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
+Saw me flying. I guess I'm an alien, huh?" And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
 
 [00:12:41] Art Bell:  
 John, my guess would have to be - I said it earlier in the week. If somebody pressed me against the wall and said, "We want your best guess, and out with it now, or we're punching you," I'd have had to say, "I thought that it might be some sort of military secret aircraft." That is my first guess, and there was nothing about it that would suggest, except that it's like it performed as nothing, John, I've ever seen or that I've understood on Earth could fly in the air, too slow, too quiet, too close.
@@ -104,19 +104,13 @@ All right, there was a program on Fox last night that I fortunately know that yo
 It was an excellent show. What did you think of it?
 
 [00:16:06] John Lear:  
-I thought it was very interesting. It's about two or three years old, and I remember when Sightings did that program. It was one of their first ones. They did do the interview with Bob Lazar, which was very interesting, and of course George Knapp and Linda Howe were on there. You know, George, when I first went on George Knapp's program On the Record in 1987, you know, he, I clearly remember him, very very skeptical. You know, geez, John, you know it's kind of hard to believe. You know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done
-
-[00:16:46] Art Bell:  
-Best Evidence
-
-[00:16:47] John Lear:  
-programs that he did UFO Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
+I thought it was very interesting. It's about two or three years old, and I remember when Sightings did that program. It was one of their first ones. They did do the interview with Bob Lazar, which was very interesting, and of course George Knapp and Linda Howe were on there. You know, George, when I first went on George Knapp's program On the Record in 1987, you know, he, I clearly remember him, very very skeptical. You know, geez, John, you know it's kind of hard to believe. You know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did UFO Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
 
 [00:17:00] Art Bell:  
 Right.
 
 [00:17:00] John Lear:  
-and he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started. Not that I care one way or the other, but it would be nice for him to say once in a while. You know, John Lear was the one that originally piqued my interest and did the initial investigation on.
+And he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started. Not that I care one way or the other, but it would be nice for him to say once in a while. You know, John Lear was the one that originally piqued my interest and did the initial investigation on.
 
 [00:17:26] Art Bell:  
 Oh, John, I would say you are the great granddaddy of researchers in the UFO field.
@@ -187,7 +181,7 @@ And yet you've come back.
 Yeah, I come back because I get phone. You know, you're out of it for two or three months, or three or four months, and then you kind of wonder what's going on. You make a call, and you hear about some neat new thing that's going on,
 
 [00:26:28] Art Bell:  
-and it pulls you right back into it.
+And it pulls you right back into it.
 
 [00:26:29] John Lear:  
 Yeah, back into the deal. You know.

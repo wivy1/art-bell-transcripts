@@ -196,7 +196,7 @@ Well, it is the most popular operating environment, and so many companies and in
 That's a careful statement. I've heard one. All right, Brian. We're at the bottom of the hour. I've got one other item I want to ask you about before opening the lines, and that's that's about artificial intelligence and when we might see some real artificial intelligence. Anyway, stay right where you are, Brian. Brian Hammerstein, formerly of Microsoft, and here to talk to us about computers. So if you have a question, if you're interested in this subject, pick up a telephone and join us. I'm Art Bell. The program is called Coast to Coast AM. Computers on your mind. Now's the time.
 
 [00:21:54] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nai, toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
 
 [00:22:22] Art Bell:  
 Certainly is good. Good evening. Good morning. Whatever the case may be, I have an expert on computers here, Brian Hammerstein, and I have them here because computers fascinate me, and I have them here because they ought to begin to fascinate you. You ought to begin thinking about getting into computers yourself, since it is the biggest growth industry in the United States, and it is the future. And so, I thought we should expose ourselves to a little information about this. And Brian, what I want to ask you is this: as these processors begin to get blindingly fast, and information is processed faster and faster and faster and faster, is the day going to come, Brian, when some machine is going to, in essence, come alive?
@@ -292,7 +292,7 @@ Those are all great questions. On the first point, I think everything will be ob
 That is depressing, though.
 
 [00:26:48] Brian Hammerstein:  
-Well, it's it's unavoidable. The the choice would be to not get it at all.
+Well, it's unavoidable. The the choice would be to not get it at all.
 
 [00:26:53] Art Bell:  
 That's true.
@@ -571,7 +571,7 @@ No, no, you can't.
 A directory of fax numbers and cellular numbers. God, that's a great idea.
 
 [00:41:29] Caller 7:  
-It is, and people are are really excited about it. I've bought a one eight hundred beep fax phone number, so that it it can be used that way, and it's it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
+It is, and people are are really excited about it. I've bought a one eight hundred beep fax phone number, so that it it can be used that way, and it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
 
 [00:41:54] Art Bell:  
 Well, I'm an amateur radio operator, and there is a program called HamBase in which every amateur radio operator in the United States can immediately be his name and address and information about him can be accessed. Boom, just like that. And maybe you could create a database of that sort and sell it. Sell it as people would sell a telephone directory. Is that a good idea, Brian?
@@ -586,7 +586,7 @@ Huh.
 Concentrate in your local area, and then when you gather strength there, you could branch out into other regions. Sounds like a great idea.
 
 [00:42:30] Caller 7:  
-It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just three dollars a month, you know, to to list your number. You know, so so it's it's certainly affordable.
+It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just three dollars a month, you know, to to list your number. You know, so so it's certainly affordable.
 
 [00:42:44] Art Bell:  
 Then you might make money on both ends
@@ -702,7 +702,7 @@ Haiti. There are people going on hunger strikes, protesting the president's Hait
 
 Now, I would like to observe again today that it's really quite unbelievable when you think about it. Nobody, nobody believes this president anymore when he threatens. And normally on talk radio, I flat guarantee all of you, if the president threatened imminent military action against anybody-Haiti, Korea, Bosnia-the nation would go crazy with talk about whether or not we should be doing this. Now, isn't it-is it not slightly unusual that in this particular case, the president has threatened imminent military action, and the American people are yawning? They don't believe this president, and I think that's what it is-they don't believe him. So instead of the man who cried wolf, it's going to be the expression is going to change, and someday they're going to be talking about don't go crying Clinton now. I'm sure of it.
 
-48 Hours was one of the more incredible shows that I've seen in a long time. Did anybody see 48 Hours? Oh my God! It was called in the danger zone. There, it's it's something that I've been talking to you about for some time. There are other viruses out there, like AIDS. They showed us a number of them. Are we ready for the next plague? Because they say it's probably coming. It will be a plague for which there will be no shots, no pills, no cures. People will simply die. They said perhaps the entire human race. Imagine nobody's immune. A new virus comes along, worse than AIDS, one that's spread just by breathing, one just like Ebola.
+48 Hours was one of the more incredible shows that I've seen in a long time. Did anybody see 48 Hours? Oh my God! It was called in the danger zone. There, it's something that I've been talking to you about for some time. There are other viruses out there, like AIDS. They showed us a number of them. Are we ready for the next plague? Because they say it's probably coming. It will be a plague for which there will be no shots, no pills, no cures. People will simply die. They said perhaps the entire human race. Imagine nobody's immune. A new virus comes along, worse than AIDS, one that's spread just by breathing, one just like Ebola.
 
 They profiled Ebola. It's a horrible disease, and it's already apparently broken out. They've had it in Zaire. They thought for a while they had it here. If you get Ebola, as they said, you immediately plan the size of your casket. Ebola produces blood clots that immediately go to the brain, massive hemorrhages, what they called biological meltdown. Biological meltdown, one in which your death is pretty awful. These blood clots begin; blood begins coming from all orifices, even the nipples of men. They said, and it is quite capable of quickly wiping out the entire human race.
 
@@ -749,7 +749,7 @@ I guess it was two or three weeks ago. I heard that there is a map that consists
 Yeah, I guess we did touch on that one. There is such a map. There are all kinds of maps out there about dividing the United States up into these different zones.
 
 [01:02:48] Caller 9:  
-Right. I'm I'm just wondering where where a person can get something like that.
+Right. I'm just wondering where where a person can get something like that.
 
 [01:02:54] Art Bell:  
 Oh, you want a map like that?
@@ -812,7 +812,7 @@ Well, why why do you say that as a retired police officer? I mean, most cops are
 I, that my own opinion is the old adage of you're you know stepping over nickels to pick up dimes. They're doing that. They're stepping over misdemeanors to to try to get a felony to look good on their record. And a prime example is what I've just gone through recently. I live in an apartment complex. A neighbor lady, after 17 calls in the last four months of complaints and you know various problems, comes into my apartment and beats the Dickens out of my fiance, and the police do nothing about it.
 
 [01:04:41] Art Bell:  
-I'm I'm going to have to get this story in some greater detail. I'm coming up on a break. Do you want to hold?
+I'm going to have to get this story in some greater detail. I'm coming up on a break. Do you want to hold?
 
 [01:04:47] Caller 10:  
 Sure.
@@ -974,7 +974,7 @@ Yes, it does. You don't have to have an aftermarket board for the PL.
 Yeah. Well, that sounds like what you want then. But I'll tell you, even in North Carolina, I'm sure UHF is coming, or it ought to be.
 
 [01:10:43] Caller 11:  
-Well, it's it's happening in the western part of the state, and there's a lot of backbone linking activity going on.
+Well, it's happening in the western part of the state, and there's a lot of backbone linking activity going on.
 
 [01:10:51] Art Bell:  
 Well, if I could afford it, that would be the way I'd go. That is what I've got. I've got dual banders, and and I love them. There's a lot of activity around here.
@@ -1328,7 +1328,7 @@ I'm involved in financial services. He's done. They're not issuing 30-year Treas
 Well, that's that's why every time Greenspan nudges at a notch, the market goes kaboom.
 
 [01:24:51] Caller 15:  
-Oh, it's it's that that's exactly right.
+Oh, it's that that's exactly right.
 
 [01:24:54] Caller 15:  
 And the United States is asleep. People are, you know, it's like the seven out of ten people that are concerned about assault weapons when our country financially is in enormous trouble.
@@ -1373,7 +1373,7 @@ Thank you, Art.
 There's a man who knows a little bit about things financial, and he's warning, and he's right. And I've known this for some time. We are facing a financial crisis, and the chickens are beginning to come home to roost. And right now, we're feeding the chickens with short term grain, and pretty soon we're not going to have enough grain to feed the chickens with anymore. And when that happens, it could conceivably all come tumbling down. Yes, I know that, and I know it's getting closer, and I know the moves they're making. And you're absolutely right about the interest rates, and it's one more thing to worry about. Ebola or whatever it is, bull eye, I believe. It'd be hard to tell which gets us first, the disease or the financial destruction. We'll be back.
 
 [01:27:04] Ross Mitchell:  
-From the Kingdom of Nai, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:25] Art Bell:  
 It certainly is, and I now have a map of the ten regional zones the United States is supposedly cordoned off into. And so, from that point of view, I'm now speaking to you from Area Nine, Nine Area Nine, covering areas one through ten. This is Coast to Coast AM on the CBC Radio Network.
@@ -1875,7 +1875,7 @@ I wanted to talk about the gun control on the so-called assault weapon ban.
 Right.
 
 [01:47:52] Caller 21 (Denise):  
-And everybody's saying that these weapons are made to kill people and not for hunting. Right. And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and and I think too that we need to look at this not as a gun rights issue, but as a constitutional.
+And everybody's saying that these weapons are made to kill people and not for hunting. Right. And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional.
 
 [01:48:13] Unknown Speaker 5:  
 No,
@@ -1982,7 +1982,7 @@ You know what I carried when I was in the military.
 I know it's outrageous.
 
 [01:54:00] Caller 22 (Lazy Mountain Jim):  
-Yeah, and and the other thing now is if, which I don't believe for a microsecond, but I never hear this argument. If this Second Amendment only did apply to the militia, well, the militia was able-bodied white men, or but not able-bodied, but every white man between seventeen and forty-five. Well, then by definition, that would mean no women and no minorities have any rights whatsoever to have a firearm.
+Yeah, and the other thing now is if, which I don't believe for a microsecond, but I never hear this argument. If this Second Amendment only did apply to the militia, well, the militia was able-bodied white men, or but not able-bodied, but every white man between seventeen and forty-five. Well, then by definition, that would mean no women and no minorities have any rights whatsoever to have a firearm.
 
 [01:54:30] Art Bell:  
 Yeah, I haven't heard that interpretation in a while.
@@ -2331,7 +2331,7 @@ I mean, my Ruger twenty-two with a clip holds thirty.
 That's an extended clip.
 
 [02:04:49] Caller 30:  
-Well, yeah, it's it's well, it's it's a whole three inches long. But the whole point is, is what difference does it make if I want a banana clip with four billion rounds of ammunition attached to it? As long as I'm not doing anything illegal with it, it's none of the government's business what I do with it.
+Well, yeah, it's well, it's a whole three inches long. But the whole point is, is what difference does it make if I want a banana clip with four billion rounds of ammunition attached to it? As long as I'm not doing anything illegal with it, it's none of the government's business what I do with it.
 
 [02:05:08] Caller 29:  
 But if you don't have the gun to begin with, with that kind of firepower in your mind, if you get some crazy hair that you want to go do something,
@@ -2361,7 +2361,7 @@ Well, good morning. Welcome back to the best talk radio in the night time. And i
 
 And I'll tell you what-you know what else I want to hear from? For the next ten minutes, guys, give me ten minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. it kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
 
-So if you're listening to KUGR in Green River, Wyoming, would you call me please at one eight hundred? And everybody else, hold off for just a little while. Let the Green River people get through, if they're really there. Let's find out. The number is 1-800-618-8255. If you're listening to KUGR in Green River, Wyoming, I don't know why I want to say Oregon, but it's Wyoming. One eight hundred six one eight eight two five five. only if you're in Green River. Everybody, hold off for a little while.
+So if you're listening to KUGR in Green River, Wyoming, would you call me please at one eight hundred? And everybody else, hold off for just a little while. Let the Green River people get through, if they're really there. Let's find out. The number is 1-800-618-8255. If you're listening to KUGR in Green River, Wyoming, I don't know why I want to say Oregon, but it's Wyoming. 1-800-618-8255. only if you're in Green River. Everybody, hold off for a little while.
 
 On the wild card line, you're on the air. Hello.
 
@@ -2561,7 +2561,7 @@ How long have you been listening?
 Well, we just went on to the graveyard shift about ten days ago. So for the last ten days, we've been keeping up with it pretty well.
 
 [02:16:32] Art Bell:  
-Oh, that's remarkable. Well, I'm I'm happy about that. Listen, as a police officer, since I've got you, what do you think about this impending assault ban, assault rifle ban?
+Oh, that's remarkable. Well, I'm happy about that. Listen, as a police officer, since I've got you, what do you think about this impending assault ban, assault rifle ban?
 
 [02:16:43] Caller 33:  
 Well, as an owner of what they call the assault weapons, I'm against it. I own an AK-47.
@@ -2824,7 +2824,7 @@ The reason I was calling was in regards to this Linda Thompson.
 Yes.
 
 [02:28:39] Caller 37 (Jeff):  
-What's her deal? I'm I'm totally uninformed.
+What's her deal? I'm totally uninformed.
 
 [02:28:46] Art Bell:  
 I don't know how I could encapsulate that for you. She has been concentrating on the Waco business for a long time. She came on my program the other night and now is in favor of a armed march on Washington that will serve an ultimatum up to our legislators, according to her. And if they do not comply, she will arrest them, put them on trial, and ultimately hang them. It's what she said.
@@ -3290,7 +3290,7 @@ Yes.
 I just turned it on.
 
 [02:45:52] Art Bell:  
-Oh well, thanks for the call. We'll free up the line in a bit. You can try it again. KPNW. One eight hundred six one eight eight two five five. If you're listening to KPNW in Eugene, Oregon, and you're on the air without a whole lot of time before the top of the hour, hello.
+Oh well, thanks for the call. We'll free up the line in a bit. You can try it again. KPNW. 1-800-618-8255. If you're listening to KPNW in Eugene, Oregon, and you're on the air without a whole lot of time before the top of the hour, hello.
 
 [02:46:15] Caller 46 (Vita):  
 Hello.
@@ -3567,7 +3567,7 @@ Well, first of all, it's turncoat Democrats like you that make me sick, Doc Demo
 Not at all. I'm arguing common sense. This is symbolism over substance. This ban is not going to stop one crime. It's a waste of time. Let's face the fact.
 
 [02:59:32] Caller 51 (Charlie):  
-Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's it's even beyond that. You know, it's not about just stopping crime with with a ban on this. what it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
+Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's even beyond that. You know, it's not about just stopping crime with with a ban on this. what it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
 
 [03:00:17] Caller 50 (Doctor Democrat):  
 Hey, assault weapons are no different than many semi-automatic rifles or shotguns. And yesterday, there was somebody killed in New York by a single-shot rifle. Should we ban that?
@@ -3859,67 +3859,67 @@ Ah, it's an ugly vision, isn't it? Well, there it is, ladies and gentlemen. Just
 
 My God, we get things a little out of perspective in this country, don't we? A bulletin. These days, if somebody gets their butt pounded in Singapore, it is deserving of a full-fledged bulletin. We're lucky it wasn't a flash, I suppose. That's even a higher category on the wild card line. You're on the air,
 
-[03:14:01] Caller 54 (Radio Free America):  
+[03:14:01] Caller 54:  
 Radio Free America.
 
 [03:14:02] Art Bell:  
 Hi there.
 
-[03:14:03] Caller 54 (Radio Free America):  
+[03:14:03] Caller 54:  
 Yeah, the commie Nazis are at us again. The assault weapons will go down. I think. I think that they'll get get it through somehow.
 
 [03:14:10] Art Bell:  
 Probably.
 
-[03:14:11] Caller 54 (Radio Free America):  
+[03:14:11] Caller 54:  
 Ah, it's unbelievable. Art.
 
 [03:14:13] Art Bell:  
 Did you contemplate the shape of Michael's butt when I just asked you to.
 
-[03:14:16] Caller 54 (Radio Free America):  
+[03:14:16] Caller 54:  
 Oh, it's a tragedy, and a first class spanking.
 
 [03:14:18] Art Bell:  
 Yeah,
 
-[03:14:19] Caller 54 (Radio Free America):  
+[03:14:19] Caller 54:  
 I tell you what, I can't believe I'm saying this, but I think Dole Democrat won the debate. He got his point. He won it.
 
 [03:14:27] Art Bell:  
 Doc Democrat.
 
-[03:14:28] Caller 54 (Radio Free America):  
+[03:14:28] Caller 54:  
 Well, yeah, Dole is what I call him, but this time he he he did win. He he he made his point. You know, they're not going to solve any crime problem with that.
 
 [03:14:39] Art Bell:  
 If he'd just stayed on the line, if I'd have kept him on two minutes longer, I'd have heard about the caning of Michael, and I would have.
 
-[03:14:45] Caller 54 (Radio Free America):  
+[03:14:45] Caller 54:  
 I know. Oh, by the way, Art, did you hear Fiske's reports out?
 
 [03:14:50] Art Bell:  
 And what does it say?
 
-[03:14:51] Caller 54 (Radio Free America):  
+[03:14:51] Caller 54:  
 It says, of course, the autopsy report's not included in his report.
 
 [03:14:55] Art Bell:  
 Of course not.
 
-[03:14:57] Caller 54 (Radio Free America):  
+[03:14:57] Caller 54:  
 But yeah, they said that there's no evidence that you know that any murder was you know involved or any foul play was involved. So you know, but we still haven't got the autopsy report.
 
 [03:15:09] Art Bell:  
 Yeah, I know, and and you know what? I wish these Sunday shows would have that smiling Texan some more and ask him about the autopsy report. Why don't they follow up on that?
 
-[03:15:20] Caller 54 (Radio Free America):  
-Because it's it's murder, I think. But anyway, you know, they should have nicknamed they should have named that that CNN deal a global forum.
+[03:15:20] Caller 54:  
+Because it's murder, I think. But anyway, you know, they should have nicknamed they should have named that that CNN deal a global forum.
 
 [03:15:30] Art Bell:  
 Yeah,
 
-[03:15:30] Caller 54 (Radio Free America):  
+[03:15:30] Caller 54:  
 And then had you know after that and a colossal ass.
 
 [03:15:33] Art Bell:  
@@ -4100,7 +4100,7 @@ Yeah, you can you can possess a mortar or a LAW rocket, but the tax stamp is mor
 Wow.
 
 [03:20:54] Caller 57 (Charles):  
-But but the point is you don't see crime that which which makes the point there isn't crime being committed with it, there's legally held about 225,000 fully automatic weapons in this country that have been registered by the 1934 National Firearms Act, and to date, I believe only one or two have been misused since 1934. The problem there just isn't a problem with that type of gun, and is
+But the point is you don't see crime that which which makes the point there isn't crime being committed with it, there's legally held about 225,000 fully automatic weapons in this country that have been registered by the 1934 National Firearms Act, and to date, I believe only one or two have been misused since 1934. The problem there just isn't a problem with that type of gun, and is
 
 and also there was another argument made earlier, a completely false argument that these.
 
@@ -4111,7 +4111,7 @@ I've got. I have a question.
 Sure, I'm an instructor, by the way.
 
 [03:21:31] Art Bell:  
-I I understand. All right, then what kind of rationale is there for actually banning these assault weapons? I mean, to the degree that you can't even have one with the appropriate tax stamp, when you can have, as you've suggested, a mortar.
+I understand. All right, then what kind of rationale is there for actually banning these assault weapons? I mean, to the degree that you can't even have one with the appropriate tax stamp, when you can have, as you've suggested, a mortar.
 
 [03:21:46] Caller 57 (Charles):  
 Yeah, but what kind of rationale is there?

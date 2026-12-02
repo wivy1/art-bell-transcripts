@@ -3,7 +3,6 @@
 **Host:** Art Bell  
 **Guest:** Sean David Morton  
 **Topics:** UFOs, Area 51, Predictions  
-**Recording date:** Unknown assembly or rebroadcast date. The selected transfer was filed as 1994-08-07 Dreamland.  
 
 [00:00:10] Sean David Morton:  
 And Mr. Meier has compiled a large composite of material, specifically three books that are all transcriptions of his conversations with these extraterrestrial beings who claim to be here to help us or at least observe.
@@ -194,7 +193,6 @@ It's, it's right up close. We've got a... I've got video of the base. I'll find 
 [00:15:20] Art Bell:  
 All right, no, I would love it. What about, what about video craft?
 
-[00:15:24] Art Bell:  
 What have you done?
 
 [00:15:25] Sean David Morton:  
@@ -264,7 +262,7 @@ And then there's the whole story about Eisenhower. That Eisenhower was swept awa
 Yes.
 
 [00:22:02] Sean David Morton:  
-supposedly actually took place at Area 51 back in 1955 at that big bowl-shaped valley where the Groom Lake facility was. The ship physically came down.
+Supposedly actually took place at Area 51 back in 1955 at that big bowl-shaped valley where the Groom Lake facility was. The ship physically came down.
 
 And that the agreement was that they could pretty much - that they could, so long as they provided us with lists of people that would be - that were to be abducted, and that the people that abducted - that were abducted were not harmed, that their memories were wiped, and that they were put back pretty much at the exact same place where they found them, everything would be fine.
 

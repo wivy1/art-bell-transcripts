@@ -66,7 +66,7 @@ And for that matter, this morning we will also add yet another new affiliate to 
 All right, to the telephone lines. It is the weekend, and here we go. On the toll-free line, you're on the air. Top of the morning. Where are you calling from, please?
 
 [00:23:41] Caller 1:  
-Hi, Art. I'm I'm calling from St. Louis over powerful KSD.
+Hi, Art. I'm calling from St. Louis over powerful KSD.
 
 [00:23:45] Art Bell:  
 Boy, I'll tell you that is some radio station.
@@ -90,7 +90,7 @@ Well, apparently they do. But you know, President Johnson signed a bill. You kno
 Well, I believe that there was a court ruling saying that, in essence, Mrs. Clinton was in fact a federal employee for all practical purposes. So, what do you call that? Husband elected president, wife putting together the nation's health care plan.
 
 [00:24:54] Caller 1:  
-Well, I think it's it's kind of skirting the issue. Don't you agree?
+Well, I think it's kind of skirting the issue. Don't you agree?
 
 [00:24:59] Art Bell:  
 Well, kind of. Of course. I mean, from what kind of a moral pulpit can you preach about nepotism when you are the number one practitioner?
@@ -126,7 +126,7 @@ Very. I see that in our state of Missouri, and you know, all we're doing is gett
 And so, you think he'll be reelected?
 
 [00:26:03] Caller 1:  
-Well, I don't know. This liberalism seems to be really catching fire. You know, I'm I'm a conservative like you are, and I I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only forty-three percent of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
+Well, I don't know. This liberalism seems to be really catching fire. You know, I'm a conservative like you are, and I I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only forty-three percent of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
 
 [00:26:25] Art Bell:  
 Anything can happen is exactly right. All right, I've got to take off. Thanks a million for the call.
@@ -135,7 +135,7 @@ Anything can happen is exactly right. All right, I've got to take off. Thanks a 
 Okay, thanks. Nice talking with you.
 
 [00:26:30] Art Bell:  
-Right, nice talking with you. And he said something, and I've never really said this because nobody's really even mentioned it. But did you know I don't vote straight Republican? I do not. There are, and I won't say who, but there are a couple of Democrats that I've voted for, and I just I don't do that. I don't vote anything straight. I study. I guess I conduct my voting the way I do my program. I try and study the issues. I am generally a conservative person, but I'm I'm not lockstep with anybody's party or philosophy, and I try and study each issue in person as they come along and make my own independent decision. I don't see how anybody can do it. Well, of course you can do it another way, but I don't do that. Does that surprise you?
+Right, nice talking with you. And he said something, and I've never really said this because nobody's really even mentioned it. But did you know I don't vote straight Republican? I do not. There are, and I won't say who, but there are a couple of Democrats that I've voted for, and I just I don't do that. I don't vote anything straight. I study. I guess I conduct my voting the way I do my program. I try and study the issues. I am generally a conservative person, but I'm not lockstep with anybody's party or philosophy, and I try and study each issue in person as they come along and make my own independent decision. I don't see how anybody can do it. Well, of course you can do it another way, but I don't do that. Does that surprise you?
 
 On the toll-free line, you're on the air. Hello. No, you're not. On the first-time caller line, though, you are on the air. Top of the morning.
 
@@ -199,7 +199,7 @@ That's a lot of mail, and most of it goes through without a problem.
 Uh huh. Well, I just call and sort of stick up for the post office.
 
 [00:29:29] Art Bell:  
-All right. Well, I'm I'm glad you did. Thank you.
+All right. Well, I'm glad you did. Thank you.
 
 [00:29:31] Caller 2:  
 Okay.
@@ -400,19 +400,19 @@ No, no, no. That's a misconception about the postal service. The there is a lot 
 There is really.
 
 [00:37:56] Caller 5:  
-I'm not kidding. People get hired by the fact that they have relatives that work in the service. It happens all the time. Let me tell you, Art. It's a living nightmare, and and you wonder why you know fellow employees are shooting each other. It's it's no accident. I mean,
+I'm not kidding. People get hired by the fact that they have relatives that work in the service. It happens all the time. Let me tell you, Art. It's a living nightmare, and and you wonder why you know fellow employees are shooting each other. It's no accident. I mean,
 
 [00:38:13] Art Bell:  
 Yeah. Well, what I've heard, and this is what I would like to ask you about, there's a very great deal of pressure. In other words, the the little guy, the sorter, those type people, they are under intense, continuous pressure, and that causes some of them to break. Is that about right?
 
 [00:38:31] Caller 5:  
-Some. It depends on who you are. Some, yes. Some are held to productivity standards which are rigidly enforced, while others aren't because you know they happen to be in a clique or have you know related to somebody. It's it's really a terrible situation. There's a lot of stress in there, a lot of anger, a lot of hatred.
+Some. It depends on who you are. Some, yes. Some are held to productivity standards which are rigidly enforced, while others aren't because you know they happen to be in a clique or have you know related to somebody. It's really a terrible situation. There's a lot of stress in there, a lot of anger, a lot of hatred.
 
 [00:38:54] Art Bell:  
 So, in other words, I should not be surprised when some of my mail gets ripped up or doesn't get to me.
 
 [00:39:00] Caller 5:  
-No, it's it's really from what I see and observe, it's it's pretty commonplace. You know, as a matter of fact, you know, you hear the stories all the time. Also, until it got caught, you know, and and got you know booted out the door. And let me tell you one story before I go. I actually observed somebody coming in our postal facility wearing a flak jacket, and he was he he was a temporary casual worker. He came in, he was intoxicated, wearing a flak jacket, armed with a thirty eight special.
+No, it's really from what I see and observe, it's pretty commonplace. You know, as a matter of fact, you know, you hear the stories all the time. Also, until it got caught, you know, and and got you know booted out the door. And let me tell you one story before I go. I actually observed somebody coming in our postal facility wearing a flak jacket, and he was he he was a temporary casual worker. He came in, he was intoxicated, wearing a flak jacket, armed with a thirty eight special.
 
 [00:39:30] Art Bell:  
 Oh well, that's good.
@@ -508,7 +508,7 @@ Yep.
 Okay, good. We got it corrected. Okay. I am curious, Representative. A lot of the people in the audience have heard about this, but they don't really have the faintest idea what it is. So, why did you do it, and what is it?
 
 [00:47:36] Charles Duke:  
-All right. Well, we in the state legislature are just constantly barraged with one more federal mandate after another. I know the people feel that the government is interfering with their lives frequently, but we feel it even more at the at the legislatures, and it's not unique to Colorado. It's it's everywhere.
+All right. Well, we in the state legislature are just constantly barraged with one more federal mandate after another. I know the people feel that the government is interfering with their lives frequently, but we feel it even more at the at the legislatures, and it's not unique to Colorado. It's everywhere.
 
 Out here in the West, we also have problems with relatively clean air compared with some other parts of the country, and so they're really picky about issues there. And we have some clean water issues. Colorado is a water generating state, and so there are a lot of people who are concerned with how we treat our water, and they seek federal relief. We've got Americans with Disabilities Act is one of those things. Certainly, the overall Clean Air Act that was passed by Congress, the emissions program, education, K-12 schools, the list goes on and on and on.
 
@@ -637,13 +637,12 @@ Well, I believe it will. One particular case that we have going for us is the ca
 
 That went all the way to the Supreme Court, and here's the good news for America, and that is that the Supreme Court affirmed New York's exemption from the federal mandate.
 
-[01:00:54] Charles Duke:  
 And the court further ruled that the United States government may not commandeer the resources of the state of New York; that they may only urge New York to comply. They may not require New York to comply. That's a very powerful ruling. It did reaffirm the Tenth Amendment.
 
 It is my belief, and the belief of of the legal consultants that I've talked to, that they would affirm the Tenth Amendment. That's why, in very many cases, you'll find that if a lawsuit begins, The government bureaucratic agent will settle. They do not want any of these cases getting to the Supreme Court because they feel confident. I'm sure the same as we do that the Supreme Court would affirm the Tenth Amendment immunity for states.
 
 [01:01:47] Art Bell:  
-In a way, what you're attempting is a bloodless revolution. I'm I'm I'm going to ask you if you would please.
+In a way, what you're attempting is a bloodless revolution. I'm going to ask you if you would please.
 
 [01:01:54] Charles Duke:  
 That's a strong word.
@@ -664,7 +663,6 @@ I I believe there is hope. You know, when I started this, we were reacting to th
 
 And so you know, I I was really frustrated with that, and I was saying, what can we do in order to protect. Do we have rights that we have not yet asserted?
 
-[01:03:50] Charles Duke:  
 And I've done an awful lot of reading. I was looking at the ultimatum resolution at one point. You're probably familiar with that.
 
 [01:03:57] Art Bell:  
@@ -702,7 +700,7 @@ Yes, I am.
 All right. There are many things proposed in state senates across the country that are wild and you know really never have a chance of passage. This thing though is going to pass, isn't it? What is the process? It's now through the House. It's going to go to the Senate. You expect passage there, and and I understand that your governor doesn't have to sign it. Is that right?
 
 [01:07:35] Charles Duke:  
-That's exactly correct. We our initial assessment is that there are very few governors that would be supportive of this kind of redistribution of power, which is ironic in a way because the governors would be in effect bigger fish on a smaller pond. But I suspect many governors may be trying to arrange some sort of a Washington appointment for themselves. That's certainly true here in Colorado, and and so they don't want to see the power redistributed. They expect to be the wielders of that power someday. I see. I don't think so. It's it's nice that it's isolated from the governor.
+That's exactly correct. We our initial assessment is that there are very few governors that would be supportive of this kind of redistribution of power, which is ironic in a way because the governors would be in effect bigger fish on a smaller pond. But I suspect many governors may be trying to arrange some sort of a Washington appointment for themselves. That's certainly true here in Colorado, and and so they don't want to see the power redistributed. They expect to be the wielders of that power someday. I see. I don't think so. It's nice that it's isolated from the governor.
 
 But in any case, it the process is it first goes to committee in the house and it passed that committee eight to one, and then we were having trouble getting it scheduled on the floor. That's under the control of leadership, of course. And you know, when you're in this business, Art, you know this as well as I do. You're you're not sure who your friends are, and so we imagined all sorts of weird and paranoid things, and finally we're able to get it scheduled in the house, and and it did pass 51 to 13 in the house. Of course, I'd been working the delegation up until that time, and I knew we had the votes to get it out of the house, and then in the Senate, when it does pass the House, then it goes to the Senate for a similar process.
 
@@ -749,7 +747,7 @@ All right. Very good.
 And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I I I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
-Well, we have cause to to feel that way, and and I'm I'm really happy that it's it's helping you as it has helped us.
+Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
 A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about thirty seven, nineteen thirty seven, have been the leader in infiltration of federal powers into states and individuals.
@@ -1011,7 +1009,7 @@ That is all correct.
 Listen, I've got another hour I can make available to you if you would like it.
 
 [01:24:23] Charles Duke:  
-That's fine with me. You know, if if the callers are interested in talking, I'm I'm willing to chat with them.
+That's fine with me. You know, if if the callers are interested in talking, I'm willing to chat with them.
 
 [01:24:29] Art Bell:  
 Yeah, they're all lit up. So let's keep going on our wildcard line. You're on the air with Representative Duke in Colorado. Hello.
@@ -1069,13 +1067,13 @@ Yes, I am.
 Good. I appreciate your being with us. I know it's a little after two o'clock in the morning now in Colorado.
 
 [01:28:26] Charles Duke:  
-Oh, it's all right. I can't sleep anyway when I'm talking about this subject, it is just for me. It's exciting, and you know, it's it's stimulating. So I'll have to. It'll take me a while to slow down after I hang up. Anyway,
+Oh, it's all right. I can't sleep anyway when I'm talking about this subject, it is just for me. It's exciting, and you know, it's stimulating. So I'll have to. It'll take me a while to slow down after I hang up. Anyway,
 
 [01:28:39] Art Bell:  
 It is. I the very same way when I do a program. It's exciting and stimulating, and I imagine a lot of your life now is wrapped up in in this particular measure, isn't it?
 
 [01:28:49] Charles Duke:  
-Indeed, it is. We've had these inquiries from the other states, and and talking with people, and and hearing the hope in their voice, and and hearing the just the good words that people have to say about this. I can tell you, it's it's without any question the most rewarding time of my life. Carrying this, I had no dream that it would do this.
+Indeed, it is. We've had these inquiries from the other states, and and talking with people, and and hearing the hope in their voice, and and hearing the just the good words that people have to say about this. I can tell you, it's without any question the most rewarding time of my life. Carrying this, I had no dream that it would do this.
 
 I really just thought I was going to put it forth, and well, we'll try to stand up to him on this EPA. And then the more I got to reading this and talking with people who are more scholarly than I, you know, and and and just trying to understand what kind of thing we're dealing with here, and then suddenly this came to me, and I thought, gosh, why don't we just do that? And then before I knew it, it just took off.
 
@@ -1139,7 +1137,7 @@ I think we owe Representative Duke and his state a great deal of gratitude. It's
 Well, we sort of have a track record. We have to uphold now.
 
 [01:32:33] Caller 13 (Jeff):  
-Well, I'm I'm impressed, and I'll I'll do what I can to support the state if any if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
+Well, I'm impressed, and I'll I'll do what I can to support the state if any if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
 
 [01:32:52] Art Bell:  
 Good question.
@@ -1331,7 +1329,7 @@ But the other thing you can do, this is a litmus test. You can hold every candid
 It probably means they're they've got federal stars in their eyes.
 
 [01:49:16] Charles Duke:  
-Indeed, and and there are many people who look to the federal government for the largesse that comes out of there, and for the money to be made from there. And there are people who do not wish to change the status quo at all, because frankly they're making a bundle off of it the way it is.
+Indeed, and there are many people who look to the federal government for the largesse that comes out of there, and for the money to be made from there. And there are people who do not wish to change the status quo at all, because frankly they're making a bundle off of it the way it is.
 
 [01:49:32] Art Bell:  
 What about the congressional and senate representatives from Colorado? I imagine they're not real warm and fuzzy about your resolution, are they?
@@ -1422,7 +1420,7 @@ Oh gosh, no doubt about it. It was the the ability to make your own decisions. t
 I'm not sure who said it, but somebody great said, "Our most profound right is the right to be left alone."
 
 [01:55:01] Charles Duke:  
-Well, that's similar to what I was what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't, I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's it's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
+Well, that's similar to what I was what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't, I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
 
 [01:55:27] Art Bell:  
 That's a good way to look at it. On our toll free line. You're on the air. Good morning. Hello there.
@@ -1684,7 +1682,7 @@ He was a very disturbed person. I think he had a drug addiction. He was a very t
 Well, if you know all that, then you probably know what grunge is. What's grunge?
 
 [02:12:08] Caller 23 (Sean):  
-Grunge is just a basic part of rock and roll. You have your basic guitar player, bass player, drummer, and the music. It changes a lot of ways that younger people feel, and just I don't know. It's it's kind of strange the way the way they. I'm basically from what I've heard, Nirvana didn't like the success that they had.
+Grunge is just a basic part of rock and roll. You have your basic guitar player, bass player, drummer, and the music. It changes a lot of ways that younger people feel, and just I don't know. It's kind of strange the way the way they. I'm basically from what I've heard, Nirvana didn't like the success that they had.
 
 [02:12:41] Art Bell:  
 They didn't like it.
@@ -2009,7 +2007,6 @@ Well, look, we'll stay on top of it. I promise you, and let us all pray that not
 [02:25:33] Caller 28 (George):  
 I agree.
 
-[02:25:34] Caller 28 (George):  
 All right, thank you, Art.
 
 [02:25:35] Art Bell:  
@@ -2238,7 +2235,7 @@ No, it becomes law, sir.
 Okay, then what would the scenario be in any case if any state was to decide to declare entire sovereignty? I mean, they hold quite a bit of. Well, I don't know.
 
 [02:36:33] Art Bell:  
-It's it's anybody's guess.
+It's anybody's guess.
 
 [02:36:36] Caller 31 (Bill):  
 They hold quite a bit of federal material.
@@ -2362,7 +2359,7 @@ Yes,
 I don't know much about the particular character in question, but it was, in fact, the man who called earlier did say that it was originally meant to describe the their look. Their, you know, the Levi's with no knees.
 
 [02:40:02] Art Bell:  
-Yeah, kind of a ragtag. Got it from the the the local, you know, cheap store. Look, yeah, I I understand.
+Yeah, kind of a ragtag. Got it from the the the local, you know, cheap store. Look, yeah, I understand.
 
 [02:40:12] Caller 32 (Tom):  
 It it's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they when they get on it.
@@ -2488,7 +2485,7 @@ The greenhouse effect was known some many years ago, and and the scientists of t
 Huh?
 
 [02:45:09] Caller 34:  
-It goes on and on to tell what the alternates were. Different alternate one was one way to cure the problem. Alternate two was second, and the third one was for an elitist group to leave. It's it's quite intriguing if you get into it. But I just thought perhaps you had some familiarity with it.
+It goes on and on to tell what the alternates were. Different alternate one was one way to cure the problem. Alternate two was second, and the third one was for an elitist group to leave. It's quite intriguing if you get into it. But I just thought perhaps you had some familiarity with it.
 
 [02:45:26] Art Bell:  
 No, I don't. But it sounds like something I would enjoy, so I'll look for it.
@@ -3005,7 +3002,7 @@ And you know, while the poor kids, of course, went. Grunge is this later version
 Keep it up, and I'm going to get suicidal.
 
 [03:09:19] Caller 44 (Sir Charles):  
-Well, you know, and it is. It's depressing. I don't personally can't stand listening to it. The young gentleman who committed suicide was just a reflection of this. I mean, if you sit there and think those thoughts all day long, you sing those songs all day long. Eventually, you're going to become like that, and it's it's a sad, I guess, sad sign of what the times are coming to.
+Well, you know, and it is. It's depressing. I don't personally can't stand listening to it. The young gentleman who committed suicide was just a reflection of this. I mean, if you sit there and think those thoughts all day long, you sing those songs all day long. Eventually, you're going to become like that, and it's a sad, I guess, sad sign of what the times are coming to.
 
 [03:09:40] Art Bell:  
 Well, music is a big influence. It it has been in my life, at least until recent years, I've done so much talk. I haven't had that much time for music, but I love it.
@@ -3022,7 +3019,7 @@ You're absolutely right, Art. And I just want to say you got a great show and ap
 [03:10:05] Art Bell:  
 Thank you and take care. All right, I'm going to say it one more time so everybody can hear it. I'm trying, trying without much luck, to hold my toll-free line open for our new affiliate in Springfield, Ohio. Springfield, Ohio. That is WBLY-AM. And if that's where you are, we're holding that line open for you.
 
-That number is 1-800-618-8255. It's the first time that we've been on the air in Springfield, Ohio, so I'm trying to celebrate by holding that line open for Ohioans. Would that be correct? One eight hundred six one eight eight two five five. And on the first-time caller line, you're on the air.
+That number is 1-800-618-8255. It's the first time that we've been on the air in Springfield, Ohio, so I'm trying to celebrate by holding that line open for Ohioans. Would that be correct? 1-800-618-8255. And on the first-time caller line, you're on the air.
 
 [03:10:50] Caller 45:  
 Good morning, Art.
@@ -3114,7 +3111,7 @@ Well, now these last two years, we got a lot of rain. Now I live about 20 miles 
 You know, I want to thank you on behalf of musicians all over the world for spending some time, enough time anyway, to to give Darin Isaacs a break that most musicians who are trying to earn their livings look for and look for, and most in most cases never find. And you've done a wonderful thing for him.
 
 [03:13:36] Art Bell:  
-Well, I hope so. His his product is wonderful. He is a particular genius, and and I think he's headed for Carnegie Hall. So I'm just trying to help out.
+Well, I hope so. His his product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.
 
 [03:13:46] Caller 47 (Texas Bob):  
 Yeah. Well, he's he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made twenty million dollars last year personally himself.
@@ -3182,7 +3179,7 @@ Now, if we allow this to happen, as I mentioned, I don't know. No one would hear
 [03:18:37] Art Bell:  
 All right, sir. We've got to hold it there. We're out of time. But listen to me. I. It's not that people don't care, and I think it's in a lot of ways wrong for you to make that accusation. people do care. People care about strife and hunger, and war around the world where it's occurring. I think it's just that a lot of Americans feel that it is not our position, as in ordering our youth, our young people, to shed their blood for somebody else's civil war, and that's exactly what it is-somebody else's civil war.
 
-I'm not even sure that the intervention in Sarajevo was proper, and what's going on in Gorazde right now and some other areas is awful. It's it's terrible. I admit that, but at the end of the day, after I've sat down and I've thought about it very carefully, it's not worth sending our young people to die for, and I I have not yet heard you ever make that case.
+I'm not even sure that the intervention in Sarajevo was proper, and what's going on in Gorazde right now and some other areas is awful. It's terrible. I admit that, but at the end of the day, after I've sat down and I've thought about it very carefully, it's not worth sending our young people to die for, and I I have not yet heard you ever make that case.
 
 On our toll-free line, you're on the air. Good morning. Where are you calling from, please?
 
@@ -3384,7 +3381,7 @@ I agree.
 And a couple of songs in Nirvana, I really like. Although they really don't have probably any, you couldn't really understand the meaning if you tried to find it. They do have a lot of meaning to me. It's a shame. I think that Kurt Cobain should be, if he's going to be hailed as some type of death rock star, he should be put down in the book of what not to do.
 
 [03:27:20] Art Bell:  
-I guess that's right. It is a disease, though, and so many of our great artists have gone that way. It's it's sad. It's just very sad, and I'm sad for you.
+I guess that's right. It is a disease, though, and so many of our great artists have gone that way. It's sad. It's just very sad, and I'm sad for you.
 
 I don't share the, you know, I I did I wasn't a fan of his or Nirvana, but I share your loss, and I understand it. And I've got to go because I'm almost out of time here.
 

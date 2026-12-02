@@ -2,7 +2,6 @@
 **Date:** 1995-07-21  
 **Host:** Art Bell  
 **Topics:** Open Lines, Public Restroom Lines, Alien Autopsy Film  
-**Recording date:** Originally aired Friday night, July 21, 1995, continuing into Saturday morning. The network lists a May 30, 2009 replay; the exact wrapper airing represented by this selected copy is unverified.  
 
 [00:00:23] Art Bell:  
 From the High Desert and the Great American Southwest. Good morning or good evening, whatever the case may be, and welcome to the largest live overnight talk radio program in America, maybe the largest of any kind all night in America.
@@ -34,7 +33,7 @@ Next couple of stories, I guess, several stories in a way about women, women at 
 
 The late ABC show did a piece on women in bathrooms, and it's all extremely sad. Apparently, women don't have, or one of their biggest complaints, period, is that they do not have bathrooms. There are not bathrooms for women, or enough bathrooms for women. So, I wonder what you make out of that? Not enough bathrooms for women. They showed long, long lines for women, and women were complaining bitterly that going to events, you know, movies and stage shows and wherever it is that women go, there are not enough women. Moreover, it takes them more time in the bathroom.
 
-Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's it's a real horror. I mean, I I would be horrified to be the one guy in a in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
+Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's a real horror. I mean, I I would be horrified to be the one guy in a in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
 
 Susan Smith, new details, the final hours, the final days before she killed her children. First, apparently, we found out she was trying to drive off a bridge with her children. In other words, she was going to commit suicide with her children. But one of her children began to cry, so she kept going, went on to the lake, where she first released the parking brake, was going to drown herself. Then pulled it back again.
 
@@ -180,13 +179,13 @@ Yes.
 I think they ought to take their parents, put them in jail with the kids, forever. Take the parents' belongings. If there's grandparents alive, put them in jail too and take their belongings too. I have never seen anything so sick in my entire life, you know, a robbery is bad enough, but beating some old man to death with a with an iron pipe - I don't care what. Yeah,
 
 [00:31:37] Art Bell:  
-and here this guy calls up and says it's racist to observe that they were black kids.
+And here this guy calls up and says it's racist to observe that they were black kids.
 
 [00:31:41] Caller 3 (Eric):  
 Yeah,
 
 [00:31:42] Art Bell:  
-and why? Probably he said something to encourage all of this to to get himself killed. He probably insulted them or made a racist slur or something. Something he's got no basis of evidence for whatsoever, but he said it.
+And why? Probably he said something to encourage all of this to to get himself killed. He probably insulted them or made a racist slur or something. Something he's got no basis of evidence for whatsoever, but he said it.
 
 [00:31:54] Caller 3 (Eric):  
 Absolutely, it reminds me like when the Dahmer thing was going on.
@@ -195,7 +194,7 @@ Absolutely, it reminds me like when the Dahmer thing was going on.
 Yeah,
 
 [00:31:58] Caller 3 (Eric):  
-there was some guy going around saying Dahmer was a racist. I mean, the guy what he ate like seventeen people, and they're worried about that he was a racist.
+There was some guy going around saying Dahmer was a racist. I mean, the guy what he ate like seventeen people, and they're worried about that he was a racist.
 
 [00:32:05] Art Bell:  
 Yeah.
@@ -219,7 +218,7 @@ Hi. I'm a huge fan of the show. I've been listening for a long time, and somethi
 Sure.
 
 [00:32:58] Caller 4 (Pat):  
-you know, something happening, and then it would happen, and it's really funny. A couple, something you said about you know Northern California being really quiet, and you know what you were saying about that.
+You know, something happening, and then it would happen, and it's really funny. A couple, something you said about you know Northern California being really quiet, and you know what you were saying about that.
 
 [00:33:08] Art Bell:  
 Yeah, I think that not good. In other words, yeah, the little quakes I think relieve the strain, and when you don't have one for a long time, it's time to start worrying.
@@ -228,7 +227,7 @@ Yeah, I think that not good. In other words, yeah, the little quakes I think rel
 Yeah, I know. Well, what I was going to tell you is the other night I was outside. It was an extraordinarily quiet night, and the stars were out and everything. And I was thinking to myself, you know, I just had that sense that it's coming. Yeah, you know,
 
 [00:33:34] Art Bell:  
-with your feeling about earthquakes, I suppose it is incumbent on me to ask you what made you go to California.
+With your feeling about earthquakes, I suppose it is incumbent on me to ask you what made you go to California.
 
 [00:33:41] Caller 4 (Pat):  
 That's a fair question. Actually, I lived in Anchorage for 12 years after that major one hit, and then you know I went to the military, you know, after that, and I ended up in Southern California because I was sent here by the military.
@@ -236,7 +235,7 @@ That's a fair question. Actually, I lived in Anchorage for 12 years after that m
 But I decided to stay in San Diego because I fell in love with my husband, and you know, I decided to blow off the fear of the earthquakes. But I, at the same time, knew that that was you know part of the package deal. That's
 
 [00:34:11] Art Bell:  
-fact. Yes. Well, San Diego is perhaps not as much at risk as north of the area.
+Fact. Yes. Well, San Diego is perhaps not as much at risk as north of the area.
 
 [00:34:18] Caller 4 (Pat):  
 Yeah, I agree with you. But I was just thinking how I don't know. I've just been listening to the show for the last year, and I just identified with. I've heard other callers call in and mention that you know something's going to be happening, and I had a real strong sense that I don't think necessarily San Diego per se, but it's been a long time since the - well, since 1989 that really bad one hit Northern Cal, and I don't know.
@@ -290,7 +289,7 @@ Yeah, 800 numbers are cheap now.
 Yeah, and I find it kind of
 
 [00:40:22] Art Bell:  
-a big bill. I mean, if you, you know, if you're selling some, it's a big bill. Now, I thought Santilli's motivations were straightforward and maybe a little more straightforward than a lot of the people in the UFO community, as you say, who are hawking this or that. Of course, everybody who comes on a radio show just about has written a book. Do you want to hold on?
+A big bill. I mean, if you, you know, if you're selling some, it's a big bill. Now, I thought Santilli's motivations were straightforward and maybe a little more straightforward than a lot of the people in the UFO community, as you say, who are hawking this or that. Of course, everybody who comes on a radio show just about has written a book. Do you want to hold on?
 
 [00:40:43] Caller 5 (Steve):  
 Sure, I'd love to.
@@ -338,10 +337,10 @@ Mm-hmm.
 So
 
 [00:43:30] Caller 5 (Steve):  
-that's
+That's
 
 [00:43:30] Art Bell:  
-true. Now what we've got here is not a product of today's computer generation, and really that is not a concern in this case. We have had talked to lots of people, have seen the 16-millimeter original black-and-white film, so it's a little different.
+True. Now what we've got here is not a product of today's computer generation, and really that is not a concern in this case. We have had talked to lots of people, have seen the 16-millimeter original black-and-white film, so it's a little different.
 
 [00:43:44] Caller 5 (Steve):  
 Well, if I was a betting man and I had $100, I'd put $40 down that Mr. Santilli's tape is genuine, $10 saying it's a fake, and $50 for myself. And I think, and I think, and again, I'm giving him the benefit of the doubt. I haven't seen his stills, and although the film may actually be from '47, we can't prove the date of the exposure.
@@ -353,7 +352,7 @@ Yeah.
 And like I said, the ability to create incredible forgeries with technology will get better and better, so we're going to need more convincing proof to convince the general populace, but again, I try to keep an open mind.
 
 [00:44:17] Art Bell:  
-All right, sir. Thank you. I would say, and I'm being honest with you, 90% of the faxes that I've received from people that have seen these photographs of the alleged alien abduction believe that it's real, and I'm going to stick my neck out too. And it's been chopped off before, so who cares? I tend to think it's real myself. I guess that's why I've been paying so much attention to this. I think it's real. Think these are real photographs. Now, or the photographs are authentically taken from the 16-millimeter film, which I think is real. If I were a betting person, I would bet the larger bit bit of the money on on it being real. Not saying I might not hedge it to some degree, but and I've got my neck out a little here. I I I tell you, it looks real to me. It's it's the damnedest set of photographs I've ever seen in my life.
+All right, sir. Thank you. I would say, and I'm being honest with you, 90% of the faxes that I've received from people that have seen these photographs of the alleged alien abduction believe that it's real, and I'm going to stick my neck out too. And it's been chopped off before, so who cares? I tend to think it's real myself. I guess that's why I've been paying so much attention to this. I think it's real. Think these are real photographs. Now, or the photographs are authentically taken from the 16-millimeter film, which I think is real. If I were a betting person, I would bet the larger bit bit of the money on on it being real. Not saying I might not hedge it to some degree, but and I've got my neck out a little here. I I I tell you, it looks real to me. It's the damnedest set of photographs I've ever seen in my life.
 
 And by the way, I said this yesterday, but I'm pretty proud of myself. I I've done a lot of work on these, and I have sharpened them. I've done a lot of enhancement work, not not changing the nature of the photographs, but getting more detail out of them than was originally in them. I've done a lot of work, and so we've got a wonderful set of five photographs that we have been given nearly exclusive permission by Ray Santilli to publish. They're going into the newsletter. The newsletter is going to be going out and will hit your house fully two or three weeks before the national release. So we've got some pretty hot stuff here.
 
@@ -370,10 +369,10 @@ Good morning, Art from KOGO Land. Hello. Hey, I would be well. You know, the stu
 Yeah,
 
 [00:48:04] Unknown Speaker 1:  
-that
+That
 
 [00:48:04] Caller 6:  
-might be a little concerned if somebody like Betty Friedan or Bella Abzug walked in and was standing next to me using the urinal the same way I do.
+Might be a little concerned if somebody like Betty Friedan or Bella Abzug walked in and was standing next to me using the urinal the same way I do.
 
 [00:48:14] Art Bell:  
 Yeah, well, I'm glad you're humored by all of this. I'm not. I think that if a woman came traipsing into the men's room while I was there, I would scream. Yeah.
@@ -469,7 +468,7 @@ There are a lot of people talking about that. I've even heard of simple majoriti
 Yeah, I think he may be onto something there. But I just wanted to get your opinion. First of all,
 
 [00:58:07] Art Bell:  
-you know, I want to say this about Pete Wilson. I don't, I don't much care for Pete Wilson. I find that while a lot of what he says, I agree with. I see him as a big bandwagon jumper. I mean, whatever it is, it's going by. It looks like it's going to be wagon going to the White House. He's jumping on it. 187.
+You know, I want to say this about Pete Wilson. I don't, I don't much care for Pete Wilson. I find that while a lot of what he says, I agree with. I see him as a big bandwagon jumper. I mean, whatever it is, it's going by. It looks like it's going to be wagon going to the White House. He's jumping on it. 187.
 
 [00:58:30] Caller 8 (Dennis):  
 Yeah.
@@ -514,7 +513,7 @@ Yeah. Did you hear the that former juror Michael Knox? He he was on Tom Snyder t
 Well,
 
 [00:59:33] Caller 8 (Dennis):  
-but I'm not sure if I agree with that.
+But I'm not sure if I agree with that.
 
 [00:59:35] Art Bell:  
 How many former witnesses? I'm sorry, jurors, have we heard from?
@@ -588,25 +587,25 @@ Yes,
 I want to
 
 [01:07:55] Art Bell:  
-call us toll free at 1-800-618-8255.
+Call us toll free at 1-800-618-8255.
 
 [01:08:01] Caller 9 (Robert):  
 For that,
 
 [01:08:01] Art Bell:  
-well, you're not. Look, now you just use the word again. I can't allow that word to go on the air.
+Well, you're not. Look, now you just use the word again. I can't allow that word to go on the air.
 
 [01:08:07] Caller 9 (Robert):  
 Okay, then. So
 
 [01:08:08] Art Bell:  
-now, so now, don't.
+Now, so now, don't.
 
 [01:08:09] Caller 9 (Robert):  
 I'm like is the jerk. Okay. Well,
 
 [01:08:11] Art Bell:  
-now when it's not necessary to say that either. I mean, even if it's true.
+Now when it's not necessary to say that either. I mean, even if it's true.
 
 [01:08:17] Caller 9 (Robert):  
 All right, I apologize.
@@ -630,7 +629,7 @@ Southern Pines, North Carolina.
 Yes, there it is. Right. And I'm glad I got into you. I really have been intrigued the past couple months. You were, oh boy, you were very complex, and actually perplexed over Operation Blackhole and the fact that you had it was very very oh, how do I describe it?
 
 [01:09:10] Art Bell:  
-freaked out
+Freaked out
 
 [01:09:11] Caller 10 (Joseph):  
 Yes, yes, sir, yes, sir. And there are some things I, I guess it's- June is over. I guess we wait until December on whether Japan, Indian Ocean, going with the series of earthquakes which your guest on Dreamland had talked about.
@@ -732,7 +731,7 @@ Well, for two reasons. After that gentleman, fact that Serbian gentleman faxed y
 And on another topic, I wanted to plug Dr. Goldberg. I don't know if you remember having him on, but
 
 [01:15:12] Art Bell:  
-of course I've had Dr. Bruce Goldberg on many times.
+Of course I've had Dr. Bruce Goldberg on many times.
 
 [01:15:15] Caller 12:  
 Yeah, well, I ordered some of his tapes that you know that I was interested in, and you know, people may not be interested in the subject, but one of them happened to be blank, the one I was interested in, and I called him the next day and left a message, and he was really sweet. He called me right back, and he sent me a replacement, and even sent me something extra. So just in these days of people not doing anything for anyone, right? I just I thought he's a great guy, and it's a great subject.
@@ -823,7 +822,7 @@ That's a very affirmative action.
 No, you turned me on to a you did in Bearcat XLT one of the last Mohicans
 
 [01:19:23] Art Bell:  
-scanner, yeah.
+Scanner, yeah.
 
 [01:19:24] Caller 14:  
 And I find it more entertaining.
@@ -866,7 +865,7 @@ So I've, I've got about possibly, maybe fifteen people out there listening to yo
 Have a
 
 [01:20:25] Art Bell:  
-good night. Yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, You're on the air. Hello.
+Good night. Yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, You're on the air. Hello.
 
 [01:21:33] Caller 15 (Rick):  
 Well, hi, Art. This is Rick from Reno.
@@ -911,10 +910,10 @@ Yeah.
 And so that that's got to put him right up there at top the list. Now, given a choice, let's say Dole got the the nod. Given a choice between Governor Wilson and Colin Powell,
 
 [01:23:19] Caller 15 (Rick):  
-yeah,
+Yeah,
 
 [01:23:20] Art Bell:  
-that'd be a hard choice.
+That'd be a hard choice.
 
 [01:23:22] Caller 15 (Rick):  
 Well, no, it's a no-brainer. It's Colin Powell, but I don't think he's interested.
@@ -926,7 +925,7 @@ Well, you say it's a no-brainer, but the election literally depends on Californi
 Yeah,
 
 [01:23:34] Art Bell:  
-and if Clinton loses California, he loses the election. I mean, that's all there is to it. It's gone. It's history.
+And if Clinton loses California, he loses the election. I mean, that's all there is to it. It's gone. It's history.
 
 [01:23:41] Caller 15 (Rick):  
 Yeah, I don't know if he can even win it with California. Hard to imagine a state he could carry right now, but you never know what's going to happen. Bob Dole is, you know, he's not that inspiring.
@@ -953,7 +952,7 @@ East of the Rockies, you're on the air.
 Hi,
 
 [01:27:56] Art Bell:  
-hello.
+Hello.
 
 [01:27:58] Caller 16:  
 Yes, have you ever heard of stories about aliens from outlaws from the West, like William Bonney, a.k.a. Billy the Kid?
@@ -1018,7 +1017,7 @@ Well, it is obvious, and I'm disturbed because I hear so. Well, one example. I I
 I, I call him president.
 
 [01:29:50] Caller 17 (Mickey):  
-Well, it's it's Bill or you know, well.
+Well, it's Bill or you know, well.
 
 [01:29:54] Art Bell:  
 Billery or. Yeah, but you know, you know. Look, if this nothing new. If you don't like a president, then you don't give him respect. And and I remember I, I- for years, for years they, they said that, "That cheap actor, that-"
@@ -1069,7 +1068,7 @@ Well, okay, okay. So then, if that if if the Teflon President means an artful pr
 Yes, but
 
 [01:31:33] Art Bell:  
-very artful.
+Very artful.
 
 [01:31:35] Caller 17 (Mickey):  
 Well, in, in the field of politics, both of them certainly. Reagan was and Bill is, whether you like it or not. I even object to the use of their two names in the same sentence.
@@ -1128,13 +1127,13 @@ Yeah, listen, I had a kind of kind of an idea, like maybe you might be intereste
 Well,
 
 [01:33:33] Caller 18 (Jim):  
-in times of art,
+In times of art,
 
 [01:33:34] Art Bell:  
-well, you know that's
+Well, you know that's
 
 [01:33:36] Caller 18 (Jim):  
-ah, I like seeing cats.
+Ah, I like seeing cats.
 
 [01:33:38] Art Bell:  
 Well, you're going to see them. There'll be photographs of my cats in there.
@@ -1312,7 +1311,7 @@ Well, actually, I thought the criticism was rather muted because he said that an
 Well.
 
 [01:39:37] Art Bell:  
-talk about. I mean, go find another job. Anybody else, throw them in jail for ten years.
+Talk about. I mean, go find another job. Anybody else, throw them in jail for ten years.
 
 [01:39:42] Caller 20 (Bob):  
 He knows about aberrant behavior and and how you know if if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
@@ -1323,10 +1322,7 @@ Other concern I have is that I'm convinced that there's a lot of rotten fish reg
 There's some good men there, but I'm not excited yet. And you're on a portable phone.
 
 [01:40:20] Caller 20 (Bob):  
-Yeah,
-
-[01:40:20] Caller 20 (Bob):  
-and I apologize. That's all I've got, and I know you don't like them. So-
+Yeah, and I apologize. That's all I've got, and I know you don't like them. So-
 
 [01:40:24] Art Bell:  
 All right, well, I I appreciate the call, sir. Thank you. I mean, it was bearable. I I could just tell by the hum, which is why you should buy the Tropez, so you don't have that rotten hum. And then if a neighbor's on, why, of course you've got got other problems because then there'll be what's called a carrier interference, and it really sounds awful to the degree that you can't even hear who you're talking to sometimes.
@@ -1370,13 +1366,13 @@ Yeah, pretty young. First off, I love President Reagan. I think, in my book, tha
 Yes.
 
 [01:41:29] Caller 21:  
-is it's the safest way for us to go to the bathroom. We know that we are safe if we're together in a group.
+Is it's the safest way for us to go to the bathroom. We know that we are safe if we're together in a group.
 
 [01:41:33] Art Bell:  
 Why-
 
 [01:41:34] Caller 21:  
-would you? If you're one alone, some bad guy might grab you and hurt you.
+Would you? If you're one alone, some bad guy might grab you and hurt you.
 
 [01:41:36] Art Bell:  
 On the way to the bathroom.
@@ -1483,7 +1479,7 @@ Doctor Democrat.
 Ah,
 
 [01:47:32] Caller 23 (Doctor Democrat):  
-well, good morning, Art.
+Well, good morning, Art.
 
 [01:47:33] Art Bell:  
 Proof that we don't screen calls. Yes, Doc. What's going on?
@@ -1528,7 +1524,7 @@ It's impossible, actually. So, in other words-
 Yeah, but here's the thing.
 
 [01:48:38] Art Bell:  
-what the president said is impossible.
+What the president said is impossible.
 
 [01:48:40] Caller 23 (Doctor Democrat):  
 There's there's other elements of concern besides quotas and what have you.
@@ -1558,13 +1554,13 @@ You mean like? You mean like? You mean like no preference, no peace?
 Well, some people feel that way,
 
 [01:49:13] Art Bell:  
-but not most people. That's that's really what you're saying.
+But not most people. That's that's really what you're saying.
 
 [01:49:16] Caller 23 (Doctor Democrat):  
 No, the fact of the matter is, and they did another poll, you know, between Clinton and Dole, and they asked who could handle affirmative action better. 44% said Clinton, only 36% Dole. So I don't think Dole would consider-
 
 [01:49:30] Art Bell:  
-that a badge of honor for Bob Dole.
+That a badge of honor for Bob Dole.
 
 [01:49:34] Caller 23 (Doctor Democrat):  
 Well, here's the thing. I think what's happening here is that Clinton and the Democrats are stealing issues from the Republicans.
@@ -1671,10 +1667,10 @@ Oh.
 Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet
 
 [01:53:19] Unknown Speaker 5:  
-they
+They
 
 [01:53:19] Art Bell:  
-all? I would. Yes, I have a very good memory for voices.
+All? I would. Yes, I have a very good memory for voices.
 
 [01:53:22] Caller 25:  
 Exactly, and it's very obvious. I think myself too, as far as what I hear, people's differences in their voices. A guy called me, asked you, he was confused about a fellow who called the week before, and you threw out the name Charlie, but that wasn't the caller's real name. Who had called? He made a comment that this guy sounded like the cartoonist who wrote you up in that cartoon. He said that
@@ -1698,7 +1694,7 @@ Oh, look! I don't doubt it for a second. I'll bet you Benson listens to my show.
 It may have been a brother,
 
 [01:53:56] Art Bell:  
-down in Phoenix.
+Down in Phoenix.
 
 [01:53:57] Caller 25:  
 Somebody very close to him, if not him, was calling you, and you could tell just by the way he pronounced his words and the way he spoke. But I don't think you picked up on that one necessarily. Maybe I don't remember the children.
@@ -1905,7 +1901,7 @@ Oh yeah, I've done that a couple of times.
 You, you have?
 
 [02:02:00] Caller 28:  
-only in bars.
+Only in bars.
 
 [02:02:02] Art Bell:  
 Really?
@@ -1932,7 +1928,7 @@ If a man were to do the opposite and break into a woman's room, what do you thin
 Well, he'd probably get
 
 [02:02:24] Art Bell:  
-jail time. Jail time is what he'd get. All right. Thank you very much for the call.
+Jail time. Jail time is what he'd get. All right. Thank you very much for the call.
 
 But I think we can all see through it, can't we, guys? The the two women at a time thing is what busted you. See, everything else might be explained. Yeah, sure. A little extra time because you got to fool the dispenser. I'll give you that. But given that, there is still a gigantic disparity to the degree that women are breaking into men's rooms now. And and I say that is caused primarily by two women going at a time. Now, if women would stop that practice, I'll bet you the time in the bathrooms would be cut by-I'm, I'm going to say by half. And how much would that alleviate the problem? Probably totally. Wouldn't even be an issue.
 
@@ -1954,10 +1950,10 @@ I saw. Yeah, I saw. I've already seen them, but the problem with them is that th
 Well, some of them are that way because
 
 [02:03:59] Art Bell:  
-that is that is not representative of the original photograph. So
+That is that is not representative of the original photograph. So
 
 [02:04:03] Caller 29 (Scott):  
-well, well, not all those are from the original photograph. For example, there's the the close-up of the leg.
+Well, well, not all those are from the original photograph. For example, there's the the close-up of the leg.
 
 [02:04:09] Art Bell:  
 That I thought was very good.
@@ -2075,7 +2071,7 @@ I think I know how the FBI is going to handle this investigation. I think their 
 Well, actually, you would think if all was going on that has been alleged, then the active duty guys ought to be raiding the retired guys.
 
 [02:15:15] Caller 31:  
-Well, yeah, you would think so, but of course, it's it's different. There's a double standard when it's-
+Well, yeah, you would think so, but of course, it's different. There's a double standard when it's-
 
 [02:15:20] Art Bell:  
 I bet, actually, if you checked into it, you'd find you know what else was there?
@@ -2162,10 +2158,10 @@ Well, that would be after the fact, so it wouldn't help.
 Well, I mean, before, if they know they got a trouble kid,
 
 [02:23:07] Art Bell:  
-yeah,
+Yeah,
 
 [02:23:08] Caller 33 (Don):  
-they're going to go to court and say, "Hey, he's not ours no more legally."
+They're going to go to court and say, "Hey, he's not ours no more legally."
 
 [02:23:12] Art Bell:  
 Well,
@@ -2260,7 +2256,7 @@ Why was he shot? Was this some random shooting?
 Yeah, he came out, and I've been-I've been wondering if anybody was caught or anything on this, and I don't know how to find out. I don't
 
 [02:26:58] Art Bell:  
-know. I I couldn't tell you either. Other than to call the town in question and inquire about the investigation.
+Know. I I couldn't tell you either. Other than to call the town in question and inquire about the investigation.
 
 But I do know this: In modern America, it is said it is now more likely. At one time, if you were going to be murdered, the great likelihood was that the murderer would be somebody that you know. It would be a passion murder. It would be somebody in your family, one of your so-called friends, somebody you know.
 
@@ -2374,10 +2370,10 @@ So it has become genetic?
 Oh, I don't know about that. More-
 
 [02:33:46] Art Bell:  
-well then, more like
+Well then, more like
 
 [02:33:48] Caller 36 (Brian):  
-a learned response, I guess.
+A learned response, I guess.
 
 [02:33:49] Art Bell:  
 Well, learned response. Well then, so then when the women are at the end of the aisle, they're not going to disturb anybody, and they still go together, right?
@@ -2392,19 +2388,19 @@ Well, that's a good question. But I just always assumed, like in my mother's day
 You mean in the polite old days?
 
 [02:34:12] Caller 36 (Brian):  
-right?
+Right?
 
 [02:34:13] Art Bell:  
 And
 
 [02:34:13] Caller 36 (Brian):  
-so it just becomes something that's just- it's-
+So it just becomes something that's just- it's-
 
 [02:34:16] Art Bell:  
 True. These days, should that occur, why, it doesn't even interrupt the chewing,
 
 [02:34:20] Caller 36 (Brian):  
-right?
+Right?
 
 [02:34:20] Art Bell:  
 All right, thank you very much for the attempt and the call, but I don't think it has yet successfully been. Although that was a good step at trying to explain it, and that somehow then it became genetically from that point ingrained in women. But nah, there's more to it. You know it. I know it.
@@ -2460,7 +2456,7 @@ A lot of times ladies go to the restroom in twos because-
 Yes.
 
 [02:37:26] Caller 37 (PJ):  
-if they've never been there before, they don't know if there's doors on the stalls or if the lock on the door is broke, and women are a lot more modest than men, and they don't like for other ladies to open the door and walk in on them.
+If they've never been there before, they don't know if there's doors on the stalls or if the lock on the door is broke, and women are a lot more modest than men, and they don't like for other ladies to open the door and walk in on them.
 
 [02:37:38] Art Bell:  
 Yeah. Well, nobody likes that. Think men like that? They don't like that either. There's easy ways to handle that. You, you put your foot up there and- or your hand, and you just hold it closed. That's all.
@@ -2502,10 +2498,10 @@ Generally the places I've done is like in bars or places where there's only, lik
 And where you can lock the door when you get inside,
 
 [02:38:49] Caller 37 (PJ):  
-right?
+Right?
 
 [02:38:49] Unknown Speaker 7:  
-huh.
+Huh.
 
 [02:38:50] Art Bell:  
 Okay, but something like that.
@@ -2514,7 +2510,7 @@ Okay, but something like that.
 But now in a public place like at a sports arena,
 
 [02:38:54] Art Bell:  
-yes.
+Yes.
 
 [02:38:55] Caller 37 (PJ):  
 I've never done that.
@@ -2523,7 +2519,7 @@ I've never done that.
 Yeah. Well, that's what they're talking about. They're talking about. Well,
 
 [02:38:58] Caller 37 (PJ):  
-see, there's another thing about ladies. Men, 90% of men do not wash their hands after they urinate.
+See, there's another thing about ladies. Men, 90% of men do not wash their hands after they urinate.
 
 [02:39:05] Art Bell:  
 Now, see now, how do you? But-
@@ -2549,7 +2545,7 @@ Great to hear from you. Let me turn my radio off.
 All-
 
 [02:39:45] Caller 38:  
-have the answer as to why women go to the bathroom in pairs.
+Have the answer as to why women go to the bathroom in pairs.
 
 [02:39:48] Art Bell:  
 God knows this has got to be solved shortly, or the program's going to end and we'll never know why.
@@ -2620,73 +2616,73 @@ So I give up on this issue. I give up. It's obvious to me that nobody has a good
 
 West of the Rockies, you're on the air. Hello. Hello.
 
-[02:42:39] Caller 39 (Derek, Glock Glutton):  
+[02:42:39] Caller 39 (Derek):  
 Well, hello, how are you?
 
 [02:42:39] Art Bell:  
 Well, I'm okay.
 
-[02:42:41] Caller 39 (Derek, Glock Glutton):  
+[02:42:41] Caller 39 (Derek):  
 As soon as I turn my radio down, huh?
 
 [02:42:42] Art Bell:  
 Yes, thank you.
 
-[02:42:43] Caller 39 (Derek, Glock Glutton):  
+[02:42:43] Caller 39 (Derek):  
 This is Derek from Phoenix, Glock Glutton, and, and the guy who got carried away the other night, called Charlie a punk. I apologize for saying that on your, on your program.
 
 [02:42:54] Art Bell:  
 Why? Why?
 
-[02:42:54] Caller 39 (Derek, Glock Glutton):  
+[02:42:54] Caller 39 (Derek):  
 Well, it was true. I just, I just got carried away and I wanted to make a few more points and I just started freaking out, you know, because Charlie, Charlie exudes that kind of response to people, you know, he just kind of-
 
 [02:43:04] Art Bell:  
 He does, and he is a punk, so there's nothing to apologize.
 
-[02:43:07] Caller 39 (Derek, Glock Glutton):  
+[02:43:07] Caller 39 (Derek):  
 Thank you kindly. I think women go to the restroom in groups to talk about men.
 
 [02:43:12] Art Bell:  
 So do I.
 
-[02:43:13] Caller 39 (Derek, Glock Glutton):  
+[02:43:13] Caller 39 (Derek):  
 I mean, talk about sex.
 
 [02:43:14] Art Bell:  
 So do I.
 
-[02:43:15] Caller 39 (Derek, Glock Glutton):  
+[02:43:15] Caller 39 (Derek):  
 Do all their well?
 
 [02:43:16] Art Bell:  
 I don't know. I don't know if it's sex, you know, but maybe it is. It may be. We have no way of knowing, but yeah, they go there to talk. I'm, I'm sure of it.
 
-[02:43:25] Caller 39 (Derek, Glock Glutton):  
+[02:43:25] Caller 39 (Derek):  
 You know, a nice thing happened to me today. Before we- before I forget to, to mention it, I was sitting here opening my mail that I hadn't gotten a while, and guess what I found?
 
 [02:43:33] Art Bell:  
 What?
 
-[02:43:34] Caller 39 (Derek, Glock Glutton):  
+[02:43:34] Caller 39 (Derek):  
 A refund check for my Tropez 900DL telephone for ten bucks.
 
 [02:43:39] Art Bell:  
 Oh, listen. There's nobody like the C. Crane Company.
 
-[02:43:43] Caller 39 (Derek, Glock Glutton):  
+[02:43:43] Caller 39 (Derek):  
 Oh, they're, they're the best.
 
 [02:43:45] Art Bell:  
 Yes, they are.
 
-[02:43:46] Caller 39 (Derek, Glock Glutton):  
+[02:43:46] Caller 39 (Derek):  
 They are the best. Anyway, I just, I just didn't have anything burning just to say. It just sure was nice finding a ten-dollar check for a great telephone.
 
 [02:43:55] Art Bell:  
 Thanks, my friend.
 
-[02:43:56] Caller 39 (Derek, Glock Glutton):  
+[02:43:56] Caller 39 (Derek):  
 Bye bye now.
 
 [02:43:56] Art Bell:  
@@ -2724,7 +2720,7 @@ All right. Well, what do you want to know about an external antenna?
 Well, I bought one today,
 
 [02:45:25] Art Bell:  
-and
+And
 
 [02:45:26] Caller 40 (Pat):  
 I had to get a European coaxial adapter.

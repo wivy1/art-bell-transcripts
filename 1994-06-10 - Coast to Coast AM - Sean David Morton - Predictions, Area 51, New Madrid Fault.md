@@ -2,7 +2,6 @@
 **Date:** 1994-06-10  
 **Host:** Art Bell  
 **Guest:** Sean David Morton  
-**Contributors:** Ross Mitchell (announcer)  
 **Topics:** Predictions, Area 51, New Madrid Fault  
 
 [00:00:21] Art Bell:  
@@ -35,7 +34,7 @@ We did it for a TV series called UFO Contactees, which is still in the work. And
 What what can you tell me? Let me let me try something here. I'm hearing a little bit of something or another, so let me try something here. Okay, that may be better. Anyway, Sean, what can you tell me about the Billy Meier case?
 
 [00:06:38] Sean David Morton:  
-goodness me. well, it's we just got finished writing a film about the case called Message from the Pleiades. We have a development deal right now with a fairly substantial, fairly substantial film company. As far as the Meier case goes, in my consideration, there were only two really good UFO cases, or should I say, two of the best of the UFO cases, and that was the Travis Walton case and the Billy Meier case. The Meier case has been ongoing since Meier was about five years old. He's had contacts with a number of different alien races. He has over fifteen hundred thirty-five millimeter photographs, or did at one time. There's there are metal samples in the case. There are over a hundred and so eyewitnesses in the case. There is, of course, the some fifteen hundred thirty-five millimeter photograph. photographs. There's video. There's film. It's basically from an evidence standpoint the best UFO case ever.
+Goodness me. well, it's we just got finished writing a film about the case called Message from the Pleiades. We have a development deal right now with a fairly substantial, fairly substantial film company. As far as the Meier case goes, in my consideration, there were only two really good UFO cases, or should I say, two of the best of the UFO cases, and that was the Travis Walton case and the Billy Meier case. The Meier case has been ongoing since Meier was about five years old. He's had contacts with a number of different alien races. He has over fifteen hundred thirty-five millimeter photographs, or did at one time. There's there are metal samples in the case. There are over a hundred and so eyewitnesses in the case. There is, of course, the some fifteen hundred thirty-five millimeter photograph. photographs. There's video. There's film. It's basically from an evidence standpoint the best UFO case ever.
 
 [00:07:37] Art Bell:  
 All right. Not everybody knows what the Billy Meier case is. Give us a thumbnail sketch.
@@ -51,10 +50,10 @@ They've given Meier knowledge about planets in the solar system, the nature of t
 Right.
 
 [00:08:56] Sean David Morton:  
-So it's it's considered by most. It's a very controversial case.
+So it's considered by most. It's a very controversial case.
 
 [00:09:01] Art Bell:  
-is it considered to have a high reliability factor? In other words, you said there were 150 witnesses to what?
+Is it considered to have a high reliability factor? In other words, you said there were 150 witnesses to what?
 
 [00:09:07] Sean David Morton:  
 To the various sightings that Meier had, to Meier physically disappearing on various occasions.
@@ -63,13 +62,13 @@ To the various sightings that Meier had, to Meier physically disappearing on var
 Really?
 
 [00:09:16] Sean David Morton:  
-Well, Wendell Stevens saw him just vanish. Crowds of people have seen him just disappear, and because so many people have actually physically seen the ships, there was one period when the ships actually put on a display for one of Meier's group, where there were about 12 people on the hill or so, and there were three or four ships maneuvering up and down a valley. There was film and video footage of one of the craft, one of the UFOs, actually involved in. I wouldn't call it a dogfight, but there was a Swiss jet fighter that was swooping the craft, and the craft was moving out of the way and disappearing and reappearing on the other side again, and and it's just it's it's just considered the best UFO case in the world, and and the reason I was interested in making a film about it was just because of the fact that this is sort of the grown up version of ET. I think it's becoming very very widely accepted now that that there is something to UFOs, that there are races in the universe.
+Well, Wendell Stevens saw him just vanish. Crowds of people have seen him just disappear, and because so many people have actually physically seen the ships, there was one period when the ships actually put on a display for one of Meier's group, where there were about 12 people on the hill or so, and there were three or four ships maneuvering up and down a valley. There was film and video footage of one of the craft, one of the UFOs, actually involved in. I wouldn't call it a dogfight, but there was a Swiss jet fighter that was swooping the craft, and the craft was moving out of the way and disappearing and reappearing on the other side again, and and it's just it's just considered the best UFO case in the world, and the reason I was interested in making a film about it was just because of the fact that this is sort of the grown up version of ET. I think it's becoming very very widely accepted now that that there is something to UFOs, that there are races in the universe.
 
 [00:10:12] Art Bell:  
 Interesting though, you mentioned that, and then you mentioned Travis Walton, and you did not mention Corona.
 
 [00:10:20] Sean David Morton:  
-okay, I go along with Corona and Roswell. I'm talking about physical contact cases.
+Okay, I go along with Corona and Roswell. I'm talking about physical contact cases.
 
 [00:10:25] Art Bell:  
 I see. All right.
@@ -81,7 +80,7 @@ As far as from an evidence point of view, you're right. Roswell, Corona, but tha
 All right,
 
 [00:11:21] Sean David Morton:  
-look. Grown up version of ET.
+Look. Grown up version of ET.
 
 [00:11:22] Art Bell:  
 Yeah, look, you've been intimately involved, I guess, in this case and in some of the other major cases, and you sound like a rational person to me. How convinced are you that this is all the real thing?
@@ -92,10 +91,10 @@ I'd say 90% of it. It's actually UFO hoaxes are very rare. I'd say 90% of what's
 So many people find that when you're in a UFO case, you're investigating something, you eventually come to a wall. You eventually come to a the end of the maze,
 
 [00:12:04] Art Bell:  
-exactly
+Exactly
 
 [00:12:04] Sean David Morton:  
-where there's where you don't know what's on the other side of the wall. And so many people, because just because of the way the mind works, instead of simply being calm and quiet about it and simply saying, well, this is what I know, this is what I know, and this is what I don't know, and then being quiet and allowing what you don't know to come to you, a lot of people will sort of run screaming out to the weeds, saying that you know these are the conclusions which I draw, and not realize that a lot of this stuff doesn't ultimately doesn't make any sense.
+Where there's where you don't know what's on the other side of the wall. And so many people, because just because of the way the mind works, instead of simply being calm and quiet about it and simply saying, well, this is what I know, this is what I know, and this is what I don't know, and then being quiet and allowing what you don't know to come to you, a lot of people will sort of run screaming out to the weeds, saying that you know these are the conclusions which I draw, and not realize that a lot of this stuff doesn't ultimately doesn't make any sense.
 
 [00:12:32] Art Bell:  
 Well, I have to say though, the UFO community is slow. It seems to declare something in its own realm to be a fraud. In other words, it almost hangs on to these things in in almost a hope.
@@ -158,7 +157,7 @@ Oh, there's something out there, definitely something out there. Yeah. And I, on
 How many times did you meet up with Wackenhut?
 
 [00:16:37] Sean David Morton:  
-well, virtually every time we went out there. The only, you know, I used to lead tours out to the area where I've probably led maybe fifty tours or so of people just in Los Angeles that wanted to go see something, and we probably saw something on maybe forty or so of those tours.
+Well, virtually every time we went out there. The only, you know, I used to lead tours out to the area where I've probably led maybe fifty tours or so of people just in Los Angeles that wanted to go see something, and we probably saw something on maybe forty or so of those tours.
 
 [00:16:51] Art Bell:  
 Did you come back with any good video?
@@ -249,7 +248,7 @@ No, I've just seen the. All we've seen is the discs or the brilliant balls of li
 Fifty one, or is that segment of your life over?
 
 [00:23:28] Sean David Morton:  
-Well, it's it's not that it's over. There's just not. I mean, I'll explain to you what I think is going on there, and I'll just let you know some of the stuff that I'm that I'm working on that I just think is interesting. I it is my belief that a number of the that most of the saucer technology and a lot of the really weird stuff has been actually moved out of fifty one and was moved out probably around the beginning of this year.
+Well, it's not that it's over. There's just not. I mean, I'll explain to you what I think is going on there, and I'll just let you know some of the stuff that I'm that I'm working on that I just think is interesting. I it is my belief that a number of the that most of the saucer technology and a lot of the really weird stuff has been actually moved out of fifty one and was moved out probably around the beginning of this year.
 
 Just to let you know what I know, this is I have some very very high sources in the government. My my dad used to be vice president of TRW, and he was a public relations director for NASA. And I've got two godfathers who walked on the moon, and my uncle Donnie was a was an admiral in the Office of Naval Intelligence. So I've got a lot of sources-guys who were ex-CIA and guys who were ex-ex-ONI-who basically, if I submit my questions to them in a certain way, they can find things out and give me yes or no's and let me know what's happening. And this is, to the best of my knowledge, what's going on over there right now.
 
@@ -259,19 +258,19 @@ The facility itself, as I said, Dreamland or the Box or Area 51 or the Project, 
 I also had a huge advantage, Art, as an investigator in the first part of this whole thing, because of the fact that I had a number of people, or there were quite a few people, actually running around saying that they worked at Groom Lake, that they had access to information, that they actually been to the facility, and I had access of being literally probably the only human being on Earth who hadn't worked there, who had actually physically seen the place because I found this mountain that looked right down on the base. So for about six months or so before I started letting people know where this mountain was, and before it became a massive Nevada tourist attraction, I had the advantage of being able to talk to people and and say, well, you tell me what the base looks like, and you draw me a schematic, and you tell me what's here and what's there, and and I'll believe you. So, here's what I think was going on. What what happened was is that when when whoever these guys are, who seem to be above the military, who seem to have or literally above our government or most the governments of the world that have access to whatever this type of technology was, there were requests, formal requests that came from the base to the Department of Energy or the Atomic Energy Commission that run the test site and to the legitimate military at Nellis. I mean, not even the commander at Nellis could actually go to the facility during this period of time,
 
 [00:26:12] Sean David Morton:  
-and the requests were for them to turn off their radar on Wednesday nights between about dusk, about 6 p.m. and about 1 a.m. Well, of course the military and the Department of Energy said, you know, no way, we're not going to do it. And because of this lack of cooperation with whoever was working there, suddenly the saucers then began to test on the public side of the valley. Literally below cloud cover, usually is the best nights to go out there. Were Wednesday nights from about 6 p.m. until about 1 a.m. And these things would literally test 50 to 100 feet off the ground.
+And the requests were for them to turn off their radar on Wednesday nights between about dusk, about 6 p.m. and about 1 a.m. Well, of course the military and the Department of Energy said, you know, no way, we're not going to do it. And because of this lack of cooperation with whoever was working there, suddenly the saucers then began to test on the public side of the valley. Literally below cloud cover, usually is the best nights to go out there. Were Wednesday nights from about 6 p.m. until about 1 a.m. And these things would literally test 50 to 100 feet off the ground.
 
 [00:26:45] Art Bell:  
 Right,
 
 [00:26:45] Sean David Morton:  
-they were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of ' 91, and one of these things swooped my car, and I chased after it with a friend of mine, and and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
+They were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of ' 91, and one of these things swooped my car, and I chased after it with a friend of mine, and and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
 
 [00:27:10] Art Bell:  
 How how good is your videotape?
 
 [00:27:13] Sean David Morton:  
-it's it's right up close. We've got a I've got video of the base. I'll send you some of the stuff if you want, Art.
+It's right up close. We've got a I've got video of the base. I'll send you some of the stuff if you want, Art.
 
 [00:27:21] Art Bell:  
 I would love it. What about what about video of craft? What have you got?
@@ -283,13 +282,13 @@ I've got a video that was taken with a twelve times lens from about in the middl
 All right,
 
 [00:27:38] Sean David Morton:  
-which is not a lot when you're out in the desert.
+Which is not a lot when you're out in the desert.
 
 [00:27:40] Art Bell:  
 Right. What can you see? I mean I mean I can't see the video. You you've seen it. You took it.
 
 [00:27:46] Sean David Morton:  
-It's a big. It's a it's a glowing disc. The disc itself, you can see it. It's a whitish blue color. You can see an energy field actually going around the outside of it. It seems to be actually creating some kind of bubble actually around the ship. And when you get very very close on it, there seem to be. It looks kind of like a bat plane. You see kind of these weird edges on it, and it's it's hovering and then it moves up into the corner of the video and does a little zip and then comes down. And as I said, it was my belief that this thing actually malfunctioned or it actually physically landed or something happened to it where it landed in the desert. And then I chased after the thing with my car, and of course there were security guys around it virtually right away.
+It's a big. It's a it's a glowing disc. The disc itself, you can see it. It's a whitish blue color. You can see an energy field actually going around the outside of it. It seems to be actually creating some kind of bubble actually around the ship. And when you get very very close on it, there seem to be. It looks kind of like a bat plane. You see kind of these weird edges on it, and it's hovering and then it moves up into the corner of the video and does a little zip and then comes down. And as I said, it was my belief that this thing actually malfunctioned or it actually physically landed or something happened to it where it landed in the desert. And then I chased after the thing with my car, and of course there were security guys around it virtually right away.
 
 [00:28:23] Art Bell:  
 Do you think this is alien technology that we have acquired from them through some sort of deal, which is one story, or do you think this is our own technology?
@@ -309,7 +308,7 @@ Well, no, because I don't like I don't like talking negatively about people on y
 All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times. Yes. And I don't recall any claims, Sean, that he ever saw any alien being at all.
 
 [00:29:53] Sean David Morton:  
-Well, like like I said, it's it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that I think that some very credible witnesses have actually physically seen alien beings at the facility.
+Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that I think that some very credible witnesses have actually physically seen alien beings at the facility.
 
 [00:30:48] Art Bell:  
 Can you go any farther with it? In other words, what kind of deal have we made with these aliens?
@@ -327,22 +326,22 @@ Right.
 And the complaints from the people were that the ordnance that had actually bounced off the saucer created these huge holes in the top of their houses, and 14 people were killed in car accidents because there was a blackout of Los Angeles at the time. And the military would never admit what the object was, would never say that we were directly being attacked by the Japanese. So from from then until the crashes in Roswell and Corona, and it is my belief that those crashes occurred, that they were two ships that were traveling in tandem that that ran into a microwave grid that was being thrown up by the RX27 microwave towers in Socorro, New Mexico. The microwave grid did something to damage the antimatter engines of the craft. One of them exploded, leaving all of the leaving all of the debris in Mack Brazel's field. The other one got a big hole in it from the other craft exploding, and then crashed in Corona. That we were able to actually pick up an alien being. That a number of them actually did survive. That the story then goes that from this we made some kind of deal that there was a trade and an exchange of ambassadors, so to speak. These creatures seemed to be at the end of a genetic breeding curve. They needed genetic material. They wanted access to this planet to come and go as they please. Since we now had certain technology to actually shoot them down, and we pretty much fell for it hook, line, and sinker. And this whole thing began about 1955, and actually about 53. And then there's the whole story about Eisenhower. That Eisenhower was swept away from to Edwards Air Force Base during a golf game. That there was a meeting with Eisenhower with a number of these alien beings and the ships themselves. That apparently the scientists were just comatose. They couldn't imagine the fact that they we felt that we had the highest technology anywhere in the universe. And now here these beings were flying their ships around, totally shocking our religious people and our scientific people, that there was an official exchange of ambassadors. Literally, that scene that you saw at the end of Close Encounters of the Third Kind,
 
 [00:33:54] Art Bell:  
-yes,
+Yes,
 
 [00:33:55] Sean David Morton:  
-supposedly actually took place at Area 51, back in nineteen fifty-five. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were were were to be abducted, and that the people that abducted that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
+Supposedly actually took place at Area 51, back in nineteen fifty-five. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were were were to be abducted, and that the people that abducted that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
 
 [00:34:24] Art Bell:  
 God, what a story! Do you believe all that?
 
 [00:34:27] Sean David Morton:  
-I'm I'm about ninety percent sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They they see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this this horrifically terrifying experience that's now being covered by a hypnotic mask,
+I'm about ninety percent sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They they see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this this horrifically terrifying experience that's now being covered by a hypnotic mask,
 
 [00:35:31] Art Bell:  
-trying to fight its way to consciousness,
+Trying to fight its way to consciousness,
 
 [00:35:33] Sean David Morton:  
-trying to fight its way to consciousness, and now you're seeing, you know, in all of the material that's coming out now on abductions. I mean, it's just become a mass phenomena. The the people, I guess, which you can say the scoffers or the non-believers will say, well, this whole abduction phenomenon is just the same. It it's just leprechauns and fairies and goblins and ghouls, and you know, it used to be these things, and now it's just little green men. Well, my attitude is, well, if it used to be these things hundreds of years ago, then and we're simply renaming the phenomenon. Doesn't this show you that the phenomenon has been going on not just for 40 years, but possibly for hundreds of years?
+Trying to fight its way to consciousness, and now you're seeing, you know, in all of the material that's coming out now on abductions. I mean, it's just become a mass phenomena. The the people, I guess, which you can say the scoffers or the non-believers will say, well, this whole abduction phenomenon is just the same. It it's just leprechauns and fairies and goblins and ghouls, and you know, it used to be these things, and now it's just little green men. Well, my attitude is, well, if it used to be these things hundreds of years ago, then and we're simply renaming the phenomenon. Doesn't this show you that the phenomenon has been going on not just for 40 years, but possibly for hundreds of years?
 
 [00:36:12] Art Bell:  
 All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
@@ -412,7 +411,7 @@ But there is some some saucer stuff going on out there, and that would make tota
 Really? You think it was on the job training with new technology?
 
 [00:41:42] Sean David Morton:  
-It's it's possible. It would make sense. I mean, that's why that's why they would test on a Wednesday. Monday they would fly in all the pilots, and the pilots were you know usually out partying or getting drunk on the weekends or what have you. So Monday was was the day that they would lay out the mission specs for the week. Tuesday was what they called nuts and bolts day, where they got to look over the shoulders of the engineers and make sure the gauges were working and everything was working right. Wednesday they were at their mental and physical peak, so they flew the mission. Thursday was usually debriefing, and it gave them actually an extra day if they wanted to do more flying or something didn't work right. And Friday was kind of barbecue day where everybody got together and bonded and sort of swapped stories, and everybody flew home.
+It's possible. It would make sense. I mean, that's why that's why they would test on a Wednesday. Monday they would fly in all the pilots, and the pilots were you know usually out partying or getting drunk on the weekends or what have you. So Monday was was the day that they would lay out the mission specs for the week. Tuesday was what they called nuts and bolts day, where they got to look over the shoulders of the engineers and make sure the gauges were working and everything was working right. Wednesday they were at their mental and physical peak, so they flew the mission. Thursday was usually debriefing, and it gave them actually an extra day if they wanted to do more flying or something didn't work right. And Friday was kind of barbecue day where everybody got together and bonded and sort of swapped stories, and everybody flew home.
 
 [00:42:20] Art Bell:  
 Boy, you know an awful lot about this.
@@ -457,7 +456,7 @@ Well, we spoke about this, I guess, night night before last.
 Right.
 
 [00:45:50] Sean David Morton:  
-Yeah, it has a lot to do with the, well, not not, well, the atomic testing is just. All I can say is it's just it's insane. It's it's got to stop. It's it's so weakened the Earth's crust in in so many different ways.
+Yeah, it has a lot to do with the, well, not not, well, the atomic testing is just. All I can say is it's just it's insane. It's got to stop. It's so weakened the Earth's crust in in so many different ways.
 
 The Bolivian earthquake was unique in the fact, and as I said, we talked about this about two nights ago on your show. It's significant because of the fact that it was 400 miles down. The magnitude of the quake on the old Richter scale was an 8.1, and on what's called the FW, the surface wave centers or the FWSs, it was a I believe it came up at a 7.4. it's just the fact that on at that particular side, it's basically I believe a precursor for a much larger quake in the New Madrid region.
 
@@ -529,7 +528,7 @@ Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually
 [00:54:04] Sean David Morton:  
 So I managed to basically I just rented my house and sold a lot of stuff that I had, and I just started traveling around the world.
 
-And it was there that I traveled to India and I lived in India for a period of time, and I lived at the Dalai Lama's compound in Dharamsala, in northern India. And it was the Dalai Lama who told me to go to this monastery that I lived in called Tengboche, and Tengboche is at the foot of Ama Dablam. It's it's in Nepal, just about sixty miles or so from the border of Tibet.
+And it was there that I traveled to India and I lived in India for a period of time, and I lived at the Dalai Lama's compound in Dharamsala, in northern India. And it was the Dalai Lama who told me to go to this monastery that I lived in called Tengboche, and Tengboche is at the foot of Ama Dablam. It's in Nepal, just about sixty miles or so from the border of Tibet.
 
 [00:54:35] Sean David Morton:  
 You could actually see if you climb up on one of the mountains, you can you could see on a good day Mount Everest down the valley there. And I lived at this monastery for eight months, and there I specifically trained in earth healing techniques, prayer, meditation, astral travel, a lot of the things, just basically the things that they taught, the basic the basic skills of learning how to control the mind, how to quiet the spirit, how to center oneself, and once you get to that point, you can then pick up the energy and pick up the feeling of the of the planet.
@@ -544,7 +543,7 @@ I think, yeah, I did. I there's a whole other story as to how it happened. I got
 Yeah, that's good. That's good. So so there's your background,
 
 [00:55:26] Sean David Morton:  
-but it gave me a solid background in fundamentalist Christianity, a solid background in the original languages and the original texts of the ancient scriptures, a solid background in Hinduism, in Tibetan Buddhism. I then, when I was back in the United States, I studied with a lot of American Indian elders here because I wanted a cosmology. I very much feel that in the coming days ahead, as the times get more dangerous, a lot of people are going to be returning. Are going to be returning, obviously, to a much more spiritual lifestyle, and that there's very much a difference between having a religion and being spiritual.
+But it gave me a solid background in fundamentalist Christianity, a solid background in the original languages and the original texts of the ancient scriptures, a solid background in Hinduism, in Tibetan Buddhism. I then, when I was back in the United States, I studied with a lot of American Indian elders here because I wanted a cosmology. I very much feel that in the coming days ahead, as the times get more dangerous, a lot of people are going to be returning. Are going to be returning, obviously, to a much more spiritual lifestyle, and that there's very much a difference between having a religion and being spiritual.
 
 [00:56:06] Art Bell:  
 Is that process underway now?
@@ -601,7 +600,7 @@ Because they think it's Canada now, because the magnetic pole has actually shift
 I had R. W. Whitfield on the program. He thought the magnetic poles would shift. There would be one very quick shift. Do you agree with that?
 
 [01:02:51] Sean David Morton:  
-it's possible. It it seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes Europe, but it's very very far off in the distant future. Well, it's like twenty.
+It's possible. It it seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes Europe, but it's very very far off in the distant future. Well, it's like twenty.
 
 [01:03:16] Art Bell:  
 Do you know where it strikes?
@@ -622,7 +621,7 @@ All right. I've heard others say it will strike in Nevada. I just wanted to be s
 I don't I don't think so. I don't I don't. I mean it could hit anywhere,
 
 [01:03:39] Art Bell:  
-but well that's true. All right, Sean. Hold on. We're at the bottom of the hour. Sean Morton is my guest, and at least here's one guest who says it will not be Nevada that evaporates in a meteor strike or whatever. For that I'm thankful. We'll be back with more from the CBC Radio
+But well that's true. All right, Sean. Hold on. We're at the bottom of the hour. Sean Morton is my guest, and at least here's one guest who says it will not be Nevada that evaporates in a meteor strike or whatever. For that I'm thankful. We'll be back with more from the CBC Radio
 
 [01:05:28] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -631,7 +630,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radi
 Well, my guest is Sean Morton. We'll get back to Sean in just a moment. Fascinating session once again this morning. It's been quite a week, hasn't it? Sean's talking about UFOs, Area 51. Sean's talking about predictions for the next 30 years, very specific predictions. And we'll get back to Sean Morton in just a moment. Sean,
 
 [01:05:59] Sean David Morton:  
-yes, sir.
+Yes, sir.
 
 [01:05:59] Art Bell:  
 Okay, welcome back again.
@@ -784,7 +783,7 @@ Yes, sir. If you recall, Art, don't whether it was Vance or a caller the other n
 All right, sir. Thank you, Sean. Are we going to be left alone? Are we the cause, basically, of a lot of this? And are we? I guess it's your view. We are not going to be left alone.
 
 [01:16:10] Sean David Morton:  
-Well, when you're talking about left alone, I mean, I don't think the United States is going to be invaded. It's sort of like the it's sort of like the story of the farmer that has a son who who goes out and breaks his leg and becomes lame, and all the other people in the town say, " Oh, it's it's so terrible. What's happened to your son? Such an evil thing." And the farmer says, " Well, how do you know?" And the next day, the emperor comes and takes all the other sons in the town to go fight and die in a war, except the young, the one farmer's son because he's broken his leg. I see the natural catastrophes in the United States. Even though there's going to be a great deal of destruction, not a lot of loss of life at first because there's going to be warnings. The planet itself is going to begin to warn us to get out of harm's way. But the geological disasters are going to continue to bankrupt the federal government, continue to bankrupt state governments, and basically lead to a breakup of power, very much like the Black Plague did in Europe, breaking the hold that the Catholic Church had and centralized government had on Europe. I think you're going to see a political renaissance in the United States as the federal government begins to collapse, you're going to see a series of states begin to secede from the union, and I've been saying this since 1990 that it's going to be a foot race between Texas, Alaska, or Hawaii as to who is going to be the first state to actually say we've had enough, secede from the federal union, and actually become an independent independent country, an independent republic, and it will be this secession of the state that will then lead to a political, scientific, and cultural renaissance in America that has been unparalleled in hundreds of years.
+Well, when you're talking about left alone, I mean, I don't think the United States is going to be invaded. It's sort of like the it's sort of like the story of the farmer that has a son who who goes out and breaks his leg and becomes lame, and all the other people in the town say, " Oh, it's so terrible. What's happened to your son? Such an evil thing." And the farmer says, " Well, how do you know?" And the next day, the emperor comes and takes all the other sons in the town to go fight and die in a war, except the young, the one farmer's son because he's broken his leg. I see the natural catastrophes in the United States. Even though there's going to be a great deal of destruction, not a lot of loss of life at first because there's going to be warnings. The planet itself is going to begin to warn us to get out of harm's way. But the geological disasters are going to continue to bankrupt the federal government, continue to bankrupt state governments, and basically lead to a breakup of power, very much like the Black Plague did in Europe, breaking the hold that the Catholic Church had and centralized government had on Europe. I think you're going to see a political renaissance in the United States as the federal government begins to collapse, you're going to see a series of states begin to secede from the union, and I've been saying this since 1990 that it's going to be a foot race between Texas, Alaska, or Hawaii as to who is going to be the first state to actually say we've had enough, secede from the federal union, and actually become an independent independent country, an independent republic, and it will be this secession of the state that will then lead to a political, scientific, and cultural renaissance in America that has been unparalleled in hundreds of years.
 
 [01:17:47] Art Bell:  
 Well, that's quite a prediction. All right, Sean, let's take another call. Wildcard line, you're on the air with Sean Morton.
@@ -838,7 +837,7 @@ I heard about that, Sean.
 It was called Operation Shockwave,
 
 [01:19:46] Art Bell:  
-right?
+Right?
 
 [01:19:46] Sean David Morton:  
 And Shockwave was going to ignite these bombs, and they were-they said they were relatively small. They were like twenty-five thousand to about sixty thousand pound. What they called cheese cutters, ammonium nitrate bombs.
@@ -876,7 +875,7 @@ That is impressive.
 And I'm as I said, I'm I'm. You'll have it in your hands tomorrow. I'm sorry I couldn't. I sent it off to you. It's
 
 [01:23:07] Sean David Morton:  
-quite all right. Mail today.
+Quite all right. Mail today.
 
 [01:23:08] Art Bell:  
 Quite all right.
@@ -925,7 +924,7 @@ The New Madrid earthquake that you're talking about is that prediction part of t
 No,
 
 [01:29:12] Art Bell:  
-no,
+No,
 
 [01:29:13] Sean David Morton:  
 I didn't. No, I don't. I didn't have anything to do with Vance's predictions at all. I came along simply as a as an individual who thought the story was very interesting.
@@ -937,7 +936,7 @@ Now, as far as the fifty predictions that he's put out, they did predict a massi
 
 First off, only God knows when most of this stuff is actually going to happen. What I see is that I see I see chains of events, and I see that when one thing happens, that a number of other things other things occur.
 
-It's very much doing this kind of work when I get a vision or I where I see a picture of something happening, it's very much like channel surfing in the dark without a TV guide. It's it's about twenty percent inspiration and about eighty percent perspiration because when I get these flashes and these images, I try to I try to coordinate as much information as possible to try to verify the things that I'm saying.
+It's very much doing this kind of work when I get a vision or I where I see a picture of something happening, it's very much like channel surfing in the dark without a TV guide. It's about twenty percent inspiration and about eighty percent perspiration because when I get these flashes and these images, I try to I try to coordinate as much information as possible to try to verify the things that I'm saying.
 
 [01:31:07] Art Bell:  
 Can you in some way describe to us who do not see what you see how you see it? Do you see it in kind of a physical sense?
@@ -958,10 +957,10 @@ Oh boy!
 And I'm seeing the whole Pacific Northwest building in this. Now, Southern California again after the Northridge earthquake, the energy that was building up around Southern California has has very much dissipated. It's been it's been how can I say it's just gone. I mean it it seems very
 
 [01:33:10] Art Bell:  
-quiet,
+Quiet,
 
 [01:33:11] Sean David Morton:  
-exhausted. Yes.
+Exhausted. Yes.
 
 [01:33:12] Art Bell:  
 All right. Do you want to give us aside from what you've just said any other predictions that you have?
@@ -982,10 +981,10 @@ Please do, and touch on one other thing for me, Sean.
 Yes, sir.
 
 [01:34:17] Art Bell:  
-again, because so many stations have joined us, what you had to say about Korea last hour was very important. Please repeat it.
+Again, because so many stations have joined us, what you had to say about Korea last hour was very important. Please repeat it.
 
 [01:34:24] Sean David Morton:  
-Okay. that basically what I can tell you is that about 72 hours ago, we sent a squadron of B-52s there, along with YF-22 stealth fighters and stealth bombers. There, as we speak in Tokyo now, from the same source that gave me that, he talked about how the Koreans. It was in his opinion that the Koreans, and this was a man who used to work counterterrorism, that North Korea had in fact six atomic weapons, two old style ones and four newer ones. That they had just what we're most worried about had just developed the delivery systems, specifically the guidance systems and what have you, to be able to possibly take a shot at at Tokyo. And we've we've we've answered that. I mean, just just today in the news, I believe it was Clinton who said that if if a nuclear attack in fact, takes place, that would be the end of North Korea, and we're getting we're getting ready to go in, guns blazing to do something about it. I don't know how we can't. We've got to go in and take out some of these positions because we can't just leave a loose cannon like North Korea just kind of laying around.
+Okay. that basically what I can tell you is that about 72 hours ago, we sent a squadron of B-52s there, along with YF-22 stealth fighters and stealth bombers. There, as we speak in Tokyo now, from the same source that gave me that, he talked about how the Koreans. It was in his opinion that the Koreans, and this was a man who used to work counterterrorism, that North Korea had in fact six atomic weapons, two old style ones and four newer ones. That they had just what we're most worried about had just developed the delivery systems, specifically the guidance systems and what have you, to be able to possibly take a shot at at Tokyo. And we've answered that. I mean, just just today in the news, I believe it was Clinton who said that if if a nuclear attack in fact, takes place, that would be the end of North Korea, and we're getting we're getting ready to go in, guns blazing to do something about it. I don't know how we can't. We've got to go in and take out some of these positions because we can't just leave a loose cannon like North Korea just kind of laying around.
 
 [01:35:28] Art Bell:  
 Well, since you're in the business of predictions, how do you see this unwinding? In other words, what do you see happening?
@@ -1024,7 +1023,7 @@ Yeah, well, that emotion is not limited to the Secret Service.
 Yeah,
 
 [01:39:03] Art Bell:  
-but nevertheless, we're talking about the safety of the president.
+But nevertheless, we're talking about the safety of the president.
 
 [01:39:07] Sean David Morton:  
 Right. So you can't bump off a king without having the cooperation of the palace guard. So anyway, we gave the warning, and we felt it was going to happen between between the first of June and the twenty fifth of July, and that it would have something to do with Serbia, that it could in fact be a Serbian who assassinates President Clinton, possibly. And this is weird because it fits into a whole other pattern with him getting involved in Serbia.
@@ -1052,7 +1051,7 @@ All right. He spoke of the Antichrist in the beginning of the show, and I believ
 All right,
 
 [01:40:33] Caller 3:  
-all right.
+All right.
 
 [01:40:34] Sean David Morton:  
 Okay, I can I can comment on that. Let me take let me take the Antichrist first. It is when you're talking about the eleventh the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, " Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
@@ -1189,10 +1188,10 @@ That I've got to see.
 And someone else is on the moon by George Leonard too, and you can see the photographs of big puffy clouds floating across the backside of the moon, and get the photographs of the Tsiolkovsky crater where there seems to be a body of water of some kind.
 
 [01:50:09] Art Bell:  
-forgive me if I doubt, but I'm going to have to see this to believe it.
+Forgive me if I doubt, but I'm going to have to see this to believe it.
 
 [01:50:11] Sean David Morton:  
-I'm I'm I was stunned when I saw a lot of the stuff myself, because so much of what we know about the moon and what's been released just doesn't seem to be what's what's actually going on.
+I'm I was stunned when I saw a lot of the stuff myself, because so much of what we know about the moon and what's been released just doesn't seem to be what's what's actually going on.
 
 [01:50:22] Art Bell:  
 All right, on the wild card line, you're on the air with Sean Morton. Hello.
@@ -1262,7 +1261,7 @@ There were of course classes every day. Meditation was very very strict. There w
 
 The monks themselves have a magnificent sense of humor. It was actually kind of a scary situation too, because there was a lot of there were a lot of I guess what you would call Tibetan warriors that were using that valley to actually smuggle arms Tibet. I've never actually been to Tibet. I was in Nepal. I was right on the border. But the monks themselves have a wonderful sense of humor.
 
-We there's a sign over the monastery that says ten thousand monks, ten thousand religions, where it has a lot to do with your own personal development through a very very rigid aspect of meditation, learning things like astral travel, learning about not only past lives but future lives, understanding how the planet itself works. But it's it's rigorous. But it was it was one of the most amazing times of my life. One of the most frightening and yet one of the most enlightening.
+We there's a sign over the monastery that says ten thousand monks, ten thousand religions, where it has a lot to do with your own personal development through a very very rigid aspect of meditation, learning things like astral travel, learning about not only past lives but future lives, understanding how the planet itself works. But it's rigorous. But it was it was one of the most amazing times of my life. One of the most frightening and yet one of the most enlightening.
 
 [01:53:50] Art Bell:  
 While we're on the subject, there was a twenty twenty story on reincarnation, which doggone it I missed. I don't know if you happened to catch it or not. Are you a believer in reincarnation?
@@ -1280,7 +1279,7 @@ Yes.
 Why? Why? Why do you believe that? I mean, on what brought you to that faith? Why?
 
 [01:54:10] Sean David Morton:  
-Because I've I've I've had too much direct experience with my own energy, with understanding where the energy comes from. I believe that that reincarnation exists because energy is never killed. That energy does not, in fact, die. I believe that we incarnate as groups on this planet to learn with each other, to constantly work out different aspects and different phases of existence until we become perfected souls and spirits that then allow us to move on to bigger and better things, greater plans.
+Because I've had too much direct experience with my own energy, with understanding where the energy comes from. I believe that that reincarnation exists because energy is never killed. That energy does not, in fact, die. I believe that we incarnate as groups on this planet to learn with each other, to constantly work out different aspects and different phases of existence until we become perfected souls and spirits that then allow us to move on to bigger and better things, greater plans.
 
 [01:54:46] Art Bell:  
 Yeah, that's about the traditional belief, all right. On the wild card line, you're on the air with Sean Morton. Hello.
@@ -1322,7 +1321,7 @@ Correct.
 Call the wild card lines, area seven zero two seven two seven one two nine
 
 [01:55:30] Art Bell:  
-right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it on the toll-free line. You're on the air with Sean Morton.
+Right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it on the toll-free line. You're on the air with Sean Morton.
 
 [01:55:38] Art Bell:  
 Hello.
@@ -1348,7 +1347,6 @@ Hi, Bill.
 [01:55:44] Sean David Morton:  
 Ahimsa.
 
-[01:55:44] Sean David Morton:  
 Is it Bill?
 
 [01:55:45] Caller 7 (Bill):  
@@ -1375,10 +1373,10 @@ Oh, well, this is, well, let me, let me jump up on my soapbox for a second. You'
 I really can't get on the establishment media because every time, every time I send my predictions to the newspapers or to the or or to the TV stations, I've, I've been on TV three times on Channel Nine
 
 [01:56:42] Caller 7 (Bill):  
-well we're hamstrung in this country by old old fashioned paradigms you realize that
+Well we're hamstrung in this country by old old fashioned paradigms you realize that
 
 [01:56:46] Sean David Morton:  
-well but it's also because of the fact that that I've got this girl who runs the news desk at Channel Nine, and I send her stuff all the time, and I say, look, this is when it's going to happen. She says, look, I can't get you on the air because the lady who edits me is scared to death of this type of thing, and they feel that they have a responsibility to not panic the public.
+Well but it's also because of the fact that that I've got this girl who runs the news desk at Channel Nine, and I send her stuff all the time, and I say, look, this is when it's going to happen. She says, look, I can't get you on the air because the lady who edits me is scared to death of this type of thing, and they feel that they have a responsibility to not panic the public.
 
 My attitude is is that the more we start talking about this, the more we start talking about not only the predictions and and let me talk. Let me boil down to what's really important.
 
@@ -1449,7 +1447,7 @@ Which means that if if the people do their job and if sections of Seattle are go
 Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around it, yes. my geology teacher at Eastern Washington University said that Spokane is not earthquake prone, you know. But I tend to disagree because how can they tell, you know, so deep under the earth, you know?
 
 [02:01:39] Sean David Morton:  
-Well, it's it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
+Well, it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
 
 [02:02:11] Caller 8 (Al):  
 Well, you know, Idaho had an earthquake last week. You know, five point five.
@@ -1479,7 +1477,7 @@ Well, I should have. I get the U.S. Geological Survey reports every week. Let me
 David Copperfield. Do you know anything about this man that flies and flies with people outside of a studio? Now I know he's a magician, but do you think he might have an affiliation with an alien intelligence?
 
 [02:03:01] Art Bell:  
-caller, thank you.
+Caller, thank you.
 
 [02:03:03] Sean David Morton:  
 Well, all right. I have no idea, Alf. I don't know. He's
@@ -1521,7 +1519,7 @@ I was, I'm telling you, I was having that same dream. I don't know, I don't know
 I don't know,
 
 [02:03:52] Sean David Morton:  
-did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. you know, he is the president of the United States. He should be prayed for for guidance and wisdom.
+Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. you know, he is the president of the United States. He should be prayed for for guidance and wisdom.
 
 [02:04:12] Caller 9 (Paul):  
 Oh, for sure, yes.
@@ -1575,7 +1573,7 @@ There seems to be a lot of that going around.
 Yeah. Anyway, Sean, my question to you is, you were on the Montel Williams show
 
 [02:05:06] Sean David Morton:  
-on the 27th of December, yeah?
+On the 27th of December, yeah?
 
 [02:05:07] Caller 10 (Matt):  
 Right, and he said he was going to go up with you to Area 51.
@@ -1598,12 +1596,11 @@ Well, not storming in. I mean, we were going to take him on top of the hill, may
 So you're you're saying he whimped out?
 
 [02:06:15] Sean David Morton:  
-yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
+Yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
 
 [02:06:30] Art Bell:  
 There there you go.
 
-[02:06:30] Art Bell:  
 Excuse as to why though? How?
 
 [02:06:33] Sean David Morton:  
@@ -1634,7 +1631,7 @@ Richard Richard Hoagland. Yes, it will be. I'll give a number.
 Okay, and what is your the fax number there?
 
 [02:07:29] Art Bell:  
-it's area code 702-727-8499.
+It's area code 702-727-8499.
 
 [02:07:35] Caller 11:  
 Okay, I was just calling on that. I have just started listening from Phoenix, Arizona, KFYI.
@@ -1658,7 +1655,7 @@ Okay, thanks.
 Right. All right, we're going to have to pause here at the top of the hour for the news. Sean Morton is my guest. I warn you, if this kind of thing disturbs you before it's too late for you, turn the radio off. For the rest of you, we'll be right back.
 
 [02:08:41] Ross Mitchell:  
-you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
+You're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:09:00] Art Bell:  
 My guest is Sean Morton. I sense a lot of you will want copies of this program, and I would ask be gentle with our answering service, please. They get swamped. You can order a copy of this program by dialing area code 503-664-7966. Let me repeat that number. It's good twenty four hours a day. Area code 503-664-7966.
@@ -1678,7 +1675,7 @@ Okay, good. Let me once again to any of the listeners that want to get my book, 
 Sean, there are a lot of people worried about about this country and about where it's going and about civil unrest and all the rest of it. Somebody faxes the following: Do you think there will be martial law in America this summer?
 
 [02:10:47] Sean David Morton:  
-not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late ' 95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
+Not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late ' 95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
 
 You're going to see sweeps for guns throughout most of the most of the cities. You're going to see gangs actually working in concert with as shock troops, I guess you might say, working with. Well, I can't even call them federal authorities because I think that a lot of them will actually be like like Hessians, like foreign mercenaries. But it's just going to be in the major cities, and a lot of this is going is going to have to do with my with the breakup of the federal union.
 
@@ -1711,10 +1708,10 @@ The leader of the fallen angels. You're exactly right.
 And
 
 [02:13:47] Sean David Morton:  
-if you look in, if you look in,
+If you look in, if you look in,
 
 [02:13:47] Art Bell:  
-one at a time, please.
+One at a time, please.
 
 [02:13:48] Sean David Morton:  
 Sorry.
@@ -1732,7 +1729,7 @@ Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious 
 He was he was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
-Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's it's it's it's somewhat scary. you know, and and I just I'm I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's it's it's it's a demonic situation.
+Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. you know, and and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
 
 [02:15:11] Art Bell:  
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?
@@ -1752,7 +1749,7 @@ Nevertheless, with a lot of what you're saying, a hundred years ago, we'd have b
 [02:16:03] Sean David Morton:  
 This is true. This is true because I also believe in reincarnation, and I also believe in certain spiritual concepts which are still found in the Great Pyramid, which are still found in the original text. And I believe that that much of modern Christianity was was corrupted by the Roman Catholic Church when many of the New Testament scriptures were rewritten. When anybody who disagreed with the church was killed for many thousands of years. Well, for the last two thousand year epic. We've been under a lot of imprisonment by a lot of theos, a lot of theology that simply just doesn't work because it's not in tune with the first five books of the Old Testament and the original initial Mosaic code. And I know exactly what that what that gentleman's saying.
 
-And I asked the exact same questions when I got interested in the Billy Meier case to begin with. I was the first one to notice that Semyaza was the leader of the fallen angels in in the Book of Enoch, and it made me very suspicious of everything that was going on. Made me certainly want to double check what's happening. And I'm I'm not saying that Billy Meier knows everything. I'm not saying the Pleiadians know everything. My biggest beef with that entire case is the fact the Pleiadian state they won't help us. They they give Billy Meier future information and he locks it up at a vault in Switzerland. And then every time one of his predictions come through, he he marches it out, saying, " Look, I locked it up on the vault on this day. See, I'm right, but I'm not going to tell you what's going to happen." And the Pleiadians have basically said, " Look, you guys are on your own. We're not going to, we won't. If this world gets destroyed, we're not going to lift a finger to help you one way or the other. So tough. You're you made your bed. Now you're going to have to lie in it."
+And I asked the exact same questions when I got interested in the Billy Meier case to begin with. I was the first one to notice that Semyaza was the leader of the fallen angels in in the Book of Enoch, and it made me very suspicious of everything that was going on. Made me certainly want to double check what's happening. And I'm not saying that Billy Meier knows everything. I'm not saying the Pleiadians know everything. My biggest beef with that entire case is the fact the Pleiadian state they won't help us. They they give Billy Meier future information and he locks it up at a vault in Switzerland. And then every time one of his predictions come through, he he marches it out, saying, " Look, I locked it up on the vault on this day. See, I'm right, but I'm not going to tell you what's going to happen." And the Pleiadians have basically said, " Look, you guys are on your own. We're not going to, we won't. If this world gets destroyed, we're not going to lift a finger to help you one way or the other. So tough. You're you made your bed. Now you're going to have to lie in it."
 
 [02:17:35] Art Bell:  
 All right. On the wildcard line, you're on the air with Sean Morton. Hi.
@@ -1788,16 +1785,16 @@ You're at the Hermosa Beach address.
 Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero
 
 [02:18:07] Sean David Morton:  
-two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
+Two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
 
 [02:18:16] Caller 13 (Mike):  
 Couple things, quick things I wanted to ask you about. Also, it seemed like this past year I've been thinking a lot. You know how they're coming out saying, " You go ahead and get your guns now because the government's trying to take away." And
 
 [02:18:29] Sean David Morton:  
-yeah,
+Yeah,
 
 [02:18:29] Caller 13 (Mike):  
-they're talking about all this civil unrest. Yes. And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
+They're talking about all this civil unrest. Yes. And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
 
 [02:18:51] Sean David Morton:  
 Well, wow, you've hit on a really excellent point because that's going to be that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
@@ -1842,10 +1839,10 @@ Good. Well, this is quite a program. I guess I ought to caution people. You're g
 Well, let me put it to you this way: We've, when you study the prophecies and the predictions of the Great Pyramid,
 
 [02:21:43] Art Bell:  
-yes,
+Yes,
 
 [02:21:44] Sean David Morton:  
-the Great Pyramid of Giza talks about us entering into, I guess, what we would call the next phase of humanity's evolution, what they call the Messianic Initiative phase of man's evolution. It talks about an event that occurred November 30th, 1985, and the Great Pyramid, through the sacred sacred geometry in it, states that, and I'm quoting now, powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection.
+The Great Pyramid of Giza talks about us entering into, I guess, what we would call the next phase of humanity's evolution, what they call the Messianic Initiative phase of man's evolution. It talks about an event that occurred November 30th, 1985, and the Great Pyramid, through the sacred sacred geometry in it, states that, and I'm quoting now, powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection.
 
 [02:22:16] Sean David Morton:  
 Now, from 1985 to 1999, and it specifically points to February 21st of 1999. It says that the spiritual communities or communes of people coming out of the cities, beginning to live back in the land, back in harmony with the Earth, back in spirit with God and with each other, that the spiritual communities must be established, and that the final establishment of the Kingdom of the Spirit begins in February of 1999. In between, from 1985 and 1999, and the pyramid through most of it is actually rather chatty, where it talks about the sacred geology or the sacred, the sacred mathematics, talk about different events occurring in this phase, in that phase, and whatever. There's a blank slate, and that blank slate points to the fact that from 1985, when these influences begin to occur, to 1999, where we start going back to the personal responsibility, back to living in tune with the planet, back to living in tune with each other, it's basically saying, stating that you can do this the hard way or you can do this the easy way. You can do it the hard way by going through war, civil unrest, natural catastrophes, rioting, massive geological changes, which will spur many out of out of the cities or into these into now obeying the laws which they should have been obeying in the first place. Or you can do this the easy way. The way is primarily through one effect for others, starting with a strong, powerful family unit, loving your wife, loving your children, and then from there realizing that you're sovereign in your home and king of your castle, so to speak.
@@ -1865,10 +1862,10 @@ Other, other than those changes, the future looks bright, though.
 Well, it's you know the pyramid points to once again by the year 2025 that there will be small groups of people, 15 to maybe 20 percent or so, that will begin to evolve, that will come together in these spiritual communities, that will begin to truly live in tune with themselves and with the land. And
 
 [02:25:20] Art Bell:  
-while you're on that topic,
+While you're on that topic,
 
 [02:25:22] Sean David Morton:  
-humanity goes to hell in a handbasket.
+Humanity goes to hell in a handbasket.
 
 [02:25:22] Art Bell:  
 Right. While you're on that topic, Richard Hoagland is going to have a meeting with the Hopis.
@@ -1877,13 +1874,13 @@ Right. While you're on that topic, Richard Hoagland is going to have a meeting w
 Yep.
 
 [02:25:30] Art Bell:  
-and I it's a very curious thing he's doing, and I
+And I it's a very curious thing he's doing, and I
 
 [02:25:35] Sean David Morton:  
-well, Richard's primary aspect in meeting with the Hopis, and I'm just theorizing now because I haven't really talked to him, but it's believed that the Hopis actually came from Mars originally, that they were, that when they talk about the upper or what they call the lower world, that they in fact lived on Mars, and that their legends specifically point to them living on a planet that was of a red rock, where they ran out of water, where they had to melt the polar ice caps and and create large canals,
+Well, Richard's primary aspect in meeting with the Hopis, and I'm just theorizing now because I haven't really talked to him, but it's believed that the Hopis actually came from Mars originally, that they were, that when they talk about the upper or what they call the lower world, that they in fact lived on Mars, and that their legends specifically point to them living on a planet that was of a red rock, where they ran out of water, where they had to melt the polar ice caps and and create large canals,
 
 [02:26:03] Art Bell:  
-right.
+Right.
 
 [02:26:03] Sean David Morton:  
 And if you look at their pottery, their pottery is interesting and unusual because the pottery is actually all exact bas-relief of the surface of Mars.
@@ -1895,13 +1892,13 @@ What I guess I'm saying is though, that aspect of the investigation aside, is it
 They would, because I know grandfather Thomas Banyacya very well. I was just on the Vicki Lawrence show with him. I had the pleasure of introducing him at the Whole Life Expo, and we're entering into the phase of what is called Koyaanisqatsi, the age of chaos. And right now we're at the crux point of the Hopi prophecies, where they say if we keep living like men without heads, as they say, losing our minds,
 
 [02:26:48] Art Bell:  
-yes,
+Yes,
 
 [02:26:48] Sean David Morton:  
-that we will destroy the planet, and the great shakings will begin to destroy pretty much everything. And they say that we've already gone through the first and second world war, and the gourd of ashes, which would burn the Earth, which is
+That we will destroy the planet, and the great shakings will begin to destroy pretty much everything. And they say that we've already gone through the first and second world war, and the gourd of ashes, which would burn the Earth, which is
 
 [02:27:02] Art Bell:  
-bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
+Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
 
 [02:27:23] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-61-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
@@ -1919,7 +1916,7 @@ Absolutely.
 My mother's maiden name is Kennedy, and she was actually second cousins to Joseph Kennedy. And it's kind of interesting if you know the family background of the feud that went on between CIA and the Kennedy family for so many years. Joe Kennedy made the majority of his money off of booze and guns, whereas most of the very very moneyed families like the Roosevelts, the Delanoes, the Walkers, the Bushes, you know, many of the Rothschilds in the twentieth century, the Rockefellers made primarily most of their money off of drugs. And these drugs came specifically; they were primarily opium and heroin, which is how the British monarchy made a great deal of its money by smuggling heroin and opium into China around the turn of the century, which is why Hong Kong was originally set up as part of the opium trade and the Opium Wars with China. In the 1930s, Joseph Kennedy was vehemently opposed to the United States getting involved in World War II. He led the biggest peace rally in modern times with Charles Lindbergh, 89,000 people at the Los Angeles Coliseum in 1939, all people who did not believe that we should get involved in the war in Europe. Of course, FDR felt completely differently, and at that time, Joe Kennedy was ambassador to the Court of St James. He was the American ambassador to England, and FDR desperately wanted to get the United States involved in the war, and he set up the OSS, the Office of Special Services, under Wild Bill Donovan, specifically to bait the Germans into attacking America or American interests, so that the U.S. would have some reason to get involved in the war in Germany. Joe Kennedy did everything he could to try to sabotage that effort. He was relieved of his post after the United States did in fact get involved. Mussolini had managed to entirely kick the Mafia out of Italy during that time. OSS went in and set the Mafia up again to act as a resistance force against Mussolini. Then John Kennedy comes along and he runs the House Investigative Committee on organized crime in the 1950s once again with the Mafia, et cetera, et cetera, so this feud between well and the OSS, then after the war, became the Central Intelligence Agency. So the feud between the Kennedy family and the big moneyed interest that later became basically the CIA became the watchdog or the guardian for. They go back many, many, many years, and this had a lot. Most of it had to do with the fact that Kennedy hated OSS. His father hated the OSS. He hated CIA, and when he got suckered into the whole Bay of Pigs thing, CIA and the mafia, who had been friends since the war, decided he had to go. And I think
 
 [02:31:19] Art Bell:  
-so. It was the CIA and the mafia.
+So. It was the CIA and the mafia.
 
 [02:31:22] Sean David Morton:  
 Primarily, but you can see that you can see the connections between the two of them as to why they wanted to get rid of him.
@@ -1931,7 +1928,7 @@ From Stephen.
 All right,
 
 [02:31:38] Art Bell:  
-from Stephen in San Diego, Mr. Morton began speaking about something he called the Bearded Star, Shoemaker Levy Nine, and how this prediction related to present-day events in Korea. He was sidetracked before he completed the thought and never got back to it. Please ask him to continue.
+From Stephen in San Diego, Mr. Morton began speaking about something he called the Bearded Star, Shoemaker Levy Nine, and how this prediction related to present-day events in Korea. He was sidetracked before he completed the thought and never got back to it. Please ask him to continue.
 
 [02:31:51] Sean David Morton:  
 Okay. myself and and and Robert Egan, who is the a very serious Nostradamus scholar, I jokingly call him Nostrababa affectionately. we basically have have been able to unleash a large number of quatrains in the Nostradamus material that up until now haven't made any sense because nobody knew what the Bearded Star was. Everybody just assumed it was a comet, but when Nostradamus talks about a comet, he specifically says a comet, not a bearded star. Shoemaker-Levy nine was discovered a year and a half ago, and it was just Shoemaker-Levy, and then it began to break up into pieces. It was Shoemaker-Levy two, and then nine, and is now actually Shoemaker-Levy twenty-four because it's so many different pieces. Nostradamus specifically states that when the bearded star makes its run, that certain things will occur. One prophecy has already already happened. Nostradamus prophesied that the great star. All of this has already just happened. We have the great star burning for seven days. Is obviously a little bit of nuclear oomph in order to start a chain reaction, which could actually turn it into a second sun.
@@ -2025,7 +2022,7 @@ Yeah.
 Is that going to be available through Wendell Stevens UFO Archives?
 
 [02:41:48] Sean David Morton:  
-I presume. I Wendell, you know Wendell prints the books himself, and he only makes about five thousand copies of them a year. Yeah. But book three is out, and it's it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
+I presume. I Wendell, you know Wendell prints the books himself, and he only makes about five thousand copies of them a year. Yeah. But book three is out, and it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
 
 [02:42:06] Caller 15 (Carol):  
 Oh, because we have followed the thing with Billy Meier since 1980, and I mean the whole thing is just totally fascinating. And you know they've had a real hard time trying to debunk any of his stuff, even you know under scientific evaluation.
@@ -2064,13 +2061,13 @@ Who's this?
 This is the Hound Dog from Portland, Oregon, on 50,000 watt KEX. How's it
 
 [02:43:22] Sean David Morton:  
-going, Hound Dog?
+Going, Hound Dog?
 
 [02:43:23] Caller 16 (Hound Dog):  
 Oh, pretty good. I just wanted to let you know I had a weird experience about two weeks ago. I talked to a an alien space being,
 
 [02:43:31] Sean David Morton:  
-holy smokes!
+Holy smokes!
 
 [02:43:32] Caller 16 (Hound Dog):  
 And he told me that they're going to come to the planet. They mean us no harm, but we must all die because they must sterilize the planet. They're going to heat our the surface of Earth to 2,000 degrees for 100 of our solar years. I don't know. I was curious if you had heard anything about that.
@@ -2091,7 +2088,7 @@ Yes.
 Get the radio turned off here. I was curious, Sean. Since you're in the LA area, have you been a devoted listener of Gene Scott?
 
 [02:44:18] Sean David Morton:  
-I've I've seen him on the TV a couple of times, but I haven't listened to him. I his TV show went off the air a couple of years ago. I've I've I've heard him, and I used to listen to him a while back, and then he just got kind of boring. So he you know he just sat there and smoked his cigar for hours on the TV. So.
+I've I've seen him on the TV a couple of times, but I haven't listened to him. I his TV show went off the air a couple of years ago. I've heard him, and I used to listen to him a while back, and then he just got kind of boring. So he you know he just sat there and smoked his cigar for hours on the TV. So.
 
 [02:44:35] Caller 17 (Carson):  
 Yeah, I know, but I when I used to listen to him in the early ' 80s myself, and he did a lot of interesting studies about the Great Pyramid and about the Pyramid Inch and the spiritual significance of that.
@@ -2100,7 +2097,7 @@ Yeah, I know, but I when I used to listen to him in the early ' 80s myself, and 
 Yes.
 
 [02:44:50] Caller 17 (Carson):  
-anyway, I was curious with this thing about the church and everything. What if there is no millennium as as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
+Anyway, I was curious with this thing about the church and everything. What if there is no millennium as as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
 
 [02:45:10] Sean David Morton:  
 No, I didn't say that. I said I said that the true millennium is not going to begin for another thousand years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another thousand years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
@@ -2118,7 +2115,7 @@ So then finally we get it.
 Finally we get it. Yes,
 
 [02:47:28] Art Bell:  
-finally. All right, on the toll free line, you're on the air with Sean Morton. Hi.
+Finally. All right, on the toll free line, you're on the air with Sean Morton. Hi.
 
 [02:47:32] Caller 18 (Brian):  
 Hi, is this me?
@@ -2136,7 +2133,7 @@ Hi, Brian.
 Hey, the I. I was
 
 [02:47:39] Caller 18 (Brian):  
-wondering if you or Sean has ever read the book called The Ra Material.
+Wondering if you or Sean has ever read the book called The Ra Material.
 
 [02:47:44] Art Bell:  
 I've not.
@@ -2157,7 +2154,7 @@ Well, you know, yeah, okay. But the point I'm trying to get at is actually the q
 All right, it'll have to be a quick answer, Sean.
 
 [02:48:35] Sean David Morton:  
-no, everybody has their own personal path. I think mankind will begin to polarize where we have we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it it polarizes into a number of of of different paths.
+No, everybody has their own personal path. I think mankind will begin to polarize where we have we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it it polarizes into a number of of of different paths.
 
 [02:48:58] Art Bell:  
 If there is reincarnation, Sean, how how does reincarnation or the theory of it account for the fact that we are increasing in our numbers?
@@ -2209,7 +2206,7 @@ But right now, if you had to depend on the current course, your advice, no doubt
 Well, my advice would be, yeah, that you that as I said, you should go where the freedom is. You should go where I believe that the American Indians, those of them who have lived in harmony with the land, and
 
 [02:51:48] Art Bell:  
-would you advise people get out of the cities?
+Would you advise people get out of the cities?
 
 [02:51:52] Sean David Morton:  
 It would. I don't think they have to do it right away. I mean, I'm trying to. I'm trying to point out that there are going to be a number of events that will occur as triggers. You know, of course, my my ultimately suggestion would be is to get to a place where where you have access to water, access to land, and a place to grow food, and eventually one way or the other, people are going to come start coming out of the cities as they are now, and begin to grow food and begin to form primarily physical, social, and spiritual communities, and those who get out of the cities first and begin to form those communities first, they will notice that many, many other people will also begin to come out of the cities and and follow their example.
@@ -2227,13 +2224,13 @@ Hi, this is Mark in Berkeley listening to KSRO out of Santa Rosa.
 Yes.
 
 [02:52:51] Caller 19 (Mark):  
-just got to ask him, how are the Illuminati mixed up in all of this? Has he got any indication about them, or if that's just a story that people have told over the years?
+Just got to ask him, how are the Illuminati mixed up in all of this? Has he got any indication about them, or if that's just a story that people have told over the years?
 
 [02:53:01] Art Bell:  
 All right, conspiratorial lore, Sean, or the real thing? Sean, where'd he go, Sean? oh, I think we lost what I'm going to do is to re-establish contact with Sean, and let me see exactly how can I do that. Well, I'll tell you what. This is live radio, folks. So let's just let's just try and do it right here. It says here in fine print. The trouble is every single line here is locked up. Here we go. Let me try this. Let's see. This happens every now and then. It is the nature of radio that, well, I guess of the telephone system that every now and then you frankly lose it. It happens. Sean, are you there? No, now his line is busy. Sean, if you're out there, please hang up your telephone. Repeat, hang up your telephone, and we'll try and we'll try and get you back. The we didn't do that. The telephone company did it. I'm sorry to say. And so we're going to continue to try to reconnect with Sean. And I think that he's trying to reach me on another line. As you so once again we're going to try and re-establish communications, and we'll be right. The telephone system dumped us. It does that every now and then, particularly in the middle of the morning. And every line was so locked that I couldn't get an outgoing line. But I've done it. And once again, here is Sean Morton. Sean,
 
 [02:54:41] Sean David Morton:  
-we're back. They can't get rid of us that easy.
+We're back. They can't get rid of us that easy.
 
 [02:54:43] Art Bell:  
 That's right. Lots of adversity, but we've got them covered. All right, back to the telephones. A lot of people want to talk to you. Every line, I think we're jamming up the entire exchange here.
@@ -2272,13 +2269,13 @@ Yes.
 I guess that, and we address that. All right, Sean. There you've got it. There is one. They think that you're being influenced by dark forces, and I would ask you again, how can you be sure you're not?
 
 [02:55:33] Sean David Morton:  
-I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and and simply didn't talk about them and didn't warn people of them and didn't tell them of of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and and and and love one another. I don't I don't know. It's it's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
+I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and and simply didn't talk about them and didn't warn people of them and didn't tell them of of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and and and and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
 
 [02:56:28] Art Bell:  
 I understand
 
 [02:56:28] Sean David Morton:  
-all religions and philosophies are are equally good if they are if they are practiced properly for the betterment of themselves and others.
+All religions and philosophies are are equally good if they are if they are practiced properly for the betterment of themselves and others.
 
 [02:56:36] Art Bell:  
 All right, Sean. On the wild card line, you're on the air with Sean Morton. Good morning.
@@ -2299,7 +2296,7 @@ Yes, I got it, but sir, I'm you know I'm on the air and I just there's not an op
 Okay, if you could relay that to him sometime tonight. That would
 
 [02:57:02] Art Bell:  
-well, I guess Sean. We can just tell you right now. This man wants to get hold of you.
+Well, I guess Sean. We can just tell you right now. This man wants to get hold of you.
 
 [02:57:06] Sean David Morton:  
 Okay.
@@ -2388,7 +2385,7 @@ KSTE.
 Yes.
 
 [03:00:31] Caller 23 (Bob):  
-I respect this guy tremendously, but you know, I have to say that you know I study the pyramids, and you can read anything in that thing you want to. The definitive definitive work on the pyramid was done by Adam Rutherford out of England, and it was a four-volume work. And it was based on the. It's based on Jesus. It's it's the Bible cut in stone.
+I respect this guy tremendously, but you know, I have to say that you know I study the pyramids, and you can read anything in that thing you want to. The definitive definitive work on the pyramid was done by Adam Rutherford out of England, and it was a four-volume work. And it was based on the. It's based on Jesus. It's the Bible cut in stone.
 
 And now, the United States is yeah our country is being invaded by Eastern religions, and I'm afraid your friend there is influenced by Eastern religions because the Christian Bible doesn't talk about.
 
@@ -2417,7 +2414,7 @@ That's right. That's Vance Davis.
 Yeah, I think he wrote a book about his adventures
 
 [03:01:42] Sean David Morton:  
-and and published his his prophecies.
+And and published his his prophecies.
 
 [03:01:46] Art Bell:  
 All right, that's a good answer. On the wild card line, you're on the air with Sean Morton.
@@ -2484,7 +2481,7 @@ Quickly, have a daughter of a friend of mine who spent two years in Tibet, dodgi
 Yeah, that's that's a good point. All right. Well,
 
 [03:05:21] Sean David Morton:  
-according to the Nostradamian prophecy that that we are currently studying right now, there seems to be an attack which misses Tokyo, which destroys a structure that Nostradamus calls the part. Excuse me, the Parthenon, and there is a Parthenon structure at the foot of Mount Fujiyama. I think that if that occurs, I do think the United States will go in, lock, stock, and barrel, and virtually level North Korea. I think we've got we got the guns over there to do it. We got the planes to do it. You know, I think it obviously would be a big mistake on their part.
+According to the Nostradamian prophecy that that we are currently studying right now, there seems to be an attack which misses Tokyo, which destroys a structure that Nostradamus calls the part. Excuse me, the Parthenon, and there is a Parthenon structure at the foot of Mount Fujiyama. I think that if that occurs, I do think the United States will go in, lock, stock, and barrel, and virtually level North Korea. I think we've got we got the guns over there to do it. We got the planes to do it. You know, I think it obviously would be a big mistake on their part.
 
 [03:05:54] Art Bell:  
 You think it would be a conventional leveling?
@@ -2551,10 +2548,7 @@ It sure seems like it. Thanks. A couple of comments that are along the lines. He
 Right,
 
 [03:09:46] Caller 26 (Andy):  
-they called in the Red Cross to set up repatriation centers for South Korean refugees, which might be interesting. And also, they had a story on
-
-[03:09:59] Caller 26 (Andy):  
-hard copy a couple of days ago about a widow of a Dallas police officer who told her that he's the assassin of JFK.
+They called in the Red Cross to set up repatriation centers for South Korean refugees, which might be interesting. And also, they had a story on hard copy a couple of days ago about a widow of a Dallas police officer who told her that he's the assassin of JFK.
 
 [03:10:08] Sean David Morton:  
 Huh.
@@ -2569,7 +2563,7 @@ Right.
 He had copies of that that you know different poses that they'd never seen before.
 
 [03:10:20] Sean David Morton:  
-huh.
+Huh.
 
 [03:10:20] Caller 26 (Andy):  
 And they don't know how he got them. He claimed to his wife that he was the actual gunman on the grassy knoll.
@@ -2695,10 +2689,10 @@ Right.
 And you said that the Catholic Church,
 
 [03:16:06] Sean David Morton:  
-yes,
+Yes,
 
 [03:16:06] Caller 28 (Ed):  
-has had some, you know, has has not handed down. There's been some changes in it.
+Has had some, you know, has has not handed down. There's been some changes in it.
 
 [03:16:11] Sean David Morton:  
 Correct.
@@ -2707,7 +2701,7 @@ Correct.
 Okay, well that's that's the New Testament. Well, how about the Old Testament? Where how do we know what we can decipher between what story, myth, or what's a line of history and fact?
 
 [03:16:22] Sean David Morton:  
-Well, primarily, let me let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's it's much different from what you would call a personal path of spirituality. The the books of the Old Testament. I mean, whether whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
+Well, primarily, let me let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's much different from what you would call a personal path of spirituality. The the books of the Old Testament. I mean, whether whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
 
 Yahweh comes down and basically says, Look, here's the operating manual for planet Earth. If you obey these laws and these codes and these dictums, you will prosper, possess the gates of your enemies, and be and live a long time. You disobey them, and the Earth itself will strike back at you. You will have fires, floods, famines, wars, all the things that are happening to the United States right now.
 
@@ -2748,7 +2742,7 @@ Well, 72 hours ago, I got I got word that there were that that the green light w
 Ah, now is the United States going to win this war?
 
 [03:19:10] Sean David Morton:  
-yeah.
+Yeah.
 
 [03:19:11] Caller 29 (Doc Demicrap):  
 Is President Clinton going to get credit for it then?
@@ -2783,7 +2777,7 @@ But in other words, the main thing here is that Bill Clinton's going to have a m
 Well,
 
 [03:20:05] Sean David Morton:  
-let's you know, let's certainly hope so. But then again, I want to remind you that Korea is not Iraq. It's not. It's not going to be easy. We can't just go. We don't even. We're not even sure where the bombs are.
+Let's you know, let's certainly hope so. But then again, I want to remind you that Korea is not Iraq. It's not. It's not going to be easy. We can't just go. We don't even. We're not even sure where the bombs are.
 
 [03:20:16] Art Bell:  
 You know something, listening to him, I think he was actually more concerned with Bill Clinton getting credit for for winning a war in Korea than he was with what might happen to Bill Clinton.
@@ -2882,13 +2876,13 @@ Down in, including the city of Seoul, with a standing body of water about six to
 I'm not familiar with the dam, so
 
 [03:24:20] Caller 32:  
-okay. Could be wrong. And then in your, in your psyche, do you see what the heck is going to happen to our Congress and all of those that bankrupted this? And one other point: any thoughts on Waco?
+Okay. Could be wrong. And then in your, in your psyche, do you see what the heck is going to happen to our Congress and all of those that bankrupted this? And one other point: any thoughts on Waco?
 
 [03:24:30] Art Bell:  
 All right, thank you. Good question. Congress.
 
 [03:24:35] Sean David Morton:  
-much of the federal federal jurisdictions will be disbanded. they'll we'll we'll fight a war against them for a period of time during the civil war period. But remember that the states themselves begin become independent republics once again, and one by one, they begin to break away from the federal union, primarily due to the idiocy of the federal government.
+Much of the federal federal jurisdictions will be disbanded. they'll we'll we'll fight a war against them for a period of time during the civil war period. But remember that the states themselves begin become independent republics once again, and one by one, they begin to break away from the federal union, primarily due to the idiocy of the federal government.
 
 [03:24:54] Art Bell:  
 All right, Johnny wanted to comment on Waco.

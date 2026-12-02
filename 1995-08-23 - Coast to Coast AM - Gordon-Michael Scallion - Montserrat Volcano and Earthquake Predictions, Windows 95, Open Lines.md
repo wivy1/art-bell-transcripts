@@ -1,0 +1,2525 @@
+**Program:** Coast to Coast AM  
+**Date:** 1995-08-23  
+**Host:** Art Bell  
+**Topics:** Montserrat Volcano and Earthquake Predictions, Windows 95, Open Lines  
+
+[00:00:31] Art Bell:  
+From the High Desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these very many time zones, from the Tahitian and Hawaiian Islands east to the U.S. Virgin Islands in the Caribbean, south well into South America, north to the North Pole. We call it Coast to Coast AM, and the title still works. Just there's more coasts. Welcome everybody. I'm Art Bell, and this is live Overnight Talk Radio, actually the largest overnight show in America. Period. It's good to be here.
+
+Now, a couple of notes. One is the late news that Harry Wu may be out, and I guess the First Lady will be in. Harry Wu may be out of jail. Got a 15 year sentence, but expelled. So I'm not sure what 15 year sentence means. It means they were angry, but you're out of here. And probably means they want the first lady to come and talk at the women's attend the women's conference in China. And I wonder how you feel about that. It does seem an odd place for it, you know, communist China, where women, I can assure you, from my recent visit, do not have one of the higher places in their society, to put it mildly. So it seems an odd place for the conference, but it was Asia's turn to have it, and communist China volunteered for whatever reason. Who knows?
+
+Well, it sure was fun. I I did part of the morning show yesterday morning on KCMO in Kansas City, and we had a blast. Some of you may have heard that. Those of you who are up late enough, tomorrow morning, or yes, now still in this time zone, tomorrow morning, I'll be doing yet another one with WSDR in Sterling, Illinois, 12:40 on the dial in Sterling. So if you're up at that time, I will be about same 30 as about same. Yeah, it'll be the same 30, 9:30 Central Time.
+
+Now, at the beginning of the program, I I just got a call prior to the program that, in fact, there is a beginning eruption of a volcano in the Caribbean. Now this is pretty serious news. If you've ever listened to Gordon Michael Scallion, and I'll tell you what, I have got the Gordon Michael Scallion interview that I played a couple of weeks ago, and I may play it again after midnight. I just may root it out and play it. In the meantime, I'm going to open my first-time caller line for the Caribbean, so we can find out what's going on out there. What is going on out there? Any of you in the U.S. Virgin Islands who have any knowledge of this apparent eruption or imminent eruption, I'm not sure of a volcano. I've got this now from two separate sources. I really would like to know about it. So, if you're in the U.S. Virgin Islands, it is the first-time caller line that I will hold open for you when we begin to take calls, at area code 702-727-1222. Let me give it again. From the U.S. Virgin Islands, anybody with any info on this volcano, area code 702-727-1222, and I'll be asking everybody else to hold off until we get our info.
+
+Now, germ warfare. Nobody, well, I guess we now do, know how very close we came to all-out warfare, terrible warfare. It was disclosed today in Jordan that Saddam Hussein had biological and, get this, chemical weapons loaded in weapons ready to use in the Gulf War, both in short-range and long-range weapons capable of hitting Israel. Rolf Ekéus, the UN's guy who's in charge of trying to get rid of all those weapons, confirmed everybody's worst fears, and we had them at the time of that war. As I said, both short and long-range weapons loaded to the gills with up to 13 gallons of anthrax, 13,000 gallons gallons of anthrax, which will shut down your respiratory system. Botulism, 130,000 gallons, the world's deadliest poison. It attacks the central nervous system, and basically shuts down your heart and your lungs, and you. Now, the big question was, he had it all loaded, ready to go. So why didn't he use it? Well, the answer is, because George Bush said, if you do, we will respond with nuclear weapons, and of course he meant it. So, what does this mean? It means, even Saddam Hussein was not completely insane, that he was not completely suicidal, that he knew exactly what would occur if he used those weapons against U.S. troops fighting wherever they were in Kuwait, if he used it against the Saudis or the Israelis. So he didn't do it. Moral of the story: deterrent works. But then you've got to wonder about next time. What do you mean next time?
+
+Senator Lugar is holding hearings now this week on all of the Russian apparent Russian sales of high high-grade, nuclear, bomb-grade materials, weapons-grade they call it. Says one day we may see square miles of American cities vaporized, and it kind of set me to thinking. You know, as we grew up, many of us my age, we all feared the big one, the big nuclear exchange. Remember duck and cover, under the desk, cover the back of your neck. This will help you survive a nuclear war. Well, I wonder what our children will face, and it seems to me with proliferation the way it is, they're going to face, in effect, a far greater danger than we did. Possibly not the extinction of the whole human race on the planet, as there would have been with the big one, but a lot of small ones. Imagine the terror, not knowing what city would go up next. Imagine the terror we just had with Oklahoma City. What if that had been a nuclear device? Impossible? Not at all. According to most of those in the know, in fact, eventually probable.
+
+[00:10:04] Art Bell:  
+O.J., one of the more interesting days in the trial. One of the world's very respected, foremost forensic scientists hit very hard the prosecution's single killer theory, using blood spatter evidence. Oh, he was very. He threw it around and showed everybody how it ought to spatter. Said that in fact he believes he's identified shoeprints from a second killer. Either that, or O.J. wore two pairs of shoes while he did the killing. Said, " Do you have you ever heard of that before?" He said, " No." So, this would seem to be pretty serious evidence. In other words, they do not match the shoes. The prosecution says O.J. wore the night of the murders. Not his. If not his, then whose? It means the possibility of a second killer. Add to that, the latest fallout. We're going to hear it all by the time they finally get into court from the Fuhrman tapes. The New York Times reported, NBC confirmed, talk of something called " kill parties," where police get together after a suspect has been killed and party. Fuhrman said, allegedly, " quote It's like the end of a football game where you just won the championship and you're on a real high. You're dominant. You're powerful. You're unbeatable." End quote. Now, Detective Fuhrman has a new attorney. This time, a criminal lawyer, who may have to defend him against charges of perjury. And Fuhrman's new criminal lawyer said, " Well, if they call him back to the stand, it may be Detective Fuhrman will choose to take the fifth." And that should be interesting. In a letter sent to possible donors, Detective Fuhrman said the following: " Quote, I am the latest victim of a new and deliberate strategy used by lawyers to defend their clients. That would be ignore the crime, ignore the evidence, just attack and destroy the cops involved, falsely charge that they're brutal, evil, or in any case capable of framing an innocent citizen for murder, for racist reasons. And with that, he is trying to raise some money for his possible defense. And I guess my only question would be, if you were on the jury, and Detective Furman was called back into court. Now remember, now remember, if you're on the jury, presumably you don't know anything about these tapes. You don't have the slightest idea. If you were on the jury, the last thing that's in your mind is that Detective Fuhrman was a very good witness. That F. Lee Bailey didn't didn't manage to pull a thing from him, and that that very passionate cross examination was basically useless. And Fuhrman was a tough, rough, tough Sacco witness and had his act together. So if that same, if you're on the jury and the same guy, same detective, Mr. I've got it together, comes back to the stand and begins to take the Fifth Amendment and refuses to answer questions, if you're on that jury, what do you think? What do you think that would do to the prosecution's case? Big trouble, I suspect.
+
+More trial news: the Menendez brothers go back on trial soon. Jury selection has begun for a second trial. It will take several weeks just to get a jury. First trials, you'll recall, ended up with dual or two hung juries. I wonder if it's come to the point in America where the old saying has become now literal-that you can get away with murder. You get away with murder. Congressman Mel Reynolds going to jail for a lesser crime. Sentencing date September 12th. Convicted on 12 counts of sexual misconduct involving a 16-year-old campaign worker, he'll get a minimum mandatory four years and could probably get as much as 80 if they really went after him. Larry Hagman, the actor, diagnosed about three years ago with cirrhosis of the liver, after admitting to years of heavy drinking, has received a new liver today. They had found a cancerous tumor on his liver last month. So here we here we are once again.Mickey Mantle, of course you know about that very tragic story, and now Larry Hagman. And I guess all I would ask is this, and I'm not going to begrudge anybody a liver, save their life, Hagman or Mantle or anybody else. But why is is not this evidence, along with what happened to Mantle, and so many others, why does this evidence, this health problem, not deserve the same kind of legislative attention as cigarettes do, from our president? I'd like to know about that. I wonder if any of you have any thoughts on that.
+
+Kind of an interesting piece from Unsolved Mysteries last night. I think it was a repeat, but it was really interesting, and it is kind of a religious. I get. I think it's a religious topic. I'm not sure. It has to do with spontaneous remission. Now, a lot of people out there would say, " Well, of course there's spontaneous remission. I mean, occasionally things cure themselves up in your body." However, they documented with evidence, mammogram evidence, that a woman who went in like on a Friday and had a mammogram, there was clear, undisputable evidence of lumps, you know, of cancerous, possibly cancerous lumps. So she was due to go get another mammogram and possibly a mastectomy or whatever other treatment was due. And she went home and prayed, prayed, and she said that there was an answer, a soft, gentle voice that answered her, told her it would be okay. She went back to the doctor's office Monday morning. They did another mammogram, and there was not even a hint of a lump. Nothing, gone. And Unsolved Mysteries then referred to a double-blind. You know, when you're trying to prove something, you do something called a double-blind study, and you've got two groups that you're looking at. And they documented that the people. I know this may sound wild to some of you, and not be a surprise to others, but people who were who had very serious, life-threatening illnesses in Group One prayed and had people pray for them. In the other group, there were no prayers, and I forget the numbers, but it was very, very significant. The power of prayer is what I'm asking you about. Now, you know me, Mister. I've got to be shown or have it proven to me. And while I thought all of this was very interesting, and these are just examples, I wonder in my own mind whether the power of prayer is answered from an external source, God, our Maker, whoever, or whether the power of prayer is strongly felt within the person doing the praying, so strongly felt that they manage to actually, with the power of their own mind, and I and look, I you've got to understand, I do not rule out this possibility, with the power of their own mind, cure themselves. Therein lies an interesting discussion, I suppose, and I'm not sure what the answer is, but I do believe the story, and I just gave you a couple. They are legion. People claiming the power of prayer cures them, and certainly lumps shown in a. Then they showed them on TV, in a mammogram, gone Friday, gone Monday. That's just not a normal slow, but sure remission. That's kind of off into the category of magic, miracle. You know, you use the word you want to use, but it certainly is something that is occurring beyond our understanding, wouldn't you say? All right, we're going to break here at the bottom of the hour. Strap in. I have no idea what's coming next. I only know that it's on the way. We'll be right back.
+
+[00:22:45] Art Bell:  
+Hi, everybody. Well, I've changed my mind. That's my prerogative. I'm going to do the U.S. Virgin Island thing at the top of the hour. That is the top of this coming hour, and tell you what we'll do. If it turns out this volcano is erupting or predicted to be about erupting, and I I have now two separate sources saying it is so, I may play replay the Gordon Michael Scallion most recent interview that lasts about 20 minutes that I had with him that I think you will find absolutely startling, and it concerns a recent group of earthquakes and the people in LA have never heard this, many of them, and so now that I've thought about it, I think that what I will do is going into the news at the top of the hour, try to get a call from the U.S. Virgin Islands, and we will do that coming out of the top of the hour, and then play that interview perhaps in its entirety. There's been just too much going on that has been confirmatory with regard to the the predictions made by Mr. Scallion. a fax just came in. Art, please don't perpetuate the celebrity favoritism fallacy concerning organ transplants. No matter where one is on the list, if the organ type match does not fit, that one has got to wait. No matter how much money or notoriety the recipient has. Well, that's from David in South Carolina. David, I wasn't doing that. As a matter of fact, if you were listening, David, what I said was, with the news of these, now obviously when they're celebrities, they're news. So with the news of the organ transplants, and in both cases cirrhosis involved, meaning a lot of drinking, admitted by both people in these cases. My question was, why is it not being treated legislatively? The liquor industry, as the tobacco industry is being treated. Now that was my angle. Wildcard line, you're on the air. Good morning.
+
+[00:25:04] Caller 1 (Owen):  
+Oh boy, that was quick.
+
+[00:25:05] Art Bell:  
+Well, good.
+
+[00:25:06] Caller 1 (Owen):  
+This is Owen from Princeton, Minnesota, and I first of all want to thank you for the Cusco CDs that I won. They arrived on Monday.
+
+[00:25:12] Art Bell:  
+Oh, they arrived on Monday, and aren't they great?
+
+[00:25:15] Caller 1 (Owen):  
+Yeah, they're pretty good.
+
+[00:25:16] Art Bell:  
+Now
+
+[00:25:17] Caller 1 (Owen):  
+I'm calling, not regarding anything tonight. If that bouquet, I was calling to talk about the bridge jumping in Detroit.
+
+[00:25:27] Art Bell:  
+Late news on that is the police chief in Detroit says, " Well, the reports of the cheering and chanting were exaggerated." He said he didn't say it did not occur. He said exaggerated.
+
+[00:25:39] Caller 1 (Owen):  
+Well, I kind of want to relate that to Noah's Ark and your your many calls the last couple of nights on the aliens visiting us and inserting some sort of DNA and really.
+
+[00:25:54] Art Bell:  
+Yeah, all this really is out ahead of the big release on the 28th of the Roswell film.
+
+[00:26:01] Caller 1 (Owen):  
+Yeah. Well, anyway, this may sound kind of harsh, but for the bridge jumping, it seems to me that that's the perfect example of natural selection.
+
+[00:26:15] Art Bell:  
+Really?
+
+[00:26:15] Caller 1 (Owen):  
+How do you feel about that? Do you think I'm being a little harsh there?
+
+[00:26:18] Art Bell:  
+Yes. In other words, natural selection argument might be made if she had said, you know, hey, the world sucks, I'm out of here and jumped.
+
+[00:26:28] Caller 1 (Owen):  
+Well.
+
+[00:26:29] Art Bell:  
+But when, when, when you're put - wait a minute, sir. When you're pushed or when it's murder, then I wouldn't attribute it to natural selection.
+
+[00:26:37] Caller 1 (Owen):  
+Well, well. Anyway, I want to relate that to Noah's Ark by saying that we have two, or even three, if you count the alien, three theories about how the human race got on the earth. Right.
+
+[00:26:52] Art Bell:  
+Okay.
+
+[00:26:53] Caller 1 (Owen):  
+Now we have significant evidence for two of them. One being Darwinism, and the other being a creator.
+
+[00:27:04] Art Bell:  
+Yes.
+
+[00:27:05] Caller 1 (Owen):  
+With me so far. Now, what happens?
+
+[00:27:07] Art Bell:  
+Yes, this is not hard stuff so far, sir.
+
+[00:27:09] Caller 1 (Owen):  
+Okay. Now, what happens when we have significant evidence towards both if we find the ark? I don't know. Are we going to teach both, or we're going to have to figure out which one's which and which one we should teach in our schools? Because.
+
+[00:27:26] Art Bell:  
+Well, I would say, if the ark is found up on Ararat and it's really what we think it is, and the scientists say there's about hundred thousand one that it is not some sort of freak of nature, then, yeah, I would say there's going to be a big argument, a very large argument indeed, about what to teach in schools. I that was a good call, sir. I appreciate your having made it. Sure, yes. I mean, if the, the ark, come on now, if the ark is found, it's going to change a lot of things for a lot of people. Let's face it. A lot of people are going to do it. Well, it's probably going to send the Bible right up to the top of the bestseller list. I would say very quickly, wouldn't you? It is one of the more difficult to believe parts of the Bible for a lot of people. You know that the world flooded and Noah had them come on the ship two by two and all the rest of it. But my God, what if it's true? What if it's true?
+
+Wildcard line, line, you're on the air. Good morning.
+
+[00:28:31] Caller 2:  
+Yes, good morning. Calling from Anchorage.
+
+[00:28:33] Art Bell:  
+Yes, sir.
+
+[00:28:35] Caller 2:  
+I was wanted to ask you a question about you use the term free radicals. What do you mean by that?
+
+[00:28:42] Art Bell:  
+Free radicals are agents, toxins, poisons to you as a human being that come into your body through just about everything that you take into your body: the air you breathe, water, food, toxins generally in the environment.
+
+[00:29:05] Caller 2:  
+Let me let me ask you: what is what is some of the most powerful free radicals, or maybe even the most powerful free radical.
+
+[00:29:17] Art Bell:  
+The most powerful free radical. What do you think, sir?
+
+[00:29:20] Caller 2:  
+I know it's fluoride.
+
+[00:29:22] Art Bell:  
+No, God, not again.
+
+[00:29:24] Caller 2:  
+Oh, it is.
+
+[00:29:25] Art Bell:  
+Oh, not again. My apologies. You burden you burden me with this, sir. Look, fluoride, fluoride, if taken in gigantic doses, is poisonous. There, there is every bit of evidence that, given in the kinds of doses that they say will prevent tooth decay, is not poisonous.
+
+[00:29:44] Caller 2:  
+Well, fluoride causes tooth decay, and it also causes tooth loss.
+
+[00:29:47] Art Bell:  
+All right, thanks. See you later. Now, I really I don't want to go through that again. Now, fluoride says causes tooth decay, tooth loss, and is the dentist's best friend, no doubt, right? Well, every scientific study I've ever seen on fluoride shows that it does, in fact, prevent tooth decay. And I know of no study that shows that it is poisoning us through our precious bodily fluids or whatever.
+
+East of the Rockies, you're on the air. Hello.
+
+[00:30:19] Caller 3:  
+Hi, Art. How you doing?
+
+[00:30:21] Art Bell:  
+I'm doing.
+
+[00:30:21] Caller 3:  
+Hey, man, St. Louis.
+
+[00:30:23] Caller 3:  
+You were talking about like healing power for the lady with the tumor. See, this is my belief that all power come used for well. Let's say all power all power used for good comes from God. All power used for bad purposes comes from the devil because the devil can give you power, and that you know God.
+
+[00:30:49] Art Bell:  
+Ma'am.
+
+[00:30:49] Caller 3:  
+A lot.
+
+[00:30:50] Art Bell:  
+What? Where do you think Gordon Michael Scallion's power comes from?
+
+[00:30:54] Caller 3:  
+Gordon Michael Scallion.
+
+[00:30:56] Art Bell:  
+Mm-hmm.
+
+[00:30:57] Caller 3:  
+Only Gordon knows that one. Mm. I don't know. I don't know enough about Gordon's abilities, but I do know that God allows us to take our next breath. He it's in His hands whether we live or die, and in fact.
+
+[00:31:15] Art Bell:  
+Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, " Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? Ten percent, fifteen percent at best. Ten percent is what I think I've heard of our brain. Well, what is that other ninety percent there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
+
+[00:32:46] Caller 4 (Marcia):  
+Hi, Art. Hello. My name is Marcia, and I'm calling from Milwaukee, Wisconsin.
+
+[00:32:51] Art Bell:  
+Excellent, Marcia.
+
+[00:32:52] Caller 4 (Marcia):  
+And I'm telling you, I really enjoy your program a lot.
+
+[00:32:57] Art Bell:  
+Thank you.
+
+[00:32:58] Caller 4 (Marcia):  
+I wanted to make a comment about the comment that you made tonight about nuclear war.
+
+[00:33:05] Art Bell:  
+Yes.
+
+[00:33:06] Caller 4 (Marcia):  
+That we escaped nuclear war. I don't think a lot of us escaped nuclear war, and I'll tell you why.
+
+[00:33:13] Art Bell:  
+Not psychologically.
+
+[00:33:15] Caller 4 (Marcia):  
+No, not psychologically. But the United States was testing the atomic bomb before they dropped it on Nagasaki and Hiroshima.
+
+[00:33:26] Art Bell:  
+Correct.
+
+[00:33:27] Caller 4 (Marcia):  
+And a lot of women born in 1945 have had very serious problems conceiving children. I'm one of those women. I had endometriosis, and I had to have a hysterectomy when I was 27 years old, a total hysterectomy from this terrible disease.
+
+[00:33:50] Art Bell:  
+Now, how do you how do you relate it to the atomic test?
+
+[00:33:54] Caller 4 (Marcia):  
+I was - my mother was pregnant with me.
+
+[00:33:57] Art Bell:  
+Yes.
+
+[00:33:57] Caller 4 (Marcia):  
+When they were testing this and when the bombs went off in Hiroshima and Nagasaki.
+
+[00:34:03] Art Bell:  
+Yes. And where, where, where was your mother?
+
+[00:34:06] Caller 4 (Marcia):  
+My mother was in Milwaukee, Wisconsin. But if you recall, when they tested an atomic bomb in China, we were told that a nuclear cloud could come over the United States and that we would be exposed to radiation. It was above ground. I
+
+[00:34:26] Art Bell:  
+Recall. Yes.
+
+[00:34:27] Caller 4 (Marcia):  
+Yes. And I was seriously wondering how many other women in the country were affected during these years in 1945.
+
+[00:34:37] Art Bell:  
+Well, it's hard to know. Actually, thank you. That was the year of my birth, 1945. Thank you very much. And I, boy, I'll tell you, that's a bit of a reach. There was atomic testing. Arguably, there was, there were higher levels of radioactivity in the atmosphere, and some of them, no doubt, reached Earth. But how on Earth you would you would conclude that this affected you or your mom? I'm not sure, and I'm not sure how you would ever ever make such a connection. West of the Rockies, you're on the air. Hi.
+
+[00:35:17] Caller 5 (Andy):  
+Hi, Art. This is Andy. I'm one time, first time caller from Boise.
+
+[00:35:21] Art Bell:  
+Well, good, Andy. Glad to have you.
+
+[00:35:23] Caller 5 (Andy):  
+Yeah, I was wanted to call talk a little bit about Roswell. I have a friend who showed me those pictures of your Dreamland report, your last newsletter here, and I he also has the book, The Truth About - I was - the truth about Roswell. Well,
+
+[00:35:40] Art Bell:  
+How did yes, right? How did how did the pictures impact you?
+
+[00:35:45] Caller 5 (Andy):  
+I I looked at them and and it just kind of it was weird. It was really weird. And then I looked at the sketches that are in the book and looked at the pictures too. And that was that set my hair up on end. That was really bizarre the way those two because it was like they were, like somebody maybe had seen them or something. It just whoa, that that that can't be it. That can't be for real. But there it is.
+
+[00:36:10] Art Bell:  
+I'm very much looking forward to the American public's reaction when everybody gets finally to see them.
+
+[00:36:17] Caller 5 (Andy):  
+I am too. I'm really looking forward to that. I've got the VCR going to be setting it up, and I'm going to check this out. That looks really great. Well, I'll tell you, I just wanted to call and mention that because that really struck me big. You said before those are going to be good pictures, and they were.
+
+[00:36:32] Art Bell:  
+Yes, they were. They are right.
+
+[00:36:34] Caller 5 (Andy):  
+And
+
+[00:36:35] Art Bell:  
+I wouldn't kid you. When we put something in the newsletter and it's hot, it's hot. And the next one is going to be too. Thank you. And while I'm on the subject, the next newsletter, folks, is going to have a picture of the comet we have so frequently talked of lately, and it is a very, very impressive photograph. Believe me, very impressive. So if you want to get the next issue before it's too late to do it, and by the way, there is a coming price hike in our newsletter, so you'll be avoiding that as well by subscribing now. It's called the Art Bell After Dark Newsletter, and we cram it full of all kinds of goodies. Whatever happens to be going on, cutting edge, we keep it in there, and we will continue to do that month after month after month after month.
+
+[00:38:56] Art Bell:  
+Okay, west of the Rockies, you're on the air.
+
+[00:39:00] Caller 6 (Gary):  
+Hi, this is Gary, Vancouver, Washington.
+
+[00:39:02] Art Bell:  
+Yes, Gary.
+
+[00:39:03] Caller 6 (Gary):  
+Oh, you were talking about, you know, whether it's mind over matter or it's God answering prayers or something.
+
+[00:39:10] Art Bell:  
+Yes.
+
+[00:39:11] Caller 6 (Gary):  
+I got one paragraph I could read you out of a book for the A.A. book. You remember who Dr. Jung was? I don't know if I pronounced that right. Worked with Freud and stuff.
+
+[00:39:21] Art Bell:  
+No.
+
+[00:39:22] Caller 6 (Gary):  
+No, it's J.U.N.G. Well, you remember who Freud was?
+
+[00:39:25] Art Bell:  
+Of course.
+
+[00:39:26] Caller 6 (Gary):  
+Well, he worked with Freud for a while, but this is the patient talking to him. It's kind of the same thing you were talking about: if it's power of prayer or if it's mind over matter or what. But he's asking, you know, he's asking, asking the doctor, you know, and the doctor's telling him that you have the mind of a chronic alcoholic. I've never seen one single case recover where the state of mind existed to the extent that it does in you. Our friend felt, though, as though the gates of hell had closed on him with a clang, and he said, "The doctor, is there no exception?" "Yes," replied the doctor. "There is exceptions to such cases as yours have been occurring since early times, here and there, once in a while, alcoholics have had what are called vital spiritual experiences. I mean, these occurrences are phenomena. They appear to be in the nature of huge emotional displacements and rearrangements, ideas."
+
+[00:40:15] Art Bell:  
+All right. In other words, a spontaneous remission.
+
+[00:40:17] Caller 6 (Gary):  
+Yeah. Well, that's basically what the AA is all about: is getting into the spiritual part of things and and the prayer and meditation and stuff and having a spiritual experience, and that's where the people get to where they can face over
+
+[00:40:32] Art Bell:  
+Look. I don't argue a bit with that. My question remains, though, whether you think it is an external God force answering prayer, or whether it is the power of all these brains.
+
+[00:40:44] Caller 6 (Gary):  
+Personally, I feel it's the thing with God myself. But you know, the bottom line is, if it works, you know, what does it matter?
+
+[00:40:53] Art Bell:  
+Well, you're absolutely correct. I mean, there's no arguing with that. If it works, who cares? And I told you they did a double blind study on this. That is that is quite remarkable, and it appeared to show that prayer works. That the people who pray, or get this, who are prayed for, have a much much higher recovery rate than those who do not. Now that, when you think about it, it's pretty remarkable, I would say, wouldn't you? Pretty remarkable.
+
+All right, I'll tell you what I would like to do now. During this coming newscast, at the top of the hour, I would like to solicit some calls from the U.S. Virgin Islands. We're heard in the U.S. Virgin Islands, thankfully, and we now have two reports. One a newspaper report, and the second a hurried call I got before the program tonight, about a Caribbean island, about an eruption of a volcano in the Caribbean. So, what I would ask you to do in the U.S. Virgin Islands is to begin to ring my first-time caller line, and just keep dialing until you get through. Dial like mad, and if you have any information at all about what's going on out there in the Caribbean, I may be moved to replay the latest Gordon Michael Scallion interview because it is so relevant to recent earth movement and, of course, relevant with regard to what he had to say about the any possible volcanic action in the Caribbean. So some of this is beginning to hit pretty close to home. That is this living organism we tromp about on. Well, there's another argument. We'll be right back.
+
+[00:44:50] Art Bell:  
+And we've got a lot of information coming in right now about Earth activity. I got I got a call just prior to the show about a possible eruption in the Caribbean, Montserrat, I believe it is. And I thought I would invite my listeners in the Caribbean, in the U.S. Virgin Islands, to try and get through. So I'm going to hold the line open now for the U.S. Virgin Islands only. Only. Let's see if we can do that. Everybody else, hold off. Let's see if we can hear from the Caribbean, the U.S. Virgin Islands only, asking about possible volcanic activity. Not in the Virgins, but in the Caribbean, and I would imagine there'd be a lot of news of it there.
+
+[00:48:28] Art Bell:  
+All right, I guess, asking ye shall receive. On our first time caller line, actually our Virgin Islands line. You're on the air. How you doing?
+
+[00:48:38] Caller 7:  
+Hi, I'm okay.
+
+[00:48:39] Art Bell:  
+Where are you? Turn your radio off. That's number one. Where are you?
+
+[00:48:44] Caller 7:  
+I'm in St. Thomas, Virgin Islands.
+
+[00:48:46] Art Bell:  
+St. Thomas. Uh huh. All right. Well, we're hearing a lot of interesting things right now about Montserrat.
+
+[00:48:52] Caller 7:  
+Right.
+
+[00:48:53] Art Bell:  
+And what what are they reporting back there?
+
+[00:48:56] Caller 7:  
+Well, so far Montserrat is a volcanic island, and lately they've been having disturbances, and they are moving. They're getting ready. They are at hand and ready. If anything, I think there's an 80 percent chance.
+
+[00:49:13] Art Bell:  
+An 80 percent chance of?
+
+[00:49:16] Caller 7:  
+Chance. An 80 percent chance. That was the last I heard today at the five o'clock news here, St. Thomas, and they were ready at hand to evacuate. You know, as necessary. All the people that live there. I think Montserrat population is about ten thousand five hundred, and they're getting assistance from the other neighboring Caribbean islands: Antigua, Saint Kitts, Nevis, and everybody's at hand, ready and willing to help.
+
+[00:49:45] Art Bell:  
+Well, tell me something. Tell me something. Have you been following the predictions made by Scallion? Have you heard any of those on my program?
+
+[00:49:53] Caller 7:  
+Not, not, not, not really. I haven't really been following up, but the last I did hear on our local news station here on WSDA Radio, which you aired, yes, every night,
+
+[00:50:06] Art Bell:  
+Yes,
+
+[00:50:06] Caller 7:  
+That there is an eighty percent chance,
+
+[00:50:09] Art Bell:  
+An eighty percent chance of an eruption, and I know there's also been some apparent earthquake activity recently on some other very important islands there in the Caribbean. So, do you folks have the feeling that something's getting ready to pop?
+
+[00:50:28] Caller 7:  
+Well, right now throughout the whole Caribbean, you mean?
+
+[00:50:34] Art Bell:  
+Well, no, not necessarily throughout the whole Caribbean. Those particular islands that do have volcanic action.
+
+[00:50:39] Art Bell:  
+Vesuvius, for example.
+
+[00:50:41] Caller 7:  
+Yeah.
+
+[00:50:42] Caller 7:  
+There was no. I don't. I can't. I can't even answer that because I'm not sure what's going on. You know, nature-wise. You know, I can't predict what's going on really.
+
+[00:50:54] Art Bell:  
+Well, listen, you're a total darling for calling us and filling us in.
+
+[00:50:58] Caller 7:  
+Right.
+
+[00:50:58] Art Bell:  
+Thank you very much, and so there you've got it from the Caribbean.
+
+And I just got this: scientists from the University of West Indies, Guadeloupe, U.K., and the U.S. Geological Survey now estimate, here it is, an 80% chance of a possible major eruption. Evacuees, including those from the capital, remain in northern parts of the island. Government offices have also now been moved to the same parts. So there you have it. And here you've got. I want you to hear this. We may have to. We're going to have to break it up possibly in two parts. But this is a recent interview that I did with Gordon-Michael, Gordon-Michael Scallion. I want you to hear it.
+
+[00:51:46] Art Bell:  
+Where are you? Where are you, Gordon? Hello, Gordon.
+
+[00:51:48] Gordon-Michael Scallion:  
+Yes.
+
+[00:51:49] Art Bell:  
+Okay, Gordon-Michael Scallion. Good morning.
+
+[00:51:51] Gordon-Michael Scallion:  
+Good morning.
+
+[00:51:52] Art Bell:  
+Gordon. I've been getting a raft of faxes. The audience is tremendously concerned. I just got a a fax from the Matrix Institute. Sum it up. What's going on?
+
+[00:52:07] Gordon-Michael Scallion:  
+The third event in my predicted four quake scenario just occurred in South America, in Chile. The scenario states that there would be four quakes that would start the scenario in May or June, and it would start it with a a quake that would be greater than seven. Each of the quakes in the scenario will be seven. The average will probably be 7.5 when it's all done. The first quake occurred in a Russian island north of the island of Japan that borders on the Sea of Japan. That was the the first event that occurred, and that occurred on May 27th, and it was a magnitude 7.6. The scenario predicted was that within weeks, rather than months, the second event in the four quake scenario would occur, and that would take it down somewhere in the, in the South Pacific region. on July 3rd at 1950 UTC time, a magnitude 7.1 occurred in the in New Zealand or off of off New Zealand in one of the islands.
+
+[00:53:31] Art Bell:  
+Right.
+
+[00:53:32] Gordon-Michael Scallion:  
+The next event predicted to occur would be a quake again greater than seven that would occur within weeks rather than months in South America. And earlier I had posted warnings for the areas around Chile and and of course on Sunday a quake and the magnitude is still being updated, but it exceeds eight on the magnitude scale.
+
+[00:54:01] Art Bell:  
+Oh, it does. I had heard seven point eight. It's up over eight now.
+
+[00:54:04] Gordon-Michael Scallion:  
+It changes and it may change again. It's the latest report that I had was it's been upgraded to a an eight point one. And so much of it depends upon what scales they're using to record these quakes. And at our at Matrix Institute and through the Earth Changes Report, we use the magnitude scale to keep everything consistent. Now the prediction goes on to say that within weeks, again rather than months, and what that means is that up to seven weeks is within weeks. Once we get eight weeks, we're really talking about two months. So I I have my understanding of my prediction is that it would be, again, within weeks, up to, up to eight. There would be a quake, again, greater than seven, and that would occur somewhere in the west coast of America. Now, it may be a single quake or it may be multiple quakes. The the epicenter of that quake under this particular scenario is unknown. I do have a a long term running prediction for the west coast, which has not occurred yet. The prediction was that there would be three quakes in the Los Angeles area. Now, we have had three quakes in the general vicinity, each fulfilling the magnitude and that I had predicted. However, the the large quake that I have seen is in Southern California, in Palm Springs, and that does this scenario does not necessarily mean it will be there. So that that that's one there. I have different predictions running around similar events. What I try to do is to provide early warning signs, and this four quake scenario is is just that. It's an early warning sign. So from now until the next seven or eight weeks, I would say we we are into a time period where quake activity in the West Coast, which means anywhere from from Vancouver, BC, all the way down into the Baja, the entire West Coast, I would say, in my scenario, is on alert, and especially with all this heat we've had, my my observations and my visions have indicated that when we have a lot of heat, we tend to have larger release of quakes.
+
+[00:56:30] Art Bell:  
+Well, we have a lot of heat not just in the West Coast on the West Coast, but all over the country right now. If this cycle completes with a quake on the West Coast, what does that bode for the next year? Say,
+
+[00:56:44] Gordon-Michael Scallion:  
+If if this if this next quake occurs and and it does fire off and hit, and again the the statistics of all four of these events happening on magnitude, time frame, and epicenter is is staggering. So I don't I don't claim to always get them. The first scenario, of course, as you know, we did predict all four of them. It doesn't mean this one will go all the way. So I want a caution on that. I, I have not seen a vision that says it's assured that this West Coast will occur. It's just a warning sign. If it does occur, what it, what it indicates, based on 14 years of predictions about the West Coast, is that we have entered that time frame of unprecedented release of quakes, and that in '96 and '97 we will literally fracture California. So we have to watch this carefully. Now, if, if, if we have a blessing and nothing happens in the West Coast, then the next cycle begins itself in December. So each time the cycle runs, the quakes get bigger, and and and the release of energy becomes stronger. So we have another another window, the third window, which would be December and then January.
+
+[00:57:57] Art Bell:  
+All right, so there it is. I guess, how do you feel about this when you see what you have predicted begin to come true? It must stand the hair on the back of your neck up too.
+
+[00:58:11] Gordon-Michael Scallion:  
+Usually, what happens is that when when there's a large quake that I predicted, or in the case of the hurricanes which I I have predicted that are may be unfolding right now, is that I'm usually away. In this case, we were so exhausted, physically and mentally exhausted, we took a couple days to go to up to the Cape area, and and I was away. I just arrived, in fact, and when I did, they immediately tracked me down. My staff and said, " Your third event just happened, and it was like someone had punched me right in the stomach."
+
+[00:58:43] Art Bell:  
+I thought so.
+
+[00:58:43] Gordon-Michael Scallion:  
+And I just turned to to my wife Cynthia and I said, " I said we've got to we've got to cut this short and get back." I said, " I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and and and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
+
+[01:00:01] Art Bell:  
+All right, an addendum. What's going on near Martinique? Something, some sort of volcanic activity?
+
+[01:00:08] Gordon-Michael Scallion:  
+Yes, I wanted everybody to know that. Perhaps the greatest seer of all times, and our times, modern times, was Edgar Cayce, and one of his predictions was that he talked about the Pelée, which is a volcano that is not active, but had been at the turn of the century, on the island of Martinique, and he said the watch for that becoming active. I've had visions that talked about Vesuvius, Etna, and a series of islands around Martinique, all being connected underneath the ground with lava vents. In other words, the lava flows and the tunnels connect these things together. And my visions have said that if if any of these become active in the circle, that we have to watch out. And that indeed, if we get two of them active, two different points, such as Etna and Pelée, or Vesuvius and Pelée, or Vesuvius and Etna, that it was a prelude to massive earth changes that would occur. And we have just been notified. We've been watching it carefully, but the islands, the island north and south of Martinique, and they're they're very small island. Both these islands on either side have volcanically come to bear. In other words, the volcanoes that were dormant no longer are dormant. They're they're both active, which would indicate to me that the whole structure, the magma structure under these islands, is all active, and that Pelée needs to be watched very very carefully. My visions have indicated that when Pelée or or Vesuvius, either one, becomes active, then then literally within days we start to see major earth movements. Now so far we have no activity on Vesuvius and we have nothing on Pelée, but the islands north and south of them are active, extremely so, and and we've also having all kinds of other phenomena in the world that's going on now.
+
+85% of Alaska is literally melting, and we have we have temperatures in the Pacific that have just risen so high. And they don't know why my long running scenario has been that that would happen, and it's due to undersea volcanism. So what we're seeing now is is in key points of the world is there's great magma movement forcing itself to the surface, and that that in turn will will trigger and release quakes.
+
+So we can watch these things very carefully, and if they start to unfold, then we have a a form of an early warning sign, just like with the the hurricane out of Florida. We can we can we can do things. We can get bottled water. We can watch it. We can we can at least be prepared on a mental and a and a spiritual level. The physical level, we're going to have to make individual decisions of what to do about where we are.
+
+[01:03:10] Art Bell:  
+Gordon, I know you've got the national press descending on you right now, and you've got to go. I appreciate the update. Let's stay very close.
+
+[01:03:18] Gordon-Michael Scallion:  
+Okay.
+
+[01:03:19] Art Bell:  
+All right.
+
+[01:03:19] Gordon-Michael Scallion:  
+My best, everyone.
+
+[01:03:21] Art Bell:  
+Take care.
+
+[01:03:21] Gordon-Michael Scallion:  
+Okay. Blessing.
+
+[01:03:22] Art Bell:  
+Bye. Gordon-Michael Scallion, and there you've got it. Now going again to the Caribbean, I believe. You're on the air. Good morning. Where are you calling from, please? Good morning.
+
+All right. Turn your radio off, sir. Okay.
+
+[01:03:38] Caller 8:  
+Good morning.
+
+[01:03:39] Art Bell:  
+Yes. Good morning.
+
+[01:03:39] Caller 8:  
+I'm calling from Saint Thomas.
+
+[01:03:41] Art Bell:  
+Yes.
+
+[01:03:41] Caller 8:  
+Yes. They started the fair yesterday the capital is Plymouth, they have to move people from Plymouth and in the area of Plymouth, and it was going to close the radio station and try to get move it to other location to open it. And also my theory with what a man say about the weather, I believe that the weather have a lot to do with the volcano acting up because in these past couple months have really been hot, hot, hot weather.
+
+[01:04:11] Art Bell:  
+Hot, yes.
+
+[01:04:12] Caller 8:  
+Yes. So I my theory is that if it rain, if it rain like we have tree, tree storm right now in the in the waters, I think if enough rain come, it cool it down and the volcano won't erupt again.
+
+[01:04:29] Art Bell:  
+All right, thank you very, very much for the call. There's the U.S. Virgin Islands again, so that's what's going on. And it seemed to me that what Mr. Scallion had to say was particularly relevant. Accept it or reject it as you will. That's up to all of you. But that is the latest news.
+
+[01:06:39] Art Bell:  
+Good morning, everybody. We will now open all lines to everybody as normal, first time callers to the program, no matter where you are. Anybody out there have any psychic hairs standing up this morning? West of the Rockies, you're on the air. Hi.
+
+[01:06:57] Caller 9 (Terry):  
+Hello, Mr. Bell. Hello, Terry from Las Vegas.
+
+[01:06:59] Art Bell:  
+Yes, Terry.
+
+[01:07:00] Caller 9 (Terry):  
+How are you doing?
+
+[01:07:01] Art Bell:  
+Fine.
+
+[01:07:02] Caller 9 (Terry):  
+Well, I was compelled to call you. I was wanting to talk a little bit about the religious issue and the quickening.
+
+[01:07:08] Art Bell:  
+All right. How are you managing to hear us? We're not on yet in Las Vegas. Pardon me.
+
+[01:07:13] Caller 9 (Terry):  
+I
+
+[01:07:14] Art Bell:  
+Was wondering how you're managing to hear us. We're not on yet in Las Vegas.
+
+[01:07:17] Caller 9 (Terry):  
+Well, I borrowed this radio from my friend that is getting the signal. I don't know how he's getting it, but we're getting it. Good. He was originally from the Phoenix area.
+
+[01:07:28] Art Bell:  
+I see.
+
+[01:07:29] Caller 9 (Terry):  
+Anyway. What I wanted to talk about was mainly the other night when I was listening. I was listening to that liberal fella from California.
+
+[01:07:39] Art Bell:  
+Oh yes, Charlie.
+
+[01:07:40] Caller 9 (Terry):  
+Yes, and he mentioned the fact that you know apparently he's really against religion or something. I don't know, but
+
+[01:07:50] Art Bell:  
+He's
+
+[01:07:50] Caller 9 (Terry):  
+Avidly.
+
+[01:07:51] Art Bell:  
+Pardon me. Avidly, I said.
+
+[01:07:54] Caller 9 (Terry):  
+And apparently he doesn't really take any stock in the quickening, which I do. I may not be calling it the quickening, but calling it something similar to it, and you know, and what they refer to as the last days. One interesting thing that pastor of mine has brought to my attention. One thing. real quick, is I'm an entertainer in Las Vegas, and recently a born-again Christian.
+
+[01:08:20] Art Bell:  
+Huh.
+
+[01:08:21] Caller 9 (Terry):  
+And my pastor has brought to the fact as I have been really studying the Book of Revelations, and the last days and the times and so on and so forth. And he brought this one point towards me when I was asking him, " Well, what is the demise of the United States?" You know, mentioning in here, and he says, " You know, one thing is mentioned in the Bible about the United States or what we perceive to be the United States is the the land across the seas that represents the eagle." Okay.
+
+[01:08:52] Art Bell:  
+Mm-hmm.
+
+[01:08:53] Caller 9 (Terry):  
+And that is the only mention of the United States during the last days, which is perceived by a lot of people that the United States isn't going to be around when all the turmoil really starts happening.
+
+[01:09:06] Art Bell:  
+Well, I appreciate your call, sir. I I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not not very good presently. I would say that. On our first time caller line, you're on the air. Good morning,
+
+[01:09:34] Caller 10:  
+Art Baker, San Diego, listening on Kogo Country on the road here. I'll make it quick.
+
+[01:09:38] Art Bell:  
+Okay.
+
+[01:09:39] Caller 10:  
+Enjoy your show, immensely. Thank you. Just one quick question, and I'll, and I'll let you go. Have I? I wonder how come you have trouble admitting you're wrong all the time.
+
+[01:09:48] Art Bell:  
+Well, give me an example.
+
+[01:09:50] Caller 10:  
+Not not anything in specific, but whenever somebody tries to call and call you on something, I you you you you can admit you're wrong. Ever, I mean, you'll dig your way out of it any way possible. But other than that, I I love your show. I just like to hear a little. Well,
+
+[01:10:04] Art Bell:  
+I I appreciate the criticism, but I would imagine that you you should be able to come up with at least one example.
+
+[01:10:10] Caller 10:  
+A couple of minutes ago, a guy called and said something about the the liver thing. And granted, you went back to the point what you were actually stating. But
+
+[01:10:20] Art Bell:  
+I sir, but sir, I was not wrong. My presentation of that had absolutely nothing to do with the celebrity aspect of it. It had to do with as I I thought I stated correctly the first time and then restated again, simply whether alcohol should be treated as tobacco is treated legislatively. That's all I said.
+
+[01:10:43] Caller 10:  
+I agree. I agree with you there, and I and I guess it would be wrong of me. I can't point specifically anything, but I've heard you sometimes, and it's like you know. As much as I enjoy your show, I'd like to hear you admit, like you know, you got me once in a while. You follow?
+
+[01:10:56] Art Bell:  
+Well, when okay again, I would I would plead. Do you have? I'm giving you time to think here. Give me another example.
+
+[01:11:02] Caller 10:  
+Since I'm on the mobile, I don't want to waste good airtime. I'll just when I think of an example, I'll call you.
+
+[01:11:08] Art Bell:  
+All right, I'll look forward to that. Thank you. I don't mind admitting I'm wrong. I've been wrong lots of times. I've been on the air for you know 11 years, and there have been a lot of times people have called and have said this or that, and I've said you're out your mind. You out your mind, and it turned out I was wrong, and I've said I'm wrong, and so I don't mind the criticism. Come ahead, I've been wrong before. I try to admit it when it's obvious I'm wrong, or if I don't think I'm wrong, then I'm not going to admit it. I'm going to sit here and argue. You know, that's what I do. West of the Rockies, you're on the air. Hello.
+
+[01:11:43] Caller 11 (Aaron):  
+Yes, all right. This is Aaron from El Cerrito, California.
+
+[01:11:46] Art Bell:  
+Hello, Aaron.
+
+[01:11:47] Caller 11 (Aaron):  
+Hey, great. Hey, I just wanted to make a comment to you. Been trying to get through for a while.
+
+[01:11:51] Art Bell:  
+Yes, sir.
+
+[01:11:52] Caller 11 (Aaron):  
+And on your newsletter, I'm just kind of curious if it's at all conceivable to put in Braille for the people. I mean, I'm sure the sightless people won't literally get their hands.
+
+[01:12:04] Art Bell:  
+All right, I've already talked to the network about this, and I I think no, it is not conceivable to put it in Braille. But what we are going to do is to issue an audio tape version of the newsletter.
+
+[01:12:15] Caller 11 (Aaron):  
+Mm-hmm. Okay. Well, there you go.
+
+[01:12:18] Art Bell:  
+In other words, we're in the broadcast business, so it would not be too difficult for us to do that. And I I brought it up after a couple of people called, and the network said they're willing to do it. So it's coming.
+
+[01:12:31] Caller 11 (Aaron):  
+There you go.
+
+[01:12:32] Art Bell:  
+Okay.
+
+[01:12:33] Caller 11 (Aaron):  
+Great. Thank you.
+
+[01:12:33] Art Bell:  
+Thank you. And I understand there are a lot of people out there who could use something like that, and it, it, it really is not too terribly difficult for us. We're in the broadcast business. We are in the tape duplication business, so we're kind of all set up to do it. And I think we'll be announcing that soon. East of the Rockies, you're on the air. Hello. Goodbye. West of the Rockies, you're on the air. Good morning.
+
+[01:13:03] Caller 12 (Bob):  
+Yes, Art Bell. This is Bob from Washington.
+
+[01:13:06] Art Bell:  
+Hi, Bob.
+
+[01:13:06] Caller 12 (Bob):  
+Moses Lake. I'm listening to you on KBSN.
+
+[01:13:09] Art Bell:  
+You bet.
+
+[01:13:10] Caller 12 (Bob):  
+Yeah. You were speaking earlier about spontaneous healing, regeneration, whatever that was.
+
+[01:13:16] Art Bell:  
+Yes.
+
+[01:13:16] Caller 12 (Bob):  
+And you were asking if perhaps no, Lisa, turn that down. You were asking if perhaps if it was God or something interior, not exterior. Well, I believe God made man, and He made man's mind, and God gave us the clues to how to use that mind, and He said if we had faith, that we would be healed.
+
+[01:13:42] Art Bell:  
+You know, I think I share your view precisely. Now, I didn't want to say it, but I'm saying it. It's kind of - it kind of goes together with my theory of creation and evolution, and I believe that they go together. And I believe that as you pointed out, God, as our creator, created our mind, and we don't even begin to understand, or you know, maybe we could say we've scratched the surface of our understanding of the brain. Exactly. And so the two easily go together.
+
+[01:14:11] Caller 12 (Bob):  
+Right, and we cannot fully comprehend God either, and as the creator of our mind, you know, etc., etc. And I had one more comment, but I'm nervous. I'm on radio, so I can't remember it.
+
+[01:14:27] Art Bell:  
+Do it more frequently. You'll be less nervous.
+
+[01:14:30] Caller 12 (Bob):  
+Thank you, sir.
+
+[01:14:30] Art Bell:  
+All right, take care.
+
+[01:14:31] Caller 12 (Bob):  
+You too.
+
+[01:14:32] Art Bell:  
+That's the way it works. You know, you probably some people are not. They're just not nervous. First time they come on the radio. I'm nervous. I mean, if that helps you, a lot of times I'm nervous. If I begin thinking about all the people out there, I get terribly nervous, and then everything goes to hell in a handbasket. So I don't. I just don't. I don't think about it. I block it out of my mind. And you might try the very same thing, and you'll find that getting on the air a few times will cure it.
+
+[01:15:31] Art Bell:  
+West of the Rockies, you're on the air,
+
+[01:15:33] Caller 13 (Doctor Democrat):  
+Doctor Democrat.
+
+[01:15:34] Art Bell:  
+Mmm. Well,
+
+[01:15:35] Caller 13 (Doctor Democrat):  
+Good morning, Art.
+
+[01:15:36] Art Bell:  
+Good morning.
+
+[01:15:36] Caller 13 (Doctor Democrat):  
+I want to talk about Scallion and Clinton. First Scallion.
+
+[01:15:41] Art Bell:  
+All right.
+
+[01:15:41] Caller 13 (Doctor Democrat):  
+The reason this guy, let me explain why he.
+
+[01:15:43] Art Bell:  
+Who do you regard as having the greater credibility?
+
+[01:15:47] Caller 13 (Doctor Democrat):  
+Clinton, and I'll explain that. Scallion. The reason he has such accuracy in his predictions is very simple.
+
+[01:15:56] Art Bell:  
+Yes. Yes.
+
+[01:15:57] Caller 13 (Doctor Democrat):  
+He can't lose. He he provides cover for every prediction he has. Now let's take a look at the West Coast prediction from Vancouver to Baja.
+
+[01:16:06] Art Bell:  
+Yes.
+
+[01:16:07] Caller 13 (Doctor Democrat):  
+He says in the next seven weeks we're on alert.
+
+[01:16:10] Art Bell:  
+That'd be more like the next five weeks or six.
+
+[01:16:13] Caller 13 (Doctor Democrat):  
+Right, right. But then he goes on and says, if it doesn't happen, then we're going to go into another cycle in December and January.
+
+[01:16:19] Art Bell:  
+And he said though he did pin it down and say it will complete before the year 1995 is out.
+
+[01:16:27] Caller 13 (Doctor Democrat):  
+No, but he says we're in another window of opportunity, January, I believe. But anyhow, if you listen to his tapes, and I've been listening to this Onionhead, and the thing of it is, he always provides cover because when when something goes wrong, it doesn't go against his record. But when something goes right, he says, "See, I told you so."
+
+Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's supposed to be up is up. Everything that's supposed to be down is down. And I don't care what issue you go through. The deficit is down. It's supposed to be down. The trade deficit is down. It's supposed to be down. Exports are up. They're supposed to be up. The standard of living, according to the latest prediction, is supposed to go up next year because inflation is supposed to come in at three percent. While the average increase in wages is supposed to be over four percent, so that means the standard living is going to go up at least one percent for most people.
+
+[01:17:18] Art Bell:  
+Wait a minute, wait a minute now, Doug. Why don't you confine yourself to what is up rather than what might be predicted to be up?
+
+[01:17:25] Caller 13 (Doctor Democrat):  
+SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race. He only loses by one point to Dole at that at that factor.
+
+[01:18:09] Art Bell:  
+All right, thanks. Well, you know about the last part. He really is correct. Like it or not, believe it or not, all of the latest polls show that Bill Clinton will beat Bob Dole substantially. I might add, in a head-on race, I'm sure you've seen it. Clinton will woop Dole straight out and by quite a bit. Now, of course, you know what does a poll mean right now, and you don't know until you get into a campaign what really is going on. However, you should hear these polls as you would hear the rattle of a snake, warning you that you're about to be bitten and come down with the severe illness that's going to last at least another four long, hard to bear years. I do not underestimate Bill Clinton. I do not underestimate the capacity of the American people to again be taken in by somebody who will tell people exactly what they want to hear. In other words, I don't think Bill Clinton's going to be a pushover at all in the election. I don't think Bob Dole can beat Bill Clinton. I don't think any of the other candidates, including Pat Buchanan, can beat Bill Clinton. I speak of presently announced candidates. I think that a Phil Gramm was not so much strong in the Iowa poll as Bob Dole was weak. I'm frankly disenchanted entirely with the presidential possibilities for a race at this point. And if you want to know the person I think that would give Clinton a run for his money, it's the Speaker of the House, Newt Gingrich. Think what you will of him. The man is extremely intelligent, very fast on his feet, would put on a campaign that wouldn't take any crapola from the the Clinton campaign, and there's going to be a lot of that chucked. And could answer everything quickly and efficiently, and would run a good campaign. That's my view. I know you may hate his guts, or you may not agree with me, or you may think somebody else is a better candidate. That's my pragmatic look at it. I don't think anybody else that I can imagine right now, that is presently even considering running, would have the chance against Clinton that Newt Gingrich would have.
+
+East of the Rockies, you're on the air. Good morning. Good
+
+[01:21:05] Caller 14:  
+Morning, Art.
+
+[01:21:06] Art Bell:  
+Hi.
+
+[01:21:07] Caller 14:  
+I would like to state my my opinion about Gordon Michael Scallion.
+
+[01:21:12] Art Bell:  
+Sure. Where are you, by the way?
+
+[01:21:13] Caller 14:  
+I'm calling from Denver, Colorado, via KFAB, Omaha.
+
+[01:21:18] Art Bell:  
+Omaha, yes, sir.
+
+[01:21:20] Caller 14:  
+First of all, in my high school studies, we had basic biology, geology, and in geology. And if a person would have a basic knowledge of of how formations are formed, different cataclysmic fissures underneath the the ground, they would come up with the conclusion that the Earth is indeed going through a climactic and traumatic period right now.
+
+[01:21:51] Art Bell:  
+I believe it is.
+
+[01:21:52] Caller 14:  
+So, I think you might get angry at this. I think Gordon Michael Scallion is perpetrating a fraud on the American public.
+
+[01:22:01] Art Bell:  
+No, I don't get angry at that. Look, you're entitled to your opinion of him, as is everybody else. He's been making predictions on the record, on the record, for a decade now.
+
+[01:22:13] Caller 14:  
+Well, I'm sure scientists, if they had basic knowledge like what I just described,
+
+[01:22:18] Art Bell:  
+Yes,
+
+[01:22:19] Caller 14:  
+Will come up with the same conclusions.
+
+[01:22:20] Art Bell:  
+But sir, they have not. He has.
+
+[01:22:26] Caller 14:  
+Well,
+
+[01:22:26] Art Bell:  
+That part of it's indisputable. Now you can say he's full of bunk, and I have no problem with that. But but but on the other hand, you ought to look into his percentage of success.
+
+[01:22:39] Caller 14:  
+Well, once again, I I would like to have the scientific. Maybe you should challenge the scientific community to come up with explanations on what's going on. I do. I don't hear their voices.
+
+[01:22:51] Art Bell:  
+I do. I absolutely do, and I hereby do so. Okay.
+
+[01:22:55] Caller 14:  
+Well, I appreciate that, but I haven't heard that on your show.
+
+[01:22:58] Art Bell:  
+All right. Well, then hear it now. I, I hereby absolutely, absolutely challenge anybody out there to dispute his record thus far, or to match it using some sort of scientific basis. Now, I have no idea, and I'll say it again: whether to say Gordon Michael Scallion is the real thing. I'm only giving you my opinion. I've had very extensive private conversations with Scallion, and his concerns, his interests, his intensity, in person, in private, is no different than you just heard in that interview. No different. When he gets me on the line privately, and we've talked for hours, we don't talk about selling his newsletter or any of the rest of it. His center, his interest, his focus, are his visions, and that's it. That's it. And as a matter of fact, I I talked to the institute the other day, and he is presently tuckered out big time, totally tired, psychically wasted, and it's from what's coming, what he's seen, and all the rest of it. So, you heard what he had to say, and as I said at the termination of that interview, you may and are welcome to conclude whatever you wish from it. Take the good parts, reject the bad parts, put your head in the sand, say he's a fool, say whatever you want. I simply presented it for your your edification based on recent events. Wildcard line, you're on the air.
+
+[01:25:01] Caller 15:  
+Good evening, Mr. Bell.
+
+[01:25:02] Art Bell:  
+Hello.
+
+[01:25:03] Caller 15:  
+Boy, I'll bet Doc Democrat could hit. I would like to hit it three nights in a row like this. Say one thing about the O.J. trial. They alleged that O.J. was wearing gloves.
+
+[01:25:16] Art Bell:  
+Yes.
+
+[01:25:17] Caller 15:  
+They also allege the prosecution that is allege that O.J. cut his hand. Now, if he was wearing those gloves, where's the corresponding cut on the gloves to match the cut on his hand,
+
+[01:25:30] Art Bell:  
+Not been explained yet.
+
+[01:25:32] Caller 15:  
+That is sort of a little little mystery.
+
+[01:25:35] Art Bell:  
+I you know I watch the trial daily. I think the prosecution is in gigantic trouble. I think they're in perhaps an unrecoverable situation. And if these tapes are played, and then Mark Fuhrman gets on the stand and takes the Fifth Amendment, I think that is the ball game. I mean that's it. I he it's not going to be a hung jury. I think he's going to walk.
+
+[01:26:02] Caller 15:  
+Well, I've been I've been paying a lot of attention to it, and I just don't think that the prosecution did the homework very well on this thing. It I think they've blown it. I think it's their own fault.
+
+[01:26:14] Art Bell:  
+You know what? I really don't. I I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
+
+[01:26:46] Caller 15:  
+I I I agree with you, but I I think that the research wasn't done. Naturally, that should have been done by the. Well,
+
+[01:26:53] Art Bell:  
+I I don't think Mark Fuhrman told them about the tapes. Do you?
+
+[01:26:57] Caller 15:  
+No.
+
+[01:26:58] Art Bell:  
+So you know, minus the tapes, you've got to remember the Fuhrman testimony was very damning. I mean, he was. Everybody thought, oh, he's going to be a bad witness, but he was a great witness. Now, what's going to happen when this great witness goes on the stand, asked if he lied, and he says, I'm, I'm going to have to take the fifth on that one. What? How's that going to affect the jury? We'll be right back.
+
+[01:28:23] Art Bell:  
+Good morning, everybody. Welcome to the largest live overnight talk show in America. This is Coast to Coast AM. It's good to be here. Retrenching just a little bit, very quickly, I hope.
+
+We've got word this morning that scientists from the University of the West Indies, Guadeloupe, United Kingdom, and the U.S. Geological Survey-that's quite a group-now estimate an 80% chance of a major volcanic eruption at Montserrat in the Caribbean. We talked to a number of people in the Caribbean, a couple of people here, this last hour, in addition to replaying the Gordon Michael Scallion interview with regard to the Caribbean, and that should have really should have stood a few psychic hairs up out there, and we're watching it carefully.
+
+Big stories of the day running that Saddam Hussein had his biological and germ warfare weapons locked and loaded. Thirteen thousand gallons of anthrax, hundred and thirty thousand gallons of botulism, and the only reason he didn't use them was because George Bush said he would respond with nuclear weapons. Again, proving nukes are great deterrence. Only trouble is, what happens when the engineer gets the high grade stuff that he's been trying to get his hands on. The engineer, you know the engineer, that's what they call him in Israel, or somebody like him. God help us. Senator Lugar said entire square miles of U.S. cities will vaporize, and I don't doubt that. And I said earlier, you know, our generation did the old duck and cover thing under the desk, remember? And we worried about the big one. I think our sons, our daughters, will have to worry about. Well, I don't want to say the little ones, but the possibility of nuclear terrorism - no question about it.
+
+O.J. Simpson. Today, one of the world's foremost forensic scientists put another hard foot into the prosecution's single killer case. They've got more shoe prints there. They don't match the shoes the prosecution said O.J. was wearing. So who else was there? You know, it seems to me as though the defense has saved the best for last. I'm sorry, but I think they're clobbering the prosecution right now. And I say this, still thinking, wavering, albeit a little bit, but thinking that O.J. Simpson is guilty. But God, they're putting on a good case. And then the Fuhrman tapes. It just gets worse and worse and worse. You know, it is the leak of the day in the Fuhrman tapes, and the latest leak involves Fuhrman saying things like, quote, referring to something called, police, some something called, what are they anyway? I don't know what you'd call them, parties. After they kill a suspect, he said allegedly, quote, it's like the end of a football game where you just won the championship, and you're on the real high. You know, you're, you're dominant, you're powerful, you're unbeatable. End quote. Fuhrman's new criminal lawyer says if he's called back to the stand, he may take the fifth. Now, what do you suppose a jury that has not heard all these leaks. After hearing there are bloody footprints that are not his, hear the tapes. Then hear Fuhrman take the fifth. What is that jury going to think?
+
+Windows 95 is now out. This is a major event in the computer world. Now I wonder how many of you have run right out and bought Windows 95. I'll tell you, I've got it here, and I have been chicken to load it. I've actually started to load it into my computer. I started down the trail of loading Windows 95. and I I cancelled. I chickened out. I I wonder about so many things. I wonder, will my DOS programs all run in Windows 95, or will I lose something? I wonder, will I still retain my old DOS? Do I want to retain my old DOS? I wonder whether I will like the new Windows setup. I wonder so many things that I'm going to wait until some of you guinea pigs out there load her in, and I I'll bet you by now, a lot of people went out and bought it at midnight, and by now a lot of you have got Windows 95 loaded in. Now, are you happy campers? Or are you? I've got so much in my computer. My computer, you know, has become so important to what I do that I just I'm scared to take a chance. I admit it. I'm scared. Now I'm going to do it, but I'm going to do it after I hear from a number of you who call and say, " Art, you know, I just put Windows 95 in. God, it's the best thing that's ever happened. I love it. Everything runs great. I had all these programs I can use, no problem. When I hear that, then I'll go back there and reload it again. What I really need is a copy of Windows 95 on 3.5, so I can get it into my into my laptop as well. So anyway, I'm sitting, I'm waiting, I'm worrying, thinking, and I'm waiting to hear from all of you. Those of you that are in the process right now, right this very moment of loading Windows ninety five, by all means, call up and assure me, or tell me I was right to wait. East of the Rockies, you're on the air.
+
+[01:34:51] Unknown Speaker 1:  
+Hi.
+
+[01:34:53] Caller 16 (Brian):  
+Hi. This is Brian.
+
+[01:34:54] Art Bell:  
+Hi, Brian. Where are you?
+
+[01:34:55] Caller 16 (Brian):  
+I'm in Oklahoma, Norman, Oklahoma.
+
+[01:34:57] Art Bell:  
+Excellent.
+
+[01:34:58] Caller 16 (Brian):  
+I wanted. I had a comment for Charlie. I guess the name is the person in California.
+
+[01:35:04] Art Bell:  
+Yes.
+
+[01:35:04] Caller 16 (Brian):  
+Okay. He seems to take relig he take religion and move away from religion and go into a scientific, more scientific perspective. And I want. I might suggest something for him.
+
+[01:35:16] Art Bell:  
+I'm not being too kind to him. He doesn't do that. He derides religion, sir, and those who practice it. He derides them.
+
+[01:35:23] Caller 16 (Brian):  
+Really?
+
+[01:35:24] Art Bell:  
+Yes, really.
+
+[01:35:25] Caller 16 (Brian):  
+Okay. Well, I wanted to suggest a couple ideas for him if he wanted to approach something in the scientific term, and that might lead him into some some more spiritual terms, and that would be reading some books by the man by the name of Deepak Chopra.
+
+[01:35:41] Art Bell:  
+Yeah. Well, trying to lead Charlie to something spiritual, sir, is like trying to get a horse to eat steel rods. So, you know, I appreciate the suggestion, but I don't think he's going to add that immediately to his reading list.
+
+First-time caller line, you're on the air. Hello. Hello.
+
+[01:36:07] Unknown Speaker 2:  
+Hello.
+
+[01:36:07] Caller 17 (Porter):  
+Hi.
+
+[01:36:09] Art Bell:  
+Yes.
+
+[01:36:10] Caller 17 (Porter):  
+This is Porter in
+
+[01:36:11] Art Bell:  
+Wyoming.
+
+[01:36:12] Unknown Speaker 3:  
+Wyoming.
+
+[01:36:13] Caller 17 (Porter):  
+Yes.
+
+[01:36:13] Art Bell:  
+Where in Wyoming are you?
+
+[01:36:15] Caller 17 (Porter):  
+Green River.
+
+[01:36:16] Art Bell:  
+Green River. Yes, sir.
+
+[01:36:20] Art Bell:  
+Are what are are you listening on KUGR?
+
+[01:36:23] Caller 17 (Porter):  
+Yes, I am.
+
+[01:36:23] Art Bell:  
+Okay, very good. Thank you.
+
+[01:36:26] Caller 17 (Porter):  
+I seen something on the TV, and it said Fuhrman's friends say he's not racist, right?
+
+[01:36:35] Art Bell:  
+Yeah.
+
+[01:36:35] Caller 17 (Porter):  
+And I thought that he moved to a white supremacy neighborhood.
+
+[01:36:40] Art Bell:  
+Well, he moved to Idaho. You know, I'm I really think it's a little unfair that Idaho gets tagged as a white supremacist place. There are some there, or even white isolate, white separatist place. There are some there, but that is not all Idaho is, and it's getting a bad rap.
+
+[01:37:01] Caller 17 (Porter):  
+Yeah, you're probably right.
+
+[01:37:02] Art Bell:  
+Now, now there, yeah, that's right. Look, the police union in L.A. just said they're going to stand by Fuhrman. Right. So, but what would you expect?
+
+[01:37:13] Caller 17 (Porter):  
+Yeah. Well, I guess I can say that they're probably racist too if they're saying he's not. I don't know. This is just whatever.
+
+[01:37:22] Art Bell:  
+Well, I don't know. That's all right. Thank you. It's quite a conclusion to make, and I don't make that. There are some racist cops. There are a lot of cops who have a natural prejudice based on what they do every day. A natural prejudice. I'm going to say this again. And in some cases, maybe in Mark Fuhrman's, maybe not, it crosses a line from a natural prejudice based on what they do every day to real racism. In other words, what what is real racism? It is an absolute hatred based on nothing more than a person's skin color, or religion, or whatever. But generally, we're talking. We know what we're talking about here-black people-and so when it crosses that line, then you've got self-bad cop. And how they keep from crossing that line amazes me. If you understood the pressure they're under every day, it is amazing to me. There are not more bad cops than there are, though that is kind of a contentious issue. How many are there? East of the Rockies, you're on the air. Hi.
+
+[01:38:42] Caller 18 (Anne):  
+Good morning, Art.
+
+[01:38:43] Art Bell:  
+Good morning.
+
+[01:38:44] Caller 18 (Anne):  
+This is the luck of the draw. I've been on redial.
+
+[01:38:49] Art Bell:  
+Oh, where where are you?
+
+[01:38:50] Caller 18 (Anne):  
+I'm in Phoenix. Phoenix. My name's Anne.
+
+[01:38:53] Art Bell:  
+Yes, Anne.
+
+[01:38:54] Caller 18 (Anne):  
+And I've called you once before concerning Shannon Faulkner and all of that.
+
+[01:38:59] Art Bell:  
+Ah yes.
+
+[01:39:00] Caller 18 (Anne):  
+But I couldn't resist tonight because you mentioned something about if they find the ark, that will have such an impact.
+
+[01:39:10] Art Bell:  
+I believe so. Yes.
+
+[01:39:11] Caller 18 (Anne):  
+And I'll tell you why I don't. Because in the myths from the American Indians and the Sumerian Epic of Gilgamesh, specifically, they also speak about a flood and a righteous family that was saved because they built some sort of a vessel.
+
+[01:39:33] Art Bell:  
+Yes.
+
+[01:39:33] Caller 18 (Anne):  
+According to the American Indians, it was a hollow reed.
+
+[01:39:37] Art Bell:  
+Yes.
+
+[01:39:37] Caller 18 (Anne):  
+But according to the Epic of Gilgamesh, it was a you know another boat.
+
+[01:39:42] Art Bell:  
+Yes.
+
+[01:39:43] Caller 18 (Anne):  
+And you know if we have these other myths, Christianity doesn't have a monopoly on it.
+
+[01:39:51] Art Bell:  
+Well, I do agree with that, but I wasn't necessarily suggesting it would have a great effect just on Christians, ma'am. It will have an effect on the world. In other words, wherever you draw your belief in, in, in that occurrence from, if it is substantiated, then a lot of people are going to return to faiths, not necessarily Christianity, any faith, belief in whatever creator you happen to believe in, because after all, it would just about take a creator to flood the entire world, save animals two by two onto a great ship that ended up on Mount Ararat. No, I think it had put a lot of people in deep thought.
+
+[01:40:34] Caller 18 (Anne):  
+All right. Well, we shall see.
+
+[01:40:37] Art Bell:  
+We shall see indeed. Here is a fax on the subject. Hi, Art. I too am excited about the prospect of scientists finally being able to investigate Noah's Ark. I believe they have known the about the approximate location for quite some time, but there has always been some obstacle in the way of preventing investigation. The quickening you refer to is not a secret to biblical scholars, and God may allow events concerning the Ark to proceed this time. Like you, Art, I cannot accept something in my heart that I cannot accept with my mind. That's why Christianity is unique compared to other religions. Here we go. The Ark will only be another piece of evidence to substantiate that faith. That argues with what the lady just said. I know end time prophecy fascinates you, and it puzzles me why you refuse to have men who are experts in biblical prophecy on your program. Men like Hal Lindsey. I don't refuse to have him. Josh McDowell are just a couple who come to mind. And no art, you do not hear the evidence or this type of apologetics in every church or on radio seven days a week. Your audience, pro and con, would enjoy another unique twist to the Kingdom of Nye. Well, I I guess I am familiar with biblical prophecy regarding end times, and I think that most of you who are Christians also are. So I don't feel a need, or or am I driven, to in effect have a preacher here, somebody who would sort of give us a refresher course on what the Bible says about the end times. So there you are. Nevertheless, I'm not I'm not closed having somebody like Hal Lindsey on. It could easily occur.
+
+[01:43:10] Art Bell:  
+Art Bell, your recent interview with Patrick Combs, the gentleman who cashed the non-negotiable junk mail check, was most interesting. He sounds like someone who enjoys testing the establishment as much as I do. Listen to this. Once, when I stepped out of the shower without my glasses, I noticed what appeared to be a postage stamp on the bathroom floor. Being the frugal person that I am, I put it in my desk drawer for safekeeping. Several days later, wishing to mail a letter, I discovered that what I had put in the drawer was not a stamp at all, but rather a label that apparently had come loose from a pair of my Fruit of the Loom briefs. Not having a real stamp, I noticed how much this label resembled a commemorative postage stamp, in size and appearance. So, you got it, folks. He glued it to the corner of the envelope. Recalling all the times when the postal service had delivered other people's mail to my house, I figured they wouldn't know the difference between a postage stamp and an underwear label. So in the mail it went, and I'm proud to report that thus far, black helicopters and swarms of federal agents have not surrounded my house in retaliation for the crime I committed. Also, the letter never came back, marked " Return to Sender" or " Postage Due," which proves the postal service is as efficient as ever. What an ingenious way to entice people to buy a particular brand of underwear, putting postmaster-approved labels in your shorts. Art, this experience has convinced me the quickening you've been warning us about is really going to happen, and apparently already well underway in the postal service. West of the Rockies, you're on the air. Hello.
+
+[01:45:17] Caller 19:  
+Yes.
+
+[01:45:18] Art Bell:  
+Yes. Is our bill? Mmm. Let me check. Yes, it appears to be.
+
+[01:45:26] Caller 19:  
+And oh, okay. Let me turn off my radio.
+
+[01:45:29] Art Bell:  
+By all means.
+
+[01:45:31] Caller 19:  
+And this is our bill. I'm on the air right now.
+
+[01:45:34] Art Bell:  
+I sure hope so. Otherwise, we're in trouble. Okay,
+
+[01:45:37] Caller 19:  
+Boy. It's the first time I ever called.
+
+[01:45:39] Caller 19:  
+Oh. I have a comment about the. Oh, I forgot.
+
+[01:45:44] Art Bell:  
+Well, let's see. Where are you?
+
+[01:45:45] Caller 19:  
+I'm in Seattle.
+
+[01:45:46] Art Bell:  
+In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment about something that you have now forgotten.
+
+[01:45:53] Caller 19:  
+No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
+
+[01:46:06] Art Bell:  
+Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in in the very near future, so it is in the works. I did my part. It's up to them now.
+
+[01:46:36] Caller 19:  
+And I just wanted to clarify something. A while back you had a show. It was about it was about the the race issue in the United States.
+
+[01:46:44] Art Bell:  
+Yes, I recall.
+
+[01:46:45] Caller 19:  
+And and in regards to that, I just wanted to just make a distinction between Louis Farrakhan and Jesse Jackson from my political perspective.
+
+[01:46:55] Art Bell:  
+All right.
+
+[01:46:55] Caller 19:  
+It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then, in order for a black to be a conservative, I think a conser the cons a conservative black politically is different than a white to be a conservative. So I would say that.
+
+[01:47:14] Art Bell:  
+All right, stop there. How how is a conservative black different than a conservative white?
+
+[01:47:19] Caller 19:  
+I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and and not blaming white people and the white power structure, whatever that is, you know, on on the problems of Black America and taking all the responsibility upon themselves.
+
+[01:47:39] Art Bell:  
+Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
+
+[01:48:00] Caller 19:  
+But just but just to end up a black conservative that's that's conservative like you and conservative like you know the conservative wing of of whatever the Republican Party is is just a puppet that's that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the the the house Negro, which I will use the N word, the house.
+
+[01:48:42] Art Bell:  
+All right, look, we look, sir. Hold it. We're we're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.
+
+[01:50:07] Art Bell:  
+From the high desert to the nation, here we are again. Hi, everybody. It is a beautiful, warm, star studded night in the desert, absolutely beautiful out here. As a matter of fact, when I get off the air at about four o'clock, it's a good time to go out take a walk. Oh, it is beautiful. West of the Rockies, you're back on the air again, sir. I was curious before you go on, as you described yourself, a black liberal. Why are you a listener to my program? Just curious.
+
+[01:50:38] Caller 19:  
+Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and and I like to I like to you know see different views and there's parts of the conservative agenda that make sense.
+
+[01:51:06] Art Bell:  
+That's fair answer. All right, back to what you were saying.
+
+[01:51:08] Caller 19:  
+My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a a black conservative person is, is running around the house saying, " Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
+
+[01:52:03] Art Bell:  
+Well, I'll tell you, I sure would love to have you on if I can get him on.
+
+[01:52:06] Caller 19:  
+Well, yeah, it would be great. I would I would enjoy that.
+
+[01:52:09] Art Bell:  
+All right, sir, I've got to run. That was good call. I'm my attitude about Louis Farrakhan is one of it's a sort of a dual attitude. I'm repulsed by a lot of what he said, and I'm attracted intellectually to a lot of what he said. Certainly not anti-Semitic kind of stuff. But I'm intellectually stimulated by what he said with regard to blacks. As his caller just said, he might be thought of as a black conservative in a way. He does preach self-reliance very heavily. He's got a lot of very fascinating things to say. So we'll see. We'll see. He's just somebody on my list of people that I would like to interview.
+
+[01:53:21] Art Bell:  
+Line, you're on the air.
+
+[01:53:23] Caller 20 (Ed):  
+Hi, Art. This is Ed in Reno.
+
+[01:53:25] Art Bell:  
+Hello, Ed.
+
+[01:53:25] Caller 20 (Ed):  
+I'm a geology grad student, and I was just wanted to comment on Gordon Michael
+
+[01:53:30] Art Bell:  
+Scallion.
+
+[01:53:31] Caller 20 (Ed):  
+Scallion. He's making some good guesses. Okay. And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
+
+[01:53:46] Art Bell:  
+Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50 percent if luck is on on your side, but not up in the 80s.
+
+[01:54:30] Caller 20 (Ed):  
+Okay. Yeah. Yeah. I mean, that's you know quite quite valid a valid point. But I the question is is you know whether a prediction in you know such a large area is you know really worth studying or is it valid?
+
+[01:54:43] Art Bell:  
+I don't know. I don't know.
+
+[01:54:45] Caller 20 (Ed):  
+But as far as the scientific efforts, I believe some of the big agencies in geology have a study going on in Parkfield, California.
+
+[01:54:55] Art Bell:  
+That's right,
+
+[01:54:56] Caller 20 (Ed):  
+And I think that their one of their forecast windows is that an earthquake could occur any time starting back in July.
+
+[01:55:04] Art Bell:  
+Well, they missed they missed a couple predictions in Parkfield, I believe.
+
+[01:55:08] Caller 20 (Ed):  
+Right, they have. So it's a budding science, and hopefully they'll get better with it.
+
+[01:55:14] Art Bell:  
+Hopefully, all right. Thank you. Art, today during a newscast on the same station that Mike Reagan comes on, whatever that is. This is from Phoenix. It was announced the old volcano at Mammoth Lake was giving off poison gas, and that they had closed the area to tourists. Did you hear about it? In view of the volcanic action you're talking about in the Atlantic, and the four-plus earthquake in central Japan today, these are certainly quickening things, Elaine. There was also a shaker, a small one, I believe, near Santa Rosa. There's just been a lot of it going on. There's been a whole lot of it going on. So I I don't even look. A lot of people try to say, " Well, Art's talking from a religious point of view." No, I'm not. I'm really not, and I'm not ascribing this to a religious occurrence that is ahead, or a scientific one, or anything else, I refuse to do that. I'm simply noting for you, as a talk show host who has been covering this and looking at it and monitoring it very carefully, that it is going on. I'll leave the conclusions about where it's leading and where it's from to all of you. Wildcard line, you're on the air.
+
+[01:56:43] Caller 21 (Charlie Liberal):  
+As Charlie, liberal in California.
+
+[01:56:46] Art Bell:  
+Now,
+
+[01:56:47] Caller 21 (Charlie Liberal):  
+First of all, you had some religious guy calling. You know something. Here's what religious people do not understand. They try to they try to combine religion and science, and they're two completely different topics.
+
+[01:56:59] Art Bell:  
+How do you know? How do you know that?
+
+[01:57:01] Caller 21 (Charlie Liberal):  
+Because religion teaches one, or attempts to teach one, how to live one's life. Science deals with investigating the physical world. They're two totally different things.
+
+[01:57:11] Art Bell:  
+No, they're not.
+
+[01:57:12] Caller 21 (Charlie Liberal):  
+It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created six days, could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
+
+[01:57:29] Art Bell:  
+Well, how do we how do we know what a day meant to God?
+
+[01:57:32] Caller 21 (Charlie Liberal):  
+Well, you can rationalize that all you want. I remember I remember arguing with one guy. He was talking about how this guy I guess fit fit all the animals of the earth on an ark, even though I explained to him that it'd be physically impossible. First of all, to collect all the animals and put them on the ark. And if you go to the San Diego Zoo, for example, you look at all those animals. They don't even represent a small percentage of the animals on the planet. And he was just - he simply said, " Well, God shrunk them down to to size." I said, " Well, you'd have to go all the all over the earth to collect all these animals." He said, " No, God made them all come to one location. Little bitty elephants, little bitty
+
+[01:58:06] Art Bell:  
+Giraffes, and little bitty dinosaurs.
+
+[01:58:09] Caller 21 (Charlie Liberal):  
+You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, " Oh, well."
+
+[01:58:22] Art Bell:  
+Because the two are not always mutually exclusive, Charles. There's simply not a lot of science supports what religion has said, and and vice versa.
+
+[01:58:31] Caller 21 (Charlie Liberal):  
+The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
+
+[01:59:37] Art Bell:  
+I do too, Charlie. And if you really feel that way about it, then I I suggest you begin showing him more reverence. First time caller line, you're on the air.
+
+[01:59:50] Caller 22 (Elizabeth):  
+Alright, this is Elizabeth in Vancouver.
+
+[01:59:52] Art Bell:  
+Hello, Elizabeth. How you doing?
+
+[01:59:54] Caller 22 (Elizabeth):  
+Good to talk to you. I think that quantum, quantum theory makes the likelihood of God almost inevitable, but that isn't my subject. I wanted to talk about the ark and actually maybe even pinning down which culture produced the ark and which flood, for that matter.
+
+[02:00:11] Art Bell:  
+All right.
+
+[02:00:12] Caller 22 (Elizabeth):  
+I was listening to one of your callers the other night, who follows the archaeologist Jones.
+
+[02:00:18] Art Bell:  
+Yes.
+
+[02:00:18] Caller 22 (Elizabeth):  
+And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the the wood of the ark would be encased.
+
+[02:00:29] Caller 22 (Elizabeth):  
+And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean C H A L D E A N were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
+
+[02:01:10] Art Bell:  
+Correct.
+
+[02:01:10] Caller 22 (Elizabeth):  
+But the two layers of the binding material encasing the inside and outside of the Ark fits in more with the Chaldean account. And as far as the flood is concerned, I think we should examine the idea that there was not a general world disaster, but that glacial lakes held back by ice dams, which really existed into historic times. In fact, maybe the striations along the base of the Sphinx were caused by the breaking of these ice dams with warming climate. Are you following all this argument?
+
+[02:01:43] Art Bell:  
+Absolutely.
+
+[02:01:44] Caller 22 (Elizabeth):  
+Anyway, I'd like to leave a little test for your callers about the millennium, if you don't mind. Not a minute. Get another sec.
+
+[02:01:50] Art Bell:  
+Yeah, sure. Go ahead.
+
+[02:01:51] Caller 22 (Elizabeth):  
+Well, I'm calculating the millennium differently, and I think that we're it's either past and we're in the first year of the third millennium, or it might be this year. My math isn't that good, but I'd like to leave four basic, five basic clues. I've got a lot more research that I might bring up. You
+
+[02:02:07] Art Bell:  
+Calculate the error to be about six years, I would bet.
+
+[02:02:10] Caller 22 (Elizabeth):  
+You're so right.
+
+[02:02:12] Art Bell:  
+Just a guess.
+
+[02:02:12] Caller 22 (Elizabeth):  
+Right. What you need to know, if you're writing this down, you need to know the Roman census year. You need to know what the date was on the stelae or the marker that commemorated Herod the Great's death. You need to know the date of John the Baptist's execution, and you need to know what year Pontius Pilate was fired by the Romans. And you also need to calculate the missing year in the Christian calendar. Are you aware that there's a missing year in the Christian calendar?
+
+[02:02:40] Art Bell:  
+I've heard that, and I'm familiar with the the general line that you're following, and that's how I came up with the six-year guess. I really was not a guess. I am familiar. Thank you very much for the call. And of course, if she is correct. Well.
+
+Back to the O.J. trial for a second. Listen to this, kind of an interesting fact from Charlotte. I observed an odd incident, which I don't know if anybody else noticed. When Dr. Lee was talking about and showing a close-up picture of the key found at Bundy, Denise Brown suddenly leaned forward with a look of surprise and recognition on her face. Supposedly, this key was from Ron Goldman's keyring, but could it be possible she recognized the key as belonging to someone she knows who was not O.J. or Ron Goldman? It was a very short instance, but it's puzzled me all day because she did not seem really upset, just surprised to see that particular key at Bundy seen with blood on it. Then she leaned back in her seat and just looked politely interested in the rest of the proceedings. Incidentally, the talking heads were saying how boring and incomprehensible they found Dr. Lee's testimony. I was fascinated with with his seminar on blood splatters, and his evidentiary opinions. I was too, and I thought he was in fact a very good teacher, and that was very important testimony. Very important. East of the Rockies, you're on the air.
+
+[02:04:30] Caller 23:  
+Hi, Art. How are you?
+
+[02:04:32] Art Bell:  
+I'm okay.
+
+[02:04:33] Caller 23:  
+You ever notice how everyone says, " Yeah, Art."
+
+[02:04:39] Art Bell:  
+Well,
+
+[02:04:40] Caller 23:  
+Yeah, they do say it.
+
+[02:04:41] Art Bell:  
+I guess they do.
+
+[02:04:42] Caller 23:  
+Actually, I just wanted to tell you that I'm in Grand Rapids, number one. And between the time you come on and the time the other program before you, well, the program I listen to goes off. I have an hour where I listen to somebody else, and I called that guy tonight, and they had a screener, and it instantly turned me off. That's why I like your show.
+
+[02:05:09] Art Bell:  
+Well, that's why I like it too. I just, you know, screening is all right, and I guess for some programs they have to do it because of the format, or because they only want to talk about one subject, or because they don't want challenges, or I don't know why, you know, a million different reasons. But it wouldn't be as much fun for me. Yeah. And and I got to be honest with you, that's why I keep doing this, because it's fun.
+
+[02:05:37] Caller 23:  
+Yeah, exciting.
+
+[02:05:38] Art Bell:  
+That's right. You never know what you're going to get.
+
+[02:05:41] Unknown Speaker 4:  
+Yeah.
+
+[02:05:41] Caller 23:  
+Well, I really like your show.
+
+[02:05:43] Art Bell:  
+Thank you. Thanks. All right, sir. Thank you very much for the call. I am convinced. Well, you know, as you know, the ratings for the program are absolutely astronomical. As a matter of fact, yesterday one of the first things they said to me on KCMO in Kansas City was, hey Art, you know you've got the highest ratings at KCMO, and that's very flattering, and it's just you know beginning to move. The ratings in the West or the Western third of the U.S. are uniformly, crush smash. I mean we're number one everywhere, and now that process is being beginning rapidly, to move east, and I'm very thankful for it. And you know I I don't totally know why, I just know that I when I come on and have fun, then everybody else seems to also. There is no absolute subject material that we glue ourselves to at any given time. It's always open line talk radio. And I don't screen calls. Now I don't think that's all that magical. It's just not done very frequently, and so it's part of the equation. It's not all of it. I I don't even know, and I don't even like thinking about it. But it is different, and it's more fun. And I've got to do it five hours a night. And if I always knew what was coming next, I'd be bored to death. East of the Rockies, you're on the air. Hi.
+
+[02:07:14] Caller 24 (Kenny):  
+How's it going? This is Kenny from New Orleans.
+
+[02:07:16] Art Bell:  
+Ah, hi there.
+
+[02:07:17] Caller 24 (Kenny):  
+Do you like promoting racism?
+
+[02:07:20] Art Bell:  
+No.
+
+[02:07:21] Caller 24 (Kenny):  
+Why do you want to have Louis Farrakhan on your show?
+
+[02:07:24] Art Bell:  
+Well, because I want to try to understand him.
+
+[02:07:26] Caller 24 (Kenny):  
+Doesn't understand. He's nothing but hate.
+
+[02:07:29] Art Bell:  
+No, that's that's not true.
+
+[02:07:30] Caller 24 (Kenny):  
+It is true. Do you have a listen to what he says?
+
+[02:07:33] Art Bell:  
+Yes.
+
+[02:07:33] Caller 24 (Kenny):  
+I don't think you do.
+
+[02:07:35] Art Bell:  
+Well, that would be your opinion, and you're welcome to it. I heard an interview between done by I believe it was Barbara Walters. Did you happen to catch that?
+
+[02:07:47] Caller 24 (Kenny):  
+No, but I listened to two of his little meetings that he had in churches.
+
+[02:07:54] Art Bell:  
+Yeah.
+
+[02:07:55] Caller 24 (Kenny):  
+He was here a while back. Had fifteen thousand black men in a UNO Lakefront Arena, and what he says is he's a real God, and that blacks being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
+
+[02:08:19] Art Bell:  
+Well, when he's here, maybe you could ask him.
+
+[02:08:21] Caller 24 (Kenny):  
+I don't want to ask him nothing.
+
+[02:08:22] Art Bell:  
+Well, you know, I mean, you're criticizing me for seeking to interview him, and yet you apparently sat down and on two occasions, not one but two, just admitted you listened to him. Why'd you do that?
+
+[02:08:34] Caller 24 (Kenny):  
+Why?
+
+[02:08:34] Art Bell:  
+Yes, sir.
+
+[02:08:36] Caller 24 (Kenny):  
+Because if people didn't listen to him and say, " Hey, man, this guy's doing something wrong," you know, well, they're not going to tell you know somebody like you that wants to interview him.
+
+[02:08:47] Art Bell:  
+In that case, then that is what the audience would conclude. You know, I want to hear what the man has to say, and I guess for the same reasons that you went listen to him twice.
+
+[02:08:58] Caller 24 (Kenny):  
+Sure did.
+
+[02:08:59] Art Bell:  
+All righty, appreciate your call, sir. Thank you. There are a lot of people that I disagree with radically that I still want to interview. Does that surprise you? Shock you? Do you think that is wrong? There are a lot of people I disagree with that I want to try to understand, and he's one of them. I've got a whole list of people that I would love to interview. Louis Farrakhan is, is but one of them. West of the Rockies, you're on the air.
+
+[02:09:32] Caller 25 (Quadrifonic Ross):  
+Hi, how you doing, Art? This is Quadrifonic Ross from Phoenix. How are you doing tonight?
+
+[02:09:39] Art Bell:  
+Quite a handle.
+
+[02:09:40] Caller 25 (Quadrifonic Ross):  
+Yeah. Say the Format for the Monday night Roswell showing.
+
+[02:09:52] Art Bell:  
+Yes,
+
+[02:09:52] Caller 25 (Quadrifonic Ross):  
+Is do you know what the format on that's going to be? Is that going to be a documentary?
+
+[02:09:58] Art Bell:  
+No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as as they do in England, present it and allow people to decide for themselves. That's what I hope.
+
+[02:10:36] Caller 25 (Quadrifonic Ross):  
+Is is it going to be a BBC production?
+
+[02:10:39] Art Bell:  
+No, it'll be well. Of course, the BBC has their own thing, but it's going to be done by Fox.
+
+[02:10:47] Caller 25 (Quadrifonic Ross):  
+Okay,
+
+[02:10:48] Art Bell:  
+Fox Network. So, we'll see how they handle it.
+
+[02:10:51] Caller 25 (Quadrifonic Ross):  
+I'm with you. I hope they treat it with some respect.
+
+[02:10:55] Art Bell:  
+Well, it should be. It. Thank you very much for the call. It should be treated with some respect and let the people decide for themselves. It'll be coming up Monday night, the 28th, and it's going to be some. We'll be right back.
+
+[02:12:10] Art Bell:  
+Now the iron hand of dictatorship comes down. I just heard on the Associated Press that the release of Windows 95 in Seattle was one of the most major events they've ever seen. There were people waiting at midnight to grab it, and so I know that a lot of you have probably, as you're listening to me, you're loading in Windows 95. Actually, you ought to have it loaded by now, unless you did something wrong, and so I am opening a Windows 95 line, only for those people that have just installed Windows 95. I want your immediate opinion, your review. This is live talk radio, and I might add, we're on in the Seattle area, as you all know, on KOMO and then earlier on KBI. And so this is it, folks. Windows 95 line exclusively for this whole hour. East of the Rockies, you are on the air. Good morning.
+
+[02:13:18] Caller 26 (Robert):  
+Good morning, Art.
+
+[02:13:19] Art Bell:  
+Turn your radio off, please.
+
+[02:13:21] Caller 26 (Robert):  
+All right. This is Robert in Fort Wayne, Indiana.
+
+[02:13:24] Art Bell:  
+Hi, Robert.
+
+[02:13:25] Caller 26 (Robert):  
+And
+
+[02:13:25] Art Bell:  
+Turn your radio off, please, Robert.
+
+[02:13:27] Caller 26 (Robert):  
+Okay, I'm trying to get this here.
+
+[02:13:29] Art Bell:  
+We will wait. Okay. All right.
+
+[02:13:30] Caller 26 (Robert):  
+What I was calling to talk to you about is the drug problem in the United States.
+
+[02:13:36] Art Bell:  
+Yes.
+
+[02:13:36] Caller 26 (Robert):  
+And I'm 17 years old. You know, some people are probably going to say, you know, teenagers talking about drug problems. Well, I'm not going to lie. You know, I've tried marijuana, and I'm not glorifying that or anything. But what I don't understand is, you know, I've heard about the national debt and all this. Why doesn't the government just, you know, like take over this drug problem, and you know, like say, well, if you're not addicted to it, you can't have it. You know, but try to help the people that are, and you know, if they've got to give them drugs, then give the people that are already addicted drugs, and try to keep away from the other people because I think that would
+
+[02:14:07] Art Bell:  
+And make money and reduce the deficit.
+
+[02:14:10] Caller 26 (Robert):  
+Yeah.
+
+[02:14:11] Art Bell:  
+God, that's great. And and let me add to it. As long as we're going to do that, then I live here in a state where prostitution, you know, is legal.
+
+[02:14:20] Caller 26 (Robert):  
+Yeah.
+
+[02:14:21] Art Bell:  
+In in many counties here. Uh huh. So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
+
+[02:14:36] Caller 26 (Robert):  
+Yeah.
+
+[02:14:37] Art Bell:  
+Gee, about twenty, thirty, forty percent each time a trick is turned in behalf of the government, and we could reduce the debt even more.
+
+[02:14:48] Caller 26 (Robert):  
+I mean, I just don't see any, you know, need. I don't see. I think I personally think that the.
+
+[02:14:54] Art Bell:  
+So is that a good idea?
+
+[02:14:56] Caller 26 (Robert):  
+I don't think that prostitution is because. Well,
+
+[02:14:58] Art Bell:  
+Why not? Because it's what differences are between that and drugs?
+
+[02:15:01] Caller 26 (Robert):  
+Because you're not hooked to prostitution, you know. You can.
+
+[02:15:03] Art Bell:  
+Well, there's lots of people that are hooked on prostitution.
+
+[02:15:06] Caller 26 (Robert):  
+They're mental. Not. They. I don't think they're mentally hooked. They. They just.
+
+[02:15:10] Art Bell:  
+I would say sex is right up on there, up there in terms of human drive, right along with with the need for drugs.
+
+[02:15:17] Caller 26 (Robert):  
+So if that's the case, then how come we don't have places and hospitals offering help for people that are addicted to prostitution?
+
+[02:15:24] Art Bell:  
+Well, that's a that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
+
+First time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
+
+[02:16:10] Caller 27:  
+You better believe it.
+
+[02:16:11] Art Bell:  
+Where are you?
+
+[02:16:12] Caller 27:  
+I'm in Santa Ana, California.
+
+[02:16:14] Art Bell:  
+Okay, turn your radio off.
+
+[02:16:16] Caller 27:  
+It's off now.
+
+[02:16:17] Art Bell:  
+Okay. Did you just get Windows 95?
+
+[02:16:22] Caller 27:  
+I just got it tonight. I installed it.
+
+[02:16:24] Art Bell:  
+Yes.
+
+[02:16:25] Caller 27:  
+Installation went absolutely perfect, and I love it.
+
+[02:16:28] Art Bell:  
+Really?
+
+[02:16:29] Caller 27:  
+Yes.
+
+[02:16:30] Art Bell:  
+Now, do you miss having all the icons arranged neatly on the screen the way you did with your previous Windows?
+
+[02:16:37] Caller 27:  
+No, I mean it's different, but you adjust to it right away.
+
+[02:16:42] Art Bell:  
+Really?
+
+[02:16:42] Caller 27:  
+Yeah.
+
+[02:16:43] Art Bell:  
+All right. Now, how about I keep? I'm going to keep asking this. Are all your DOS-based programs playing okay in Windows?
+
+[02:16:51] Caller 27:  
+Yeah, I just played Panzer General and it worked perfect. And I tried Aces Over Europe and that ran perfectly. So, so far, those two games, which are pretty advanced, complex games, ran flawlessly.
+
+[02:17:04] Art Bell:  
+How much memory do you have?
+
+[02:17:06] Caller 27:  
+Eight megabytes. And by the way, my system is running faster than it's ever run before.
+
+[02:17:13] Art Bell:  
+Really?
+
+[02:17:14] Caller 27:  
+It's a 486 50-megahertz system.
+
+[02:17:17] Art Bell:  
+50\. Yeah. Well, that sounds like a pretty good review so far. So you're a happy camper.
+
+[02:17:24] Caller 27:  
+Right now, I am 100 happy. I even accessed. Now,
+
+[02:17:29] Art Bell:  
+Did you install this over 3.1?
+
+[02:17:32] Caller 27:  
+I sure did. Yeah.
+
+[02:17:33] Art Bell:  
+Okay.
+
+[02:17:34] Caller 27:  
+And by the way, I also successfully accessed America Online. Went into the internet, went into World Wide Web, and everything worked perfectly.
+
+[02:17:45] Art Bell:  
+All the graphics look proper.
+
+[02:17:47] Caller 27:  
+In fact, the graphics came up faster than they had ever come up before. I couldn't believe it.
+
+[02:17:54] Art Bell:  
+Now, so you're almost getting me interested here.
+
+[02:17:56] Caller 27:  
+Yeah, I was very skeptical. Very skeptical. I was not going to do this.
+
+[02:18:02] Art Bell:  
+Did you run out and buy it at midnight?
+
+[02:18:03] Caller 27:  
+I sure did.
+
+[02:18:04] Art Bell:  
+Yeah.
+
+[02:18:05] Caller 27:  
+Yeah. Yeah. Right now, this looks just fantastic.
+
+[02:18:09] Art Bell:  
+All right. Well, that's very encouraging. Very encouraging.
+
+[02:18:12] Caller 27:  
+It really is for me too.
+
+[02:18:13] Art Bell:  
+All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm, I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, I you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
+
+[02:18:59] Caller 28 (Clinton):  
+Hello, Art. This is Clinton,
+
+[02:19:01] Art Bell:  
+Oklahoma City. Oklahoma City. Yes, sir.
+
+[02:19:03] Caller 28 (Clinton):  
+Yes, I have OS/2 and got the Windows 95. And Windows 95 did just fine, except for some files. They were real old DOS programs that I had problems with. But overall, it's doing pretty good.
+
+[02:19:21] Art Bell:  
+Well, did it just flat refuse to run some of the older stuff?
+
+[02:19:25] Caller 28 (Clinton):  
+Yeah, it got piled up in the hard drive. I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download.
+
+[02:19:45] Art Bell:  
+Right.
+
+[02:19:46] Caller 28 (Clinton):  
+And your 16-bit virus protection programs don't work with Windows 95.
+
+[02:19:51] Art Bell:  
+Yeah, now I've heard that. Thank you for that virus protection. You know, I I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, " Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
+
+[02:20:44] Caller 29:  
+Radio Free America.
+
+[02:20:45] Art Bell:  
+Well, good morning.
+
+[02:20:46] Caller 29:  
+Good morning. Listen, I wanted to get to the arc, but on the Joshua Tree Toads polls would be the same polls that had Pataki. I mean, Cuomo by 16.
+
+[02:20:57] Art Bell:  
+Yeah,
+
+[02:20:58] Caller 29:  
+Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat as the resting place of the ark. So, one would have to come to the conclusion that there would be humongous support in in you know the Bible's version of the story, so to speak.
+
+[02:21:29] Art Bell:  
+I do conclude that.
+
+[02:21:31] Caller 29:  
+And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they that they said that that showed up on the satellite?
+
+[02:22:01] Art Bell:  
+Well, people are confusing that. the the actual The way I understand the story is the very day of the creation of Israel, 1948. There was an earthquake.
+
+[02:22:14] Caller 29:  
+Right.
+
+[02:22:15] Art Bell:  
+Then, but but I do not have the date. Years later, when satellite imagery and it was satellite imagery, so obviously it was years later. First detected the apparent presence of what seems to be or may be the Ark.
+
+[02:22:28] Caller 29:  
+If if if you could maybe find out what you know is possibly as specific a date that that satellite photograph was taken. Well,
+
+[02:22:38] Art Bell:  
+I think it was not long after that that we began hearing about it, and so I'm taking a wild stab now. I've been hearing about this. It seems like for about four or five years now, and so that I'll bet that's about when.
+
+[02:22:55] Caller 29:  
+Oh, it's really a fascinating story. Also, lastly, to the lady that kind of cheated you out for being a sexist.
+
+[02:23:02] Art Bell:  
+Oh yeah.
+
+[02:23:02] Caller 29:  
+Maybe she can get Charlie into Mills College.
+
+[02:23:06] Art Bell:  
+By today's standards, I am a sexist, and I'm even sort of proud. So
+
+[02:23:11] Caller 29:  
+Am I. I guess I'll talk to you later.
+
+[02:23:13] Art Bell:  
+See you later. Anybody see Shannon last night? On my Windows 95 line, you're on the air.
+
+[02:23:20] Caller 30:  
+Yes, I did actually have a problem with my video card.
+
+[02:23:25] Art Bell:  
+Oh, your video card?
+
+[02:23:27] Caller 30:  
+Yeah. A conflict?
+
+[02:23:28] Art Bell:  
+Oh. Well, it wasn't
+
+[02:23:30] Caller 30:  
+A conflict. It's one of those 16 million color cards.
+
+[02:23:34] Art Bell:  
+Right.
+
+[02:23:35] Caller 30:  
+But it only works as a regular 16 color card under Windows 95.
+
+[02:23:41] Art Bell:  
+Well, Windows 95 should have installed new drivers.
+
+[02:23:46] Caller 30:  
+Yeah, but didn't recognize. Didn't
+
+[02:23:48] Art Bell:  
+Recognize your card, huh?
+
+[02:23:51] Caller 30:  
+So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
+
+[02:23:59] Art Bell:  
+Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the the old saying, " Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
+
+[02:25:03] Caller 31:  
+Hi, Art.
+
+[02:25:04] Art Bell:  
+Hello.
+
+[02:25:05] Caller 31:  
+I was running. I I just got done installing it. It's running fine.
+
+[02:25:09] Art Bell:  
+Really?
+
+[02:25:10] Caller 31:  
+Yeah.
+
+[02:25:11] Art Bell:  
+What kind of -
+
+[02:25:12] Caller 31:  
+No problems at all.
+
+[02:25:12] Art Bell:  
+What, what, what kind of computer?
+
+[02:25:15] Caller 31:  
+Compaq.
+
+[02:25:16] Art Bell:  
+Oh, a, a laptop?
+
+[02:25:19] Caller 31:  
+No, no, it's a regular four standing model.
+
+[02:25:22] Art Bell:  
+Four eighty six.
+
+[02:25:23] Art Bell:  
+Yeah. how many megs of memory?
+
+[02:25:26] Caller 31:  
+Sixteen.
+
+[02:25:26] Art Bell:  
+Sixteen. Okay. See, I've got eight. I haven't updated yet, but I understand it runs on eight. Oh, yeah. Yeah,
+
+[02:25:34] Caller 31:  
+It's doing multitasking real smooth.
+
+[02:25:36] Art Bell:  
+Yeah, that's what I've heard. Do you have a lot of applications?
+
+[02:25:39] Caller 31:  
+I was defragging my Burnley drive. I've got several drives hooked up and several SCSI devices, and it recognized all of them.
+
+[02:25:49] Art Bell:  
+Really?
+
+[02:25:50] Caller 31:  
+And I had no problems whatsoever.
+
+[02:25:51] Art Bell:  
+But but when I say a lot of applications, I wasn't asking you so much about hardware as software.
+
+[02:25:56] Caller 31:  
+I haven't really tried most of my older applications, but I think they're going to be okay. I had one problem. It didn't like my Logitech mouse driver.
+
+[02:26:09] Art Bell:  
+Really?
+
+[02:26:09] Caller 31:  
+And it just told me that I should upgrade it. And other than that, everything worked fine.
+
+[02:26:16] Art Bell:  
+Then did you not? Did your mouse driver then not work? Or
+
+[02:26:20] Caller 31:  
+It works, but I couldn't program the center and the right right button on it.
+
+[02:26:28] Art Bell:  
+Oh, oh, I see, I see, I see, I see. All right, well, no, that makes sense. All right, well, so far, look. After you've gone through some of your old applications, let me hear from you again. All right?
+
+[02:26:38] Caller 31:  
+Sure will.
+
+[02:26:38] Art Bell:  
+Because that's the only thing that's scaring me a little bit. We'll be right back.
+
+[02:27:09] Art Bell:  
+First-time caller line, you're on the air. Hi.
+
+[02:27:11] Caller 32:  
+Hi, Art Bell.
+
+[02:27:12] Art Bell:  
+Yes.
+
+[02:27:13] Caller 32:  
+All right, I have a comment on racism.
+
+[02:27:15] Art Bell:  
+All right.
+
+[02:27:16] Caller 32:  
+Okay, I just think that there'll always be racism until we stop categorizing people as white people and black people.
+
+[02:27:23] Art Bell:  
+Well, and that will not occur until there are no more white and black people. In other words, until we're all gray or whatever.
+
+[02:27:29] Caller 32:  
+Well, you know, I just think that you know, there's no such thing as white garbage or black garbage. There's just just garbage, period.
+
+[02:27:39] Art Bell:  
+Yeah, that's fair statement.
+
+[02:27:40] Caller 32:  
+Okay.
+
+[02:27:41] Art Bell:  
+Thanks. Thanks. I've always thought that one day, as intermarriage continues, the races will sort of, color-wise, simply disappear, and then we're going to really need somebody to hate. And see, what are we going to do then? When the color differences or the religious differences-they may not disappear, but the color differences will. I suppose we can then all still fight over religion. Heaven forbid we don't have anything to hate for, huh? Wildcard line, you're on the air.
+
+[02:28:10] Caller 33 (Dan):  
+Hello, Art.
+
+[02:28:11] Art Bell:  
+Yes.
+
+[02:28:12] Caller 33 (Dan):  
+Yeah, this is Dan from Seattle.
+
+[02:28:14] Art Bell:  
+Hi, Dan.
+
+[02:28:15] Caller 33 (Dan):  
+Anyway, wanted to talk to you about Gordon Michael Scallion. Appreciate you playing the tape.
+
+[02:28:21] Art Bell:  
+Well, it's relevant. I mean, considering what's going on right now.
+
+[02:28:25] Caller 33 (Dan):  
+Well, I hadn't heard it before, and it was interesting to me because you held over the second half, or was talking about the Martinique events down in the Caribbean Islands.
+
+[02:28:37] Art Bell:  
+Yes, sir.
+
+[02:28:37] Caller 33 (Dan):  
+And and correct me if I'm wrong, but didn't he mention something about volcanic activity with Vesuvius?
+
+[02:28:44] Art Bell:  
+Yes, sir.
+
+[02:28:44] Caller 33 (Dan):  
+And Etna.
+
+[02:28:45] Art Bell:  
+Yes, sir.
+
+[02:28:46] Caller 33 (Dan):  
+Well, I think I can understand why he's so tired. Well, last time I checked, Etna is in Sicily, in the Mediterranean, and Vesuvius is in Western Italy. Oh, well, now
+
+[02:29:01] Art Bell:  
+Then you've got to look more carefully in the Caribbean.
+
+[02:29:04] Caller 33 (Dan):  
+What's that?
+
+[02:29:05] Art Bell:  
+You've got to look more carefully in the Caribbean.
+
+[02:29:07] Caller 33 (Dan):  
+Are there are there other volcanoes named Etna and Vesuvius? Other than the two famous ones?
+
+[02:29:14] Art Bell:  
+I I guess I'm not a geography expert, but he named those, and then I believe two other possible active volcanic volcanoes north and south of those two.
+
+[02:29:30] Caller 33 (Dan):  
+So I remember I mentioned Edgar Cayce and discussions about Pelée.
+
+[02:29:35] Art Bell:  
+Yes.
+
+[02:29:36] Caller 33 (Dan):  
+And then I was just kind of completely blown out of the water when he brought up Vesuvius and Etna, because I know those are two very famous long active volcanoes in the Mediterranean. Mm-hmm. And I absolutely, you know, I'm no 100% Caribbean expert either, but I don't. Well,
+
+[02:29:54] Art Bell:  
+He mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I I I know exactly where Martinique is. I was there three years ago, so I I promise you that's in the Caribbean.
+
+[02:30:09] Caller 33 (Dan):  
+Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
+
+[02:30:14] Art Bell:  
+All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's that's what it was. Montserrat has, according to USGS and a lot of the others, an 80 percent chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
+
+[02:30:46] Caller 34:  
+Yeah, I'm still from Sacramento. I was curious how many system operators that run bulletin boards that they're having any problems, like you know, front end, front door type thing with the Windows 95. Think about that.
+
+[02:30:59] Art Bell:  
+I
+
+[02:31:00] Caller 34:  
+I'm skeptical, like you.
+
+[02:31:02] Art Bell:  
+I know I have been.
+
+[02:31:03] Caller 34:  
+I'm going to put this thing in there, man. I'm doing fine under DOS.
+
+[02:31:06] Art Bell:  
+Well, I know. I know. I've I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking, a real advantage in bulletin board operation. So
+
+[02:31:24] Caller 34:  
+That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff.
+
+[02:31:42] Art Bell:  
+Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of calls saying, Art, you're crazy if you don't go to Windows 95. Yeah, I agree there. So yeah,
+
+[02:31:52] Caller 34:  
+For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
+
+[02:32:06] Unknown Speaker 5:  
+Yeah,
+
+[02:32:07] Art Bell:  
+But but but you know, that's also a little like saying, it sure is fun driving my my 25 year old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
+
+[02:32:24] Caller 34:  
+Backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
+
+[02:32:30] Art Bell:  
+Oh,
+
+[02:32:30] Caller 34:  
+That's yeah. See, I don't worry about viruses at all. If I go down, I'm up in three hours.
+
+[02:32:35] Art Bell:  
+That's cool.
+
+[02:32:36] Caller 34:  
+Yeah.
+
+[02:32:36] Art Bell:  
+All right. Well, I appreciate it. Thank you. Yeah.
+
+[02:32:38] Caller 34:  
+Thanks for talking there.
+
+[02:32:40] Art Bell:  
+You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
+
+[02:33:17] Unknown Speaker 6:  
+So
+
+[02:33:22] Unknown Speaker 7:  
+You think you?
+
+[02:34:32] Art Bell:  
+Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. On my Windows 95 line, you're on the air.
+
+[02:34:49] Caller 35 (Jim):  
+Good morning, Art. This is Jim in San Francisco. KFPO.
+
+[02:34:52] Art Bell:  
+Hi, Jim. How you doing?
+
+[02:34:53] Caller 35 (Jim):  
+Oh, great. Yeah, I'm going to hold off on that kind of stuff for a while. I got the three to one, but it's always best to wait about six months or a year.
+
+[02:35:01] Art Bell:  
+Well, that's of course that's the wise thing to do, and it's the sensible, or to use a Bushism, a prudent thing to do.
+
+[02:35:10] Caller 35 (Jim):  
+Yeah.
+
+[02:35:11] Art Bell:  
+But I'm dying to put it in there.
+
+[02:35:13] Caller 35 (Jim):  
+Yeah. Probably not. It's that much difference. I mean, you're more like other than multitasking. Won't notice that much difference anyway.
+
+[02:35:18] Art Bell:  
+Oh, I don't know. I, you know, people are saying it really is that that it really is. It. I mean, it's an utterly, completely different operating system. It's using a new DOS seven something or another, and it it. You're right. It multi tasks and it's fast and it's user friendly and all the rest. I mean, it's really tempting.
+
+[02:35:41] Caller 35 (Jim):  
+Yeah. Are you a Pentium based?
+
+[02:35:44] Art Bell:  
+No. I've got a old sixty six two here, and I've also got a hundred megahertz laptop.
+
+[02:35:55] Caller 35 (Jim):  
+Yeah, I got a forty six laptop. What kind of RAM are you using? You use more than four?
+
+[02:36:01] Art Bell:  
+No, yeah, eight megs in both both computers, and I've got a 540 hard drive on both.
+
+[02:36:06] Caller 35 (Jim):  
+Yeah, you'd be right.
+
+[02:36:07] Art Bell:  
+So, you know, I've got all I need, but I still I I can't, you know, I linger over the click continue, and I I can't make my finger do it.
+
+[02:36:19] Caller 35 (Jim):  
+It just takes a while for the bugs to work out after it's been released to open.
+
+[02:36:21] Art Bell:  
+Yeah, I I know I know, but I want to and I don't want to. It's that's why I have this line open. anyway, you don't qualify. You don't have it yet.
+
+[02:36:30] Caller 35 (Jim):  
+Yes, sir. Oh, I
+
+[02:36:31] Art Bell:  
+See. That's that's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
+
+[02:36:48] Caller 36 (Dave):  
+Thank you. I own a. I'm in Honolulu.
+
+[02:36:50] Art Bell:  
+Yes, sir.
+
+[02:36:51] Caller 36 (Dave):  
+My name is Dave. And I've forgot the radio station here. I'm sorry. I listen to it every night. It's a wonderful station.
+
+[02:36:57] Art Bell:  
+Well, how can you forget it? It's KHVH. In Honolulu.
+
+[02:37:01] Caller 36 (Dave):  
+Right. Local, all new.
+
+[02:37:02] Art Bell:  
+Yes.
+
+[02:37:02] Caller 36 (Dave):  
+I own one of. I'm a computer consultant, and I built computers here in Honolulu for many years.
+
+[02:37:08] Art Bell:  
+Yes, sir.
+
+[02:37:08] Caller 36 (Dave):  
+And I just want to let you know that I've been a official beta test site for many months, and I've been banging on Windows 95 for over a year and a half. And it's a great program. And this is where we're going into the future right now to make this transition. You are going, and you and I and everybody else are going to have problems. For example, I'm using Adaptec AHA-2940 Fast Wide SCSI 3 Hard Disk Drive Controller with a 2 gigabyte hard drive.
+
+[02:37:35] Art Bell:  
+Right.
+
+[02:37:36] Caller 36 (Dave):  
+And well, just this will give you about 155 megabytes per second data transfer rate in burst mode speed. Windows 95 didn't have drivers for it. I'm using a Matrox, one of their high-end video cards you can possibly buy, a about a thousand dollar card with four megs of VRAM.
+
+[02:37:52] Art Bell:  
+And it didn't recognize.
+
+[02:37:53] Caller 36 (Dave):  
+No, it didn't have drivers for it.
+
+[02:37:55] Art Bell:  
+Now, see, you're the you're the second person who said that it hasn't had drivers for the video card.
+
+[02:38:00] Caller 36 (Dave):  
+Yes, sir. But as soon as I went out to Matrox and they're up in Canada and you know called their BBS and downloaded it, called Adaptec and downloaded the drivers. Boom, everything is coming up. But the antivirus program such as McAfee's, which is absolutely about the best you can buy.
+
+[02:38:15] Art Bell:  
+I agree.
+
+[02:38:16] Caller 36 (Dave):  
+Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multimedia like I
+
+[02:38:23] Art Bell:  
+Am, and I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
+
+[02:38:29] Caller 36 (Dave):  
+No, and don't even try because you can really, you know, you can have long file names, and now in Windows 95, right. And you try Norton's on it, you're going to trash it. You're going to hurt yourself. So don't, don't even try. WordPerfect for Windows, a lot of people use that. I use Microsoft Word, but WordPerfect has got some bugs in it that's going to lock you up and give you some problems if you're doing certain things. Otherwise, a Quicken version 4.0, Quicken three runs better on Windows 95 than Quicken version 4.0 does.
+
+[02:38:58] Art Bell:  
+All right, but you've given me more on the negative side than on the positive side.
+
+[02:39:02] Caller 36 (Dave):  
+Well, no, it's a good program. What it is is it's a transition program to get us from 16-bit operating.
+
+[02:39:08] Unknown Speaker 8:  
+To
+
+[02:39:08] Art Bell:  
+32-bit, yeah, I know.
+
+[02:39:09] Caller 36 (Dave):  
+To 32-bit, and Windows NT is really where we should be right now. But that's made mainly for file servers.
+
+[02:39:15] Art Bell:  
+Right.
+
+[02:39:15] Caller 36 (Dave):  
+And
+
+[02:39:17] Art Bell:  
+Right, I know somebody who just installed Windows NT, as a matter of fact.
+
+[02:39:20] Caller 36 (Dave):  
+All right, well, one one good thing, if I could say it, please.
+
+[02:39:23] Art Bell:  
+Yes.
+
+[02:39:23] Caller 36 (Dave):  
+And I listen to you every night, and I love your show. But Microsoft is coming out with is Microsoft Office and Office Professional, and it's all recompiled and all done up for Windows 95. So anybody that's using Word and Excel and all those fine programs like that, in the next 30 to 60 days, you're going to see a complete flood of new applications recompiled and built for Windows 95.
+
+[02:39:46] Art Bell:  
+Ah, very good point.
+
+[02:39:47] Caller 36 (Dave):  
+It's a good place to be.
+
+[02:39:48] Art Bell:  
+All right, sir. Thank you. Yeah, but maybe it's not a good place to be yet. And you know what you just told me kind of supports what I was my deepest fears. And that is that a number of applications might not work. I really don't worry that it. You know, I have a Phantom 64 video card, and I don't worry that it won't recognize that. I think it would. I'm not so sure about the scanning device. I'm not so sure about a light weather device card and some of the rest of that. I'm just not sure. But. But you know this man is right about one thing, and that is you're going to see a flood of rewritten applications for Windows 95 over the next few months. Maybe that'll make life a lot easier. Maybe a lot of what I depend on right now will be rewritten to be compatible. East of the Rockies, you're on the air.
+
+[02:40:51] Caller 37 (Sandy):  
+Ah yes, this is Sandy in Ottawa, Illinois.
+
+[02:40:54] Art Bell:  
+Hello, Sandy.
+
+[02:40:55] Caller 37 (Sandy):  
+Hello. I am sorry you've gone off of our radio now for our agricultural report. So I don't know if anyone has answered this, but you had a gentleman that was a little sarcastic about Mr. Scallion.
+
+[02:41:14] Art Bell:  
+Oh yes.
+
+[02:41:15] Caller 37 (Sandy):  
+And he did not say that Vesuvius and Etna were in the Caribbean. He said that there were lava vents underground connected that connected all of them.
+
+[02:41:29] Art Bell:  
+And then he mentioned activity, I believe, on on each side of Martinique, correct?
+
+[02:41:35] Caller 37 (Sandy):  
+Right. That's
+
+[02:41:35] Art Bell:  
+What I thought.
+
+[02:41:36] Caller 37 (Sandy):  
+Yes. So people should not be sarcastic unless they they hear the words, but they don't listen to what they really are.
+
+[02:41:45] Art Bell:  
+Well, he qualified it.
+
+[02:41:46] Caller 37 (Sandy):  
+Right. All right. Thank you.
+
+[02:41:49] Art Bell:  
+Thank you, and have a have a good morning. Wildcard line, you're on the air. Hello. Hello there. Well, that's too bad. You wasted a call. West of the Rockies, you're on the air.
+
+[02:42:02] Caller 38:  
+How you doing, Art?
+
+[02:42:03] Art Bell:  
+Okay.
+
+[02:42:04] Caller 38:  
+I just wanted to say about the Windows 95.
+
+[02:42:07] Art Bell:  
+Yes.
+
+[02:42:08] Caller 38:  
+It's amazing you guys are so excited to have something that's so close to a Macintosh now. Because that's what that's the way the whole Macintosh system is built up. It's so easy, and the bugs are worked out already. I'm
+
+[02:42:21] Art Bell:  
+I'm not jumping in on this one. I'm not going to do it.
+
+[02:42:24] Caller 38:  
+It's just it's just so funny because everybody's going like, oh, Windows 95, it's wonderful. It's so easy. That's the way Macintosh is built up. It's amazing.
+
+[02:42:33] Art Bell:  
+Sir, really amazing, sir. All right, all right, fine. All right, I'll tell you, I'll tell you that I think Macintoshes are going to be full of dust in garages all over America over the next ten years, and it's going. It's going to IBM.
+
+[02:42:49] Caller 38:  
+Not with the PowerPCs.
+
+[02:42:50] Art Bell:  
+Yeah, well.
+
+[02:42:51] Caller 38:  
+The power. The PowerPC chips are blowing away the Pentiums. Yeah. The Intel's.
+
+[02:42:58] Art Bell:  
+I don't know why I'm doing this. You baited me into it.
+
+[02:43:01] Caller 38:  
+I didn't mean to bait you, but I mean it. Just it just surprised me because when I when I looked at just watching on TV about the 95.
+
+[02:43:10] Art Bell:  
+Yes.
+
+[02:43:11] Caller 38:  
+And the whole the whole way it's all set up is the way Macintosh has been doing it for years.
+
+[02:43:17] Art Bell:  
+All right now now you're beginning you're beginning
+
+[02:43:19] Caller 38:  
+This is great this is wonderful
+
+[02:43:20] Art Bell:  
+Sir you're repeating yourself
+
+[02:43:21] Caller 38:  
+I know I'm sorry about that but I mean it it is amazing with the PowerPCs because people always said that the Macintoshes weren't good because they didn't have the speed that the IBMs had, but with the PowerPCs, they do have the speed now. In fact, they've you know they've got beyond the speed. I think the newest ones they're 132 megahertz.
+
+[02:43:42] Art Bell:  
+Well, there'll be I understand that there'll be 130 or 40 megahertz chip out shortly for IBM.
+
+[02:43:49] Caller 38:  
+Shortly, but Macintosh is already there, so I don't think you'll be I don't think you'll be seeing the Macintosh.
+
+[02:43:54] Art Bell:  
+I'm blowing you. I'm blowing. I can't listen any more of this.
+
+[02:43:56] Caller 38:  
+Okay. Well, have a good evening, Art, and all you guys with the 95s, have fun.
+
+[02:44:04] Art Bell:  
+First time caller line. No, no, no, no. On my Windows 95 line, you're on the air.
+
+[02:44:11] Caller 39 (Douglas):  
+Hello.
+
+[02:44:11] Art Bell:  
+Hello.
+
+[02:44:12] Caller 39 (Douglas):  
+Hi. I just sir, curious. What's making you decide not to hold up to go to Windows 95?
+
+[02:44:20] Art Bell:  
+Well, I mean, have you been listening?
+
+[02:44:22] Caller 39 (Douglas):  
+Yeah, I mean, you know that the fact is that
+
+[02:44:25] Art Bell:  
+I'm here in the Seattle area. You're in Seattle. Do you have Windows 95?
+
+[02:44:29] Caller 39 (Douglas):  
+Yes, I have. I've worked worked with it for quite a long time.
+
+[02:44:33] Art Bell:  
+Another beta tester.
+
+[02:44:35] Caller 39 (Douglas):  
+Sort of.
+
+[02:44:36] Art Bell:  
+Yeah.
+
+[02:44:37] Caller 39 (Douglas):  
+I'm a little closer to the product than that.
+
+[02:44:40] Art Bell:  
+Oh oh oh. So so let's let's just let it out then. You work for Microsoft.
+
+[02:44:46] Caller 39 (Douglas):  
+I work with Microsoft. Yes.
+
+[02:44:48] Art Bell:  
+All right, fine.
+
+[02:44:49] Caller 39 (Douglas):  
+Yeah, I'm.
+
+[02:44:50] Art Bell:  
+All right, give me your best argument.
+
+[02:44:52] Caller 39 (Douglas):  
+One thing is, is you can back out. You have ability to back out, and you can still leave your present Windows DOS configuration there, so if you're worried, there's one part possibilities right there. Is you can leave it there and not have to worry about it. You can stay there and decide what to go with. Another thing is, is for a lot of people, it is much easier use system than Windows 3.1 was. Well, I
+
+[02:45:19] Art Bell:  
+Think it is going to be easier for a lot of people, but you know that I don't care about that. Okay.
+
+[02:45:26] Caller 39 (Douglas):  
+What what do you what do what what are you? I mean,
+
+[02:45:30] Art Bell:  
+I am in obvious look. Obviously, I admit it. I'm intrigued by an entire new operating system. That's what this is. I recognize that.
+
+[02:45:37] Caller 39 (Douglas):  
+That that's good and that's exciting, and that's what what we you know what people. One of the good things about people should have. I mean, one of the things is, is you know, your disk disk tools and your virus software.
+
+[02:45:49] Art Bell:  
+Yes.
+
+[02:45:49] Caller 39 (Douglas):  
+Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone.
+
+[02:45:59] Unknown Speaker 9:  
+There.
+
+[02:45:59] Art Bell:  
+Yeah.
+
+[02:45:59] Caller 39 (Douglas):  
+It it and most of the manufacturers are ready or will be ready shortly for those.
+
+[02:46:06] Art Bell:  
+Ah, but hold it, hold it now, pause. Sure. Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, I've - 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
+
+[02:46:34] Caller 39 (Douglas):  
+Well, one, Art. By the way, my name is Douglas. The one thing which you got here is we already have inside the product a disk defragmenter. We have we have we have a disk scanner for bad sectors and stuff already in the product. So you do have some basic disk tools with you today.
+
+[02:46:51] Art Bell:  
+Okay, okay. What about the virus question? Now that that's that's important because I do a lot of telecommunicating and upping up and downloading. And so now address that.
+
+[02:47:04] Caller 39 (Douglas):  
+On that, I from what I understood is, and I don't want to speak for the companies to cast checks for them. So what I've understand is a couple of them are supposedly tomorrow. You might want to go give them a call. They probably have something already there for you.
+
+[02:47:18] Art Bell:  
+Well, that's a guess.
+
+[02:47:19] Caller 39 (Douglas):  
+That's something I think you should feel fairly confident about. About that way, a lot of them are there. The other thing is, is that a lot of your virus software. Yes. I have found it to work work fairly well for people, as long as they use. I've used McAfee's under it before, to their later versions, to do it. Another thing with virus software, what you have to realize.
+
+[02:47:43] Art Bell:  
+Can you use the old DOS MSAV? Will it do you any good with Windows 95?
+
+[02:47:50] Caller 39 (Douglas):  
+It'll catch the viruses which it knows about today. The one thing with virus software in general is that virus software you always have to constantly upgrade it anyway because unfortunately there's jerks in the computer world who want to damage your machines for some kicks. I don't understand why, but that way. So that that that's with it there too. I mean, even under DOS, Windows 3.1.
+
+[02:48:10] Art Bell:  
+All right, sir. Listen, I I really appreciate the call. Thank you. That's obviously somebody on the inside. I've got a couple things I've got to do here. This has been fun. It's really tempting. You never know what I'll do when I get off the air here. You never know. I'm kind of hyped up about it.
+
+[02:48:58] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
+[02:49:02] Caller 40 (Chris):  
+Hello, Art.
+
+[02:49:03] Art Bell:  
+Yes, turn your radio off, please.
+
+[02:49:04] Caller 40 (Chris):  
+I just did. Sorry about that.
+
+[02:49:05] Art Bell:  
+Good.
+
+[02:49:06] Caller 40 (Chris):  
+This is Chris calling from Austin.
+
+[02:49:07] Art Bell:  
+Yes, sir.
+
+[02:49:08] Caller 40 (Chris):  
+Ah, I just wanted to make a note on your. You had talked about the brain, people using the brain for healing themselves.
+
+[02:49:18] Art Bell:  
+Yes.
+
+[02:49:19] Unknown Speaker 10:  
+Yes.
+
+[02:49:19] Caller 40 (Chris):  
+I had just recently read. I think in Discover magazine, you said something about you believe we only use ten percent of our brain.
+
+[02:49:26] Art Bell:  
+Whatever it is,
+
+[02:49:27] Caller 40 (Chris):  
+Something like that.
+
+[02:49:27] Art Bell:  
+Yeah.
+
+[02:49:28] Caller 40 (Chris):  
+I just read that. with their MRI studies and stuff they're doing now, that we use 100% of our brain.
+
+[02:49:37] Art Bell:  
+Well, that is indeed a new discovery because I had not heard that.
+
+[02:49:44] Caller 40 (Chris):  
+Yeah, you know they can measure the magnetic resonances of whatever you're thinking about, apparently. Mm-hmm. And they put people in there and have them think about different things, and they can measure which parts of the brain are being used. And apparently they've got most of it all mapped.
+
+[02:50:05] Art Bell:  
+Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I I hadn't heard that either.
+
+[02:50:16] Caller 40 (Chris):  
+That well, you got me there.
+
+[02:50:18] Art Bell:  
+Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
+
+[02:50:39] Caller 41:  
+This is Coma Vic in Kennewick.
+
+[02:50:41] Art Bell:  
+Yes, sir.
+
+[02:50:41] Caller 41:  
+I was wondering, sir, if you got the Bigfoot article in the mail.
+
+[02:50:44] Art Bell:  
+I did. Thank you.
+
+[02:50:46] Caller 41:  
+Okay, great. And I wanted to ask you, do pictures from newspapers turn out on faxes?
+
+[02:50:53] Art Bell:  
+Hardly ever. Okay. If you if you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
+
+[02:51:09] Caller 41:  
+Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You don't have to have the show done and make
+
+[02:51:23] Art Bell:  
+Yeah yeah
+
+[02:51:25] Art Bell:  
+It back normal. No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the space needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the space needle up there. They just sort of decorated one way or the other. And I, I don't know. I sort of thought of it as space needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
+
+[02:52:21] Caller 42 (Robert):  
+Hey, Art. This is Robert, murder capital of the world, New Orleans.
+
+[02:52:23] Art Bell:  
+New Orleans. How you doing, Robert?
+
+[02:52:25] Caller 42 (Robert):  
+I'm doing fine. I was lucky enough to download the pictures from Roswell.
+
+[02:52:30] Art Bell:  
+Oh yes.
+
+[02:52:31] Caller 42 (Robert):  
+And I got a first look at it, and the first thing I saw was the head of the aliens, and it looked just like from the movie The Thing. If you remember the way the head looked.
+
+[02:52:39] Art Bell:  
+I sure do.
+
+[02:52:40] Caller 42 (Robert):  
+And I thought that was real curious, that whether or not it's real or not, but it, you know.
+
+[02:52:45] Art Bell:  
+What was your overall impression?
+
+[02:52:49] Caller 42 (Robert):  
+I tend to want to believe it that they are real.
+
+[02:52:54] Art Bell:  
+Me too.
+
+[02:52:55] Caller 42 (Robert):  
+And that's.
+
+[02:52:56] Art Bell:  
+Oh, I wonder, and I wonder what percentage of that is. I tend to believe it based on what I've seen versus I want to believe it.
+
+[02:53:07] Caller 42 (Robert):  
+I think it goes more by what I've seen, what I've heard, what I've read. You know, you know how the government covers up as much as they possibly can, and if it was real, you know, like you said, would would the people panic or go crazy?
+
+[02:53:21] Art Bell:  
+Yeah, they would.
+
+[02:53:22] Caller 42 (Robert):  
+And
+
+[02:53:22] Art Bell:  
+Enough of them, anyway.
+
+[02:53:24] Caller 42 (Robert):  
+Well, I know my wife would, because she already looked at him and said she wouldn't believe it if they came up, walked up to him, bit her.
+
+[02:53:29] Art Bell:  
+Really?
+
+[02:53:30] Caller 42 (Robert):  
+Yeah, she doesn't want to believe.
+
+[02:53:32] Art Bell:  
+Tell your wife to be careful what she even thinks about.
+
+[02:53:36] Caller 42 (Robert):  
+Right. All right. All I want to tell you about.
+
+[02:53:40] Art Bell:  
+Well, listen. How's New Orleans?
+
+[02:53:42] Unknown Speaker 11:  
+How
+
+[02:53:42] Caller 42 (Robert):  
+Is it? I don't know. They said it's getting better because it was down like two months ago when I talked to you, but it looks like it's climbing up again in the murder rate. We're killing two or three a day again.
+
+[02:53:53] Art Bell:  
+Two or three a day.
+
+[02:53:54] Caller 42 (Robert):  
+Yeah, we knocked off five a day before yesterday, and I think three, three since I woke up this morning.
+
+[02:54:03] Art Bell:  
+That's terrible.
+
+[02:54:05] Caller 42 (Robert):  
+Yeah.
+
+[02:54:06] Art Bell:  
+All right. Well, look, we're out of time, so say good night, America.
+
+[02:54:10] Caller 42 (Robert):  
+Well, good night and God bless America.
+
+[02:54:12] Art Bell:  
+That was nice. God bless America. Certainly can use his help. Well, listen, another great night of talk radio. Tomorrow we'll learn more about Windows 95. As for me, I've got this CD. What should I do with it? See you tomorrow. Good night.
+
+[02:54:45] Unknown Speaker 12:  
+USGS.

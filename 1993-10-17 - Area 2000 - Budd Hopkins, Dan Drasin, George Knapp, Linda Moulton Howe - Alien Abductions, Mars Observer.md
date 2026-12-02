@@ -2,7 +2,6 @@
 **Date:** 1993-10-17  
 **Host:** Art Bell  
 **Guests:** Budd Hopkins, Dan Drasin  
-**Contributors:** George Knapp, Linda Moulton Howe  
 **Topics:** Alien Abductions, Mars Observer  
 
 [00:00:01] Unknown Speaker 1:  
@@ -731,7 +730,7 @@ I don't recall, but it was not in a place where you'd expect that it was in a pl
 And
 
 [01:07:34] Caller 2:  
-and it was not a place where one would expect that kind of phenomenon to happen.
+And it was not a place where one would expect that kind of phenomenon to happen.
 
 [01:07:39] Budd Hopkins:  
 Well, those are the only two alternatives I can think of for what you've just described, and if it's- if you associate with other experiences that might relate to the abduction phenomenon, then I would suggest looking into them. But of course, if it's sort of just an isolated event, it-
@@ -808,13 +807,7 @@ There are so many subpatterns within the abduction phenomenon, but this would su
 Okay, again, speaking now for the person who might be out there and have had these experiences, and the phones are all lit up, so I assume many have. But you know, vague feelings of unease, or even a fairly serious uneasiness with events that have occurred in your life, are you fairly sure that a person would be better off exploring them and finding out what they are, or could it be that when you found out it was something really kind of on the negative side, an abduction or multiple abduction experiences, it might be more of a negative?
 
 [01:12:27] Budd Hopkins:  
-Well, you see, every case involves a very distinct human being who has had some kind of experience, and as in any other of life's problems, everyone is different in how they respond to let's say a buried trauma or whatever.
-
-[01:12:46] Art Bell:  
-Don't
-
-[01:12:46] Budd Hopkins:  
-you? And there are times when you don't. It doesn't seem to be a good idea to pursue it, and there are times when you feel like again it's worth working out the splinter.
+Well, you see, every case involves a very distinct human being who has had some kind of experience, and as in any other of life's problems, everyone is different in how they respond to let's say a buried trauma or whatever. Don't you? And there are times when you don't. It doesn't seem to be a good idea to pursue it, and there are times when you feel like again it's worth working out the splinter.
 
 [01:12:54] Art Bell:  
 So. All right, as a researcher, do you make that judgment as you hear the story? Are there times, Budd, where you think it better not to tell them?
@@ -891,7 +884,7 @@ No, no, we were afraid to put our head up because we didn't know if they had som
 Yeah
 
 [01:17:35] Caller 4:  
-gun. We didn't know what they were doing.
+Gun. We didn't know what they were doing.
 
 [01:17:37] Budd Hopkins:  
 Let me ask you one question: Did you ever have dreams about that after that?
@@ -1186,7 +1179,7 @@ But the true believers, these people with very radical, narrow beliefs, such as 
 All right.
 
 [01:36:36] Budd Hopkins:  
-than yours and mine.
+Than yours and mine.
 
 [01:36:37] Art Bell:  
 Sure. Wildcard line three. Good evening. You're on the air with Budd Hopkins, who's in New York. Where are you?

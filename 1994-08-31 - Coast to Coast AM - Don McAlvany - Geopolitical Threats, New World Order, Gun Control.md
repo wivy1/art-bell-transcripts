@@ -236,7 +236,7 @@ Well, one view of the UN is that they have been very, very ineffectual in almost
 [00:28:46] Don McAlvany:  
 Yes and no. I think what you have said is essentially true. From about 1945 until maybe three or four years ago, you know, the genesis of the UN was it was basically put together by leftist globalists. Alger Hiss was our representative. He turned out to be a Soviet spy. He was the Under Secretary of State. So was Harry Dexter White, Under Secretary of Treasury. They put together this thing out in 1945 was the Under Secretary General for the Formation Committee. He sets up sixty-six agencies, staffs them with five hundred of his own handpicked people. We find out a few years later he's been a Soviet spy the entire time.
 
-The United Nations was geared to be a vehicle for world government. They they set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse. Well, look at look at East River.
+The United Nations was geared to be a vehicle for world government. They they set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse. Well, look at look at East River.
 
 [00:29:59] Art Bell:  
 Yeah, look at Somalia. I mean, the UN finally got themselves in big trouble in Somalia. They were doing the whole wrong approach. They were with the way they were trying to get things done. Finally, we had a big incident. Clinton had to back away, and even appeared for a time to be angry at what the UN was doing, and sort of threatened to do everything unilaterally.
@@ -274,7 +274,7 @@ Yeah, I would say an awful lot of more survivalist type people. A guy named Ed M
 
 Jack McLamb, a highly decorated police officer from Arizona, will be one of the speakers. Jack has a newsletter called Aid & Abet, and Jack is trying to wake up police officers all over the country as to how they are being pulled in under the new world order and under under Clinton's national police force and are to be used by the federal government. So he'll be speaking.
 
-I'll be speaking about you know, eight is the. I'll be speaking about the coming depression, what you do to get out of harm's way. That way, the new world order, the Russians, and so forth. So there's there's a bunch of good speakers. It's it's they're really good meetings, but they're for constitutionalists, traditionalists, patriotic type people who are thinkers who are really concerned about the country.
+I'll be speaking about you know, eight is the. I'll be speaking about the coming depression, what you do to get out of harm's way. That way, the new world order, the Russians, and so forth. So there's there's a bunch of good speakers. It's they're really good meetings, but they're for constitutionalists, traditionalists, patriotic type people who are thinkers who are really concerned about the country.
 
 [00:36:27] Art Bell:  
 A lot of lot of people in this audience very much like that. Look, it's going to be the Preparedness Expo '94, September 9, 10, and 11 at the Seattle Center. Correct?
@@ -298,7 +298,7 @@ Instead of framing it as a Second Amendment issue, instead of framing it as a ch
 So when the thing went back for reconsideration, they cut out a few billion dollars of pork. All of a sudden, the the votes that were restrained because of that argument were suddenly released, and now we've got the damn crime bill. They framed the issue the wrong way, in my opinion, Don.
 
 [00:38:36] Don McAlvany:  
-100% agreement with you. 100%. You very accurately assessed it, and you know it's it's interesting to me that Rush Limbaugh. You mentioned Limbaugh. Limbaugh comes down on the wrong side of a lot of key issues, whether it's NAFTA, whether it's something like this. And I wonder if it's because the establishment put the guy in business in the first place. I probably shouldn't even say that, but if you go back and look at the people that financed him and put him in business, you know, Phil Donahue is not considered to be exactly a conservative, and he was his chief financial backer. Anyway, that's another story.
+100% agreement with you. 100%. You very accurately assessed it, and you know it's interesting to me that Rush Limbaugh. You mentioned Limbaugh. Limbaugh comes down on the wrong side of a lot of key issues, whether it's NAFTA, whether it's something like this. And I wonder if it's because the establishment put the guy in business in the first place. I probably shouldn't even say that, but if you go back and look at the people that financed him and put him in business, you know, Phil Donahue is not considered to be exactly a conservative, and he was his chief financial backer. Anyway, that's another story.
 
 Everybody missed the point, and it was they intentionally framed it that way. Look, this is not a crime control bill. This is a people control bill. This is a bill to set up a police state. This is a bill that, by the way, 95% of the people who voted for the bill never read it. They did not read it, and in fact, as Bill Richardson, that the that the founder of Gun Owners of America and and the very well known conservative state senator down in in California said, "What makes you think they read the bills? They don't read most of these bills. They 95% of the people who vote for the health care bill will not have read it."
 
@@ -321,7 +321,7 @@ Of course, are not. Of course.
 And now the next gimmick is going to be, believe it or not, they're already talking, Art, about calling bolt-action rifles
 
 [00:43:06] Art Bell:  
-sniper rifles.
+Sniper rifles.
 
 [00:43:08] Don McAlvany:  
 Sniper rifles, and we're what do you need?
@@ -333,7 +333,7 @@ Is that, is that, is that bill right? Is you know there's a bill out there float
 I don't know if it's a hoax or not. No, I don't think so. I think whether there has actually been a piece of legislation introduced or not, I can tell you that the political left is planning to push that concept. I don't know if it's written in. I have not seen the new bill. There's Brady II has already been written and it's been introduced. And I don't have the House numbers and for the House and the Senate number
 
 [00:43:40] Unknown Speaker 1:  
-from you.
+From you.
 
 [00:43:40] Art Bell:  
 All right, listen, Don. We're at the top of the hour and you can't go away.
@@ -360,10 +360,10 @@ Good. Good. So much to talk about, so little time. Where is the gun control thin
 Yeah, that's definitely the ultimate objective. It's not registration; it's confiscation. You have to disarm the American people before you can establish a total socialist police state before you can establish the new world order. So Brady I was a stepping stone. The crime control bill, which outlaws 180 different or bans 180 different semi-automatics, is a stepping stone. Brady II has already been introduced. Brady II will include a requirements for licensing all gun owners across the country. If you have as much, I think, as 20 guns, or and a lot of lot of collectors do,
 
 [00:46:14] Art Bell:  
-arsenal. They call it an arsenal,
+Arsenal. They call it an arsenal,
 
 [00:46:17] Don McAlvany:  
-an arsenal. Or or if you have a thousand rounds of ammunition, and that may to a non-initiated non-gunner, that may not sound that may sound like a lot of rounds. But I mean, that's two tiny little bricks of .22 rifle, long rifle ammunition. That's I could. That's probably based on where you buy it, and I've, you know, I've gotten some of those at, oh, what's at Sam's Club? I can probably get those for $20 to $25 a thousand rounds. That that it constitutes an arsenal. They say that you have to register. $300, I think the licensing fee will last you for three years.
+An arsenal. Or or if you have a thousand rounds of ammunition, and that may to a non-initiated non-gunner, that may not sound that may sound like a lot of rounds. But I mean, that's two tiny little bricks of .22 rifle, long rifle ammunition. That's I could. That's probably based on where you buy it, and I've, you know, I've gotten some of those at, oh, what's at Sam's Club? I can probably get those for $20 to $25 a thousand rounds. That that it constitutes an arsenal. They say that you have to register. $300, I think the licensing fee will last you for three years.
 
 And the ATF, those are the good folks that shot up Waco, Texas. They began it, and the FBI finished it. The ATF would then have the right to come into your home with a warrantless search three times a year in search your home to make sure that you, in fact, are maintaining your arsenal correctly. There's a lot more in the-
 
@@ -443,7 +443,7 @@ But yeah, I understand that, and I understand how that works. But I don't think 
 That's right.
 
 [00:53:45] Don McAlvany:  
-young man.
+Young man.
 
 [00:53:46] Art Bell:  
 That's right.
@@ -461,27 +461,24 @@ We've got a lot of emotion about both those things, and these idiots are messing
 Right.
 
 [00:54:24] Don McAlvany:  
-to what they're trying to do.
+To what they're trying to do.
 
 [00:54:25] Art Bell:  
 That's right, and -
 
 [00:54:26] Don McAlvany:  
-so people are waking up across the hinterland. And let me let me tell you, there is some good news out there. Let's talk about the good news for just a minute.
+So people are waking up across the hinterland. And let me let me tell you, there is some good news out there. Let's talk about the good news for just a minute.
 
-When when Hitler installed his dictatorship, and and and Lenin in Russia, Mao in China, Castro in Cuba, and so forth, they had a lot going for them. But one of the things that they didn't have going against them is they didn't have radio talk shows like yours. And I don't, there's, I have major problems with Russell involved, but some of what he says is good. But you know, there's hundreds and hundreds and hundreds of radio talk shows around the country that are reaching tens of millions of Americans every single day, and they're telling them what they don't want to know. There's a, there are major holes that have been punched in their information monopoly, and it's it's really hurting them bad. That's why they pushed the fairness doctrine last year, and they'll keep trying to push it to try to put guys like you off the radio.
+When when Hitler installed his dictatorship, and and and Lenin in Russia, Mao in China, Castro in Cuba, and so forth, they had a lot going for them. But one of the things that they didn't have going against them is they didn't have radio talk shows like yours. And I don't, there's, I have major problems with Russell involved, but some of what he says is good. But you know, there's hundreds and hundreds and hundreds of radio talk shows around the country that are reaching tens of millions of Americans every single day, and they're telling them what they don't want to know. There's a, there are major holes that have been punched in their information monopoly, and it's really hurting them bad. That's why they pushed the fairness doctrine last year, and they'll keep trying to push it to try to put guys like you off the radio.
 
 Okay, that's a problem they've got. They've got newsletters out there which are like the letters of correspondence before the American Revolution, and there's there's hundreds of those, and then there's tens of thousands of little private newsletters that people that are free that people are saying around the country. So whether it's a national newsletter like mine or private ones, those are punching major holes in their information monopoly.
 
 Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword. When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, ten thousand, a hundred thousand, fifty thousand, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of of thousands of faxes going back again to Washington, and so they they
 
 [00:56:19] Don McAlvany:  
-cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than than faxes and so forth.
+Cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than than faxes and so forth.
 
-So the so-called - the people who believe - I don't like the word conservative anymore. I'm not a conservative. I'm a believer in traditional values. I believe in biblical values. I believe in family values. I believe in the Constitution. I believe in those values which made America great, and there are millions and millions of Americans out there that do, and they're getting informed by all of these things from your talk show to my newsletter to the faxes to the to the computer networks and so forth. And and this is one of the reasons I think that the Clintonistas and their establishment bosses are panicked and are moving so fast, they know that the sleeping giant is beginning to wake up. They are
-
-[00:57:09] Don McAlvany:  
-beginning to panic, and so they're beginning to move faster and faster. And boy, you said it right. There is a collision coming.
+So the so-called - the people who believe - I don't like the word conservative anymore. I'm not a conservative. I'm a believer in traditional values. I believe in biblical values. I believe in family values. I believe in the Constitution. I believe in those values which made America great, and there are millions and millions of Americans out there that do, and they're getting informed by all of these things from your talk show to my newsletter to the faxes to the to the computer networks and so forth. And and this is one of the reasons I think that the Clintonistas and their establishment bosses are panicked and are moving so fast, they know that the sleeping giant is beginning to wake up. They are beginning to panic, and so they're beginning to move faster and faster. And boy, you said it right. There is a collision coming.
 
 [00:57:15] Art Bell:  
 Yes, sir. There is. Is it time? Speak to the individual for a second, Don. Is it time to take to use George Bush's word, prudent steps? Is it time to get out the Cosmolene, bury your weapons? What's it time for?
@@ -639,7 +636,7 @@ Indeed, it is. Indeed, it is.
 
 And and so, firearm self-sufficiency is. I think it's very important for you and I. We live in the country. We may want to hunt. We may want to protect our family. We, you know, as Thomas Jefferson said, you may even need those firearms for protection against tyranny and pirates one day. But it's even more important if you live in the city and that you know how to use them. And so every family ought to have a minimum of a rifle, a shotgun, and a pistol. Every woman ought to have a can of number ten pepper mace that she carries with her all the time. [passage omitted] Number ten pepper mace is great. A policeman I was going through a firearms training school down in Texas, and this policeman told me about it. And then we got some, and this friend of mine accidentally shot me in the face with very dumb friend I might add. And let me tell you something, it really works. I went out and I bought a can for all of my family. I said, "This is really great." After I stopped weeping and crying and got out of pain, so there.
 
-There's a whole lot of things you need to do if you live in the city, and you need to, you know, there's there's. This is an oversimplification, but we live in the red, yellow, or green zones. In the green zone, I'm totally relaxed. I'm pretty totally relaxed sitting out here in my mountains right now. When I'm walking around in Denver, I'm pretty much operating in the yellow zone or the red zone. That's right, and that means you're you're you're cautious. You're looking around. My friends in New York City, I mean, it's like the ones that are street smart. It's like they got radar that's going 360 degrees, and they're looking all the time. They're always conscious of their surroundings and who's watching them, and so forth, and they're always ready to bolt, fight, jump in a car, do something. And if you're going to live in the city, then you're going to have to be willing to live in the yellow and the red zone.
+There's a whole lot of things you need to do if you live in the city, and you need to, you know, there's there's. This is an oversimplification, but we live in the red, yellow, or green zones. In the green zone, I'm totally relaxed. I'm pretty totally relaxed sitting out here in my mountains right now. When I'm walking around in Denver, I'm pretty much operating in the yellow zone or the red zone. That's right, and that means you're cautious. You're looking around. My friends in New York City, I mean, it's like the ones that are street smart. It's like they got radar that's going 360 degrees, and they're looking all the time. They're always conscious of their surroundings and who's watching them, and so forth, and they're always ready to bolt, fight, jump in a car, do something. And if you're going to live in the city, then you're going to have to be willing to live in the yellow and the red zone.
 
 [01:15:55] Art Bell:  
 It reduces the overall quality of life.
@@ -650,10 +647,10 @@ Absolutely, your stress level is going to be higher. You can't let your kids pla
 You know, living in the country, my kids climb mountains. They go camping. They
 
 [01:16:20] Art Bell:  
-you know
+You know
 
 [01:16:20] Don McAlvany:  
-they do backpacking. They they they're rock climbing. They do kayaking. They do fishing. They do you all this kinds of stuff. But you know, your lifestyle is going to be different. And and I would I would say that most listeners who say, "I'm I'm tied to a job I'm right in the middle of of a big city. I can't move," they ought to get my September '93 newsletter on self-sufficiency where we deal with cottage and home-based businesses, because, because of the computer, because of the fax machine, it is so easy to do businesses in remote areas even if you're pulling business from around the country and high-tech is working on our side as well as the other guy's side as far as making us independent and being able to decentralize.
+They do backpacking. They they they're rock climbing. They do kayaking. They do fishing. They do you all this kinds of stuff. But you know, your lifestyle is going to be different. And and I would I would say that most listeners who say, "I'm tied to a job I'm right in the middle of of a big city. I can't move," they ought to get my September '93 newsletter on self-sufficiency where we deal with cottage and home-based businesses, because, because of the computer, because of the fax machine, it is so easy to do businesses in remote areas even if you're pulling business from around the country and high-tech is working on our side as well as the other guy's side as far as making us independent and being able to decentralize.
 
 [01:17:00] Art Bell:  
 Has the information explosion got a good chance against the powers that that press?
@@ -713,9 +710,9 @@ This is why, and I don't know, I don't know if I said this earlier in the progra
 I don't
 
 [01:23:56] Don McAlvany:  
-because they can with all the mendacity that the thinking people in your audience and hopefully they read my newsletter. Know that we know that they can cover that up. That they, if they control the levers of power in the press.
+Because they can with all the mendacity that the thinking people in your audience and hopefully they read my newsletter. Know that we know that they can cover that up. That they, if they control the levers of power in the press.
 
-Now the one way that they will get Bill Clinton is if the establishment decides to take him down. If they decide, look, people all over the world and in countries all over the world are laughing at us, and it's it's actually causing a little embarrassment for the New World Order. This is the man that's leading the American branch of the New World Order, and he's a buffoon.
+Now the one way that they will get Bill Clinton is if the establishment decides to take him down. If they decide, look, people all over the world and in countries all over the world are laughing at us, and it's actually causing a little embarrassment for the New World Order. This is the man that's leading the American branch of the New World Order, and he's a buffoon.
 
 [01:24:26] Art Bell:  
 Well, that'll only occur if if he goes too far too fast.
@@ -731,16 +728,13 @@ Then they put in Al Gore. Al Gore is just as dangerous, maybe more so. He looks 
 
 By the way, the body count is over thirty in Arkansas now. Anybody who got too close is dead. It's like the Kennedy assassinations. The people who knew too much before you knew it. In a year, there was fifty people dead. Well, I understand the body count in Arkansas for people who know too much about what the Clintonistas are up to is over thirty.
 
-Well, you know, because Al Gore doesn't have those kinds of problems. He's like George Bush. Establishment owns him. He's a New Ager. He's a he's a he's a New World Order man. He's he's he's a radical environmentalist. But he's like Bush. He looks fairly clean.
+Well, you know, because Al Gore doesn't have those kinds of problems. He's like George Bush. Establishment owns him. He's a New Ager. He's a he's a he's a New World Order man. He's a radical environmentalist. But he's like Bush. He looks fairly clean.
 
 [01:25:28] Art Bell:  
 Right.
 
 [01:25:28] Don McAlvany:  
-And so
-
-[01:25:28] Don McAlvany:  
-they may decide early next year to put Al Gore in, and and and and then and then and then you know they might have a shot at getting him reelected in 1996. I don't know, and and this is something I think it's a moot point. We could argue all day long.
+And so they may decide early next year to put Al Gore in, and and and and then and then and then you know they might have a shot at getting him reelected in 1996. I don't know, and and this is something I think it's a moot point. We could argue all day long.
 
 The point is, don't ever count out the Clintonistas because they always come back and, and look, four more years. If we have if we have these folks back in, in '96 to '96 to the year 2000, then there'll either be a conflict or we'll be slaves. We will lose all of our freedom. I don't think they can take down the Constitution totally between now and '96. But you give them '96 to the year 2000, and I do believe they can take down the Constitution, and we're then we are in deep trouble.
 
@@ -785,13 +779,13 @@ Well, isn't it a little strange that we're to New York and negotiate with Castro
 And stop
 
 [01:31:40] Art Bell:  
-the
+The
 
 [01:31:40] Don McAlvany:  
-people from
+People from
 
 [01:31:41] Art Bell:  
-getting out.
+Getting out.
 
 [01:31:42] Don McAlvany:  
 That's right. Understand, we have been helping and working with and collaborating with communist dictators. I mean, you go back to 1917 when our powerful folks helped put the put the Russian government in power. I mean, look at what we're doing with Red China right now. We just helped put the communists in power in South Africa. So watch out.
@@ -1024,7 +1018,7 @@ It may be that this thing gets away from him. I don't know. I have friends in Wa
 Yes.
 
 [01:58:15] Don McAlvany:  
-this man communicated a story to him. They have done a tremendous, a good job of exposing Whitewater and the Vince Foster situation and so forth with a series of articles, not unlike what the Washington Post did maybe on the on the Watergate thing fifteen twenty years ago.
+This man communicated a story to him. They have done a tremendous, a good job of exposing Whitewater and the Vince Foster situation and so forth with a series of articles, not unlike what the Washington Post did maybe on the on the Watergate thing fifteen twenty years ago.
 
 [01:58:30] Art Bell:  
 That's true.
@@ -1036,7 +1030,7 @@ And the a former governor of Arkansas called the editor of the Washington Times 
 Arkansas, Arkansas is kind of a closed-up sort of affair. We're on the air right now in Little Rock. At least I hope we still are at this hour. And people in Little Rock don't really want to talk a lot about
 
 [01:59:14] Don McAlvany:  
-probably embarrassing. I would say it's probably embarrassing, like the folks, like the folks from Georgia when Jimmy Carter was president. I mean, this this this president is the most embarrassing president in the history of the United States.
+Probably embarrassing. I would say it's probably embarrassing, like the folks, like the folks from Georgia when Jimmy Carter was president. I mean, this this this president is the most embarrassing president in the history of the United States.
 
 [01:59:26] Art Bell:  
 It's incredible, Don. That looks good, Don, I got to tell you, that's the exact word, the word embarrassing, that a lot of the people called from Little Rock the other day used. They said embarrassing, embarrassing.
@@ -1113,7 +1107,7 @@ It's all part of the New World Order, folks. You got to think internationally, a
 All right,
 
 [02:04:58] Don McAlvany:  
-well, the thinking of these idiots - obviously, that's not the case.
+Well, the thinking of these idiots - obviously, that's not the case.
 
 [02:05:01] Art Bell:  
 All right, you-you touched on Korea. Korea, make a prediction for me now. The way I looked at it, Don, we've been played for absolute suckers in Korea. They've played us for time. We bought it hook, line, and sinker. Are the Koreans suddenly giving it up? Are they going to be nice all of a sudden, or what's going on behind the scenes in Korea?

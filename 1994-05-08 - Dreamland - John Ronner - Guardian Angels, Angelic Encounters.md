@@ -1,6 +1,5 @@
 **Program:** Dreamland  
 **Date:** 1994-05-08  
-**Recording date:** Unverified; supplied catalogue date retained. Possibly composite, with references to the 1995 Oklahoma City bombing.  
 **Host:** Art Bell  
 **Guest:** John Ronner  
 **Topics:** Guardian Angels, Angelic Encounters  
@@ -77,7 +76,7 @@ However, the term angel, when you get out there in the real world and start aski
 Exactly.
 
 [00:06:52] John Ronner:  
-subject matter. So that they may say, "Hey, John, let me tell you about my guardian angel," and I start listening to the story, and it turns out they're talking about a departed loved one that is looking after them, they feel. But although strictly speaking, that's not an angel. If you want to approach it loosely, you could say that might be a de facto guardian angel, if not a de jure guardian angel, not a not one according to the strict definition.
+Subject matter. So that they may say, "Hey, John, let me tell you about my guardian angel," and I start listening to the story, and it turns out they're talking about a departed loved one that is looking after them, they feel. But although strictly speaking, that's not an angel. If you want to approach it loosely, you could say that might be a de facto guardian angel, if not a de jure guardian angel, not a not one according to the strict definition.
 
 [00:07:14] Art Bell:  
 Here's something that might interest you. I, of course, interview a number of people, experts in the field of UFOs and so forth and so on. And a couple of them that I've interviewed recently, John, have suddenly inexplicably begun to talk about angels,
@@ -86,7 +85,7 @@ Here's something that might interest you. I, of course, interview a number of pe
 Yeah.
 
 [00:07:36] Art Bell:  
-and I kind of wonder if there's beginning to be a crossover in the field.
+And I kind of wonder if there's beginning to be a crossover in the field.
 
 [00:07:43] John Ronner:  
 Well, there's always been kind of a linkage there. I often get asked about that. Some parapsychological observers, I guess for want of a better term, have constructed the term EHE, exceptional human experience as kind of a blanket term to cover all sorts of paranormal experiences, everything from angel encounters to UFO contactee cases and so on. What they're I think what they're trying to get at is that the spiritual reality that is larger than our physical world encompasses a lot of possibilities out there, and it, as you said at the beginning of your program, it's not always easy to wrap all this stuff up in the neat little packages. Sometimes there's a crossover.
@@ -98,7 +97,7 @@ Well, what about the perception of the person having the experience? In other wo
 Yeah.
 
 [00:08:42] Art Bell:  
-are they not likely to, in their own mind, say this is angelic or this is from God?
+Are they not likely to, in their own mind, say this is angelic or this is from God?
 
 [00:08:48] John Ronner:  
 Oh, sure.
@@ -129,7 +128,7 @@ I don't. I would agree with the skeptics out there that there is no scientific p
 No. All right. If I were to ask you,
 
 [00:11:17] John Ronner:  
-telltale signs.
+Telltale signs.
 
 [00:11:18] Art Bell:  
 Right. If I were to ask you for a guess and say, John, do you think if proof ever comes, it will come in the scientific area, or it will come from an exploration of our own mind? In other words, some turn inward.
@@ -138,7 +137,7 @@ Right. If I were to ask you for a guess and say, John, do you think if proof eve
 Mm-hmm.
 
 [00:11:35] Art Bell:  
-or may we? We just may simply never ever prove it one way or the other.
+Or may we? We just may simply never ever prove it one way or the other.
 
 [00:11:39] John Ronner:  
 Yeah, that's possible. I think that if proof comes, it could come either way, and there's there are indications that that it is coming both ways. I mean, there are developments in science itself that are seriously undermining the materialist philosophy, the idea that the physical is all there is. And and by the way, I call it a philosophy. I didn't call it a science.
@@ -179,7 +178,7 @@ Oh, really?
 Broadcasting for more like thirty. But in the last two or three years, I've begun to notice what I call a quickening of events: more earthquakes, more bad weather, more wars in scattered places, more of just about everything you can name-political events, social upheaval, all of it. Everything that's going on seems to be accelerating, and I so I just call it the quickening. It's just you know a word, but I wonder if it might fit in to those who would somehow or another end up helping us,
 
 [00:15:05] John Ronner:  
-end up what?
+End up what?
 
 [00:15:06] Art Bell:  
 Helping us.
@@ -245,7 +244,7 @@ Of course, you have the original. You have the initial stage of the out-of-body 
 For many of us, that is a terrifying prospect.
 
 [00:21:45] John Ronner:  
-be terrifying. It can be exhilarating. It can be a combination of both, because you suddenly, for the first time, get into the heads and the hearts of everybody around you, and you see the implications of everything you've done, good and bad. And of course, the people who have had this life review experience have often come back saying that the one thing that struck them the most about it was that all of the things that we consider so important and so big tend to be very trivial and unimportant during the life review when you're looking at it from a higher consciousness. And some of the things that were seemingly trivial, like a little act of kindness or you know a kind word to somebody in need, suddenly take on tremendous proportions in the life review. It's almost like your priorities are turned upside down.
+Be terrifying. It can be exhilarating. It can be a combination of both, because you suddenly, for the first time, get into the heads and the hearts of everybody around you, and you see the implications of everything you've done, good and bad. And of course, the people who have had this life review experience have often come back saying that the one thing that struck them the most about it was that all of the things that we consider so important and so big tend to be very trivial and unimportant during the life review when you're looking at it from a higher consciousness. And some of the things that were seemingly trivial, like a little act of kindness or you know a kind word to somebody in need, suddenly take on tremendous proportions in the life review. It's almost like your priorities are turned upside down.
 
 And to get back to what I was going to say, though, is we're familiar with some of the stages of the near-death experience, and evidentially, what impresses me about it is that somebody can be lying flat on their back for 15 or 20 minutes with no vital signs, clinically dead. The brain's not working. The electroencephalograph is flatlining, and all of a sudden they come back and they say, you know, the story is, well, you know, I was floating around the room. I was looking down on all of this. I, you know, I saw the doctor over there doing this. The nurse was crying because I was the same age she was. That's what she was thinking. She didn't say that. And it goes on into 101 different details about what happened while the person was clinically dead, while he had no vital signs. And sometimes they even pass through walls, moving into other rooms.
 
@@ -273,7 +272,7 @@ Oh yeah, right. They've come up with that one for the light. Well, all of these 
 Yes.
 
 [00:24:11] John Ronner:  
-where do they get this knowledge from, and also where do they get this perspective from? Because very often they describe looking down on it all from a corner, you know, an upper corner of the room. They could not have had that perspective if they were lying flat on their back on a hospital bed, hallucinating the whole thing. So the skeptics have come back and said, well, they're just good guessers. You know, they're old hands in the hospital; they've been through the routine, and they kind of know what's going to what to happen anyway.
+Where do they get this knowledge from, and also where do they get this perspective from? Because very often they describe looking down on it all from a corner, you know, an upper corner of the room. They could not have had that perspective if they were lying flat on their back on a hospital bed, hallucinating the whole thing. So the skeptics have come back and said, well, they're just good guessers. You know, they're old hands in the hospital; they've been through the routine, and they kind of know what's going to what to happen anyway.
 
 Michael Sabom, Atlanta cardiologist, was one of the researchers who followed Raymond Moody. You know, Raymond Moody came out with his book on the near-death experience in the mid nineteen seventies, and woke the whole country up to the near-death experience, but Moody was not actually doing scientific research. He was just collecting anecdotes, and he put it all together into the different stages of the near-death experience, so that people would have a handle on what was going on. And he was followed by researchers like Sabom and Kenneth Ring, the Connecticut psychologist, and Bruce Greyson, and so on, who did scientific research.
 
@@ -319,7 +318,7 @@ I, my feeling, my opinion is that it's entirely possible that people do experien
 There was one other sixteen. I'll stay with this for a second. It covers what you just talked about. It was an operating room, and you know, frequently they would have these NDEs that would occur, and the doctors would be told about it, and so they took a little neon sign and put it up on top of some equipment in the operating room where nobody would be able to see it except somebody
 
 [00:28:29] John Ronner:  
-who was out-of-body?
+Who was out-of-body?
 
 [00:28:30] Art Bell:  
 Who was out-of-body on the ceiling?
@@ -328,7 +327,7 @@ Who was out-of-body on the ceiling?
 Yes.
 
 [00:28:32] Art Bell:  
-and nobody to date, John, has come back and revealed what that sign says.
+And nobody to date, John, has come back and revealed what that sign says.
 
 [00:28:39] John Ronner:  
 Huh.
@@ -351,7 +350,7 @@ I interviewed Sandy Rogers for one of my books. She lives in Lebanon, Illinois, 
 I'll stay with this for a second. It covers what you just talked about. It was an operating room, and you know, frequently they would have these NDEs that would occur, and the doctors would be told about it. And so they took a little neon sign and put it up on top of some equipment in the operating room, where nobody would be able to see it except somebody
 
 [00:30:19] John Ronner:  
-who was out-of-body.
+Who was out-of-body.
 
 [00:30:20] Art Bell:  
 Who was out-of-body on the ceiling?
@@ -411,7 +410,7 @@ Wouldn't it almost be necessary on occasion they would disguise themselves in a 
 [00:35:48] John Ronner:  
 Yeah, I'm glad you brought that up because I forgot to touch on that. Right, the what we've what the the crane operator feels was an angel in this case disguised himself as a carpenter in whites, and yet there was no hard hat on his head. And oftentimes there are anomalous little things like this.
 
-In a typical angel-in-disguise story, you might find yourself broken down on a deserted road. The helper tends to appear out of nowhere at a critical moment. You didn't notice him coming, and then disappear again at another critical moment. You when your attention is diverted. Once the assistance is rendered, another little key feature of this, which happened in this incident, is other people never see the helper, just the person who needs to see him. It's a it's it's a widespread it's reported on a widespread level there, and it's the skeptics have a hard time with this one, but it's it's it's pretty common out there, and it's I guess to get a handle on this, it's very much.
+In a typical angel-in-disguise story, you might find yourself broken down on a deserted road. The helper tends to appear out of nowhere at a critical moment. You didn't notice him coming, and then disappear again at another critical moment. You when your attention is diverted. Once the assistance is rendered, another little key feature of this, which happened in this incident, is other people never see the helper, just the person who needs to see him. It's a it's a widespread it's reported on a widespread level there, and it's the skeptics have a hard time with this one, but it's pretty common out there, and it's I guess to get a handle on this, it's very much.
 
 It reminds me of the old TV series "Highway to Heaven" with the late actor Michael Landon playing the angel Jonathan Smith, who looked like a human being, tended to hang back and let people solve their own problems. He would be the catalyst for change, but not would not take drastic action himself.
 
@@ -483,7 +482,7 @@ Oh, really?
 Yeah. In other words, when I get on a plane, and I think this is most people, it occurs to you this thing could crash, you know. Anytime you fly, what goes up could come down,
 
 [00:44:17] John Ronner:  
-and you could end up like Apollo 13 out there halfway to the moon and nowhere to go.
+And you could end up like Apollo 13 out there halfway to the moon and nowhere to go.
 
 [00:44:21] Art Bell:  
 Yep, well that's more or less right. And so I always worry about it, and I have a sort of thought, and I try to trust my intuition, and I always get those little flicks, and you're never really sure. In other words, it should be before you walk away from that flight, and I've thought about it a few times. It should be a true overpowering feeling. Is that right? Not just sort of a gentle worry.
@@ -515,7 +514,7 @@ I think I know what Diane's talking about. If I understand that correctly, it ca
 Huh? I've heard people talk of blue-white flashes,
 
 [00:46:23] John Ronner:  
-or speckled light, or sometimes balls of light, and so on that will appear.
+Or speckled light, or sometimes balls of light, and so on that will appear.
 
 [00:46:28] Art Bell:  
 Exactly.
@@ -735,7 +734,7 @@ Done an awful lot of things that contributed to the science of the world.
 You've come along
 
 [01:02:29] Caller 3:  
-in the very cutting edge of technology, and I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guiding angel.
+In the very cutting edge of technology, and I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guiding angel.
 
 [01:02:40] Art Bell:  
 Oh, that's an incredible story. Where are you calling from, please?
@@ -1064,7 +1063,7 @@ The books themselves are probably pretty widely available. They've been in the c
 You can get that most major bookstores
 
 [01:27:55] John Ronner:  
-and many of the minor ones. It's had it's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to, I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
+And many of the minor ones. It's had it's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to, I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
 
 [01:28:22] Art Bell:  
 I'm sure many criticize you for that, don't they?

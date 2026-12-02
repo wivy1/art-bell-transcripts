@@ -45,7 +45,7 @@ Again, back to the NBC poll for a second. 62% of the people responding say they 
 
 But get this, ladies and gentlemen, even today, after saying he got the message, after looking like he swallowed a frog, Mr. Clinton launched into a long, a somewhat rambling defense of his agenda. In other words, on the one hand, he said, "Oh, I get the message," but on the other hand, I'm sorry, he, he did nothing but defend right down the line every single item on his agenda. So I think we can fairly ask, "Does he really get it?" And I think the answer is, "No, he really doesn't." I thought he might come out conciliatory, ready to embrace the Republicans at least to some degree, but it's clear that he's not going to do that. He's going to try and stick to his agenda, and if he does that, there's going to be blood, political blood, on the floor, and Mr. Clinton's going to be a lame duck. Nothing's going to get done for two years. He will - the Congress will propose, he will veto, he will propose, the Congress will dispose. In other words, gridlock. Nothing's going to happen, and in two years, he's going to be political history.
 
-Enough time to get the numbers out here. A couple of more items that will do the bottom of the hour break, and then start two-way talk. First-time callers to the program can call at area code seven o two seven two seven one two two two. The wild card line callers area code seven o two seven two seven twelve ninety five seven o two seven two seven one two nine five. And finally, if you're east of the Great Rocky Mountains, anywhere, the number is one eight hundred six one eight eight two five five. That's one eight hundred one eight hundred six one eight eight two five five.
+Enough time to get the numbers out here. A couple of more items that will do the bottom of the hour break, and then start two-way talk. First-time callers to the program can call at area code seven o two seven two seven one two two two. The wild card line callers area code seven o two seven two seven twelve ninety five seven o two seven two seven one two nine five. And finally, if you're east of the Great Rocky Mountains, anywhere, the number is 1-800-618-8255. That's one eight hundred 1-800-618-8255.
 
 [00:22:23] Art Bell:  
 Welcome back to the program. I am Art Bell, and in a little pain this morning, but I have good drugs if I need them, that'd make an interesting show, wouldn't it? Dennis gives great drugs.
@@ -92,7 +92,7 @@ Yeah. What needs to happen is the federal government needs to begin to do its jo
 Exactly. Here in Kansas, Art, Senator Dole is very concerned about the amount of phone calls he's been getting. Well, for really, the past three or four months
 
 [00:27:46] Art Bell:  
-on GATT?
+On GATT?
 
 [00:27:47] Caller 1 (Bryce):  
 On GATT, and he wants to try to explain GATT to the American pe- to the Kansas population. Maybe bring Mickey Kantor here or somebody to explain it
@@ -181,10 +181,10 @@ Oh, but wait!
 The polls haven't reflected. He hasn't worked with any Republicans yet. Wait, for example, if a line-item veto goes through,
 
 [00:31:53] Art Bell:  
-yeah,
+Yeah,
 
 [00:31:53] Caller 2:  
-what he'll look at the poll numbers. Forget it. I think he'll drop the Democrats because he wants to make himself -
+What he'll look at the poll numbers. Forget it. I think he'll drop the Democrats because he wants to make himself -
 
 [00:32:00] Art Bell:  
 Well, he did, look, he did make one, thank you for the call, very snide remark yesterday. He suggested that with the current makeup of Congress, the the idea of term limits, which are mainly forwarded by Republicans, according to the president, beginning to look better and better to him every day.
@@ -214,7 +214,7 @@ Well, congratulations.
 Oh, speaking of school,
 
 [00:33:00] Art Bell:  
-yes,
+Yes,
 
 [00:33:01] Caller 3 (Anthony):  
 I am required to do community service hours to graduate.
@@ -264,7 +264,7 @@ I can just imagine on January 4th they all get sworn in and they'll be singing "
 [00:34:05] Art Bell:  
 Well, that's cute, but Sonny Bono's okay. You know, he's all right. Wonder what Cher thinks of this, huh? I mean, Sonny's now pretty successful, right? Sonny's going to Congress. He's pretty successful. I haven't heard from Cher lately. Have you? So reversal of fortunes, eh?
 
-On the first-time caller line, your call is toll-free at one eight hundred six one eight eight two five five. No, Tim, we don't allow people to use last names on the air, partner.
+On the first-time caller line, your call is toll-free at 1-800-618-8255. No, Tim, we don't allow people to use last names on the air, partner.
 
 [00:34:38] Caller 4 (Tim):  
 I'm sorry.
@@ -294,10 +294,10 @@ You bet.
 However, I do have a lot of concerns. Living in Oregon, I think, you know, since this thing passed, people in Arizona, Nevada, Oregon, Washington,
 
 [00:35:20] Art Bell:  
-yes,
+Yes,
 
 [00:35:20] Caller 4 (Tim):  
-we may weep some of the people coming up this way.
+We may weep some of the people coming up this way.
 
 [00:35:24] Art Bell:  
 Fallout, yes.
@@ -321,7 +321,7 @@ Well, here's another concern.
 I mean, if it gets to the point where the states have got to do their own international border-crossing policing, then what do we need the feds for at all?
 
 [00:36:00] Caller 4 (Tim):  
-that's true. Well, well, here's another issue. Currently, all these illegal aliens and people, all the children are in school eight hours a day. At least they're kind of like monitored. We know what they're doing. You take these kids, you put them on the streets. You say you can't go to school any longer. What are these kids going to do?
+That's true. Well, well, here's another issue. Currently, all these illegal aliens and people, all the children are in school eight hours a day. At least they're kind of like monitored. We know what they're doing. You take these kids, you put them on the streets. You say you can't go to school any longer. What are these kids going to do?
 
 [00:36:17] Art Bell:  
 Well, see, you're missing the point, sir. They shouldn't just come out of school. They ought to go back home so that it should. Now, listen to me. It should be Tijuana that should be worrying about what they're going to be doing, not San Diego. You follow me?
@@ -383,7 +383,7 @@ That they use to immobilize tanks and
 Yep.
 
 [00:38:08] Caller 5 (Dave):  
-jeeps and people. They also have this subsonic thing that they use with sound frequencies.
+Jeeps and people. They also have this subsonic thing that they use with sound frequencies.
 
 [00:38:13] Art Bell:  
 You think they're testing this out on San Diego?
@@ -475,13 +475,13 @@ Oh yeah, and that would make a good show.
 Great, great, John. All
 
 [00:41:49] Caller 7 (John):  
-right, and just one thing, you know, it's like this 187 business.
+Right, and just one thing, you know, it's like this 187 business.
 
 [00:41:54] Art Bell:  
 Yes.
 
 [00:41:55] Caller 7 (John):  
-talking about like health, this is this one thing is it kind of concerns me about this proposition. I agree with it totally.
+Talking about like health, this is this one thing is it kind of concerns me about this proposition. I agree with it totally.
 
 [00:42:03] Art Bell:  
 What concerns you, John?
@@ -567,7 +567,7 @@ First of all, two points. One is as far as the new diseases coming along, like t
 Yes,
 
 [00:51:11] Caller 9:  
-by either sneezing or even talking to somebody.
+By either sneezing or even talking to somebody.
 
 [00:51:15] Art Bell:  
 That's right.
@@ -678,10 +678,10 @@ Yeah, we're going to start there next week.
 I have a nominee for the most inept political consultant of the last campaign,
 
 [00:55:33] Art Bell:  
-and and that would be
+And and that would be
 
 [00:55:34] Caller 11 (Schmooz):  
-well. I don't know the name.
+Well. I don't know the name.
 
 [00:55:36] Art Bell:  
 Oh, I see.
@@ -806,7 +806,7 @@ Well, see, that sounds like what the Democrats were doing.
 You know,
 
 [01:01:19] Art Bell:  
-you know, instead of prisons and punishment and sentences that are carried out, instead of all that sort of thing, they wanted midnight basketball programs.
+You know, instead of prisons and punishment and sentences that are carried out, instead of all that sort of thing, they wanted midnight basketball programs.
 
 [01:01:29] Caller 13 (Ralph):  
 Yeah, but well, yeah, but the Democrats didn't get it done either.
@@ -860,7 +860,7 @@ Ross Perot.
 Well,
 
 [01:02:29] Art Bell:  
-we don't need to talk about it. Ross Perot, no question about it.
+We don't need to talk about it. Ross Perot, no question about it.
 
 [01:02:32] Caller 14:  
 Well, would he agree with this-that no one has the absolute right to reside in another country? They just simply must prove they deserve the privilege of living there.
@@ -869,16 +869,16 @@ Well, would he agree with this-that no one has the absolute right to reside in a
 Of course,
 
 [01:02:40] Caller 14:  
-that's great. Anyways, a couple of other things regarding the Pope's predictions for the year 2000.
+That's great. Anyways, a couple of other things regarding the Pope's predictions for the year 2000.
 
 [01:02:45] Art Bell:  
 You
 
 [01:02:45] Unknown Speaker 1:  
-read
+Read
 
 [01:02:46] Caller 14:  
-about a year or two ago.
+About a year or two ago.
 
 [01:02:47] Art Bell:  
 Yes.
@@ -899,10 +899,10 @@ Yeah.
 That's that's sooner than I thought. I'd like to ask you about the openness of the media.
 
 [01:03:00] Art Bell:  
-now
+Now
 
 [01:03:00] Caller 14:  
-compared to say the three previous decades, like I remember two distinct guests you've had on John Lear and Linda Thompson.
+Compared to say the three previous decades, like I remember two distinct guests you've had on John Lear and Linda Thompson.
 
 [01:03:06] Art Bell:  
 Right.
@@ -945,7 +945,7 @@ That's what that's what it's all about. I'll tell you one thing. I just like to,
 You're a real purist, huh? Well, look, enough for enough for cleared out, sir, so that there is absolutely no question about the message that went to Washington. It's not all of them, but the message was clear.
 
 [01:07:51] Caller 15 (Rob):  
-Oh yeah, I it's it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
+Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
 
 [01:08:17] Art Bell:  
 Yeah, well, I I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
@@ -981,7 +981,7 @@ So, how are you doing this morning?
 Is there an echo here? I'm doing. I'm fine. Well,
 
 [01:09:42] Caller 16 (Raymond):  
-we're happy we got ourselves a new governor.
+We're happy we got ourselves a new governor.
 
 [01:09:45] Art Bell:  
 Well, you sure do, and he looks just like the ex president. Man, oh man, does he look like George Bush?
@@ -999,16 +999,16 @@ Well, the reason I call is that I wanted to let all the gun owners out there, pa
 That's right. It's not over yet. There's about six hundred thousand mail-in ballots still to be counted,
 
 [01:10:26] Caller 16 (Raymond):  
-and they're not going to be counted till Monday, so it still can go either way,
+And they're not going to be counted till Monday, so it still can go either way,
 
 [01:10:30] Art Bell:  
-man. Wouldn't that be a surprise?
+Man. Wouldn't that be a surprise?
 
 [01:10:32] Caller 16 (Raymond):  
 I mean, if if Diane Frankenstein gets gets,
 
 [01:10:36] Art Bell:  
-you know, when they give her the news, if if that were to happen, when they give her the news, I would like to have a snapshot of her face that I could frame.
+You know, when they give her the news, if if that were to happen, when they give her the news, I would like to have a snapshot of her face that I could frame.
 
 [01:10:46] Caller 16 (Raymond):  
 Oh God, I would too. I'll be before I let you go. Is that I also heard something about? I know it's beating a dead horse, but it's about the Susan Smith case.
@@ -1103,7 +1103,7 @@ Well, a guy called up and said if we impeach Clinton, Al Gore should go with him
 Who is next
 
 [01:15:37] Art Bell:  
-in line? He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
+In line? He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
 
 [01:16:02] Caller 18:  
 Oh yeah. Well, I suppose I can dream. Yeah, and I'm really happy that I was able to take the pictures of Tom Foley and Jim Sasser off my dartboard. And I'm looking forward to the day where I can take Clinton off as well.
@@ -1234,7 +1234,7 @@ Okay.
 It was a roar, roar, and I was waiting for a sonic boom. But
 
 [01:21:06] Art Bell:  
-maybe, maybe it was somebody from the Clinton administration expressing their emotions about about the election.
+Maybe, maybe it was somebody from the Clinton administration expressing their emotions about about the election.
 
 [01:21:14] Caller 21 (John Vasquez):  
 Oh no! Oh, another another news here. I talked to Linda Hal this weekend.
@@ -1276,7 +1276,7 @@ Oh, okay. Well, then you heard your report.
 Yes, I did.
 
 [01:21:37] Unknown Speaker 2:  
-huh.
+Huh.
 
 [01:21:37] Caller 21 (John Vasquez):  
 I sent her copies and documents also.
@@ -1297,13 +1297,13 @@ And that's not all. I recently contacted one of the persons that was with me in 
 Oh, and
 
 [01:21:55] Caller 21 (John Vasquez):  
-and I spoke to him for about an hour.
+And I spoke to him for about an hour.
 
 [01:21:57] Art Bell:  
 Yes, and
 
 [01:21:58] Caller 21 (John Vasquez):  
-and well, I mentioned about what happened there.
+And well, I mentioned about what happened there.
 
 [01:22:02] Art Bell:  
 Right, and what did he remember?
@@ -1345,7 +1345,7 @@ That's right.
 That I wouldn't know. I
 
 [01:23:37] Art Bell:  
-mean, does it actually refer to a duck limping along?
+Mean, does it actually refer to a duck limping along?
 
 [01:23:41] Caller 22 (Scott):  
 Possibly.
@@ -1415,7 +1415,6 @@ Tomorrow morning we're going to have a very very interesting guest. Tomorrow eve
 [01:31:53] Caller 24 (the Godmother):  
 Yes, I want to give you.
 
-[01:31:53] Caller 24 (the Godmother):  
 This is the Godmother from Kansas City, Missouri, KCMO.
 
 [01:31:57] Art Bell:  
@@ -1449,10 +1448,10 @@ My face is sore from four shots into my gum yesterday.
 Oh
 
 [01:32:41] Art Bell:  
-man! Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas. oh! I
+Man! Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas. oh! I
 
 [01:32:53] Caller 24 (the Godmother):  
-also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
+Also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
 
 [01:32:59] Art Bell:  
 Oh, okay.
@@ -1491,19 +1490,19 @@ Yes, sir.
 I just wanted to say that I've voted in the last several presidential elections, and I voted for Clinton two years ago because I thought he was a moderate. I thought he was going to kind of walk down the middle of the road,
 
 [01:34:40] Art Bell:  
-right?
+Right?
 
 [01:34:40] Caller 26:  
 And I was kind of pushed in the wrong direction by Bush and Pat Buchanan and some of those people who didn't seem to have the best interests of the country or myself at heart. Well,
 
 [01:34:54] Art Bell:  
-of course, that that that of course is perceptual. In other words, you disagreed with them.
+Of course, that that that of course is perceptual. In other words, you disagreed with them.
 
 [01:34:58] Caller 26:  
 Right, I disagreed with their stand on some issues. Clinton disappointed me. He let me down. You know, first thing right out of the chute, he tackled the gays and the military issue, which I thought was an issue that he never should have tackled. It
 
 [01:35:12] Art Bell:  
-was a big mistake, big big mistake. He wasted a lot of political capital on that that he could have used for his real agenda.
+Was a big mistake, big big mistake. He wasted a lot of political capital on that that he could have used for his real agenda.
 
 [01:35:19] Caller 26:  
 Yeah, he squandered everything, all the goodwill that the people who thought he was going to be a moderate president had in store for him.
@@ -1518,10 +1517,10 @@ So I was glad to see the Republicans come back into power a few days ago, but my
 Well, they are going to. As a matter of fact, earlier today I heard I heard them suggest Newt Gingrich will again bring up the prayer-in-school issue.
 
 [01:35:47] Caller 26:  
-And and I think if that happens, and if if they make abortion outlawing abortion a priority and things of that sort,
+And I think if that happens, and if if they make abortion outlawing abortion a priority and things of that sort,
 
 [01:35:54] Art Bell:  
-well, they're not going to. No, they're not going to do that. What they I can tell you what they're going to do. They are going to attempt to to reinstitute the gag rule on abortion discussion in clinics. That's about as far as I believe they're going to go.
+Well, they're not going to. No, they're not going to do that. What they I can tell you what they're going to do. They are going to attempt to to reinstitute the gag rule on abortion discussion in clinics. That's about as far as I believe they're going to go.
 
 [01:36:08] Caller 26:  
 Okay. Well, I just think you know if they can balance the budget and they put through the balanced budget amendment and they put through term limits and things of that sort, that they will continue to maintain a majority for quite some time. But if they if they start leaning back towards right wing right wing extremism, then I think that probably in two years, I certainly will have to to lean towards the left again just to try to to moderate things or bring things towards the center.
@@ -1537,7 +1536,6 @@ On the toll-free line, you're on the air. Hello.
 [01:38:08] Caller 27 (Mark):  
 Hello, Art.
 
-[01:38:09] Caller 27 (Mark):  
 This is Mark Hall from across Wisconsin.
 
 [01:38:10] Art Bell:  
@@ -1577,7 +1575,7 @@ Well, and people who were just widely rejected by the American people as well.
 Exactly
 
 [01:39:28] Art Bell:  
-right. So no, I don't want them deciding about this, and we're going to get it stopped.
+Right. So no, I don't want them deciding about this, and we're going to get it stopped.
 
 [01:39:34] Caller 27 (Mark):  
 Murry, I called yesterday about Proposition 187.
@@ -1586,19 +1584,19 @@ Murry, I called yesterday about Proposition 187.
 Yes.
 
 [01:39:38] Caller 27 (Mark):  
-huh. I, I, I figured that they would throw it in the court system.
+Huh. I, I, I figured that they would throw it in the court system.
 
 [01:39:44] Art Bell:  
 Yeah.
 
 [01:39:45] Caller 27 (Mark):  
-know. Now it'd probably months, probably even years. They said,
+Know. Now it'd probably months, probably even years. They said,
 
 [01:39:48] Art Bell:  
-yeah,
+Yeah,
 
 [01:39:49] Caller 27 (Mark):  
-before they decided. So it really made no difference.
+Before they decided. So it really made no difference.
 
 [01:39:52] Art Bell:  
 Well, that was predictable. It wasn't going to make a real difference. It's the message that counts, and it is going to go to the courts, and I think ultimately it's going to be declared constitutional and thrown right back into the face of the federal government, which, sir, is where it belongs.
@@ -1630,10 +1628,10 @@ Ah. We had one Republican and eight Democrats, and now we've got seven Republica
 The
 
 [01:40:51] Unknown Speaker 3:  
-biggest
+Biggest
 
 [01:40:52] Caller 28 (Mark):  
-swing of any state in the country.
+Swing of any state in the country.
 
 [01:40:54] Art Bell:  
 Oh, it's a. That's what I've been continually saying. It's a revolution in Washington.
@@ -1687,7 +1685,7 @@ We don't want anybody resigning until January, anyway.
 Well, I don't think it's a practical. Yeah, I know,
 
 [01:42:21] Caller 28 (Mark):  
-but but I just wanted to make that.
+But but I just wanted to make that.
 
 [01:42:22] Art Bell:  
 All right, thank you. You made it. Yeah, we, we want Tom Foley as temporary president, do we? On the toll-free line, you're on the air. Good morning.
@@ -1738,7 +1736,7 @@ Well, I, there sure are, and I think that the the ideological purity of the Repu
 Well,
 
 [01:44:24] Art Bell:  
-and and so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
+And and so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
 
 [01:44:30] Caller 29 (Bill):  
 Really, well, it'll be interesting then to see how far they push term limits.
@@ -1758,10 +1756,10 @@ Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to White
 Well, if they can if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
 
 [01:45:20] Art Bell:  
-well, no, no, no, no. Wait a minute. Wait a minute. Wait a minute now. If he broke the law, he broke the law.
+Well, no, no, no, no. Wait a minute. Wait a minute. Wait a minute now. If he broke the law, he broke the law.
 
 [01:45:27] Caller 29 (Bill):  
-Okay, but he did not subvert the Constitution. He did not have an abuse of power while in office. And if it can be shown that he did either one of those two things, then I'm in agreement with you. I don't think that they'll be able to. I I think though that what they need to do is quit this partisan bickering. Quit the stuff that Newt Gingrich is saying that they're counterculture McGovernics, which I don't think Bob Dole could have been too happy with him saying.
+Okay, but he did not subvert the Constitution. He did not have an abuse of power while in office. And if it can be shown that he did either one of those two things, then I'm in agreement with you. I don't think that they'll be able to. I think though that what they need to do is quit this partisan bickering. Quit the stuff that Newt Gingrich is saying that they're counterculture McGovernics, which I don't think Bob Dole could have been too happy with him saying.
 
 [01:45:48] Art Bell:  
 One thing to remember, sir.
@@ -1904,7 +1902,7 @@ The lady was talking about from Arkansas was talking about that we're able to ca
 Yes.
 
 [01:53:53] Caller 32 (Richard):  
-huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the the new bills are all coated with magnetic ink, like the checks are.
+Huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the the new bills are all coated with magnetic ink, like the checks are.
 
 [01:54:13] Art Bell:  
 Really? Have you seen the new bills? I I've never been able to talk to anybody who's seen them.
@@ -1919,7 +1917,7 @@ Yes. Huh.
 And
 
 [01:54:37] Art Bell:  
-well, we are having you know a very large problem with forgery of hundred dollar bills. This is a story they've been keeping kind of under wraps.
+Well, we are having you know a very large problem with forgery of hundred dollar bills. This is a story they've been keeping kind of under wraps.
 
 It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of hundred dollar bills. So we're going to have to do something.
 
@@ -1944,7 +1942,7 @@ I think even though the president may wield his veto pen, I think there are prob
 Yeah, well,
 
 [01:56:37] Caller 33 (Dennis):  
-that's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the the frightened votes on the Democratic side to do it.
+That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the the frightened votes on the Democratic side to do it.
 
 [01:57:12] Art Bell:  
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
@@ -1962,7 +1960,7 @@ It's going to be real tough for for Clinton, and he's he's really going to be so
 Well, maybe so, but you know, we have got to ask ourselves: What if we get him? What if one of those committees finds something that will finally cause him to resign ahead of impeachment or something like that? Then then we've got Al Gore,
 
 [01:58:31] Caller 33 (Dennis):  
-temporarily.
+Temporarily.
 
 [01:58:32] Art Bell:  
 Well, temporarily, you never know. Look, Al Gore can come at it in a whole new way. He can try and sell the same old stuff in a whole new way, and could temporarily capture the the American people long enough to get elected.
@@ -1971,13 +1969,13 @@ Well, temporarily, you never know. Look, Al Gore can come at it in a whole new w
 Perhaps,
 
 [01:58:47] Art Bell:  
-perhaps.
+Perhaps.
 
 [01:58:48] Caller 33 (Dennis):  
 But I think if the Republican contract with America, if it succeeds, at least a good part of it, people will see the Republicans really mean what they say. They promise this, and they're delivering, or at least
 
 [01:59:00] Art Bell:  
-they're trying to deliver.
+They're trying to deliver.
 
 [01:59:01] Caller 33 (Dennis):  
 They're trying to deliver. At least if they can show that the Republicans voted consistently in favor of these things, and it was the Democrats that deadlocked Democrats who were pulling back on term limits and pulling back on a balanced budget.
@@ -1991,10 +1989,10 @@ Now, that argument aside for a second, it did work. What the Republicans did did
 On
 
 [02:00:36] Art Bell:  
-the toll-free line, you're on the air. Hi,
+The toll-free line, you're on the air. Hi,
 
 [02:00:38] Caller 34 (Steve):  
-hi. This is Steve. I'm in San Antonio. This is WOAI.
+Hi. This is Steve. I'm in San Antonio. This is WOAI.
 
 [02:00:41] Art Bell:  
 Yes, Steve. How you doing?
@@ -2035,7 +2033,7 @@ Yes, and for that, for that, I shall not easily or soon forgive him. But he is g
 I know, but I wouldn't want him as president. I don't. I think he's wasting his time as far as running for president in ’96. There's too many people. Remember, you know, and it wasn't the Republicans that threw Mike Synar out in Oklahoma. It was the Democrats.
 
 [02:02:58] Art Bell:  
-Well, look, it's it's everybody that's been angry at the Democrats, even the Democrats. That's right.
+Well, look, it's everybody that's been angry at the Democrats, even the Democrats. That's right.
 
 [02:03:03] Caller 35:  
 That's what I'm saying. The Democrats are just as angry as the Republicans. Republicans didn't do what happened Tuesday by themselves.
@@ -2065,13 +2063,13 @@ Yeah.
 And I, I really don't know. I hope they get term limits because I'd like to see all of those, such as Kennedy, Henry González, or even Dole, Gingrich, all of them. I'd like to see them all go because there's a lot of young,
 
 [02:04:36] Art Bell:  
-young blood.
+Young blood.
 
 [02:04:37] Caller 35:  
 You bet, and they're good. And I've watched them, Democrat and Republican.
 
 [02:04:43] Art Bell:  
-All right. Well, thank you very much. I think that term limits are in our future. In a way, you could say that Tuesday argues against term limits because look what was done. Everybody thought, well, we can't toss them out, but by God, we did, didn't we? I think, nevertheless, term limits that the Republicans now are locked into term limits. It's kind of a it's it's kind of a hard place to be because now you've got a majority in Congress, and we'll just have to see if the people who showed all that conviction with regard to term limits continue to show that conviction now that they have the majority. It'd be interesting. First-time caller line, you're on the air.
+All right. Well, thank you very much. I think that term limits are in our future. In a way, you could say that Tuesday argues against term limits because look what was done. Everybody thought, well, we can't toss them out, but by God, we did, didn't we? I think, nevertheless, term limits that the Republicans now are locked into term limits. It's kind of a it's kind of a hard place to be because now you've got a majority in Congress, and we'll just have to see if the people who showed all that conviction with regard to term limits continue to show that conviction now that they have the majority. It'd be interesting. First-time caller line, you're on the air.
 
 [02:05:31] Caller 36 (Pat):  
 Hi, I. This is Pat from Boise, Idaho.
@@ -2145,10 +2143,10 @@ Well, look-stocking up on food, ammo, guns, radios, emergency supplies, medical 
 That-that's it. I mean, I-I tell you what, though-I was tickled. I'm tickled to death with what happened. I-I think the best news I got the other day was was when Mr. Foley
 
 [02:08:20] Art Bell:  
-yep
+Yep
 
 [02:08:20] Caller 37 (Larry):  
-came out said you're up done.
+Came out said you're up done.
 
 [02:08:22] Art Bell:  
 That's it. Absolutely great news. Thank you very much. You notice when it's going your way, you can stay up and enjoy the election returns. If your guy or your people are losing, you just go to bed, kind of bored. We'll be back.
@@ -2260,7 +2258,7 @@ Who's going to pay for what?
 For taking this case to court. The taking the taking the constitutionality of the
 
 [02:15:04] Art Bell:  
-well, whenever there's a constitutional question, the Supreme Court considers something. Roger, we always pay.
+Well, whenever there's a constitutional question, the Supreme Court considers something. Roger, we always pay.
 
 [02:15:10] Caller 40 (Roger):  
 Oh well, well, that's why I wondered whether it was.
@@ -2269,7 +2267,7 @@ Oh well, well, that's why I wondered whether it was.
 But I mean, that's that small potatoes, Roger. The illegal alien problem is what four, three or four billion dollars big. So
 
 [02:15:20] Caller 40 (Roger):  
-all right,
+All right,
 
 [02:15:20] Art Bell:  
 I would say we could spend a few dollars trying to get it turned around. What do you think?
@@ -2286,19 +2284,19 @@ Yes, Roger. It allow president to take his pen and line out a specific a provisi
 Would he be able to, like, you know, just basically say no to amendments, and basically it would get rid of pork, or you know, that's why I'm wondering. Would
 
 [02:16:04] Art Bell:  
-yeah, that's the idea. Yeah, and you know, Congress, in the way that it can override a veto, could override that, but it takes a larger larger margin. So
+Yeah, that's the idea. Yeah, and you know, Congress, in the way that it can override a veto, could override that, but it takes a larger larger margin. So
 
 [02:16:14] Caller 40 (Roger):  
-right, but you know, just I would be all in favor of that of getting rid of pork. It'd be you know, I hate I hate when they pass these bills and there's things tacked on that don't have anything to do with it.
+Right, but you know, just I would be all in favor of that of getting rid of pork. It'd be you know, I hate I hate when they pass these bills and there's things tacked on that don't have anything to do with it.
 
 [02:16:23] Art Bell:  
 We all hate that, Roger,
 
 [02:16:25] Caller 40 (Roger):  
-and
+And
 
 [02:16:25] Art Bell:  
-so I think a line-item veto would be a great idea.
+So I think a line-item veto would be a great idea.
 
 [02:16:28] Caller 40 (Roger):  
 That would-yeah. I just wanted to understand that because if so, I'm all for that, and I think even with the, us Republicans in control, I think it would benefit us certainly in the future. If in case you know it goes back to the way it was for 40 years,
@@ -2544,7 +2542,7 @@ I haven't heard him for the advertising for a while.
 That's absolutely correct. We advertised for quite a long time, and-
 
 [02:22:41] Caller 44 (Michael):  
-just didn't work out, huh?
+Just didn't work out, huh?
 
 [02:22:42] Art Bell:  
 What are you talking about? He sold thousands.
@@ -2664,13 +2662,13 @@ Ah, well, during the daytime they have several.
 Well, that's
 
 [02:24:46] Caller 45 (Dave):  
-that's
+That's
 
 [02:24:47] Art Bell:  
-that's the data. Oh, I see. So at
+That's the data. Oh, I see. So at
 
 [02:24:49] Caller 45 (Dave):  
-night, when I'm, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
+Night, when I'm, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
 
 [02:24:57] Art Bell:  
 Oh, there you go.
@@ -2700,13 +2698,13 @@ Yeah, yeah, I wouldn't want anybody I know married to one of them, but that's th
 Ah,
 
 [02:25:41] Caller 45 (Dave):  
-yeah, that's exactly what it said in the paper. She was livid for losing to a Republican because, after all, she was the better candidate.
+Yeah, that's exactly what it said in the paper. She was livid for losing to a Republican because, after all, she was the better candidate.
 
 [02:25:48] Art Bell:  
 I see,
 
 [02:25:49] Caller 45 (Dave):  
-and I think that's the attitude: this elitist, self-serving, self-centered attitude that most these Democrats have. Unfortunately, we couldn't get rid of that bozo Gephardt and the equally obnoxious Bill Clay.
+And I think that's the attitude: this elitist, self-serving, self-centered attitude that most these Democrats have. Unfortunately, we couldn't get rid of that bozo Gephardt and the equally obnoxious Bill Clay.
 
 [02:26:01] Art Bell:  
 Even in the races where incumbent Democrat annoying incumbents went back, the races were much closer. Oh yeah, the message is, believe me, unmistakable, absolutely unmistakable with what we did do and what we almost did. I know they've got the message.
@@ -2718,10 +2716,10 @@ Well, the funny thing here is that Bill Clay had the postal or headed the postal
 And
 
 [02:26:40] Caller 45 (Dave):  
-allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a ten million dollar loss in the selling of-sale of the building after it's been-
+Allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a ten million dollar loss in the selling of-sale of the building after it's been-
 
 [02:26:57] Art Bell:  
-refurbished. So, in other words, you get them coming and going.
+Refurbished. So, in other words, you get them coming and going.
 
 [02:27:00] Caller 45 (Dave):  
 Yeah, and now you try to understand why twenty nine cents stamp, and you still can't get mail delivered in less than twenty four days.
@@ -2940,13 +2938,13 @@ Just biffy, José.
 That
 
 [02:36:19] Caller 48 (José):  
-absolutely fresh body parts is the second funniest thing I ever heard you say.
+Absolutely fresh body parts is the second funniest thing I ever heard you say.
 
 [02:36:23] Art Bell:  
 Do
 
 [02:36:25] Caller 48 (José):  
-you remember? Used to advertise. I think was some kind of home remedy book or something.
+You remember? Used to advertise. I think was some kind of home remedy book or something.
 
 [02:36:30] Art Bell:  
 Ah yes.
@@ -2976,7 +2974,7 @@ How to quiet cocky baby?
 How quiet-and they-
 
 [02:36:46] Caller 48 (José):  
-turn on your zap gun and that's one of the funniest thing I've heard on the radio.
+Turn on your zap gun and that's one of the funniest thing I've heard on the radio.
 
 [02:36:49] Art Bell:  
 Yes, well, I imagine not everybody caught that.
@@ -3033,7 +3031,7 @@ Well, no, no, no, no, no, no, no, no, no, sir, no. You see, you don't need to be
 Well,
 
 [02:40:19] Art Bell:  
-did they?
+Did they?
 
 [02:40:20] Caller 49:  
 They didn't. But I'll tell you another example, though. Nine months ago, Barbara Boxer, who was drugged across the finish line by Dianne Feinstein in the previous election, just ducked out of sight, but we find out nine months ago she fired an aide he'd been working for, for, you know, since she was in the Congress, and they wouldn't publish anything or file the arrest until after the election.
@@ -3206,19 +3204,19 @@ Oh yes.
 But
 
 [02:45:20] Art Bell:  
-well, surprise, surprise, sir.
+Well, surprise, surprise, sir.
 
 [02:45:23] Caller 52:  
 Kind of mixed feelings, you know. I mean, I've heard some names called tonight on, on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
 
 [02:45:40] Art Bell:  
-you know. You know what I think killed Foley? I think he is suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.
+You know. You know what I think killed Foley? I think he is suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.
 
 [02:46:05] Caller 52:  
 That's a backdoor way of looking at it, but it's right. Yeah,
 
 [02:46:08] Unknown Speaker 4:  
-no,
+No,
 
 [02:46:08] Art Bell:  
 I honestly believe it to be correct.
@@ -3276,10 +3274,10 @@ Hello, Art.
 Hello, sir.
 
 [02:48:54] Caller 53:  
-this money thing.
+This money thing.
 
 [02:48:56] Art Bell:  
-what money thing?
+What money thing?
 
 [02:48:57] Caller 53:  
 Well, the strip.
@@ -3288,10 +3286,10 @@ Well, the strip.
 Oh yes, sir. People
 
 [02:48:59] Caller 53:  
-talk
+Talk
 
 [02:48:59] Unknown Speaker 5:  
-about.
+About.
 
 [02:48:59] Art Bell:  
 Yes.
@@ -3309,7 +3307,7 @@ Oh, okay. It says, it says USA, and then the bill. It'll say the amount. If it's
 Yeah. So.
 
 [02:49:17] Caller 53:  
-okay. Just not much to it. It's titanium.
+Okay. Just not much to it. It's titanium.
 
 [02:49:21] Art Bell:  
 Okay.
@@ -3330,7 +3328,7 @@ And if you read it backwards, does it say the devil or something?
 No,
 
 [02:49:43] Art Bell:  
-no, no, no.
+No, no, no.
 
 [02:49:44] Caller 53:  
 No, it's just printed one way.
@@ -3374,7 +3372,7 @@ And lame is unsatisfactory as an excuse, imperfect, ineffectual.
 Well, that's a perfect description of our... That's your
 
 [02:50:39] Caller 54 (Fanny):  
-lame duck, formerly a congressman serving at the last session of his term, temporarily disabled.
+Lame duck, formerly a congressman serving at the last session of his term, temporarily disabled.
 
 [02:50:46] Art Bell:  
 That's a perfect description of our president. Thank you.

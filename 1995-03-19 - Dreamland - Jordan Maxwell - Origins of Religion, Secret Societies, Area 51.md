@@ -2,7 +2,6 @@
 **Date:** 1995-03-19  
 **Host:** Art Bell  
 **Guest:** Jordan Maxwell  
-**Contributor:** Linda Moulton Howe (announced reporter, report absent from this cut)  
 **Topics:** Origins of Religion, Secret Societies, Area 51  
 
 [00:00:19] Unknown Speaker 1:  
@@ -235,7 +234,7 @@ It does.
 But-
 
 [00:22:20] Art Bell:  
-secret of the bell or something. And then, and then I would, I would even further speculate that somehow all of the world source.
+Secret of the bell or something. And then, and then I would, I would even further speculate that somehow all of the world source.
 
 [00:22:30] Jordan Maxwell:  
 Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an over state over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.
@@ -337,10 +336,10 @@ Well, as a matter of fact, I, I think, Jordan, the statistics show that about 7 
 Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape
 
 [00:34:51] Art Bell:  
-and mayhem,
+And mayhem,
 
 [00:34:51] Jordan Maxwell:  
-they could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and and and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
+They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and and and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
 
 Consequently, if if the violence continues, if the lawlessness continues, the drugs are coming in by the by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
 
@@ -357,7 +356,7 @@ And what about all the good the Masons do?
 Well, I'm not talking about the the guy that lives next door to you. I'm talking about the people live down the street, the-
 
 [00:36:31] Art Bell:  
-local lodges.
+Local lodges.
 
 [00:36:32] Jordan Maxwell:  
 Yeah, the local lodges. I'm talking about occult Freemasonry, those societies within societies. As I said, the Grand Lodge era- the Grand Lodge of England was founded in 1717, but in 1774, '75, Illuminati Freemasonic- the Illuministic Freemasons moved into Freemasonry and began using it.
@@ -380,7 +379,7 @@ I, I tend to find that that's probably about right in my opinion. I think that t
 All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on on on their, you know, on their work, and that-
 
 [00:39:03] Art Bell:  
-secrets then were imparted that the Masons or Masonry today retains.
+Secrets then were imparted that the Masons or Masonry today retains.
 
 [00:39:07] Jordan Maxwell:  
 Yes, yes, and I think that that is quite true. And even the architecture today, which is used, architects will tell you that there is, you know, going back to the Middle Ages, there were the trades, the architectural trades, and they were called Masonic orders, and from that we get our modern-day unions and the idea of protecting the crafts. They call it craft masonry. We have something called statecraft.
@@ -728,7 +727,7 @@ I never said that the Pope was like Jim Jones, or that- There seems to be an awf
 Well, that- This will give you an opportunity to unsay them or, or to make-
 
 [01:00:57] Jordan Maxwell:  
-to clarify them.
+To clarify them.
 
 [01:00:58] Art Bell:  
 Yeah, that's right.
@@ -862,7 +861,7 @@ And if you'll remember that the ancient druids had a priesthood, the druid pries
 Yes, and
 
 [01:13:17] Jordan Maxwell:  
-magic wands were always made out of holly wood, and I believe that we still have the magic worked on us by Hollywood.
+Magic wands were always made out of holly wood, and I believe that we still have the magic worked on us by Hollywood.
 
 And there's a lot of symbolism and emblems that are used in movies and motion pictures. Indiana Jones and the Last Crusade. They're looking for the cup of Christ. Why is Adolf Hitler looking for the cup of Christ? Why is Darth Vader wearing the Nazi helmet? All of these are symbols and emblems denoting something, and I believe that there's something serious involved in it. I don't think it's all child's play, and I know that people who are involved in such research know that there is something very serious about the occultism that is going on in our country today.
 
@@ -905,7 +904,7 @@ Well, I know, and I'm not I'm not attributing anything bad to the Catholic peopl
 How did the Catholic Church get to be as powerful as it is? It got to be that way says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead. I
 
 [01:15:54] Art Bell:  
-didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio-
+Didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio-
 
 [01:16:29] Ross Mitchell:  
 Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
@@ -920,7 +919,7 @@ Please ask your guest if the Mormons use secret hand signals to identify each ot
 Well, I guess they ought to know. What about it, Jordan? I
 
 [01:17:17] Jordan Maxwell:  
-think they do, though I'm not a Mormon, so I can't say for sure. But I do know that the Mormon Church is absolutely, without a doubt, based on occult Freemasonry. Both Joseph Smith and Brigham Young were Freemasons. They were very heavily involved in Freemasonic activities, even at the time of his death.
+Think they do, though I'm not a Mormon, so I can't say for sure. But I do know that the Mormon Church is absolutely, without a doubt, based on occult Freemasonry. Both Joseph Smith and Brigham Young were Freemasons. They were very heavily involved in Freemasonic activities, even at the time of his death.
 
 And some very formidable historians and writers, such as James Billington, in the Fire in the Minds of Men - he's a very good historian, along with many others who have commented on Joseph Smith and Brigham Young's connections with the secret societies of Freemasonry. And
 
@@ -928,7 +927,7 @@ And some very formidable historians and writers, such as James Billington, in th
 All right, we have-
 
 [01:17:59] Jordan Maxwell:  
-so I'm sure that there is a lot of Masonic stuff going on.
+So I'm sure that there is a lot of Masonic stuff going on.
 
 [01:18:02] Art Bell:  
 All right, so we have covered a lot of Western religions. What about the Eastern religions? Hinduism, the the Muslims, the Buddhists. What about the other big religions around the world?
@@ -1023,7 +1022,7 @@ That, that much does seem clear to me. I've come to the view now that you're you
 I'm after all of them. Yes, it's a special interest. Period. My-
 
 [01:22:59] Jordan Maxwell:  
-my address, if you just write to Jordan Maxwell, P.O. Box 7442, Burbank, California. 7442, Burbank, California, 9151- 91510. and I have a phone also. If anyone is interested, 818-769-1071.
+My address, if you just write to Jordan Maxwell, P.O. Box 7442, Burbank, California. 7442, Burbank, California, 9151- 91510. and I have a phone also. If anyone is interested, 818-769-1071.
 
 [01:23:24] Art Bell:  
 Give it again, please.
@@ -1096,7 +1095,6 @@ Well, Art, can you tell me any of your personal experience with what is publicly
 [01:27:01] Art Bell:  
 I guess, well, that's a little off topic here, but I like exploring areas that that I've not previously explored and things that I don't know about, and that's what makes me have this program and that's what has me seeking Mr. Maxwell on the air as well as others. The unknown ideas that are new to you, many of you. It's the idea. Expose yourself to new things.
 
-[01:27:27] Art Bell:  
 First time caller line. You're on the air with Jordan Maxwell.
 
 [01:27:30] Caller 16 (Randy):  
@@ -1137,7 +1135,7 @@ West of the Rockies, you're on the air with Jordan Maxwell.
 Hello, Art. I agree with a lot of the points that are being made by by your guest. Now, I-
 
 [01:30:03] Art Bell:  
-Well, I'm I'm hearing echo on you for some reason.
+Well, I'm hearing echo on you for some reason.
 
 [01:30:04] Caller 17:  
 Yeah,

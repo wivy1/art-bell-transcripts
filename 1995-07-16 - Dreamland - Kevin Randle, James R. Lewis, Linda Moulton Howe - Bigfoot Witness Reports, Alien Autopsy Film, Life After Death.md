@@ -2,9 +2,7 @@
 **Date:** 1995-07-16  
 **Host:** Art Bell  
 **Guests:** Kevin Randle, James R. Lewis  
-**Contributor:** Linda Moulton Howe (correspondent)  
 **Topics:** Bigfoot Witness Reports, Alien Autopsy Film, Life After Death  
-**Recording date:** Original broadcast date shown. Date of the local rebroadcast segment unknown.  
 
 [00:00:00] Art Bell:  
 Expert on crop circle and animal mutilation phenomena, and her studies extend in many directions.
@@ -253,7 +251,7 @@ I think we have to look at this first of all. We have no provenance for the film
 So
 
 [00:14:27] Kevin Randle:  
-prove prove the film authentic.
+Prove prove the film authentic.
 
 [00:14:28] Art Bell:  
 If I, if I get, if I get Ray on the show, you would say I ought to press him on who who did the filming.
@@ -285,13 +283,13 @@ Well, the the interesting thing is I've talked to a number of doctors who've see
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
 
 [00:17:05] Kevin Randle:  
-What I would like to do, I I think what's critical is we get a number of experts in there, and and you you spoke of one, a pathologist, to see if the procedures are proper for-
+What I would like to do, I think what's critical is we get a number of experts in there, and and you you spoke of one, a pathologist, to see if the procedures are proper for-
 
 [00:17:15] Art Bell:  
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I I think we we need to establish the precise date, the precise location of the crash, as as as identified from from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
+I think we we need to establish the precise date, the precise location of the crash, as as as identified from from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.
@@ -350,13 +348,13 @@ Well, when I finished school back in the late '80s, I went to graduate school in
 I've done one on dreams. I've done one on astrology, and and this one on afterlife. And in the fall, I have one coming out on on angels. And
 
 [00:22:39] Art Bell:  
-here we go again, boy. We've done a lot on angels lately, and so we'll talk about angels.
+Here we go again, boy. We've done a lot on angels lately, and so we'll talk about angels.
 
 [00:22:44] James R. Lewis:  
 Okay,
 
 [00:22:45] Art Bell:  
-but so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
+But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
 Right, right, yeah, and and I I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
@@ -376,10 +374,10 @@ Okay, well we'll come back to the details. But as a man who has collated all you
 Well, I don't normally talk about my own beliefs, but yeah, I mean,
 
 [00:24:25] Art Bell:  
-well, yeah, it's it's central though. I mean, I understand that you compiled all this data, but did it add up in your mind's eye to evidence sufficient evidence that there is a life after this one?
+Well, yeah, it's central though. I mean, I understand that you compiled all this data, but did it add up in your mind's eye to evidence sufficient evidence that there is a life after this one?
 
 [00:24:37] James R. Lewis:  
-Yeah, I'm I'm I'm firmly convinced that you know, we survive the death of the body. Our consciousness, in some way, continues after the body dies and decomposes.
+Yeah, I'm firmly convinced that you know, we survive the death of the body. Our consciousness, in some way, continues after the body dies and decomposes.
 
 [00:24:49] Art Bell:  
 Okay, there is an interesting point. Our consciousness continues, is what you said.
@@ -403,19 +401,19 @@ Yeah.
 But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to to get to it. So where is the continuation of consciousness?
 
 [00:25:43] James R. Lewis:  
-Well, certainly not in memory. But I mean, I mean, I think that if if I were to argue the the reincarnation point of view, I would say-
+Well, certainly not in memory. But I mean, I think that if if I were to argue the the reincarnation point of view, I would say-
 
 [00:25:53] Art Bell:  
-do you?
+Do you?
 
 [00:25:54] James R. Lewis:  
-Well, I guess I'm I'm I look at the evidence from past life regression and some of the more serious stuff. I mean, it used to be when you looked at the old stuff, everyone seemed like that they were Cleopatra or some kind of prince,
+Well, I guess I'm I look at the evidence from past life regression and some of the more serious stuff. I mean, it used to be when you looked at the old stuff, everyone seemed like that they were Cleopatra or some kind of prince,
 
 [00:26:12] Art Bell:  
-yes, exactly,
+Yes, exactly,
 
 [00:26:12] James R. Lewis:  
-or general or or some kind of you know Patrick Henry.
+Or general or or some kind of you know Patrick Henry.
 
 [00:26:16] Art Bell:  
 Same problem channeling.
@@ -433,7 +431,7 @@ Well, just because we forget, I mean, if I were to ask you, you know, if I were 
 You're right,
 
 [00:27:37] James R. Lewis:  
-and you wouldn't be able to remember it, but that doesn't mean that you wouldn't have been there a year ago. You were there, and there's been a continuation of your consciousness, but
+And you wouldn't be able to remember it, but that doesn't mean that you wouldn't have been there a year ago. You were there, and there's been a continuation of your consciousness, but
 
 [00:27:47] Art Bell:  
 I know. But I've been in a in a continuous physical life.
@@ -483,7 +481,7 @@ Yes, I I would say that that's a good that's a good parallel.
 Mm-hmm. Well, then that's not as much as I had hoped for. In other words, I viewed the afterlife as perhaps containing something more than dead cyberspace.
 
 [00:29:27] James R. Lewis:  
-Oh, well, I mean, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a that there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or or something like that, that not unlike Western notions of heaven world.
+Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a that there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or or something like that, that not unlike Western notions of heaven world.
 
 [00:30:14] Art Bell:  
 Okay, well, let's talk about NDEs then, because they they too seem to sort of in a way clash with all of this. In other words, people that have been to death's door or across it, or I don't know if you ever get across it unless you're dead. Maybe you just get to the door, but the classic experience: the white tunnel, the white light, and the tunnel, and the other people who have died, your relatives, people you have loved.
@@ -495,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think, I think what the near-death experience is, and here again, I'm I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
+Well, no. I mean, I think, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
@@ -510,7 +508,7 @@ Huh. So then, do you? I know it's like asking how high is the sky, but I'll prob
 Well, to tell you what what I I I believe I believe that when I die,
 
 [00:32:24] Art Bell:  
-yes,
+Yes,
 
 [00:32:25] James R. Lewis:  
 I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a a highly refined state that I, I really don't. I really don't know what what what my what I will see or anything like that.
@@ -524,7 +522,7 @@ Well, you no doubt have interviewed people who have seen things. Stand by just o
 Yeah,
 
 [00:33:51] Art Bell:  
-yeah. Or maybe hell's door.
+Yeah. Or maybe hell's door.
 
 [00:33:53] James R. Lewis:  
 Yeah.
@@ -574,13 +572,13 @@ The ethics of somebody else, one would think that everybody would strive for lif
 Well, I mean, if if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't, I don't think that our ordinary-
 
 [00:37:20] Art Bell:  
-that's true.
+That's true.
 
 [00:37:21] James R. Lewis:  
 Right, but I don't think that our ordinary-
 
 [00:37:24] Art Bell:  
-people who crash in high places with lots of snow and mountains have ended up. normal people with cannibalism.
+People who crash in high places with lots of snow and mountains have ended up. normal people with cannibalism.
 
 [00:37:34] James R. Lewis:  
 Well, cannibalism is one thing, because you're you're eating the body of someone who's passed on.
@@ -612,7 +610,7 @@ Well, we all know what it would be like in our culture, say with a Catholic prie
 Yeah,
 
 [00:40:42] Art Bell:  
-what do other cultures do, and is it successful?
+What do other cultures do, and is it successful?
 
 [00:40:50] James R. Lewis:  
 Well, structurally, not in terms of what's said, but in terms of structure, it's not totally dissimilar from Western exorcism.
@@ -620,7 +618,7 @@ Well, structurally, not in terms of what's said, but in terms of structure, it's
 In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's there's all this very dramatic kind of phenomena that are that are associated with this battle of wills,
 
 [00:41:57] Art Bell:  
-doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?
+Doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?
 
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
@@ -631,16 +629,16 @@ I mean, there are there are even Protestant exorcism manuals now. Most mainstrea
 All right. Ah, My mother's husband, my stepdad,
 
 [00:43:33] James R. Lewis:  
-yeah,
+Yeah,
 
 [00:43:34] Art Bell:  
-marriage of 30 years, died within the week.
+Marriage of 30 years, died within the week.
 
 [00:43:38] James R. Lewis:  
 Yeah,
 
 [00:43:38] Art Bell:  
-within this week. Perhaps she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
+Within this week. Perhaps she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
 
 [00:43:50] James R. Lewis:  
 Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they they're dead or shortly thereafter.
@@ -660,10 +658,10 @@ And of course, well, when we're asleep and we're dreaming, we're in an altered s
 Yeah, correct. Yeah,
 
 [00:44:57] Art Bell:  
-and I would assume that communication at that moment, if it is possible, would be ever so more possible.
+And I would assume that communication at that moment, if it is possible, would be ever so more possible.
 
 [00:45:05] James R. Lewis:  
-Yeah, yeah, I I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on on the other side of life were wanting to approach us, would seem like the dream state would be an ideal one to try to reach them.
+Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on on the other side of life were wanting to approach us, would seem like the dream state would be an ideal one to try to reach them.
 
 And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we we can always be skeptics, but they're very convincing to me.
 
@@ -683,7 +681,7 @@ This person that you were talking with?
 Well, I say I've got somebody who claims that he's communicated with Houdini. That that little story aside, what's the best evidence? Has Houdini managed to get any message through, in your opinion, yet?
 
 [00:46:38] James R. Lewis:  
-gosh, I'm trying. I don't believe. I believe that there was some sort of agreement that he made with his with his wife, if I'm if I remember the story correctly, and there was some kind of agreed upon kind of coded message.
+Gosh, I'm trying. I don't believe. I believe that there was some sort of agreement that he made with his with his wife, if I'm if I remember the story correctly, and there was some kind of agreed upon kind of coded message.
 
 [00:46:59] Art Bell:  
 That's right.
@@ -725,10 +723,10 @@ Yes, and and I mean, I'm sorry. Gee whiz!
 I'm
 
 [00:50:00] James R. Lewis:  
-a
+A
 
 [00:50:01] Art Bell:  
-you know that that's on the one side, but but on the other side, Doctor.
+You know that that's on the one side, but but on the other side, Doctor.
 
 [00:50:05] James R. Lewis:  
 Yeah.
@@ -755,10 +753,10 @@ Well, again, again, I don't, I don't normally talk about my own beliefs, but wel
 Okay, this comes very close to. Are you familiar with Dr. Monroe and the Monroe Institute? I have interviewed Dr. Monroe, and that is more or less what he believes that there there are levels,
 
 [00:51:49] James R. Lewis:  
-yeah,
+Yeah,
 
 [00:51:50] Art Bell:  
-many levels, and you you concur with that?
+Many levels, and you you concur with that?
 
 [00:51:52] James R. Lewis:  
 I I that's the way I tend to view things in terms of a of a spectrum, if you will, of of level.
@@ -774,7 +772,7 @@ Back now to Doctor Lewis. Doctor Lewis, let me ask. We're moving through a lot o
 Well, to to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in in every major religious tradition in the world. And
 
 [00:56:00] Art Bell:  
-well, look together, your comments are very important. You're saying of all these things that they are a commonality.
+Well, look together, your comments are very important. You're saying of all these things that they are a commonality.
 
 [00:56:06] James R. Lewis:  
 Yeah, yes, that this is a universal human belief, and it's only been since the the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to to believe that one's consciousness would continue after death for for example.
@@ -826,7 +824,7 @@ There may be cosmic rules and regulations that we have violated. We may have to 
 Well, it reminds me of a joke. What do you call five hundred lawyers at the bottom of the ocean? A good start. A good
 
 [01:01:30] Art Bell:  
-start. Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
+Start. Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
 
 [01:01:38] James R. Lewis:  
 Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching fighting, and there was a a law case in which a medium's testimony in a trial helped to convict somebody of murder.
@@ -870,7 +868,7 @@ In the contemporary angel literature, that that boundary gets not just confused,
 Does this mean I might get wings? I mean, I've always said I kind of always envisioned. I like the wing part of it, but
 
 [01:05:29] James R. Lewis:  
-well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and and spiritual flight and all of that. I don't think that that meant to be taken quite so literally.
+Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and and spiritual flight and all of that. I don't think that that meant to be taken quite so literally.
 
 [01:05:41] Art Bell:  
 I see. Let's take a couple of calls for the fun of it. See what's going on here. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from, please? Yes, it is. Where are you calling from?
@@ -909,7 +907,7 @@ And when I looked back, he was gone. But I saw him, plain as day. All right. Is 
 Well, right. It is actually it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw? Well,
 
 [01:07:15] James R. Lewis:  
-it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
+It's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
 
 As far as apparitions go, what again? The kind of traditional spiritualist literature says is that by have you heard of ectoplasm?
 
@@ -926,10 +924,10 @@ Do you believe you have documented evidence of that?
 Well, I think that enough people have seen apparitions and enough credible people have seen apparitions that I tend to give credence. I mean, I what what can I say? I I have all this background in academia, but basically, I'm a believer. I mean, I I mean, I I mean, I have a skeptical training as a skeptical scholar, but
 
 [01:09:02] Art Bell:  
-as it should be,
+As it should be,
 
 [01:09:03] James R. Lewis:  
-yes. But you know, enough people have reported seeing things like that that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but but I, you know, I wouldn't dismiss it out of hand.
+Yes. But you know, enough people have reported seeing things like that that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but but I, you know, I wouldn't dismiss it out of hand.
 
 [01:09:17] Art Bell:  
 All right, let's try one more quick one. East of the Rockies, you're on the air with Doctor Lewis. Hello.
@@ -980,7 +978,7 @@ So here's the deal, simple deal. Two North American Trading will send you a free
 Can you tell me the basis of the movie? I heard it was from a Halloween. A poltergeist
 
 [01:12:36] Art Bell:  
-or The Exorcist?
+Or The Exorcist?
 
 [01:12:39] Caller 3:  
 Yeah, The Exorcist.
@@ -1019,13 +1017,13 @@ Well, do you know? Now this is this is something that's very interesting. Well, 
 Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out
 
 [01:14:14] Unknown Speaker 6:  
-oh two.
+Oh two.
 
 [01:16:50] Rich:  
 Nothing beats a night out at the ballpark, especially when it means so much to the children of Central Illinois. Hi, this is Talk 102's Rich Randle
 
 [01:16:57] Jack Craig:  
-and I'm Jack Craig.
+And I'm Jack Craig.
 
 [01:16:58] Rich:  
 Join us this Monday evening at Pete Vonachen Stadium as the Peoria Chiefs take on the Burlington Bees.
@@ -1034,7 +1032,7 @@ Join us this Monday evening at Pete Vonachen Stadium as the Peoria Chiefs take o
 That should be a heck of a game, Rich,
 
 [01:17:04] Rich:  
-and an equally good opportunity, Jack, to support the Coats for Kids Campaign.
+And an equally good opportunity, Jack, to support the Coats for Kids Campaign.
 
 [01:17:08] Jack Craig:  
 Yep, just bring in a new or used children's coat with you to drop off at the front gate, and your donation will get you into the game for just a dollar, and it'll help the Salvation Army keep deserving area children nice and warm for the winter ahead. So join us, won't you?
@@ -1231,10 +1229,10 @@ If you don't- if you don't see Casper the Friendly Ghost,
 Yeah.
 
 [01:28:53] James R. Lewis:  
-instead see someone in a black robe, it's like-
+Instead see someone in a black robe, it's like-
 
 [01:28:56] Art Bell:  
-or a Holocaust robe, as you said, or whatever. Right. Right. All right. All right. Well, that's kind of what I concluded from the question. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from?
+Or a Holocaust robe, as you said, or whatever. Right. Right. All right. All right. Well, that's kind of what I concluded from the question. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from?
 
 [01:29:06] Caller 8 (Dorothy):  
 I am calling from Liberal, Kansas.
@@ -1270,7 +1268,7 @@ Right? And, doctor, there are a lot of people who claim in regressions that in f
 That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly, and you know that people say that they they had an incarnation on a on another world, and
 
 [01:30:58] Art Bell:  
-that seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.
+That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.
 
 [01:31:19] James R. Lewis:  
 And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's there's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on on other planets.
@@ -1451,7 +1449,6 @@ Where are you?
 [01:40:15] Caller 12:  
 I'm in I'm Tony Kinney.
 
-[01:40:18] Caller 12:  
 I'm in Maplewood, Minnesota.
 
 [01:40:20] Art Bell:  
@@ -1464,7 +1461,7 @@ No, I just like to comment about the people who happen small men like, or people
 I'm, I'm not understanding you, sir. I'm sorry.
 
 [01:40:40] Caller 12:  
-people who that like woman who called in before and talked about
+People who that like woman who called in before and talked about
 
 [01:40:47] Art Bell:  
 Okay, well, I'm, I'm sorry. I have to move on. On the first-time caller line, you're on the air with Doctor Lewis.

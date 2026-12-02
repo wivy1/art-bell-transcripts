@@ -2,7 +2,6 @@
 **Date:** 1994-03-11  
 **Host:** Art Bell  
 **Guest:** Al Bielek  
-**Contributors:** Ross Mitchell (announcer)  
 **Topics:** Philadelphia Experiment, Montauk Project, Time Travel  
 
 [00:00:20] Art Bell:  
@@ -66,7 +65,7 @@ Thank you. Some of the topics you've been you've covering the last week or so. O
 Well, if a state yes announced they were seceding from the union,
 
 [00:16:13] Caller 1:  
-right?
+Right?
 
 [00:16:14] Art Bell:  
 And what what would you do as president?
@@ -78,7 +77,7 @@ I guess my my thought in that case would be would be to tell them definitely ove
 Just let them go peacefully and quietly,
 
 [00:16:38] Caller 1:  
-and treat them as a foreign state.
+And treat them as a foreign state.
 
 [00:16:41] Art Bell:  
 And would you trade with them, or would you have trade restrictions?
@@ -87,7 +86,7 @@ And would you trade with them, or would you have trade restrictions?
 Oh, I think I'd, I'd probably trade with them. You know, treat them as a
 
 [00:16:52] Art Bell:  
-as a foreign country.
+As a foreign country.
 
 [00:16:52] Caller 1:  
 Yeah, as a you know, as a non-hostile foreign country.
@@ -180,7 +179,7 @@ Okay, excellent. what I what I called to say was, I would I went to first elemen
 Ah,
 
 [00:21:06] Caller 2 (Jeff):  
-in Gainesville, Georgia.
+In Gainesville, Georgia.
 
 [00:21:07] Art Bell:  
 Yes.
@@ -234,7 +233,7 @@ Oh no, oh no.
 Well, I think it is for a lot of people.
 
 [00:24:22] Caller 2 (Jeff):  
-Oh, definitely. And I grew up with that, and it's it's the thing. I'm going to speak in a lot of generalizations when I when I when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
+Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak in a lot of generalizations when I when I when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
 
 [00:24:45] Art Bell:  
 Oh, that's a really good point, and I've been around a number of racists in recent years, as a matter of fact, and that's kind of what you have to do.
@@ -302,7 +301,7 @@ Arroyo Grande. All right. And what station are you listening to?
 KSMA
 
 [00:26:47] Art Bell:  
-in Santa Maria.
+In Santa Maria.
 
 [00:26:48] Caller 3:  
 Yes.
@@ -320,13 +319,13 @@ Well, that means this is number three, then I guess, and so you're now you're ho
 Oh, I've been listening to you quite a bit. I can really Friday night is the only time I can
 
 [00:27:03] Art Bell:  
-oh
+Oh
 
 [00:27:03] Caller 3:  
-kind of stay up because I work during the day, and if I stay up, I don't I can't work too good. I've done it a few times. I've let
+Kind of stay up because I work during the day, and if I stay up, I don't I can't work too good. I've done it a few times. I've let
 
 [00:27:10] Art Bell:  
-no, I understand. You get hooked on a program and you can't you can't put it down. It's like a good book. You can't put it down.
+No, I understand. You get hooked on a program and you can't you can't put it down. It's like a good book. You can't put it down.
 
 [00:27:16] Caller 3:  
 Well, I'm looking forward to. I believe his name's Al
@@ -383,7 +382,7 @@ Okay, what will prove to you that this is a genuine experience is to receive the
 All right, all right, but what
 
 [00:29:45] Caller 3:  
-in where? That's very important.
+In where? That's very important.
 
 [00:29:46] Art Bell:  
 All right, but again, in substantial proof.
@@ -419,7 +418,7 @@ Hello, Frank. KSRO in Santa Rosa.
 I was just thinking about the battle between the ultra liberals and the conservative right.
 
 [00:31:31] Art Bell:  
-the never-ending war. Yes.
+The never-ending war. Yes.
 
 [00:31:34] Caller 4 (Frank):  
 Well, I was up at the University of Oregon for a couple years in the junior college, and I just think the liberal left-and this is to Charlie and anyone listening-I think they thought the best defense was a good offense. It was like I never saw tolerance for people who thought that a regular lifestyle was good for people. You know, it was always kind of. Now I'm getting nervous, but.
@@ -437,7 +436,7 @@ Do you think? do you think the mayor of Boston was right to cancel the whole thi
 No,
 
 [00:32:20] Art Bell:  
-no.
+No.
 
 [00:32:21] Caller 4 (Frank):  
 I think in a lot of ways, though, he's saying, just like the liberal left, they always say that. Let's get them angry, you know. Let's get them angry. Let's offend them. Let's let's offend their senses on their sensibilities or their archaic ways. It was. I just don't think they would let them live. You can't change everybody overnight, and I think it got too aggressive at times. And I saw that a lot of times where, you know, and just like I would say that liberal left isn't like Stalin. It's more like Hitler because it has a theology that I saw the U of O that often went back to a feminist witch or something, and it was very spiritual. It wasn't kind of a dogmatic scientific look at life like the workers and stuff. It's very spiritual. It has a lot of sometimes females are better than men, and the straight people are all Neanderthals. And even that's a little bit like Hitler because you say it so many times. They're archaic Neanderthals, and again, it starts to you know kind of have this elitism that was truly frightening.
@@ -449,7 +448,7 @@ Are you gay?
 No,
 
 [00:33:28] Art Bell:  
-no. Why do you think the mayor was wrong to cancel it? Do you think he was just not tolerant enough, or that?
+No. Why do you think the mayor was wrong to cancel it? Do you think he was just not tolerant enough, or that?
 
 [00:33:36] Caller 4 (Frank):  
 Oh, wait a minute. You're talking about the mayor of I of oh that thought the Irish parade.
@@ -512,7 +511,7 @@ Yes.
 Well, I believe that every time we have a question, you know, they fumble through the Bible and they try to make sense of it, and it makes sense, but it's not easy. It seems to me that every time there's a question, you just go to nature, and you can find the harmony in nature, you know, where they don't have the choice between right and wrong; they just act off instinct, you know.
 
 [00:35:55] Art Bell:  
-Well, how do you relate that? I'm I'm trying to.
+Well, how do you relate that? I'm trying to.
 
 [00:35:58] Caller 5:  
 I'm getting there.
@@ -539,7 +538,7 @@ Not okay. Yes. Together. Yeah.
 Socially,
 
 [00:36:39] Caller 5:  
-but not.
+But not.
 
 [00:36:39] Art Bell:  
 No. No. No. No. No. No. No. No. No. No. Listen. I've got. I've got a dark black dog right up the street here. His name is Jake.
@@ -569,7 +568,7 @@ Well, maybe not.
 I'm trying to say you're
 
 [00:37:20] Caller 5:  
-you know among animals among wild horses and stuff.
+You know among animals among wild horses and stuff.
 
 [00:37:23] Art Bell:  
 Your analogy is caca.
@@ -587,7 +586,7 @@ Look at it this way. Here's another angle.
 Okay.
 
 [00:37:30] Caller 5:  
-horses. There will be no incest. It won't happen in wild horses, but you have domesticated horses, and it will.
+Horses. There will be no incest. It won't happen in wild horses, but you have domesticated horses, and it will.
 
 [00:37:38] Art Bell:  
 Incest. But we're not talking about incest. Incest. No, no, no, it isn't.
@@ -664,7 +663,7 @@ Well, there is that aspect, but it did sound to me as though the mayor was fully
 Well, I'm all for him anyway. That and this last fellow about the animals not intermixing. Yeah,
 
 [00:40:35] Art Bell:  
-wasn't that something?
+Wasn't that something?
 
 [00:40:36] Caller 6:  
 Even guppies will go after swordtails and platies.
@@ -717,7 +716,7 @@ Now I was born in 1916. I had a half brother named Duncan Cameron. He was born i
 So they have literally erased your identity,
 
 [00:46:11] Al Bielek:  
-totally, as Edward Cameron, and as the original Duncan Cameron, also. All the history of that is gone.
+Totally, as Edward Cameron, and as the original Duncan Cameron, also. All the history of that is gone.
 
 Going to the lengths of going to try to trace birth certificates under my original name, we had no response even from the state of New York after nine months, and the one who knows anything at all about the earlier family history is a historian, a family, actually a town historian, in Bayshore, Long Island, who I finally was able to track down. This is well over a year ago, and he knew a great deal about the early family history, but no place in that record does anything show up about Duncan Cameron or Edward Cameron having been born in 1916 and 17.
 
@@ -748,10 +747,10 @@ I was about to ask Al when you when you die, who's going to be left, if anybody,
 The only one who would know any part of the story today would be one retired naval officer living in New York City, and my brother Duncan, the younger brother, who remembers a good part of the story at having been resurrected under hypnosis. And he is not one, however, to go around the circuit doing a lecturing. He prefers to be somewhat retiring and makes little effort, not doing any lectures. He's been at one or two with me, but
 
 [00:50:54] Art Bell:  
-okay. What about the what about the retired naval officer in New York? Has he been on the circuit talking about this at all?
+Okay. What about the what about the retired naval officer in New York? Has he been on the circuit talking about this at all?
 
 [00:51:00] Al Bielek:  
-he has not. He is not reluctant to tell a story if somebody asks. But I and a person by the name of Preston Nichols are the only ones that ever asked him. And how I came to know of his involvement with it was the fact that Preston Nichols knew him, and suddenly one time, and this was back in 1988, the subject matter came up with the Philadelphia Experiment Act of 89, January February. And he says, " Oh, I know all about it." He says, " How come?" He says, " I was there." And Preston says, " I've got to get you on the phone with somebody."
+He has not. He is not reluctant to tell a story if somebody asks. But I and a person by the name of Preston Nichols are the only ones that ever asked him. And how I came to know of his involvement with it was the fact that Preston Nichols knew him, and suddenly one time, and this was back in 1988, the subject matter came up with the Philadelphia Experiment Act of 89, January February. And he says, " Oh, I know all about it." He says, " How come?" He says, " I was there." And Preston says, " I've got to get you on the phone with somebody."
 
 So we arranged a conference call, and that was back in 1989. And he says, " I'm introducing you this gentleman, who says that he knows of the Philadelphia Experiment, so I'll you talk with him, and so I'll remain on the line. So we talked for ten or fifteen minutes, and finally, this gentleman, whose name I do not want to use in the air without his permission, says to me, " Just keep talking." I did, and he said, " Okay." So I finally asked him. He says, " Do you remember me by any chance?" He says, " Yes." He says, " I recognize your voice." I had not met this man personally at that time, and says, " You remember my voice?" He said, " Yes." I said, " Is part of the Philadelphia Experiment?" He said, " Yes." I says, " Under the name of Al Bielek?" He says, " Absolutely not." Well, what name do you remember me as? He says, " Well, you're asking me to go back forty-five years of history." he did, and he came up with the name Edward Cameron.
 
@@ -812,10 +811,10 @@ So then the object actually did not leave this time. It just began the transitio
 Correct. That was the approach at that time, and the mathematics that supported it was very involved. Involved earlier work that had been done by many people. I won't go into the history of it, but one of the principles that set up the math was a Dr. David Hilbert from Germany, who was famous for his multiple space, multiple reality mathematics, and Dr. John von Neumann, who himself was a premier mathematician. In many respects, I think he was ahead of Einstein because he could build hardware. Einstein didn't know what transistor or tube from a screwdriver. He was an excellent theoretician, but he knew nothing of practical matters in terms of designing equipment, yeah,
 
 [00:58:30] Art Bell:  
-not not hands-on,
+Not not hands-on,
 
 [00:58:32] Al Bielek:  
-right? Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for three years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three unnamed.
+Right? Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for three years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three unnamed.
 
 Einstein, just as a curiosity, also left Germany in 1930, but he did not go directly to the institute, and he went actually to Caltech and taught there for a number of years, three years, and was in Pasadena, California. And it's a long story how he got out of Germany. He was smuggled out by friends, the National Socialists Party did not want him to leave. They considered him a national asset. But after three years in the West Coast, he was invited to join the Institute in 1933, and he did. He was ailed to his death in 55.
 
@@ -877,10 +876,10 @@ You're talking about a Slinky.
 Yeah,
 
 [01:04:42] Art Bell:  
-yeah,
+Yeah,
 
 [01:04:43] Al Bielek:  
-it's a coil. Well, if you take this thing and close it in a loop like a donut, which is what Einstein said we are living in a closed universe, everything is in a circle, including time. Then you have a little bit of an idea of what we were dealing with. It's like a Slinky, except what we were doing or attempting to do, and eventually did succeed in doing, was to enter this thing at some point along the edge of what we call our reality, and create an artificial field, which would affect within that field only the flow rate of time by affecting T two, you affect T one, and you can then affect position where that object, in this case a ship, was on the edge of the coil of time, as we call it. I'm speaking mathematically, of course.
+It's a coil. Well, if you take this thing and close it in a loop like a donut, which is what Einstein said we are living in a closed universe, everything is in a circle, including time. Then you have a little bit of an idea of what we were dealing with. It's like a Slinky, except what we were doing or attempting to do, and eventually did succeed in doing, was to enter this thing at some point along the edge of what we call our reality, and create an artificial field, which would affect within that field only the flow rate of time by affecting T two, you affect T one, and you can then affect position where that object, in this case a ship, was on the edge of the coil of time, as we call it. I'm speaking mathematically, of course.
 
 [01:05:30] Art Bell:  
 All right, I think I've almost got this.
@@ -892,7 +891,7 @@ Okay. Now what they were doing was by very complex fields affecting the time flo
 All right, Al. Would that be again staying with the analogy of the Slinky? Then would that be instead of traveling along the surface of the Slinky and going around and around and around and around, it is though you're as though you're jumping from one one one link to the other link directly without traveling the entire path. Is that
 
 [01:06:19] Al Bielek:  
-that is correct?
+That is correct?
 
 [01:06:20] Art Bell:  
 All right.
@@ -958,7 +957,7 @@ Radio frequency was operating basically at 160 megahertz, but it was modulated. 
 All right, you're ahead of me a little bit. 160 megahertz. That's typically where the police and the fire departments are very close to where they operate
 
 [01:10:47] Al Bielek:  
-today.
+Today.
 
 [01:10:48] Art Bell:  
 Today, that's right.
@@ -976,7 +975,7 @@ That was a cutting edge of technology.
 Absolutely,
 
 [01:10:55] Al Bielek:  
-frequency the radar systems operated at in those days.
+Frequency the radar systems operated at in those days.
 
 [01:10:58] Art Bell:  
 All right, I think that's right. As a matter of fact, it's right. And then they moved up into the 400 megahertz.
@@ -1002,7 +1001,7 @@ That's right.
 Wow,
 
 [01:11:54] Al Bielek:  
-that is not for the initial test in 1940, but for what was designed for the Eldridge.
+That is not for the initial test in 1940, but for what was designed for the Eldridge.
 
 [01:11:58] Art Bell:  
 That's a lot of power.
@@ -1011,7 +1010,7 @@ That's a lot of power.
 That's a lot of power, and you had four coils on the deck of the ship, which were specially designed Tesla coils, designed by Tesla, primary only, which was a conical shape. It was narrow at the top and much broader at the base.
 
 [01:12:13] Art Bell:  
-huh.
+Huh.
 
 [01:12:13] Al Bielek:  
 It was hollow copper tubing, water cooled, as about an inch and a half in diameter, and it was pumped from both direct connected to the generators, which were below deck. There were two major major generators, 75 kVA each, and there were four outputs, two from each generator. They had to be very carefully phased also to produce a rotating magnetic field within the
@@ -1020,7 +1019,7 @@ It was hollow copper tubing, water cooled, as about an inch and a half in diamet
 All right,
 
 [01:12:37] Al Bielek:  
-electric field.
+Electric field.
 
 [01:12:38] Art Bell:  
 All right, so. All right, so these were producing the magnetic element.
@@ -1040,7 +1039,7 @@ The mathematics of this is still buried and classified, and I do not, at this po
 I understand. I guess what I want to understand now is, so you've got four devices creating a magnetic field,
 
 [01:13:32] Al Bielek:  
-right?
+Right?
 
 [01:13:33] Art Bell:  
 And you've got four antenna creating an RF field at 160 megahertz, and all of this somehow interacting. Was the were the magnetic fields also in rotation, or were they constant?
@@ -1094,7 +1093,7 @@ So in September 1939, we both enlisted in the Navy in Church Street, New York. W
 Yes,
 
 [01:17:32] Al Bielek:  
-we didn't know where we were going to go or what was going to happen until after we had been completed. The work there had been completed. We were assigned to the Institute of Advanced Study in January 1940.
+We didn't know where we were going to go or what was going to happen until after we had been completed. The work there had been completed. We were assigned to the Institute of Advanced Study in January 1940.
 
 [01:17:43] Art Bell:  
 What were you actually going to be in the Navy, Al, or what did you think you were going to do in the Navy? How about that?
@@ -1114,7 +1113,7 @@ All right.
 We joined the institute in 1940, and we were brash young guys, thought we knew all about physics. Then we find out when we go to the institute where they're working on the cutting edge of projects, which you never heard of in school. Mathematics we never heard of, von Neumann's special mathematics and other things, including unified field theory. We suddenly found out we didn't really know much of anything,
 
 [01:19:47] Al Bielek:  
-and we were brought up to speed. And this was prior to the Brooklyn Navy Yard test. We found out what they were doing and what they were attempting to do. And von Neumann himself instructed us. We met, of course, occasionally Tesla, who was working on other projects in his own labs and was there part time at the institute.
+And we were brought up to speed. And this was prior to the Brooklyn Navy Yard test. We found out what they were doing and what they were attempting to do. And von Neumann himself instructed us. We met, of course, occasionally Tesla, who was working on other projects in his own labs and was there part time at the institute.
 
 In any case, came the test in 1940 at the Brooklyn Navy Yard, fully successful. The Navy classifies the project, calls it Project Rainbow. We all had to get clearances, and then we found ourselves shuttling between the institute and the Brooklyn, I'm sorry, the Philadelphia Navy Yard, where they set up offices in one of the buildings overlooking the harbor, for all the classified projects, including this one.
 
@@ -1148,7 +1147,7 @@ That's right.
 All right. Well, thanks for joining us at this weird hour. That was really nice of you. All right, we're up to the point of actually telling what happened, I guess. So,
 
 [01:24:01] Al Bielek:  
-right.
+Right.
 
 [01:24:01] Art Bell:  
 What did happen?
@@ -1248,7 +1247,7 @@ Now we've got about three minutes before the break at the bottom of the hour. Go
 Okay. With the continuing work on this, as we learned when we mentioned particularly about Tesla's name to von Neumann, he became very irate. But von Neumann himself became convinced in a short period of time that there was a potential for problems on the human element. He decided to up the power. First of all, it was a pulsed approach, ten percent duty cycle,
 
 [01:33:30] Al Bielek:  
-and he decided to up the power. The transmitters, which RF transmitters, which had been half a megawatt output, he upped the boosters to two megawatts each.
+And he decided to up the power. The transmitters, which RF transmitters, which had been half a megawatt output, he upped the boosters to two megawatts each.
 
 [01:33:39] Art Bell:  
 Holy mackerel! He quadrupled it.
@@ -1313,7 +1312,7 @@ Right.
 The ship, however, was still there in the harbor. But what they found in the process of the observation was that the waterline, which would show where the ship should be, was much larger than the ship, and there was an apparent hole in the in the bay, much larger than the ship itself, and they couldn't see the bottom of it through binoculars from the observing personnel on the carrier,
 
 [01:39:45] Art Bell:  
-a hole in the bay.
+A hole in the bay.
 
 [01:39:47] Al Bielek:  
 Yeah, in other words, a very large waterline with nothing there.
@@ -1330,7 +1329,7 @@ At that point, we found out that those personnel who were on deck were very seve
 All right, these were the personnel on deck, but not necessarily those who were inside. Those
 
 [01:40:35] Al Bielek:  
-that is correct. Those below deck were not affected. Duncan and I, being behind steel, were not affected. Steel is an excellent shield against both magnetic fields as well as RF.
+That is correct. Those below deck were not affected. Duncan and I, being behind steel, were not affected. Steel is an excellent shield against both magnetic fields as well as RF.
 
 [01:40:44] Art Bell:  
 Right. Well, so where were you exactly when the test first test occurred?
@@ -1410,7 +1409,7 @@ Oh, very good.
 Oh
 
 [01:47:25] Al Bielek:  
-yes, that's a good tube at that time. Any case, the banks started wavering. Then we started to get electrical arcing internally in the control room. Now there was no high voltage equipment in the control room, and yet we were having the equivalent of a hundred thousand volt plus arcovers. And it got worse.
+Yes, that's a good tube at that time. Any case, the banks started wavering. Then we started to get electrical arcing internally in the control room. Now there was no high voltage equipment in the control room, and yet we were having the equivalent of a hundred thousand volt plus arcovers. And it got worse.
 
 So we couldn't raise no one on the radio. Seemed to be working, but there was no response. We then had a transmitter linked directly to the transmitter, as well as a receiver in the control room.
 
@@ -1426,10 +1425,7 @@ So at that point, with everything getting worse in the control, we decided to ge
 I can understand that,
 
 [01:48:27] Al Bielek:  
-but we never hit the water. We fell and fell and fell like we were falling through a tunnel for what subjectively seemed like about a minute, and then we found ourselves landing on dry ground at night in what was obviously a military base of some kind, because there's a chain-link fence of a military design directly to our rear. Suddenly, there was a bright light overhead-a searchlight beaming down. As we found out later from a helicopter, but in ' 43, who knew much about helicopters? They were experimental
-
-[01:48:58] Al Bielek:  
-at that point.
+But we never hit the water. We fell and fell and fell like we were falling through a tunnel for what subjectively seemed like about a minute, and then we found ourselves landing on dry ground at night in what was obviously a military base of some kind, because there's a chain-link fence of a military design directly to our rear. Suddenly, there was a bright light overhead-a searchlight beaming down. As we found out later from a helicopter, but in ' 43, who knew much about helicopters? They were experimental at that point.
 
 And suddenly, out of nowhere, comes a number of MPs. They grab us and they take us to a building on this base. We go inside and we go in an elevator. We go down several levels, and the door opens. And we see a lot of military personnel running around, and then an elderly civilian with white hair approaches us. And says, " Gentlemen, I've been waiting for you. I'm Dr. John von Neumann."
 
@@ -1442,10 +1438,10 @@ So he was expecting you.
 He was definitely expecting us. So we stayed there about 12 hours, and after watching TV for several hours and seeing ads for flight to Hawaii in our 747 jet, we either sit there with our mouths agape,
 
 [01:50:10] Art Bell:  
-yeah,
+Yeah,
 
 [01:50:11] Al Bielek:  
-and look at shots of the freeway traffic and freeways and man on the moon references and the Cold War. We suddenly realized something was terribly wrong, or maybe the man is right.
+And look at shots of the freeway traffic and freeways and man on the moon references and the Cold War. We suddenly realized something was terribly wrong, or maybe the man is right.
 
 We were there about twelve hours, and von Neumann sprung it on us and told us what had happened. He said, " This project in 1983, the Phoenix Project, has locked up through time with the experiment with the Eldridge in ' 43." And I said, " The ship disappeared. It's in hyperspace. We can't control that ship from here, but the generators have to be shut off." He says, " We have created a bubble in hyperspace which is growing, and we don't know how big it'll grow or what will happen if it isn't stopped." Well, we spent about twelve hours there at Montauk, and von Neumann springs this one on us about the ship being in a hyperspace bubble. The power is fed to keep that bubble going and growing from the ship itself. He says we cannot control the equipment on the Eldridge from here. We have to send you back to shut off the equipment, as we had told them we couldn't. I said you will have to shut it off any way you can, smash it, destroy it, whatever. So we looked at him and says, " No, just how are we going to get back there?" He says, " That is no problem for us." He says, " Here in this project, we have solved the problems of space and time. We can send you anywhere as we want at any time we want, and we will send you back to the decks of the Eldridge. And it's up to you from that point on."
 
@@ -1496,7 +1492,7 @@ Both directly. At that time, there were four who died. There were two others who
 How do you know that they disappeared or disintegrated? Rather, why is
 
 [01:54:33] Al Bielek:  
-the stories were they were seen to disappear? And of course, there was a shortage of the complement when they did a nose count, so to speak. Later, there were several missing.
+The stories were they were seen to disappear? And of course, there was a shortage of the complement when they did a nose count, so to speak. Later, there were several missing.
 
 [01:54:42] Art Bell:  
 I understand that, but why wouldn't you presume the possibility that they too moved into a different time and just did not get back?
@@ -1563,7 +1559,7 @@ All right, and how would they con? How would they contact you, Al?
 They would have to contact me through my post office box here in the Atlanta area. It's actually in Marietta, and I'll have to get that number out. And
 
 [02:00:13] Art Bell:  
-all right, during why don't you do that during one of the next breaks?
+All right, during why don't you do that during one of the next breaks?
 
 [02:00:16] Al Bielek:  
 Will do.
@@ -1577,7 +1573,7 @@ Right. So in late October, late at night, they decided it was set. They put the 
 It was retired in 1946, put into mothballs. 1951, President Truman took the Eldridge and others out of mothballs on a agreement with the Greek Navy, and was transferred to the Greeks. They renamed it the Leon, and as we have found out with research and correspondence, the Leon is still in the Greek Navy to this day.
 
 [02:01:25] Art Bell:  
-huh.
+Huh.
 
 [02:01:26] Al Bielek:  
 And that was the saga of the Eldridge. insofar as I am concerned, I remained in the Navy as a career officer, and for a number of years. A Neumann took me aside and says, " I don't know whether to believe your story or not."
@@ -1587,7 +1583,6 @@ And not very much of a problem. I'm going to build a little time machine here, a
 [02:02:02] Art Bell:  
 I'm sorry.
 
-[02:02:02] Art Bell:  
 This was in 1951.
 
 [02:02:05] Al Bielek:  
@@ -1617,7 +1612,7 @@ You were charged with espionage.
 Yes. I was removed from the family of whom I never saw again, who is the baby son of my wife. And this was as Ed Cameron understand, not as Al Bielek.
 
 [02:03:27] Art Bell:  
-huh.
+Huh.
 
 [02:03:28] Al Bielek:  
 I was taken by train to Washington, D.C. Expected a full court martial. There was none. Charges were canceled. They said we have a new assignment for you. We're sending you out to Fort Hero, Long Island. There is a Navy base out there, and I said, " Okay." I did not know at that point that Fort Hero, an army base containing also a navy base, was the exact location of the Montauk project, the Phoenix project, as we called it. Where in later years it became the main project, which in 1983 pulled us from the ocean.
@@ -1642,7 +1637,7 @@ Well, I can say is do your own research. If you don't believe me, that's your ch
 Age, age regression. You
 
 [02:05:51] Al Bielek:  
-mean psychological research, which led to age regression.
+Mean psychological research, which led to age regression.
 
 [02:05:55] Art Bell:  
 You mean psychological regression?
@@ -1706,7 +1701,7 @@ That was a test was attempted by I understand the Navy itself in 1973, and they 
 Yes,
 
 [02:09:29] Al Bielek:  
-and they did. I understand go back and extinguish the life of that gentleman before he married, but nothing happened to the son in the present era. Present era, speaking of the 70s.
+And they did. I understand go back and extinguish the life of that gentleman before he married, but nothing happened to the son in the present era. Present era, speaking of the 70s.
 
 [02:09:40] Art Bell:  
 Huh?
@@ -2020,7 +2015,7 @@ About the rotating fields on on the on the transmitters, if you was to cross sou
 I know it sounds a little stupid, but
 
 [02:33:02] Art Bell:  
-no, it doesn't. It does not sound stupid. It does not sound stupid. I'll tell you what I'm going to do. We are so woefully short of time here, toward the top of the hour, that I'm going to ask you to. Is it possible for you to hold on, sir?
+No, it doesn't. It does not sound stupid. It does not sound stupid. I'll tell you what I'm going to do. We are so woefully short of time here, toward the top of the hour, that I'm going to ask you to. Is it possible for you to hold on, sir?
 
 [02:33:15] Caller 11 (Charlie):  
 Sure.
@@ -2123,7 +2118,7 @@ That's correct. Yes.
 [02:39:07] Al Bielek:  
 Same thing happens in time. You rip a hole in there. Well, abnormal rupture as it is, you no longer have a smooth flow of time because there is a flow. You have a definite problem.
 
-As many problems were created by that lockup, but one of the things that occurs is after 83, these equations show that it takes 20 years for the disturbances to damp down to the point where they don't have to worry about it. In other words, in year 2003, 12 August, it's it's essentially all over.
+As many problems were created by that lockup, but one of the things that occurs is after 83, these equations show that it takes 20 years for the disturbances to damp down to the point where they don't have to worry about it. In other words, in year 2003, 12 August, it's essentially all over.
 
 For some reason, reasons not known to either Duncan and myself, and I don't know whom if anyone knows the answers. Duncan and I act as human dampers on the time trail, so to speak, to maintain a damping coefficient of some type, so that the whole thing doesn't go off and rupture again.
 
@@ -2161,7 +2156,7 @@ Yes. Well, I got naturally a million of them, but Al, it's good to hear you agai
 Yes,
 
 [02:40:42] Caller 12:  
-and you you also recommend that.
+And you you also recommend that.
 
 [02:40:45] Al Bielek:  
 Yes, it's Dr. John Coleman's book. It's in the third edition now. I don't know if it's released yet, but he's expanded it by about a hundred pages. It still sells for the same price at twenty dollars. But if you want a very thorough and concise rundown of the conspiracy worldwide for a one-world government, a very repressive one-world government, and who is involved and how long this has been going on, he has more source information than anyone I've ever seen. There are others who've talked about this and published on it, but I think he has more information in one book than anything I have ever seen anywhere. I do recommend the book.
@@ -2179,7 +2174,7 @@ Well, I happen to know Dr. Lindemann myself. He's from Santa Barbara.
 Yes,
 
 [02:41:45] Al Bielek:  
-he's been doing a lot of very good work and expose of the conspiracy. He's sort of a latecomer to it, but nevertheless, when I say latecomer, the last five years, he's done a great deal of homework and he has had some excellent material released on this, and he's very heavily into it.
+He's been doing a lot of very good work and expose of the conspiracy. He's sort of a latecomer to it, but nevertheless, when I say latecomer, the last five years, he's done a great deal of homework and he has had some excellent material released on this, and he's very heavily into it.
 
 [02:42:03] Art Bell:  
 Well, I had him on a program called Area 2000, Al. I'm going to have him on again shortly, so on on a program called Dreamland. So oh, yeah, he's fascinating guy.
@@ -2191,7 +2186,7 @@ Right. What was the other part of that question about Dr. Adamski?
 Yes,
 
 [02:42:17] Al Bielek:  
-he has long left the mortal coil, as they say. I met him personally many years ago in 1954 when I was first in California, and he was a mysterious person. He made many claims, including having been on flying saucers, a flying saucer craft, and speaking with Venusians, and all this sort of thing. I don't know how much credence to give to some of his claims, but he wrote a series of books, and he did have what appeared to be considerable amount of knowledge of what was going on, he was one of the mysterious people from the past that I can't give a really concise answer on, other than to say he was at his stand on the foothills of Mount Palomar for many many years, and had a lot of audience and a lot of interest, and I guess that's about the most I can say about him.
+He has long left the mortal coil, as they say. I met him personally many years ago in 1954 when I was first in California, and he was a mysterious person. He made many claims, including having been on flying saucers, a flying saucer craft, and speaking with Venusians, and all this sort of thing. I don't know how much credence to give to some of his claims, but he wrote a series of books, and he did have what appeared to be considerable amount of knowledge of what was going on, he was one of the mysterious people from the past that I can't give a really concise answer on, other than to say he was at his stand on the foothills of Mount Palomar for many many years, and had a lot of audience and a lot of interest, and I guess that's about the most I can say about him.
 
 [02:43:06] Art Bell:  
 All right, that's sufficient. Back to the telephone lines on the first time caller line. You're on the air with Al Bielek. Good morning.
@@ -2245,10 +2240,10 @@ Seattle. All right, go ahead.
 Yes, Al, when you were put through age regression to the age of one,
 
 [02:44:33] Al Bielek:  
-yes,
+Yes,
 
 [02:44:33] Caller 14:  
-how old were you as the adult Edward Cameron, and what year was that?
+How old were you as the adult Edward Cameron, and what year was that?
 
 [02:44:38] Art Bell:  
 Okay. How old were you as the adult Cameron, and what year was that, Al?
@@ -2355,7 +2350,7 @@ Okay.
 So the number of people Al who can tell this story are dwindling,
 
 [02:48:00] Al Bielek:  
-dwindling rapidly.
+Dwindling rapidly.
 
 [02:48:03] Art Bell:  
 Well, then I'm very honored that you've told it to us on the first-time caller line. You're on the air with Al Bielek. Good morning.
@@ -2382,7 +2377,7 @@ Yes.
 My question for you is simply this: In 1947, if you were aged regressed to the age of one and sent to 1916 to live your life over again as Al Bielek,
 
 [02:48:24] Al Bielek:  
-no, I was sent to 1927.
+No, I was sent to 1927.
 
 [02:48:26] Caller 17:  
 Oh, 1927. Excuse me. Well, my question was in the 40s when you were in the Navy.
@@ -2400,7 +2395,7 @@ That's quite true.
 How can the same person exist as two people at the same time?
 
 [02:48:45] Al Bielek:  
-because I was separated in space as well as in the time period. I actually did live parallel for 20 years from 1927 to 47. One is Ed Cameron and the other is Al Bielek, and I'm sure there was somebody in the government who made sure that the two didn't cross. As I, as Al Bielek, knew nothing about Edward Cameron until 1988, and even though I was in the Navy during the same period, part of the same period as Al Bielek, only 45 and 46, and was in electronics, I knew nothing of the other project that was ongoing until the late 43.
+Because I was separated in space as well as in the time period. I actually did live parallel for 20 years from 1927 to 47. One is Ed Cameron and the other is Al Bielek, and I'm sure there was somebody in the government who made sure that the two didn't cross. As I, as Al Bielek, knew nothing about Edward Cameron until 1988, and even though I was in the Navy during the same period, part of the same period as Al Bielek, only 45 and 46, and was in electronics, I knew nothing of the other project that was ongoing until the late 43.
 
 [02:49:22] Art Bell:  
 So the answer is there was some consecutive time trotting around on Earth, caller.
@@ -2409,7 +2404,7 @@ So the answer is there was some consecutive time trotting around on Earth, calle
 That's right, 20 years of it,
 
 [02:49:29] Caller 17:  
-and that would not cause no ripples in time, as you intended.
+And that would not cause no ripples in time, as you intended.
 
 [02:49:32] Al Bielek:  
 It would not cause any ripples if you did not meet. And being as I was not, would not have. I had met. Would not be Al Bielek meeting Al Bielek. Would be Al Bielek meeting Ed Cameron. I would question whether there would be a serious problem. Theory of time says you don't. You avoid assiduously meeting yourself in a time loop because it could cause great disturbances.
@@ -2421,7 +2416,7 @@ On the wild card line, you're on the air with Al Bielek.
 Mr. Bill,
 
 [02:50:00] Art Bell:  
-right now, get in.
+Right now, get in.
 
 [02:50:00] Caller 18:  
 Yes. Yeah, I am. To be honest and respectful, I am a skeptic. I'm a reasonable skeptic. I would like to know how. And I did miss the first two hours, so forgive me, but I would like to know how it was possible, in your view, that 40s technology using electromagnetics could cause invisibility, given the structure of matter, where such a thing. How did electromagnetism?
@@ -2491,10 +2486,7 @@ Yes, they're all over the nation. They're under army control, but there's also a
 Actually, actually, I think Al, it's a multi-jurisdictional force.
 
 [02:53:18] Al Bielek:  
-Right,
-
-[02:53:18] Al Bielek:  
-and they can include foreign military personnel. They all wear the same uniform without any ID name badges. There's no identification numbers on the black helicopter, so they can't trace where they came from.
+Right, and they can include foreign military personnel. They all wear the same uniform without any ID name badges. There's no identification numbers on the black helicopter, so they can't trace where they came from.
 
 [02:53:30] Art Bell:  
 All right, hold that thought, Al. We'll be back to you in a moment. Bottom of the hour. Last segment coming up from the High Desert. You're listening to the CBC Radio Network.
@@ -2619,13 +2611,10 @@ Okay. So far as the Bielek family was concerned, I don't know fully just how it 
 
 Since I was the only child, this means there was a memory in my legal mother's mind of another child who had died, which says I was an adopted replacement, and then everybody concerned was brainwashed and forgetting about it, except before she died, she started to remember. That is probably the way it was done, is all I can say on that.
 
-As Ed Cameron, I was 30, almost 31. I was born in 27, according to the birth certificate, which means I would be 67 at the end of this month. But had I lived as Ed Cameron on through in a linear fashion, today I would be, as Ed Cameron, I would be 77, going into 78,
-
-[03:02:05] Al Bielek:  
-and the two lifetimes in series says I would be someways around 97, if you put them on end to end.
+As Ed Cameron, I was 30, almost 31. I was born in 27, according to the birth certificate, which means I would be 67 at the end of this month. But had I lived as Ed Cameron on through in a linear fashion, today I would be, as Ed Cameron, I would be 77, going into 78, and the two lifetimes in series says I would be someways around 97, if you put them on end to end.
 
 [03:02:16] Art Bell:  
-a matter of fact, how old are you?
+A matter of fact, how old are you?
 
 [03:02:19] Al Bielek:  
 According to a birth certificate, I am sixty-six, almost sixty-seven.
@@ -2695,7 +2684,7 @@ Hi, I'm calling from California.
 All right,
 
 [03:05:48] Caller 24:  
-and I would like for Mr. Bielek to explain what he means by he by the date of August 12, 1983.
+And I would like for Mr. Bielek to explain what he means by he by the date of August 12, 1983.
 
 [03:05:58] Art Bell:  
 All right, thank you.

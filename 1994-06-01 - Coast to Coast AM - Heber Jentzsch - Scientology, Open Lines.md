@@ -39,7 +39,7 @@ Yes, I mean you know it comes from the religion comes from the word religare to 
 In fact, on October the first in nineteen ninety three, the Church of Scientology has got full recognition by the Internal Revenue Service for all of its churches and its various public organizations, charitable organizations, recognizing that they were established and are established for religious and charitable purposes. Further, that ended a forty year war that we had had with the Internal Revenue Service. But in doing so,
 
 [00:04:22] Art Bell:  
-why did you have that war, Reverend? I mean, what was the contention of the IRS?
+Why did you have that war, Reverend? I mean, what was the contention of the IRS?
 
 [00:04:26] Heber Jentzsch:  
 Well, it was interesting. We had gotten into a long-term battle based on the fact that in 1950, 21 days after Mr. Hubbard wrote the book " Dianetics: Modern Science of Mental Health," the American Money Association, better known probably as the American Medical Association, along with the American Psychiatric Association, got together and issued papers and letters to each other at first, saying, " I don't know what this is, but we don't like it. Let's get rid of it."
@@ -56,7 +56,7 @@ Sure, and you know, it shows the power of the mind. And of course, when Dianetic
 Sure,
 
 [00:05:54] Heber Jentzsch:  
-it's a way of recording it. But then there's the other side of the mind, which is called the reactive mind, and that mind deals with moments of pain or unconsciousness or threat or loss and that sort of thing. And that mind is just below one's consciousness, but it can affect an individual because things are said.
+It's a way of recording it. But then there's the other side of the mind, which is called the reactive mind, and that mind deals with moments of pain or unconsciousness or threat or loss and that sort of thing. And that mind is just below one's consciousness, but it can affect an individual because things are said.
 
 And it's interesting, Mr. Hubbard brought this out in 1950, but at that time he was way ahead of his time. And he said, " Look, when people talk around an unconscious person, it can affect them." I've seen a lot of press in the last five six years saying that doctors are saying they should be quiet in the operating room because things that are said affect the person adversely.
 
@@ -124,7 +124,7 @@ No, it's funny you mentioned that. I guess not. You know, it's just we're we're 
 Okay,
 
 [00:14:03] Heber Jentzsch:  
-but it's not something where you know there's some sort of. I mean, I'm very direct. It's not a divine appointment or something like that. No.
+But it's not something where you know there's some sort of. I mean, I'm very direct. It's not a divine appointment or something like that. No.
 
 [00:14:11] Art Bell:  
 All right. Nevertheless, you are a reverend.
@@ -159,7 +159,7 @@ All right, I'm familiar with some forms of Buddhism, and there is a fairly radic
 I've heard of Soka Gakkai and Nichiren Shoshu. I'm not terribly familiar with with their teachings, but when you say radical,
 
 [00:17:48] Art Bell:  
-radical from a Buddhist, mainline Buddhist perspective, and so I'm sure you're sensitive to that word, radical. Do people regard you as radical? As a matter of fact, how do the traditional religions in America respond. Do they regard Scientology as a threat, an evil, or how do they regard it?
+Radical from a Buddhist, mainline Buddhist perspective, and so I'm sure you're sensitive to that word, radical. Do people regard you as radical? As a matter of fact, how do the traditional religions in America respond. Do they regard Scientology as a threat, an evil, or how do they regard it?
 
 [00:18:06] Heber Jentzsch:  
 No, I think that you know that's changed quite a bit. I think there was a bit of controversy back. Certainly, there was controversy back in the '60s and '70s, and but over the last five or seven years, it's changed quite a bit. As a matter of fact, Church Scientology was quite involved with 63 other organizations, all the mainline religions, in the Religious Freedom Restoration Act. That was the famous Smith case that occurred up there in the Pacific Northwest, where essentially the Supreme Court ruled that the First Amendment and religion was not an inalienable right, but a privilege granted by the state. So we worked along side by side with Catholics, with Mormons, with Baptists, with the Protestants, with Jewish faith. I mean, it was an incredible gathering together of all religions, and Scientology was very much involved in that. In fact, I had the opportunity to go back there and to speak when Clinton signed that into law, and we were called by the White House and invited to the White House. I think that's over, and I think the recognition of the Church of Scientology by the Internal Revenue Service.
@@ -257,7 +257,7 @@ That's right.
 I think that's insane. I think that the problem is that look at how many thousands of deaths are created by alcoholism in America, and for them to say, " Well, let's just give people drugs now and go full blast with that. What they're saying is, so let's kill a few thousand more. What the heck? You know, it works with alcohol. Well, the main add another piece to that devastation,
 
 [00:30:53] Art Bell:  
-right? Right, but the main argument appears to be our jails are full. We now have just short of one million people in jail in America. About sixty percent of them are in there on drug-related offenses. America, Reverend, is falling apart.
+Right? Right, but the main argument appears to be our jails are full. We now have just short of one million people in jail in America. About sixty percent of them are in there on drug-related offenses. America, Reverend, is falling apart.
 
 [00:31:08] Heber Jentzsch:  
 It's a very good point you bring up, Art. There are seven hundred and fifty thousand prisoners in America. By the way, the highest per capita of any place in the world. We put more people in prison than anyone else.
@@ -284,7 +284,7 @@ Yeah, there's a much larger picture which you bring up here, and it's an importa
 Correct
 
 [00:33:44] Heber Jentzsch:  
-that they were recipients of heavy fallout, and for them to say now that well, we just didn't know what it was doing, we were trying to find out, is absolutely insane. You know, I have to characterize it almost humorously, but it's just insane because reading documents from 1946, top secret, they knew what they were doing. They knew that it would create problems. They knew that. I mean, I was trained in the army in handling nuclear casualties, so I know the extent of what it can do to an individual.
+That they were recipients of heavy fallout, and for them to say now that well, we just didn't know what it was doing, we were trying to find out, is absolutely insane. You know, I have to characterize it almost humorously, but it's just insane because reading documents from 1946, top secret, they knew what they were doing. They knew that it would create problems. They knew that. I mean, I was trained in the army in handling nuclear casualties, so I know the extent of what it can do to an individual.
 
 [00:34:15] Art Bell:  
 Yes, I was given similar training in the Air Force. I was a medic, so I know what you went through.
@@ -360,7 +360,7 @@ Yeah, what they did in San Francisco, and they did it in some other places, was 
 
 Then you go to the other coast, and there in Georgia, for example, they were releasing hundreds of millions of mosquitoes, and they selected an area where it was a black or African American housing area, which hit these folks. And then when we exposed that information, went back and folks wrote in and told us about a number of diseases that had happened, stillborn babies which had occurred because of that. It just went on and on and on.
 
-Well, the point simply being that it was in Savannah, for example. You know, these people were talking about mysterious diseases, deaths from unknown causes in the neighborhood, and so on, and unknown diseases. Infants died. 24 years later, people are having heart trouble caused by mosquito-induced problems. They didn't tell these people what they're doing. They didn't tell them they're releasing it. Again, here's the government experimenting on the public. It's it's macabre.
+Well, the point simply being that it was in Savannah, for example. You know, these people were talking about mysterious diseases, deaths from unknown causes in the neighborhood, and so on, and unknown diseases. Infants died. 24 years later, people are having heart trouble caused by mosquito-induced problems. They didn't tell these people what they're doing. They didn't tell them they're releasing it. Again, here's the government experimenting on the public. It's macabre.
 
 [00:43:43] Art Bell:  
 And I take it that Scientology is able to address a lot of the ills that have been perpetrated in those ways.
@@ -381,10 +381,10 @@ You can make book on that one. Well, hi everybody. Good evening. Good morning. A
 Yes, sir, I am, Art. I remember you were just closing off with your concern about potential biologics in the
 
 [00:46:12] Art Bell:  
-well, the Gulf War
+Well, the Gulf War
 
 [00:46:13] Heber Jentzsch:  
-storm.
+Storm.
 
 [00:46:13] Art Bell:  
 Yes,
@@ -617,7 +617,7 @@ But the project we have in Compton is certainly much larger than that. We, as I 
 
 What Mr. Hubbard discovered was that there were barriers to study. A person has basic phenomena that he runs into when he doesn't know how to study.
 
-The second point that he brought out was my concern: is that psychiatrists have started pushing, well, have over a number of years, drug solutions to kids who really just have a study problem, and giving them Ritalin in the schools, which has tremendous side effects. Ritalin is a class two drug. I'm opposed to it. Scientologists are opposed to it. A lot of parents are opposed to it. It's it's extremely destructive.
+The second point that he brought out was my concern: is that psychiatrists have started pushing, well, have over a number of years, drug solutions to kids who really just have a study problem, and giving them Ritalin in the schools, which has tremendous side effects. Ritalin is a class two drug. I'm opposed to it. Scientologists are opposed to it. A lot of parents are opposed to it. It's extremely destructive.
 
 So there are solutions to study. Again, as I say, we've also have that program going in Washington D.C. It's going in being put into Philadelphia, up in Northern California, two and a half million people have done the program over the last 14 years in South Africa, and those study technologies are now being implemented in different parts all around the world.
 
@@ -656,10 +656,10 @@ All right. On the wild card line, do the wild thing at 702-727-1295.
 Talking about a cancer or AIDS and a biological warfare and
 
 [01:09:18] Art Bell:  
-that's correct. Yes,
+That's correct. Yes,
 
 [01:09:19] Caller 8:  
-and things of that nature. I was wondering, had he done any research into a possible solution for those type of problems?
+And things of that nature. I was wondering, had he done any research into a possible solution for those type of problems?
 
 [01:09:26] Art Bell:  
 All right. Hi.
@@ -697,7 +697,7 @@ Told you about the Doomsday conspiracy book. Well, hey, Reverend.
 Yeah.
 
 [01:10:46] Caller 9 (Sean):  
-you guys are crooks.
+You guys are crooks.
 
 [01:10:47] Heber Jentzsch:  
 What's that?
@@ -756,7 +756,7 @@ Yes. Reverend, I have a question for you, and it's about regarding your founder,
 Well, I'm glad you brought that up because that case is a case that you know it's interesting. People who have said some negative things about Scientology over the years have sort of said that that was the situation. It's interesting. The guy who said that was not L. Ron Hubbard, but it was a science fiction writer. And
 
 [01:14:46] Caller 10 (Clint):  
-which is L. Ron Hubbard?
+Which is L. Ron Hubbard?
 
 [01:14:48] Heber Jentzsch:  
 No, no, not him. It was either
@@ -818,7 +818,7 @@ Okay, and the second question I had then: If do you point to him as as one of th
 Well, it's interesting when you say ascended masters and prophets and great teachers. You just covered three other religions,
 
 [01:17:42] Caller 11 (Denise):  
-right? Exactly. Yeah, I kind of did.
+Right? Exactly. Yeah, I kind of did.
 
 [01:17:47] Heber Jentzsch:  
 But that was good.
@@ -874,7 +874,7 @@ That's just individual copies. It doesn't take into consideration the number of 
 I will say this: Scientology has a very tenacious mailing department, because I had a very good friend who was a Scientologist, and he did me the perhaps dubious favor of putting me on a list. And I think that I received probably a hundred and fifty or two hundred dollars worth of literature over the over several years from Scientology. They were doggedly just about every week, two or three times, I would receive something.
 
 [01:22:14] Heber Jentzsch:  
-Well, you know, it's it's interesting because I had heard about Scientology back in 1960 when I was in the service in Fort Meade, Maryland, out near Washington, D.C. And I had started reading a little bit about it at that time, and I said, Well, look, can you, you know, can you put me on a mailing list? So they put me on a mailing list, and but while I was really interested in it over the years, and I would every time I moved, I would write to the church out there and say I've moved. Please send forward this information, and they did it for several years.
+Well, you know, it's interesting because I had heard about Scientology back in 1960 when I was in the service in Fort Meade, Maryland, out near Washington, D.C. And I had started reading a little bit about it at that time, and I said, Well, look, can you, you know, can you put me on a mailing list? So they put me on a mailing list, and but while I was really interested in it over the years, and I would every time I moved, I would write to the church out there and say I've moved. Please send forward this information, and they did it for several years.
 
 And as a result of that, I came into Scientology after I'd looked at so many other things. So I was, I was. I'm one of the guys who's really happy that they kept me on a mailing list.
 
@@ -942,7 +942,7 @@ My pleasure.
 Take care, sir. The Reverend Jentzsch, who is the the president of the Church of Scientology. Open Talk Radio, just ahead. This is CBC.
 
 [01:27:57] Ross Mitchell:  
-the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
+The Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:28:18] Art Bell:  
 It certainly is. Good morning, everybody. If you missed the last two hours, you missed a very good interview with the Reverend Jentzsch, Heber Jentzsch, who is the president of the Church of Scientology, very controversial, but a very good interview, wide ranging, and was very enjoyable to do. And we will have him back.
@@ -1117,7 +1117,7 @@ Oh, I'm still out here in Oregon.
 Oregon. What's on your mind, Martin?
 
 [01:49:35] Caller 16 (Martin):  
-actually, I wanted to address a couple of important points here. This thing about the congressman.
+Actually, I wanted to address a couple of important points here. This thing about the congressman.
 
 [01:49:44] Art Bell:  
 Yes, Rostenkowski. What about him?
@@ -1143,7 +1143,7 @@ Well, I just think that they should have a statute of limitations. The other poi
 Oh,
 
 [01:51:04] Caller 16 (Martin):  
-apparently the White House responded. They read my last note.
+Apparently the White House responded. They read my last note.
 
 [01:51:09] Art Bell:  
 Yes.
@@ -1158,7 +1158,7 @@ I recall that.
 The single megaton is ten times more destructive than the atom bomb. Our common medium-sized missile carries ten megatons, or a hundred times the destructive power of Hiroshima. Before we start getting into kilotons,
 
 [01:51:42] Art Bell:  
-right?
+Right?
 
 [01:51:42] Caller 16 (Martin):  
 Now, what the Koreans are probably developed is an atom bomb.
@@ -1176,7 +1176,7 @@ What is your point?
 The point is, if we allow the Koreans, they have a million soldiers, to develop one and get a missile, they'll probably fire it. I don't know whether they would just fire it into South Korea or they would fire it a little farther. Once that blows,
 
 [01:52:26] Caller 16 (Martin):  
-of course, the whole North Korean force will start to move into South Korea.
+Of course, the whole North Korean force will start to move into South Korea.
 
 [01:52:32] Art Bell:  
 All right, sir, we've got to hold it there. Thank you. Yes, I know the way it may go. We all know what the risk is. Glad I'm not living in Seoul. I'll say that much, because that would certainly be the target. They'd certainly fire at Seoul. Boy, that would be an important Patriot shot, wouldn't it? Here she comes. Yes, sir. Fire the whole battery on the toll-free line. You're on the air.
@@ -1203,7 +1203,7 @@ I tried. I tried to. As a matter of fact, she invited me to. Said she was having
 Yeah.
 
 [01:54:03] Art Bell:  
-her phone didn't exist anymore.
+Her phone didn't exist anymore.
 
 [01:54:07] Caller 17:  
 Oh my goodness.
@@ -1235,7 +1235,7 @@ Hi.
 Hi. I'd like to talk about this business about the Tripartite Commission that's been coming up on your show a little bit.
 
 [01:55:32] Art Bell:  
-what about it?
+What about it?
 
 [01:55:33] Caller 18 (Nathan):  
 Oh, I just like to say, regardless of whether or not there's a, it's a overt out conspiracy. There, there was something interesting written for it by a professor named Samuel Huntington.
@@ -1271,7 +1271,7 @@ Oh yes, uh huh.
 And he's coming up with some pretty good stuff. I hope, you know, you can get some of these people he's interviewing on, like Reed. Great, great interview with him.
 
 [01:57:00] Art Bell:  
-think Harder's over the edge and has been for quite a while.
+Think Harder's over the edge and has been for quite a while.
 
 [01:57:03] Caller 19:  
 You do, huh?
@@ -1315,7 +1315,7 @@ Well, I understand that, but you know, when you've got four, three attempts on a
 [01:58:24] Art Bell:  
 Well, all right, all right. Thank you. I the Clinton body count. Now, what the hell does that mean? You can take anybody, as far as I'm concerned, and establish a body count around them. Anybody, anybody, let's say who would, for example, head a major corporation. I would bet you that you could begin documenting a body count around that person. People who have something to do with that business who have died, people who have committed suicide. There's a lot of suicides in this country,
 
-and I'm not saying there's not something to this whole Clinton story. I'm just not saying there. It's it's automatic that there is, nor have I seen proof that there is. So, I don't know. I'm kind of hesitant about all that sort of stuff, and I guess I'm from Missouri on that one. on the wild card line, you're on the air. Hello.
+and I'm not saying there's not something to this whole Clinton story. I'm just not saying there. It's automatic that there is, nor have I seen proof that there is. So, I don't know. I'm kind of hesitant about all that sort of stuff, and I guess I'm from Missouri on that one. on the wild card line, you're on the air. Hello.
 
 [01:59:18] Caller 20 (Texas Bob):  
 Yeah, Texas Bob, San Jose, California.
@@ -1336,7 +1336,7 @@ We're listening to you tonight on KPW, KEX, and KOH.
 Three, huh? Okay. Yeah,
 
 [01:59:29] Caller 20 (Texas Bob):  
-we start with KPW and KEX and end up with KOH.
+We start with KPW and KEX and end up with KOH.
 
 [01:59:32] Art Bell:  
 All right.
@@ -1405,7 +1405,7 @@ It sure is. Oh, yes.
 You know,
 
 [02:01:46] Art Bell:  
-a lot of money to me.
+A lot of money to me.
 
 [02:01:48] Caller 21 (Vito):  
 Well, yeah, it's a lot of money to me. And you know, it's going to take a long time for the Congress to live this down because this makes all of them look bad.
@@ -1455,7 +1455,7 @@ Oh, we've got one here. It's called the Mizpah up up northern Nevada. Uh huh. Ye
 Well,
 
 [02:03:14] Art Bell:  
-but I mean, what guarantee? This lady told me this ghost was there all the time. She told me it was there when I would call her. It would be sitting there or standing there. I said, " Well, could I see the ghost if I came there?" She asked the ghost. The ghost said, " Why, sure," and so it was like a sure thing.
+But I mean, what guarantee? This lady told me this ghost was there all the time. She told me it was there when I would call her. It would be sitting there or standing there. I said, " Well, could I see the ghost if I came there?" She asked the ghost. The ghost said, " Why, sure," and so it was like a sure thing.
 
 [02:03:30] Caller 22 (Mike):  
 Yeah.
@@ -1464,7 +1464,7 @@ Yeah.
 Now,
 
 [02:03:32] Caller 22 (Mike):  
-then she disappeared on you.
+Then she disappeared on you.
 
 [02:03:33] Art Bell:  
 Well, yeah.
@@ -1509,7 +1509,7 @@ Oh, there's no single place where 122 people have been murdered.
 Well,
 
 [02:04:13] Art Bell:  
-come on.
+Come on.
 
 [02:04:13] Caller 22 (Mike):  
 It's been in existence for about 150 years, and it was a, one of the nicer hotels back in the days of the old west, and a lot of people stayed there. And it's kind of like in Tombstone, Arizona. They have bullet holes preserved, you know.
@@ -1530,7 +1530,7 @@ You should go. You'd enjoy it, and it's great food too.
 All right,
 
 [02:04:46] Caller 22 (Mike):  
-get out of the desert, see the mountains.
+Get out of the desert, see the mountains.
 
 [02:04:48] Art Bell:  
 All right. Okay. Well, thank you very much for the call. Maybe I'll. You never know. Maybe I'll do that. I mean, the lady in Redlands was just so intriguing because it was such a reliable thing, and then it all, of course, vaporized right before my eyes on a Friday. On the wild card line, you're on the air. Hello.
@@ -1596,7 +1596,7 @@ Exactly.
 Yeah, compared to some of this.
 
 [02:06:42] Caller 23:  
-Last thing I want to thank you about is you got the guts to have no screener, and I really appreciate that. It's it's frustrating to hear mega dittos every time somebody picks up the phone.
+Last thing I want to thank you about is you got the guts to have no screener, and I really appreciate that. It's frustrating to hear mega dittos every time somebody picks up the phone.
 
 [02:06:50] Art Bell:  
 Appreciate your call, sir. You got it. Thank you. That's Las Vegas. Well, look, I just, I don't, I think this is real talk radio. It's as real as it gets, and I think there ought to be any talk host out there worth his salt ought to be good enough to be able to tackle whatever comes along, whatever it is. I mean, you may or may not have knowledge in a certain area, but if you don't screen your calls, there's a certain magic that's there that is the real talk radio.
@@ -1689,7 +1689,7 @@ That's true throughout South America. That's true in much of Europe. That's true
 Well, there's a difference between hate and lack of respect. The United States has no respect because it's two faced. It says one thing and does another, and people see that as being obvious. So I think what I don't have a problem with foreign aid. I think foreign aid should be mandatory, but I think
 
 [02:15:02] Art Bell:  
-mandatory foreign aid.
+Mandatory foreign aid.
 
 [02:15:03] Caller 24 (Charlie):  
 But I think the United States should, if it says something, do it and not be doing the immoral things that it. Because we, you know, people around the world see that we support killer, dangerous individuals. They see that. So we talk out of one side of our mouth and do something else.
@@ -1732,7 +1732,6 @@ All right. Good.
 [02:16:53] Caller 25 (Jeremiah):  
 First, I'd like to clarify the statement I made about hell and abortion and all that.
 
-[02:16:57] Caller 25 (Jeremiah):  
 Just disregard that. Okay.
 
 [02:16:58] Art Bell:  
@@ -1760,7 +1759,7 @@ Well, all right. Now you're a good president. You sound just like Bill Clinton. 
 Well, I mean,
 
 [02:17:22] Art Bell:  
-what is it that's a matter with my foreign policy?
+What is it that's a matter with my foreign policy?
 
 [02:17:25] Caller 25 (Jeremiah):  
 Well, you haven't brought up something for me to.
@@ -1787,7 +1786,7 @@ He's like he's he acts on emotions and not logic, typical of liberals.
 It is
 
 [02:18:15] Caller 25 (Jeremiah):  
-on Haiti.
+On Haiti.
 
 [02:18:15] Art Bell:  
 Yes, Haiti.
@@ -2074,7 +2073,7 @@ Because we would have this for over twenty-two years.
 Well,
 
 [02:30:12] Caller 29:  
-now all of a sudden they're jerking us around. This is unbelievable.
+Now all of a sudden they're jerking us around. This is unbelievable.
 
 [02:30:17] Art Bell:  
 It is weird. Well, I don't know what to say about it.
@@ -2143,7 +2142,7 @@ Okay.
 Am I to understand that you are anti-abortion?
 
 [02:31:19] Art Bell:  
-yes, you understand correctly. I am anti-abortion.
+Yes, you understand correctly. I am anti-abortion.
 
 [02:31:23] Caller 30 (Steve):  
 Okay. Now, do you actually understand what the abortion issue really is?
@@ -2152,7 +2151,7 @@ Okay. Now, do you actually understand what the abortion issue really is?
 Well,
 
 [02:31:28] Unknown Speaker 1:  
-not.
+Not.
 
 [02:31:30] Art Bell:  
 Well, if not, I'm sure you're going to help me to understand.
@@ -2285,7 +2284,7 @@ You're kidding.
 They didn't make a big deal about it, and the kid's doing okay. But it was a kid with chicken pox, and it was eating on his flesh on his leg, and they caught it and sewed it up, and they showed him running around and talking. And
 
 [02:37:09] Art Bell:  
-oh, brother! I yeah, but that I didn't want to hear that.
+Oh, brother! I yeah, but that I didn't want to hear that.
 
 [02:37:12] Caller 32 (Bill):  
 Neither did I.
@@ -2335,7 +2334,7 @@ They're beautiful. I got two Dreamland and two Kingdom of Nye.
 Oh, you did,
 
 [02:38:20] Caller 32 (Bill):  
-and they got them to me, and like I say, less than a week.
+And they got them to me, and like I say, less than a week.
 
 [02:38:24] Art Bell:  
 Well, I'll tell you, they're hot stuff.
@@ -2398,13 +2397,13 @@ Well, right now it's kind of wet, but comfortable.
 Wet but comfortable. All right,
 
 [02:39:46] Caller 33 (Will):  
-and I hope we get a lot more rain. Such a dry winter, I'm worried about forest fires.
+And I hope we get a lot more rain. Such a dry winter, I'm worried about forest fires.
 
 [02:39:50] Art Bell:  
 Oh yes,
 
 [02:39:52] Caller 33 (Will):  
-but what I was calling about-had you heard that they possibly have the fellow that killed Joe Vogler?
+But what I was calling about-had you heard that they possibly have the fellow that killed Joe Vogler?
 
 [02:39:58] Art Bell:  
 Ah no, no, no. As a matter of fact, not at all. Has somebody been arrested?
@@ -2434,7 +2433,7 @@ Just barely caught it.
 Okay. Well, it's
 
 [02:41:01] Caller 33 (Will):  
-about a kid with chickenpox, but I didn't catch where it was.
+About a kid with chickenpox, but I didn't catch where it was.
 
 [02:41:04] Art Bell:  
 It was in Seattle allegedly, and the kid had it. I guess eating away. I think he said at his leg, but they performed surgery and stopped it.
@@ -2503,19 +2502,19 @@ Well, he's a communist, but he broke up. He broke up the communist party because
 Yeah, well, now he's got an office in the Presidio. You know,
 
 [02:43:27] Caller 34 (Bob):  
-that's even better.
+That's even better.
 
 [02:43:28] Art Bell:  
 Yeah, that's
 
 [02:43:29] Caller 34 (Bob):  
-he can watch San Francisco every day.
+He can watch San Francisco every day.
 
 [02:43:31] Art Bell:  
 Yeah,
 
 [02:43:32] Caller 34 (Bob):  
-that would make anyone abandon communism.
+That would make anyone abandon communism.
 
 [02:43:35] Art Bell:  
 I see.
@@ -2563,7 +2562,7 @@ I think Bill's doing fine. And you keep shooting at him. All you fellas keep sho
 Well,
 
 [02:44:41] Caller 34 (Bob):  
-undermining the influence of the White House.
+Undermining the influence of the White House.
 
 [02:44:43] Art Bell:  
 Look, he's not just your president; he's mine too.
@@ -2581,7 +2580,7 @@ Oh, I think so. Yeah, the Pope's going to straighten him out too.
 Who is
 
 [02:44:55] Caller 34 (Bob):  
-the Pope?
+The Pope?
 
 [02:44:55] Art Bell:  
 The Pope. Pope will straighten him out.
@@ -2684,7 +2683,7 @@ I would like to say that I ordered both of your T-shirts.
 Oh, you did,
 
 [02:50:02] Caller 36 (Rita):  
-and they are beautiful. But I do have to tell you some things, and it's kind of comical. I had one of yours, the City of Knights, there, and people would come up and say, " What religion is that?"
+And they are beautiful. But I do have to tell you some things, and it's kind of comical. I had one of yours, the City of Knights, there, and people would come up and say, " What religion is that?"
 
 [02:50:14] Art Bell:  
 What religion?
@@ -2732,7 +2731,7 @@ Well, I think there's going to be a point where all these people, everything is 
 Well, I certainly agree. I, listen. I want to thank you for the call and also the plug for the t-shirts. I
 
 [02:51:54] Caller 36 (Rita):  
-oh yes, if anybody is really thinking of ordering, they are just so beautiful and they're worth every penny you pay.
+Oh yes, if anybody is really thinking of ordering, they are just so beautiful and they're worth every penny you pay.
 
 [02:52:01] Art Bell:  
 Yeah, I'll tell you another secret about those t-shirts. They don't shrink.
@@ -2859,10 +2858,10 @@ Yeah, she's said that of people who have criticized her. So you know, maybe it's
 Well, you know, thinking about gun control and a
 
 [02:56:37] Art Bell:  
-lot of
+Lot of
 
 [02:56:38] Caller 37:  
-other, huh?
+Other, huh?
 
 [02:56:39] Art Bell:  
 I was going to say a lot of people think I work for the government.
@@ -2892,7 +2891,7 @@ Well, sure, and it's the same all the way across Western America. Guns are just 
 Yeah, and then I was out camping a couple weeks ago, and I was in Circle K, and these three guys come in. I was buying something for my camp, and these three guys come in with sidearms right on their hips. And
 
 [02:58:16] Art Bell:  
-sure,
+Sure,
 
 [02:58:16] Caller 37:  
 I didn't think a thing about it. I felt very safe.
@@ -2964,7 +2963,7 @@ Oh my!
 And they're telling people to be very careful. My
 
 [02:59:48] Art Bell:  
-another cluster? Huh?
+Another cluster? Huh?
 
 [02:59:50] Caller 38 (Marie):  
 Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, " No, don't.
@@ -3045,7 +3044,7 @@ And my sister has an apartment in Laramie, but it's in Eugene on a street down b
 Yes,
 
 [03:02:29] Caller 39 (Bronx Prophet):  
-we're running down the street. A helicopter knocks over a bunch of power lines. We can't cross the street. We got to go a mile out of our way. I'm just my backpack. My did I leave it on the bus? Did I leave it in the Greyhound station? Did someone pick it up? Did someone steal it? Did they turn it in? Get back to the Greyhound station. I'm looking for my backpack.
+We're running down the street. A helicopter knocks over a bunch of power lines. We can't cross the street. We got to go a mile out of our way. I'm just my backpack. My did I leave it on the bus? Did I leave it in the Greyhound station? Did someone pick it up? Did someone steal it? Did they turn it in? Get back to the Greyhound station. I'm looking for my backpack.
 
 I wake up, so that it's a dream, right? I go down to my mailbox get my mail. I get a package from my sister.
 
@@ -3170,7 +3169,7 @@ Oh, good.
 So sometime soon somebody will be getting a hold of you. I passed your fax number on to this new director, and I was asked if there is a phone number that you answer during the day. But
 
 [03:07:18] Art Bell:  
-well, there is, but I can't give it out here. I'd be glad to give it to you privately.
+Well, there is, but I can't give it out here. I'd be glad to give it to you privately.
 
 [03:07:22] Caller 40:  
 Okay.
@@ -3243,7 +3242,7 @@ Into Seattle, and I'm afraid I have not heard a thing about it. Can you please b
 Well, I cannot give you a lot of news about it. I can tell you, you, you, you're familiar with what they've said about the disease in in Europe.
 
 [03:09:45] Caller 41:  
-no, I'm sorry.
+No, I'm sorry.
 
 [03:09:46] Art Bell:  
 You're not okay.
@@ -3303,13 +3302,13 @@ Okay. Well, it's not a mutated form. It's a common bacteria that's in the back o
 In your in your throat. Yes. Yes,
 
 [03:13:04] Caller 42:  
-in your throat, and it's not a mutated form, and you probably have heard about it before. Only for a long time, they a lot of people refer to it as blood poisoning, and
+In your throat, and it's not a mutated form, and you probably have heard about it before. Only for a long time, they a lot of people refer to it as blood poisoning, and
 
 [03:13:18] Art Bell:  
-come on, blood poisoning doesn't eat your skin and flesh and muscle
+Come on, blood poisoning doesn't eat your skin and flesh and muscle
 
 [03:13:21] Caller 42:  
-because most cases of what they refer to as blood poisoning is actually a staphylococcus infection, and there's been a lot of people die from, say like cutting yourself, shaving. Like a famous person died from it that went in the tombs. They tried to say it was the curse of the pharaohs and all that.
+Because most cases of what they refer to as blood poisoning is actually a staphylococcus infection, and there's been a lot of people die from, say like cutting yourself, shaving. Like a famous person died from it that went in the tombs. They tried to say it was the curse of the pharaohs and all that.
 
 [03:13:39] Art Bell:  
 Oh, that was actually the staph infection.
@@ -3395,7 +3394,7 @@ Well, for example, who am I?
 Who am I? Well,
 
 [03:16:39] Caller 43:  
-yes, the meaning to life. There's a good one. Why is there suffering? Well, why and what is evil? Where's God when I really need him? Like in a tragedy or disease.
+Yes, the meaning to life. There's a good one. Why is there suffering? Well, why and what is evil? Where's God when I really need him? Like in a tragedy or disease.
 
 [03:16:49] Art Bell:  
 Well, I'm sure the religious folk would say it's a test. You're being tested. You're here to suffer. You know.
@@ -3535,7 +3534,7 @@ Okay, well I did hear Dr. Dean Edell on his national syndicated show say much th
 Well, I
 
 [03:20:52] Caller 44 (Gloria):  
-streptococcus.
+Streptococcus.
 
 [03:20:53] Art Bell:  
 It's pretty odd stuff. All right, thank you, streptococcus. Phew, eating the flesh, chewed up like an old rag, falling apart like The Picture of Dorian Gray. What a nightmare! On the wild card line, you're on the air. Hello.
@@ -3562,7 +3561,7 @@ Oh, I tell you, you know, that's almost hard to talk about because it makes me s
 Like, just imagine the bureaucracy on that puppy.
 
 [03:21:44] Art Bell:  
-you know, if I mean, what's the UN trying to do? Are they really trying to tick us off? Do you do? Do you honestly think the American people are going to stand for this?
+You know, if I mean, what's the UN trying to do? Are they really trying to tick us off? Do you do? Do you honestly think the American people are going to stand for this?
 
 [03:21:53] Caller 45 (Jose):  
 I mean, who?

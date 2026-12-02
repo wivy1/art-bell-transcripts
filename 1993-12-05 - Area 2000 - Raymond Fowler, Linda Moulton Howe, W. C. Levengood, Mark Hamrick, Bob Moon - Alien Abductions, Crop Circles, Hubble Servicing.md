@@ -2,7 +2,6 @@
 **Date:** 1993-12-05  
 **Host:** Art Bell  
 **Guests:** Raymond Fowler, Linda Moulton Howe, W. C. Levengood  
-**Contributors:** Mark Hamrick, Bob Moon  
 **Topics:** Alien Abductions, Crop Circles, Hubble Servicing  
 
 [00:00:02] Unknown Speaker 1:  
@@ -70,7 +69,7 @@ That's right. Absolutely. Now, the other factor which sort of puts the icing on 
 This was from a grass formation that a lady found in England in a field beside her house of grass. There was a ring about 18 inches wide and about 70 feet in diameter of down grass. Then inside this ring was a Y formation, also a perfect Y, and every Y where the Y crossed the ring, the Y also was about eighteen inches wide and extended across this ring. Wherever the arms of the Y lapped over the ring, the plants were dead black, but only in these crossing places. Ah, the
 
 [00:07:50] Linda Moulton Howe:  
-carbon surface.
+Carbon surface.
 
 [00:07:51] W. C. Levengood:  
 Yeah, right. We had no idea what this was when it was sent into lab, but as examination continued, we eliminated various things like mold and fungi and so on. And the one thing that was left was carbon black. Now this was verified as being exactly that by two different laboratories.
@@ -79,7 +78,7 @@ Yeah, right. We had no idea what this was when it was sent into lab, but as exam
 Carbon black would only come about by
 
 [00:08:18] W. C. Levengood:  
-heat. By heat of a special kind. I'll get to that in a second. This layer was very puzzling because you could rub the leaf of the plant, the black would come off on your fingers, very typical of carbon black. And underneath the cells of the plant, although they were dead, they were not burned, they were not particularly injured, and they looked the same as those outside this intersection area. Ah, this was an extremely thin layer.
+Heat. By heat of a special kind. I'll get to that in a second. This layer was very puzzling because you could rub the leaf of the plant, the black would come off on your fingers, very typical of carbon black. And underneath the cells of the plant, although they were dead, they were not burned, they were not particularly injured, and they looked the same as those outside this intersection area. Ah, this was an extremely thin layer.
 
 So the big problem is, where could this carbon come from? Well, finally dawned on us that this was not coming from anywhere. It was coming. It was right on the plant itself. It was a very, very superficial layer, and it consisted of all plants, house plants. If you look at their leaves, they tend to be shiny. This is due to a what's known as a suberized layer. This is a hydrocarbon substance,
 
@@ -310,7 +309,7 @@ I claim, and again, you see, as an investigator, I'm more or less a reporter. Wh
 Yes, it would.
 
 [00:37:05] Raymond Fowler:  
-that they may have had something to do with our beginning. They that a tremendous leap in evolution, you know, back if you go back and look at the beginnings of man, one could speculate that they tampered with a pre-human being, if you would, and made them in their own image, but you know that again is sheer speculation at this point.
+That they may have had something to do with our beginning. They that a tremendous leap in evolution, you know, back if you go back and look at the beginnings of man, one could speculate that they tampered with a pre-human being, if you would, and made them in their own image, but you know that again is sheer speculation at this point.
 
 [00:37:38] Art Bell:  
 Wow, that would indicate they would have a lot more genetic knowledge than that which we've amassed about ourselves so far, and it looks as though an awful lot of diseases, maybe even cancer and AIDS and some of the rest of them, may have genetic solutions if there is ever to be a solution. And one would almost long for them to assist us in one of these areas.
@@ -411,7 +410,7 @@ And if you are strictly a nuts and bolts UFO researcher, if you have a paranorma
 And what you do, unfortunately, is you just give one facet of the UFO phenomenon in that particular report. I feel that if you're going to investigate these reports,
 
 [00:51:39] Art Bell:  
-you've got to follow it wherever it leads.
+You've got to follow it wherever it leads.
 
 [00:51:41] Raymond Fowler:  
 Whatever leads, you've got to have a baseline that includes everything.
@@ -487,7 +486,7 @@ That's correct. And when you have an object disappear and appear on radar as you
 Well, you're just ahead of me. I was
 
 [00:57:52] Raymond Fowler:  
-not the same.
+Not the same.
 
 [00:57:54] Art Bell:  
 I was about to ask you about the possibility of it being dimensional travel as opposed to travel through space itself. Why not through time or another dimension? Is that not at least as likely?
@@ -577,7 +576,7 @@ They interested in our weapon systems. When I worked for GTE Government Systems,
 Oh,
 
 [01:10:29] Raymond Fowler:  
-disrupting our equipment, and we couldn't do anything at all about it. Why were they doing that? Were they testing our defense systems, or they were trying to tell us something?
+Disrupting our equipment, and we couldn't do anything at all about it. Why were they doing that? Were they testing our defense systems, or they were trying to tell us something?
 
 [01:10:39] Art Bell:  
 Disrupting our equipment in what way, Ray?
@@ -640,7 +639,7 @@ Something I always wonder about, Ray. We have come a long way with stealth techn
 Well, you have cases where you'll get a radar lock on and
 
 [01:16:53] Art Bell:  
-suddenly it's gone.
+Suddenly it's gone.
 
 [01:16:54] Raymond Fowler:  
 Yeah, yeah, and then they change the radar frequency and it'll be there as soon as that the radar waves you know make contact with the object.
@@ -665,7 +664,7 @@ So a disc to be stable would require the kind of technology we've heard about th
 [01:18:46] Raymond Fowler:  
 My opinion is the flying disc, so-called, the flying saucers don't fly. They are the equivalent of what we would call a diving bell. What you have is it's something.
 
-Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very very local area, and it like something pulls them up on a kind of a rubber band. You know, it's it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then taken up again.
+Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then taken up again.
 
 [01:19:36] Art Bell:  
 Oh, that's fascinating. All right, Ray, we're at the bottom of the hour and I'm going to ID the station and then perhaps we'll take a few calls if you're up for it. All right, stay right there. Ray Fowler is my guest. This is Area 2000
@@ -831,7 +830,7 @@ Yeah, yeah, I do, and from the abductees. But again, I think you got to be very,
 Sure.
 
 [01:36:38] Raymond Fowler:  
-yes, Elsa, helpless to do anything about our situation. Therefore, something had to come from the outside. So you've got that mentality, that mindset, and then you've got the abductees, and you you wonder whether that, you know, where you draw the line between what the abductees are allegedly told, and or whether they're part of the same mindset, and in hoping that whatever this is that happened to them, it's going to be helpful.
+Yes, Elsa, helpless to do anything about our situation. Therefore, something had to come from the outside. So you've got that mentality, that mindset, and then you've got the abductees, and you you wonder whether that, you know, where you draw the line between what the abductees are allegedly told, and or whether they're part of the same mindset, and in hoping that whatever this is that happened to them, it's going to be helpful.
 
 [01:37:08] Art Bell:  
 Sure. Sure, I understand. Good evening. On our first time caller line, you're on the air with Ray Fowler. Where are you calling from, please?
@@ -958,9 +957,8 @@ It's very profound. And as I mentioned at the MIT conference afterwards, a bunch
 We ignore this stuff and get on with
 
 [01:45:02] Art Bell:  
-with the real work.
+With the real work.
 
-[01:45:03] Art Bell:  
 Yes.
 
 [01:45:03] Raymond Fowler:  

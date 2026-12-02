@@ -386,7 +386,7 @@ We got to take some calls tonight.
 Yes, we are
 
 [00:36:10] Budd Hopkins:  
-interested in that.
+Interested in that.
 
 [00:36:10] Art Bell:  
 Yes. Well, they're coming up in the next hour, Bud. Uh huh.
@@ -448,7 +448,7 @@ But the idea that you know, I always used to think this is under the previous ad
 They abound,
 
 [00:43:25] Budd Hopkins:  
-and of course you understand paranoia is a wonderful thing because it instantly organizes what's otherwise chaotic. You know, if you and I have a flat tire in the afternoon and lose at poker in the evening, we think we had a couple of bad breaks. But the paranoid will tell you who did it to you and why.
+And of course you understand paranoia is a wonderful thing because it instantly organizes what's otherwise chaotic. You know, if you and I have a flat tire in the afternoon and lose at poker in the evening, we think we had a couple of bad breaks. But the paranoid will tell you who did it to you and why.
 
 [00:43:44] Art Bell:  
 That's right.
@@ -460,7 +460,7 @@ So the point is that if there's a lot of paranoia about the UFO phenomenon, ther
 All right, you almost speak as though there is not a government cover up. We're close to the
 
 [00:44:05] Budd Hopkins:  
-oh no, no, no, there is one absolutely. But there's a big difference between complicity and some kind of a deal that where the government or some branch thereof is quote unquote allowing the aliens to abduct thousands and thousands and thousands of our citizens daily.
+Oh no, no, no, there is one absolutely. But there's a big difference between complicity and some kind of a deal that where the government or some branch thereof is quote unquote allowing the aliens to abduct thousands and thousands and thousands of our citizens daily.
 
 [00:44:22] Art Bell:  
 So, in other words, you think the government may understand that it is here and that they are here and even have evidence of that, but not really know what the story is themselves?
@@ -483,7 +483,7 @@ No, I cannot. Budd Hopkins, hold on. We're going to take a break. Top of the hou
 88255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network,
 
 [00:46:07] Art Bell:  
-and we own the night or evening, whatever day part it happens to be. My guest is Budd Hopkins, and as the man just told you, those are the telephone numbers. The telephone lines are now open. Bud is our nation's, I believe, premier UFO investigator. I'm honored to have him on the program. Bud, are you there?
+And we own the night or evening, whatever day part it happens to be. My guest is Budd Hopkins, and as the man just told you, those are the telephone numbers. The telephone lines are now open. Bud is our nation's, I believe, premier UFO investigator. I'm honored to have him on the program. Bud, are you there?
 
 [00:46:27] Budd Hopkins:  
 I certainly am.
@@ -600,7 +600,6 @@ Well, good evening, Art. I can't believe I got through.
 [00:56:59] Art Bell:  
 You have.
 
-[00:56:59] Art Bell:  
 Where are you calling from?
 
 [00:57:01] Caller 3 (Bill):  
@@ -622,7 +621,7 @@ Yeah, about your book. About your book. No, my question is, brief. I want to kno
 All right, all right, Mr. Bell. Guess I
 
 [00:57:35] Budd Hopkins:  
-would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.
+Would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.
 
 I think that there are undoubtedly aircraft under you know in the planning stages, advanced aircraft of one sort or another, and also there is evidence that has come up actually in in Nevada and so forth that would suggest that perhaps there's been some reverse engineering of crashed UFOs, which would suggest attempts to try to get something to work. But the idea that we've got anything that can go near the speed of light that if somebody had that NASA would be out of business and somebody would be making zillions of dollars at it and so on.
 
@@ -630,7 +629,7 @@ I think that there are undoubtedly aircraft under you know in the planning stage
 What about modes of travel, Bud? I've heard a lot of people talk about the bending of time and space and a leap across that bend. Have you heard a lot about that?
 
 [00:58:30] Budd Hopkins:  
-There are lots of theories of that sort, and we really don't know what to make of it. I mean, I don't. As I say, leave that kind of speculation to other people. I'd rather stay with the data and away from heavy speculation. It's it's a it's fun to do, but we know that this is going on in the lives of many many millions of people. Actually, how they get here, how they travel, where they're coming from.
+There are lots of theories of that sort, and we really don't know what to make of it. I mean, I don't. As I say, leave that kind of speculation to other people. I'd rather stay with the data and away from heavy speculation. It's a it's fun to do, but we know that this is going on in the lives of many many millions of people. Actually, how they get here, how they travel, where they're coming from.
 
 I mean, the idea, for instance, that they are necessarily locked into a planetary system somewhere is not necessarily true. I mean, it's highly possible since we are we have had up in space a Skylab at one point, and space stations are going to be built by us and within not too long a period, orbiting Skylabs, and one could imagine that an environment could have been constructed, and it could be movable through space, and so they might not be tied down to a planet. Who knows?
 
@@ -641,7 +640,7 @@ All right, good. Well, I think that's why you're so highly regarded. You don't, 
 We don't. Yes,
 
 [00:59:36] Art Bell:  
-we don't know. Good. All right. Good evening. On the toll free line, you're on the air with Budd Hopkins. Where are you calling from, please?
+We don't know. Good. All right. Good evening. On the toll free line, you're on the air with Budd Hopkins. Where are you calling from, please?
 
 [00:59:42] Caller 4:  
 Lawrence Laboratories, Livermore, California.
@@ -674,10 +673,10 @@ Well, Lawrence Laboratories in Berkeley is working on some of the projects.
 Well,
 
 [01:00:35] Art Bell:  
-oh,
+Oh,
 
 [01:00:36] Budd Hopkins:  
-the the idea of time traveling, of course, has been brought up many many times as a theory, and I don't see that really changes anything.
+The the idea of time traveling, of course, has been brought up many many times as a theory, and I don't see that really changes anything.
 
 [01:00:49] Caller 4:  
 Frankly, I'm really taking a chance on even talking about.
@@ -692,7 +691,7 @@ Well, the different crafts that you see are simply the different time machines, 
 That's quite incredible, and
 
 [01:01:23] Caller 4:  
-they're not extraterrestrials. They're from right here.
+They're not extraterrestrials. They're from right here.
 
 [01:01:25] Art Bell:  
 They're from right here.
@@ -712,16 +711,16 @@ There is a point in the future where mankind learns to travel in time.
 Well, that
 
 [01:02:15] Caller 4:  
-and it's less than 200 years.
+And it's less than 200 years.
 
 [01:02:17] Budd Hopkins:  
-huh. Well, the issue would be if if some kind of statement could be made that would be official about this. That would be big news.
+Huh. Well, the issue would be if if some kind of statement could be made that would be official about this. That would be big news.
 
 [01:02:24] Art Bell:  
 Maybe this caller would like to comment on the paradox problem, since you seem familiar with what is
 
 [01:02:30] Caller 4:  
-no paradox if there's non-interference.
+No paradox if there's non-interference.
 
 [01:02:33] Art Bell:  
 All right, good enough. All right, I've got to run, caller.
@@ -781,7 +780,7 @@ Oh, have you heard of the Sumerian story of how humans came to Earth?
 This is you're talking about the ancient astronaut work and this is Sitchin's work and so forth.
 
 [01:04:36] Caller 5:  
-yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.
+Yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.
 
 [01:04:49] Budd Hopkins:  
 Yeah, this answer you you've gotten from Sitchin's books is that right?
@@ -825,7 +824,7 @@ All right, Budd Hopkins is my guest. This is Dreamland on a Sunday night. I'm Ar
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell
 
 [01:07:02] Art Bell:  
-and Budd Hopkins. Good evening, everybody. An unusual opportunity for you to talk to what I think most of us consider to be our nation's premier UFO investigator, Budd Hopkins. Buddy, you still there?
+And Budd Hopkins. Good evening, everybody. An unusual opportunity for you to talk to what I think most of us consider to be our nation's premier UFO investigator, Budd Hopkins. Buddy, you still there?
 
 [01:07:14] Budd Hopkins:  
 I certainly am. I'd like to make a comment here. Your point was the man was on a speakerphone a minute ago on the Lawrence Livermore call.
@@ -849,7 +848,7 @@ Yeah, I'm glad you had a chance to think about it. You thought it was perhaps no
 People don't tend to call and say, "I'm calling from Los Alamos Laboratory." To tell you the truth,
 
 [01:07:51] Art Bell:  
-it's true.
+It's true.
 
 [01:07:54] Budd Hopkins:  
 And that's if someone is from a very highly secure area making a phone call and having his voice go out and so forth with apparently sensitive material. It's not the sort of thing that you announce on the.
@@ -989,7 +988,7 @@ Yeah. Well, that's a classic account. yeah. What was your experience, sir?
 Well, I woke up. I called before and talked to Linda Moulton Howe about this, and also Mr. Bell. But I woke up to a droning, whirring noise in the room, just whirring, you know, a mechanical droning. That woke me up, and I looked up and had a gigantic crucifix on the wall, and the ball of light came out the crucifix, and it just pulsated there, about the size of a baseball.
 
 [01:16:52] Unknown Speaker 2:  
-huh.
+Huh.
 
 [01:16:53] Caller 8 (Simon):  
 And then it tracked the ceiling, went over the ceiling, went down her side of the room, and I tried to wake her up. And my girlfriend's really light sleeper. I said, "Wake up, please wake up, look at this," and she wouldn't wake up.
@@ -1030,7 +1029,7 @@ And have you ever had anybody do a study to see how many people with religious l
 [01:17:54] Budd Hopkins:  
 I, I honestly, Mister Simon, I don't think there's any reason to think that any particular person is being singled out for this because of their religious beliefs, their last name, or anything of that sort. I mean, this is a worldwide phenomenon. We're getting this in areas where there are no Christians to speak of. For instance, these things are occurring in China and the Orient, in the backwaters of Africa and South America and so forth, with with people with very, very definitely non-Christian beliefs. This is not something that is limited to people with with a particular religious background. I think that's a coincidence in your case, sir.
 
-But it's it's what you describe, though, certainly seems like something that should be looked into. So again, if you'd like to write, I can put you in touch with somebody perhaps near you.
+But it's what you describe, though, certainly seems like something that should be looked into. So again, if you'd like to write, I can put you in touch with somebody perhaps near you.
 
 [01:18:43] Art Bell:  
 Boy, the MO is beginning to sound familiar now, isn't it?
@@ -1116,7 +1115,7 @@ But was anything physical?
 Not, not to her, but to her mother. Yeah,
 
 [01:21:55] Budd Hopkins:  
-more to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
+More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
 
 [01:22:12] Art Bell:  
 Would you recommend somebody like that, Bud, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
@@ -1166,13 +1165,13 @@ And he told her, when she was, of course, horrified, he said, "That's what the m
 Naturally
 
 [01:26:40] Budd Hopkins:  
-sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had he had some some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
+Sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had he had some some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
 
 [01:27:11] Art Bell:  
 I wonder how many times Uncle Sid is in jail because of an abduction.
 
 [01:27:15] Budd Hopkins:  
-Well, I can assure you that it must have happened because I have many cases where a number of cases. One in which a woman had thought that she had been raped by her father at the age of twelve, and that she had harbored these feelings all her life, never accused him, he never really changed his behavior. But the description of the rape scene, which I can't even go into, it's it's very very odd. There's nothing about it that sounds like a rape, but her father was present, and as we explored the experience, it seems that it was an abduction of the two of them. And at one point, he was in the ship without clothes, as she was in the ship without clothes, and things were being done to the two of them. So it was interpreted as a rape.
+Well, I can assure you that it must have happened because I have many cases where a number of cases. One in which a woman had thought that she had been raped by her father at the age of twelve, and that she had harbored these feelings all her life, never accused him, he never really changed his behavior. But the description of the rape scene, which I can't even go into, it's very very odd. There's nothing about it that sounds like a rape, but her father was present, and as we explored the experience, it seems that it was an abduction of the two of them. And at one point, he was in the ship without clothes, as she was in the ship without clothes, and things were being done to the two of them. So it was interpreted as a rape.
 
 But I can assure you that just even the questioning from what she remembered consciously had nothing about it that suggested violence. She remembered that she was lying down, that she was unable to move, that she had no clothes on whatsoever. There was no sense of any violence or struggle. She felt that something was inserted into her body. There was no sense of another figure, of another body in relation to hers, etc. That her father was standing off to one side, unmoving.
 
@@ -1260,7 +1259,6 @@ I was wondering if there were any other symptoms that identify abduction victims
 [01:35:48] Budd Hopkins:  
 Absolutely.
 
-[01:35:49] Budd Hopkins:  
 Go ahead.
 
 [01:35:49] Caller 12:  
@@ -1290,7 +1288,7 @@ Now, also the substance abuse issue does come up because these are very psycholo
 So, is there any
 
 [01:37:26] Budd Hopkins:  
-for bringing this up?
+For bringing this up?
 
 [01:37:26] Art Bell:  
 Right. Is there any particular profile of abductees? Are they brighter? Are they lower on the scale of intelligence?
@@ -1375,7 +1373,7 @@ Oh, and happily, that's not happened to me.
 All right. I know. That's why I said I didn't want to alarm you. You just got to look at one. The one you saw was just going by. But I mean, yeah. Literally, this seems to have happened
 
 [01:44:31] Caller 14:  
-within the time period of that experience, or sometime later.
+Within the time period of that experience, or sometime later.
 
 [01:44:35] Budd Hopkins:  
 No, while they were in the air.
@@ -1438,7 +1436,7 @@ Yeah,
 KBI. Yes, go right ahead.
 
 [01:47:04] Caller 15:  
-a very weird time loss, and I think the whole town experienced the same thing, Art.
+A very weird time loss, and I think the whole town experienced the same thing, Art.
 
 [01:47:12] Art Bell:  
 The whole town?
@@ -1470,7 +1468,7 @@ But thirty on your side, which is.
 Yeah, it was like a city block backed up behind me. But nothing coming towards you. Pardon? And
 
 [01:48:47] Budd Hopkins:  
-nothing coming towards you. That's very odd.
+Nothing coming towards you. That's very odd.
 
 [01:48:49] Caller 15:  
 Yeah, exactly. Exactly.
@@ -1496,7 +1494,7 @@ Yeah. Did you ever dream about this afterwards?
 No, I really didn't. I told my wife about it. I told people about it, and everybody kind of said, "Well, you know, you probably just kind of heat exhaustion or something like that."
 
 [01:50:08] Budd Hopkins:  
-But you send me a letter and with your name, address, and maybe I can give you a phone call back because it's it's something I'd like to follow up.
+But you send me a letter and with your name, address, and maybe I can give you a phone call back because it's something I'd like to follow up.
 
 [01:50:15] Art Bell:  
 All right, good. Thanks very much. Please do that, caller. And Bud, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
@@ -1518,7 +1516,6 @@ Turn off your radio, please.
 [01:51:18] Caller 16:  
 You bet.
 
-[01:51:19] Caller 16:  
 Right now.
 
 [01:51:21] Art Bell:  
@@ -1558,7 +1555,7 @@ You got, but I wrote to you.
 You did okay. Well, I
 
 [01:52:25] Caller 16:  
-wrote to Stan Friedman too.
+Wrote to Stan Friedman too.
 
 [01:52:26] Budd Hopkins:  
 Yeah, well, I'll have to look into it in in my files. I you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
@@ -1608,7 +1605,7 @@ Yes, Brian.
 And this is going to sound crazy, but of course everything you're talking about to you know someone who's not really well. Anyway,
 
 [01:54:28] Art Bell:  
-thanks, Brian.
+Thanks, Brian.
 
 [01:54:30] Caller 17 (Brian):  
 Yeah, I haven't been listening for about ten minutes, so I don't know what you've been talking about. But about the abductions and the implants.
@@ -1619,7 +1616,7 @@ Yes.
 [01:54:37] Caller 17 (Brian):  
 Okay. Now, and of course, we enter into these discussions. You have levels of credibility and proof that really work along a mathematical scale. Like the more you can really prove, the less you really find out. So, I would, as a preliminary statement, you might want to listen more to the uncredible or the you know people you might be able to really discredit their information because they smoke and they drink and that kind of thing.
 
-Anyway, I I have this thing in my nose, and it's like I always wondered what it was, and I've got these things in my ears too, but they're really small. They seem organic, and I didn't know what it was. Maybe like some kind of a calcium deposit or something, but I don't know. And you know, it's it's for me, it's not a scary thing because that's kind of me in a way.
+Anyway, I I have this thing in my nose, and it's like I always wondered what it was, and I've got these things in my ears too, but they're really small. They seem organic, and I didn't know what it was. Maybe like some kind of a calcium deposit or something, but I don't know. And you know, it's for me, it's not a scary thing because that's kind of me in a way.
 
 [01:55:28] Budd Hopkins:  
 Well, have you had them? I mean, how how do you know they're there?
@@ -1643,7 +1640,7 @@ Well, no. However,
 Well, my feeling is that if you're really concerned about it, serious about it, I really haven't looked at by an ENT man is what you really need to do. What? And he can tell you whether it's strange or whether it's an explanation. And
 
 [01:56:13] Art Bell:  
-in other words, caller, go to the doctor.
+In other words, caller, go to the doctor.
 
 [01:56:15] Budd Hopkins:  
 No, no, no, no. Yes, no doctor. You can have a guy help you out a lot with this, and you can help us too. So.
@@ -1687,7 +1684,7 @@ Edmonds, Washington. Okay. Good, Arden.
 As I listen to your program, I'm also sitting here reading the April issue of Omni magazine, and the lion's share of this magazine covers the same topic that you're talking about. I just wondered if Bob would know some of the people they mentioned. One of them is a Bob Lazar, L-A-Z-A-R,
 
 [01:58:01] Art Bell:  
-right?
+Right?
 
 [01:58:02] Caller 19 (Arden):  
 Who is a propulsion system engineer who claims to have been hired to examine one of the discs that they had found, and he claims that it is propelled by gravity waves.
@@ -1696,7 +1693,7 @@ Who is a propulsion system engineer who claims to have been hired to examine one
 Yes. All right. Listen on the air, Bud-not Bob, but Bud. Are you familiar with the Lazar story?
 
 [01:58:23] Budd Hopkins:  
-Oh, yes, I am. And George Knapp is the investigator who's done the most careful work in relation to the Lazar case, and it's an ambiguous case. But there seems to be some solid evidence for his claims. And it's it's an extremely difficult topic to go into at any depth. And I'm since it's outside my area of expertise, really. I think George Knapp would be the man to talk to about that.
+Oh, yes, I am. And George Knapp is the investigator who's done the most careful work in relation to the Lazar case, and it's an ambiguous case. But there seems to be some solid evidence for his claims. And it's an extremely difficult topic to go into at any depth. And I'm since it's outside my area of expertise, really. I think George Knapp would be the man to talk to about that.
 
 [01:58:54] Art Bell:  
 All right, and we do speak with him frequently. Stand by, Bud. Stand by just one second. We'll be right back to you. All right, back to Budd Hopkins. Are you there, Bud?
@@ -1815,7 +1812,7 @@ And I'm right smack dab in the middle of a book called Abduction by Dr. John Mac
 Yes, John. These are two of my closest colleagues and friends.
 
 [02:03:26] Caller 23:  
-Well, it's it's interesting what they both say. My question is this: these hybrid fetuses, children. There seems to be two scenarios to what they're doing with them, and I was wondering which one do you believe? what are they doing with these children?
+Well, it's interesting what they both say. My question is this: these hybrid fetuses, children. There seems to be two scenarios to what they're doing with them, and I was wondering which one do you believe? what are they doing with these children?
 
 [02:03:47] Budd Hopkins:  
 Well, I mean, I'm not sure that we have a scenario as to what they're doing with them. We really don't know what they're doing with them. That's the central question, actually, as David Jacobs has said about our point of knowledge right now. What are the hybrids for? Where are they going? We don't really know. And now I haven't read all of John Mack's book fully. It just came out, and I don't know that he makes any presents any scenario for the use of the future of the hybrids. Nor does Dave Jacobs. What were you thinking, sir?

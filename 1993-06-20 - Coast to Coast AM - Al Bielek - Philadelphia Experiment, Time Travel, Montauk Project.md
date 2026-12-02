@@ -389,7 +389,7 @@ No, they did not. There was no allusion to there being any real danger, but ther
 Yes,
 
 [00:40:59] Art Bell:  
-and I know about a 6L6. That was the first tube I used in my first ham transmitter.
+And I know about a 6L6. That was the first tube I used in my first ham transmitter.
 
 [00:41:04] Al Bielek:  
 Was commonly used for many years. That's true.
@@ -434,7 +434,7 @@ And he became very concerned that maybe the ship was floating in air. It wasn't,
 Sure.
 
 [00:43:14] Al Bielek:  
-it was air there, and he was afraid because of the way the ship was put together with a gutted interior that the thing would break in half without water support. So he ordered the test terminated after 20 minutes.
+It was air there, and he was afraid because of the way the ship was put together with a gutted interior that the thing would break in half without water support. So he ordered the test terminated after 20 minutes.
 
 [00:43:24] Art Bell:  
 Well, let's go to you for a moment. What were you? What was your job? What were you doing? And Doctor,
@@ -766,7 +766,7 @@ And then, in the later stages of the experiment, something radically different o
 That's correct.
 
 [01:30:31] Art Bell:  
-space and time were shifted.
+Space and time were shifted.
 
 [01:30:33] Al Bielek:  
 That's right. That was not intended. It was not part of the original experiment or setup.
@@ -1202,7 +1202,7 @@ Yeah. In other words, to detect the presence
 I understand what you mean.
 
 [02:03:47] Art Bell:  
-of the field.
+Of the field.
 
 [02:03:48] Al Bielek:  
 And you sense the field that somebody's playing this game.
@@ -1289,7 +1289,7 @@ Okay, but that's fine because the name is Maxwell's equations, which probably an
 Okay,
 
 [02:06:12] Caller 12:  
-and I find that I know Max Dresden, who was John von Neumann's graduate student. I was with him at the University of Kansas, and he talked about being at the von Neumann funeral in 1957, sir.
+And I find that I know Max Dresden, who was John von Neumann's graduate student. I was with him at the University of Kansas, and he talked about being at the von Neumann funeral in 1957, sir.
 
 [02:06:27] Al Bielek:  
 What's a funeral?
@@ -1354,7 +1354,7 @@ Gone permanently. With the earlier caller, Mr. Critic, who was on earlier, I am 
 Well,
 
 [02:11:05] Art Bell:  
-he, but he said what were they? Any sophomore would know in physics, and I don't know. So how do you answer that?
+He, but he said what were they? Any sophomore would know in physics, and I don't know. So how do you answer that?
 
 [02:11:14] Al Bielek:  
 Question was rather ambiguous in the first place. Yes, you can quote Maxwell and Maxwell's equations, but the problem there is you have to go back to the original Maxwell equations as published well over 100 years ago, and not the truncated version taught in universities today, which was derived by Heaviside in 1875. And you also have to consider Dr. Hertz and his Hertzian waves and the theory which he expounded, and the current basic theory which is taught in the universities, which is partly correct and partly incorrect. One of the things they teach you, which you may remember yourself from all of your work, is that the electromagnetic wave, as a radio wave, the magnetic component is propagated at the same rate as the electric field. That is not true.
@@ -1370,7 +1370,6 @@ And a radio wave is propagated according to theory at the speed of light. Of cou
 [02:12:38] Art Bell:  
 Well, we certainly know that magnetism affects light, as evidenced by what a black hole does. Would that's true?
 
-[02:12:45] Art Bell:  
 All right, let's keep moving here. Line two, you're on the air with Al Bielek.
 
 [02:12:50] Caller 15:  
@@ -1509,7 +1508,7 @@ Okay. Oh, you then go on. Your statements that Maxwell's equations were not comp
 Yeah, you know, you said that they were not complete. Well, I have a book here. It's called a you know Engineering Electromagnetics that derives Maxwell's equations step by step. You know, going back to Coulomb's law, there is nothing missing there. And secondly, your contention that you know you would need
 
 [02:29:16] Art Bell:  
-well, let's take them one at a time. Do you want to answer that, Al?
+Well, let's take them one at a time. Do you want to answer that, Al?
 
 [02:29:20] Al Bielek:  
 Okay. Now, you're familiar with Tom Bearden, Thomas E. Bearden.
@@ -1633,7 +1632,7 @@ And do you agree with most of what he says? Do you agree with it?
 So far, with a lot of what I've heard,
 
 [02:33:42] Caller 22:  
-do you say?
+Do you say?
 
 [02:33:43] Al Bielek:  
 I agree with much of what he says, in terms of the political sense, I think his information has been basically very accurate. And there is some dispute, of course. He is the one that has pushed the theory and the idea based on the films that he has shown that Mr. Greer, the driver, was the man who, in ultimately, assassinated President Kennedy. There were others who fired shots. There's no question of that. I believe Cooper is the villain.

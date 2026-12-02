@@ -33,7 +33,7 @@ And a year and a half ago, he gave me a transparency of one of his artworks, and
 So, in other words, that was the one that you ended up. That's right. Oh,
 
 [00:02:03] Linda Moulton Howe:  
-that's right. And he had given it to me a whole year and a half before the book was even born.
+That's right. And he had given it to me a whole year and a half before the book was even born.
 
 [00:02:08] Art Bell:  
 All right. Well, let's talk about the book a little bit. Tell us about the book. What's in here?
@@ -71,7 +71,7 @@ That's the one thing Glimpses of Other Realities. I hope it is doing. It's givin
 Mm-hmm. I just opened the book randomly and I came upon a couple of pictures of mutilations. So some of it is fairly rough stuff, but if you want documentation,
 
 [00:07:14] Linda Moulton Howe:  
-a very pristine. You couldn't say there's nothing gory about.
+A very pristine. You couldn't say there's nothing gory about.
 
 [00:07:17] Art Bell:  
 Oh no no no no no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm, I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
@@ -83,7 +83,7 @@ Well, yes, and I want you to announce the surprise, but so that people will also
 Well, as I recall, the only thing that he could get close with was microwave energy,
 
 [00:08:16] Linda Moulton Howe:  
-on one aspect of the changes that has to do with the cell pits, he knows that some kind of an energy has to be affecting the plants, or he couldn't have molecular structure changes in what was called the bract tissue. This is very delicate tissue that encases the bottom of seeds, like wheat or rye or something, and because he has worked with seeds all of his life, it's that particular part of the plant that he has been concentrating on. He's done work on the stems too, but this tissue that shows that there is some kind of a fundamental change at a level that no one walking on it could affect is one of the most intriguing parts of the investigation right now.
+On one aspect of the changes that has to do with the cell pits, he knows that some kind of an energy has to be affecting the plants, or he couldn't have molecular structure changes in what was called the bract tissue. This is very delicate tissue that encases the bottom of seeds, like wheat or rye or something, and because he has worked with seeds all of his life, it's that particular part of the plant that he has been concentrating on. He's done work on the stems too, but this tissue that shows that there is some kind of a fundamental change at a level that no one walking on it could affect is one of the most intriguing parts of the investigation right now.
 
 [00:08:57] Art Bell:  
 So, people put their hands on this book as soon as they can. Now, if somebody wanted to get this book, Linda, how would they get it?
@@ -102,10 +102,10 @@ It's a wonderful title, Linda. Do you think that's what we're getting? Are we ge
 No, I personally feel that there is more complexity to this universe than we've been taught. Coming to the abductees, and they were probably the first to introduce this idea that we're in something like a radio station,
 
 [00:10:25] Art Bell:  
-sure,
+Sure,
 
 [00:10:25] Linda Moulton Howe:  
-and that this Earth and what we perceive to be this universe might be 91.3 on the dial, but that 104.5 is just a tune of the dial over.
+And that this Earth and what we perceive to be this universe might be 91.3 on the dial, but that 104.5 is just a tune of the dial over.
 
 [00:10:39] Art Bell:  
 Oh wow!
@@ -116,7 +116,7 @@ The quantum physicists, for at least 12 years, 15 years, quantum physicists math
 There's something about a mathematical structure that the universe itself seems to be forcing us to see, and this also is one of the underlying themes of the book Glimpses of Other Realities,
 
 [00:11:17] Art Bell:  
-and so that's all we get of it. If it's another dimension, we get a bit of a glimpse every now and then, somehow.
+And so that's all we get of it. If it's another dimension, we get a bit of a glimpse every now and then, somehow.
 
 [00:11:22] Linda Moulton Howe:  
 Yeah, and what if this is a what if because I don't know? But what if the whole phenomena of ghosts and poltergeists could be like sometimes we're listening to a radio station, and another station suddenly is phasing into that station because we're in the stronger field of that particular broadcast for just a certain period of time on the road, and then it goes out again.
@@ -146,16 +146,16 @@ Sometimes it may be a concealed photograph, but usually it's a coordinate, and i
 But let's say that the planet has an electromagnetic grid to it. We may not be able to see it, but we might measure it, and that our brains are also acting on an electrical field, and there are measurable
 
 [00:13:53] Art Bell:  
-again
+Again
 
 [00:13:54] Linda Moulton Howe:  
-electromagnetic
+Electromagnetic
 
 [00:13:53] Art Bell:  
-reasonable assumption.
+Reasonable assumption.
 
 [00:13:54] Linda Moulton Howe:  
-fields around the brain.
+Fields around the brain.
 
 It may be that some people have a ability to interface their electrical brain field and this electromagnetic field of the planet in such a way that with a coordinate for so for some reason they can go to that place, and they will get.
 
@@ -174,7 +174,7 @@ Right.
 Well, the mind, as far as we know, seems to operate outside of time and space. It may be that this this field that is both enigmatic and yet the remote viewers who do it say that it's really quite cut and dried to them. It is something that they have a focus, and their mind somehow goes to. They get impulses, and then they see or they begin to draw things.
 
 [00:15:21] Art Bell:  
-So it's not consciously directed. In other words, it's it's it's just something some ability the mind has.
+So it's not consciously directed. In other words, it's just something some ability the mind has.
 
 [00:15:26] Linda Moulton Howe:  
 Well, it's a receiving stimulus of some sort, and I really because I'm not a remote viewer, and I'm not you know when you try to describe something you haven't experienced is difficult. I can only report what another remote viewer has said to me. But the whole the whole idea of how do you access that which is in the unseen. Well, that's what.
@@ -198,10 +198,10 @@ Okay, when you say access, what was somebody able to do? That the remote viewer 
 Yes,
 
 [00:16:25] Art Bell:  
-he found the submarine. Did he? Was he in the submarine? Did he see what's going on? Did he get signals or
+He found the submarine. Did he? Was he in the submarine? Did he see what's going on? Did he get signals or
 
 [00:16:31] Linda Moulton Howe:  
-the pages that I've seen from remote viewer notebooks? They're drawing sketches the whole time that they're getting these impulses in their brain.
+The pages that I've seen from remote viewer notebooks? They're drawing sketches the whole time that they're getting these impulses in their brain.
 
 [00:16:40] Art Bell:  
 Wow!
@@ -213,7 +213,7 @@ They're making sketches on a piece of paper.
 Full pictures.
 
 [00:16:43] Linda Moulton Howe:  
-Some kind. It's it's a some are more abstract and some are more literal. And this gets into this issue that even if we could remote view, let's say another dimensional reality, it still could be argued that it was still a subjective interpretation on a piece of paper till we got there.
+Some kind. It's a some are more abstract and some are more literal. And this gets into this issue that even if we could remote view, let's say another dimensional reality, it still could be argued that it was still a subjective interpretation on a piece of paper till we got there.
 
 But it may be that in the next 50 years, that what we're going to see is what more serious consideration of how the mind might be able to interface with other realities. Clearly, our intelligence agencies have used and experimented with a whole variety of mind over matter techniques that's been documented since the '50s in a variety of books.
 
@@ -309,7 +309,7 @@ So, whether something now in '94 is reoccurring that happened in the ' 40s, we d
 It is,
 
 [00:26:26] Linda Moulton Howe:  
-and I know Michael Lindemann is on tonight.
+And I know Michael Lindemann is on tonight.
 
 [00:26:28] Art Bell:  
 He is. Hold hold that thought for just one moment. Let me ID the radio station. We'll come right back.
@@ -430,7 +430,7 @@ Yeah.
 And no one wants to be in that position. I just, I just lived through the periphery of the Los Angeles earthquake a couple of weeks ago. Okay,
 
 [00:36:06] Art Bell:  
-right.
+Right.
 
 [00:36:06] Michael Lindemann:  
 Give me an example here. You know, when the ground is actually moving under your feet, you really aren't a happy camper.
@@ -442,7 +442,7 @@ That's right.
 And when paradigm shift occurs,
 
 [00:36:18] Art Bell:  
-you're not a happy camper.
+You're not a happy camper.
 
 [00:36:19] Michael Lindemann:  
 Everybody gets freaked out, and it's really very serious.
@@ -530,7 +530,7 @@ I think we're right at the edge of having to admit that we are neither particula
 All right. Suppose you were Michael in the government, well aware that we've had contact for quite a while, and the government wants to reveal it. They say, "Listen, Michael, we want you to tell us the best way to do this with the least disruption. Tell us your plan. How do we reveal this to the American people? What would you do? Because they might. They're probably going to come to somebody just like you.
 
 [00:45:41] Michael Lindemann:  
-Oh boy! It's a perfectly fair question, and I'm thinking here. Holy Moses, this guy's got some tough questions. What do you do? Sit up all night thinking of these things. It's it's a very fair question. What would we do?
+Oh boy! It's a perfectly fair question, and I'm thinking here. Holy Moses, this guy's got some tough questions. What do you do? Sit up all night thinking of these things. It's a very fair question. What would we do?
 
 Well, I think we would we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
 
@@ -543,10 +543,10 @@ Well, we do have the example, though, Michael, of the plutonium admissions. I me
 Right now, the problem there, or let's say, the way they're getting away with this right now is they're able to say, yeah, but it wasn't us, and yeah, it's over, and yeah, after all, though it was morally disgusting and medically unconscionable, maybe the damage wasn't so bad. Now, those are you know, those those are pitiful, you know, kind of,
 
 [00:47:07] Art Bell:  
-yeah,
+Yeah,
 
 [00:47:07] Michael Lindemann:  
-excuses. But the fact is that the Clinton administration can get away with this because they remain above it. They're above the
+Excuses. But the fact is that the Clinton administration can get away with this because they remain above it. They're above the
 
 [00:47:16] Art Bell:  
 Exactly. So why not UFOs the same way? Let me give you an example. Representative Schiff in Albuquerque. It was front page Albuquerque News is trying to get the GAO to reopen the investigation of Roswell. And in fact, it looks like he may get it reopened.
@@ -555,7 +555,7 @@ Exactly. So why not UFOs the same way? Let me give you an example. Representativ
 Right. Schiff thinks there's a cover up. I was in Schiff's office the other day talking with his aide Mary Martinek, and Schiff, as just for his own personal attitude, doesn't really think there's a UFO involved here. What he's what he's convinced of
 
 [00:47:48] Art Bell:  
-is that there's a cover up.
+Is that there's a cover up.
 
 [00:47:49] Michael Lindemann:  
 Because there's a cover up. We see cover up is becoming almost you know like politically correct stuff to go after, and I think Schiff had a lot of persuasion from his constituency. I mean, down there in Albuquerque, every every second person, you know, believes in Roswell or knows somebody who knows who was there.
@@ -567,7 +567,7 @@ Sure.
 Practically, so it is interesting and very favorable that he's doing this. I will be as interested as anyone, as interested as you, to see what the GAO actually turns up. But frankly, I am not hopeful. As I continue to look at what at the position the government would be in with this stuff, it seems to me that they are going to hold out as long as they can. If the alien presence itself, if the activity of alien intelligence remains as ambiguous as it is at present, I do not expect our government to talk about it openly,
 
 [00:48:46] Art Bell:  
-but that would be, I thought, well, there's a way. They could begin opening up, sort of slowly, and say, "Well, yes, we're releasing some documents," or maybe Schiff manages to get hold of some documents, and it starts to look like Roswell really was something. That'd be a way to start releasing information.
+But that would be, I thought, well, there's a way. They could begin opening up, sort of slowly, and say, "Well, yes, we're releasing some documents," or maybe Schiff manages to get hold of some documents, and it starts to look like Roswell really was something. That'd be a way to start releasing information.
 
 [00:49:08] Michael Lindemann:  
 Well, I agree. I think Roswell is the ideal venue to do this, and if anyone's going to do it, this is a good way to do it. I think we have to acknowledge where where the real problems lie.
@@ -583,7 +583,7 @@ I would think there'd be a big difference, Michael, between two revelations. On 
 Well,
 
 [00:50:35] Art Bell:  
-or nearly a complete breakdown. It would challenge every religious person out there.
+Or nearly a complete breakdown. It would challenge every religious person out there.
 
 [00:50:40] Michael Lindemann:  
 I think the genetic the genetic connection or the possibility that we are actually related to these guys is is actually becoming one of the central issues of this whole business.
@@ -640,7 +640,7 @@ I want to remind everybody that Linda Moulton Howe's book is going to be up for 
 The number to call at nine a.m. and not before is area code 702-456-1606. That's area code 702-456-1606. Please be careful with your dialing. Back now Michael Lindemann. Michael,
 
 [00:54:46] Michael Lindemann:  
-yes.
+Yes.
 
 [00:54:47] Art Bell:  
 Welcome back.
@@ -680,10 +680,10 @@ Debunking became policy of government under that term, and that meant enroll edu
 I think I'm extremely impressed with the quality of this effort. When I recognize myself to be a victim of this, of the success of this operation, that I could live 44 years.
 
 [00:57:44] Art Bell:  
-government in the hands of the competent people,
+Government in the hands of the competent people,
 
 [00:57:48] Michael Lindemann:  
-and be absolutely unaware that there was anything to this subject. Shocked the daylights out of me when I first figured it out in 1989, and I know that there are millions of people across this country and across the world who are still in that condition of denial because they've been trained from birth that this is the way it should be, and believe me, that is a cover-up.
+And be absolutely unaware that there was anything to this subject. Shocked the daylights out of me when I first figured it out in 1989, and I know that there are millions of people across this country and across the world who are still in that condition of denial because they've been trained from birth that this is the way it should be, and believe me, that is a cover-up.
 
 [00:58:08] Art Bell:  
 Who do you think knows the truth? Does President Clinton, every time he stands up in front of us, know what's going on? Does he know all this is happening? I mean, who knows?
@@ -697,7 +697,7 @@ He would have that kind.
 Okay, what I'm trying to get to is where is this held? Do you think
 
 [00:59:01] Michael Lindemann:  
-it is held in compartments throughout the intelligence and of the army, or the pardon me, the military intelligence and the civilian intelligence community? But it is so highly compartmentalized that I do not believe more than a handful of people in this country really have direct access to all the information.
+It is held in compartments throughout the intelligence and of the army, or the pardon me, the military intelligence and the civilian intelligence community? But it is so highly compartmentalized that I do not believe more than a handful of people in this country really have direct access to all the information.
 
 We instituted in the wake of World War II a new kind of institutional secrecy: the compartmentalization of top secret material, so that need to know became a kind of lock and key mechanism.
 
@@ -710,10 +710,10 @@ Well, the big the big war cry, Michael, has always been, look, our government is
 Quite frankly, one of the best pieces of disinformation they ever put out was that the government can't keep a secret. That's just one of the wonderful ways the public is persuaded
 
 [01:00:17] Michael Lindemann:  
-that government doesn't very very very
+That government doesn't very very very
 
 [01:00:20] Art Bell:  
-just have proof they can keep a secret. We just have proof they can keep a secret.
+Just have proof they can keep a secret. We just have proof they can keep a secret.
 
 [01:00:25] Michael Lindemann:  
 I absolutely can keep a secret, and as a matter of fact, I get to train it on how to prove that they can keep a secret, which I think will teach a lot of people a lot of things.
@@ -851,13 +851,13 @@ Yes, that generally would be my view.
 I choose the latter view, and that does not that's that does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very very dicey, and if you throw aliens in that,
 
 [01:12:12] Art Bell:  
-well, that that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
+Well, that that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
 
 [01:12:30] Michael Lindemann:  
 My belief is that they will hope against hope that that will be its function, and that makes their job of handling the aliens so very very delicate. Yes. Because aliens can either tip us over the cliff,
 
 [01:12:42] Art Bell:  
-right?
+Right?
 
 [01:12:43] Michael Lindemann:  
 Or they can be the linchpin that pulls us together, and I do believe that if a story actually comes from the government, it will be a calculated effort to unify behind this enormous new reality. That's the only thing I can imagine that they would try to do.
@@ -889,16 +889,16 @@ Maybe there are some who are standing by to see if they can lend a hand or step 
 But all of that is, you know, wild supposition. The fact is, if we look only at the human situation, we are right on the edge between being able to move into the 21st century with terrific momentum and terrific promise, or kind of teetering off the cliff and just going and just
 
 [01:16:04] Art Bell:  
-kind of like the Bills in the second half,
+Kind of like the Bills in the second half,
 
 [01:16:07] Michael Lindemann:  
-right, right. You know, bombing ourselves back to the stone age, as it were.
+Right, right. You know, bombing ourselves back to the stone age, as it were.
 
 [01:16:10] Art Bell:  
 Yeah.
 
 [01:16:13] Michael Lindemann:  
-And if I, you know, I think anyone in government today has taken on the most thankless, difficult task they possibly can. It's it's a nightmare.
+And if I, you know, I think anyone in government today has taken on the most thankless, difficult task they possibly can. It's a nightmare.
 
 [01:16:21] Art Bell:  
 Would you, would you, if you were in government, would you, would you want to have it? Would you want to be deciding what to do about all this? I suppose you would actually. You spend all your time thinking about the future and about this sort of thing. So, my presumption is that you you would want the task that were given to you.
@@ -914,7 +914,7 @@ People know things are going on, Art, and the longer we don't tell them, the les
 It is,
 
 [01:17:24] Michael Lindemann:  
-frankly, that mistrust is absolutely appropriate and well deserved. Government has no right to expect the people to trust them the way they have been behaving.
+Frankly, that mistrust is absolutely appropriate and well deserved. Government has no right to expect the people to trust them the way they have been behaving.
 
 But at any moment, a government can say, "All right, clean slate. We are going to we're going to start again to trust the people, and because we will trust the people, the people can decide whether to trust us." I don't think we have any other choice. It's going to get very ugly if they don't take that step.
 
@@ -922,7 +922,7 @@ But at any moment, a government can say, "All right, clean slate. We are going t
 Present trends noted. Are we, in your opinion, headed to the end of this century? You gave two possibilities: one that we go over and we learn and we progress and we prosper, and the other that we fall down and fail at the last moment. What would you have to predict right now?
 
 [01:18:15] Michael Lindemann:  
-Truth is, it's it's a it's a toss up. All my indicators are that it is that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
+Truth is, it's a it's a toss up. All my indicators are that it is that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
 
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
@@ -1002,7 +1002,7 @@ Now Linda was quite shocked, as a matter of fact, when this man, I believe, I do
 Right.
 
 [01:26:12] Michael Lindemann:  
-But I think we have to recognize that the material is is viscerally very very agitating. I mean, it's it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
+But I think we have to recognize that the material is is viscerally very very agitating. I mean, it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
 
 [01:26:37] Art Bell:  
 But if you look at her book carefully and you read the documentation, I understand how he came to that conclusion. There are things that are very difficult for us. Sexual organs removed from animals. I don't need to go through the list. You know what it is, and a lot of it does seem, frankly, very disturbing. I mean, would friends do that?
@@ -1095,7 +1095,6 @@ How how do you feel about you know Vallée thought you know with Jung's feeling 
 [01:32:44] Michael Lindemann:  
 Right.
 
-[01:32:44] Michael Lindemann:  
 Well, now you've raised a very interesting question. Vallée is one of several people who has suggested that all of this represents what he calls a control system and that the control system is actually being operated by the beings we call alien.
 
 He's not at all convinced, by the way, that those beings are, you know, are flesh and blood creatures that like ourselves. But they may be operating at a different level of reality. He's very open to the concept of extra-dimensional beings, parallel universes, and so forth.
@@ -1168,7 +1167,7 @@ If you're not convinced of that, then perhaps we would have to go a few more rou
 Well, Michael,
 
 [01:37:03] Michael Lindemann:  
-not trivial.
+Not trivial.
 
 [01:37:05] Caller 2:  
 Excuse me, Michael.
@@ -1260,7 +1259,7 @@ I think it's just going to be called Roswell.
 Roswell,
 
 [01:41:16] Michael Lindemann:  
-and I think people should know that it is a that it is a somewhat fictionalized scenario, but based very very closely on the known evidence.
+And I think people should know that it is a that it is a somewhat fictionalized scenario, but based very very closely on the known evidence.
 
 Now, as for the fact that witnesses are dying off, you're quite right, caller, but there are more today still, more than 30 living eyewitnesses, firsthand eyewitnesses to the wreckage and/or the bodies.
 
@@ -1320,7 +1319,7 @@ But for those of the faithful who need some reassurance, I personally feel it's 
 Mike
 
 [01:45:38] Michael Lindemann:  
-is going to change our basic relationship to deity.
+Is going to change our basic relationship to deity.
 
 [01:45:41] Art Bell:  
 All right, we've got to hold it there, Michael. Our time is way up.

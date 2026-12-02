@@ -244,7 +244,7 @@ Because I was a Vegas policeman many, many years ago. In fact, your sheriff ther
 Oh yes.
 
 [00:15:33] Joe Arpaio:  
-was my lieutenant 40 years ago.
+Was my lieutenant 40 years ago.
 
 [00:15:36] Art Bell:  
 I'll be darned.
@@ -343,7 +343,7 @@ Do you feel a kinship with Sheriff Mack with regard to his attitude about Brady?
 Hey, he's the elected sheriff down in that county. I know him very well. He has to make his own decisions, bite the bullets. I'm biting the bullets on what I'm doing today. I bit the bullets when I sent the posse to the malls, when I sent the posse down to Van Buren to arrest prostitutes, so I'm biting a lot of bullets. I have some critics around here. They're probably waiting for me to-
 
 [00:19:56] Art Bell:  
-make a mistake.
+Make a mistake.
 
 [00:19:57] Joe Arpaio:  
 But I have to take the chance. I have to protect the lives of the people. And if I mess up, I'll go public. I'll apologize, and that's why I was elected sheriff to help the people, and that's what I'm going to do.
@@ -397,7 +397,7 @@ Wonderful. What an incredible operation. How long had you been doing this, Sheri
 Oh, I- By the way, I've been the sheriff for about a year and a half. I used to be with the Federal Drug Enforcement Administration for thirty years. I was a director in Mexico and South America and Turkey and all over the country. So I do have a little law enforcement experience.
 
 [00:23:23] Art Bell:  
-right?
+Right?
 
 [00:23:23] Joe Arpaio:  
 And I was also a police officer in D.C. and also in Vegas. And I bring that out because I'm not an amateur after 33 years of law enforcement experience.
@@ -685,7 +685,7 @@ You know, unfortunately, politicians sometimes seem to tell you what you want to
 Yeah, in a sense.
 
 [00:41:04] Joe Arpaio:  
-you become a politician. But I'm a cop also. But I- you have to call it like it is, and I think that's one reason I'm surviving this, is that I tell the truth and I go to the people and make these decisions, and I'll have to face the consequences if I make a mistake.
+You become a politician. But I'm a cop also. But I- you have to call it like it is, and I think that's one reason I'm surviving this, is that I tell the truth and I go to the people and make these decisions, and I'll have to face the consequences if I make a mistake.
 
 And let me just say this. I'm the sheriff. I'm responsible for whatever happens to my organization. I take the heat if one of my deputies or possemen do something wrong. I'm responsible, and I know I have to face the music if that occurs.
 
@@ -961,7 +961,7 @@ Waco? I see.
 Yeah, if, if [unclear: thank would]-
 
 [00:55:00] Caller 13 (Bryce):  
-be your reaction?
+Be your reaction?
 
 [00:55:01] Art Bell:  
 All right, thank you, thank you, caller. What would be your reaction if the feds were moving in your county, Sheriff?
@@ -987,7 +987,7 @@ We just had a riot in the federal prison up here in Phoenix
 Right.
 
 [00:56:13] Joe Arpaio:  
-a few months ago, and you probably saw that piece about that prison on the Crusaders when they compare that prison with my tents. But I went up there, and I tried to- I did- to quell that riot. And some people said, "Sheriff, why are you there? That's a federal prison." And my answer was, "Is that in the county? Well, yeah. Well, am I the county sheriff? Yeah. Well, that's why I was there."
+A few months ago, and you probably saw that piece about that prison on the Crusaders when they compare that prison with my tents. But I went up there, and I tried to- I did- to quell that riot. And some people said, "Sheriff, why are you there? That's a federal prison." And my answer was, "Is that in the county? Well, yeah. Well, am I the county sheriff? Yeah. Well, that's why I was there."
 
 I don't care if it's a federal building, a state building. It's still the county of Maricopa, and I'm still the sheriff, elected by all the people here. So I have to make those decisions. And let me tell you something. I don't have an ego. I mean, I did my 33 years, and I know the day I leave this office, they'll say, "Joe who?" I understand that, but I have to do what I feel is right while I'm in office, and that's what I do.
 
@@ -1102,7 +1102,7 @@ Everyone talks about how bad crime is and this and that, and
 Yes.
 
 [01:03:45] Caller 17:  
-and I understand it to be so in maybe some of the big cities, but you know I've never ever seen anyone mugged. I've never been mugged. My car's never been broken into.
+And I understand it to be so in maybe some of the big cities, but you know I've never ever seen anyone mugged. I've never been mugged. My car's never been broken into.
 
 [01:03:54] Art Bell:  
 Now I'm curious, where are you?
@@ -1637,7 +1637,7 @@ Well, here's where Charlie runs afoul of ignorance of California law. Temporary 
 Yes.
 
 [01:47:50] Caller 24:  
-that's no longer a possibility in California. He can be not guilty by reason of insanity, but I think that would be about impossible to prove. Look at the letter he wrote. He was in full command of his senses.
+That's no longer a possibility in California. He can be not guilty by reason of insanity, but I think that would be about impossible to prove. Look at the letter he wrote. He was in full command of his senses.
 
 [01:48:03] Art Bell:  
 I think it works in under 10% of the cases.
@@ -1722,7 +1722,7 @@ If I may be facetious, so what if he's innocent? You know, O.J. would not be the
 First.
 
 [01:52:11] Caller 25 (Tim):  
-innocent person to go to jail.
+Innocent person to go to jail.
 
 [01:52:13] Art Bell:  
 Well-
@@ -1752,7 +1752,7 @@ To be real honest, I probably have. I mean, I just- but then again, I'm a victim
 Well-
 
 [01:53:01] Caller 25 (Tim):  
-have one side of-
+Have one side of-
 
 [01:53:02] Art Bell:  
 Yeah. See, free media. That's what we have. We really do. No matter what people say, the media is still very free, and it is slanted in every direction imaginable.
@@ -1848,7 +1848,7 @@ Yeah, yeah. That- they shouldn't have done that.
 I don't think so either. They shouldn't have done-
 
 [01:56:10] Caller 26:  
-it either.
+It either.
 
 [01:56:11] Art Bell:  
 Thank you, sir. I agree. They should not have done that. Toll-free line, you're on the air. Hello.
@@ -2036,7 +2036,7 @@ What- you know, my father was a war hero. I had a brother that was in Vietnam, a
 Yeah.
 
 [02:03:04] Caller 29:  
-in less than two years.
+In less than two years.
 
 [02:03:05] Art Bell:  
 That's right.
@@ -2102,7 +2102,7 @@ Well, why do you hope? Let's start with why do you hope he's found guilty? You a
 Well, I think people worship these sports heroes so much, and maybe, maybe if he is found guilty-
 
 [02:04:31] Art Bell:  
-that'll take him down a peg or two, huh?
+That'll take him down a peg or two, huh?
 
 [02:04:33] Caller 30 (John):  
 Yeah, and maybe, maybe people will stop worshiping these sports heroes so much.
@@ -2114,10 +2114,10 @@ Well, I guess it would have that effect. Don't you think, though, that that that
 I think it would be helpful because people place just too-
 
 [02:04:55] Art Bell:  
-much stock,
+Much stock,
 
 [02:04:56] Caller 30 (John):  
-far too much attention on sports. It's ridiculous.
+Far too much attention on sports. It's ridiculous.
 
 [02:04:59] Art Bell:  
 I see. That's a wild reason to hope for a conviction, but I appreciate your call, sir. Gonna take him down a peg or two. Hope he's convicted. Does it matter whether he actually did it or not? No. It's just that people idolize these sports people too much. Glad to see him go.
@@ -2851,7 +2851,7 @@ I suppose it is, given the fact that Blacks make up what, 11 percent of the Amer
 That's roughly correct, yes.
 
 [02:40:01] Caller 40:  
-over a third of the prison population.
+Over a third of the prison population.
 
 [02:40:04] Art Bell:  
 That's correct.
@@ -2923,7 +2923,7 @@ Dick-
 Rogers, man. Yep.
 
 [02:42:07] Caller 41:  
-and the guy for the ATF Houston director out there. So they got the right people. I mean, they're suing the right people.
+And the guy for the ATF Houston director out there. So they got the right people. I mean, they're suing the right people.
 
 [02:42:17] Art Bell:  
 Where do you think it will go?
@@ -3123,13 +3123,13 @@ On your baby formula-
 Yes.
 
 [02:49:37] Caller 45 (the long-haired conservative):  
-talking about-
+Talking about-
 
 [02:49:37] Art Bell:  
 Yes, yes.
 
 [02:49:38] Caller 45 (the long-haired conservative):  
-when [unclear: the] first heard about it, there was a news report that said that [unclear: the] Central and South America there was a black market for it, and they were doubling and tripling their profits.
+When [unclear: the] first heard about it, there was a news report that said that [unclear: the] Central and South America there was a black market for it, and they were doubling and tripling their profits.
 
 [02:49:52] Art Bell:  
 No, yes.
@@ -3141,7 +3141,7 @@ So, I just wanted to call and let you know about that. And on O.J. Simpson,
 Right?
 
 [02:49:59] Caller 45 (the long-haired conservative):  
-personally, I think he's covering for his kids. He's protecting them in some way.
+Personally, I think he's covering for his kids. He's protecting them in some way.
 
 [02:50:05] Art Bell:  
 You do, huh?
@@ -3177,7 +3177,7 @@ You know, I went through something like this with my first wife to the point whe
 Kill?
 
 [02:51:09] Caller 45 (the long-haired conservative):  
-kill myself. To- you know, I was that mad. You know, I was ready to make her pay with me taking my life in our own home. You know, knowing she was sleeping with somebody else.
+Kill myself. To- you know, I was that mad. You know, I was ready to make her pay with me taking my life in our own home. You know, knowing she was sleeping with somebody else.
 
 [02:51:23] Art Bell:  
 How did you manage to not do that?

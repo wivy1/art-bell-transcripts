@@ -2,7 +2,6 @@
 **Date:** 1994-07-03  
 **Host:** Art Bell  
 **Guest:** Michael Lindemann  
-**Contributors:** Linda Moulton Howe (correspondent), Dennis Clayborn (recorded interviewee)  
 **Topics:** Crop Circles, Animal Mutilations, UFO Secrecy  
 
 [00:00:00] Art Bell:  
@@ -62,7 +61,7 @@ It's a gutsy thing to do, Linda. Go ahead.
 Yeah, I know. Well, if this is the only way I know to make this contact in terms of reports,
 
 [00:06:58] Art Bell:  
-fast, yes.
+Fast, yes.
 
 [00:06:58] Linda Moulton Howe:  
 The number would be area code two one five four nine one nine eight four zero, and I will talk with people, and we will see if there is some formation that does occur someplace. We will try to work with Dr. Levengood to get plants to him, and so I would be the contact point.
@@ -352,7 +351,7 @@ So, so, so, "Dang those vows! I'm going to talk." We have, of course, hundreds o
 Let me just stop you long enough to say, did you- you know, her report tonight was particularly interesting? I could never make the connection with the helicopters because that would mean government. But her little story about frequencies monitored and units dispatched in areas of activity, all of a sudden, that made some sense, Michael.
 
 [00:36:06] Michael Lindemann:  
-Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicopters around the mutilation event has always been one of the big puzzles, and and I think it still is. But I think Linda's on the right track because it seems to me that it is it is extremely improbable that we - that is to say, our military or our people, whoever they are - are conducting the mutilations per se. And yet I am quite sure they must be extremely interested, perhaps even deeply concerned about this. And yes, they would be monitoring this.
+Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicopters around the mutilation event has always been one of the big puzzles, and I think it still is. But I think Linda's on the right track because it seems to me that it is it is extremely improbable that we - that is to say, our military or our people, whoever they are - are conducting the mutilations per se. And yet I am quite sure they must be extremely interested, perhaps even deeply concerned about this. And yes, they would be monitoring this.
 
 Now, there should be- if we understand anything at all about alien propulsion, it seems to me that one thing that we're aware of is that there are very very strong and probably characteristic microwave signatures associated with low-level UFO activity. We have lots of evidence that that's the case. Indeed, that may be directly involved in the creation of crop circles. That- it remains to be proven, but it's a possibility.
 
@@ -721,7 +720,7 @@ I and a number of other key people in the field, in fact, people who are really 
 
 But the point would be that we would begin to have a a concentrated online information sharing, information synthesizing process.
 
-Now, this project has been in development for more than six months. It is still not ready for public disclosure. I have to be rather reticent about it, and and we are not at all ready to start, you know, telling people how to subscribe.
+Now, this project has been in development for more than six months. It is still not ready for public disclosure. I have to be rather reticent about it, and we are not at all ready to start, you know, telling people how to subscribe.
 
 But I will say this: I am now, after recent developments, I am now confident that this project is going to come to fruition, that it will involve a more or less astounding array of high-quality researchers when it comes online. And I'm very happy to have played a role in in causing this thing to occur. And I would love to tell all your your listeners right now how they can just sign up and do it.
 
@@ -815,7 +814,7 @@ Yes, I am. I want to make a quick comment before you pick up the phone there. Th
 All,
 
 [01:14:06] Michael Lindemann:  
-and I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the the real details of the red mercury problem.
+And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the the real details of the red mercury problem.
 
 But I will say, generally speaking, that we have to be very careful when we when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from from the former Soviet states, and even a lot of it missing from our own nuclear situation.
 
@@ -924,7 +923,7 @@ Thank you.
 I've promoted your book quite a bit, Six Viewpoints. I consider it a quintessential book, along with Linda Moulton Howe's new book, Glimpses of Other Realities.
 
 [01:21:09] Michael Lindemann:  
-I'm I'm flattered that you would compare my book with hers. Hers is magnificent.
+I'm flattered that you would compare my book with hers. Hers is magnificent.
 
 [01:21:13] Caller 4:  
 Now, Michael, a few years ago, you made a prediction that as E.T. information became analyzed, it would appear that the human race started independently around the globe. It seems like you've been vindicated.
@@ -942,7 +941,7 @@ He made a prediction a couple years ago that as a lot of this information became
 Yeah, yeah.
 
 [01:21:42] Caller 4:  
-that it would be believed that the human race evolved around the globe, not just in the one place as as is commonly believed, but throughout the planet.
+That it would be believed that the human race evolved around the globe, not just in the one place as as is commonly believed, but throughout the planet.
 
 [01:21:52] Michael Lindemann:  
 Oh, I see what you're getting at. Okay, I see what you're getting at.
@@ -1225,10 +1224,7 @@ Possibility number two: some governmental or quasi-governmental entity is in pos
 
 Third possibility is aliens.
 
-Any way you slice it, we've got a serious problem here. Neither one of those possibilities is trivial. We have to find out what it is, and for, and to treat it with a completely open mind, we have to accept that some cases may fall in any one of those boxes. But I will say this:
-
-[01:45:00] Michael Lindemann:  
-On balance, I believe data shows that the best probability is that some cases are alien.
+Any way you slice it, we've got a serious problem here. Neither one of those possibilities is trivial. We have to find out what it is, and for, and to treat it with a completely open mind, we have to accept that some cases may fall in any one of those boxes. But I will say this: On balance, I believe data shows that the best probability is that some cases are alien.
 
 [01:45:07] Art Bell:  
 All right.
@@ -1264,7 +1260,7 @@ Okay. First of all, that Roswell -
 Mhm.
 
 [01:45:33] Caller 10:  
-thing. The declaration. My phone might be bugged, by the way, because of that. I hope you understand that. Okay, Michael?
+Thing. The declaration. My phone might be bugged, by the way, because of that. I hope you understand that. Okay, Michael?
 
 [01:45:43] Michael Lindemann:  
 No problem.

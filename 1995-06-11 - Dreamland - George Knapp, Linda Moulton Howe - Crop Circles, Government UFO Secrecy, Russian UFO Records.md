@@ -2,7 +2,6 @@
 **Date:** 1995-06-11  
 **Host:** Art Bell  
 **Guest:** George Knapp  
-**Contributors:** Linda Moulton Howe (correspondent), Tom Blower (recorded witness), Jim Metzner (recorded feature host), Kate Burns Ottavino (recorded feature interviewee)  
 **Topics:** Crop Circles, Government UFO Secrecy, Russian UFO Records  
 
 [00:00:15] Art Bell:  
@@ -30,7 +29,7 @@ All right.
 That report now from Linda Moulton Howe.
 
 [00:06:50] Tom Blower:  
-was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green, very bright, and it's sort of dancing around in the sky. And at one point, there was like several like white bits dropping off it. You know, like it looked like sparks.
+Was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green, very bright, and it's sort of dancing around in the sky. And at one point, there was like several like white bits dropping off it. You know, like it looked like sparks.
 
 [00:07:12] Linda Moulton Howe:  
 White sparks.
@@ -218,7 +217,7 @@ All right. I welcome communication on all kinds of subjects to Linda Moulton How
 Since they're in all the big bookstores now,
 
 [00:14:24] Linda Moulton Howe:  
-we're trying. We're trying.
+We're trying. We're trying.
 
 [00:14:25] Art Bell:  
 All right, Linda. Excellent. We will speak with you next week.
@@ -232,13 +231,13 @@ Thanks a million. That's Linda Moulton Howe, and again, acknowledged to be the w
 Now, somebody I haven't talked to in a long time. His name is George Knapp. He's an investigative journalist. He's been in and out of various forms of investigative journalism, I guess, for years. I guess I'd rather let him tell you about it. Hi, George. How
 
 [00:15:33] George Knapp:  
-you doing, Art? Great to be back on the show.
+You doing, Art? Great to be back on the show.
 
 [00:15:35] Art Bell:  
 Oh, it's good to have you, George. You're probably better equipped than I am to speak of your career. It's been a really interesting career. When I first came to Las Vegas, I think you were the anchor person on Channel Eight. That's what I recall. That's
 
 [00:15:52] George Knapp:  
-true.
+True.
 
 [00:15:53] Art Bell:  
 And so you might want to start a little before that and kind of carry us through who you are and where you've been, because you know I've got a lot of new affiliates and they don't know you.
@@ -593,7 +592,7 @@ Provo, Utah. Yes, sir.
 I was interested when your guest mentioned that there were some things going on down in St. George. I have family down there, and I hadn't heard of anything. Is there- is this the first time anything has been going on down there in St. George?
 
 [00:57:11] George Knapp:  
-No, it's been going on for approximately the last eight months or so. Sometimes the events happen three, four, five times a day. It's not every day, but it will start. Whoever is doing it doesn't work weekends. It's strictly a Monday through Friday phenomenon. I think it's it's within about a 40-mile radius around the Dammeron Valley is what's been described to me.
+No, it's been going on for approximately the last eight months or so. Sometimes the events happen three, four, five times a day. It's not every day, but it will start. Whoever is doing it doesn't work weekends. It's strictly a Monday through Friday phenomenon. I think it's within about a 40-mile radius around the Dammeron Valley is what's been described to me.
 
 [00:57:34] Caller 1:  
 Okay. One other question. I need to know the number of any local UFO groups around here. Do you have that kind of information?
@@ -640,7 +639,7 @@ It's a similar story with our Russian material. You know, documented proof from 
 It is true. Richard did a story, as you know. He thinks there are some very tall, crystalline-like structures on the moon, and he did a story about the disappearance of one of our satellites. And he believes that it collided as it was coming down with one of these structures. And his technical explanation of the way the signal disappeared almost demanded that what he suggested occurred - the way the signal disappeared. Have you heard him describe that? I-
 
 [01:00:30] George Knapp:  
-have not. I'm sorry.
+Have not. I'm sorry.
 
 [01:00:32] Art Bell:  
 It's quite remarkable. In other words, when a spacecraft turns away or the antenna is somehow oriented in a different direction suddenly, the signal- or if it were to explode, the signal would disappear in certain milliseconds. They'd actually be able to hear it occurring. But the way it apparently collided with this thing, the signal was just instantly gone, as though the antenna suddenly was whipped around. And I'm sure that it was. It was very, very interesting story.
@@ -674,7 +673,7 @@ And then about five years ago, here my son called me out, "Mom, come look," and 
 Oh.
 
 [01:02:10] Caller 3 (Wilma):  
-big triangular, no sound, no nothing.
+Big triangular, no sound, no nothing.
 
 [01:02:13] Art Bell:  
 I'm sorry. Where? So- yeah, where are you located again?
@@ -870,7 +869,7 @@ I. I live there. All right, turn your radio off, sir.
 Turn your radio
 
 [01:10:20] Art Bell:  
-down. No, turn it off. Ah. Otherwise, it'll confuse you.
+Down. No, turn it off. Ah. Otherwise, it'll confuse you.
 
 [01:10:24] Caller 7:  
 Okay, Mr. Bell.

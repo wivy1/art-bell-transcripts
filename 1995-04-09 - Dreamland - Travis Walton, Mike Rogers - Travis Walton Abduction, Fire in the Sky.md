@@ -280,7 +280,7 @@ Six in the truck and Travis-
 [unclear: face]
 
 [00:10:54] Art Bell:  
-out there under the craft.
+Out there under the craft.
 
 [00:10:58] Art Bell:  
 So there's Travis under the craft. How much time went by, Travis, before- before your memory either ends or that bolt of light hit you?
@@ -324,7 +324,7 @@ It wasn't. I don't even know if it was showed in the movie two or three seconds 
 More-
 
 [00:13:17] Mike Rogers:  
-immediately seeing him hit the ground.
+Immediately seeing him hit the ground.
 
 [00:13:19] Art Bell:  
 You thought he was dead?
@@ -484,7 +484,7 @@ Okay, Mike. So here you are, I guess, headed back up the hill with everybody in 
 [00:22:21] Mike Rogers:  
 A lot slower. Yeah, we, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and and we did get back to the site where, where this had happened.
 
-Upon doing so, since the thing was gone and and there was no trace of it, it took a little bit of time to actually make certain that we had the the right clearing. But once we had done that and were certain we had the the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
+Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the the right clearing. But once we had done that and were certain we had the the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
 [00:23:20] Art Bell:  
 No depression in the ground, like in the cartoons? You know, a Travis Walton depression in the ground.
@@ -540,7 +540,7 @@ But, you know, from what we saw of of the way that this thing hit him and how he
 So he had to be taken?
 
 [00:26:07] Mike Rogers:  
-Yeah. Well, everything put together, all this put together, it made that very strong. And by the time we left there to head back down the hill to to notify the authorities, we felt that he he was taken. I mean, it was it was a real strong feeling. We had no other explanation, and we know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and and we were certain that he had been abducted.
+Yeah. Well, everything put together, all this put together, it made that very strong. And by the time we left there to head back down the hill to to notify the authorities, we felt that he he was taken. I mean, it was it was a real strong feeling. We had no other explanation, and we know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and we were certain that he had been abducted.
 
 [00:26:40] Art Bell:  
 All right, so you guys drove back to town, probably half in a state of shock the whole way, and reached this cafe gas station that they showed in the movie. Is that accurate?
@@ -645,7 +645,7 @@ Well, you had to know one of the places, places those chips were going to fall w
 At the time, we, you know, I I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if if we told them about the UFO.
 
 [00:31:37] Art Bell:  
-I know. I'm I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
+I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
 
 [00:32:09] Travis Walton:  
 Well, you know, I I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, "How could you go off and leave your friend like this?" You know.
@@ -698,7 +698,7 @@ I think he was the only one of the three police officers that we met with that t
 Here's a guy who probably knew you. It's pretty small town there, and he he knew your character. So,
 
 [00:34:37] Mike Rogers:  
-well, in reality, he had actually had a sighting himself not too long before that, a few months or years before that. And I guess from what I've heard, this this was what made him at least open open-minded to the possibility. He never just totally believed it, but it left him open enough to where he could take what we were saying serious to an extent.
+Well, in reality, he had actually had a sighting himself not too long before that, a few months or years before that. And I guess from what I've heard, this this was what made him at least open open-minded to the possibility. He never just totally believed it, but it left him open enough to where he could take what we were saying serious to an extent.
 
 [00:35:01] Art Bell:  
 Sure.
@@ -713,7 +713,7 @@ Which which they did. I guess the movie showed helicopters out.
 Oh yeah, it was-
 
 [00:35:10] Art Bell:  
-dog dog teams, the whole thing.
+Dog dog teams, the whole thing.
 
 [00:35:11] Mike Rogers:  
 Four days' worth of searching altogether.
@@ -757,7 +757,7 @@ Meanwhile, back in town at this point, how many people started thinking that you
 Right.
 
 [00:37:11] Art Bell:  
-had dispatched Travis?
+Had dispatched Travis?
 
 [00:37:14] Mike Rogers:  
 Well, there were people who thought that almost immediately. In fact, you know, in the movie they they have the- Travis's brother called Dan.
@@ -776,7 +776,7 @@ The other brother was totally the opposite. He was hot mad. He was certain that 
 Well, I'm sorry to say it, but I can- I have sympathy with that. I mean, if somebody- by the way, you two, I've seen a craft myself, so I have a lot of sympathy with the story you're telling. But if you came back with a story that, "Sorry, your brother's gone, may, may be dead. We saw him hit. He looked like he was dead, and it was aliens." You know, that story's not going to go down real easily. Well,
 
 [00:38:30] Mike Rogers:  
-that's what I say. It's funny. The one brother took it that way. He he believed that foul play was involved, while the other one, the one that knew me best, was completely supportive and believed everything that we said about it. So two two brothers, full brothers, took it exactly opposite from each other.
+That's what I say. It's funny. The one brother took it that way. He he believed that foul play was involved, while the other one, the one that knew me best, was completely supportive and believed everything that we said about it. So two two brothers, full brothers, took it exactly opposite from each other.
 
 [00:38:48] Art Bell:  
 Interesting.
@@ -835,7 +835,7 @@ I'm sure you were thinking, "Travis is never going to be found. I'm either going
 Yeah, by the fourth day of the search- by the second day of the search, those those accusations were beginning to arise, and and and by the end of the fourth day of the search,
 
 [00:41:01] Art Bell:  
-they were hot and heavy.
+They were hot and heavy.
 
 [00:41:02] Mike Rogers:  
 It was full-blown. Yeah.
@@ -1125,7 +1125,7 @@ You know, that, that's something that really bothered me because, you know, the 
 Sure.
 
 [00:56:25] Travis Walton:  
-couldn't have been, couldn't have been, more than an hour or so at the most, probably less than an hour.
+Couldn't have been, couldn't have been, more than an hour or so at the most, probably less than an hour.
 
 And in the, in this, this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was- this coming to was soon after I was taken on board or, or, or later on.
 
@@ -1348,7 +1348,7 @@ And then on the way back, they said something that kind of let me know, you know
 As you-
 
 [01:06:55] Travis Walton:  
-broke down at that point.
+Broke down at that point.
 
 [01:06:56] Art Bell:  
 As you look back on this now, Travis, do you think you were taken just because you were crazy enough to walk out there under that craft? Do you think they decided you were a target of opportunity? Do you have any idea what they wanted with you?
@@ -1439,7 +1439,7 @@ So we, we finally, reluctantly but finally, agreed to the- to these tests and to
 Wow!
 
 [01:13:35] Mike Rogers:  
-taking a lie detector test, passed two separate tests with two separate lines of evidence.
+Taking a lie detector test, passed two separate tests with two separate lines of evidence.
 
 [01:13:38] Art Bell:  
 I was about to ask that. Travis took one himself?
@@ -1565,7 +1565,7 @@ I, I, I just wasn't up to talking for for quite a while, you know.
 You still don't like talking about it, do you?
 
 [01:19:37] Travis Walton:  
-No, it's it's still kind of upsetting, but you know I feel that it's important to set the record straight.
+No, it's still kind of upsetting, but you know I feel that it's important to set the record straight.
 
 [01:19:43] Art Bell:  
 Maybe it's important for you, too, because every time you go through this, maybe a little, you know, like another piece of it, or the pressure of it falls away from you a little bit.
