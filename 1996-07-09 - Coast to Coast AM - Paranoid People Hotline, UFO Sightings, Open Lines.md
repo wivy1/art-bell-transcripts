@@ -60,10 +60,7 @@ SMI. The guy used language, you know.
 SMI.
 
 [00:25:44] Art Bell:  
-The SMI. SMI. SMR. SMR. Is that what you
-
-[00:25:52] Unknown Speaker 3:  
-Mean?
+The SMI. SMI. SMR. SMR. Is that what you mean?
 
 [00:25:52] Caller 1 (Jim):  
 Yeah.

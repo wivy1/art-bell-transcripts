@@ -948,58 +948,54 @@ Holy Blood, Holy Grail has a lot of the very, very same information that we have
 [01:27:15] Art Bell:  
 Yeah, but in the meantime, if Salman Rushdie is out there, he he could probably sublet you some space for a while here. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-[01:27:26] Caller 13:  
+[01:27:26] Caller 13 (Ken):  
 All right, how in the world are you?
 
 [01:27:27] Art Bell:  
 Well, you're listening.
 
-[01:27:31] Caller 13:  
+[01:27:31] Caller 13 (Ken):  
 This is Ken from Arkansas.
 
 [01:27:32] Art Bell:  
 Yes, Ken.
 
-[01:27:33] Caller 13:  
+[01:27:33] Caller 13 (Ken):  
 I've been listening to this, and I'd like to ask him just a few quick questions, and maybe gain a different perspective here.
 
 [01:27:41] Art Bell:  
 Okay.
 
-[01:27:41] Caller 13:  
-The first one is, let me ask you, Robert. do you believe that Caesar crossed the Rubicon? Do you believe that Alexander the Great conquered most of known world? Do I believe that? Yeah.
+[01:27:41] Caller 13 (Ken):  
+The first one is, let me ask you, Robert. do you believe that Caesar crossed the Rubicon? Do you believe that Alexander the Great conquered most of known world?
 
-[01:27:59] Robert Morning Sky:  
+[01:27:56] Robert Morning Sky:  
+Do I believe that? Yeah.
+
 Well, you know, again, it comes down to the question of you know George Washington was the first president. Do I believe that? There are records and documentations to show that. Perhaps the better way to put it is that I accept that because it is you know a matter of record. On the other hand, I'm the first to say that historical records can be altered. So, based on the fact that there appear to be historical records to support what you have suggested, yes, I am not, however, against saying that perhaps they were fabricated and they may be false.
 
-[01:28:27] Caller 13:  
-Well, there seems to be said of your research then, right? Oh, absolutely. That precisely the case. I, as I said, all I want to do is to present the research,
+[01:28:27] Caller 13 (Ken):  
+Well, there seems to be said of your research then, right? Oh,
 
-[01:28:35] Robert Morning Sky:  
-Let people take a look at what I'm saying, and if they choose to reject it or set it aside, I have absolutely no problems with that at all. The only problem I have is of being shut and having the doors shut down, or or being asked to leave before I even get a chance to speak. And that I think goes contrary to what the whole premise of this country and religion is about. So you're absolutely correct. I could be absolutely wrong.
+[01:28:31] Robert Morning Sky:  
+Absolutely. That precisely the case. I, as I said, all I want to do is to present the research, let people take a look at what I'm saying, and if they choose to reject it or set it aside, I have absolutely no problems with that at all. The only problem I have is of being shut and having the doors shut down, or or being asked to leave before I even get a chance to speak. And that I think goes contrary to what the whole premise of this country and religion is about. So you're absolutely correct. I could be absolutely wrong.
 
-[01:28:59] Caller 13:  
+[01:28:59] Caller 13 (Ken):  
 Indeed. Well, the thing is, if you do believe that Caesar existed, Alexander, all the ancient manuscripts point to that fact. Well, there's a mountain of evidence that points that Jesus actually did exist, and he actually did die. In fact, there's writings to prove that, as far as pilots and Herod writing each other about that. There's two manuscripts that verify that. One from the sixth, seventh century, and the other one is in France. If you're familiar with those writings, also I could go through an entire list here. Clement, Traian. In addition to the scripture, there's a mountain of evidence about Jesus. In addition, I
 
 [01:29:51] Art Bell:  
 Think that's a well-made point. In other words, Robert, to embrace this fact, what you apparently now do, and I'll say that embrace this fact.
 
-It requires you to deny a very great deal of written history. Now, it requires you to say you believe you you must say you believe it is false that it has been falsified. That there has been an intentional, incredible cosmic misleading of mankind since since since long before any of us can recall or any of our many ancestors. In other words, for so much time, mankind has been so misled, so lied
+It requires you to deny a very great deal of written history. Now, it requires you to say you believe you you must say you believe it is false that it has been falsified. That there has been an intentional, incredible cosmic misleading of mankind since since since long before any of us can recall or any of our many ancestors. In other words, for so much time, mankind has been so misled, so lied to.
 
 [01:30:44] Robert Morning Sky:  
-To. That's absolutely correct. I do believe, as you know, the opening statement in the very first book that I that I put out that suggests we've been deceived, misled all along, and certainly for every book that one finds that supports one concept, you can find ones that suggest that it is false. I understand that, and that's why all all I can suggest to excuse me to the gentleman and to your listeners is let us just simply put all of that out on the table and allow the public to read to pick and choose whatever is out there, and then allow them to decide. I suggest that that is what free will and and destiny is about, and so I I will be the first one in public to say accept nothing that I say, believe none of it. Simply read it, and then you entertain it, and then you make a decision. But the gentleman is correct. I may be wrong, but then again, we must say he might be wrong too.
+That's absolutely correct. I do believe, as you know, the opening statement in the very first book that I that I put out that suggests we've been deceived, misled all along, and certainly for every book that one finds that supports one concept, you can find ones that suggest that it is false. I understand that, and that's why all all I can suggest to excuse me to the gentleman and to your listeners is let us just simply put all of that out on the table and allow the public to read to pick and choose whatever is out there, and then allow them to decide. I suggest that that is what free will and and destiny is about, and so I I will be the first one in public to say accept nothing that I say, believe none of it. Simply read it, and then you entertain it, and then you make a decision. But the gentleman is correct. I may be wrong, but then again, we must say he might be wrong too.
 
 [01:31:39] Art Bell:  
 All right, let's do one more hour. This is something. Stay where you are. Robert Morning Sky is my guest. He'll be back. Now to Robert Ghost Wolf. Robert, I. It's a funny thing. I I I started out the show this morning, not exactly knowing the direction that we were going, was kind of shocked when I figured out the direction that we were obviously going, and now I'm intrigued by the response, by what you're saying, the way you said it, by the fact that you've got your neck out a hundred miles, by the fact that you have effectively ended your career, as you have known it, changed your life, may end up being the modern day Salman Rushdie here in America, and it's a tough, it's a rough, tough position to be in, and while I don't necessarily agree with what you're saying, I am intrigued by it, Robert, and I am surprised at the guts that you've got, not the ones we've spread on the table here, the ones to come on the radio and do this.
 
-[01:33:06] Caller 13:  
-Well, I have to thank you again very much for the opportunity to to share some time with you and to
-
-[01:33:14] Robert Morning Sky:  
-To talk to the public. I think you really do. And pardon me for a moment, but I really do believe you personify individuals who are willing to listen to you know any side of of any issue,
-
-[01:33:26] Caller 13:  
-Regardless of how extreme it might be. And so
+[01:33:06] Robert Morning Sky:  
+Well, I have to thank you again very much for the opportunity to to share some time with you and to to talk to the public. I think you really do. And pardon me for a moment, but I really do believe you personify individuals who are willing to listen to you know any side of of any issue, regardless of how extreme it might be. And so
 
 [01:33:28] Art Bell:  
 I am.
@@ -1007,19 +1003,9 @@ I am.
 [01:33:29] Robert Morning Sky:  
 Your work is exemplary, and I got to thank you for it. And again, if if there's going to be a venue that's going to afford me an opportunity to say a few parting words, I'm very honored and pleased to have been able to share this time and with you. So thank you very much, and again thank you to the to the people who are calling. I'm, the you know I am also amazed.
 
-[01:33:50] Caller 13:  
 I I really did expect that we wouldn't be able to talk about this, that I would be as you put it crucified.
 
-But the very fact
-
-[01:33:58] Robert Morning Sky:  
-That people are responding as they are is what has kept me going for a year and a half. And I I really believe that people know there is
-
-[01:34:05] Caller 13:  
-Much more to what is going on than what we are being told. And so thank you to your listeners, thank you to you, thank you to the people I've worked with in the past, thank you to to the entire world for affording me the opportunity to to
-
-[01:34:18] Robert Morning Sky:  
-Express what may be considered slightly radical.
+But the very fact that people are responding as they are is what has kept me going for a year and a half. And I I really believe that people know there is much more to what is going on than what we are being told. And so thank you to your listeners, thank you to you, thank you to the people I've worked with in the past, thank you to to the entire world for affording me the opportunity to to express what may be considered slightly radical.
 
 [01:34:21] Art Bell:  
 All right. Well, back to the Inquisition. Art, how come your guest has not mentioned the following Knights of Malta, also known as Knights of Saint John, who are the Catholics or Italians; Knights Teutonics, who are the Germans and Serbs, and that is why, by the way, the UN did not want to bomb the Serbs. The Knights Templar escaped France in the 10th century, went to New York, England, and Scotland. Thus, the Scottish Right and the New York Right, excuse me, and the York Right. By the way, all of the above run the world. Any reaction to that?

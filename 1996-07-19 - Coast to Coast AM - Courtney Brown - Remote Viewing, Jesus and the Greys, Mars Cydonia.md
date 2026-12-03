@@ -1299,31 +1299,31 @@ Well, you know, it's more benign neglect than anything else, and that's the way 
 [02:42:00] Art Bell:  
 All right, fair enough. West of the Rockies, you're on the air with Dr. Brown. Hi.
 
-[02:42:06] Caller 4:  
+[02:42:06] Caller 4 (Don):  
 Hi, this is Don. I'm calling from Phoenix, Arizona.
 
 [02:42:09] Art Bell:  
 All right.
 
-[02:42:10] Caller 4:  
+[02:42:10] Caller 4 (Don):  
 I have a question about as far as the research you've done and your studies at the college there. Have you ever had a situation where any of the controlled subjects have experienced or told you about control stations dealing with influences about remote viewing of a different kind, not so controlled on a deeper level? Trying my best to attempt this. Yeah, explain
 
 [02:42:38] Courtney Brown:  
 It
 
-[02:42:38] Caller 4:  
+[02:42:38] Caller 4 (Don):  
 A
 
 [02:42:38] Courtney Brown:  
 Little bit more. I don't quite understand.
 
-[02:42:40] Caller 4:  
+[02:42:40] Caller 4 (Don):  
 I have done remote viewing with control stations throughout the United States. I have worked with the government, the military. I am a subject of a different approach of that one aspect of remote viewing, and I've wondered if they had ever seen anything of the nature of, you know, government computer systems, people literally being tapping into your brain.
 
 [02:43:09] Courtney Brown:  
 I
 
-[02:43:09] Caller 4:  
+[02:43:09] Caller 4 (Don):  
 Mean, really, touch base intensity
 
 [02:43:11] Courtney Brown:  

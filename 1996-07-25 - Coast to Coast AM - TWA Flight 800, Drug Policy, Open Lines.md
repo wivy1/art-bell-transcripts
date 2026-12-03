@@ -2331,10 +2331,10 @@ Makes the hours go faster, doesn't it?
 Oh, absolutely.
 
 [02:07:50] Art Bell:  
-Yeah. Of
+Yeah.
 
 [02:07:51] Caller 32 (Kendra):  
-Course, people think I'm a little strange, you know, because I well, Art Bell said this and Art Bell said that, and and and it's like they they look at me like I'm rather strange. But I don't look any stranger than any of the other people at your book signing. And I was very happy to shake your hand.
+Of course, people think I'm a little strange, you know, because I well, Art Bell said this and Art Bell said that, and and and it's like they they look at me like I'm rather strange. But I don't look any stranger than any of the other people at your book signing. And I was very happy to shake your hand.
 
 [02:08:06] Art Bell:  
 There was, you know, what amazed me most about the book signing.

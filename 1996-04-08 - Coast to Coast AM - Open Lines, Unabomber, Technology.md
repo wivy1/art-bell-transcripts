@@ -1539,7 +1539,7 @@ I got through.
 Yes, it seems so.
 
 [01:45:28] Caller 19:  
-This is Art Bell.
+This is Art Bell?
 
 [01:45:29] Art Bell:  
 It is. Where are you?

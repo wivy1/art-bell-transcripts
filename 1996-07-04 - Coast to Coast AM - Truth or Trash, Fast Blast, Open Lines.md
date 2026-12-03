@@ -3740,7 +3740,7 @@ Hey, Rocky, watch me pull a chupacabra out of my head.
 [02:31:49] Art Bell:  
 People are consumed with that, aren't they? Wildcard line, you're on the air.
 
-[02:31:52] Caller 181:  
+[02:31:52] Caller 181 (Anson):  
 Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go? I
 
 [02:32:04] Art Bell:  
