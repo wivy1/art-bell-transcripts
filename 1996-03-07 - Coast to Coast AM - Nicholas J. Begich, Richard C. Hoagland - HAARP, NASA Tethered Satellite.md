@@ -52,10 +52,10 @@ It's the same way they've characterized this program: purely research, scientifi
 Well, I want to give proper credit to Gusta Palma, who, when I sent him some of the NASA paperwork and he started doing the calculations, he realized that you know, if you want to generate power with a 13 mile long piece of wire, this is a very inefficient way to do it. But that it would make one bang good low frequency antenna. In fact, it would be a very low frequency ELF, extreme low frequency antenna, dangling, you know, 200 miles up, more or less, aimed straight down as a dipole, always toward the center of the Earth. And the more I look into the the the HAARP literature and what Bruce had come up with in terms of his his speculations, the more I realized that this thing really seems to have a double duty. And in fact, the power generation aspect almost was window dresseded PR. And I will give you an example of how kind of silly the the so-called power generation excuse that has been presented to us seems to be. We have an 1,100 pound satellite. The satellite itself, built by by the Italian space agency, it's crammed with all kinds of things. Which you know, I don't know how four experiments can weigh 1,100 pounds? You know we sent probes to Jupiter and Saturn, where the instrumentation weighs 10 pounds, 15 pounds, 5 pounds. What kind of scientific gear would they have crammed into this thing to weigh 1,100 pounds, gentlemen? That's the first question. The next question is: If you're going to be using a satellite deployed from the shuttle to generate electric power, then why have we been hearing for the last week that the batteries were dead? Wouldn't it make sense if you were going to perform an experiment to generate power that you would put a circuit on board the satellite so the power you generated could be used to recharge the batteries?
 
 [00:09:40] Unknown Speaker 2:  
-Of course. To
+Of course.
 
 [00:09:41] Richard C. Hoagland:  
-Demonstrate proof of principle. I mean, nowhere in this, either in the cargo bay of the shuttle or in the satellite, is there one piece of equipment designed to capture the power that's being generated.
+To demonstrate proof of principle. I mean, nowhere in this, either in the cargo bay of the shuttle or in the satellite, is there one piece of equipment designed to capture the power that's being generated.
 
 [00:09:53] Art Bell:  
 All right, can we go back to basics for a second? Here we've got this long tether out there.

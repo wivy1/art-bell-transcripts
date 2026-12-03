@@ -49,10 +49,7 @@ That's right. It was today, and so it's an exact duplicate. And look, you see th
 Minute. No, no, no. Are you blaming this volatility and the hundred and sixty-point loss the other day on the Republicans?
 
 [00:30:41] Caller 1 (Dave):  
-Yes, on the new freshman Republicans attempting to balance the budget, they're restricting the economy to deflationary levels. I've told you this over and over
-
-[00:30:49] Unknown Speaker 2:  
-Again.
+Yes, on the new freshman Republicans attempting to balance the budget, they're restricting the economy to deflationary levels. I've told you this over and over again.
 
 [00:30:50] Art Bell:  
 I think you're having an inner ear problem.
@@ -66,11 +63,8 @@ Yes, yes, you are because yes, yes, you are because none of this was made into l
 [00:31:05] Caller 1 (Dave):  
 No, there's the rational expectations model where people believe what's happening and they know that.
 
-[00:31:10] Unknown Speaker 3:  
-Or
-
 [00:31:10] Art Bell:  
-From the north, sir, you're out of your tree. I, you're out of your tree. Absolutely, you're wrong.
+Or from the north, sir, you're out of your tree. I, you're out of your tree. Absolutely, you're wrong.
 
 [00:31:16] Caller 1 (Dave):  
 Well, let me finish.
@@ -93,25 +87,31 @@ Hoover
 [00:31:27] Art Bell:  
 Did. Oh, please.I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This this is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
 
-[00:32:15] Caller 1 (Dave):  
-Yes, Jack in Charleston, South Carolina. Hello, Jack. I had a few comments on the Nightline tonight, which you said you'll be taping the West Coast.
+[00:32:15] Caller 42 (Jack):  
+Yes, Jack in Charleston, South Carolina.
+
+[00:32:17] Art Bell:  
+Hello, Jack.
+
+[00:32:17] Caller 42 (Jack):  
+I had a few comments on the Nightline tonight, which you said you'll be taping the West Coast.
 
 [00:32:23] Art Bell:  
 I am taping it as we speak, and I suspect a lot of people here in the West are watching it. What did you think? Was it good?
 
-[00:32:29] Caller 1 (Dave):  
+[00:32:29] Caller 42 (Jack):  
 Well, overall, I agree with that earlier factor, whatever, that it was pretty much a waste of time. But interesting, in the beginning of the program, the show was supposed to be an Air Force tape where they were using camera and telescope to track incoming space debris.
 
 [00:32:46] Art Bell:  
 Yes.
 
-[00:32:47] Caller 1 (Dave):  
+[00:32:47] Caller 42 (Jack):  
 And what they showed, you know, possible UFO and unknown whatever, to me looked like the Enterprise, you know, from Star Trek on edge, like in profile. That's what reminded me of. No kidding. That's what it very much remind me of one thing that there's a anthropology anthropology anthropology professor from Rutgers on, and to me, basically what he was saying was he doesn't believe there's any life anywhere in the entire universe except our planet.
 
 [00:33:17] Art Bell:  
 No kidding.
 
-[00:33:18] Caller 1 (Dave):  
+[00:33:18] Caller 42 (Jack):  
 I think that's pretty much of a brain dead person to think something like that.
 
 [00:33:22] Art Bell:  
@@ -120,49 +120,49 @@ Well, anything is possible. Short of I appreciate your call, sir, but we've got 
 [00:35:14] Art Bell:  
 On the first time caller line, you're on the air. Hello. Hello. Yes.
 
-[00:35:26] Caller 2:  
+[00:35:26] Caller 2 (Steve):  
 Hello.
 
 [00:35:26] Art Bell:  
 This
 
-[00:35:26] Caller 2:  
+[00:35:26] Caller 2 (Steve):  
 Is Steve from Tacoma.
 
 [00:35:27] Art Bell:  
 Hello, Steve.
 
-[00:35:29] Caller 2:  
+[00:35:29] Caller 2 (Steve):  
 I've been listening to your show, and you have some people out there that know a little about supernatural things, and I had something kind of freaky happen to me today.
 
 [00:35:38] Art Bell:  
 Okay.
 
-[00:35:39] Caller 2:  
+[00:35:39] Caller 2 (Steve):  
 Me and my friend were at the grocery store, so I know this wasn't something that I just saw. we're sitting there. My girlfriend was in the grocery store, and we're way down in the parking lot, and there was this crow I noticed on top of a grocery store.
 
 [00:35:52] Art Bell:  
 Oh yes.
 
-[00:35:52] Caller 2:  
+[00:35:52] Caller 2 (Steve):  
 And he was looking at us.
 
 [00:35:54] Art Bell:  
 Yes.
 
-[00:35:55] Caller 2:  
+[00:35:55] Caller 2 (Steve):  
 And I sat there, and I was joking with him, saying, you know, it's not a good thing when a crow is sitting there just staring at you because it just sat there and stared at us. Mm-hmm. And
 
 [00:36:03] Art Bell:  
 Well, it's it. That's bad enough. But if they begin to sneer at you, that's really bad.
 
-[00:36:09] Caller 2:  
+[00:36:09] Caller 2 (Steve):  
 Well, this crow just had a blank look on its face. This this face. So he was looking at it too, and we're joking around. Yeah. And then the thing just vanished in thin air, right in front of us. We didn't look away and turn back, and it was gone. It just both disappeared. It just disappeared as we're both looking at it, and we just kind of both looked at each other and.
 
 [00:36:27] Art Bell:  
 Well, I've got a little advice for you.
 
-[00:36:29] Caller 2:  
+[00:36:29] Caller 2 (Steve):  
 What's that?
 
 [00:36:31] Art Bell:  
@@ -171,25 +171,25 @@ If I were you, I wouldn't sleep tonight.
 [00:36:33] Art Bell:  
 What are you laughing at?
 
-[00:36:37] Caller 2:  
+[00:36:37] Caller 2 (Steve):  
 That's what I'm doing. That's why I'm up right now. I usually don't stay up this late, but when I do, I listen to you, and so I have no idea what that means. And
 
 [00:36:50] Art Bell:  
 Well, I don't know. I mean, do you care about your soul?
 
-[00:36:53] Caller 2:  
+[00:36:53] Caller 2 (Steve):  
 Yeah.
 
 [00:36:55] Art Bell:  
 Stay awake.
 
-[00:36:55] Caller 2:  
+[00:36:55] Caller 2 (Steve):  
 I think I'm going to be doing that for a while.
 
 [00:36:59] Art Bell:  
 See you later.
 
-[00:37:00] Caller 2:  
+[00:37:00] Caller 2 (Steve):  
 See you later. Bye.
 
 [00:37:03] Art Bell:  
@@ -303,49 +303,49 @@ Of weird stuff everywhere, Art.
 [00:39:38] Art Bell:  
 Yes, sir. Thank you very much. He's he's making a very good, but short wave is really really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You you can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
 
-[00:40:22] Caller 5:  
+[00:40:22] Caller 5 (Steve):  
 Hi, Art. Steve from South Dakota. Hi,
 
 [00:40:24] Art Bell:  
 Steve.
 
-[00:40:25] Caller 5:  
+[00:40:25] Caller 5 (Steve):  
 Hey, I got some great news.
 
 [00:40:27] Art Bell:  
 Okay.
 
-[00:40:27] Caller 5:  
+[00:40:27] Caller 5 (Steve):  
 If anybody's going to be in Sioux Falls, July 27th and 28th, they're having the ICAAR Great Plains UFO Conference. Really? And Doctor Stanley McDaniel's going to be there.
 
 [00:40:41] Art Bell:  
 As you know, I interviewed him.
 
-[00:40:42] Caller 5:  
+[00:40:42] Caller 5 (Steve):  
 Yeah. A week ago. John Anthony West. huh. Captain Kevin Randall retired. Right. Bud Hopkins. Right. Paul David's, Daryl Sims, Doctor Doctor Jack Kasher.
 
 [00:40:57] Art Bell:  
 Now, there's one I haven't interviewed. First one.
 
-[00:40:59] Caller 5:  
+[00:40:59] Caller 5 (Steve):  
 I I I don't think I've ever heard of him.
 
 [00:41:01] Art Bell:  
 Right.
 
-[00:41:02] Caller 5:  
+[00:41:02] Caller 5 (Steve):  
 But I just thought I'd let everybody know that. I'm gonna. I was. I I just found out about it today. Are you going to go? Oh yes, I am definitely.
 
 [00:41:11] Art Bell:  
 The Great Plains UFO Conference.
 
-[00:41:13] Caller 5:  
+[00:41:13] Caller 5 (Steve):  
 Yeah. I didn't
 
 [00:41:13] Art Bell:  
 Know they had had them out there. That's good to know.
 
-[00:41:16] Caller 5:  
+[00:41:16] Caller 5 (Steve):  
 It's sponsored by ICAAR. It's out of New Hampshire. It's a nationwide thing. It was on your web page for Stan McDaniel. Oh, that that would be the jump to Stan's right. Yes, right. And you know, you know, are you going to have that picture of that crop circle in your newsletter? Absolutely. Good. Good. Good. Good.
 
 [00:41:39] Art Bell:  
@@ -744,148 +744,148 @@ All right, I I I really appreciate your call. Thank you. And that gives me somet
 [01:12:46] Art Bell:  
 I never thought so. I thought evil was a real, tangible thing. But I can understand that those who are involved in it, if taking of the essence of another makes you more powerful or immortal, then from his point of view, it is a subjective thing. So he wouldn't likely call it, or a vampire would not likely call it evil, would they? Interesting. All right, listen. My wife, having had a nap, is now up on the internet, trying to help me in my search for a vampire, and so actually she's in she's on AOL, in the chat room. And here's the way you get there: you go on America Online, and she will be using my name. That's how you'll know it's her. She'll be using the name Art Bell. So you go on America Online. Just go hit keyword at the top of the screen and type in Art Bell, A R T B E L L. That'll take you. You'll see a little photograph of me, and then you'll see something that'll say the Grassy Knoll chat room. Check that, and you will go in there, and there she will be, and she will be searching for vampires in there. Meanwhile, we will continue searching for vampires. That that last one that I had on had had the ring of some truth to it. So the vampire line remains open at area code. What other radio show ever does anything like this? Area code seven o two seven two seven one two two two. Vampires only, real ones too. Now east of the Rockies, you're on the air. Hello.
 
-[01:14:39] Caller 12:  
+[01:14:39] Caller 12 (Robert):  
 Hey, Art. This is Robert New Orleans.
 
 [01:14:41] Art Bell:  
 Hello, Robert.
 
-[01:14:42] Caller 12:  
+[01:14:42] Caller 12 (Robert):  
 I need to.
 
 [01:14:43] Art Bell:  
-That's Ann Rice Country.
+That's Anne Rice country.
 
-[01:14:44] Caller 12:  
+[01:14:44] Caller 12 (Robert):  
 Yeah. Let me tell you something about some of these people calling, telling themselves vampires.
 
-[01:14:49] Caller 12:  
+[01:14:49] Caller 12 (Robert):  
 Huh. First, a vampire can't take the soul unless you're willing to give it to him.
 
 [01:14:53] Art Bell:  
 I believe that's right. Yes.
 
-[01:14:54] Caller 12:  
+[01:14:54] Caller 12 (Robert):  
 That's exactly true. If folklore is right.
 
 [01:14:57] Art Bell:  
 Did you hear the man though who called earlier and said that he had been in a certain club there in New Orleans.
 
-[01:15:03] Caller 12:  
+[01:15:03] Caller 12 (Robert):  
 As a matter of fact, that's what I'm going to tell you about. I had my bachelor party there.
 
 [01:15:06] Art Bell:  
 You did.
 
-[01:15:07] Caller 12:  
+[01:15:07] Caller 12 (Robert):  
 There was twenty five of us who, in the condition we were in, could have took the soul if they wanted it.
 
 [01:15:12] Art Bell:  
 In other words, if she'd been pretty enough, and she would have been after that many beers or whatever. Oh, that's
 
-[01:15:16] Caller 12:  
+[01:15:16] Caller 12 (Robert):  
 Right, Val. They could have just grabbed up a bunch of us in a heartbeat. You'd have
 
 [01:15:20] Art Bell:  
 Taken one look at her. You'd have said yes,
 
-[01:15:22] Caller 12:  
+[01:15:22] Caller 12 (Robert):  
 And she'd have said soul,
 
 [01:15:24] Art Bell:  
 And you'd have said yes, sure.
 
-[01:15:25] Caller 12:  
+[01:15:25] Caller 12 (Robert):  
 And there's not even four floors to the place. It's a little small place on a corner.
 
 [01:15:30] Unknown Speaker 7:  
-Huh. It's
+Huh.
 
-[01:15:31] Caller 12:  
-Not big enough to be something like that. Now a bunch of strange people hang out. Oh, no,
+[01:15:31] Caller 12 (Robert):  
+It's not big enough to be something like that. Now a bunch of strange people hang out. Oh, no,
 
 [01:15:35] Art Bell:  
 No, no. Wait a minute. This is no rap on the place. This is simply where he met that person. That's all.
 
-[01:15:40] Caller 12:  
+[01:15:40] Caller 12 (Robert):  
 Well, I don't believe that for a heartbeat. I mean, I go down there. I live here. I go in the quarter all the time. trying
 
 [01:15:45] Art Bell:  
 To tell
 
-[01:15:45] Caller 12:  
+[01:15:45] Caller 12 (Robert):  
 Me you do think it's a place? No, they could. Not for vampires, it wouldn't be.
 
 [01:15:50] Art Bell:  
 Oh,
 
-[01:15:50] Caller 12:  
+[01:15:50] Caller 12 (Robert):  
 They wouldn't put it on.
 
 [01:15:51] Art Bell:  
 Well, yeah, but but you see, a vampire really could be anywhere. A vampire could be on the internet. A vampire could be in a club. A vampire could be somebody you'd meet in the grocery store. For for all I know.
 
-[01:16:02] Caller 12:  
+[01:16:02] Caller 12 (Robert):  
 No, this is voodoo country. Vampire. I know it is, like in our
 
 [01:16:05] Art Bell:  
 Voodoo. I know, I know it is. Yeah,
 
-[01:16:07] Caller 12:  
+[01:16:07] Caller 12 (Robert):  
 Because we're protected by that by all the gree gree around the place, supposedly.
 
 [01:16:12] Art Bell:  
 Uh huh.
 
-[01:16:12] Caller 12:  
+[01:16:12] Caller 12 (Robert):  
 Now this is where zombies come from, or people are put under spells to do certain things. Not really for. Do you
 
 [01:16:18] Art Bell:  
 Believe that about New Orleans?
 
-[01:16:19] Caller 12:  
+[01:16:19] Caller 12 (Robert):  
 I mean, is
 
 [01:16:20] Art Bell:  
 It that
 
-[01:16:20] Caller 12:  
+[01:16:20] Caller 12 (Robert):  
 Mystical a place? It is for some people, and a lot of people want to believe that, and it draws a lot of tourists because of it.
 
 [01:16:26] Art Bell:  
 I'll bet. I mean, but do you believe it?
 
-[01:16:28] Caller 12:  
+[01:16:28] Caller 12 (Robert):  
 Used to be.
 
 [01:16:29] Art Bell:  
 It's not like it used to be.
 
-[01:16:30] Caller 12:  
+[01:16:30] Caller 12 (Robert):  
 No, no. Now it's just a real big party town, and we're waiting for you to come here.
 
 [01:16:37] Art Bell:  
 Well, I'm, I'm, I'm going to be doing that.
 
-[01:16:39] Caller 12:  
+[01:16:39] Caller 12 (Robert):  
 You said you're going to come down from Montego on one of these years. You got
 
 [01:16:41] Art Bell:  
 The. And I'm, I'm going to. Yes, I'm going to. But you need to understand, they, they chain me here.
 
-[01:16:46] Caller 12:  
+[01:16:46] Caller 12 (Robert):  
 Believe that.
 
 [01:16:47] Art Bell:  
 I'm chained to my chair.
 
-[01:16:48] Caller 12:  
+[01:16:48] Caller 12 (Robert):  
 Well, one day I'm going to come out that way when I'm heading back to Hawaii to visit some relatives, and we're going to stop by around your area.
 
 [01:16:54] Art Bell:  
 Then I also believe that when I die, they are going to lop off my head using new technology, mount me in a box, put me in front of a microphone, and make me talk forever. Thanks for the call, sir.
 
-[01:17:05] Caller 12:  
+[01:17:05] Caller 12 (Robert):  
 All righty,
 
 [01:17:10] Art Bell:  
@@ -1225,13 +1225,13 @@ Good morning.
 Before we start, I'd like to say one thing. After 15 years of coast to coast, it's about time you got around to us.
 
 [01:32:50] Art Bell:  
-Well, I know it is one of those things that I and I don't know how I've overlooked you suckers, but apparently, I have, and that is now over. As you can see, this morning we're doing vampires, and so tell us about it. You claim you are a vampire, right? Yes,
+Well, I know it is one of those things that I and I don't know how I've overlooked you suckers, but apparently, I have, and that is now over. As you can see, this morning we're doing vampires, and so tell us about it. You claim you are a vampire, right?
 
 [01:33:07] Unknown Speaker 8:  
-I
+Yes, I am.
 
 [01:33:07] Art Bell:  
-Am. Okay, let's hear your story, Van.
+Okay, let's hear your story, Van.
 
 [01:33:11] Unknown Speaker 8:  
 Well, I became a vampire on June eighth, nineteen sixty six. I was approximately twenty five years old at the time.
@@ -1263,14 +1263,11 @@ Yes.
 [01:34:23] Art Bell:  
 And what does that do for you? It nourishes you. It makes you stronger. It makes you immortal. What does it do?
 
+[01:34:30] Unassigned speaker:  
+It...
+
 [01:34:30] Unknown Speaker 8:  
-It it
-
-[01:34:30] Art Bell:  
-Does
-
-[01:34:31] Unknown Speaker 8:  
-All that. It gives you your nourishment, and it's addictive. You cannot get by without it.
+It does all that. It gives you your nourishment, and it's addictive. You cannot get by without it.
 
 [01:34:40] Art Bell:  
 I've heard that. There have been strange, obscure stories in the news. There was a story, for example, about a wife who I think, I think, was killed by her husband who had seen a movie about vampirism and actually took all drank his wife's blood.
@@ -1293,11 +1290,8 @@ I suppose it could be considered evil, but you leave them you leave them whole,
 [01:35:44] Art Bell:  
 Also. All right. Back on June eighth, nineteen six and six, did this woman tell you what she was doing?
 
-[01:35:51] Unknown Speaker 8:  
-In
-
-[01:35:51] Art Bell:  
-A
+[01:35:51] Unassigned speaker:  
+In a...
 
 [01:35:51] Unknown Speaker 8:  
 Roundabout way, yes. She did not come right out and say it.
@@ -1833,8 +1827,11 @@ Well, that that is all right. Thank you. It is possible. Sure, it's possible. Yo
 [02:00:52] Art Bell:  
 Back to the vampire line. You're on the air. Hello.
 
-[02:00:55] Unknown Speaker 10:  
-Hi. Hi.
+[02:00:55] Caller 21:  
+Hi.
+
+[02:00:55] Art Bell:  
+Hi.
 
 [02:00:56] Caller 21:  
 Hi. Yeah, I just wanted to say though that I was in it, and it is real evil.
@@ -2584,16 +2581,22 @@ Hey, the Italian style in Portland, Oregon.
 Top of the morning.
 
 [02:37:47] Caller 33:  
-How you doing, Art? Just fine. Hey, you know, speaking of Linda Moldauer, I had her husband, Jeff Moldauer.
+How you doing, Art?
+
+[02:37:47] Art Bell:  
+Just fine.
+
+[02:37:48] Caller 33:  
+Hey, you know, speaking of Linda Muldaur, I had her husband, Geoff Muldaur.
 
 [02:37:54] Art Bell:  
-That's Maria Moldauer.
+That's Maria Muldaur.
 
 [02:37:55] Unknown Speaker 12:  
 Or
 
 [02:37:55] Caller 33:  
-Maria, but Jeff Moldauer. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
+Maria, but Geoff Muldaur. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
 
 [02:38:02] Art Bell:  
 Oh,
@@ -2728,46 +2731,10 @@ Okay. Number one,
 Help me.
 
 [02:44:42] Caller 36:  
-Number one, the demographic of your audience tends to appeal to mass America, judging by your advertisers, and you. Essentially, what
-
-[02:44:52] Unknown Speaker 13:  
-I
-
-[02:44:52] Caller 36:  
-Want
-
-[02:44:53] Unknown Speaker 13:  
-To
-
-[02:44:53] Caller 36:  
-Try
-
-[02:44:53] Unknown Speaker 13:  
-To
-
-[02:44:53] Caller 36:  
-Do
-
-[02:44:53] Unknown Speaker 13:  
-Is
-
-[02:44:53] Caller 36:  
-Help help take you
-
-[02:44:54] Unknown Speaker 13:  
-To
-
-[02:44:54] Caller 36:  
-The next level.
-
-[02:44:55] Unknown Speaker 13:  
-Oh,
+Number one, the demographic of your audience tends to appeal to mass America, judging by your advertisers, and you. Essentially, what I want to try to do is help help take you to the next level.
 
 [02:44:55] Art Bell:  
-Take
-
-[02:44:56] Unknown Speaker 13:  
-Me to the next level
+Oh, take me to the next level.
 
 [02:44:56] Caller 36:  
 With
@@ -2778,17 +2745,8 @@ Twentieth Century
 [02:44:58] Caller 36:  
 Fox, friend.
 
-[02:44:58] Unknown Speaker 13:  
-Tell
-
-[02:44:59] Art Bell:  
-Me how
-
-[02:44:59] Unknown Speaker 13:  
-To
-
-[02:44:59] Art Bell:  
-Be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush
+[02:44:58] Art Bell:  
+Tell me how to be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush
 
 [02:45:16] Unknown Speaker 13:  
 Limbaugh. By the way, that's one. One. One thing you should do is concentrate on the topic at hand. The politics are irrelevant at this stage in the game. You should just forget about that.
@@ -2891,37 +2849,37 @@ Well, that's about it. I just thought you'd kind of stop doing
 [02:50:01] Art Bell:  
 That, maybe. Oh yes, I admit it. It's a joke, sir. Okay. Got to go. Okay, thanks. West of the Rockies, you're on the air alone.
 
-[02:50:12] Caller 38:  
+[02:50:12] Caller 38 (Phil):  
 You know, Phil in Downey, California.
 
 [02:50:14] Art Bell:  
 Yes, Phil. I
 
-[02:50:15] Caller 38:  
+[02:50:15] Caller 38 (Phil):  
 Was trying to figure out this pyramid thing, and a thought occurred to me of like an ant hill. Why couldn't like a hundred thousand slaves carry up two fixed in position molds that were already set? You know, a hundred thousand slaves pouring concrete mixture into the molds, let layer number one dry, and then put some more molds on top of the first layer, and so on, clear on up up to the top. Instead of you know dragging one hundred ton slabs along, you know, like the movies show it to be, I was thinking. Well, I
 
 [02:50:54] Art Bell:  
 Believe that these are cut and carved stones, sir, not poured.
 
-[02:51:00] Caller 38:  
+[02:51:00] Caller 38 (Phil):  
 They're
 
 [02:51:00] Art Bell:  
 They're
 
-[02:51:00] Caller 38:  
+[02:51:00] Caller 38 (Phil):  
 Positive about that,
 
 [02:51:02] Art Bell:  
 Right?
 
-[02:51:02] Caller 38:  
+[02:51:02] Caller 38 (Phil):  
 I think they are. Yeah. Also, I had a kind of a problem with his head, the bearded head, Mister Morning Sky had on the show. Bearded
 
 [02:51:13] Art Bell:  
 Head. Yes.
 
-[02:51:14] Caller 38:  
+[02:51:14] Caller 38 (Phil):  
 If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I I don't quite follow the beard.
 
 [02:51:23] Art Bell:  

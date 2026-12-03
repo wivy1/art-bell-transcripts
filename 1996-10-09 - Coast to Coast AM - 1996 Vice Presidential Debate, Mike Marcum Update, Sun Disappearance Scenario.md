@@ -45,173 +45,155 @@ Okay,
 [00:21:50] Art Bell:  
 Thanks. That's it. All right, that's it. I guess. Sorry, I just I noted that you were correct, and that was the end of the conversation. I mean, he did. He did indeed claim that. Wildcard line, you're on the air. Hello.
 
-[00:22:07] Caller 2:  
+[00:22:07] Caller 2 (Jake):  
 Yes, thank you, Ott. Let me turn off my radio.
 
 [00:22:09] Art Bell:  
 Please do. Yes, get it off right away.
 
-[00:22:11] Caller 2:  
+[00:22:11] Caller 2 (Jake):  
 Ott, have you the strength of character to accept a mild rebuke and then and
 
 [00:22:17] Art Bell:  
 Dialogue? Rebuke all you want, sir. Go right ahead.
 
-[00:22:20] Caller 2:  
+[00:22:20] Caller 2 (Jake):  
 All right. I was listening yesterday. You were very disappointed that only 20 Republicans voted on this anti-gun bill, are voted against it.
 
 [00:22:32] Art Bell:  
 Yes, that's correct.
 
-[00:22:33] Caller 2:  
+[00:22:33] Caller 2 (Jake):  
 At least the Democrats, who claim to have gun control as a principle, voted their principle.
 
 [00:22:42] Art Bell:  
 That's correct.
 
-[00:22:43] Caller 2:  
+[00:22:43] Caller 2 (Jake):  
 Okay, but you never really made it clear that the Republicans, who claim that their principle is to preserve, protect, and defend the Second Amendment, amendment,
 
 [00:22:53] Art Bell:  
 Yes,
 
-[00:22:53] Caller 2:  
+[00:22:53] Caller 2 (Jake):  
 Did not.
 
 [00:22:54] Art Bell:  
-I thought I made it. I thought I made it abundantly clear
+I thought I made it. I thought I made it abundantly clear that—
 
-[00:22:56] Unknown Speaker 3:  
-That. No, you were
-
-[00:22:57] Caller 2:  
-Disappointed in them, but you never really said.
+[00:22:56] Caller 2 (Jake):  
+No, you were disappointed in them, but you never really said.
 
 [00:23:00] Art Bell:  
 Sir, sir, sir. I said specifically. I said, when it gets to the point where a party, a political party, abandons its core ideology, which is what the Republicans did when they voted that way. Then it's all over, and there is no difference between the parties, in my estimation, whatsoever. Now, how how much more how much more clear could that
 
-[00:23:25] Caller 2:  
+[00:23:25] Caller 2 (Jake):  
 Be? Now let's go into the dialogue. Just now, offhandedly, you said something about Al Gore and in quotes, practically the environmentalist. What should it have been, Dan Quayle, the environmentalist?
 
 [00:23:41] Art Bell:  
 No, I simply noted a fact. Al Gore considers himself an environmentalist, a technocrat.
 
-[00:23:47] Caller 2:  
+[00:23:47] Caller 2 (Jake):  
 The fact that you have admitted you've conceded rather the election, you still have not. I mean, you get in a dig against the Democrats every time.
 
 [00:23:59] Art Bell:  
 I simply, I simply. Oh, I see where you're coming from now. I simply stated the obvious.
 
-[00:24:04] Caller 2:  
+[00:24:04] Caller 2 (Jake):  
 Let's stay with it again, because I won't call again for another bump. Madman Markham sounds like some of those old Groff Conklin gigantic books of short science fiction tales, the Big Book or the Treasury.
 
 [00:24:18] Art Bell:  
 Yeah. Did you ever
 
-[00:24:19] Caller 2:  
+[00:24:19] Caller 2 (Jake):  
 Hear? Very well, might have gone.
 
 [00:24:21] Art Bell:  
 I know.
 
-[00:24:21] Caller 2:  
+[00:24:21] Caller 2 (Jake):  
 To the other side, and I'll close with this.
 
 [00:24:23] Art Bell:  
-Did you, did you ever hear Madman when I had him on there? Yes,
+Did you, did you ever hear Madman when I had him on there?
 
-[00:24:26] Unknown Speaker 4:  
-I
-
-[00:24:26] Caller 2:  
-Did. I had the whole show.
+[00:24:26] Caller 2 (Jake):  
+Yes, I did. I had the whole show.
 
 [00:24:27] Art Bell:  
 Can you believe this newspaper article?
 
-[00:24:29] Caller 2:  
+[00:24:29] Caller 2 (Jake):  
 Wow. Well, it's good publicity. Let me close it. I don't know about that. I've said this before to you, the few, the one or two times. I'm on FTL, by the way, in South Florida.
 
-[00:24:41] Unknown Speaker 5:  
-This
+[00:24:41] Caller 2 (Jake):  
+This is Jake.
 
-[00:24:41] Caller 2:  
-Is Jake.
-
-[00:24:42] Unknown Speaker 5:  
+[00:24:42] Art Bell:  
 WFTL.
 
 [00:24:42] Art Bell:  
-All right,
+All right, Jake.
 
-[00:24:43] Unknown Speaker 5:  
-Jake.
-
-[00:24:43] Caller 2:  
-And it's been a pleasure for three months. I'll say this: not since, oh God, he used to. Who used to? He used to have Alexander King on all the time as a guest. Not since the man who really took pleasure in peddling water, and I can't remember who the great opened the man who originally opened the door to the occult. I mean, I heard Edgar Casey. I think it was on W O R. But what
+[00:24:43] Caller 2 (Jake):  
+And it's been a pleasure for three months. I'll say this: not since, oh God, he used to. Who used to? He used to have Alexander King on all the time as a guest. Not since the man who really took pleasure in peddling water, and I can't remember who the great opened the man who originally opened the door to the occult. I mean, I heard Edgar Cayce. I think it was on W O R. But what
 
 [00:25:11] Art Bell:  
 Is you're trying to say?
 
-[00:25:12] Caller 2:  
+[00:25:12] Caller 2 (Jake):  
 I'm just trying to say you're as good as there has ever been at night, especially in discussing offbeat subjects.
 
 [00:25:20] Art Bell:  
 All right, my friend. Thank you very much from Fort Lauderdale, Florida. That's why it's an area of intense interest for me. So I do it. God, what's happening, Madman? I found this article shocking. A cat. Oh, Madman, a cat gone an entire block. I hadn't heard anything about this. More electrical experiments got him tossed out. I hadn't heard about that. And now a disappearance. I would say all things considered, while something in the article might be wrong, she did the investigation, and as soon as I read the article, you know, I tried to get in touch with Madman. No luck. So I don't know. east of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you are on the air. Good morning.
 
-[00:26:22] Caller 3:  
+[00:26:22] Caller 3 (Sharon):  
 Hi, Art. This is Sharon in Tucson. Good morning.
 
 [00:26:25] Art Bell:  
 Good morning, Sharon. Yes.
 
-[00:26:27] Caller 3:  
+[00:26:27] Caller 3 (Sharon):  
 I tuned in just as you were ending your conversation about the frogs.
 
 [00:26:32] Art Bell:  
 Yes.
 
-[00:26:33] Caller 3:  
+[00:26:33] Caller 3 (Sharon):  
 I moved here to Tucson almost four years ago from Omaha, Nebraska.
 
 [00:26:38] Unknown Speaker 6:  
 Mm-hmm.
 
-[00:26:39] Caller 3:  
+[00:26:39] Caller 3 (Sharon):  
 And it was interesting. There was an article in the paper there. Do you remember the bad floods the Midwest had, even when the Mississippi?
 
 [00:26:49] Art Bell:  
 I do.
 
-[00:26:49] Caller 3:  
+[00:26:49] Caller 3 (Sharon):  
 Connected with the Missouri.
 
 [00:26:51] Art Bell:  
 I do.
 
-[00:26:51] Caller 3:  
+[00:26:51] Caller 3 (Sharon):  
 All right. It was about six months after those floods that they started finding all these deformed frogs And professionals in the area had it figured that the floods washed all the the chemicals and whatnot that the farmers were putting on all the crops in the midstates.
 
 [00:27:15] Art Bell:  
 That's possible.
 
-[00:27:16] Caller 3:  
+[00:27:16] Caller 3 (Sharon):  
 That's possible. And they figured that this is what was causing the deformity in all the frogs that were being being found. They were finding two headed frogs.
 
 [00:27:25] Art Bell:  
 Oh, great!
 
-[00:27:26] Caller 3:  
+[00:27:26] Caller 3 (Sharon):  
 Yeah, and this was something that was not normal, and this was their conclusion.
 
 [00:27:32] Art Bell:  
-Well, that's awful. I appreciate your call. In other words, the pesticides and chemicals, and I suppose that is a reasonable opinion to hold. I have caused these deformed frogs. I would hope that would be true, as opposed to the alternative, which might be something larger and more ominous. Either way, it's not good. They say they're having a hard time finding normal frogs out there. Somehow, that's not a good sign. I'm not a scientist, and I don't pretend to be one. But I don't think you have to be a scientist, nor a rocket scientist at that, to understand that two-headed frogs, four legs in the back, tails, stubs-these things are not good. Not good. Wildcard
-
-[00:28:45] Unknown Speaker 7:  
-Line,
-
-[00:28:45] Art Bell:  
-You're on the air.
+Well, that's awful. I appreciate your call. In other words, the pesticides and chemicals, and I suppose that is a reasonable opinion to hold. I have caused these deformed frogs. I would hope that would be true, as opposed to the alternative, which might be something larger and more ominous. Either way, it's not good. They say they're having a hard time finding normal frogs out there. Somehow, that's not a good sign. I'm not a scientist, and I don't pretend to be one. But I don't think you have to be a scientist, nor a rocket scientist at that, to understand that two-headed frogs, four legs in the back, tails, stubs-these things are not good. Not good. Wildcard Line, You're on the air.
 
 [00:28:45] Caller 4 (Ben):  
 Hi. Good evening, Mister Bell. This is Ben from Oregon.
@@ -280,10 +262,7 @@ Oh yeah, Art. Yes. Wondering, I've heard some rumors of a an incident in Las Veg
 Can I take a guess?
 
 [00:38:00] Caller 5:  
-Okay, what might it
-
-[00:38:01] Unknown Speaker 8:  
-Be?
+Okay, what might it Be?
 
 [00:38:01] Art Bell:  
 Man goes to hotel. Man takes woman up to the hotel with him. Gets into the room. Man suddenly is unconscious. Man wakes up in the morning with a missing organ.
@@ -331,10 +310,7 @@ No. Or a note. What I heard was there was a note saying, " Call nine one one."
 Yeah.
 
 [00:38:52] Caller 5:  
-And there's a telephone right there. He called nine one
-
-[00:38:54] Unknown Speaker 10:  
-One,
+And there's a telephone right there. He called nine one One,
 
 [00:38:54] Art Bell:  
 And
@@ -352,25 +328,13 @@ Oh, thank you very much.
 Uh huh.
 
 [00:39:04] Art Bell:  
-Yep.
-
-[00:39:04] Unknown Speaker 11:  
-Have
-
-[00:39:05] Art Bell:  
-A good morning.
+Yep. Have A good morning.
 
 [00:39:23] Unknown Speaker 12:  
 Bring
 
 [00:39:35] Art Bell:  
-Good morning, everybody. Good
-
-[00:39:36] Unknown Speaker 11:  
-To
-
-[00:39:37] Art Bell:  
-Be here from the Tahitian and Hawaiian Islands to the Caribbean, into South America, north to the poles, worldwide on the internet, this is Coast to Coast AM. And by the way, if you're out there somewhere else in the world, we've got a toll-free line for you. And the way you get to us from anywhere, Iceland. I'm kind of hoping we'll get a call from Iceland this morning. The way you get to us is call up the AT&T operator. Get the AT&T operator on the line, no matter what country you're in, or get the AT&T USA Direct number for America, and then call 800-893-0903. If you're listening on the internet, way out there somewhere, it's toll-free. Won't cost you a penny. You can do it through the operator or with the USA Direct code for your country, and again the number is eight hundred eight nine three zero nine zero three. Well, look. Thirteen years ago, when I began doing this program, which then was called West Coast AM, is now called Coast to Coast AM, and actually ought to be called something else because it goes beyond. I decided that I would say exactly what I wanted to say, that I would not be burdened, despite what I personally believe or my own ideology is, by trying to be some sort of cheerleader, some sort of guru, politically, for what I what I did not believe, and I'm not going to do that. And so I will tell you tonight. I watched the debate, vice presidential debate and clearly Al Gore won. Al Gore won. Al Gore was more on top of it. Al Gore is not one of my favorite people in all the world, and when he's interviewed on the weekend shows, I just don't even bother to watch because it's boring. But Al Gore won the debate. Jack Kemp to lose a debate had to have a very bad day, and he did on several subjects. The lead for the Clinton administration is about 21 points as we speak this morning. There are some surveys that show him with less of a lead. None of them showing the race anywhere near close, and I think the real lead is probably around 15 points or so. But if that should hold through election day, it's going to be a total drubbing. The American people are probably not going to make a lot of changes in Congress and the Senate. I don't think they are anyway. There could be, you know, a big coattail effect that we don't know about. But right now, it kind of looks like the American people are going to return Congress pretty much the way it is. Small change, perhaps, not a lot, is what I think. With reference to the presidential race, I think Bob Dole is done. You might as well stick a fork in him. He's done. He's not going to win. We're going to get another four years of the Clinton administration, and in a lot of ways, he may deserve it. He may deserve it. He has not been that bad a president. There are things about President Clinton that I'm not wild about, and they mostly have to do with his character. They have to do with the fact that this is a man that can be anything to anybody and does constantly. He can. He's like a chameleon. He can immediately change his stripes. He's very good at what he does, and his weakness, if he has one, is in the area of honesty, frankness, character, belief in some sort of core ideology. These are areas where he is weak, and these are areas where Dole and now the vice presidential candidate, as well, have chosen not to take aim. It's a done deal, folks. It's over, as far as I'm concerned. So there you have my take on that. I'm sure a lot of you don't like it, but that's what I feel and that's what I think, and so I'm telling you the truth. Hello, Art. I listened to the debate on the radio tonight, and I agree with you that if a winner must be declared, the winner was Gore. Kemp was not up to his usual self, and Gore better than usual. About Madman, oh Madman! I've got to tell you about that. If his experiments have been anywhere near as successful, you can bet the government has him sequestered away, probably right next to you there in Area 51. There is reason to worry about Madman this morning. I got a call the other day from the St. Joseph News Press, a reporter, St. Joe, Missouri, and she was leaving and the newspaper wanted to write one final story and wanted it to be about Madman. So I gave her Madman's contact number and told her. She asked me some about the story, and I told her about it. And she went away and investigated and wrote the following article that was faxed to me by Ken in St. Joe, Missouri. Thank you, Ken. The article is entitled " T minus 30 Days and Counting." Hopeful time traveler appears on talk radio to tout near success. Northwest Missouri's premier expert on time travel has garnered national attention from radio's king of the supernatural, talk show host Art Bell. Mike Markham, arrested last year for stealing electrical transformers to build a time machine, resurfaced recently. This time, as a caller, actually a guest, on a late night talk show. Two weeks ago, the 23-year-old Markham told Mr. Bell he was quote 30 days away end quote from making the time machine work. Calling from Parump, Nevada, I returned a call to her. On Tuesday, Mr. Bell said that he had promised Madman Markham he would fly to St. Joseph to document his historic event. Well, we know all that, but here is where it gets weird. The overnight host said, " If he's going to do it, we're going to videotape it." He said this without hint of laughter. Apparently, Mr. Markham has gotten better at his electrical wizardry in the years since his arrest in Gentry County. Now listen, he sent a cat a block away," said Al Brown, a landlord of the Time Wizard. But alas, in June, after Mr. Markham burned out the air conditioning unit in his midtown apartment and zapped the electricity out of the building, Mr. Brown, quote, did not renew his lease. End quote. Mr. Markham, who said to have built his own transformers and has received materials from a major auto manufacturing company, has since disappeared. Friends say they haven't seen him in two weeks. Perhaps he was ahead of his 30-day schedule and did not take the time to tell anyone. And I am crushed that he would not tell me. That he would go ahead like this. He sent a cat a block away. Well, if he was that far advanced in his biological experiments,Well, I'm just sad that he wouldn't have chosen to contact me as he said he would. Art, suggest you contact Ed Dames right away. Have him use the have him use Madman as a target right away for students. Got to find him. Or Art, if you're trying to find Madman, the proper question is not where is he. It would be when is he. That's from Orem, Utah. And there is a big story breaking. I got now now I've got more on it here, and I'm going to read you this as I've got it. All right. This is the Associated Press that I've got in my hot little palm. I got a fax from a listener who said you better go to the CNN site Website and take a look at the deformed frogs. Well, a lady called a little while ago and said, " Art, you know, when they had all the Midwest flooding, the theory is that frogs somehow are the recipient of all of the the spray and the chemicals that the farmers, you know, had on their farmland have flowed into the water and have affected the frogs." Well, I'm sorry to say that one isn't that dog does not hunt, won't hunt. Listen to this, Henderson, Minnesota. Bruce Nelson was catching frogs. This is Minnesota, folks. Was catching frogs for catfish bait last year. When he realized something was horribly wrong, some of the frogs had stumps for legs, and others had as many as four tangled hind legs. You see deformed things all the time in nature, but never said Nelson, never anything like this. All across Minnesota, into neighboring Wisconsin, South Dakota, even as far away as Quebec in Canada, Vermont, East Coast folks, scientists and locals, I'm still reading from AP, are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. In fact, scientists have had a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, a researcher with the Minnesota Pollution Control Agency, said, " Quote: It scares me. I'm at different levels of getting a chill down my spine. So, I guess you would have to conclude that it's not the farmer stuff that ran into the water. Not with this kind of geographic spread. So there you've got it. I thought I would pass it along to you for what it is worth. East of the Rockies, you're on the air. Hi.
+Good morning, everybody. Good to Be here from the Tahitian and Hawaiian Islands to the Caribbean, into South America, north to the poles, worldwide on the internet, this is Coast to Coast AM. And by the way, if you're out there somewhere else in the world, we've got a toll-free line for you. And the way you get to us from anywhere, Iceland. I'm kind of hoping we'll get a call from Iceland this morning. The way you get to us is call up the AT&T operator. Get the AT&T operator on the line, no matter what country you're in, or get the AT&T USA Direct number for America, and then call 800-893-0903. If you're listening on the internet, way out there somewhere, it's toll-free. Won't cost you a penny. You can do it through the operator or with the USA Direct code for your country, and again the number is eight hundred eight nine three zero nine zero three. Well, look. Thirteen years ago, when I began doing this program, which then was called West Coast AM, is now called Coast to Coast AM, and actually ought to be called something else because it goes beyond. I decided that I would say exactly what I wanted to say, that I would not be burdened, despite what I personally believe or my own ideology is, by trying to be some sort of cheerleader, some sort of guru, politically, for what I what I did not believe, and I'm not going to do that. And so I will tell you tonight. I watched the debate, vice presidential debate and clearly Al Gore won. Al Gore won. Al Gore was more on top of it. Al Gore is not one of my favorite people in all the world, and when he's interviewed on the weekend shows, I just don't even bother to watch because it's boring. But Al Gore won the debate. Jack Kemp to lose a debate had to have a very bad day, and he did on several subjects. The lead for the Clinton administration is about 21 points as we speak this morning. There are some surveys that show him with less of a lead. None of them showing the race anywhere near close, and I think the real lead is probably around 15 points or so. But if that should hold through election day, it's going to be a total drubbing. The American people are probably not going to make a lot of changes in Congress and the Senate. I don't think they are anyway. There could be, you know, a big coattail effect that we don't know about. But right now, it kind of looks like the American people are going to return Congress pretty much the way it is. Small change, perhaps, not a lot, is what I think. With reference to the presidential race, I think Bob Dole is done. You might as well stick a fork in him. He's done. He's not going to win. We're going to get another four years of the Clinton administration, and in a lot of ways, he may deserve it. He may deserve it. He has not been that bad a president. There are things about President Clinton that I'm not wild about, and they mostly have to do with his character. They have to do with the fact that this is a man that can be anything to anybody and does constantly. He can. He's like a chameleon. He can immediately change his stripes. He's very good at what he does, and his weakness, if he has one, is in the area of honesty, frankness, character, belief in some sort of core ideology. These are areas where he is weak, and these are areas where Dole and now the vice presidential candidate, as well, have chosen not to take aim. It's a done deal, folks. It's over, as far as I'm concerned. So there you have my take on that. I'm sure a lot of you don't like it, but that's what I feel and that's what I think, and so I'm telling you the truth. Hello, Art. I listened to the debate on the radio tonight, and I agree with you that if a winner must be declared, the winner was Gore. Kemp was not up to his usual self, and Gore better than usual. About Madman, oh Madman! I've got to tell you about that. If his experiments have been anywhere near as successful, you can bet the government has him sequestered away, probably right next to you there in Area 51. There is reason to worry about Madman this morning. I got a call the other day from the St. Joseph News Press, a reporter, St. Joe, Missouri, and she was leaving and the newspaper wanted to write one final story and wanted it to be about Madman. So I gave her Madman's contact number and told her. She asked me some about the story, and I told her about it. And she went away and investigated and wrote the following article that was faxed to me by Ken in St. Joe, Missouri. Thank you, Ken. The article is entitled " T minus 30 Days and Counting." Hopeful time traveler appears on talk radio to tout near success. Northwest Missouri's premier expert on time travel has garnered national attention from radio's king of the supernatural, talk show host Art Bell. Mike Markham, arrested last year for stealing electrical transformers to build a time machine, resurfaced recently. This time, as a caller, actually a guest, on a late night talk show. Two weeks ago, the 23-year-old Markham told Mr. Bell he was quote 30 days away end quote from making the time machine work. Calling from Parump, Nevada, I returned a call to her. On Tuesday, Mr. Bell said that he had promised Madman Markham he would fly to St. Joseph to document his historic event. Well, we know all that, but here is where it gets weird. The overnight host said, " If he's going to do it, we're going to videotape it." He said this without hint of laughter. Apparently, Mr. Markham has gotten better at his electrical wizardry in the years since his arrest in Gentry County. Now listen, he sent a cat a block away," said Al Brown, a landlord of the Time Wizard. But alas, in June, after Mr. Markham burned out the air conditioning unit in his midtown apartment and zapped the electricity out of the building, Mr. Brown, quote, did not renew his lease. End quote. Mr. Markham, who said to have built his own transformers and has received materials from a major auto manufacturing company, has since disappeared. Friends say they haven't seen him in two weeks. Perhaps he was ahead of his 30-day schedule and did not take the time to tell anyone. And I am crushed that he would not tell me. That he would go ahead like this. He sent a cat a block away. Well, if he was that far advanced in his biological experiments,Well, I'm just sad that he wouldn't have chosen to contact me as he said he would. Art, suggest you contact Ed Dames right away. Have him use the have him use Madman as a target right away for students. Got to find him. Or Art, if you're trying to find Madman, the proper question is not where is he. It would be when is he. That's from Orem, Utah. And there is a big story breaking. I got now now I've got more on it here, and I'm going to read you this as I've got it. All right. This is the Associated Press that I've got in my hot little palm. I got a fax from a listener who said you better go to the CNN site Website and take a look at the deformed frogs. Well, a lady called a little while ago and said, " Art, you know, when they had all the Midwest flooding, the theory is that frogs somehow are the recipient of all of the the spray and the chemicals that the farmers, you know, had on their farmland have flowed into the water and have affected the frogs." Well, I'm sorry to say that one isn't that dog does not hunt, won't hunt. Listen to this, Henderson, Minnesota. Bruce Nelson was catching frogs. This is Minnesota, folks. Was catching frogs for catfish bait last year. When he realized something was horribly wrong, some of the frogs had stumps for legs, and others had as many as four tangled hind legs. You see deformed things all the time in nature, but never said Nelson, never anything like this. All across Minnesota, into neighboring Wisconsin, South Dakota, even as far away as Quebec in Canada, Vermont, East Coast folks, scientists and locals, I'm still reading from AP, are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. In fact, scientists have had a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, a researcher with the Minnesota Pollution Control Agency, said, " Quote: It scares me. I'm at different levels of getting a chill down my spine. So, I guess you would have to conclude that it's not the farmer stuff that ran into the water. Not with this kind of geographic spread. So there you've got it. I thought I would pass it along to you for what it is worth. East of the Rockies, you're on the air. Hi.
 
 [00:50:13] Caller 6:  
 Hi, Art. I didn't hear what you were saying earlier about knives and stuff. Yes. Just the the end of it. What were you?
@@ -394,78 +358,63 @@ Mean yeah. And and and then he took me to task for making a comment that given a
 Oh yeah, yeah. Something I don't understand that's in the law now is you can have a gun, but you can't you know walk around with say a sword strapped to your side. I mean you know who would hold up a convenience store with a sword?
 
 [00:51:29] Art Bell:  
-Zorro. You're the only one. All right, thank you. Zorro. Yeah. Well, you know, walking around with a sword would probably get you in trouble. I've got one too. I've got a sword. It's a really cool sword, actually, full size sword. I don't have a sheath for it, but can you imagine walking around with a sword? No, you'd get serious attention right away. Walking into a Seven Eleven with a sword? A
+Zorro. You're the only one. All right, thank you. Zorro. Yeah. Well, you know, walking around with a sword would probably get you in trouble. I've got one too. I've got a sword. It's a really cool sword, actually, full size sword. I don't have a sheath for it, but can you imagine walking around with a sword? No, you'd get serious attention right away. Walking into a Seven Eleven with a sword? A guard? A candy bar is your life. East of the Rockies, you are on the air. Hello.
 
-[00:52:00] Unknown Speaker 13:  
-Guard?
-
-[00:52:01] Art Bell:  
-A candy bar
-
-[00:52:02] Unknown Speaker 13:  
-Is
-
-[00:52:02] Art Bell:  
-Your life. East of the Rockies, you are on the air. Hello. Good
-
-[00:52:25] Caller 7:  
-Morning,
-
-[00:52:26] Unknown Speaker 14:  
-Art.
+[00:52:25] Caller 7 (Kim):  
+Good morning, Art.
 
 [00:52:26] Art Bell:  
 Good morning, sir.
 
-[00:52:27] Caller 7:  
+[00:52:27] Caller 7 (Kim):  
 This is Kim in Fort Wayne, Indiana.
 
 [00:52:29] Art Bell:  
 Yes, sir.
 
-[00:52:30] Caller 7:  
+[00:52:30] Caller 7 (Kim):  
 I think I think it's maybe time to scare the voters and wake them up. I'm serious.
 
 [00:52:37] Art Bell:  
 How would you propose to do that?
 
-[00:52:39] Caller 7:  
+[00:52:39] Caller 7 (Kim):  
 Well, it's my belief, and I've heard other people voice the same opinion, that if Mr. Clinton gets back in, we as gun owners are done for.
 
 [00:52:48] Art Bell:  
 Well, you know what? I'm beginning to believe that we as gun owners, sir, are done for. I believe you're right. Whether or not he gets back in, and that's the saddest part of all. I mean, if you look at the voting on the recent horrific gun legislation, the Republicans were right there, sir.
 
-[00:53:09] Caller 7:  
+[00:53:09] Caller 7 (Kim):  
 Well, I'll tell you something. I found out something. One of my local congressional he voted for this, but they were told that some of these items were to be taken out of there,
 
 [00:53:24] Art Bell:  
 And
 
-[00:53:25] Caller 7:  
+[00:53:25] Caller 7 (Kim):  
 They were assured that they would be
 
 [00:53:28] Art Bell:  
 By who?
 
-[00:53:29] Caller 7:  
+[00:53:29] Caller 7 (Kim):  
 And well, by my understanding, in
 
 [00:53:32] Art Bell:  
 Their
 
-[00:53:32] Caller 7:  
+[00:53:32] Caller 7 (Kim):  
 Committee meeting,
 
 [00:53:33] Art Bell:  
 My my understanding is Newt Gingrich took them into nice, well, probably not smoke filled room anymore, whatever filled room, and told them they will vote for it.
 
-[00:53:44] Caller 7:  
+[00:53:44] Caller 7 (Kim):  
 Well, you know, I I wouldn't doubt that. I would not doubt that at all.
 
 [00:53:50] Art Bell:  
 Well, so I'm not sure it matters which administration is in. The anti gun movement war, if you want, is on.
 
-[00:54:00] Caller 7:  
+[00:54:00] Caller 7 (Kim):  
 It is, and one of these days it's going to blow up in somebody's face.
 
 [00:54:06] Art Bell:  
@@ -508,16 +457,13 @@ That I think about when I'm thinking about the gun argument.
 Yes.
 
 [00:56:33] Caller 8:  
-And this one comes from the the New England Journal of
-
-[00:56:35] Art Bell:  
-Medicine.
+And this one comes from the the New England Journal of Medicine.
 
 [00:56:36] Unknown Speaker 15:  
-Mm-hmm. And
+Mm-hmm.
 
 [00:56:38] Caller 8:  
-Generally speaking, they say that for each intruder into your home who is killed by a gun, there are 43 people, i.e., gun-owning citizens, law-abiding citizens, who are killed by intruders only because they had a gun, because they went for it, try to defend themselves, and were then, because of that, shot by that intruder.
+And generally speaking, they say that for each intruder into your home who is killed by a gun, there are 43 people, i.e., gun-owning citizens, law-abiding citizens, who are killed by intruders only because they had a gun, because they went for it, try to defend themselves, and were then, because of that, shot by that intruder.
 
 [00:56:59] Art Bell:  
 Mm-hmm. right. Well, I appreciate that. I was aware of those stats. This is just a question I'm going to drop on you, and I want your answer. If you went to bed tonight and you woke up, let's say at about five o'clock in the morning to get ready for work, this is a what if. It's five o'clock in the morning, and so you hit the shower, grabbed a cup of coffee, sat there in a semi-daze as you normally do, I do anyway, for a while before I begin to come awake, kind of daze, and you look outside, and it's now five thirty, quarter to six, and it should be, you know, kind of gray out there. The first rays of the sun should be coming in, or actually not coming in, but certainly lightening the sky. And then, and then you don't think much about it. But it's kind of dark. You think, well, it's probably a cloudy day. You don't note it. You go outside a little later, get in your car and head to work, and you notice it's totally dark. At this point, you begin to say, " Huh, what's going on?" Seven, eight o'clock in the morning. Come, still it's totally dark. In other words, folks, the sun does not come up. What would you think? What would you conclude if that occurred? the day the sun didn't come up.
@@ -670,10 +616,7 @@ No, you don't.
 Yes, I do.
 
 [01:02:50] Caller 10:  
-Let me go off, and then you take them for another. Look, you want
-
-[01:02:54] Unknown Speaker 17:  
-To.
+Let me go off, and then you take them for another. Look, you want to—
 
 [01:02:54] Art Bell:  
 You want to come after me, brother? Come after me. Don't come on here and give me kissy face when you're on here, and then go on some other talk show on another radio station.
@@ -718,10 +661,10 @@ I did know it was going to happen. I mean, I've been saying it right along.
 This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like.
 
 [01:03:59] Unknown Speaker 18:  
-Excuse me. Is
+Excuse me.
 
 [01:04:00] Art Bell:  
-There is there is there an echo in here? These are the things I said for the last hour and a half, and said last night, and I've been saying right along, and you've been seeing the differences. Not me. I'm the one who's seen the the parallels right along.
+Is there is there is there an echo in here? These are the things I said for the last hour and a half, and said last night, and I've been saying right along, and you've been seeing the differences. Not me. I'm the one who's seen the the parallels right along.
 
 [01:04:12] Caller 10:  
 Well, I saw what Dole would do. He's intentionally blowing the election.
@@ -828,79 +771,79 @@ Yeah, you're probably right. Okay, thanks, sir. I
 [01:08:26] Art Bell:  
 Appreciate your call. Have a good morning, thank you. My conclusion, and I began to conclude this a long time ago, is that the country is going to make it through four more years of Bill Clinton. It's going to make it through it. It's not going to be a tragic going off the cliff kind of deal. Mr. Clinton, no doubt, will begin to do some of the things in the final four years that he wanted to do in the first. But assuming the American people go for a check in the check and balance system and generally return Congress intact, and I think they are going to. It's going to. It's going to move along okay in the next four years. It's not going to be the end of the world. The sun will indeed come up, probably. First time caller line, you're on the air. Hello.
 
-[01:09:13] Caller 12:  
+[01:09:13] Caller 12 (Claude):  
 Hello, Art.
 
 [01:09:14] Art Bell:  
 Yes, sir. I'm fine. How comet? Comet is getting better all the time. I, I was able. Comet came up on the couch next to me. Yeah. Tonight, the last night now, and let me brush him with a brush for about ten minutes. Just sat there loving it. So on
 
-[01:09:32] Caller 12:  
+[01:09:32] Caller 12 (Claude):  
 The belly too.
 
 [01:09:34] Art Bell:  
 Well, he rolls over and sort of gives me his belly, but not. He hasn't gone over on his back yet and spread all fours and said, " Go ahead, get the belly," you know. But we're getting close.
 
-[01:09:44] Caller 12:  
+[01:09:44] Caller 12 (Claude):  
 Oh, he is gorgeous! I subscribe to your newsletter. My name is Claude. I'm calling from Lost Wages.
 
 [01:09:51] Art Bell:  
 Ah, oh, from Las Vegas.
 
-[01:09:53] Caller 12:  
+[01:09:53] Caller 12 (Claude):  
 Yes,
 
 [01:09:53] Art Bell:  
 Yes, yes, Claude. Well, I took that-that's a very recent photograph of Comet. And when we first got him, he was utterly emaciated, of course.
 
-[01:10:02] Caller 12:  
+[01:10:02] Caller 12 (Claude):  
 Right,
 
 [01:10:02] Art Bell:  
 But we we put a lot of weight on that little guy.
 
-[01:10:05] Caller 12:  
+[01:10:05] Caller 12 (Claude):  
 Well, his head looked so small in proportion to his
 
 [01:10:09] Art Bell:  
 Body. Yeah, I know, I know.
 
-[01:10:12] Caller 12:  
+[01:10:12] Caller 12 (Claude):  
 Two things I wanted to tell you. First, I around three years ago I purchased the 900 radio. not radio. One of my telephone. I'm nervous.
 
 [01:10:22] Art Bell:  
 Oh, the Tropez. Right,
 
-[01:10:25] Caller 12:  
+[01:10:25] Caller 12 (Claude):  
 And it's. I subsequently replaced it with what I believe is a sixty, not a nine five or a nine six zero.
 
 [01:10:33] Art Bell:  
 Well, there's a nine oh nine.
 
-[01:10:35] Caller 12:  
+[01:10:35] Caller 12 (Claude):  
 No, this is. I guess maybe I misread it. I'm nearsighted, but the only thing I love everything about it. The only thing I found out we had a power failure in Las Vegas around two weeks ago.
 
 [01:10:49] Art Bell:  
 Right.
 
-[01:10:49] Caller 12:  
+[01:10:49] Caller 12 (Claude):  
 And I picked up that phone. The lights blinking, and it's totally dead. I realize it's a perfect phone, but in a power failure, I had to go into the room and grab the plain old twenty nine ninety five.
 
 [01:11:03] Art Bell:  
 Well, you're absolutely right, and that is true of any any any portable phones, sir. They, you know, power failure. Obviously, they they have no electricity to transmit with, and so they go away.
 
-[01:11:15] Caller 12:  
+[01:11:15] Caller 12 (Claude):  
 That's it. Now, belated happy birthday to Ramona.
 
 [01:11:18] Art Bell:  
 Thank you.
 
-[01:11:19] Caller 12:  
+[01:11:19] Caller 12 (Claude):  
 And here is the main reason I called you. Around three weeks ago, I was watching C-SPAN, and this is in reference to a politically a political correctness. There was Jamal Harrison talking to Brian. He's and Jamal is the vice president of the NAACP. Yes, we all know what that stands for.
 
 [01:11:44] Art Bell:  
 Yes.
 
-[01:11:44] Caller 12:  
+[01:11:44] Caller 12 (Claude):  
 Okay. And he said, I don't know whether you call it an oxymoron or whatever. He said, you realize that in Angola, Africa, there are 22 million African Americans Starving to death.
 
 [01:12:02] Art Bell:  
@@ -955,10 +898,7 @@ Ah, you probably got tons of snakes out there, but
 No, not tons. Occasionally, and when we do get them, they're real wallopers. Believe me, I had one crawl across my front desert area. I don't say yard desert area. That was a monster here about a year ago, but we don't get a lot of them.
 
 [01:14:18] Caller 13:  
-So anyway, I still say it's pollution probably and the violet rays, harmful violet rays that are getting in and changing the
-
-[01:14:25] Unknown Speaker 20:  
-Eggs.
+So anyway, I still say it's pollution probably and the violet rays, harmful violet rays that are getting in and changing the Eggs.
 
 [01:14:25] Art Bell:  
 You know what I wonder? How long is it from the frogs to the people?
@@ -1146,20 +1086,14 @@ Ah, you know, I don't know. There's there's so much in America today going on. I
 [01:22:54] Art Bell:  
 Well, having said all that, if the sun didn't come up tomorrow morning, what would you conclude?
 
-[01:23:00] Unknown Speaker 22:  
-I
-
-[01:23:01] Caller 15:  
-Would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they they did some mirrors or something and
-
-[01:23:13] Unknown Speaker 23:  
-And
+[01:23:00] Caller 15:  
+I would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they they did some mirrors or something and and—
 
 [01:23:13] Art Bell:  
 Cut our sun off.
 
-[01:23:15] Caller 15:  
-Our sun off, and and I would be seriously
+[01:23:14] Caller 15:  
+Just cut our sun off, and and I would be seriously
 
 [01:23:18] Art Bell:  
 Looking
@@ -1168,120 +1102,102 @@ Looking
 For a rocket to get get some sun.
 
 [01:23:21] Art Bell:  
-All right, sir. A rocket to get some sun. I'm asking that question just as a general question. If the sun did not come up tomorrow, you know, you got up and had your coffee, and you looked out. God, it's kind of dark out there. What if it's a cloudy day? Then later you went out, and oh my gosh, there's no sun. What would you conclude? That is the question, dear Art. If that happened to me at 9:30 a.m., I'd call my stockbroker and I'd sell the following stocks short: Ray Ban sunglasses, Coppertone, amalgamated window tinting, and sun-kissed oranges. Barry in Arizona, or how about this from New Orleans, dear Art? Not a problem. I've never been a day person, anyhow. Signed, Lestat, New Orleans. Dear Art, if the sun did not come up, I would conclude that I was back on the dark side of the moon, from whence I came, and I could only hope that I would never, ever have to return to this cesspool of humanity. Well, there's a bright word from somebody calls himself Basement John. Hey, Art, just downloaded a Hubble photo of the Crab Nebula. It is two weeks old, and I could see a little dot heading into the nebula. It's got to be Madman Markham. Oh, that's another subject. Madman may be history. I wonder. Wonder if we should do something special for Madman. Have a moment of silence or something. You're not supposed to do that on radio. No, no, no. I'll have to think about it. Some sort of tribute to Madman. Art. I've actually had something similar, like your " What If" happened to me. I woke up turning off my obnoxious alarm, only to realize I was late for work. So quickly, I put my pants on, ran a comb through my hair, squeezed a dab of toothpaste into my mouth,Sped off to work in my car. I first noticed something was up when the traffic was so minimal.
+All right, sir. A rocket to get some sun. I'm asking that question just as a general question. If the sun did not come up tomorrow, you know, you got up and had your coffee, and you looked out. God, it's kind of dark out there. What if it's a cloudy day? Then later you went out, and oh my gosh, there's no sun. What would you conclude? That is the question, dear Art. If that happened to me at 9:30 a.m., I'd call my stockbroker and I'd sell the following stocks short: Ray Ban sunglasses, Coppertone, amalgamated window tinting, and sun-kissed oranges. Barry in Arizona, or how about this from New Orleans, dear Art? Not a problem. I've never been a day person, anyhow. Signed, Lestat, New Orleans. Dear Art, if the sun did not come up, I would conclude that I was back on the dark side of the moon, from whence I came, and I could only hope that I would never, ever have to return to this cesspool of humanity. Well, there's a bright word from somebody calls himself Basement John. Hey, Art, just downloaded a Hubble photo of the Crab Nebula. It is two weeks old, and I could see a little dot heading into the nebula. It's got to be Madman Markham. Oh, that's another subject. Madman may be history. I wonder. Wonder if we should do something special for Madman. Have a moment of silence or something. You're not supposed to do that on radio. No, no, no. I'll have to think about it. Some sort of tribute to Madman. Art. I've actually had something similar, like your " What If" happened to me. I woke up turning off my obnoxious alarm, only to realize I was late for work. So quickly, I put my pants on, ran a comb through my hair, squeezed a dab of toothpaste into my mouth,Sped off to work in my car. I first noticed something was up when the traffic was so minimal. But it wasn't until I got to work about 15 minutes later that I noticed the door was locked. You see, it was Saturday. I never felt so embarrassed. I'm just glad no-I was glad nobody had seen me and skulked away. Jeff in Fort Wayne, Indiana.
 
-[01:25:37] Unknown Speaker 24:  
-But
+[01:26:00] Art Bell:  
+That would be bad. You get down there and it's all locked up, and you look around hoping nobody else sees you. When you suddenly realize it is Saturday, oh lordy! West of the Rockies, you're on the air. Hi.
 
-[01:25:38] Art Bell:  
-It wasn't until I got to work about 15 minutes later that I noticed the door was locked. You see, it was Saturday. I never felt so embarrassed. I'm just glad no-I was glad nobody had seen me and skulked away. Jeff in Fort Wayne, Indiana. That
-
-[01:26:01] Unknown Speaker 25:  
-Would
-
-[01:26:01] Unknown Speaker 26:  
-Be
-
-[01:26:01] Art Bell:  
-Bad. You get down there and it's all locked up, and you look around hoping nobody else sees you. When you suddenly realize it is Saturday, oh lordy! West of the Rockies, you're on the air. Hi.
-
-[01:26:14] Caller 16:  
+[01:26:14] Caller 16 (Michael):  
 Hello there. This is Michael calling from Denver, listening to Real Talk 6:30 KHOW. Well,
 
 [01:26:20] Art Bell:  
 That's a way to promo your station.
 
-[01:26:22] Caller 16:  
+[01:26:22] Caller 16 (Michael):  
 Yeah, you're going to have to do some new cuts for those folks. They've taken all the stations JCore here in Denver, like KOA was News Radio 85 for years. Now they're calling them News Radio 850.
 
 [01:26:32] Art Bell:  
 Well,
 
-[01:26:33] Caller 16:  
+[01:26:33] Caller 16 (Michael):  
 JCore
 
 [01:26:34] Art Bell:  
 Eats radio stations like my cat eats shredded steak.
 
-[01:26:39] Caller 16:  
+[01:26:39] Caller 16 (Michael):  
 I don't know if you're familiar with the Book of Mormon in the Church of Jesus Christ of Latter-day Saints.
 
 [01:26:47] Art Bell:  
 I am.
 
-[01:26:48] Caller 16:  
+[01:26:48] Caller 16 (Michael):  
 In Third Nephi, it talks about when the Savior came to Bethlehem on the on the western the American continent. Pretty much the exact opposite of what you're talking about happened. There was a day and a night and a day with no darkness.
 
 [01:27:04] Art Bell:  
 Well, it's as good a question. I mean, what if you if you were ready to go to bed and nightfall should be coming and there was no nightfall and the sun just sat there? What would you conclude?
 
-[01:27:16] Caller 16:  
+[01:27:16] Caller 16 (Michael):  
 Well, being a Mormon myself, I guess I'd have to conclude that the Savior was coming again. When the Savior died 33 years later, pretty much the same thing that happened. Only there was three days of darkness.
 
 [01:27:30] Art Bell:  
 Three days of darkness
 
-[01:27:31] Caller 16:  
+[01:27:31] Caller 16 (Michael):  
 When the
 
 [01:27:32] Art Bell:  
 Savior
 
-[01:27:33] Caller 16:  
+[01:27:33] Caller 16 (Michael):  
 Was crucified.
 
 [01:27:34] Art Bell:  
 You know what? I think that socially, humanity would not survive three days of darkness. In fact, I'm not even sure about one.
 
-[01:27:43] Caller 16:  
+[01:27:43] Caller 16 (Michael):  
 And then to make it all worse, for three hours of that time. It was total destruction and earthquakes and cities. You hear about the big earthquake
 
 [01:27:52] Art Bell:  
 Near Israel?
 
-[01:27:54] Caller 16:  
+[01:27:54] Caller 16 (Michael):  
 Didn't
 
 [01:27:54] Art Bell:  
 Cyprus six point eight? When is this? Was just hours ago. Actually, this morning, yesterday morning now, and it hit Israel and the entire area shook up. People, I think, even killed a couple of people. One in Egypt, one in Cyprus. So you know they might calculate they're getting a message over there. I don't know.
 
-[01:28:20] Caller 16:  
+[01:28:20] Caller 16 (Michael):  
 Yeah. Well, another question. I was listening. I had recorded your show with the reverse speech.
 
 [01:28:27] Art Bell:  
 Oh yes, yes,
 
-[01:28:28] Caller 16:  
-Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards.
-
-[01:28:37] Unknown Speaker 27:  
-And
-
-[01:28:37] Caller 16:  
-So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And and I I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, " Yeah, right." A light bulb turned on, and I I played it backwards, and " Yeah, right," you said it again backwards. Yeah,
+[01:28:28] Caller 16 (Michael):  
+Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And and I I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, " Yeah, right." A light bulb turned on, and I I played it backwards, and " Yeah, right," you said it again backwards. Yeah,
 
 [01:29:00] Art Bell:  
 Really.
 
-[01:29:01] Caller 16:  
+[01:29:01] Caller 16 (Michael):  
 But I'm not. I don't know. I guess you really have to have a trained ear because for the most part, I I wasn't.
 
 [01:29:07] Art Bell:  
 I'll tell you what. I talked to David earlier.
 
-[01:29:09] Caller 16:  
+[01:29:09] Caller 16 (Michael):  
 Mm-hmm.
 
 [01:29:10] Art Bell:  
 In the day today, and he has begun going. He's about halfway through the first debate, and he found very few reversals, and it's because all of it was prepped, all of it was committed to memory. You know, the candidates committed everything and all the answers and responses to memory, so it was all prepared, and you get very few reversals in cases like that.
 
-[01:29:36] Caller 16:  
+[01:29:36] Caller 16 (Michael):  
 Yeah, I bet. Finally, last question: What is the difference between Chancellor Broadcasting Company and Talk Radio Network?
 
 [01:29:44] Art Bell:  
 Well, they're different corporate entities. Chancellor Broadcasting Company is me.
 
-[01:29:51] Caller 16:  
+[01:29:51] Caller 16 (Michael):  
 In
 
 [01:29:51] Art Bell:  
@@ -1389,11 +1305,8 @@ Well, if he's never found, I suppose we had to think up some sort of memorial fo
 [01:33:55] Caller 17 (Mike):  
 Oh yeah.
 
-[01:33:56] Unknown Speaker 29:  
-Of
-
 [01:33:56] Art Bell:  
-Course, you know he's not necessarily dead. He's just changed.
+Of Course, you know he's not necessarily dead. He's just changed.
 
 [01:34:02] Caller 17 (Mike):  
 Right.
@@ -1551,11 +1464,8 @@ Sure did.
 [01:40:32] Art Bell:  
 You did.
 
-[01:40:33] Unknown Speaker 31:  
-I
-
 [01:40:33] Caller 19:  
-Read it in the paper too.
+I Read it in the paper too.
 
 [01:40:34] Art Bell:  
 Yeah. Well, there you go. What do you think?
@@ -1597,13 +1507,7 @@ And I want to know exactly what that was up in the air. They lied about Roswell,
 Well, sometimes they do.
 
 [01:41:35] Caller 19:  
-Well, maybe it was a big black triangle flying around spilling fuel up
-
-[01:41:39] Unknown Speaker 33:  
-In
-
-[01:41:39] Art Bell:  
-The air.
+Well, maybe it was a big black triangle flying around spilling fuel up in the air.
 
 [01:41:40] Caller 19:  
 Maybe it was Project Harp.
@@ -1644,52 +1548,49 @@ I've been thinking that. I always wonder if they gave an election, nobody voted.
 [01:42:10] Art Bell:  
 Well, this may be the time for me. Thank you, dear. You know, I'm going to say that for the first time in my life. You know, I thought I was going to vote for Bob Dole, but I don't think I'm going to. I like Harry Brown a lot, but there are a couple of critical areas of disagreement I have with Harry. I may not vote. I voted for Ross Perot in the last presidential election. I still kind of wish he he made it to office. He would have really, really shook him up, and they'd have shaken him up. He wouldn't have lasted long, but he'd have gone in there and raised hell, you know. So, I'm actually to the point for the first time, actually the first time in my adult life, when I'm not sure that my vote. I'm not going to say my vote wouldn't make a difference, but I'm not sure that I would cast it with any any clear understanding of what I was doing.Or yeah, I suppose I could even say that it would make a difference because I'm not sure it does make a difference. I'm really not sure. Gun control, critical core issues-I'm not sure it makes a difference. And if it doesn't make a difference, if I really can't understand in my mind why there would be a real difference, I'm not even sure. You know, the argument-I know. Are the Supreme Court appointments? I'm not sure there's a difference there. Both of these candidates are liable to appoint very a middle of the road Supreme Court justices. I do believe there's going to be a Republican Congress. I do believe. So I'm, you know, I'm kind of lost for the first time in my entire political adult life. I'm lost, and I'm just sort of sitting out there, twisting slowly in the breeze right now. First time ever. First time caller line. You're on the air. Hello.
 
-[01:44:36] Caller 20:  
+[01:44:36] Caller 20 (Mary):  
 Hi, Art.
 
 [01:44:38] Art Bell:  
 Hello.
 
-[01:44:38] Caller 20:  
+[01:44:38] Caller 20 (Mary):  
 Hi, my name is Mary from
 
 [01:44:40] Art Bell:  
-Marysville, Washington. Mary from
+Marysville, Washington. Mary from Marysville.
 
-[01:44:42] Unknown Speaker 35:  
-Marysville.
-
-[01:44:42] Caller 20:  
+[01:44:42] Caller 20 (Mary):  
 Yes, I wanted to let you know that I really agree with you on the gun control thing, and I apologize for the noise. I'm on a cell phone and I'm driving a semi truck.
 
 [01:44:50] Art Bell:  
 Oh.
 
-[01:44:50] Caller 20:  
+[01:44:50] Caller 20 (Mary):  
 But I've had, you know, in my years past, I've always had a handgun at home when I was raising kids, and my husband was on the road, and I was there by myself.
 
 [01:45:00] Art Bell:  
 Sure. And
 
-[01:45:01] Caller 20:  
+[01:45:01] Caller 20 (Mary):  
 I'm a level-headed school secretary, you know, church-going, normal, you know, everyday American woman. I, I don't really feel like like it's fair for the the government to be able to say that we can't have handguns. At this point in my life, I'm driving trucks now with my husband, and we go to and from Canada every night. Awesome. And interesting enough, we can't have the guns with us going in, and yet the East Indian people that are in Canada can carry their crazy huge knives, you know, swatch whatever you call them. Sure. Anyway, and they they call it a religion. So I figure the answer for us is evidently we need to have a religion for people that want to be able to still have handguns for protection of their families.
 
 [01:45:45] Art Bell:  
 You may be onto it.
 
-[01:45:47] Caller 20:  
+[01:45:47] Caller 20 (Mary):  
 Anyway, so I figured that would be the answer to our problem. We just got to join in with how they pulled it off.
 
 [01:45:51] Art Bell:  
 The Temple O. Smith and Weston.
 
-[01:45:54] Caller 20:  
+[01:45:54] Caller 20 (Mary):  
 That's it. That's it. Anyway, that's that's the main thing I wanted to say, and that I sure enjoy your show. I just started driving truck a year ago, and you've been wonderful to keep me company every night while I'm driving.
 
 [01:46:05] Art Bell:  
 Yeah, we're good on the highway.
 
-[01:46:06] Caller 20:  
+[01:46:06] Caller 20 (Mary):  
 You're great.
 
 [01:46:07] Art Bell:  
@@ -1792,13 +1693,7 @@ That's that's right. All right, thank you.
 All right, have a good one.
 
 [01:52:04] Art Bell:  
-Take care, dear Art. Tuesday night, I took my astronomy class outside to look through the telescope. While we were out there, among the people who stopped by to see what we were doing, was a member of the campus police force, who told me that they had just come from the other side of the campus, where they had been called to investigate some people fighting with swords. So maybe we really do need sword control, Ron in Birmingham, Alabama. We were talking about swords earlier. On guard, you know, going into a Seven Eleven with a sword. You're
-
-[01:52:41] Unknown Speaker 36:  
-A
-
-[01:52:41] Art Bell:  
-Candy or your life, swab. West of the Rockies, you're on the air.
+Take care, dear Art. Tuesday night, I took my astronomy class outside to look through the telescope. While we were out there, among the people who stopped by to see what we were doing, was a member of the campus police force, who told me that they had just come from the other side of the campus, where they had been called to investigate some people fighting with swords. So maybe we really do need sword control, Ron in Birmingham, Alabama. We were talking about swords earlier. On guard, you know, going into a Seven Eleven with a sword. You're a—candy or your life, swab. West of the Rockies, you're on the air.
 
 [01:52:46] Art Bell:  
 Oh, never mind. Okay, first time caller line, you're on the air.
@@ -1821,11 +1716,8 @@ That's right.
 [01:53:18] Art Bell:  
 Yeah.
 
-[01:53:19] Unknown Speaker 38:  
-Thanks,
-
-[01:53:19] Unknown Speaker 37:  
-Art.
+[01:53:19] Caller 22:  
+Thanks, Art.
 
 [01:53:20] Art Bell:  
 Well, thank you, sir. Appreciate it. Did you hear that down in Dallas? Think about it. East of the Rockies, you're on the air. Hello.
@@ -1882,25 +1774,13 @@ No.
 Okay. Well, it seems like he's removed you one day altogether. And every time he started this with somebody in this market, he's eventually worked him out of the market.
 
 [01:54:48] Art Bell:  
-Well, look, I don't think that's the case. And number one is number one, and we are number one in Houston. We have been for many surveys now,
-
-[01:54:58] Unknown Speaker 41:  
-And
-
-[01:54:59] Art Bell:  
-I rather doubt that they're doing anything untoward. They're probably just doing an extended news break or something. These things happen. I'm sure you'll find everything will be okay.
+Well, look, I don't think that's the case. And number one is number one, and we are number one in Houston. We have been for many surveys now, and I rather doubt that they're doing anything untoward. They're probably just doing an extended news break or something. These things happen. I'm sure you'll find everything will be okay.
 
 [01:55:11] Caller 23:  
 Well, you don't know this guy, and I think just for the simple fact that you're not a cheerleader, as you said,
 
 [01:55:19] Art Bell:  
-No,
-
-[01:55:19] Unknown Speaker 42:  
-I'm
-
-[01:55:19] Art Bell:  
-Not.
+No, I'm Not.
 
 [01:55:20] Caller 23:  
 You know, is is the main reason because everybody that he's dumped has been pretty much that has a person that has chosen not to follow what he considers the party line. As a matter of fact, he even fired a sportscaster for ridiculing the big guy.
@@ -1933,10 +1813,7 @@ I don't have too much of a problem with him, but
 Rush simply is doing what Rush does, and he does it damn well. Actually, he's
 
 [01:56:02] Caller 23:  
-You know, but very good at what he does. But when you have him, like in this market, you can get him two to three times
-
-[01:56:08] Unknown Speaker 43:  
-A day.
+You know, but very good at what he does. But when you have him, like in this market, you can get him two to three times A day.
 
 [01:56:08] Art Bell:  
 Mm-hmm.
@@ -1978,19 +1855,10 @@ I have called around. I am looking for any help that anyone can give me about ge
 Know, talking to people. Nah, nah, nah, nah. I didn't
 
 [01:59:09] Caller 24:  
-Think
-
-[01:59:09] Unknown Speaker 44:  
-So.
+Think So.
 
 [01:59:10] Art Bell:  
-My guest who was on had one, and I think he said it sold for around fifty bucks or
-
-[01:59:17] Unknown Speaker 45:  
-Something.
-
-[01:59:18] Art Bell:  
-That's a lot different, isn't it? Fifty dollars.
+My guest who was on had one, and I think he said it sold for around fifty bucks or Something. That's a lot different, isn't it? Fifty dollars.
 
 [01:59:20] Unknown Speaker 46:  
 Oh
@@ -2088,104 +1956,95 @@ I think I could handle it for a half hour, maybe.
 [02:01:49] Art Bell:  
 Have a good night, sir. Five hours. That's about what I give you. About a half hour a night of boring politics. And yes, I know what a woolly mammoth is, and I thought I would ask her anyway. After all, if they can bring back a woolly mammoth, then why not Neanderthal? And she'd be the first one to be asked about that, wouldn't she? Art Bell, I'm Brian from San Diego, you just stated on your program that the ship O R Cruise is already half booked for the trip to the pyramids. I called on the first day that you had the ad on to get the pamphlet. I haven't received any information yet. After hearing it's half booked, I'm upset. It's a life dream of mine to see the pyramids, and I don't want to miss out. I'd like to meet you also. I believe it will be the trip of all trips. Most of the people going probably have not seen the pyramids in person, and like me, will be truly amazed. It'll be fun sharing that experience with people for the first time. Yes, you're right. Look, don't worry. It is true that it's about half booked, and the reason that is true is because there have been a number of people who haven't even waited for the pamphlets. They've just called up and said, " Book me," you know. Book them, Dano. I'm going. So don't worry, you're okay if you've got the pamphlet on the way. You're okay, and you're probably okay anyway. But the early bird gets the cheap rate. That's why we're concentrating. There are several reasons we're on this early. It's because you get a better rate. It's because you get a better cabin. It's because there are more cabins to be had before everything's gone. And this is booking fast. I'll give you that. There are just a lot of people who've called up and said, " Book me," you know. Send me the pamphlet later, but book me now. And so that's why it is half booked. So give them a call, is what I would say. Give them a call. At this hour, I'll just give you the West Coast. Now I'll give you two. The Midwest is one eight hundred six three three two seven three two. One eight hundred six three three two seven three two. West Coast, one eight hundred eight four eight seventy one twenty. That's one eight hundred eight four eight seven one two zero. East of the Rockies, you're on the air.
 
-[02:04:16] Caller 25:  
+[02:04:16] Caller 25 (Terry):  
 Mr. Bell.
 
 [02:04:17] Art Bell:  
 Yes, sir.
 
-[02:04:18] Caller 25:  
+[02:04:18] Caller 25 (Terry):  
 Yeah, I'm coming from Rochester, New York. My name is Terry.
 
 [02:04:20] Art Bell:  
 Hi, Terry.
 
-[02:04:21] Caller 25:  
+[02:04:21] Caller 25 (Terry):  
 You've been off the air here for about an hour. Let me look here. Hour and eleven minutes.
 
 [02:04:26] Art Bell:  
 I understand.
 
-[02:04:26] Caller 25:  
+[02:04:26] Caller 25 (Terry):  
 But I thought it was imperative I talk to you tonight.
 
 [02:04:30] Art Bell:  
 Okay. You
 
-[02:04:30] Caller 25:  
+[02:04:30] Caller 25 (Terry):  
 Made a comment there when you came out at two o'clock that you thought it almost appeared that they were throwing the election. Yeah, they are. The reason why I've stayed up this late to call you is, it's funny. I was going to get a hold of you within the next couple months. I got a book coming out. I hope it'll be out by the spring, but I might be a little ahead of myself on that. I've been working on it since ' 83, and I'll show you exactly how they've been blowing them all along. In other words, Bush blew his.
 
 [02:05:06] Art Bell:  
 What is the name? Yeah, I always thought that myself. What is the name of your book going to be?
 
-[02:05:09] Caller 25:  
+[02:05:09] Caller 25 (Terry):  
 I'm. Oh, I don't have a name for it yet.
 
 [02:05:11] Art Bell:  
 Okay.
 
-[02:05:12] Caller 25:  
+[02:05:12] Caller 25 (Terry):  
 That's at least one of my worries right now.
 
 [02:05:13] Art Bell:  
 Uh huh.
 
-[02:05:14] Caller 25:  
+[02:05:14] Caller 25 (Terry):  
 But. I got the project put together. What I would like to do is somehow communicate with you after hours, and I think I'd make an excellent guest for your show.
 
 [02:05:27] Art Bell:  
 Well, I'll tell you what I'll do. I'll sit here for thirty minutes after the program and answer the phone. How's that?
 
-[02:05:32] Caller 25:  
+[02:05:32] Caller 25 (Terry):  
 Same number just called.
 
 [02:05:34] Art Bell:  
 Yep,
 
-[02:05:34] Caller 25:  
+[02:05:34] Caller 25 (Terry):  
 You got it.
 
 [02:05:35] Art Bell:  
 All right. So in other
 
-[02:05:35] Caller 25:  
+[02:05:35] Caller 25 (Terry):  
 Words, you're talking all at least about fifteen minutes from now.
 
 [02:05:40] Art Bell:  
 Something like that. Yeah.
 
-[02:05:41] Caller 25:  
+[02:05:41] Caller 25 (Terry):  
 You got it.
 
 [02:05:41] Art Bell:  
 You better give me about five minutes after the show because I've got a couple of commercials I've got to pass on or that I've got to. Well, no, no, I can do that later. Okay. I couldn't
 
-[02:05:50] Caller 25:  
+[02:05:50] Caller 25 (Terry):  
 Even believe when you came on the airplane that it appears that they're throwing it.
 
 [02:05:54] Art Bell:  
 Well, hey, I just call them the way I see them.
 
-[02:05:56] Caller 25:  
+[02:05:56] Caller 25 (Terry):  
 They
 
 [02:05:57] Art Bell:  
-Sure are. Thank you very much for the call. I I just can't and won't spout somebody's party line and avoid saying what I really think. And yeah, I know I may do this at the cost of my own scalp.
-
-[02:06:13] Unknown Speaker 47:  
-I
-
-[02:06:13] Art Bell:  
-Don't care. You know, I just don't care anymore. If I can't come on here and tell you what I really believe and what I really think, then I just will not be here. Okay? I'll call somebody else's talk show and raise hell. So I've determined and have for a long time now, a long time ago, that I would say what I feel. And I know what I feel is not that pretty these days regarding politics, but it's what I feel. East of the Rockies, you're on the air. Hello.
+Sure are. Thank you very much for the call. I I just can't and won't spout somebody's party line and avoid saying what I really think. And yeah, I know I may do this at the cost of my own scalp. I Don't care. You know, I just don't care anymore. If I can't come on here and tell you what I really believe and what I really think, then I just will not be here. Okay? I'll call somebody else's talk show and raise hell. So I've determined and have for a long time now, a long time ago, that I would say what I feel. And I know what I feel is not that pretty these days regarding politics, but it's what I feel. East of the Rockies, you're on the air. Hello.
 
 [02:06:44] Caller 26:  
-Oh, hello, Art. I've been trying to get to you all night, and I am calling because of your discouragement about the election. But I first want to ask you something: Is there a way of your? You have to be the one to tell your telephone company not to cut all of us off who are ringing the phone. No
+Oh, hello, Art. I've been trying to get to you all night, and I am calling because of your discouragement about the election. But I first want to ask you something: Is there a way of your? You have to be the one to tell your telephone company not to cut all of us off who are ringing the phone.
 
-[02:07:04] Unknown Speaker 48:  
-Way
-
-[02:07:04] Art Bell:  
-To do it, ma'am.
+[02:07:03] Art Bell:  
+No way to do it, ma'am.
 
 [02:07:04] Caller 26:  
 No way. Okay. All right. Here's what I want to tell you. I did some research for you today on this gun issue, and apparently it was a big budget bill that they wanted passed. It's
@@ -2203,13 +2062,10 @@ That's right.
 But they stuck it. But the people who voted for it, the Republicans, realized that it was not going to stick. That the Supreme Court was going to strike it down, so they went to pass the budget bill. They went ahead and voted for it. So I would at least hopefully relieve some of your discouragement in that line. And and please, the Democrats and the Republicans are very different from one another. One wants big government, and the other one wants to spend and give goodies to people and be in control of their lives. And I'm really, really. I know that it's difficult. What we saw in the debate, they weren't, you know, home runs and so on. But
 
 [02:08:03] Art Bell:  
-You see the vice presidential debate. I
-
-[02:08:05] Unknown Speaker 49:  
-Did.
+You see the vice presidential debate.
 
 [02:08:05] Caller 26:  
-I fell asleep in the middle of it.
+I did. I fell asleep in the middle of it.
 
 [02:08:07] Art Bell:  
 I don't blame you.
@@ -2242,13 +2098,10 @@ Air. Hey, Art, the Tyne's Italian. Well, that guy was totally wrong. I think you
 Well, I try not to be
 
 [02:11:24] Unknown Speaker 50:  
-Rude. Radio show
+Rude.
 
-[02:11:24] Art Bell:  
-On the
-
-[02:11:25] Unknown Speaker 50:  
-Whole world right now at this time, and I saw that debate tonight, and I just, you know, like you, I've been pretty much, you know, dissatisfied from last year when they were talking about putting Dolan there. I think, you know, so much for Dan Quayle. I thought Dan Quayle would, you know, he had problems in the past, but I think he would have done a lot better with Powell in there, him and Powell. But
+[02:11:24] Unknown Speaker 50:  
+Radio show on the whole world right now at this time, and I saw that debate tonight, and I just, you know, like you, I've been pretty much, you know, dissatisfied from last year when they were talking about putting Dolan there. I think, you know, so much for Dan Quayle. I thought Dan Quayle would, you know, he had problems in the past, but I think he would have done a lot better with Powell in there, him and Powell. But
 
 [02:11:52] Art Bell:  
 Dan Quayle has matured a great deal.
@@ -2304,14 +2157,8 @@ One of my friends lives in South Carolina. I just got back from visiting her. Sh
 [02:14:05] Art Bell:  
 And
 
-[02:14:05] Unknown Speaker 52:  
-When
-
-[02:14:05] Unknown Speaker 53:  
-They
-
-[02:14:06] Caller 28:  
-Go to pick up their welfare check, they take off the fur coats and jewelry, go in in jogging clothes, pick up their check, and then go to the grocery store and spend that on steaks and stuff, and then they got hundreds of dollars to bills to pay for the other stuff that's not covered under that food stamps or whatever they have, and I just think it's totally wrong.
+[02:14:05] Caller 28:  
+When they Go to pick up their welfare check, they take off the fur coats and jewelry, go in in jogging clothes, pick up their check, and then go to the grocery store and spend that on steaks and stuff, and then they got hundreds of dollars to bills to pay for the other stuff that's not covered under that food stamps or whatever they have, and I just think it's totally wrong.
 
 [02:14:26] Art Bell:  
 Well, it is, but it's totally expected, and it is now the way business is done in America. I mean, they've come to expect it. It's their right, and by God, they'll have it or they'll be held to pay.
@@ -2322,31 +2169,31 @@ They expect a handout now.
 [02:14:41] Art Bell:  
 That's it. All right, sir. Thank you very much for the call. Yeah, that's it. It's the expectation, and it very quickly becomes that. I mean, a matter of very short time indeed. What people are given freely as a privilege, they within a very short time come to expect as an absolute right, and if they don't get it, oh man, there is hell to pay. Wildcard line, you are on the air. Hi.
 
-[02:15:25] Caller 29:  
+[02:15:25] Caller 29 (the Shadow):  
 Yeah, Art Bell. This is the Shadow.
 
 [02:15:27] Art Bell:  
 Hello, Shadow.
 
-[02:15:27] Caller 29:  
+[02:15:27] Caller 29 (the Shadow):  
 Yeah, I want to get back to something you talked about a week ago about the discovery, scientific discovery about the the cavemen. I can't pronounce it. The
 
 [02:15:39] Art Bell:  
 Neanderthals.
 
-[02:15:40] Caller 29:  
+[02:15:40] Caller 29 (the Shadow):  
 Yeah. Okay. The discovery was it wasn't they they they thought that he was not related to man.
 
 [02:15:46] Art Bell:  
 That's correct.
 
-[02:15:47] Caller 29:  
+[02:15:47] Caller 29 (the Shadow):  
 Okay, now the people who believe in creationism would have believed that way anyway all along, and so therefore, to them, people hearing your show, it was no, it was not a surprise because they never thought that man had came from the ape in the first place.
 
 [02:16:01] Art Bell:  
 Right.
 
-[02:16:02] Caller 29:  
+[02:16:02] Caller 29 (the Shadow):  
 And so, to me, when I heard that, this only gave more proof to my own belief in creationism.
 
 [02:16:08] Unknown Speaker 54:  
@@ -2355,19 +2202,19 @@ Well,
 [02:16:08] Art Bell:  
 That's good.
 
-[02:16:09] Caller 29:  
+[02:16:09] Caller 29 (the Shadow):  
 And so, but I was surprised that it was not even discussed or didn't come up hardly at all that that that that morning. And so that's reason why I called in to say, gave my two cents in that. Hey, as a a Christian and person who believes in creationism, does not believe in evolution. That
 
 [02:16:28] Art Bell:  
 We're not connected to those stupid Neanderthals, anyhow, right?
 
-[02:16:31] Caller 29:  
+[02:16:31] Caller 29 (the Shadow):  
 Right.
 
 [02:16:31] Art Bell:  
 We are created by God. We're unique. We're human, and we're His creatures, right?
 
-[02:16:37] Caller 29:  
+[02:16:37] Caller 29 (the Shadow):  
 Right.
 
 [02:16:38] Art Bell:  
@@ -2383,16 +2230,10 @@ I'm just fine.
 Oh, that's good. Oh, boy! Sure is nice to hear you on an FM station on the mighty WTN.
 
 [02:16:54] Art Bell:  
-Well, we
-
-[02:16:55] Unknown Speaker 55:  
-Don't
+Well.
 
 [02:16:55] Caller 30:  
-Have to put up with that fading and all
-
-[02:16:56] Unknown Speaker 56:  
-That.
+We don't have to put up with that fading and all that.
 
 [02:16:57] Art Bell:  
 That's right. An FM station gives you perfect voice quality.
@@ -2478,11 +2319,8 @@ And believes that Billy Graham also believes it. But anyway, and another thing, 
 [02:18:57] Art Bell:  
 Wait a minute. Excuse me. He said Billy Graham has said he believes in life on Mars, or life
 
-[02:19:01] Unknown Speaker 58:  
-Away
-
-[02:19:02] Caller 30:  
-From here,
+[02:19:01] Caller 30:  
+Well, life away from here,
 
 [02:19:03] Art Bell:  
 Out there somewhere. Yeah. Okay.
@@ -2514,7 +2352,7 @@ Thank you very much, and have a good morning. That's WTN Nashville, big big FM s
 [02:20:17] Art Bell:  
 Well, okay, I guess this says it pretty well, dear art. The national elections appear to have as much credibility as professional wrestling. It's becoming more and more apparent that the ruling oligarchy of this country has an agenda. Citizens presented with a dog and pony show. I first began to get suspicious with the extremely poor campaign of George Bush in 1992. James Baker openly threw in the towel at the end of the campaign. I have my suspicions reinforced, had them reinforced, when Republican candidates refused to quote go for the juggler vein. End quote. This was very apparent with Jack Kemp's less-than-typical performance tonight. Increasingly, the courts are becoming the implementers of the ruling elite's agenda. Sincerely, Ron in Fresno. Dead on, Ron. That's what we'll call you, Dead on, Ron. Exactly right, and that is the way I am reading all of this too. I'm sorry to say, and I'm probably feeling a little discouraged tonight, but I'm avoiding it by hardly talking about it because I see I see no redeeming value in thrashing it to death. I see what's happening happening right now. I saw it coming much, much, much earlier. Well, I've seen it coming for almost a year now, and I don't know quite yet what to fully make of it. I'm certainly not prepared to say they are throwing an election. Okay, that's a horrible charge, and I don't know that I believe that. but I'm thinking about it. East of the Rockies, you're on the air.
 
-[02:22:07] Caller 31:  
+[02:22:07] Caller 31 (Mike):  
 Hello,
 
 [02:22:07] Unknown Speaker 59:  
@@ -2523,94 +2361,94 @@ David. Hello, Art.
 [02:22:07] Art Bell:  
 Yes, sir.
 
-[02:22:08] Caller 31:  
-It's Mike in Nashville, WTN. Hi, Mike. How you doing?
+[02:22:08] Caller 31 (Mike):  
+It's Mike in Nashville, WTN.
+
+[02:22:10] Art Bell:  
+Hi, Mike. How you doing?
 
 [02:22:11] Art Bell:  
 Okay.
 
-[02:22:14] Caller 31:  
+[02:22:14] Caller 31 (Mike):  
 I watched the debate tonight. I wasted biggest part of a good football game on the first debate.
 
 [02:22:19] Art Bell:  
 I understand that.
 
-[02:22:20] Caller 31:  
+[02:22:20] Caller 31 (Mike):  
 Kicked out the Discovery Channel and the Learning Channel for this one. I don't even know whether I'll do it next time. I appreciate your show not spending so much time on politics. That's all you hear on most of these other stations.
 
 [02:22:32] Art Bell:  
-I
+I Know,
 
-[02:22:32] Unknown Speaker 60:  
-Know,
-
-[02:22:33] Caller 31:  
+[02:22:33] Caller 31 (Mike):  
 And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, " Well, you know, we cut taxes fifteen percent, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
 
 [02:23:25] Art Bell:  
 No, it doesn't.
 
-[02:23:26] Caller 31:  
+[02:23:26] Caller 31 (Mike):  
 And other thing I wanted to talk with you about these frogs, the ozone layer.
 
 [02:23:34] Art Bell:  
 Now that worries me more than the elections.
 
-[02:23:36] Caller 31:  
-The yes, and you know, Satec, Ed Ames, when he revealed one of the in-house projects on your program, project ecology, I forget what it was. I know Project Starman, he wouldn't talk about.
+[02:23:36] Caller 31 (Mike):  
+The yes, and you know, Satec, Ed Dames, when he revealed one of the in-house projects on your program, project ecology, I forget what it was. I know Project Starman, he wouldn't talk about.
 
 [02:23:51] Art Bell:  
 Right.
 
-[02:23:52] Caller 31:  
+[02:23:52] Caller 31 (Mike):  
 That'll probably come on about the same time that Hoagland's got some things to say.
 
 [02:23:57] Art Bell:  
-It does resonate, doesn't it, with what Ed Ames was saying.
+It does resonate, doesn't it, with what Ed Dames was saying.
 
-[02:24:00] Caller 31:  
+[02:24:00] Caller 31 (Mike):  
 That's exactly right. You know, he said there would be a shortage of frogs. Frogs would start to disappear. Well, if these frogs are mutating and all that, they might not be able to reproduce. And you know, this might be the beginning stages of that. He also said that the climate would change, numerous viruses would develop that we would have a real hard time with, new viruses.
 
 [02:24:22] Art Bell:  
 Yes.
 
-[02:24:22] Caller 31:  
+[02:24:22] Caller 31 (Mike):  
 And that there would be a great number, or a great increase in the death of babies. And I don't know whether these were supposed to come in the order that he presented them on the radio or not, but it was the frogs first, the babies second, the ozone being latticed across the the the middle latitudes of the planet.
 
 [02:24:44] Art Bell:  
 Not forget
 
-[02:24:45] Caller 31:  
+[02:24:45] Caller 31 (Mike):  
 Just one big hole.
 
 [02:24:46] Art Bell:  
 Not forget the jet stream.
 
-[02:24:48] Caller 31:  
+[02:24:48] Caller 31 (Mike):  
 And the jet stream, right, buckling up and coming down close to the deck.
 
 [02:24:52] Art Bell:  
 Mm-hmm.
 
-[02:24:55] Caller 31:  
+[02:24:55] Caller 31 (Mike):  
 This might be the beginning of his forecast, which, if it, it, and this is not really a forecast with him. This is stuff he's seen. So you know, I don't guess a forecast is is or a prophecy is the right term.
 
 [02:25:08] Art Bell:  
 No, prophecy is not the right term.
 
-[02:25:10] Caller 31:  
+[02:25:10] Caller 31 (Mike):  
 And and then that just will make when he does reveal after he finishes the project with Project Starman come across with a lot more credence if these things come to to pass.
 
 [02:25:25] Art Bell:  
 Well, I'm also holding on to the very detailed report on Flight 800, But Ed Dames is a sobering character.
 
-[02:25:33] Caller 31:  
+[02:25:33] Caller 31 (Mike):  
 Boy, I'll tell
 
 [02:25:34] Art Bell:  
 You. I appreciate your call, sir. All
 
-[02:25:36] Caller 31:  
+[02:25:36] Caller 31 (Mike):  
 Righty.
 
 [02:25:37] Art Bell:  
@@ -2670,11 +2508,8 @@ Oh no, but it could have gotten into the food chain.
 [02:27:56] Art Bell:  
 It could have. That could be it. I don't know. I don't know what it is. I've got this horrid feeling.
 
-[02:28:01] Unknown Speaker 62:  
-It
-
 [02:28:01] Caller 32:  
-Is something of concern.
+It is something of concern.
 
 [02:28:03] Art Bell:  
 Well, so do I. Did you hear the AP story? I read.
@@ -2691,88 +2526,73 @@ No, I don't either. I don't know why they're not doing a lot of research.
 [02:28:16] Art Bell:  
 I thank you for the call. You know, here is where I differ with a lot of conservatives. Conservatives tend to, for ideological reasons, say this kind of thing is baloney, and I'm just-I'm not one of those. I-I think something is going on. I have always thought the ozone business was real. Let me read this to you, okay? You should hear it. It's the Associated Press, Dateline, Henderson, Minnesota. Bruce Nelson was catching frogs for catfish bait last year when he realized something was horribly wrong. Some of the frogs had stumps for legs. Others had as many as four tangled hind legs. He said, " You see deformed things all the time in nature, but nothing like this." All across Minnesota, into neighboring Wisconsin, South Dakota, even as far away as Quebec and Vermont, scientists and locals are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. As a matter of fact, scientists have a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, that's H-E-L-G-E-N, a research scientist with the Minnesota Pollution Control Agency, said, " quote It scares me. I'm at different levels of getting a chill down my spine." End quote. That is a researcher. West of the Rockies, you're on the air.
 
-[02:29:53] Caller 33:  
+[02:29:53] Caller 33 (Peggy):  
 Hello.
 
 [02:29:53] Art Bell:  
 Hello.
 
-[02:29:54] Caller 33:  
+[02:29:54] Caller 33 (Peggy):  
 Art Bell.
 
 [02:29:56] Art Bell:  
 Art Bell, yes.
 
-[02:29:57] Caller 33:  
+[02:29:57] Caller 33 (Peggy):  
 And I got through right away.
 
 [02:29:58] Art Bell:  
-There you
+There you are.
 
-[02:29:59] Unknown Speaker 63:  
-Are.
-
-[02:29:59] Caller 33:  
+[02:29:59] Caller 33 (Peggy):  
 What Seattle.
 
 [02:30:03] Art Bell:  
 Yes, Peggy.
 
-[02:30:04] Caller 33:  
-And I'd like to comment on the debates tonight,
-
-[02:30:09] Unknown Speaker 64:  
-And it's
-
-[02:30:10] Caller 33:  
-More on the demeanor. Al Gore came across to me like a third grade teacher talking condescendingly to her students.
+[02:30:04] Caller 33 (Peggy):  
+And I'd like to comment on the debates tonight, and it's More on the demeanor. Al Gore came across to me like a third grade teacher talking condescendingly to her students.
 
 [02:30:20] Art Bell:  
 Well, then, then, then I would say his debate opponent came more across like a third grade student listening to his teacher.
 
-[02:30:29] Caller 33:  
+[02:30:29] Caller 33 (Peggy):  
 Well, no, I he could have come back pitching, but this is my whole feeling about the liberal group is that they're telling me what I should be doing, and that they know what's best for me,
 
 [02:30:46] Art Bell:  
 And
 
-[02:30:47] Caller 33:  
+[02:30:47] Caller 33 (Peggy):  
 I taught for many years, and I saw this type of thing come into the teaching philosophy, that the professionals knew what was best for us. It even came across one time in a comment that, oh well, we know better than the parents do
 
 [02:31:04] Art Bell:  
 What's
 
-[02:31:06] Caller 33:  
+[02:31:06] Caller 33 (Peggy):  
 Good for their children, and that really curled me because I was both sides of the desk, both a teacher and a parent, and the parents are the primary teachers, and the whole philosophy now is, we'll take care of you, we'll give you everything that you need, and you don't have to do a single thing.
 
 [02:31:28] Art Bell:  
 Well,
 
-[02:31:28] Caller 33:  
+[02:31:28] Caller 33 (Peggy):  
 Has it
 
 [02:31:29] Art Bell:  
 Occurred to you that we have become a nation of people who want to hear that?
 
-[02:31:33] Caller 33:  
-Oh yes, definitely. A nation, even the old biblical thing, a nation gets the leaders that they deserve. That's right. And that's why I'm so fearful. I'm going to vote straight Republican down the line,
-
-[02:31:45] Unknown Speaker 65:  
-Just
-
-[02:31:45] Caller 33:  
-To try to hope and pray that we can turn this socialism around because it's not Democrat anymore. It's socialist Democrats.
+[02:31:33] Caller 33 (Peggy):  
+Oh yes, definitely. A nation, even the old biblical thing, a nation gets the leaders that they deserve. That's right. And that's why I'm so fearful. I'm going to vote straight Republican down the line, Just to try to hope and pray that we can turn this socialism around because it's not Democrat anymore. It's socialist Democrats.
 
 [02:31:55] Art Bell:  
 Well, your vote with respect to Congress may do some good. I'm not sure your vote for president is going to make a lot of difference.
 
-[02:32:03] Caller 33:  
+[02:32:03] Caller 33 (Peggy):  
 Well, they got to get the message, and it's not just old people like myself. I have two young adults in my house, and they even see through it.
 
 [02:32:14] Art Bell:  
 Well, then there's hope.
 
-[02:32:16] Caller 33:  
+[02:32:16] Caller 33 (Peggy):  
 Yeah.
 
 [02:32:16] Art Bell:  
@@ -2862,37 +2682,37 @@ Yeah. Well, I think that would be part of his downfall, actually.
 [02:34:12] Art Bell:  
 Well, I never quite bought into this fear-based business about trade. I was never a real part of that movement, and and I'm still not. But he is an interesting, informed, articulate individual. Thank you very much for the call. even if I don't happen to agree with them. East to the Rockies, you're on the air. Hello.
 
-[02:34:34] Caller 35:  
+[02:34:34] Caller 35 (Jeff):  
 Yes, Art. Jeff from Smyrna, Tennessee.
 
 [02:34:39] Art Bell:  
 Yes, Jeff.
 
-[02:34:40] Caller 35:  
+[02:34:40] Caller 35 (Jeff):  
 And I heard somebody call in earlier and said something about you being rude on the air. Mm-hmm. And you know sometimes you have to be rude with some people, and that's usually the way it has to go because some people need to be treated that way. But I've called you about three or four times, and the only thing I find bad about any rudeness would you like I hear you say you know thanks for calling or whatever, and you always hang up on me and well, that's that's it. I never call unless I have something intelligent to add to the program, and I.
 
 [02:35:23] Art Bell:  
 Well, that's the that's the nature of talk radio, sir. I mean, all of talk radio is like that. The call goes along for a while, and then at some point you break off and go to another call.
 
-[02:35:34] Caller 35:  
+[02:35:34] Caller 35 (Jeff):  
 Well, I just it's just I noticed you usually say thanks for calling, and
 
 [02:35:40] Art Bell:  
 Well, I'm I I hope people don't regard that as rude. I don't know what else to say,
 
-[02:35:44] Caller 35:  
+[02:35:44] Caller 35 (Jeff):  
 But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just.
 
 [02:35:54] Art Bell:  
 Well, what is what is it you want to say? Go ahead.
 
-[02:35:56] Caller 35:  
+[02:35:56] Caller 35 (Jeff):  
 Well, I'd already called back and said what I wanted to say at the time.
 
 [02:36:00] Art Bell:  
 So you did get to say it.
 
-[02:36:02] Caller 35:  
+[02:36:02] Caller 35 (Jeff):  
 But when, yeah, later, when I finally got through again. But that's all I wanted to say. Was I just?
 
 [02:36:09] Art Bell:  
@@ -2901,52 +2721,49 @@ Okay, well then, thanks for calling.
 [02:36:11] Unknown Speaker 66:  
 Okay,
 
-[02:36:12] Caller 35:  
+[02:36:12] Caller 35 (Jeff):  
 Thanks.
 
 [02:36:15] Art Bell:  
 I don't know how else to say it. Thanks for calling. Have a nice day. That's pretty standard old stuff, huh? Thanks for calling is, I guess, a good way of ending a conversation, or hopefully, a fairly polite way. Look, it it becomes a judgment call for the talk host. The the audience is the ultimate judge. By way of ratings, of what is interesting and what is not interesting. So, in any given conversation, some go long, some go short, some which are productive go longer. If they're not productive, they're shorter. That's just the way it is. And I try to be polite with people. Thank you for calling. It seems like a fairly decent way of exiting a conversation. If there's something better, let me know. Wildcard line, you're on the air. Hello.
 
-[02:37:07] Caller 36:  
+[02:37:07] Caller 36 (Kurt):  
 Hi, this is Kurt from San Diego.
 
 [02:37:09] Art Bell:  
 Hi, Kurt.
 
-[02:37:10] Caller 36:  
+[02:37:10] Caller 36 (Kurt):  
 I think a lot of times when you hang up on us, it's like because of the seven second delay or whatever. You probably do say thanks for the call, but we only hear you cut us off.
 
 [02:37:20] Art Bell:  
 That may be.
 
-[02:37:21] Caller 36:  
+[02:37:21] Caller 36 (Kurt):  
 Yeah.
 
-[02:37:22] Unknown Speaker 67:  
-And
+[02:37:22] Art Bell:  
+And One way to know about that is to, after you've been cut off very quickly, turn up your radio.
 
-[02:37:23] Art Bell:  
-One way to know about that is to, after you've been cut off very quickly, turn up your radio.
-
-[02:37:29] Caller 36:  
+[02:37:29] Caller 36 (Kurt):  
 Right.
 
 [02:37:29] Art Bell:  
 And then you'll hear the end of that call if you're fast.
 
-[02:37:32] Caller 36:  
+[02:37:32] Caller 36 (Kurt):  
 Exactly. Be interesting to think what Reagan would think about Dolan, Clinton right now.
 
 [02:37:41] Art Bell:  
 Well, I think that he would probably abide by his own eleventh commandment and not have anything bad to say if I know Ronald Reagan.
 
-[02:37:50] Caller 36:  
+[02:37:50] Caller 36 (Kurt):  
 Yeah, I don't think he'd agree with the fifteen percent tax cut, though.
 
 [02:37:55] Art Bell:  
 Well, I don't know about that. He was a proponent of tax cuts, more money in the pocket of the people, ultimately meaning more money in the pocket of the government. But a tax cut right now is a pretty tough sell, and even though it may be a good idea and might produce more revenue for the government. Bob Dole has certainly not articulated how he would pay for it. The president has said it'll knock a big hole in the deficit. The president has not properly answered that. This has been not a competent campaign.
 
-[02:38:31] Caller 36:  
+[02:38:31] Caller 36 (Kurt):  
 Yeah. Well, thanks for the call.
 
 [02:38:36] Art Bell:  
@@ -2976,11 +2793,8 @@ That. just like the animals and the plants of the earth are trying to get back a
 [02:39:30] Art Bell:  
 So it's a revenge.
 
-[02:39:31] Unknown Speaker 68:  
-The
-
 [02:39:31] Caller 37:  
-Animals and the plants are fighting.
+The Animals and the plants are fighting.
 
 [02:39:33] Art Bell:  
 It's the revenge of the frogs.
@@ -3000,25 +2814,25 @@ They're fighting back. The Earth is fighting back.
 [02:39:46] Art Bell:  
 Yep, that'd be the revenge of Mother Nature or your Maker, depending on what you want to believe. Thank you for the call. East of the Rockies, you're on the air. Hello.
 
-[02:39:56] Caller 38:  
+[02:39:56] Caller 38 (Darren):  
 Yeah, all right. I was calling about the frogs. This is Darren. Listen, W T N in Nashville. I guess I'm the tenth caller to call from W T N.
 
 [02:40:03] Art Bell:  
 Darren, we got to hop right along here. All
 
-[02:40:05] Caller 38:  
+[02:40:05] Caller 38 (Darren):  
 Right. I heard that frogs were absorbing the water through their skin because of them being amphibian, and then perhaps absorbing chemicals, what would make them deformed the way they were. I think I heard they don't see any in somewhere.
 
 [02:40:18] Art Bell:  
 Well, that's probably right, but that's telling us something, isn't it? The
 
-[02:40:22] Caller 38:  
+[02:40:22] Caller 38 (Darren):  
 Water and pollutants that we're putting in the water. We really need to look at our environment and start taking care of it because we only get one.
 
 [02:40:29] Art Bell:  
 I'm with you, brother. We gotta live here. Listen, show's over. You get the honors. Do it.
 
-[02:40:35] Caller 38:  
+[02:40:35] Caller 38 (Darren):  
 Good night, America.
 
 [02:40:36] Art Bell:  

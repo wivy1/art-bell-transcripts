@@ -1248,12 +1248,6 @@ Now, now, it might be worth manufacturing. All right, you guys are all right. Th
 [01:18:19] Art Bell:  
 Here's another one that I'm kind of stuck on recently. I don't know why. Do you remember this?
 
-[01:18:43] Art Bell:  
-It
-
-[01:18:43] Unknown Speaker 4:  
-Stands beside
-
 [01:18:45] Art Bell:  
 Music from Bruce Willis movies. That's something I've learned.
 
@@ -1581,13 +1575,10 @@ Well,
 I know.
 
 [01:32:10] Art Bell:  
-I I deny it. Me
+I I deny it.
 
-[01:32:12] Unknown Speaker 5:  
-Too. I'm
-
-[01:32:13] Caller 21:  
-Like, ew! I don't want to be that. don't want to be that. That's what I wanted. I couldn't get through last night. I wanted to ask that guy if you are unintentional psychic vampire. How do you stop?
+[01:32:12] Caller 21:  
+Me too. I'm like, ew! I don't want to be that. don't want to be that. That's what I wanted. I couldn't get through last night. I wanted to ask that guy if you are unintentional psychic vampire. How do you stop?
 
 [01:32:21] Art Bell:  
 Get a little closer to the phone, dear. Come on, closer, closer.
@@ -3151,7 +3142,7 @@ And basically, like paint metal.
 It is very much like that. It is a fascinating technology. Thank you. Fascinating how it is done, and that gentleman obviously is following it closely. We are obviously on to something here, folks. What we have is no common part from any common source. What we have is anomalous, weird. Nobody's made it. Nobody knows how to make it. Nobody understands what it would be for. And it is now clearly leading in a direction. Well, as a matter of fact, Richard Hoagland is going to have quite a bit to say about art's parts this coming Friday night, Saturday morning. You're not going to want to miss that. It is weird to be in receipt of such materials. That's all I can tell you. It is also pain in the butt. If you want to know the truth, in other words, not only is it expensive and difficult and worrisome, but it's a trail that you cannot not follow, so you, as Linda would tell you and has, you just have to keep going forward, and that is what we are doing, to wherever it's going to lead. First-time caller line, you're on the air. Hi.
 
 [02:32:32] Caller 44:  
-Good morning, Art. This is Joan, Sacramento.
+Good morning, Art. This is [name unclear] in Sacramento.
 
 [02:32:34] Art Bell:  
 Yes, sir.
@@ -3750,7 +3741,7 @@ Morning, Art.
 Good morning. Are you fine?
 
 [03:00:55] Caller 52:  
-This is Tampa Gardena.
+This is [name unclear] from Gardena.
 
 [03:00:57] Art Bell:  
 Yes, sir.
