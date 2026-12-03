@@ -1,0 +1,3097 @@
+**Program:** Coast to Coast AM  
+**Date:** 1996-05-15  
+**Host:** Art Bell  
+**Topics:** Open Lines, Montana Freemen, Presidential Politics  
+
+[00:00:23] Art Bell:  
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning, as the case may be, and welcome to yet another edition of Coast to Coast AM live talk radio throughout the nighttime, right here from the Tahitian and Hawaiian Islands in the West, eastward across flyover country.That's us, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Now, 271 affiliates strong. 29 more to go to get 300, folks. 29.
+
+[00:01:06] Unknown Speaker 1:  
+Whew!
+
+[00:01:08] Art Bell:  
+It's really moving right along. Well, wasn't that something last night? Continuing to get messages and email and texts and you name it on the show last night, and I'm sure we'll get feedback on it this morning. Now, there wasn't really an opportunity for that yesterday because, course we didn't take calls. Now, the big news today. Can you believe it? Bob Dole quits the U.S. Senate. That's it. He has quit the entire U.S. Senate, not just his majority leader position, but the whole Senate. He knew his campaign was in trouble and is knows it. Said that he wants to run as a citizen, just a citizen, another guy from Kansas. He's been in Congress since 1960. He said yesterday, " quote I will seek the presidency with nothing to fall back on but the judgment of the people, and nowhere to go but the White House or home." End quote. It was a day when, for the first time, you got to see the human side of Bob Dole, and it was well done. Unlike his answer to the State of the Union message, this was well done, heartfelt, and the real man. Nevertheless, polling way behind, NBC, Wall Street Journal has Clinton at fifty-four, Dole at thirty-seven. The battleground in the Midwest, women are a real problem for Bob Dole. Listen to this: with women, it's Clinton fifty-nine, Dole thirty-three. He's got to get the women somehow. Independence, Clinton fifty-four, four, Dole twenty four. So he's way way behind in both categories, women and independents. These are important. We're going to the White House with these votes or not without them. Kind of groups. Another question mark is what's going to occur at the convention in San Diego. How will Pat Buchanan behave? Will he join the Dole campaign, or will he splinter himself off? I imagine the first rather than the latter. He's got to deal with the abortion, minimum wage issues. Can't do that from the Senate very well because of all the pressure. so he's going to do it as a private citizen. It is a good move without much to lose. Even the White House was stunned at the news. The president surrounded himself during the day with police on the steps of Capitol Hill for photo ops and simply tried to look very presidential. So there you've got it. It did stun everybody, and it is a good move in my opinion because Bob Dole was probably coming toward the end sunset of his Senate career anyway. He's going to be tired whether he wins, loses the race for the White House, he's going to be pooped, and he's going to be ready to go home. So all things considered, it was a good move. Question is, can he win the groups that he needs-the women, the independents? Can he hold the party together? Can he hold the convention together? Can he keep Pat Buchanan from fouling up the works at the convention? Because you split what you know little is left, and there is zero chance and minus that he would ever be able to beat Bill Clinton. Here is a fact: High Art, wow, was that really Bob Dole I saw on TV today? It was the first time he ever actually moved me. As I listened to him, I kept thinking there is hope. I saw a different Bob Dole standing up there. He was emotional, vulnerable, downright human, yet still projected the strength, stability, and character that Bill Clinton will never have. If this is the new Bob Dole, I like it. If he can combine a sense of warmth, humor, and humility with the other fine traits he already has, there is hope in November. I have to believe the Clinton camp is praying that old Bob Dole comes back soon. That's D-U-L-L. So it is an interesting move on Bob Dole's part. There's no question about it. I wonder if you think he can do it. I wonder why he has such a problem with women. I can understand why politically he's got a bit of difficulty with the independents, but why the women? Dare I say, could it be looks? Could it be personality? Could it be the women? If not looks, let's leave that because that'll get me in trouble. Could it be that Bill Clinton is just very energetic and young and appeals to women? Well,That's that's
+
+[00:06:46] Art Bell:  
+Because of his youth. So I don't know. Interesting political development. Bob Dole is now going to have to capitalize on it somehow by following up now with a good, strong, energetic, youthful campaign. Value Jet Flight Five Nine Two. Oh my! May have been carrying cargo. It shouldn't have been carrying four or five crates of oxygen generators. Now these are cans full of chemicals that are designed to fall down and give you oxygen when you need it on an airplane. you know, if they lose pressurization, and I would have no way of knowing, but one would think ValueJet was carrying them to another ValueJet location, something like that. But they're regarded as hazardous materials, and they were not authorized this kind of cargo. Investigators now say there was indeed an explosion and fire. Some of the wreckage is coming up painfully with soot and fire damage. The search may have to go on for weeks. Military said none of its personnel may fly on ValueJet for at least 30 days. So no military on ValueJet. How about you? Would you, given I don't know, the savings of a hundred and fifty dollars or so, would you fly ValueJet, or would you go for one of the name brands? Really ask yourself that. If you went to the airport today and it was about a hundred and fifty dollars cheaper to fly ValueJet than the other airlines, would you would you fork over the money, or would you say, " I'll take my chances. Let's fly ValueJet." Philip Morris made a surprise announcement today. Said that it's going support a law to cut teen smoking. They'll do that, they say, by banning cigarettes in vending machines and severely limiting advertising. But in return, quid pro quo, they want the same legislation to prohibit the FDA from regulating tobacco as a drug. So far, it looks like the White House is not interested. Do you think it would be a good deal? Would you go for it, or do you want to see tobacco regulated just like a drug, so that people who need cigarettes have to go to their doctor? I, I still can't imagine that. You go to the doctor these days, and you're going to get a lecture about smoking anyway, right? They do it automatically, automatically. Even the dentists do it. So, can you imagine going to a doctor who's going to give you a lecture anyway, and trying to get your prescription for a carton of cigarettes? Yeah, good luck. All right, trade war question mark with China? Yeah, maybe. The U.S. today announced three billion dollars, a lot of money, in trade sanctions against China. U.S. sick of our intellectual product, movies, CDs, blah blah, being pirated, and so we slammed on 100% tariffs in 30 days, on clothing, electronics, and other consumer goods, China immediately fired back by banning any imports of, interestingly, movies, TV shows, CDs, cars, vegetable oils-the very things that they have been pirating anyway. So, we'll see where that one goes. A climber rescued from Mount Everest after a blizzard said that he dragged himself to safety because he, you know, he had a lot to come back to. Seaborn Weathers of Dallas told ABC's Primetime Live he lost his way in a blizzard and then, exhausted, fell asleep. When he woke up, realized that if he didn't act soon, he was going to die. So he pushed on and on until he saw what turned out to be a tent. He was evacuated Monday in the highest ever emergency rescue by helicopters from that mountain, 19,100 feet. He suffered frostbite. Says otherwise, he can deal with whatever physical wounds came out of the ordeal. Well, I knew it was on its way. Lawyers for our president have taken the Paula Jones sexual harassment lawsuit to the U.S. Supreme Court in an effort to delay the trial until after Clinton leaves office, they argue that litigation of a private civil damage lawsuit must be deferred until the president leaves office. In all but the most exceptional cases, a federal appeals court ruled in January the Jones lawsuit can go to trial even while the president remains in office. Jones alleges that Clinton made unwanted advances in a Little Rock hotel room back in 1991, when he was then governor of Arkansas, and she, a good-looking state employee. So we'll see. How do you think Clarence Thomas. Do you think he would recuse himself in this case, or if not, then how do you think he would vote? I've got an article here entitled " Let's see," it's from the Fernando Devalle Associated Press article. As a matter of fact, the goat sucker legend claws its way into Texas. Sylvia remembered what she had seen on TV when she found Nina, her pet goat, dead with three puncture wounds in its neck. Then she got scared. I think it's watching over us, she said. It might happen again. We never know when it's going to come back. It is chupacabra. So there it is, down in Texas. Dearard, after seeing a news report on CNN about chupacabra, a thought came to me, and perhaps one of your other listeners can come up with some sort of good answer. What mineral, chemical, or other substance is there in goat blood that differs it from any other blood? It appears that goats are the main targets. True, and it would only seem logical to me there must be something a tad different about their blood. And says he enjoyed the program last night, Desert Dan. The Freeman standoff Today, apparently, on my affiliate up in Portland, KEX, they had a bit of a go-around about asking the question, " What could be done to settle the free man's situation without violence?" It is a good topic. It looks very much as though it is, you know, it is headed to a violent conclusion right now. Some of the ideas: pump enormous quantities of deodorant skunk into the house. Annoying, but I doubt that would do it. Two: set up a giant speaker and play obnoxious music 24 hours a day at high decibels, using Roseanne Barr singing the Star-Spangled Banner. don't get a chance to reread all these. That's funny. Make the ranch house the center of a small donut perimeter with electronically monitored fence, and pick up each as they leave from the noise and skunk odor. Use a non-toxic sleep gas on the house. Now that one's not bad. Then move in with a SWAT team to arrest the ones under indictment while they sleep. You know what? That has possibilities. Cut the cost of the stakeout by using reserve and guard troops who have to go to two to three week summer camp anyhow, and rotate them while allowing no entry to anyone and cutting phones off. Anybody else have any ideas, or what do you like that you just heard? In other words, how could we, without violence, end that standoff? I like the idea of putting them to sleep. The only thing is, it may not be practical. In other words, you need just the right dosage to ensure somebody gets to sleep, and not permanently to sleep. I don't know. Everybody's having conventions these days. Get this: in Bangladesh, they just held the first annual muggers convention. Next year, maybe it'll be in the Anaheim Convention Center. No, oh no, it says it won't be. Can you imagine that a convention of muggers? All right, well, I've got a little bit here on the on the asteroid that NASA is now looking for. Oh, did I say asteroid? Well, it's not that they found one, but they're looking with very little fanfare. NASA has just begun a program to watch for dangerous asteroids. Now, isn't that something? I'll have more.So NASA is looking for asteroids. The Air Force is involved. They're going to use telescopes that had been used for other things, and they're going to start looking hard for asteroids that might threaten the Earth. All of that quietly, but it is now underway, and I thought you'd like to know. By the way, that article is in the New York Times. Adirard, the year is 1996, and all of the world's governments have just made the grim announcement that an asteroid is going to collide with Earth in one year. Nothing anyone can do. The Earth will be destroyed. We're informed we all have one year to live. Yeah, there'd be a lot of different responses to this news. Some folks would simply freak out. Others would begin killing people. Others might try to build their own homemade spaceship to get the hell off the planet. Others would become deeply spiritual and retire into themselves until the day came. After 11 months goes by, everything has changed in the world. All people have been forced to take a good long look at the way they see the world, and how wrong we've been to hate each other. The way we worship money and material things would be in the past, as those who are left sit and wait for the end. On the day the asteroid is supposed to hit, something happens, and it misses. Something to think about. Well, I've done that before as a what if, you know, if an asteroid was headed toward us and we had one year or something like that. And obviously, and for some reason, NASA has a sudden great interest in looking for things headed our way. Isn't that interesting? What would you do? I know what I'd do. For as long as I would be able, and I've said this before, I would sit right here, and we'd set up a little observation thing outside, and we'd sort of talk it in. I mean, what else could you do? But what you do. So that's what I guess I would do. All right, it's going to be an open line kind of night, and we'll be right back with it.
+
+[00:20:38] Art Bell:  
+Good morning, everybody. Welcome back. On our way to becoming, or maybe already there, we're checking into it. The largest live overnight talk show in the history of America. Getting close, 29 to 300. All right, it kind of looks to me like a lot of people are going to want to talk about the Freeman. Hi, Art. Regarding the Freeman, has anyone thought about just leaving them alone? That would remove all the publicity. They know as long as they are tying up the government and media, they've got the upper hand and can exploit that, remove the attention, and then remove the threat. Mike in Spokane. It's an idea, but the problem is the law is the law, and the issue here, I think, is whether or not, because you possess weapons and you are dangerous, that you can hold the law off with guns. Dear Art, to get the Freeman out,Cut their cable TV. This is sure to make any true American, as they claim to be, surrender. Actually, my favorite was Roseanne's national anthem. Sounds kind of like what they did to get Noriega out of the Vatican's embassy. In this art, as our problems with the Patriot Movement continue, I pondered many possible reactions which our government might take. I'm reminded of a childhood incident whereby I wielded my first knife at rock-throwing thugs from the next street who threatened my younger brothers. My parents recommended my, commended that is, my courage and my protective instincts. They then promptly took my knife away until I matured enough to know how and when to use it properly. What they did not do is ask the neighborhood bullies to come back and teach me a lesson. Maybe we should hope the bullies' parents were as wise. Andrew in Seattle. All right. To the telephones we go. First time callers to the program. Area code seven o two seven two seven one two two two. The wildcard lines. Area code seven o two seven two seven one two nine five. Toll free if you're here in the West. It's 1-800-618-8255 East. It's 1-800-825-5033. There you've got it. And oh yes, internationally, should you be outside the country someplace, get hold of the AT and T operator, or call the AT and T U S A direct access number and then eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. First time caller line, you're on the air.
+
+[00:23:57] Caller 1:  
+Hey, good evening, Art.
+
+[00:23:58] Art Bell:  
+Hello.
+
+[00:23:58] Caller 1:  
+Hey, how you doing?
+
+[00:23:59] Art Bell:  
+Okay.
+
+[00:23:59] Caller 1:  
+Hey, I like that that Roseanne Barr thing. That was kind of cool.
+
+[00:24:04] Art Bell:  
+That would be that would be possibly cruel and inhumane.
+
+[00:24:10] Caller 1:  
+I agree. I agree. That might be a little much, actually. But you know what? Somebody, I guess, at Foxton had said something about shutting off the cable TV.
+
+[00:24:20] Art Bell:  
+Yes.
+
+[00:24:20] Caller 1:  
+That
+
+[00:24:21] Art Bell:  
+That would make any American wave the white flag and come out.
+
+[00:24:25] Caller 1:  
+Unfortunately, that's probably true. Now, I think what the problem here is is that these gentlemen didn't watch cable TV in the first place, and what they did was they learned about what common law is, and a lot of people don't understand that. That's a lot of what they're talking about is common law, and if they were allowed to to show people what the reality of what they were doing, I think there'd probably be be a lot of people that would change their minds about them.
+
+[00:24:48] Art Bell:  
+I don't. They're calling for a grand jury of their peers, and by that they mean people just like them. They don't mean your average citizen.
+
+[00:24:59] Caller 1:  
+Well,
+
+[00:24:59] Art Bell:  
+That's ridiculous.
+
+[00:25:00] Caller 1:  
+No, I don't know. I don't know. I think that that everybody, you know, their peers, and in fact, in
+
+[00:25:05] Art Bell:  
+Oh well, okay then, let's let's both to be people that
+
+[00:25:08] Art Bell:  
+Knew your character and knew who you were. Well, look, does that mean that if you've got a purse snatcher, why the government is going to have to go out and get twelve purse snatchers?
+
+[00:25:20] Caller 1:  
+Well, of course, their character would have to be questioned also, and if it was twelve purse snatchers that was on the jury, I don't think you'd have that.
+
+[00:25:28] Art Bell:  
+Okay, well then, shall we go find twelve people who have floated hot checks? Would that be? Oh no,
+
+[00:25:33] Caller 1:  
+Not at all. Actually, I don't think it was really hot checks they were doing. I think
+
+[00:25:37] Art Bell:  
+They were filing
+
+[00:25:38] Caller 1:  
+Deeds and no, they
+
+[00:25:39] Art Bell:  
+Were filing liens and then and then and then writing checks on on funds that had not been received.
+
+[00:25:46] Caller 1:  
+A lot like the Federal Reserve does.
+
+[00:25:48] Art Bell:  
+Well,
+
+[00:25:48] Caller 1:  
+That's nevertheless point was was the debt on debt kind of
+
+[00:25:51] Art Bell:  
+Thing. Yeah. All right. Well, thanks. Look, that's that's trying to justify one perceived wrong, or a perceived wrong or a real wrong with a perceived wrong or a real wrong. In other words, you can't do that. No, they those were hot checks. You you put a lien on somebody that is not legal anyway, and they don't yield up the money to the lien, and you write checks on what you think is going to be deposited that you know damn well really never will be. That's a hot check, folks. Now the question is how best to get them to come out. Now the Roseanne Barr thing, while effective, does seem inhuman and cruel to me. Cutting off their TV-that's close to inhuman and cruel. East of the Rockies, whoops, you would have been on the air. West of the Rockies, you're on the air.
+
+[00:26:52] Caller 2:  
+Oh, hi, Art. This is Ed in Southern California.
+
+[00:26:54] Art Bell:  
+Hi, Ed.
+
+[00:26:55] Caller 2:  
+Yeah, I'm. A couple questions. One about the La Cucaracha. It was seen close by to where I am, Fillmore.
+
+[00:27:04] Art Bell:  
+Okay, let's all try to get this straight. It's chupacabra.
+
+[00:27:09] Caller 2:  
+Chupacabra. Yeah, chupacabra. Chupacabra. Yes. All right. Okay, it's chupacabra, and wasn't supposed to have killed chickens around here, or
+
+[00:27:19] Art Bell:  
+Chickens, goats. It's now attacked several people. It's not
+
+[00:27:26] Caller 2:  
+A nice,
+
+[00:27:27] Art Bell:  
+Not a
+
+[00:27:28] Caller 2:  
+Nice creature at all. And also on this Freeman thing, do you suppose they're listening to Art Bell tonight?
+
+[00:27:36] Art Bell:  
+Yes,
+
+[00:27:36] Caller 2:  
+They are.
+
+[00:27:37] Art Bell:  
+Yes, we have probably more nighttime coverage in the state of Montana than any radio program in existence, and so not only do the Freemen listen, but the FBI listen as well. So if you have some ideas,
+
+[00:27:52] Caller 2:  
+Well, I don't know if they can call or not, but maybe they could give some kind of a signal, you know, that they're listening to our bell, and that. Okay. Well, my
+
+[00:28:04] Art Bell:  
+Guess is, my guess is that the FBI has cut their phone line so that the only communication they can have is with the FBI.
+
+[00:28:14] Caller 2:  
+Ah.
+
+[00:28:14] Art Bell:  
+So I doubt very seriously they could call. If they want to put out some kind of sign, indicating they're listening to this program, that's fine, and the media can make note of that, and we will then know. But I know anyway. I mean, they've got guards. They're up all night. We put a signal right over the area. Sure, they listen. You betcha. And the FBI listens too. I happen to know that for a fact.
+
+[00:28:39] Caller 2:  
+Hey, about Wayne Green, the fellow you had on the Blanco. Yes. He mentioned that he and Buckminster Fuller and someone else started the American Mensa Society. Yes. Well, did you know that Buckminster Fuller knew Tesla and was in contact with him?
+
+[00:28:57] Art Bell:  
+Well, I'm not surprised. All right, thank you very much. I'm not surprised at all. So the caller raises a very good point. There's no doubt about it. I'm sure that they're listening, the Freeman, and I'm sure the FBI and the ATF and the other agencies that are there enforce are listening as well. So, sure, if you've got some ideas about how this could be resolved without bloodshed, if there is bloodshed, oh, then it could be the shot heard round the world. And I've had some indication that some heavy equipment is moving that way, indicating the possibility of a near-term dynamic entry of some sort. So, I guess now would be the time. West of the Rockies, you're on the air. Hello.
+
+[00:29:50] Caller 3:  
+Hi. Hi. I wanted to talk about the La Chuba Cabra.
+
+[00:29:53] Art Bell:  
+La Chuba Cabra.
+
+[00:29:55] Caller 2:  
+The
+
+[00:29:55] Caller 3:  
+Chuba Cabra.
+
+[00:29:56] Art Bell:  
+There you go.
+
+[00:29:57] Caller 2:  
+Okay.
+
+[00:29:58] Caller 3:  
+I
+
+[00:29:58] Caller 2:  
+Was just wondering. I've
+
+[00:29:59] Caller 3:  
+Talked
+
+[00:30:00] Caller 4:  
+To
+
+[00:30:00] Caller 3:  
+A
+
+[00:30:00] Caller 4:  
+Lot of friends about it, and no one seems
+
+[00:30:02] Caller 3:  
+To
+
+[00:30:02] Caller 4:  
+Really hear about it. But how can I explain? Like, if nobody-I mean, I know it. I'm trying to figure out if I should believe it
+
+[00:30:09] Caller 3:  
+Or
+
+[00:30:09] Caller 4:  
+Whatever.
+
+[00:30:11] Art Bell:  
+Oh, you can you can believe it, sir. This is while it's a story that the networks haven't picked up on yet. All the major network mainstays, KNBC, KBC, CBS in LA, all across the southwestern U.S. is reporting on it,
+
+[00:30:28] Caller 3:  
+So it's real.
+
+[00:30:30] Caller 4:  
+Okay.
+
+[00:30:30] Caller 3:  
+Okay.
+
+[00:30:31] Caller 4:  
+Well, that's really all I wanted to know. Thanks.
+
+[00:30:32] Art Bell:  
+All right. Thank you. What it is? Different question. I've got a videotape that purports to have a real picture of a chupacabra. Video. We'll see. I'll be watching it in the morning. If there really is, if it really is there, you know, I will get a still and get it to you. Wildcard line, you're on the air. Hello. All
+
+[00:30:59] Caller 4:  
+Right, Dale from Tacoma.
+
+[00:31:00] Art Bell:  
+Hi, Dale.
+
+[00:31:01] Caller 4:  
+I've been giving a lot of thought to this Freeman issue for several days. I don't think it's feasible, but one possible solution would be for the FBI to completely back off and let a militia group that does not share the radical views actually take care of the problem. And that way, the people could not really come back on the government because the government wouldn't have solved it.
+
+[00:31:20] Art Bell:  
+Huh. Deputize them, maybe.
+
+[00:31:24] Caller 4:  
+Well, I don't know if you'd have to do anything. You'd have to completely
+
+[00:31:27] Art Bell:  
+Isolate. No, no, no. I don't think. I follow what you're saying, but I don't think that you could do that simply from the sense that that would be the federal government yielding its proper authority. I would
+
+[00:31:41] Caller 4:  
+Agree with that. I guess I should have prefaced it by saying I don't think it's feasible, but it would certainly solve the issue of. I'm more concerned about martial law than I am a bunch of militia issues. I don't want it to escalate to that, and one way to do it would be to simply short circuit that from happening.
+
+[00:31:59] Art Bell:  
+Well, it's an idea. I would think you could barely get away with it, even if you deputized the people. I just, but I appreciate the suggestion, and I understand why you made it, but I don't think that they would go for it. No, it's going to have to be legitimate law enforcement, and I don't think the government and the law enforcement agencies, even the state agencies, can, in effect, give away their power for the sake of political expediency. First-time caller line, you're on the air.
+
+[00:32:38] Caller 5:  
+Yeah, hi, Art. Hello. This is John.
+
+[00:32:41] Art Bell:  
+Hi, John.
+
+[00:32:41] Caller 5:  
+In San Diego.
+
+[00:32:43] Art Bell:  
+Yes, sir.
+
+[00:32:43] Caller 5:  
+You were saying that actually asking the question if there was a peaceful way to resolve this Freeman situation.
+
+[00:32:51] Art Bell:  
+Yes.
+
+[00:32:52] Caller 5:  
+I believe that if the freedom of speech were actually allowed to the extent that it should be in this country, that we should be able to hear what the freemen have to say, regardless of whether at this point we agree with them or not, because, in a way, the media, I believe, is somewhat responsible for making sure that their message does not get out. If we had true freedom of speech in this country, we would be able to listen to what they had to say, regardless of the bad checks and all of that, and determine for ourselves what the value of the their objective or opinion was. You know, I have I have read, and I'll try to keep it short. I don't
+
+[00:33:45] Art Bell:  
+Look. I don't think there is any right to a public forum because you wrote bad checks, or because there's a standoff, or because you've got guns and you're holding the feds back. I don't think that gives you a right to a forum that you otherwise would not have. If they broke the law, then, or it is alleged they have broken the law, then they will have a forum. It's called a courtroom. If they come out.
+
+[00:34:14] Caller 5:  
+Yes, I agree totally.
+
+[00:34:17] Art Bell:  
+You know, just like you would have.
+
+[00:34:19] Caller 5:  
+Right. You don't want to hold. You don't want to hold the American public hostage just to get a message out.
+
+[00:34:23] Art Bell:  
+That's right.
+
+[00:34:24] Caller 5:  
+I agree with you, but I do believe that many opposing opinions to the mainstream in this country are suppressed, and if if we really do have freedom of speech in this country, and I agree, you can you can you can hold your own lectures and do it in a peaceful manner. I may not agree with the way that they're doing it, but I, as a citizen, am still very curious.
+
+[00:34:50] Art Bell:  
+All right. Well, I I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He he did it, and even with regard to the freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
+
+[00:36:24] Caller 6:  
+Yeah, this is Lonnie Wichita. Hi. Hi, I've got some news about the Freeman.
+
+[00:36:29] Art Bell:  
+All right.
+
+[00:36:30] Caller 6:  
+Supposedly, Leroy Schweitzer.
+
+[00:36:34] Art Bell:  
+Switzer.
+
+[00:36:36] Caller 6:  
+Switzer.
+
+[00:36:36] Art Bell:  
+Yes.
+
+[00:36:37] Caller 6:  
+Walked out of a grand jury, scot free today.
+
+[00:36:42] Art Bell:  
+Really?
+
+[00:36:43] Caller 6:  
+Yeah.
+
+[00:36:43] Art Bell:  
+Well, I certainly had not heard that, and I should have heard that if it is so.
+
+[00:36:49] Caller 6:  
+Well, I've heard it before. I've heard it on different radio stations.
+
+[00:36:56] Art Bell:  
+Well, all right, I I will accept what you're saying and try and verify it.
+
+[00:37:02] Caller 6:  
+Well, I don't have you know absolute confirmation myself. That just
+
+[00:37:06] Art Bell:  
+I mean, it seems to me that
+
+[00:37:07] Caller 7:  
+What I heard it second or third hand.
+
+[00:37:09] Art Bell:  
+Yeah, well, I see. Well, it should have made CNN or one of the networks or something, and surely it would have.
+
+[00:37:16] Caller 6:  
+Ah well, not necessarily. Yeah,
+
+[00:37:19] Art Bell:  
+Necessarily. Oh, it's news, sir. I'll tell you what, though, I will try and verify it. And anybody else can verify what that man says, fine. would be. I'm very skeptical, very, very skeptical. So we'll see. East of the Rockies, you're on the air.
+
+[00:37:41] Unknown Speaker 2:  
+May I change the subject?
+
+[00:37:42] Art Bell:  
+Any time. This is open line talk radio.
+
+[00:37:45] Unknown Speaker 2:  
+Sometimes you use the word Abby Normal, and that reminds me of the movie Young Frankenstein.
+
+[00:37:52] Art Bell:  
+That's where I got it.
+
+[00:37:53] Unknown Speaker 2:  
+With Marty Feldman, and I was just thinking of him. He's deceased now, but he was certainly a great actor and a comedian.
+
+[00:38:00] Art Bell:  
+Happens to be one of the funniest movies I've ever seen. And the Abby Abby Normal, of course, referred to the brain.
+
+[00:38:09] Caller 8:  
+Yes, he picked out the wrong cadaver, I think, if I remember
+
+[00:38:12] Art Bell:  
+Right. That's right. The the fellow who was his assistant, and I'll never forget him looking at it and and screaming, " Abby, normal!"
+
+[00:38:22] Caller 8:  
+Yes, I remember that. And Marty Feldman was the person who goofed, and I just thought he was-he was just really a funny actor.
+
+[00:38:32] Art Bell:  
+All right, I appreciate your call. While we're on the subject of movies, there's one you ought to check out. It is-it is so sad. It came on this morning, and I couldn't believe it. I think it was on Cinemax or something. After I got off yesterday morning, and I saw it coming up, and I taped it. Really did want that movie, but it is so sad, so sad. It is the saddest movie I have ever seen. It is so sad that I couldn't watch it again. I taped it because I want it, and one of these days when I'm in sort of some sort of melodramatic mood, I'll sit down and watch it again. I have seen the entire movie. It's called Testament, and it is about the aftermath of a nuclear war. And it is the saddest, saddest. I mean, you just-I don't want to give it away, but so it's running now, and and a few more times this month. If you get a chance to see Testament, see it, and keep a crying towel nearby. East of the Rockies, you're on the air. Hi.
+
+[00:39:43] Caller 9:  
+Yeah, Art. Yes. This is Brian outside of Houston. Hi, Brian. Yeah, I've talked to you a couple times before.
+
+[00:39:48] Art Bell:  
+Yes, sir.
+
+[00:39:48] Caller 9:  
+I got two things to talk about. One is one thing you'd be interested in: Ultimate Fighting Championships coming on this Friday.
+
+[00:39:57] Art Bell:  
+Do you think it'll be any good?
+
+[00:39:58] Caller 9:  
+I think it's got two super fights.
+
+[00:40:01] Art Bell:  
+What What number is it now? What are they? Number nine. Number nine,
+
+[00:40:05] Caller 9:  
+Huh?
+
+[00:40:06] Art Bell:  
+Although all I can tell you is the last time I watched, I was disappointed. There was not enough
+
+[00:40:10] Caller 9:  
+Violence. Have you Have you tried watching extreme fighting?
+
+[00:40:15] Art Bell:  
+Is that Is that another
+
+[00:40:16] Caller 9:  
+Variation of it?
+
+[00:40:17] Art Bell:  
+Really?
+
+[00:40:18] Caller 9:  
+And they do more stand up fighting.
+
+[00:40:19] Art Bell:  
+Really? That's what I like. I mean, they get locked down on the ground and it turns into a wrestling match, and I yeah, I get bored.
+
+[00:40:26] Caller 9:  
+More grappling is you know
+
+[00:40:27] Art Bell:  
+Crunching. I mean, we gotta have some bone crunching. Yeah.
+
+[00:40:30] Caller 9:  
+Also, I got a a suggestion about the Freeman. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
+
+[00:40:41] Art Bell:  
+Boy, that is cruel. That really is cruel. And and put up little chupacabra invitations on the fence all the way around. Oh yeah. Oh yeah. I don't know, sir. You're pretty. Anyway, thank you. Right. The Eighth Amendment requires me to end this call now. Any any further discussion along those lines, and the Eighth Amendment, police would come and close me down.
+
+[00:41:52] Art Bell:  
+Good morning, everybody. Good to be here. Bob Dole's quit the Senate. Going to run full time for the presidency. Will that do it? Can he get the women? Can he get the independents? Can he can he keep Mister Buchanan in check so his own party isn't torn apart? All really good questions. How and what to do with the freedmen? That's the other thing we've been talking a lot about. How to end that situation without violence? Listen, a little heads up for you on Dreamland coming up this week, May nineteenth on Dreamland. Brad and Sherry Steiger, authors of the Teaching Power of Dreams and the Mysteries of Animal Intelligence. That should be good. We've been wanting to get Sherry Steiger on here for a long time, along with Brad. They're great guests. Coming up, June 2nd, Dr. Pepsi Togar, author of Why God Wants Us to Dream. June 19th, Dr. Angela Brown Miller, author of Embracing Death. June 23rd, Paul Stonehill, researcher of Russian and Chinese paranormal phenomena. June 30th, Robert G. Teets, author of West Virginia UFOs: Close Encounters in the Mountain State. And then July 7th, Mike and Mike Rogers and Travis Walton, authors of Fire in the Sky: The Walton Experience. So that gives you a little heads up of what's coming up on Dreamland in the near future. I just got a fax here that is astounding, and I guess I'm going to just have to give it to you and ask you if it happened. It's from Keith and Edie at Kogo San Diego. Art, I just saw on CNN a story, a report of a chupacabra attacking another chupacabra. There was no blood left at the scene of the attack. Witnesses claim there was only a blur of fangs and red eyes. Ooh, have any of the rest of you heard that? A chupacabra fight? Wow. Anybody want to do what ifs, Art? What if? What if God came down to Earth and gave the planet a few scenarios?Somehow, I don't think God gives scenarios. We do that anyway. We, the people of the planet, would be able to make the choice, but majority would rule, and only one plan could go into effect. All right. Well, let's see what it is. One, in six months, God would end the existence of the planet, and all those worthy would come to heaven to be with Him for eternity. All those who were not worthy would go to hell. Pretty similar to what many believes going to happen. Only this time, God gives us the exact time and date of the end. Two, God would give us the gift of reincarnation. However, no one would ever be able to go to heaven, and He would never return. He'd give up on us because we would choose this world over his heaven. Ooh, cool. God would simply-this is number three. God would simply leave. We would not be reincarnated, but we would also never have to deal with karma or with his rules and commandments. We'd be able to live life however we wanted, and never have to have any spiritual consequences for anything we did. In other words, they're like modern life today, right? From what I gather, these are pretty much the three major types of afterlife structures. Well, what do you guys think? One, in six months, God would end it all here on the planet and divide us up between those going on the up escalator and those going. down, God would give us the gift of reincarnation, but nobody would ever go to heaven. In other words, we'd just keep coming back again and again and again. And three, God would give up on us and leave. Of those three, what would you choose? Oof. Look, we we well understand the Freemons are listening to this program, and so is the FBI and the ATF and everybody out there. Art flood the Freemons out, just as you would fight a fire. Keep pouring water in, making their habitat uncomfortable. That plus the sound of constant water rushing in has to eventually drive them out. Bill in Vegas, or this? How about giving the freemen a dose of harp to confuse them and render them ineffective? Then the freemen and the government would think exactly alike. Our black project money would have a practical use. No one would get hurt, and we could forget the whole thing. Sam in Seattle. Well, Sam, I doubt they could focus it that carefully. So the people of Jordan and adjacent Montana communities would also begin to get very confused. West of the Rockies, you're on the air.
+
+[00:47:00] Caller 10:  
+Hey, how you doing, Art?
+
+[00:47:01] Art Bell:  
+Okay.
+
+[00:47:02] Caller 10:  
+Hey, listen, man. I was listening to your show last night.
+
+[00:47:04] Art Bell:  
+Yes.
+
+[00:47:05] Caller 10:  
+And you had a caller on there last night that was talking about all the chucacabra.
+
+[00:47:12] Art Bell:  
+Chupa. Chupa. Okay. We're going to teach everybody to get this one right. Chupacabra.
+
+[00:47:18] Caller 10:  
+Chupacabra.
+
+[00:47:19] Art Bell:  
+You've got it.
+
+[00:47:20] Caller 10:  
+All right. Listen. You know, I was taping that show last night.
+
+[00:47:25] Art Bell:  
+Yes.
+
+[00:47:25] Caller 10:  
+And I replayed it back last night, and that guy said he had some tapes he was going to ship you.
+
+[00:47:30] Art Bell:  
+Yes.
+
+[00:47:31] Caller 10:  
+Did you know that if you constantly, you know, if you rewind the tape and so forth, and listen to it repeatedly,
+
+[00:47:39] Art Bell:  
+Yes,
+
+[00:47:39] Caller 10:  
+It's he didn't call it a chupacabra. He called it. It sounded like he said something about a T probe or something. Did you hear that?
+
+[00:47:49] Art Bell:  
+No, I didn't.
+
+[00:47:51] Caller 10:  
+Okay, well, it's on the tape that I've got, and I was wondering if you have a. I know you keep copies of your tapes.
+
+[00:47:57] Art Bell:  
+Well, the network does. I don't. I don't listen my own programs. I can't handle it.
+
+[00:48:01] Caller 10:  
+Oh, okay. Because he called it some kind of a T probe or something. And I'm wondering if this guy knows a little more than he led on to.
+
+[00:48:09] Art Bell:  
+Was that playing it backwards or forwards?
+
+[00:48:11] Caller 10:  
+If you play it forward.
+
+[00:48:13] Art Bell:  
+Okay.
+
+[00:48:13] Caller 10:  
+But you had kind of talked over the top of him for a second, and just he was saying something about chopping up a T probe. Is what he said, and by just, I mean, it kind of struck me odd that he didn't call it a chupa. So I rewound the tape and just kept, you know, rewinding and listening, rewinding and listening, and that's what I heard.
+
+[00:48:38] Art Bell:  
+Well, try listening to it backwards.
+
+[00:48:41] Caller 10:  
+Well, what I was wanting to know, Art, is did you? I mean, did this guy just hang up on you, or whatever? I mean, did he ever give you any information as to?
+
+[00:48:50] Art Bell:  
+Well, it's on the way, as he said. He's going to ship me a tape, so I will let you know when and if such a thing shows up. We'll see. You know, about half, maybe a little better than half of the people who call and say they are going to, they're they're going to send me a tape. Do. On the first time caller line, you're on the air. Hi.
+
+[00:49:14] Caller 11:  
+Hello, Art.
+
+[00:49:15] Art Bell:  
+Hello.
+
+[00:49:16] Caller 11:  
+This is Kate from Portland.
+
+[00:49:17] Art Bell:  
+Hi, Kate.
+
+[00:49:18] Caller 11:  
+Hi. I'd like to make a comment about the men that are holding out.
+
+[00:49:22] Art Bell:  
+Yes.
+
+[00:49:22] Caller 11:  
+I have a theory about that. I think the federal government is is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they they don't make peace, I think they'll move in and they'll they'll really lower the boom on them.
+
+[00:49:41] Art Bell:  
+There are initial signs that that may be close to occurring, because public sentiment seems to have shifted and a lot of the public is beginning to get impatient. I mean, there is the law, you know, and and you know damn well if you broke it, they wouldn't think twice about moving in on you.
+
+[00:49:58] Caller 11:  
+That's right. That's right. They cannot stand rebellion. We know that.
+
+[00:50:02] Art Bell:  
+Well, I don't think that you can let an example of we've got guns and so you can't touch us. They can't really let that stand.
+
+[00:50:09] Unknown Speaker 3:  
+No.
+
+[00:50:10] Caller 11:  
+No.
+
+[00:50:10] Art Bell:  
+They just can't. I
+
+[00:50:11] Caller 11:  
+Know.
+
+[00:50:12] Art Bell:  
+No. No. No matter how it might come out in court later, I would say these guys ought to walk out of there now. Oh, I think so
+
+[00:50:19] Caller 11:  
+Too.
+
+[00:50:19] Art Bell:  
+To
+
+[00:50:19] Caller 11:  
+Save their lives, I think they should too.
+
+[00:50:21] Art Bell:  
+I really do. Thank you very much for the call, and that would be my advice to them. Even though I don't agree with their cause, I would say at this point, you really ought to come out, and at the very least, you certainly ought to get the women and children the hell out of there. And that's what real men would do, knowing what is probable. You know, if you're going to find it out, if that is what you decide to do, then that's, I guess, your choice. I'm talking to them now. It really is your choice, you know, and I know that maybe that's what you want to do. But I wouldn't take the women and children with me. If you're going to have bullets end this, then get them out of there. East of the Rockies, you're on the air. Hello.
+
+[00:51:11] Caller 12:  
+Hi, Art. Hi. Hi, great. I love your show. Okay, I have a question and I have a comment.
+
+[00:51:17] Art Bell:  
+All right.
+
+[00:51:18] Caller 12:  
+First, my question: I'm very interested in the search for extraterrestrial intelligence that's going on right now.
+
+[00:51:25] Art Bell:  
+Yes.
+
+[00:51:25] Caller 12:  
+And I've been thinking a lot between the between President Clinton and President Bill. Who do you think would be more supportive of the program of allowing this take place as fast as possible before radio interference gets in the way?
+
+[00:51:40] Art Bell:  
+Who would be more supportive of SETI?
+
+[00:51:44] Caller 12:  
+Yes.
+
+[00:51:49] Art Bell:  
+I don't know. That's my answer. I don't know. I know it's an interesting question. Who would be more supportive of SETI? Well, with Bill Clinton, if he thinks it would do him good, he would support it. With Bob Dole, I'm not sure. I want to interview Bob Dole. I'm pretty well decided. I want to interview Bob Dole. As you know, I've been sort of wishing for that for the last couple of months. I want to get to know him myself, and I want you to get to know him. There was a bit of a step in that exact direction yesterday, he came across as very human, and maybe, maybe, maybe if Bob Dole comes to the American people and articulates, it's got to be more than just the humanizing of Bob Dole. It's got to be we've got to understand what Bob Dole wants for America, and what kind of president Bob Dole would be. What would he really do when he got to office? And I guess I can know that through the interview of others, but I would very much like to ask him some of these very serious questions. The questions, frankly, that I think most Americans have. Wall Cardline, you're on the air. Good morning.
+
+[00:53:19] Caller 13:  
+Art, how in the world are you?
+
+[00:53:20] Art Bell:  
+Very well, sir. Thank you.
+
+[00:53:22] Caller 13:  
+Good. This is Ken from Arkansas.
+
+[00:53:24] Art Bell:  
+Right.
+
+[00:53:24] Caller 13:  
+I had a question about the the standoff up up in Montana.
+
+[00:53:30] Art Bell:  
+Where are you, by the way, in Arkansas?
+
+[00:53:32] Unknown Speaker 4:  
+I'm
+
+[00:53:33] Caller 13:  
+In El Dorado. Okay. Mm-hmm. I have a novel idea. I think. Why don't we try them by the Constitution, the Bill of Rights, Article Five, Six, and Seven, which basically states that they have a trial by a jury of their own peers. Now.
+
+[00:53:57] Art Bell:  
+Yes. What What does that mean?
+
+[00:53:59] Caller 13:  
+Well, what that means is like Patrick Henry quoted. Let me find the quote here.
+
+[00:54:09] Art Bell:  
+These would be, in my opinion, any qualified citizens to serve on a jury.
+
+[00:54:13] Caller 13:  
+Well, that's the common misconception, Art. And the truth is,
+
+[00:54:18] Art Bell:  
+Yes,
+
+[00:54:18] Caller 13:  
+Is the way that our founding fathers set it up, Art.
+
+[00:54:22] Art Bell:  
+Yes.
+
+[00:54:22] Caller 13:  
+Peers. Here's the Patrick Henry quote.
+
+[00:54:26] Art Bell:  
+Yes.
+
+[00:54:27] Caller 13:  
+They were debating it in the state conventions on the adoption of the federal constitution.
+
+[00:54:33] Art Bell:  
+And.
+
+[00:54:33] Caller 13:  
+He says, by the Bill of Rights, a subject has a right to a trial by his peers.
+
+[00:54:39] Art Bell:  
+Yes.
+
+[00:54:40] Caller 13:  
+What is meant by his peers?
+
+[00:54:41] Art Bell:  
+Right.
+
+[00:54:41] Caller 13:  
+Yes. Those who reside near him, his neighbors, and who are well acquainted with his character and situation in life.
+
+[00:54:51] Art Bell:  
+Well, all right, that would be then the people of and around Jordan, or in in Montana. Exactly. And I would say that doesn't mean necessarily sympathetic to their to their views.
+
+[00:55:04] Caller 13:  
+Well,
+
+[00:55:04] Art Bell:  
+Probably not. But familiar, but wait a minute, familiar with their situation. And I'll tell you something. I had the lines here open to Montana for two solid days. I took calls.
+
+[00:55:14] Caller 13:  
+I'm with you.
+
+[00:55:14] Art Bell:  
+And there are fewer sympathetic people to the Freeman in Montana than there are in any other state I talk to.
+
+[00:55:22] Caller 13:  
+Okay, well, that may be the case, sir, but it's a lot better to be dragged off to a federal court where you're not only the plaintiff but you're the judge also. In other words, the the plaintiff in this case is the federal court. Okay, they're the ones who filed the charges. Now they're also going to try the case and judge it. That's not fair. What's fair is to be judged in their own state by their own peers, by people who know them, are acquainted with their lifestyle, who know these people.
+
+[00:55:51] Art Bell:  
+All right. Well, look, I that's fine. That is a reasonable definition. And in fact, if that's what occurred, I think they wouldn't stand a chance. Not based on what I've heard from the people that have called from Montana. If anything, there is less support for them in Montana than anywhere else. Those who seem to know them best like them the least.A first-time caller line. You're on the air.
+
+[00:56:36] Caller 13:  
+Hello, Art.
+
+[00:56:37] Art Bell:  
+Hi.
+
+[00:56:37] Caller 14:  
+This
+
+[00:56:38] Caller 13:  
+Is Jay in Glendale, Arizona.
+
+[00:56:39] Art Bell:  
+Yes, hi, Jay.
+
+[00:56:41] Caller 13:  
+About this chupacabra.
+
+[00:56:43] Art Bell:  
+Yes.
+
+[00:56:44] Caller 14:  
+I
+
+[00:56:44] Caller 13:  
+Was wondering what other animals has it preyed upon besides goats
+
+[00:56:48] Caller 14:  
+And sheep?
+
+[00:56:49] Art Bell:  
+Chickens. Dogs. Various, almost any kind of farm animal, and now humans.
+
+[00:57:00] Caller 14:  
+Any reports of cats?
+
+[00:57:03] Art Bell:  
+No reports of cats yet.
+
+[00:57:05] Caller 14:  
+Well, I was wondering because I have seventeen.
+
+[00:57:08] Art Bell:  
+You have seventeen cats? Yes,
+
+[00:57:10] Caller 14:  
+Unfortunately.
+
+[00:57:11] Art Bell:  
+Have you lost your mind? I have three cats, and and these guys eat and eliminate at a rate that I I simply couldn't in my mind project to seventeen. I mean, how do you handle that?
+
+[00:57:27] Caller 14:  
+Well, I think three cats is probably about two and a half too many. But I make do.
+
+[00:57:35] Art Bell:  
+Thought of half a cat is pretty ugly, sir.
+
+[00:57:37] Caller 14:  
+Did you see on CNN about a day or two ago? They made a very lighthearted report of the chupacabra in Mexico.
+
+[00:57:47] Art Bell:  
+Well, they've been making the reports are beginning to run on a regular basis now on CNN. So,
+
+[00:57:53] Caller 14:  
+Yeah, I haven't seen any recent ones, but they seem to not take it very seriously.
+
+[00:57:57] Art Bell:  
+Latest report we've got is of two chupacabras fighting.
+
+[00:58:02] Caller 14:  
+Yeah, I heard you say that.
+
+[00:58:03] Art Bell:  
+It may be fighting, or it may be the chupacabra version of reproduction. We don't know.
+
+[00:58:11] Caller 14:  
+Sort of like Klingons, huh?
+
+[00:58:14] Art Bell:  
+Oh, please!
+
+[00:58:17] Caller 14:  
+Oh, about the guy with the jto.
+
+[00:58:19] Art Bell:  
+Yes.
+
+[00:58:20] Caller 14:  
+Kind of reminds you of a Roadrunner cartoon, doesn't it?
+
+[00:58:24] Art Bell:  
+Yeah, a little bit. Except it's actually very tragic.
+
+[00:58:29] Unknown Speaker 5:  
+Okay.
+
+[00:58:30] Caller 14:  
+I. All right,
+
+[00:58:31] Art Bell:  
+Thank you. See you later. Yeah, he put a jet-assisted takeoff thing on the back of his Chevy and plowed into a mountain at about the 125-foot level, which means he was airborne for quite some time. Anyway, that whole thing is up on my web page, by the way. And so, if you would like to go to my web page and download that and some of the other things, what I try to do when I read something that gets a lot of response from all of you, I try to put it on the web page. And so the jet-assisted taking off Chevrolet is up there, and you can go get it. It's `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air. Hi.
+
+[00:59:24] Caller 15:  
+Hey Art, how are you doing this morning?
+
+[00:59:26] Art Bell:  
+I am fine.
+
+[00:59:27] Caller 15:  
+Good. Let me turn my radio off.
+
+[00:59:28] Art Bell:  
+Good. Where are you?
+
+[00:59:29] Caller 15:  
+Memphis, Tennessee.
+
+[00:59:31] Art Bell:  
+Excellent. WMC. Yes, sir.
+
+[00:59:36] Caller 15:  
+Yeah, I was just wondering on this the thing going on that y'all obviously had the lines open the past couple of days talking, and I was unable to catch your show. What exactly is this group of folks doing that they haven't been able to decide what to do with them yet?
+
+[00:59:53] Art Bell:  
+You mean the Freemen?
+
+[00:59:54] Caller 15:  
+Yes.
+
+[00:59:56] Art Bell:  
+They are a group of farmers in Montana, who had, for one reason or another, bad luck and lost their farms, and they were about to be foreclosed on, and a lot of other things. They had tax troubles, and so they decided they were going to get they were going to hold themselves up. Yeah. And they began to issue liens, in other words, become a law unto themselves, and issued liens against certain public officials and state officials, and then began to write checks against the liens.
+
+[01:00:33] Caller 15:  
+Ah.
+
+[01:00:34] Art Bell:  
+And of course, nobody had really paid into the liens, so the checks were naturally hot.
+
+[01:00:40] Caller 15:  
+Right.
+
+[01:00:40] Art Bell:  
+And so now they're held up with guns, and it's standoff. I mean, that's that's what's going on out there. It's a standoff. Federal government's not moving. Probably politically scared to death after Waco and Ruby Ridge.
+
+[01:00:56] Caller 15:  
+Yeah, but this is a little bit more advanced than the Waco,
+
+[01:00:59] Art Bell:  
+I
+
+[01:01:00] Art Bell:  
+Know. Well, it's different.
+
+[01:01:02] Caller 15:  
+Yeah.
+
+[01:01:02] Art Bell:  
+I don't know about advanced. It's different. That's for sure.
+
+[01:01:06] Caller 15:  
+Well, I was just wondering about you know why they haven't made a decision what to do out there because I had heard, of course, you know you hear a lot of things.
+
+[01:01:14] Art Bell:  
+Well, what would your decision be?
+
+[01:01:16] Caller 15:  
+Well, you know, not knowing the entire situation just based on what you've told me, you know, everybody has bad luck. I've been in several businesses myself that didn't work out.
+
+[01:01:26] Art Bell:  
+Sure.
+
+[01:01:26] Caller 15:  
+And I didn't go crying to somebody else to you know help me out. I just went on and did what I had to do to start a new business and get going.
+
+[01:01:32] Art Bell:  
+Yeah,
+
+[01:01:33] Caller 15:  
+And you know that I understand. Hard luck. Sometimes it takes people a little bit longer to get back on their feet or what have you. But you know, if you're just in a crisis situation where obviously nothing's going to work, you don't make up your own rules. I mean, obviously they've decided to set up their little lanes and stuff that I'm not really sure would be something that they could legally do.
+
+[01:01:55] Art Bell:  
+So then, if you were in charge, you'd basically tell them, " Look, come out peacefully, or there's going to be a very dynamic entry."
+
+[01:02:01] Caller 15:  
+Exactly. All
+
+[01:02:02] Art Bell:  
+Right. All right, sir. Listen, I've got to run. We're at a break. I what you've said is clear, and maybe we ought to be surveying the audience on that generally this morning. Has it gone long enough, folks? Is it time for the FBI and ATF to move in? Are they not subject to the same laws that all of us are? And if you were hold to, if you decided you were going to hold off the police with with guns, what do you think the police would do in your town? We'll be right back.
+
+[01:03:14] Art Bell:  
+Top of the morning, everybody. Now 271 affiliates strong. This is Coast to Coast AM. It's good to be here. It's an amazing thing to me. You know, we're going to be celebrating 300 radio stations before very long, and that blows me away. It really, really blows me away. Radio, great solution. Art set up large video screens around the Freeman compound and broadcast Al Gore speeches continuously 24 hours a day. And when they finally fall asleep, walk in and take them. That's Madison, Wisconsin, Mike. There seems to be no doubt that the Freemen broke the law and should be arrested. But don't you think they ought to be arrested by local, county, or state authorities, as the crimes are not federal in nature? Well, yes, they are. Don't you think the public might be more supportive of the authorities if other criminals, who wear federal badges, were prosecuted instead of being rewarded? Yeah. Dear Art, thought you'd like to know that during a discussion about Harp last Monday night with Dr. John Brasmussen, the diagnostic supervisor from Phillips Labs in charge of HARP, he said in front of witnesses that ham radio operators were heating up the ionosphere when they're transmitting because there were thousands of them, all transmitting globally, as he put it. I stated ham operators were only allowed 1,200 watts max. The antennas weren't pointed vertical but rather horizontally to bounce the signals to their destination. As a former ham, I think the AWRL and all ham operators need to know that the HARPies are trying to put the blame for what they're going to do or about to do to the ionosphere on us. What do you think, Richard and Glenn Allen, Alaska? Yes, sir, sir. I agree with you. This guy's one card or two cards short of a full deck. I don't know where the hell he gets off saying this kind of thing. It's ridiculous. Of course, hams transmit globally, but they don't transmit with antennas designed to put a narrow bandwidth, intense signals into one particular portion of the ionosphere. So I don't know where this guy's getting off. This scares me because if they're really trying to pass the buck, as it were, for what they're about to do, that means they're about to do something serious. We better keep an eye on them. East of the Rockies, you're on the air. Hi.
+
+[01:05:57] Caller 16:  
+Yes, Art.
+
+[01:05:58] Art Bell:  
+Yes, sir. This
+
+[01:05:58] Caller 16:  
+Shane from Texas.
+
+[01:06:00] Art Bell:  
+Hi, Shane.
+
+[01:06:01] Caller 16:  
+I just wanted to say I thought the top story tonight was the votes in for Dole. I think Dole will be the next president of the United States.
+
+[01:06:09] Art Bell:  
+Well, he's got some work to do, Shane.
+
+[01:06:12] Caller 16:  
+I know that, but I really believe that he made a wake-up call tonight. I've been waiting for him to open his dang mouth, and he opened his mouth. And I swear to you that we're going to see a lot of new things coming out of the Republican Party. I think this is a wake-up call.
+
+[01:06:30] Art Bell:  
+Well, it may be. I hope it is. Now, you know what he's done. I believe in resigning from the Senate is exactly the right thing. I mean, it's an all-or-nothing proposition. I
+
+[01:06:41] Caller 16:  
+Agree with you.
+
+[01:06:42] Art Bell:  
+Anyway, because you
+
+[01:06:43] Art Bell:  
+Know he's older now, and he's probably ready to wrap up his Senate career.
+
+[01:06:47] Caller 17:  
+I believe he earned the presidency of this country. No, no, no. Whether he makes a mistake in it or not, I think he has a right at a shot at it.
+
+[01:06:55] Art Bell:  
+No. All right. Well, I appreciate your call. I disagree with that. He has not earned it. You don't earn the presidency. The presidency is not an automatic award done or given for work well done. It just isn't. It's something that you get because you have convinced the American people that you are going to take America in the right direction. It's not a reward for good congressional service or long congressional service, and you do not automatically accede to the presidency of the United States because of tenure. He's done the right thing. Bob Dole has done the right thing, leaving the Senate, leaving the majority position that he had, is definitely the right thing. And what the hell? It's going to be a grinding, rough battle for the next five or six months, whatever it is. It's going to be rough, and he's going to have to devote his full attention to it, or he does not stand a chance. And maybe he does have a chance now. But but you definitely don't sort of earn the presidency. Well, you earn it, but you don't. It's not automatically conferred upon you because you have so much tenure. That's not the nature of the presidency. So this is a good beginning for Bob Dole. Good beginning. Now, if he capitalizes on this and if he begins to put his energy into campaigning, you never know. You never know. First time caller line, you're on the air.
+
+[01:08:37] Caller 18:  
+Good evening, Art. I've got a letter from Leroy Schweitzer from the Springfield Medical Center last week. Would you like me to read it?
+
+[01:08:45] Art Bell:  
+No. You're welcome to tell us or give us an idea of what's in it, if you like.
+
+[01:08:50] Caller 18:  
+It's a letter that's made a public record already.
+
+[01:08:53] Art Bell:  
+Yeah. What what basically does it say? Do not read it, though.
+
+[01:08:57] Caller 18:  
+Okay. Well, he just it's a letter to his friend here in Bozeman.
+
+[01:09:01] Art Bell:  
+Yes,
+
+[01:09:01] Caller 18:  
+And he states about what is what's basically what's going on there with him and his trying to get this thing to come to court. And he talks a little bit about the new judge and the new judge is allowing him to have local rules. We could enter the papers into the court with, and they didn't have to follow the local rules. They could enter these papers any with any heading they chose.
+
+[01:09:36] Art Bell:  
+Well, what do you think ought to happen now? Do you think they ought to walk out? Would you urge them to walk out? And if they don't, how much longer should the law enforcement people wait.
+
+[01:09:46] Caller 18:  
+Well, I personally don't believe the FBI has any authority in Montana, so I think as soon as the FBI pulls out, that these people would immediately surrender to the local established sheriff.
+
+[01:10:00] Art Bell:  
+Why?
+
+[01:10:01] Caller 18:  
+Why would they surrender?
+
+[01:10:02] Art Bell:  
+Yes.
+
+[01:10:03] Caller 18:  
+Because they know their life is in danger, and they know they want they want this thing to come to court. Well, if they think they're not going to be able to come to court because they've got papers and documents in that house that are going to turn this nation up on its end.
+
+[01:10:16] Art Bell:  
+All right.
+
+[01:10:16] Caller 18:  
+Well. What
+
+[01:10:17] Art Bell:  
+Kind of papers? What kind of papers and documents are you talking about?
+
+[01:10:20] Caller 18:  
+They've got documents and papers on the Federal Reserve system primarily.
+
+[01:10:25] Art Bell:  
+So what?
+
+[01:10:27] Caller 18:  
+For being able to create money out of thin air.
+
+[01:10:31] Art Bell:  
+What? Congress authorized the Federal Reserve to do what it does.
+
+[01:10:36] Caller 18:  
+Well, that is against our Constitution. It's illegal. They shouldn't be able to print money. Congress is the only people able to print money.
+
+[01:10:43] Art Bell:  
+Well, look. Even I don't want to get really get into that argument because it'll go nowhere fast. But but even assuming that that argument is correct, there's no way in hell that justifies their wrong.
+
+[01:10:59] Caller 18:  
+No way. They're wrong as far as which aspect. They've got 51 indictments again.
+
+[01:11:05] Art Bell:  
+Yeah. Well. All right. In other words, to issue loans and then bereft of any payment on those loans or even the legality of those loans to issue checks. That's called writing out checks. Now, no. First of
+
+[01:11:18] Caller 18:  
+All, those-they aren't checks, and it is not their own draft, and they are legal.
+
+[01:11:22] Art Bell:  
+It is not justified, sir. It is not just. No, they're not legal. If there are not funds to cover them, they're not legal.
+
+[01:11:28] Caller 19:  
+There are funds to cover them.
+
+[01:11:29] Art Bell:  
+No, there aren't.
+
+[01:11:31] Caller 18:  
+That's why the problem is the Internal Revenue Service is already.
+
+[01:11:36] Art Bell:  
+All right, I've had enough. The IRS is the problem. The Federal Reserve is a problem. What a total crock! Look, the argument about these agencies and your gripes and bitches with them aside for a second, there is no way they can sit and talk about the Federal Reserve or the IRS or anybody else or the fact that they didn't have the money to pay their mortgages, and justify what they're doing. It doesn't work that way. East of the Rockies, you're on the air.
+
+[01:12:09] Caller 20:  
+Hello, Art. Hello. Yes, this is Ken in Fort Wayne.
+
+[01:12:13] Art Bell:  
+Hi, how you doing?
+
+[01:12:14] Caller 20:  
+I'm doing fine, Art. Yourself?
+
+[01:12:16] Art Bell:  
+Fine.
+
+[01:12:17] Caller 20:  
+You say the Freemons are listening to your broadcast. Do you think?
+
+[01:12:21] Art Bell:  
+No doubt about it.
+
+[01:12:23] Caller 20:  
+Art, can I make a short appeal
+
+[01:12:26] Art Bell:  
+To them? Yep.
+
+[01:12:27] Caller 20:  
+Freeman, listen. I'm a militia officer back here in Indiana. I'm begging you, please give it up. Come out, surrender. If this keeps going, the government will have to move. What's going to happen is other people will jump in the fracas. It will escalate, escalate, escalate. Innocent blood will be spilled. The blood will be on your hands. God Almighty will judge you, not me, on that basis. I'm begging you, as a fellow American, a patriot, and a veteran, come out. Let's not kill any innocent souls.
+
+[01:13:19] Art Bell:  
+All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to
+
+[01:14:24] Art Bell:  
+Be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
+
+[01:15:35] Unknown Speaker 6:  
+Yeah, Art, I got a quick question for you.
+
+[01:15:37] Art Bell:  
+Okay.
+
+[01:15:38] Unknown Speaker 6:  
+What is the name of your closing theme?
+
+[01:15:41] Art Bell:  
+Well, it is. I can tell you, it's Cusco.
+
+[01:15:44] Unknown Speaker 6:  
+Okay.
+
+[01:15:45] Art Bell:  
+But I can't remember the title.
+
+[01:15:47] Unknown Speaker 6:  
+Hey, do you know what album?
+
+[01:15:53] Art Bell:  
+It it it might be a Permac One.
+
+[01:15:56] Unknown Speaker 6:  
+Permac One.
+
+[01:15:56] Art Bell:  
+Okay.
+
+[01:15:57] Unknown Speaker 6:  
+And another quick thing about Chupacabra.
+
+[01:15:59] Art Bell:  
+Yes.
+
+[01:16:00] Unknown Speaker 6:  
+I can remember about fifteen years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I I really can't be sure.
+
+[01:16:14] Art Bell:  
+Well, it may be a a pet to Bigfoot.
+
+[01:16:17] Unknown Speaker 6:  
+Or it could be something like the Jersey Devil. I don't know.
+
+[01:16:20] Art Bell:  
+Could be.
+
+[01:16:20] Unknown Speaker 6:  
+This happened like about fifteen years ago.
+
+[01:16:22] Art Bell:  
+Whatever it is, it's really out there.
+
+[01:16:25] Unknown Speaker 6:  
+There's something going on here.
+
+[01:16:26] Art Bell:  
+Mm-hmm. All right. Thank you very much for the call. Sure, there is. There's definitely really something going on out there. There really is a creature doing this. The hell could it be? I hope that it does not look as it has been pictured and described by witnesses, because it's just really scary. Really scary. We don't really have, we don't really know the sound it makes yet. I don't even know if I want to know. I'm not surprised though at its appearance. Everything else is happening. Why not a monster? First time caller line, you're on the air. Hi.
+
+[01:17:10] Caller 21:  
+Yes, sir.
+
+[01:17:11] Art Bell:  
+Yes, you're on the air.
+
+[01:17:12] Caller 22:  
+Yes, sir. On the Freeman deal,
+
+[01:17:15] Art Bell:  
+That's right.
+
+[01:17:16] Caller 21:  
+I kind of think. Why has it in the past, and with this deal too, has the the FBI and ATF? Why have they not captured or apprehended these people, you know, right off the street instead of having to go out and make a big force show of themselves, anyway?
+
+[01:17:36] Art Bell:  
+Well, as you must know, sir, they did apprehend a couple, Schweitzer, when he went to the post office, I believe, as well as the other man. But there are many involved in this, so they they took the two most important people, you know, the old cut off the head of the snake thing. So they did do that this time.
+
+[01:17:55] Caller 21:  
+Oh, I see. Why did I hadn't heard that? Okay. Well, thank you, bunch.
+
+[01:18:00] Art Bell:  
+Thank you, sir. The question is, what now? And when? And how long do you wait? It is a careful balance they're playing with. On the one hand, you don't want to look like you're running the places, the houses, the homes down with the tanks and all the rest of that. You don't want another Waco hanging on your head. But you also don't want a situation where the American people begin to realize that apparently political power, even in America, does flow from the barrel of a gun. That's the last damn thing we want. First time caller line, you're on the air.
+
+[01:18:37] Caller 23:  
+Yes, sir.
+
+[01:18:37] Art Bell:  
+Hi.
+
+[01:18:38] Caller 23:  
+My name is Mike. I'm calling from Carson City.
+
+[01:18:41] Art Bell:  
+Hi, Mike.
+
+[01:18:42] Caller 23:  
+I've been a little bit upset about the fact that you've mentioned that you're getting no calls about the Freeman from Montana.
+
+[01:18:52] Art Bell:  
+No, I didn't say that.
+
+[01:18:54] Caller 23:  
+Well, you misheard it. In
+
+[01:18:56] Art Bell:  
+Fact, quite to the contrary, I I took two full days of nothing but calls from Montana about the Freeman.
+
+[01:19:06] Caller 23:  
+Well, the reason I was curious or a little bit upset about it is I used to work in the switcher for the 702 area code in Nevada.
+
+[01:19:17] Art Bell:  
+Yes.
+
+[01:19:18] Caller 23:  
+And I know that the capability is with the technology today that any call originating from the state of Montana, especially when you say the FBI listens to your show. Sure. They know right now where my call is originating from.
+
+[01:19:34] Art Bell:  
+I suppose if they wanted to investigate, they could find that out. Anytime you make any long distance call somewhere, there's a record.
+
+[01:19:43] Caller 23:  
+Well, the thing is, well, they can key on that. In other words, if they're monitoring your phone lines, they can tell instantly where the phone call is originating from. So what? And if anyone comes out and supports the militia, Montana, from the state of Montana, they can there be two car there'll be two guys in a car parked out front. No, that's a
+
+[01:20:05] Art Bell:  
+Crock. Well, that's no, that's a crock.
+
+[01:20:09] Caller 23:  
+Well, I
+
+[01:20:09] Art Bell:  
+You're telling me look look there's still such a thing as freedom of speech, and you can damn well call up and support the Freeman vocally if you want to without fearing retribution from the government. Come on, that's a crock, sir. That's just not true.
+
+[01:20:25] Caller 23:  
+Well, I know the technology and I know it's there.
+
+[01:20:28] Art Bell:  
+Yeah, so do I. So do I. So do I. I know it's there. We all do. Any long-distance call you make, if they have to, they can trace it. Hell, they can even trace cellular calls now.
+
+[01:20:39] Caller 23:  
+Well, I know. I know they know it right now.
+
+[01:20:42] Art Bell:  
+Yeah, but you know, so what?
+
+[01:20:44] Caller 23:  
+Well,
+
+[01:20:45] Art Bell:  
+So what? Do you? Are you honestly so damn paranoid that you think because somebody would call and express their First Amendment right to support the Freeman if that's what they feel, that the FBI is going to have a car in front of their house? No way. No,
+
+[01:20:59] Caller 23:  
+No, no. What I'm saying is, people up there want to keep a low profile. That's why they're there.
+
+[01:21:02] Art Bell:  
+Now you're trying to explain what otherwise is inexplicable, except with one answer, and that is the people in Montana, for the most part, are scared to death of these guys and don't support them at all.
+
+[01:21:17] Caller 23:  
+No, no.
+
+[01:21:17] Art Bell:  
+Yes, yes. All
+
+[01:21:18] Unknown Speaker 7:  
+I'm
+
+[01:21:19] Caller 23:  
+Saying, I am. There are people. I am, sir. I
+
+[01:21:22] Art Bell:  
+Am saying that I took two days of calls, and that's all we got.
+
+[01:21:26] Caller 23:  
+I can't listen to your show every day. All I know is what I'm hearing. Well,
+
+[01:21:29] Art Bell:  
+What I'm telling you is, I took two days of calls. All right, must have been fifty, maybe sixty calls from Montana. Not one of them supported the Freeman.
+
+[01:21:41] Caller 23:  
+Well.
+
+[01:21:42] Art Bell:  
+Well.
+
+[01:21:43] Caller 23:  
+I, I, all I can, I'm not supporting him either. All I'm saying is I I know that if I I just wanted to stay where people didn't bother me, regardless of what I thought.
+
+[01:21:55] Art Bell:  
+Well, they
+
+[01:21:56] Unknown Speaker 8:  
+I
+
+[01:21:56] Caller 23:  
+Would not call you.
+
+[01:21:57] Art Bell:  
+All right, thank you. Look, if you were so scared or paranoid that the feds would close in on you if you made a phone call to a talk station, then why'd you call? That's a crock. The FBI does not go hunt people down who have opinions. The FBI and the BATF may go take a look at somebody who makes a threat. You can't threaten somebody's life. You cannot call for insurrection. They might get interested in that. but you know, to imagine that the FBI closes in on anybody with a divergent opinion is ridiculous, absolutely ridiculous. It has not come to that. Big Brother is not in charge now. The thought police are not the ones calling the shots. No matter what you may think, it ain't so. America is still, by and large, a free country. The First Amendment is certainly alive and well. Listen to the debate going on in the media, not just here, everywhere. How often do you hear about the Feds closing in on somebody because they made a call to some talk show? That's on the face of it, ludicrous and untrue, and it's a product of the building paranoia that's out there, and it is building, and it is headed toward a climactic, dynamic ending. I'm afraid.
+
+[01:24:15] Art Bell:  
+It's open line talk radio. Good morning, everybody. Whatever's on your mind is fair game. Bob Dole is quit. He's going to run for the presidency full time. A lot of people almost excited. Chupacabra news. The Freeman. I guess the Freeman have been the main topic all night. Trying to figure out how to get them out of there without violence. If you have any ideas about that, you're welcome to chime in on that or anything else.Now, any subject, fair game. To the phones, we go. First time caller line, you're on the air. Good morning. Good morning.
+
+[01:25:10] Caller 24:  
+And well, it's wet and rainy over here in California. Had a stretch in real hot weather, and now we're getting 50s and 60s and all kinds of stormy weather.
+
+[01:25:21] Art Bell:  
+Thank you for the weather report.
+
+[01:25:22] Caller 24:  
+Well, no problem. I just wanted to say something now that I got that out of the way. Trying to get rid of the jitters, finally got through. I've noticed that there is some incongruity with some of the things that you say.
+
+[01:25:39] Art Bell:  
+Okay.
+
+[01:25:39] Caller 24:  
+There
+
+[01:25:40] Art Bell:  
+Probably is.
+
+[01:25:41] Caller 24:  
+Yeah. Well, with most of us. But one thing that you said just a few minutes ago was that you felt that there was like a growing paranoia.
+
+[01:25:51] Art Bell:  
+Huh. Yeah. And I thought that call illustrated it very well. I mean, the caller was suggesting, in effect, that the only reason people from Montana didn't call on the side of the Freeman is because their call would be traced and there'd be FBI guys in front of their house. Now, I-that's a pretty accurate quote.
+
+[01:26:10] Caller 24:  
+Okay. Now, what? Now, what? What is? What do you believe is the reason that they're hold up in Montana?
+
+[01:26:17] Art Bell:  
+Well, I think they're hold up because they don't want their farms repoed. They're hold up because they don't have any money. They're hold up because somebody has convinced them that they can pluck money out of the air by issuing liens, you know, their own law, law unto themselves, and you got guns and you hold people off, and that's how you operate. That's exactly what they're doing.
+
+[01:26:48] Caller 24:  
+Okay, now let me ask you a question.
+
+[01:26:49] Art Bell:  
+Sure.
+
+[01:26:50] Caller 24:  
+How do you feel about attempts on gun control?
+
+[01:26:55] Art Bell:  
+I don't like it.
+
+[01:26:56] Caller 24:  
+Okay.
+
+[01:26:56] Art Bell:  
+I own guns, and I own guns. Period.
+
+[01:26:59] Caller 24:  
+Right. Okay. So, if something, if the majority of the public, and it's pretty obvious that the majority of the public does favor some kind of gun control, if the government was to be more strict with the owning of guns, how would that sit with you?
+
+[01:27:17] Art Bell:  
+Not well. We have the Second Amendment. It seems clear to me.
+
+[01:27:21] Caller 24:  
+Right.
+
+[01:27:22] Art Bell:  
+As much as I support the first and the fourth and the eighth, even the eighth, and the rest of them, I support the second. Don't you?
+
+[01:27:31] Caller 24:  
+Well, I believe that times change, and people change.
+
+[01:27:36] Art Bell:  
+Really.
+
+[01:27:36] Caller 24:  
+And. And
+
+[01:27:37] Art Bell:  
+And the Constitution grows old, moldy, and not true anymore.
+
+[01:27:42] Caller 24:  
+No, it doesn't grow old and moldy, but you know, the Constitution can be changed.
+
+[01:27:48] Art Bell:  
+Oh, it can, yes. Not very good idea, but it could be.
+
+[01:27:51] Caller 24:  
+But my my thing is is on the one hand, you know, you call people who you know, and rightfully so, to an extent, people that are holed up.
+
+[01:28:01] Art Bell:  
+Oh no, wait a minute, sir! Don't don't confuse gun control.
+
+[01:28:05] Caller 24:  
+Why
+
+[01:28:05] Art Bell:  
+Not? That's
+
+[01:28:06] Caller 24:  
+The
+
+[01:28:06] Unknown Speaker 9:  
+Strongly thought.
+
+[01:28:06] Art Bell:  
+No, no, no, no, no, no, no, no, no! No, don't confuse gun control with taking guns and holding off the law.
+
+[01:28:14] Caller 24:  
+Okay.
+
+[01:28:15] Art Bell:  
+Please,
+
+[01:28:16] Caller 24:  
+Art. If it
+
+[01:28:17] Art Bell:  
+Becomes that's not that's not an incongruity. It's a it's a it's a misunderstanding on your part.
+
+[01:28:21] Caller 24:  
+No, let me ask you a question. If it came to the point that the government said all of a sudden, you know, you cannot have guns anymore.
+
+[01:28:28] Art Bell:  
+Yes.
+
+[01:28:29] Caller 24:  
+And they were going to come and collect them. What would you do?
+
+[01:28:31] Art Bell:  
+I'd be extremely upset. Okay. Wait a minute. Wait a minute. That's first of all, that's not what's happening. No,
+
+[01:28:42] Caller 24:  
+No, no.
+
+[01:28:42] Art Bell:  
+Yes,
+
+[01:28:43] Caller 25:  
+Yes,
+
+[01:28:43] Caller 24:  
+Yes. What, what action would you take?
+
+[01:28:45] Art Bell:  
+Well, look. Thank you for the call, but you're setting up. You're actually, you are the one with the incongruity. Supporting the Second Amendment and the right to bear arms does not mean that you are justified in taking those arms and holding off law enforcement people. What's matter with you? The Second Amendment supports your right to have arms, not to use them unlawfully. Do you know the difference, sir? It supports your right to have arms for self-defense, not to use them unlawfully, not to go into a Seven Eleven and blow away the owner, not to point the guns at FBI and ATF and start shooting. That is not what the Second Amendment says. Go back and read it again. West of the Rockies, you're on the air.
+
+[01:29:34] Caller 26:  
+Yes. Hello, Art.
+
+[01:29:35] Art Bell:  
+Hello.
+
+[01:29:36] Caller 26:  
+Now, listen. I just noticed something on what you were saying about the Freeman of Montana and stuff like that. I got to ask you a couple of questions.
+
+[01:29:43] Art Bell:  
+Yeah. Fire away.
+
+[01:29:44] Caller 26:  
+Okay. Well, one, you did say that the you're you're quite well convinced that those lien drafts and so on like that are in essence in essence fraudulent and
+
+[01:29:54] Art Bell:  
+Well, they're they're fraudulent in the sense that if you issue a lien and then you write a check against an account that is empty, without the lean money having been put in it. You have, sir, written a hot check.
+
+[01:30:08] Caller 26:  
+Well, excuse me, but can I give you some information here? The account was not empty. In fact, it was opened by Panama Paul Hatfield, the judge, the federal judge up there,
+
+[01:30:18] Art Bell:  
+Sir. But
+
+[01:30:19] Caller 26:  
+At Northwest Bank, who then turned it over to the Treasury Department, it no longer then was a certified banker's check, but became a lean draft. You say this is the same thing the Federal Reserve is doing? Is pulling money out of the air on the full? Yeah,
+
+[01:30:34] Art Bell:  
+I know that argument, sir. I look, people argue that argument all the time. Fine.
+
+[01:30:37] Caller 26:  
+Well, listen, okay, all
+
+[01:30:39] Art Bell:  
+Right, listen. I have one thing
+
+[01:30:40] Caller 27:  
+To
+
+[01:30:40] Caller 26:  
+Say. So far, I'm.
+
+[01:30:41] Art Bell:  
+Sir, wait a minute, sir. Is sir, sir, is the look? I'm going to shut you down until you listen. Is the Federal Reserve wrong in what they're doing? Huh? Is the Federal Reserve wrong in what they're doing? Now he's gone. Goodbye. You know, I'm sick to death of this. We can argue until we're blue in the face about the Federal Reserve. Okay? We can argue until we're blue in the face about it, but there's no way in hell that two wrongs make a right. So even if you think the Federal Reserve is out to lunch, you don't make any damn case at all by calling up here and saying, " Well, they can do it if the Federal Reserve can do it." You're the one with the incongruity. If the Federal Reserve is wrong, then so are they, and that doesn't make it right, does it? And I'm not. I'm not even saying the Fed is wrong. They may be doing some things I don't like, and they may, in effect, be creating money. But they're constitutionally, no. Let me rephrase that. They are, by Congress, charged with doing what they're doing. Now you may screech about the Constitution, and you may be right technically, but that doesn't mean that people can sit in Montana or anywhere else, become a law unto themselves, and begin to write hot checks that just don't wash. Wildcard line, you're on the air.
+
+[01:32:12] Caller 28:  
+Good evening, Art. Hello. This is Matt calling from Dos Palos, California.
+
+[01:32:15] Art Bell:  
+Hi, Matt.
+
+[01:32:16] Caller 28:  
+It's my understanding that the Freeman part of their big deal is they don't want to be citizens of the United States. Is that true, or is that not true?
+
+[01:32:24] Art Bell:  
+I don't know that that is true. They seem to be trying to suggest they are sovereign unto themselves. Yes.
+
+[01:32:32] Caller 28:  
+Okay. Well, if that is the case, I have a suggestion for them.
+
+[01:32:36] Art Bell:  
+They'd probably say we are citizens of the many states or various states or something. I
+
+[01:32:41] Caller 28:  
+Don't know. Well, if they want to get, if they want to, all they have to do is pick a country, any country in the world, and I will personally buy them the airline tickets. If they don't want to be in this country anymore, then there's no reason why they should be here.
+
+[01:32:54] Art Bell:  
+Well, I would think an offer like that would be something you could do after they have been apprehended, the charges have been cleared. They've served their time, or been set free, or whatever. Then that would be appropriate. Right now, they're in violation of the law. They're charged with crimes, and they need to come out and face that one. You know, they'll have plenty of publicity. We all know it. So they need to come out and clear that, and then they can go anywhere they want to.
+
+[01:33:22] Caller 28:  
+That's absolutely true.
+
+[01:33:23] Art Bell:  
+Yeah.
+
+[01:33:25] Caller 28:  
+And otherwise than that, I didn't mean to come off as being chicken, but but you know that that's pretty much the way I feel. You you know you you are a citizen of this country. You are your your your only responsibility that you are given as a citizen of this country is to obey the laws of the land, and if you can't do that, I don't think that you have any right to be here.
+
+[01:33:52] Art Bell:  
+I appreciate your call, sir. And also, again, claiming the federal government is creating money or the Fed is from nothing does not give you the right to do it. I mean, do you realize the argument that some of these people are trying to make? Well, they're only doing what the Fed's doing. Well, that's cool. No, it's not. No, it's not. If the Fed is wrong, then do something about the Fed. If there's constitutional problems with the Fed, then straighten those out. But you are not going to justify your illegal actions by citing what you believe to be the illegal actions of others. Doesn't work that way, except in the
+
+[01:34:34] Art Bell:  
+Minds of the affected. First time caller line, you're on the air.
+
+[01:34:38] Caller 29:  
+Yeah, how you doing?
+
+[01:34:39] Art Bell:  
+Okay.
+
+[01:34:40] Caller 29:  
+Yeah, this is Matt from Houston.
+
+[01:34:42] Art Bell:  
+Hello, Matt.
+
+[01:34:43] Caller 29:  
+Hey, I want to see if you had caught the that show, Paranormal Borderline, and that alien abduction thing they had on there.
+
+[01:34:52] Art Bell:  
+Yes.
+
+[01:34:53] Caller 29:  
+What do you think about that?
+
+[01:34:55] Art Bell:  
+I don't know. Very interesting.
+
+[01:34:57] Caller 29:  
+Did you tape it?
+
+[01:34:58] Art Bell:  
+Well, I didn't tape it. I saw it.
+
+[01:35:01] Caller 29:  
+Yeah, I thought it was pretty interesting when I seen it. And have you got any more news on the chupacabra sighting?
+
+[01:35:07] Art Bell:  
+Well, I just got a report from somebody who sent a fax and said CNN is reporting that two chupacabras were fighting. A mix of claws and red eyes. That sounds pretty interesting. It does. Yes, thank you very much. Sure. Be better than a Habu mongoose fight, huh, guys? Imagine two Chupacabras. Talk about an ultimate fighting championship. East of the Rockies, you're on the air. Hello.
+
+[01:35:35] Caller 30:  
+Yeah. Last night on CNN, headline news at one thirty, they had a story about the Chupacabra down in Mexico.
+
+[01:35:43] Art Bell:  
+Right.
+
+[01:35:44] Caller 30:  
+And what was going on with the people down
+
+[01:35:46] Unknown Speaker 10:  
+There? Mm-hmm.
+
+[01:35:47] Caller 30:  
+Also, I want to ask you a question. I remember when it came out about four, five, six months ago about the green cats in Sweden. Oh yes. Has anyone heard anything else about that since?
+
+[01:35:58] Art Bell:  
+No, the green cat is green. It's green cat.
+
+[01:36:01] Caller 30:  
+Have they ever found out why? I remember they said they were going to test it.
+
+[01:36:06] Art Bell:  
+No, I've heard no follow-up reports, but I do have a picture of the green cat. He's green.
+
+[01:36:11] Caller 30:  
+Okay, well let me let me just bring up one more thing, and I'll let you go.
+
+[01:36:14] Art Bell:  
+Okay.
+
+[01:36:15] Caller 30:  
+It was about three to five years ago, up in the Mount Rainier area of Washington. There was an article in the paper up there about a guy who was driving through the mountains, and all of a sudden his pickup truck stopped, and he saw this winged creature just kind of slowly fall out of the sky. And they had an article in the paper about it and a drawn picture of it. Now, somebody up in that area may remember that and may be able to fax you that article and tell you more about it.
+
+[01:36:43] Art Bell:  
+All right. Well, but
+
+[01:36:44] Unknown Speaker 11:  
+It
+
+[01:36:44] Caller 30:  
+It looked very much the picture I saw in the paper. Looked very much like the pictures they had on CNN of hand-drawn chupacabras.
+
+[01:36:52] Art Bell:  
+All right, sir. Thank you. Yes. Well, there's something out there. All right. There's something out there. All right. What it is, I'm not exactly sure. What it's doing, there's no question about. Hundreds of animals now. Hundreds. Some human beings. More reports every day, hitting the mainstream press. It's real. It's a creature. Either new, old. It's come through. I don't have the slightest idea. Dumped off by a saucer. Who knows? But there is something out there now. What is it? What does it want? How fast is it multiplying? Those are all good questions. First time caller line, you're on the air.
+
+[01:37:37] Caller 31:  
+Hi. Hi, Art. Yes. Yeah, this is Leon from Eugene.
+
+[01:37:43] Art Bell:  
+Eugene, Oregon. Yes, sir.
+
+[01:37:44] Caller 31:  
+And just got your new newsletter today, or actually yesterday.
+
+[01:37:48] Art Bell:  
+Quite a version, isn't
+
+[01:37:50] Caller 31:  
+It? It is. I've got to tell you, I was I was absolutely tickled. I saw my picture in there.
+
+[01:37:55] Art Bell:  
+Oh, you did?
+
+[01:37:56] Caller 31:  
+I'm the bald guy. Ha ha ha! Yes.
+
+[01:38:00] Art Bell:  
+You are the man. I should tell everybody. Everybody needs to hear this. I signed this man's head.
+
+[01:38:06] Caller 31:  
+Yeah, that was that was really something. I I had no idea I'd see that in there.
+
+[01:38:12] Art Bell:  
+Well, it was such a captivating picture that we had to put it
+
+[01:38:17] Caller 31:  
+In.
+
+[01:38:18] Art Bell:  
+Yeah,
+
+[01:38:18] Caller 32:  
+That was great.
+
+[01:38:19] Art Bell:  
+Your head is now immortalized.
+
+[01:38:21] Caller 31:  
+Yeah, sure it is. Well, I took I took. I'm off work tonight. I usually I work night. I took the magazine to work last night and showed all the guys I work with, and they everybody got a big laugh. I'll tell you. Yeah. Did
+
+[01:38:35] Art Bell:  
+They recognize your head?
+
+[01:38:37] Caller 31:  
+Yeah. Most of them, most of them did. There were a few people that did not believe that that was really me, and I don't know if they do or not now, but oh well.
+
+[01:38:49] Art Bell:  
+Well, I certify it was you.
+
+[01:38:51] Caller 31:  
+Yeah, that was great. You know, I have to say too, I really enjoyed the book signing. I had had a blast.
+
+[01:38:58] Caller 32:  
+I want to say one thing. I met I met a really nice lady that I went through the line with, and
+
+[01:39:04] Caller 31:  
+I took her picture with you, and I got her address to send her that picture. And her name's Helen, and she's from Seattle. And if she happens to be listening, I lost your address, and if you she has mine, if she I'd just love to send her that picture. If she could get a you know write me. All right. Well, I
+
+[01:39:22] Art Bell:  
+Bet she's listening. So Helen, send your address to
+
+[01:39:24] Caller 31:  
+Him. And also, I wanted to make a comment about last night. I that was really a great debate.
+
+[01:39:30] Art Bell:  
+Yes, it was.
+
+[01:39:31] Caller 31:  
+Oh, it was terrific, and Edgar Mitchell. Oh, I really really have a lot more respect for him even than I did before. You know, I really appreciate his approach of of you know he has a real open mind, and but he wants you know the hard proof, and that's a lot like myself. You know, I'm not one to jump to conclusions either, and that was really terrific.
+
+[01:39:55] Art Bell:  
+Well, I appreciate that, and I thank you for the call. And I will say to everybody, that was the least expected, most amazing outcome of something that I thought was going to be so volatile that it wouldn't be able to be aired. You know what? East of the Rockies, you're on the air. Good morning.
+
+[01:40:19] Caller 33:  
+Hello, this is Randall from San Marcos.
+
+[01:40:21] Art Bell:  
+From San Marcos.
+
+[01:40:23] Caller 33:  
+San Marcos, Texas.
+
+[01:40:24] Art Bell:  
+Oh, okay.
+
+[01:40:25] Caller 33:  
+Fine. I was listening to the people saying that the Freedmen could do what they were doing because the Federal Reserve was doing it. Yeah. Well, I'm a sophomore in college, and I took a class called Introductory to Philosophy.
+
+[01:40:40] Art Bell:  
+Yes, sir.
+
+[01:40:41] Caller 33:  
+And there's actually a fallacy of logic called the " You Do It Too" fallacy.
+
+[01:40:46] Art Bell:  
+I know. Yeah. No, no, no. You're absolutely correct.
+
+[01:40:49] Caller 34:  
+I
+
+[01:40:50] Caller 33:  
+Just thought that was
+
+[01:40:51] Art Bell:  
+Interesting. It is interesting. It's a totally fallacious argument. It's ridiculous. Just doesn't work that way. You can never, ever justify wrongdoing by citing other wrongdoing. It just, at least for me, doesn't work that way. It's either right or it's wrong. Both cases, all cases, the law really is the law, and yes, that applies to the the federal government and the Fed as well. First time caller line, you're on the air.
+
+[01:41:30] Caller 35:  
+Well, hey, Art. Hello. This is Dan from La Grande, Oregon.
+
+[01:41:34] Art Bell:  
+Hi, Dan.
+
+[01:41:35] Caller 35:  
+KLBM, KUBQ, La Grande, Oregon, Baker City, actually.
+
+[01:41:40] Art Bell:  
+Yes, sir.
+
+[01:41:41] Caller 35:  
+Hey, I had a what if for you.
+
+[01:41:43] Art Bell:  
+All right, I love them.
+
+[01:41:45] Caller 35:  
+Well, what if those those chupacabras? You know, what if they what if they weren't fighting? What if they were like you know reproducing?
+
+[01:41:54] Art Bell:  
+It could be that chupacabra love looks like a fight.
+
+[01:41:58] Caller 35:  
+Well, you know, cats are kind of that
+
+[01:42:00] Art Bell:  
+Way. I know you. You have a very good, if not slightly frightening, point.
+
+[01:42:05] Caller 35:  
+One more small. Well, no, not a small. We'll dig. What if? You know, we're talking about these free men down there.
+
+[01:42:13] Art Bell:  
+Yes.
+
+[01:42:13] Caller 35:  
+And I was just thinking, you know, we're all talking about how you go in and you're going to take over those guys and you know do something with them. Well, that's what I think should go on. I think they're criminals. But what if instead of going in with force, you do the old Gandhi routine and go in there just unarmed, have your shirt off so they know you don't have any weapons on you, and you know, if they take a hundred or so agents and surround the place and walk in and peacefully arrest them, you think it'd work?
+
+[01:42:45] Art Bell:  
+No.
+
+[01:42:46] Caller 35:  
+No, why?
+
+[01:42:46] Art Bell:  
+Because I think the Freeman would start to shoot these people closing in on there.
+
+[01:42:51] Caller 35:  
+What do you think the American response would be to that?
+
+[01:42:54] Art Bell:  
+Well, I think it would be outrage, but it would be certainly irresponsible. I mean, if you were an FBI grunt,
+
+[01:43:03] Caller 35:  
+Yeah.
+
+[01:43:03] Art Bell:  
+All right, and your guy said, " All right, look, you got to take off your shirt, give up your gun, strip down to the waist, and head toward that house over there, full of armed guys."
+
+[01:43:13] Caller 35:  
+Well, that'd be pretty gutsy. I realize that.
+
+[01:43:16] Art Bell:  
+I mean, what would your answer be?
+
+[01:43:17] Caller 35:  
+Well, yeah, you wouldn't catch me doing it.
+
+[01:43:21] Art Bell:  
+Well, see, there you are. My time with the FBI has been nice. Thank you very much, but I'll be going on to another career right now.
+
+[01:43:28] Caller 35:  
+Yeah.
+
+[01:43:29] Art Bell:  
+Well,
+
+[01:43:29] Unknown Speaker 12:  
+You
+
+[01:43:29] Caller 35:  
+Know, but that's what Gandhi would have done, don't you think?
+
+[01:43:34] Art Bell:  
+Possibly that is what Gandhi would have done, but.
+
+[01:43:38] Caller 35:  
+Well, I was just thinking the other the other end of the spectrum. We're talking about taking them by force, doing something with them, you know. But just wondering how it would work on the other way.
+
+[01:43:49] Art Bell:  
+You know what I wonder, sir?
+
+[01:43:50] Caller 35:  
+Huh?
+
+[01:43:51] Art Bell:  
+If the free men are such men, then why don't they send the children and the women out if they're bound determined to have this end in gunfire?
+
+[01:44:00] Caller 35:  
+Well, they seem to say that they're such godly people. You know, that's you know, I'm just saying. If you took them peacefully and they shot somebody in the in the course of doing so, would that be following their beliefs?
+
+[01:44:19] Art Bell:  
+Well, they never said they were peaceful. In fact, there's a significant record, sir. That thank you. That they have threatened local officials' lives. That they have issued warrants for the arrest of people under color of their own, what they call their own common law, that sort of thing. Yeah, there's nothing Gandhi-like about them. So I'll be damned if I'd strip down, head toward one of those houses, and get a bullet hole for your trouble. We'll be right back.
+
+[01:45:34] Art Bell:  
+From Jeremy in Bakersfield, California, he's thinking Mexico, NAFTA,The great sucking sound, Chupacabra. Maybe that's what Ross Perot was talking about. I don't think so, but you never know. East of the Rockies, you're on the air. Good morning.
+
+[01:46:04] Caller 36:  
+Hey, Don.
+
+[01:46:05] Art Bell:  
+I'm doing all right. Where are you?
+
+[01:46:07] Caller 36:  
+I'm in West Lafayette, Indiana, Purdue University.
+
+[01:46:09] Art Bell:  
+Oh, very good. Welcome to the show.
+
+[01:46:12] Caller 36:  
+Hey, thanks a lot. I've been trying to get to. I'm actually just tuned in 98.7. Just got back from the bars.
+
+[01:46:18] Art Bell:  
+Okay.
+
+[01:46:18] Caller 36:  
+And I had three things.
+
+[01:46:20] Art Bell:  
+All right. Turn turn your radio off. That's number one.
+
+[01:46:23] Caller 36:  
+Okay.
+
+[01:46:24] Art Bell:  
+Turn it down. Is that okay? No, all the way off, please. Okay, that's good.
+
+[01:46:28] Caller 37:  
+First of all, this Chupacabra thing. I was just curious to know. I was after after we after I get off the line here, I was wondering if you can go in depth more because I don't know anything about it. It's pawning my interest and it's pretty interesting. The second thing, the Freeman thing, maturity level. To know that there's people actually actually out there thinking this way is beyond me. And the gun control thing.
+
+[01:46:53] Art Bell:  
+Yes.
+
+[01:46:54] Caller 36:  
+The guy that was on there earlier, you that you hung up on.
+
+[01:46:57] Art Bell:  
+Yeah. The guy who was saying. The guy who was saying that gun control means what they're doing.
+
+[01:47:04] Caller 36:  
+I don't understand. Is this guy? How old was he when he? Or, I just can't. I am totally, totally in appalled the way that some of the some of the people. out there think, and I'm just hoping that there's not a whole lot of them. And just wanted to tell you that the guy is probably an idiot.
+
+[01:47:26] Art Bell:  
+All right. Well, thank you very much for the call. He was confused, just confused. He somehow seems to be confusing the concept of gun ownership, the constitutional right to bear arms, with the right to use them illegally. I don't know how you get that confused, but he had it so. Now, with regard to the chipmunkara, it is an animal that was first apparently detected in Puerto Rico. then South America, Central America, Mexico, where it presently is causing havoc, it attacks its victims, leaves two marks on their neck, and withdraws all the blood of its victim. It seems to favor sheep. It's killed many, but also chickens, other animals, and now some humans. Reports have begun to come in of chupacabras in the U.S., California, Arizona, Texas, the border states. So whatever it is, it's moving fast. That's all we know right now. that's chupacabra. Where is it from? We don't know. Why is it here? We don't know. What's going to come of it? We don't know. But we're keeping track of it here, east of the Rockies. You're on the air. Hello.
+
+[01:48:59] Caller 38:  
+Hi, Art. Hello.
+
+[01:49:00] Caller 17:  
+Shane from Texas again.
+
+[01:49:02] Art Bell:  
+Shane, you're only allowed to call once.
+
+[01:49:04] Caller 38:  
+Oh, I'm sorry.
+
+[01:49:05] Art Bell:  
+All right, thanks, Shane. One one call per night, folks. One call per night. That be the rule. First time caller line. You're on the air.
+
+[01:49:16] Caller 39:  
+Hello, Art.
+
+[01:49:17] Art Bell:  
+Yes.
+
+[01:49:18] Caller 39:  
+Hi. Hi. Calling. This is Jay calling from Golden, Colorado.
+
+[01:49:22] Art Bell:  
+Yes, sir.
+
+[01:49:22] Caller 39:  
+And calling regarding the Freeman situation.
+
+[01:49:26] Art Bell:  
+Sure.
+
+[01:49:26] Caller 39:  
+I have some ideas on what could possibly be done to drive those people out.
+
+[01:49:31] Art Bell:  
+What?
+
+[01:49:32] Caller 39:  
+[passage omitted]
+
+[01:49:55] Art Bell:  
+Only there's only one problem with that idea, and I've thought of that too. If you have a gun loaded with rubber bullets and you shoot at somebody, they're probably not even going to know it's a rubber bullet. And if they've got a gun, they're going to shoot back, and I doubt theirs will be rubber.
+
+[01:50:13] Caller 39:  
+Okay, well, let me finish.
+
+[01:50:14] Art Bell:  
+Sure.
+
+[01:50:15] Caller 39:  
+[passage omitted]
+
+[01:51:25] Art Bell:  
+Oh yes.
+
+[01:51:26] Caller 39:  
+[passage omitted]
+
+[01:51:54] Art Bell:  
+Right.
+
+[01:51:55] Caller 39:  
+[passage omitted]
+
+[01:52:02] Unknown Speaker 13:  
+Being
+
+[01:52:03] Caller 39:  
+[passage omitted]
+
+[01:52:09] Art Bell:  
+Sure.
+
+[01:52:09] Caller 39:  
+[passage omitted]
+
+[01:52:20] Art Bell:  
+All right, sir. Thank you. Harassment. I'm glad that I don't have to make the decision about what has to be done about the Freeman. There's a hell of a lot hanging on this, unfortunately, and it seems to me that law enforcement should be able to simply demand they come out, as they would in any other situation. But this is politically charged. Memories of Waco and Ruby Ridge linger. The government is afraid, and with some cause. There's a lot of militia groups out there and fringe groups that are ready to come rush to the assistance of these people. And nobody in their right mind wants a war. But on the other hand, you just can't allow it to go on forever. You cannot allow people to flaunt the law at the at the point of a gun and the threat of deadly violence, or else that's going to be the way it's going to be, and anybody with a gripe, bitch, or whatever against the government or against their bank because their mortgages come due because they haven't been making payments, anybody is going to do that. I mean, it's going to become the thing to do, and they can't let this. This, you remember when George Bush said this will not stand? Well, this cannot stand either. But I'm sure glad I'm not the person trying to make a decision about when it's going to end. Hard, very hard. West of the Rockies, you're on the air. Hello.
+
+[01:53:53] Caller 40:  
+Hello, Dave. Liberal Newhall. How you doing?
+
+[01:53:57] Art Bell:  
+Dave, liberal where?
+
+[01:53:58] Unknown Speaker 14:  
+Newhall, California.
+
+[01:54:00] Art Bell:  
+Newhall, all right.
+
+[01:54:01] Unknown Speaker 14:  
+I
+
+[01:54:01] Caller 39:  
+Want
+
+[01:54:01] Unknown Speaker 14:  
+To
+
+[01:54:01] Caller 39:  
+Change the subject
+
+[01:54:02] Unknown Speaker 14:  
+A little bit.
+
+[01:54:03] Art Bell:  
+Go right ahead.
+
+[01:54:04] Unknown Speaker 14:  
+I think that the first thing we have to do to sort of get our country back on track is to stop identifying this this republic as a democracy.
+
+[01:54:14] Art Bell:  
+Well, I I don't do that.
+
+[01:54:15] Unknown Speaker 14:  
+Well, I didn't say you did, but there's a lot of callers that call in. You know, I'm sitting here sort of looking at CNN. They got a big thing on democracy in America and all this. And one of the things about democracy that people don't understand is that it's an unstable and it's a dangerous that that is tended to destroy any society that adopted it.
+
+[01:54:38] Art Bell:  
+Well, fortunately, that's just a mistake of the media, and they use the word, but really, we're not a democracy. We are a representative republic.
+
+[01:54:47] Unknown Speaker 14:  
+Well, I don't think it's a mistake. You know, these self-styled liberals like Clinton, Feinstein-they-they use words to sort of manipulate the public's mindset.
+
+[01:54:57] Unknown Speaker 15:  
+And
+
+[01:54:58] Unknown Speaker 14:  
+When you get into that, when people start believing that this is a democracy, well, they're going to end up with everything that a democracy brings.
+
+[01:55:05] Art Bell:  
+Well, you raise a very good point.
+
+[01:55:07] Unknown Speaker 14:  
+All right. Well, thanks a lot, Art.
+
+[01:55:08] Art Bell:  
+Thank you, sir. You raise a very good point. It is true that words count, and if people are given the mistaken impression that this is some sort of pure democracy, which it is not, then eventually, as the caller points out, it'll bring the problems that would be attendant with a real democracy, which basically is sort of anarchistic. and if you think we're in the process of voting largess to ourselves now, try and imagine what would occur in a pure democracy. On the first time caller line, you're on the air.
+
+[01:56:03] Caller 41:  
+Hi, Art. I really enjoy your show.
+
+[01:56:06] Art Bell:  
+Thank you. Turn your radio off,
+
+[01:56:07] Caller 41:  
+Please. It's off.
+
+[01:56:08] Art Bell:  
+Good.
+
+[01:56:09] Caller 42:  
+Two quick points. One is, I wish people, if they want to change the constitution, would follow the methods prescribed by the Constitution, instead of just trying to throw it aside.
+
+[01:56:19] Art Bell:  
+Yes.
+
+[01:56:20] Caller 41:  
+But since the FBI, my second point is that since FBI are listening, I think the best solution regarding the Freeman in Montana is to just declare all these people under house arrest, roll the barbed wire around it, start building cement, and just let them be. Drop the food in when they need it. That's done.
+
+[01:56:40] Art Bell:  
+Go on. Yeah, I really had thought of the same thing, and I recommended the same thing in Waco that you literally make it a prison, roll the barbed wire around as you suggest, and wait them out. You wouldn't need a big crew; it wouldn't cost the taxpayers a lot of money. You just wait them out. They're going to run out of food. They're going to run out of willpower. They're going to run out of, as no cable TV, no telephone, no electricity, probably no water. You need electricity to pump water, so you know there's a lot of ways this could be done. I don't know what they're doing. Probably they are doing a lot of that, but you're right. I mean, put a big fence around the place and say that's it. House arrest.
+
+[01:57:18] Caller 41:  
+No one will get injured, and we don't even even have to starve them out. You know, why put them in a federal prison? We got a that's cram full anyway, and
+
+[01:57:26] Art Bell:  
+And well, now look, it may get to that. What you're trying to do is get them to come out and face the charges that they legitimately must face, and eventually, under you know the kind of circumstance you described, they would come out.
+
+[01:57:41] Caller 42:  
+Potentially, or you know, even if they didn't, you know, when when someone's arrested, generally the defendant is, you know, comes to the court, et cetera. But they're not required; they don't want to go to court; they don't have to. And the prosecution puts this case in a sense puts this case. Well, we can just say, well, you don't want to come to court. Fine, we'll just hold the court, and if you want to present your case, that's fine. If not, well, we'll just set, you know, the.
+
+[01:58:03] Art Bell:  
+Okay, I I listen. I think you're on the right track, sir. Thank you. But, but not quite. You could do that, but the goal would be to have them come out and face the charges, the legitimate charges that are made against them. That would be the goal. So the punishment, as a matter of fact, you would, in effect, tell them, " Look, you are in effect under house arrest until you come out and face the charges, and so in effect you're in prison now, and you will face an additional sentence when you come out. So every minute you spend in there is not going to count toward what your eventual sentence will or will not be. That might be an effective way to operate, but whatever it is we decide, they decide. It's got to be headed toward an eventual conclusion that is no different than the one you and I would face if we were accused of crime. You know damn well they would come. They'd knock with a warrant, assuming that we don't hold them off with guns. They'd knock with a warrant, and we would have to go face the charges, right? Get a lawyer, face the charges, and that has got to be the outcome here. Otherwise, the message that goes out is: you can threaten law enforcement people, you can point guns, and you can get your way, and that cannot be allowed to stand. Period. East of the Rockies, you're on the air.
+
+[01:59:37] Caller 43:  
+Art.
+
+[01:59:37] Art Bell:  
+Yes.
+
+[01:59:38] Caller 43:  
+It's Earl from Jacksonville, Florida.
+
+[01:59:39] Art Bell:  
+Hello, Earl.
+
+[01:59:40] Caller 43:  
+I got two what ifs for you.
+
+[01:59:42] Art Bell:  
+Sure.
+
+[01:59:43] Caller 43:  
+What if Lee had won at Gettysburg? And what if Otto Hiller would have won in Russia?
+
+[01:59:50] Art Bell:  
+Well, I can sort of imagine both.
+
+[01:59:55] Caller 41:  
+And I would like for you to point out to Charlie next time he calls
+
+[01:59:58] Caller 44:  
+That Sherman is considered an arsonist down south.
+
+[02:00:02] Art Bell:  
+All right, all right, thank you, sir, Jacksonville, Florida. Yeah, can you imagine if Hitler had won? What would that be like? If the Nazis had eventually ruled the world, it would indeed be a very different place, wouldn't it? Horrible, absolutely horrible. West of the Rockies, you're on the air. Top of the morning.
+
+[02:00:29] Caller 45:  
+Well, good morning, Art. This is Louis in Tacoma. Hi. Hi. Well, you know, somebody asked a question about that chupacabra and why, particularly, goat blood or sheep blood?
+
+[02:00:41] Art Bell:  
+Yes.
+
+[02:00:42] Caller 45:  
+And it just came to me that it would be. I wonder if it goes back to even when they used to use goats and sheep for sacrificial
+
+[02:00:51] Art Bell:  
+Lambs
+
+[02:00:51] Caller 45:  
+Purposes. Yeah, back in that time, and if trooper copper was just something that might have escaped from a demonic realm, that maybe it was just something that Satan is kind of like using, or actually just let loose only as a prelude to something else that might be coming, and so that we wouldn't really be shocked by.
+
+[02:01:18] Art Bell:  
+Maybe it's Satan's way of saying, " I'm here."
+
+[02:01:22] Caller 45:  
+Oh yeah, yeah. It's not that he was ever gone, really. It's just that yeah, that's just part of it. And then you know another Thing that had passed, you know, crossed my mind was that perhaps it was something that was probably unleashed by the aliens, and then, then of course they'll come down and they'll save us, and then the aliens will be our buddies, and then, you know, like sheep to the slaughter, so were the goats to the chupacabra, as man will be to the aliens, kind of a thing. But then on the alien issue altogether, there again I wouldn't be surprised if they were part of Lucifer's fallen angels. Well,
+
+[02:02:06] Art Bell:  
+That may be.
+
+[02:02:08] Caller 45:  
+You know, because although you know, biblically, God had like. cast a lot of angels into the outer darkness, and cast another bunch of angels and locked them up and chained them. Still, there has to be those few that that might just wander back here because this is all they knew. Because this is, you know, at one time.
+
+[02:02:31] Art Bell:  
+Have you heard of a movie called God's Army?
+
+[02:02:34] Caller 45:  
+No, I haven't,
+
+[02:02:35] Art Bell:  
+Art. It's actually now called The Prophecy. It was originally God's Army.
+
+[02:02:40] Caller 45:  
+Oh, okay,
+
+[02:02:41] Art Bell:  
+Yeah, that's the prophecy with Christopher Walken.
+
+[02:02:43] Caller 45:  
+Yeah, exactly. I saw that.
+
+[02:02:45] Art Bell:  
+Wasn't that some?
+
+[02:02:46] Caller 45:  
+Yes, it was. You know, it's
+
+[02:02:48] Art Bell:  
+Christopher Walken is the most perfect guy for that part. I mean, he was so. He gives me the creeps.
+
+[02:02:57] Caller 45:  
+Yes, he does. But see, that's a sign of a good actor when they when you don't like him or they give you
+
+[02:03:02] Art Bell:  
+Or when he's a natural for the part. No, you're absolutely right. Oh man, he was incredible. You looked at him and you thought, it's just the way he conducted himself. It was perfect. There could not have been a more perfect person for that part. Gave me the heebie-jeebies. First time caller line, you're on the air. Hi.
+
+[02:03:22] Caller 46:  
+Hi. Yeah, I better turn down the stereo.
+
+[02:03:24] Art Bell:  
+Oh, you've got to do that. Yes.
+
+[02:03:25] Caller 46:  
+Yep. Okay. Well, I want to talk about Chupacabra real quick.
+
+[02:03:30] Art Bell:  
+All right.
+
+[02:03:31] Caller 46:  
+Has anyone asked about a noise that it might make or a voice that it might have?
+
+[02:03:35] Art Bell:  
+Well, its most notable noise is.
+
+[02:03:42] Caller 46:  
+Oh, there's a strange noise. Kind of a sucking noise. Okay, I've had a recent experience near my house. I live in the woods in Washington State, and I'm hearing a voice or a noise coming from the woods near my house.
+
+[02:03:57] Art Bell:  
+That's bad.
+
+[02:03:58] Caller 46:  
+Yeah, I'm starting to feel bad.
+
+[02:03:59] Art Bell:  
+That's bad. I wouldn't like that. It's like hearing a noise coming from your basement.
+
+[02:04:03] Caller 46:  
+It's
+
+[02:04:03] Art Bell:  
+Bad. Yeah, very bad.
+
+[02:04:04] Caller 46:  
+The noise that I'm trying to find is.
+
+[02:04:08] Art Bell:  
+Well, I can tell you how to test, sir. What you do is you solicit the assistance of a good-looking woman with large breasts. You put her in something very low-cut and send her into the woods.
+
+[02:04:22] Caller 46:  
+Yeah, I've seen this happen a couple times.
+
+[02:04:25] Art Bell:  
+Oh, it's in all the movies, and then so if she is not attacked, you're safe. If she if she doesn't come back, time to move.
+
+[02:04:31] Caller 46:  
+Yeah, time to move. Right. Do you mind if I get a little serious on you?
+
+[02:04:35] Art Bell:  
+Yeah, sure. Go ahead.
+
+[02:04:37] Caller 46:  
+Okay. I had heard that you had a recording someone had played on the air about Sasquatch noise.
+
+[02:04:43] Art Bell:  
+Oh, I do.
+
+[02:04:44] Caller 46:  
+Okay. This is what I'm trying to get at is that this noise doesn't sound like too many animals I've heard, and I've
+
+[02:04:51] Art Bell:  
+Kind of
+
+[02:04:52] Unknown Speaker 16:  
+Gone
+
+[02:04:52] Caller 46:  
+Through the list.
+
+[02:04:52] Art Bell:  
+Is it really a horrible noise?
+
+[02:04:54] Caller 46:  
+Yeah, it's a really kind of a longing moan
+
+[02:04:57] Art Bell:  
+Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I I stand by my original statement. That's that's how you find out what it is, sir. I I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and. see what happens. Yeah, guess she didn't come back. We'll be right back.
+
+[02:06:11] Art Bell:  
+Art, the best thing to do is just leave the Freemen alone now. At least as far as media coverage goes, because to tell you the truth, I'm very tired of hearing about it. These guys are not any militia; they don't represent true patriots. They're just criminals who advocate criminal behavior, and they don't deserve the coverage they're getting. Jason San Clemente, and a lot of people probably feel that way-that the Freemen are giving the patriot movement a bad name. You know, well that's true. Then there is this, Art K N News Radio, down in L.A. at 210. According to a Sydney News Service report, says they have discovered a lake under the Antarctic. I said a lake. It is about 2.3 to 2.6 miles under the ice, or glacial field. It is about 1,600 feet deep. They think it'll contain microorganisms, millions of them, from millions of years ago. What else might be in there? They're going to drill down to it soon. Forget the moon. This is fascinating. Well, I've got to agree. That is fascinating. Can you imagine drilling down below the Antarctic to a lake that will go down 1,600 feet? What might be down there? Well, something that handles the cold very well and the dark very well, and probably nothing that a gal in a low-cut blouse would want to meet. West of the Rockies, you're on the air. Hello.
+
+[02:07:59] Caller 47:  
+Morning, Art.
+
+[02:08:00] Art Bell:  
+Good morning.
+
+[02:08:01] Caller 47:  
+Dan from Federal Way.
+
+[02:08:03] Art Bell:  
+Hi, Dan.
+
+[02:08:04] Caller 47:  
+Yes, I have a comment about the Freeman situation.
+
+[02:08:09] Art Bell:  
+What is your comment, Dan?
+
+[02:08:10] Caller 47:  
+My comment is that.
+
+[02:08:13] Art Bell:  
+Get close to the phone and make it a good, strong comment, Dan.
+
+[02:08:17] Caller 47:  
+My comment is that we should bring in the military and give them thirty minutes to surrender.
+
+[02:08:25] Art Bell:  
+Yes.
+
+[02:08:25] Caller 47:  
+And if they don't come out,
+
+[02:08:27] Art Bell:  
+Yes,
+
+[02:08:27] Caller 47:  
+Level the place.
+
+[02:08:28] Art Bell:  
+Level it, huh?
+
+[02:08:30] Caller 47:  
+Because, in my opinion, they're just terrorists.
+
+[02:08:33] Art Bell:  
+All right. Well, thanks. I, I, that plays right into the hands. See, all we need is a bunch of tanks to show up and military and flatten the places. He said, and that is going to be the beginning of a civil war, and that's exactly what they're concerned with, and I don't blame them. What to do? Oh, what to do with the freedmen? It's got to be handled, and soon, or the wrong message is going to go out to those who would copy what the freemen are doing, but it can't be a military kind of assault, or it's just going to feed the people that are ready to start, you know what, anyway. So I'm glad I'm not the person making that decision. East of the Rockies, you're on the air. Good morning.
+
+[02:09:20] Caller 48:  
+Good morning, Ark. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the freeman problem. Just a second, we turn the radio down.
+
+[02:09:36] Art Bell:  
+See, even God doesn't turn down his radio.
+
+[02:09:39] Caller 48:  
+[passage omitted]
+
+[02:09:52] Art Bell:  
+Well, it's kind of ungodlike.
+
+[02:09:55] Caller 49:  
+No,
+
+[02:09:56] Caller 48:  
+It'll work.
+
+[02:09:57] Art Bell:  
+Well, I just somehow I don't think of God as concocting a plan like that. Do you? Beehives, torture-that sort of thing. Not exactly godlike. I'm disappointed. Plus, the voice was all wrong. God had never sound like that. God had sound more like Ross Mitchell. Everybody knows that. Wildcard line, you're on the air. Hello.
+
+[02:10:22] Caller 50:  
+KQM, Southern California.
+
+[02:10:23] Art Bell:  
+Well. You
+
+[02:10:24] Caller 50:  
+Think God would have his radio off already?
+
+[02:10:27] Art Bell:  
+You certainly
+
+[02:10:28] Caller 50:  
+Would. Okay, this is what you do for the Freemen. Everybody leaves, and you send a message over to them saying that the New World Order government has landed in Billings, and they are needed to support their country. And then they'll all run over
+
+[02:10:43] Art Bell:  
+There.
+
+[02:10:44] Caller 50:  
+How's that?
+
+[02:10:44] Art Bell:  
+That's
+
+[02:10:46] Caller 50:  
+Bad,
+
+[02:10:47] Art Bell:  
+Huh? Oh, you just feed what they think, anyway.
+
+[02:10:49] Caller 50:  
+Well, yeah. I mean, God, there's some. Well, they'd come running out.
+
+[02:10:54] Art Bell:  
+Why don't we just send in Janet Reno in a low-cut blouse?
+
+[02:10:58] Caller 50:  
+Yeah, boy, she. Or I was thinking, like, maybe we should like rain hundred-dollar bills down in the front yard.
+
+[02:11:03] Art Bell:  
+Yeah, the new hundreds. Yeah,
+
+[02:11:04] Caller 51:  
+They'd
+
+[02:11:05] Caller 50:  
+All be running out to
+
+[02:11:06] Art Bell:  
+Get them. They'd run out to collect the hundreds, right?
+
+[02:11:11] Caller 50:  
+Uh huh.
+
+[02:11:13] Caller 50:  
+Hey, you know what?
+
+[02:11:13] Art Bell:  
+What?
+
+[02:11:14] Caller 50:  
+Here, I was thinking.
+
+[02:11:15] Art Bell:  
+What?
+
+[02:11:16] Caller 50:  
+You know your box of parts.
+
+[02:11:18] Art Bell:  
+Ah, yes.
+
+[02:11:19] Caller 51:  
+I just remembered that if you wrote it down, that I made I made a prediction in January, that that was after the Alien film came out, you know, and I didn't think I wasn't too impressed. Yeah. I
+
+[02:11:30] Caller 50:  
+Said that somebody would have a box in their house that would and it would be full of Roswell evidence and it would be the real smoking gun.
+
+[02:11:38] Art Bell:  
+Well, did you make that prediction during our official prediction period or was that after? I
+
+[02:11:43] Caller 50:  
+Think I did. I can't remember.
+
+[02:11:44] Art Bell:  
+Well, I've got it all sealed in the vault. Are
+
+[02:11:47] Caller 50:  
+You sure you wrote it down?
+
+[02:11:48] Art Bell:  
+No, I'm not sure. If you made it during the official time, I wrote it down. If you made it after that, then then it was already sealed. It's too late.
+
+[02:11:56] Caller 50:  
+Hey, I'm gonna tell you one more thing.
+
+[02:11:58] Art Bell:  
+What?
+
+[02:11:58] Caller 50:  
+My little girl got a new guinea pig.
+
+[02:12:01] Art Bell:  
+I beg your pardon.
+
+[02:12:01] Caller 50:  
+My little girl got a new guinea pig.
+
+[02:12:03] Art Bell:  
+Yes.
+
+[02:12:04] Caller 50:  
+She named it Hillary Clinton, and she's serious too.
+
+[02:12:07] Art Bell:  
+Really?
+
+[02:12:08] Caller 50:  
+She loves the Clintons.
+
+[02:12:10] Art Bell:  
+She does.
+
+[02:12:11] Caller 50:  
+Yes. So secretly, I go in my bedroom and laugh. She named her guinea pig Hillary Clinton.
+
+[02:12:19] Art Bell:  
+I understand.
+
+[02:12:20] Caller 50:  
+All
+
+[02:12:20] Art Bell:  
+Right, my dear. Thank you.
+
+[02:12:21] Caller 50:  
+Good night, Buddha belly.
+
+[02:12:23] Art Bell:  
+Yeah, Buddha belly. Some some very impertinent person on one of the chat rooms on AOL the other day asked my wife if I have a bulging belly. Well, I've got a little belly here. And when I was in Bangkok, the young ladies liked to rub my belly, and they said it was good luck. And so, as much as possible, I spread spread luck around. West of the Rockies, you're on the air. Hello.
+
+[02:12:58] Caller 52:  
+Yes. Hi. I'm Carla from Oklahoma City.
+
+[02:13:01] Art Bell:  
+You're you're who?
+
+[02:13:02] Caller 52:  
+Carla.
+
+[02:13:03] Art Bell:  
+Carla. All right.
+
+[02:13:04] Caller 52:  
+Yes. I had a comment for that Charlie guy that called from California a while ago.
+
+[02:13:08] Art Bell:  
+Yes.
+
+[02:13:09] Caller 52:  
+And he was talking about how cowardly Dole was. Well, let's just remind him who the veteran is and who who the draft dodger is. Number one. And you were talking art.
+
+[02:13:22] Art Bell:  
+My favorite line of the night was he called and said Clinton fell on a sword. I said, Well, if he did, then he didn't impale.
+
+[02:13:29] Caller 52:  
+Very good, Art. Very good. Also, you were talking about the parent. Everybody's paranoid about the federal government, and you know
+
+[02:13:38] Art Bell:  
+They
+
+[02:13:39] Caller 52:  
+Are. I mean, well, yeah, they are. But look at, they've just recently admitted about the radiation experiments they did.
+
+[02:13:45] Art Bell:  
+Yes.
+
+[02:13:46] Caller 52:  
+Okay, and and also about there's a disease that the veterans have that have come over from Desert Storm that have come home that are bringing it to their families.
+
+[02:13:56] Art Bell:  
+Yes.
+
+[02:13:56] Caller 52:  
+And to their children.
+
+[02:13:57] Art Bell:  
+Yes.
+
+[02:13:58] Caller 52:  
+And all the things of being from Oklahoma City and the bombing. Some of the stories were that the FBI and ATF and there was one man on that top floor in the building, and the whole seventh floor was cleared out before the bomb went off. and the American people are paranoid. Yes, but there are there are many reasons and evidence of. Oh
+
+[02:14:23] Art Bell:  
+Look, look, yeah. Nobody, thank you. Nobody is saying that we should take our eyes off the federal government. I'd be the last one to say that. We have to keep our eyes on them. It's our job, and not all they have done is correct by a long shot. But it can go too far. The paranoia can easily, and in fact, is and has gone too far, and it's overdone. Not everybody has their phone tapped. Not everybody has to fear the federal agents coming to their door. Not everybody has to fear saying the wrong thing on a talk show and having the guys in the suits show up. It doesn't work that way. And that's what that caller was saying. He was just gone way too far. Now, does our government mix itself up in things it ought not be mixed up in? Carry sting operations too far? Even at times itself do things that are not legal?
+
+[02:15:25] Unknown Speaker 1:  
+Yeah,
+
+[02:15:26] Art Bell:  
+They do. But by and large, the average citizen does not, on a daily basis, have to sit and tremble at the prospect of the guys in suits descending on them to do them harm. It is the great exception, not the rule. And to listen to some people, it is the rule. You can't speak up. You can't say anything, and the feds are going to get you. Well, no, they're not. No, they're not. And this talk show proves it night after night after night. Wildcard line, you're on the air.
+
+[02:16:19] Caller 53:  
+Ah, good morning.
+
+[02:16:20] Art Bell:  
+Good morning.
+
+[02:16:21] Caller 53:  
+Yeah, this is Mike from Glendale, California, on seven ninety. K
+
+[02:16:24] Art Bell:  
+A B C.
+
+[02:16:26] Caller 53:  
+Yeah, I would if I were to talk to the Freeman, I'd say. say Freeman, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at five to ten years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
+
+[02:16:56] Art Bell:  
+Yeah. Thanks, y'all. You know, I I generally agree with that. It's time to come out. You know what? Let's think about it for a second. Your case will be watched and followed by the patriot community. They will see to it you are not railroaded. You'll get a fair trial. Stay in there. You're risking your women, your children, your life, the possibility of a civil war. Is that what you want? I can't believe that. I don't believe that. It's gone long enough. Don't make the government do what it inevitably is going to have to do with the attendant risks to life, yours, theirs, and frankly, ours. East of the Rockies, you're on the air. Hi.
+
+[02:18:01] Caller 54:  
+Good morning, Mister Bell.
+
+[02:18:02] Art Bell:  
+Good morning to you. Where are you?
+
+[02:18:03] Caller 54:  
+Chris in Nashville.
+
+[02:18:04] Art Bell:  
+Yes, sir.
+
+[02:18:05] Caller 54:  
+Listen on WWTN.
+
+[02:18:07] Art Bell:  
+Boy, it's a monster.
+
+[02:18:08] Caller 54:  
+Yeah, it is. I got an idea for the Freeman.
+
+[02:18:11] Art Bell:  
+All right.
+
+[02:18:12] Caller 54:  
+If you remember back when they did all the major dam projects, they would bring concrete to it in these big buckets by helicopter.
+
+[02:18:21] Art Bell:  
+Oh, yes.
+
+[02:18:21] Caller 54:  
+Why don't we just bury him? Pull a Khrushchev on him. Just bury him.
+
+[02:18:26] Art Bell:  
+That would
+
+[02:18:26] Caller 54:  
+[passage omitted]
+
+[02:18:30] Art Bell:  
+You mean kind of like the reactor in Russia?
+
+[02:18:32] Caller 54:  
+Yeah, pull a Chernobyl burial on it.
+
+[02:18:36] Art Bell:  
+That's oh well, that that's kind of like the old Alfred Hitchcock things where they would brick people in alive.
+
+[02:18:44] Caller 54:  
+No, a of the Amintella Tadello or whatever it is, like old horror story.
+
+[02:18:49] Art Bell:  
+Pretty cruel, actually. It's great to see them.
+
+[02:18:53] Caller 55:  
+Well,
+
+[02:18:53] Caller 54:  
+[passage omitted]
+
+[02:19:03] Art Bell:  
+Will. Entombed in concrete. God, you guys are cruel.
+
+[02:19:08] Caller 54:  
+[passage omitted]
+
+[02:19:22] Art Bell:  
+Don't you think a fuel-air explosion would would upset the patriot community?
+
+[02:19:31] Caller 54:  
+[passage omitted]
+
+[02:19:39] Art Bell:  
+All right,
+
+[02:19:39] Caller 54:  
+Government can say anything they wanted.
+
+[02:19:41] Art Bell:  
+All right, sir. You should be immediately employed by Janet Reno.
+
+[02:19:46] Caller 54:  
+No, I don't think so. I don't really care for that witch.
+
+[02:19:48] Art Bell:  
+All right. Well, thank you for the call. But I mean, really, buckets of concrete until they are entombed, like the reactor at Chernobyl. Sheesh. Fuel air bomb. I mean, really, you make Janet Reno look mild. Listen, they they violated the law, but let's let's keep our heads here, tombed like Chernobyl. West of the Rockies, you're on the air. Hello.
+
+[02:20:23] Caller 56:  
+Hi, Art. This is Sally, Concord, California, KSFO.
+
+[02:20:28] Art Bell:  
+Yes.
+
+[02:20:28] Caller 56:  
+Listen, some of your callers have been kind of harsh about the treatment of the Freeman. I would recommend.
+
+[02:20:35] Art Bell:  
+What do you think of the concrete thing?
+
+[02:20:36] Caller 56:  
+Please, I mean, you know, it's reached the point where these people are going to die.
+
+[02:20:43] Art Bell:  
+It's got to end.
+
+[02:20:45] Caller 56:  
+So my suggestion is this: I don't agree with the Freeman, and I and I don't think it matters whether people agree or disagree. I think if they could try to reach the Freeman on a sort of human human basis and just say, " Look, you're a human being. Why don't you save your own life? Walk out, you know, just walk out.
+
+[02:21:03] Art Bell:  
+Well, they have tried that, and they offered to drop state charges. They offered all kinds of things, and even Bo Grites went in, talked to him. Bo came out and said, " These people are not going to give up. These
+
+[02:21:15] Art Bell:  
+People are going. It's going to end badly. A lot of their psychology is similar to that at Waco. You know, the Armageddon thing.
+
+[02:21:22] Caller 56:  
+I understand that, but you know, sometimes people do change under stressful conditions like they're existing under. And what I'm suggesting is that, like people call your program, suggesting that they come out to save their lives instead of these rather, you know, juvenile comments, which I agree are frequently funny, but really, this is a, this is really a tough issue.
+
+[02:21:46] Art Bell:  
+It's actually very serious, and if it's handled the wrong way, it could actually start a civil war in America. If it's handled the wrong way, it could get a lot of good people killed. Yeah, it's a really serious issue, and and they really need to think about coming out peacefully.
+
+[02:22:02] Caller 56:  
+Can I ask you a couple of quick questions on other subjects?
+
+[02:22:05] Art Bell:  
+Sure.
+
+[02:22:06] Caller 56:  
+A little lighter. Did you actually quit smoking using nicotine patches?
+
+[02:22:10] Art Bell:  
+No. Well, for brief periods. Actually, for a week, better than a week, I did. And the patches work, but you know what the problem is?
+
+[02:22:20] Caller 56:  
+Ah, what?
+
+[02:22:21] Art Bell:  
+When you take them off.
+
+[02:22:22] Caller 56:  
+Mm-hmm.
+
+[02:22:22] Art Bell:  
+Then you want a cigarette.
+
+[02:22:23] Caller 56:  
+Okay. Well, I was looking to you as my role model. I thought if you could do it, I could do it. Okay. I had to work Sunday night. I didn't catch Dreamland. Let me guess, was the Roswell analysis trash?
+
+[02:22:37] Art Bell:  
+No. No.
+
+[02:22:38] Caller 56:  
+No,
+
+[02:22:39] Art Bell:  
+I replayed the analysis two nights ago.
+
+[02:22:42] Caller 57:  
+God,
+
+[02:22:42] Caller 56:  
+I see here
+
+[02:22:44] Art Bell:  
+On this program.
+
+[02:22:45] Caller 56:  
+KSFO doesn't carry you until midnight.
+
+[02:22:47] Art Bell:  
+That's when I did it. You weren't listening. Now,
+
+[02:22:50] Caller 56:  
+Please
+
+[02:22:50] Art Bell:  
+Tell me. Actually, actually, I did it at one in the morning.
+
+[02:22:53] Caller 57:  
+Please tell me. I'm
+
+[02:22:54] Caller 56:  
+Burning the candle at both ends.
+
+[02:22:56] Art Bell:  
+Uh huh. Well, what you keep me awake
+
+[02:22:58] Caller 56:  
+At night, it's your fault.
+
+[02:22:59] Art Bell:  
+They absolutely have verified my materials being extraterrestrial.
+
+[02:23:03] Caller 56:  
+Are you serious?
+
+[02:23:04] Art Bell:  
+No.
+
+[02:23:05] Caller 56:  
+Okay.
+
+[02:23:06] Art Bell:  
+No, it's aluminum, and it's pure extract aluminum.
+
+[02:23:10] Caller 56:  
+Really.
+
+[02:23:10] Art Bell:  
+And it has embedded in it some of the pieces. in essence is sand, glass, sand, and there are striations as though it did impact something, and so it's going to. We'll have a written report sometime late this week, and it's going to metallurgy, so they're they're going to do that. So it's a very interesting report, actually. It doesn't rule in or out anything yet.
+
+[02:23:42] Caller 56:  
+Okay, well, that that that's the only one that really had me interested. By the way, I did catch your program last night. It it did keep me awake. It was excellent. I mean, I really cannot believe how good the level of discourse between those two men.
+
+[02:23:59] Art Bell:  
+It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with a billion watts ultimately, to to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
+
+[02:26:01] Art Bell:  
+The real Art Bell. Gee whiz! In the Grassy Knoll chat room, there's an impostor Art Bell, and somebody sent me a fax, and I logged in. Sure enough, it's an impostor. There's only one way you can know for sure. It'll be Art with a space and then Bell. That's me. The other guy is putting you people on imposters. People with little minds. West of the Rockies, you're on the air.
+
+[02:26:30] Caller 58:  
+Yeah. Good morning, Art. This is Dave, Jim, and Washington.
+
+[02:26:34] Art Bell:  
+How you doing?
+
+[02:26:34] Caller 58:  
+Not too bad. I just wanted to make two comments. One was on the smoking for the lady that just was talking about that. I found a real interesting way to do that, and that is quitting smoking. Half of it is psychological. You know, you might you get over the withdrawals from the nicotine after like you know three days or so. What I found was is that if I leave the cigarettes in the house, and I actually I would I smoke one, but I would only inhale it. I wouldn't inhale it. I would put it into my mouth, take a deep breath through my nose, and just blow it out of my mouth. And I found that by keeping it around the house and doing that when I really had to have one, it it took all the withdrawals away from me. To where after three weeks I was able to quit.
+
+[02:27:26] Art Bell:  
+Well, I I wish I wish I wish I wish I could do it.
+
+[02:27:30] Caller 58:  
+It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. the The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
+
+[02:28:05] Art Bell:  
+Ah, yeah, it smells great. Yeah,
+
+[02:28:08] Caller 58:  
+The other thing is the the chupacabra. I was wondering about this. You know, you know the movie Aliens, right?
+
+[02:28:15] Art Bell:  
+Yes.
+
+[02:28:15] Caller 58:  
+Virginia Weaver. Okay. Now, what if these things they're like walking syringes? Okay. Basically, if they got a mouth, they've also got to have a digestive system. So they must be having like some kind of a bladder to hold all this blood they're sucking up,
+
+[02:28:30] Art Bell:  
+Yeah.
+
+[02:28:31] Caller 58:  
+Okay, what if they're like bees, almost, and they're taking it back to the to the queen, whatever it is. Okay, and if somebody wanted to find where, you know, and be able to trap one of these, maybe if they got together with somebody that was, you know, dealt with like insects, where they're dealt with a queen and they they kind of plot out where these things are and where they're going. Maybe they can find a general area where they're taking all this blood back to something.
+
+[02:29:04] Art Bell:  
+Yeah, strange. This whole thing is weird and getting weirder by the day. It just, to me, it figures along with everything else, imposters on AOL, in chat rooms, people trying to assume my identity, and now this. Along with everything else weird that's going on today, strange. Wildcard line, you're on the air. Hello.
+
+[02:29:34] Caller 59:  
+Hi, Artis Elizabeth.
+
+[02:29:35] Art Bell:  
+Hello, Elizabeth.
+
+[02:29:38] Caller 59:  
+Well, I don't know what is weirder, goat suckers or Citizen Dole.
+
+[02:29:44] Art Bell:  
+Citizen Dole. It's a very wise move on his part, Elizabeth. Well,
+
+[02:29:49] Caller 59:  
+What has he got? Like 72 years worth of voting record hung around his neck, or something?
+
+[02:29:54] Art Bell:  
+Yeah, something like that. Not quite really that much as an adult voter, but. That
+
+[02:29:59] Caller 59:  
+Guy's got tread marks on him, but anyway, you know, an earlier caller was talking about the demonic imagery of the chupacabra. Mm-hmm. Yeah, and you remember my call on the cattle mutilators and kosher, kosher animal ritual sacrifice.
+
+[02:30:14] Art Bell:  
+Yes.
+
+[02:30:15] Caller 59:  
+Well, maybe we're thinking, maybe we're looking at Christians from the distant future. I mean, think about it. Maybe these are Christians who are coming back to, you know, take a little unholy communion on the hoof or something.
+
+[02:30:32] Art Bell:  
+Well, I look. It's as good a guess as any. Well,
+
+[02:30:35] Caller 59:  
+Why should why should we assume that Christianity ends? You know, we always assume that high tech, advanced cultures will somehow be highly evolved philosophically. You know, that they will have some highly evolved spiritual religion, but why should we assume that we're technically advanced and we are just a teeny bit away from, you know, animal and human sacrifice ourselves in our religion?
+
+[02:30:59] Art Bell:  
+It could be, Elizabeth. I don't know. I'd rather talk about Bob Dole because I think the tread marks that are going to be produced are going to be all over Bill Clinton's middle.
+
+[02:31:08] Caller 59:  
+Well, I I would like this to be my last call on the Chupacabra because I'm getting kind of tired of the subject. But I'll switch if you really want to talk about Dole.
+
+[02:31:16] Art Bell:  
+Well, I think he's made a brilliant move, Elizabeth, and and you're kind of taking a Charlie approach to it here.
+
+[02:31:22] Caller 59:  
+I I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
+
+[02:32:09] Art Bell:  
+Oh well, with regard to foreign policy decisions and use of the military, Elizabeth, There's not even a contest.
+
+[02:32:16] Caller 59:  
+Why? Why are you saying that?
+
+[02:32:18] Art Bell:  
+Well, because Dole has been in war. Dole knows what war is. Clinton doesn't have the faintest idea.
+
+[02:32:25] Caller 59:  
+Well, I'll take an historian any day.
+
+[02:32:27] Art Bell:  
+Sure.
+
+[02:32:28] Caller 59:  
+I mean, in a world like this, you have to have the big, the deep picture, the broad picture, and I think in that sense.
+
+[02:32:34] Art Bell:  
+But, but, Elizabeth, that's like saying if you were going to build a house, you'd rather have somebody who has never put a nail into a board, but thought about it a lot, come and build your house, instead of a carpenter who's been doing all his life.
+
+[02:32:49] Caller 59:  
+Well, when someone's making geopolitical decisions that affect our very being, our safety, I would rather have someone who has the depth of an historian, who has a classically trained intellect to make those decisions? And on top of that, you have to realize that Clinton has superb military advisers around him. I don't think he's made any mistakes.
+
+[02:33:11] Art Bell:  
+All right. Thank you. Well, to a degree, you are correct. He has not yet made any arguable gigantic mistakes. Yeah, trouble in Somalia. Handled Haiti, got away with that one pretty well. Handled Korea, and at best put that off. So that much is true. But I'll tell you something. If it ever comes down to a really serious life and death decision, I would much, much, much rather have Bob Dole in office than I would Bill Clinton, and I still say to this day, if a really serious decision has ever required life and death for this country, God help our souls if Bill Clinton is the one making it. So that they might know, I just put a message in the chat room on AOL saying AOL is going to have to act to prevent what's going on in there right now, or I will not be back. So if you want to know who's who, That's me. West of the Rockies, you're on the air.
+
+[02:34:33] Caller 60:  
+Yes, this is James from Colorado. Hello, James. Hey, I got a couple of theme songs for you for the La Cupra Chabra. One of them, you know, the song I can't wait a
+
+[02:34:42] Art Bell:  
+Minute. Wait a minute, stop.
+
+[02:34:44] Caller 60:  
+The
+
+[02:34:44] Art Bell:  
+Name of this animal is Chupa Cabra.
+
+[02:34:48] Caller 60:  
+Chupa Cabra.
+
+[02:34:49] Art Bell:  
+Chupa Cabra. If I can do anything, I'm going to get people to pronounce it correctly.
+
+[02:34:53] Unknown Speaker 17:  
+Okay.
+
+[02:34:53] Caller 60:  
+All
+
+[02:34:53] Art Bell:  
+Right, go ahead.
+
+[02:34:54] Caller 60:  
+Okay. Well, you know that song that goes Uga Chaga. We'll change the words to you know Cupra Chabra. Or the one that goes La Cucaracha. La Cucaracha. Change that one to La Cupra Chabra. And another thing is, I haven't heard that Gabriel Horn. Will you please, please play it tonight before you go off the air? You haven't
+
+[02:35:14] Art Bell:  
+Heard my Gabriel's horn?
+
+[02:35:16] Caller 60:  
+Well, it's been so long, I've forgotten.
+
+[02:35:17] Art Bell:  
+Really?
+
+[02:35:18] Caller 60:  
+Okay.
+
+[02:35:18] Art Bell:  
+It has been a few days. Do Do you think the horn should be played? I mean, are we really that close to?
+
+[02:35:25] Caller 60:  
+Yep, I think so.
+
+[02:35:26] Art Bell:  
+You think so?
+
+[02:35:27] Caller 60:  
+Yep.
+
+[02:35:27] Art Bell:  
+How's that?
+
+[02:35:37] Caller 60:  
+Very, very good. Thanks, Art.
+
+[02:35:38] Art Bell:  
+All right. You're welcome. See you later. Wildcard line, you're on the air.
+
+[02:35:42] Caller 61:  
+Yeah, Art, coming from Anchorage.
+
+[02:35:44] Art Bell:  
+Yes, sir.
+
+[02:35:46] Caller 61:  
+Yeah, you know these people who want to go out and hunt this chupacabra, or or wanting to protect themselves from it, and they think they can go out there and blast them away with their high-powered rifle, or shoot them with pepper spray. It's just going to piss them off. What they need is chupacabra repellent.
+
+[02:36:11] Art Bell:  
+Which is what?
+
+[02:36:13] Caller 61:  
+Well, it's the truth. They can't exist around that.
+
+[02:36:18] Art Bell:  
+They can't exist around the truth.
+
+[02:36:20] Caller 61:  
+No. Do
+
+[02:36:21] Art Bell:  
+You think they only attack goats that tell lies?
+
+[02:36:26] Caller 61:  
+I think chupacabras are running around in people's tightly twisted minds.
+
+[02:36:31] Art Bell:  
+How how is something so cerebral able to put holes in necks and suck blood from so many hundreds of animals? Just curious.
+
+[02:36:39] Caller 61:  
+Well, I think that what people are using this chupacabra, this one world order thing.
+
+[02:36:45] Art Bell:  
+One world order. Now wait a minute. Now you're off into the one world order. How do you possibly get off into the one world order, sir? It's a chupacabra bloodsucker, not one world order.
+
+[02:36:55] Caller 61:  
+That's a part of it. It's one of their one of the weapons. It's their psychological warfare against the people.
+
+[02:37:00] Art Bell:  
+Really?
+
+[02:37:01] Caller 61:  
+Sure it is.
+
+[02:37:02] Unknown Speaker 18:  
+Huh.
+
+[02:37:02] Caller 61:  
+It's just way of scaring people. Way of way of controlling people. The chupacabras are coming. You know. What they need. What you need is a little little chupacabra repellent. That'll keep them away.
+
+[02:37:15] Art Bell:  
+Well, all right, sir. Why don't you start us out here?
+
+[02:37:18] Caller 61:  
+Start it out. Yeah. Well.
+
+[02:37:21] Art Bell:  
+Spew a little. In other words, spew a little chupacabra repellent. Probably.
+
+[02:37:27] Unknown Speaker 18:  
+See,
+
+[02:37:27] Art Bell:  
+The reason you can't hear me is because you're not. you're talking all the time.
+
+[02:37:31] Caller 61:  
+Okay.
+
+[02:37:32] Art Bell:  
+What I said is, why don't you start now and spew a little chupacabra repellent? In other words, tell the truth.
+
+[02:37:40] Caller 61:  
+Well, the truth is that people believe anything, but you got to look a little deeper. And and when you when you consider they haven't even trapped one, it's pretty hard to get all excited about them. Just like those Bigfoots, they haven't even got a femur bone on it.
+
+[02:37:57] Art Bell:  
+Well, Bigfoot hasn't been killing a bunch of things.
+
+[02:38:00] Caller 61:  
+Yeah, but they sure got the sound, don't they?
+
+[02:38:04] Art Bell:  
+Oh, the sound. Oh, I've got. No, I've got the sound.
+
+[02:38:06] Caller 61:  
+Yeah, you've got the sound.
+
+[02:38:07] Art Bell:  
+But they
+
+[02:38:08] Caller 61:  
+Haven't even found a femur bone yet.
+
+[02:38:10] Art Bell:  
+Ah, well, that's that's right. They haven't. But in the case of chupacabra, they have all these dead animals. Now, what do you think is killing them? I mean, is it lies that that are killing them, or what? So, this guy imagines probably that David Rockefeller and the Rockefellers in general, and probably the the various commissions and the Federal Reserve and all that, is responsible for the chupacabra and everything else. West of the Rockies, you're on the air. Hello.
+
+[02:38:47] Caller 62:  
+Yes, pleased to get through. I love your show.
+
+[02:38:50] Art Bell:  
+Thank you.
+
+[02:38:52] Caller 62:  
+I think I have the perfect answer for this Freeman situation.
+
+[02:38:55] Art Bell:  
+Is.
+
+[02:38:57] Caller 62:  
+And that is, sometimes things are much simpler than we realize. If we were to design the perfect jail for these people, it would be a jail where they would do their own laundry, cook their own food, and guard themselves with their own guns. So, I recommend that we simply tell them that if they come out of there, we'll really throw the book at them. But aside from that, if they'll stay in there for five years, we'll call it a wash.
+
+[02:39:24] Art Bell:  
+Well, the problem with that is then they have received a different brand of justice than everybody else, and so when anybody else gets upset, they too will hold off the authorities with guns and threats and avoid being sentenced.
+
+[02:39:39] Caller 62:  
+Well, consider this: we might get lucky. Maybe all these crazy groups will do that, and and we'll lock them in for five or six years. Themselves in for five or six years, and we won't have to worry about them.
+
+[02:39:50] Art Bell:  
+Gee, wouldn't that be lucky? So everybody then would know they can go out and break the law, write hot checks, and the worst that's going to happen is they're going to, in effect, suffer house arrest, have to stay in their house. I don't, I don't think that's a proper solution. Look, whatever it is that we end up doing with regard to the Freeman, they have got to be brought to justice. That's the name of that tune. To the same justice that you would face, and or I would face if I broke the law. The court system presently in existence. Now, if they want to bring their common law arguments, their arguments in general, into a regular courtroom, let them do it. But they've got to be brought to that, and any other solution is going to be a detriment to all of society. East of the Rockies, you're on the air.
+
+[02:40:38] Caller 63:  
+Hi, Art. Charles from St. Louis.
+
+[02:40:40] Art Bell:  
+Yes, sir.
+
+[02:40:41] Unknown Speaker 19:  
+About the chupacabra. Yep. Is it ed? Do you think it would be edible? What is? I
+
+[02:40:47] Art Bell:  
+Think it'd be tough. Probably tough meat, you know. Think
+
+[02:40:52] Unknown Speaker 19:  
+It'd be tough, huh?
+
+[02:40:53] Art Bell:  
+Like stringy steak.
+
+[02:40:55] Unknown Speaker 19:  
+How about how about if we can make some shoes out of?
+
+[02:40:59] Art Bell:  
+Now you're talking chupacabra shoes. Now there you'd have something.
+
+[02:41:03] Unknown Speaker 19:  
+Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to to move from place to place like it's moving and avoid the, avoid the.
+
+[02:41:18] Art Bell:  
+Well, if it look, if it can move with the ease they say it can move and the speed, fifty, sixty miles an hour or faster, and it can fly, then it's understandable that it has not yet been caught by anybody.
+
+[02:41:32] Unknown Speaker 19:  
+Yeah, and it can avoid the public.
+
+[02:41:34] Art Bell:  
+Yeah. Anyway, they're laying traps for it all over the place down in Mexico, so we may soon have an example of one, or they may catch one, or they may find something else that is doing this. I know of no animal. Do you that, in effect, is a vampire? There are vampire bats, but there are not vampires that literally suck all the blood from their victims that I'm aware of. Anyway, first-time caller line, you're on the air.
+
+[02:42:02] Caller 64:  
+Hello, Art. How you doing?
+
+[02:42:03] Art Bell:  
+I'm okay.
+
+[02:42:04] Unknown Speaker 20:  
+This
+
+[02:42:04] Caller 64:  
+Is Lou in Hayward.
+
+[02:42:05] Art Bell:  
+Hey, Lou.
+
+[02:42:06] Caller 64:  
+Yeah, I heard on a newscast today that that the Hayward Fault is showing a lot of shadowing, which is a
+
+[02:42:11] Art Bell:  
+They they they say that the they say the Hayward Fault, sir, has gone from slipping very slowly to literally, their words, lunging. So the Hayward Fault may be about to let go.
+
+[02:42:26] Caller 64:  
+Well, that sounds crazy. Yeah, we're sitting to wait for the earthquake now. I one thing to say about Bob Dole.
+
+[02:42:33] Art Bell:  
+Yes.
+
+[02:42:33] Caller 64:  
+And that is that I read read in the paper that that Bob Dole has taken on the the campaign advisors of Ronald Reagan, stuff like that, and that would explain his his sudden, you know, I guess you say charisma that he's come across in the best.
+
+[02:42:47] Art Bell:  
+Well, you don't, you don't, you don't make an omelet without breaking eggs, and now he's begun to break some eggs. We'll see if he follows up, but this is a good move, brilliant.
+
+[02:42:58] Caller 64:  
+Yeah, definitely.
+
+[02:42:59] Art Bell:  
+All right, thanks for the call, and and you can tell it scares liberals. It really does. The tone of Charlie's call, even Elizabeth's well modulated tone, seemed a little stressed tonight. West of the Rockies, you're on the air.
+
+[02:43:12] Caller 65:  
+Hi, Art. Hello. you know something? You're going to think I'm crazy, but I'm still not convinced that the Freemans have done anything wrong.
+
+[02:43:22] Art Bell:  
+Well, you know the best way to test that is in a courtroom. Yeah.
+
+[02:43:27] Caller 65:  
+Yeah. I've I've been watching the news and the talk shows and stuff, and I heard little bits of what they believe in.
+
+[02:43:34] Art Bell:  
+Yes.
+
+[02:43:35] Caller 65:  
+And then I went and got a hold of the Declaration of Independence and the Constitution and a constitutional law,
+
+[02:43:43] Art Bell:  
+And
+
+[02:43:43] Caller 65:  
+I looked up their beliefs, and I still haven't found anything that they've actually done wrong.
+
+[02:43:50] Art Bell:  
+Well,
+
+[02:43:51] Caller 65:  
+What
+
+[02:43:51] Art Bell:  
+What about writing hot checks now?
+
+[02:43:54] Caller 65:  
+They they set up their own bank. Oh. And then they.
+
+[02:44:01] Art Bell:  
+Well, in other words, in other words, look. If I set up my own bank, all right, and I I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, " There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
+
+[02:44:28] Unknown Speaker 21:  
+Yeah,
+
+[02:44:28] Caller 65:  
+I'm not saying that they did do something wrong. I'm not saying that they didn't do something.
+
+[02:44:35] Art Bell:  
+No, I'm just saying, would you would you feel cheated if that happened?
+
+[02:44:38] Caller 65:  
+Probably. Uh huh. But you know, I've been studying the Declaration of Independence.
+
+[02:44:44] Art Bell:  
+Well, that's
+
+[02:44:45] Art Bell:  
+Good, sir. You should continue to do that and also read our laws. Listen, the program is over, so you you get the honors. All right. You know how to do it. Say. Do you know? Do know how to do it?
+
+[02:45:01] Unknown Speaker 22:  
+Yeah.
+
+[02:45:02] Art Bell:  
+Say good night, America.
+
+[02:45:04] Caller 65:  
+Good night, America.
+
+[02:45:05] Art Bell:  
+And keep reading from the high desert. Good night, America.
