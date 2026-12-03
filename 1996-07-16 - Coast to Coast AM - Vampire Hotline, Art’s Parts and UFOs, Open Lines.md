@@ -1771,19 +1771,37 @@ I'm very
 Ill.
 
 [01:54:19] Art Bell:  
-All right, very well. I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, " Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it it it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning. Art. Yes. This is Mike from
+All right, very well. I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, " Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it it it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
 
-[01:55:09] Caller 20:  
-Indiana. Hello, Mike. Just want to tell you we love your show here.
+[01:55:07] Caller 20 (Mike):  
+Art?
+
+[01:55:07] Art Bell:  
+Yes.
+
+[01:55:08] Caller 20 (Mike):  
+This is Mike from Indiana.
+
+[01:55:09] Art Bell:  
+Hello, Mike.
+
+[01:55:10] Caller 20 (Mike):  
+Just want to tell you we love your show here.
 
 [01:55:11] Art Bell:  
 Ah, thank you.
 
-[01:55:13] Caller 20:  
+[01:55:13] Caller 20 (Mike):  
 And I know what that is in Nashville. It's not an alien.
 
 [01:55:15] Art Bell:  
-What is it? The chupacabra. I well, obviously, we all were thinking that two marks on the dogs on the dog, right? Yes. What he said. So it could have been. Boy, I wonder if the chupa's in Nashville. It could be. moving further north and east. And east, yeah. We will stand by for more reports from Nashville, but it doesn't sound good. Yeah. Alrighty. All right. You take care. Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
+What is it?
+
+[01:55:16] Caller 20 (Mike):  
+The chupacabra.
+
+[01:55:17] Art Bell:  
+I well, obviously, we all were thinking that two marks on the dogs on the dog, right? Yes. What he said. So it could have been. Boy, I wonder if the chupa's in Nashville. It could be. moving further north and east. And east, yeah. We will stand by for more reports from Nashville, but it doesn't sound good. Yeah. Alrighty. All right. You take care. Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
 
 [01:56:23] Unknown Speaker 9:  
 Okay, sure. You know this immortality thing. I wrote you a letter or sent you a fax. You were asking about time travel and immortality.
@@ -1933,43 +1951,61 @@ No. No. No. No. The
 Answer is a clear
 
 [02:06:42] Art Bell:  
-No. You would not want that to be common knowledge. Thank you, but I'll tell you something. There are people willing to tell a story as long as a forum is given for it. Now I know when we began the the program this morning earlier, a lot of people went. Oh yeah, right. Come on, sure. What a bunch of baloney. And then an hour went by, and fewer people were saying that. Then two hours went by, and people were going, " Oh my god." Well, has it occurred to a lot of you out there that in this country we have, you want to call the chupacabra? We've got a lot of dead animals south of the border, thousands. There are missing children and missing people that nobody can and will account for. There are mutilations going on that some want to attribute to aliens. Well, if not aliens, then what? Vampires? No, you're sure? I'm not. Not at all. Listen carefully to what these people are saying before you dismiss it. So that-that's why we're doing this program this morning. Wildcard line, you're on the air. Hello. Hi, R. Hello. This is Jack in Portland. Yes, Jack. I was thinking maybe you should open a werewolf line some night. Maybe I should, but tonight it's vampires, not werewolves.
+No. You would not want that to be common knowledge. Thank you, but I'll tell you something. There are people willing to tell a story as long as a forum is given for it. Now I know when we began the the program this morning earlier, a lot of people went. Oh yeah, right. Come on, sure. What a bunch of baloney. And then an hour went by, and fewer people were saying that. Then two hours went by, and people were going, " Oh my god." Well, has it occurred to a lot of you out there that in this country we have, you want to call the chupacabra? We've got a lot of dead animals south of the border, thousands. There are missing children and missing people that nobody can and will account for. There are mutilations going on that some want to attribute to aliens. Well, if not aliens, then what? Vampires? No, you're sure? I'm not. Not at all. Listen carefully to what these people are saying before you dismiss it. So that-that's why we're doing this program this morning. Wildcard line, you're on the air. Hello.
 
-[02:08:11] Caller 23:  
-Yeah. And
+[02:08:01] Caller 23 (Jack):  
+Hi, R.
 
-[02:08:12] Art Bell:  
-You have a couple questions for
+[02:08:01] Art Bell:  
+Hello.
 
-[02:08:14] Caller 23:  
-You.
+[02:08:02] Caller 23 (Jack):  
+This is Jack in Portland.
+
+[02:08:03] Art Bell:  
+Yes, Jack.
+
+[02:08:05] Caller 23 (Jack):  
+I was thinking maybe you should open a werewolf line some night.
+
+[02:08:08] Art Bell:  
+Maybe I should, but tonight it's vampires, not werewolves.
+
+[02:08:11] Caller 23 (Jack):  
+Yeah. And you have a couple questions for you.
 
 [02:08:14] Art Bell:  
-Yes. Have you seen Independence Day
+Yes.
 
-[02:08:16] Caller 23:  
-Yet?
+[02:08:15] Caller 23 (Jack):  
+Have you seen Independence Day yet?
 
 [02:08:17] Art Bell:  
-Not yet. If
+Not yet.
 
-[02:08:18] Caller 23:  
-You did, I was-I wanted to get a review from you.
+[02:08:18] Caller 23 (Jack):  
+If you did, I was-I wanted to get a review from you.
 
 [02:08:20] Art Bell:  
 Well, I'm holding out, and I'm waiting. I-I may see it. You never know. I may see it on the way to Europe.
 
-[02:08:28] Caller 23:  
-And I notice you haven't
-
-[02:08:33] Art Bell:  
-Done an extra hour in
-
-[02:08:34] Caller 23:  
-A long time.
+[02:08:28] Caller 23 (Jack):  
+And I notice you haven't done an extra hour in a long time.
 
 [02:08:35] Art Bell:  
-Yeah, it's been a while. Do you think you'll do it soon? When the spirit, so to speak, moves. Okay. All right. That's all. Bye. Thank you. Bye. As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania,And then, or get the AT and T operator and call eight hundred eight nine three zero nine zero three from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT and T USA direct operator or access number, and then eight hundred eight nine three zero nine zero three. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
+Yeah, it's been a while.
+
+[02:08:37] Caller 23 (Jack):  
+Do you think you'll do it soon?
+
+[02:08:39] Art Bell:  
+When the spirit, so to speak, moves.
+
+[02:08:42] Unassigned speaker:  
+Okay. All right. That's all. Bye. Thank you. Bye.
+
+[02:08:46] Art Bell:  
+As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania,And then, or get the AT and T operator and call eight hundred eight nine three zero nine zero three from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT and T USA direct operator or access number, and then eight hundred eight nine three zero nine zero three. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
 
 [02:09:42] Caller 24:  
 Hi, Art. Hello. Calling from St. Paul.

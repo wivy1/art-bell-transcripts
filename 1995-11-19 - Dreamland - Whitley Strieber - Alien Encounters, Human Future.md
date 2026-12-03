@@ -269,10 +269,7 @@ No, I didn't.
 The TV. Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only fifteen minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
 
 [00:30:03] Whitley Strieber:  
-So, so anyway, what
-
-[00:30:05] Whitley Strieber:  
-Happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.
+So, so anyway, what happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.
 
 [00:30:27] Art Bell:  
 Probably retired.

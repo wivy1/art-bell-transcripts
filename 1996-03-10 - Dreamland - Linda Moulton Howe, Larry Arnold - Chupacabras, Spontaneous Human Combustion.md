@@ -368,10 +368,7 @@ Delicate question. We discussed that possibility in Ablaze. We think the answer 
 Oh. Oh no. I say that from a talk show person's point of view. If if somebody, I'm sure, at different times during my show, if they could have caused me to go ablaze, they would have. So you think the answer is yes, based on what?
 
 [00:42:15] Larry Arnold:  
-Based on intuition first, based on a few historical cases that suggest that was a possible situation, and based simply on the fact that the human consciousness is so diverse, so powerful, so untampered, and so misunderstood, and by most people uncontrolled. That at this point we're not willing to put much of any limitations about the human consciousness capable of generating in itself or in itself or in another. It be that other a human being or an inanimate object. We
-
-[00:42:43] Larry Arnold:  
-Deal with a number of what we call pyro-poltergeist fires in Ablaze, which is not classically spontaneous human combustion. In that the human body, in most cases, itself is not combusting at these fire scenes, but other objects surrounding a usually a pubescent teenager will self-ignite under conditions that are just as bizarre and unusual as if the human body itself had burst into flame. Cases where calendars on walls, books on tabletops, bedding, mattresses, and so on will spontaneously burst into open flame. Oftentimes in the presence of fire officials who are completely befuddled by what they're encountering.
+Based on intuition first, based on a few historical cases that suggest that was a possible situation, and based simply on the fact that the human consciousness is so diverse, so powerful, so untampered, and so misunderstood, and by most people uncontrolled. That at this point we're not willing to put much of any limitations about the human consciousness capable of generating in itself or in itself or in another. It be that other a human being or an inanimate object. We deal with a number of what we call pyro-poltergeist fires in Ablaze, which is not classically spontaneous human combustion. In that the human body, in most cases, itself is not combusting at these fire scenes, but other objects surrounding a usually a pubescent teenager will self-ignite under conditions that are just as bizarre and unusual as if the human body itself had burst into flame. Cases where calendars on walls, books on tabletops, bedding, mattresses, and so on will spontaneously burst into open flame. Oftentimes in the presence of fire officials who are completely befuddled by what they're encountering.
 
 [00:43:21] Art Bell:  
 Kind of like the movie Carrie.
@@ -492,11 +489,8 @@ Yes,
 [00:55:36] Larry Arnold:  
 But facetiousness aside, you know there may be some organic process that went on in Doctor Bentley's body with that accumulation of caffeine and fiber and some other factors that you know could have helped biochemically to his body to suddenly burst into a fiercely raging inferno that lasted probably for only seconds.
 
-[00:55:52] Unknown Speaker 2:  
-Do
-
-[00:55:53] Art Bell:  
-You think there could have been some sort of? That's a long diet of two things, and I wonder if that could have created some sort of permanent chemical change in the doctor's body.
+[00:55:52] Art Bell:  
+Do you think there could have been some sort of? That's a long diet of two things, and I wonder if that could have created some sort of permanent chemical change in the doctor's body.
 
 [00:56:06] Larry Arnold:  
 It may well have been, but we'd have to work with some organic chemist who would know more about you know the actual mechanisms that would such a diet would engender in the body.

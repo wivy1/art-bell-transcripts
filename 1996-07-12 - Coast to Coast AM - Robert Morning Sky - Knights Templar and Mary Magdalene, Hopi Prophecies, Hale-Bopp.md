@@ -1062,12 +1062,15 @@ I really would like to believe that it was an accident.
 Of course,
 
 [01:38:15] Robert Morning Sky:  
-I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know did we want to go ahead and say this or not. And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my
+I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know did we want to go ahead and say this or not. And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my, my feeling about the work.
 
-[01:38:32] Art Bell:  
-My feeling about the work. And and right, west of the Rockies, you're on the air with Robert Morning Sky. Hello. Good morning, Robert. This is Monterey Dave. An accident, I don't think.
+[01:38:34] Art Bell:  
+And and right, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-[01:38:45] Caller 15:  
+[01:38:39] Caller 15 (Monterey Dave):  
+Good morning, Robert. This is Monterey Dave. An accident, I don't think.
+
+[01:38:45] Caller 15 (Monterey Dave):  
 But my question was, have you read any of the Dead Sea Scrolls and the the references in there to the darker leader during that period, and also the esoteric and the secular meanings behind all the imagery that's in the Bible,
 
 [01:39:02] Robert Morning Sky:  
