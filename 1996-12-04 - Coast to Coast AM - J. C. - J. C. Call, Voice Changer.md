@@ -1,0 +1,74 @@
+**Program:** Coast to Coast AM  
+**Date:** 1996-12-04  
+**Host:** Art Bell  
+**Guest:** J. C.  
+**Topics:** J. C. Call, Voice Changer  
+
+[00:00:00] Caller 1 (J. C.):  
+Turn down my radio, cause I have a few comments about your show tonight. You have gone totally over the line tonight. You have gone over the line. I am disgusted with the idea this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night
+
+[00:00:19] Art Bell:  
+But [unclear] what she wants. [Unclear] what she wants.
+
+[00:00:19] Caller 1 (J. C.):  
+And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this. How can you How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
+
+[00:00:49] Art Bell:  
+I knew this would get to you. I knew it would get to you.
+
+[00:00:52] Caller 1 (J. C.):  
+You? Now, you wait. Wait a minute. This is just one symptom of [unclear] in our society. [Overlapping speech unclear.]
+
+[00:00:59] Caller 1 (J. C.):  
+The courts in Hawaii have made homosexual marriage, they ruled that that could be recognized and acceptable. It's unacceptable. [Overlapping speech unclear.]
+
+[00:01:10] Art Bell:  
+You wait for me every night, don't you? You listen every night.
+
+[00:01:12] Caller 1 (J. C.):  
+I [unclear] have a serious conversation here. [Unclear.] You just sit there with your little demonic devil voice.
+
+[00:01:17] Art Bell:  
+You love it.
+
+[00:01:17] Caller 1 (J. C.):  
+And you're just, you won't even listen to me.
+
+[00:01:18] Art Bell:  
+You love it.
+
+[00:01:19] Caller 1 (J. C.):  
+And the fact that you threatened to kill me. That doesn't matter either. You did. Why don't you tell them? [Unclear.]
+
+[00:01:23] Art Bell:  
+You love it.
+
+[00:01:24] Caller 1 (J. C.):  
+When you threatened me.
+
+[00:01:25] Art Bell:  
+You know you love it.
+
+[00:01:26] Caller 1 (J. C.):  
+You went off the air and you threatened me because I did not want to have to have you come to my house.
+
+[00:01:30] Art Bell:  
+I would never threaten you.
+
+[00:01:30] Caller 1 (J. C.):  
+You were threatening me.
+
+[00:01:31] Art Bell:  
+I [unclear] threaten you. [Overlapping speech unclear.]
+
+[00:01:33] Caller 1 (J. C.):  
+I am a messenger of the new revelations from the Lord. I am the one who receives the anointing of the new commandments, and you break you break all of them every night. Hear me. You you you are a fornicator and a destroyer, a murderer of America's morals. You are and that woman, the idolatry now. Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons. She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.
+
+[00:02:04] Art Bell:  
+Say goodnight. Say goodnight. You're done. You're not going to say any more on my program.
+
+[00:02:09] Caller 1 (J. C.):  
+I command you, and I rebuke you, [unclear: that you stopped it].
+
+[00:02:14] Art Bell:  
+Something's leaving me. I think you've done it. I'm better.
