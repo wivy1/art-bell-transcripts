@@ -1137,10 +1137,7 @@ Oh my, is right. Well, there's already, you know, if you if you want to have som
 It figures. Let me wait back way up for a question. A lot of people wonder about this, and I'm one of them. Presumably, the good life, the good diet, exercise, all the right things will really get you there. I mean, that's what we're told all our lives by our moms onward. Well, a lot of us wonder about these people who eat nuts and fruit and vegans, and you know, a lot of them just up and drop dead.
 
 [01:41:18] Ronald Klatz:  
-Yes, they do. There, there is that. And the good life, will the clean life? Let's say that. You know, it depends on whether you're a steak lover or not. Whether it's a good life, but the you know the clean a clean life,
-
-[01:41:31] Ronald Klatz:  
-You know, and and probably manifested best by the Seventh Day Adventists.
+Yes, they do. There, there is that. And the good life, will the clean life? Let's say that. You know, it depends on whether you're a steak lover or not. Whether it's a good life, but the you know the clean a clean life, you know, and and probably manifested best by the Seventh Day Adventists.
 
 [01:41:35] Art Bell:  
 They're they're vegetarian mostly, and they do lead lead a very clean life. They have a longer life expectancy to show for it as well.

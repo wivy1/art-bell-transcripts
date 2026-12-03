@@ -592,7 +592,7 @@ Think it's possible to come up with a concept of God that even even a hardcore s
 [01:47:54] Art Bell:  
 Well, as quickly, Doctor, as science is now moving, maybe toward the quantum world, do you think it's possible that science may one day run right into God?
 
-[01:48:06] Bernard Haisch:  
+[01:48:06] Unassigned speaker:  
 A
 
 [01:48:08] Bernard Haisch:  
@@ -689,10 +689,7 @@ I think I can do that.
 All right, Dr. Bernard Haisch is my guest, ladies and gentlemen. Go get his book, " The God Theory: Universes, Zero Point Fields, and What's Behind It All." I don't see how you can resist. I'm sure you can go to Amazon. " The God Theory: Universes, Zero-Point Fields and What's Beyond It All." I'm Art Bell. Here I am. Dr. Bernard Haisch is my guest, and judging from the way everything lit up like a Christmas tree, as soon as I said we'd open the lines, I'm guessing all of you have a lot of questions, and I'm not surprised. What an interview, huh? Dr. Bernard Haisch coming right back. Doctor, just before we launch into phone calls, which we're about to do here, is there anything that we should have covered in this interview that I did not touch on, or you didn't?
 
 [02:01:39] Bernard Haisch:  
-Well, I guess I want to talk for a couple of minutes about what I'm doing currently, which is working on the Digital Universe, because I agree with you that science education in the U.S. is is a problem, and one of the things is that the internet is has such potential to educate people and to inspire, especially young people, to begin to investigate the nature of the cosmos and and
-
-[02:01:59] Bernard Haisch:  
-To have careers in science. So, with the Digital Universe, we founded a foundation of which I'm president, called the Digital Universe Foundation, and our objective is to create, in effect, what would be kind of a PBS of the web, in the same way that the public television system is sort of separate from the commercial system and provides a high quality level of both entertainment and education. We're trying to form a part of the web that will be a place where experts can identify worthwhile material, provide new content, provide interesting ways to to present trips through the human body and trips through the universe and all all sorts of valuable educational tools in an area of the web that is sort of segregated from the rest. And we call the Digital Universe. And so I invite the listeners to go to `digitaluniverse.net` to see what I'm talking about. But it's a very ambitious program that ultimately I think will result in what Carl Sagan would have called the Encyclopedia Galactica. That's what we hope to create over the next next few years, the next few decades with the Digital Universe.
+Well, I guess I want to talk for a couple of minutes about what I'm doing currently, which is working on the Digital Universe, because I agree with you that science education in the U.S. is is a problem, and one of the things is that the internet is has such potential to educate people and to inspire, especially young people, to begin to investigate the nature of the cosmos and and to have careers in science. So, with the Digital Universe, we founded a foundation of which I'm president, called the Digital Universe Foundation, and our objective is to create, in effect, what would be kind of a PBS of the web, in the same way that the public television system is sort of separate from the commercial system and provides a high quality level of both entertainment and education. We're trying to form a part of the web that will be a place where experts can identify worthwhile material, provide new content, provide interesting ways to to present trips through the human body and trips through the universe and all all sorts of valuable educational tools in an area of the web that is sort of segregated from the rest. And we call the Digital Universe. And so I invite the listeners to go to `digitaluniverse.net` to see what I'm talking about. But it's a very ambitious program that ultimately I think will result in what Carl Sagan would have called the Encyclopedia Galactica. That's what we hope to create over the next next few years, the next few decades with the Digital Universe.
 
 [02:02:59] Art Bell:  
 That's `digitaluniverse.net`. dot net
@@ -836,10 +833,7 @@ Well, all right. How how about how about this line? Free will free will is a bit
 Well, that's true. So some people are just innately cruel.
 
 [02:17:34] Bernard Haisch:  
-Well, I would say that the the question of evil is certainly one of the vexing questions throughout human history. I I think there is a way to begin to look at this, not an ultimate answer, but a way to begin to look at it. In order to have any kind of experience, you need to have polarity. By polarity, I mean the existence of opposites. You can't experience light without without darkness. You can't experience heat without cold. You can't even experience winners without losers. Imagine all the football games that are played on Sunday afternoons if they all came to a dead draw, that'd be very boring. You need to have losers to have winners, and I'm afraid that you need to have a certain amount of not good in the universe in order to experience good. And the problem is that we have free will. We have free will, and we're very creative people. And unfortunately, that combination of free will and creativity and the ability to choose our own path takes takes some people from a certain amount of not good, which is necessary for existence and even tolerable, to not good that becomes pathological, that becomes evil. There's
-
-[02:18:30] Bernard Haisch:  
-A certain amount of not good that's unavoidable. For example, if you take a shower in the morning, think of all the bacteria that are dying, or think of the cells in your body that die to keep you alive. You need to have a certain amount of the existence of an opposite to let experience happen, and that means a certain amount of not good is necessary, but the pathology is the problem.
+Well, I would say that the the question of evil is certainly one of the vexing questions throughout human history. I I think there is a way to begin to look at this, not an ultimate answer, but a way to begin to look at it. In order to have any kind of experience, you need to have polarity. By polarity, I mean the existence of opposites. You can't experience light without without darkness. You can't experience heat without cold. You can't even experience winners without losers. Imagine all the football games that are played on Sunday afternoons if they all came to a dead draw, that'd be very boring. You need to have losers to have winners, and I'm afraid that you need to have a certain amount of not good in the universe in order to experience good. And the problem is that we have free will. We have free will, and we're very creative people. And unfortunately, that combination of free will and creativity and the ability to choose our own path takes takes some people from a certain amount of not good, which is necessary for existence and even tolerable, to not good that becomes pathological, that becomes evil. There's a certain amount of not good that's unavoidable. For example, if you take a shower in the morning, think of all the bacteria that are dying, or think of the cells in your body that die to keep you alive. You need to have a certain amount of the existence of an opposite to let experience happen, and that means a certain amount of not good is necessary, but the pathology is the problem.
 
 [02:18:49] Caller 10 (Aaron):  
 Okay, thank you. I was just wondering: is there an inspiration behind the not good? Is there something there saying, you know, this is tempting to some person, when another person, it's disgusting.
@@ -976,10 +970,7 @@ I can tell you this, Doctor, that probably will encourage you. As I mentioned to
 Well, that's very good news.
 
 [02:34:18] Art Bell:  
-It
-
-[02:34:19] Art Bell:  
-Is good news. West of the Rockies, Jack in Tacoma, Washington. You're on the air with Doctor Haisch.
+It is good news. West of the Rockies, Jack in Tacoma, Washington. You're on the air with Doctor Haisch.
 
 [02:34:25] Caller 14 (Jack):  
 Hi, Art. Hi, Doctor Haisch. I applaud the intellectual integrity that you show in allowing for the theoretical existence of God. I'd wonder: Have you ever asked God to answer specific scientific questions? And if so, what would those questions be?

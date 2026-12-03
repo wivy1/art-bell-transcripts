@@ -104,10 +104,7 @@ I'm happy that you'd come back.
 Well, I'm happy to be here. Anyway, what's up?
 
 [00:30:55] Caller 2 (Lisa):  
-I wanted to know when you had your old show and you had a website and I loved your website. It was so interesting. And George is okay, but
-
-[00:31:05] Caller 2 (Lisa):  
-I wanted to know: Are you going to have another website?
+I wanted to know when you had your old show and you had a website and I loved your website. It was so interesting. And George is okay, but I wanted to know: Are you going to have another website?
 
 [00:31:08] Art Bell:  
 Well, no. I mean, I'm part of Coast to Coast AM, which has its own official website now. Now I have, as I mentioned a little while ago, if you go up and check it out, you'll see Art's webcam up there now.
@@ -981,10 +978,7 @@ Right, but if you realize that the that, for example, we've seen hurricanes on M
 Yep,
 
 [01:34:39] James McCanney:  
-They've been in your area, right down there. I've seen
-
-[01:34:42] Unknown Speaker 8:  
-It.
+They've been in your area, right down there. I've seen it.
 
 [01:34:42] Art Bell:  
 Yeah, sure.

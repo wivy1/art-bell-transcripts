@@ -503,10 +503,7 @@ Well,
 Alien is someone who is not related genetically.
 
 [00:34:07] Art Bell:  
-That's right. Well, I didn't say-I didn't
-
-[00:34:09] Art Bell:  
-Say alien.
+That's right. Well, I didn't say-I didn't say alien.
 
 [00:34:10] Richard C. Hoagland:  
 When I say ET, I'm talking about human beings who happen not to live here at the moment,

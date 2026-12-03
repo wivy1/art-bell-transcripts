@@ -176,10 +176,7 @@ Right.
 They might be able to actually focus low frequency energy down on a battlefield full of hundreds of thousands of the enemy, and create mental confusion, perhaps mood swings, as you pointed out. In other words, completely mentally demoralize the enemy.
 
 [00:22:44] Nicholas J. Begich:  
-And doesn't
-
-[00:22:45] Nicholas J. Begich:  
-That sound like what happened there? I mean, the speculation that we've that we've heard, and it is speculation, that in fact they were testing these kinds of weapon systems in the Gulf War. And there's, in all likelihood, when you think back on the you know on the footage that was coming out of there, and and I mean they didn't shoot back much. I mean we had situations there where people basically were confused and over large areas.
+And doesn't that sound like what happened there? I mean, the speculation that we've that we've heard, and it is speculation, that in fact they were testing these kinds of weapon systems in the Gulf War. And there's, in all likelihood, when you think back on the you know on the footage that was coming out of there, and and I mean they didn't shoot back much. I mean we had situations there where people basically were confused and over large areas.
 
 [00:23:09] Art Bell:  
 Only only one little thing though, doctor. There's a big controversy right now about a lot of our troops that are coming back.
@@ -511,10 +508,7 @@ And then E-Systems, interestingly, got gobbled up in April of this year by a com
 Oh yes.
 
 [01:02:31] Nicholas J. Begich:  
-And the and is a major weapon system manufacturer. In fact, the Patriot missile system is theirs. Absolutely. And they were interestingly enough one of the original bidders on the HAARP project, and they didn't get the contract, but now they got
-
-[01:02:43] Unknown Speaker 1:  
-It.
+And the and is a major weapon system manufacturer. In fact, the Patriot missile system is theirs. Absolutely. And they were interestingly enough one of the original bidders on the HAARP project, and they didn't get the contract, but now they got it.
 
 [01:02:44] Art Bell:  
 Oh, so they absorbed Raytheon absorbed the project.
@@ -708,10 +702,7 @@ Answer is it could ultimately be any. The other question, caller.
 Art, yeah, actually that leads into my second question. So remember, doctor mentioned that there's a there's a HAARP array located in Puerto Rico.
 
 [01:29:12] Nicholas J. Begich:  
-What it is is it's called it's at Arecibo, and they refer to these as ionospheric heaters. HAARP
-
-[01:29:18] Nicholas J. Begich:  
-Is the specific ionospheric heater located in Alaska.
+What it is is it's called it's at Arecibo, and they refer to these as ionospheric heaters. HAARP is the specific ionospheric heater located in Alaska.
 
 [01:29:21] Caller 1 (Ron):  
 I see. Well, then we mentioned the Philadelphia experiment, and I sort of put the two together, and came up with the next question: Is if there's a lot of magnetic anomalies and mysterious weather patterns that are reported in the Bermuda Triangle? And I was just curious if there was, if any previous experiments that may be related to this project may have actually been tied to maybe some of the mysteries surrounding the Bermuda Triangle.
@@ -1265,13 +1256,7 @@ What you have here is a much more advanced technology. I mean, it's like compari
 
 It just has the capabilities, you know, are just are just incredible.
 
-And it's you know going back to what they originally built in Wisconsin, it was predominantly a communication device that did have a number of these side effects. But I don't believe at that point in the game that they were really looking so much for that as as maybe just playing with it, trying to see where the perimeters were. But this, I believe, was deliberately designed to create all of these effects that over the last 30 and 40 years they've been building towards. The only thing they were lacking were these last few patents that gave them the capacity to focus that energy and deliver it to the ionosphere, so they could create a global effect. And you know what this speaks to is is a document that we found, and it was the last one of the last documents we found, which was a put together by the United States military, and it's called the Revolution in Military Military Affairs and Conflict Short of War. And it was put out by the U.S. Army War College. And what it discusses is that the in order to introduce these kinds of new technologies, it will require a revolution in the way people view things, and what specifically that means is is that in order to introduce technologies that have these kinds of effects, they have to change the way the American people look at the world. And what they specifically say in that document is that without changing the way Americans look at the world and look at their freedoms, these kinds of new technologies will be resisted. And so in this document that the government put together, it's a 36-page document, well resourced. We provide it as one of our sort of resource materials to book buyers, and it's sort of referenced in the back. But it it really lays out what their intention is, and their intention
-
-[02:29:05] Nicholas J. Begich:  
-Is to introduce these new weapons by first changing
-
-[02:29:08] Nicholas J. Begich:  
-The way the public will view them by creating an environment.
+And it's you know going back to what they originally built in Wisconsin, it was predominantly a communication device that did have a number of these side effects. But I don't believe at that point in the game that they were really looking so much for that as as maybe just playing with it, trying to see where the perimeters were. But this, I believe, was deliberately designed to create all of these effects that over the last 30 and 40 years they've been building towards. The only thing they were lacking were these last few patents that gave them the capacity to focus that energy and deliver it to the ionosphere, so they could create a global effect. And you know what this speaks to is is a document that we found, and it was the last one of the last documents we found, which was a put together by the United States military, and it's called the Revolution in Military Military Affairs and Conflict Short of War. And it was put out by the U.S. Army War College. And what it discusses is that the in order to introduce these kinds of new technologies, it will require a revolution in the way people view things, and what specifically that means is is that in order to introduce technologies that have these kinds of effects, they have to change the way the American people look at the world. And what they specifically say in that document is that without changing the way Americans look at the world and look at their freedoms, these kinds of new technologies will be resisted. And so in this document that the government put together, it's a 36-page document, well resourced. We provide it as one of our sort of resource materials to book buyers, and it's sort of referenced in the back. But it it really lays out what their intention is, and their intention is to introduce these new weapons by first changing the way the public will view them by creating an environment.
 
 [02:29:11] Art Bell:  
 All right, we're we're all
@@ -1285,13 +1270,7 @@ We're very short on time. You had a second part.
 Yeah, I work in the mental health industry, or I used to, and and I'm wondering if the if a lot of crazy people aren't like the canaries in the in the mine in this situation because I noticed when I was working in a group home for retarded adults that after they turned ELF on, a lot of them just started acting stranger and stranger, and I always wondered if it had anything to do with that. And I'm just wondering if there's just a level of resistance that certain people have to this. And I'll get off.
 
 [02:29:36] Nicholas J. Begich:  
-Yeah, each each
-
-[02:29:38] Nicholas J. Begich:  
-Person you can look at each person as a transducer, something that changes energy from one form to another, and each of us is unique and different. So how we each individually handle energy is unique and different. It's like in Maui, four out of ten people hear the thing, and the rest, the other six don't. It's because their physiology is such, biochemically and electromagnetically, they're more sensitive in certain areas. Likewise, I think a lot of mental illness, and what we're finding in a lot of it's so new. I mean, it's just leading edge. But what they're finding is that by manipulating brain frequencies deliberately and with understanding, they can change brain states and make unhealthy people healthy, and vice versa. So
-
-[02:30:21] Nicholas J. Begich:  
-There's a lot going
+Yeah, each each person you can look at each person as a transducer, something that changes energy from one form to another, and each of us is unique and different. So how we each individually handle energy is unique and different. It's like in Maui, four out of ten people hear the thing, and the rest, the other six don't. It's because their physiology is such, biochemically and electromagnetically, they're more sensitive in certain areas. Likewise, I think a lot of mental illness, and what we're finding in a lot of it's so new. I mean, it's just leading edge. But what they're finding is that by manipulating brain frequencies deliberately and with understanding, they can change brain states and make unhealthy people healthy, and vice versa. So there's a lot going
 
 [02:30:22] Art Bell:  
 On. It cuts both ways. All right, maybe one more very quickly. West of the Rockies with Dr. Begich. Hello.
