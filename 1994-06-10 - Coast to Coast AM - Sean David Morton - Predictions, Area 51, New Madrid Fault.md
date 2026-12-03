@@ -1782,10 +1782,7 @@ Well, please get around to it.
 You're at the Hermosa Beach address.
 
 [02:17:58] Sean David Morton:  
-Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero
-
-[02:18:07] Sean David Morton:  
-Two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
+Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
 
 [02:18:16] Caller 13 (Mike):  
 Couple things, quick things I wanted to ask you about. Also, it seemed like this past year I've been thinking a lot. You know how they're coming out saying, " You go ahead and get your guns now because the government's trying to take away." And
@@ -2130,10 +2127,7 @@ Meta ditto's. This is Brian in Seattle.
 Hi, Brian.
 
 [02:47:38] Caller 18 (Brian):  
-Hey, the I. I was
-
-[02:47:39] Caller 18 (Brian):  
-Wondering if you or Sean has ever read the book called The Ra Material.
+Hey, the I. I was wondering if you or Sean has ever read the book called The Ra Material.
 
 [02:47:44] Art Bell:  
 I've not.

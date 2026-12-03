@@ -330,10 +330,7 @@ Sniper rifles, and we're what do you need?
 Is that, is that, is that bill right? Is you know there's a bill out there floating around or a proposed bill with regard to sniper rifles? I heard that it was a hoax. Is it?
 
 [00:43:21] Don McAlvany:  
-I don't know if it's a hoax or not. No, I don't think so. I think whether there has actually been a piece of legislation introduced or not, I can tell you that the political left is planning to push that concept. I don't know if it's written in. I have not seen the new bill. There's Brady II has already been written and it's been introduced. And I don't have the House numbers and for the House and the Senate number
-
-[00:43:40] Unknown Speaker 1:  
-From you.
+I don't know if it's a hoax or not. No, I don't think so. I think whether there has actually been a piece of legislation introduced or not, I can tell you that the political left is planning to push that concept. I don't know if it's written in. I have not seen the new bill. There's Brady II has already been written and it's been introduced. And I don't have the House numbers and for the House and the Senate number from you.
 
 [00:43:40] Art Bell:  
 All right, listen, Don. We're at the top of the hour and you can't go away.
@@ -473,10 +470,7 @@ When when Hitler installed his dictatorship, and and and Lenin in Russia, Mao in
 
 Okay, that's a problem they've got. They've got newsletters out there which are like the letters of correspondence before the American Revolution, and there's there's hundreds of those, and then there's tens of thousands of little private newsletters that people that are free that people are saying around the country. So whether it's a national newsletter like mine or private ones, those are punching major holes in their information monopoly.
 
-Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword. When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, ten thousand, a hundred thousand, fifty thousand, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of of thousands of faxes going back again to Washington, and so they they
-
-[00:56:19] Don McAlvany:  
-Cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than than faxes and so forth.
+Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword. When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, ten thousand, a hundred thousand, fifty thousand, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of of thousands of faxes going back again to Washington, and so they they cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than than faxes and so forth.
 
 So the so-called - the people who believe - I don't like the word conservative anymore. I'm not a conservative. I'm a believer in traditional values. I believe in biblical values. I believe in family values. I believe in the Constitution. I believe in those values which made America great, and there are millions and millions of Americans out there that do, and they're getting informed by all of these things from your talk show to my newsletter to the faxes to the to the computer networks and so forth. And and this is one of the reasons I think that the Clintonistas and their establishment bosses are panicked and are moving so fast, they know that the sleeping giant is beginning to wake up. They are beginning to panic, and so they're beginning to move faster and faster. And boy, you said it right. There is a collision coming.
 

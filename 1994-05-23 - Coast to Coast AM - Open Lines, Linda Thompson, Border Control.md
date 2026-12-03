@@ -3383,10 +3383,7 @@ Yeah, and another thing was all all today I had heard about this England, a it w
 Oh gee, sounds like
 
 [02:11:09] Caller 43:  
-That was all over the news today on
-
-[02:11:11] Caller 43:  
-ABC.
+That was all over the news today on ABC.
 
 [02:11:12] Art Bell:  
 Really?

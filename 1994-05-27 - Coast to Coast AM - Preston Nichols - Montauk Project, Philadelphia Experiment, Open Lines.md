@@ -3222,10 +3222,7 @@ But I don't believe Oswald had taken back his American citizenship when he went 
 Well, let me let me put it this way: Are gangbangers a part of the militia?
 
 [02:46:48] Caller 35:  
-What gangbangers are you talking about? The ones
-
-[02:46:50] Caller 35:  
-Or the lady
+What gangbangers are you talking about? The ones or the lady
 
 [02:46:52] Caller 32 (Charlie, Big C):  
 Gangbanger?
