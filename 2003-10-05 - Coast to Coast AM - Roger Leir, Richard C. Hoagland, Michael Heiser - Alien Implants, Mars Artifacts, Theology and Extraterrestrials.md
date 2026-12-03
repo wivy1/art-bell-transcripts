@@ -101,7 +101,7 @@ In what sense?
 They came back as non-terrestrial DNA,
 
 [00:12:02] Art Bell:  
-non-terrestrial.
+Non-terrestrial.
 
 [00:12:03] Roger Leir:  
 So we said, oh boy, we got a tiger by the tail.
@@ -620,7 +620,7 @@ Showing the with light on the eastern on the eastern side of the face and other 
 All right, and so so you might explain to the audience the sun actually on Mars at the moment this is taken really is not over the horizon.
 
 [00:49:39] Richard C. Hoagland:  
-That's right. Well, that's if you if you go and look at the logs that they're required by law to post. If you go to the ASU website, Arizona State University website, which is the university team actually running the camera on the Mars Odyssey spacecraft, they have a website which is linked through Enterprise, and you can go to the actual page in the article that you have cited. We have extensive links to all the official information so that everybody can follow the bouncing ball. There's nothing here, no sleight of hand, no magic, no you know hidden stuff. We're we're laying out what they have given the American people and the world. So I went to their official website and I'm looking at this picture, first dawn image of Cydonia, and the first thing that rings a bell is when I look at the very bottom of the data block, it says Cydonia face at night.
+That's right. Well, that's if you if you go and look at the logs that they're required by law to post. If you go to the ASU website, Arizona State University website, which is the university team actually running the camera on the Mars Odyssey spacecraft, they have a website which is linked through Enterprise, and you can go to the actual page in the article that you have cited. We have extensive links to all the official information so that everybody can follow the bouncing ball. There's nothing here, no sleight of hand, no magic, no you know hidden stuff. We're laying out what they have given the American people and the world. So I went to their official website and I'm looking at this picture, first dawn image of Cydonia, and the first thing that rings a bell is when I look at the very bottom of the data block, it says Cydonia face at night.
 
 [00:50:33] Art Bell:  
 At night,
@@ -992,7 +992,7 @@ Yeah.
 There are rumors still, not just among our sources, but among the mainstream pundits.
 
 [01:03:11] Art Bell:  
-But instead, we went to Iraq. Listen, hold on. We're we're at the bottom of the hour, and we'll be right back. I do want to go to Mars, don't you? Wouldn't that be something to observe in our lifetime?
+But instead, we went to Iraq. Listen, hold on. We're at the bottom of the hour, and we'll be right back. I do want to go to Mars, don't you? Wouldn't that be something to observe in our lifetime?
 
 [01:03:35] Ross Mitchell:  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
@@ -1508,7 +1508,7 @@ Yes,
 If some of it is related to us, what does it mean for all of us, and when do we confront the huge meanings, the big picture, the ultimate questions, which have to do with how we relate to the to the infinite?
 
 [01:24:32] Art Bell:  
-Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
+Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
 
 [01:26:47] Recorded voice:  
 Want to take a ride?
@@ -1889,7 +1889,7 @@ Two five nine five two two zero zero. And you should call during business hours,
 Now, for those who are not going to make it because they're going to delay and dally and put it off and procrastinate, we've arranged to have this videotaped art, and we're going to be very quickly after the conference, within four to six weeks, we will have the tapes of the entire day available. And there's a pre-order form on Mike's site for that. And what we're going to do with these tapes, and this is very important, we're going to send them to other departments, university departments all over the country, so people can see how this plays in Peoria. Okay. It's actually not that far from Peoria. No thanks. And it's basically a grassroots campaign to put this question front and center. Whose time has come? If this is real, what the heck does it mean?
 
 [01:53:46] Art Bell:  
-Well, all right, I can play a part here, Richard, very easily. You say I I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
+Well, all right, I can play a part here, Richard, very easily. You say I I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
 
 [01:54:11] Michael Heiser:  
 You know what, Art? When we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what what's going to take place at the conference.
@@ -2147,7 +2147,7 @@ Religious,
 Yes,
 
 [02:06:07] Richard C. Hoagland:  
-we-minded people.
+We-minded people.
 
 [02:06:08] Art Bell:  
 It set a kind of a a policy baseline, right?
@@ -2209,7 +2209,6 @@ Okay. All right. All right.
 [02:11:31] Richard C. Hoagland:  
 But the tickets are going, and for all those who listen who can't get in, I mean look at how the website gets jammed every time we do this. Art videotape discount.
 
-[02:11:39] Richard C. Hoagland:  
 We are taping it, and if you go to Mike's site, you'll see a videotape discount. If you can't get in through the computer, I can give you an eight hundred number to pre-order the video for those people who don't have computers.
 
 [02:11:50] Art Bell:  
@@ -2531,7 +2530,7 @@ Well, I I I'll speak for the the Christian community.
 Sure.
 
 [02:33:27] Michael Heiser:  
-I think that the Christian community needs to be exposed again to what Richard's doing, and I don't want to misrepresent Dr. Ross or the Paul Nelson, our other speaker. I mean, they're they're going to be skeptical about extraterrestrial life and from a scientific perspective, but if Richard's model is correct, especially the hyperdimensional, the mathematics, and all that, that screams intelligent design, and the church needs to be confronted with that, with reality. If this is reality, the church needs to be confronted with that, and I think slowly, it will acclimate. It will. It will. The mind will become open. God will come out of the box as God has done many times within the church, and people will start to think about it and see. Theologians, pastors, whatnot, will start wrestling with this and articulating for the laity that theism can sustain this, and this is you know just one of those things. It's exciting. It means something, but theism can can sustain this, so I think it's just a gradual educational process and thinking through the issues. But again, there are some you know non-negotiables. The whole the whole creative aspect.
+I think that the Christian community needs to be exposed again to what Richard's doing, and I don't want to misrepresent Dr. Ross or the Paul Nelson, our other speaker. I mean, they're going to be skeptical about extraterrestrial life and from a scientific perspective, but if Richard's model is correct, especially the hyperdimensional, the mathematics, and all that, that screams intelligent design, and the church needs to be confronted with that, with reality. If this is reality, the church needs to be confronted with that, and I think slowly, it will acclimate. It will. It will. The mind will become open. God will come out of the box as God has done many times within the church, and people will start to think about it and see. Theologians, pastors, whatnot, will start wrestling with this and articulating for the laity that theism can sustain this, and this is you know just one of those things. It's exciting. It means something, but theism can can sustain this, so I think it's just a gradual educational process and thinking through the issues. But again, there are some you know non-negotiables. The whole the whole creative aspect.
 
 [02:34:44] Art Bell:  
 Yes, it's the non-negotiables.
@@ -2648,7 +2647,7 @@ Are the number of mainstream theologians who, as Mike has been saying all night,
 If all of this is true, then Brookings was wrong then and is wrong now. Because I don't think that much has changed.
 
 [02:40:12] Michael Heiser:  
-It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're they're going to be that way.
+It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
 
 [02:40:29] Richard C. Hoagland:  
 All right. question is how much. If the world hasn't changed since 1950, what the heck are we doing here?

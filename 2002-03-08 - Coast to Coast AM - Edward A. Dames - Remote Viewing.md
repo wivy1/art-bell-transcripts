@@ -61,7 +61,6 @@ Yes, sir.
 [00:27:01] Caller 2 (Bob):  
 Two quick points. One is you made the Jupiter connection with 2001. Let me just add to that, and then I have one other question. Richard C. Hoagland thinks that Arthur C. Clarke knows a lot more than he is saying.
 
-[00:27:13] Caller 2 (Bob):  
 So maybe you could ask Richard next time he's on if there's something there, because there's a beacon on Jupiter in that story.
 
 [00:27:19] Art Bell:  
@@ -472,7 +471,6 @@ In other words, I've got you. All right, so pyramid power, he's saying, used ove
 [00:40:14] Art Bell:  
 Ed Dames is coming up next, otherwise known affectionately as Doctor Doom.
 
-[00:40:21] Art Bell:  
 I'm Art Bell.
 
 [00:40:51] Art Bell:  
@@ -521,7 +519,7 @@ And I am.
 Why is that again?
 
 [00:45:29] Art Bell:  
-All right. The answer. The answer to the question, Ed, is because you know right now I have some in-laws that are pregnant. They're they're having twins. Ed, going to have twins, they don't want to know whether it's a boy or a girl. You know, they. I mean, you can do the amniocentesis, find out real quick. And in fact, all you got to do is ask them. They've already done it, really, with twins, and they'll just tell you what you're going to have. But they don't want to know. And and so that's why Ed. I there there are a lot of things I would like to know, or I would pursue about myself and my future, but I don't want to know. I would I would want to know, for example, when I'm going to die, but I don't want to know. That's the answer.
+All right. The answer. The answer to the question, Ed, is because you know right now I have some in-laws that are pregnant. They're having twins. Ed, going to have twins, they don't want to know whether it's a boy or a girl. You know, they. I mean, you can do the amniocentesis, find out real quick. And in fact, all you got to do is ask them. They've already done it, really, with twins, and they'll just tell you what you're going to have. But they don't want to know. And and so that's why Ed. I there there are a lot of things I would like to know, or I would pursue about myself and my future, but I don't want to know. I would I would want to know, for example, when I'm going to die, but I don't want to know. That's the answer.
 
 [00:46:18] Edward A. Dames:  
 Actually, that that's something really that's that pushes the envelope to as far capabilities. So we we it's that difficult for us to do anyway.
@@ -878,7 +876,7 @@ Well, I I I don't know what if there's cause and effect here, if there's a conca
 Oh, great!
 
 [01:10:24] Edward A. Dames:  
-We're being cloyed. We're we're becoming hardened and inured to.
+We're being cloyed. We're becoming hardened and inured to.
 
 [01:10:29] Art Bell:  
 Oh, you were right when I said I wouldn't. When you said I wouldn't like it, you were right.
@@ -953,7 +951,7 @@ Now I know timelines are the most difficult thing for remote viewers to nail dow
 The way we did it this time was not to. Timeline is difficult. Mind is outside of time. If you think of time as the fourth dimension, mind looks down on this. So, and it is very difficult in our work to get dates. But, but what what was happening over the last six or seven years is when we when we looked at the at a person's life. A lot of times in my class, when I teach this in the vocational and professional course, we'll take the student and we'll project forward. We'll project their life forward on a trajectory that is the most fulfilling for that particular student in a number of different ways. Some some are loosely defined, but about six years ago, everybody's trajectory, everyone, started to be the same, and that was be underground, not permanently, but be underground. No one, it wasn't. No longer did we have a student who was looking at a better place to live. A mate.
 
 [01:18:25] Art Bell:  
-So you're you're saying that everybody's trajectory began looking at the same thing, which was being underground,
+So you're saying that everybody's trajectory began looking at the same thing, which was being underground,
 
 [01:18:31] Edward A. Dames:  
 Except for one man. One man. One man. His trajectory was put him in terms of of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was that was his optimum life projection, right there.
@@ -997,7 +995,6 @@ Yeah, three months, and even then, the astronomers won't won't be able to gauge 
 [01:20:07] Art Bell:  
 Okay, Ed, hold on. We're at the top of the hour. About three months notice. Gee, for something that big, that means it does come in quickly.
 
-[01:20:18] Art Bell:  
 Well, I'm almost sorry I asked. Major Ed Dames, is my guest. We have a lot of material to get through. The mystery rash, the fossilized tooth, the next target here on U.S. soil, the terrorists. We'll be right back. Oh my God.
 
 [01:21:47] Ross Mitchell:  
@@ -1105,7 +1102,6 @@ I think that would be pretty easy to do. People, you know, there's lots of thing
 [01:31:26] Art Bell:  
 Yeah, I suppose that's that is true. Sure. But I thought it was neat because you never know.
 
-[01:31:30] Art Bell:  
 Our brain is always, our brain always searches for an explanation. You know, it tries to take anything. It's like seeing images or faces in smoke. We try and make sense of it, and if we see something that vaguely makes sense to it, we assign it something. What's a face? Look at that face.
 
 [01:31:49] Edward A. Dames:  
@@ -1902,7 +1898,6 @@ Great. Okay. Well, then here's the reason I'm asking. The the tooth from the cor
 [02:27:33] Edward A. Dames:  
 It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as as a course of action, and look for for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs one needs to be able to to do that too. I I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.
 
-[02:28:13] Edward A. Dames:  
 One single unique thing. Yes, it's ten out again that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with with with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. Integrates intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
 
 [02:29:13] Art Bell:  
@@ -2152,10 +2147,7 @@ That's what I was afraid of. Number.
 I don't have time. There's too many books out there, and you know, the time that to break away to do something like that from the kinds of things that I do does take a lot of time.
 
 [02:38:03] Edward A. Dames:  
-Yeah. Yeah. I mean, I'm not interested. I'm
-
-[02:38:05] Edward A. Dames:  
-Just not interested.
+Yeah. Yeah. I mean, I'm not interested. I'm just not interested.
 
 [02:38:05] Caller 16 (Robert):  
 Could I go to Mel's Holes? Number one, have you well have you thought about especially the second one? And the second thing I'd like to respect that would be the mentioning of the two packages of 1943 FDR dimes, mint B's in Bravo, I believe. Yes, correct. Those dimes.
@@ -2164,10 +2156,7 @@ Could I go to Mel's Holes? Number one, have you well have you thought about espe
 Yes. All right. Mel's holes would be a really good subject to look into. Now
 
 [02:38:39] Edward A. Dames:  
-We did that a couple years ago with the original with the original hole,
-
-[02:38:43] Edward A. Dames:  
-But yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second home.
+We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second home.
 
 [02:39:08] Art Bell:  
 Yes, we did another show, and I guess I would have to catch you up on all of that. Is there any way of viewing the inner Earth? In other words, finding out if what geologists believe to be true about the Earth, and they really don't know.

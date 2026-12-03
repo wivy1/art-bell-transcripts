@@ -186,7 +186,6 @@ All right, now let me stop you there, and because there is so much new audience 
 [00:24:35] Dannion Brinkley:  
 Okay, first I'd like to say that every new person listening to the Art Bell Show has made a smart move. He's a terrific person.
 
-[00:24:43] Dannion Brinkley:  
 He covers a broad range of subjects, and he he's very conservative, very straightforward, but he's not afraid to face any issues. Dannion Brinkley
 
 [00:24:53] Art Bell:  
@@ -306,7 +305,6 @@ Yes, please.
 [00:33:07] Dannion Brinkley:  
 The panoramic life review is the single most point that all of us can change our lives by. You know, you can hear enough near-death experiences till you want to throw up, or you can listen to it. What good is it to know about it? But how can you apply it to your life? The confidence that I have of what I saw on the other side-if I had never had the visions, which you know, and so by the light, I wrote, and my history is twenty years of when I met Doctor Moody and I met the early researchers. I told them everything that had happened, and I went to Crystal Cities, the events that I saw that I never knew were the future.
 
-[00:33:41] Dannion Brinkley:  
 You know, and the most recent one is the second nuclear accident, which occurred in Norway, and these things are so documented for twenty years that they keep unfolding. That had a certain amount of impact on the credibility of Dannion Brinkley and his near-death experience. What I think had the most was I saw my life pass before me. I not only witnessed every single event that from from if you think that you missed the leaves rustling outside of your window when you lay in a crib at two years old, you're foolish. We record everything. I literally saw every event and everything that happened in my life. And even more important than that, I literally became every person that I had encountered and felt the direct results of my interaction between me and that person.
 
 [00:34:28] Art Bell:  
@@ -327,7 +325,6 @@ Now, having you know, I I wrote a book, Dannion, and that was that was painful e
 [00:35:07] Dannion Brinkley:  
 Well, it had its moments.
 
-[00:35:11] Dannion Brinkley:  
 But you know what? When you look at your life, because I thought I was in the Southeast Asian business, I worked for various government agencies. You know, we lived in the world of proxy wars, and we fought clandestine warfare, which is what we do now. And I was just a small little fragment of that, but I operated in S and D, search and destroy teams, or extraction teams, or I did logistical support for those things. And I started at 19 years old, and I worked in operations under contract, just like there's a lot of Dannion Brinkley's out of there, out in the world. Most of them are crazier than I am, but there's still a lot of them out there. And I lived in a world where I thought I was protecting Mom and apple pie and things like that. I now know I was the part of the biggest deception that we've ever perpetrated on the American people. And but when you go back and look at it, when you have a panoramic life review, you will become the person. So I got to feel the anguish, frustration, humiliation, pain, and everything that I brought on everybody. But the key is this, Art.
 
 [00:36:12] Art Bell:  
@@ -399,13 +396,11 @@ Really,
 [00:42:50] Dannion Brinkley:  
 I am not an advocate of euthanasia. I mean, I will not. Excuse me. I believe that everyone has their own right. Once you leave this world, art, and you realize that you are not a poor, pitiful little human trying to have a mystical experience, you are great and powerful spiritual being trying to have a human experience. We we choose to come here and are chosen to come here, and we are to endure a certain period of time, and we are here to handle a job. It's like when a when a soldier retires and takes his uniform off. That's the same as death to me. He's not. He may be dead as a soldier, but he returns to his spiritual life. Now imagine a person comes here. All this pain that they're going through, people say, well, they always were great people. They never did anything to anybody, but they ate a pound of bacon every morning for breakfast. So, where a person finds herself biologically and neurologically has a lot to do with the quality of care of this body which they have occupied during this earth life experience.
 
-[00:43:48] Dannion Brinkley:  
 Now, who's responsible for that? What what I believe, without any questioning, like I keep repeating, but I don't, I'm not really trying to say buy Daniel Brinkley books, but I am. What I keep repeating in my in that piece in the light is how and how you should look at the body, how you should look at your perspective on it, and then to make the decision. If when you realize it, how powerful a spiritual being you are, what a hero it was that you even chose to come here, and only the champions come. Every one of us is a hero. When you come, then that decision truly belongs to you. Because I'm not going to tell anybody what to do, because I'm just not. But I will stay as long as I'm supposed to. I don't believe in artificial ways of keeping people alive. I believe the natural process will take its course, and that that's what we should do. But I'm not going to say you can't.
 
 [00:44:40] Art Bell:  
 And yet, and yet, though your own experience, artificially in effect, kept alive or brought back anyway, brought back.
 
-[00:44:47] Art Bell:  
 Surely, without that intervention, you would not have come back, right?
 
 [00:44:50] Dannion Brinkley:  
@@ -429,7 +424,6 @@ So the answer is don't do it.
 [00:46:34] Dannion Brinkley:  
 Well, the answer is that I wholeheartedly disagree with people doing it, but I am not the person to tell anyone that they should. Now, I'll give you a study by Dr. Bruce Grayson, who was at the University of Stora in Connecticut, and he was the psychiatrist on on the duty during the night, and people who would come in with attempt suicide, people who who had attempted suicide, who had this is like four hundred and sixty people are who had attempted suicide. Of those who had no near death experience or any form of it, went on to attempt it three more times or until they succeeded. Those people who had some form of the near death experience, Not a single one of them ever did.
 
-[00:47:17] Dannion Brinkley:  
 Once you touch the other side, or it touches you, you find that you are a hero. That this is your job. That you've come and chosen to live in this particular time in this particular event, and you are to do the best you can to maintain this system that you have called the body and to get your job done.
 
 [00:47:34] Art Bell:  
@@ -585,8 +579,7 @@ Yes.
 [01:00:56] Dannion Brinkley:  
 And I have I listen to the advertisers, the people that you you have as your advertisers. It's so easy and obvious that you are aware of the transition, and you're trying to get the word out. Much of the predictions will be between ninety four and ninety six in nineteen seventy five and seventy six. I said ninety four and ninety six would be the most critical years.
 
-[01:01:16] Dannion Brinkley:  
-And you know, I didn't really understand art so long ago. What all this was? I'm a guy from South Carolina. I mean, and I never voted myself into this. I never, you know, this was not my life. And then all of a sudden, I'm there.But we're going to speed up, and it's going to get even more rapid. Look at the world situation. Look at what's happening. I mean, I come. I've been out of touch for like 15 days. I come back and I look at the the information about where the Middle East is and what would be happening, and Arifat and Jordan and the Palestinians, and all those are in my book. I mean, all these things I've talked about, and I said that this is what I saw. I think it's really important to realize that we are able to control it. You know, there. I'd like to. I'm probably going to. I'd like to say this. I took and I don't know. I have copies of my book. I just I bought a bunch of copies of my book, the hardbacks, and I wanted to be able to offer them to people who didn't have the predictions and who wanted to really look at it and see it. So, if they call me or write me, then I'd send them autographed copy, and I'd give it the best price that I could.
+And you know, I didn't really understand art so long ago. What all this was? I'm a guy from South Carolina. I mean, and I never voted myself into this. I never, you know, this was not my life. And then all of a sudden, I'm there. But we're going to speed up, and it's going to get even more rapid. Look at the world situation. Look at what's happening. I mean, I come. I've been out of touch for like 15 days. I come back and I look at the the information about where the Middle East is and what would be happening, and Arifat and Jordan and the Palestinians, and all those are in my book. I mean, all these things I've talked about, and I said that this is what I saw. I think it's really important to realize that we are able to control it. You know, there. I'd like to. I'm probably going to. I'd like to say this. I took and I don't know. I have copies of my book. I just I bought a bunch of copies of my book, the hardbacks, and I wanted to be able to offer them to people who didn't have the predictions and who wanted to really look at it and see it. So, if they call me or write me, then I'd send them autographed copy, and I'd give it the best price that I could.
 
 [01:02:25] Art Bell:  
 Wow!
@@ -897,7 +890,7 @@ He said Roswell was covered up. They lied. They've lied to us about Roswell. He 
 Well, that's even better because listen and look at who.
 
 [01:26:24] Art Bell:  
-So you're you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same Joe. Seventh
+So you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same Joe. Seventh
 
 [01:26:29] Dannion Brinkley:  
 At nine o'clock, and he's going to say, " Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
@@ -1019,7 +1012,6 @@ They're out of their minds?
 [01:35:53] Dannion Brinkley:  
 Well, you know what? If we are out of our minds, if we don't call our congressman Tomorrow and our senator, because the House passed it unanimously. As long as there is alternative therapeutic practices in place and we have access to them, they can never control our healthcare, which is what they're after. How you control the people, and if everyone reads the Save by the Light, the chip technology that will be implanted. That technology is being advanced to a point where a new deal with the Veterans Administration called Tricare is issuing medical cards with computer with chips in it that contain your entire medical history.
 
-[01:36:34] Dannion Brinkley:  
 And they're doing this the same way that in Save by the Light, I write it out. I said this is what will happen. If I wrote this book in ninety two and ninety three, it would still be a revolution in the predictions. I wrote this stuff down in 1975 and 76, recorded it on cassettes. I mean, you know, I didn't just blow into town yesterday. But it is tomorrow. They're going to vote again on Tuesday, and we will lose our rights. So for the gentleman that we're talking to, alternative therapies and making a decision. I'll tell you, if he has a lot of viruses, there are two things that I would do. I would especially look at Qi Gong. We have light bodies. One of the things that I learned about being dead, quote unquote, which really never happens-you never die-was that we have a we're composed of a series of light bodies. We have energy fields, and some people call them auras, but we have light bodies. So when a person gets a lot of disease or a lot of things that's happening to them, like viral infections, then they are they're light bodies. The essence of their ability to break down and assimilate by biochemical reactions, the necessary things to fight it off. Also, a lot of people have a lot of neural problems. That means that you have peptide bonds and you have neurotransmitters that have insufficient mineral salts and trace minerals to actively cause the body to heal itself.
 
 [01:38:01] Art Bell:  
@@ -1109,7 +1101,6 @@ Let's see if he's. Let's see. Now he bailed. That's what they do. They call up u
 [01:43:48] Dannion Brinkley:  
 Well then, let's do this. Everyone has that right. We are powerful and mighty spiritual beings. You have a right to believe what you want to believe. I believe there's two ways to know for sure. There's the Dannion long course and the Dannion short course.
 
-[01:44:01] Dannion Brinkley:  
 The Dannion long course is to listen to Dannion and Art Bell with all our hearts and all our souls as just everyday guys with experiences and the ability to open eyes and look and try to understand it. Then there's the short course, which is to take a screwdriver and stick in a two twenty outlet. Call us up when you call us back when you get up.
 
 [01:44:19] Art Bell:  

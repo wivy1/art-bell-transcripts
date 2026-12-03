@@ -23,7 +23,7 @@ So it's the afternoon of Thursday at about what time?
 Oh, it's about looks five after three
 
 [00:01:38] Art Bell:  
-p.m. Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and hear that you are safe. What is going on in Taiwan?
+P.m. Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and hear that you are safe. What is going on in Taiwan?
 
 [00:01:51] Bob Crane:  
 Well, right now, I think there's a general sense of relief. China has really their their move at the the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a fifty four percent margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the the news for a long time to come.
@@ -68,7 +68,7 @@ Oh, tomorrow we're going to tour the other side of the island. We have a smaller
 Well, I hope you managed to get some good vacation into the middle of all this, Bob. Well,
 
 [00:05:47] Bob Crane:  
-I think at the end we're going to somehow land in Singapore, so that'll be that's going to be for me and Sue. So we'll we'll do that for a few days, and that's that's our vacation this year. We're looking forward to that.
+I think at the end we're going to somehow land in Singapore, so that'll be that's going to be for me and Sue. So we'll do that for a few days, and that's that's our vacation this year. We're looking forward to that.
 
 [00:05:58] Art Bell:  
 All right. Well, and then remember, you've got another vacation. It's not your only vacation this year. You're going to Scandinavia with us. Remember? That's
@@ -185,7 +185,7 @@ The right to travel. No, no, no. See, again, you're being very at the moment dis
 Well,
 
 [00:27:24] Art Bell:  
-nobody-they can't order me to not leave the county unless I have done something to justify it. The order has to be based on something that I've done. Maybe I'm charged or I've been convicted of something, or for a specific legal reason. Lay that out for us, sir. What is it?
+Nobody-they can't order me to not leave the county unless I have done something to justify it. The order has to be based on something that I've done. Maybe I'm charged or I've been convicted of something, or for a specific legal reason. Lay that out for us, sir. What is it?
 
 [00:27:44] Caller 1:  
 Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I as
@@ -281,7 +281,7 @@ Okay, one who enjoys a peculiar privilege. That's an interesting definition.
 Then in peculiar, it said God's peculiar treasure, Holy Scriptures. I don't know what that is, but anyway, okay. Let's go to Black's Law Dictionary. A person in the possession and enjoyment of all civil and political rights accorded to the people under a free government. Does that word "free government" ring a bell?
 
 [00:32:58] Art Bell:  
-Yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've I've seen a lot of them.
+Yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've seen a lot of them.
 
 [00:33:09] Caller 1:  
 Okay, there's another one out of balance.
@@ -657,7 +657,7 @@ And these are open lines. I'm not screening these calls except as to location. S
 [01:05:58] Art Bell:  
 Art, I missed your bulletin board number. Would you please repeat it? Don't have access to the internet yet. Thanks, Gary. Wherever Gary is. Gary, it was not a bulletin board number. This number is for another Vidian demo. If you've already got the Vidian demo program, my friend John across town has got another Vidian demo up, and we haven't been giving those numbers out on the air. It's not going to work unless you've got the Vidian program. But if you do, you'll probably see John sitting there at about this hour in front of his bulletin board. Now the camera is focused on the bulletin board equipment, the whole thing. So you'll get to see the bulletin board. It's kind of neat. 
 
-Art, this is a real dangerous mess. I believe the Feds should wait. There are women and at least children, maybe on the news today, out of Billings, already a leader in the Texas militia, said some of them are going to leave immediately for Montana. Damn it, I knew it. To be sure that the feds do not rush the compound to the Freemen, he said they'd better not be another Waco or Ruby Ridge. There's six inches of snow up here now, maybe more in the area. Heavy snow due tonight and tomorrow. Roads may be shut down in parts of Wyoming tomorrow. That will slow them down. See, this is the one thing that I'm trying to prevent right now. And if you're in Texas or you're anywhere else in the country, and you're listening tonight, as a matter of fact, if I if I'd have thought twice about it, I'd have had that conversation with the Free Man recorded and played back. In fact, I'll work on that. Don't pack up and head toward Montana. Don't take up a banner until you understand the banner that you're raising, and until you understand what the Free Men are about. I suggest you sit home and listen, listen, because you'll you'll hear the truth unfold throughout the nighttime here once again. West of the Rockies, you're on the air. Hello.
+Art, this is a real dangerous mess. I believe the Feds should wait. There are women and at least children, maybe on the news today, out of Billings, already a leader in the Texas militia, said some of them are going to leave immediately for Montana. Damn it, I knew it. To be sure that the feds do not rush the compound to the Freemen, he said they'd better not be another Waco or Ruby Ridge. There's six inches of snow up here now, maybe more in the area. Heavy snow due tonight and tomorrow. Roads may be shut down in parts of Wyoming tomorrow. That will slow them down. See, this is the one thing that I'm trying to prevent right now. And if you're in Texas or you're anywhere else in the country, and you're listening tonight, as a matter of fact, if I if I'd have thought twice about it, I'd have had that conversation with the Free Man recorded and played back. In fact, I'll work on that. Don't pack up and head toward Montana. Don't take up a banner until you understand the banner that you're raising, and until you understand what the Free Men are about. I suggest you sit home and listen, listen, because you'll hear the truth unfold throughout the nighttime here once again. West of the Rockies, you're on the air. Hello.
 
 [01:08:08] Caller 5 (Tim):  
 Hello. Yeah, this is Tim from Bozeman, Montana.
@@ -850,7 +850,7 @@ You are on sovereign.
 Yes, it's just like being in a third world country. My wife is Native American, Chippewa Cree, and when you go out there, if you so much as break their tribal law or impose yourself on any of the people out there, yes, sir, you are at their mercy. All
 
 [01:20:18] Art Bell:  
-Right. Well, I I would say what the Native Americans have now is pseudo sovereignty, sovereignty. But you're you're right, and that is established by treaty. Yes. There's there's no treaty that have given the so-called free men any sovereignty greater than you have or I have here in Nevada.
+Right. Well, I I would say what the Native Americans have now is pseudo sovereignty, sovereignty. But you're right, and that is established by treaty. Yes. There's there's no treaty that have given the so-called free men any sovereignty greater than you have or I have here in Nevada.
 
 [01:20:38] Caller 7 (Randy):  
 Yes. Okay. And one quick other point, I'd like to pose a challenge to any free man or militia group for a minority member to call in and just prove that there is a minority membership, because as far as I know, I have never seen or heard any mention of any?
@@ -1048,10 +1048,10 @@ Got no no no that picture isn't there at all. Nobody's saying how dare you defy 
 No, that would be crazy.
 
 [01:37:25] Art Bell:  
-Well, thank
+Well, thank you.
 
 [01:37:26] Caller 10:  
-You. But let's let's let's look let's look at some items here. Item one: a hardworking farmer in California is threatened with being thrown in jail and his property and his farm taken away because he runs over a damned rat. We're
+But let's let's let's look let's look at some items here. Item one: a hardworking farmer in California is threatened with being thrown in jail and his property and his farm taken away because he runs over a damned rat. We're
 
 [01:37:37] Art Bell:  
 Not talking about guy who ran over a rat, sir.
@@ -1072,7 +1072,7 @@ It's
 Not always
 
 [01:38:01] Art Bell:  
-In the wrong. The FBI is not always in the wrong. The BATF is not always in the wrong. I might take to differ on that. Well, you might beg to differ all you want, but they're not always in the wrong. They they protect a lot of us from a lot of bad things.Now, I'm not saying they're always in the right either, and I thought they were absolutely dead flat wrong in the way Waco was handled. But I'll tell you something: this ain't
+In the wrong. The FBI is not always in the wrong. The BATF is not always in the wrong. I might take to differ on that. Well, you might beg to differ all you want, but they're not always in the wrong. They they protect a lot of us from a lot of bad things. Now, I'm not saying they're always in the right either, and I thought they were absolutely dead flat wrong in the way Waco was handled. But I'll tell you something: this ain't
 
 [01:38:24] Caller 10:  
 Waco. Well, well, I know it's not. That's not Waco. But the whole attitude that that the idea of of a radical reorganization of government or a resistance to government is un-American is ridiculous. The founding fathers of this nation. Who said that? Who
@@ -1563,7 +1563,7 @@ Well, that ought to be that ought to be something to see.
 Yeah, and those those guys up in Montana ought to get out and look at the night skies and calm down. Rest of the country ought to do it too.
 
 [02:08:22] Art Bell:  
-Well, they've got big skies out there. They've they've got good clear skies, but boy, there's nothing calm about what's going on. Certainly not. Just a mess.
+Well, they've got big skies out there. They've got good clear skies, but boy, there's nothing calm about what's going on. Certainly not. Just a mess.
 
 [02:08:30] Caller 14:  
 It

@@ -546,7 +546,10 @@ Yes, but you have to be licensed to have one.
 Oh, is that right?
 
 [00:50:36] Art Bell:  
-No, I'm kidding you. Of course, they have devil dialers. Thank you very much for the call.West of the Rockies, you are on the air.
+No, I'm kidding you. Of course, they have devil dialers. Thank you very much for the call.
+
+[00:51:00] Art Bell:  
+West of the Rockies, you are on the air.
 
 [00:51:03] Caller 10:  
 Ah, yeah, Art.
@@ -871,7 +874,7 @@ I know,
 You know, it would be. I mean, I would love to see him do it, but hey, I don't care who does it.
 
 [01:08:24] Art Bell:  
-All right, my friend, thank you. It would be entertaining. You know, you've you've got to give it that. If somehow, and it would take a miracle, I believe, for Pat Buchanan to be nominated, I don't think he's going to be the nominee. Sorry, I know that disturbs a lot of Buchanan people out there, but I don't believe it. I have not believed it since the beginning, and I I maintain that belief now. But should he be? The caller is, of course, correct. It would be quite a show, quite a show.Buchanan has dealt with people just like Clinton all his career, and he'd go after Clinton tooth and nail. I really think one big mistake that Pat Buchanan made was dressing up in the Little Big Man costume yesterday or the day before in down in Arizona. I mean, he was all dressed up in black, looked like black leather. He had a Texas million-gallon hat on. He was wearing a gun, low slung like Gunfighter. He looked like Little Big Man in his Gunfighter stage, and I don't think that went over real well. For Arizona, I suspect that went over about as Dukakis did in a tank, bobbing up and down. God, that was a funny picture. On the wild card line, you're on the air. Hello.
+All right, my friend, thank you. It would be entertaining. You know, you've got to give it that. If somehow, and it would take a miracle, I believe, for Pat Buchanan to be nominated, I don't think he's going to be the nominee. Sorry, I know that disturbs a lot of Buchanan people out there, but I don't believe it. I have not believed it since the beginning, and I I maintain that belief now. But should he be? The caller is, of course, correct. It would be quite a show, quite a show. Buchanan has dealt with people just like Clinton all his career, and he'd go after Clinton tooth and nail. I really think one big mistake that Pat Buchanan made was dressing up in the Little Big Man costume yesterday or the day before in down in Arizona. I mean, he was all dressed up in black, looked like black leather. He had a Texas million-gallon hat on. He was wearing a gun, low slung like Gunfighter. He looked like Little Big Man in his Gunfighter stage, and I don't think that went over real well. For Arizona, I suspect that went over about as Dukakis did in a tank, bobbing up and down. God, that was a funny picture. On the wild card line, you're on the air. Hello.
 
 [01:09:48] Caller 15 (Leonard):  
 Good morning, Art.
@@ -1431,7 +1434,7 @@ You know, I I mean, I know Gordon Michael Scallion just like you know you do, an
 About
 
 [01:37:09] Caller 21 (Randy):  
-eighty-seven percent. Eighty-seven percent. Yes, sir. That's pretty good.
+Eighty-seven percent. Eighty-seven percent. Yes, sir. That's pretty good.
 
 [01:37:14] Art Bell:  
 Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most forty-nine megahertz phones really sound lousy. On the first time caller line, you're on the air. Hello.
@@ -1467,7 +1470,7 @@ Do you think there are really immortals?
 I think it's possible.
 
 [01:37:59] Caller 22:  
-Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and and he was talking about like in the Bible, they were talking about immortals, and I've I've read that too. Are you familiar with that?
+Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and and he was talking about like in the Bible, they were talking about immortals, and I've read that too. Are you familiar with that?
 
 [01:38:09] Art Bell:  
 Yes.
@@ -1743,7 +1746,7 @@ That's right. But you don't have to worry because the Oregon Convention Center's
 [01:50:43] Art Bell:  
 Goodbye.
 
-Now, see, he would remind me of that. Actually, that'd be a fitting way to go, wouldn't it? Don't you think that'd be a fitting way for me to go, doing my book signing up in Oregon? Somebody, somebody sent me my own epitaph, which I thought was pretty cool. I read it at the beginning of the program. I really should read it again. I think it's kind of cute. Ah, are you ready? Dateline, Pahrump, Nevada, October of the year 2145. At least I've got a while, according to this. Beloved ether talk show host Art Bell succumbs after all internal pig part organs fail following a brief but futile battle with an Australian rabbit kiwi swine virus and nearly two centuries of chain smoking. A large wake was held for Mr. Talk by his widow Ramona. Isn't it interesting that even in the future, after nearly 200 years, the female still manages to outlive us. The deceased was roasted at a lovely ceremony over Mount Vesuvius, only stopping once every hour to baste the guest of honor. That's baste. The highlight being sweet and sour art. Is few remaining unswine remains that were not consumed were promptly dipped in beautiful twenty four karat gold by one of art's longtime sponsors, the Gold Rose and Body Parts Company, for just one hundred and thirty nine dollars and ninety five cents. The lovely tear filled event was followed by a nine point eight earthquake in Los Angeles in his honor.Guests, eulogist G. Gordon Scallion, and Stan Deyo, even they are still alive, delivered eulogies filled with heartwarming memories of art and predictions for his future in the afterlife. Foot tapping music provided by Cusco and selected songs, "Don't Fear the Reaper," "In the Year 2525," and "Eve of Destruction," were performed by Linda M. Howe, uh, by Linda Moulton Howe and her 1,200 Voice Alien Choir. The sendoff was attended by thousands of friends, fans, a myriad of aliens, a small tribe of Sasquatch, and 40 immortals. The latter group quickly changing their names and relocating to parts unknown following the ceremony, due to the impending threat of a raid by rogue IRS agents after them for several thousand years of unpaid back taxes. The only incident marring the near flawless event was the issuance of a few traffic tickets to alien mourners for hovering their craft too close to a fire hydrant. Art's widow Ramona concluded that ceremony by unveiling a large memorial stone shaped like an ancient AM radio. The stone memorial was engraved with a fitting epitaph to the man who kept us up at night through so many many years. Dear Lord, dear Lord, art was all talk, but his talk was art. And then there's a little asterisk down at the bottom here, in which he reminds me: you never know, it could happen. And unfortunately, I didn't retain the pages with the person's name because they certainly deserve credit one way or the other for this little epitaph. West of the Rockies, you're on the air. Hello. Hello.
+Now, see, he would remind me of that. Actually, that'd be a fitting way to go, wouldn't it? Don't you think that'd be a fitting way for me to go, doing my book signing up in Oregon? Somebody, somebody sent me my own epitaph, which I thought was pretty cool. I read it at the beginning of the program. I really should read it again. I think it's kind of cute. Ah, are you ready? Dateline, Pahrump, Nevada, October of the year 2145. At least I've got a while, according to this. Beloved ether talk show host Art Bell succumbs after all internal pig part organs fail following a brief but futile battle with an Australian rabbit kiwi swine virus and nearly two centuries of chain smoking. A large wake was held for Mr. Talk by his widow Ramona. Isn't it interesting that even in the future, after nearly 200 years, the female still manages to outlive us. The deceased was roasted at a lovely ceremony over Mount Vesuvius, only stopping once every hour to baste the guest of honor. That's baste. The highlight being sweet and sour art. Is few remaining unswine remains that were not consumed were promptly dipped in beautiful twenty four karat gold by one of art's longtime sponsors, the Gold Rose and Body Parts Company, for just one hundred and thirty nine dollars and ninety five cents. The lovely tear filled event was followed by a nine point eight earthquake in Los Angeles in his honor. Guests, eulogist G. Gordon Scallion, and Stan Deyo, even they are still alive, delivered eulogies filled with heartwarming memories of art and predictions for his future in the afterlife. Foot tapping music provided by Cusco and selected songs, "Don't Fear the Reaper," "In the Year 2525," and "Eve of Destruction," were performed by Linda M. Howe, uh, by Linda Moulton Howe and her 1,200 Voice Alien Choir. The sendoff was attended by thousands of friends, fans, a myriad of aliens, a small tribe of Sasquatch, and 40 immortals. The latter group quickly changing their names and relocating to parts unknown following the ceremony, due to the impending threat of a raid by rogue IRS agents after them for several thousand years of unpaid back taxes. The only incident marring the near flawless event was the issuance of a few traffic tickets to alien mourners for hovering their craft too close to a fire hydrant. Art's widow Ramona concluded that ceremony by unveiling a large memorial stone shaped like an ancient AM radio. The stone memorial was engraved with a fitting epitaph to the man who kept us up at night through so many many years. Dear Lord, dear Lord, art was all talk, but his talk was art. And then there's a little asterisk down at the bottom here, in which he reminds me: you never know, it could happen. And unfortunately, I didn't retain the pages with the person's name because they certainly deserve credit one way or the other for this little epitaph. West of the Rockies, you're on the air. Hello. Hello.
 
 [01:54:23] Caller 26:  
 Yeah. Hi, Art.
@@ -1764,10 +1767,7 @@ And they were just talking along, going through their process. and all of a sudd
 Mm-hmm.
 
 [01:54:53] Caller 26:  
-On
-
-[01:54:54] Caller 26:  
-The bottom part of the screen, a little bit to the left, and way in the distance, on a black and white TV, I saw a little white dot just kind of shoot across.
+On the bottom part of the screen, a little bit to the left, and way in the distance, on a black and white TV, I saw a little white dot just kind of shoot across.
 
 [01:55:05] Art Bell:  
 Here we go.
@@ -1808,7 +1808,7 @@ The lost continent of Mu.
 Well, there's some very interesting things up there that shouldn't be, and I'm surprised that more people don't know about it.
 
 [01:56:06] Art Bell:  
-Well, all right, sir. There are things all over the world that should not be. I mean, look, the program the other night, I thought pointed out some awfully important things. How in the world could there be dinosaurs in the Antarctic? And when they open them up, they find well-preserved tropic flowers that these dinosaurs ate. How can that be? If the Antarctic has always been the Antarctic, there shouldn't have been dinosaurs there in the first place. Number one, and number two, they certainly could not have been eating flowers because flowers can't grow in that kind of ice. So there are a lot of challenges to traditional science out there. A lot of challenges, and a lot of things that are not properly explained. I mean, there's just simply no question about that. All right, look, we're going to break for a very quick moment here, and we'll be right back. What I'm doing tonight is trying to discuss all kinds of things without discussing politics. We'll get back to it. It's, but it's. I'll tell you, it's like I've had it right up to here with politics. I'm not particularly embracing anybody in the field right now. I consider the primaries the other day just a big reshuffle, and it's just sort of a. It's kind of a weak field in a lot of ways, and I. So I've I've had it up to here. Now I'll get interested again, I suppose, if the results in Georgia Reshuffle it in some new way, but you know you know that feeling where you've had it right up to here. We'll be right back. Wildcard line, you're on the air. Hello, Charlie.
+Well, all right, sir. There are things all over the world that should not be. I mean, look, the program the other night, I thought pointed out some awfully important things. How in the world could there be dinosaurs in the Antarctic? And when they open them up, they find well-preserved tropic flowers that these dinosaurs ate. How can that be? If the Antarctic has always been the Antarctic, there shouldn't have been dinosaurs there in the first place. Number one, and number two, they certainly could not have been eating flowers because flowers can't grow in that kind of ice. So there are a lot of challenges to traditional science out there. A lot of challenges, and a lot of things that are not properly explained. I mean, there's just simply no question about that. All right, look, we're going to break for a very quick moment here, and we'll be right back. What I'm doing tonight is trying to discuss all kinds of things without discussing politics. We'll get back to it. It's, but it's. I'll tell you, it's like I've had it right up to here with politics. I'm not particularly embracing anybody in the field right now. I consider the primaries the other day just a big reshuffle, and it's just sort of a. It's kind of a weak field in a lot of ways, and I. So I've had it up to here. Now I'll get interested again, I suppose, if the results in Georgia Reshuffle it in some new way, but you know you know that feeling where you've had it right up to here. We'll be right back. Wildcard line, you're on the air. Hello, Charlie.
 
 [01:58:13] Caller 27 (Charlie):  
 Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right thing. Personally, I think he'll he'll go along his same lines and not take your advice, which he hasn't since he's been in office. Actually,
@@ -1853,10 +1853,7 @@ Well, see if
 They're shot down, and the president has done nothing, then the word "complain" is not going to do justice.
 
 [02:00:01] Caller 27 (Charlie):  
-Yeah,
-
-[02:00:01] Caller 27 (Charlie):  
-But you see, if they're shot down again, then it changes into a major situation. Right now, it's not. I think he, if they're shot down again, then I think he would do something.
+Yeah, but you see, if they're shot down again, then it changes into a major situation. Right now, it's not. I think he, if they're shot down again, then I think he would do something.
 
 [02:00:10] Art Bell:  
 But Charlie, Charlie, Charlie, the word is going to be. Now the president knew they were going down, and he did nothing. And I mean, he's going to really take some pretty hard raps.
@@ -1934,7 +1931,7 @@ All right, I heard it. I took it out. Thank you.
 Escalian, Escalian would. If you get a hold of him, I'd like to know if he has any more predictions about maybe perhaps central Louisiana, around Louisiana, and the New Madrid fault line?
 
 [02:06:50] Art Bell:  
-All right, sir. I'll see what I can do for you. Now, see, I hadn't heard that. That is that's strange. Is that true? Was there an earthquake at the North Pole? That's really weird. Somebody's saying on video here. There's a lot of activity in Alaska. I don't know what he means by that. A lot of activity in what? Huh? Here's another one. Art, hello there. I feel I should answer some of the questions that have arisen on tonight's show. Well, actually, one in particular.The caller was curious as to why no immortals have tried to go public. You responded with the normal response: fear of being pulverized by modern scientists. In many respects, you are correct. However, there are many other reasons. Many immortals have attempted to go public, but they're never believed. You can pick up their story in many tabloids. Usually, that's as far as it goes. When they do attempt to go public, the word does get out internationally. There are many Oriental recipes that call for immortal bone dust. You see, you see, I knew that. This poses an even greater threat than Western science. Usually, by the time one gets old, the desire for people who know who you are gets pushed aside in favor of rationality. Besides, it's more fun if people don't know. Another factor: some of those who are immortal are that way because of magic. Telling will dispel the magic. This is not a good thing. Trust me. Is not a good thing at all. I mentioned immortal cats. I mentioned them in my previous fax, and as you heard tonight, they are definitely around. I've known immortal bears before, and even an immortal dog, but cats are much more common. Why? Only God knows.
+All right, sir. I'll see what I can do for you. Now, see, I hadn't heard that. That is that's strange. Is that true? Was there an earthquake at the North Pole? That's really weird. Somebody's saying on video here. There's a lot of activity in Alaska. I don't know what he means by that. A lot of activity in what? Huh? Here's another one. Art, hello there. I feel I should answer some of the questions that have arisen on tonight's show. Well, actually, one in particular. The caller was curious as to why no immortals have tried to go public. You responded with the normal response: fear of being pulverized by modern scientists. In many respects, you are correct. However, there are many other reasons. Many immortals have attempted to go public, but they're never believed. You can pick up their story in many tabloids. Usually, that's as far as it goes. When they do attempt to go public, the word does get out internationally. There are many Oriental recipes that call for immortal bone dust. You see, you see, I knew that. This poses an even greater threat than Western science. Usually, by the time one gets old, the desire for people who know who you are gets pushed aside in favor of rationality. Besides, it's more fun if people don't know. Another factor: some of those who are immortal are that way because of magic. Telling will dispel the magic. This is not a good thing. Trust me. Is not a good thing at all. I mentioned immortal cats. I mentioned them in my previous fax, and as you heard tonight, they are definitely around. I've known immortal bears before, and even an immortal dog, but cats are much more common. Why? Only God knows.
 
 That's a serious fax. There are people very seriously involved in this and who very seriously believe or claim to be immortal. Quite a number of them. It's an amazing topic. I don't know where it came from. I don't know how it got on the show, but here we are once again west of the Rocky. First-time callers, area 702-727-1222. I had to take it out, Dan. Let's start all over again, fresh. Your first name is Dan, without your last name, and where are you calling from?
 
@@ -2059,7 +2056,7 @@ Yes, it does.
 But I never broadcast from eight to midnight.
 
 [02:14:07] Caller 30 (Reggie):  
-Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts.Copyright 1976 by Celestial Arts.
+Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts. Copyright 1976 by Celestial Arts.
 
 [02:14:19] Art Bell:  
 Well, let me think about that. I don't think it's me. You're right. It certainly sounds like me. Now let's see. Could I have? I'm going to have to think about the dates a little bit. Heard in the Bay Area then, possibly. 76. It could have been. It could have been. I'm going to have to do some reminiscing about dates. I'm really lousy on dates. But it is. It is just barely possible, actually. East of the Rockies, you're on the air. Hi.
@@ -2160,7 +2157,6 @@ Yeah,
 [02:17:15] Caller 32:  
 They could go through there, but they shouldn't have their hands slapped.
 
-[02:17:17] Caller 32:  
 Because a warning area is used; it's either hot or cold. And if the governing facility, which is the United States, which more than likely it was,
 
 [02:17:26] Art Bell:  
@@ -2185,10 +2181,7 @@ I think they're going back Saturday. Whatever technicalities you want to talk ab
 So the question is, what do we do? I mean, are we going to send up some planes and protect them, or are we going to allow them to be shot down, or are we going to keep them on the ground? What do we do?
 
 [02:17:50] Caller 32:  
-Yeah, they they have every right to fly as anyone else, and knowing that the Navy has quite a few vessels down there coming out of
-
-[02:17:56] Caller 32:  
-Gitmo.
+Yeah, they they have every right to fly as anyone else, and knowing that the Navy has quite a few vessels down there coming out of Gitmo.
 
 [02:17:57] Art Bell:  
 Yep.
@@ -2615,7 +2608,10 @@ Just don't get any of those, you know, pig parts, you know, going to you.
 [02:32:59] Art Bell:  
 Bye. Oh, that sounds pleasant. Difficulty breathing, coughing, coughing up blood, and then a terrible twitching death. Great.
 
-There are a lot more viruses and things that are going on right now, and it keeps coming up. And people keep asking me, "Is something going on?" Obviously, it is. Obviously, more things are occurring at a faster pace, and I simply choose to call it the quickening. It is one word that covers all this kind of thing. Crazy, huh?West of the Rockies, you're on the air.
+There are a lot more viruses and things that are going on right now, and it keeps coming up. And people keep asking me, "Is something going on?" Obviously, it is. Obviously, more things are occurring at a faster pace, and I simply choose to call it the quickening. It is one word that covers all this kind of thing. Crazy, huh?
+
+[02:33:58] Art Bell:  
+West of the Rockies, you're on the air.
 
 [02:34:01] Caller 39 (Michael):  
 Well, I gotta tell you, how you doing, Art?
@@ -2867,7 +2863,7 @@ Well, they do.
 They should be able to think for themselves.
 
 [02:42:32] Art Bell:  
-They can, and that's why they're in the game. They know that if they get elected, they get power. If they get power, they get money. If they get power, they get influence, and then they get money.People want things done, and those people come to them and give them money. They know what they're doing. It's no great mystery. East of the Rockies, you're on the air.
+They can, and that's why they're in the game. They know that if they get elected, they get power. If they get power, they get money. If they get power, they get influence, and then they get money. People want things done, and those people come to them and give them money. They know what they're doing. It's no great mystery. East of the Rockies, you're on the air.
 
 [02:42:55] Caller 42 (Buck):  
 Hi, Art. This is Buck down in W O D T country.

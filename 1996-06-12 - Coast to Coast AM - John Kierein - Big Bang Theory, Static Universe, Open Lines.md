@@ -185,7 +185,7 @@ From
 The stars. And he discovered that in his theory that he came up with that, if you did this, eventually this mass would come back to where it started from, and it would travel a distance that he decided to define as what he called the the radius of the universe. So there was just sort of a finite size to to a static universe like this. That
 
 [00:28:12] Art Bell:  
-So, if you travel, in other words, I've I've got to constantly trying to get bring you back to Earth here. Sure. If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.
+So, if you travel, in other words, I've got to constantly trying to get bring you back to Earth here. Sure. If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.
 
 [00:28:25] John Kierein:  
 Right. He he described this phenomenon as being like on the surface of a sphere, except he he he defined it as like a four-dimensional space that he he had invented, such that it was a curved space that was closed. This this turns out to be the kind of a of a universe that is called a closed, finite, and unbounded because there's no edge to it. You don't fall off the edge. You just sort of stay like on a on a on a on a spherical surface. But there's only a finite amount of of area, or in this case, volume, in the in this universe. And and if if you were off to the left a little bit, you'd have the same size sphere, but it may not be exactly the same sphere that you could observe. So that was sort of an observable universe, but that was what he defined it as. Now it turns out that there's an interesting phenomenon associated with this, and that is that the the the size of this static universe is dependent upon the total amount of mass or the total amount of gravity there is in there, plus the total amount of radiation pressure that's in there. So if you if and that would define the radius of the universe. And after they discovered the Big Bang, they said, you know, we should have thought that maybe we should have predicted that there'd be a Big Bang because the static universe that I've come up with here is is not really stable to a process. And by that, what he meant was, suppose we change the amount mass in this universe by converting it to to radiation, like you see the sun doing all the time. It's slowly burning up its mass and converting to radiation.
@@ -200,7 +200,7 @@ Well, then you'd have more radiation pressure, and you'd have less mass, and the
 All right, what would this say then about the composition of the universe? In other words, would we, for example, be more or less likely to see from another planet, another system, another sun, similar or dissimilar materials, the the atomic scale and so forth and so on? And you know, we have aluminum here. We have certain other things terrestrial. Would they be more or less likely to be present elsewhere in a static universe.
 
 [00:32:19] John Kierein:  
-Well, it's hard to say what what really happens. I mean, the laws of physics ought to be the same everywhere, and you would think the composition is pretty much the same everywhere. But there are some things that that do have a time arrow to them, and that is you know entropy is one thing that that tends to increase with with time or the sort of a disorder in the universe. And turns out that at this conference that I gave my paper, Grote Reber was there also. He showed up from Tasmania, and his title of his paper was " What Keeps the Universe from Winding Down." And he'd been thinking about this problem also. And so this conversion of energy into mass helps helps from not occurring. So if if if that is the case, then really the the the kinds of materials that there are in the other systems ought to be about the same as they are here. Certainly in the nearby stars that would be the case, but we're we're talking about more distant galaxies before we get to these kinds of problems.
+Well, it's hard to say what what really happens. I mean, the laws of physics ought to be the same everywhere, and you would think the composition is pretty much the same everywhere. But there are some things that that do have a time arrow to them, and that is you know entropy is one thing that that tends to increase with with time or the sort of a disorder in the universe. And turns out that at this conference that I gave my paper, Grote Reber was there also. He showed up from Tasmania, and his title of his paper was " What Keeps the Universe from Winding Down." And he'd been thinking about this problem also. And so this conversion of energy into mass helps helps from not occurring. So if if if that is the case, then really the the the kinds of materials that there are in the other systems ought to be about the same as they are here. Certainly in the nearby stars that would be the case, but we're talking about more distant galaxies before we get to these kinds of problems.
 
 [00:33:27] Art Bell:  
 All right, in a static universe, explain to me a couple of things. One, how time, for example, how does all of this relate to time? Would would in a static universe Time travel be more or less possible.
@@ -319,7 +319,6 @@ Right?
 [00:42:42] John Kierein:  
 And people wouldn't even listen to Hubble, who discovered the redshift, and he said it wasn't Doppler, and it's a very difficult hurdle to overcome.
 
-[00:42:50] John Kierein:  
 One of the main objections that they have is that they think that the Compton effect should cause the the galaxies to to be blurred. You know,
 
 [00:42:59] Art Bell:  
@@ -335,13 +334,7 @@ You've got to get up to my web page. We've got a major report for you there on w
 A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John. Okay. Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
 
 [00:49:48] John Kierein:  
-Well, you know, he
-
-[00:49:51] John Kierein:  
-He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If
-
-[00:50:09] John Kierein:  
-You know the the the three degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not three degrees at all, but it's fifty million degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
+Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If you know the the the three degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not three degrees at all, but it's fifty million degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
 
 [00:50:28] Art Bell:  
 John, are are you a creationist?
@@ -466,13 +459,13 @@ Hi, Rick.
 And very interesting guest. I'd like to ask him a question about the galaxies that appear to be rotating, and some astronomers tell us that there's a red shift from the side approaching, and they are receding, and a blue shift from the side coming towards us. Can he detect the effect that he's talking about and separate it from these other kinds of red shift and blue shift?
 
 [00:55:41] John Kierein:  
-Well, certainly I agree that a rotating galaxy will see that that phenomenon from the Doppler effect. But they typically will have superimposed on that an overall red shift that is dependent upon its distance. And and it's that overall red shift that I'm talking about that is that's caused by the Compton effect. There's some very interesting examples of some some stars actually that you can look at their light curves and see them blue shifting and red shifting such that they're obviously orbiting around each other, they're they're binary stars, and yet one of them has a a bigger red shift than the other one does, and so that would mean that one of them would be more distant than the other. That doesn't make sense at all. So what what I think is happening is that one of them has a larger cloud of electrons around it than the other one does, and that's what causes the difference. And and they still can be orbiting about each other with this this kind of blue and red shift going on.
+Well, certainly I agree that a rotating galaxy will see that that phenomenon from the Doppler effect. But they typically will have superimposed on that an overall red shift that is dependent upon its distance. And and it's that overall red shift that I'm talking about that is that's caused by the Compton effect. There's some very interesting examples of some some stars actually that you can look at their light curves and see them blue shifting and red shifting such that they're obviously orbiting around each other, they're binary stars, and yet one of them has a a bigger red shift than the other one does, and so that would mean that one of them would be more distant than the other. That doesn't make sense at all. So what what I think is happening is that one of them has a larger cloud of electrons around it than the other one does, and that's what causes the difference. And and they still can be orbiting about each other with this this kind of blue and red shift going on.
 
 [00:56:41] Caller 4 (Rick):  
 Have you been able to come up with a definitive experimental test so that this will be apparent, analogous to Einstein's bending of light that was passing close to the sun?
 
 [00:57:00] John Kierein:  
-I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you you see the a thicker part of the atmosphere when you're looking out at the edge because you're you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
+I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you you see the a thicker part of the atmosphere when you're looking out at the edge because you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
 
 [00:57:48] Caller 4 (Rick):  
 Well, you've got a big problem. I think some people have adopted the the present theory as a religion without realizing it. That's
@@ -549,11 +542,7 @@ Yeah, it's fine.
 [01:01:46] Caller 5 (Kurt):  
 Great.
 
-[01:01:47] Caller 5 (Kurt):  
-I also
-
-[01:01:47] Caller 5 (Kurt):  
-Wanted to ask if you can tell us any more about that Roswell part.
+I also Wanted to ask if you can tell us any more about that Roswell part.
 
 [01:01:53] Art Bell:  
 Ah well, no. If you'll go to my website, there's a complete report up there now. But John is not involved in that. I just asked him a question about it, so send it off. Glad to receive it. West of the Rockies, you're on the air with John Kierein. Hi.
@@ -1153,10 +1142,7 @@ Is
 The distinction?
 
 [01:42:10] Art Bell:  
-The
-
-[01:42:10] Art Bell:  
-Distinction is people who are white supremacists believe that white people are better than other people of other colors and cuts.
+The Distinction is people who are white supremacists believe that white people are better than other people of other colors and cuts.
 
 [01:42:19] Caller 18 (Sam):  
 Yeah.
@@ -1203,11 +1189,8 @@ Well, that doesn't mean that I don't like people.
 [01:43:46] Art Bell:  
 I understand, but I mean, in in terms of promotion or the dragging down of your own community, you might consider what you could do to change Reno to be of your liking. Instead, you're going to pick up sticks and leave and criticize heavily at the beginning of your call. So, I don't know. I kind of think you made my argument for me. East of the Rockies, you're on the air. Hello.
 
-[01:44:10] Unknown Speaker 15:  
-Hello,
-
-[01:44:11] Caller 19:  
-Art. That's shock of my life. I'm driving down almost wrecked.
+[01:44:10] Caller 19:  
+Hello, Art. That's shock of my life. I'm driving down almost wrecked.
 
 [01:44:17] Art Bell:  
 Ah, don't do that. Where are you?
@@ -1273,10 +1256,10 @@ They mail
 Them to the wall, big time.
 
 [01:46:37] Art Bell:  
-Well, that's what they're trying to do. That is, in fact, what they're trying to do. And if any of you out there have any information that would lead to the capture of or the identification of people who are doing this, contact me. Contact me. I won't say any more about it than that. One could take the view that this is a general move against this is an anti-religious move. Period. You can look at this as racially motivated, because even though there are nearly equal numbers of churches, white and black, that have been burned per capita. You'd have to have about 300 white churches burned to be equal to the number of black churches that have burned. Think about that. East of the Rockies, you're on the air. Hi. Hi, Art. How are you
+Well, that's what they're trying to do. That is, in fact, what they're trying to do. And if any of you out there have any information that would lead to the capture of or the identification of people who are doing this, contact me. Contact me. I won't say any more about it than that. One could take the view that this is a general move against this is an anti-religious move. Period. You can look at this as racially motivated, because even though there are nearly equal numbers of churches, white and black, that have been burned per capita. You'd have to have about 300 white churches burned to be equal to the number of black churches that have burned. Think about that. East of the Rockies, you're on the air. Hi.
 
-[01:47:33] Caller 20 (Mitch):  
-Doing?
+[01:47:31] Caller 20 (Mitch):  
+Hi, Art. How are you doing?
 
 [01:47:33] Art Bell:  
 Fine. Where are you?
@@ -1387,7 +1370,7 @@ Yeah, that would be interesting to hear them be able to discuss both of their co
 Did you get the same feeling I did that they probably, or at least seem to fit together rather well?
 
 [01:54:17] Caller 22 (Rusty):  
-Yeah, I think they would dovetail rather nicely because they both seem to conceptualize a lot of of ideas, or they're they're common in in a lot of ways. In fact, I think they would support each other.
+Yeah, I think they would dovetail rather nicely because they both seem to conceptualize a lot of of ideas, or they're common in in a lot of ways. In fact, I think they would support each other.
 
 [01:54:30] Art Bell:  
 Yes.
@@ -1462,34 +1445,16 @@ Through? If it chewed through my door?
 Right.
 
 [01:56:50] Art Bell:  
-Well, then I would call on my alter ego and
-
-[01:56:53] Art Bell:  
-Lead it head on.
+Well, then I would call on my alter ego and Lead it head on.
 
 [01:56:56] Caller 23:  
-Okay. How
-
-[01:56:58] Caller 23:  
-Do you go to
+Okay. How do you go to
 
 [01:56:59] Art Bell:  
 Like?
 
 [01:57:01] Art Bell:  
-How would how
-
-[01:57:01] Art Bell:  
-Would how would how would
-
-[01:57:01] Art Bell:  
-You sir? How would you like to meet
-
-[01:57:02] Art Bell:  
-Up with somebody who
-
-[01:57:03] Art Bell:  
-Sounds like me?
+How would how would how would how would you sir? How would you like to meet up with somebody who Sounds like me?
 
 [01:57:08] Caller 23:  
 You'll let it live, right?
@@ -2274,11 +2239,8 @@ That's that's great. That's just great. I sorry. I'd rather talk about the chupa
 [02:27:26] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:27:28] Unknown Speaker 29:  
-Oh
-
 [02:27:28] Caller 33:  
-Yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
+Oh Yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
 
 [02:27:50] Art Bell:  
 You're not by any chance the same man who who predicted editor's note would win. Oh
@@ -2456,7 +2418,7 @@ Take good care.
 [02:39:41] Art Bell:  
 You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air.
 
-[02:40:41] Unknown Speaker 30:  
+[02:40:41] Caller 37:  
 Hi.
 
 [02:40:43] Art Bell:  
@@ -2774,7 +2736,7 @@ The Ring of Fire thing.
 [02:52:14] Art Bell:  
 Ring of Fire thing. Yes, sir. All right. Thank you very much for the call. Have a good morning, east of the Rockies. You're on the air.
 
-[02:52:21] Unknown Speaker 36:  
+[02:52:21] Caller 42:  
 Yes.
 
 [02:52:22] Art Bell:  

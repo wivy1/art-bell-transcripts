@@ -61,10 +61,7 @@ You must get your kittens out of there, and anybody else that is close to you, b
 Well, I'll tell you what: the big earthquake, the big earthquake.
 
 [00:16:34] Caller 2 (Billy):  
-He's getting out of that
-
-[00:16:35] Caller 2 (Billy):  
-Apartment.
+He's getting out of that Apartment.
 
 [00:16:36] Art Bell:  
 The big earthquake, the condominium. The big earthquake in Taiwan literally destroyed the communications to the Philippines. And I'll tell you something: my ISDN line would still be down right now. So had I not left, we'd have been out of biz. You still there?
@@ -109,10 +106,7 @@ All right, all right. You have made official prediction number three, and of cou
 It's a pleasure, Art, to speak with again. This is Mark from Kansas City. Hey. If I could jar your memory, the last time we spoke was just after September eleventh, and I made a reference to a possible prophecy, reference to the event itself in Isaiah. If you can remember that, when the towers fell, and that was
 
 [00:22:25] Art Bell:  
-Vaguely,
-
-[00:22:26] Art Bell:  
-Just vaguely. I've got to be honest with you.
+Vaguely, just vaguely. I've got to be honest with you.
 
 [00:22:28] Caller 4 (Mark):  
 Yeah, it's okay. But anyway, my prediction for 2007 is: I've known it, I just knew it when the war started. That you know, being knowledgeable of the the violence between the Sunnis, you know, the Turks and Kurds and the Shia, that it would be split up into three sections. And that's my prediction. Is this year they're going to to get peace there? They're going to work it out, and they're going to end up splitting it up into three sections and giving each group their own piece.
@@ -169,10 +163,7 @@ I'm glad to hear you and your wife are back in the United States and safe and so
 That's quite a prediction. Why do you think? Why do you think that's going to happen? What What do you think is going to propel such a change?
 
 [00:24:49] Caller 5 (John):  
-Probably because the technology is getting better and better every year. It's just a lot of more a lot more people looking up in the sky. You know, they're more sensitive to certain things, and I
-
-[00:25:00] Caller 5 (John):  
-Really believe that's going to happen. I really, really do.
+Probably because the technology is getting better and better every year. It's just a lot of more a lot more people looking up in the sky. You know, they're more sensitive to certain things, and I really believe that's going to happen. I really, really do.
 
 [00:25:04] Art Bell:  
 Well, okay, there are more people, I suppose, looking into the sky for one reason or another. At least I hope there are. Thank you very much, and good luck with your prediction. I'll say this: the the skies in Manila in the Philippines were pretty cloudy with that much humidity and generally a lot of clouds around. You really didn't see stars. You'd have to get way out of the city to do that, and with respect to being here permanently, I think that you know I own a condominium in Manila, and that's where Airyn's family is. And the odds are pretty good that, for example, after the baby is born, that we will make a trip back to the Philippines for some period of time and share the joy with with Airyn's family. I mean, how could we not do that? Even though we have this magic of being able to have instant, wonderful communications with the Philippines, it's just-it's amazing to me. It just blows me away. Let's go to the wildcard line, David. It's your turn from Burbank, I guess.
@@ -190,10 +181,7 @@ That's great. Plus, your wife is a citizen too. Immediately, pretty much like mi
 No, no, no, no, no, no, no. Where did you get that idea?
 
 [00:27:05] Caller 6 (David):  
-I don't know. I just, I just heard on the radio. I mean, on TV. When millions of Mexicans come over here and they have kids in this country, that automatically becomes citizens
-
-[00:27:13] Caller 6 (David):  
-Somehow.
+I don't know. I just, I just heard on the radio. I mean, on TV. When millions of Mexicans come over here and they have kids in this country, that automatically becomes citizens Somehow.
 
 [00:27:13] Art Bell:  
 Oh, that is true. That that certainly is true. But they they immigrate not legally. Now that's something else altogether. My wife is a legal immigrant. There's a big difference. Now to become a citizen, that's about a five year project.
@@ -277,10 +265,7 @@ My prediction is: I think that within the next three to six months, Israel will 
 That's a distinct possibility.
 
 [00:32:26] Caller 7 (Clarice):  
-Yeah, that's why I say that. I feel it. They're
-
-[00:32:29] Caller 7 (Clarice):  
-Not going to wait.
+Yeah, that's why I say that. I feel it. They're not going to wait.
 
 [00:32:29] Art Bell:  
 Israel, yeah, I guarantee. Israel is not going to allow Iran to get a nuclear device or ten. They just-they're not. They're going to take it out. You're right.
@@ -310,10 +295,7 @@ You're right, Art. I'm a Canadian, but I I I tune into all the American channels
 God bless you, and have a good night. Take care, young. I listen. There are wonderful places on the earth, and I've said it a million times. The the Philippine people are the friendliest people in the world. They just are the most wonderful, friendly people you're ever going to meet in your whole life. However, the United States of America, without any shadow of any doubt, has the best government for all the erosion of the Bill of Rights and the Constitution that's gone on. Do a little traveling if you doubt me. There is no country on the face of the earth where you have more rights, where you have more freedoms, where you have more than you have in this country. There's simply nothing to compare with it on the face of the globe. And so we are living in the, I hope, not last greatest days of the U.S. We've got to change our ways a little bit, but this is one wonderful country, and I've never deviated from that thought ever. On the first time caller line, Pete in Omaha, you're on the air.
 
 [00:34:38] Caller 8 (Pete):  
-How's it going, Art? This is Pete. My prediction for 2007 at the end of the year, I'm foreseeing a treaty between the United States and China, massive military
-
-[00:34:49] Caller 8 (Pete):  
-Treaty.
+How's it going, Art? This is Pete. My prediction for 2007 at the end of the year, I'm foreseeing a treaty between the United States and China, massive military Treaty.
 
 [00:34:49] Art Bell:  
 Really?
@@ -364,13 +346,7 @@ Any idea what will precipitate it?
 I believe that the sunspots on the sun will definitely have something to do with the cell phones. I don't know if it's alien interaction or what, but I know that I see the major communication letdown, and that'll be good for Ceaseband and C. Crane because they're going to want to get their walkie-talkies out, and people will definitely want that. They'll be in high demand because there is definitely going to be a shutdown of communication.
 
 [00:36:58] Art Bell:  
-Well,
-
-[00:36:59] Art Bell:  
-I hope that doesn't come true. All right, your prediction is now
-
-[00:37:03] Art Bell:  
-Is now recorded officially as number nine. Thank you very much. All right, thank you very much, and I certainly hope that one does not come true. By the way, I think I mentioned to you on the air from the Philippines that Airyn and I got these new Sony phones, which are really cool. If you have G three, you can actually see, you know, they're picture phones. You can see them, but there is no G three here. It's coming. We'll have G three in the next year or so. They're beginning to they're beginning to build it out right now, so it's coming. Karen, in Arizona, you're on the air. Hi,
+Well, I hope that doesn't come true. All right, your prediction is now is now recorded officially as number nine. Thank you very much. All right, thank you very much, and I certainly hope that one does not come true. By the way, I think I mentioned to you on the air from the Philippines that Airyn and I got these new Sony phones, which are really cool. If you have G three, you can actually see, you know, they're picture phones. You can see them, but there is no G three here. It's coming. We'll have G three in the next year or so. They're beginning to they're beginning to build it out right now, so it's coming. Karen, in Arizona, you're on the air. Hi,
 
 [00:37:39] Caller 10 (Karen):  
 Hi, Art. How are you?
@@ -457,19 +433,13 @@ Yes, I believe that in next year, either late spring or in summer, that there's 
 Okay, we'll call it a big deal in our skies.
 
 [00:47:53] Caller 12 (Linda):  
-That's
-
-[00:47:54] Caller 12 (Linda):  
-What I yeah I do it. You know, it's the third, and me I said I think I'm going to be thirteen, Harry was 12. I was close. Close. Yes.
+That's what I yeah I do it. You know, it's the third, and me I said I think I'm going to be thirteen, Harry was 12. I was close. Close. Yes.
 
 [00:48:05] Art Bell:  
 Okay.
 
 [00:48:05] Caller 12 (Linda):  
-Happy
-
-[00:48:06] Caller 12 (Linda):  
-New Year, you and your family.
+Happy New Year, you and your family.
 
 [00:48:08] Art Bell:  
 Thank you, thank you so very much, and and take care. And you know, without going into the details of it, I got an email today from Ramona's OB/GYN doctor. He had been her doctor for many, many years, and just a wonderful, wonderful email. And he offered to care for Airyn and deliver her baby. And what what an incredible, wonderful email. I wish I could read it to you, but you know, it's a private thing, and so I'm not going to do do that. I'm just going to tell you that I got a communication from Ramona's OB/GYN doctor in Las Vegas, and he's just one of the best, and he just a wonderful guy. So he offered to do the prenatal care for Airyn and deliver the baby, and so it shall be. All right, onward to number thirteen. I think we're going to go to Tim in Houston, Texas. Welcome.
@@ -549,7 +519,7 @@ Surprise to hear that. Definitely a surprise. but my prediction, and I don't pre
 The reason I predict this is because I predicted that one night several years ago that you would write another book along the lines of The Quickening, and I got it right.
 
 [00:53:43] Art Bell:  
-Interesting prediction. all right, my friend, thank you very very much. That one could come true. Now I've I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
+Interesting prediction. all right, my friend, thank you very very much. That one could come true. Now I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
 
 [00:55:00] Caller 15 (Donnie):  
 Yes, hi Art. Hi. Do I have a few seconds for a comment about Pahrump before my prediction?
@@ -684,13 +654,7 @@ I don't know. I just do. I mean, we've had we've had a lot of them this year, ri
 Okay, but to be fair, you know, to be fair to the crocodile guy, you know, he he he wasn't really attacked by that thing. He sort of got in the way of it.
 
 [01:01:27] Caller 17 (Buddy):  
-Yeah. Well, I mean, okay, okay, but I mean, like we've we've seen a whole bunch of these kind of things, right, over this past year. I mean,
-
-[01:01:34] Caller 17 (Buddy):  
-This
-
-[01:01:35] Caller 17 (Buddy):  
-Year and last year, and I mean, just seems like we've seen more of these kind of animal things that we haven't really seen before. And I think.
+Yeah. Well, I mean, okay, okay, but I mean, like we've seen a whole bunch of these kind of things, right, over this past year. I mean, this Year and last year, and I mean, just seems like we've seen more of these kind of animal things that we haven't really seen before. And I think.
 
 [01:01:45] Art Bell:  
 Okay, but I'm not going to have to be. I'm not going to have to be ripping Abby dos off my face, am I?
@@ -705,10 +669,7 @@ Well, good luck.
 Yeah. Thanks. Well, and and I guess if that other lady's right, I guess I better get my emergency ham radio station ready for the communications outage. Hey.
 
 [01:02:12] Art Bell:  
-You. You sure better, and that could happen too. You know, she could be right about that. All right, an increase of animal attacks on humans. It
-
-[01:02:22] Art Bell:  
-Is recorded as prediction number seventeen, my friend. Thank you.
+You. You sure better, and that could happen too. You know, she could be right about that. All right, an increase of animal attacks on humans. It is recorded as prediction number seventeen, my friend. Thank you.
 
 [01:02:26] Caller 17 (Buddy):  
 Alrighty, thanks.
@@ -750,13 +711,7 @@ I imagine I haven't. I've traveled overseas some, but not a whole lot. The one p
 Well, it's of course affected as well. Yeah. All right, thank you very much. Yes, that's really quite a deal. Whether it was in part the strengthening of the peso, I think it was more the weakening of the dollar. And when you're converting money, that's pretty serious. However, what I did, I guess I just you know, there's just no way that I cannot tell you guys what I'm doing in my life. I left all my peso accounts in the Philippines intact now. The time deposits and they've got good solid banks there. The time deposits in the Philippines are quite good. You get, you know, they call them time deposits. They're just like CDs, actually, and they just roll over, and you get about ten percent interest. So I converted some money when I first arrived in the Philippines. Kept most of my money as American dollars, and then put some in Philippine pesos and put those in time deposits, and they're going to earn about ten percent, which you know, not bad. All things equal, not bad at all. Let's go to Sean on a wild card line in New York. Hey, Sean.
 
 [01:05:59] Caller 19 (Sean):  
-Hey, Art. How My prediction for 2007 is in the month of August,
-
-[01:06:06] Caller 19 (Sean):  
-In
-
-[01:06:07] Caller 19 (Sean):  
-The Pacific Ocean, about 600 miles south of the island, the Hawaiian Islands. Undersea volcanic activity will give birth to a new island about the size of the state of Pennsylvania.
+Hey, Art. How My prediction for 2007 is in the month of August, in the Pacific Ocean, about 600 miles south of the island, the Hawaiian Islands. Undersea volcanic activity will give birth to a new island about the size of the state of Pennsylvania.
 
 [01:06:20] Art Bell:  
 Oh my God! That's big.
@@ -780,10 +735,7 @@ I should think. Yes. Yes.
 However, I would also think that it would cause a gigantic disruption. What's going to happen to Hawaii? Wouldn't there be something of a, you know, a big?
 
 [01:06:48] Caller 19 (Sean):  
-There
-
-[01:06:49] Caller 19 (Sean):  
-Might be some serious surfing going on. Yes, sir.
+There Might be some serious surfing going on. Yes, sir.
 
 [01:06:52] Art Bell:  
 Yeah. All right. How did you? If I might ask, that's a interesting prediction. How did it come to you?
@@ -852,10 +804,7 @@ I think it's going to be the Jericho missiles. I think with a full sanction in t
 Really,
 
 [01:10:02] Caller 20 (Dave):  
-And that's not just
-
-[01:10:03] Caller 20 (Dave):  
-A political hope.
+And that's not just A political hope.
 
 [01:10:05] Art Bell:  
 It could happen. I can imagine how it could occur. For example, Iran does get a sort of a half-working nuke. There is no such thing, is there? It works or it doesn't. They get a nuke and they threaten Israel. And Israel, as you know, has a lot of nukes buried in the desert. Everybody knows it, really. And it could happen. I could see it happening. All right. Prediction number twenty is now officially recorded.
@@ -885,16 +834,10 @@ I mean, you're being here. A fiber optics got knocked out.
 Yeah, you're right. I'm on. I'm hearing that it's going to take two to three weeks. Now they've rerouted, so there's some internet communication spotty as it is to the Philippines right now, but the fiber connections are going to be out for two to three weeks.
 
 [01:11:50] Caller 21 (Carlos):  
-Wow, longer than I thought. Very good. My prediction would be that sometime this upcoming year, two thousand seven, a terrorist incident will occur at a major sporting event. My guess being the Super Bowl, that will either delay or possibly even cause the cancellation of the event during the course of its going
-
-[01:12:19] Caller 21 (Carlos):  
-On.
+Wow, longer than I thought. Very good. My prediction would be that sometime this upcoming year, two thousand seven, a terrorist incident will occur at a major sporting event. My guess being the Super Bowl, that will either delay or possibly even cause the cancellation of the event during the course of its going on.
 
 [01:12:19] Art Bell:  
-God,
-
-[01:12:20] Art Bell:  
-I hope you're wrong.
+God, I hope you're wrong.
 
 [01:12:21] Caller 21 (Carlos):  
 Me too.
@@ -933,10 +876,7 @@ I have a prediction that in the third quarter of next year, George Bush will com
 And I'm sure, if he should pass away for some reason, you would call and claim a hit, right?
 
 [01:14:35] Caller 22 (Sally):  
-I'd
-
-[01:14:37] Caller 22 (Sally):  
-Just be celebrating. That's all.
+I'd just be celebrating. That's all.
 
 [01:14:39] Art Bell:  
 Oh God! See, you know, I'd be celebrating. That's terrible. Oh, yes. You know, so you tried to find a way around the political assassination thing.
@@ -987,10 +927,7 @@ Do I
 That there's going to be a limited nuclear exchange in 2007.
 
 [01:17:29] Art Bell:  
-God, I
-
-[01:17:30] Art Bell:  
-Hope you're wrong.
+God, I Hope you're wrong.
 
 [01:17:31] Caller 23:  
 So do I.
@@ -1073,10 +1010,7 @@ Yeah, there you go. All right. Good luck. And again, please take the time, folks
 Hi Art. Welcome home. Best wishes for a wonderful 2007 to you and Airyn. And
 
 [01:27:09] Art Bell:  
-Thank
-
-[01:27:09] Art Bell:  
-You.
+Thank you.
 
 [01:27:10] Caller 26 (Cole):  
 Recognizing the loss of Ramona, I think it's wonderful that you have those connections both directions.
@@ -1103,10 +1037,7 @@ Well, it's part of the mystique, I guess. That's been
 I guess.
 
 [01:28:19] Caller 26 (Cole):  
-And you know the Kingdom of Nye, and I've listened to you for years. Sometime I hope you do a program, maybe already have about the history and the creation of the program. That would be interesting me,
-
-[01:28:30] Caller 26 (Cole):  
-Anyway.
+And you know the Kingdom of Nye, and I've listened to you for years. Sometime I hope you do a program, maybe already have about the history and the creation of the program. That would be interesting me, Anyway.
 
 [01:28:31] Art Bell:  
 I may do that. You know, I've been doing it so long now that maybe that would be an appropriate thing to do at some point. Okay, your prediction is going to be number twenty-six. What is it, my friend?
@@ -1154,12 +1085,8 @@ I think this year that the 9/11 Truth Movement is going to pretty much kind of b
 That's already happened.
 
 [01:30:33] Caller 27 (Rob):  
-Yeah, I mean Fox News is 41, but I mean I'm talking like sort of the way that we think about the JFK conspiracy, where everybody kind of knows there's more to it, even if they disagree on the hows and whats. You know what
+Yeah, I mean Fox News is 41, but I mean I'm talking like sort of the way that we think about the JFK conspiracy, where everybody kind of knows there's more to it, even if they disagree on the hows and whats. You know what I mean?
 
-[01:30:45] Caller 27 (Rob):  
-I mean?
-
-[01:30:46] Caller 27 (Rob):  
 But I think the way it's going to happen is either through the the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high level government whistleblower. And my feeling on on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
 
 [01:31:16] Art Bell:  
@@ -1172,10 +1099,7 @@ Little things here and there where you can kind of see where. I mean, I could se
 No, I guess you know how I feel about that.
 
 [01:31:33] Caller 27 (Rob):  
-Well,
-
-[01:31:34] Caller 27 (Rob):  
-That kind of leads into my my second point.
+Well, that kind of leads into my my second point.
 
 [01:31:36] Art Bell:  
 Sure.
@@ -1264,11 +1188,7 @@ No, it doesn't.
 [01:37:02] Art Bell:  
 All right, it's very much actually like another caller's prediction that we would see things zooming from the skies.
 
-[01:37:09] Art Bell:  
-All
-
-[01:37:10] Art Bell:  
-Right, it's prediction number twenty-nine. Thank you, and two thousand and seven, the year of the heavens, things, fireballs. She doesn't know if they're weapons or they're they're rocks. I'm Art Bell. This is Coast to Coast AM. Yes, indeed. Here I am. I've got to tell you a funny Airyn story. This one really is funny. I took her to a restaurant in Manila that that served her for the first time in her entire life. Filipinos don't eat baked potatoes, and so I took took her to an Americanized steakhouse in the Philippines. No correction. It was in Hong Kong. That's where it was. And she ordered a baked potato with a steak. She didn't know what it was, but she ordered a baked potato. Oh my God! She went wild. It it was the best thing that she ever tasted in her whole life. And she asked me. She said, " If I go to the U.S., can I get baked potatoes?" and I said, " Sure, no problem. We've got baked potatoes all over the place." Well, every single night since we've been back, I've taken her to one of our local restaurants, and if what she orders does not come with a baked potato, then she orders it a la carte. Now she has a plan tomorrow to make a baked potato in the microwave. Somebody, a gal at the store today, told her how she could do it in the microwave. So tomorrow is baked potato day. I mean, she has gone totally berserk for baked potatoes with sour cream and butter. She'll just start eating that and go, " Oh boy, this is good! Boy, this is good! Boy, this is good!" So at her age, she has just discovered the world of baked potatoes. It's actually a riot. We're doing predictions for two thousand and seven. This is the annual stab at letting you, the listeners, not the professional psychics-they're all over the place. We'll have them, but this is you, all of you. I want a good year, and I've got a feeling we're on the way to it. Your predictions continue in a moment. Another kind of interesting quick Airyn story, and that is, you know, I took her into a casino here, and the casinos in the Philippines. Well, let's put it this way: they don't have what we have here in Nevada called the Nevada Gaming Commission, and the casinos there. Let's see how can I put this without getting in trouble. You don't get quite the same odds there that you get here in Nevada, and things were watched very carefully. And so I walked in, I put one dollar in a machine, and walked out with a dollar forty-five. And she just couldn't believe it that that we actually pulled a handle and won something. Wild card line, Don in Reno, Nevada. You're on the air.
+All right, it's prediction number twenty-nine. Thank you, and two thousand and seven, the year of the heavens, things, fireballs. She doesn't know if they're weapons or they're rocks. I'm Art Bell. This is Coast to Coast AM. Yes, indeed. Here I am. I've got to tell you a funny Airyn story. This one really is funny. I took her to a restaurant in Manila that that served her for the first time in her entire life. Filipinos don't eat baked potatoes, and so I took took her to an Americanized steakhouse in the Philippines. No correction. It was in Hong Kong. That's where it was. And she ordered a baked potato with a steak. She didn't know what it was, but she ordered a baked potato. Oh my God! She went wild. It it was the best thing that she ever tasted in her whole life. And she asked me. She said, " If I go to the U.S., can I get baked potatoes?" and I said, " Sure, no problem. We've got baked potatoes all over the place." Well, every single night since we've been back, I've taken her to one of our local restaurants, and if what she orders does not come with a baked potato, then she orders it a la carte. Now she has a plan tomorrow to make a baked potato in the microwave. Somebody, a gal at the store today, told her how she could do it in the microwave. So tomorrow is baked potato day. I mean, she has gone totally berserk for baked potatoes with sour cream and butter. She'll just start eating that and go, " Oh boy, this is good! Boy, this is good! Boy, this is good!" So at her age, she has just discovered the world of baked potatoes. It's actually a riot. We're doing predictions for two thousand and seven. This is the annual stab at letting you, the listeners, not the professional psychics-they're all over the place. We'll have them, but this is you, all of you. I want a good year, and I've got a feeling we're on the way to it. Your predictions continue in a moment. Another kind of interesting quick Airyn story, and that is, you know, I took her into a casino here, and the casinos in the Philippines. Well, let's put it this way: they don't have what we have here in Nevada called the Nevada Gaming Commission, and the casinos there. Let's see how can I put this without getting in trouble. You don't get quite the same odds there that you get here in Nevada, and things were watched very carefully. And so I walked in, I put one dollar in a machine, and walked out with a dollar forty-five. And she just couldn't believe it that that we actually pulled a handle and won something. Wild card line, Don in Reno, Nevada. You're on the air.
 
 [01:40:13] Caller 30 (Don):  
 Hi, Art. It's a real pleasure to talk with you during our interesting times.
@@ -1279,11 +1199,7 @@ Oh, they are.
 [01:40:18] Caller 30 (Don):  
 Yeah, I. What I did, Artie's. Oh, the caller earlier who said you were a national treasure.
 
-[01:40:24] Caller 30 (Don):  
-You
-
-[01:40:25] Caller 30 (Don):  
-Remember that?
+You Remember that?
 
 [01:40:26] Art Bell:  
 Yes, sir.
@@ -1319,13 +1235,7 @@ Election fraud domestic treason.
 Is there such a bill underway?
 
 [01:41:09] Caller 30 (Don):  
-No, but I think nationwide, because of the problems with electronic voting machines. You know, it's kind of like an electronic jungle out there,
-
-[01:41:18] Caller 30 (Don):  
-And
-
-[01:41:18] Caller 30 (Don):  
-I think you know there's an opportunity now with the change in congressional power and just an opportunity. You know, but I think if it does go through, he'll veto it. I really believe that.
+No, but I think nationwide, because of the problems with electronic voting machines. You know, it's kind of like an electronic jungle out there, and I think you know there's an opportunity now with the change in congressional power and just an opportunity. You know, but I think if it does go through, he'll veto it. I really believe that.
 
 [01:41:29] Art Bell:  
 You know, I'll say this. Thank you very much for the prediction. I'm kind of worried about. It's a general worry. I have no reason to be worried about all this electronic voting, but I'm concerned about it. Knowing what can be done with computers, knowing what hackers can do, I am a little bit worried about it, and I know a lot of people are a lot worried about it. And maybe there is some reason to be concerned about it. Anything that a computer can do, a good hacker can kind of undo, so yeah, I've got a little concern about that. Let's go to Bill in Two Harbors, Minnesota.
@@ -1367,25 +1277,13 @@ Yeah. I mean, you know, there's just so many times you can do that. I think I ju
 Ah, now wait a minute. Is this a real prediction from your psychic center, sir, or is it a book promotion?
 
 [01:43:54] Caller 31 (Bill):  
-Well, no, no. It's not intended to be a book
-
-[01:43:57] Caller 31 (Bill):  
-Promotion,
-
-[01:43:58] Caller 31 (Bill):  
-But it would be a great opportunity. I really think that something like this is really in the offing. I mean, just so many things going on.
+Well, no, no. It's not intended to be a book Promotion, but it would be a great opportunity. I really think that something like this is really in the offing. I mean, just so many things going on.
 
 [01:44:08] Art Bell:  
-It
-
-[01:44:09] Art Bell:  
-Wouldn't happen to be the subject of your book, would it?
+It Wouldn't happen to be the subject of your book, would it?
 
 [01:44:11] Caller 31 (Bill):  
-Well, it's not specifically. The name of the book is The Mysterious North Shore,
-
-[01:44:15] Caller 31 (Bill):  
-But
+Well, it's not specifically. The name of the book is The Mysterious North Shore, but
 
 [01:44:16] Art Bell:  
 Okay.
@@ -1421,10 +1319,7 @@ And bless you and your precious wife. You keep us so entertained with stories ab
 Well, you know, I just talk about my life. I've always done that. I guess I can't help it.
 
 [01:46:45] Caller 32 (Rosemary):  
-Well, you know, I hear it. Here's the thing: I'm. This isn't a psychic prediction, but I'm a believer. I'm a Christian, and this is probably not one of the most favorite things I've ever said. And I'm also a first time caller. And my daughter discovered you about 11 years ago on the
-
-[01:47:09] Caller 32 (Rosemary):  
-Radio.
+Well, you know, I hear it. Here's the thing: I'm. This isn't a psychic prediction, but I'm a believer. I'm a Christian, and this is probably not one of the most favorite things I've ever said. And I'm also a first time caller. And my daughter discovered you about 11 years ago on the Radio.
 
 [01:47:09] Art Bell:  
 No, wait a minute. Why? Wait, wait. I want to stop you. You said you're a Christian, so it's not a psychic prediction. Why can you not be a Christian and have a psychic prediction?
@@ -1454,16 +1349,13 @@ Yeah. Total economic collapse and money being worth nothing. Our money being wor
 They don't have baked potatoes in the
 
 [01:50:07] Caller 32 (Rosemary):  
-Oh no, you've
-
-[01:50:07] Caller 32 (Rosemary):  
-Got to go to Wendy's. They make great baked potatoes, and and also you can barbecue them. They're awesome barbecued in tin
+Oh no, you've Got to go to Wendy's. They make great baked potatoes, and and also you can barbecue them. They're awesome barbecued in tin
 
 [01:50:15] Caller 32 (Rosemary):  
 She will flip out. And you know what? Part of that is hormonal because she's craving complex carbohydrates. Your body craves the right things. And I thought, so I'm sitting here not only praying for Airyn and giving you this dire, horrible thing, but I thought, I love her. I love her. I can see this little Eskimo running around in a a Gore-Tex coat.
 
 [01:50:37] Art Bell:  
-I'll I'll tell you, I'll take a picture of her in that coat. It's a riot. I've got to go, dear. I'm out of time, but I'll take a picture of. It is a riot. She looks like a little Eskimo girl, and you know, she constantly is commenting, " Oh, it's cold. It's cold. It's cold." And when we got here, as I mentioned, we had 55, 60 mile an hour winds with temperatures in the 20s and the wind chill factor must have been zero or below. What a greeting to the United States! Now, of course, that's all stopped. It's calm now, and and quite nice in the middle of our short days at this time of the year. The desert warms up quite nicely, so she's finally received kind of a different view of things. But that first day, can you imagine coming from a country where you always have temperatures in the high eighties, you always have humidity hovering around a hundred percent? Can you imagine walking into that and what you would think? West of the Rockies, Ron in Las Vegas, just over the hill. You're on the air.
+I'll tell you, I'll take a picture of her in that coat. It's a riot. I've got to go, dear. I'm out of time, but I'll take a picture of. It is a riot. She looks like a little Eskimo girl, and you know, she constantly is commenting, " Oh, it's cold. It's cold. It's cold." And when we got here, as I mentioned, we had 55, 60 mile an hour winds with temperatures in the 20s and the wind chill factor must have been zero or below. What a greeting to the United States! Now, of course, that's all stopped. It's calm now, and and quite nice in the middle of our short days at this time of the year. The desert warms up quite nicely, so she's finally received kind of a different view of things. But that first day, can you imagine coming from a country where you always have temperatures in the high eighties, you always have humidity hovering around a hundred percent? Can you imagine walking into that and what you would think? West of the Rockies, Ron in Las Vegas, just over the hill. You're on the air.
 
 [01:51:38] Caller 33 (Ron):  
 Hello, Art. Thank you.
@@ -1559,25 +1451,16 @@ Sure.
 I believe that this coming year there's going to be a volcanic catastrophe in the Caribbean, and I'm seeing the island of Montserrat, and I believe this is going to be something of the magnitude of Krakatoa.
 
 [01:55:14] Art Bell:  
-Oh
-
-[01:55:15] Art Bell:  
-My God!
+Oh my God!
 
 [01:55:16] Caller 34 (Jim):  
 Yeah, I'm really hoping it doesn't happen. The geological ramifications of something like that would be just well, you know.
 
 [01:55:26] Art Bell:  
-I do, and I
-
-[01:55:28] Art Bell:  
-Sure do.
+I do, and I Sure do.
 
 [01:55:29] Caller 34 (Jim):  
-I really, really hope it doesn't happen. But there's so much
-
-[01:55:34] Caller 34 (Jim):  
-Going on geologically in the Caribbean that I just see this happening.
+I really, really hope it doesn't happen. But there's so much going on geologically in the Caribbean that I just see this happening.
 
 [01:55:39] Art Bell:  
 All right. Well, I'm knock on my pressed wood here. I hope it doesn't happen. But your prediction is now officially recorded.
@@ -1730,7 +1613,7 @@ Oh!
 I used to electrocute myself a lot when I was a kid, and then later on in life, I started working around these high energy ignitions on outboards, and they put out pack out like eighty thousand volts capacitor discharge, and been shocked plenty times by that. It was like stun gun voltage, you know, it leaves you slobbering a little bit.
 
 [02:03:22] Art Bell:  
-Yeah, so I've I've done myself some number of times in my life, sir.
+Yeah, so I've done myself some number of times in my life, sir.
 
 [02:03:26] Caller 37 (Harlan):  
 Yeah,
@@ -1801,11 +1684,7 @@ There you go.
 [02:05:44] Caller 38 (Jack):  
 My prediction. Some folks have mentioned the weakening dollar earlier, but let's get smaller than that. Talk about pennies, nickels, dimes, quarters.
 
-[02:05:58] Caller 38 (Jack):  
-In
-
-[02:06:00] Caller 38 (Jack):  
-2007, it will reach critical mass that those coins are good investments.
+In 2007, it will reach critical mass that those coins are good investments.
 
 [02:06:12] Art Bell:  
 Really?
@@ -1937,10 +1816,7 @@ Okay,
 Officially now recorded as prediction forty-two.
 
 [02:19:02] Caller 42 (Roger):  
-That's all
-
-[02:19:04] Caller 42 (Roger):  
-I want to say, and I want to get off the line so a lot of other people can get in.
+That's all I want to say, and I want to get off the line so a lot of other people can get in.
 
 [02:19:08] Art Bell:  
 Thank you very much, and yes, we're trying to get as many as we can. Wildcard line, John in Milwaukee.
@@ -2047,7 +1923,6 @@ Yes, that's exactly right. And I thought about it a long time. But there was
 [02:23:05] Art Bell:  
 All right.
 
-[02:23:05] Art Bell:  
 Let me tell you. Let me tell you how close you were. All right. All right. Once we got the okay, we got the visa and the immigration all done. We called. No, actually, we went to Philippine Airlines, and we tried to book a flight in January, the first part of January. We actually thought it would be more intelligent to do that, and we went to the office. and Guess what? There were all the flights in into the middle of January coming back from the Philippines were full, and the reason for that is so many Filipinos who live elsewhere, mostly here in the U.S., go to visit their families for the holiday season, including Christmas and the New Year. And then, of course, as soon as New Year's is over, they fly home. So the only thing we could get was December twenty sixth.
 
 [02:24:00] Caller 46 (Mike):  
@@ -2069,10 +1944,7 @@ Yeah,
 No, that's good humor, but you know it's not going to happen.
 
 [02:24:18] Caller 46 (Mike):  
-I
-
-[02:24:19] Caller 46 (Mike):  
-Had two predictions that I wanted to make, and I'm going to combine these. I'm going to say, as a result of the San Diego Chargers winning the Super Bowl, that there will 2007 will be the year of a lot of mega mergers, mega corporate mergers.
+I had two predictions that I wanted to make, and I'm going to combine these. I'm going to say, as a result of the San Diego Chargers winning the Super Bowl, that there will 2007 will be the year of a lot of mega mergers, mega corporate mergers.
 
 [02:24:40] Art Bell:  
 Well, now, what does that have to do with the Chargers?
@@ -2081,10 +1953,7 @@ Well, now, what does that have to do with the Chargers?
 That's just a way to get two two predictions in.
 
 [02:24:46] Art Bell:  
-I see. Well, see, I'm not allowing it. What I'm going to do is I'm putting down the
-
-[02:24:50] Art Bell:  
-One I like about the Chargers.
+I see. Well, see, I'm not allowing it. What I'm going to do is I'm putting down the one I like about the Chargers.
 
 [02:24:52] Caller 46 (Mike):  
 My prediction, Art, is is that 2007 will will be a year of many mega mergers, and the automobile industry, the the the retail merchandising, in in the communication business, I think there will will be many things that will come together because of the bad year end results of of the predicted sales for for the last fiscal quarter.
@@ -2161,16 +2030,11 @@ And my prediction is, I had a dream a while back about an earthquake, and in the
 [02:29:28] Art Bell:  
 Oh my!
 
-[02:29:30] Art Bell:  
-And how,
-
-[02:29:31] Art Bell:  
-If I might ask, how did you get the date?
+And how, if I might ask, how did you get the date?
 
 [02:29:35] Caller 49 (Pamela):  
 I read scripture, and there's a couple of scriptures in the book of Amos, Amos one one and Amos eight eight. For anybody that studies the Bible, they can look up those two, and it does relate to an earthquake. But besides that, I I have a tendency to when I'm looking for something in the Bible, I'll open the book up right to something I'm looking for.
 
-[02:29:59] Caller 49 (Pamela):  
 It happens to me all the time. It's like a gift or something, and I opened the page to to three seven seven, which in my book was the King James, and it was the Book of Proverbs. And I get a certain feeling when I know I'm right about something. And I prayed and prayed, and I kept getting the same thing. So three seven seven.
 
 [02:30:21] Art Bell:  
@@ -2183,12 +2047,8 @@ Hi, good afternoon, good morning, I should say.
 Yes. Yes.
 
 [02:30:41] Caller 50 (Craig):  
-My prediction is that the United States will actually officially announce a trade union with Canada and Mexico, making a North American trade group, and that
+My prediction is that the United States will actually officially announce a trade union with Canada and Mexico, making a North American trade group, and that the U.S.
 
-[02:30:53] Caller 50 (Craig):  
-The U.S.
-
-[02:30:54] Caller 50 (Craig):  
 Dollar will become the basis currency for all three nations.
 
 [02:30:59] Art Bell:  
@@ -2255,10 +2115,7 @@ You too.
 Right. Let's see if we can fit one more in, John, in Bonney Lake, Washington. You're on the air.
 
 [02:33:11] Caller 52 (John):  
-Hi, Art. My prediction is due to a dream and and to just like an inner ear hearing, like a spiritual inner ear hearing that this year, you know, two thousand seven, our troops in the Middle East are going to be put upon by a huge surprise attack, and that there's an aircraft carrier and its units that are going to be obliterated by something that's called a sunbird missile that the Iranians
-
-[02:33:51] Caller 52 (John):  
-Have.
+Hi, Art. My prediction is due to a dream and and to just like an inner ear hearing, like a spiritual inner ear hearing that this year, you know, two thousand seven, our troops in the Middle East are going to be put upon by a huge surprise attack, and that there's an aircraft carrier and its units that are going to be obliterated by something that's called a sunbird missile that the Iranians have.
 
 [02:33:52] Art Bell:  
 Wow!

@@ -83,7 +83,7 @@ Yes,
 And so I just felt there was like an evil spirit in the statue. And then on a few other occasions, I was scared to death. So we just we threw it out, not in front of our building, but we walked a few blocks down. You know.
 
 [00:04:58] Art Bell:  
-All right, you're you're now thirty six years old, huh?
+All right, you're now thirty six years old, huh?
 
 [00:05:01] Stephanie:  
 Right.
@@ -338,7 +338,7 @@ The Teletubbies started singing.
 By themselves, yeah. We were petrified. We woke up. We were like shaken and scared. I threw them out. You know, I threw them out.
 
 [00:13:52] Art Bell:  
-You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and and I'll I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
+You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and and I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
 
 [00:14:14] Stephanie:  
 I know, I appreciate it because I would like to, you know, I mean, if there's something here, if someone did, you know, some evil spirit here, I definitely wanted to get out of this house.
@@ -1072,7 +1072,6 @@ Well, my first storm chase, believe it or not, at age 12, I got the wacky idea h
 [00:51:25] Art Bell:  
 Oh, really?
 
-[00:51:25] Art Bell:  
 And you actually had an NDE?
 
 [00:51:28] Warren Faidley:  
@@ -1097,7 +1096,7 @@ Yeah, and I mean that's all over the country. You can talk to people that will t
 Something major is in the middle of a change. That's right, and so you really kind of work at the macro level. In other words, you look for a major event of some sort, and you make your way to it for photographic, photographic and journalistic reasons. So your material appears, I guess, all over the place, huh?
 
 [00:54:09] Warren Faidley:  
-All over the world. I've been published in probably almost every news magazine, certainly here in the United States, and even in foreign countries. And it's amazing some of the things weather photos are used for. I've I've seen them used everything from puzzles to on cigarette lighters, billboards, you name it. There's when you think about it, if you consciously think about it, pick up a magazine in your house right now, you'll probably find a stock type weather photo.
+All over the world. I've been published in probably almost every news magazine, certainly here in the United States, and even in foreign countries. And it's amazing some of the things weather photos are used for. I've seen them used everything from puzzles to on cigarette lighters, billboards, you name it. There's when you think about it, if you consciously think about it, pick up a magazine in your house right now, you'll probably find a stock type weather photo.
 
 [00:54:36] Art Bell:  
 So, you know, that's really true. I really hadn't thought a lot about that. So there's really a pretty good market for what you do.
@@ -1283,7 +1282,7 @@ Something big is going to happen. Now, there are many days when the atmosphere i
 Okay, a lot of people are asking. I get these fast blast computer messages while I'm on the air, and they're saying you keep using the term straight line winds. In my opinion, that's what we had here today was straight line winds approaching 100 miles an hour. Now, what does straight line mean versus? I guess obviously a tornado is a twister. It's in rotation, right?
 
 [01:05:50] Warren Faidley:  
-Correct. Straight line winds are just one direction. Yeah. In other words, when when for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction with a tornado, you have circulation, so the damage would be in a different type of pattern. And weather, our researchers or the people that go out and do damage surveys will look for this. They'll they'll go and look weather data and see which way the wind was blowing and see if the the if the damage relates to that. Of course, today there was no question; it was it was straight line winds.
+Correct. Straight line winds are just one direction. Yeah. In other words, when when for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction with a tornado, you have circulation, so the damage would be in a different type of pattern. And weather, our researchers or the people that go out and do damage surveys will look for this. They'll go and look weather data and see which way the wind was blowing and see if the the if the damage relates to that. Of course, today there was no question; it was it was straight line winds.
 
 [01:06:22] Art Bell:  
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm.
@@ -1415,7 +1414,7 @@ And they just freeze.
 And they freeze, and and they're very hard to to to. It's very hard to judge distance and speed because it's such an odd phenomenon. It's just not something you see every day.
 
 [01:14:44] Art Bell:  
-They've they've had tornadoes do some pretty strange things, like for example, stay in one spot for 20 minutes and dig a hole in the ground.
+They've had tornadoes do some pretty strange things, like for example, stay in one spot for 20 minutes and dig a hole in the ground.
 
 [01:14:52] Warren Faidley:  
 Well, I don't know. I know that tornadoes can move in very odd directions, and the majority of tornadoes move, you know, towards the northeast. That's or towards the the east,
@@ -1580,7 +1579,7 @@ You know, there's some researchers in Oklahoma that are doing doing that right n
 Oh, that's an interesting term.
 
 [01:28:39] Warren Faidley:  
-So they're they're learning. I mean, for example, they found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if if I remember right, on this day, I believe there were some existing on on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
+So they're learning. I mean, for example, they found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if if I remember right, on this day, I believe there were some existing on on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
 
 [01:28:58] Art Bell:  
 Just as a matter of interest, since you do this as a full time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
@@ -1588,7 +1587,6 @@ Just as a matter of interest, since you do this as a full time profession, when 
 [01:29:13] Warren Faidley:  
 No, you know I enjoy that. I really enjoy a nice day.
 
-[01:29:16] Warren Faidley:  
 I really do. You know, I don't enjoy the death and destruction.
 
 [01:29:19] Art Bell:  
@@ -1700,7 +1698,7 @@ I don't remember there being a real strong cold front associated as you normally
 So, so in other words, what we had is what's headed their way to cause part of the problem.
 
 [01:34:52] Warren Faidley:  
-It's heading their way. That the the strong winds when you mix that with you know when you mix any kind of a strong wind with with surface heating dew points, you're you're looking for trouble, and that's obviously what they're seeing here.
+It's heading their way. That the the strong winds when you mix that with you know when you mix any kind of a strong wind with with surface heating dew points, you're looking for trouble, and that's obviously what they're seeing here.
 
 [01:35:05] Art Bell:  
 And by the way, folks, if you click on that little map, it gives you a big map, and then it gives you all the explanation. That's really a cool link.
@@ -2027,7 +2025,7 @@ Yeah, you don't want. And the other thing is, you run the risk of of being in fr
 That's a good point. So, so in other words, it's generally an old wives' tale, and you might as well keep everything closed.
 
 [01:55:28] Warren Faidley:  
-You're you're much safer doing that. You're more you're you're much safer to be seeking shelter and and thinking about yourself rather than worrying about that. Like I say, debris flying through the air is going to take out those windows. You know, no matter no matter what you do.
+You're much safer doing that. You're more you're much safer to be seeking shelter and and thinking about yourself rather than worrying about that. Like I say, debris flying through the air is going to take out those windows. You know, no matter no matter what you do.
 
 [01:55:40] Art Bell:  
 All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.

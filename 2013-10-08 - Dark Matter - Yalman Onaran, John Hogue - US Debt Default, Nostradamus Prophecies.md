@@ -101,7 +101,7 @@ Yeah, I I was asked this yesterday as well. I was on another show, and in a diff
 I have friends too. I agree with you. But even beyond that, Yalman, the dollar they say would tank, meaning the dollar would be worth less, and then at the same time, inflation would begin. So the dollar that's now worth less won't buy much.
 
 [00:31:34] Yalman Onaran:  
-Right, those are all possibilities, and and that means you know when we when we travel anywhere or the goods we buy here are are gonna be more expensive. Even the goods from China that are cheap because you know they're they're made cheaper there would would be worth more because because the dollar would be worth less. So, I mean, it could be all kinds of things, and and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to twelve percent unemployment and and millions of people are are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that that I I just can't. I mean, I hope they realize that that it's not only one side of it. There are so many sides to this equation that that one has to consider, and and they don't go there.
+Right, those are all possibilities, and and that means you know when we when we travel anywhere or the goods we buy here are are gonna be more expensive. Even the goods from China that are cheap because you know they're made cheaper there would would be worth more because because the dollar would be worth less. So, I mean, it could be all kinds of things, and and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to twelve percent unemployment and and millions of people are are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that that I I just can't. I mean, I hope they realize that that it's not only one side of it. There are so many sides to this equation that that one has to consider, and and they don't go there.
 
 [00:32:51] Art Bell:  
 Okay, well, there are some people making the argument that look, even if we default, you mentioned it earlier. Some people are saying, okay, fine, let's have it default and see how it goes. It's my understanding that right now the money we they you know they say, oh it'll be all right because you know we we get enough money every month to cover well frankly either our payments that we have to make on what we borrowed or all of these social programs, social security, support checks, I don't know, food stamps, all that kind of stuff. So we could do one or the other, but but not both on a month to month basis. Is that about right?
@@ -203,7 +203,7 @@ Yeah, I mean this is me. And the thing is that when I finally had the courage to
 Current is not listening.
 
 [00:51:39] John Hogue:  
-Well, they'll they'll forgive me. They were great crazy women. A lot of, a lot of, they're all my friends now, so it's okay. The, but I had to. I mean, it wasn't their fault. It was my fault of disempowerment. I was the one who was in a pattern, and I had to take a look at myself, and I had to look at stupid working in me, and and making my relationships uncreative, and not nourishing. Maybe there was the thrill, but there was also the price, and I think you could expand that out to anything. People in this country have not taken stock about how, since Vietnam, we've been going into the same mistake and trying to repeat it again and again in civil wars, starting with Vietnam to civil wars in Syria, and all the civil wars in between Afghanistan, Iraq, all of that. Civil war we actually created it, and we're not learning. And we tried again to get Russia into one just last a few weeks ago. And then what fortunately happened was a little cosmic joke called joke diplomacy at HogueProphecy dot com, where I have a whole article that everybody can read right now, which is going to be related to a lot of what we're possibly going to talk about tonight. And and basically, joke was picked up by Putin and his and Lavrov, his his foreign minister and they ran with it and now basically it's afforded an attempt to make a war.
+Well, they'll forgive me. They were great crazy women. A lot of, a lot of, they're all my friends now, so it's okay. The, but I had to. I mean, it wasn't their fault. It was my fault of disempowerment. I was the one who was in a pattern, and I had to take a look at myself, and I had to look at stupid working in me, and and making my relationships uncreative, and not nourishing. Maybe there was the thrill, but there was also the price, and I think you could expand that out to anything. People in this country have not taken stock about how, since Vietnam, we've been going into the same mistake and trying to repeat it again and again in civil wars, starting with Vietnam to civil wars in Syria, and all the civil wars in between Afghanistan, Iraq, all of that. Civil war we actually created it, and we're not learning. And we tried again to get Russia into one just last a few weeks ago. And then what fortunately happened was a little cosmic joke called joke diplomacy at HogueProphecy dot com, where I have a whole article that everybody can read right now, which is going to be related to a lot of what we're possibly going to talk about tonight. And and basically, joke was picked up by Putin and his and Lavrov, his his foreign minister and they ran with it and now basically it's afforded an attempt to make a war.
 
 [00:53:21] Art Bell:  
 Although you know what I think, you know what I think happened. I think that when Obama went there and talked with Putin, they said, " Oh well, there there was nothing to talk about." Well, baloney. I think that they did, in fact, talk this out. This whole Syria thing. That's my opinion. Anyway, listen. Is Syria mentioned in in all of Nostradamus? Is there anything mentioned about Syria?
@@ -433,7 +433,6 @@ I mean, you know, he he would say at a time when people were in bullock carts an
 [01:33:02] Art Bell:  
 That's amazing.
 
-[01:33:04] Art Bell:  
 And so everybody understands these were made in in what time span, please?
 
 [01:33:10] John Hogue:  
@@ -449,7 +448,7 @@ Two great scourges would hit two port city ports on the ocean with an invisible 
 Those things are remarkable, nothing short of remarkable, for him to have made those predictions when he did, and for us to have seen them come true.
 
 [01:36:17] John Hogue:  
-Well, and I love how people who who make a career putting Nostradamus down. I love how they're kind of predatory. It's like if you look at Nostradamus's prophecies as a big herd of wildebeest, and you're some skeptical lion, you're not going to go against the horns of the really powerful wildebeest. You're going to take the weak ones, the ones that are open to interpretation. You're you're not going to actually have to answer for these things, and when they do, they're so lame and so like. I mean, I'd love, you know, I do a lot of work with prophets, and there are a lot of them that I've dumped over the last thirty years because they just weren't for real. This this prophet is a lot of trouble for me because it's a lot of study and work. And if there wasn't anything here, I would have dumped Michel de Nostredame a long time ago.
+Well, and I love how people who who make a career putting Nostradamus down. I love how they're kind of predatory. It's like if you look at Nostradamus's prophecies as a big herd of wildebeest, and you're some skeptical lion, you're not going to go against the horns of the really powerful wildebeest. You're going to take the weak ones, the ones that are open to interpretation. You're not going to actually have to answer for these things, and when they do, they're so lame and so like. I mean, I'd love, you know, I do a lot of work with prophets, and there are a lot of them that I've dumped over the last thirty years because they just weren't for real. This this prophet is a lot of trouble for me because it's a lot of study and work. And if there wasn't anything here, I would have dumped Michel de Nostredame a long time ago.
 
 [01:37:09] Art Bell:  
 All right, is there is there a modern? Has there been since his time anybody that you would consider to be in the same class as Nostradamus?
@@ -620,7 +619,7 @@ You want to make one now? Is is it going to be Hillary next?
 I still, I'm still not there with it yet. I usually make that prediction about 18 months in, and I am still delving into it. I think what it hinges a lot on what's happening with next week with the shutdown, the government turning into the debt ceiling thing, and whether that creates a backlash for the midterm election primaries that might actually.
 
 [02:05:43] Art Bell:  
-Wait a minute, you're you're saying that you're waiting for events to show you who's going to be up and who's going to be down? No, it's not good in the field.
+Wait a minute, you're saying that you're waiting for events to show you who's going to be up and who's going to be down? No, it's not good in the field.
 
 [02:05:50] John Hogue:  
 Well, no. All right, now come on. You gotta you gotta look at my website and see that when I made the prediction that Barack Obama.
@@ -764,7 +763,7 @@ You're predicting that that is going to happen. The Tea Party will split from th
 Yes.
 
 [02:14:05] Art Bell:  
-Wow. I guess that's possible. We'll we'll certainly write that down as a as a prediction. Yes. Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
+Wow. I guess that's possible. We'll certainly write that down as a as a prediction. Yes. Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
 
 [02:14:15] Caller 2 (Kelly):  
 Good evening, gentlemen. How are you?
@@ -887,7 +886,7 @@ I see. All right. Well, I'm still waiting for these people. Other than that one 
 Yeah, where are all you hit and runners?
 
 [02:22:44] Art Bell:  
-Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, " Look, something like they're they're selling." Well, all right. They're trying to sell me on on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
+Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, " Look, something like they're selling." Well, all right. They're trying to sell me on on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
 
 [02:23:15] Caller 5:  
 Hello.
@@ -1070,10 +1069,10 @@ Politics question almost. Yes, I I'm developing a book on it. A lot of people th
 I would like to know what is beyond politics. Lay it on us. Beyond democracy. Democracy. I'm sorry. Well,
 
 [02:34:12] Unknown Speaker 8:  
-I'm ready. I'm ready for something better. I think a lot
+I'm ready. I'm ready for something better. I think a lot of.
 
 [02:34:16] Unknown Speaker 9:  
-Of. What is it? Yes. What is it? What is
+What is it? Yes. What is it? What is
 
 [02:34:17] Art Bell:  
 It? What is it?
@@ -1225,7 +1224,6 @@ All right.
 [02:45:55] John Hogue:  
 And he also asked about President Obama's legacy.
 
-[02:45:59] John Hogue:  
 I think, in the end, strangely enough, though it doesn't feel like now, he will be remembered more positively for Obamacare than negatively. I think it'll be one of the things he can take out of this presidency and historically crow about. But it'll take twenty years.
 
 [02:46:15] Art Bell:  
@@ -1306,7 +1304,6 @@ You did. You did. You did. So, George, I took that out. Yeah, you.
 [02:50:32] Caller 12 (George):  
 Oh, I'm sorry.
 
-[02:50:34] Caller 12 (George):  
 I thought I said Martinez. That's where.
 
 [02:50:36] Art Bell:  
@@ -1346,7 +1343,7 @@ Hi. Okay. Is it me?
 It is you. Who else could it be?
 
 [02:52:25] Art Bell:  
-No, you know what? That's really unfair. We're we're going to do something about this. Poor people who call up. up-they're always asking, " Is it me?" And that's-I understand why. They have no-we got many, many lines, right? We have many lines, and so we've got to do something. I want a big gong or something that so people know when they're on the air. Go ahead, ma'am.
+No, you know what? That's really unfair. We're going to do something about this. Poor people who call up. up-they're always asking, " Is it me?" And that's-I understand why. They have no-we got many, many lines, right? We have many lines, and so we've got to do something. I want a big gong or something that so people know when they're on the air. Go ahead, ma'am.
 
 [02:52:44] Caller 13:  
 Oh, okay, Art, you're fabulous. Thank you for coming back.
@@ -1421,7 +1418,7 @@ No, not in any distance. Not, not soon. No. I think I am now updating the last p
 Why don't you call it? Why don't you call it the last last pope?
 
 [02:56:32] John Hogue:  
-Well, interesting thing about the last pope, the almost last, the last, yes. It's like those those the son of this, this the grandson of that, yes. Yeah. In the movies, yeah, it's a the problem with the the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
+Well, interesting thing about the last pope, the almost last, the last, yes. It's like those those the son of this, this the grandson of that, yes. Yeah. In the movies, yeah, it's a the problem with the the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
 
 [02:57:46] Art Bell:  
 All right, John, we have such little time. I need a yes or no answer. Alien life.
@@ -1538,7 +1535,7 @@ Bonds away. That's the way to end a program, John. That's the way to do it, budd
 I know it's gritty. I like it.
 
 [03:02:54] Art Bell:  
-Yeah, we'll we'll you gritty. That's what we are, gritty. You take care, buddy. We'll do it again.
+Yeah, we'll you gritty. That's what we are, gritty. You take care, buddy. We'll do it again.
 
 [03:02:59] John Hogue:  
 Okay,

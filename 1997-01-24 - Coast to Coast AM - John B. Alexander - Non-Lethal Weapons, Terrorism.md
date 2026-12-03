@@ -100,7 +100,7 @@ Right.
 We did that conventionally, and then, as far as you know, there is no truth to that rumor.
 
 [00:12:07] John B. Alexander:  
-No, I've I've heard several rumors about various kinds of computer attacks that were supposed to be done. There was another one that their air defense missiles supposedly had a reverse switch in things they had bought from the French. But again, I've seen nothing hard that would substantiate that.
+No, I've heard several rumors about various kinds of computer attacks that were supposed to be done. There was another one that their air defense missiles supposedly had a reverse switch in things they had bought from the French. But again, I've seen nothing hard that would substantiate that.
 
 [00:12:28] Art Bell:  
 All right, doctor. When you first began presenting the the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing.
@@ -162,7 +162,6 @@ I do.
 [00:18:01] John B. Alexander:  
 And part of it was intensive. Remember, they had fought a war for about eight years with Iran, and one of the things they had learned in that war, basically a ground war, was if you stayed in your tank, you could survive. And they were not prepared for our precision weapons and our day-night capability to find them and destroy the tanks. So very quickly, we got the you know they would found out tanks could be hit. So we dropped leaflets on them and say, you know, we don't care about you. Don't be in your tanks because we're going to destroy them.
 
-[00:18:37] John B. Alexander:  
 Another major operation that was quite successful is to go in and they again simple things dropping leaflets, and they went to a specific area, and they said, " Do not be here tomorrow, because the largest non nuclear explosion that has ever occurred is going to occur at this site tomorrow." And then they dropped the biggest non nuclear bomb that has ever been dropped-the huge explosion.
 
 [00:18:59] Art Bell:  
@@ -480,7 +479,7 @@ Yeah. I've also seen it done, and I forget whether it was at Los Alamos or White
 Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. [passage omitted] And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's that's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
 
 [00:58:37] Art Bell:  
-What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're we're not doing it.
+What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're not doing it.
 
 [00:58:59] John B. Alexander:  
 No, I think we are.
@@ -899,7 +898,7 @@ Well, I think it tends to lead towards a sense of isolationism, and and we see t
 Well, I've had occasion to do some interesting travel in the last few years. I went into Communist China, up into Canton, some other areas, and I think the American people, if they really realize economically what was going on in China right now, scare the hell out of them. They don't have the slightest idea of the scale of economic activity that's gearing up in China right now. No idea at all. Yeah,
 
 [01:50:43] John B. Alexander:  
-twenty-eight percent growth rate year before last.
+Twenty-eight percent growth rate year before last.
 
 [01:50:45] Art Bell:  
 That's right. I was also, Doctor, in Moscow and did some travel in Russia, St. Petersburg, elsewhere, and what I found was not what I expected. I expected great change. And what I saw was change at the margins, economically, but politically, they are a total basket case,
@@ -908,7 +907,7 @@ That's right. I was also, Doctor, in Moscow and did some travel in Russia, St. P
 Right?
 
 [01:51:10] Art Bell:  
-And they are a basket case with nuclear devices that they they're they're not very well in control of, frankly.
+And they are a basket case with nuclear devices that they they're not very well in control of, frankly.
 
 [01:51:18] John B. Alexander:  
 That's correct. And when I talked before about the potential for you know conventional threats that are out there, a rearmed Russia or subset of the former Soviet Union is not out of the question.
@@ -1130,7 +1129,7 @@ And we laid some stuff out there, and he says, " My God, can we do that? Can the
 Well, let's get to them then. Insidious systems like what?
 
 [02:11:24] John B. Alexander:  
-Oh, I was talking there. One of the sensitive systems we didn't talk about, or the whole field of biology. We have a conundrum arising therein. We have said we will not do biological warfare, and let's eliminate people. We're not we're not going to talk about viruses or anything that attack people, but let's talk about material. There are bugs that will eat virtually anything. I used to be say, look at all the interesting things. I now say I don't know anything that we can't have some naturally occurring organism that will destroy it. Now on one hand we have a burgeoning biochemistry initiative because trash is a global problem. So we're we're looking at bugs that eat trash because they're good. On the other hand we're saying well we wouldn't use them for war. So you're actually developing the systems and the only thing we're discussing is whether or not you use them and under what circumstance. Now that's a classic where I say if well even if you don't want to develop it or use it you better understand it because other people might use them.
+Oh, I was talking there. One of the sensitive systems we didn't talk about, or the whole field of biology. We have a conundrum arising therein. We have said we will not do biological warfare, and let's eliminate people. We're not we're not going to talk about viruses or anything that attack people, but let's talk about material. There are bugs that will eat virtually anything. I used to be say, look at all the interesting things. I now say I don't know anything that we can't have some naturally occurring organism that will destroy it. Now on one hand we have a burgeoning biochemistry initiative because trash is a global problem. So we're looking at bugs that eat trash because they're good. On the other hand we're saying well we wouldn't use them for war. So you're actually developing the systems and the only thing we're discussing is whether or not you use them and under what circumstance. Now that's a classic where I say if well even if you don't want to develop it or use it you better understand it because other people might use them.
 
 [02:12:43] Art Bell:  
 Well you're exactly right. Give me an example of you say there are bugs that would eat trash. Interesting, but very scary. If you apply that technology to the battlefield, how how would you apply that technology theoretically to the battlefield? Sure.
@@ -1190,7 +1189,7 @@ Uh huh.
 And of course, when I said, " Oh, you mean the Amazing," he said, " I would die for Randi."
 
 [02:16:01] Caller 8:  
-Oh, you're that guy. Yes, I heard about you. Now they're they're obviously very very skeptical people, and and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
+Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
 
 [02:16:22] John B. Alexander:  
 Well, what I want to talk to them about is the incident that we discussed some time ago, and that would be my challenge Randi, and by the way, his challenge is nonsense. It's absolutely unwinnable. Now, if you ever read the fine print in it, but I want to see them. We're not the magician, but a naive subject, i.e., a person that has no connection to them whatsoever, picks it up and has these spectacular spontaneous events happen again. I want to emphasize that happen sometimes. Does not happen all the time, but I've seen it happen too frequently without magicians around and without people of any motivation to be fraudulent and under close scrutiny.
@@ -1326,7 +1325,6 @@ Incompetence. All right. I've got a confidential source who would like me to ask
 [02:30:45] John B. Alexander:  
 Talking about fire retardant.
 
-[02:30:49] John B. Alexander:  
 Halon's a gas. It's used for putting out fires.
 
 [02:30:53] Art Bell:  
@@ -1522,7 +1520,7 @@ Don't want a pilot. I want to fly with a pilot who's epileptic.
 Two of us. First time caller line. You're on the air with Doctor Alexander. Hello.
 
 [02:41:23] Caller 15:  
-Yeah. Hi. I've I've got a comment and a question.
+Yeah. Hi. I've got a comment and a question.
 
 [02:41:26] Art Bell:  
 All right. Where are you?

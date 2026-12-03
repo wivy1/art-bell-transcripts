@@ -271,10 +271,8 @@ So blends over B10 are actually selling cheaper than diesel fuel. But in in
 [00:28:11] Art Bell:  
 I come back to where we started.
 
-[00:28:13] Art Bell:  
 You said more expensive.
 
-[00:28:14] Art Bell:  
 How much more expensive by the gallon?
 
 [00:28:16] Joe Jobe:  
@@ -293,10 +291,7 @@ Now, now let's track along here. If the price of regular diesel and gasoline con
 Yes. Well, biodiesel is becoming as diesel fuel prices rise. Biodiesel is becoming more and more head to head cost competitive. You know, when I started with the National Biodiesel Board eight years ago, I was, you know, we were doing testing and demonstration. We tested biodiesel in in every diesel engine type and every diesel engine application. More than fifty million successful road miles, and so we were buying it to do testing with. And I was paying routinely six dollars a gallon. And at that time, diesel fuel bulk wholesale diesel fuel was about forty cents a gallon. This bulk wholesale diesel.
 
 [00:29:47] Art Bell:  
-This
-
-[00:29:47] Art Bell:  
-Is back during an early testing phase.
+This is back during an early testing phase.
 
 [00:29:50] Joe Jobe:  
 This was back during during the late ' 90s. During that, you know, in that same time period, diesel fuel bulk wholesale diesel fuel has more than tripled.
@@ -319,7 +314,6 @@ The other thing is Joe, and the reason I'm so anxious, and I know the reason Wil
 [00:30:56] Joe Jobe:  
 America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get eighty percent protein meal and twenty percent oil.
 
-[00:31:12] Joe Jobe:  
 The protein meal is used for food and feed, and the oil is used for cooking oil and salad dressings.
 
 [00:31:19] Art Bell:  
@@ -452,7 +446,7 @@ It is escorting you all through the weekend. How you doing? It's a beautiful one
 Good evening, Art.
 
 [00:49:23] Art Bell:  
-Ebola, Doctor. Americans have heard about Ebola and now Marburg, they're they're similar. Can you describe, for example, the Marburg virus? What we know about it, what it is, and what it does?
+Ebola, Doctor. Americans have heard about Ebola and now Marburg, they're similar. Can you describe, for example, the Marburg virus? What we know about it, what it is, and what it does?
 
 [00:49:39] Ronald Klatz:  
 Well, it's a relatively new virus. It's a rather rare virus. There's only been a few outbreaks in history. It was only discovered, oh, really, not that very long ago. Marburg, I believe, was was first identified in 1967.
@@ -706,7 +700,6 @@ Well, thanks, Art. Send everyone to my home, why don't you?
 [01:14:01] Art Bell:  
 You're in Chicago.
 
-[01:14:02] Art Bell:  
 You're in Chicago, right?
 
 [01:14:03] Ronald Klatz:  
@@ -842,10 +835,7 @@ Yes, I wonder if we've recognized the threat of a potential terrorist getting ho
 Well, I don't think there is any containment going on right now. I don't. I haven't read about any any plans for containment or for screening screening people coming back from Africa. Or, I mean, I don't think that you know to to be to be fair though. I mean, this is you know not to incite panic. This is again, this is a problem that's in its very early stages. This is not a pandemic. This is not a disease that has spread beyond the local environments of you know of a couple of countries in Africa. Not that it can't, not that it couldn't spread, you know, you know, very quickly. But so far, there's no indication of that. And again, because it kills so quickly, and this is not good news. But the you know the the the the not so bad news is is that these types of viruses, these type of of infection of of of infections, tend not to become pandemics. They tend to burn themselves out very quickly. That's why you haven't seen large groups of people dying from Ebola or from other rapidly.
 
 [01:23:12] Art Bell:  
-Yes, but
-
-[01:23:12] Art Bell:  
-See, this virus, doctor, is not working right. in other words, it's not working right. Normally, a virus, if I understand the way nature works, if it's too deadly, as you point out, then it's like a little brush fire, and it burns itself out because you know the people get it die very quickly, too quickly. They don't get a chance to spread, so the virus usually adapts by becoming perhaps a little less deadly, so that it can be spread more efficiently. But in this case, we've got two things that I don't understand. One, this is obviously far more deadly than anything we've seen before with Marburg by a gigantic percentage, so it's going in the wrong direction. And number two, it would seem to have not only become more deadly, but also now be possibly spread, you know, through as you pointed out the the air, which is such a horrible thing to even contemplate. So, you know, it's very suspicious.
+Yes, but see, this virus, doctor, is not working right. in other words, it's not working right. Normally, a virus, if I understand the way nature works, if it's too deadly, as you point out, then it's like a little brush fire, and it burns itself out because you know the people get it die very quickly, too quickly. They don't get a chance to spread, so the virus usually adapts by becoming perhaps a little less deadly, so that it can be spread more efficiently. But in this case, we've got two things that I don't understand. One, this is obviously far more deadly than anything we've seen before with Marburg by a gigantic percentage, so it's going in the wrong direction. And number two, it would seem to have not only become more deadly, but also now be possibly spread, you know, through as you pointed out the the air, which is such a horrible thing to even contemplate. So, you know, it's very suspicious.
 
 [01:24:12] Ronald Klatz:  
 Oh, it's entirely suspicious. Well, you know all the and you know all the bad news within you know with you know, when I was in medical school, you know, AIDS was the big news because you know you heard of a new disease maybe once every decade. You know, West Nile virus was first identified in 1937, dengue in 1950, Marburg in 1967. You know, these diseases didn't come up, you know, like every like like today, today it's almost a disease of the month club.
@@ -1304,7 +1294,7 @@ It's looking that way, isn't it?
 Yes,
 
 [01:55:13] Ronald Klatz:  
-It's really looking that way. I mean, we're we're on the cusp of so many fantastic new technologies. Robotics is coming on strong. Nanotechnology has tremendous potential. You know, alternative energy sources are, you know, are are real now.
+It's really looking that way. I mean, we're on the cusp of so many fantastic new technologies. Robotics is coming on strong. Nanotechnology has tremendous potential. You know, alternative energy sources are, you know, are are real now.
 
 [01:55:33] Art Bell:  
 Oh, listen! I'm so on to nanotechnology. I've actually talked to people now, doctor, who confirm that there's already a paint you can paint your house with. This paint and supply the power to your house.
@@ -1346,7 +1336,7 @@ Oh, that's that's this is kind of like I said, this is frightening stuff. So we 
 And either to become immortal or to erase the possibility of ever becoming immortal, much less living what we consider now to be a normal lifespan.
 
 [01:58:55] Ronald Klatz:  
-Very true, Art. Very true. You've you've pretty much hit on the kernel of my angst.
+Very true, Art. Very true. You've pretty much hit on the kernel of my angst.
 
 [01:59:02] Art Bell:  
 Yes, your angst. It's and
@@ -1373,10 +1363,7 @@ Yes,
 I mean everything was go go go. You know, you know everything was looking good. The world was a was a very bright place seven years ago, and for some reason, for some very strange reason, the world is not quite as I'm not quite as optimistic today. Because mostly because the world events.
 
 [01:59:51] Art Bell:  
-It really
-
-[01:59:52] Art Bell:  
-Is strange. I mean, think of it. We went from the celebration of the end of the Cold War. The Berlin Wall comes tumbling down.
+It really is strange. I mean, think of it. We went from the celebration of the end of the Cold War. The Berlin Wall comes tumbling down.
 
 [01:59:59] Ronald Klatz:  
 That's right. Now we don't have to worry about atomic warfare. Right, we can you know we can live as one as one you know you know as one unified planet. You know,
@@ -1457,16 +1444,10 @@ All right, I can't say I don't want to be number fifty-one.
 God, are you really that worried? I mean, are you that worried that?
 
 [02:05:07] Ronald Klatz:  
-No,
-
-[02:05:08] Ronald Klatz:  
-I guess I'm not that worried, but I don't want to. You know, as as I'm still a physician and a scientist, and I have to talk from, even though I'm happy to speculate with you, I still have to stand on things that I can substantiate. And so it's anything else would be wild speculation on my part. My point is that I'm afraid. My point is that I'm concerned that I don't have answers, and I'm used to having answers. I'm an answer guy, and the people that I know and respect who are answer guys don't have the answers either. Things don't make sense, or they don't fit, and they should fit. And why don't they? And if they don't, is there a reason for that?
+No, I guess I'm not that worried, but I don't want to. You know, as as I'm still a physician and a scientist, and I have to talk from, even though I'm happy to speculate with you, I still have to stand on things that I can substantiate. And so it's anything else would be wild speculation on my part. My point is that I'm afraid. My point is that I'm concerned that I don't have answers, and I'm used to having answers. I'm an answer guy, and the people that I know and respect who are answer guys don't have the answers either. Things don't make sense, or they don't fit, and they should fit. And why don't they? And if they don't, is there a reason for that?
 
 [02:05:56] Art Bell:  
-Yeah, I'm as puzzled as as you are. Things are happening that are not explained, and there
-
-[02:06:03] Art Bell:  
-Are
+Yeah, I'm as puzzled as as you are. Things are happening that are not explained, and there are
 
 [02:06:03] Ronald Klatz:  
 Black things. That's the point.
@@ -1583,10 +1564,7 @@ The whole thing. The world doesn't need to be a. There's no need for hate anymor
 But this is the the most perplexing aspect of the whole thing. As we race toward these wonderful possibilities that you describe so enthusiastically, we're also in the race with these idiots who want everything destroyed. They really do. I believe I'm believing they want everything destroyed. Anyway, it was just an example of the kind of evil-minded, horrid, hate stuff out. Anyway, listen.
 
 [02:17:25] Ronald Klatz:  
-One
-
-[02:17:26] Ronald Klatz:  
-More thing I want before we before we end tonight, we really should talk about the Codex and the risk to personal health freedoms because
+One more thing I want before we before we end tonight, we really should talk about the Codex and the risk to personal health freedoms because
 
 [02:17:33] Art Bell:  
 What what is the Codex
@@ -1622,7 +1600,7 @@ We already hear of SWAT teams batting down the doors of health food stores aroun
 Yes.
 
 [02:19:47] Art Bell:  
-And and and they're they're getting the doors are getting bashed in for what?
+And and and they're getting the doors are getting bashed in for what?
 
 [02:19:53] Ronald Klatz:  
 Good question. Well, the latest, you know, there's all these little scares. You know, ephedra was dangerous, even though ephedra was used in medicine and by the public for the last two thousand years. Suddenly, ephedra was this demonized drug that had to be banned by the FDA.
@@ -1691,10 +1669,7 @@ Ma'am. There you are.
 Thank you, Art. And I think the guy that left you that note is just a very unevolved, probably a teenager. That's
 
 [02:24:05] Art Bell:  
-Yeah, but you know it. Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping you know
-
-[02:24:35] Art Bell:  
-Good records?
+Yeah, but you know it. Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping you know Good records?
 
 [02:24:36] Ronald Klatz:  
 Well, I I can't figure it out.
@@ -1718,10 +1693,7 @@ Yes,
 Right. Are they? Let me ask you this honestly: Have you talked with them privately, and are they privately concerned about these stories?
 
 [02:25:32] Ronald Klatz:  
-Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, " Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine,
-
-[02:25:57] Ronald Klatz:  
-And so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
+Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, " Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
 
 [02:26:20] Unknown Speaker 3:  
 You're in
@@ -1735,7 +1707,6 @@ You're the first doctor that I've heard say this in public.
 [02:26:27] Ronald Klatz:  
 Well, maybe I'm just foolish.
 
-[02:26:28] Ronald Klatz:  
 I should keep my mouth.
 
 [02:26:31] Art Bell:  
@@ -1763,7 +1734,7 @@ Yeah, you know that's a really good question. I think there are. Let me ask this
 There are there are ways to sequence sequence tissues or sequence genetics in an organism and see how closely or not so closely those sequences occur in nature, and if there's a real aberration, you know, does this fit? There are ways of doing that, but again, it's outside of my area of expertise. I'm not involved in those types of forensics.
 
 [02:27:55] Art Bell:  
-Well, wait a minute. You're you're saying there is a way. There
+Well, wait a minute. You're saying there is a way. There
 
 [02:27:58] Ronald Klatz:  
 Are ways to get indications, but there is not. I don't think there is an absolute hundred percent way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
@@ -1913,10 +1884,7 @@ First time caller line, you're on the air with Dr. Ronald Klatz. Good morning.
 Yes, I want to ask what kind of psychological profile is done on some of these biologists to make sure when they go in and do research that they're not harboring either some jihadist type feelings or racial type hatred.
 
 [02:39:19] Art Bell:  
-My
-
-[02:39:19] Art Bell:  
-God, is that a good question? Yeah, I got it. I've got it, sir. Thank you. It's a superb question. When we send up space astronauts, astronauts into space rather, we give them a battery of psychological tests to determine they're not going to likely will not go berserk once they get up on the International Space Station or whatever. So people working with these little horrors that we've been talking about, Doctor Klatz, are they required to pass any sort of psychological certification?
+My God, is that a good question? Yeah, I got it. I've got it, sir. Thank you. It's a superb question. When we send up space astronauts, astronauts into space rather, we give them a battery of psychological tests to determine they're not going to likely will not go berserk once they get up on the International Space Station or whatever. So people working with these little horrors that we've been talking about, Doctor Klatz, are they required to pass any sort of psychological certification?
 
 [02:39:51] Ronald Klatz:  
 That's an interesting question.
@@ -2006,13 +1974,10 @@ Wow!
 And I was wondering if you guys had seen that.
 
 [02:45:56] Art Bell:  
-This
-
-[02:45:56] Art Bell:  
-Guy hasn't. How about you, Doctor?
+This Guy hasn't. How about you, Doctor?
 
 [02:45:58] Ronald Klatz:  
-I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That. you know, they in they're they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their in their growth cycle.
+I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That. you know, they in they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their in their growth cycle.
 
 [02:46:58] Art Bell:  
 But doctor, she just said nanobacteriological presence has been detected in humans on four continents. Good God!
@@ -2132,10 +2097,7 @@ Ma'am.
 Yeah, and also I another the other comment was I was watching local news today, and they had mentioned something about finding some sort of cancer-causing agents in toothpaste, and I'm wondering what your opinion is on that. And also, I'll get my question done and hang up. Do you do you foresee in the future, along with stem cell research, some sort of booster shot you could take in adulthood, basically like for a body cleansing? And that's my comment. And I'll hang up.
 
 [02:52:59] Art Bell:  
-All
-
-[02:52:59] Art Bell:  
-Right, you bet, doctor.
+All right, you bet, doctor.
 
 [02:53:02] Ronald Klatz:  
 Okay, which one, Art?

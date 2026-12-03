@@ -106,7 +106,6 @@ All right. Well, I'm sure that's certain. A lot of roofs torn off with just tarp
 [00:11:02] Joseph Meyer:  
 Well, I think when you take a look at the number of people that have gone into the shelters, we're probably looking at 50 percent less than what we had on the previous storms. We did have mandatory evacuations in a lot of counties, and we had people decide to stay in their homes. The reason for that is a lot of people felt if they had stayed behind the last time, they could have possibly reduced the damage to their dwelling by making repairs immediately during the process of the ongoing storm.
 
-[00:11:33] Joseph Meyer:  
 You know whether or not that would be true, I think would depend on where you were, but I think a lot of people decided to stay behind this time. I think economically, people could no longer afford to flee the state with the cost of gasoline and lodging. So I think a lot of people have stayed behind and they're hoping for the best that the storm somehow passes them by.
 
 [00:11:54] Art Bell:  
@@ -912,7 +911,6 @@ Is there any particular reason why Florida is the target of all this activity? A
 [01:03:30] Sean David Morton:  
 Well, you know, outside of the natural geology, I mean, you know, we've gone through about a hundred years or so where we've had a pretty. I mean, there's been some really big storms that have cut across Florida, but when you really think about it, we've had a fairly quiescent hundred years or so, and what's now happening is it seems that suddenly everything's beginning to wake up, and we're now moving into, in other words, very slow hurricane seasons. Moving into very, very rapid hurricane seasons, but once again, and let me point out the movie, The Day After Tomorrow.
 
-[01:04:02] Sean David Morton:  
 There was a lot of stuff in the press actually. Day after tomorrow, saying, " Oh, this movie's nonsense, and the science is all wrong." Well, they didn't apparently never read the Popular Science article that they did all about that particular movie, in which a skeptic writer went to all the various experts in these various fields of climatology and said, " Well, what do you think about this movie, The Day After Tomorrow?" And every single one of them said that the movie they felt was scientifically accurate, even though in the movie obviously the time frame was condensed, but that you would see all of these things begin to happen.
 
 [01:04:33] Art Bell:  
@@ -972,7 +970,6 @@ The biggest thing that everybody needs to watch because it's a trigger once agai
 [01:09:50] Art Bell:  
 There was a rumor on the net. I bet you saw it. The Tortuga, you know, the island, the that it supposedly disappeared.
 
-[01:09:58] Art Bell:  
 Any truth to that at all?
 
 [01:10:00] Sean David Morton:  
@@ -1515,7 +1512,6 @@ Why wouldn't we be broadcasting that?
 [02:07:24] Sean David Morton:  
 Once again, I asked him. I asked him that same question. He said because the United States would not be able to produce a body. The Bin Laden family was very powerful. As far as anything he knew, that the body was taken somewhere to Saudi Arabia and buried. He said also that it was more about that we didn't want a martyr. It was more about chasing live bad guys than dead martyrs.
 
-[02:07:45] Sean David Morton:  
 You know, and I asked him every question that you're asking me. I said, " Why aren’t they spouting this from the rooftops?" And he said, " Because the bottom line is that everything I'm telling you is the best our intel can offer, but we can't prove it." And but
 
 [02:07:58] Art Bell:  
@@ -1853,7 +1849,6 @@ That's a great question. Let me, you know, let's put this squarely where it belo
 [02:37:30] Art Bell:  
 June or June or July for the draft next year.
 
-[02:37:33] Art Bell:  
 That's a big one. Yeah, that's a big one.
 
 [02:37:35] Sean David Morton:  

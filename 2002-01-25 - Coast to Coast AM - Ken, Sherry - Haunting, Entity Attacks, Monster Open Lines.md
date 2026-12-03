@@ -9,10 +9,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 
 Now the news. Now it's all Enron. Oh man, is it Enron? Boy, I hit that one on the head. So did somebody who predicted at the beginning of the year. First time I saw an Enron story, I said, " Oh man, here it comes." Clifford Baxter, 43, a former Enron Corporation executive who reportedly complained about the company's questionable accounting practices and resigned last May, was found shot to death in a car today. An apparent, underline apparent suicide. Now the House Energy Commerce Committee had asked to visit with Mr. Baxter, and know, obviously, there's going to be speculation that Mr. Baxter didn't want to visit with them much, and so he put a gun to his head. Must be some story here, huh? The White House today ordered a review of 70 million dollars worth of federal contracts with Enron and the Arthur Andersen accounting firm to determine whether the embattled companies are worthy of government business. Also today, the U.S. Comptroller General set new limits on the consulting work that accounting firms can do for any federal agency they audit or for firms receiving federal money. Meanwhile, two lawmakers urged the chief of Congress' investigative arm to take the Bush administration to court for refusing to reveal its contacts with the energy industry. This one seems like it's gigantic, and it seems like it's going all the way to the top, and it seems like it's doing that very, very quickly. So, a gentleman in Bigfork, Montana. I mean, everybody out there is struggling to try and grasp and understand the magnitude of what's happened with Enron here. God, what's happened? Well, we don't obviously have those answers yet, but Buck in Bigfork, Montana, tries to help you out here as he writes: Understanding Enron's problem. In case you were wondering how Enron came to be in so much trouble, here's a brief explanation reputedly given by an Aggie professor to explain the whole thing in terms his students could understand. Capitalism. Simple. You have two cows. You sell one and buy a bull. Your herd multiplies. The economy grows. You sell them and retire on the income. extremely simplified, right? And that doesn't explain Enron. Now, does this explain Enron? This is Enron venture capitalism, according to Buck. You have two cows. You sell three of them to your publicly listed company using letters of credit opened by your brother-in-law at the bank. Then execute a debt-equity swap with an Associated General offer, so you get all four cows back with a tax exemption for five. The milk rights of these six cows are transferred via an intermediary to a Cayman Island company secretly owned by the majority stockholder, who sells the rights to all seven cows back to your listed company. The annual report says the company owns eight cows with an option to buy one more. Now, do you see why a company with $62 billion in assets is declaring bankruptcy? No, I don't. But it was a hell of a story. Let's see what else is going on. The Middle East continues to implode. It looks like President Bush is considering whether he would like to sever ties with Mr. Arafat, there's a big bunch of trouble possibly brewing over there, and the Palestinian Authority is saying that breaking ties with Arafat would be sort of like just setting the whole thing off. You know, using words kind of like that. Meanwhile, the Israeli government sent warplanes to attack Palestinian security installations in the West Bank and Gaza. After a Palestinian suicide bomber wounded 24 in a crowded Tel Aviv pedestrian mall, nothing, nothing ever changes there. But you know, if they exorcise Mr. Arafat from, well, of course the the entire peace joke anyway, peace right over there prospects are going to disappear. I maintain they never really appeared in the first place. There was never peace there, and there may never be peace there. A stem cell has been found, folks, in adults that can turn into every single tissue in the body. This is an amazing discovery.
 
-Until now, only stem cells from early embryos were thought to have such properties. Should the finding be confirmed, it's going to mean cells from your own body could one day be turned into all sorts of perfectly matched replacement tissues and even organs. other words, they've found a stem cell they believe in
-
-[00:08:20] Art Bell:  
-Adults, adults that will multiply given the right encouragement. Whatever you do to them, into all kinds of replacement stuff for you, cloning would become unnecessary. We wouldn't need to clone if this is true. Princeton University says this work is very exciting. They can apparently differentiate into pretty much everything that an embryonic stem cell can differentiate into. The cells were found in the bone marrow of adults. by a University of Minnesota researcher, and now of course everybody is saying quickly that extraordinary claims require extraordinary proof. And New Scientist is reporting on this, but you know nobody knows for sure whether it's the real deal. You know we can certainly hope that it is the real deal. Way right now they're thinking they really have done it. Can now let's think about that. So any little scraping of you, any scraping of your skin, or perhaps a pulling, a plucking one of your hairs out, would give the scientists all they need to grow you anything you want. Need a liver? Hey, one liver on the way. Need a replacement heart? One that's really you on the way. Of course, you can imagine price tag for this is going to be heavy duty. Need another right leg? Let's brew one up from your own cells, from from your own DNA instructions. One little tiny stem cell can do all of this is what they're saying. Absolutely amazing! An amazing, amazing discovery if true. So on this one, everybody, it would change everything, so you should hold your breath and hope that it is true. And then maybe we're not going to be going down the cloning road we thought we were. Oh, these discoveries-they come very quickly, very quickly, don't they?
+Until now, only stem cells from early embryos were thought to have such properties. Should the finding be confirmed, it's going to mean cells from your own body could one day be turned into all sorts of perfectly matched replacement tissues and even organs. other words, they've found a stem cell they believe in Adults, adults that will multiply given the right encouragement. Whatever you do to them, into all kinds of replacement stuff for you, cloning would become unnecessary. We wouldn't need to clone if this is true. Princeton University says this work is very exciting. They can apparently differentiate into pretty much everything that an embryonic stem cell can differentiate into. The cells were found in the bone marrow of adults. by a University of Minnesota researcher, and now of course everybody is saying quickly that extraordinary claims require extraordinary proof. And New Scientist is reporting on this, but you know nobody knows for sure whether it's the real deal. You know we can certainly hope that it is the real deal. Way right now they're thinking they really have done it. Can now let's think about that. So any little scraping of you, any scraping of your skin, or perhaps a pulling, a plucking one of your hairs out, would give the scientists all they need to grow you anything you want. Need a liver? Hey, one liver on the way. Need a replacement heart? One that's really you on the way. Of course, you can imagine price tag for this is going to be heavy duty. Need another right leg? Let's brew one up from your own cells, from from your own DNA instructions. One little tiny stem cell can do all of this is what they're saying. Absolutely amazing! An amazing, amazing discovery if true. So on this one, everybody, it would change everything, so you should hold your breath and hope that it is true. And then maybe we're not going to be going down the cloning road we thought we were. Oh, these discoveries-they come very quickly, very quickly, don't they?
 
 [00:12:42] Art Bell:  
 Let us begin where we left off last night, I the story was getting so interesting that I asked the gentleman last night, that would be Ken, to you know email me and give me some contact information, and he did, and so here is my last caller from last night, Ken. Hello, Ken.
@@ -198,10 +195,7 @@ Yes,
 Absolutely.
 
 [00:19:13] Ken:  
-Which I did all the time, and so this went along, and then her then went through that winter, and it was there was just some similar activity going on, and then her son come to live with us. He was living out of state and come up. And the first night that he was there, we were talking about you know what he's been doing and what's going on. And so we went up to bed, and he slept down there downstairs in the front room on the couch. I don't know what time was it? About probably eleven, eleven thirty, like that. Sherry gets woke up by this my son's radio in his room blasting. You know, it's like, why did he set his alarm? You know, get up. So she gets up, goes walking in there, and it's just blasting loud. And she's shaking him, trying to wake him up, and he won't wake up. And
-
-[00:20:07] Ken:  
-The radio, which he normally has like on oldies but goodies and stuff, is saying over and over again, "Time to kill, time to kill," which just freaks her out.
+Which I did all the time, and so this went along, and then her then went through that winter, and it was there was just some similar activity going on, and then her son come to live with us. He was living out of state and come up. And the first night that he was there, we were talking about you know what he's been doing and what's going on. And so we went up to bed, and he slept down there downstairs in the front room on the couch. I don't know what time was it? About probably eleven, eleven thirty, like that. Sherry gets woke up by this my son's radio in his room blasting. You know, it's like, why did he set his alarm? You know, get up. So she gets up, goes walking in there, and it's just blasting loud. And she's shaking him, trying to wake him up, and he won't wake up. And the radio, which he normally has like on oldies but goodies and stuff, is saying over and over again, "Time to kill, time to kill," which just freaks her out.
 
 [00:20:18] Art Bell:  
 Time to kill.
@@ -536,7 +530,6 @@ Hello.
 [00:34:43] Art Bell:  
 Yes, hi. Hold on a second.
 
-[00:34:53] Art Bell:  
 Let me turn this volume up. There's one on it. Where's it at? Okay, you're on some other phone now.
 
 [00:34:56] Ken:  
@@ -714,10 +707,7 @@ And was trying that, you know, and it's like Sherry's going, " This, she's pissi
 What was she doing?
 
 [00:40:02] Ken:  
-Religious sorts
-
-[00:40:04] Ken:  
-Of things. We had we had done it. We had anointed the house. We'd you know prayed in every room. We commanded it by the name of Jesus Christ and God to vacate the premises, you know, and rebuked it. And whatever it was wasn't going to leave. And we found out later that some things take a whole congregation of people to get rid of.
+Religious sorts of things. We had we had done it. We had anointed the house. We'd you know prayed in every room. We commanded it by the name of Jesus Christ and God to vacate the premises, you know, and rebuked it. And whatever it was wasn't going to leave. And we found out later that some things take a whole congregation of people to get rid of.
 
 [00:40:22] Art Bell:  
 Huh.
@@ -1103,7 +1093,6 @@ Yes,
 [00:58:17] Art Bell:  
 I could. You're the hell out of that house now.
 
-[00:58:21] Art Bell:  
 Although you may not be done with this thing, or it with you, I guess.
 
 [00:58:24] Ken:  
@@ -1304,7 +1293,6 @@ I run in my living room. I get out of eyesight, and my heart's pounding. And I, 
 [01:11:42] Caller 1 (Doug):  
 Uh huh. So I'm there for a couple minutes. I, I look. I go back. I look. Peek around the corner. They're gone. About three days later, it's about the same time, about an hour before sunrise. I'm sound asleep again, and I wake up, and there's someone illuminated in white light, standing on the side of my bed, my the left side of my bed, and my bed was against the wall. There shouldn't have been enough room for him to stand there.
 
-[01:12:11] Caller 1 (Doug):  
 So I go to jump out of bed, and something slams me back on the bed. And my I'm on my knees on the bed, and I'm about a foot and a half away from this thing. And something starts guiding my eyes. My eyes go up to up his body from like the thigh up,
 
 [01:12:30] Art Bell:  
@@ -1382,7 +1370,7 @@ Ah, human stem cells that would appear to be able to reproduce every single orga
 That's.
 
 [01:15:53] Caller 2 (Chuck):  
-This is another scientist on the east coast that's doing the same thing. It's along the same lines, and I had never heard them before the, and I these guys that were doing the video wouldn't tell me anything about it, but my friend, the collector, said they're they're calling spore cells, and they're they're extremely microscopic.
+This is another scientist on the east coast that's doing the same thing. It's along the same lines, and I had never heard them before the, and I these guys that were doing the video wouldn't tell me anything about it, but my friend, the collector, said they're calling spore cells, and they're extremely microscopic.
 
 [01:16:12] Art Bell:  
 So what do you think they were trying to do? Reproduce this?
@@ -2068,7 +2056,7 @@ Sure,
 I don't know at what point, you know, you say enough. I'm the hell out of here.
 
 [01:46:05] Caller 7 (Doug):  
-Yeah. Well, luckily enough, actually, I guess we're we're probably moving for good or bad. You know, it has nothing to do with the house. I have another job opportunity somewhere else.
+Yeah. Well, luckily enough, actually, I guess we're probably moving for good or bad. You know, it has nothing to do with the house. I have another job opportunity somewhere else.
 
 [01:46:17] Art Bell:  
 If if something seven or eight feet tall, black, and obviously not exactly human as we understand it, were to begin approaching you, and you had a gun,
@@ -2092,7 +2080,7 @@ But no one was there, and they couldn't have gotten away that quickly. I.
 Would think people would be disinclined to play pranks on people they know have guns. You know that
 
 [01:47:21] Caller 7 (Doug):  
-just-I never put anything past anyone. They just, you know, nothing surprises me. I did wake up one afternoon with scratch marks on my back too.
+Just-I never put anything past anyone. They just, you know, nothing surprises me. I did wake up one afternoon with scratch marks on my back too.
 
 [01:47:31] Art Bell:  
 Scratch marks?
@@ -2400,7 +2388,7 @@ Right.
 So it climbed out of the bag and into the grass. It made a couple of swoops around the yard. I remember ducking. Then it just kind of went north into these other neighbors' backyards and disappeared. And the thing is, when I heard you talk about your father and the bat, it just-I just about fell out of my chair. I had to call you up and tell you this. And I just, what you, my mother was such a good person. If this had happened before she had died, I think well, it was somewhat portentous. But this was like a month afterwards, and I-I
 
 [02:04:16] Art Bell:  
-don't-I don't know if it would be a connection or or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
+Don't-I don't know if it would be a connection or or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
 
 My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 
@@ -2847,7 +2835,6 @@ And they were sat just side by side talking, and between them and me was another
 [02:30:00] Art Bell:  
 Otherwise, or just he actually seemed to be aiming at them?
 
-[02:30:06] Art Bell:  
 So he took a bead on them.
 
 [02:30:08] Caller 14:  

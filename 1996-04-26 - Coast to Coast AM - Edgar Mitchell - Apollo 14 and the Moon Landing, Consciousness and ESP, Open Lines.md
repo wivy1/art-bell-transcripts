@@ -10,7 +10,6 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 [00:00:47] Art Bell:  
 Exactly what it is. Good morning, everybody. I'm Art Bell. We're just gonna be here rocking through the night, about 1 a.m. Pacific, an hour from now. Doctor Doctor Edgar Mitchell will get it out. Apollo 14 astronaut Edgar Mitchell will be here. That should be interesting. Otherwise, we're talking of the news, and it's not good news.
 
-[00:01:14] Art Bell:  
 Things in this country surely are changing. That six-year-old may be charged with attempted murder, premeditated murder. There are now signs that this child actually premeditated trying to beat this baby to death. Nobody knows what to do about it. It really is a problem. Crimes of this sort on the increase, 300 percent the last decade. You want to shake your head? Go ahead. That's all I've been able to do with it. What do you do with a six-year-old child who? Well, actually, it's said now that this child thought that he had to kill the infant, the 30-day-old infant, because his family was being harassed. His the six-year-old family's family was being harassed in Georgia. There have been there's been the arrest of two men. they say militia connected, or claim to be in the militia. One of the men, commander of a militia, who was making bombs, pipe bombs, and burying them against the day when they'd have to be used against the government. It's a strange world. May you live in interesting times. The cursor went with more. Artie, did you go to Sheppard Air Force Base after Lackland? If so, what squadron were you in, and what was your FSC? No, not Sheppard. I went to Amarillo after tech school. Then he asks, where was I when President Kennedy was assassinated? Everybody remembers that, of course, and I was in the hospital as a worker at Lackland at the moment of the assassination, and of course I'll never forget that. I was, for your edification, my FSC was a 90250. I was a medic in the Air Force. All right, back to the lines east of the Rockies. You're on the air. Good morning.
 
 [00:03:22] Caller 1 (Tim):  
@@ -160,7 +159,6 @@ Would you abort the mission? You'd keep going, huh?
 [00:08:56] Caller 3 (Dale):  
 Well, he was in charge. Of course, Alan was the man landing it, and it was his final say.
 
-[00:09:02] Caller 3 (Dale):  
 And if it was up to me, I probably would have, because you went that far. I mean, crash, who cares?
 
 [00:09:08] Art Bell:  
@@ -188,7 +186,7 @@ Okay.
 Okay. Thanks a lot.
 
 [00:09:26] Art Bell:  
-Thank you. Bye. I'll try to get all these now. Obviously, I'm beginning to compile quite a list of questions here. So I'll I'll do what I can, and I have no idea for how long we have him. So we'll try and get as much of this in as as we're able. First time caller line, you're on the air. Hi.
+Thank you. Bye. I'll try to get all these now. Obviously, I'm beginning to compile quite a list of questions here. So I'll do what I can, and I have no idea for how long we have him. So we'll try and get as much of this in as as we're able. First time caller line, you're on the air. Hi.
 
 [00:09:45] Caller 4 (Janine):  
 Hello. This is Janine from Bellingham.
@@ -675,7 +673,6 @@ You guess?
 [00:36:27] Caller 13:  
 Well, well, that's one of the things that I work on, among many other electronic type things.
 
-[00:36:33] Caller 13:  
 Anyway, I have this film, and I'm kind of like worried about how to get it analyzed. It like some kind of a professional team to look at this. I acquired the film. I did not take the film.
 
 [00:36:45] Art Bell:  
@@ -735,7 +732,6 @@ It happens to everybody, sir.
 [00:38:37] Caller 14:  
 Yeah, it's a little bit annoying.
 
-[00:38:39] Caller 14:  
 And like I said, I called and I talked, and she she was vehement about it. This
 
 [00:38:43] Art Bell:  
@@ -1023,7 +1019,6 @@ Absolutely untrue.
 [01:01:33] Edgar Mitchell:  
 No, I. If you recall, back in the early seventies, I did work with at Stanford Research Institute with Harold Puthoff and Russell Targ and Uri Geller and all that, and I was invited to brief the CIA on our results, which I did.
 
-[01:01:54] Edgar Mitchell:  
 George Bush was head of the CIA at that time, and subsequently, a great deal of work was done by CIA on psychic work, and very successfully, because the Soviets were doing it at that time as well in the Brezhnev era, very successfully, as a matter of fact, much of that work has just been declassified and released to the public within the last few months.
 
 [01:02:24] Art Bell:  
@@ -1333,7 +1328,7 @@ Oh, it's Robert Watts as a producer.
 Oh.
 
 [01:31:16] Edgar Mitchell:  
-One of the producers, he does a marvelous job. Also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're we're trying to do some of this, some of this work around what's coming out of this this new approach to to science and to mystical approaches.
+One of the producers, he does a marvelous job. Also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this, some of this work around what's coming out of this this new approach to to science and to mystical approaches.
 
 [01:31:38] Art Bell:  
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
@@ -1521,7 +1516,6 @@ You do,
 [01:50:56] Edgar Mitchell:  
 And that's exactly the sort of model I describe in my book that. this is an interactive, self-organizing system that we're talking about, and you push on it here, and the effect comes out over there in ways we don't really quite understand yet.
 
-[01:51:12] Edgar Mitchell:  
 And that's precisely what we must do: is to take responsibility for and understand the consequences of our behaviors, because we're doing some things that are quite reminiscent of the lemmings rushing toward the sea.
 
 [01:51:27] Art Bell:  
@@ -1566,7 +1560,6 @@ All right, fascinating. I do you do you think, given the direction that you see 
 [01:54:15] Edgar Mitchell:  
 Well, without change, it can be very catastrophic. But that is precisely the point. With change, with human awareness, with human willingness to take responsibility for some of these actions, then the outcome can be very very beneficial. What the futurist is looking for is sustainable processes, and right now we're creating processes that are not sustainable.
 
-[01:54:40] Edgar Mitchell:  
 A lot of my writing right now is on sustainability.
 
 [01:54:43] Art Bell:  
@@ -1770,7 +1763,7 @@ Yes.
 You just hit the key word, Art. Yes. Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
 
 [02:15:13] Art Bell:  
-Fascinating. So you-you think we, in all probability, will not actually get to awareness, and if we do, then we're we're getting toward the core of it all. And I have to wonder if we should even be there.
+Fascinating. So you-you think we, in all probability, will not actually get to awareness, and if we do, then we're getting toward the core of it all. And I have to wonder if we should even be there.
 
 [02:15:25] Edgar Mitchell:  
 Well, I don't know whether we shouldn't be there. I think we have to understand it. But I believe that understanding awareness and volition-awareness and volition go together in my model. They are right at the core of the question. When we understand awareness and volition, we're probably right at central, crucial issue.
@@ -2309,7 +2302,6 @@ Well, I'm also a ham radio operator.
 [02:56:36] Art Bell:  
 Well, all right, then you're on seventy five meters.
 
-[02:56:38] Art Bell:  
 There you are. We've got a lot in common then.
 
 [02:56:40] Caller 25:  
@@ -2319,13 +2311,13 @@ Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he 
 All right, well let's ask where it does come from, Doctor. You related the experience with your mother.
 
 [02:58:06] Edgar Mitchell:  
-Yeah, it's the way we're built. We all have that capability. Now, not everyone is able to exercise it as effectively as this gentleman can. It probably has a genetic component that allows us to manifest it, but it's really more the neural connections in the brain. We're we're now very convinced, as a matter of fact, this is part of what we're trying to make some visuals with the North Tower Film Group on on these areas. We're now quite convinced that we can train people to do all of these things, particularly if we begin prenatally. The brain the brain is like any muscle in the sense that its capabilities you either use them or lose them, and it's amazing the number of capabilities that we have as very very young children. That because we don't exercise them or they are negated by doubting parents, those neurological connections then are pruned off. Nature does that either use them or lose them. But it turns out you can get them back some of them, with arduous work, much later in life. So it's they're not lost forever, but we all seem to have these rather amazing capabilities. I call them creative capabilities. It goes to the whole area of healing, psychokinetic stuff, the things that Uri Geller does, the healers that I worked with, the gentleman that's our caller. Everybody has these capabilities latent, and I'm convinced that they're emerging. We will learn to use them better. They're a part of our right-left brain complex that we can very quickly learn to use better if we put effort to it.
+Yeah, it's the way we're built. We all have that capability. Now, not everyone is able to exercise it as effectively as this gentleman can. It probably has a genetic component that allows us to manifest it, but it's really more the neural connections in the brain. We're now very convinced, as a matter of fact, this is part of what we're trying to make some visuals with the North Tower Film Group on on these areas. We're now quite convinced that we can train people to do all of these things, particularly if we begin prenatally. The brain the brain is like any muscle in the sense that its capabilities you either use them or lose them, and it's amazing the number of capabilities that we have as very very young children. That because we don't exercise them or they are negated by doubting parents, those neurological connections then are pruned off. Nature does that either use them or lose them. But it turns out you can get them back some of them, with arduous work, much later in life. So it's they're not lost forever, but we all seem to have these rather amazing capabilities. I call them creative capabilities. It goes to the whole area of healing, psychokinetic stuff, the things that Uri Geller does, the healers that I worked with, the gentleman that's our caller. Everybody has these capabilities latent, and I'm convinced that they're emerging. We will learn to use them better. They're a part of our right-left brain complex that we can very quickly learn to use better if we put effort to it.
 
 [02:59:53] Art Bell:  
 Let's take the example of your mother and the story you told us. That healing, doctor, did that come to your mother from an external source, the healer, or did that come because your mother believed?
 
 [03:00:10] Edgar Mitchell:  
-Both. It's the interaction of the two. The healing comes from within us. The body knows how to heal itself. We have to get out of the way, and quite often someone else can help us get out of the way. So we got to get our mind out of the way. I think the actual energy itself is the basic energy comes from within the body, and the repository, the source of that energy, is the zero point field. I think that more than likely, and this is speculative stuff, that probably the people that use acupuncture, the ancient Orientals that learned acupuncture, that the little acupuncture needles are probably the mechanism for accessing the zero point field. So they're they're an energetic mechanism.
+Both. It's the interaction of the two. The healing comes from within us. The body knows how to heal itself. We have to get out of the way, and quite often someone else can help us get out of the way. So we got to get our mind out of the way. I think the actual energy itself is the basic energy comes from within the body, and the repository, the source of that energy, is the zero point field. I think that more than likely, and this is speculative stuff, that probably the people that use acupuncture, the ancient Orientals that learned acupuncture, that the little acupuncture needles are probably the mechanism for accessing the zero point field. So they're an energetic mechanism.
 
 [03:00:55] Art Bell:  
 That's fascinating.

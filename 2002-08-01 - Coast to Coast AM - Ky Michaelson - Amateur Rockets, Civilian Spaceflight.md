@@ -10,7 +10,6 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 [00:12:25] Art Bell:  
 There was an occurrence while I was away that not enough attention was paid to, and it happened in the skies over our capital in Washington, or Maryland. What was that bright light in Maryland? In Maryland sky, the Air National Guard. the story confirms the 113th Squadron scrambled over Maryland. A WTOP that's Washington has learned that residents near Andrews Air Force Base were shaken from their beds early Friday morning by some very strange activity in the air. That'd be a week ago, right? Incredible, absolutely incredible," said Renny Rogers of Waldorf. Just before two in the morning, Rogers said he saw a huge blue ball of light streaking across the sky, but it was military jets that really startled him. In other words, a pair of F-16s got on its tail right behind it, and he's not the only one who saw on. Several people called WTOP Radio, reporting seeing a bright blue or orange ball moving very fast, being chased by jets. By the way, Rogers said there was no smoke coming from the object, no flashing lights. Said that it was smooth and eerily silent. Now the Air National Guard confirms they scrambled the 113th Squadron. They're investigating, and they're in contact with NORAD. And it was said that this object left the F-16s in the dust. And they do. Military officials do acknowledge that the F-16s went after quote a track of interest, end quote, plotted on radar. But they said everything was fine, and they went home. Everything, everything was fine, and they went home, and that's the end of this story as far as they're concerned. Everything was fine, and they went home. Now let me get this straight. In this post-9/11 era, when we're watching every inch of our skies, an object that can make F-15s, excuse me, F-16s look like ants crawling across a piece of paper takes off is plotted on radar and at the end of the whole thing they say but everything was fine and they went home referring to F-16s righto so I thought more attention ought to be called to that incident pretty significant incident in ufology I would certainly say the following is from Jane's you know Jane's Defence Weekly I wonder if anybody out there caught this one anti gravity propulsion comes quote out of the closet end quote say what anti gravity propulsion comes out of the closet. Boeing, the world's largest aircraft manufacturer, has admitted it is working on experimental anti-gravity projects that could overturn a century of conventional aerospace propulsion technology if the science underpinning them can be engineered into hardware. As part of the effort, which is being run out of Boeing's Phantom Works advanced research and development facility in Seattle, the company is trying to solicit the services of a Russian scientist who claims that he's developed anti-gravity devices in Russia and Finland. The approach, however, has been thwarted by Russian officialdom. The Boeing drive to develop a collaborative relationship with the scientist in question has its own internal project name. It's called GRASP, G R A S P, Gravity Research for Advanced Space Propulsion, and that's from the incredibly reliable Jane's. So there you have it, folks. They're working on anti-gravity. Well, what a surprise! And Boeing's working on anti-gravity. Oh my, my, my, my, my! Goodness, weird story that caught my attention. Entitled " Army Wives Killed at U.S. Base," you know about that one, right? The U.S. military is investigating a disturbing series of murders apparently involving U.S. special forces soldiers who recently served in Afghanistan. Four soldiers, all based at Fort Bragg, North Carolina, are accused of killing their wives. The military, in so far as, and boy, by the way, this came from the BBC, of course. Where else? Domestic source? Ha! Yeah, some domestic sources had it, but this comes from the BBC. These soldiers, just coming back from Afghanistan, four of them at one place, killed their wives. Of course, they're going to say coincidence, but that's a pretty big coincidence, I would say, wouldn't you? So I'm, I'm wondering, heartily wondering about this story. Only wondering about this story. What could have happened in Afghanistan? Would the U.S. government have done anything, or, or could they have? You know, could it have been some sort of something they picked up over there, something they had in common in Afghanistan that would have caused this incredible thing to to occur? I mean, this is just you. You talk about the world of coincidences, four of them coming back and then doing this. Oh, that smacks of the ' 60s, doesn't it? And I'm not saying that any sort of experimental anything went on, but it it once going on in this country, didn't it? Where they gave civilians and military personnel hits of acid, LSD, mind control experiments in America. So is this that I'm not saying so, but one has to wonder a little bit, doesn't one? A big brother. Here comes Big Brother coming to L.A. Cameras to help keep South Los Angeles alleys clean. This is something just hit the press tonight. Police, fed up with trash-filled alleys, have unveiled the first of eleven special motion sensor cameras that they hope will deter illegal dumping and as well graffiti in Los Angeles. A power pole-mounted camera in Watts is designed to snap a picture of an and then audibly warn. Get this, anyone spotted loitering in a junk-filled alley. Said police on Wednesday, the steel encased camera designed to withstand a bullet, a good thing. Plans a recorded warning that police hope will act as a deterrent. Here's the way it'll go.
 
-[00:20:01] Art Bell:  
 Stop! This is the LAPD. The recording says, " We have just taken your photograph. We will use that photograph to prosecute you. Leave now." Similar cameras are planned for use in South Los Angeles location. Some mounted near abandoned buildings to discourage squatters. So, what do you think, folks? Stop! We have your picture. We'll use it to prosecute you. We are the police. We have you on tape. You're dead meat. We'll be right back.
 
 [00:20:59] Unknown Speaker 1:  
@@ -379,7 +378,7 @@ Yeah, my name is Walter from Mount Rainier, Washington.
 Yes.
 
 [00:38:56] Caller 4 (Walter):  
-Yeah, I'd like to ask you about your experiment where you get everybody together and concentrate and concentrate on one thing, and I'd I'd like to see if you could have everybody concentrate on asking God to show up, you know, God and the crew, Jesus and Mary.
+Yeah, I'd like to ask you about your experiment where you get everybody together and concentrate and concentrate on one thing, and I'd like to see if you could have everybody concentrate on asking God to show up, you know, God and the crew, Jesus and Mary.
 
 [00:39:10] Art Bell:  
 Are you so sure you really want that? Well, from what category? If you better be careful what you ask for, because the next time there are certain prescribed things that are going to occur. Next time he rolls into town, and so you might you you just might want to be real careful about that.
@@ -423,7 +422,7 @@ Well, we won't know till he comes here and tells us.
 You're not going to be languishing for some great thousands of years of what we call Earth time after you die, sir. You're just-it's going to be flash of a boom like that, you'll meet your maker. I mean, why rush it?
 
 [00:40:33] Caller 4 (Walter):  
-Well, because we need him. We're we're in sad shape down here.
+Well, because we need him. We're in sad shape down here.
 
 [00:40:39] Art Bell:  
 As witnessed the story from Los Angeles with those cameras, huh?
@@ -597,7 +596,7 @@ Out of campy for years. It's like a focal point.
 I'm going to do it. I'm going to do it, Ky. All right. So so so then you actually sell rockets? Sure. Oh.
 
 [00:55:14] Ky Michaelson:  
-Yeah, that's the what that's Rocket Man Enterprise. We also sell rocket kits and things like that. And you know, the amateur rocketry is really a great hobby. You know, we're we're a little you know a little bit above that with our course with our space shot stuff, but there's got to be fifteen, twenty thousand people that belong to a couple of organizations here in the United States. One is NAR, and the other one is Tripoli. And one of the neat things about is these both these organizations is nobody's ever been killed in 15 years, you know, launching rockets.
+Yeah, that's the what that's Rocket Man Enterprise. We also sell rocket kits and things like that. And you know, the amateur rocketry is really a great hobby. You know, we're a little you know a little bit above that with our course with our space shot stuff, but there's got to be fifteen, twenty thousand people that belong to a couple of organizations here in the United States. One is NAR, and the other one is Tripoli. And one of the neat things about is these both these organizations is nobody's ever been killed in 15 years, you know, launching rockets.
 
 [00:55:48] Art Bell:  
 Yeah, speaking of getting killed, Ky, there's another another fellow I've interviewed twice now in Oregon calls himself Rocket Man.
@@ -633,7 +632,7 @@ Yeah, he's going to need that to get him out of prison, also because there's als
 Well, really?
 
 [00:56:39] Ky Michaelson:  
-Yep. Yeah, I mean that's serious. You know, I've I've seen that project. I wouldn't go with the hydrogen peroxide he's talking about.
+Yep. Yeah, I mean that's serious. You know, I've seen that project. I wouldn't go with the hydrogen peroxide he's talking about.
 
 [00:56:46] Art Bell:  
 No, why?
@@ -761,7 +760,6 @@ So in other words, you've done this right up until the age when most people begi
 [01:03:08] Ky Michaelson:  
 Yeah, I'm still going.
 
-[01:03:09] Ky Michaelson:  
 Well, I'm lucky. I have a young wife. That that helps.
 
 [01:03:15] Art Bell:  
@@ -1064,7 +1062,6 @@ Well, just give me the capsule version. I mean, it says here the wind broke the 
 [01:19:02] Ky Michaelson:  
 Yeah, that's true. That's true. It did happen. The wind.
 
-[01:19:06] Ky Michaelson:  
 The wind. The wind itself. You got to realize at that point where was that was about seventeen hundred feet of cable out.
 
 [01:19:12] Art Bell:  
@@ -1158,7 +1155,7 @@ That's a lot of money.
 That's a lot of money. You know, yeah. I, you know, the people will say to me, " Well, why do you risk your life?" You know, money. How far? What do you have to do to make sixty thousand dollars? You know, a man that makes sixty thousand dollars in a year and he goes to work. You know, all those times, he's going to be at more risk than we are to stick our neck out for thirty seconds and make sixty thousand dollars. And some of the bigger, larger high falls that we did, like in in *Stick* and *Sharky's Machine*, those were what the payoffs.
 
 [01:24:35] Art Bell:  
-And you're you're claiming that the reason is because it's all tested so well beforehand. You know, or you think you know exactly what's going to happen. What percentage of those high risk jumps go wrong?
+And you're claiming that the reason is because it's all tested so well beforehand. You know, or you think you know exactly what's going to happen. What percentage of those high risk jumps go wrong?
 
 [01:24:48] Ky Michaelson:  
 Oh, I don't know the percentage. It's a very small percentage, but probably the most dangerous thing that you can do is a high fall. There's been a number of people who have actually gone right through the airbag or or have missed the airbag, and you know every couple of years it just seems like I hear somebody that lost their life. And you know nowadays with all the special effects and things that they're doing digitally, it really doesn't make sense to have a man or woman risk their life in that way.
@@ -1500,7 +1497,7 @@ Yes, every year people are killed, and you know I cannot I cannot have one perso
 I would be honored to come. Really, I would. Oh,
 
 [01:53:44] Ky Michaelson:  
-I'd I'd love to have you there.
+I'd love to have you there.
 
 [01:53:46] Art Bell:  
 What time of day are you probably going? It'd
@@ -1515,7 +1512,7 @@ So I'd have to record it for later playback.
 Yeah, I'd love to have you come out there.
 
 [01:53:57] Art Bell:  
-All right, you got a deal. I'll contact you off air and and I'll I'll bring my rig up there.
+All right, you got a deal. I'll contact you off air and and I'll bring my rig up there.
 
 [01:54:02] Ky Michaelson:  
 Yeah, we'll if you I mean we'll put it whatever you want on board. Oh, that's one of the things.
@@ -1617,7 +1614,7 @@ So that's that is what you risk, right? I mean, whether it's with the what seems
 Simplest thing can get you. I mean, I listen. I I know I know stunt guy that fell off his ladder putting his air conditioner was killed. Yeah, this
 
 [01:59:00] Art Bell:  
-Is fact. Well, you're getting on up there now. You're you're sixty something, right? So
+Is fact. Well, you're getting on up there now. You're sixty something, right? So
 
 [01:59:03] Ky Michaelson:  
 Yeah, I'm a stunt coordinator now. You know, and oh,
@@ -1674,7 +1671,7 @@ Course. Oh yeah, I mean you know you know, working in the stunt industry. I mean
 I bet you have. Is there?
 
 [02:01:38] Ky Michaelson:  
-I think you know the only ones. You know, I mean, Burt Reynolds and got people like that. Or you know, friends. I've I've known you know a lot of people in the industry and stuff. But I'll tell you what, when you shake a guy's hand like Buzz Aldrin,
+I think you know the only ones. You know, I mean, Burt Reynolds and got people like that. Or you know, friends. I've known you know a lot of people in the industry and stuff. But I'll tell you what, when you shake a guy's hand like Buzz Aldrin,
 
 [02:01:48] Art Bell:  
 Yes,
@@ -1803,10 +1800,7 @@ Yeah, but of course they would argue you're not going to be launching only over 
 Well, there's you know I mean there's there's areas. Okay, what about launching out into the ocean?
 
 [02:07:57] Art Bell:  
-You know, yeah, you
-
-[02:07:59] Art Bell:  
-Would think that'd be all right.
+You know, yeah, you would think that'd be all right.
 
 [02:08:00] Ky Michaelson:  
 It's not.
@@ -1917,10 +1911,7 @@ Yeah, that's right. Any thoughts on it?
 I'm telling you, there's enough technology out there to basically alter anything. I really believe that.
 
 [02:17:48] Art Bell:  
-You
-
-[02:17:50] Art Bell:  
-Know.
+You Know.
 
 [02:17:50] Ky Michaelson:  
 So who knows? I you just don't know.
@@ -1998,7 +1989,7 @@ Yeah, getting something up to geosynchronous orbit, twenty two five upper with t
 That's a all new game. You know, that's an all new game. In fact, once
 
 [02:21:10] Art Bell:  
-You're out there, really, once you're out there, you're you're just step away from the moon, aren't you?
+You're out there, really, once you're out there, you're just step away from the moon, aren't you?
 
 [02:21:15] Ky Michaelson:  
 Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing
@@ -2022,10 +2013,10 @@ D.C. Yes.
 Now I want to draw a timeline for you. Tuesday morning this week, 1:17 a.m. Mile marker 37, I-75 in Dayton, Ohio. There was a fantastic blue light that was there for about a second and a half. It lit up the inside of my truck, just like the beginning of sorry, the beginning of the. Oh, what's that movie?
 
 [02:22:15] Art Bell:  
-Close Encounters of the Third. Yes,
+Close Encounters of the Third.
 
-[02:22:17] Caller 8:  
-Sir. When they left the railway crossing,
+[02:22:16] Caller 8:  
+Yes, Sir. When they left the railway crossing,
 
 [02:22:19] Art Bell:  
 All the gauges
@@ -2091,7 +2082,7 @@ Yeah, no, they call it Premier Space Shot 2002. That's our project.
 Oh, excellent. Also, have you considered launching from Indian reservation, to skirt the government problems that you've been
 
 [02:24:48] Ky Michaelson:  
-Having. You know, I've I've had that in the back of my mind. As a matter of fact, it's something I haven't gotten into. But who knows? You know, maybe I don't know. It's a that's a possibility. It's a it's a real good possibility. I you know I've driven by them and I I thought to myself, I wonder if you know. But we've gotten you know we've gotten our license now. And well, I'm just saying, is the difficulty of that for others to follow because that's my whole thing. What I'm all done. What I'm hoping is we're going to open up the doors for other people to follow through. And and and you know that's what it's all about. Then I can sit in my chair and watch somebody else do what what we're doing. But
+Having. You know, I've had that in the back of my mind. As a matter of fact, it's something I haven't gotten into. But who knows? You know, maybe I don't know. It's a that's a possibility. It's a it's a real good possibility. I you know I've driven by them and I I thought to myself, I wonder if you know. But we've gotten you know we've gotten our license now. And well, I'm just saying, is the difficulty of that for others to follow because that's my whole thing. What I'm all done. What I'm hoping is we're going to open up the doors for other people to follow through. And and and you know that's what it's all about. Then I can sit in my chair and watch somebody else do what what we're doing. But
 
 [02:25:25] Art Bell:  
 All right, here's here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
@@ -2145,7 +2136,7 @@ Wow.
 Really?
 
 [02:29:44] Caller 11:  
-So you're you're pretty confident you're going to be able to recover it then? Oh yeah,
+So you're pretty confident you're going to be able to recover it then? Oh yeah,
 
 [02:29:47] Ky Michaelson:  
 Sure. Yeah.
@@ -2253,7 +2244,7 @@ All right, here we go. First time caller line, you're on the air with Ky Michael
 Hello, Ky. My name is Chris. By the way, Art, thank you so much for the Moody Blues. It brings back a lot of memories of doing observing stars and that with Moody Blues in the background. I'm kind of curious, Ky. This one that's going up now is this one you hope to keep up for four years?
 
 [02:37:17] Ky Michaelson:  
-Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've we've launched four other rockets up to this point, right now where we're at. So, you know, we have a we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the fans got the best of us out there.
+Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've launched four other rockets up to this point, right now where we're at. So, you know, we have a we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the fans got the best of us out there.
 
 [02:37:43] Caller 13 (Chris):  
 Sure.

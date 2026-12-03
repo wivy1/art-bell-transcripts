@@ -109,7 +109,6 @@ Yeah. Like I said last time I called you, Bill Clinton is getting is getting har
 [00:28:58] Art Bell:  
 Well, they have sounded a little that way over the last a couple of years.
 
-[00:29:04] Art Bell:  
 Well, you know, and and I I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
 
 [00:29:27] Caller 2 (American Observer):  
@@ -340,7 +339,6 @@ All right, thank you. I - look, at one level, it doesn't matter. In other words,
 [00:43:41] Art Bell:  
 Good morning, everybody, and welcome again to WELI in New Haven, Connecticut. 960 on the dial, 5,000 nondirectional big ones. I suspect they cover a lot of that that country. And also KGFW AM in Kearney, Nebraska, 1340 on the dial. Good to have you with us.
 
-[00:44:04] Art Bell:  
 How about that, Jim Berkland? Huh? How about that, Jim Berkland? A an earthquake on the San Andreas Fault, three point five, in the window, now through July sixth. Did you jump a little bit when you heard about that one? I did. All right, back to the lines east of the Rockies. You're on the air.
 
 [00:44:29] Caller 6:  
@@ -785,7 +783,7 @@ Yes, Paul.
 And I was thinking about. I'm a second-time caller. I already called you once before on the new on the new caller line.
 
 [01:06:39] Art Bell:  
-Ah, once we have you three times, Paul, you're you're a gone goose.
+Ah, once we have you three times, Paul, you're a gone goose.
 
 [01:06:43] Caller 13 (Paul):  
 Ah, there's only second. I
@@ -826,7 +824,6 @@ It was probably a sting operation.
 [01:11:13] Caller 14:  
 Well, he had bomb making classes. Actually, it's my understanding, but he did not have any materials with him. He only covered information.
 
-[01:11:23] Caller 14:  
 And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overthread is one that was introduced on April twenty fourth, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
 
 [01:11:51] Art Bell:  
@@ -1002,7 +999,6 @@ Does not regenerate, does not progress, only degenerates. Now you could imagine 
 [01:17:53] Caller 16 (Carolyn):  
 Right.
 
-[01:17:55] Caller 16 (Carolyn):  
 I found that. I found that interesting.
 
 [01:17:58] Unknown Speaker 4:  
@@ -1099,7 +1095,7 @@ They think that's correct. And my mother and father work in Saudi Arabia, and th
 Well, all right, but we have a national security interest in seeing to it that the oil that people like you go help them pump out of their ground continues to get to us. So we're our presence is going to be continually required in that area of the world.
 
 [01:21:17] Caller 17:  
-Well, what you're looking at is a one handful of people throughout the whole country. You got, I call them the mullahs. My parents have a different name for them. They're they're sort of like journeyman priests, and for the Islamic religion, and they have been spouting the Iranian hard line, and the Shiites have been trying to get into the Sunni religion for the last, and that's the two different sects of the Islamic religion, and they have been trying for the last few years to get in there and subvert and get the Americans out because the Iranians want to be the superpower in the Fertile Crescent.
+Well, what you're looking at is a one handful of people throughout the whole country. You got, I call them the mullahs. My parents have a different name for them. They're sort of like journeyman priests, and for the Islamic religion, and they have been spouting the Iranian hard line, and the Shiites have been trying to get into the Sunni religion for the last, and that's the two different sects of the Islamic religion, and they have been trying for the last few years to get in there and subvert and get the Americans out because the Iranians want to be the superpower in the Fertile Crescent.
 
 [01:21:52] Art Bell:  
 That's correct.
@@ -1388,7 +1384,6 @@ Well, it's possible. There is a security force there that we have never seen the
 [01:41:26] Caller 21:  
 It worries worries me, especially now with the stuff in Phoenix.
 
-[01:41:31] Caller 21:  
 I hope I'm wrong.
 
 [01:41:33] Art Bell:  
@@ -1834,10 +1829,7 @@ And I believe I heard you say one time that they would have to pry your gun out 
 I said that, and I I say it again now.
 
 [02:02:03] Caller 31 (Sam):  
-If
-
-[02:02:05] Caller 31 (Sam):  
-Someone were to come and take your gun, just what exactly, you know, could you do to try to stop them from taking the gun?
+If Someone were to come and take your gun, just what exactly, you know, could you do to try to stop them from taking the gun?
 
 [02:02:14] Art Bell:  
 Well, if you're saying that there would be a general collection effort and they'd be going around knocking on the door of everybody who owned a gun, taking them, that what you're talking about?
@@ -1867,7 +1859,7 @@ Yes, I do.
 Which part of the Second Amendment don't you understand?
 
 [02:02:46] Caller 31 (Sam):  
-By the time these people get to your front door, it's already late. You're already in a situation like Waco. You're you're holed up.
+By the time these people get to your front door, it's already late. You're already in a situation like Waco. You're holed up.
 
 [02:02:54] Art Bell:  
 Well, there are some things worth dying for, sir. And if they are going to truly subvert the Constitution a national basis, then there is going to be a revolution.
@@ -2251,10 +2243,10 @@ Yeah, but look, that's true. It's a lot of Mormons A lot of Mormons here, but ev
 Well, sure, but you know, I don't know other than the fact that some of that is attributable to the to the Mormon Church and their Puritan values.
 
 [02:16:46] Art Bell:  
-Well, then you would think they would have similar laws up in Salt Lake City, wouldn't
+Well, then you would think they would have similar laws up in Salt Lake City, wouldn't you?
 
 [02:16:51] Caller 38:  
-You? Maybe, maybe you will have.
+Maybe, maybe you will have.
 
 [02:16:53] Art Bell:  
 But I mean, first in Mesa.
@@ -2446,7 +2438,7 @@ Dave. Name a famous landmark in Mesa, so I can know you're really in Mesa.
 Oh well, you caught me.
 
 [02:23:18] Art Bell:  
-You're you're not Mesa. What a see, total jerk. Total jerk, lying his butt off just to get on the air.
+You're not Mesa. What a see, total jerk. Total jerk, lying his butt off just to get on the air.
 
 West of the Rockies, are you in Mesa, Arizona? Hello there. No, see another another wannabe.
 
@@ -2792,7 +2784,6 @@ I guess so.
 [02:35:19] Caller 48:  
 That's right.
 
-[02:35:21] Caller 48:  
 So anyway, that that's you like that information. Don't come to California if you're a smoker.
 
 [02:35:25] Art Bell:  
@@ -2887,14 +2878,13 @@ Yeah, down the highway on my motorcycle. I went back to find it on the side of t
 Pretty cool.
 
 [02:37:57] Caller 49 (Brad):  
-Okay, well, thank
+Okay, well, thank you.
 
 [02:37:58] Art Bell:  
-You. Thank you for the call.
+Thank you for the call.
 
 I hereby restrict my West of the Rockies line for a Mesa cop. How about it? Let's hear from you. 1-800-618-8255. Everybody else, hang up. I will ask you. I will ask you a key question, so I know that you're telling the truth. Let's see, what can I ask? Something about the Mesa Police Department, I guess.
 
-[02:38:26] Art Bell:  
 I want a Mesa cop. Everybody else, hang up. One. I wonder how they feel about enforcing something like this. The smoking police. The number is 1-800-618-8255. If you're a Mesa cop, if you're not, don't call. Only Mesa cops.
 
 [02:39:14] Art Bell:  
@@ -3014,7 +3004,7 @@ Oh, are you hearing it on the internet?
 Oh yeah.
 
 [02:42:38] Art Bell:  
-Well, you mean you're you're so far up? How far up are you?
+Well, you mean you're so far up? How far up are you?
 
 [02:42:42] Caller 51:  
 I'll probably about oh 700 miles north of the forty ninth, I believe.
@@ -3073,7 +3063,7 @@ Your government offices, all your
 Okay, but everybody's been calling and saying not within so many feet of a public building, like a you know a store or whatever.
 
 [02:44:23] Caller 52 (Nick):  
-Yes, sir. Yeah, you're you're right.
+Yes, sir. Yeah, you're right.
 
 [02:44:24] Art Bell:  
 Well, that would include the sidewalk in front of the building.

@@ -80,10 +80,7 @@ Well, I have been one of the people for a long time who's been saying that in th
 Sure. Do you consider it possible that intelligent life could or would form without forming what we know of as an industrial scientific civilization? In other words, at at some level, they could they could form and simply never find a need nor a want for that sort of thing and exist differently.
 
 [00:15:02] Richard Berendzen:  
-Oh, it certainly is imaginable. With the only case study we know, as I said, is human beings, and we know our own progress, and we know how we slowly, tortuously, started in Babylonia, and then with the Greeks, and went to our long period of silence and the dark ages or Middle Ages, and then eventually we rose again, and then finally came to the Industrial Revolution and so on. Now, whether or not that's the story elsewhere, who's to say? The
-
-[00:15:28] Richard Berendzen:  
-First question is whether or not there are viable stars or planets around likely stars, and increasingly, astronomers are finding that the pieces of the puzzle are coming together. We know that there are multitudes of stars out in space, not dissimilar from our own sun. so without being overly chauvinistic about the Earth, if we want to be highly conservative and only look for life sites somewhat similar to our own, and assume that the life is forming on a planet, and who's to say maybe it could form in a cloud or elsewhere, but assuming that it forms on a planet, are there planets out there? A year ago, no one could have said definitively, but now we can, because at least a half a dozen have been found. And bear in mind the planets are only about one billionth as bright as their stars, so they're terribly hard to see. By the turn of the century, we're going to find dozens.
+Oh, it certainly is imaginable. With the only case study we know, as I said, is human beings, and we know our own progress, and we know how we slowly, tortuously, started in Babylonia, and then with the Greeks, and went to our long period of silence and the dark ages or Middle Ages, and then eventually we rose again, and then finally came to the Industrial Revolution and so on. Now, whether or not that's the story elsewhere, who's to say? The First question is whether or not there are viable stars or planets around likely stars, and increasingly, astronomers are finding that the pieces of the puzzle are coming together. We know that there are multitudes of stars out in space, not dissimilar from our own sun. so without being overly chauvinistic about the Earth, if we want to be highly conservative and only look for life sites somewhat similar to our own, and assume that the life is forming on a planet, and who's to say maybe it could form in a cloud or elsewhere, but assuming that it forms on a planet, are there planets out there? A year ago, no one could have said definitively, but now we can, because at least a half a dozen have been found. And bear in mind the planets are only about one billionth as bright as their stars, so they're terribly hard to see. By the turn of the century, we're going to find dozens.
 
 [00:16:18] Art Bell:  
 Do yes, I would imagine we would. And would you say these discoveries affect the numbers? Everybody's always playing with the numbers. In other words, there are likely, or the likelihood is, there are planets around X number of stars. That would mean the following, and the following, and the following. Now that we know that planets seem fairly likely, that would seem to raise the odds that there would be life that could evolve on one of them.
@@ -317,7 +314,7 @@ A deal,
 Doctor Richard Berendzen. I presume by now you're getting the idea. There will be more.
 
 [00:41:28] Art Bell:  
-From the Great American Southwest, I bid you good morning. I'm Art Bell. My guest is a brilliant man, Dr. Richard Berendzen, and his credentials are ten miles long. I know some of you are just joining us at this hour, so good morning. You're in for a real treat. Dr. Berendsen has consulted with the SETI program. He has been a professor of physics with the American University.Consulted with NASA, an associate professor on leave from Boston University, and I could go on and on and on about every award, just about every professional accolade ever given to somebody in his field. Has worked with Dr. Carl Sagan. We're going to ask him about that as well in a moment, and I have pulled from him one more hour. I want to remind you that at 2:00 a.m. following this segment, we're going to be talking to another physicist, way far away, Stan Friedman, in New Brunswick, and he's got a real shocker for you about what he just found, what they just found in South America, in Brazil, he just got back. He'll be here at two, in about an hour. All right, now back to Dr. Berenson. Thank you, Dr. Berenson. I realize I probably put undue pressure on you to get another hour here, shamelessly, but you're fascinating. Here are a couple of kind of far-out questions by Facts. One is: It is interesting. Is it possible that Nostradamus and others in his category, in your view, could possibly see events ahead in time, things that lie ahead for us.
+From the Great American Southwest, I bid you good morning. I'm Art Bell. My guest is a brilliant man, Dr. Richard Berendzen, and his credentials are ten miles long. I know some of you are just joining us at this hour, so good morning. You're in for a real treat. Dr. Berendsen has consulted with the SETI program. He has been a professor of physics with the American University. Consulted with NASA, an associate professor on leave from Boston University, and I could go on and on and on about every award, just about every professional accolade ever given to somebody in his field. Has worked with Dr. Carl Sagan. We're going to ask him about that as well in a moment, and I have pulled from him one more hour. I want to remind you that at 2:00 a.m. following this segment, we're going to be talking to another physicist, way far away, Stan Friedman, in New Brunswick, and he's got a real shocker for you about what he just found, what they just found in South America, in Brazil, he just got back. He'll be here at two, in about an hour. All right, now back to Dr. Berenson. Thank you, Dr. Berenson. I realize I probably put undue pressure on you to get another hour here, shamelessly, but you're fascinating. Here are a couple of kind of far-out questions by Facts. One is: It is interesting. Is it possible that Nostradamus and others in his category, in your view, could possibly see events ahead in time, things that lie ahead for us.
 
 [00:43:40] Richard Berendzen:  
 No, I I certainly don't think so. I know that there are people who do believe that, there are many books that have been written about it. But what you don't normally hear about are all the predictions that Nostradamus or anyone else made that didn't work.
@@ -437,10 +434,7 @@ Well, when you look at those types of distances, even traveling at the speed of 
 All right, very good.
 
 [00:53:49] Richard Berendzen:  
-All right. Well, first with respect to the the travel, we talked about that earlier. You might not have heard that discussion though. But our galaxy, in fact, is not a thousand light years across; it's a hundred thousand light years across. Some people suggest one hundred and twenty, so it's really big. And indeed, we cannot go faster than the speed of light, and even to approach it is quite a ponderous feat. So, travel among the stars will not be, so far as we know, the way that it's done in Star Trek, where they conveniently go to warp speed. What we would assume is first we will explore our own solar system, but eventually we will send robotic craft. In fact, four American-made craft have already left our solar system, as you know, and are traveling now out among the stars. Or they will be within a few years as they move further out. You can imagine situations where you actually have human beings aboard spacecraft moving at extraordinarily fast speeds, perhaps using cryogenics, freezing them, keeping them frozen in some sort of state to extend their life expectancy. Who knows? Or maybe you have whole generations of people who never live back here on Earth, but are born in the spacecraft. They go through their lives, they have their children, they die, their children continue. Or maybe you build outposts, and it's not a matter of something where you take a trip, like flying to Chicago and back. But this is something which is generational in occurring, because it is truly that epic making in scope, so that it involves literally thousands of years of outward expansion and travel. With respect to your second, Mars, second issue about Mars, yes, there's a great deal of evidence that Mars used to have flowing water. The images which came back from the Viking spacecraft, taken in 1976, which was the United States bicentennial, so we sent two spacecraft to land there, and also two orbiters, really provided, I think, very strong evidence that there used to be heavy flooding on Mars. And later this year, there will be three robots sent to Mars, three robotic missions, two American, one Russian, and one of these will involve the first rover ever to land on a planet. It's
-
-[00:56:03] Richard Berendzen:  
-A cute little thing about the size of a microwave. It has six wheels and a very charming name. I think we had a contest nationwide to have somebody come up with a name, and a young woman who was eleven, I think, in Rhode Island, submitted the winning name, and she suggested naming it after the black slave woman in the Civil War in the South who changed her name and wandered around the South giving lectures about the evil of slavery, and she had changed her name to Sojourner Truth, and so this first robotic rover on another planet will be named Sojourner.
+All right. Well, first with respect to the the travel, we talked about that earlier. You might not have heard that discussion though. But our galaxy, in fact, is not a thousand light years across; it's a hundred thousand light years across. Some people suggest one hundred and twenty, so it's really big. And indeed, we cannot go faster than the speed of light, and even to approach it is quite a ponderous feat. So, travel among the stars will not be, so far as we know, the way that it's done in Star Trek, where they conveniently go to warp speed. What we would assume is first we will explore our own solar system, but eventually we will send robotic craft. In fact, four American-made craft have already left our solar system, as you know, and are traveling now out among the stars. Or they will be within a few years as they move further out. You can imagine situations where you actually have human beings aboard spacecraft moving at extraordinarily fast speeds, perhaps using cryogenics, freezing them, keeping them frozen in some sort of state to extend their life expectancy. Who knows? Or maybe you have whole generations of people who never live back here on Earth, but are born in the spacecraft. They go through their lives, they have their children, they die, their children continue. Or maybe you build outposts, and it's not a matter of something where you take a trip, like flying to Chicago and back. But this is something which is generational in occurring, because it is truly that epic making in scope, so that it involves literally thousands of years of outward expansion and travel. With respect to your second, Mars, second issue about Mars, yes, there's a great deal of evidence that Mars used to have flowing water. The images which came back from the Viking spacecraft, taken in 1976, which was the United States bicentennial, so we sent two spacecraft to land there, and also two orbiters, really provided, I think, very strong evidence that there used to be heavy flooding on Mars. And later this year, there will be three robots sent to Mars, three robotic missions, two American, one Russian, and one of these will involve the first rover ever to land on a planet. It's A cute little thing about the size of a microwave. It has six wheels and a very charming name. I think we had a contest nationwide to have somebody come up with a name, and a young woman who was eleven, I think, in Rhode Island, submitted the winning name, and she suggested naming it after the black slave woman in the Civil War in the South who changed her name and wandered around the South giving lectures about the evil of slavery, and she had changed her name to Sojourner Truth, and so this first robotic rover on another planet will be named Sojourner.
 
 [00:56:45] Art Bell:  
 That's wonderful.
@@ -737,10 +731,7 @@ I'll be happy to. I enjoy your program. You're a great host. You have great list
 It's about let's see, it's about five o'clock back there.
 
 [01:21:35] Richard Berendzen:  
-It is indeed. Okay. I just
-
-[01:21:36] Richard Berendzen:  
-Heard my newspaper hit out front.
+It is indeed. Okay. I just Heard my newspaper hit out front.
 
 [01:21:38] Art Bell:  
 All right, well, time to go pick it up, Doctor. Thank you so very much.
@@ -1214,7 +1205,7 @@ Right,
 Source, if you're out there, give Art a hand here, please.
 
 [02:01:19] Art Bell:  
-Yes, we're we're up against a real wall here, and we've got interesting anomalous stuff, and you could help us with the source. Now we know you've got a military career, and I'm not sure what to say about that, Stan. Can we
+Yes, we're up against a real wall here, and we've got interesting anomalous stuff, and you could help us with the source. Now we know you've got a military career, and I'm not sure what to say about that, Stan. Can we
 
 [02:01:33] Stanton Friedman:  
 Guarantee that source that his name will not be made public or his grandfather's?
@@ -1462,17 +1453,13 @@ So the mainstream press there is playing it straight now. If that story were to 
 [02:17:26] Stanton Friedman:  
 I'm afraid of what it would turn out to be like. There'd be a brief story that doesn't explain things that would immediately be jumped on by the powerful American press. I'm thinking of how they've treated the Air Force and the GAO with regard to the Roswell story over the last couple of years, where the Washington Post and the New York Times, two outstanding newspapers, have gotten all the data wrong basically because they presume there was nothing to it and they just soak up the Air Force comment. So what I'm hoping will happen is that a major effort will be mounted to go down there. I'm ready to go back. Incidentally, about press, we had this UFO conference down there. You know, right?
 
-[02:18:13] Stanton Friedman:  
 Front page story on the local paper. Curitiba is a city of well over a million now. We're not talking a village.
 
 [02:18:20] Art Bell:  
 Big city, yeah.
 
 [02:18:22] Stanton Friedman:  
-Yeah, and not far from Sao Paulo and so forth. And see, my picture was on the front page with a CD-ROM I'm holding up about UFOs. John Carpenter was pictured on the front page on a different day, and we asked people to translate, of course. It was not silly season hits Curitiba. It was taken very seriously, and so I'm optimistic that more information will come forward. A book is probably in there for somebody down there, because there are so many different strands of what was going on and where it was going on. And incidentally, Art, I'd like to make an offer. I've got a two-page report from a English language, actually by an American who lives down there, on the Vargina case. This just came out a couple weeks ago, and
-
-[02:19:11] Stanton Friedman:  
-I'd be happy to send a copy if people will send me a self-addressed, stamped, numbered ten envelope. And you can imagine if I had to write all the envelopes and put all the postage on, it's an enormous chore. A copy of this two-page article about Varginha. I'll have a list of my books and papers and about the CD-ROM and all that stuff too. But
+Yeah, and not far from Sao Paulo and so forth. And see, my picture was on the front page with a CD-ROM I'm holding up about UFOs. John Carpenter was pictured on the front page on a different day, and we asked people to translate, of course. It was not silly season hits Curitiba. It was taken very seriously, and so I'm optimistic that more information will come forward. A book is probably in there for somebody down there, because there are so many different strands of what was going on and where it was going on. And incidentally, Art, I'd like to make an offer. I've got a two-page report from a English language, actually by an American who lives down there, on the Vargina case. This just came out a couple weeks ago, and I'd be happy to send a copy if people will send me a self-addressed, stamped, numbered ten envelope. And you can imagine if I had to write all the envelopes and put all the postage on, it's an enormous chore. A copy of this two-page article about Varginha. I'll have a list of my books and papers and about the CD-ROM and all that stuff too. But
 
 [02:19:33] Art Bell:  
 But but what's known about the incident down there? You've got a two-page report. You're willing to give it to him?
@@ -1520,7 +1507,7 @@ Seven thirty-eight in the morning. Four time zones, huh? Yep. You must live righ
 It starts at the border between Maine and New Brunswick, and I often talk to people in the states. Tell them how many hours you can't be. I said, " Hey, there's a time zone, the Atlantic time zone. What do you want from me? It changes when you cross the
 
 [02:23:42] Art Bell:  
-border." There you are. All right, here we go. On the first time caller line, you're on the air with Stanton Friedman. Hi.
+Border." There you are. All right, here we go. On the first time caller line, you're on the air with Stanton Friedman. Hi.
 
 [02:23:49] Caller 5 (Olaf):  
 Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding you were talking about Pappy earlier. I guess that was there was a show that was actually done on that called Baa Baa Black Sheep, and Pappy was actually no no no no that's probably different Pappy oh different Pappy okay my mistake yeah yeah I know who you're talking about buying Boyington I believe right right okay sorry different Pappy and the second thing I wanted to say was basically that I have heard in that in conjunction with work in the U S government this is just a rumor of course nothing can be proven that the Greys were working with the U S government do you know anything to that effect or have you heard things to that effect
@@ -1553,10 +1540,7 @@ Right
 It was rerun again for the second time just a couple of weeks ago, and a lot of people weren't aware that you know the show is two years old. And so I got asked about Lazar there, and after worrying about being sued, I did say he was a liar. And I, you know, if people want to know more about that, I can provide them information. But that's the only direct link. And often people want to shoot the messengers. I've found a number of other frauds in ufology, and I got to go where the facts go. That's what we scientists do. All
 
 [02:26:07] Art Bell:  
-Right, the alien autopsy. Well, what's
-
-[02:26:11] Art Bell:  
-Your take on it now? We're down line a little bit now, and everybody's had a chance to have a good look.
+Right, the alien autopsy. Well, what's your take on it now? We're down line a little bit now, and everybody's had a chance to have a good look.
 
 [02:26:17] Stanton Friedman:  
 Yeah, I've been made five trips to England this past year or so, and I met twice with Mr. Santilli, the exploiter of the film. Every time I've checked on what he has had to say, it turns out not to be true, which is sad. And again, I start from the position that yes, bodies were recovered, undoubtedly autopsies would have been done, and undoubtedly they would have been filmed. So I have no prejudice against the basic notion. However, I can find nothing in the footage, and I was a Fox brought me down to Washington. I spent a couple of days going over this darned thing, and I've been to England as I say, and I can't find anything, and that that leads me to believe it has anything to do with Roswell, crash flying saucers, alien bodies. Mr. Santilli has just not proven to be trustworthy. He, just one example of that. He quietly told me that the name of the photographer was Jack Barnett.
@@ -1639,7 +1623,6 @@ Redondo Beach. Yes,
 [02:31:47] Caller 6 (Carol):  
 I remember because I had your home phone number. You had mine. We used to correspond. Now it's such a pleasure because the only time I get to see you was when you're on sightings. You know, it's such a pleasure to see you again, to talk to you again. Listen, I want to ask you a question. You answered my question about the autopsy because I wanted to know if you thought it was real or not. You know what they've been showing on TV.
 
-[02:32:12] Caller 6 (Carol):  
 But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two story building. It was high up. I mean, not big that way.
 
 [02:32:34] Unknown Speaker 4:  
@@ -1717,10 +1700,7 @@ Okay, Doug, where are you?
 In Clovis, California. I'm the G Man. I'm thinking about changing my moniker because you never remember me. But anyway, I have a question, and I hope you don't think I'm nuts, because Art, we really have to talk, and I'm trying to arrange that. But anyway, that's another story. The question is, have you folks ever heard of the common sense theory of time? Because I think I have it.
 
 [02:36:28] Stanton Friedman:  
-Tell me more. I'm not sure. I've read a
-
-[02:36:29] Stanton Friedman:  
-Lot of theories of time.
+Tell me more. I'm not sure. I've read a Lot of theories of time.
 
 [02:36:30] Caller 8 (Doug):  
 Yeah. Art, about six months ago, some guy called you, and he sounded really deranged, and that's all he got out was, " Art, you're going to hear about the common sense theory of time," and you asked him to explain it, and ever since then, I've thought about it, and I've actually got a common sense theory of time. Well, if you can give it to us, I really want to talk to you about.
@@ -1786,10 +1766,7 @@ Look sort of like saucers. They're very lightweight, using very sophisticated el
 Sure,
 
 [02:39:40] Stanton Friedman:  
-That
-
-[02:39:40] Stanton Friedman:  
-Doesn't mean they're alien spacecraft. So I don't know about anything really hot and new? Other than I know when I was down in Brazil and when I was in England and France, that I got asked about Area 51.
+That Doesn't mean they're alien spacecraft. So I don't know about anything really hot and new? Other than I know when I was down in Brazil and when I was in England and France, that I got asked about Area 51.
 
 [02:39:56] Art Bell:  
 Sure, I'm sure you did. One more west of the Rockies. You're on the air with Stanton Friedman. Hello,

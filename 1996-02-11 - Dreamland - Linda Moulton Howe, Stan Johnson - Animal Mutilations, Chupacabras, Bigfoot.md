@@ -40,7 +40,6 @@ Y se internó en ese pastizal alejado al taller.
 [00:02:40] Unknown Speaker 1:  
 And he hid itself way up there by the grass.
 
-[00:02:45] Unknown Speaker 1:  
 This appearance that I saw him, my wife also saw him the same day around two o'clock in the and four o'clock the same day in the afternoon.
 
 [00:03:03] Madeline:  
@@ -127,7 +126,6 @@ I have I have the feeling someone was looking at me, right? I take a glance and 
 [00:07:39] Linda Moulton Howe:  
 All right.
 
-[00:07:43] Linda Moulton Howe:  
 What you're saying is that that whatever it was appeared black.
 
 [00:07:47] Juan Morati:  
@@ -780,13 +778,13 @@ Why would we're so big? We're gentle.
 Why would big and gentle people blow up a planet?
 
 [00:37:44] Stan Johnson:  
-But they, well, they're gentle here. They will fight. One of these guys got killed when them spaceship tried to keep another spaceship out from here from destroying our planet. They're they're guarding us all the time.
+But they, well, they're gentle here. They will fight. One of these guys got killed when them spaceship tried to keep another spaceship out from here from destroying our planet. They're guarding us all the time.
 
 [00:37:57] Art Bell:  
 So they are our friends.
 
 [00:37:58] Stan Johnson:  
-But they're they're gentle people here. They're our friends. They're to us. They're gentle to the Indians and gentle to the people that the. They're lovable people.
+But they're gentle people here. They're our friends. They're to us. They're gentle to the Indians and gentle to the people that the. They're lovable people.
 
 [00:38:08] Art Bell:  
 Do you?
@@ -828,7 +826,7 @@ Well, I've been there, sir. I've been inside of it.
 It's hard to argue.
 
 [00:39:19] Stan Johnson:  
-Like I said, it's my experience. I'm talking about, and if people don't believe me, I can't help it. And I like to say I've I've had some pretty big talks about a place. I've even been on London stations.
+Like I said, it's my experience. I'm talking about, and if people don't believe me, I can't help it. And I like to say I've had some pretty big talks about a place. I've even been on London stations.
 
 [00:39:33] Art Bell:  
 Uh huh.
@@ -1105,7 +1103,10 @@ Uh huh.
 And another thing. What about going through that door? You better not have no metal, whatever. They got me a jumpsuit to put on, and you could you got you'll burn up because it's a static.
 
 [00:49:57] Art Bell:  
-Sort of the same rules as one has with the microwave. All right, Stan, stand by, and we'll come back to you and take calls for about another half hour here in just a moment. You're listening to Stan Johnson, who's been to the fifth dimension and back many times. More in a moment.Back to the lines for you and let what they have to say. East of the Rockies, you're on the air. Hello.
+Sort of the same rules as one has with the microwave. All right, Stan, stand by, and we'll come back to you and take calls for about another half hour here in just a moment. You're listening to Stan Johnson, who's been to the fifth dimension and back many times. More in a moment.
+
+[00:50:37] Art Bell:  
+Back to the lines for you and let what they have to say. East of the Rockies, you're on the air. Hello.
 
 [00:50:41] Caller 4:  
 Yeah, how you doing, Art? This is Louisiana. Yes, sir. Yeah, I wanted to know. I wanted to ask two quick questions. What's the most he's ever seen of these beings at one time? And are their sexual organs similar to humans?
@@ -1276,7 +1277,7 @@ Yes.
 And that would take the equivalent energy of like a million times what our the energy our sun can produce, and I mean that I just don't see where that's possible. I mean, not yet, any anyway.
 
 [00:57:06] Art Bell:  
-Well, you're you're saying on the one hand that that travel would be possible given a certain amount of energy.
+Well, you're saying on the one hand that that travel would be possible given a certain amount of energy.
 
 [00:57:10] Caller 7:  
 Yeah,
@@ -1561,10 +1562,10 @@ East of the Rockies, you're on the air. Hi,
 Hi. I'm calling from Madison, Wisconsin.
 
 [01:15:34] Art Bell:  
-Yes,
+Yes, Sir.
 
 [01:15:35] Caller 14:  
-Sir. And I just like to say that Stan, the guy that was talking before,
+And I just like to say that Stan, the guy that was talking before,
 
 [01:15:40] Art Bell:  
 Yep,

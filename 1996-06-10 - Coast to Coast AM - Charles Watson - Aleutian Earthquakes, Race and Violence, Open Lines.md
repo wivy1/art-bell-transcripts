@@ -207,10 +207,7 @@ And so it's actually it's really seismically it's somewhat doing its normal thin
 Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
-Yeah, there was there was a creep meter, and creep meters are they measure the the soil displacement across the fault. You know what's happening in the near surface, the real you know, like ten meters or so,
-
-[00:15:01] Charles Watson:  
-Thirty top thirty feet, and usually this moves right after rainstorms. You know, you you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
+Yeah, there was there was a creep meter, and creep meters are they measure the the soil displacement across the fault. You know what's happening in the near surface, the real you know, like ten meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
 Sure,
@@ -309,10 +306,7 @@ Yes, I am.
 Okay. So, you you would not care then to try your predictive powers, I take it, and tell us where or what you expect from here with this. In other words, more in the islands? Will it move around the Ring of Fire? What do you think?
 
 [00:21:29] Charles Watson:  
-Well, you know, one of the good things about being in the public eye, like I am, is that I try not to do the predicting thing. What I try to-I leave that up to Gordon and
-
-[00:21:40] Charles Watson:  
-You know some other people. And but what I do is I just kind of keep track of everything for everybody, and so that we, what I've been doing is just putting together one of the best archive resources around for earthquakes. It's the only private or corporate kind of thing that we've got going besides USGS. And some people, what I do is I kind of review everything a little bit more, you know, kind of gather information from a lot of different sources.
+Well, you know, one of the good things about being in the public eye, like I am, is that I try not to do the predicting thing. What I try to-I leave that up to Gordon and you know some other people. And but what I do is I just kind of keep track of everything for everybody, and so that we, what I've been doing is just putting together one of the best archive resources around for earthquakes. It's the only private or corporate kind of thing that we've got going besides USGS. And some people, what I do is I kind of review everything a little bit more, you know, kind of gather information from a lot of different sources.
 
 [00:22:09] Art Bell:  
 I really like your fax service. Yeah, that's what I like.
@@ -342,7 +336,7 @@ Well, they can hear us very well out on a deck.
 Ah.
 
 [00:23:04] Art Bell:  
-I really, they can. I'll tell you what I'm going to do. I don't know why I'm going to do it, but I'm going to try. I'm going to open my West of the Rockies line and restrict it to the Aleutians. Oh. Now I've I've never even had. Well, maybe I have had a call from the Aleutians, but it would be interesting, wouldn't it?
+I really, they can. I'll tell you what I'm going to do. I don't know why I'm going to do it, but I'm going to try. I'm going to open my West of the Rockies line and restrict it to the Aleutians. Oh. Now I've never even had. Well, maybe I have had a call from the Aleutians, but it would be interesting, wouldn't it?
 
 [00:23:23] Charles Watson:  
 Yeah, I would love to get some firsthand reports from people that are out on the the Aleutians.
@@ -449,7 +443,7 @@ Yes, I am.
 [00:30:02] Art Bell:  
 Sorry about that. Every now and then, as I said, the phone company just decides this line is no longer viable. Click. I think I may have somebody else in the Adak chain. Let's find out. West of the Rockies, you're on the air.
 
-[00:30:16] Unknown Speaker 4:  
+[00:30:16] Caller 2:  
 Hi.
 
 [00:30:16] Caller 2:  
@@ -563,7 +557,6 @@ Well, the most famous one is the Mount St. Helens one, I guess. You know, you ha
 [00:32:52] Charles Watson:  
 Right?
 
-[00:32:52] Charles Watson:  
 And boom! And that's probably one of the most famous current earthquakes that shook a volcano into action, the Hawaiian Islands.
 
 [00:33:03] Art Bell:  
@@ -618,10 +611,7 @@ I guess is because it's really it's happening now. This is what's going on, and 
 Yeah, when it when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
 
 [00:37:03] Charles Watson:  
-Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they they bind and they they don't quite move and they build up strain and then they go,
-
-[00:37:23] Charles Watson:  
-And so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
+Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they they bind and they they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
 
 [00:37:34] Art Bell:  
 I know where it is. Yes,
@@ -700,7 +690,7 @@ You're National Socialist.
 Are you in Houston?
 
 [00:43:56] Art Bell:  
-Oh, you're you're a National Nationalist Socialist skinhead.
+Oh, you're a National Nationalist Socialist skinhead.
 
 [00:44:00] Caller 3 (Jeff):  
 Yeah, I'm also an identity Christian.
@@ -768,11 +758,8 @@ Okay, my point of the call was, Art, was to contact Pastor Butler at the Church 
 [00:45:28] Art Bell:  
 But the whole thing sounds so totally ridiculous to me that I maybe I should have him as guest. Maybe I should just to try and find out again. Thanks for the call, but I think you sort of self destructed a little bit because it's my understanding that white supremacy, not separatism, but supremacy, is the ideology that they claim, and they apply somehow. They apply Christian principle and doctrine to this. I don't know how. Guess they figure maybe God's white. You ever think about that? What color God's white? What color God is? You really think God has a color? Oh yeah, Lily White's got to be Lily White, right? Oh come on. Sheesh! How can people believe this stuff and yet they do? Oh, they do. East of the Rockies, you're on the air. Hello.
 
-[00:46:29] Unknown Speaker 5:  
-Oh,
-
 [00:46:29] Caller 4:  
-Hello, Art.
+Oh, Hello, Art.
 
 [00:46:30] Art Bell:  
 How are you?
@@ -946,10 +933,7 @@ Matchstick.
 Yeah, yeah, matchstick. I mean,
 
 [00:53:12] Art Bell:  
-I
-
-[00:53:12] Art Bell:  
-Know
+I Know
 
 [00:53:13] Caller 6 (Eric):  
 It was really weird because I was going through there, and there's all these houses that are just torn to bits, and they got like State Farm, and then their like address on there because so many you know adjusters coming out or whatever and looking at it. It was just kind of a weird comment on or just a weird sight to see something like that, and just an amazing thing. It was like a vacuum cleaner had gone through there and hit it, and and I had been gone for a while. I hadn't listened to you or whatever, but it was just an amazing thing to see the forces of nature.
@@ -1000,10 +984,7 @@ Then someone will call up and say, " Well, maybe I." Then I'm thinking, maybe I 
 Yes. Well.
 
 [00:55:16] Caller 7 (the Reverend):  
-But anyway. So, what do you
-
-[00:55:18] Caller 7 (the Reverend):  
-Want
+But anyway. So, what do you Want
 
 [00:55:18] Caller 7 (the Reverend):  
 To talk about? Well, I just wanted to tell you something that excited more. I've been meaning to write you a letter or a fax or something, just about to tell you how you've influenced and motivated my life, and this is a thank you. I hope you don't-you know how to take compliments, don't you?
@@ -1139,11 +1120,7 @@ Well, you can get lucky.
 [01:06:44] Caller 9:  
 Got a comment about the the white supremacist Christians.
 
-[01:06:48] Caller 9:  
-I
-
-[01:06:48] Caller 9:  
-Was born and raised in the South and have a strong reason to believe that my father was a Klan member. And it gives me cold chills when you laugh at the idea because I don't know if you realize it, but most of your Klan members, in historically and currently, are Christians who believe that they're chosen by God to clean the country up.
+I was born and raised in the South and have a strong reason to believe that my father was a Klan member. And it gives me cold chills when you laugh at the idea because I don't know if you realize it, but most of your Klan members, in historically and currently, are Christians who believe that they're chosen by God to clean the country up.
 
 [01:07:09] Art Bell:  
 Oh, I'm not laughing at it. I'm disgusted by it.
@@ -1259,13 +1236,7 @@ Also, your guest you had last week talking about the churches and taxing them.
 Yes.
 
 [01:13:18] Caller 10 (Paul):  
-Okay, I'm trying to figure this one out. He was talking about he thinks he has a sound, constitutional
-
-[01:13:26] Caller 10 (Paul):  
-Ground
-
-[01:13:27] Caller 10 (Paul):  
-For that.
+Okay, I'm trying to figure this one out. He was talking about he thinks he has a sound, constitutional Ground for that.
 
 [01:13:27] Art Bell:  
 That's right.
@@ -1842,10 +1813,7 @@ I was listening to that.
 Did you put any money on Editor's? No,
 
 [01:37:48] Caller 18:  
-But I was trying to get through to to Art Bell's OTB that same night that he was on,
-
-[01:37:53] Caller 18:  
-And let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
+But I was trying to get through to to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
 
 [01:38:01] Art Bell:  
 Oh yes, indeed.
@@ -2096,7 +2064,6 @@ Why feel? Why is purity, or how is purity determined by skin color?
 [01:53:09] Caller 23:  
 I don't understand their thinking. You know, actually, they're kind of infantile in their thinking. the people that I knew at least. Now these these other racists that stand up and they're all truly smart, you know, but they really don't know what they're talking about because being pure has nothing to do with color, you know. Christians, if you're a true Christian, you do not believe in separation or different colors, you know, one another hating each other, you know, stuff like that.
 
-[01:53:44] Caller 23:  
 Because the Christian faith is about love, you know, for one another, and it goes directly through the race line.
 
 [01:53:54] Art Bell:  
@@ -2124,10 +2091,7 @@ I imagine it would. I mean, that's that's also and even some of
 The ones you know, they said they wanted to bring up up their children up gay. They said, " What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
 
 [01:55:00] Art Bell:  
-Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of
-
-[01:55:15] Art Bell:  
-Children.
+Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.
 
 [01:55:16] Caller 24 (Andrew):  
 Well, I didn't say that. What I was saying though is that if you allow one to do it, then the other one will do it. They have that right to do it too. That's what they were discussing. That maybe a neat thing to do. I said these were, like I said, some of the radical elements. But you well, one person did, then the other one could do it too, and that's what I'm afraid of happening.
@@ -2151,10 +2115,7 @@ Fine.
 I'm just let me get the radio here.
 
 [01:56:05] Art Bell:  
-Turn it off. Yes, that's what
-
-[01:56:07] Art Bell:  
-You've
+Turn it off. Yes, that's what You've
 
 [01:56:08] Caller 25 (David):  
 Got to do. Okay, you there?
@@ -2175,10 +2136,7 @@ I think we're definitely going to end up with the revolution here, and we're goi
 Well, I can't think of anything that'll more quickly promote it-burn down people's churches, and they get really upset.
 
 [01:56:40] Caller 25 (David):  
-Yeah, I think you know when government's basically rotted from the top to the bottom. Bill Clinton, Bob Dole, Gingrich-all of them are messed. What else? What else are we going to
-
-[01:56:51] Caller 25 (David):  
-Do?
+Yeah, I think you know when government's basically rotted from the top to the bottom. Bill Clinton, Bob Dole, Gingrich-all of them are messed. What else? What else are we going to do?
 
 [01:56:52] Art Bell:  
 It is-it is a very good question, and I-I don't know. I guess the only way we prevent something from occurring that is catastrophic, is to take individual action and hope there are enough of us left to do that.
@@ -2316,7 +2274,7 @@ One thing. For instance, they say that they're going to tax the churches, right?
 Depend, though, sir, on to what degree they would be able to make those kinds of deductions. For you, for example, in your tax return, can only deduct so much, even for charitable work.
 
 [02:03:14] Caller 27 (Raphael):  
-Right. But at least they'll they'll be able to do that to deduct the thing from charity.
+Right. But at least they'll be able to do that to deduct the thing from charity.
 
 [02:03:20] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
@@ -2380,9 +2338,8 @@ For one thing, Christian white supremacist is a contradiction in terms.
 That's the way I feel about it.
 
 [02:08:40] Caller 28:  
-And I think the word Christian has, you know, through semantic changes, has lost its true meaning. People are grabbing onto this word and saying, " Yeah, we have the right way," and they're giving dogma, and they're laying guilt, and but they're doing it mostly to themselves. They're they're laying a mindset that they're fighting for. They have forgotten that they're spiritual entities, as we all are, and they have blocked themselves in, and they're fighting for this.
+And I think the word Christian has, you know, through semantic changes, has lost its true meaning. People are grabbing onto this word and saying, " Yeah, we have the right way," and they're giving dogma, and they're laying guilt, and but they're doing it mostly to themselves. They're laying a mindset that they're fighting for. They have forgotten that they're spiritual entities, as we all are, and they have blocked themselves in, and they're fighting for this.
 
-[02:09:23] Caller 28:  
 And they have lost the point of what we are, basic, basically as beings.
 
 [02:09:32] Art Bell:  
@@ -2518,10 +2475,7 @@ I don't condone the violence. No,
 You don't.
 
 [02:14:28] Caller 29 (Steve):  
-I
-
-[02:14:28] Caller 29 (Steve):  
-Don't. I'm not.
+I Don't. I'm not.
 
 [02:14:30] Art Bell:  
 What do you?
@@ -2563,10 +2517,7 @@ No, I don't, and I don't think that every anti-abortionist is a doctor killer ei
 Do you think that that most of the or even majority, bare majority of the church burnings are are done by blacks?
 
 [02:15:23] Caller 29 (Steve):  
-I,
-
-[02:15:23] Caller 29 (Steve):  
-I don't know. I don't done by blacks. You mean?
+I, I don't know. I don't done by blacks. You mean?
 
 [02:15:27] Art Bell:  
 Uh huh.
@@ -2653,10 +2604,7 @@ Sorry to hear that.
 Yeah, the callers that you've had in tonight that claim that they are Christian and at the same time supremacist. Yes, everything in the the Bible basically defies that, as you have pointed out. God is no respecter of persons. Jesus himself said to go you into all the world, and so there's just nothing that I can see that would support their beliefs at all. And you know how they can claim to be supremacist on one hand, and yet Christian on the other is just.
 
 [02:18:44] Art Bell:  
-I know. I
-
-[02:18:44] Art Bell:  
-Don't I don't compute it.
+I know. I Don't I don't compute it.
 
 [02:18:47] Caller 31 (Steve):  
 Neither do I. That's all I wanted to say.
@@ -2707,7 +2655,7 @@ And that was centered directly under underneath Coalinga, downtown Coalinga, and
 Well,
 
 [02:19:56] Art Bell:  
-You're you're helpless if you're on the ground in an earthquake. There is no escape. You can't run away from it. Tornadoes, you can run away from.
+You're helpless if you're on the ground in an earthquake. There is no escape. You can't run away from it. Tornadoes, you can run away from.
 
 [02:20:02] Caller 32 (Scott):  
 Yeah, it hit it hit just after track practice, and everyone that was around me fell instantly to the ground.
@@ -2774,7 +2722,6 @@ So, my my take on this is that it is your life. It is my life, and I can tell yo
 
 But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the the hospital expense long enough.
 
-[02:24:48] Art Bell:  
 I've got more on this in a moment.
 
 [02:26:07] Unknown Speaker 14:  
@@ -2984,10 +2931,10 @@ Thank you. See you later, because we're afraid of the beef. Anybody want to take
 Oh, good heavens! Pardon me. Let me get the yes. Got it.
 
 [02:41:12] Art Bell:  
-Thank
+Thank you.
 
-[02:41:12] Caller 37 (Sandy):  
-You. There we go. Sandy calling from East St. Louis. Boy, surprise you. Picked that up. Anyway, what I'm calling about is, have you had any luck with Major? Can you spell Dames for me? Is it D
+[02:41:13] Caller 37 (Sandy):  
+There we go. Sandy calling from East St. Louis. Boy, surprise you. Picked that up. Anyway, what I'm calling about is, have you had any luck with Major? Can you spell Dames for me? Is it D
 
 [02:41:29] Art Bell:  
 A M E S?
@@ -3020,10 +2967,7 @@ They all have very different things, sir.
 Not really, yes, yes, really, really. Richard would be able to converse with this guy in a way I think that would. I don't at all. Well, well, I'm, I'm not sure. No, what I'm driving at here is we got to thrash out whether or not we're really in trouble. That's, I mean, that really.
 
 [02:42:38] Art Bell:  
-Well, it's
-
-[02:42:39] Art Bell:  
-Only all right. Thank you very much. It's only a matter of how we best do that, and I think that having Richard C. Hoagland, who does a lot of work on Mars and the Moon, would not be the person to have on with Major Dames. What I want to do Friday night, Saturday morning, is to we'll have enough time, and I want to give you all more of an idea of what remote viewing is. A lot of people don't understand what Psi-Tech is, what he did for the military, and what he's doing now in civilian life. And then that will put into perspective for you what he says is going to occur. First time caller line, you're on the air.
+Well, it's only all right. Thank you very much. It's only a matter of how we best do that, and I think that having Richard C. Hoagland, who does a lot of work on Mars and the Moon, would not be the person to have on with Major Dames. What I want to do Friday night, Saturday morning, is to we'll have enough time, and I want to give you all more of an idea of what remote viewing is. A lot of people don't understand what Psi-Tech is, what he did for the military, and what he's doing now in civilian life. And then that will put into perspective for you what he says is going to occur. First time caller line, you're on the air.
 
 [02:43:23] Caller 38 (Lee):  
 Yeah, this is Lee in Lubbock.
@@ -3038,10 +2982,7 @@ Just fine. I was just calling. This is my way. I guess you know it's the first t
 Yes, sir.
 
 [02:43:34] Caller 38 (Lee):  
-There's two books I found. One, it's it's
-
-[02:43:37] Caller 38 (Lee):  
-About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late ' 60s.
+There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late ' 60s.
 
 [02:43:58] Art Bell:  
 Yes.

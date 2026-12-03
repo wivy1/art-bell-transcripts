@@ -40,13 +40,10 @@ Sure, go ahead.
 [00:06:15] William Pierce:  
 I was also concerned by another movement which was going on simultaneously. That was the so-called civil rights movement, in which we had all sorts of demonstrations going on, which again called into question our values, our standards, our our lifestyle, and I, I really couldn't understand the the significance of these things. I had to stop and back off, try to figure out now what does this mean. Here we've got people claiming that this nation is okay. We've got people claiming that it's not proper for a group of people to have self determination and to have a homogeneous society. That we have to mix it all up. We have to mix these different races, mix these different cultures together. What's going to be the implication of this for the future? This is really quite a drastic change from the way we have done things in the past. And one of the consequences of looking at what was going on in this this Vietnam War movement and also in the civil rights movement was I had to do a lot more reading of history, a lot more thinking about the the significance of these things than I had ever had a chance to do before, as a as a student or as a professor, and I I began coming to some conclusions, and and I began writing.
 
-[00:07:51] William Pierce:  
 My writing was editorials, essays, historical feature articles, analysis of current events. It was all nonfiction. It was all pretty serious stuff, and a friend of mine said to me-this was the late Revilo Oliver, who at that time was a professor of classics, the University of Illinois in Urbana-he said to me, " Hey, you know, people just don't read this kind of stuff that you're writing these days. People are interested in serious writing. If you want people to listen to what you have to say, if you want them to think about the ideas that you believe are important, you've got to put it in the form of recreational reading for them. You ought to try writing a novel." He gave me a few examples of novels which had been written in the past that ideas embedded in them.
 
-[00:08:48] William Pierce:  
 One of them was Jack London's * The Iron Heel*. Another was Harriet Beecher Stowe's * Uncle Tom's Cabin*. I thought about this, and the more I thought about it, the more it seemed like it might be a good idea, so eventually I thought I would try it, and I did. I made up an adventure story. Actually, I made it up as I went along, because I was publishing a newspaper at the time, and I put one chapter in each month's issue. It was a monthly newspaper. I put one chapter in each issue of the newspaper.
 
-[00:09:22] William Pierce:  
 When I started, I didn't know how it was going to finish, but over a three-year period, I wrote the Turner Diaries, and I found that my friend Professor Oliver had been correct. I got a much larger response from the public to this fictional series than I had gotten to the serious nonfiction that I had written previously.
 
 [00:09:44] Art Bell:  
@@ -130,10 +127,7 @@ Do we carry any genetic guilt for that, Doctor?
 Oh, I don't believe that we do. You know, the the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the
 
 [00:16:38] Art Bell:  
-Land. Probably not one of your favorite people, Reverend Louis
-
-[00:16:44] Art Bell:  
-Farrakhan.
+Land. Probably not one of your favorite people, Reverend Louis Farrakhan.
 
 [00:16:44] William Pierce:  
 Well,
@@ -175,7 +169,7 @@ It's a coincidence that you mention him because in prior to the the 60 Minutes i
 Yes,
 
 [00:20:09] William Pierce:  
-I thought Farrakhan did an admirable job of presenting himself in a that would strengthen his position with his people, I've I've always admired certain things about Farrakhan. I'm sure that we would disagree on many things too, but he is is one of the black leaders that I have had the the greatest respect for.
+I thought Farrakhan did an admirable job of presenting himself in a that would strengthen his position with his people, I've always admired certain things about Farrakhan. I'm sure that we would disagree on many things too, but he is is one of the black leaders that I have had the the greatest respect for.
 
 [00:20:33] Art Bell:  
 Interesting, no doubt agreement with regard to the Jews.
@@ -210,7 +204,6 @@ Need a certain.
 [00:23:01] Art Bell:  
 I really wasn't asking that.
 
-[00:23:02] Art Bell:  
 I was asking.
 
 [00:23:03] William Pierce:  
@@ -289,13 +282,13 @@ Well, I can't speak for Mr. Stuart. I can only assume.
 No, but you have spoken with him.
 
 [00:31:02] William Pierce:  
-Yes, I have spoken with him. Mr. Stuart has always been a bit of a renegade in the publishing industry in New York. His publicists would touch. He's a ballsy sort of a guy. When my when I first made contact with him, he had phoned one of my people who is in charge of book promotion and said he was interested in publishing the Turner Diaries. And so I called Stuart, and he was was in a meeting at the time, but when I gave my name, his secretary put me through, and he said, " You know, we're we're talking about your book right now." And he told the other folks in the room to say hello, and I heard this chorus of " hi" in the background. And he said, " You know, you give me a call back at my home tomorrow morning, and we can talk about it." But right now, I've got to you know decide this matter with my own people. So I called him back the next morning, and he said, " You know, every one of my people yesterday was dead set against our publishing your book, and that convinced me that we just had to do it." You know, he's that sort of a guy. He he believes in going his own way, and he thrives on controversy, and he saw the Turner Diaries as a very controversial book, and I guess he thought that that would go a long way towards selling it. I guess he also thought that any book that is as controversial as the Turner Diaries must have something interesting to say; otherwise, it would never have all the controversy around it that that it does.
+Yes, I have spoken with him. Mr. Stuart has always been a bit of a renegade in the publishing industry in New York. His publicists would touch. He's a ballsy sort of a guy. When my when I first made contact with him, he had phoned one of my people who is in charge of book promotion and said he was interested in publishing the Turner Diaries. And so I called Stuart, and he was was in a meeting at the time, but when I gave my name, his secretary put me through, and he said, " You know, we're talking about your book right now." And he told the other folks in the room to say hello, and I heard this chorus of " hi" in the background. And he said, " You know, you give me a call back at my home tomorrow morning, and we can talk about it." But right now, I've got to you know decide this matter with my own people. So I called him back the next morning, and he said, " You know, every one of my people yesterday was dead set against our publishing your book, and that convinced me that we just had to do it." You know, he's that sort of a guy. He he believes in going his own way, and he thrives on controversy, and he saw the Turner Diaries as a very controversial book, and I guess he thought that that would go a long way towards selling it. I guess he also thought that any book that is as controversial as the Turner Diaries must have something interesting to say; otherwise, it would never have all the controversy around it that that it does.
 
 [00:32:35] Art Bell:  
 Do you want the future in the Turner Diaries to come true?
 
 [00:32:39] William Pierce:  
-Well, you know, I hope that we don't have to go through all of the the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've we've generally done things the hard way. We've generally done things the bloody way, and I I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
+Well, you know, I hope that we don't have to go through all of the the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
 
 [00:33:41] Art Bell:  
 Would you consider more likely a race war or civil war-that is, a war against waged against the government-or would they be concurrent?
@@ -313,10 +306,7 @@ Yes.
 Now, again, asking you, would you, in other words, your personal preference? Would you see this as inevitable, or even something that you would want to happen?
 
 [00:34:21] William Pierce:  
-Well, I've
-
-[00:34:22] William Pierce:  
-Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've I've never really been a warrior, except you know I went to military school when I was a was a teenager. But aside from that, I've I've not been a warlike a person. I've never been a violent person. I I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
+Well, I've Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:34:55] Art Bell:  
 But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in in change.
@@ -390,7 +380,6 @@ Your book, that explosion. I mean, didn't at that moment when you began seeing t
 [00:42:03] William Pierce:  
 Well, you know, it it took a while for me to understand what had happened there. As I think, that's the case with with most other people. You know, I I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
 
-[00:42:27] William Pierce:  
 They they were reporting that other unexploded bombs had been found in the building.
 
 [00:42:33] Art Bell:  
@@ -430,10 +419,7 @@ Came slowly, but at some point you must have begun to see the fact that there wa
 No, not not really. You know, it was quite a while later before there were reports that what's his name, McVeigh, had read the the Turner diaries that he had talked about to some of his army buddies. You know, I've watched the news reports of the World Trade Center bombing too, and it came out, I think, a little bit more clearly and a little earlier in that bombing that it was a truck bomb that was used in the in the World Trade Center bombing. Now, people don't ask me, say, " Well, don't you feel responsible for the World Trade Center bombing?" I mean, after all, it was a bomb similar to the one you described in the in the Turner diaries. And I say nonsense. It's clear again that the the motivation for that bombing was not something that these folks who blew up the World Trade Center had read in a book. It was what our government has actually been doing over in the Middle East, and these folks wanted to send a message to the government: say, " Hey, we don't appreciate the fact that you're supporting Israel, and Israel is killing our people. And I think again, in the case of the Oklahoma City bombing, it was somebody who wanted to send a message to the government about something that the government had actually done, namely the massacre in Waco. wasn't an inspiration that came from reading a book, my book, or anybody else's book.
 
 [00:46:06] Art Bell:  
-All right, anti gun government sentiment is building along with other hatreds very rapidly in America right now. Is it your prophetic sense that we're going to see a lot more
-
-[00:46:21] Art Bell:  
-Oklahomas?
+All right, anti gun government sentiment is building along with other hatreds very rapidly in America right now. Is it your prophetic sense that we're going to see a lot more Oklahomas?
 
 [00:46:22] William Pierce:  
 Well, I don't know how things will go in detail, but in general, yes, I do believe that we will see more terrorism. I believe that the scale will increase. I believe that the number of incidents will increase. I believe, in other words, that these incidents that we have seen happening almost simultaneously on a historical scale-the World Trade Center bombing, the the Oklahoma City bombing, the the Unabomber and his mail bombs-I think that this is just the beginning.
@@ -552,10 +538,7 @@ Okay.
 Do you think that that which you describe? You said you believe in God. Then you said, " Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a in a more kindly way than it does those of other skin colors?
 
 [00:54:43] William Pierce:  
-And now you're
-
-[00:54:44] William Pierce:  
-You're making God anthropomorphic. I am here, and I don't I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the the values that are at the root of Western civilization. I value the history of my own people. I value the the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.
+And now you're You're making God anthropomorphic. I am here, and I don't I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the the values that are at the root of Western civilization. I value the history of my own people. I value the the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.
 
 [00:55:33] Art Bell:  
 Wouldn't it be these very men that you describe, that you admire, values you admire, who would bring about a system of identification that you would see blown up? Wouldn't it be?
@@ -576,10 +559,7 @@ And you think it's not going to be very long, correct?
 I don't want to try to predict with any degree of precision how long, but I I would say within a decade we will see a significant escalation.
 
 [00:57:14] Art Bell:  
-All right, we'll we'll
-
-[00:57:16] Art Bell:  
-Pause at that that note. We'll be right back to you, Doctor.
+All right, we'll we'll Pause at that that note. We'll be right back to you, Doctor.
 
 [00:57:20] Ross Mitchell:  
 This is CBC.
@@ -614,10 +594,7 @@ In your book, there is a very provocative chapter about the Day of the Rope. The
 [passage omitted]
 
 [01:01:56] William Pierce:  
-Yes. Yes, you know there was a civil war going on in the book, and the revolutionaries had captured Southern California, but they had not pacified Southern California. There there was all sorts of turmoil going on, on, there was sniping and assassination and sabotage, and so the sort of
-
-[01:02:22] William Pierce:  
-Like Southern California today. Yeah, sort of like Southern California today. And so there was a a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.
+Yes. Yes, you know there was a civil war going on in the book, and the revolutionaries had captured Southern California, but they had not pacified Southern California. There there was all sorts of turmoil going on, on, there was sniping and assassination and sabotage, and so the sort of like Southern California today. Yeah, sort of like Southern California today. And so there was a a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.
 
 [01:02:43] Art Bell:  
 Would who for what offense in that in that book would one be hung?
@@ -682,7 +659,7 @@ Well, then, this is asking you to speculate, of course, but just out of curiosit
 Yeah,
 
 [01:07:33] William Pierce:  
-Well, you know, you're you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I I don't like to make snap judgments on anything.
+Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I I don't like to make snap judgments on anything.
 
 [01:08:06] Art Bell:  
 Well, it's just something that I imagined you would have thought of since you feel that that is is the only possible direction that will that will, or ultimate direction, whether we have a race war or we don't have a race war, that will cure this problem. So then, you must have occasionally imagined the differences between these governments, structures, lands, peoples.

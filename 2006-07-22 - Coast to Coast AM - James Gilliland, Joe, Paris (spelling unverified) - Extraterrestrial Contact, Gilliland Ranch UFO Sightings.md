@@ -71,7 +71,7 @@ Wow.
 Occasionally, occasionally, what they call a bomb goes off, but it's more like a you know a cherry bomb.
 
 [00:24:36] Caller 1 (Stephen):  
-Well, I'm sure you can get those over there also. Artie, it was good speaking with you, sir. I'm very glad you're you're happy and doing well.
+Well, I'm sure you can get those over there also. Artie, it was good speaking with you, sir. I'm very glad you're happy and doing well.
 
 [00:24:42] Art Bell:  
 All right, buddy. Thank you. Take care. As a matter of fact, what I found out is that I really can get just about just about anything here that I can get in the states. Let's see. How do I want to put that? Anything available in the states is certainly available here as well. Let me try east of the Rockies. You are on the air. Hello.
@@ -146,10 +146,10 @@ Hi.
 Hi, this is Richard. I'm calling from Fort Irwin, California.
 
 [00:30:31] Art Bell:  
-Yes, sir. Yes,
+Yes, sir. Yes, Sir.
 
 [00:30:33] Caller 4 (Richard):  
-Sir. Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
+Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
 
 [00:30:49] Art Bell:  
 Can you imagine that? I mean, again, to me, the the whole the whole prospect of being on the air from Southeast Asia, and I really am on the I'm on the other side of the world, very close to the equator. Satellite dishes here point almost straight up, buddy.
@@ -221,7 +221,7 @@ Jim in Hollywood, California.
 Art in Manila, the Philippines. Glad to meet you.
 
 [00:37:51] Caller 6 (Jim):  
-I remember a occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future. Right. As do other guests, and whether it's interesting conversations with with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're they're afraid that they might not actually live to see that it be used.
+I remember a occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future. Right. As do other guests, and whether it's interesting conversations with with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're afraid that they might not actually live to see that it be used.
 
 [00:38:25] Art Bell:  
 Right.
@@ -299,7 +299,7 @@ Yes, I can help you out with that.
 Please do.
 
 [00:53:44] James Gilliland:  
-Yeah. What? What? My understanding of it is that there's a vibrational continuum, and you mentioned Michio Kaku. He talked a lot about this. He said we might be looking in the wrong area when we're looking, you know, in the for the physical presence of these ships. We need to be looking in the other dimensions, and you know the superstring theory. All of these other latest breakthroughs are proving that there's at least eleven dimensions, and and it's actually infinite. There's much more out there. But when we understand ourselves to be a multidimensional being, that we're not just a physical body and a personality, that we're actually a spirit that has a body and a personality, and we also have an energy body, and we have a magnetized light body, and we have another body that's pure consciousness. As we expand, you know, throughout the vibrational continuum, well, the ships are just the same, and there's ships that are physical. They're nuts and bolts, and we have we have a lot of photographs of those, and then they have ships that are just pure energy, and then some of the ships are magnetized light ships, and some ships are like a Merkabah. They're they're a collective consciousness, you might say. So when we understand the vibrational continuum, then we understand more of this UFO enigma and what it's all about.
+Yeah. What? What? My understanding of it is that there's a vibrational continuum, and you mentioned Michio Kaku. He talked a lot about this. He said we might be looking in the wrong area when we're looking, you know, in the for the physical presence of these ships. We need to be looking in the other dimensions, and you know the superstring theory. All of these other latest breakthroughs are proving that there's at least eleven dimensions, and and it's actually infinite. There's much more out there. But when we understand ourselves to be a multidimensional being, that we're not just a physical body and a personality, that we're actually a spirit that has a body and a personality, and we also have an energy body, and we have a magnetized light body, and we have another body that's pure consciousness. As we expand, you know, throughout the vibrational continuum, well, the ships are just the same, and there's ships that are physical. They're nuts and bolts, and we have we have a lot of photographs of those, and then they have ships that are just pure energy, and then some of the ships are magnetized light ships, and some ships are like a Merkabah. They're a collective consciousness, you might say. So when we understand the vibrational continuum, then we understand more of this UFO enigma and what it's all about.
 
 [00:55:02] Art Bell:  
 All right. Well, I get a lot of of course. I've got Fast Blast in front of me, and I have people who would give their right arm to see a UFO. They've never seen a UFO, and here's James Gilliland who sees them on a regular basis. And all of this began with your NDE, and it's undeniable because of the witnesses. So I really do want to know about this. Tell me about, if you would please, the NDE. I've got to understand how this began and why it's continuing.
@@ -329,7 +329,7 @@ They're flying in right now, and they're filming them, and they're hollering and
 Oh, but if this were television, I don't frequently wish for that because I don't like TV that much. But my God, I would love to see it right. If it's happening right now, I'd really love to see it.
 
 [00:56:34] James Gilliland:  
-We're we're very close to having a live video cam up here. We've got most of the equipment, and we're going to have it set up full time. And and
+We're very close to having a live video cam up here. We've got most of the equipment, and we're going to have it set up full time. And and
 
 [00:56:44] Art Bell:  
 Boy, is that a good idea? Yikes!
@@ -553,7 +553,7 @@ Okay. If if during one listen to me, if during one of the breaks, you you would 
 Yeah, they're listening to you right now. I gave them my C. Crane radio to go out and listen to the show, so they're out there listening to the show right now. And if if they want to come in, you know, I can probably set it up to bring a couple in and put them right on the air here.
 
 [01:20:08] Art Bell:  
-All right. What? Yes, please do that. We're coming up to a break. Maybe after the break. In the meantime, humanity is on a kind of a rickety course right now. Obviously, whether you know, no matter where you look, whether you look at our human actions or you look at what's going on on the planet, it's a pretty rickety course. Do they have any comment on where we're headed and how quickly we're we're going to get to a tipping point?
+All right. What? Yes, please do that. We're coming up to a break. Maybe after the break. In the meantime, humanity is on a kind of a rickety course right now. Obviously, whether you know, no matter where you look, whether you look at our human actions or you look at what's going on on the planet, it's a pretty rickety course. Do they have any comment on where we're headed and how quickly we're going to get to a tipping point?
 
 [01:20:35] James Gilliland:  
 Basically, it's very interesting. These beings are intensely spiritual, and they say things like, you know, there is a plan, and there will be heaven on earth, and and they talk about you know the thousand years of peace and all of that, and they talk about the process that we're going through to get there, and it's not going to happen overnight. But what we're seeing right now is is all the kind of negativity and the past being pushed up, so we can heal it. You know, these wars going on over in the Middle East are are like these karmic loops that are thousands and thousands of years old that they just keep playing out over and over. And you know, eventually it's like a spiral that eventually they're going to figure it out and say, " Okay, we're done with this, and we're going to go on to, you know, a different journey." But they they've talked a lot about the environment and what's happening with the environment and how it's, you know, how the planets are four times brighter right now. The whole solar system is glowing. You know, its leading edge as it's moving through space right now is a thousand times brighter, and we're having you know galactic cores acting up and sending out huge pulses that are, you know, activating, you know, the sun and, you know, the sun throwing out the flares and everything, and, you know, they're making it very clear. They said the Earth is overheating rapidly, and that heat has to be released.
@@ -592,7 +592,7 @@ Well, you know, they're exquisitely beautiful. They're very refined, both geneti
 Well, are they human in appearance? In other words, give me a description.
 
 [01:24:34] James Gilliland:  
-There's different types of beings out there. Some are very humanoid and and they look like us, as I said before, but very refined. And you know, there's I've seen some that are feline and they're bipedal and they're they're very beautiful as well. There's been some very short beings that that kind of wear brown robes and their heads are very much different than ours. They have very large heads.
+There's different types of beings out there. Some are very humanoid and and they look like us, as I said before, but very refined. And you know, there's I've seen some that are feline and they're bipedal and they're very beautiful as well. There's been some very short beings that that kind of wear brown robes and their heads are very much different than ours. They have very large heads.
 
 [01:24:56] Art Bell:  
 Have you seen the the typical grays? What everybody talks about?
@@ -700,10 +700,10 @@ How long have you been actually seeing these craft?
 Well, I've been having experiences since I was six, so I'm kind of like you know, with James, we have a great time because we've had a lot of contact and a lot of experiences that we really enjoy sharing with the people that come here. And what's really fun if people are interested in coming to the conference, which is the 18th, 19th, and 20th here in Washington at the Mount Adams Retreat, you'll meet people who are actually having experiences, and and then they get to come here and share that, and share more experiences, and plus we've got great speakers coming, so it's going to be like the Woodstock of ufology, and it's a really wonderful, wonderful time, and we've got a great collective that'll be here this time. So, we seem to be getting more and more activity that is very intentional with the people that are coming because of the sincerity, and the openness, and because James has such a wonderful relationship with many of these entities, and so he's drawing people like myself and other people who also have been having these relationships for many, many years.
 
 [01:32:57] Art Bell:  
-Apparently so. All right, Paris. Thank you very, very much. Thank
+Apparently so. All right, Paris.
 
 [01:33:00] Paris:  
-You, Art. And here's James.
+Thank you very, very much. Thank you, Art. And here's James.
 
 [01:33:02] Art Bell:  
 Right. Thank you. All right. Here comes James again. And there's there is a little bit of physical proof we can talk about. Apparently, James ended up with some kind of burn mark. I've heard on your chest. Is that true? When did you get that? How did you get it? Is it still there? What's the deal?
@@ -733,7 +733,7 @@ Well, what happened here is it actually didn't begin with me. Because if you tal
 We sure do. How how do you know you're not being fooled? How do you know that these creatures are what they seem to be or what they claim to be, and that they are benign?
 
 [01:36:57] James Gilliland:  
-Well, one of the things I've I've had extensive training. I've studied for almost 30 years with you know yogis and Tibetan lamas and and learned how to heal you know unseen negative influences. And I've I've learned how to discern the frequencies or the intent of different beings. And so it's a lot of the training has taught me how to you know set boundaries and stay in my own self authority and and sense the nature of these beings before you know any doors are opened either psychically or you know physically, so you know. Well,
+Well, one of the things I've had extensive training. I've studied for almost 30 years with you know yogis and Tibetan lamas and and learned how to heal you know unseen negative influences. And I've learned how to discern the frequencies or the intent of different beings. And so it's a lot of the training has taught me how to you know set boundaries and stay in my own self authority and and sense the nature of these beings before you know any doors are opened either psychically or you know physically, so you know. Well,
 
 [01:37:33] Art Bell:  
 So you you think they are benign. You you mentioned yourself, James, that there were several varieties, if if not many varieties of them. Are they all benign, or should we be wary of some of them?
@@ -769,7 +769,7 @@ And that they found out later that there were agreements made, and a lot of it w
 Okay, so in other words, you do feel that our government has made a deal with some of these aliens that that that deal allows these aliens to to take people. Is that
 
 [01:40:51] James Gilliland:  
-They did in the past, and and that went really bad, and they know it. And actually, we've had all kind of just about every agency here you can imagine checking us out, and and basically what they're doing is just making sure we're working with the right ones, and versus you know not connecting with you know these other negative ETS that that that we had some encounters with in the past. So so it's kind of interesting. I've seen within most of these, you know, alphabet agencies, is a lot of them. There's some wonderful people working within these agencies, and they want the truth to come out. You know, and we've we've had them here. They said they're done with hiding this. And
+They did in the past, and and that went really bad, and they know it. And actually, we've had all kind of just about every agency here you can imagine checking us out, and and basically what they're doing is just making sure we're working with the right ones, and versus you know not connecting with you know these other negative ETS that that that we had some encounters with in the past. So so it's kind of interesting. I've seen within most of these, you know, alphabet agencies, is a lot of them. There's some wonderful people working within these agencies, and they want the truth to come out. You know, and we've had them here. They said they're done with hiding this. And
 
 [01:41:30] Art Bell:  
 What what alphabet agencies have you had there?
@@ -787,7 +787,7 @@ Yeah, we've had like FBI out here and CIA out here.
 FBI and CIA. All right, hold tight, James. We'll be back in a moment. James Gilliland is my guest, and again, a lot of what he said would be would be pretty hard to take unless you've been listening carefully and you've heard the witnesses tonight. Just a you know a couple who happened to be there, one who certainly just happened to be there, and then of course his his secretary talking about what they've seen as we've done the program tonight. But in the past we've had aerospace engineers, pilots, people who know what they're seeing, and they corroborate what James Gilliland has been saying. So it's certainly worth a listen and more listening to be done in a moment from Manila in the Philippines. I'm Art Bell from Manila in the Philippines. Good morning, good afternoon, good evening, and that that is as true as ever here afternoon where you are probably morning. James Gilliland is my guest. He's describing, in part, what he's been seeing now for a number of years, but in fact tonight as well. I've got a fast blast from Maximus. When you send a fast blast, by the way, if you want to, Maximus is in Calgary, Alberta, Canada. Says I work in the Canadian Rockies at night. Art and guess what? The sky is filled with action. UFOs are definitely real, and we're seeing them here right now. So there you go. James Gilliland has been seeing them for some time, and a whole group of people who have visited James's ranch have been seeing them. Even tonight, we've had a couple of witnesses come forward who have seen what James says is over his head, virtually right now, or has been during the program. In a moment, We'll get back. Top of the hour, we'll take calls. I'm Art Bell from Manila, the Philippines. We'll be right back. James, interesting. I'm getting word that your website has gone down, like a UFO with a missile through it. Are you aware of that?
 
 [01:44:08] James Gilliland:  
-No, I wasn't, but I figured it would be. We've we've had all kinds of problems even before I went on the show. I lost my email and and everything was going haywire, and we had the phones go down, and you name it. I got I've been working really hard to get everything back up again.
+No, I wasn't, but I figured it would be. We've had all kinds of problems even before I went on the show. I lost my email and and everything was going haywire, and we had the phones go down, and you name it. I got I've been working really hard to get everything back up again.
 
 [01:44:24] Art Bell:  
 Okay, well, the website is down, so obviously a lot of people, you know, are hearing what we're talking about here, and they want to see some of the videos and photographs that you've taken. Obviously, your website will be back up given a little bit of time and effort. I'm sure. So, what is up there for those unable to get through right now? When they are able to get through, James, what have you got up there in terms of proof?
@@ -811,13 +811,13 @@ There's like a field of plasma that appears around these ultra-dimensional ones 
 All right. Since you've had quite a bit of communication with them, there is apparently a message for humanity. Yes. What is what is the message?
 
 [01:45:44] James Gilliland:  
-Well, you know, the bottom line is the same message that they've been giving us is the same message that every master teacher is giving us. You know, to every culture, and it's time to start being kind to each other in the planet and living in harmony, you know, with each other and the environment. And they're assisting us to release the past. The the main message is they're telling us that we have to stop living in the past and letting the past create our our future because you know all of these old grudges and wounds and traumas from past experiences are playing out now in our relationships and you know in these wars. Everything we're we're going through an amazing shift of energy, a frequency shift, and what we're seeing is everything coming up to the surface? All the lower frequency energies and that we're holding in our bands that we need to release right now, and we have these fields around our bodies that we we hold consciousness in these fields, and we have a lot of dense consciousness that we have to release right now through this process. And
+Well, you know, the bottom line is the same message that they've been giving us is the same message that every master teacher is giving us. You know, to every culture, and it's time to start being kind to each other in the planet and living in harmony, you know, with each other and the environment. And they're assisting us to release the past. The the main message is they're telling us that we have to stop living in the past and letting the past create our our future because you know all of these old grudges and wounds and traumas from past experiences are playing out now in our relationships and you know in these wars. Everything we're going through an amazing shift of energy, a frequency shift, and what we're seeing is everything coming up to the surface? All the lower frequency energies and that we're holding in our bands that we need to release right now, and we have these fields around our bodies that we we hold consciousness in these fields, and we have a lot of dense consciousness that we have to release right now through this process. And
 
 [01:46:50] Art Bell:  
 Is there any kind of is there any kind of timeline attached all of this? In other words, straighten up and fly right, or by such and such something will happen. And you know, I I see it happening all around us. I mean, the planets in trouble, we're at war. There's got to be there's probably some kind of timeline.
 
 [01:47:09] James Gilliland:  
-There there is basically they're saying that that right now just as as our friend there in Canada was talking about, the the skies are so active right now with ships because they have to come in closer and they're doing a lot of work with the planet and trying to divert some of these Earth changes that, you know, we're we're coming into with you know we we would have already had massive quakes and we would have had kill shots from the sun that would have done a lot of damage to the Earth and and you know they've done a lot on our behalf that we don't even know about they've they've knocked meteors out of the sky and and you know that NASA tracks these meteors and they all of a sudden they blow into a billion pieces and they just disappear and they don't know why so you know this has been ongoing for some time.
+There there is basically they're saying that that right now just as as our friend there in Canada was talking about, the the skies are so active right now with ships because they have to come in closer and they're doing a lot of work with the planet and trying to divert some of these Earth changes that, you know, we're coming into with you know we we would have already had massive quakes and we would have had kill shots from the sun that would have done a lot of damage to the Earth and and you know they've done a lot on our behalf that we don't even know about they've knocked meteors out of the sky and and you know that NASA tracks these meteors and they all of a sudden they blow into a billion pieces and they just disappear and they don't know why so you know this has been ongoing for some time.
 
 [01:47:54] Art Bell:  
 All right, you you mentioned James that there were some negative ETs, right?
@@ -859,7 +859,7 @@ No, never have, and we pretty much gave up on that
 One.
 
 [01:51:33] James Gilliland:  
-You know, we've we've opened the door for him quite a few times to come up and see for himself, and and you know offered the evidence to him, but you know there are a lot of armchair investigators that won't come up and check out what's going on here, or look at the evidence. But they seem to all have an opinion on what's going on here. And you know, Einstein made it pretty clear. You know, he said condemnation without investigation is the height of ignorance. And you know, people need to come up and do their own investigation.
+You know, we've opened the door for him quite a few times to come up and see for himself, and and you know offered the evidence to him, but you know there are a lot of armchair investigators that won't come up and check out what's going on here, or look at the evidence. But they seem to all have an opinion on what's going on here. And you know, Einstein made it pretty clear. You know, he said condemnation without investigation is the height of ignorance. And you know, people need to come up and do their own investigation.
 
 [01:52:00] Art Bell:  
 Well, I do agree with that. So let's take the general public for example. Yes, you're going to have this conference coming up. But if somebody contacts you and says, "Look, James, you know, I've been listening to you for a while now. I'm beginning to buy into all this because I've heard all the witnesses. But I really would love to see it for myself." How do you respond when you get that? You must get a lot of that.
@@ -1117,7 +1117,7 @@ Yes, James. Have a question. Since I was about five or six, I've had ships flyin
 Well, I kind of feel it's a real gray area. You know, not to make a pun, but it it seems to be some people have some some good experiences about you know with these with these, and some people have some not not so good experiences, and and it's you never know. It's kind of a you know what's going to happen in those experiences. I I would rather work with the more humanistic ones that are have the love frequency, you might say, or the the higher frequencies. It it opens you up to a greater experience. So, you know, I tell people if you're not really in control of your your other fields and you're not connected, you know, to the higher source and and don't don't know how to maintain your self authority, it's probably not a good idea. You know, to work in those areas because I've seen a lot of people being misled and giving erroneous information and being set up by.
 
 [02:18:07] Art Bell:  
-Okay, but see, when when I hear you saying this, James, I hear I start to feel a big caution, and that is that not all of them would have the best in mind for us. In other words, I hear you say that, but then I hear you kind of brush over that, and you're kind of in the category of they're they're all good, and if there's any bad, it's sort of in the past and not now. And I'm not sure that I agree with that completely.
+Okay, but see, when when I hear you saying this, James, I hear I start to feel a big caution, and that is that not all of them would have the best in mind for us. In other words, I hear you say that, but then I hear you kind of brush over that, and you're kind of in the category of they're all good, and if there's any bad, it's sort of in the past and not now. And I'm not sure that I agree with that completely.
 
 [02:18:32] James Gilliland:  
 Yeah, I think there there is some there are remnants of the negativity still here, but it's being cleaned up, and the presence of the benevolent ones and the frequency of the planet itself is making it it's coming to a point where they have to either go with the flow or get out of the program here.
@@ -1126,7 +1126,7 @@ Yeah, I think there there is some there are remnants of the negativity still her
 So I hope to heck you're right. Wildcard line, you're on the air with James Gilliland and Art Bell in Manila. Hello, hello, yes,
 
 [02:19:01] Caller 11:  
-Yeah. I'm big on the gravitational wave theory of Stephen Hawking, and you know I I hail from here down on the Big Island and Aiea, Hawaii, and I'm a contemporary of the astronomers and the Visitor Center in Mauna Kea. And I was always wondering about why those Mexico City photos showed the the spacecraft like arrayed, like their their bottoms were facing out. Is that like the delta configuration where they're they're actually picking a point in space where they're bending the time space continuum for an exertion of many light years within you know a blink of. I've always been fascinated by that, and the Bob Lazar story of the sports models too.
+Yeah. I'm big on the gravitational wave theory of Stephen Hawking, and you know I I hail from here down on the Big Island and Aiea, Hawaii, and I'm a contemporary of the astronomers and the Visitor Center in Mauna Kea. And I was always wondering about why those Mexico City photos showed the the spacecraft like arrayed, like their their bottoms were facing out. Is that like the delta configuration where they're actually picking a point in space where they're bending the time space continuum for an exertion of many light years within you know a blink of. I've always been fascinated by that, and the Bob Lazar story of the sports models too.
 
 [02:19:51] Art Bell:  
 Okay, James.
@@ -1144,7 +1144,7 @@ I know a lot of it. They're using counter gravity, and it's not anti gravity. It
 Well, it certainly would be. Although we could certainly use that technology right
 
 [02:21:10] James Gilliland:  
-Now. Oh, we can, and it's on the it's on the planet right now. And and I've met people, I've held it in my hand, I've watched it operate, and unfortunately, these people, like we've we've often heard about, have been threatened. They've had their labs, you know, blown up and
+Now. Oh, we can, and it's on the it's on the planet right now. And and I've met people, I've held it in my hand, I've watched it operate, and unfortunately, these people, like we've often heard about, have been threatened. They've had their labs, you know, blown up and
 
 [02:21:26] Art Bell:  
 Families threatened. You said you held it in your hand.
@@ -1272,7 +1272,7 @@ Well, I've seen Mexico is just incredible right now as far as a hot spot, and Pe
 Places like that. Do you think these are these hotspots are of Earth origin? In other words, just natural hotspots, or do you think that human? Well, I mean, yourself for an example. It's not the mountain; it's James, right?
 
 [02:33:39] James Gilliland:  
-Well, it was going on before I got here, which was interesting. But we, it's kind of like a relationship. we're we're working together in a symbiotic relationship, and it's one of those you know, which came first, the chicken or the egg. I had all kinds of visions to come here to the mountain, and I saw the mountain, and it was very clear on where it was, and I found it on a map even before I came here. But I've noticed that you know, it's people ask me about that. You know, did were you coming here looking for ETS? No, I wasn't. I was on an intense spiritual journey after the near death experience, and and they found me along the way. So when you reach a certain level of of enlightenment, you might say they'll find you because you send out a frequency, and there are these hot spots that actually hold that frequency and so there's a lot of activity and a lot of contact there. And people that go to these hotspots are actually changed in vibration and frequency, and they're actually elevated, elevated, you might say, in consciousness and in frequency, so they can have these contacts.
+Well, it was going on before I got here, which was interesting. But we, it's kind of like a relationship. we're working together in a symbiotic relationship, and it's one of those you know, which came first, the chicken or the egg. I had all kinds of visions to come here to the mountain, and I saw the mountain, and it was very clear on where it was, and I found it on a map even before I came here. But I've noticed that you know, it's people ask me about that. You know, did were you coming here looking for ETS? No, I wasn't. I was on an intense spiritual journey after the near death experience, and and they found me along the way. So when you reach a certain level of of enlightenment, you might say they'll find you because you send out a frequency, and there are these hot spots that actually hold that frequency and so there's a lot of activity and a lot of contact there. And people that go to these hotspots are actually changed in vibration and frequency, and they're actually elevated, elevated, you might say, in consciousness and in frequency, so they can have these contacts.
 
 [02:34:47] Art Bell:  
 Okay, I think I've got somebody who wants to challenge you, Wildcard Line. You're on the air with James Gilliland. Hello.
@@ -1326,7 +1326,7 @@ Plane. That's an absolute truth. It really is. I. There's nothing more damaging 
 Hi James, this is Carol. And hi Art, I was wondering, you talk about. enlightenment. Are these alien spiritual beings or
 
 [02:38:21] James Gilliland:  
-The ones we're in contact with? They're intensely spiritual, and their technology actually is a form of their spirituality. You might say they grew hand in hand, so they can actually use their technology to change the frequencies and change the actually the fields around the planet to assist us in this awakening and healing process. But you know, the answer to that question is yes. They're they're intensely spiritual. They're extremely loving, and and they're here to assist us in this awakening and healing process.
+The ones we're in contact with? They're intensely spiritual, and their technology actually is a form of their spirituality. You might say they grew hand in hand, so they can actually use their technology to change the frequencies and change the actually the fields around the planet to assist us in this awakening and healing process. But you know, the answer to that question is yes. They're intensely spiritual. They're extremely loving, and and they're here to assist us in this awakening and healing process.
 
 [02:38:53] Art Bell:  
 But not religious, James, in the sense that we understand religion.

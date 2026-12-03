@@ -80,7 +80,7 @@ That's right. Well, right now, what I'm going to focus on would be in the upper 
 When
 
 [00:10:24] Linda Moulton Howe:  
-In the first tests.Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as one to two microns. When you hear microns, think of a blood cell. A blood cell is about seven microns in diameter. Right. So something that is one to two microns is one seventh or two sevenths the size of a blood cell.
+In the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as one to two microns. When you hear microns, think of a blood cell. A blood cell is about seven microns in diameter. Right. So something that is one to two microns is one seventh or two sevenths the size of a blood cell.
 
 [00:11:13] Art Bell:  
 Right.
@@ -88,7 +88,6 @@ Right.
 [00:11:14] Linda Moulton Howe:  
 Now what they do is they take a beam of electrons and expel them down to this small site that they've got in the electron microscope's target, and they bombard the metal at that point, and they knock out some of the electrons of this unknown piece that we've got. Starting with, we're talking now about these little squares. Those electrons give off a very specific X-ray wavelength, which a computer matches to specific elements. In the case of Art's parts, these unknown pieces, four of the pieces that they tested, which included one of the vents, included one of the squares, one of the circles, and the long thin ribbon-like piece.
 
-[00:12:07] Linda Moulton Howe:  
 They found essentially that it was above ninety-nine percent aluminum, which is essentially a kind of pure aluminum. And it is stressed by scientists that the the best way to say it is above ninety-nine percent, because there could be traces of something from hands or from handling. But above ninety-nine percent is the active phrase here on these pieces.
 
 [00:12:38] Art Bell:  
@@ -97,7 +96,6 @@ I've heard nine nine nine nine.
 [00:12:40] Linda Moulton Howe:  
 Yeah, the the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about one percent manganese. So it was at least it had a trace of another element in it.
 
-[00:12:59] Linda Moulton Howe:  
 And there were some very small grains of silicon, about one to two microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
 
 [00:13:18] Art Bell:  
@@ -124,7 +122,6 @@ Yeah, that's right. And second, when the five little squares were weighed and me
 [00:14:44] Linda Moulton Howe:  
 And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, " If those measurements are correct, six by six by one millimeters, then and it's a ninety-nine percent and above aluminum, then it should weigh ninety-seven milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is two point seven grams per cubic centimeter.
 
-[00:15:24] Linda Moulton Howe:  
 Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed ninety-seven milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is four point four grams per cubic centimeter, and that is one point six times more dense than one would expect for more than ninety-nine percent aluminum.
 
 [00:16:13] Art Bell:  
@@ -217,7 +214,6 @@ Mm-hmm.
 [00:25:22] Linda Moulton Howe:  
 When he looked at the bright silver side with the EDS, the elemental composition is greater than ninety-five percent magnesium.
 
-[00:25:32] Linda Moulton Howe:  
 The other element that showed up was about one to three percent zinc mixed with that shiny magnesium. On the dark charcoal side, the EDS showed 60 percent magnesium and 40 percent bismuth. Well, when the lab prepared a polished cross section of this piece, this is what they found. And now we're going to go back into that mind of seeing this cake analogy that we're looking at of about 15 or so very thin layers. The microscope and the EDS showed layers of magnesium about 100 to 200 microns thick, glued or stuck together by a very thin and wavy film of bismuth that's only one to two microns thick.
 
 [00:26:22] Art Bell:  
@@ -392,7 +388,7 @@ I can't guarantee that. None of us can. It's one of the dilemmas of this of this
 These pieces, Linda, are of a size, aren't they? That somebody on a crash retrieval team might just be able to fit, you know, slip into their pocket, right?
 
 [00:49:49] Linda Moulton Howe:  
-Yeah, yeah. They're not. They're not something that could not be picked up easily. They're they're small.
+Yeah, yeah. They're not. They're not something that could not be picked up easily. They're small.
 
 [00:49:54] Art Bell:  
 Listen, it's getting to the point now where I'm beginning to be a little concerned that I'm liable to get a visit. Am I?
@@ -493,7 +489,6 @@ How anomalous do you? I take it you've been listening over the last hour and you
 [01:03:19] Brent:  
 Well, the density of the aluminum segments that you have, I could easily see something on the order of five or ten percent variance in weight.
 
-[01:03:30] Brent:  
 But a sixty percent variance says that there's something else going on there. Now, Linda told me about the several recalibrations that they did on the various balances and scales that they used, and so they've pretty much eliminated all of the laboratory errors that I would check for first.
 
 [01:03:52] Art Bell:  
@@ -577,7 +572,7 @@ Yeah, the density. Yes. Well, I was thinking more of the of a sample that you've
 Okay.
 
 [01:10:49] Brent:  
-And then because that pure material is is still there, and it doesn't matter how much of a quantity you've got, you're you're just looking for the density.
+And then because that pure material is is still there, and it doesn't matter how much of a quantity you've got, you're just looking for the density.
 
 [01:10:57] Linda Moulton Howe:  
 Right.
@@ -589,7 +584,7 @@ The the other thing I looked at was the materials that were reported on the outs
 Right.
 
 [01:11:07] Brent:  
-And they're they're kind of commonplace, but they they serve very well as an ablative shield. very inexpensive unit, the way it's been described, and it's kind of curious how it's put together. It is curious.
+And they're kind of commonplace, but they they serve very well as an ablative shield. very inexpensive unit, the way it's been described, and it's kind of curious how it's put together. It is curious.
 
 [01:11:24] Brent:  
 Yes, yes.
@@ -945,11 +940,10 @@ Yes, sir.
 [01:35:54] Art Bell:  
 Turn the radio down.
 
-[01:35:55] Art Bell:  
 Turn it off, actually.
 
 [01:35:57] Caller 7:  
-Okay.What I was going to say is one other hypothesis on the density of the aluminum.
+Okay. What I was going to say is one other hypothesis on the density of the aluminum.
 
 [01:36:06] Art Bell:  
 Yes,
@@ -1570,7 +1564,7 @@ I know
 It was clear that Netanyahu was going to win. Judy Woodruff today looked literally crestfallen.
 
 [02:27:12] Art Bell:  
-I know. I've I've seen it all. I know they're they're absolutely their heads hang, their voices lilt. Yes, indeed.
+I know. I've seen it all. I know they're absolutely their heads hang, their voices lilt. Yes, indeed.
 
 [02:27:22] Caller 22 (Bill):  
 And of course, what Wolf Blitzer is is kind of coming out of the fog and realizing that objectivity is one of the lost virtues of journalism. But today, when Judy was talking to Wolf, you're absolutely right. Her head literally started to sag between her shoulders, and she looked as if she'd been crying for about three or four days.
@@ -1638,7 +1632,6 @@ I agree with that part of that, but it is a vital tool. Without without governme
 [02:31:16] Art Bell:  
 And and what you are suggesting is certainly partially true. Thank you, but look-it's only partially true. You simply provide the other extreme. The truth, as it is so many times, is roughly in the middle. government is not automatically good, nor is it automatically bad. It is simply a necessity. Now, at various times, it can swing too far one direction or the other, like anything else. It is necessary. I'll avoid the word evil. It is. It is necessary to a civilized society, which we are. But it must be watched. So it is not intrinsically good, as you have suggested, nor is it absolutely evil, as many others suggest. It is simply a reflection of the American people. That may mean at this point that the government is what's the right. I want to be very careful to pick the right word here.
 
-[02:32:33] Art Bell:  
 Let me just think about that and say that we need to watch government very carefully. First-time caller line, you're on the air. Hello.
 
 [02:32:42] Caller 24:  
@@ -1729,7 +1722,7 @@ Okay, let me try again. You said that was published May 10, which means that it 
 Well, this newsletter is is his apps of his report.
 
 [02:36:20] Art Bell:  
-All right, all right, thank you. Goodbye. You're you're just not grasping what I'm saying. Bo Gritz and Colorado State Senator Charles Duke have both been in since the time of that publication and have had very different things to say. So what you're talking about regarding his offer is dated and is certainly very different than what he said after he came out of the farmhouse slash compound west of the Rockies. You're on the air.
+All right, all right, thank you. Goodbye. You're just not grasping what I'm saying. Bo Gritz and Colorado State Senator Charles Duke have both been in since the time of that publication and have had very different things to say. So what you're talking about regarding his offer is dated and is certainly very different than what he said after he came out of the farmhouse slash compound west of the Rockies. You're on the air.
 
 [02:36:55] Caller 25:  
 Hello.
@@ -1842,7 +1835,6 @@ Yes.
 [02:45:56] Caller 28 (Sherry):  
 Well, we also bought a magnetic necklace for our daughter who has asthma, and it has really helped her.
 
-[02:46:03] Caller 28 (Sherry):  
 I just thought I would call and.
 
 [02:46:05] Art Bell:  
@@ -2188,7 +2180,7 @@ Well, I'm not, Artie. Just because I don't think it's based and grounded in good
 People people complain. People people come. No, there's no disagreement. People complained that the science that said there was a depletion was no good science, and now the science is saying that there is a stabilization, and you're saying it's no good science.
 
 [03:00:27] Caller 36 (Mike):  
-Well, it still isn't. I I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in ten minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, " Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
+Well, it still isn't. I I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in ten minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, " Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
 
 [03:01:28] Art Bell:  
 All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First time caller line, you're on the air.
@@ -2407,7 +2399,7 @@ Hi.
 Whatever happened with Steve from Salt Lake City? Remember the guy that said his kids were up there in the
 
 [03:11:46] Art Bell:  
-Right. right. I've I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
+Right. right. I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
 
 [03:11:57] Caller 41:  
 Hard to reach.
@@ -2586,7 +2578,6 @@ Never heard of it.
 [03:19:49] Caller 46 (Steve):  
 Yeah, it's in Russia.
 
-[03:19:50] Caller 46 (Steve):  
 My grandparents are from there.
 
 [03:19:52] Art Bell:  

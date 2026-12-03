@@ -167,7 +167,7 @@ Well, that's not what the report said. And in fact, we in the United States, DOD
 Rocket? It
 
 [00:14:56] Edward A. Dames:  
-Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're we're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll we'll find out.
+Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
 
 [00:15:43] Art Bell:  
 Major, are you familiar with another remote viewer named Courtney Brown? Courtney was one of my students. Yes. Oh, he was.
@@ -185,7 +185,7 @@ Art, there is something that appears to be living below the surface. My company 
 All right,
 
 [00:16:47] Edward A. Dames:  
-We're we're technological types of guys.
+We're technological types of guys.
 
 [00:16:49] Art Bell:  
 Major, hold tight. We'll be right back. This is CBC. Back now to Major Ed Dames. A major. What do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
@@ -260,7 +260,7 @@ In other words,
 We know where the where the where the key Latin American drug transshipment centers are. We know how they're guarded. We know their operations security. We're aware of all that, but
 
 [00:27:33] Art Bell:  
-They'll they'll come get you.
+They'll come get you.
 
 [00:27:35] Edward A. Dames:  
 Well, we would be we would pose pretty much of a preeminent threat to their operations, and I don't think
@@ -455,7 +455,7 @@ Just dead water. Well, because many of the organisms that live in the water, the
 Well, dead water, widespread dead water, would lead to dead people.
 
 [00:45:26] Edward A. Dames:  
-Well, here we're only we're we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will will thrive under these in these circumstances. [passage omitted]
+Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will will thrive under these in these circumstances. [passage omitted]
 
 [00:46:30] Art Bell:  
 Well, I know this. Without plankton, the entire food chain begins to collapse,
@@ -628,17 +628,17 @@ There is no way to block. No, there are Faraday shield, electromagnetic shields,
 [01:02:23] Art Bell:  
 Is the end of secrets. First time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
 
-[01:02:36] Unknown Speaker 3:  
+[01:02:36] Caller 6 (Mike):  
 Hi.
 
 [01:02:37] Caller 6 (Mike):  
 Hello. Hello. Yes, my name is Mike. I'm calling from Reading, Pennsylvania.
 
 [01:02:41] Art Bell:  
-Yes,
+Yes, Sir.
 
 [01:02:42] Caller 6 (Mike):  
-Sir. Okay, this is really very compelling material, and I think if somebody wanted to define cutting edge, it would be you know what the major is presenting tonight.
+Okay, this is really very compelling material, and I think if somebody wanted to define cutting edge, it would be you know what the major is presenting tonight.
 
 [01:02:50] Art Bell:  
 No, yes.
@@ -719,7 +719,7 @@ Know? Well, I think I may have mentioned this cursorily on an earlier program, b
 Canine.
 
 [01:08:05] Edward A. Dames:  
-It was canine, and it mutated into the simian community. So that helps microbiologists and virologists, to some degree, to get an edge on on how, on the origin of the virus itself, the origin of the disease as an epidemic or pandemic, we've looked at also, and the although we're we're certain that it started in Africa, we are still not we we have not devoted enough work to see how the disease began in terms of epidemiological factor. Did it escape from a laboratory? Was it part of? You know, we just don't know. We know how it was distributed. It was distributed as a social disease, but we don't know its origin as a disease.
+It was canine, and it mutated into the simian community. So that helps microbiologists and virologists, to some degree, to get an edge on on how, on the origin of the virus itself, the origin of the disease as an epidemic or pandemic, we've looked at also, and the although we're certain that it started in Africa, we are still not we we have not devoted enough work to see how the disease began in terms of epidemiological factor. Did it escape from a laboratory? Was it part of? You know, we just don't know. We know how it was distributed. It was distributed as a social disease, but we don't know its origin as a disease.
 
 [01:08:50] Art Bell:  
 All right. Well, another thing we don't really know about AIDS is how many are infected. They have guesses. They they really don't seem to know, and of course, AIDS hides for many, many, many, many years. So we're only guessing at how many are actually infected. Do you have any idea?
@@ -803,7 +803,7 @@ Yes, Courtney. I made Courtney take my name off that book because he changed. He
 And yet, you don't seem to disagree with him necessarily with regard to a lot of the information on Mars.
 
 [01:17:01] Edward A. Dames:  
-I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a on a tight leash, and he was he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're they're by no means professionals. I I have fifteen or more years of remote viewing experience under my belt, and still learn things each day as as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
+I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a on a tight leash, and he was he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're by no means professionals. I I have fifteen or more years of remote viewing experience under my belt, and still learn things each day as as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
 
 [01:17:51] Art Bell:  
 Major, how many of your students, percentage wise, have become rogue students?
@@ -1097,7 +1097,7 @@ It's extremely disturbing for me. It reminds me of the situation vis-a-vis clair
 What was Nostradamus doing?
 
 [01:39:40] Edward A. Dames:  
-I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course. Sure, and put those in in twenty first century terms and see what he was really looking at. We we can do this fairly
+I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course. Sure, and put those in in twenty first century terms and see what he was really looking at. We we can do this fairly
 
 [01:40:22] Art Bell:  
 Easily. Is there? We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
@@ -1334,7 +1334,7 @@ I don't know a lot about it, Art and Brenda. I I've been known as a military off
 Fair answer. All right, now with respect to what you're doing, motivations. You're a private corporation. PSI TECH is a company. I presume PSI TECH needs to make a profit, or PSI TECH will disappear as an entity. So one purpose of what you're doing is obviously to make money. Yes,
 
 [02:00:45] Edward A. Dames:  
-That's correct. We're we're a for profit corporation incorporated under the laws of the state of New Mexico.
+That's correct. We're a for profit corporation incorporated under the laws of the state of New Mexico.
 
 [02:00:52] Art Bell:  
 Would you claim higher purpose as well?
@@ -1388,7 +1388,7 @@ Oh no, I don't agree with that. Now I have found NASA to be the most arrogant of
 Arrogant.
 
 [02:05:13] Edward A. Dames:  
-Arrogant, they do. They would not. They're they're just not going to believe anything other than what they want to believe. And I think they're they're going to need to lose a few more spacecraft before they would hat in hand come to anyone for outside assistance outside of NASA.
+Arrogant, they do. They would not. They're just not going to believe anything other than what they want to believe. And I think they're going to need to lose a few more spacecraft before they would hat in hand come to anyone for outside assistance outside of NASA.
 
 [02:05:32] Art Bell:  
 That is fascinating. East of the Rockies, you're on the air with Major Ed Dames.
@@ -1466,10 +1466,10 @@ I do.
 How how those trapdoors were put out on the streets because the Department of Defense did not know or did not have the assets in house to understand what they were dealing with.
 
 [02:10:16] Art Bell:  
-Yes,
+Yes, Sir.
 
-[02:10:17] Edward A. Dames:  
-Sir. Suppose you had a material, the origin from whence you you did not understand, and all of your in house assets could not figure out what this what the debris, perhaps was?
+[02:10:18] Edward A. Dames:  
+Suppose you had a material, the origin from whence you you did not understand, and all of your in house assets could not figure out what this what the debris, perhaps was?
 
 [02:10:31] Art Bell:  
 Yes.
@@ -1646,13 +1646,13 @@ Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we we w
 Are you are you at risk for that?
 
 [02:21:49] Edward A. Dames:  
-Yes, I've been at risk. I
+Yes, I've been at risk. I still am.
 
 [02:21:52] Art Bell:  
-Still am. East of the Rockies, you're on the air with Major Ed Dames. Good
+East of the Rockies, you're on the air with Major Ed Dames. Good Morning.
 
-[02:21:56] Unknown Speaker 11:  
-Morning. Thank you.
+[02:21:56] Caller 20:  
+Thank you.
 
 [02:21:57] Art Bell:  
 Where are you, please?
@@ -1675,7 +1675,7 @@ Actually, that's that's a good answer. Art is anything that allows one to recogn
 [02:23:07] Art Bell:  
 All right. See, if I listen to you long enough, I can begin to get some of it. West of the Rockies, you're on the air with Major Ed Dames.
 
-[02:23:13] Unknown Speaker 12:  
+[02:23:13] Caller 21:  
 Hi.
 
 [02:23:14] Caller 21:  

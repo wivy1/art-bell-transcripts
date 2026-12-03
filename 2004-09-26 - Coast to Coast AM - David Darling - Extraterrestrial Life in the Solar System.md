@@ -106,7 +106,6 @@ Then your handlers would bleep you out.
 [00:20:04] Caller 3:  
 Like that. Just like that.
 
-[00:20:06] Caller 3:  
 Well, and the large amount of money I put in as a safety feature will be gone.
 
 [00:20:12] Art Bell:  
@@ -1552,7 +1551,6 @@ You learn to love it like the bomb, uh huh. But the whole anyway, folks, driftin
 [01:46:27] David Darling:  
 Well, that we are part alien, at least, yeah. That we are not entirely of this world, as it were. Yeah, yeah. Certainly, that whole aspect to it.
 
-[01:46:38] David Darling:  
 You know, I mean, we are extraterrestrial, after all. I mean, we come from stardust. What the heck? You know, we do come from the stars in that sense, and maybe information-wise, we
 
 [01:46:47] Art Bell:  
@@ -1591,7 +1589,6 @@ Oh,
 [01:51:43] David Darling:  
 You haven't survived by always being nice.
 
-[01:51:46] David Darling:  
 We're tribalistic. We're confrontational. We're really the most dangerous creature on the planet in many ways. You know, and we haven't changed. You know, not changed over the past ten thousand years, say. You know,
 
 [01:51:58] Art Bell:  
@@ -2269,7 +2266,6 @@ Good morning, sir. I would. I just had a quick question. Since relativity seems 
 [02:38:29] David Darling:  
 Well, yeah, special relativity does impose you can't actually you know start from zero and accelerate up to the speed of light. But general relativity, which is the other aspect of relativity, the theory of gravity, does actually provide short circuits in terms of things like wormholes. There are also ways of engineering space and time. There's something called the Alcubierre warp drive, which was devised by Mexican physicists, which allows you to create a space-time bubble, essentially deform time so you can you know travel through it. You're not actually traveling through it. You're traveling around it in a sense. So there are ways to short circuit without you know violating the speed limit, as it were.
 
-[02:39:11] David Darling:  
 That's that's all mainstream stuff. It's not too much way out there.
 
 [02:39:16] Art Bell:  
@@ -2326,7 +2322,6 @@ Oh, I think so, Professor. They have looked at Mars, haven't they, and other pla
 [02:42:39] David Darling:  
 Well, you know, Venus has got a runaway greenhouse effect, but it's had that for a long, long time-you know, billions of years. Really, it's an interesting question. Actually, Mars would be a good test of that. Venus-Venus-is a lost cause. I mean, a total runaway greenhouse effect on Venus. It's just all carbon dioxide atmosphere, basically. It's massive, but Mars would be a more sensitive test of that. And actually, I don't know if anybody has done a comparison between Mars and Earth to see how much of the effect is solar and how much is human.
 
-[02:43:10] David Darling:  
 I'm totally convinced that most of it, simply because the speed at which it's happening, is human. I've no real doubt. There may be some supplementary effect due to cosmic influences, but I personally have no doubt, having read the literature, that it's human cause.
 
 [02:43:28] Art Bell:  

@@ -39,10 +39,7 @@ This is Michelle. the other night you had mentioned something about the Pentagon
 Yes.
 
 [00:26:48] Caller 1 (Michelle):  
-And they showed like a security gate and the film, the video showed something crashing into the Pentagon, but all you could make out was a big fireball. I
-
-[00:26:57] Caller 1 (Michelle):  
-I don't know if anyone saw that.
+And they showed like a security gate and the film, the video showed something crashing into the Pentagon, but all you could make out was a big fireball. I I don't know if anyone saw that.
 
 [00:26:59] Art Bell:  
 Yeah. I I know they have just released that video, but I still I ask the question again. Have you seen any photographs of plane wreckage, pieces of plane, or anything on the ground at the Pentagon?
@@ -248,7 +245,6 @@ Yeah, it it's the the whole thing's been freaking me out for a couple weeks.
 [00:33:14] Art Bell:  
 Well, you know, people say, God, what trash, what baloney, what tabloid stuff. But you know what? ABCNews. Com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
 
-[00:33:29] Art Bell:  
 Yeah. So why did I bring it up? I bring I bring it up because I'm very very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
 
 [00:33:47] Caller 3:  
@@ -549,10 +545,7 @@ Right. And it had a small micro switch on it, a small little toggle switch. It h
 Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside the banana, so it radiated light.
 
 [00:52:19] Seth Shostak:  
-Well, actually, the bulb was on the outside of the banana. Now it would have been really cool if it was inside and the banana was somewhat opaque, and that that
-
-[00:52:27] Seth Shostak:  
-Would have introduced manufacturing details. I had to build this in my bedroom.
+Well, actually, the bulb was on the outside of the banana. Now it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
 
 [00:52:30] Art Bell:  
 I see. All right. Somebody writes already on my. You know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, " quote Real life basis for the story portrayed in Contact sounds a bit exaggerated. You must admit, but but but it it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
@@ -1062,7 +1055,7 @@ You do all that, then that tells you. Well, okay, we now know how many needles a
 And that's what we need to understand so that we can know where you are in your search. In other words, with all the years devoted to it thus far, some of the early years not effective enough to discuss really compared to what you're doing right now. But in other words, how far along in the project you are?
 
 [01:37:24] Seth Shostak:  
-Exactly right. So, I you know I'll I'll take for example at the institute we have a fellow by the name of Frank Drake, who is in fact the chairman of the board of the SETI Institute, and is the guy who did the first SETI experiment, modern SETI experiment, back in 1960. And his estimate of the number of needles, as it were, in our galaxy is like 10,000. Now, if he's right, then we have to check out a few million star systems to find that first needle.
+Exactly right. So, I you know I'll take for example at the institute we have a fellow by the name of Frank Drake, who is in fact the chairman of the board of the SETI Institute, and is the guy who did the first SETI experiment, modern SETI experiment, back in 1960. And his estimate of the number of needles, as it were, in our galaxy is like 10,000. Now, if he's right, then we have to check out a few million star systems to find that first needle.
 
 [01:37:54] Art Bell:  
 Right.
@@ -1548,7 +1541,7 @@ Well, I. You know, we should look it up. That, as I recall, I looked it up once,
 Right. But I don't think Zeta Reticuli is really that far away, and I wonder if they've done any work in the southern hemisphere on on that.
 
 [02:07:16] Seth Shostak:  
-Well, we've done. We've been in the southern hemisphere. We observed down at the radio telescope in Parkes in 1995. That's in fact where we began Project Phoenix. We looked at 200 of the nearest stars in the southern hemisphere. So if it's one of those, we've we've checked it out. In fact, speaking of films, you may have seen the movie The Dish.
+Well, we've done. We've been in the southern hemisphere. We observed down at the radio telescope in Parkes in 1995. That's in fact where we began Project Phoenix. We looked at 200 of the nearest stars in the southern hemisphere. So if it's one of those, we've checked it out. In fact, speaking of films, you may have seen the movie The Dish.
 
 [02:07:36] Art Bell:  
 No.
@@ -1650,7 +1643,7 @@ Well, it's a possibility. I mean, got to admit it. It is a possibility. I think 
 It is. It certainly would be profound. Of course, it would.
 
 [02:21:35] Seth Shostak:  
-I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. A hundred fifty years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll we'll have found something else. I mean, that's always possible. But I don't think I would give up on on their existence.
+I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. A hundred fifty years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on on their existence.
 
 [02:22:25] Art Bell:  
 Well, the Big Bang occurred conservatively. How how long ago?
@@ -1685,7 +1678,6 @@ Showstack. Showstack. Like a stack of pancakes. Showstack.
 [02:23:05] Caller 9 (Gordon):  
 Thank you, Art. Mr. Showstack. I have to take issue with you, sir, on a couple issues here. I spent a better part of my life, and I am about 54 years old right now, working for a division of the DoD.
 
-[02:23:21] Caller 9 (Gordon):  
 In Seal Beach alone, in 1991, I saw a trainer for advanced craft, and usually, usually, Mister Shostak, if they have the hardware, they usually have the software for it. My question for you, sir, is this: How can you possibly get on the radio and tell people this when I know that you know what's really going on? And I would like to please Art ask him one other question after he responds.
 
 [02:23:57] Art Bell:  

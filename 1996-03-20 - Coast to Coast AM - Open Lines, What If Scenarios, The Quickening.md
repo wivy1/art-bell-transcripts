@@ -10,7 +10,6 @@ Now, Monday, the penalty phase of this trial will take place. The Menendez broth
 
 I wish the news was better today. The other story. There are more from New Jersey. A teacher, Kathleen Weinstein. This is a teacher who taught special education to children, and she was murdered in a carjacking by a seventeen-year-old. The haunting words of a schoolteacher pleading for her life during a carjacking, preserved incredibly by this alert woman who somehow activated a tape recorder, recorded the whole thing, including her own murder,On a small, very small tape recorder, unknown to the 17-year-old killer, the community in New Jersey is in a rage. Get this: she had been the founder of a program called " Random Acts of Kindness." Random Acts of Kindness, a victim herself of a random act of violence. She, on the tape, begged him to take her car, leave her life. Said, " You'll be caught. You're making a decision about your life with what you do here. A teacher." to the very last, and then I guess on the tape the sound of her choking to death as he went ahead and killed her. I you know I wish the news was better, but it really isn't. And in New York, a big fight again about the death penalty, involving a case of a brutal murder of a police officer by three armed robbers just last week. The governor of New York, Governor Pataki, unlike the former governor of New York, believes in the death penalty, particularly in case like this, but you see, the district attorney, elected DA, does not particularly believe in the death penalty. As a matter of fact, he has come right out and said he believes the death penalty is not a deterrent. Governor Pataki is so beside himself that he's saying he may try to remove the elected DA. The DA says if the governor does that, he will sue him. So the fights over the death penalty in New York continue. I guess what got me more than anything else tonight is the Random Acts of Kindness program. This woman who started that program dies in a random act of violence, a carjacking, where she's told the guy, " Don't worry, take my car, leave my life." And so he just he goes ahead and kills her. In Chechnya, looking about the globe a little bit here, there was heavy fighting today. Thirty thousand dead in that war so far could be the end of Yeltsin's bid for a re-election. Every village in Chechnya is is now a haven for guerrillas, and they're threatening to take more Russians hostage and kill them. Now, every single night, you see, these people have already lost everything. Numerically, just about every family in Chechnya has lost somebody to the Russians, who have got forty thousand soldiers there, occupying Chechnya. But every night, when the sun goes down, the Chechens grab their guns and kill as many Russians as they can. When you're dealing with somebody who has already lost everything, you're dealing with a very, very dangerous person,Chechnia is clearly Russia's Vietnam. It's going to take out Yeltsin. It's going to take out any chance the Russian people have for real peace. They're not going to have it, and they're eventually going to lose Chechnia or kill everybody there, and in the process lose an awful lot of their GIs. Interesting study by the Rand Corporation says the rich are getting richer and the poor are getting poorer, and it would seem to be quite a bit of substantiation here. The lowest ten percent of income earners in the U.S. between 1973 and 93, have lost 21 percent, adjusted for inflation. In 73, they were making 14,184 dollars. In 1993, only 11,220. So they lost ground, adjusted for inflation, 21 percent. The highest 10 percent increased 22 percent. In 1973, the highest 10 percent made 89,000 on average. In 1993, 108,508. So. where does all this lead? This difference between the rich and the poor, where's it going? Is it eventually going to lead to some kind of revolution? People talk about these things. How do we correct it? Do we redistribute the wealth? A change in the tax code? How do we how do we correct this before it corrects us? Ross Perot looks like he's going to run. He now says, if his supporters and his Reform Party call on him, he will answer the call. sounds like Ross is going to run. Bob Dole said if Ross Perot does run, it's going to make things harder for him, noting that Perot quote has a lot of money end quote. Faced with such a choice, what would you be inclined to do? Now, I look at Bob Dole much the way I looked at George Bush. I look at Bill Clinton, frankly, very much the way I looked at Dukakis. In that election, I voted for Ross Perot. I'm not sorry. I don't know that I will repeat it this time, but it looks like Ross is going to run again, and we'll see what he has to say. I I wonder how you feel about that. Is he a spoiler?
 
-[00:14:26] Art Bell:  
 Possibly.
 
 [00:14:36] Art Bell:  
@@ -19,7 +18,6 @@ Here's a fax from Wisconsin, Dear Art. I'm writing from a city of fifty thousand
 [00:21:32] Art Bell:  
 Aha! Good morning, everybody. It's good to be here on a Wednesday night, soon to be Thursday morning in this time zone.
 
-[00:21:47] Art Bell:  
 Hi, Art. The current economy is like a stretched-out rubber band. Indeed, the rich are getting richer, the poor getting poorer. There are two reasons for this. The first is that to become prosperous in the new economy, you've got to be literate in reading and computer technology. Second point is, not to become a single parent. I don't think it's going to lead to a revolution. What the poor, what are the poor going to do? Sabotage the internet? They don't even have good access to computers. The new routes to prosperity are not Interstate Five or Route Sixty Their fiber optics and the internet. Dave from Merced, and Dave, I could not agree with you more. And I've said this a million times, and I'll say it again. Parents, if there's anything you can do for your children that will brighten their future, get them a computer. You know, the one guy who really had it together on this and was ridiculed for it was Newt Gingrich, and he was absolutely right. He made some comment about getting poor people computers. He was dead right. People may have laughed, but that is, I believe, the route to prosperity today and for the foreseeable future, I believe that. All right, I want to update you a little bit on our telephone lines, and then we will begin using them. Our international line is still not well. I'm not sure about it, but I don't. According to what I heard earlier, is not functional. But I will give out the number just in case. What they tell me is that, and and AT and T is really being wonderful about this. They there is no such thing as I told you as an international 800 line, but what we're trying to do now has been bumped all the way upstairs at AT and T, and they've got their best minds, their best computer and engineering people, working on giving us exactly what we wished for-a true 800 toll-free international line. There is no such thing yet, but we may be the first in the nation to get it. And they're doing their damnedest. And so, actually, I want to say, way to go, AT&T. Whether or not they manage to do it, they are making a maximum effort to try. And I want them to know I appreciate it, and the network appreciates it. We're well across the world now on the internet, real audio courtesy of WPSL in Port St. Lucie and now WOAI in San Antonio, which means access to the internet anywhere in the world, and you can sit and listen to the program. As a matter of fact, you can do it while you're doing other things on your computer. So we are there, whether we can get you here or not, I don't know. But I want to applaud AT and T for giving it a real go, and they may be able to do it. And if they can, we will be the first in the nation to have such a line. Now, what you might try doing is dialing. I'll give you what I'll give you our international toll line, but I do not believe that it is yet functional. It is 1-800-893-0903. You might try dialing your country's country code first, or our country code, the U.S. country code, and then that number. But I do not believe it is yet functional. That was late word, late tonight, so I'm sure it is not working. But in case you're out there somewhere and you want to try it, well, now now see, speak up, and here it is ringing. That number is 1-800-893-0903. I cannot resist. Let's see what's there. Hello, you're on the air. That
 
 [00:26:14] Caller 1:  
@@ -245,7 +243,7 @@ That
 Off. That is true, actually. Well, both of them very good. What if, sir? And I thank you for the call. That is a well thought out call. It is certainly true. You can convert energy to mass, or mass to energy, or in a gaseous form, or whatever.
 
 [00:35:54] Art Bell:  
-So what if we're getting bigger? So what if we are? Would that have an effect, a geologic effect? I'm sure that it would. Certainly, we know the Ring of Fire is more alive than I've ever seen it in my life. I've I've never seen anything like the number of volcanoes and earthquakes and things that are going on. At any rate, we'll be right back. And the caller was correct. The news today is not good. It's all about murder, rape, convictions for murder, fights about the death penalty, and crime. As we continue to literally eat ourselves up alive as a society, it was depressing even having to read it all to you. First time caller line, you're on the air. Hi. Hello there. Going once. Going twice. That's all you get. West of the Rockies, you're on the air. Hi.
+So what if we're getting bigger? So what if we are? Would that have an effect, a geologic effect? I'm sure that it would. Certainly, we know the Ring of Fire is more alive than I've ever seen it in my life. I've never seen anything like the number of volcanoes and earthquakes and things that are going on. At any rate, we'll be right back. And the caller was correct. The news today is not good. It's all about murder, rape, convictions for murder, fights about the death penalty, and crime. As we continue to literally eat ourselves up alive as a society, it was depressing even having to read it all to you. First time caller line, you're on the air. Hi. Hello there. Going once. Going twice. That's all you get. West of the Rockies, you're on the air. Hi.
 
 [00:37:05] Caller 5 (Daryl):  
 Ah, hi, Art Bell. Mr. Bell.
@@ -385,7 +383,7 @@ But he won't come out when you try to feed him in the day.
 No, but you know, I mean, the little guy really needs a little peace and quiet. You know, he's just been modified in more ways than one. It's probably just as well that he have a, you know, quiet area to consider that this is not an evil place and he can venture forth. So I'm for now going to leave him alone.
 
 [00:50:34] Caller 6 (Sean):  
-Yeah, well, the reason why I bring it up because I've I've had quite a bit of success with cats as far as getting them to come out and stuff because I've always found that a way to a cat's heart is through his stomach.
+Yeah, well, the reason why I bring it up because I've had quite a bit of success with cats as far as getting them to come out and stuff because I've always found that a way to a cat's heart is through his stomach.
 
 [00:50:45] Art Bell:  
 It is absolutely correct. Yes, but but for now we're going to let him hide out.
@@ -655,10 +653,10 @@ That's great.
 All right, sir.
 
 [01:01:19] Caller 10 (Stan):  
-Thank
+Thank you.
 
 [01:01:19] Art Bell:  
-You. Thank you very much for the call. East of the Rockies, you're on the air.
+Thank you very much for the call. East of the Rockies, you're on the air.
 
 [01:01:25] Caller 11:  
 Yes, I'd like to know what if all of the people who were for abortion had been
@@ -757,10 +755,10 @@ Hi. How you doing, Lauren?
 Really good. It's really good to be able to talk to you. I've been listening to you for a while, and it's a really great show.
 
 [01:13:19] Art Bell:  
-Thank
+Thank you.
 
 [01:13:20] Caller 13 (Lauren):  
-You. It's almost amazing to get through. I
+It's almost amazing to get through. I
 
 [01:13:24] Art Bell:  
 Know.
@@ -780,7 +778,6 @@ Well, it's finally getting to the point where you don't have to be.
 [01:13:56] Caller 13 (Lauren):  
 Yeah, I had a sort of a what if to give you. All right. I've been taking an astronomy course here, and one of the things the teacher mentioned it was sort of a sort of a gut wrenching thing to think about.
 
-[01:14:09] Caller 13 (Lauren):  
 Instead of Hale-Bopp coming by and taking a piece out of us, what if a star nearby went supernova, like within fifty to twenty-five parsec.
 
 [01:14:20] Art Bell:  
@@ -909,10 +906,8 @@ All right, thank you very much for the call. Well, that's part of it. I think he
 [01:25:33] Art Bell:  
 It certainly is. Good morning, everybody. Well, I'm even getting what ifs. People are enjoying this so much. I'm getting what ifs on video. He says, " Don't you know those sticks? He can see me smoking. Will kill you." Yes, I know. We're all dying. He says, " What if tobacco had some rejuvenating power? It does. It rejuvenates you into the next dimension." Then he says, " Moving to D.C. soon. Going to be a bureaucrat." Well, then goodbye forever. You're going to another dimension too. And then somebody sent this one back to me. I haven't seen it for a while. Glad to have it back. It is the psychiatric answering service. In other words, when you call up this psychiatric service, like everywhere else nowadays, you get a machine that gives you different options. This machine would give you the following options: if you are obsessive compulsive, please press one repeatedly.
 
-[01:26:42] Art Bell:  
 If you're codependent, please ask someone to press two.
 
-[01:26:47] Art Bell:  
 If you have multiple personalities, please press three, four, five, and six. If you are paranoid delusional, we know who you are and what you want, so just stay on the line till we can trace the call. If you're schizophrenic, listen carefully, and a little voice will tell you which number to press. If you're manic depressive, it doesn't matter which number you press; no one will answer. Ha ha ha ha ha! That's absolutely great. That that was sent to me about a month ago, and it's made the rounds ever since. West of the Rockies, you're on the air. Hello.
 
 [01:27:28] Caller 16 (Sub Boy):  
@@ -985,7 +980,7 @@ Yeah, I know. That's the whole concept was silly, you know, going and laying you
 Exactly. And even if you're trying, say you're trying to make acetone peroxide. No, no. I'm not going to go through all the little bitties, but you can make almost any chemical
 
 [01:29:45] Art Bell:  
-At home. I know. I know, sir. I've I've done it many times. Nearly blown myself to smithereens doing various things. My youth. Charlie was complaining that the bomb registration idea got dropped. really going to take in like about ten, fifteen sticks of dynamite and lay it on the police, you know, counter there. I'd like to register my bomb. To get a little bomb card, you could carry around. Be registered bomb. Maybe you could get a concealed bomb permit. Oh boy! First time caller line. You're on the air. Cheerio.
+At home. I know. I know, sir. I've done it many times. Nearly blown myself to smithereens doing various things. My youth. Charlie was complaining that the bomb registration idea got dropped. really going to take in like about ten, fifteen sticks of dynamite and lay it on the police, you know, counter there. I'd like to register my bomb. To get a little bomb card, you could carry around. Be registered bomb. Maybe you could get a concealed bomb permit. Oh boy! First time caller line. You're on the air. Cheerio.
 
 [01:30:29] Caller 17:  
 Hi, Art. Hello. I'm a first time caller, but I've got a thing about the quickening for you.
@@ -1018,7 +1013,7 @@ Well, no, but but you're kind of on the right track. We our surface consciousnes
 Yeah,
 
 [01:31:36] Caller 17:  
-And then then as we go into our subconscious mind, this is on a lot higher level, and we're we're able to think a lot faster. Therefore, we can dream an hour dream or a daydream in a few seconds or in a few minutes.
+And then then as we go into our subconscious mind, this is on a lot higher level, and we're able to think a lot faster. Therefore, we can dream an hour dream or a daydream in a few seconds or in a few minutes.
 
 [01:31:49] Art Bell:  
 Now, there you can't be sure because it may be a lower state, not a higher state.
@@ -1134,7 +1129,6 @@ I I know what you mean. Okay. What if? What if Howard Stern had been, voted gove
 [01:37:53] Art Bell:  
 Well, as opposed to Governor Pataki, I would say not.
 
-[01:37:59] Art Bell:  
 I would say not. I I would say Howard's better doing his show than he would be in the governor's mansion.
 
 [01:38:07] Caller 19:  
@@ -1339,7 +1333,13 @@ Off.
 Hello, Art.
 
 [01:44:27] Art Bell:  
-Hello. Hello, Art. Turn, turn your radio. Okay. East of the Rockies, you're on the air. Hello.
+Hello.
+
+[01:44:27] Caller 22:  
+Hello, Art.
+
+[01:44:27] Art Bell:  
+Turn, turn your radio. Okay. East of the Rockies, you're on the air. Hello.
 
 [01:44:31] Caller 23:  
 Hello. Let me turn my radio off.
@@ -1952,7 +1952,7 @@ Yeah, there you are.
 All righty. Have a good night.
 
 [02:13:00] Art Bell:  
-Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How you ask? Do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is www dot That's `www.artbell.com`. You'll you'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
+Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How you ask? Do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is www dot That's `www.artbell.com`. You'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
 
 [02:13:45] Caller 33 (Bill):  
 Hi, Art. Bill from Youngstown, Ohio.
@@ -2108,7 +2108,7 @@ Okay.
 And I had.
 
 [02:18:32] Art Bell:  
-You mean you're you're calling a radio show and watching TV?
+You mean you're calling a radio show and watching TV?
 
 [02:18:35] Caller 35:  
 Yeah, because you, I always hear your listeners with the radio on, and I know that makes you mad. So I thought, well, I'll just watch TV, and then when I get you, I'll just turn my TV off.
@@ -2785,7 +2785,6 @@ You don't think he could pass the code test, sir?
 [02:39:30] Caller 41 (Dave):  
 I'm having a hard enough time with it.
 
-[02:39:34] Caller 41 (Dave):  
 I've been working on it. I'm prediction number seventy-five for you, and I'm still working on it.
 
 [02:39:39] Art Bell:  

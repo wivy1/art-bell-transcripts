@@ -20,7 +20,7 @@ Absolutely, from four o'clock in the morning when I got up to get us packed and 
 Even that estimate was low. A lady called us at 91 at 10 o'clock, so they had that one alone.
 
 [00:01:23] Ramona Bell:  
-The closer we got to the convention center, we got we got to Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to to Italy's to continue. Leaving the airport on our way to the convention center, we we hear the call on the radio that it's now a little over a hundred people, and we get there. We're we're getting changed, started to walk on out towards the the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over five hundred people out there. Yeah, and I said, okay, well, you know, maybe there were just some some anxious folks who wanted to show up early.
+The closer we got to the convention center, we got we got to Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to to Italy's to continue. Leaving the airport on our way to the convention center, we we hear the call on the radio that it's now a little over a hundred people, and we get there. We're getting changed, started to walk on out towards the the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over five hundred people out there. Yeah, and I said, okay, well, you know, maybe there were just some some anxious folks who wanted to show up early.
 
 [00:02:06] Art Bell:  
 Maybe we can handle that.
@@ -73,10 +73,8 @@ It's getting out of hand. We're going to have to close the doors. Well, what the
 [00:06:02] Ramona Bell:  
 And we tried to get, we tried to give everyone as much time as we could. We took a total of twenty-five minutes worth of breaks. That was exactly two of them. And to have, I'll be very candid with you, with you all right now. When it comes to giving attention to his, to his fans and his public, Art will give you a whole lot more consideration than Rush, than Howard. And I'm acknowledging all of you talk show hosts who get out there and do these book signings. I know, I know what you do. You have your your press person on one side who will open the book for you. You give it to John, and then the next person closes the book and hands it back to the fan. And you don't even get to say boo to that individual.
 
-[00:06:48] Ramona Bell:  
 And Art's hand is raw from shaking many, many hands.
 
-[00:06:52] Ramona Bell:  
 He had his thumb to almost twisted off by a gentleman who was trying to show him a fancy little, fancy little handshake.
 
 [00:06:59] Art Bell:  
@@ -89,7 +87,7 @@ Thought signing a bald head, a baseball, a bowl. There were there were many diff
 Newsletters, signed an arm,
 
 [00:07:13] Ramona Bell:  
-Signed an arm, a San Jean cat, or a C. Crane catalog. It was it was amazing the different pieces of memorabilia that people brought in for us to sign. And I just want to say that I've I've never encountered a large group of people like that that were so so considerate of each other as well.
+Signed an arm, a San Jean cat, or a C. Crane catalog. It was it was amazing the different pieces of memorabilia that people brought in for us to sign. And I just want to say that I've never encountered a large group of people like that that were so so considerate of each other as well.
 
 [00:07:32] Art Bell:  
 It's true.
@@ -98,10 +96,7 @@ It's true.
 A lot of folks brought in books that they they mentioned to us. Well, this person couldn't wait, but they gave me their business card and trusted me with their book. So, could you please sign it for them too? So we ended up yes signing more than two items per person. You know we can't say no. That's that's
 
 [00:07:50] Art Bell:  
-Actually that's true. Now, if there were over twenty one hundred that I actually signed, that probably means I signed four
-
-[00:07:58] Art Bell:  
-Or five four or five thousand. I yeah, that's right.
+Actually that's true. Now, if there were over twenty one hundred that I actually signed, that probably means I signed four or five four or five thousand. I yeah, that's right.
 
 [00:08:00] Ramona Bell:  
 And we were signing T-shirts too, and there were things that were kind of difficult. The T-shirts were difficult to sign.

@@ -5,7 +5,10 @@
 **Topics:** National Debt and Investing, Monetary History, Open Lines  
 
 [00:00:16] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening on a Friday night, Saturday morning. I'm Art Bell here live, and if not fully well, with a bit of a twinge in my back, better than I was toward the end of the show yesterday. Good morning. Good to have you. Good to be here. We have got a guest coming up this morning. He is a currency historian, an economist. I guess he'll say currency historian, but he is prepared to speak about the economy and the new money and that kind of stuff. And so we're going to get to all of that in a moment. His name is Andrew Gause, and and I think you're going to enjoy him very much. There have been so many currency questions lately that I felt it was time that we had somebody who would know what they're talking about on the air. And we'll go investigating in many areas, and I'll outline a few of those in a moment. So let me take care of some business. This will be sort of a freelance night. We'll guest for a while, then we'll open line, open lines for a while, that kind of thing. So get ready, folks, for here it comes.Now, currency historian Andrew Gause is a nationally recognized authority on the U.S. monetary system. Oh, you're going to like this. A member of the Industry Council for Tangible Assets and life member of the American Numismatic Association. That's collectible coins. Mr. Gause has been an invited guest on more than 450 radio and TV programs, where he has spoken on a wide range of financial and political issues, a regular guest on Washington D.C.'s Blanquita Cullum show BQ View. I've never heard of that one, and recently featured on PBS TV's Tony Brown's Journal. Mr. Gause strives to alert listeners about how, throughout our nation's history, America's monetary policy has been shaped and controlled not by elected officials, but by private vested interests. Mr. Gause was recently invited to speak to a gathering of state and federal officials in Ogden, Utah, where he addressed the problem of our national debt. Oh, we'll talk about that. Outlined a program of monetary reform based on a return to constitutional public treasury system. Many of his lectures are now available on audiotape, including the definition of money, the Bill of Rights, the Federal Reserve, and on and on and on. A lot of things you're going to want to talk about. The truth about money, mega inflation 2000, the ravages of inflation, denominating your wealth. That sounds interesting. And so there are a great great range of topics. And here he comes from way back east, where I suspect he had to set an alarm to get up. Andrew, are you there?
+From the High Desert and the Great American Southwest. I bid you all good evening on a Friday night, Saturday morning. I'm Art Bell here live, and if not fully well, with a bit of a twinge in my back, better than I was toward the end of the show yesterday. Good morning. Good to have you. Good to be here. We have got a guest coming up this morning. He is a currency historian, an economist. I guess he'll say currency historian, but he is prepared to speak about the economy and the new money and that kind of stuff. And so we're going to get to all of that in a moment. His name is Andrew Gause, and and I think you're going to enjoy him very much. There have been so many currency questions lately that I felt it was time that we had somebody who would know what they're talking about on the air. And we'll go investigating in many areas, and I'll outline a few of those in a moment. So let me take care of some business. This will be sort of a freelance night. We'll guest for a while, then we'll open line, open lines for a while, that kind of thing. So get ready, folks, for here it comes.
+
+[00:01:47] Art Bell:  
+Now, currency historian Andrew Gause is a nationally recognized authority on the U.S. monetary system. Oh, you're going to like this. A member of the Industry Council for Tangible Assets and life member of the American Numismatic Association. That's collectible coins. Mr. Gause has been an invited guest on more than 450 radio and TV programs, where he has spoken on a wide range of financial and political issues, a regular guest on Washington D.C.'s Blanquita Cullum show BQ View. I've never heard of that one, and recently featured on PBS TV's Tony Brown's Journal. Mr. Gause strives to alert listeners about how, throughout our nation's history, America's monetary policy has been shaped and controlled not by elected officials, but by private vested interests. Mr. Gause was recently invited to speak to a gathering of state and federal officials in Ogden, Utah, where he addressed the problem of our national debt. Oh, we'll talk about that. Outlined a program of monetary reform based on a return to constitutional public treasury system. Many of his lectures are now available on audiotape, including the definition of money, the Bill of Rights, the Federal Reserve, and on and on and on. A lot of things you're going to want to talk about. The truth about money, mega inflation 2000, the ravages of inflation, denominating your wealth. That sounds interesting. And so there are a great great range of topics. And here he comes from way back east, where I suspect he had to set an alarm to get up. Andrew, are you there?
 
 [00:03:41] Andrew Gause:  
 Yes, I am. It's a pleasure to be here as well.
@@ -442,7 +445,6 @@ Not only will it be worth money, but as the economy gets in trouble, it's it'll 
 [00:35:25] Andrew Gause:  
 That's right. Everyone knows the golden rule. That's right. Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for two thousand dollars in silver quarters, or for a couple of twenty-dollar gold pieces.
 
-[00:35:55] Andrew Gause:  
 These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Are you know? I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
 
 [00:36:25] Art Bell:  
@@ -860,10 +862,10 @@ All right. And on that note, we're going to have to take a break. Stay right the
 We've got Andrew Gause. He says he's not an economist, but we're talking about the economy. He's got a big background. Has been on more than 450 radio and television programs discussing the kind of thing we're talking about this morning, and by now we certainly ought to have your attention. On the wild card line, you're on the air with Andrew Gause. Hi.
 
 [01:01:14] Caller 6:  
-Yeah. Good morning, Art. Good morning, Andrew. Excellent show tonight, gentlemen. Thank
+Yeah. Good morning, Art. Good morning, Andrew. Excellent show tonight, gentlemen. Thank you.
 
 [01:01:18] Art Bell:  
-You. Where are you?
+Where are you?
 
 [01:01:18] Caller 6:  
 I'm calling from Los Angeles.
@@ -959,7 +961,7 @@ It's a big pile. It's one of the biggest finds in North America, and so, a matte
 She's gone now.
 
 [01:06:16] Andrew Gause:  
-Oh yeah, the studies show it would bring a hundred thousand jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
+Oh yeah, the studies show it would bring a hundred thousand jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
 
 [01:06:56] Art Bell:  
 Yes, my question is, why are they doing this, Andrew?
@@ -1379,7 +1381,7 @@ No.
 No, huh?
 
 [01:35:03] Andrew Gause:  
-No. No. No, absolutely not. I mean, that's my opinion, Art. I I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're you're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
+No. No. No, absolutely not. I mean, that's my opinion, Art. I I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
 
 [01:36:03] Art Bell:  
 Well, let's say you had forty or fifty thousand dollars cash.
@@ -1603,7 +1605,7 @@ Question about Howard. I'm sorry. Go ahead,
 Sir. I don't know.
 
 [01:48:59] Art Bell:  
-We'll we'll see. Go ahead, ask your question.
+We'll see. Go ahead, ask your question.
 
 [01:49:01] Caller 17:  
 Well, I well, I mean, since you're open, do you like Howard?
@@ -1789,7 +1791,7 @@ Okay.
 I like credit unions only because it's honest banking. Commercial banks create money out of thin air, so they have an advantage over credit unions. I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or
 
 [01:55:37] Caller 21:  
-thirty-year bonds, right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
+Thirty-year bonds, right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
 
 [01:55:44] Andrew Gause:  
 That's very good. I mean, that's. I'll tell you, you're far above a lot of people these days. It used to be the American dream, and now it's almost unattainable.
@@ -2032,7 +2034,7 @@ Yeah,
 I would I would I I wouldn't be courted by anybody just yet. I'd say I'm sitting back here for about a month or two. We'll let a few of the you know the Iowas and New Hampshires go by, and then we'll decide who to talk to.
 
 [02:09:33] Caller 24 (Steve):  
-Well, you're you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past sixty years. Well, we got to get our subsidies from Washington.
+Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past sixty years. Well, we got to get our subsidies from Washington.
 
 [02:10:22] Art Bell:  
 Yeah,
@@ -2080,7 +2082,7 @@ That's history.
 That's fine.
 
 [02:12:57] Caller 25 (Rittmeister):  
-I'll I'll explain history
+I'll explain history
 
 [02:12:59] Art Bell:  
 To you. Be sure be sure in the letter to supply me with the proof of the allegations you're talking about. Okay.
@@ -2182,10 +2184,7 @@ Well, you can always take it down to a coin dealer or an assayer, and they will 
 Okay. Well. All right. Well. Again, I owe you big, and I appreciate your show. I love listening to you.
 
 [02:16:37] Art Bell:  
-Thanks for the call, sir. Yes,
-
-[02:16:38] Caller 26 (Tom):  
-Sir.
+Thanks for the call, sir. Yes, Sir.
 
 [02:16:38] Art Bell:  
 Take care. Sure. That is when the U.S. printed real, honest-to-God gold money, twenty-dollar gold pieces, a real solid ounce of gold. Art Bell, hello again. Now here's a weird one for you. This is the crow in Wenatchee. Art, did you know I can hold my breath for four and one half minutes without having to take a breath? Swimming is one of my favorites. Now on to my point. I'm beginning to get weird visions. They're frightening me. They're not always pleasant. I saw my death, a real death, total inky blackness. Well, Cersei, you hold your breath for four and a half minutes. You're going to see inky blackness. I'm also starting to have strange experiences with electronic devices. Check this out. Lately, I've been able to say what song is going to be played on the radio before I turn it on. I've also noticed that when I don't like a show or an ad on TV, the white noise and snow becomes unbearable. This is the first time something like this has happened to me. Do you have any advice for me? Remember a girl named Carrie? This sounds like a guy named Carrie. Remember Carrie? Sir, I don't have any advice for you. I would stop holding my breath for four and a half minutes. That's as far as I'm willing to go. And people who do that tend to see inky blackness. Wildcard line, you're on the air. Hi.
@@ -2440,7 +2439,7 @@ I don't think so. I tell you what, they've got Garen now. I mean, this this this
 I know, I know.
 
 [02:26:23] Caller 30:  
-Complicated, I know. I think that they're they're going down.
+Complicated, I know. I think that they're going down.
 
 [02:26:27] Art Bell:  
 Do not underestimate the power of delay.
@@ -2776,10 +2775,7 @@ Such an intense. And they did it. They did it so realistically. You know, thank 
 Okay, and if anybody and anybody knows where I can get a copy of this, I would love to know.
 
 [02:35:28] Art Bell:  
-Okay, thanks. Thing of it is, thing of it is, I hate that expression. The it was a television production. It was done for television. Therefore, I'm not sure of its status on videotape. And I've not seen it on videotape, so it may not have been released and may not be. You know what else I've got a
-
-[02:35:53] Art Bell:  
-Copy of? You want to really be envious? I've got a copy. Somebody sent me a copy of The High and the Mighty with John Wayne. That is impossible to get. This guy taped it apparently back when it ran one time on television. And that movie is not in release; has not been released. And it is one of my prouder possessions, The High and the Mighty by John Wayne. My friend, thank you. First time caller line, you're on the air.
+Okay, thanks. Thing of it is, thing of it is, I hate that expression. The it was a television production. It was done for television. Therefore, I'm not sure of its status on videotape. And I've not seen it on videotape, so it may not have been released and may not be. You know what else I've got a Copy of? You want to really be envious? I've got a copy. Somebody sent me a copy of The High and the Mighty with John Wayne. That is impossible to get. This guy taped it apparently back when it ran one time on television. And that movie is not in release; has not been released. And it is one of my prouder possessions, The High and the Mighty by John Wayne. My friend, thank you. First time caller line, you're on the air.
 
 [02:36:27] Caller 35 (Terry):  
 Art.

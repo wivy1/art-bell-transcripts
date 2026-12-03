@@ -64,10 +64,7 @@ Well, very promising. However, it has to be verified. There are some naysayers w
 Why, as a matter of curiosity, any idea why acetone versus anything else?
 
 [00:05:35] Michio Kaku:  
-It could be almost anything. You want a pure liquid, a liquid that's extremely pure in composition that has lots of hydrogen molecules. Okay. And
-
-[00:05:42] Michio Kaku:  
-Acetone has lots. It's a organic chemical, so it has lots of hydrogen molecules in it, and that's what you want. It didn't have to be that. It could have been, you know, dry cleaning fluid that's also rich in hydrogen molecules.
+It could be almost anything. You want a pure liquid, a liquid that's extremely pure in composition that has lots of hydrogen molecules. Okay. And Acetone has lots. It's a organic chemical, so it has lots of hydrogen molecules in it, and that's what you want. It didn't have to be that. It could have been, you know, dry cleaning fluid that's also rich in hydrogen molecules.
 
 [00:05:55] Art Bell:  
 What does it mean if it works,
@@ -130,7 +127,10 @@ But ultimately, millions would be poisoned.
 That's right.
 
 [00:12:41] Art Bell:  
-Doctor, hold on. We're at the bottom of the hour.Well, I made a sort of a a slip there, and I said nuclear physicist. Certainly, is not that. But you were given the opportunity to be that, weren't you?
+Doctor, hold on. We're at the bottom of the hour.
+
+[00:12:54] Art Bell:  
+Well, I made a sort of a a slip there, and I said nuclear physicist. Certainly, is not that. But you were given the opportunity to be that, weren't you?
 
 [00:13:04] Michio Kaku:  
 That's right. When I was about to initiate my doctoral work, Edward Teller, the father of the hydrogen bomb, who was sort of a mentor of mine in high school and when I was at Harvard, made a very strong push for me to go to the Livermore National Laboratories or the Los Alamos Laboratories, and he pretty much offered me a fellowship to study at Livermore.
@@ -187,7 +187,7 @@ Okay.
 Bizarre properties, properties that defy common sense, are commonplace at the atomic level.
 
 [00:17:08] Art Bell:  
-All right. Then, if that is the case, what does the term quantum entanglement imply?Imply?
+All right. Then, if that is the case, what does the term quantum entanglement imply? Imply?
 
 [00:17:15] Michio Kaku:  
 Okay, quantum entanglement could be the key to what is called quantum teleportation. Now, in 1993, at IBM laboratories, scientists there made a thought experiment about what it would take to transport, like in Star Trek, by the way, an object from point A to point B using quantum physics. And they came up with the world's first realistic scenario for what a transporter may look like. Even though, of course, it may take centuries to actually build one of these damn things, but in principle, it seems to work. And a few years ago, it was actually proven to work. We can now transport individual photons or particles of light, using this method.
@@ -286,7 +286,7 @@ If it is down on the left, it is up on the right. Okay, the opposites.
 Sure.
 
 [00:21:42] Michio Kaku:  
-Now let's wait ten years. Okay.After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Right.
+Now let's wait ten years. Okay. After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Right.
 
 [00:21:52] Art Bell:  
 Right.
@@ -517,7 +517,7 @@ So maybe it's a good thing. However, if we have quantum computers and God knows 
 Yes.
 
 [00:35:10] Michio Kaku:  
-And eventually, we'll we'll put them on Europa, a moon of Jupiter, where we think there's an ocean, a real live ocean, underneath the ice cover of Europa, a moon of Jupiter, and we're going to put robots there too. So, on a scale now of decades, we hope to put ordinary silicon-powered robots on the various planets. But eventually, when we start to have quantum computing, we'll be able to solve problems that, at the present time, are beyond the capability of a computer.
+And eventually, we'll put them on Europa, a moon of Jupiter, where we think there's an ocean, a real live ocean, underneath the ice cover of Europa, a moon of Jupiter, and we're going to put robots there too. So, on a scale now of decades, we hope to put ordinary silicon-powered robots on the various planets. But eventually, when we start to have quantum computing, we'll be able to solve problems that, at the present time, are beyond the capability of a computer.
 
 [00:35:40] Art Bell:  
 By the way, I thought we were not supposed to go to Europa. Oh no, that was a movie.
@@ -529,7 +529,7 @@ Yeah,
 That was a movie. And so, so, but what about consciousness, Doctor? As we approach such a level with with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we we know sufficient amounts about consciousness to to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
 
 [00:36:18] Michio Kaku:  
-Well, we're talking at minimum about 50 years in the future. Okay, so we're we're not thinking about putting anyone out of business anytime soon.
+Well, we're talking at minimum about 50 years in the future. Okay, so we're not thinking about putting anyone out of business anytime soon.
 
 [00:36:27] Unknown Speaker 2:  
 Okay.
@@ -1146,7 +1146,6 @@ That was actually Adam that ate the apple, I think. Eve fed it to him.
 [01:15:29] Michio Kaku:  
 Oh, fed it to Adam, right?
 
-[01:15:31] Michio Kaku:  
 However, what happens when you go backwards in time and you meet Eve, giving the apple to Adam?
 
 [01:15:37] Art Bell:  
@@ -1311,7 +1310,6 @@ He thought that you could actually generate usable energy, energy that you could
 [01:28:37] Art Bell:  
 So there, we saw dark energy.
 
-[01:28:39] Art Bell:  
 So then there is the possibility that he was actually doing what we're just beginning to come to grips with at the moment.
 
 [01:28:46] Michio Kaku:  

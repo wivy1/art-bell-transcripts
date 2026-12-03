@@ -224,11 +224,7 @@ Yes, and
 [00:38:25] Caller 5 (Jerry):  
 She is a certifiable kook.
 
-[00:38:27] Caller 5 (Jerry):  
-She
-
-[00:38:28] Caller 5 (Jerry):  
-Really said some pretty outrageous things back in the '80s on that show that had no semblance of the truth. So I think there may be an improper alliance here with Richard Hoagland, who I think, at least from the times he's been on your show, sounds like he's definitely got something going.
+She really said some pretty outrageous things back in the '80s on that show that had no semblance of the truth. So I think there may be an improper alliance here with Richard Hoagland, who I think, at least from the times he's been on your show, sounds like he's definitely got something going.
 
 [00:38:45] Art Bell:  
 Well, Sarah McClendon, much as you may have just tried to take her down, is respected, sir, worldwide.
@@ -352,13 +348,7 @@ Okay, we had another one.
 Oh.
 
 [00:49:40] Caller 6 (Denise):  
-Not reported at all. This happened on the fifth of December, and it was the most incredibly gorgeous. Those nice colors, just like that, completely round rainbow, with a very shiny concave silver dish in the middle of it,
-
-[00:49:54] Caller 6 (Denise):  
-And
-
-[00:49:54] Caller 6 (Denise):  
-Nice military jets flying around the outside.
+Not reported at all. This happened on the fifth of December, and it was the most incredibly gorgeous. Those nice colors, just like that, completely round rainbow, with a very shiny concave silver dish in the middle of it, and Nice military jets flying around the outside.
 
 [00:49:57] Art Bell:  
 Really.
@@ -384,11 +374,7 @@ And you think HAARP caused that?
 [00:50:35] Caller 6 (Denise):  
 Well, that's my gut feeling.
 
-[00:50:36] Caller 6 (Denise):  
-I
-
-[00:50:37] Caller 6 (Denise):  
-Saw that silver dish from my driveway.
+I Saw that silver dish from my driveway.
 
 [00:50:39] Art Bell:  
 All right. Well, I appreciate the call and the report. It's pretty difficult to relate any specific weather patterns to anything. We all have our suspicions, but it's very difficult to link it unless we can prove there was activity and prove all kinds of things, and how to tie that to any specific weather change is pretty pretty difficult. First time caller line, you're on the air. Hello.
@@ -534,13 +520,7 @@ Well, I have one. I have one question.
 Yes.
 
 [00:56:13] Art Bell:  
-When when the balance finally tips in America, and there are more people of color than there are white people,
-
-[00:56:22] Art Bell:  
-Will
-
-[00:56:22] Art Bell:  
-There then still be affirmative action? And if there is, will it be given to the new minority?
+When when the balance finally tips in America, and there are more people of color than there are white people, will there then still be affirmative action? And if there is, will it be given to the new minority?
 
 [00:56:28] Caller 8:  
 Well, it seems to me that whatever the cause, now it's becoming-it's not even whites or blacks or men or women. It's becoming guys with dark hair, blonde hair. I mean, whatever is fitting the argument they're going for, you know.
@@ -574,10 +554,7 @@ Every night, and I'm an insomniac, all because of you. Excuse my rhythm. I've de
 Oh, okay. Stop. Stop there. I, I, you'll, I very much appreciate that. But generally, we don't do poems or singing.
 
 [01:02:58] Caller 9:  
-Oh well, I don't sing, but I. How about if I just wrote it out and mailed it to
-
-[01:03:02] Caller 9:  
-You?
+Oh well, I don't sing, but I. How about if I just wrote it out and mailed it to you?
 
 [01:03:02] Art Bell:  
 That'd be wonderful.
@@ -685,10 +662,7 @@ Someone who lives like one? I mean, they might go to church or they might not, b
 May I please ask you where you are? I can hear about a thousand people in the background.
 
 [01:13:09] Caller 13:  
-I'm sorry,
-
-[01:13:11] Caller 13:  
-I'm in a bar.
+I'm sorry, I'm in a bar.
 
 [01:13:11] Art Bell:  
 You're in a bar.
@@ -750,11 +724,7 @@ Tell? Well, I hope we don't end up with another Waco.
 [01:16:02] Caller 14 (Bud):  
 Well, that's what everybody's concerned about. They also said the FBI said that the arraignment is going to be at one o'clock in Billings, and that the news conference is going to come off right after the arraignment.
 
-[01:16:14] Caller 14 (Bud):  
-And
-
-[01:16:16] Caller 14 (Bud):  
-Of course, you know, the Patriots. We don't advocate anything at all toward violence, and anybody concerning this, we strongly oppose that.
+And of course, you know, the Patriots. We don't advocate anything at all toward violence, and anybody concerning this, we strongly oppose that.
 
 [01:16:25] Art Bell:  
 Well, what is concerning me now is what has always concerned me, and that is that other militia groups will begin moving in that direction, which they probably will.
@@ -814,13 +784,7 @@ John. John. Okay, John and Ryan. You're both on the air. The debate's all yours.
 Ryan, did you want to go first, or was it Brian? I'm sure.
 
 [01:18:31] Art Bell:  
-Why
-
-[01:18:31] Unknown Speaker 5:  
-Don't
-
-[01:18:31] Unknown Speaker 6:  
-You take the lead?
+Why Don't you take the lead?
 
 [01:18:32] Art Bell:  
 It's Ryan.
@@ -895,10 +859,7 @@ Christian. I I I believe in Christ and I believe in the Bible.
 Call toll free 1-800-618-8255.
 
 [01:21:56] Caller 16 (John):  
-Well, I don't. I don't think. I'll go along with. I will get off this. You'll find that you're you're on a pretty slippery slope as far
-
-[01:22:04] Caller 16 (John):  
-As.
+Well, I don't. I don't think. I'll go along with. I will get off this. You'll find that you're on a pretty slippery slope as far as.
 
 [01:22:04] Caller 15 (Ryan):  
 I'd like to go back to your to the beginning of the conversation. To to the beginning, I've listened to this show for the first time tonight.
@@ -997,10 +958,7 @@ I believe you should let that up, leave that up to them. I really do.
 I think Milton.
 
 [01:24:15] Caller 15 (Ryan):  
-Freedom
-
-[01:24:15] Caller 15 (Ryan):  
-Is not about safety. Freedom is about choices, and living with the ramifications, and the the punishments and of your choices.
+Freedom is not about safety. Freedom is about choices, and living with the ramifications, and the the punishments and of your choices.
 
 [01:24:29] Art Bell:  
 So a brother and sister should be allowed to get married.
@@ -1030,13 +988,7 @@ Okay.
 And and I'll go back to what Art
 
 [01:25:00] Caller 15 (Ryan):  
-Asked before. It's
-
-[01:25:01] Caller 15 (Ryan):  
-Still two people. It's still
-
-[01:25:03] Caller 15 (Ryan):  
-A union.
+Asked before. It's still two people. It's still A union.
 
 [01:25:05] Art Bell:  
 Why only two?
@@ -1074,7 +1026,7 @@ Work.
 [01:25:26] Art Bell:  
 All right. Well, we're going to end it right here. think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air.
 
-[01:25:54] Unknown Speaker 10:  
+[01:25:54] Caller 17 (Anson):  
 Hi.
 
 [01:25:54] Caller 17 (Anson):  
@@ -1147,7 +1099,7 @@ Right on. No, bring them to me. No, that's that's up to people to. You know, tha
 One could argue that a homosexual union that would then adopt would provide a home that would psychologically, in some way, harm that child?
 
 [01:29:18] Caller 17 (Anson):  
-Not at all. Not at all. As a matter of fact, I think it's completely opposite. I think that child is going to grow up a lot more open in a society that is today. We're we're moving away from the chains and the old religious values. We're moving into a technological society that that is out of people's lives. We'll have our own person if we have to just stay. So
+Not at all. Not at all. As a matter of fact, I think it's completely opposite. I think that child is going to grow up a lot more open in a society that is today. We're moving away from the chains and the old religious values. We're moving into a technological society that that is out of people's lives. We'll have our own person if we have to just stay. So
 
 [01:29:38] Art Bell:  
 You you you would say polygamy for good family values?
@@ -1336,7 +1288,7 @@ Go ahead.
 Well, I kind of forgot what you left.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've I've come to to get a very different outlook on it now. And if you choose to, if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to to get a very different outlook on it now. And if you choose to, if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
 
 [01:37:03] Caller 18 (Alice):  
 Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.
@@ -1404,7 +1356,6 @@ The only person are the only ones that I see that it might hurt the people thems
 [01:40:28] Caller 17 (Anson):  
 But do you think they're going to be gay if they grow up in a gay mind open, and there are a lot of closed-minded people in this world. You're one of them, Alice.
 
-[01:40:37] Caller 17 (Anson):  
 You are one of the many closed-minded people.
 
 [01:40:38] Caller 18 (Alice):  
@@ -1630,19 +1581,13 @@ Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I 
 No, no, no, no, nowhere close to Rush Limbaugh. Okay.
 
 [01:48:48] Caller 19 (Lance):  
-Now, in concern, well, okay, can I can I ask you a question about just something off the wall here? Sure. Okay, I got a I got a chance. They had a liquidation on trailers. I just moved back here to Kansas
-
-[01:49:02] Caller 19 (Lance):  
-City.
+Now, in concern, well, okay, can I can I ask you a question about just something off the wall here? Sure. Okay, I got a I got a chance. They had a liquidation on trailers. I just moved back here to Kansas City.
 
 [01:49:03] Art Bell:  
 Right.
 
 [01:49:03] Caller 19 (Lance):  
-And they were liquidating trailers that were condemned at a at a mobile home place. Yes. Okay. It was a fourteen by seventy foot. Yes. I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and and make it my own, or the city condemned
-
-[01:49:25] Caller 19 (Lance):  
-It?
+And they were liquidating trailers that were condemned at a at a mobile home place. Yes. Okay. It was a fourteen by seventy foot. Yes. I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and and make it my own, or the city condemned it?
 
 [01:49:25] Art Bell:  
 I think I think that what you need to do. Thank you very much. Is call Bruce Williams. he gives that kind of advice. I wouldn't have the slightest idea. I'm sorry, I don't give out that kind of advice. You need to be an attorney or something or another. I don't know what it would take to get it titled. 
@@ -1801,10 +1746,7 @@ Well, homosexuality, number one.
 Sounds. Sounds.
 
 [01:59:03] Caller 21 (Mike):  
-Maybe one of God's little punishments, you
-
-[01:59:06] Caller 21 (Mike):  
-Know.
+Maybe one of God's little punishments, you Know.
 
 [01:59:06] Art Bell:  
 Sounds to me like you're still talking about the same topic.
@@ -1942,13 +1884,7 @@ Right. It's freedom with responsible behavior.
 With a responsible behavior. Okay, I'll buy that. Is it responsible for the for people to march down Main Street holding up Nazi banners?
 
 [02:04:42] Caller 23 (Mitch):  
-Well, now you're getting into some ticklish territory. I believe, along with the
-
-[02:04:47] Caller 23 (Mitch):  
-ACLU,
-
-[02:04:48] Caller 23 (Mitch):  
-I'm not a member of the ACLU, but I agree with their stand on this issue.
+Well, now you're getting into some ticklish territory. I believe, along with the ACLU, I'm not a member of the ACLU, but I agree with their stand on this issue.
 
 [02:04:51] Art Bell:  
 You do?
@@ -2146,10 +2082,7 @@ That's not. That couldn't be it, huh?
 But Kraftwerk is very cool.
 
 [02:10:16] Art Bell:  
-All right. Well, thanks. Goodbye. Tell it to the judge. Judge,
-
-[02:10:22] Art Bell:  
-The implant made me do it.
+All right. Well, thanks. Goodbye. Tell it to the judge. Judge, the implant made me do it.
 
 [02:10:42] Art Bell:  
 East of the Rockies, you're on the air.
@@ -2209,19 +2142,13 @@ And what has happened there?
 Well, I'm not an expert in the area, so I can't really tell you. But I'm sure there are those out there who can. I wish I could. I don't have that answer.
 
 [02:12:39] Caller 26 (Tim):  
-I don't think that's what I'm saying. Then is is that's should that's not society in a whole problem. That's those people that desire those benefits. They should improve however they need
-
-[02:12:51] Caller 26 (Tim):  
-To.
+I don't think that's what I'm saying. Then is is that's should that's not society in a whole problem. That's those people that desire those benefits. They should improve however they need to.
 
 [02:12:51] Art Bell:  
 Okay. What about all the heterosexuals that get married and have children that run around killing other children or throwing other kids out of windows? You know, what about them?
 
 [02:13:02] Caller 26 (Tim):  
-What
-
-[02:13:03] Caller 26 (Tim):  
-About them? I guess I don't understand.
+What About them? I guess I don't understand.
 
 [02:13:06] Art Bell:  
 Well, I'm going with your premise here. Right. And I'm asking, what about the heterosexual couple that raises a child that turns out to kill others or do something awful? If if
@@ -2252,13 +2179,7 @@ Pretty good. Did you want to stick with homosexual marriages?
 Yes, no,
 
 [02:17:13] Caller 27 (Chuck):  
-Because I
-
-[02:17:14] Caller 27 (Chuck):  
-Had something
-
-[02:17:14] Caller 27 (Chuck):  
-Dealing with this weekend while I was at work.
+Because I had something Dealing with this weekend while I was at work.
 
 [02:17:16] Art Bell:  
 I don't know when people are ever going to learn. These are open lines. Okay, talk whatever you want to talk about. I don't, I don't care.
@@ -2318,10 +2239,7 @@ Yes.
 There are arguments I think that favor it, and the only argument that opposes it really is the Christian argument, the the argument laid down in the Bible.
 
 [02:19:17] Caller 27 (Chuck):  
-Yeah, that thou shalt not spill thy seed, and et cetera, ad
-
-[02:19:20] Caller 27 (Chuck):  
-Nauseum.
+Yeah, that thou shalt not spill thy seed, and et cetera, ad Nauseum.
 
 [02:19:20] Art Bell:  
 Yeah, yeah,
@@ -2366,10 +2284,7 @@ Okay, and then we turn away from all this. Are you saying that we turn away from
 Yeah.
 
 [02:20:00] Caller 27 (Chuck):  
-Okay, it's possible because you have to remember Pascal's argument. You know, what's the danger? And if you believe in you're wrong, what do you know? You know, no big loss. But if you believe and you don't believe, and you know the Christians are right, you're out for eternity. Yep. So you might as well believe, you know, it's sort of like the cosmic insurance. And one thing about the quickening,
-
-[02:20:20] Caller 27 (Chuck):  
-Have you ever noticed how, for some strange reason, we want to draw, like, oh, it's fate, all these, you know, random happenings, all mean something.
+Okay, it's possible because you have to remember Pascal's argument. You know, what's the danger? And if you believe in you're wrong, what do you know? You know, no big loss. But if you believe and you don't believe, and you know the Christians are right, you're out for eternity. Yep. So you might as well believe, you know, it's sort of like the cosmic insurance. And one thing about the quickening, have you ever noticed how, for some strange reason, we want to draw, like, oh, it's fate, all these, you know, random happenings, all mean something.
 
 [02:20:28] Art Bell:  
 Well, let's put it this way: there, there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.
@@ -2502,13 +2417,10 @@ They have the choice to do that, but on the other, they have really no choice. T
 I think so. Yes.
 
 [02:28:18] Caller 29 (Mike):  
-Being as is, you are being raised by two people of the same sex who actually are are are has been united not through a strength but by a weakness and by actually an emotional disability to get outside of themselves to relate to someone of the other sex who's willing to do that, meet them, and what role model does the child have to to do that? And if the child, let's say, grows
-
-[02:28:44] Caller 29 (Mike):  
-Up,
+Being as is, you are being raised by two people of the same sex who actually are are are has been united not through a strength but by a weakness and by actually an emotional disability to get outside of themselves to relate to someone of the other sex who's willing to do that, meet them, and what role model does the child have to to do that? And if the child, let's say, grows up,
 
 [02:28:44] Art Bell:  
-Okay, but you're you're basing that though on a judgment about their mental condition that I'm not sure you can verify scientifically.
+Okay, but you're basing that though on a judgment about their mental condition that I'm not sure you can verify scientifically.
 
 [02:28:53] Caller 29 (Mike):  
 Oh yeah,
@@ -2523,7 +2435,7 @@ Up until it was politically now. First again, political soundness has nothing to
 Yes, sir.
 
 [02:29:26] Caller 29 (Mike):  
-We're we're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they they focused on, and life and maturity went and passed them up while they focused on this thing.
+We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they they focused on, and life and maturity went and passed them up while they focused on this thing.
 
 [02:29:43] Art Bell:  
 All right. Look, I I appreciate your call, but I'm not sure that I entirely agree with you, and I think that the evidence is still not in. Period. On homosexuality, is it a mental illness? I don't know. Is there a physical difference that defines homosexuality? I don't know. There are studies out there right now that would lean towards saying that there is a physical difference, but they are controversial. They are not proven. We don't know one way or the other yet, medically, scientifically. Maybe we never will. I don't know. But I'm unwilling to make the judgment that it is a mental illness, and that the only change in definition has come as a result of political pressure. That's just not true. Some of it is scientific inquiry, and the last word on all of that is simply not in yet. That is the scientific truth. 

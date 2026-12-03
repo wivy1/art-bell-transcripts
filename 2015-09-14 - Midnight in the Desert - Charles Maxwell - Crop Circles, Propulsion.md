@@ -56,7 +56,7 @@ So, so it was a fantastic opportunity for me. His and it's not a pixel. It's a g
 What did you feel?
 
 [00:09:24] Charles Maxwell:  
-Well, I was my first crop circle was was a formation called the Pi Circle in 2008 in a place called Barbury Castle in Wiltshire, England, and I felt overwhelmed. It really threw me for a loop. Again, imagine. I'm sure this is easy for listeners to imagine that you've been searching for so long, and then you're you're suddenly up against the real thing. It's a bit unnerving. It's a bit spooky to actually be walking around around in a circle where you look at the plants and you say, " Goodness me, I don't think this is fake. I think this is the real deal." That's just about the most exciting feeling you can have in the world.
+Well, I was my first crop circle was was a formation called the Pi Circle in 2008 in a place called Barbury Castle in Wiltshire, England, and I felt overwhelmed. It really threw me for a loop. Again, imagine. I'm sure this is easy for listeners to imagine that you've been searching for so long, and then you're suddenly up against the real thing. It's a bit unnerving. It's a bit spooky to actually be walking around around in a circle where you look at the plants and you say, " Goodness me, I don't think this is fake. I think this is the real deal." That's just about the most exciting feeling you can have in the world.
 
 [00:10:08] Art Bell:  
 All right. Instead of asking what a crop circle is, since we all know, I'd rather ask how do you separate the wheat from the chaff? No pun intended.
@@ -98,7 +98,7 @@ Yep.
 Disguised yourself as a bush and went out there and waited.
 
 [00:14:35] Charles Maxwell:  
-That's right. You go out and you look for the hoaxes. Now, now what we do, we we did actually, we thought we caught some people, and you can see in the film how we actually managed to ambush some Spanish backpackers who who most definitely were not making crop circles. So these are some of the problems you run into, and then you mentioned obviously hoaxing. You've you've just kind of touched on that. That's a huge, huge element where people go out and with boards and string,
+That's right. You go out and you look for the hoaxes. Now, now what we do, we we did actually, we thought we caught some people, and you can see in the film how we actually managed to ambush some Spanish backpackers who who most definitely were not making crop circles. So these are some of the problems you run into, and then you mentioned obviously hoaxing. You've just kind of touched on that. That's a huge, huge element where people go out and with boards and string,
 
 [00:15:01] Art Bell:  
 Right?
@@ -548,7 +548,7 @@ I imagine putting that together alone would have been a pretty big job.
 Yeah, that's why we had to outsource it. You see, we were deadly serious, Art, so we bought something known as a rapid prototyper. This is a 3D printer, and I had a five-axis lathe on it. And we thought, let's keep things in house and and lower the costs, and let's see if we can't build this entirely in house. And we were wrong because of the diameter of the secondary disc; it was too great for our lathes to cope with. And as a result, then we had to outsource. I think, as you know, once you start going to aerospace engineers, your costs skyrocket.
 
 [00:59:54] Art Bell:  
-Yes, of course. All right, Joe, hold tight a moment. Hold tight. Hold tight. Following this show tonight, RCH is going to have another man working on a drive as well. I mean, we're we're getting all kinds of feedback from all kinds of people on a drive that'll get us the hell off this planet. I mean, in a way that really will allow us to navigate space, and I mean space beyond our moon, space beyond Mars, space. You know, really out there. So I'm thinking this is really, really, really important stuff. We had another gentleman on, you'll recall, not many nights ago, also working on a drive, and that one bent a space, not so much time, but space. And one of these is going to work. I can't tell you which one. I can't tell you when. I can't tell you if you know it's going to be the product of three crop circles in design. I can't tell you if one of these physicists is going to stumble into it, and it's that's it. We're going to go from people trapped basically on the planet and or near nearby it to a people that can actually travel to the stars. And if you can think of something more important than that, especially with the current condition of the planet, I'm all ears. All right, Charles, welcome back.
+Yes, of course. All right, Joe, hold tight a moment. Hold tight. Hold tight. Following this show tonight, RCH is going to have another man working on a drive as well. I mean, we're getting all kinds of feedback from all kinds of people on a drive that'll get us the hell off this planet. I mean, in a way that really will allow us to navigate space, and I mean space beyond our moon, space beyond Mars, space. You know, really out there. So I'm thinking this is really, really, really important stuff. We had another gentleman on, you'll recall, not many nights ago, also working on a drive, and that one bent a space, not so much time, but space. And one of these is going to work. I can't tell you which one. I can't tell you when. I can't tell you if you know it's going to be the product of three crop circles in design. I can't tell you if one of these physicists is going to stumble into it, and it's that's it. We're going to go from people trapped basically on the planet and or near nearby it to a people that can actually travel to the stars. And if you can think of something more important than that, especially with the current condition of the planet, I'm all ears. All right, Charles, welcome back.
 
 [01:01:36] Charles Maxwell:  
 Thank you, sir.
@@ -935,7 +935,7 @@ That's
 Correct. Yeah. Yes.
 
 [01:26:54] Caller 7:  
-Hi. In your case, I would say there is a good possibility that observing crop circles triggered something in your mind that answered some questions in your mind, and that you came to these worthwhile conclusions and built something, which may be the right thing, may not. But I've I've seen elephants in the clouds, so to speak. You know, your imagination can be stimulated, and it can confirm.
+Hi. In your case, I would say there is a good possibility that observing crop circles triggered something in your mind that answered some questions in your mind, and that you came to these worthwhile conclusions and built something, which may be the right thing, may not. But I've seen elephants in the clouds, so to speak. You know, your imagination can be stimulated, and it can confirm.
 
 [01:27:31] Art Bell:  
 So, are are you suggesting that he just you know his imagination went wild with what he saw?
@@ -998,7 +998,7 @@ Oh, now you're talking about Ronald.
 Yeah, I I I really don't know what you can spend one hundred fifty thousand dollars on.
 
 [01:32:26] Art Bell:  
-No, no, no, no. Wait, wait, wait, wait, wait, wait. You're you're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
+No, no, no, no. Wait, wait, wait, wait, wait, wait. You're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
 
 [01:32:36] Caller 8:  
 Oh, I'm sorry. Yeah, Charles Maxwell. Yes.
@@ -1090,7 +1090,7 @@ I do agree. I I really do agree that somebody would be so convinced of something
 And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what what maybe truths he comes to.
 
 [01:38:37] Art Bell:  
-Well, we'll we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth. Steve, you're on the air. Hello.
+Well, we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth. Steve, you're on the air. Hello.
 
 [01:39:06] Caller 11 (Steve):  
 Oh, hi, Art.

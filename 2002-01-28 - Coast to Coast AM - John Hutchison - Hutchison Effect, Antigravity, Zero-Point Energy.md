@@ -793,7 +793,6 @@ Yes.
 [00:44:11] John Hutchison:  
 Just basically having fun with these machines. Right. Turn off all the lights in the lab, and I'd see all these magical sparks and little balls of light flying around, and then which intrigued me. And I like creating things all the time and building these Tesla coils to the old standards of Tesla himself, and would go and search scrapyards for the old wires, gauges, and wire coverings of the time period. And I'd even go right down on building the ornate little fences around these things.
 
-[00:44:47] John Hutchison:  
 So basically, I enjoyed doing that. And then, of course, these effects started to happen. And one time, we had a sheet of aluminum foil actually floating across the basement of this house that I was in, and Mark Murphy, the landlord's son there, and I were having fun, and sometimes we'd throw a round ball of foil into the field and it tosses toss it back to us. Was another thing we were doing. But when this sheet was floating up, all six feet off the ground, my landlady, Mrs Murphy, came down and said, " What are you guys doing?"
 
 [00:45:27] Art Bell:  
@@ -988,7 +987,6 @@ That's a wood spoon in there.
 [00:55:28] John Hutchison:  
 It's a block of wood that floated into the metal.
 
-[00:55:31] John Hutchison:  
 I think I sent. I should be getting that back from Dan Aykroyd’s show thing that collapsed.
 
 [00:55:38] Art Bell:  
@@ -1228,7 +1226,6 @@ So it was all BS in the first place. They wanted access to the parts of the equi
 [01:06:52] John Hutchison:  
 And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, " Well, it costs ten, sorry, $20,000 to move it." I said, " Okay, but where is it?" And they just said, " Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
 
-[01:07:17] John Hutchison:  
 To this very day, it's gone. Something surfaced a couple of years ago that the location of the lab was put under what they call the Alex Fraser Bridge. It's a huge suspension bridge in Vancouver.
 
 [01:07:29] Art Bell:  
@@ -1418,10 +1415,7 @@ You know, without a doubt. Because it gives all the energy you need to perform t
 Right, right. In every case we've heard with these sorts of effects, it's been these exact combinations. There was a connection to Area 51 with Lockheed Martin. What was that all about?
 
 [01:19:00] John Hutchison:  
-Well, my friend, who Nick Cook of Defense Weekly, chief aviation editor, went into the United States to check out why so much money is using to be used for the Black Budget project. I think the show was called the Billion Dollar Question. So he did many interviews until he hit extremely lucky at Lockheed Martin Skunk Works. Interviewed Boyd Bushman, who had copies of my tape and showed them, and this I didn't know was on television. I was getting phone calls the next day, and people saying, " Gee, that's you know that's incredible stuff. What's going on there? You should contact these people and all this and that." And which I didn't do. I did email. I tried to email the Skunk Works people for Boyd Bushman, but I didn't get through. Didn't get a response. Then later on, just about a month or so ago, Nick's book came out, explaining everything. And I'm reading this book. I'm features in the book. I'm reading stuff that I never even knew had transpired with all the CIA guys and all the
-
-[01:20:07] John Hutchison:  
-Defense contractors and Boyd Bushman. Yes. And I just learned a week ago that there's a court fight between Bushman and Lockheed Martin over something.
+Well, my friend, who Nick Cook of Defense Weekly, chief aviation editor, went into the United States to check out why so much money is using to be used for the Black Budget project. I think the show was called the Billion Dollar Question. So he did many interviews until he hit extremely lucky at Lockheed Martin Skunk Works. Interviewed Boyd Bushman, who had copies of my tape and showed them, and this I didn't know was on television. I was getting phone calls the next day, and people saying, " Gee, that's you know that's incredible stuff. What's going on there? You should contact these people and all this and that." And which I didn't do. I did email. I tried to email the Skunk Works people for Boyd Bushman, but I didn't get through. Didn't get a response. Then later on, just about a month or so ago, Nick's book came out, explaining everything. And I'm reading this book. I'm features in the book. I'm reading stuff that I never even knew had transpired with all the CIA guys and all the Defense contractors and Boyd Bushman. Yes. And I just learned a week ago that there's a court fight between Bushman and Lockheed Martin over something.
 
 [01:20:22] Art Bell:  
 Well, how does Area 51 get into this?
@@ -1511,10 +1505,7 @@ Good morning.
 Good morning.
 
 [01:22:38] Caller 3:  
-Firstly, I greatly value your show, Art, and I had this question for John. I was curious about the apparatus that you use and the exact configuration or positioning of either Tesla coils or Van de Graaff generators with respect to each other
-
-[01:22:55] Caller 3:  
-To produce levitational effects.
+Firstly, I greatly value your show, Art, and I had this question for John. I was curious about the apparatus that you use and the exact configuration or positioning of either Tesla coils or Van de Graaff generators with respect to each other to produce levitational effects.
 
 [01:22:57] Art Bell:  
 Okay.

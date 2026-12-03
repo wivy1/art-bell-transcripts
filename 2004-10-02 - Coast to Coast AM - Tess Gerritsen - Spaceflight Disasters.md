@@ -121,7 +121,6 @@ Saint Catharines, Ontario, Canada.
 [00:27:48] Art Bell:  
 Oh, all right. Welcome.
 
-[00:27:50] Art Bell:  
 Turn your radio. I'll tell you what, sir. Turn your radio off for me, please. That's always first thing you do when you get on the air. Before you get on the air, ever is turn off your radio. Mandatory, actually.
 
 [00:28:01] Caller 2:  
@@ -260,13 +259,10 @@ Well, why why would the suicide have stopped the work?
 Because the patients started doing it to themselves. The algorithm is so simple that they wanted to continue to visit this person that they had cared for or.
 
 [00:34:18] Art Bell:  
-Oh, I'll be damned! So you're you're saying the experiment was so successful there that somebody took their own life to continue the road they had already seen in the experiments.
+Oh, I'll be damned! So you're saying the experiment was so successful there that somebody took their own life to continue the road they had already seen in the experiments.
 
 [00:34:30] Caller 4:  
-That will never be known. Basically, the person after one of the other patients, and these are intelligent men, and they master the algorithm so quickly, and they want to experience it time and time again after their first experience. And so,
-
-[00:34:52] Caller 4:  
-We don't know for certain why this man committed suicide.
+That will never be known. Basically, the person after one of the other patients, and these are intelligent men, and they master the algorithm so quickly, and they want to experience it time and time again after their first experience. And so, we don't know for certain why this man committed suicide.
 
 It may have been because he believed that we have stumbled upon. And I got the impression from that psychologist you had on that this was something that he kind of just stumbled upon.
 
@@ -819,7 +815,6 @@ Long life in front of them; it would be a big payoff.
 [01:10:52] Tess Gerritsen:  
 That's right. And these two disasters have been on liftoff and on landing. But then we don't think about what it's like to actually die in space, which we haven't really had happen yet, which would which could have happened aboard Mir. And there, there's another set of nightmares that you know you can come up with when people think about dying in the vacuum of space. What they don't really think about is that it's very much like dying of the bends. There are a lot of analogies between space and deep sea diving.
 
-[01:11:21] Tess Gerritsen:  
 In space, you're enclosed in a well. I like to. I think of it as a tomb, almost, surrounded by an environment of a drastically different pressure. And if there's a breach in the spacecraft, air will start to rush out of that breach, and then the air pressure inside starts to drop. You experience what a deep sea diver feels when he surfaces too quickly. At the very beginning, you'll have a little pop in your ears because things will be changing inside your eardrum. And then, as the air keeps leaking out, your chest will start to hurt because what's happening is that nitrogen bubbles are forming in all parts of your body, including the brain and the spinal cord-that's the bends. And if it keeps on leaking out, there's this little thing in physics called Boyle's law, which describes the relationship between pressure and volume of gas. As the pressure falls, the gas in your body starts to expand, and it distends your body cavities. It ruptures your lungs. Your lungs really explode.
 
 [01:12:20] Art Bell:  
@@ -954,7 +949,6 @@ Fascinating. That's history. I've never heard. That's absolutely fascinating.
 [01:19:16] Tess Gerritsen:  
 Well, those are things you're not going to hear because they're a little embarrassing. But you know, they are human nature. It's exactly what you'd expect. The other thing you don't hear about is how they don't get along sometimes. There was one astronaut, and I won't mention his name, who did not get along with the two cosmonauts in Mir.
 
-[01:19:33] Tess Gerritsen:  
 They did not speak to each other for weeks. They were living in a very confined area, and the cosmonauts disliked the American. The American disliked the two cosmonauts, and it was terrible.
 
 [01:19:45] Art Bell:  
@@ -1233,7 +1227,6 @@ No, no. There have been some instances that are truly amazing that I could tell 
 [01:38:08] Tess Gerritsen:  
 And you know, as a skeptic, I'm. Remember The X-Files Mulder and Scully. I'm afraid I'm the Scully.
 
-[01:38:16] Tess Gerritsen:  
 I'm the one who's going to be shooting it down every step of the way.
 
 [01:38:20] Art Bell:  
@@ -1449,7 +1442,6 @@ Oh, gee.
 [01:51:30] Tess Gerritsen:  
 I believe. Well, you know, you've cut off the head, but the brain is still functioning for at least a few seconds. You're probably aware that your head is falling into the basket. Your vestibular system is still working in your ears, so you will be feeling the motion of rolling forward. And I mean, it was known that Mary Queen of Scots, after her head was cut off, yes, her lips did move for a while afterwards.
 
-[01:51:57] Tess Gerritsen:  
 It's a pretty gruesome thought, isn't it?
 
 [01:51:59] Art Bell:  
@@ -1975,10 +1967,7 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It it's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that
-
-[02:21:42] Tess Gerritsen:  
-Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, " What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
+They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It it's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, " What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
 
 [02:22:11] Art Bell:  
 Ah, oh, very controversial one indeed. And I'd not ventured quite that far until this moment. Wildcard line, you're on the air with Doctor Gerritsen. Hello.

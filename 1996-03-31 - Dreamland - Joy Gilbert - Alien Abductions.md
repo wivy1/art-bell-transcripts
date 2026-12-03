@@ -58,7 +58,6 @@ All right. Well, when my when my dentist tells me she's going to perform a physi
 [00:03:40] Joy Gilbert:  
 No, it's not actually.
 
-[00:03:42] Joy Gilbert:  
 In the beginning, it was at first when I first realized that this had been happening to me my whole life, and I started remembering these incidents about having a needle put into my eye, implants put into my body.
 
 [00:03:55] Art Bell:  
@@ -154,7 +153,6 @@ Uh huh.
 [00:07:11] Art Bell:  
 And I'm just wondering what what you discern.
 
-[00:07:14] Art Bell:  
 What value is it? Yes, what do you discern from it?
 
 [00:07:16] Joy Gilbert:  
@@ -174,8 +172,7 @@ It came to me only when they said it's time to remember.
 
 I remembered the experiences. I remembered the light. I remembered the beings. I remembered, but I had no idea that I had a relationship with these kinds of entities that came in ships, particularly ships that looked like they came right out of a 1950s science fiction film.
 
-[00:09:13] Joy Gilbert:  
-So I, you know, you know, I mean, I was not pleased at all the first time I saw the ship. Now you have to understand, even though I did do art, I did do a lot of work in what you might consider spiritual. My my reasons for going to India and my reasons for studying with the region the Tibetan lamas was only to integrate the things that were happening to me on a precognitive level. It wasn't like I thought I was going to be a Tibetan Buddhist or thought I was going to be a Hindu. It was merely a way to integrate and all in those cultures, the kinds of experiences I was having as a child and in my early adulthood were considered normal. Now, experiences where in our Western society, the kinds of experiences I was having were not acceptable. They they were schizophrenic, if you will. And so I I came back after studying with these people and and went to school and got my degrees and was very successful in the world. Have a beautiful daughter, is just about ready to graduate from college, and have a wonderful husband and became a successful citizen. Nobody knew I'd I'd been to India. Nobody knew I did that stuff. That was that was mine. It was personal. It had nothing to do with anybody else.
+So I, you know, you know, I mean, I was not pleased at all the first time I saw the ship. Now you have to understand, even though I did do art, I did do a lot of work in what you might consider spiritual. My my reasons for going to India and my reasons for studying with the region the Tibetan lamas was only to integrate the things that were happening to me on a precognitive level. It wasn't like I thought I was going to be a Tibetan Buddhist or thought I was going to be a Hindu. It was merely a way to integrate and all in those cultures, the kinds of experiences I was having as a child and in my early adulthood were considered normal. Now, experiences where in our Western society, the kinds of experiences I was having were not acceptable. They they were schizophrenic, if you will. And so I I came back after studying with these people and and went to school and got my degrees and was very successful in the world. Have a beautiful daughter, is just about ready to graduate from college, and have a wonderful husband and became a successful citizen. Nobody knew I'd been to India. Nobody knew I did that stuff. That was that was mine. It was personal. It had nothing to do with anybody else.
 
 [00:10:37] Art Bell:  
 Well, I'm you know I'm sure I'm like everybody else. Yeah. I'm listening to you carefully, and it's just like when you meet somebody. You you're very articulate, and you're very you sound very normal to me. And I'm listening for any tinges of schizophrenic vibration, and I'm not getting that. You sound very very normal. Now you're not saying very normal things, but you sound very normal.
@@ -274,7 +271,7 @@ Yeah. Our like cars, and a car has the ability to take you somewhere.
 Yes.
 
 [00:15:56] Joy Gilbert:  
-Without a car, you don't always get to New York, or you can't get to the store. But when you're you're in a body, when your physical form, when you're in a physical form, you have an opportunity to have experiences that you cannot have when you're when you're not in form. And but that body, like like I believe my perception is, is my body has been manipulated by them in order to have and to experience frequencies of energy that I experience now, such as a radio. It's like when they they took they took an implant out of me.
+Without a car, you don't always get to New York, or you can't get to the store. But when you're in a body, when your physical form, when you're in a physical form, you have an opportunity to have experiences that you cannot have when you're when you're not in form. And but that body, like like I believe my perception is, is my body has been manipulated by them in order to have and to experience frequencies of energy that I experience now, such as a radio. It's like when they they took they took an implant out of me.
 
 [00:16:34] Art Bell:  
 All right, Joy, hold it right there.
@@ -485,7 +482,6 @@ There's about an hour and a half of this show left, so stay right there, Joy, an
 [00:32:44] Art Bell:  
 All right, back now to Joy Gilbert in Oregon. Joy, I've had a whole spectrum of people on this program who have dealt with abductions, from John Mack to some of the best in the biz, and Budd Hopkins, and I've asked people like that, but particularly, if you had an encounter or you had a choice to have an encounter, would you embrace it or would you run like hell? And most of the big researchers, Joy, say run like hell.
 
-[00:33:20] Art Bell:  
 I take it that is not, would not be your advice.
 
 [00:33:23] Joy Gilbert:  
@@ -573,7 +569,7 @@ Yes. That's right. That's a very difficult concept for people. I remember this p
 People these days are looking at people who work with abused children, who others would consider like abductees, and they're saying what's happening is memories, false memories, are being injected into these children's psyche.
 
 [00:37:11] Joy Gilbert:  
-With the, I see what you're saying. Yeah, they're they're saying that these children are not really experiencing...
+With the, I see what you're saying. Yeah, they're saying that these children are not really experiencing...
 
 [00:37:18] Art Bell:  
 Like like some charge abductees are not experiencing it.
@@ -1029,7 +1025,7 @@ Absolutely, absolutely.
 And do you think there may have been technological civilizations if we're able to reach Mars?
 
 [00:58:27] Joy Gilbert:  
-Oh, absolutely.Absolutely.
+Oh, absolutely. Absolutely.
 
 [00:58:30] Art Bell:  
 You you you don't even hesitate.
@@ -1366,7 +1362,7 @@ More time.
 J. That's Joy Gilbert, P. O. Box four zero seven zero seven eight eight Eugene Oregon nine seven four zero four.
 
 [01:15:05] Art Bell:  
-Well, I can see how you would be a big attraction in a lot of these seminars and so forth, because you're so up about the whole thing. You're you're very different than a lot of people that I've had on about it. When you when you go to these things and you encounter others who tell and believe many negative things about them, whoever we think they are, how do you deal with that?
+Well, I can see how you would be a big attraction in a lot of these seminars and so forth, because you're so up about the whole thing. You're very different than a lot of people that I've had on about it. When you when you go to these things and you encounter others who tell and believe many negative things about them, whoever we think they are, how do you deal with that?
 
 [01:15:33] Joy Gilbert:  
 I don't try to dissuade somebody from their own experience, but I allow them to express it and show them through who I am that there is something beyond the terror, there is something beyond the fear, and that they can navigate into knowledge and understanding. pass through the gate into knowledge and understanding. That they don't have to hang out there in the terror, which is something that a lot of professionals and a lot of people in the field seem to be perpetuating.
@@ -1439,22 +1435,12 @@ The examination room is typical of what most abductees experience, Art, and that
 Joy, if you believe this has happened or occurred to most of us, why why is only some that are told to remember?
 
 [01:25:02] Joy Gilbert:  
-It's a matter of awareness and timing. In creation, there is incredible balance, and so when you know when you sustain these levels of frequencies of light and understanding within your physical form, it requires a balance in creation. In other words, you know everything is completely aligned all the time. So when one person remembers, one person, the kernel of is popped, if you will, literally. I mean, it feels like popcorn when it really does. You feel like you've been popped. Your whole consciousness kind of literally fuses into creation. You feel no longer individual, Art. You feel as if you are one and not separate from anything, including ants, cockroaches, wood, steel. You just feel the particles that are you merging into all things all the time. You're never not aware of that. It just never goes away. And so
-
-[01:26:07] Joy Gilbert:  
-When when each of us, when it's time, each of us will have that experience, like being born and dying. It's thing. Each of us has a season for that. Birth and death. It's
-
-[01:26:20] Joy Gilbert:  
-Creation. It's the natural flow of life.
+It's a matter of awareness and timing. In creation, there is incredible balance, and so when you know when you sustain these levels of frequencies of light and understanding within your physical form, it requires a balance in creation. In other words, you know everything is completely aligned all the time. So when one person remembers, one person, the kernel of is popped, if you will, literally. I mean, it feels like popcorn when it really does. You feel like you've been popped. Your whole consciousness kind of literally fuses into creation. You feel no longer individual, Art. You feel as if you are one and not separate from anything, including ants, cockroaches, wood, steel. You just feel the particles that are you merging into all things all the time. You're never not aware of that. It just never goes away. And so when when each of us, when it's time, each of us will have that experience, like being born and dying. It's thing. Each of us has a season for that. Birth and death. It's Creation. It's the natural flow of life.
 
 [01:26:23] Art Bell:  
 Well, that part I'm sure of.
 
-[01:26:25] Art Bell:  
-Joy,
-
-[01:26:26] Art Bell:  
-We may have time for one quick question. That's about it. East of the Rockies, you're on the air with Joy Gilbert. Where are you, please?
+Joy, we may have time for one quick question. That's about it. East of the Rockies, you're on the air with Joy Gilbert. Where are you, please?
 
 [01:26:32] Caller 10 (David):  
 Hi, this is David from Bucie, Iowa.

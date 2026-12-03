@@ -41,7 +41,10 @@ There are, according to Random House Unabridged, metamorphosis, to undergo or be
 
 And then this from Sean in Yucca Valley. Art, Bob Dole's twitchy television persona, which I have long observed on the Sunday morning political programs, has always been a strong argument for switching to decaffeinated coffee. His impressive intellect, political expertise, however, never were in doubt. Who is this impostor we now see on our televisions, with his strained, painfully fake smile, who seems so sadly unsure of himself, so tired, so awkward, so prone to verbal misfires, so horribly and unacceptably ancient. Dole's fire seems fizzled; his sparkle spent. Ha! I believe what we are witnessing, Art, is a strong, decent, and formerly effective man who's begun to lose his faculties at a very embarrassing and inopportune moment in his life. The Bob Dole of ten or even five years ago would be giving Clinton a run for his money. This flaccid, forced sunset years Bob Dole, in his descendancy, is a shadow of his former self and likely to get progressively worse. Put the honorable old political warhorse out to pasture, and out of our lives and his misery, or there'll be a lot more iron poor blood spilled during the remainder of the campaign. Holy mackerel! What a fax! Ha ha ha! Jeez, I'm not sure that Bob is that far gone. He is not what he was, and frankly, I like Bob Dole in his meaner days. The Bob Dole who would say something like, " Quit lying about my campaign." You remember that? The old the old war horse, indeed. And at least there'd be a fight. There'd be a little fight in the guy. I don't know. He has not got it together. The fax is correct about that. 
 
-So I'm down on politics, and after watching the hearings yesterday, even more so. And oh, there was somebody who said they did ask Craig Livingstone who hired him, and he couldn't remember. I didn't see that. Maybe it's the part I missed when CNN kept kept cutting away. I don't know why in the hell I didn't go to C-SPAN. I sat there getting more and more angry by the minute. Every time CNN would cut away, which they mostly did, so I probably missed that. But I did see a range of other people all trying to answer who had hired him with long pages and paragraphs, and I began to get sympathy with the chairman. A simple yes or no will do. Do you know who hired him? Nobody was willing to give a yes or a no. It made me crazy the whole day. Did.First time caller line, you're on the air. Hi.
+So I'm down on politics, and after watching the hearings yesterday, even more so. And oh, there was somebody who said they did ask Craig Livingstone who hired him, and he couldn't remember. I didn't see that. Maybe it's the part I missed when CNN kept kept cutting away. I don't know why in the hell I didn't go to C-SPAN. I sat there getting more and more angry by the minute. Every time CNN would cut away, which they mostly did, so I probably missed that. But I did see a range of other people all trying to answer who had hired him with long pages and paragraphs, and I began to get sympathy with the chairman. A simple yes or no will do. Do you know who hired him? Nobody was willing to give a yes or a no. It made me crazy the whole day. Did.
+
+[00:24:15] Art Bell:  
+First time caller line, you're on the air. Hi.
 
 [00:24:18] Caller 1 (Mark):  
 Hi, this is Mark, Marysville, Washington.
@@ -175,7 +178,6 @@ Yes, I'm calling to comment.
 [00:27:51] Art Bell:  
 Well, that's a good reason to be calling a talk show, all right.
 
-[00:27:55] Art Bell:  
 Where are you?
 
 [00:27:57] Caller 3 (American Observer):  
@@ -446,7 +448,7 @@ Right.
 I just I don't like the whole structure being based on blame, and I I just I again I wish I've been a Democrat all my life. I wish that Bill Clinton had has had behaved differently on many instances. I think he sat the fence, sat on the fence with the the gay issue in the military, he had an opportunity. You know, he he fired a a surgeon general because they talked. She talked about masturbation. You know, I just cannot believe that either. And this file thing, you know, I have problems with that as well. I just I I I can't align myself with the Republican platform right now. Based mostly on the fact that I I think that there's too many people within the Republican Party that are leaning away from the separation of church and state.
 
 [00:38:03] Art Bell:  
-So what you're you're really complaining about is Bill Clinton doesn't have the strength of his own supposed convictions.
+So what you're really complaining about is Bill Clinton doesn't have the strength of his own supposed convictions.
 
 [00:38:11] Caller 7 (Jeff):  
 Right. Absolutely.
@@ -537,7 +539,6 @@ Hey, I thought I'd bring you some refreshing news to, oh, your your politics.
 [00:49:25] Art Bell:  
 All right.
 
-[00:49:26] Art Bell:  
 Turn your radio off.
 
 [00:49:28] Caller 9:  
@@ -717,7 +718,6 @@ See, nobody. As long as I was watching, I couldn't discern that anybody admitted
 [00:57:58] Caller 11 (Jack):  
 Well, like I said, he did. He was accepted as a volunteer, and of course, you're going to say, " Mr. Foster's dead," but Vince Foster he recommended his hiring, the hiring of Mr. Livingstone, while FBI check was being done on him was when William Kennedy was hired, and at first, Mr. Kennedy said that he had hired him.
 
-[00:58:22] Caller 11 (Jack):  
 So, to me, it's more or less he was recommended for it. Check was done, and then he was in the job. As far as those Secret Service, the their list, according to the woman, Lisa. Oh, what was her name? It doesn't matter. Wetzl,
 
 [00:58:42] Unknown Speaker 2:  
@@ -907,7 +907,6 @@ Ah, okay, that's different.
 [01:09:50] Caller 15:  
 But the landlord was not in complicity in any way or making any profit off of it, as far as they could prove or anything else. And they bulldozed those homes that that had been rented to people who were dealing drugs out of.
 
-[01:10:04] Caller 15:  
 And they made a big deal out of it. However, they got into a little bit of a jam over it. And
 
 [01:10:11] Art Bell:  
@@ -981,7 +980,7 @@ All right, sir. Let me hold it a minute. Hold it, hold it, hold it. Let's let's 
 Yeah.
 
 [01:15:59] Art Bell:  
-sixty-eight percent of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right? That's
+Sixty-eight percent of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right? That's
 
 [01:16:13] Caller 16 (Don):  
 Right.
@@ -1329,7 +1328,13 @@ Interesting. That would be interesting. Yes.
 Thank you, Art.
 
 [01:40:33] Art Bell:  
-All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I I I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can't I get this tape out and not back in again? There. All right. First time caller line. You're on the air. Hi, Art Bell. That's me.
+All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I I I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can't I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
+
+[01:41:08] Caller 22 (Joe):  
+Hi, Art Bell.
+
+[01:41:09] Art Bell:  
+That's me.
 
 [01:41:10] Caller 22 (Joe):  
 All right, Art. This is Joe, the Hollywood Conservative.
@@ -1446,7 +1451,7 @@ I had to bleep that.
 Oh okay.
 
 [01:46:14] Art Bell:  
-We're we're starting to tell them things we should not tell.
+We're starting to tell them things we should not tell.
 
 [01:46:17] Caller 22 (Joe):  
 All right, I'm sorry.
@@ -1944,7 +1949,7 @@ I agree. But man-love boy association, give me a break. We're talking about chil
 But if you're going to castigate doctor-assisted suicide, one issue like
 
 [02:19:39] Art Bell:  
-that-I just picked it as an example we could talk about. You know, I said I-it's a
+That-I just picked it as an example we could talk about. You know, I said I-it's a
 
 [02:19:43] Caller 30:  
 Good example. You're right.
@@ -1998,7 +2003,6 @@ Okay, let me turn it off. My name is Rex, and I'm from San Diego, California.
 [02:22:16] Art Bell:  
 Hi, Rex.
 
-[02:22:17] Art Bell:  
 Glad to have you.
 
 [02:22:18] Caller 31 (Rex):  

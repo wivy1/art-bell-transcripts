@@ -208,7 +208,6 @@ Yes.
 [00:29:15] Caller 4 (Sean):  
 And I thought about that because for whatever reason, I'm thinking about what's called Fermi's paradox a lot, which is where are all the aliens?
 
-[00:29:23] Caller 4 (Sean):  
 Or if you sort of think, gee, see the UFOs, there they are. Why are they being so secretive about it? Well, if you think if mass consciousness possibly has this power, maybe that's why the aliens aren't showing up because nothing would focus the attention of the world.
 
 [00:29:43] Art Bell:  
@@ -317,7 +316,7 @@ Oh my goodness.
 And if that if that doesn't you know at the end with New York and the snow and the ice, save as many as you can. If that doesn't stand your hair up, nothing will.
 
 [00:34:59] Caller 6 (Paul):  
-Oh, absolutely. And another thing, I saw a picture of your cat. He is so cute. I've I've got a Maine Coon myself.
+Oh, absolutely. And another thing, I saw a picture of your cat. He is so cute. I've got a Maine Coon myself.
 
 [00:35:06] Art Bell:  
 Yeah, yeah. Oh, you do.
@@ -350,7 +349,7 @@ He looks at himself in the mirror, and you can see him doing it. You can see him
 Yeah, my goodness, they're wonderful creatures, though.
 
 [00:36:04] Art Bell:  
-They're they're incredible. Thank you. Have a good night.
+They're incredible. Thank you. Have a good night.
 
 [00:36:06] Caller 6 (Paul):  
 Right, take care.
@@ -443,7 +442,7 @@ You haven't had her on in several years.
 Oh, that's true.
 
 [00:39:00] Caller 7:  
-I've I've found her books extremely intriguing.
+I've found her books extremely intriguing.
 
 [00:39:03] Art Bell:  
 Oh, I'd be willing to have her back. All right.
@@ -682,7 +681,6 @@ Now, having said that, NASA funding was cut before it could complete its experim
 [00:57:57] Art Bell:  
 Have you? Have you? Have you taken any?
 
-[00:58:02] Art Bell:  
 Have you taken any heat from your colleagues for even writing about this?
 
 [00:58:07] Nick Cook:  
@@ -700,7 +698,6 @@ Nick, when we when we when we do unfold this zero-point thing a little further, 
 [00:59:15] Nick Cook:  
 Yeah, I think there is very good evidence to show that what Tesla was doing a hundred odd years ago will be verified by the physics of the zero-point energy field. I have absolutely no doubt about that.
 
-[00:59:28] Nick Cook:  
 And it's curious that we are now a hundred years later, beginning to catch up on some of those early pioneers. It was as if for a hundred years that science was completely forgotten.
 
 [00:59:42] Art Bell:  
@@ -752,7 +749,7 @@ Talk with Art Bell, call the Wildcard Line at area code seven seven five seven t
 Hey, you know that's the way it happens in science. They're looking for one thing, and then boom, the happening. If something else entirely happens, and they've just made a discovery. My guest is Nick Cook, who's been the aviation editor and aerospace consultant of the world-renowned trade publication Jane's Defence Weekly. That long in that job, and this man certainly knows what he's talking about. We'll get right back to him. Incidentally, for what it's worth, I'm an avid reader, and there's a really good book I'm reading right now about a weapon in space-a really bad weapon in space. The author is Tom Grace, and it's a book out on the stands right now called "Bird of Prey." Bird of Prey, and if you're a person who likes science fiction based on probable science fact, then you're going to love this thing. So if you see it on the bookshelves, Bird of Prey, I'm reading that now. It's really good about a weapon in space. Back to Nick Cook, Nick. So, I mean, where in the, in you know, in in the world of, would you put our need for zero point or you know something to replace what we've got now? How how critically, dramatically important is it?
 
 [01:08:06] Nick Cook:  
-Well, of course, I mean there are various predictions about how much fossil fuel energy we have left. You know, I've read estimates that you know we're going to start running out of oil in 50 years, but maybe that might might extend out to 250 years. I think the essential point is, is that we are now becoming much more aware of the need to dispense with the fossil fuel economy, certainly from an environmental standpoint. And what is interesting is that, to my mind, there have been various people who step forward saying that they have developed zero-point energy devices. I've I've been speaking to a number of them over the past few years, and I am satisfied that there are people who are extracting energy from the vacuum. Now, these the levels of energy at the moment that people are getting out using these pieces of technology are small to negligible, but the fact is they are they are managing to extract energy from the zero-point field, and in time I have no doubt that increasingly usable amounts of energy will be extracted by these pieces of technology and put to use. I mean, one can imagine we haven't really spoken about what zero-point energy is yet, and perhaps we ought to do that.
+Well, of course, I mean there are various predictions about how much fossil fuel energy we have left. You know, I've read estimates that you know we're going to start running out of oil in 50 years, but maybe that might might extend out to 250 years. I think the essential point is, is that we are now becoming much more aware of the need to dispense with the fossil fuel economy, certainly from an environmental standpoint. And what is interesting is that, to my mind, there have been various people who step forward saying that they have developed zero-point energy devices. I've been speaking to a number of them over the past few years, and I am satisfied that there are people who are extracting energy from the vacuum. Now, these the levels of energy at the moment that people are getting out using these pieces of technology are small to negligible, but the fact is they are they are managing to extract energy from the zero-point field, and in time I have no doubt that increasingly usable amounts of energy will be extracted by these pieces of technology and put to use. I mean, one can imagine we haven't really spoken about what zero-point energy is yet, and perhaps we ought to do that.
 
 [01:09:22] Art Bell:  
 And it's related to gravity. And we won one second. There's one other thing I want to ask you about. There was a scientist. I read the story last night in Great Britain. There's big row about it and and big headlines. He was speaking up about this past summer in France, and you know the trouble they had with the weather in Europe, and he was making a statement, perhaps critical of the Bush administration, perhaps critical of the world, and talking about environmental disaster at a level that exceeds the danger presented currently by terrorism. This environmental disaster that he thinks was man's hand, and I guess the government at Downing told him to shut his mouth.
@@ -844,7 +841,6 @@ And that that by the way is not an argument without merit. I'm not sure that a d
 [01:22:36] Nick Cook:  
 Absolutely, and I think this debate could take place on many levels. There is, first of all, it's the impact that it would have on a domestic economy, an economy based on a fossil, the fossil fuel economy. That is certainly part of the debate. There is also the proliferation debate. Do you want these devices to get out into parts of the world where, ultimately and eventually, they may have some kind of weapons potential?
 
-[01:23:01] Nick Cook:  
 I mean, we're glimpsing that now, but in future there could be some scalable engineering element to this, which could result in some weapon of formidable power.
 
 [01:23:10] Art Bell:  
@@ -941,10 +937,7 @@ Yeah, and and this is the dilemma, of course. But if you are a military man and 
 We seem to be, yes. So then the black world must be keeping a really close eye on the white world, and occasionally hither or yon, or maybe the guy that you've had investigated, or I mean, somebody pops up, and I'm sure the, you know, the the lid threatens to come off the top.
 
 [01:43:12] Nick Cook:  
-Yeah, I'm sure every now and again somebody does pop out of the woodwork and say, look, you know, I've developed this device or that device, and maybe there are occasions when he can be bought off or he can be put back in the box in some way. but
-
-[01:43:31] Nick Cook:  
-The problem is now with the Internet is that this information is now widespread, and I think there is a kind of recognition that you can only keep the lid on this particular box for so long because the sheer weight of evidence showing that this is now, you know, there is real and emerging science in this means that the lid just cannot be kept on that box. The Internet and the discussion of this technology that the Internet has allowed means that it's coming out. It's coming out into the open, and there's really very little that people can do to stop that.
+Yeah, I'm sure every now and again somebody does pop out of the woodwork and say, look, you know, I've developed this device or that device, and maybe there are occasions when he can be bought off or he can be put back in the box in some way. but the problem is now with the Internet is that this information is now widespread, and I think there is a kind of recognition that you can only keep the lid on this particular box for so long because the sheer weight of evidence showing that this is now, you know, there is real and emerging science in this means that the lid just cannot be kept on that box. The Internet and the discussion of this technology that the Internet has allowed means that it's coming out. It's coming out into the open, and there's really very little that people can do to stop that.
 
 [01:44:05] Art Bell:  
 How's this affecting you at work? I mean, since you wrote Hunt for Zero Point, I'm sure that you probably have become known as the zero-point guy of Jane's, to some degree, and you know because you follow it, it is kind of an edgy thing. And how's that affected your career?

@@ -76,7 +76,6 @@ Oh yes, it was. In other words, I I believe in the. Let us educate the audience.
 [00:06:35] Richard C. Hoagland:  
 Yeah, even though it was Jesus himself who said, " In my father's house are many mansions." I mean, many can play this game of calling people names. That's that's neither here nor there. Here is my point. Free from the beginning, even before we found Brookings, thought that if we if we really were looking at ruins out there, it would be very non-threatening to everybody for the following reasons. One is they're dead and gone. The stuff we're looking at is millions, if not hundreds of millions of years old. It is ancient and it is abandoned. There's nobody home. So that's the first point. The next point is we found it. We meaning the human species. It was a proactive act on our part as part of you know the kind of extrapolating of the Western frontier to space as part of the great you know Kennedy New Frontier. We sent these spacecraft, unmanned, and if Apollo is correct, now manned, out there. And boys and girls, we found this ourselves.
 
-[00:07:39] Richard C. Hoagland:  
 So it's very proactive. We're in the driver's seat. We can control. Remember the old outer limits.
 
 [00:07:45] Art Bell:  
@@ -255,7 +254,7 @@ No.
 No, they're not. Do craters have walls, ramparts? Do they have lineations? They have crenellations on them to go back and forth, back and forth, back and forth at right angles, like stair steps.
 
 [00:29:34] Richard C. Hoagland:  
-Well, the craters have sides, right? Well, they're they're round explosion holes. Yes, of course. They're caused by the impact of hypervelocity objects moving at several miles per second,
+Well, the craters have sides, right? Well, they're round explosion holes. Yes, of course. They're caused by the impact of hypervelocity objects moving at several miles per second,
 
 [00:29:46] Art Bell:  
 Or I
@@ -267,7 +266,7 @@ Would strike the surface and then explode.
 Yeah, or if something came in at something of an angle, you could get something that would be sort of a smooshed out area, as opposed to a perfect hole, which would mean a direct impact, right?
 
 [00:29:58] Richard C. Hoagland:  
-Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're we're not talking about bullets into you know furniture or or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by by desert sand.
+Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by by desert sand.
 
 [00:31:16] Art Bell:  
 All right, let me tell you what a lot of people say, Richard, because this is important. They look at your photographs and or NASA's photographs, enhanced by you, and they say, " But look, this is all pixel stuff. We're down so far into the pixel range and magnified so much that you could-it's almost like a giant space Rorschach test-and you could see anything in this.”
@@ -287,7 +286,6 @@ No, well, it's up for explanation though, because a lot of people are frankly no
 [00:32:06] Richard C. Hoagland:  
 Now that's a different a different tale because you're right. A lot of people don't know what they're seeing. The reason a lot of people don't know what they're seeing is because a lot of people don't know what they're seeing about everything. We have bequeathed our birthright, our our destiny, to experts in most areas of human activities. We do not make our own decisions. We wait for someone to tell us what reality is. One of the interesting process problems of this investigation has been we're laying information out before people who do not have even a modicum of expertise to know how to look at pictures and make decisions. They have to go through a learning experience.
 
-[00:32:47] Richard C. Hoagland:  
 And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we we have the gallery opening here in New York and the photographs are still up is that I wanted to show two photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
 
 [00:33:15] Art Bell:  
@@ -320,7 +318,6 @@ But the objects we're talking about, twenty miles or more above the surface of t
 [00:34:47] Richard C. Hoagland:  
 No, there's no way.
 
-[00:34:49] Richard C. Hoagland:  
 Simple answer is no.
 
 [00:34:50] Art Bell:  
@@ -430,7 +427,6 @@ Yes, sir.
 [00:45:41] Richard C. Hoagland:  
 Well, I mean, there's a whole variety of ways. We're looking at at a different planet. You know, we're looking at the possibility of a totally incomprehensible natural process that can throw things up twenty miles. We're looking at very ancient photographs. Maybe there has been, you know, emulsion creep in those years. I mean, there are lots of little picky ways that we might be wrong. But the same as Carl said, it's a very low probability that he thinks he's wrong. I happen to think there's a very low probability that we are wrong.
 
-[00:46:14] Richard C. Hoagland:  
 But the acid test is not our opinions. It's going back and checking what's really there now.
 
 [00:46:20] Art Bell:  
@@ -484,7 +480,6 @@ Wait a minute. Why wait a minute? Why are they classified?
 [00:47:33] Richard C. Hoagland:  
 Exactly. Good question. Ask Bill Clinton. Don't ask me. Why do we send a military mission to the moon? Why do the SDI people, the Strategic Defense Initiative people, the Star Wars people, now called Ballistic Missile Defense Organization ( BMDO), why did they suddenly two years ago or three years ago now, at about the same time that we were beginning to look at the moon seriously, why did they suddenly craft onto the Clementine mission, which was an unmanned deep space throw a projectile at at a at an asteroid kind of mission.
 
-[00:48:06] Richard C. Hoagland:  
 Why did they craft on the beginning of that mission a lunar probe? Why did they decide suddenly to stick this thing into orbit about the moon, take two million pictures, and then leave from the moon and go off to the asteroid? In other words, the moon the lunar part was an add on. It was an ad hoc, sudden change, an enhancement of the previously defined deep space mission called Clementine.
 
 [00:48:30] Art Bell:  
@@ -632,7 +627,7 @@ On my birthday, it is up. I got a call before we went on the air from Keith Rowl
 Yes,
 
 [00:53:39] Richard C. Hoagland:  
-And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost many courses of how to look at pictures. We're we're gonna we're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he he he got it, he saw it.
+And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost many courses of how to look at pictures. We're gonna we're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he he he got it, he saw it.
 
 [00:54:13] Art Bell:  
 Yes.
@@ -687,7 +682,6 @@ What new photographs will you have on the website, and when will you have them t
 [00:56:08] Richard C. Hoagland:  
 Well, we'll start putting them on tomorrow. They asked me tonight if I wanted to do it, and frankly, tonight was my birthday, and I took the evening off.
 
-[00:56:15] Richard C. Hoagland:  
 I had to get ready to do this show.
 
 [00:56:17] Art Bell:  
@@ -940,7 +934,7 @@ Well, let me let me give you an example of an invisible reality which can be mad
 You are modulating them at this very moment.
 
 [01:10:57] Richard C. Hoagland:  
-But by speaking, I and you are modulating them. We call it radio. Yes. There's an even more complex version of this invisible, unseen reality, which, if you build the right kind of box and put the right kind of stuff in it and put the right kind of glass screen with phosphor on it, it turns into television. There's another version of this reality, which if I you know do the right things, it turns into a computer. In other words, we're we're looking at a technology that can make the invisible visible.
+But by speaking, I and you are modulating them. We call it radio. Yes. There's an even more complex version of this invisible, unseen reality, which, if you build the right kind of box and put the right kind of stuff in it and put the right kind of glass screen with phosphor on it, it turns into television. There's another version of this reality, which if I you know do the right things, it turns into a computer. In other words, we're looking at a technology that can make the invisible visible.
 
 [01:11:27] Art Bell:  
 Yes.
@@ -1160,7 +1154,6 @@ And I could be right.
 [01:25:56] Art Bell:  
 I know, but this is all following a set of events.
 
-[01:26:00] Art Bell:  
 Let's assume that what you're saying is correct.
 
 [01:26:03] Richard C. Hoagland:  
@@ -1169,7 +1162,6 @@ No, all I'm giving you is the time.
 [01:26:05] Art Bell:  
 No, no, for the sake of what I'm about to say, assume that all the structures are there as you suggest.
 
-[01:26:10] Art Bell:  
 Surely the government cannot allow a private mission to go back to the moon and find all of this.
 
 [01:26:16] Richard C. Hoagland:  
@@ -1334,7 +1326,6 @@ Or knows the curve. My point is, all of these apparently uncorrelated, unrelated
 [01:31:47] Art Bell:  
 All right. Well, that that brings me back to my question. What does it mean?
 
-[01:31:50] Art Bell:  
 Now, where does the curve go?
 
 [01:31:51] Richard C. Hoagland:  
@@ -1649,10 +1640,7 @@ So is there argument that it was this venting that was causing the challenge?
 That's what the conventional NASA explanation was that there was venting, but here's the problem. the spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
 
 [01:49:03] Art Bell:  
-Yeah, I would say
-
-[01:49:04] Art Bell:  
-That that would be quite a supposition that there would be anything left at all to be
+Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
 
 [01:49:09] Unknown Speaker 5:  
 Right.
@@ -2103,7 +2091,6 @@ Exactly. How do you keep going? And and are there moments when you get discourag
 [02:19:01] Richard C. Hoagland:  
 Well, you know, this is a very important question because an awful lot of people. How do I do this gently? We we depend so much for our day to day existence, for for the reaffirmation of people around us, and a lot of times I think we pay too much attention to a lot of people that we should not pay that much attention to.
 
-[02:19:29] Richard C. Hoagland:  
 The people that we should be wanting approbation from, that we should be wanting respect and concern and and support, should be the people who care about us, people we love, people we respect highly for substantive contributions, people who are worthy of respect, not just a name, a celebrity, somebody who makes a lot of money, but someone who has who has done something of value, has given something of service, is worthy of of being respected. And too many times, particularly in this culture, we listen to what celebrities say, we listen to what people who are in the news say, we listen to what people who are politically Appointed or who we have elected, say, and we don't listen to ourselves, our own experience, particularly if we've done it the hard way, if we have come from the ground up, if we have, if we have unique experiences that almost cannot be shared, because they're not democratizable. They fall in the realm of an extraordinary personal set of of experiences and and you know fascinations or or preoccupations. Those things you have to be you have to keep your own counsel. You have to stand on your own, even when you're ridiculed. Now, as a scientist, what I can say, because I haven't experienced the structures on the moon, I have not experienced the structures on Mars. What I've experienced in my education and in my my work and my profession is a process whereby when I see this data, when I see these pictures, I know that what I'm seeing does not accord with what the conventional experts are telling me should be in these pictures. My database says that if they're right, then the physics I was taught is wrong, and the physics is right because I can test it myself. I don't have to depend on their word. So that means there's some flaw in the experts' opinion versus my opinion and the opinion of others I've reached out to, colleagues, professional, you know, compatriots, you know, well wishers, supporters, fellow journeyers on this on this extraordinary adventure that we're all engaged in, and so what keeps me going through the long dark nights when it can get kind of hot and heavy is the knowledge that the truth that we're working with is a truth that we have won through bitter personal experience and hands on process. It's not been told to us. It's not been revealed to us. It's something we have earned by doing it ourselves.
 
 [02:22:20] Art Bell:  
@@ -2115,7 +2102,7 @@ That's why the big trucks have a sign that says " Don't tailgate."
 [02:22:49] Art Bell:  
 Yeah, that's exactly right. East of the Rockies, you're on the air with Richard C. Hoagland.
 
-[02:22:55] Unknown Speaker 7:  
+[02:22:55] Caller 5:  
 Hello.
 
 [02:22:55] Caller 5:  
@@ -2161,10 +2148,7 @@ Go
 Ahead,
 
 [02:25:00] Caller 5:  
-Go ahead. Yes,
-
-[02:25:00] Richard C. Hoagland:  
-Sir. Thank you. Is that?
+Go ahead. Yes, Sir. Thank you. Is that?
 
 [02:25:02] Caller 5:  
 Is one one other quick quote is that a foolboard style only knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
@@ -2176,10 +2160,7 @@ All right, sir. I appreciate the call. There is another kind of tyranny, though,
 Art, it's even more basic. When when Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in in in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
 
 [02:26:14] Richard C. Hoagland:  
-The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some,
-
-[02:27:12] Richard C. Hoagland:  
-But not a lot.
+The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
 
 [02:27:13] Art Bell:  
 As a reference, at least, West of the Rockies, you're on the air with Richard C. Hoagland in New York. Hello. Hello. Where are you?
@@ -2222,7 +2203,6 @@ Right. Okay.
 [02:28:08] Richard C. Hoagland:  
 This thing is on a trajectory as Keplerian as every other comet. All right, a body flying through space around the sun like the planets. What I said was unusual this early, which was two astronomical units farther out than Jupiter. All right, an AU is the Earth Sun distance. That means two times ninety-three million miles, so it's one hundred and eighty million miles beyond Jupiter's distance, which is half a billion miles from the sun.
 
-[02:28:36] Richard C. Hoagland:  
 This thing was exhibiting such outgassing and such activity that the question I had was, where's the energy coming from? What is making it hot out there, causing the gas to escape, causing it to be visible?
 
 [02:28:49] Art Bell:  
@@ -2276,7 +2256,6 @@ Never previously detected.
 [02:29:45] Richard C. Hoagland:  
 Well, never previously looked for. Remember, you can't find something unless you're willing to look, and nobody in the astronomical community would have given a dollar to Navy beans that a comet would be emitting X-rays. So until this close flyby, nobody ever looked. That's number one. Number two, they didn't have the equipment upstairs in orbit to look. You can't see X rays from the ground. You got to be in orbit.
 
-[02:30:07] Richard C. Hoagland:  
 There was a specific satellite called the ROSAT for I forget what the acronym stands for, but anyway, it can see X rays.
 
 [02:30:15] Art Bell:  
@@ -2339,7 +2318,6 @@ Yes,
 [02:33:06] Richard C. Hoagland:  
 At 100 miles per second. He and I calculate that the energy of the collision in the solid little dust particles should have caused the dust particles to emit X rays.
 
-[02:33:17] Richard C. Hoagland:  
 And what was interesting in the observations by the ROSAT satellite, the X rays appeared to come from a surface that was kind of of crescent shaped, like they were coming from some kind of sphere, solid sphere. Meaning that the X rays are being generated by an exterior and not from the interior of a gas cloud. In other words, they were coming from the dust particles closest to the surface, bombarded first by the solar wind, producing the emission of X rays.
 
 [02:33:52] Art Bell:  
@@ -2879,7 +2857,7 @@ Yeah,
 I I agree with Tom Van Flandern in the planetary breakup. But another thing I wanted to know is the people who believe that the comets originated from like what was it like the Oort cloud or something?
 
 [02:59:03] Richard C. Hoagland:  
-They're they're saying they are primordial. Yeah.
+They're saying they are primordial. Yeah.
 
 [02:59:05] Caller 10 (Todd):  
 Yeah. How how did they how would they get their velocity from just evolving in a cloud?
@@ -2888,7 +2866,7 @@ Yeah. How how did they how would they get their velocity from just evolving in a
 Well, same way we all got our velocity, I guess.
 
 [02:59:15] Richard C. Hoagland:  
-They're they're looking at what is called differential ejection. All right, think of the solar system as a vast circular freeway with multiple lanes, like a racetrack, and the inner planets go around faster than the outer planets. Right, so the tidal forces on objects orbiting between the planets, little bits of flotsam and jetsam, will vary over time.
+They're looking at what is called differential ejection. All right, think of the solar system as a vast circular freeway with multiple lanes, like a racetrack, and the inner planets go around faster than the outer planets. Right, so the tidal forces on objects orbiting between the planets, little bits of flotsam and jetsam, will vary over time.
 
 [02:59:40] Art Bell:  
 Makes sense.

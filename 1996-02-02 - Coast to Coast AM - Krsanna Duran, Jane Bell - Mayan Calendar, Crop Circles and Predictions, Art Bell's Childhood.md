@@ -7,7 +7,6 @@
 [00:00:26] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening and good morning on what is going to be a very different, intriguing kind of night tonight. From the West out in the Tahitian and Hawaiian Islands, east into the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM. I'm Art Bell. Now there are going to be a whole bunch of things that are going to happen this morning, but I'm going to begin by making a number of announcements. So please, everybody, bear with me.
 
-[00:01:08] Art Bell:  
 It happened. Actually, we finished up. I'm guessing about five minutes before airtime. That's how close it was. Those of you who are computer users who know what you're doing. Now this really is going to require those who know pretty much what they're doing. Our video phone software is ready for you, and here's what I want to happen. You need a 486 DX50, I would say at minimum. 486 DX50 or better. A Pentium would be wonderful, but if you don't have that, a 486 DX50 will handle it. It might go on a 33. I'm not sure. What we're going to do is turn a lot of you into beta testers tonight. So here's the drill. It's the video phone, and here's how it works. You download the software that I'm going to tell you about here in a second. EXE file, and I'll tell you about that. It's a self-extracting EXE file. It's not that big. You download it, you put it into any directory you like. This is for the people who know about computers out there, and then you bring it into Windows, and then you dial the number. And when you do, you will see and, if you have a Sound Blaster, hear me. Both see and hear me. And we're still kind of in the testing, development stage, but we are now ready to involve the general public. So I'm going to give you a telephone number of our bulletin board. I would hope that some of you would immediately grab the file and put it on the on the web page on the internet. I would expect that it'll show up on the internet in about 24 to 48 hours. I didn't have time to do that, but it is now on our bulletin board, and I'm going to tell you how to get there. And so there will be people viewing me during the evening hours this evening if it works. And I had just a brief moment to test it before we began. I'm telling you this occurred just minutes before airtime. So if you would like to be in effect a beta tester for us on a brand-new technology, video telephone in color with sound over regular telephone lines, or POTS, plain old telephone service. Call our bulletin board right now, and to the best of my knowledge, this has never been done before. We are breaking new ground, and so would be glad to have you do it. It will automatically dial a special number. I'm not going to give that number out over the air. I repeat, I am not going to give that number out over the air. It is in the software. So call that number in the software. The file that you want is called vid, or as in video, vid.exe. Let me repeat that. V I D. E X E. And it is located. You know, when you go into our bulletin board, you go down to the main section, hit J space eleven, and you will find V I D. E X E. In the main number one area, the files area, or you will find it in the C. Crane Company area. 
 
 And I want you all to bear in mind that we're just we're just breaking brand-new ground with this. It's very exciting, and maybe we'll get a chance to talk to somebody who has managed to see me. So there it is, ladies and gentlemen. I promised it for Friday night, Saturday morning, with a hope and a prayer. And believe me, on a hope and a prayer, we just barely, barely got it done. Thanks to the help of a lot of very good people. So, if you want that file, once again, it is now, as of about ten minutes ago, on the bulletin board, and it is a self-extracting file entitled VID or V I D . E X E. And so, those of you who are computer literate know what you're doing. If you don't know what you're doing with a computer, the odds are you're going to have terrible troubles with it. If you know what you're doing, it's going to be a snap. And that is the advice that I'm going to leave for you right now. So I would I would begin to load up those lines. There are many lines available for you to be doing that. And I see somebody's already on there. It's called vid.exe, and I'm going to leave the system up basically all weekend. As a matter of fact, welcome says somebody to me right now on the screen. I see you on my 48633, and I'm hearing fine as well. This is and well, I don't want to give his name because I don't know if he wants his name on the air. And he says the video looks fine. So there you are. Have fun. We will allow a bunch of you to download it and give you a little bit of time. And I would imagine in the next two hours we're going to begin to see a lot of people logging in and calling and taking a look at me doing my program. So that is the first and most important announcement. That's item one. Item two, and I've got to get these out of the way or I'm never going to get them done.
@@ -1772,7 +1771,7 @@ Well, she has it, so.
 I have that wonderful Sangean radio that Trey gave me, and that and the Select-A-Tenna together bring it in very well. Maybe that's what it is.
 
 [01:36:46] Art Bell:  
-Plus, we're about to come on in Hamden. We're we're on WAVZ and we're coming on WELI shortly, which is very clear and very strong and very close. Right
+Plus, we're about to come on in Hamden. We're on WAVZ and we're coming on WELI shortly, which is very clear and very strong and very close. Right
 
 [01:36:55] Jane Bell:  
 Across the sound from Connecticut. W E L I.
@@ -2206,7 +2205,7 @@ Oh, of course. No, I'll let Trey take care of that. But you know something? This
 The Vidian, yes. I've turned off the screen because it's simply too distracting. Television, but maybe not for you because you're doing this anyway. But for me, I find it really distracting, and I'm not going to be able to have the screen on when I do this, I can see that now.
 
 [01:51:46] Jane Bell:  
-Well, you'll you'll get used to that after a while. You told me that it wouldn't be any problem for me to be on. I I told you I was very stage-struck, but you'll feel the same way after that.
+Well, you'll get used to that after a while. You told me that it wouldn't be any problem for me to be on. I I told you I was very stage-struck, but you'll feel the same way after that.
 
 [01:51:58] Art Bell:  
 This is remarkable technology.
@@ -2314,7 +2313,7 @@ Well, no, I've heard. I don't know whether I have or not. You know, my reception
 Really, I don't know. Let me see now. Listen. Oh no, this is this is not the one. This is one of them.
 
 [01:53:54] Art Bell:  
-Ah, that's one, but that's, that's not really the one I want you to hear. I'll I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
+Ah, that's one, but that's, that's not really the one I want you to hear. I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
 
 [01:54:00] Caller 27:  
 Hi, Miss Ma. Where do you think your son's staying up all night?
@@ -2420,7 +2419,6 @@ That's right.
 [01:56:33] Caller 29 (Jeff):  
 My question was, did was Art raised in like one central area, or did did he did he travel the country a bit as a child?
 
-[01:56:41] Caller 29 (Jeff):  
 I wonder where he gets. He's got a real easy, open-mindedness and in touch with no matter what region of the country calls, and I wonder where he developed that from.
 
 [01:56:49] Jane Bell:  
@@ -2445,10 +2443,10 @@ That's right. So I've been. I was a gypsy. I've only now settled down the last f
 Really shows in in his dialect. I tell you, your son's a big star.
 
 [01:57:18] Jane Bell:  
-Thank
+Thank you.
 
 [01:57:18] Caller 29 (Jeff):  
-You. A number one.
+A number one.
 
 [01:57:19] Jane Bell:  
 How
@@ -2508,10 +2506,10 @@ No,
 Not that tall. About six one,
 
 [01:57:55] Caller 30 (Jim):  
-Maybe. Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's forty years. Thank
+Maybe. Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's forty years. Thank you.
 
 [01:58:02] Jane Bell:  
-You. Thank you, sir.
+Thank you, sir.
 
 [01:58:03] Art Bell:  
 Thank you.
@@ -2807,10 +2805,10 @@ All right, take care, and I'm glad you made it back on. Well, I hope I hope that
 Hi, Art.
 
 [02:06:20] Art Bell:  
-Yes, hello. Turn your radio off, please. Yes,
+Yes, hello. Turn your radio off, please.
 
 [02:06:22] Caller 35:  
-Sir. I did. First time call. Wow, you're really fast tonight.
+Yes, Sir. I did. First time call. Wow, you're really fast tonight.
 
 [02:06:25] Art Bell:  
 Oh, I'm trying. Hi
@@ -2999,10 +2997,7 @@ Yes.
 Have you ever had a chance to see their Patrick's St. Patrick's Day parade?
 
 [02:11:17] Jane Bell:  
-No, I haven't. But I'll tell you, I'm from Connecticut, and I've only lived in Long Island for a few years, so I'm not, you know, I'm not too familiar with a lot
-
-[02:11:27] Unknown Speaker 26:  
-Of.
+No, I haven't. But I'll tell you, I'm from Connecticut, and I've only lived in Long Island for a few years, so I'm not, you know, I'm not too familiar with a lot of.
 
 [02:11:27] Caller 37 (Bob):  
 Okay, well, I understand. I saw a film not too long ago of St. Patrick's Day parade there, and apparently they really go all out and have all sorts of wild and bizarre floats and so on. So, if you're back there by that time, you might want to check it out.
@@ -3374,10 +3369,10 @@ Yeah. Well, I just wanted to say that Mother's Day came early this year.
 Oh, thank you.
 
 [02:20:49] Caller 43 (Fritz):  
-I think your mom is delightful. Thank
+I think your mom is delightful.
 
 [02:20:51] Jane Bell:  
-You. You're a doll.
+Thank you. You're a doll.
 
 [02:20:52] Caller 43 (Fritz):  
 I like her little story, but I got one for her. You know, I've been thinking about President Clinton. I think of him as a shepherd, and Hillary is a crook on our staff.
@@ -3508,7 +3503,7 @@ And boy, I forgot what the other thing I was going to say.
 [02:26:29] Art Bell:  
 Well, it happens. We forgot a guy's question for a few minutes. Right. All right. Thank you very much for the call, sir. It sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
 
-[02:26:41] Unknown Speaker 32:  
+[02:26:41] Caller 45:  
 Hi.
 
 [02:26:42] Caller 45:  
@@ -3767,10 +3762,10 @@ Because we fed him this thing called Pablum, and he got most of it on his face a
 Pablum Puss. Thanks. That one's going to haunt me for years now. West of the Rockies. You're on the air with Ma Bell. Hi,
 
 [02:34:31] Caller 50 (John):  
-Hi, Art. This is John in Pasadena, California. KABC Country. Yes,
+Hi, Art. This is John in Pasadena, California. KABC Country.
 
 [02:34:35] Art Bell:  
-Sir.
+Yes, Sir.
 
 [02:34:37] Caller 50 (John):  
 First off, Art, just real quick, FYI, Bell is a Scottish name. It's one of the septs of one of the three bigger clans: either Bruce, MacDonald, or Stewart. So it's a Scottish name.

@@ -378,7 +378,6 @@ Yes, I I've had that feeling too. Many predicted Earth changes coming. Do you kn
 [00:43:46] Robert Ghost Wolf:  
 I've seen things that are coming. Yes, I think that you're going to have something major happen in the middle to the beginning of November, somewhere between Mexico and California. The thing that makes it hard to predict as to the precise longitude and latitude is these fissures are shifting as we're speaking.
 
-[00:44:07] Robert Ghost Wolf:  
 The the bellowing of heat. There's a volcano that's going off. I think about a hundred miles off the coast of Oregon that is out sulfur gas on the beaches of Oregon. That's so strong that people can't even stand on the beach. But we're not hearing that on the news. We probably hear it on your show.
 
 [00:44:23] Art Bell:  
@@ -405,14 +404,12 @@ Interesting. Scientists for the first time ever detected a strong X-ray emission
 [00:46:55] Robert Ghost Wolf:  
 Correct.
 
-[00:46:56] Robert Ghost Wolf:  
 And I stood up at that one and said, " And you're saying that was not a comet.
 
 [00:47:01] Robert Ghost Wolf:  
 No, it's a ship. It's a ship. There's another comet, a red comet, that they reported recently. That comet is what the Hopi call the Red Kachina, and that is part of what will prophecies of the comet striking the Earth. Now, I'm not going to say that the whole Earth is going to be destroyed. What I'm going to say is that a piece of that is going to break off and cause things to change here.
 
-[00:47:27] Robert Ghost Wolf:  
-There's another strange thing that's happening that science again is recording right now, and it's all over the newspapers. Sometimes it's called the Towers Hum. Yes. They're reporting strange sounds in space. They're trying to figure out what this emanation is, and this is part of what's occurring now. What is occurring now is something that has never ever happened before. It has never ever ever happened in in our entire history as as a human race, which is that the universe itself is giving birth to a new dimensional reality, and what it's what it's causing within all of us is to be pulled up. We're literally being pulled up. We're being pulled up in our consciousness. We're being pulled up in our vibration. We're being pulled up into another dimension. And when people are talking about the shift, what they're really talking about is is is a total vibrational shift. And everything in this earth is absolutely energy. Everything is energy. If you go to to any shaman, they will they will say it's energy. It's if I emanate a sound and and we're we're chanting a sound, we can literally cause vibrations in the sand to alter. And this sound, which is coming now from the black holes, is literally changing the molecular structure of everything. It's bringing everything up, so to speak, to to deal with this new dimensional reality, which is why we are going through so much agitation and so much frustration because we still hold on to a paradigm that we live for one lifetime, complete everything within that lifetime. At the end of that lifetime, we either go to heaven or hell, and yet at the same time, we're spending a lot of money going to psychics to have regressions about our past lives. So, if we've had past lives, doesn't it mean that there's a continuum going on, and that perhaps we are actually eternal?
+There's another strange thing that's happening that science again is recording right now, and it's all over the newspapers. Sometimes it's called the Towers Hum. Yes. They're reporting strange sounds in space. They're trying to figure out what this emanation is, and this is part of what's occurring now. What is occurring now is something that has never ever happened before. It has never ever ever happened in in our entire history as as a human race, which is that the universe itself is giving birth to a new dimensional reality, and what it's what it's causing within all of us is to be pulled up. We're literally being pulled up. We're being pulled up in our consciousness. We're being pulled up in our vibration. We're being pulled up into another dimension. And when people are talking about the shift, what they're really talking about is is is a total vibrational shift. And everything in this earth is absolutely energy. Everything is energy. If you go to to any shaman, they will they will say it's energy. It's if I emanate a sound and and we're chanting a sound, we can literally cause vibrations in the sand to alter. And this sound, which is coming now from the black holes, is literally changing the molecular structure of everything. It's bringing everything up, so to speak, to to deal with this new dimensional reality, which is why we are going through so much agitation and so much frustration because we still hold on to a paradigm that we live for one lifetime, complete everything within that lifetime. At the end of that lifetime, we either go to heaven or hell, and yet at the same time, we're spending a lot of money going to psychics to have regressions about our past lives. So, if we've had past lives, doesn't it mean that there's a continuum going on, and that perhaps we are actually eternal?
 
 [00:49:26] Art Bell:  
 What do you believe the nature of the soul to be, Robert? do we go? In other words, are we rebirthed? Do you believe in reincarnation? What do you believe is the nature of the soul?
@@ -430,7 +427,7 @@ They're still doing it today, and and we we now have so many of these artificial
 Lake Havasu.
 
 [00:51:20] Robert Ghost Wolf:  
-Yes, and and they're they're questioning their own sanity about it, and and and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over ten thousand years. Well over.
+Yes, and and they're questioning their own sanity about it, and and and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over ten thousand years. Well over.
 
 [00:51:53] Art Bell:  
 Well, it doesn't surprise me that, as you suggest, that technology is still being experimented with. If the original story was true, and I believe the photo of the experiment did indeed occur, I've always felt that nobody would just file that technology away and stop playing with it. So, you think that things are literally almost sort of blinking in and out?
@@ -460,10 +457,7 @@ I wish, yes, I do, but I I couldn't write a book on how to do it because I don't
 Where do you go? Can you tell us that?
 
 [00:53:13] Robert Ghost Wolf:  
-Sometimes I go back through time. Sometimes I go back to places where there were great, incredible cities here in America, and I've gone back to these locations when I haven't been in that state to see if everything I was experiencing was a vision or a hallucination. Right. And I have literally found Hebrewic writing on petroglyphs in New Mexico. I have found Celtic writing, which tells many things. There's a particular place that I love down in Assuton, Idaho, called Buffalo Eddy, where the whole story of the Galactic Wars that we keep talking about in our mythology and ancient Bible stories is all recorded. The whole story is recorded, and sometimes. I go to a place where I talk to what would be referred to as the ascended masters. My word about the ascended masters is there's more than fourteen,
-
-[00:54:15] Robert Ghost Wolf:  
-And there's there's a lot more women than there are men, and they're also from many different cultures, many different cultures. And what they really are are are total brothers living in the next dimension that's parallel, right adjacent to this one, which is where we're going. We're going to a fifth dimensional reality.
+Sometimes I go back through time. Sometimes I go back to places where there were great, incredible cities here in America, and I've gone back to these locations when I haven't been in that state to see if everything I was experiencing was a vision or a hallucination. Right. And I have literally found Hebrewic writing on petroglyphs in New Mexico. I have found Celtic writing, which tells many things. There's a particular place that I love down in Assuton, Idaho, called Buffalo Eddy, where the whole story of the Galactic Wars that we keep talking about in our mythology and ancient Bible stories is all recorded. The whole story is recorded, and sometimes. I go to a place where I talk to what would be referred to as the ascended masters. My word about the ascended masters is there's more than fourteen, and there's there's a lot more women than there are men, and they're also from many different cultures, many different cultures. And what they really are are are total brothers living in the next dimension that's parallel, right adjacent to this one, which is where we're going. We're going to a fifth dimensional reality.
 
 [00:54:36] Art Bell:  
 It has been suggested to me by many that what we're doing on this planet now is heading us in a certain direction that will have an effect on people in another dimension, and that one of the reasons we're seeing so many ships, so many craft, is because they want to they want to affect the direction that we're going in for their own good. Anything to that?
@@ -496,7 +490,7 @@ Not by you, Art.
 Well, I'm in the Nevada desert.
 
 [00:57:58] Robert Ghost Wolf:  
-I know, but we're we're going to do it west of you.
+I know, but we're going to do it west of you.
 
 [00:58:02] Art Bell:  
 Well, this way
@@ -772,7 +766,7 @@ We are returning to Dream Point when we when we go through the shift. The Hopi h
 Skinwalkers,
 
 [01:22:33] Robert Ghost Wolf:  
-skinwalkers-beings who, entities who get a little twisted out with medicine-and they basically move into the body of another being and they take over their soul. They take over their soul. It sounds like something out of a Castaneda novel, but I've seen the results of these things. Just like the reports you're getting about the Bajupa Cobra, they're happening.
+Skinwalkers-beings who, entities who get a little twisted out with medicine-and they basically move into the body of another being and they take over their soul. They take over their soul. It sounds like something out of a Castaneda novel, but I've seen the results of these things. Just like the reports you're getting about the Bajupa Cobra, they're happening.
 
 [01:22:59] Art Bell:  
 They are happening. I mean, it really is true. People sit out there probably shaking their heads, but these reports are numerous and apparently very, very real. I mean, we've got a lot of physical evidence now. There's something here that was not here before. West of the Rockies, you're on the air with Robert Ghost Wolf.
@@ -831,7 +825,6 @@ Well, we have two distinct views. One is going to be repeated tonight. I ran the
 [01:24:33] Robert Ghost Wolf:  
 My view is that it's a total artificial satellite.
 
-[01:24:38] Robert Ghost Wolf:  
 It was it was brought here many many many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
 
 [01:24:55] Art Bell:  
@@ -928,7 +921,6 @@ Stay within the trees. The danger is not just from from that. The danger is also
 [01:30:59] Robert Ghost Wolf:  
 Okay. And when you go inside these these places, the thing is not to watch. The thing is to go into your inner being, to go into your spirit self, to go into your heart. It's not to watch.
 
-[01:31:09] Robert Ghost Wolf:  
 Do not watch. Closest thing that you can relate it to is in Indiana Jones when they opened up the crypt, and he said, " Don't look."
 
 [01:31:16] Caller 7:  
@@ -1127,7 +1119,7 @@ You usually have a choice if it was if it was good.
 Okay. Okay. Gotcha. Number two. Where is that now? Okay. Is it is it we the people on this planet that are causing a lot of this quickening to happen?
 
 [01:39:28] Robert Ghost Wolf:  
-We the people are causing it by our our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're we're causing a situation situation that basically can it cannot exist anymore. We're we're causing our own ending.
+We the people are causing it by our our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're causing a situation situation that basically can it cannot exist anymore. We're causing our own ending.
 
 [01:39:52] Caller 10:  
 Okay, okay. Number three, what do you have to say about the Giza Pyramid?
@@ -1175,7 +1167,7 @@ Yeah, I do. I don't know about those specific documents. I'm going to call them 
 So we would be shocked if we knew all that Rome knew.
 
 [01:43:13] Robert Ghost Wolf:  
-We would be shocked if we knew all that not only Rome knew, but what our governments knew about what's going on, which is part of the reason why they're going to have to disclose it real soon, because they're also aware of what we're all talking about with the Earth changes occurring, and they're also aware of the fact that that these things are no longer secret.And so somebody's going to get them out.
+We would be shocked if we knew all that not only Rome knew, but what our governments knew about what's going on, which is part of the reason why they're going to have to disclose it real soon, because they're also aware of what we're all talking about with the Earth changes occurring, and they're also aware of the fact that that these things are no longer secret. And so somebody's going to get them out.
 
 [01:43:32] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello, yes,
@@ -1330,7 +1322,7 @@ I can answer that quickly. I think.
 All right, go ahead.
 
 [01:50:42] Robert Ghost Wolf:  
-Basically, you're you're in the middle of the second coming, and the second coming is is is the Christ consciousness in all beings, literally all beings and all things in the stone, in the rock, in the in the water, in the dolphin, in the male and the female, in the black and the yellow, in the red white, in the Hebrew and the Christian, in the Buddhist and the Hindu, it's the Christ consciousness is bringing us all to one. Regarding your pyramids, your pyramids and the crystals that affect things, for instance, around the Bermuda Triangle with the Atlantean crystals, which are not just there; they're in the Southwest. There's one in Santa Fe. There's one in Four Corners. These things are helping to maintain the artificial time space matrix, so that we think all of our past lives are separate. They're all one. There's there's no this. It's not separate things that happen. You didn't like die, go into a dream, and then turn into another movie. You you are one continuum. You are one continuum being. Your dream is is constant. It's a it's a totally connected flow. Robert wouldn't be here.
+Basically, you're in the middle of the second coming, and the second coming is is is the Christ consciousness in all beings, literally all beings and all things in the stone, in the rock, in the in the water, in the dolphin, in the male and the female, in the black and the yellow, in the red white, in the Hebrew and the Christian, in the Buddhist and the Hindu, it's the Christ consciousness is bringing us all to one. Regarding your pyramids, your pyramids and the crystals that affect things, for instance, around the Bermuda Triangle with the Atlantean crystals, which are not just there; they're in the Southwest. There's one in Santa Fe. There's one in Four Corners. These things are helping to maintain the artificial time space matrix, so that we think all of our past lives are separate. They're all one. There's there's no this. It's not separate things that happen. You didn't like die, go into a dream, and then turn into another movie. You you are one continuum. You are one continuum being. Your dream is is constant. It's a it's a totally connected flow. Robert wouldn't be here.
 
 [01:51:43] Art Bell:  
 Robert, we're out of time. I mean, we're really out of time. So, I have only enough time to say thank you. It has been a pleasure having you on. You will be on with us again, I hope.

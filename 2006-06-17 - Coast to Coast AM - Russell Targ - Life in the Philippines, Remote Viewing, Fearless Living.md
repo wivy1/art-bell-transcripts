@@ -125,7 +125,7 @@ Yes.
 My name is Nena. Remember when we when I was, I wanted to talk to Ramona before.
 
 [00:23:18] Art Bell:  
-Oh, I do, I do, I do. Yeah, so you're you're Filipino, is that correct?
+Oh, I do, I do, I do. Yeah, so you're Filipino, is that correct?
 
 [00:23:23] Caller 3 (Nena):  
 You said. Okay. Clark Air Base. Anyway, I'm really, me and Tom are really, really happy that you are settled in the Philippines because you know I'm Filipino. I know where you live because you know I I live in Manila.
@@ -254,7 +254,7 @@ Okay, there are a number of very good answers to that question. One is security,
 Huh. The the other reason, hon, is that I live in the middle of a very high tech area here. In other words, we needed an area where we could eventually establish what's called an ISDN line. MTV, virtually right across the street from me. So there you go. I'd say it's a high-tech area. It's a secure area, and those are the reasons that I I decided to move here. Okay. Does that answer your question? I presume it does. I don't think we have enough time to to you know ask let anybody else ask a question. So what we'll do is break here and come back and do one actually three hours with Russell Targ. We'll be right.
 
 [00:34:59] Art Bell:  
-Welcome back, everybody. We'll get it together. We're we're having quite a time of it. I think a lot of it has to do with the with the traffic going on in the United States. Everybody calling their father. Are you calling Dad? Anyway, we're about to delve into the world of remote viewing. It's a fascinating world, as as I think you all know. The power of the mind is, I think, the most fascinating frontier that we all have in front of us. The power of the mind is perhaps. I know this is a strong, outrageous statement, but I think the power of the mind may turn out to be the most powerful force in the universe. You think that's too strong a statement? I don't. Russell Targ is a physicist and an author who was a pioneer in the development of the laser. That's right, the laser and co-founder of the previously secret Stanford Research Institute's investigation into psychic abilities In the 1970s and 1980s, he did graduate work in physics at Columbia University, and he is co-author of seven books dealing with the scientific investigation of psychic abilities and transformation of consciousness. Most recently, *The End of Suffering* that's his new book, and that also is a very optimistic book title, I'd say. *The End of Suffering: A Guide to Fearless Living*. Targ retired from Lockheed Martin Missiles and Space Company as a senior staff scientist. So this is quite a switch for him, where he developed airborne laser systems. Good lord! He now pursues ESP research in Palo Alto. That's really quite a change, isn't it? Palo Alto, California, and publishes special editions of classic books in psychic research. So, I guess I would say, welcome to my guest, Russell Targ. Russell, welcome to the program.
+Welcome back, everybody. We'll get it together. We're having quite a time of it. I think a lot of it has to do with the with the traffic going on in the United States. Everybody calling their father. Are you calling Dad? Anyway, we're about to delve into the world of remote viewing. It's a fascinating world, as as I think you all know. The power of the mind is, I think, the most fascinating frontier that we all have in front of us. The power of the mind is perhaps. I know this is a strong, outrageous statement, but I think the power of the mind may turn out to be the most powerful force in the universe. You think that's too strong a statement? I don't. Russell Targ is a physicist and an author who was a pioneer in the development of the laser. That's right, the laser and co-founder of the previously secret Stanford Research Institute's investigation into psychic abilities In the 1970s and 1980s, he did graduate work in physics at Columbia University, and he is co-author of seven books dealing with the scientific investigation of psychic abilities and transformation of consciousness. Most recently, *The End of Suffering* that's his new book, and that also is a very optimistic book title, I'd say. *The End of Suffering: A Guide to Fearless Living*. Targ retired from Lockheed Martin Missiles and Space Company as a senior staff scientist. So this is quite a switch for him, where he developed airborne laser systems. Good lord! He now pursues ESP research in Palo Alto. That's really quite a change, isn't it? Palo Alto, California, and publishes special editions of classic books in psychic research. So, I guess I would say, welcome to my guest, Russell Targ. Russell, welcome to the program.
 
 [00:37:00] Russell Targ:  
 Good evening. I'm very happy to be with you, and happy birthday.
@@ -266,7 +266,7 @@ Thank you very much, Russell. From all the way in the Philippines, it's great to
 Well, I could have called this book " Why Bother with ESP." As you mentioned, I'd written three, six other books about how to get in touch with a part of yourself that's psychic, and it began to be clear to me that everyone now knows how to get in touch with their remote viewing, their psychic abilities, and the question is why do that? And in this book, I try and encourage people to move from their day-to-day meat and potatoes activity and move into the spaciousness that's available to them, so they can participate in what you were describing, experience their mind as the most powerful element in the universe, and after you get in touch with your psychic ability and move into this peaceful, loving space, you catch onto the fact that you couldn't just be a physical body. The idea that if you look in the mirror,
 
 [00:38:09] Art Bell:  
-I'm sorry, I'm sorry. Do you agree? Do you agree with that, Steve? I mean, what I said was kind of outrageous in a way, but I we're going to do a break here in a second. I've I've come to the realization that Russell that really our minds may someday prove to be the most powerful force in the universe. Do you think that's possible?
+I'm sorry, I'm sorry. Do you agree? Do you agree with that, Steve? I mean, what I said was kind of outrageous in a way, but I we're going to do a break here in a second. I've come to the realization that Russell that really our minds may someday prove to be the most powerful force in the universe. Do you think that's possible?
 
 [00:38:27] Russell Targ:  
 I think that's correct.
@@ -290,7 +290,7 @@ I was to move into time when we quiet our minds.
 Huh. So, for example, the thing that most excites me at the moment is that we've been able to organize a conference on retrocausality, how the future affects the past, or how you're able to know the future. And this is going to be sponsored by the American Association for the Advancement of Science at San Diego University next week. So, be scientists, mainly physicists from all over the world, investigating how you're able to move your consciousness into the future, and I think that it'll shed a lot of light on the extent to which we don't understand time at all. But I have no.
 
 [00:39:59] Art Bell:  
-So you're you're convinced then that we can move our consciousness into the future?
+So you're convinced then that we can move our consciousness into the future?
 
 [00:40:04] Russell Targ:  
 I am absolutely convinced. We have a lot of data from our work with the government, where we were asked to forecast what the Russians or what the Chinese would do a few days in the future, and I'm familiar with it from my own work, where we're forecasting changes in the silver commodity market, and we did that quite successfully, as a number of people are doing right now. So there's no doubt that not only can the future be known, it is known, and we have the opportunity to expand our awareness to participate in that.
@@ -721,7 +721,7 @@ Why do you think he survived? Why do you think he survived, caller, when others 
 Because my father was a quality assurance officer and worked in that clean inspection environment, and all these other fellows worked around some of the experimental stuff and the composite. This is when this is when problems came. Okay. And some of the.
 
 [01:59:30] Art Bell:  
-All right, all right. I've I've got it. In other words, Russell, he's saying that his father, he thinks, survived not not for any other reason other than he was not exposed to the kind of stuff that others were exposed to. You have a very different take on it.
+All right, all right. I've got it. In other words, Russell, he's saying that his father, he thinks, survived not not for any other reason other than he was not exposed to the kind of stuff that others were exposed to. You have a very different take on it.
 
 [01:59:47] Russell Targ:  
 I would say that he found some other meaning in his life, in addition to the work he was doing at Lockheed, because we I often saw people. I had an admirable friend who was a meditation teacher, and she would just float up and down the aisles, just little island island of peacefulness by herself. That was really one of my inspirations. Then didn't partit, and it sounds like this fellow's father didn't participate in the ongoing craziness of the plant.
@@ -1011,7 +1011,6 @@ Yes, you can definitely have precognitive dreams. Generally, generally the first
 [02:26:54] Caller 17 (Big John):  
 Yeah.
 
-[02:26:55] Caller 17 (Big John):  
 Do you have any tools that you can use when you're in that state? Like anything, is there anything you could tell me that so I could like focus?
 
 [02:27:03] Russell Targ:  

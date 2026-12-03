@@ -582,7 +582,7 @@ Well, at any at the end of any long wire, there's a a very high voltage, current
 Oh,
 
 [00:51:44] Richard C. Hoagland:  
-You're really you're you're really getting warm here. All right, say the obvious.
+You're really you're really getting warm here. All right, say the obvious.
 
 [00:51:50] Art Bell:  
 Well, I'm not sure I can. It's a
@@ -978,7 +978,7 @@ But because there is a major legal question here, and it was brought up by the s
 You bet.
 
 [01:13:50] Richard C. Hoagland:  
-His question to me was, " Is there a presidential finding that kept the secret?" And my question to the panel of legal experts on Burden of Proof, if if they agree, if the producers agree to have us on, and as of this afternoon, they basically said that it's almost a done deal. They were, you'll you'll be very tickled to death that they were pleased that I was going to be on your show tonight.
+His question to me was, " Is there a presidential finding that kept the secret?" And my question to the panel of legal experts on Burden of Proof, if if they agree, if the producers agree to have us on, and as of this afternoon, they basically said that it's almost a done deal. They were, you'll be very tickled to death that they were pleased that I was going to be on your show tonight.
 
 [01:14:11] Art Bell:  
 Oh,
@@ -1384,11 +1384,10 @@ So I had to put it on the computer and basically take out some noise. But what y
 [01:46:18] Art Bell:  
 But if I pick up the telephone, as some people will no doubt do, and call the New York Times, they will claim they don't have this.
 
-[01:46:24] Art Bell:  
 They will claim they don't have it.
 
 [01:46:26] Richard C. Hoagland:  
-So what you need to do is call other libraries.Okay, now I find it kind of curious. The New York Times has not, in what is it, 1996, in 36 years, replenished this issue.
+So what you need to do is call other libraries. Okay, now I find it kind of curious. The New York Times has not, in what is it, 1996, in 36 years, replenished this issue.
 
 [01:46:40] Art Bell:  
 Unbelievable. Yes. It's
@@ -1528,7 +1527,7 @@ It's not the zero gravity. It's the vacuum. On Earth, water attacks glass in a w
 Yes,
 
 [01:54:16] Richard C. Hoagland:  
-That can't get to the glass. That that the simple fact of producing in a vacuum without water makes it about as strong as steel. Now, if you do other things to it, all right, other than just ordinary you know glass, it can be even stronger than steel. So you know you're you're at the beginning of a learning curve here.
+That can't get to the glass. That that the simple fact of producing in a vacuum without water makes it about as strong as steel. Now, if you do other things to it, all right, other than just ordinary you know glass, it can be even stronger than steel. So you know you're at the beginning of a learning curve here.
 
 [01:54:35] Caller 1:  
 All right,
@@ -1796,32 +1795,32 @@ An exquisite, beautiful way of saying it. I'm going to steal that line on Thursd
 [02:12:01] Art Bell:  
 Well, I'm sure he'll be honored. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello there. No, you're not. Wildcard line, you're on the air. Turn your radio off, please.
 
-[02:12:13] Unknown Speaker 10:  
+[02:12:13] Caller 5:  
 I got it.
 
 [02:12:14] Art Bell:  
 All right, good.
 
-[02:12:14] Unknown Speaker 10:  
+[02:12:14] Caller 5:  
 Thanks a lot, Art.
 
 [02:12:16] Art Bell:  
 Where are you?
 
-[02:12:17] Unknown Speaker 10:  
+[02:12:17] Caller 5:  
 Anchorage, Alaska.
 
 [02:12:18] Art Bell:  
 All right.
 
-[02:12:19] Unknown Speaker 10:  
+[02:12:19] Caller 5:  
 Okay, Richard, I had the opportunity of listening to your show back in October on Art's program, and since then I've been glued to the radio whenever I hear Art saying that he's going to have Richard C. Hoagland on the air.
 
 [02:12:32] Richard C. Hoagland:  
 By the way, I should say hello to all my newfound friends in Alaska who worked with us on the tethered satellite.
 
-[02:12:36] Unknown Speaker 10:  
-Matter of fact, I know Nick Begich, and I've I've talked with him personally a few times, and it's quite interesting. I sure did like the theory that you put forth with the satellite and HAARP. I firmly believe in what you said.
+[02:12:36] Caller 5:  
+Matter of fact, I know Nick Begich, and I've talked with him personally a few times, and it's quite interesting. I sure did like the theory that you put forth with the satellite and HAARP. I firmly believe in what you said.
 
 [02:12:51] Richard C. Hoagland:  
 Okay.
@@ -1829,7 +1828,7 @@ Okay.
 [02:12:52] Richard C. Hoagland:  
 Anyway, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
 
-[02:13:00] Unknown Speaker 10:  
+[02:13:00] Caller 5:  
 Yeah. The question regarding what you have mentioned before with the Mars missions and and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon.
 
 [02:13:36] Richard C. Hoagland:  
@@ -1913,25 +1912,25 @@ And they will get to see it.
 [02:18:16] Art Bell:  
 Yeah. All right. Good. Good suggestion. I hope everybody does it. Let's move to the lines. I promised. Wildcard line. You're on the air with Richard C. Hoagland in New York. Hello.
 
-[02:18:26] Caller 5:  
+[02:18:26] Caller 6:  
 Good morning.
 
 [02:18:26] Art Bell:  
 Where are you, sir?
 
-[02:18:28] Caller 5:  
+[02:18:28] Caller 6:  
 Vallejo, California.
 
 [02:18:29] Art Bell:  
 All right.
 
-[02:18:30] Caller 5:  
+[02:18:30] Caller 6:  
 I'm calling to ask Richard. Years ago, in my when I was in the Navy, one of my roommates told me that NASA had a black. What would you call it? A black project. Yes. title of which. Oh goodness! That excites me. I've been wanting to ask this question for long.
 
 [02:18:53] Art Bell:  
 Now
 
-[02:18:53] Caller 5:  
+[02:18:53] Caller 6:  
 You've lost. Project Blue Flame. Has Richard ever run across anything of that nature? Is that name familiar to you?
 
 [02:19:02] Richard C. Hoagland:  
@@ -1958,31 +1957,31 @@ Prevent you from finding out.
 [02:19:12] Art Bell:  
 East of the Rockies, you're on with Richard C. Hoagland. Where are you, please?
 
-[02:19:16] Unknown Speaker 12:  
+[02:19:16] Caller 7:  
 Houston, Texas.
 
 [02:19:16] Art Bell:  
 All right.
 
-[02:19:17] Unknown Speaker 12:  
+[02:19:17] Caller 7:  
 Yes, I had a question about. I have two questions actually.
 
 [02:19:21] Art Bell:  
 All right.
 
-[02:19:21] Unknown Speaker 12:  
+[02:19:21] Caller 7:  
 One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of of the astronauts on the moon, could you tell what astronauts they were?
 
 [02:19:48] Richard C. Hoagland:  
 Yes, are giving out names and missions, all of that.
 
-[02:19:54] Unknown Speaker 12:  
+[02:19:54] Caller 7:  
 Oh, really?
 
 [02:19:55] Richard C. Hoagland:  
 Yes.
 
-[02:19:56] Unknown Speaker 12:  
+[02:19:56] Caller 7:  
 Oh, can you comment about the UFO phenomenon? If there's any connection between what you found.
 
 [02:20:01] Richard C. Hoagland:  
@@ -1994,7 +1993,7 @@ Yes.
 [02:20:11] Richard C. Hoagland:  
 What I think is going on here is if if if there are extraterrestrial vehicles from some place currently visiting planet Earth, if you find evidence in your own backyard in the solar system of an extraordinary panoply of ruins built by someone, then it is plausible to imagine that maybe, just maybe, those ruins were built by a previous human civilization.
 
-[02:20:41] Unknown Speaker 12:  
+[02:20:41] Caller 7:  
 Sure.
 
 [02:20:42] Richard C. Hoagland:  
@@ -2027,61 +2026,61 @@ Why getting people to sign on your web page and see this data, to spread it arou
 [02:22:24] Art Bell:  
 All right, west of the Rockies, your turn with Richard C. Hoagland. Where are you, please?
 
-[02:22:29] Unknown Speaker 13:  
+[02:22:29] Caller 8:  
 I'm in Longview, Washington.
 
 [02:22:31] Art Bell:  
 All right, welcome.
 
-[02:22:32] Unknown Speaker 13:  
+[02:22:32] Caller 8:  
 Hi, I have a kind of a multi-part question here. Beginning with watching one of your first videos, Richard, you had mentioned there's a possible correlation between the Hebrew language and I think effects or shadow effects thrown by the tetrahedron pyramids.
 
 [02:22:51] Richard C. Hoagland:  
 This is the work of Stan Tenen at the Meru Foundation.
 
-[02:22:54] Unknown Speaker 13:  
+[02:22:54] Caller 8:  
 Okay, I had earlier, I think it was on I don't know Discovery Channel or something, had seen a deal on the Hebrew language having a each letter having a a numerical equivalent and the words having like an equation. I was wondering if anyone has found any correlation between your hyperdimensional physics and some of these equations, and and
 
 [02:23:19] Richard C. Hoagland:  
 The short answer is yes, stunning correlations.
 
-[02:23:22] Unknown Speaker 13:  
+[02:23:22] Caller 8:  
 Wow, now that'd be something I'd be interested in. Secondly,
 
 [02:23:26] Richard C. Hoagland:  
 Tenen and I are going to do a video together, and we're going to lay this out with you know some pretty sexy graphics and production values and all that.
 
-[02:23:35] Unknown Speaker 14:  
+[02:23:35] Caller 8:  
 Oh,
 
 [02:23:36] Richard C. Hoagland:  
 There is so much information here to be processed and verified that we we are looking long down the road from what we can talk about publicly.
 
-[02:23:44] Unknown Speaker 14:  
+[02:23:44] Caller 8:  
 Right, I understand.
 
 [02:23:45] Richard C. Hoagland:  
 But your but your question is very appropriately timed because it's now time to bring these together: the Hebrew language, the letter forms, as well as the sacred forms of the Greek alphabet and the Arabic alphabet, to name three, all appear be derived from the same mathematical equation, which generates a shadowgram, which generates the letters. All right, and when you look at that shadowgram from different directions, different geometric angles, it looks different. That's what gives you the different letter shapes. It looks as if these ancient sacred texts that talk about the origin of everything are written in a language crafted out of the very mathematics that describes everything. And somebody did that by design.
 
-[02:24:39] Unknown Speaker 13:  
+[02:24:39] Caller 8:  
 That wouldn't make sense. I had seen a a show about a guy who went into a a cave for a while and and it changed his his internal clock and his I happened to just be thinking about it and looked at the the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
 
 [02:24:59] Richard C. Hoagland:  
 Yeah the human circadian rhythm which is the natural biological clock right when you when you put when you isolate people from day night cycles their clock tends to drift so that it's closer to twenty five hours
 
-[02:25:11] Unknown Speaker 13:  
+[02:25:11] Caller 8:  
 Which is closer to the Martian
 
 [02:25:12] Richard C. Hoagland:  
 Which is the Martian day
 
-[02:25:13] Unknown Speaker 13:  
+[02:25:13] Caller 8:  
 That's fascinating curious yeah how
 
 [02:25:15] Richard C. Hoagland:  
 Does a human animal a human organism evolved on planet Earth happen to have a biological clock that's equivalent to the Martian spin rate and
 
-[02:25:22] Unknown Speaker 13:  
+[02:25:22] Caller 8:  
 I happened to notice that too secondly
 
 [02:25:25] Richard C. Hoagland:  
@@ -2108,7 +2107,7 @@ I want him to cover the news.
 [02:25:56] Art Bell:  
 All right, this caller has something else, sir.
 
-[02:25:59] Unknown Speaker 13:  
+[02:25:59] Caller 8:  
 Okay, the last two things are really quick here. One of the preeminent people in in physics today, being Stephen Hawking, I would would like to know if anyone has gotten him any information on your hyperdimensional physics, because I think he could probably really do a great deal in this, knowing his interests. And finally, I recall on the news, and I had another friend that remembered this. The day that the Russian Mars satellite came up missing, they had a picture of the last thing the Russian Mars satellite saw, and it was an object coming toward it. Now, I don't recall exactly what it was, but I recall the news person saying that it was a cylindrical object about a mile long. Now, that could be given the you know being in space, hard to tell things. And I'm wondering if if you happen to remember that.
 
 [02:26:48] Art Bell:  

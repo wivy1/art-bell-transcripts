@@ -5,10 +5,7 @@
 **Topics:** Prayer, Consciousness, Healing  
 
 [00:00:30] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's multiple prolific time zones. Every single one of them covered like a blanket by this program, Coast to Coast AM. I'm Art Bell. An honor, a privilege to be escorting you through the weekend, and man, it ain't over yet, folks. What a show I've got for you tonight! It's going to be mind-boggling, and I'll tell you all about it in a moment. The webcam shot tonight is a little different. We have one of our four cats, Abby, our oldest one. He's fifteen now, as a matter of fact. He's the one who actually had his own NDE. You know, he stopped breathing and all the rest of it, and the the amazing vet brought him back to life. It's a very long story, but anyway that that photograph is of Abby, who likes to sit in our laundry room. This is his his joy. He sits in our laundry room and goes meow, meow, and he likes to hear the echo off the walls. Well, those are relatively small walls in the laundry room, and so every now and then we take him out. We have a racquetball, indoor racquetball court. Hey, pretty nice, huh? And that photograph is of my lovely bride Ramona and Abby. Now you see, when we take him out to the racquetball court, there a cat who lives to hear his own little meow voice. Really can live. I mean, there is an echo in there that won't quit, and he loves it. He gets in there and it's meow, meow,
-
-[00:02:12] Art Bell:  
-Meow, meow, meow. I said. waxes its way off the the walls in the racquetball court, so that's what that picture is. That's one of the one of the times we took him in to let let him hear his own voice. Times, however, many echoes you get in there, a lot of them. All right, now with respect to tonight's program, I'm really, really, really looking forward to this. The book is A Journey into Prayer. It's about it's about some experiments that have to do with consciousness and prayer, and it's not a religious thing. If that's what you're looking for, I suppose there are aspects of it, but not really. This is a book written by a fellow named Bill Sweet, who, by the way, is an amateur radio operator. and so he's very pragmatic, and and he wrote about he wrote about these these two men, actually a father and a son, a Bruce and John Klingbeil, father and son team, and he wrote to me in his own handwriting after their mysterious, unexpected suicides between the seventh and twelfth of May of ninety three. I, as then president of Spindrift, spent years haunted by their memories. Alas, twelve years later, the Klingbeil Spindrift story is now to be told. A Journey into Prayer would come across to your listeners as a spiritual X-File, and a tale of the way the politics of prayer and parapsychology sometimes work. I suggest reading the epilogue on page two thirty five first, and I will read that in the next hour. Signed, Bill Sweet, KF9DK. An extra class amateur operator might add, and these two men ran consciousness experiments. Perhaps one too many, I don't know. But this story is untold and absolutely and truly remarkable, and goes hand in hand with the the whole consciousness realm that we're examining. You're well aware of the experiments I ran, so successful that I stopped them voluntarily, and have not resumed them. I am convinced beyond any shadow of any doubt that this whole power of consciousness thing, slash prayer, slash whatever this spiritual world is, is absolutely real. The power of prayer is real. You know, it's proven. Scientific double-blind tests have well proven it. And you can pray for flowers. You can pray for people to get well. You can pray for a lot of things, and it has power. Don't ever doubt it. And if you did, then listen tonight to a really eerie story. That's that's what's coming up in a moment. No, let's do it now. Get it out of the way. The world news is never good. A Ruskin, Florida, a registered sex offender, has confessed to killing a 13-year-old girl who disappeared a week ago, saying he got into an argument with her and choked her to death in her home. The sheriff said Sunday that would be David Onstott, 36, was charged with first-degree murder a day after investigators found Sarah Lunde's partially clothed body in an abandoned pond, Hillsborough County Sheriff David Gee. said. So, it seems as though there's no end to these to these horrible things of people, little girls, children being kidnapped and murdered. This is why I hate reading the world news. A woman who led an effort to help those ravaged by violence in Iraq fell victim to the war herself when a car bomb has killed her and two other people on Sunday. Marla Ruzicka, founder of the Campaign for Innocent Victims in Conflict, herself became one, died Saturday in the blast, which also killed an Iraqi and another foreigner. Bringing their suitcases and personal views on the future of the church, the cardinals who will select the next pope settled in their rooms Sunday in the Vatican hotel that is going to now be their home until the world's 1.1 billion Roman Catholics have got a new leader. The conclave starts Monday after the 115 red-robed cardinals join a formal procession into the Sistine Chapel, where efforts to maintain the secrecy of their deliberations now include installing jamming devices to foil sophisticated eavesdropping equipment. Wow. My personal view is that we're going to get another conservative pope. Pope John Paul picked, handpicked the cardinals, and they're rather conservative. He made sure of that. So my bets would go toward a German conservative pope. Just a wild guess. Iraqi security forces, backed by U.S. troops, had the town of Madain surrounded Sunday after reports of Sunni militant kidnappings of as many as a hundred Shiite residents. But apparently, there were growing indications the incident had been grossly exaggerated, so not 100 kidnapped. Yet they don't have a number for us now. Here's a weird one: a seven-story wave that'd be a rogue wave damaged a cruise ship returning from the Bahamas over the weekend. It smashed windows, flooded more than 60 cabins, injured four passengers. The Norwegian Dawn was diverted from its route when the ship ran into rough weather on the way back to New York on Saturday. The 965-foot-long vessel docked in the Charleston Harbor for repairs and departed for New York early Sunday after a Coast Guard inspection. Was back in New York by noon on Monday. Can you imagine that? A seven-story high wave. These rogue waves are more common than the world knows. Satellites, as a matter of fact, did a recent confirmation of that fact. That you know that these rogue waves are far more common, and I think if you talk to people who have been in the navy, they'll tell you it's true. And sailors live in fear of these gigantic, sometimes hundred, hundred, hundred and fifty-foot high waves that seem to come out of nowhere for no particular reason. Kaboom! Even to a large cruise ship like that, potentially devastating. So it broke windows, and a lot of people got water in their cabins, and I'm sure they were quite shocked. Back in a moment. Next. Very shortly, we will begin open lines for the the balance of this hour. So, if you have something you'd like to get on the air, something of intense interest to the audience, then you might want to start dialing now. Indonesian scientists have placed 11 volcanoes under close watch after a series of powerful quakes awoke intense subterranean forces and increased the chances of a major eruption. Well, that figures, huh? In the Sumatra area, where of course now they've had two extremely major quakes, one with an associated tidal wave tsunami that killed whoa 125,000 or 30,000 people-a lot of people. the The fact that these volcanoes would be awakening is not a great surprise, now is it? Tens of thousands of people have spent yet a third night in temporary camps after fleeing the slopes of Mount Talang on Sumatra, Sumatra Island, where hot ash has been raining down since Monday. How'd you like to have that hot ash raining down on you? On Wednesday, Krakatoa was put on alert status amid warnings of poisonous gas emissions. A similar warning earlier issued on yet another island near the West Java city of Bandung, which will be next week hosting more than fifty heads of state. Probably fifty very nervous heads of state, as a matter of fact. Eugene Island. Now, this I'm going to read you this story, but I don't, frankly, put much credence in it. But I'm open-minded, and so I'll read it to you. This is what's going around right now. You can tell me whether you believe it or not. I I don't. I'll give you what I feel might be the explanation for this, but I think the overall conclusion is way wrong. Eugene Island is an underwater mountain located about 80 miles off the coast of Louisiana in the Gulf of Mexico. In 1973, they struck oil. An offshore platform, Eugene, 330 feet, was erected. The field began production at 15,000 barrels a day. Then gradually fell off, as is normal, to about 4,000 barrels a day in 1989. Then a surprise: it reversed itself and increased production to 13,000 barrels a day. Probable reserves have been increased to 400 million barrels from sixty million, the field appears to be filling from below, and the crude is coming up today. Well, it's from a geological age very different from the original crude, which leads to the speculation that the world has limitless supplies of petroleum. And it goes on. But this is some of the stuff that's running around the internet today, and I want to take issue with it. I think what they claim here certainly is possible. That is to say, that a field that that began having only reserves of so much has somehow released an adjacent field, or perhaps one below, or whatever, and this particular field is refilling on that basis, but I don't think for one second that the world's oil reserves are replenishing themselves. That something deep within the earth is just throwing oil back up again. I wish it were true. I even hope it's true, but I don't think it's true. And I don't think the average geologist in America or anywhere in the world believes it's true. But I do believe this story. The first recorded sighting of earthquake lights dates back to 373 B.C. in Greece. Have you heard of them? Earthquake lights, but stories have long been told of strange lights in the sky before, during, and after an earthquake. Today, their existence is an accepted fact, although the mechanism that generates them is still very much a mystery. The first known scientific investigation of earthquake lights took place in the 1930s, and in the 1960s, earthquake lights were well documented in a series of photographs taken in Japan. So, it's not just what people have seen, but it's also what they have photographed. The lights are most evident in the middle of a quake. People who have seen them sometimes describe them as searchlights, sometimes fireballs, sometimes lightning. Other witnesses describe them as consisting of beams and columns of light, and still others report that report clouds that were illuminated during earthquakes, or simply an eerie glow in the sky. Now, I'll buy that. I would think when tectonic plates are rubbing against each other, the forces are so enormous that electromagnetic energy of some sort is probably generated. Anytime you have that kind of friction, you're bound to be getting electromagnetic energy, wouldn't you think? So. So, yeah. I think that it's something we all might watch for. Those of us in earthquake zones, trying to have a camera ready. Now that's that's like saying, make sure when you see that UFO that you've got a camera. I saw not one but two, and did I? Well, actually, in the second one, I did run to get a camera, and by the time I got back, it had zoomed south like a bat out of hell. So I tried in the second instance, but nobody's ever going to have a you know a camera handy. Although with today's millions and millions of digital cameras out there, you may get lucky and you may get a photograph of these earthquake lights. I'd love to see it, wouldn't you? Just a quickie. Questions that really, really, really need answers. For example, who do you suppose was the first person to look at a cow and say to themselves, " Hey, I think I'll squeeze them these these dangly things here and drink whatever comes out." Who was the first person to say, " See that chicken there? I'm going to eat the next thing that comes out of its backside." Why? Why is there a light in the fridge, but not in the freezer? Now, I love that one. Think about that. Why in heaven's name do they put a light in the in the refrigerator but not in the freezer. If Jimmy cracks corn and no one cares, why is there a song about him? Can a hearse carrying a corpse drive in the carpool lane? Oh, that's that's perhaps in poor taste, isn't it? You have a hearse, so you can get in the carpool lane. No. Why do people point to their wrist when asking for the time, but don't point?
+From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's multiple prolific time zones. Every single one of them covered like a blanket by this program, Coast to Coast AM. I'm Art Bell. An honor, a privilege to be escorting you through the weekend, and man, it ain't over yet, folks. What a show I've got for you tonight! It's going to be mind-boggling, and I'll tell you all about it in a moment. The webcam shot tonight is a little different. We have one of our four cats, Abby, our oldest one. He's fifteen now, as a matter of fact. He's the one who actually had his own NDE. You know, he stopped breathing and all the rest of it, and the the amazing vet brought him back to life. It's a very long story, but anyway that that photograph is of Abby, who likes to sit in our laundry room. This is his his joy. He sits in our laundry room and goes meow, meow, and he likes to hear the echo off the walls. Well, those are relatively small walls in the laundry room, and so every now and then we take him out. We have a racquetball, indoor racquetball court. Hey, pretty nice, huh? And that photograph is of my lovely bride Ramona and Abby. Now you see, when we take him out to the racquetball court, there a cat who lives to hear his own little meow voice. Really can live. I mean, there is an echo in there that won't quit, and he loves it. He gets in there and it's meow, meow, Meow, meow, meow. I said. waxes its way off the the walls in the racquetball court, so that's what that picture is. That's one of the one of the times we took him in to let let him hear his own voice. Times, however, many echoes you get in there, a lot of them. All right, now with respect to tonight's program, I'm really, really, really looking forward to this. The book is A Journey into Prayer. It's about it's about some experiments that have to do with consciousness and prayer, and it's not a religious thing. If that's what you're looking for, I suppose there are aspects of it, but not really. This is a book written by a fellow named Bill Sweet, who, by the way, is an amateur radio operator. and so he's very pragmatic, and and he wrote about he wrote about these these two men, actually a father and a son, a Bruce and John Klingbeil, father and son team, and he wrote to me in his own handwriting after their mysterious, unexpected suicides between the seventh and twelfth of May of ninety three. I, as then president of Spindrift, spent years haunted by their memories. Alas, twelve years later, the Klingbeil Spindrift story is now to be told. A Journey into Prayer would come across to your listeners as a spiritual X-File, and a tale of the way the politics of prayer and parapsychology sometimes work. I suggest reading the epilogue on page two thirty five first, and I will read that in the next hour. Signed, Bill Sweet, KF9DK. An extra class amateur operator might add, and these two men ran consciousness experiments. Perhaps one too many, I don't know. But this story is untold and absolutely and truly remarkable, and goes hand in hand with the the whole consciousness realm that we're examining. You're well aware of the experiments I ran, so successful that I stopped them voluntarily, and have not resumed them. I am convinced beyond any shadow of any doubt that this whole power of consciousness thing, slash prayer, slash whatever this spiritual world is, is absolutely real. The power of prayer is real. You know, it's proven. Scientific double-blind tests have well proven it. And you can pray for flowers. You can pray for people to get well. You can pray for a lot of things, and it has power. Don't ever doubt it. And if you did, then listen tonight to a really eerie story. That's that's what's coming up in a moment. No, let's do it now. Get it out of the way. The world news is never good. A Ruskin, Florida, a registered sex offender, has confessed to killing a 13-year-old girl who disappeared a week ago, saying he got into an argument with her and choked her to death in her home. The sheriff said Sunday that would be David Onstott, 36, was charged with first-degree murder a day after investigators found Sarah Lunde's partially clothed body in an abandoned pond, Hillsborough County Sheriff David Gee. said. So, it seems as though there's no end to these to these horrible things of people, little girls, children being kidnapped and murdered. This is why I hate reading the world news. A woman who led an effort to help those ravaged by violence in Iraq fell victim to the war herself when a car bomb has killed her and two other people on Sunday. Marla Ruzicka, founder of the Campaign for Innocent Victims in Conflict, herself became one, died Saturday in the blast, which also killed an Iraqi and another foreigner. Bringing their suitcases and personal views on the future of the church, the cardinals who will select the next pope settled in their rooms Sunday in the Vatican hotel that is going to now be their home until the world's 1.1 billion Roman Catholics have got a new leader. The conclave starts Monday after the 115 red-robed cardinals join a formal procession into the Sistine Chapel, where efforts to maintain the secrecy of their deliberations now include installing jamming devices to foil sophisticated eavesdropping equipment. Wow. My personal view is that we're going to get another conservative pope. Pope John Paul picked, handpicked the cardinals, and they're rather conservative. He made sure of that. So my bets would go toward a German conservative pope. Just a wild guess. Iraqi security forces, backed by U.S. troops, had the town of Madain surrounded Sunday after reports of Sunni militant kidnappings of as many as a hundred Shiite residents. But apparently, there were growing indications the incident had been grossly exaggerated, so not 100 kidnapped. Yet they don't have a number for us now. Here's a weird one: a seven-story wave that'd be a rogue wave damaged a cruise ship returning from the Bahamas over the weekend. It smashed windows, flooded more than 60 cabins, injured four passengers. The Norwegian Dawn was diverted from its route when the ship ran into rough weather on the way back to New York on Saturday. The 965-foot-long vessel docked in the Charleston Harbor for repairs and departed for New York early Sunday after a Coast Guard inspection. Was back in New York by noon on Monday. Can you imagine that? A seven-story high wave. These rogue waves are more common than the world knows. Satellites, as a matter of fact, did a recent confirmation of that fact. That you know that these rogue waves are far more common, and I think if you talk to people who have been in the navy, they'll tell you it's true. And sailors live in fear of these gigantic, sometimes hundred, hundred, hundred and fifty-foot high waves that seem to come out of nowhere for no particular reason. Kaboom! Even to a large cruise ship like that, potentially devastating. So it broke windows, and a lot of people got water in their cabins, and I'm sure they were quite shocked. Back in a moment. Next. Very shortly, we will begin open lines for the the balance of this hour. So, if you have something you'd like to get on the air, something of intense interest to the audience, then you might want to start dialing now. Indonesian scientists have placed 11 volcanoes under close watch after a series of powerful quakes awoke intense subterranean forces and increased the chances of a major eruption. Well, that figures, huh? In the Sumatra area, where of course now they've had two extremely major quakes, one with an associated tidal wave tsunami that killed whoa 125,000 or 30,000 people-a lot of people. the The fact that these volcanoes would be awakening is not a great surprise, now is it? Tens of thousands of people have spent yet a third night in temporary camps after fleeing the slopes of Mount Talang on Sumatra, Sumatra Island, where hot ash has been raining down since Monday. How'd you like to have that hot ash raining down on you? On Wednesday, Krakatoa was put on alert status amid warnings of poisonous gas emissions. A similar warning earlier issued on yet another island near the West Java city of Bandung, which will be next week hosting more than fifty heads of state. Probably fifty very nervous heads of state, as a matter of fact. Eugene Island. Now, this I'm going to read you this story, but I don't, frankly, put much credence in it. But I'm open-minded, and so I'll read it to you. This is what's going around right now. You can tell me whether you believe it or not. I I don't. I'll give you what I feel might be the explanation for this, but I think the overall conclusion is way wrong. Eugene Island is an underwater mountain located about 80 miles off the coast of Louisiana in the Gulf of Mexico. In 1973, they struck oil. An offshore platform, Eugene, 330 feet, was erected. The field began production at 15,000 barrels a day. Then gradually fell off, as is normal, to about 4,000 barrels a day in 1989. Then a surprise: it reversed itself and increased production to 13,000 barrels a day. Probable reserves have been increased to 400 million barrels from sixty million, the field appears to be filling from below, and the crude is coming up today. Well, it's from a geological age very different from the original crude, which leads to the speculation that the world has limitless supplies of petroleum. And it goes on. But this is some of the stuff that's running around the internet today, and I want to take issue with it. I think what they claim here certainly is possible. That is to say, that a field that that began having only reserves of so much has somehow released an adjacent field, or perhaps one below, or whatever, and this particular field is refilling on that basis, but I don't think for one second that the world's oil reserves are replenishing themselves. That something deep within the earth is just throwing oil back up again. I wish it were true. I even hope it's true, but I don't think it's true. And I don't think the average geologist in America or anywhere in the world believes it's true. But I do believe this story. The first recorded sighting of earthquake lights dates back to 373 B.C. in Greece. Have you heard of them? Earthquake lights, but stories have long been told of strange lights in the sky before, during, and after an earthquake. Today, their existence is an accepted fact, although the mechanism that generates them is still very much a mystery. The first known scientific investigation of earthquake lights took place in the 1930s, and in the 1960s, earthquake lights were well documented in a series of photographs taken in Japan. So, it's not just what people have seen, but it's also what they have photographed. The lights are most evident in the middle of a quake. People who have seen them sometimes describe them as searchlights, sometimes fireballs, sometimes lightning. Other witnesses describe them as consisting of beams and columns of light, and still others report that report clouds that were illuminated during earthquakes, or simply an eerie glow in the sky. Now, I'll buy that. I would think when tectonic plates are rubbing against each other, the forces are so enormous that electromagnetic energy of some sort is probably generated. Anytime you have that kind of friction, you're bound to be getting electromagnetic energy, wouldn't you think? So. So, yeah. I think that it's something we all might watch for. Those of us in earthquake zones, trying to have a camera ready. Now that's that's like saying, make sure when you see that UFO that you've got a camera. I saw not one but two, and did I? Well, actually, in the second one, I did run to get a camera, and by the time I got back, it had zoomed south like a bat out of hell. So I tried in the second instance, but nobody's ever going to have a you know a camera handy. Although with today's millions and millions of digital cameras out there, you may get lucky and you may get a photograph of these earthquake lights. I'd love to see it, wouldn't you? Just a quickie. Questions that really, really, really need answers. For example, who do you suppose was the first person to look at a cow and say to themselves, " Hey, I think I'll squeeze them these these dangly things here and drink whatever comes out." Who was the first person to say, " See that chicken there? I'm going to eat the next thing that comes out of its backside." Why? Why is there a light in the fridge, but not in the freezer? Now, I love that one. Think about that. Why in heaven's name do they put a light in the in the refrigerator but not in the freezer. If Jimmy cracks corn and no one cares, why is there a song about him? Can a hearse carrying a corpse drive in the carpool lane? Oh, that's that's perhaps in poor taste, isn't it? You have a hearse, so you can get in the carpool lane. No. Why do people point to their wrist when asking for the time, but don't point?
 
 [00:17:45] Art Bell:  
 I can't. I can't read this one on the air. Point to another area to find out where the bathroom is. Oh, gee. Questions that that really need answers. I I have many more, and I'll dribble them in. I liked the first one. The first person to look at the cow and say, " I think I'll squeeze these dangly things here and drink whatever comes out." First time caller line, you're on the air. Hello.
@@ -77,10 +74,7 @@ Yes, in my vision, he did.
 Did its little jowls move as it spoke? Or
 
 [00:26:05] Caller 2 (Dan):  
-No, I just
-
-[00:26:06] Caller 2 (Dan):  
-Saw a face.
+No, I just Saw a face.
 
 [00:26:07] Art Bell:  
 And so this was totally mind to mind.
@@ -92,15 +86,11 @@ I would say telepathy or something like that. You know, gotcha. So I thought, we
 Holy mackerel! Well, that's that's a serious story. That's really a serious story, man.
 
 [00:26:49] Caller 2 (Dan):  
-I've been
-
-[00:26:50] Caller 2 (Dan):  
-Wanting to tell you this for a long time.
+I've been Wanting to tell you this for a long time.
 
 [00:26:52] Art Bell:  
 Well, I'm sure glad you made it through.
 
-[00:26:54] Art Bell:  
 That's a whopper, no kidding. That's a beaut. Thank you very much.
 
 [00:26:58] Caller 2 (Dan):  
@@ -155,7 +145,7 @@ In what kind of vehicle?
 Just in a big truck, in a semi.
 
 [00:28:44] Art Bell:  
-In a semi. All right. Well, here let me give you what I got. Listen carefully. On my on my RV, I have a very unusual structure. It's a loop antenna that extends. I don't know about about nineteen or twenty inches above the RV all the way around. You you know what I ought to do? I'll I'll tell you what I'll do. At the top of the next hour, if I can find it, I'll get the picture of what my RV looks like, and I'll put it up for you. You can see it for yourself. It's really weird, and wherever we go, we get questions about it. But it's an incredibly effective antenna, and you might do the same thing on a truck. You certainly would be able to do the same thing on a truck. And and what it is is an antenna that sticks up and goes all the way around. I mean, there's nothing to match. A lot of wire. None of these little vertical antennas that everybody sees the truckers with for 10 meters or whatever are worth a hoot on the lower frequencies compared to an antenna like I'm going to show you. I'm going to go ahead and get the picture and put it up on the webcam in a few minutes, top the hour when I have a moment, and you can take a look at it. So that's what I would recommend as optimal. Second to that, of course, you can put up the typical whips or screwdrivers, so-called. But I do favor what I've concocted, weird as it may be, and I will show it to you at the top of the hour. East of the Rockies, you're on the air. Hi. Hello.
+In a semi. All right. Well, here let me give you what I got. Listen carefully. On my on my RV, I have a very unusual structure. It's a loop antenna that extends. I don't know about about nineteen or twenty inches above the RV all the way around. You you know what I ought to do? I'll tell you what I'll do. At the top of the next hour, if I can find it, I'll get the picture of what my RV looks like, and I'll put it up for you. You can see it for yourself. It's really weird, and wherever we go, we get questions about it. But it's an incredibly effective antenna, and you might do the same thing on a truck. You certainly would be able to do the same thing on a truck. And and what it is is an antenna that sticks up and goes all the way around. I mean, there's nothing to match. A lot of wire. None of these little vertical antennas that everybody sees the truckers with for 10 meters or whatever are worth a hoot on the lower frequencies compared to an antenna like I'm going to show you. I'm going to go ahead and get the picture and put it up on the webcam in a few minutes, top the hour when I have a moment, and you can take a look at it. So that's what I would recommend as optimal. Second to that, of course, you can put up the typical whips or screwdrivers, so-called. But I do favor what I've concocted, weird as it may be, and I will show it to you at the top of the hour. East of the Rockies, you're on the air. Hi. Hello.
 
 [00:30:19] Caller 4:  
 Hello.
@@ -190,7 +180,6 @@ That's that's even worse.
 [00:31:53] Caller 5:  
 Yes. I wish I could have a camera when she does this ever again.
 
-[00:31:59] Caller 5:  
 Couldn't believe it. And other thing is, I agree with you. The biodiesel, I mean, I necessity, it's there. It's going to happen. So I'm all for smelling French fries as you drive.
 
 [00:32:15] Art Bell:  
@@ -230,10 +219,7 @@ Good morning.
 My name is Paul, calling out of Columbus, Ohio, and I have a question about, or actually, just seeking information about Zecharia's vision, the Earth, Moon, and the Mars Moon.
 
 [00:34:58] Art Bell:  
-What
-
-[00:34:59] Art Bell:  
-About that?
+What About that?
 
 [00:35:00] Caller 6 (Paul):  
 I don't know much about the subject. Well,
@@ -260,10 +246,7 @@ Basically, yeah, mothership, I guess, for the Zeta Reticulans, I think they're c
 You know, I think you've got some things mixed up here.
 
 [00:35:32] Caller 6 (Paul):  
-Probably
-
-[00:35:33] Caller 6 (Paul):  
-Do. I don't know much about the subject.
+Probably do. I don't know much about the subject.
 
 [00:35:34] Art Bell:  
 Zeta Reticulans, I don't think are occupying our moon, and I don't think the moon is a Death Star. Is just our moon, and I think there are pretty good, pretty good evidence to indicate the moon was actually carved out of the Earth at some point by something big, by some very large collision. The moon is a Death Star. There is a concept. First-time caller line, you're on the air. Hello.
@@ -367,7 +350,6 @@ Well, I don't know. It might, or something askew with the power plant might. Aga
 [00:41:42] Caller 9 (Ed):  
 Hi there, Art.
 
-[00:41:43] Caller 9 (Ed):  
 This is Ed in Los Angeles. Maybe we should have a biodiesel day. And have you heard anything about a boycott of by the truckers of diesel fuel or anything like that?
 
 [00:41:55] Art Bell:  
@@ -377,7 +359,7 @@ No. And I don't see how realistically they could do that. These truckers have a 
 Oh, yeah. Well, I saw on some website some boycott, and did you ever put any biodiesel in your camper?
 
 [00:42:14] Art Bell:  
-No, in my RV, no. We haven't ever; we've never yet passed a location where they're selling it. But I can guarantee you that the first time we do, we're going to fill up and give everybody a report. I mean, we're we're bound to do that. There's one I think the closest is in Northern Nevada or something. Somebody looked it up for me. So as soon as we get the opportunity, we're going to fill up and give it a try.
+No, in my RV, no. We haven't ever; we've never yet passed a location where they're selling it. But I can guarantee you that the first time we do, we're going to fill up and give everybody a report. I mean, we're bound to do that. There's one I think the closest is in Northern Nevada or something. Somebody looked it up for me. So as soon as we get the opportunity, we're going to fill up and give it a try.
 
 [00:42:39] Caller 9 (Ed):  
 Great. Yeah. Well, let's hope we get the soybeans instead of the oil from the Middle East.
@@ -418,7 +400,6 @@ Well, the the idea of it was is that they were trying to show that there was som
 [00:54:10] Art Bell:  
 You're referring.
 
-[00:54:11] Art Bell:  
 You're referring to the power of prayer, so the audience understands you're talking about praying.
 
 [00:54:16] Bill Sweet:  
@@ -448,20 +429,12 @@ Okay, here's here. Yeah, I hear you. Here's a bigger question, though. We don't 
 [00:57:33] Bill Sweet:  
 I suppose the butterfly effect applies to everything. You cannot isolate thought completely.
 
-[00:57:39] Bill Sweet:  
 But we do have another experiment that was, in fact, a demonstration of how close you can get to isolating an effect, the Klingbeils took a mold and put it on a petri dish and put a string down the middle of it and rinsed it with alcohol, not enough to kill it but enough to hinder it.
 
-[00:57:59] Bill Sweet:  
-And
-
-[00:58:00] Bill Sweet:  
-There was a side A and a side B determined by the string, and a healer would determine which side they wanted to pray for. But let's say side A was the control group, but they decided to pray for side B, and they were able to show that the prayer enhanced and affirmed side B, and several more rings would grow on side B from the prayer, but side A did not grow anymore. So there is a degree to which you can isolate thought. You're not always that fortunate, but there there's an experiment where you can. Now that wouldn't mean that on some minuscule level that something else, because of the butterfly effect, isn't being affected. There's there's a lot of interesting guesses about that.
+And there was a side A and a side B determined by the string, and a healer would determine which side they wanted to pray for. But let's say side A was the control group, but they decided to pray for side B, and they were able to show that the prayer enhanced and affirmed side B, and several more rings would grow on side B from the prayer, but side A did not grow anymore. So there is a degree to which you can isolate thought. You're not always that fortunate, but there there's an experiment where you can. Now that wouldn't mean that on some minuscule level that something else, because of the butterfly effect, isn't being affected. There's there's a lot of interesting guesses about that.
 
 [00:58:44] Art Bell:  
-Well, you said that
-
-[00:58:44] Art Bell:  
-The butterfly effect that refers to a butterfly flapping its wings in South America causing a windstorm ultimately in Australia or something like that.
+Well, you said that the butterfly effect that refers to a butterfly flapping its wings in South America causing a windstorm ultimately in Australia or something like that.
 
 [00:58:53] Bill Sweet:  
 That's correct.
@@ -509,19 +482,13 @@ Really?
 Oh yes, and science is inadequate to measure spiritual things and things like that, and just anything you can imagine-it's-it's really something. I've-I've lost friends over it, and it's-it's.
 
 [01:01:38] Art Bell:  
-Bill,
-
-[01:01:38] Art Bell:  
-How was how was the even the immediate area aware enough of what you were doing to take up this effort against it? Well, was it in the press or what?
+Bill, how was how was the even the immediate area aware enough of what you were doing to take up this effort against it? Well, was it in the press or what?
 
 [01:01:52] Bill Sweet:  
 Oh, well, we have quite a few things in the press. In my book, for instance, *A Journey into Prayer*, I have a whole chapter there on our connections to politics. The president of Spindrift was a guy who ran for the Republican candidate as governor of Colorado, and the only thing John Andrews-the only thing they could find bad about him was his connections to a bunch of kooks, so called, that prayed for plants in a laboratory and thought they got results, and they that was the chief thing they picked on him through the whole election, and that got all over the national press. We were in we were in the Washington Post.
 
 [01:02:27] Art Bell:  
-Well, that that answers my question. That's how they glommed onto you, and so they hated your guts, basically, meaning the religious side, and then of course there was the other side, the scientists, and
-
-[01:02:41] Art Bell:  
-I imagine they were equally upset.
+Well, that that answers my question. That's how they glommed onto you, and so they hated your guts, basically, meaning the religious side, and then of course there was the other side, the scientists, and I imagine they were equally upset.
 
 [01:02:46] Bill Sweet:  
 It's a I'm sure you know about this. It a lot of the skeptics are claim they're atheists and everything else, but actually, I've seen equal amounts of fundamentalism from the skeptics as I had from the so-called religious fundamentalists-they just go berserk on things like this.
@@ -536,10 +503,7 @@ Yes. Oh, sure. I think some scientists are-I call them scientific supremacists. 
 Well, that person might have a point. I'd have to.
 
 [01:03:39] Bill Sweet:  
-Might
-
-[01:03:39] Bill Sweet:  
-Have a point, yeah.
+Might have a point, yeah.
 
 [01:03:41] Art Bell:  
 When you look around at some of the consciousness at work in individual minds-it's worry, it's concern.
@@ -701,7 +665,7 @@ I find them very encouraging, and there was just a meeting of eight or ten of th
 Oh yes,
 
 [01:23:40] Bill Sweet:  
-And and and they got together, and they're they're not going to be too strong in how they feel about it because then the skeptics will jump on you. But they really think there's something there that it's you know there's a there's a problem with the signal to noise level and some of those things, but there's enough evidence to show that something is going on.
+And and and they got together, and they're not going to be too strong in how they feel about it because then the skeptics will jump on you. But they really think there's something there that it's you know there's a there's a problem with the signal to noise level and some of those things, but there's enough evidence to show that something is going on.
 
 [01:24:00] Art Bell:  
 I'll say
@@ -791,7 +755,7 @@ Was this look? If I get into an area too personal, you let me know. All right, b
 It was, and I've never heard of anything like that before. Have you, a father?
 
 [01:34:50] Art Bell:  
-Yeah, I've I've heard of mutual suicide pacts, but father
+Yeah, I've heard of mutual suicide pacts, but father
 
 [01:34:53] Bill Sweet:  
 And son.
@@ -842,7 +806,7 @@ Of of how it happened.
 No, of why it happened. I want to under. I want to understand what thinking drove these men, father and son, to commit suicide that way. What what were their reasons?
 
 [01:36:55] Bill Sweet:  
-Well, okay, I'll I'll do my best.
+Well, okay, I'll do my best.
 
 [01:36:57] Art Bell:  
 Please
@@ -989,7 +953,7 @@ Well,
 Or roughly,
 
 [01:42:09] Bill Sweet:  
-sixty-five and thirty-five.
+Sixty-five and thirty-five.
 
 [01:42:11] Art Bell:  
 Sixty-five and thirty-five. They were doing these extended experiments in prayer and its effect on different things, living things, flowers. Do you know?
@@ -1143,7 +1107,7 @@ Almost no original thinking, huh?
 Almost no original thinking; hardly none. And that
 
 [01:56:08] Art Bell:  
-We're we're mouthpieces, pieces for the collective.
+We're mouthpieces, pieces for the collective.
 
 [01:56:12] Bill Sweet:  
 We're mouthpieces for the collective, and what we find that in this case, we find that we're how the brain is formed and everything, and how it dictates things to us, and so it's very hard to get by that hardware, just like in the movie The Matrix. Yes, you think this is all very real and everything, but how do you break through that to find the real thing? It's very hard because the very thing you're using to think this through with is the brain, and that's what your hindrance is.
@@ -1391,7 +1355,7 @@ Is it me?
 Yeah, it's you.
 
 [02:15:25] Caller 10:  
-Okay. I wanted to say that American Indians already know all about this. We've we've known this for years about the power of prayer. We don't pray for ourselves. We pray for everyone, but ourselves. But the thing I wanted to let you know is to stay on course. Don't let anybody throw you off? It's because they're afraid. They're afraid you're going to find out the truth.
+Okay. I wanted to say that American Indians already know all about this. We've known this for years about the power of prayer. We don't pray for ourselves. We pray for everyone, but ourselves. But the thing I wanted to let you know is to stay on course. Don't let anybody throw you off? It's because they're afraid. They're afraid you're going to find out the truth.
 
 [02:15:48] Art Bell:  
 Well, if you had to make a guess on about what happened to the Klingbeils, I mean that that's so awful and dramatic that what would you guess?
@@ -1661,7 +1625,7 @@ This is really odd and chilling stuff, and I guess it's been probably haunting y
 Yes, and I've had. I'll give give you some of the quotes that people have told me that I
 
 [02:32:08] Art Bell:  
-Hold. Hold on to those, and we'll we'll come right back from the high desert. Good morning, I'm Art Bell.
+Hold. Hold on to those, and we'll come right back from the high desert. Good morning, I'm Art Bell.
 
 [02:34:33] Ross Mitchell:  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2025,7 +1989,7 @@ I see. All right. Well, but anyway, small stuff.
 So the thing is, small stuff. By the way, my mom and sister are ham operators too. I forgot to tell you that.
 
 [02:53:36] Art Bell:  
-Well, perhaps one day we'll run into each other on one of the bands. I tend to hang out on thirty-eight forty on seventy-five meters, and I'd I'd love to hear you get an antenna up that would do that and and be able to talk to you.
+Well, perhaps one day we'll run into each other on one of the bands. I tend to hang out on thirty-eight forty on seventy-five meters, and I'd love to hear you get an antenna up that would do that and and be able to talk to you.
 
 [02:53:49] Bill Sweet:  
 We have to work on that. So I just hope that we can all tip the world consciousness in the right direction and get away from all this bad stuff going on.

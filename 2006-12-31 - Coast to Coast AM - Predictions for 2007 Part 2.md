@@ -7,10 +7,7 @@
 From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, whatever the case may be. As the as the new year rushes across the continent, a couple of hours away here on the West Coast, about a million people, one million people jammed Times Square and whooped it up and brought in 2007. Now I suppose it's just past the Midwest and headed toward the Mountain States. That's the good news. The bad news: three thousand dead in Iraq so far. That that makes the number of American Americans who have died in the Iraq War, three thousand, three thousand now. That's in forty-six months, folks. Saddam buried in the village of his birth, or if you're a conspiracy buff, running around in South America somewhere, I suppose. Hamas cites progress in prisoner talks. Believe that when you see it. Stream of visitors, of course, paying respect to the late President Ford. It seems as though a fleet of small planes is required to canvass snow-covered roads in Colorado today, looking for people stranded after a powerful, yet another powerful storm piled up to ten-foot-high high drifts. Can you imagine that? I'm sure you saw the pictures of the the big rigs stuck on I-40. God, what a mess that must have been. And that's about it. That's all I care to give you in the in the way of world news. What what we're going to do tonight? I would like to welcome you to Predictions by You, 2007, Part Two. Now, here's the way it works. In case you missed last night's program, there there are a few rules. Only one prediction per customer. In fact, tonight I'm going to get very strict. Anybody trying to slip in a second prediction will have their first prediction cancelled. Okay, that's strict. One prediction per customer. That's one. Two is only on-air predictions are recorded. Now I know you will send them on fast blast. You will send them on email. You will throw them into my driveway. Whatever they are, they will not be recorded unless they're actually here on the air. That way, there is no hanky panky going on because we all get to record them. They're a matter of very, very public record, and baby, if you get a hit, the whole world knows about it. Now, just one more thing, please. Only. only predictions from your very psychic center. No hopes, no political aspirations. Just physical, psychic centered. I sat here and it came to me, Art. And here's what's going to happen in 2007. Now, if you want to talk about a fleet of UFOs landing, that's fine. We get it every year, but it's likely to be a bonk. Now, I'll tell you what. Last year was not good. I mean, we're going to go through. I'm going to go through some more right now, just to give you an idea. Okay? Then we'll take a break and we'll start doing 2007 again. All right, here's a few examples. 51, number 51 last year. DJ from Chicago, Ageism. He said a new youth rights movement gains traction. I I'm gonna be really generous, and I'm gonna give that a ding. I'm gonna say ding ding ding to that because I can't to many others. 52, Mark from Washington, Hezbollah fires dirty bomb into Israel. Bonk. Caller from Quebec, number 53, a nuclear accident or event causes toxic winds to blow across southern China. Bonk.
 
 [00:04:25] Art Bell:  
-I
-
-[00:04:26] Art Bell:  
-Think now if I get any of these wrong, feel free to get me. Fifty-four major earthquake in New York at the mouth of the Saint Lawrence River. I believe that would be a bonk. Fifty-five Derek from Alberta. A new pope will be John Paul the Second. He wasn't dead after all. Well, that really is a bonk. Fifty-six Rob from Arkansas said solar activity will be world news. Ding, ding, ding. Thank God, here's a ding. Congratulations, Rob. It certainly has been news. Fifty-seven Dan from Florida. A weather cataclysm, bird flu, and global war. Well, we've had a few weather cataclysms, certainly in Southeast Asia. No question about that. Bird flu, kind of in hiatus. Global war, no. We're going to call that a bonk. Fifty-eight, Bruce in California. Collapse of the Democratic Party is imminent. Well, that sounds like one of those hopeful things from Bruce in California. And looking at the midterm elections, I would say bonk. Fifty-nine, Peter from Michigan. Some harbor somewhere will be attacked. Were there any harbors attacked? I don't think so. Tentative bonk. Sixty, Paul from Arizona. America will enter a civil war in November of two thousand and six. Unless I missed it, that's a big bonk. Sixty-one, would be Willow from Manitoba. Space technology will give us a medical breakthrough at the cellular level. that's tough. We have had some medical breakthroughs. Hush, I'm not sure what to do. I don't think it was space technology, though. I'm going to bonk that. Sixty-two, Mark from Texas, discovery of large vessel in the Bermuda Triangle. Bonk. Sixty-three, Jane from Colorado said, an earthquake around the New Madrid Fault causes levees to break, massive flooding in the Mississippi River area. Bonk. Getting the idea, right? Okay, we'll stop there, and after the break, we will come back and we will proceed with hopefully what will be a record year. Now, all of this is dependent on all of you doing your very best. Just don't call to call. Really, really, really, reach into your psychic center and try and get me something that's really going to happen in two thousand and seven. We will be right back. All right, here we go. We will resume official recorded numbered predictions at number fifty-three. First-time caller line. It's Nancy in Las Vegas. Welcome.
+I think now if I get any of these wrong, feel free to get me. Fifty-four major earthquake in New York at the mouth of the Saint Lawrence River. I believe that would be a bonk. Fifty-five Derek from Alberta. A new pope will be John Paul the Second. He wasn't dead after all. Well, that really is a bonk. Fifty-six Rob from Arkansas said solar activity will be world news. Ding, ding, ding. Thank God, here's a ding. Congratulations, Rob. It certainly has been news. Fifty-seven Dan from Florida. A weather cataclysm, bird flu, and global war. Well, we've had a few weather cataclysms, certainly in Southeast Asia. No question about that. Bird flu, kind of in hiatus. Global war, no. We're going to call that a bonk. Fifty-eight, Bruce in California. Collapse of the Democratic Party is imminent. Well, that sounds like one of those hopeful things from Bruce in California. And looking at the midterm elections, I would say bonk. Fifty-nine, Peter from Michigan. Some harbor somewhere will be attacked. Were there any harbors attacked? I don't think so. Tentative bonk. Sixty, Paul from Arizona. America will enter a civil war in November of two thousand and six. Unless I missed it, that's a big bonk. Sixty-one, would be Willow from Manitoba. Space technology will give us a medical breakthrough at the cellular level. that's tough. We have had some medical breakthroughs. Hush, I'm not sure what to do. I don't think it was space technology, though. I'm going to bonk that. Sixty-two, Mark from Texas, discovery of large vessel in the Bermuda Triangle. Bonk. Sixty-three, Jane from Colorado said, an earthquake around the New Madrid Fault causes levees to break, massive flooding in the Mississippi River area. Bonk. Getting the idea, right? Okay, we'll stop there, and after the break, we will come back and we will proceed with hopefully what will be a record year. Now, all of this is dependent on all of you doing your very best. Just don't call to call. Really, really, really, reach into your psychic center and try and get me something that's really going to happen in two thousand and seven. We will be right back. All right, here we go. We will resume official recorded numbered predictions at number fifty-three. First-time caller line. It's Nancy in Las Vegas. Welcome.
 
 [00:07:21] Caller 1 (Nancy):  
 Hi, Art. I'm glad you're back.
@@ -88,10 +85,7 @@ No, it would be. Are you truly reaching into your psychic center, or is it is it
 No, it is definitely a matter of a first in U.S. history, and it is most definitely a psychic.
 
 [00:12:48] Art Bell:  
-Well, it's quite a thought. All right, all right. Thank you very, very much. And it is now officially recorded. You imagine that Hillary? You have to admit it's possible she could be elected, and then turn around and make Bill Clinton the vice president. So he would have been then president and vice president. That
-
-[00:13:14] Art Bell:  
-Would make a very strange, perhaps even disturbing kind of U.S. history. And I, I hate to admit that sort of constitutional ignorance, but I, I don't think with what I, I don't think there's would be any prohibition, technically, constitutionally, against her doing that, would there? Would be a horror show though. Wildcard line, you're on the air from Fresno. Hello.
+Well, it's quite a thought. All right, all right. Thank you very, very much. And it is now officially recorded. You imagine that Hillary? You have to admit it's possible she could be elected, and then turn around and make Bill Clinton the vice president. So he would have been then president and vice president. That would make a very strange, perhaps even disturbing kind of U.S. history. And I, I hate to admit that sort of constitutional ignorance, but I, I don't think with what I, I don't think there's would be any prohibition, technically, constitutionally, against her doing that, would there? Would be a horror show though. Wildcard line, you're on the air from Fresno. Hello.
 
 [00:13:45] Caller 3 (John):  
 Hi, Art. I visited your area recently. I don't get to visit your area very much, and you know, just on conventions and stuff, so you don't have much time to see the area. But I recently did, and I'm sure your wife will enjoy the countryside around there.
@@ -100,10 +94,7 @@ Hi, Art. I visited your area recently. I don't get to visit your area very much,
 Oh, there are so many beautiful areas to show her here, but she has gone now from you know the tropics, and I mean serious tropics down near the equator, where everything is green, to the opposite side of the world, in the middle of our desert. Now that's quite a change.
 
 [00:14:26] Caller 3 (John):  
-It's very cold over your way, isn't
-
-[00:14:28] Caller 3 (John):  
-It?
+It's very cold over your way, isn't it?
 
 [00:14:28] Art Bell:  
 It has been. Well, the day we arrived, the winds were doing fifty-five and sixty miles an hour. The temperature was in the twenties. Try and imagine that as your first day greeting in the U.S.
@@ -157,42 +148,21 @@ Okay. Thanks a lot. I appreciate it, and and I'm sure you guys will enjoy that a
 Well, great area. Yes, thank you very much, and that's exactly what I'm going to do. I mean, there are wonders of the world to show Airyn. The Grand Canyon, for example, Boulder Dam, Las Vegas itself. I have not yet other than you know coming in at the airport and driving at night. She didn't get to see much of Las Vegas, so she hasn't seen that yet. And of course, I've had to be here on the air, so she's not seen a whole lot. She's just sort of been adjusting and sleeping. And as you know, we both have a cold. You can probably hear the cold in my voice. It is not possible to take plane flights of the magnitude that I've been taking, and not get a cold. That's what I figured out. Not possible. East of the Rockies, Michael. I believe in Boonsboro, Maryland. You're on the air.
 
 [00:17:27] Caller 4 (Michael):  
-Listening to you on 630
-
-[00:17:28] Caller 4 (Michael):  
-W M A
-
-[00:17:29] Caller 4 (Michael):  
-L.
+Listening to you on 630 W M A L.
 
 [00:17:30] Art Bell:  
 Yes, sir.
 
 [00:17:31] Caller 4 (Michael):  
-Okay. It's going
+Okay. It's going to be revealed that the E.
 
-[00:17:32] Caller 4 (Michael):  
-To be revealed that the
-
-[00:17:33] Caller 4 (Michael):  
-E.
-
-Coli outbreaks linked with various vegetable produces in
-
-[00:17:36] Caller 4 (Michael):  
-The United States are actually terrorist attacks.
+Coli outbreaks linked with various vegetable produces in the United States are actually terrorist attacks.
 
 [00:17:40] Art Bell:  
 Oh.
 
 [00:17:41] Caller 4 (Michael):  
-And this has been going on on
-
-[00:17:43] Caller 4 (Michael):  
-A major cruise line a few years ago. They kind of ramped
-
-[00:17:45] Caller 4 (Michael):  
-It up there, and they're bringing it now into the United States.
+And this has been going on on A major cruise line a few years ago. They kind of ramped it up there, and they're bringing it now into the United States.
 
 [00:17:50] Art Bell:  
 Oh my God! I never thought of that. There were so many problems on cruise lines.
@@ -263,11 +233,7 @@ Well, it's possible. You know, they said they had a light bulb that would never 
 [00:20:29] Art Bell:  
 Right, I'm sure they did. All right, buddy, it's recorded as number fifty-seven. Here to there, like that. I'm Art Bell. All from the minds of my listeners. This is so interesting, Joe from Lagrange, Kentucky. Fast blast that Bill cannot serve as vice president since he served two terms as president. In other words, if something would happen to Hillary, he could not succeed her. Joe, you're right, but that doesn't. There's still no strict constitutional prohibition, right? In other words, if something happened to Hillary, now here's a here's fright night for you. It would make Nancy Pelosi president.
 
-[00:21:15] Art Bell:  
-I I
-
-[00:21:16] Art Bell:  
-Think I'm not a constitutional expert, but I don't think there's a prohibition on it. All right, folks, we're doing predictions for 2007. I'm Art Bell. We'll be right back. 2006 was just a terrible year for your predictions. Number 64: Castro dies in 2006. His successor allies with Mexico. Bonk. 65: Chad from Washington, Virgin, will have joint venture with NASA to dock with the ISS, the International Space Station. Bonk. Sixty-six. Donna from Arizona in two thousand and six. President Bush will be hurt, not killed, just hurt. Now, I'm going to put a bonk question mark there because there may have been some incident. I I don't recall where he fell down or something. Sixty-seven. Donald from Washington. Astronomers, he said, will find two bodies, each fifty times larger than Earth, beyond Pluto. Bizarre elliptical orbits explain why they had remained undiscovered. Bonk. Sixty-eight. Disaster will strike the Mars Recon Orbiter. Bonk. Sixty-nine. NASA implements ET technology and new spacecraft. As far as I know, that's a big bonk. Seventy. Catherine from California said that Condi Rice is expecting a baby. Father is a major figure in the current administration. It's not who you think, and as far as I know, she has not begun to show, so we'll have to bonk that. Seventy-one. Aaron from California. Pope will travel to Jerusalem. I think. I don't know about that one, Jerusalem. I don't think he did. I think that's a bonk. Seventy-two. Israel will launch a bombing attack of unprecedented magnitude against against the West Bank. Well, I think that's a ding, a ding, ding, ding, ding, a lonely little ding amongst the bonks. Seventy-three, a caller from Massachusetts says restrictions to be imposed on the internet. New world order seeks tighter information control. Ah, that's really a bonk. The internet's still cooking along. Seventy-four, Ray from Texas, bird flu will become a major epidemic in late November of two thousand and six. Thank God, that's a bonk. Seventy-five, Blair from Arizona, ha ha, Blair, mass communication outages, communication satellites will disappear. Thank goodness, that's a bonk. Seventy-six, Sue from Ohio, natural disaster or civil uprising prompts the UN to assert control in the United States. Yikes, that's a bonk. All right, back to predictions for 2007. Think hard about what you're going to say, folks. Wildcard line, Mark in Pennsylvania. You're on the air.
+I I think I'm not a constitutional expert, but I don't think there's a prohibition on it. All right, folks, we're doing predictions for 2007. I'm Art Bell. We'll be right back. 2006 was just a terrible year for your predictions. Number 64: Castro dies in 2006. His successor allies with Mexico. Bonk. 65: Chad from Washington, Virgin, will have joint venture with NASA to dock with the ISS, the International Space Station. Bonk. Sixty-six. Donna from Arizona in two thousand and six. President Bush will be hurt, not killed, just hurt. Now, I'm going to put a bonk question mark there because there may have been some incident. I I don't recall where he fell down or something. Sixty-seven. Donald from Washington. Astronomers, he said, will find two bodies, each fifty times larger than Earth, beyond Pluto. Bizarre elliptical orbits explain why they had remained undiscovered. Bonk. Sixty-eight. Disaster will strike the Mars Recon Orbiter. Bonk. Sixty-nine. NASA implements ET technology and new spacecraft. As far as I know, that's a big bonk. Seventy. Catherine from California said that Condi Rice is expecting a baby. Father is a major figure in the current administration. It's not who you think, and as far as I know, she has not begun to show, so we'll have to bonk that. Seventy-one. Aaron from California. Pope will travel to Jerusalem. I think. I don't know about that one, Jerusalem. I don't think he did. I think that's a bonk. Seventy-two. Israel will launch a bombing attack of unprecedented magnitude against against the West Bank. Well, I think that's a ding, a ding, ding, ding, ding, a lonely little ding amongst the bonks. Seventy-three, a caller from Massachusetts says restrictions to be imposed on the internet. New world order seeks tighter information control. Ah, that's really a bonk. The internet's still cooking along. Seventy-four, Ray from Texas, bird flu will become a major epidemic in late November of two thousand and six. Thank God, that's a bonk. Seventy-five, Blair from Arizona, ha ha, Blair, mass communication outages, communication satellites will disappear. Thank goodness, that's a bonk. Seventy-six, Sue from Ohio, natural disaster or civil uprising prompts the UN to assert control in the United States. Yikes, that's a bonk. All right, back to predictions for 2007. Think hard about what you're going to say, folks. Wildcard line, Mark in Pennsylvania. You're on the air.
 
 [00:24:14] Caller 6 (Mark):  
 Happy New Year, Art.
@@ -300,10 +266,7 @@ Yeah, it could be something as simple as a an update of " We Are the World," whi
 Well, music could well be the the way we communicate with an ET life form of some, you know, it's universal.
 
 [00:25:15] Caller 6 (Mark):  
-Yeah, you have so many languages in the world, and it divides us. But music is a unifying language for all of
-
-[00:25:21] Caller 6 (Mark):  
-Us.
+Yeah, you have so many languages in the world, and it divides us. But music is a unifying language for all of us.
 
 [00:25:21] Art Bell:  
 It's mathematical. It's absolutely universal. So that's a pretty cool prediction. Thank you.
@@ -324,16 +287,10 @@ Thanks for recollecting that, Les.
 Well, it's getting better and better every year, so it's good. Now, the prediction that was just made will be fulfilled, and if you listen to George's program tomorrow night, you'll find out how. If you had accepted the prediction I made last year between number eighty-five and eighty-six, I had predicted that I would call in tonight to reveal to you and the rest of the world the identity of the Antichrist. But you didn't accept it because you said it wasn't fair for me to predict what I was going to do. But so then I called George the next night and said things in most.
 
 [00:26:24] Art Bell:  
-Well,
-
-[00:26:24] Art Bell:  
-I still maintain that position now. Here
+Well, I still maintain that position now. Here
 
 [00:26:28] Caller 7 (Les):  
-Now, I
-
-[00:26:29] Caller 7 (Les):  
-Can understand it. I can understand, but that's not what I'm going to do tonight. I'm going to.
+Now, I can understand it. I can understand, but that's not what I'm going to do tonight. I'm going to.
 
 [00:26:34] Art Bell:  
 Okay.
@@ -342,10 +299,7 @@ Okay.
 I'm going to predict that you will realize your true calling in life during the month of April into May, and this will happen as the events that I will give to George tomorrow night are fulfilled, and it'll be three very distinct events. Nothing subjective. Three very distinct events in the lives of three very prominent people.
 
 [00:27:01] Art Bell:  
-How
-
-[00:27:01] Art Bell:  
-Do you know? How do you know you're going to get through to George tomorrow night?
+How do you know? How do you know you're going to get through to George tomorrow night?
 
 [00:27:04] Caller 7 (Les):  
 How did I know I was going to get through to you tonight?
@@ -368,11 +322,7 @@ We have come to a time now where, in the last forty years here in the United Sta
 [00:27:58] Art Bell:  
 All right, I will I will accept and write down that Art helps kill abortion. I'm absolutely anti-abortion, but and I and I'll tell you why. I had an opportunity. I think I mentioned to you that in the first trimester, Airyn is now in her second trimester. In the first trimester, after only, let me see if I can get it right. I think that it was ten weeks. At ten weeks, Airyn had an ultrasound, and it was the most remarkable thing that I've ever seen in my whole life. I was allowed to go in, and I just sat there and I looked at the screen, and the very wonderful Philippine doctor that we had pointed at the screen, and unmistakably, you could see this quick little heart beating.
 
-[00:29:00] Art Bell:  
-That's
-
-[00:29:03] Art Bell:  
-A poor imitation of a heart beating. It was really only a light, to be honest with you, blinking like it very quick, and that was the baby's heart beating, and that was only a few weeks. Now, excuse me, but that's life. I just I don't see how you can argue. That's not life. If we hold life sacred in this country, and we do, then how can we excuse abortion? And particular and and this was only a few weeks, folks. You know, the baby's got a heart. It's alive. It's beating. It's going to be everything. It's going to be all the genetics are in place. Perhaps not all organs are formed to maturity and and so forth and so on. But unmistakably, it's life. That's all I'll say about that. But I, I was absolutely astounded. Let us go to the well. Let's see, west of the Rockies, I guess. That would be Charlie in Ogden, Utah.
+That's A poor imitation of a heart beating. It was really only a light, to be honest with you, blinking like it very quick, and that was the baby's heart beating, and that was only a few weeks. Now, excuse me, but that's life. I just I don't see how you can argue. That's not life. If we hold life sacred in this country, and we do, then how can we excuse abortion? And particular and and this was only a few weeks, folks. You know, the baby's got a heart. It's alive. It's beating. It's going to be everything. It's going to be all the genetics are in place. Perhaps not all organs are formed to maturity and and so forth and so on. But unmistakably, it's life. That's all I'll say about that. But I, I was absolutely astounded. Let us go to the well. Let's see, west of the Rockies, I guess. That would be Charlie in Ogden, Utah.
 
 [00:30:12] Caller 8 (Charlie):  
 Hi, how are you doing, Art?
@@ -396,10 +346,7 @@ You don't, for one second, though, think that President Bush would would sign on
 You know.
 
 [00:30:45] Art Bell:  
-What? What you should have said, and
-
-[00:30:47] Art Bell:  
-I'll give you an opportunity to to revise this. You could say more attempts at gun control.
+What? What you should have said, and I'll give you an opportunity to to revise this. You could say more attempts at gun control.
 
 [00:30:53] Caller 8 (Charlie):  
 Okay, I'll agree with that. I'll agree.
@@ -603,10 +550,7 @@ Okay, it. You don't actually. I guess I shouldn't ask.
 What?
 
 [00:41:19] Art Bell:  
-Know who it
-
-[00:41:20] Art Bell:  
-Is? What it would be? No, I don't want to know who.
+Know who it is? What it would be? No, I don't want to know who.
 
 [00:41:23] Caller 13 (Catherine):  
 I don't know who it is, and I don't know what it would be either. And I know shockingly little about the U.S. Supreme Court justices, too.
@@ -621,13 +565,7 @@ Well, I was. It. I was trying to think of a prediction. I was just doing, like y
 Well, bless your heart for the effort, and as a result of it, it is now number sixty-five.
 
 [00:42:04] Caller 13 (Catherine):  
-Great, well,
-
-[00:42:05] Caller 13 (Catherine):  
-Thank
-
-[00:42:05] Caller 13 (Catherine):  
-You. Happy New Year!
+Great, well, Thank you. Happy New Year!
 
 [00:42:07] Art Bell:  
 You're very welcome, and Happy New Year to you. There, it's not eleven eleven anymore. It's now just eleven twelve. I just happened to look up, and it was eleven eleven. I thought, that'll bring some emails. The New Year is now racing toward the U.S. West Coast, and and it's going to be interesting to see yet another year arrive. And I'm hoping that this coming year is it. Well, it has a lot of promise, of course, for me. Even at my age, I've got a youngster on the way. Actually, I've got one as a wife, and then I've got a youngster on the way, and that would certainly be a great joy for me. I just can't tell you; it would be a gigantic joy. And you know, I can start to to feel the baby now. It's just beginning to protrude a little bit and show itself as a baby. It's pretty exciting stuff. Anyway, onward. Let's go to west of the Rockies, I guess, and in New Mexico. Good morning.
@@ -723,13 +661,7 @@ Well, you may want to know why, but then I'd be going into another.
 No, no, go ahead. Oh, well, I don't want another prediction, but if you want to tell me why it's.
 
 [00:44:58] Caller 14:  
-Yes, I'll tell you why. Job 41, Leviathan is the sea monster, and you can look at it as a military monster. Read submarine, and that's going to start
-
-[00:45:13] Caller 14:  
-It. And there's
-
-[00:45:15] Caller 14:  
-We have 80. Russia has 52. China has 69. Israel has three, and Iran has three. Oh, and by the way, North Korea has 88, up from 26 last year.
+Yes, I'll tell you why. Job 41, Leviathan is the sea monster, and you can look at it as a military monster. Read submarine, and that's going to start it. And there's we have 80. Russia has 52. China has 69. Israel has three, and Iran has three. Oh, and by the way, North Korea has 88, up from 26 last year.
 
 [00:45:30] Art Bell:  
 What are we talking about here? I missed what we're talking about. 28. What
@@ -828,10 +760,7 @@ That there will be crop circle-like images will appear on the White House lawn.
 That would be so cool.
 
 [00:50:22] Caller 16 (John):  
-I I don't understand it. I I can't get it out of my dreams. I don't know what it
-
-[00:50:26] Caller 16 (John):  
-Is.
+I I don't understand it. I I can't get it out of my dreams. I don't know what it is.
 
 [00:50:28] Art Bell:  
 Okay. I'm definitely recording this crop circles on White House lawn. I love it.
@@ -900,19 +829,12 @@ Absolutely. I, you know, as much of a control freak as our government is, I'm su
 Me too.
 
 [00:53:00] Art Bell:  
-All
+All right, buddy.
 
-[00:53:01] Art Bell:  
-Right, buddy.
-
-[00:53:02] Art Bell:  
 It's recorded. That is also a very, very interesting one. Now you could go a little further and suggest they will begin taxing internet usage altogether, and I'm kind of surprised they haven't. I'm very pleased that they have not yet done that. It has allowed the internet to become a wonder of the world. Now, is that overstating what the internet is? I think it is approaching a wonder of the world. Really, honestly, I do. Let's consider what it's done. Remember the days of the encyclopedia salesman knocking on your door, saying, " Sir, this is for your son and daughter's education. You have absolutely got to have a set of encyclopedias." Now, you've got to be old enough to remember that, but you don't get that knock anymore. They don't sell encyclopedias because we've got the internet. You can talk to anybody anywhere in the world. You can transfer information at the speed of light. You can video conference with, as Airyn does, her family on the other side of the world without any cost, going right past the phone companies. And phone companies can't provide a picture anyway. So the internet is doing things that I think rise almost to a wonder of the world. That said, going west to the Rockies, Lila, I believe in California.
 
 [00:54:30] Caller 18 (Lila):  
-Hi. My prediction is that Jimmy Carter will negotiate an amicable treaty with North Korea, and not necessarily with the United States, maybe with the
-
-[00:54:42] Caller 18 (Lila):  
-UN.
+Hi. My prediction is that Jimmy Carter will negotiate an amicable treaty with North Korea, and not necessarily with the United States, maybe with the UN.
 
 [00:54:43] Art Bell:  
 Okay.
@@ -1140,10 +1062,7 @@ I'm seeing somewhere close to Hawaii.
 Okay. Well, I hope that doesn't happen. Yours is prediction number seventy-seven.
 
 [01:13:23] Caller 25 (Bosco):  
-All
-
-[01:13:24] Caller 25 (Bosco):  
-Right. Have a good season, Art.
+All right. Have a good season, Art.
 
 [01:13:26] Art Bell:  
 Okay, Bosco. Thank you very much for the the call, major oil tanker leak in Pacific. You know, we've got to get going with energy, some sort of alternative energy, because as we continue to pump oil in pipelines and carry it in tankers, the inevitable the inevitable will continue to occur. West of the Rockies, again in Alaska, Frenchie. Hello.
@@ -1161,13 +1080,7 @@ Good. I'd like to say a couple things first. Thank you for shutting that woman d
 That's a little helpful. Well, I know, but he was-I think he was going past the signaling part of it in knowing what they would do. There are people who are pretty good at that kind of thing.
 
 [01:14:29] Caller 26 (Frenchie):  
-Okay, my prediction is going to be that Art Bell-that would be you,
-
-[01:14:35] Caller 26 (Frenchie):  
-sir-is going
-
-[01:14:37] Caller 26 (Frenchie):  
-To stop being a pansy about this mass consciousness thing, and you're going to start using it yourself in your program to try to get things done, like for instance, securing the border, stop abortions, have some UFO sightings over the White House-little things like that. You know, use
+Okay, my prediction is going to be that Art Bell-that would be you, sir-is going to stop being a pansy about this mass consciousness thing, and you're going to start using it yourself in your program to try to get things done, like for instance, securing the border, stop abortions, have some UFO sightings over the White House-little things like that. You know, use
 
 [01:15:00] Art Bell:  
 Can tell you right now, I can tell you right now, buddy, that you're off in Fruit Loopville yourself, because I am committed not to use it unless we're virtually looking at the end of the world.
@@ -1185,13 +1098,10 @@ Yeah, but the thing is, if you shoot it over the White House, how do you cover t
 Right. Well, you you you don't. But suppose that would start a war with, you know, some other superior race of folks.
 
 [01:16:09] Caller 26 (Frenchie):  
-You know, you do
-
-[01:16:10] Caller 26 (Frenchie):  
-A mass conscious thing, consciousness thing where nobody gets shot down and no wars get started. You know what I'm saying?
+You know, you do A mass conscious thing, consciousness thing where nobody gets shot down and no wars get started. You know what I'm saying?
 
 [01:16:18] Art Bell:  
-Right. Yeah, but you see, the problem is you cannot guarantee that. That's the problem. You simply cannot guarantee that. So there you go. I I don't know what to say to you except that bonk. I'm bonking that right now, but I'll leave it down. Actually, I'll I'll leave it right there, east of the Rockies. Frank in Queens, New York.
+Right. Yeah, but you see, the problem is you cannot guarantee that. That's the problem. You simply cannot guarantee that. So there you go. I I don't know what to say to you except that bonk. I'm bonking that right now, but I'll leave it down. Actually, I'll leave it right there, east of the Rockies. Frank in Queens, New York.
 
 [01:16:41] Caller 27 (Frank):  
 Yes, this is E Frank from Astoria, Queens, New York City. Yeah, Art. I just want to make a prediction for 2007. You know, my prediction is that they will discover a secret document in Saddam Hussein's home in Tikrit, Iraq, that will prove that one of President George W. Bush's ancestors wrote the Book of Daniel from the Old Testament through the in the 14th century.
@@ -1233,10 +1143,7 @@ Yeah. Happy New Year to you, sweetie,
 And the very same to you. Take care. That was prediction number eighty. All right, we're going to try and squeeze as many as we can in. Anthony in Alpine, California, first time caller line. You're on the air.
 
 [01:25:01] Caller 29 (Anthony):  
-Hi,
-
-[01:25:02] Caller 29 (Anthony):  
-Art.
+Hi, Art.
 
 [01:25:02] Caller 29 (Anthony):  
 Welcome back to the U.S.
@@ -1245,13 +1152,7 @@ Welcome back to the U.S.
 Thank you, sir.
 
 [01:25:04] Caller 29 (Anthony):  
-I'm listening
-
-[01:25:05] Caller 29 (Anthony):  
-To you on Streamlink, and my prediction for 2007 is
-
-[01:25:10] Caller 29 (Anthony):  
-A large number of new record high temperatures across the U.S. brought on by global warming.
+I'm listening to you on Streamlink, and my prediction for 2007 is A large number of new record high temperatures across the U.S. brought on by global warming.
 
 [01:25:16] Art Bell:  
 Yeah, I'm afraid that one is absolutely going to occur. Ah, so it's a safe bet you're making, and that actually is a concern to me because I live here in the desert that regularly experiences some of the highest temperatures. You know, I'm not far from Death Valley.
@@ -1263,10 +1164,7 @@ Yes.
 And they called it Death Valley for a very, very good reason. So, if global warming would happen to really affect this area, it could become virtually unlivable. Any reaction?
 
 [01:26:00] Caller 29 (Anthony):  
-Yes, I was thinking
-
-[01:26:01] Caller 29 (Anthony):  
-Even a new record high for Death Valley, possibly.
+Yes, I was thinking even a new record high for Death Valley, possibly.
 
 [01:26:05] Art Bell:  
 Huh. Great. Well, you just had to add that, didn't you? All right. Look, your prediction is number 81 and duly recorded.
@@ -1305,10 +1203,7 @@ All right, what have you got?
 Okay, I see a new unexpected nuclear power someplace in a small country with mountains somewhere around the world. So something unexpected, not like you know, like some group in Afghanistan or or Pakistan getting nukes or one of the Soviet republics. I see something like unexpected, like Nepal or Paraguay or Ethiopia. That's not necessarily a you know like a threat to the United States, a small country, getting nuclear.
 
 [01:28:34] Art Bell:  
-That's
-
-[01:28:35] Art Bell:  
-Very interesting, and
+That's very interesting, and
 
 [01:28:37] Caller 30 (John):  
 Mountains someplace with mountains that could like hide them easily and be
@@ -1347,10 +1242,7 @@ A prediction is that we will go either into North Korea or Tehran this year, or 
 Well, I would suspect probably more Iran than North Korea, but either one might is possible. Sure. Okay, and a question?
 
 [01:30:57] Caller 31 (Joe):  
-Yes. Will you play the Area 51 tape for us sometime on vacation? Remember where the guy? Come on, you got to play that. The guy tried to fly in there. We haven't
-
-[01:31:04] Caller 31 (Joe):  
-Heard.
+Yes. Will you play the Area 51 tape for us sometime on vacation? Remember where the guy? Come on, you got to play that. The guy tried to fly in there. We haven't Heard.
 
 [01:31:04] Art Bell:  
 Oh yeah, yeah. I You know what? The network would have a record of that, and it's not a bad idea, Joe. I'll see if we can dig it out.
@@ -1467,10 +1359,7 @@ Well, you're going to be inspired by your surroundings, and this is going to be 
 I'm already inspired by my surroundings, sir, because Airyn, of course, is pregnant. When I do smoke one of my four cigarettes a day, I go into a room where there's a fan and isolate myself, or go outside.
 
 [01:35:59] Caller 33 (Lewis):  
-You're going to do
-
-[01:35:59] Caller 33 (Lewis):  
-It.
+You're going to do it.
 
 [01:36:01] Art Bell:  
 I am gonna do it. I'm. I'm sick of it. I'm sick of it. Sick to death of it. Listen, buddy. It's number eighty-five, and it's probably gonna be a ding. Okay. Thank you very much.
@@ -1518,13 +1407,13 @@ Yeah, Bud. Bud's the name.
 I believe. Yeah, that was a ding, Bud from Michigan. Extremely rough year for U.S. automakers. More layoffs. All right.
 
 [01:39:23] Caller 35 (Bud):  
-Yeah, yeah, I'm. I'm predicting they're going to take another hit, man. I mean these these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
+Yeah, yeah, I'm. I'm predicting they're going to take another hit, man. I mean these these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
 
 [01:39:43] Art Bell:  
 Well, you know, I I saw a recent news story indicating that the American automobile industry was supposed to make a comeback this year. So, but you could be right.
 
 [01:39:54] Caller 35 (Bud):  
-I don't think it's going to. It's going to get worse for them people. I myself, I'm a security guard, and I wouldn't even want to be a security guard at a place that even made anything to do with cars because I I don't have faith in in anything to do with cars. It's sooner or later, you know, you're going to get laid off, or they're going to close your plant or something because it's dwindling down. It's getting worse. They're going to have they're they're going to offer these people another big buyout this year. You know, and it's just going to get worse and worse.
+I don't think it's going to. It's going to get worse for them people. I myself, I'm a security guard, and I wouldn't even want to be a security guard at a place that even made anything to do with cars because I I don't have faith in in anything to do with cars. It's sooner or later, you know, you're going to get laid off, or they're going to close your plant or something because it's dwindling down. It's getting worse. They're going to have they're going to offer these people another big buyout this year. You know, and it's just going to get worse and worse.
 
 [01:40:23] Art Bell:  
 That's a depressing prediction.
@@ -1599,7 +1488,7 @@ Yeah.
 Or there's 90 percent of the moderates in Iran don't like the government and don't like what they're doing.
 
 [01:44:33] Art Bell:  
-That's true. You're right about that. Okay, your prediction is number 88. And I guess I'll say this: you know, I'm a big, big fan of the U.S. Constitution, of what our country stands for, and all the rest of it. But we're no angels, and I don't, for one, I'm not that naive. We have overthrown governments. We have assassinated leaders. we've done all kinds of things. We're we're no angels, but we still have the best form of government in the world. Don't for one second doubt that. For whatever erosions have occurred in the Constitution in the Bill of Rights, there's nothing that comes anywhere close to the good old USA. That said, would we cause cause Iran to have a nuclear accident? Oh, in a CIA second. Let's go to the fourth wild card line. That would be John in Massachusetts. Hello.
+That's true. You're right about that. Okay, your prediction is number 88. And I guess I'll say this: you know, I'm a big, big fan of the U.S. Constitution, of what our country stands for, and all the rest of it. But we're no angels, and I don't, for one, I'm not that naive. We have overthrown governments. We have assassinated leaders. we've done all kinds of things. We're no angels, but we still have the best form of government in the world. Don't for one second doubt that. For whatever erosions have occurred in the Constitution in the Bill of Rights, there's nothing that comes anywhere close to the good old USA. That said, would we cause cause Iran to have a nuclear accident? Oh, in a CIA second. Let's go to the fourth wild card line. That would be John in Massachusetts. Hello.
 
 [01:45:35] Caller 37 (John):  
 Hi, Art. How are you?
@@ -1664,7 +1553,6 @@ Yes.
 [01:47:11] Caller 38 (Peter):  
 It's when the two witnesses are killed in Jerusalem. that gives us a three and a half day warning for Armageddon.
 
-[01:47:18] Caller 38 (Peter):  
 And my dream, I had, was that actually going back to you know I told you in that in that letter that that we attacked Israel. I want to show you that it's true that you know Sunni happened to be a son of Gad. Gad was one of the twelve sons of Israel or Jacob. Jacob prophesied that that at first a troop will overcome them.
 
 [01:47:47] Art Bell:  
@@ -1716,7 +1604,7 @@ I was debating on calling, but I felt I had to. And my prediction is is that a j
 Ooh. Any idea how they'll accomplish that?
 
 [01:49:24] Caller 39 (Ryan):  
-That I don't know, but I think I think that with the callers and the guests that you're you're hitting too close.
+That I don't know, but I think I think that with the callers and the guests that you're hitting too close.
 
 [01:49:38] Caller 39 (Ryan):  
 Too much.
@@ -1728,7 +1616,7 @@ Well, I guess I guess in a way that would be an ultimate both failure and succes
 I hope we're wrong, Art.
 
 [01:49:48] Art Bell:  
-Well, I hope you're wrong too. But if you're not, then it would be kind of an ultimate success, even though it would represent a failure. Actually, sir, if you think about it, it would be not just a failure of Coast, but it would be a failure of the American Constitution and the Bill of Rights, and everything else that we cherish as American citizens. So, if the CIA and FBI got together and decided they didn't, here's what I really think. I think the that coast exists, continues to exist because groups like the CIA and FBI, although I'm sure they're worried and bugged and even angry at times, we've we've had the government very angry at us, believe me. But I think they're able to kind of write us off as conspiracy kooks, UFO people, and frankly, to some degree, that is what we are. However, we're a lot more. We all know that. I think they simply kind of write us off that way, though, and that's why we continue to exist. But. knock on pressed wood, cause you never know. Wild card line, Mark from Colorado, your turn.
+Well, I hope you're wrong too. But if you're not, then it would be kind of an ultimate success, even though it would represent a failure. Actually, sir, if you think about it, it would be not just a failure of Coast, but it would be a failure of the American Constitution and the Bill of Rights, and everything else that we cherish as American citizens. So, if the CIA and FBI got together and decided they didn't, here's what I really think. I think the that coast exists, continues to exist because groups like the CIA and FBI, although I'm sure they're worried and bugged and even angry at times, we've had the government very angry at us, believe me. But I think they're able to kind of write us off as conspiracy kooks, UFO people, and frankly, to some degree, that is what we are. However, we're a lot more. We all know that. I think they simply kind of write us off that way, though, and that's why we continue to exist. But. knock on pressed wood, cause you never know. Wild card line, Mark from Colorado, your turn.
 
 [01:51:07] Caller 40 (Mark):  
 Hi, Art. Happy New Year's and Mabuhay.
@@ -1746,10 +1634,7 @@ Well, I think he had some tears in his eyes and said that it may be the year tha
 Yeah, and I think you know, I mean, being a Packer fan, and I know that you've got some memorabilia from Brett, but
 
 [01:51:43] Art Bell:  
-Oh,
-
-[01:51:43] Art Bell:  
-I've got a signed football.
+Oh, I've got a signed football.
 
 [01:51:45] Caller 40 (Mark):  
 Yeah, I know. Helmet. I mean, you know, other than winning the Super Bowl, beating the Bears is like the biggest thing, and for him to go out on that is probably to you know, to top his career. So.
@@ -1793,10 +1678,7 @@ Yes.
 Hi,
 
 [01:54:45] Caller 42 (John):  
-Art. Happy New Year to you and all
-
-[01:54:47] Caller 42 (John):  
-The listeners.
+Art. Happy New Year to you and all the listeners.
 
 [01:54:48] Art Bell:  
 And you.
@@ -1904,10 +1786,7 @@ It's going to be more nade art. I do believe, you know, that I think North Korea
 Well, I hate to say this, but I think that
 
 [02:02:57] Caller 45 (Bob):  
-Into
-
-[02:02:58] Caller 45 (Bob):  
-It.
+Into it.
 
 [02:02:58] Art Bell:  
 Yeah, but I think the United States, before we would get into a ground battle with North Korea,
@@ -1994,7 +1873,7 @@ That would take a gigantic change in mindset in the country. What do what do you
 The indications, like the ice that broke off last week in satellite photos, that's floating around out there that may hit ships, and here in Fort Lauderdale, [passage omitted] All it takes is a few feet, and hotels are underwater. And takes just one little thing like that, combined with several others around the country, to where people say, " You know what? We do have a problem here."
 
 [02:07:04] Art Bell:  
-I think that there is the light bulb is going on for more and more people. As you know, I've been involved in this now for years. I've I've known for years what was happening, and I really I can, I can feel the change. The scientists in the last couple of years have started to collectively get together and say, " Well, sorry, but it's true. It's really happening, and so they're pretty much in agreement now. There's very little dissension on the whole subject of global warming, but I think it's beginning to spread to the people. So you never know.
+I think that there is the light bulb is going on for more and more people. As you know, I've been involved in this now for years. I've known for years what was happening, and I really I can, I can feel the change. The scientists in the last couple of years have started to collectively get together and say, " Well, sorry, but it's true. It's really happening, and so they're pretty much in agreement now. There's very little dissension on the whole subject of global warming, but I think it's beginning to spread to the people. So you never know.
 
 [02:07:43] Caller 47 (Larry):  
 Well, he would be the likely person that is, you know, in office. Doesn't seem to be caught up in the current fray of diversions. He does seem to be simple, purposed, a single, purposed at this mind at this point. But I believe that people will look at him again, and he didn't exactly lose by that much of a margin the last time. So I do believe that that that will be a little bit of a surprise that we'll see in two thousand seven.
@@ -2093,10 +1972,7 @@ Yes, Airyn seems rather lovely.
 She is.
 
 [02:13:11] Caller 50 (Neil):  
-How
-
-[02:13:12] Caller 50 (Neil):  
-Old is she?
+How Old is she?
 
 [02:13:13] Art Bell:  
 Twenty-two, almost twenty. March first, twenty-three.
@@ -2147,31 +2023,19 @@ Earthquake,
 Earthquake,
 
 [02:14:04] Caller 50 (Neil):  
-New Madrid
-
-[02:14:05] Caller 50 (Neil):  
-Fault, Ohio Valley.
+New Madrid Fault, Ohio Valley.
 
 [02:14:07] Art Bell:  
 Really?
 
 [02:14:08] Caller 50 (Neil):  
-July final week. It happened at once before in nineteen 1980,
-
-[02:14:16] Caller 50 (Neil):  
-I
-
-[02:14:17] Caller 50 (Neil):  
-Was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
+July final week. It happened at once before in nineteen 1980, I was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
 
 [02:14:31] Art Bell:  
 Well, are you talking now about an earthquake like the one that made them?
 
 [02:14:35] Caller 50 (Neil):  
-It was prominent enough
-
-[02:14:36] Caller 50 (Neil):  
-To feel.
+It was prominent enough to feel.
 
 [02:14:36] Art Bell:  
 No, I know, I know. But the one you're predicting, are you talking about something the size of the one that made the Mississippi go backwards? Worse. Worse.
@@ -2207,13 +2071,7 @@ Feel it in my bones, my marrow.
 Are you going to move?
 
 [02:15:36] Caller 50 (Neil):  
-I might. Might move. Well, I've been thinking about Tennessee, but I don't know if
-
-[02:15:42] Caller 50 (Neil):  
-That's far
-
-[02:15:43] Caller 50 (Neil):  
-Enough.
+I might. Might move. Well, I've been thinking about Tennessee, but I don't know if that's far Enough.
 
 [02:15:44] Caller 50 (Neil):  
 Got relatives in found out that recently that I'm related to Davy Crockett.
@@ -2264,10 +2122,7 @@ For you. Personal prediction.
 Okay.
 
 [02:23:29] Caller 51 (Mafia Mike):  
-In
-
-[02:23:30] Caller 51 (Mafia Mike):  
-The year two thousand seven, God Almighty Himself will speak directly to you, Art. The Creator of the cosmos, the God of Abraham, Isaac, and Jacob, will speak to you directly and reveal to you directly, my friend, your final destiny.
+In the year two thousand seven, God Almighty Himself will speak directly to you, Art. The Creator of the cosmos, the God of Abraham, Isaac, and Jacob, will speak to you directly and reveal to you directly, my friend, your final destiny.
 
 [02:23:53] Art Bell:  
 Well,
@@ -2363,10 +2218,7 @@ Hello, Art. How are you doing?
 Just fine.
 
 [02:28:07] Caller 54 (Curtis):  
-I'm going to make
-
-[02:28:08] Caller 54 (Curtis):  
-A little bit of a prediction that goes against global warming. I'm almost starting to believe it because we have no snow coming into Christmas, coming into New Year's, nothing but rain. It was 14 degrees today, so my prediction I'm going to make is that it'll snow on Christmas Day here in Windsor, Ontario, next year, or in 2007.
+I'm going to make A little bit of a prediction that goes against global warming. I'm almost starting to believe it because we have no snow coming into Christmas, coming into New Year's, nothing but rain. It was 14 degrees today, so my prediction I'm going to make is that it'll snow on Christmas Day here in Windsor, Ontario, next year, or in 2007.
 
 [02:28:29] Art Bell:  
 Well, is that a prediction or is that a hope?
@@ -2401,7 +2253,6 @@ I believe Delta and U.S. Air will merge this year.
 [02:29:30] Art Bell:  
 Delta and U.S.
 
-[02:29:33] Art Bell:  
 Air merge.
 
 [02:29:34] Caller 55 (Bernard):  
@@ -2447,13 +2298,7 @@ It's ironic. Last year, I was one oh seven too.
 Well, you're not one oh seven. You're going to be one oh eight.
 
 [02:30:18] Caller 56 (Brenda):  
-Oh well, close. And you
-
-[02:30:20] Caller 56 (Brenda):  
-Gave
-
-[02:30:20] Caller 56 (Brenda):  
-Me a bing and a bong.
+Oh well, close. And you Gave me a bing and a bong.
 
 [02:30:22] Art Bell:  
 Oh. Oh really?
@@ -2465,10 +2310,7 @@ Yeah.
 What did you predict?
 
 [02:30:29] Caller 56 (Brenda):  
-I predicted
-
-[02:30:30] Caller 56 (Brenda):  
-A drought and a major find in the Coral Castle area.
+I predicted A drought and a major find in the Coral Castle area.
 
 [02:30:36] Art Bell:  
 Uh huh. That's right. Well, we certainly did have drought in North America. I don't know about Coral Castle, though. I think that was the bonk part.
@@ -2531,10 +2373,7 @@ Okay, and it's because of trucking.
 Yes, the federal governments have regulated the truckers and limited their time frame of being able to drive in one.
 
 [02:32:10] Art Bell:  
-That's
-
-[02:32:10] Art Bell:  
-True.
+That's True.
 
 [02:32:11] Caller 56 (Brenda):  
 Time span.
@@ -2570,10 +2409,7 @@ Ah, in California?
 Yeah, in San Francisco Bay Area.
 
 [02:33:54] Art Bell:  
-Oh
-
-[02:33:55] Art Bell:  
-Boy.
+Oh Boy.
 
 [02:33:57] Caller 57 (Rusty):  
 I hope I'm wrong on that. Yeah, but I the one.
@@ -2581,7 +2417,6 @@ I hope I'm wrong on that. Yeah, but I the one.
 [02:34:02] Art Bell:  
 Would it be?
 
-[02:34:02] Art Bell:  
 Do you feel like it would be a terrorist action? In other words, it's not another country launching on us, is it?
 
 [02:34:10] Caller 57 (Rusty):  

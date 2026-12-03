@@ -114,13 +114,10 @@ I was wondering if there is some kind of way to like make some kind of lightning
 [00:12:45] Art Bell:  
 A very cool idea.
 
-[00:12:46] Art Bell:  
 Look, number one, I don't think you want to use them as lightning rods. Although you could have a lightning rod on them, and I'm sure they do have lightning rods on them. They're not in favor of the wind jennies getting hit because if the wind jennies get hit, there's a lot of sensitive electronics inside, and so you you don't want that. By the way, let me stop and tell you a story. I'm sure you've all mostly heard the story of my very large antenna, right? I've got five acres here, and I have a large double loop that circles. Circles is the wrong way to put it, but encompasses five acres. It's a loop antenna. I mean, it's really, really. This baby is big. There's no question about it. On a total of thirteen towers. Now, this antenna does something pretty weird, and I'm going to outline it right now because I know it'll be a source of some discussion. This antenna has some strange properties, or maybe not strange. You know, maybe it's normal, but it has a very great deal of voltage on it. And there's a couple things I want to tell you about this. Number one, the voltage is at a minimum like 330 volts. It has components of both AC and DC, which we saw on a scope. We haven't had any real pros out here to test it. I've done about as much testing as I can do. Our local electric company was going to come out here and inspect it, test it, but they never did. It's really got enough voltage and current to knock you on your butt. Here's here's two other facts about it. Well, three other facts. Number one, that voltage is present on a clear, blue sky, no wind day. I mean, no wind, dead still. I've got a sort of a Frankenstein switch out there that I can throw to ground, and I do fast. So you you would think there would be a rise time for that voltage, but there isn't. It's there instantly. You can draw a like quarter-inch spark every time you close it to ground, and I mean even in rapid fashion. So the rise time is awfully quick. That's pretty weird, right? Then people said, well, it might be coupling from your local electric lines. I thought, well, that was a reasonable suggestion. So we tested it when we had a power failure. The voltage was still there. In fact, frankly, I view the voltage as more of a bother than anything else. But of course, it has possibilities. I have something that takes it to ground, and I did that after I lost about two or three very expensive radios. Well, three actually, very expensive. And so I have a special apparatus that takes it to ground with a choke and some other stuff goes to ground safely, discharged to ground. It's an awesome antenna. Then there's one other thing, and you might want to explain this to me. And I probably it's bad luck for me to be saying this right now, but bear in mind I have 13 towers out there. The the center tower that I feed is 100 feet better than 100 feet high. The others are, I think, 76 feet each. This is a big deal. In all the years that I've had this up, you would imagine that I would have been hit by lightning a lot of times, but it's never happened.
 
-[00:16:41] Art Bell:  
-That's me knocking on wood. It's never happened. You know, we're we're going on 15, 18 years, whatever it is. I should have been hit a whole bunch of times, but I haven't been yet.
+That's me knocking on wood. It's never happened. You know, we're going on 15, 18 years, whatever it is. I should have been hit a whole bunch of times, but I haven't been yet.
 
-[00:16:54] Art Bell:  
 On wood. Now there is a theory that having this many towers and they're all grounded may protect me against lightning. I don't know that to be true, and I could well get hit by lightning, and the whole thing could, the whole theory could go up in smoke. Me knocking again, and I tremble every time we have a big lightning storm. But it's kind of interesting if you go out in the dark and there's a thunderstorm coming over. You can see a a kind of a purplish ball of something like a plasma, little plasma ball at the top of these towers, and then there'll be a lightning strike and poof, the little purple balls are gone. So it may be protecting me, and every time I say that, I have to knock on wood because you know, as I mentioned, I tremble every time. So that's what I've got here. That's what it does, and you know, theories beyond that of what does it? You're welcome to contemplate. If anybody has serious equipment, wants to come out and test it, it is available to be tested. Call before digging. Hello there, you're on the air. Dark Matter.
 
 [00:18:15] Caller 3 (Dojo):  
@@ -439,7 +436,7 @@ Hello.
 Yeah, I just did.
 
 [00:39:10] Art Bell:  
-Okay, you're you're on a speakerphone or something. I can't understand what you're saying. Oh no. Okay. Oh yes, no, no speakerphones. All right,
+Okay, you're on a speakerphone or something. I can't understand what you're saying. Oh no. Okay. Oh yes, no, no speakerphones. All right,
 
 [00:39:19] Caller 10:  
 Hold on a minute.
@@ -562,7 +559,7 @@ Thank you.
 My question is: Is there any update or any word about Mel's hole?
 
 [00:45:22] Art Bell:  
-No, none whatsoever. I've got word out, and we're checking. you know, and we're we're sort of checking all the way to Australia because if he's around, that's where he's going to be. So I can't give you any updates.
+No, none whatsoever. I've got word out, and we're checking. you know, and we're sort of checking all the way to Australia because if he's around, that's where he's going to be. So I can't give you any updates.
 
 [00:45:39] Caller 12:  
 Okay. Another question: Have you ever, have you, or would you ever interview Travis Walton, and what do you think about his story?
@@ -679,7 +676,7 @@ Well, thank you very much for calling, and take care down there.
 Thank you very much.
 
 [00:50:13] Art Bell:  
-Mhm. Tasty Australian. It's really cool. We have listeners all over the world. The odds of you're getting through, unless we had some special number to call. You know, I'll I'll check during a break. I wonder if we have some special number where, for example, I could have people outside the country call, or time travelers. If I want time travelers, I I would like to have a special line because there are zillions of you out there. So, Okay, dark matter, you're on the air. Hi.
+Mhm. Tasty Australian. It's really cool. We have listeners all over the world. The odds of you're getting through, unless we had some special number to call. You know, I'll check during a break. I wonder if we have some special number where, for example, I could have people outside the country call, or time travelers. If I want time travelers, I I would like to have a special line because there are zillions of you out there. So, Okay, dark matter, you're on the air. Hi.
 
 [00:50:54] Caller 15 (Todd):  
 Hi, Art. Todd here, phoning from Canada.
@@ -804,7 +801,6 @@ All right, I have a question for you. Good. How did you get so into radio? Did y
 [00:58:05] Art Bell:  
 All of the above. From the time I could go around the neighborhood and collect, I did this actually. I'm not proud of it, but I went around the neighborhood collecting old radios for a charity that really did not exist.
 
-[00:58:25] Art Bell:  
 I was very young, you know, and statutes long past, and I would take them apart and build stuff, and so yeah, that's how it happened. And all my life, I've never done anything but radio.
 
 [00:58:38] Caller 17:  
@@ -991,7 +987,7 @@ Is.
 I just heard about you back last night. I had a buddy call me. Says, " Have you ever heard of this guy?" And I go, " Oh my God, no way!" Yeah. He told me I listened to you last night. That that. Welcome back, man. This is awesome to have you back.
 
 [01:11:08] Art Bell:  
-Well, thank you. We're we're trying to abbreviate that when people call, they say Roswell's. What that means is love you, nice that you're back and all that kind of stuff.
+Well, thank you. We're trying to abbreviate that when people call, they say Roswell's. What that means is love you, nice that you're back and all that kind of stuff.
 
 [01:11:18] Caller 20 (Bill):  
 Well, many Roswells. Hey, on that cow pain going on up there in South Dakota, that was because of that big storm. We had a bunch of our drivers getting through there. And
@@ -1075,7 +1071,7 @@ Really? Okay.
 No, just your your thoughts on on John Titor.
 
 [01:15:52] Art Bell:  
-Well, I'd I'd love to interview him. Those are my thoughts. You know, if he's out there and if he crosses this timeline, tell him Art Bell’s on Sirius XM wants to speak to him. Gosh, I would. I wish I had a. You know, I mean, the people who are on the lines right now really want to get through, right? So I can't really. It wouldn't be fair to have them hang up and then say " time travelers only." That just wouldn't be fair. What we need is that special line, and we will work on it. How about that? You're on the air. This is Dark matter.
+Well, I'd love to interview him. Those are my thoughts. You know, if he's out there and if he crosses this timeline, tell him Art Bell’s on Sirius XM wants to speak to him. Gosh, I would. I wish I had a. You know, I mean, the people who are on the lines right now really want to get through, right? So I can't really. It wouldn't be fair to have them hang up and then say " time travelers only." That just wouldn't be fair. What we need is that special line, and we will work on it. How about that? You're on the air. This is Dark matter.
 
 [01:16:31] Caller 22 (Wayne):  
 Art, Art Bell. It's wonderful to speak with you. Thank you. Many, many Roswells, many Rendlesham Forests, even. Yeah. Do you remember the magazine back in the nineteen eighties called Omni Magazine?
@@ -1204,7 +1200,7 @@ Well, I thought I'd like to share something with the audience. I don't know if i
 But the government hasn't started back up again yet. Well,
 
 [01:23:28] Caller 24 (Lou):  
-I don't know about that, but I know whoever their boss is or whatever at the IRS called them and said, " You know, don't worry, you're you're getting paid for all the time you're sitting here doing nothing." So I thought that might be kind of interesting.
+I don't know about that, but I know whoever their boss is or whatever at the IRS called them and said, " You know, don't worry, you're getting paid for all the time you're sitting here doing nothing." So I thought that might be kind of interesting.
 
 [01:23:45] Art Bell:  
 Well, it is interesting, and I'm going to have to verify that was somebody else because what I heard was that while most of the government was shut down, the IRS would keep going as usual. So let's have a little more from people out there. How about the rest of you? Anybody know anybody working in the IRS? The firm word I had was that the IRS would continue as usual.
@@ -1222,7 +1218,7 @@ Hey there.
 Hi. I was wanting to ask you. I know you're a real big ham operator. I'm a truck driver, and I notice, like when I'm driving down the road, if I got my CB radio, one that I can hear people in. I'll be in Ohio. I can hear people talking from California, and it was told to me that some like a phenomenon called skip, and I was wondering if you could tell me exactly how that works.
 
 [01:24:54] Art Bell:  
-I guess I could. Sure, I'll turn your radio back on and listen. We are in we're we're in a period of time right now when we should have really good skip. When you can shoot all the skip you want, of course it's not legal, but what this refers to is our ionosphere radio. When the conditions are right, it depends on the eleven-year sun cycle. We should be having fantastic radio right now, but it's not as good as it could be, and as we wish it would be. But twenty-seven megahertz, which is where CB communications occur, when the sun is right, when it's angry enough and producing sunspots, and we get flares and all the rest of it, well, that band begins to bounce instead of just going across terrain for what twenty miles at best. It suddenly begins to bounce off the ionosphere and back to Earth. So, if you were to draw a circle Earth and an ionosphere up above, and you were then to imagine your signal goes to the ionosphere and then bounces back to Earth, that's how it happens. And suddenly, you're hearing people from the other side of the country or the other side of the world, and again, it's tied into our 11-year or 22-year, depending on how you want to look at it, sun cycle. We've been all hoping the sun cycle would be a little better, a little angrier, a little better for what we call propagation, but so far it's been kind of a dud. Now, there is a school of thought that says, " Look out," because while it's been a dud so far, we are in the peak at the moment, and so the sun could suddenly let go. Well, I don't want to say an Ed Dames-style blast, but it could happen. This is Dark Matter, and you're on the air, hi.
+I guess I could. Sure, I'll turn your radio back on and listen. We are in we're in a period of time right now when we should have really good skip. When you can shoot all the skip you want, of course it's not legal, but what this refers to is our ionosphere radio. When the conditions are right, it depends on the eleven-year sun cycle. We should be having fantastic radio right now, but it's not as good as it could be, and as we wish it would be. But twenty-seven megahertz, which is where CB communications occur, when the sun is right, when it's angry enough and producing sunspots, and we get flares and all the rest of it, well, that band begins to bounce instead of just going across terrain for what twenty miles at best. It suddenly begins to bounce off the ionosphere and back to Earth. So, if you were to draw a circle Earth and an ionosphere up above, and you were then to imagine your signal goes to the ionosphere and then bounces back to Earth, that's how it happens. And suddenly, you're hearing people from the other side of the country or the other side of the world, and again, it's tied into our 11-year or 22-year, depending on how you want to look at it, sun cycle. We've been all hoping the sun cycle would be a little better, a little angrier, a little better for what we call propagation, but so far it's been kind of a dud. Now, there is a school of thought that says, " Look out," because while it's been a dud so far, we are in the peak at the moment, and so the sun could suddenly let go. Well, I don't want to say an Ed Dames-style blast, but it could happen. This is Dark Matter, and you're on the air, hi.
 
 [01:26:59] Caller 26 (Jason):  
 Yes, Hey, Art. This is Jason in South Carolina.
@@ -1432,7 +1428,7 @@ You mean Coast to Coast?
 Well, yeah. You guys had a forum up with the post post name. Oh, I see. Yeah, Keith Rand, and he struck me as a anti government kind of guy. But he made an interesting offer. He said, " Listen, I'm going back to nineteen ninety eight. If you want to email yourself, you know, three years in the past, send it to me." I was like, " Yeah, it's an interesting idea." So I did that. Ever since then, I keep experiencing timeline changes that nobody around me has any awareness of.
 
 [01:41:53] Art Bell:  
-All right, now we're we're off to the races here. When you say timeline changes, explain it to me.
+All right, now we're off to the races here. When you say timeline changes, explain it to me.
 
 [01:42:00] Caller 30 (Florida Jim):  
 Okay, I'm driving down the road, and on what I knew was an empty lot the day before is a brand new, functioning, fully stocked Walgreens grocery store or pharmacy. Wow. Then I'm driving down another road. I had this extreme déjà vu feeling. Couldn't understand what it was. It wasn't like I had been there. It was more like something's out place. A few hours later, I drive back up the same road. Another empty lot had turned into a furniture store. And all these odd little things kept happening. At first, I didn't want to say anything about it, but I was a little scared. I was going to wake up, and my wife and son were not going to be around. Nobody was going to remember them, and all this kind of stuff.
@@ -1701,7 +1697,7 @@ Round shape, perfectly balanced.
 Right. It would have to be at that with that kind of revolution at thirty-six,
 
 [02:13:27] Caller 38 (Spirit Walker):  
-thirty-six thousand RPMs. That's about the same speed as a router motor. You know, when you if you're using a router,
+Thirty-six thousand RPMs. That's about the same speed as a router motor. You know, when you if you're using a router,
 
 [02:13:35] Art Bell:  
 Right?
@@ -1820,7 +1816,6 @@ Okay.
 [02:18:30] Art Bell:  
 Thank you very very much. Oh, I'm sorry. I thought that was it. fascinating.
 
-[02:18:41] Art Bell:  
 You know that that fellow sounded serious to me, and his device sounded serious too. Hello, you're on Dark Matter.
 
 [02:18:51] Caller 39:  
@@ -2310,7 +2305,7 @@ The Roswell Few.
 Thank you.
 
 [02:51:59] Caller 51 (Marianne):  
-I had a question about my cats. I have two lovely cats who are both Gemini's, and they're they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats. Well,
+I had a question about my cats. I have two lovely cats who are both Gemini's, and they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats. Well,
 
 [02:52:32] Art Bell:  
 George, I think he does know some some astrologers. Actually,
@@ -2418,13 +2413,13 @@ Good. I'm calling from Saskatoon, Saskatchewan, a tasty Canadian.
 All right.
 
 [02:56:50] Caller 54:  
-I've I've got a story for you. I don't know what it is. Time travel, space travel. I don't know. Try it on. Okay. My friend lives 400 miles away from me. She's a girl, but we're just friends-nothing romantic. I was I was at home and I had a couple glasses of wine, and I actually fell asleep on my couch watching a football game, a college football game. So I wake up at 2:30 because the dog jumped on me and you know wanted to go outside to do her business. So I did that and went to bed. I get a phone call about 7 o'clock in the morning from my friend Rhonda, and she says to me, " Why did you leave without telling me you were going?"
+I've got a story for you. I don't know what it is. Time travel, space travel. I don't know. Try it on. Okay. My friend lives 400 miles away from me. She's a girl, but we're just friends-nothing romantic. I was I was at home and I had a couple glasses of wine, and I actually fell asleep on my couch watching a football game, a college football game. So I wake up at 2:30 because the dog jumped on me and you know wanted to go outside to do her business. So I did that and went to bed. I get a phone call about 7 o'clock in the morning from my friend Rhonda, and she says to me, " Why did you leave without telling me you were going?"
 
 [02:57:35] Art Bell:  
 Whoa!
 
 [02:57:36] Caller 54:  
-And I said, " What are you talking about?" She says, " Well, you were here last night, remember?" And I go, " What?" She said, " I was I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me. And I said, Rhonda, I'm at home. I'm 400 miles away. Right. No, no, no, no, no. You're you're pulling my leg. She said. Now I'm mad at you because now you you're telling me you know you don't believe me and you were here. Anyway, she moved back to my home city.
+And I said, " What are you talking about?" She says, " Well, you were here last night, remember?" And I go, " What?" She said, " I was I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me. And I said, Rhonda, I'm at home. I'm 400 miles away. Right. No, no, no, no, no. You're pulling my leg. She said. Now I'm mad at you because now you you're telling me you know you don't believe me and you were here. Anyway, she moved back to my home city.
 
 [02:58:12] Art Bell:  
 Yes.

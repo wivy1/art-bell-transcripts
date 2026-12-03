@@ -5,16 +5,7 @@
 **Topics:** Alien Abductions, NOVA, Earthquakes  
 
 [00:00:00] Art Bell:  
-Good morning, across all these many happy time zones, from the Hawaiian Islands and Tahiti all the way across this great land into the Caribbean and U.S. Virgin Islands, south into South America, north well to the pole, right up the pole we've been heard. Hi everybody, welcome to another edition of Friday night, Saturday morning. This I might add, of Coast to Coast AM live, onscreen rock radio throughout the nighttime. Now, I bet you're curious about what's going to happen right now. As promised, in a moment, Budd Hopkins and more. As a matter of fact, I'll tell you a little story. We're going to
-
-[00:00:41] Art Bell:  
-Leave the raucous world of politics for a little while here and talk about something else. Can you handle that? Is that a cheer I heard? It was about a week and a half ago. Let's put this all into chronological order for you. I got a call from Budd Hopkins, normally a very serene individual, investigator, investigator, best-selling author of Intruders, and Missing Time, I think probably both million sellers, toppled the list, that kind of thing, so, you know, Budd is out front, investigates and looks into things like Missing Time and people who have been abducted. And Bud was really upset, and that's putting it mildly, and said that there was a hit piece coming up on, of all things, NOVA, which most people regard as a science-oriented program devoting itself to educating the masses in the sciences. And Bud sent me a ten-page sort of brief on what is coming up on NOVA. And I'll just read from the first first page, which ought to be sort of a teaser to get going on what's about to happen. On February 27th, 1996, 27th, WGBH television will present a NOVA program entitled Kidnapped by Aliens? With an apparent question mark at the end of that, which outrageously distorts the nature of the UFO abduction phenomenon. It's fair to say that as a result of this show, NOVA has abandoned its right to be thought of as either objective, balanced, or scientific. What NOVA presented in its program on the abduction phenomenon was a, quote, deliberate mangling of the truth at the limit having absolutely nothing to do with the scientific investigation of the available data. Typically, on a show filled with hostile authority figures with little or no acquaintance with the case material,
-
-[00:02:57] Art Bell:  
-Astronomer Carl Sagan, essentially stated he believed all abduction accounts could be explained as delusions or hallucinations. Nova was obviously unconcerned that Dr. Sagan, whose uninformed opinion on the subject is well known, has yet to mount a serious investigation into even one abduction report. This Nova UFO program was designed to air during sweeps week, the period when the ratings war is at its hottest. That's quite lazy. Producers chose to begin the show in the
-
-[00:03:41] Art Bell:  
-Most sensational tabloid style imaginable with eerie music, foggy reenactments and spooky lights suggesting that Nova now sees itself as going head to head with Hard Copy and Entertainment Tonight. That's from the man you're about to hear about, from Budd Hopkins. And so that gives you some idea of The degree of, well, I'll let Bud put the word to it. I don't know what he would say. Anger, disappointment, we'll get the lead out on that in just a moment. That's what's coming up, and with Bud, the apparent subject of a part of the NOVA examination, and somebody in close contact with Budd Hopkins, and we will call him by his first name only, John. My presumption is you'll hear or hear about John on the program. So all of that coming up in just a moment. And by the way, I've also got something from Gordon Michael Scallion, which we'll get on afterward. For fairly serious message for you all. Yes, in office and what they're off. Please and the person we are going to call John. So first of all, Bud, are you there?
+Good morning, across all these many happy time zones, from the Hawaiian Islands and Tahiti all the way across this great land into the Caribbean and U.S. Virgin Islands, south into South America, north well to the pole, right up the pole we've been heard. Hi everybody, welcome to another edition of Friday night, Saturday morning. This I might add, of Coast to Coast AM live, onscreen rock radio throughout the nighttime. Now, I bet you're curious about what's going to happen right now. As promised, in a moment, Budd Hopkins and more. As a matter of fact, I'll tell you a little story. We're going to Leave the raucous world of politics for a little while here and talk about something else. Can you handle that? Is that a cheer I heard? It was about a week and a half ago. Let's put this all into chronological order for you. I got a call from Budd Hopkins, normally a very serene individual, investigator, investigator, best-selling author of Intruders, and Missing Time, I think probably both million sellers, toppled the list, that kind of thing, so, you know, Budd is out front, investigates and looks into things like Missing Time and people who have been abducted. And Bud was really upset, and that's putting it mildly, and said that there was a hit piece coming up on, of all things, NOVA, which most people regard as a science-oriented program devoting itself to educating the masses in the sciences. And Bud sent me a ten-page sort of brief on what is coming up on NOVA. And I'll just read from the first first page, which ought to be sort of a teaser to get going on what's about to happen. On February 27th, 1996, 27th, WGBH television will present a NOVA program entitled Kidnapped by Aliens? With an apparent question mark at the end of that, which outrageously distorts the nature of the UFO abduction phenomenon. It's fair to say that as a result of this show, NOVA has abandoned its right to be thought of as either objective, balanced, or scientific. What NOVA presented in its program on the abduction phenomenon was a, quote, deliberate mangling of the truth at the limit having absolutely nothing to do with the scientific investigation of the available data. Typically, on a show filled with hostile authority figures with little or no acquaintance with the case material, Astronomer Carl Sagan, essentially stated he believed all abduction accounts could be explained as delusions or hallucinations. Nova was obviously unconcerned that Dr. Sagan, whose uninformed opinion on the subject is well known, has yet to mount a serious investigation into even one abduction report. This Nova UFO program was designed to air during sweeps week, the period when the ratings war is at its hottest. That's quite lazy. Producers chose to begin the show in the most sensational tabloid style imaginable with eerie music, foggy reenactments and spooky lights suggesting that Nova now sees itself as going head to head with Hard Copy and Entertainment Tonight. That's from the man you're about to hear about, from Budd Hopkins. And so that gives you some idea of The degree of, well, I'll let Bud put the word to it. I don't know what he would say. Anger, disappointment, we'll get the lead out on that in just a moment. That's what's coming up, and with Bud, the apparent subject of a part of the NOVA examination, and somebody in close contact with Budd Hopkins, and we will call him by his first name only, John. My presumption is you'll hear or hear about John on the program. So all of that coming up in just a moment. And by the way, I've also got something from Gordon Michael Scallion, which we'll get on afterward. For fairly serious message for you all. Yes, in office and what they're off. Please and the person we are going to call John. So first of all, Bud, are you there?
 
 [00:05:00] Budd Hopkins:  
 I certainly am.
@@ -50,10 +41,7 @@ Ah, ha, ha, ha. So I thought, fine, and I want the audience to know I called you
 Mm-hmm. Well, I'm not surprised. They're, in a certain sense, running for cover. I don't think that they ever imagined that they would have opened such a can of worms for themselves as they have. And John, our other gentleman on the radio with me, is a man who's had UFO abduction experiences. And he had been asked to go on to NOVA, actually, to help advertise this program. And it's a program in which he is called the victim of false memories and his genuine emotion and so forth is regarded as some sort of self-delusion. The shocking part of this is the fact that NOVA, which, you know, touts itself as being television you can trust, was actually trying to deceive the very people that they had taken on the program, assured that they would be treated with dignity and seriousness and so forth. They were going to trick these people by asking for you to advertise the program without knowing in advance the content of the program, that they were going to be made to look foolish on the air. John will explain his emotion on that, but it's very intense.
 
 [00:08:03] Art Bell:  
-Well, they came to you, and I know they also came to John Mack, Professor Mack, yeah. And they apparently, or maybe
-
-[00:08:11] Art Bell:  
-I should ask you, did they misrepresent themselves to you?
+Well, they came to you, and I know they also came to John Mack, Professor Mack, yeah. And they apparently, or maybe I should ask you, did they misrepresent themselves to you?
 
 [00:08:15] Budd Hopkins:  
 Well, they did, because they said that everyone would be treated with dignity and and etc etc and, uh, as a matter of fact, I just got a little advanced uh advertisement of this program um or a little comment on it from U.S. News & World Report this is typical of the way uh the program will read by and it is being read by critics uh, it says, "Kidnapped by UFOs?" Uh, you'll be transfixed by the seeming seeming veracity of the series of accounts of alien abductions on this episode of NOVA and and equally captivated by how Carl Sagan and other scientists debunk them." And then listen to this: hallucinations, pop culture, and the therapists are among the culprits. I'm referred to as a therapist throughout the program, something I don't claim to be and am not, and yet John Mack, who is, of course, a psychiatrist, he and I are, of course, as they would say here, among the culprits. We're actually to blame for the UFO abduction phenomenon.
@@ -105,16 +93,10 @@ Exactly.
 That religion, governments, and so forth.
 
 [00:16:18] Budd Hopkins:  
-Exactly, and there's there's lots of reason to want this to be hidden in the closet, firmly out of sight. This is really upsetting. And my take on Carl Sagan, who I've had dealings with, I appeared with him on a television program, we've exchanged letters and messages to check with, is that he is really profoundly uneasy about this material. It upsets him. And I think that he's been, he's more or less the key figure on the NOVA program. If it upsets him and if it's truly, truly bothersome to the scientific givens that he's taught for lots and lots of years and so on, then maybe the thing is to try to kill it, to try to hide it, to try to sweep it under the carpet, and I think that's one of the motivating reasons that they've
-
-[00:17:05] Budd Hopkins:  
-Done this program.
+Exactly, and there's there's lots of reason to want this to be hidden in the closet, firmly out of sight. This is really upsetting. And my take on Carl Sagan, who I've had dealings with, I appeared with him on a television program, we've exchanged letters and messages to check with, is that he is really profoundly uneasy about this material. It upsets him. And I think that he's been, he's more or less the key figure on the NOVA program. If it upsets him and if it's truly, truly bothersome to the scientific givens that he's taught for lots and lots of years and so on, then maybe the thing is to try to kill it, to try to hide it, to try to sweep it under the carpet, and I think that's one of the motivating reasons that they've Done this program.
 
 [00:17:07] Art Bell:  
-Ah, so how much do you know? I complain bitterly all the time about television, and
-
-[00:17:13] Art Bell:  
-I don't do television, Bud, precisely because I understand what can be left on the floor and that they can come at you with a complete agenda, as they can in newspapers as well, or I suppose even radio. But television is uniquely suited to coming at you with an agenda because no matter what they do with you, they can make it look the way they want it to look when it runs.
+Ah, so how much do you know? I complain bitterly all the time about television, and I don't do television, Bud, precisely because I understand what can be left on the floor and that they can come at you with a complete agenda, as they can in newspapers as well, or I suppose even radio. But television is uniquely suited to coming at you with an agenda because no matter what they do with you, they can make it look the way they want it to look when it runs.
 
 [00:17:34] Budd Hopkins:  
 Absolutely.
@@ -129,10 +111,7 @@ Oh, absolutely. And a vicious one. A thoroughly vicious one. Because of the fact
 Well, they didn't even really try to investigate.
 
 [00:19:24] Budd Hopkins:  
-Oh, there's no investigation done at all. And as John will explain, one of the most important things is John
-
-[00:19:29] Budd Hopkins:  
-Volunteered uh he said he would do any kind of test that they wanted uh he would do any psychological test if they wanted any medical examinations mris x-rays he would volunteer he would volunteer that they come to his home and check out his family and his son who was uh actually uh john remembered seeing his son in an abduction experience his son has already uh described abduction experiences all right They refuse to investigate
+Oh, there's no investigation done at all. And as John will explain, one of the most important things is John Volunteered uh he said he would do any kind of test that they wanted uh he would do any psychological test if they wanted any medical examinations mris x-rays he would volunteer he would volunteer that they come to his home and check out his family and his son who was uh actually uh john remembered seeing his son in an abduction experience his son has already uh described abduction experiences all right They refuse to investigate
 
 [00:19:57] Art Bell:  
 Hold it right there, Budd and John. And we'll come back and we will find out what John's story is. That's coming next. My guest is Budd Hopkins and John. Coming next.
@@ -156,10 +135,7 @@ Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about th
 All right, John, let me stop you there and ask Bud. Bud, I know because I get hundreds of letters, I get email I can't ever answer. Right, you you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
 
 [00:24:25] Budd Hopkins:  
-Well, to tell you the truth, I don't remember exactly in the letter
-
-[00:24:28] Budd Hopkins:  
-Because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive. interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
+Well, to tell you the truth, I don't remember exactly in the letter because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive. interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
 
 [00:24:52] Art Bell:  
 All right, well, then, the interview. What, in other words, what impressed you?
@@ -183,19 +159,10 @@ All right, John, what did you?
 Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe forty five, forty feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
 
 [00:28:10] Art Bell:  
-All right, what did you look
-
-[00:28:13] Art Bell:  
-Back up? What did
-
-[00:28:15] Art Bell:  
-You see exactly?
+All right, what did you look Back up? What did you see exactly?
 
 [00:28:15] John:  
-Okay, I didn't. It wasn't. It wasn't
-
-[00:28:21] John:  
-Like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't doesn't didn't hurt your eyes About oh god, maybe thirty feet long and fifteen feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
+Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't doesn't didn't hurt your eyes About oh god, maybe thirty feet long and fifteen feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
 
 [00:28:44] Art Bell:  
 Over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
@@ -210,22 +177,13 @@ All right.
 Although you're right, you know, it's a major metropolitan area. Somebody must have seen something, but you know, how to connect with those individuals, I have no idea. Sure.
 
 [00:29:05] John:  
-What came
-
-[00:29:06] John:  
-Out of the first session was that as I walked, as I approached my house, four of these little gray guys, they're about three and a half feet tall with big black eyes, emerged from behind a hedge that surrounded the front of the house that I lived in at the time. I became frozen for a second. At first, what happened was a really intense confusion set in. I didn't know what I was looking at. I didn't know if they were were animals. I didn't know what it was I was looking at. Then when I realized that these things weren't in fact animals, that they were something that I had never seen before, this panic set in. my breath away. I was having trouble breathing, and then immediately following that is is this wave of just calm and recognition. The thing that shocked me the most was the recognition. I felt like I knew these things. I knew these beings. I knew who they were.
+What came out of the first session was that as I walked, as I approached my house, four of these little gray guys, they're about three and a half feet tall with big black eyes, emerged from behind a hedge that surrounded the front of the house that I lived in at the time. I became frozen for a second. At first, what happened was a really intense confusion set in. I didn't know what I was looking at. I didn't know if they were were animals. I didn't know what it was I was looking at. Then when I realized that these things weren't in fact animals, that they were something that I had never seen before, this panic set in. my breath away. I was having trouble breathing, and then immediately following that is is this wave of just calm and recognition. The thing that shocked me the most was the recognition. I felt like I knew these things. I knew these beings. I knew who they were.
 
 [00:30:12] Art Bell:  
-So you feel as though they induced this in you
-
-[00:30:14] Art Bell:  
-Suddenly and removed the fear.
+So you feel as though they induced this in you Suddenly and removed the fear.
 
 [00:30:17] John:  
-Ah, yes. Some kind of some kind of control-mind control, emotional
-
-[00:30:18] John:  
-Control, maybe some kind of physical control. I don't pretend to know what exactly what's at work there, but there is definitely some kind of mind control or something at work there. My instinct was to turn and run as fast as I could, and I just couldn't move.
+Ah, yes. Some kind of some kind of control-mind control, emotional Control, maybe some kind of physical control. I don't pretend to know what exactly what's at work there, but there is definitely some kind of mind control or something at work there. My instinct was to turn and run as fast as I could, and I just couldn't move.
 
 [00:30:39] Art Bell:  
 There you go.
@@ -234,16 +192,7 @@ There you go.
 And then my panic just subsided completely into this really. really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
 
 [00:31:08] Art Bell:  
-Was there communication? Did they tell you what they wanted, or
-
-[00:31:16] Art Bell:  
-Why why
-
-[00:31:17] Art Bell:  
-You, or what was about to happen,
-
-[00:31:22] Art Bell:  
-Or any form of communication other than a feeling of calm?
+Was there communication? Did they tell you what they wanted, or why why you, or what was about to happen, or any form of communication other than a feeling of calm?
 
 [00:31:24] John:  
 Well, yes. So they you hear you hear them in your head. You don't. Nobody talks to you, but you know what they're thinking or saying, it's usually reassurances, calming things, the way you would talk to a child who's upset. They say things like, we're not going to harm you. This isn't going to hurt. This is something we have to do. You're doing just fine. Almost like a doctor's bedside manner. Right. Right.
@@ -261,10 +210,7 @@ John, John, how did Nova find out about you?
 Well, actually, I guess they they had asked Bud to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Bud, with my permission, Bud called me and asked me if it was okay to show these people my regression tapes and and share my case with them. And I said, sure, fine, go ahead, Bud. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Bud gave her verbally or showed her in writing. I think the selection was made that way.
 
 [00:33:47] Art Bell:  
-What did they
-
-[00:33:48] Art Bell:  
-Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those offers.
+What did they Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those offers.
 
 [00:33:57] John:  
 Well,
@@ -282,10 +228,7 @@ Yeah, it was what I was hoping for. And it turns out that there was, in fact, no
 Wait a minute, John. Wait a minute. You mean these these experts that were rendering a judgment on you never talked to you?
 
 [00:35:56] John:  
-No, sir. They
-
-[00:35:57] John:  
-Never. They never interviewed me. Never tested me. Never requested any material on my case from Bud Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, " Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
+No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Bud Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, " Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
 
 [00:36:37] Art Bell:  
 This is the kind of thing, in Bud, that you would expect of you know, Geraldo.
@@ -452,7 +395,7 @@ I hope for our listeners that when you watch this program, that you may want to 
 Yes right here in the letterhead
 
 [00:59:24] John:  
-uh-huh uh it's wgbh science unit 125 western avenue that's in boston
+Uh-huh uh it's wgbh science unit 125 western avenue that's in boston
 
 [00:59:40] Art Bell:  
 One more
@@ -530,10 +473,7 @@ Yes, actually, the program ends with John's mistake, as if this is the final pro
 With regard to the mental illness, John, yes, how would you respond to that? I mean, you did offer to go to a psychiatrist, did you not?
 
 [01:07:24] John:  
-Yes, I did, and they never. You think
-
-[01:07:27] John:  
-That a science program investigating something as odd and unusual as alien abduction would snap up an offer like that
+Yes, I did, and they never. You think that a science program investigating something as odd and unusual as alien abduction would snap up an offer like that
 
 [01:07:38] Art Bell:  
 Um, any history, John, of mental illness?
@@ -705,7 +645,6 @@ Thank you, Art.
 [01:19:50] Art Bell:  
 Thank you, we appreciate your time. From the High Desert. Good night to you, Bud Hopkins and John. And there it is. We preview what's...  As I'm informed, ones just joining us this morning.
 
-[01:20:26] Art Bell:  
 It is KLDI in Laramie.  “I'm so glad to have Mr. Watson on.” This is from Phoenix, Arizona. “I've been receiving the Seismo-Watch for two years now, and I've got to tell you, it's the most well done, concise, easy to read, and reference quake activity of any publication I've ever seen. The Seismo-Watch is an excellent publication, very reasonably priced for the amount of accurate information on the subject. I'm very proud to receive it and share it with others. Many people become less apathetic about the subject of earthquakes after reviewing a couple of these newsletters, in which they can see the activity increasing. The publication is a most sobering awakening for many of the unlearned on the subject of seismic activity. If it weren't for this great newsletter, we would never know about most of the earthquakes because the media seems to be burying these events further and further. When they do report them, unless there is massive death and casualty of property loss, they gloss over them as though they don't matter. Thank you, Charles, for Seismo-Watch. And you, Art, for having this kind of guest on your program.” A consulting geologist, Charles Watson. Charles, that was a lot of wait. Too are you there?
 
 [01:21:39] Charles Watson:  
@@ -843,7 +782,7 @@ Yeah, yeah. I feel like the well, the you know, I'm beginning to become a believ
 Well, how does a geologist come to seismic windows? That's the working lingo of Gordon Michael and Company.
 
 [01:30:05] Charles Watson:  
-Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've I've looked at and well, they they give about a fifty percent chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to to do this and and in order to to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to to help people. We need to. I know. We need to really tell them that that things like this could happen.
+Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they they give about a fifty percent chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to to do this and and in order to to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to to help people. We need to. I know. We need to really tell them that that things like this could happen.
 
 [01:30:54] Art Bell:  
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
@@ -920,7 +859,7 @@ Oh,
 If they like what they see, they can take an order from they can order it.
 
 [01:34:40] Art Bell:  
-All right, listen, we're we're coming up on the top of the hour. you may want to turn off the ringer. if you get a chance during the news here,
+All right, listen, we're coming up on the top of the hour. you may want to turn off the ringer. if you get a chance during the news here,
 
 [01:34:48] Charles Watson:  
 Yeah,
@@ -1133,10 +1072,7 @@ That's right.
 That's what I remember about it. How can a quake occur that deep in the earth? Now, my understanding, I guess I don't understand. I thought plate tectonics and all the rest of it was fairly close to the surface of the earth. So explain to me, if you can, how quake can occur that far down where they're. Well, I don't even know what's supposed to be in near it that far. What's down there?
 
 [01:50:24] Charles Watson:  
-Well, just real briefly, earthquakes happen
-
-[01:50:28] Charles Watson:  
-Because something brittle breaks. Okay, like the ground it suddenly gives.
+Well, just real briefly, earthquakes happen because something brittle breaks. Okay, like the ground it suddenly gives.
 
 [01:50:33] Art Bell:  
 Right,
@@ -1148,10 +1084,7 @@ Right. That's a brittle, brittle break. When when you go into the subduction zon
 And and also, normally you send out the seismic fax alerts, which I find incredibly informative. But they show a radius of the earthquake where it felt and so forth. But for a South American earthquake to be felt in Toronto, Canada, seems impossible to me.
 
 [01:52:59] Charles Watson:  
-Well, it was also because
-
-[01:53:03] Charles Watson:  
-It was so deep. Okay, you know, when you're when the source is starting out all the way down there, the waves have a lot easier mechanisms to get further lot quicker, and so with enough velocity, and so then they can, you can actually start feeling things like that when they get farther away.
+Well, it was also because it was so deep. Okay, you know, when you're when the source is starting out all the way down there, the waves have a lot easier mechanisms to get further lot quicker, and so with enough velocity, and so then they can, you can actually start feeling things like that when they get farther away.
 
 [01:53:24] Art Bell:  
 But if it was a gigantic event deep in the earth, the potential effect would be incredible in terms of. I mean, the circles that you draw for these are.
@@ -1166,10 +1099,7 @@ Well,
 The newsletter is actually the companion to the fax alert. Okay, is the fax alert is just to tell you that it happened, right? And the newsletter is to explain it, right? And then the newsletter is he goes into more depth. It's after a little bit more information has come down the pipe, and then the government will issue something three or four months later. okay. After they've analyzed it to death and they've got all the numbers down and blah blah blah, they can still finally release. You know what they say? Okay, here's the earthquake happened back in August. And perhaps that's not fast enough. We work in a basis. We work in a time scale that we want to know what happened yesterday. CNN News. You know, the we just work in a in a frame that if an earthquake happens in Greece, that we want to know about it.
 
 [01:54:27] Art Bell:  
-How many How many
-
-[01:54:28] Art Bell:  
-Newspapers do you write for?
+How many How many Newspapers do you write for?
 
 [01:54:29] Charles Watson:  
 Twenty seven.
@@ -1402,10 +1332,7 @@ The Learys' cows?
 Yeah, there's some story that goes along with this, but I think that people poo-pooed this. But it's a notable story. I think there's a plaque up there that describes it.
 
 [02:09:42] Art Bell:  
-So the cows fell
-
-[02:09:43] Art Bell:  
-In. It's not fellow is too funny.
+So the cows fell in. It's not fellow is too funny.
 
 [02:09:47] Charles Watson:  
 Are you saying there's something of of relation there?
@@ -1423,10 +1350,7 @@ No,
 No. I've given you enough facts already. Look, here's one for you. Does Charles have an opinion about the French bomb tests and quakes? There's a lot of people that talk about French. You know, they were testing like crazy, and
 
 [02:10:04] Charles Watson:  
-Right. And actually, we were having a lot of earthquakes when they were doing
-
-[02:10:08] Charles Watson:  
-That. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a as a quake. And so we list the magnitude that that that detonation generated. And so I think the think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
+Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a as a quake. And so we list the magnitude that that that detonation generated. And so I think the think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
 
 [02:10:37] Art Bell:  
 Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event? If
@@ -1612,10 +1536,7 @@ All right. Let's, let's Let's let's hit them in order. The phone number.
 Oh, you want the phone number? The phone number is one eight hundred eight five two two nine six zero, and it's just a single line message phone.
 
 [02:19:43] Art Bell:  
-All right. Give it again. One eight hundred. One eight hundred. Eight five two. Eight
-
-[02:19:47] Art Bell:  
-Five two. Two
+All right. Give it again. One eight hundred. One eight hundred. Eight five two. Eight Five two. Two
 
 [02:19:48] Charles Watson:  
 Nine six zero. Two nine six zero.
