@@ -2743,7 +2743,7 @@ Using ultraviolet for that, and that is one of the books on my list of books peo
 [02:13:49] Art Bell:  
 All right, east of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:13:53] Unknown Speaker 21:  
+[02:13:53] Caller (unidentified):  
 Hi, Art. Say, Mister Green reminds me of a person who I have done some reading about lately, named Buckminster Fuller. I wonder if Mister Green ever knew Mister Fuller and if he had anything to say about him.
 
 [02:14:03] Wayne Green:  
@@ -3367,10 +3367,10 @@ Right.
 Those that can teach and those that can't do. Right.
 
 [02:33:38] Art Bell:  
-All right, sir. Thank you. Thank
+All right, sir. Thank you.
 
 [02:33:40] Wayne Green:  
-You.
+Thank You.
 
 [02:33:40] Art Bell:  
 Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello. Good
@@ -3565,19 +3565,67 @@ No. How about
 Those quick phone calls?
 
 [02:48:04] Art Bell:  
-No, not tonight, Andy. But thanks for the call. East of the Rockies, you're on the air. Good morning, Art. Good morning. where are you? Open forum. Yes, it is. Where are you? I beg your pardon? I said, where are you? Lafayette, Indiana. All right. I wanted to ask
+No, not tonight, Andy. But thanks for the call. East of the Rockies, you're on the air.
 
-[02:48:19] Unknown Speaker 25:  
+[02:48:09] Caller 25:  
+Good morning, Art.
+
+[02:48:10] Art Bell:  
+Good morning. where are you?
+
+[02:48:12] Caller 25:  
+Open forum.
+
+[02:48:13] Art Bell:  
+Yes, it is. Where are you?
+
+[02:48:15] Caller 25:  
+I beg your pardon?
+
+[02:48:15] Art Bell:  
+I said, where are you?
+
+[02:48:16] Caller 25:  
+Lafayette, Indiana.
+
+[02:48:17] Art Bell:  
+All right.
+
+[02:48:19] Caller 25:  
+I wanted to ask
+
+[02:48:19] Caller 25:  
 You a question about
 
 [02:48:20] Caller 25:  
-Your geo metros. All right. What was the longest trip you've ever taken? Cross country. Cross country. Yeah. Aren't you kind of a big guy? About six foot one. Six feet.
+Your geo metros.
+
+[02:48:21] Art Bell:  
+All right.
+
+[02:48:21] Caller 25:  
+What was the longest trip you've ever taken?
+
+[02:48:24] Art Bell:  
+Cross country.
+
+[02:48:26] Caller 25:  
+Cross country. Yeah. Aren't you kind of a big guy?
+
+[02:48:29] Art Bell:  
+About six foot one. Six feet.
 
 [02:48:31] Art Bell:  
 Mm-hmm.
 
 [02:48:33] Caller 25:  
-You don't have any trouble fitting in there? Not at all. Well, you've found a product that works for you.
+You don't have any trouble fitting in there?
+
+[02:48:34] Art Bell:  
+Not at all.
+
+[02:48:37] Caller 25:  
+Well, you've found a product that works for you.
 
 [02:48:40] Art Bell:  
 Yeah. Seat goes way back. I've got plenty of room. Sounds good. All right, thank you very much for the call. First-time caller line, you're on the air.
@@ -3697,7 +3745,13 @@ You backed down. She came after you with glassy eyes, staring into the distance,
 Pretty much.
 
 [02:50:34] Art Bell:  
-All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it. My does it work? Does anybody know? Can you can you cast a spell and get somebody? West of the Rockies, you're on the air. Hi. Hi. Hello. Hello, Art. Yes.
+All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it. My does it work? Does anybody know? Can you can you cast a spell and get somebody? West of the Rockies, you're on the air. Hi. Hi. Hello.
+
+[02:50:56] Caller 27:  
+Hello, Art.
+
+[02:50:56] Art Bell:  
+Yes.
 
 [02:50:57] Caller 27:  
 Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KBC doesn't come in here worth a hoot. Is any other station out in Palm Springs?

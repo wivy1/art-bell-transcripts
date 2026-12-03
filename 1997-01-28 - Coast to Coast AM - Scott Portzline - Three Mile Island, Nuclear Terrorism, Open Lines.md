@@ -707,10 +707,10 @@ Yes, sir. Burlington,
 Vermont or California, Washington. Washington. Yeah, I talked to you once before about Pax River used to work in a nuclear power plant.
 
 [01:14:30] Art Bell:  
-Yes,
+Yes, Sir.
 
-[01:14:30] Caller 6 (Lenny):  
-Sir. Your man obviously doesn't know anything about nuclear power plants. All right.
+[01:14:32] Caller 6 (Lenny):  
+Your man obviously doesn't know anything about nuclear power plants. All right.
 
 [01:14:36] Art Bell:  
 How so?
@@ -850,7 +850,22 @@ Right, Scott. No guarantees on the audience. These are open lines, so. Oh, that'
 Fine. I get my dander up because when somebody accuses me, not know what I'm talking about. I definitely don't know all the safety issues, but as you saw, we ended up agreeing on more things than we disagreed. And he started out with an absurd statement that most plants are built underground. I don't know of one.
 
 [01:24:42] Art Bell:  
-Okay. First time caller line. You're on the air with Scott Portzline. Hi. Hi, Doctor Scott. Hi, Art. Not, not Doctor, just Scott Portzline. Okay, Scott, I'm calling from Central Florida. I think Art, your dad lives down here, doesn't he? Ah, close. Yes. Yeah, I just, you know, was
+Okay. First time caller line. You're on the air with Scott Portzline. Hi.
+
+[01:24:47] Caller 7:  
+Hi, Doctor Scott.
+
+[01:24:48] Scott Portzline:  
+Hi, Art. Not, not Doctor, just Scott Portzline.
+
+[01:24:51] Caller 7:  
+Okay, Scott, I'm calling from Central Florida. I think Art, your dad lives down here, doesn't he?
+
+[01:24:57] Art Bell:  
+Ah, close. Yes.
+
+[01:24:58] Caller 7:  
+Yeah, I just, you know, was
 
 [01:25:00] Caller 7:  
 Just recently taking a trip up Crystal River, here in Central Florida. And what's going on down here? Like no one even talks about, you know.
@@ -1015,9 +1030,12 @@ Well, he has a unfortunately a very good point.
 Yeah, the real gambling is not going on in Las Vegas. It's going on in the Soviet Union, and it's going on at all the nuclear plants.
 
 [01:39:22] Art Bell:  
-All right, wildcard line, you're on the air with Scott Portzline. Hello. Good morning, Art and
+All right, wildcard line, you're on the air with Scott Portzline. Hello.
 
-[01:39:27] Unknown Speaker 9:  
+[01:39:25] Caller (unidentified):  
+Good morning, Art and
+
+[01:39:27] Caller (unidentified):  
 Scott. Hi. You know, I accept the concern for all this nuclear waste that's left around. I've myself been to Rancho Seca a few times, which is a closed nuclear facility, and they run you through the gauntlet coming and going to see if anything's coming in or going out. What about all the waste that's been dumped into the oceans.
 
 [01:39:47] Scott Portzline:  
@@ -1417,10 +1435,10 @@ Oh, really?
 Yes, sir. At the time we made that movie at the old Columbia Studios, it was ten days prior the release of the film was ten days prior to the Three Mile Island accident, and three days after we released the film, nuclear physicist came on the news and said that the chances of something occurring like we depicted in that movie, the chances were one in ten million. Well, seven days after he made the statement, the Three Mile Island accident occurred, which was far worse.
 
 [02:10:17] Art Bell:  
-I remember that coincidence. Yes. Yes,
+I remember that coincidence. Yes. Yes, Sir.
 
 [02:10:19] Caller 24 (Robert):  
-Sir. Well, we we were not stating in the film prior or after that that type of an accident could occur. We were trying to alarm the people to the fact that there could be accidents. And as far as this gentleman earlier, your guest Scott, he is correct as far as the cover up of accidents. I'm in the process now of preparing to come out with a, I wouldn't call it a sequel. Jim Bridges, who wrote the screenplay, he is deceased. But we gathered sufficient evidence, information. We think that it's important to bring out new evidence in a new film as to what is occurring. We feel that we have now reached a point with research that we need to replace these nuclear power plants.
+Well, we we were not stating in the film prior or after that that type of an accident could occur. We were trying to alarm the people to the fact that there could be accidents. And as far as this gentleman earlier, your guest Scott, he is correct as far as the cover up of accidents. I'm in the process now of preparing to come out with a, I wouldn't call it a sequel. Jim Bridges, who wrote the screenplay, he is deceased. But we gathered sufficient evidence, information. We think that it's important to bring out new evidence in a new film as to what is occurring. We feel that we have now reached a point with research that we need to replace these nuclear power plants.
 
 [02:11:16] Art Bell:  
 Well, I'll look forward to your progress, and I hope you'll keep us informed. I thought what Scott had to say was very, very important, and I am personally a lot more concerned. You know, there are safety issues that are valid. Yes, sir. But boy, I'll tell you, if somebody really sets out to, I mean, you worry about somebody bringing a nuclear weapon into the U.S. I think this is a much bigger worry, and that is intentional sabotage or, worse yet, terrorism at a plant.
@@ -1656,11 +1674,14 @@ I'd just like to see nuclear power be done away with, but I don't know.
 [02:25:09] Art Bell:  
 Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello. Yes.
 
-[02:26:01] Unknown Speaker 15:  
+[02:26:01] Caller 33 (Jerry):  
 Good
 
-[02:26:02] Unknown Speaker 16:  
-Evening. Good evening.
+[02:26:02] Caller 33 (Jerry):  
+Evening.
+
+[02:26:02] Art Bell:  
+Good evening.
 
 [02:26:03] Caller 33 (Jerry):  
 Yeah, my name is Jerry. I'm calling from Salem.
@@ -1696,7 +1717,28 @@ None of none of that has ever worked. I mean, I've seen them try it again and ag
 Get a little stressed out, though. Make it a little hard for them to think that.
 
 [02:28:09] Art Bell:  
-Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hear a trigger. I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi. Hi, Art. Steve from South Dakota. Hi, Steve. Haven't talked to you for a couple of weeks. Yes. How are How are you and your school getting along? very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity. Great. I was out looking at
+Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hear a trigger. I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi.
+
+[02:28:50] Caller 34 (Steve):  
+Hi, Art. Steve from South Dakota.
+
+[02:28:52] Art Bell:  
+Hi, Steve.
+
+[02:28:52] Caller 34 (Steve):  
+Haven't talked to you for a couple of weeks.
+
+[02:28:54] Art Bell:  
+Yes. How are How are you and your school getting along?
+
+[02:28:58] Caller 34 (Steve):  
+very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
+
+[02:29:08] Art Bell:  
+Great.
+
+[02:29:09] Caller 34 (Steve):  
+I was out looking at
 
 [02:29:10] Caller 34 (Steve):  
 The moon tonight. It's you know last quarter moon, right? It's three degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
@@ -1795,16 +1837,25 @@ Right.
 Your interviewee tonight, he mentioned something about potassium iodide.
 
 [02:35:00] Art Bell:  
-Yes. Yes, as a something you would take if you were exposed to radiation. Yes. Oh, as a barrier to say iodine entering the glandular system. I I don't know the medical side of it, but I've heard that that is correct. Uh huh. Well, thank you, Art. Have a good night. You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air. Hi, Art. this
+Yes. Yes, as a something you would take if you were exposed to radiation. Yes. Oh, as a barrier to say iodine entering the glandular system. I I don't know the medical side of it, but I've heard that that is correct. Uh huh.
+
+[02:35:17] Caller 36 (BJ):  
+Well, thank you, Art. Have a good night.
+
+[02:35:19] Art Bell:  
+You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air.
+
+[02:35:25] Caller 37 (Doc):  
+Hi, Art. this
 
 [02:35:26] Caller 37 (Doc):  
 Is Doc from Denton, Texas.
 
 [02:35:27] Art Bell:  
-Yes,
+Yes, Sir.
 
-[02:35:27] Caller 37 (Doc):  
-Sir. I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, [passage omitted] How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. [passage omitted] In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
+[02:35:28] Caller 37 (Doc):  
+I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, [passage omitted] How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. [passage omitted] In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
 
 [02:38:21] Art Bell:  
 Why would they want to take a chance at hovering in such a public location?
@@ -1837,9 +1888,15 @@ Oh well, on the other hand, if I if I get word that a bunch of my listeners seem
 Well, if I get one, I'll be more than happy to be one of those judges for
 
 [02:39:28] Art Bell:  
-You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First time caller line. You're on the air. Hi. Good morning, Art. Good morning.
+You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First time caller line. You're on the air. Hi.
 
-[02:39:41] Unknown Speaker 20:  
+[02:39:41] Caller 38:  
+Good morning, Art.
+
+[02:39:41] Art Bell:  
+Good morning.
+
+[02:39:41] Caller 38:  
 Art,
 
 [02:39:42] Caller 38:  

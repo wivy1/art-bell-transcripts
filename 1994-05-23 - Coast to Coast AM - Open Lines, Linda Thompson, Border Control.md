@@ -3804,7 +3804,13 @@ No, I am aware of it. It is true. It's part of the Brady Bill.
 Yeah, well, tell anybody else out there that if they have to pawn a gun, that's what they're up against.
 
 [02:25:47] Art Bell:  
-All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are if you are grandfathered and you already own it, oh well. On the first time caller line, you're on the air. Hello, Art. Hello.
+All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are if you are grandfathered and you already own it, oh well. On the first time caller line, you're on the air.
+
+[02:26:03] Caller 49:  
+Hello, Art.
+
+[02:26:04] Art Bell:  
+Hello.
 
 [02:26:05] Caller 49:  
 How are you today?

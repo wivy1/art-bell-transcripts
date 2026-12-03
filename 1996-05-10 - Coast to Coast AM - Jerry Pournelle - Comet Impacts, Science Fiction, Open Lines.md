@@ -1261,7 +1261,7 @@ Right. I don't have any trouble getting people to do it. By the way, we once adv
 [01:18:35] Art Bell:  
 If I had the money, I'm sure I would. East of the Rockies, you're on the air with Doctor Jerry Pournelle. Hi.
 
-[01:18:41] Unknown Speaker 13:  
+[01:18:41] Mark:  
 Hello. This Mark outside of Fort Wayne.
 
 [01:18:43] Art Bell:  
@@ -1487,10 +1487,7 @@ I haven't heard anything about it. To tell you the truth, I wasn't really callin
 Well, that's quite all right. But he's down there, so watch yourself.
 
 [01:33:06] Caller 12:  
-All right. Well, you know, the first thing I want to let you know is that you know I'm I'm 23 years old, and I believe I've been listening to you for at least 10 years. All right. That
-
-[01:33:14] Caller 12:  
-Grew up in Phoenix, and I listened to you on KFOI, and I just wanted to let you know that you've been a part of my well, pretty much my subconscious for most of the time, but my my conscious listening for a couple of years now.
+All right. Well, you know, the first thing I want to let you know is that you know I'm I'm 23 years old, and I believe I've been listening to you for at least 10 years. All right. That Grew up in Phoenix, and I listened to you on KFOI, and I just wanted to let you know that you've been a part of my well, pretty much my subconscious for most of the time, but my my conscious listening for a couple of years now.
 
 [01:33:26] Art Bell:  
 Well, that's good to know.
@@ -1907,7 +1904,13 @@ Out. By the way, that's a wave file now available on my web page as a wave file 
 Well, my other question is: Have you ever had anybody talking about electric vehicles and if they're going to ever be practical?
 
 [01:49:25] Art Bell:  
-Oh yes, I certainly have, and I'm particularly fascinated with that whole thing, so we'll try and find another guest who will talk about that electric vehicles. I'd love to have one. I'd love to have one. Wouldn't that be neat? Hey, listen. If you are listening to us outside the USA, I always forget to do this, and I've sort of been putting it off until we get on short wave. But you know, we have so many big 50,000 watt affiliates that you can hear us outside the USA. Of course, internet real audio takes us around the world. So if you're somewhere else in the world, anywhere else, you can call us toll free. We have the world's first true toll free international line, and here's how you do it. You call. Just pick up the telephone, no matter what country you're in, and get the AT&T direct access number for your country. They differ from country to country, or if you have to get hold of the AT&T operator, and call us at eight hundred eight nine three zero nine zero three. That's the way you get hold of us internationally. Eight hundred eight nine three zero nine zero three, and for you it'll be toll-free. Won't cost you a penny, not a penny, to call from anywhere in the world. And I've been neglectful in giving out that number, so there you've got it. Shortly, we'll be on short wave. We're working very, very hard on that. East of the Rockies, you're on the air. Hi. Hi, Art. This is Tim in Minneapolis. Yes, sir.
+Oh yes, I certainly have, and I'm particularly fascinated with that whole thing, so we'll try and find another guest who will talk about that electric vehicles. I'd love to have one. I'd love to have one. Wouldn't that be neat? Hey, listen. If you are listening to us outside the USA, I always forget to do this, and I've sort of been putting it off until we get on short wave. But you know, we have so many big 50,000 watt affiliates that you can hear us outside the USA. Of course, internet real audio takes us around the world. So if you're somewhere else in the world, anywhere else, you can call us toll free. We have the world's first true toll free international line, and here's how you do it. You call. Just pick up the telephone, no matter what country you're in, and get the AT&T direct access number for your country. They differ from country to country, or if you have to get hold of the AT&T operator, and call us at eight hundred eight nine three zero nine zero three. That's the way you get hold of us internationally. Eight hundred eight nine three zero nine zero three, and for you it'll be toll-free. Won't cost you a penny, not a penny, to call from anywhere in the world. And I've been neglectful in giving out that number, so there you've got it. Shortly, we'll be on short wave. We're working very, very hard on that. East of the Rockies, you're on the air. Hi.
+
+[01:51:07] Caller 19:  
+Hi, Art. This is Tim in Minneapolis.
+
+[01:51:08] Art Bell:  
+Yes, sir.
 
 [01:51:09] Caller 19:  
 If I called yesterday about a dream sheet for a ballot box, do you remember that?
@@ -2093,7 +2096,13 @@ Hi, Art. This is Bill calling from Youngstown, Ohio. Hi, Bill. As per Chupacabra
 I
 
 [01:56:14] Art Bell:  
-Know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, " Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but but I I don't know what. East of the Rockies, you're on the air. Hello. Hi, Art. I can barely hear you.
+Know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, " Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but but I I don't know what. East of the Rockies, you're on the air. Hello.
+
+[01:56:53] Caller 24:  
+Hi, Art.
+
+[01:56:54] Art Bell:  
+I can barely hear you.
 
 [01:56:56] Caller 24:  
 Okay, I'm on a bad cordless
@@ -2255,7 +2264,22 @@ No.
 Yeah, I wouldn't either. Good talking to you.
 
 [02:01:15] Art Bell:  
-All right, take care. How many of you would be willing to stand? You know, as as it began to crack open, and the first hairy protrusions began to be apparent. and then a claw comes out. First-time caller line, you're on the air. Hello. Hello, hello. Going once, twice, three times. East of the Rockies, you're on the air. Hello, Art. Hi. Boy, it's murder getting hold of you. I know. Where are you? I'm in Fort Smith. This
+All right, take care. How many of you would be willing to stand? You know, as as it began to crack open, and the first hairy protrusions began to be apparent. and then a claw comes out. First-time caller line, you're on the air. Hello. Hello, hello. Going once, twice, three times. East of the Rockies, you're on the air.
+
+[02:01:43] Caller 27:  
+Hello, Art.
+
+[02:01:44] Art Bell:  
+Hi.
+
+[02:01:44] Caller 27:  
+Boy, it's murder getting hold of you.
+
+[02:01:45] Art Bell:  
+I know. Where are you?
+
+[02:01:47] Caller 27:  
+I'm in Fort Smith. This
 
 [02:01:48] Caller 27:  
 Is Jason again.
@@ -2573,10 +2597,16 @@ Yeah, but see, if it's yeah, but if it's administered, Charlie, at a local level
 About you know something. If I I I honestly wish what you were saying is true, but what you're saying is absolutely. You've been brainwashed by people like Newt Gingrich who say who give you that kind of garbage all the time. But no, the bottom the bottom the bottom line is this: we are interested in real reform, but real reform doesn't mean going into a glass house with a with a sledgehammer and breaking everything in sight and slashing everything in sight. That is not reform.
 
 [02:20:09] Art Bell:  
-All right, Charles. Look, you're wrong, and the difference between liberals and conservatives is not that we don't have compassion. It's that we've got good clear sight, and we can see that programs administered at the federal level generally take about eighty or ninety cents to get ten cents to anybody at the user end, because of the godforsaken bureaucracy that's generated by these liberal programs. And so the latest greatest idea of the conservatives, and it's a good one, is to get these things done at the local level, so that you can have real people looking and talking to real people, and ensuring there are real problems before real checks are cut. And I think you're going to be amazed, Charles, when you see some of these programs finally come to local, state, local levels, and you see how much less fraud and waste there is. Then the people that you claim you want to care for will be cared for, and a lot of people who could be out there working when they're warm and their backsides on a couch, courtesy of the federal government, get off these programs. That's the difference. There's compassion, and there's just blind spending. First-time caller line, you're on the air.Going what's gone west of the Rockies? You're on the air. Good morning, Art. This is Reggie Andvleho. Hey, I have a thought concerning your five foot egg. Not mine. My five foot egg. The reported five foot egg. With my luck lately, somebody will send me a five foot egg. That'd be interesting. I believe that
+All right, Charles. Look, you're wrong, and the difference between liberals and conservatives is not that we don't have compassion. It's that we've got good clear sight, and we can see that programs administered at the federal level generally take about eighty or ninety cents to get ten cents to anybody at the user end, because of the godforsaken bureaucracy that's generated by these liberal programs. And so the latest greatest idea of the conservatives, and it's a good one, is to get these things done at the local level, so that you can have real people looking and talking to real people, and ensuring there are real problems before real checks are cut. And I think you're going to be amazed, Charles, when you see some of these programs finally come to local, state, local levels, and you see how much less fraud and waste there is. Then the people that you claim you want to care for will be cared for, and a lot of people who could be out there working when they're warm and their backsides on a couch, courtesy of the federal government, get off these programs. That's the difference. There's compassion, and there's just blind spending. First-time caller line, you're on the air.Going what's gone west of the Rockies? You're on the air.
 
-[02:22:08] Caller 39:  
-In light of this egg, the movie Aliens might be a documentary and not just a plain movie. And this big egg is the queen bee of the colony.
+[02:21:50] Caller 39:  
+Good morning, Art. This is Reggie Andvleho. Hey, I have a thought concerning your five foot egg.
+
+[02:21:56] Art Bell:  
+Not mine. My five foot egg. The reported five foot egg. With my luck lately, somebody will send me a five foot egg. That'd be interesting.
+
+[02:22:05] Caller 39:  
+I believe that In light of this egg, the movie Aliens might be a documentary and not just a plain movie. And this big egg is the queen bee of the colony.
 
 [02:22:19] Art Bell:  
 Well, that's a cheery little thought. Well, enjoying your show. Have a good evening. I'm glad you are. Thank you very much for the call.
@@ -2941,13 +2971,13 @@ It is true that the Environmental Protection Agency has notified the Wyoming Hea
 [02:38:28] Art Bell:  
 All right, my friend. Thank you. There, you've got it, folks, and I I appreciate the input from Cheyenne. More and more that kind of thing these days. And there are a lot of people with suppressed immune systems who would be vulnerable. Maybe it's nature's way of sort of. Well, the old survival of the fittest, right?Boy. Cryptosporidium doesn't sound good at all, does it? West of the Rockies, you're on the air.
 
-[02:39:09] Unknown Speaker 23:  
+[02:39:09] Caller (unidentified):  
 Art.
 
 [02:39:10] Art Bell:  
 Yes.
 
-[02:39:10] Unknown Speaker 23:  
+[02:39:10] Caller (unidentified):  
 Yes, I've enlisted Jack here in Vancouver, BC.
 
 [02:39:13] Art Bell:  
@@ -3263,10 +3293,10 @@ Practical wisdom. Yes, of course I do.
 Well, anyway, I'd like to talk to you about this another time. But anyway, congratulations on your rating success. You deserve it.
 
 [02:49:42] Art Bell:  
-Thank
+Thank You.
 
 [02:49:42] Elizabeth:  
-You. Your philosophy of talk radio is perfect.
+Your philosophy of talk radio is perfect.
 
 [02:49:46] Art Bell:  
 Well, it's just what it is, and yeah, it's successful.

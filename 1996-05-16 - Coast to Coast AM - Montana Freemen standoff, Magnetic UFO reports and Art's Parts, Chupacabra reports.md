@@ -198,13 +198,13 @@ Yeah.
 [00:28:24] Art Bell:  
 So that these young people can grow up educated in the ways of knowledge of the best conspiracies, and we'll be able to talk, call, and talk to Talk Radio, and be very informative when they call. All right, thank you very much. You know, in other words, the Federal Reserve, that would be one course. The Trilateral Commission, the hidden hand of government, the Kennedy assassination-two chapters. There should be a course in conspiracy in America. That way, we can all be operating from the same page.East of the Rockies, you're on the air.
 
-[00:29:20] Unknown Speaker 2:  
+[00:29:20] Caller (unidentified):  
 Hey, Art,
 
 [00:29:20] Art Bell:  
 How you doing
 
-[00:29:21] Unknown Speaker 2:  
+[00:29:21] Caller (unidentified):  
 This morning?
 
 [00:29:21] Art Bell:  
@@ -274,10 +274,7 @@ Hi. Oh, hi, Art. Calling from Albuquerque.
 Albuquerque and KOB, yes, ma'am.
 
 [00:30:56] Caller 5:  
-Right. And have a couple of things. First, I was wondering if there was any way at all that you could have someone compare the silicone fragments that were in Art's parts to the
-
-[00:31:10] Caller 5:  
-Sand at the crash scene.
+Right. And have a couple of things. First, I was wondering if there was any way at all that you could have someone compare the silicone fragments that were in Art's parts to the Sand at the crash scene.
 
 [00:31:14] Art Bell:  
 It's a wonderful idea. I'm not sure that there is anything specific about the sand at the crash scene that would be different, but maybe there is. Right. And you know, these parts now, Art's parts, are going through more testing, metallurgical testing now, yeah. But your idea is a damn good one.
@@ -328,10 +325,7 @@ Well, you're on the air. Yes, you are. Where are you?
 I'm calling from Houston.
 
 [00:33:42] Art Bell:  
-Houston, yes,
-
-[00:33:43] Unknown Speaker 4:  
-Ma'am.
+Houston, yes, Ma'am.
 
 [00:33:44] Caller 7:  
 Yes. Well, I tried to get through all last night because I heard this very same report that you reported on earlier that was faxed in, and
@@ -474,55 +468,55 @@ I would think I would get probably get blown away.
 [00:47:58] Art Bell:  
 Yeah, probably you would. All right, thank you very much for the call. Would you be afforded the consideration of having somebody, the Justice Department, on your demand, or somebody ruling on what you believe to be your points of law? And right now, I'm not even saying the the freemen are right or wrong. I'm simply considering whether the government should, you know, cede to their demands in this case.First time caller line, you're on the air.
 
-[00:48:47] Unknown Speaker 5:  
+[00:48:47] Caller (unidentified):  
 Yes, I'm calling with a comment regarding the death.
 
 [00:48:51] Art Bell:  
 All right, if you would sir, get close to your phone and yell at us because you're very weak.
 
-[00:48:55] Unknown Speaker 5:  
+[00:48:55] Caller (unidentified):  
 Oh, okay. Can you hear me now?
 
 [00:48:56] Art Bell:  
 That's much better. Yes.
 
-[00:48:57] Unknown Speaker 5:  
+[00:48:57] Caller (unidentified):  
 Okay, yeah. Patrick in Portland, Oregon.
 
 [00:49:01] Art Bell:  
 Yes, sir.
 
-[00:49:01] Unknown Speaker 5:  
+[00:49:01] Caller (unidentified):  
 I'm calling with a comment regarding the death of the Chief of Naval Operations.
 
 [00:49:07] Art Bell:  
 Yes.
 
-[00:49:09] Unknown Speaker 5:  
+[00:49:09] Caller (unidentified):  
 Yeah, I saw a news broadcast on one of the networks regarding that earlier today, and one of the things they mentioned was that that when he was being questioned by somebody from Newsweek regarding, know what certain of the medals that he was wearing had been for.
 
 [00:49:33] Art Bell:  
 Yes. Yes.
 
-[00:49:34] Unknown Speaker 5:  
+[00:49:34] Caller (unidentified):  
 Was that he? He turned. Supposedly, he turned to one of his aides at that point, and said, " How should I handle this?" And don't know what the aide said then. But then he said, " In reply, well, maybe I'll tell the truth." Now I don't know. I mean, obviously that doesn't necessarily prove
 
 [00:49:56] Art Bell:  
 There
 
-[00:49:56] Unknown Speaker 5:  
+[00:49:56] Caller (unidentified):  
 Was any foul play going on. But I'm wondering,
 
 [00:49:59] Art Bell:  
 Sir, where do you get that?
 
-[00:50:00] Unknown Speaker 5:  
+[00:50:00] Caller (unidentified):  
 That was on a. Let's see, was on one of the networks' nation, nationwide news this morning. No, excuse me, this evening. I think that was the Paramount Network.
 
 [00:50:16] Art Bell:  
 Okay.
 
-[00:50:16] Unknown Speaker 5:  
+[00:50:16] Caller (unidentified):  
 I think yeah. So if anyone out there knows anything more about that,
 
 [00:50:22] Art Bell:  
@@ -757,10 +751,10 @@ And now, the other night, you said that you.
 Listen, I've got a break here. You're on a toll-free line. You hold on. I'll come back to you after the break. All right?
 
 [00:59:07] Caller 13:  
-Thank
+Thank You.
 
-[00:59:07] Art Bell:  
-You. And we'll talk about the latest chipset.
+[00:59:08] Art Bell:  
+And we'll talk about the latest chipset.
 
 [00:59:58] Art Bell:  
 Good morning, everybody. Well, somebody named Joy here in Vermont sent me a number purporting to be that of the Freeman. It is not. It is of an information center, and woke some poor fellow up who is not feeling well anyway and didn't want to go on the air. So we'll check back with them in a few days. But it is not the. It is absolutely not the Freeman. They are in contact with those who have gone to jail and so forth, but not actually with the Freeman. West of the Rockies, you're back on the air. Hello.
@@ -1584,14 +1578,17 @@ It.
 [01:53:43] Art Bell:  
 And you couldn't get away with that. I certainly could not get away with that. And I think that they need to pay homage to the, you know the present system of law and courts, as we would have to do. Now, is there something special, or different, about this group? Something that that raises them other than their guns above the law. The word, the letter of the law. Not that I am aware of, and the only thing that seems to be doing that is their threat of actual violence. So then you're in a situation where you're going to make a concession based on somebody's a power of the gun, threat of violence. It's not an easy choice.First-time caller line, you're on the air.
 
-[01:54:47] Unknown Speaker 21:  
+[01:54:47] Caller 27:  
 How
 
 [01:54:47] Caller 27:  
 You doing,
 
+[01:54:48] Caller 27:  
+Art?
+
 [01:54:48] Art Bell:  
-Art? Okay.
+Okay.
 
 [01:54:49] Caller 27:  
 Yeah, well, I called to clear up some with this mark of the beast deal.
@@ -2215,7 +2212,13 @@ Well, you know, if you have to have a Charlie, and I guess we do, well, then he 
 Think.
 
 [02:38:36] Art Bell:  
-All right, sir. Thank you. Just doesn't like it when he begins to hear some reason from somebody. He wants the wild man back, huh? West of the Rockies, you're on the air. Hello there. Goodbye. First time caller line. You're on the air. Rockies, you're on the air. Hello, Art. Hello. Hello there. Turn your radio off, please.
+All right, sir. Thank you. Just doesn't like it when he begins to hear some reason from somebody. He wants the wild man back, huh? West of the Rockies, you're on the air. Hello there. Goodbye. First time caller line. You're on the air. Rockies, you're on the air.
+
+[02:38:57] Caller 35:  
+Hello, Art.
+
+[02:38:57] Art Bell:  
+Hello. Hello there. Turn your radio off, please.
 
 [02:39:00] Caller 35:  
 Did it.
