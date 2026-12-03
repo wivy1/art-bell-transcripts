@@ -1485,7 +1485,7 @@ Sometimes, and it's interesting. Before I answer your question completely, this 
 Yes.
 
 [01:55:13] Paul Pearsall:  
-But then you ask me, " Well, have there been cases like this?" I've I've only had one, and we could speculate together as to why. Maybe something at death happens.
+But then you ask me, " Well, have there been cases like this?" I've only had one, and we could speculate together as to why. Maybe something at death happens.
 
 [01:55:23] Art Bell:  
 Oh, just before you explain that, let's ask you the question: You're on deathbed, your heart's failing, and the only heart available is that of a mass murderer who was just shanked in prison. Knowing what you know, what would you do?
