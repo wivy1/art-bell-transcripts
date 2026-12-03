@@ -2413,10 +2413,10 @@ I hope that wasn't a wasted two hours. Somebody got something out of that two ho
 Oh, I got a lot out of it.
 
 [02:23:29] Caller 37 (Joe):  
-Yeah, I'm black too, and I, I had to turn some of it off. I had to walk away. It just seems that this country is heading towards. I
+Yeah, I'm black too, and I, I had to turn some of it off. I had to walk away. It just seems that this country is heading towards...
 
 [02:23:41] Art Bell:  
-Know.
+I know.
 
 [02:23:42] Caller 37 (Joe):  
 It's heading towards a disaster.

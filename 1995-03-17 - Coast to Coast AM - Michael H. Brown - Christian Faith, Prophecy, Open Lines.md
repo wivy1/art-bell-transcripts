@@ -1019,10 +1019,7 @@ Yes.
 Something is coming down the pike, and and we better be prepared for it.
 
 [01:37:33] Art Bell:  
-All right, east of the Rockies, you're on the air with Michael Brown.
-
-[01:37:36] Unknown Speaker 2:  
-Hi.
+All right, east of the Rockies, you're on the air with Michael Brown. Hi.
 
 [01:37:37] Caller 7:  
 Oh, good morning, Art.
@@ -1501,16 +1498,10 @@ Oh, there is- no, no, there is, sir. I saw it. You can get it on videocassette.
 No, I'm talking about in the Bible.
 
 [02:12:43] Art Bell:  
-Yeah,
+Yeah, I know. I know. I know.
 
 [02:12:44] Caller 16:  
-I know. I
-
-[02:12:44] Art Bell:  
-Know.
-
-[02:12:44] Caller 16:  
-Know. Okay, but when the Antichrist comes back, he's going to pretend to be Jesus Christ himself. He's not going to come back making war.
+Okay, but when the Antichrist comes back, he's going to pretend to be Jesus Christ himself. He's not going to come back making war.
 
 Oh, come back and say, "Worship me," and all that.
 
