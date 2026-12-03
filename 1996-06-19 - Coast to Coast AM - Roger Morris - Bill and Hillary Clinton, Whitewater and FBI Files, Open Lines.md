@@ -1906,7 +1906,7 @@ Yeah, nothing wrong with saving a bunch of money on gas, is there?
 Not my opinion.
 
 [02:08:10] Caller 28:  
-Yeah. Anyways, about what Major Dean said.
+Yeah. Anyways, about what Major Dames said.
 
 [02:08:15] Art Bell:  
 Yes.

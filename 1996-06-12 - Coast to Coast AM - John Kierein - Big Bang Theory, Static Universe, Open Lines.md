@@ -1736,7 +1736,7 @@ All right, thank you, my dear. That is our that's young lady we call Ten. Do you
 West of the Rockies, you're on the air. Hello.
 
 [02:05:39] Caller 27:  
-Yes, I'm calling about Major Deans and his predictions and everything.
+Yes, I'm calling about Major Dames and his predictions and everything.
 
 [02:05:43] Art Bell:  
 Yes.

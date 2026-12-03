@@ -6,19 +6,19 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you good evening. At 49 years of age. And welcome to another edition. A Friday night, Saturday morning, stormy, strangely cold evening in the desert, or good evening, as the case may be. And it is cold. We'll talk a little bit about the weather. Boy, it's cold here. Rainy too. Anyway, it's great to be alive and here once again. And Friday night, Saturday morning is always a little bit different, a little bit wilder. You never know what to expect. I never know what to expect. This morning surely will be, certainly will be no exception. 
 
-Now we'll get to the news in a second. I've got a couple of things I want to say and. going to say in less than an hour, I turn half a century. I'll be 50. It is my birthday, and so it'll be a fun show to do. And I have never in my life received such a wonderful birthday present as the one that that I got today. It's a real whiz bang. 
+Now we'll get to the news in a second. I've got a couple of things I want to say and. going to say in less than an hour, I turn half a century. I'll be 50. It is my birthday, and so it'll be a fun show to do. And I have never in my life received such a wonderful birthday present as the one that I got today. It's a real whiz bang. 
 
 Er, now you guys, you know, I'm tied tightly to the information superhighway. We've got a bulletin board service up. I utilize heavily online services, the internet. I'm just all over the place, and these accesses require, of course, a computer. I've also undertaken to write a book, as you know, that process is underway. So the demands, as you can imagine, on my one computer have been overwhelming. Everybody wants a piece of it. Everybody always wants to be on it. 
 
-So for some time, I have very much wanted a laptop computer, and I went to I went to Hong Kong, and every time I got the opportunity, I went when I was there. I would go into a store and I would look at these beautiful laptop computers. Many of them running possibly as as much as it seemed like a thousand dollars less than I could get get them for here. The problem was, of course, they all had names that were indecipherable, and my thinking, and I believe I'm correct, was that do not buy a computer, no matter how good it looks, with a company name that is indecipherable, because when you get get it back to the United States, nobody would be able to decipher it. So if you ever had a problem with it, you would be up the proverbial creek without a paddle. And in other words, it'd be a piece of junk if it broke. So I didn't buy one. 
+So for some time, I have very much wanted a laptop computer, and I went to Hong Kong, and every time I got the opportunity, I went when I was there. I would go into a store and I would look at these beautiful laptop computers. Many of them running possibly as much as it seemed like a thousand dollars less than I could get them for here. The problem was, of course, they all had names that were indecipherable, and my thinking, and I believe I'm correct, was that do not buy a computer, no matter how good it looks, with a company name that is indecipherable, because when you get it back to the United States, nobody would be able to decipher it. So if you ever had a problem with it, you would be up the proverbial creek without a paddle. And in other words, it'd be a piece of junk if it broke. So I didn't buy one. 
 
-So then I came back here to the States, and because of the actually increased pressure on the computer time, I spent time looking for a computer back here. And they they have some beauts. Oh, they've got some beauts. But I looked at the price tag and you know I'm comfortable. I'm not I'm by the way, in case you're curious, I'm not rich. I looked at the price tags and I just couldn't bring myself to do it. I mean, yes, I actually had the money and I could have done it, but I couldn't bring myself to do it. I mean, it's a lot of money for a good laptop, and I wanted a good laptop. 
+So then I came back here to the States, and because of the actually increased pressure on the computer time, I spent time looking for a computer back here. And they have some beauts. Oh, they've got some beauts. But I looked at the price tag and you know I'm comfortable. I'm not I'm by the way, in case you're curious, I'm not rich. I looked at the price tags and I just couldn't bring myself to do it. I mean, yes, I actually had the money and I could have done it, but I couldn't bring myself to do it. I mean, it's a lot of money for a good laptop, and I wanted a good laptop. 
 
-So my network on the occasion of my fiftieth, and I need to thank Alan, of course, at the network. I need to thank thank everybody who had anything to do with this at the network. how they could have known? Maybe through my wife, who agonized over my watching endlessly going down rows of laptops, shaking my head, trying to figure out what to do. I don't know, but but Alan Corbeth and company at the network sent me a laptop computer, not just any laptop computer, mind you, but the laptop of one's dreams. 
+So my network on the occasion of my fiftieth, and I need to thank Alan, of course, at the network. I need to thank everybody who had anything to do with this at the network. how they could have known? Maybe through my wife, who agonized over my watching endlessly going down rows of laptops, shaking my head, trying to figure out what to do. I don't know, but Alan Corbeth and company at the network sent me a laptop computer, not just any laptop computer, mind you, but the laptop of one's dreams. 
 
 You know, we're talking for those of you who know about computers. We're talking about hundred megahertz clock speed here. We're talking about a 540 meg hard drive. We're talking about an 11 something or another inch screen in full blazing, 640 by 480 times 256 color, and you know just the top of the line modem connections. I could go on and on and on and on, but a top of the line laptop. So there you have it, ladies and gentlemen. That is my big present, which sits in the other room presently, charging, waiting for me to begin cracking the manuals open and trying to figure it out. Of course, that's half the fun of it. So that's my big birthday present, and it is a biggie, and I love it. So I have been, shall we say, taken care of. 
 
-In addition, my wife has seen fit for some reason. This will tell you something about my wife's sense of humor. The entire studio, when I came in here, is draped in black crape. Black crape, and there's a little normally where my picture of Shannen Doherty would reside. That too is hung in black crape, and in front of it is a little cutout of a tombstone, which says appropriately, " R.I.P. Arthur William Bell, June 17, 1945." Dash question mark. See ya on the other side. So that's my wife for you. Plus, then she took all the birthday cards that you have sent and has pasted them up all over the place. Thank you all. It's wonderful. So I'm sitting in this black crape studio. Oh boy, it's great to be alive. 
+In addition, my wife has seen fit for some reason. This will tell you something about my wife's sense of humor. The entire studio, when I came in here, is draped in black crape. Black crape, and there's a little normally where my picture of Shannen Doherty would reside. That too is hung in black crape, and in front of it is a little cutout of a tombstone, which says appropriately, "R.I.P. Arthur William Bell, June 17, 1945." Dash question mark. See ya on the other side. So that's my wife for you. Plus, then she took all the birthday cards that you have sent and has pasted them up all over the place. Thank you all. It's wonderful. So I'm sitting in this black crape studio. Oh boy, it's great to be alive. 
 
 And one of the postcard or one of the postcards, very nice birthday cards, was sent by looks like the Norseman from San Diego. But there are some facts about the year I was born that I thought would be interesting. The history of 1945, my year. President Roosevelt died in '45. Truman was sworn in as president. Hitler committed suicide in Berlin. Germany surrendered unconditionally. That never happened. Nobody surrenders unconditionally anymore. The United Nations formed. Oh, there's a high point. Japan surrendered. Nuremberg War Crimes Trials began. Truman requested national health insurance. Another high point. Pan Am announced round. Get this round the world flight in just 88 hours at a cost of seven hundred dollars. You go around the world in 88 hours at a cost of seven hundred dollars. Can you imagine? 
 
@@ -26,19 +26,19 @@ Academy Award winners. Picture The Lost Weekend. Actress Joan Crawford, Mildred 
 
 Prices. Now this is from the year I was born. A postage stamp was three cents. A bread pound loaf was nine cents. A quart of milk was sixteen cents. A gallon of gas twenty-one cents. The average price of a house ten thousand one hundred and thirty-one dollars. And the minimum wage was forty cents an hour. So I guess all of that was in scale, wasn't it? But yesterday's house is barely an economy we can squeak by with it kind of car today. So that gives you some idea of the scale of the change since I've been born. Actually, it's frightening. 
 
-Now the news-that's pretty frightening too. Bosnia, Bosnia. The battle to free Sarajevo is on, and guess what? The Bosnian Muslim army has made some progress. They're actually making progress. They are cutting Serb supply lines. The Serbs are spread thin. As a matter of fact, most of the troops thought they had the whole war won. About a year ago, they what got 70 percent of the territory. Their morale is low. Soldiers have been deserting the Serb army. The Serb army army is threatening them and saying you will be back by July second, or else. You can imagine the or else. Sarajevo is being shelled from the high ground surrounding the city. Serbs still hold that and outnumber Muslim artillery very seriously, about five to one. But I'll tell you something. The Muslim army is making inroads. The Serbs may be in trouble. 
+Now the news-that's pretty frightening too. Bosnia, Bosnia. The battle to free Sarajevo is on, and guess what? The Bosnian Muslim army has made some progress. They're actually making progress. They are cutting Serb supply lines. The Serbs are spread thin. As a matter of fact, most of the troops thought they had the whole war won. About a year ago, they what got 70 percent of the territory. Their morale is low. Soldiers have been deserting the Serb army. The Serb army is threatening them and saying you will be back by July second, or else. You can imagine the or else. Sarajevo is being shelled from the high ground surrounding the city. Serbs still hold that and outnumber Muslim artillery very seriously, about five to one. But I'll tell you something. The Muslim army is making inroads. The Serbs may be in trouble. 
 
-At the economic summit, only questions for our president, not about the economic summit. but about Bosnia, about the the quick reaction force that's about to go in. Questions about, Mr. President, isn't it really true that we're contributing to genocide by, in effect, not not assisting one side? And he didn't have a very good answer for that at all. Kind of stumbled around a little bit and talked about our European allies and the rest. At any rate, the the quick reaction force. Now, the president, in the strongest terms, endorsed it. And one of his aides earlier in the day said, and furthermore, we will pay for part of it. Now that aide may have spoken a little bit soon, because while the House and Senate leadership has seems to have agreed, no problem, we'll pay for it. They told the president, " See here, we may be the only guys who are going to vote this way." In other words, Mr. President, we really don't think you've got the votes. We pay one third of all the cost of whatever the UN does. Are we going to pay a third of this? I don't think so. So the president had to backtrack on that one and said, " Well, we should pay for it, and I'll do everything I can to encourage them to pay for it." But he certainly had to backtrack. 
+At the economic summit, only questions for our president, not about the economic summit. but about Bosnia, about the quick reaction force that's about to go in. Questions about, Mr. President, isn't it really true that we're contributing to genocide by, in effect, not assisting one side? And he didn't have a very good answer for that at all. Kind of stumbled around a little bit and talked about our European allies and the rest. At any rate, the quick reaction force. Now, the president, in the strongest terms, endorsed it. And one of his aides earlier in the day said, and furthermore, we will pay for part of it. Now that aide may have spoken a little bit soon, because while the House and Senate leadership has seems to have agreed, no problem, we'll pay for it. They told the president, "See here, we may be the only guys who are going to vote this way." In other words, Mr. President, we really don't think you've got the votes. We pay one third of all the cost of whatever the UN does. Are we going to pay a third of this? I don't think so. So the president had to backtrack on that one and said, "Well, we should pay for it, and I'll do everything I can to encourage them to pay for it." But he certainly had to backtrack. 
 
 Gingrich says the president is not consulting with him. Mr. Gingrich says, as a matter of fact, that he had better and more substantive talks with the president of France all year long than he's ever had with President Clinton. President Clinton does not like foreign policy. It's obvious. He doesn't even like talk about it. And we've heard that again and again. Imagine that Speaker of the House says he's had better foreign and more substantial foreign policy discussions with the president of France than the U.S. How embarrassing, huh, Bill?
 
-Anyway, the UN is going to send in more troops, and one can only sit and ponder why. What are they going to do when they get there? The UN troops that we've got there now are what peacekeepers. The clear implication there is that there is some sort of peace to keep. Well, there isn't. All there is is war, more war. Even our president yesterday was forced to admit, " Hey, there's nothing we can do. Sit and watch." So why pay good money to send good human beings into the middle of somebody else's war to watch and be in harm's way? In other words, I guess I'm asking what is the mission? And if there is no mission, then why are we going? Does that seem reasonable?
+Anyway, the UN is going to send in more troops, and one can only sit and ponder why. What are they going to do when they get there? The UN troops that we've got there now are what peacekeepers. The clear implication there is that there is some sort of peace to keep. Well, there isn't. All there is is war, more war. Even our president yesterday was forced to admit, "Hey, there's nothing we can do. Sit and watch." So why pay good money to send good human beings into the middle of somebody else's war to watch and be in harm's way? In other words, I guess I'm asking what is the mission? And if there is no mission, then why are we going? Does that seem reasonable?
 
-O.J. Simpson, what a day in court yesterday! Rarely, ladies and gentlemen, have I seen Marcia Clark. I mean, she was at her wound up, wounded, whining best. Marcia Clark was absolutely beside herself yesterday. There are actually there were a couple of high points in the court yesterday. That was one of them. As a matter of fact, the president of the Alan, the president of the president of the network, Alan Corbeth, called me, and he said, " Are you watching this?" I said, " Oh yes." Marcia Clark was just absolutely livid. 
+O.J. Simpson, what a day in court yesterday! Rarely, ladies and gentlemen, have I seen Marcia Clark. I mean, she was at her wound up, wounded, whining best. Marcia Clark was absolutely beside herself yesterday. There are actually there were a couple of high points in the court yesterday. That was one of them. As a matter of fact, the president of the Alan, the president of the network, Alan Corbeth, called me, and he said, "Are you watching this?" I said, "Oh yes." Marcia Clark was just absolutely livid. 
 
-What's occurred is the defense basically is trying to argue that if a mistrial occurs, there is a particular legal precedent that at that point takes over. They are arguing preventing the retrial of O.J. Simpson. In other words, if it goes to mistrial, they're arguing he walks. Anything else would be, they say, double jeopardy. And so you will hear them use the the term jeopardy, constitutional jeopardy, at that point attaches. So they're trying to argue that if there is a mistrial, and you know we're close, that O.J. Simpson gets to walk free. Well, it's like somebody lit Marcia Clark's fuse, and she absolutely went crackers. And it is, frankly, kind of entertaining to watch. 
+What's occurred is the defense basically is trying to argue that if a mistrial occurs, there is a particular legal precedent that at that point takes over. They are arguing preventing the retrial of O.J. Simpson. In other words, if it goes to mistrial, they're arguing he walks. Anything else would be, they say, double jeopardy. And so you will hear them use the term jeopardy, constitutional jeopardy, at that point attaches. So they're trying to argue that if there is a mistrial, and you know we're close, that O.J. Simpson gets to walk free. Well, it's like somebody lit Marcia Clark's fuse, and she absolutely went crackers. And it is, frankly, kind of entertaining to watch. 
 
-Then there's the other part, the glove. What a terrible idea, Christopher Darden. To me, who always looks like a guy who is about to go over the edge and jump across the room and strangle somebody, I mean, he's got this sort of gleam in his eye. Anyway, Christopher Darden had the hot idea to have O.J. Simpson put on the much-discussed gloves, and you'll recall from the previous day it was probably a bad idea because the gloves, of course, didn't fit. So O.J. Simpson has the luxury of struggling with the gloves, trying to get the gloves on his hand, and obviously the jury can see these gloves don't fit. Well, this is a very bad moment, of course, for Christopher Darden, who had the bright idea. He's sitting there kicking himself. He came back and first thing out of his mouth to the judge was, " Yes, we have something we must cover right away." And the judge inquires, " What would that be?" And he said, " Shrinkage. We must talk shrinkage." So they did. They brought in a supposed expert, a vice president of a glove company, who seemed to say that, " Oh yes, blood," and then put in a bag ten to fifteen percent shrinkage at least. And you know, they they tried to do best damage control they could, but the fact of the matter is that the in the remaining image and the struggle with the jury, without question, is the image of O.J. trying to get these gloves, you know, the glove that would fit the hand, trying to get them on, and like Cinderella or Cinderella's nemesis, there was no way that glove was going comfortably on that hand. And frankly, for the prosecution, it just didn't look good at all. So to me, that's the enduring image, and the prosecution got hurt by that one. Tell you, Darden looks like a wild man, doesn't he?
+Then there's the other part, the glove. What a terrible idea, Christopher Darden. To me, who always looks like a guy who is about to go over the edge and jump across the room and strangle somebody, I mean, he's got this sort of gleam in his eye. Anyway, Christopher Darden had the hot idea to have O.J. Simpson put on the much-discussed gloves, and you'll recall from the previous day it was probably a bad idea because the gloves, of course, didn't fit. So O.J. Simpson has the luxury of struggling with the gloves, trying to get the gloves on his hand, and obviously the jury can see these gloves don't fit. Well, this is a very bad moment, of course, for Christopher Darden, who had the bright idea. He's sitting there kicking himself. He came back and first thing out of his mouth to the judge was, "Yes, we have something we must cover right away." And the judge inquires, "What would that be?" And he said, "Shrinkage. We must talk shrinkage." So they did. They brought in a supposed expert, a vice president of a glove company, who seemed to say that, "Oh yes, blood," and then put in a bag ten to fifteen percent shrinkage at least. And you know, they tried to do best damage control they could, but the fact of the matter is that the in the remaining image and the struggle with the jury, without question, is the image of O.J. trying to get these gloves, you know, the glove that would fit the hand, trying to get them on, and like Cinderella or Cinderella's nemesis, there was no way that glove was going comfortably on that hand. And frankly, for the prosecution, it just didn't look good at all. So to me, that's the enduring image, and the prosecution got hurt by that one. Tell you, Darden looks like a wild man, doesn't he?
 
 Chechnya, the government of Russia has told the Chechen rebels, get this now, it will pay any amount of money, any amount of money, if they'll just release the hostages being held, and by the way, now we think there may not be just hundreds, but thousands, being held about a hundred miles north northeast of the Chechen border. Any amount of money. Now, these hostages, of course, were not taken to retrieve money; they were taken to force the government of Russia to get its soldiers the hell out of Chechen territory. And in case you're wondering whether or not they're going to accept money, the leader of the Chechen rebels holding these hostages is the last of his family. All other 11 members of his family were killed together in a recent Russian attack in Chechnya. So the odds of these rebels taking any money and letting these slim none and minus, I would say. 
 
@@ -95,7 +95,7 @@ Fast food.
 Seventy-three from a fellow ham.
 
 [00:23:31] Art Bell:  
-Thank you, my friend. It is kind of talk radio. Is kind of intellectual fast food, isn't it? That makes it sound junky. Sometimes it is. I mean, it's many things to me, and this goes to my philosophy of talk radio. You know, it is many many things, and when you tune into this program on any given night, you really never know what you're going to get-a digest of the news, maybe a little bit of commentary on it, but beyond that, you know there there is there is no direction, nor do I wish for there to be. And it's more fun that way, and that is my philosophy of talk radio, and it is why I take unscreened calls like this one. East of the Rockies, you're on the air. Hello.
+Thank you, my friend. It is kind of talk radio. Is kind of intellectual fast food, isn't it? That makes it sound junky. Sometimes it is. I mean, it's many things to me, and this goes to my philosophy of talk radio. You know, it is many many things, and when you tune into this program on any given night, you really never know what you're going to get-a digest of the news, maybe a little bit of commentary on it, but beyond that, you know there is no direction, nor do I wish for there to be. And it's more fun that way, and that is my philosophy of talk radio, and it is why I take unscreened calls like this one. East of the Rockies, you're on the air. Hello.
 
 [00:24:18] Caller 2:  
 How you doing, Art?
@@ -119,7 +119,7 @@ McAllen, Texas. Yes, sir.
 I like your show.
 
 [00:24:27] Art Bell:  
-Well, that's that's good.
+Well, that's good.
 
 [00:24:29] Caller 2:  
 No, yeah. Yeah, what needs to have on Mike Marcum, dude?
@@ -137,7 +137,7 @@ You say he's going to be leaving?
 Yeah.
 
 [00:24:56] Art Bell:  
-You mean you mean for?
+You mean for?
 
 [00:24:58] Caller 2:  
 I can't say much about it, but.
@@ -149,13 +149,13 @@ Oh.
 If I yeah call him.
 
 [00:25:04] Art Bell:  
-I'll take that as good stern advice, and and I'll do it.
+I'll take that as good stern advice, and I'll do it.
 
-[00:25:08] Unknown Speaker 1:  
+[00:25:08] Caller 2:  
 Okay.
 
 [00:25:08] Art Bell:  
-All right. Thank you. Hope hope he's all right. Sounds a little ominous, though. He's going to be leaving. Think he's going to step in the big corona. And be off. I don't know. He was a lot of fun. West of the Rockies, you're on the air.
+All right. Thank you. Hope he's all right. Sounds a little ominous, though. He's going to be leaving. Think he's going to step in the big corona. And be off. I don't know. He was a lot of fun. West of the Rockies, you're on the air.
 
 [00:25:31] Caller 3:  
 Hi, Art.
@@ -239,10 +239,7 @@ Yeah, it's true. You know, I hadn't thought of that. I wonder if it shook where 
 Yeah, good question. All
 
 [00:27:31] Art Bell:  
-Right, all
-
-[00:27:32] Unknown Speaker 2:  
-Right.
+Right, all right.
 
 [00:27:32] Caller 3:  
 We're saying goodbye.
@@ -250,9 +247,9 @@ We're saying goodbye.
 [00:27:33] Art Bell:  
 Well, thank you. See you later. Has O.J. been set free yet? The first words out of her mouth, and when she would come out of a three-month coma. Let's see. Do I believe that or not? Do I believe that or not? Well, I might. I might. There it is. I admit it is. It's been boring at times. You know, a lot of the coroner testimony over the last couple weeks has been boring, but the O.J. Simpson trial, and I'll not be ashamed to admit it, is fascinating. The twists, the turns, the emotion, the anger, the theater, the drama-every bit of it is there. 
 
-And I was reminded yesterday as I watched Marcia Clark jump around like she had been wound up, and somebody threw the switch, and the Marcia Clark doll started doing her dance, and oh, she was just she's really wound up. And I think it was Alan Dershowitz that was her main target. And when she got done, Dershowitz simply stood up and said, " Your Honor, I'm not even going to honor the ad hominem attacks by Miss Clark. I'm going to respond only." And then from there he went on. He was quite good, by the way. 
+And I was reminded yesterday as I watched Marcia Clark jump around like she had been wound up, and somebody threw the switch, and the Marcia Clark doll started doing her dance, and oh, she was just she's really wound up. And I think it was Alan Dershowitz that was her main target. And when she got done, Dershowitz simply stood up and said, "Your Honor, I'm not even going to honor the ad hominem attacks by Miss Clark. I'm going to respond only." And then from there he went on. He was quite good, by the way. 
 
-And it's not look. I want to say this because a lot of people feel I'm attacking Marcia Clark, and I suppose it constitutes a kind of an attack on her character. But I've got to tell you, in a lot of ways, I feel sorry for her. You look across the aisle at the talent on that defense team, and it is the best money could buy. I mean, if you wanted to pick the best lawyer from each category of expertise, they've got them sitting over there. And Dershowitz was a good example yesterday. I mean, the guy is brilliant. You can like or hate Dershowitz, and many hate him, but he's brilliant, brilliant. And all of this talent lined up against Marcia Clark. So, in some ways, I I almost feel sorry for her. On the other hand, she really can get going, and yesterday she was just absolutely at her best. It was something to behold. 
+And it's not look. I want to say this because a lot of people feel I'm attacking Marcia Clark, and I suppose it constitutes a kind of an attack on her character. But I've got to tell you, in a lot of ways, I feel sorry for her. You look across the aisle at the talent on that defense team, and it is the best money could buy. I mean, if you wanted to pick the best lawyer from each category of expertise, they've got them sitting over there. And Dershowitz was a good example yesterday. I mean, the guy is brilliant. You can like or hate Dershowitz, and many hate him, but he's brilliant, brilliant. And all of this talent lined up against Marcia Clark. So, in some ways, I almost feel sorry for her. On the other hand, she really can get going, and yesterday she was just absolutely at her best. It was something to behold. 
 
 Wildcard line, you're on the air. Hi.
 
@@ -266,16 +263,19 @@ Mike, the fax came through like a million dollars.
 Okay, you should have seen it in color-the little birthday card. But I'm going to mail that to you.
 
 [00:30:11] Art Bell:  
-Well, now you now you know your machine works.
+Well, now you know your machine works.
 
 [00:30:14] Caller 4 (Mike):  
-All right, I'll tell you. I just learned the speed dial. That's how I got a hold of you. You're not on here in Sacramento for another 20 minutes, right?
+All right, I'll tell you. I just learned the speed dial. That's how I got a hold of you. You're not on here in Sacramento for another 20 minutes.
 
-[00:30:25] Caller 4 (Mike):  
-Ah, I
+[00:30:25] Art Bell:  
+Right?
+
+[00:30:26] Caller 4 (Mike):  
+Ah, I—
 
 [00:30:27] Art Bell:  
-They're they're waiting to see if I actually will make it to 50, and if I do, they'll put me on the air.
+They're waiting to see if I actually will make it to 50, and if I do, they'll put me on the air.
 
 [00:30:31] Caller 4 (Mike):  
 Okay, I've been listening since you were in Vegas.
@@ -293,9 +293,9 @@ Oh yes,
 And now you got me with the fax. What do you This stuff, this Sanyo fax is great.
 
 [00:30:49] Art Bell:  
-All right, sir. Thank you. I, you know, he's very happy with that, and and for good reason. I, I keep saying it in the advertisement. Of course, I'm right. That Sanyo machine is the best there is. I mean, there's nothing that even comes close for the money. And I say that about the 818CS radio too. And it's also true about that. 
+All right, sir. Thank you. I, you know, he's very happy with that, and for good reason. I, I keep saying it in the advertisement. Of course, I'm right. That Sanyo machine is the best there is. I mean, there's nothing that even comes close for the money. And I say that about the 818CS radio too. And it's also true about that. 
 
-So, you can get them from the C. Crane Company at 1-800-522-8863. I think they've got some Sanyo fax machines in stock. I certainly hope so. They're hard to get hold of. It's you know the brand new SFX-33. So hopefully it is it is in stock right now. 
+So, you can get them from the C. Crane Company at 1-800-522-8863. I think they've got some Sanyo fax machines in stock. I certainly hope so. They're hard to get hold of. It's you know the brand new SFX-33. So hopefully it is in stock right now. 
 
 On the wildcard line, you're on the air. Hi.
 
@@ -329,7 +329,7 @@ Yes, it just came out this year. It's well worth looking into.
 [00:32:07] Art Bell:  
 You know, you would think that gods, you know, or God, would wouldn't have a fingerprint.
 
-[00:32:16] Unknown Speaker 3:  
+[00:32:16] Caller 5 (Keith):  
 Yeah.
 
 [00:32:17] Art Bell:  
@@ -353,7 +353,7 @@ I know.
 [00:32:39] Art Bell:  
 Late, I stay up all night. All right, thank you. I love to scare myself. It doesn't bother me a bit. There have been actually, actually, the truth is, a couple of times it has. There have been about two times during my own Halloween show. That's what scares me the most. We do the ghost show, the annual Ghost to Ghost show, and I have people call in with real ghost stories, and actually, that scared me. A couple of years have really freaked me out. 
 
-Otherwise, I love being scared. I'll watch a scary movie or read a scary book, and I'm not exactly sure why one attaches the the term pleasure to horror, but there is an attachment, isn't there? In other words, it is pleasurable to be horrified. That is no doubt worth a little thought. Why, for the human animal, is it a pleasure to be horrified? Why?
+Otherwise, I love being scared. I'll watch a scary movie or read a scary book, and I'm not exactly sure why one attaches the term pleasure to horror, but there is an attachment, isn't there? In other words, it is pleasurable to be horrified. That is no doubt worth a little thought. Why, for the human animal, is it a pleasure to be horrified? Why?
 
 Well, I do have a lot more information on the militias and the hearings, and I'm sure we'll get to that, and a lot more information here. Period. But for now, I'm going to stay with the phones east of the Rockies. You're on the air. Hi.
 
@@ -367,7 +367,7 @@ How you doing?
 Well, real good. I just kind of wanted to give you an update on what's been going on with Channel Five, Channel Four, and Channel Nine.
 
 [00:34:28] Art Bell:  
-Yeah, it's like the television wars now in Oklahoma City, isn't it? In other words, Channel Four as KFOR has there is a John Doe No. 2. Now I hear that is it is it ABC that's Channel Five there?
+Yeah, it's like the television wars now in Oklahoma City, isn't it? In other words, Channel Four as KFOR has there is a John Doe No. 2. Now I hear that is it ABC that's Channel Five there?
 
 [00:34:40] Caller 6 (Randy):  
 I think that's right, yeah.
@@ -399,7 +399,7 @@ Well, what does a time card mean? I mean, don't they have big strict rules and w
 Yeah, well, it just may not be the interest of the United States of being a rockin' that's involved in this too. Yeah,
 
 [00:35:30] Art Bell:  
-I I have lost all track of. I I really can't say that I believe Channel Four. Can't say that I believe ABC, NBC, CBS, CNN. Any of I don't even know what to believe anymore. And and oh, let me throw in the FBI.
+I have lost all track of. I really can't say that I believe Channel Four. Can't say that I believe ABC, NBC, CBS, CNN. Any of I don't even know what to believe anymore. And oh, let me throw in the FBI.
 
 [00:35:44] Caller 6 (Randy):  
 Yes, I know.
@@ -425,7 +425,7 @@ Yeah, yeah. Well, it almost seems though as if maybe possibly the FBI has joined
 [00:36:25] Art Bell:  
 Well, I, you know, all we can do, I guess, is hope that time and good investigation work and all the rest of it will tell, and we'll find out the real answer. But this is beginning to gather to it all the earmarks of a story that we will simply never know about. As you know, John Doe No. 1 is not saying a word. I mean, this guy has his lips sewn together. He's saying nothing. We don't know about John Doe No. 2. There are a million stories out there in the big city, and most of them different. Including the FBI's. 
 
-The FBI had the misfortune the other day to have to admit that what they were calling John Doe No. 2 had nothing to do with the bombing. Moreover, was not even in that truck rental agency on the on the day that there are other witnesses who ID'd McVeigh supposedly there claim both of them were there. So the FBI kind of shot a hole in the credibility of their own witnesses. The whole thing is a big mess. 
+The FBI had the misfortune the other day to have to admit that what they were calling John Doe No. 2 had nothing to do with the bombing. Moreover, was not even in that truck rental agency on the day that there are other witnesses who ID'd McVeigh supposedly there claim both of them were there. So the FBI kind of shot a hole in the credibility of their own witnesses. The whole thing is a big mess. 
 
 Wildcard line, you're on the air. Hello.
 
@@ -445,10 +445,13 @@ Oh, thank you. Where are you?
 I'm in Columbia, South Carolina.
 
 [00:37:47] Art Bell:  
-Columbia, South. Hey, is that V O C?
+Columbia, South. Hey, is that—
 
-[00:37:49] Art Bell:  
-Okay that that story. Did you hear the lady talking about the story coming from South Carolina about the lady who came out of a coma after three months?
+[00:37:49] Caller 7:  
+WVOC.
+
+[00:37:50] Art Bell:  
+Okay that story. Did you hear the lady talking about the story coming from South Carolina about the lady who came out of a coma after three months?
 
 [00:37:58] Caller 7:  
 Yes, sir.
@@ -460,7 +463,7 @@ Is that?
 I hadn't been following the local news.
 
 [00:38:02] Art Bell:  
-Oh. Do you do you think that could be? If if you came out of a coma after three months, how likely is it you would say
+Oh. Do you think that could be? If you came out of a coma after three months, how likely is it you would say
 
 [00:38:10] Caller 7:  
 It? I had been tracking O.J. That would be like going to heck for three months. I can't take that. I mean, I never really had that much faith in our justice system, and this is just-I mean, if you got the buck, you can buy.
@@ -498,13 +501,13 @@ But I do that.
 You do a great job.
 
 [00:38:55] Art Bell:  
-Thank you. Well, I do that on purpose. When you pause. creates a certain dramatic effect, and it it it I think that then what you say is more likely to be actually heard, instead of just sort of part of a traddle that goes on and on and on and on. Do you follow me?
+Thank you. Well, I do that on purpose. When you pause. creates a certain dramatic effect, and it I think that then what you say is more likely to be actually heard, instead of just sort of part of a traddle that goes on and on and on and on. Do you follow me?
 
 [00:39:17] Caller 7:  
 Yes. And you just don't blur it out, thought.
 
 [00:39:21] Art Bell:  
-Well, thank you. I I try not to do that too. But there is there is a value in a pause. I have always thought, and it is a natural thing, and it is a way of providing vocal emphasis, and so I have always used it. Then I call it the artful pause. East of the Rockies, you're on the air.
+Well, thank you. I try not to do that too. But there is a value in a pause. I have always thought, and it is a natural thing, and it is a way of providing vocal emphasis, and so I have always used it. Then I call it the artful pause. East of the Rockies, you're on the air.
 
 [00:39:49] Caller 8:  
 Hey, Art! Happy birthday!
@@ -521,14 +524,11 @@ No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear 
 [00:40:11] Caller 8:  
 Yeah, they-they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
 
-[00:40:27] Unknown Speaker 4:  
-Okay. So
-
 [00:40:28] Art Bell:  
-It's
+Okay, so—
 
-[00:40:30] Caller 8:  
-You know Shadowfax, just like it sounds. You might want to try to check them out sometime.
+[00:40:29] Caller 8:  
+[unclear: It’s]— you know, Shadowfax, just like it sounds. You might want to try to check them out sometime.
 
 [00:40:34] Art Bell:  
 I'll do it.
@@ -543,20 +543,20 @@ Well, thank you.
 All right.
 
 [00:40:40] Art Bell:  
-This this would appear to be about it, I guess. Just a couple of more moments, and that's it. One half century old. Fifty. A half century. That sounds like so much, and yet it is so little. Even if I make it to a century, it's still nothing but just a just a blink of God's eye, and just you know something the Earth won't even bother shrugging about. It'll keep spinning long after all of us are gone. Centuries, eons after we're gone. Think about it. We'll be back.
+This would appear to be about it, I guess. Just a couple of more moments, and that's it. One half century old. Fifty. A half century. That sounds like so much, and yet it is so little. Even if I make it to a century, it's still nothing but just a blink of God's eye, and just you know something the Earth won't even bother shrugging about. It'll keep spinning long after all of us are gone. Centuries, eons after we're gone. Think about it. We'll be back.
 
 [00:42:12] Art Bell:  
-Due to circumstances beyond our control, we're not going to be able to bring you Art Bell right now. Seems he ran from the studio screaming moments ago. Just kidding. I seem to have made it. I seem to be here. This is interesting. I just was handed a note that says, " Please announce us, Art and Casey." Sign Mona now, as per Alan, who is my boss, so I guess I. Oh boy, check it out. Yeah.
+Due to circumstances beyond our control, we're not going to be able to bring you Art Bell right now. Seems he ran from the studio screaming moments ago. Just kidding. I seem to have made it. I seem to be here. This is interesting. I just was handed a note that says, "Please announce us, Art and Casey." Sign Mona now, as per Alan, who is my boss, so I guess I. Oh boy, check it out. Yeah.
 
-[00:42:53] Unknown Speaker 5:  
+[00:42:53] Unknown Speaker 1:  
 Happy birthday to you. Happy birthday to you. Happy birthday dear heart. Happy birthday to you.
 
 [00:43:08] Art Bell:  
 Ah, thank you all. That's wonderful. And there are two little cakes. Each. Well, this just really is wonderful. And one says older than dirt, and it has a candle, which I guess I should blow them both out at once. And the other says fifty and fantastic. Well, that one, that's nice, older than dirt. All right, there they go. Thank you. 
 
-That's it. I'm 50, and here we have a barrage of here we have a barrage of presents. Holy mackerel! Well, now now holy mackerel! I just cannot open all these on the air. No, I can't. I can't take that much time. I can't can't open them all. I'll tell you what. I'll open them as the evening goes on. How's that? 
+That's it. I'm 50, and here we have a barrage of here we have a barrage of presents. Holy mackerel! Well, now now holy mackerel! I just cannot open all these on the air. No, I can't. I can't take that much time. I can't open them all. I'll tell you what. I'll open them as the evening goes on. How's that? 
 
-Well, now there's something. It's a very long present of some kind, and now I'm being handed cartridges. Let's see. Oh no, kidding. Oh no, really? This this I'm going to have to check out. So we will check out some of these cartridge. I'll tell you what. Let me do this first. 
+Well, now there's something. It's a very long present of some kind, and now I'm being handed cartridges. Let's see. Oh no, kidding. Oh no, really? This I'm going to have to check out. So we will check out some of these cartridge. I'll tell you what. Let me do this first. 
 
 Let me have my son Arthur say good morning to everybody. Lean over and say good morning.
 
@@ -570,7 +570,7 @@ And a friend of his staying overnight with him tonight. Casey is here. Casey, an
 Oh well, you're welcome. I just wanted to tell you that what you have in your hand is birthday greetings that I put together myself. It took me the better part of two days to do. I masterminded all of this, except for the card that you're going to play in the one o'clock hour from the CBC Radio Network. We wanted to let you know how we felt from the heart, and there's a very special birthday greeting to you that I hope you listen to and remember that it's been a long time since I've been behind a studio board, so mixing wasn't my best. No out cues, no time. Sorry about that.
 
 [00:45:07] Art Bell:  
-All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it fifty. Well, let's see. I guess I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere
+All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it fifty. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere
 
 [00:45:28] Art Bell's Mother:  
 Here. This is certainly a happy and auspicious occasion. Your fiftieth birthday.
@@ -585,16 +585,13 @@ I find it almost impossible to believe that you're fifty years old today.
 Me too.
 
 [00:45:41] Art Bell's Mother:  
-But I can't really question the fact when I was there at the launching. Mothers have the privilege of saying it seems like only yesterday, don't they? Well, it does seem like only yesterday that I found the plug of my new toaster oven missing. The trail led straight to you, my two-year-old, who had who had fashioned his first radio from a grocery carton, and what else?
+But I can't really question the fact when I was there at the launching. Mothers have the privilege of saying it seems like only yesterday, don't they? Well, it does seem like only yesterday that I found the plug of my new toaster oven missing. The trail led straight to you, my two-year-old, who had fashioned his first radio from a grocery carton, and what else?
 
 [00:46:07] Art Bell:  
 I took her appliance.
 
 [00:46:08] Art Bell's Mother:  
-My toaster oven plug. Your grandmother memorialized the occasion by saying, " I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio.
-
-[00:46:26] Art Bell's Mother:  
-It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father kindly allowed you to have. 
+My toaster oven plug. Your grandmother memorialized the occasion by saying, "I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio. It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father kindly allowed you to have. 
 
 It's a strange but wonderful experience to awaken to the sound of your voice wafting across the airwaves from the high desert of Nevada to the eastern tip of Long Island. Needless to say, we're all bursting with pride at your phenomenal success, well deserved after 30 years of hard, hard work. Parents do tend to reminisce, and I'd like to share one anecdote with your listeners. Remember the mountain house in Blue Ridge Summit?
 
@@ -607,7 +604,7 @@ We bought that house with you children in mind-a barn for Barbara's horse, a big
 Obviously, you survived the experience and have gone on to phenomenal success in your chosen field. I'd like you to know how much I treasure your frequent phone calls, the wonderful fax machine you sent us, those lovely flowers that arrive on special occasions, all the things so important and endearing to mothers. I'll close by saying how much I love you, and to express the hope that the next fifty years will be as exciting and rewarding as the first fifty. Again, happy birthday from both of us, honey.
 
 [00:48:24] Art Bell:  
-Oh, that's so sweet. That was my mom, and my mom, my mom was right on all counts. When I was two years old, I started taking stuff apart, and I guess her toaster was the very first victim. You know, at two years, you could barely drag the thing along, but I did. Then I began disassembling things and reassembling them into fashionable little electronic goodies of various sorts. And the bug bit, and it's always been there. And so my mom's dead right about all that. And yes, though it may give some weirdo gun control freaks out there some pleasure, I did potshot a few mailboxes with a BB gun. Thanks, Mom. Oh God, fifty east of the Rockies. You're on the air. Good morning, sir.
+Oh, that's so sweet. That was my mom, and my mom, my mom was right on all counts. When I was two years old, I started taking stuff apart, and I guess her toaster was the very first victim. You know, at two years, you could barely drag the thing along, but I did. Then I began disassembling things and reassembling them into fashionable little electronic goodies of various sorts. And the bug bit, and it's always been there. And so my mom's dead right about all that. And yes, though it may give some weirdo gun control freaks out there some pleasure, I did potshot a few mailboxes with a BB gun. Thanks, Mom. Oh God, fifty. East of the Rockies, you're on the air. Good morning, sir.
 
 [00:49:21] Caller 9 (Bob):  
 How are you?
@@ -688,7 +685,7 @@ I know.
 And Darden, Darden knows it too. Can you imagine? See, all this was Darden's idea. You know.
 
 [00:51:55] Caller 10 (Michael):  
-Yeah, they had the receipt. They already had the signed receipt. That wasn't enough. He wanted to make sure that they had the they they wanted they wanted to they wanted to show showboat it. And I don't know.
+Yeah, they had the receipt. They already had the signed receipt. That wasn't enough. He wanted to make sure that they had the they wanted to they wanted to show showboat it. And I don't know.
 
 [00:52:06] Art Bell:  
 And boom, right in their face.
@@ -709,10 +706,10 @@ Huh.
 Why don't we go with one network, whether it be CNN, NBC, one of the majors, to the highest bidder. One station cover the whole thing, goes to the highest bidder, the cost generated from that would cover the court costs.
 
 [00:52:34] Art Bell:  
-Well, they're they're not saying this, but they're actually making a net profit on the O.J. thing. There is so much media there, there is so much attention, there's so much money being spent that the truth is they're probably making more than it's costing L.A. County. I'll bet you.
+Well, they're not saying this, but they're actually making a net profit on the O.J. thing. There is so much media there, there is so much attention, there's so much money being spent that the truth is they're probably making more than it's costing L.A. County. I'll bet you.
 
 [00:52:51] Caller 10 (Michael):  
-Well, I hope so, because it's just so silly. I mean, being here, I know you're relatively close here, but it's like every single station, even the off stations, the nine, the five, KTLA, yeah, all of them, every single one of them covers it, and it's silly because it's all the same shot. So it's not like like I don't know. Just I would suggest going to the highest bidder and least pay for the damn thing. So
+Well, I hope so, because it's just so silly. I mean, being here, I know you're relatively close here, but it's like every single station, even the off stations, the nine, the five, KTLA, yeah, all of them, every single one of them covers it, and it's silly because it's all the same shot. So it's not like I don't know. Just I would suggest going to the highest bidder and least pay for the damn thing. So
 
 [00:53:17] Art Bell:  
 Well, I'll tell you this: if Marcia Clark ends up losing the case, there's a place for her in television somewhere.
@@ -721,7 +718,7 @@ Well, I'll tell you this: if Marcia Clark ends up losing the case, there's a pla
 Oh yeah, with the Dancing Itos on the Jay Leno show.
 
 [00:53:29] Art Bell:  
-I I appreciate your call, sir, and that we can laugh about this at all is good.
+I appreciate your call, sir, and that we can laugh about this at all is good.
 
 [00:53:33] Caller 10 (Michael):  
 Well, I guess at this point in the ballgame, you have to.
@@ -732,11 +729,8 @@ Yeah, thank you very much for the call. I can see this is going to be a differen
 [00:54:03] Caller 11 (Greg):  
 Well, happy 50th.
 
-[00:54:05] Unknown Speaker 6:  
-No,
-
 [00:54:05] Art Bell:  
-Thank you.
+[unclear: No.] thank you.
 
 [00:54:06] Caller 11 (Greg):  
 How's it feel?
@@ -790,7 +784,7 @@ I, you know what? I think you're right, and I'm trying to remember. I'm going to
 Right?
 
 [00:55:11] Art Bell:  
-And and yet was not Cusco. Could this? That's
+And yet was not Cusco. Could this? That's
 
 [00:55:16] Caller 11 (Greg):  
 Them.
@@ -859,7 +853,7 @@ How you doing?
 Very well.
 
 [00:57:17] Caller 12 (Tony):  
-All right. I I just want to make a comment. You know, you always say you never edit your calls as they come through, but you're real quick to to cut people off and and make your point with them off the air.
+All right. I just want to make a comment. You know, you always say you never edit your calls as they come through, but you're real quick to cut people off and make your point with them off the air.
 
 [00:57:30] Art Bell:  
 That's because I'm a ruthless dictator.
@@ -901,7 +895,7 @@ JV calling from Chula Vista, listening on KGO AM six hundred.
 Yes, sir.
 
 [00:58:12] Caller 13 (JV):  
-Hey, tried to get through a lot last night because because boy, really, really good stuff going on this discussion of militias.
+Hey, tried to get through a lot last night because boy, really, really good stuff going on this discussion of militias.
 
 [00:58:21] Art Bell:  
 Yes.
@@ -913,13 +907,13 @@ What I'm about to say, I feel kind of an urge to preface by saying that I'm not 
 Having said that, you do somewhat sympathize, right?
 
 [00:58:36] Caller 13 (JV):  
-Well, I don't, I don't so much sympathize, but I'm going to allow me to play the devil's advocate for a second because I'm trying to understand them.
+Well, I don't so much sympathize, but I'm going to allow me to play the devil's advocate for a second because I'm trying to understand them.
 
 [00:58:41] Art Bell:  
 Go ahead.
 
 [00:58:42] Caller 13 (JV):  
-Okay, if it is fair to characterize a government, now I know you're going to say, " Oh, here he goes; he is sympathetic." But, but no, I'm not. I'm going to put this in a larger historical perspective that may be a little frightening. I don't know, but let's assume for a second. Let's just ask: Is it fair to characterize a government that that hands its citizens a five trillion dollar debt, and that government's on the gold standard, and the amount of gold available in the world this time is one trillion dollars? And if that government handing its citizens a five trillion dollar debt, basically throwing open its borders, you know, and fundamentally with the debt and the push for multiculturalism.
+Okay, if it is fair to characterize a government, now I know you're going to say, "Oh, here he goes; he is sympathetic." But, but no, I'm not. I'm going to put this in a larger historical perspective that may be a little frightening. I don't know, but let's assume for a second. Let's just ask: Is it fair to characterize a government that hands its citizens a five trillion dollar debt, and that government's on the gold standard, and the amount of gold available in the world this time is one trillion dollars? And if that government handing its citizens a five trillion dollar debt, basically throwing open its borders, you know, and fundamentally with the debt and the push for multiculturalism.
 
 [00:59:26] Art Bell:  
 Okay, okay, okay. Whoa, whoa, whoa, whoa. We're out of break.
@@ -931,7 +925,7 @@ Okay. I'll
 Put you on hold if you want to be put on hold.
 
 [00:59:32] Caller 13 (JV):  
-I I will accept that.
+I will accept that.
 
 [00:59:33] Art Bell:  
 Stand by, because I have several things to say to you, which otherwise I would have to say, enjoying only the sound of my own voice. We'll be right back.
@@ -943,7 +937,7 @@ And I understand there is a birthday greeting here from the man that you just he
 Happy birthday, Art. This is your offstage announcer, Ross Mitchell, reminding you that old people like to give good advice and solace for no longer being able to provide bad examples.
 
 [01:00:43] Art Bell:  
-Ha! Thanks, Ross. That's Ross Mitchell, the voice of the numbers. He's from one of our original affiliates, one of the early affiliates as the network began to blossom, KOH, which then became Koh, KKOH, fifty thousand watts on seven eighty, and remains a very strong, good affiliate in in Reno. That's the voice of Ross Mitchell. Thanks, thanks, Ross. Back to a caller I've had on hold. Thanks for holding, sir. You are back on the air.
+Ha! Thanks, Ross. That's Ross Mitchell, the voice of the numbers. He's from one of our original affiliates, one of the early affiliates as the network began to blossom, KOH, which then became Koh, KKOH, fifty thousand watts on seven eighty, and remains a very strong, good affiliate in Reno. That's the voice of Ross Mitchell. Thanks, thanks, Ross. Back to a caller I've had on hold. Thanks for holding, sir. You are back on the air.
 
 [01:01:19] Caller 13 (JV):  
 Thanks for allowing me to hold. Well, I've got to get a Cusco tape. I've been enjoying sitting here just listening to that. Oh,
@@ -955,7 +949,7 @@ I know it's great stuff.
 It really is. Anyway, as I sit here looking at the San Diego Union-Tribune, today's, and I'm, and I've nearly half a page on these militias. And again, the thought occurred to me that occurred to me last night as I listened to you as I try to put myself in their mindset and just try to get inside their heads, and it's scary. But what has me concerned is, is as, as they begin to perceive, there seems to be a growing tide of perception that we are somehow now a people with a government turned against us
 
 [01:01:51] Art Bell:  
-Okay, I, I want to, I want to - the reason I held you on is I want to take you back for a second. You referred to a government that gave us a - what was your figure, seven trillion? Five?
+Okay, I, I want to - the reason I held you on is I want to take you back for a second. You referred to a government that gave us a - what was your figure, seven trillion? Five?
 
 [01:02:03] Caller 13 (JV):  
 Trillion dollars
@@ -985,34 +979,34 @@ I'm not sorry we did that. That was done in our behalf.
 Yeah,
 
 [01:02:33] Art Bell:  
-And and at the same time, we were feeding the socialized machine.
+And at the same time, we were feeding the socialized machine.
 
 [01:02:38] Caller 13 (JV):  
 Yeah,
 
 [01:02:38] Art Bell:  
-That that Miss Roosevelt got started, and we had a president who was having to agree with the Congress, and they all got to spend in money, but they really are us. I mean, this money was spent.
+That Miss Roosevelt got started, and we had a president who was having to agree with the Congress, and they all got to spend in money, but they really are us. I mean, this money was spent.
 
 [01:02:50] Caller 13 (JV):  
-Yeah, I just I I have they they weren't too financially responsible though. They did not balance their books, but and that's a burden for us and our children, isn't it? Of course it is. But
+Yeah, I just I have they weren't too financially responsible though. They did not balance their books, but and that's a burden for us and our children, isn't it? Of course it is. But
 
 [01:02:59] Art Bell:  
 It's but anyway, but sir, it's of our creation. I mean, you just can't blame it on some shadowy government.
 
 [01:03:05] Caller 13 (JV):  
-Well, okay, maybe they're not so shadowy, but you know, I mean, here's the point I'm getting around to, though. I begin to see in this, and maybe, and this kind of scares me, the the seeds of of what might be a natural progression in the life expectancy of a government.
+Well, okay, maybe they're not so shadowy, but you know, I mean, here's the point I'm getting around to, though. I begin to see in this, and maybe, and this kind of scares me, the seeds of what might be a natural progression in the life expectancy of a government.
 
 [01:03:21] Art Bell:  
 It might be,
 
 [01:03:22] Caller 13 (JV):  
-And that kind of that kind of frightens me.
+And that kind of frightens me.
 
 [01:03:24] Art Bell:  
 Or put another way, it might be sort of the natural cycle in the life progression of a country.
 
 [01:03:31] Caller 13 (JV):  
-Yeah, yeah, but what's the life expectancy of a government around around 50 years? I mean, in civilized times, what did the Soviet Union 1917 to 1992 or something? I mean, that.
+Yeah, yeah, but what's the life expectancy of a government around 50 years? I mean, in civilized times, what did the Soviet Union 1917 to 1992 or something? I mean, that.
 
 [01:03:41] Art Bell:  
 Well, no, no, I don't know about that. I mean, we're couple hundred years old,
@@ -1021,22 +1015,19 @@ Well, no, no, I don't know about that. I mean, we're couple hundred years old,
 Right? We've done well. That's what I'm getting at. Yeah,
 
 [01:03:48] Art Bell:  
-Well, we've done okay, but that's still the blink of God's eye. There's civilizations, sir, that lasted far, far longer. You know, we could roll through them from the the Romans. That's
+Well, we've done okay, but that's still the blink of God's eye. There's civilizations, sir, that lasted far, far longer. You know, we could roll through them from the Romans. That's
 
 [01:03:59] Caller 13 (JV):  
-True. But in modern times, I mean, I think haven't we lasted longer in the average? This 200 year experiment has just been fabulous. But is there a natural progression behind trends, and maybe it's all tied into this quickening thing? I don't know. It may be accelerating the life expectancy. Are we? I begin to feel like we're approaching the brink of of a radical changes in the way the government in this country relates to its citizens.
+True. But in modern times, I mean, I think haven't we lasted longer in the average? This 200 year experiment has just been fabulous. But is there a natural progression behind trends, and maybe it's all tied into this quickening thing? I don't know. It may be accelerating the life expectancy. Are we? I begin to feel like we're approaching the brink of a radical changes in the way the government in this country relates to its citizens.
 
 [01:04:23] Art Bell:  
-Well, that yes, all right. That that may be so, and that may be underway right now. That was a good call. I enjoyed that. There is a change, undeniably. There is a change presently underway. All right. Well, now here's a little something. Now some of you know that I have a thing for Maria Muldaur. She is a gal who sings a song that is close to my heart because of the desert. You know how I love the desert. And a lot of times, particularly on a Friday night, Saturday morning, I will play Maria Muldaur and Midnight at the Oasis. And this is just to remind you of what it is. This is Maria Muldaur.
+Well, that yes, all right. That may be so, and that may be underway right now. That was a good call. I enjoyed that. There is a change, undeniably. There is a change presently underway. All right. Well, now here's a little something. Now some of you know that I have a thing for Maria Muldaur. She is a gal who sings a song that is close to my heart because of the desert. You know how I love the desert. And a lot of times, particularly on a Friday night, Saturday morning, I will play Maria Muldaur and Midnight at the Oasis. And this is just to remind you of what it is. This is Maria Muldaur.
 
 [01:05:25] Art Bell:  
-Now somehow, look, I I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
+Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
 [01:06:03] Art Bell's Mother:  
-Hi, honey.
-
-[01:06:05] Art Bell:  
-Yes.
+Hi, honey. [unclear: Yes.]
 
 [01:06:07] Art Bell:  
 No, no, no, no, no, no, no, no, no, no. That's my mom. I already did that. Where's Maria? Oh, here's Maria. It's great to even hear my mom's voice again. Play that one again. So this had something to do with Maria Muldaur, I think.
@@ -1053,32 +1044,11 @@ Meet me at midnight.
 [01:06:57] Art Bell:  
 Ha ha ha ha ha ha. Meet me at midnight. Oh my.
 
-[01:07:06] Unknown Speaker 7:  
-Ha
-
-[01:07:08] Art Bell:  
-Ha
-
-[01:07:11] Unknown Speaker 7:  
-Ha.
-
-[01:07:15] Art Bell:  
-With fifty girls to attend him, they all send him. But your facts. You know, there's got to be a hell of a story behind how they managed to get hold of Maria Muldaur.
-
-[01:07:24] Unknown Speaker 7:  
-Well,
-
-[01:07:26] Art Bell:  
-I'm sad.
-
-[01:07:27] Unknown Speaker 7:  
-And you
-
-[01:07:27] Unknown Speaker 8:  
-Won't need
+[01:07:14] Art Bell:  
+You know, there's got to be a hell of a story behind how they managed to get hold of Maria Muldaur.
 
 [01:07:28] Art Bell:  
-No help. I truly do. I truly do have a wife with a sense of humor, don't I? Do you hear the end of that? Meet me at midnight. Oh well, here we go. West of the Rockies, you're on the air. Hello there. Good morning,
+I truly do. I truly do have a wife with a sense of humor, don't I? Do you hear the end of that? Meet me at midnight. Oh well, here we go. West of the Rockies, you're on the air. Hello there. Good morning,
 
 [01:07:45] Caller 14 (Bob):  
 And what do you have? Happy birthday in twenty one twenty minutes.
@@ -1117,7 +1087,7 @@ And I'm wondering.
 I've not yet heard the lyrics, so.
 
 [01:08:42] Caller 14 (Bob):  
-Well, yeah, they are. This is supposed to be art. I thought I thought crucifix and urine is art. That's not offensive, apparently, but this is a talk show host in San Francisco calling Republicans fascists, vilifying Christians. Ah, people
+Well, yeah, they are. This is supposed to be art. I thought crucifix and urine is art. That's not offensive, apparently, but this is a talk show host in San Francisco calling Republicans fascists, vilifying Christians. Ah, people
 
 [01:09:01] Art Bell:  
 Call me fascist all the time. I don't even, you know, like one of those stuffs. I know, but hate
@@ -1156,7 +1126,7 @@ No, I, I put it a different way. I don't think it's needed.
 Yeah.
 
 [01:09:36] Art Bell:  
-In other words, A, I don't think there's much of it that goes on, and B, when it does, American citizens tend to take care of it themselves. I mean, look, most people are red-blooded Americans, and there's a lot of people. They see somebody burning flag. They're going to go up and plant their knuckles squarely in their face. It's one of those kind of deals, you know. So, I don't know that the the flag needs constitutional protection.
+In other words, A, I don't think there's much of it that goes on, and B, when it does, American citizens tend to take care of it themselves. I mean, look, most people are red-blooded Americans, and there's a lot of people. They see somebody burning flag. They're going to go up and plant their knuckles squarely in their face. It's one of those kind of deals, you know. So, I don't know that the flag needs constitutional protection.
 
 [01:10:00] Caller 14 (Bob):  
 I agree with you. The Constitution protects individuals. It does not say what individuals may do or may not do. It says what government may do and may not do.
@@ -1165,7 +1135,7 @@ I agree with you. The Constitution protects individuals. It does not say what in
 That's right.
 
 [01:10:09] Caller 14 (Bob):  
-And and it limits government. Does not limit individuals. And my suggestion is, and I've suggested this to my my congressional delegation, that we just the Congress bless a few flags, those on city buildings, government, other government buildings, post office, whatever, and the other flags to just be representative of the official flag, that'll take the wind out of the sails of those who would burn the flag. I mean, after all, is a flag that comes out of a manufacturing plant any different from the flag I may draw on a napkin in a bar one night and burn that? It isn't, because the flag being manufactured is not blessed as being official.
+And it limits government. Does not limit individuals. And my suggestion is, and I've suggested this to my congressional delegation, that we just the Congress bless a few flags, those on city buildings, government, other government buildings, post office, whatever, and the other flags to just be representative of the official flag, that'll take the wind out of the sails of those who would burn the flag. I mean, after all, is a flag that comes out of a manufacturing plant any different from the flag I may draw on a napkin in a bar one night and burn that? It isn't, because the flag being manufactured is not blessed as being official.
 
 [01:10:49] Art Bell:  
 Let's let all that stand and see what people say.
@@ -1180,13 +1150,10 @@ All right.
 Bye.
 
 [01:10:53] Art Bell:  
-I appreciate your call. Thank you. It's an issue to be thoughtful about. This flag burning amendment has now come out of committee. On general principles, I don't object to it, and it stinks when someone burns a flag. I mean, it's just real. Everybody, most people, most Americans feel the same way. Burn the American flag. You're a slob, you know. You're just total slob. And I, I don't know if we need a law about it. you know, generated by a constitutional amendment, because as I, and I really mean this, you know, most Americans would get so angry when they would see it that you know the reaction or the physical condition of the person burning the flag, I think would be in in in great question if done in a crowd. So I don't know. East of the Rockies, you're on the air. Good morning.
+I appreciate your call. Thank you. It's an issue to be thoughtful about. This flag burning amendment has now come out of committee. On general principles, I don't object to it, and it stinks when someone burns a flag. I mean, it's just real. Everybody, most people, most Americans feel the same way. Burn the American flag. You're a slob, you know. You're just total slob. And I, I don't know if we need a law about it. you know, generated by a constitutional amendment, because as I, and I really mean this, you know, most Americans would get so angry when they would see it that you know the reaction or the physical condition of the person burning the flag, I think would be in great question if done in a crowd. So I don't know. East of the Rockies, you're on the air. Good morning.
 
 [01:12:07] Caller 15 (Frances):  
-Hi, All. This is Frances K. Ramstein.
-
-[01:12:10] Caller 15 (Frances):  
-Happy birthday!
+Hi, Art. This is Frances [unclear: K. Ramstein]. Happy birthday!
 
 [01:12:11] Art Bell:  
 Thank you.
@@ -1270,10 +1237,7 @@ Top ten questions I would ask after waking from a three-month coma.
 All right.
 
 [01:13:55] Caller 16 (The Conservative Nightmare):  
-Number ten. Yes. Did anyone get the number of that truck? Number nine. Would someone please dust my face? Number eight. Can I have a giant pizza delivered? Number seven. How many new bullet holes are there in the White House?
-
-[01:14:09] Caller 16 (The Conservative Nightmare):  
-Number six. So I'm back on Earth. Would someone please give me a blow to the head? Number five, hey nurse, can you get me a cigarette? Number four, where's my wallet? Number three, have the Serbs taken Paris yet? Number two, would you please shut up with this OJ thing? And the number one question I would ask after waking from a three-month coma is, howdy ma'am, say, are you single?
+Number ten. Yes. Did anyone get the number of that truck? Number nine. Would someone please dust my face? Number eight. Can I have a giant pizza delivered? Number seven. How many new bullet holes are there in the White House? Number six. So I'm back on Earth. Would someone please give me a blow to the head? Number five, hey nurse, can you get me a cigarette? Number four, where's my wallet? Number three, have the Serbs taken Paris yet? Number two, would you please shut up with this OJ thing? And the number one question I would ask after waking from a three-month coma is, howdy ma'am, say, are you single?
 
 [01:14:33] Art Bell:  
 Yeah, now that that's the most likely of all, so you hit that one on the head. Never will I forget such questions. I believe you did ask many of the cruise partners we had years ago.
@@ -1291,7 +1255,7 @@ Love boat. Tried to make it live up to its name.
 Yes, well, the audience will be happy to know that your photograph is going in my new book as well. Is it not?
 
 [01:14:54] Caller 16 (The Conservative Nightmare):  
-That is that is correct, sir.
+That is correct, sir.
 
 [01:14:55] Art Bell:  
 And
@@ -1300,7 +1264,7 @@ And
 I am sending the materials tomorrow,
 
 [01:14:59] Art Bell:  
-As we speak. all right. Listen, are you are you still working?
+As we speak. all right. Listen, are you still working?
 
 [01:15:04] Caller 16 (The Conservative Nightmare):  
 Oh yes.
@@ -1309,10 +1273,10 @@ Oh yes.
 So this accounts for why we do not hear from you with nauseating frequency.
 
 [01:15:09] Caller 16 (The Conservative Nightmare):  
-Well, yeah, I find I I really am. I'm distressed to be away from the show, but I actually find that it's even more distressing to go to work half dead, you know, from lack of sleep. So so it's easier on me actually, even though I I do occasionally cringe at the thought of of you on the airwaves without my counterbalance.
+Well, yeah, I find I really am. I'm distressed to be away from the show, but I actually find that it's even more distressing to go to work half dead, you know, from lack of sleep. So it's easier on me actually, even though I do occasionally cringe at the thought of you on the airwaves without my counterbalance.
 
 [01:15:31] Art Bell:  
-I would be I would be the last person to ever want to stand between you and work, even to get you on this program.
+I would be the last person to ever want to stand between you and work, even to get you on this program.
 
 [01:15:38] Caller 16 (The Conservative Nightmare):  
 Hey,
@@ -1348,19 +1312,16 @@ Right.
 I just hope that no one got the impression there that you were taking on the U.S. government for not letting the kids out because they tried to get those kids out, and correction wouldn't let them out.
 
 [01:16:38] Art Bell:  
-Well, I realize that. No, I I realize that.
+Well, I realize that. No, I realize that.
 
 [01:16:41] Caller 16 (The Conservative Nightmare):  
 Also, I for one am not fascinated with the O.J. trial as you seem to be, and I made a point of calling CNN when they dropped coverage of the trial the week after the Oklahoma bombing to thank them, and I also made a point of berating CNN.
 
 [01:16:54] Art Bell:  
-Yeah, but
-
-[01:16:55] Art Bell:  
-But look, it was they did the right thing when they dropped it. It was boring as hell. It was really boring. Now it's exciting again. Did you see the coverage yesterday? Well,
+Yeah, but but look, it was they did the right thing when they dropped it. It was boring as hell. It was really boring. Now it's exciting again. Did you see the coverage yesterday? Well,
 
 [01:17:04] Caller 16 (The Conservative Nightmare):  
-This is my point. I'm going to get to this. I also made a point of berating CNN, and believe me, I can berate pretty well. When they cut into Crossfire to show O.J. struggling with the gloves, now I find myself hardly able to follow any of my programs anymore because they're they're all O.J. dominated, and I refuse to follow along with the media.
+This is my point. I'm going to get to this. I also made a point of berating CNN, and believe me, I can berate pretty well. When they cut into Crossfire to show O.J. struggling with the gloves, now I find myself hardly able to follow any of my programs anymore because they're all O.J. dominated, and I refuse to follow along with the media.
 
 [01:17:25] Art Bell:  
 Well, I'm sorry, sir, but soon, sometime soon, you'll be able to be right back to the Days of Our Lives and all the normal fare that I know that you.
@@ -1384,27 +1345,24 @@ Well, happy birthday.
 Well, thank you.
 
 [01:18:24] Caller 17:  
-Say you hadn't been coming down
-
-[01:18:25] Caller 17:  
-With the gout or bursitis, have you?
+Say you hadn't been coming down with the gout or bursitis, have you?
 
 [01:18:27] Art Bell:  
-Well, none none of those things yet.
+Well, none of those things yet.
 
 [01:18:30] Caller 17:  
 Yeah.
 
-Okay. Listen, I was wondering since you've decided to write that book, I I hope you're gonna I'm gonna hold you to your word, and you're gonna have to autograph it for me once it comes out.
+Okay. Listen, I was wondering since you've decided to write that book, I hope you're gonna I'm gonna hold you to your word, and you're gonna have to autograph it for me once it comes out.
 
 [01:18:42] Art Bell:  
 I'll do that.
 
 [01:18:43] Caller 17:  
-Hey, now you know the the.
+Hey, now you know the.
 
 [01:18:45] Art Bell:  
-You're you're another one, by the way. Might be fun to have a photograph of.
+You're another one, by the way. Might be fun to have a photograph of.
 
 [01:18:49] Caller 17:  
 I've got one with Buchanan. You want me to send it? Send it to you.
@@ -1416,28 +1374,22 @@ Absolutely, and also send permission to print it. Okay.
 All right. Listen up.
 
 [01:18:57] Art Bell:  
-Now that'd be a good one, actually. That that would be excellent. I will print a picture of you with Buchanan because it it just exemplifies everything about you, and so that'd be great. Well,
+Now that'd be a good one, actually. That would be excellent. I will print a picture of you with Buchanan because it just exemplifies everything about you, and so that'd be great. Well,
 
 [01:19:06] Caller 17:  
-Listen. You know, on the daydream just said that, you know, Koresh forced those kids not to come out. Now he granted he could he released other kids that that wanted to leave that compound.
+Listen. You know, on the daydream just said that, you know, Koresh forced those kids not to come out. Now he granted he could he released other kids that wanted to leave that compound.
 
 [01:19:17] Art Bell:  
 And then would not let those who were actually of his own go.
 
 [01:19:21] Caller 17:  
-Now that no, he he he drew the line in the sand, so to speak, and said anyone there was you know could leave the compound of their own free will. That's an important fact. So you know those people stayed there of their own free will. Now, Art, I wanted to bring.
+Now that no, he drew the line in the sand, so to speak, and said anyone there was you know could leave the compound of their own free will. That's an important fact. So you know those people stayed there of their own free will. Now, Art, I wanted to bring.
 
 [01:19:37] Art Bell:  
 Well, I don't know. We could. I have an argument about a three-year-old's own free will.
 
 [01:19:41] Caller 17:  
-Well, Art,
-
-[01:19:42] Caller 17:  
-Let me ask you this:
-
-[01:19:43] Caller 17:  
-Don't you think that that we should have had Waco hearings before we should had militia hearings?
+Well, Art, let me ask you this: Don't you think that we should have had Waco hearings before we should had militia hearings?
 
 [01:19:49] Art Bell:  
 Yes,
@@ -1461,7 +1413,7 @@ Yeah, I. I. But you know, Art, he's got a point. You've got to admit, you know, 
 Well, he's got a threat. I. You know, if he has a point, then we're. Oh, this is so dangerous. All right, we'll talk a little bit about that as morning wears on. Thank you, my friend. Bye bye. All right, gotta go. Picture of him with Buchanan. Actually, that would be ideal, wouldn't it? All right, top of the hour, the news and all that stuff, and we'll be right back.
 
 [01:21:11] Art Bell:  
-Good morning. It would appear I have made it. 50, still kicking. Going into the a third hour of the show, still kicking. I'm starting to feel better by the minute here, just better by the minute. Now, this has been a very, very, very unusual day and morning for me. Yes, it is my birthday, and I again want to thank everybody up at the network. They gave me this incredible computer, a laptop computer. It is the laptop computer of my dreams, and the network gave me that for a birthday present. My wife has decorated my entire studio room in black crepe. It's a little eerie. Black crepes hanging all over the place. There are black balloons, black balloons in the back, and there is a little cutout. R. I. P. Arthur William Bell, June seventeenth, nineteen forty-five. Dash question mark. At least that's blank. Thank God. And says, " See you on the other side." I'm not sure about all of this, but my wife did a wonderful. And then there are all the birthday cards up on the walls and everything. Oh, it's great. And then I, at the midnight hour, they walked in on me, handed me this group of cartridges, you know, broadcast tapes, tapes and said you're going to be playing these and so far I have played a greeting from my mom. You stations just joining missed it. My mom had a lot of things to say about me, including some early things that I did that I wasn't supposed to do. But it was great. And then you know I play this song, Midnight at the Oasis. Then I had a birthday greeting from Maria Muldaur who sings Midnight at the Oasis. I may play that again before the morning's over too. But right now I have and I haven't heard these ladies and gentlemen, so I take no responsibility for whatever happens next. I'm told to play them. I'm doing as I'm told. The following comes to me from the Chancellor Broadcasting Network, and so I'm going to push the button, and we'll see what happens.
+Good morning. It would appear I have made it. 50, still kicking. Going into the a third hour of the show, still kicking. I'm starting to feel better by the minute here, just better by the minute. Now, this has been a very, very, very unusual day and morning for me. Yes, it is my birthday, and I again want to thank everybody up at the network. They gave me this incredible computer, a laptop computer. It is the laptop computer of my dreams, and the network gave me that for a birthday present. My wife has decorated my entire studio room in black crepe. It's a little eerie. Black crepes hanging all over the place. There are black balloons, black balloons in the back, and there is a little cutout. R. I. P. Arthur William Bell, June seventeenth, nineteen forty-five. Dash question mark. At least that's blank. Thank God. And says, "See you on the other side." I'm not sure about all of this, but my wife did a wonderful. And then there are all the birthday cards up on the walls and everything. Oh, it's great. And then I, at the midnight hour, they walked in on me, handed me this group of cartridges, you know, broadcast tapes, tapes and said you're going to be playing these and so far I have played a greeting from my mom. You stations just joining missed it. My mom had a lot of things to say about me, including some early things that I did that I wasn't supposed to do. But it was great. And then you know I play this song, Midnight at the Oasis. Then I had a birthday greeting from Maria Muldaur who sings Midnight at the Oasis. I may play that again before the morning's over too. But right now I have and I haven't heard these ladies and gentlemen, so I take no responsibility for whatever happens next. I'm told to play them. I'm doing as I'm told. The following comes to me from the Chancellor Broadcasting Network, and so I'm going to push the button, and we'll see what happens.
 
 [01:23:23] Alan Corbeth:  
 Hold it, hold it, hold it, hold it.
@@ -1469,14 +1421,14 @@ Hold it, hold it, hold it, hold it.
 [01:23:32] Alan Corbeth:  
 Hey, Art, you didn't think we were going to let the big five zero slide by unnoticed, did you? Well, it ain't going unnoticed. This is Alan Corbeth, president of Chancellor Broadcasting. I want you to know, big guy, now that you reached the big five zero, and I'm speaking from someone who experienced the same sensation approximately three weeks ago. I want you to know that all of us here are wishing you the very, very happiest of birthdays, a very, very successful fiftieth year. All the best to you. And people are just so excited over here at the network that everybody wants to get their two cents in here. And I've invited oh, just several of your closest personal friends.
 
-[01:24:19] Unknown Speaker 9:  
+[01:24:19] Unknown Speaker 2:  
 Well, it just wouldn't be prudent to miss this opportunity to wish you a very happy birthday from George and Barbara. You're a great guy, Art.
 
 [01:24:31] Beth Butler:  
 Hey, Art. I think it's just nifty that you're fifty. This is Beth Butler in Affiliate Relations.
 
 [01:24:35] Kathy Price:  
-Hi, Art. Happy birthday. This is Kathy Price in Customer Service, who helps all your customers with their tape orders. Wanted to let you know that I'm so happy you have Gordon Michael Scallion on so often.
+Hi, Art. Happy birthday. This is Kathy Price in Customer Service, who helps all your customers with their tape orders. Wanted to let you know that I'm so happy you have Gordon-Michael Scallion on so often.
 
 [01:24:45] Corky:  
 Happy birthday, Art! This is Corky. I hope the next fifty are as great as your first fifty.
@@ -1487,14 +1439,14 @@ Happy birthday, Art! From Sherman Simmons at the flagship station.
 [01:24:54] Christine Wallace:  
 Happy birthday, Art Bell! From Christine Wallace and Kathy's assistant, wishing you all the best. From a little man with a big heart.
 
-[01:25:01] Unknown Speaker 10:  
-This is Ross saying, " Have a birthday, Art!"
+[01:25:01] Ross:  
+This is Ross saying, "Have a birthday, Art!"
 
 [01:25:03] Tim Caswell:  
 Happy five oh, Art! From Tim Caswell in Affiliate Relations.
 
-[01:25:06] Unknown Speaker 11:  
-Happy birthday, Art! Here's Brian Brights Taylor from Engineering. We keep you on the bird.
+[01:25:06] Brian Saylor:  
+Happy birthday, Art! Here's Brian Saylor from Engineering. We keep you on the bird.
 
 [01:25:11] Miley Reed:  
 Hi, Art! This is Miley Reed. You know that gal that's supposed to fax your logs every night. Have a really nice fiftieth birthday.
@@ -1508,14 +1460,14 @@ Happy birthday, Art! This is Jennifer with the flagship station.
 [01:25:28] Julian Hudson:  
 Happy birthday, Art! Julian Hudson, Director of Affiliate Relations, 200 affiliates just around the corner.
 
-[01:25:32] Unknown Speaker 12:  
+[01:25:32] Unknown Speaker 3:  
 Happy
 
-[01:25:44] Unknown Speaker 13:  
-Birthday, Art! From Berlin Beard, board up. What's what's that lights in the sky? Hey, who you guys? Hey, wait, who you?
+[01:25:44] Board Operator:  
+Happy birthday, Art! From [unclear: Berlin Beard], board op. What's that lights in the sky? Hey, who you guys? Hey, wait, who you?
 
 [01:25:52] Jim Oaks:  
-Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't you don't look a day over 49.
+Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't look a day over 49.
 
 [01:25:58] Ann Fredenberg:  
 Yo, baby, Art! This is Ann Fredenberg, the better half. Hey, happy birthday from all the sales staff from the flagship station.
@@ -1526,19 +1478,19 @@ Happy birthday, Art Olvin, from Roy Masters.
 [01:26:09] Kathy Parra:  
 From your flagship station, this is Kathy Parra, Promotions Director. Art, happy happy birthday! We love you.
 
-[01:26:15] Unknown Speaker 14:  
-Til lykke med de halvfredsår. Jeg håber du får rødgrønt man flyver på dagen. Jeg elsker din sexers stemme. Og når kommer du at se art? Hi art, it's Utah, your favorite sales director. That meant happy 50 years old, and the rest I can't tell you.
+[01:26:15] Yutta Stensgard:  
+Til lykke med de halvfredsår. Jeg håber du får rødgrønt man flyver på dagen. Jeg elsker din sexers stemme. Og når kommer du at se art? Hi, Art, it's Yutta, your favorite sales director. That meant happy 50 years old, and the rest I can't tell you.
 
-[01:26:33] Unknown Speaker 15:  
-Speaking of the quickening art, happy 50th birthday from the morning crew here at Kope Talk Radio Network Chancellor Broadcasting. Yeah, we'll use your name. We appreciated filling in for you, even if it took all three of us to fill your shoes. Call us anytime you need us.
+[01:26:33] KOPE Morning Crew:  
+Speaking of the Quickening, Art, happy 50th birthday from the morning crew here at KOPE, Talk Radio Network Chancellor Broadcasting. Yeah, we'll use your name. We appreciated filling in for you, even if it took all three of us to fill your shoes. Call us anytime you need us.
 
-[01:26:47] Unknown Speaker 16:  
+[01:26:47] Unknown Speaker 4:  
 Art, you are the greatest. You have reached me in a place where others have failed to reach me. Yes, it's true. I listen to you from my little inner space.
 
 [01:27:05] David Masters:  
 Art, you're the best man. Happy birthday from David Masters.
 
-[01:27:08] Unknown Speaker 17:  
+[01:27:08] Unknown Speaker 5:  
 Ah, yes, Art Bell. Happy birthday, fifty years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
 [01:27:20] Stephanie Smith:  
@@ -1551,42 +1503,33 @@ Happy birthday, Art. Yeah, yeah, yeah. Love your show, Art. Yeah, yeah, yeah. I'
 Art, in commemoration of your birthday, I'm doing something I would never ever do before-sitting behind a microphone. But because it's your birthday, happy birthday from DeLani Conrad, technical director.
 
 [01:27:57] Alex:  
-Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty five. It's
+Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
 [01:28:05] Daniel:  
-Okay, fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from Daniel Newbordoff.
+It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from Daniel Newbordoff.
 
 [01:28:12] Omar:  
 Hi Art, this is Omar over at CBC. I'm the guy who cuts all your promos. Happy fiftieth birthday.
 
 [01:28:17] Little Tony Howell:  
-Hey Art, this is LTH, better known as Little Tony Howell. If you have any problems with this production, call Allen. It's his fault. No, I produced it, and well, since you're listening to this, I'd like to play you a compilation of all of my best commercials. Nah, just kidding. Have a happy birthday.
+Hey Art, this is LTH, better known as Little Tony Howell. If you have any problems with this production, call Alan. It's his fault. No, I produced it, and well, since you're listening to this, I'd like to play you a compilation of all of my best commercials. Nah, just kidding. Have a happy birthday.
 
-[01:28:39] Unknown Speaker 18:  
-Happy
+[01:28:38] Chancellor Broadcasting Staff:  
+Happy birthday, dear Art. Happy birthday to you.
 
-[01:28:44] Unknown Speaker 12:  
-Birthday,
+[01:28:50] Art Bell:  
+Incredible. [unclear: Absolutely.]
 
-[01:28:49] Unknown Speaker 19:  
-Dear Art.
-
-[01:28:54] Unknown Speaker 12:  
-Happy birthday to you.
-
-[01:28:54] Art Bell:  
-Incredible. Absolutely.
-
-[01:28:55] Unknown Speaker 13:  
+[01:28:53] Recorded Staff Voice:  
 And many more. You'll keep us employed.
 
-[01:28:56] Unknown Speaker 20:  
+[01:28:56] Recorded Staff Voice 2:  
 Yeah, but there's something. There's something else there. There's something else.
 
-[01:28:59] Unknown Speaker 13:  
-The the network has three cats, and the cats are Kendra. Then there's the daughter Casey, and then there's the the new one whose name is Andy. Art, they've been in touch with with your cat Abby, and they have a little something for you too.
+[01:28:58] Recorded Staff Voice:  
+The network has three cats, and the cats are Kendra. Then there's the daughter Casey, and then there's the new one whose name is Andy. Art, they've been in touch with your cat Abby, and they have a little something for you too.
 
-[01:29:14] Unknown Speaker 21:  
+[01:29:14] Unknown Speaker 6:  
 Oh boy.
 
 [01:29:22] Art Bell:  
@@ -1612,7 +1555,7 @@ Thank you.
 As far as this flag burning amendment goes, I don't think they should even be monkeying with it. It's a victimless crime on an inanimate object, as far as I'm concerned.
 
 [01:31:06] Art Bell:  
-A victimless crime? Well, I I don't know that it's not victimless though, and I would argue this: if I was present and somebody burned the flag,
+A victimless crime? Well, I don't know that it's not victimless though, and I would argue this: if I was present and somebody burned the flag,
 
 [01:31:21] Caller 18 (Mike):  
 Yeah,
@@ -1674,7 +1617,7 @@ And Art, I know your birthday blues you were having last night are about over. Y
 [01:33:44] Art Bell:  
 I thank you for the call, sir. And that man is absolutely right. You really can't. You can't ask for more than that. I do have a good life.
 
-It's of course wonderful to be doing what you want to do, and what you've been striving to do for many, many, many years, and to be doing it and enjoying some level of success doing it is, without question, fulfilling. Now, do do I want to reach the pinnacle and become a millionaire? No, I'm not really. You know, I'm sure the network would cringe to hear me say this, but I'm more interested in just continuing to do what I do. And if it comes, fine. If not, that's cool too. That's, I'm sure, not the corporate attitude. That's just my personal one. Doing what I want to do, I'm loving it. And as long as it's like that, then maybe it will keep working, you know. So we'll see. But it-it is fun. I admit it. Ted Turner said, though, success is kind of an empty bag. Well, I'm not at the empty bag part yet, and I'm still having a blast. West of the Rockies, you're on the air. Hello.
+It's of course wonderful to be doing what you want to do, and what you've been striving to do for many, many, many years, and to be doing it and enjoying some level of success doing it is, without question, fulfilling. Now, do I want to reach the pinnacle and become a millionaire? No, I'm not really. You know, I'm sure the network would cringe to hear me say this, but I'm more interested in just continuing to do what I do. And if it comes, fine. If not, that's cool too. That's, I'm sure, not the corporate attitude. That's just my personal one. Doing what I want to do, I'm loving it. And as long as it's like that, then maybe it will keep working, you know. So we'll see. But it-it is fun. I admit it. Ted Turner said, though, success is kind of an empty bag. Well, I'm not at the empty bag part yet, and I'm still having a blast. West of the Rockies, you're on the air. Hello.
 
 [01:35:02] Caller 20:  
 Good morning, Mr. Bell.
@@ -1725,19 +1668,7 @@ Yep. They were unmarked. They were flying about five hundred foot elevation, fly
 Uh huh. And what did they do?
 
 [01:35:55] Caller 20:  
-They just went in a straight line.
-
-[01:35:56] Caller 20:  
-I
-
-[01:35:57] Caller 20:  
-Mean, they had a big, long stinger out the front end. Now,
-
-[01:35:59] Caller 20:  
-I don't know
-
-[01:36:00] Caller 20:  
-What that was.
+They just went in a straight line. I mean, they had a big, long stinger out the front end. Now, I don't know what that was.
 
 [01:36:01] Art Bell:  
 You mean they just flew?
@@ -1749,7 +1680,7 @@ Yep.
 Well, but that's harmless.
 
 [01:36:06] Caller 20:  
-Well, yeah, but they don't don't exist, and it just it may be that everybody talks about it.
+Well, yeah, but they don't exist, and it just it may be that everybody talks about it.
 
 [01:36:11] Art Bell:  
 No, it's not true, sir. They do exist. There's black helicopters all over the place. They paint them black for a good reason, because they're hard to see at night.
@@ -1761,10 +1692,7 @@ Well, what about the markings?
 Well, those are hard to see even in the daylight. You know, in other words, I think they're trying to achieve you know a stealthy configuration. Let's put it that way.
 
 [01:36:33] Caller 20:  
-Well, I've heard so many stories that I don't know what to think about
-
-[01:36:37] Caller 20:  
-It.
+Well, I've heard so many stories that I don't know what to think about it.
 
 [01:36:37] Art Bell:  
 Well, until they've done something that would justify our thinking poorly of them, we should not automatically think poorly of them. In my opinion, simply because they choose to fly, helicopters are flying machines.
@@ -1773,7 +1701,7 @@ Well, until they've done something that would justify our thinking poorly of the
 Agreed.
 
 [01:36:57] Art Bell:  
-So, you know, I mean, until until they hurt us, let them fly, is my attitude. Thank you very much for the call.
+So, you know, I mean, until they hurt us, let them fly, is my attitude. Thank you very much for the call.
 
 I understand a lot of people think that black helicopters are particularly ominous and are here to do a job of some kind on American citizens. God knows what. Perhaps surveilling them, possibly look down, shoot down radar, which can look directly through your clothes and see you naked. I'm not sure what people worry about, but so far, pretty much the black helicopters are just flying, and to me, it makes sense that the military, our military, DEA probably, and some others, would paint the helicopters black. Now that's what makes sense to me. As opposed to say white. Now, a white helicopter flying in a night sky makes a much nicer target than a black helicopter. So it's not outrageous that they have done this. Really, it isn't. East of the Rockies, you're on the air.
 
@@ -1787,10 +1715,7 @@ Thank you.
 This is Mike from Madison, WTDY.
 
 [01:38:09] Art Bell:  
-Hi,
-
-[01:38:10] Art Bell:  
-Mike.
+Hi, Mike.
 
 [01:38:11] Caller 21 (Mike):  
 I have an observation about government.
@@ -1799,7 +1724,7 @@ I have an observation about government.
 Really?
 
 [01:38:14] Caller 21 (Mike):  
-Yeah. When I was in college, I learned that in ancient China, they had a law that said that no one could work for the government for more than three years before they had to transfer to another government post, and they kept all their bureaucrats moving around that way, and it was designed that way to to cut down on graft and corruption, with the assumption that the longer a bureaucrat's in office, the more cushy he gets with everyone.
+Yeah. When I was in college, I learned that in ancient China, they had a law that said that no one could work for the government for more than three years before they had to transfer to another government post, and they kept all their bureaucrats moving around that way, and it was designed that way to cut down on graft and corruption, with the assumption that the longer a bureaucrat's in office, the more cushy he gets with everyone.
 
 [01:38:39] Art Bell:  
 Probably true.
@@ -1811,10 +1736,10 @@ You know, and so when I heard the discussion earlier this evening about you know
 That's true,
 
 [01:39:00] Caller 21 (Mike):  
-And I think that we have a situation now where there's too much specialization. I don't think you know with the with the age of computers. I think it should be possible for someone to hold a government job for a finite period of time, say five, six, seven years, maybe, maybe a little more.
+And I think that we have a situation now where there's too much specialization. I don't think you know with the age of computers. I think it should be possible for someone to hold a government job for a finite period of time, say five, six, seven years, maybe, maybe a little more.
 
 [01:39:18] Art Bell:  
-And you know, sir, it just occurred to me. I've been around now as long as a a quarter as long as the country.
+And you know, sir, it just occurred to me. I've been around now as long as a quarter as long as the country.
 
 [01:39:25] Caller 21 (Mike):  
 Yeah, well, I'm ten years behind you, and before you move on to your next caller, I kind of wanted to know what what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
@@ -1835,13 +1760,10 @@ Yeah, I suppose so.
 All right, I got to run. Thank you very much for the call, and good luck with whatever direction you morph.
 
 [01:41:05] Ross Mitchell:  
-Happy, happy
-
-[01:41:05] Ross Mitchell:  
-Birthday, Art! This is your offstage announcer, Ross Mitchell, and I just hope I look as distinguished as you do when I reach your age. By the way, the Smithsonian was wondering if you could send them some baby pictures for a display they're planning on the evolution of the talk show host. Art, here's to many more years of stimulating talk radio, continued success, and rapid growth of the Art Bell show. And as you paddle up the river of life in your leaky Kentucky, remember, Art, growing old is like being increasingly penalized for a crime you did not commit. Or as George Orwell said, at fifty, every man has the face he deserves.
+Happy, happy birthday, Art! This is your offstage announcer, Ross Mitchell, and I just hope I look as distinguished as you do when I reach your age. By the way, the Smithsonian was wondering if you could send them some baby pictures for a display they're planning on the evolution of the talk show host. Art, here's to many more years of stimulating talk radio, continued success, and rapid growth of the Art Bell show. And as you paddle up the river of life in your leaky Kentucky, remember, Art, growing old is like being increasingly penalized for a crime you did not commit. Or as George Orwell said, at fifty, every man has the face he deserves.
 
 [01:41:43] Art Bell:  
-Ah, that's Ross Mitchell, all right. Oh my! Well, it's going to be that kind of a morning. When you hear these cards, you must understand. I swear to you, I have not heard. I have no idea what anybody's going to say on these things. They were given, handed to me by my wife after the twelve o'clock hour, and I was simply told to play them as morning progresses. So, I have no idea what's coming. That was wonderful, Ross, from the heart, and that very special place in your in your voice box. You must, Ross, have a misshapen voice box. Has anybody ever asked you about that? I mean, those tonal qualities cannot be produced by your average voice box. They should they should do some examination. Well, you would have been on the air. Wildcard line, you're on the air. Good morning.
+Ah, that's Ross Mitchell, all right. Oh my! Well, it's going to be that kind of a morning. When you hear these cards, you must understand. I swear to you, I have not heard. I have no idea what anybody's going to say on these things. They were given, handed to me by my wife after the twelve o'clock hour, and I was simply told to play them as morning progresses. So, I have no idea what's coming. That was wonderful, Ross, from the heart, and that very special place in your voice box. You must, Ross, have a misshapen voice box. Has anybody ever asked you about that? I mean, those tonal qualities cannot be produced by your average voice box. They should do some examination. Well, you would have been on the air. Wildcard line, you're on the air. Good morning.
 
 [01:42:32] Caller 22:  
 Good morning, Art. How are you this morning?
@@ -1856,10 +1778,10 @@ That was just a comment on what was you were talking about earlier about the gov
 Well, I took issue with the caller blaming it. In other words, the government gave us this debt. Well, that come on now. That's that just is. That's just not quite accurate. We all did this.
 
 [01:43:00] Caller 22:  
-Well, the only comment I would have on that, Art, I agree with most of what you said, except that I don't think most of us had anything to do with paying for $700 toilet seats and and you know $2 billion for a B-2 bomber and also NASA. I read in Time magazine.
+Well, the only comment I would have on that, Art, I agree with most of what you said, except that I don't think most of us had anything to do with paying for $700 toilet seats and you know $2 billion for a B-2 bomber and also NASA. I read in Time magazine.
 
 [01:43:15] Art Bell:  
-But but look, sir, the stealth technology coming, the Star Wars technology coming. I firmly believe that all of these things are what finally just caused the Soviets to say, you know, we we give and basically toss their cards down on the table. I really believe that. So we invested. Yeah, all right. So there's some toilet seats or coffee pots or ashtrays or whatever. But if you deducted all of that, you know, little waste junk you were talking about,
+But look, sir, the stealth technology coming, the Star Wars technology coming. I firmly believe that all of these things are what finally just caused the Soviets to say, you know, we give and basically toss their cards down on the table. I really believe that. So we invested. Yeah, all right. So there's some toilet seats or coffee pots or ashtrays or whatever. But if you deducted all of that, you know, little waste junk you were talking about,
 
 [01:43:44] Caller 22:  
 Right,
@@ -1871,7 +1793,7 @@ It'd still be a lot of money.
 Okay, one thing I read in Time a while back. Let's see what you think about this. NASA has $12 billion worth of assets that they don't know where it's at. Now that to me that that's just waste. I had nothing to do with.
 
 [01:43:59] Art Bell:  
-Well, I lose I lose ballpoint pens once in a while, frequently even. But $12 billion.
+Well, I lose ballpoint pens once in a while, frequently even. But $12 billion.
 
 [01:44:05] Caller 22:  
 $12 billion in Time. You know, I don't know whether to believe everything I read in Time either. But still, if it doesn't even have to.
@@ -1891,15 +1813,15 @@ Yeah.
 [01:44:18] Art Bell:  
 All right, sir. Thank you very much for the call. $12 billion. I do. I get upset when I lose a fountain pen.
 
-There was a once a program on. It was in a short-lived series, but it was wonderful. It was called Land of the Lost. Does anybody remember Land of the Lost? It's where all things that are lost go. That aren't in the couch, aren't in your car seat, aren't in a in a forgotten pocket somewhere. It is the land of the lost. Things that you lose, like pencils, erasers, pens, even watches and jewelry and stuff. Stuff that just mysteriously, without explanation, disappears basically from the face of the Earth. Stuff you never see again. In this show, it went to a place called the Land of the Lost. Lost things from all of the world. It was really a neat program. East of the Rockies, you're on the air. Hi.
+There was a once a program on. It was in a short-lived series, but it was wonderful. It was called Land of the Lost. Does anybody remember Land of the Lost? It's where all things that are lost go. That aren't in the couch, aren't in your car seat, aren't in a forgotten pocket somewhere. It is the land of the lost. Things that you lose, like pencils, erasers, pens, even watches and jewelry and stuff. Stuff that just mysteriously, without explanation, disappears basically from the face of the Earth. Stuff you never see again. In this show, it went to a place called the Land of the Lost. Lost things from all of the world. It was really a neat program. East of the Rockies, you're on the air. Hi.
 
 [01:45:18] Caller 23 (Jeff):  
-Good morning, Art. Good
+Good morning, Art.
 
-[01:45:19] Caller 23 (Jeff):  
-Morning,
+[01:45:19] Art Bell:  
+[unclear: Good morning.]
 
-[01:45:19] Caller 23 (Jeff):  
+[01:45:20] Caller 23 (Jeff):  
 Jeff from Columbia, Missouri.
 
 [01:45:20] Art Bell:  
@@ -1939,7 +1861,7 @@ Yeah, what a joy to watch Byrd, huh?
 Well, I've learned an awful lot about his little dog Billy, but oh,
 
 [01:46:59] Art Bell:  
-The man is so good at what he does. I mean, he he really is good.
+The man is so good at what he does. I mean, he really is good.
 
 [01:47:04] Caller 23 (Jeff):  
 Yeah, that's true. He's had years and years of practice, so he ought to be good at it.
@@ -1969,7 +1891,7 @@ There still is my dad. I should acknowledge that too. Yes, sir.
 I got one just like that too. Imagine that. Well, happy anniversary of your birth. I just want to remind you that the fifty years is just the chronological order of your husks aging, and has nothing to do with you, which is an eternal being. So think of it that way.
 
 [01:48:22] Art Bell:  
-I I try to think of it that way. Indeed. I understand. That was very kind, sir. Thank you. Bye. Take care. Still, you know, I mean, there is little bumps and stuff in in the road as you get older. There are little bumps, but hopefully, you acquire the wisdom as you go to deal with them with some temperance. And I think that's what you begin to acquire as you get older-some temperance. I will admit, when I was younger, I didn't have very much temperance. As a matter of fact, actually, very little temperance.
+I try to think of it that way. Indeed. I understand. That was very kind, sir. Thank you. Bye. Take care. Still, you know, I mean, there is little bumps and stuff in the road as you get older. There are little bumps, but hopefully, you acquire the wisdom as you go to deal with them with some temperance. And I think that's what you begin to acquire as you get older-some temperance. I will admit, when I was younger, I didn't have very much temperance. As a matter of fact, actually, very little temperance.
 
 I was a very intemperate, very-I have a lack of patience. I have a very strong drive for a lot of things, and I have a very big lack of patience with those who don't share that drive with me. And so I'm-I'm not, you know, I tended to be a very non-tolerant person. Not exactly a Barbra Streisand, but you know, close. And I think that's one of the reasons, her politics aside, I always admired her. She is such a driven, focused, and I'm sure a lot of people would say very bad-tempered kind of woman. But she knows what she wants, and she goes, and she gets it. And I'm kind of that way too. And when you're younger, you're not very tolerant of people who get in your way. All right, now here is yet another birthday greeting. I have no idea what it's going to be. We'll see.
 
@@ -2013,7 +1935,7 @@ Yes,
 I like that. What we're going to do is to put Pahrump on the map. We're going to put a map of Pahrump there, the winery, and your house.
 
 [01:50:54] Art Bell:  
-Oh, that that would be just ducky.
+Oh, that would be just ducky.
 
 [01:50:57] Caller 25:  
 Yeah. So everybody will know where you live.
@@ -2063,34 +1985,28 @@ Yes. What do you think about that show? Do you believe some of their stories are
 [01:52:18] Art Bell:  
 Yes.
 
-In other words, I believe both. I think that what they do is take things that may have some original truth to them, and make them into good dramas. Now, how much artistic license is taken in that process is for us to talk about. I I would think quite some bit.
+In other words, I believe both. I think that what they do is take things that may have some original truth to them, and make them into good dramas. Now, how much artistic license is taken in that process is for us to talk about. I would think quite some bit.
 
 [01:52:43] Caller 26 (Robert):  
 Yeah, because I watch them quite often, me and my wife. And some of the stories I find very hard to believe. You know that are true. Like we're watching one tonight about vampires. And I don't know if, you know, if you believe in vampires or not.
 
 [01:53:03] Art Bell:  
-Oh,
-
-[01:53:03] Art Bell:  
-There are vampires.
+Oh, there are vampires.
 
 [01:53:04] Caller 26 (Robert):  
 Oh, you think so?
 
 [01:53:05] Art Bell:  
-Oh no, I know there
-
-[01:53:06] Art Bell:  
-Are.
+Oh no, I know there are.
 
 [01:53:07] Caller 26 (Robert):  
 Oh, there are real life vampires.
 
 [01:53:09] Art Bell:  
-Oh yeah, after Anne Anne Rice's last movie, was it Anne Rice? I think it is Vampire Lestat, right? There, there are all kinds of people out there-guys who actually went after the girlfriends and vampired them, and bit their necks and all that stuff. If that's a vampire.
+Oh yeah, after Anne Rice's last movie, was it Anne Rice? I think it is Vampire Lestat, right? There, there are all kinds of people out there-guys who actually went after the girlfriends and vampired them, and bit their necks and all that stuff. If that's a vampire.
 
 [01:53:25] Caller 26 (Robert):  
-Now I read, I read the book Vampire Lestat.
+Now I read the book Vampire Lestat.
 
 [01:53:28] Art Bell:  
 It also may be a totally crazed out of their mind person,
@@ -2126,9 +2042,9 @@ Oh, I was calling to wish you a happy birthday.
 Thank you, thank you.
 
 [01:54:10] Caller 27 (Gilbert):  
-Yes, and your show has been awesome as usual. And there's so much I want to tell you about, but real quick, they're going to show Game One of the Cup Finals between the the Devils in Detroit tonight on TV. And I wanted just wanted to say that I have a friend, my neighbor.
+Yes, and your show has been awesome as usual. And there's so much I want to tell you about, but real quick, they're going to show Game One of the Cup Finals between the Devils in Detroit tonight on TV. And I wanted just wanted to say that I have a friend, my neighbor.
 
-His birthday was Thursday, and I was just bringing him up because he he went through something bad here at the park that I live by, and I guess well he got shot, and he only has one lung, you know. And I was just bringing it up because his birthday was Thursday, and yours is today, you know. And I was just bringing that up. I just wanted to bring that up. Just
+His birthday was Thursday, and I was just bringing him up because he went through something bad here at the park that I live by, and I guess well he got shot, and he only has one lung, you know. And I was just bringing it up because his birthday was Thursday, and yours is today, you know. And I was just bringing that up. I just wanted to bring that up. Just
 
 [01:54:47] Art Bell:  
 Well, you did. Happy birthday to the man with one lung. Is it now?
@@ -2140,10 +2056,10 @@ Yeah,
 Yeah. That's a hell of a way to lose one lung. Have it shot out from under you.
 
 [01:54:55] Caller 27 (Gilbert):  
-Yeah, he got he got shot. You know, just at random. Some, you know, at random he got shot, and he's he's there. You know, he's a he's a neighbor of mine. He's a good friend of mine.
+Yeah, he got shot. You know, just at random. Some, you know, at random he got shot, and he's there. You know, he's a neighbor of mine. He's a good friend of mine.
 
 [01:55:04] Art Bell:  
-All right, my friend. Thank you, and thank you for the birthday wishes from down under. That's not down under. I'm just kidding. Actually, San Antonio, and I of course went to basic training in San Antonio, Texas. 'Twas the middle of the summer. It was in San Antonio, and I'll tell you what: the middle of the summer in San Antonio gets really, really, really hot, and to be out doing calisthenics, which we did many, many of, in that hot Texas summer sun. Well, it's hard to remember the the joy of it. East of the Rockies, you're on the air. Hi.
+All right, my friend. Thank you, and thank you for the birthday wishes from down under. That's not down under. I'm just kidding. Actually, San Antonio, and I of course went to basic training in San Antonio, Texas. 'Twas the middle of the summer. It was in San Antonio, and I'll tell you what: the middle of the summer in San Antonio gets really, really, really hot, and to be out doing calisthenics, which we did many, many of, in that hot Texas summer sun. Well, it's hard to remember the joy of it. East of the Rockies, you're on the air. Hi.
 
 [01:55:47] Caller 28 (Jana):  
 Right now.
@@ -2221,7 +2137,7 @@ All right, all right. Well, thank you very much. Yes, we are aware of it. It's h
 Happy over the hill, or is it over the mountain? Day art from one of your old KMET Air Force buddy back at the beginning. Lightning Lin, may I have fifty more happy ones, buddy?
 
 [01:57:43] Art Bell:  
-Thank you, Lyn. That's Lyn Whitlake, actually, who was my partner in crime. Actually, partner in crime is actually a good way to put it. We we had a bootleg radio station on down at Amarillo Air Force Base. Ran that sucker for a year before they got us. Many memories and many photographs from that time too that I'm going to be sharing with you folks. They're a riot. Wild Card line, you're on the air. Hello.
+Thank you, Lyn. That's Lyn Whitlake, actually, who was my partner in crime. Actually, partner in crime is actually a good way to put it. We had a bootleg radio station on down at Amarillo Air Force Base. Ran that sucker for a year before they got us. Many memories and many photographs from that time too that I'm going to be sharing with you folks. They're a riot. Wild Card line, you're on the air. Hello.
 
 [01:58:13] Caller 29:  
 Oh, happy happy birthday.
@@ -2236,13 +2152,7 @@ K O H.
 Reno.
 
 [01:58:18] Caller 29:  
-Yes,
-
-[01:58:19] Caller 29:  
-And
-
-[01:58:20] Caller 29:  
-I'm surprised that Ross Mitchell didn't play one of his happy birthday songs. They're really a crack up when he does on the his morning show.
+Yes, and I'm surprised that Ross Mitchell didn't play one of his happy birthday songs. They're really a crack up when he does on the his morning show.
 
 [01:58:33] Art Bell:  
 Oh really?
@@ -2263,7 +2173,7 @@ Yeah, I know it. I know it.
 They were only two left, so I snagged one.
 
 [01:58:57] Art Bell:  
-Yeah, I kept telling people this was it. You know, last of it, and and lucky you.
+Yeah, I kept telling people this was it. You know, last of it, and lucky you.
 
 [01:59:03] Caller 29:  
 Now I wanted to tell you a story, real quick. Here, you might kind of find it either it's my type of sense of humor, and it took a long time to laugh about it. Birthday story.
@@ -2278,13 +2188,13 @@ And my cousin, when he turned about, I guess about eight years old, he was raise
 Why would somebody say that?
 
 [01:59:38] Caller 29:  
-I have no idea, but he was a he. He was he was young, and he wanted a cream pie in the face.
+I have no idea, but he was a he. He was young, and he wanted a cream pie in the face.
 
 [01:59:46] Art Bell:  
 Maybe he was a reincarnated slapstick person or something, you know.
 
 [01:59:50] Caller 29:  
-But he did get that, and how how his uncle did it, it was like okay, you know, you he and he brings his brother over, and they get, you know, go outside, do whatever they do, come back, and as they're coming back, that's when he he goes, he calls his uncle, mama, and he says, "Hey, Mama, where are you?" And he all of a sudden this cream pie comes at comes at him, and he's just laughing up a storm. His brother is standing there, absolutely horrified.
+But he did get that, and how his uncle did it, it was like okay, you know, you he and he brings his brother over, and they get, you know, go outside, do whatever they do, come back, and as they're coming back, that's when he goes, he calls his uncle, mama, and he says, "Hey, Mama, where are you?" And he all of a sudden this cream pie comes at him, and he's just laughing up a storm. His brother is standing there, absolutely horrified.
 
 [02:00:23] Art Bell:  
 Well, you know,
@@ -2293,30 +2203,24 @@ Well, you know,
 Sense of humor.
 
 [02:00:25] Art Bell:  
-I I I think people should get what they want, and apparently it truly is what he wanted. And so for whatever perverted, weird, strange, undiscernible reason, a young man, a young child, to want that, I have yet to figure it out.
+I think people should get what they want, and apparently it truly is what he wanted. And so for whatever perverted, weird, strange, undiscernible reason, a young man, a young child, to want that, I have yet to figure it out.
 
 [02:00:43] Caller 29:  
 But it took a long time to laugh about it, and you definitely got yours. I'm so glad, and I can't wait for the book.
 
 [02:00:49] Art Bell:  
-It would take it would take a psychologist many years and and and I'm sure thousands and thousands of dollars to, in the end, get some answer which probably wouldn't be true anyway about why he wanted that pie in the face. But that is a good story. Thank you.
+It would take a psychologist many years and I'm sure thousands and thousands of dollars to, in the end, get some answer which probably wouldn't be true anyway about why he wanted that pie in the face. But that is a good story. Thank you.
 
 [02:01:06] Caller 29:  
 Thank you, and hurry up with that book.
 
 [02:01:09] Art Bell:  
-Yeah, yeah, yeah, yeah. Yeah, see, that's the trouble. Once you start a book,s like hurry up with that book, hurry up with that book. Well, you can't hurry up with book. It's one of those things that has to be done. No book before its time, right? I've made the decision. I'm going to do it. So and and so now I'm going to try and do it right. And I'll tell you, it's going
-
-[02:01:31] Art Bell:  
-To be something. It will be fun.
+Yeah, yeah, yeah, yeah. Yeah, see, that's the trouble. Once you start a book, it’s like hurry up with that book, hurry up with that book. Well, you can't hurry up with book. It's one of those things that has to be done. No book before its time, right? I've made the decision. I'm going to do it. So and so now I'm going to try and do it right. And I'll tell you, it's going to be something. It will be fun.
 
 [02:02:15] Art Bell:  
-It's been a it really is a wonderful birthday. Thank you from Nostra Nostra Babus of San Diego, otherwise known as Bob. This cheery little note that he says appeared in the USA Today 6/12/95. Russian generals also confess that thirty or more warheads have vanished from their nuclear arsenals. Right from the USA Today, huh?
+It's been a it really is a wonderful birthday. Thank you from Nostra Babus of San Diego, otherwise known as Bob. This cheery little note that he says appeared in the USA Today 6/12/95. Russian generals also confess that thirty or more warheads have vanished from their nuclear arsenals. Right from the USA Today, huh?
 
-Thirty or more. Now one can only sit here and wonder where do you think those thirty warheads could be, and who do you think has them, and what do you think they're going to do with them? And thirty warheads seems like an awful lot of warheads, and I've never heard that before, but he says that Russian generals have apparently somehow or another confessed this. Can you imagine that? Thirty warheads out there. You know who knows where. People fondling them, thinking about them, salivating over them. Warhead. Nuclear warhead. I have
-
-[02:03:23] Art Bell:  
-A nuclear warhead, and what am I going to do with it? Can you imagine that? Can you? I'd rather not. If there's anything that'll cause you to not quite sleep so well, it certainly would be something like that. You can imagine all kinds of horrible possibilities. Wild Card line, you're on the air. Hi.
+Thirty or more. Now one can only sit here and wonder where do you think those thirty warheads could be, and who do you think has them, and what do you think they're going to do with them? And thirty warheads seems like an awful lot of warheads, and I've never heard that before, but he says that Russian generals have apparently somehow or another confessed this. Can you imagine that? Thirty warheads out there. You know who knows where. People fondling them, thinking about them, salivating over them. Warhead. Nuclear warhead. I have a nuclear warhead, and what am I going to do with it? Can you imagine that? Can you? I'd rather not. If there's anything that'll cause you to not quite sleep so well, it certainly would be something like that. You can imagine all kinds of horrible possibilities. Wild Card line, you're on the air. Hi.
 
 [02:03:43] Caller 30 (Jacqueline):  
 Hi, Art. It's Jacqueline from the Wine Country.
@@ -2355,7 +2259,7 @@ That is.
 I understand the technicality of what you're suggesting, but
 
 [02:04:17] Caller 30 (Jacqueline):  
-But get away from that. I wanted you to know something that someone told me when I turned fifty this last year. wasn't real happy about it either. But actually, we have now entered the teenage years of the the seniors, so you get to think of yourself as a teenager.
+But get away from that. I wanted you to know something that someone told me when I turned fifty this last year. wasn't real happy about it either. But actually, we have now entered the teenage years of the seniors, so you get to think of yourself as a teenager.
 
 [02:04:33] Art Bell:  
 In other words, in my regression.
@@ -2394,11 +2298,11 @@ Spent a couple days on all this. Well,
 I can imagine. I can imagine. One last thing. I mentioned this to you once before, and I don't really think you understood what I was asking for. I think that all of your listeners would love to have a tape or CD of all your bumper music. Now we all love Cusco, and a lot of us have that. But you've got other bumper music, like the lady with the camel at midnight, and all of that. And it's costing me a fortune to run around and buy all these tapes. And if you just made one tape of your bumper music,
 
 [02:05:35] Art Bell:  
-Well, that would be that would be some kind of. Let me explain on the air, thank you. Why that would be some kind of undertaking? One, because I would have to have full copies of each one, and I don't. In many cases, I only have little pieces and parts. Two, because you would have to consult a million different artists, and it just would be a nightmare, a quagmire. It would be it would be horrible.
+Well, that would be some kind of. Let me explain on the air, thank you. Why that would be some kind of undertaking? One, because I would have to have full copies of each one, and I don't. In many cases, I only have little pieces and parts. Two, because you would have to consult a million different artists, and it just would be a nightmare, a quagmire. It would be horrible.
 
 All right, I am told that I've got to open presents on the air, so I'm going to do that. Fine, that's fine. I don't mind. I will open some presents on the air as we're talking about this and that.
 
-You know something? I never could understand why people make presents. There we go. That you can't get the wrappings off of, or where it's really hard to get the wrappings off. I mean, this is not a radio kind of thing. What do I have here? Have oh, very very very funny, very very humorous Grecian Plus. Ha ha ha ha ha! It's a it's a easy to use foam Grecian Plus. Gradually, it says restores lost color to graying hair. Extremely, extremely humorous. Whoever Grecian Plus and so forth. I'll be doing this for the rest of the evening. On the wild card line, you're on the air. Hello.
+You know something? I never could understand why people make presents. There we go. That you can't get the wrappings off of, or where it's really hard to get the wrappings off. I mean, this is not a radio kind of thing. What do I have here? Have oh, very very very funny, very very humorous Grecian Plus. Ha ha ha ha ha! It's a easy to use foam Grecian Plus. Gradually, it says restores lost color to graying hair. Extremely, extremely humorous. Whoever Grecian Plus and so forth. I'll be doing this for the rest of the evening. On the wild card line, you're on the air. Hello.
 
 [02:06:59] Caller 31 (Jim):  
 Hey, Art. How are you doing?
@@ -2431,10 +2335,7 @@ The Middle East.
 Most likely target Tel Aviv.
 
 [02:07:40] Caller 31 (Jim):  
-Oh,
-
-[02:07:41] Caller 31 (Jim):  
-Israel.
+Oh, Israel.
 
 [02:07:41] Art Bell:  
 Yep. You wanted an answer. There it is.
@@ -2533,7 +2434,7 @@ Yeah, right. How you doing?
 Anyhow, I wish you a happy birthday in the fifty-plus club. I've been doing it for seventeen times, so I just wanted to thank you for all the interesting conversation we've had and the wonderful programming that sometimes comes out. So,
 
 [02:10:50] Art Bell:  
-Well, sometimes, I mean, it's one of those shows where sometimes I mean you just it's like rolling the dice in in Las Vegas.
+Well, sometimes, I mean, it's one of those shows where sometimes I mean you just it's like rolling the dice in Las Vegas.
 
 [02:11:01] Caller 33 (Ed):  
 Anyhow, it's been a pleasure.
@@ -2545,9 +2446,9 @@ Thank you, my friend.
 Okay,
 
 [02:11:03] Art Bell:  
-Take care. That was very nice. It's always like rolling the dice, but see, I think that accounts for its longevity. I don't think talk radio should be any any one thing. It really does go to my philosophy of talk radio, and I feel very strongly about that.
+Take care. That was very nice. It's always like rolling the dice, but see, I think that accounts for its longevity. I don't think talk radio should be any one thing. It really does go to my philosophy of talk radio, and I feel very strongly about that.
 
-Well, all right, here's one with a bow on it and a rubber band. See what we got here? Ah, a cup, a coffee cup. Now we've got a practical gift, a coffee cup. Now that's a thing to give a man. Coffee cup. It says fifty, fifty, and feeling fine. Now, see, there's a good one. But I mean, Grecian Plus, Geritol and Fixodent. Come on, people. But this coffee cup, can you hear it? Now, there's there's a gift for a man, and it's. I might add, it's man-size coffee cup too. You know, when you give a cup of coffee to a man, you don't give him a little wimpy cup of coffee in a little dainty saucer. I hate that. You've got to have a you know a mug. Coffee belongs in a mug of some sort, a real man's mug, and that's what this is. So this is a good one.
+Well, all right, here's one with a bow on it and a rubber band. See what we got here? Ah, a cup, a coffee cup. Now we've got a practical gift, a coffee cup. Now that's a thing to give a man. Coffee cup. It says fifty, fifty, and feeling fine. Now, see, there's a good one. But I mean, Grecian Plus, Geritol and Fixodent. Come on, people. But this coffee cup, can you hear it? Now, there's a gift for a man, and it's. I might add, it's man-size coffee cup too. You know, when you give a cup of coffee to a man, you don't give him a little wimpy cup of coffee in a little dainty saucer. I hate that. You've got to have a you know a mug. Coffee belongs in a mug of some sort, a real man's mug, and that's what this is. So this is a good one.
 
 East of the Rockies, you're on the air. Hello.
 
@@ -2579,24 +2480,33 @@ Well, I depend on people like you, sir.
 Well, sir, you give me a lump in the throat. I think about.
 
 [02:13:01] Art Bell:  
-We have a saying. We have a saying. We have a saying, sir, in in all night radio. Yes, sir. Weak bladders make great all night listeners. It only takes. I tell you, one day at a time, buddy, and you'll be there too. That's it. But you got it. That's right.
+We have a saying. We have a saying. We have a saying, sir, in all-night radio.
 
-[02:13:17] Caller 34:  
-Well, sir, they're coming faster and faster. Yes, sir. Now I'm calling you on this 800 line from Billings, Montana. Billings,
+[02:13:05] Caller 34:  
+Yes, sir.
 
-[02:13:24] Caller 34:  
-In my home
+[02:13:06] Art Bell:  
+Weak bladders make great all-night listeners.
 
-[02:13:23] Art Bell:  
+[02:13:09] Caller 34:  
+It only takes. I tell you, one day at a time, buddy, and you'll be there too.
+
+[02:13:14] Art Bell:  
+That's it. But you got it. That's right. Well, sir, they're coming faster and faster.
+
+[02:13:19] Caller 34:  
+Yes, sir. Now I'm calling you on this 800 line from Billings, Montana.
+
+[02:13:24] Art Bell:  
 Billings, Montana.
 
-[02:13:25] Caller 34:  
-Since 1938. I'm happy to talk to you.
+[02:13:24] Caller 34:  
+[unclear: This is] my home since 1938. I'm happy to talk to you.
 
 [02:13:27] Art Bell:  
 Thank you, my friend, Billings, Montana. That's a long time ago. That's right. It's where it all began for this program a decade ago. We're about a decade now at KDWN Las Vegas. It's where it all began. There will be many stories in the book about KDWN Las Vegas. Oh, there'll be some stories.
 
-Now here we have another one. This is all wrapped in blue paper, and they put it together with this tape. You know that does not come off, and this is absolutely unrepairable stuff. I didn't even know they could make it. Oh, now this is just gone too far. This has gone too far. This is this is in this is in poor taste. I'm not going to tell you what this is, but it goes with the Fixodent and the Geritol and the Grecian Plus. God, the perverted sense of humor out there.
+Now here we have another one. This is all wrapped in blue paper, and they put it together with this tape. You know that does not come off, and this is absolutely unrepairable stuff. I didn't even know they could make it. Oh, now this is just gone too far. This has gone too far. This is in this is in poor taste. I'm not going to tell you what this is, but it goes with the Fixodent and the Geritol and the Grecian Plus. God, the perverted sense of humor out there.
 
 East of the Rockies, you're on the air. Hello.
 
@@ -2625,7 +2535,7 @@ Right, and I and I know this is a big one for you and for Monet, and she's right
 You're right,
 
 [02:14:54] Caller 35 (Karen):  
-And that's wonderful. What you were talking about earlier about the flag situation, I agree with what you're saying, and when it comes to a message, you know, flag burning and the message and whatever it may convey, I have a thought on that. There's a message also in these flags that are hanging tattered on the poles, that are sunbleached and and kind of ragged, and just are there. I I kind of pick up on a different message there, and it's not a good thing. But you see a lot of that too. Neglect of our flags is is just as much, you know, the wrong thing.
+And that's wonderful. What you were talking about earlier about the flag situation, I agree with what you're saying, and when it comes to a message, you know, flag burning and the message and whatever it may convey, I have a thought on that. There's a message also in these flags that are hanging tattered on the poles, that are sunbleached and kind of ragged, and just are there. I kind of pick up on a different message there, and it's not a good thing. But you see a lot of that too. Neglect of our flags is just as much, you know, the wrong thing.
 
 [02:15:29] Art Bell:  
 That's exactly right.
@@ -2637,12 +2547,12 @@ And but I tell you what, just within the week, driving past one public building,
 Yes.
 
 [02:15:47] Caller 35 (Karen):  
-Like they do, and he was at the flagpole, and he was just starting to to very meticulously put it on the the pole and and string it up and all of this, and he was very patient with it and working real hard at it, and he did it right, and my heart went out because the flag was in good shape, and he just you know seemed very concerned that he did this job right.
+Like they do, and he was at the flagpole, and he was just starting to very meticulously put it on the pole and string it up and all of this, and he was very patient with it and working real hard at it, and he did it right, and my heart went out because the flag was in good shape, and he just you know seemed very concerned that he did this job right.
 
 [02:16:09] Art Bell:  
-You're you're dead on, and let me tell you all that again. I don't. There's not a lack of support from me for the flag burning amendment. I just think, and this lady's story really exemplifies why I say what I'm saying.
+You're dead on, and let me tell you all that again. I don't. There's not a lack of support from me for the flag burning amendment. I just think, and this lady's story really exemplifies why I say what I'm saying.
 
-I don't think we need it. There are things to concentrate on. There will always be nerds who will burn the flag, but you know the American people aren't going to tolerate that. This is one of those situations that honestly will take care of itself. I mean, there are there are a lot of Americans out there that believe me. If they see some jerk burning our flag to insult our country, believe me, fists will meet noses, and the situation will take care of itself. And frankly, if it's come to the point where we need a special law to protect the flag, and the people won't do it anymore, then I'm not sure what it means anymore anyway. If if you follow me, we'll be right back.
+I don't think we need it. There are things to concentrate on. There will always be nerds who will burn the flag, but you know the American people aren't going to tolerate that. This is one of those situations that honestly will take care of itself. I mean, there are a lot of Americans out there that believe me. If they see some jerk burning our flag to insult our country, believe me, fists will meet noses, and the situation will take care of itself. And frankly, if it's come to the point where we need a special law to protect the flag, and the people won't do it anymore, then I'm not sure what it means anymore anyway. If you follow me, we'll be right back.
 
 East of the Rockies, you're on the air. Hi.
 
@@ -2653,7 +2563,7 @@ Yeah, this is Kevin from Oklahoma City.
 Hello, Kevin.
 
 [02:17:35] Caller 36 (Kevin):  
-How you How you doing?
+How you doing?
 
 [02:17:37] Art Bell:  
 Well, I'm doing fine.
@@ -2677,7 +2587,7 @@ The other day when I called in and you had that Mike on there.
 Oh yes.
 
 [02:17:54] Caller 36 (Kevin):  
-At the beginning of the broadcast, he said that he wanted to denounce anything said about McVeigh or the other guy speaking any languages, and then he turned right around and I caught him. In you know when I when I sit there and said I has witnessed it on a newscast here, and then he goes oh oh oh I forgot about that. Wait,
+At the beginning of the broadcast, he said that he wanted to denounce anything said about McVeigh or the other guy speaking any languages, and then he turned right around and I caught him. In you know when I sit there and said I has witnessed it on a newscast here, and then he goes oh oh oh I forgot about that. Wait,
 
 [02:18:10] Art Bell:  
 But he didn't. Yeah, but he didn't say McVeigh was doing the speaking. It was what we then identified as John Doe No. 3. And so
@@ -2686,7 +2596,7 @@ But he didn't. Yeah, but he didn't say McVeigh was doing the speaking. It was wh
 He said that the only thing that was said was that a person heard him John Doe No. 2 speaking in an accent.
 
 [02:18:26] Art Bell:  
-And and that's correct. That that's what he said.
+And that's correct. That that's what he said.
 
 [02:18:28] Caller 36 (Kevin):  
 And but then again later on he said when I said something about them speaking another language he goes oh oh oh, and then he changes his story.
@@ -2752,7 +2662,7 @@ Amarillo.
 Uh huh. And you visited other countries and lived on islands, and you even seen a UFO. And I just wanted to tell you that I feel that I really feel that God put you where you are because you're so good at it. You're so good at reaching out to people with ideas and conversation. And we, I just wanted to let you know that Oregon appreciates you a lot.
 
 [02:20:19] Art Bell:  
-Thank you. Thank you so very much. I mean, that's very heartfelt, and I, I don't know that I'm deserving of it, but thank you. Look, if, if I, if I do have any ability, natural ability to do this, you know, for this job, then that's good, and it may be true because I really love, truly love what I do, and so maybe that is so. I don't, I don't guess I regard it as a great gift. Is just sort of what I do, you know. But then again, I live with it all the time. I'm sure that in a way, it is a great gift. The gift to be able to communicate. Some have it on paper. Some have it with their voice, and maybe that's my gift-voice.
+Thank you. Thank you so very much. I mean, that's very heartfelt, and I, I don't know that I'm deserving of it, but thank you. Look, if, if I do have any ability, natural ability to do this, you know, for this job, then that's good, and it may be true because I really love, truly love what I do, and so maybe that is so. I don't guess I regard it as a great gift. Is just sort of what I do, you know. But then again, I live with it all the time. I'm sure that in a way, it is a great gift. The gift to be able to communicate. Some have it on paper. Some have it with their voice, and maybe that's my gift-voice.
 
 No, it's not television. I hate television. I'm not even sure about the book thing. You know, we'll see. We'll see how it turns out. We'll see if the communication skills can be translated to paper, or maybe not.
 
@@ -2845,7 +2755,7 @@ Wait, wait a minute, wait a minute. They called you in the middle of the night?
 They called. They called me when I was asleep, and
 
 [02:24:47] Art Bell:  
-And and you probably said something like, "Happy birthday, Art."
+And you probably said something like, "Happy birthday, Art."
 
 [02:24:51] AJ:  
 That's right.
@@ -2887,7 +2797,7 @@ Really?
 Yeah. That's with three phones.
 
 [02:25:18] Art Bell:  
-With three phones, oh my! Well, listen, my friend, for all you do, as they say, this one's for you. I I am now and filled a little glass with wine, and I'm going to be enjoying it between now and when I get off.
+With three phones, oh my! Well, listen, my friend, for all you do, as they say, this one's for you. I am now and filled a little glass with wine, and I'm going to be enjoying it between now and when I get off.
 
 [02:25:33] AJ:  
 Well, have fun.
@@ -2940,7 +2850,7 @@ This elementary school burned down.
 Yes.
 
 [02:26:42] Caller 39:  
-And and a whole squadron of these black helicopters.
+And a whole squadron of these black helicopters.
 
 [02:26:45] Art Bell:  
 Yes.
@@ -2970,7 +2880,7 @@ And well, we had an elementary school burned down.
 Oh, and so they donated the armory to be used as a school. Oh, oh. See, there you are. You're really backing up the pilot.
 
 [02:27:34] Caller 39:  
-Yes, sir. Now that's what I told you. There was there was a whole squadron. There were all all different types of these black helicopters.
+Yes, sir. Now that's what I told you. There was a whole squadron. There were all different types of these black helicopters.
 
 [02:27:40] Art Bell:  
 See, Americans really need to relax out on this one. Chill out a little bit. This is getting ridiculous.
@@ -2979,7 +2889,7 @@ See, Americans really need to relax out on this one. Chill out a little bit. Thi
 Yes, sir. They do.
 
 [02:27:47] Art Bell:  
-I I really appreciate your call. That's from Salt Lake City, home of the Olympics, the Winter Olympics in 2002. Very controversial. There are people up I I hear up in Salt Lake City signing petitions, not wanting the Olympics, wanting to stop it. Do you know why? Because they feel it will change the very nature of Salt Lake City, that more Californians, weird Californians with big money, will move in, boost up the rate of real estate, generally ruin the neighborhood, and generally ruin Utah. And so there's a movement up there, I understand, that wants to stop the Olympics based on the fact that it'll bring unwanted growth. We'll talk to him. I'm sure.
+I really appreciate your call. That's from Salt Lake City, home of the Olympics, the Winter Olympics in 2002. Very controversial. There are people up I hear up in Salt Lake City signing petitions, not wanting the Olympics, wanting to stop it. Do you know why? Because they feel it will change the very nature of Salt Lake City, that more Californians, weird Californians with big money, will move in, boost up the rate of real estate, generally ruin the neighborhood, and generally ruin Utah. And so there's a movement up there, I understand, that wants to stop the Olympics based on the fact that it'll bring unwanted growth. We'll talk to him. I'm sure.
 
 West of the Rockies, you're on the air. Hi.
 
@@ -3031,7 +2941,7 @@ Even that would be good nowadays.
 [02:29:32] Art Bell:  
 Just kidding, of course. All right, sir. Thank you. No, I really wouldn't want to be president. I really wouldn't. And you know, I can actually say that honestly. Maybe I'm one person. I really do love what I do. I wouldn't trade it. I don't want to be a politician.
 
-I frequently wonder if they're going to get Rush to run, and I'm sure that Rush has considered it. Rush is a politician. I mean, the guy is pretty purely into politics, and if there would be a talk show host that would run and could be successful, I think it might be Rush, and he might be suited. He'd make a hell of a boy. Can you imagine? Now there'd be somebody could give Mr. Clinton a run for his money. Plus, so Rush concentrates nearly entirely on on the world of politics, and he's had so much to say about Mr. Clinton over the years that maybe he'd be ideal. I have to admit, be the battle of the century. After all, Mr. Clinton is a good campaigner. He's got the the gift of gab, and so does Rush. That'd be some contest, eh?
+I frequently wonder if they're going to get Rush to run, and I'm sure that Rush has considered it. Rush is a politician. I mean, the guy is pretty purely into politics, and if there would be a talk show host that would run and could be successful, I think it might be Rush, and he might be suited. He'd make a hell of a boy. Can you imagine? Now there'd be somebody could give Mr. Clinton a run for his money. Plus, so Rush concentrates nearly entirely on the world of politics, and he's had so much to say about Mr. Clinton over the years that maybe he'd be ideal. I have to admit, be the battle of the century. After all, Mr. Clinton is a good campaigner. He's got the gift of gab, and so does Rush. That'd be some contest, eh?
 
 Wildcard line, you're on the air. Hi.
 
@@ -3072,16 +2982,16 @@ Yeah. Very, very true. Hey, Art, I was just listening to what you were saying ab
 Yes,
 
 [02:31:30] Caller 41 (Mike):  
-And you know I I really think that the just the very surge of his popularity would really sweep him in. I mean, without a doubt. I mean, well, he really would be good.
+And you know I really think that the just the very surge of his popularity would really sweep him in. I mean, without a doubt. I mean, well, he really would be good.
 
 [02:31:38] Art Bell:  
-I think more than just his popularity, naturally those who are fans would probably vote for him. But Rush has the strength of his convictions. He articulates them well. He'd be a hell of a campaigner. He'd be just the guy to go after Clinton. But he may be exactly like I am in the long run. I don't know. He's he's pretty much purely a political animal.
+I think more than just his popularity, naturally those who are fans would probably vote for him. But Rush has the strength of his convictions. He articulates them well. He'd be a hell of a campaigner. He'd be just the guy to go after Clinton. But he may be exactly like I am in the long run. I don't know. He's pretty much purely a political animal.
 
 [02:32:03] Caller 41 (Mike):  
 Well, that's true. It'd be almost like Mr. Smith Goes to Washington with that old Jimmy Stewart movie.
 
 [02:32:08] Art Bell:  
-Right. So in his own way, Rush is a policy wonk on the right as much as Mr. Clinton is is wonkin on the left?
+Right. So in his own way, Rush is a policy wonk on the right as much as Mr. Clinton is wonkin on the left?
 
 [02:32:16] Caller 41 (Mike):  
 Make for a hell of a fight.
@@ -3104,16 +3014,13 @@ You take care. We'll be right back.
 There is one more thing that I find absolutely irresistible not to repeat. Those of you who know me know I'm a desert rat. I like the desert. No, I love the desert. The song that I've been using to represent the desert. Generally, I play it. You know, on Saturday mornings, just about now, or near now, is that Maria Muldaur song. And you, you know the one I'm talking about, about the desert, Midnight at the Oasis, and all that. This is Maria Muldaur.
 
 [02:33:27] Art Bell:  
-You know I like that, right? Well.
-
-[02:33:30] Art Bell:  
-Somehow, I don't know how my ingenious woman of a wife, wife of a woman, got hold of Maria Muldaur, and Maria Muldaur sang happy birthday to me. I couldn't believe it. I was so honored. Here she is. This, this is Maria Muldaur. Check it out.
+You know I like that, right? Well. Somehow, I don't know how my ingenious woman of a wife, wife of a woman, got hold of Maria Muldaur, and Maria Muldaur sang happy birthday to me. I couldn't believe it. I was so honored. Here she is. This, this is Maria Muldaur. Check it out.
 
 [02:33:54] Maria Muldaur:  
-Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. Art, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday. Meet me at
+Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. Art, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday. Meet me at midnight.
 
 [02:34:35] Art Bell:  
-Wasn’t that cool? I thought that was very cool. Meet me at midnight. Maria Muldaur has a new album, and so I'm going to plug it for her. It's called it's called Meet Me at Midnite, and it's rhythm and blues and Memphis that kind of sound. She's very excited, and Maria, thank you. You know, you you just really made it for me, and so did my wife who found you. What a wonderful birthday present! Unbelievable! Thank you, thank you, thank you.
+Wasn’t that cool? I thought that was very cool. Meet me at midnight. Maria Muldaur has a new album, and so I'm going to plug it for her. It's called Meet Me at Midnite, and it's rhythm and blues and Memphis that kind of sound. She's very excited, and Maria, thank you. You know, you just really made it for me, and so did my wife who found you. What a wonderful birthday present! Unbelievable! Thank you, thank you, thank you.
 
 [02:35:14] Art Bell:  
 East of the Rockies, you're on the air. Good morning. Hello. Oh no, wrong, wrong, wrong line. Let's try it here. Are you there?
@@ -3136,7 +3043,7 @@ Thank you.
 We hope this is your best year yet.
 
 [02:35:37] Art Bell:  
-Well, it sure feels like it. You know, you get a feeling about things, and this is going to be a good year. Now, I'm not sure that means that it's going to be good for the nation, but it feels like it's going to be a good talk radio year. That that may not be a good thing for the country. I don't know. I I appreciate your call, my friend, and it sure is good being on in Cheyenne.
+Well, it sure feels like it. You know, you get a feeling about things, and this is going to be a good year. Now, I'm not sure that means that it's going to be good for the nation, but it feels like it's going to be a good talk radio year. That may not be a good thing for the country. I don't know. I appreciate your call, my friend, and it sure is good being on in Cheyenne.
 
 [02:36:01] Caller 42:  
 Well, we're glad you're here.
@@ -3148,7 +3055,7 @@ You take care.
 Thanks. You too.
 
 [02:36:05] Art Bell:  
-Good night. I wonder about that sometimes. It may well be that a good year for talk radio, or maybe for me personally, won't involve necessarily bad news. But a lot of times, I do think that good talk talk radio means bad news. It's not a universal truth, but it's a partial truth. And when there is division and there is controversy, it feeds talk radio. Obviously, it feeds on it, and so it is going to be a good year. And I hope I hope that doesn't mean that it's going to be a a bad year from a difficult sense for for America as a nation.
+Good night. I wonder about that sometimes. It may well be that a good year for talk radio, or maybe for me personally, won't involve necessarily bad news. But a lot of times, I do think that good talk radio means bad news. It's not a universal truth, but it's a partial truth. And when there is division and there is controversy, it feeds talk radio. Obviously, it feeds on it, and so it is going to be a good year. And I hope that doesn't mean that it's going to be a bad year from a difficult sense for America as a nation.
 
 First time caller line, you're on the air. Hi.
 
@@ -3180,7 +3087,7 @@ Two to seven.
 Yes.
 
 [02:37:11] Art Bell:  
-That's that's absolutely. I love being on to seven in the morning. I mean, that's during the week, for example, when people are beginning to get up and they're in the shower, and we're almost a morning show there.
+That's absolutely. I love being on to seven in the morning. I mean, that's during the week, for example, when people are beginning to get up and they're in the shower, and we're almost a morning show there.
 
 [02:37:20] Caller 43 (Lola):  
 Right. Right. All night, all morning.
@@ -3192,7 +3099,7 @@ Yeah, that's neat.
 Are you ever going to come to this area?
 
 [02:37:26] Art Bell:  
-Well, you know what I'm going to do. One of these days, I'm going to I'm going to I'm going to talk WKXY into inviting me out there.
+Well, you know what I'm going to do. One of these days, I'm going to talk WKXY into inviting me out there.
 
 [02:37:33] Caller 43 (Lola):  
 Good.
@@ -3219,16 +3126,10 @@ Good. Well, that's not far from us.
 So hunt him down and tell him you're a listener.
 
 [02:37:51] Caller 43 (Lola):  
-I sure will.
-
-[02:37:53] Caller 43 (Lola):  
-Oh, and another thing on your birthday, talking about being five zero.
+I sure will. Oh, and another thing on your birthday, talking about being five zero.
 
 [02:37:57] Art Bell:  
-Yes, yes,
-
-[02:37:58] Art Bell:  
-Yes.
+Yes, yes, yes.
 
 [02:37:58] Caller 43 (Lola):  
 If you were a lizard, you'd be a watch band.
@@ -3282,7 +3183,7 @@ Oh, just the trip of a lifetime.
 You know what, though? I wanted to. I tried calling a few times before. I wanted to give you the old hound dog greeting back to the U.S. of A. And here we go. All right.
 
 [02:38:38] Art Bell:  
-All right. Let's hear it. Oh my God! Thank you. That was that was not only excellent. That was a little chilling. You know, that really did sound like a hound dog. Now, when you listen to that man's voice, maybe it's true that people look the way they sound. You could you could almost picture a sort of a human hound dog kind of face, couldn't you? And the sound definitely completed the image. Fascinating.
+All right. Let's hear it. Oh my God! Thank you. That was not only excellent. That was a little chilling. You know, that really did sound like a hound dog. Now, when you listen to that man's voice, maybe it's true that people look the way they sound. You could almost picture a sort of a human hound dog kind of face, couldn't you? And the sound definitely completed the image. Fascinating.
 
 Wildcard line, you're on the air. Hello.
 
@@ -3320,7 +3221,7 @@ Tuscaloosa, Alabama. Yo, Bob.
 You think this is a nice time, especially since you're just having the birthday, to all of us say the Pledge of Allegiance if we can say it in good faith.
 
 [02:40:44] Art Bell:  
-Well, I think everybody who can say it ought to go right ahead and say it. You betcha. Absolutely. And and I know a lot of people out there remember it well. Because there was a day when you say it in school every morning. Remember that?
+Well, I think everybody who can say it ought to go right ahead and say it. You betcha. Absolutely. And I know a lot of people out there remember it well. Because there was a day when you say it in school every morning. Remember that?
 
 West of the Rockies, you're on the air.
 
@@ -3343,7 +3244,7 @@ Hey, I come from Texas, and I'm staying in Eugene, Oregon, right now with some f
 Hearing us on KPNW. On KPNW. That's right.
 
 [02:41:21] Caller 47:  
-I've caught you on some station in Texas. I I work on a ranch out there.
+I've caught you on some station in Texas. I work on a ranch out there.
 
 [02:41:24] Art Bell:  
 Well, we're in a lot of stations now in Texas.
@@ -3373,7 +3274,7 @@ Well, yeah, I realize
 The business end. You know.
 
 [02:41:42] Caller 47:  
-Oh, I got you. Well, you know, I mean, I've I've worked with a lot of people in the ranch and stuff, and and they like eighty percent of the pornography that comes in America comes out of San Francisco, and I figure if there's any place that deserves a nuclear warhead, I mean, it's San Francisco. I mean, I like the northwest and everything. I like the trees and all.
+Oh, I got you. Well, you know, I mean, I've worked with a lot of people in the ranch and stuff, and they like eighty percent of the pornography that comes in America comes out of San Francisco, and I figure if there's any place that deserves a nuclear warhead, I mean, it's San Francisco. I mean, I like the northwest and everything. I like the trees and all.
 
 [02:42:03] Art Bell:  
 Now you know I'm on the air in San Francisco.
@@ -3385,10 +3286,7 @@ Well, I mean,
 I mean, I really am. I'm on the air in San Francisco, and you're talking about them deserving it to be blown.
 
 [02:42:13] Caller 47:  
-Well, no,
-
-[02:42:13] Caller 47:  
-No,
+Well, no, no,
 
 [02:42:13] Art Bell:  
 It's all nuclear devices. Yeah, the people. I'm talking about the people too. I mean, that's really not a nice thing to say.
@@ -3397,7 +3295,7 @@ It's all nuclear devices. Yeah, the people. I'm talking about the people too. I 
 Well, I know, but I
 
 [02:42:21] Art Bell:  
-Mean, I mean, I think of the tiny, tiny percentage of people in San Francisco that would be involved in in anything like that, and a nuclear bomb would destroy millions, sir.
+Mean, I mean, I think of the tiny, tiny percentage of people in San Francisco that would be involved in anything like that, and a nuclear bomb would destroy millions, sir.
 
 [02:42:33] Caller 47:  
 Oh, I know, but you know, I mean.
