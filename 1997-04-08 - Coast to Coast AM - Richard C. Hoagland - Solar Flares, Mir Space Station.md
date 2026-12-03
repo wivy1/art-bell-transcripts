@@ -1,0 +1,818 @@
+**Program:** Coast to Coast AM  
+**Date:** 1997-04-08  
+**Host:** Art Bell  
+**Guest:** Richard C. Hoagland  
+**Topics:** Solar Flares, Mir Space Station  
+
+[00:00:02] Art Bell:  
+Eight hundred four four seven seven nine one one. All right, overlooking Manhattan, here is Richard C. Hoagland. Hi, Richard.
+
+[00:00:10] Richard C. Hoagland:  
+Good morning, Art.
+
+[00:00:11] Art Bell:  
+Good morning. All right, a lot of territory to cover, Richard. Something has happened on our sun.
+
+[00:00:17] Richard C. Hoagland:  
+Yes, and it's headed our
+
+[00:00:19] Art Bell:  
+Way. And it's headed our way,
+
+[00:00:21] Richard C. Hoagland:  
+Huh? Yes. The bad news is maybe several billion dollars worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.
+
+[00:00:40] Art Bell:  
+Richard, I react more to the bad news. You see, I I have about three satellite hops that are required to get me from here to there, wherever there is. Yes. And if it takes out one of my satellites, it takes out me.
+
+[00:00:56] Richard C. Hoagland:  
+We'll be listening to a lot of dead air.
+
+[00:00:57] Art Bell:  
+Yeah, you've got that right.
+
+[00:00:58] Richard C. Hoagland:  
+Do you have alternate links?
+
+[00:01:01] Art Bell:  
+As well, we've got alternate links that would get us, for example, to New Jersey, to where they uplink to C band. Yes. Yes. Okay. But if the C band bird goes, that's it.
+
+[00:01:14] Richard C. Hoagland:  
+All right. Let's back up and start a square one. For people who don't know anything about solar physics or hyperdimensional physics or any physics, I'm going to try to make this as painless as possible.
+
+[00:01:24] Art Bell:  
+Okay. The
+
+[00:01:25] Richard C. Hoagland:  
+Sun is a star. It's almost a million miles in diameter. Eight hundred and thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to to explain why the sun shines,
+
+[00:02:06] Art Bell:  
+Yes,
+
+[00:02:07] Richard C. Hoagland:  
+The standard model is that it's a
+
+[00:02:09] Art Bell:  
+Huge
+
+[00:02:09] Richard C. Hoagland:  
+Contained thermonuclear raging furnace,
+
+[00:02:13] Art Bell:  
+Right,
+
+[00:02:15] Richard C. Hoagland:  
+Hydrogen bomb,
+
+[00:02:15] Art Bell:  
+Right?
+
+[00:02:16] Richard C. Hoagland:  
+And that the gravity holds it together.
+
+[00:02:18] Art Bell:  
+It is a fusion reaction. Well,
+
+[00:02:20] Richard C. Hoagland:  
+That's the standard model, is the fusion reactor. In fact, our data suggests that it could be a lot different than the standard model. But let's go with the standard model for a minute, all right? All right. In this standard model, the sun has been consuming hydrogen for billions of years-five billion plus years-which is a long time. That's five billion orbits of this planet we live
+
+[00:02:45] Art Bell:  
+On.
+
+[00:02:45] Richard C. Hoagland:  
+Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, I, you know, eat this stuff up, and that's how I got into this field.
+
+[00:03:20] Art Bell:  
+Sure.
+
+[00:03:20] Richard C. Hoagland:  
+I was at the Hayden Planetarium. I was at the Jenga Science Center. I was at the Springfield Museum of Science. This is what I used to do before I got into aliens and ruins and ET artifacts and all that stuff. Right. the sun is not a constant star. It is what would be technically termed a variable star, meaning that its output goes up and down by a little bit. Okay. Now it was several hundred years ago when this was first noticed. Shortly after Galileo discovered there were sunspots, other astronomers coming after him noticed that there was sunspot activity which was quasi regular. That the sun was not blemish free as the church had been teaching, but in fact there were spots in heaven. There were spots on the sun, and you could actually use them to measure how fast the sun rotated. The spots at the equator go around in about twenty seven days. The spots at about you know thirty or forty degrees latitude north and south go around in a much slower period, relatively speaking,
+
+[00:04:30] Art Bell:  
+Makes sense. Around
+
+[00:04:31] Richard C. Hoagland:  
+30 days,
+
+[00:04:32] Art Bell:  
+Sure,
+
+[00:04:32] Richard C. Hoagland:  
+33 days. So the sun, right away from looking at these ancient observations, hundreds of years old, turned out not to be a solid structure, because obviously a solid structure could not twist so that the poles were going around slower than the equator. We were looking, it turned out from these observations with early telescopes, at a gaseous surface. Now we know that gaseous surface, which is half a million miles from the center, at about 6,000 degrees centigrade, or probably 10, 11,000 degrees Fahrenheit, is is basically what transmits the energy across space to us, created in the center of the sun by unknown reactions, presumably fusion, in the mainstream model, and in a more interesting fashion in our own model. All right, these spots that we see on the surface that astronomers have been looking at now for hundreds and hundreds of years. Then, about two or three hundred years after the telescope was invented, someone realized that they were regular, that they came and went in a period. They appear to come and go in a period of about eleven or twelve years.
+
+[00:05:44] Art Bell:  
+The solar cycle.
+
+[00:05:45] Richard C. Hoagland:  
+The so-called solar cycle.
+
+[00:05:46] Art Bell:  
+Right.
+
+[00:05:47] Richard C. Hoagland:  
+The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and and receded in in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
+
+[00:06:36] Art Bell:  
+Right.
+
+[00:06:37] Richard C. Hoagland:  
+So that's now what's called the the total sunspot cycle. Half cycle is 11 years. The full cycle is 22 years for the sun to reverse polarity and go back to the same magnetic field polarity as it was two sunspot cycles earlier,
+
+[00:06:50] Art Bell:  
+And we are either at the low point or just coming out of the low point.
+
+[00:06:53] Richard C. Hoagland:  
+We're just coming out of the low point in this eleven-year wax and wane spottedness cycle.
+
+[00:06:59] Art Bell:  
+Right
+
+[00:06:59] Richard C. Hoagland:  
+Now, the spots that turned out were not the really important thing. They were an indicator of much more intrinsic and deep-seated solar variability. And when we got satellites up, beginning with Skylab and Solar Max and a bunch of others, I mean, the space program has really been doing some important, neat stuff. It's contributed to our knowledge, our database, and our economic well-being. It was discovered that, in fact, the so-called solar constant, which is a fiction astrophysics. It now turns out, astronomers, you know, in the last few hundred years, were measuring the amount of light and heat coming from the sun,
+
+[00:07:38] Art Bell:  
+Right?
+
+[00:07:39] Richard C. Hoagland:  
+And they thought that it was constant, year after year, day after day, week after week, century after century. It turns out now, from very accurate measurements conducted in space above the atmosphere, which really kind of screws up delicate observations, that the solar constant is no more constant than a lot of other things we used to think were constant. And in fact, it waxes and wanes with a total variability of about a tenth of a percent. Now that doesn't sound like much, but if you compare the solar output, I mean, you realize how bright it is out in the desert there in Nevada, right. The solar output on Earth measures roughly a kilowatt per square meter, if my number, if my memory serves me correctly. That's light, heat, you know, ultraviolet, everything. All right. If you multiply that one kilowatt per square meter at the Earth's distance by the total number of square meters in a sphere enveloping the Sun at the distance of the Earth from the Sun.
+
+[00:08:44] Art Bell:  
+Yes.
+
+[00:08:44] Richard C. Hoagland:  
+Imagine a huge sphere, 93 million miles in radius.
+
+[00:08:48] Art Bell:  
+Right.
+
+[00:08:49] Richard C. Hoagland:  
+And the number of square meters, or square feet, or square miles, in that incredibly enormous sphere, right?
+
+[00:08:55] Art Bell:  
+Yes.
+
+[00:08:55] Richard C. Hoagland:  
+Well, the Sun is pumping out energy so that each square meter of that sphere is getting one kilowatt, roughly per second. You know, one one one joule per second. One one kW.
+
+[00:09:06] Art Bell:  
+Right.
+
+[00:09:07] Richard C. Hoagland:  
+That's a staggering amount of energy.
+
+[00:09:09] Art Bell:  
+Yes.
+
+[00:09:09] Richard C. Hoagland:  
+Incredible
+
+[00:09:11] Art Bell:  
+Amount
+
+[00:09:12] Richard C. Hoagland:  
+Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of a trillion dollars. A tenth of a percent is one hell of a variability, right?
+
+[00:09:30] Art Bell:  
+Yes.
+
+[00:09:31] Richard C. Hoagland:  
+Okay. So that small variability on the sun's scale of the sun can have enormous effects on the scale of life on Earth.
+
+[00:09:39] Art Bell:  
+Okay.
+
+[00:09:40] Richard C. Hoagland:  
+That's why everybody's looking at this solar variability. All
+
+[00:09:43] Art Bell:  
+Right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, " Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, " Holy mackerel!" Now I I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
+
+[00:10:28] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:10:29] Art Bell:  
+What What is the difference?
+
+[00:10:30] Richard C. Hoagland:  
+Size. In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.
+
+[00:10:37] Art Bell:  
+As in firecracker compared to bomb.
+
+[00:10:39] Richard C. Hoagland:  
+Yeah, exactly. All right. And the effects, you know, let me describe the physics of what's going to happen. Four days ago, Sunday at eighteen twenty-two Greenwich Mean Time, which is six twenty-two in the evening in London, on Sunday evening, London time.
+
+[00:10:55] Art Bell:  
+Right.
+
+[00:10:57] Richard C. Hoagland:  
+On the lower right-hand section of the sun's surface, at nineteen point five degrees.
+
+[00:11:03] Art Bell:  
+Of course.
+
+[00:11:04] Richard C. Hoagland:  
+Well, it has to be. All right, but we'll get to that in a minute. Something huge happened. An explosion, a titanic, gargantuan explosion occurred on the surface of the sun, and ejected at thousands of miles per second, a huge blob of electrified hydrogen gas and electrons called plasma. This stuff is so hot that it isn't normal matter. In other words, it's not the electrons or protons. The nuclei and the electrons are not coupled to each other. They are together but separate, like a huge mixer of divorced couples.
+
+[00:11:42] Art Bell:  
+Electronic
+
+[00:11:43] Richard C. Hoagland:  
+Anarchy. Exactly, and that huge blob of very hot stuff is racing outward, upward from the sun.
+
+[00:11:52] Art Bell:  
+Now, it is my understanding the sun could aim this, depending on where the sun was turning at the time, in any direction. However, in this particular case, folks, this blob, solar plasma ejection, is headed movies
+
+[00:12:07] Richard C. Hoagland:  
+We have known.
+
+[00:12:09] Art Bell:  
+Is headed the blob straight at Earth.
+
+[00:12:11] Richard C. Hoagland:  
+No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by seven degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, nineteen and a half degrees, is pretty near the equator.
+
+[00:12:47] Art Bell:  
+Right.
+
+[00:12:47] Richard C. Hoagland:  
+Because it's rotating, the the blob of stuff does not fly straight out. It flies in a curved arc, like the water droplets from a spinning water thingy on
+
+[00:13:02] Art Bell:  
+The on the ground. Or, or like when a golfer puts on a little hill, he sends it up on a little curve to the hole.
+
+[00:13:06] Unknown Speaker 1:  
+Right.
+
+[00:13:07] Richard C. Hoagland:  
+But a water sprinkler is a better analogy.
+
+[00:13:09] Art Bell:  
+All right.
+
+[00:13:10] Richard C. Hoagland:  
+If you've ever looked at a rotating water sprinkler, right. The droplets come out and they make a beautiful Archimedean spiral.
+
+[00:13:16] Art Bell:  
+All right.
+
+[00:13:16] Richard C. Hoagland:  
+So what's happening is this material is making an extraordinary arc in space. And four days after it was ejected, that arc is going to stretch across the Earth's orbit. We're at the right place in the orbit to come along and plow through it.
+
+[00:13:33] Art Bell:  
+All right. So metaphorically, I was correct.
+
+[00:13:35] Richard C. Hoagland:  
+Yeah, but it's not. There are no such things.
+
+[00:13:37] Art Bell:  
+When when I said it's coming straight at us, I should have just said it's going to hit us.
+
+[00:13:41] Richard C. Hoagland:  
+It's a curving arc, and we hit it, and it hits us at thousands of miles per second.
+
+[00:13:46] Art Bell:  
+All right. And when that occurs?
+
+[00:13:48] Richard C. Hoagland:  
+When that occurs, because it's an electrified blob. All right. It's very rarefied. I mean, if you were in space and put your gloved hand out, you wouldn't feel a thing. But electrically, if you were sensitive to electrical currents, electrical fields, if you were a conducting body,
+
+[00:14:04] Art Bell:  
+Right,
+
+[00:14:05] Richard C. Hoagland:  
+Like a spinning metallic spacecraft,
+
+[00:14:07] Art Bell:  
+Right, with
+
+[00:14:08] Richard C. Hoagland:  
+Highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high tech hardware.
+
+[00:14:20] Art Bell:  
+Something like
+
+[00:14:21] Richard C. Hoagland:  
+A satellite, sir. Like a satellite, yes. This stuff is bad news because what it does is it charges up the surface of the of the satellite. The satellite rotating creates magnetic
+
+[00:14:32] Art Bell:  
+Fields. Yeah.
+
+[00:14:33] Richard C. Hoagland:  
+And depending upon the strength of the material, how long it takes to go past the Earth, the blob is of course not a point. It's a blob. It takes some time for it to move past the Earth. Well, Telstar. It will cause all kinds of havoc with finely tuned satellite hardware in space. Right.
+
+[00:14:49] Art Bell:  
+Telstar 401 was lost along with, I guess, a couple of military satellites when with a a more minor occurrence than this not guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
+
+[00:15:08] Richard C. Hoagland:  
+I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
+
+[00:15:33] Art Bell:  
+It absolutely was amazing. I mean, at eighteen past the hour, they forecast twenty-four hours ahead, and it's my understanding this is due to hit tomorrow, right?
+
+[00:15:42] Richard C. Hoagland:  
+That's right. But
+
+[00:15:42] Art Bell:  
+I
+
+[00:15:42] Richard C. Hoagland:  
+Was in radio.
+
+[00:15:43] Art Bell:  
+Not a not a word about it.
+
+[00:15:45] Richard C. Hoagland:  
+Art, when I was in radio, I used to do radio when I was in the museum many, many moons ago. The station manager came down to me one day, and I was reading the weather, and he took me aside and he says, " Dick, Dick, no," I said, " What?" He says, " No, no, it's not partly cloudy.
+
+[00:16:02] Art Bell:  
+It's partly sunny."
+
+[00:16:03] Richard C. Hoagland:  
+And the reason was the spin.
+
+[00:16:05] Richard C. Hoagland:  
+Yeah, well, partly sunny people go out and shop. Partly cloudy they stay home. So I learned very early on that weather, including interplanetary weather, can have a drastic economic effect on people.
+
+[00:16:17] Art Bell:  
+What was his advice to you?
+
+[00:16:18] Richard C. Hoagland:  
+Yeah,
+
+[00:16:19] Art Bell:  
+I understand. What was his advice to you when it was going to be either cloudy or raining that day?
+
+[00:16:23] Richard C. Hoagland:  
+Well, then we had to tell the truth. But the partly business was interesting. We could shade it, kind of tend it
+
+[00:16:29] Art Bell:  
+At the margins.
+
+[00:16:29] Richard C. Hoagland:  
+Yes, at the margins. So, all right. The fact that they're not saying anything. The fact that John Holliman actually got on and said, " We thought you ought to know."
+
+[00:16:37] Art Bell:  
+Yeah,
+
+[00:16:37] Richard C. Hoagland:  
+Yeah. I thought was very telling.
+
+[00:16:39] Art Bell:  
+Oh, it was a very serious
+
+[00:16:41] Richard C. Hoagland:  
+Report. NASA is scrambling to put together a press conference for sometime tomorrow. So you know that they're wanting to get on the side of the angels and say, " Oh, we were up front."
+
+[00:16:48] Art Bell:  
+NASA will have a press conference tomorrow.
+
+[00:16:50] Richard C. Hoagland:  
+Sometime tomorrow, we don't know the time yet.
+
+[00:16:52] Art Bell:  
+All right, Richard, hold tight. We'll get right back to you. Richard C. Hoagland is my guest, and this comes under the category of " I thought you should know." A huge solar plasma ejection has occurred. This may also mean the northern lights are going to come south. We'll talk a little bit about that and more in a moment. I'm Art Bell. This is CBC.
+
+[00:17:28] Art Bell:  
+Now to Richard C. Hoagland and Richard, you're the science end of it, but I must tell you, a lot of people are faxing. I had Father Malachi Martin on. He said, " Watch the sky for an event." Now, that's a Catholic priest with a metaphysical sort of a word to us, but it kind of fits in. What might happen regarding the Northern Lights coming south?
+
+[00:17:59] Richard C. Hoagland:  
+Well, look, there's nothing mumbo jumbo or mystical about this. In terms of the physics
+
+[00:18:03] Art Bell:  
+That
+
+[00:18:04] Richard C. Hoagland:  
+We all know, we know exactly what's going to happen. You have a huge blob of electrified stuff, which is damaging to sensitive electrical equipment. And what is going to do? It's going to hit the Earth's magnetosphere. Now, the Earth has a magnetic field. It's like a dipole magnet. It's got a north and a south pole. And this dipole magnetic field acts as a shield. It's kind of like the Enterprise putting up a shield. They're there all the time.
+
+[00:18:30] Art Bell:  
+Okay.
+
+[00:18:30] Richard C. Hoagland:  
+Back when Van Allen put up the first measurement gadget on Explorer One back in 1958 in January, our first satellite in Earth orbit, back when NASA was just just an infant.
+
+[00:18:42] Art Bell:  
+Right.
+
+[00:18:43] Richard C. Hoagland:  
+We found that the Earth is surrounded by radiation belts. Those radiation belts are the product of the trapping and screening and deflection process of the Earth's normal magnetic field from this kind of normal solar activity, which is happening all the time. If you look at a solar eclipse,
+
+[00:19:03] Art Bell:  
+Is the ozone any part of that deflection? Well,
+
+[00:19:05] Richard C. Hoagland:  
+The ozone is for the electromagnetic, the visible radiation or the invisible radiation part. This is not electromagnetic radiation that's coming toward us. It's moving much slower than the speed of light. It's only moving at a few thousand miles per second. All right, it's protons. It's actual solid matter. It's you know, it's electrified bits of subatomic stuff. Okay. It's not. it's not it's not gamma rays, it's not X rays, it's not light waves, it's not infrared, which would get here in eight minutes at the speed of light.
+
+[00:19:38] Art Bell:  
+All right. What will cause the northern lights to increase? Okay. What
+
+[00:19:41] Richard C. Hoagland:  
+Happens is when this electrified stuff interacts with the Earth's magnetic field, a lot of this these protons and electrons will be scooped up by the field and trapped into orbit around the Earth, gyrating in the magnetic field of the Earth as it's supposed to happen. The problem is that the Earth's magnetic field is already loaded with electrified particles in the so-called Van Allen belts, donut-shaped belts that are the result of loading up the Earth's magnetic field from the normal solar activity.
+
+[00:20:15] Art Bell:  
+Right.
+
+[00:20:15] Richard C. Hoagland:  
+Normally, coming out from the sun, there is a thing called the solar wind,
+
+[00:20:19] Art Bell:  
+Right.
+
+[00:20:20] Richard C. Hoagland:  
+Which moves at about 500 miles per second. It's an extremely thin. I mean, we're talking super, super, super, super thin stuff that you couldn't detect except with an incredibly sensitive instrument. All right.
+
+[00:20:30] Art Bell:  
+Yeah, but I've heard that spacecraft could be propelled by it.
+
+[00:20:33] Richard C. Hoagland:  
+No, that's light pressure. That is actual photon pressure from the light of the sun, solar wind, stuff like that.
+
+[00:20:41] Art Bell:  
+All right. Yeah, right.
+
+[00:20:41] Richard C. Hoagland:  
+The solar wind is what's causing the blue ion tails to stream out behind Hale-Bopp. It's the interaction with the literal electrified atmosphere of the sun moving outward at in excess of escape velocity, which you can see near the sun during a solar eclipse as that pearly glow around the sun. Those are electrons in the solar wind, in the million degree plus atmosphere of the sun, leaving, escaping a very dilute, extremely thin atmosphere, evaporating off the sun.
+
+[00:21:14] Art Bell:  
+So suddenly, so suddenly we're going to get a big charge.
+
+[00:21:16] Richard C. Hoagland:  
+There's a huge blob of this stuff. Think of think of it as a kind of a storm in an atmosphere. That's that's a good good metaphor.
+
+[00:21:23] Art Bell:  
+Okay.
+
+[00:21:23] Richard C. Hoagland:  
+And this storm is going to cross space right when we cross space, so there will be effects. Now what happens is when it strikes the Earth's magnetic field, it causes the particles in the field that are trapped upstairs to be dislodged. They have to go somewhere. Some of them come down the field lines and dump into the planet at the north and south magnetic poles. When they are zipping down the field lines, they interact with the Earth's atmosphere. There's an atmosphere in the way. If we didn't have an atmosphere, you wouldn't see anything. Of course, you wouldn't be here to see it anyway. But because there is an atmosphere, in a beautiful oval around both magnetic poles. Because there's nobody around the south magnetic pole, most of civilization lives in the northern hemisphere. We think of the aurora borealis. There's also a simultaneous aurora australis, the southern lights. All right. All this is, and it was a guy named Sturmer who was one of my dim, dim ancestors in Sweden many decades ago who first put the physics of this together in scientific papers. The electrified interaction between nearest atmosphere and these highly charged particles zipping down the field lines basically bumped out of their stable configuration by the impact with this blob of electrified stuff coming from the sun causes the belts to dump out to a percentage and the dumping out occurs at the northern and southern magnetic poles so if you live near the poles if you're an Eskimo it looks incredible it doesn't reach the ground it it completely dissipates in the upper atmosphere but it creates huge vertical curtains
+
+[00:23:06] Art Bell:  
+Of
+
+[00:23:06] Richard C. Hoagland:  
+Incredible colors and shifting
+
+[00:23:08] Art Bell:  
+Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska so they're probably in for a pretty good treat, huh?
+
+[00:23:16] Richard C. Hoagland:  
+Our our harp watchers up there are going to have one heck of a of a treat.
+
+[00:23:20] Art Bell:  
+Now the question is, how about before we get to the shuttle, how about how far south might it come? That's what they were talking about.
+
+[00:23:25] Richard C. Hoagland:  
+Depending upon the intensity, and this goes back to are they leveling? I don't think they're leveling. Otherwise, they would be telling us exactly what the effects would be. I'm expecting we're going to see some pretty amazing things here in New York, which is as you know, 41 degrees north latitude.
+
+[00:23:39] Art Bell:  
+Right. Okay.
+
+[00:23:39] Richard C. Hoagland:  
+They were claiming conservatively. The astrophysicist that John was talking to on CNN this afternoon said Boston. I'm thinking New York. I'm thinking you know 40, 45, you know 40 degrees around across the country. So a good swath of the country can see something interesting tomorrow night if it's clear.
+
+[00:23:57] Art Bell:  
+I
+
+[00:23:57] Richard C. Hoagland:  
+Would think.
+
+[00:23:58] Art Bell:  
+So it's going to be an interesting event, and you wouldn't necessarily out here in the desert sunbathe tomorrow.
+
+[00:24:04] Richard C. Hoagland:  
+Well, there's no problem with the with the light. Remember, the light got here in eight minutes. The flare occurred Sunday afternoon. Whatever you were doing outside out on Sunday afternoon, you've already gotten your dose.
+
+[00:24:14] Art Bell:  
+Yeah. All right. Oh.
+
+[00:24:17] Richard C. Hoagland:  
+Whatever you were doing, we don't
+
+[00:24:22] Art Bell:  
+Want to know. I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure. I'm
+
+[00:24:31] Richard C. Hoagland:  
+Extremely suspicious.
+
+[00:24:31] Art Bell:  
+You don't think that's the reason, huh?
+
+[00:24:33] Richard C. Hoagland:  
+No, and it's here's my my logic for this, and now this is going to you know move away from the mainstream into the the model that we've been working on for 15 years, and the physics and the hyperdimensional model, I have got up on the portable computer here a a copy of Redshift 2, which I went out and got a few days ago, which is the upgrade to the computer program that I've been talking about.
+
+[00:24:56] Art Bell:  
+Yes.
+
+[00:24:57] Richard C. Hoagland:  
+From Maris Media Multimedia.
+
+[00:24:59] Art Bell:  
+Yes, sir.
+
+[00:25:00] Richard C. Hoagland:  
+I've got the sun enlarged, filling my computer screen, for 8:22 GMT on the sixth of April a few days ago.
+
+[00:25:10] Art Bell:  
+All right. Yes.
+
+[00:25:12] Richard C. Hoagland:  
+And I'm comparing the computer projection of the poles and the lat longs on the sun.
+
+[00:25:18] Art Bell:  
+Yes.
+
+[00:25:18] Richard C. Hoagland:  
+With the photographs that I can still frame on the video from John Holliman a few hours ago on my big TV screen, side
+
+[00:25:26] Art Bell:  
+By side. Right.
+
+[00:25:26] Richard C. Hoagland:  
+And of course, it's this thing is ejected at 19.5 degrees south latitude. Now, why is that important? Because in our model, as opposed to the standard model, the energy of the sun is primarily coming from hyperdimensional physics processes, not from fusion.
+
+[00:25:44] Art Bell:  
+Right.
+
+[00:25:45] Richard C. Hoagland:  
+And I have said on your show over and over again that the physics is changing. Like the variability on the sun, it goes up and down in the long period of time.
+
+[00:25:54] Art Bell:  
+Okay, but no matter which model, what effect would that have on
+
+[00:25:58] Richard C. Hoagland:  
+The shuttle? Well, here's what things get really interesting. In the standard model, it would be impossible to really predict accurately when one of these flares was going to occur.
+
+[00:26:07] Art Bell:  
+But
+
+[00:26:08] Richard C. Hoagland:  
+In the hyperdimensional model, you
+
+[00:26:10] Art Bell:  
+Can predict it.
+
+[00:26:11] Richard C. Hoagland:  
+Well, there have been people already predicting it in the open literature, which I can refer you to, or better yet, I'll put it on our website, `www.enterprisemission.com`, or you can go to Art Bell, and there's a link from his site to our site. Right. There was an engineer hired 50 years ago by the RCA Communications Corporation. RCA, remember them? NBC. Of
+
+[00:26:34] Art Bell:  
+Course, the dog and the horse.
+
+[00:26:36] Richard C. Hoagland:  
+Yep. And basically, he was hired to allow them, RCA, to successfully transmit low frequency radio waves called shortwave radio, paradoxically.
+
+[00:26:47] Art Bell:  
+Right.
+
+[00:26:48] Richard C. Hoagland:  
+And to send messages around the Earth.
+
+[00:26:50] Art Bell:  
+Right.
+
+[00:26:50] Richard C. Hoagland:  
+In the 1920s and 30s.
+
+[00:26:52] Art Bell:  
+Right. I'm a ham. I'm shortwave all the time. This will crush the shortwave band for a while. Yeah.
+
+[00:26:58] Richard C. Hoagland:  
+Well, the problem with RCA was that they were charging people to send radio messages and and traffic and and and telegrams, and they couldn't charge them their customers if they couldn't get the message through.
+
+[00:27:09] Art Bell:  
+Right.
+
+[00:27:09] Richard C. Hoagland:  
+So they hired this engineer whose name escapes me at the moment, John Nelson. That was his name. All right. And they said basically, John, do something. We need to have a predictability to this. We need to know when the sun is going to do whatever it does and makes it screws us up.
+
+[00:27:24] Art Bell:  
+Yeah.
+
+[00:27:24] Richard C. Hoagland:  
+And we don't want you to come up with why it's doing what it's doing. Well, lo and behold, John Nelson worked for several years and he developed an astrological model for solar activity, sunspot activity, flare activity, interference with shortwave radio, and it was based on the geometry. beginning to sound familiar, of the motions of the planets around the sun, and it was John Nelson's data, which we factored in now to our own model, which is exquisitely predictive, which demonstrates overwhelmingly that the solar activity, for inexplicable reasons from the mainstream crowd, is dependent on where the planets are in orbit around the sun. So, in other words, the big guys especially.
+
+[00:28:11] Art Bell:  
+It enhances it enhances your hyperdimensional model.
+
+[00:28:14] Richard C. Hoagland:  
+Well, because it's the it's the it's the it's the fleas wagging the dog.
+
+[00:28:18] Art Bell:  
+Yeah. All right. Speaking of fleas. Now,
+
+[00:28:20] Richard C. Hoagland:  
+Let me get to why NASA, you know, is not telling us the truth about this.
+
+[00:28:23] Art Bell:  
+Please.
+
+[00:28:24] Richard C. Hoagland:  
+NASA's got this model. They have refined Nelson's model. Some folks deep inside know about the physics and are using it in the space program. They're not telling you, all right? They somehow got wind of in their computer models that a big, huge event was going to happen on the sun before it happened on Saturday, and they had to come up with a cover story. And now they can't say, " Oh look, boys, we've been able to predict the sun based on hyperdimensional physics." Because if they did that, a whole bunch of other stuff would fall out of the closet. Not the least of which is free energy.
+
+[00:28:59] Art Bell:  
+We couldn't
+
+[00:29:00] Richard C. Hoagland:  
+Have that now.
+
+[00:29:00] Unknown Speaker 2:  
+No,
+
+[00:29:01] Art Bell:  
+Couldn't have. So
+
+[00:29:02] Richard C. Hoagland:  
+They have to come up with an excuse. So they came up with this fuel cell. I mean, give me a break. They really think we're dumb. If there was a fuel cell problem, mission rules say you come home right away. They from Saturday until Tuesday.
+
+[00:29:18] Art Bell:  
+They did. It's true.
+
+[00:29:19] Richard C. Hoagland:  
+The reason is they know this thing's not going to hit till tomorrow, and they wanted to get as much experiment time in as they could. And they went to the hype of having
+
+[00:29:28] Art Bell:  
+TV. Yeah, but Richard, they were claiming that there was a slow erosion in the fuel cell, and if it reached X number of millivolts, of
+
+[00:29:34] Richard C. Hoagland:  
+Course they were claiming that. Yeah, that's what they had to do with the cover
+
+[00:29:37] Art Bell:  
+Story. All right, so here's an obvious question then. Now
+
+[00:29:41] Richard C. Hoagland:  
+Again, this I don't have this as absolute
+
+[00:29:43] Art Bell:  
+Data.
+
+[00:29:43] Richard C. Hoagland:  
+This is my projection based on the fact that they didn't come home immediately.
+
+[00:29:47] Art Bell:  
+But if it's bad for the shuttle, then why is it okay for Mir?
+
+[00:29:51] Richard C. Hoagland:  
+Because Mir has shielding. The shuttle isn't meant to be a bus.
+
+[00:29:55] Art Bell:  
+I'm going to give you some news you didn't know. Okay. I have a lot of hams. In fact, talked to MIR a couple of weeks ago. We talked to MIR.
+
+[00:30:03] Richard C. Hoagland:  
+Yes.
+
+[00:30:03] Art Bell:  
+The cosmonauts on MIR.
+
+[00:30:06] Richard C. Hoagland:  
+Okay. They have a storm cellar in MIR.
+
+[00:30:08] Art Bell:  
+We have not been able to be in communication with
+
+[00:30:13] Unknown Speaker 3:  
+MIR for four days. Okay. I don't know
+
+[00:30:14] Art Bell:  
+What that means. I'm just telling you it's true.
+
+[00:30:16] Richard C. Hoagland:  
+Well, it means they're probably very busy. You know, they've had some internal housekeeping problems.
+
+[00:30:20] Art Bell:  
+I know.
+
+[00:30:20] Richard C. Hoagland:  
+They're probably not talking to anybody. But the Progress rocket docked successfully this afternoon. They've got enough lithium hydroxide canisters to last them for you know a couple of months now. And the reason they're not coming home is because it would be more dangerous to bring them home in that little Soyuz that's attached as a
+
+[00:30:39] Art Bell:  
+Lifeboat. Yes.
+
+[00:30:40] Richard C. Hoagland:  
+Than it is to just have them ride it out. Remember, they're deep under the Earth's magnetic.
+
+[00:30:44] Art Bell:  
+You said they've got solar cellar, or something. They have
+
+[00:30:48] Richard C. Hoagland:  
+A what's called a a storm cellar.
+
+[00:30:51] Art Bell:  
+Okay.
+
+[00:30:51] Richard C. Hoagland:  
+And it's basically a protected part of the of the center of the ship of the space station, surrounded by water tanks and other stuff which absorb protons and
+
+[00:31:02] Art Bell:  
+Electrons. Oh, I was going to say like the thing that the dentist puts in your lap when he takes pictures of your teeth.
+
+[00:31:08] Richard C. Hoagland:  
+Well, no, it. Well, part of it is metal, part of it's lead, but most of it is basically consumables and water. Water is an excellent absorber of this kind of particle radiation.
+
+[00:31:17] Art Bell:  
+All right. So anyway, it'll be interesting to watch the sun. You've got suspicions about why the shuttle is here, and now I would like to say congratulations on making Time Magazine.
+
+[00:31:25] Richard C. Hoagland:  
+Well, as as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking
+
+[00:31:40] Art Bell:  
+About. All right. In an article which I've been telling my audience about, entitled " The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says other remarkable Bell shows. I'm reading from the Time article have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach. True, a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom. True, and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars. Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
+
+[00:32:38] Richard C. Hoagland:  
+In the article. Isn't that interesting? By almost like church lady.
+
+[00:32:42] Art Bell:  
+Isn't that
+
+[00:32:43] Richard C. Hoagland:  
+Interesting? Leon Geroff has had it out for this investigation from the beginning. When I was many years ago and we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
+
+[00:33:07] Art Bell:  
+Investigation.
+
+[00:33:07] Richard C. Hoagland:  
+And that same afternoon, we went across the street to Time Magazine to sit down with Leon Gerow, their science editor,
+
+[00:33:15] Art Bell:  
+And
+
+[00:33:16] Richard C. Hoagland:  
+To brief him on our investigation. Gerow subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
+
+[00:33:38] Art Bell:  
+Well, Richard, I've learned something over the past two or three weeks, and it is that the American the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I just watched it happen.
+
+[00:34:08] Richard C. Hoagland:  
+Go on and read the next sentence right after where you where you concluded.
+
+[00:34:13] Art Bell:  
+All right. Ah, let's move more. Bell brushes off critics who charge that his uncritical airing of such nonsense only promotes scientific illiteracy, and as in the case of Heaven's Gate, can actually have harmful consequences.
+
+[00:34:27] Unknown Speaker 4:  
+Okay.
+
+[00:34:27] Richard C. Hoagland:  
+I believe that we have an actionable item. This is called libel. And in the morning, I just got this faxed to you. By the way, it's in the April 14th issue of Time. I'm going to turn this over to our attorneys to see what actions we can take against Jaroff and Time Magazine because this is libel. This is a very serious scientific investigation. We have NASA sources inside leaking us stunning pictures, data. The new journal is finally out from the printer. Everybody all over the nation, you are going to get your journals in the next week or so. We're literally beginning the process of sending them out tomorrow. I'll send you a couple copies, Art, so you can peruse it.
+
+[00:35:08] Art Bell:  
+Okay. Did you know? I'm not sure about the actionable part, Richard, because it says can have harmful consequences. If they had said did have,
+
+[00:35:17] Richard C. Hoagland:  
+No,
+
+[00:35:18] Art Bell:  
+It would be different. He is. We are being tarred
+
+[00:35:23] Richard C. Hoagland:  
+By association. We are the only person other than Courtney Brown who specifically went on a limb
+
+[00:35:29] Art Bell:  
+On the Hale-Bopp thing. We
+
+[00:35:29] Richard C. Hoagland:  
+Had nothing to do with spaceships and companions. In fact, I was on your show claiming.
+
+[00:35:34] Art Bell:  
+Well, now to be fair, that that did
+
+[00:35:36] Richard C. Hoagland:  
+Get
+
+[00:35:36] Art Bell:  
+In the article, Richard. That did get in the article that Courtney Brown was the only one who said there was a spaceship behind Comet Hale or between the well beyond the comet.
+
+[00:35:44] Richard C. Hoagland:  
+I'm going to investigate what we can do because the only thing this country respects is legal action anymore. And what will happen if I can bring some kind of suit is that somebody in the mainstream will start paying attention to the data, to the fact that there is a remarkable data that this government is sitting on.
+
+[00:36:03] Art Bell:  
+So you would do it to get the? In other words.
+
+[00:36:05] Richard C. Hoagland:  
+No, I would do it because I don't like to be called nonsensical. I'm not nonsensical, and the scientists that are working with us, who four of whom, no, eight of whom, stood up in front of the world press at the National Press Club one year ago, last month, including Sarah McClendon. All right, who I guess you had on your show.
+
+[00:36:22] Art Bell:  
+I did have her on. She was wonderful,
+
+[00:36:24] Richard C. Hoagland:  
+Wasn't she? Isn't she incredible? I saw her at today's press conference, and she is eighty-eighty-five, I believe, and going strong. Anyway, she thought we were treated shabbily, and unless someone makes an issue of it, and I think to bring us in as the hind leg of the dog, when from day one I was saying, be careful, this comet is not what everyone is claiming is something more interesting. Tom Van Flandern and I did your show to provide another serious model for unusual aspects.
+
+[00:36:54] Art Bell:  
+Absolutely, we did all kinds of shows, and so to
+
+[00:36:56] Richard C. Hoagland:  
+Bring us in in this article on that subject is gratuitous, libelous nonsense. All
+
+[00:37:03] Richard C. Hoagland:  
+Right,
+
+[00:37:03] Art Bell:  
+Well,
+
+[00:37:03] Richard C. Hoagland:  
+And Jaroff is going to have to answer for it at
+
+[00:37:06] Art Bell:  
+Some level. Keep me informed on how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it. Well,
+
+[00:37:22] Richard C. Hoagland:  
+The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed and there is more. So stay tuned.
+
+[00:37:34] Art Bell:  
+All right, my friend. Talk to you soon, Richard C. Hoagland. From an area near Manhattan, actually, I think he is in Manhattan, overlooking it anyway. There you are. As for me, I wouldn't assume, Mister Jaroff, because I do from an occasion absolutely nonsensical things, and sometimes very serious things. I simply assume that you are all adult enough out there to understand and separate one from the other. In other words, we're programming, I hope, to
