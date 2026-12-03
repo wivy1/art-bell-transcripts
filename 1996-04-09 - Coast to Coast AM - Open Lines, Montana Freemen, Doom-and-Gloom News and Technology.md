@@ -1578,10 +1578,7 @@ Sounds like you hit your radio with a sledgehammer.
 No.
 
 [01:46:00] Art Bell:  
-Okay,
-
-[01:46:00] Unknown Speaker 7:  
-Good. Close.
+Okay, good. Close.
 
 [01:46:01] Art Bell:  
 Where are you?

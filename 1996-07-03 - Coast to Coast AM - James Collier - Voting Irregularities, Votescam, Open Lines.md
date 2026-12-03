@@ -2281,17 +2281,11 @@ Because the media knew it was never bugged. It was a war between Richard Nixon a
 [01:52:31] Art Bell:  
 All right, wild card line. You're on the air with James Collier. Would have been. No, I guess we missed somebody. East of the Rockies. You're on the air with James Collier. Hi.
 
-[01:52:38] Caller 21:  
+[01:52:38] Caller 21 (Madison):  
 Hi. Thanks a lot. This is Madison. Just a quick question. How do you think this relates to poll taking and all the polls we always? They own the
 
 [01:52:45] James Collier:  
-Polls. The media owns the polls. Check
-
-[01:52:47] Caller 21:  
-It
-
-[01:52:47] James Collier:  
-Out. It's ABC poll, NBC poll, CBS poll, Washington Post poll. What do you think of that, Art? I've argued with you about polls before.
+Polls. The media owns the polls. Check it out. It's ABC poll, NBC poll, CBS poll, Washington Post poll. What do you think of that, Art? I've argued with you about polls before.
 
 [01:52:55] Art Bell:  
 Well, look.

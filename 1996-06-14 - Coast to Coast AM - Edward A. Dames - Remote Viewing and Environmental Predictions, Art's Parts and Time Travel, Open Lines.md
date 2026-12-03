@@ -735,11 +735,8 @@ Right,
 [01:23:59] Edward A. Dames:  
 Things are built somewhere else and brought in. Okay, there's a reason why that kind of secrecy exists, and and I'm going to talk about that. That level of secrecy,
 
-[01:24:13] Unknown Speaker 3:  
-You're
-
 [01:24:13] Edward A. Dames:  
-Dealing with nuclear weapons, and defending the nation against nuclear weapons, you need to have things that are protected, operationally secure, as well as securing other ways too. Let me be specific. There is a set of satellites out there that that many of your listeners know about, called DSPs, Deep Space Platforms. These satellites look down on planet Earth, particularly places other than the United States, for signs of an intercontinental ballistic missile launch,
+You're dealing with nuclear weapons, and defending the nation against nuclear weapons, you need to have things that are protected, operationally secure, as well as securing other ways too. Let me be specific. There is a set of satellites out there that that many of your listeners know about, called DSPs, Deep Space Platforms. These satellites look down on planet Earth, particularly places other than the United States, for signs of an intercontinental ballistic missile launch,
 
 [01:24:44] Art Bell:  
 Right,

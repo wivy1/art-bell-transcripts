@@ -2994,11 +2994,8 @@ He's saying that he's Reich. It's not Reich, but it's really is Reich. Reich. An
 [02:24:37] Art Bell:  
 But
 
-[02:24:37] Unknown Speaker 15:  
-I
-
 [02:24:37] Caller 53 (Ursula):  
-Gotta tell you.
+I gotta tell you.
 
 [02:24:38] Art Bell:  
 Well, I already knew that, but I appreciate that reinforcement. First time caller line, you're on the air.

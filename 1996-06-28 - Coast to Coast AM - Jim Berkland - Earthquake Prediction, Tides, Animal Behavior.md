@@ -1125,10 +1125,10 @@ No, I just was aware of what they're doing up in the Tehachapi's, and it was int
 That's right. And
 
 [01:17:38] Jim Berkland:  
-I said, " Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and
+I said, " Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
 [01:18:09] Unknown Speaker 5:  
-Drowned. Yep.
+Yep.
 
 [01:18:10] Jim Berkland:  
 Well, it was just two months later when the Landers quake hit on June 28th, just two days before the eclipse of the sun.
@@ -1687,11 +1687,8 @@ Oh,
 [01:52:08] Caller 10:  
 That's that's interesting.
 
-[01:52:10] Unknown Speaker 11:  
-And
-
 [01:52:10] Jim Berkland:  
-Then I was in Meteor Crater when the first Shoemaker-Levy began to hit Jupiter. Very good timing for me.
+And then I was in Meteor Crater when the first Shoemaker-Levy began to hit Jupiter. Very good timing for me.
 
 [01:52:18] Caller 10:  
 Oh, good.

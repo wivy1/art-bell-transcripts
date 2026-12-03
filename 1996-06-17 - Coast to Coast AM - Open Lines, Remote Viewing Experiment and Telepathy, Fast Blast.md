@@ -622,11 +622,8 @@ Maybe I should get one. What really should be on the front of somebody's T-shirt
 [00:41:21] Caller 8 (Luisa):  
 No, I haven't.
 
-[00:41:22] Unknown Speaker 10:  
-I
-
-[00:41:23] Art Bell:  
-Like the guy. He took that. Oh, you haven't seen it. He took the photograph. You've got to see it.
+[00:41:22] Art Bell:  
+I like the guy. He took that. Oh, you haven't seen it. He took the photograph. You've got to see it.
 
 [00:41:27] Caller 8 (Luisa):  
 I heard that's very.
@@ -2151,10 +2148,7 @@ You sound like Major Dames. You know the guest I had on last week?
 I didn't listen last week.
 
 [01:45:31] Art Bell:  
-You didn't listen. No. I see. Well, maybe you remotely heard it. That's exactly what he was saying-that our
-
-[01:45:39] Unknown Speaker 20:  
-Immune,
+You didn't listen. No. I see. Well, maybe you remotely heard it. That's exactly what he was saying-that our immune,
 
 [01:45:40] Art Bell:  
 Yes, that our immune systems are breaking down due to the ozone problem.
@@ -2513,11 +2507,8 @@ Well, I didn't hear it.
 [01:59:35] Caller 39 (Dan):  
 Oh. Was I was
 
-[01:59:36] Unknown Speaker 21:  
-I
-
-[01:59:37] Art Bell:  
-Was celebrating my birthday.
+[01:59:36] Art Bell:  
+I was celebrating my birthday.
 
 [01:59:38] Unknown Speaker 22:  
 Oh
@@ -2586,10 +2577,7 @@ All right, thank you very much. The way I picture it happening is, as I said, on
 Hey. Hi.
 
 [02:02:39] Caller 40:  
-Yeah, I was wanting to guess at
-
-[02:02:42] Unknown Speaker 23:  
-The. At the.
+Yeah, I was wanting to guess at the. At the.
 
 [02:02:43] Art Bell:  
 Well, guesses are bad. I mean, is this something you saw?
@@ -3561,7 +3549,7 @@ Art, this is the seeker from IRC.
 [02:35:58] Art Bell:  
 What's the wild card line? You're on the air.
 
-[02:36:00] Caller 119:  
+[02:36:00] Caller 119 (Matt):  
 Hi, this is Matt from Eugene. Yes. Yeah. If you meet up with La Chupacabra, chances are he will no habla.
 
 [02:36:09] Art Bell:  
