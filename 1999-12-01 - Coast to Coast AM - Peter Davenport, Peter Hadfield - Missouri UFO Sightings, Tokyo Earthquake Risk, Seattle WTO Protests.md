@@ -1554,7 +1554,7 @@ I know, and it's and it's a lie, and that's what makes it so sad because they do
 I know.
 
 [02:40:30] Caller 10 (Debbie):  
-I wanted to thank you,
+I know. I wanted to thank you,
 
 [02:40:31] Art Bell:  
 Debbie. Thank you and take care. Yes, I'm very well aware, having been in the center of several media blitzes myself. I think I complained bitterly about it previously on the air, but they-they don't, you know-they report a story the way they want it reported. And God help anything that gets in the way of that. If they've got a certain angle or a slant they want to apply to a story, that's the way it's going to get reported nationally, and then of course down to the local level, because most of the radio stations and smaller TV stations are either taking feeds from the network or the wire service. In the business, what we call ripping and reading-you know-you don't investigate anything; you just read what is given to you on the wire service, and so you really cannot understand how twisted a lot of national reporting is for their own reasons until you're actually in the middle of the truth, watching it being misreported on TV. Otherwise, you would think that there's absolute anarchy reigning totally throughout Seattle. You know that's what it looks like on TV, and they they really need to straighten that out. East of the Rockies, you're on the air. Hello. Hello. Hello.
