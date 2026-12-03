@@ -3420,93 +3420,105 @@ Do they have varying? Do they have varying degrees of safety. That's really the 
 Yeah, the earlier versions of PGP I would trust more because I would tend to believe they would probably be using the idea cipher method, which was developed in Europe. I would have much more trust in that.
 
 [02:23:30] Art Bell:  
-What you're really saying, when you read between these lines, you're saying that the later versions of PGP, in your opinion, might have been designed to seem safe. Yeah. All right. You're going to love this call, Captain. West of the Rockies, you're on the air with Captain Crunch. Who is this, please? This is Seven. Seven. Name has been brought up a few times tonight. Your name has been mentioned. Seven. Do you recognize this person, Captain?
+What you're really saying, when you read between these lines, you're saying that the later versions of PGP, in your opinion, might have been designed to seem safe. Yeah. All right. You're going to love this call, Captain. West of the Rockies, you're on the air with Captain Crunch. Who is this, please?
 
-[02:23:59] Unknown Speaker 10:  
-Oh yeah.
+[02:23:51] Caller 23 (Seven):  
+This is Seven.
+
+[02:23:53] Art Bell:  
+Seven?
+
+[02:23:53] Caller 23 (Seven):  
+My name has been brought up a few times tonight.
+
+[02:23:55] Art Bell:  
+Your name has been mentioned, Seven. Do you recognize this person, Captain?
+
+[02:23:59] John Draper:  
+Oh, yeah.
 
 [02:24:01] Art Bell:  
-What what seven do you have for the captain?
+What, Seven, do you have for the Captain?
 
-[02:24:03] Caller 23:  
-Ah, I'm a San Francisco Bay resident. I'm currently on the road, calling out of Denver, Colorado. I don't have access to radio shows at the time. Yes,
+[02:24:03] Caller 23 (Seven):  
+Ah, I'm a San Francisco Bay resident. I'm currently on the road, calling out of Denver, Colorado. I don't have access to radio shows at the time.
 
 [02:24:10] Art Bell:  
-Yes, you do. K how in Denver? Six thirty on the dial.
+Yes, yes, you do. K how in Denver? Six thirty on the dial.
 
-[02:24:14] Caller 23:  
+[02:24:14] Caller 23 (Seven):  
 Six thirty on the dial. Yep. I've only been here a few hours.
 
 [02:24:17] Art Bell:  
 All right.
 
-[02:24:17] Caller 23:  
+[02:24:17] Caller 23 (Seven):  
 Yeah, I believe there was an issue brought up about a television appearance I made on the Captain's Bay station regarding hackers.
 
 [02:24:24] Art Bell:  
 Ah,
 
-[02:24:25] Caller 23:  
+[02:24:25] Caller 23 (Seven):  
 Somebody mentioned it. Yes. Uh huh. And I don't know what that issue was, but I was basically heard about a lot of people as you call in.
 
 [02:24:31] Art Bell:  
 Ah, okay. Well, you're on. So, what did you say on that TV show?
 
-[02:24:36] Caller 23:  
+[02:24:36] Caller 23 (Seven):  
 Ah, the television show was produced by Anthony Moore to basically try and give a fair shake to the hacker hysteria that's been covering the press the past couple years. right, and he basically wanted to talk to which people that are on the inside track with the underground, people that've been around a while and stuff and
 
 [02:24:51] Art Bell:  
 Things,
 
-[02:24:51] Caller 23:  
+[02:24:51] Caller 23 (Seven):  
 To see if that perception by the public is actually reality, or or if it's a bad deal, a bad shake.
 
 [02:24:59] Art Bell:  
 Yeah.
 
-[02:24:59] Caller 23:  
+[02:24:59] Caller 23 (Seven):  
 They wanted to investigate what the underground was like, and he interviewed a little over half a dozen people in the Tampa Bay area. He interviewed one of them and tried to dispel some of the myths by showing them the reality of hacking. Okay, well we aren't all bad people that we don't all out there go read people's email, destroy people's files, steal proprietary information, and well tell me are
 
 [02:25:21] Art Bell:  
 Seven. Tell me, describe the difference between a good hacker and a bad hacker. The bad hacker obviously destroys email, blah blah blah. What What is a good hacker?
 
-[02:25:30] Caller 23:  
+[02:25:30] Caller 23 (Seven):  
 Good hacker is someone who understands the technology they have before them, the foundation of the internet, the different tools they have available to them, the programming languages, has a fair understanding of it, has the ability to explore the limits of the technology. In other words, not doing what they're told to do, but exploring the boundaries, maybe finding some new uses for the internet, actually being a productive member of the internet community and designing new uses for the internet, instead of letting it just stay where it is now, hoping that someone else comes along and develops something. For example, a good example of a good hacker that then has created the World Wide Web. That was created by hackers because of their exploration and knowledge of the internet. We're able to put two and two together and come up with a new use for it. Yeah,
 
 [02:26:09] Art Bell:  
 That's
 
-[02:26:09] Caller 23:  
+[02:26:09] Caller 23 (Seven):  
 Right. And things continue to happen. There are good hackers out there. There are bad ones, obviously.
 
 [02:26:14] Art Bell:  
 In the same way that I'm a ham operator, and ham operators early in electronics developed a lot of things that contributed to national security and the advancement of electronics generally.
 
-[02:26:25] Caller 23:  
+[02:26:25] Caller 23 (Seven):  
 Yes.
 
 [02:26:25] Art Bell:  
 So the amateurs dump it in the laps of the pros.
 
-[02:26:30] Caller 23:  
+[02:26:30] Caller 23 (Seven):  
 Amateurs dump it in the laps of pros. Some will have different motivations. It all comes down to the intent of the individual hacker.
 
 [02:26:36] Art Bell:  
 Well, Simon, what is your take on on Captain Crunch as
 
-[02:26:41] Caller 23:  
+[02:26:41] Caller 23 (Seven):  
 A
 
 [02:26:42] Art Bell:  
 Legendary beginning hacker?
 
-[02:26:44] Caller 23:  
+[02:26:44] Caller 23 (Seven):  
 Captain Crunch, in my opinion, was the one that brought Creakdom basically to the masses. He was the one that originally brought it to the masses. He wasn't by far the first Creak because he was a he was the guy who invented the telephone. No, but one of the grand masters, eh? One of the grand masters, yes, he did bring it out to the masters. He was the one that took the little underground technology, or basically in the hands, just a select few, and showed everyone out there. It's like, hey, look at this. You know, here's something we can learn about, exploit, learn something from. And I mean, I have respect for him in the past, in that past, despite what he may think. I do have respect for him in that aspect that he did bring it to the masters. All right,
 
 [02:27:24] Art Bell:  
 Captain. Do you have any big problem with Seven? He says
 
-[02:27:27] Caller 23:  
+[02:27:27] Caller 23 (Seven):  
 Pretty nice things about you. Not a problem. No, I think there's just some communication between us. I don't feel any ill will towards him. Just like the fact that he has kind of a temper that gets out of hand sometimes. Oh,
 
 [02:27:38] Art Bell:  
@@ -3515,7 +3527,7 @@ Really, Captain? Do you have a Do you have a temper?
 [02:27:42] John Draper:  
 Yeah. Hey, Seven. Let's get together in Cisco sometime and we'll talk it over coffee, huh? Yeah,
 
-[02:27:47] Caller 23:  
+[02:27:47] Caller 23 (Seven):  
 No problem.
 
 [02:27:47] Art Bell:  

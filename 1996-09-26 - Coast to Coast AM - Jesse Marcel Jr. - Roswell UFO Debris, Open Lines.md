@@ -824,108 +824,90 @@ Well, thank you very much, Art.
 Take care, sir. That's Doctor Jesse Marcel, and he's the man who was there. And so there, you've heard it, his own words, and that may help some of you separate myth. and it sounded very much to me as though he didn't embellish a thing and told us all he could remember. Isn't that something?
 
 [00:44:05] Art Bell:  
-Let me tell you how unusual a night we're having. There was, as you know, a full moon eclipse. saw it. It was a red moon. Incredible. It is a big full moon out there tonight. There are magnetic storms washing over the Earth as we speak. I'm a shortwave person, as you know, and I monitor generally a lot of frequencies. And the broadcast band is down. Propagation is down. WWV on five megahertz is barely audible. We must be awash with radiation. That's all I can say. It's one of those nights, one of those full moon nights, and it is kind of strange out there. So I would say, buckle in and get ready for just about anything in the Middle East, we are trying to arrange. Everybody's trying to arrange peace because they have what could turn into a civil war going on there. Fifty-five dead, if you count those dead on both sides, Palestinian and Israeli. And I don't know. I don't think this is going to work out. It was all about a tunnel near a holy place. The tunnel is still there. They're not going to
+Let me tell you how unusual a night we're having. There was, as you know, a full moon eclipse. saw it. It was a red moon. Incredible. It is a big full moon out there tonight. There are magnetic storms washing over the Earth as we speak. I'm a shortwave person, as you know, and I monitor generally a lot of frequencies. And the broadcast band is down. Propagation is down. WWV on five megahertz is barely audible. We must be awash with radiation. That's all I can say. It's one of those nights, one of those full moon nights, and it is kind of strange out there. So I would say, buckle in and get ready for just about anything in the Middle East, we are trying to arrange. Everybody's trying to arrange peace because they have what could turn into a civil war going on there. Fifty-five dead, if you count those dead on both sides, Palestinian and Israeli. And I don't know. I don't think this is going to work out. It was all about a tunnel near a holy place. The tunnel is still there. They're not going to remove it.
 
-[00:45:29] Art Bell:  
-Remove it. There are tanks and helicopters now. The fighting continues. Egypt's president is trying to arrange a three-way meeting in Cairo, maybe on Friday. We're putting pressure on the Israelis and doing everything but criticizing them publicly. If you read between the lines, we have done so, and I'm not sure what to say about it, except that I never did think that it was going to work. I believe, as I believe Benjamin Netanyahu believes, that ultimately, and at least in our lifetimes-let me qualify that-in our lifetimes and perhaps that of our children, the Israelis are only going to be sustained by strength, and that peace accords with the Palestinians and ultimately with Syria Are not going to work. You can't make peace with people who want you dead, who want you to not exist, and it's not going to work, and it's not working. The Senate sustained the abortion veto, and so there shall be partial birth abortions. They will continue. The president signed the paternity bill, keeping gals in the hospital for forty-eight hours minimum. Shannon Lucid is back, reclining in a big chair, so she can get reacquainted with gravity. Newt Gingrich is in trouble. Democrats and Republicans on the committee that is investigating him have voted unanimously, unanimously, to expand the investigation. However, however it turns out, it will not be known until after the election. So it is bad news for Gingrich, but good news, I suppose, for Bob Dole, who doesn't need a disabled Newt Gingrich right now. We'll have to see where that goes. Democrats, of course, calling for him to resign immediately from office. A judge in San Jose, California, has sentenced Richard Davis to death and killer. in a statement just before he was to receive sentence, loud in court, that Polyclas had begged him not to do her as her father had done her, and at that point her father lunged at this bastard, and if he could, probably would have killed him. And I know it's a horrible thing to say, but it's too bad they don't have guns in courtrooms because I kind of wish he had killed him. And I'll tell you something: if it had been me,I'd have tried to figure out there's a way to get guns in. You know, it can be done. There are guns that are largely a composite material, and if I if if I had been that father, I would have done my damnedest to get something in there to kill that bastard with. And if he had said something like that, that would have been, of course, way over the line. And and I I recall the movie Seven. I wonder if you remember the movie Seven. If you haven't seen it, you should. If you can handle heavy material. And at the very end of that movie, there was a police officer whose wife had been killed, and he was just receiving that information as he drew a bead on the killer. And it was a very dramatic moment in the movie, and you could see in that man's head the wheels turning, knowing he was a cop, knowing he couldn't put a bullet in this guy because he was a cop, but knowing that the guy at the end of the barrel had just murdered horribly his wife, and you could see him torn for a period of time. And had it ended any other way, I could not have handled it. He blew that guy away, and I would have too. And it's funny when I saw that courtroom scene yesterday with Mr. Class.I thought of the movie Seven, and I thought if I can tell you, I would have killed. Given any opportunity, I would have killed. Have you ever wondered about that? What would bring you to the point where you would kill? Well, that's an easy call for me, and I would have done it without remorse. Without remorse. Goodbye. Do whatever you're going to do in the next life. Be judged there, because you're out of here now. No ten years on appeals here. I'd have strangled him. I'd have put something around his throat. I'd have broken his neck, or if I could have gotten a gun in, I'd have shot him. So I don't blame him, and I wonder how you reacted to it. Believe it or not, President Clinton is on the way toward a Nobel Peace Prize for what he has done in Bosnia. Wonder if they had to wait until the troops leave if they do as he promised before they issue this, because I've got a feeling that Bosnia is going to return to exactly what it was when we leave, if we leave. Maybe to keep the Nobel, the troops are going to have to stay there. I don't know. Here is the story, the Associated Press story. Thank you to one of my affiliates on that six-year-old child. Talked about that a few days ago. These days, a kiss isn't just a kiss. Not even in the first grade. A six-year-old boy who kissed a girl on the cheek was, as you must have heard by now, suspended last week on the grounds of sexual harassment. Jackie Prevett said the school overreacted to an innocent peck on the cheek by banishing her son Jonathan to a room apart from his classmates. Jonathan said the girl asked him to kiss her. That he was expressing friendship, according to the mother. Now, of course, insanity. Sexual harassment. A six-year-old kissing a six-year-old. A peck on the
+[00:45:31] Art Bell:  
+There are tanks and helicopters now. The fighting continues. Egypt's president is trying to arrange a three-way meeting in Cairo, maybe on Friday. We're putting pressure on the Israelis and doing everything but criticizing them publicly. If you read between the lines, we have done so, and I'm not sure what to say about it, except that I never did think that it was going to work. I believe, as I believe Benjamin Netanyahu believes, that ultimately, and at least in our lifetimes-let me qualify that-in our lifetimes and perhaps that of our children, the Israelis are only going to be sustained by strength, and that peace accords with the Palestinians and ultimately with Syria Are not going to work. You can't make peace with people who want you dead, who want you to not exist, and it's not going to work, and it's not working. The Senate sustained the abortion veto, and so there shall be partial birth abortions. They will continue. The president signed the paternity bill, keeping gals in the hospital for forty-eight hours minimum. Shannon Lucid is back, reclining in a big chair, so she can get reacquainted with gravity. Newt Gingrich is in trouble. Democrats and Republicans on the committee that is investigating him have voted unanimously, unanimously, to expand the investigation. However, however it turns out, it will not be known until after the election. So it is bad news for Gingrich, but good news, I suppose, for Bob Dole, who doesn't need a disabled Newt Gingrich right now. We'll have to see where that goes. Democrats, of course, calling for him to resign immediately from office. A judge in San Jose, California, has sentenced Richard Davis to death and killer. in a statement just before he was to receive sentence, loud in court, that Polyclas had begged him not to do her as her father had done her, and at that point her father lunged at this bastard, and if he could, probably would have killed him. And I know it's a horrible thing to say, but it's too bad they don't have guns in courtrooms because I kind of wish he had killed him. And I'll tell you something: if it had been me,I'd have tried to figure out there's a way to get guns in. You know, it can be done. There are guns that are largely a composite material, and if I if if I had been that father, I would have done my damnedest to get something in there to kill that bastard with. And if he had said something like that, that would have been, of course, way over the line. And and I I recall the movie Seven. I wonder if you remember the movie Seven. If you haven't seen it, you should. If you can handle heavy material. And at the very end of that movie, there was a police officer whose wife had been killed, and he was just receiving that information as he drew a bead on the killer. And it was a very dramatic moment in the movie, and you could see in that man's head the wheels turning, knowing he was a cop, knowing he couldn't put a bullet in this guy because he was a cop, but knowing that the guy at the end of the barrel had just murdered horribly his wife, and you could see him torn for a period of time. And had it ended any other way, I could not have handled it. He blew that guy away, and I would have too. And it's funny when I saw that courtroom scene yesterday with Mr. Class.I thought of the movie Seven, and I thought if I can tell you, I would have killed. Given any opportunity, I would have killed. Have you ever wondered about that? What would bring you to the point where you would kill? Well, that's an easy call for me, and I would have done it without remorse. Without remorse. Goodbye. Do whatever you're going to do in the next life. Be judged there, because you're out of here now. No ten years on appeals here. I'd have strangled him. I'd have put something around his throat. I'd have broken his neck, or if I could have gotten a gun in, I'd have shot him. So I don't blame him, and I wonder how you reacted to it. Believe it or not, President Clinton is on the way toward a Nobel Peace Prize for what he has done in Bosnia. Wonder if they had to wait until the troops leave if they do as he promised before they issue this, because I've got a feeling that Bosnia is going to return to exactly what it was when we leave, if we leave. Maybe to keep the Nobel, the troops are going to have to stay there. I don't know. Here is the story, the Associated Press story. Thank you to one of my affiliates on that six-year-old child. Talked about that a few days ago. These days, a kiss isn't just a kiss. Not even in the first grade. A six-year-old boy who kissed a girl on the cheek was, as you must have heard by now, suspended last week on the grounds of sexual harassment. Jackie Prevett said the school overreacted to an innocent peck on the cheek by banishing her son Jonathan to a room apart from his classmates. Jonathan said the girl asked him to kiss her. That he was expressing friendship, according to the mother. Now, of course, insanity. Sexual harassment. A six-year-old kissing a six-year-old. A peck on the cheek?
 
-[00:52:30] Unknown Speaker 5:  
-... It's
-
-[00:52:32] Art Bell:  
-Almost too insane to imagine, and yet in today's world, it occurs. I asked you the other night, and will again this morning, to come up with a presidential promise. There is absolutely no reason for you to keep it. We know that nominees promise you anything and never deliver. So, if you were going to run for president, what would you promise the American people to get their vote, to ensure getting yourself into the White House? What would you promise? No limits, no reason to keep the promise. I'm just asking you if you were going to concoct a big one, you know, a really big one, to entice the American people to vote for you, what would it be? Kevin and Rebecca, listening to Kern in Bakersfield, sent me some emails. Said, " Art, here is a presidential promise for reelection from President Clinton. I promise a blonde in every bedroom." And I've got a couple little things here I wanted to read you. A boy was crossing a road one day when a frog called out to him and said, " If you kiss me, I'll turn into a beautiful princess." Bending over, he picked the frog up, put it in his pocket, began to walk off. The somewhat agitated frog, at this point, spoke up again and said, " If you kiss me and turn me back into a beautiful princess, I'll stay with you for one week. The boy took the frog out of his pocket and looked at it, thought for a moment, smiled, put it back. Well, now the frog was getting really quite huffy. Cried out, " Okay, look. If you kiss me and turn me into a beautiful princess, I'll stay with you and do anything you want me to do." He stopped again, took the frog out, smiled at it, put it back in his pocket, and proceeded apace. Finally, the frog began yelling, " What the hell's the matter with you? I've told you I'm a beautiful princess. I've said I'd stay with you for a whole week and offered to do anything you want. Why won't you kiss me?" The boy said, " Look." I'm an engineer. I don't have time for a girlfriend, but a talking frog is really cool. That that would certainly be the answer of an engineer, huh? Ah, sorry, I don't have time for a girlfriend, but you know, a talking frog. Well, that's really cool. Then there's one more little one, and then we'll just open the lines and see what the night brings. But I thought this was cute. Two hunters got a pilot to fly them into the far north for elk hunting. They were quite successful in their venture and bagged six big bucks. So the pilot came back as arranged to pick them up. They began loading their gear into the plane, including these six elk, but the pilot objected and said, " Look, the plane can only take out four of your elk. You'll have to leave two behind." So they argued with him. The year before, they had also shot six, and the pilot had allowed them to put all on board. Plane was just the same model and capacity as this one. Reluctantly, the pilot finally permitted them to put all six aboard. But when they attempted to take off and leave the valley where they were, the little plane couldn't make it and crashed into the wilderness. Climbing out of the wreckage, one hunter said to the other, " Do you have any idea where we are?" Replied the other, " I think so. think this is about where the same place the last plane crashed last year. By the way, one other little item: the Israelis, besides having terrible problems with the Palestinians right now, and the other way around, I suppose, are seeing UFOs, massive reports of UFOs, egg-shaped spacecrafts. They say, and this is being reported in. Well, as a matter of fact, this is an Associated Press article I've got. Some blame it on an invasion of American culture, but I think not. I think something is going on in the area of Israel, and I just thought I would pass it on to you. But the number of reports coming from Israel have quadrupled. I mean, there are just all kinds of reports coming from the Middle East now of UFOs. What do you make out of that?
+[00:52:30] Art Bell:  
+... It's almost too insane to imagine, and yet in today's world, it occurs. I asked you the other night, and will again this morning, to come up with a presidential promise. There is absolutely no reason for you to keep it. We know that nominees promise you anything and never deliver. So, if you were going to run for president, what would you promise the American people to get their vote, to ensure getting yourself into the White House? What would you promise? No limits, no reason to keep the promise. I'm just asking you if you were going to concoct a big one, you know, a really big one, to entice the American people to vote for you, what would it be? Kevin and Rebecca, listening to Kern in Bakersfield, sent me some emails. Said, " Art, here is a presidential promise for reelection from President Clinton. I promise a blonde in every bedroom." And I've got a couple little things here I wanted to read you. A boy was crossing a road one day when a frog called out to him and said, " If you kiss me, I'll turn into a beautiful princess." Bending over, he picked the frog up, put it in his pocket, began to walk off. The somewhat agitated frog, at this point, spoke up again and said, " If you kiss me and turn me back into a beautiful princess, I'll stay with you for one week. The boy took the frog out of his pocket and looked at it, thought for a moment, smiled, put it back. Well, now the frog was getting really quite huffy. Cried out, " Okay, look. If you kiss me and turn me into a beautiful princess, I'll stay with you and do anything you want me to do." He stopped again, took the frog out, smiled at it, put it back in his pocket, and proceeded apace. Finally, the frog began yelling, " What the hell's the matter with you? I've told you I'm a beautiful princess. I've said I'd stay with you for a whole week and offered to do anything you want. Why won't you kiss me?" The boy said, " Look." I'm an engineer. I don't have time for a girlfriend, but a talking frog is really cool. That that would certainly be the answer of an engineer, huh? Ah, sorry, I don't have time for a girlfriend, but you know, a talking frog. Well, that's really cool. Then there's one more little one, and then we'll just open the lines and see what the night brings. But I thought this was cute. Two hunters got a pilot to fly them into the far north for elk hunting. They were quite successful in their venture and bagged six big bucks. So the pilot came back as arranged to pick them up. They began loading their gear into the plane, including these six elk, but the pilot objected and said, " Look, the plane can only take out four of your elk. You'll have to leave two behind." So they argued with him. The year before, they had also shot six, and the pilot had allowed them to put all on board. Plane was just the same model and capacity as this one. Reluctantly, the pilot finally permitted them to put all six aboard. But when they attempted to take off and leave the valley where they were, the little plane couldn't make it and crashed into the wilderness. Climbing out of the wreckage, one hunter said to the other, " Do you have any idea where we are?" Replied the other, " I think so. think this is about where the same place the last plane crashed last year. By the way, one other little item: the Israelis, besides having terrible problems with the Palestinians right now, and the other way around, I suppose, are seeing UFOs, massive reports of UFOs, egg-shaped spacecrafts. They say, and this is being reported in. Well, as a matter of fact, this is an Associated Press article I've got. Some blame it on an invasion of American culture, but I think not. I think something is going on in the area of Israel, and I just thought I would pass it on to you. But the number of reports coming from Israel have quadrupled. I mean, there are just all kinds of reports coming from the Middle East now of UFOs. What do you make out of that?
 
 [00:57:48] Art Bell:  
-Last thing, he says again. From a science in brief article, there is a Japanese satellite that was just put up and took a photograph, which has been rendered then in various colors, so we might know what we're seeing of the Earth's ozone hole. And the image above, and I've got it here, shown by the newest Japanese satellite to be launched, shows a rapidly developing late winter Antarctic ozone hole,And it is a big hole. I mean, we're not talking about what you've typically seen. And I, you remember, you've seen pictures of the Earth with a sort of strangely ink blot-shaped little hole that sort of rotates around the Antarctic area. This thing would appear to be covering. I'm going to guess at about between a third, about a third of the globe, about a third of the globe, a gigantic ozone hole. And the person that sent me this said, " Sheds shades of Ed Ames, huh?" All right. And it sure is. And I don't know about global warming. I've always had an open mind, and I've been unsure about those who talk about global warming. But I think this ozone hole thing is for real. Just thought I'd pass that along. Wildcard line, you're on the air. Hi.
+Last thing, he says again. From a science in brief article, there is a Japanese satellite that was just put up and took a photograph, which has been rendered then in various colors, so we might know what we're seeing of the Earth's ozone hole. And the image above, and I've got it here, shown by the newest Japanese satellite to be launched, shows a rapidly developing late winter Antarctic ozone hole,And it is a big hole. I mean, we're not talking about what you've typically seen. And I, you remember, you've seen pictures of the Earth with a sort of strangely ink blot-shaped little hole that sort of rotates around the Antarctic area. This thing would appear to be covering. I'm going to guess at about between a third, about a third of the globe, about a third of the globe, a gigantic ozone hole. And the person that sent me this said, " Sheds shades of Ed Dames, huh?" All right. And it sure is. And I don't know about global warming. I've always had an open mind, and I've been unsure about those who talk about global warming. But I think this ozone hole thing is for real. Just thought I'd pass that along. Wildcard line, you're on the air. Hi.
 
-[00:59:29] Caller 2:  
+[00:59:29] Caller 2 (Jason):  
 Hi, Art. This is Jason from Fresno, California, via KMJ.
 
 [00:59:33] Art Bell:  
 KMJ, of course.
 
-[00:59:33] Caller 2:  
+[00:59:33] Caller 2 (Jason):  
 I want to make two comments, and then I'm going to get off the radio. All
 
 [00:59:36] Art Bell:  
 Right.
 
-[00:59:37] Caller 2:  
+[00:59:37] Caller 2 (Jason):  
 Number one, three nights ago, when you were talking about the midnight paralysis or the paralysis the middle of the night,
 
 [00:59:44] Art Bell:  
 Talking about the yes, well, we had a big guest on that last night. Yes. It
 
-[00:59:47] Caller 2:  
+[00:59:47] Caller 2 (Jason):  
 Almost gave me a heart attack because that also happened to me, and I know you don't want any more reports, but it is a real phenomenon.
 
 [00:59:53] Art Bell:  
 Oh, I know.
 
-[00:59:54] Caller 2:  
+[00:59:54] Caller 2 (Jason):  
 And number two, the caller that had just called in and talked about the man in Florida, you need to look that up. I'm sure there's going to be other callers that know his name, but it's something like like Ralph Buten or Ralph Sumlight. In Searcha did a an expose on him.
 
 [01:00:11] Art Bell:  
 And so, how did they determine he moved the stones?
 
-[01:00:15] Caller 2:  
+[01:00:15] Caller 2 (Jason):  
 They cannot be moved at at this day. They're so heavy; no mechanical device can lift them at this
 
 [01:00:23] Art Bell:  
 Day.
 
-[01:00:23] Caller 2:  
+[01:00:23] Caller 2 (Jason):  
 Yet they are in really nice, coordinated, like clockwork positions where people that are only like 20 or 40 pounds, little kids can push them and they'll turn. You have to see it for yourself. It's called something Garden in Florida.
 
 [01:00:43] Art Bell:  
 All
 
-[01:00:43] Caller 2:  
-Right. I'm sure a lot of callers are going to call in and tell you all
+[01:00:43] Caller 2 (Jason):  
+Right. I'm sure a lot of callers are going to call in and tell you all about it.
 
-[01:00:45] Art Bell:  
-About it. I'm sure they are. All right. All right. Thank you very much. So apparently, some structure built in a way that nobody is able to understand. I wonder what the best speculation is about how he did it, and he wouldn't show anybody. Maybe he had the same secrets the Egyptians had, huh? What do you think? What do you think they're going to find inside the Sphinx? Are you disturbed, upset that they're going to be opening this in December? I have mixed feelings about it, and I'm going to be interested to speak with. Mr. Bovall and Mr. Hancock tomorrow night, they are adamantly opposed at this point to the opening of this chamber in the manner in which it's going to be opened. There are others who are very much interested in its being opened, and I'm going to have to shut my mouth or I'm going to get in trouble here. East of the Rockies, you're on the air. Hi. Hello.
+[01:00:46] Art Bell:  
+I'm sure they are. All right. All right. Thank you very much. So apparently, some structure built in a way that nobody is able to understand. I wonder what the best speculation is about how he did it, and he wouldn't show anybody. Maybe he had the same secrets the Egyptians had, huh? What do you think? What do you think they're going to find inside the Sphinx? Are you disturbed, upset that they're going to be opening this in December? I have mixed feelings about it, and I'm going to be interested to speak with. Mr. Bovall and Mr. Hancock tomorrow night, they are adamantly opposed at this point to the opening of this chamber in the manner in which it's going to be opened. There are others who are very much interested in its being opened, and I'm going to have to shut my mouth or I'm going to get in trouble here. East of the Rockies, you're on the air. Hi. Hello.
 
-[01:01:56] Caller 3:  
-Yes,
-
-[01:01:57] Caller 2:  
-Hello,
-
-[01:01:57] Caller 3:  
-Art.
+[01:01:56] Caller 3 (John):  
+Yes, hello, Art.
 
 [01:01:58] Art Bell:  
 Yes, sir.
 
-[01:01:59] Caller 3:  
-Could
-
-[01:01:59] Caller 2:  
-You tell me more about New Gingrich? I didn't catch
-
-[01:02:02] Caller 3:  
-Anything about that.
+[01:01:59] Caller 3 (John):  
+Could you tell me more about Newt Gingrich? I didn't catch anything about that.
 
 [01:02:04] Art Bell:  
 Well, he is accused, and it's not all out in the public right now, of maybe making some bad tax moves with regard to a course that he held, and they are investigating that, and apparently more because they're going to expand the investigation. So that's about all I know. There are tax questions, and the the network coverage I saw last night on NBC seemed to feel it was really big trouble for Newt Gingrich. I don't know. I would say that right now. I don't
 
-[01:02:39] Caller 3:  
-Know. With all the trouble that Clinton's been
-
-[01:02:42] Unknown Speaker 6:  
-In,
+[01:02:39] Caller 3 (John):  
+Know. With all the trouble that Clinton's been in,
 
 [01:02:43] Art Bell:  
 Yeah,
 
-[01:02:44] Caller 3:  
+[01:02:44] Caller 3 (John):  
 And
 
 [01:02:44] Art Bell:  
 Now they want to hammer him. It's good point. It's good point. Well, there is a certain revenge factor here. You may recall the last speaker of the House who had to leave. Holy. You may recall Newt Gingrich had quite a bit to do with that, and I think there is a big revenge factor here. However, it's worth bearing in mind that the ethics committee investigating voted unanimously to expand the investigation. That means all the Republicans on it as well. So maybe there is something here.
 
-[01:03:27] Caller 3:  
+[01:03:27] Caller 3 (John):  
 Okay, well, thanks, Art. I just want to let you know that I'm John calling from Milwaukee. On what station is this?
 
 [01:03:35] Art Bell:  
@@ -937,82 +919,79 @@ You're
 [01:06:01] Art Bell:  
 All right, I can't go into a lot of detail on this right now for reasons that may become apparent to you tomorrow night. But there is some pretty heavy duty stuff going on in Egypt with regard to the Sphinx and the opening of the chambers below the Sphinx. And there's a big struggle going on, and I got some calls earlier today. And I there's a lot of things right now that, for the sake of the individuals involved, I'm not going to discuss on the air tonight. But I am going to tell you this: nearly anything can happen tomorrow night. As you know, in the first hour of the program, I've got Zecharia Sitchin scheduled, and in the second hour, beginning in the second hour, Graham Hancock and Robert Buvall are going to be here. And I wish I could tell you more right now, but it might disturb things, so I'm not going to. But I can tell you there is a great power struggle going on, the likes of which you can barely imagine. Some reading on Richard Hogland's web page, available through mine, might go some way toward explaining that to you. First time caller line, you're on the air. Hi.
 
-[01:07:23] Caller 4:  
+[01:07:23] Caller 4 (Mallory Cross):  
 Hi, I'm Mallory Cross in Missoula, Montana.
 
 [01:07:26] Art Bell:  
 Well, hi.
 
-[01:07:27] Caller 4:  
+[01:07:27] Caller 4 (Mallory Cross):  
 Shall I give you my my phone number? Is this Art Bell program?
 
 [01:07:31] Art Bell:  
 Ah, this is Art Bell. No, don't, don't, don't, don't give us your phone number.
 
-[01:07:36] Caller 4:  
+[01:07:36] Caller 4 (Mallory Cross):  
 What?
 
 [01:07:36] Art Bell:  
 You'd be giving that to millions of people. You don't want to do that.
 
-[01:07:39] Caller 4:  
+[01:07:39] Caller 4 (Mallory Cross):  
 Okay. Well, you mean I'm actually on the radio? Yeah, hear me. I'm calling about tomorrow night. The pyramids. Yes. Graham Hancock and Robert Duval.
 
 [01:07:48] Unknown Speaker 8:  
 Duval.
 
-[01:07:49] Caller 4:  
+[01:07:49] Caller 4 (Mallory Cross):  
 I just moved here from Spain.
 
 [01:07:50] Art Bell:  
 Yes.
 
-[01:07:51] Caller 4:  
+[01:07:51] Caller 4 (Mallory Cross):  
 Three months ago, and I wrote him a letter when I read his book in June. And I have two books, but he hasn't answered. Maybe didn't get it. I have two books about pyramids found in South America. Would
 
 [01:08:01] Art Bell:  
 You turn your radio off for us, please?
 
-[01:08:03] Caller 4:  
+[01:08:03] Caller 4 (Mallory Cross):  
 Oh yeah. Is that excuse it?
 
 [01:08:05] Art Bell:  
 Yes.
 
-[01:08:05] Caller 4:  
+[01:08:05] Caller 4 (Mallory Cross):  
 I have a book written in 1935 that diary of a man who went in with a group and they found somewhere between Brazil and Venezuela pyramids with perhaps survivors they thought might have been the slaves of the people who built the pyramids, surrounded by such high mountains, nobody could ever figure out where they were after, and they found gold objects and they found all sorts of things about the pyramids related to the kind of thing he wrote in his book.
 
 [01:08:32] Art Bell:  
 Well,
 
-[01:08:33] Unknown Speaker 9:  
-As
-
-[01:08:33] Caller 4:  
-Matter of fact, I want to communicate with him.
+[01:08:33] Caller 4 (Mallory Cross):  
+As Matter of fact, I want to communicate with him.
 
 [01:08:35] Art Bell:  
 All right. Well, he'll be here tomorrow night, so call in. Yeah, but
 
-[01:08:37] Caller 4:  
+[01:08:37] Caller 4 (Mallory Cross):  
 I've been calling you for one hour and one half every few seconds to get through, and that's why I called. That's why I want you at least or somebody to have have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
 
 [01:08:59] Art Bell:  
 Yes. Yes, I have.
 
-[01:09:00] Caller 4:  
+[01:09:00] Caller 4 (Mallory Cross):  
 Have.
 
 [01:09:00] Art Bell:  
 Rabbit
 
-[01:09:00] Caller 4:  
+[01:09:00] Caller 4 (Mallory Cross):  
 Book in Spanish.
 
 [01:09:01] Art Bell:  
 Hey, ma'am. Ma'am.
 
-[01:09:03] Caller 4:  
+[01:09:03] Caller 4 (Mallory Cross):  
 Yeah.
 
 [01:09:03] Art Bell:  
@@ -1021,19 +1000,19 @@ You're going to have to communicate with me in another way. I'm the only one her
 [01:09:07] Unknown Speaker 10:  
 Okay.
 
-[01:09:07] Caller 4:  
+[01:09:07] Caller 4 (Mallory Cross):  
 Can you give me some other way to communicate with you?
 
 [01:09:11] Art Bell:  
 Yes. Call this number before the show tomorrow.
 
-[01:09:14] Caller 4:  
+[01:09:14] Caller 4 (Mallory Cross):  
 Yeah. What time does that mean? Five minutes before? Ten minutes?
 
 [01:09:18] Art Bell:  
 Yeah, five or ten minutes. Anywhere from a half hour on before the program.
 
-[01:09:22] Caller 4:  
+[01:09:22] Caller 4 (Mallory Cross):  
 Okay.
 
 [01:09:23] Art Bell:  
@@ -1130,75 +1109,72 @@ Oh, okay.
 Okay.
 
 [01:11:37] Caller 5:  
-Okay,
-
-[01:11:37] Unknown Speaker 11:  
-I sure do
+Okay, I sure do appreciate it.
 
 [01:11:37] Art Bell:  
-Appreciate it. Okay, take care. When you go to a bookstore, generally you've got to have something to go on. You can't say a book about this is something that happened in the Gulf War. You've got to have the author's name or the title of the book. First time caller line, you're on the air. Hi.
+Okay, take care. When you go to a bookstore, generally you've got to have something to go on. You can't say a book about this is something that happened in the Gulf War. You've got to have the author's name or the title of the book. First time caller line, you're on the air. Hi.
 
-[01:11:52] Caller 6:  
+[01:11:52] Caller 6 (Rick):  
 Art Bell. Yes. How's it going? My name's Rick in Arvada.
 
 [01:11:55] Art Bell:  
 Hello.
 
-[01:11:56] Caller 6:  
+[01:11:56] Caller 6 (Rick):  
 And I'm listening to you on KL.
 
 [01:11:58] Art Bell:  
 Yes, sir, in Denver.
 
-[01:11:59] Caller 6:  
+[01:11:59] Caller 6 (Rick):  
 Yeah, and I was wondering. I've been reading this book lately. It's called the Illuminatus Trilogy. And I was wondering if you had knew anything about the Illuminatus.
 
 [01:12:09] Art Bell:  
 Not allowed to say anything about
 
-[01:12:11] Caller 6:  
+[01:12:11] Caller 6 (Rick):  
 It. You're not allowed.
 
 [01:12:11] Art Bell:  
 No, as a 99th degree Mason, they they won't let me talk about the Illuminati.
 
-[01:12:17] Caller 6:  
+[01:12:17] Caller 6 (Rick):  
 So you're a 99th degree Mason.
 
 [01:12:20] Art Bell:  
 If you wish to believe that. What do you want to say about the Illuminati?
 
-[01:12:25] Caller 6:  
+[01:12:25] Caller 6 (Rick):  
 Well, I was just wondering if you had any insight onto what was going on because I've been reading that book for a while.
 
 [01:12:30] Art Bell:  
 Well, then you should have insight. What what did the book teach you?
 
-[01:12:33] Caller 6:  
+[01:12:33] Caller 6 (Rick):  
 The book is just teaching me a lot of weird stuff.
 
 [01:12:35] Art Bell:  
 Is it?
 
-[01:12:36] Caller 6:  
+[01:12:36] Caller 6 (Rick):  
 A lot of startling, you know, realities into it, and just wondering if you know what you thought about that whole situation, or if you believe that it's real or
 
 [01:12:46] Art Bell:  
 Not, not particularly.
 
-[01:12:48] Caller 6:  
+[01:12:48] Caller 6 (Rick):  
 Not particularly.
 
 [01:12:49] Art Bell:  
 To tell you the truth.
 
-[01:12:50] Caller 6:  
+[01:12:50] Caller 6 (Rick):  
 Well, yeah, you know, but I guess the book never got a chance to be classified as fiction or
 
 [01:12:58] Art Bell:  
 Not. How do you view it?
 
-[01:13:01] Caller 6:  
+[01:13:01] Caller 6 (Rick):  
 Well, I don't know. I think maybe that it's not real.
 
 [01:13:04] Art Bell:  
@@ -1222,11 +1198,8 @@ Yeah, well, I
 [01:13:32] Art Bell:  
 Mean, will there be an Associated Press story? Will Dan rather sit there and say, " Well, scientists today discovered an asteroid six to eight miles wide that is going to impact the Earth on Saturday." Oh. Think you think you'd hear about that?
 
-[01:13:46] Unknown Speaker 12:  
-I
-
-[01:13:47] Caller 7:  
-Believe so.
+[01:13:46] Caller 7:  
+I Believe so.
 
 [01:13:49] Art Bell:  
 I think more likely you would see the breaking news logo after you felt the ground shake, and you would hear CNN begin to report about what had just hit Earth. That's what I think is more likely.
@@ -1300,109 +1273,100 @@ What I'm trying to say is all these different theories that with the shafts and 
 [01:15:54] Art Bell:  
 Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued. open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
 
-[01:17:32] Caller 9:  
+[01:17:32] Caller 9 (Nathan Collins):  
 Yes, this is Nathan Collins from San Antonio with the mighty WAI.
 
 [01:17:36] Art Bell:  
 Hi there.
 
-[01:17:37] Caller 9:  
+[01:17:37] Caller 9 (Nathan Collins):  
 I have a couple of questions.
 
 [01:17:39] Art Bell:  
 Okay.
 
-[01:17:39] Caller 9:  
+[01:17:39] Caller 9 (Nathan Collins):  
 You mentioned about the tones the other day, and I had gotten off work late. I missed the the latter part of that conversation. What exactly were those tones that you were talking about?
 
 [01:17:48] Art Bell:  
 Well, they you didn't hear the show?
 
-[01:17:50] Caller 9:  
+[01:17:50] Caller 9 (Nathan Collins):  
 No, I I missed the.
 
 [01:17:52] Art Bell:  
 Okay, number one, you've got to turn your radio off, or we can't talk.
 
-[01:17:55] Caller 9:  
+[01:17:55] Caller 9 (Nathan Collins):  
 Okay.
 
 [01:17:56] Art Bell:  
 Can you do that?
 
-[01:17:57] Caller 9:  
+[01:17:57] Caller 9 (Nathan Collins):  
 Yes.
 
 [01:17:58] Art Bell:  
 I'll wait.
 
-[01:17:58] Caller 9:  
+[01:17:58] Caller 9 (Nathan Collins):  
 Okay, Jennifer in
 
 [01:18:00] Art Bell:  
 Jennifer, thank you.
 
-[01:18:01] Caller 9:  
+[01:18:01] Caller 9 (Nathan Collins):  
 Yeah, Jennifer, thank you.
 
 [01:18:04] Unknown Speaker 15:  
 Okay.
 
 [01:18:05] Art Bell:  
-There were some tones, an auto dialer that broke into the middle of a conversation after two and a half hours,
+There were some tones, an auto dialer that broke into the middle of a conversation after two and a half hours, and Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after two and a half hours of the line being open between Whitley Streber and myself.
 
-[01:18:11] Unknown Speaker 7:  
-And
-
-[01:18:12] Art Bell:  
-Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after two and a half hours of the line being open between Whitley Streber and myself.
-
-[01:18:35] Caller 9:  
+[01:18:35] Caller 9 (Nathan Collins):  
 Oh, I see.
 
 [01:18:37] Art Bell:  
 Okay, that's it.
 
-[01:18:38] Caller 9:  
+[01:18:38] Caller 9 (Nathan Collins):  
 Interesting. Okay. Well, in fact, there was a Whitley Streber symposium up in Austin that I was going to go to. I heard about that. Did you heard of it? Here, had you heard about that?
 
 [01:18:46] Art Bell:  
 No.
 
-[01:18:47] Caller 9:  
+[01:18:47] Caller 9 (Nathan Collins):  
 Okay, I missed that. I wanted to go see that. Supposedly, he was going to speak there. I'd been understanding that he was from San Antonio, and I wanted to hear him.
 
 [01:18:56] Art Bell:  
-He is, and I had him on the air for three hours the other night. You missed
+He is, and I had him on the air for three hours the other night. You missed it.
 
-[01:19:00] Unknown Speaker 16:  
-It.
-
-[01:19:00] Caller 9:  
+[01:19:00] Caller 9 (Nathan Collins):  
 I did. I did. I listen to your show all the time, and I love it.
 
 [01:19:03] Art Bell:  
 So you missed the show, and you missed the symposium.
 
-[01:19:06] Caller 9:  
+[01:19:06] Caller 9 (Nathan Collins):  
 I do have another question for you. Do you mind?
 
 [01:19:08] Art Bell:  
 No. Go ahead.
 
-[01:19:09] Caller 9:  
+[01:19:09] Caller 9 (Nathan Collins):  
 Okay. When we decide actually to send a probe to Mars and and explore it,
 
 [01:19:15] Art Bell:  
 Do
 
-[01:19:15] Caller 9:  
+[01:19:15] Caller 9 (Nathan Collins):  
 They have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the
 
 [01:19:22] Art Bell:  
 Sidonia, sir, Sidonia is the region. Oh,
 
-[01:19:25] Caller 9:  
+[01:19:25] Caller 9 (Nathan Collins):  
 Sidonia.
 
 [01:19:26] Art Bell:  
@@ -1411,43 +1375,43 @@ Yes, but my feeling is they will not go to Sidonia. They don't want to go to Cyd
 [01:20:17] Art Bell:  
 First time caller line, you're on the air. Hi.
 
-[01:20:19] Caller 10:  
+[01:20:19] Caller 10 (Steve):  
 Hi, Art. How are you?
 
 [01:20:20] Art Bell:  
 Fine.
 
-[01:20:20] Caller 10:  
+[01:20:20] Caller 10 (Steve):  
 Good. This is Steve from Santa Barbara.
 
 [01:20:23] Art Bell:  
 Hi there.
 
-[01:20:24] Caller 10:  
+[01:20:24] Caller 10 (Steve):  
 I had an idea. The gentleman you were talking to last night, he was talking about out of body experiences and how he could go anywhere.
 
 [01:20:31] Art Bell:  
 Yes.
 
-[01:20:32] Caller 10:  
+[01:20:32] Caller 10 (Steve):  
 And I thought, wouldn't it be great if he could like go to that chamber underneath the Sphinx and like report to you what he saw?
 
 [01:20:38] Art Bell:  
 That'd be great.
 
-[01:20:40] Caller 10:  
+[01:20:40] Caller 10 (Steve):  
 And I thought, you know, he said he was pretty accurate when he was doing that with.
 
 [01:20:42] Art Bell:  
 100\.
 
-[01:20:44] Caller 10:  
+[01:20:44] Caller 10 (Steve):  
 Yeah. And maybe would it be possible that you could arrange that with him?
 
 [01:20:48] Art Bell:  
 Well, I mean, you have suggested it. I'm sure he's listening, so maybe he'll do it.
 
-[01:20:52] Caller 10:  
+[01:20:52] Caller 10 (Steve):  
 That'd be great, because then we could find out more or less kind of a preview of what it would be.
 
 [01:20:57] Art Bell:  
@@ -1525,11 +1489,8 @@ Okay.
 [01:24:09] Art Bell:  
 All right.
 
-[01:24:09] Unknown Speaker 17:  
-All
-
 [01:24:09] Caller 11:  
-Right,
+All Right,
 
 [01:24:10] Art Bell:  
 Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.
@@ -1538,117 +1499,96 @@ Thank you. We're talking about the recollections, I believe accurate and honest,
 You're
 
 [01:27:37] Art Bell:  
-Good morning, everybody. I'm Art Bell, and it's good to be here. It is a Thursday morning, and the first hour of the program, we had Dr. Jesse Marcel Jr. on, interviewed him about his dad and what happened 50 years ago in Roswell and what he remembered. Sorry if you missed it. We're into open lines now, and anything you want to talk about is fair game. You know what's going on in Israel right now with the Palestinians, about 55 dead, and this is either going to resolve itself peacefully at some point with all the overtures, or it's not. And the answer may be not. It may be the beginning of a civil war in Israel, what amounts to a civil war. And I never really did think that this was going to work out with the Palestinians. Obviously, it is not working out at the moment. and I don't think in the long term it is, and I don't think in our lifetimes the Israelis are going to make any sort of peace with the Palestinians or the Syrians. But it's a horrible situation, and it continues. Now we were told about some place in Florida, a very interesting place last hour, and I frankly have not been familiar with it. Art the place in Florida is called the Coral Castle. That's from Linda in Fresno. Then I got this too. Art I saw a report on that gentleman in Florida several years ago. He said he discovered the secrets of the Great Pyramids and how they were built. He then proceeded to build a house for his deceased wife, who died years before, stating the secrets also revealed time travel. A door of that house or to that house weighs four tons. It is perfectly balanced and can be moved with a finger. Also, a two-ton perfectly balanced rocking chair. This man one day disappeared without a trace. Isn't
-
-[01:29:42] Unknown Speaker 7:  
-That
-
-[01:29:42] Art Bell:  
-Fascinating? Well, now this one has escaped me somehow. Or this, dear Art. The place in Florida is called the Coral Castle. Here's here it is again. I've been there. I'm trying to get through to you now. If you want, you can call me. Blah blah blah. This is Stu in Fort Lauderdale. Oh, and in Florida. Well, maybe I'll call him. I've got his number here. Think I ought to call Stu and find out what he knows about this place and about this story. It's kind of interesting. Could he have discovered? Do you suppose the secrets the ancient Egyptians had, and how in the world could he have done what he has done? Maybe I'll pick up the phone and call him.
+Good morning, everybody. I'm Art Bell, and it's good to be here. It is a Thursday morning, and the first hour of the program, we had Dr. Jesse Marcel Jr. on, interviewed him about his dad and what happened 50 years ago in Roswell and what he remembered. Sorry if you missed it. We're into open lines now, and anything you want to talk about is fair game. You know what's going on in Israel right now with the Palestinians, about 55 dead, and this is either going to resolve itself peacefully at some point with all the overtures, or it's not. And the answer may be not. It may be the beginning of a civil war in Israel, what amounts to a civil war. And I never really did think that this was going to work out with the Palestinians. Obviously, it is not working out at the moment. and I don't think in the long term it is, and I don't think in our lifetimes the Israelis are going to make any sort of peace with the Palestinians or the Syrians. But it's a horrible situation, and it continues. Now we were told about some place in Florida, a very interesting place last hour, and I frankly have not been familiar with it. Art the place in Florida is called the Coral Castle. That's from Linda in Fresno. Then I got this too. Art I saw a report on that gentleman in Florida several years ago. He said he discovered the secrets of the Great Pyramids and how they were built. He then proceeded to build a house for his deceased wife, who died years before, stating the secrets also revealed time travel. A door of that house or to that house weighs four tons. It is perfectly balanced and can be moved with a finger. Also, a two-ton perfectly balanced rocking chair. This man one day disappeared without a trace. Isn't That Fascinating? Well, now this one has escaped me somehow. Or this, dear Art. The place in Florida is called the Coral Castle. Here's here it is again. I've been there. I'm trying to get through to you now. If you want, you can call me. Blah blah blah. This is Stu in Fort Lauderdale. Oh, and in Florida. Well, maybe I'll call him. I've got his number here. Think I ought to call Stu and find out what he knows about this place and about this story. It's kind of interesting. Could he have discovered? Do you suppose the secrets the ancient Egyptians had, and how in the world could he have done what he has done? Maybe I'll pick up the phone and call him.
 
 [01:30:58] Art Bell:  
 All right, because I'm willing to do nearly anything, any time. We have Stu down in Florida, and he knows about this place called Coral Castle. Stu, welcome to the program. Wait a minute, there you are, Stu. Are you there?
 
-[01:31:14] Unknown Speaker 18:  
+[01:31:14] Stu:  
 I'm here.
 
 [01:31:15] Art Bell:  
 Okay, what do you know about this place?
 
-[01:31:17] Unknown Speaker 18:  
+[01:31:17] Stu:  
 Okay, pretty much. The other fact you read was, is it a very slight man from Latvia, where he came from? He was like about maybe five foot two, weighed about one hundred and five pounds, and he built this house for his supposedly sweetheart, and the whole thing is carved out of solid slabs of coral.
 
 [01:31:35] Art Bell:  
 Coral.
 
-[01:31:35] Unknown Speaker 18:  
-And there's a two-story structure there, which is built out of solid slabs of coral. And there's a fence around the property, which are made of the walls of the fence are made of slabs of coral. And if you go outside the perimeter, you can see where the slabs of coral were lifted up out of the ground, like they were laid back down. They would fill the hole completely, but it's unimaginable how it was hewn out of a solid chunk of coral. And in this fence wall, there is a, I guess, a piece of coral maybe about four feet wide by about six or eight feet high
-
-[01:32:08] Unknown Speaker 19:  
-With
-
-[01:32:08] Unknown Speaker 18:  
-A spindle going through it. And it's so perfectly balanced that you could just push it with your finger, and it'll spin around like revolving, a revolving door. There's all sorts of astrological shapes carved out of coral, mounted on the walls.
+[01:31:35] Stu:  
+And there's a two-story structure there, which is built out of solid slabs of coral. And there's a fence around the property, which are made of the walls of the fence are made of slabs of coral. And if you go outside the perimeter, you can see where the slabs of coral were lifted up out of the ground, like they were laid back down. They would fill the hole completely, but it's unimaginable how it was hewn out of a solid chunk of coral. And in this fence wall, there is a, I guess, a piece of coral maybe about four feet wide by about six or eight feet high With A spindle going through it. And it's so perfectly balanced that you could just push it with your finger, and it'll spin around like revolving, a revolving door. There's all sorts of astrological shapes carved out of coral, mounted on the walls.
 
 [01:32:22] Art Bell:  
 And this thing, these stones weigh tons.
 
-[01:32:25] Unknown Speaker 18:  
+[01:32:25] Stu:  
 Tons, tons, and there's primitive blocks and tackle there. Supposedly, he did it all by himself with primitive blocks and tackle, and they say he is he has known the secrets of how the pyramids were built.
 
 [01:32:36] Art Bell:  
-Well, is that a myth or is is there some documentation? No, there's
+Well, is that a myth or is is there some documentation?
 
-[01:32:40] Unknown Speaker 18:  
-Absolutely no documentation.
+[01:32:40] Stu:  
+No, there's absolutely no documentation.
 
 [01:32:41] Art Bell:  
 No documentation. So there's probably a lot of myth that has grown up about this. But still, how could he have done that?
 
-[01:32:49] Unknown Speaker 18:  
+[01:32:49] Stu:  
 Nobody knows. It's like nobody knows how we built the pyramid. Nobody knows how this.
 
 [01:32:53] Art Bell:  
 Well, if he really had the secret of how to do that, and or time travel, and or levitation, and he's now dead.
 
-[01:33:02] Unknown Speaker 18:  
+[01:33:02] Stu:  
 Supposedly, yes.
 
 [01:33:03] Art Bell:  
 Supposedly dead or disappeared.
 
-[01:33:05] Unknown Speaker 18:  
+[01:33:05] Stu:  
 Yeah, I think he's passed
 
 [01:33:06] Art Bell:  
 On.
 
 [01:33:08] Unknown Speaker 20:  
-Passed
-
-[01:33:08] Unknown Speaker 18:  
-On.
-
-[01:33:09] Unknown Speaker 21:  
-But
-
-[01:33:09] Unknown Speaker 18:  
-It's the tourist attraction down in South Miami in the Homestead area.
+Passed On. But It's the tourist attraction down in South Miami in the Homestead area.
 
 [01:33:12] Art Bell:  
 Pretty selfish to, you know, leave the world with such incredible secrets.
 
-[01:33:17] Unknown Speaker 18:  
+[01:33:17] Stu:  
 Yeah, I would imagine so. And
 
 [01:33:19] Art Bell:  
 It's
 
-[01:33:19] Unknown Speaker 18:  
+[01:33:19] Stu:  
 The tourist attraction. I have some pictures of it that I've taken. If you like, I'll send them to you.
 
 [01:33:22] Art Bell:  
 I would love it.
 
-[01:33:24] Unknown Speaker 18:  
+[01:33:24] Stu:  
 And I'll try to get some information from them and send it on to you. Also, if you like their phone number, they're in the phone book.
 
 [01:33:29] Art Bell:  
 Well, it wouldn't do me any good this time of the day. But photographs would be wonderful.
 
-[01:33:34] Unknown Speaker 18:  
+[01:33:34] Stu:  
 Yeah, it's amazing. You look at it. You just wonder how somebody could have done this all by themselves, even with some heavy equipment.
 
 [01:33:40] Art Bell:  
 Well, I'll tell you what. If you send them, I'll put them up on the internet.
 
-[01:33:43] Unknown Speaker 18:  
+[01:33:43] Stu:  
 I will get them out to you.
 
 [01:33:44] Art Bell:  
 All right, my friend. Thank you. Take care, Stu. That's Stu in Fort Lauderdale, Florida. So it's real. But it's hard for me to believe that somebody would have secrets of that magnitude, and keep it to themselves, and take it to their grave. Block and tackle? I don't think so. Four-ton stones, one man? I don't think so. Wildcard line, you're on the air. Good morning.
 
-[01:34:14] Caller 12:  
+[01:34:14] Caller 12 (Eddie):  
 Hi, Art.
 
 [01:34:14] Art Bell:  
@@ -1657,61 +1597,55 @@ Hello.
 [01:34:15] Unknown Speaker 22:  
 Hi.
 
-[01:34:16] Caller 12:  
+[01:34:16] Caller 12 (Eddie):  
 My name's Eddie, and I'm calling from Omaha, Nebraska.
 
 [01:34:18] Art Bell:  
 Yes, Eddie.
 
-[01:34:19] Caller 12:  
+[01:34:19] Caller 12 (Eddie):  
 I was just listening earlier this week. Somebody by the name of Al that was on your show.
 
 [01:34:27] Art Bell:  
 Yes.
 
-[01:34:27] Caller 12:  
+[01:34:27] Caller 12 (Eddie):  
 And he was talking about sleep sleep paralysis.
 
 [01:34:30] Art Bell:  
 That was last night.
 
-[01:34:31] Caller 12:  
+[01:34:31] Caller 12 (Eddie):  
 Yeah, and that was last night. He was very unconvincing. I've had the episode, and his his what he said wasn't very convincing to I think a lot of your viewers probably too.
 
 [01:34:47] Art Bell:  
 Well, I don't have viewers, Eddie. I have listeners. This is radio.
 
-[01:34:50] Caller 12:  
-Yes, I mean listeners. I'm sorry, and I was just wondering if it was possible that there is another scenario in the sleep paralysis itself, and that there's different kinds of sleep paralysis for different reasons, such as possibly UFOs and stuff
-
-[01:35:08] Unknown Speaker 23:  
-Like that.
-
-[01:35:08] Caller 12:  
-Well, maybe having something to do with it, and in some respects, and maybe and not in others.
+[01:34:50] Caller 12 (Eddie):  
+Yes, I mean listeners. I'm sorry, and I was just wondering if it was possible that there is another scenario in the sleep paralysis itself, and that there's different kinds of sleep paralysis for different reasons, such as possibly UFOs and stuff Like that. Well, maybe having something to do with it, and in some respects, and maybe and not in others.
 
 [01:35:16] Art Bell:  
 Well, that's not very convincing, Eddie.
 
-[01:35:18] Caller 12:  
+[01:35:18] Caller 12 (Eddie):  
 Yes.
 
 [01:35:18] Art Bell:  
 I mean, if you have proof, then on the other hand. Yes,
 
-[01:35:21] Caller 12:  
+[01:35:21] Caller 12 (Eddie):  
 That's what I was wondering if you could maybe commit to answering some questions in the future like that.
 
 [01:35:27] Art Bell:  
 How could I? How could I answer that?
 
-[01:35:29] Caller 12:  
+[01:35:29] Caller 12 (Eddie):  
 Well, there's a
 
 [01:35:29] Art Bell:  
 Lot of questions that Eddie, Eddie, Eddie, Eddie, slow up, sorry. You said he was not very convincing. I rather thought he was. So did everyone?
 
-[01:35:36] Caller 12:  
+[01:35:36] Caller 12 (Eddie):  
 Yes, he was convincing.
 
 [01:35:37] Unknown Speaker 24:  
@@ -1720,49 +1654,49 @@ No,
 [01:35:37] Art Bell:  
 No, Eddie, Eddie, Eddie's. Please let me finish. I'm sorry. he was to me convincing, and to many of my listeners, because I got a million different paxes. But having said what you said, it seems to me you're offering up a significantly more implausible explanation without any proof.
 
-[01:35:59] Caller 12:  
+[01:35:59] Caller 12 (Eddie):  
 Yes, might be true.
 
 [01:36:02] Art Bell:  
 All right. Well, thank you, Eddie.
 
-[01:36:04] Caller 12:  
+[01:36:04] Caller 12 (Eddie):  
 Thank you.
 
 [01:36:04] Art Bell:  
 Take care. In other words, you're not buying into his explanation of the power of the mind, which seems rather plausible. And to me, you're jumping to a rather implausible explanation, particularly for such a widespread phenomenon, and attributing it to a UFOs. UFOs? Really? East of the Rockies, you're on the air. Hello.
 
-[01:36:33] Caller 13:  
+[01:36:33] Caller 13 (Tim):  
 Art.
 
 [01:36:33] Art Bell:  
 Yes.
 
-[01:36:34] Caller 13:  
+[01:36:34] Caller 13 (Tim):  
 Hi, this is Tim from Omaha.
 
 [01:36:35] Art Bell:  
 Hi, Tim.
 
-[01:36:36] Caller 13:  
+[01:36:36] Caller 13 (Tim):  
 Two Omaha calls in a row.
 
 [01:36:38] Art Bell:  
 True.
 
-[01:36:39] Caller 13:  
+[01:36:39] Caller 13 (Tim):  
 How are you doing?
 
 [01:36:40] Art Bell:  
 I'm doing.
 
-[01:36:41] Caller 13:  
+[01:36:41] Caller 13 (Tim):  
 I have a question for you.
 
 [01:36:42] Unknown Speaker 25:  
 Okay.
 
-[01:36:42] Caller 13:  
+[01:36:42] Caller 13 (Tim):  
 If you're if you're driving along and somebody tails you in the car. What do you usually do if if they want to get out, want you to get out of your car and start a fight?
 
 [01:36:53] Art Bell:  
@@ -1771,115 +1705,106 @@ If I'm in a car and somebody is tailgating me, is that what you're asking?
 [01:36:56] Unknown Speaker 26:  
 Right,
 
-[01:36:56] Caller 13:  
+[01:36:56] Caller 13 (Tim):  
 And you pull into a restaurant
 
 [01:36:58] Art Bell:  
 And
 
-[01:36:59] Caller 13:  
-Yes, and you're in the parking lot of the restaurant and they pull in behind you and want you to get out of your car. What would you do? Strange question,
-
-[01:37:07] Unknown Speaker 27:  
-Isn't
+[01:36:59] Caller 13 (Tim):  
+Yes, and you're in the parking lot of the restaurant and they pull in behind you and want you to get out of your car. What would you do? Strange question, isn't it?
 
 [01:37:07] Art Bell:  
-It? It is a strange question. I
+It is a strange question. I
 
-[01:37:10] Caller 13:  
+[01:37:10] Caller 13 (Tim):  
 Know that you're probably you're probably packing.
 
 [01:37:13] Unknown Speaker 28:  
 No.
 
-[01:37:15] Caller 13:  
+[01:37:15] Caller 13 (Tim):  
 So I don't know. I.
 
 [01:37:16] Art Bell:  
 Well, are you are you asking whether I would shoot somebody over over a tailgate? No.
 
-[01:37:21] Caller 13:  
+[01:37:21] Caller 13 (Tim):  
 No, no, no. I'm talking. Would you just drive away and and what would you do if he followed you? For for an amount.
 
 [01:37:28] Art Bell:  
 You know, I mean, if somebody look, if somebody came after me, I'm probably going to protect myself. Does that answer your question? Sure. That's all. I I doubt that I would provoke a fight, but I doubt that I would walk away from one either. I mean, if somebody takes a swing at me, I'm going to swing back and have.
 
-[01:37:55] Caller 13:  
+[01:37:55] Caller 13 (Tim):  
 I have I have one more question for you.
 
 [01:37:57] Art Bell:  
 Sure.
 
-[01:37:57] Caller 13:  
+[01:37:57] Caller 13 (Tim):  
 It you know, Mr. I think in in Russia it's Mr. Levitt, I think it is.
 
 [01:38:02] Art Bell:  
 Levitt.
 
-[01:38:03] Caller 13:  
+[01:38:03] Caller 13 (Tim):  
 Levitt, yeah. he I guess he's the one who's going to take over when Boris Yeltsin goes under the blade. I guess.
 
 [01:38:09] Art Bell:  
-Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital,
-
-[01:38:14] Unknown Speaker 7:  
-And
-
-[01:38:15] Art Bell:  
-Mr. Levitt will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
+Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital, and Mr. Levitt will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
 
 [01:38:29] Unknown Speaker 29:  
 Is
 
-[01:38:30] Caller 13:  
+[01:38:30] Caller 13 (Tim):  
 It true that one of Mr. Levitt's icons is Francisco Franco?
 
 [01:38:34] Art Bell:  
 Well, I don't know that. I don't know
 
-[01:38:36] Caller 13:  
+[01:38:36] Caller 13 (Tim):  
 That. I think I read that in the paper somewhere.
 
 [01:38:38] Art Bell:  
 He's an interesting character, and what I have heard of Levitt is not necessarily all bad. He is a very traditional Russian, and said to be fairly honest and not typical of a lot of Russians.
 
-[01:38:54] Caller 13:  
+[01:38:54] Caller 13 (Tim):  
 I know you're coming up on a break here. I just have one quick, one more thing to add. That on the the other night I was watching the Tonight Show. I think it was either Tonight Show or Conan O'Brien, and they had Dan Aykroyd on, and he was talking about the Chupacabra.
 
 [01:39:07] Art Bell:  
 Really?
 
-[01:39:07] Caller 13:  
+[01:39:07] Caller 13 (Tim):  
 He was. I guess Dan Aykroyd has a show coming up about sort sort of like what you do.
 
 [01:39:13] Art Bell:  
 He does.
 
-[01:39:13] Caller 13:  
+[01:39:13] Caller 13 (Tim):  
 He does.
 
 [01:39:14] Art Bell:  
 It wouldn't seem like the
 
-[01:39:15] Caller 13:  
+[01:39:15] Caller 13 (Tim):  
 Paranormal.
 
 [01:39:16] Art Bell:  
 Wouldn't seem like Dan Aykroyd's kind of thing. I thought he was a comedian.
 
-[01:39:19] Caller 13:  
+[01:39:19] Caller 13 (Tim):  
 Well, he was a Ghostbuster.
 
 [01:39:21] Art Bell:  
 Well. All right.
 
-[01:39:24] Caller 13:  
+[01:39:24] Caller 13 (Tim):  
 Have
 
 [01:39:24] Art Bell:  
 A
 
-[01:39:25] Caller 13:  
+[01:39:25] Caller 13 (Tim):  
 Good
 
 [01:39:25] Art Bell:  
@@ -1919,13 +1844,7 @@ Right
 And he he he somehow got this stuff to. I mean, some people said that he actually had this stuff levitating. I mean, it was it was some amazing stuff.
 
 [01:40:28] Art Bell:  
-Well, maybe he built the blocks in place. Anybody consider that? That's been suggested about the pyramids as well. If you could not carry or move the blocks, and nobody today can figure out how they did
-
-[01:40:42] Unknown Speaker 30:  
-That,
-
-[01:40:42] Art Bell:  
-Maybe they built them literally poured them in place.
+Well, maybe he built the blocks in place. Anybody consider that? That's been suggested about the pyramids as well. If you could not carry or move the blocks, and nobody today can figure out how they did That, Maybe they built them literally poured them in place.
 
 [01:40:47] Caller 14:  
 Yeah, it could be
@@ -1945,193 +1864,181 @@ I know, I wouldn't either. I mean, he's scum, and he, he, he'll, he'll be, he'll
 [01:41:33] Art Bell:  
 Soon. That's right. I believe that too. Thank you. Yeah, I. That affected me. Watching that encounter in the courtroom and listening to that bastard absolutely affected me, and it began a process of my thinking about killing. It's a pretty terrible thing to think about, isn't it? But I, I guarantee you, I guarantee you. Had I been that man, I could have I could have killed him, without a second thought, and I would have tried. And if somebody messed with somebody in my family and killed them or attempted to harm them, I would have no compunction. I guarantee you, I would take them out and deal with the consequences later. Thought about that? Have you ever? It's not a particularly pleasant thing to think about, but something like that causes you to do it. And I think most reasonable people, a well balanced, reasonable people under those circumstances, are absolutely capable of murder. Whatever you want to call it, I suppose the DA would call it murder and charge you. So be it. I think the average, well-balanced person is absolutely capable of it. How about you? First-time caller line, you're on the air. Hello.
 
-[01:42:54] Caller 15:  
+[01:42:54] Caller 15 (Jonathan):  
 Yes, Mr. Bell.
 
 [01:42:55] Art Bell:  
 Hello.
 
-[01:42:56] Caller 15:  
+[01:42:56] Caller 15 (Jonathan):  
 Hi, this is Jonathan in Seattle, Washington.
 
 [01:42:59] Art Bell:  
 Yes, sir.
 
-[01:43:00] Caller 15:  
+[01:43:00] Caller 15 (Jonathan):  
 Yes, I just wanted to say thank you very, very much for informing your listeners last night about the space shuttle reentry. I was lucky enough to be on my way home from work when I heard you announce this, and I got home to West Seattle.
 
 [01:43:21] Art Bell:  
 Well, now I read a fax, and we were an hour. The person who sent the fax was wrong by an hour.
 
-[01:43:26] Caller 15:  
+[01:43:26] Caller 15 (Jonathan):  
 Right, right. But luckily, my drive is about an hour long.
 
 [01:43:31] Art Bell:  
 I
 
-[01:43:32] Caller 15:  
+[01:43:32] Caller 15 (Jonathan):  
 Got home, turned on the news, about 15 minutes prior to it skating the atmosphere, and it was unbelievably spectacular.
 
 [01:43:44] Art Bell:  
 Well, I, of course, went outside. I determined to. I was watching CNN after the program, and I found out it was an hour off, and it was due to land at five thirteen. So I figured somewhere around five o'clock or 15 minutes before it would touch down, or 20 minutes, I would see it here. But we didn't see it here. I knew it was going to be seen in Seattle. What did you see, and where was it? Where did it come across the sky?
 
-[01:44:10] Caller 15:  
+[01:44:10] Caller 15 (Jonathan):  
 It was exactly coming out of the, it would be the west northwest area,
 
 [01:44:19] Art Bell:  
 Right?
 
-[01:44:20] Caller 15:  
+[01:44:20] Caller 15 (Jonathan):  
 You know, over the Pacific.
 
 [01:44:21] Unknown Speaker 31:  
 Okay.
 
-[01:44:22] Caller 15:  
+[01:44:22] Caller 15 (Jonathan):  
 And I was lucky enough to be standing there when I was just struck, just dumbfounded, because I literally was looking in the right direction at the right time, and it just started to spark slowly and then burn solidly, just at the horizon line, just above the horizon.
 
 [01:44:47] Unknown Speaker 32:  
 Mm-hmm.
 
-[01:44:47] Caller 15:  
+[01:44:47] Caller 15 (Jonathan):  
 And it followed almost a straight line across the the the horizon.
 
 [01:44:53] Art Bell:  
 Well, in that case, I would imagine the people up further north, in in Canada, right? And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
 
-[01:45:05] Caller 15:  
+[01:45:05] Caller 15 (Jonathan):  
 Right, it was it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
 
 [01:45:19] Art Bell:  
 Well, I got to see it once, and it was incredible. I it began in the on the western horizon, about oh 20 degrees above the horizon, as kind of an orange blur.
 
-[01:45:31] Caller 15:  
+[01:45:31] Caller 15 (Jonathan):  
 Right.
 
 [01:45:32] Art Bell:  
 And suddenly that orange blur turned into an orange streak, and it just went flying right across the horizon. Absolutely awesome.
 
-[01:45:40] Caller 15:  
+[01:45:40] Caller 15 (Jonathan):  
 Exactly, just fabulous.
 
 [01:45:43] Art Bell:  
 Yep. Did you hear a boom?
 
-[01:45:44] Caller 15:  
+[01:45:44] Caller 15 (Jonathan):  
 No, could not hear any sound. I think it was probably too far north. By the CNN indicator, it was right on the border of Washington and Canada.
 
 [01:45:55] Art Bell:  
 Really?
 
-[01:45:56] Caller 15:  
+[01:45:56] Caller 15 (Jonathan):  
 Yeah.
 
 [01:45:56] Art Bell:  
 All right. Well, let's see what some Canadians were able to observe. Thank you. All right. Let's let's open the line. Thank you very much for Canada. Let me see. Would everybody else on the west of the Rockies line hold up for a moment during this break? I want to hear from Canada. Did anybody in Canada, maybe up in Alberta, that that would have been about seems like ground zero for an overhead pass? Anybody up there happen to catch the reentry? When you do, and when it is close, it is absolutely awesome, and of course, it depends on the final orbit. That is to say, who's going to see it? Sometimes it comes across literally right across Central California. Really, really cool. So, if you're in Canada and you saw it, call me at 1-800-825. Whoops, correction: 1-800-618-8255. Canada, 1-800-618-8255, or Alaska. Now, the Alaskans may also have been treated to quite a show. I'm glad that some of you realized the person who sent me the facts was off by about an hour, but I'm sure you went to CNN, and so many of you must have seen it. right, we'll pause here at the bottom of the hour. This is open line, unscreened live talk radio. Even I have no idea what is coming next, and I like it like that. So if you want to be the next one coming, get on the phone now.
 
-[01:48:37] Unknown Speaker 7:  
-Gold. Her lips, sweet surprise. Her hands are never cold.
-
 [01:49:12] Art Bell:  
 All right, I talked to people in Fairbanks and Anchorage during the break, and they had nothing but clouds, so they didn't see it. But it looks like as you move east a little bit,Somebody up in Alberta got a good look, and here he is. Hi there.
 
-[01:49:33] Unknown Speaker 33:  
+[01:49:33] Caller from Alberta:  
 Hi, how you doing, Art?
 
 [01:49:35] Art Bell:  
 So you're up in Alberta, eh?
 
-[01:49:36] Unknown Speaker 33:  
+[01:49:36] Caller from Alberta:  
 Yes, sir.
 
 [01:49:37] Art Bell:  
 All right. Did you did you go out and take a look?
 
-[01:49:40] Unknown Speaker 33:  
+[01:49:40] Caller from Alberta:  
 I did. I'm not into the astrological things, but after talking to you, I just had to see it.
 
 [01:49:45] Art Bell:  
 And
 
-[01:49:46] Unknown Speaker 33:  
+[01:49:46] Caller from Alberta:  
 I had to see it.
 
 [01:49:46] Art Bell:  
 So you wandered out, and what did you see? What where did it cross the sky?
 
-[01:49:53] Unknown Speaker 33:  
+[01:49:53] Caller from Alberta:  
 It crossed right over the horizon, going going eastward, kind of southeast. Bright red, orange streak.
 
 [01:50:00] Art Bell:  
 Wow.
 
-[01:50:01] Unknown Speaker 33:  
+[01:50:01] Caller from Alberta:  
 It was cool.
 
 [01:50:02] Art Bell:  
 So it came. You'd say the horizon. It went directly overhead.
 
-[01:50:05] Unknown Speaker 33:  
+[01:50:05] Caller from Alberta:  
 Well, a little bit south of me.
 
 [01:50:07] Art Bell:  
 A little bit south, but well,
 
-[01:50:08] Unknown Speaker 33:  
+[01:50:08] Caller from Alberta:  
 That's what it looked like to me.
 
-[01:50:09] Art Bell:  
-I mean, around in
-
-[01:50:10] Unknown Speaker 34:  
-The
-
-[01:50:10] Unknown Speaker 33:  
-Building.
+[01:50:09] Caller from Alberta:  
+I mean, around in the building.
 
 [01:50:11] Art Bell:  
 You probably had the premier view then.
 
-[01:50:14] Unknown Speaker 33:  
+[01:50:14] Caller from Alberta:  
 Probably looked good to me.
 
 [01:50:16] Art Bell:  
 Yeah, it really is neat to see that shuttle come back.
 
-[01:50:19] Unknown Speaker 33:  
+[01:50:19] Caller from Alberta:  
 I work graveyard shifts at an alarm company, also.
 
 [01:50:22] Art Bell:  
 Oh, you do.
 
-[01:50:22] Unknown Speaker 33:  
+[01:50:22] Caller from Alberta:  
 Yeah.
 
 [01:50:23] Art Bell:  
 Uh huh.
 
-[01:50:24] Unknown Speaker 33:  
+[01:50:24] Caller from Alberta:  
 And that beeping sound you wanted to want to know if it was an alarm.
 
 [01:50:27] Art Bell:  
 Yes.
 
-[01:50:28] Unknown Speaker 33:  
+[01:50:28] Caller from Alberta:  
 Can you play it back and I'll check and see if it sounds like anything we use?
 
 [01:50:33] Art Bell:  
-I'd have to go hunt up the number again. I did that the other day. You didn't hear it when
+I'd have to go hunt up the number again. I did that the other day. You didn't hear it when I—
 
-[01:50:37] Unknown Speaker 35:  
-I. I
-
-[01:50:37] Unknown Speaker 33:  
-Heard it, but I just wanted to see if it sounded anything like ours.
+[01:50:37] Caller from Alberta:  
+I heard it, but I just wanted to see if it sounded anything like ours.
 
 [01:50:42] Art Bell:  
 Well, I hate to do it again. maybe I will, though. I'll see if I can hunt up the number. All right.
 
-[01:50:49] Unknown Speaker 33:  
+[01:50:49] Caller from Alberta:  
 If it sounds like a bunch of really quick beeps with a pause between them, that's what alarms sound like.
 
 [01:50:54] Art Bell:  
@@ -2183,22 +2090,13 @@ KQMS, Southern California.
 Well, hello there.
 
 [01:54:08] Caller 17:  
-So if I go on vacation with you, do I get to follow you and moan
-
-[01:54:11] Unknown Speaker 36:  
-Around?
+So if I go on vacation with you, do I get to follow you and moan Around?
 
 [01:54:13] Art Bell:  
 Well, sure.
 
-[01:54:13] Unknown Speaker 37:  
-I really
-
 [01:54:13] Caller 17:  
-Want to know because if I don't,
-
-[01:54:14] Unknown Speaker 38:  
-I'm not going.
+I really Want to know because if I don't, I'm not going.
 
 [01:54:15] Art Bell:  
 Well, are you going?
@@ -2210,10 +2108,7 @@ If I don't get to follow you guys around and party with you guys, then I'm not g
 I see. Well, we are there to meet with people, so yes. Because
 
 [01:54:25] Caller 17:  
-I want to
-
-[01:54:27] Unknown Speaker 39:  
-Watch you eat.
+I want to Watch you eat.
 
 [01:54:27] Art Bell:  
 You want to watch me eat?
@@ -2273,13 +2168,10 @@ What?
 It's like half the metaphysical type thing and half scientific. You know what I mean?
 
 [01:55:19] Art Bell:  
-Well, it's a metaphysical discipline, with I guess a metaphysical experience with a scientific discipline applied to it, and yeah, I
+Well, it's a metaphysical discipline, with I guess a metaphysical experience with a scientific discipline applied to it, and yeah,
 
-[01:55:31] Unknown Speaker 41:  
-Thought that
-
-[01:55:31] Caller 17:  
-Made it really attractive to me. Yeah, because you know, I I think people go really overboard on that new age thing sometimes.
+[01:55:30] Caller 17:  
+I thought that made it really attractive to me. Yeah, because you know, I I think people go really overboard on that new age thing sometimes.
 
 [01:55:38] Caller 17:  
 You're kind of out there.
@@ -2320,11 +2212,11 @@ Yes.
 [01:56:36] Caller 17:  
 And they really cover like all aspects of whatever habit that you're trying to to conquer.
 
-[01:56:42] Unknown Speaker 42:  
-Mm-hmm. It's
+[01:56:42] Art Bell:  
+Mm-hmm.
 
 [01:56:42] Caller 17:  
-Very very interesting, and I think I'm gonna send you catalog.
+It's very very interesting, and I think I'm gonna send you catalog.
 
 [01:56:45] Art Bell:  
 All right, dear. I'll look forward to it. Thank you.
@@ -2335,104 +2227,95 @@ Bye.
 [01:56:47] Art Bell:  
 I firmly believe, and that's why you see me into these topics, and that's why you see me treat them seriously. Because I firmly believe that we are more than just our shell, our bodies, our minds are capable of things that we have not yet begun to dream about. There are things out there. I'm going to begin to sound like Neil Armstrong, but there really are things out there that we have not begun to explore yet. And I think more and more people these days are waking up to that fact. And so you you hear me do a lot of that sort of thing. My wife is in her second day of a pretty serious asthma attack, and so that's taken a lot out of me in the last day or so. She has asthma. The poor gal has had it since she was a child, and it's a pretty serious attack. not as serious yet as the last one, but very serious, disabling. I mean, to the point where you can only sit and concentrate on trying to breathe. East of the Rockies, you're on the air. Hello,
 
-[01:58:00] Caller 18:  
+[01:58:00] Caller 18 (Scott):  
 Morning, Art. How you doing?
 
 [01:58:01] Art Bell:  
 Okay.
 
-[01:58:02] Caller 18:  
+[01:58:02] Caller 18 (Scott):  
 A couple of quick things. I was talking to talk about the guy in Homestead, near Homestead, about the coral.
 
 [01:58:08] Art Bell:  
 Yes.
 
-[01:58:09] Caller 18:  
+[01:58:09] Caller 18 (Scott):  
 Yeah, he was featured on Unsolved Mysteries. I'm not sure was one of those reruns.
 
 [01:58:14] Art Bell:  
 Right.
 
-[01:58:15] Caller 18:  
+[01:58:15] Caller 18 (Scott):  
 And what they were talking about, he would be working, and people would come up and see him lifting things with his fingertips, and he'd stop whatever he was doing and talk to him and answer all the questions, and stand there and wait for him to leave. And when he when they left, he'd go right back to doing his work. And
 
 [01:58:33] Art Bell:  
 Well, why would a man with an incredible secret like that take it to his grave?
 
-[01:58:38] Caller 18:  
-I don't know. It was one of the strange things about him too. They said he was never he would never ask anything direct, any answering direct questions about how he did things, but just would tell that he had the secret to how to build the pyramids, and maybe just didn't want the secret to get out. It was too something that was too powerful for anybody else
-
-[01:58:56] Unknown Speaker 43:  
-To understand.
+[01:58:38] Caller 18 (Scott):  
+I don't know. It was one of the strange things about him too. They said he was never he would never ask anything direct, any answering direct questions about how he did things, but just would tell that he had the secret to how to build the pyramids, and maybe just didn't want the secret to get out. It was too something that was too powerful for anybody else to understand.
 
 [01:59:00] Art Bell:  
 Oh, that's really intriguing, isn't
 
-[01:59:03] Caller 18:  
+[01:59:03] Caller 18 (Scott):  
 It? Yeah, yeah, it's something. And about Dan Aykroyd, I want to say he was about him. He's real serious about the UFOs and different things like that. When he made that interview with him, when he was making my, guess my stepmother is an alien, and he was talking about he'd like to get interest in his interest in UFOs and different things like that. So I think he would take it pretty seriously.
 
 [01:59:24] Art Bell:  
 Well, I would hope so. You know, if he's going to do something on it, I would hope he would take it a serious approach to it. Otherwise, he ought not do it.
 
-[01:59:32] Caller 18:  
+[01:59:32] Caller 18 (Scott):  
 Oh, this is Scott, by the way, from Tennessee. WTN.
 
 [01:59:35] Art Bell:  
 All right, Scott.
 
-[01:59:35] Caller 18:  
-All right, thanks
-
-[01:59:36] Unknown Speaker 44:  
-A
+[01:59:35] Caller 18 (Scott):  
+All right, thanks a lot.
 
 [01:59:36] Art Bell:  
-Lot. Thank you.
+Thank you.
 
-[01:59:36] Caller 18:  
+[01:59:36] Caller 18 (Scott):  
 Enjoy your show.
 
 [01:59:37] Art Bell:  
 Take care. There is an awakening going on across America to two things that people used to laugh at or scoff at, and they're not laughing anymore, and they're not scoffing, and they're beginning to pay attention. And I'm frankly glad to see it. I began looking at this sort of thing many years ago in talk radio, and I did. I would do a number of shows. I would simply deviate every now and then because I got sick of talking about nothing but the news or politics, more specifically. And so I've done interviews in all of these areas, and we've had discussions for years about these kinds of things. And now all of a sudden, I see the rest of the country beginning to come around, and it's a kind of a an awakening, and it's a positive thing. I believe it. It's a very positive thing. There are still many who sit on the sidelines and chuckle away. Well, let them do so. There is more to life than that which is apparent from a material point of view. Wildcard line, you're on the air. Hello,
 
-[02:00:46] Caller 19:  
+[02:00:46] Caller 19 (Jeff):  
 Jeff from Omaha.
 
 [02:00:47] Art Bell:  
 Yes, sir.
 
-[02:00:48] Caller 19:  
+[02:00:48] Caller 19 (Jeff):  
 On your call, Castle. Yes. Remember the old series, In Search of Leonard Nimoy?
 
 [02:00:54] Art Bell:  
 Sure.
 
-[02:00:55] Caller 19:  
+[02:00:55] Caller 19 (Jeff):  
 They had a special on this, a thirty minute program on this.
 
 [02:00:58] Art Bell:  
 Right.
 
-[02:00:59] Caller 19:  
+[02:00:59] Caller 19 (Jeff):  
 And I said I copied the program. And this gentleman originally built this place, and he got mugged in his place, and he moved it thirty miles. And the interviews they did with people that truck driver, he rented a truck, and had the driver go around the corner, come back a few minutes, and guy load these big rocks, and they moved them thirty miles.
 
-[02:01:23] Caller 19:  
+[02:01:23] Caller 19 (Jeff):  
 And he wrote a book called Magnetic Current. Never was published. You know, never never sold. But there is a television show on that coral castle. Shows some home films of him.
 
 [02:01:37] Art Bell:  
 Well, he must have known something again to take it to the grave.
 
-[02:01:41] Caller 19:  
+[02:01:41] Caller 19 (Jeff):  
 Yeah. Well, the people that he got the land from originally, when he showed up, he told the owner, which was his only friend, that he discovered the. Which they interviewed, the secrets how they did the pyramids. They got the home film of him in his coral castle. And what happened to him? He put suit on, went to town one day, took himself into the hospital and died in the hospital. He had tuberculosis.
 
 [02:02:08] Art Bell:  
 Really?
 
-[02:02:08] Caller 19:  
-Yeah. But if I ever get a copy of that, I'll send it to
-
-[02:02:13] Unknown Speaker 45:  
-You.
+[02:02:08] Caller 19 (Jeff):  
+Yeah. But if I ever get a copy of that, I'll send it to you.
 
 [02:02:13] Art Bell:  
 I'll look forward to that. Thank you. In the meantime, there is somebody who's going to send photographs that he took, and we'll get those up on the web. That is amazing, isn't it? Can you imagine taking a secret like that to your grave? On the other hand, somebody said that the technology, or maybe that's the wrong word, the power that he had discovered was too significant to give to the world now. Maybe he had a point. I mean, we are not exactly the quintessential gentle civilization that one might hope we would be someday, eh? So we would probably use it to drop four-ton blocks on our enemy.
@@ -2440,29 +2323,26 @@ I'll look forward to that. Thank you. In the meantime, there is somebody who's g
 [02:03:28] Art Bell:  
 East of the Rockies, you're on the air. Good morning.
 
-[02:03:31] Caller 20:  
+[02:03:31] Caller 20 (Mark):  
 Hello. Hello. Yes, this is Mark from Murfreesboro.
 
 [02:03:35] Art Bell:  
 Hi, Mark.
 
-[02:03:36] Caller 20:  
+[02:03:36] Caller 20 (Mark):  
 Yes, North wanted to ask Art Bell about the possibility of getting Jacques Ballet on the show.
 
 [02:03:43] Art Bell:  
 Well, you know,
 
-[02:03:45] Caller 20:  
+[02:03:45] Caller 20 (Mark):  
 Was also wanting to ask him about
 
 [02:03:46] Art Bell:  
 Sir,
 
-[02:03:47] Unknown Speaker 46:  
-A
-
-[02:03:48] Caller 20:  
-Possible
+[02:03:47] Caller 20 (Mark):  
+A possible…
 
 [02:03:48] Unknown Speaker 47:  
 Sir,
@@ -2470,121 +2350,109 @@ Sir,
 [02:03:49] Art Bell:  
 Sir, sir. Slow down.
 
-[02:03:51] Caller 20:  
+[02:03:51] Caller 20 (Mark):  
 Yes,
 
 [02:03:52] Art Bell:  
 I am Art Bell.
 
-[02:03:53] Caller 20:  
+[02:03:53] Caller 20 (Mark):  
 Oh, Art.
 
 [02:03:54] Art Bell:  
 Yes.
 
-[02:03:55] Caller 20:  
+[02:03:55] Caller 20 (Mark):  
 Yes, Jacques Belaie.
 
 [02:03:57] Art Bell:  
 Send me his number.
 
-[02:03:58] Caller 20:  
+[02:03:58] Caller 20 (Mark):  
 Okay, I can do that. I can fax it to you.
 
 [02:04:01] Art Bell:  
 All right. Can
 
-[02:04:01] Caller 20:  
+[02:04:01] Caller 20 (Mark):  
 You give me your fax number?
 
 [02:04:03] Art Bell:  
 Area code seven zero two, seven two seven, eight four nine nine.
 
-[02:04:10] Caller 20:  
+[02:04:10] Caller 20 (Mark):  
 Okay, and one other thing I wanted to say about the Roswell, Art's part.
 
 [02:04:19] Art Bell:  
 Yes.
 
-[02:04:20] Caller 20:  
+[02:04:20] Caller 20 (Mark):  
 It could be a government, the faction of the government that that Doctor Boylan was talking about
 
-[02:04:28] Unknown Speaker 48:  
-A couple
-
 [02:04:28] Art Bell:  
-Weeks ago. Sure, could. There's no question about it.
+A couple weeks ago. Sure, could. There's no question about it.
 
-[02:04:31] Caller 20:  
+[02:04:31] Caller 20 (Mark):  
 They may be trying to throw you off. What do you call it, though? You know, to hook you. You know.
 
 [02:04:39] Art Bell:  
-Well, they've done a good
+Well, they've done a good Job.
 
-[02:04:41] Unknown Speaker 49:  
-Job.
-
-[02:04:42] Caller 20:  
+[02:04:42] Caller 20 (Mark):  
 What?
 
 [02:04:42] Art Bell:  
 They've done a good job. I'm hooked.
 
-[02:04:45] Caller 20:  
+[02:04:45] Caller 20 (Mark):  
 Yeah, but I mean, it could not be. It's possible that it's not from you know some flying saucer from from outer space.
 
 [02:04:53] Art Bell:  
 Of course, it's possible. But either way, sir, it's a big story because either they have created this or did create it sometime in the past, in their work in trying to get a lifting body or a saucer or whatever you want to call it, our own government, or it's from elsewhere. Either way, it's a pretty big story, wouldn't you say?
 
-[02:05:15] Caller 20:  
+[02:05:15] Caller 20 (Mark):  
 Yes, sir. And I like your open-mindedness and your your carefree attitude. You know that you have to your show and everything.
 
 [02:05:24] Art Bell:  
 It's an attitude about life, not just my show, sir. It just it is manifested in the program that I do. Thank you. I am pretty much open to anything. Why not? If you close your mind, then you're very likely going to miss something important eventually, aren't you? Now, an open mind will no doubt attract things that are without meaning. On occasion, we see plenty of that here. But then, also on occasion, you will stumble into things that, with a closed mind, would have passed you by in the night, unnoticed. East of the Rockies, you're on the air. Hello. Hello,
 
-[02:06:04] Caller 21:  
+[02:06:04] Caller 21 (Paul):  
 This is Paul from Green Bay.
 
 [02:06:07] Art Bell:  
 Yes, sir.
 
-[02:06:07] Caller 21:  
+[02:06:07] Caller 21 (Paul):  
 Yeah, how are you doing
 
 [02:06:08] Art Bell:  
 Tonight? Fine.
 
-[02:06:09] Caller 21:  
+[02:06:09] Caller 21 (Paul):  
 Yeah, I wanted to help you out with a couple of things you've been talking about for the past few days.
 
 [02:06:16] Art Bell:  
 All right.
 
-[02:06:17] Caller 21:  
+[02:06:17] Caller 21 (Paul):  
 One was, have you ever heard of narcolepsy?
 
 [02:06:21] Art Bell:  
 Yes.
 
-[02:06:22] Caller 21:  
+[02:06:22] Caller 21 (Paul):  
 And that's what they call the sleep paralysis.
 
 [02:06:25] Art Bell:  
 No.
 
-[02:06:27] Unknown Speaker 50:  
-Okay. I
-
-[02:06:28] Caller 21:  
-Had been
-
-[02:06:28] Unknown Speaker 51:  
-Told
+[02:06:27] Caller 21 (Paul):  
+Okay. I Had been Told
 
 [02:06:28] Art Bell:  
 Narcolepsy sir is a, I believe a, an illness where people are prone to falling asleep right in the middle of their daily activities, being at work, that kind of thing.
 
-[02:06:38] Caller 21:  
+[02:06:38] Caller 21 (Paul):  
 Right, but I was told because I had the sleep paralysis for quite a long time, and I was told that it it's like another form of narcolepsy. It's actually a mild form of epilepsy.
 
 [02:06:53] Art Bell:  
@@ -2593,7 +2461,7 @@ Well, now that may be. It's been called a grand or minor mal seizure. huh. So th
 [02:06:59] Unknown Speaker 52:  
 And
 
-[02:07:00] Caller 21:  
+[02:07:00] Caller 21 (Paul):  
 Yeah, and the the guest that you had on seems to. Well, every time that I had the the episodes, there's always been a a demon or or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the the explanation
 
 [02:07:21] Art Bell:  
@@ -2612,13 +2480,10 @@ I'm in Boise, Idaho.
 Yes, sir.
 
 [02:07:52] Caller 22:  
-Man, still, you had that strange automated telephone thing. Did you figure out what
-
-[02:07:56] Unknown Speaker 53:  
-That
+Man, still, you had that strange automated telephone thing. Did you figure out what that was?
 
 [02:07:57] Art Bell:  
-Was? Well, I'm working on the the idea of an alarm system right now, but no, it's not settled yet.
+Well, I'm working on the the idea of an alarm system right now, but no, it's not settled yet.
 
 [02:08:03] Caller 22:  
 No problem. Well, I heard the sound yesterday, on, and if it's the same one, you can find out. Unfortunately, I don't have the telephone number here for you, but I'm sure I can get it to you. U.S. Naval Observatory you, I think, two pitches and a tone.
@@ -2653,11 +2518,8 @@ They're quick.
 [02:08:46] Art Bell:  
 Oh, I know. Listen, Keith is so fast. He gets stuff up there sometimes before I even ask, and this is another case of that.
 
-[02:08:55] Unknown Speaker 55:  
-But
-
-[02:08:56] Caller 22:  
-Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer, it works to set the time on the machine. If I leave the modem on, it
+[02:08:55] Caller 22:  
+But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer, it works to set the time on the machine. If I leave the modem on, it
 
 [02:09:07] Art Bell:  
 Sounds
@@ -2743,13 +2605,13 @@ Okay, thank you.
 [02:16:17] Art Bell:  
 And I'll take the best of what I get and get it up on the web. You know what else? I've got some really incredible shots of the pyramids. Boy, you know that brings to mind again the. I want to tell you about the cruise, and I'm not going to go all through it. I'm just going to tell you that we're going to Athens, Greece; Cairo, Egypt. We're going to Giza, the pyramids, the Sphinx. Going to Israel, Jerusalem, Haifa. We're going to the Greek Isles, and they are absolutely spectacular. Going to Naples, Italy, Pompeii. Boy, do I want to see Pompeii, the Isle of Capri. We're going to Rome, Italy. It's all on the Mosdum. It's a cruise. It's luxury. It's the best ship I've ever been on. It's the same one we were on this last trip, except this time we're going to some places that I really, really, really want to go to. It is a year from October first. You've got plenty of time, but you don't. You don't have plenty of time. In other words, as always, we book this far ahead of time, and as always, it books very, very quickly, and we quickly reach a state where it is sold out. Boy, am I looking forward to this! West of the Rockies, you're on the air.
 
-[02:17:39] Caller 24:  
+[02:17:39] Caller 24 (Ed):  
 Hi, Art. This is Ed in Southern California.
 
 [02:17:43] Art Bell:  
 How you doing, it?
 
-[02:17:44] Caller 24:  
+[02:17:44] Caller 24 (Ed):  
 Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedian.
 
 [02:17:51] Unknown Speaker 58:  
@@ -2758,140 +2620,128 @@ Yes.
 [02:17:52] Art Bell:  
 He
 
-[02:17:53] Caller 24:  
+[02:17:53] Caller 24 (Ed):  
 Was very interested in UFOs, and I wonder if you ever heard the story that he actually saw the bodies of ETs.
 
 [02:18:00] Art Bell:  
 That rumor floating around.
 
-[02:18:02] Caller 24:  
+[02:18:02] Caller 24 (Ed):  
 Yeah, he was a friend of President Nixon, and he asked Nixon to see the bodies. And I I just heard vaguely a little bit about, and I wonder, you know. No,
 
 [02:18:12] Art Bell:  
 I cannot confirm it. I, you know, I heard the same rumor.
 
-[02:18:15] Caller 24:  
+[02:18:15] Caller 24 (Ed):  
 Yeah, well, that's something. But and also, you know, I'm interested in Nikola Tesla, and there was a city in Northern California named after Tesla, and I can't find too much information about. And I wonder if anybody out there might. I
 
 [02:18:30] Art Bell:  
 Suppose that would be Tesla, California, right?
 
-[02:18:32] Caller 24:  
+[02:18:32] Caller 24 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
 [02:18:36] Unknown Speaker 59:  
 Huh.
 
-[02:18:37] Caller 24:  
+[02:18:37] Caller 24 (Ed):  
 That's all I know about, and was in the 1890s, and. And I
 
 [02:18:43] Art Bell:  
 Suppose the entire city runs on free power, right?
 
-[02:18:45] Caller 24:  
+[02:18:45] Caller 24 (Ed):  
 Ah, well, I think the city disappeared. So I'm, I'm, I found a little bit about it, but city,
 
 [02:18:54] Art Bell:  
 Excuse me, disappeared.
 
-[02:18:56] Caller 24:  
+[02:18:56] Caller 24 (Ed):  
 Disappeared. Huh. It was a coal mining area, and then became a ghost town. Now
 
 [02:19:01] Art Bell:  
 I see it's
 
-[02:19:02] Caller 24:  
+[02:19:02] Caller 24 (Ed):  
 A cow pasture.
 
 [02:19:03] Art Bell:  
 I see. All right. Thank you very much for the call. The city named after Tesla. I thought he meant actually physically disappeared. First time caller line, you're on the air. Hello.
 
-[02:19:14] Caller 25:  
+[02:19:14] Caller 25 (Mark):  
 Hey, Art.
 
 [02:19:15] Art Bell:  
 Hello.
 
-[02:19:16] Caller 25:  
+[02:19:16] Caller 25 (Mark):  
 Yeah, this is Mark in KEX slash Como Country. Yes, sir. Headed up there. Hey, when you go to Israel, you ought to go to the Tomb of the Patriarchs, and what town is that in? It's in a Hebron.
 
 [02:19:30] Art Bell:  
 Okay.
 
-[02:19:32] Caller 25:  
+[02:19:32] Caller 25 (Mark):  
 Supposedly, underneath it is the tomb of Abraham and Isaac and stuff.
 
 [02:19:37] Art Bell:  
 Yes.
 
-[02:19:37] Caller 25:  
+[02:19:37] Caller 25 (Mark):  
 The last person to go down there was a 12 year old girl that Moshe Diane sent down because the opening is so small.
 
 [02:19:43] Art Bell:  
 Yes.
 
-[02:19:44] Caller 25:  
+[02:19:44] Caller 25 (Mark):  
 And she said that she saw bones and like a what would you call it a pier that like the body lays on.
 
 [02:19:51] Art Bell:  
 Yes.
 
-[02:19:51] Caller 25:  
+[02:19:51] Caller 25 (Mark):  
 And that's just I think that'd be an interesting thing since you're you know going into strange little areas like under the sinks and stuff.
 
 [02:20:00] Art Bell:  
 Yeah, but I'm not 12 and I'm not little. Well,
 
-[02:20:04] Caller 25:  
+[02:20:04] Caller 25 (Mark):  
 That's true, you know. But you know that is an interesting place, you know. And
 
 [02:20:08] Art Bell:  
 Now my wife is fairly small. Maybe she'd crawl down there.
 
-[02:20:11] Caller 25:  
-Yeah, that's a good idea. Or well, your son is bigger than you. I saw the
-
-[02:20:16] Unknown Speaker 60:  
-The picture.
+[02:20:11] Caller 25 (Mark):  
+Yeah, that's a good idea. Or well, your son is bigger than you. I saw the picture.
 
 [02:20:16] Art Bell:  
 Yeah, he's gigantic.
 
-[02:20:18] Caller 25:  
+[02:20:18] Caller 25 (Mark):  
 Yeah, he is. But anyway, apparently there there hasn't been like an adult down there, you know. Well, I guess about 30 years before the you know the Six Day War or whatever it was, some British people like bribed the guard there and actually went down in there, and the the Caliph of that town at the time found out about it and like concreted over the the opening. He used to be able to go down there, but there are stories like people have seen you know Abraham's wife ghost down there and things like that. Pretty strange.
 
 [02:20:51] Art Bell:  
 I'll check it out. Thank you. There, you know, most of the world, the rest of the world, and Americans don't necessarily realize this until you do some traveling. but in most parts of the world, bribery is the norm. And when you want to get something and get somewhere and get something done, you bribe. I mean, that's all there is to it. In most of the rest of the world, South America, Asia, especially in Asia, and in certainly in Eastern Europe, that is absolutely true. Russia, China, most of the rest of the world operates on bribe. I know it's a horrible thing to have to contemplate, but it really is quite true. You can bribe your way into about anything. East of the Rockies, you're on the air.
 
 [02:21:42] Caller 26:  
-Hey
-
-[02:21:43] Caller 25:  
-Art.
+Hey, Art.
 
 [02:21:44] Art Bell:  
 Hey yes.
 
-[02:21:46] Caller 25:  
+[02:21:46] Caller 26:  
 Art.
 
 [02:21:46] Art Bell:  
 Yes,
 
 [02:21:47] Caller 26:  
-I
-
-[02:21:47] Caller 25:  
-Was
-
-[02:21:48] Caller 26:  
-Calling to tell you about Dan Aykroyd. Yes,
+I was calling to tell you about Dan Aykroyd.
 
 [02:21:50] Art Bell:  
-I
+Yes,
 
-[02:21:52] Caller 26:  
-Saw him on Rosie O'Donnell's talk show.
+[02:21:51] Caller 26:  
+I saw him on Rosie O'Donnell's talk show.
 
 [02:21:54] Art Bell:  
 Yes,
@@ -3115,11 +2965,8 @@ Have you seen Chuck Harder?
 [02:29:30] Caller 28:  
 Have I seen what?
 
-[02:29:31] Unknown Speaker 64:  
-I
-
-[02:29:32] Art Bell:  
-Guess it doesn't matter. Chuck Harder.
+[02:29:31] Art Bell:  
+I Guess it doesn't matter. Chuck Harder.
 
 [02:29:34] Caller 28:  
 No, I haven't.
@@ -3142,163 +2989,157 @@ Open lines this evening. Tomorrow night, Zecharia Sitchin, followed by Graham Ha
 [02:34:09] Art Bell:  
 Boy, I hope you are going to come along on this next cruise. You know how cool cruises are. Instead of, you know, going to this many places, you would normally have to get on an airplane and pack and unpack and pack and unpack and go into hotels, and it's horrible, horrible. horrible. Even though you're seeing exotic locations and having a blast, this packing, unpacking business is horrible. With a cruise, you have your own room, cabin, and it's home. And so the ship docks, and you take the minimum amount of stuff you want to have a good time that day, and you go ashore, and you have fun. You have great fun, and then you come home, and all your things are in the cabin. So if you have never been on a cruise, I urge you to consider this next one that we're going on. It's going to be incredible, really incredible, and it's an easy way to go as compared to the alternative. West of the Rockies, you're on the air. Hello.
 
-[02:35:14] Caller 29:  
-Hi, Art. This Russell.
+[02:35:14] Caller 29 (Russell):  
+Hi, Art. This is Russell.
 
 [02:35:15] Art Bell:  
 Yes, sir.
 
-[02:35:17] Caller 29:  
+[02:35:17] Caller 29 (Russell):  
 Yeah, a couple of comments here. First, over there in Israel, I don't. There's no hope for peace unless Israel's either wiped off the face of the map or Palestine has their own state. And I don't see that happening.
 
 [02:35:32] Art Bell:  
 No, that's not going to happen. And the Palestinians and the Syrians and others, more quietly, are going to continue to want Israel to disappear from the face of the earth. And eventually, it's going to come down to blows.
 
-[02:35:48] Caller 29:  
+[02:35:48] Caller 29 (Russell):  
 And I kind of see that as for as also what's going on in Bosnia. You know,
 
 [02:35:54] Art Bell:  
 As soon as as soon as we leave,
 
-[02:35:55] Caller 29:  
+[02:35:55] Caller 29 (Russell):  
 As soon as we leave, it's an all-out massacre. You know,
 
 [02:35:59] Art Bell:  
 Or
 
-[02:36:00] Caller 29:  
+[02:36:00] Caller 29 (Russell):  
 Just
 
 [02:36:00] Art Bell:  
 I know, and and probably President Clinton is going to get a Nobel Peace Prize for what he has done. And my question at this point would be, when all hell breaks loose, can they take it back?
 
-[02:36:13] Caller 29:  
+[02:36:13] Caller 29 (Russell):  
 Yeah, exactly. And same, let's look at Haiti and Northern Ireland. I mean, this is all. It's this Clinton is just an amazing thing. It's just imagery, you know. It's all. It seems like that's all this guy's interested in is delaying the inevitable
 
 [02:36:30] Art Bell:  
 With a
 
-[02:36:30] Caller 29:  
+[02:36:30] Caller 29 (Russell):  
 Bunch of smoke and mirrors. There's no substance to any of his policies.
 
 [02:36:35] Art Bell:  
 Yes, there is. I don't look. I don't fault him for trying in Bosnia. I would fault him for not trying. And any president would have had to have tried. I mean, you know, we have some responsibility. I know that to go in there and try to prevent a Holocaust, try to prevent genocide.
 
-[02:36:55] Caller 29:  
+[02:36:55] Caller 29 (Russell):  
 Well, I mean,
 
 [02:36:56] Art Bell:  
 How far we go to do that, I don't know. But I don't fault him for trying. It's just that I understand, as you do, that the minute we leave, they're going to go back to doing what they do, and that's killing each other.
 
-[02:37:07] Caller 29:  
+[02:37:07] Caller 29 (Russell):  
 Yeah, but I still say we would have just armed both sides and let them go at it. But you know, the Muslims have their worldview, and the Protestants, European Christian, whatever you know, they have their worldview, and they just they've always clashed. This is this goes back to the Dark Ages, you know, the Knights and all the Round Table and all that. It's always been the same story. I mean, let's face it, As far as I'm concerned, there's never going to be peace until Jesus Christ is sitting on the throne ruling His kingdom, and until then, we're just you know we got to keep everybody's got to keep themselves armed to the teeth.
 
 [02:37:41] Art Bell:  
 Well, I'm with you there. Thank you very much. You defend yourself. I don't. I really really don't fault Clinton for trying in Bosnia. I don't think any choice. I really don't think he had any choice. But I don't think it's going to work. And I do think if we leave, unless there's an international presence there for the next forty years or so, which there may be, the minute the force leaves, the war will resume and the genocide will resume. It's a pretty safe bet. What's going on now in Israel? It's a little difficult to understand how that will be resolved without it becoming an all-out war. It may. I'm very interested. I want to see Israel. I want to see Egypt. I want to see these areas. I mean, there's a little bit of danger, but every trip I've had has had a little bit of danger. So what? You go into communist China, there's a little bit danger. You go into Russia these days, there is a fair amount of danger. You go to Israel, there's a danger. You go into areas where there's terrorism, there is danger. but I like living life, and these are things I want to see, and I'm not going to be stopped because there's a little bit of danger. So I think this coming trip, you have no idea how I'm looking forward to it. I have wanted to see all my life the pyramids, and with the programs I've been doing, and and the ones that are coming, the one coming up, as a matter of fact, later tonight, boy, is that going to be a program? Don't miss that. Graham Hancock, Robert Bawal, and maybe more. There are developments that will occur during the day today that will dictate what's going to occur tonight, and I can't tell you I know what's going to happen. I can tell you there are dramatic, powerful things afoot, and tonight you'll learn about it. First time caller line, you're on the air. Hello.
 
-[02:39:54] Caller 30:  
+[02:39:54] Caller 30 (Corky):  
 All right.
 
 [02:39:55] Art Bell:  
 Yes.
 
-[02:39:56] Caller 30:  
+[02:39:56] Caller 30 (Corky):  
 This is Corky in Tennessee.
 
 [02:39:57] Art Bell:  
 Yes, sir.
 
-[02:39:59] Caller 30:  
+[02:39:59] Caller 30 (Corky):  
 We had a UFO sighting here back before you went on vacation, and you called for information on it. Don't know if anybody ever responded, but I have
 
 [02:40:08] Art Bell:  
 Some. All right. What can you tell me?
 
-[02:40:09] Caller 30:  
+[02:40:09] Caller 30 (Corky):  
 I'm capitalizing from a newspaper article in the Portland, Tennessee Leader.
 
 [02:40:16] Art Bell:  
 Okay.
 
-[02:40:16] Caller 30:  
+[02:40:16] Caller 30 (Corky):  
 This family lives pretty much out in the country, and this incident started about four o'clock in the morning.
 
 [02:40:24] Art Bell:  
 Okay.
 
-[02:40:25] Caller 30:  
+[02:40:25] Caller 30 (Corky):  
 The father was awakened by a sound which it sounded like animals scurrying around the roof, and he got up, went and looked out, saw nothing, went back to bed, and about 4:30 a.m. he heard it again and went and looked, and he described an entity which the newspaper does not describe that was standing on his deck looking back at him, and there was a small white light about the size of a baseball floating around his yard about four feet off the ground, and it seemed to be chasing this entity. He also noticed, looking out through his backyard, he said about two miles away and perhaps 500 feet off the ground, there was a larger yellow light, which at one time was emitting red rays.
 
 [02:41:21] Art Bell:  
 Did he describe the entity?
 
-[02:41:24] Caller 30:  
+[02:41:24] Caller 30 (Corky):  
 If he did, the newspaper did not pick up on it. They they left a description of the entity out of the paper.
 
 [02:41:31] Art Bell:  
 Dumb reporters.
 
-[02:41:31] Caller 30:  
-But this this thing left scratch marks on his deck, and they published a picture which is not very clear. This this light chased the entity under his cars in the driveway, and he noticed that the the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck,
-
-[02:42:21] Unknown Speaker 66:  
-Looking
-
-[02:42:22] Caller 30:  
-Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the, the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
+[02:41:31] Caller 30 (Corky):  
+But this this thing left scratch marks on his deck, and they published a picture which is not very clear. This this light chased the entity under his cars in the driveway, and he noticed that the the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the, the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
 
 [02:43:04] Art Bell:  
 Really?
 
-[02:43:05] Caller 30:  
+[02:43:05] Caller 30 (Corky):  
 And later, the dogs. They noticed in the morning the dogs were unresponsive to light, and he said they seemed to be heavily sedated. Oh. And they took the dogs to the vet, and one of them had a cut about an inch and a half on his back
 
 [02:43:20] Art Bell:  
 Leg. Wow.
 
-[02:43:21] Caller 30:  
+[02:43:21] Caller 30 (Corky):  
 But that's pretty much what the newspaper had to say.
 
 [02:43:24] Art Bell:  
 Well, the only complaint I've got is that how could they possibly go out there and not ask for a description of the quote entity,
 
-[02:43:32] Caller 30:  
+[02:43:32] Caller 30 (Corky):  
 I agree. Like I say, this is a small town, a very small town newspaper, and I think maybe somebody must have been sympathetic to this fellow and just overlooked that part.
 
 [02:43:44] Art Bell:  
 I see, I see. Well, I really appreciate that. Yes, I remember the report, and I was having a hard time getting any information on it that night. But that is fascinating.
 
-[02:43:56] Caller 30:  
+[02:43:56] Caller 30 (Corky):  
 And well, a MUFON representative has been there. He was there the next day.
 
 [02:44:00] Art Bell:  
 If anybody out there,
 
-[02:44:02] Caller 30:  
+[02:44:02] Caller 30 (Corky):  
 Anybody
 
 [02:44:03] Art Bell:  
 Out there has got a copy of the original newspaper article, I'd love to have it.
 
-[02:44:07] Caller 30:  
+[02:44:07] Caller 30 (Corky):  
 I'll send it to you. I just this fell into my hands. My sister rounded it up for me. She lives very near where this happened, and she picked up old copy of the newspaper.
 
 [02:44:17] Art Bell:  
 I suppose by now the fellow, poor fellow, is probably not pleased with the press, and probably wouldn't want to talk to me, huh?
 
-[02:44:26] Caller 30:  
+[02:44:26] Caller 30 (Corky):  
 He is not named in this article. You might have to call the newspaper to track that down. But if
 
 [02:44:32] Art Bell:  
 Anybody can help out there, it sure would make a cool interview.
 
-[02:44:36] Caller 30:  
+[02:44:36] Caller 30 (Corky):  
 Well, I will. I'll copy this and send it to you, and I'll make a couple of phone calls and alert the paper that you might call them.
 
 [02:44:43] Art Bell:  
 All right, my friend. Thank you.
 
-[02:44:44] Caller 30:  
+[02:44:44] Caller 30 (Corky):  
 Okay.
 
 [02:44:44] Art Bell:  
@@ -3386,55 +3227,52 @@ Thank you.
 Thank you. Good morning.
 
 [02:47:09] Art Bell:  
-And good morning to you, sir. Thank you for the tip. There are so many things these days. so much television, so many channels, so little time. West of the Rockies, you're on the
+And good morning to you, sir. Thank you for the tip. There are so many things these days. so much television, so many channels, so little time. West of the Rockies, you're on the Air.
 
-[02:47:22] Unknown Speaker 67:  
-Air.
+[02:47:22] Caller 32 (Tim):  
+Good morning, Art. Tim in Denver. Hi, country.
 
-[02:47:22] Caller 32:  
-Good morning, Arch. Tim in Denver. Hi, country. Hi, Tim. We've been getting the snow most tonight.
+[02:47:24] Art Bell:  
+Hi, Tim.
+
+[02:47:25] Caller 32 (Tim):  
+We've been getting the snow most tonight.
 
 [02:47:28] Art Bell:  
 Really?
 
-[02:47:28] Caller 32:  
+[02:47:28] Caller 32 (Tim):  
 Yeah, about four inches out there. It's not sticking to the streets. The grass looks pretty packed down. So anyway, I've got a quick. Maybe
 
 [02:47:38] Art Bell:  
 It'll improve Elway's game.
 
-[02:47:40] Caller 32:  
+[02:47:40] Caller 32 (Tim):  
 Ah, was that a slam?
 
 [02:47:43] Art Bell:  
 Ah, possibly. Possibly. Yeah.
 
-[02:47:46] Caller 32:  
+[02:47:46] Caller 32 (Tim):  
 You're evil. You're terrible. Ah, quick question. Ah, if a major event was to occur, ah, of you know, very newsworthy proportions, would you rather it be shortly before you went on the air, when you were on the air, or after you've gotten off the air and had most of the day to listen to it and form opinions about the event, okay.
 
 [02:48:10] Art Bell:  
 The answer, the answer is, it depends on the event.
 
-[02:48:13] Caller 32:  
+[02:48:13] Caller 32 (Tim):  
 It would depend.
 
 [02:48:14] Art Bell:  
 There are sometimes when events occur when I'm on the air that it's very exciting. The audience participates. I immediately get into it because we do live talk radio overnight, and we have reports here probably better than about anywhere else because we have all these people gathering information. Other kinds of things are horrible because you don't have information about them. You can't get information about them, and the minute it occurs, everybody runs away to television to try and figure out what's going on, and of course they're sitting there repeating usually senseless information over and over and over again because they don't know what's going on.
 
-[02:48:57] Caller 32:  
+[02:48:57] Caller 32 (Tim):  
 Right.
 
 [02:48:57] Art Bell:  
 And so it depends on the event. A lot of many times, I would prefer an event to occur, and for me to be able to digest and form my own opinion, so we can come and talk about it intelligently on the air. So I don't know. That's no kind of answer, but.
 
-[02:49:11] Caller 32:  
-Well, yeah, it is. Yeah, and it makes a lot of sense. Quick story I'd like to relate to you. I loaned a copy of your book to my brother, whose boss started listening. Oh. And when you returned the book to my brother, he said, " I asked how he liked it, and he said, ' I I really enjoyed it. There was a lot of information that I didn't know,
-
-[02:49:31] Unknown Speaker 68:  
-And
-
-[02:49:32] Caller 32:  
-I said, " Yeah, there is." And he said, " For example, I didn't know Art was a ham," and I said, " Oh, yeah. The more you listen to him, he's a real cut up. He is a ham." And he started laughing. He says, " No, I meant ham radio."
+[02:49:11] Caller 32 (Tim):  
+Well, yeah, it is. Yeah, and it makes a lot of sense. Quick story I'd like to relate to you. I loaned a copy of your book to my brother, whose boss started listening. Oh. And when you returned the book to my brother, he said, " I asked how he liked it, and he said, ' I I really enjoyed it. There was a lot of information that I didn't know, and I said, " Yeah, there is." And he said, " For example, I didn't know Art was a ham," and I said, " Oh, yeah. The more you listen to him, he's a real cut up. He is a ham." And he started laughing. He says, " No, I meant ham radio."
 
 [02:49:42] Art Bell:  
 Absolutely, buried in ham radio all my life, and and and Busman's Holiday. Thank you very much for the call. I'm radio here. Radio really has been my life. You know, you hear people say that kind of thing, but it really has been since I was old enough to begin taking my mom's appliances apart. I took I took a lot of appliances apart. I got in a lot of trouble about that. Since that moment, and that was shortly after I could walk,I have been fascinated by electronics, by radio, and my whole life has been devoted to that. And when I'm not doing it here, then I'm doing it elsewhere. For example, when I get off here in a few minutes, you know the show's about to come to an end. I have an antenna to fix. I have an N connector to put on some coax, and I hate N connectors. Hams will know what I'm talking about. They're horrible. So, one way or the other, I'm consistently involved in radio up to my neck. First time caller line, you're on the air. Hello.
