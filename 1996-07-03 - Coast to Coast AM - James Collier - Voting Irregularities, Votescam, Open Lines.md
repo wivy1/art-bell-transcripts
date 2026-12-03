@@ -48,13 +48,7 @@ That was Superman. He ended up getting sued, as a matter of fact, by DC Comics t
 And
 
 [00:08:08] James Collier:  
-They were ninety nine point ninety nine percent perfect. And in one case, in the state senate race, four people, They were one hundred percent perfect, right on the nose, and
-
-[00:08:19] James Collier:  
-Of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now twenty five years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and
-
-[00:08:53] James Collier:  
-So the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+They were ninety nine point ninety nine percent perfect. And in one case, in the state senate race, four people, They were one hundred percent perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now twenty five years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.
@@ -66,10 +60,7 @@ The middle section is all European down U.S. One, and the beach is all Jewish. W
 Well, you're not.
 
 [00:09:11] James Collier:  
-So we said, " Well, where is it?" And they said, " Well, go to the League of Women Voters. They called back the numbers from the precinct." Now, what we found here was that we stumbled on a pilot project for America. Just timing was just perfect, and what I'm going to about to tell you goes on now across the country. So we go to the league. The head of the league, Joyce Deiffenderfer, was her name, the late Joyce Deiffenderfer, and she lived in a big house in Coral Gables. And we went to her house, and in her living room, with her own witnesses there, she
-
-[00:09:44] James Collier:  
-Said, "Nobody called anything back to the TV stations, and I don't want to get caught in this thing." And she proceeded to cry right there in front of us in her living room. And of course, we wrote about that in the Daily Planet, the University of Miami student newspaper, and a bunch of local community papers, and the Miami Herald and News. And the the TV stations wouldn't touch it. And we went to the FBI and opened up an FBI report, which anybody can get today under Freedom of Information under my name or Ken's name, Jim or Ken Collier.
+So we said, " Well, where is it?" And they said, " Well, go to the League of Women Voters. They called back the numbers from the precinct." Now, what we found here was that we stumbled on a pilot project for America. Just timing was just perfect, and what I'm going to about to tell you goes on now across the country. So we go to the league. The head of the league, Joyce Deiffenderfer, was her name, the late Joyce Deiffenderfer, and she lived in a big house in Coral Gables. And we went to her house, and in her living room, with her own witnesses there, she said, "Nobody called anything back to the TV stations, and I don't want to get caught in this thing." And she proceeded to cry right there in front of us in her living room. And of course, we wrote about that in the Daily Planet, the University of Miami student newspaper, and a bunch of local community papers, and the Miami Herald and News. And the the TV stations wouldn't touch it. And we went to the FBI and opened up an FBI report, which anybody can get today under Freedom of Information under my name or Ken's name, Jim or Ken Collier.
 
 [00:10:15] Art Bell:  
 So
@@ -84,7 +75,7 @@ Now
 Let me. And the book is an adventure story of what we found.
 
 [00:10:22] Art Bell:  
-All right, James, I I need to understand. You're you're suggesting that what was reported by the television networks had no relationship, or they were using some sort of weird little polling place to report what had happened, and that is not at all what happened. Now, how do you prove that is in reality not what happened?
+All right, James, I I need to understand. You're suggesting that what was reported by the television networks had no relationship, or they were using some sort of weird little polling place to report what had happened, and that is not at all what happened. Now, how do you prove that is in reality not what happened?
 
 [00:10:41] James Collier:  
 Right. Well, the TV stations were saying we're not getting actual results from the courthouse. The computer has broken down,
@@ -113,11 +104,7 @@ Yes,
 [00:11:42] James Collier:  
 Because basically that's an A times B equals C formula, and A the whatever the number was off that one machine times B your program equals C the vote totals, and you got to always know two out of three in an A times B equals C, and if you do, you rig the election. So he said, " You'll never prove it. Now get out."
 
-[00:12:03] Art Bell:  
-Well, I
-
-[00:12:04] James Collier:  
-Still went to the FBI with that.
+Well, I still went to the FBI with that.
 
 [00:12:05] Art Bell:  
 Fine, but I still don't understand. In other words, there are final, real vote totals, no matter what television reports. There are final totaled votes. Correct.
@@ -211,10 +198,8 @@ And
 [00:16:07] James Collier:  
 Even where people had indented in the morning, they indented at night. And I said, " This is these are forgeries." And so we hired a handwriting analysis analyst.
 
-[00:16:19] James Collier:  
 Right, he came down. He said, " No, these are not forgeries. This is real handwriting."
 
-[00:16:26] James Collier:  
 So we ended up stealing all the canvass sheets, going into the courthouse and a third degree felony.
 
 [00:16:34] Art Bell:  
@@ -227,10 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and
-
-[00:17:10] James Collier:  
-We look at them, and we're convinced that these are forgeries, and we take them to the the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he he takes us into the lab and he he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he he takes us into the lab and he he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -374,10 +356,7 @@ Right.
 The zeros were on the paper in it, and the numbers were already on it for nighttime.
 
 [00:23:38] Art Bell:  
-You mean they had been
-
-[00:23:39] Art Bell:  
-pre-programmed inside the machine?
+You mean they had been pre-programmed inside the machine?
 
 [00:23:43] James Collier:  
 And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September twenty fourth, nineteen seventy four, for you people who want documentation. And it said there was a big snafu when four thousand people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, " Go home, go away, we don't do this story." And so the TV station.
@@ -542,10 +521,7 @@ Right. What they do is they have duplicate seals. We later proved that they have
 Duplicate seals.
 
 [00:34:11] James Collier:  
-If people are investigating in their area, you go to your elections division and find out who who makes the seals and how many do they order. It's one of the things, the paper trail that you look for. Anyway, they have duplicate seals and they regularly substitute ballots in their cars on the way out to the central place, and they bring them and they put new seals on, or they're given duplicate seals in the box, and they seal it up in the precinct. Then they break it in the car and put a new seal on. So from that point, it goes down to this computer, this data processing center, where they had guards, metro cops, security guards, dogs, TV cameras, and we were told, you know, we weren't supposed to get in, and
-
-[00:34:57] James Collier:  
-We got in, and we got up three stories, up three flights of steps, and we got in, and we videotaped the League of Women Voters punching thousands of holes in the vote. And we had gone to the Miami Herald because we knew all the guys there.
+If people are investigating in their area, you go to your elections division and find out who who makes the seals and how many do they order. It's one of the things, the paper trail that you look for. Anyway, they have duplicate seals and they regularly substitute ballots in their cars on the way out to the central place, and they bring them and they put new seals on, or they're given duplicate seals in the box, and they seal it up in the precinct. Then they break it in the car and put a new seal on. So from that point, it goes down to this computer, this data processing center, where they had guards, metro cops, security guards, dogs, TV cameras, and we were told, you know, we weren't supposed to get in, and we got in, and we got up three stories, up three flights of steps, and we got in, and we videotaped the League of Women Voters punching thousands of holes in the vote. And we had gone to the Miami Herald because we knew all the guys there.
 
 [00:35:10] Art Bell:  
 You've got this on tape.
@@ -563,7 +539,7 @@ Yes, ninety-eight percent of incumbents win in America.
 That I know that. That's why I asked. It's generally in behalf then of the incumbents,
 
 [00:35:36] James Collier:  
-Right? Because that's stability. If you see the the corporate America, local, state, and federal is just one big corporation, and and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
+Right? Because that's stability. If you see the the corporate America, local, state, and federal is just one big corporation, and and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
 
 Well, you don't need that kind of guy in power, or somebody who says I'm going to do an audit and find out how all you crooks ahead of us have been stealing.
 
@@ -919,10 +895,7 @@ Oh, sure.
 And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
 
 [00:59:59] Art Bell:  
-I've got you. So I assume
-
-[01:00:00] Art Bell:  
-You could change
+I've got you. So I assume you could change
 
 [01:00:00] Caller 1 (Tom):  
 It around.
@@ -1015,10 +988,7 @@ Exactly. It was a Republican sweep, except for my candidate. But I have a I have
 Right, you're not disagreeing with me. That's exactly what I did say.
 
 [01:06:18] Caller 3 (Elizabeth):  
-Well, would you talk more about computer software? And thanks very much
-
-[01:06:21] Caller 3 (Elizabeth):  
-For your time.
+Well, would you talk more about computer software? And thanks very much for your time.
 
 [01:06:21] James Collier:  
 Oh, okay. The computer software is all pre-programmed, and it's a black box operation, and it's a has got trap doors, Trojan horses. There's a professor at Princeton, Howard Strauss, who's written whole treatises on it and how you should never, you can't be stupid enough to vote on this stuff. He's got a thing called Election Watch.
@@ -1126,7 +1096,7 @@ Well, you know, you try lawsuits, but the judges that they put up there that you
 Yeah, but why? You know, even if you assume that a lot of newspapers are crooked, in effect, part of the whole thing, surely they're all not. And a lot of reporters would just love, just love to get their hands on something like this. It's a big story.
 
 [01:10:05] James Collier:  
-Find me one. I'll I'll talk to.
+Find me one. I'll talk to.
 
 [01:10:07] Art Bell:  
 All right, west of the Rockies. You're on the air with James Collier. Hi.
@@ -1462,10 +1432,7 @@ Of course I did,
 But I thought I mean I tried to get into the show. Do you think
 
 [01:18:39] Caller 9:  
-It's all conspiracy? I have
-
-[01:18:41] Caller 9:  
-Tried
+It's all conspiracy? I have Tried
 
 [01:18:41] James Collier:  
 To get into the show for. I didn't know I was going to be on this show till today.
@@ -1522,10 +1489,7 @@ Yeah, I mean, I'm not sure if I can get away with it, but I
 Would certainly try. But if you're not sure you can get away with it, that should make you sick to your stomach. Every part of the vote count in this country must be open and not secret. You're right. If you have to hide in America because you can't get away with it, already you're buying into my game.
 
 [01:20:11] Caller 9:  
-I understand, and I just, it's, I think, I think my my my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want
-
-[01:20:20] Caller 9:  
-To believe
+I understand, and I just, it's, I think, I think my my my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
 
 [01:20:20] James Collier:  
 That I don't have. Especially in Houston, my dear. In Houston, you're going to find out it is true what I'm saying.
@@ -1654,10 +1618,7 @@ I just wanted to extend this further, by the way. I have always, and and and by 
 Aha, good question. That is, that's a very good question.
 
 [01:25:24] Caller 11:  
-Well, I hope to make the program as interesting as I
-
-[01:25:27] Caller 11:  
-Can.
+Well, I hope to make the program as interesting as I can.
 
 [01:25:27] Art Bell:  
 All right. Well, let's let's dig into that one. Then it's a good point. How did how did we get those freshmen?
@@ -1711,10 +1672,7 @@ Well, you had two precinct callers.
 No, no, the lady in Houston didn't know anything. I said, " Go videotaping."
 
 [01:26:51] Caller 12:  
-No, no, it was
-
-[01:26:52] Caller 12:  
-Two men.
+No, no, it was Two men.
 
 [01:26:55] James Collier:  
 Right, I can't help that. But I mean, what's your point? What's
@@ -1803,7 +1761,7 @@ Yes, that's what I want people to do.
 [01:29:25] Art Bell:  
 Wildcard line, you're on the air with James Collier. Hi.
 
-[01:29:28] Unknown Speaker 2:  
+[01:29:28] Caller 13 (Cliff):  
 Hello.
 
 [01:29:28] Art Bell:  
@@ -1912,13 +1870,7 @@ It.
 The guy who would know is the guy named Tom, and I guess he doesn't want me to give him his last name, but everybody goes to him there.
 
 [01:33:48] Caller 15:  
-I have a question about here. We had a primary. There was a Republican running against another Republican. The guy was furious because he knew he he should win,
-
-[01:33:57] Caller 15:  
-Yet
-
-[01:33:58] Caller 15:  
-His opponent was consistently ahead because the station that was doing the live coverage was using the Secretary of State's office in Sacramento, where you know the main print. All the stuff was supposed to go up there, but nothing was happening. I called the local register. I found that the guy was winning two to one. He was relieved, of course, but what was going on there
+I have a question about here. We had a primary. There was a Republican running against another Republican. The guy was furious because he knew he he should win, Yet his opponent was consistently ahead because the station that was doing the live coverage was using the Secretary of State's office in Sacramento, where you know the main print. All the stuff was supposed to go up there, but nothing was happening. I called the local register. I found that the guy was winning two to one. He was relieved, of course, but what was going on there
 
 [01:34:17] James Collier:  
 In the state of California? A group out of Irvine, California, called DMF. I don't remember what DMF stands for. It's a company. I did three hours on Pacifica Radio there out of L.A. the last in ' 92, and we tracked it down then with the Jon Rappoport. And DMF runs the elections for the state of California.
@@ -2393,7 +2345,7 @@ Yeah. I
 I don't know the situation in Michigan at all. We use paper ballots. Real paper counted in the precinct or counted by computer? I don't know. Okay, well, check it out and use a video camera.
 
 [01:54:43] Art Bell:  
-Yeah, that's the answer. Go find out. I if nothing else comes of this, but that, then we're we're on to something. Well,
+Yeah, that's the answer. Go find out. I if nothing else comes of this, but that, then we're on to something. Well,
 
 [01:54:48] James Collier:  
 You are. You and I have a rendezvous with destiny after these elections because I want everybody to call me at Victoria House Press in New York City with their video. I want millions. I want them to say, " We got it. We got." You're liable to
@@ -2414,10 +2366,7 @@ And I used to live in Chicago, Daley
 Town.
 
 [01:55:17] Caller 23 (Josie):  
-Josie. We moved in there the year after the big vote steal on the oh gosh what was it the Kennedy Kennedy and what he called Kennedy and was versus Nixon, where it lost by such a little. Anyway, my husband was publisher of a small newspaper in the far south side, and he knew all of them, the county chairman, Republicans, Democrats, all
-
-[01:55:46] Caller 23 (Josie):  
-Sorts of
+Josie. We moved in there the year after the big vote steal on the oh gosh what was it the Kennedy Kennedy and what he called Kennedy and was versus Nixon, where it lost by such a little. Anyway, my husband was publisher of a small newspaper in the far south side, and he knew all of them, the county chairman, Republicans, Democrats, all Sorts of
 
 [01:55:49] James Collier:  
 People. Excuse me. Was he the Hyde Park paper?
@@ -2501,10 +2450,7 @@ Well, that's what got Rodney King there. That's the beginning. I tell you, video
 They do. It's true. And I want to thank you for being my guest. It's got to be what just about five o'clock back there in New York.
 
 [01:59:36] James Collier:  
-It is. The sun is
-
-[01:59:36] James Collier:  
-Coming
+It is. The sun is Coming
 
 [01:59:37] Art Bell:  
 Up. All right.
@@ -2571,10 +2517,7 @@ No, no.
 First time callers, area 702-727-1222.
 
 [02:14:11] Caller 25 (Harry):  
-Who rejected our petition for a recount of selected precincts on
-
-[02:14:16] Caller 25 (Harry):  
-The grounds that we had exceeded the statute of limitations. That sounds familiar.
+Who rejected our petition for a recount of selected precincts on the grounds that we had exceeded the statute of limitations. That sounds familiar.
 
 [02:14:20] Art Bell:  
 Well, according to James, there is no statute of limitations on vote fraud.
@@ -2589,7 +2532,7 @@ All destroyed. No records.
 Yeah, it was at that time. It would have been very simple to to rig the this particular election because.
 
 [02:14:59] Art Bell:  
-Well, I don't want you know Americans. I think are very much the way I am. They don't want to believe it. Don't want to believe it. I don't know that I do believe it. I believe that some goes on. We all know that. Whether it goes on to the degree charged in vote fraud or not, I hope not. I pray not. I assume that many of you will be electrified to the degree you'll you'll grab a video camera and you will follow your election process next time, and so we will glean more west of the Rockies. You're on the air. Hi.
+Well, I don't want you know Americans. I think are very much the way I am. They don't want to believe it. Don't want to believe it. I don't know that I do believe it. I believe that some goes on. We all know that. Whether it goes on to the degree charged in vote fraud or not, I hope not. I pray not. I assume that many of you will be electrified to the degree you'll grab a video camera and you will follow your election process next time, and so we will glean more west of the Rockies. You're on the air. Hi.
 
 [02:15:35] Caller 26 (John):  
 Hello, Art. Hello, John from Reno.
@@ -2699,13 +2642,7 @@ Yes,
 He did.
 
 [02:20:23] Caller 27:  
-Yeah, and then anything
-
-[02:20:25] Caller 27:  
-Further
-
-[02:20:26] Caller 27:  
-There?
+Yeah, and then anything further there?
 
 [02:20:27] Art Bell:  
 Well, not yet. I'm going to have. I'll tell you what, though. Stanton Friedman is going to be my guest on Dreamland July 14th. So tune in for that. That's what I would say on my international line. You're on the air. Good morning.
@@ -3299,10 +3236,7 @@ Kansas.
 K.C.M.O.
 
 [02:44:35] Art Bell:  
-All
-
-[02:44:36] Art Bell:  
-Right, Kansas City. All right, thank you very much. I don't know. You become a movie critic. Yeah, I've got a good friend in Hollywood, secret friend whose identity I protect carefully, and he provides me with scripts which, as you well know, I don't give away. I never give away movies on the air. I could have. I knew about ID four month and a half ago, have I said anything? No. So, I protect my sources. Some guy called up last night and said, " I'm going to get him fired." No, you're not. You're not. You're never going to find out who he is. It's all secret. First-time caller line. You're on the air. Hello.
+All right, Kansas City. All right, thank you very much. I don't know. You become a movie critic. Yeah, I've got a good friend in Hollywood, secret friend whose identity I protect carefully, and he provides me with scripts which, as you well know, I don't give away. I never give away movies on the air. I could have. I knew about ID four month and a half ago, have I said anything? No. So, I protect my sources. Some guy called up last night and said, " I'm going to get him fired." No, you're not. You're not. You're never going to find out who he is. It's all secret. First-time caller line. You're on the air. Hello.
 
 [02:45:17] Caller 35 (Ron):  
 Hi, Art. This is Ron from Stockton, California.
@@ -3708,19 +3642,13 @@ You got it.
 Yeah, I remember it. I didn't remember.
 
 [03:01:51] Caller 41:  
-Unfortunately,
-
-[03:01:52] Caller 41:  
-I was nine years old, but I just finished reading a book about Yoni and the life of Yoni.
+Unfortunately, I was nine years old, but I just finished reading a book about Yoni and the life of Yoni.
 
 [03:01:56] Art Bell:  
 It was so cool. I remember watching it on TV. Everybody was so shocked and surprised and screaming and yelling and saying, " Why can't we do something like that?"
 
 [03:02:06] Caller 41:  
-I
-
-[03:02:07] Caller 41:  
-Always wondered about that. The Israelis-they did the job, and you know they've been having to defend themselves ever since.
+I always wondered about that. The Israelis-they did the job, and you know they've been having to defend themselves ever since.
 
 [03:02:15] Art Bell:  
 Not exactly like Jimmy Carter's Desert One, huh?
@@ -3735,10 +3663,7 @@ But
 I just called to find out about that. I've been thinking about it all night, and the book that I just read-I mean, really touched me. And and he was really, he really was a hero.
 
 [03:02:31] Art Bell:  
-He
-
-[03:02:32] Art Bell:  
-Really was, and
+He really was, and
 
 [03:02:32] Caller 41:  
 In his own way. I just thought I'd call to see if you recall that event. And
@@ -3804,13 +3729,7 @@ Yes, yes, and I also want to get one of the other books that you mentioned, whic
 Oh, absolutely! You've got to read that. I
 
 [03:04:14] Caller 42 (George):  
-I wanted actually, if you know if any more books I love the kind of end
-
-[03:04:18] Art Bell:  
-Of the
-
-[03:04:19] Caller 42 (George):  
-World.
+I wanted actually, if you know if any more books I love the kind of end of the world.
 
 [03:04:20] Art Bell:  
 So do I. Yes, I've got to have Jerry Pournelle back on. I had him on the air, you know.
@@ -3849,7 +3768,7 @@ Uh huh.
 Sounds good. Thank you, Art.
 
 [03:04:45] Art Bell:  
-All right, take care. Yes, I'm a big fan of End of the World books. End o the World books. I've I've read most of them. Matter of fact, West of the Rockies. You're on the air. Going once.
+All right, take care. Yes, I'm a big fan of End of the World books. End o the World books. I've read most of them. Matter of fact, West of the Rockies. You're on the air. Going once.
 
 [03:04:56] Caller 43:  
 Oh hi.
@@ -3918,7 +3837,7 @@ Well, this one's a prediction of the you know for the future,
 And
 
 [03:06:02] Caller 43:  
-it's-I'm a prognosticator. Another reason I go to the state line, because I feel I'm a good prognosticator.
+It's-I'm a prognosticator. Another reason I go to the state line, because I feel I'm a good prognosticator.
 
 [03:06:10] Art Bell:  
 I see.
@@ -4026,10 +3945,7 @@ Being arrested, but
 Then
 
 [03:09:49] Caller 44:  
-I
-
-[03:09:50] Caller 44:  
-Mean, what does that help? What's that going to help the situation?
+I Mean, what does that help? What's that going to help the situation?
 
 [03:09:53] Art Bell:  
 Well, I mean,
@@ -4050,10 +3966,7 @@ If you live in Mesa, as a matter of fact, if you live, as a matter of fact, if y
 Well, if they, I mean, there's so many angles you could look at it from. I mean, we need more prison space. We let rapists out after they've served a fraction of their sentences. The simple fact that it's not the right way to go about changing anything, throwing these people in jail. I mean, they get out of jail and they just go get another fix.
 
 [03:10:33] Art Bell:  
-Suppose
-
-[03:10:34] Art Bell:  
-I were to suggest to you that somebody high on PCP or something else is very likely to rape, or plunder, or rob.
+Suppose I were to suggest to you that somebody high on PCP or something else is very likely to rape, or plunder, or rob.
 
 [03:10:40] Caller 44:  
 Okay, now PCP is very, you know, PCP, crack, heroin. I don't like them. I don't think you know they should be given to the kids. But on the other hand, I don't think you should be thrown in jail if you have a problem with it. If you do something because, like on PCP, if you rape someone or do something, that's a separate crime. You should be put in jail for it. Don't you think?
@@ -4206,10 +4119,7 @@ No, no, no. How about listeners? Any listener that sends a quarter will receive 
 No, that's a rack. That's a racket. No.
 
 [03:15:42] Caller 47:  
-No, it's not. I swear,
-
-[03:15:44] Caller 47:  
-I'll send you a picture of her.
+No, it's not. I swear, I'll send you a picture of her.
 
 [03:15:45] Art Bell:  
 Send a quarter, send a quarter. What are you talking about? Because
@@ -4239,7 +4149,13 @@ No.
 No,
 
 [03:16:09] Art Bell:  
-Don't. That's a racket. Anybody who sends a quarter will be given that. That's terrible, sir. You lay out this story and then you try to solicit a quarter for a photograph of this little waif of a cat and your daughter. It's disgusting. It's absolutely disgusting. You're going to do that on national radio? Man, now I've heard it all. First time caller line, you're on the air. Hey, Art. Hello.
+Don't. That's a racket. Anybody who sends a quarter will be given that. That's terrible, sir. You lay out this story and then you try to solicit a quarter for a photograph of this little waif of a cat and your daughter. It's disgusting. It's absolutely disgusting. You're going to do that on national radio? Man, now I've heard it all. First time caller line, you're on the air.
+
+[03:16:32] Caller 48 (Mike):  
+Hey, Art.
+
+[03:16:33] Art Bell:  
+Hello.
 
 [03:16:34] Caller 48 (Mike):  
 Mike from New Orleans. How you doing?
@@ -4278,7 +4194,7 @@ Is there any? Is it like legit, or is it like a college thesis?
 Or I pray to the book every day myself. I don't know. It's you know it's one of those things. Do you believe? Do you not believe? That sort of.
 
 [03:17:27] Caller 48 (Mike):  
-Well, I've I've checked it out on the internet, and that's about the extent of what I've seen. And it's pretty detailed, and all these levels. And let me say that I've I've checked out your website from beginning to end, every word.
+Well, I've checked it out on the internet, and that's about the extent of what I've seen. And it's pretty detailed, and all these levels. And let me say that I've checked out your website from beginning to end, every word.
 
 [03:17:41] Art Bell:  
 Now we have got a cool website. If you guys over the weekend want something to do, go check out our website. It's `www.artbell.com`, right? And that chupacabra is something else. Oh, it really is. And that that chupacabra, by the way, is going to be in our newsletter this coming newsletter. So a lot of people have not seen it. Are going to get to see its absolute ugliness. Listen, you're down in New Orleans.

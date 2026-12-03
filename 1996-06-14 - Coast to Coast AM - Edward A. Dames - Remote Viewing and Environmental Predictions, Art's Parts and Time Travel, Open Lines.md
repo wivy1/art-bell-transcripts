@@ -172,7 +172,6 @@ You said okay, and you found it to be clear.
 [00:25:06] Edward A. Dames:  
 Actually, I have to I have to correct you. I was I was still in the military when I founded the company.
 
-[00:25:11] Edward A. Dames:  
 Much to the chagrin of the defense intelligence.
 
 [00:25:14] Art Bell:  
@@ -185,7 +184,7 @@ Oh, more than you might imagine.
 At any rate, they came to you, and and you took a look, and you said it was clear. In fact, it did turn out to be clear. But in the video piece I saw, they said you found a couple of canisters. What were those, and where were they?
 
 [00:25:31] Edward A. Dames:  
-Actually, when you work when you use technical remote viewing, it's uncannily similar to a database search or any library search. So that if you go in looking for one search term, which might go to indicate how the the how information is organized in the universe to begin with, we call that place from whence we derive data the matrix. That's our our own in our own vernacular. This library, if there is information about some topic or subject in one spot, and the information happens to lead you somewhere else that has a very similar search term, then you're you're going to pick that up. In this case, the term biological warfare in Iraq. The idea of an Iraqi biological warfare weapon took us to Iraq proper, not to Kuwait City.
+Actually, when you work when you use technical remote viewing, it's uncannily similar to a database search or any library search. So that if you go in looking for one search term, which might go to indicate how the the how information is organized in the universe to begin with, we call that place from whence we derive data the matrix. That's our our own in our own vernacular. This library, if there is information about some topic or subject in one spot, and the information happens to lead you somewhere else that has a very similar search term, then you're going to pick that up. In this case, the term biological warfare in Iraq. The idea of an Iraqi biological warfare weapon took us to Iraq proper, not to Kuwait City.
 
 [00:26:23] Art Bell:  
 I see.
@@ -376,7 +375,6 @@ Can easily be
 [00:44:14] Edward A. Dames:  
 Arranged. kidding. Actually, let me tell you what I assumed that we were dealing with. And when my students are trained, they are not told what their targets are. They're trained in the blind. Their unconscious is trained to do the work. It's similar to flying a plane at night. You have to rely on your instruments, and you really can't. If you do not know how to read those instruments, the analogy here is if you do not know understand the structure of remote viewing, you're going to slip off the target.
 
-[00:44:47] Edward A. Dames:  
 Trainees are not allowed to graduate until they can get it right every single time. So, as advanced training targets day six or seven, I slipped a few trainees arts parts. When we do this, I've never seen those parts on your webpage. So I simply, I actually called them that and pieces, metallic pieces, and I called them in italics. Arts parts. The collective unconscious can do the rest. We know that it can. but some interesting results. I assumed as a former project officer for very secret projects, both aerospace and metallurgical, that we were probably dealing with scrap parts,
 
 [00:45:31] Edward A. Dames:  
@@ -385,7 +383,6 @@ Right?
 [00:45:31] Edward A. Dames:  
 Scrap electronic parts or something like that.
 
-[00:45:34] Edward A. Dames:  
 As project manager, I had many scientists working for me, university professors and industrialists, and they would be making things that I needed on the battlefield in space or somewhere else. And I'd bring pieces of those back to my office. All of us who were in positions similar to I had things like this, gugas and doodads, on our office. Sometimes we'd even bring them home, unless they were radioactive. And many times these projects failed. If a corporation, say the Alcoa Corporation, had a classified contract with the government to build something, to make some new sheet metal, and that didn't work out right because it was penetrated by a tungsten bullet or something like that, then this metal became scrap. I felt that that's what you were dealing with. Another case, something that's interesting to point out: the Russians, the former Soviets, their metallurgy was sometimes far superior to metallurgy,
 
 [00:46:30] Edward A. Dames:  
@@ -436,11 +433,7 @@ That's right.
 [00:50:59] Edward A. Dames:  
 Just so happens that the vortex that's created by tornadoes, when the tornado turns a specific way at a certain angle, depending on where it is, does something with time, bends or shifts time, slows it down as the earth is turning, and the earth turns into this place where two things begin to share the same space. Then the tornado moves away, and now they do share the same space.
 
-[00:51:25] Edward A. Dames:  
-This
-
-[00:51:26] Edward A. Dames:  
-Spinning, this vortex, and the angle of the vortex is very important to this discovery. Time travel, of course, as we know it now, as most businesses state, would require an energy equivalent to a black hole to effect. Could be done, but you need that. It's not within our tech base to do it. And yet, it does seem to be a little trick that nature plays at certain times, and one of these prototype devices fell into that trick and slipped back.
+This Spinning, this vortex, and the angle of the vortex is very important to this discovery. Time travel, of course, as we know it now, as most businesses state, would require an energy equivalent to a black hole to effect. Could be done, but you need that. It's not within our tech base to do it. And yet, it does seem to be a little trick that nature plays at certain times, and one of these prototype devices fell into that trick and slipped back.
 
 [00:51:55] Art Bell:  
 Wow! And that's where my parts came from.
@@ -448,11 +441,7 @@ Wow! And that's where my parts came from.
 [00:52:00] Edward A. Dames:  
 It would appear that your parts fit a class of objects that we and my company know to be those things. Yes. Time travel, by the way, is is quite a real thing out there in the cosmos, as far as we're concerned. You know, having had about fifteen years of experience looking at things for NASA and NORAD that they don't talk about vehicles, races that use time travel and teleportation, they need time standards, as you know, if you're traveling along a gravity wave or along a gravity surface, and you pop in somewhere, you need to know not only where you are, but what time it is. So pulsars and things similar to pulsars are are used to to as a galactic time standard, if you will, to know when you are rather than than just where you are. In addition to where you are, crop circles, for instance, are specifically used for on the ground registration marks. The crop circles that we talk about they're so enigmatic to most people. For us in the in PSI TECH, we know what they are. They're purposely put in perishable media, ephemeral media to last only one day, so that you know on the ground, right there in a local environment, a tactical environment, if you will, what day it is.
 
-[00:53:26] Art Bell:  
-So
-
-[00:53:27] Edward A. Dames:  
-That when you transit time again and you see that specific crop circle that's in a registration book of some type, you know what day you are in.
+So that when you transit time again and you see that specific crop circle that's in a registration book of some type, you know what day you are in.
 
 [00:53:35] Art Bell:  
 All right.
@@ -542,7 +531,10 @@ Bracket the event.
 Exactly, Major. Stay right there. We'll be right back to you, Major Ed Dames. PSI TECH. Ed Dames is with me. He'll be right back.
 
 [01:01:36] Art Bell:  
-PSI TECH's Major Ed Dames is my guest, and it's about to get heavier. So as he said, hold on to your hat. As a matter of fact, what you're about to hear will make you question a lot of what's ahead for us and our children. So it makes it all the more important that you think about today while we're still here. And today, you can send somebody an emotional bombshell in this world.Back now to Major Ed Dames. Major, so you can look to the left, you can calibrate with history, and then let us now again look to the right. Again, hearkening back to what ABC ran about the farm belt, scared the hell out of me. Then I've got an Omaha Daily Herald story here that says a longer look at Plains climate suggests an unsettling possibility, and they go into exactly the same thing here. Now, one of the things you said to me in the facts you sent that that got us going in the last show, was that was that the jet stream is going to come down on deck, and the jet stream, of course, wriggles and writhes all over the place. But you say it's going to come down on deck, and there will be winds between what 150 and 300 miles an hour on land.
+PSI TECH's Major Ed Dames is my guest, and it's about to get heavier. So as he said, hold on to your hat. As a matter of fact, what you're about to hear will make you question a lot of what's ahead for us and our children. So it makes it all the more important that you think about today while we're still here. And today, you can send somebody an emotional bombshell in this world.
+
+[01:02:30] Art Bell:  
+Back now to Major Ed Dames. Major, so you can look to the left, you can calibrate with history, and then let us now again look to the right. Again, hearkening back to what ABC ran about the farm belt, scared the hell out of me. Then I've got an Omaha Daily Herald story here that says a longer look at Plains climate suggests an unsettling possibility, and they go into exactly the same thing here. Now, one of the things you said to me in the facts you sent that that got us going in the last show, was that was that the jet stream is going to come down on deck, and the jet stream, of course, wriggles and writhes all over the place. But you say it's going to come down on deck, and there will be winds between what 150 and 300 miles an hour on land.
 
 [01:03:27] Edward A. Dames:  
 Well, watch the jet stream. It's a really good indicator for how chaotic the atmosphere is going to quickly become, and it will. It may not come all the way down to the deck, but it'll come close enough to provide to furnish us with some very heavy duty microbursts and some vicious storms. High, high, very serious winds. You'll need to be underground or in very solid structures when this happens. But moreover, the skies will become very dark over the mid latitudes where these winds are high, and that's going to preclude growing crops the way we do now. There'll be no light.
@@ -563,13 +555,13 @@ Now we're looking at high winds beginning in about four and a half to six years,
 Oh, you know what's interesting? You should mention that because another news story that popped up a couple of days ago on Reuters was our government has suddenly cut loose with about 250 million dollars, a quarter billion dollars, to establish 12 early warning centers for new disease around the world, Major. There's a quarter billion dollars, serious amount of money to cut loose with in times like these. Early warning centers for disease, and they're going to be looking for new stuff popping up. And I said at the time, these guys have got to know something we don't.
 
 [01:05:57] Edward A. Dames:  
-Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They they mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to to produce vaccines fast enough. They're they're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
+Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They they mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to to produce vaccines fast enough. They're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
 
 [01:06:38] Art Bell:  
 Have we already have we overused antibiotics? Is that the problem, or is there another profound change that's coming, even even beyond that problem? As
 
 [01:06:52] Edward A. Dames:  
-Far as we know in the company, it appears that it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in in the last few millennia.
+Far as we know in the company, it appears that it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in in the last few millennia.
 
 [01:07:33] Art Bell:  
 So you're saying that what is occurring to our upper stratosphere atmosphere is like a cancer that once begun is going to eat everything alive before it's done.
@@ -637,11 +629,7 @@ That's true.
 [01:12:39] Edward A. Dames:  
 Okay. They also have snowpack and glaciers, which provide a good source of water.
 
-[01:12:44] Art Bell:  
-You
-
-[01:12:44] Edward A. Dames:  
-Know, unknown quantity, and water is going to be a real problem. So, and then the other reason is those climates are cold, generally speaking, cold enough so that these bacteria remain fairly dormant in those environments. Because I am telling you that bacteriological mutations are going to be a real big problem. It's nature carrying out bacteriological warfare against us, like Mother Nature or the Earth administering antibiotics to itself, antibio, and and we may be the disease in this case.
+You Know, unknown quantity, and water is going to be a real problem. So, and then the other reason is those climates are cold, generally speaking, cold enough so that these bacteria remain fairly dormant in those environments. Because I am telling you that bacteriological mutations are going to be a real big problem. It's nature carrying out bacteriological warfare against us, like Mother Nature or the Earth administering antibiotics to itself, antibio, and and we may be the disease in this case.
 
 [01:13:23] Art Bell:  
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
@@ -707,7 +695,7 @@ Well, I would think the people that know your track record, the people that you 
 That was an old boy network consisting of captains of industry that did contract the military-industrial complex. Yes, many government officials are or there are too many congressmen, and so there is there is some there is an audience for that kind of thing. Yes.
 
 [01:19:37] Art Bell:  
-What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watch the Weather Channel by the day, and I've I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the the beginning of this, I take it.
+What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watch the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the the beginning of this, I take it.
 
 [01:20:07] Edward A. Dames:  
 Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very very serious conditions environmentally.
@@ -724,7 +712,7 @@ Spies.
 That's what they called it, The Real X Files. They said that, or they asked you, well, okay, then why haven't you predicted the stock market? Why haven't you predicted lottery numbers? And your answer was that those are very small spikes in the future, and that they're much harder to read, and that you see the larger events much more clearly. Is that true?
 
 [01:21:06] Edward A. Dames:  
-Very clearly. Our students early in the game can can take a look at large earthquakes, volcanism, those kind of things quite easily because the event's happening now. It's a huge event. All of us are events, really, but that's an event that geological, geophysical events are very big. It's as if our unconscious is alerting us to, for survival reasons, to be on the lookout for these kind of things, like maybe we're we're tuned into cataclysms of a geophysical nature more than we are other things. But that's just speculation on my part.
+Very clearly. Our students early in the game can can take a look at large earthquakes, volcanism, those kind of things quite easily because the event's happening now. It's a huge event. All of us are events, really, but that's an event that geological, geophysical events are very big. It's as if our unconscious is alerting us to, for survival reasons, to be on the lookout for these kind of things, like maybe we're tuned into cataclysms of a geophysical nature more than we are other things. But that's just speculation on my part.
 
 [01:21:44] Art Bell:  
 All right, not speculation is something we're going to talk about next. And as you know, I live adjacent to. In fact, we are the closest broadcast facility to an area called Area 51. It has been the object of great fascination for American people for a very long time. And you know something about Area 51, don't you?
@@ -847,13 +835,7 @@ Which was fairly poorly written, but he talked about a UFO working group in the 
 Right.
 
 [01:31:14] Edward A. Dames:  
-I was a member of that. We even had a cover name for it to disguise ourselves. We call ourselves the Advanced Theoretical Physics Working Group,
-
-[01:31:21] Art Bell:  
-And
-
-[01:31:21] Edward A. Dames:  
-We and essentially we had no charter to look at the UFO phenomena. There was no money. There was no charter. We tried to hide our activities under General Iverson's Star Wars program, the SDI program, essentially attempting to develop software that could recognize something, differentiate between alien, airliner, satellite, those kinds of things. And those members were military officers. I was the youngest, the junior officer at the time, and there were members of the military-industrial community that were there too, Lockheed, Missile and Space, McDonnell Douglas, companies of that ilk. And we were a bunch of wild and crazy guys who were sincerely interested in looking at this phenomenon, but could not coax money out of presidents or services to really do anything with it. Why? Because there's no charter after Project Blue Book and a few follow-on projects, there's really no national security threat there, and the Department of Defense and the intelligence agencies are tasked with protecting the nation against other nations or potential adversaries.
+I was a member of that. We even had a cover name for it to disguise ourselves. We call ourselves the Advanced Theoretical Physics Working Group, and we and essentially we had no charter to look at the UFO phenomena. There was no money. There was no charter. We tried to hide our activities under General Iverson's Star Wars program, the SDI program, essentially attempting to develop software that could recognize something, differentiate between alien, airliner, satellite, those kinds of things. And those members were military officers. I was the youngest, the junior officer at the time, and there were members of the military-industrial community that were there too, Lockheed, Missile and Space, McDonnell Douglas, companies of that ilk. And we were a bunch of wild and crazy guys who were sincerely interested in looking at this phenomenon, but could not coax money out of presidents or services to really do anything with it. Why? Because there's no charter after Project Blue Book and a few follow-on projects, there's really no national security threat there, and the Department of Defense and the intelligence agencies are tasked with protecting the nation against other nations or potential adversaries.
 
 [01:32:32] Art Bell:  
 Right.
@@ -886,7 +868,7 @@ Doesn't look. It's a good point, and after all, it did come down at Edwards, whi
 That's correct.
 
 [01:36:24] Art Bell:  
-So you're you're saying that's one of ours.
+So you're saying that's one of ours.
 
 [01:36:27] Edward A. Dames:  
 Yeah yeah, that was one of ours. That was one of our prototypes, and and that was the beginning of the end of the Blackbird program.
@@ -1249,7 +1231,10 @@ Ah, the pleasure's been mine.
 All right, take care.
 
 [01:59:55] Art Bell:  
-That's right. Sometimes there's no need to speak, but this is a talk show, so we have try to do something. God, I love this song. All right, let's look at the news briefly and brief. The FBI, the FBI is has made some statements that the FBI never makes concerning now the files that were sent to the White House on how many four hundred and eight now I think they believe generally Republicans late ninety three early ninety four. The FBI's director Free said, " Quote: Without justification, the files were released, given to the White House, used by the White House without justification served no official purpose. I repeat, this is the director of the FBI saying the files served no official purpose. He said the acquisitions were egregious. These are strong words, egregious violations of privacy. He said the system of requesting files, quote, listen to this, relied on good faith and honor. Unfortunately, the FBI and I, meaning Director Free, were victimized. Victimized, and I promise the American people that it will not happen again on my watch. My God, that's a strong statement from the FBI. The White House flinched hard. They're freaked out and sort of said that they disagreed with Director Freeze's statement about victimization. So this one hit the White House very hard. They have apologized to those people whose names were in those files. Bob Dole is going to use it as a campaign issue. The White House, of course, says it was a low-level military functionary that did this. They weren't used for anything. So I wonder what you all think. Would you say, would you say that that's the truth? That it was nothing but an innocent faux pas, or would you say, my my my, very suspicious, or would you say, this smacks of very political police state action? Brief note on the Freeman. Yes, as you well know, the Freemans are out, still not Freeman. You know, through all this thing, they've called themselves the Freeman. They haven't been free anywhere along the line. They weren't free when they were.Sitting in those farmhouses, issuing their loans, writing their checks-they weren't free then. They weren't free when the FBI got onto them, and they're not free now. So the Freemen aren't so free. They-they went to court yesterday, and interesting Flag Day, you know, Flag Day, you know, that was Flag Day, and you know what they did? They went into court. One of them, one of them said to the judge, " I mean, there were many egregious violations in court. Dumb things that they they brought up, but the dumbest and the biggest mistake, in my opinion, was one of the Freemen, so-called, addressing the judge, said that flag, referring to the American flag which we have in courtrooms, is not my flag. Not my flag. And the judge turned around, or I guess he didn't have to turn around. He was facing the free man. And said, you know, a couple of my relatives died for that flag. And so it looks like it's going to be a pretty rough go of it in court with this free man business. It's going to be interesting to watch. We will return in a moment.And back we go on the first-time caller line. You are on the air. Hi.
+That's right. Sometimes there's no need to speak, but this is a talk show, so we have try to do something. God, I love this song. All right, let's look at the news briefly and brief. The FBI, the FBI is has made some statements that the FBI never makes concerning now the files that were sent to the White House on how many four hundred and eight now I think they believe generally Republicans late ninety three early ninety four. The FBI's director Free said, " Quote: Without justification, the files were released, given to the White House, used by the White House without justification served no official purpose. I repeat, this is the director of the FBI saying the files served no official purpose. He said the acquisitions were egregious. These are strong words, egregious violations of privacy. He said the system of requesting files, quote, listen to this, relied on good faith and honor. Unfortunately, the FBI and I, meaning Director Free, were victimized. Victimized, and I promise the American people that it will not happen again on my watch. My God, that's a strong statement from the FBI. The White House flinched hard. They're freaked out and sort of said that they disagreed with Director Freeze's statement about victimization. So this one hit the White House very hard. They have apologized to those people whose names were in those files. Bob Dole is going to use it as a campaign issue. The White House, of course, says it was a low-level military functionary that did this. They weren't used for anything. So I wonder what you all think. Would you say, would you say that that's the truth? That it was nothing but an innocent faux pas, or would you say, my my my, very suspicious, or would you say, this smacks of very political police state action? Brief note on the Freeman. Yes, as you well know, the Freemans are out, still not Freeman. You know, through all this thing, they've called themselves the Freeman. They haven't been free anywhere along the line. They weren't free when they were. Sitting in those farmhouses, issuing their loans, writing their checks-they weren't free then. They weren't free when the FBI got onto them, and they're not free now. So the Freemen aren't so free. They-they went to court yesterday, and interesting Flag Day, you know, Flag Day, you know, that was Flag Day, and you know what they did? They went into court. One of them, one of them said to the judge, " I mean, there were many egregious violations in court. Dumb things that they they brought up, but the dumbest and the biggest mistake, in my opinion, was one of the Freemen, so-called, addressing the judge, said that flag, referring to the American flag which we have in courtrooms, is not my flag. Not my flag. And the judge turned around, or I guess he didn't have to turn around. He was facing the free man. And said, you know, a couple of my relatives died for that flag. And so it looks like it's going to be a pretty rough go of it in court with this free man business. It's going to be interesting to watch. We will return in a moment.
+
+[02:04:43] Art Bell:  
+And back we go on the first-time caller line. You are on the air. Hi.
 
 [02:04:48] Caller 1 (Dan):  
 Hello, my name is Dan. I'm calling from Maui.
@@ -1453,7 +1438,7 @@ Fun. Sorry to laugh. Don't
 Be sorry.
 
 [02:14:07] Art Bell:  
-I think it's funny. All right, so you got smushed. You're you're going to get smushed now. Don't tell me that wouldn't ruin your next four months.
+I think it's funny. All right, so you got smushed. You're going to get smushed now. Don't tell me that wouldn't ruin your next four months.
 
 [02:14:15] Caller 2:  
 No, I don't think it would. I think what it would do is give me time enough to get everything in order.
@@ -1576,10 +1561,7 @@ Look, I could not possibly do so well as what Mr. Clinton is doing himself right
 Yeah.
 
 [02:18:23] Caller 3 (Charlie):  
-Well, let me say, let me say lastly, let me say lastly
-
-[02:18:26] Caller 3 (Charlie):  
-On that.
+Well, let me say, let me say lastly, let me say lastly on that.
 
 [02:18:27] Art Bell:  
 Is this your last gasp?
@@ -1599,7 +1581,6 @@ A severe beating. Goodbye, Charlie. There is sort of a you can tell when he feel
 [02:21:16] Art Bell:  
 Can you imagine daughters of a preacher man? Come on, wake up. This gets blood going, guaranteed. Adrenaline, it's gotta be pumping. Pointer Sisters.
 
-[02:21:53] Art Bell:  
 It never fails for me.
 
 [02:22:01] Art Bell:  
@@ -1608,8 +1589,7 @@ Ah, that's good.
 [02:22:02] Art Bell:  
 Did not tell you live for today. What is it about this song I love so much?It's just sort of me, you know. And then of course, there's that piano part. I gotta get to the piano part. Then I'll let it go.
 
-[02:22:43] Art Bell:  
-It's all about letting go. And living every day as if it was your last. Now listen to this. I love the piano. And they're laying it down. I mean, listen, come on now. This guy's getting down.Don't you like piano? I do. Anyway, back to the lines west of the Rockies. You're on the air. Good morning.
+It's all about letting go. And living every day as if it was your last. Now listen to this. I love the piano. And they're laying it down. I mean, listen, come on now. This guy's getting down. Don't you like piano? I do. Anyway, back to the lines west of the Rockies. You're on the air. Good morning.
 
 [02:23:23] Caller 4:  
 Well, hello, Art. Hi. What a show this week!
@@ -1663,7 +1643,7 @@ Oh,
 Maya Angelou.
 
 [02:25:06] Art Bell:  
-I would love to have some comics on. I have Maya Angelou. Look, you you name them, I'll I'll consider them.
+I would love to have some comics on. I have Maya Angelou. Look, you you name them, I'll consider them.
 
 [02:25:12] Caller 4:  
 Yeah.

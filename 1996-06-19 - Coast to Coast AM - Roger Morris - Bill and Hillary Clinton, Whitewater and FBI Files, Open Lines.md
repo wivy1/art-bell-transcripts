@@ -94,7 +94,7 @@ Well, I know there are predictions that he would resign or that he this would re
 I know they said Ronald Reagan was a Teflon president. This this fellow has two coatings at least.
 
 [00:19:52] Roger Morris:  
-Well, I think he has at least nine lives, and I'm not sure we're we're seeing some of those being spent right now. But but this is a as a headline in a recent British publication put it. This is a hard dog to get off the porch.
+Well, I think he has at least nine lives, and I'm not sure we're seeing some of those being spent right now. But but this is a as a headline in a recent British publication put it. This is a hard dog to get off the porch.
 
 [00:20:06] Art Bell:  
 All right, Roger Morris, hang loose. We'll be right back to you. Bottom of the hour, break time.
@@ -153,7 +153,7 @@ Absolutely. You know, that's a that's an often missed point. I think in the in t
 Is there any turning back or covering up now for the president, or is it inevitable that perhaps shortly into the second term, as you predicted, all of this is going to come tumbling down?
 
 [00:30:21] Roger Morris:  
-Well, I don't think there's any way to stop this. I think she has she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've we've been talking about
+Well, I don't think there's any way to stop this. I think she has she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've been talking about
 
 [00:31:04] Art Bell:  
 So far. Remarkable. What about Mr. Clinton's very early life? He had a very troubled family life, didn't he? And and does that tell us why he acts the way he does today?
@@ -195,9 +195,9 @@ I think that's true. I think that they're... I don't... I don't think it's a mat
 Maybe it's because, Roger, the American people care mostly about one thing, their own pocketbook. And while there are worries and concerns and frights of job loss out there, basically, Mr. Clinton, President Clinton, has been lucky. The economy has been sailing right along. Stock stock market is up. Interest rates remain fairly low. The normal measure of you know, are you better off than you were four years ago? And about eighty some percent of the American people say they are, and that's what's going to reelect this president. So is he lucky, Bill?
 
 [00:37:29] Roger Morris:  
-I think he is, but you know we're we're whistling through the graveyard here, as as you well know. There are a number of very ominous trends at work, and you can't be certain at all that that these short term gains are are going to last. And I think most Americans feel that as well. They don't often connect, however, their own pocketbooks to the political process in Washington, and it couldn't the connection could not be more direct. The special interest government that that really rules in Washington these days, with both the Democrats and the Republicans, ultimately affects every American in the pocketbook. It's it it is a life and death matter.
+I think he is, but you know we're whistling through the graveyard here, as as you well know. There are a number of very ominous trends at work, and you can't be certain at all that that these short term gains are are going to last. And I think most Americans feel that as well. They don't often connect, however, their own pocketbooks to the political process in Washington, and it couldn't the connection could not be more direct. The special interest government that that really rules in Washington these days, with both the Democrats and the Republicans, ultimately affects every American in the pocketbook. It's it it is a life and death matter.
 
-When they draw those connections, when they see how corrupted the process has become. I think they may be willing to act. I when I say I'm an independent, I I think I'm very much an independent on the matter of simply restoring the democratic process. We can debate what policy solutions may be may be best once we've we've got a democracy back. But we're we're a long way from that.
+When they draw those connections, when they see how corrupted the process has become. I think they may be willing to act. I when I say I'm an independent, I I think I'm very much an independent on the matter of simply restoring the democratic process. We can debate what policy solutions may be may be best once we've got a democracy back. But we're a long way from that.
 
 [00:38:27] Art Bell:  
 It's that bad? We don't have in effect a democracy.
@@ -380,7 +380,6 @@ Yes, sir.
 [00:56:42] Caller 4 (Bernard):  
 Mr. Morris, my question for you: You've already answered the first one. If Hillary Clinton is indicted, Bill Clinton will not resign.
 
-[00:56:50] Caller 4 (Bernard):  
 But what is their objective after re-election?
 
 [00:56:56] Art Bell:  
@@ -531,7 +530,7 @@ All right, wildcard line. You're on the air with Richard Morris. Hi,
 Richard. I thought it was Roger.
 
 [01:07:43] Art Bell:  
-No, Roger. Yes, you're you're correct. I'm incorrect. Roger Morris. Go right ahead.
+No, Roger. Yes, you're correct. I'm incorrect. Roger Morris. Go right ahead.
 
 [01:07:49] Caller 8 (Jim):  
 Hi, Art. Hi, Roger. This is Jim out in L.A. Last time I was on, I was shouting against the skinhead. I'd like to go over Clinton's presidency. You know, domestic. You know, it seems like unemployment's down, stock market's booming, trends are less government. 
@@ -594,7 +593,7 @@ And I'm just saying that what amazes me, and in fact, Roger, here's my compromis
 All right. I, I think we get the idea. It's a fair question, Roger. What about that?
 
 [01:15:12] Roger Morris:  
-Well, I I certainly am not going to vote for Bill Clinton, and I I I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of of this system in so many ways. I think that's why we've we've got to to face up to the problem in both parties and and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
+Well, I I certainly am not going to vote for Bill Clinton, and I I I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of of this system in so many ways. I think that's why we've got to to face up to the problem in both parties and and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
 
 [01:15:48] Art Bell:  
 Roger, who do you like?
@@ -915,7 +914,6 @@ He's a very intelligent individual, and I'm a I am a psychic. I'm a mental telep
 [01:40:29] Art Bell:  
 Wait a minute. Wait a Wait a minute! Wait a minute! Turn your radio off, dear. It's number one. Number two. Now wait a minute.
 
-[01:40:35] Art Bell:  
 Turn that radio off. Turn that radio off, Bill. Now you've you you say you have spoken to the chupacabra?
 
 [01:40:41] Caller 15 (Holly):  
@@ -1005,7 +1003,6 @@ I don't know, not really. kind of.
 [01:43:33] Art Bell:  
 Okay, I understand.
 
-[01:43:35] Art Bell:  
 So it's just one of those things that is.
 
 [01:43:39] Caller 15 (Holly):  
@@ -1115,7 +1112,6 @@ Well, now don't don't give away the answer.
 [01:46:01] Caller 17:  
 No, I'm not.
 
-[01:46:01] Caller 17:  
 I'm not. I'm one of those sort of people. Yeah, I don't
 
 [01:46:04] Art Bell:  
@@ -1529,7 +1525,7 @@ That's what they all say.
 So I've been listening for a while, and mostly in the car and everything. And I have some important questions to ask for my sister. She's doing a.
 
 [01:56:03] Art Bell:  
-A lot of a lot of girls said that to me in a car when I was younger. I've I've never done anything like this before.
+A lot of a lot of girls said that to me in a car when I was younger. I've never done anything like this before.
 
 [01:56:08] Caller 24 (Bonnie):  
 But my sister wanted me to ask you a few questions because she's busy at her art table right now.
@@ -2282,7 +2278,7 @@ They had something called the Woodpecker.
 Well,
 
 [02:22:43] Art Bell:  
-over-the-horizon radar, which also saturates, absolutely saturates the ionosphere with energy, but not to the degree that the HAARP project would do so.
+Over-the-horizon radar, which also saturates, absolutely saturates the ionosphere with energy, but not to the degree that the HAARP project would do so.
 
 [02:22:55] Caller 33:  
 Okay, well, this thing was called something about the Tesla coil. Have you ever heard of it?
@@ -2302,7 +2298,6 @@ Yes. So, are we looking at a man-made type of condition, or is you know that jus
 [02:23:54] Art Bell:  
 I don't know. If he was here, we could ask him. Can't feel it. Radiation every day. We're all being irradiated. The very voice that is modulated on the carriers that carry my voice to you, radiation, right through your body, like a hot knife through butter, every day, day in and day out, relentlessly.
 
-[02:24:17] Art Bell:  
 It's driving you crazy. East of the Rockies, you're on the air. Pancake. Pancake. That's all he said. Wildcard line, you're on the air.
 
 [02:24:29] Caller 34 (Mike):  
@@ -2435,10 +2430,7 @@ That's right, and these guys are stupid, you know? And let, I mean, let me tell 
 Yeah I I really thought those days had almost gone, but I guess maybe not in Portland.
 
 [02:30:03] Caller 35 (Blaze):  
-No,
-
-[02:30:03] Caller 35 (Blaze):  
-Portland is is a mecca of stupidity as far as I'm concerned. But I mean, there's a lot of nice people here too. Don't get me wrong, but there's there's a lot of stupidity from what I feel is just the the liberalism and the lack of sophistication up here. So,
+No, Portland is is a mecca of stupidity as far as I'm concerned. But I mean, there's a lot of nice people here too. Don't get me wrong, but there's there's a lot of stupidity from what I feel is just the the liberalism and the lack of sophistication up here. So,
 
 [02:30:17] Art Bell:  
 Well, I really appreciate your call. Thank you. Thanks. And guys, remember what it is she says you're doing to yourself. How do you know when you've smoked too much marijuana. Well, you go to your doctor's office and he urges you to do a frequent self-examination. West of the Rockies, you're on the air. Hello.
@@ -2495,7 +2487,7 @@ Yeah, Jesus was.
 I know [unclear: the dead]. I know...
 
 [02:32:18] Caller 36 (Mitch, the Magic Christian):  
-He called himself the firstborn among many brethren, and he showed his glorified body. It was an unusual body, in that he could walk through walls, and yet he still could say to doubting Thomas, " Here, feel the the the hole in my hand and the hole in my side from the wounds." So you've you've got, or he also it also said that he wasn't recognized by some people, so he had the power to you know, either cloud men's minds or.
+He called himself the firstborn among many brethren, and he showed his glorified body. It was an unusual body, in that he could walk through walls, and yet he still could say to doubting Thomas, " Here, feel the the the hole in my hand and the hole in my side from the wounds." So you've got, or he also it also said that he wasn't recognized by some people, so he had the power to you know, either cloud men's minds or.
 
 [02:32:50] Art Bell:  
 Well, I don't want to be around when they come up. That's all I've got to say. East of the Rockies, you're on the air. Hello.

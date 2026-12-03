@@ -58,7 +58,6 @@ No, of course we don't. Right. And we're sort of not supposed to. These things g
 [00:26:09] Caller 2:  
 Well, it sounds similar to a convection where the north would be like the top of a surface water, and the South Pole sounds like the bottom, and that the currents are convectioning water across the surface of the Earth like that.
 
-[00:26:21] Caller 2:  
 It might be some. It might be electromagnetic, you know. But it sounds like, you know, we might end up in a hot state or a cold state.
 
 [00:26:30] Art Bell:  
@@ -196,11 +195,7 @@ So that kind of doesn't exactly jibe with the domestic, does it?
 [00:33:00] Art Bell:  
 No, it doesn't. But the letters that were received and mailed from New Jersey do.
 
-[00:33:10] Art Bell:  
-And
-
-[00:33:10] Art Bell:  
-And the late news I had is that I read last night, which is literally suggesting that we haven't seen any arrests yet in this because basically it's one of our own scientists that has gone mad. I mean, they're really suggesting that this comes from the BBC News. And when I have time, I'll go over it again with you. But there is so much overwhelming environmental news tonight that that's probably where we're going to be for a while. Wildcard line, you're on the air. Hello.
+And and the late news I had is that I read last night, which is literally suggesting that we haven't seen any arrests yet in this because basically it's one of our own scientists that has gone mad. I mean, they're really suggesting that this comes from the BBC News. And when I have time, I'll go over it again with you. But there is so much overwhelming environmental news tonight that that's probably where we're going to be for a while. Wildcard line, you're on the air. Hello.
 
 [00:33:48] Caller 6 (Damien):  
 Hi, Art. How you doing?
@@ -473,7 +468,7 @@ Well, so the Ross Ice Shelf is a lot further south. We there are sort of three d
 Right.
 
 [00:58:23] Christina L. Hulbe:  
-The breakup of you know these don't affect sea level at all, but we've got what we call fringing ice shelves, which are these fairly small ice shelves around the perimeter of Antarctica, like the Larsen A, like the Larsen B, Larsen C. We've got glaciers, like say the glaciers that we're used to thinking of in Alaska or in Greenland, that flow down to the ocean, go afloat, and the the downstream end, what we call the glacier tongue, actually goes afloat on the ocean. So that's the second kind of floating ice mass we have. There was a iceberg calving event from one of those sometime, I guess, last week or last couple of weeks that was in the news a little bit too. And then we have a sort of a third category of ice shelf in Antarctica, which are the very very large ice shelves, like the Ross Ice Shelf, the Ronne-Filchner, and the Amery, and those are different. They're they're further south. They're much thicker. They're colder. But additionally, they're the conduit through which a lot of ice in Antarctica ultimately drains out to the ocean. So one of the things, and the ice shelf that you mentioned specifically, has been a focus of a lot of attention. One of the things that these ice shelves potentially do is sort of regulate the rate at which ice is flowing from the grounded ice mass out into the ocean. And in West Antarctica, if you think of the map of Antarctica broadly, there are sort of two geographic provinces: East Antarctica, where most of the ice mass is, then the Transantarctic Mountains splitting the continent and West Antarctica. And the West Antarctic Ice Sheet is much thinner; it's got a very different flow style. That's the ice sheet that drains into the Ross Ice Shelf, into the Ronne-Filchner Ice Shelf. And something that was recognized, really starting back in the old IGY days, so late 1950s, early 1960s, is that the West Antarctic Ice Sheet's flow is different. It's much faster, and a concern was raised, really in the mid-1970s, that changes in the Ross Ice Shelf could affect the rate at which the interior of West Antarctica was draining. That if you removed due to climate warming, the the Ross Ice Shelf, the ice that's resting on ground, would flow out into the ocean more rapidly, and that you could through that mechanism have an impact on sea level. So that's one of the reasons why we focus on the Ross Ice Shelf in particular.
+The breakup of you know these don't affect sea level at all, but we've got what we call fringing ice shelves, which are these fairly small ice shelves around the perimeter of Antarctica, like the Larsen A, like the Larsen B, Larsen C. We've got glaciers, like say the glaciers that we're used to thinking of in Alaska or in Greenland, that flow down to the ocean, go afloat, and the the downstream end, what we call the glacier tongue, actually goes afloat on the ocean. So that's the second kind of floating ice mass we have. There was a iceberg calving event from one of those sometime, I guess, last week or last couple of weeks that was in the news a little bit too. And then we have a sort of a third category of ice shelf in Antarctica, which are the very very large ice shelves, like the Ross Ice Shelf, the Ronne-Filchner, and the Amery, and those are different. They're further south. They're much thicker. They're colder. But additionally, they're the conduit through which a lot of ice in Antarctica ultimately drains out to the ocean. So one of the things, and the ice shelf that you mentioned specifically, has been a focus of a lot of attention. One of the things that these ice shelves potentially do is sort of regulate the rate at which ice is flowing from the grounded ice mass out into the ocean. And in West Antarctica, if you think of the map of Antarctica broadly, there are sort of two geographic provinces: East Antarctica, where most of the ice mass is, then the Transantarctic Mountains splitting the continent and West Antarctica. And the West Antarctic Ice Sheet is much thinner; it's got a very different flow style. That's the ice sheet that drains into the Ross Ice Shelf, into the Ronne-Filchner Ice Shelf. And something that was recognized, really starting back in the old IGY days, so late 1950s, early 1960s, is that the West Antarctic Ice Sheet's flow is different. It's much faster, and a concern was raised, really in the mid-1970s, that changes in the Ross Ice Shelf could affect the rate at which the interior of West Antarctica was draining. That if you removed due to climate warming, the the Ross Ice Shelf, the ice that's resting on ground, would flow out into the ocean more rapidly, and that you could through that mechanism have an impact on sea level. So that's one of the reasons why we focus on the Ross Ice Shelf in particular.
 
 [01:01:05] Art Bell:  
 Uh huh. How much of an effect on sea level?
@@ -751,7 +746,6 @@ Are you wanting to go back to the Antarctic?
 [01:35:25] Christina L. Hulbe:  
 Oh, every autumn when my friends and associates are getting ready to head south, there's some little part of my heart that wishes I was going with them. That wants to go along.
 
-[01:35:37] Christina L. Hulbe:  
 Oh, so I yeah I did I did two field seasons in Antarctica when I was first starting my graduate career, and I haven't been back since. And I I got into the business of doing numerical modeling because one of the things that happens when you do field work is that there's a finite number of questions that you can ask because there are a finite number of measurements you can make, but you know the the world is big and the questions are grand, and when you keep asking questions, you you have to turn to some other avenue to try to answer them. That's really what inspired me to learn about numerical modeling and go this direction. But most glaciologists, we come from physics, math, geology backgrounds, but almost all of us have that that love of the field work within us, and I certainly have that. And someday,
 
 [01:36:33] Art Bell:  
@@ -1259,7 +1253,6 @@ That's a possibility. [unclear: That]...
 [02:13:12] Art Bell:  
 I haven't heard.
 
-[02:13:13] Art Bell:  
 Anything is possible. Sure. And the Russians, you know,
 
 [02:13:16] Caller 17 (Jim):  
@@ -1397,7 +1390,6 @@ It really moved. Yes.
 [02:17:56] Caller 19:  
 Oh well, I wonder what would happen to Hawaii if it fell off.
 
-[02:18:03] Caller 19:  
 Would it? Would the water?
 
 [02:18:04] Art Bell:  
@@ -1535,7 +1527,6 @@ That the actual heat causes global warming, or whatever you want, or or the poll
 [02:26:41] Art Bell:  
 The pollution of heat in an area. Well, there are many people who feel that pollution or greenhouse gases are causing the warming that's contributing to the melting that so dramatically was demonstrated as Larsen B disintegrated. You've got to take a look at that.
 
-[02:29:15] Art Bell:  
 As I review this article about the experiment going on between the psychics represented by Joseph W. McMoneagle and Edwin C. May, this incredible experiment, it makes me think I should have one or both of these gentlemen on the air, and I think we can probably arrange that. "Parapsychologist Tells of Sixth Human Sense" is the name of the article, and it really suggests me that I ought to have one of them on the air and talk about this, because if we have a few seconds warning of something really tragic about to befall us, then to me it suggests possibility that we have warning of larger global-scale events, some sort of, some sort of warning, some sort of feeling. You know, they call it the hair on the back of your neck standing up, or you can call it whatever you want. But we sort of have that feeling, some of us. And back into the night with all of you, we go to east of the Rockies. First, I guess you're on the air. Good morning.
 
 [02:30:24] Caller 24 (David):  
@@ -1590,7 +1581,7 @@ All right,
 All right. Well, Art, take care, and I'll let you go.
 
 [02:31:39] Art Bell:  
-Okay, you take care too. No, that's one I haven't seen, and really, really, really want to see. What they did do is the people who, and I'll show you tomorrow night, the people who are promoting the Time Machine movie, sent me a package today. Really cool stuff. I'm going to try and put some of it on the webcam. As a matter of fact, perhaps when I get off here in about 20 minutes, I'll put one up. Really, just incredibly cool. They they sent this watch on a chain that is just so awesome, and I'll try and take a very good close-up of it and put it on the webcam, and then some of the other cool stuff they sent me, I'll I'll show you. West of the Rockies, you're on the air. Hello.
+Okay, you take care too. No, that's one I haven't seen, and really, really, really want to see. What they did do is the people who, and I'll show you tomorrow night, the people who are promoting the Time Machine movie, sent me a package today. Really cool stuff. I'm going to try and put some of it on the webcam. As a matter of fact, perhaps when I get off here in about 20 minutes, I'll put one up. Really, just incredibly cool. They they sent this watch on a chain that is just so awesome, and I'll try and take a very good close-up of it and put it on the webcam, and then some of the other cool stuff they sent me, I'll show you. West of the Rockies, you're on the air. Hello.
 
 [02:32:25] Caller 25:  
 Good evening.
@@ -1623,7 +1614,7 @@ Right, and I was wondering also with the Arctic melting, what's it what's it goi
 I know. Well, if you listen carefully to what she said, she is of course you know a very conservative scientist. But if you listen carefully, she said that migration patterns, insects, everything is going to be affected by the changes that are now.
 
 [02:33:29] Caller 25:  
-Yeah, they're they're all changing.
+Yeah, they're all changing.
 
 [02:33:30] Art Bell:  
 Yeah.
@@ -1662,7 +1653,7 @@ And so now they've got their own show.
 Now they finally gave them their own shows. All right. And they love you, Art. And if you ever tune in on 10 p.m. Friday nights, and it's the shortwave dial 7.415. Okay,
 
 [02:36:14] Art Bell:  
-That'd be that'd be 7 o'clock here, right? You're you're quoting East Coast times.
+That'd be that'd be 7 o'clock here, right? You're quoting East Coast times.
 
 [02:36:18] Caller 26:  
 I'm talking Eastern time.

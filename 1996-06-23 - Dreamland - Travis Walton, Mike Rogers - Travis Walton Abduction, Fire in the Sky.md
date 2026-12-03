@@ -257,10 +257,7 @@ Well, I'm probably in between there.
 Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let things go where it needed to be. You know, it wasn't a bossy boss,
 
 [00:15:22] Mike Rogers:  
-But I
-
-[00:15:23] Mike Rogers:  
-Was stern but but easygoing.
+But I was stern but but easygoing.
 
 [00:15:26] Art Bell:  
 During the fair, huh? All right, I was just trying to determine. So somebody else really was the first one to speak up and say, hey, you know, we better go back and pick up Travis's body or whatever's left of him, or something.
@@ -437,7 +434,7 @@ So everybody knows everybody's business. Pretty much. Yeah. Anyway, yeah.
 It was in that respect. It was your typical small town.
 
 [00:31:28] Art Bell:  
-Sure.Travis was gone a total of how many days?
+Sure. Travis was gone a total of how many days?
 
 [00:31:33] Mike Rogers:  
 Five days, six hours, and some odd minutes.
@@ -512,7 +509,7 @@ It was. It seemed hot. I was having trouble breathing. I was struggling to catch
 And what kind of object
 
 [00:35:04] Travis Walton:  
-Across? Well, it was just a. I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general.Curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I I sort of staggered back, huh, away from them.
+Across? Well, it was just a. I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I I sort of staggered back, huh, away from them.
 
 [00:35:40] Art Bell:  
 Sure,
@@ -685,8 +682,7 @@ Of course.
 [00:48:08] Travis Walton:  
 And so I resolved to not tamper with that anymore.
 
-[00:48:13] Travis Walton:  
-I I went to see if I could open the door. What I took to be doorways, and I didn't really find a button or a knob or any way to open it. I tried to to look through the crack. I couldn't detect any light coming through or even any air coming. I was considering.Pushing more buttons, when something caught my attention, probably a change in light or maybe a sound from the doorway, and I saw what I took right away to be a human being standing in the door, a man standing there with a helmet on his head, and I ran up to him and just started, you know, yelling all these questions, and he didn't respond to me. But
+I I went to see if I could open the door. What I took to be doorways, and I didn't really find a button or a knob or any way to open it. I tried to to look through the crack. I couldn't detect any light coming through or even any air coming. I was considering pushing more buttons, when something caught my attention, probably a change in light or maybe a sound from the doorway, and I saw what I took right away to be a human being standing in the door, a man standing there with a helmet on his head, and I ran up to him and just started, you know, yelling all these questions, and he didn't respond to me. But
 
 [00:49:13] Art Bell:  
 Where am I? Who the hell are you?
@@ -1173,7 +1169,7 @@ Well, maybe it was, but leaving out the hard and physical evidence at least late
 Well, this movie was far from a documentary, and you won't find that there.
 
 [01:19:25] Art Bell:  
-All right, but what we will find is the real truth in your book, by the same name, name Fire in the Sky, and once again we will tell people how to get it in a moment. All right, back, Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
+All right, but what we will find is the real truth in your book, by the same name, name Fire in the Sky, and once again we will tell people how to get it in a moment. All right, back, Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
 
 [01:20:12] Travis Walton:  
 Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed, people would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean. That he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them, in taking off and getting away like that, they they did the only intelligent thing.
@@ -1239,7 +1235,7 @@ Yeah, more than once by people that I feel represented probably a government age
 All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic or evil? What sense?
 
 [01:25:27] Travis Walton:  
-Well, you know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself, and the alien-looking creatures were. It was just so traumatic to me that you know I I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life.But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as, as hostile?
+Well, you know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself, and the alien-looking creatures were. It was just so traumatic to me that you know I I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as, as hostile?
 
 [01:26:29] Art Bell:  
 Right.
@@ -1407,7 +1403,7 @@ Oh, you have reason to believe there may be sort of a a magic day when somebody 
 Well, we've uncovered some leads, and people are uncovering bits, pieces of evidence all the time.
 
 [01:35:27] Mike Rogers:  
-Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're we're being over the years here we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
+Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
 
 [01:35:57] Art Bell:  
 All right, guys. One more time, if you want a signed, an autographed copy of the book, which is quite an offer, and it won't last, give the address one more time.

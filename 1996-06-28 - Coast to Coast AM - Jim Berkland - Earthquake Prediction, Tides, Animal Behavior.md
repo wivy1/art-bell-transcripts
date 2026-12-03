@@ -5,7 +5,10 @@
 **Topics:** Earthquake Prediction, Tides, Animal Behavior  
 
 [00:00:16] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning, as the moon pulls full this weekend, from the Hawaiian and Tahitian island chains eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and a lot of you have been asking for him. I've received fax after fax and phone call and email and where is Jim Berkland? Well, that's who I've got for you tonight, Jim Berkland. He is a California geologist, actually a fascinating, fascinating guy. And I'm going to read you the fax that I received the email actually last night from Jim. Art, I would be pleased to be on your show anytime. This summer can't miss for the West Coast terrestrial tingles. That's in quotes, terrestrial tingles. The word earthquake frightens, he says, some people enough so they wanted me fired after naming and predicting the World Series quake. I was allowed to return to my job as county geologist after two and a half months of suspension after promising, quote, not to predict any more earthquakes on county time, end quote. That we'll find out whether he's on county time right now in a minute. That's when I began my monthly newsletter. He is a fascinating guy, a geologist, a predictor of earthquakes. He is Jim Berkland, and and I'll tell you something, folks. We are entering a particularly interesting time in about an hour. I think it's in about an hour. Jim will tell you all about it. So coming up in a moment, Jim Berkland, geologist, extraordinary.All right, a couple of little announcements here. One, everybody's been asking to see a photograph of my crazy wildcat comet. Comet in what we call the pinky slink position is now to be viewed on my web page as of about an hour ago. Comet's picture for the first time is up there. So those of you want to see comet, there you go. In addition, on my web page, I'm going to give you two reasons to go to the web page tonight. Though Jim Berkland does not have a web page of his own. my webmaster Keith Rowland has located several references to Jim Berkland in earthquake areas of the internet, and there are appropriate links up there now. So if you want to find out more about Jim Berkland, you can do that also on the web page. So my cat Comet and Jim Berkland, not necessarily in that order, up on my web page, which is www. artbell. com. Easy, www. artbell. com. James Berkland. I have in front of me the Who's Who in Science and Engineering, Third Edition award, given to James Berkland. and those included in this award, actually limited those limited to receiving this award, are those individuals who have demonstrated outstanding achievement in their own fields of endeavor, and who have thereby contributed significantly to the betterment of contemporary society. The Marquis Who's Who Award. Now, I wonder if his earthquake predictions got him there. I've got a number of he faxed me zillions of pages today of California headline stuff. For example, Gilroy, the Dispatch, a 7.0 monster. It says back on October 18th of ' 89. geologist is on the money. The story says Jim Berkland would rather have been wrong, but Tuesday's quake made true his prediction, measuring 3.5 to 6.0 on the Richter scale. So, Jim called that one. Or this newspaper headline: California geologist was right on the money with his prediction. And this is the Seattle Times. He's too dignified to say I told you so, but California geologist Jim Berkland did indeed tell us so, and he's got video to prove it. That's the beginning of the article. Or this one from the Times Tribune: Berkland scores again on quake. Earthquake predictor Jim Berkland has scored again. The Santa Clara County geologist who gained notoriety for his World Series earthquake called for an earthquake of between 3.5 and 5.5 to hit within 70 miles of San Jose, January 9th, and/or through the 16th, I believe. And sure enough, 4.2, January 12th, 68 miles south of San Jose. And on and on and on it goes. And the secret, he says, is " sizigi zulubleda." His name is harder to say than " Marseus," " Marseza," " Marseza," " Marseza." I guess that's his name. Nobody could get it right. There's about 25 ways of pronouncing it. How do you pronounce S Y Z Y G Y? What kind of word is that? Jim Berkland, hello.
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning, as the moon pulls full this weekend, from the Hawaiian and Tahitian island chains eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and a lot of you have been asking for him. I've received fax after fax and phone call and email and where is Jim Berkland? Well, that's who I've got for you tonight, Jim Berkland. He is a California geologist, actually a fascinating, fascinating guy. And I'm going to read you the fax that I received the email actually last night from Jim. Art, I would be pleased to be on your show anytime. This summer can't miss for the West Coast terrestrial tingles. That's in quotes, terrestrial tingles. The word earthquake frightens, he says, some people enough so they wanted me fired after naming and predicting the World Series quake. I was allowed to return to my job as county geologist after two and a half months of suspension after promising, quote, not to predict any more earthquakes on county time, end quote. That we'll find out whether he's on county time right now in a minute. That's when I began my monthly newsletter. He is a fascinating guy, a geologist, a predictor of earthquakes. He is Jim Berkland, and and I'll tell you something, folks. We are entering a particularly interesting time in about an hour. I think it's in about an hour. Jim will tell you all about it. So coming up in a moment, Jim Berkland, geologist, extraordinary.
+
+[00:02:28] Art Bell:  
+All right, a couple of little announcements here. One, everybody's been asking to see a photograph of my crazy wildcat comet. Comet in what we call the pinky slink position is now to be viewed on my web page as of about an hour ago. Comet's picture for the first time is up there. So those of you want to see comet, there you go. In addition, on my web page, I'm going to give you two reasons to go to the web page tonight. Though Jim Berkland does not have a web page of his own. my webmaster Keith Rowland has located several references to Jim Berkland in earthquake areas of the internet, and there are appropriate links up there now. So if you want to find out more about Jim Berkland, you can do that also on the web page. So my cat Comet and Jim Berkland, not necessarily in that order, up on my web page, which is www. artbell. com. Easy, www. artbell. com. James Berkland. I have in front of me the Who's Who in Science and Engineering, Third Edition award, given to James Berkland. and those included in this award, actually limited those limited to receiving this award, are those individuals who have demonstrated outstanding achievement in their own fields of endeavor, and who have thereby contributed significantly to the betterment of contemporary society. The Marquis Who's Who Award. Now, I wonder if his earthquake predictions got him there. I've got a number of he faxed me zillions of pages today of California headline stuff. For example, Gilroy, the Dispatch, a 7.0 monster. It says back on October 18th of ' 89. geologist is on the money. The story says Jim Berkland would rather have been wrong, but Tuesday's quake made true his prediction, measuring 3.5 to 6.0 on the Richter scale. So, Jim called that one. Or this newspaper headline: California geologist was right on the money with his prediction. And this is the Seattle Times. He's too dignified to say I told you so, but California geologist Jim Berkland did indeed tell us so, and he's got video to prove it. That's the beginning of the article. Or this one from the Times Tribune: Berkland scores again on quake. Earthquake predictor Jim Berkland has scored again. The Santa Clara County geologist who gained notoriety for his World Series earthquake called for an earthquake of between 3.5 and 5.5 to hit within 70 miles of San Jose, January 9th, and/or through the 16th, I believe. And sure enough, 4.2, January 12th, 68 miles south of San Jose. And on and on and on it goes. And the secret, he says, is " sizigi zulubleda." His name is harder to say than " Marseus," " Marseza," " Marseza," " Marseza." I guess that's his name. Nobody could get it right. There's about 25 ways of pronouncing it. How do you pronounce S Y Z Y G Y? What kind of word is that? Jim Berkland, hello.
 
 [00:06:08] Jim Berkland:  
 Hello, Art. It's from the Greek, zygos, meaning yoked together like a team of oxen.
@@ -260,7 +263,10 @@ So calculate the square miles and look at that load that old Mother Earth has to
 All right. Well, we'll talk about slipping discs in a moment. Relax for a few, and we'll be right back to you. That's why he's here. That's why Jim Berkland is here, a retired California geologist, and he'll tell you about this window that we're moving into right now. Beginning in about half hour, we're moving into this window.
 
 [00:20:32] Art Bell:  
-My guest is retired California geologist Jim Berkland. Many of you know him, many of you don't. Listen carefully, you'll find out about him. Back to him in a moment.Back now to Jim Berkland. Jim,
+My guest is retired California geologist Jim Berkland. Many of you know him, many of you don't. Listen carefully, you'll find out about him. Back to him in a moment.
+
+[00:21:02] Art Bell:  
+Back now to Jim Berkland. Jim,
 
 [00:21:05] Jim Berkland:  
 Yes, sir.
@@ -643,7 +649,6 @@ Well, from a from an engineering standpoint, I've always been asked, what's the 
 [00:38:59] Art Bell:  
 All right. Well, when we come back after the top of the hour, we're going to be on the air, as you must know, there in the Bay Area.
 
-[00:39:07] Art Bell:  
 Huh. And I don't want to scare anybody. In fact, we should issue the standard warning that what we're talking about here is a prediction.
 
 [00:39:14] Jim Berkland:  
@@ -902,7 +907,10 @@ To pick it up straight. It's going to make the water well over the top.
 I've got you. All right, stay put. We'll be right back to you and your calls. Jim Berkland, back in a moment.
 
 [01:00:48] Art Bell:  
-Can you feel it? The hairs on the back of your neck. A little bit, a little bit more hyper than usual, sort of tense. Maybe a headache. Well, we're in a window, a big one. My guest is retired California geologist Jim Berkland, and we'll tell you a little more about Jim Berkland in a moment.Back now to Jim Berkland, who is in fact a retired California geologist. Actually, was employed by a county in California, and he'll tell you all about it in a moment because I'm going to read him a fax, many nice faxes, but I will choose this one just to bring Jim out. Art Jim Berkland is a blowhard. Signed a real geologist, no name, but signed a real geologist. You are a real geologist, aren't you, Jim?
+Can you feel it? The hairs on the back of your neck. A little bit, a little bit more hyper than usual, sort of tense. Maybe a headache. Well, we're in a window, a big one. My guest is retired California geologist Jim Berkland, and we'll tell you a little more about Jim Berkland in a moment.
+
+[01:01:31] Art Bell:  
+Back now to Jim Berkland, who is in fact a retired California geologist. Actually, was employed by a county in California, and he'll tell you all about it in a moment because I'm going to read him a fax, many nice faxes, but I will choose this one just to bring Jim out. Art Jim Berkland is a blowhard. Signed a real geologist, no name, but signed a real geologist. You are a real geologist, aren't you, Jim?
 
 [01:02:00] Jim Berkland:  
 Oh yes, I felt a little pea under my mattress last night.
@@ -1066,7 +1074,6 @@ Radio sickness,
 [01:13:25] Caller 3:  
 A headache or something, and a few days before, yeah, or a week before, a quake would recur.
 
-[01:13:32] Caller 3:  
 Huh. Well, also I wanted to ask Art if he was that on Okinawa. Trying to remember, seventy five, seventy four.
 
 [01:13:42] Art Bell:  
@@ -1510,7 +1517,10 @@ Well, by inspection, you can find that the Salton Sea trough is is out of phase,
 Boy, it's been really moving over there. Jim, hold on, we're at the bottom of the hour. We'll be right back. Retired California geologist Jim Berkland, my guest.
 
 [01:42:13] Art Bell:  
-In the window, as it were, my guest is retired geologist Jim Berkland in California, the Bay Area. So he lives in the area. He talks a lot about. We'll talk more to him in a moment, or I should say, you will. We'll try and get more to the phones as we can.Back now, to Jim Berkland and Jim. Very briefly, before we dive back in here, and I've got a ton of stuff for you. Phone lines are boiling. Let's do it one more time. A lot of people joined us at 1 a.m. Pacific time. We're in a window. We went into a window at midnight that extends now through July 6th, and you have a very specific set of predictions for what's going to occur between now and then. 85% probability. What is that?
+In the window, as it were, my guest is retired geologist Jim Berkland in California, the Bay Area. So he lives in the area. He talks a lot about. We'll talk more to him in a moment, or I should say, you will. We'll try and get more to the phones as we can.
+
+[01:42:51] Art Bell:  
+Back now, to Jim Berkland and Jim. Very briefly, before we dive back in here, and I've got a ton of stuff for you. Phone lines are boiling. Let's do it one more time. A lot of people joined us at 1 a.m. Pacific time. We're in a window. We went into a window at midnight that extends now through July 6th, and you have a very specific set of predictions for what's going to occur between now and then. 85% probability. What is that?
 
 [01:43:19] Jim Berkland:  
 Yes, four main predictions, specific ones for time, place, and magnitude. That within 70 miles of San Jose, California, in the south end of San Francisco Bay, I expect a 3.5 to 6 magnitude quake to occur during that time, and within 140 miles of Los Angeles, the same range and magnitude during the same period, and within 70 miles of Seattle, the same thing. Now the Seattle one, people say, well, they just had the strongest quake in 31 years, so it's easy to hit the aftershocks. Well, my last window was opened on the first of June, and there hadn't been a quake stronger than three since the fifth of June, and on June first, just 20 minutes into my window, they had a 3.2, and that hasn't been exceeded since in June. Then worldwide, most of the major quakes of seven magnitude or greater. About 80% of the major quakes around the world do occur around this Pacific Ring of Fire, that world encircling band of trenches and volcanoes and larger earthquakes. And normally we get 14 major events per year, so about one a month. So with my eight-day window, I have about a one-in-four chance of hitting it just randomly. But I've been hitting three out of four for about 20 years. 22. Yeah, that's
@@ -1686,7 +1696,6 @@ Then I was in Meteor Crater when the first Shoemaker-Levy began to hit Jupiter. 
 [01:52:18] Caller 10:  
 Oh, good.
 
-[01:52:19] Caller 10:  
 Art, I'm a big fan of yours for a couple of years, so I'm thrilled to get through tonight.
 
 [01:52:25] Art Bell:  
@@ -1801,10 +1810,7 @@ Huh?
 Iben Browning. Yes, geographer, meteorologist.
 
 [01:58:54] Caller 11 (Brad):  
-Yes,
-
-[01:58:55] Caller 11 (Brad):  
-We were. I mean, they crammed us through all the earthquake drills you could think of.
+Yes, we were. I mean, they crammed us through all the earthquake drills you could think of.
 
 [01:59:00] Jim Berkland:  
 See, that's helpful as long as it wasn't creating any panic.
@@ -1831,7 +1837,7 @@ In near New Madrid, in Missouri.
 Yeah, it
 
 [01:59:41] Jim Berkland:  
-Was in September, and they said, " Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've you've selected a year in advance.
+Was in September, and they said, " Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
 
 [02:00:11] Art Bell:  
 So that was a big, big miss, is what it was.
@@ -1988,7 +1994,6 @@ Okay.
 [02:05:09] Jim Berkland:  
 And see, we most Most people are going to survive anyway. You just you just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about two feet out of the swimming pool.
 
-[02:05:36] Jim Berkland:  
 We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about ten feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, " Surfs up and jump back in the pool to share in the sloshing."
 
 [02:06:03] Caller 13:  
@@ -2070,7 +2075,7 @@ Okay.
 What I want to say is, Mr.
 
 [02:07:48] Jim Berkland:  
-So you're you're hitching a ride.
+So you're hitching a ride.
 
 [02:07:51] Caller 14 (James):  
 Yeah, Mr. Bruce Cathie of New Zealand talks about the world grid system, and he doesn't talk about tectonic plates. The Russians talk about it too,
@@ -2145,10 +2150,7 @@ Absolutely.
 All right. East of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:10:50] Caller 15 (Sunshine):  
-This is Sunshine, and your guest very interesting. When you spoke of the bird, you
-
-[02:10:56] Caller 15 (Sunshine):  
-Were able to pet the bird.
+This is Sunshine, and your guest very interesting. When you spoke of the bird, you were able to pet the bird.
 
 [02:10:58] Art Bell:  
 Yes.
@@ -2163,10 +2165,7 @@ That that that may be.
 And I wonder if, regarding earthquakes, if they feel certain things in atmosphere to know exactly what it is. All right.
 
 [02:11:33] Jim Berkland:  
-I think they're kind of stunned. There was a lady that had a seeing-eye dog, a German shepherd, and I've heard this now two other times. The night before a strong earthquake, the quakes over in Livermore, her dog developed convulsions, and she thought she was going to lose him. That couldn't see what was wrong, and then after a few hours, he was okay. The next morning, she walked out for a morning walk. She opened up the front door, and
-
-[02:11:59] Jim Berkland:  
-She said it was like almost like opening up an oven door. I felt as if the air were layered. It felt like it had a texture to it. I don't know how to describe it. She said, and then the quake happened. And about two months later, she had moved to another locality south of San Francisco, and they had a 3.8. And I called her, and she said he had convulsions the night before that one too. And then I just read from a seismologist in Mexico City that before the big Mexico quake in 1985, his German shepherd had had convulsions the night before, and he never could understand it. There's electromagnetic energy out there, and it's affecting our nervous systems.
+I think they're kind of stunned. There was a lady that had a seeing-eye dog, a German shepherd, and I've heard this now two other times. The night before a strong earthquake, the quakes over in Livermore, her dog developed convulsions, and she thought she was going to lose him. That couldn't see what was wrong, and then after a few hours, he was okay. The next morning, she walked out for a morning walk. She opened up the front door, and she said it was like almost like opening up an oven door. I felt as if the air were layered. It felt like it had a texture to it. I don't know how to describe it. She said, and then the quake happened. And about two months later, she had moved to another locality south of San Francisco, and they had a 3.8. And I called her, and she said he had convulsions the night before that one too. And then I just read from a seismologist in Mexico City that before the big Mexico quake in 1985, his German shepherd had had convulsions the night before, and he never could understand it. There's electromagnetic energy out there, and it's affecting our nervous systems.
 
 [02:12:41] Art Bell:  
 I I believe that's true. I I firmly believe that's true. East of the Rockies, you're on the air with Jim Berkland. Hi, where are you, please?
@@ -2340,10 +2339,7 @@ Yeah,
 Really bad.
 
 [02:18:36] Jim Berkland:  
-And it was doing that ten years ago, I guess, 1980, when they had a series of six magnitude quakes at the same time as Mount St. Helens erupted, and I
-
-[02:18:46] Jim Berkland:  
-Think there was some relationship there.
+And it was doing that ten years ago, I guess, 1980, when they had a series of six magnitude quakes at the same time as Mount St. Helens erupted, and I think there was some relationship there.
 
 [02:18:49] Art Bell:  
 I wouldn't like that. I wouldn't like ground swelling. West of the Rockies, you're on the air with Jim Berkland. Hi.
@@ -2391,7 +2387,7 @@ Yeah.
 And that accounts for where the water goes, doesn't it, Jim?
 
 [02:20:45] Jim Berkland:  
-Oh sure, that's we're we're the fifth wettest two year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to seven, and so I predicted we would have a five, and it happened already in May. I was 4.8.
+Oh sure, that's we're the fifth wettest two year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to seven, and so I predicted we would have a five, and it happened already in May. I was 4.8.
 
 [02:21:13] Art Bell:  
 So not only do we have the moon, do we have these tidal forces all coming together at once in the window that we're in right now, but we have the northwest, which took probably the biggest soaking that's had in a long time. That's an awful lot coming together.
@@ -2403,13 +2399,7 @@ Oh yes, yeah, and the 5.5 was the strongest quake in 31 years up there. The the 
 Yes.
 
 [02:21:49] Jim Berkland:  
-And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their their equipment, we started back to the town. And they said, " Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And
-
-[02:22:24] Jim Berkland:  
-I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous
-
-[02:22:33] Jim Berkland:  
-48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
+And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their their equipment, we started back to the town. And they said, " Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous 48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
 
 [02:22:37] Art Bell:  
 All right, Jim, hold on. Jim Berkland is my guest. He'll be right back.
@@ -2539,10 +2529,7 @@ Problem.
 Fourth of July, and now she's concerned about traveling.
 
 [02:31:06] Jim Berkland:  
-I'm traveling myself. I'm flying out of San Jose
-
-[02:31:08] Jim Berkland:  
-At this time.
+I'm traveling myself. I'm flying out of San Jose at this time.
 
 [02:31:09] Caller 18 (Ann):  
 Yeah, but you know, she's concerned about it because you know she said this prediction and
@@ -2569,10 +2556,7 @@ Well, when it gets about three point five, you're pretty sure it's a quake. When
 Oh, sure.
 
 [02:32:13] Jim Berkland:  
-Okay, and so I'd been on her show about a week earlier, and when the quake hit, the first call I got was from Laura Lee. Jim, we just heard a big bang, and now my chandelier is kind of waving. I think we had an earthquake, but my husband just thinks a big truck went by. I said it sounds like a quake to me, and
-
-[02:32:29] Jim Berkland:  
-All of a sudden, thing I had another call, and I call answering, and I got the. It was another lady from Seattle who had experienced the quakes and knew it was, and they put the two of them together.
+Okay, and so I'd been on her show about a week earlier, and when the quake hit, the first call I got was from Laura Lee. Jim, we just heard a big bang, and now my chandelier is kind of waving. I think we had an earthquake, but my husband just thinks a big truck went by. I said it sounds like a quake to me, and all of a sudden, thing I had another call, and I call answering, and I got the. It was another lady from Seattle who had experienced the quakes and knew it was, and they put the two of them together.
 
 [02:32:37] Art Bell:  
 And at a seven-point or greater quake, you generally have to do the laundry.
@@ -2802,7 +2786,6 @@ Yes, sir.
 [02:40:24] Caller 21 (Shane):  
 Yes, I have a thought-provoking question that's been bothering me for quite some time.
 
-[02:40:28] Caller 21 (Shane):  
 With the tectonic plate shifting with the continental drift. I've wondered how is it the pyramids are still perfectly in line?
 
 [02:40:37] Jim Berkland:  
@@ -2836,16 +2819,10 @@ How's the early L.A. quake going to affect us?
 All right. If there were a quake in L.A., how would it affect San Diego, depending on magnitude, of course? But say a seven, seven.
 
 [02:41:24] Jim Berkland:  
-Yeah, you're a hundred miles away from downtown Los Angeles, and so the quake would have to be about a five before you even feel it. And the farther you are away from the epicenter, the more of the energy goes into these long-period waves, a slow roller. You don't get the real sharp jostling and everything that you
-
-[02:41:43] Jim Berkland:  
-Do when you're up close. So it's more of a entertainment.
+Yeah, you're a hundred miles away from downtown Los Angeles, and so the quake would have to be about a five before you even feel it. And the farther you are away from the epicenter, the more of the energy goes into these long-period waves, a slow roller. You don't get the real sharp jostling and everything that you do when you're up close. So it's more of a entertainment.
 
 [02:41:48] Art Bell:  
-You
-
-[02:41:49] Art Bell:  
-Know, at the expense of the people to the north. All right, Jim. We've done it. I'm afraid we're about out of time, Jim. And I don't know what to say except, wow! What a program! It's been it's been a real pleasure.
+You Know, at the expense of the people to the north. All right, Jim. We've done it. I'm afraid we're about out of time, Jim. And I don't know what to say except, wow! What a program! It's been it's been a real pleasure.
 
 [02:42:04] Jim Berkland:  
 Well, I'll be a little bit disappointed with this exposure if we don't get some kind of jolts where I expect them.

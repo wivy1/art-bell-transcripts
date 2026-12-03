@@ -355,7 +355,7 @@ And had gotten zero in the way of results or satisfaction.
 So you believe that this was not Cuban? Obviously, you believe this was in the United States, do you think it was being done by an arm of one of our governments?
 
 [00:25:36] Harry Helms:  
-Well, here's how it gets even better, Art. You're you're probably familiar with the principle of the directional AM loop antenna, which lets you reject stations from certain directions and get some rough direction finding on the direction find
+Well, here's how it gets even better, Art. You're probably familiar with the principle of the directional AM loop antenna, which lets you reject stations from certain directions and get some rough direction finding on the direction find
 
 [00:25:53] Art Bell:  
 Or or pick up stations you want to pick up while rejecting the others, or pick up the rejected. And yes, uh huh.
@@ -399,7 +399,6 @@ Well, naturally not.
 [00:27:14] Harry Helms:  
 Then I called the regional enforcement offices in California and then the ones in Nevada. They also knew nothing about it.
 
-[00:27:24] Harry Helms:  
 Then a couple of days later, on the day when I was out, there was a message left for me by someone from the FCC who did not leave his name, saying we busted a pirate radio station in the Las Vegas area.
 
 [00:27:40] Art Bell:  
@@ -495,7 +494,6 @@ All of these wannabe broadcasters-well, I guess I shouldn't say wannabe-they're 
 [00:31:16] Harry Helms:  
 Yes, indeed, they are running a major risk. I mean, I think the current thing is ten years imprisonment, possibly ten thousand dollar fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
 
-[00:31:30] Harry Helms:  
 The thing with the FCC is that a lot of these pirates operate sporadically, so that by the time the FCC has found a location for them,
 
 [00:31:40] Art Bell:  
@@ -546,7 +544,6 @@ Ah.
 [00:32:51] Harry Helms:  
 You will often not hear any commercials. You will never hear call letters used or anything that. a conventional broadcaster will use.
 
-[00:33:02] Harry Helms:  
 For example, we have one pirate right now on 1650 here in Las Vegas.
 
 [00:33:08] Art Bell:  
@@ -760,7 +757,7 @@ Ah, it's pretty nifty. You want to see what we debuted this Mind Devil Kids Kit 
 Uh huh.
 
 [00:52:14] Edward A. Dames:  
-It's spectacular. These are elementary school kids who are against sealed envelopes and distant targets. You'll you'll see. It's up on the website.
+It's spectacular. These are elementary school kids who are against sealed envelopes and distant targets. You'll see. It's up on the website.
 
 [00:52:22] Art Bell:  
 Japanese kids just love it, huh? And they're good at it.
@@ -772,7 +769,7 @@ Well, they're really good at it.
 You know I I you know what Ed I would actually think I might know why that would be. The Japanese are an extremely disciplined people, mentally disciplined. Perhaps not as much in this generation as some prior, but they are above all mentally disciplined. And your business, a remote viewing, requires discipline of what other people might say is just psychic talent. It requires this great discipline, right?
 
 [00:52:57] Edward A. Dames:  
-I like to say it's mind control. That remote viewing is mind control. You control your own mind. It's an attention management skill. It requires a lot of rigor. What we, the difference, the reason that really good psychics, we can run rings around them, are because a psychic doesn't have a list of protocols and standards to follow, they'll they'll sit and ponder incoming information, and that's when they'll lose the target. But we have a step by step procedure that we teach. We're always moving, always collecting the next bit of information, like playing a piano. You don't stop and ponder the note that you just played; you play the next one. We have that, and that's part of the rigor.
+I like to say it's mind control. That remote viewing is mind control. You control your own mind. It's an attention management skill. It requires a lot of rigor. What we, the difference, the reason that really good psychics, we can run rings around them, are because a psychic doesn't have a list of protocols and standards to follow, they'll sit and ponder incoming information, and that's when they'll lose the target. But we have a step by step procedure that we teach. We're always moving, always collecting the next bit of information, like playing a piano. You don't stop and ponder the note that you just played; you play the next one. We have that, and that's part of the rigor.
 
 [00:53:36] Art Bell:  
 And and it's also design the discipline that is to keep your ego, your wild imagination out of the result.
@@ -810,7 +807,6 @@ Yes.
 [00:56:06] Edward A. Dames:  
 And he's adopted. So what we did for Japanese TV is locate on on camera this man's biological determined that she was alive and where in the world she was, which happened to be Tokyo.
 
-[00:56:19] Edward A. Dames:  
 Think of a needle in a haystack. Remote viewing techniques can locate the person in a major metropolitan city, and we did that on camera. We're doing it now for a missing child as well as a criminal.
 
 [00:56:32] Art Bell:  
@@ -865,7 +861,7 @@ I understand.
 Understand,
 
 [01:00:15] Edward A. Dames:  
-But if you want to come to that, you can hit. Anybody wants to do that, they can register via my website. If you can't make it to that, you can get a tape of it by going to a website. `arealiensreal.com`, and you can order the videotapes. But I would encourage you to attend because we'll we'll be able to interact, especially if you're an intelligence officer.
+But if you want to come to that, you can hit. Anybody wants to do that, they can register via my website. If you can't make it to that, you can get a tape of it by going to a website. `arealiensreal.com`, and you can order the videotapes. But I would encourage you to attend because we'll be able to interact, especially if you're an intelligence officer.
 
 [01:00:37] Art Bell:  
 Well, maybe they tipped you over the edge, but you can't tell me that all the targeting you were doing in the military was Their idea, this exotic stuff. How else did you earn the moniker Doctor Doom?
@@ -928,10 +924,10 @@ Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8
 You know, come to think of it, over the years I've interviewed every single remote viewer out there. Any note or distinction, and there is one thing that I note about all of them that I'll ask Ed about in a moment. No doubt about it. Over the years, I have interviewed the inner circle of the very best of the remote viewers in all the world, and when I bring up Ed, some of the topics that you and I have discussed in the fields we will plow tonight, they don't put you down. They don't say anything bad. In fact, Ed, they won't say anything at all. They actually refuse. If you bring up topics like the existence of God or the devil or Lucifer or extraterrestrials or anything of that venue, anything of that sort, they don't want to talk about it. Why is that?
 
 [01:07:14] Edward A. Dames:  
-Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business, Fortune 500 companies, and it's pretty hard. You're you're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your your your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you you pushed beyond the envelope.
+Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business, Fortune 500 companies, and it's pretty hard. You're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your your your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you you pushed beyond the envelope.
 
 [01:08:14] Art Bell:  
-That's true. I mean, so you're you're really not stepping on any toes other than your own when you do that, right?
+That's true. I mean, so you're really not stepping on any toes other than your own when you do that, right?
 
 [01:08:20] Edward A. Dames:  
 Correct. It's not, and it's some of those things are just not politically correct. And you, and some of the things that we've talked about on this show and tonight are not going to be very politically correct.
@@ -1054,7 +1050,7 @@ Yeah, we're focusing on North America because my team is going to go in and and 
 No wonder we're paying a buck eighty nine a gallon now.
 
 [01:17:05] Edward A. Dames:  
-Well, no, they're not actually. Well, they're they're taking it from from places that are not developed. They're not they're not dipping into our pipelines or anything else like that.
+Well, no, they're not actually. Well, they're taking it from from places that are not developed. They're not they're not dipping into our pipelines or anything else like that.
 
 [01:17:16] Art Bell:  
 Still, our strategic reserve, though.
@@ -1084,7 +1080,7 @@ I like adventure too. Let's see what happens. You know what we're doing here, Ar
 Yes,
 
 [01:18:22] Edward A. Dames:  
-That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll I'll watch them from a distance.
+That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll watch them from a distance.
 
 [01:19:24] Art Bell:  
 Safe distance.
@@ -1305,7 +1301,6 @@ Okay, that did not go unnoticed by the People's Republic of China leaders, did i
 [01:37:02] Art Bell:  
 Nothing goes unnoticed.
 
-[01:37:03] Art Bell:  
 Their their intelligence is superb. Very good point. Very good point. They're an economic giant and getting bigger by the minute.
 
 [01:37:09] Edward A. Dames:  
@@ -1318,16 +1313,13 @@ We all know that's been going on, sure.
 Right, and they know what's going on too more than the U.S. does. We used to joke around as intelligence officers. If you really wanted to know what's going on in Area 51, you call the Soviet embassy. They'll tell you because they have to know.
 
 [01:37:39] Art Bell:  
-Yeah,
-
-[01:37:39] Art Bell:  
-The first the first clear pictures of Area 51 came from guess where Russian satellites. Yeah,
+Yeah, the first the first clear pictures of Area 51 came from guess where Russian satellites. Yeah,
 
 [01:37:46] Edward A. Dames:  
 They have to be on their toes. We can do it as a
 
 [01:37:48] Art Bell:  
-Oh this will be interesting. Okay, well, so you're right about China. They're they're economic giants. They're not going to make the same mistake the Soviets made.
+Oh this will be interesting. Okay, well, so you're right about China. They're economic giants. They're not going to make the same mistake the Soviets made.
 
 [01:37:55] Edward A. Dames:  
 Now they're going into space soon.
@@ -1482,7 +1474,6 @@ It is indeed. In a moment, we'll talk with Major Ed Dames about the about an upd
 [01:49:49] Edward A. Dames:  
 Yeah, sure. When we search the global mind, or what we call the Matrix, and we use that term long before Hollywood did, as remote viewers, mind is outside of time, so you can look over the horizon and describe things that are big just as easily as you can describe something that's already happened or something that's happening now.
 
-[01:50:14] Edward A. Dames:  
 So of mind as perhaps the fifth dimension, as a good hypothetical example, and time is perhaps the fourth. If, in fact, you know we're doing that right now for Japanese TV. This month we are special, and we're going to describe the next catastrophic Japanese earthquake, something that is very close, very interesting to the Japanese people. We're going to describe the next catastrophic earthquake. It's what location, not city necessarily, but where the the most damage and loss of life will be. Where that will be in Japan, and then we have to backtrack and look at because because we don't we can't pull attach a calendar time to that. We have to look at the nearest recognizable preceding event.
 
 [01:51:08] Art Bell:  
@@ -1596,7 +1587,6 @@ Aaron Eckhart, the star. I had to train for the movie that I'm in, Suspect Zero.
 [02:00:21] Art Bell:  
 You're hearing. Oh, really?
 
-[02:00:22] Art Bell:  
 I thought it was quite good, quite a good piece of science fiction. But I mean, the dynamics, the science behind that, pretty fair in the movie. I'd judge it, and pretty good movie at that. So anyway, are you suggesting that something will go wacky with our magnetic field and open us to something of that sort, or that there's going to be such a large shot from the sun, such a disturbance that our magnetic field simply won't save us.
 
 [02:00:50] Edward A. Dames:  
@@ -2037,7 +2027,6 @@ That's true. That, of course, that will destroy the economy in the United States
 [02:34:57] Edward A. Dames:  
 Yeah, let me interrupt too. Let me interrupt. Are you saying you're talking about right now? Right now in China. By the way, I speak the language fluently.
 
-[02:35:04] Edward A. Dames:  
 I know the culture well.
 
 [02:35:05] Art Bell:  
@@ -2207,7 +2196,6 @@ Yes.
 [02:43:51] Edward A. Dames:  
 That particular kind of experience, that particular kind of experience, is is orchestrated by for what any for all intents and purposes. I mean, let's let's call it like it is. Angels. If you listen to Thomas Aquinas, here's the Thomas Aquinas's words in English. I quote: “An angel causing an imaginative vision sometimes enlightens the intellect, but at the same time, and at the same time, so that it knows what these images signify, and then there is no deception. But sometimes, by angelic operation, the awareness of things only appear in the imagination. But neither then is deception caused by an angel, but by the defect in the intellect to whom such things appear.” Now, the church fathers Aquinas, Augustine, and and their ilk, really went in the great depth. Well, these were natural historians as well as as as clergy. Went in the great depth about these kinds of things and had experiences themselves and studied studied the experiences. So this is the kind of so-called abduction, this this transcendental CE3 that a lot of times we see as remote viewers, where someone will report something, but when you go back in remote view the event, all you sketch and describe is a glowing white sphere hovering. Sometimes two, by the way, hovering over a sleeping person or somebody sitting up in a catatonic state.
 
-[02:45:23] Edward A. Dames:  
 Robert Miles believed what he was saying.
 
 [02:45:25] Art Bell:  

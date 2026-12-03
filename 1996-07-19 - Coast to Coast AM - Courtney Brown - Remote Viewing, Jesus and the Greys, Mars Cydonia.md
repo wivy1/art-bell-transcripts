@@ -348,7 +348,7 @@ People that go over to my webpage, they can go to a section called the Students'
 Doctor, you have viewers. I have listeners.
 
 [01:02:25] Courtney Brown:  
-Okay, I'll I'll do it then. Here, what blind conditions is? At the Farsight Institute, we only use blind conditions. Now, what that means is, now get this: we have a target we want to send someone to to perceive to accurately describe in minute detail, say the Great Wall of China, or the Eiffel Tower, or the assassination of JFK. Anything that you can think of, we can go to, and we have that target. But we don't want to tell the viewer what the target is.
+Okay, I'll do it then. Here, what blind conditions is? At the Farsight Institute, we only use blind conditions. Now, what that means is, now get this: we have a target we want to send someone to to perceive to accurately describe in minute detail, say the Great Wall of China, or the Eiffel Tower, or the assassination of JFK. Anything that you can think of, we can go to, and we have that target. But we don't want to tell the viewer what the target is.
 
 [01:02:57] Art Bell:  
 You don't.
@@ -552,10 +552,7 @@ Really? And I described that session, and it took 25 minutes for me to go throug
 Seems to me, Doctor, if you can really do that, you could be killed for that.
 
 [01:23:47] Courtney Brown:  
-Well, no, it's not because of me. You see, we're teaching people how to do this now, so you could be killed. You could be killed for
-
-[01:23:54] Art Bell:  
-That.
+Well, no, it's not because of me. You see, we're teaching people how to do this now, so you could be killed. You could be killed for that.
 
 [01:23:55] Courtney Brown:  
 What's that?
@@ -1091,7 +1088,6 @@ Well, let's hope that doesn't happen. You know, if there was actually an attempt
 [02:10:27] Art Bell:  
 It's right on my list.
 
-[02:10:29] Art Bell:  
 But
 
 [02:10:29] Courtney Brown:  
@@ -1253,7 +1249,6 @@ Thank you very much. So there is the answer, caller. All the information you nee
 [02:39:15] Courtney Brown:  
 It's in all the bookstores. It's a it's a it's a it's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till nineteen ninety seven.
 
-[02:39:26] Courtney Brown:  
 By the way, if a bookstore is sold out, just tell them to order it; they can get it quickly.
 
 [02:39:30] Art Bell:  

@@ -27,7 +27,6 @@ Oh, excellent. We've got you both just fine. All right.
 
 I don't know where to start. I sat down and watched Fire in the Sky again and took notes this time, and so I guess I'll kind of move through it the way they did, except I would like to not do it the way they did with the flashback in the beginning and then the story taking up. Mike, you had a government contract of some kind with the Forest Service, right?
 
-[00:01:56] Art Bell:  
 What was that to do?
 
 [00:01:58] Mike Rogers:  
@@ -36,7 +35,6 @@ Well, we had to thin out the trees that were damaged and diseased and whatnot af
 [00:02:17] Art Bell:  
 All right, and you were the crew chief for that, right?
 
-[00:02:20] Art Bell:  
 How big a project was it? How long were you going to be up there?
 
 [00:02:23] Mike Rogers:  
@@ -154,7 +152,7 @@ All right, and somebody yelled to stop the car. Was that you, Travis?
 Yeah, yeah, I guess it was me. as soon as we got around this this group of trees, the thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that. And I mean, it was unmistakable. It was so close that you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
 
 [00:07:26] Art Bell:  
-Okay, in the movie, and again, it's you know, I'll I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light almost. Did they get that right, or how would you describe what you saw?
+Okay, in the movie, and again, it's you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:43] Travis Walton:  
 What what we saw was very distinct as as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
@@ -541,7 +539,7 @@ Well, you know, I I felt less resentment than than Mike might have believed for 
 Sure.
 
 [00:33:44] Travis Walton:  
-So it was kind of a blame situation that that came about, and he kind of misread me as to as feeling that way. I don't, I don't, I don't really, you know. I've I've always said, excuse me, that that they, you know, they did what they had to do.
+So it was kind of a blame situation that that came about, and he kind of misread me as to as feeling that way. I don't, I don't, I don't really, you know. I've always said, excuse me, that that they, you know, they did what they had to do.
 
 [00:34:04] Art Bell:  
 Yeah.
@@ -625,10 +623,7 @@ Well, all right. So they didn't find him. Were you up there during the entire ti
 Not every single hour of it. Yep. Almost.
 
 [00:38:05] Art Bell:  
-All right. Meanwhile, back in town at this point, how many people started thinking that you had you or the wild one? They called him. I think Allen Dalis
-
-[00:38:16] Art Bell:  
-Had dispatched Travis.
+All right. Meanwhile, back in town at this point, how many people started thinking that you had you or the wild one? They called him. I think Allen Dalis had dispatched Travis.
 
 [00:38:21] Mike Rogers:  
 Well, there were people who thought that almost immediately. In fact, you know, in the movie they they have the Travis's brother called Dan.
@@ -847,10 +842,7 @@ Sure,
 He you know he'd be lying on the test, and that would show up. And if he admitted it, then they then they would just fuel the suspicions that were directed towards him. And so I think that kind of added to his anxiety.
 
 [00:52:57] Art Bell:  
-All right, I I'd kind of like to, Travis, try and ask you about what you can remember. The movie. The movie, Travis showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description,
-
-[00:53:21] Art Bell:  
-Travis?
+All right, I I'd kind of like to, Travis, try and ask you about what you can remember. The movie. The movie, Travis showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description, Travis?
 
 [00:53:21] Travis Walton:  
 No, they just-you know-as a matter of fact, the script that I was given didn't have that sequence aboard the craft in it at all. It was totally missing from the copy I was.
@@ -960,7 +952,6 @@ No? It was metallic, but it was just very bare and it was featureless.
 [00:58:18] Art Bell:  
 Incidentally, did you have any sense of movement, Travis? Presumably, you were in a moving craft.
 
-[00:58:24] Art Bell:  
 Could you?
 
 [00:58:25] Travis Walton:  
@@ -1042,10 +1033,7 @@ Yeah.
 And they went to the right, so you went to the left. Yeah, that'd be my choice too.
 
 [01:01:44] Travis Walton:  
-Yeah. Well, I tried to find a way out. I And push some buttons and controls and things, you know, trying to open a door, crazy, desperate sort of things. But this was interrupted by a person, a being coming in, who I took to be human. I figured I was saved, and when he motioned for me to go with him, I I I went thinking that you know he was you know saving me, rescued me,
-
-[01:02:18] Travis Walton:  
-And he led me out of this craft.
+Yeah. Well, I tried to find a way out. I And push some buttons and controls and things, you know, trying to open a door, crazy, desperate sort of things. But this was interrupted by a person, a being coming in, who I took to be human. I figured I was saved, and when he motioned for me to go with him, I I I went thinking that you know he was you know saving me, rescued me, and he led me out of this craft.
 
 [01:02:25] Art Bell:  
 Out of a craft.
@@ -1179,10 +1167,7 @@ Is that? But you did not.
 It was another brother-in-law.
 
 [01:10:38] Art Bell:  
-It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and and not not very with it. Is that right, or half right, or all
-
-[01:10:52] Art Bell:  
-Wrong?
+It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and and not not very with it. Is that right, or half right, or all Wrong?
 
 [01:10:52] Travis Walton:  
 Yeah, that was basically how it was. I was dressed though. I thought it was the same night. I didn't realize how much time had gone by.
@@ -1242,7 +1227,7 @@ Well, it it for a long time it was just something that you know there was just a
 You didn't you didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
 
 [01:13:53] Travis Walton:  
-You know, I was invited to go to a lot of gatherings and you know approached by people who had similar sightings. To to the greatest extent, I've I've avoided that, you know, and just tried to get on with my life.
+You know, I was invited to go to a lot of gatherings and you know approached by people who had similar sightings. To to the greatest extent, I've avoided that, you know, and just tried to get on with my life.
 
 [01:14:09] Art Bell:  
 When
@@ -1350,10 +1335,7 @@ Nothing like it. Wow. So what did you do, Mike? You heard he was back. You heard
 Well, obviously, I I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was it was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They they showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:22:59] Art Bell:  
-That's
-
-[01:23:00] Art Bell:  
-Right.
+That's right.
 
 [01:23:00] Mike Rogers:  
 And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for for several days before I was able to to ever get a first glance at
@@ -1566,13 +1548,13 @@ Yes, certainly.
 How about you, Mike? Have you grown curious about the whole UFO business? Would you run or would you investigate?
 
 [01:33:13] Travis Walton:  
-I've I've had problems deciding which I would do. Actually, I probably wouldn't wouldn't attempt to do what Travis did get that close. But as far as my overall feeling of this entire phenomena is, right after this happened and for a few months afterwards, I felt that it was part of something larger taking place. That you know this was just a piece of something on the way to something bigger. And over the years, nothing ever happened to to unravel the whole thing. And now, almost 20 years later, there seems to be a prevailing understanding of the whole thing, but really nothing in the way of a real answer. There's an awful lot of questions. And
+I've had problems deciding which I would do. Actually, I probably wouldn't wouldn't attempt to do what Travis did get that close. But as far as my overall feeling of this entire phenomena is, right after this happened and for a few months afterwards, I felt that it was part of something larger taking place. That you know this was just a piece of something on the way to something bigger. And over the years, nothing ever happened to to unravel the whole thing. And now, almost 20 years later, there seems to be a prevailing understanding of the whole thing, but really nothing in the way of a real answer. There's an awful lot of questions. And
 
 [01:34:00] Art Bell:  
 Has it driven either one of you to begin to get into the whole UFO thing and investigate and do read, you know, get pick up books and read people and that sort of thing?
 
 [01:34:09] Travis Walton:  
-Since the movie, I've gotten into into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But.Would
+Since the movie, I've gotten into into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
 
 [01:34:31] Art Bell:  
 Would would both of you like for it to come to some conclusion? In other words, for some craft to come back and for you to then understand exactly what happened and what it means in a larger scheme of things?
@@ -1599,7 +1581,7 @@ Other than when some crazy person from the media, like me, comes along and talks
 Well, I work at not letting it. You know, when somebody brings it up, I never bring it up, and I just never bring up the topic of conversation.
 
 [01:36:24] Art Bell:  
-I can't blame you. Are are the two of you now close? Would you would you both say you're you're close since it or what?
+I can't blame you. Are are the two of you now close? Would you would you both say you're close since it or what?
 
 [01:36:34] Travis Walton:  
 Well, we were we were close, you know, prior to the incident, and you know we had a falling out in the in the interim, but we've kind of passed things up and we're getting, you know, to where we. More like it was before.
@@ -1662,10 +1644,7 @@ Yeah, the movie did a lot for it too, and it's partly a personal thing. You know
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
 
 [01:40:13] Travis Walton:  
-Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was I fought against that as best I could and successfully to a certain extent. You should have seen what they wanted
-
-[01:40:29] Travis Walton:  
-To do.
+Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was I fought against that as best I could and successfully to a certain extent. You should have seen what they wanted to do.
 
 [01:40:29] Art Bell:  
 In other words, as the movie was being produced, you had some input.
@@ -1715,7 +1694,7 @@ Get tuned for more with Art Bell and his guests Travis Walton and Mike Rogers. T
 This hour on Coast to Coast AM with Art Bell, from June 23rd of 1996. It's more of the Arizona abduction case with Travis Walton and Mike Rogers. Tune in Monday night when Art Bell returns from vacation here on Coast to Coast AM. And now, enjoy this encore presentation of Coast to Coast AM with Art Bell.
 
 [01:44:59] Art Bell:  
-Good evening, everybody. Coming up in a moment, Travis Walton and Mike Rogers, the Fire in the Sky guys, I guess. They've got a book called Fire in the Sky, and it's a very good book with a lot of new information about what happened. I think you're going to find this fascinating. We'll get to all that in a moment. It is, without a doubt, the best documented case of a UFO abduction in all of history. And as a matter of fact, we're going to add to that documentation this evening. I would like you to welcome Travis Walton and Mike Rogers.Travis, are you there?
+Good evening, everybody. Coming up in a moment, Travis Walton and Mike Rogers, the Fire in the Sky guys, I guess. They've got a book called Fire in the Sky, and it's a very good book with a lot of new information about what happened. I think you're going to find this fascinating. We'll get to all that in a moment. It is, without a doubt, the best documented case of a UFO abduction in all of history. And as a matter of fact, we're going to add to that documentation this evening. I would like you to welcome Travis Walton and Mike Rogers. Travis, are you there?
 
 [01:45:46] Travis Walton:  
 I'm here.
@@ -1739,10 +1718,7 @@ And
 I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there. And we hadn't gone too very far.
 
 [01:47:12] Art Bell:  
-What
-
-[01:47:13] Art Bell:  
-Kind of altitude were you at? Seven thousand five hundred feet, almost exactly.
+What Kind of altitude were you at? Seven thousand five hundred feet, almost exactly.
 
 [01:47:17] Art Bell:  
 Okay.
@@ -1838,10 +1814,7 @@ So it was twenty feet above you, right?
 Yeah, it was hovering there, and I didn't quite get under it because there was this big pile of logging slash that was kind of like in my way. But before I even got all the way up to that point, there was a sound. This sound that it was making suddenly got louder, and that startled me.
 
 [01:51:10] Art Bell:  
-What kind
-
-[01:51:10] Art Bell:  
-Of sound was it?
+What kind of sound was it?
 
 [01:51:11] Travis Walton:  
 Well, it was a really strange kind of a sound. You know, the closer I got to it, the more I became aware of it. First, you know, it was such a low sound that I didn't notice it. But then, when I got up close to it, it it rose up and started to move, and there was this powerful swell in the sound and the volume.
@@ -1874,10 +1847,7 @@ Five.
 Five. I'm sorry. So what did you see? What what came down from this craft?
 
 [01:53:40] Mike Rogers:  
-Well, we don't know what it was that came from it. We know what it looked
-
-[01:53:43] Mike Rogers:  
-Like.
+Well, we don't know what it was that came from it. We know what it looked like.
 
 [01:53:43] Art Bell:  
 Okay.
@@ -2020,7 +1990,6 @@ Was. Well, you know, in the early going that was the case, and and the script wa
 [02:03:25] Art Bell:  
 I see.
 
-[02:03:26] Art Bell:  
 All right. So anyway, there you were on the truck. You got back to the scene. You knew where Travis roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [02:03:36] Mike Rogers:  
@@ -2048,7 +2017,7 @@ Or in any other direction. And you know it wasn't like there was a dense layer o
 All right, you would have seen the footprints. You two hold on. We're at the top of the hour. We'll be right back. Travis Walton and Mike Rogers are my guests. Fire in the Sky.
 
 [02:06:09] Art Bell:  
-Listening to an oldie but goodie from 1996, here on the best of Coast to Coast AM with Art Bell. Once again, here I am, Mike Rogers and Travis Walton, the the main pair from Fire in the Sky, are my guests, and we're sort of retelling the Fire in the Sky story their way, not necessarily the way you saw it in the HBO movie. We're telling you the real story, and we'll get back to it in a moment.Travis Walton and Mike Rogers once again, and the point of the story that we have come to is the crew, the entire crew in the truck, returning to the point where they saw the disc, the saucer, whatever you want to call it. They saw the beam hit Travis. They saw Travis jump like a rag doll, and they took off running, and got about a quarter mile away, turned around, went back, searched for Travis. Travis was nowhere to be found. No fingerprints leading in any direction, and so I take it after about what thirty minutes, Mike. You decided he's not here. We might as well go.
+Listening to an oldie but goodie from 1996, here on the best of Coast to Coast AM with Art Bell. Once again, here I am, Mike Rogers and Travis Walton, the the main pair from Fire in the Sky, are my guests, and we're sort of retelling the Fire in the Sky story their way, not necessarily the way you saw it in the HBO movie. We're telling you the real story, and we'll get back to it in a moment. Travis Walton and Mike Rogers once again, and the point of the story that we have come to is the crew, the entire crew in the truck, returning to the point where they saw the disc, the saucer, whatever you want to call it. They saw the beam hit Travis. They saw Travis jump like a rag doll, and they took off running, and got about a quarter mile away, turned around, went back, searched for Travis. Travis was nowhere to be found. No fingerprints leading in any direction, and so I take it after about what thirty minutes, Mike. You decided he's not here. We might as well go.
 
 [02:07:34] Mike Rogers:  
 Yeah, it was about a half an hour search there, and we we got ahead and jumped back in the truck and and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because, 20 years ago in that area, that that wasn't the thing to do. Kim Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. Felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Kim Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona. Ken proceeded to tell him the whole thing, and of course he went ahead and jumped in. And
@@ -2132,10 +2101,7 @@ What about the rest of the town? Was it sort of torn one way and the other?
 Travis has an interesting story to tell about that concerning the local.
 
 [02:16:05] Travis Walton:  
-Oh yeah,
-
-[02:16:06] Travis Walton:  
-You know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, and parts of the town were against each other. The the town deputy, he he he sort of you know believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it. But his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions.
+Oh yeah, you know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, and parts of the town were against each other. The the town deputy, he he he sort of you know believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it. But his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions.
 
 [02:16:41] Art Bell:  
 Right down the middle.
@@ -2159,10 +2125,7 @@ Yeah. Far less.
 So everybody knows everybody's business. Pretty much. Yeah.
 
 [02:16:55] Mike Rogers:  
-In
-
-[02:16:57] Mike Rogers:  
-That respect, it was your typical small town.
+In that respect, it was your typical small town.
 
 [02:16:59] Art Bell:  
 Sure. Travis was gone a total of how many days?
@@ -2270,13 +2233,7 @@ They fell back easily. It wasn't like they were gigantic and fearsome in that wa
 Of course,
 
 [02:22:40] Travis Walton:  
-You know, you know, some people thought, " What's so scary about that?" You
-
-[02:22:43] Travis Walton:  
-Know,
-
-[02:22:45] Travis Walton:  
-Back then, you know.
+You know, you know, some people thought, " What's so scary about that?" You Know, back then, you know.
 
 [02:22:47] Art Bell:  
 No, Travis, I don't think that's true. I mean, somebody might subjectively say, " What's so scary about that?" I sure wouldn't be one of those people. That's really scary. And so they went out the door and they left you alone. They closed the door.
@@ -2418,7 +2375,6 @@ Where am I? Who the hell are you?
 [02:34:43] Travis Walton:  
 Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and and and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The the air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
 
-[02:35:55] Travis Walton:  
 Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other other craft, disc-shaped object, large ones inside of here that were sort of sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
 
 [02:36:41] Art Bell:  
@@ -2452,10 +2408,7 @@ I woke up pretty quickly. It was cold air outside. It was dark. I was lying face
 All right, let me stop you, Travis, so I can understand what might be the timeline. Not that I suppose we're going to really ever understand, but the conscious time you had in the craft, from the time that you regained consciousness until you found yourself back on the ground in Earth time, how how much time did that seem to you?
 
 [02:38:43] Travis Walton:  
-You
-
-[02:38:44] Travis Walton:  
-Know, I've you know being hysterical. You know, it's very difficult to estimate accurately, but kind of like going back through and reconstructing the motions and everything. At first, I thought maybe two hours, but it could be you know a lot less than that.
+You Know, I've you know being hysterical. You know, it's very difficult to estimate accurately, but kind of like going back through and reconstructing the motions and everything. At first, I thought maybe two hours, but it could be you know a lot less than that.
 
 [02:38:57] Art Bell:  
 All right, so we're talking about days and days and days.
@@ -2584,10 +2537,7 @@ Except this one. Well, no. Well, yep. That's it. We'll get to that in a moment. 
 Well, all right, here I am once again coming up, Travis Walton, Mike Rogers, Fire in the Sky, the rest of the story, and there is more to be told, and we're just getting into that area right now. I think you'll be amazed at the documentation behind this case. Back now to Travis Walton and Mike Rogers. Welcome back, you two. And by the way, for everybody out there, if you want to fax a question, that's fine. We're not going to be very caller intensive in this program because we're trying to get all this out. Now, I want to ask a little bit about the second lie detector series of tests, the more the more current ones. I'll be damned if I would have done it. I would have thought really hard about it because had you failed for any reason, I'm sure that ammunition would have been used to discredit the movie or even your book.
 
 [02:49:49] Travis Walton:  
-Yeah,
-
-[02:49:49] Travis Walton:  
-Absolutely.
+Yeah, Absolutely.
 
 [02:49:50] Art Bell:  
 So both of you must have been really, really hesitant. I know I would have been.
@@ -2616,7 +2566,6 @@ Alan and Mike each took a new test, and I took two separate question series.
 [02:50:57] Art Bell:  
 All right. So the audience knows, I believe. there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful.
 
-[02:51:10] Art Bell:  
 Isn't that correct?
 
 [02:51:11] Travis Walton:  
@@ -2653,13 +2602,7 @@ Did you?
 Let me let me find this. Yeah. Did you did you? did you see the UFO? Did you conspire with anyone to perpetrate a hoax about this? Did you during the time Travis was missing? Did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no.
 
 [02:52:53] Mike Rogers:  
-And
-
-[02:52:55] Mike Rogers:  
-My questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975, and Travis Walton was reported missing? Did you have any verbal or personal contact with him, and did you conspire with the Walton brothers or anyone else to perpetrate hopes about that UFO sighting in
-
-[02:53:25] Mike Rogers:  
-1975?
+And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975, and Travis Walton was reported missing? Did you have any verbal or personal contact with him, and did you conspire with the Walton brothers or anyone else to perpetrate hopes about that UFO sighting in 1975?
 
 [02:53:25] Art Bell:  
 All right, those are the straight-on questions, and you you all passed with flying colors to say the least.
@@ -2674,10 +2617,7 @@ All right. Then, since that time, Travis has been examined by, in fact, regresse
 A hypnotist.
 
 [02:53:45] Art Bell:  
-Yeah. And there were
-
-[02:53:46] Art Bell:  
-Psychiatrists present. All right. And so they began. They put you under, and they took you back, hoping to retrieve the details of what now obviously did occur.
+Yeah. And there were Psychiatrists present. All right. And so they began. They put you under, and they took you back, hoping to retrieve the details of what now obviously did occur.
 
 [02:53:58] Travis Walton:  
 Yeah. And up to that point, I was just just so incredibly traumatized. I hadn't told the entire story to anyone-not the sheriff, not my brother, not anyone-and it was just just too traumatic. Every time I tried to talk about it, I broke down, and I could just just barely get it out.
@@ -2758,10 +2698,7 @@ That that'd be the thing of nightmare for me.
 Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
-And
-
-[02:56:56] Mike Rogers:  
-There've been people that tried to tried to get into,Myself included, but he just doesn't. He's very, very reluctant.
+And There've been people that tried to tried to get into,Myself included, but he just doesn't. He's very, very reluctant.
 
 [02:57:04] Travis Walton:  
 You know, everything that's happened to me-the the the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
@@ -2842,18 +2779,12 @@ All right. Well, both of you have been working in timber, sort of the timber ind
 Well, I actually I've tried, for instance, Stanton Friedman. I I asked him specifically if he'd come and and help conduct an investigation on this, and he declined. He said that he was too busy. And I there's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I'd already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their their figures and what they know isn't anything like this. Not not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would would definitely come up with a natural answer for this.
 
 [03:02:42] Travis Walton:  
-And I have to say, well, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were
-
-[03:02:50] Travis Walton:  
-Sampled
+And I have to say, well, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were sampled
 
 [03:02:50] Mike Rogers:  
 Back in in the in the thickets where the trees had actually been thinned. That's another thing. See, if if this was natural in any way, it would either either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when that logging actually occurred. Not in 1975.
 
-You know, but they were never thin. These trees in this opening were never thin. There, you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water drain off from the areas that were thin because these trees were almost exactly on top of the ridge, and there's just no explanation for
-
-[03:03:25] Mike Rogers:  
-It.
+You know, but they were never thin. These trees in this opening were never thin. There, you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water drain off from the areas that were thin because these trees were almost exactly on top of the ridge, and there's just no explanation for it.
 
 [03:03:25] Travis Walton:  
 And you go out into the surrounding areas and take other trees, and they don't show this.
@@ -3165,7 +3096,7 @@ Oh, you have reason to believe there may be sort of a a magic day when somebody 
 Well, we've uncovered some leads, and people are uncovering bits of pieces of evidence all the time.
 
 [03:24:46] Mike Rogers:  
-Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're we're being over the years here, we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
+Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here, we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
 
 [03:25:16] Art Bell:  
 All right, guys. One more time, if you want a signed, an autographed copy of the book, which is quite an offer, and it won't last, give the address one more time.

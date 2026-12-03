@@ -78,7 +78,6 @@ Oh, very bad.
 [00:18:25] Caller 1 (Marv):  
 Yeah, this caused severe buffeting. Now we couldn't turn around to land because the weather at Nellis, Las Vegas, McCarran, and Indian Springs were now below minimums for landing.
 
-[00:18:34] Caller 1 (Marv):  
 So I made a decision to continue south to Luke Air Force Base near Phoenix. Now at that time, one of our wing deicing heaters stopped functioning, and we started to accumulate wing ice.
 
 [00:18:46] Art Bell:  
@@ -99,7 +98,6 @@ Yeah.
 [00:19:13] Caller 1 (Marv):  
 Well, Luke then told us they had a jet trainer aircraft with a flameout that was coming in, and since we still had one engine turning, they asked us to extend our landing approach so as to be behind the jet emergency.
 
-[00:19:25] Caller 1 (Marv):  
 Now, as we turned in for our final approach, we lowered landing gear, wing flaps, and started a final approach to one runway. Suddenly, we got an oil pressure failure light on the remaining left engine, and the engine seized.
 
 [00:19:37] Art Bell:  
@@ -279,7 +277,6 @@ And and and at altitude, certainly it would.
 [00:25:44] Caller 1 (Marv):  
 Well, sure, and you know, there's a there's a mountain range just south of Nellis. There, I guess it's called the White Mountain Range. And as we were getting going across that, is when this all well, actually, when the de icing took place.
 
-[00:25:55] Caller 1 (Marv):  
 But the door did jam. Was just shortly after takeoff, and I'll tell you, that was an exciting flight. I had to change my flights when I got there.
 
 [00:26:02] Art Bell:  
@@ -340,7 +337,7 @@ What did the taxi driver have to say about this?
 He was just happy to receive a little bit of the reward. Reward for being a good citizen. He's one of these Joe citizen kind of people. I don't know what the hell was wrong with him.
 
 [00:28:23] Art Bell:  
-All right. Well, actually, this is a very, very good truth or trash story, Vinnie. Hold on a second. We'll find out what the audience thinks.Now I don't want to color anybody's response out there, but how many of you buy what you just heard? East of the Rockies, you're on the air. Vinnie's money story: truth or trash?
+All right. Well, actually, this is a very, very good truth or trash story, Vinnie. Hold on a second. We'll find out what the audience thinks. Now I don't want to color anybody's response out there, but how many of you buy what you just heard? East of the Rockies, you're on the air. Vinnie's money story: truth or trash?
 
 [00:28:41] Caller 7:  
 Well, art, I mean, trash.
@@ -397,10 +394,7 @@ Calling from Palm Springs, Art.
 Palm Springs, truth or trash? Vinny's big money story.
 
 [00:29:31] Caller 9:  
-I think it's true, Art, because I had something similar happen one time where I gave back a lot of money like that, and really
-
-[00:29:36] Caller 9:  
-Got a good feeling off of it. So I can believe that somebody else might do the same thing.
+I think it's true, Art, because I had something similar happen one time where I gave back a lot of money like that, and really Got a good feeling off of it. So I can believe that somebody else might do the same thing.
 
 [00:29:40] Art Bell:  
 All right, all right. Well, I well I'll tell you. I better not say anything. East of the Rockies, you're on the air. Hello.
@@ -487,10 +481,7 @@ We moved to Hutchinson, Kansas. My father rented a house until we could find som
 Yes.
 
 [00:31:54] Caller 12 (Beth):  
-And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about a dollar each. We went up to buy the ticket and decided we'd seen the movie,
-
-[00:32:20] Caller 12 (Beth):  
-So we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
+And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about a dollar each. We went up to buy the ticket and decided we'd seen the movie, so we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
 
 [00:32:30] Art Bell:  
 Right.
@@ -546,7 +537,6 @@ That should have impressed him.
 [00:33:56] Caller 12 (Beth):  
 His eyes got big, really big, and he couldn't move. I could just hear him saying, " Old feet, don't fail me now."
 
-[00:34:05] Caller 12 (Beth):  
 And he finally ran. I went and called the police. My folks actually arrived home before the police got there, which they got there quickly. And that was it. The reason this happened, I had lost a kitten a few days before, and I'd gone around the neighborhood asking about the kitten. I came to this old house, had the father and about three grown men, and they said, " I don't know. Come on in. I'll ask my brothers." And I said, " No thanks," and ran home.
 
 [00:34:39] Art Bell:  
@@ -682,10 +672,7 @@ Yes.
 All right. You think Teresa told it well, and the sound and tone of her voice was truthful, huh?
 
 [00:37:58] Caller 15:  
-Yeah, I
-
-[00:37:59] Caller 15:  
-Pretty much believe it.
+Yeah, I Pretty much believe it.
 
 [00:37:59] Art Bell:  
 All right. West of the Rockies, you're on the air. Teresa's Big Bang story.
@@ -739,10 +726,7 @@ Okay.
 Take care. Again, the only line now that you can call to tell a truth or trash story is 702-727-1222. All other lines are devoted to panel renderings. On my Truth or Trash line, you're on the air.
 
 [00:39:11] Caller 19 (Greg):  
-Hi, Art. Hello. It's
-
-[00:39:13] Caller 19 (Greg):  
-Grand Rapids, Greg.
+Hi, Art. Hello. It's Grand Rapids, Greg.
 
 [00:39:14] Art Bell:  
 Grand Rapids.
@@ -805,7 +789,6 @@ Wisconsin. Milwaukee, Wisconsin. All right, you've got a story for us, I guess.
 [00:44:01] Caller 20 (Bill):  
 Yes.
 
-[00:44:02] Caller 20 (Bill):  
 This was during when we were still at war with Japan.
 
 [00:44:05] Art Bell:  
@@ -1082,10 +1065,7 @@ How you doing?
 Fine. Do you have a good good story?
 
 [00:51:33] Caller 25 (Roger):  
-Yeah,
-
-[00:51:33] Caller 25 (Roger):  
-I got a good story.
+Yeah, I got a good story.
 
 [00:51:35] Art Bell:  
 Let's hear.
@@ -1139,10 +1119,7 @@ Okay, and the stock at the time I bought it, I bought it for five cents a share.
 Right.
 
 [00:53:56] Caller 25 (Roger):  
-Okay. Here, about three months ago, the stock went up to two dollars a share. Okay,
-
-[00:54:03] Caller 25 (Roger):  
-I sold it at a dollar and a half, and now I'm a millionaire.
+Okay. Here, about three months ago, the stock went up to two dollars a share. Okay, I sold it at a dollar and a half, and now I'm a millionaire.
 
 [00:54:09] Art Bell:  
 You're a millionaire.
@@ -1157,13 +1134,10 @@ Oh my god! What a story, Roger.
 I went from dead broke to a million. That day, I just got the job. Like I said, I wasn't going to get paid for another week.
 
 [00:54:19] Art Bell:  
-Oh, this is a superior story, Roger. I've got the story. Stand by. Roger goes from zero to a million, finds twenty dollars, hits a seventy-two thousand dollar jackpot, invests fifty thousand, and is now a millionaire. What do you think of Roger's rags to riches story? It's one of the best I've ever heard. Truth or trash? What a great story, whichever it is.East of the Rockies, you're on the air. Rogers, rags to riches story, truth or trash?
+Oh, this is a superior story, Roger. I've got the story. Stand by. Roger goes from zero to a million, finds twenty dollars, hits a seventy-two thousand dollar jackpot, invests fifty thousand, and is now a millionaire. What do you think of Roger's rags to riches story? It's one of the best I've ever heard. Truth or trash? What a great story, whichever it is. East of the Rockies, you're on the air. Rogers, rags to riches story, truth or trash?
 
 [00:54:50] Caller 26:  
-All right, nobody makes money like that. I'm calling from Detroit, and I think his story is total bullcrap. Total. I mean, it can't be real. We don't. People just don't make
-
-[00:55:00] Caller 26:  
-Money like that on penny stocks.
+All right, nobody makes money like that. I'm calling from Detroit, and I think his story is total bullcrap. Total. I mean, it can't be real. We don't. People just don't make Money like that on penny stocks.
 
 [00:55:01] Art Bell:  
 All right. Well, we don't say bullcrap. We say trash.
@@ -1175,10 +1149,7 @@ Trash. I'm sorry about that. I want to be.
 We call it trash
 
 [00:55:07] Caller 26:  
-Crap, if you. It's
-
-[00:55:08] Caller 26:  
-Trash art, no doubt.
+Crap, if you. It's Trash art, no doubt.
 
 [00:55:09] Art Bell:  
 All right. Well, all right. Well, don't say nobody does it. Listen, I live near Las Vegas. Things like this do happen. West of the Rockies, you're on the air. What do you think of Rogers' incredible rags to riches story?
@@ -1799,7 +1770,7 @@ It was like a series of sequences. Oh, that's horrible. however, it is panel wor
 We had been using them ever since.
 
 [01:18:41] Art Bell:  
-Oh, John! Oh, John!Well, I almost hate to even ask, and I hope to hell it's not true. But let's find out. West of the Rockies, you're on the air. John's disgusting toothbrush story. What do you think, truth or trash?
+Oh, John! Oh, John! Well, I almost hate to even ask, and I hope to hell it's not true. But let's find out. West of the Rockies, you're on the air. John's disgusting toothbrush story. What do you think, truth or trash?
 
 [01:19:09] Caller 45:  
 I got a true story for you.
@@ -1856,10 +1827,7 @@ Urban myth. Absolute trash.
 Thank God. You you got that out of Playboy, did you?
 
 [01:21:06] Caller 44 (John):  
-No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and and then I I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said,
-
-[01:21:20] Caller 44 (John):  
-And everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
+No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and and then I I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
 
 [01:21:31] Art Bell:  
 All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
@@ -1888,7 +1856,6 @@ Sure.
 [01:25:43] Caller 50 (Cindy):  
 And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. but there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. so I could hear his truck real close, but I still couldn't see it.
 
-[01:26:19] Caller 50 (Cindy):  
 And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my.
 
 [01:26:29] Art Bell:  
@@ -1909,17 +1876,10 @@ I know how that goes.
 [01:26:51] Caller 50 (Cindy):  
 And he never got there. I fell asleep, and a couple hours later, I woke up again. The yellow glow was gone, and by this time, I had to tinkle real bad. So I got out, didn't have any hesitation, got out, went to the bathroom, and walked to this little dirt knoll that was real close by the road. There, looking for my boyfriend, but he was nowhere in sight. But I could see his tire tracks had been on the road.
 
-[01:27:15] Caller 50 (Cindy):  
-So
-
-[01:27:15] Caller 50 (Cindy):  
-I thought, well, the only other place he could be is at his sister's house. So I drove over to his sister's house, and sure enough, there he was. And I said, " How come you didn't come out? You know, how come you didn't come out to the desert there to meet me?" He said, " I was out there." He said, " I could see where your truck pulled in, but your truck wasn't there." He said, " I couldn't see where your truck left, but I could see where it pulled in." And I said, " Boy, that's really strange because I could see your track, but I never saw your truck." So then I started thinking about the yellow glow on in you know in the sky, and and I started.
+So I thought, well, the only other place he could be is at his sister's house. So I drove over to his sister's house, and sure enough, there he was. And I said, " How come you didn't come out? You know, how come you didn't come out to the desert there to meet me?" He said, " I was out there." He said, " I could see where your truck pulled in, but your truck wasn't there." He said, " I couldn't see where your truck left, but I could see where it pulled in." And I said, " Boy, that's really strange because I could see your track, but I never saw your truck." So then I started thinking about the yellow glow on in you know in the sky, and and I started.
 
 [01:27:43] Art Bell:  
-We got to keep
-
-[01:27:44] Art Bell:  
-Your story straight here. It was orange when you began.
+We got to keep your story straight here. It was orange when you began.
 
 [01:27:46] Caller 50 (Cindy):  
 Well, yellow orange, you know, like a fire.
@@ -1955,7 +1915,7 @@ All right. So maybe she had some missing time. Wildcard line, you're on the air.
 Yes, sir. This is Patrick in Portland, and this is important. I can confirm that Lance's story about the death of Doctor Jessup contains at least a grain of truth. Well,
 
 [01:29:14] Art Bell:  
-That's a past story. Now we're we're up to Cindy's story.
+That's a past story. Now we're up to Cindy's story.
 
 [01:29:17] Caller 52 (Patrick):  
 Well, it's from the Philadelphia experiment.
@@ -2012,10 +1972,7 @@ All right, thank you. Well, I, you know, I don't, I don't know. It could be. I d
 Yeah, this is David from Ukiah.
 
 [01:30:34] Art Bell:  
-Do you have a good story,
-
-[01:30:35] Art Bell:  
-David?
+Do you have a good story, David?
 
 [01:30:35] Caller 56 (David):  
 Well, I think so. This goes back to the middle of World War Two, forty-three, forty-four, in there.
@@ -2039,10 +1996,7 @@ Know. Oh, jeez.
 So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, " Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips. I think it's bleep, sir.
 
 [01:32:03] Art Bell:  
-Oh
-
-[01:32:04] Art Bell:  
-No! All right, that is worthy. That's disgusting. God, that goes with the toothpaste, the toothbrush story, which those of you who just joined us this hour will be will have been lucky enough not to have heard. East of the Rockies, the Mickey Rooney story: Truth or Trash?
+Oh no! All right, that is worthy. That's disgusting. God, that goes with the toothpaste, the toothbrush story, which those of you who just joined us this hour will be will have been lucky enough not to have heard. East of the Rockies, the Mickey Rooney story: Truth or Trash?
 
 [01:32:26] Caller 57:  
 Truth.
@@ -2605,7 +2559,6 @@ It is.
 
 We used to call him GG, Gorgeous George. Now we call him Lucky for darn lucky.
 
-[01:49:57] Caller 71 (Angel Eyes):  
 And we after now I didn't tell you everything. Afterwards, my son happens to die. You know he dissects things. You know.
 
 [01:50:08] Art Bell:  
@@ -2773,10 +2726,7 @@ And this dog arrived at me. I didn't quite know what I was going to do with the 
 Yeah.
 
 [01:55:32] Caller 75 (Rich):  
-And
-
-[01:55:32] Caller 75 (Rich):  
-I go building to building, and finally I look in, and here's the caretaker, in his underwear, drinking a beer, watching TV. I rap on the door. He is scared. He could have probably had a heart attack because he didn't hear any cars. He didn't hear any airplanes. His dog is the world's best guard dog, and here I am knocking on his door with his dog at my side. That's my story.
+And I go building to building, and finally I look in, and here's the caretaker, in his underwear, drinking a beer, watching TV. I rap on the door. He is scared. He could have probably had a heart attack because he didn't hear any cars. He didn't hear any airplanes. His dog is the world's best guard dog, and here I am knocking on his door with his dog at my side. That's my story.
 
 [01:55:58] Art Bell:  
 All right, good story, but I'm not going to put that to a panel. I don't know why. It's just interesting story, but maybe not weird enough. However, I will validate one part of it. That person he mentioned does lie. that person he mentioned is here, and so I would say that story probably is true. On our truth or trash line, you're on the air. Hello. Wait a minute. Now you're on the air.
@@ -3267,7 +3217,6 @@ West of the Rockies, you're on the air.
 [02:13:25] Caller 113:  
 This is the Chupacabra.
 
-[02:13:26] Caller 113:  
 Do you know where your cat comet is right now?
 
 [02:13:28] Art Bell:  
@@ -3648,7 +3597,6 @@ Yeah, for all of America to consider. Why do they keep doing a new fireworks sho
 [02:24:17] Art Bell:  
 You know, that's a very good point. We'll end the half hour on that point. A fireworks show video. They all do look the same year to year to year, don't they?
 
-[02:26:50] Art Bell:  
 And we're just kind of goofing off this morning. It's a holiday. Most people, most of you out there, I suppose, have four days off, and we're about to get back to Fast Blast.
 
 [02:27:27] Art Bell:  

@@ -48,7 +48,6 @@ In fact, I love what ifs. Okay. So, what is yours?
 [00:25:18] Caller 1 (Jim):  
 The other one is. I got the GMX, and I love that. I got the Sangean ATS-818, and I love that too.
 
-[00:25:26] Caller 1 (Jim):  
 But my other problem with CMI, I talked to them, and when I decided not to go with that, the guy cussed me out something fierce.
 
 [00:25:38] Art Bell:  
@@ -595,9 +594,8 @@ And I guess I'm on the path of finding out.
 Okay. Well, I appreciate I appreciate your time.
 
 [00:42:44] Art Bell:  
-All right. I appreciate your call. Thank you very much. I love these spooky types, Mr. Bell. I've got to tell you something. They're they're around everywhere. They're at the hospital. They're at the gas station. They're moving in on you. Pretty soon they're going to be calling your double wide a compound, and that, Mr. Bell, will be the end. We know it's coming.
+All right. I appreciate your call. Thank you very much. I love these spooky types, Mr. Bell. I've got to tell you something. They're around everywhere. They're at the hospital. They're at the gas station. They're moving in on you. Pretty soon they're going to be calling your double wide a compound, and that, Mr. Bell, will be the end. We know it's coming.
 
-[00:43:05] Art Bell:  
 So let it come.
 
 [00:44:35] Art Bell:  
@@ -864,10 +862,7 @@ Yes.
 Excuse me. It's Ann from Southern Quakey State.
 
 [00:55:48] Art Bell:  
-Okay, Southern California. Yes,
-
-[00:55:50] Art Bell:  
-Ann.
+Okay, Southern California. Yes, Ann.
 
 [00:55:51] Caller 13 (Ann):  
 I just want to mention a couple of things, and then I've got a what if.
@@ -1017,7 +1012,7 @@ Yeah. Well, actually, there's no change from 22 percent. Let's see, it was 15 pe
 That figures.
 
 [00:59:56] Caller 14 (Buzz):  
-Yeah, and it's from what the Rover News Service, and out of Ann Arbor, Michigan, and it's a little article. I don't know. Maybe I'll I'll cut it down and fax it to you later on this week. All right, I got a what if for you.
+Yeah, and it's from what the Rover News Service, and out of Ann Arbor, Michigan, and it's a little article. I don't know. Maybe I'll cut it down and fax it to you later on this week. All right, I got a what if for you.
 
 [01:00:14] Art Bell:  
 What if what?
@@ -1364,7 +1359,7 @@ Yes, I am. Canada is a camp. Yeah. What?
 Probably is.
 
 [01:13:23] Caller 19 (Bill):  
-This is one huge institution, Art, and they're they're making the rules and making the rules more and more copious and burdensome every single day because they've got this exactly the kind of lack of imagination they've got running things here.
+This is one huge institution, Art, and they're making the rules and making the rules more and more copious and burdensome every single day because they've got this exactly the kind of lack of imagination they've got running things here.
 
 [01:13:34] Art Bell:  
 Where are you in Canada?
@@ -1552,7 +1547,6 @@ Is this Art really?
 [01:18:18] Art Bell:  
 Yes, it really is.
 
-[01:18:19] Art Bell:  
 Either that, or I'm a replacement answering this phone, tracing your line.
 
 [01:18:25] Caller 22:  
@@ -1648,7 +1642,6 @@ Not. No. The answer is no. I've been here every night.
 [01:22:59] Caller 24:  
 Sorry.
 
-[01:23:00] Caller 24:  
 I just, you know, I was kind of curious and then everything because my uncle, yeah, was a used to be a copper back then and when the Roswell was going on in Washington D.C.
 
 [01:23:11] Art Bell:  
@@ -2082,7 +2075,6 @@ Yes.
 [01:38:04] Caller 28 (Joe):  
 Right, and he spoke of the ELF generators, the extremely low frequency generators that the government may have used in Iran.
 
-[01:38:13] Caller 28 (Joe):  
 The rumor here is that don't hike back into Secret Canyon because they have these ELF generators.
 
 [01:38:21] Art Bell:  
@@ -2208,7 +2200,6 @@ You do. You do. And and you see, I have a different view of it, though. My view 
 [01:44:16] Caller 29:  
 See, there's a thing. I pay, yet I don't have the ability to hire, fire, or evaluate performance. I have to sit there and watch. For instance, and be a victim.
 
-[01:44:28] Caller 29:  
 Indeed, I had a friend who who had only had one moving violation.
 
 [01:44:32] Art Bell:  
@@ -2304,7 +2295,7 @@ And in it, it says that you know Cetti is more or less putting a strain on the v
 Well, that's the only things that he's doing, sir. They're looking with radio telescopes.
 
 [01:47:21] Caller 30 (Steve):  
-Yeah, yeah, right. And number two, they're they're not from deep space, which they usually look. They're they're they always look into deep space.
+Yeah, yeah, right. And number two, they're not from deep space, which they usually look. They're they always look into deep space.
 
 [01:47:31] Art Bell:  
 You know what? September first, I'm going to have Dr. Stephen Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence ( SETI).
@@ -2439,7 +2430,7 @@ Pahrump. P a h r u m p. R u m p. Okay. Didn't laugh. That's a good sign. Nevada 
 Well, the presidential debates were very entertaining, and I think Rick Tompkins probably saved the party from another fairly embarrassing split. So.
 
 [01:53:24] Art Bell:  
-Well, I would love to see it. So, really, if you do have a copy, I'd I'd be thankful.
+Well, I would love to see it. So, really, if you do have a copy, I'd be thankful.
 
 [01:53:28] Caller 32 (Chris):  
 What was the post office box again? I'm sorry, I missed it the first time.
@@ -2760,10 +2751,7 @@ Right. I know that.
 So,
 
 [02:05:50] Caller 35:  
-But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine
-
-[02:05:55] Caller 35:  
-That that blew up. But it it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over over a residential area.
+But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over over a residential area.
 
 [02:06:04] Art Bell:  
 All right, we're giving you an an A plus then on your prediction. So the next time you have one, you need to call us immediately.
@@ -2846,7 +2834,6 @@ It was. It was okay. It was an okay movie, but I don't know. I wouldn't drive on
 [02:08:00] Art Bell:  
 Well, I'm not either. Plus, I know the lines are very long. The weather is hot. My temper is short, and so I haven't made the trip yet. You know, but the time will come. I'll be in town for some reason or another, and I'll go see it.
 
-[02:08:14] Art Bell:  
 Or, or, next month when I go to Europe, they will show it in the aircraft.
 
 [02:08:23] Caller 36 (Mike):  
@@ -3182,7 +3169,6 @@ It's amazing.
 [02:17:40] Caller 42 (Greg):  
 Yeah, just the reason we were calling is I wanted to let you know that you are the man on AudioNet.
 
-[02:17:47] Caller 42 (Greg):  
 You get seriously in a week's time, you get more hits than anything or anyone else on AudioNet.
 
 [02:17:54] Art Bell:  
@@ -3323,7 +3309,6 @@ Yeah.
 [02:20:43] Caller 43 (Doc):  
 Headline tonight? Gosh, I don't even know.
 
-[02:20:47] Caller 43 (Doc):  
 I just delivered eight thousand of them. That's pretty sad, isn't it?
 
 [02:20:51] Art Bell:  
@@ -3339,7 +3324,7 @@ All right. Well, thanks for the call.
 Okay. Take care.
 
 [02:20:57] Art Bell:  
-Yeah. See you later.Delivered eight thousand of them and doesn't know what the headline is. Oh well, first time caller line, you're on the air. Hello.
+Yeah. See you later. Delivered eight thousand of them and doesn't know what the headline is. Oh well, first time caller line, you're on the air. Hello.
 
 [02:21:09] Caller 44:  
 Hi, Art. Enjoy your program.
@@ -3718,7 +3703,6 @@ Yes, I've seen it.
 [02:39:10] Caller 49:  
 It well, of course, and it never rotates. But now it is rotating. It's begun to spin.
 
-[02:39:17] Caller 49:  
 Actually, it it is vibrating between attempting to spin in both directions.
 
 [02:39:26] Art Bell:  
@@ -3751,7 +3735,6 @@ X-33, actually.
 [02:40:43] Caller 49:  
 It is, yes.
 
-[02:40:45] Caller 49:  
 And it's made to evacuate mankind from the planet.
 
 [02:40:48] Art Bell:  
@@ -4028,7 +4011,7 @@ There's almost an e in everything else. Imagery. I don't know.
 It's really something.
 
 [02:51:16] Art Bell:  
-Well, I'll I'll have the answer by fax or hook or crook. I'm sure by tomorrow.
+Well, I'll have the answer by fax or hook or crook. I'm sure by tomorrow.
 
 [02:51:21] Caller 54 (Ross):  
 All right, I'll be listening.
@@ -4097,7 +4080,7 @@ Each component will count as a weapon on their inventory.
 Don't you think that'd be kind of dumb?
 
 [02:52:40] Caller 55 (Valerie):  
-four-letter words, more like.
+Four-letter words, more like.
 
 [02:52:42] Art Bell:  
 Yeah. I mean, that's really dumb. I, I, I can't imagine ATF agents coming in and counting pieces as guns.

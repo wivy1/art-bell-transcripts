@@ -134,7 +134,6 @@ That's right. I have not seen the movie, and this goes for everybody out there. 
 [00:24:57] Caller 2:  
 All right. Scale at one to ten. It's probably a one hundred.
 
-[00:25:01] Caller 2:  
 This is an excellent movie. Special effects are great. Everything is great. There are little references about 2001 and The Day the Earth Stood Still, and everything. This is one of the biggest movies I've ever seen.
 
 [00:25:15] Art Bell:  
@@ -209,7 +208,6 @@ Yep,
 [00:27:33] Caller 3 (Charlie Liberal):  
 And so he's got to buck. Bob Dole has to buck up against that, and then there's something strange out there. The two president, the two Republicans that were defeated in the last 20 years for the presidency, Ford and Bush, their last names had four letters in them.
 
-[00:27:50] Caller 3 (Charlie Liberal):  
 Dole's last name has four letters in it, so it's kind of just a.
 
 [00:27:53] Art Bell:  
@@ -570,7 +568,7 @@ Yeah. Well, darn it. I was hoping it was the old Madman, and he'd finally done i
 [00:52:52] Art Bell:  
 I see. All right. I will try and get Mad Man Marcum back for you. I've been meaning to do that. He is resuming his experiments. So you never know. Maybe it was Madman. That was a wild interview. One of these days, we should replay that interview. In fact, maybe we'll do it when I'm on vacation. A lot of the people that a lot of people on the network now never did hear that, and then what I ought to do is bring him back for sort of an encore and see where he has gone from where he was. West of the Rockies, you're on the air.
 
-[00:53:29] Unknown Speaker 1:  
+[00:53:29] Caller 10:  
 Hi.
 
 [00:53:29] Caller 10:  
@@ -1265,7 +1263,6 @@ Wouldn't wouldn't you think the Democrats would say nepotism?
 [01:33:07] Caller 23 (Chris):  
 Let them. I mean, you got Hillary running that thing now. Yeah. You know, I mean, she Hillary stepped in and you know, without any authority whatsoever, and did the healthcare disaster.
 
-[01:33:23] Caller 23 (Chris):  
 You know, why not let Miss Dole try? I think she could do better. And on your on the quickening deal, I look at society pretty much like a freight train running away down a mountain, and every time it goes around a curve and cracks a whip, we get a few more of these nutcases popping off.
 
 [01:33:42] Art Bell:  
@@ -1449,7 +1446,7 @@ I just got back from watching it.
 Really?
 
 [01:43:53] Caller 27 (George):  
-Yeah, they're they're showing it every three hours in San Francisco till 6:00 a.m.
+Yeah, they're showing it every three hours in San Francisco till 6:00 a.m.
 
 [01:44:01] Art Bell:  
 And on a scale of ten,
@@ -1560,10 +1557,7 @@ No one can get a copy of it. Even if you could get Bob Dole, let's say, on Dream
 Bob Dole can get up early and come on this program.
 
 [01:46:41] Caller 29:  
-Yeah, but this is highly important. Anyone you can get him
-
-[01:46:44] Caller 29:  
-On for the full thing,
+Yeah, but this is highly important. Anyone you can get him on for the full thing,
 
 [01:46:46] Art Bell:  
 Right?
@@ -1581,10 +1575,7 @@ And they talked, and they got. I understand they like they talked some people, y
 Yes.
 
 [01:47:10] Caller 29:  
-A very pro-communist guy came up and killed Walked off and left. Now I understand in that park they were involved in the Seventh-day Adventist Church. But
-
-[01:47:22] Caller 29:  
-I understand in that park where they were around it now that area.
+A very pro-communist guy came up and killed Walked off and left. Now I understand in that park they were involved in the Seventh-day Adventist Church. But I understand in that park where they were around it now that area.
 
 [01:47:26] Art Bell:  
 Yes.
@@ -1608,13 +1599,7 @@ Well, these these young couple they were very very pro the Constitution. They th
 So they were killed for that, huh?
 
 [01:47:54] Caller 29:  
-Well, it's possible this guy was a pro-communist. You know, strong communist from one of those countries from below Mexico, just walked up,
-
-[01:48:02] Caller 29:  
-Killed him
-
-[01:48:03] Caller 29:  
-Calmly, shot him, walked off, sort of laughed.
+Well, it's possible this guy was a pro-communist. You know, strong communist from one of those countries from below Mexico, just walked up, Killed him Calmly, shot him, walked off, sort of laughed.
 
 [01:48:08] Art Bell:  
 Well, what a horrible story! That is the first I've heard of that one. Is it not a wonderful world we live in? Wildcard line, you're on the air.
@@ -1730,7 +1715,6 @@ I know.
 [01:52:23] Caller 32 (James):  
 Politically based, and they just don't want to believe it anymore. And like you said before, the. economy's good, people are working, and I think people do vote their pocketbook.
 
-[01:52:34] Caller 32 (James):  
 And unless we go into some kind of a a deep recession between now and November, which is pretty unlikely,
 
 [01:52:41] Art Bell:  
@@ -1773,10 +1757,7 @@ I've been very much enjoying your program.
 Thank you.
 
 [01:53:48] Caller 33 (Cliff):  
-And is a little note. I consider myself a sort of a writer type. The Liberty Bell, the Dinner Bell, and now it's Art Bell for me. I have a small theory; it may or may not be applicable
-
-[01:54:06] Caller 33 (Cliff):  
-To the power outage, and that is, is that when I listened the other night about the sunspots and the earthquakes and the blue moon,
+And is a little note. I consider myself a sort of a writer type. The Liberty Bell, the Dinner Bell, and now it's Art Bell for me. I have a small theory; it may or may not be applicable to the power outage, and that is, is that when I listened the other night about the sunspots and the earthquakes and the blue moon,
 
 [01:54:18] Art Bell:  
 You bet.
@@ -1826,10 +1807,7 @@ Hey.
 Turn that radio off.
 
 [01:57:36] Caller 34 (Raynard):  
-Okay, it's
-
-[01:57:37] Caller 34 (Raynard):  
-Off.
+Okay, it's off.
 
 [01:57:37] Art Bell:  
 There you go. All right.
@@ -1900,7 +1878,6 @@ I think that.
 [01:59:37] Art Bell:  
 I do, and I'm going to make a resolution. I swear, I'm going to stop talking about it. I'm going to stop talking about it. Thank you very much for the call. All I managed to do is depress myself when I do it, and I'm I don't feel like doing that. So I will conjure other things to talk about. That is my resolution. Now, at times, it's going to be unavoidable. Tonight was one of those times. I watched the Couric interview and I just, I put my head in my hands and I went, oh man, we're doomed. I suppose I should be artificially optimistic, but I just refuse to do it.
 
-[02:00:59] Art Bell:  
 I actually feel like crap tonight. You have those days, and tonight I just feel like absolute rolled-up dog poop. And it began early this morning with the Katie Couric thing. As I said, I just I put my head in my hands. I said, " Oh man, Here's a fax. Here's something to cheer me up." Art, the major difference between Dole and Clinton is eighty percent of what Clinton says is a lie, and only about twenty percent of what Dole says is a lie. Now there's a good reason for supporting Bob Dole, because you cannot trust hardly anything that Clinton says. 
 
 Keep up the good work. Signed, Marvin. Cool, Marvin. So, in other words, vote for the least of the liars. I swear, I swear. East of the Rockies, you're on the air. Hello. Oh,
@@ -1927,10 +1904,7 @@ She's
 Really, I don't know, she just gets on my nerves, you know.
 
 [02:02:38] Caller 35 (Ann):  
-Huh. So, well, yeah, I just hope that Congress will stay Republican. That way, you know, there's some sort of, you know, stop, you know, to stop his, you know,
-
-[02:02:46] Caller 35 (Ann):  
-Crazy ways.
+Huh. So, well, yeah, I just hope that Congress will stay Republican. That way, you know, there's some sort of, you know, stop, you know, to stop his, you know, Crazy ways.
 
 [02:02:48] Art Bell:  
 Yeah, I agree with you. Thank you. You know what? Under most normal circumstances and elections, I would think that what would occur would be the Congress and the Senate would mainly remain Republican majorities, and that Bill Clinton would get reelected. That's if you had a reasonable Republican candidate. But what we have is Bob Dole. So what I expect and fear is Bill Clinton coming back to office, but with a majority in the Senate. Well, no, let's say in the House and maybe the Senate. So it's like the worst. Depressing, huh? Wildcard line, you're on the air.
@@ -1995,7 +1969,6 @@ Well, that and the voice diffuser, I think it's got to give you something to pla
 [02:05:39] Art Bell:  
 You're right, sir. Let me do that right now. Thank you. All right, let's let's do that. We'll make it double-barreled. All right, everybody, get your cats out. Get your cats out. Is your cat there now? Is your cat listening? Come here, kitty kitty. Here, kitty kitty. Well, that's it. Lay your tail right out there, little rug rug kitty, and we're going to step on it again. Here, kitty kitty kitty kitty. Are you ready, kitty? That's it. Lay it out. No, it's not ready.
 
-[02:06:12] Art Bell:  
 See, even that isn't going right. My cat scream isn't ready to go again. Damn it! Can't even get that right. I'm convinced, by the way, that is that is a cat getting its tail stepped on, and that's why all cats in the audience. I should have given everybody a lap warning first in case you had a cat on your lap. They don't like that sound. Now, if you play it enough times, they will get used to it, and after a while, they will become immune to it. My cats have now become immune to it, but the first time that I played it for them, my cat went absolutely crazy, ballistic, running around the house. My big cat, my seventeen pounder, would come running in here at about a thousand miles an hour. All right, here we go. Kitty, kitty, here, kitty, kitty, here you go, kitty.
 
 [02:07:05] Art Bell:  
@@ -2056,10 +2029,7 @@ Ah, that's tough. no more than a five-year-old, probably. Maybe five ten percent
 Five to ten percent. How about Bill Clinton?
 
 [02:08:43] Caller 38 (Tom):  
-Oh, but the thing is that he's a pathological liar, so he doesn't count. He can't help himself. I mean, he doesn't know that he's lying
-
-[02:08:51] Caller 38 (Tom):  
-While he's lying. It's not his fault.
+Oh, but the thing is that he's a pathological liar, so he doesn't count. He can't help himself. I mean, he doesn't know that he's lying While he's lying. It's not his fault.
 
 [02:08:53] Art Bell:  
 So we can't really hold the eighty or ninety percent figure against him.
@@ -2087,10 +2057,7 @@ Just take a deep breath.
 Did you see? Did you see Dole with Couric?
 
 [02:09:14] Caller 38 (Tom):  
-No, I didn't. I
-
-[02:09:15] Art Bell:  
-Work.
+No, I didn't. I Work.
 
 [02:09:16] Art Bell:  
 Well, that that accounts for your optimism.
@@ -2105,10 +2072,7 @@ Yes.
 But the most delightful thing about politics is, I had a dismal belief in human beings until I started sitting at these at court. I was I was supposed on jury duty.
 
 [02:09:42] Art Bell:  
-Going to court has cheered you
-
-[02:09:44] Art Bell:  
-Up.
+Going to court has cheered you up.
 
 [02:09:44] Caller 38 (Tom):  
 Well, because all at once it dawned on me that a jury of twelve are incredibly bright people. Individually, they're stupid, but when you get collectively, they're incredibly bright.
@@ -2296,10 +2260,7 @@ All right. I'll try. Thank you. Actually, I'm I am beginning to feel better. I d
 Now, a lot of you will have missed it. Probably. I'll tell you what. Try and catch it. I'm sure CNN is carrying part of it. I'm sure NBC on their overnight shows repeating it. You need to see it. That way, you can be as depressed as I am. First time caller line, you're on the air.
 
 [02:15:07] Caller 42 (Max):  
-Yeah, Art, this is Max in Phoenix. How you
-
-[02:15:10] Caller 42 (Max):  
-Doing?
+Yeah, Art, this is Max in Phoenix. How you doing?
 
 [02:15:10] Caller 42 (Max):  
 Good. I just want to tell you, first of all, Bravo to the caller from Salt Lake who didn't like, was disappointed in Independence Day. I went and saw it today. I was too.
@@ -2356,10 +2317,7 @@ Right. Right. Exactly.
 I'm sure.
 
 [02:16:46] Caller 42 (Max):  
-Yeah. They totally. They. They. They. The news had gone up into northern Arizona because they found out where they had like practiced and everything. So they went up there and they took shots of all that and it was like this old cabin and everything and they're turning it into a big deal and the way it looks to me is like you know most of these guys were like like they looked like they were a little out of shape to be you know taken over the government or anything
-
-[02:17:14] Caller 42 (Max):  
-Not the kind of guys that I would, you know. Well,
+Yeah. They totally. They. They. They. The news had gone up into northern Arizona because they found out where they had like practiced and everything. So they went up there and they took shots of all that and it was like this old cabin and everything and they're turning it into a big deal and the way it looks to me is like you know most of these guys were like like they looked like they were a little out of shape to be you know taken over the government or anything not the kind of guys that I would, you know. Well,
 
 [02:17:16] Art Bell:  
 They were not profiled as geniuses, right? By NBC last night, but there is a sincere worry about small cells, very dedicated fringe element crazies who probably are planning and will execute similar things. So it is only the beginning.
@@ -2472,10 +2430,7 @@ So cheer up. You only got a few
 More minutes.
 
 [02:22:46] Caller 45 (Barb):  
-It'll be
-
-[02:22:46] Caller 45 (Barb):  
-Better tomorrow.
+It'll be better tomorrow.
 
 [02:22:47] Art Bell:  
 It it well, it's already a little better, Barb. It's like I hit bottom, and and I and I feel better.
@@ -2489,11 +2444,7 @@ Sure. Is it a good one?
 [02:22:58] Caller 45 (Barb):  
 Well, it's a true story. All right. You know, the the music on the CDs. Remember those guys? Let's see, with the income music. I forget their name now. Well, you know, I told you about my cat that always goes to sleep by you. Yes. And after I bought those albums of permac.
 
-[02:23:15] Caller 45 (Barb):  
-I put
-
-[02:23:16] Caller 45 (Barb):  
-Them on the air during the day.
+I put them on the air during the day.
 
 [02:23:17] Art Bell:  
 Yes.
@@ -2513,17 +2464,13 @@ Oh, I see. Like that.
 [02:23:27] Caller 45 (Barb):  
 Oh, he he was absolutely furious. I haven't listened to them since.
 
-[02:23:31] Caller 45 (Barb):  
 Because you played it all the time, and I kept him sort of sleeping and not roaming around the house at night with
 
 [02:23:38] Art Bell:  
 It. That is interesting. Thank you.
 
 [02:23:41] Caller 45 (Barb):  
-Cats. Cats
-
-[02:23:41] Caller 45 (Barb):  
-Are
+Cats. Cats are
 
 [02:23:41] Caller 45 (Barb):  
 Story with the microphone under the pillow, kind of. You know.
@@ -2544,10 +2491,7 @@ How's it going? I heard your. I shouldn't ask that. I heard your mood all night 
 I mean, do you really want to know? Well, I've
 
 [02:24:21] Caller 46 (Steve):  
-Heard your mood all night long, and
-
-[02:24:23] Caller 46 (Steve):  
-I kind of have a solution for you.
+Heard your mood all night long, and I kind of have a solution for you.
 
 [02:24:25] Art Bell:  
 Yes.
@@ -2559,12 +2503,8 @@ Because I feel pretty much identical to what you feel regarding. Yeah,
 It's hopeless. It's like it's hopeless.
 
 [02:24:33] Caller 46 (Steve):  
-Well, yeah, and what I've done because I've felt you know that politics have been hopeless for well since you know people were announced who were running in the primaries
+Well, yeah, and what I've done because I've felt you know that politics have been hopeless for well since you know people were announced who were running in the primaries and what I've done is I basically knew from the beginning that Bob Dole was going to be the nominee, and I knew that even though I don't particularly like Bob Dole, that I would definitely vote for him as opposed to Clinton.
 
-[02:24:45] Caller 46 (Steve):  
-And what I've done is I basically knew from the beginning that Bob Dole was going to be the nominee, and I knew that even though I don't particularly like Bob Dole, that I would definitely vote for him as opposed to Clinton.
-
-[02:25:02] Caller 46 (Steve):  
 And so what I've done is I've already made up made up my mind, and I've stopped thinking about it, and I don't dwell on it. I just you know hear whatever's in the news and just leave it at that.
 
 [02:25:12] Art Bell:  
@@ -2716,10 +2656,7 @@ Coming up this Sunday is Curt Sutherly, author of Strange Encounters, UFOs, alie
 Hey, Art, how you doing?
 
 [02:31:00] Art Bell:  
-Oh well,
-
-[02:31:01] Art Bell:  
-Lousy.
+Oh well, Lousy.
 
 [02:31:02] Caller 50:  
 Oh, I hate to hear that. Anyways, I wanted to tell you that I can't wait to see Independence Day.
@@ -2785,10 +2722,7 @@ That is true.
 And I think there's today has been there's been two major oppositions to planet Mercury, which rules Gemini and communications. So I think it'll pass real quick, like with this moon.
 
 [02:33:00] Art Bell:  
-Well, I'm a I'm a Gemini. You see, I know
-
-[02:33:02] Art Bell:  
-That.
+Well, I'm a I'm a Gemini. You see, I know that.
 
 All right, thank you very much. Maybe that's it. The planets blame it on the damn planets. Screwing with Gemini. That's what it is. The planets are messing with me, folks. That in the Couric interview, west of the Rockies, you're on the air.
 
@@ -2805,7 +2739,7 @@ How you doing, Steve? In Phoenix.
 Okay,
 
 [02:33:22] Caller 53 (Steve):  
-Steve. I've I've been depressed myself, you know.
+Steve. I've been depressed myself, you know.
 
 [02:33:25] Art Bell:  
 Yeah.
@@ -3030,10 +2964,7 @@ That? And then something to cheer you up. Sure. Well, that would cheer me up. Yo
 3rd Rock from the Sun.
 
 [02:38:17] Caller 56:  
-Oh, it's John Lithgow, you
-
-[02:38:19] Caller 56:  
-Know, a Garp fan.
+Oh, it's John Lithgow, you Know, a Garp fan.
 
 [02:38:20] Art Bell:  
 I'll check it out.
@@ -3077,7 +3008,6 @@ Are you really?
 [02:38:43] Caller 57:  
 Yes, I am.
 
-[02:38:45] Caller 57:  
 I'm running for the president, and and you're trying to make fun of me.
 
 [02:38:50] Art Bell:  

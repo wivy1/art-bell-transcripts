@@ -265,13 +265,7 @@ There are so many things that we can do. It has been a tremendously cruel joke t
 Harry, try this one on for size. When I was young, I'm fifty-one now. There was discrimination. there was mostly segregation, and there was some animosity between the races, but there wasn't much mixture. That was one kind of discrimination. That was then. This is now. Now today in America, Harry, we seem to have a new kind of hatred, if you will, a new kind of animosity that's building and building and building to the point that there's a lot of people out there worried about race wars. It's so something has changed. It's not the it's not your grandfather's discrimination. It's something new, and it's a hatred, and it's really ugly.
 
 [00:55:26] Harry Browne:  
-It's a fear that the other side is going to get control of the government and impose its way upon you, and it doesn't just apply to race relations. It applies
-
-[00:55:37] Art Bell:  
-To
-
-[00:55:37] Harry Browne:  
-Gender, it applies to class of rich against poor and poor against rich. It applies to age, young versus old. What we've created in Washington is a powerful jackpot, and everybody is fighting over it. That's why we have so many lobbyists in Washington, and we've got to take away the jackpot, and that will take care of the lobbyists. But we also have to take care of take away the power of the government to impose one side's set of values on everybody, because we are all scared to death that the other side is going to get the upper hand. We're scared of homosexuals because they're going to inflict their way upon our children. Homosexuals are afraid of heterosexuals because they're they're afraid that they're going to their activities are going to be outlawed or in some way discriminated against through government.
+It's a fear that the other side is going to get control of the government and impose its way upon you, and it doesn't just apply to race relations. It applies to Gender, it applies to class of rich against poor and poor against rich. It applies to age, young versus old. What we've created in Washington is a powerful jackpot, and everybody is fighting over it. That's why we have so many lobbyists in Washington, and we've got to take away the jackpot, and that will take care of the lobbyists. But we also have to take care of take away the power of the government to impose one side's set of values on everybody, because we are all scared to death that the other side is going to get the upper hand. We're scared of homosexuals because they're going to inflict their way upon our children. Homosexuals are afraid of heterosexuals because they're afraid that they're going to their activities are going to be outlawed or in some way discriminated against through government.
 
 [00:56:22] Art Bell:  
 All right, there's a good place to stop you. Let's talk about homosexuals for a moment. All right, there is a Defense of Marriage Act winding its way through the legislative system at the present time. It is a reaction to what might occur in Hawaii, Supreme Court of Hawaii. Then of course the other states would be required to respect it. Then all of a sudden homosexuals would be able to be married as heterosexuals now are able to be. And what would your position on the Defense of Marriage Act be?
@@ -478,13 +472,7 @@ Harry, one of the reasons you right now are being heard on about 278 radio stati
 Well, that's sort of like saying if there were not a Federal Trade Commission, then Sears would invade Montgomery Ward. Sears doesn't stay out of Montgomery Ward stores because of the Federal Trade Commission. It stays out of because we have trespassing laws in this country. And somebody trespasses on your property, you call the police. If somebody trespasses on your airwaves, you call the police. You don't need a federal agency for this. All you need to do is to respect property rights, and property rights are the basis of our common law in this country. And you're applying
 
 [01:26:07] Art Bell:  
-This
-
-[01:26:07] Harry Browne:  
-To
-
-[01:26:07] Art Bell:  
-The public airwaves.
+This to the public airwaves.
 
 [01:26:10] Harry Browne:  
 Thank you, pardon.
@@ -763,7 +751,7 @@ Then. There may be a small attempt at one by Pat Buchanan or somebody else, but 
 Well, in that case, I'm glad I'm going on vacation.
 
 [01:47:17] Harry Browne:  
-Incidentally, in case I don't get a chance before the program is over, I do hope you have a good time in Europe. And I, I know you're you're a little anxious about the flight, but I hope you can relax and and enjoy your vacation. You certainly earned it.
+Incidentally, in case I don't get a chance before the program is over, I do hope you have a good time in Europe. And I, I know you're a little anxious about the flight, but I hope you can relax and and enjoy your vacation. You certainly earned it.
 
 [01:47:30] Art Bell:  
 Oh well, thank you. That's very kind of you. Yes, I'm looking forward to it. All right, let's see if we've got time for one more before the bottom of the hour here. Wildcard line, you're on the air with Harry Browne. Hi.
@@ -1219,7 +1207,7 @@ It's hopeless.
 They care. Yes, they do. They're just very embittered, very upset, angry, frustrated, blah blah blah. And
 
 [02:43:23] Harry Browne:  
-You're you're touching on a very good point there that perhaps I didn't realize is that oh I hate to use this expression but maybe it is a cry for help. Maybe somebody is is raising these things, hoping that I will reassure them.
+You're touching on a very good point there that perhaps I didn't realize is that oh I hate to use this expression but maybe it is a cry for help. Maybe somebody is is raising these things, hoping that I will reassure them.
 
 [02:43:36] Art Bell:  
 Of course, people don't like the way things are going, Harry. They don't like it.
@@ -1243,13 +1231,13 @@ And if I understand Harry's position correctly, he wouldn't interfere with the s
 That's true. That we make a terrible mistake in asking the federal government to overrule other levels of government when we think those other levels of government are wrong, because we can always move from one state to another. But who wants to move to Mexico to escape the federal government when it is wrong? Well, you're right. I think it would be a terrible mistake for the state, for your state, to continue to criminalize drugs, because what would happen then is criminals would move out of other states and into your states, because they will go where the drug trade is illegal, where they can still make a lot of money off of it, and they cannot make money where drugs are legal.
 
 [02:44:47] Caller 12 (J.R.):  
-Well, I guess I'd I'd disagree on your position on that, but I guess the point I was trying to make is if the federal government goes back to its constitutional positions that the founding fathers intended, the states that have the sovereignty to do what they thought was right in their own states. He
+Well, I guess I'd disagree on your position on that, but I guess the point I was trying to make is if the federal government goes back to its constitutional positions that the founding fathers intended, the states that have the sovereignty to do what they thought was right in their own states. He
 
 [02:45:03] Harry Browne:  
 Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But but one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead,
 
 [02:45:39] Art Bell:  
-Art. All right, let's just let's just move on. You're you're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep
+Art. All right, let's just let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep
 
 [02:45:53] Harry Browne:  
 The federal government out of their affairs. Yeah,
@@ -1355,17 +1343,14 @@ Right.
 [02:51:04] Art Bell:  
 All right. All right. Now
 
-[02:51:04] Art Bell:  
-We
-
-[02:51:05] Harry Browne:  
-Don't have to worry about foreign competition. What we have to worry about is our own government, which which hamstrings American business and makes it uncompetitive. But
+[02:51:04] Harry Browne:  
+We Don't have to worry about foreign competition. What we have to worry about is our own government, which which hamstrings American business and makes it uncompetitive. But
 
 [02:51:12] Art Bell:  
 Harry, the question. I understand that aspect of it. It makes sense with your ideology. But what about the Japanese? In other words, the Japanese have all of these. They're not libertarians.
 
 [02:51:25] Harry Browne:  
-No, of course not. They're they're stupid.
+No, of course not. They're stupid.
 
 [02:51:27] Art Bell:  
 Well,

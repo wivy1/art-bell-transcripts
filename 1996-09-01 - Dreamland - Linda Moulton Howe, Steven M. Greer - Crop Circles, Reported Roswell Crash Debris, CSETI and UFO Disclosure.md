@@ -5,7 +5,7 @@
 **Topics:** Crop Circles, Reported Roswell Crash Debris, CSETI and UFO Disclosure  
 
 [00:00:00] Art Bell:  
-Mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland. It certainly is. Top of the evening to you, everybody. I'm Art Bell, and Dreamland on the air once again. Now 208 radio stations wide. Like to welcome WRUF at the University of Florida, Gainesville, Florida. Welcome aboard. Good to have you. WBOWAM in Terre Haute, Indiana. They would be 12:30 on the dial. Welcome aboard. KDDA in Dumas, Arkansas.Hello, Dumas. There are 1560 on the dial, and KSIM in Sikeston, Missouri, would be 1400 on the dial. Welcome to Dreamland. That's a lot of welcoming, isn't it? It's going to be a very interesting program as usual. In a moment, we will go to Linda Moulton Howe in Pennsylvania, and she has a fascinating report. There are some new things going on, my friend, with the samples at Roswell, the museum samples at Roswell. There is a new report in, and she will have that. There is a lot more going on as well with respect to evidence on the forming crop circle. You may recall that from last week. Absolutely fascinating. It looks as though they have caught a crop circle forming on videotape. So that sort of headlines some of what she is going to tell you about. Then comes Dr. Steven Greer, who heads CSETI. You're not going to want to miss that. So all of that underway in a moment.
+Mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland. It certainly is. Top of the evening to you, everybody. I'm Art Bell, and Dreamland on the air once again. Now 208 radio stations wide. Like to welcome WRUF at the University of Florida, Gainesville, Florida. Welcome aboard. Good to have you. WBOWAM in Terre Haute, Indiana. They would be 12:30 on the dial. Welcome aboard. KDDA in Dumas, Arkansas. Hello, Dumas. There are 1560 on the dial, and KSIM in Sikeston, Missouri, would be 1400 on the dial. Welcome to Dreamland. That's a lot of welcoming, isn't it? It's going to be a very interesting program as usual. In a moment, we will go to Linda Moulton Howe in Pennsylvania, and she has a fascinating report. There are some new things going on, my friend, with the samples at Roswell, the museum samples at Roswell. There is a new report in, and she will have that. There is a lot more going on as well with respect to evidence on the forming crop circle. You may recall that from last week. Absolutely fascinating. It looks as though they have caught a crop circle forming on videotape. So that sort of headlines some of what she is going to tell you about. Then comes Dr. Steven Greer, who heads CSETI. You're not going to want to miss that. So all of that underway in a moment.
 
 [00:01:58] Linda Moulton Howe:  
 Shows in two copper and silver fragments and concluded, and I'm quoting from the report that the isotopic isotopic ratios measured for the two fragments are not unusual. That is, they are typical of terrestrial values. Unquote, which is similar to what we experienced also with our bismuth magnesium isotope analysis.
@@ -119,28 +119,22 @@ Last week, I interviewed Nick Nicholson, editor of the Circular Review, who had 
 But what I see on the color film is, I have to say, extremely impressive. There's no fudging the issue that the crop circles are not in the field one moment and seven seconds later they are. And during that seven seconds, two spheres have come into the viewfinder of the camera, and they're very clear. They're as clear as anything I've seen related to these spheres. And as I know you also know, Linda, we have now five or six films with spheres of this kind on them, moving about the fields of southern England, where the crop circles have formed or are prior to their arrival. There is no question that these circles are forming underneath the spheres. There there are actually four spheres in all. As two leave the area, a third one comes in from the west, joined by a fourth which comes up out of the field. It actually appears to come out of a cereal crop itself, and takes on takes the same route as the first two spheres, which then also move out of the area very fast. So in seven seconds, we have the commencement of the construction of the pattern, which is about a seven to ten feet diameter circle, which you can see, the plants are oscillating.
 
 [00:09:47] Linda Moulton Howe:  
-When
-
-[00:09:47] Linda Moulton Howe:  
-You say oscillation, do you mean you can actually see the wheat moving back and forth?
+When you say oscillation, do you mean you can actually see the wheat moving back and forth?
 
 [00:09:51] Colin Andrews:  
 Yes, you can see that the heads of the wheat have been pushed over, and that the light is is actually casting off of the stems as opposed to the heads. The central circle of the snowflake pattern is round about 60 or 70 feet in diameter, and the whole of that circle is formed in probably two seconds. With the arms then connecting, and further circles set over those arms are positioned into the field in less than seven seconds.
 
 [00:10:20] Linda Moulton Howe:  
-Could
-
-[00:10:21] Linda Moulton Howe:  
-You compare what you're seeing in the color tape to the Steve Alexander and the two German students' videotapes of several years back?
+Could you compare what you're seeing in the color tape to the Steve Alexander and the two German students' videotapes of several years back?
 
 [00:10:30] Colin Andrews:  
-Yes, they look very, very similar, very similar. The the the spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're they're probably self illuminated. They they do have a certain shrewness brilliance to them that would certainly give me the impression that that they are self illuminated.
+Yes, they look very, very similar, very similar. The the the spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They they do have a certain shrewness brilliance to them that would certainly give me the impression that that they are self illuminated.
 
 [00:10:55] Linda Moulton Howe:  
 But not bright lights.
 
 [00:10:57] Colin Andrews:  
-They're not. No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're they're not causing any flare on the camera at all.
+They're not. No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're not causing any flare on the camera at all.
 
 [00:11:09] Linda Moulton Howe:  
 But
@@ -209,7 +203,7 @@ Yes, I am.
 Wow, you really have been a busy man, haven't you?
 
 [00:23:32] Steven M. Greer:  
-Well, yes, we have been busy. Particularly the last two or three years have been a very intense period of collecting data and witnesses to this issue, as well as briefing world leaders. So we've we've had a full plate.
+Well, yes, we have been busy. Particularly the last two or three years have been a very intense period of collecting data and witnesses to this issue, as well as briefing world leaders. So we've had a full plate.
 
 [00:23:45] Art Bell:  
 All right, we talked for just a second before you got on the air, and with this video of a crop circle forming in seven seconds below spheres, with the research on the various metals that have been purported to be from Roswell, with news on Mars life within a meteorite, with news of the possibility of life on Europa, the ball has been moving forward at an ever increasing rate. I've never seen news breaking like this.
@@ -275,10 +269,7 @@ If a specific inquiry is made and information is not provided, that is a de fact
 Doctor, you are in effect asking people to come forward and to breach written secrecy agreements that you and I both know they have signed. Correct?
 
 [00:35:45] Steven M. Greer:  
-That's
-
-[00:35:45] Steven M. Greer:  
-Correct. And we are doing that deliberately. And I will say to you that the only way that this works is because these people are put into a coalition. In other words, if you do this one at a time, and I think the UFO subculture have made a lot of mistakes in this area. You don't do this. You don't dribble this stuff out one witness at a time because a) it has no intended effect. The intended effect of making a disclosure doesn't work because there's not critical mass. Number two, it's very dangerous because if you have one person doing this at a time or two or three people doing this, they're vulnerable. But if you have twenty or thirty of these people doing it at the same time and at an appropriate venue, in other words, you don't do this through a conference at the Holiday Inn or someplace. You do this through an event at the United Nations or through Congress or some other suitable venue that has the gravitas and has the prestige to make a difference, and you have the right people there. So you know we're putting out a call, and this is why I'm speaking about this really for the first time on a on a public program to say anyone who knows someone like this, or anyone listening who is such a person, should contact us because we are deliberately gathering these people together and encouraging them to do the right thing on something that is arguably one of the most important issues facing the human race in
+That's Correct. And we are doing that deliberately. And I will say to you that the only way that this works is because these people are put into a coalition. In other words, if you do this one at a time, and I think the UFO subculture have made a lot of mistakes in this area. You don't do this. You don't dribble this stuff out one witness at a time because a) it has no intended effect. The intended effect of making a disclosure doesn't work because there's not critical mass. Number two, it's very dangerous because if you have one person doing this at a time or two or three people doing this, they're vulnerable. But if you have twenty or thirty of these people doing it at the same time and at an appropriate venue, in other words, you don't do this through a conference at the Holiday Inn or someplace. You do this through an event at the United Nations or through Congress or some other suitable venue that has the gravitas and has the prestige to make a difference, and you have the right people there. So you know we're putting out a call, and this is why I'm speaking about this really for the first time on a on a public program to say anyone who knows someone like this, or anyone listening who is such a person, should contact us because we are deliberately gathering these people together and encouraging them to do the right thing on something that is arguably one of the most important issues facing the human race in
 
 [00:37:06] Art Bell:  
 19\. All right, let's say I'm one of those people, Doctor, and I said, " You look, I signed a secrecy agreement. How would you appeal to me and say there's a higher reason for you to come forward?"

@@ -63,7 +63,7 @@ Oh well, I'm.
 Did you see the sixty minutes piece, sir?
 
 [00:08:18] Caller 2:  
-I didn't see it, but I would like to comment on the fact that we're we're being the scientists are being censored.
+I didn't see it, but I would like to comment on the fact that we're being the scientists are being censored.
 
 [00:08:24] Art Bell:  
 Why, yes, actually, yes.
@@ -75,7 +75,7 @@ I don't understand that. I mean, this is America. I I just don't understand how 
 It was America.
 
 [00:08:36] Caller 2:  
-Oh, exactly. It was. But I mean, we're we're fighting for freedom. They they love to say that.
+Oh, exactly. It was. But I mean, we're fighting for freedom. They they love to say that.
 
 [00:08:41] Art Bell:  
 That's a godforsaken thing to even say. This was America, but there was a time when our top scientists. I mean, the top scientists. Whatever you think of him, in climate, he's number one. And to have him muzzled, to have his words changed, certainly to the degree that it's changing the meaning that he's trying to get across to the world and to America, well, that's just not American.
@@ -538,7 +538,7 @@ What a shame!
 I missed it.
 
 [00:41:31] Art Bell:  
-Oh, gee, what a shame! It was so very interesting about the the climate, and there there was so much. Well, anyway, it doesn't matter. You're you're essentially then as a virgin going to talk about this anyhow. So there is a lot going on right now with our climate, and finally, it's being acknowledged. You just think that it's coming from a different source, right?
+Oh, gee, what a shame! It was so very interesting about the the climate, and there there was so much. Well, anyway, it doesn't matter. You're essentially then as a virgin going to talk about this anyhow. So there is a lot going on right now with our climate, and finally, it's being acknowledged. You just think that it's coming from a different source, right?
 
 [00:41:56] James McCanney:  
 Well, there are many factors, and one of the things that I'm starting to say is that we have to stop quibbling over some of this scientific theoretical stuff, and of course that's important. But I believe that global warming is inevitable. We're seeing it. We can't reverse it. And I think one of the biggest myths is that if somehow in 10 years we stop CO2 emissions or something, that we're going to reverse what's going on.
@@ -580,7 +580,7 @@ Completely beyond politics, but apparently not.
 That “but” in there is a big one, and it's so odd that NASA is nobody has gotten more funding to study study global warming than NASA, and now they're reversing their stance on it. So, because it's politically correct with the current regime.
 
 [00:44:41] Art Bell:  
-Well, I'm not not sure they're reversing their stance. What's happening is their stance is getting rewritten. So, that's not NASA's fault. In fact, Hansen's one brave guy, in my opinion, very brave.Anyway, look. Let's let's for a second. Let's talk about comets. I mean, you and I have talked about comets. Traditionally, science has thought, as astronomers have thought, they were big, dirty snowballs. And you know, in in all the interviews we've done over the years, James, you have maintained it ain't true. So, like, they sent this satellite up to capture comet dust, and we'll talk about the advisability of doing that in the first place. But they actually caught some comet dust and they brought it back. Isn't that true?
+Well, I'm not not sure they're reversing their stance. What's happening is their stance is getting rewritten. So, that's not NASA's fault. In fact, Hansen's one brave guy, in my opinion, very brave. Anyway, look. Let's let's for a second. Let's talk about comets. I mean, you and I have talked about comets. Traditionally, science has thought, as astronomers have thought, they were big, dirty snowballs. And you know, in in all the interviews we've done over the years, James, you have maintained it ain't true. So, like, they sent this satellite up to capture comet dust, and we'll talk about the advisability of doing that in the first place. But they actually caught some comet dust and they brought it back. Isn't that true?
 
 [00:45:32] James McCanney:  
 Correct.
@@ -765,7 +765,7 @@ Art! Well, it's just trying to
 Help you.
 
 [00:55:24] James McCanney:  
-Yes, yes, I appreciate that, but it's really the the big question now to me is why are they riding this extinct dinosaur and bringing it back? That is the big question. We've we've talked about this before on the air. Why are they? I believe that there was sufficient data that I had in like ' 79 when I was happened to be at Cornell. I felt there was plenty of data at that time to conclusively say that the dirty snowball comet model couldn't possibly be true. And now we have all of this piled on top of it, and they are still sticking to their story.
+Yes, yes, I appreciate that, but it's really the the big question now to me is why are they riding this extinct dinosaur and bringing it back? That is the big question. We've talked about this before on the air. Why are they? I believe that there was sufficient data that I had in like ' 79 when I was happened to be at Cornell. I felt there was plenty of data at that time to conclusively say that the dirty snowball comet model couldn't possibly be true. And now we have all of this piled on top of it, and they are still sticking to their story.
 
 [00:56:06] Art Bell:  
 Why? Why is science, which should be a seeker of facts and a reviser when necessary of data, you know, admitting that well, okay, here's the truth because science is the search for truth. So, I mean, what's going on here, James?
@@ -966,7 +966,7 @@ Hey, you know who really loved that movie?
 Who?
 
 [01:08:57] Art Bell:  
-Rush.Boy, I tell you, he just loved that movie. He talked, man. He talked about it every day for a while. And anyway, go ahead, James. I'm sorry.
+Rush. Boy, I tell you, he just loved that movie. He talked, man. He talked about it every day for a while. And anyway, go ahead, James. I'm sorry.
 
 [01:09:07] James McCanney:  
 Yeah, but the the the the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. Electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may. Well,
@@ -1260,7 +1260,7 @@ Well, most telescopes look at planets or galaxies or little things that are some
 So then, what you use some version of a very wide-angle lens? You're looking at a very great deal of the sky, and that defines a telescope looking at a for a comet,
 
 [01:30:00] James McCanney:  
-Great, and and so you're you're not trying to get down to one little pinpoint. Pinpoint. You're trying to get this vast area of the sky, and plus you have spectral analysis points in many areas of your photographic array of the CCD. So you have the equipment is totally, totally, totally different than anything else.
+Great, and and so you're not trying to get down to one little pinpoint. Pinpoint. You're trying to get this vast area of the sky, and plus you have spectral analysis points in many areas of your photographic array of the CCD. So you have the equipment is totally, totally, totally different than anything else.
 
 [01:30:24] Art Bell:  
 So then we know they're looking for comets.
@@ -1893,7 +1893,7 @@ Right.
 It's like a giant billiard table, isn't it?
 
 [02:04:28] James McCanney:  
-That's what it is. It's a it's giant billiard game out there, and we're we're just we're in a nice stable orbit, but we're the target
+That's what it is. It's a it's giant billiard game out there, and we're just we're in a nice stable orbit, but we're the target
 
 [02:04:37] Art Bell:  
 East of the Rockies. You're on the air with James McCanney. Hello,
@@ -1965,7 +1965,7 @@ Well, we'll see,
 Doctor McCanney. You said earlier comets can cause surface fusion on the sun. So, through the solar capacitor function and Comet Tempel 1's impact, could it have been an electrical short caused, thus the sun displaying an increase in solar flare activity and/or a measurable change in the heliosphere that could be responsible for our strange weather happenings on the continental U.S. with hurricanes and tornadoes?
 
 [02:08:41] James McCanney:  
-No, you're you're talking about Tempel 1, the the Deep Impact,
+No, you're talking about Tempel 1, the the Deep Impact,
 
 [02:08:45] Caller 13 (Blair):  
 Yeah,
@@ -2034,7 +2034,7 @@ That I can tell you personally, it did not.
 It did not.
 
 [02:12:28] James McCanney:  
-I'm an astronomer myself, and there are so many rumors that the moon is not where it's supposed to be, and that the Earth is, you know, out of its orbit, etc. No, we're very much where we're supposed to be within any margin of error. There's small changes that go on all the time, some of which we don't totally understand, like the Chandler wobble or things like that. But no, we're we're where we're at. And
+I'm an astronomer myself, and there are so many rumors that the moon is not where it's supposed to be, and that the Earth is, you know, out of its orbit, etc. No, we're very much where we're supposed to be within any margin of error. There's small changes that go on all the time, some of which we don't totally understand, like the Chandler wobble or things like that. But no, we're where we're at. And
 
 [02:12:56] Art Bell:  
 Oh, you brought up Chandler wobble. Wobble. Can you tell me anything about that? Is it true that it has somewhat mysteriously stopped wobbling?
@@ -2052,7 +2052,7 @@ Yes. And there's not a lot of exact data on this. It's like any geological pheno
 That's a good point.
 
 [02:13:31] James McCanney:  
-So, where it's going and where it's been, but there again, I don't see a lot of good current data on that myself. In fact, I've I've looked around for that, and it's one of those topics that there are probably some astronomers that have real good data, but I haven't personally seen it myself.
+So, where it's going and where it's been, but there again, I don't see a lot of good current data on that myself. In fact, I've looked around for that, and it's one of those topics that there are probably some astronomers that have real good data, but I haven't personally seen it myself.
 
 [02:13:53] Art Bell:  
 All right, Wildcard Line, you're on the air with James McCanney. Good morning.
@@ -2175,7 +2175,7 @@ Bad place to hide out.
 Maybe I don't want to go
 
 [02:20:09] James McCanney:  
-Unless you like red ants, which I've I've had a few encounters with those guys.
+Unless you like red ants, which I've had a few encounters with those guys.
 
 [02:20:14] Art Bell:  
 That'd be a hell of a way to go.

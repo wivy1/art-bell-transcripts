@@ -28,7 +28,7 @@ Happy birthday to you, happy birthday to you, happy birthday dear Art, happy bir
 And just to thank you all, thank you, thank you, and I want to thank the network for the present that it got me for my birthday, which is no mean machine, I'll tell you. It's really something. It is a Yaesu. Do you know what a Yaesu is? The FT-1000. It's a ham radio. For those of you who don't know, so thank you, everybody, up at the network. I have it fired up, and I'll be using it. Have been using it actually. It is incredible. It has every bell and whistle any ham could ever want to have. Wonderful birthday present. And here's another one for me. An earthquake registering a preliminary magnitude of 7.9 chimed in on my birthday. 7.9, I said. Yikes! Near Java, Indonesia. So you might want to make note of that. I imagine this one shook them up, but good. 7.9 is in the category of a large earthquake. And I just got this a few moments ago, and you have to wonder why they're doing this. From Reuters News, scientists seeking to unlock the secrets of Mount Vesuvius will rattle one of the world's most famous and potentially deadly volcanoes next week with eight tons of high explosives. Eight tons of high explosives. Now, excuse me, but why would you want to do that to a volcano that's getting ready to go anyway? This strikes me as one of the dumber ideas. Vesuvius most famously erupted in 79 A.D. It killed 16,000 and buried the ancient cities of Pompeii beneath a sea of molten lava and ash. It began. It erupted again in 1631, claimed claimed an estimated 18,000 victims. Now, below Vesuvius lay about a half million people, and they are going to blow it up. Now, I'm sure there is some valid-I mean, scientists and disaster relief experts last year completed a contingency plan to evacuate some 600,000 people from the area of Vesuvius the next time it blows. But why would you want to blow up Vesuvius with eight tons of high explosives? I'm sure there must be some valid, albeit undetectable, scientific reason for doing something like that. But should it result in an eruption, it's going to be thought of as a very poor idea. ValuJet, the Florida crash. ValuJet, as of tonight midnight, is voluntarily quitting. They're not. They will fly no more. The FAA has grounded them beginning at midnight. It all comes after a series of investigations and violations after the fact, five weeks after the fact, and the FAA has found them to be not airworthy. They did 2,000 checks, found leaking fuel, missing rivets, mechanics pounding on engines with hammers and chisels, engines that later had to be shut down in flight. This kind of thing. And I recollect, and I bet you do too, right after the crash, the FAA had said, " ValuJet is safe. We've been investigating ValuJet, and we have found them to meet all safety requirements." And that was right after the crash. Now, all of a sudden, five weeks after the crash, ValuJet is not airworthy and has been shut down. The ValuJet people are really ticked off, angry. They say it's not true. But there you have it. So That tells you how much attention you should pay to after the crash statements by the FAA or any government agency. It's like they're trying to cover their butt. Oh, they were okay. We've been monitoring them right along. Well, apparently not closely enough. Either that, or this is a political shutdown. One of the two. Either way, it's not good.
 
 [00:08:59] Art Bell:  
-Whitewater. The big report is well, actually by now has been released at midnight. Seven hundred pages long. Very, very critical of the Clinton administration. Contains many allegations of documents withheld, inaccurate testimony, read lies, papers removed from Vince Foster's office, allegedly at the behest of the First Lady. She's the one. This is where this is going, and I told you since day one that that is where this was going. Now we know for sure it is. There could be meat here.The biggest charge that the first lady blocked-read here possibly obstruction of justice-blocked the investigation into Vince Foster's death. Now this could be serious. They're still worrying over the billing records lost, then magically found with the first lady's latence on them. So this whole thing now is headed toward the first lady. Thursday, committee Republicans will come out with a criminal referral list. That means to the special prosecutor who he should look into with regard to possible criminal activity. Could the first lady's name be on that? It could. And so, a long time ago, I asked this question. Now it is more relevant, as underscored by the news, than ever. And that is, if the first lady is indicted or is found to have had a big hand in obstructing justice, very serious charge. What do you think our president will do? Let her swing slowly in the breeze, twisting in the breeze. Or do you think he will stand by his woman? I've known for the longest time that it was headed toward the first lady, and been saying so every time I had the chance. On the 400 plus files, the FBI turned over to the White House, as you know. Director Freeh said the FBI was victimized. The FBI said we presupposed honor, meaning honor at the White House, and that view has now changed. There is news that the low. Oh, here's a real surprise for you. The low-level military people. Remember that the ones who supposedly requested the files. Well, now actually, it has found out they were political types, not low-level military functionaries. And a White House official, as the director of the Personnel Security Office, is going to be put on leave. Now, as recently as earlier in the day, the White House was saying absolutely not. Craig Livingstone will stay right where he is. Now he'll be on administrative leave with pay. I might add, with pay, while everybody looks into this. Now, one might reasonably ask whether Mr. Livingstone can be fired safely by the president, or whether the number of skeletons that he is aware of in the White House will all come marching out at Mr. Livingstone's political demise, and attack the president like so many dead rising from the graves. That would be the circle of death, of course. The Russian elections. Boris Yeltsin, the reformer, incumbent. Gennady Zyuganov, the communist, and the big deal maker, the military man, General Lebed. Probably going to go Yeltsin's way. They asked Lebed earlier. I think it came out to about 35 percent for Yeltsin, 31.5 for Zyuganov. So Lebed is the kingmaker. Lebed will not go toward Zyuganov. He will probably become Boris Yeltsin's defense minister, and whether or not he can then swing his roughly 15 percent of the votes to Yeltsin, making it a done deal or not, that remains to be seen. Since Mr. Yeltsin has taken over and the reforms have begun, economic output has shrunk by half, 50 percent. So has the real income of Russians. They will have a runoff next month. It could make going to Moscow interesting.A Russian leader has never voluntarily given up power, and it may be that Mr. Yeltsin is not going to have to because he may win. But it is going to make Russia an interesting time, and I wouldn't go at any other time, and I wouldn't miss it for all the world, all the tea in China or Moscow. Lots of other news. We are going to have the open lines because of tomorrow night's guest. The church fires continue. The latest, Rocky Point, North Carolina, a church-like church predominantly, that stood for 133 years, burned to the ground.It's now being called racial hostility instead of racism. Racial hostility. Well, there's a lot of it, isn't there? Deval Patrick, assistant attorney general for civil rights in the Clinton administration, said, " Of 21 cases solved in the last five years, in many of them, there have been admissions, confessions of racial hostility as the motive." And then you know what he did? He blamed talk radio. He blamed talk radio. This was all on Meet the Press Sunday. Talk radio.Anyway, William Bennett then came on and said, " Yes, racists probably have done it, but as a result of talk radio, no." Said that was a real reach. They found only minor conspiracies in two or three of the fires. In other words, people getting together and planning two or three fires, but not in all of the cases. This is beginning to get to be very serious. Ralph Reed, who is the Christian Coalition leader, is holding a summit tomorrow in Atlanta, my time zone. Atlanta today, and one prestigious black leader said, " is indeed the Christian coalition which brewed up the atmosphere that led to these fires in the first place. And Ralph Reed, not precisely admitting that, did say that yes, in the past Christians may have contributed to an atmosphere that resulted in these fires. Do you think somebody, and who do you think that somebody is or somebodies, are trying to promote a race war in America? There's good reason to to believe that. Another volcano, a volcano, I should say, erupting in New Zealand, a big one, sending ash miles, about eight miles up into the air, forcing authorities there to declare a danger zone. It closed several airports. Civil Aviation Authority imposed a danger zone, prohibiting any flights in darkness anywhere near it. So there you've got it. I've got more news here for sure, but we'll get to it as we can. We've got a lot we've got to get done this morning, and it's been a little while since we've had open lines, since we've had so many guests. And tomorrow night we will do it again. Boy, you just absolutely don't want to miss Graham Hancock. He'll be here in the first hour of the show. somebody sent me a little list of things that don't make sense. Have you ever wondered why isn't phonetic spelled the way it sounds? That's a really good question. I mean, of all words that ought to be spelled as they sound, phonetic certainly is one of them. Or have you ever asked yourself, and maybe some of my Hawaiian folks can answer this: Why are there interstate highways in Hawaii? Nowhere to go. Why are there flotation devices under airplane seats instead of parachutes? How does the guy that drives the snowplow get to work every morning? And and by the way, if a cow laughed, would milk come out her nose? And they go on these questions that nobody really has an answer for. Why do they put braille dots on the keypad of drive-up ATMs? Now there's one to ponder. Or why is it that when you're driving and looking for an address, you turn down the volume on the radio?Anybody with any of the answers to any of those questions is invited to call in. Actually, everybody's invited to call in, no matter what you'd like to talk about. Those are but a few ideas, and I've got more. And they'll be here right after this break.
+Whitewater. The big report is well, actually by now has been released at midnight. Seven hundred pages long. Very, very critical of the Clinton administration. Contains many allegations of documents withheld, inaccurate testimony, read lies, papers removed from Vince Foster's office, allegedly at the behest of the First Lady. She's the one. This is where this is going, and I told you since day one that that is where this was going. Now we know for sure it is. There could be meat here. The biggest charge that the first lady blocked-read here possibly obstruction of justice-blocked the investigation into Vince Foster's death. Now this could be serious. They're still worrying over the billing records lost, then magically found with the first lady's latence on them. So this whole thing now is headed toward the first lady. Thursday, committee Republicans will come out with a criminal referral list. That means to the special prosecutor who he should look into with regard to possible criminal activity. Could the first lady's name be on that? It could. And so, a long time ago, I asked this question. Now it is more relevant, as underscored by the news, than ever. And that is, if the first lady is indicted or is found to have had a big hand in obstructing justice, very serious charge. What do you think our president will do? Let her swing slowly in the breeze, twisting in the breeze. Or do you think he will stand by his woman? I've known for the longest time that it was headed toward the first lady, and been saying so every time I had the chance. On the 400 plus files, the FBI turned over to the White House, as you know. Director Freeh said the FBI was victimized. The FBI said we presupposed honor, meaning honor at the White House, and that view has now changed. There is news that the low. Oh, here's a real surprise for you. The low-level military people. Remember that the ones who supposedly requested the files. Well, now actually, it has found out they were political types, not low-level military functionaries. And a White House official, as the director of the Personnel Security Office, is going to be put on leave. Now, as recently as earlier in the day, the White House was saying absolutely not. Craig Livingstone will stay right where he is. Now he'll be on administrative leave with pay. I might add, with pay, while everybody looks into this. Now, one might reasonably ask whether Mr. Livingstone can be fired safely by the president, or whether the number of skeletons that he is aware of in the White House will all come marching out at Mr. Livingstone's political demise, and attack the president like so many dead rising from the graves. That would be the circle of death, of course. The Russian elections. Boris Yeltsin, the reformer, incumbent. Gennady Zyuganov, the communist, and the big deal maker, the military man, General Lebed. Probably going to go Yeltsin's way. They asked Lebed earlier. I think it came out to about 35 percent for Yeltsin, 31.5 for Zyuganov. So Lebed is the kingmaker. Lebed will not go toward Zyuganov. He will probably become Boris Yeltsin's defense minister, and whether or not he can then swing his roughly 15 percent of the votes to Yeltsin, making it a done deal or not, that remains to be seen. Since Mr. Yeltsin has taken over and the reforms have begun, economic output has shrunk by half, 50 percent. So has the real income of Russians. They will have a runoff next month. It could make going to Moscow interesting.A Russian leader has never voluntarily given up power, and it may be that Mr. Yeltsin is not going to have to because he may win. But it is going to make Russia an interesting time, and I wouldn't go at any other time, and I wouldn't miss it for all the world, all the tea in China or Moscow. Lots of other news. We are going to have the open lines because of tomorrow night's guest. The church fires continue. The latest, Rocky Point, North Carolina, a church-like church predominantly, that stood for 133 years, burned to the ground.It's now being called racial hostility instead of racism. Racial hostility. Well, there's a lot of it, isn't there? Deval Patrick, assistant attorney general for civil rights in the Clinton administration, said, " Of 21 cases solved in the last five years, in many of them, there have been admissions, confessions of racial hostility as the motive." And then you know what he did? He blamed talk radio. He blamed talk radio. This was all on Meet the Press Sunday. Talk radio. Anyway, William Bennett then came on and said, " Yes, racists probably have done it, but as a result of talk radio, no." Said that was a real reach. They found only minor conspiracies in two or three of the fires. In other words, people getting together and planning two or three fires, but not in all of the cases. This is beginning to get to be very serious. Ralph Reed, who is the Christian Coalition leader, is holding a summit tomorrow in Atlanta, my time zone. Atlanta today, and one prestigious black leader said, " is indeed the Christian coalition which brewed up the atmosphere that led to these fires in the first place. And Ralph Reed, not precisely admitting that, did say that yes, in the past Christians may have contributed to an atmosphere that resulted in these fires. Do you think somebody, and who do you think that somebody is or somebodies, are trying to promote a race war in America? There's good reason to to believe that. Another volcano, a volcano, I should say, erupting in New Zealand, a big one, sending ash miles, about eight miles up into the air, forcing authorities there to declare a danger zone. It closed several airports. Civil Aviation Authority imposed a danger zone, prohibiting any flights in darkness anywhere near it. So there you've got it. I've got more news here for sure, but we'll get to it as we can. We've got a lot we've got to get done this morning, and it's been a little while since we've had open lines, since we've had so many guests. And tomorrow night we will do it again. Boy, you just absolutely don't want to miss Graham Hancock. He'll be here in the first hour of the show. somebody sent me a little list of things that don't make sense. Have you ever wondered why isn't phonetic spelled the way it sounds? That's a really good question. I mean, of all words that ought to be spelled as they sound, phonetic certainly is one of them. Or have you ever asked yourself, and maybe some of my Hawaiian folks can answer this: Why are there interstate highways in Hawaii? Nowhere to go. Why are there flotation devices under airplane seats instead of parachutes? How does the guy that drives the snowplow get to work every morning? And and by the way, if a cow laughed, would milk come out her nose? And they go on these questions that nobody really has an answer for. Why do they put braille dots on the keypad of drive-up ATMs? Now there's one to ponder. Or why is it that when you're driving and looking for an address, you turn down the volume on the radio? Anybody with any of the answers to any of those questions is invited to call in. Actually, everybody's invited to call in, no matter what you'd like to talk about. Those are but a few ideas, and I've got more. And they'll be here right after this break.
 
 [00:21:14] Art Bell:  
 Good morning, everybody, and here's a little idea of what's ahead on Dreamland for those of you would like to know. Yes, I was gone yesterday because of my birthday. June twenty third, it's Travis Walton and Mike Rogers back again. They've got a brand new book and it's awfully well done. Authors of Fire in the Sky about the biggest abduction case in all of ufology. That's this coming Sunday. Then June thirtieth, Robert Teets, author of West Virginia UFOs: A Look at Encounters in the Mountain State, July 7th. Dr. Michael Newton, author of Journey of Souls, July 14th. Stanton Friedman, the flying saucer physicist, an atomic physicist. He was on the show here not long ago. July 21st, Konstantinos, author of Vampires: The Occult Truth, interview with a vampire author. July 28th, Curt Sutherly, author of Strange Encounters: UFOs, Aliens, and Monsters Among Us. August 4th, 11th, and 18th, it's bye bye time. I'm on my way to Northern Europe, Scandinavia, Russia, Moscow. I'll call you from Red Square or something. August 25th, Dan Wright, director of MUFON. So there you've got it. That's what's coming up on Dreamland. I thought you might like to know. And this fax's just in. There is only one worthy choice, Art, for Bob Dole's vice presidential running mate, and that person is Marge Schott. Because, ladies and gents, we only got one shot at it. Imagine the sublime beauty of Marge sitting there, chomping on a big old stogie, presiding over the Senate. Imagine Marge telling Thomas Daschle, " Sit down, blankety blank. You're out of order. These things alone are worth the price of admission, Rob in San Carlos. And and this, oh, what wonderful birthday wishes! Happy birthday, Art. In appreciation to you and your great show, we'd like to become a corporate sponsor as well as send you a birthday gift all at one time. So we are forwarding to you a check in the sum of one million dollars for you to use at your discretion. Best wishes on your birthday, Art. The Freeman. West of the Rockies, you're on the air. Hello.
@@ -121,7 +121,7 @@ Yeah. By the way, the the watches, by the way, are almost gone.
 I ordered the very first day
 
 [00:26:22] Art Bell:  
-Without. Well, you're lucky. They're they're about gone, and they're going to be a single edition. This will be all there is. After this, no more babies. So there'll be a collector's item.
+Without. Well, you're lucky. They're about gone, and they're going to be a single edition. This will be all there is. After this, no more babies. So there'll be a collector's item.
 
 [00:26:30] Caller 2:  
 Another thing I had mentioned is Major Dames, and you had the repeat. Yes. That was very interesting. Yes. One thing I've noticed on the mailing list that you have on the internet was someone told me that he made a prediction about 1994. There'd be a landing of aliens, and how that didn't happen. He said, you know, they'd land and be.
@@ -133,7 +133,7 @@ No. Wait a minute. Wait a minute. How do you how do you know it didn't happen?
 Well, he said he'd be advertising, everyone would know, and.
 
 [00:26:57] Art Bell:  
-Oh, I see. Well, you're you're right about that. It wasn't public if it occurred.
+Oh, I see. Well, you're right about that. It wasn't public if it occurred.
 
 [00:27:02] Caller 2:  
 But so just mentioning that, but now, you know, he says he's 100 correct all the time.
@@ -156,7 +156,6 @@ Well, happy birthday.
 [00:27:24] Art Bell:  
 All right, thank you very much. Happy birthday. Why do we celebrate birthdays? Should birthdays be celebrated, or should one be depressed about them? Well, I suppose as you're struggling to be 16, and then of course 21, you celebrate. But it seems to me after 21, there is no real reason to celebrate a birthday, exactly, unless you want to celebrate the fact that you've made it another year. Other than that, you're just marking another year of age. So what's to celebrate?
 
-[00:28:27] Art Bell:  
 I noticed down here at the bottom, Bob wrote, " Hi guys, meaning Ramona and myself. So we're going to Moscow, no matter who is elected." Question mark. Yes, Bob, we're going, no matter who is elected. Bob, we went to Communist China, and that's a lot scarier than than Moscow any day of the week. I think. Well, I don't know that for sure, but the answer is yes. I I wouldn't miss get all the way over there to St. Petersburg and not go to Moscow. Are you kidding? Of course, I'm going to Moscow. Why not? It's one. I'll never get back there. I'm sure of it. Well, I'm not sure of it, but I imagine that I'll never get back there. So I want to see Moscow. Yes, I'm going. Yes, we are going. Call the Wild Card Lines, area 702-727-1295.
 
 [00:29:11] Unknown Speaker 7:  
@@ -322,10 +321,7 @@ I missed it. And what was the long and the short of it?
 Well, now I well, it was one of the astronauts. It was Gordon Cooper. Oh, you really missed a good one.
 
 [00:33:07] Caller 4:  
-Yeah, I guess I did. So I can say
-
-[00:33:09] Caller 4:  
-I'm a big fan of Gordon Cooper too. Well, I got good news for you. You're not the Antichrist. It's Hillary.
+Yeah, I guess I did. So I can say I'm a big fan of Gordon Cooper too. Well, I got good news for you. You're not the Antichrist. It's Hillary.
 
 [00:33:16] Art Bell:  
 You think so?
@@ -678,7 +674,7 @@ Okay. Well, great. Well, listen, I've had so many things on my mind over the yea
 One. Me too. Most of them have slipped by, though.
 
 [00:45:35] Caller 9:  
-Now they have. I've I've suffered through your cats, and I'm a veterinary technician.
+Now they have. I've suffered through your cats, and I'm a veterinary technician.
 
 [00:45:43] Art Bell:  
 Ah. And
@@ -750,7 +746,7 @@ All right.
 Thank you very much.
 
 [00:47:05] Art Bell:  
-Thank you, and have fun. And I'm wondering, I should have asked her what, why she picked Sandpoint, Idaho, to go to. That reminds me, they're going to,They're they're gonna detonate high explosives on Vesuvius. Anybody have any idea why they might be doing that? In the top ten list of things that I would think you wouldn't want to do right now, would be to detonate high explosives on a volcano that's about to go anyway. But what do I know? Art, if Hillary is indicted by Ken Starr. Is it legal for the president to pardon her? Doesn't the president have to recuse himself since he is partial to Hillary? Well, presidents can do what they want, Mike. In Ohio.Thank you for the happy birthday. He could do it, but he shouldn't. I'm sure that he could actually pardon her because presidents have that power, but it would be political suicide. Of course, it is his wife, so he might do that. And Mr. Clinton has done a lot of things that have not come back to haunt him, even though Whitewater seems rather haunting at the moment. West of the Rockies, you're on the air. Hello.
+Thank you, and have fun. And I'm wondering, I should have asked her what, why she picked Sandpoint, Idaho, to go to. That reminds me, they're going to,They're gonna detonate high explosives on Vesuvius. Anybody have any idea why they might be doing that? In the top ten list of things that I would think you wouldn't want to do right now, would be to detonate high explosives on a volcano that's about to go anyway. But what do I know? Art, if Hillary is indicted by Ken Starr. Is it legal for the president to pardon her? Doesn't the president have to recuse himself since he is partial to Hillary? Well, presidents can do what they want, Mike. In Ohio. Thank you for the happy birthday. He could do it, but he shouldn't. I'm sure that he could actually pardon her because presidents have that power, but it would be political suicide. Of course, it is his wife, so he might do that. And Mr. Clinton has done a lot of things that have not come back to haunt him, even though Whitewater seems rather haunting at the moment. West of the Rockies, you're on the air. Hello.
 
 [00:48:32] Caller 10:  
 Yes, I had a question when you were talking about the Braille earlier.
@@ -962,11 +958,11 @@ Yes, sir.
 [00:53:19] Art Bell:  
 We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, " Man, you never advertise anything for twenty bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for twenty bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air.
 
-[00:53:55] Unknown Speaker 14:  
+[00:53:55] Caller (unidentified):  
 Hi.
 
 [00:53:56] Art Bell:  
-No, you're not. West of the Rockies, you're on the air. Good morning.Hello. Hello. Hello.
+No, you're not. West of the Rockies, you're on the air. Good morning. Hello. Hello. Hello.
 
 [00:54:01] Caller 13:  
 This is Art.
@@ -1088,7 +1084,7 @@ What about L.A.?
 Ah, it's secondary.
 
 [00:56:21] Art Bell:  
-L.A. could become the new financial capital, and let's see, the new political capital. Where would that be? We'll we'll figure that one out. L.A. would be the new financial capital, and Kansas City would be the new political capital. Make it Kansas City. What do you think?
+L.A. could become the new financial capital, and let's see, the new political capital. Where would that be? We'll figure that one out. L.A. would be the new financial capital, and Kansas City would be the new political capital. Make it Kansas City. What do you think?
 
 [00:57:41] Art Bell:  
 Wildcard line, you're on the air.
@@ -1405,7 +1401,7 @@ Over there? Oh yeah.
 Then I presume that you could hear the show live on the real real audio.
 
 [01:14:33] Caller 18 (Salim):  
-I've been trying to get that, but see that the connections are not that well here. But the web page is is is is current, and I can get all the information out of it. I'll I'll try again to hook up through through my personal account in the university and see if I can get the real audio through that.
+I've been trying to get that, but see that the connections are not that well here. But the web page is is is is current, and I can get all the information out of it. I'll try again to hook up through through my personal account in the university and see if I can get the real audio through that.
 
 [01:14:51] Art Bell:  
 Okay, I would very much like to know. You are my first call from the United Arab Emirates.
@@ -1515,7 +1511,6 @@ That's super.
 [01:18:46] Caller 19 (Wendy):  
 And thank you very much for your program. We really need something like this.
 
-[01:18:50] Caller 19 (Wendy):  
 I love the format.
 
 [01:18:51] Art Bell:  
@@ -1534,10 +1529,7 @@ Yeah, this is Vern from America's Dairyland.
 Hello there, Vern.
 
 [01:19:11] Caller 20 (Vern):  
-I was wondering when somebody was some authority is going to have the. I'm kind of nervous, but when somebody was some authority
-
-[01:19:25] Caller 20 (Vern):  
-Is going to have the balls to say that mosquitoes can spread AIDS.
+I was wondering when somebody was some authority is going to have the. I'm kind of nervous, but when somebody was some authority is going to have the balls to say that mosquitoes can spread AIDS.
 
 [01:19:31] Art Bell:  
 Well, I would say that. Thank you, Vern. That when they discover that to be a scientific truth, they would have no problem saying that, or maybe they would. I don't know. That mosquitoes can spread AIDS. I always thought that it would be so. Why would it not be so? Mosquitoes take blood from one person, and they don't exactly deposit it in the other, but surely a bit of that blood could mix with the next victim of the bite. So, I've always thought it possible. Yet I think there is not yet scientific proof. But I mean, how do they know? I mean, if somebody comes down with AIDS, minus a lifestyle difficulty, homosexuality, or IV drug use or something like that. I think the tendency, even if a person says, " Well, I'm not homosexual," or " I'm not an IV drug user," the tendency is to say, " Well, I bet they were." So, how would we know? That's that's the real question. How would we know? East of the Rockies, you're on the air.
@@ -1687,7 +1679,6 @@ And by the way, if you want a copy of the Major Dame's interview, which everybod
 [01:26:37] Art Bell:  
 Good morning everybody. I'm Art Bell, and we're roaring through the night. I just spent the better part of that newscast, the better part of it, concentrating on my remote viewing target. We're providing you with a remote viewing target. We're trying another remote viewing experiment. Still hyped up because of Major Dame's appearance here, and so I've got an item that I brought into the room. that nobody could guess in a million years, unless you really can see it. And what I suggest is you draw it or send me email. Fax it to me. My fax number is area code seven zero two seven two seven eight four nine nine. Draw what you think you see. Seven zero two seven two seven eight four nine nine. If anybody hits this, then there is no doubt about it. Remote viewing is real. Or send me email at the artbell at aol dot com. Artbell at aol dot com. And as much as I'm able during the show, I'm glancing over and really boring in and concentrating on this object. So email or fax if you can. Otherwise, the news of the day: ValuJet flies no more. The FAA shut them down at midnight. I guess that was Eastern time. And there's something about this that really bothers me. All of a sudden, ValuJet is not airworthy after they have checked after the fact of the crash. I remember the day after the crash, FAA said ValuJet has met all safety qualifications; they are safe to fly.
 
-[01:28:17] Art Bell:  
 Remember that? Now they're not. Earthquake, 7.9, near the Banda Sea, the Flores Islands, and that's way down in Indonesia, east of Java, Indonesia. Seven point nine-that's a big earthquake. You should note it. Scientists seeking to unlock the secrets of Mount Vesuvius, due to blow up anyway, are going to rattle one of the world's most famous and potentially deadly volcanoes next week with eight tons of high explosives. How would you rate that idea? As great, super, fun, or potentially disastrous? They're going to do it. Church fires, Rocky Point, North Carolina, number thirty-three, predominantly a black church that stood for a hundred and thirty-three years, now gone. Russian elections, Yeltsin and Zyuganov in a runoff, that has a certain rhyming, rhythmic rhyme to it, doesn't it? Yeltsin and Zhirinov in a runoff, and the deal maker will be Lebed, the general who got about 15%. Looks like he'll join up with Yeltsin. They asked him would he join up instead with Zhirinov. He said never, never with the communists. So it looks like Yeltsin may be safe, but you never know. It may be Zhirinov may be that Zhirinov cannot attract Lebed's voters, whether Lebed invites them or not. So we'll just have to see. And a lot of other news. The first lady looks like the ultimate target of Whitewater. I told you. I told you. I told you. And if she is indicted for something like obstruction of justice, which is the avenue they are proceeding down, what do you think that would mean for the president? Would he pardon her? Would he let her twist slowly in the breeze? Would he go on 60 Minutes and say, " Well, yes, there have been mistakes in our marriage, this being the latest, but I'm still a good president"? What would he do?
 
 [01:31:00] Art Bell:  
@@ -1764,7 +1755,6 @@ Well, I guess that's well. Do you work all night?
 [01:33:36] Caller 26 (Sundae):  
 Ah, no. As a matter of fact, I don't. I sleep with some little tiny headphones that I have. I listen to you all night long.
 
-[01:33:43] Caller 26 (Sundae):  
 I wanted to tell you, you know, you can send me some of those flesh-growing seeds that you have. I could scatter them over Harp.
 
 [01:33:53] Art Bell:  
@@ -2014,7 +2004,7 @@ Ooh.
 It was this this guy that loves Macs to death. He said that, and somebody that likes IBM's said the other
 
 [01:42:21] Art Bell:  
-One. Well, Mac people are. I mean, they're good people. They're good people. They're just yeah, definitely. They're just misled. Yep, exactly. All right, thank you very much for the call, Macs. Nah, I guess they're they're okay computers, but I am I am there's no question about it. I am an IBM person. I prefer IBM, and I have I have likened Macs to the Beta tape machine. Ooh, that really drives me crazy. I get email on that. East of the Rockies, you're on the air. Hello.
+One. Well, Mac people are. I mean, they're good people. They're good people. They're just yeah, definitely. They're just misled. Yep, exactly. All right, thank you very much for the call, Macs. Nah, I guess they're okay computers, but I am I am there's no question about it. I am an IBM person. I prefer IBM, and I have I have likened Macs to the Beta tape machine. Ooh, that really drives me crazy. I get email on that. East of the Rockies, you're on the air. Hello.
 
 [01:42:59] Caller 32:  
 Hi, Art. The remote viewing.
@@ -2250,7 +2240,6 @@ Huh.
 [01:49:36] Art Bell:  
 All right.
 
-[01:49:37] Art Bell:  
 Is that okay? Is that okay with you, Craig?
 
 [01:49:39] Caller 35 (Craig):  
@@ -2495,7 +2484,6 @@ I won't. And he had that one Japanese fellow on there, and I came in on just par
 [01:58:05] Art Bell:  
 Well, Japanese fellow, not Norio Hayakawa. Yeah, I think it was him. All right, well, yes, that was the Gordon Cooper thing. No, Dannion Brinkley told us about that, so I'm not sure what you're talking about. But anyway, oh, on Fox, not on on UPN. So now I'm really not sure. I appreciate your call, though, sir. I've had so many guests, so many appearances, so many references to TV shows that I guess I don't know anymore. They say Mount Vesuvius is getting ready to go. There is now a plan, scientists plan, to detonate high explosives on Mount Vesuvius. Can you imagine that? I mean, you think about that a little bit. Of all the cool or uncool plans anybody could have, packing Mount Vesuvius with high explosives seems like a really poor idea. There's about, well, there's about six hundred thousand people now, at least half million, under Mount Vesuvius. And if they cause this thing to go, what are they going to say?
 
-[01:59:10] Art Bell:  
 I mean, what could you say to a half million lavid people? is that is there such a word? Lovid. Wildcard line, you're on the air.
 
 [01:59:21] Caller 39 (Dan):  
@@ -2547,7 +2535,7 @@ But I had two quick things number one is do you think maybe sometime in the not 
 Yeah.
 
 [01:59:59] Caller 39 (Dan):  
-I really I love those. They're they're a lot of fun, and and we've been we've been covering a lot of serious stuff lately. The shows have been great. I just thought maybe a little comic relief would be fun. And
+I really I love those. They're a lot of fun, and and we've been we've been covering a lot of serious stuff lately. The shows have been great. I just thought maybe a little comic relief would be fun. And
 
 [02:00:09] Art Bell:  
 Comic relief. Hey, how about that first lady?
@@ -2592,16 +2580,13 @@ Know. I mean, would you issue a pardon?
 Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate president. I mean, okay, I'll make it easy. I just cut her loose. How's that? That's the easiest answer.
 
 [02:01:27] Art Bell:  
-All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, " I have 100% confidence in my wife, 100%. She will be vindicated. Then there will be more leaks, and there will be then the indictment will get close, and he still will say, " I have 100% confidence, but we are looking into the matter." And that's how you'll know when when when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife.But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
+All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, " I have 100% confidence in my wife, 100%. She will be vindicated. Then there will be more leaks, and there will be then the indictment will get close, and he still will say, " I have 100% confidence, but we are looking into the matter." And that's how you'll know when when when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
 
 [02:02:37] Caller 40:  
 Hey. Hi.
 
 [02:02:39] Caller 40:  
-Yeah,
-
-[02:02:40] Caller 40:  
-I was wanting to guess at
+Yeah, I was wanting to guess at
 
 [02:02:42] Unknown Speaker 23:  
 The. At the.
@@ -2672,7 +2657,6 @@ Here it is. Let me read it to you. It says, " Happy birthday, Art! Appreciation 
 [02:04:13] Caller 41 (Joe):  
 Well, obviously, it wouldn't be worth much because all the checks they've written were illegitimate anyway, and fraud.
 
-[02:04:19] Caller 41 (Joe):  
 But what I want to talk about was Major Dames.
 
 [02:04:24] Art Bell:  
@@ -2931,7 +2915,7 @@ Yes, I just wanted to inform the public that government agencies regulate pestic
 That sounds sounds good. Unless you're in the hospital somewhere, west of the Rockies, you're on the air.
 
 [02:16:20] Caller 60 (Skip):  
-Yes, all right, Skip from Placerville, America in turmoil. Fifty percent of the people are worried about losing their jobs.The other fifty percent are worried that they're going to get one.
+Yes, all right, Skip from Placerville, America in turmoil. Fifty percent of the people are worried about losing their jobs. The other fifty percent are worried that they're going to get one.
 
 [02:16:33] Art Bell:  
 All right, that's probably right. First time caller line, you're on the air.
@@ -2988,7 +2972,7 @@ Well, all right. But see, the question was, how do they get to work? Surely they
 Everyone listening to Art Bell during, Fast Blast. Be sure to leave your radio on when you call in.
 
 [02:17:55] Art Bell:  
-Yes. Radio on when you call in. What good advice? Leave your radio on when you call in.First time caller line, you're on the air.
+Yes. Radio on when you call in. What good advice? Leave your radio on when you call in. First time caller line, you're on the air.
 
 [02:18:02] Caller 67 (Ken):  
 Hello, this is Ken from Houston.
@@ -3221,7 +3205,6 @@ Thanks. You bet. See you later. Yeah, that's it. I've always I've taken that tac
 [02:24:53] Caller 84 (Barbara):  
 Hi, Art. This is Barbara in Surprise, Arizona, the other part of the desert.
 
-[02:24:57] Caller 84 (Barbara):  
 Happy, happy birthday, love your show.
 
 [02:24:59] Art Bell:  
@@ -3690,7 +3673,13 @@ You do, huh? Uh huh. All right, wild card line, you're on the air.
 Talk to the tree people often.
 
 [02:38:35] Art Bell:  
-West of the Rockies, you're on the air. Hi, Art. Hello. Yes, yes, go, go, go.
+West of the Rockies, you're on the air.
+
+[02:38:39] Caller 128:  
+Hi, Art.
+
+[02:38:39] Art Bell:  
+Hello. Yes, yes, go, go, go.
 
 [02:38:41] Caller 128:  
 Happy birthday! Happy birthday!
@@ -3846,7 +3835,7 @@ Does it have horns?
 Yes, it's a red serpent. That's the life force. And I would also like to talk to you about the Gabriel's Horn thing.
 
 [02:41:32] Art Bell:  
-Oh my Gabriel's Horn! Yes, well I'll I'll try and fit it in. East of the Rockies, you're on the air.
+Oh my Gabriel's Horn! Yes, well I'll try and fit it in. East of the Rockies, you're on the air.
 
 [02:41:37] Caller 141:  
 It's a wooden duck. It's like painted yellow.
@@ -3990,7 +3979,7 @@ Morning.
 Chile con chupacabra.
 
 [02:46:24] Art Bell:  
-I don't know what that means. That's the hottest dish in town.Wildcard line, you're on the air. Nope, east of the Rockies, you're on the air.
+I don't know what that means. That's the hottest dish in town. Wildcard line, you're on the air. Nope, east of the Rockies, you're on the air.
 
 [02:46:35] Caller 158 (Buck):  
 Buck from Houdat.

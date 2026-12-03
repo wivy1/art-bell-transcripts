@@ -187,7 +187,7 @@ Yes.
 Are you planting them, or what's happening?
 
 [00:29:06] Art Bell:  
-I'm not sure what I'm going to do with them. They're they're kind of like I would say they're like beans. Now I guess those are like seeds, but they're the size of a you know pretty good size bean, and do I want to plant them? Do I want rotting flesh, uncontrollable plants? No, not particularly. So I've just got them safely squirreled away.
+I'm not sure what I'm going to do with them. They're kind of like I would say they're like beans. Now I guess those are like seeds, but they're the size of a you know pretty good size bean, and do I want to plant them? Do I want rotting flesh, uncontrollable plants? No, not particularly. So I've just got them safely squirreled away.
 
 [00:29:31] Caller 3 (Ed):  
 Oh wow! Well, I hope they don't start growing on their own.
@@ -270,7 +270,6 @@ Yes.
 [00:31:42] Caller 4 (Steve):  
 And and he was mentioning about the duot. Yes. The two constellations of Leo and and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
 
-[00:32:05] Caller 4 (Steve):  
 Sort of interesting, you know. You know, sort of like an interesting, you know, you know, little comparison there. I thought they'd be fun to have on together, wouldn't they?
 
 [00:32:13] Art Bell:  
@@ -502,7 +501,6 @@ We don't do anything like that here within the Dow Chemical company. We don't do
 [00:47:20] Unknown Speaker 3:  
 Top, I couldn't really say anything. I thought for a while, mag is used maybe for light elemental purposes and all that, but bismuth is a heavy one. Of course, it's only two microns of bismuth compared to hundreds of microns of mag. Other than some high strength reinforcement, after top, I can't think of anything else.
 
-[00:47:46] Unknown Speaker 3:  
 Now there might be some commercial alloys with those characteristics, but I wouldn't be able to see how they would get that discrete layer.
 
 [00:47:54] Linda Moulton Howe:  
@@ -553,7 +551,6 @@ Do you know what this is?
 [00:49:28] Unknown Speaker 5:  
 I I'll tell you. I haven't the slightest idea.
 
-[00:49:31] Unknown Speaker 5:  
 I would-that was found in New Mexico,
 
 [00:49:33] Linda Moulton Howe:  
@@ -870,7 +867,7 @@ Right per patient, and we've got more patients than the medical profession can e
 [01:02:57] Art Bell:  
 All right. Well, actually, of five hundred five hundred and that contracted AIDS through December of last year. 62% of that number are now dead. It's leading cause of death for all men between 25 and 44. Third leading cause of death for all women between 25 and 44. Now they've got these new drugs, protease inhibitors, which, along with AZT and one other drug, are actually driving AIDS in the blood down to undetectable levels. In other words, people are getting better. So the next question is, how do we afford this? Assuming that we've got a drug that keeps AIDS at bay, at best, and keep somebody healthy. Twenty-five to seventy-five thousand a year per patient. Where do we get the money? Do we spend the money? Can we afford it? It's all you, the taxpayers. It's kind of like asking if they found a cure for cancer, or not a cure is a wrong word. If they found a way to keep cancer in an arrested condition, which is essentially what they're doing here with AIDS, would we as taxpayers be willing to foot the bill? Or heart disease, or anything else that will kill you, left to progress to its natural end. It's really good question. A lot of money for you guys, the taxpayers. I'm in there too. West of the Rockies, you're on the air. Hi. Missed you. East of the Rockies, you're on the air.
 
-[01:04:49] Unknown Speaker 6:  
+[01:04:49] Caller 12:  
 Hi.
 
 [01:04:50] Caller 12:  
@@ -999,11 +996,10 @@ Scott City, Missouri.
 [01:08:06] Art Bell:  
 All right. Thank you very much. Well, that's as good a way to perhaps influence the course of this coming election as any other, voodoo dolls.
 
-[01:08:18] Art Bell:  
 Do you think that works? Sticking pins in a doll. If it did, I'd probably be writhing in pain all the time. Wildcard line, you're on the air. Hello.
 
 [01:08:30] Caller 16:  
-Well, I wanted the Antichrist line, but I'll I'll have to do with this.
+Well, I wanted the Antichrist line, but I'll have to do with this.
 
 [01:08:34] Art Bell:  
 Ah, you'll have to make do. Yes.
@@ -1029,7 +1025,6 @@ You use marijuana?
 [01:09:25] Caller 16:  
 Yes, sir. Now I feel that you know, since we are no longer being eaten by lions and tigers and bears and other predators, that if people wish to commit suicide by using stupid things like heroin and cocaine, I feel that the human genetic pool is better served that these stupid people commit suicide.
 
-[01:09:48] Caller 16:  
 We would have far fewer liberals, for instance. But I know that Houston is online as I speak, so I'd like to send shout out to the so-called Christian identity types like Jeff in Houston who are listening. Jeff, you're a culturally confused white boy. On one hand, you badmouth Jews up, down, and sideways, but on the other hand, you buy lock, stock, and barrel the Bible, which is a book of Jewish mythology, and you worship this this phony YHWH, which is the god of the ancient Jews. Now that's sick.
 
 [01:10:30] Art Bell:  
@@ -1103,7 +1098,7 @@ It is weird, and I don't know what to make of what I've got. What do you do with
 
 Back to it we go. First time caller line, you're on the air.
 
-[01:14:22] Unknown Speaker 7:  
+[01:14:22] Caller 19:  
 Hi. Hi.
 
 [01:14:24] Caller 19:  
@@ -1136,7 +1131,6 @@ And I was wondering, like, if it would be possible to pick up your show in a pla
 [01:14:54] Art Bell:  
 The only way you could do it right now is the internet. We are approaching the use of short wave, that would work for you, but that is not up yet, so I can't tell you about it.
 
-[01:15:06] Art Bell:  
 In the meantime, if you get internet access with a computer, sure.
 
 [01:15:12] Caller 19:  
@@ -1290,13 +1284,10 @@ Cat.
 Yes.
 
 [01:20:00] Caller 23 (John):  
-Do
-
-[01:20:01] Caller 23 (John):  
-You still have that cat?
+Do you still have that cat?
 
 [01:20:02] Art Bell:  
-Oh yes. Well, actually, the cat that we got immediately after ghost is named Shadow, and Shadow is doing just great. The newest cat. I've got a good photograph of Comet, and it's right in character. And I I don't know what I'm going to do with it. I'll I'll tell you what. Maybe I'll put it on my web page tomorrow for those of you who would like to see the progress of that little waif known as comet. That streaking orange tabby.
+Oh yes. Well, actually, the cat that we got immediately after ghost is named Shadow, and Shadow is doing just great. The newest cat. I've got a good photograph of Comet, and it's right in character. And I I don't know what I'm going to do with it. I'll tell you what. Maybe I'll put it on my web page tomorrow for those of you who would like to see the progress of that little waif known as comet. That streaking orange tabby.
 
 [01:21:16] Art Bell:  
 Good morning, everybody. Good to be here. You know, when you think about it a little bit, the First Lady would have been better off talking to Richard Nixon. Actually, he'd have been able to give her advice that would be much more applicable to her current situation than Eleanor Roosevelt or Mahatma Gandhi. Oh well. Anyway, welcome in. We're going to have nothing but open lines all night long, and we'll begin again in a moment.  East of the Rockies, you're on the air,
@@ -1470,7 +1461,7 @@ Okay,
 It talks about when one in the first one. It talks about when a comet comes overhead. There's thirst, famine, blood, of man and beast, a laying waste, most dread. That's the first one.
 
 [01:28:51] Art Bell:  
-All right. Well, that that'll do. Thank you. You're you're quoting from from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First time caller line, you're on the air. Hello.
+All right. Well, that that'll do. Thank you. You're quoting from from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First time caller line, you're on the air. Hello.
 
 [01:29:06] Caller 27:  
 Yes, Art. I wanted to ask you two questions. I wanted to know, did that man ever send you those seeds?
@@ -1567,7 +1558,6 @@ Yes.
 [01:32:38] Caller 29:  
 And the reason I think it, I could give you an analogy. If you had a job on your network and your boss was playing around with other women, and turned out he was a little bit dishonest, but you were desperate to keep your job, you might turn the other way. A lot of Americans are feeling economically desperate. Welfare people, people on Medicaid, people who need certain programs, and they've noticed that Clinton supports these programs and gives them the money they need.
 
-[01:33:14] Caller 29:  
 And they notice that the Republicans are talking about not giving it to them.
 
 [01:33:22] Art Bell:  
@@ -1631,7 +1621,10 @@ Come on.
 There have been no. I've lived in this city 50 years, and I've never seen these people like they are now.
 
 [01:34:33] Art Bell:  
-Well, then you haven't driven down to the right areas. Come on, give me a break. There have always been homeless. Are there markedly more homeless right now than ever before per capita? I don't think so. Is is it rough out there? Yes, it is rough out there. Is it the Great Depression? No way, no way. Look at any economic statistic you want to. I accept the debt. Now that's a separate story. But I mean, in terms of the current condition of the economy, whether you want to look at unemployment or the performance of the stock market, or business inventories, or demand, or national sales figures, retail sales, or home sales, or whatever measure of the economy you want to use right now. You might argue that it's rough and that there is some downsizing going on, but the economy is also creating jobs. So it may be rough out there, but this is no great depression. And you sounded like you should be old enough to remember what a real recession or depression really is like. It's not like this, believe me.West of the Rockies, you're on the air.
+Well, then you haven't driven down to the right areas. Come on, give me a break. There have always been homeless. Are there markedly more homeless right now than ever before per capita? I don't think so. Is is it rough out there? Yes, it is rough out there. Is it the Great Depression? No way, no way. Look at any economic statistic you want to. I accept the debt. Now that's a separate story. But I mean, in terms of the current condition of the economy, whether you want to look at unemployment or the performance of the stock market, or business inventories, or demand, or national sales figures, retail sales, or home sales, or whatever measure of the economy you want to use right now. You might argue that it's rough and that there is some downsizing going on, but the economy is also creating jobs. So it may be rough out there, but this is no great depression. And you sounded like you should be old enough to remember what a real recession or depression really is like. It's not like this, believe me.
+
+[01:36:11] Art Bell:  
+West of the Rockies, you're on the air.
 
 [01:36:14] Caller 30 (Jay):  
 Hello, Art.
@@ -2410,10 +2403,7 @@ Okay.
 Eight nine three. Zero zero nine zero three.
 
 [02:05:00] Caller 42 (Robert):  
-Zero nine zero three. When
-
-[02:05:02] Caller 42 (Robert):  
-Will you be going?
+Zero nine zero three. When will you be going?
 
 [02:05:04] Art Bell:  
 I'm going about August second.

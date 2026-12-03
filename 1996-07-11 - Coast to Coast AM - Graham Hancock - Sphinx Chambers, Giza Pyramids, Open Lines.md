@@ -8,7 +8,7 @@
 From the high desert and the Great American Southwest. I bid you all good evening, good morning, across all these many, many, many time zones, from the Tahitian and Hawaiian Islands in the west, eastwards over flyover country. That's all of us to the U.S. Caribbean the Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is coast to coast AM. Good morning, everybody. It is great to be here. I'm Art Bell, and my guest coming up, and we are going to devote this evening mostly to calls. My guest coming up is Graham Hancock, author of *Fingerprints of the Gods*, *The Message of the Sphinx*, and a very knowledgeable guy about things Egyptian. We had him as a guest. Time flies. What was it a couple of weeks ago? He has been on a U.S. book tour. He just jetted in from Japan, I think Tokyo. We'll find out here in a minute. Then slept the day and is now awake. You know how that is, or maybe you don't, but it's strange. Zooming across time zones, you don't know where you are after a while. All right, we will get to Graham and your call. So if you want to start stacking up on the lines early, you are going to get a good shot here because last time we pretty much hogged Graham to ourselves. This time, it's your turn.
 
 [00:02:25] Art Bell:  
-The news briefly: Bertha is aiming for the Carolinas. Probably going to make landfall somewhere between Myrtle Beach and Charleston sometime between nine a.m. and noon. That would be roughly the time I get off the air in the morning, and three six hours from then, three hours from then, and so sometime in the morning. But she has weakened some, eighty miles an hour, still a hurricane, no question about it. And we'll just have to wait and see.There are warnings all the way up to the North Carolina Virginia border, and we'll just have to wait and see. This has been one unpredictable hurricane. Other than that, you may recall my guest Graham Hancock by great waves of popular demand and a U.S. tour, and I guess a quick trip to Japan. Graham, and I suspect that we have him this evening because his time zones probably are as fouled as time zones can get. Once you do enough flying, it just it all mixes together after a while. He is author of *Fingerprints of the Gods*, *The Message of the Sphinx*. It is an area of great fascination to many people. Let me give you the call-in numbers because tonight it's your turn. If you're a first-time caller to the program, the number is area code seven o two seven two seven one two two two. The wildcard lines area code seven o two seven two seven one two nine five. West of the Rockies 1-800-618-8255. East of the Rockies it's 1-800-825-5033. And here is Graham Hancock. Hi Graham.
+The news briefly: Bertha is aiming for the Carolinas. Probably going to make landfall somewhere between Myrtle Beach and Charleston sometime between nine a.m. and noon. That would be roughly the time I get off the air in the morning, and three six hours from then, three hours from then, and so sometime in the morning. But she has weakened some, eighty miles an hour, still a hurricane, no question about it. And we'll just have to wait and see. There are warnings all the way up to the North Carolina Virginia border, and we'll just have to wait and see. This has been one unpredictable hurricane. Other than that, you may recall my guest Graham Hancock by great waves of popular demand and a U.S. tour, and I guess a quick trip to Japan. Graham, and I suspect that we have him this evening because his time zones probably are as fouled as time zones can get. Once you do enough flying, it just it all mixes together after a while. He is author of *Fingerprints of the Gods*, *The Message of the Sphinx*. It is an area of great fascination to many people. Let me give you the call-in numbers because tonight it's your turn. If you're a first-time caller to the program, the number is area code seven o two seven two seven one two two two. The wildcard lines area code seven o two seven two seven one two nine five. West of the Rockies 1-800-618-8255. East of the Rockies it's 1-800-825-5033. And here is Graham Hancock. Hi Graham.
 
 [00:04:24] Graham Hancock:  
 Hi Art. How you doing?
@@ -53,7 +53,7 @@ Yeah, it went it went very very well, and in fact, I was in Japan for the same r
 Oh my gosh!
 
 [00:05:41] Graham Hancock:  
-It's just gone gone completely crazy in Japan, and there I I was very excited by the visit. They're they're very to my surprise, a very open-minded and and and and welcoming people, and I had a great time there.
+It's just gone gone completely crazy in Japan, and there I I was very excited by the visit. They're very to my surprise, a very open-minded and and and and welcoming people, and I had a great time there.
 
 [00:05:55] Art Bell:  
 Graham, that's a good general question. Why do you think that this whole genre of investigation, this whole area, has gone so absolutely crazy. I mean, it just is exploding all over the world, not just here in the U.S.
@@ -65,7 +65,7 @@ That's right. It's a it's a universal phenomenon. It's happening everywhere, and
 All right. If I ask you that question, Graham, how do you answer? What you know, that's the biggie. What is the meaning of life? What does Graham Hancock think it is?
 
 [00:07:24] Graham Hancock:  
-Well, I'll tell you what I think it is. I to the best that to the best that I can say, I think it's a I think it's a mystery. I think I think life is a spiritual mystery. I didn't think this 10 or 15 years ago. I really did think that we were just just a kind of chemical accident, a fairly unfortunate chemical accident at that. I've I've completely changed my my view on all of these issues, and I think that I think that we're involved in a in a very very mysterious process that that has to do with with perfecting and equipping ourselves, preparing ourselves for something bigger and something beyond. I've come to regard life as as an extraordinary opportunity to learn and to grow and to develop, and I don't think that anything that we learn any experience that we encounter, any challenge that we overcome is wasted. I think it's, I think it's all part of something that we add to ourselves as we go along. And I think that every time we take we take refuge in in illusions of safety and security, and fail to take the opportunities that life throws at us to to transcend ourselves, I think that we're I think we're letting ourselves down very very badly. I've come to to believe passionately that consciousness can and does survive death. And since I do believe that, I think that every moment I spend on this planet is precious and must not be wasted. And and that's a view I I honestly and genuinely try to communicate to everybody I talk to.
+Well, I'll tell you what I think it is. I to the best that to the best that I can say, I think it's a I think it's a mystery. I think I think life is a spiritual mystery. I didn't think this 10 or 15 years ago. I really did think that we were just just a kind of chemical accident, a fairly unfortunate chemical accident at that. I've completely changed my my view on all of these issues, and I think that I think that we're involved in a in a very very mysterious process that that has to do with with perfecting and equipping ourselves, preparing ourselves for something bigger and something beyond. I've come to regard life as as an extraordinary opportunity to learn and to grow and to develop, and I don't think that anything that we learn any experience that we encounter, any challenge that we overcome is wasted. I think it's, I think it's all part of something that we add to ourselves as we go along. And I think that every time we take we take refuge in in illusions of safety and security, and fail to take the opportunities that life throws at us to to transcend ourselves, I think that we're I think we're letting ourselves down very very badly. I've come to to believe passionately that consciousness can and does survive death. And since I do believe that, I think that every moment I spend on this planet is precious and must not be wasted. And and that's a view I I honestly and genuinely try to communicate to everybody I talk to.
 
 [00:09:04] Art Bell:  
 So perhaps the meaning is not designed to be discerned. Maybe the meaning is the quest itself.
@@ -401,7 +401,7 @@ When I was 11 years old, I had an out of body experience. A priest from ancient 
 How do you react when you hear this kind of thing, Graham?
 
 [00:57:42] Graham Hancock:  
-Well, I react. I react with a great sense of of openness of mind, because I think that I believe in reincarnation. I think we're we're talking in the area of belief here. Let's be let's be very clear about this.
+Well, I react. I react with a great sense of of openness of mind, because I think that I believe in reincarnation. I think we're talking in the area of belief here. Let's be let's be very clear about this.
 
 [00:57:58] Art Bell:  
 Yes.
@@ -890,7 +890,7 @@ I had the great honor, Graham, before his death, of extensively interviewing Rob
 Yes.
 
 [01:44:01] Art Bell:  
-And there are many who would say that what his work is a is the modern equivalent of what was once lost and what you have talked of tonight. So I we're we're at the top bottom of the hour rather, and we've got thirty minutes to go with you. But I want you to answer that when you come back, if you would. Truly, a great man, Robert Monroe and the Monroe Institute. We've talked of lives that go on, people who come back again and again and again.
+And there are many who would say that what his work is a is the modern equivalent of what was once lost and what you have talked of tonight. So I we're at the top bottom of the hour rather, and we've got thirty minutes to go with you. But I want you to answer that when you come back, if you would. Truly, a great man, Robert Monroe and the Monroe Institute. We've talked of lives that go on, people who come back again and again and again.
 
 [01:46:05] Art Bell:  
 And my guest is Graham Hancock, about to leave the U.S. Probably the last time you're going to hear from Graham in this country for a while. We'll find out about that moment. Also, I've got the address and fax number for CBS's *60 Minutes*. Stand by.
@@ -952,7 +952,6 @@ Oh yes.
 [01:49:56] Caller 11:  
 And he used to sit for on the on the air for hours and read from this book called I think it was called *The Secrets of the Great Pyramid*.
 
-[01:50:03] Caller 11:  
 And a book was purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expand on that?
 
 [01:50:16] Graham Hancock:  
@@ -1177,7 +1176,6 @@ Good evening.
 [02:13:12] Caller 16:  
 I wanted to say something about the chambers underneath the Sphinx. I heard from some sources that if you are not the chosen people that are meant to find the right room underneath the Sphinx that has ancient artifacts of highly technological, advanced equipment. But shortly, you won't get out of it alive.
 
-[02:13:39] Caller 16:  
 That's what I've heard. Now, I've also heard that there's a the the tunnel underneath the Great Pyramid used to be open to to tourists and to visitors, and many many people would go down there, and what they would think would manifest, whether it would actually manifest to everyone or to them. And several people got ill, and several people, from what I understand, and died from it. And then they since closed it off. Now, I wanted to address that when Graham was on, but I know he's off now. I wonder if in the future he might be able to respond to that.
 
 [02:14:20] Art Bell:  
@@ -1192,7 +1190,6 @@ All right.
 [02:14:28] Caller 16:  
 Amazing, amazing stuff.
 
-[02:14:30] Caller 16:  
 Keep up the great work.
 
 [02:14:31] Art Bell:  
@@ -1591,7 +1588,7 @@ Mm-hmm.
 He may be my guest tomorrow night. We'll see.
 
 [02:32:13] Caller 24:  
-Well, I've been listening to you every night, so I'll I'll tune in tomorrow night. Maybe I'll get in another call.
+Well, I've been listening to you every night, so I'll tune in tomorrow night. Maybe I'll get in another call.
 
 [02:32:18] Art Bell:  
 Maybe you will. Thank you for the calls. Hey,
@@ -1641,7 +1638,6 @@ Interesting.
 [02:33:11] Caller 25:  
 Yeah, and it was supposedly built totally with blocks and tackles and primitive tools.
 
-[02:33:16] Caller 25:  
 And they tell you when you're going through the tour here that this fellow knew the secrets of the Egyptians or whoever who built the pyramids. And it's an amazing structure, and just everything about this place is like maybe something you'd be interested in.
 
 [02:33:32] Art Bell:  
@@ -1965,7 +1961,6 @@ Well, give WJR a call. They could carry a bit more of the show.
 [02:42:18] Caller 28 (Joe):  
 Well, that'll only-I got that covered from Cleveland and New York. Three, three WES and and New York. W H A M.
 
-[02:42:27] Caller 28 (Joe):  
 And sometimes New York comes in better than Cleveland. It's kind of surprising.
 
 [02:42:30] Art Bell:  
