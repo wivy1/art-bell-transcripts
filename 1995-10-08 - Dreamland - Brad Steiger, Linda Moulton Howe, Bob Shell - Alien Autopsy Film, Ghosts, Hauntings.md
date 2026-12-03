@@ -327,13 +327,10 @@ In pain?
 No pain. Absolutely no pain. Then, as I said, I was out of the body. I came back to my body, I was farther and farther away from my body. It was harder to get back to my body, and I kept moving toward this light. And then I had a moment of panic when I realized I am dying. And I was shown something I cannot put into words. I've written 134 books, thousands of articles and short stories. Words fail me. I was shown a series of geometric designs, is the only thing I can say. Seeing those designs somehow told me there was a form, a meaning, a sense to life, and I was in a state of ecstasy.
 
 [00:27:45] Art Bell:  
-I've never heard anybody say that before. Geometric designs. Yeah,
+I've never heard anybody say that before. Geometric designs.
 
-[00:27:48] Brad Steiger:  
-I've -
-
-[00:27:47] Unknown Speaker 2:  
-[unclear: yeah i]
+[00:27:47] Brad Steiger:  
+Yeah, I've…
 
 [00:27:49] Art Bell:  
 I've heard a lot of testimony about near death, but never geometric designs.
@@ -963,10 +960,10 @@ Yeah, it's about symmetrical objects, and he's seen.
 Mm-hmm.
 
 [01:18:05] Unknown Speaker 4:  
-Mm-hmm. I
+Mm-hmm.
 
-[01:18:06] Caller 1:  
-Believe that's possible. Mm-hmm. I think there might be like mandalas.
+[01:18:05] Caller 1:  
+I believe that's possible. Mm-hmm. I think there might be like mandalas.
 
 [01:18:12] Brad Steiger:  
 Very much like. I did not, at the age of eleven, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs weren't designed in an altered state of consciousness. You know?

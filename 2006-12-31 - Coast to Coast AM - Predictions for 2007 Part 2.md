@@ -1675,10 +1675,7 @@ Thank you, and again, I kind of want to praise everybody. This has been a partic
 [01:54:44] Caller 42 (John):  
 Yes.
 
-Hi,
-
-[01:54:45] Caller 42 (John):  
-Art. Happy New Year to you and all the listeners.
+Hi, Art. Happy New Year to you and all the listeners.
 
 [01:54:48] Art Bell:  
 And you.

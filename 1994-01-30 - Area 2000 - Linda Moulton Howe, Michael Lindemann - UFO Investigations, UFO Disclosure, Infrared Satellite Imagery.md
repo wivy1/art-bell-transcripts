@@ -146,16 +146,10 @@ Sometimes it may be a concealed photograph, but usually it's a coordinate, and i
 But let's say that the planet has an electromagnetic grid to it. We may not be able to see it, but we might measure it, and that our brains are also acting on an electrical field, and there are measurable
 
 [00:13:53] Art Bell:  
-Again
+Again, reasonable assumption.
 
 [00:13:54] Linda Moulton Howe:  
-Electromagnetic
-
-[00:13:53] Art Bell:  
-Reasonable assumption.
-
-[00:13:54] Linda Moulton Howe:  
-Fields around the brain.
+Electromagnetic fields around the brain.
 
 It may be that some people have a ability to interface their electrical brain field and this electromagnetic field of the planet in such a way that with a coordinate for so for some reason they can go to that place, and they will get.
 
