@@ -1130,7 +1130,7 @@ All right. Well, he wants to ask about the the comet Hale Bop, and it's a big on
 Yes.
 
 [01:13:20] Art Bell:  
-And now, Zachariah Sitchin thinks that Hale Bop may be a harbinger of more to come.
+And now, Zecharia Sitchin thinks that Hale Bop may be a harbinger of more to come.
 
 [01:13:30] Caller 6:  
 Well, he's got to know more about it than I do. I what I know about comets, I largely get from Jane Shoemaker.

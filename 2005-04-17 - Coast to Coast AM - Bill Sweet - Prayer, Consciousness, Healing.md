@@ -227,7 +227,7 @@ Hello. Good morning, Mr. Bell.
 Good morning.
 
 [00:34:49] Caller 6 (Paul):  
-My name is Paul, calling out of Columbus, Ohio, and I have a question about, or actually, just seeking information about Zechariah's vision, the Earth, Moon, and the Mars Moon.
+My name is Paul, calling out of Columbus, Ohio, and I have a question about, or actually, just seeking information about Zecharia's vision, the Earth, Moon, and the Mars Moon.
 
 [00:34:58] Art Bell:  
 What

@@ -106,9 +106,6 @@ Yes, even the Hopi have been warning about the sun causing great damage here.
 [00:20:27] Art Bell:  
 That's right. That's right. All right, all right. We're obviously up to a break point here, so hold on, Stan. We'll be right back. And what this man in the bookstore had to say beyond the wind chart thing is extremely worrisome. It's one of those scary kind of things. So get ready. That's what's coming next. Stan Deyo is my guest. A little later, Major Ed Dames from the High Desert. I'm Art Bell.
 
-[00:21:39] Unknown Speaker 1:  
-The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly
-
 [00:22:20] Ross Mitchell:  
 To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, Call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
 

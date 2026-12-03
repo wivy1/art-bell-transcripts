@@ -2638,7 +2638,7 @@ Kenai.
 K E N
 
 [02:40:43] Art Bell:  
-I in Anchorage, K F A R in Fairbanks, K I N Y in Juneau. Bottom
+I in Anchorage, KFAR in Fairbanks, K I N Y in Juneau. Bottom
 
 [02:40:52] Caller 36:  
 Of

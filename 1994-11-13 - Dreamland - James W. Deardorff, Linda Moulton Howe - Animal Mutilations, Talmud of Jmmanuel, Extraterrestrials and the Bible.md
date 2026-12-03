@@ -740,7 +740,7 @@ In the past, right? As you probably know, many of them stayed here for long-term
 And again, you would think the subjects of those myths, insofar as there may be some truth based in them, were aliens.
 
 [00:57:57] James W. Deardorff:  
-Sure. You maybe read some of Zechariah Sitchin's work on that.
+Sure. You maybe read some of Zecharia Sitchin's work on that.
 
 [00:58:04] Art Bell:  
 Oh, yes.

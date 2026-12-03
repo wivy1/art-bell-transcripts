@@ -1319,7 +1319,7 @@ Excellent.
 Yeah.
 
 [01:56:53] Art Bell:  
-Well, listen, I'm going to have the best dream interpreter I ever have talked to is Dr. Pepsi Toger, and we're going to have her on Friday night, Saturday morning. So you should call then.
+Well, listen, I'm going to have the best dream interpreter I ever have talked to is Dr. Pepsi Togar, and we're going to have her on Friday night, Saturday morning. So you should call then.
 
 [01:57:05] Caller 19 (Mike):  
 All right, that that'd be fine.

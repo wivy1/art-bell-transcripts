@@ -685,9 +685,6 @@ At least you've got the permit. Hold on, Doctor. We're at the bottom of the hour
 [01:02:45] Unknown Speaker 3:  
 Through the night, through the night. Through
 
-[01:03:27] Unknown Speaker 4:  
-We need so much. The sight of a touch, or the scent of a sound, or the strength of an oak roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing,
-
 [01:04:56] Art Bell:  
 Dr. Carl Edward Baugh is my guest, and he is a creationist. And I've got a bunch of rapid-fire questions for him coming up in a moment. And there is going to be an opportunity for you tonight to engage Dr. Baugh. I think it'd be very, very interesting to do so. So that coming up, it may have started just about like this.
 

@@ -2059,12 +2059,6 @@ You're telling me? All right, hold on, Charles. We're at the top of the hour. Wh
 [02:11:07] Unknown Speaker 47:  
 Art Bell.
 
-[02:11:14] Unknown Speaker 48:  
-Love you, love you? Who's gonna love you, love you? Who's
-
-[02:11:50] Unknown Speaker 49:  
-Gonna
-
 [02:12:08] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is coast to coast AM with Art Bell.
 

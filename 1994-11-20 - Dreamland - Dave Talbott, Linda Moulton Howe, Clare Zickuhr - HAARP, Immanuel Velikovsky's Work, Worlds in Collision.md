@@ -497,7 +497,7 @@ I'm calling from San Diego.
 San Diego. Go ahead.
 
 [01:01:07] Caller 3:  
-I'd like to find out about Zechariah Sitchin's books. If that has any corroboration with what this gentleman has to say.
+I'd like to find out about Zecharia Sitchin's books. If that has any corroboration with what this gentleman has to say.
 
 [01:01:17] Dave Talbott:  
 No, I think we're actually working in completely different fields of research. My own emphasis has been on planetary mythology. I've gone back and I have looked into all of the themes relative to ancient planets and celestial bodies, I personally concluded that the great themes of myth do have a very direct relationship to a spectacular planetary configuration in the sky. 
