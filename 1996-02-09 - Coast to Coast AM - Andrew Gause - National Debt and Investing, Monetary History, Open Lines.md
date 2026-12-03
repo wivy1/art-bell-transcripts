@@ -190,11 +190,8 @@ You think is going to get reelected?
 [00:15:32] Art Bell:  
 Well, I already know that.
 
-[00:15:33] Unknown Speaker 2:  
-It just
-
-[00:15:34] Andrew Gause:  
-Breaks my heart, but the Federal Reserve and the and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. the Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
+[00:15:33] Andrew Gause:  
+It just breaks my heart, but the Federal Reserve and the and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. the Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
 
 [00:15:54] Art Bell:  
 Correct.
@@ -2547,13 +2544,7 @@ And one more question.
 Okay.
 
 [02:30:05] Caller 32:  
-If you could be in a room with anyone from history, from living or or be they already passed
-
-[02:30:13] Unknown Speaker 16:  
-On,
-
-[02:30:14] Caller 32:  
-What three people would you choose and why? And you don't have to answer tonight, but I'm just curious.
+If you could be in a room with anyone from history, from living or or be they already passed on, what three people would you choose and why? And you don't have to answer tonight, but I'm just curious.
 
 [02:30:18] Art Bell:  
 Shannon Daudt.

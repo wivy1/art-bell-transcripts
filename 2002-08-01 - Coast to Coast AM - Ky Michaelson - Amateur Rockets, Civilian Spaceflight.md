@@ -2546,11 +2546,8 @@ Have you have you become a millionaire?
 [02:47:42] Ky Michaelson:  
 Yeah, yeah, I've become a millionaire and I've spent it too. So I've spent a lot of money. Actually, I've had way too much fun in my life, and you know, I I have all the toys. You know, the Corvette and you know all the stuff in the driveway. You know, hot rods and you know all the toys. I'm still a big kid with a lot of toys.
 
-[02:48:02] Unknown Speaker 5:  
-So you
-
 [02:48:02] Art Bell:  
-Spend a lot of your money on your toys, then.
+So you spend a lot of your money on your toys, then.
 
 [02:48:04] Ky Michaelson:  
 Oh yeah, yeah.

@@ -1627,7 +1627,7 @@ And it's scary, and everybody walked around like drones.
 [01:53:15] Art Bell:  
 That's right. Well, I'm sure that's the way it would be. Thank you very much for the call. Wasn't this just too cute? Somebody's on Vidian right now and typed, "I thought you were the Unabomber." Me, the Unabomber? Me, Mister? I love technology. I love toys, techno toys. Me, the Unabomber? Please. The Antichrist, maybe, but the Unabomber? Shh. No respect. West of the Rockies, you're on the air. Hello.
 
-[01:53:50] Caller 28:  
+[01:53:50] Caller 28 (Tim):  
 Hi, Art. Tim from Ewa Beach.
 
 [01:53:52] Art Bell:  
@@ -1636,25 +1636,25 @@ Hi, Jim Ewa Beach, Hawaii. Yes, sir.
 [01:53:55] Unknown Speaker 8:  
 Yeah,
 
-[01:53:55] Caller 28:  
+[01:53:55] Caller 28 (Tim):  
 How you doing?
 
 [01:53:55] Art Bell:  
 I'm fine.
 
-[01:53:56] Caller 28:  
+[01:53:56] Caller 28 (Tim):  
 Oh, good here. Hey, you were talking about how you were getting scared that you and Charlie were starting to agree on more more things.
 
 [01:54:04] Art Bell:  
 Yeah,
 
-[01:54:04] Caller 28:  
+[01:54:04] Caller 28 (Tim):  
 Yeah, it it is. Well, it makes sense, though. I don't know if anybody's thought about this, but you know, it's getting closer to election time, and everybody knows how liberals start turning more conservative when it gets closer to election.
 
 [01:54:16] Art Bell:  
 Well, I certainly would rather believe Charlie's coming to the right than I would believe that I'm going left.
 
-[01:54:21] Caller 28:  
+[01:54:21] Caller 28 (Tim):  
 Well, I don't think there's much chance of that, though.
 
 [01:54:25] Art Bell:  
@@ -1662,13 +1662,13 @@ But you know, does one know when it's happening to to one? In other words, when 
 
 Maybe it sneaks up on you.
 
-[01:54:43] Caller 28:  
+[01:54:43] Caller 28 (Tim):  
 It could be. I don't know,
 
 [01:54:45] Art Bell:  
 But and equally, I can imagine it snuck up on Charlie.
 
-[01:54:49] Caller 28:  
+[01:54:49] Caller 28 (Tim):  
 It could be. Let's hope so, huh?
 
 [01:54:51] Art Bell:  

@@ -2005,31 +2005,31 @@ Correct, and it takes us 45 minutes to two hours to to come up with an answer, a
 [02:33:42] Art Bell:  
 West of the Rockies, you're on the air with Major Ed Dames. Hello.
 
-[02:33:45] Caller 14:  
+[02:33:45] Caller 14 (Joel):  
 Hello.
 
 [02:33:46] Art Bell:  
 Yes, sir.
 
-[02:33:47] Caller 14:  
+[02:33:47] Caller 14 (Joel):  
 Hi, Art. Hi, Ed. This is Joel in Marin County.
 
 [02:33:49] Art Bell:  
 Okay.
 
-[02:33:51] Caller 14:  
+[02:33:51] Caller 14 (Joel):  
 Hi. I have a question, but first I have a comment, which is totally unsolicited. I took the Remote Viewing One Hundred and One class with Ed last year, and I just want to say it was fabulous. Ed's a great teacher and a terrific human being, and anybody, I think anybody who's interested in learning more would really benefit from that class. But you-you
 
 [02:34:10] Art Bell:  
 Took the in-person class.
 
-[02:34:11] Caller 14:  
+[02:34:11] Caller 14 (Joel):  
 Yeah, I did.
 
 [02:34:12] Art Bell:  
 Okay.
 
-[02:34:12] Caller 14:  
+[02:34:12] Caller 14 (Joel):  
 It was really great. Okay.
 
 [02:34:14] Unknown Speaker 11:  
@@ -2044,7 +2044,7 @@ A
 [02:34:15] Edward A. Dames:  
 Boot camp. Hi, Joel.
 
-[02:34:16] Caller 14:  
+[02:34:16] Caller 14 (Joel):  
 Hi, Ed. I was in Europe and I missed the last couple of shows, but the one that I heard you were hot on the trail-the Anthrax guy in New Jersey somewhere-whatever happened with that?
 
 [02:34:27] Edward A. Dames:  

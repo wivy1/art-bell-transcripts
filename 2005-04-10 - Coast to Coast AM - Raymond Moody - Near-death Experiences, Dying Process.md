@@ -914,14 +914,8 @@ Yes.
 [01:59:55] Raymond Moody:  
 The the the schizophrenics and so on. I mean, you could kind of understand that because it's as though they're in a dream. I mean, I think it was Jung who said the schizophrenic is a dreamer awake, and and you know to them they weren't killing an innocent person; they were killing the communist, you know, who was chasing them or whatever in their minds. But the serial killers, that was very tough because you know most of them are sociopaths, and you can't really tell what's going on with them because they will just they will just try to figure out what you they think you want to hear, and then they'll figure feed it back to you. Really, so you can never get a sense of a real person operating, and you know, with a sociopath, and so for that very reason, I mean, they're very enigmatic. I could never figure out what was going on, if anything, inside a sociopath. So,
 
-[02:00:59] Unknown Speaker 6:  
-In
-
 [02:00:59] Art Bell:  
-Other words, their serial killers are a blank to
-
-[02:01:04] Unknown Speaker 7:  
-You.
+In other words, their serial killers are a blank to you.
 
 [02:01:04] Raymond Moody:  
 Yeah, yeah. I mean, you can get certain kinds of things, obviously, about them. I mean, obviously, they get a sexual thrill from the killing. You know, the they often have an orgasm at the point they kill the person, and that sort of thing. And so, to them, the act of killing is sexualized. But but there's no real honesty to them. I mean, as I say, they just try to read you and then to manipulate you to to to feed back to you what they sense that you want to hear, so that you don't have a sense of a real person. It's interesting that in all those years, I never really met in that environment. I mean, serial killers-you just don't know what to make of them. But of the paranoid schizophrenic killers and that sort of thing, and the mass murderers, I never met up with anybody in that circumstance that I felt was evil per se. I mean, most of these things we all understand. For example, what resentment is, and and you know, a lot of these guys, the mass murderers, it was just that resentments had built up to such a degree that one day they just sort of exploded. and yeah, I guess we've all exploded, and we've all had resentment. So we can all kind of imagine what that would be like. Evil is not something I even encountered in a in in forensic psychiatry situation. Although,

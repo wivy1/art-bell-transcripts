@@ -1288,10 +1288,7 @@ No, no, that's a very important part, Peter. Very important.
 Yeah, it's hard. I'm a little nervous because yeah, I've never rang in.
 
 [01:47:34] Art Bell:  
-Yes, I
-
-[01:47:34] Unknown Speaker 5:  
-Was.
+Yes, I was.
 
 [01:47:35] Art Bell:  
 Where are you, by the way?

@@ -167,151 +167,151 @@ Me either. I was just curious because I didn't hear anything about it prior to i
 [00:28:50] Art Bell:  
 There you are. All right, sir. Thank you. That takes me back to what I said a little earlier. I think politically, I have. I'm kind of balanced. In other words, I am and always have been, despite what some would allege. I've been an ecologist. I believe in watching our ecology. We live here. This is our Earth. you don't have to be a rocket scientist to understand that we should not foul the same place we live in. On the other hand, we shouldn't go nuts and worship the Earth either. So somewhere between worshiping the Earth and its resources, and squandering them, and strip mining, and doing things to Earth that hurt it, somewhere in the middle there, there is a balance, and that's where I am. I'm not anti-ecology, nor am I crazily pro-ecology. I'm just, I'm kind of in the middle, and I think that's where more people than not really are. And because I call myself a conservative, and I am conservative, certainly economically, not blind to other issues, and the ecology is one of those. I'm watching carefully, and I hope you are too. Wildcard line, you're on the air.
 
-[00:30:09] Caller 4:  
+[00:30:09] Caller 4 (Bill):  
 Hello, Art.
 
 [00:30:10] Art Bell:  
 Yes, sir. Turn your radio off, please.
 
-[00:30:12] Caller 4:  
+[00:30:12] Caller 4 (Bill):  
 Okay, get the radio off.
 
 [00:30:13] Art Bell:  
 Yes, get that radio off. Okay, if the radio isn't turned off.
 
-[00:30:19] Caller 4:  
+[00:30:19] Caller 4 (Bill):  
 Thanks.
 
 [00:30:19] Art Bell:  
 Okay,
 
-[00:30:19] Caller 4:  
+[00:30:19] Caller 4 (Bill):  
 Sorry. This is Bill out in Van Nuys.
 
 [00:30:22] Art Bell:  
 Yes, Bill. Hi.
 
-[00:30:23] Caller 4:  
+[00:30:23] Caller 4 (Bill):  
 Oh, just I had a couple comments on the militia.
 
 [00:30:26] Art Bell:  
 Yes, sir.
 
-[00:30:27] Caller 4:  
+[00:30:27] Caller 4 (Bill):  
 There's some, you know, they're not just paranoid or getting this stuff out of thin air. Things that sort of get on my nerves. For example, Reader's Digest has a column every month called " That's Outrageous."
 
 [00:30:37] Art Bell:  
 Yes.
 
-[00:30:39] Caller 4:  
+[00:30:39] Caller 4 (Bill):  
 A couple months ago, they had an incident in Florida where this old retired Cuban man played cards every weekend, nickel and dime poker with his buddies, and he was raided by the cops and arrested for having an illegal gambling establishment, and they confiscated his house. And there was one out here in California. You might have this got some publicity. It was a few years ago. Was a millionaire lived by himself out in Malibu.
 
 [00:31:05] Art Bell:  
 Yeah, I know all about that one.
 
-[00:31:06] Caller 4:  
+[00:31:06] Caller 4 (Bill):  
 And there's thousands of those things.
 
 [00:31:08] Art Bell:  
 Well, there are not.
 
-[00:31:09] Caller 4:  
+[00:31:09] Caller 4 (Bill):  
 And well, I believe there are. If you do a legal search on it, you'll find there's thousands of property seizures every year.
 
 [00:31:16] Art Bell:  
 Oh, seizures, yes,
 
-[00:31:17] Caller 4:  
+[00:31:17] Caller 4 (Bill):  
 On very minor pretexts.
 
 [00:31:19] Art Bell:  
 But there are not thousands of incidences where somebody shot by the feds.
 
-[00:31:23] Caller 4:  
+[00:31:23] Caller 4 (Bill):  
 No, no, no, not shot.
 
 [00:31:24] Art Bell:  
 Well, you you reference the Malibu situation,
 
-[00:31:27] Caller 4:  
+[00:31:27] Caller 4 (Bill):  
 Right? That's one that was outrageous. But I think it's outrageous to confiscate old man's house.
 
 [00:31:31] Art Bell:  
 Right, I do too. So let us discuss the Freemen of Montana.
 
-[00:31:35] Caller 4:  
+[00:31:35] Caller 4 (Bill):  
 Well, what I'm saying is that those kind of incidents that breed the Freemen of Montana, the government is not innocent in this.
 
 [00:31:43] Art Bell:  
 No, it is not.
 
-[00:31:44] Caller 4:  
+[00:31:44] Caller 4 (Bill):  
 And that's that's all my point. I don't I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
 
 [00:31:56] Art Bell:  
 That's fair. Is it a is it a circumstance that is going to spiral out of control? I guess is the question. In other words, I've said for a long time that the government, the ATF, the IRS, even the FBI, to a lesser degree, have got some hot dogs in their organization that are doing the kinds of things you talked about,
 
-[00:32:19] Caller 4:  
+[00:32:19] Caller 4 (Bill):  
 Right?
 
 [00:32:20] Art Bell:  
 And that are jumping the gun, pun intended.
 
-[00:32:23] Caller 4:  
+[00:32:23] Caller 4 (Bill):  
 Yes.
 
 [00:32:24] Art Bell:  
 So
 
-[00:32:25] Caller 4:  
+[00:32:25] Caller 4 (Bill):  
 You've got. I think it's healthy for us to try to stop that. That's what the whole Bill of Rights is about: it to try to put brakes on the cops,
 
 [00:32:31] Art Bell:  
 So
 
-[00:32:32] Caller 4:  
+[00:32:32] Caller 4 (Bill):  
 They don't get too fascist.
 
 [00:32:33] Art Bell:  
 Uh huh. But on the other hand, it seems to me, first judgment, you know, reading for example this letter from the Freemen.
 
-[00:32:43] Caller 4:  
+[00:32:43] Caller 4 (Bill):  
 Right. As I say, I feel they're too extreme, but I could see why.
 
 [00:32:45] Art Bell:  
 So then, if you were the law enforcement officer in charge of dealing with the Freemen, what would you do?
 
-[00:32:50] Caller 4:  
+[00:32:50] Caller 4 (Bill):  
 Well, it depends on what they actually did. If they actually really did threaten someone's life, that's breaking a law.
 
 [00:32:57] Art Bell:  
 Well, that's true. And if they actually
 
-[00:32:58] Caller 4:  
+[00:32:58] Caller 4 (Bill):  
 Broke a law, then they should be arrested.
 
 [00:33:00] Art Bell:  
 Okay, I there is that allegation or that charge actually, and there there is evidence that may have occurred.
 
-[00:33:07] Caller 4:  
+[00:33:07] Caller 4 (Bill):  
 Right.
 
 [00:33:07] Art Bell:  
 But let us discuss the other aspects of what they're doing: throwing away driver's licenses,
 
-[00:33:13] Caller 4:  
+[00:33:13] Caller 4 (Bill):  
 Right?
 
 [00:33:13] Art Bell:  
 Printing up their own license plates. Ah, they're refusing to pay any income tax on tips, wages, or earned income of any sort. Ah, that sort of thing. How would you treat that?
 
-[00:33:27] Caller 4:  
+[00:33:27] Caller 4 (Bill):  
 Well, it'd be treated by normal laws. If they're breaking laws, then they'd have to go to court and fight that in court. If they think it's illegal to have a driver's license, they should be able to prove that in court.
 
 [00:33:36] Art Bell:  
 Well, they will not. They will not allow any service to them. In other words, law enforcement officers can't go in without fear of getting shot.
 
-[00:33:46] Caller 4:  
+[00:33:46] Caller 4 (Bill):  
 Well, that's as I say, I'm not anywhere near as extreme as they are. I think they should handle those things by voting and in courts of law, etc.
 
 [00:33:55] Art Bell:  
@@ -630,49 +630,49 @@ Yes. Yes. I I also saw that. Thank you very much. Latest on that, British Prime 
 
 And once again tonight, Vidian is up at the moment. If you want to check in, you're welcome to. Lately, I have taken to turning Vidian on, not 24 hours a day, but generally just when I'm on the air, because this, you know, this is an absolutely incredible, incredible technology. But I felt a little like a goldfish in a bowl, you know, so I don't leave it up 24 hours a day. It allows people to look in, in effect, on on my life, and I am astounded by how much they can see. I mean, I have people looking right into my other room beneath my pool table, watching my cats fight. I get reports of all kinds of things. It's really eerie, very eerie. So I've taken to putting putting this up just during my show because you know that my studio here is part of my home, and I found that I had to be too careful about wandering about in the house. If you follow me, particularly getting up and all of that. So I've taken to just putting video up during the times that I'm on the air. I hope you hope you understand. Don't mind having it there, so you can sit and watch me do the program. I enjoy that. Chris in Memphis is presently on watching me, so I very much enjoy it. But during other times of the day, for reasons of privacy, as the British would say, a bit of privacy, why we've extinguished Vidian during the day. East of the Rockies, you're on the air. Hello.
 
-[00:59:38] Caller 10:  
+[00:59:38] Caller 10 (Tim):  
 Hello, Art.
 
 [00:59:38] Art Bell:  
 Hello.
 
-[00:59:39] Caller 10:  
+[00:59:39] Caller 10 (Tim):  
 My name's Tim. I'm from Lakeview, Indiana.
 
 [00:59:42] Art Bell:  
 Hi, Tim.
 
-[00:59:43] Caller 10:  
+[00:59:43] Caller 10 (Tim):  
 I just wanted to call in, and I felt really compelled to make a comment about the militia thing.
 
 [00:59:51] Art Bell:  
 Yes, sir. Now, I'm not. I'm not sure that's fair. I'm not sure it's the militia thing.
 
-[00:59:56] Caller 10:  
+[00:59:56] Caller 10 (Tim):  
 Oh.
 
 [00:59:57] Art Bell:  
 These are ten men calling themselves the Freemen. They are not connected, as far as I know, to the militia of Montana, which in fact has had some grievance with them, or them with the militia, one way or the other. So I want to be careful not to tag this to the militia.
 
-[01:00:13] Caller 10:  
+[01:00:13] Caller 10 (Tim):  
 Do they call themselves the militia?
 
 [01:00:15] Art Bell:  
 No, I don't think so. Oh. They call themselves Freemen.
 
-[01:00:19] Caller 10:  
+[01:00:19] Caller 10 (Tim):  
 Oh.
 
 [01:00:19] Art Bell:  
 Which I thought actually we we all were more or less, but. Well,
 
-[01:00:22] Caller 10:  
+[01:00:22] Caller 10 (Tim):  
 I guess what I want to make a comment about is, well, I used to be in the navy.
 
 [01:00:29] Art Bell:  
 I'll tell you what. Let me, if I can, put your comment with you on hold until after the break. Can I do that?
 
-[01:00:35] Caller 10:  
+[01:00:35] Caller 10 (Tim):  
 Sure, that's fine.
 
 [01:00:36] Art Bell:  
@@ -681,19 +681,19 @@ All right, we'll come right back to you after the break. You're listening to the
 [01:01:27] Art Bell:  
 Good evening, good to be here, everybody. I'm Art Bell. We've got a caller on hold. We're talking a little bit about the Freemen, and we're going to continue to do that. I've got a number of faxes here that I will read in just a moment. You're back on the air. Thank you for holding on.
 
-[01:01:42] Caller 10:  
+[01:01:42] Caller 10 (Tim):  
 Yeah, back on the air, Art.
 
 [01:01:44] Art Bell:  
 Back on the air, sir.
 
-[01:01:46] Caller 10:  
+[01:01:46] Caller 10 (Tim):  
 Yeah. Before the station break, I was commenting on the fact that I I spent eight years in the United States Navy.
 
 [01:01:55] Art Bell:  
 Mm-hmm.
 
-[01:01:56] Caller 10:  
+[01:01:56] Caller 10 (Tim):  
 And I guess where it relates to this is I had a strong sense of patriotism and everything else when I entered the armed services. And I guess where it relates to this is that I don't understand these militia groups or or any groups in the United States that That ride upon some sort of personal freedom or patriotism that resort to illegal acts and all sorts of things in order to get their point across. I can understand protesting and voting and legal means, but I just don't think it's gotten to a revolutionary point in this country yet for people to be acting the way they are.
 
 [01:02:40] Art Bell:  
@@ -759,76 +759,76 @@ Okay, that I will.
 [01:05:48] Art Bell:  
 All right. My fax number is area code seven o two, seven two seven, eight four nine nine. Seven o two seven two seven, eighty four ninety nine. And I will entertain having anybody on, whether I agree with them or not. And it so happens that I really don't agree with, generally, with tax protesters, people who say, I don't agree with what's being done with my money, so I refuse. Or they take the tack that various taxes, that income tax is voluntary, or that the 16th Amendment was never properly ratified, and so I'm not paying tax. I don't join those people. I pay my tax. And though I complain, like many of you, about a lot of what's done with it, I support the concept of it. First time caller line, you're on the air. Hello,
 
-[01:06:46] Caller 12:  
+[01:06:46] Caller 12 (Kevin):  
 Hello.
 
-[01:06:46] Caller 12:  
+[01:06:46] Caller 12 (Kevin):  
 I'm Eternal from Radio.
 
 [01:06:48] Art Bell:  
 Ah, yes, thank you.
 
-[01:06:49] Caller 12:  
+[01:06:49] Caller 12 (Kevin):  
 This is Kevin in Battleground, Indiana.
 
 [01:06:51] Art Bell:  
 Yes, sir.
 
-[01:06:52] Caller 12:  
+[01:06:52] Caller 12 (Kevin):  
 And talking about your statements about the Freemen.
 
 [01:06:55] Art Bell:  
 Yes, sir.
 
-[01:06:55] Caller 12:  
+[01:06:55] Caller 12 (Kevin):  
 In Montana.
 
 [01:06:56] Art Bell:  
 Yes, sir.
 
-[01:06:57] Caller 12:  
+[01:06:57] Caller 12 (Kevin):  
 I run into a lot of people. I deal a great deal with guns. I buy and sell a lot. I'm a big hunter. My wife hunts. My children shoot guns with us. And I believe a great deal in the freedom of the people. And the problem these people seem to be having is the restrictions that are being placed on them by a government. And all I can say is, I have my freedom. I have my family. I have everything I need and a lot of what I want, in spite of the government, not because of it. And as far as you know, they're saying they're protesting and they're arguing against the government, and they're doing things. Basically, they're putting themselves in a bad position to where
 
 [01:07:39] Art Bell:  
 I'm not sure that you've got what you've got in spite of the government. I think that might be incorrect. You've got what you've got because you worked your fanny off for it.
 
-[01:07:47] Caller 12:  
+[01:07:47] Caller 12 (Kevin):  
 Yes, I
 
 [01:07:48] Art Bell:  
 Have, and that's not in spite of the government.
 
-[01:07:50] Caller 12:  
+[01:07:50] Caller 12 (Kevin):  
 Well,
 
 [01:07:50] Art Bell:  
 That's you know that that almost seems to suggest the government is trying to prevent you from having all this.
 
-[01:07:56] Caller 12:  
+[01:07:56] Caller 12 (Kevin):  
 Oh no, that's not what I'm suggesting.
 
 [01:07:57] Art Bell:  
 Right, so they're not. You really got what you got because you worked for it, sir, and you live in a system that allows you to do that.
 
-[01:08:03] Caller 12:  
+[01:08:03] Caller 12 (Kevin):  
 Yes, I do, and I I appreciate what I have. Yes, and I I say I'm damn glad I live in a country where I can do these things.
 
 [01:08:10] Art Bell:  
 There you are,
 
-[01:08:11] Caller 12:  
+[01:08:11] Caller 12 (Kevin):  
 And as far as people go, you know, if you can't appreciate what you have, all I can say is, I don't see millions of people flooding the borders into Mexico, Puerto Rico, or European nations. I see millions of those people coming to this country every year.
 
 [01:08:26] Art Bell:  
 Yeah, that's right.
 
-[01:08:27] Caller 12:  
+[01:08:27] Caller 12 (Kevin):  
 And all I can say is, you know, I have my guns and I love them. And if it came down to it, I'd probably bury some in the backyard to keep from losing them.
 
 [01:08:35] Art Bell:  
 So would a lot of people, sure.
 
-[01:08:36] Caller 12:  
+[01:08:36] Caller 12 (Kevin):  
 And but I don't feel that you know these people are more or less putting themselves in a position to where they're setting themselves up to be targets. I know. And then they're complaining that they are the target of I know the government. I know.
 
 [01:08:50] Art Bell:  
@@ -932,73 +932,73 @@ He doesn't. He just won't. He's kind of he's kind of distant from us. I think he
 [01:16:07] Art Bell:  
 Well, look, I really appreciate your input. I'm I I worry with you about their fate and what they're doing and why they're doing it. The only thing I'm trying to do here, thank you very much for the call, is to get a free to get out some information across the country about what this is and what it isn't. I don't want to see a flashpoint where there otherwise should not be one, and I've been fearing this for a long, long time. You know, something else that would come along that would be like or perceived to be like a Waco. God help us, should there be another Waco, but I don't think that's what this is, and I don't want it to be that. And the only thing that will prevent it from being that is if what's expressed in this letter and you know what's flying around by faxes is generally shown to be, frankly, BS. That the U.S. government with the military, in violation of the U.S. Constitution, is closing in. Blah blah blah. That that kind of talk and that kind of thing is going to cause a sympathetic reaction in, admittedly, a large anti-government group that's out there right now. I know it's there. You know it's there. We all know it's there. And I think only a clear understanding of what they're really about and what's really going on will prevent real trouble. West of the Rockies, you're on the air. Hello.
 
-[01:17:44] Caller 14:  
+[01:17:44] Caller 14 (Steve):  
 Hello, Art Bell.
 
 [01:17:45] Art Bell:  
 Yes.
 
-[01:17:46] Caller 14:  
+[01:17:46] Caller 14 (Steve):  
 This is Steve in Spokane. I know I'm not in Montana, but I was just out there last weekend.
 
 [01:17:50] Art Bell:  
 Yes.
 
-[01:17:51] Caller 14:  
+[01:17:51] Caller 14 (Steve):  
 And thought I'd call and maybe help to give some insight as to what's going on out there.
 
 [01:17:56] Art Bell:  
 Give us insight. What?
 
-[01:17:58] Caller 14:  
+[01:17:58] Caller 14 (Steve):  
 Well, I was there on Sunday, the day before they arrested Schweitzer and Peterson.
 
 [01:18:04] Art Bell:  
 Yes, sir.
 
-[01:18:04] Caller 14:  
+[01:18:04] Caller 14 (Steve):  
 And didn't see any activity of of military. There are women and some younger folks on the compound out there.
 
 [01:18:17] Art Bell:  
 Well, that's been a point of dispute, and I said I'd heard reports there were women there and children, and there may in fact be. I don't know.
 
-[01:18:26] Caller 14:  
+[01:18:26] Caller 14 (Steve):  
 Well, I can guarantee that there are. I was just there on Sunday, Saturday, and Sunday. Yes. They give a school a class usually once a week. That they usually have twenty five people or so that come out to the class, and and teach from their point of view what's going on. Another point that might be interesting for you is that they're not writing bad checks. What they have done is perfected a number of Uniform Commercial Code type liens against many different kind of people that they feel have trumped on their constitutional rights. These liens have been perfected and upheld in various courts, and then based on those liens, they're reassigning some of that lien credit to various people, and then they run back run it back through the system. So it's not a check on any bank account per se, and they're not writing bad checks claiming they have money in a bank. In fact, they actually have a special collection account for the liens with the United States Treasury.
 
 [01:19:28] Art Bell:  
 Well, if they're writing checks on accounts that have money in them, then there's not a problem. But apparently, these checks cannot be redeemed for cash, so that's a bad check.
 
-[01:19:37] Caller 14:  
+[01:19:37] Caller 14 (Steve):  
 Well, but it's not a check; it's a lien draft. It's a different type of note.
 
 [01:19:42] Art Bell:  
 I know, but if you write a check in payment for a service or a product or food or whatever it is, and that check cannot be cashed, then it's not a good check.
 
-[01:19:52] Caller 14:  
+[01:19:52] Caller 14 (Steve):  
 But it's not cashed the normal way. You put it back through directly to the comptroller of the currency, and then it is redeemable for that person. Or
 
 [01:19:59] Art Bell:  
 Well, then it's not a bad check.
 
-[01:20:01] Caller 14:  
+[01:20:01] Caller 14 (Steve):  
 It's not a bad check, exactly, and it is not. And I have a number of copies of these that have been paid out by the IRS on the U.S. Treasury. People that have overpaid their taxes using these lien drafts, and the Treasury has refunded extra money, and I have.
 
 [01:20:19] Art Bell:  
 Well, somebody somebody must have had trouble cashing a check because that's one of the charges,
 
-[01:20:24] Caller 14:  
+[01:20:24] Caller 14 (Steve):  
 Right? Well, I would assume that the the government doesn't like these things coming back to them, and so they're kind of upset that this is taking place, when in fact they are, they are liens, and the liens have been declared valid. They are a common-law type of lien, and that is the other thing that they really want to do. They want to get back to the common law as opposed to statutory law.
 
 [01:20:50] Art Bell:  
 No driver's licenses, printing up your own plates, no paying of income tax.
 
-[01:20:58] Caller 14:  
+[01:20:58] Caller 14 (Steve):  
 Correct.
 
 [01:20:58] Art Bell:  
 Yeah.
 
-[01:20:58] Caller 14:  
+[01:20:58] Caller 14 (Steve):  
 Correct.
 
 [01:20:59] Art Bell:  

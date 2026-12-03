@@ -243,19 +243,19 @@ Like if my parents were holding back information that I had, like a deadly cance
 [00:34:47] Art Bell:  
 Well, let's examine a little bit what it really would mean, sir. If there had been people here many times before, if they had achieved a high technological state and then been wiped out, what would that mean for us? Well, it would mean we probably need to find another place to live. It might mean that any technological civilization has a certain shelf life. Think about that. That things do not simply go on forever. That as a natural progression of technology continues, at some point, whether it's in genetics, or with computers, or with the environment, or whatever it is that a technological society begins doing that it ought not be doing, it ends up getting wiped out almost automatically. That would not be good news for mankind, would it? Or you might conclude that it would give us an opportunity to do some research, find out what wiped the last ones out, and try and avoid the same pitfall. I don't know. It would challenge every paradigm and tenant that we now believe in. Archaeology, our own origins, our religions-it would be pretty heady stuff. All right. Once again, we have got our international line open. Maybe. we just put it in. So if you are outside of the U.S., Canada, or Mexico, call the U.S.A. country code and then call one eight hundred eight nine three zero nine zero three. Let me give that number one more time. International calls dial the U.S.A. country code, then one eight hundred eight nine three zero nine zero three. And we'll see. Maybe we'll get. And then my wildcard lines seem to be down. So they're doing some work on those and doing some other work on the 800 lines, it could turn out to be very interesting morning, to say the least. East of the Rockies, you're on the air. Hi.
 
-[00:37:38] Caller 6:  
+[00:37:38] Caller 6 (Jamie):  
 Hi, Art. This is Jamie in South Dakota.
 
 [00:37:40] Art Bell:  
 Hi, Jamie.
 
-[00:37:41] Caller 6:  
+[00:37:41] Caller 6 (Jamie):  
 Hi. See, I was just thinking, I've got this overwhelming feeling that maybe the lease is up on the Earth, and I'm wondering what we need to do to get our deposit back.
 
 [00:37:50] Art Bell:  
 You mean before we get the eviction notice? Or yeah, exactly. Our cleaning deposit. I don't think we're going to get that back. If you were God, would you give the people of Earth their cleaning deposit back?
 
-[00:38:07] Caller 6:  
+[00:38:07] Caller 6 (Jamie):  
 Definitely not. I think I would probably charge extra.
 
 [00:38:09] Art Bell:  

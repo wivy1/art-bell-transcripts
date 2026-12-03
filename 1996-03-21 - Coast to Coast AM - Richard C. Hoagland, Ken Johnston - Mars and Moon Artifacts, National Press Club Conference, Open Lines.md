@@ -24,11 +24,8 @@ Good morning.
 [00:04:09] Art Bell:  
 Hi.
 
-[00:04:10] Unknown Speaker 1:  
-From
-
 [00:04:10] Richard C. Hoagland:  
-High atop Capitol Hill, the view out my window here is absolutely stunning.
+From high atop Capitol Hill, the view out my window here is absolutely stunning.
 
 [00:04:15] Art Bell:  
 Is it?
@@ -961,10 +958,7 @@ Forward. I was going to say before we broke, a lot of us had the Apollo operatio
 Hoping that others
 
 [01:15:00] Ken Johnston:  
-Will come
-
-[01:15:00] Unknown Speaker 11:  
-Forward
+Will come forward
 
 [01:15:01] Richard C. Hoagland:  
 And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.

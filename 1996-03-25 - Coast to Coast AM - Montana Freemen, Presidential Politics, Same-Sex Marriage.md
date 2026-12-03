@@ -1425,10 +1425,7 @@ Oh, because you guys can vote them out, or what?
 No.
 
 [01:42:00] Caller 17 (Anson):  
-Would you want
-
-[01:42:00] Unknown Speaker 17:  
-To?
+Would you want to?
 
 [01:42:00] Caller 18 (Alice):  
 I guess because we're just a small town. Oh, small towns don't have gay people. I don't know why. There might be in St. Louis, which ain't too far from us, you know.

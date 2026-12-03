@@ -2547,37 +2547,37 @@ It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and
 [02:26:01] Art Bell:  
 The real Art Bell. Gee whiz! In the Grassy Knoll chat room, there's an impostor Art Bell, and somebody sent me a fax, and I logged in. Sure enough, it's an impostor. There's only one way you can know for sure. It'll be Art with a space and then Bell. That's me. The other guy is putting you people on imposters. People with little minds. West of the Rockies, you're on the air.
 
-[02:26:30] Caller 43:  
+[02:26:30] Caller 43 (Dave):  
 Yeah. Good morning, Art. This is Dave, Jim, and Washington.
 
 [02:26:34] Art Bell:  
 How you doing?
 
-[02:26:34] Caller 43:  
+[02:26:34] Caller 43 (Dave):  
 Not too bad. I just wanted to make two comments. One was on the smoking for the lady that just was talking about that. I found a real interesting way to do that, and that is quitting smoking. Half of it is psychological. You know, you might you get over the withdrawals from the nicotine after like you know three days or so. What I found was is that if I leave the cigarettes in the house, and I actually I would I smoke one, but I would only inhale it. I wouldn't inhale it. I would put it into my mouth, take a deep breath through my nose, and just blow it out of my mouth. And I found that by keeping it around the house and doing that when I really had to have one, it it took all the withdrawals away from me. To where after three weeks I was able to quit.
 
 [02:27:26] Art Bell:  
 Well, I I wish I wish I wish I wish I could do it.
 
-[02:27:30] Caller 43:  
+[02:27:30] Caller 43 (Dave):  
 It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. the The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
 
 [02:28:05] Art Bell:  
 Ah, yeah, it smells great. Yeah,
 
-[02:28:08] Caller 43:  
+[02:28:08] Caller 43 (Dave):  
 The other thing is the the chupacabra. I was wondering about this. You know, you know the movie Aliens, right?
 
 [02:28:15] Art Bell:  
 Yes.
 
-[02:28:15] Caller 43:  
+[02:28:15] Caller 43 (Dave):  
 Virginia Weaver. Okay. Now, what if these things they're like walking syringes? Okay. Basically, if they got a mouth, they've also got to have a digestive system. So they must be having like some kind of a bladder to hold all this blood they're sucking up,
 
 [02:28:30] Art Bell:  
 Yeah.
 
-[02:28:31] Caller 43:  
+[02:28:31] Caller 43 (Dave):  
 Okay, what if they're like bees, almost, and they're taking it back to the to the queen, whatever it is. Okay, and if somebody wanted to find where, you know, and be able to trap one of these, maybe if they got together with somebody that was, you know, dealt with like insects, where they're dealt with a queen and they they kind of plot out where these things are and where they're going. Maybe they can find a general area where they're taking all this blood back to something.
 
 [02:29:04] Art Bell:  
