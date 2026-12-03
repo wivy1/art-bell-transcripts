@@ -2026,11 +2026,8 @@ Not light years, but you are very remote. All you humans are.
 [01:53:15] Art Bell:  
 Right, thank you. I, I detect that if you were to continue with that, your voice would suddenly fail and your throat would constrict, and we'd have a medical emergency. West of the Rockies, you're on the air.
 
-[01:53:28] Unknown Speaker 9:  
-Oh, oh,
-
-[01:53:30] Caller 18 (John):  
-Hello. Hello. Hi, Art. Hello.
+[01:53:28] Caller 18 (John):  
+Oh, oh, Hello. Hello. Hi, Art. Hello.
 
 [01:53:33] Unknown Speaker 10:  
 Sorry to bother you.
@@ -2146,13 +2143,7 @@ Yeah.
 Back then. Mm-hmm. Well, that's suppose a reasonable answer. Is is it is it a burden or to be immortal or is it a blessing?
 
 [01:56:33] Caller 18 (John):  
-It's a long time. Yeah, I
-
-[01:56:36] Art Bell:  
-Know
-
-[01:56:36] Caller 18 (John):  
-That. It it it it is a blessing because I can I can do God's work. I can I can spread the word. But.
+It's a long time. Yeah, I know that. It it it it is a blessing because I can I can do God's work. I can I can spread the word. But.
 
 [01:56:49] Art Bell:  
 Well, what about this last guy with the voice? It sounded like was about to seize up. Who said that he was a devil?
@@ -2262,7 +2253,7 @@ All right. Well, listen, I got to run. Okay. All right. I'll call you back anoth
 [01:59:53] Art Bell:  
 All right. Thank you very much. Take care. On my Alien slash Immortal line, you're on the air.
 
-[01:59:59] Unknown Speaker 11:  
+[01:59:59] Caller (unidentified):  
 Hey, Art.
 
 [02:00:00] Art Bell:  
@@ -2355,7 +2346,7 @@ And also alien too, because it's it's
 [02:05:51] Art Bell:  
 Almost impossible. You already blew it, sir. You're gone. You've blown it because if you are an admitted immortal congenital liar, then anything else you have to say is not worth listening to. And I might add that that applies to a number of mortals, which we'll go unnamed at this moment as well. Wildcard line, you're on the air.
 
-[02:06:18] Unknown Speaker 12:  
+[02:06:18] Caller (unidentified):  
 Hi. Hello. Hi, Art. I'm not on your alien line,
 
 [02:06:24] Art Bell:  
@@ -2871,13 +2862,10 @@ My earliest memory is just as being a child, as growing up, and I was raised in 
 Yes, I can.
 
 [02:23:26] Art Bell:  
-I mean, you do have all the time in the
-
-[02:23:27] Art Bell:  
-World. I
+I mean, you do have all the time in the world.
 
 [02:23:28] Caller 27 (Gabriella):  
-Have plenty of money, actually. I'll tell you all about that, also.
+I have plenty of money, actually. I'll tell you all about that, also.
 
 [02:23:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
@@ -3410,7 +3398,7 @@ Doing the best we can.
 [02:40:44] Art Bell:  
 Yeah, sounds like it. Well, look, I appreciate. I guess I appreciate your call. It's a hell of a way to end up the start the weekend. Thank you very much. So. We're nothing but a bunch of atmospheric replenishers, ultimately. A wild card line. You're on the air.
 
-[02:41:10] Unknown Speaker 27:  
+[02:41:10] Caller (unidentified):  
 Art, I just need your fax number.
 
 [02:41:13] Art Bell:  
@@ -3428,11 +3416,8 @@ It's only two, so.
 [02:41:23] Art Bell:  
 All right. Area code seven zero two. Seven two seven. Eight four nine nine.
 
-[02:41:32] Unknown Speaker 27:  
-Thank
-
-[02:41:33] Art Bell:  
-You.
+[02:41:32] Caller (unidentified):  
+Thank you.
 
 [02:41:33] Unknown Speaker 27:  
 Have a good
@@ -3441,10 +3426,7 @@ Have a good
 Weekend. Yep. You too. And my internet address
 
 [02:41:39] Art Bell:  
-Is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the
-
-[02:42:02] Unknown Speaker 29:  
-Air.
+Is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the air.
 
 [02:42:03] Caller 30:  
 Hi, is this the immortal line?

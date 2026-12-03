@@ -1365,16 +1365,7 @@ And who was it that laid Vince Foster out with no blood?
 You know it's almost tiresome, sir, and nobody wants to see another presidency falter and fail. You know as Nixon did. Nobody nobody wants that for America. Nobody in the right mind could want that.
 
 [01:54:39] Caller 14:  
-And I
-
-[01:54:39] Art Bell:  
-Know
-
-[01:54:39] Unknown Speaker 7:  
-This
-
-[01:54:40] Caller 14:  
-Is Clay. The
+And I know this is Clay. The
 
 [01:54:41] Art Bell:  
 I know this is going to be seen as Art Bell or Chris Ruddy or both, you know, going after Clinton with an agenda. But damn it, that is not what this is about.
@@ -1391,11 +1382,8 @@ You're doing a good job, Art.
 [01:55:51] Art Bell:  
 Thanks for the call. In other words, thank you. You've got forensic experts, world class, stating unequivocally that this is a forgery. The note was a forgery. Now your mind does not have to do a lot of work to see where where it would lead from there, and it's not a good place. I said it a minute ago. Nobody in their right mind wants to see another presidency fail, and I'm not even saying that would occur. But you could imagine it would be close or there. It's a horrible trauma. I lived through Watergate. I remember it. I was politically aware during Watergate. It was awful. Was actually, it was the breaking of the virginity of the American people. Our innocence was lost. A piece at a terrible, wrenching piece at a time, as that whole thing began to unravel. It was the beginning of the end of the way America was. Nobody wants to see that happen again. But the alternative is absolutely horrendous. The alternative is an America where it may be possible for the government to manipulate the media, where it may be possible for the government to commit crimes, or persons within the government to actually commit crimes, and with their power and influence, get away with it. Double oh seven time. So Americans really have to make a decision themselves. And this is this is one of those times, folks. East of the Rockies, you're on the air. Hello. Hello. Goodbye. Wildcard line, you are on the air. Good morning.
 
-[01:57:58] Unknown Speaker 8:  
-Ah,
-
-[01:57:59] Caller 15 (Charlie):  
-Charlie, liberal in California.
+[01:57:58] Caller 15 (Charlie):  
+Ah, Charlie, liberal in California.
 
 [01:58:01] Art Bell:  
 Did you listen to that, Charlie?
@@ -1947,10 +1935,7 @@ In Spokane.
 Spokane, okay. Get close to your phone and yell at us.
 
 [02:30:10] Caller 23 (Elwood):  
-Okay, is that
-
-[02:30:12] Caller 23 (Elwood):  
-Better?
+Okay, is that better?
 
 [02:30:12] Art Bell:  
 Ah, yes, sir.
@@ -2061,10 +2046,7 @@ That's true.
 It's hard to force anybody into saying if I were to vote today, but it's fun. All right, sir. Thank you very much for the call. I really appreciate it. I'm going to try and end the show on a lighter note. I promised the audience I would replay this for the late audience, the KATU famous-I mean, famous-just one of the most remarkable television events in all of TV history. And I got their permission yesterday. I called there, went through the hierarchy of Channel Two in Portland, and they were very nice to me. ABC affiliate, I might add, up there. But first, I want to read you and show you how good a sense of humor my sponsor has. Now, you watch them tomorrow night; they'll be off all of a sudden. Dexter has a good sense of humor, though. You remember we were talking last night about the mouse? Actually, that is a true story. You know, the human ear on the back of the mouse. First, I got this Art. Regarding the ear on the mouse story, I concur. Your first reaction to the story is this: is an abomination. To me, the abomination lies in the idea that I don't feel that these little lives are ours to appropriate, and that these kinds of experiments represent a terrible form of cross-species enslavement. To make things worse, in this case, it is a matter of convenience and not necessity. For if we can grow ears and perhaps livers, etc., on other animals, then surely this procedure could be perfected for people. So that was one reaction to it. This was another. Absolutely fresh. We all know the secret to making money is Tommy. Well, Art Bell and Dexter Yard have teamed up to form an exciting new venture: Absolutely Fresh Fingers. We are a finger farm in Western Nevada. All we grow are fingers. With Dexter's vast experience in farming and shipping fresh products and Art's vast stable of rabbits, you can now have fresh fingers delivered next day by FedEx to the surgeon of your choice. No other finger can compare with the freshness, selection, price, or dexterity of ours. They're grown on the backs of rabbits, which are fed 100% organic grains and veggies, the rabbits with finger or fingers attached will arrive in a large rectangular box. All your surgeon has to do is clip off the finger and sew it onto your hand, and you're on your way home to a finger-looking good dinner of roast rabbit. Or you can keep the rabbit as a pet for yourself and/or your kids. Our absolutely fresh fingers are not only good for amputees; they also make excellent gifts for birthdays, Christmas, anniversaries, etc. Imagine, imagine the look on your mother's face when she opens the box and out hops a rabbit with a big thumbs up on its back. She'll know you really care. They're also great for sporting events. There's nothing like an absolutely fresh, fresh, one finger to show support for your favorite team. And if you're mad at your boss or your spouse, you can send them one of our extra large, middle. Well, you get the idea. So many uses, and Dexter will even include a card with a handwritten message for you. You don't find that anymore. All this for one hundred and thirty-nine dollars and ninety-five cents. That's right, one thirty-nine ninety-five. No other finger farm can make this kind of deal. That's because we cut off the middleman. In fact, if you ever find a better deal on fresh fingers, let us know and we'll advertise their product instead. But we know you won't, so call one eight hundred fingers today, and your absolutely fresh fingers will be there tomorrow. That's one eight hundred fingers. You'll be glad you did. I guarantee it. And that, ladies and gentlemen, shows that I have people out there who listen to every single word that I utter. It scares me now. Earlier in the show, we did something in the first hour. The later audience might not have been able to hear. It's almost mythology, but it is true. It is a whale of a tale. A whale showed up on a beach in Oregon. I interviewed earlier the man in the first hour of the show that we'll repeat. The man whose car got crushed by this incredible piece of whale flubber that came down at probably terminal velocity after the explosion and crushed his car. Now, to set it up, for whatever reason, the people in Oregon up there, the highway department, decided that a whale is in many respects like a road in the sense that it is big. So they turned the job of the disposition of this smelly whale over to the Oregon Highway Department. I don't know how they came up with the idea of blowing up the whale, as opposed to doing whatever else, but they did. My wife and I were talking, and I thought, you know, the guys probably got went to a bar somewhere and kicked it around. What are we going to do with this big thing? Well, anyway, the coverage of this story was done by KATU TV, Channel Two in Portland, ABC. They are going to-I'm promoting cross-promoting for them. They're going to broadcast the video from the audio that you're about to hear. They're called the Whale of a Deal. Wednesday, November first, in their new newscasts at five, six thirty p.m., and eleven p.m.With the series airing Thursday and Friday, November two and three, at five, six thirty, and eleven. Thank you, KATU. Here is the story that ran, albeit twenty five years ago, ladies and gentlemen, twenty five years ago, in Portland, Oregon. Thank you, Channel Two, for permission to rebroadcast this. So those of you that are about to hear this will know it is not a myth. It is the truth. Here is that report.
 
 [02:44:45] KATU reporter:  
-It had to be said. The Oregon State Highway Division not only had a whale of a problem on its hands. It had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the
-
-[02:44:59] KATU reporter:  
-Beach near Florence, it had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered. It couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. [passage omitted] The hope was that the long dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
+It had to be said. The Oregon State Highway Division not only had a whale of a problem on its hands. It had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the beach near Florence, it had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered. It couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. [passage omitted] The hope was that the long dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
 
 [02:45:43] George Thornton:  
 Well, I'm confident that it'll work. The only thing is, we're not sure just exactly how much explosives it'll take to disintegrate this thing, so the scavengers, seagulls, and crabs and whatnot can clean it up.

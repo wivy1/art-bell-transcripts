@@ -511,10 +511,10 @@ No.
 No.
 
 [00:50:10] Art Bell:  
-They just can't. I
+They just can't.
 
 [00:50:11] Caller 10 (Kate):  
-Know.
+I know.
 
 [00:50:12] Art Bell:  
 No. No. No matter how it might come out in court later, I would say these guys ought to walk out of there now. Oh, I think so

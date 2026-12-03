@@ -192,11 +192,8 @@ Yes, I would shoot them.
 [00:33:02] Art Bell:  
 Got it. All right, thank you very much for the call, and take care. It's going to be, I think, instructive for many of us to listen to what people say this morning. Don't take everything you hear as gospel. You know, people hear a lot of things. It doesn't make them so. Certain statistics regarding, for example, the amount of oil in Iraq may or may not be true. I don't know about supplying every man, woman, and child for 300 years. I'm not sure all the known reserves are going to do that. West of the Rockies, you're on the air. Hello.
 
-[00:33:35] Unknown Speaker 3:  
-Hi there.
-
-[00:33:36] Caller 4 (Sean):  
-It's Sean in Vancouver,
+[00:33:35] Caller 4 (Sean):  
+Hi there. It's Sean in Vancouver,
 
 [00:33:37] Caller 4 (Sean):  
 Canada.
@@ -792,11 +789,8 @@ Them.
 [00:59:01] Caller 9:  
 Where they're talking about shutting down a grid.
 
-[00:59:03] Unknown Speaker 18:  
-I
-
 [00:59:03] Art Bell:  
-Know.
+I know.
 
 [00:59:04] Caller 9:  
 For the sole purpose of raising the price.
@@ -1896,10 +1890,10 @@ Four dollars a gallon.
 And things begin to go south for you.
 
 [01:59:02] Caller 21 (Nick):  
-Yes,
+Yes, sir.
 
-[01:59:02] Art Bell:  
-Sir. If you had to, would you steal or kill to feed your family?
+[01:59:03] Art Bell:  
+If you had to, would you steal or kill to feed your family?
 
 [01:59:08] Caller 21 (Nick):  
 I don't believe in stealing or killing.
@@ -2571,11 +2565,8 @@ I'm sure.
 [02:26:31] Caller 26 (Ron):  
 Okay, and it would just it'll bring things to a halt, I would think, pretty quick when we get into well above three dollars a gallon, and it's two two twenty around here now.
 
-[02:26:45] Unknown Speaker 54:  
-I
-
-[02:26:46] Art Bell:  
-Know.
+[02:26:45] Art Bell:  
+I know.
 
 [02:26:46] Caller 26 (Ron):  
 Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, " Okay, I got to believe that if this same scenario was going on, and if it was the nineteen fifties today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
@@ -3031,7 +3022,7 @@ Yeah, and I think that these draconian beasts that have been conjuring up our an
 [02:49:08] Art Bell:  
 Well, that's a pretty interesting comment to to contemplate. How many of the rest of you think that if we diverted some of that black money, you know, the money that goes for the very secret projects, that my God, there'd be a panacea of energy if we just took the money that went into those black projects and all those neat airplanes that we have and develop at Area 51 and elsewhere. Why the world would be a better place with energy to spare? I don't think so, but I do think a project, a Manhattan-like project, to begin to mitigate what's coming is in order. And I'm wondering day by day by day, when is it going to be announced? When is somebody going to show us the kind of leadership we know we need? Because this is coming. International Line, you're on the air. Hello.
 
-[02:50:01] Unknown Speaker 69:  
+[02:50:01] Caller 35 (Mackenzie):  
 Hello.
 
 [02:50:01] Art Bell:  

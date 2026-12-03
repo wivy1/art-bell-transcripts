@@ -1285,13 +1285,7 @@ Going to tell- I'm going to tell you one reason why I know why, because I do pro
 And I don't really understand that because I've seen nothing in the Bible as I read it that says that God created intelligent human creatures only once, only once on this planet. But it says nothing about other planets.
 
 [01:15:43] Art Bell:  
-That's, that's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I
-
-[01:15:53] Bob Shell:  
-Know
-
-[01:15:53] Art Bell:  
-It because I've had the calls. I've
+That's, that's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls. I've
 
 [01:15:55] Bob Shell:  
 Talked to some of

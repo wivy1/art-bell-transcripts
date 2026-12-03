@@ -722,10 +722,10 @@ It worked like in Mexico and the islands.
 Okay, ma'am. Ma'am. All right, all right. We'll see what we can do. HAARP has not been activated yet, to the best of my knowledge. So I doubt it's responsible. However, the French have been detonating nuclear weapons not far from Tahiti in South Pacific.
 
 [01:14:24] Frank Joseph:  
-It's abominable, just an absolute obscenity. Can you imagine going to these? Well, the United States has done just as bad things. Actually, there's an island called the Island of the Gods. That's what the Hawaiians call it. It's a beautiful island off the coast of the main island, and the United States Air Force has been carrying regular bombing missions on that training missions on that island for the past ten or fifteen years. You know, and I think that I don't know. I can't see bombing something called the Island of the Gods in this paradise setting is something that's very good, and especially you mentioned earlier the Ring of Fire. I mean, here we're setting off. The French are setting off these major nuclear devices. I
+It's abominable, just an absolute obscenity. Can you imagine going to these? Well, the United States has done just as bad things. Actually, there's an island called the Island of the Gods. That's what the Hawaiians call it. It's a beautiful island off the coast of the main island, and the United States Air Force has been carrying regular bombing missions on that training missions on that island for the past ten or fifteen years. You know, and I think that I don't know. I can't see bombing something called the Island of the Gods in this paradise setting is something that's very good, and especially you mentioned earlier the Ring of Fire. I mean, here we're setting off. The French are setting off these major nuclear devices.
 
 [01:15:05] Art Bell:  
-Know.
+I know.
 
 [01:15:05] Frank Joseph:  
 I think it's incredible. We're playing with geologic forces of which we know very little, virtually nothing, and for us to assume that there's going to be no impact. And like the lady mentioned, now we had this major earthquake in Mexico. Now I'm not saying there's a connection, but maybe there is. And I don't think that it's wise. I mean, why we've had the atom bomb for 50 years, more than that now.

@@ -1342,10 +1342,7 @@ Yeah, I know, right? So, and this is one of the. Aside from a couple of the voic
 Right?
 
 [01:46:33] Brendan Cook:  
-And you're going to hear my wife say, " Did you just pull down the blanket?" And Barbara says, " No." And then you're going to hear this little child say, " I did." And
-
-[01:46:48] Brendan Cook:  
-Then yeah, my wife says, " Did you just feel like a tug?" And Barbara says, " No."
+And you're going to hear my wife say, " Did you just pull down the blanket?" And Barbara says, " No." And then you're going to hear this little child say, " I did." And then yeah, my wife says, " Did you just feel like a tug?" And Barbara says, " No."
 
 [01:46:54] Art Bell:  
 All right, no children anywhere around, right?
@@ -1777,10 +1774,10 @@ Ooh, that's awfully clear. very, very clear. There was blood.
 And again, it's clear it's a kid.
 
 [02:09:21] Brendan Cook:  
-I mean, it's. I
+I mean, it's...
 
 [02:09:22] Art Bell:  
-Know.
+I know.
 
 [02:09:23] Brendan Cook:  
 That's a child. Is

@@ -1780,11 +1780,8 @@ Well, I think what you're seeing is you're tensing and you're moving, and the sc
 [02:26:10] Caller 10:  
 Okay. Well, I just I didn't know if that would be a possibility, and the other was. this whole like Armageddon idea. Have you ever read Daniel Quinn, Ishmael?
 
-[02:26:22] Unknown Speaker 13:  
-I
-
-[02:26:23] Art Bell:  
-Know.
+[02:26:22] Art Bell:  
+I know.
 
 [02:26:23] Caller 10:  
 Well, it it talks about how there is a law to life, like there's a law to everything else, like aerodynamics. There's a law to everything. Yes. We've denied this law of life, and humans have made enemies with the earth.
@@ -2221,11 +2218,8 @@ Okay, very good. East of the Rockies, you're on the air with Major Ed Dames.
 [02:48:58] Caller 19 (Jolene):  
 Hi. Hi. This is Jolene from Waterloo, Nebraska.
 
-[02:49:02] Unknown Speaker 21:  
-All
-
 [02:49:02] Art Bell:  
-Right.
+All Right.
 
 [02:49:04] Caller 19 (Jolene):  
 I have a question. You know about MRSA?
@@ -2522,13 +2516,7 @@ About
 The how about the gray? I think the greys would do well if they marketed the gray diet. That would be the best diet plan I can think of. Okay,
 
 [03:09:26] Caller 25:  
-Thank you,
-
-[03:09:26] Unknown Speaker 2:  
-Art. Thank
-
-[03:09:27] Caller 25:  
-You, Ed.
+Thank you, Art. Thank you, Ed.
 
 [03:09:27] Art Bell:  
 All right, thank you.

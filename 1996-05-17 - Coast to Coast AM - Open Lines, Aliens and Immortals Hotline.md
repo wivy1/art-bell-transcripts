@@ -145,10 +145,7 @@ It.
 Well, the snakes that live within us are doing it. you might say. Well, as Gordon Michael Scallion says, as we treat each other, I
 
 [00:24:50] Art Bell:  
-Think we thank
-
-[00:24:51] Unknown Speaker 10:  
-You.
+Think we thank you.
 
 [00:24:51] Caller 1:  
 Each other, so the Earth treats us. Yes, so God judges us.
@@ -469,10 +466,10 @@ We're just wondering.
 All right. The answer is I'm not sure.
 
 [00:38:38] Caller 7:  
-Thank
+Thank you.
 
 [00:38:38] Art Bell:  
-You. Yes, you're welcome. Goodbye. You see, now you can tell what kind of night it's going to be. Big feets. Big feet. No, I don't know. East of the Rockies. You're on the air. Hello.
+Yes, you're welcome. Goodbye. You see, now you can tell what kind of night it's going to be. Big feets. Big feet. No, I don't know. East of the Rockies. You're on the air. Hello.
 
 [00:38:55] Caller 8:  
 Hello.
@@ -609,11 +606,8 @@ Of a long time, huh?
 [00:43:16] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello.
 
-[00:43:20] Unknown Speaker 19:  
-Hello.
-
-[00:43:21] Caller 10:  
-Is this the Art Bell show?
+[00:43:20] Caller 10:  
+Hello. Is this the Art Bell show?
 
 [00:43:22] Art Bell:  
 I hope it is.
@@ -958,13 +952,7 @@ Chupacabra. You got it. Okay, great, thank you. I'm sure that you've noticed sim
 Have indeed.
 
 [00:54:38] Caller 13:  
-Could it be possible that this is something that has a long gestation period in an egg form and comes out every so often. Yes, and then disappears again. It
-
-[00:54:51] Unknown Speaker 22:  
-Could
-
-[00:54:52] Caller 13:  
-Be, and maybe there's been a few that stick around that that you know that reproduce eggs. They're not being many of them, so they're seen very rarely. But then all of a sudden there's a there's a huge population of them for a while, then they disappear again.
+Could it be possible that this is something that has a long gestation period in an egg form and comes out every so often. Yes, and then disappears again. It could be, and maybe there's been a few that stick around that that you know that reproduce eggs. They're not being many of them, so they're seen very rarely. But then all of a sudden there's a there's a huge population of them for a while, then they disappear again.
 
 [00:55:09] Art Bell:  
 Well, that could be, or it could be that they're presently breeding like rabbits, and the human race is going to have to deal with a monster.
@@ -1242,7 +1230,7 @@ Well, you know, it's common knowledge that the Yeti's a finicky eater.
 [01:06:42] Art Bell:  
 I'll tell you what; it'd be cool though to see a goat sucker Yeti fight. Now turn your radio off, sir. Oh, I'm sorry, I'm too far away from the radio. Okay, well then, thank you for the call and have a good morning. People have got to have their radios close enough to get them off. Wouldn't you like to see a a Yeti goat sucker fight? That'd be something to see. I once saw a habu mongoose in on Okinawa. Frankly, that was kind of brutal, and I didn't like it. But a Yeti Bigfoot fight? A Yeti Bigfoot fight. Yeti versus the goat sucker. That's a hard one to call.Wildcard line, you're on the air. Hello. Hello there. Hi. Hi.
 
-[01:07:34] Unknown Speaker 1:  
+[01:07:34] Caller 18:  
 Who's this?
 
 [01:07:38] Art Bell:  
@@ -1500,11 +1488,8 @@ Yes,
 [01:19:30] Caller 21:  
 He said. See, we haven't been getting this news in Portland.
 
-[01:19:33] Unknown Speaker 27:  
-They
-
-[01:19:35] Caller 21:  
-Don't talk about it on the TV stations. They play it down really low. My girlfriend in Kentucky said, " Oh yeah, they're telling us Mount Rainier is going to go."
+[01:19:33] Caller 21:  
+They don't talk about it on the TV stations. They play it down really low. My girlfriend in Kentucky said, " Oh yeah, they're telling us Mount Rainier is going to go."
 
 [01:19:42] Art Bell:  
 Yeah.
@@ -1588,10 +1573,10 @@ What is that?
 That is, do you think that Canadians have the same kind of national identity as Americans do?
 
 [01:23:37] Caller 22:  
-That is a very hard question. I
+That is a very hard question.
 
-[01:23:40] Art Bell:  
-Know.
+[01:23:39] Art Bell:  
+I know.
 
 [01:23:41] Caller 22:  
 No, I don't. Right now, there is so much difference, like with Quebec.
@@ -2772,13 +2757,7 @@ That?
 The circle of death around Clinton, right? Look, you're not an alien. You're just a political animal. Now, I don't allow people to sneak in on my alien line with political stuff. That's for the other lines.
 
 [02:31:59] Art Bell:  
-East of
-
-[02:31:59] Unknown Speaker 47:  
-The
-
-[02:31:59] Art Bell:  
-Rockies, you're on the air. Hello.
+East of the Rockies, you're on the air. Hello.
 
 [02:32:01] Caller 38 (Gary):  
 Hello, Art. This Gary in St. Joseph, Missouri.

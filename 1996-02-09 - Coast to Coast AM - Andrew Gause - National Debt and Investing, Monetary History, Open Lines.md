@@ -1095,11 +1095,8 @@ Right.
 [01:15:25] Andrew Gause:  
 In nineteen eighty-five, you're looking at two hundred and forty yen to the dollar, and you know they meet in the Plaza Hotel in New York City, the G7, and they decide amongst themselves that they're going to allow the yen to fall to a hundred and seven. Wouldn't you have loved to been a fly on that wall, Art?
 
-[01:15:42] Unknown Speaker 8:  
-Could
-
-[01:15:43] Andrew Gause:  
-You imagine the inside information that left that room, and certainly fortunes were made. As and that's really my problem with this whole system. If we would give this power back to Congress, they were going to change the value of the dollar. They would have to do it on the floor of Congress. They couldn't do it behind closed doors. What the system that they have now, Art, enables them to point to the Federal Reserve Bank and say it's all their fault. We don't have anything to do with it, and we need to make them act responsible because that's what we intend them to be.
+[01:15:42] Andrew Gause:  
+Could you imagine the inside information that left that room, and certainly fortunes were made. As and that's really my problem with this whole system. If we would give this power back to Congress, they were going to change the value of the dollar. They would have to do it on the floor of Congress. They couldn't do it behind closed doors. What the system that they have now, Art, enables them to point to the Federal Reserve Bank and say it's all their fault. We don't have anything to do with it, and we need to make them act responsible because that's what we intend them to be.
 
 [01:16:12] Art Bell:  
 All right, back to the phones. First time caller line on the air with Andrew Gause.

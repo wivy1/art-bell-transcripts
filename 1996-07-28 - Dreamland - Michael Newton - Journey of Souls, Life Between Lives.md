@@ -587,10 +587,7 @@ I'm in Southern California.
 Okay.
 
 [00:55:29] Caller 1:  
-My
-
-[00:55:29] Caller 1:  
-Question is in several parts, and it's all regarding suicide.
+My question is in several parts, and it's all regarding suicide.
 
 [00:55:34] Michael Newton:  
 Yes.
@@ -626,10 +623,7 @@ Right.
 You are not condemned, I find, when returning to the spirit world for ending a life that has no further purpose, and by that I mean one in which you cannot function because you are so seriously ill, you you can't leave your bed or you can't leave your chair in the living room. Add to that terrible, unnecessary pain, of which the illness is so severe that there is no cure. All we can do is keep you drugged up. Yep. You know, you have a whole different set of circumstances than the young man who is tired of the world and doesn't want to assume responsibility and is in perfect health who ends his life, there's a big difference, and the difference is very clear upon entering the spirit world. I mean, it's not looked upon as the same thing at all.
 
 [00:58:45] Art Bell:  
-All
-
-[00:58:46] Art Bell:  
-Right.
+All right.
 
 [00:58:46] Michael Newton:  
 So there is justice upstairs, and and this is one area in which I see it very definitely.
@@ -941,10 +935,7 @@ Okay.
 I had one question with the the the fact that you might be able to see certain people throughout various lives. I was just curious how you how you deal with perception, how you perceive these people, how you actually visually perceive them.
 
 [01:16:40] Michael Newton:  
-In other words, are you asking me, Ron, if, for example, you meet somebody for the first time, are you wondering if there is some clue that you may have known them before in other lives, or they may be your a
-
-[01:16:51] Michael Newton:  
-Spiritual soulmate?
+In other words, are you asking me, Ron, if, for example, you meet somebody for the first time, are you wondering if there is some clue that you may have known them before in other lives, or they may be your a spiritual soulmate?
 
 [01:16:53] Caller 7:  
 Well, no, I'm. I'm saying, how do you perceive them in this other in your spiritual realm?
@@ -956,10 +947,7 @@ Well,
 As you're in your, I call the subspace. Okay, all
 
 [01:17:03] Michael Newton:  
-Right, let's talk about that for a
-
-[01:17:05] Michael Newton:  
-Minute, Ron. People who are in a soul state are able to assume any shape, form they wish. it's incredible. I describe this in the book as to why people assume certain bodies that they particularly like in certain lives, and if they meet someone from an existence that's just ended, they will assume the appearance of that person. So they're all recognizable, Ron. But even if they didn't, the mental telepathy that exists up there is instantaneous. You can look at a light form and you know immediately who that is. You don't need them to be in a physical form to tell that. But there's a lot of joyfulness in the spirit world. There's a lot of humor, and people often assume, you know, physical features that they had in their previous lives in order to entertain each other. So it's a fun thing to talk to people about Ron, but you you have no fears of missing someone that you've known before when you're in a spiritual state.
+Right, let's talk about that for a minute, Ron. People who are in a soul state are able to assume any shape, form they wish. it's incredible. I describe this in the book as to why people assume certain bodies that they particularly like in certain lives, and if they meet someone from an existence that's just ended, they will assume the appearance of that person. So they're all recognizable, Ron. But even if they didn't, the mental telepathy that exists up there is instantaneous. You can look at a light form and you know immediately who that is. You don't need them to be in a physical form to tell that. But there's a lot of joyfulness in the spirit world. There's a lot of humor, and people often assume, you know, physical features that they had in their previous lives in order to entertain each other. So it's a fun thing to talk to people about Ron, but you you have no fears of missing someone that you've known before when you're in a spiritual state.
 
 [01:18:05] Art Bell:  
 I am pleased to hear that in the spirit world there is humor. If if there isn't, I'm in big trouble. I'll tell you that right now. Where do you go from here? You've written Journey of Souls. It's available now. One eight hundred the Moon is the number to get it. Are you going to write another book? Are you

@@ -290,13 +290,10 @@ I'm, the closest. Her, her, her parents, but as well as her, her husband.
 Well, her parents want to keep her alive, sir.
 
 [00:33:18] Caller 6:  
-Exactly, I
-
-[00:33:19] Unknown Speaker 2:  
-Know
+Exactly, I know that.
 
 [00:33:20] Art Bell:  
-That. Oh, you missed that. Oh, yes. Well, then get it now. Her parents want her kept alive. I guess your argument would have been, well, the husband is is closer legally. West of the Rockies, you're on the air. Hi.
+Oh, you missed that. Oh, yes. Well, then get it now. Her parents want her kept alive. I guess your argument would have been, well, the husband is is closer legally. West of the Rockies, you're on the air. Hi.
 
 [00:33:34] Caller 7 (Paul):  
 Are you talking to me, Paul?
@@ -446,10 +443,10 @@ There's no screener, buddy. You're on the air. I'm on the air. Yes. Yes.
 Okay. Ah, how are you?
 
 [00:37:13] Art Bell:  
-Quite well. Thank
+Quite well. Thank you.
 
 [00:37:13] Caller 9 (Joe):  
-You. Good. I first time I've spoken to you. Just very quickly, I love your program.
+Good. I first time I've spoken to you. Just very quickly, I love your program.
 
 [00:37:19] Art Bell:  
 Thank you.
@@ -1769,10 +1766,7 @@ I hear you. If Denver, if Denver suddenly vaporized,
 Totally. And so the next morning, Tehran's gone, and somebody says, " George, I'm sorry, there was no radiation."
 
 [01:59:09] Art Bell:  
-Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that
-
-[01:59:15] Art Bell:  
-George Bush would be blamed, and it would not matter if it was a rock from space.
+Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
 [01:59:19] Unknown Speaker 32:  
 Yep,

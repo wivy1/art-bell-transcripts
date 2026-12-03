@@ -938,13 +938,7 @@ Well, you know, they're chipping credit cards these days, and in fact, in Europe
 Really?
 
 [01:19:22] Kevin Mitnick:  
-So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're really pushing for it because
-
-[01:19:49] Unknown Speaker 19:  
-They
-
-[01:19:50] Kevin Mitnick:  
-Don't want to take the loss.
+So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're really pushing for it because they don't want to take the loss.
 
 [01:19:52] Art Bell:  
 Fascinating. All right, we should be on some sort of track here, and I want to talk a little bit social engineering. I know you do anyway. What do you mean by what? Explain your definition of social engineering.
@@ -1580,10 +1574,10 @@ You think so? I mean, I I know pulse exists because you know I've been traveling
 I know
 
 [01:58:11] Kevin Mitnick:  
-They have a touchtone phone, but when you you you but it's not DTMF. You don't hear the tone. You you then you hear the click click click click click click. I
+They have a touchtone phone, but when you you you but it's not DTMF. You don't hear the tone. You you then you hear the click click click click click click.
 
-[01:58:19] Art Bell:  
-Know
+[01:58:18] Art Bell:  
+I know.
 
 [01:58:19] Kevin Mitnick:  
 Click click click click click click. And I'm like, oh my god! You know, why don't you guys invest in a new phone?

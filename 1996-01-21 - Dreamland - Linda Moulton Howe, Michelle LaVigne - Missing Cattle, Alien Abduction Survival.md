@@ -911,10 +911,10 @@ Hi. Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one o
 All right, it's a good question, and and let's even expand it. Are you of any specific religion, Michelle?
 
 [01:00:16] Michelle LaVigne:  
-Not any longer. I was raised Catholic, and my my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions. I
+Not any longer. I was raised Catholic, and my my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.
 
 [01:00:50] Art Bell:  
-Know.
+I know.
 
 [01:00:50] Michelle LaVigne:  
 And all right.
@@ -1058,10 +1058,7 @@ Well, it it really varies from time to time. It's hard to say when you're sleepi
 Or whether the time spent there was relevant to the time spent away.
 
 [01:08:41] Michelle LaVigne:  
-That's a very good point. Often the time isn't relevant to the time spent away. Other times, when I was a child, I was I had missing time where my parents had actually called the police looking for me and a cousin of mine and a
-
-[01:08:55] Michelle LaVigne:  
-Cousin's friend who had all gone to play together. The three of us. We were playing in the backyard of this cousin's friend. It was morning. It was about ten in the morning. We were playing. We were playing, rolling around the grass and sitting there. And I remember hearing silence. And I know that sounds strange, but just it was just got so silent that it made your ears feel funny. Looking up and seeing this silvery craft coming towards us. And next thing you know, I'm looking at a dark night sky, and it had been it was past eight thirty that night, and we had been gone the whole time.
+That's a very good point. Often the time isn't relevant to the time spent away. Other times, when I was a child, I was I had missing time where my parents had actually called the police looking for me and a cousin of mine and a cousin's friend who had all gone to play together. The three of us. We were playing in the backyard of this cousin's friend. It was morning. It was about ten in the morning. We were playing. We were playing, rolling around the grass and sitting there. And I remember hearing silence. And I know that sounds strange, but just it was just got so silent that it made your ears feel funny. Looking up and seeing this silvery craft coming towards us. And next thing you know, I'm looking at a dark night sky, and it had been it was past eight thirty that night, and we had been gone the whole time.
 
 [01:09:25] Caller 4:  
 All right, caller. Okay, would you do me? would you do me a favor? Yeah. Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum me a above high C?

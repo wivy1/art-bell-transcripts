@@ -122,13 +122,7 @@ Did the chickens have the same holes?
 Yes, they did have it. They did have them in between their wings. They had the they had them in between their wings. The thing is that we can't understand that it's it could be it's very strange that this animal attacks different kinds of animals by bunch by bunch and just all at one time. They they they collapse 80 or maybe oh they collapse the 79 chickens all at one time. They attacked it. They they they sucked their blood out and they killed them. And nobody knows how that you know. Of course, to catch one chicken, it's very hard. To kill one, and it's very hard. You know, to kill five or six at the same time, it's very hard. But you know, seventy-nine chickens at one time, it's very difficult. And this is why we are still investigating where all these kinds of different people, different part of the island, are calling us and letting us know that they last night they killed their cow, they killed their horse, they killed the four rabbits the other night. Last night they had a out in Carolina. Somebody killed two rabbits. They the other night they killed they killed four chickens.
 
 [00:17:56] Linda Moulton Howe:  
-And
-
-[00:17:56] Unknown Speaker 5:  
-They
-
-[00:17:57] Linda Moulton Howe:  
-All have
+And they all have...
 
 [00:17:58] Unknown Speaker 5:  
 These puncture holes. Yes, they did. And they and they were in in in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
@@ -479,10 +473,7 @@ Moira, I think you're wrong. Why would they? How could they possibly make it pub
 Well, let me say this. Let me say this. The fossil history will burst it forth. Look at the Dead Sea Scrolls. The people that studied the Dead Sea Scrolls were hand-picked by the Office of the Inquisition of the Vatican. What they found was heresy. That the historical record was contrary to many of the fundamental teachings of the Church. So for 40 years, these people studied the data. The world was waiting. Scholars came and went, and were born and died that should have had access to those texts, and they never did because they sat on the heretical material.
 
 [00:51:25] Art Bell:  
-You're making my point. It's too hard to
-
-[00:51:26] Art Bell:  
-Release. You're making my point.
+You're making my point. It's too hard to release. You're making my point.
 
 [00:51:28] Moira Timms:  
 Yes. So it was eventually revealed, and now the Dead Sea Scrolls are in paperback so that you and I can read them. Oh,
@@ -1108,11 +1099,8 @@ On retrograde.
 [01:39:41] Art Bell:  
 Yes. Call toll free 1-800-618-8255. Good night. Good night, sir. West of the Rockies, you are on the air with Moira Timms. Hello there. Oh no, I've got the wrong line. First time caller line. You're on the air with Moira Timms. Hi. Hello. Hello. Turn your radio off, sir. Okay. There you go. Okay, you're on the air.
 
-[01:40:08] Unknown Speaker 19:  
-Yes,
-
 [01:40:08] Caller 8:  
-I had a question for Moira.
+Yes, i had a question for Moira.
 
 [01:40:10] Art Bell:  
 All right, where are you? In
@@ -1148,10 +1136,7 @@ Hello, Art.
 Good. The phone company is nice to us one more time. West of the Rockies, you're on the air with Moira Timms. Hi.
 
 [01:44:15] Caller 9:  
-Hi, Art. Hi, Moira. My question is: first, I need to know. You said you believe there's a God or a good force. Do you also believe there's an evil? Yeah, leads up to my
-
-[01:44:24] Caller 9:  
-Question.
+Hi, Art. Hi, Moira. My question is: first, I need to know. You said you believe there's a God or a good force. Do you also believe there's an evil? Yeah, leads up to my question.
 
 [01:44:25] Caller 9:  
 Mm-hmm. Yeah.
