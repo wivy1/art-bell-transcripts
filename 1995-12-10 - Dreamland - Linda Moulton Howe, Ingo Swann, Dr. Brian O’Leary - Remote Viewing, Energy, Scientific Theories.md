@@ -183,10 +183,7 @@ Know it's very sad. It's very sad to see of the loss of vision, and I think it w
 By then the peak interest had waned. There's so many things wrong with our country now, Doctor, that not having a goal, not having a vision, used to unify us as a country, and we just, you know, the biggest goal for most people now is to make it to Friday.
 
 [00:17:32] Dr. Brian O'Leary:  
-Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box. When I was on the faculty, it was interesting. Introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a
-
-[00:17:52] Dr. Brian O'Leary:  
-Remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
+Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box. When I was on the faculty, it was interesting. Introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
 
 [00:18:01] Dr. Brian O'Leary:  
 Just totally violated my paradigm at that time. Well, let's look. Where I was in the physics department of Princeton being proper mainstream materialistic physicist.
@@ -647,13 +644,13 @@ If that were the case, then we're going to have to convert from a fossil fuel ec
 [01:02:48] Art Bell:  
 All right, all right. Let's let's try to get one more in here. Wildcard line, you're on the air with Doctor O'Leary. Hi.
 
-[01:02:53] Caller 2:  
+[01:02:53] Caller 2 (Bob):  
 Hello. This is Bob in
 
 [01:02:55] Art Bell:  
 Wichita. In Wichita, yes, Bob.
 
-[01:02:56] Caller 2:  
+[01:02:56] Caller 2 (Bob):  
 When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost twenty dollars at that time. And I, I'm fairly well versed in in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. do you know?
 
 [01:03:35] Dr. Brian O'Leary:  
@@ -777,10 +774,7 @@ No, I haven't personally visited him or seen his prototypes. No, I have visited 
 Why Japan is moving ahead of us. Now I'm told that the government is very active in discouraging these free energy devices. I'm even told that people have been, been put in jail like Dennis Lee, and people have been sabotaged.
 
 [01:12:55] Dr. Brian O'Leary:  
-Yes, there has been there have been
-
-[01:12:58] Dr. Brian O'Leary:  
-Innumerable suppression tactics and techniques used against many of these people, and it's very sad. A lot of the most the brightest and best inventors have become expatriated because they found no atmosphere conducive to doing research here. For example, Bruce DePalma, the inventor of the N machine, former MIT faculty member and free energy inventor, is now in New Zealand. He had to leave the country pretty much because there really was no support for his work here.
+Yes, there has been there have been innumerable suppression tactics and techniques used against many of these people, and it's very sad. A lot of the most the brightest and best inventors have become expatriated because they found no atmosphere conducive to doing research here. For example, Bruce DePalma, the inventor of the N machine, former MIT faculty member and free energy inventor, is now in New Zealand. He had to leave the country pretty much because there really was no support for his work here.
 
 [01:13:29] Art Bell:  
 That's
@@ -795,16 +789,22 @@ Well, that's absolutely depressing. I mean, as an American, I find that depressi
 Yes, and and that's why I think a show like this is a great way to start to get the word out and say, hey, we've been asleep, and yes, there there have been media blackouts on this, and I know that, and many of the rest of us do too. But we have to network and get this this into the system.
 
 [01:14:04] Art Bell:  
-All right, west of the Rockies, you're on the air with Doctor O'Leary. Hello. Yeah, this is Fritz from Phoenix. Hi,
+All right, west of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
-[01:14:10] Caller 5:  
-Fritz. Doctor, do you recall back in September ' 89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the evidence came out. Yeah,
+[01:14:08] Caller 5 (Fritz):  
+Yeah, this is Fritz from Phoenix.
+
+[01:14:09] Art Bell:  
+Hi, Fritz.
+
+[01:14:10] Caller 5 (Fritz):  
+Doctor, do you recall back in September ' 89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the evidence came out. Yeah,
 
 [01:14:24] Dr. Brian O'Leary:  
-I read the news reports. I haven't done any detailed investigation of that
+I read the news reports. I haven't done any detailed investigation of that incident.
 
-[01:14:29] Caller 5:  
-Incident. And of course, the the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, " Yes, we did it with biolocation. So biolocation-that's the Russian word for about viewing-and they were way ahead of our time.
+[01:14:29] Caller 5 (Fritz):  
+And of course, the the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, " Yes, we did it with biolocation. So biolocation-that's the Russian word for about viewing-and they were way ahead of our time.
 
 [01:14:50] Dr. Brian O'Leary:  
 Yeah, that's that's a very good point, and I noticed that in the news clipping. And indeed, yes, the the Eastern Bloc countries have have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but but things like oh, the the power of prayer or of being able to being able to amplify mind over matter effects such as the Bob John discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,
@@ -845,13 +845,13 @@ Would be.
 [01:16:57] Art Bell:  
 Yeah, well, it'd be a fiery session. Be fun anyway. East of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
-[01:17:02] Caller 6:  
+[01:17:02] Caller 6 (Rick):  
 Yes, good evening, Art. This is Rick from Springfield, Illinois, and I have to agree with your guest. I think your show is is is very important. I've I've followed you from three states in the last six months, and I've been able to catch you wherever I've moved from.
 
 [01:17:17] Art Bell:  
 Thank you.
 
-[01:17:17] Caller 6:  
+[01:17:17] Caller 6 (Rick):  
 You've been talking about a paradigm shift, and I think that Richard C. Hoagland is working on an incredible paradigm shift. He's trying to get a privately planned mission to go to the moon, unmanned mission to the moon. Right. And if his theories are about the objects on the moon were to be, you know, in people's living rooms on pay-per-view, that would create a paradigm shift. And I was just wondering what your thoughts are on that. All right, doctor.
 
 [01:17:45] Dr. Brian O'Leary:  
@@ -1016,37 +1016,40 @@ I believe it is, and that's an excellent question because I work with chi or ki.
 [01:29:43] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor O'Leary. Where are you calling from, please?
 
-[01:29:48] Caller 10:  
-This is Dave in Illinois. Hi, Dave.
+[01:29:48] Caller 10 (Dave):  
+This is Dave in Illinois.
+
+[01:29:49] Art Bell:  
+Hi, Dave.
 
 [01:29:50] Dr. Brian O'Leary:  
 Hi, Art.
 
-[01:29:52] Caller 10:  
+[01:29:52] Caller 10 (Dave):  
 You
 
 [01:29:52] Dr. Brian O'Leary:  
 Did an interview roughly
 
-[01:29:54] Caller 10:  
+[01:29:54] Caller 10 (Dave):  
 A
 
 [01:29:54] Dr. Brian O'Leary:  
 Month ago with Wayne Green.
 
-[01:29:56] Caller 10:  
+[01:29:56] Caller 10 (Dave):  
 That's right. And
 
 [01:29:57] Dr. Brian O'Leary:  
 He seems to publicize
 
-[01:29:58] Caller 10:  
+[01:29:58] Caller 10 (Dave):  
 A
 
 [01:29:58] Dr. Brian O'Leary:  
 Lot of these things. I was wondering
 
-[01:29:59] Caller 10:  
+[01:29:59] Caller 10 (Dave):  
 If if there was any connection between your guest tonight and Wayne.
 
 [01:30:03] Art Bell:  
@@ -1130,13 +1133,13 @@ Well, I again I'm not an expert in this field, but my guess is that all of these
 [01:35:54] Art Bell:  
 All right, maybe time for one quick one. West of the Rockies, you're on the air with Doctor O'Leary in Maui. Hi.
 
-[01:36:00] Caller 14:  
+[01:36:00] Caller 14 (Jack):  
 Love to talk to you. This has been the most awesome week, and Doctor O'Leary just topped it off. I cannot even believe it. This is Jack Cullen from Reading.
 
 [01:36:11] Art Bell:  
 Reading, all right, Jack. Thank you, Jack.
 
-[01:36:13] Caller 14:  
+[01:36:13] Caller 14 (Jack):  
 No problem.
 
 [01:36:14] Art Bell:  

@@ -865,10 +865,7 @@ Okay, Scott, I'm calling from Central Florida. I think Art, your dad lives down 
 Ah, close. Yes.
 
 [01:24:58] Caller 7:  
-Yeah, I just, you know, was
-
-[01:25:00] Caller 7:  
-Just recently taking a trip up Crystal River, here in Central Florida. And what's going on down here? Like no one even talks about, you know.
+Yeah, I just, you know, was just recently taking a trip up Crystal River, here in Central Florida. And what's going on down here? Like no one even talks about, you know.
 
 [01:25:14] Caller 8:  
 Well, what is the hurricane?
@@ -919,10 +916,10 @@ Well, we had at the Whoop's plant, they released, excuse me, they had a runaway,
 Happens on a monthly basis, by the way, where engineers realize these things, and the most of the time, the utilities quiet them and demote them and punish them.
 
 [01:30:44] Art Bell:  
-East of the Rockies, you're on the air with Scott Portzline. Hello. Hi, this is Rick from
+East of the Rockies, you're on the air with Scott Portzline. Hello.
 
-[01:30:48] Caller 10 (Rick):  
-Plattsburgh.
+[01:30:47] Caller 10 (Rick):  
+Hi, this is Rick from Plattsburgh.
 
 [01:30:49] Art Bell:  
 Hello, Rick.
@@ -1191,25 +1188,31 @@ First of all, the main difference is there's no chance of a nuclear explosion at
 [01:51:35] Art Bell:  
 That question. All right, good. I appreciate it too. First time caller line, you're on the air with Scott Portzline. Hi.
 
-[01:51:42] Caller 17:  
-Hi, Tom from Kansas. Hi, Tom. I just had a couple of couple of things. [passage omitted] That's not true.
+[01:51:42] Caller 17 (Tom):  
+Hi, Tom from Kansas.
+
+[01:51:44] Art Bell:  
+Hi, Tom.
+
+[01:51:44] Caller 17 (Tom):  
+I just had a couple of couple of things. [passage omitted] That's not true.
 
 [01:52:02] Scott Portzline:  
 [passage omitted]
 
-[01:52:13] Caller 17:  
+[01:52:13] Caller 17 (Tom):  
 [passage omitted]
 
 [01:52:20] Scott Portzline:  
 [passage omitted]
 
-[01:52:29] Caller 17:  
+[01:52:29] Caller 17 (Tom):  
 [passage omitted]
 
 [01:52:54] Art Bell:  
 [passage omitted]
 
-[01:53:02] Caller 17:  
+[01:53:02] Caller 17 (Tom):  
 [passage omitted]
 
 [01:53:36] Unknown Speaker 10:  
@@ -1346,10 +1349,7 @@ All right, so they can go to your web page and they can send you email from ther
 Morning. Good
 
 [01:58:59] Caller 22 (Andy):  
-Morning,
-
-[01:59:00] Caller 22 (Andy):  
-Andy in Southern California.
+Morning, Andy in Southern California.
 
 [01:59:03] Art Bell:  
 Hi, Andy.
@@ -1738,10 +1738,7 @@ very well. We're finally beginning to get some clear skies here. As a matter of 
 Great.
 
 [02:29:09] Caller 34 (Steve):  
-I was out looking at
-
-[02:29:10] Caller 34 (Steve):  
-The moon tonight. It's you know last quarter moon, right? It's three degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
+I was out looking at the moon tonight. It's you know last quarter moon, right? It's three degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
 
 [02:29:30] Art Bell:  
 I I can do

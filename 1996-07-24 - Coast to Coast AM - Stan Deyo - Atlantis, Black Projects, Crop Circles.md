@@ -1147,10 +1147,7 @@ Yes.
 Okay, we're holding this for the Caribbean, sir. I appreciate your call. Thank you. West of the Rockies, you're on the air with Standale in Perth, Australia. Hello.
 
 [01:29:23] Caller 16 (Michael):  
-Hi, my name is
-
-[01:29:24] Caller 16 (Michael):  
-Michael. I'm in Honolulu.
+Hi, my name is Michael. I'm in Honolulu.
 
 [01:29:25] Art Bell:  
 Honolulu, yes, sir.
@@ -1857,10 +1854,7 @@ Well, in the case of this one today, the patterns I'm talking about change twice
 All right, we're running woefully short on time. A wildcard line: You're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [01:58:41] Caller 28 (Pat):  
-Yeah, my name is
-
-[01:58:42] Caller 28 (Pat):  
-Pat from Los Angeles, California.
+Yeah, my name is Pat from Los Angeles, California.
 
 [01:58:44] Art Bell:  
 Okay, Pat, you're going to have to speak up, good and loud for us.

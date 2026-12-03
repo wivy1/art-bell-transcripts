@@ -2447,7 +2447,7 @@ Yeah. Oh, just a had amusing anecdote. I was switching through radio stations be
 Yes.
 
 [02:46:48] Caller 33:  
-Our lady was talking about Hale-Bopp. She happened to mention there's things going on in the heavens, and the radio host mentions what she mentions a comet, and then she mentions about the possible companion. Right. The host says, " Well, where have you heard about this? What? Well, a lot of people are talking about." He proceeds to ask her, " Well, well, what astronomical authorities ever anything about this? What's your reference? And she goes, " Well, on the Art Bell show." And then, bam! He flipped her off the cyber stage. That was the end of her. He just got rid of her like that. I actually think a lot of the guys, like you said, they're they're really more upset you're cutting into their ratings.
+Our lady was talking about Hale-Bopp. She happened to mention there's things going on in the heavens, and the radio host mentions what she mentions a comet, and then she mentions about the possible companion. Right. The host says, " Well, where have you heard about this? What? Well, a lot of people are talking about." He proceeds to ask her, " Well, well, what astronomical authorities ever anything about this? What's your reference? And she goes, " Well, on the Art Bell show." And then, bam! He flipped her off the cyber stage. That was the end of her. He just got rid of her like that. I actually think a lot of the guys, like you said, they're really more upset you're cutting into their ratings.
 
 [02:47:30] Art Bell:  
 I

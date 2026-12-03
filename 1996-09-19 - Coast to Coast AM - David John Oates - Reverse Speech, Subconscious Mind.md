@@ -307,11 +307,8 @@ And that's fairly clear too. And that and that is fairly logical expression of h
 [00:20:12] Art Bell:  
 I? Can I? May I, David? Ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
 
-[00:20:37] Unknown Speaker 1:  
-Oh yes, I've been
-
-[00:20:38] David John Oates:  
-Trying to get hold of that speech actually.
+[00:20:37] David John Oates:  
+Oh yes, I've been trying to get hold of that speech actually.
 
 [00:20:41] Art Bell:  
 Oh, all right, we'll see if we can find it for you. But if if you, boy, would I love to hear what's in that one. All right. I
@@ -374,10 +371,7 @@ Right.
 And I'm considering my next sentence or whatever. And there are many times when I will suddenly, though I meant to say one thing, absolutely, absolutely, something else comes out. Oh,
 
 [00:25:59] David John Oates:  
-Absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say
-
-[00:26:13] Unknown Speaker 5:  
-It.
+Absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
 
 [00:26:13] Unknown Speaker 3:  
 Oh
@@ -400,29 +394,20 @@ No choice. All right, let's move to somebody who might thought to be not telling
 [00:27:51] David John Oates:  
 I have some stunning reversals on O.J. Simpson. O.J. Simpson is-I love doing his his reversals. He's so incon- incongruent. It it makes you laugh, you know. So let's start off with one. This is pretty much this is a fantastic example. Considering what I'm saying about reverse speech, in as simply that now all we need to do to find out what someone is thinking is to is to record their speech and run it backwards.
 
-[00:28:24] Unknown Speaker 4:  
-Listen
-
 [00:28:24] David John Oates:  
-Very carefully to what O.J. is saying forwards.
+Listen very carefully to what O.J. is saying forwards.
 
 [00:28:27] Unknown Speaker 4:  
-All right. In
-
-[00:28:28] Unknown Speaker 6:  
-This
+All right.
 
 [00:28:28] David John Oates:  
-Next example.
+In this next example.
 
 [00:28:29] Art Bell:  
-Okay, here we
-
-[00:28:29] Unknown Speaker 4:  
-Go. The
+Okay, here we go.
 
 [00:28:30] Unknown Speaker 7:  
-Worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will
+The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will
 
 [00:28:43] Art Bell:  
 Not believe that was you. Maybe you should have said play back backwards.
@@ -440,13 +425,7 @@ Turn a tape recorder on the next time you have an argument and play it back. You
 And backwards he says, I skinned them all.
 
 [00:29:07] Unknown Speaker 7:  
-I skinned them all. I skinned them all. I
-
-[00:29:11] David John Oates:  
-Skinned
-
-[00:29:11] Unknown Speaker 7:  
-Them all.
+I skinned them all. I skinned them all. I skinned them all.
 
 [00:29:12] David John Oates:  
 And what I and what I want to do now is just play it forwards and backwards, forwards and backwards at at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
@@ -500,10 +479,7 @@ I mean, she had some very emotional issues with the men that she was involved wi
 And now we'll play it in reverse, and he says, " Damn, you're lost. Never see lovers."
 
 [00:31:10] Art Bell:  
-Wait a minute. Wait a minute. Say that again. Never see
-
-[00:31:13] Unknown Speaker 7:  
-Lovers.
+Wait a minute. Wait a minute. Say that again. Never see lovers.
 
 [00:31:15] Art Bell:  
 No, no. I'm sorry. Never see lovers.
@@ -539,25 +515,16 @@ Damn your lust. Never see lovers. That's right. Now let's do another one on the 
 Okay. One because
 
 [00:32:15] Unknown Speaker 7:  
-Because at one point I couldn't speak. I wanted to speak on NBC,
-
-[00:32:18] Unknown Speaker 3:  
-And
-
-[00:32:19] Unknown Speaker 7:  
-That is the only aborted interview.
+Because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
 
 [00:32:21] David John Oates:  
 And backwards, he says, " Where are we? Damn it! You you see men. I give snow. In this case, snow being a street term for coke, coke, cocaine.
 
 [00:32:35] Art Bell:  
-Okay, now so damn it!
+Okay, now so damn it! You...
 
-[00:32:36] Unknown Speaker 10:  
-You saying
-
-[00:32:37] David John Oates:  
-Damn it! You see men. I give snow. Is snow a street name for cocaine? Damn it! You see men.
+[00:32:36] David John Oates:  
+Saying, Damn it! You see men. I give snow. Is snow a street name for cocaine? Damn it! You see men.
 
 [00:32:45] Unknown Speaker 7:  
 I give snow.
@@ -671,13 +638,13 @@ Okay. And one more session of this backwards says he's shot bad. Hold, hold it. 
 It.
 
 [00:37:41] David John Oates:  
-Look out. Well, it
+Look out.
 
-[00:37:42] Art Bell:  
-Sure
+[00:37:41] Art Bell:  
+Well, it sure does.
 
 [00:37:42] Unknown Speaker 3:  
-Does. He shot bad.
+He shot bad.
 
 [00:37:45] Unknown Speaker 12:  
 Hold it. Look
@@ -710,13 +677,7 @@ Sorry. I really?
 Yeah, Yeah, that that was hard to understand. Forward, that was a that was a poor audio clip, I guess.
 
 [00:39:05] David John Oates:  
-Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them
-
-[00:39:16] Unknown Speaker 13:  
-Says, "
-
-[00:39:16] David John Oates:  
-Hear them wish to kill president," and the other one says, " Oswald ang ang angry." So you'll hear both of them together. Hear them wish to kill president Oswald angry. Was that clear or
+Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, " Oswald ang ang angry." So you'll hear both of them together. Hear them wish to kill president Oswald angry. Was that clear or
 
 [00:39:43] Art Bell:  
 Not? It was it was as clear as the forward. Right.
@@ -842,19 +803,13 @@ All right, and again, the contention is, if somebody, for example, is lying,
 Yeah,
 
 [00:49:50] Art Bell:  
-The truth will be revealed in the reverse speech, which is going to make the politicians kill David. Don't
-
-[00:49:57] Unknown Speaker 16:  
-Say
+The truth will be revealed in the reverse speech, which is going to make the politicians kill David.
 
 [00:49:57] David John Oates:  
-That too loud, please.
+Don't say that too loud, please.
 
-[00:49:58] Art Bell:  
-I
-
-[00:50:00] David John Oates:  
-Have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know.
+[00:49:58] David John Oates:  
+I have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know.
 
 [00:50:10] Unknown Speaker 17:  
 Well,
@@ -923,31 +878,16 @@ And see, that's one of the great conveniences about reverse speech as well, beca
 Well, you you pointed out earlier we're both ham operators. Listening to single sideband is a lot like You've got get your ear attuned to it. It's true.
 
 [00:54:02] David John Oates:  
-Yeah, right. And you know, and reverse speech is exactly the same way. Let me do one more on kids, and then, and we can move on to some celebrities. depends on how long we've got. one of the fascinating things, a things about reverse speech. I'm currently only playing you fairly straightforward, simple examples. You know, of normal forward, what a fairly logical stuff. By far, the greatest proportion of reverse speech speaks in metaphors or arch archetypes. More more more than ninety percent of reverse speech language speaks in pictures
-
-[00:54:38] Unknown Speaker 20:  
-And
-
-[00:54:40] David John Oates:  
-Images because this is how the human mind, at its deepest level, processes, and when we get into the metaphors of reverse speech, is when the real power comes through. Because at the deepest levels, reverse speech is describing how human behaviour is formed
-
-[00:54:56] Unknown Speaker 4:  
-And
-
-[00:54:57] David John Oates:  
-How personality is formed, and the breakthroughs that it can offer in therapy are just mind, mind, mind blowing.
+Yeah, right. And you know, and reverse speech is exactly the same way. Let me do one more on kids, and then, and we can move on to some celebrities. depends on how long we've got. one of the fascinating things, a things about reverse speech. I'm currently only playing you fairly straightforward, simple examples. You know, of normal forward, what a fairly logical stuff. By far, the greatest proportion of reverse speech speaks in metaphors or arch archetypes. More more more than ninety percent of reverse speech language speaks in pictures and images because this is how the human mind, at its deepest level, processes, and when we get into the metaphors of reverse speech, is when the real power comes through. Because at the deepest levels, reverse speech is describing how human behaviour is formed and how personality is formed, and the breakthroughs that it can offer in therapy are just mind, mind, mind blowing.
 
 [00:55:06] Art Bell:  
 All right.
 
 [00:55:06] David John Oates:  
-But anyway, here's another one of kids. This is this is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it forwards and backwards. It says, " I
-
-[00:55:42] Unknown Speaker 21:  
-Now
+But anyway, here's another one of kids. This is this is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it forwards and backwards. It says, " I now come here."
 
 [00:55:45] Art Bell:  
-Come here." Oh, Jesus! Oh, yeah, it's quite clear.
+Oh, Jesus! Oh, yeah, it's quite clear.
 
 [00:55:55] Unknown Speaker 22:  
 Yeah,
@@ -1022,13 +962,10 @@ All right. When you sent me a fax, first sent me a fax, you said in fact a wire 
 Correct.
 
 [00:58:52] Art Bell:  
-Can you name which wire service
-
-[00:58:53] Unknown Speaker 26:  
-That
+Can you name which wire service that is?
 
 [00:58:54] David John Oates:  
-Is? Gee whiz, I don't know offhand. I know my pub, my pub, my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I'm I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have, they have agreed to to carry the story.
+Gee whiz, I don't know offhand. I know my pub, my pub, my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I'm I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have, they have agreed to to carry the story.
 
 [00:59:24] Unknown Speaker 3:  
 Maybe
@@ -1063,11 +1000,8 @@ This is Tom Cruise after his latest, after his last movie, talking. Oh, talking 
 [01:00:34] Art Bell:  
 Oh.
 
-[01:00:37] Unknown Speaker 27:  
-Okay. We're going
-
-[01:00:40] David John Oates:  
-To try this one one more time. I've got some slight technical glitches here.
+[01:00:37] David John Oates:  
+Okay. We're going to try this one one more time. I've got some slight technical glitches here.
 
 [01:00:44] Art Bell:  
 All right.
@@ -1082,19 +1016,13 @@ I'll be
 Vain.
 
 [01:01:07] Art Bell:  
-There we
-
-[01:01:07] Unknown Speaker 4:  
-Go.
+There we go.
 
 [01:01:08] Art Bell:  
 And
 
-[01:01:08] Unknown Speaker 4:  
-So
-
 [01:01:08] David John Oates:  
-You watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in in the future. My sum of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually after hearing and responding to the reverse phrases
+So you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in in the future. My sum of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually after hearing and responding to the reverse phrases
 
 [01:01:59] Art Bell:  
 At the subconscious level, so manifests itself. I I understand.
@@ -1148,10 +1076,7 @@ Reverse speech. Does it have meaning? Is it straight out of the subconscious? Yo
 Yesterday I had a fax from somebody who said they clearly heard their cat in a conversation, or actually another cat who challenged their cat and kept saying Who are you? Who are you? Who are you? Demanding to know Who are you? You know, those two cats meet, and it was really kind of cute. And then the other cat said clearly, " You ugly." Then there was a cat fight, and it was just a cute fax to read. But here's an interesting angle, dear. I remember last night's fax from the man who claimed that he heard the cat speaking English. Has Mr. Oates ever tried analyzing the sounds made by animals to see if there's any meaning in them? It'd be interesting too to compare domestic animals and pets who grow up hearing human speech with wild animals that have never seen mankind. That's Ron in Birmingham, Alabama, and he says, by the way, here's a personal experience. He claims one day one of my cats went to the back door, looked back, looked back from the door to me, and clearly said what sounded very much like out. It was clearly not meow. It was out, and that is-it's kind of far out, but it is fascinating. David, have you ever researched animals?
 
 [01:09:11] David John Oates:  
-Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate
-
-[01:09:33] Unknown Speaker 28:  
-It.
+Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate it.
 
 [01:09:33] Art Bell:  
 It's their own. I've got you. All right. Another fact says, " Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
@@ -1354,11 +1279,8 @@ Sure. Sure.
 [01:17:52] David John Oates:  
 This is the Prime Minister of Australia just after he won the 1987 general election. Now he was a bit of a character, and he's actually in the Guinness Book of Records as winning the World Beer Drinking Championship.
 
-[01:18:06] Unknown Speaker 37:  
-And
-
-[01:18:08] David John Oates:  
-As part of his election campaign, he swore off
+[01:18:06] David John Oates:  
+And as part of his election campaign, he swore off
 
 [01:18:13] Art Bell:  
 Alcohol.
@@ -1390,11 +1312,8 @@ Look, if it if it says what it says backwards, and anybody can do it, and you ca
 [01:19:18] David John Oates:  
 That's exactly right. That's exactly.
 
-[01:19:19] Unknown Speaker 39:  
-I
-
-[01:19:20] Art Bell:  
-Mean, it is what it is.
+[01:19:19] Art Bell:  
+I mean, it is what it is.
 
 [01:19:21] David John Oates:  
 Absolutely correct. I mean, how bold do you want me to get here? You
@@ -1415,13 +1334,7 @@ A seven. No, well, I'm just.
 But on the on the other hand, don't don't don't really hold back either. I mean, if you've
 
 [01:19:41] David John Oates:  
-Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into
-
-[01:19:57] Unknown Speaker 3:  
-Business
-
-[01:19:58] David John Oates:  
-With in Australia, and so here's here's here's a small section of our business discussion. Right.
+Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's here's here's a small section of our business discussion. Right.
 
 [01:20:09] Unknown Speaker 3:  
 Yes, I agree with you. I agree. That way, if we can take sole rights you going to be publishing the book?
@@ -1445,13 +1358,10 @@ It was muffled, and I it may have been the accents. I'm not sure. It
 Might have been the accents.
 
 [01:20:28] Art Bell:  
-Or the room. Let me
+Or the room.
 
-[01:20:30] Unknown Speaker 40:  
-Run it
-
-[01:20:30] David John Oates:  
-Backwards. See what you can see if you can hear it.
+[01:20:29] David John Oates:  
+Let me run it backwards. See what you can see if you can hear it.
 
 [01:20:32] Art Bell:  
 All right.
@@ -1481,13 +1391,7 @@ That's that's what I said. How bold do you want me to get?
 Well, see, that would have him full of one of the seven deadly sins on radio. So yeah,
 
 [01:20:57] David John Oates:  
-Right. And but it's we can
-
-[01:21:00] Unknown Speaker 41:  
-Make
-
-[01:21:01] David John Oates:  
-A very interesting point in that, though, because
+Right. And but it's we can make a very interesting point in that, though, because
 
 [01:21:04] Art Bell:  
 Reverse
@@ -1499,13 +1403,7 @@ Speech is not polite.
 I understand, and I wouldn't expect it to be. In fact, it'd be it'd reveal, I'm sure, constantly the monsters from the id.
 
 [01:21:14] David John Oates:  
-Oh, absolutely. This this this can get pretty scary. I've had people in office in my in my office who has seen their reversals, and they have
-
-[01:21:26] Unknown Speaker 42:  
-Been
-
-[01:21:26] David John Oates:  
-Petrified. You know, I I I actually just won a lawsuit. I had a client sue me after after she saw her reversals, and I won the suit. But nonetheless, it it brings out the whole. It brings this. This is a very scary thing because essentially you are probing the depths of the unconscious mind and seeing your worst night night nightmares.
+Oh, absolutely. This this this can get pretty scary. I've had people in office in my in my office who has seen their reversals, and they have been petrified. You know, I I I actually just won a lawsuit. I had a client sue me after after she saw her reversals, and I won the suit. But nonetheless, it it brings out the whole. It brings this. This is a very scary thing because essentially you are probing the depths of the unconscious mind and seeing your worst night night nightmares.
 
 [01:21:54] Art Bell:  
 So, well, do you find that people, when confronted with your playback of their reverse speech, respond usually with great anger?
@@ -1535,13 +1433,7 @@ We have to come back to the way of truth. We have to get on it. There's no other
 Well, this would do it.
 
 [01:23:28] David John Oates:  
-Yeah, and this is this is a technology that that is so simple that anyone can do it. You don't need to be a brain scientist. All you need to do is to buy a tape and
-
-[01:23:42] Unknown Speaker 13:  
-Spend
-
-[01:23:43] David John Oates:  
-A quite some time learning how to do it. I mean, I would love for there to be a debate on TV. We've got the presidential debate coming coming up now. Let's let's put these guys to the test.
+Yeah, and this is this is a technology that that is so simple that anyone can do it. You don't need to be a brain scientist. All you need to do is to buy a tape and spend a quite some time learning how to do it. I mean, I would love for there to be a debate on TV. We've got the presidential debate coming coming up now. Let's let's put these guys to the test.
 
 [01:23:55] Art Bell:  
 All right. Well, what are you
@@ -1553,10 +1445,7 @@ Saying?
 Let's indeed get our audience involved, and there are many, many, many, many out there with computers who can reverse speech easily. I can do it here, and so we will begin to have our audience collect examples. And
 
 [01:24:08] David John Oates:  
-Let me give you some pointers on how to find it
-
-[01:24:10] Unknown Speaker 43:  
-Too.
+Let me give you some pointers on how to find it, too.
 
 [01:24:11] David John Oates:  
 All
@@ -1582,11 +1471,8 @@ And they are. For start, is the syllable count correct? Are you hearing five sil
 [01:24:41] Art Bell:  
 Right.
 
-[01:24:41] Unknown Speaker 3:  
-Are
-
 [01:24:41] David John Oates:  
-The consonant and vowel sounds clear and precise? okay. Is it an O? Is it an E? Is it an U? Are the beginnings and endings of words clear? Now, most genuine reversals will be separated from the gibberish at least by a quarter to a half a second. You can hear a gap, just a little faint gap, before the reversal begins and before the reversal starts. Now, the real key trick, though, is this: is that is that there is a distinct tonal shift in the backward tape before the reversal appears. You will hear this monotone type sounds backwards, and then the tonality shifts quite dramatically, and it becomes very sing-song, and the reversals themselves have a very unique sing-song tone to them.
+Are the consonant and vowel sounds clear and precise? okay. Is it an O? Is it an E? Is it an U? Are the beginnings and endings of words clear? Now, most genuine reversals will be separated from the gibberish at least by a quarter to a half a second. You can hear a gap, just a little faint gap, before the reversal begins and before the reversal starts. Now, the real key trick, though, is this: is that is that there is a distinct tonal shift in the backward tape before the reversal appears. You will hear this monotone type sounds backwards, and then the tonality shifts quite dramatically, and it becomes very sing-song, and the reversals themselves have a very unique sing-song tone to them.
 
 [01:25:35] Art Bell:  
 I heard that in many of them, yeah.
@@ -1651,52 +1537,49 @@ All right, well, good morning. David John Oates has been my guest for the last t
 [01:41:22] Art Bell:  
 Right, it's going to be open lines for the the rest of the evening. There is one other thing that I think you should know. Zecharia Sitchin has expressed an interest in coming back on the program, so I am also pursuing that interview. I got a call from an associate of his, and so we are trying to set up an interview with Zecharia Sitchin. I cannot tell you when it will occur, or even for sure if, but I would say there's a pretty good chance. Wildcard line, you're on the air.
 
-[01:42:02] Caller 1:  
+[01:42:02] Caller 1 (Marty):  
 Hi, Art. This is Marty in Oakland.
 
 [01:42:03] Art Bell:  
 Hi, Marty.
 
-[01:42:04] Caller 1:  
-Hi. I wanted to ask a question. You know, you had Richard C. Hoagland on last Friday night, and he was talking about the
-
-[01:42:13] Unknown Speaker 44:  
-Superconductivity.
+[01:42:04] Caller 1 (Marty):  
+Hi. I wanted to ask a question. You know, you had Richard C. Hoagland on last Friday night, and he was talking about the superconductivity.
 
 [01:42:15] Unknown Speaker 45:  
 Mm-hmm.
 
-[01:42:16] Caller 1:  
+[01:42:16] Caller 1 (Marty):  
 And I was wondering, if I know that certain pest control companies use liquid nitrogen or whatever.
 
 [01:42:26] Art Bell:  
 Yes.
 
-[01:42:26] Caller 1:  
+[01:42:26] Caller 1 (Marty):  
 And they pump it into to the walls of a of a particular house.
 
 [01:42:30] Art Bell:  
 Yes.
 
-[01:42:31] Caller 1:  
+[01:42:31] Caller 1 (Marty):  
 And I was what I was wondering is I, I wonder how it would work if you used, let's say, the superconductivity and the if they somehow found a way to mix the liquid nitrogen with if they could make the superconductivity material into a powder, and somehow mix it, and inject it with the liquid nitrogen into the walls of a particular house, or, and somehow,
 
 [01:43:00] Art Bell:  
 Wait a minute, I think I'm with you here. And then you take the 440 volts incoming to your house, plug it into the wall, and your entire house takes off.
 
-[01:43:11] Caller 1:  
+[01:43:11] Caller 1 (Marty):  
 Oh no, I didn't I didn't want to do that. What I
 
 [01:43:14] Art Bell:  
 Too bad. It sounded good.
 
-[01:43:17] Caller 1:  
+[01:43:17] Caller 1 (Marty):  
 What I wanted to do was, you know, with dimmer switches and RFI and stuff like that.
 
 [01:43:23] Art Bell:  
 Yeah.
 
-[01:43:24] Caller 1:  
+[01:43:24] Caller 1 (Marty):  
 The wiring in the building acts as an antenna. Basically, I was wondering if an end application might be, to somehow negate that somehow.
 
 [01:43:36] Art Bell:  
@@ -1795,55 +1678,49 @@ Amazing.
 [01:50:51] Art Bell:  
 I I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
 
-[01:51:42] Caller 3:  
+[01:51:42] Caller 3 (Bennett):  
 Good morning. My name is Bennett. I'm calling from Warner Robins, Georgia.
 
 [01:51:46] Art Bell:  
 Well, hi Bennett. How are you?
 
-[01:51:47] Caller 3:  
+[01:51:47] Caller 3 (Bennett):  
 Fine, sir. And concerning the gentleman on the reverse, well, the reverse tapes like you had on earlier.
 
 [01:51:54] Art Bell:  
 Yes, turn your radio off, Bennett.
 
-[01:51:56] Caller 3:  
+[01:51:56] Caller 3 (Bennett):  
 Oh, I'm sorry. Apologize.
 
 [01:51:57] Art Bell:  
 It's all right. It's a normal thing when you get on the air. You hear me? Answer. Turn it down right away. Yes. Go ahead.
 
-[01:52:03] Caller 3:  
-Okay. Take a situation where a person who is being taped, maybe making a speech, maybe a certain politician who has the you know a defect situation like he's a psychopath, you know, a sociopath,
-
-[01:52:15] Unknown Speaker 7:  
-Which
-
-[01:52:15] Caller 3:  
-Almost by definition almost has no quote conscience. In other words, there's no steel little voice in that. It's going to be correcting him.
+[01:52:03] Caller 3 (Bennett):  
+Okay. Take a situation where a person who is being taped, maybe making a speech, maybe a certain politician who has the you know a defect situation like he's a psychopath, you know, a sociopath, which almost by definition almost has no quote conscience. In other words, there's no steel little voice in that. It's going to be correcting him.
 
 [01:52:22] Art Bell:  
 Well, actually, you've pretty well defined politicians generally.
 
-[01:52:25] Caller 3:  
+[01:52:25] Caller 3 (Bennett):  
 Oh, really? Yeah. No comment, but I tend to agree.
 
 [01:52:30] Art Bell:  
 But
 
-[01:52:32] Caller 3:  
+[01:52:32] Caller 3 (Bennett):  
 You see, the point I was getting at is that if a person has such a character defect, like like this, you know, being a psychopath.
 
 [01:52:38] Art Bell:  
 Well, but reverse, no, no, no, reverse speech. According to everything I just heard in the prior two hours, would reveal that because it comes not from the conscious, but from the subconscious. Okay. So even the the congenital liar has has no no sway over what he says in reverse.
 
-[01:52:58] Caller 3:  
+[01:52:58] Caller 3 (Bennett):  
 Okay, I had tried to catch almost all of the program, and I you know I may well have missed a few minutes here than there. Yeah. So I wasn't a hundred percent sure.
 
 [01:53:07] Art Bell:  
 Yeah, that's the whole idea. If you tell the truth in forward speech, according to my guest,
 
-[01:53:13] Caller 3:  
+[01:53:13] Caller 3 (Bennett):  
 Yes, that
 
 [01:53:14] Art Bell:  
@@ -1852,28 +1729,25 @@ Is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse
 [01:53:19] Unknown Speaker 47:  
 Aha!
 
-[01:53:19] Caller 3:  
+[01:53:19] Caller 3 (Bennett):  
 All right, there is, you know, there is obviously the key point there.
 
 [01:53:23] Art Bell:  
 Mm-hmm. Oh,
 
-[01:53:24] Caller 3:  
+[01:53:24] Caller 3 (Bennett):  
 Listen, well, thank you so much. I've been listening for kind of about three months to you.
 
 [01:53:29] Art Bell:  
 Well, I appreciate that.
 
-[01:53:30] Caller 3:  
-Thank you. Much delighted. I, I'm a well, I'm a patient, and sometimes I have some real problems with
-
-[01:53:37] Unknown Speaker 48:  
-Insomnia.
+[01:53:30] Caller 3 (Bennett):  
+Thank you. Much delighted. I, I'm a well, I'm a patient, and sometimes I have some real problems with insomnia.
 
 [01:53:38] Art Bell:  
 Yes,
 
-[01:53:38] Caller 3:  
+[01:53:38] Caller 3 (Bennett):  
 You've been a blessing.
 
 [01:53:39] Art Bell:  
@@ -1919,40 +1793,28 @@ Well, you know, that is one conclusion you can you can come to that there is som
 Yeah, exactly. And another thing, what is this with the mano like mano technology, technology or whatever it is?
 
 [01:55:20] Art Bell:  
-Those are little tiny, almost cellular size machines that ultimately would be able to be injected into your body, as an example, wild and and go in and fix you, wild. Okay, well, thanks a lot. Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock, first time callers, area 702-727-1222. No, wait, hold it, hold
+Those are little tiny, almost cellular size machines that ultimately would be able to be injected into your body, as an example, wild and and go in and fix you, wild. Okay, well, thanks a lot. Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock, first time callers, area 702-727-1222. No, wait, hold it, hold it, hold it, Alan. You just committed a sin. You're not allowed to use your last name on the air. So let's begin again. It's Alan in Honolulu. Right. Turn your radio off, Alan. That's the second deadly sin. Sorry.
 
-[01:55:57] Unknown Speaker 49:  
-It, hold
-
-[01:55:57] Art Bell:  
-It, Alan. You just committed a sin. You're not allowed to use your last name on the air. So let's begin again. It's Alan in Honolulu. Right. Turn your radio off, Alan. That's the second deadly sin. Sorry.
-
-[01:56:13] Unknown Speaker 7:  
+[01:56:13] Caller 20 (Alan):  
 Great show you've got.
 
 [01:56:15] Art Bell:  
 Thank you.
 
-[01:56:16] Unknown Speaker 50:  
+[01:56:16] Caller 20 (Alan):  
 I'm sitting with my cat on my sailboat in Kauai Lagoon.
 
 [01:56:19] Art Bell:  
 You're in a sailboat.
 
-[01:56:21] Unknown Speaker 50:  
+[01:56:21] Caller 20 (Alan):  
 Yeah.
 
 [01:56:22] Art Bell:  
 You poor thing, you.
 
-[01:56:24] Unknown Speaker 50:  
-Oh, it's great.
-
-[01:56:24] Art Bell:  
-In
-
-[01:56:25] Unknown Speaker 50:  
-Honolulu.
+[01:56:24] Caller 20 (Alan):  
+Oh, it's great. In Honolulu.
 
 [01:56:25] Unknown Speaker 51:  
 What is?
@@ -1960,106 +1822,103 @@ What is?
 [01:56:26] Art Bell:  
 Yeah,
 
-[01:56:26] Unknown Speaker 52:  
-In
-
-[01:56:26] Unknown Speaker 50:  
-Honolulu.
+[01:56:26] Caller 20 (Alan):  
+In Honolulu.
 
 [01:56:28] Art Bell:  
 In a sailboat. Yeah, rough.
 
-[01:56:30] Unknown Speaker 53:  
-I
+[01:56:30] Caller 20 (Alan):  
+I have a cat named Ra.
 
-[01:56:31] Unknown Speaker 7:  
-Have a cat named Ra. You what? The Egyptian Sun King.
+[01:56:33] Art Bell:  
+You what?
+
+[01:56:34] Caller 20 (Alan):  
+The Egyptian Sun King.
 
 [01:56:36] Art Bell:  
 Oh.
 
-[01:56:37] Unknown Speaker 7:  
+[01:56:37] Caller 20 (Alan):  
 And he's sitting right here.
 
 [01:56:40] Art Bell:  
 Has he? And has he said anything?
 
-[01:56:44] Unknown Speaker 7:  
+[01:56:44] Caller 20 (Alan):  
 Meow.
 
 [01:56:46] Art Bell:  
-Meow. I'm talking to you
+Meow.
 
-[01:56:47] Unknown Speaker 7:  
-On my cell phone.
+[01:56:46] Caller 20 (Alan):  
+I'm talking to you on my cell phone.
 
 [01:56:49] Art Bell:  
 I see.
 
-[01:56:50] Unknown Speaker 7:  
+[01:56:50] Caller 20 (Alan):  
 Well, anyway, this is great to talk to you. You've got a great show.
 
 [01:56:54] Art Bell:  
-Well, it's
+Well, it's different.
 
-[01:56:54] Unknown Speaker 7:  
-Different. Let me ask you this: Do you believe Richard C. Hoagland?
+[01:56:55] Caller 20 (Alan):  
+Let me ask you this: Do you believe Richard C. Hoagland?
 
 [01:56:58] Art Bell:  
 Ah, with respect to what? every word he uttered?
 
-[01:57:01] Unknown Speaker 7:  
+[01:57:01] Caller 20 (Alan):  
 Oh, the
 
 [01:57:03] Art Bell:  
 Items on the moon. All right. I think that if you look carefully into it, there is something to what Mr. Hoglund says. He spent hours and hours with regard to the artifacts on the moon, and I think there is something there. Oh, do I believe him with regard to what's on the moon? I believe that he is sincerely convinced by his research. I cannot claim to be as deeply into it, nor as convinced. The Mars research is quite clear and quite compelling, and there's been a lot of scientific backup work done to what Mr. Hoglund has said, he wrote a paper on life on Europa 17 years ago, for which he has been now finally really given credit in the major media. So I guess that would be my answer. Wildcard line, you're on the air. Hello.
 
-[01:58:03] Caller 5:  
+[01:58:03] Caller 5 (Les):  
 Yeah, hi Art. My name is Les, and I'm calling from Salt Lake City, Utah.
 
 [01:58:06] Art Bell:  
 Yes, sir.
 
-[01:58:07] Caller 5:  
+[01:58:07] Caller 5 (Les):  
 And I really love the music that you play on your show.
 
 [01:58:10] Art Bell:  
 Thank you.
 
-[01:58:11] Caller 5:  
+[01:58:11] Caller 5 (Les):  
 And I just wanted to know what was the name of the song that you played at the bottom of the last hour?
 
 [01:58:16] Art Bell:  
 It's called Africa, and it's by Cusco.
 
-[01:58:21] Caller 5:  
+[01:58:21] Caller 5 (Les):  
 Okay. All right. Is that an older one?
 
 [01:58:26] Art Bell:  
 Yes.
 
-[01:58:27] Caller 5:  
+[01:58:27] Caller 5 (Les):  
 Okay. now what did you play at the bottom of this hour? Was that also Cusco?
 
 [01:58:32] Art Bell:  
 Ah, yeah, that that was. I'm sure you're referring to this thing, right?
 
-[01:58:37] Caller 5:  
-No, I was talking. I was talking about the one from the hour before that, at the bottom
-
-[01:58:41] Unknown Speaker 54:  
-Of
+[01:58:37] Caller 5 (Les):  
+No, I was talking. I was talking about the one from the hour before that, at the bottom of the hour.
 
 [01:58:41] Art Bell:  
-The hour. Now you're talking about the hour before that.
+Now you're talking about the hour before that.
 
-[01:58:43] Caller 5:  
+[01:58:43] Caller 5 (Les):  
 Yeah, it sounds like. I think it was like from one of those classic rock groups.
 
 [01:58:49] Art Bell:  
 Sing it to me. It
 
-[01:58:50] Caller 5:  
+[01:58:50] Caller 5 (Les):  
 It it has the, it kind of sounds like water dripping.
 
 [01:58:53] Unknown Speaker 55:  
@@ -2068,49 +1927,43 @@ Do do do do do do.
 [01:58:54] Art Bell:  
 Oh, sure. That's Pink Floyd.
 
-[01:58:56] Caller 5:  
+[01:58:56] Caller 5 (Les):  
 Pink Floyd, yeah. Okay, what's the name of that song?
 
 [01:59:00] Art Bell:  
 I'm sorry, I can't remember. Somebody will tell us.
 
-[01:59:05] Caller 5:  
+[01:59:05] Caller 5 (Les):  
 Okay.
 
 [01:59:05] Art Bell:  
 All right.
 
-[01:59:06] Caller 5:  
+[01:59:06] Caller 5 (Les):  
 Yeah, that was great. Also, I was wondering, do you still deal with the people from Luprina?
 
 [01:59:12] Art Bell:  
 Not at the moment, but they're going to be back.
 
-[01:59:16] Caller 5:  
-Okay, because my wife has arthritis really bad,
-
-[01:59:18] Unknown Speaker 56:  
-And
-
-[01:59:19] Caller 5:  
-She is also diabetic, and we're having really hard problems, you know, finding medications for that, you know, doesn't mess with her stomach. And I was wondering if that Lupron would be good for her.
+[01:59:16] Caller 5 (Les):  
+Okay, because my wife has arthritis really bad, and she is also diabetic, and we're having really hard problems, you know, finding medications for that, you know, doesn't mess with her stomach. And I was wondering if that Lupron would be good for her.
 
 [01:59:31] Art Bell:  
 Well, I'll give you the number.
 
-[01:59:32] Caller 5:  
+[01:59:32] Caller 5 (Les):  
 Okay.
 
 [01:59:32] Art Bell:  
 It's one eight hundred. All right. Three zero eight.
 
-[01:59:36] Caller 5:  
+[01:59:36] Caller 5 (Les):  
 Okay.
 
 [01:59:36] Art Bell:  
 Four five six five.
 
-[01:59:38] Caller 5:  
+[01:59:38] Caller 5 (Les):  
 Six five. That's great. Okay. Well, I appreciate it.
 
 [01:59:41] Art Bell:  
@@ -2153,16 +2006,13 @@ Well, I think it's a little bit of both. I think it's a little bit of both. I th
 I know. I live in a state like that. Remember Nevada. Remember the screw Nevada bill. This is simply the screw Utah signature.
 
 [02:01:11] Caller 6 (Charlie):  
-Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until until we have another election where somebody gets the majority of the popular vote and loses in the electoral college. I thought you
+Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
 
-[02:01:33] Unknown Speaker 59:  
-Were
+[02:01:32] Art Bell:  
+I thought you were talking about the president there.
 
-[02:01:33] Art Bell:  
-Talking about the president. There. Let me
-
-[02:01:35] Caller 6 (Charlie):  
-Say. Let me say. Lastly, though, is that we have to be concerned. You know, and this is this is a major difference between we liberals and you conservatives. We are concerned about the environment and concerned about the future. You guys are concerned with big bucks and making money. Period.
+[02:01:34] Caller 6 (Charlie):  
+Let me say. Let me say. Lastly, though, is that we have to be concerned. You know, and this is this is a major difference between we liberals and you conservatives. We are concerned about the environment and concerned about the future. You guys are concerned with big bucks and making money. Period.
 
 [02:01:52] Art Bell:  
 You know what? I really wish that I thought President Clinton did that for environmental reasons, but you and I both know better, don't we?
@@ -2210,13 +2060,7 @@ Saying
 When you're talking about a decent politician, those words just don't. It's like saying a decent second story man.
 
 [02:03:40] Caller 6 (Charlie):  
-Well, it's a you know it's a sad story because the bottom line is that to be a politician, unfortunately, you have to have some ruthlessness to your nature, and a lot of guys who happen to be like Jimmy Carter is a terrific guy, nice guy, but he's soft-hearted
-
-[02:03:54] Unknown Speaker 3:  
-As
-
-[02:03:55] Caller 6 (Charlie):  
-Hell. Same thing true with Bob Dole. And to be a good politician, it's unfortunate, but you do have to be somewhat ruthless.
+Well, it's a you know it's a sad story because the bottom line is that to be a politician, unfortunately, you have to have some ruthlessness to your nature, and a lot of guys who happen to be like Jimmy Carter is a terrific guy, nice guy, but he's soft-hearted as hell. Same thing true with Bob Dole. And to be a good politician, it's unfortunate, but you do have to be somewhat ruthless.
 
 [02:04:02] Art Bell:  
 Well, the difference is though, Charles, if you look for example at Ronald Reagan, there was a man with great oratory skills. There was a man who, I think even you would agree, had the ability to project a kind of a father image. However, what he did have that Bill Clinton doesn't have is fixed ideology. A Ronald, in other words, Ronald Reagan really believed what he said, regardless of how you feel about it. He believed what he said, and it came from a core conviction that this president does not have. And this president is a pure politician. He has the political skills without the ideological grounding from which to make decisions. So his decisions are based by wetting the finger, putting it in the air, judging the direction, and heading in that direction.
@@ -2243,10 +2087,7 @@ C A G D. Yeah, but the problem is, is they don't carry you until I think it's tw
 That is correct.
 
 [02:05:45] Caller 7:  
-Three hours of your show I missed. I didn't get to hear that gentleman talking about reverse
-
-[02:05:50] Unknown Speaker 60:  
-Speech.
+Three hours of your show I missed. I didn't get to hear that gentleman talking about reverse speech.
 
 [02:05:50] Art Bell:  
 I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call C H E D if you want to hear more of the program.
@@ -2330,10 +2171,7 @@ It's a feeling of excessive acceleration. I felt like my feet were being propell
 So in other words, you felt that to if you had continued to let it go, something would have happened.
 
 [02:09:32] Caller 8 (Dennis):  
-Absolutely. And what I'm getting to is, it was the time where my eyes were actually a quarter open, and I could see my hand, and I was trying to move my fingers, trying to move my hand, couldn't do it, couldn't do it, and then I felt like I was
-
-[02:09:45] Unknown Speaker 61:  
-Moving.
+Absolutely. And what I'm getting to is, it was the time where my eyes were actually a quarter open, and I could see my hand, and I was trying to move my fingers, trying to move my hand, couldn't do it, couldn't do it, and then I felt like I was moving.
 
 [02:09:45] Art Bell:  
 Listen, I I have a newscast. Would you like to hold on?
@@ -2345,13 +2183,19 @@ Absolutely.
 All right. Sleep paralysis, huh? We'll be right back.
 
 [02:11:10] Art Bell:  
-We're kind of in the middle of a conversation with a gentleman, and with respect to the. There's a problem called sleep paralysis. It's very real and it's very frightening, and he has it. And we had not finished the conversation, and so you're going to get to hear that now if you're just joining us. What is your first name again, sir? It's
+We're kind of in the middle of a conversation with a gentleman, and with respect to the. There's a problem called sleep paralysis. It's very real and it's very frightening, and he has it. And we had not finished the conversation, and so you're going to get to hear that now if you're just joining us. What is your first name again, sir?
 
-[02:11:33] Unknown Speaker 62:  
-Dennis.
+[02:11:33] Caller 8 (Dennis):  
+It's Dennis.
 
 [02:11:35] Art Bell:  
-Dennis, and where are you? I'm in Los Angeles. Los Angeles, that's right. Okay, Dennis. This involves waking up in the middle of the night, or sort of waking up. We're not sure which, but generally awake. If you can see items in the room, not being able to move a muscle or even twitch your eye, I suppose. And it's a frightening, frightening feeling, and a lot of people have it. And you said something interesting that one night you decided to just sort of let it go.
+Dennis, and where are you?
+
+[02:11:36] Caller 8 (Dennis):  
+I'm in Los Angeles.
+
+[02:11:37] Art Bell:  
+Los Angeles, that's right. Okay, Dennis. This involves waking up in the middle of the night, or sort of waking up. We're not sure which, but generally awake. If you can see items in the room, not being able to move a muscle or even twitch your eye, I suppose. And it's a frightening, frightening feeling, and a lot of people have it. And you said something interesting that one night you decided to just sort of let it go.
 
 [02:12:00] Caller 8 (Dennis):  
 Right? Because a lot of times you fight it. Because of
@@ -2416,31 +2260,31 @@ All right, well that's an interesting one, and I certainly appreciate you tellin
 [02:14:53] Art Bell:  
 All right, well here's another comment on this reverse speech thing. Really grabbed people, Art. This is definitely real. David was correct in saying that reverse speech reveals what you are thinking. I experimented with my own speech, and I was flabbergasted when I found out that when I was talking about my current relationship with a woman that I believe I truly love, I said things in reverse that were not too pleasant. I said, " Right now, I just don't understand. I guess don't want to. Just got upset. Her relatives. Oh boy. Well, it was a very interesting program. We did a program on reverse speech in the first couple of hours of the show this morning, and it was fascinating. We had clips from the likes of Neil Armstrong and O.J. Simpson and all kinds of people, even some children, and those were absolutely astounding. West of the Rockies, you're on the air. Hi.
 
-[02:15:57] Caller 9:  
+[02:15:57] Caller 9 (Bill):  
 Hello, this is Bill in Edmonton, Alberta.
 
 [02:16:00] Art Bell:  
 Hello, Bill.
 
-[02:16:01] Caller 9:  
+[02:16:01] Caller 9 (Bill):  
 I'm just calling to you to tell you that I took your advice on calling Ted on airing your entire program.
 
 [02:16:07] Art Bell:  
 Oh well, thank you.
 
-[02:16:08] Caller 9:  
+[02:16:08] Caller 9 (Bill):  
 And about sleeping paralysis, is it called?
 
 [02:16:11] Art Bell:  
 Yes.
 
-[02:16:12] Caller 9:  
+[02:16:12] Caller 9 (Bill):  
 I myself experienced it once in my life and only realized it tonight. I was totally relaxed, lying on my side in my sleep, but I was there, and I sunk through my bed, through my floor, into the basement. But I didn't struggle, and like your fact, someone that faxed you said, if you don't struggle and just relax, you can get up and start moving around. I did that. It was absolutely amazing when I think about it. This was what two years ago it happened.
 
 [02:16:43] Art Bell:  
 Well, maybe I'll think it over, and one of these days I'll muster up the courage. Should it ever occur again, to let it go. I'm just not the kind of person that can let that kind of thing go.
 
-[02:16:52] Caller 9:  
+[02:16:52] Caller 9 (Bill):  
 Yeah, just have to relax. It is truly amazing.
 
 [02:16:55] Art Bell:  
@@ -2504,28 +2348,19 @@ I understand. I I appreciate your call. I'll tell you something. I saw a movie, 
 Hi. Hi. Is this right there?
 
 [02:20:30] Art Bell:  
-It
-
-[02:20:31] Unknown Speaker 63:  
-Is.
+It is.
 
 [02:20:32] Caller 11:  
-Well, oh my goodness, I'm listening to you talking to someone else on the
-
-[02:20:35] Unknown Speaker 64:  
-Radio.
+Well, oh my goodness, I'm listening to you talking to someone else on the radio.
 
 [02:20:37] Art Bell:  
-Well, now, dear, you know the instruction is to turn your radio off when you don't. Well,
+Well, now, dear, you know the instruction is to turn your radio off when you don't.
 
-[02:20:41] Unknown Speaker 65:  
-I
-
-[02:20:42] Caller 11:  
-Just did, but you were speaking with someone else as I
+[02:20:41] Caller 11:  
+Well, I just did, but you were speaking with someone else as I was turning it off.
 
 [02:20:45] Art Bell:  
-Was turning. That's because we have a time delay, my dear, and that's why you're instructed to turn down the radio because
+That's because we have a time delay, my dear, and that's why you're instructed to turn down the radio because
 
 [02:20:50] Caller 11:  
 It will confuse you. Okay, well, it's so great to speak with you. I've been trying so long to get a hold of you. And please wish Ramona my very best. I think she's a sweetheart.
@@ -2566,11 +2401,8 @@ I wonder if a dyslexic speaking could be put into a computer and reversed, and i
 [02:21:59] Caller 11:  
 Well, that would be interesting.
 
-[02:22:00] Unknown Speaker 66:  
-I
-
-[02:22:01] Art Bell:  
-Think
+[02:22:00] Art Bell:  
+I think
 
 [02:22:01] Caller 11:  
 Maybe it could.
@@ -2642,16 +2474,13 @@ You weren't pregnant, were you?
 No.
 
 [02:25:22] Art Bell:  
-So it wasn't something from the future. No, I was only
+So it wasn't something from the future.
 
-[02:25:26] Unknown Speaker 4:  
-Sixteen.
+[02:25:24] Caller 11:  
+No, I was only sixteen.
 
 [02:25:26] Art Bell:  
-All right, I I appreciate your call, and I don't know what to make out of that. I don't know what to make out of that, and apparently you don't either. Maybe it was just a result of the trauma that you described. I don't know. What do you say about those things? It's not yet October. West of the Rockies, you're on the
-
-[02:25:48] Unknown Speaker 68:  
-Air.
+All right, I I appreciate your call, and I don't know what to make out of that. I don't know what to make out of that, and apparently you don't either. Maybe it was just a result of the trauma that you described. I don't know. What do you say about those things? It's not yet October. West of the Rockies, you're on the air.
 
 [02:25:48] Caller 12:  
 Good morning, Art.
@@ -2695,64 +2524,61 @@ Very uncomfortable. I wonder if any of the other listeners got that.
 [02:26:58] Art Bell:  
 All right, we'll ask. What about it? Did any of the rest of you get the same feeling? I did. I did. I was a little in doubt of doing this interview tonight, frankly. I was a little in doubt, but I was intrigued enough to go ahead with it, and I now feel that I was absolutely correct to have gone ahead with it. No matter what you think of it, it was intriguing, very, very, very intriguing, and there are certain aspects of it that ring true to me. And the one with the baby got to me. I'll tell you, it stood the hair up on my arms too, because that is exactly what you would expect a child to say. What's that? I mean, you're holding a tape recorder in front of its little, little gurgling face, and so if it were to say something, that would be what it would say. The natural curiosity of a child. No, it was absolutely fascinating, and I bet a lot of other people feel just about the same way. You know, it's first exposure to something new. Wildcard line, you're on the air.
 
-[02:28:05] Caller 13:  
+[02:28:05] Caller 13 (Mike):  
 Hi, Art. This Mike in Kansas.
 
 [02:28:08] Art Bell:  
 Hi, Mike.
 
-[02:28:09] Caller 13:  
+[02:28:09] Caller 13 (Mike):  
 Hi. Great interview there earlier.
 
 [02:28:11] Art Bell:  
 Yeah, thank you.
 
-[02:28:12] Caller 13:  
+[02:28:12] Caller 13 (Mike):  
 About this sleep paralysis, I used to suffer from that.
 
 [02:28:16] Art Bell:  
 And was it as he described?
 
-[02:28:20] Caller 13:  
+[02:28:20] Caller 13 (Mike):  
 No, my symptoms were somewhat different. Although I, I did some of them were the same. For instance, the, I do think it has something to do with astro projection. I used to hear a hum and be able to actually feel a vibration at the top base of my spine in my head.
 
 [02:28:37] Art Bell:  
 Now you know a medical doctor might say it's a form of sleep sleep apnea that your your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the the humming and the vibration you feel. What do you think?
 
-[02:28:57] Caller 13:  
+[02:28:57] Caller 13 (Mike):  
 I don't think so. A couple other different symptoms I had. I wouldn't ever be able to see anything, but I could hear. You know, like if the radio was on, I could you know make out what they were saying and be able to repeat it when I woke up.
 
 [02:29:12] Art Bell:  
 Sure.
 
-[02:29:13] Caller 13:  
+[02:29:13] Caller 13 (Mike):  
 And as far as moving goes, I either had a choice I could drift back off into sleep, or I could fight it. You know, and if I really, really concentrated on one body part, I could move that one body part. But it would take everything I had.
 
 [02:29:29] Art Bell:  
 Maybe you just had partial paralysis.
 
-[02:29:32] Caller 13:  
+[02:29:32] Caller 13 (Mike):  
 No, the whole. I mean, I try to move my whole body at once, and it won't move. But yet, if I concentrated on just one little body part, I mean, I had to give it everything I had just to concentrate. I could move that one body part.
 
 [02:29:47] Art Bell:  
 That would frighten me. You see, though you were able to do something, he was not. No matter how he tried, you recall he said he couldn't move. And when he finally did get some movement, it wasn't real movement. His hand stayed in place, and it was as though he was lifting his arm or his hand out of its physical structure.
 
-[02:30:07] Caller 13:  
+[02:30:07] Caller 13 (Mike):  
 Well, when I first encountered this, it was very scary. But I was able, you know, like if I was laying on a couch next to the edge there.
 
 [02:30:15] Art Bell:  
 Right.
 
-[02:30:15] Unknown Speaker 4:  
-If
-
-[02:30:16] Caller 13:  
-I concentrate it real, real hard, I mean, you know, it seemed like it would take forever to do it. I could concentrate real hard and say I'm going to throw myself off this couch and catch myself, you know, in order to come out of it. You know, I had to. It was such as I wanted to come out of it so bad, but yet I couldn't, you know, move. You know, if I concentrate real hard, I could throw myself off the couch and, if I catch myself and then wake up.
+[02:30:15] Caller 13 (Mike):  
+If i concentrate it real, real hard, I mean, you know, it seemed like it would take forever to do it. I could concentrate real hard and say I'm going to throw myself off this couch and catch myself, you know, in order to come out of it. You know, I had to. It was such as I wanted to come out of it so bad, but yet I couldn't, you know, move. You know, if I concentrate real hard, I could throw myself off the couch and, if I catch myself and then wake up.
 
 [02:30:42] Art Bell:  
 Very scary.
 
-[02:30:43] Caller 13:  
+[02:30:43] Caller 13 (Mike):  
 One time I didn't remember to catch myself. Landed right on my
 
 [02:30:47] Art Bell:  
@@ -2764,43 +2590,31 @@ Face. All right, my friend. Thank you. I I have not had sleep paralysis, but I h
 [02:33:11] Art Bell:  
 Quickening. This is quickening material, and if you have children in the room, get them out. I'm serious, get children out of the room. I'm going to read this to you because it comes from a legitimate newspaper, the Orange County Register, but it is it's horrible. It's really horrible. And if this doesn't exemplify what we're going through as a society right now, I'll just read it. It's entitled " Woman's Death Caused by explosive in body. A naked woman found lying along a highway near Syracuse, New York, was killed by an explosive device that had been inserted into her body. The district attorney said, " This was a horrible, horrible way to die." William Fitzpatrick said all that on Tuesday. Carol Ryan, 42, of Syracuse, was found September 1st in Jamesville, outside Syracuse. She died at a hospital. An explosive had been inserted into her vagina and then detonated. Emergency workers who treated her were given counseling. Police said they had no suspects and asked for the FBI's help. Now, you tell me that we're not in one sick society. Who would do such a thing? West of the Rockies, you're on the air.
 
-[02:34:53] Caller 13:  
+[02:34:53] Caller 14 (Matt):  
 Hello, Arch.
 
-[02:34:54] Caller 14:  
+[02:34:54] Art Bell:  
 Hi.
 
-[02:34:55] Caller 13:  
-Hey,
-
-[02:34:55] Caller 14:  
-It's
-
-[02:34:55] Caller 13:  
-Matt from Idaho Falls.
+[02:34:55] Caller 14 (Matt):  
+Hey, it's Matt from Idaho Falls.
 
 [02:34:57] Art Bell:  
 Hi, Matt.
 
-[02:34:57] Caller 13:  
-K
-
-[02:34:57] Caller 14:  
-I D
-
-[02:34:57] Caller 13:  
-Man.
+[02:34:57] Caller 14 (Matt):  
+KID, man.
 
 [02:34:58] Art Bell:  
 Yes, sir.
 
-[02:35:00] Caller 14:  
+[02:35:00] Caller 14 (Matt):  
 A couple things. The reverse beat stuff was fascinating.
 
 [02:35:03] Art Bell:  
 Oh, yes, it was. I
 
-[02:35:06] Caller 14:  
+[02:35:06] Caller 14 (Matt):  
 Was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
 
 [02:35:12] Unknown Speaker 70:  
@@ -2809,55 +2623,52 @@ The
 [02:35:12] Art Bell:  
 Masking, yes.
 
-[02:35:13] Caller 14:  
+[02:35:13] Caller 14 (Matt):  
 Yeah, that was stairway to heaven. Had a couple interesting things.
 
 [02:35:17] Art Bell:  
 That's right.
 
-[02:35:17] Caller 14:  
+[02:35:17] Caller 14 (Matt):  
 That were quite clear.
 
 [02:35:18] Art Bell:  
 Yes.
 
-[02:35:19] Caller 14:  
+[02:35:19] Caller 14 (Matt):  
 But that was really interesting. The other thing, the main thing I wanted to touch on was living out here in conservative land. I'm kind of a rarity among a lot of my friends, but I really applauded his his deal to put aside some land in Utah, and I support that. And I also supported the oh, he kept that New World mine from Northern Yellowstone.
 
 [02:35:45] Art Bell:  
 Oh, yep. Look, I'm not totally oblivious to environmental concerns, but I can't say that I know enough about the land in Utah to know that all of that should have been put away.
 
-[02:36:00] Caller 14:  
+[02:36:00] Caller 14 (Matt):  
 Yeah,
 
 [02:36:00] Art Bell:  
 I know Bryce is one beautiful place. Oh, I wouldn't want to see it hurt.
 
-[02:36:04] Caller 14:  
+[02:36:04] Caller 14 (Matt):  
 And back to the thing about the the reverse speech. Don't you see that that sing-song quality? If you listen to it, doesn't it sound suspiciously like a whale song?
 
 [02:36:14] Art Bell:  
 Yes,
 
-[02:36:15] Caller 14:  
+[02:36:15] Caller 14 (Matt):  
 If you listen to it.
 
 [02:36:16] Art Bell:  
 Yes,
 
-[02:36:17] Caller 14:  
+[02:36:17] Caller 14 (Matt):  
 It's you know perhaps maybe you know scientists are going to have to look at the origins of speech going back a lot further than.
 
 [02:36:25] Art Bell:  
 I I think this is going to open up a line of research, and I I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion. Mm-hmm. It's there's something about it that rings true.
 
-[02:36:45] Caller 14:  
-Well, with the like you said, the ones with the little kids, you know, you know, you listen to it, you think, oh, you know, what a bunch of gibberish. But it was so queer backwards, and yes, again that sing-song
+[02:36:45] Caller 14 (Matt):  
+Well, with the like you said, the ones with the little kids, you know, you know, you listen to it, you think, oh, you know, what a bunch of gibberish. But it was so queer backwards, and yes, again that sing-song equality to it.
 
-[02:36:59] Unknown Speaker 71:  
-Equality to it.
-
-[02:36:59] Caller 14:  
+[02:36:59] Caller 14 (Matt):  
 Yes, was boy, I, you know, my thought was, boy, that almost sounds like a whale song.
 
 [02:37:04] Art Bell:  
@@ -2927,13 +2738,7 @@ Yes, sir.
 The fact that it, the the motion, she was describing the motion. I'd like to see that video if there's video of it, because I would like to know if, like, perhaps it's doing an eccentric.
 
 [02:40:38] Art Bell:  
-All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to Linda Moulton Howe earlier today. The video that was done at Redstone
-
-[02:40:48] Unknown Speaker 72:  
-In
-
-[02:40:50] Art Bell:  
-Alabama is in Linda's hands. It is being sent to me by a very fast method. Linda just got back home, and I will have that video in my hands shortly. The experiment done on the materials that were sent to me allegedly from the 1947 Roswell crash. It is a striking video. I am told when I get it, I am going to create some AVI files. I can do that and try and get them uploaded to the web page. I hope they can do that. I trust that it can be done. Nearly anything can these days, and I will create those AVI files and put them up there so you can all see the results of this experiment for yourself with one piece of arts parts. So I should have that in the next couple of days and might be able to get it up. Let's see today. Well, today is Friday, actually, isn't it? So I may not get it up until next week, but I guarantee you it is coming.
+All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to Linda Moulton Howe earlier today. The video that was done at Redstone in alabama is in Linda's hands. It is being sent to me by a very fast method. Linda just got back home, and I will have that video in my hands shortly. The experiment done on the materials that were sent to me allegedly from the 1947 Roswell crash. It is a striking video. I am told when I get it, I am going to create some AVI files. I can do that and try and get them uploaded to the web page. I hope they can do that. I trust that it can be done. Nearly anything can these days, and I will create those AVI files and put them up there so you can all see the results of this experiment for yourself with one piece of arts parts. So I should have that in the next couple of days and might be able to get it up. Let's see today. Well, today is Friday, actually, isn't it? So I may not get it up until next week, but I guarantee you it is coming.
 
 [02:42:54] Art Bell:  
 West of the Rockies, you're on the air.
@@ -2998,11 +2803,8 @@ Hi, Art.
 [02:45:35] Art Bell:  
 Yes.
 
-[02:45:35] Unknown Speaker 73:  
-I
-
 [02:45:35] Caller 17:  
-Can't believe I'm talking
+I can't believe I'm talking
 
 [02:45:36] Art Bell:  
 To you. Well, you are. Where are you?
@@ -3031,11 +2833,8 @@ I have suffered from that for as long as I can remember, and within the last yea
 [02:45:58] Art Bell:  
 Sure.
 
-[02:45:59] Unknown Speaker 74:  
-I
-
 [02:45:59] Caller 17:  
-Couldn't do anything else, and I started having that floaty feeling. Well, the the buzz in my head and that. You
+I couldn't do anything else, and I started having that floaty feeling. Well, the the buzz in my head and that. You
 
 [02:46:07] Art Bell:  
 Really? You too? Huh?
@@ -3052,55 +2851,52 @@ No, it was like it was more kind of a dark place, I guess. there were like color
 [02:47:40] Art Bell:  
 I I appreciate the call, and I can I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying.I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeins, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date. When, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, " No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
 
-[02:50:01] Caller 18:  
+[02:50:01] Caller 18 (Jane):  
 Hey, good morning.
 
 [02:50:02] Art Bell:  
 Good morning.
 
-[02:50:03] Caller 18:  
+[02:50:03] Caller 18 (Jane):  
 I'm Jane from Tennessee.
 
 [02:50:05] Art Bell:  
 Well, glad to have you, and I like your accent, Jane.
 
-[02:50:07] Caller 18:  
+[02:50:07] Caller 18 (Jane):  
 I want to make two three comments. The reverse speech that was very very interesting, but like a previous caller said, I got goosebumps also.
 
-[02:50:18] Unknown Speaker 4:  
-I
-
-[02:50:19] Caller 18:  
-Missed the first hour, and I want to ask a couple of quick questions.
+[02:50:18] Caller 18 (Jane):  
+I missed the first hour, and I want to ask a couple of quick questions.
 
 [02:50:22] Art Bell:  
 All right. Did
 
-[02:50:23] Caller 18:  
+[02:50:23] Caller 18 (Jane):  
 He say that his stutter led him into that line of work, like to study speech?
 
 [02:50:30] Art Bell:  
 That's correct. Yes. Obviously, he would be very very interested in speech patterns, and so that's what led him there. Sure.
 
-[02:50:37] Caller 18:  
+[02:50:37] Caller 18 (Jane):  
 Yeah. Okay. And did you? And then another caller said something about rock music and backward masking. Did y'all talk about that?
 
 [02:50:44] Art Bell:  
 We did, but it is not the same thing. Not the same thing. Most back masking is done intentionally.
 
-[02:50:50] Caller 18:  
+[02:50:50] Caller 18 (Jane):  
 Yes.
 
 [02:50:51] Art Bell:  
 All right.
 
-[02:50:52] Caller 18:  
+[02:50:52] Caller 18 (Jane):  
 I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing. Yes. Recently, I heard show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
 
 [02:51:09] Art Bell:  
 Yes,
 
-[02:51:10] Caller 18:  
+[02:51:10] Caller 18 (Jane):  
 You're you you are paralyzed. She said because if you didn't, you would get up and act out your dreams. So I don't know if that's the same thing that your other callers are talking about, but maybe they're just dreaming.
 
 [02:51:23] Art Bell:  
@@ -3109,13 +2905,13 @@ I I don't think so.
 [02:51:26] Unknown Speaker 75:  
 I've
 
-[02:51:27] Caller 18:  
+[02:51:27] Caller 18 (Jane):  
 Never had it. I hope it never happens to me.
 
 [02:51:29] Art Bell:  
 It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself. Yeah,
 
-[02:51:36] Caller 18:  
+[02:51:36] Caller 18 (Jane):  
 That was that was
 
 [02:51:38] Art Bell:  
@@ -3124,16 +2920,13 @@ Interesting.
 [02:51:39] Unknown Speaker 76:  
 Interesting.
 
-[02:51:39] Caller 18:  
-And then one other comment about the reverse speech when I think it was a fax. They said, did he ever study animals? Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say
-
-[02:51:55] Unknown Speaker 77:  
-That?
+[02:51:39] Caller 18 (Jane):  
+And then one other comment about the reverse speech when I think it was a fax. They said, did he ever study animals? Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
 Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You want to record your parrot?
 
-[02:52:02] Caller 18:  
+[02:52:02] Caller 18 (Jane):  
 Yeah, that'd be fun.
 
 [02:52:03] Unknown Speaker 78:  
@@ -3142,43 +2935,43 @@ Okay,
 [02:52:04] Art Bell:  
 That's
 
-[02:52:04] Caller 18:  
+[02:52:04] Caller 18 (Jane):  
 All I had this morning, and it was a really good show. Maybe you could have him again.
 
 [02:52:08] Art Bell:  
 Ah, no doubt. Yeah, Pollywanna cracker really means dumb, stupid human. I'm hungry. East of the Rockies, you're on the air.
 
-[02:52:17] Caller 19 (Dan):  
+[02:52:17] Caller 19:  
 Hi, this is Kristen Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it it helps quite a lot to move your neck if you if you feel the need to want to move much more quickly. But
 
 [02:52:37] Art Bell:  
 Well, a lot of people can't move at all.
 
-[02:52:40] Caller 19 (Dan):  
+[02:52:40] Caller 19:  
 Well, this has helped, but I've I found that moving my neck doesn't much faster. And the the it said that the energy comes in through your medulla oblongata at the the base of your your spine or the base your neck. I mean. And what did you
 
 [02:52:55] Art Bell:  
 Well, sir? What what did you think of the man who talked about the motor part of your brain and sleepwalking versus the intellectual part of your brain and sleep paralysis?
 
-[02:53:07] Caller 19 (Dan):  
+[02:53:07] Caller 19:  
 I don't know, but I believe your astral body resynchronizes with your physical body, and you just need to give it time.
 
 [02:53:14] Art Bell:  
 Well, right now my physical body has got to end the program.
 
-[02:53:18] Caller 19 (Dan):  
+[02:53:18] Caller 19:  
 Oh, thank you.
 
 [02:53:18] Art Bell:  
 Because that's it. So you you know what the honors are?
 
-[02:53:22] Caller 19 (Dan):  
+[02:53:22] Caller 19:  
 I believe so.
 
 [02:53:24] Art Bell:  
 Well, it’s been a while. All right. Well, let's hear your best shot.
 
-[02:53:27] Caller 19 (Dan):  
+[02:53:27] Caller 19:  
 Oh, good night, America.
 
 [02:53:30] Art Bell:  

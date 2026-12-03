@@ -2223,10 +2223,7 @@ I I don't remember what I said about five years ago.
 Well, you obviously don't, because there would be no reason. I appreciate you calling, sir, but there would be no reason to ship drugs to the contras. The contras are down. We're down in Nicaragua. The story, so that you have it straight, is that the guns were taken down to the contras, and then the drugs came back up. That's what people are saying, and that there, you know, certainly there was something to it. Certainly there have been various sting operations, even some dirty dealing, and no doubt some drug dealing. But as a general policy, I do not believe the U.S. government is pumping, as a matter of policy, all the drugs it can into America. No, I don't believe that. I never have bought into that. Here's another one, same category, art. What do you know about U.S. Marines? Thirty thousand of them in Australia collecting weapons from the civilians. Heard about it on another talk show the other day. They didn't go into detail. Jerry in Ventura. Answer is nothing. It's baloney. There is a big gun controversy going on now in Australia. But where do these groups get this crap about Americans going down there and collect guns from Australians? That's bull, absolute, unmitigated bull. And there's just a lot of this kind of stuff floating around, and the people responsible for it ought to be hogtied, as far as I'm concerned, because they make such wild allegations that the people have become numb to what really is going on and what should be looked at. Thirty thousand Marines collecting guns from God. First time caller line, you're on the air. Hello.
 
 [02:14:15] Caller 29 (Steve):  
-Yes, hi. This is Steve
-
-[02:14:17] Caller 29 (Steve):  
-From Sacramento.
+Yes, hi. This is Steve from Sacramento.
 
 [02:14:18] Art Bell:  
 Yes, Steve, how are you?

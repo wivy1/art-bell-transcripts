@@ -539,10 +539,7 @@ I would expect. And I, you know, I'm really not the company, although it stands 
 Boy, it's a hell of a way to have to establish credibility.
 
 [00:54:12] Edward A. Dames:  
-We can do it. We can
-
-[00:54:12] Edward A. Dames:  
-Do it in a minor way too by finding missing people and and reconstructing murder events, predicting the death of embryos, the dropping of the jet stream. It builds up.
+We can do it. We can do it in a minor way too by finding missing people and and reconstructing murder events, predicting the death of embryos, the dropping of the jet stream. It builds up.
 
 [00:54:25] Art Bell:  
 All right, I thought there were two good questions asked in the videotape, and so I will reask them here. One is, somebody said the pathogen business. Is it possible that that it is will occur or is occurring in some other timeline that that you're looking what you're looking at and getting regarding the pathogen will occur on you know some in some other dimension, some other alternative earth or time.
@@ -785,10 +782,7 @@ For instance, the idea of calendrical time, March 8th, 1997, has no meaning in t
 Sure.
 
 [01:29:42] Edward A. Dames:  
-So what we do as remote viewers is, once we lock on to an event and
-
-[01:29:47] Edward A. Dames:  
-We're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis a vis our star, the sun. Oh, fascinating! And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we we can extrapolate, we can interpolate the hour and the day.
+So what we do as remote viewers is, once we lock on to an event and we're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis a vis our star, the sun. Oh, fascinating! And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we we can extrapolate, we can interpolate the hour and the day.
 
 [01:30:17] Art Bell:  
 Oh, so you can really you can refine it. What a fascinating way to do so. All right. Since we're on the subject of L.A. and you're being heard in L.A., people there are concerned, not overwrought with, but concerned about the possibility of an earthquake. Do you know anything specific?
@@ -1151,10 +1145,7 @@ I'll say one thing, Art, and that is that our our children and their children wi
 I wonder if a future generation of Earth dwellers will thank whoever is sending this little package our way, or curse them and think of them now as we do the Nazis with their death camps? How will history, do you suppose, view what is going to occur, Ed?
 
 [01:57:59] Edward A. Dames:  
-Well, it's an interesting question from another perspective because time travel is very real in the future, and so many of the devices, objects, some manned, some unmanned, that we see in our skies and have for a couple of decades are
-
-[01:58:16] Edward A. Dames:  
-Actually ourselves, some of the our future selves coming back to take a look. So you know, you can add that to the complexity of the situation. How they actually will view us or do view us now is problematic.
+Well, it's an interesting question from another perspective because time travel is very real in the future, and so many of the devices, objects, some manned, some unmanned, that we see in our skies and have for a couple of decades are actually ourselves, some of the our future selves coming back to take a look. So you know, you can add that to the complexity of the situation. How they actually will view us or do view us now is problematic.
 
 [01:58:33] Art Bell:  
 Well, then that's got to be in in out past the out what you're calling the out years.
@@ -1370,10 +1361,7 @@ Yes, calling from Anchorage.
 Yes, sir.
 
 [02:14:27] Caller 5:  
-I think this Ed
-
-[02:14:29] Caller 5:  
-Dames is is
+I think this Ed Dames is is
 
 [02:14:30] Caller 5:  
 A phony.

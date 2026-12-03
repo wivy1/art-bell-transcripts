@@ -228,10 +228,7 @@ No, but my friend listens to your show, and he told me that you had mentioned th
 There were. Yes.
 
 [00:18:00] Caller 3:  
-Yeah, so that's why
-
-[00:18:01] Caller 3:  
-I was thinking maybe that's what it is.
+Yeah, so that's why I was thinking maybe that's what it is.
 
 [00:18:02] Art Bell:  
 Well, what does it look like?
@@ -1034,10 +1031,7 @@ Yes, indeed. Made for everyone.
 I'm listening.
 
 [00:50:06] Caller 14 (Dave):  
-This guy, friend of mine, told me after
-
-[00:50:08] Caller 14 (Dave):  
-He heard about it, couldn't get to sleep the night before. He kept counting. Sheep one, one, one.
+This guy, friend of mine, told me after he heard about it, couldn't get to sleep the night before. He kept counting. Sheep one, one, one.
 
 [00:50:21] Art Bell:  
 Yeah, the same one again and again and again. Dolly, Dolly, Dolly, Dolly, Dolly. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. First time caller line, you're on the air. Good morning.
@@ -3160,10 +3154,7 @@ Through
 The roof.
 
 [02:23:03] Caller 47:  
-I'm really impressed. But well, actually, I'm not really searching myself necessarily. But she sounded very tempting. I had to. I had to at least call
-
-[02:23:11] Caller 47:  
-And try.
+I'm really impressed. But well, actually, I'm not really searching myself necessarily. But she sounded very tempting. I had to. I had to at least call and try.
 
 [02:23:12] Art Bell:  
 She intentionally. She intentionally, I'm convinced, sounds that way.
@@ -4575,10 +4566,7 @@ Understand. But we're so much further north. See the sun, you know, the sun come
 Well, if I were driving, well, the sun isn't coming up at all yet.
 
 [03:05:06] Caller 66:  
-I understand that, but if you were driving and the sun was coming up east, if you were driving east, it would be coming up directly in
-
-[03:05:11] Caller 66:  
-Front of you.
+I understand that, but if you were driving and the sun was coming up east, if you were driving east, it would be coming up directly in front of you.
 
 [03:05:12] Art Bell:  
 Yes.
@@ -4748,10 +4736,7 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
 
 [03:10:32] Art Bell:  
-She is
-
-[03:10:33] Art Bell:  
-Classy, very classy, isn't
+She is classy, very classy, isn't
 
 [03:10:37] Art Bell:  
 She? You don't have to answer. There's no need

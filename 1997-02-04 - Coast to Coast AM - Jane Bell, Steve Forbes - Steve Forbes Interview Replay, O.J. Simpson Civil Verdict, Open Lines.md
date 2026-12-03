@@ -1875,10 +1875,7 @@ Hope it keeps.
 That's just do it. Is my attitude. Wild card, don't think about it, just do it. Wild card line, you're on the air with Art Ma Bell. Hi.
 
 [01:36:43] Caller 30:  
-Yes, Ma Bell. I want to thank you for your son. This
-
-[01:36:46] Caller 30:  
-Is an old lady that stays up all night listening to him, and then I sleep in the daytime. I
+Yes, Ma Bell. I want to thank you for your son. This is an old lady that stays up all night listening to him, and then I sleep in the daytime. I
 
 [01:36:51] Jane Bell:  
 Do the same thing.

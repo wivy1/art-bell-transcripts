@@ -1788,10 +1788,7 @@ Yeah, or even maybe airlines light.
 Airlines light. I kind of like Valium. Well, you know, five or ten
 
 [02:00:24] Caller 32 (Mark):  
-Milligrams less than the. Some of the other less pleasant. I mean,
-
-[02:00:28] Caller 32 (Mark):  
-The Phoenix, you know, rising out of ashes thing. Like, ouch.
+Milligrams less than the. Some of the other less pleasant. I mean, the Phoenix, you know, rising out of ashes thing. Like, ouch.
 
 [02:00:31] Art Bell:  
 Yeah.
@@ -2121,10 +2118,7 @@ From Nashville. Nashville, yes, sir. You're
 On the air.
 
 [02:18:56] Caller 38 (Darren):  
-Yeah, I was wanting
-
-[02:18:57] Caller 38 (Darren):  
-To call on your comment about the presidential promise.
+Yeah, I was wanting to call on your comment about the presidential promise.
 
 [02:19:01] Art Bell:  
 Oh yes. Well, what promise would you make to absolutely entice the American people a promise that you would not have to keep?

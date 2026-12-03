@@ -182,10 +182,7 @@ Oh, self hypnosis. It's very simple. In fact, you know, we've mentioned before. 
 Okay, give me a rough overview of of how that actually is achieved.
 
 [00:18:56] Bruce Goldberg:  
-All right. Very simply, for for somebody who's a novice who has no formal experience and who have not worked with you know most people who I who work with my tapes have never seen me in Los Angeles here. So what I would very simply do is have them take a deep breath and hold it for the count of say five or six or so, then let it out slowly. Take a second deep breath, maybe hold it for a count of ten. Now we're neutralizing their breathing,
-
-[00:19:16] Bruce Goldberg:  
-And then I would have them think of something pleasant. It doesn't matter whatever they consider pleasant, a mountain scene, a cave, but whatever they like, and then just simply repeat not a mantra so much. I don't like that, but something that some number or code word or something that they find familiar that's relevant to them that can help them block out the needless, you know, maniacal thought that they may have had prior to that. And then when their breathing is neutralized, once they are conditioned with a positive hypnotic cue, then they're going to enter into a little deeper phase of that alpha level, a daydream state, the natural level that we go through for four hours during the waking day and three hours at night. And then they can simply allow that to recharge, as people would do when they meditate or do yoga or do biofeedback or do any of the other alpha level techniques. So then they can simply use that to just program in positive thoughts or just use it to just tune out the world and to recharge themselves without allowing themselves to be exposed to negativity.
+All right. Very simply, for for somebody who's a novice who has no formal experience and who have not worked with you know most people who I who work with my tapes have never seen me in Los Angeles here. So what I would very simply do is have them take a deep breath and hold it for the count of say five or six or so, then let it out slowly. Take a second deep breath, maybe hold it for a count of ten. Now we're neutralizing their breathing, and then I would have them think of something pleasant. It doesn't matter whatever they consider pleasant, a mountain scene, a cave, but whatever they like, and then just simply repeat not a mantra so much. I don't like that, but something that some number or code word or something that they find familiar that's relevant to them that can help them block out the needless, you know, maniacal thought that they may have had prior to that. And then when their breathing is neutralized, once they are conditioned with a positive hypnotic cue, then they're going to enter into a little deeper phase of that alpha level, a daydream state, the natural level that we go through for four hours during the waking day and three hours at night. And then they can simply allow that to recharge, as people would do when they meditate or do yoga or do biofeedback or do any of the other alpha level techniques. So then they can simply use that to just program in positive thoughts or just use it to just tune out the world and to recharge themselves without allowing themselves to be exposed to negativity.
 
 [00:20:13] Art Bell:  
 I do, and so this would work, for example, after I've been exposed to a night of news.
@@ -529,10 +526,7 @@ Oh, as a matter of fact, I use it myself because you know, my office, most of my
 All right, Dr. Goldberg, stand by. Just a moment. We'll be right back to you. I'm still playing a little catch up here. GMX is a magnetic water conditioner that does work. I, you know, sometimes I don't know what else to say except to tell you, my experience. I know what I'm talking about. Trust me, it works. They came and installed it in my home. I was doubting Thomas. I wouldn't have paid a cent, and and I didn't. I'll be honest with you, I didn't. You know, obviously they wanted me to advertise it, but I kind of went for rump in barump when they came and put it in. But lo and behold, scaling build up on your faucet. Actually, you unscrew the aerator and look in there on your shower head, whatever. That will break up and go away. It's done by magnetic arrays. You'll have the most wonderfully conditioned water when it's all over, and you won't have to haul salt. You won't have to buy a big expensive machine that breaks down all the time. Mine always did, and it works. Now, you're probably going to hump in whatever city you're in, and so I'll tell you just this: you've got a 90 day money back, absolute, unqualified, unconditional guarantee. If it doesn't work in 90 days, you get your money back. It is six hundred dollars. That is a one time expense. It installs in ten minutes. You can take it with you, and so there you are. That's GMX. If you believe me, try it. Even if you don't try it, you've got ninety days to get your money back. And this is an absolute deadline. People at GMX are going to be taking a break in December, so you must know that the end of November is the last time that, with an order of GMX, you get a copy of my book, The Art of Talk, free of charge. The number to call is one eight hundred four zero six zero GMX. That's one eight hundred four zero six zero G M X. Many of you health conscious folks are familiar with antioxidants and their amazing health benefits. Now, vitamin C is probably the most famous of these. UCLA scientists found that antioxidant vitamin C can help avoid cancers, strokes, heart attacks, increase life expectancy an average of five years. Well, now there are new antioxidants on the market, and listen, scientists say they are twenty times more powerful than vitamin C and fifty times the power of vitamin E, another antioxidant. They're called pycnogenols, the super antioxidants. You want to remember that if you're a health conscious individual. Why? Well, according to Richard Passwater, PhD, and authority in the field, you're being bombarded by something called free radicals, toxins, environmental and otherwise, that break down cells, damage tissue, cause you to age faster, develop stiff joints and wrinkles sooner than you ought to. How can you fight these free radicals that bombard you every day? Antioxidants and pycnogenols are the most effective antioxidant you can buy today. To order this amazing new food supplement, I'm taking, call the folks at Health Naturally at one eight hundred eight five six one one one nine. These pycnogenols are pharmaceutical grade, made from ninety five percent pure grape seed extract. It's the very purest on the market, giving you the most benefits. Call one eight hundred eight five six one one one nine. That's one eight hundred eight five six one one one nine. All right, again, I'm going to bore in on this, Dr. Goldberg. Question for you about dreams: How is one to delineate, or can you, between a dream that involves something, some sort of precognition, or some viewing of something that occurred in the present or past, and absolute random firing of synapses that result in some sort of weird story that scares you or makes you happy? In other words, a ridiculous, made up in the brain dream.
 
 [00:56:02] Bruce Goldberg:  
-Okay. Well, first, one of the keys that I use is naturally the history of you having these. If you have a dream, or let's just say a content dream that is repetitive, that you're getting over and over again, that is by all definition, even my harshest antagonists and critics will admit that's the subconscious mind trying to tell you something. Now you're looking at the accuracy of it. Obviously, if you have a history of these that are repeated and they come true, well, you've got a good ratio. If it's just a one-shot deal, then I wouldn't worry too much about it. Let me show you a scientist who actually did this to show you how we talk about remote viewing. One of the biggest names in remote viewing is Russell Targ. He used to be at SRI. Russell Targ, in the early ' 80s, he wrote a book called The Mind Race with Keith Harary about his work up there. What he did was when he left SRI because he didn't like the government getting their grubby little hands on, Department of Defense mostly, and controlling the projects, mostly for negative uses. Of course, they were trying to train CIA agents to go into remote view into Moscow and pick up secrets from the behind closed doors there. Well, what he found out was that after he left there, he used this technique himself, and this was written up in the Wall Street Journal of all places. He he did the remote viewing to get to go into the future. This is a time concept again,
-
-[00:57:07] Bruce Goldberg:  
-And he found out silver futures results. He won a hundred thousand dollars and made a hundred thousand dollars on silver futures on a way very different than the way Hillary Clinton did with other with ticker.
+Okay. Well, first, one of the keys that I use is naturally the history of you having these. If you have a dream, or let's just say a content dream that is repetitive, that you're getting over and over again, that is by all definition, even my harshest antagonists and critics will admit that's the subconscious mind trying to tell you something. Now you're looking at the accuracy of it. Obviously, if you have a history of these that are repeated and they come true, well, you've got a good ratio. If it's just a one-shot deal, then I wouldn't worry too much about it. Let me show you a scientist who actually did this to show you how we talk about remote viewing. One of the biggest names in remote viewing is Russell Targ. He used to be at SRI. Russell Targ, in the early ' 80s, he wrote a book called The Mind Race with Keith Harary about his work up there. What he did was when he left SRI because he didn't like the government getting their grubby little hands on, Department of Defense mostly, and controlling the projects, mostly for negative uses. Of course, they were trying to train CIA agents to go into remote view into Moscow and pick up secrets from the behind closed doors there. Well, what he found out was that after he left there, he used this technique himself, and this was written up in the Wall Street Journal of all places. He he did the remote viewing to get to go into the future. This is a time concept again, and he found out silver futures results. He won a hundred thousand dollars and made a hundred thousand dollars on silver futures on a way very different than the way Hillary Clinton did with other with ticker.
 
 [00:57:17] Art Bell:  
 Now you're talking. But
@@ -582,10 +576,7 @@ That's what we call it.
 It's a it's
 
 [00:59:36] Bruce Goldberg:  
-A
-
-[00:59:36] Bruce Goldberg:  
-Statement that is made by several different sources. Actually, hundreds of them over the last 18 years of people who do not know each other or have had or do have any contact with each other now. That's what we call corroboration.
+A statement that is made by several different sources. Actually, hundreds of them over the last 18 years of people who do not know each other or have had or do have any contact with each other now. That's what we call corroboration.
 
 [00:59:49] Art Bell:  
 Well, that is what we call it. That's right. All right. Let's take a couple calls, shall we? Sure. All right. East of the Rockies. You're on the air with Dr. Goldberg. Hi.
@@ -672,7 +663,13 @@ East Coast actually was East Coast. The only things that I have heard have been 
 Okay.
 
 [01:04:18] Art Bell:  
-You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi. Hello. This is Fritz from Phoenix. Hi, Fritz.
+You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
+
+[01:04:28] Caller 4 (Fritz):  
+Hello. This is Fritz from Phoenix.
+
+[01:04:29] Art Bell:  
+Hi, Fritz.
 
 [01:04:30] Caller 4 (Fritz):  
 I'm a firm believer in regression. There's a lot of evidence. There's no no question about it. But the phenomena of hypnotic regression, which breaking through so strongly the last the last ten years, Dr. Goldberg, come up with a headliner for the next six months. Oh, that's good. Come up with a headliner. Let me
@@ -699,10 +696,7 @@ Times next week. See, I don't do that.
 That makes sense. Yeah, you're helping people at a personal.
 
 [01:07:01] Bruce Goldberg:  
-I'm a
-
-[01:07:02] Bruce Goldberg:  
-Clinician, not a researcher.
+I'm a clinician, not a researcher.
 
 [01:07:03] Art Bell:  
 I understand. Wildcard line, you're on the air with Dr. Goldberg. Hi.
@@ -732,19 +726,10 @@ Oh, I remember that.
 Yes, yes. Yes, and that also I was a singer, a lawyer, and also a judge.
 
 [01:07:42] Bruce Goldberg:  
-You may have
-
-[01:07:44] Bruce Goldberg:  
-Known. Oh, he was the electronic expert of my Atlanta.
+You may have known. Oh, he was the electronic expert of my Atlanta.
 
 [01:07:48] Bruce Goldberg:  
-He was the one who caused the
-
-[01:07:49] Bruce Goldberg:  
-Blowup for the last time it went down. But that's beside
-
-[01:07:50] Bruce Goldberg:  
-The point.
+He was the one who caused the blowup for the last time it went down. But that's beside the point.
 
 [01:07:51] Caller 5 (Diane):  
 Absolutely. I just went up to Washington D.C. here recently and was at United Nations conference. I'm also known as a visionary. And when we had some speakers up there, you know, FDR, they spoke about FDR and of course Elizabeth or Eleanor Roosevelt. And FDR was clairvoyant, and I saw several things as speakers were speaking there.
@@ -1001,10 +986,7 @@ Well, you see, I I tell you, actually, you could. No, I couldn't.
 If I work with you, if I was in the same room with you, if I was like, if I was in Pahrump, or if I was in wherever you're doing the studio now, if I if we were in the same room together, this could do. I'll tell you what I'll do. I'll tell you something that I will I will do. I will. This is like think of it as a Christmas present. I will send out in tomorrow's mail a cassette album that I have with all my tapes with regression, progression, out of body experience, soul plane ascension, age regression, etc. I will send you a complete series of the tapes which you can use yourself in the privacy of your own home. You can use it on one of your fancy radios that you advertise.
 
 [01:18:46] Art Bell:  
-Now that I might be able
-
-[01:18:47] Art Bell:  
-To do.
+Now that I might be able to do.
 
 [01:18:47] Bruce Goldberg:  
 Seriously, you could do it by yourself, and and then you could have your own experience. With anybody watching you, there's no performance pressure. You can do it, and whatever you consider to be quiet, and and you can do it. In fact, the the the magical the the number of the universe is one eight hundred karma for you.
@@ -1178,10 +1160,7 @@ Well, I'm just referring to the biblical reference of of the world ending and wh
 Know it. Well, on the other hand, though biblically, Doctor, it does describe such events prior to the return of right. Of
 
 [01:32:43] Bruce Goldberg:  
-Course, it does. But but the point is that even even even Nostradamus, when he talks about his form of an Armageddon, even he talks about how going into the year twenty one something after a major nuclear war, which of course didn't happen because it was supposed to begin in nineteen eighty eight according to Nostradamus in May, that it was a very positive, beautiful world, and the 21st century was beautiful, et cetera. Even he said that, which the Bible does too. After the Armageddon, so to speak. What that
-
-[01:33:07] Bruce Goldberg:  
-Means is reversed. People don't get that. All they get this is this is the calls I get. You have to be from my perspective. The calls I get are people who are shaking on the phone. Their voices are hoarse. I'm saying. They're sitting there looking for their Prozac, you know, and they're saying, " Doctor, my life is over. What am I going to do? I don't know if I can see you. You may be the last person on the earth. I say this to. I mean, when I hear that, I see myself. I've got a responsibility here.
+Course, it does. But but the point is that even even even Nostradamus, when he talks about his form of an Armageddon, even he talks about how going into the year twenty one something after a major nuclear war, which of course didn't happen because it was supposed to begin in nineteen eighty eight according to Nostradamus in May, that it was a very positive, beautiful world, and the 21st century was beautiful, et cetera. Even he said that, which the Bible does too. After the Armageddon, so to speak. What that means is reversed. People don't get that. All they get this is this is the calls I get. You have to be from my perspective. The calls I get are people who are shaking on the phone. Their voices are hoarse. I'm saying. They're sitting there looking for their Prozac, you know, and they're saying, " Doctor, my life is over. What am I going to do? I don't know if I can see you. You may be the last person on the earth. I say this to. I mean, when I hear that, I see myself. I've got a responsibility here.
 
 [01:33:29] Art Bell:  
 All
@@ -1258,26 +1237,23 @@ Just like the Poseidon Adventure. When they follow the doctor, they wound up dro
 [01:42:50] Art Bell:  
 Know. All right. East of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
 
-[01:42:54] Unknown Speaker 12:  
-Hey. I have a question for the doctor. Sure.
+[01:42:54] Caller 10:  
+Hey. I have a question for the doctor.
 
-[01:42:56] Art Bell:  
-Where are you?
+[01:42:55] Art Bell:  
+Sure. Where are you?
 
-[01:42:56] Unknown Speaker 12:  
+[01:42:56] Caller 10:  
 Lubbock.
 
 [01:42:57] Art Bell:  
 Lubbock. Texas. Lubbock, Texas.
 
-[01:42:58] Unknown Speaker 12:  
+[01:42:58] Caller 10:  
 Yes. Have you ever done a past life regression where the person has been someone in the time of when the Bible, when the stories in the Bible were written?
 
 [01:43:09] Bruce Goldberg:  
-Well, actually, I've done people who I've done regressions more New Testament than Old Testament. I don't know anybody who hung around with Moses or Abraham, but I do. I do have work with people who were around, and actually, some people actually saw Christ crucified. So the New Testament stories are much more relevant to what people have reported to me in
-
-[01:43:26] Bruce Goldberg:  
-Past life.
+Well, actually, I've done people who I've done regressions more New Testament than Old Testament. I don't know anybody who hung around with Moses or Abraham, but I do. I do have work with people who were around, and actually, some people actually saw Christ crucified. So the New Testament stories are much more relevant to what people have reported to me in past life.
 
 [01:43:27] Caller 10:  
 Oh, thank you. Sure.
@@ -1289,10 +1265,7 @@ All right. Thank you. Well then, Christ crucified in all past lives, Doctor, or 
 Well, see, this is where we-in reality, see-we don't know the answer to that. The theoretical basis here is that it's not necessarily in every single one. I know. Just like it wasn't killed in every single parallel universe.
 
 [01:43:45] Art Bell:  
-Well, that's what I'm trying to
-
-[01:43:46] Art Bell:  
-Cause you trouble here. In other words, if the future is variable, then why is not the past? The past
+Well, that's what I'm trying to cause you trouble here. In other words, if the future is variable, then why is not the past? The past
 
 [01:43:51] Bruce Goldberg:  
 Actually is. The problem with the past being changeable is what quantum physics says, and they prove this by very complicated mathematical equations. Is that the more observable the event, as in the media, like everybody covered the Lincoln assassination as well as the Kennedy, then you can't change that. Whereas the future, by our definition, is not observed. Therefore, we can change it. So there are parallel universes in the past too, but because events are observed the more observed they are, the less you can change them.
@@ -1423,10 +1396,7 @@ I know. I know. It'll probably get me. West of the Rockies, you're on the air wi
 Yes. Through your studies, what is the most unusual dreams that you have encountered, and what made you get into the field of dreams? All right.
 
 [01:48:58] Bruce Goldberg:  
-Well, the most unusual dreams were the light people that I mentioned earlier about people who were pure light as extraterrestrials, and this was their first life on Earth. They were so restricting and so difficult for the patient that I investigated those a lot further. And about five percent of my regressions are light people regressions. Their dreams themselves were simply came up as a subsequent side effect to doing the past life regressions with my patients in the waking state or the hypnotic level. Only after I started doing it, developed the practice, that people start saying, you know, Doctor, I had this weird dream of me, and it looked like I was in a Greek outfit, and during the you know the Battle of Troy here and then I started correlating the dreams, the sneak previews, and then of course doing a lot of reading research with the pre-cognitive dreams, the out-of-body experiences, near-death experiences, the the idea of psychic dreams, if you will, pre-cognitive as we call them, and the idea of lucid dreaming, which is a whole other topic too. That also came up as a result of doing the work. You really can't do this field and be an expert and not deal with dreams because it's part of everything. Any psychotherapist if they don't deal with dreams in some way, they're just missing the
-
-[01:49:59] Bruce Goldberg:  
-Boat.
+Well, the most unusual dreams were the light people that I mentioned earlier about people who were pure light as extraterrestrials, and this was their first life on Earth. They were so restricting and so difficult for the patient that I investigated those a lot further. And about five percent of my regressions are light people regressions. Their dreams themselves were simply came up as a subsequent side effect to doing the past life regressions with my patients in the waking state or the hypnotic level. Only after I started doing it, developed the practice, that people start saying, you know, Doctor, I had this weird dream of me, and it looked like I was in a Greek outfit, and during the you know the Battle of Troy here and then I started correlating the dreams, the sneak previews, and then of course doing a lot of reading research with the pre-cognitive dreams, the out-of-body experiences, near-death experiences, the the idea of psychic dreams, if you will, pre-cognitive as we call them, and the idea of lucid dreaming, which is a whole other topic too. That also came up as a result of doing the work. You really can't do this field and be an expert and not deal with dreams because it's part of everything. Any psychotherapist if they don't deal with dreams in some way, they're just missing the boat.
 
 [01:49:59] Art Bell:  
 All right, good. East of the Rockies. Not a lot of time. You're on the air with Dr. Goldberg. Hi.

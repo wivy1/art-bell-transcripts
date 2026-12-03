@@ -1199,21 +1199,33 @@ He had a good. He had a good point, and we'll be right back to you, Michelle. Mi
 Awake.
 
 [01:18:19] Art Bell:  
-Yeah, that's right. It's getting late. First time caller line. You're on the air with Michelle LaVigne. Hello, Art. Hi. Where are you? This is Ed. I'm from San Diego.
+Yeah, that's right. It's getting late. First time caller line. You're on the air with Michelle LaVigne.
 
-[01:18:27] Caller 8:  
-Hi, Ed. Hi. Nice to get through to you. I have a couple questions. Actually, just one major theme for Michelle, who actually I think Michelle, you there?
+[01:18:23] Caller 8 (Ed):  
+Hello, Art.
+
+[01:18:24] Art Bell:  
+Hi. Where are you?
+
+[01:18:25] Caller 8 (Ed):  
+This is Ed. I'm from San Diego.
+
+[01:18:27] Art Bell:  
+Hi, Ed.
+
+[01:18:27] Caller 8 (Ed):  
+Hi. Nice to get through to you. I have a couple questions. Actually, just one major theme for Michelle, who actually I think Michelle, you there?
 
 [01:18:35] Michelle LaVigne:  
-Yeah,
+Yeah, I'm here.
 
-[01:18:35] Caller 8:  
-I'm here. Hi. You're one of the most amazing abductee people I've heard interviewed yet. You seem to have, you know, quite a clear picture of this whole thing. So, you know, you described kind of a collegial atmosphere among, you know, people supposedly humans that you ran into in your experiences, right?
+[01:18:35] Caller 8 (Ed):  
+Hi. You're one of the most amazing abductee people I've heard interviewed yet. You seem to have, you know, quite a clear picture of this whole thing. So, you know, you described kind of a collegial atmosphere among, you know, people supposedly humans that you ran into in your experiences, right?
 
 [01:18:55] Michelle LaVigne:  
 Mm-hmm. In some cases, yes.
 
-[01:18:57] Caller 8:  
+[01:18:57] Caller 8 (Ed):  
 Have you ever met and talked to these people?
 
 [01:18:59] Michelle LaVigne:  
@@ -1237,7 +1249,7 @@ We don't have much time, and I think the caller had another question.
 [01:21:06] Michelle LaVigne:  
 Okay.
 
-[01:21:06] Caller 8:  
+[01:21:06] Caller 8 (Ed):  
 My question was, I think you covered it pretty much all, except I'm just curious to know if this has actually happened to you personally. You've actually met people that you have been in love with. Yeah. Yeah.
 
 [01:21:16] Michelle LaVigne:  
