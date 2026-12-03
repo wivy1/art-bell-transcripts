@@ -1,0 +1,2470 @@
+**Program:** Coast to Coast AM  
+**Date:** 1996-07-23  
+**Host:** Art Bell  
+**Guest:** Vincent Bugliosi  
+**Topics:** O.J. Simpson Trial, TWA Flight 800, Open Lines  
+
+[00:00:29] Art Bell:  
+From the high desert and the Great American Southwest. I bid you all good evening, good morning across all these many time zones, stretching from the Tahitian and Hawaiian island chains eastward over flyover country to the U.S. Caribbean. Well, that's the Caribbean. Actually, not all ours. The U.S. Virgin Islands. Good morning. Down into South America, north to the pole. Worldwide on the internet. This is Coast to Coast AM. Top of the morning, as promised. Coming in a moment, Vincent Bugliosi, author most recently of the number one New York Times bestseller, Outrage. Just made the New York Times bestseller list, Outrage, and/or the five reasons why O.J. Simpson got away with murder. So that coming up in just a moment.
+
+[00:02:19] Art Bell:  
+All right, here we go. Vincent Bugliosi received his law degree in 1964 from the UCLA Law School, where he was president of his graduating class. In his career as a prosecutor for the Los Angeles County DA's office, he won-get this, folks-105 out of 106 felony jury trials. Wow. His most famous trial, the Charles Manson case, which became the basis of that book Helter Skelter, and you know of that. But even before the Manson case, in the television series, the DA actor-remember Robert Conrad-patterned his starring role, after Bugliosi, both *Helter Skelter* and his subsequent *Till Death Us Do Part* won Edgar Allan Poe Awards for best true crime book of the year. Bugliosi's most recent true crime book, *And the Sea Will Tell*, was number one on the New York Times hardcover bestseller list. All three books have been adapted for network television. Now comes *Outrage* or *The Five Reasons Why O.J. Simpson Got Away with Murder*. And congratulations, Mr. Bugliosi, number one on the New York Times bestseller list. Gee, congratulations!
+
+[00:03:39] Vincent Bugliosi:  
+Yeah, the past two weeks it's been number one in the country on the New York Times bestseller list. We don't know what it's going to be this coming week.
+
+[00:03:45] Art Bell:  
+You never know, but any week at all is a good week.
+
+[00:03:48] Vincent Bugliosi:  
+Appreciate that.
+
+[00:03:50] Art Bell:  
+You believe, summing up, that the jury in the Simpson case wasn't smart. The judge was bad.
+
+[00:03:58] Vincent Bugliosi:  
+Right.
+
+[00:03:59] Art Bell:  
+The prosecution was atrocious.
+
+[00:04:01] Vincent Bugliosi:  
+Right.
+
+[00:04:01] Art Bell:  
+And as far as the so-called dream team is concerned, quoting from your book, " quote In fact, it was only the greater incompetence of the prosecution that saved Cochran, Shapiro, Bailey, Scheck at all from defeat."
+
+[00:04:13] Vincent Bugliosi:  
+Yeah.
+
+[00:04:14] Art Bell:  
+So you really believe all that?
+
+[00:04:17] Vincent Bugliosi:  
+Yeah. Not only do I believe it, not only do I allege it, but anyone who reads the book is almost compelled to go along with those conclusions. Because if there's one thing about me, Art, that I never do, I never make a charge without supporting it, and I have a tremendous amount of support for everything that I say. I don't just say something without giving four or five examples to support what I'm saying. When I talk about the incompetence of the prosecution in this case, it's page after page after page. There's just no way that anyone could read this book without coming to the same conclusion. And it's because of these revelations, these shocking revelations of incompetence in in my book, Outrage, that the word of mouth has been such that the book has shot up to number one in the country. Because heretofore, the American people have been blaming the jury for this verdict, and of course, the jury was very bad. Don't get me wrong on that at all. Very, very bad. The many have been blaming the LAPD, claiming the LAPD botched the case before it came to trial.
+
+[00:05:14] Vincent Bugliosi:  
+But the main reason why this case was lost was the unbelievable incompetence of the prosecution in this case. And you have to realize, Art. I think you know my background. I'm very pro-prosecution. No one in this country was more supportive of these prosecutors than I was throughout the entire case. I mean, I even sent them a telegram on the morning of their summation, trying to pump them up. But I had a an option here: either not do the book, and actually I was talked into doing it by my editor, and I'm happy now that he did, or write the book and be candid. And this is a very serious charge that I'm making against the prosecution in this case. But I support it in spades. There's just just no question about it.
+
+[00:05:50] Art Bell:  
+Unbelievably incompetent.
+
+[00:05:51] Art Bell:  
+I sat there and watched every moment of the trial. Lost a lot of sleep over it. I presume you pretty much did as much as you could. The same thing. Yeah. you sit there, sort of beating your fist against the wall about half?
+
+[00:06:02] Vincent Bugliosi:  
+Well, you know, I also got on radio and TV. I kept it to a minimum, but I got on radio and TV and said many of the things that I'm saying in the book now. So this is not Monday Morning Quarterback, but I get on radio and television and say they've got to offer some of this evidence, this very, very incriminating evidence. It was a conventional type of evidence that lay people-you don't even have to be very bright-lay people have been consistently basing verdicts of guilty on for the past two centuries. It's a type of evidence that is automatically associated, even by people of rather low intelligence, with guilt. DNA is very good evidence. Don't get me wrong, and I'm not criticizing the prosecution for presenting DNA evidence in this case. But DNA is very complex, very difficult to understand. It was almost alien to this jury, but evidence like Simpson taking off when he was being charged with these murders, and their finding in his possession a gun, a passport, a cheap disguise, several fresh changes of underclothing, and and and Cowlings as a driver, eight thousand seven hundred fifty dollars in cash on him, which he proceeds to tell the police that Simpson had given him inside the Bronco. That type is automatically associated by lay people with guilt. Yet it was not offered to this jury. The jury never saw that evidence.
+
+[00:07:14] Art Bell:  
+None of the low speed stuff. Dominick Dunne, the respected writer, has publicly stated why the prosecution didn't present that evidence. He says through his sources that he's aware of taped conversations of Simpson during the Bronco chase, where he's talking on a cellular phone, sobbing, crying, claiming to be an innocent man who's been framed, is that why they didn't use it?
+
+[00:07:35] Vincent Bugliosi:  
+No, he didn't say framed. No, no, absolutely not. No, no. Dominick is partly true there. He was denying guilt, but big deal, big deal. It means nothing when someone is charged with murder and they deny guilt. Of course, they're going to deny guilt. Who in the world expects them to confess? That is the reason, by the way, that the prosecution did not offer that evidence, nor did they offer a suicide note, which absolutely reeked with guilt. I mean, show me an innocent person charged with murder who would write a note like that.
+
+[00:08:07] Art Bell:  
+So they were afraid of it.
+
+[00:08:08] Vincent Bugliosi:  
+Well, yeah, but but but for the wrong reasons. In the suicide note, Simpson denies guilt too. Also, the 32 minute interrogation of Simpson the day after the murders.
+
+[00:08:19] Art Bell:  
+Right.
+
+[00:08:20] Vincent Bugliosi:  
+Incidentally, I have the. I was able to get a hold of the audio of that 32 minute interrogation, and I've transcribed it, and it's in an appendix of the book. It's the only book on the Simpson case that has the interrogation in it, where he admits dripping with blood on the night of these murders has no idea how he got cut, but in that interrogation he also denies guilt, and the prosecutors, you're right, they kept that out. They kept that out. All of that because they didn't. This is what they said, and you can't make this up. It's too far out to make up. Darden says it in his book. They didn't want the jury to hear Simpson denying guilt without us taking the witness stand. But aren't the jury already knew that Simpson had denied guilt? I mean, they knew he pled not guilty. That's why they were having a trial for Pete's sake. I mean, if the guy had confessed, if he had pled guilty, there would not have been a trial. You're going to keep out extremely powerful evidence like this just to prevent the jury from hearing something that they already know. That's mind-boggling. And this is the mentality of these prosecutors. Good people, the good guys lost here. This is the mentality of these people who are representing the state in the Simpson case. And people wonder why this guy's out in the golf course with a smile on his face. You're going to keep out, for instance, the passport, the cheap disguise, several fresh changes of underclothing, and the fact that Cowlings has all this money on him, which Simpson gave him all this cash because he's denying guilt. Because he's denying guilt. I mean, the jury doesn't know that he's denying guilt. Why are they having a trial? It's mind-boggling.
+
+[00:09:45] Art Bell:  
+All right. What about the civil trial? Now, all of this that didn't come out in that trial will come out. Will it not in the civil trial?
+
+[00:09:51] Vincent Bugliosi:  
+I can give you a virtual 100% guarantee that the plaintiffs' lawyers, like Daniel Petrocelli, whom I've spoken to, they will be offering that evidence. Anyone would offer that evidence. Why these prosecutors didn't? Why they're so incompetent? I don't know. Because I keep hearing that around the country. Well, why are they so incompetent? Why didn't they do this? And I can't tell them. I mean, it's like asking me why are Michael Jordan and Larry Bird great basketball players. I can't tell you why. I can tell you that they are, but the genesis of why they're so great, I don't know. But yeah, that evidence will be offered, like virtually any other prosecutor in the country would have done if they had handled the case. That evidence will be offered during the civil trial, and I'm very confident that there will be a judgment against Simpson in that civil trial. The question is whether he's already spirited his money out of the country, and they're going to be able to collect on the judgment. That's the real problem.
+
+[00:10:42] Art Bell:  
+Darden and Clark both had a very in-your-face kind of presentation, and a lot of people translated that to competence. And they apparently didn't look a little bit deeper at some of the things we just talked about with regard to the evidence not presented.
+
+[00:10:56] Vincent Bugliosi:  
+Well, actually, they were not in the face. They should have been a lot more in the face. They were much too casual and laid back. They were extremely casual and laid back. They may have been a little in the face outside the presence of the jury when they were talking to Judge Ito. In front of this jury, they couldn't possibly have been more diffident. Imagine in your eyes what this guy Simpson did to these two victims-viciously stabbing them to death, you know, their lifeblood draining out of them. The horror and the fright in their eyes, the last moments when they were trying to survive. Imagine that. Now imagine, now imagine, Marcia Clark during jury selection telling this jury, " Well, this thought is in your mind that I just told you he is such a sympathetic guy." Okay. Then telling the jury, " This is not a fun place for me to be." I'm not making this up. This stuff is in the transcript. If she tells the jury, " This is not a fun place for me to be," Art, that's like telling the jury, " You know, I really don't want to be prosecuting this guy, but I've been assigned the case. So what can I do?" Then she tells the jury, " You may not like me for bringing this case. I'm not winning any popularity contest for doing so. Art psychologically, nothing could be worse than to tell a jury that you're not winning any popularity contest. Because if you're telling them that, that's like telling them the majority of people outside that courtroom don't even want this guy to be prosecuted. And by necessary extension, if they come back with a verdict of guilty, they're going against the majority of people. Darden, in his final summation, unbelievably telling the jury, nobody wants to hurt this guy. We don't. There's nothing personal here, but the law is the law. If you're telling the jury that nobody wants to hurt this guy, Art, you're telling them that virtually everyone outside that courtroom is pulling for him.
+
+[00:12:39] Art Bell:  
+So in essence, she did set up a popularity contest by saying that one which she lost.
+
+[00:12:44] Vincent Bugliosi:  
+Mm-hmm. Yes. very a very good articulation. But they were not forceful at all. The prosecution has the burden of proof, and it's difficult to meet that burden if you're not forceful. They were not forceful. Here's Darden in a summation telling the jury, on this question of whether Mr. Simpson is guilty or not guilty, that's a tough question, and I'm glad I'm not in your shoes. Art, do you realize what that what that that is saying? That's almost telling the jury that this is a reasonable doubt case, and and the prosecutor should be conveyed to the jury. Of course, that that the evidence of guilt is so overwhelming that you folks didn't have any difficulty at all coming back with a guilty verdict. And here's Darden saying, " Boy, that's a tough question. I'm glad I'm not in your shoes." It's beyond incompetence, Art. The the book has many many instances where we're getting into the area of unprecedented, unheard of, bizarre, unique, and it's because of these revelations that the media did not see. The media was seeing what they expected to see, and what they expected to see was competent prosecutors taking care of business. They didn't see what was actually in front of them. Now that they're seeing, the American people are seeing what actually happened during this trial. This is why the word of mouth on Outrage is such that it shot to number one.
+
+[00:13:49] Art Bell:  
+Sure, Clark. Obviously, at the beginning of the case, thought she had a slam dunk case, right?
+
+[00:13:54] Vincent Bugliosi:  
+Right.
+
+[00:13:55] Art Bell:  
+Do you think at any point during the case she realized, or did she never realize that it was becoming less and less slam dunk as they went along?
+
+[00:14:04] Vincent Bugliosi:  
+Well, you know, I wasn't down there, but by everyone I've spoken to near the end, they were very, very worried, and they would have settled for a hung jury at the end. But at the beginning, you're right; she thought it was a slam dunk case, right? But not at the end. Not at the end.
+
+[00:14:15] Art Bell:  
+Darden has accepted blame for that whole glove bit,
+
+[00:14:19] Vincent Bugliosi:  
+Right?
+
+[00:14:19] Art Bell:  
+Pretty much. Is it totally his fault, or should Clark have stood in his face and said no?
+
+[00:14:25] Vincent Bugliosi:  
+Well, Clark was the chief prosecutor, and the co-prosecutor was a Darden. Clark knew about what was going to happen. She apparently was opposed to it, but not enough to say no. You can't do this. If she had intervened and said no, you're not going to do that. It would not have happened. Here's another area now of unbelievable incompetence. We've everyone's talked in the country about the fact that even a first-year law student is not going to conduct a serious experiment in court like this that could backfire on you without knowing what the results going to be in advance. Everyone knows that. But there's another aspect of that glove demonstration that no one's talked about, and I talk about it in the book. That's perhaps even more incompetent, and it goes. It goes to the next issue. The first issue is you don't conduct the experiment unless you know what's going to happen in advance. The second issue is if you do conduct the experiment, how do you conduct it? Now, it was the position of Darden and Clark that even though those gloves had shrunk, and even though Simpson was wearing latex gloves, they still would have fit him if Simpson hadn't prevented the fit by the way he positioned his hands and fingers when he was putting the gloves on. In fact, Darden argued to the jury Simpson faked it. He used the word Simpson faked it. Those gloves are were extremely important pieces of evidence, and as a prosecutor, you don't turn over any evidence in any case to the defendant of all people in the face of this earth and have him tell you if there's a match. Obviously, what you do if you want to find out if there's a fit, you have a third party put the gloves on him, feeling his hands and fingers along the way to make sure he doesn't do anything to inhibit the fit. Let me give you a parallel. It's not the best parallel, but I think it illustrates the point. Say the police find a gun on someone's person or in their home, and they suspect it's the murder weapon. Well, what they do, of course, they test fire the weapon, and then they take the test fire bullets and they put it under a comparison microscope with the evidence bullets and see if the striations or markings on the test fire bullets match up with the evidence bullets. They don't turn the gun over to the defendant and tell him to conduct the test and report back to them. That's absurd. What you had here, and this may sound cute when I say it, that I'm trying to be cute or sarcastic, but this is in essence what you have here, and it's unbelievable. Darden gives Simpson the gloves, and in effect tells Simpson, " If these gloves fit, you're in trouble. If they don't fit, you might be able to walk out of court and play golf." Now, knowing in advance that if these gloves don't fit, you might be able to walk out of here, tell us, OJ, do these gloves fit? Darden literally turned the gloves over to Simpson and let him be in complete charge and be the one to decide if there's a fit. That's beyond incompetence, Art. That's getting into the area of unprecedented, unheard of.
+
+[00:17:01] Art Bell:  
+You don't you don't make charges though beyond incompetence. In other words,
+
+[00:17:05] Vincent Bugliosi:  
+No, absolutely not. No, no, there are people that say, well, maybe they wanted to lose, there was a payoff or whatever. No, no, no. These are good people. They wanted to win, but they just did not know how to try try a criminal case, and and what I've told you so far, we're just touching the surface.
+
+[00:17:21] Art Bell:  
+All right. Well, let's let's go back to the beginning. Remember when they began to produce the domestic abuse evidence?
+
+[00:17:27] Vincent Bugliosi:  
+Right.
+
+[00:17:28] Art Bell:  
+Ah, there was a kind of a controversy about how much of that to present, and I think that the prosecution got the sense that some jurors, specific specifically Brenda Moran, for example, seemed almost put off by the domestic abuse testimony. Ah, you know the shaking of heads. We couldn't see all of that, but apparently that was going on, and so that convinced them to lay off that aspect.
+
+[00:17:53] Vincent Bugliosi:  
+That may or may not be true, and I don't hit them too hard in the book on that point. Although I certainly would have presented more domestic abuse evidence, I would have presented evidence, for instance, that Simpson had stalked. They put no evidence of stalking on it.
+
+[00:18:06] Art Bell:  
+Right.
+
+[00:18:06] Vincent Bugliosi:  
+That Simpson had stalked Nicole and her boyfriend. She'd go to restaurants, and he'd go to restaurants and sit a couple tables away and stare at them for a half hour. You know, I would have put that on. There was evidence that he was peering through the window, observing her doing things with other men. He was following her around in her car. He'd be behind her. She was at Starbucks once with with Ron Goldman, and and a friend of Ron Goldman's, and he pulls up, honks the car, very angry, and tells her to come over to the car, orders her over to the car. This was just a couple of months before the murder. I think this would have been good evidence, but that's not the main reason why I've been criticizing them for their handling of this case, but I do think they should have put on more domestic violence evidence.
+
+[00:18:49] Art Bell:  
+All right, the jury seemed very impressed when they went to O.J.'s home. Aside from the the elegance of the home and all the rest of it, but there was there was white rug, and
+
+[00:18:58] Vincent Bugliosi:  
+There was what
+
+[00:18:59] Art Bell:  
+A white rug,
+
+[00:19:00] Vincent Bugliosi:  
+A white rug,
+
+[00:19:01] Art Bell:  
+Yeah, yeah, and they seemed very impressed that if there had been all this blood, where was the blood on the white rug?
+
+[00:19:08] Vincent Bugliosi:  
+Well, why should there be any blood at all? Why should there be any blood at all? The night of the murders, this guy has blood in his Bronco, his car, and his home. When they interviewed him at at one thirty-five p.m. the day after the murders, this is before now. This is before they withdrew any blood from his arm and would have had any opportunity to plant or sprinkle it. They said, " OJ, we got a problem here. You got blood in your Bronco, the driveway in your home. How come?" And like I told you, he said he admits. He says, " I cut myself last night. I was bleeding. How did you cut yourself, OJ?" These are his exact words. I don't know. Okay, we're not talking about a little nick or scratch here. We're talking about a deep cut to the knuckle of his left middle finger, and in fact, it was bandaged at the time they were interrogating him. And he says he has no idea how he got that cut. So what I'm saying is that right, he admits he admits that around the very same time, well, around the very same time of these murders, we'd have to believe that Simpson innocently cut himself very badly on his left middle finger. And I think our we're talking about DNA numbers here. The astronomical probability against something like that happening are one out of five million, one out of a million, and when you cut yourself, unless you're in a frantic, frenzied state, as he must have been in, you stop the bleeding with your hand or your handkerchief, and you put on a bandage. You don't bleed all over the place. So there was blood. Twenty-five swatches of blood were taken from the Bronco. There was another twenty stains that were not even taken because they were representative. There was nine blood drops on the driveway. There were five in the foyer, one in the bathroom, and if the jurors said, " Why wasn't there more? Why should there have been even one blood drop on the night of these murders?"
+
+[00:20:50] Art Bell:  
+I recall some comment about going out to his bronco to fetch the cellular phone or something like that, and he thought he got cut when he did that.
+
+[00:20:57] Vincent Bugliosi:  
+No, no, no, no. That's what the media said.
+
+[00:21:00] Art Bell:  
+Vincent, we're at the bottom of the hour. Hank, we'll be right back to you. It's called Outrage. It is number one on the New York Times bestseller list. You're going to want to run right out and get it. I know you are. This is a good book, believe me. We'll be right back.
+
+[00:22:44] Art Bell:  
+Outrage! It's number one on the New York Times bestseller list. The author, Vincent T. Bugliosi. He'll be right back.
+
+[00:23:21] Art Bell:  
+Now back to Vincent T. Bugliosi. Vincent, welcome back.
+
+[00:23:26] Vincent Bugliosi:  
+Happy to be back. Right. I just want to clarify one point.
+
+[00:23:28] Art Bell:  
+Sure.
+
+[00:23:29] Vincent Bugliosi:  
+Saying something about his cutting himself on the cellular phone, the media was saying that, and they they made that assumption. He did say something in the 32 minute interrogation about going to the Bronco to pick up a cellular phone. He did not say he cut himself on his cellular phone. They asked him specifically, " How did you cut yourself?" His exact words. The whole 32 minute interrogation is in the book. He said, " I don't know." Later in the interview, they asked him again, " How did you cut yourself?" His exact words were, " I have no idea, man." So he did not say he cut himself on the cellular phone.
+
+[00:23:59] Art Bell:  
+All right. The fact. In did the prosecutors try the tactics that you fault them for, because they were dealing with a jury system that's made up primarily of sympathizers to OJ and people who are not quote average citizens and quote in other words people who can take you know several months off work to attend a trial.
+
+[00:24:18] Vincent Bugliosi:  
+Well, I don't really know what that means because if these people weren't the brightest people in the world, which which your question may imply, that's all the more reason why you offer conventional evidence like flight. You know, after he was being charged with these murders, he took off. The fact that he cut himself and has no idea how he got got cut. The fact that he writes a suicide note. I mean, you know, when you're charged with murder, if you're innocent, you're going to be blazing mad that you're being charged. Desperately want to prove your innocence, find out who murdered the mother of your two children. Instead, he becomes very passive and he writes this farewell letter that reads exactly like a suicide note. He refers to himself as a lost person. These things are incompatible with innocence. So, in answer to your question, that's all the more reason why they should have offered these conventional items of evidence. I'm not saying they shouldn't have offered DNA, but not to the exclusion of these conventional.
+
+[00:25:08] Art Bell:  
+All right, let's talk about DNA for a second. All these other issues aside, right? I'm just an average person talking most, but I understand numbers. Why didn't the DNA evidence alone convict him?
+
+[00:25:19] Vincent Bugliosi:  
+Okay, now that again we get into absolute extreme incompetence here. The defense every time, every time they made an argument to explain away incriminating evidence, the prosecution either did not respond at all, which is virtually unprecedented, or they responded in a very anemic fashion. The main pieces of evidence in this case, other than that that tape that I just told you, you give me a hundred hours and a yellow pad, I would have convicted him on that 32-minute interrogation alone. But the main item of evidence against Simpson was his blood was at the murder scene. Okay, there was blood on the rear gate, which was also his.
+
+[00:25:57] Art Bell:  
+Found later, though.
+
+[00:25:58] Vincent Bugliosi:  
+Yeah, no, no, no, no. It was collected later, not found later. No, it was it was it was seen that night by five detectives, all of whom would testify to.
+
+[00:26:06] Art Bell:  
+But not collected that night.
+
+[00:26:07] Vincent Bugliosi:  
+No, it was not collected because Dennis Fung was the criminalist, and he did not pick it up that night. And things like that happen. That's just incompetence too. He was picking up blood everywhere. I mean, it was awash in blood there. He did not pick up the evidence from the rear gate. It was seen that night. There was even a photograph of two of the three blood stains that night, taken by the LAPD that night. Now, they claimed that the stains on the rear gate were planted. I'm talking about the defense. That's right. They claimed that the glove at Rockingham was planted. They claimed that blood in the Bronco was planted. They claimed that that the socks in Simpson's bedroom were were planted. But even these defendants, who I mean defense attorneys who possess the gonads of 10,000 elephants, even they, even they, did not have the guts to allege that the five blood drops, in four of which were immediately to the left of the killer's bloody shoe prints, leaving the crime scene, even they did not allege that they were planted. Here's what they alleged: they alleged that those blood drops there were exposed to the elements and lost all of their DNA because they were exposed to the element, bacteria, sunlight, what have you. And later on, when they were on a cotton swatches at SID, Scientific Investigation Division of the LAPD at Piper Tech, that those five blood drops became contaminated with blood from Simpson's reference vial. They had no proof of that, no evidence, but they said that the the SID was a cesspool of contamination, and possibly it happened, which is nonsense. They had no evidence. In any event, in any event, Marcia Clark then did not come back and make two very very obvious arguments. I'm no expert on DNA, but I know enough about DNA to tell you this: that that if if in fact if in fact there had been cross contamination, and she didn't make these arguments, those five blood drops would have had EDTA in them. EDTA is an anticoagulant; it's a preservative that is added to blood taken from a from a suspect's arm. Right. Put in the reference vial, then they put EDTA in it. These five blood drops did not have EDTA in them. She didn't tell the jury that in her summation. It came out at the trial, but she did not argue that in her final summation that there could not have been cross contamination because if there had been, there would have been EDTA. Number two, if there had been cross contamination, this is a separate independent reason why there was not cross contamination. DNA would have been a lot higher on those five blood drops because if if the blood came from the if if the blood on those cotton swatches actually if the DNA on those blood on the cotton swatches came from the reference vial there wouldn't have been any degradation at all. Whereas the blood drops taken from the scene had in fact degraded because of the sunlight, the moisture, the bacteria. In fact, only a PCR DNA test was was conducted on four of the blood drops, and an RFLP, the more precise type, was conducted on the fifth. So there had been degradation, but if there was cross contamination and it actually was the blood from the reference vial, there would have been no degradation, and the DNA would have been very very high. She didn't make these two obvious arguments. So what I'm telling you is that every single time the defense made an argument to try to explain away evidence, the DA didn't respond in kind. It was mind boggling incompetence.
+
+[00:29:25] Art Bell:  
+Mind boggling. All right. In the final summations, the race card was played, obviously. And how, if you were to switch positions, hard for you, I'm sure.
+
+[00:29:37] Vincent Bugliosi:  
+Right.
+
+[00:29:38] Art Bell:  
+But would you have done that?
+
+[00:29:40] Vincent Bugliosi:  
+No, no, no. It's okay to vigorously defend someone even though you know that they're guilty of a crime. You can vigorously defend them, but you don't fraudulently inject race into the case as these defense attorneys did. You don't falsely accuse innocent police officers of a conspiracy. These defense attorneys know that Simpson's guilty, and they and they know there was no frame-up. They have to know that. So they went beyond the proper bounds of of advocacy. They went way beyond that.
+
+[00:30:07] Art Bell:  
+So far, that somebody ought to be taken into the bar.
+
+[00:30:10] Vincent Bugliosi:  
+Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I I don't think it was ethical at all. You do what you have to do.
+
+[00:30:22] Vincent Bugliosi:  
+Well, some lawyers do, and and these did, and I thought they were unethical. But whether it's grounds for intervention by the bar or not, I don't know.
+
+[00:30:32] Art Bell:  
+I thought he was guilty. I still think that he is guilty. I've always thought so. However,
+
+[00:30:37] Vincent Bugliosi:  
+Right
+
+[00:30:37] Art Bell:  
+At one time, at one point during the trial, when there was a motion to suppress because of the the little tiny spot of blood found on the bronco initially, and then jumping the fence, I thought that that motion should have succeeded. Do you have any comment on that?
+
+[00:30:55] Vincent Bugliosi:  
+Well, I don't think so. Both judges, Kathleen Kennedy-Powell at the preliminary hearing, and Ito at the trial, ruled that Simpson's Fourth Amendment rights were not violated. What you had here is Rockingham is only about two miles away from Bundy, and these the the the police, the detectives, felt that it almost looked like an extension of the of the crime scene. They go there and they find a dot of blood, a spot of blood above the door handle on the bronco. That that alone is not enough to go over that fence. But here here is the additional evidence and circumstances that the judges felt constituted sufficient cause to go over the fence without a search warrant. They had been told the detectives by Westec, that's the security agency that worked for Simpson,
+
+[00:31:40] Art Bell:  
+Right?
+
+[00:31:40] Vincent Bugliosi:  
+That there was a a live-in maid. They've been told that there's a live-in maid. Now they went to the phone. They called inside the residence. They also rang the intercom at the gate. No one answered inside, even though there was supposed to be a live-in maid. There were lights on inside the house. There were two cars in the driveway, and those circumstances are called exigent exigent circumstances, justifying going over the wall because there may be someone might be dead or hurt that needs immediate attention. Now once they got over the wall and saw blood on the driveway and in the foyer, etc., then of course Simpson became a suspect. Up to that point, he was a suspect only in a generic sense. That when a wife or former wife is murdered, the husband or former husband-they're immediately people that detectives routinely check out.
+
+[00:32:29] Art Bell:  
+But that was a close call, though.
+
+[00:32:31] Vincent Bugliosi:  
+Well, it may have been a close call.
+
+[00:32:32] Art Bell:  
+At the point before they jumped the fence.
+
+[00:32:35] Vincent Bugliosi:  
+Yeah, but there were quite a few things indicating to them that some someone may be inside who needs help. Because with the lights on and two cars in the driveway, and there's supposed to be a live-in maid, how come no one's answering the phone?
+
+[00:32:48] Art Bell:  
+Sure, sure. All right, Judge Ito.
+
+[00:32:50] Vincent Bugliosi:  
+Right.
+
+[00:32:51] Art Bell:  
+Your comments on Judge Ito through the trial-was he? Did he bend over too far backwards? Was he afraid of an appeals ruling that would overturn everything.
+
+[00:33:01] Vincent Bugliosi:  
+I think all judges are afraid of that. I think he was democratic in his incompetence, but he was trying to. He was very conscious and he tried conscientious and he tried to be fair to both sides. He made some terrible rulings. Perhaps his worst ruling was allowing the defense to get into the race issue. Thus far, the defense attorneys have gotten all the blame from the American people, are on injecting race into the case, and they they deserve all the blame that they're getting and then some. But Ito, prior to my book, has gotten a free ride on this issue. He doesn't get a free ride in my book. I blame him 100% for allowing this case to turn into a racial case, and the reason I do is that he allowed the defense attorneys to do it, and he should have done that. Under 352 of the California Evidence Code, if the relevance of evidence offered in this case-we're talking about whether Fuhrman had used the N-word in the past 10 years. If that relevance is substantially outweighed by the probability of prejudice to the opposing side, you keep it out. And here, the relevance of Fuhrman using the N-word in the past 10 years was extremely remote at best. I mean, it's a non sequitur and a broad jump of Olympian proportions to conclude that just because someone has used the N-word or even is a racist, that they're going to go around framing innocent people of murder. But the probability of prejudice to the prosecution was more than the requisite substantial; it was monumental. So, under 352 of the Evidence Code, Ito should have kept it out. It was an egregiously poor ruling on his part. After he ruled that way, as you know, the Fuhrman tapes surfaced, sure, and it changed the complexion of the entire trial. If Ito didn't want to follow the law, if he wanted to snub his nose at the law, common sense-common sense, which he had precious little of throughout this entire trial-would have dictated to him that you don't allow the defense to do that. Every single day, thousands of white police officers arrest or investigate black suspects. Does anyone really believe that when these thousands upon thousands of cases come to court, that it's perfectly proper to ask every one of these officers if he's ever used the N word, and if he denies it, and you can show he did, have a separate satellite trial on that issue, which is exactly what happened in the Fuhrman case? That's absurd on its face. Ito was off base here, and the prosecution had to pay for Ito's sins. But even with the bad ruling by Ito, if the prosecution knew how to handle the Fuhrman situation, they could have mitigated the damage substantially. I don't know if we're going to have time to get into it, but they they could not have handled the Fuhrman situation worse. If we have time, we can get into it.
+
+[00:35:28] Art Bell:  
+All right. How much general blame do you do you lay on the LAPD?
+
+[00:35:32] Vincent Bugliosi:  
+Not that much. They did an adequate job. They could have been better, no question about it. But the media, they somehow thought that the LAPD lost this case before it came to trial. I don't believe that for a moment. You put any case under a high powered microscope, particularly when you have all of this scientific evidence, all the blood, all the physical evidence, and so many people involved. You're going to inevitably have a few discrepancies here and there, incompetence, slip-ups, unanswered questions, but they don't add up to a hill of beans.
+
+[00:36:03] Art Bell:  
+Fine. If you pull Fuhrman out of the case altogether, is there a conviction?
+
+[00:36:08] Vincent Bugliosi:  
+Ah, if Fuhrman were not involved at all in this case, they would have had the defense would have had a more difficult time arguing the conspiracy theory and injecting race into the case. But they would have found some way to do it. Although it would have been more anemic, the prosecution would have had a greater likelihood of a conviction without Fuhrman.
+
+[00:36:29] Art Bell:  
+Is there any one thing you can think of that, if you were to just pull it from the case, would would have made it a slide to conviction?
+
+[00:36:36] Vincent Bugliosi:  
+A slide, you say?
+
+[00:36:37] Art Bell:  
+A slide, yeah. A lock, a lock.
+
+[00:36:40] Vincent Bugliosi:  
+Ah, no, no, no. Because of this jury, the let me say this. say this: the prosecution, when they presented scientific DNA evidence that Simpson's blood was found at the murder scene, they did. They did, in fact, prove Simpson's guilt beyond a reasonable doubt, beyond all doubt. But we were dealing here with a jury that was not operating with too much intellectual firepower. Number one. Number two, many of them, particularly the black jurors, were probably biased in Simpson's favor. However, here's the key point: a powerfully presented case and summation, which we didn't have here at all, light years away from that, where you put a bib on the jury and you spoon feed them, can handle both of those problems. But this was a problem jury, no question about it. And with a problem jury, it's going to be difficult to get a conviction. But you can do it. You can do it. We're talking here about an minus presentation, and yet the first vote that this jury took back in that jury room, people tend to forget this: a black juror and a white juror voted guilty on the first ballot. That's the first ballot, an hour after they entered the jury room. If you can get a ten-two with an F minus presentation, you can imagine by extrapolation what would have happened if you'd had an A plus performance, which the people of the state of California were entitled to. I think almost assuredly,
+
+[00:37:55] Art Bell:  
+Even a C.
+
+[00:37:56] Vincent Bugliosi:  
+Pardon?
+
+[00:37:57] Art Bell:  
+Even a C.
+
+[00:37:58] Vincent Bugliosi:  
+Yeah, you'd have had a guilty verdict, or at a minimum, a hung jury. But but you'd have had problems with this jury unless you had an A plus performance. The only type of jury, the only type of jury that you can't turn around, Art, is the type of jury whose state of mind is: even though we know OJ is guilty, We don't care. We like O.J. Blacks have been discriminated against by whites throughout the years. We're going to give O.J. two free murders. But let me tell you, Art, it would be extremely difficult to find even one juror with that outrageous state of mind, much less all twelve. And in looking at the backgrounds of these jurors, for instance, the Simpson foreperson was the 1990 L.A. County Employee of the Year. Listening to what they said on radio and television, reading a book written by three of them, I get no sense that even one of them had that state of mind, and I don't believe it for one single moment. So this was not the best jury, but they would have responded to an A plus performance. What happened here is that the prosecution allowed this jury to live with their conscience. They did not eliminate for this jury all possibilities of Simpson being found not guilty.
+
+[00:38:59] Art Bell:  
+All right. Had not the pall of the Rodney King business and the riots and all the rest of it been hanging over this, which it was,
+
+[00:39:07] Vincent Bugliosi:  
+Right?
+
+[00:39:07] Art Bell:  
+How much difference would that make?
+
+[00:39:10] Vincent Bugliosi:  
+Well, no question about it, that affected the verdict. But again, again, invariably, we come back to the unbelievable incompetence of these prosecutors. Here's what Cochran did, and it was duplicitous on his part. It went right over the head of Darden, who's a black. Went right over his head. A Cochran argued to this jury a police frame-up from their experience of police brutality. Police brutality and frame-up are two completely different types of misconduct. Darden never distinguished these two types in the jury's mind. What the black community has been experiencing throughout the years, from a small segment of the LAPD and other major forces around the country, maybe two, three, four percent that stain the blue uniform of the other officers, what they've been experiencing is excessive force, police brutality, and then of course the police lie to cover it up. Okay, that's what they've been experiencing. Frame-ups, frame-ups by the police for burglaries, robberies, rapes, murders, virtually, virtually unheard of. It's not done. It's not common. I know this. I've talked to enough blacks. I've talked to people who work in the black community. That's almost unheard of. And yet Darden did not see this issue. Time magazine did not see the issue. Time said, well, obviously it was easy for this jury to buy the frame-up argument. All the jury had to replay in their mind is the tape of Rodney King getting beaten by the LAPD, as if Rodney King getting beaten by the LAPD is the same thing as the LAPD. In other words, as if the LAPD beating Rodney King is essentially the same as their framing O.J. Simpson. Two totally, completely different types of police misconduct, and it's my belief, without knowing, that this jury back in the jury room was thinking, " This is the LAPD. We know we can't trust them. You know, there's a reasonable doubt here. They may have framed O.J." Instead of thinking to themselves, " Wait a while. Yeah, maybe we can't trust the LAPD for certain things, but frame-ups? That's absurd." I was on a San Diego radio last week, and a 55-year-old black 55-year-old black woman called in, and she was tearing into me, you know, about the the LAPD and the San Diego Police Department, the way the mystery blacks. And I said, " No, ma'am." And she believed there was a frame-up and all that. I said, " Ma'am, I'm going to ask you a question now, and I want you to think about it, and I want you to answer right away. Think about it before you answer. You're 55 years of age. I want you to look back into your past. Has it ever happened to you or any member of your family, any relative, any close friend? Have they ever been framed? In other words, they're completely innocent. The police come along. Have they ever been framed for a burglary, a robbery, a rape, an arson, or a murder? I'm not exaggerating, Art. She paused for five, ten seconds, and these were her words: " No, she hasn't thought about it. You follow?
+
+[00:41:50] Art Bell:  
+Sure.
+
+[00:41:50] Vincent Bugliosi:  
+And and Darden should have pointed this out to this jury. It would have been an illuminating moment for all of them. He didn't do it. It went right over his head.
+
+[00:41:58] Art Bell:  
+All right. Look, we're near the top of the hour, but I want to ask you very quickly. Once the trial got underway, was there juror targeting?
+
+[00:42:06] Vincent Bugliosi:  
+That I can't tell you. I mean, I don't know that. No, no. When you say juror
+
+[00:42:10] Art Bell:  
+Targeting, targeting-I mean, targeting by both sides. Were they both were they both playing games and pulling jurors off they didn't think were favorable to their.
+
+[00:42:18] Vincent Bugliosi:  
+Oh, that. Oh, yeah. Of course, that's done in every trial. It's called a peremptory challenge where you don't have to give any reason whatsoever. If you don't like the way someone looks at you, the color of their tie.
+
+[00:42:28] Art Bell:  
+No, no. I'm talking about once the trial was underway.
+
+[00:42:31] Vincent Bugliosi:  
+Oh, once the trial was underway. Yeah, there was a little bit of that, but it wasn't too successful because Ito was not discharging people jurors unless he came up with some evidence of possible impropriety. You know, one of them was.
+
+[00:42:44] Art Bell:  
+Well, I'm recalling the the the the anonymous letter.
+
+[00:42:48] Vincent Bugliosi:  
+Yeah, right. But I mean, he was under the impression that perhaps this woman was going to write a book. Now, whether she was or not, I don't know. But there was some evidence that went in that direction. And yes, the defense wanted to get rid of her, of course, because she was perceived to be pro-prosecution. But Ito Ito didn't just willy-nilly discharge her.
+
+[00:43:06] Art Bell:  
+All right, look, we're at the top of the hour. Give me 30 more minutes because I've got a couple more questions.
+
+[00:43:11] Vincent Bugliosi:  
+Okay.
+
+[00:43:11] Art Bell:  
+All right. Good. Vincent Bugliosi is my guest. He will be back in a moment. His book, Outrage Number One, on the New York Times bestseller list. Right back.
+
+[00:43:29] Unknown Speaker 1:  
+[unclear: I have autism.]
+
+[00:44:35] Art Bell:  
+My guest is Vincent T. Bugliosi. His book is Outrage: The Five Reasons Why O.J. Simpson Got Away with Murder. It is for the second week number one on the New York Times bestseller list, and we'll get back to him in a moment. He's got an interview to do early in the morning, about six o'clock in the morning. So we're squeezing for another thirty minutes here in a moment.
+
+[00:45:57] Art Bell:  
+All right, back now to Vincent Bugliosi. Vincent, thank you for staying. I know you've got an early interview, non-stop interviews, I guess, huh? This again relates to the Simpson trial. It's an important question. Was there anything in Clark's or Darden's track record or background that should have set off warning bells to Gil Garcetti before selecting them to do the prosecution?
+
+[00:46:21] Vincent Bugliosi:  
+Well, I had never heard of either one of them before, but that that really doesn't mean anything because we have a thousand prosecutors at the DA's office here in LA, and there's one central office and about eighteen outlying offices. I have since learned that Clark was perceived to be among the top prosecutors in our DA's office. No one that I know has said that Chris Darden was perceived to be a top prosecutor. Why he was brought on the brought on the case, I don't know. He did handle the A. C. Cowlings situation in front of the grand jury when the DA was contemplating seeking an indictment against Cowlings. So he had a little background there because that was an ancillary part of this case. Whether Cowlings would be indicted for being an accessory after the fact murder,
+
+[00:47:03] Art Bell:  
+Sure.
+
+[00:47:03] Vincent Bugliosi:  
+And then there was also the argument of whether he was a token black. But I can tell you a little bit about his background because I've checked into it at least the seven years prior to the trial. He told the jury, I'm talking about Darden. I've been prosecuting bad cops for seven years. Well, I happen to know that the DA doesn't prosecute bad cops here in LA. It's extremely rare. In the Rodney King situation, was no exception. I can just about guarantee you, Art, that if there hadn't been a tape there by that George Holliday, the 81-second tape, private citizen, no one would have ever heard the name Rodney King. In fact, Rodney King's brother went up to the foothill division of the LAPD the day after the the beating, and this was before the LAPD knew about the tape, and he he wanted to file a complaint against these officers. And the desk sergeant said, " Look, your brother is in a lot of trouble. There wasn't going to be any filing against these four officers. In any event, when Darden said, " I've been prosecuting bad cops for seven years," I started thinking, " Well, wait a while. Is this in the middle of the night with the goblins out? I mean, how come I haven't heard about this? So I called down the office and spoke to two fellow deputy DAs down there who worked alongside Darden in the Special Investigations Division of the DA's office, which is responsible for prosecuting police misconduct cases. And here's what they told me: that in the seven years leading up to this trial, 1987 to 1994, Darden tried one case and one case only. It was a misdemeanor case, wasn't even a felony case, and he lost it. It's the 39th and Dalton Street case. 39th and Dalton. There was a duplex there that was believed to be a crack house, and the police went in there and trashed it looking for crack, and they were prosecuted for vandalism, and Darden handled it and lost that case. And if you look at his book, he mentions a lot of cases in SID, but the only case that he mentions taking to trial, if you read very closely, is the 39th and Dalton Street case. So he didn't really have a sufficient background for this.
+
+[00:48:51] Art Bell:  
+So then, what do you say? Because of color?
+
+[00:48:54] Vincent Bugliosi:  
+Well, I don't know. I don't really don't know why he was brought in. Now, now before those seven years, I don't know what his background is. He says that he had prosecuted quite a few homicide cases, and he may be telling the truth. I don't know about that, and he may have been successful. But I can tell you that when he told the jury, " I've been prosecuting bad cops for seven years," he was not telling the truth. He was investigating bad cops for seven years, but not prosecuting them.
+
+[00:49:15] Art Bell:  
+I thought his public image was lousy. As I watched the trial, I fully expected Darden at any moment to go jumping across the room and slug somebody. And that-that is what it looked like.
+
+[00:49:27] Vincent Bugliosi:  
+Yeah, he did have a chip on his shoulder.
+
+[00:49:29] Art Bell:  
+Boy, I'll tell
+
+[00:49:31] Vincent Bugliosi:  
+That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
+
+[00:49:53] Art Bell:  
+Yes.
+
+[00:49:54] Vincent Bugliosi:  
+Okay. Let Let me just briefly tell you why why he did it. Normally, you collect blood from a suspect in a homicide case. It's a couple days later, a week later, a month later, sometimes even a couple years later, because there's no statute limitations for the crime of murder. And so it's not within hours after the murders as was the case here. Now, the the the the defense argued that he should have booked that vial of blood immediately, and he could and he could have done that. However, normally you do not get a DR number which you need to book items of evidence until the the the evidence at the crime scene has been collected by the criminalist pursuant to the search warrant. Here, that hadn't been done yet. Fung was still at Rockingham. First, he had been at Bundy collecting the evidence, and evidence is booked sequentially by number. So, if he had booked that vial, it would have been item number one. But the reason he didn't do that is he had no way of knowing what number Fung was giving to the items of evidence that he was collecting at Bundy and Rockingham, it would have messed up the whole numbering system.
+
+[00:51:02] Art Bell:  
+Yeah, but it would have made the argument that he had carried it around and had opportunity impossible.
+
+[00:51:08] Vincent Bugliosi:  
+Yeah, right. But yes, but so so it was inadvisable. But I mean, how could he ever dream that people like Scheck and Cochran are out there accusing him of framing someone for murder? I mean, here's a guy, 28 years on the force, not one citizen complained against him in 28 years. He's about to retire in a few months with his wife Rita to his farm in Indiana, and he's going to frame OJ Simpson. It's mind boggling. You you plant evidence in a capital case in California and testify falsely, you can get the death penalty yourself under 128 of the California Penal Code. The prosecutors never even made that argument. In in any event, Fung had already given item number one to the spot of blood above the door handle, and so so Vannatter brings the vial of blood back to Fung, and any detective will tell you that when they turn over items of evidence to the to the criminalist, in their mind, that's the equivalent of booking. Now, I just I'm giving you the background as to why he brought it back here, why he brought it back to Rockingham at 5:20 p.m. on the day after the murders. But but here's the point that I want to get into. The defense argument of police frame up and conspiracy and all that. At the heart of that very argument was Vannatter bringing the vial of blood back, and what they claimed is that Vannatter and his evil co-conspirators took blood out of that vial and planted it at Rockingham and Bundy. It was a major major major issue at the trial, post trial, post trial, several of the jurors said that it was the most suspicious thing that the LAPD did during the entire case. Okay, now there were several arguments that the prosecution could have made to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. I mentioned several in the book. I'll just give you two very brief ones right here. If he was going to bring the vial of blood back to Rockingham, obviously he put it in his suit pocket. He wouldn't put it in a large envelope, thereby advertising to everyone that he was bringing something onto the premises. That's just common sense.
+
+[00:52:59] Art Bell:  
+Good point.
+
+[00:53:00] Vincent Bugliosi:  
+Number two, number two, Vannatter already knew that hundreds upon hundreds of reporters and other members of the media had already congregated at Rockingham and Bundy. Their cameras blanketing the premises, picking up for the evening news, all the movements of everyone on the estate. There were helicopters up above filming everything down below. Obviously, planting would have been absolutely impossible. There are many, many other arguments. Now, what if I told you? What if I told you? Listen to this because it's unbelievable. There's no other adjective. That in the eight hours of summation that these two prosecutors gave, neither Clark nor Darden said one single word to try to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. They never once even touched on the issue. I checked the transcript three times. I had my wife check it because it's unbelievable. I said, " There's got to be some attempt to knock this down because it goes to the heart of the defense case." Art, when you get to the point when you don't even open up your mouth and utter one single solitary word on an absolutely critical issue. The question is, how does it get any worse? We're not talking incompetence here. We're talking beyond incompetence. If you didn't show up for work, Art, I wouldn't say that you were incompetent. Incompetence is showing up for work and doing a bad job. Right. Well, what about? Didn't even argue. They're not even showing up for work.
+
+[00:54:19] Art Bell:  
+What about the angle that right? Vannatter carried it out in the end. But a lot of people thought, well, Fuhrman socked away a little bit of it. Remember the sock business and took it over and planted it. That's what. Not the
+
+[00:54:31] Vincent Bugliosi:  
+Sock. The glove.
+
+[00:54:32] Art Bell:  
+The
+
+[00:54:33] Vincent Bugliosi:  
+Glove. Okay. All right. Here now. There were fourteen uniformed officers that arrived at the Bundy murder scene before Fuhrman. Before Fuhrman. Fuhrman arrived there after two o'clock.
+
+[00:54:42] Art Bell:  
+That's right.
+
+[00:54:43] Vincent Bugliosi:  
+These murders happened around. oh well, there's a there's a division of a window, but but somewhere somewhere between ten fifteen and ten thirty five p.m. on the evening of June the twelfth,
+
+[00:54:54] Art Bell:  
+Correct.
+
+[00:54:54] Vincent Bugliosi:  
+The first officer arrives right after midnight. Okay, there were eighteen uniformed officers that arrived there before Fuhrman. All of them saw only one glove, so there was no second glove there for Fuhrman to pick up and deposit at Rockingham. So even if he wanted to, even if he wanted to frame Simpson by planting the glove, there was no second glove there, unless eighteen officers would have been willing to take the stand and commit perjury for Fuhrman. Now, mind you, eighteen officers, they all they all made this statement in in front of internal affairs, but but but Clark only called two out of the eighteen to the witness stand instead of calling the other sixteen. She had the other sixteen there. She knew their names. She didn't bother calling all eighteen. The more you call to that stand, the greater the unlikelihood that all eighteen are going to commit perjury in a capital case just to help someone, most of whom they didn't even know. Fuhrman.
+
+[00:55:49] Art Bell:  
+Why didn't she do that?
+
+[00:55:50] Vincent Bugliosi:  
+Incompetence, gross, utter, complete. I just I could give you an example here on the Vannatter vial-of-blood issue.
+
+[00:55:56] Art Bell:  
+Sure.
+
+[00:55:56] Vincent Bugliosi:  
+Nothing could have been more important than that. She didn't even open up her mouth once.
+
+[00:56:00] Art Bell:  
+All right. Well, so then the bottom line is, after all this, OJ walks, and just about everybody else's life on both sides is more or less ruined.
+
+[00:56:08] Vincent Bugliosi:  
+I'm trying. I'm doing my best, by the way, in the book, not not intentionally, but to help Mark Fuhrman. In fact, Mark Fuhrman's mother called me today down the office, and I called her back. She wasn't home, but she wants to thank me for what I've said in the book about about Fuhrman. You see, here's another area on the Fuhrman situation. When it came out, when it in the first place, the prosecution themselves should have should have made Fuhrman cough up that he's used the N word. They knew he had. They should have known that. They had been given two statements by the defense from credible people, no axe to grind, that he'd used the N word. Also, his disability pension hearings, he used the N word several years earlier. So, what you do in a case like that?
+
+[00:56:47] Art Bell:  
+Preempt.
+
+[00:56:48] Vincent Bugliosi:  
+You preempt. That's the exact word. You put it on yourself. You put it behind you. It becomes a dead issue. The Fuhrman tapes don't even surface. If they did, they wouldn't have even been admissible because they wouldn't be impeaching anything. Not only didn't the prosecutors do that art, but then they compounded the problem when the defense brought in all of this evidence. Instead of trying to mitigate the damage, they joined in the vilification of Fuhrman. Here's Marcia Clark talking to the jury in final summation. He said, " Do we wish this man did not exist on the face of this planet?" Answer: Yes.
+
+[00:57:17] Art Bell:  
+Yes.
+
+[00:57:17] Vincent Bugliosi:  
+Now here's why Fuhrman's mother called me, and and and and and why people are learning a little bit more about Fuhrman because it's all in the book. It didn't come out at the trial. Mark Fuhrman used to be a racist, no question about it. But he's not that bad a guy. In 1994, that's when the Fuhrman tapes ended. The last time when those Fuhrman tapes he had used the N word was in 1988, six years earlier. In 1994, Mark Fuhrman had black friends. He was getting up two, three mornings a week playing basketball at five in the morning with fellow black officers. More importantly, Art, I've confirmed this. Mark Fuhrman in 1994 worked very hard to free a black man by the name of Eric Harris, who was charged with the murder of a white man, Sean Stewart. When he came upon evidence favorable to Harris, in fact, he got the DA's office to dismiss the charges against Harris. Now, when you have the Fuhrman tapes being perceived by everyone to be very devastating to the prosecution, don't you automatically offer Art to this predominantly black jury the fact that Fuhrman worked hard to free a black man who was charged with the murder of a white man?
+
+[00:58:19] Art Bell:  
+The question is, why don't you?
+
+[00:58:20] Vincent Bugliosi:  
+They did not do it. Ron Phillips, Fuhrman's partner, told me he gave the file to the prosecutors. You know, they didn't do it. Now you can't. It's incompetence. It's unbelievable. It's almost criminal that they did not offer that evidence. Fuhrman used to be a racist. He does not appear to be a racist anymore. And you're talking about people's lives being ruined. Here's the guy that gets up in the middle of the night, goes to the crime scene, does nothing wrong at all, and his life is ruined.
+
+[00:58:46] Art Bell:  
+Ruined. Well, really, in a lot of ways, almost everybody's around the trial is ruined, one way or the other, or tarnished at the very least. Right. Listen, I want to switch gears on you because we've got such little time. I want I want you to hear something. I have always you wrote *Helter Skelter*, another absolute bestseller, number one bestseller. I've always thought Manson was the most evil thing I've ever seen or heard. I think it was 60 minutes did an interview that just sent a chill down my spine. Right. And I got this fax last night, and I'd like you to respond to it, dear Art. I just heard you say that you believe Charles Manson to be an evil person based on television appearances you might have seen. Try to consider that all televised interviews with Manson are carefully edited to make him appear to be crazy, evil, et cetera. I've spoken to Manson one-on-one for hours and hours, found him to be friendly, interesting, and even respectful. Vincent T. Bugliosi has a vested interest in supporting the idea that Manson is a man to be feared. He has a book to sell, Helter Skelter. Truth is, Manson is a human being, like any other, and the false idea of him as a crazy, evil monster is nothing more than a myth. This myth was largely created by Vincent Bugliosi and is perpetrated by the media, yourself included, you and Bugliosi have too much to lose by allowing the actual truth regarding Manson to be known. If the truth about him and his actual lack of participation in the infamous Tate-LaBianca murders became public knowledge, Bugliosi and countless media vampires would lose the best thing they've ever had-a symbol of evil-and you would be left unable to spend an evening evening of glad handing with Vincent Bugliosi. I expected more out of you. Blah blah blah. You want to respond to that?
+
+[01:00:27] Vincent Bugliosi:  
+Who's the guy that wrote you this letter?
+
+[01:00:29] Art Bell:  
+Unsigned. Well, no, no, no. Wait. It's from James in Seattle.
+
+[01:00:33] Vincent Bugliosi:  
+James in Seattle.
+
+[01:00:34] Art Bell:  
+Yeah.
+
+[01:00:35] Vincent Bugliosi:  
+Well, he said that Manson did not participate in these murders. Hitler wasn't at Auschwitz either, but but Manson was the architect of the conspiracy murders, he was convicted of nine murders. Is believed to be responsible for 35. And I say 35 because the Manson family claims to have oft o f t e d 35 people. I've always referred to Manson as a very evil, sophisticated con man. Someone who knows Manson a lot better than I do because he lived with Manson. Said Charlie, death, death is Charlie's trip. Death is Charlie's trip. He wanted to murder as many people as he could have. If he had an opportunity, he would not have stopped.
+
+[01:01:17] Art Bell:  
+What he seemed to say in the interviews now the charges they left the best part of him on the cutting room floor. No,
+
+[01:01:24] Vincent Bugliosi:  
+Well, there was a little editing of the of the interview that he had with Geraldo and with Tom Snyder years ago, but but Manson himself has said, you know, that he'd murder as many people as he could have. He denies complicity in these murders, obviously, because he wants to be set free. But he has said more than once, if he had an opportunity, he'd murder 50 million people. So apparently, this guy doesn't know what's coming out of Manson's mouth. Manson can charm people, just like O.J. Simpson can. But he's an evil, sophisticated con man. Who was his hero? Who was his hero? Manson's Adolf Hitler. Adolf Hitler. He said that Hitler was a tuned-in guy who had leveled the karma of the Jews. That Hitler had the right answer for everything. Yep. So this James, I don't think he knows. I don't think he knows what he's talking about. Yes, Manson did not participate in these murders, which made it a little bit more difficult to convict him. I had to bring it, bring him in, but by way of circumstantial evidence, by showing that only he had the motive for these murders, that he controlled these people, that they never would have committed these murders without his direction and guidance, but he's the one that ordered these murders. And
+
+[01:02:26] Art Bell:  
+Is he a different man today?
+
+[01:02:28] Vincent Bugliosi:  
+Well, he has sent me four letters since 1972. Manson is very intelligent, and he speaks in riddles, but there's usually some underlying underlying message. The last letter I got from him about two years ago was just hopelessly garbled. I couldn't make heads or tails of it.
+
+[01:02:45] Art Bell:  
+All right, one one more here. I would like to ask, says Rick in Reno, why you consistently, you Vincent, oppose the release of Leslie Van Houten, one of the three girls I'm acquainted acquainted with. Leslie, old friend of my wife's, I also know her parents. Blah blah blah blah, blah, and apparently her father, now in his seventies, tells me he's vowed to live to see his daughter free, even if he has to make it to 120.
+
+[01:03:09] Vincent Bugliosi:  
+Well, if anyone gets out, obviously it should be Leslie for the simple reason that she was not involved in the five Tate murders. She's been convicted of two murders, but not the seven murders that the others and Manson, of course, has been convicted of nine. Leslie Van Houten may be rehabilitated. Now I don't know. You know, I forget the girl's name, the lady's name, Diane Sawyer had had a special on the girls in 1995, I think, or 1994, and they made a good impression because millions around the country saw them, and they formed the conclusion that these female defendants had been rehabilitated. Let's assume, for the sake of argument, that these girls are rehabilitated, that they'll never do it again. I'm not in any position to make any assessment of that. I haven't seen them personally since 1971. Where people are are not thinking clearly here is that they're assuming that when you're rehabilitated, you're entitled to be set free, as if that's the only reason why we incarcerate people. Certainly, that's one of the reasons we put people behind bars. It's not the main reason.
+
+[01:04:15] Art Bell:  
+Yeah, there's punishment.
+
+[01:04:16] Vincent Bugliosi:  
+Yeah, there's two other reasons. One one is punishment, and when we talk about punishment, we're talking about justice. I mean, people say justice is fine, but retribution is bad. You know, that's prehistoric or whatever it is. But how can you have justice without retribution? justice is just a euphemistic way of saying retribution and punishment. There's another reason why we put people behind bars, and part of the main reason it's deterrence-to set an example.
+
+[01:04:40] Art Bell:  
+That's right.
+
+[01:04:40] Vincent Bugliosi:  
+We we put people behind bars, we punish them to tell prospective criminals that if you violate the law, you're going to be punished.
+
+[01:04:46] Art Bell:  
+I've got you, Vincent. We're out of time. Listen, one one last question: Should Charlie Manson ever see the light of day?
+
+[01:04:53] Vincent Bugliosi:  
+Absolutely, a thousand percent no. He was sentenced to death.
+
+[01:04:55] Art Bell:  
+All right, my friend, I've got to go. We're at the bottom of the hour, and if I don't let you go, I got to keep you.
+
+[01:05:00] Vincent Bugliosi:  
+Okay, very good. Okay, Art, I appreciate it.
+
+[01:05:02] Art Bell:  
+Thank you. Have a good interview in the morning. Take care, my friend. The number one New York Times bestseller, Outrage: Five Reasons Why O.J. Simpson Got Away with Murder. I'm Art Bell. We'll be right back.
+
+[01:06:37] Art Bell:  
+Good morning. It's good to be here. Well, we just spent an hour and a half with Vincent Bugliosi and his number one bestseller, Outrage: The Five reasons why O.J. Simpson got away with murder. Fascinating guy. We'll have to have back. All right. Well, we're going to go to open lines in a moment. The TWA 800 crash continues to be the central focus of current events. There is no forensic evidence to support the theory at this point, but FBI Assistant Director James Kallstrom says there is, quoting, " circumstantial evidence that TWA Flight 800 was, listen now, brought down by a bomb or missile." As a matter of fact, at the very highest level, now there is nothing but utter Confusion. Nobody seems to know what's going on. Leon Panetta came out earlier in the day and said they'd found residue, indicating there was an explosive device of some kind. About an hour later, FBI came out, and as a matter of fact, Panetta had to say, " Well, not yet." So nobody seems to know what the hell's going on. The FBI has been busily interviewing boat rental joints on Long Island. That would indicate they think that. Remember? Do you remember the first night I said somebody [passage omitted]? I think they think that. One hundred, one hundred eyewitnesses including two military pilots on a commercial flight, said they saw a missile. Two military pilots on a commercial flight, according to ABC, said they saw a missile. Now you think about that. You think very hard about that. And now, of course, the pinging is gone, so they've not come up with the black boxes. There again, they had found a black box, and then later information that they don't have the black box, that it's no longer pinging. What the hell's going on here? And that is the tenor of Louis in San Diego's fax. Dear Art. What's really going on with Flight 800? This isn't meant to be funny, but there seems to be some kind of Roswell mentality at work here. one government agency says they found traces of a possible explosive device. A little while later, another agency says no, there's no evidence of a bomb. We're told they're tracking the ping of the black boxes. Then it's reported they've recovered one of them. Still later, we're told well they lost it. The FBI claims that about a hundred eyewitnesses reported seeing something resembling a flare, but of course someone else says no, there's no indication a missile was involved. For every major air disaster I recall in the last thirty years or so, no official information was released until they were positive they had the facts straight. Is Flight 800 a case of no one having the facts straight? Is one agency trying to cover up something without being able to let the other agencies involved know what they're covering up, or is it simply right hand not knowing what the left hand's doing? It doesn't even know the left hand exists. Please, don't let them hit a weather balloon here. Is it just one case? We'll never really be told what really occurred, or is it too soon to tell? With all respect to those involved, I can't help but wonder, Louis, in San Diego. I'm with you, Louis. This whole thing gets stranger by the moment. What seemed to be a straight-on investigation-I just-I don't know what to make of it. I just don't know what to make of it. All right, I've got an awful lot more stuff here, and I'll kind of hold on to some of it. Yesterday, we were asking you, " What is it that you now know with the wisdom of your age that you now know that about life that you wish you had known twenty years ago?" And somebody sent me some emails that, " Hey, Art, my wife had a great answer to that question. She said she wished she knew about all the things that don't matter at all." From Missoula, that's a good answer. She wished she had known about all the things that really don't matter at all. All right, we're going to take calls and we're going to do open lines. I want to remind everybody this Friday night, Saturday morning, Richard Hoagland is going to be here. That should be quite a program, indeed. Oh, the news from Japan also: eight thousand people are now ill, seven dead. It's all across Japan. It's E. coli, and they have no idea where the hell it's coming from. It's to the point now where parents are keeping their children home. It's some sort of strain of E. coli, and the scientists thus far don't even have a hint. People are talking about uncooked meat that may turn out to be it, but right now they don't know. They have no idea. Thousands of people getting very ill, many on the critical list. You have no idea how serious this is. I want to thank this caller for waiting, and I'm sorry I couldn't get to you earlier, sir. You are now on the air.
+
+[01:12:08] Caller 1 (Wayne):  
+Hi. Hi. This is Wayne from Santa Barbara.
+
+[01:12:11] Art Bell:  
+Hi, Wayne.
+
+[01:12:11] Caller 1 (Wayne):  
+All right. Just want to say I really appreciate your show, and
+
+[01:12:14] Art Bell:  
+Thank you.
+
+[01:12:15] Caller 1 (Wayne):  
+Appreciate your lifestyle and everything else. My question is about the jet that went down.
+
+[01:12:21] Art Bell:  
+Yes, sir.
+
+[01:12:22] Caller 1 (Wayne):  
+It seems to me that if it really was a terrorist or someone who planted a bomb, [passage omitted]
+
+[01:12:33] Art Bell:  
+Well, now remember that this flight was late by an hour. This flight should have been should have been about an hour farther out into the Atlantic.
+
+[01:12:44] Caller 1 (Wayne):  
+Exactly my point. Thus, it would have gone off without any real witnesses or any trace.
+
+[01:12:49] Art Bell:  
+That's right.
+
+[01:12:50] Caller 1 (Wayne):  
+And I think that someone who was trying to blow the plane up to make some sort of a statement would have had that happen either on the ground or in front of witnesses.
+
+[01:12:59] Art Bell:  
+I, you know what I think. I, I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? [passage omitted] That's it.
+
+[01:13:15] Caller 1 (Wayne):  
+Well, I see your point. Certainly, I hope that that black box winds up surfacing and can give some some information.
+
+[01:13:21] Art Bell:  
+I think a better question is whether it already has surfaced.
+
+[01:13:24] Caller 1 (Wayne):  
+But all those people who.
+
+[01:13:26] Art Bell:  
+I hate to be suspicious. I really do because I want to trust our government, but frankly, it was pinging. Then all of a sudden, no more pings. Well, one good reason you won't have any more pings is there's nothing down there to ping.
+
+[01:13:39] Caller 1 (Wayne):  
+Well, we should follow and see what happens to the lives of these people who were witnesses who feel they saw a flare or a missile being launched.
+
+[01:13:46] Art Bell:  
+Well, we should. Thank you very much. The testimony that I find most credible of all are two military pilots, according to ABC, who were on a commercial flight and watched a missile rise to Flight 800. Now that's tough testimony to refute. Now, where did the missile come from? I don't know. A terrorist in a boat? A live fire exercise of some kind. You would think we'd certainly know about that by now. After all, the Pentagon should know where and when they fired missiles. That should not be a mystery at this juncture, should it? There's something rotten in Denmark, or more appropriately, off the Long Island shore. Something's wrong here. West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+
+[01:14:43] Caller 2:  
+I think the government knows what happened.
+
+[01:14:47] Art Bell:  
+I don't want to believe that. I know a lot of people. There's even people out there right now who're saying the government did it. I'm not one of those people, and I don't want to believe that. And I don't believe it, really, that they did it. Now, do they know what really happened? Yes, I think it's entirely possible that they know what happened. Now I understand they're not going to release to the public information until they're reasonably sure, until they've got good evidence in hand. But thus far, the way the the public statements, even at the highest level, even up at Panetta's level, they're all mixed up, and it's not exactly inspiring confidence in people like like me. I don't know about you, Wildcard Line. You're on the air. Hello.
+
+[01:15:35] Caller 3:  
+Hello.
+
+[01:15:37] Art Bell:  
+Yes, sir. Turn your radio off, please. Yeah. Okay. Tell us where you're calling from.
+
+[01:15:42] Caller 3:  
+I'm calling from Galveston Island in the Gulf of Mexico. Mexico, at Galveston, Texas.
+
+[01:15:46] Art Bell:  
+Yes, sir. Of course. Now go ahead.
+
+[01:15:50] Caller 3:  
+Oh, am I on,
+
+[01:15:52] Caller 3:  
+Sir?
+
+[01:15:52] Art Bell:  
+We don't screen calls. Turn your radio off.
+
+[01:15:55] Caller 3:  
+Okay, I'm sorry. I have got the answer in a roundabout way, but I don't want to get off into the Gulf War. I'd rather talk about this [passage omitted] flight.
+
+[01:16:15] Art Bell:  
+Now, why are you saying ultralight?
+
+[01:16:17] Caller 3:  
+Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. [passage omitted] At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had they had come back and landed, and they were being interviewed by CNN,
+
+[01:16:57] Art Bell:  
+I believe,
+
+[01:16:58] Caller 3:  
+And CNN asked them the question, " Well, did you see any other airplanes?" And it caught my ear immediately when this pilot said that no, we didn't see any planes at all, except an ultralight. [passage omitted]
+
+[01:17:17] Art Bell:  
+Right?
+
+[01:17:17] Caller 3:  
+[passage omitted]
+
+[01:17:24] Art Bell:  
+People generally don't fly ultralights at night, do they?
+
+[01:17:28] Caller 3:  
+[passage omitted]
+
+[01:17:39] Art Bell:  
+That's right.
+
+[01:17:39] Caller 3:  
+Rather than a surface-to-air missile.
+
+[01:17:41] Art Bell:  
+Right.
+
+[01:17:42] Caller 3:  
+Now I've called this into the to the FBI, but of course you never get any feedback from anybody. But then then I heard two ladies. There were three interviews with telephone people on the beach. Two out of these three people initially. Now we're all getting the feedback that there was a bright light and then then an explosion. The bright light at eight thousand feet, which is a lot of confusion there too. There is
+
+[01:18:09] Art Bell:  
+Because some people say it was some say it was eight thousand, and I'm hearing figures up to thirteen thousand. Now, which is it?
+
+[01:18:16] Caller 3:  
+Well,
+
+[01:18:16] Art Bell:  
+I heard that explained last night that radar, that the icon went off with a number in it, and then they replayed the radar thing, and the initial blast was at eight thousand. Then they watched four pieces of wreckage fall for twenty five seconds. They they claim they saw that the plane was was dropped from thirteen thousand to eight thousand some some feet because they can measure it on radar, and the plane was trying to be recovered. They said, " I don't know," except that they they don't have any voice recorder, unless they do have, and they're not telling us. And the plane then came apart at eight thousand feet, and the other four, the four sections still seen on the enhanced radar when they replayed the tapes, showed it crashing into the ocean twenty five seconds later. I just heard that last night. Yes, sir. All right. Well, look. Thank you. I I'm telling you, folks, it's impossible. They have almost made it impossible to intelligently discuss the facts of this case. They have so muddied the waters with regard to the altitude of the airplane, with regard to the descriptions of the explosion, with regard to a hundred witnesses talking about something headed up toward that airplane, with regard to there is forensic evidence regarding chemical trace, or there isn't. There is pinging, or there isn't. There is a major find with a hundred bodies trapped inside, or there isn't. That it's almost impossible. They have so fogged up this whole case with indiscernible facts that it's almost getting hard to talk about. But I again I come back to two military pilots who were on a commercial aircraft and testified it was a missile. Now that's professional, high quality eyewitness testimony. And you may recall that a day afterwards we were talking about a missile. Remember that? They said no, no. We have now confirmed it is not a missile. And then a day later, all of a sudden, well, maybe it is a missile again. Well, damn it! Which is it? In other words, is at this point is a missile a possibility, a probability, or not? And we get both answers. I don't know what to make of that.
+
+[01:22:17] Art Bell:  
+Back to unscreened open line talk radio. You get it as it comes. Wildcard line, you're on the air.
+
+[01:22:25] Caller 4 (Anne):  
+Yes, Art. This is Anne from Nashville.
+
+[01:22:28] Art Bell:  
+Hello, Anne.
+
+[01:22:29] Caller 4 (Anne):  
+Hi. Can I speculate a little bit?
+
+[01:22:33] Art Bell:  
+That's all we can do, Anne. That's all we've got.
+
+[01:22:37] Caller 4 (Anne):  
+The morning after the crash, did you see President Clinton?
+
+[01:22:42] Art Bell:  
+Yes.
+
+[01:22:43] Caller 4 (Anne):  
+On television.
+
+[01:22:43] Art Bell:  
+Yeah.
+
+We mean when he talked about Flight 100.
+
+[01:22:46] Caller 4 (Anne):  
+Is that what he said?
+
+[01:22:48] Art Bell:  
+Yeah,
+
+[01:22:50] Art Bell:  
+That's what he said.
+
+[01:22:50] Caller 4 (Anne):  
+Yeah. Well, you know, the man usually looks pretty good when he's on TV.
+
+[01:22:54] Art Bell:  
+Mm-hmm.
+
+[01:22:55] Caller 4 (Anne):  
+He looked awful. He looked devastated. He looked horrified. And I've been thinking about it ever since. And I, I, I'm speculating now. Could they have received some kind of threat afterwards. Could the White House have received a threat like this? Is what we can do to you if you don't do as we say?
+
+[01:23:27] Art Bell:  
+Or maybe something like this could have been Air Force One.
+
+[01:23:30] Caller 4 (Anne):  
+Yes, because it's a seven forty-seven. Sure,
+
+[01:23:34] Art Bell:  
+Sure, yes, sure. The answer is yes. They could have,
+
+[01:23:37] Caller 4 (Anne):  
+And they
+
+[01:23:37] Art Bell:  
+Wouldn't.
+
+[01:23:38] Caller 4 (Anne):  
+They wouldn't want the American people to know this.
+
+[01:23:39] Art Bell:  
+Would they tell us that? You know, that's a really good question. I think the answer to that is no. They would not tell us. I really do. I'm sorry to say that, but I believe they would not tell us. And you've brought up a very, very, very good point. Would they tell us about such a threat? I think the answer is no.
+
+[01:24:05] Caller 4 (Anne):  
+You know, he's afraid for his safety. He closed Pennsylvania Avenue.
+
+[01:24:09] Art Bell:  
+Yes, it's true.
+
+[01:24:11] Caller 4 (Anne):  
+And I watched Larry King show last night on CNN, and there were Republicans on there. And I told my husband, I said, " They certainly are decent to the Republicans tonight. They even let nice phone calls come into them."
+
+[01:24:27] Caller 4 (Anne):  
+You know, add to the speculation.
+
+[01:24:30] Art Bell:  
+Yeah, well, they do screen the calls. You can believe that.
+
+[01:24:32] Caller 4 (Anne):  
+Oh yeah.
+
+[01:24:33] Art Bell:  
+No, it's a well made point, ma'am. Thank you very much. Let me think about that a little bit. Let's all think about that a little bit. If one of our our intelligence agencies had received a written threat prior the just prior to the downing of this aircraft that said this could have been or could be Air Force One or may be Air Force One unless the following would such a threat be relayed to the general public? I would like to think that we have an open government that would would would tell us about such a thing, but frankly I don't believe that, and I'm not altogether sure that they should tell us about such a threat. Backed up with the obvious reality of the downing of Flight 800, if it was brought down by a missile, you can be damn sure there is more missiles. We injected, good proper word, a lot of missiles into Afghanistan, a lot of Stingers, which we then, in recent years, the last couple of years, we have been trying to buy back from the Mujahideen. Of course, many of these missiles, no doubt, made their way to Iran. No question about that. Now, I'm not accusing Iran of being behind the downing of Flight 800, but these missiles are definitely on the loose. they're out there, and I presume that if you've got the money, you can certainly get your hands on a missile. You've got enough money today in this world, you can buy just about anything, up to and possibly even including nuclear devices. So, to get a Stinger missile with enough money, I think is not a big problem, is it not? A wonderful world we live in today.
+
+[01:26:53] Unknown Speaker 2:  
+Me and you, and I think to myself. gold. She got.
+
+[01:28:37] Art Bell:  
+Good morning from the High Desert.
+
+[01:28:39] Art Bell:  
+Remember the name Kim Carnes. You know she actually performed this for Bette Davis before she passed away. Anyway, good morning everybody.
+
+[01:29:00] Art Bell:  
+Good to be with you. God,
+
+[01:29:03] Art Bell:  
+I love this thing. All right, we're talking about TWA Flight 800 once again for a lot of good reasons, and I've got another good response. I'm going to read it to you. It's from John. you make up your own mind, dear Art. In answer to your question, the reason that there's been no claim of responsibility by a group, nation, or organization is because they got the wrong plane. The answer to your other two questions are yes to the first, no to the second. I believe that Flight 800 was mistaken for an Israeli flight and shot out of the sky with a high explosive surface-to-air missile. You'll notice that the CIA was brought into the case early on. I believe that not only do the FBI and CIA know how the 747 was taken down, but who did it, and that the Clinton administration doesn't want you to know that they know. The reason they don't want you to know is because they know the public will demand retaliation, and that and that is something that this president cannot do. Bill Clinton has very serious character flaws. His modus operandi is to stall until the heat dies, so he'll not be forced to take any overt action. When the story is finally revealed, Bill Clinton will order sanctions. Now, to be about the extent of the reprisal, Bill Clinton is the consummate pacifist. That is his nature. When asked to serve in Vietnam, he pleaded not to go. In fact, he fled the country to keep from going. Partially true. Would Bill Clinton order a retaliatory attack against a nation or group outside of the U.S. If it were proven, who shot down this plane? The answer is obvious. Bill Clinton is incapable of any overt military action. So this person says they got the wrong plane. Maybe. I think the evidence is mounting that it was or might have been a missile. [passage omitted] The FBI is crawling all over the eastern shore of Long Island, talking to people, rent boats, that kind of thing. They're all over the place. So obviously, they think it possible too. ABC last night had testimony of two pilots, military pilots, military pilots, who were on a commercial flight and watched the missile rise. They said it, without equivocation, it was a missile. We are getting confusion from the highest places. Leon Panetta first says one thing, then another. It, it, it's the black boxes are radiating. Then they're not. They picked one up. Then they haven't. They've detected explosives. Then they haven't. The whole thing is turning into a zoo. Could it be they were they were actually after an Israeli plane. Then a lady called before this last hour and jumped one on us too. Here's a little more speculation for you. She called and said virtually, suppose somebody had given a warning to some intelligence agency in our government about what was about to occur, and simply said next time it could be Air Force One, and it sure as hell could have been. Air Force One is also a 747. If they can take down a 747 at eight, well, there's another thing: thirteen thousand feet or eight thousand feet, we don't know. But if they can take it down, they can take down Air Force One.So something's rotten off the shore of Long Island, and I don't know what. Wildcard line, you're on the air. Hi.
+
+[01:33:09] Caller 5:  
+I don't. I got turned down channel nine while watching Rush. Turn off the radio while I'm listening to you at the same time.
+
+[01:33:15] Art Bell:  
+All right. Yes, sir.
+
+[01:33:20] Caller 5:  
+I was thinking that when did you ever see the movie with Martin Sheen in it? And and and where he was playing the politician, and he was, and they were going to assassinate him, and there was a child standing on the podium with him, and he reached over.
+
+[01:33:38] Art Bell:  
+Yes, yes, yes.
+
+[01:33:39] Caller 5:  
+Remember that?
+
+[01:33:39] Art Bell:  
+Yes.
+
+[01:33:39] Caller 5:  
+He put the kid in front of him.
+
+[01:33:41] Art Bell:  
+Yes, yes, sir. I do.
+
+[01:33:41] Caller 5:  
+That's a perfect ad for Democrats. They're always hiding behind children. For every political argument, for every single one.
+
+[01:33:51] Art Bell:  
+Are you referring to something specific here?
+
+[01:33:54] Art Bell:  
+Or just just Democrats in general?
+
+[01:33:56] Caller 5:  
+Just in general, because what they're saying is that we we don't want to hurt the children. Every every political argument, it's about the children. And on Clinton's air on on the on the 800 airplane, you're going to start seeing seeing the president's plane using. They're going to be dropping flares on takeoff from now on.
+
+[01:34:18] Art Bell:  
+Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a ' 94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a ' 94 Lexus? No kitty cat, big or little, that I know about.I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our [unclear: McGungus] affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, one, eight hundred eight two five five zero three three. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First time caller line, you're on the air. Hi, how
+
+[01:37:03] Caller 6:  
+You doing,
+
+[01:37:04] Art Bell:  
+Right, Bill? All right.
+
+[01:37:05] Caller 6:  
+I have something else for you, thing. Well, I have a real feeling that this thing is going to get swept under the rug. Because I have this, I have a strange feeling. You know, everybody's screaming Israel, you know,
+
+[01:37:16] Art Bell:  
+Afghanistan, Iranian. Well, we know that the Afghans had a lot of stingers, sir. No, many, many, many unaccounted for. So many, the CIA offered to buy them back at about a quarter million dollars apiece.
+
+[01:37:26] Caller 6:  
+Okay, but my thing is, what if this was done by an alt-right wing cell of our own military, like the Tim McVeighs and those types.
+
+[01:37:38] Art Bell:  
+Well, then we're dead. I mean, it's the worst possible scenario and one that I don't even want to think about right now. But I did ask last night, sir. It's a sad thing that you've got to ask that in America today. I asked, and I will again. Is it more likely foreign or domestic? And I hope to hell it's foreign,
+
+[01:37:57] Caller 6:  
+Because I have a brother that's in the military, and he says, you know, based in the military, you can basically sneak out anything. And if you look at Fort Bragg or the, you know, it's very racist down there. And I have a feeling that.
+
+[01:38:14] Art Bell:  
+What is what what? Why would a racist?
+
+[01:38:17] Caller 6:  
+No, I mean not all right, not not so much racist, but ultra right wing cells, you know, groups that are in and and some of these groups are that people happen to be in the military.
+
+[01:38:31] Art Bell:  
+Yeah, all I can say is if if that's true, if that speculation turns out to be true, and God help us, I really mean it. God help us. If it's turned out that we are going to blow up federal buildings in Oklahoma, we're going to blow up airplanes and blow innocent people out of the sky because we're dissatisfied with the processes of our own federal government. And just God help us, we're done. Stick a fork in us, we're done. You know, we've got this thing called the Constitution, Bill of Rights, and all that, and if people have given up on it, and they have come to embrace the Maoism that the only power worth a damn flows from the end of a barrel of a gun or a Stinger missile, if that's what America has become, then we don't have America anymore. We have quickened. East of the Rockies, you're on the air. Hello.
+
+[01:39:26] Caller 7:  
+Hi. How you doing?
+
+[01:39:27] Caller 7:  
+I'm doing. I'm calling from South Florida.
+
+[01:39:29] Art Bell:  
+Yes, sir.
+
+[01:39:30] Caller 7:  
+What do you want to know about?
+
+[01:39:33] Art Bell:  
+Well, you you know what I want to know about. I this story. we've got a story that some creature. Where where are you actually?
+
+[01:39:42] Caller 7:  
+Miami.
+
+[01:39:43] Art Bell:  
+Miami. We've got a story. I don't know exactly where a South Florida town is. All it says they won't define it. That there's some creature killing people's pets, but more interestingly, leaving deep claw marks in the ' 94 Lexus car. Now, what does that?
+
+[01:40:02] Caller 7:  
+I haven't heard anything about that.
+
+[01:40:04] Art Bell:  
+Oh well, that's why I asked to get calls. I look. I appreciate your call, sir. Thank you from Miami, and so I appreciate your call. But I'm looking for somebody that has heard and can confirm the rough details of the story I just gave. East of the Rockies, you're on the air.
+
+[01:40:23] Caller 8:  
+Hey, Art. Yes, it's a bear.
+
+[01:40:26] Art Bell:  
+It's a bear.
+
+[01:40:27] Caller 8:  
+Yeah.
+
+[01:40:27] Art Bell:  
+Where are you?
+
+[01:40:28] Caller 8:  
+Well, I'm in Cleveland, but I used to live in Florida for 12 years.
+
+[01:40:32] Art Bell:  
+Well, how would you know it's a bear then, sir, if you're in Cleveland?
+
+[01:40:34] Caller 8:  
+Because in the town I used to live in, almost twice a year we'd have black bears in town.
+
+[01:40:40] Art Bell:  
+All right. Well, thanks for the call, but I'm holding that line open for for Florida. Now you may know it's a bear from Cleveland, but I don't think they made that determination. So, Florida only, only Florida, please. 1-800-825-5033. East of the Rockies, you're on the air. Hello.
+
+[01:41:04] Caller 9:  
+Hello.
+
+[01:41:05] Art Bell:  
+Hello. Are you in Florida?
+
+[01:41:06] Caller 9:  
+No.
+
+[01:41:07] Art Bell:  
+Okay. Well, thank you then for the call. We're holding that line open for Florida. I just I get no cooperation. East of the Rockies. You're on the air. Are you in Florida?
+
+[01:41:16] Caller 10:  
+Yes, I am.
+
+[01:41:17] Art Bell:  
+Okay, where are you?
+
+[01:41:18] Caller 10:  
+Fort Lauderdale.
+
+[01:41:19] Art Bell:  
+Fort Lauderdale. That's southern Florida. All right. Well, have you heard this story yet? Turn turn your radio off, dear.
+
+[01:41:26] Caller 10:  
+It's off.
+
+[01:41:27] Art Bell:  
+Okay. Have you heard this story yet?
+
+[01:41:28] Caller 10:  
+Yeah, it's in Parkland, Florida.
+
+[01:41:31] Art Bell:  
+In Parkland?
+
+[01:41:31] Caller 10:  
+Yes.
+
+[01:41:32] Art Bell:  
+Where is Parkland?
+
+[01:41:33] Caller 10:  
+That's just north of Fort Lauderdale.
+
+[01:41:35] Art Bell:  
+So it's near you. Uh huh. What, have they identified what creature it is yet?
+
+[01:41:43] Caller 10:  
+Yeah, the thing that you mentioned. I can't pronounce it. The chupa, whatever it is.
+
+[01:41:48] Art Bell:  
+Chupacabra. Chupacabra.
+
+[01:41:50] Caller 10:  
+That's the thing.
+
+[01:41:50] Art Bell:  
+Now I didn't say that. You said that.
+
+[01:41:53] Caller 10:  
+Yeah. Well, I said I couldn't pronounce it. You know the pronunciation.
+
+[01:41:57] Art Bell:  
+But but but you're saying that the news has said the name.
+
+[01:42:01] Caller 10:  
+It was on TV, yeah.
+
+[01:42:03] Art Bell:  
+Oh my! Then
+
+[01:42:04] Caller 10:  
+She takes that dog out in the car because she's afraid to walk in the neighborhood.
+
+[01:42:10] Art Bell:  
+I don't know what the hell would put deep scratch or even could put deep scratch marks in a ' 94 Lexus, for heaven's sakes.
+
+[01:42:17] Caller 10:  
+Well, they showed part of the bumper, and it was like torn apart.
+
+[01:42:21] Art Bell:  
+So you've actually seen it?
+
+[01:42:23] Caller 10:  
+It was on TV, yeah.
+
+[01:42:24] Art Bell:  
+Wow.
+
+[01:42:25] Caller 10:  
+Yeah, they showed like, well, like little teeth marks and scratches and dents in the front fender.
+
+[01:42:31] Art Bell:  
+Wow.
+
+[01:42:31] Caller 10:  
+Well,
+
+[01:42:33] Art Bell:  
+I take it you're not taking any late night walks right now.
+
+[01:42:36] Caller 10:  
+Well, no. So, well, it's up in Parkland. It's away from me. So I'm not too worried about it.
+
+[01:42:43] Art Bell:  
+Yeah, but you know, you know what they've said about the chupacabra? You might not want to know this.
+
+[01:42:47] Caller 10:  
+What's that?
+
+[01:42:48] Art Bell:  
+It moves at somewhere between sixty and seventy miles an hour.
+
+[01:42:52] Caller 10:  
+I guess I won't be taking my dog out.
+
+[01:42:56] Art Bell:  
+All right. Thank you very much for the call, Parkland. All right, Parkland, Florida. Well, let's see. It's sixty to seventy. How long would it take to get from Fort Lauderdale to Parkland? Be long. East of the Rockies, you're on the air. Hello.
+
+[01:43:14] Caller 11:  
+Yes, I'd like to make comment on the the downing.
+
+[01:43:18] Art Bell:  
+Yes, sir. Where are you?
+
+[01:43:19] Caller 11:  
+I'm in Galveston.
+
+[01:43:20] Art Bell:  
+Galveston, Texas. All right. Go ahead.
+
+[01:43:23] Caller 11:  
+All right. in Galveston. I got that. Go ahead. All
+
+[01:43:30] Caller 11:  
+It have been a submarine?
+
+[01:43:33] Art Bell:  
+Yes.
+
+[01:43:34] Caller 11:  
+Do you think could that?
+
+[01:43:35] Art Bell:  
+Do I think it was? No.
+
+Could it have been? Yes.
+
+[01:43:39] Caller 11:  
+Well, that's what I was thinking.
+
+[01:43:43] Art Bell:  
+Maybe it could have been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their sixty-six dollar deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to to get your deposit back? You bet I would. Anyway, we'll be right back.
+
+[01:46:54] Art Bell:  
+Okay, back to it. We go west of the Rockies. You're on the air.
+
+[01:47:00] Caller 12 (Lisa):  
+Hi. Hi, Art.
+
+[01:47:03] Art Bell:  
+Hello.
+
+[01:47:04] Caller 12 (Lisa):  
+Could you explain what the chupacabra is? Could you clarify that? I keep hearing it. I'm in Honolulu, Hawaii.
+
+[01:47:11] Art Bell:  
+Yes.
+
+[01:47:12] Caller 12 (Lisa):  
+And my name is Lisa, and I just don't know what this thing is.
+
+[01:47:17] Art Bell:  
+We're not altogether sure, Lisa. It's a creature that they believe they first detected on the island of Puerto Rico, and then they began to get reports of its presence in South America, Central America, Mexico, particularly, and now even here in the continental United States. Now, Hawaii doesn't even have snakes. If we manage to get a chupacabra, maybe we'll send one over to you.
+
+[01:47:43] Caller 12 (Lisa):  
+Please don't. You keep saying it moves at like seventy miles per hour.
+
+I feel like a Tasmanian devil.
+
+[01:47:50] Art Bell:  
+That's right. That's what the legend says. Now, do I really know there's a chupacabra? No, I don't. There are thousands of animals, though, Lisa, that have been found dead, puncture marks in their neck, all the blood drained from their bodies. There are eyewitnesses in Mexico. It is a big story in Mexico. People can laugh and chuckle all they want. Now we've got this thing going, whatever it is, down in South Florida.
+
+[01:48:17] Caller 12 (Lisa):  
+So, could this be linked to vampires?
+
+[01:48:21] Art Bell:  
+Well, obviously it's vampire-like. Anything that sucks the blood from. What are you laughing about? You're over there in the island.
+
+[01:48:29] Caller 12 (Lisa):  
+It's just craziness. I'm just in Kokomo.
+
+[01:48:32] Art Bell:  
+Kokomo. All right, dear. We'll stay there.
+
+[01:48:36] Caller 12 (Lisa):  
+I will, babe. You know it.
+
+[01:48:39] Art Bell:  
+All right. See you later.
+
+[01:50:09] Art Bell:  
+Well, you're probably not going to believe this, but I've got a lot of facts here. They are looking for a chupacabra in Florida. Listen to this, Art. I just called my friend Chrissy in Lantana, Florida. Her husband is a sheriff in Broward County. They are looking for a chupa. She's trying to call you now. As a matter of fact, Chrissy's on her way to tell to her friend's house now, who has a devil dialer to try to get through. So, once again, I'm going to leave the line open for Florida. Holy mackerel! Maybe this will turn out to be something else. But they apparently are actually looking for a chupacabra in Florida. So I'm holding my line open for Florida again. The number is Southern Florida, 1-800-825-5033. If you want to know what a chupacabra might look like, go to my webpage. We've got Chupi up there. Now there are two alleged chupacabra pictures. I consider only one of them to be possibly a chupacabra. You take a look, decide for yourself. It's the one with the fangs. Hard to miss. It is the ugliest looking thing you've ever seen. Somebody somebody downloaded that photograph, put it up in a 7-Eleven. Some guy [unclear: by half tank] came in, took a look at it. The guy had marked it as a lost dog, and the guy did a double take and looked at the picture again. Said, " Well, did that dog run away from you, or did you run away from him?" It is one ugly sucker. But I'm serious about what's going on down in Florida. I'm serious. East of the Rockies, on our Florida line, you're on the air.
+
+[01:51:55] Caller 13:  
+Hello, Art.
+
+[01:51:55] Art Bell:  
+Hello, sir. Where are you?
+
+[01:51:59] Caller 13:  
+Fort Myers.
+
+[01:52:00] Art Bell:  
+Yes, sir.
+
+[01:52:00] Caller 13:  
+On our six o'clock news tonight, they were showing some pool enclosures, the aluminum pipes with screens.
+
+[01:52:07] Art Bell:  
+Right.
+
+[01:52:08] Caller 13:  
+Not they were kind of knocked over. It's like something heavy got on top of them, and they were saying something's been trying to get in at dogs and stuff in houses this way.
+
+[01:52:19] Art Bell:  
+Into houses?
+
+[01:52:21] Caller 13:  
+Yeah. You know,
+
+[01:52:22] Art Bell:  
+Well,
+
+[01:52:22] Caller 13:  
+I, I, pool enclosures.
+
+[01:52:24] Art Bell:  
+Well, I just can't imagine what could scratch through a Lexus.
+
+[01:52:28] Caller 13:  
+Well, they were talking about it might be a panther, but when I first heard the thing, I was thinking that chupacabra thing too.
+
+[01:52:35] Art Bell:  
+I wouldn't think that a panther would go after a Lexus.
+
+[01:52:38] Caller 13:  
+Well, it might be something as like you know, saw that emblem on the side. How about it?
+
+[01:52:45] Art Bell:  
+How about you? You you going to take any late night walks out there?
+
+[01:52:48] Caller 13:  
+Well, no.
+
+[01:52:50] Art Bell:  
+I don't blame you a bit.
+
+[01:52:53] Caller 13:  
+Got to watch out for the turtles too this time of year.
+
+[01:52:56] Art Bell:  
+Well,
+
+[01:52:56] Caller 13:  
+Coming ashore.
+
+[01:52:57] Caller 13:  
+No, no. What turtle? You mean big monster turtles or something? No, the ones laying their eggs.
+
+[01:53:03] Art Bell:  
+Oh, I see.
+
+[01:53:04] Caller 13:  
+Yeah.
+
+[01:53:04] Art Bell:  
+Well, listen, keep us informed, will you?
+
+[01:53:07] Caller 13:  
+Okay.
+
+[01:53:07] Art Bell:  
+All right.
+
+[01:53:08] Caller 13:  
+It. They were saying it might even be a small bear, but who knows?
+
+[01:53:13] Art Bell:  
+Well, a guy in Cleveland said it might be a bear.
+
+[01:53:15] Caller 13:  
+Yeah,
+
+[01:53:16] Art Bell:  
+It might be a bear. Who knows? Because
+
+[01:53:17] Caller 13:  
+Bears will climb up on top of things and then shake them.
+
+[01:53:21] Art Bell:  
+Yeah, yeah, that's true.
+
+[01:53:23] Caller 13:  
+But we've got them down here that get hit every once in a while on Alligator Alley.
+
+[01:53:27] Art Bell:  
+Yep. All right. Well, maybe. But they are talking about chupacabra, huh?
+
+[01:53:31] Caller 13:  
+Right. That's what it sounded like when they first started talking about it, because they said raccoons and dogs were turning up dead and missing.
+
+[01:53:39] Art Bell:  
+Thank you.
+
+[01:53:40] Caller 13:  
+Sure.
+
+[01:53:41] Art Bell:  
+See you later.
+
+[01:53:42] Art Bell:  
+Yikes! This is from Paul in Odessa, Texas. Listening to KRIL there, dear art. Not only did they get the wrong airliner, but they know in their hearts that we will indeed blow the hell out of whomever is responsible, despite the Clinton administration. You know, I hit the button by accident, sir. Sorry, blew it off the map. Won't do it again, sir. So, a lot of people think they got the wrong airplane. They meant to get an Israeli plane. On my Florida line, you're on the air. Hello. Hi. Hi. Where are you?
+
+[01:54:33] Caller 14:  
+Fort Lauderdale.
+
+[01:54:34] Art Bell:  
+Fort Lauderdale. Turn your radio off for us, if you would. Fort Lauderdale, chupacabra territory, huh?
+
+[01:54:41] Caller 14:  
+Okay, it's off.
+
+[01:54:41] Art Bell:  
+All right, thank you.
+
+[01:54:42] Caller 14:  
+I saw the news tonight, and what they said it was is a cat.
+
+[01:54:48] Art Bell:  
+A cat.
+
+[01:54:48] Caller 14:  
+Yeah, it was chasing a cat or whatever, trying to get to a cat, and the cat went underneath the car and up into underneath the engine area.
+
+[01:54:57] Art Bell:  
+Right,
+
+[01:54:57] Caller 14:  
+And so whatever it was was trying to get at the cat.
+
+[01:55:00] Art Bell:  
+Yeah, but but but but I of course I haven't seen the photographs, the pictures of what was done to the Lexus. You have. What does it look like?
+
+[01:55:10] Caller 14:  
+Just like some scratch marks. It doesn't look all that deep, and then there was a piece that came off.
+
+[01:55:16] Art Bell:  
+A piece that came off the Lexus.
+
+[01:55:18] Caller 14:  
+Yeah. Part of the fender or something, or the bumper.
+
+[01:55:21] Art Bell:  
+Really.
+
+[01:55:22] Caller 14:  
+Yeah, with bite marks on it or whatever.
+
+[01:55:24] Art Bell:  
+Bite marks.
+
+[01:55:24] Caller 14:  
+Yeah. But see now, the scratches were deep in metal, yeah, but they didn't penetrate the metal. They didn't go through. I mean, it's not, you know, I think they overstated it a little bit.
+
+[01:55:38] Art Bell:  
+Well, maybe that's comforting. Maybe not. If they could get deep into metal, I don't want to meet up with. Yeah, I don't know. So, are people taking extra precaution down there right now, or?
+
+[01:55:48] Caller 14:  
+Well, they over there in that area, they are.
+
+[01:55:51] Art Bell:  
+Then I sure would. I'd be inside with a good double-barreled something.
+
+[01:55:56] Caller 14:  
+Yeah, it makes you wonder.
+
+[01:55:58] Art Bell:  
+God, it figures in this day and age, doesn't it? I tell you, we live in strange times.
+
+[01:56:03] Caller 14:  
+Yeah, I think that the chupa, whatever you call it, that's a little far-fetched.
+
+[01:56:08] Art Bell:  
+Ah, well, I mean,
+
+[01:56:09] Caller 14:  
+There's got to be something kind of logical
+
+[01:56:12] Art Bell:  
+Explanation for what otherwise seems illogical, but what if? It is the chupa. Well, don't let the mosquitoes bite, sir.
+
+[01:56:25] Caller 14:  
+Okay, have a good night.
+
+[01:56:25] Art Bell:  
+Yeah, take care, Florida again. God, it's not one thing; it's another. First time caller line, you're on the air. Hello.
+
+[01:56:38] Caller 15:  
+Hi. How you doing?
+
+[01:56:39] Art Bell:  
+Well, all right.
+
+[01:56:41] Caller 15:  
+Hey, your chupacabra that's on your web page. I had a question.
+
+[01:56:45] Art Bell:  
+Yes.
+
+[01:56:47] Caller 15:  
+Doesn't that a little bit to you look like a like a plastic mask, maybe?
+
+[01:56:51] Art Bell:  
+Well, people have said that. I don't know. I don't know. It could be. It couldn't be. It. Or the only thing I've really the criticism I've heard of it is that anybody who would get that close to whatever in the hell that was would have to be out of their mind. Yeah, because that is a close-up photo.
+
+[01:57:08] Caller 15:  
+Yeah, it sure is.
+
+[01:57:10] Art Bell:  
+So I don't know. I don't. Don't ask me. I didn't take the picture. Let me go further than that. I wouldn't have taken that picture. Would you?
+
+[01:57:21] Caller 15:  
+No.
+
+[01:57:22] Art Bell:  
+After hearing about the Lexus and so forth, the Lexus. Oh, you haven't been hearing about the Lexus car?
+
+[01:57:29] Caller 15:  
+Oh, that that last call.
+
+[01:57:31] Art Bell:  
+Yeah, well, several of the last calls from Southern Florida. Yeah, there's something down there. Something big down there.
+
+[01:57:40] Caller 15:  
+Oh. Love your show.
+
+[01:57:42] Art Bell:  
+Thank you for the call.
+
+[01:57:47] Art Bell:  
+Florida is one of the places that's had a little bit of trouble with this thing before. A Lexus, huh? Wonder how that's going to come out in the insurance report. On my Florida line, you're on the air. Hello.
+
+[01:58:02] Caller 16:  
+Hello.
+
+[01:58:03] Art Bell:  
+Where are you,
+
+[01:58:04] Caller 16:  
+Davie,
+
+[01:58:05] Art Bell:  
+Florida?
+
+Where?
+
+[01:58:06] Caller 16:  
+Davie. I know everybody says where. We're west of Fort Lauderdale.
+
+[01:58:10] Art Bell:  
+West of Fort Lauderdale, sort of out in the.
+
+[01:58:12] Caller 16:  
+I'm right off Route 84, State Road 84, which goes north and south to not north and south, but east and west through Florida.
+
+[01:58:21] Art Bell:  
+East and west, all right.
+
+[01:58:22] Caller 16:  
+And we're about five miles west of the Everglades.
+
+[01:58:26] Art Bell:  
+Ah,
+
+[01:58:27] Caller 16:  
+Five miles east, excuse me.
+
+[01:58:29] Art Bell:  
+Well, so then you'd be right. right. You'd probably be right in the area where this sucker'd hang out.
+
+[01:58:33] Caller 16:  
+Yeah. What what happened? I I had this house built 20 years ago, and this was about it. They weren't going to go much further towards the Everglades. But you know, people get land hungry and money hungry, and they've built almost up to the edge of the Everglades now.
+
+[01:58:50] Art Bell:  
+Right.
+
+[01:58:51] Caller 16:  
+And from time to time, you'll hear stories like this. First of all, because some of those towns that are further west than mine allow you to keep exotic animals. So we'll hear of huge pythons.
+
+[01:59:07] Art Bell:  
+Right.
+
+[01:59:08] Caller 16:  
+Taking little dogs. We'll hear of
+
+[01:59:10] Art Bell:  
+Sure.
+
+[01:59:10] Caller 16:  
+One one fella had a coyote, and he got into a lot of trouble for that. but people seem to have an affinity for collecting strange pets, and then not really watching how they keep them.
+
+[01:59:23] Caller 16:  
+But there have been a number of terrible accidents over the years. A child was taken by a crocodile this past year, right out of a canal, because people will get small crocodiles as a pet, and when they get too big, they throw them in the canals.
+
+[01:59:41] Art Bell:  
+Well, but that's the natural. Well, not the canals.
+
+[01:59:44] Caller 16:  
+That's it. They're not supposed to be in there.
+
+[01:59:46] Art Bell:  
+Canals, no.
+
+[01:59:47] Caller 16:  
+Because this area is completely lined by canals.
+
+[01:59:50] Art Bell:  
+But I've never heard of a crocodile taking on a Lexus.
+
+[01:59:53] Caller 16:  
+No. What I'm saying is that it's while it's a little bit of a wild story, there have been small pets taken. Whether the connection is to the fact that the animals have been attacked and the car has been attacked, nobody's quite sure at this point.
+
+[02:00:11] Art Bell:  
+Yikes! Well, I take it that you're not in for late night, early morning, totally dark strolls.
+
+[02:00:17] Caller 16:  
+Well, no, because you know you can't really trust some of the human animals that are walking around either.
+
+[02:00:21] Art Bell:  
+Well, isn't that a shame? That's
+
+[02:00:22] Caller 16:  
+Kind of sad, but it's true.
+
+[02:00:24] Art Bell:  
+It is true.
+
+[02:00:24] Caller 16:  
+But no, no. I made it a habit. I used to be a great person for going out at night. I've made it a habit just to lock the door and stay in after dinner. But it's a little bit of a frightening story. Parents apparently are very worried about their small children.
+
+[02:00:39] Art Bell:  
+Well, sure.
+
+[02:00:40] Caller 16:  
+Which they should be. But no doubt, within a day or so, they'll find out what it is because they usually do, and if it's somebody who has let a pet, a strange pet, out, they're going to be in a lot of trouble.
+
+[02:00:54] Art Bell:  
+Well, that's a fact. I appreciate your call, thank you. And if it's somebody who has adopted a baby chupacabra and allowed this sucker to grow up, and then because of the disagreeable nature of the chupacabra's personality, let it loose, they're going to be in a lot of trouble. There's no question about it. A lot of trouble. East of the Rockies, you're on the air. Hello.
+
+[02:01:18] Caller 17:  
+Art.
+
+[02:01:18] Art Bell:  
+Yes.
+
+[02:01:18] Caller 17:  
+I've got some information about that downing.
+
+[02:01:21] Art Bell:  
+Okay. Where are you?
+
+[02:01:22] Caller 17:  
+I'd rather not say, and rather not give a name either. I'm an ex-marine, and I was in a helicopter squadron. Once every year, for two weeks, you'll have a deployment to Long Island.
+
+[02:01:35] Art Bell:  
+Right. Okay.
+
+[02:01:37] Caller 17:  
+For purposes of [unclear: Musak] training.
+
+[02:01:39] Art Bell:  
+Well, we know there were live fire exercises going on.
+
+[02:01:42] Caller 17:  
+Well, let me let me just say this: that anybody who's from Long Island will tell you that there's normally a large amount of black helicopters flying around the eastern tip.
+
+[02:01:52] Art Bell:  
+Okay.
+
+[02:01:53] Caller 17:  
+Most likely being Delta Force.
+
+[02:01:54] Art Bell:  
+Okay.
+
+[02:01:56] Caller 17:  
+They'd have a squadron of about 24 Marine aircraft there, flying around. Everybody without squadron insignia or rank or ID, you issue the FBI card. In case there be an accident, or in case you get picked up by the police, you just hand that card. You say nothing else. Also, the Grumman test facility out there, that was there before they sold. You had Harrier tests in the 70s with Harrier jets flying over roads, and people, of course, didn't know what a Harrier was, and were you know thought they were UFOs. Then you had the USS Guam prior to the.
+
+[02:02:39] Art Bell:  
+No, these are a lot of facts. What do you? These are a lot of facts. So what are you saying that we shot down our own plane?
+
+[02:02:45] Caller 17:  
+I'm saying that it's not beyond the possibility that there was some kind of exercise up in that area that ended up firing a missile accident going astray. Because I don't, I don't believe that USS Guam incident was ever reported where they an LPD, and in between the LPD and our ship, the Guam, there was a drone ship.
+
+[02:03:07] Art Bell:  
+All right, sir. Look, I appreciate all the good black helicopter inside info, but the fact of the matter is, I don't believe for one second that our own military black helicopters or whatever shot down this airplane. Had they done so, I believe they would have owned up to it. One, two. Even if they hadn't, the missile would have. I mean, they watch these things very, very carefully, and the missile would be reported as having been fired. They keep very. You know, I was in the Air Force, and that doesn't mean I know everything about the Air Force, but I know they keep track of these things very carefully, and we should know about that by now. In times we're in, folks.
+
+[02:04:22] Art Bell:  
+East of the Rockies, you're on the air.
+
+[02:04:24] Caller 18 (Ron):  
+Hi. Yes, Art.
+
+[02:04:26] Art Bell:  
+Yes, sir.
+
+[02:04:27] Caller 18 (Ron):  
+This is Ron. I'm in Jacksonville, North Carolina.
+
+[02:04:29] Art Bell:  
+Yes, hi, Ron. How are you doing?
+
+[02:04:31] Caller 18 (Ron):  
+Pretty good. Okay, two things on on this downing of the plane.
+
+[02:04:36] Art Bell:  
+Yes.
+
+[02:04:37] Caller 18 (Ron):  
+Okay, first thing. I'm a security officer, so I don't get to listen to you every night. I don't want to be redundant on something, but last Wednesday's USA Today on page three, there was a small paragraph on there that said at JFK Tuesday morning they received a bomb threat on a plane that was bound for Moscow. Okay, it got all of a paragraph, nothing much. So, and I haven't heard anybody bring anything else up about this. Less than 24 hours later, a plane blows up coming out of JFK.
+
+[02:05:11] Art Bell:  
+Yep.
+
+[02:05:12] Caller 18 (Ron):  
+Okay, on the military angle, I'm also an ex-marine, but not quite as paranoid, I think, or self-deluded, as the last one that called.
+
+[02:05:20] Art Bell:  
+Yeah, the black helicopter gun.
+
+[02:05:22] Caller 18 (Ron):  
+Yeah, exactly. The thing with this is, anybody who spent any time in the military knows that sometimes word does not get disseminated quickly. If the plane was delayed for an hour, now maybe they didn't get that word. Maybe somebody mistook it as a drone possibility, and they did fire it off. If the Pentagon, or at least the Department of the Navy, is going to try to cover up a little butt pinching at tailhook, why are they going to come out immediately and say, " Hey, yeah, we screwed up and shot down a planeload of good U.S.
+
+[02:05:57] Art Bell:  
+Maybe not immediately, but by now,
+
+[02:05:59] Caller 18 (Ron):  
+Maybe so. Maybe they're trying to figure out how they're going to do it.
+
+[02:06:02] Art Bell:  
+Now, frankly, frankly, I kind of liked the lady who called before 1 a.m. Pacific time who said, " Look, what if?" And I really think this is a good " what if." What if somebody did issue a threat ahead of time and said, " What is about to occur could next occur to Air Force One, which is also a 747?"
+
+[02:06:22] Caller 18 (Ron):  
+Right.
+
+[02:06:23] Art Bell:  
+Right. Now, would they make public such a threat? I think the answer to that is not only no, but hell no.
+
+[02:06:31] Caller 18 (Ron):  
+Right. But along those same lines, as far as Mr. Clinton being nervous or looking haggard, or however she put it, I want to misquote her.
+
+[02:06:39] Art Bell:  
+Right.
+
+[02:06:40] Caller 18 (Ron):  
+Maybe someone, General Shalikashvili, or someone else, came to him and told him, " Hey, we accidentally knocked down our own guys. You know, we accidentally knocked some of our own people out of the air. That could explain his his demeanor."
+
+[02:06:55] Art Bell:  
+All right, my friend. Thank you. I appreciate your call. I've got something I want you guys to hear. This is a rare song. At least I don't remember it. And maybe it serves. Maybe it will serve for those who believe that we are, that when we die, we we don't die. We come back. I don't know. That we come back. Do you think we come back? Anyway, see if you remember this as we head toward the top of the hour. It always sent us a chill down my spine. Listen, care. Listen to the words.
+
+[02:10:18] Art Bell:  
+Don't know. Maybe comfort to those who have lost somebody. Maybe not.
+
+[02:11:48] Art Bell:  
+Middle of the night radio, unscreened. You just never know.
+
+[02:11:59] Art Bell:  
+No, I don't know why I like this song. Counting flowers on the wall that don't bother me at all. I just do. “Playing solitaire ’til dawn with a deck of fifty-one. Might have something to do with Motel Six in Amarillo. I don't know. Dear Art, I think that the whole premise of the crash investigation is out of a cover-up. The fumblings with the information, conflicting reports, and other glitches are one agency trying to keep the lid on the true story. I think the government is reluctant to report its own people who are to blame for the crash of Flight 800. What do you think, Lou in Hayward, California?
+
+[02:12:43] Art Bell:  
+I hope that's not true, but do I rule it out? No.
+
+[02:12:54] Art Bell:  
+This day and age, I don't rule anything out. Sit around speculating. But you know, they're the reason this is going on. I have never seen such a botched bunch of misinformation issued from irresponsible, incompetent people in my whole life. there should be some direction. The way the information flow is going tells me that nobody is directing. There is no central direction to the effort. At the very least, that indicates incompetence. There's something horribly, tragically wrong the way this is being handled. Period. No matter how it turns out, I'm beginning to get to that point. You know, the word incompetence doesn't spring easily to my mind. Mr. Bugliosi used it earlier when referring to the defense team. I'm beginning to use it now, referring to our team in Washington, such as it is. Incompetence really is the word that begins to spring to mind. at the very least, there should be a central point of information that would be reliable. But it's not there. West of the Rockies, you're on the air. Hello.
+
+[02:14:31] Caller 19 (Sean):  
+Hello.
+
+[02:14:31] Art Bell:  
+Hi.
+
+[02:14:32] Caller 19 (Sean):  
+Hi. This is Sean from Spokane, Washington.
+
+[02:14:34] Art Bell:  
+Okay, Sean, get into that phone and speak up.
+
+[02:14:36] Caller 19 (Sean):  
+Oh, okay. I'm sorry.
+
+[02:14:37] Art Bell:  
+That's all right.
+
+[02:14:37] Caller 19 (Sean):  
+I'm on a cordless phone. Yeah, I just basically wanted Art to indulge me on his knowledge on, like, time travel.
+
+[02:14:44] Art Bell:  
+Okay, Art can do that.
+
+[02:14:45] Caller 19 (Sean):  
+Okay, that'd be great.
+
+[02:14:49] Unknown Speaker 3:  
+Oh.
+
+[02:14:50] Caller 19 (Sean):  
+Well, basically, I just wanted to know, do you have any knowledge of any plans or any sort of idea?
+
+[02:15:00] Art Bell:  
+So you thought you thought you were talking to a call screener, didn't you?
+
+[02:15:03] Caller 19 (Sean):  
+I'm sorry. Pardon me.
+
+[02:15:04] Art Bell:  
+You thought you were talking to a call a call screener, didn't you?
+
+[02:15:07] Caller 19 (Sean):  
+Actually, yeah. I'm sorry.
+
+[02:15:08] Art Bell:  
+We don't screen calls.
+
+[02:15:09] Caller 19 (Sean):  
+Oh wow! I did not know that. That's the first time I've talked to you. Actually, I've listened to your show before, but I've
+
+[02:15:13] Art Bell:  
+No. You're on the air. I mean, everybody goes directly on the air. If I answer the phone, that's it, baby. You're on.
+
+[02:15:18] Caller 19 (Sean):  
+Right on.
+
+[02:15:19] Art Bell:  
+So time travel. I
+
+[02:15:20] Caller 19 (Sean):  
+Admire that.
+
+[02:15:21] Art Bell:  
+Well, it is what it is, sir. Anyway, what about time travel?
+
+[02:15:27] Caller 19 (Sean):  
+I just basically want to know if you've actually heard anything of actually any updates or any government plans. I'm just kind of curious.
+
+[02:15:35] Art Bell:  
+Well, I would like to answer, but as a 99th degree Mason.
+
+[02:15:44] Caller 19 (Sean):  
+It's
+
+[02:15:44] Art Bell:  
+A
+
+[02:15:44] Caller 19 (Sean):  
+Myth.
+
+[02:15:46] Art Bell:  
+What's a myth? A ninety-ninth degree Mason is a myth.
+
+[02:15:51] Caller 19 (Sean):  
+No, I was like, I'm sorry, I misunderstood you, sir. No,
+
+[02:15:54] Art Bell:  
+No, no, no. I'm saying that as a ninety-ninth degree Mason, comment on time travel is not possible. For me, I mean, you want to say something? That's fine.
+
+[02:16:08] Caller 19 (Sean):  
+Well, everything's been possible. There's no nothing you can rule out. Far as I mean, especially I mean, standing as your show, I mean, there's nothing
+
+[02:16:15] Art Bell:  
+You can actually rule out. I don't rule anything out, sir. But do I to answer your question? No, I don't. I'm still looking for anybody with a time machine.
+
+[02:16:24] Caller 19 (Sean):  
+But you've actually never heard anything far as like. Just I mean, far as like what. me. Like what? Just, I mean, any kind of like. Have you heard of anybody actually making attempts at it? I mean,
+
+[02:16:37] Art Bell:  
+All right, fine. You pulled it out of me. Yeah, sure. A friend of mine went back to 1956 about four weeks ago. How did you find out?
+
+[02:16:45] Caller 19 (Sean):  
+Just curious.
+
+[02:16:47] Art Bell:  
+All right. Well, I got to run, sir. Thanks for the call. East of the Rockies. He's doing well too. You're on the air.
+
+[02:16:53] Caller 20:  
+Hello, Mr. Bell. Hello. I've been listening to you very carefully for a long time. I picked out that you seem to favor a rather Nietzschean philosophy, survival of the fittest. I think that's the same thing that the
+
+[02:17:10] Art Bell:  
+German. I wouldn't say that I favor that philosophy. I would that that philosophy is true. That it is a basic truth.
+
+[02:17:21] Caller 20:  
+You see people getting killed in gas chambers as those people were weak.
+
+[02:17:28] Art Bell:  
+No. Oh no, no, I don't. No,
+
+[02:17:30] Caller 20:  
+I don't. You said
+
+[02:17:30] Art Bell:  
+That. You just. No, no, I said that the weak. Yeah, that's right. That the weak get stomped on. Look at Tiananmen Square. Look at. Oh, geez! Look anywhere you want. Look in Bosnia. Look in Bosnia. Okay. Look anywhere you want to look where people don't have the ability to protect themselves. The lesson is true again and again and again. Can you deny it?
+
+[02:17:50] Caller 20:  
+You say that that's.
+
+[02:17:51] Art Bell:  
+Man, man, stop before you go on. Can you deny that's a truth?
+
+[02:17:56] Caller 20:  
+I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to to fight and kill people so that you survive.
+
+[02:18:10] Art Bell:  
+Fight and kill people. It's strength to protect yourself, to be armed, to be prepared to protect yourself.
+
+[02:18:15] Caller 20:  
+No, but it goes too far. It goes over to the other extreme, to the other side.
+
+[02:18:19] Art Bell:  
+I think you're at the extreme. I'm in the middle. I I am I'm in favor of a good strong defense. A good strong defense prevents.
+
+[02:18:27] Caller 20:  
+Please, you're not in favor of that. You're not really in favor of that.
+
+[02:18:30] Art Bell:  
+Yes, I am. Yes, I. Damn it! Don't tell me what I am and what I'm not. I'll tell you. I'm trying. I'll tell you. I'll tell you what I'm in favor of, and don't put words in my mouth. If you want to call me up and tell me what you're in favor of, baby, go ahead and do it. I'll listen, but don't tell me what I'm in favor of.
+
+[02:18:46] Caller 20:  
+I'm trying to define a problem, and the problem is, a military warlike attitudes are are the problem, and it isn't just a defense. You're just using that word as a defense to make it sound acceptable.
+
+[02:19:01] Art Bell:  
+No, I'm not. Don't stop. Stop telling me what I think. You don't know what the hell I did.
+
+[02:19:05] Caller 20:  
+I've thought about what you think. I've listened to what you think.
+
+[02:19:08] Art Bell:  
+You're a mind reader, huh?
+
+[02:19:09] Caller 20:  
+I would like to say something about what I think about.
+
+[02:19:11] Art Bell:  
+You'd say anything you want about what you think. Don't put words in my mouth.
+
+[02:19:16] Caller 20:  
+Don't you want to grow in knowledge and understanding of yourself?
+
+[02:19:22] Art Bell:  
+Look, that's only your position because you think your position is right. Therefore, my position hasn't grown. My position. I've been around long enough to see people who are unprotected get run over by tanks, gassed, stomped on, and killed in every horrible imaginable.
+
+[02:19:37] Caller 20:  
+You said people that are weak.
+
+[02:19:40] Art Bell:  
+That's right.
+
+[02:19:41] Caller 20:  
+It's not weak not to try to gas and stomp on other people.
+
+[02:19:46] Art Bell:  
+What do you live? Do you live in a home? You live in an apartment?
+
+[02:19:50] Caller 20:  
+I let me just talk about this one point.
+
+[02:19:53] Art Bell:  
+Talk about look. You give me any opinion you want. It's your opinion. You put words in my mouth one more time, and you're out of here.
+
+[02:20:00] Caller 20:  
+I just repeated what you said. You called it a weakness. Okay.
+
+[02:20:04] Art Bell:  
+That's right. Yes, you.
+
+[02:20:06] Caller 20:  
+Okay. Now let me just try to say something about that kind of attitude.
+
+[02:20:09] Art Bell:  
+Don't try to tell me that that attitude translates to or is a cover for a warlike attitude.
+
+[02:20:16] Caller 20:  
+But it what it is if you believe in buying weapons instead of building schools.
+
+[02:20:22] Art Bell:  
+I didn't say I I believed in buying weapons. I said I believed in in a good defense.
+
+[02:20:29] Caller 20:  
+And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
+
+[02:20:37] Art Bell:  
+Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. but don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First time caller line, you're on the air.
+
+[02:21:19] Caller 21:  
+Hello.
+
+[02:21:21] Art Bell:  
+Hello.
+
+[02:21:22] Caller 21:  
+I can't believe I made it. I'm calling from Clovis, California.
+
+[02:21:26] Art Bell:  
+Well, glad to have you.
+
+[02:21:29] Caller 21:  
+You sound a lot different on the phone.
+
+[02:21:30] Art Bell:  
+Everybody says that.
+
+[02:21:35] Caller 21:  
+My my calling, I'm calling from from California, but I have lots of relatives in Florida.
+
+[02:21:41] Art Bell:  
+Yes.
+
+[02:21:42] Caller 21:  
+And that creature.
+
+[02:21:43] Art Bell:  
+Yes.
+
+[02:21:43] Caller 21:  
+Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 50 to 75 pounds. They're black and they're like they're like a house cat on steroids.
+
+[02:22:00] Art Bell:  
+Like house cat on steroids. Well, I've never heard that expression before, but I can I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I I can picture that, but what I can't picture is it tearing up a Lexus.
+
+[02:22:22] Caller 21:  
+Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
+
+[02:22:37] Art Bell:  
+Good deep scratches. That's that's a lot of power.
+
+[02:22:40] Caller 21:  
+I mean, a hungry animal would probably do just about anything to get its food. Not that I'm an environmentalist or anything, but there are a lot of people moving down in the Everglades area, and it's
+
+[02:22:54] Art Bell:  
+True.
+
+[02:22:54] Caller 21:  
+I wouldn't be surprised if it was one of those.
+
+[02:22:56] Art Bell:  
+Well, all right. Thank you. Yes, we can imagine that moving in on the Everglades, moving in on the rainforest, moving in on areas where we've not previously been, laying of concrete, downing of trees, clearing of forests, that eventually we're going to begin to meet up with things that aren't going to be real happy about that. So yeah, sure, I suppose it could turn out to be something like that. Or, of course, the chupacabra.
+
+[02:25:18] Art Bell:  
+West of the Rockies, you're on the air. Hello.
+
+[02:25:20] Caller 22 (Steve):  
+Hey, Art. Yes. It's Steven Feeney.
+
+[02:25:23] Art Bell:  
+How you doing? Okay, Steve.
+
+[02:25:24] Caller 22 (Steve):  
+Listen, I moved. I've got an air conditioner. I can think. You know, I've got my own private entrance. I'm
+
+[02:25:31] Art Bell:  
+Sure the audience in America's interested.
+
+[02:25:33] Caller 22 (Steve):  
+You mean that?
+
+[02:25:34] Art Bell:  
+Yeah, I'm sure they are. It was actually too hot for you to think before.
+
+[02:25:40] Caller 22 (Steve):  
+No, I really-it was a terrible setup. I had a lot of noisy drug addict neighbors always doing their business when you were on.
+
+[02:25:47] Art Bell:  
+I see. Anyway, what's on your mind?
+
+[02:25:49] Caller 22 (Steve):  
+Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that just called before the first one, she-she was a tad irritating. I've gone out with women like that, and they do put words in your mouth. You're not warlike. We have to. Let me get to the airplane. That's what I'm thinking of. That was blowing up. Okay.
+
+[02:26:07] Art Bell:  
+All right. Try to soundtrack here.
+
+[02:26:09] Caller 22 (Steve):  
+Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the the missile. I honestly thought of Independence Day.
+
+[02:26:25] Art Bell:  
+All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. but I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
+
+[02:27:50] Caller 23 (Steve):  
+All right, this is Steve from Selma, California.
+
+[02:27:53] Art Bell:  
+Yes, sir.
+
+[02:27:54] Caller 23 (Steve):  
+Listening to you on KMJ. I wanted to tell you Friday's show with Courtney Brown. it really had a strong influence around here because I went Saturday morning to buy the book and it was sold out everywhere. So I had to order it. But I am looking forward to getting that book. I wanted to know if after I get off of here sometime tonight, you could give me the number for ordering past shows.
+
+[02:28:20] Art Bell:  
+Okay.
+
+[02:28:21] Caller 23 (Steve):  
+And one last thing. oh yeah, the I was wondering if there was a station around here that I could listen to you before 1:00 a.m. because that's the earliest we get you.
+
+[02:28:34] Art Bell:  
+Well, I'll tell you what I would suggest, and I rarely suggest this, but very politely, we don't need another station there. We have KMJ. Give KMJ a call and ask them if they would not consider carrying the show at an earlier hour. I can tell you the surveys, the radio surveys are coming out, and we're coming up number one everywhere: Los Angeles, San Diego, the early big cities are coming in now. Dreamland number one in San Francisco, and on and on and on and on. It'll come out the same in Portland, Seattle, et cetera, et cetera, et cetera. So the ratings are there, and I suspect they're there for KMJ as well, and so if the ratings are there, and you and other people in Fresno call KMJ and request an earlier start for the show because we do begin at eleven, my guess is that KMJ would favorably consider such a thing. So be polite and just call and ask. Okay, pleasure talking to you. Thank you, my friend. Bye. Take care. Okay, Wildcard Line, you're on the air. Hello.
+
+[02:29:40] Caller 24:  
+How you doing, Art?
+
+[02:29:42] Art Bell:  
+Okay.
+
+[02:29:42] Caller 24:  
+I had a long time to speak. Women like that, Art, seem to take for granted that they're able to call a show like yours and voice an opinion like hers because we've kept the defense strong over the years. We're not making the rules; we're playing by them that were already established here when we got here. Better to have it and not need it, than to need it and not have it.
+
+[02:30:02] Art Bell:  
+Boy, you better believe it. And and to have that translated into war mongering really ticks me off, and I I just wouldn't have those kind of words. You know, I'll have a discussion or even a debate about it, but I'll not allow anybody to put those kind of words in my mouth.
+
+[02:30:14] Caller 24:  
+I'll tell you, Arthur, it just blows my mind. Makes me want to crawl through the phone and and you know, wrap her upside the head.
+
+[02:30:20] Caller 24:  
+But I can see where you get angry over it because she obviously isn't listening. And just look around. This is not a pretty place in the world. It's pretty pretty violent and pretty aggressive out there. By nature, that's what we are. That is the reality. You got to defend yourself if you want to stay.
+
+[02:30:35] Art Bell:  
+Ah, you betcha. Thank you. And the reason that that lady and others are free enough, have their First Amendment privileges to call talk shows and blah blah blah, is because we are strong. We have not fought wars on our shore because we are strong. We remain free today to have all these wonderful arguments and disagreements because we are strong. This is a basic fact of life. It's not even debatable, as far as I'm concerned. And to twist that into the wish for war or war mongering is crazy. However, to put those words in my mouth will get you. Well, you heard what happened to her. My goodness, I don't know what has happened to the time. This whole night has just flat flown by. I want to remind everybody that this Friday night, Saturday morning, what is today anyway? It's already Wednesday, isn't it? Friday night, Saturday morning. Richard Hoagland is going to be here. And for those of you who have never heard Richard Hoagland, man, are you ever in for a treat? After Graham Hancock and all the rest of the people we've had on, Hoagland is going to come roaring back. After a lot of what he said has been absolutely substantiated, we will be right back.
+
+[02:33:29] Art Bell:  
+Well, I've been into the vocals lately, haven't I? Good morning, everybody.
+
+[02:33:34] Art Bell:  
+I've got a chupacabra mic here. You're really going to know, if you think of this, you think of this song from the point of view of the chupacabra,
+
+[02:34:14] Art Bell:  
+And you listen to the words, you'll get a serious chuckle out of it all. Oh well. Listen to this. All right, whenever you discuss a little critter or describe it to a new listener, you tend to be fixated on the tooth marks the creature leaves on its customers. Is it possible the teeth work actually like a barb on a fish hook? The extra set of punctures on the inside of a wound serve as an anchor, so the creature can't be shook loose by its live and conscious victim. Now hold on, it gets better. Have you ever seen how a moray eel holds on to its lucky prey, or maybe a pit bull? The piano break. Oh, not yet. The jaw locks in a way that can't be released. Maybe the chupacabra locks onto its victim with an anchor or barb on its teeth and then drains its victim while they kick and holler. Human victim used as an example. What do you think, Art? My friend, what beautiful teeth you have! Smile at me, smile. Yeah, if you think of that song from the Chupas point of view. First-time caller line, you're on the air. Good morning.
+
+[02:36:05] Caller 25 (Gary):  
+Hi, this is Gary from Culver City, California.
+
+[02:36:07] Art Bell:  
+How are you doing, Gary?
+
+[02:36:08] Caller 25 (Gary):  
+Just fine. I've got a theory on the downing of Flight 800.
+
+[02:36:14] Art Bell:  
+Okay. Another one. That's fine. This is the home of all theories.
+
+[02:36:17] Caller 25 (Gary):  
+Well, this one kind of fits all the non-info. There was apparently some kind of flare that people saw, and then there was an explosion.
+
+[02:36:25] Art Bell:  
+About a hundred people, including two ABC News last night reported on a commercial airliner. There were two military pilots who saw their words a missile go toward that plane.
+
+[02:36:37] Caller 25 (Gary):  
+Right. Well, what I'm suggesting is perhaps the plane was hit by a meteor.
+
+[02:36:42] Art Bell:  
+Meteors come from above.
+
+[02:36:44] Caller 25 (Gary):  
+Well, it's true, but at night and with the going across the sky, it's possible they might have seen this. What looks like a flare? You have to admit, when they're red and glowing.
+
+[02:36:52] Art Bell:  
+Now, I'm not real good at calculating stuff, but what do you suppose the odds are of a meteor that appears to rise from the ground hitting a 747? Well,
+
+[02:37:01] Caller 25 (Gary):  
+Certainly not one that kind of comes from the ground, but certainly one coming from above that might be true.
+
+[02:37:06] Art Bell:  
+You know, but sir, but sir, the testimony is from a hundred people. It came from the ground. I mean, I, I'm sorry. Your theory is sounds cool, but it came from the ground.
+
+[02:37:18] Caller 25 (Gary):  
+Well, if it came from the ground, I don't think it could be a meteor. But certainly, I think it's worth considering that
+
+[02:37:24] Art Bell:  
+Why, why?
+
+[02:37:26] Caller 25 (Gary):  
+Well, people that that see some kind of glowing object going through the sky. I mean, they tend to say, " Well, what could that be?" Well, is it a flare or a?
+
+[02:37:37] Art Bell:  
+But that isn't what they said, sir. They said, " Let me repeat. It came from the ground."
+
+[02:37:43] Caller 25 (Gary):  
+Well, perhaps what they saw was the meteor passing afterwards, or pieces of the plane flying across.
+
+[02:37:52] Art Bell:  
+Okay. Well, I appreciate your call and your theory, but I don't think so. I mean, of all the ones that we do or are going to consider, I don't think that a meteor would be in in the group that I would give active consideration to. The all the eyewitness testimony. There's a substantial body of it says whatever it was came from the ground. Now there were exercises going on in the air; could have been a military flare. But when you have testimony from two military pilots who ought to know what the hell they're looking at, and they say it was a missile fired from the ground, then I'm inclined to work that angle before I begin to think about meteors. East of the Rockies, you're on the air.
+
+[02:38:39] Caller 26 (Kevin):  
+Yes, this is Kevin from Pulaski, Tennessee.
+
+[02:38:43] Art Bell:  
+Pulaski, Tennessee.
+
+[02:38:43] Caller 26 (Kevin):  
+Yeah, I've called you before about my cat.
+
+[02:38:45] Art Bell:  
+All right.
+
+[02:38:46] Caller 26 (Kevin):  
+How you doing?
+
+[02:38:48] Art Bell:  
+Okay. All right.
+
+[02:38:48] Caller 26 (Kevin):  
+I've been living in Pulaski all my life, and I just found out something in the newspaper today. They had a Klan march down here. They have them all the time, and I just found out that Pulaski was the, I guess the place where it all started at, and I didn't even know that. And I just wonder if you knew anything about it.
+
+[02:39:08] Art Bell:  
+No, sir. You're saying Pulaski is the the birthplace of it. The birthplace of the Klan. Of the Klan.
+
+[02:39:14] Caller 26 (Kevin):  
+I didn't know nothing about it.
+
+[02:39:17] Art Bell:  
+No, I I can't say as I could verify that, or I mean, you you ought to be able to tell us. You're living in here. Yeah,
+
+[02:39:22] Caller 26 (Kevin):  
+I live down here, but I just found out myself.
+
+[02:39:24] Art Bell:  
+Well, see, so there. If you've been living there all your life, all
+
+[02:39:27] Caller 26 (Kevin):  
+My life, and I didn't know nothing about it.
+
+[02:39:29] Art Bell:  
+So then, poor art here in Nevada can't help you. All right, appreciate. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first time caller line, you're on the air.
+
+[02:39:51] Caller 27 (Katie):  
+Oh wow! Oh wow!
+
+[02:39:53] Art Bell:  
+Hi!
+
+[02:39:55] Caller 27 (Katie):  
+I'm so excited.
+
+[02:39:56] Art Bell:  
+Good.
+
+[02:39:56] Caller 27 (Katie):  
+Art, do you know anything about? Okay, first of all, I'm Katie, and I listen to KCNR in Salt Lake City, Utah. KCNR,
+
+[02:40:04] Art Bell:  
+Salt Lake, yep.
+
+[02:40:06] Caller 27 (Katie):  
+Huh. And Martin Davis had a fellow on his program last Friday that was talking about the Philadelphia Experiment.
+
+[02:40:14] Art Bell:  
+Oh yes.
+
+[02:40:15] Caller 27 (Katie):  
+What do you know about that?
+
+[02:40:16] Art Bell:  
+Quite a bit. I've interviewed most of the people who are still alive who've had anything to do with it, so I know quite a bit about it. Al Bielek, for example.
+
+[02:40:27] Caller 27 (Katie):  
+Okay. Okay. Well, that's who Martin had on his the show, I couldn't remember the name, and he said there's some kind of base at the tip of New York.
+
+[02:40:36] Art Bell:  
+Ah yes, ah yes.
+
+[02:40:38] Caller 27 (Katie):  
+Well, what what Martin is thinking is it's kind of like a time machine, type situation.
+
+[02:40:46] Art Bell:  
+Well, I'll tell you what. Al Bielek's on the phone.
+
+[02:40:51] Art Bell:  
+I'll tell you what. I'll tell you what. If you listen while I go on vacation, we have pulled what I consider to be, and many people consider to be, the definitive interview ever done, ever with Al Bielek.
+
+[02:41:04] Caller 27 (Katie):  
+Uh huh.
+
+[02:41:04] Art Bell:  
+A long, extensive, very careful, technical explanation of what occurred in the Philadelphia experiment, and we are going to run that show. I'm not going to tell you when, but it's going to be while I'm on vacation, and it will be a show that 99.9% of this audience, you included, has never heard. So I recommend you listen for it while I'm off flying off to Europe. Okay?
+
+[02:41:29] Caller 27 (Katie):  
+And you're not going to tell us when that is?
+
+[02:41:31] Art Bell:  
+Well, it's going to be while I'm on vacation. I'm going on vacation in nine days. Sometime during that time, it will play.
+
+[02:41:38] Caller 27 (Katie):  
+So first of August. So. Oh, I think I'm onto something.
+
+[02:41:44] Art Bell:  
+Yeah. Well, you are. So you listen for that. I'm not. I'm not giving dates. I've decided not to give dates of certain shows. To give it all away, right? Why? Why end the mystery? That's what they used to say about miniskirts. I think my mom said that. Sister, west of the Rockies, you're on the air. Hi.
+
+[02:42:05] Caller 28 (Ann):  
+Hi, Art. Excuse me. This is Ann from Fullerton.
+
+[02:42:09] Art Bell:  
+Hi, Ann.
+
+[02:42:11] Caller 28 (Ann):  
+I've, I almost always listened intently to everything that goes on, but a couple of times tonight I've been away from my radio.
+
+[02:42:18] Art Bell:  
+It happens. And
+
+[02:42:19] Caller 28 (Ann):  
+Intermittently on the news today is all I heard. But last night, not long after you went off the air, they announced on ABC on the news.
+
+[02:42:29] Art Bell:  
+Yes.
+
+[02:42:30] Caller 28 (Ann):  
+That a B-52 bomber had been found. Have you heard that?
+
+[02:42:36] Art Bell:  
+Found.
+
+[02:42:37] Caller 28 (Ann):  
+They found it in Oregon. Two men yesterday.
+
+[02:42:41] Caller 28 (Ann):  
+With the crew on it, it had gone down fifty one years ago, and I haven't heard another word.
+
+[02:42:47] Art Bell:  
+You've got to be kidding!
+
+[02:42:48] Caller 28 (Ann):  
+No, I'm not.
+
+[02:42:49] Art Bell:  
+It went down how long ago, huh?
+
+[02:42:50] Caller 28 (Ann):  
+Fifty-one years ago.
+
+[02:42:53] Art Bell:  
+No, that that that.
+
+[02:42:54] Caller 28 (Ann):  
+I heard it on ABC News.
+
+[02:42:57] Caller 28 (Ann):  
+I don't drink.
+
+[02:42:58] Art Bell:  
+You don't drink?
+
+[02:42:58] Caller 28 (Ann):  
+No.
+
+[02:43:00] Art Bell:  
+No. How about drugs?
+
+[02:43:01] Caller 28 (Ann):  
+No, I'm a grandmother.
+
+[02:43:03] Art Bell:  
+No. How about magic mushrooms? No, honestly.
+
+[02:43:05] Caller 28 (Ann):  
+No magic.
+
+[02:43:07] Caller 28 (Ann):  
+I heard this last night on ABC.
+
+[02:43:08] Art Bell:  
+Well, it may be that you misheard it somehow because B-52s weren't around that long ago, for starters.
+
+[02:43:18] Caller 28 (Ann):  
+Well, it was supposed to have gone down during World War II, and they went into the fact that the crew was in it, the skeletons of the crew, and their dog tags and would they have announced something like that and then covered it up? In Oregon?
+
+[02:43:37] Art Bell:  
+No, I don't think so. I'm trying to. Well,
+
+[02:43:42] Caller 28 (Ann):  
+If somebody else heard it, I wish they'd call in.
+
+[02:43:44] Art Bell:  
+Let's turn this one over to the audience. How's that?
+
+[02:43:47] Caller 28 (Ann):  
+Okay.
+
+[02:43:47] Art Bell:  
+All right. Thank you very much. A B-52 found in Oregon with the crew as skeletons from fifty two years ago. Isn't that what you said?
+
+[02:44:03] Art Bell:  
+Quite sound right to me. East of the Rockies, you're on the air. Hello.
+
+[02:44:07] Caller 29:  
+Howdy. How you doing, Art?
+
+[02:44:08] Art Bell:  
+Okay, sir. Where are you?
+
+[02:44:10] Caller 29:  
+I'm calling from Detroit. I'm that listener that keeps trying.
+
+[02:44:13] Art Bell:  
+Ah, well, just hang in there.
+
+[02:44:15] Caller 29:  
+Okay, got a couple of questions. First of all, kilos, kilos,
+
+[02:44:19] Art Bell:  
+Kilos, kilos.
+
+[02:44:21] Caller 29:  
+Now here's a question for you. I'm talking on a VTech. What's the government going to do?
+
+[02:44:26] Art Bell:  
+Well, I'll tell you what I think they're going to do. Okay. Number one, just because you're on a VTech, what what it means is you're on that VTech, which by the way sounds very good. Thank you. Nobody, your neighbors can't monitor you. Right. Nobody could sit outside in a little car monitoring what you're saying. Okay. But that doesn't mean that they couldn't tap your phone at the central office. At the oh, okay. Well, and that doesn't mean you may be well be coming to me by satellite right now, and they can listen that away.
+
+[02:44:56] Caller 29:  
+Oh, okay.
+
+[02:44:58] Art Bell:  
+So
+
+[02:44:58] Caller 29:  
+So if the government and then it descrambles when it goes through the phone line.
+
+[02:45:02] Art Bell:  
+Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only the only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening. Gotcha. Okay. Gotcha.
+
+[02:45:31] Caller 29:  
+It's a great phone anyway.
+
+[02:45:33] Art Bell:  
+Oh, I love it. Look,
+
+[02:45:35] Caller 29:  
+There's nothing like it. There isn't. And the the the way I got through was by the redial.
+
+[02:45:41] Caller 29:  
+It has the greatest redial in the world.
+
+[02:45:43] Art Bell:  
+It does indeed. You push it does. Thank you, sir.
+
+[02:45:46] Caller 29:  
+Oh wait, I got another question. Yeah, you yesterday or maybe it was anyways a while back. You said things twenty years ago or things I wish I knew twenty years ago.
+
+[02:45:57] Art Bell:  
+That's right. Knowledge that I have today about life that I wish I'd known twenty years ago.
+
+[02:46:01] Caller 29:  
+That time speeds up. I mean, I kind of understood it then, but I didn't realize it was a snowball going that fast.
+
+[02:46:09] Art Bell:  
+Well, it is, and you see, you should have made better use of your time. That's a true statement. Time speeds up as you get older, and if you'd known that twenty years ago, why you'd have made better use of your time.
+
+[02:46:40] Art Bell:  
+East of the Rockies, you're on the air. Hi.
+
+[02:46:51] Caller 30:  
+Yeah, this is K calling from Metairie, Louisiana.
+
+[02:46:53] Art Bell:  
+Well, hello there.
+
+[02:46:55] Caller 30:  
+Listen, the lady that called you know a minute ago about the B-52.
+
+[02:47:00] Art Bell:  
+Yes,
+
+[02:47:00] Caller 30:  
+That's who I heard it.
+
+[02:47:02] Art Bell:  
+Same.
+
+[02:47:02] Caller 30:  
+I heard it on national news. They found a plane that went down during World War II, and the crew was still on it with their dog tags.
+
+[02:47:11] Art Bell:  
+But not a B-52.
+
+[02:47:12] Caller 30:  
+It was a B-52.
+
+[02:47:14] Art Bell:  
+I'm wrong, but I don't think a B-52 existed then.
+
+[02:47:20] Caller 30:  
+Really? Well, it could be they were wrong,
+
+[02:47:22] Art Bell:  
+But that's okay. Are you sure about the plane type?
+
+[02:47:25] Caller 30:  
+No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the with the crew and their dog tags, just as the lady stated.
+
+[02:47:35] Art Bell:  
+Well, a plane, yes, that I could understand, but I I can't imagine a B fifty two. Maybe I'm all. Maybe it was a B fifty one.
+
+[02:47:41] Caller 30:  
+Who knows? I mean, I'm not familiar with planes.
+
+[02:47:44] Art Bell:  
+All right, sir. Thank you. I know a B-52 is old, and I know that they. It seems to me that B-52 came after, shortly after World War II, and besides, the B-52 is so damn big that I don't see how it could be hidden anywhere. It must have been another aircraft. The B-52 has been our standby bomber for a very, very long time, and they're really quite ancient. But I don't think they're that ancient. World War Two, because we no, they they certainly weren't. We delivered the atomic bombs to Japan at the end of World War Two, not in a B-52. And had we had a B-52, then that would have been the aircraft of choice without question. West of the Rockies, you're on the air. Hello.
+
+[02:48:40] Caller 31:  
+Yes, I'm calling from Anchorage.
+
+[02:48:42] Art Bell:  
+Anchorage, Alaska. Yes, sir.
+
+[02:48:44] Caller 31:  
+Okay. Hey, Art. I want to ask you a favor. I have this problem. I work in broadcasting, and my boss is kind of a jerk, and everybody I work with seems to be pretty rude and cruel. I want to stay in the business, though. I don't know. I just feel like I should move on.
+
+[02:49:06] Art Bell:  
+Well, there's a lot of that in broadcasting. Yeah. So, what advice are you seeking? I mean, how can I help you?
+
+[02:49:15] Caller 31:  
+Well, you mentioned earlier that you wanted to talk about people that leave their jobs for no reason, or you know, they just not no reason.
+
+[02:49:22] Art Bell:  
+I mean, just people who have quit. You know?
+
+[02:49:25] Caller 31:  
+Yeah. Well, I'm one of those people. I kind of move on, move from job to job, place to place, but I want to kind of settle in.
+
+[02:49:32] Art Bell:  
+Well, that's broadcasting, my friend. It, you know, it's a career that I did it for many, many, many, many years, all over the place, all over the world, in fact, in broadcasting, and I'm not sorry about it. But there came a point in my life where I'd had enough. Yeah.
+
+[02:49:52] Caller 31:  
+So I'd be worried about getting zapped by all the EMFs too.
+
+[02:49:59] Art Bell:  
+Yeah, worry more about your job. Yeah. All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are. probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
+
+[02:50:55] Caller 32 (Victoria):  
+Hi, this is Victoria in Fairbanks.
+
+[02:50:57] Art Bell:  
+Hello. Oh, way up in Fairbanks. Yes. Yes, we're it's good in summertime now, I guess.
+
+[02:51:03] Caller 32 (Victoria):  
+Yeah, we had seventy-eight today.
+
+[02:51:05] Art Bell:  
+All right.
+
+[02:51:06] Caller 32 (Victoria):  
+Supposed to have eighty tomorrow.
+
+[02:51:07] Art Bell:  
+Wow!
+
+[02:51:09] Caller 32 (Victoria):  
+But I just wanted to tell you that I also heard that news broadcast on ABC last night.
+
+[02:51:14] Art Bell:  
+About a B-52.
+
+[02:51:18] Caller 32 (Victoria):  
+I'm almost positive that's what they said. I'm not sure if they said it was from World War II, though.
+
+[02:51:23] Art Bell:  
+Well, that's the part I question. Well, I even question a B-52. I mean, do you know how big that air that aircraft is? So big that when it sits on the runway, they have to put wheels on the wings.
+
+[02:51:35] Caller 32 (Victoria):  
+Really.
+
+[02:51:36] Art Bell:  
+I mean, this thing is a monster. I've flown KC-135s. I've seen B-52s. A B-52. You know, I suppose it could go down in extremely dense jungle-like growth and not be seen, but it's hard to believe.
+
+[02:51:54] Caller 32 (Victoria):  
+In Oregon.
+
+[02:51:55] Art Bell:  
+Yeah. Yeah. Well,
+
+[02:51:56] Caller 32 (Victoria):  
+I guess they were hiking, but I can't remember the whole thing. So.
+
+[02:52:00] Art Bell:  
+I could I could understand a World War vintage a World War II vintage aircraft going down and not being found for some time certainly.
+
+[02:52:09] Caller 32 (Victoria):  
+Maybe in Alaska.
+
+[02:52:10] Art Bell:  
+I just even in Alaska, I mean, you could see a B fifty two hun from a satellite.
+
+[02:52:18] Caller 32 (Victoria):  
+Oh yeah.
+
+[02:52:20] Art Bell:  
+It's really a big aircraft.
+
+[02:52:21] Caller 32 (Victoria):  
+I didn't realize they were that big.
+
+[02:52:22] Art Bell:  
+Yeah, oh, they're gigantic. Gigantic. So. Well,
+
+[02:52:27] Caller 32 (Victoria):  
+I'm really glad I got a hold of you. I've tried to call you before when we had the earthquake.
+
+[02:52:31] Art Bell:  
+Oh, yes. Oh, I recall. Well, listen, I'm glad you got a hold of me, too. We'll get to the bottom of this, I assure you.
+
+[02:52:39] Caller 32 (Victoria):  
+Okay.
+
+[02:52:39] Art Bell:  
+Thank you. Take care.
+
+[02:52:41] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
+[02:52:44] Caller 33:  
+Morning.
+
+[02:52:45] Art Bell:  
+Morning.
+
+[02:52:51] Art Bell:  
+Kilos. Seventy-three. Are you also a fan of "Slow Hand" by the Pointer Sisters?
+
+[02:53:01] Art Bell:  
+Yes, thank you. He spelled out kilos to me in Morse code. See, I can still read it after all these years. I never did like Morse code, but it just always stuck with me. First-time caller line, you're on the air.
+
+[02:53:14] Art Bell:  
+Hello. Hello. Well, gone. East of the Rockies. You're on the air. Hello.
+
+[02:53:20] Caller 34 (Mike):  
+Good morning, Art.
+
+[02:53:21] Art Bell:  
+Good morning. Where are you?
+
+[02:53:22] Caller 34 (Mike):  
+Blair, Nebraska.
+
+[02:53:24] Art Bell:  
+All right.
+
+[02:53:24] Caller 34 (Mike):  
+This is Mike.
+
+[02:53:25] Art Bell:  
+Yes, Mike.
+
+[02:53:25] Caller 34 (Mike):  
+Say, I think I got the answer to your burning question you keep asking.
+
+[02:53:31] Art Bell:  
+Which one?
+
+[02:53:32] Caller 34 (Mike):  
+About the Statler Brothers song. Why do you like that song?
+
+[02:53:36] Art Bell:  
+All right. Let's hear it.
+
+[02:53:37] Caller 34 (Mike):  
+Well, correct me if I'm wrong, but it seems to me you started playing that song right at the time you last tried to quit smoking. And there's the reference to smoking cigarettes.
+
+[02:53:50] Art Bell:  
+Well, maybe you're right. Look, the show is over. You get the honors from Nebraska. Do it.
+
+[02:53:55] Caller 34 (Mike):  
+Good night, America.
+
+[02:53:57] Art Bell:  
+That's it, folks. From the high desert, I'm Art Bell. Good night, America.
