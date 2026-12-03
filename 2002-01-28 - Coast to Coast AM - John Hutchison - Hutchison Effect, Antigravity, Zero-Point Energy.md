@@ -504,11 +504,8 @@ Well, somebody I'm sure will help you out.
 [00:27:27] John Hutchison:  
 But you know, it's when I first into the scientific community. I thought to myself, well, you know, I don't have any education. You know, I'm still using my fingers to count and all this kind of stuff. But why did they think it's so important? So they kept convincing me and suggesting things and bringing scientific visitors to the Lynn Valley location
 
-[00:27:49] Unknown Speaker 2:  
-Until this
-
-[00:27:53] John Hutchison:  
-Happened for a couple of years. Until and rolling Super 8 film, the old film.
+[00:27:49] John Hutchison:  
+Until this happened for a couple of years. Until and rolling Super 8 film, the old film.
 
 [00:27:58] Art Bell:  
 Sure.

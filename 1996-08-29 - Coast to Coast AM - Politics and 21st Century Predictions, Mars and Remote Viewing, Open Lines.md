@@ -357,11 +357,8 @@ Hi, how you doing?
 [00:39:04] Art Bell:  
 I'm doing.
 
-[00:39:06] Unknown Speaker 2:  
-And
-
-[00:39:07] Caller 10 (Jim):  
-This is Jim from Cape Girardeau. I listened to President's speech tonight, and I don't see how you can compare Dole with Clinton in any aspect. At least Bill Clinton knows what he said ten minutes after he said it.
+[00:39:06] Caller 10 (Jim):  
+And this is Jim from Cape Girardeau. I listened to President's speech tonight, and I don't see how you can compare Dole with Clinton in any aspect. At least Bill Clinton knows what he said ten minutes after he said it.
 
 [00:39:21] Art Bell:  
 Well, that's pretty unkind. As far as I can see, Bob Dole's memory seems to be intact. You seem to imply it's not. Ronald Reagan had some memory problems, but Bob Dole seems to be able to have good recollection.
@@ -1201,13 +1198,10 @@ About the same odds.
 I agree.
 
 [01:23:44] Caller 25:  
-All right. Okay. We'll
-
-[01:23:45] Unknown Speaker 7:  
-See. All
+All right. Okay. We'll see.
 
 [01:23:45] Art Bell:  
-Right. Take care. Sure. Oh, sure. I have no illusions about that. Look, this is hardball politics. You know, the the timing of the release of the story. Sure. How how how much doubt can there be about that? Now, how damaging is it? I don't know. Damaging to Morris, that's for damn sure. Damaging to Clinton, I I don't know that that's so sure at all. A little bit embarrassing, certainly embarrassing. Bad timing for the president. Not a coincidence. Not crippling. People are not going to vote for or against Clinton because what Morris did. I I wonder more about the peripheral stuff, like whether she had any input, you know, into the speeches. How much she was really told. And I and we will find out about that because the star apparently has a lot of information about specifics that has you know that hasn't come out yet. So we'll see. And as far as Republicans engaging the services of prostitutes at conventions more than Democrats, yeah, I think that's true stat. But as I said, only half in jest. Republicans have a lot more disposable income. And then there's one other thing too: men of power tend to have exotic sexual proclivities, and that goes for both parties. I mean, I could recall the name Kennedy for you, and displeased as you may be by that, need I say more? Men of power, men of power tend to have very exotic interests, and I'll leave it at that. First time caller line, you're on the air. Hi.
+All right. Take care. Sure. Oh, sure. I have no illusions about that. Look, this is hardball politics. You know, the the timing of the release of the story. Sure. How how how much doubt can there be about that? Now, how damaging is it? I don't know. Damaging to Morris, that's for damn sure. Damaging to Clinton, I I don't know that that's so sure at all. A little bit embarrassing, certainly embarrassing. Bad timing for the president. Not a coincidence. Not crippling. People are not going to vote for or against Clinton because what Morris did. I I wonder more about the peripheral stuff, like whether she had any input, you know, into the speeches. How much she was really told. And I and we will find out about that because the star apparently has a lot of information about specifics that has you know that hasn't come out yet. So we'll see. And as far as Republicans engaging the services of prostitutes at conventions more than Democrats, yeah, I think that's true stat. But as I said, only half in jest. Republicans have a lot more disposable income. And then there's one other thing too: men of power tend to have exotic sexual proclivities, and that goes for both parties. I mean, I could recall the name Kennedy for you, and displeased as you may be by that, need I say more? Men of power, men of power tend to have very exotic interests, and I'll leave it at that. First time caller line, you're on the air. Hi.
 
 [01:25:49] Caller 26 (Forrest):  
 Oh, hi, Art.
@@ -2117,16 +2111,7 @@ But even even saying all that, which does sound very reasonable, the government 
 I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just
 
 [02:20:08] Art Bell:  
-Where are
-
-[02:20:08] Caller 42:  
-We
-
-[02:20:08] Unknown Speaker 11:  
-Going
-
-[02:20:08] Art Bell:  
-To? Yeah, but where are we going to get all these people you're talking about?
+Where are we going to? Yeah, but where are we going to get all these people you're talking about?
 
 [02:20:12] Caller 42:  
 Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from from our ancestors, even a couple of hundred years ago. You know, I mean, the
@@ -2588,10 +2573,10 @@ He works, sir, for the U.S. Customs Service, and he's awake at this hour because
 Fraud. Then we need to trace that and get this fool busted.
 
 [02:37:14] Unknown Speaker 14:  
-He's breaking the
+He's breaking the law.
 
 [02:37:17] Art Bell:  
-Law. Yeah. Look, by now they should have. If they were going to catch him, they should have caught him already.
+Yeah. Look, by now they should have. If they were going to catch him, they should have caught him already.
 
 [02:37:21] Caller 49 (Keith):  
 Yeah, because they should be getting the bill, and they should be wondering where all this cost is going to.

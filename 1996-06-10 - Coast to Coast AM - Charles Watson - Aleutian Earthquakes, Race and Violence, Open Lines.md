@@ -1174,13 +1174,10 @@ Of course.
 So historically, the chances of her being not her not having some black ancestry are slim at none.
 
 [01:09:49] Art Bell:  
-Well, how did your dad reconcile that? Do you
-
-[01:09:51] Unknown Speaker 9:  
-Know? I
+Well, how did your dad reconcile that? Do you know?
 
 [01:09:51] Caller 9:  
-Don't know. I never spoke with him about it, and didn't you know? Wasn't aware of this while he was alive. He died in seventy one, and so you know, I never. I don't know. I was you know, I was only fifteen when he died, and never confronted him with a lot of these things because I didn't you know, it just didn't fall together for me until after he was gone.
+I don't know. I never spoke with him about it, and didn't you know? Wasn't aware of this while he was alive. He died in seventy one, and so you know, I never. I don't know. I was you know, I was only fifteen when he died, and never confronted him with a lot of these things because I didn't you know, it just didn't fall together for me until after he was gone.
 
 [01:10:12] Art Bell:  
 Have you? Is your mother alive?

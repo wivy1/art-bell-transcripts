@@ -2061,19 +2061,10 @@ Calabasas. Calabasas. Yes.
 Oh, I always get such bad brain lock when I talk to you. I've made a few notes. I just want to touch on a few subjects that you've been talking about. All right, go ahead. Well, first of all, I noticed that you got your voice distortion gadget, and I like it.
 
 [02:30:58] Art Bell:  
-You better believe
+You better believe it.
 
-[02:30:59] Unknown Speaker 10:  
-It. The
-
-[02:31:00] Unknown Speaker 5:  
-Second
-
-[02:31:02] Unknown Speaker 11:  
-Thing
-
-[02:31:02] Caller 31:  
-I wanted to talk about was about the tax exempt status of the church.
+[02:30:59] Caller 31:  
+The second thing I wanted to talk about was about the tax exempt status of the church.
 
 [02:31:08] Art Bell:  
 Yes.

@@ -522,13 +522,10 @@ Look, it's patently ridiculous to suggest that it takes a president to raise a c
 Okay, I can prove you wrong. You going to not interrupt me?
 
 [01:05:20] Art Bell:  
-I won't guarantee that. Okay,
-
-[01:05:21] Unknown Speaker 4:  
-Go
+I won't guarantee that. Okay, go ahead.
 
 [01:05:22] Caller 14:  
-Ahead. The welfare people-they got to have healthcare. They got to have babysitters. What are you going to pay this person? This this one on this welfare mother. You're going to pay her minimum wage, and then she's going to have to get a babysitter, and then her health insurance-that's her whole check, Mister Bell. If we don't have a president that can lead us to share our wealth in this country, are you-that's what you people are about. Okay. Are you attacking
+The welfare people-they got to have healthcare. They got to have babysitters. What are you going to pay this person? This this one on this welfare mother. You're going to pay her minimum wage, and then she's going to have to get a babysitter, and then her health insurance-that's her whole check, Mister Bell. If we don't have a president that can lead us to share our wealth in this country, are you-that's what you people are about. Okay. Are you attacking
 
 [01:05:48] Art Bell:  
 Me or the president? I mean, he's the one who signed the bill.
@@ -2328,10 +2325,7 @@ What is corporate welfare?
 What is corporate well? I don't. It helps to big business. To
 
 [02:40:19] Art Bell:  
-Big
-
-[02:40:19] Unknown Speaker 17:  
-Business.
+Big business.
 
 [02:40:20] Caller 40:  
 Financial help, taxpayers' dollars that go to support and prop up and pull out of hot water big businesses.

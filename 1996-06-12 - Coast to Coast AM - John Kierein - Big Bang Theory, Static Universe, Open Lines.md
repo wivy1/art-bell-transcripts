@@ -605,10 +605,7 @@ This is Carlson, Minneapolis.
 Yes.
 
 [01:07:23] Caller 7:  
-I have a couple quick questions for you,
-
-[01:07:26] Unknown Speaker 7:  
-John.
+I have a couple quick questions for you, John.
 
 [01:07:26] Unknown Speaker 8:  
 Okay.
@@ -926,10 +923,7 @@ That's just fine. I listen to your show all the time. I just want to add real qu
 Well, it's a little different, isn't it?
 
 [01:36:02] Caller 15:  
-It is very. What do you think about that new movie Independence
-
-[01:36:05] Unknown Speaker 9:  
-Day?
+It is very. What do you think about that new movie Independence Day?
 
 [01:36:06] Art Bell:  
 Ah, you're talking to somebody who owns a copy of the script.
@@ -992,10 +986,7 @@ How'd you like it?
 Very hot. Extremely interesting. Yeah. Yeah.
 
 [01:37:19] Caller 16:  
-Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of
-
-[01:37:54] Unknown Speaker 12:  
-That.
+Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
 
 [01:37:54] Art Bell:  
 Well, if you look at
@@ -1382,13 +1373,7 @@ Based on some of their beliefs and some of their their conceptualizations of how
 I think they might well add to and enhance each other's theories. Yeah,
 
 [01:54:41] Caller 22 (Rusty):  
-Very much so. Very much so. I wanted to comment that you received a fax from somebody that was decrying your guest, and his comment was that he he was possibly a creationist and a couple of other things, and that he
-
-[01:54:57] Unknown Speaker 17:  
-Fundamentalist
-
-[01:54:58] Caller 22 (Rusty):  
-Christian. There might be an engine that runs on water.
+Very much so. Very much so. I wanted to comment that you received a fax from somebody that was decrying your guest, and his comment was that he he was possibly a creationist and a couple of other things, and that he fundamentalist Christian. There might be an engine that runs on water.
 
 [01:55:00] Art Bell:  
 Yeah,
@@ -1534,49 +1519,49 @@ I really don't know. I just got numbers on there. It's between, oh God, ninety n
 [01:58:55] Art Bell:  
 All right. Well, you've got it somewhere anyway. All right. Thank you very much for the the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
 
-[01:59:27] Caller 25:  
+[01:59:27] Caller 25 (Andy):  
 All right, it's Andy in L.A.
 
 [01:59:28] Art Bell:  
 Hello, Andy.
 
-[01:59:29] Caller 25:  
+[01:59:29] Caller 25 (Andy):  
 How you doing tonight?
 
 [01:59:30] Art Bell:  
 All right.
 
-[01:59:31] Caller 25:  
+[01:59:31] Caller 25 (Andy):  
 Have you read the book The Dancing Wu Li Masters?
 
 [01:59:35] Art Bell:  
 No.
 
-[01:59:36] Caller 25:  
+[01:59:36] Caller 25 (Andy):  
 It is a lot of what your guest and I was talking about, and it puts the new physics into very plain terms, even non-technical people like me can understand. It's great. I'm going to send it to you.
 
 [01:59:47] Art Bell:  
 How did you like what you heard tonight?
 
-[01:59:50] Caller 25:  
+[01:59:50] Caller 25 (Andy):  
 You know, I heard the tail end of it. I heard about the last half hour of it, and I found it fascinating because it's just about the same stuff that I'm reading about right now with gravitons and
 
 [01:59:59] Unknown Speaker 18:  
 Electrons
 
-[02:00:00] Caller 25:  
+[02:00:00] Caller 25 (Andy):  
 And what have you.
 
 [02:00:00] Unknown Speaker 19:  
 I
 
-[02:00:01] Caller 25:  
+[02:00:01] Caller 25 (Andy):  
 Do have a technical question for you.
 
 [02:00:03] Art Bell:  
 All right,
 
-[02:00:03] Caller 25:  
+[02:00:03] Caller 25 (Andy):  
 I know that you're a technical guy. Question is: Is there any way to take a magnet and effectively neutralize one of the poles of the magnet? In other words, I know that you have to have one pole in order to have the other, and that's what magnetism is. But can you coat the back of a magnet, for example, leaving only one of the poles exposed?
 
 [02:00:26] Unknown Speaker 20:  
@@ -1585,40 +1570,37 @@ You
 [02:00:26] Art Bell:  
 Know what I'm saying? Yes, I do. I am not a physicist, and I suppose that you could shield one pole of the magnet.
 
-[02:00:38] Caller 25:  
+[02:00:38] Caller 25 (Andy):  
 Right.
 
 [02:00:40] Art Bell:  
 Yes, I suppose that could be achieved.
 
-[02:00:42] Caller 25:  
+[02:00:42] Caller 25 (Andy):  
 Would you happen to know, with your technical background, what sort of substances would, in fact, shield shield electromagnetic energy.
 
 [02:00:53] Art Bell:  
 Well, it's not electromagnetic; it's just magnetic that you're talking about. Okay. Correct.
 
-[02:01:00] Caller 25:  
+[02:01:00] Caller 25 (Andy):  
 Fair. Yeah.
 
 [02:01:04] Art Bell:  
 No, and I'm going to leave that to my audience, someone in the audience, to answer.
 
-[02:01:08] Caller 25:  
+[02:01:08] Caller 25 (Andy):  
 I will keep listening. One other thing I wanted to mention is I'm the guy who sent you a little thing we like to call the Chupacabra song.
 
 [02:01:15] Art Bell:  
 Oh, you sent that.
 
-[02:01:16] Unknown Speaker 21:  
-I
-
-[02:01:16] Caller 25:  
-Did. Yes.
+[02:01:16] Caller 25 (Andy):  
+I did. Yes.
 
 [02:01:17] Art Bell:  
 Huh.
 
-[02:01:18] Caller 25:  
+[02:01:18] Caller 25 (Andy):  
 And I wanted to tell you that I would be most honored if you would at all like to, if you want to put it on your web page, it would make me happy and hopefully make other people happy because you know I know it's difficult for you to play songs on on the radio.
 
 [02:01:30] Art Bell:  

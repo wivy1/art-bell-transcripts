@@ -1395,8 +1395,11 @@ All right, that mind here it is again.
 [01:25:36] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
+[01:25:44] Building owner (recording):  
+Yeah.
+
 [01:25:44] Unknown Speaker 4:  
-Yeah. Yeah, that's
+Yeah, that's
 
 [01:25:51] Art Bell:  
 That's that's quite clear. Definitely quite clear. I can tell you this: you're going to have a lot of luck if you if you take some good software and a computer and you filter out what is now become the ambient amplifier noise of the condenser mic. If you filter that out, it's going to get scary clear,
@@ -2128,10 +2131,10 @@ Yes, there's something wrong, and I have a feeling there's really something wron
 Oh, you're going to hear Brendan say, " Is this thing is it? I'm sorry. It says, ' Is your thing recording?'" And you're going to hear the owner of the building say, " Not yet." And Brendan says, " Oh, okay." And then this voice comes in and says, " You're going to die.
 
 [02:04:44] Art Bell:  
-You're going to die. Really? Does it really say you're going to die? Is
+You're going to die. Really? Does it really say you're going to die?
 
 [02:04:47] Brendan Cook (recording):  
-Your thing recording?
+Is your thing recording?
 
 [02:04:50] Building owner (recording):  
 Not yet.
@@ -2155,10 +2158,19 @@ You know, we're all going to die, and
 That you know that's that's not the only voice we've had.
 
 [02:05:22] Art Bell:  
-Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting tomorrow. And the suggestion by this kind of statement, " you're going to die," is hey, soon. Listen again. Is your thing recording? Yeah. Oh,
+Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting tomorrow. And the suggestion by this kind of statement, " you're going to die," is hey, soon. Listen again.
+
+[02:05:35] Brendan Cook (recording):  
+Is your thing recording?
+
+[02:05:36] Building owner (recording):  
+Not yet.
+
+[02:05:37] Brendan Cook (recording):  
+Oh, okay.
 
 [02:05:38] Unknown Speaker 11:  
-Okay. Oh
+Oh
 
 [02:05:47] Art Bell:  
 My God! When you heard that, didn't you give a moment's thought to, you know, maybe I've had enough?
@@ -2505,14 +2517,8 @@ Been going on. It's been going on how long, sir?
 [02:19:56] Caller 16:  
 About seven years.
 
-[02:19:57] Unknown Speaker 16:  
-It
-
-[02:19:58] Unknown Speaker 17:  
-Takes you by surprise when you hear them,
-
-[02:19:59] Unknown Speaker 16:  
-Doesn't it?
+[02:19:57] Barbara McBeath:  
+It takes you by surprise when you hear them, doesn't it?
 
 [02:20:00] Caller 16:  
 It used to, but I mean, it now it just really it's just I mean they're not they're not have anything to do with me, so I'm really just ignore them, you know. You

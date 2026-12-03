@@ -866,10 +866,7 @@ They're
 Afraid of it. The tabloid side, and that's what they see.
 
 [01:33:10] Art Bell:  
-They're afraid of
-
-[01:33:11] Unknown Speaker 8:  
-It.
+They're afraid of it.
 
 [01:33:12] Stanton Friedman:  
 Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last thirty years in this country, and forget about the people say, I don't know what's going on. Sixty percent of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
@@ -920,13 +917,7 @@ Yeah, I mean, you know, there are outstanding people involved, and even Major Je
 That's right.
 
 [01:36:39] Stanton Friedman:  
-That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, " You know, the guy you ought to talk to is Jesse Marcel,
-
-[01:37:19] Unknown Speaker 4:  
-A
-
-[01:37:19] Stanton Friedman:  
-Brilliant investigator that I am." I said, " Who's he?" Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military. Well, needless to say, that woke me up.
+That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, " You know, the guy you ought to talk to is Jesse Marcel, a brilliant investigator that I am." I said, " Who's he?" Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military. Well, needless to say, that woke me up.
 
 [01:37:30] Art Bell:  
 I'm sure it did.
@@ -1280,10 +1271,7 @@ We know
 He owns three coffee plantations. Okay.
 
 [02:08:01] Art Bell:  
-John Mack was also down there, wasn't
-
-[02:08:02] Unknown Speaker 13:  
-He?
+John Mack was also down there, wasn't he?
 
 [02:08:03] Stanton Friedman:  
 Well, that's what I was going to add, and we found out that John Mack had been down there, met with some of the witnesses.
@@ -1418,10 +1406,7 @@ Well, the only aside from this visual observation of this strange submarine-shap
 Really?
 
 [02:15:39] Stanton Friedman:  
-So we, I am very hesitant. I got asked down there. Well, okay. What do you think this competes with Roswell? And I have to say, not yet, because we don't have the direct connection between these strange bodies and a craft and people who see the two together. In other words, we need more linkage here. That doesn't mean there isn't such a connection, but this is in its early stages. The people who were involved are still alive. You know, this is January we're talking
-
-[02:16:12] Unknown Speaker 15:  
-About.
+So we, I am very hesitant. I got asked down there. Well, okay. What do you think this competes with Roswell? And I have to say, not yet, because we don't have the direct connection between these strange bodies and a craft and people who see the two together. In other words, we need more linkage here. That doesn't mean there isn't such a connection, but this is in its early stages. The people who were involved are still alive. You know, this is January we're talking about.
 
 [02:16:12] Art Bell:  
 Sure.

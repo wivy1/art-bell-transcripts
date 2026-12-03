@@ -414,61 +414,61 @@ Ah, God, this is scary. Well, thank you very, very much for having me on the air
 [00:27:06] Art Bell:  
 Does seem scary, doesn't it? Yeah. Thank you very much. And and and what's even scarier to me, or just as scary, is that. And I'm not a bush basher. Honest to God, I'm not. But the administration's attitude about what's going on with our climate, is reprehensible. I mean, it's absolutely reprehensible. I understand why they have the attitude. He's an oil guy. But, I mean, really, these these headlines are getting very disturbing, very. When they begin using words like irreversible, it should be getting your attention and theirs. Instead, they're editing stuff again. Watch 60 Minutes tomorrow night. East of the Rockies, you're on the air. Hello.
 
-[00:27:50] Caller 6:  
+[00:27:50] Caller 6 (Brad):  
 Hey, Art. How are you?
 
 [00:27:51] Art Bell:  
 I'm okay, sir.
 
-[00:27:52] Caller 6:  
+[00:27:52] Caller 6 (Brad):  
 Just wanted to say regarding your cats. I've discovered something with my cats that keep them very occupied, and it was something that I never would have expected. But we, me, and my girlfriend just recently bought a Russian tortoise, a baby Russian tortoise, and we have her in a tank, and they are fascinated. It's just like their nature channel.
 
 [00:28:13] Art Bell:  
 Well, that's because the tortoise moves slowly but surely. I think they forget it's
 
-[00:28:19] Caller 6:  
+[00:28:19] Caller 6 (Brad):  
 A real living thing.
 
 [00:28:21] Art Bell:  
 Oh, but you don't want to let them get at that tortoise.
 
-[00:28:24] Caller 6:  
+[00:28:24] Caller 6 (Brad):  
 Oh
 
 [00:28:24] Art Bell:  
 Well,
 
-[00:28:24] Caller 6:  
+[00:28:24] Caller 6 (Brad):  
 They don't have claws.
 
 [00:28:25] Art Bell:  
 But well, yeah, but they do have teeth. Hell yeah, that's true. Trust me, they would touch. They torture that tortoise. So,
 
-[00:28:33] Caller 6:  
+[00:28:33] Caller 6 (Brad):  
 Just want to say, Art. I want to thank you for for staying on this subject here the last few weeks. I think it's a very important subject.
 
 [00:28:41] Art Bell:  
 Well, somebody somebody in this country's got to be talking about it,
 
-[00:28:45] Caller 6:  
+[00:28:45] Caller 6 (Brad):  
 And that's the thing. There, there's not enough discussion about it. I mean, to me, I don't see you know what there really could be done. I don't know what you could do. you know, that's not my field by any means.
 
 [00:28:57] Art Bell:  
 Nor is it mine, sir. And I also, I admit, I have no idea, no idea what to do, and I don't even know that if we were to stop burning all oil right now, that it would have any effect whatsoever on the changing weather.
 
-[00:29:10] Caller 6:  
+[00:29:10] Caller 6 (Brad):  
 Yeah, well, I think you and George both do a great service by by covering this quite a bit, but the reason I called tonight is I'm in Dayton, Ohio. My name is Brad, by the way.
 
 [00:29:20] Art Bell:  
 Yes, Brad.
 
-[00:29:21] Caller 6:  
+[00:29:21] Caller 6 (Brad):  
 And I I've not been here long. I've visited a lot when I was a child, but I've only been here maybe two years. And I am right down the street from Wright-Patt. As a matter of fact, above my home is all military airspace. And I've heard stories. You know, I know a lot of the things that I guess have allegedly went on, as far as maybe you know, like Roswell and them transporting the craft to Wright Field.
 
 [00:29:46] Art Bell:  
 Is there is there a lot of you know talk that goes on in your area about what what's going on at Wright-Patt?
 
-[00:29:53] Caller 6:  
+[00:29:53] Caller 6 (Brad):  
 That's the point. There's really hardly any. There. Sometimes you will you know talk to somebody and you know oh well I heard they've got you know underground hangars and and all this but for the most part there's really not much of a discussion and you see a lot of MPs you see a lot of different military craft overhead and you know you can see all of that but you know I've listened to your show for a little while now and I've heard you know quite a bit of mention of Wright-Patt on your show and my question to you was just based on your knowledge what do you think they've got going on there and I'll take your answer off the air thank you for taking my call
 
 [00:30:31] Art Bell:  
@@ -1827,49 +1827,49 @@ I think that's that may well be the case. Yes.
 [01:59:58] Art Bell:  
 Wildcard line, you're on the air with Nick Pope.
 
-[02:00:01] Caller 10:  
+[02:00:01] Caller 10 (Bob):  
 Good morning, gentlemen.
 
 [02:00:02] Art Bell:  
 Morning.
 
-[02:00:03] Caller 10:  
+[02:00:03] Caller 10 (Bob):  
 Yes, this is Bob from Sherman Oaks, California, and I've been researching UFO phenomena for over 25 years. And, Casey is going to tell you that I'm actually a strong supporter in the government keeping UFO phenomena away from the general public, classifying it because.
 
 [02:00:23] Art Bell:  
 Because.
 
-[02:00:24] Caller 10:  
+[02:00:24] Caller 10 (Bob):  
 Because after what I've seen, it would turn our civilization upside down.
 
 [02:00:30] Art Bell:  
 Well, why don't you enlarge on that a little bit, then? What What What do you mean it would turn civilization upside down? What have you seen?
 
-[02:00:38] Caller 10:  
+[02:00:38] Caller 10 (Bob):  
 Number one, I've worked with people, investigative community, and I've investigated the Information UFO phenomena for about twenty five years, like I said.
 
 [02:00:47] Art Bell:  
 Yeah, you said that already.
 
-[02:00:48] Caller 10:  
+[02:00:48] Caller 10 (Bob):  
 And
 
 [02:00:49] Art Bell:  
 What have you seen that would turn civilization upside down?
 
-[02:00:52] Caller 10:  
+[02:00:52] Caller 10 (Bob):  
 The general population, the military, they have a lot of lot of good thinkers, and the general population couldn't have the beginning ability to investigate the phenomena, what's going on. What the surveillance we're under with these, you call me teas or whatever, what have you? What's going on is is beyond our comprehension. A lot of scientific areas, how they're getting here, how they're moving about.
 
 [02:01:16] Art Bell:  
 Just do the best you can with words and try and answer that question, sir. What is it you have seen that would turn civilization upside down?
 
-[02:01:24] Caller 10:  
+[02:01:24] Caller 10 (Bob):  
 The first of all, if the government were to tell people,
 
 [02:01:29] Art Bell:  
 Yeah,
 
-[02:01:30] Caller 10:  
+[02:01:30] Caller 10 (Bob):  
 That there is a another existence, be it a biological robot or extraterrestrial, that were conducting surveillance, monitoring us, doing medical research on us, cataloguing us, manipulating our events of history, and doing things like securing military bases so they can't do their, they can't perform certain technologies that they're developing, interfering with cities and technologies and so on. But the main the main reason actually I I called was basically that in the early fifties our scientists were. investigating UFO phenomenon and we did actually have one crash that we intentionally used. We figured out our scientists, our physicists figured out how they were operating, and we used an oscillated microwave frequency to deorbit one of these things.
 
 [02:02:29] Art Bell:  
@@ -2016,37 +2016,37 @@ Some of the other descriptions did suggest a little bit more height and depth. S
 [02:10:06] Art Bell:  
 Right. Let me squeeze a call in. West of the Rockies, you're on the air with Nick Pope in Great Britain. Hello.
 
-[02:10:13] Caller 12:  
+[02:10:13] Caller 12 (Roger):  
 Hello. This is Roger from Washington State.
 
 [02:10:15] Art Bell:  
 Yes, sir.
 
-[02:10:16] Caller 12:  
+[02:10:16] Caller 12 (Roger):  
 And two years ago, I think it was about two years ago, and I can't remember whether it was a magazine article. It seems to me that it was actually a newspaper article. I read that Israel was developing a craft with a light alloy exostructure, which would be filled with a helium or a lighter-than-air gas, and and it would be parked in a in a geosynchronous orbit, suborbit above their country. And I was wondering if Nick had maybe heard anything about anything like that.
 
 [02:10:50] Nick Pope:  
 I'm afraid the very short answer to that is I haven't.
 
-[02:10:54] Caller 12:  
+[02:10:54] Caller 12 (Roger):  
 I know that I I I know that I saw this article. And and and yet, have you ever heard anything like that, Art?
 
 [02:11:01] Art Bell:  
 No. And it was going to be parked where?
 
-[02:11:03] Caller 12:  
+[02:11:03] Caller 12 (Roger):  
 It would be. It would be the the the structure would be filled with this gas, and and so that it would be lighter than, basically, not lighter than air, but it would be easy to to elevate. up to a sub orbit.
 
 [02:11:28] Art Bell:  
 You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk many things. His view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really-and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in in Great Britain, and Nick, welcome back.
 
-[02:12:10] Caller 12:  
+[02:12:10] Caller 12 (Roger):  
 Hello,
 
 [02:12:10] Art Bell:  
 Yeah. The caller, you're also back. I cut you off, so anything else?
 
-[02:12:15] Caller 12:  
+[02:12:15] Caller 12 (Roger):  
 Well, no, huh? I I I thought I've always thought that that would be a logical type of craft to develop, you know, something with with a lighter than than air gas in it, and I don't, I you know, I can't remember if it was an article, but I've always watched for some follow up on that article, and I've never seen anything.
 
 [02:12:39] Art Bell:  
@@ -2064,11 +2064,8 @@ Good morning, right, gentlemen?
 [02:13:17] Art Bell:  
 Yes,
 
-[02:13:17] Unknown Speaker 14:  
-It's a
-
-[02:13:18] Caller 13:  
-Pleasure to be on your show, Art. I've been a long time listener, first time caller from Winnipeg, Canada.
+[02:13:17] Caller 13:  
+It's a pleasure to be on your show, Art. I've been a long time listener, first time caller from Winnipeg, Canada.
 
 [02:13:23] Art Bell:  
 Yes, sir,

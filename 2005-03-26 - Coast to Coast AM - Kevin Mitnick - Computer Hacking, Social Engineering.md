@@ -299,10 +299,7 @@ I feel like if let let Terri die, that that's going to happen to us. That's goin
 It might. I mean, the caller who called earlier, I couldn't figure out where it was going at first, and then it dawned on me like a brick hitting my head. Of course, if a lot of people became mentally disabled, oh well, we'd have a precedent, wouldn't we?
 
 [00:40:53] Caller 5 (Terry):  
-Uh huh. I know, and I thought about that movie with all this. This is really upsetting me. I can't believe we're letting this
-
-[00:41:00] Unknown Speaker 4:  
-Happen.
+Uh huh. I know, and I thought about that movie with all this. This is really upsetting me. I can't believe we're letting this happen.
 
 [00:41:01] Art Bell:  
 I guess I can't either. Hey, you
@@ -328,11 +325,8 @@ Oh really? Well, he's about to be on, and this hour is drawing to a close. So ve
 [00:42:00] Caller 6 (Robert):  
 I know some people who were present when he was arrested in North Carolina, and
 
-[00:42:03] Unknown Speaker 5:  
-At
-
-[00:42:04] Caller 6 (Robert):  
-The time of when they closed the door on him, he said, " Turn
+[00:42:03] Caller 6 (Robert):  
+At the time of when they closed the door on him, he said, " Turn
 
 [00:42:08] Art Bell:  
 Your radio off." No matter what
@@ -454,11 +448,8 @@ Those
 [00:51:08] Kevin Mitnick:  
 Are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could I could look into Google, but I I don't even recall what
 
-[00:51:18] Unknown Speaker 8:  
-The
-
 [00:51:18] Kevin Mitnick:  
-Fibonacci numbers are. But anyway, so in any way, what I did is instead of writing that program, I wrote a program that would actually grab the teacher's password. It was kind of like to pull a prank on him.
+The Fibonacci numbers are. But anyway, so in any way, what I did is instead of writing that program, I wrote a program that would actually grab the teacher's password. It was kind of like to pull a prank on him.
 
 [00:51:34] Unknown Speaker 8:  
 Oh.
@@ -809,10 +800,7 @@ You've already scared the hell out of me. Every day, I get no less than about tw
 Yeah, I get those all the time
 
 [01:12:20] Art Bell:  
-Too. But that's not what you're talking about, is
-
-[01:12:22] Unknown Speaker 17:  
-It?
+Too. But that's not what you're talking about, is it?
 
 [01:12:22] Kevin Mitnick:  
 No, not not the spam. We're talking about you know information, and I mean, and why I give this information out, like what I was going to give you. I won't give the site unless you want me to. [passage omitted]
@@ -1099,11 +1087,8 @@ Good. So God, this is diabolical.
 [01:26:03] Art Bell:  
 What idiot let you into our building?
 
-[01:26:06] Unknown Speaker 22:  
-I
-
-[01:26:09] Kevin Mitnick:  
-Wouldn't call him it. No, he's not an idiot. David Hall let me into your building.
+[01:26:06] Kevin Mitnick:  
+I wouldn't call him it. No, he's not an idiot. David Hall let me into your building.
 
 [01:26:13] Unknown Speaker 23:  
 David
@@ -1141,11 +1126,8 @@ Oh, thank you, Art.
 [01:30:12] Art Bell:  
 I'm getting a lot of requests via Fast Blast. You know, I have the computer thing. You probably hacked into it by now. Know what they are?
 
-[01:30:20] Unknown Speaker 24:  
-I
-
-[01:30:21] Kevin Mitnick:  
-Don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
+[01:30:20] Kevin Mitnick:  
+I don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
 
 [01:30:57] Art Bell:  
 Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: Ask Kevin Art, would you please about Wi-Fi hacking and war driving and accessing unsecured networks? Very popular these days. I must tell you, Kevin, I have friends who war drive. so all those
@@ -1160,13 +1142,7 @@ I shall not name any names, but but war driving. Let's explain a little bit what
 Well, I I mean with the ubiquitous wireless connectivity these days, especially with 802.11, which is 802.11b. That's like the protocol that's used like at Starbucks if you're using T-Mobile. Well, most of these most consumers these days are going to their local electronics shop and they're installing wireless access points at their homes. Businesses are doing the same. And what war driving does? It's simply driving around the neighborhood. And in some types, in some cases, it's called ward walking, where you walk with your laptop, like if you're in Manhattan, and you identify businesses and people that have open wireless networks. There are
 
 [01:32:24] Art Bell:  
-There are literally tens of thousands, hundreds
-
-[01:32:27] Unknown Speaker 25:  
-Of
-
-[01:32:27] Art Bell:  
-Thousands, millions. What
+There are literally tens of thousands, hundreds of thousands, millions. What
 
 [01:32:29] Kevin Mitnick:  
 I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I I've been traveling all around the world doing speeches on security, and in in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, [passage omitted]And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your your data. And
@@ -1867,11 +1843,8 @@ Okay.
 [02:13:56] Art Bell:  
 Suppose you were to hook up with somebody who said that they already had access to a computer up at the infamous Area 51, and they had information about what our government knows about alien presence.
 
-[02:14:18] Unknown Speaker 33:  
-In
-
 [02:14:18] Kevin Mitnick:  
-Other words, would my would my need to know would my need to know interfere with my ability to think rationally? Would
+In other words, would my would my need to know would my need to know interfere with my ability to think rationally? Would
 
 [02:14:26] Art Bell:  
 Your lust to know overtake your fear of a repeated visit to a facility that you know all too well?
@@ -1895,13 +1868,7 @@ Went anyway. If I was the only one in the world that
 You wouldn't lust to be the first or or the person known. I would be
 
 [02:14:59] Kevin Mitnick:  
-Absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find
-
-[02:15:07] Unknown Speaker 34:  
-Out. But
-
-[02:15:08] Kevin Mitnick:  
-Many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
+Absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find out. But many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
 
 [02:15:15] Art Bell:  
 How old are you
@@ -1922,10 +1889,7 @@ It. You know, when you
 Get older, you you have
 
 [02:15:26] Art Bell:  
-Other higher
-
-[02:15:27] Unknown Speaker 35:  
-Priorities.
+Other higher priorities.
 
 [02:15:28] Kevin Mitnick:  
 That's right in life, and you know, playing you know playing games is not one of them these days.
@@ -2204,10 +2168,7 @@ Okay.
 I mean, basically,
 
 [02:24:55] Caller 11:  
-I mean, it's just not something where you go www. Say Coronado Public
-
-[02:24:58] Unknown Speaker 42:  
-Library.
+I mean, it's just not something where you go www. Say Coronado Public Library.
 
 [02:24:58] Kevin Mitnick:  
 No, no, no, no, no.
@@ -2459,13 +2420,7 @@ Yep. So I don't know if you'd ever heard of the topic yourself, Art. But
 That's kind of like an addiction to the internet, right? Or some part of the internet-the fact of the games.
 
 [02:37:41] Caller 14:  
-It's worse because I mean I've played myself various different games online for years. Right now, I'm playing one called World of
-
-[02:37:47] Unknown Speaker 46:  
-Warcraft,
-
-[02:37:48] Caller 14:  
-And you'd have to look it up sometime, and you'd be surprised that almost you know you actually pay 15 bucks a month to play the thing, but they update and add items and content daily. So
+It's worse because I mean I've played myself various different games online for years. Right now, I'm playing one called World of Warcraft, and you'd have to look it up sometime, and you'd be surprised that almost you know you actually pay 15 bucks a month to play the thing, but they update and add items and content daily. So
 
 [02:37:58] Art Bell:  
 No, I would not be surprised. Believe me, my wife is addicted to certain games as well, and even I have become. I'm not too much of a game person, but I can see how it easily happens, Kevin. A lot of people do get addicted to these online games, right?
