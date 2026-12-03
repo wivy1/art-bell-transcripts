@@ -1,0 +1,2847 @@
+**Program:** Coast to Coast AM  
+**Date:** 1996-06-12  
+**Host:** Art Bell  
+**Guest:** John Kierein  
+**Topics:** Big Bang Theory, Static Universe, Open Lines  
+
+[00:00:31] Art Bell:  
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning across all these many, many time zones stretching from the Hawaiian and Tahitian island chains eastward to the Caribbean, in the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. It's good to be here, and I've got all kinds of special stuff coming up for you tonight. Number one, I would like to make an announcement, a fairly major announcement: the scientific report, preliminary, from the scientists working on what has come to be known as Art's Parts, a Roswell materials allegedly crashed, very interesting materials, well as the newest bismuth material from the outer coating of this craft, well, the scientific report, the electron scanning microscope photographs, the spectrography graphs, and a full explanation are now available on my web page. There are probably as a total of about six graphs showing the spectrography. There are at least eight photographs up there, and the full scientific report is up there. All of that now up on my web page.
+
+In addition, he says cautiously, we have had submitted yet a second photograph of what is purported to be a chupacabra that also is now up on the web page. So it's going to be a mad rush up there tonight. But if you would like to see the science behind what's going on with regard to the materials and the report to date, there'll be a big update by Linda Moulton Howe this coming Sunday. You need to go to my web page if you want to see. I make no guarantees about these anonymously sent photographs of chupacabras. All right, I make no claims about that at all. But there is now a second purported chupacabra picture on the web page. So we've got a lot up there. The full scientific report. I would be very, very interested in your impressions. The Chupacabra picture, laugh or get the jitters or do whatever you want to do. It's all on my web page as of now. My web page is `www.artbell.com`. Once again, `www.artbell.com`, and I would like by fax or by a phone call your impressions of the scientific data. There will be a number of people in science who will go look, and it is pretty doggone good presentation, if I do say so myself. So it took me about four hours to get it scanned in, then it took Keith Rowland probably an equal or greater amount of time to get it up on the internet. So it's all there for you tonight with about a full day's work plus a little bit. So there you have that.
+
+I got a very, very interesting fax earlier tonight, and I would like to read it for you now because it's going to lead into something I am about to do, or more accurately, I guess we are about to do. Here comes the fax.
+
+Art, I gave a paper last week at the American Association for the Advancement of Science in Flagstaff, Arizona, that you could be interested in. It shows why the Big Bang is wrong. The redshift is due to the Compton effect that causes the light from distant galaxies to transfer energy to the electrons from intergalactic ionized hydrogen. The lower energy photons have a longer wavelength, and therefore a redshift. The further away the galaxy is, the more electrons the light encounters, and the bigger the redshift. This means the redshift is not Doppler, and the galaxies are not moving away from us. Hubble actually agreed with the idea. It also explains why the redshift on the sun is greater at the edge than the center, because there are more electrons along the line, the line of sight to there. Yes, the sun has a redshift even though it isn't moving away from us. Compton himself knew that the Compton effect explained this phenomenon. Quasars can also be nearby with bigger atmospheres of electrons than the sun has. With this explanation of the redshift, we are faced with a quote static end quote universe filled with low frequency radiation. The pushing force from this radiation causes gravity.
+
+This was written to me by a physicist by the name of John Kierein. He has a bachelor's of science degree in physics from Notre Dame. His business B.A. from the University of Indiana. And I've got him on the phone, and in a moment we are going to talk with him. So stand by for that.
+
+[00:08:00] Art Bell:  
+Now we're going to go down to Arizona and speak with the man who sent me this fax, John Kierein. I'm learning how to hopefully get that right. Is that close, John?
+
+[00:08:13] John Kierein:  
+You got it perfect.
+
+[00:08:15] Art Bell:  
+All right. You are a physicist. You have been in this field how long, John?
+
+[00:08:21] John Kierein:  
+Oh well, I've worked in physics or physics-related areas of aerospace for about forty years.
+
+[00:08:28] Art Bell:  
+And that is indeed your present field of employment, actually.
+
+[00:08:32] John Kierein:  
+Oh yeah, right.
+
+[00:08:34] Art Bell:  
+All right. I'm trying to make sense. You know, your fax was very interesting, but a lot of people out there are gonna, their eyes are gonna glaze over, and they're not gonna understand exactly what you mean.
+
+Now, traditional theory says that the universe began with a Big Bang, which I guess says there was this densely compacted matter that exploded and in all directions, sending matter, and planets and suns and stuff out into space, hurling out into space, and that our our galaxies, solar systems, are all moving out at a predictable rate, and this is supposedly proven by observing the redshift. Now, what is the redshift? We're going to have to kind of go back to basics here before we can challenge the whole theory. What is redshift, and and what does it traditionally? What is the conventional wisdom regarding redshift, telling us that things are moving away?
+
+[00:09:40] John Kierein:  
+Well, the redshift is normally thought to be due to the Doppler effect, which know everybody uses the train whistle as a an example of it. As the train goes by, you can hear the tone changing in the in the whistle. That's sort of the sound relationship of it or comparison.
+
+[00:09:58] Art Bell:  
+Okay, John, get good and close to your phone. You've got
+
+[00:10:00] John Kierein:  
+Okay. Is this better?
+
+[00:10:01] Art Bell:  
+Oh, that's much better. Yes. Okay, good.
+
+[00:10:03] John Kierein:  
+And the what scientists have been measuring the spectral lines of the elements in in galaxies and in other distant sources for many years. And when Hubble really first came across the conclusion that the more distant galaxies was looking at the spectra there, and he saw that the that the lines weren't where they are here on Earth, but were shifted to the red end of the spectrum. There was a big preference for red or longer wavelength shifting of these lines than bluer wavelength shifting, which is what you might expect if the universe had a random distribution of galaxies, some of which are moving towards us, which would be shifting to the blue, and some which would be moving away from us and shifting to the red. But he found that there was a very strong preponderance of red shift, and in fact, the more distant objects, as he was able to get independent measurements of the distance, had bigger red shifts, and so he came up with the conclusion that there was a redshift distance relationship.
+
+Now he did not believe, it turns out, that that was due to the Doppler effect. He said that, in fact, he he even though he's credited with having discovered the Big Bang, he he wrote a book called The Observational Approach to Cosmology that was a summary of some of his lectures that he gave at Oxford. And in it, he said, you know, I don't think that this really is a Big Bang. He said it's the the if you had two galaxies that were equidistant away from us, and one of them was moving away from us, but the other was just sitting there, and somehow or other its light was losing energy as it came towards us, you could tell the difference between the two, because one of them, the one that's moving away from us, not only is each photon that comes out would be stretched out over the distance during the time that it takes for it to to generate its frequency of light, but the distance between each photon would also stretch out, and so you wouldn't receive quite as many photons per second from one that's moving away from you than one that's sitting still.
+
+[00:12:27] Art Bell:  
+All right, let me try this again. The the redshift then conventional wisdom said said objects were moving away from us, and blue shift would show they're moving toward us. Is that right? We are not thought to be the center, much as we would like to be, of what was the Big Bang, correct?
+
+[00:12:49] John Kierein:  
+That's right. I think Big Bang theory has it that all galaxies are moving away from each other, and no matter where you stood, you would it would look like all the galaxies were moving away from you.
+
+[00:13:01] Art Bell:  
+Would that in fact be true, or do they find some blue shift before we get away from this whole theory that would indicate something is moving toward us?
+
+[00:13:09] John Kierein:  
+Well, there are some blue shifts that are observed, but very few of them, and and but most, almost in in in every case, there's a there's a red shift, especially from the distant galaxies. So the the and and Hubble discovered this relationship that said the more distant the galaxy, the bigger the red shift, and that became known as Hubble's law.
+
+[00:13:29] Art Bell:  
+All right,
+
+[00:13:29] John Kierein:  
+And when they interpreted this redshift as being due to the Doppler effect, that's when they thought the more distant object was moving away from you faster than a nearby object, and that's when they decided, hey, if you look back far enough and ran time backwards, everything would have all been close together, and now it's all spreading apart.
+
+[00:13:49] Art Bell:  
+All
+
+[00:13:50] John Kierein:  
+Right, there should have been a beginning.
+
+[00:13:51] Art Bell:  
+And they concluded, did they not, from this, that the edge of the universe was about 15 billion years out? Is that roughly correct?
+
+[00:13:59] Unknown Speaker 1:  
+Yeah,
+
+[00:13:59] John Kierein:  
+Basically, that's in the order of nine to 15 billion years is the time from the beginning of the Big Bang, and that sort of would be the horizon that you would go to before you know things would begin to fade away. Now, when Hubble began to think about that and decided that you could tell the difference whether the redshift was due to a loss of energy as the light traveled along, or could tell that from a Doppler effect. He said, the object that's moving away from you therefore should be dimmer than the other one.
+
+[00:14:33] Art Bell:  
+Right.
+
+[00:14:34] John Kierein:  
+And the data didn't agree with it. And so he says, I think there's some unknown cause, which he called a new principle of nature, that was causing the light to lose energy as it came toward us, and the greater the distance it traveled, the more energy that it lost. Nobody listened to him then because everybody became enamored with the idea of a big bang, and it was a very dynamic idea, and people began to get PhDs for the you know for studying what happened in the first couple of seconds and and so even though he wrote the book and and paid the discovery and his credit with discovering the Big Bang he didn't believe in it himself.
+
+[00:15:14] Art Bell:  
+All right, this is going to be a dumb question, but does the Big Bang theory embrace the concept that there was this dense ball of something or another and nothing then other than total empty space prior to the Big Bang, just space?
+
+[00:15:33] John Kierein:  
+Well, there's another fellow who believes like I do, a fellow by the name of Grote Reber, who was really the very first radio astronomer, and he tells me the story of when he was at Ohio State. He went to a symposium where people were talking about the first few seconds of the Big Bang, and there was a graduate student there who was working on his PhD in physics who kept interrupting them and saying, " What what happened before the Big Bang?" But you know, and they'd say, " Well, that doesn't make any sense." Yeah, but really, you know, what were things like before the Big Bang?
+
+[00:16:06] Art Bell:  
+Just empty space.
+
+[00:16:07] John Kierein:  
+And Grote said they became so agitated with this guy asking this question all the time that the poor guy just there was no chance in hell he was ever going to get a PhD from those guys.
+
+[00:16:18] Art Bell:  
+I see. So that's that's a very bad question for them.
+
+[00:16:21] John Kierein:  
+Yeah.
+
+[00:16:22] Art Bell:  
+I see.
+
+[00:16:23] John Kierein:  
+It didn't make sense to them.
+
+[00:16:24] Art Bell:  
+All right. Now
+
+[00:16:26] John Kierein:  
+There are some theories that are related to the Big Bang where they talk about oscillating universes where it would have there things would have contracted and into a big ball and then expanded and then contracted again and and and gone back and forth and could therefore have existed theoretically for an infinite amount of time. My idea is though that the because I don't think that the red shift is due to the Doppler effect, but I think it's due to the Compton effect, which means that there's between galaxies there are free electrons that are floating around there, and as the light interacts with these free electrons, it transmits some small amount of energy to them and comes off with a little less energy, and therefore in that process goes to a longer wavelength and causes the red shift. And so then I don't, you know, none of these ideas that that have a Doppler effect, red shift, make much sense to me now. Now that I have begun to understand how this this mechanism would work,
+
+[00:17:26] Art Bell:  
+Then if you're correct, everything has always been here.
+
+[00:17:34] John Kierein:  
+Yes, I mean, well, there's no reason to come up with a beginning. I mean, because the whole universe could have been created a second ago with all of our memories, of course, but but there's nothing in the in this data that would indicate that there ever was a beginning. It's sort of what some people refer to as the perfect cosmological principle, in that the universe is pretty much the same at all in every place throughout the whole universe, and all the physical laws are obeyed everywhere, and not only now but also for all at all times, as well as at all places. So, using that kind of a cosmological principle, you can come up with a static universe.
+
+[00:18:15] Art Bell:  
+A static universe, it's always been, always will be.
+
+[00:18:19] John Kierein:  
+Yep, that's what it looks like.
+
+[00:18:21] Art Bell:  
+All right, now what about this nine to fifteen billion miles out? Do we find nothing beyond that, or can we simply not see beyond that, or are there fuzzy little things out there indicating that beyond this point there is more?
+
+[00:18:39] John Kierein:  
+Well, I think there's more, and what what happens is light, as you look out farther and farther and farther, the light gets shifted to longer and longer and longer wavelengths until it's shifted out of the visible, and then and and you and you no longer can see it there. But it then has gone into the longer wavelengths, out into the radio wavelengths, and you get a smooth background of very very long wavelength, a potentially infinitely long wavelength. But of course, infinitely long wavelength means zero energy, so it's just totally lost all of its energy to the intervening material. And so the whole universe is then filled with very low frequency radiation. It turns out it's this fellow Grote Reber that I mentioned earlier. Who believe me, I wrote a paper when I talked about the redshift in the sun back about 1968, and I, as when you read that introductory paragraph where I talked about how the redshift is greater at the edge of the sun or the limb of the sun than it is at the center.
+
+[00:19:45] Art Bell:  
+Yes.
+
+[00:19:45] John Kierein:  
+And and you made a very very nice correlation with the number of electrons along the line of sight. Well, about the same time that I published this, and and I I said, well, you know, the redshift for for cosmology, the the the general redshift that Hubble discovered could also be due to the Compton effect. There was a paper published by Grote Reber that said that the general redshift could be due to the Compton effect, and he had an entirely different reason for thinking that. I've been worrying about quasars. turns out Broke was the very first radio astronomer, and he was the only radio astronomer for about ten years near in the 1930s to early 1940s. And he had, in more recent times, been decided to extend his astronomy measurements out to very, very long wavelengths, oh 100 to 500 meters wavelength. And he built a very large antenna down in Tasmania, which is this island south of Australia, in which he tried to make these measurements. And he found that the ionosphere opened up and created a hole there that he was able to get this this long wavelength radiation to to be measured. And he discovered that the night sky was bright up at the pole of the galaxy.
+
+[00:20:57] Art Bell:  
+All right, listen, hold hold on, we got to go on. We'll come right back to it. We've got a break here at the bottom of the hour, and we will indeed be right back. John Kierein, a physicist, back with us in a moment.
+
+[00:22:35] Art Bell:  
+John Kierein, a physicist, is with us. His degree in physics from Notre Dame. He believes he has proven and is on the way to proving that our universe was not initially begun by a Big Bang from a central point. That in fact we live in a static universe where things are more or less with respect to each other. Galaxies standing still, static, not moving. It would be a probably it's going to be very disturbing for a lot of people. We'll get back to John in just a moment, and we will try to get the telephone open for you to ask questions, because this obviously, and we'll get into some of this, has a lot of implications for a lot of people's thinking. Listen, when you get the phone number from what you're about to hear, do me a favor and write it down correctly. People are getting dyslexic out there in the late hours, and I got a fax from some poor business that has been inundated with people trying to order our watch. The last of the watches are up for grabs right now, and so take the number down, please, oh please, carefully and dial carefully, because you're disrupting other businesses. We are giving out the correct number, but some people are just getting it mixed up a little bit. So copy it down carefully.
+
+[00:24:57] Art Bell:  
+Back now to John Kierein. John, welcome back. And where were we?
+
+[00:25:04] John Kierein:  
+Well, I was describing Grote Reber's remarkable measurements that he made at these extremely long wavelengths, longer than anybody else had ever made. And he he had built this very large antenna farm down in Tasmania to make these measurements, and he discovered that the night sky was extremely bright, except along the Milky Way and at the center of the galaxy, where there were dim spots. So obviously, this bright radiation that he was measuring was coming from outside the galaxy, and the galaxy was absorbing this radiation.
+
+[00:25:35] Art Bell:  
+And
+
+[00:25:35] John Kierein:  
+This really puzzled him because this radiation was really very bright, much brighter than the so-called three-degree Kelvin background that people measure at microwave frequencies or wavelengths. It was, if you wanted to consider it to be a black body like these guys like to think of as being the remnants of the Big Bang, this temperature would have been like 50 million degrees instead of just three degrees above absolute zero. So
+
+[00:25:58] Art Bell:  
+He
+
+[00:26:00] John Kierein:  
+He had some tough explaining to do to explain where this came from. And then he he he finally came to the conclusion that there had to be electrons between the galaxies that were given off this radiation, and somehow rather they were picking up this radiation from someplace and picking up this energy in order to do this radiation from someplace, and he came to the conclusion, the same as I had done, from an entirely different aspect, that it must be the Compton effect that was causing this. That that light from distant galaxies was losing energy to these electrons, and the electrons were then sort of heated up a little bit, and and were radiating at these low frequencies and causing his his radiation. So I wasn't the only one who was saying that the Compton effect was causing the red shift, and and we came about it from entirely two different problems that we were trying to solve.
+
+[00:26:52] Art Bell:  
+Would a static universe embrace the theory that things go on forever?
+
+[00:26:58] John Kierein:  
+Well, it turns out that before Hubble discovered this red shift, there had been many theories of the static universe that had been undertaken. Probably the most famous and one of the very best ones, indeed, is the Einstein static universe, which was a description of what the universe was like. And what Einstein did was he he began to think about what would happen to a what he called a test mass. He say just take a small test mass, and he says I'm going to shoot this out at a constant velocity and let just let it go in free fall. Just let it respond to only two forces. Let it respond to gravity and let it respond to radiation pressure
+
+[00:27:43] Art Bell:  
+From
+
+[00:27:43] John Kierein:  
+The stars. And he discovered that in his theory that he came up with that, if you did this, eventually this mass would come back to where it started from, and it would travel a distance that he decided to define as what he called the the radius of the universe. So there was just sort of a finite size to to a static universe like this. That
+
+[00:28:12] Art Bell:  
+So, if you travel, in other words, I've I've got to constantly trying to get bring you back to Earth here. Sure. If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.
+
+[00:28:25] John Kierein:  
+Right. He he described this phenomenon as being like on the surface of a sphere, except he he he defined it as like a four-dimensional space that he he had invented, such that it was a curved space that was closed. This this turns out to be the kind of a of a universe that is called a closed, finite, and unbounded because there's no edge to it. You don't fall off the edge. You just sort of stay like on a on a on a on a spherical surface. But there's only a finite amount of of area, or in this case, volume, in the in this universe. And and if if you were off to the left a little bit, you'd have the same size sphere, but it may not be exactly the same sphere that you could observe. So that was sort of an observable universe, but that was what he defined it as. Now it turns out that there's an interesting phenomenon associated with this, and that is that the the the size of this static universe is dependent upon the total amount of mass or the total amount of gravity there is in there, plus the total amount of radiation pressure that's in there. So if you if and that would define the radius of the universe. And after they discovered the Big Bang, they said, you know, we should have thought that maybe we should have predicted that there'd be a Big Bang because the static universe that I've come up with here is is not really stable to a process. And by that, what he meant was, suppose we change the amount mass in this universe by converting it to to radiation, like you see the sun doing all the time. It's slowly burning up its mass and converting to radiation.
+
+[00:30:09] Art Bell:  
+Correct.
+
+[00:30:09] John Kierein:  
+Well, then you'd have more radiation pressure, and you'd have less mass, and then the radius would change. Well, this would mean that the universe should either be expanding or contracting. Turns out that if that's the process, it would contract. But he says, " Well, we can always imagine that there's the reverse process going on that would cause it to expand." And they said they could imagine it, but I couldn't figure out what it was until I began to think about it some. And I said, " You know, we've got a stability problem when we have a static universe here. Is how do we keep it stable to processes like this?" And then I began to think of, well, let's look at this Compton effect process from the point of view of the electron, instead of the point of view of the of the photon, and what happens to the electron? Well, it's sitting out here between all the galaxies, and it sees radiation coming from all directions, and it wants to pick up energy from from radiation from one direction and and basically move away from that radiation source, but it sees some coming from the other way, so it sort of sits there and it absorbs energy without a corresponding increase in in velocity, and turns out good old Einstein again says E equals M C squared. What happens to it? Why it gets heavier? It increases in mass. So we've got what we do here is we have the energy that's being lost by the stars being converted back into mass, and this sort of keeps the universe stable, and it's this process that partially solves the static universe stability problem.
+
+[00:31:41] Art Bell:  
+All right, what would this say then about the composition of the universe? In other words, would we, for example, be more or less likely to see from another planet, another system, another sun, similar or dissimilar materials, the the atomic scale and so forth and so on? And you know, we have aluminum here. We have certain other things terrestrial. Would they be more or less likely to be present elsewhere in a static universe.
+
+[00:32:19] John Kierein:  
+Well, it's hard to say what what really happens. I mean, the laws of physics ought to be the same everywhere, and you would think the composition is pretty much the same everywhere. But there are some things that that do have a time arrow to them, and that is you know entropy is one thing that that tends to increase with with time or the sort of a disorder in the universe. And turns out that at this conference that I gave my paper, Grote Reber was there also. He showed up from Tasmania, and his title of his paper was " What Keeps the Universe from Winding Down." And he'd been thinking about this problem also. And so this conversion of energy into mass helps helps from not occurring. So if if if that is the case, then really the the the kinds of materials that there are in the other systems ought to be about the same as they are here. Certainly in the nearby stars that would be the case, but we're we're talking about more distant galaxies before we get to these kinds of problems.
+
+[00:33:27] Art Bell:  
+All right, in a static universe, explain to me a couple of things. One, how time, for example, how does all of this relate to time? Would would in a static universe Time travel be more or less possible.
+
+[00:33:50] John Kierein:  
+I guess I don't know that there's that much difference. Certainly, you know, things are not getting farther and farther away from you all the time. It's easier to go from galaxy to galaxy. You know, they aren't they aren't escaping away from you in that sort of stuff. As far as regular travel is concerned, time travel. I'm not that up on you know wormhole theory and all that sort of stuff where people talk about jumping from one place to the other. And and
+
+[00:34:22] Art Bell:  
+Have you thought about that at all?
+
+[00:34:23] John Kierein:  
+Not very much. I would not claim to be making any claims about abilities to do time travel.
+
+[00:34:30] Art Bell:  
+What about gravity in a static universe?
+
+[00:34:34] John Kierein:  
+Well, this is the other part of the the stability problem. Was this this business of the the electrons getting heavier between the galaxies? And I think what happens is, as long as they don't bump into another electron, they just until when they finally get to the mass of a neutron, they sort of become a a neutron plus an electron and generate more material there. And so as old galaxies die out, the material for new galaxies is formed to to to create new galaxies, and that sort of allows the universe winds itself back up again. But that didn't totally solve the stability problem. It it partially solved it, and it wasn't until I began to realize that If you had two masses that were separated by a distance R between them, and you have this this long wavelength radiation, and theoretically it goes all the way out to infinite
+
+[00:35:26] Unknown Speaker 2:  
+Wavelength,
+
+[00:35:28] Unknown Speaker 3:  
+It's
+
+[00:35:28] John Kierein:  
+Very penetrating radiation. I mean, you can receive your radio station here down in your basement, you know, because the waves will penetrate down into the basement. And the longer the the wavelength, the the more penetrating it becomes.
+
+[00:35:40] Art Bell:  
+Sure.
+
+[00:35:42] John Kierein:  
+Then you would, if you just had a single mass out there, way, if it had this bright background radiation, this equal amount in in all directions, it would just sort of sit there and absorb this energy. But if you had a second mass there, that second mass would attenuate that radiation so that the first mass sees less energy in the direction of the second mass, and then it sees from everywhere else, and so it gets pushed towards it. And if the amount of attenuation is proportional to the mass, you'll get a force between these two objects that's an inverse r squared force that basically just is what gravity is. And and that turned out to solve the stability problem of the static universe. So
+
+[00:36:25] Art Bell:  
+Is is gravity then a pull or a push?
+
+[00:36:28] John Kierein:  
+It's a push from the outside by a very long wavelength radiation. People have attempted to quantize you know what the gravity force is, and and just like they quantize light and make photons, they try to quantize gravity and come up with gravitons. And so what you would have if you did that, thinking about this, is that the the unit of of force between objects would be sort of a the absence of a photon or a hole in a photon field sort of thing, like a like a hole in a semiconductor that people talk about when they do semiconductor theory. And so that the graviton then is just sort of the absence of a photon or or a quantization of the shadow that's cast by one mass to the other. And this sort of winds up being a unified field theory. We've made gravity just be an aspect of electromagnetic radiation that's pushing things together.
+
+[00:37:25] Art Bell:  
+Okay, why then is there push only on a planet, in other words, why doesn't one experience this same push when we're free of the apparent gravitational field? I say apparent of the planet.
+
+[00:37:42] John Kierein:  
+Well, because you've got an equal amount coming from all directions, then it cancels out. You got to have the presence of the of the mass there to act as a shadow to to to for the push to push again.
+
+[00:37:55] Art Bell:  
+I see, I see. So once free of that, you've got it coming from all directions.
+
+[00:38:01] John Kierein:  
+Right.
+
+[00:38:02] Art Bell:  
+Is this if this this then is movement, and it begins to get close to some theories expressed by Richard C. Hoagland that there is what's called a zero point energy that may one day be tapped. Does that make any sense? I'm stabbing around here in the dark, but
+
+[00:38:21] John Kierein:  
+Well, no, I think it does because you know what what this really says is that there's a preferred frame of reference. You know that that that identifies where where gravity is effective or where what an inertial frame is, and that frame of reference is one that that's not moving with respect to this low frequency background radiation. So if you if you're moving very fast with that, you'll see that that radiation becomes brighter in the forward direction and dimmer in the backward direction, and so you you wind up being preferred not to move real fast with respect to that. In fact, you probably that's probably one of the reasons you can't go faster than the speed of light because if you approach the speed of light in this frame, you'll get so much energy hitting you in the front end that really slows you down a lot, which which which really manifests itself as being a an increase in mass.
+
+[00:39:11] Art Bell:  
+All right, John. I've been reading over the internet and haven't been talking about it too much about the results, some rather surprising and shocking and unexpected from the tethered satellite experiment. And I would think that that experiment would have some value in underscoring what you're telling us this morning. Would that be true?
+
+[00:39:37] John Kierein:  
+Well, it might. As a matter of fact, it turns out that one of the aerospace programs I worked on was a program that was called CRRES. I was the system engineering manager on that. CRRES stood for the Combined Release and Radiation Effects Satellite. We had some very long booms on that, about 100 meters from tip to tip, not anywhere near as long as the tethered satellite was, which was 19 kilometers or so long. And we experienced some discharges on our spacecraft that were sort of unexplained, and it may be that they were picking up some of this. You know, they were acting like antennas for this long wavelength radiation.
+
+[00:40:14] Art Bell:  
+Exactly,
+
+[00:40:15] John Kierein:  
+Could very well have been. And the tether. Some of our scientists on the on the CRRES program got interested in this upward shooting lightning, the so-called red sprites and blue jets.
+
+[00:40:27] Art Bell:  
+Yes.
+
+[00:40:28] John Kierein:  
+And shoot up to almost the tethered satellite altitude. At one time, I thought perhaps the tether had been hit by by one of these lightning upward shooting lightning shots. But we discovered there wasn't any any thunderstorms underneath. So it's very interesting phenomena.
+
+[00:40:46] Art Bell:  
+Well, did it generate energy that they could not otherwise account for? Apparently, that's what I'm hearing.
+
+[00:40:54] John Kierein:  
+Yes, it it the the voltage and the and the currents that they saw were much higher than they had expected from cutting the Earth's magnetic field.
+
+[00:41:04] Art Bell:  
+Uh huh. And that could that could only be explained by what you believe to be true.
+
+[00:41:10] John Kierein:  
+Well, that might be part of it. I'm not really sure if that's the only explanation yet, but. that that is an interesting thought. I haven't really thought about that too much, but you know that that really is.
+
+[00:41:21] Art Bell:  
+Or if there
+
+[00:41:22] John Kierein:  
+Is enough, that really is quite interesting because nobody else has really made attempted made measurements at anything longer than about 500 meters, you know, or about a half a kilometer. So if this is nearly 20 kilometers long, it may very well have been picking up some of this background radiation.
+
+[00:41:37] Art Bell:  
+Do you know whether there are any other experiments of this type scheduled with future spacecraft?
+
+[00:41:44] John Kierein:  
+Well, there are some people very much interested in doing it. I think Dr. Papadopoulos at the University of Maryland made a big plea to do this, but I think it's falling on deaf ears because of the two problems that they've had both times they attempted to do this experiment, which was quite expensive. So I don't think that present time there are any present plans scheduled.
+
+[00:42:06] Art Bell:  
+Well, what I would like to do, if I can, is hold you over until next hour. And I'm trying to absorb a lot of what you've said, and I've probably got about half of it. Well, it's it's
+
+[00:42:18] John Kierein:  
+Pretty pretty wild thinking, and it's quite controversial.
+
+[00:42:22] Art Bell:  
+Well, there's another question: How do your colleagues generally accept this?
+
+[00:42:27] John Kierein:  
+Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was was what caused the red shift on the sun,
+
+[00:42:42] Unknown Speaker 4:  
+Right?
+
+[00:42:42] John Kierein:  
+And people wouldn't even listen to Hubble, who discovered the redshift, and he said it wasn't Doppler, and it's a very difficult hurdle to overcome.
+
+[00:42:50] John Kierein:  
+One of the main objections that they have is that they think that the Compton effect should cause the the galaxies to to be blurred. You know,
+
+[00:42:59] Art Bell:  
+John. John, hold on. We're at the top of the hour. We'll be right back, John Kierein. Right back.
+
+[00:43:15] Unknown Speaker 5:  
+Kierein.
+
+[00:44:30] Art Bell:  
+You've got to get up to my web page. We've got a major report for you there on what's been come to known and been come to known as Art’s Parts or whatever you want to call it. Allegedly, crashed pieces from a saucer at Roswell, and the report is a good one. It is the scientists' report, complete with electronic electron scanning microscope photographs, with the graphs of the spectrography done, and an explanation of what these things are. Not not so much what they are, because they don't know what they are, but what they are composed of. So if you want to take a look at that, it's all up there. There's also a second entry for a chupacabra photograph. I make no warranty there. It comes to me anonymously, but it is very ugly. It's all now on the web page, and that is `www.artbell.com`. `www.artbell.com`. And as some of you have absorbed this information, I would appreciate a fax with a comment from you on it. It is a rather extensive presentation of the science that's being done, so you might know. All right, we'll get back to my guest. I do have a guest. If you're just joining us, John Kierein is his name. He is a physicist. His degree in physics comes from Notre Dame. He also has a second BA from the University of Indiana. He says our universe is static. That we did not all begin with a great big bang. That everything is here and pretty much has always been here is not moving away from us. The redshift Doppler theory is wrong, and I would like you to be able to talk with him, and you're going to be able to do that in a moment.
+
+[00:48:52] Art Bell:  
+A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John. Okay. Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
+
+[00:49:48] John Kierein:  
+Well, you know, he
+
+[00:49:51] John Kierein:  
+He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If
+
+[00:50:09] John Kierein:  
+You know the the the three degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not three degrees at all, but it's fifty million degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
+
+[00:50:28] Art Bell:  
+John, are are you a creationist?
+
+[00:50:29] John Kierein:  
+No.
+
+[00:50:31] Art Bell:  
+You're not. Okay, you're not. Well, I just wanted to clear that up. And had you been, that would have been all right too. Let's let's take a few calls, and I'm getting a bunch of faxes too. So let's see what the people have to say. East of the Rockies, you're on the air with John Kierein. Hi, Kierein, make that.
+
+[00:50:46] John Kierein:  
+Yeah, Kierein, John Kierein. Right.
+
+[00:50:48] Art Bell:  
+Hello.
+
+Hello.
+
+[00:50:49] Caller 1:  
+All right.
+
+[00:50:50] Art Bell:  
+Yes.
+
+[00:50:52] Caller 1:  
+I was wondering. Actually, I wasn't going to ask John a question. I wanted to ask you a question about a guest that you had had on that you said you were going to have back on, and it was the man, the major who worked for SciTech.
+
+[00:51:07] Art Bell:  
+Major Dames will be on Friday night, Saturday morning.
+
+[00:51:11] Caller 1:  
+This Friday?
+
+[00:51:11] Art Bell:  
+Yes.
+
+[00:51:12] Caller 1:  
+On Saturday morning?
+
+[00:51:13] Art Bell:  
+Yes. Okay.
+
+[00:51:15] Caller 1:  
+Another comment that I wanted to make: My son lives in California, and he had been contacted by someone who said he was a part alien, and that he had a clay type.
+
+[00:51:26] Art Bell:  
+All right. Well, listen, there would be another time for this. I have a guest right now, ma'am. So.
+
+[00:51:29] Caller 1:  
+Okay.
+
+[00:51:30] Art Bell:  
+I appreciate that. Thank you. West of the Rockies, you're on the air with John Kierein. Hi.
+
+[00:51:35] Caller 2 (Jennifer):  
+Oh, great, Art. This is Jennifer from Sonora, California.
+
+[00:51:39] Unknown Speaker 6:  
+Yes.
+
+[00:51:41] Caller 2 (Jennifer):  
+And I have a degree in Eastern science, very similar to the Dalai Lama. And in that, in my studies, I studied ancient Hindu astronomy, and I'm wondering if John has looked into that and studied any of that because it's very fascinating and it gives the the origin of the universe and how it started according to their teachings.
+
+[00:52:09] Art Bell:  
+All right. Anything, John?
+
+[00:52:10] John Kierein:  
+Well, I've not really looked into that at all, so I really can't can't comment on that.
+
+[00:52:15] Art Bell:  
+All right. Then
+
+[00:52:15] John Kierein:  
+Try. Very well. Be interesting.
+
+[00:52:17] Art Bell:  
+All right. Try commenting on this. The Andromeda galaxy is blue shifted, supposedly because it is moving toward us. Now, how do you explain the blue shift?
+
+[00:52:28] John Kierein:  
+Well, I think it's moving toward us. Actually, it is one of the it's the closest, if not one of the closest galaxies, and there is some local movement between galaxies, especially those that are nearby each other, and and we do see a blue shift from that. And I and and I don't certainly don't deny the existence of the Doppler effect. You know, in my work in aerospace, we use the Doppler effect every day, and clearly that is a Doppler effect that that is going on there.
+
+[00:52:56] Art Bell:  
+Okay, well then, if if that explains movement toward us, and you admit there is movement, then why can there not be movement, and in fact should be away from us as well?
+
+[00:53:06] John Kierein:  
+Well, certainly there can be some movement away from us as well. There's probably some local motion of galaxies. You know, there there are gravitational forces between galaxies, and some are orbiting each other, and so there is this kind of motion. But that's not what we're talking about here when we talk about the cosmological redshift or the general, overwhelmingly, what I want to say is the proportionality of the redshift at distance that we see, and where you get these really huge redshifts. In the case of quasars, for example, there are some quasars that have redshifts that shift the light by as much as a factor of three and four. There's an interesting quasar case where there are two quasars. I think it's 3C345 and and NRAO 112 or something like that. These two quasars have strikingly different redshift. One has a redshift of about 0.6, and another one has a redshift of about 1.8. So these are among the most distant objects ever detected, if you believe that they follow Hubble's law. Yet one of them is seen to be moving with respect to the other. They've been making measurements over periods of 10 years or so, and it's a very small movement, but it's well within the the amount of the measurement, and and it you simply cannot explain how these objects that are that far away could possibly be can be seen to be moving in the sky with respect to each other. They're both in the in the same field of view of the same antenna, so you know it can't be an instrumental effect.
+
+[00:54:38] Art Bell:  
+All right, so they've
+
+[00:54:40] John Kierein:  
+Got to be nearby.
+
+[00:54:41] Art Bell:  
+All right, I've got you. Wildcard line, you're on the air with John Kierein. Hi.
+
+[00:54:45] Caller 3:  
+Hi, Art. In this closed system model that you created,
+
+[00:54:50] Art Bell:  
+Sir, you're going to have to speak way up.
+
+[00:54:51] Caller 3:  
+Okay. In this closed system model that you've created, what would they do with static Klingons?
+
+[00:54:58] John Kierein:  
+They they wipe them off, I guess.
+
+[00:55:01] Art Bell:  
+Yeah. First time caller line, you're on the air with John Kierein.
+
+[00:55:06] Caller 4 (Rick):  
+Hi.
+
+[00:55:07] Caller 4 (Rick):  
+Hi. This is Rick in Albuquerque.
+
+[00:55:09] Art Bell:  
+Hi, Rick.
+
+[00:55:09] Caller 4 (Rick):  
+And very interesting guest. I'd like to ask him a question about the galaxies that appear to be rotating, and some astronomers tell us that there's a red shift from the side approaching, and they are receding, and a blue shift from the side coming towards us. Can he detect the effect that he's talking about and separate it from these other kinds of red shift and blue shift?
+
+[00:55:41] John Kierein:  
+Well, certainly I agree that a rotating galaxy will see that that phenomenon from the Doppler effect. But they typically will have superimposed on that an overall red shift that is dependent upon its distance. And and it's that overall red shift that I'm talking about that is that's caused by the Compton effect. There's some very interesting examples of some some stars actually that you can look at their light curves and see them blue shifting and red shifting such that they're obviously orbiting around each other, they're they're binary stars, and yet one of them has a a bigger red shift than the other one does, and so that would mean that one of them would be more distant than the other. That doesn't make sense at all. So what what I think is happening is that one of them has a larger cloud of electrons around it than the other one does, and that's what causes the difference. And and they still can be orbiting about each other with this this kind of blue and red shift going on.
+
+[00:56:41] Caller 4 (Rick):  
+Have you been able to come up with a definitive experimental test so that this will be apparent, analogous to Einstein's bending of light that was passing close to the sun?
+
+[00:57:00] John Kierein:  
+I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you you see the a thicker part of the atmosphere when you're looking out at the edge because you're you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
+
+[00:57:48] Caller 4 (Rick):  
+Well, you've got a big problem. I think some people have adopted the the present theory as a religion without realizing it. That's
+
+[00:57:57] John Kierein:  
+The big problem.
+
+[00:57:58] Caller 4 (Rick):  
+It's going to be tough.
+
+[00:57:59] Art Bell:  
+All right, I I appreciate your call, sir. Just another layman question for you, John.
+
+[00:58:05] John Kierein:  
+Sure.
+
+[00:58:06] Art Bell:  
+If this push effect and consistent radiation that you say accounts for gravity near mass is present, even if faster than light travel is not possible, wouldn't this energy or couldn't this energy be harnessed as a means of propulsion for space travel?
+
+[00:58:27] John Kierein:  
+Well, it might might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it it still would be would be tough to tap into this energy somehow. There there might be a way to do it. Maybe the Tether satellite the answer.
+
+[00:59:39] Art Bell:  
+All right, here is a here is a real left field question for you. A number of weeks ago, I don't do you frequently listen to the program.
+
+[00:59:47] John Kierein:  
+Yes, off and on, yeah.
+
+[00:59:49] Art Bell:  
+All right, I've had this material submitted to me supposedly from the crash of a craft at Roswell.
+
+[00:59:55] John Kierein:  
+Right.
+
+[00:59:56] Art Bell:  
+The the material that is said to be the outer skin of the spacecraft, which we have sent off now and received testing results on, is a combination of many, many layers of bismuth and magnesium at the micron level. And there are there are scientists now that are speculating about this material. We've talked to lots of industries that deal in bismuth. It's kind of an unusual element. Right. And the speculation centers around the possibility that it may be either some sort of superconductor. There are I forget twelve, fifteen, twenty layers of this stuff, or it may have actually been a way of gathering energy while traveling through space. Does any of that make any remote sense to you as a plausible theory?
+
+[01:00:56] John Kierein:  
+Isn't bismuth used as a getter to gather electrons in vacuum tubes? And they used to do that in the olden days.
+
+[01:01:02] Art Bell:  
+I think that might be right, John.
+
+[01:01:04] John Kierein:  
+Possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about. We're going to talk about speculation.
+
+[01:01:19] Art Bell:  
+Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein. Hi.
+
+[01:01:26] Caller 5 (Kurt):  
+Yeah. Hi. This is Kurt calling from Edina, Minnesota.
+
+[01:01:29] Art Bell:  
+Yes,
+
+[01:01:30] Caller 5 (Kurt):  
+Great, great program, Art.
+
+[01:01:32] Art Bell:  
+Thank you.
+
+[01:01:32] Caller 5 (Kurt):  
+I wanted to say too is that we've started a new band in this area called Expose Area 51, and we got a T-shirt and we want to send it on to you.
+
+[01:01:43] Art Bell:  
+All right, well, send it off.
+
+[01:01:44] Caller 5 (Kurt):  
+Is that okay with you?
+
+[01:01:46] Art Bell:  
+Yeah, it's fine.
+
+[01:01:46] Caller 5 (Kurt):  
+Great.
+
+[01:01:47] Caller 5 (Kurt):  
+I also
+
+[01:01:47] Caller 5 (Kurt):  
+Wanted to ask if you can tell us any more about that Roswell part.
+
+[01:01:53] Art Bell:  
+Ah well, no. If you'll go to my website, there's a complete report up there now. But John is not involved in that. I just asked him a question about it, so send it off. Glad to receive it. West of the Rockies, you're on the air with John Kierein. Hi.
+
+[01:02:06] Caller 6 (Mark):  
+Hi. All right, this is Mark the astronomer up in Seattle. I've talked to you a couple times before.
+
+[01:02:11] Art Bell:  
+Hi, Mark.
+
+[01:02:11] Caller 6 (Mark):  
+I have a question for your guest. I would like to know how I'm following pretty well, but I'd like to know how this might affect the missing mass problem, if if that would because that seems to be one of the big problems in cosmology right now.
+
+[01:02:29] John Kierein:  
+Yes, I think this might very well give a some some theory for where this missing mass is. It could be in the form of these these ionized hydrogen that exists between galaxies. You see, the ionized when it gets totally ionized, all you have is free electrons and free protons, and so there really aren't any spectral lines that you see from it, so you you can't really detect it from spectroscopy. However, you know that material there, which if it's really causing the red shift, and if and if the electrons are sort of getting heavier out there between the galaxies, and I've calculated that it takes about one one electron per hundred cubic centimeters that should be sufficient to produce this red shift. This could be account for this so-called missing mass that some people find that are necessary to account for some of the dynamics of the galaxies that that are occurring not only for cosmological purposes but even to describe some of the motions of the galaxies.
+
+[01:03:29] Caller 6 (Mark):  
+Well, I know some have looked into the dark matter problem to to explain that. Is there any correlation with that that problem as well?
+
+[01:03:37] John Kierein:  
+Well, this would basically be dark matter because you know you don't really it doesn't glow except at these very long wavelengths where you where been observing it, and so it's dark to the visible.
+
+[01:03:50] Caller 6 (Mark):  
+So you're assuming that our galaxy itself and some of the the things that we're seeing in the Milky Way would be some of these electron clouds.
+
+[01:03:59] John Kierein:  
+Well, there could be some associated with it, but most of these electron clouds are between the galaxies. If you're going to get the redshift to be corresponding to the distance, so the you know the more distant galaxies sees more electrons along the line of sight than the more nearby ones, and it's directly proportional to the number of electrons along the line of sight to produce the redshift.
+
+[01:04:21] Art Bell:  
+All right, we've got to hold it there, caller. Thank you.
+
+[01:04:24] John Kierein:  
+Thank you.
+
+[01:04:24] Art Bell:  
+And hold tight, John. We'll be right back to you. We're at another break point here.
+
+[01:04:30] John Kierein:  
+Great.
+
+[01:04:30] Art Bell:  
+All right. My my guest is a physicist. His name is John Kierein. He believes we live in a static universe. And we'll be right back.
+
+[01:06:18] Art Bell:  
+My guest is John Kierein from Arizona. He is a physicist and believes in a static universe. The redshift is wrong. The effect is wrong. We've all been misled. It's not all going away. It's just sort of with some minor movement, more or less sitting there.
+
+[01:07:08] Art Bell:  
+Back now to John Kierein in Arizona. John, are you there?
+
+[01:07:11] John Kierein:  
+I'm here.
+
+[01:07:11] Art Bell:  
+All right, we've got a lot of people who want to talk to you, so let's move through some calls. East of the Rockies, you're on the air with John Kierein. Hi. Hi.
+
+[01:07:20] Caller 7:  
+This is Carlson, Minneapolis.
+
+[01:07:21] Art Bell:  
+Yes.
+
+[01:07:23] Caller 7:  
+I have a couple quick questions for you,
+
+[01:07:26] Unknown Speaker 7:  
+John.
+
+[01:07:26] Unknown Speaker 8:  
+Okay.
+
+[01:07:27] Caller 7:  
+First of all, this your theories of static universe, your calculations-how does that affect, if at all, the notion of alternate universes or universes existing side by side? And the second thing I want to say to you is, I think it's very curious that so much is being done on static universes because I have heard a number of people who have had what they call near-death experiences come back with knowledge, and they say that the universe is static and it's always been here. And I was thinking about this myself, and I'm wondering this: if we have detected black holes and as of yet not detected any white holes, which should be there if nature is egalitarian, is it not possible that we can account for the motion of the universe and its eternal nature, by the universe recycling itself through some point or points, and in other words, coming out of itself.
+
+[01:08:25] John Kierein:  
+Well, you know, a lot of what you say there doesn't make a whole lot of sense to me, but there still are a lot of other parts of it that are quite interesting. You know, the idea that there are complementary parts of the universe and of equal plus and minus nature, what you call white holes and black holes, sort of brings up the concept is a question that I don't really know what the answer is, and that is, is there an equal amount of matter and antimatter in the universe?
+
+[01:08:53] Art Bell:  
+Yes.
+
+[01:08:53] John Kierein:  
+And if you ionized anti-hydrogen, you'd get the same effect because it turns out that the the Compton effect is independent of what the charge is of the particle that it's interacting with. It only depends on the fact that it needs to be a a lightweight free particle, doesn't have any not bound together as a an electron or a molecule.
+
+[01:09:15] Art Bell:  
+What about the concept of side by side universes?
+
+[01:09:18] John Kierein:  
+Well, that's those are interesting concepts. I don't know that my theories affect them one way or the other.
+
+[01:09:27] Art Bell:  
+All right, first time caller line. You're on the air with John Kierein. Kierein, I'll get it.
+
+[01:09:32] Caller 8 (Matt):  
+Yeah, we got it. Good. Hi, this is Matt from Laramie, Wyoming.
+
+[01:09:35] Art Bell:  
+Hello, Matt.
+
+[01:09:37] Caller 8 (Matt):  
+I've got a question for your guest.
+
+[01:09:38] Art Bell:  
+All right.
+
+[01:09:39] Caller 8 (Matt):  
+Pretty straightforward, I think. If gravity is caused by radiation pressure from the outside, as I under if I understand correctly. Why is gravitational force greater on, say, a neutron star than on the Earth, both bodies being the same size?
+
+[01:09:59] Art Bell:  
+It must relate to density.
+
+[01:10:01] John Kierein:  
+Yeah, basically it relates to density. All I've done really is is is derive Newton's laws, and and and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the of the mass you are, the the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
+
+[01:10:41] Caller 8 (Matt):  
+Ah, that well, that sounds a lot like what I learned in physics class. Yeah. As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.
+
+[01:10:59] John Kierein:  
+Well, no, it's
+
+[01:11:00] Caller 8 (Matt):  
+It's
+
+[01:11:01] John Kierein:  
+The radiation pressure from the outside that pushes you towards the mass because the mass shields the radiation from the other directions, so that it becomes an unbalanced situation. And the more mass there is there, the more shielding it is, and the and the and the the more you're pushed towards that that that that mass, this idea that gravity comes from the outside, it turns out, goes all the way back to the time of Newton, when there was a Swiss physicist by the name of Le Sage, who came up with the idea that, gee, what's causing gravity would be ultramundane particles. He called them that were coming from outside. Ultra mundane meaning outside the Earth. Mundane is a Latin word for coming from mundo or from the Earth or whatever. And so this this is sort of an old idea, and it was even presented to Newton, and Newton was just sort of he agreed that indeed that could look like it could be a cause of it, but he he didn't commit himself one way or the other as saying as whether he agreed or disagreed with Le Sage, and then some later on there were some people who basically have this very same idea. There was a a fellow by the name of Brush, who was the inventor of the electric dynamo and the carbon arc lamp, and I think he his Brush Electric Company was the first one to introduce street lighting to the world and all that sort of stuff. I think he when he merged with Edison, they became General Electric. He he back in 1910, about the same time Einstein was propounding the theory of relativity, came up with the idea that long wavelength radiation pushing from the outside must cause gravity. I mean, he did this basically by worrying about the problem of potential energy, as you began to lift objects higher and higher from the Earth, and then pretty soon you got halfway to the Moon and it lost all its potential energy. Somehow, from those kinds of arguments, he came up with this very same idea that long wavelength electromagnetic radiation was pushing everything together. He did a whole bunch of experiments trying to to prove this, and eventually he changed these ideas and decided that maybe it was short wavelength. When he saw that X rays could penetrate matter as
+
+[01:13:14] Art Bell:  
+Well, very interesting. I find I can accept that concept as well as I can traditional explanations of gravity. Interesting wildcard line. You're on the air with John Kierein. Hi.
+
+[01:13:25] Caller 9 (Mike):  
+Hi. This is Mike from Tucson.
+
+[01:13:27] Art Bell:  
+Hello, Mike.
+
+[01:13:27] Caller 9 (Mike):  
+I have a question for your guest. what does he think about Sir Frederick Hoyle's steady state theory? And another question: Would the mass of the object being observed affect the light spectrum, the Doppler shift?
+
+[01:13:46] John Kierein:  
+Okay. the the The first part had to do with Freddie Hoyle's steady state theory, and Fred was on the right track when he introduced that. He he really felt what what keyed him on this was what he called the perfect cosmological principle. He felt that the that the universe ought to be the same at all times and all places. And so, in order to keep the density of the universe constant, he introduced the concept of creating mass from nothing, basically. introduced between space, he believed that the redshift was due to the Doppler effect, so that as the galaxies were were separating from each other, as they sort of space stretched, from nowhere, out popped some mass, like a spontaneous
+
+[01:14:32] Caller 9 (Mike):  
+Generation of hydrogen.
+
+[01:14:34] John Kierein:  
+Yeah, that's basically what he came up with. You know that I don't think I don't need those ideas when I use that the redshift is due to the Compton effect instead of the Doppler effect, and the the universe is not stretching apart anymore, and so I don't have to introduce this this concept, and I can still retain Fred's ideas of a perfect cosmological principle. The other part having to do with. heavier mass would produce a bigger shift. It turns out that the Compton effect is inversely proportional to the mass, and so it's a bigger effect for electrons than it is for more massive objects like protons and so forth, which is seventeen hundred and fifty times as big as an electron, or seventeen forty-seven, or whatever it is. And so the smaller particles, when they hit, when the photons hit them, actually pick up more energy than the heavier particles, and so therefore they produce the bigger red shift.
+
+[01:15:36] Art Bell:  
+All right, caller.
+
+[01:15:36] John Kierein:  
+Yeah, yeah.
+
+[01:15:37] Caller 9 (Mike):  
+Fascinating show tonight, Eric.
+
+[01:15:38] Art Bell:  
+All right, thank you. West of the Rockies, you're on the air with John Kierein. Hi.
+
+[01:15:43] Caller 10:  
+Hi. Good morning.
+
+[01:15:44] Art Bell:  
+Where are you? Hi.
+
+[01:15:46] Caller 10:  
+Not far from Portland, Oregon.
+
+[01:15:48] Art Bell:  
+All right.
+
+[01:15:49] Caller 10:  
+John.
+
+[01:15:51] John Kierein:  
+Yes.
+
+[01:15:52] Caller 10:  
+Just if you would please imagine that a model of the universe would would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If if if we were in the middle, and and let's say that these these concentric spheres are are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
+
+[01:16:36] John Kierein:  
+No, I'm not. You misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.
+
+[01:16:59] Caller 10:  
+Well, I
+
+[01:17:00] John Kierein:  
+Can so I I don't don't think that they are expanding. The the idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
+
+[01:17:17] Caller 10:  
+Well, it's based on a personal experience I had, as far as a kind of an awareness, you might say, and it's way beyond what the time constraints of this program would allow to explain how I came at that conclusion. But I just wanted to know if, as far as from your standpoint, if a person could observe what you have determined exists in a static universe, if a person could observe that phenomenon or what you have determined exists in a static universe in a universe where it is expanding. Do you know
+
+[01:17:56] John Kierein:  
+What I'm saying? Well, I think one thing that that observations have been made, where where when Hubble did his his observational approach to cosmology, when he wrote that book, and I referred to this very early on in the program at the at the very beginning, Hubble measured the distance to these these galaxies, and he measured the redshift, and he determined that there was a difference between the redshift from an object that is losing energy than than there is from the redshift from an object that's moving away from you, in that the object that's moving away from you should appear dimmer than one that's not moving away from you, because not only does each photon stretched out, but the distance between each photon gets separated, so the the the you receive fewer photons per second from one that's moving away from you, and so there is an observational way to distinguish between these two. and And he felt that the data was more consistent with the idea that the light was losing energy than it was that it was moving away from you.
+
+[01:19:04] Art Bell:  
+All right, east of the Rockies, you're on the air with John Kierein.
+
+[01:19:08] Caller 11:  
+Hi. Hi. I'd like information on how to obtain the paper at AAAS and other writings of your guest.
+
+[01:19:18] Art Bell:  
+All right,
+
+[01:19:18] Caller 11:  
+And also would he comment on the astronomer Arp and his doubts about the red shift and and Lerner's the Big Bang never happened, and also Paul Lavalle's recent Beyond the Big Bang.
+
+[01:19:35] John Kierein:  
+Sure, I'd be happy to. There's an article that a technical article that was published in an IEEE journal, IEEE Transactions on Plasma Science, Volume 18, Number 1, February 1990, called " Implications of the Compton Effect Interpretation of the Red Shift." That I wrote. It's a pretty good description of all of this stuff. I think you find that quite interesting. Commenting on Arp, Arp, I had some discussions with with Arp back in the early 70s when he was at Palomar, and he made some very. He kept making measurements that kept perturbing the heck out of the Big Bang theory people. He he discovered some some galaxies that were connected to other galaxies, and yet they had different red shifts. And he says, " Hey, these things look like they're clearly attached to each other, yet one's got a bigger red shift than the other one does, and which would mean it would have one of them would be much further away than the other one. How can they be attached and yet be separated in a distance so much?" And he kept persisting in in making these measurements. So this is real data that he's been getting, and to the point where he got everybody so mad at him that they fired him from his job and ostracized him from the community. And he wound up having to go to Germany to be able to do any work. He's working at Max Planck Institute in Munich now. Was very controversial. and Arp was one of the people who showed me some stuff that an Argentinian physicist had done on the idea that the Compton effect caused the red shift. Back in those days, too, I have reference to him in that paper I told you about.
+
+[01:21:20] Art Bell:  
+John, do your theories? Would you comment on whether you consider that life would be a very common thing to develop along similar lines or dissimilar lines with dissimilar conditions? Would life throughout be common, or would you think uncommon?
+
+[01:21:40] John Kierein:  
+Well, you know, if indeed the universe tends to be pretty much the same everywhere, you know. We don't have this drastic situation of a big bang where it was extremely hot at the very beginning, but but it you know pretty much the universe tends to be about the same everywhere. It would seem that the conditions for life ought to be pretty common.
+
+[01:21:58] Art Bell:  
+You would think so. West of the Rockies, you're on the air with John Kierein. Hi.
+
+[01:22:03] Caller 12:  
+Hi. If gravity is then created by radiation from outside external forces, could it then be possible to create some kind of a shielding to that energy and then thus create anti-gravity? Oh, very interesting.
+
+[01:22:21] John Kierein:  
+Well, you know, I when I first came up with these ideas, I did some real fun things trying to do that sort of stuff. I charged up some big plates with capacitors and practically burned down the house.
+
+[01:22:31] Caller 12:  
+Oh, you did!
+
+[01:22:31] John Kierein:  
+And tried to get some some measurements like that. There have been some things that some people have claimed to see some results. There's some people who talk about electrogravitics, where they they they try to convert static charge into increases in mass. What you do when you do a shield is based, you know, basically you're just creating the effect of having more mass there. So if you're attracted to a more massive object, you should be attracted to the shield. And I haven't found out a way yet to create a shield that is any different from just stacking up a whole bunch of mass. But it would be a real fun thing to try to do. All right. Yeah, I'm very much interested in stimulating people's thoughts along those lines. Maybe there's some breakthroughs we come up with.
+
+[01:23:20] Art Bell:  
+Maybe there are. First-time caller line, you're on the air with John Kierein. Hi.
+
+[01:23:24] Caller 13:  
+Hotel.
+
+[01:23:25] Art Bell:  
+Yes.
+
+[01:23:26] Caller 13:  
+Praise the Lord. I've listened to you for about five years and never got on.
+
+[01:23:30] Art Bell:  
+Well, now you're on.
+
+[01:23:30] Caller 13:  
+I want to ask the gentleman the question.
+
+[01:23:32] Art Bell:  
+All right.
+
+[01:23:33] Caller 13:  
+I appreciate the fact that he said that the intensity of the light from the stars diminishes as it comes toward Earth because he said it was absorbed by electrons or whatever. Instead of the galaxy expanding. Yes. You know to
+
+[01:23:46] Art Bell:  
+Yes.
+
+[01:23:47] Caller 13:  
+Okay. I've heard a theory that electrons are being spontaneously produced all through the universe through whatever wall or dimension I don't know, and I'm wondering has he ever heard of that theory and I've never heard anybody expound upon it.
+
+[01:24:00] Art Bell:  
+All right, where are you, sir? Memphis, Tennessee. Have you heard anything like that, John?
+
+[01:24:05] John Kierein:  
+Well, that's basically the the Hoyle theory that he was talking about, the so called steady state theory, where in order to keep the density of the universe constant, he just created the idea that mass would be created from out of nothing and just pop into the universe as as the universe was expanding. Now, of course, I don't believe that the universe is expanding, and so I don't need that mechanism to to occur. But that is indeed a a theory that was widely held and published for many years, and although not always accepted, certainly Fred Hoyle is a is a well respected scientist.
+
+[01:24:38] Art Bell:  
+All right, west of the Rockies, you're on the air with John Kierein. Hi.
+
+[01:24:42] Caller 14 (Mark):  
+Good evening. This is Mark in Redding.
+
+[01:24:44] Art Bell:  
+Hi, Mark.
+
+[01:24:45] Caller 14 (Mark):  
+John, I was going to ask you-you're familiar with the Casimir effect, correct?
+
+[01:24:52] John Kierein:  
+Not by that name necessarily, but explain it to me.
+
+[01:24:55] Caller 14 (Mark):  
+Well, the Casimir effect was where two heavy steel plates suspended from a point above were placed in a vacuum chamber, and as they were brought closer and closer together, the so-called background electromagnetic radiation you spoke about presses or pushed these two plates together with a great amount of force, and it was believed that that the cause of this was having to do with the difference in electromagnetic pressure on the outside of the plates and the relatively less amount that was available between the two plates.
+
+[01:25:40] Art Bell:  
+Oh, I've got you. Very interesting. So, in other words, John, your theory should be able to be proven by two large plates placed together and the some measurement made of the pressure. There should be an anomaly in the amount of pressure on that between the plates. Would that not be correct?
+
+[01:26:01] John Kierein:  
+That it is possible that that could be correct. However, you know, you have to be very careful there that you're not just measuring the gravitational attraction between the two, just like you know, in the Cavendish experiment.
+
+[01:26:12] Art Bell:  
+Very true. Listen, my friend, we're going to have to end it here, but I'm going to I'm going to have you back. It's been a blast.
+
+[01:26:18] John Kierein:  
+I enjoyed it.
+
+[01:26:19] Art Bell:  
+John, thank you very much.
+
+[01:26:21] John Kierein:  
+Great.
+
+[01:26:21] Art Bell:  
+Have a good night, John Kierein, a physicist, and that should give you a little food for thought for the rest of the morning. I would say, let your mind roll over the possibilities. A static universe, one that did not start with heat and a big bang. It sounds plausible. We'll be right back.
+
+[01:28:08] Art Bell:  
+I'm going to review a little bit of news for you in a moment. For the last two hours, we've had a physicist who believes in a static universe. Fascinating stuff, John Kierein, his name. Some of it hard for us to follow, but if you strained, your mind may have expanded a little bit over the last two hours. These items came to me today, all in a row, from the San Diego Union-Tribune. A 16-year-old accused of slaughtering, get this, five members of his family in Vista, made his first appearance in adult court yesterday, pleaded not guilty to murder and arson charges. 16-year-old ordered held without bail. He faces five counts of murder and one of arson. If convicted, his maximum prison sentence would be 143 years to life. Seems to me it ought to be the other way around. Life to 143 years, just in case he would make that length of time. Investigators said that he confessed to using a hammer and a knife to bludgeon and stab his parents, 50 years of age and 48 respectively, who were visiting from Las Vegas. His grandparents, 78 respectively and 74, and his 10-year-old sister Megan, with an axe, and set fire to their condominium where those killings took place. This also from the San Diego Tribune. Brace yourself. A glance at a woman in the next car appears to be the only explanation that detectives have for a fatal shooting in Spring Valley early yesterday. Creed Grote, a 26-year-old El Cajon salesman and father of one, died after he was wounded in the head, neck, and chest in the 1 a.m. shooting near Fairway Drive. His passenger, not shot but suffered minor injuries, when Grote lost control of the Volkswagen he was driving and the car overturned. Attack was particularly brutal because of its apparent lack of provocation. Pulled up alongside a Nissan car, occupied by a man and woman, while they were waiting for a traffic line. Next to him, shot to death for a look. I'm telling you. And then this. To top it off, this is from the USA Today. Today, police failed to save baby thrown from Alabama bridge. Frantic efforts failed to save a baby tossed off a highway bridge Tuesday in Gadsden, Alabama. Police officer Billy Vasser wept. He cried as he climbed from the Coosa River, where he had made a desperate grab for the floating child, but emerged only with a tiny shirt. Battling rain and high winds, searched without success. A caller reported seeing a woman drop a baby off the bridge. The woman has not been found. If this does not represent the quickening, then you tell me what it is. If if a 16 year old dispatching his family as Liz Borden did in the old days, allegedly, with 40 whacks and more, is not the quickening, then what is? If shooting somebody because they glance at the woman who is in your car is not the quickening, you tell me what is. If throwing babies off bridges is not the quickening, then you be sure and tell me what it is.
+
+[01:33:26] Art Bell:  
+Art, a baby thrown off a bridge, a kid slaughters his family, and someone kills because of because of a glance at a girl in a car. Where is the grand old deity while this is happening? I think God's absence while these things occur is just more proof that a deity does not exist. Signed, Mark, the atheist. Louisiana. And whenever something bad or a chain of bad thing things happen, Mark always calls up. Excuse me, faxes and says about this. You know, if there really is God, how could God let this happen? Mark, I'm beginning to read between the lines, and beginning to think you protest a little too much. What Mark makes you think that a deity micromanages his creation? Think that went over, Mark. West of the Rockies, you're on the air. Hello. Hello. Hello.
+
+[01:34:28] Caller 15:  
+I'm on the air.
+
+[01:34:28] Art Bell:  
+I hope so.
+
+[01:34:29] Caller 15:  
+With who?
+
+[01:34:30] Art Bell:  
+Who did you call?
+
+[01:34:32] Caller 15:  
+Art Bell.
+
+[01:34:33] Art Bell:  
+Bingo.
+
+[01:34:33] Caller 15:  
+Oh, I'm hearing another broadcast.
+
+[01:34:35] Art Bell:  
+Well, that's because you've got your radio on, and you know you shouldn't.
+
+[01:34:38] Caller 15:  
+Oh, you're right there.
+
+[01:34:40] Art Bell:  
+Yes, I am.
+
+[01:34:41] Caller 15:  
+I'm. I'm just calling in regards to your thing tonight about a fellow named Creed who was shot.
+
+[01:34:47] Art Bell:  
+Ah, yes.
+
+[01:34:48] Caller 15:  
+Yes, I grew up with him.
+
+[01:34:50] Art Bell:  
+You did.
+
+[01:34:51] Caller 15:  
+Yeah, I did, and I heard from my grandmother another story. The incident.
+
+[01:34:57] Art Bell:  
+Oh, what what is that?
+
+[01:34:58] Caller 15:  
+And that's that there was an exchange of words at that stoplight.
+
+[01:35:03] Art Bell:  
+Ah, well, that certainly was not part of the story in the newspaper. In fact, it said it was only a glance.
+
+[01:35:11] Caller 15:  
+Only a glance.
+
+[01:35:12] Art Bell:  
+Yes, you might want to check the San Diego Union Tribune. This is
+
+[01:35:16] Caller 15:  
+In San T, right, or El Cajon?
+
+[01:35:18] Art Bell:  
+Ah, let me see. The San Diego Union Tribune is a San Diego newspaper, and the article is entitled. It's Friday, June seventh. Entitled, " Shots Kill Driver in Spring Valley, Passenger Hurt as Car Crashes." Now, wait a minute, that's wrong. I'm sorry, I've got so many articles here. I'm trying to pick them apart. Okay, no, that's not it either. All right, well, I'm going to have to dig the article out for you. I'm sorry, I.
+
+[01:35:47] Caller 15:  
+That's just fine. I listen to your show all the time. I just want to add real quick, and I think you're great. And I listening to you for about a year and a half now, and I just delighted with everything that goes on at this time in the night in radio nowadays.
+
+[01:36:00] Art Bell:  
+Well, it's a little different, isn't it?
+
+[01:36:02] Caller 15:  
+It is very. What do you think about that new movie Independence
+
+[01:36:05] Unknown Speaker 9:  
+Day?
+
+[01:36:06] Art Bell:  
+Ah, you're talking to somebody who owns a copy of the script.
+
+[01:36:09] Caller 15:  
+Oh
+
+[01:36:10] Art Bell:  
+My!
+
+[01:36:10] Caller 15:  
+That movie, the previews itself, it scared the life out of me.
+
+[01:36:14] Art Bell:  
+Yes, well, I think that's exactly what it's intended to do. Wow. Okay. Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. Wells to the Rockies, you're on the air.
+
+[01:36:44] Caller 16:  
+Yeah, Art.
+
+[01:36:45] Art Bell:  
+Yes.
+
+[01:36:45] Caller 16:  
+Yeah,
+
+[01:36:45] Caller 16:  
+It's Russell in Los Angeles.
+
+[01:36:47] Unknown Speaker 10:  
+Hi,
+
+[01:36:47] Art Bell:  
+Russell.
+
+[01:36:48] Caller 16:  
+Hi. First, I was wondering if you got that tape on that NBC bang I talked to you about a while back.
+
+[01:36:54] Art Bell:  
+I'm sorry, I don't immediately recall what you're talking about.
+
+[01:36:57] Caller 16:  
+Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically.
+
+[01:37:03] Unknown Speaker 11:  
+Oh
+
+[01:37:04] Art Bell:  
+Yes, yes, yes, yes. That that story is apparently absolutely true.
+
+[01:37:10] Caller 16:  
+Yeah. Did you get a chance to look at the tape?
+
+[01:37:14] Art Bell:  
+Yes, I did.
+
+[01:37:15] Caller 16:  
+How'd you like it?
+
+[01:37:16] Art Bell:  
+Very hot. Extremely interesting. Yeah. Yeah.
+
+[01:37:19] Caller 16:  
+Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of
+
+[01:37:54] Unknown Speaker 12:  
+That.
+
+[01:37:54] Art Bell:  
+Well, if you look at
+
+[01:37:56] Caller 16:  
+Yeah,
+
+[01:37:57] Art Bell:  
+If you look at today's thank you violence, almost all of it is done either in the name of God, a God, a deity, the Constitution, whether it's done on the part of the government or the part of people who would protest and make loans and cash hot checks and all the rest of it. All of this is done by people who respectively wave religion and the Constitution in in our face as they make their claims. Correct. Wildcard line, you're on the air. Hello.
+
+[01:38:31] Caller 17 (Bill):  
+Hello, Art.
+
+[01:38:33] Art Bell:  
+Turn your radio off, please.
+
+[01:38:34] Caller 17 (Bill):  
+Off.
+
+[01:38:34] Art Bell:  
+Thank you.
+
+[01:38:35] Caller 17 (Bill):  
+Art, this is Bill in Redding, and I called you all two and a half, a little better years ago. Started to tell you something about an experiment that was done in 1952, and the scientist came out of Roswell. Pieces you've got, and about what Boeing was experimenting with now, with a plane that takes and takes off conventionally, and then goes into the ionosphere and refuels. This was an experiment that was done in ' 52 with three scientists, and they done a full mock-up. Now, the men are still alive, and the experiment is going on now.
+
+[01:39:27] Art Bell:  
+Where?
+
+[01:39:29] Caller 17 (Bill):  
+In Boeing, up in Seattle.
+
+[01:39:33] Art Bell:  
+What do they call it?
+
+[01:39:34] Caller 17 (Bill):  
+It's a closed project.
+
+[01:39:37] Art Bell:  
+So they just called a closed project.
+
+[01:39:39] Caller 17 (Bill):  
+I don't know what what name they've put to it.
+
+[01:39:43] Art Bell:  
+How can we prove this?
+
+[01:39:45] Caller 17 (Bill):  
+I could see if I could get a hold of the one of the original scientists that was on it.
+
+[01:39:53] Art Bell:  
+All right, look. If you can do that, you put them in touch with me. I'll put them on the air.
+
+[01:39:56] Art Bell:  
+All right.
+
+[01:39:57] Art Bell:  
+All right. Done deal. Thank you very much. First time caller line, you're on the air.
+
+[01:40:02] Caller 18 (Sam):  
+Yeah, Art. That was quick. I'm calling you from Reno. This is Sam Reno, the most boring city west of the Mississippi.
+
+[01:40:10] Art Bell:  
+Now, why do you feel that way? Well,
+
+[01:40:12] Caller 18 (Sam):  
+I just came home and I was, you know, looking around to have a bite to eat late at night. I mean, it's like we got one Denny's open. Unless you want to go to a truck stop or one of these casinos, it's pretty boring. I got to say that. But I, I got a, I got a theory. I wanted to run by you, and then I've got a proposal.
+
+[01:40:28] Art Bell:  
+Why do you want to stay in a boring place?
+
+[01:40:29] Caller 18 (Sam):  
+I'm moving. I'm thinking of moving. I'm thinking of heading up towards Seattle. Actually, I'm headed headed north.
+
+[01:40:36] Art Bell:  
+Okay.
+
+[01:40:37] Caller 18 (Sam):  
+Thirty four years in this state. I think I've had it. Got to get out. But I got a theory here.
+
+[01:40:42] Art Bell:  
+You'll be back.
+
+[01:40:43] Caller 18 (Sam):  
+How do we know, Art, that the Art Bell that we see online and we see that go on the cruises and everything is not really Art Bell, but it's just a front? And and maybe that maybe you're the couvichabra.
+
+[01:40:58] Art Bell:  
+That's chupacabras. Well,
+
+[01:41:00] Caller 18 (Sam):  
+See, I can't even pronounce
+
+[01:41:01] Art Bell:  
+It. I could easily be. You know, you might
+
+[01:41:03] Caller 18 (Sam):  
+Be sitting there chomping away right now on a lamb chop.
+
+[01:41:05] Art Bell:  
+There may be no real Art Bell. The whole thing may
+
+[01:41:09] Unknown Speaker 13:  
+Be a. No, this
+
+[01:41:10] Caller 18 (Sam):  
+Might be a front. Here's my proposal.
+
+[01:41:12] Art Bell:  
+I mean, haven't you ever noticed how I hardly ever make public appearances?
+
+[01:41:16] Caller 18 (Sam):  
+Why not? Anyway,
+
+[01:41:18] Art Bell:  
+Give strength to your theory.
+
+[01:41:20] Caller 18 (Sam):  
+Let me talk to you about a proposal. You know, we got the Fourth of July coming up. We've got so many problems in the country, and I sit and wonder about it from time to time. You know, with the black churches burning and the hate groups, and
+
+[01:41:35] Art Bell:  
+Yes,
+
+[01:41:36] Caller 18 (Sam):  
+What's going on with the freedmen, and on and on and on. And you know, we just we had Randy Weaver up here last April, taking part in the White Supremacist Convention up at Hyatt Regency at Lake Tahoe. And the news media, I find it interesting when they try to interview him. He said, " Well, these were just friends that supported me, but they didn't really get into what they were talking about."
+
+[01:41:59] Art Bell:  
+Well, as far as I know, Randy Weaver is not a white supremacist to start with. He's a white separatist, sir.
+
+[01:42:05] Caller 18 (Sam):  
+Well,
+
+[01:42:05] Art Bell:  
+Well, well, there is a big difference.
+
+[01:42:07] Caller 18 (Sam):  
+There is a big difference.
+
+[01:42:08] Art Bell:  
+Yes, sir. What
+
+[01:42:08] Unknown Speaker 14:  
+Is
+
+[01:42:09] Caller 18 (Sam):  
+The distinction?
+
+[01:42:10] Art Bell:  
+The
+
+[01:42:10] Art Bell:  
+Distinction is people who are white supremacists believe that white people are better than other people of other colors and cuts.
+
+[01:42:19] Caller 18 (Sam):  
+Yeah.
+
+[01:42:20] Art Bell:  
+White separatists simply choose to isolate themselves, but don't necessarily believe themselves to be superior. That's the difference.
+
+[01:42:30] Caller 18 (Sam):  
+Well, okay. Even given that, a lot of the people that attended that function were white supremacists. I don't, I don't make that big a distinction with it. But in any event, I'm wondering now with the Fourth of July coming up, if we couldn't have some sort of take an American to lunch or something. I mean, I really, you know, you know, we've lost this community spirit, and and how do we promote love? How do we promote community? How do we promote acceptance and respect of each other? I mean, there is, you know, you hear on your program, you know, it's a delight to know that the majority of Americans, I believe, aren't bigoted and they want to do the right thing and everything. But like I just said, I just came home, and you know, when you're traveling on the streets, you look at somebody, you don't know whether you know they're going to think you're looking at them cross-eyed.
+
+[01:43:15] Art Bell:  
+Well, from somebody or vice
+
+[01:43:17] Caller 18 (Sam):  
+Versa.
+
+[01:43:17] Art Bell:  
+Yeah, I see. For you know, the casual listener in Reno listening to you would not exactly get the feeling that you're promoting community.
+
+[01:43:26] Caller 18 (Sam):  
+Why is that?
+
+[01:43:27] Caller 18 (Sam):  
+Well,
+
+[01:43:27] Art Bell:  
+I don't know. Your first statement when you began the call was, " what a boring town.
+
+[01:43:31] Caller 18 (Sam):  
+Well, it is. I do find it boring.
+
+[01:43:33] Art Bell:  
+I, I
+
+[01:43:34] Caller 18 (Sam):  
+Understand. If you're not into casinos and the casino life, it is a little boring. There aren't the.
+
+[01:43:41] Art Bell:  
+Well, you're making my point.
+
+[01:43:42] Caller 18 (Sam):  
+Well, that doesn't mean that I don't like people.
+
+[01:43:46] Art Bell:  
+I understand, but I mean, in in terms of promotion or the dragging down of your own community, you might consider what you could do to change Reno to be of your liking. Instead, you're going to pick up sticks and leave and criticize heavily at the beginning of your call. So, I don't know. I kind of think you made my argument for me. East of the Rockies, you're on the air. Hello.
+
+[01:44:10] Unknown Speaker 15:  
+Hello,
+
+[01:44:11] Caller 19:  
+Art. That's shock of my life. I'm driving down almost wrecked.
+
+[01:44:17] Art Bell:  
+Ah, don't do that. Where are you?
+
+[01:44:19] Caller 19:  
+I'm in Kansas, about north of Liberal, Kansas, right now, coming off of a drilling rig.
+
+[01:44:26] Art Bell:  
+Aha! The new American desert. Yeah,
+
+[01:44:28] Caller 19:  
+Yeah. Well, it's always been rather dry out here. About fifteen, twenty inches average rainfall a year, anyway, in this area. Beaver, you know, down into Oklahoma, Texas, Panhandle, so.
+
+[01:44:39] Art Bell:  
+Well, in that case, it won't take very much less rain to turn it into a total desert.
+
+[01:44:45] Caller 19:  
+Ah, well, as long as the water table holds out and we can irrigate, we'll eat
+
+[01:44:50] Unknown Speaker 16:  
+A
+
+[01:44:50] Art Bell:  
+Little bit. Well, if it doesn't keep raining, the water table will not hold up.
+
+[01:44:54] Caller 19:  
+No, it won't. They draw water out of the Okalala. I think that's the right way to pronounce it. Aquifer, down into the Texas Panhandle, and it's gone up a lot. I don't know the footage rate. I used to keep up with it. I don't know what it is now.
+
+[01:45:10] Art Bell:  
+I figure I'm ahead of the game because I already live in the desert. Yeah,
+
+[01:45:15] Caller 19:  
+That's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and and nail them to the wall.
+
+[01:45:42] Art Bell:  
+Well, you know, I I was beginning to buy into that scenario myself, that Ken Hamblin was talking about.
+
+[01:45:48] Caller 19:  
+Yes, sir.
+
+[01:45:49] Art Bell:  
+But if a roughly equal number of white churches and black churches have been burned in the South, and you consider that the black population is about between ten and maybe fourteen percent per capita, there's an awful lot more black churches burning than white.
+
+[01:46:08] Caller 19:  
+Oh, I agree. I think it's regardless. It's totally totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what fifty-one, twenty-six black and twenty-five white.
+
+[01:46:27] Art Bell:  
+Yep.
+
+[01:46:28] Caller 19:  
+Congregations.
+
+[01:46:30] Art Bell:  
+Whoever's doing it, I hope
+
+[01:46:32] Caller 19:  
+They they catch the son of them, they catch them, and
+
+[01:46:34] Art Bell:  
+They mail
+
+[01:46:35] Caller 19:  
+Them to the wall, big time.
+
+[01:46:37] Art Bell:  
+Well, that's what they're trying to do. That is, in fact, what they're trying to do. And if any of you out there have any information that would lead to the capture of or the identification of people who are doing this, contact me. Contact me. I won't say any more about it than that. One could take the view that this is a general move against this is an anti-religious move. Period. You can look at this as racially motivated, because even though there are nearly equal numbers of churches, white and black, that have been burned per capita. You'd have to have about 300 white churches burned to be equal to the number of black churches that have burned. Think about that. East of the Rockies, you're on the air. Hi. Hi, Art. How are you
+
+[01:47:33] Caller 20 (Mitch):  
+Doing?
+
+[01:47:33] Art Bell:  
+Fine. Where are you?
+
+[01:47:34] Caller 20 (Mitch):  
+I'm in Texarkana, USA. This is Mitch.
+
+[01:47:37] Art Bell:  
+You bet.
+
+[01:47:38] Caller 20 (Mitch):  
+I wanted to talk, you know, how your your ideas on Jesus and all that we talk about, or you talk about quite a bit. I wanted to say I heard a song the other day. It reminded me of you. It I don't remember the name. You might know it better than I do. It's more of a late 60s, early 70s. But it goes to say, I swear there is no heaven, and I pray there is no
+
+[01:48:03] Art Bell:  
+Hell. Well, that those wouldn't be my words.
+
+[01:48:05] Caller 20 (Mitch):  
+Well, I know it wasn't your words, but it reminded me of you when, you know, the way you talk about it. Yes, sometimes maybe, and you know, you know, you have your own little way you a thing of religion. That's I just wanted to say that.
+
+[01:48:21] Art Bell:  
+Don't don't most of us have that our own concepts of what lies beyond? Don't you?
+
+[01:49:30] Art Bell:  
+Hop o the morning to you. I'm Art Bell. It's good to be here. I want to remind you again. This is very important stuff, everybody. The comprehensive scientific report on the parts that I have now looking very anomalous. Particularly, boy, this this bismuth magnesium thing is incredible, absolutely incredible. The report is up there on my web page now. I spent the better part of yesterday morning very carefully scanning the electron microscope photographs. Then I sent a whole load of stuff. The report, the photographs, the graphs of the spectrography done, to Keith Rowland, who then spent the best part of his day preparing it and getting it up in a in a in a cogent manner on my web page. So for those of you who want to know, it's up there now. The science is there, and you can see the careful approach that was taken and has been taken thus far. And you can make your own determination. And I I would like you to take a look. Let me know what you think by fax. There is also a second chupacabra photograph up there, alleged chupacabra photograph. Now, people will send me faxes and they will say, " Man, you've really been had. No, I haven't. I don't warranty these anonymous photographs to be anything at all other than what is said to me in the email that comes with them. You know, here's a photograph, I believe, of a chupacabra. What am I to think? I don't know what a real chupacabra looks like, so I can't know what a fake one looks like. These are for you to decide. These are just submitted photographs with with no warranty from Art Bell whatsoever. You make of them what you will, but I'll tell you, this second one is also very ugly. In my opinion, not as ugly in some ways as the first one. Nevertheless, very ugly. Both of them. absolutely profoundly ugly. West of the Rockies, you're on the air. Hello.
+
+[01:51:50] Caller 21 (Rob):  
+Hi.
+
+[01:51:51] Art Bell:  
+Hi.
+
+[01:51:51] Caller 21 (Rob):  
+Yeah, this is Rob in Phoenix.
+
+[01:51:53] Art Bell:  
+Yes, sir.
+
+[01:51:54] Caller 21 (Rob):  
+Yeah, I had a theory about the UFOs and stuff. Were you talking about they were spotted in Mexico City?
+
+[01:52:01] Art Bell:  
+They've been seeing UFOs over Mexico City, sir, for the last two years.
+
+[01:52:06] Caller 21 (Rob):  
+Okay, and
+
+[01:52:06] Art Bell:  
+Then on such a regular basis that people are almost bored by it.
+
+[01:52:09] Caller 21 (Rob):  
+Yeah, and they're also in what Virginia. Mm-hmm. Yeah, and then Nevada. Mm-hmm. Okay, well, anyways, the theory I got is that okay in Mexico City they have like really bad smog, right?
+
+[01:52:21] Art Bell:  
+Yes.
+
+[01:52:22] Caller 21 (Rob):  
+Okay, and in Virginia, is there a lot of coal mining there?
+
+[01:52:26] Art Bell:  
+West Virginia, yes. Okay,
+
+[01:52:28] Caller 21 (Rob):  
+And then in Nevada, they do a lot of testing.
+
+[01:52:30] Art Bell:  
+Yes.
+
+[01:52:31] Caller 21 (Rob):  
+So maybe the UFOs are there, like you know, watching like the damage being done to like the planet, possibly. This is like you know a theory.
+
+[01:52:42] Art Bell:  
+It's as good a theory as any. I mean, maybe they're going to liquefy Nevada, West Virginia,
+
+[01:52:48] Caller 21 (Rob):  
+And turn the farms into a desert.
+
+[01:52:49] Art Bell:  
+You'll be sorry. My show will be over. Well, they can't turn us into a desert.
+
+[01:52:54] Caller 21 (Rob):  
+Well, yeah. Well, we're made of salt, so yeah.
+
+[01:52:56] Art Bell:  
+We're already a desert.
+
+[01:52:58] Caller 21 (Rob):  
+Yeah, we're almost water, so it's just dust, dust.
+
+[01:53:01] Art Bell:  
+All right, sir. Thank you. However, if something turns, and ABC again ran a major story on this yesterday, ABC Evening News, that our farmland in the Southern Plains states may well be, according to scientists, right now turning into a new American desert. I know, I know, it seems impossible, doesn't it? It comes out of nowhere. I mean, you knew there was a drought. We all knew there was a drought. But a new American desert where our farmland used to be-I want to sit down and think a little bit about what that would mean. East of the Rockies, you're on the air. Hi. Yes.
+
+[01:53:47] Caller 22 (Rusty):  
+This is Rusty, Houston.
+
+[01:53:48] Art Bell:  
+Hi.
+
+[01:53:49] Caller 22 (Rusty):  
+I wanted to tell you that I appreciated your guest earlier. He was very interesting. I found him very believable.
+
+[01:53:55] Art Bell:  
+I know. I've had nothing but complimentary faxes on that guest appearance, so he'll be back. I was thinking it really might be fun to have him on with Hoagland.
+
+[01:54:04] Caller 22 (Rusty):  
+Yeah, that would be interesting to hear them be able to discuss both of their concepts and theories side by side like that.
+
+[01:54:10] Art Bell:  
+Did you get the same feeling I did that they probably, or at least seem to fit together rather well?
+
+[01:54:17] Caller 22 (Rusty):  
+Yeah, I think they would dovetail rather nicely because they both seem to conceptualize a lot of of ideas, or they're they're common in in a lot of ways. In fact, I think they would support each other.
+
+[01:54:30] Art Bell:  
+Yes.
+
+[01:54:31] Caller 22 (Rusty):  
+Based on some of their beliefs and some of their their conceptualizations of how the universe is and how things interact in the universe. And
+
+[01:54:37] Art Bell:  
+I think they might well add to and enhance each other's theories. Yeah,
+
+[01:54:41] Caller 22 (Rusty):  
+Very much so. Very much so. I wanted to comment that you received a fax from somebody that was decrying your guest, and his comment was that he he was possibly a creationist and a couple of other things, and that he
+
+[01:54:57] Unknown Speaker 17:  
+Fundamentalist
+
+[01:54:58] Caller 22 (Rusty):  
+Christian. There might be an engine that runs on water.
+
+[01:55:00] Art Bell:  
+Yeah,
+
+[01:55:00] Caller 22 (Rusty):  
+I know. And I saw something this last week on Beyond Two Thousand on the Discovery Channel, and they were showing an an engine that they're testing in a vehicle in Europe that's a that uses a combination of or combines two elements, hydrogen and oxygen.
+
+[01:55:17] Art Bell:  
+Right.
+
+[01:55:18] Caller 22 (Rusty):  
+And it runs on this, and basically its byproduct is water.
+
+[01:55:22] Art Bell:  
+Yes.
+
+[01:55:22] Caller 22 (Rusty):  
+So you could, in essence, say that it runs on water.
+
+[01:55:24] Art Bell:  
+Yes.
+
+[01:55:25] Caller 22 (Rusty):  
+I just thought it was interesting that that guy was so far out there that he hadn't even heard of this. I mean, I just watched this on TV and caught it
+
+[01:55:31] Art Bell:  
+By chance. Yeah, I know. I know exactly what you're talking about, and of course, that separates the hydrogen and runs on that. Yes, I know about that, and I thought that it was appropriate to ask the question, make the allegation, and his answer was, I think, complete and should have satisfied the factsor, and probably has the factsor scratching his head. Well, if he's not a creationist, then where is he coming from? I hope he listened to the rest of the program and tried to absorb some of what was being said. I did not detect a an agenda. All I heard was pure science. How about you, West of the Rockies? You're on the air.
+
+[01:56:23] Caller 23:  
+Yeah, Tom Bellinger, Marston.
+
+[01:56:24] Art Bell:  
+Yes, sir.
+
+[01:56:25] Caller 23:  
+Yeah, I just want to know about basically your opinion on what you'd do if you know you caught a chupacabra near your front door or something.
+
+[01:56:34] Art Bell:  
+If I caught one?
+
+[01:56:35] Caller 23:  
+Yeah, you know, one came to your front door and you just
+
+[01:56:39] Art Bell:  
+What would you do? Would it knock or chew through?
+
+[01:56:42] Caller 23:  
+I don't know. What if it chewed
+
+[01:56:46] Art Bell:  
+Through? If it chewed through my door?
+
+[01:56:48] Caller 23:  
+Right.
+
+[01:56:50] Art Bell:  
+Well, then I would call on my alter ego and
+
+[01:56:53] Art Bell:  
+Lead it head on.
+
+[01:56:56] Caller 23:  
+Okay. How
+
+[01:56:58] Caller 23:  
+Do you go to
+
+[01:56:59] Art Bell:  
+Like?
+
+[01:57:01] Art Bell:  
+How would how
+
+[01:57:01] Art Bell:  
+Would how would how would
+
+[01:57:01] Art Bell:  
+You sir? How would you like to meet
+
+[01:57:02] Art Bell:  
+Up with somebody who
+
+[01:57:03] Art Bell:  
+Sounds like me?
+
+[01:57:08] Caller 23:  
+You'll let it live, right?
+
+[01:57:09] Art Bell:  
+Here's your answer. Thank you for the call. East of the Rockies, you're on the air. Hello.
+
+[01:57:16] Caller 24 (Katie):  
+Hi. Yeah. This is Katie from Chicago, Illinois.
+
+[01:57:19] Art Bell:  
+Hello, Katie in Chicago. How you doing?
+
+[01:57:21] Caller 24 (Katie):  
+Oh, just fine. Just about the crops and everything drying up.
+
+[01:57:25] Art Bell:  
+Yes. Did you see the ABC report yesterday?
+
+[01:57:28] Caller 24 (Katie):  
+No, I didn't. But it doesn't surprise me. I think things got tied. It got something to be tied into the greed of this country.
+
+[01:57:39] Art Bell:  
+The greed.
+
+[01:57:40] Caller 24 (Katie):  
+Yeah. Greed.
+
+[01:57:44] Art Bell:  
+Well, you mean nature reacting to greed?
+
+[01:57:48] Caller 24 (Katie):  
+Well, it's in prophecy. It said that because of this country, it said they were the breadbasket of the world. But because they were greedy, he would make them the beggars of the world.
+
+[01:57:59] Art Bell:  
+Well, can you imagine if our farmland turns to desert?
+
+[01:58:04] Caller 24 (Katie):  
+Yes.
+
+[01:58:04] Art Bell:  
+Can you imagine what will happen to this country?
+
+[01:58:06] Caller 24 (Katie):  
+Yes.
+
+[01:58:07] Art Bell:  
+We feed right now a great deal of the world because we're able to produce so much food.
+
+[01:58:14] Caller 24 (Katie):  
+That's what I said. It said that we are the breadbasket of the world.
+
+[01:58:18] Art Bell:  
+We are, and if this breadbasket dries up or turns to desert,
+
+[01:58:23] Caller 24 (Katie):  
+We will be beggars. The world will have to feed us.
+
+[01:58:28] Art Bell:  
+I advise you listen Friday night, Saturday morning, when I have Major Dames on.
+
+[01:58:34] Caller 24 (Katie):  
+I I heard it.
+
+[01:58:35] Art Bell:  
+Well, no, you heard it when he was on last time.
+
+[01:58:38] Caller 24 (Katie):  
+Yeah.
+
+[01:58:39] Art Bell:  
+He's coming on. This will be again. Okay. This will be new. So I advise you to listen to that. What station do you listen to in Chicago?
+
+[01:58:47] Caller 24 (Katie):  
+I really don't know. I just got numbers on there. It's between, oh God, ninety nine and something. I don't know. Eighty two.
+
+[01:58:55] Art Bell:  
+All right. Well, you've got it somewhere anyway. All right. Thank you very much for the the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
+
+[01:59:27] Caller 25:  
+All right, it's Andy in L.A.
+
+[01:59:28] Art Bell:  
+Hello, Andy.
+
+[01:59:29] Caller 25:  
+How you doing tonight?
+
+[01:59:30] Art Bell:  
+All right.
+
+[01:59:31] Caller 25:  
+Have you read the book The Dancing Wu Li Masters?
+
+[01:59:35] Art Bell:  
+No.
+
+[01:59:36] Caller 25:  
+It is a lot of what your guest and I was talking about, and it puts the new physics into very plain terms, even non-technical people like me can understand. It's great. I'm going to send it to you.
+
+[01:59:47] Art Bell:  
+How did you like what you heard tonight?
+
+[01:59:50] Caller 25:  
+You know, I heard the tail end of it. I heard about the last half hour of it, and I found it fascinating because it's just about the same stuff that I'm reading about right now with gravitons and
+
+[01:59:59] Unknown Speaker 18:  
+Electrons
+
+[02:00:00] Caller 25:  
+And what have you.
+
+[02:00:00] Unknown Speaker 19:  
+I
+
+[02:00:01] Caller 25:  
+Do have a technical question for you.
+
+[02:00:03] Art Bell:  
+All right,
+
+[02:00:03] Caller 25:  
+I know that you're a technical guy. Question is: Is there any way to take a magnet and effectively neutralize one of the poles of the magnet? In other words, I know that you have to have one pole in order to have the other, and that's what magnetism is. But can you coat the back of a magnet, for example, leaving only one of the poles exposed?
+
+[02:00:26] Unknown Speaker 20:  
+You
+
+[02:00:26] Art Bell:  
+Know what I'm saying? Yes, I do. I am not a physicist, and I suppose that you could shield one pole of the magnet.
+
+[02:00:38] Caller 25:  
+Right.
+
+[02:00:40] Art Bell:  
+Yes, I suppose that could be achieved.
+
+[02:00:42] Caller 25:  
+Would you happen to know, with your technical background, what sort of substances would, in fact, shield shield electromagnetic energy.
+
+[02:00:53] Art Bell:  
+Well, it's not electromagnetic; it's just magnetic that you're talking about. Okay. Correct.
+
+[02:01:00] Caller 25:  
+Fair. Yeah.
+
+[02:01:04] Art Bell:  
+No, and I'm going to leave that to my audience, someone in the audience, to answer.
+
+[02:01:08] Caller 25:  
+I will keep listening. One other thing I wanted to mention is I'm the guy who sent you a little thing we like to call the Chupacabra song.
+
+[02:01:15] Art Bell:  
+Oh, you sent that.
+
+[02:01:16] Unknown Speaker 21:  
+I
+
+[02:01:16] Caller 25:  
+Did. Yes.
+
+[02:01:17] Art Bell:  
+Huh.
+
+[02:01:18] Caller 25:  
+And I wanted to tell you that I would be most honored if you would at all like to, if you want to put it on your web page, it would make me happy and hopefully make other people happy because you know I know it's difficult for you to play songs on on the radio.
+
+[02:01:30] Art Bell:  
+Yeah, well, it's hard for me to play whole songs. You know, whole songs. Yeah, that's right. I rarely do it, and I will consider putting it on the web page.
+
+[02:01:38] Unknown Speaker 22:  
+Great.
+
+[02:01:39] Art Bell:  
+All right, thank you, Andy. Take care. Yeah, the Chupacabra song. I've got it somewhere. I don't know where. Somewhere. Then I've got the song about the Greys too. I really like that one, the Dana Ray Band. It's a riot. West of the Rockies, you're on the air. Hello. Going once. Going twice, gone. Wild card line, you're on the air.
+
+[02:02:07] Caller 26:  
+KCMZ, Southern California.
+
+[02:02:09] Art Bell:  
+Top of the morning.
+
+[02:02:10] Caller 26:  
+Did you miss me?
+
+[02:02:12] Art Bell:  
+I did.
+
+[02:02:13] Caller 26:  
+You know what? Happy birthday.
+
+[02:02:15] Art Bell:  
+Thank you. It's coming up Monday.
+
+[02:02:17] Caller 26:  
+I know, and I was the first person to tell you that.
+
+[02:02:21] Art Bell:  
+Well, maybe not the first, but. We're all the first
+
+[02:02:23] Caller 26:  
+Person on the radio.
+
+[02:02:24] Art Bell:  
+Some of the first, yes.
+
+[02:02:26] Caller 26:  
+Oh, good. You know what? The reason you're craving a crystal ball is because you're a magician.
+
+[02:02:32] Art Bell:  
+The reason what now?
+
+[02:02:33] Caller 26:  
+The reason you wanted a crystal ball is because you were a magician.
+
+[02:02:36] Art Bell:  
+Oh, I don't know about that, but I do have a crystal ball.
+
+[02:02:38] Caller 26:  
+I
+
+[02:02:39] Unknown Speaker 23:  
+Know, and the
+
+[02:02:39] Art Bell:  
+Reason you have me. A real, a real crystal ball.
+
+[02:02:42] Caller 26:  
+I know. I'm jealous. I'm insanely jealous. You said it cost about four hundred dollars.
+
+[02:02:46] Art Bell:  
+And I can't even. Yeah, it was really funny. Bob bought it for me. Bob Crane,
+
+[02:02:52] Caller 26:  
+And
+
+[02:02:52] Art Bell:  
+He thought he got his currency all wrong.
+
+[02:02:55] Caller 26:  
+Mm-hmm.
+
+[02:02:56] Art Bell:  
+And he thought that it was about forty bucks.
+
+[02:02:59] Caller 26:  
+No.
+
+[02:03:00] Art Bell:  
+But what happened is you may have heard the story. The you know after he said he'd buy it, the whole family came out and they were celebrating. I do. They're having this big celebration, and Bob couldn't figure out why. And somewhere along the line, it hit him that they were celebrating his purchase.
+
+[02:03:17] Unknown Speaker 24:  
+They're
+
+[02:03:19] Caller 26:  
+Having a feast.
+
+[02:03:19] Art Bell:  
+So he couldn't. Yeah, that's right. So he couldn't very well go back on it.
+
+[02:03:23] Caller 26:  
+So, do you think that the desert can become farmland then?
+
+[02:03:29] Art Bell:  
+Well, why not?
+
+[02:03:30] Caller 26:  
+I mean, if the reverse, if the other can happen, and
+
+[02:03:33] Art Bell:  
+It would begin raining a lot, and our sand would be replaced by fertile soil,
+
+[02:03:40] Caller 26:  
+Right? And all of a sudden, you'd be able to grow wheat in your back yard. So, what are we worried about?
+
+[02:03:46] Art Bell:  
+Property values would go up.
+
+[02:03:47] Caller 26:  
+Uh huh. You could have a pool.
+
+[02:03:50] Art Bell:  
+Anyway, the way I figure it, I've got it made because if things are going to turn to desert, I'm already there. It's
+
+[02:03:56] Caller 26:  
+Not going to make any difference.
+
+[02:03:57] Art Bell:  
+That's that's the way I look at it.
+
+[02:03:59] Caller 26:  
+Oh, that's good. I like that.
+
+[02:04:01] Art Bell:  
+All right, thank you, my dear. That is our that's young lady we call Ten. Do you know why we call her Ten? For your reference, because one time I did what no other talk show host had done. I did a survey of my audience, asking how many of the Ten Commandments have you broken. And she called up and said, all ten, all ten. That pixieish sounding little voice. has violated all ten commandments, so I call her a ten. Now you know why.
+
+[02:05:35] Art Bell:  
+West of the Rockies, you're on the air. Hello.
+
+[02:05:39] Caller 27:  
+Yes, I'm calling about Major Deans and his predictions and everything.
+
+[02:05:43] Art Bell:  
+Yes.
+
+[02:05:44] Caller 27:  
+Yes. After I'd heard him a couple of weeks ago, I pulled out an old book of mine. It reminded me a lot of what he said. You might be interested in it. It's called Phoenix Rising by Mary Summerain.
+
+[02:05:56] Art Bell:  
+Sounds like I'd like it.
+
+[02:05:57] Caller 27:  
+Yeah, she was on that ancient prophecy. It's the very first one.
+
+[02:06:00] Art Bell:  
+Oh yes.
+
+[02:06:01] Caller 27:  
+I looked up about the hot winds that blow across the land and will turn the earth into dust bowls, and that it sounds like Parump will become a sinkhole because it will even dry up the artesian water and the aquifers.
+
+[02:06:19] Art Bell:  
+Well, yeah, but it's in the Midwest, not here. I mean, the climate change they're talking about is affecting a very specific area-the central part of the country-as it did in the 1930s. So that doesn't mean that our aquifer here is going to dry up, and we're already desert. We know how to deal with desert.
+
+[02:06:37] Caller 27:  
+Yeah, but doesn't Parump mean big water? And
+
+[02:06:39] Unknown Speaker 25:  
+Pahrump
+
+[02:06:40] Art Bell:  
+Means big water. Yes, but again, we are geographically located in an area that is not being affected by this climate change, they're talking about the southern plains states.
+
+[02:06:52] Caller 27:  
+Right, I understand that, but it sounds like quit
+
+[02:06:55] Art Bell:  
+Trying to scare me.
+
+[02:06:56] Caller 27:  
+Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summerine on Dreamland. She she talks about all this kind of stuff.
+
+[02:07:05] Art Bell:  
+Do you know how to get hold of her?
+
+[02:07:06] Caller 27:  
+Ah, yes, through Hampton Roads Publishing Company.
+
+[02:07:10] Caller 27:  
+And they have several books she'd be interested in, including Paul Hill's book about UFOs. Ah,
+
+[02:07:16] Art Bell:  
+Well, Paul Hill.
+
+[02:07:18] Caller 27:  
+Uh huh.
+
+[02:07:19] Art Bell:  
+Paul Hill. Paul Hill.
+
+[02:07:20] Caller 27:  
+Linda Moulton Howe mentioned him a couple of weeks ago on your Dreamland
+
+[02:07:23] Art Bell:  
+Show. That's where I heard it. Yes.
+
+[02:07:25] Caller 27:  
+And it's a scientific analysis of UFOs.
+
+[02:07:27] Art Bell:  
+Mm-hmm.
+
+[02:07:28] Caller 27:  
+It's a very interesting book.
+
+[02:07:29] Art Bell:  
+All right. thank you very much.
+
+[02:07:31] Caller 27:  
+Sure.
+
+[02:07:32] Art Bell:  
+Take care. I'll look into it. As I'm looking into so much, and by the way, when you try to go up to my web page, again, I'm going to give you the address. I tried it a little while ago, and it was so busy, it said network traffic wouldn't let me in. So if you can't get through tonight, try it tomorrow. Try it tomorrow night. Try it until you get in. It's really worth seeing. It's `www.artbell.com`. That's `www.artbell`. A R T B E L L dot com. East of the Rockies, you're on the air.
+
+[02:08:08] Caller 28 (Charles):  
+Hi, this is Charles in Madison.
+
+[02:08:10] Art Bell:  
+Hi, Charles.
+
+[02:08:11] Caller 28 (Charles):  
+I'm listening to you on real audio, and I'm chatting on Merc, and I was wondering if any of the scientists who are working on the Roswell parts had any opinions on what they thought of it, because I'm sure they've tested a lot of different things and what they thought.
+
+[02:08:26] Art Bell:  
+Well, we're going to get that on the air. What they think is, it is quite anomalous, the bismuth magnesium layered parts, and they think that the conjecture is that it may be some sort of superconductor or some sort of energy gathering device, so that literally the the skin of the craft gathered energy, maybe the kind of energy we were talking about earlier tonight as it traveled. That is the conjecture. If you want to see the pure science, it's on my web page. Have you looked there yet?
+
+[02:09:02] Caller 28 (Charles):  
+I haven't been there yet tonight. I've been on
+
+[02:09:03] Art Bell:  
+IRC. Well, chat less and look more. I
+
+[02:09:09] Caller 28 (Charles):  
+Was doing both, but they've had a good discussion
+
+[02:09:11] Art Bell:  
+Tonight. I see. All right. Well, do go take a look at that. The the real science is up there, and so those who have criticized the real science has not been done on this can can go take a flying leap because it's up there. We said we would produce it, and we have. Go take a look. www. artbell. com. I am Art Bell, and we will be back.
+
+[02:11:21] Art Bell:  
+Good morning, everybody. It's good to be with you. It's in fact great to be with you. A couple of faxes I want to call to your attention. One, art Arizona is not at fault regarding the time change. It's the rest of the nation that's screwed up as far as the hours go. The rest of the nation, if they were smart, they'd say the heck with it and do the same thing as Arizona. Now, who really wants to mess with changing the hours twice a year? Doug in the Arizona desert. Doug, you've got a good point. I frankly am sick. I've got clocks in in my whole house. Every twice a year, I've got to spend about half the night redoing computers, fax machines, VCRs, clocks, you name it. I go through and I I've probably got to 40 or 50 clocks of one sort or another, and they're all critical and all have to be changed. So you've got a very good point, Doug. It's just that most of the nation is doing one thing, and Arizona is doing something else. Arizona may be smarter, but the difference between us, I we really ought to iron this out. I really do think now that would be worth doing. Who would we talk to about this? Ironing out this hours thing really is a pain in the neck. Art, in response to your comments about my previous facts, if God did create everything, then He surely has the responsibility to make sure that nothing bad happens, and not to simply create and run. He should micromanage if He exists. Too many times people make excuses for a God not intervening in a crisis. Mark, the atheist, Louisiana. Mark, why must it be your way? Why? Why? How are you able to judge and know the way God should be? Where did you get that insight and power, Mark? If God decided to create and then not micromanage, but allow something called free will. are you, Mark? To suggest that he's got it all screwed up. Just wondering. East of the Rockies, you're on the air.
+
+[02:13:40] Caller 29:  
+Good morning, Mister Bell. This is a socialist from Kansas.
+
+[02:13:43] Art Bell:  
+Well, there's a boy. I thought you died.
+
+[02:13:46] Caller 29:  
+Well, I've been out here in Chupa Stupid Land.
+
+[02:13:50] Art Bell:  
+You say you're in a stupor,
+
+[02:13:53] Caller 29:  
+In Chupa Stupid, a stupid.
+
+[02:13:57] Art Bell:  
+My Chupa Stupid. It's not my Chupa.
+
+[02:14:00] Caller 29:  
+I don't know, Mister Bell. There's a lot of things you could talk about. You know, they they discovered another planet the other day around a star. Right. And this one's only eight light years away.
+
+[02:14:12] Art Bell:  
+That's right.
+
+[02:14:13] Caller 29:  
+You know. Well, you did have someone on here earlier today, this evening, this morning, and I didn't pay a lot of attention to him. I should, but so many of your people are out left field. You know, it's, you know, I'm not saying they're all wrong. You know, but I haven't got time to, you know, to waste on the off the wall theories.
+
+[02:14:37] Art Bell:  
+Whatever the case may be, I'm glad you are not dead.
+
+[02:14:39] Caller 29:  
+Hey, I want to congratulate you on that show. Believe it or not, that you did. What is that? Believe it or, where you voted? People had a story that was true or
+
+[02:14:51] Art Bell:  
+Truth or trash.
+
+[02:14:52] Caller 29:  
+Truth or trash? I tell you, I laughed myself silly that night.
+
+[02:14:56] Art Bell:  
+I'm glad you enjoyed.
+
+[02:14:57] Caller 29:  
+That's a good. You ought to open up those other lines, though.
+
+[02:15:01] Art Bell:  
+What other lines?
+
+[02:15:02] Caller 29:  
+Well, your eight hundred lines for that. You only had one line open for it.
+
+[02:15:07] Art Bell:  
+Well, for for storytellers, yeah, and the rest of the lines were panel judges.
+
+[02:15:14] Caller 29:  
+Well, I had a humdinger of a story, huh? But I'll wait until. Well, I can't call in on those other lines, though.
+
+[02:15:21] Art Bell:  
+Why not?
+
+[02:15:23] Caller 29:  
+Well, I don't. My my boss here, man, I work for. You know, he doesn't want me making long distance phone calls.
+
+[02:15:29] Art Bell:  
+Oh, you mean you call me on company time?
+
+[02:15:32] Caller 29:  
+On your company time too, eight hundred number. Which which brings
+
+[02:15:35] Art Bell:  
+Up we're paying for the call, but you call though on your company time.
+
+[02:15:42] Caller 29:  
+Right.
+
+[02:15:43] Art Bell:  
+I see.
+
+[02:15:44] Caller 29:  
+Right. Well, what?
+
+[02:15:47] Art Bell:  
+You must have a very liberal boss.
+
+[02:15:49] Caller 29:  
+I do. You know.
+
+[02:15:51] Art Bell:  
+He's
+
+[02:15:51] Caller 29:  
+A he's a great guy.
+
+[02:15:52] Art Bell:  
+Yeah. You
+
+[02:15:53] Caller 29:  
+Know, wealthy. I you know I like. You know, he's a Christian. You know. You know, some people wealthy people can be.
+
+[02:16:01] Art Bell:  
+Christian.
+
+[02:16:02] Caller 29:  
+Christians, you know.
+
+[02:16:03] Art Bell:  
+How generous of you.
+
+[02:16:04] Caller 29:  
+Yeah. You accused me once before of hating rich people, and actually, I have never met a rich people or a rich person I didn't like.
+
+[02:16:13] Art Bell:  
+Dad
+
+[02:16:15] Caller 29:  
+Said truth, and like lawyers, you know, I, you know, out of all the lawyers I've met, I've yet to meet one that I didn't like.
+
+[02:16:22] Art Bell:  
+That's
+
+[02:16:23] Caller 29:  
+Really something. Well,
+
+[02:16:24] Art Bell:  
+You know, you you can't be accused of not providing comic relief.
+
+[02:16:29] Caller 29:  
+Yes, sir. Well, it's been nice talking to you. I can't think of anything to attack you on tonight. You, you're just laid back. You know, you're hiding behind this chupa thing. You aren't talking politics. I wonder if that's because you're so depressed because you're losing this battle.
+
+[02:16:46] Art Bell:  
+What battle?
+
+[02:16:48] Caller 29:  
+I told you when when you was all hyped up on that ' 94 election. Gosh darn, you should.
+
+[02:16:53] Art Bell:  
+I was. That was a very interesting election. This one's boring.
+
+[02:16:57] Caller 29:  
+You were all hyped up on this, and I called you that night. You didn't even want to talk to me. And I told you then that this was the best thing that could happen to the Democrats. For one thing, all these bullweevils, these Southern Democrats, jump ship. So we we kind of purged the party, if you will, purged
+
+[02:17:14] Art Bell:  
+The party,
+
+[02:17:16] Caller 29:  
+Now you know my theory was these people will expose themselves.
+
+[02:17:21] Art Bell:  
+With regards to a purge, you've got a lot in common with other people who have countries that have purged.
+
+[02:17:29] Caller 29:  
+Answer: You're going to relate me to Stalin. I'm not a communist, and even though my in-laws probably think
+
+[02:17:34] Art Bell:  
+I say it. Say it again.
+
+[02:17:35] Caller 29:  
+I am not a communist.
+
+[02:17:37] Art Bell:  
+All right, thank you. We'll see how that settles in on the audience. Yeah, that's true. I was very excited in ' 94, even ' 92, but I'm not excited about this election. I'm just not. Not excited by Bob Dole. I'm not excited by Bill Clinton. I don't even see what the campaign is really going to be about. Maybe it will get exciting, but that moment has not yet arrived. I am, more or less, crushingly at the moment bored by politics. How many of you feel the same way? How many of you? I'm just bored. I don't see any, a decisively cutting, issues or difference between the candidates. With regard to things that do matter like Medicare, they're both out to lunch and lying their butts off to us. You know, it's going down in the out years anyway. no matter what they do, not tackling the really difficult issues of the economy and the debt and what it's going to do. They're not even talking about that. There is a mutually agreed pact, I believe, not to talk about the really important issues, and so I'm bored. It's absolutely boring. First time caller line, you're on the air. Hi. Going once.
+
+[02:19:08] Caller 30 (Ron):  
+Hello.
+
+[02:19:09] Art Bell:  
+Yes, hello.
+
+[02:19:11] Caller 30 (Ron):  
+Yes, I was calling. You know about my name is Ron. I'm calling from Stockton.
+
+[02:19:16] Art Bell:  
+Okay.
+
+[02:19:17] Caller 30 (Ron):  
+And about I'm calling about those metal pieces that you had. I mean. That
+
+[02:19:23] Art Bell:  
+I
+
+[02:19:25] Caller 30 (Ron):  
+Have.
+
+[02:19:26] Caller 30 (Ron):  
+Yes.
+
+[02:19:26] Art Bell:  
+Yes.
+
+[02:19:27] Caller 30 (Ron):  
+You know about six or seven years ago, I don't know if you're aware that the space shuttle they they were going to do a test or something experiment with these metals of making them up there because they couldn't do it here.
+
+[02:19:44] Art Bell:  
+Yes,
+
+[02:19:44] Caller 30 (Ron):  
+I don't know if that would help you out because you know, do you remember that? I
+
+[02:19:49] Art Bell:  
+Remember such experiments and experiments with the manufacture of crystals and other things. Yes.
+
+[02:19:55] Caller 30 (Ron):  
+Yeah, they said that they were going to pour these two ingredients together, and it was going to be as like hard as steel, but like aluminum. And I was wondering if that would help you out. Any you know, far back
+
+[02:20:12] Art Bell:  
+Doesn't help me out. I don't. I don't know whether this material is that or what this is. We have a full scientific report on the materials, and I would suggest you take a look.
+
+[02:20:22] Caller 30 (Ron):  
+Yeah.
+
+[02:20:23] Art Bell:  
+Okay. Yeah,
+
+[02:20:23] Caller 30 (Ron):  
+I just thought I'd call you and let you know, just because I heard you saying that you know maybe some help or someone you know from somebody.
+
+[02:20:30] Art Bell:  
+All right, sir. Thank you. Well, what we want is interpretation. We have results. What we need now is interpretation. With all of the people that we have talked to, for example, we have not found anybody that can account for the purity of the spike, with regard to the aluminum parts, the hardness of the aluminum parts, the mixture of the bismuth magnesium. Nobody. knows of anything like that that has been concocted, and so we need some help with the interpretation of the results. In other words, what have we got on our hands? What would be the use of this? There are some very intriguing possibilities with regard to bismuth. Very, very intriguing. So it's all up there on the web page, which is `www.artbell.com`. Write it down if you can't get through now. Keep a tryin'. `www.artbell.com`. The pure science, the real work is up there to be examined. East of the Rockies, you're on the air.
+
+[02:21:42] Caller 31 (Eric):  
+Hey, Art, Eric in Nashville.
+
+[02:21:44] Art Bell:  
+Hello, Eric.
+
+[02:21:45] Caller 31 (Eric):  
+Also, bored of politics.
+
+[02:21:47] Art Bell:  
+You too, huh?
+
+[02:21:48] Caller 31 (Eric):  
+Golly, so sick of it.
+
+[02:21:50] Art Bell:  
+I just can't get engaged. There's nothing to grab onto.
+
+[02:21:54] Caller 31 (Eric):  
+But you know, I was I was pretty hyped up about the ' 92 election, and I was in college at the time. And you know, I wrote an article in the paper and all that. And my cousins and all my family out in Virginia, they're all that side of the family is like real liberal, and then my side, my mother and my father and everybody, we're all real conservative. So every time we go out there and into Virginia, it's like a big joke that oh, don't talk politics, we'll get into a big argument. Now, out there, last time we went out there in ' 92, we did get into a big argument about it. But last time we went out there last year, everybody was just like, " Ah, we're bored of it.
+
+[02:22:32] Art Bell:  
+Yeah,
+
+[02:22:32] Caller 31 (Eric):  
+Sick of hearing, sick of talking about it. We're not going to change each other's minds. And so, why bother? We believe what we believe. And
+
+[02:22:40] Art Bell:  
+There's other things in life.
+
+[02:22:42] Caller 31 (Eric):  
+Yeah, there's a lot more stuff who can get along with. And we had a lot better time when we went out there and didn't talk politics. I
+
+[02:22:48] Art Bell:  
+Mean, well, I might, I might get engaged, but so far, I, I don't see Bob Dole winning. I don't see Bob Dole articulating any difference between himself and Bill Clinton. I see Bill Clinton pretty much taking whatever Bob Dole does have. I don't see them arguing the real issues. I just, I'm not engaged.
+
+[02:23:10] Caller 31 (Eric):  
+Well, you know, if Bob Dole, the the biggest weapon he could have would be to bring up anything that all the Clinton, you know, all the problems with Whitewater and all that,
+
+[02:23:18] Art Bell:  
+And he's already said he's not going to do that.
+
+[02:23:20] Caller 31 (Eric):  
+Yeah, and and he can't do that because people view that as mudslinging, even if it's true, they view it as mudslinging and think of it negatively, even if it is true.
+
+[02:23:28] Art Bell:  
+And
+
+[02:23:29] Caller 31 (Eric):  
+So it's kind of a catch twenty two. He really doesn't have anything to fight
+
+[02:23:32] Art Bell:  
+Yep
+
+[02:23:32] Caller 31 (Eric):  
+With. You're right. Yep. So I agree with you on that. And also this guy that called up earlier about the he was all his big bang paradigm was all all threatened by your your guest earlier.
+
+[02:23:46] Art Bell:  
+Yes,
+
+[02:23:46] Caller 31 (Eric):  
+I think it's hilarious that these guys they can say that about Christianity or something else, but when it comes to their paradigm being confused or challenged in any way, they're as religious, if not more than any Christian or any, you know. It's absolutely true.
+
+[02:24:03] Art Bell:  
+No, it's true.
+
+[02:24:06] Unknown Speaker 26:  
+So
+
+[02:24:06] Art Bell:  
+Absolutely correct.
+
+[02:24:07] Caller 31 (Eric):  
+Well, nice talking to you, Art.
+
+[02:24:09] Art Bell:  
+Thank you. Take care. That's right. Challenge the other guy's paradigm. The guy behind the tree over there, no problem. Challenge mine? Hey, I've got guns.
+
+[02:24:23] Art Bell:  
+It is true. All toes may be stepped on, except for those which lay beneath these knees. West of the Rockies, you're on the air. Hello.
+
+[02:24:32] Caller 32:  
+Oh, great, Hype Meister Gerhardt, conservative in California. I'm not bored with politics, Art.
+
+[02:24:39] Art Bell:  
+Of course you aren't, Hype Meister.
+
+[02:24:41] Caller 32:  
+I'm bored with I'm bored with chupacabra hypes, you know. Right,
+
+[02:24:48] Art Bell:  
+Gengelmeister, correct.
+
+[02:24:49] Caller 32:  
+There's, there's, there's, there's, you know, bigger, bigger fish to fry. Like, like one is named Clinton, you know. U.S. out of Bosnia, U.S. out of Haiti.
+
+[02:25:00] Unknown Speaker 27:  
+Wait
+
+[02:25:00] Art Bell:  
+A minute! Wait a minute! Wait a minute! Bob Dole the other day said that, as a matter of fact, as far as he's concerned, the the presence in Bosnia, the U.S. presence in Bosnia, should be extended.
+
+[02:25:12] Caller 32:  
+Isn't that a shame?
+
+[02:25:14] Art Bell:  
+Now that's disgusting. Now there, there, Mister Confusing Meister, is a real thing to think about. There's a real difference for you, huh?
+
+[02:25:21] Caller 32:  
+Well, that's why Rittmeister here voted for Pat Buchanan
+
+[02:25:25] Art Bell:  
+Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
+
+[02:25:29] Unknown Speaker 28:  
+Be
+
+[02:25:30] Caller 32:  
+But at least I'm going to be able to pounce on the incumbent. Now, is that not correct?
+
+[02:25:36] Art Bell:  
+You're going to be able to pounce on the incumbent.
+
+[02:25:39] Caller 32:  
+Is that not correct? How are you going to do that? Going to vote him out of office.
+
+[02:25:43] Art Bell:  
+By voting for.
+
+[02:25:44] Caller 32:  
+By voting for whoever is in ABC.
+
+[02:25:48] Art Bell:  
+Bob Dole, you mean?
+
+[02:25:49] Caller 32:  
+ABC.
+
+[02:25:50] Art Bell:  
+Anybody but Clinton.
+
+[02:25:51] Caller 32:  
+Anybody but Clinton. I don't care if it's you know whoever whoever you would want to get.
+
+[02:25:57] Art Bell:  
+But fine. But you don't like Clinton so much. But where's the alternative, Mister Meister?
+
+[02:26:04] Caller 32:  
+Well, we're just going to have to turn up the heat on whoever takes his place. But you know, like the crook that you do know is worse than the crook that has not yet a chance to be the crook, you know. I mean, Clinton has to go.
+
+[02:26:19] Art Bell:  
+That's that's great. That's just great. I sorry. I'd rather talk about the chupacabra any day. Now, I don't. I don't see the interest in this election. Yeah, I don't like. I don't much like Clinton either. A number of things about Bill Clinton, but frankly, I don't see much difference. I really don't. Any issues you named? No difference. None. So, I don't know. You're talking about the difference in devils. That's not much to talk about, there, Mister Meister. Not much.
+
+[02:27:26] Art Bell:  
+West of the Rockies, you're on the air.
+
+[02:27:28] Unknown Speaker 29:  
+Oh
+
+[02:27:28] Caller 33:  
+Yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
+
+[02:27:50] Art Bell:  
+You're not by any chance the same man who who predicted editor's note would win. Oh
+
+[02:27:58] Caller 33:  
+No, no, I'm not making a prediction. This is based on a fantastic set of mathematics that we don't have time to get into.
+
+[02:28:05] Art Bell:  
+I understand. Okay,
+
+[02:28:07] Caller 33:  
+But the second thing is, I've had this theory about gravity since I think back in ' 65. I was checking my notes, and I think ' 65 or ' 68 that gravity pushes you down instead of pulling you down. That it's the combination of all electromagnetic propagation in the universe. And you know, if that's true, then it does explain the 180 degree turns that vehicles can make because once you use that type of propulsion, you're not even aware of any movement because it pushes on every particle of your being at the same time.
+
+[02:28:40] Art Bell:  
+It was a fascinating presentation.
+
+[02:28:42] Caller 33:  
+It was the first time that I ever heard of anybody with credibility substantiating what I have suspected and experimented with for so many years.
+
+[02:28:52] Art Bell:  
+All right, my friend, thank you very much. Yes, it was fascinating, and you know what I think it'd be fun. I think it'd be fun to get John and Richard together. I think these two men have more in common than than than might be might be apparent. And when I wonder if John's heard Richard, I should have asked him that. But as I listened to the theory, a little alarm bells began to go off with regard to a lot of what Mister Hoagland has had to say, and others, by the way, with respect to the possibility of zero point energy as well. So I may go to work on that. Wildcard line, you're on the air. Hello.
+
+[02:29:37] Caller 34 (Bill):  
+Yes. Good morning.
+
+[02:29:39] Art Bell:  
+Good morning to you.
+
+[02:29:40] Caller 34 (Bill):  
+This is Bill from Salt Lake City.
+
+[02:29:41] Art Bell:  
+Hi, Bill.
+
+[02:29:42] Caller 34 (Bill):  
+I don't know whether it's a coincidence or President Clinton is listening to Major Dames, but he said in his little 19-minute episode that we will be suffering from epidemics and pandemics because of the bacterial problem that is being created, and that the poison control center and other laboratories won't be able to handle the problem. Now, President Clinton has allocated 250 million dollars to build 12 centers for early warning of disease.
+
+[02:30:26] Art Bell:  
+A disease, yes.
+
+[02:30:27] Caller 34 (Bill):  
+Right now, maybe they're not telling us the whole story. Maybe.
+
+[02:30:32] Art Bell:  
+Well, you know, that's exactly what I said the other morning when I read that story. What do you suppose they know that we don't?
+
+[02:30:37] Caller 34 (Bill):  
+That we don't know. Right. So, nobody's mentioned that. I think we should consider.
+
+[02:30:43] Art Bell:  
+Well, I mentioned it, sir, and I appreciate your call. And with regard to the ongoing argument between such as it is, and it isn't much between Clinton and Dole, I don't even know what it is. I think those sort of concerns pale-I said pale by comparison-to predictions, for example, made yesterday on ABC from very mainstream scientists that our farm belt may be about to turn into a desert. You want to worry about something? Worry about that. You want to worry about the nonsensical arguments between Bob Dole and Bill Clinton? Go ahead and worry about that. Just don't blame me when something comes and kicks you in the butt from behind while you were worried about nonsensical arguments going on. I'll tell you, well, no, I wouldn't. I'll spare you. I think I've already told you. If politics suddenly gets interesting, you'll find me right back into the middle of it. But right now, five hours a night of Clinton bashing or whatever, boring, boring, boring.
+
+[02:32:55] Art Bell:  
+The most interesting late night talk radio on the air.
+
+[02:32:59] Unknown Speaker 3:  
+I think.
+
+[02:33:04] Art Bell:  
+Hey Art, the latest edition of the write-up on your web page of Art's saucer parts is impressive, and I'm convinced you're trying to make metallurgists of all of us, if nothing else. It is impressive. The science is well done, and we've been kind of holding out for this report. So those of you who want to know about those parts and that metal, and it is very, very strange. Go take a look. It's up there right now. The latest picture of El Chupacabra is a sham, and you've been had. No, I haven't. You see, I just take what is sent to me, and I put it up there on the web page without comment. I don't endorse it. I have no idea. I've never seen a chupacabra, so I wouldn't know one if I ran into one, which I surely hope I don't. He goes on. I'm sorry to say that that was my third wife just before I left her, and then he goes into a very detailed thing that I can't repeat here. 
+
+Then there's one other item, and then I'm going to the phones. It is this: “Art, years ago, I remember reading about something called long delayed echoes or LDE, a mysterious phenomenon first noticed by radio amateurs working in the high frequency spectrum during the late 50s. Their operators were able to hear their own transmissions return as weak, ghostly echoes after a pronounced delay, usually five to ten seconds.” All right, I would like to make a comment right now that I am familiar with this phenomenon, not with five to ten seconds, but operating on what's called the 75-meter band, or around 3.8 megahertz. I have noticed, and I run high power. I run a full kilowatt on sideband. I have noticed of several times during my ham career that when I would let up on the mic, I could actually hear my own an echo of my own voice, the last oh I don't know syllable or two of my voice, and the mic click. In other words, when I would let up on the mic. Now, 3.8 megahertz should not propagate, and to the best of my knowledge, generally it should not, does not propagate, particularly as loud as it was, so that such an echo could be heard. I have no idea what causes has caused it, but I have observed it no less than about five or eight times in my career, and as recently as within the last year. There's absolutely no way to explain it that I know of. People will say, well, it's going around the world. Well, with the strength that it has been returned to me, even running a kilowatt, there is no way that I can imagine that such an echo could return with that strength from having gone around the world at that frequency. I don't believe that. So there is something else at work. I don't understand it, but I appreciate the facts, Joe. And we know that radio travels at roughly the speed of 186,000 miles per second. So how could it possibly be? Where in the world are those echoes coming from? I don't know, Joe, but I observe. And he writes from Burbank, California. I observe that your your observations are correct. I observe that your observations are correct. Hope that works. West of the Rockies, your whoops would have been on the air. East of the Rockies, you're on the air. Good morning. Hello.
+
+[02:36:49] Caller 35:  
+Oh, hello.
+
+[02:36:50] Art Bell:  
+Yes, sir. Turn turn your radio off, please.
+
+[02:36:52] Caller 35:  
+Yes, sir. I just did.
+
+[02:36:53] Art Bell:  
+All right.
+
+[02:36:53] Caller 35:  
+I wanted to ask you a question. I haven't been able to listen to you for the last couple of days, and I was wondering when you're going to have that in depth interview with Major Dames.
+
+[02:37:05] Art Bell:  
+Friday night, beginning at eleven o'clock Pacific time.
+
+[02:37:09] Caller 35:  
+Oh, excellent. If you can, I would like to get an answer to a question. He he said that he was going to be going south and west. So I
+
+[02:37:24] Art Bell:  
+I know you want to know where he's going. I think we are we are not going to get more of an answer than that.
+
+[02:37:30] Caller 35:  
+No, no, that's not what I wanted to ask you. But he said before that that the place to be would be places north to avoid problems, I guess, with different diseases and so forth. But he's going south, and I was-it's been kind of curious. It's been on my mind. I was wondering if you might be able to ask him why he's going south, and he recommends other people going north.
+
+[02:38:01] Art Bell:  
+Well, it may be that he knows where to go and doesn't want to be crowded.
+
+[02:38:06] Caller 35:  
+Could
+
+[02:38:07] Art Bell:  
+Wear. I have no idea. It's an interesting question. I'll ask him.
+
+[02:38:10] Caller 35:  
+Okay, I appreciate it, and I appreciate the show.
+
+[02:38:12] Art Bell:  
+All right, thank you, my friend. Take care. West of the Rockies, you're on the air. Hello.
+
+[02:38:17] Caller 36 (Andrew):  
+Hello, Art.
+
+[02:38:18] Art Bell:  
+Yes.
+
+[02:38:18] Caller 36 (Andrew):  
+I would like to reiterate on something about Reno. It's he's pretty correct in saying there isn't too much to do late, late, late at night, other than lose your money, drink it or smoke it away in that town. You should know you're by Vegas. A
+
+[02:38:36] Art Bell:  
+Lot to do in Las Vegas, sir.
+
+[02:38:38] Caller 36 (Andrew):  
+Well, yeah, it's getting to be more and more artificial, but it's really catering.
+
+[02:38:43] Art Bell:  
+Are you kidding? It's always been artificial. It's Las Vegas. Give me a break.
+
+[02:38:47] Caller 36 (Andrew):  
+Yeah.
+
+[02:38:49] Art Bell:  
+So it's just it's like Reno, very much the same in a lot of ways. It's an artificial atmosphere, of course. That's what it's meant to be. If you don't want it, don't live there.
+
+[02:39:00] Caller 36 (Andrew):  
+That's right. I lived in Reno for five years, and I got out of there. I picked up my stick, like you said.
+
+[02:39:06] Art Bell:  
+Where are, where are you now?
+
+[02:39:07] Caller 36 (Andrew):  
+Right now, I'm Andrew from Ashland.
+
+[02:39:10] Art Bell:  
+Ashland, Ashland, Oregon.
+
+[02:39:12] Caller 36 (Andrew):  
+Yes.
+
+[02:39:12] Art Bell:  
+Uh huh. And what, what is the nightlife like in Ashland?
+
+[02:39:16] Caller 36 (Andrew):  
+Oh, actually, there's no place to eat here after midnight.
+
+[02:39:20] Art Bell:  
+No
+
+[02:39:23] Caller 36 (Andrew):  
+Place at all. You got your Seven Eleven, and you're happy with that.
+
+[02:39:28] Art Bell:  
+Yeah. Well, you know, I suppose the grass is always greener.
+
+[02:39:33] Caller 36 (Andrew):  
+Yes. Yeah. It certainly is up here.
+
+[02:39:36] Art Bell:  
+All right. Thank you.
+
+[02:39:37] Caller 36 (Andrew):  
+It's your first time caller, and I love listening to your show.
+
+[02:39:40] Art Bell:  
+Well, thank you.
+
+[02:39:41] Caller 36 (Andrew):  
+Take good care.
+
+[02:39:41] Art Bell:  
+You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air.
+
+[02:40:41] Unknown Speaker 30:  
+Hi.
+
+[02:40:43] Art Bell:  
+Hi,
+
+[02:40:44] Caller 37:  
+Art. Hi.
+
+[02:40:44] Unknown Speaker 31:  
+Hi.
+
+[02:40:44] Art Bell:  
+Turn your radio off, please.
+
+[02:40:45] Caller 37:  
+Oh, sorry about that. Caught me by surprise, like everybody says. Hey, you keep me awake at night while I drive around Tacoma delivering newspapers. I'm fascinated by a lot of things you say. A couple of weeks ago, you had somebody on who was talking about the fact that you bring, you've never brought more of a biblical perspective, and you said you didn't want anybody preaching.
+
+[02:41:06] Art Bell:  
+No, I said that I didn't want people quoting verse.
+
+[02:41:10] Caller 37:  
+Scripture. Yeah. Well, there is a gentleman called Chuck Mess, who I've been listening to recently, who has an interesting perspective that kind of comes along with Richard Hoagland. A lot of them, but he it it goes along with Genesis, and it's fascinating. He talks about the hyperdimensional physics and everything, and how modern science is now finally catching up with some of the old Hebrew texts and what they talk about, which is physics and things like that. And he is, I mean, some of the things I was listening to tapes, and I thought, my gosh, this is some of the stuff that Hoagland's been talking about, but he's bringing it out of the Bible perspective. And I thought you might be interested in, in since he doesn't preach and things like that. But his, you know, you have so many people that call in that that you know, talk about the Bible and have biblical knowledge.
+
+[02:42:03] Unknown Speaker 32:  
+Yeah,
+
+[02:42:03] Caller 37:  
+I
+
+[02:42:03] Art Bell:  
+Have no problem with that. We probably talk about religion more than anybody else. Yeah,
+
+[02:42:10] Caller 37:  
+You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
+
+[02:42:22] Unknown Speaker 33:  
+Mean
+
+[02:42:23] Art Bell:  
+The purity of God's garden caller?
+
+[02:42:25] Caller 37:  
+Right. Yeah, and she said she was a preacher. Well, I get a kick out of so many of these people who really, you know, they, if they, they, I guess they think that they really understand and they read between the lines of the Bible, but God never, never calls for purity of races. He calls for purity of not worshiping foreign gods.
+
+[02:42:44] Art Bell:  
+I know, I know. And
+
+[02:42:46] Caller 37:  
+She went back and read the whole book of Ruth. You find out that Christ, his genealogy.
+
+[02:42:52] Art Bell:  
+Listen, you need not, dear, argue this. Thank you. Believe me, you need not argue this. It was so ridiculous on the face of it. That was some call. The lady claimed to be a pastor, and she she called up and she did okay for a minute or so. And it was your typical sort of preachy call about God and the goodness and the devil. And then she started talking about the purity of God's garden, how God intended for whites to be pure and blacks to be pure, browns and yellows to be pure, and they should not mix. And when you mix, you're violating God's law. Boy, how'd you like to hear that one coming at you on a Sunday?
+
+[02:44:04] Art Bell:  
+West of the Rockies, you're on the air. Hi.
+
+[02:44:07] Caller 38 (Lori):  
+Hi, Mr. Bell.
+
+[02:44:08] Art Bell:  
+Yes.
+
+[02:44:09] Caller 38 (Lori):  
+This is Lori, and I'm calling from East Wenatchee, Washington, and I absolutely love your show.
+
+[02:44:14] Art Bell:  
+Thank you.
+
+[02:44:14] Caller 38 (Lori):  
+Couldn't sleep without you. Gee, now that I got through, what do I say? I thought your show last night was very interesting, to say the least.
+
+[02:44:29] Art Bell:  
+Are you referring to the discussion on the church fires?
+
+[02:44:32] Caller 38 (Lori):  
+A little of everything. The white supremacy and all this.
+
+[02:44:38] Art Bell:  
+Oh yes.
+
+[02:44:39] Caller 38 (Lori):  
+I think it's absolutely ridiculous. Where would we be without the other colors in the world?
+
+[02:44:47] Art Bell:  
+What do you think about the purity of God's garden?
+
+[02:44:50] Caller 38 (Lori):  
+I thought that was totally ridiculous. I'm sorry that I've got. I'm totally nervous. got two half Hispanic children, and like I said, where would we be without the color in this world?
+
+[02:45:08] Art Bell:  
+Yes, indeed.
+
+[02:45:09] Caller 38 (Lori):  
+So I appreciate you being on the air, and I'll call you again some other time.
+
+[02:45:18] Art Bell:  
+Please, thank you very much. I appreciate it. Purity of God's garden. Ooh, where do these people come from? In his name, too, huh? Strike down those colors in his name. Yes, sir, Aesir. Protect the purity of God's garden. Shh. Yep, the jet streams probably coming to the deck. Wildcard line, you're on the air. Hi.
+
+[02:45:44] Caller 39:  
+Good morning. The other morning, you were posing the question: Why some days seem to be better than others, and why things fall into place so perfectly at times?
+
+[02:45:54] Art Bell:  
+Absolutely yes.
+
+[02:45:57] Caller 39:  
+Well, for the very same as above, so below reason that that occurs, and things like why hatred gets seems to be getting worse and all, because there's a gravitational relationship between the spheres within our solar system that when at their innumerable possible angles, mathematical angles with each other, have a different pull on the things that exist on those spheres.
+
+[02:46:22] Art Bell:  
+Which is a more complicated way of saying what's your sign?
+
+[02:46:25] Caller 39:  
+Not really at all. It's the it's there's a in the book by Frank Herbert, Dune. There's a saying that's an ancient Fremen saying actually that says, " Truth suffers from too much analysis," and it's just real simple. I mean, if you don't know that, if you don't see that the tide changes with the moon, and if that doesn't go beyond the moon, then it, then the concept doesn't apply anywhere. And Thesia said, " If you know everything about peanut butter, you know everything about everything." And, and one other thing is that they'll have to hang. We're all pumping air from the same place, and if we're going to have heaven, heaven anywhere else, we got to have it on Earth first.
+
+[02:47:07] Art Bell:  
+You must have a few other one-liners for us.
+
+[02:47:09] Caller 39:  
+I do. I got a slew of them. I've been stockpiling.
+
+[02:47:11] Art Bell:  
+Save them up or something. All right. Well, I thank you for the call, next time I have a bad day, I'll blame it on peanut butter. West of the Rockies, you're on the air. No, east of the Rockies, you're on the air. Good morning.
+
+[02:47:23] Caller 40 (Mark):  
+Yes, Art Bomp.
+
+[02:47:25] Art Bell:  
+This is
+
+[02:47:25] Caller 40 (Mark):  
+Mark in Manory.
+
+[02:47:26] Art Bell:  
+Hello, Mark.
+
+[02:47:27] Caller 40 (Mark):  
+Hey, about this deal with
+
+[02:47:30] Art Bell:  
+You're not Mark the atheist, right?
+
+[02:47:32] Caller 40 (Mark):  
+Oh no, sir,
+
+[02:47:32] Art Bell:  
+No sir, no sir. Well, there is an atheist down there among you.
+
+[02:47:36] Caller 40 (Mark):  
+Yeah, I know. He's called the atheist in
+
+[02:47:39] Art Bell:  
+Louisiana. Really? Well,
+
+[02:47:39] Caller 40 (Mark):  
+I mean, when he says it, it's a thing. When you read it, you see Mark the atheist in Louisiana, but I don't know what city that is. Anyway, I'm, I want to kind of address the deal with the the universe, rather static, a stationary, or expanding, or contracting.
+
+[02:47:54] Art Bell:  
+Yes.
+
+[02:47:55] Caller 40 (Mark):  
+More to the point, rather or not it was created, does have it having a beginning, or rather, it's eternally not. It's always been here. One thing I don't know if scientists have thought about this. I'm not a scientist myself, but I do do a lot of thinking about things. Is that if the universe, now if I'm not mistaken, if the universe is eternal, it without any beginning,
+
+[02:48:17] Art Bell:  
+Then
+
+[02:48:17] Caller 40 (Mark):  
+That would mean that everything in the universe, all matter, all energy, would have to also be eternal. That would mean that the atoms and molecules that make up various parts of our very Earth, although they may have at one point come from some other source, but they would have to be eternal in age. You couldn't age them. You couldn't say they're four billion years old or they're ten billion years old.
+
+[02:48:38] Art Bell:  
+Yes,
+
+[02:48:38] Caller 40 (Mark):  
+There'd be no way of determining an age on them.
+
+[02:48:41] Art Bell:  
+No, I would tend to agree with you, and it may account for our own eternal nature.
+
+[02:48:48] Caller 40 (Mark):  
+And so I'm wondering if, if it's possible at all, instead of trying to find that out, rather not, the universe has a beginning or not. From trying to find out, you know, sources way outside, if they just were to closely, closely examine the very nature of what we have here on Earth to determine rather not it had a beginning or not.
+
+[02:49:08] Art Bell:  
+Well, I imagine the answer is here somewhere.
+
+[02:49:11] Caller 40 (Mark):  
+Okay. Oh, and one other thing, if I may. The a lot of I hear the the hate movement today. You know, well, with the white supremacists, where they refer to, they get their hate doctrine from the Bible. If I'm not mistaken in hearing the various parts of it, they I think what they're saying is that they refer to the black race as being the offspring of Cain. Okay. Now there's one problem with that. If you're going by the Bible, in which that's what they claim to go by, the Bible says in that very book where it says that Cain was given the mark because he slew his brother Abel, that well, the flood of Noah, if Noah and Noah's wife and Noah's three sons and their wives were the only ones who survived the flood, according to the Bible, then none of Canaan's descendants can be alive.
+
+[02:50:02] Art Bell:  
+All right, sir. I appreciate the call. Thank you. The answer rests with peanut butter. West of the Rockies, you're on the air.
+
+[02:50:11] Caller 41 (Dan):  
+Oh, excuse me. Hang on, Art. Let me get the radio.
+
+[02:50:13] Art Bell:  
+Yes, get that radio. That's very important.
+
+[02:50:16] Caller 41 (Dan):  
+Hi, Art. This is Dan from Wonder Valley.
+
+[02:50:18] Art Bell:  
+Hi, Dan.
+
+[02:50:18] Caller 41 (Dan):  
+It's been a while since I called.
+
+[02:50:20] Art Bell:  
+Well, glad to have you back.
+
+[02:50:22] Caller 41 (Dan):  
+Well, in fact, it's been so long. Welcome back from China.
+
+[02:50:26] Art Bell:  
+That is a long time. I'll be headed to Europe in Moscow here around the first of August.
+
+[02:50:32] Caller 41 (Dan):  
+And when you get there, let us know if the Red Square is really red and it's really a square.
+
+[02:50:37] Art Bell:  
+I'll probably call you from Red Square. How would that be?
+
+[02:50:39] Caller 41 (Dan):  
+That sounds cool. How's everybody there where you are? Wonder if there's a
+
+[02:50:43] Art Bell:  
+Phone booth in Red Square.
+
+[02:50:45] Caller 41 (Dan):  
+Well, there might be.
+
+[02:50:46] Art Bell:  
+No, anyway.
+
+[02:50:47] Caller 41 (Dan):  
+And you push push seven for rock and roll.
+
+[02:50:50] Art Bell:  
+Right. Anything else?
+
+[02:50:54] Caller 41 (Dan):  
+I
+
+[02:50:54] Unknown Speaker 34:  
+Mean,
+
+[02:50:55] Art Bell:  
+After all this time, surely you must have more.
+
+[02:50:57] Caller 41 (Dan):  
+Oh, a whole bunch of stuff, but you know, I don't like to get off the wall too many places.
+
+[02:51:01] Art Bell:  
+Why not? Everybody else is.
+
+[02:51:02] Caller 41 (Dan):  
+Yeah, like a ping pong ball or something. Jet stream that's supposed to hit the deck.
+
+[02:51:07] Art Bell:  
+Yes.
+
+[02:51:08] Caller 41 (Dan):  
+Is it? Did he? Did he say where? Whereabouts in the country that it was?
+
+[02:51:13] Art Bell:  
+We will specifically inquire about that. No, he didn't say exactly where. But I have a feeling it's probably going to be the farm belt.
+
+[02:51:22] Caller 41 (Dan):  
+Yeah, yeah. My mom was telling me it looked like they're going to have another dust bowl, like the ' 30s or
+
+[02:51:27] Art Bell:  
+Something. ABC did a big story on it. Said it's turning
+
+[02:51:31] Caller 41 (Dan):  
+To desert. Yeah. Well, they may. They haven't been always right.
+
+[02:51:35] Art Bell:  
+No.
+
+[02:51:35] Caller 41 (Dan):  
+No. Is Mr. Scallion going to come back soon, or do you know?
+
+[02:51:40] Art Bell:  
+I don't know.
+
+[02:51:41] Caller 41 (Dan):  
+Yeah. Well, I'm glad that he missed a few on the. The.
+
+[02:51:44] Unknown Speaker 35:  
+Didn't.
+
+[02:51:45] Caller 41 (Dan):  
+The windows.
+
+[02:51:46] Art Bell:  
+Well, he didn't.
+
+[02:51:47] Caller 41 (Dan):  
+That's the whole point of Windows.
+
+[02:51:50] Art Bell:  
+He said, " If you listen carefully, sir, that his prediction would only be valid for North America if the cycle of four quakes occurred, and they they have not yet."
+
+[02:52:02] Caller 41 (Dan):  
+Yeah, feel sorry for those folks up in the Aleutians.
+
+[02:52:05] Art Bell:  
+Yes.
+
+[02:52:05] Caller 41 (Dan):  
+Yes, and
+
+[02:52:06] Art Bell:  
+Then there was a big one off the coast of the Philippines as well.
+
+[02:52:13] Caller 41 (Dan):  
+The Ring of Fire thing.
+
+[02:52:14] Art Bell:  
+Ring of Fire thing. Yes, sir. All right. Thank you very much for the call. Have a good morning, east of the Rockies. You're on the air.
+
+[02:52:21] Unknown Speaker 36:  
+Yes.
+
+[02:52:22] Art Bell:  
+Hello. Hello. Hello.
+
+[02:52:25] Caller 42:  
+Yes, is this Art?
+
+[02:52:26] Art Bell:  
+Yes,
+
+[02:52:28] Caller 42:  
+It is. I was listening to you talking about how boring politics is. I heard someone say the other day about this Lamm. Is Mister Lamm, is he a senator?
+
+[02:52:40] Art Bell:  
+Do you do you think politics is exciting right now?
+
+[02:52:43] Caller 42:  
+No, I don't. But I wanted to hear more about the Mister Lamm would be running on a reform ticket. Spiro Agnew. Spiro Agnew. Spiro
+
+[02:52:55] Art Bell:  
+Agnew.
+
+[02:52:56] Caller 42:  
+No, that was wrong. Excuse me. I'm 80 years old. You have to remember.
+
+[02:53:01] Art Bell:  
+Well, that's all right.
+
+[02:53:02] Art Bell:  
+The way politics is going right now, we might as well have Spiro Agnew running.
+
+[02:53:07] Caller 42:  
+The rubber tires of the years, Draf Pro
+
+[02:53:10] Art Bell:  
+Would would
+
+[02:53:10] Unknown Speaker 37:  
+Run
+
+[02:53:11] Caller 42:  
+With him because of the money problem, you know.
+
+[02:53:16] Art Bell:  
+Listen, my dear, my program is over, and it has been a long time since I've had anybody eighty years old take the honors. Do you know what the honors are?
+
+[02:53:26] Caller 42:  
+Yes.
+
+[02:53:27] Art Bell:  
+All right. Well, then let her rip.
+
+[02:53:29] Caller 42:  
+In Peoria, it is not night. It is morning. So good morning, America.
+
+[02:53:33] Art Bell:  
+From Peoria, Illinois, is that right?
+
+[02:53:35] Caller 42:  
+Right.
+
+[02:53:35] Art Bell:  
+All right, Peoria. Good night.
+
+[02:53:37] Caller 42:  
+Good night.
+
+[02:53:38] Art Bell:  
+And I guess good night, America. Have a wonderful night. See you tomorrow.
