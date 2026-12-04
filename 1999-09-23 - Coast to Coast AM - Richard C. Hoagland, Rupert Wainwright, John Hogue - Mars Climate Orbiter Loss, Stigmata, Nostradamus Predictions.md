@@ -601,7 +601,7 @@ There's only one way to say this at the end. Okay. Yep.
 [00:42:15] Art Bell:  
 Stay tuned. Stay tuned. See you, Richard.
 
-[00:42:27] Richard C. Hoagland:  
+[00:42:16] Richard C. Hoagland:  
 You too.
 
 [00:42:17] Art Bell:  
