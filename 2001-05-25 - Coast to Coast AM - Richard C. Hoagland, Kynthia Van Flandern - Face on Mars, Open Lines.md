@@ -257,7 +257,7 @@ So you're saying consistently inconsistent.
 Consistently asymmetrical.
 
 [00:31:09] Richard C. Hoagland:  
-What Fiercik found through his architectural analysis is redundant geometry that, although it looks asymmetrical, it has an underlying elegant redundant mathematical pattern.
+What Fiertek found through his architectural analysis is redundant geometry that, although it looks asymmetrical, it has an underlying elegant redundant mathematical pattern.
 
 [00:31:21] Art Bell:  
 Okay.
@@ -413,7 +413,7 @@ All right.
 And we'll get back into this. No, Richard is right. I don't see it. I mean, I see where they're headed and what they want me to see, and that's apparent on Richard's website if you've been there. And the feline face. It's just that I can't get there from where we begin, and where we begin is with the raw data that NASA has just given us. And again, thank you very much, NASA. I mean, this has been going on for years and years and years. Finally, we get what we asked for, and I still say it was a B, an A or a B, it was a B. We'll be back.
 
 [00:41:39] Art Bell:  
-I wish I could see it clearly now, but I don't. I'm looking at the high resolution version of what NASA has given us of the face on Mars. It's a new look at roughly the same angle, same sun level, so forth and so on, and I don't see it. I wish I could, but Richard C. Hoagland does, and so does Kynthia. Kynthia actually is the way it should be pronounced. And sorry about that, Thea. Anyway, we're discussing the face on Mars, latest photo that NASA has righteously given us. In the old Viking photos, there was no question in my mind. Hey, that might be a face. I could look at that and say to myself, Hey, that might be a face. In the newest ones, I guess if I imagine one sort of face on one side and another sort of face on another side, then I might reach out and imagine a face. But at that point, I'm having to do too much imagining for my taste. Let me put it that way. I'm having to extend, leap over a bridge that is too far for my mind. But that's just me, and I understand that people have artistic minds and they would see things in a way that obviously I don't. Yet I did in the original Viking photos. I thought, well, there's a chance. Scientists most frequently look for a symmetric symmetry in something that would be proffered to be a face. And so, if that's what they're looking for, they're obviously going to say, uh-uh, not there. So to imagine now what I think is being described to us as still being a face, really is not one but two faces, or at least I believe that to be the argument. Whether I buy into it or not is another question. I don't at the moment. Once again from the mountains of New Mexico, Richard C. Hoagland and Kynthia. Kynthia being in the Bay Area. You two, welcome back.
+I wish I could see it clearly now, but I don't. I'm looking at the high resolution version of what NASA has given us of the face on Mars. It's a new look at roughly the same angle, same sun level, so forth and so on, and I don't see it. I wish I could, but Richard C. Hoagland does, and so does Kynthia. Kynthia actually is the way it should be pronounced. And sorry about that, Kynthia. Anyway, we're discussing the face on Mars, latest photo that NASA has righteously given us. In the old Viking photos, there was no question in my mind. Hey, that might be a face. I could look at that and say to myself, Hey, that might be a face. In the newest ones, I guess if I imagine one sort of face on one side and another sort of face on another side, then I might reach out and imagine a face. But at that point, I'm having to do too much imagining for my taste. Let me put it that way. I'm having to extend, leap over a bridge that is too far for my mind. But that's just me, and I understand that people have artistic minds and they would see things in a way that obviously I don't. Yet I did in the original Viking photos. I thought, well, there's a chance. Scientists most frequently look for a symmetric symmetry in something that would be proffered to be a face. And so, if that's what they're looking for, they're obviously going to say, uh-uh, not there. So to imagine now what I think is being described to us as still being a face, really is not one but two faces, or at least I believe that to be the argument. Whether I buy into it or not is another question. I don't at the moment. Once again from the mountains of New Mexico, Richard C. Hoagland and Kynthia. Kynthia being in the Bay Area. You two, welcome back.
 
 [00:44:07] Richard C. Hoagland:  
 Hi. Hi.
@@ -728,16 +728,25 @@ So they prepared for it, knowing the photo had been taken.
 Sure.
 
 [01:00:05] Richard C. Hoagland:  
-And the posting of the photo was delayed by the enemies of "this is real" until those counter-insurgency arguments could be prepared and sent to the BBC. Probably true. Times,
+And the posting of the photo was delayed by the enemies of "this is real" until those counter-insurgency arguments could be prepared and sent to the BBC,
+
+[01:00:17] Art Bell:  
+Probably true.
+
+[01:00:17] Richard C. Hoagland:  
+The New York Times, ABC,
 
 [01:00:19] Art Bell:  
 Yeah.
 
 [01:00:19] Richard C. Hoagland:  
-Probably true. All over the world.
+All over the world.
+
+[01:00:20] Art Bell:  
+Probably.
 
 [01:00:21] Kynthia:  
-Probably. I'd like to add here that the spin that they put on it is that they added, and the experts have concluded it is just a mesa. All right.
+I'd like to add here that the spin that they put on it is that they added, and the experts have concluded it is just a mesa. All right.
 
 [01:00:30] Art Bell:  
 All right. Kynthia, you're going to have to hold on. We're at a break point here. We'll be right back. The problem is, it. That's what it looks like, a mesa.
@@ -1103,7 +1112,7 @@ Which I don't think was happening because he looked poleaxed. I mean, he looked 
 Could be.
 
 [01:15:33] Richard C. Hoagland:  
-Land Fleming, when the June image, which was released, you know, last April, this past April, a month ago, was put out. Land Fleming, who's at the Johnson Space Center, one of the members of this umbrella organization called Facets. Now, he did a calculation based on the pixel width and the length of the image.
+Lan Fleming, when the June image, which was released, you know, last April, this past April, a month ago, was put out. Lan Fleming, who's at the Johnson Space Center, one of the members of this umbrella organization called Facets. Now, he did a calculation based on the pixel width and the length of the image.
 
 [01:15:52] Art Bell:  
 Yes.
@@ -1727,7 +1736,13 @@ Now, when they appear to walk through walls, what some people said, or jump thro
 Well, it could be, or it could be that they can just naturally move in that manner, and that atomically constructed stuff like the desk and the wall and the door and the skylight don't mean much to them because they just move right through it. They're not living with the rules of the three dimensions in which we exist. Does that do it for you? East of the Rockies, you're on the air. Hi.
 
 [01:55:02] Caller 7 (GW):  
-Yeah. Good morning, Art. Hello. Yes, GW from North Carolina, right near where your mom was living.
+Yeah. Good morning, Art.
+
+[01:55:03] Art Bell:  
+Hello.
+
+[01:55:04] Caller 7 (GW):  
+This is GW from North Carolina, right near where your mom was living.
 
 [01:55:08] Art Bell:  
 Yes, sir.
@@ -1969,49 +1984,49 @@ Oh,
 [02:08:08] Art Bell:  
 Well, that's fine, and that's my only argument with it. Thank you. That you've got to look at it and imagine it to see it. Let me say that again. In order for me to make the stretch, I have to look at it and imagine it to see it. And that's all I've said. I have an imagination, but if it if my imagination is required to take a leap, I can't do it. I just can't do it. I there's something inside of me that prevents me from making that leap. This subject and quite a few more. Now with the old Viking photo, I think there was it was easy to make the leap. I think when you stared at the old Viking photo, there was a damn good argument to be made about the possibility of artificiality, and I still believe that when I look at the old Viking photo. Now that we have this new photograph and it's in superbly greater detail, I think you can't make the argument is just not there. At least for me, it's not. And I understand if you change something or if you use your imagination that you can begin to see the face, both the hominid face and the feline face. But it does require you to use your imagination, and I guess I can do that, and I can begin to see what others are seeing, but it requires me to make a leap that my mind is not prepared to make. So I see it more the way NASA sees it than Richard sees it. Wildcard line. You're on the air. Hello.
 
-[02:10:02] Caller 10 (Tom Collins):  
-Hi, Art. This is Tom Collins from suburbs of Chicago.
+[02:10:02] Caller 10 (Tom):  
+Hi, Art. This is Tom calling from suburbs of Chicago.
 
 [02:10:06] Art Bell:  
 Yes, sir.
 
-[02:10:06] Caller 10 (Tom Collins):  
+[02:10:06] Caller 10 (Tom):  
 You on WLS?
 
 [02:10:07] Art Bell:  
 Yes, sir.
 
-[02:10:08] Caller 10 (Tom Collins):  
+[02:10:08] Caller 10 (Tom):  
 To go back to the face again, I was gonna. I got a little experiment for you. Sort of, you're look when you're looking at the new image.
 
 [02:10:16] Art Bell:  
 Yes.
 
-[02:10:17] Caller 10 (Tom Collins):  
+[02:10:17] Caller 10 (Tom):  
 Sort of blur it out so it's so like last caller was saying so you contrast out.
 
 [02:10:23] Art Bell:  
 Yes, but what you're saying is make it like the Viking photo in a way. If you blur it out, if you reduce the detail, then you start to see it, and that's absolutely true, and that's why we all saw it that way in the Viking photo.
 
-[02:10:37] Caller 10 (Tom Collins):  
+[02:10:37] Caller 10 (Tom):  
 Right, but then flip it back to the new high res image, and you can still see the muzzle, the brow looks like the one side of the face is collapsed in.
 
 [02:10:45] Art Bell:  
 Absolutely, absolutely, you can still see it. Absolutely, I don't disagree with you for one second. You can see in the new photo how you were able to see it was a face in the Viking photo.
 
-[02:10:59] Caller 10 (Tom Collins):  
+[02:10:59] Caller 10 (Tom):  
 Right, but doesn't it look like the feline side is collapsed in?
 
 [02:11:02] Art Bell:  
 Yes,
 
-[02:11:03] Caller 10 (Tom Collins):  
+[02:11:03] Caller 10 (Tom):  
 And at one time it may have been symmetrical.
 
 [02:11:06] Art Bell:  
 No,
 
-[02:11:07] Caller 10 (Tom Collins):  
+[02:11:07] Caller 10 (Tom):  
 No, not really.
 
 [02:11:08] Art Bell:  
@@ -2105,13 +2120,7 @@ Well, no, the resolution's a lot different in the 3D view, and it's a lot less a
 Well, you actually could see a little more detail if you were to have that whole image.
 
 [02:16:10] Art Bell:  
-Well, again, photographers.
-
-[02:16:11] Caller 11:  
-Again,
-
-[02:16:12] Art Bell:  
-Again, sir, I understand. In other words, it's more face-like, is what you're saying.
+Well, again, photographers. Again, sir, I understand. In other words, it's more face-like, is what you're saying.
 
 [02:16:17] Caller 11:  
 But well, actually, it's not a face. It actually looks more like a if you look at the whether you look at the full high resolution picture or the one that's just that small one that's on site right now,
@@ -2141,7 +2150,7 @@ Yes, sir.
 I'm calling to you as long as we have power on KSTE 650.
 
 [02:18:33] Art Bell:  
-Yeah, in the land of the rolling hills.
+Yeah, in the land of the rolling blackouts.
 
 [02:18:36] Caller 12 (Avery):  
 The land of the sea crane.
@@ -2237,7 +2246,7 @@ Hey Art, how you doing?
 Okay, sir.
 
 [02:23:51] Caller 13:  
-Hey, this is Margarit here, man. Long time no talk to.
+Hey, this is [name unclear] here, man. Long time no talk to.
 
 [02:23:54] Art Bell:  
 Well, great to have you.
@@ -2327,7 +2336,13 @@ Right. There's like about three or four.
 All right, but sir, as I was saying, thank you. It's a Rorschach test. It's just about required to be a Rorschach test. Incidentally, I said I would give the number for NIDS, the UFO hotline for NIDS, and with regard to an abduction, I would definitely call. It's area code 702-798-1700. That man should call and report this. 702-798-1700. Wildcard line, you're on the air. Hi.
 
 [02:28:48] Caller 14 (JJ):  
-Hello, Mr. Bell. Yes. JJ in Boston.
+Hello, Mr. Bell.
+
+[02:28:48] Art Bell:  
+Yes.
+
+[02:28:50] Caller 14 (JJ):  
+JJ in Boston.
 
 [02:28:51] Art Bell:  
 Hi, JJ.

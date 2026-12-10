@@ -37,10 +37,10 @@ Yes, sir. Turn your radio off, please.
 Radio is now completely off.
 
 [00:02:14] Art Bell:  
-All- you are a first-time caller.
+All right. You are a first-time caller?
 
 [00:02:16] Caller 1:  
-First caller from Corvallis, Oregon.
+First-time caller from Corvallis, Oregon.
 
 [00:02:18] Art Bell:  
 Wonderful, Mr. Templar's listening. Go ahead.
@@ -79,7 +79,7 @@ Ah, yeah, I think so.
 You believe the attack, alien attack, is coming on this planet?
 
 [00:04:18] James S. Templar:  
-I we believe so in the next ten years, something's going to happen.
+We believe so in the next ten years, something's going to happen.
 
 [00:04:21] Art Bell:  
 Well, something is not the same as they're going to attack us or take us over, something like that.
@@ -112,7 +112,7 @@ Albuquerque, New Mexico. Okay.
 I was wondering if this argon generator is being suppressed by the United States government. I understand the inventor, Mister Reich R E I C H, was held in prison twelve years.
 
 [00:05:12] James S. Templar:  
-That's that is correct. Of course, anything to do with medical mafia out there, and you try and heal anybody, alternate methods, and that's what they-he was using different, using this energy to heal people, and they put him in jail as a quack, and he was persecuted because of this. And while the his books have still survived and are readily available, generally these devices are not used by anyone anymore, except for as experimental.
+That is correct. Of course, anything to do with medical mafia out there, and you try and heal anybody, alternate methods, and that's what they-he was using different, using this energy to heal people, and they put him in jail as a quack, and he was persecuted because of this. And while his books have still survived and are readily available, generally these devices are not used by anyone anymore, except for as experimental.
 
 [00:05:42] Caller 2:  
 I'm a layman, and the only thing I know about argon is it's a gas in physics.
@@ -139,7 +139,7 @@ Ah, basically this has been true. People are either paid off or they're killed.
 Mm-hmm. Good morning, Line One. You're on the air, Coast to Coast AM with Art Bell and James Templar.
 
 [00:07:10] Caller 3:  
-Yeah. First of all, let me say good evening to your guest. I do have a problem. I have to say I disagree with about 50% of the things that you say. What fascinates me though is you believe that people have a set purpose in life. I'm fascinated that because you look at U.S. history, it's fascinating that great people come at key times, such as Abraham Lincoln during the Civil War. Great leaders we had during the put the Constitution together. Franklin Roosevelt. Do you believe that that they're
+Yeah. First of all, let me say good evening to your guest. I do have a problem. I have to say I disagree with about 50% of the things that you say. What fascinates me though is you believe that people have a set purpose in life. I'm fascinated that because you look at U.S. history, it's fascinating that great people come at key times, such as Abraham Lincoln during the Civil War. Great leaders we had during the put the Constitution together. Franklin Roosevelt. Do you believe that there are people
 
 [00:07:46] Art Bell:  
 Excuse me, excuse me, sir. That would be great people of both political persuasions. Well, Mr. Templar, that is a fact, though.
@@ -193,7 +193,7 @@ Yeah, did you ever you familiar with the book by James Monroe, Out of the Body J
 I've heard of it, but you're talking astral travel in general, is what you're talking about.
 
 [00:10:18] Caller 4:  
-I just wanted to make an observation that he had several experiences of premonitions of the future, and verified that a lot of them happened. One of them was he had this vision where he and his family were exiting a large city. He thought it was New York, and it was like a major exit. The whole bunch of people, and he said that he saw that the sky was like filled with these extraterrestrials that were like attacking the city. And that was a very interesting book. I just I just thought that I'd mention this, you know.
+I just wanted to make an observation that he had several experiences of premonitions of the future, and verified that a lot of them happened. One of them was he had this vision where he and his family were exiting a large city. He thought it was New York, and it was like a major exit. The whole bunch of people, and he said that he saw that the sky was like filled with these extraterrestrials that were like attacking the city. And that was a very interesting book. I just thought that I'd mention this, you know.
 
 [00:11:02] Art Bell:  
 All right, let's see what he has to say. Are you at all familiar with the book?
@@ -226,7 +226,7 @@ Ah yes, I'm familiar with that text and so forth. He uses supposed to be angelic
 Yes, well, Crowley once drew a picture of one of these Enochian beings that he summoned, and the picture looks just like the cover of Whitley Strieber's book Communion.
 
 [00:12:41] Art Bell:  
-I've got to bust in here, if you don't mind, for the audience, what in the world are these beings? Please, you've got to recall we don't understand. We all don't understand what you're talking about. It.
+I've got to bust in here, if you don't mind, for the audience, what in the world are these beings? Please, you've got to recall we don't understand. We all don't understand what you're talking about.
 
 [00:12:52] Caller 5:  
 Well, Enochi- Okay, Enochian beings are a class of angelic being which could theoretically be contacted by using certain magical rituals in a magical language that was discovered by John Dee, an Elizabethan magician.
@@ -244,7 +244,7 @@ Yes, but Aleister Crowley, who was a magician in the early part of the 20th cent
 There's a lot of pictures and drawings of demons that have come to people over the years that look very similar to these alien beings. This is the connection that has never been really discussed before, and it's fascinating.
 
 [00:13:42] Art Bell:  
-Thank you very much, caller. Thank you. And good morning, James. When all is said and done, and all of this is over, and we finally know the truth someday, it would it be your best guess that we're going to say, "Aha! We thought these were human souls from beyond. They're not. It's aliens." Or do you think we will finally discount the alien aspect of it and say, "What a foolish thought! We're the only ones here, and in fact, this is all manifestations of human souls."
+Thank you very much, caller. Thank you. And good morning. James, when all is said and done, and all of this is over, and we finally know the truth someday, it would it be your best guess that we're going to say, "Aha! We thought these were human souls from beyond. They're not. It's aliens." Or do you think we will finally discount the alien aspect of it and say, "What a foolish thought! We're the only ones here, and in fact, this is all manifestations of human souls."
 
 [00:14:18] James S. Templar:  
 I tend to think that these are forces from outside of this planet.
@@ -265,7 +265,7 @@ Well, when you come face to face with a demonic entity, this is very scary. You'
 What do they do? I mean, do they spit split pea soup at you? What or do they burn you? Or do they? What's liable to happen?
 
 [00:15:10] James S. Templar:  
-Depends on the type of it, but they can actually physically attack you, hit you, scrape you, just like any other type of person could do to you. They can enter your body and drive you insane, where you actually kill yourself. They can go into your immune system. They can have things fall on you. There's an there's they can manifest in many ways, but generally they can they can actually go into your mind and drive you insane.
+Depends on the type of it, but they can actually physically attack you, hit you, scrape you, just like any other type of person could do to you. They can enter your body and drive you insane, where you actually kill yourself. They can go into your immune system. They can have things fall on you. There's an there's they can manifest in many ways, but generally they can actually go into your mind and drive you insane.
 
 [00:15:34] Art Bell:  
 How can you tell if somebody is possessed?
@@ -295,7 +295,7 @@ I can't see. If you know Connie Chung, you can affect her.
 I see.
 
 [00:17:02] James S. Templar:  
-You don't know her. You can't bring in Madonna or win the lottery. You know these are the type of things that is the whole fallacy going around about magic.
+If you don't know her, you can't bring in Madonna or win the lottery. You know these are the type of things that is the whole fallacy going around about magic.
 
 [00:17:09] Art Bell:  
 Well, give Madonna to somebody else. All right, very good. Back to the telephones quickly. Good morning. You're on the air with James Templar in Las Vegas.
@@ -310,7 +310,7 @@ Well, they are definitely communicating with the aliens. How much manipulating i
 Yeah, I was kind of curious about that. Thank you.
 
 [00:17:56] Art Bell:  
-Thank you very much for the. Oh, it's caller. Where are you calling from?
+Thank you very much for the. Oh, caller, where are you calling from?
 
 [00:17:59] Caller 6:  
 Oh, Reno, Nevada.
@@ -349,7 +349,7 @@ Yes.
 But even using all that adeptness, you cannot get me, Connie Chung.
 
 [00:19:06] James S. Templar:  
-No, again, it's out of your sphere, Templar.
+No, again, it's out of your sphere of influence.
 
 [00:19:09] Art Bell:  
 Yeah. All right. Hold on, just one second.
@@ -370,7 +370,7 @@ Well, maybe aliens have made a clone of you, Art, and they're standing in for yo
 Of those things that you have investigated-claims of ghosts, witchcraft, sorcery, magic, people who have claimed to have psychic powers, and so forth-what percentage, over all these years, have you found to be a bunch of absolute baloney?
 
 [00:21:25] James S. Templar:  
-Well, there's so much misinformation, not only from non occult people, but people in the occult, because they study only one little area, and they have only information coming in from one little area. We have information coming from around the world. We study everything, and generally, there's a good 30% of what people think are metaphysical things happening that that are not.
+Well, there's so much misinformation, not only from non occult people, but people in the occult, because they study only one little area, and they have only information coming in from one little area. We have information coming from around the world. We study everything, and generally, there's a good 30% of what people think are metaphysical things happening that are not.
 
 [00:21:47] Art Bell:  
 So that means a lot of people forking up money to talk to spirits, et cetera, et cetera, are talking to frauds.
@@ -394,7 +394,7 @@ I'm in Tacoma.
 Tacoma, Washington.
 
 [00:22:26] Caller 7:  
-Yes, sir. Neither, nor, I haven't heard your voice in about three years.
+Yes, sir. How you doing, Art? I haven't heard your voice in about three years.
 
 [00:22:30] Art Bell:  
 It's been a while, I guess. Anyway, welcome back. Glad you're here. You're going to have to speak up, good and loud. You're a little weak there, so ask your question, sir.
@@ -409,7 +409,7 @@ I'm having trouble, I can't.
 I can barely hear him myself, but I'll relay it. So go ahead, ask your question there in Washington.
 
 [00:22:47] Caller 7:  
-Okay, since he's convinced that that the occult is real, how come no one's ever been able to claim the prize that James Randi offers?
+Okay, since he's convinced that the occult is real, how come no one's ever been able to claim the prize that James Randi offers?
 
 [00:22:56] Art Bell:  
 All right, that's a good question. Thank you. The question is, since you claim the occult is real, though you do offer up that there's no absolute proof, why has nobody been able to claim the James Randi or the Randi prize?
@@ -442,13 +442,13 @@ Well, again, most of these spirits will tell you that, and you can do.
 Oh, did they tell you that?
 
 [00:24:21] James S. Templar:  
-Yes. They, they, you can, you can do research of what happened. You can get physical appearances of people that actually lived in those houses and research back. And there are communicative levels that you actually communicate with them.
+Yes. They, you can do research of what happened. You can get physical appearances of people that actually lived in those houses and research back. And there are communicative levels that you actually communicate with them.
 
 [00:24:32] Caller 8:  
 Oh, I see. You can just ask them these questions and they answer them. Okay, and these angels you call on that you're able to call on, they're not heavenly angels, are they?
 
 [00:24:43] James S. Templar:  
-Well, you know, there's good and bad energies. I'm not sure what you mean by heavenly. A lot of people in magic and the and the witchcraft in general do use Christian entities.
+Well, you know, there's good and bad energies. I'm not sure what you mean by heavenly. A lot of people in magic and the witchcraft in general do use Christian entities.
 
 [00:24:54] Caller 8:  
 Okay, well the Bible says different. The Bible says different, and it sounds to me like you're you believe in the New Age movement with the channeling, the imagery, the aura. That is New Age language.
@@ -493,7 +493,7 @@ You know what, Mister Templar? There's been more murder in the name of atheism i
 That's nonsense.
 
 [00:26:14] Caller 8:  
-Oh no, ideas? What about Stalin and Hitler? How many did they kill together?
+Oh no, it is. What about Stalin and Hitler? How many did they kill together?
 
 [00:26:18] James S. Templar:  
 Hitler considered himself a Christian.
@@ -511,16 +511,16 @@ Anybody can say that. I could say that I'm the Queen of Sheba. That doesn't make
 Well, you know, the bottom line with any thought form,
 
 [00:26:35] Caller 8:  
-See, you're in the New Age movement. I'd heard you mention God, imagery, aura, reincarnation, and what you people do in the in the New Age movement is try to mesh that together with Christianity.
+See, you're in the New Age movement. I'd heard you mention God, imagery, aura, reincarnation, and what you people do in the New Age movement is try to mesh that together with Christianity.
 
 [00:26:47] James S. Templar:  
-No, I don't. I don't. I don't think people deal with Christianity at all.
+No, I don't think people should deal with Christianity at all.
 
 [00:26:50] Caller 8:  
 I beg your pardon.
 
 [00:26:51] James S. Templar:  
-I don't think people should deal with Christianity at all. It's infected.
+I don't think people should deal with Christianity at all. It's infected people.
 
 [00:26:54] Caller 8:  
 But you did mention you believed in God.
@@ -541,7 +541,7 @@ Oh, who does he think the creator is?
 Good question. What about it, Mr. Templar?
 
 [00:27:14] James S. Templar:  
-Well, it isn't a two thousand year old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty, fifty thousand years. I mean, it's a it's a little new religion that is only a really small part of the part of the population.
+Well, it isn't a two thousand year old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty thousand years. I mean, it's a little new religion that is only a really small part of the part of the population.
 
 [00:27:29] Art Bell:  
 I'm waiting too. Who is the creator, Mr. Templar?
@@ -754,7 +754,7 @@ Marin County.
 All right, let her rip.
 
 [00:36:44] Caller 13:  
-Basically, I would I would say that if what you're saying is true, then Jesus came and died for nothing, and the Bible's a waste of time, and that we should all just you know chuck it in and go fishing. The Bible tells us that we should test the spirits, and any spirit that denies that Jesus came in the flesh is not from God.
+Basically, I would say that if what you're saying is true, then Jesus came and died for nothing, and the Bible's a waste of time, and that we should all just you know chuck it in and go fishing. The Bible tells us that we should test the spirits, and any spirit that denies that Jesus came in the flesh is not from God.
 
 I used to be a believer in what you are talking about now, and I found that as a Christian, there are things called familiar spirits, and what they do is they imitate and act like people that have passed away, and the whole point is for them to deceive people like you into believing that they're somehow subject to you, and somehow that you have you can do some good.
 
@@ -774,13 +774,13 @@ No, I don't really acknowledge that. You know, again, if you've done any kind of
 Any comments, caller?
 
 [00:38:26] Caller 13:  
-Yeah, I would simply say that who was Jesus, and if he wasn't who he says he was, then he was an he was an incredibly stupid and deluded man. And why do people who don't who are not Christians consider him to be a wise and great man?
+Yeah, I would simply say that who was Jesus, and if he wasn't who he says he was, then he was an incredibly stupid and deluded man. And why do people who don't who are not Christians consider him to be a wise and great man?
 
 [00:38:44] Art Bell:  
 Thank you. Who was Jesus, Mr. Templar?
 
 [00:38:47] James S. Templar:  
-Well, again, I don't I don't believe there was a Jesus. The Jewish writers of that time never mentioned Jesus. I believe there's only one comment of a quote Jesus type person by the Romans who kept excellent documentation. So there doesn't really seem to be much evidence involved in any of this.
+Well, again, I don't believe there was a Jesus. The Jewish writers of that time never mentioned Jesus. I believe there's only one comment of a quote Jesus type person by the Romans who kept excellent documentation. So there doesn't really seem to be much evidence involved in any of this.
 
 [00:39:08] Art Bell:  
 Why would you, with what documentation does exist, which many would claim is substantial, of the presence on Earth of Jesus, consider that less likely than many of the things that you have investigated that, in fact, have much less documentation to support them?
@@ -789,10 +789,10 @@ Why would you, with what documentation does exist, which many would claim is sub
 Well, you know, Christianity only was used and propagated by the sword. They murdered people if you didn't believe in them, millions, and you know that speaks for itself. People weren't converted from quote paganism because they wanted to; they were converted by the sword.
 
 [00:39:40] Art Bell:  
-Mr. Templar, if I'll tell you what I want to talk a little bit about witchcraft.
+Mr. Templar, I'll tell you what, I want to talk a little bit about witchcraft.
 
 [00:40:30] Art Bell:  
-Are in the nighttime and this is an appropriate subject for the nighttime. It's pretty frightening stuff, some of it. Magic, magic, magic, witchcraft, which I'm about to inquire about. The occult, ghosts, things of that sort. James Templar, my guest, president of the International Guild of Occult Sciences College and Research Society in Palm Springs. Hope you're buckled in, and we'll get back to him in just a moment.
+We are in the nighttime, and this is an appropriate subject for the nighttime. It's pretty frightening stuff, some of it. Magic, magic, magic, witchcraft, which I'm about to inquire about. The occult, ghosts, things of that sort. James Templar, my guest, president of the International Guild of Occult Sciences College and Research Society in Palm Springs. Hope you're buckled in, and we'll get back to him in just a moment.
 
 And now back to James Templar. And are you there, James?
 
@@ -836,7 +836,7 @@ Oh, hello, Mister Bell. Hi there. This is from Barstow, California.
 Barstow. All right, the Barstow Triangle. Yes, indeed.
 
 [00:42:59] Caller 15:  
-Yes, I was just interested in about dreams. You know, if Mister Templar, you know, has I know he has some kind of understanding with these dreams. I'm just curious to know because I do. I had a few dreams, especially he mentioned about this book about the man. There's something going on a mass exodus in New York City. And I had a dream like that a few months ago, that I was driving into over the Aransas Bridge, and I discovered this crazy. While I was going in, there was millions of people coming out, and I didn't know what the heck was going on. And this, this brings back a memory, you know. I said that's weird, you know.
+Yes, I was just interested in about dreams. You know, if Mister Templar, you know, has I know he has some kind of understanding with these dreams. I'm just curious to know because I do. I had a few dreams, especially he mentioned about this book about the man. There's something going on a mass exodus in New York City. And I had a dream like that a few months ago, that I was driving into over the Verrazzano Bridge, and I discovered this crazy. While I was going in, there was millions of people coming out, and I didn't know what the heck was going on. And this brings back a memory, you know. I said that's weird, you know.
 
 And then I had another dream one time before this earthquake in 7.6 we had here, and about three weeks before that, I dreamt that there was a big earthquake here. I looked out the window and I've seen everything crumbling down. My house wasn't going down. It was really weird. It was a dream. And then this actually happened, but thank God there was no damage here, you know. So I was just curious to know if there's any kind of connection with dreams.
 
@@ -853,16 +853,16 @@ After having had your first experience? Yeah, what would you do?
 Take precautions. I don't know.
 
 [00:44:27] Art Bell:  
-Well, I said now you saw yourself being killed. Would you would you wake up quickly and leave the state, get the hell out of the area? Would you actually, in other words, what I'm trying to find out is, would you act now, having seen it happen once? Would you act on your dream?
+Well, I said now you saw yourself being killed. Would you wake up quickly and leave the state, get the hell out of the area? Would you actually, in other words, what I'm trying to find out is, would you act now, having seen it happen once? Would you act on your dream?
 
 [00:44:42] Caller 15:  
-I probably would, but my problem is I'm confined here because I got a an elderly mother, you know, and I'm stuck, you know. So I'm in a situation where I can't move. I wasn't being killed actually; it was just.
+I probably would, but my problem is I'm confined here because I got an elderly mother, you know, and I'm stuck, you know. So I'm in a situation where I can't move. I wasn't being killed actually; it was just.
 
 [00:44:54] Art Bell:  
 No, I understand that. I was pushing it to the limit to see if you would act on what you believe to have happened to you. Thank you very much, Mr. Templar. Comments?
 
 [00:45:02] James S. Templar:  
-Yes, dreams are very deceptive. You have to do it like any other discipline, and that means you have to write down, see if they happen in your life, and follow it through. Most of most dreams are our minds releasing, and it's a tension thing, and so forth. There's not much credit you can give to dreams unless you're actually following them, seeing if things happen in your.
+Yes, dreams are very deceptive. You have to do it like any other discipline, and that means you have to write down, see if they happen in your life, and follow it through. Most dreams are our minds releasing, and it's a tension thing, and so forth. There's not much credit you can give to dreams unless you're actually following them, seeing if things happen in your.
 
 [00:45:19] Art Bell:  
 Oh yeah, without something flashing at the top of the dream saying " real dream, real dream."
@@ -880,7 +880,7 @@ You can't discern the difference. The idea is there are techniques. We have a lo
 When I was a kid, I was convinced when my dad would turn the light off that there were, of course, like other kids, monsters in the closet, monsters under my bed. And you're telling me, in a way, there are monsters.
 
 [00:46:00] James S. Templar:  
-Well, not not not really. What I'm saying is that you have to learn how to discern what is real and not, and that comes from training and from learning.
+Well, not really. What I'm saying is that you have to learn how to discern what is real and not, and that comes from training and from learning.
 
 [00:46:09] Art Bell:  
 There's a lot of popular literature out about monsters, evil creatures, genetic mutants, things from other planets that chew up, defile human beings, cut them up, rip them to shreds, that sort of thing. Do you think such a beast exists?
@@ -951,7 +951,7 @@ Okay. The first one I want to ask him or ask him to go on about here once I get 
 And second of all, I want to ask him a little bit about what I call premonies or premonitions. When you don't, it's hard to explain it. Maybe he can get a better or explain it better than I can. When you get, you know something's going to happen, but it's not a little voice that tells you, and it's not. It's one of those things that are kind of hard to happen, but if you become accustomed to them and act on them. A lot of times, I'd say 90% of time, these things actually happen.
 
 [00:48:51] Art Bell:  
-All right, sir, we're going to have to hold it there, and I'm going to enlarge. We'll take his last one first. People, Mr. Templar, who have learned to act on their intuition-if you want to call it that-or premonition, if you want to call it that-they've learned to cultivate it and act on it. Are these the people in this world, Mr. Templar, who are successful and generally excel a bunt or are seen to be unreasonably lucky and excel?
+All right, sir, we're going to have to hold it there, and I'm going to enlarge. We'll take his last one first. People, Mr. Templar, who have learned to act on their intuition-if you want to call it that-or premonition, if you want to call it that-they've learned to cultivate it and act on it. Are these the people in this world, Mr. Templar, who are successful and generally excel, or are seen to be unreasonably lucky and excel?
 
 [00:49:16] James S. Templar:  
 Very, very much so. And if you notice, if you read any type of literature, and people are real successful investors and so forth, they tend to have this little voice talking to them, telling them to do this or do that, and they feel a common thing is the gut reaction. I feel it in my gut and most very successful people have went to put a heavy amount of emphasis on these areas of their lives. And we all have this. How many times have we reached for the phone and it rings? Or you know, the stories are just endless of people that feel a relative dying.
@@ -966,7 +966,7 @@ That is correct, and a lot of people have saved their lives like that. How many 
 Oh yes, real bad.
 
 [00:50:14] James S. Templar:  
-Oh yes, and these are these are the warning signals that you get from your mind telling you something is going to happen. How many times have you go out and you lost your keys to your car and it takes you two minutes to find it, and then all of a sudden you're driving down the road and there's an accident there that happened two minutes ago. These are all the psychic tools that are not scary. They're not anything gray, occult, or hooked up into weird areas. These are forces that you should learn how to use so you can better your life,
+Oh yes, and these are the warning signals that you get from your mind telling you something is going to happen. How many times have you go out and you lost your keys to your car and it takes you two minutes to find it, and then all of a sudden you're driving down the road and there's an accident there that happened two minutes ago. These are all the psychic tools that are not scary. They're not anything gray, occult, or hooked up into weird areas. These are forces that you should learn how to use so you can better your life,
 
 [00:50:38] Art Bell:  
 Mr. Templar. I actually do that, and unfortunately, though, I must admit that more times than not, I've been in a position of saying, "Damn it! You know, I knew this was wrong. I knew I shouldn't have done this. I had the feeling, but like an idiot, I went ahead anyway." And so you're kicking yourself around.
@@ -1011,7 +1011,7 @@ It's a very human thing to do, Mr. Templar.
 You know, if the Bible works for you, great. As I said, I'm not on a tirade against Christianity.
 
 [00:52:40] Art Bell:  
-Well, I know there are going to be some that that have heard it that way, and so on their behalf, I thought I'd get you. All right, to the telephones again. Then on the first time caller line, you're on the air. Good morning.
+Well, I know there are going to be some that have heard it that way, and so on their behalf, I thought I'd get you. All right, to the telephones again. Then on the first time caller line, you're on the air. Good morning.
 
 [00:52:55] Caller 19:  
 Good morning.
@@ -1034,7 +1034,7 @@ All right.
 [00:53:05] Caller 19:  
 All right. I've been involved with law enforcement now for about 16 years, and the type of covens and witchcraft that are being talked about are more widespread, I believe than your guest would indicate. I've also had to do some background and some studying on the subject.
 
-I wanted to say one thing about Mister Crowley. He was described by your guest as a as a witch. One thing that's not widely known, I guess, unless you go into his background, is that the type of witchcraft he was involved in was and I won't get graphic, but it was sadistic. It was sexual. It was, as a matter of fact, it was so extreme that he lost a son.
+I wanted to say one thing about Mister Crowley. He was described by your guest as a witch. One thing that's not widely known, I guess, unless you go into his background, is that the type of witchcraft he was involved in was and I won't get graphic, but it was sadistic. It was sexual. It was, as a matter of fact, it was so extreme that he lost a son.
 
 [00:53:59] Art Bell:  
 All right, we're really getting an awful lot of ground here to cover, sir. Hold on, just
@@ -1043,13 +1043,13 @@ All right, we're really getting an awful lot of ground here to cover, sir. Hold 
 All right. That's my question. My question for him is this: He's talked about having success in dealing with these things. My question is, what does he do? The authority does he use when he comes up against this that finds himself able to prevail?
 
 [00:54:21] Art Bell:  
-All right, thank you. And a good question it is, Mr. Bell. By what authority do you challenge any of these beings or attempt to help anybody free themselves of such a possession?
+All right, thank you. And a good question it is, Mr. Templar. By what authority do you challenge any of these beings or attempt to help anybody free themselves of such a possession?
 
 [00:54:35] James S. Templar:  
 Again, most people use traditions that they're involved in. Traditions means whatever belief systems. Some people use Egyptian god form energy. You can use Celtic. You can use Nordic. You use energy forms to combat them with, and they're very effective. In terms of Crowley and so forth, I have no use for Crowley. I don't like his magic. I don't like his writings or anything else. He has survived, and I have absolutely no use for him or his writings. And in terms of Satanic crime, you better start watching these ministers that are molesting hundreds of children instead of and the renegade.
 
 [00:55:08] Art Bell:  
-I know we have in fact there's a story about a priest molesting children who did it here in Las Vegas back in the '60s I think it was and that's running in the news right now. So it does happen, but again in defense of them, the priesthood that is there are there are very few that do it, and when they do, it's a great big story.
+I know we have in fact there's a story about a priest molesting children who did it here in Las Vegas back in the '60s I think it was and that's running in the news right now. So it does happen, but again in defense of them, the priesthood that is there are very few that do it, and when they do, it's a great big story.
 
 [00:55:28] James S. Templar:  
 As far as I'm aware, there's never been one Satanist brought to trial that has been convicted of killing babies, doing all these things you hear about. You know the Christians did this to the Jews when initially, and they accuse them of being baby killers and everything else. And quite frankly, law enforcement is so ignorant in this field that they can't really judge one thing from another. So you're saying it really means nothing.
@@ -1070,7 +1070,7 @@ I'd like to say we are watching. We find anybody involved in these practices. We
 I understand. Listen, if this were a few hundred years ago, and we were in New England, would we be hearing about you getting warm toes soon?
 
 [00:56:35] James S. Templar:  
-I'm sure would. I mean, it killed enough of people, millions.
+I'm sure it would. I mean, it killed enough of people, millions.
 
 [00:56:38] Art Bell:  
 All right, line three. You're on the air. Good morning.
@@ -1103,7 +1103,7 @@ Sexually attacked?
 Yes.
 
 [00:57:43] James S. Templar:  
-Now that that's a pure demonic attack. That really has no connection to the aliens, unless they're intertwined, which is what we're investigating. But that's a very typical demonic attack.
+Now that's a pure demonic attack. That really has no connection to the aliens, unless they're intertwined, which is what we're investigating. But that's a very typical demonic attack.
 
 [00:57:53] Caller 20:  
 It is, huh? That's bad news. I didn't want to hear that.
@@ -1162,13 +1162,13 @@ Well, a warlock is a negative term. It generally means a liar, deceiver. It's on
 [01:01:43] Art Bell:  
 All right. Here we go again. First time caller line. You're on the air with James Templar and Art Bell in Las Vegas. Good morning.
 
-[01:01:49] Caller 21 (Patty O'Neill):  
+[01:01:49] Caller 21 (Patty):  
 Good morning. This is Patty O'Neill calling from Ogden, Utah.
 
 [01:01:52] Art Bell:  
 Yes. Hi, Patty.
 
-[01:01:53] Caller 21 (Patty O'Neill):  
+[01:01:53] Caller 21 (Patty):  
 Hi. I just want to make a comment. I have to agree with Mister Templar. I am not a Christian. I went to Egypt. I was married in Egypt, and I think you have to look at the fact that it has to do with cultural chauvinism, and it has to do with European and Anglo people forcing their particular philosophy on people of color all over the world, and that's the comment that I want to make, and that Americans need to do much more reading in terms of history of their country and other people's country, also in terms of religion.
 
 Any kind of person is not a Christian; they're considered somebody who's involved in satanic worship. And these religions have been in existence many thousands of years before Christianity.
@@ -1176,7 +1176,7 @@ Any kind of person is not a Christian; they're considered somebody who's involve
 [01:02:33] Art Bell:  
 Do you believe in magic, ma'am?
 
-[01:02:35] Caller 21 (Patty O'Neill):  
+[01:02:35] Caller 21 (Patty):  
 Yes, I believe that it's possible, and I believe that there's good and that there's there is evil. But I believe that there's good and evil in the human heart, and I believe that racism and sexism and class elitism are things that we need to deal with if we're going to deal with anything. Not to say that other things do not exist.
 
 [01:02:52] Art Bell:  
@@ -1213,7 +1213,7 @@ Las Vegas.
 All right. Go ahead.
 
 [01:04:10] Caller 22:  
-I'm also a Christian, and I have a question for Mr. Templar. Is I think he's wrong on his facts about the Christians and the and the Christians didn't do the persecuting. The actually the pagans did. And what happened is in 300 AD, King Constantine. who was a Roman citizen, merged with the Christians, and he made like a pact with Christianity. And in doing this, the persecution that was done was done by him trying to convert the other Christians into this new belief or this new conversion that he had in 300 A.D. That's what was going on there, and so actually it was the.
+I'm also a Christian, and I have a question for Mr. Templar. Is I think he's wrong on his facts about the Christians and the Christians didn't do the persecuting. The actually the pagans did. And what happened is in 300 AD, King Constantine. who was a Roman citizen, merged with the Christians, and he made like a pact with Christianity. And in doing this, the persecution that was done was done by him trying to convert the other Christians into this new belief or this new conversion that he had in 300 A.D. That's what was going on there, and so actually it was the.
 
 [01:04:56] James S. Templar:  
 Well, I mean, you can get into history ad infinitum here, and it's a long discussion. But right now we have a religious war going on in Yugoslavia, and it's the Christians that are massacring the Muslims. There are they estimate there's 50,000 women being raped. This is what Christianity is doing. Now, if you can't say that this is untrue, that's a religious war. You better talk to the Muslims to find out who was butchered and how many so-called witchcraft.
@@ -1234,13 +1234,13 @@ Typical Christian.
 All right. Well, thank you. Yeah, he kind of tripped himself up there a bit. It is true that in the name of religion or religious differences, there are wars that go on all over the world, Mr. Templar, not just initiated or prosecuted by Christians, but by many faiths, right?
 
 [01:05:54] James S. Templar:  
-Well, this is true, of course. As he said, everyone's guilty, and paganism was not the perfect religion either. And I don't want to, I don't want to say that. I'm just saying that we need to get onto something that works, and if whatever works for you, that doesn't hurt other people.
+Well, this is true, of course. As he said, everyone's guilty, and paganism was not the perfect religion either. And I don't want to say that. I'm just saying that we need to get onto something that works, and if whatever works for you, that doesn't hurt other people.
 
 [01:06:06] Art Bell:  
 All right. Line one. You're on the air in Las Vegas with James Templar and Art Bell. Hi.
 
 [01:06:10] Caller 23:  
-Hi, good. Good morning, Mr. Templar. I'd like to get to some of the scientific things you're discussing in the first hour. Huh. You mentioned the helmets for protecting against, I assume, telepathic type impulses from the
+Hi, good. Good morning, Mr. Templar. I'd like to get to some of the scientific things you were discussing in the first hour. Huh. You mentioned the helmets for protecting against, I assume, telepathic type impulses from the
 
 [01:06:30] Art Bell:  
 No, against abductions. He said.
@@ -1252,19 +1252,19 @@ Plans. Right. Yeah. And the argon guns interfering with the UFOs.
 All right. What is your exact question, actually?
 
 [01:06:43] Caller 23:  
-Helm ranks and so on. Correct. Well, the thing I'm getting to is that much of what you said in that first hour is verified or confirmed in a book called the Montauk Project by Preston B. Nichols, and I wondered if you're familiar with his work.
+Wilhelm Reich and so on? Correct. Well, the thing I'm getting to is that much of what you said in that first hour is verified or confirmed in a book called the Montauk Project by Preston B. Nichols, and I wondered if you're familiar with his work.
 
 [01:07:05] James S. Templar:  
 I'm not familiar with that book.
 
 [01:07:06] Caller 23:  
-No. Well, it's interesting because it says you know covers just about everything you were saying, and in addition, you might want to check it out. It has because you mentioned something really major problem in the universe as a whole right now that it was kind of unstable, and indicates in there that there is a rift in the space-time continuum between 1943 and 1983, which was a result of the Philadelphia Experiment at the at the '43 end.
+No. Well, it's interesting because it says you know covers just about everything you were saying, and in addition, you might want to check it out. It has because you mentioned something really major problem in the universe as a whole right now that it was kind of unstable, and indicates in there that there is a rift in the space-time continuum between 1943 and 1983, which was a result of the Philadelphia Experiment at the '43 end.
 
 [01:07:45] Art Bell:  
 All right. Well, he's covering an awful lot of territory there, Mr. Templar. As a rift during those years in the space-time continuum produced by whatever.
 
 [01:07:57] James S. Templar:  
-Well, there's a lot of things that have happened. Again, it's really hard to document that that those actual experiments did anything. There's a lot of different experiments going on, and there's a lot of manifestations that are going on now that are in such great quantities that something has happened between the between the spirit world and this regular world, and the alien, you know, everything is coming together as ahead here, and but there are devices that have been used for many many years that radionics type devices and these so forth that have been proven to have all sorts of different effects. And there's nothing-it's science. There's nothing great occultness about it.
+Well, there's a lot of things that have happened. Again, it's really hard to document that those actual experiments did anything. There's a lot of different experiments going on, and there's a lot of manifestations that are going on now that are in such great quantities that something has happened between the spirit world and this regular world, and the alien, you know, everything is coming together as ahead here, and but there are devices that have been used for many many years that radionics type devices and these so forth that have been proven to have all sorts of different effects. And there's nothing-it's science. There's nothing great occultness about it.
 
 [01:08:33] Art Bell:  
 Will science and the occult ever absolutely meet in the sense that science will be able to verify what so many say about the occult?
@@ -1336,7 +1336,7 @@ From what I've understood, well, that he's not come through on his deal on many 
 No, you can't pull that with me, man. It doesn't work like that. Every time somebody,
 
 [01:11:13] James S. Templar:  
-We don't really really care who will prove any prove anything to anybody. It's really unimportant of proving. That's into your little mindset, not ours.
+We don't really care who will prove anything to anybody. It's really unimportant of proving. That's into your little mindset, not ours.
 
 [01:11:21] Caller 25 (Shane):  
 No, that's the problem. You cannot prove anything you have said.
@@ -1375,7 +1375,7 @@ Yeah, I knew it. You got a book?
 We sell all sorts of things. We're a nonprofit organization, and we have no gripes about any of that. Our profits go into doing our further research and teaching, and we have all sorts of items we sell-books and authors and everything else. We have no gripes about that. Are you a communist? You don't believe in the system, is that right?
 
 [01:12:18] Caller 25 (Shane):  
-You're non you're nonprofit, but you do this for a living.
+You're nonprofit, but you do this for a living.
 
 [01:12:22] James S. Templar:  
 Of course, healthy United Way who paid its $400,000, I believe.
@@ -1414,7 +1414,7 @@ Oh.
 And anyway, your question was
 
 [01:13:53] Caller 26:  
-Psychic mediums like Sylvia Browne and George Anderson. Yeah. You know, they're in a lot of books and on television and so forth. Are they are they real, genuine mediums? Can they put me in touch with someone who's died or what?
+Psychic mediums like Sylvia Browne and George Anderson. Yeah. You know, they're in a lot of books and on television and so forth. Are they real, genuine mediums? Can they put me in touch with someone who's died or what?
 
 [01:14:07] Art Bell:  
 That is a good question. Thank you, Mr. Templar.
@@ -1473,7 +1473,7 @@ Are you holding together through all this barrage?
 I'm enjoying it.
 
 [01:16:39] Art Bell:  
-Good. Well, then here's here comes some more enjoyment. On the, well, you have been wild card line three. You're on the air with James Templar in Las Vegas.
+Good. Well, then here comes some more enjoyment. On the, well, you have been wild card line three. You're on the air with James Templar in Las Vegas.
 
 [01:16:49] Caller 28:  
 Yes, I want to ask Mr. Templar if would he say that our former our government in the form that we know it is Satanism or a cult and is so? Does he have a plan how to be protected from it?
@@ -1509,13 +1509,13 @@ Generally, it seems like that. It seems that they have experimented with this so
 Do you foresee maybe a possible termination of this experiment? Maybe according to John Lear, like around the turn of the century,
 
 [01:18:22] James S. Templar:  
-Something's going to happen. We have are coming into us in about ten years. We're not sure how violent or what's going to happen with it and so forth. As of this time,
+Something's going to happen. We are coming into this in about ten years. We're not sure how violent or what's going to happen with it and so forth. As of this time,
 
 [01:18:31] Caller 29 (Chris):  
 Do you think that maybe human beings have become maybe something gone awry, and perhaps something that the aliens or whatever might fear or perhaps dread?
 
 [01:18:41] James S. Templar:  
-Well, I don't think you know, considering how the humans are acted in general, you know, them not having too much respect for us is pretty normal. I mean, we're destroying this planet. We really don't keep care of anything. Our society really hasn't built much, so they probably look at us as a lower life form, as we look at a person or an animal, I should say, in the in the zoo.
+Well, I don't think you know, considering how the humans are acted in general, you know, them not having too much respect for us is pretty normal. I mean, we're destroying this planet. We really don't keep care of anything. Our society really hasn't built much, so they probably look at us as a lower life form, as we look at a person or an animal, I should say, in the zoo.
 
 [01:19:00] Caller 29 (Chris):  
 Well, I understand that our technology is advanced far enough that we might be able to, you know, do something about what's happening. But is it true that maybe we might be just being spoon fed the technology, and that there is vast technology available to us that we're not even aware of?
@@ -1561,7 +1561,7 @@ Yes, I'm calling from Chula Vista.
 Chula Vista.
 
 [01:22:59] Caller 30:  
-And I was wondering if Mr. Templar had any comment on Ouija boards as like in use as a medium. And I'm sure you might have a couple of comments. All right, and I'll wait for my sir off the air.
+And I was wondering if Mr. Templar had any comment on Ouija boards as like in use as a medium. And I'm sure you might have a couple of comments. All right, and I'll wait for my answer off the air.
 
 [01:23:09] Art Bell:  
 Humorous, sir. Thank you. Yeah, why don't you go ahead and spend a moment or so on Ouija boards? What should people that have them in the house do with them, or not do with them?
@@ -1603,7 +1603,7 @@ Okay. Do I have a question? Right. Okay. I'm surprised that I got through.
 I understand. Just gather yourself together and go ahead and ask.
 
 [01:24:41] Caller 31:  
-Okay. What I want is that Okay. Like I have I have been having dreams and nightmares, okay, and like I know it's something around me, but I don't know what it is. But the dream that I had, like I was going down my steps, and in and when I was going down steps, like it was God, he had his arms around me, but it was this big black dog, and this black dog was looking at me, and I told the dog, if you was a good person, you can be with God also too.
+Okay. What I want is that Okay. Like I have been having dreams and nightmares, okay, and like I know it's something around me, but I don't know what it is. But the dream that I had, like I was going down my steps, and in and when I was going down steps, like it was God, he had his arms around me, but it was this big black dog, and this black dog was looking at me, and I told the dog, if you was a good person, you can be with God also too.
 
 And then God said that that couldn't possibly be my child, and the dog looked at me, but then after that the dog came all the way through the back of my window, okay. Then after that it opened my door, my door is always locked, so I don't know how the dog got in, but I was dreaming that the dog was over me, and I was talking in my dream, you know, and I could hear myself talking to trying to wake up, but I was saying that the dog was saying, "I will get you, I will get you. You're not ready to fight. I will get you."
 
@@ -1656,13 +1656,13 @@ Yeah, well, I think you know we live in a very people have constant thought form
 Yeah, I guess I was trying to say again: is it not possible that these things that we regard as spirits and things from other worlds are creations of our own, the negative side of our own subconscious?
 
 [01:28:08] James S. Templar:  
-It is, and a large portion of them are. How much we really don't know, but the mind does create these type of things, and how much of the mass thinking of millions of people thinking on one creates young and the universal consciousness that went into a lot of this.
+It is, and a large portion of them are. How much we really don't know, but the mind does create these type of things, and how much of the mass thinking of millions of people thinking on one creates Jung and the universal consciousness that went into a lot of this.
 
 [01:28:25] Art Bell:  
 All right. Good morning, on the first-time caller line, you're on the air. Where are you calling from, please?
 
 [01:28:29] Caller 32:  
-Ah, Cruces,
+Las Cruces,
 
 [01:28:30] Art Bell:  
 Las New Mexico.
@@ -1713,7 +1713,7 @@ Well, thank you, gentlemen.
 Thank you, sir, Mr. Templar. Are there people that can read our minds?
 
 [01:29:39] James S. Templar:  
-Yes, there are psychics that can that can actually do that, and you can implant thoughts in people and all sorts of things.
+Yes, there are psychics that can actually do that, and you can implant thoughts in people and all sorts of things.
 
 [01:29:45] Art Bell:  
 You can implant thoughts in people. Give me an example. Something they would then regard as their own brainstorm, that sort of thing.
@@ -1839,7 +1839,7 @@ Well, basically, real simply, he's talking about the fact that we have three ind
 Yeah, but less and less in America these days. All right, sir. Thank you. So three separate minds, Mr. Templar. Line one, you're on the air in Las Vegas with James Templar. Good morning.
 
 [01:35:10] Caller 35:  
-Yeah. Good morning. Ever since 1988, we've had more sightings of UFOs in world history, and I just like to know. And I, I think this is a legitimate question to ask. Everyone looks at an alien and with big eyes, and could this be the Antichrist?
+Yeah. Good morning. Ever since 1988, we've had more sightings of UFOs in world history, and I just like to know. And I think this is a legitimate question to ask. Everyone looks at an alien and with big eyes, and could this be the Antichrist?
 
 [01:35:29] Art Bell:  
 All right, thank you.
@@ -1851,7 +1851,7 @@ I really don't know. We really don't know anything about these entities.
 No, but I will ask and follow up on what he said. He's right. In recent years, the number of sightings of UFOs and abductions and all the rest of it-all this has gone wild, right? Or the media simply reports it more. But it does seem like it's kind of really gone up. Is that because we've got a sensationalist media looking for stories like this, or is it because these things are really increasing?
 
 [01:36:02] James S. Templar:  
-Let's go. These things are increasing. As I stated, there's the there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next ten years are really important.
+Let's go. These things are increasing. As I stated, there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next ten years are really important.
 
 [01:36:16] Art Bell:  
 And you claim, don't you, that magic or sorcery or witchcraft can pull us out, can save us?
@@ -1863,7 +1863,7 @@ Yes, it can. It's using our organization is geared away from a lot of this philo
 All right, let me hit you with a couple of today's problems: crime, violent crime, up terribly, people killing each other, chopping each other up, doing each other in for sneakers-that sort of thing-truly to some really evil behavior, Mr. Templar. What could magic, sorcery, witchcraft, or the occult do to stem this?
 
 [01:36:59] James S. Templar:  
-Well, you know, the problem is is being depowered is what the problem is. So people go into perversion to empower themselves because we've given away our power to the police, to the judges, to the lawyers, to the doctors. We're all basically corrupt, and they've achieved absolutely nothing. So to gain this power back that we've lost, we rape, rob, and what else? The perversions we can get involved in. If you re-empowered yourself and channeled your energies into manifesting what you wanted in life, you would need to have to go through these things. You wouldn't even need any of the services of those people.
+Well, you know, the problem is is being depowered is what the problem is. So people go into perversion to empower themselves because we've given away our power to the police, to the judges, to the lawyers, to the doctors. We're all basically corrupt, and they've achieved absolutely nothing. So to gain this power back that we've lost, we rape, rob, and what else? The perversions we can get involved in. If you re-empowered yourself and channeled your energies into manifesting what you wanted in life, you wouldn't need to have to go through these things. You wouldn't even need any of the services of those people.
 
 [01:37:31] Art Bell:  
 Yeah, if wishes were fishes. But how, in other words, how can what you know be applied to change the trend?
@@ -1904,10 +1904,10 @@ All right, sir. Thank you. Mr. Templar, What would you tell that gentleman? Coul
 Well, it's real difficult, but I mean, generally the way it's done, pretty much from all the cases and all the authors that are written on this subject, is you have to go through some hypnosis because everything is still in your mind, and you have to be able to bring those out, and you have protective elements that wouldn't allow this to come to your normal consciousness.
 
 [01:40:30] Art Bell:  
-True, Mr. Templar, that through regressive hypnosis, people relate things that they couldn't otherwise have knowledge of. And why is that not accepted by the larger community as proof?
+It is true, Mr. Templar, that through regressive hypnosis, people relate things that they couldn't otherwise have knowledge of. And why is that not accepted by the larger community as proof?
 
 [01:40:43] James S. Templar:  
-Well, I'm not really sure because hypnosis is pretty much considered. I mean, they've used it in law cases and everything else as a fair. But again, it's like everything else; you can't repeat it 100 of the time, so is considered not a science.
+Well, I'm not really sure because hypnosis is pretty much considered. I mean, they've used it in law cases and everything else as a fair. But again, it's like everything else; you can't repeat it 100% of the time, so it's considered not a science.
 
 [01:40:55] Art Bell:  
 So, unless it's completely repeatable, science scoffs.
@@ -1916,7 +1916,7 @@ So, unless it's completely repeatable, science scoffs.
 That's correct.
 
 [01:40:59] Art Bell:  
-But still, in the in the realm of science, people with languages that they don't know and knowledge they couldn't possibly have would seem to be some sort of hard proof.
+But still, in the realm of science, people with languages that they don't know and knowledge they couldn't possibly have would seem to be some sort of hard proof.
 
 [01:41:10] James S. Templar:  
 You would, and this can happen with many, many people. It's not the odd situation, and as we said, these have to be researched and put more energy into it.
@@ -1940,7 +1940,7 @@ I wanted to ask Mr. Templar, does he believe in Satan and his demons?
 Well, Satan is part of a specific belief system of Christianity. There are demons and there's negative forces out there, but Satan is only really comes from the Bible.
 
 [01:42:44] Caller 37:  
-Because I heard you mentioning a lot of times spirit world. Then who is who is the spirit world?
+Because I heard you mentioning a lot of times spirit world. Then who is the spirit world?
 
 [01:42:49] James S. Templar:  
 Well, there are demon entities out there. There are positive and negative forces.
@@ -1970,7 +1970,7 @@ Well, you know, there's a whole spirit world. Christianity is only two thousand 
 Okay, because I'm thinking about like the Israelites were commanded not to go after other gods, and if a prophet or a dreamer of dreams said, "Let's go after these other gods," that that person would be stoned to death. And I kind of you didn't know how to label yourself as to what you should be called.
 
 [01:43:51] Art Bell:  
-Well, how many how many healed and partially healed wounds are on your forehead, Mr. Templar?
+Well, how many healed and partially healed wounds are on your forehead, Mr. Templar?
 
 [01:43:58] James S. Templar:  
 Well, the love God has a lot of disciples that are filled with hate.
@@ -2018,13 +2018,13 @@ Did you get all that, Mister Templar?
 Yeah, I did. I mean, you can use. You know, it's like a. You know, it's the difference between being a caveman and going after a proper divination system and somebody who's more of a scientist. There are just better ways of doing it. Some people, like anything else, have some natural abilities. They pulled in something interesting, and this is usually the exception rather than the rule.
 
 [01:45:42] Art Bell:  
-There are amateurs, and there are pros, is another way to put that, Mamie.
+There are amateurs, and there are pros, is another way to put that, ma'am.
 
 [01:45:46] Caller 38 (Bonnie):  
 I'd rather be talking about real UFOs like George Green does instead of this malarkey.
 
 [01:45:51] Art Bell:  
-All right. Well, you know, I think that she should be cautioned by for calling it malarkey because whether it's George Green or John Lear or any of the other ufologists, most of them will talk of connections. Some of them more extensively than others, but many of the ufologists feel there are connections to exactly the kind of thing you're talking about, Mr. Templar. Because I've interviewed a lot of them, I know. Line two, you're on the air in Las Vegas with James Templar. Good morning.
+All right. Well, you know, I think that she should be cautioned for calling it malarkey because whether it's George Green or John Lear or any of the other ufologists, most of them will talk of connections. Some of them more extensively than others, but many of the ufologists feel there are connections to exactly the kind of thing you're talking about, Mr. Templar. Because I've interviewed a lot of them, I know. Line two, you're on the air in Las Vegas with James Templar. Good morning.
 
 [01:46:23] Caller 39 (Bill):  
 Hi, Art. This is Bill from Las Vegas.
@@ -2096,7 +2096,7 @@ We don't have Encyclopaedia Britannica is is a is a Christian.
 It really doesn't have any documentation. No books have really survived. We got bits and pieces of records. We're trying to interpret all sorts of things, and it's you know the validity, as he said, every religion depends on a belief, just like paganism does. And if it works, you're fine. But to try and make it scientific, whether it's pagan or Christianity, is a fool's errand.
 
 [01:48:19] Caller 39 (Bill):  
-Well, I think I think it's a lot more documented than what you're trying to make a lot of people believe in, and I think you're leading people right down to the path of hell. And unfortunately, you're doing a good job because you know you're deceiving a lot of people that happen to not have studied into it at all.
+Well, I think it's a lot more documented than what you're trying to make a lot of people believe in, and I think you're leading people right down to the path of hell. And unfortunately, you're doing a good job because you know you're deceiving a lot of people that happen to not have studied into it at all.
 
 [01:48:39] Art Bell:  
 All right, thank you very much, caller. Well, that was the kind of caller that your talk show host warned you about, Mr. Templar. You're leading all of us down to hell, the path to hell, and you must have at some of your quiet moments concerns that you might be doing that.
@@ -2129,7 +2129,7 @@ And what was the message?
 The message was that says your parents were both military, and so on.
 
 [01:49:49] Art Bell:  
-Oh, I know your voice. You've called all the time. You're not even a first time caller. In fact, you're a big fake. Goodbye. I'm Mr. Templar. I've become very good with voices. Not nothing psychic about it. I know his voice. He's a complete idiot. Line three, you're on the air. Good morning.
+Oh, I know your voice. You've called all the time. You're not even a first time caller. In fact, you're a big fake. Goodbye. Mr. Templar, I've become very good with voices. Nothing psychic about it. I know his voice. He's a complete idiot. Line three, you're on the air. Good morning.
 
 [01:50:04] Caller 41:  
 Hi, Mr. Templar.
@@ -2297,7 +2297,7 @@ Oh, what a neat observation!
 And the other one, the African American sounding lady who was having bad dreams in her apartment ever since she moved in there. I think she ought to check and see if someone was maybe killed in there or died in that particular apartment. And I'm done.
 
 [01:56:32] Art Bell:  
-All right, thank you. Well, one thing at a time. First of all, his point that if you're following somebody, tailing them, never ever look at the back of their head. That that will somehow tip them off psychically. Anything to that, you think, Mr. Templar?
+All right, thank you. Well, one thing at a time. First of all, his point that if you're following somebody, tailing them, never ever look at the back of their head. That will somehow tip them off psychically. Anything to that, you think, Mr. Templar?
 
 [01:56:45] James S. Templar:  
 Of course. And you know, this just is another point where this type of philosophy is used all constantly throughout society. I mean, if you look at the occult references throughout all of society, you see that you know they call people the Wizard of Wall Street. The word magic is used constantly. This is very much in everyone's consciousness, and these basic psychic things are proven and recognized by almost everyone.
@@ -2306,7 +2306,7 @@ Of course. And you know, this just is another point where this type of philosoph
 Does Michael Milken have great psychic power?
 
 [01:57:10] James S. Templar:  
-He probably has a psychic energy around him that that gives him success in business.
+He probably has a psychic energy around him that gives him success in business.
 
 [01:57:15] Art Bell:  
 Well, then, what? Why did he miss the part where he got caught?
@@ -2338,7 +2338,7 @@ Well, I, I, you are not alone.
 [01:58:34] Caller 44:  
 One of them is that he seems to mix superstition and psychic phenomena and UFOs and pop psychology and a number of other different fields which seem unrelated, and he balls them into one big little ball there, and he manufactures his own religion.
 
-And I feel he's doing an injustice to Christianity when he says that Christians are responsible for the murdering in Yugoslavia. Obviously, if they're Christians, they're going to follow the teachings of Christ, and Christ has his own injunction to Christians on how to handle their enemies. I don't have to tell you what that is. He told he told them to love their enemies and not go out and slaughter them. So he doesn't make a differentiation between Christianity as a political movement and Christianity as a religious faith. And I feel that he's really not taking into consideration the proper evidence for the Christian faith. I think if he would, he'd probably come to a different conclusion, which leads me to my last question.
+And I feel he's doing an injustice to Christianity when he says that Christians are responsible for the murdering in Yugoslavia. Obviously, if they're Christians, they're going to follow the teachings of Christ, and Christ has his own injunction to Christians on how to handle their enemies. I don't have to tell you what that is. He told them to love their enemies and not go out and slaughter them. So he doesn't make a differentiation between Christianity as a political movement and Christianity as a religious faith. And I feel that he's really not taking into consideration the proper evidence for the Christian faith. I think if he would, he'd probably come to a different conclusion, which leads me to my last question.
 
 [01:59:35] Art Bell:  
 No, that's very well said and deserves a bit of a response. Well, hold on a moment, sir. I want the response. Are you indicting without thinking it all the way through, Mister Templar?
@@ -2383,7 +2383,7 @@ Well, that's the whole point. You see, an objective person has a threshold of ev
 I believe in investigating everything, and you believe in investigating nothing.
 
 [02:00:49] Caller 44:  
-Read a book called Evidence and a Verdict. World for two thousand years. Read a book that that's entitled Evidence that Demands a Verdict, and then you can tell me that my faith is.
+Read a book called Evidence That Demands a Verdict. World for two thousand years. Read a book that's entitled Evidence That Demands a Verdict, and then you can tell me that my faith is.
 
 [02:01:01] James S. Templar:  
 I don't need some biblical nonsense forced down my throat. If you're so attached to yourself,
@@ -2392,7 +2392,7 @@ I don't need some biblical nonsense forced down my throat. If you're so attached
 No, no, I'm not. I'm not forcing it down to your throat.
 
 [02:01:08] James S. Templar:  
-Because why don't why don't you believe your own thing and change the world in your own day?
+Because why don't you believe your own thing and change the world in your own day?
 
 [02:01:12] Art Bell:  
 Caller, I've got to hold it there. Thank you very much. Hang tight, Mr. Templar. In fact, might buckle an extra buckle, and we'll be right back.
@@ -2481,7 +2481,7 @@ All right.
 What I want to know is how can you defend some of these people?
 
 [02:06:37] Art Bell:  
-All right, thank you. I don't think you do, do you, Mr.
+All right, thank you. I don't think you do, do you?
 
 [02:06:39] James S. Templar:  
 I never. You know, if we find out if any of these things are happening, we're the first ones to jump up and make sure these people are handled. Again, I don't hear any of this information, and very few of it has been ever documented that I know of. I don't say close your eyes to it. I say watch it. If these people are doing things against the law, they ought to be thrown in jail as quick as you possibly can. And most of these people are Satanists, which are not occultists.
@@ -2534,7 +2534,7 @@ Yes, because they look for alternatives and they get BS to put it bluntly by bad
 And even your own organization, Mister Templar, you must, as you deal with personalities and people, realize that some of them, or even many of them, are in that category.
 
 [02:10:43] James S. Templar:  
-Of course, I think that's part of the human human condition. We don't present answers; we try and give people avenues to investigate and practical tools to do something within their own framework, without the least amount of dogma as possible.
+Of course, I think that's part of the human condition. We don't present answers; we try and give people avenues to investigate and practical tools to do something within their own framework, without the least amount of dogma as possible.
 
 [02:10:58] Art Bell:  
 Well, that's a good, honest answer, and I appreciate it. Thank you. Line one, you're on the air in Las Vegas with James Templar. Good morning,
@@ -2584,7 +2584,7 @@ But the thing, what I find is interesting that your guest has confirmed what I h
 Yes.
 
 [02:12:52] Caller 49:  
-But that the this UFO and alien thing that's been picked up by our government and that they're involved, which I've heard preached across our pulpit because it's because there are people that are going to be left behind in the rapture concept that because they received a not a love for the truth of the Bible that that they will be deceived. And I always thought well how what is you know whenever this does happen, what is going? You know, how is the government going to explain that? And it has come over across the pulpits for several years now, and even now, I've confirmed it. You know.
+But that the this UFO and alien thing that's been picked up by our government and that they're involved, which I've heard preached across our pulpit because it's because there are people that are going to be left behind in the rapture concept that because they received a not a love for the truth of the Bible that they will be deceived. And I always thought well how what is you know whenever this does happen, what is going? You know, how is the government going to explain that? And it has come over across the pulpits for several years now, and even now, I've confirmed it. You know.
 
 [02:13:40] Art Bell:  
 Okay, we've got to hurry here, ma'am.
@@ -2602,7 +2602,7 @@ Well, again, you know, this is philosophy, and I don't want to be a doomsday. I 
 Well, perhaps not. But
 
 [02:14:27] James S. Templar:  
-So, I, I, there's ways of fighting. There's ways of doing things, and I always believe in a warrior's philosophy myself. And the idea is to make sure that if we're going to go, we go with a sword in our hand. But these, the reason why the similarities is, as I stated at the beginning of the program, it's pretty documented that all of the Christian sources are mimics of all the pagan sources that go back thousands and thousands of years before them. So there's a similarity there.
+So, there's ways of fighting. There's ways of doing things, and I always believe in a warrior's philosophy myself. And the idea is to make sure that if we're going to go, we go with a sword in our hand. But these, the reason why the similarities is, as I stated at the beginning of the program, it's pretty documented that all of the Christian sources are mimics of all the pagan sources that go back thousands and thousands of years before them. So there's a similarity there.
 
 [02:14:52] Art Bell:  
 Well, there are enough similarities that perhaps somebody sitting out on the edge, not necessarily a fully religious person, nor a person believing in what you believe in might actually become alarmed that the two groups seem to agree so much on something big coming soon. Now, how about that? Line one, you're on the air with James Templar in Las Vegas. Hi.
@@ -2683,7 +2683,7 @@ After I had had this so-called spiritual thing or whatever it was, I had confron
 Trauma in your life. All right, I have to stop you and ask: What did your how did your wife react offhand when you told her about this?
 
 [02:19:11] Caller 51 (Mark):  
-She was devastated. For one, for another, she was she thought I was freaked out of my head. But as I explained to her everything that this spiritual thing had spoken to me, one of the last things that it said that I was going to receive a baby girl, and I mean it was very explicit. Said a baby girl.
+She was devastated. For one, for another, she thought I was freaked out of my head. But as I explained to her everything that this spiritual thing had spoken to me, one of the last things that it said that I was going to receive a baby girl, and I mean it was very explicit. Said a baby girl.
 
 [02:19:41] Art Bell:  
 All right, we don't have a lot of time, so let's rush through this. Your wife was pregnant.
@@ -2712,7 +2712,7 @@ This is true too.
 [02:21:29] Art Bell:  
 Yes, it is. Stay right there, please. We'll be right back.
 
-[02:21:32] Art Bell:  
+[02:22:10] Art Bell:  
 Well, good morning. If you're just joining us, you've missed a lot. James Templar is my guest. He's president of the International Guild of Occult Sciences. They study things like that at this society. And Mr. Templar, if you're there, we'll continue to move.
 
 [02:22:29] James S. Templar:  
@@ -2754,7 +2754,7 @@ But thing two years later, he called me up and he we were talking. He told me th
 Schizophrenic.
 
 [02:24:13] Caller 52:  
-Yeah, she said schizophrenic. Whatever. Right, right. It runs in her family. But she said that she said that she's got it too. But she's a psychologist. But she said when she came in there, she saw the same thing I had seen when I was on drugs, the LSD. And I want to know if I mean this person. I've always thought this person was really evil, and he believes he's evil too. And he just doesn't seem to be a normal person.
+Yeah, she said schizophrenic. Whatever. Right, right. It runs in her family. But she said that he said that she's got it too. But she's a psychologist. But she said when she came in there, she saw the same thing I had seen when I was on drugs, the LSD. And I want to know if I mean this person. I've always thought this person was really evil, and he believes he's evil too. And he just doesn't seem to be a normal person.
 
 His parents. When I first met this person, his grandmother and his mom told me that they thought he was evil too because when he was a little child, that he used to take off his grandmother's wig because she had wigs, she had a disease, and used to say all kinds of bad language inside like a grocery store and say, "Look at my grandmother, she's a blank, blank, blank."
 
@@ -2768,7 +2768,7 @@ Well, I you know I don't want to put down anybody's experience, but you know we'
 All right, I do want to ask a question though that I hope you answer honestly. It's everybody's just say no to drugs, of course, but to follow up on what he started with LSD and other hallucinogenics, would you regard these as simple chemical hallucinogenics, or does a strong hallucinogenic have give you enhanced? of walking through the door to something else.
 
 [02:25:36] James S. Templar:  
-Only in the shamanic tradition that they actually use plants, not chemicals like LSD that are man made. They actually use plants, and the theory behind them is you go into the soul of the being of this plant, and it talks to you through this hallucinant- this hallucination state. And shamans have been doing this for hundreds of years, and through a very disciplined procedure that they have, that's been that's been learned and passed down. There's some validity to it. The average person doing this or taking drugs, as far as I'm concerned, that it has no meaning.
+Only in the shamanic tradition that they actually use plants, not chemicals like LSD that are man made. They actually use plants, and the theory behind them is you go into the soul of the being of this plant, and it talks to you through this hallucinant- this hallucination state. And shamans have been doing this for hundreds of years, and through a very disciplined procedure that they have, that's been learned and passed down. There's some validity to it. The average person doing this or taking drugs, as far as I'm concerned, that it has no meaning.
 
 [02:26:05] Art Bell:  
 All right, that's fine. What about the average person trying to reach an enhanced psychic state through the use of some sort of organic mushroom, I think they even call them magic mushrooms, don't they?
@@ -2852,13 +2852,13 @@ Well, I hope a lot of the listeners tonight on your program are concerned about 
 Well, that's what I'm saying, and you know, no matter what perspective you're coming from, get out there and do something.
 
 [02:29:59] Art Bell:  
-Well, we all all are concerned about changing the course of things.
+Well, we all are concerned about changing the course of things.
 
 [02:30:04] Caller 54:  
-Yes, that's the main the reason for my call.
+Yes, that's the main reason for my call.
 
 [02:30:06] James S. Templar:  
-Yeah, but all people have is talk and philosophy, and they don't have practical tools, and they don't get out and do something. All right. So we get out and do it. I don't care if you're a Christian or whatever you are. Get out and do something and change it. Just do it.
+Yeah, but all people have is talk and philosophy, and they don't have practical tools, and they don't get out and do something. So get out and do it. I don't care if you're a Christian or whatever you are. Get out and do something and change it. Just do it.
 
 [02:30:17] Caller 54:  
 All right. You know what the problem is, though? There's too doggone much apathy.
@@ -2915,7 +2915,7 @@ Oh, good question.
 Well, you know, you don't have to reincarnate. A matter of fact, what you're trying to do in your reincarnation process is to never reincarnate again because you've learned. And the people that are the masters that have achieved certain levels stay in the astral plane, and then they serve as guides and teachers.
 
 [02:32:47] Art Bell:  
-Right, but so you're saying that you wouldn't necessarily have to come back. You could achieve the final perfection in the astral plane somehow or another. Or you know, this question is a good one. What happens to all of those of those souls that have not achieved level that lets them go on instead of coming back again?
+Right, but so you're saying that you wouldn't necessarily have to come back. You could achieve the final perfection in the astral plane somehow or another. Or you know, this question is a good one. What happens to all of those souls that have not achieved level that lets them go on instead of coming back again?
 
 [02:33:06] James S. Templar:  
 Well, you know, if you can either be destroyed, and if you have a real negative and you don't learn, there is a dump heap that supposedly where people are destroyed that have no use. Other ones can stay in a learning in the astral plane, and eventually whatever happens, we don't know if there's parallel worlds they can go to. But even if this world is destroyed at some period of time, you got to remember you're thinking like a human. You know, a day in a hundred or thousand years in the spirit realm means nothing to them. There's no time and space frame.
@@ -2951,7 +2951,7 @@ Hi. I've only been listening since five o'clock, so I feel like I missed a lot o
 You did.
 
 [02:34:39] Caller 56:  
-I did. I probably missed what I wanted to know, but I keep since five o'clock. I noticed that, and I wondered if you noticed this. Whenever it comes to anything spiritual, Christians seem to get all undone and afraid, and you know, and they question it and they don't understand it, and. My idea of Christ was that He was trying to constantly teach us and impress on us how spiritual we are. Did you do you get that?
+I did. I probably missed what I wanted to know, but I keep since five o'clock. I noticed that, and I wondered if you noticed this. Whenever it comes to anything spiritual, Christians seem to get all undone and afraid, and you know, and they question it and they don't understand it, and. My idea of Christ was that He was trying to constantly teach us and impress on us how spiritual we are. Do you get that?
 
 [02:35:15] Art Bell:  
 Well, ma'am, look. Let me jump in here. Anytime you challenge anybody's belief system, their faith, what they believe to be faith and true, you're going to engender the kind of comments that we've had this morning. People are going to be upset, angry, not at all tolerant, and think you are the heel of the world.
@@ -3032,10 +3032,10 @@ That you can be in a restaurant somewhere, and if a nut comes in, it'll come rig
 That's what happened to me, my friend.
 
 [02:37:32] James S. Templar:  
-And I, I personally even went through some of these problems. And you can clean yourself out. And this, this is just this is part of this energy thing that we don't quite understand. And what you try in occult practices is to repeat in the positive aspect that person that makes money. As I stated before, so there's something hanging around you that draws people in.
+And I personally even went through some of these problems. And you can clean yourself out. And this, this is just this is part of this energy thing that we don't quite understand. And what you try in occult practices is to repeat in the positive aspect that person that makes money. As I stated before, so there's something hanging around you that draws people in.
 
 [02:37:51] Art Bell:  
-Otherwise, sir, I'm afraid the term for it that many have used over the years is bad vibes. I've got I've got to go, but that that really is correct, isn't it?
+Otherwise, sir, I'm afraid the term for it that many have used over the years is bad vibes. I've got to go, but that really is correct, isn't it?
 
 [02:38:00] James S. Templar:  
 That's right. That's pretty much the yeah slang.
@@ -3067,7 +3067,7 @@ Yeah, let me it. I mean, the other caller said the same thing that I didn't reco
 Oh, good.
 
 [02:39:06] James S. Templar:  
-I don't, I don't condemn all of them. There's good and bad in everything. Just don't shove it down my throat, and I support their freedom to operate as much as possible.
+I don't condemn all of them. There's good and bad in everything. Just don't shove it down my throat, and I support their freedom to operate as much as possible.
 
 [02:39:16] Art Bell:  
 All right. Well, that's not quite peace pipe, but it's close anyway. Line three, you're on the air. Good morning.
@@ -3094,7 +3094,7 @@ Oh my!
 Oh God!
 
 [02:40:09] Art Bell:  
-Thank you. Out of state, from Jackie Gonzalez Hotel. You're on the air with James Templar and Art Bell. Hi.
+Thank you. Out of state, from Jackie Gaughan's Plaza Hotel. You're on the air with James Templar and Art Bell. Hi.
 
 [02:40:15] Caller 61:  
 Hello. Am I on now?
@@ -3115,7 +3115,7 @@ Okay, I can barely get you on my radio. I'm in Northern California, Greenview, C
 Okay, well you're on with James Templar as well, and very little time. What's going on?
 
 [02:40:28] Caller 61:  
-To you four years ago when my little dog was poisoned.
+I spoke to you four years ago when my little dog was poisoned.
 
 [02:40:31] Art Bell:  
 Oh yes, I recall.
@@ -3136,10 +3136,10 @@ Yes.
 And through long distance phone calls to the association for her breed, I located one, got one, and the strangest thing, she does really unusual things that the other one that was poisoned did.
 
 [02:41:09] Art Bell:  
-Yeah, but at the very least, the same thing has not happened, has it, man?
+Yeah, but at the very least, the same thing has not happened, has it, ma'am?
 
 [02:41:13] Caller 61:  
-Mr. Burton.
+Pardon?
 
 [02:41:14] Art Bell:  
 The same thing has not happened, has it?
@@ -3154,7 +3154,7 @@ No, your new dog.
 Yes, but I got her to a different vet who wasn't related to the people that were behind it, and he saved her. But she does something so fantastic.
 
 [02:41:29] Art Bell:  
-Oh, well, she's still she's still alive then.
+Oh, well, she's still alive then.
 
 [02:41:32] Caller 61:  
 Yes, the second one is still alive.

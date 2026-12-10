@@ -104,17 +104,13 @@ You expected an answer from that?
 [00:09:48] Steven Schiff:  
 An answer from the Department of Defense. Second of all, there's normally a certain protocol of offer to help when there's a congressional inquiry, and this one basically said, "You know, why is this on my desk? We sent it over the National Archives." And one column, columnist described me as offended by that. I wasn't offended; I was surprised. So I wrote again to the Secretary of Defense, and I said, "Is this the answer you really intend to stand from? You know, from the inquiry I made?"
 
-[00:10:18] Steven Schiff:  
 And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell,
 
 [00:10:37] Art Bell:  
 And
 
 [00:10:37] Steven Schiff:  
-And
-
-[00:10:37] Steven Schiff:  
-They ended it. There was rather - I can find it in context - humorous, a statement in the letter that said to me from the National Archives, "You know, Congressman, we've received a lot of requests lately at the National Archives about the Roswell incident." I'm thinking, well, if the Defense Department is sending everybody to you, I'm not entirely surprised.
+And they ended it. There was rather - I can find it in context - humorous, a statement in the letter that said to me from the National Archives, "You know, Congressman, we've received a lot of requests lately at the National Archives about the Roswell incident." I'm thinking, well, if the Defense Department is sending everybody to you, I'm not entirely surprised.
 
 And in fact, I found out I didn't know at the time, but a number of members of Congress had written to the Defense Department, and they also referred to the National Archives. But I knew I knew at the very least that I had been given a runaround. I mean, I knew that the military had no - that the National Archives had no information. So here I've written twice to the Defense Department, just saying what what happened, not in any hostile frame of mind, and I get sent to an agency that has no information. And at this point, I was I was not happy. Can I put it to you that way?
 
@@ -146,10 +142,7 @@ At the end of 1993, I was meeting with some General Accounting Office officials.
 It's a follow-the-money deal, GAO. I guess if something happened at Roswell, there would have to be records.
 
 [00:12:33] Steven Schiff:  
-Well,
-
-[00:12:34] Steven Schiff:  
-That's, that's what I, that's what I told them.
+Well, that's, that's what I, that's what I told them.
 
 [00:12:36] Art Bell:  
 Sure.
@@ -343,7 +336,13 @@ Well, well, the outgoing messages would have been all the messages that were sen
 And so it seems on whatever subject, okay.
 
 [00:26:07] Steven Schiff:  
-And I just thought that'd be a good place to look. Sure. Or particularly, I have a military background in another life, and the GAO reported that those records had been destroyed, and they said that they that they were destroyed without proper authority. Now, without proper authority means the military can't tell you who destroyed them or why.
+And I just thought that'd be a good place to look.
+
+[00:26:10] Art Bell:  
+Sure.
+
+[00:26:11] Steven Schiff:  
+Or particularly, I have a military background in another life, and the GAO reported that those records had been destroyed, and they said that they that they were destroyed without proper authority. Now, without proper authority means the military can't tell you who destroyed them or why.
 
 The military's response on that is essentially that other records were destroyed too. In other words, the the military can't offer any explanation as to why these messages don't exist. But they said, "Well, the 1950 year outgoing messages from Roswell Army Air Field have were also destroyed, and they were also destroyed without proper entries being made as to who destroyed them and under what authority."
 
@@ -478,7 +477,7 @@ And I don't know what to say of them except that when I saw them, I was shocked 
 I saw the video. I saw
 
 [00:38:36] Art Bell:  
-All. You saw the video.
+Oh, you saw the video.
 
 [00:38:38] Steven Schiff:  
 Right. A an associate of Mr. Santilli, and it's my understanding that that this film, which is purported to be an autopsy of an alien,
@@ -581,10 +580,10 @@ So once again, it's there. It is, and people make up their own mind.
 So you found it intriguing.
 
 [00:43:09] Steven Schiff:  
-I did, yes, to the extent that it was not, it was not an obvious Ed Wood movie, you know, with with a paper plate going by, and that's a flying saucer. All right,
+I did, yes, to the extent that it was not, it was not an obvious Ed Wood movie, you know, with with a paper plate going by, and that's a flying saucer.
 
 [00:43:18] Art Bell:  
-Congressman. Congressman, we're at the top of the hour. I'm going to call in my chit. You said I could. I'm going to hold you over a little. We haven't even touched on Waco.
+All right, Congressman. Congressman, we're at the top of the hour. I'm going to call in my chit. You said I could. I'm going to hold you over a little. We haven't even touched on Waco.
 
 [00:43:27] Steven Schiff:  
 All right, I'm yours.
@@ -656,10 +655,7 @@ Well, they said that during the hearing. A Mr. Jamar, who was in charge of the o
 They're going to say they believe that CS gas did not cause any permanent disabilities of any kind, and a gradual insertion would, would in their opinion, just kind of nudge people out. That was their plan. Their plan lasted four minutes, according to testimony.
 
 [00:50:26] Art Bell:  
-Then we got gradual insertion.
-
-[00:50:27] Unknown Speaker 1:  
-For
+Then we got gradual insertion of-
 
 [00:50:27] Steven Schiff:  
 All hell broke loose.
@@ -715,7 +711,7 @@ It's almost like-
 Might be negative the other way.
 
 [00:53:56] Art Bell:  
-It's almost like Roswell. It's the reaction that is know, making us all very curious, if not suspicious, from the White House, and they're just really, apparently, this morning, angry. Also, Altman, you might want to comment on this, apparently wrote a memo to Secretary Bentsen on 15 April, four days before all this, saying, "In four days, there's going to be a catastrophe," and nothing was done.
+It's almost like Roswell. It's the reaction that is, you know, making us all very curious, if not suspicious, from the White House, and they're just really, apparently, this morning, angry. Also, Altman, you might want to comment on this, apparently wrote a memo to Secretary Bentsen on 15 April, four days before all this, saying, "In four days, there's going to be a catastrophe," and nothing was done.
 
 [00:54:24] Steven Schiff:  
 Well, it's been it's been accused that nothing new has come out in the Waco hearings. I disagree with that entirely. I think a number of things have come out. I think some in the government's favor. I think some not in the government's favor. My view is the chips should fall where they may in that regard.
@@ -866,22 +862,16 @@ One other thing, and then to the phones. It is this. I, being a talk host on so 
 And I also know that inside the BATF and to some degree the FBI, there are some hot dogs, people who perhaps ignored warnings and went ahead with the raid at Waco. The militias and the BATF and FBI, I see them as two freight trains coming at each other at eighty miles an hour on the same track. There's going to be a collision. Is that a valid worry?
 
 [01:09:55] Steven Schiff:  
-Well, I think I prefer to take a view in between. That's fine. Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been been too much focus on on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it.
+Well, I think I prefer to take a view in between.
 
-[01:10:31] Unknown Speaker 3:  
-I'm
+[01:09:59] Art Bell:  
+That's fine.
 
-[01:10:31] Steven Schiff:  
-Not a member of any militia, and actually, except the one that's in the Constitution, and
-
-[01:10:38] Art Bell:  
-You
-
-[01:10:38] Unknown Speaker 4:  
-Do
+[01:09:59] Steven Schiff:  
+Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been been too much focus on on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it. I'm not a member of any militia, and actually, except the one that's in the Constitution, and
 
 [01:10:38] Art Bell:  
-It. You do acknowledge that one, right?
+You do it, you do acknowledge that one, right?
 
 [01:10:40] Steven Schiff:  
 But the point is that I think the news media. When you say, "Is a freight train coming?" the news media, in my judgment, goes out of its way to juxtapose the law enforcement agencies, especially under this administration, with the militias.
@@ -981,10 +971,10 @@ Exactly, and it may well be that with all the information available at that time
 All right, east of the Rockies, you're on the air with Congressman Schiff. Hi.
 
 [01:18:44] Caller 4 (Kevin):  
-Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is Kevin
+Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is Kevin, Houston.
 
 [01:18:49] Art Bell:  
-Houston. Houston, yes, sir.
+Houston, yes, sir.
 
 [01:18:51] Caller 4 (Kevin):  
 But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the the ability to trust the government on on any any large scale matters such as this or Roswell. I-
@@ -1056,7 +1046,7 @@ Nor even the local sheriff in Waco, who said, "You know, they really should have
 [01:25:08] Steven Schiff:  
 Right, but if you don't want that information to get get in the news media, how do you prevent it? And the answer is, you you you bring out the fact that David Koresh had a perverted sexual interest, and the news media will swarm to it like bees to honey. And that's exactly what happened. And they knew that that was going to happen.
 
-[01:25:28] Unknown Speaker 5:  
+[01:25:28] Art Bell:  
 You know,
 
 [01:25:28] Steven Schiff:  
@@ -1143,43 +1133,43 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 [01:48:19] Art Bell:  
 Okay, we're back. Here's the deal. For the next twenty five minutes, it is an honor we bestow on new affiliates. You never know last-minute technical troubles or not whether you get on the air or not, as they say. But we are welcoming WARA in Attleboro, Massachusetts, transmitting on into Providence, Rhode Island, and WAZL in Hazleton, Pennsylvania. So if you're listening to either one of those two affiliates, we're holding a special line open for you, and only you, for about 25 minutes here. It's 1-800-825-5033, 1-800-825-5033, and then we'll open it up wide at the top of the hour for anybody east of the Rockies. Normally, that's what that line is for. First-time caller line, you're on the air. Hi. Hello there.
 
-[01:49:20] Caller 5 (Ray Callen):  
+[01:49:20] Caller 5 (Ray):  
 Art.
 
 [01:49:21] Art Bell:  
 Yes.
 
-[01:49:21] Caller 5 (Ray Callen):  
-This is Ray Callen from Federal Way, Washington.
+[01:49:21] Caller 5 (Ray):  
+This is Ray calling from Federal Way, Washington.
 
 [01:49:24] Art Bell:  
 Hello, Ray.
 
-[01:49:24] Caller 5 (Ray Callen):  
+[01:49:24] Caller 5 (Ray):  
 How you doing?
 
 [01:49:25] Art Bell:  
 Okay.
 
-[01:49:26] Caller 5 (Ray Callen):  
+[01:49:26] Caller 5 (Ray):  
 Hey, I love your show. Listen to it every night. Something I've been thinking about this Waco thing,
 
 [01:49:30] Art Bell:  
 Yes, sir.
 
-[01:49:31] Caller 5 (Ray Callen):  
+[01:49:31] Caller 5 (Ray):  
 Up here a few years ago, there was a one of the federal government's most wanted holed up at a house over on, I believe, Ashon Island. Strangely enough, he was burned out.
 
 [01:49:42] Art Bell:  
 Mm-hmm.
 
-[01:49:43] Caller 5 (Ray Callen):  
+[01:49:43] Caller 5 (Ray):  
 A few years later, there was Gordon Kahl back east somewhere. Seems to me he was burned out.
 
 [01:49:49] Art Bell:  
 Mm-hmm.
 
-[01:49:50] Caller 5 (Ray Callen):  
+[01:49:50] Caller 5 (Ray):  
 It was my understanding also that the Randy Weaver thing. There was talk about trying to burn out Randy Weaver. Now the Waco thing. Yeah, it just kind of makes you wonder.
 
 [01:50:04] Art Bell:  
@@ -1197,7 +1187,10 @@ Yes, it is.
 Yes. This is The Shadow. The reason why I called, I want to ask you three questions or three things. I want to mention. First of all, my dad lives up in Crescent City, and I was wondering any station you could recommend that might be up there that he might be able to pick up. That's up at the top of the border of California and Oregon.
 
 [01:51:29] Art Bell:  
-Crescent City? You know, it seems to me like the closest I would think would be Portland, but I could be wrong. Maybe we have one in Chico station.
+Crescent City? You know, it seems to me like the-
+
+[01:51:32] Caller 6 (The Shadow):  
+Closest I would think would be Portland, but I could be wrong. Maybe you have one in Chico station.
 
 [01:51:37] Art Bell:  
 Oh yes, of course we have Chico. KPAY in Chico on 1060.
@@ -1215,10 +1208,10 @@ And they want to get hold of fax. They can go. Lots of people can go to what you
 And send a fax.
 
 [01:51:56] Caller 6 (The Shadow):  
-Right, right. Some of them are open twenty four hours. Sure.
+Right, right. Some of them are open twenty four hours.
 
-[01:51:59] Art Bell:  
-Oh, that's right.
+[01:51:58] Art Bell:  
+Sure. Oh, that's right.
 
 [01:52:00] Caller 6 (The Shadow):  
 And that should be mentioned. Although I've tried to fax you from there because I don't have a fax, and and I got a busy signal. I tried a couple times, and so I understand maybe just as difficult as calling on the phone. I don't know if that's true or not.
@@ -1289,11 +1282,11 @@ All you,
 [01:55:45] Art Bell:  
 I will, I will, I will discuss anything on any given night, sir. Do you wait a minute? What about you? Wait a minute. Wait a minute.
 
-[01:55:52] Unknown Speaker 7:  
-What about
+[01:55:52] Caller 7:  
+What about you?
 
-[01:55:52] Art Bell:  
-You? Wait a minute. Do you hear? Do you hear Rush doing that? No, I
+[01:55:53] Art Bell:  
+Wait a minute. Do you hear? Do you hear Rush doing that? No, I
 
 [01:55:57] Caller 7:  
 Do not.
@@ -1490,10 +1483,7 @@ I feel she shouldn't get the death sentence.
 That she should or shouldn't?
 
 [02:03:34] Caller 11:  
-Shouldn't, because of the fact that she did something, as malicious as it may be, was not really a danger to society as a whole.
-
-[02:03:41] Caller 11:  
-And I think someone that proves himself to be a danger to society as a whole, say, Charles Manson, would deserve the death sentence because you're protecting society and its existence.
+Shouldn't, because of the fact that she did something, as malicious as it may be, was not really a danger to society as a whole. And I think someone that proves himself to be a danger to society as a whole, say, Charles Manson, would deserve the death sentence because you're protecting society and its existence.
 
 [02:03:54] Art Bell:  
 Boy, I don't know if I follow that or not. I also did not think, under the circumstances, and there were mitigating circumstances for the sentence. I mean, she did the crime, but generally, in murder, pre-planned, pre-thought, premeditated, cold-blooded murder, I am a believer in the death sentence. However, not in that case, and that you know that takes a lot of explanation.
@@ -1582,16 +1572,7 @@ Ah, that ought to be quite some.
 She's going to make the Republicans look like monkeys.
 
 [02:06:42] Art Bell:  
-Oh, you think we're going
-
-[02:06:43] Caller 13 (Doc Democrat):  
-To just rip
-
-[02:06:43] Unknown Speaker 9:  
-Us
-
-[02:06:44] Art Bell:  
-Up, huh?
+Oh, you think she's going to just rip us up, huh?
 
 [02:06:45] Caller 13 (Doc Democrat):  
 Especially Mr. Zeliff. I bet she puts him right in his place.
@@ -1661,13 +1642,10 @@ Okay, now hold on. Just hold on a second. When I talk, I let you talk, and when 
 [02:12:19] Caller 14 (Peter):  
 Mr. Doc, wait a minute. Wait a minute. Wait a minute. Don't you ever get indignant with me, Doc Democrat? Don't you ever get indignant with me? You understand?
 
-I held my mouth and I kept my mouth shut. So don't don't give me your diatribe with me. I went with I went through with that with Adolf Hitler, and I'm sure not as hell going to go through it with you, Doc Democrat. If you think twice about it, you come here and face me face to face with that. If you're anything but a coward. You're a regular. You're
+I held my mouth and I kept my mouth shut. So don't don't give me your diatribe with me. I went with I went through with that with Adolf Hitler, and I'm sure not as hell going to go through it with you, Doc Democrat. If you think twice about it, you come here and face me face to face with that. If you're anything but a coward.
 
-[02:12:42] Caller 14 (Peter):  
-Very calm. Trying
-
-[02:12:43] Unknown Speaker 10:  
-To thread me on the phone.
+[02:12:40] Caller 13 (Doc Democrat):  
+Well, sir, you act very childish, trying to threaten me on the phone.
 
 [02:12:44] Caller 14 (Peter):  
 I will threaten you all I can because I went through Vietnam, I went through World War II, and I'm not going to let the likes of you threaten me with your diatribe mouth. You understand?
@@ -1676,13 +1654,13 @@ I will threaten you all I can because I went through Vietnam, I went through Wor
 I'm not threatening you. I'm just asking for a little common courtesy.
 
 [02:12:56] Caller 14 (Peter):  
-I'm asking common courtesy from you when I just got through telling you, and you didn't open your ears like the typical Democrat liberal that you are. You did not listen when I told you twice that Mr. Schumer of his ilk, a Jewish man who cannot remember those of his countrymen that were burned in hell over in Germany. First of all, sir, there's no comparison between Wake Island.
+I'm asking common courtesy from you when I just got through telling you, and you didn't open your ears like the typical Democrat liberal that you are. You did not listen when I told you twice that Mr. Schumer of his ilk, a Jewish man who cannot remember those of his countrymen that were burned in hell over in Germany.
+
+[02:13:13] Caller 13 (Doc Democrat):  
+First of all, sir, there's no comparison between Waco and Germany.
 
 [02:13:16] Art Bell:  
-All right, hold on, hold on.
-
-[02:13:18] Art Bell:  
-In fact, two people. Hold on, everybody. Two people cannot talk at once. Let Doc Democrat have a say and then come back.
+All right, hold on, hold on. In fact, two people. Hold on, everybody. Two people cannot talk at once. Let Doc Democrat have a say and then come back.
 
 [02:13:24] Caller 14 (Peter):  
 Better hang it up and give it up.
@@ -1869,7 +1847,13 @@ Yes, I understand that, but I also have a daughter who's in the middle of a two-
 Oh, I see.
 
 [02:24:19] Caller 17:  
-And she's in and around Lima. Mm-hmm. And
+And she's in and around Lima.
+
+[02:24:23] Art Bell:  
+Mm-hmm.
+
+[02:24:23] Caller 17:  
+And
 
 [02:24:24] Art Bell:  
 All right. Well, had it been Lima, there would have been obviously many people killed, and it would be a giant story. So my-
@@ -1902,10 +1886,7 @@ Yes.
 And it was neat to be able to talk to you.
 
 [02:25:17] Art Bell:  
-Well, thank you.
-
-[02:25:18] Art Bell:  
-Thank you for the call. And call again. Take care.
+Well, thank you. Thank you for the call. And call again. Take care.
 
 Yes, this program, no matter what anybody says, kind of rocks and rolls all over the place, and whether it's Scallion, or Congressman Schiff, or the weather, and I I do have a lot to say, by the way, about the weather.
 
@@ -1915,7 +1896,7 @@ I am convinced that we are undergoing a change. I realize that anything in any g
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at seven zero two- 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:27:08] Art Bell:  
-Tally Ho from the High Desert, from Green Marie in San Francisco, A K S F O R. I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.
+Tally Ho from the High Desert, from Green Marie in San Francisco, a KSFO-er. I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.
 
 Speaking of technology, my darling Twinkle Toes of a husband broke the remote control to our VCR last week. So this week John went out and bought one of those smart universal remotes. I've been having a lot of fun finding out how smart those things are. Earlier tonight, the scene here was interesting when John would turn up the volume on the stereo receiver, with the receiver remote sitting over on the desk. That's where he was working, and bit by bit throughout the evening, I sneaked the volume back down again with a new remote. He caught me though. I remember when Pong was fascinating. What do you imagine for the next twenty years?
 
@@ -2019,13 +2000,7 @@ No big deal, huh?
 Yeah.
 
 [02:32:38] Art Bell:  
-Okay.
-
-[02:32:41] Art Bell:  
-What's on your mind?
-
-[02:32:43] Art Bell:  
-I said, what's on your mind, then?
+Okay. What's on your mind? I said, what's on your mind, then?
 
 [02:32:45] Caller 19 (Josh):  
 Oh, I'm just calling because I've been coming up with some things about the Roswell and all that, just looking around and calling your BBS, etc.
@@ -2231,7 +2206,19 @@ And as far as Janet Reno,
 Yes,
 
 [02:39:17] Caller 22:  
-You know, I heard her on 60 Minutes about a month ago or so, where she admitted that she had made some mistakes in the implementation of the whole tragedy down there, and now she's trying to change her story, saying that she believes what she did was right. All I can say on that is, you know, how many 80, 90 people were killed, and the government had a role in it. Yes. And I think the whole thing's a mess. But as far as the '96 election, just as I predicted, Bob Dole's poll numbers are going down. Yeah. In the latest poll, it even shows that Clinton's up. I think it's about, by about nine points over Dole.
+You know, I heard her on 60 Minutes about a month ago or so, where she admitted that she had made some mistakes in the implementation of the whole tragedy down there, and now she's trying to change her story, saying that she believes what she did was right. All I can say on that is, you know, how many 80, 90 people were killed, and the government had a role in it.
+
+[02:39:41] Art Bell:  
+Yes.
+
+[02:39:41] Caller 22:  
+And I think the whole thing's a mess. But as far as the '96 election, just as I predicted, Bob Dole's poll numbers are going down.
+
+[02:39:49] Art Bell:  
+Yeah.
+
+[02:39:49] Caller 22:  
+In the latest poll, it even shows that Clinton's up. I think it's about, by about nine points over Dole.
 
 Now, what I think is going to happen is this fall, maybe early November, Colin Powell is going to decide to run in the Republican primaries.
 
@@ -2261,7 +2248,7 @@ I think that a man who has trained and spent most of his adult life as one who c
 East of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [02:42:55] Caller 23:  
-I guess, sir.
+Hi, yes, sir.
 
 [02:42:56] Art Bell:  
 Hi.
@@ -2273,7 +2260,7 @@ Mr. Art Bell.
 That's me.
 
 [02:43:00] Caller 23:  
-I guess, sir. I'm first-time caller from St. Louis.
+Yes, sir. I'm first-time caller from St. Louis.
 
 [02:43:03] Art Bell:  
 St. Louis, KRAM.
@@ -2453,7 +2440,7 @@ I swear on it, and and I have told this story, and I've been ridiculed for it. I
 Well, look,
 
 [02:53:00] Caller 24:  
-I'm, Cody. If you're out there, you know who you are, and everybody out there knows who they are. If they ridicule me for it, but I swear to God.
+I'm, Jody. If you're out there, you know who you are, and everybody out there knows who they are. If they ridicule me for it, but I swear to God.
 
 [02:53:08] Art Bell:  
 Well, I shall not, sir. Thank you very much for the call.
@@ -2469,10 +2456,7 @@ Geez, I don't know how to follow that one up.
 That was a hell of a story, wasn't it?
 
 [02:54:03] Caller 25:  
-Yeah.
-
-[02:54:04] Caller 25:  
-Yes, KOGO land, Art. About three weeks ago, old Charlie Schumer was on the TV, and he was talking about the CS gas they used in the Waco compound.
+Yeah. Yes, KOGO land, Art. About three weeks ago, old Charlie Schumer was on the TV, and he was talking about the CS gas they used in the Waco compound.
 
 [02:54:15] Art Bell:  
 Yeah.

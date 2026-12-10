@@ -4,10 +4,10 @@
 **Topics:** Open Lines, Montana Freemen, Doom-and-Gloom News and Technology  
 
 [00:00:19] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening and good morning. From the Tahitian and Hawaiian Islands in the West, to the Caribbean and the U.S. Virgin Islands, East, South, into Hammock Country, I call it now Belize, and farther South into South America, North to the Pole. This is Coast to Coast AM, live talk radio throughout the night time, who knows what lies ahead? Only those with fast fingers know. You guys, open line, unscreened talk radio. Now, let me begin by reading you the top of a business card from somebody named L. R. and I won't give the last name in Trinity, Texas. It is unique. He sent it to me in the mail. His business card says at the top: No business, no plans, no worries, no money, no future. Too healthy to beg, too lazy to work. That's his business card. Then down at the bottom it says: Ain't got much, don't want anything, ain't mad at nobody, ain't running for nothing, and waiting for the third of the month. Maybe some kind of check arrives on that day. I don't know. Anyway, there you go. What would you put on your business card about you? Huh? Would it be different than this? No business, no plans, no worries, no money, no future, no. Too healthy to beg, too lazy to work. What would you put on your card? Montana. Back at the top of the news again on CNN, the seventeenth day of the standoff, and here we go again. Talks between the so-called Freemen and federal officials, through mediators, have broken off. Bad news. Karl Ohs, a Montana state representative, says talks, the talks, had been moving towards some sort of resolution. Now they are not scheduled to resume at all. The Freemen allowed a Soldier of Fortune reporter to interview them. They led him to a building they call their supreme court. They said they will not negotiate with the FBI. That they will not quote breathe life into their fiction end quote. Now here is the demand of the Freemen. They are demanding of the FBI an all-male common law grand jury. Now maybe there is something about their philosophy that I don't understand. I understand, believe it or not, though a lot of people don't think I do about common law and what they think that it is. But what about the all-male part? Why would they want this common law grand jury of theirs to be all male? And is there anything in common law that would would make it so that it should be all male. Why could women not judge them? I wonder. I mean, even in their own minds, I wonder why women couldn't be part of the jury. Montana's attorney general said, " We are not going to establish a separate justice system just for these people." The reporter from Soldier of Fortune says he thinks it's going to be a long-term standoff. Do you believe these men have a right to, in effect, demand their own justice system in all-male common law grand jury? They want to be judged by their own in their own rules, in their own so-called justice system, which I'm sure would render them a verdict of " No, you don't have to pay taxes. No, you don't have to obey laws. Yes, it's okay to threaten local officials who are not doing what you constitutionally think they ought to be." See, they haven't. They think they haven't done a thing wrong. They want a jury that will say, basically, you can put a lien on somebody's property, some official you don't like, and then write checks against it. So I guess I'm just asking: Do you think their demands are reasonable? That they be judged by their own system,Their own grand jury, made up of all male constituents, for some indecipherable reason, do they think only a man could understand and judge the concepts that they proffer? Interesting. Timothy McVeigh and Terry Nichols, the accused suspects in the Oklahoma City bombing, want different trials. Their attorneys want to separate them. Say they plan to use very different strategies of defense. ' Twas the first day of hearings in Denver since the trial was moved from Oklahoma City. The two suspects were moved pre-dawn in the dark in a convoy to court. The judge in the case delayed a ruling on a defense request for CIA documents that McVeigh's attorney says they hope will show that terrorists or white supremacists are responsible for the bombing and not their clients. Make that plural. The government is going to be reluctant to turn these over, says basically you're going to have to take our word for it. As more and more people turn to violence to achieve their goals, whether it's threatened violence by the free men, so-called, in Montana, the bombing of Oklahoma City, or now the Unabomber, this is bomb central. Federal agents continued a painstaking search of Unabomber suspect Theodore Kaczynski's cabin Tuesday as evidence mounted higher and higher, linking the reclusive former math professor with the 17-year bombing campaign. They found in his cabin something called a hit list, and his hit list included airline executives, geneticists, and computer industry, in about that order. Ten of the 16 bombs that he set off were in those areas. So evidence continues to mount against the Unabomber. This piece of email are the only time I read the Unabomber's manifesto was on the internet. I received his message through the media that he feels he's contributing through the media he feels is contributing to the demise of our culture. I too believe in disastrous results of the quickening, though I think technology is not the means to the end. People's attitudes toward the nature of life will cause the end. We have it all backwards. Ironically, the end of the quickening be nature taking it all back? I'm sure. And while we're on the subject of nature taking something back, a volcano long dormant on the island of Montserrat is not dormant anymore. It is belching steam and smoke. Scientists say the big one may be about to let go. The area has been pretty well evacuated. Now, you'd have to be hiding somewhere to to not see that Mother Earth obviously is up to something. Now, there are volcanoes all over the place, either threatening to come alive, simmering, or seemingly just about to end dormancy-a long period of dormancy-and there's something moving around down there. Hot lava, pressure, change is in the wind. Can't you feel it? The beating of the illegal aliens in Southern California, Riverside, was added to today, or that which we saw was added to, with audiotapes recorded by a highway patrol guy who was there, and they seem to show the officers as they beat these people, which began right away, were screaming, " Get down!" again and again and again, " Get down, get down on the ground," they said. There was no Spanish tried; these people did not speak English until after the beating. The CHP patrol officer said those SOs, meaning sheriff's office guys, were wailing on those guys. All I did was grab mine and throw him to the ground. Then he said, " There are cameras here," referring no doubt to the choppers circling overhead. But we didn't have any part of it. Now, I think that the audio tape proves the attack was not racist. There were no epithets being hurled, just nightsticks coming down. So it was not racist. They weren't saying this or that about them as they beat them. Still, when you see it, it seems even with the audio to be entirely excessive.As you know, the the two beaten have filed a ten million dollar lawsuit. It's a lot of money. Here is a piece of email I received on this subject. Art, I'm a deputy sheriff in Orange County, California. I work a split shift. Usually get to listen to your AM Coast show for about an hour on the way home, two thirty in the morning to three thirty. First, I want to say I enjoy it. Now, I have a what if for you. With all the problems with illegal immigration, in particular from Mexico, what if America took over Mexico by whatever means necessary and made it part of the U.S. a 51st state, if you will. With all the money we spend trying to help Mexicans out of the U.S., it seems it would benefit everyone on both sides of the border if we took them in-land, resources, and all. What do you think? Well, I've never thought that was a good idea. And if you think we have a southern border problem now, if the real southern border of the U.S. were terminating in Central America, and we were as lax about enforcing our border as we have been with our present southern borders, our problems would have just begun.As you know, Americans are evacuating Liberia, formed a couple hundred years ago by freed U.S. slaves. They are now in a full-blown civil war, and our military is trying to get the Americans out. A lot of them are holed up in the embassy. A lot of them have yet to get to the embassy. Tobacco news: an ex-Philip Morris exec, former Philip Morris executive, has admitted in a memo, turned-over memo, that Philip Morris tried to determine the minimum nicotine levels to keep smokers hooked. In other words, as they began to get pressure from the government many years ago, they did research to try and figure out the minimum amount of nicotine they could have in there to keep everybody hooked. Now that clearly implies flies in the face of the executive that said nicotine is not addictive. In fact, they all said it. Remember, lined up like little cigarettes standing on a table. This fact, Art ABC documented, that the FDA is going to declare cigarettes to be a medical device. delivering nicotine, soon to be declared a controlled substance. Aren't you and one in five Americans are going to be, by FDA governmental decree, criminals overnight? The entity of government needs revenue to survive. It, in itself, creates nothing in the free market. By definition, it can only confiscate. But to make this personal activity a crime begs the question: What common activity will be illegal tomorrow? People know I love cats, so they send me a lot of cat-related stuff. And Arthur in Oklahoma City, same name sent me a photograph of his cat drinking something out of a glass using a straw. I mean, I've got it right here. This cat is is definitely drinking this glass of whatever it is from a straw. That's amazing, absolutely nothing short of astounding, in my opinion. Now, this is not so cute, and you've got to wonder how any human being can be like this. This is from the Associated Press, and it was printed in the Sarasota Herald-Tribune, Sarasota, Florida. A man has been arrested after being accused of inciting his pit bull to attack a cat, which was injured so badly it had to be euthanized. Broward Sheriff's deputies called to the scene, found a stray cat dangling from a tree with fishing line, and gashed open from its chest to its belly. It was taken to a veterinary hospital, but couldn't be saved. Witnesses say the suspect, 19 years of age, set the animal swinging, then encouraged his pit bull terrier to attack it. In a statement to deputies on Thursday, Hayes denied that he ordered his dog to attack the cat. Said he pulled the dog off the cat. He was charged with animal fighting and baiting. If convicted, he could be sentenced to five years in prison, and fined five thousand dollars. So I wonder how you feel about that. A cat hung from a tree by fishing line, so a pit bull could tear it up. Too steep a sentence, folks? Or would you say just about right? Or would you say far too harsh? After all, it was only a cat, and so I wonder how you would react to that. Too easy, just about right, too harsh. Anyway, we'll be back. Two-way talk coming right up. Incidentally, I want to thank the lady who sent me the Oprah show with the Hensel twins, conjoined twins. It is the most remarkable story I've ever seen in my whole life, and I mean just remarkable. Two girls, one body,Separate organs above the waist, common organs below the waist. Two heads on one body. Both of them relatively healthy six-year-old girls. So, just one thing I would like to know from you, religious types out there, would that be one body, two heads, duplicates of some organs, and would that be one soul or two? Anyway, it was remarkable. Thank you, ma'am, for sending it. Should have her name. I don't right now. We'll be right back.
+From the high desert in the Great American Southwest, I bid you all good evening and good morning. From the Tahitian and Hawaiian Islands in the West, to the Caribbean and the U.S. Virgin Islands, East, South, into Hammock Country, I call it now Belize, and farther South into South America, North to the Pole. This is Coast to Coast AM, live talk radio throughout the night time, who knows what lies ahead? Only those with fast fingers know. You guys, open line, unscreened talk radio. Now, let me begin by reading you the top of a business card from somebody named L. R. and I won't give the last name in Trinity, Texas. It is unique. He sent it to me in the mail. His business card says at the top: No business, no plans, no worries, no money, no future. Too healthy to beg, too lazy to work. That's his business card. Then down at the bottom it says: Ain't got much, don't want anything, ain't mad at nobody, ain't running for nothing, and waiting for the third of the month. Maybe some kind of check arrives on that day. I don't know. Anyway, there you go. What would you put on your business card about you? Huh? Would it be different than this? No business, no plans, no worries, no money, no future, no. Too healthy to beg, too lazy to work. What would you put on your card? Montana. Back at the top of the news again on CNN, the seventeenth day of the standoff, and here we go again. Talks between the so-called Freemen and federal officials, through mediators, have broken off. Bad news. Karl Ohs, a Montana state representative, says talks, the talks, had been moving towards some sort of resolution. Now they are not scheduled to resume at all. The Freemen allowed a Soldier of Fortune reporter to interview them. They led him to a building they call their supreme court. They said they will not negotiate with the FBI. That they will not quote breathe life into their fiction end quote. Now here is the demand of the Freemen. They are demanding of the FBI an all-male common law grand jury. Now maybe there is something about their philosophy that I don't understand. I understand, believe it or not, though a lot of people don't think I do about common law and what they think that it is. But what about the all-male part? Why would they want this common law grand jury of theirs to be all male? And is there anything in common law that would make it so that it should be all male. Why could women not judge them? I wonder. I mean, even in their own minds, I wonder why women couldn't be part of the jury. Montana's attorney general said, " We are not going to establish a separate justice system just for these people." The reporter from Soldier of Fortune says he thinks it's going to be a long-term standoff. Do you believe these men have a right to, in effect, demand their own justice system in all-male common law grand jury? They want to be judged by their own in their own rules, in their own so-called justice system, which I'm sure would render them a verdict of " No, you don't have to pay taxes. No, you don't have to obey laws. Yes, it's okay to threaten local officials who are not doing what you constitutionally think they ought to be." See, they haven't. They think they haven't done a thing wrong. They want a jury that will say, basically, you can put a lien on somebody's property, some official you don't like, and then write checks against it. So I guess I'm just asking: Do you think their demands are reasonable? That they be judged by their own system,Their own grand jury, made up of all male constituents, for some indecipherable reason, do they think only a man could understand and judge the concepts that they proffer? Interesting. Timothy McVeigh and Terry Nichols, the accused suspects in the Oklahoma City bombing, want different trials. Their attorneys want to separate them. Say they plan to use very different strategies of defense. ' Twas the first day of hearings in Denver since the trial was moved from Oklahoma City. The two suspects were moved pre-dawn in the dark in a convoy to court. The judge in the case delayed a ruling on a defense request for CIA documents that McVeigh's attorney says they hope will show that terrorists or white supremacists are responsible for the bombing and not their clients. Make that plural. The government is going to be reluctant to turn these over, says basically you're going to have to take our word for it. As more and more people turn to violence to achieve their goals, whether it's threatened violence by the free men, so-called, in Montana, the bombing of Oklahoma City, or now the Unabomber, this is bomb central. Federal agents continued a painstaking search of Unabomber suspect Theodore Kaczynski's cabin Tuesday as evidence mounted higher and higher, linking the reclusive former math professor with the 17-year bombing campaign. They found in his cabin something called a hit list, and his hit list included airline executives, geneticists, and computer industry, in about that order. Ten of the 16 bombs that he set off were in those areas. So evidence continues to mount against the Unabomber. This piece of email are the only time I read the Unabomber's manifesto was on the internet. I received his message through the media that he feels he's contributing through the media he feels is contributing to the demise of our culture. I too believe in disastrous results of the quickening, though I think technology is not the means to the end. People's attitudes toward the nature of life will cause the end. We have it all backwards. Ironically, the end of the quickening be nature taking it all back? I'm sure. And while we're on the subject of nature taking something back, a volcano long dormant on the island of Montserrat is not dormant anymore. It is belching steam and smoke. Scientists say the big one may be about to let go. The area has been pretty well evacuated. Now, you'd have to be hiding somewhere to not see that Mother Earth obviously is up to something. Now, there are volcanoes all over the place, either threatening to come alive, simmering, or seemingly just about to end dormancy-a long period of dormancy-and there's something moving around down there. Hot lava, pressure, change is in the wind. Can't you feel it? The beating of the illegal aliens in Southern California, Riverside, was added to today, or that which we saw was added to, with audiotapes recorded by a highway patrol guy who was there, and they seem to show the officers as they beat these people, which began right away, were screaming, " Get down!" again and again and again, " Get down, get down on the ground," they said. There was no Spanish tried; these people did not speak English until after the beating. The CHP patrol officer said those SOs, meaning sheriff's office guys, were wailing on those guys. All I did was grab mine and throw him to the ground. Then he said, " There are cameras here," referring no doubt to the choppers circling overhead. But we didn't have any part of it. Now, I think that the audio tape proves the attack was not racist. There were no epithets being hurled, just nightsticks coming down. So it was not racist. They weren't saying this or that about them as they beat them. Still, when you see it, it seems even with the audio to be entirely excessive.As you know, the two beaten have filed a ten million dollar lawsuit. It's a lot of money. Here is a piece of email I received on this subject. Art, I'm a deputy sheriff in Orange County, California. I work a split shift. Usually get to listen to your AM Coast show for about an hour on the way home, two thirty in the morning to three thirty. First, I want to say I enjoy it. Now, I have a what if for you. With all the problems with illegal immigration, in particular from Mexico, what if America took over Mexico by whatever means necessary and made it part of the U.S. a 51st state, if you will. With all the money we spend trying to help Mexicans out of the U.S., it seems it would benefit everyone on both sides of the border if we took them in-land, resources, and all. What do you think? Well, I've never thought that was a good idea. And if you think we have a southern border problem now, if the real southern border of the U.S. were terminating in Central America, and we were as lax about enforcing our border as we have been with our present southern borders, our problems would have just begun.As you know, Americans are evacuating Liberia, formed a couple hundred years ago by freed U.S. slaves. They are now in a full-blown civil war, and our military is trying to get the Americans out. A lot of them are holed up in the embassy. A lot of them have yet to get to the embassy. Tobacco news: an ex-Philip Morris exec, former Philip Morris executive, has admitted in a memo, turned-over memo, that Philip Morris tried to determine the minimum nicotine levels to keep smokers hooked. In other words, as they began to get pressure from the government many years ago, they did research to try and figure out the minimum amount of nicotine they could have in there to keep everybody hooked. Now that clearly implies flies in the face of the executive that said nicotine is not addictive. In fact, they all said it. Remember, lined up like little cigarettes standing on a table. This fax, Art, ABC documented, that the FDA is going to declare cigarettes to be a medical device. delivering nicotine, soon to be declared a controlled substance. Aren't you and one in five Americans are going to be, by FDA governmental decree, criminals overnight? The entity of government needs revenue to survive. It, in itself, creates nothing in the free market. By definition, it can only confiscate. But to make this personal activity a crime begs the question: What common activity will be illegal tomorrow? People know I love cats, so they send me a lot of cat-related stuff. And Arthur in Oklahoma City, same name sent me a photograph of his cat drinking something out of a glass using a straw. I mean, I've got it right here. This cat is definitely drinking this glass of whatever it is from a straw. That's amazing, absolutely nothing short of astounding, in my opinion. Now, this is not so cute, and you've got to wonder how any human being can be like this. This is from the Associated Press, and it was printed in the Sarasota Herald-Tribune, Sarasota, Florida. A man has been arrested after being accused of inciting his pit bull to attack a cat, which was injured so badly it had to be euthanized. Broward Sheriff's deputies called to the scene, found a stray cat dangling from a tree with fishing line, and gashed open from its chest to its belly. It was taken to a veterinary hospital, but couldn't be saved. Witnesses say the suspect, 19 years of age, set the animal swinging, then encouraged his pit bull terrier to attack it. In a statement to deputies on Thursday, Hayes denied that he ordered his dog to attack the cat. Said he pulled the dog off the cat. He was charged with animal fighting and baiting. If convicted, he could be sentenced to five years in prison, and fined five thousand dollars. So I wonder how you feel about that. A cat hung from a tree by fishing line, so a pit bull could tear it up. Too steep a sentence, folks? Or would you say just about right? Or would you say far too harsh? After all, it was only a cat, and so I wonder how you would react to that. Too easy, just about right, too harsh. Anyway, we'll be back. Two-way talk coming right up. Incidentally, I want to thank the lady who sent me the Oprah show with the Hensel twins, conjoined twins. It is the most remarkable story I've ever seen in my whole life, and I mean just remarkable. Two girls, one body,Separate organs above the waist, common organs below the waist. Two heads on one body. Both of them relatively healthy six-year-old girls. So, just one thing I would like to know from you, religious types out there, would that be one body, two heads, duplicates of some organs, and would that be one soul or two? Anyway, it was remarkable. Thank you, ma'am, for sending it. Should have her name. I don't right now. We'll be right back.
 
 [00:19:25] Art Bell:  
-Good morning, everybody. Live talk radio underway from the high desert the world, and toward that end, the only number I didn't give there is our international line from anywhere in the world. Simply dial your AT&T USA direct access number for whatever country you're in. There's a whole list, by the way, up on my webpage, and then dial toll-free 800-893-0903. That means it's toll-free for you, no matter where you are in the world. Really, truly, toll-free. It is the first international toll-free line ever established, and it's going to be followed on shortly by a trip onto shortwave. We're going to shortwave. Now you're not going to believe this, or maybe maybe you will. I'm not sure I do. But with regard to the freemen's demands, freemen, their demands, they want an all-male jury of their own, common law jury, all male. And I couldn't figure that out. Somebody has faxed me the following. Get ready, gals. Aren't the reason that the freemen have asked the jury be all male is rooted in legal terms? Testimony is derived from the Latin testis, and basically means to swear upon one's testicles. Since women have no testes, they're under the law qualified to neither offer up nor to hear testimony. I hope this enlightens you to their view, which is not exactly what I would call very enlightened. That's my comment at the end. Hi, Art. Here is a true story for you. About two months ago, a man showed up for his court appearance in Hillsboro, Oregon, brought with him a large group of friends and supporters. When the judge called his case to be heard, the man stepped forward, motioned for his friends to come with him. The judge asked curiously What was going on?" The man sincerely replied that he was there for his trial, and that he had brought a jury of his peers with him. Nice try. Kind of reminded me of the Freeman. Out to lunch, from Scott. And then regarding the man who hung the cat from the fishing line, we have real mercy here. Let the punishment fit the crime. [passage omitted] Oh my. So, are you ready? I don't know if I am, but here we go. East of the Rockies, you're on the air. Good morning.
+Good morning, everybody. Live talk radio underway from the high desert the world, and toward that end, the only number I didn't give there is our international line from anywhere in the world. Simply dial your AT&T USA direct access number for whatever country you're in. There's a whole list, by the way, up on my webpage, and then dial toll-free 800-893-0903. That means it's toll-free for you, no matter where you are in the world. Really, truly, toll-free. It is the first international toll-free line ever established, and it's going to be followed on shortly by a trip onto shortwave. We're going to shortwave. Now you're not going to believe this, or maybe you will. I'm not sure I do. But with regard to the freemen's demands, freemen, their demands, they want an all-male jury of their own, common law jury, all male. And I couldn't figure that out. Somebody has faxed me the following. Get ready, gals. Aren't the reason that the freemen have asked the jury be all male is rooted in legal terms? Testimony is derived from the Latin testis, and basically means to swear upon one's testicles. Since women have no testes, they're under the law qualified to neither offer up nor to hear testimony. I hope this enlightens you to their view, which is not exactly what I would call very enlightened. That's my comment at the end. Hi, Art. Here is a true story for you. About two months ago, a man showed up for his court appearance in Hillsboro, Oregon, brought with him a large group of friends and supporters. When the judge called his case to be heard, the man stepped forward, motioned for his friends to come with him. The judge asked curiously What was going on?" The man sincerely replied that he was there for his trial, and that he had brought a jury of his peers with him. Nice try. Kind of reminded me of the Freeman. Out to lunch, from Scott. And then regarding the man who hung the cat from the fishing line, we have real mercy here. Let the punishment fit the crime. [passage omitted] Oh my. So, are you ready? I don't know if I am, but here we go. East of the Rockies, you're on the air. Good morning.
 
 [00:22:29] Caller 1 (Amos):  
 Hello, Art Bell.
@@ -37,25 +37,28 @@ Our radio's not on.
 Okay. You are though, so go ahead.
 
 [00:22:52] Caller 1 (Amos):  
-Okay. And what if for you?
+Okay. I got a what if for you.
 
 [00:22:54] Art Bell:  
 Okay.
 
 [00:22:55] Caller 1 (Amos):  
-What if life is a video game? What
+What if life is a video game?
 
 [00:23:01] Art Bell:  
-If life is a video game? Well, actually, when you think about it real hard, Amos, real life in America does somewhat resemble the game Doom Two. You know that game, Amos?
+What if life is a video game? Well, actually, when you think about it real hard, Amos, real life in America does somewhat resemble the game Doom Two. You know that game, Amos?
 
 [00:23:16] Caller 1 (Amos):  
-No, I know Doom. Doom?
+No, I know Doom.
 
-[00:23:18] Unknown Speaker 1:  
-Well,
+[00:23:17] Art Bell:  
+Doom? Well, then you know what I'm talking about.
 
-[00:23:18] Art Bell:  
-Then you know what I'm talking about. Yeah. So maybe life is... Maybe we're some sort of intergalactic video game, and we're all just little pieces running around.
+[00:23:20] Caller 1 (Amos):  
+Yeah.
+
+[00:23:22] Art Bell:  
+So maybe life is... Maybe we're some sort of intergalactic video game, and we're all just little pieces running around.
 
 [00:23:30] Unknown Speaker 2:  
 No.
@@ -73,13 +76,7 @@ Oh, I see. Your question was a test.
 No.
 
 [00:23:45] Art Bell:  
-All right. Well, thank you for that vote of confidence. That I don't seem like the Antichrist.
-
-[00:23:52] Unknown Speaker 3:  
-Oh.
-
-[00:23:54] Art Bell:  
-Ah, boy. Which would be worse, by the way, to be the Antichrist or a 99th degree Mason, west of the Rockies, you're on the air. Hello.
+All right. Well, thank you for that vote of confidence. That I don't seem like the Antichrist. Oh, boy. Which would be worse, by the way, to be the Antichrist or a 99th degree Mason, west of the Rockies, you're on the air. Hello.
 
 [00:24:03] Caller 2 (Tom):  
 Hello, Art. This is Tom in Santa Barbara.
@@ -88,7 +85,7 @@ Hello, Art. This is Tom in Santa Barbara.
 Hi, Tom.
 
 [00:24:06] Caller 2 (Tom):  
-You know that autopsy, or not autopsy? The Siamese twins you're talking about before the the beginning.
+You know that autopsy, or not autopsy? The Siamese twins you're talking about before the beginning.
 
 [00:24:15] Art Bell:  
 They call them conjoined twins, but basically one body, two legs, two arms, two heads.
@@ -160,7 +157,13 @@ I got you fired up last night.
 You did, yes. I got. Is that? Is it truly your mission in life to get your message across, or just to poke at me?
 
 [00:27:35] Caller 4:  
-Oh, poke at you, of course. Yeah, I kind of thought that. Hey, it's funny. Okay, my friend.
+Oh, poke at you, of course.
+
+[00:27:36] Art Bell:  
+Yeah, I kind of thought that.
+
+[00:27:38] Caller 4:  
+Hey, it's funny. Okay, my friend.
 
 [00:27:43] Art Bell:  
 I thought you'd like this business card. By the way, you heard me read the business card. It would apply to you so well. No business, no plans, no worries, no money, no future. Too healthy to beg, too lazy to work.
@@ -199,7 +202,7 @@ Obfuscate.
 Obfuscate. Thank you. Yes.
 
 [00:28:39] Art Bell:  
-What what particular issue are you referring to?
+What particular issue are you referring to?
 
 [00:28:41] Caller 4:  
 Oh, you know what we were trying to talk to about last night before we got sidetracked on to the U.S. being a terrorist nation.
@@ -225,7 +228,7 @@ I don't know if that's an absolute rule.
 How about truth?
 
 [00:29:25] Art Bell:  
-I would I would think most people, or the majority of people, are capable of observing reality when they see it.
+I would think most people, or the majority of people, are capable of observing reality when they see it.
 
 [00:29:33] Caller 4:  
 How about truth? Does that apply to truth?
@@ -282,7 +285,7 @@ Yeah, he's going to do 17 months for a couple accounts, I guess.
 Yeah, that's right.
 
 [00:31:39] Caller 5 (Dale):  
-And I guess part of the deal was he, the judge ordered him or has requested that he pay 1,800 a month for his incarceration fees. I think Mr. Rostenkowski did about 30 years or so in Congress, and I would I would have to guess his pension probably is in the neighborhood of Tom Foley's, which is about 10 grand a month.
+And I guess part of the deal was he, the judge ordered him or has requested that he pay 1,800 a month for his incarceration fees. I think Mr. Rostenkowski did about 30 years or so in Congress, and I would have to guess his pension probably is in the neighborhood of Tom Foley's, which is about 10 grand a month.
 
 [00:31:58] Art Bell:  
 That's a good bet.
@@ -372,7 +375,7 @@ All right, there. That's better. Anyway, where were you headed?
 I hear too many people sit there and try to make excuses for them. People in the past have called you and said, " Oh, it's a witch hunt," and all this, and that's just a bunch of baloney. Got a bunch of crackpots who think they can start writing checks on everybody else's accounts and.
 
 [00:35:07] Art Bell:  
-That basically is what it comes down to. Thank you. Look, these are people who did had financial problems one way or the other. They lost their farms. They lost what they had, and I think it's epidemic today. You blame somebody else. Whatever it is that goes wrong, it's somebody else's fault. It's some corrupt officials' fault. It's another way of blaming more directly than many of you do the government for whatever ills you might have. So that's my take on it. I think that's what they're doing, and I think that caller had it basically correct. Now I observed, by the way, this is I think really really interesting. Maybe you can explain it to me. My mail is full, just absolutely stocked full, as the early days of the discussion we had about the freemen, stocked full of people saying how ignorant I am, how I need an education, how I just don't understand properly these freemen claims, or I couldn't be saying what I'm saying. The only support that I had, basically in in the beginning, now, came from Montana. Isn't that interesting? The people of Montana, on the phones, in the mail, had one thing to say. The people that are really around these so-called freemen, they had one point of view. Everybody elsewhere seemed to want have another, to make of these men some great martyr for some great cause, not paying taxes, being able to make money out of nothing, and the mail ran the same way. How uneducated I must be to not understand the system they're using? Why it's not okay? Why it is okay? I guess I they would say to threaten local officials, to create bank accounts from loans derived from their own justice system, and then to write what amount hot checks on those accounts, well, that's cool. And if I just had more of an education, I'd understand why that is cool. Wildcard line, you're on the air.
+That basically is what it comes down to. Thank you. Look, these are people who did had financial problems one way or the other. They lost their farms. They lost what they had, and I think it's epidemic today. You blame somebody else. Whatever it is that goes wrong, it's somebody else's fault. It's some corrupt officials' fault. It's another way of blaming more directly than many of you do the government for whatever ills you might have. So that's my take on it. I think that's what they're doing, and I think that caller had it basically correct. Now I observed, by the way, this is I think really really interesting. Maybe you can explain it to me. My mail is full, just absolutely stocked full, as the early days of the discussion we had about the freemen, stocked full of people saying how ignorant I am, how I need an education, how I just don't understand properly these freemen claims, or I couldn't be saying what I'm saying. The only support that I had, basically in the beginning, now, came from Montana. Isn't that interesting? The people of Montana, on the phones, in the mail, had one thing to say. The people that are really around these so-called freemen, they had one point of view. Everybody elsewhere seemed to want have another, to make of these men some great martyr for some great cause, not paying taxes, being able to make money out of nothing, and the mail ran the same way. How uneducated I must be to not understand the system they're using? Why it's not okay? Why it is okay? I guess I they would say to threaten local officials, to create bank accounts from loans derived from their own justice system, and then to write what amount hot checks on those accounts, well, that's cool. And if I just had more of an education, I'd understand why that is cool. Wildcard line, you're on the air.
 
 [00:37:40] Caller 7:  
 How you doing, Artie? Godless even you. That aside, our Portland Oregonian up here, you got the word answer four nine two. By the way, finally told about the Palo Verde episode going down there that Doc was letting me know about.
@@ -387,10 +390,10 @@ Oh yeah, that's what they said. But who knows? You know, it took him a week to c
 Well, even Doc sent me a fax, which apologized for undue alarm, and he realized that everything's okay there.
 
 [00:38:12] Caller 7:  
-That's good. That'll rest my heart since he he said it. I'll believe him before I believe the UPI or. There
+That's good. That'll rest my heart since he said it. I'll believe him before I believe the UPI or.
 
-[00:38:17] Art Bell:  
-You go.
+[00:38:16] Art Bell:  
+There you go.
 
 [00:38:17] Caller 7:  
 Got another thing here. You know about the mad cow disease? Then it's you know Creutzfeldt-Jakob being humans. Well, up here in Oregon, we just had a case of Creutzfeldt-Jakob, and I know. Well, yeah, it was. Well, actually, it was about five years ago, and it's come out, and the man ate a lot of lamb, and it turns out that Oregon was. I don't know if it's our forensic deal down there for catching poachers or whatever, but we're set up to where we can test for this, and so Oregon's going to kind of start testing, and I think we're going to be the testers for the country. But yeah, guaranteed Creutzfeldt-Jakob. You know, it was proven, and they say it's about a one in a million chance of catching it. You know, if I would get those odds, I'd be playing the lottery every day.
@@ -399,7 +402,7 @@ Got another thing here. You know about the mad cow disease? Then it's you know C
 Well,
 
 [00:39:01] Caller 7:  
-That that might scare some people out there. Don't mean to.
+That might scare some people out there. Don't mean to.
 
 [00:39:04] Art Bell:  
 I'm not giving up my burgers.
@@ -429,7 +432,7 @@ It's a good one. Yeah. All right. Cat lover and a cynophile, so you'll probably 
 All right, we'll hold for a cat story. Why not?
 
 [00:40:20] Art Bell:  
-Good morning, everybody. Good to be here. I'm Art Bell. Freemen are at it again here. Thought it was going to be settled. Now doesn't look like it's going to be settled at all. They want a jury of their peers, comprised only of men, into some sort of grand jury of their choosing. In other words, their own justice system based on common law, which they say only allows for men to be on the jury. Which I thought was kind of strange, but then I got a fax that explains it, sort of. Art the reason that the freemen have asked that the jury be all males is rooted in legal terms. Testimony is derived from the Latin testes, and basically means to swear upon one's testicles. Since women have no testes, They're under the law, qualified to neither offer up nor to hear testimony. So, in other words, no women on the jury. Now, Lynn, a woman from North Hollywood, listening to KABC, just faxed me. Said, " Dear Art, ask for the Freeman. Just build a wall around the compound and declare it to be a federal prison." And that's all there is to that. And another woman faxed me and basically said, " Then, if that's the way they feel about testes, then why why don't we have them removed, either with or without anesthesia? Your choice," she says. Obviously, not real happy about all of that. Montserrat is about to go up in the Caribbean. Scientists there say it could be the big one, and it really may let go. Other than that, yeah. Here, here's. By the way, let me read her fax. Art, I know this is bad, but maybe we should move their testes. Then they would know what it is like to be a woman. Then they could get a real feel for it. Now that would be with anesthetic or without. You vote. Somebody wrote me this fax. When I die, I want to go peacefully, like my grandfather did in his sleep, not screaming like the passenger in his car was. That's awful, dear art. If California thinks it has problems with illegal immigrant-related expenses, education, welfare, and so forth, what's going to happen if the illegals that were roughed up by the sheriffs win their multi-million-dollar lawsuits? How many of the thousands of Mexicans crossing our borders will give the police, pardon the expression, a run for our money? Tom in Gales Creek, Oregon. And then responding to the two gals, and again, I want to thank the lady who sent me the Oprah tape of the two gals of the two girls. That was an amazing tape. Two heads, three or four lungs, and everything below the waist singular. Two arms, but two heads. And I asked, " What about souls?" And this person writes, " Two hearts, therefore two souls." So that's interesting. They are indeed separate personalities, or appear to be. So it would be reasonable to assume that if there are souls, there are two present in these young ladies. And then we talked about the man who was arrested. He took a cat. This is from the Sarasota Herald-Tribune hung it from a tree with fishing line, and allegedly had his pit bull have at the cat. He was charged with animal fighting and baiting. Convicted, could be sentenced to five years in prison, fine five thousand dollars. You think that's too light or too heavy? You're back on the air again. Hello.
+Good morning, everybody. Good to be here. I'm Art Bell. Freemen are at it again here. Thought it was going to be settled. Now doesn't look like it's going to be settled at all. They want a jury of their peers, comprised only of men, into some sort of grand jury of their choosing. In other words, their own justice system based on common law, which they say only allows for men to be on the jury. Which I thought was kind of strange, but then I got a fax that explains it, sort of. Art the reason that the freemen have asked that the jury be all males is rooted in legal terms. Testimony is derived from the Latin testes, and basically means to swear upon one's testicles. Since women have no testes, They're under the law, qualified to neither offer up nor to hear testimony. So, in other words, no women on the jury. Now, Lynn, a woman from North Hollywood, listening to KABC, just faxed me. Said, " Dear Art, ask for the Freeman. Just build a wall around the compound and declare it to be a federal prison." And that's all there is to that. And another woman faxed me and basically said, " Then, if that's the way they feel about testes, then why don't we have them removed, either with or without anesthesia? Your choice," she says. Obviously, not real happy about all of that. Montserrat is about to go up in the Caribbean. Scientists there say it could be the big one, and it really may let go. Other than that, yeah. Here, here's. By the way, let me read her fax. Art, I know this is bad, but maybe we should remove their testes. Then they would know what it is like to be a woman. Then they could get a real feel for it. Now that would be with anesthetic or without. You vote. Somebody wrote me this fax. When I die, I want to go peacefully, like my grandfather did in his sleep, not screaming like the passenger in his car was. That's awful, dear art. If California thinks it has problems with illegal immigrant-related expenses, education, welfare, and so forth, what's going to happen if the illegals that were roughed up by the sheriffs win their multi-million-dollar lawsuits? How many of the thousands of Mexicans crossing our borders will give the police, pardon the expression, a run for our money? Tom in Gales Creek, Oregon. And then responding to the two gals, and again, I want to thank the lady who sent me the Oprah tape of the two gals of the two girls. That was an amazing tape. Two heads, three or four lungs, and everything below the waist singular. Two arms, but two heads. And I asked, " What about souls?" And this person writes, " Two hearts, therefore two souls." So that's interesting. They are indeed separate personalities, or appear to be. So it would be reasonable to assume that if there are souls, there are two present in these young ladies. And then we talked about the man who was arrested. He took a cat. This is from the Sarasota Herald-Tribune hung it from a tree with fishing line, and allegedly had his pit bull have at the cat. He was charged with animal fighting and baiting. Convicted, could be sentenced to five years in prison, fine five thousand dollars. You think that's too light or too heavy? You're back on the air again. Hello.
 
 [00:44:37] Caller 7:  
 Yeah, Mister Bell, back back on the cat kind of thing there.
@@ -465,7 +468,7 @@ Kind of show the prescribed method for cat, and believe me,
 Yeah, but you know I've dispatched animals the same way, being a hunter and whatnot. [passage omitted] You know
 
 [00:45:10] Art Bell:  
-What? You know you know what? I actually don't want to hear this.
+What? You know what? I actually don't want to hear this.
 
 [00:45:13] Caller 7:  
 Okay, all right,
@@ -477,7 +480,7 @@ Spare me.
 Just watch that show, and then and maybe you'll be talking to Mister Crane, and you guys can plan on someplace else besides China or whatever for a vacation.
 
 [00:45:23] Art Bell:  
-All right, see you later. Well, look, just because I go to China doesn't mean that I have to either observe the way they go after their animals or what they eat. Now I'll tell you, when we were in Bangkok, Bob Crane did we think eat something that either barked or meowed? We we kind of think barked at one time. It's hard to say, but he he went out very adventurous. Some you know in Bangkok they've got street vendors, and they have these large pots of stewing whatever you know. There's a lot of stuff that floats in it, and you don't exactly you don't exactly know what it is. And Bob got adventurous, and he went down there, and he the guy was very nice, you know, very friendly, very excited that an American would come to one of these little streetside vendors and have something to eat. So he served it up to Bob, and Bob could not handle the odor coming from the food, and tried to give it back. Well, the guy came with a whole bunch of onions and dumped the onions in to mask the the the odor coming from this whatever it was. And Bob did, in fact, eat whatever it was. And to this day, we don't know. And to this day, I would think he wouldn't want to know. West of the Rockies, you're on the air. Hello.
+All right, see you later. Well, look, just because I go to China doesn't mean that I have to either observe the way they go after their animals or what they eat. Now I'll tell you, when we were in Bangkok, Bob Crane did we think eat something that either barked or meowed? We kind of think barked at one time. It's hard to say, but he he went out very adventurous. Some you know in Bangkok they've got street vendors, and they have these large pots of stewing whatever you know. There's a lot of stuff that floats in it, and you don't exactly know what it is. And Bob got adventurous, and he went down there, and he the guy was very nice, you know, very friendly, very excited that an American would come to one of these little streetside vendors and have something to eat. So he served it up to Bob, and Bob could not handle the odor coming from the food, and tried to give it back. Well, the guy came with a whole bunch of onions and dumped the onions in to mask the odor coming from this whatever it was. And Bob did, in fact, eat whatever it was. And to this day, we don't know. And to this day, I would think he wouldn't want to know. West of the Rockies, you're on the air. Hello.
 
 [00:46:56] Caller 8 (Lucy):  
 Good morning, Art.
@@ -489,10 +492,10 @@ Good morning.
 Good morning. This is Lucy from Boise.
 
 [00:47:00] Art Bell:  
-Hi, Lucy from Boise.
+Hi, Lucy from Boise. Good morning.
 
 [00:47:02] Caller 8 (Lucy):  
-Good morning. I have just a couple short statements for you.
+I have just a couple short statements for you.
 
 [00:47:04] Art Bell:  
 Sure.
@@ -513,7 +516,7 @@ Believe it. It's Amazing.
 I just started listening to you. Well, I don't know, a few months ago, as I came into having insomnia, worrying about what I'm going to be doing next year after I've graduated from school.
 
 [00:48:44] Art Bell:  
-Oh well,
+Oh, well, college?
 
 [00:48:45] Caller 9:  
 Yeah,
@@ -531,7 +534,7 @@ Okay.
 And figuring out which one was going to take me, or actually letting them figure it out.
 
 [00:49:00] Art Bell:  
-Sure. What What are you leaning toward? I mean, do you have any idea at all of what you would like to do?
+Sure. What are you leaning toward? I mean, do you have any idea at all of what you would like to do?
 
 [00:49:06] Caller 9:  
 Oh, I'm going to teach college one of these days.
@@ -546,19 +549,22 @@ I have to finish up the doctorate, and actually, I'll be going to Notre Dame nex
 Oh, congratulations!
 
 [00:49:15] Caller 9:  
-Yeah, thanks. It's wonderful. I I call about the the guy with the cat and the dog.
+Yeah, thanks. It's wonderful. I call about the guy with the cat and the dog.
 
 [00:49:20] Art Bell:  
 Yes.
 
 [00:49:20] Caller 9:  
-Because I I was actually married once, and and my wife had some problems. She wasn't as nutty as that kid, but she had some problems. She went to a therapist. She kept going to that therapist, and after five years with that that that that business, she still thought she was still didn't have a handle on things. And this kid sounds pretty well nuttier than that.
+Because I was actually married once, and my wife had some problems. She wasn't as nutty as that kid, but she had some problems. She went to a therapist. She kept going to that therapist, and after five years with that business, she still thought she was still didn't have a handle on things. And this kid sounds pretty well nuttier than that.
 
 [00:49:47] Art Bell:  
 What did her problem involve? Animals?
 
 [00:49:49] Caller 9:  
-No, no, no. It was just you know something else.
+No, no, no. It was just you know.
+
+[00:49:51] Art Bell:  
+Something else.
 
 [00:49:51] Caller 9:  
 Yeah.
@@ -567,7 +573,7 @@ Yeah.
 All right.
 
 [00:49:52] Caller 9:  
-You know, suburban housewife craziness. And she she she never figured out how to get herself fixed after five years. So we're going to rehabilitate this this poor kid and straighten him out so he can live in society. I think at least five years to
+You know, suburban housewife craziness. And she never figured out how to get herself fixed after five years. So we're going to rehabilitate this poor kid and straighten him out so he can live in society. I think at least five years to
 
 [00:50:10] Art Bell:  
 Five years in the pokey.
@@ -596,84 +602,102 @@ Well, I-I think these guys are just sleazeballs, so they'll-they'll have the con
 [00:50:54] Art Bell:  
 All right, sir. Thank you very much for the call. We'll be right A wild card line. You're on the air. Hello.
 
-[00:51:18] Caller 10 (Don the Immortal):  
+[00:51:18] Caller 10 (Don):  
 I'm Don the Immortal.
 
 [00:51:19] Art Bell:  
 Don the Immortal.
 
-[00:51:20] Caller 10 (Don the Immortal):  
+[00:51:20] Caller 10 (Don):  
 You know, the moral immortal.
 
 [00:51:22] Art Bell:  
 The
 
-[00:51:22] Caller 10 (Don the Immortal):  
+[00:51:22] Caller 10 (Don):  
 Moral. Some time ago.
 
 [00:51:23] Art Bell:  
 The morally immortal.
 
-[00:51:25] Caller 10 (Don the Immortal):  
-Yes. The moral immortal. I'm the one who's who people saw the aura. Oh yes. Right. Okay. I just wanted to call. You know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die. Okay. He'll be struck by lightning, and his head'll explode. Cool. That's basically how it'll happen, and it won't be won't be all that long because he's here.
+[00:51:25] Caller 10 (Don):  
+Yes. The moral immortal. I'm the one who's who people saw the aura.
+
+[00:51:30] Art Bell:  
+Oh yes. Right.
+
+[00:51:31] Caller 10 (Don):  
+Okay. I just wanted to call. You know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
+
+[00:51:42] Art Bell:  
+Okay.
+
+[00:51:44] Caller 10 (Don):  
+He'll be struck by lightning, and his head'll explode.
+
+[00:51:48] Art Bell:  
+Cool.
+
+[00:51:49] Caller 10 (Don):  
+That's basically how it'll happen, and it won't be all that long because he's here.
 
 [00:51:55] Art Bell:  
 And his head will explode. So we should watch stories for exploding heads after bolts of lightning.
 
-[00:51:59] Caller 10 (Don the Immortal):  
+[00:51:59] Caller 10 (Don):  
 It'll come. It'll come from somewhere in the Midwest.
 
 I also wanted to tell you that I found out my friend's cat is immortal as well.
 
 [00:52:06] Art Bell:  
-Can you Can you tell me where in the Midwest? I mean, just narrow it down a little bit. That'd be fun.
+Can you tell me where in the Midwest? I mean, just narrow it down a little bit. That'd be fun.
 
 [00:52:14] Art Bell:  
 There are a lot of thunderstorms in the
 
-[00:52:15] Caller 10 (Don the Immortal):  
+[00:52:15] Caller 10 (Don):  
 Great Lakes region.
 
 [00:52:17] Art Bell:  
 Oh, really?
 
-[00:52:18] Caller 10 (Don the Immortal):  
+[00:52:18] Caller 10 (Don):  
 Yeah.
 
 [00:52:19] Art Bell:  
 Wow. All right.
 
-[00:52:22] Caller 10 (Don the Immortal):  
+[00:52:22] Caller 10 (Don):  
 Sometime in the next close to the end of the next fifteen years, I would say.
 
 [00:52:27] Art Bell:  
 Struck by lightning and an exploding head-that's going to be very dramatic.
 
-[00:52:31] Caller 10 (Don the Immortal):  
+[00:52:31] Caller 10 (Don):  
 I should say so.
 
 [00:52:33] Art Bell:  
 And I would think that God might utilize something like a lightning bolt to do His work.
 
-[00:52:38] Caller 10 (Don the Immortal):  
+[00:52:38] Caller 10 (Don):  
 He has before.
 
 [00:52:41] Art Bell:  
 Well, heaven knows you've been around to see it, huh?
 
-[00:52:44] Caller 10 (Don the Immortal):  
+[00:52:44] Caller 10 (Don):  
 For some time.
 
 [00:52:46] Art Bell:  
 How long, actually?
 
-[00:52:47] Caller 10 (Don the Immortal):  
+[00:52:47] Caller 10 (Don):  
 I'm the one who's only been around about 35 years, Gary.
 
 [00:52:50] Art Bell:  
 Oh, that's right.
 
-[00:52:51] Caller 10 (Don the Immortal):  
+[00:52:51] Caller 10 (Don):  
 Yeah.
 
 [00:52:51] Art Bell:  
@@ -719,7 +743,7 @@ Oh my!
 And it's been going great.
 
 [00:54:22] Art Bell:  
-Were Were you separated by great distance?
+Were you separated by great distance?
 
 [00:54:26] Caller 11:  
 I was at Mississippi State. She was at Michigan State.
@@ -728,7 +752,10 @@ I was at Mississippi State. She was at Michigan State.
 Wow.
 
 [00:54:30] Caller 11:  
-And but it's worked out great. I mean, this was this was years ago, and it's really worked out great. Love, love one bite at a time.
+And but it's worked out great. I mean, this was years ago, and it's really worked out great.
+
+[00:54:35] Art Bell:  
+Love, love one bite at a time.
 
 [00:54:38] Caller 11:  
 Yeah, something like that. the people you've got that are anti-technology, it seems to me they're really against the big things. They're against the internet. They're against the nuclear power.
@@ -749,7 +776,7 @@ Over the internet.
 That's right.
 
 [00:55:07] Caller 11:  
-Well, I wanted I wanted to ask. Well, I wanted I wanted to make my comment. It seems to me that that the smaller technology is what's really doing us in, and I got two examples that that are that are somewhat facetious, but I think I think this is worth thinking about.
+Well, I wanted to ask. Well, I wanted to make my comment. It seems to me that the smaller technology is what's really doing us in, and I got two examples that are somewhat facetious, but I think this is worth thinking about.
 
 [00:55:21] Art Bell:  
 Okay.
@@ -812,7 +839,10 @@ And well, I guess the thing to do-a good disciplinarian, knowing the weakness-wo
 Well, you know I do that.
 
 [00:57:03] Art Bell:  
-You know what my wife does? You know what she does? It drives me absolutely crazy. She sets clocks ahead so that she'll think she's late and be there on time.
+You know what my wife does? You know what she does? It drives me absolutely crazy. She sets clocks ahead.
+
+[00:57:13] Caller 11:  
+So that she'll think she's late and be there on time.
 
 [00:57:15] Art Bell:  
 Correct.
@@ -823,11 +853,8 @@ I've known people that did that.
 [00:57:17] Art Bell:  
 But then, she, knowing that they're set ahead, doesn't bother with it and still ends up late anyway.
 
-[00:57:26] Unknown Speaker 4:  
-Okay.
-
 [00:57:27] Caller 11:  
-Well, I guess we can always trick ourselves into failing.
+Okay. Well, I guess we can always trick ourselves into failing.
 
 [00:57:31] Art Bell:  
 Yeah, that's right. Thank you. I, I'm a nut about time. When the time changes, I will put on WWV, the National Bureau of Standards, and I will insist that every watch, every clock, every everything, and believe me, I must have. Well, I did it the other night, so I'm going to guess I've got 30 clocks, honest to God, that have to be set. So it's a horrible time of year, twice a year for me, to go around and reset all clocks. But for me, a clock is nothing if it's not dead on. If it's not dead on, it's a piece of garbage, not even to be kept around. Should be just trashed. And I love clocks that are on time, and I hate clocks that are consistently not on time. It's just one of those compulsive things of mine. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
@@ -842,10 +869,10 @@ You do.
 I too have my freak and go around set them right to the split second.
 
 [00:58:40] Art Bell:  
-I mean, what what good are they for the VCRs, especially?
+I mean, what good are they for the VCRs, especially?
 
 [00:58:43] Caller 12:  
-Then you got to have them on there. You you screw up your programming. You know, you're recording.
+Then you got to have them on there. You screw up your programming. You know, you're recording.
 
 [00:58:47] Art Bell:  
 Absolutely correct. Again.
@@ -857,7 +884,7 @@ I wanted to comment on the guy with the that was tormenting that poor cat.
 Yes.
 
 [00:58:55] Caller 12:  
-I would. I don't know. I can't think of a punishment that would be bad enough for him. Myself. Then I'm emotional about it because I love cats. And I know if if it were my cat, I'd kill the guy myself. And I think I've heard you comment something to that yourself in the past.
+I would. I don't know. I can't think of a punishment that would be bad enough for him. Myself. Then I'm emotional about it because I love cats. And I know if it were my cat, I'd kill the guy myself. And I think I've heard you comment something to that yourself in the past.
 
 [00:59:15] Art Bell:  
 It'd be very difficult, very, very difficult for me to restrain myself.
@@ -866,7 +893,7 @@ It'd be very difficult, very, very difficult for me to restrain myself.
 Right, exactly. And I think there's something seriously wrong with a person like that. That you know to prevent them from tormenting kids the same way. When they get a little older, or maybe even does that now. You never know. So I just, I just don't know what to do with him. I don't think any punishment could be severe enough, other than maybe, you know, [passage omitted]
 
 [00:59:46] Art Bell:  
-All right, sir. Thank you. I, you know, I hate admitting that because really, it's not just, but not all the feelings we have are. And if if somebody was doing that to my cat and I actually caught them in the act,I'm not sure that I wouldn't dispatch them. I'm not sure about that at all. I very well might, and then of course I would naturally end up going to jail. So, I'm probably not very balanced when it comes to a story like this. I just, you know, torture of animals. Horrible. And yet they don't measure up to a human life. I, academically, understand that. Sort of. But I, I don't agree with it.
+All right, sir. Thank you. I, you know, I hate admitting that because really, it's not just, but not all the feelings we have are. And if somebody was doing that to my cat and I actually caught them in the act,I'm not sure that I wouldn't dispatch them. I'm not sure about that at all. I very well might, and then of course I would naturally end up going to jail. So, I'm probably not very balanced when it comes to a story like this. I just, you know, torture of animals. Horrible. And yet they don't measure up to a human life. I, academically, understand that. Sort of. But I, I don't agree with it.
 
 [01:01:09] Art Bell:  
 Okay, here we go again on the Freemen. Art, your education, such as it is, is so limited as to be unbelievable. Rather, you are a twit. You know the truth in what the Freemen are doing, but just don't report it because you don't have the balls to take a stand and admit they may have a point. See what when somebody writes something like this to me, what it really means is, what an uneducated fool you are that you don't agree with me. The freemen of Montana and other places, the faxer says, Chuck, are doing no more than your government does daily: write checks on money they don't have, place liens on property, then spend the money before the lien is collected. No problem with that, huh, Chuck? Or this: aren't the freemen are right? God created women to stay home and have babies and take care of their husbands. The country has been going downhill since 1921, in the passage of the 19th Amendment. Just as no man sits in judgment of God, neither can woman sit in judgment of man. Ooh, let's read that one again. Just as no man sits in judgment of God, neither can a woman sit in judgment of man. Good Lord, read your Bible, John says from Grants Pass. Or this, Art the Freemen are clearly a bunch of morons. Everybody knows it, but them. They're living in the past, need to take a large bite out of reality. So it goes. Goes from all right. Here's another one. Oh no, the same one about staying home. And then this from Jim in Tupelo, Mississippi. Art, if only men can give testimony, does this mean only women can give a standing ovation? Oh, Jim, they're going to hunt you down, dear Art. Regarding the jerk with the pit bull and that poor cat, I think they ought to turn him over to me. He would no longer qualify to stand on a jury of freemen. Pierce, the dog might be good in a Bangkok pot. Liberals sue in Illinois. God, what a bunch of radicals out there! Holy mackerel, east of the Rockies, you're on the air.
@@ -884,7 +911,7 @@ How are you?
 Ah, fine. Nashville, I take it, right?
 
 [01:03:39] Caller 13 (Marshall):  
-Yes, sir. Okay. Yes, sir. Yes. I just had a few things I wanted to talk to you about. I. I I don't want to sound rude or crude or anything, but it always seems like your your program thrives on doom and gloom type of stuff, and and I can't understand why you can't really try to talk about any good stuff.
+Yes, sir. Okay. Yes, sir. Yes. I just had a few things I wanted to talk to you about. I don't want to sound rude or crude or anything, but it always seems like your program thrives on doom and gloom type of stuff, and I can't understand why you can't really try to talk about any good stuff.
 
 [01:04:04] Art Bell:  
 All right, why don't you start us off?
@@ -893,13 +920,34 @@ All right, why don't you start us off?
 You know, I knew you were going to do that, and I'm totally unprepared.
 
 [01:04:11] Art Bell:  
-Oh, darn! See, all we do, sir, is what you hear from me, and I spend 30 minutes at the beginning of the program doing it every day. Is a is recite the current events, things in the news, and the things that make the news are not not not good. It's not news when it's good, so don't don't think there are not good things that are not going on out there. It's just they're not in the news, and this is a current events-driven program. So I understand your complaint, but you need-by the way, turn your radio off, please. That's very important. Okay, it's turned off. You know, if if you if you have a complaint, then you need to take the first step and you know give us something to chew on here.
+Oh, darn! See, all we do, sir, is what you hear from me, and I spend 30 minutes at the beginning of the program doing it every day. Is a is recite the current events, things in the news, and the things that make the news are not good. It's not news when it's good, so don't think there are not good things that are not going on out there. It's just they're not in the news, and this is a current events-driven program. So I understand your complaint, but you need-by the way, turn your radio off, please. That's very important. Okay, it's turned off. You know, if you have a complaint, then you need to take the first step and you know give us something to chew on here.
 
 [01:04:55] Caller 13 (Marshall):  
-Well, I-it's not unreasonable.
+Well, I-
+
+[01:04:55] Art Bell:  
+It's not unreasonable.
 
 [01:04:57] Caller 13 (Marshall):  
-Well, sometimes you you you start out the program and and you tell about current events and that type of thing, but then you you also you go into other things and you open up the line for aliens to call and stuff like that. I do anything. I'll do anything. I know, but it just sounds so hokey. It's like, come on, Aliens calling up? Absolutely. Yeah. Okay. Yeah. Uh huh. I'm sure. Give me a break.
+Well, sometimes you start out the program and you tell about current events and that type of thing, but then you also you go into other things and you open up the line for aliens to call and stuff like that.
+
+[01:05:09] Art Bell:  
+I do anything. I'll do anything.
+
+[01:05:11] Caller 13 (Marshall):  
+I know, but it just sounds so hokey. It's like, come on, Aliens calling up?
+
+[01:05:16] Art Bell:  
+Absolutely.
+
+[01:05:18] Caller 13 (Marshall):  
+Yeah. Okay.
+
+[01:05:19] Art Bell:  
+Yeah.
+
+[01:05:21] Caller 13 (Marshall):  
+Uh huh. I'm sure. Give me a break.
 
 [01:05:26] Art Bell:  
 Well, one thing about it, though, sir.
@@ -917,7 +965,13 @@ Well, yeah.
 Well, well, yeah. All right. Well, thank you very much for the call. And you make my point, and not your own. You know, look, what we do on this program is whatever we do, whatever comes up, whatever people want to talk about, and it is not limited to that which I bring up at the beginning of the show. In fact, it's not limited to anything at all. So inevitably, when somebody like that calls up, my first comment-he's absolutely right-said he knew it was coming, and he still wasn't prepared. Well, go ahead, bring up your happy little topic. got something you want to talk about? That's all roses and happy. Bring it up and we'll talk about it. Well, I'm not prepared. Well then, you know what? What can I say to you? West of the Rockies, you're on the air. Hello.
 
 [01:06:15] Caller 14:  
-Hello, Art. Hi. Caller from Idaho.
+Hello, Art.
+
+[01:06:16] Art Bell:  
+Hi.
+
+[01:06:17] Caller 14:  
+[inaudible] from Idaho.
 
 [01:06:18] Art Bell:  
 Yes, sir.
@@ -950,16 +1004,16 @@ Yeah, you could have brought that up.
 You know,
 
 [01:07:12] Art Bell:  
-I reported on that. I mean, when there is good stuff out there, I give it a lot of play. And that that cat story is one of the ones I gave a lot of play to.
+I reported on that. I mean, when there is good stuff out there, I give it a lot of play. And that cat story is one of the ones I gave a lot of play to.
 
 [01:07:20] Caller 14:  
 Certainly, and you know, just it's just kind of a it's kind of a weird, twisted commentary on the human race. I mean, when they you know when they're into things like that, and it's yeah.
 
 [01:07:36] Art Bell:  
-Even even complained about my occasional alien line. I haven't done that a long time. I should do it again.
+He even complained about my occasional alien line. I haven't done that a long time. I should do it again.
 
 [01:07:40] Caller 14:  
-Oh, that's that's a lot of fun.
+Oh, that's a lot of fun.
 
 [01:07:42] Art Bell:  
 It's all it's hilarious, and you know, so I think he had it all kind of mixed up. That's all right.
@@ -971,19 +1025,19 @@ Well, maybe we need de testifying or something.
 What do you think about that business of only men on the jury?
 
 [01:07:57] Caller 14:  
-Ah, that's a well, yeah, that's it's just it's really back where it's really you know a backwoods kind of old fashioned thing. You know, it's just another it's just another long line of ridiculous you know things going on with these freemen, they they just you know they're in a different world, and it's it's. I really feel for the people trying to negotiate with these guys. I mean,
+Ah, that's a well, yeah, that's it's just it's really back where it's really you know a backwoods kind of old fashioned thing. You know, it's just another long line of ridiculous you know things going on with these freemen, they just you know they're in a different world, and it's it's. I really feel for the people trying to negotiate with these guys. I mean,
 
 [01:08:24] Art Bell:  
 I do too, because they're living in the shadow of Waco and Ruby Ridge. They don't want anything to happen. They're being they're walking on, pins and needles.
 
 [01:08:32] Caller 14:  
-I think I think some somebody has referred to that as Weaver fever.
+I think somebody has referred to that as Weaver fever.
 
 [01:08:36] Art Bell:  
 Weaver fever.
 
 [01:08:37] Caller 14:  
-Weaver fever. Yes, and but that's okay if if it saved lives, that's fine. You know,
+Weaver fever. Yes, and but that's okay if it saved lives, that's fine. You know,
 
 [01:08:43] Art Bell:  
 I agree with you. You know, I agree with you, and somebody else called and suggested maybe a good idea would be to give them fair warning. After that warning has been given, erect a gigantic fence, declare it a federal prison, leave it at that,
@@ -995,7 +1049,7 @@ Or yeah, a federal holding facility, or yeah,
 Something. Something like that, yeah. Sure. All right. Thank you very much for the call, and take care. On the wildcard line, you're on the air. Hi.
 
 [01:09:09] Caller 15 (Elizabeth):  
-This is Elizabeth. I've got two little blurb of good news and A thought.
+This is Elizabeth. I've got two little blurbs of good news and a thought.
 
 [01:09:13] Art Bell:  
 Okay.
@@ -1063,13 +1117,19 @@ Their virtu, which is Latin for virile virility. So if women cannot testify beca
 No, you must be barefoot, pregnant, and at home caring properly for your husband, for his every whim and wish. Well, somehow I don't see you in that role, Elizabeth.
 
 [01:10:47] Caller 15 (Elizabeth):  
-I've been there. I enjoyed it. Really? But I don't think that's how you should spend your entire life, then.
+I've been there. I enjoyed it.
+
+[01:10:49] Art Bell:  
+Really?
+
+[01:10:50] Caller 15 (Elizabeth):  
+But I don't think that's how you should spend your entire life, then.
 
 [01:10:55] Art Bell:  
 Really? Somehow I wouldn't have thought of you fitting into that role very well.
 
 [01:10:59] Caller 15 (Elizabeth):  
-One last thought: my my big insight from listening to Joy Gilbert, since you brought this up, is that evolution is complexity, diversity, variety, and if you want to know whether something is true or not, ask if it's oversimplified, if it's devolved, and then you can really know whether or not something is evolutionarily advanced. And you know, women do spend that phase of their life barefoot and pregnant, and they do enjoy it. But that's not all there is of life.
+One last thought: my big insight from listening to Joy Gilbert, since you brought this up, is that evolution is complexity, diversity, variety, and if you want to know whether something is true or not, ask if it's oversimplified, if it's devolved, and then you can really know whether or not something is evolutionarily advanced. And you know, women do spend that phase of their life barefoot and pregnant, and they do enjoy it. But that's not all there is of life.
 
 [01:11:28] Art Bell:  
 Well, having said that, how do you feel about the freemen with their demand for an all-male jury?
@@ -1123,7 +1183,7 @@ Yeah, it just all depends on how you think of things. That's all.
 Yeah.
 
 [01:14:09] Art Bell:  
-That's that's fine. the only place he fell down terribly was in being able to not being able to offer anything good himself.
+That's fine. the only place he fell down terribly was in being able to not being able to offer anything good himself.
 
 [01:14:18] Caller 16 (Rick):  
 Yeah, this is true.
@@ -1153,11 +1213,12 @@ Well, he could have. I doubt that it would have engendered the same sort of a re
 Yeah, I Agree.
 
 [01:14:41] Art Bell:  
-Which is, in essence, what he said, by the way, in in his little or large, I guess, manifesto. It gave the motivation for it, and he said, " Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill. He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
+Which is, in essence, what he said, by the way, in his little or large, I guess, manifesto. It gave the motivation for it, and he said, " Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill. He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
 
 [01:15:24] Caller 17 (Leonard):  
 Good morning, Mr. Bell.
 
+[01:15:25] Art Bell:  
 It's Leonard from South Dakota.
 
 [01:15:27] Caller 17 (Leonard):  
@@ -1257,19 +1318,31 @@ I am in Trenton, Michigan, at south of Detroit.
 All right. WJR Country. Thank you. Got it. Thank you very much. And yes, indeed. Thank you. I'm glad you enjoy. Well, I guess you will enjoy my book, and while I'm on it, I guess I should give you a number. You know, you can order my book now on the internet. On my web page, you can actually order it. Oh, technology! Or if you want to send in a check and get it, or you want to have a credit card and want to get it, I'm going to give you a number here to get a book called The Art of Talk. And you can get the hardcover edition, or you can get the audio book. And the number is one eight hundred eight six four seven nine nine one. Let me give it to you again: one eight hundred eight six four seven nine nine one. Back now to the phones east of the Rockies. You're on the air. Hello.
 
 [01:18:46] Caller 19:  
-Art. Yes. Hey, I was just calling about those Freeman and the fact that they only want men on their
+Art.
+
+[01:18:46] Art Bell:  
+Yes.
+
+[01:18:47] Caller 19:  
+Hey, I was just calling about those Freeman and the fact that they only want men on their
 
 [01:18:53] Art Bell:  
 Jury.
 
 [01:18:54] Caller 19:  
-The jury, yeah. Yeah. I I know what my wife would say about this. Hang on a second. I'm getting over on the side of the road. I'm on. I'm a truck driver. All
+The jury, yeah. Yeah. I I know what my wife would say about this. Hang on a second. I'm getting over on the side of the road. I'm on. I'm a truck driver.
 
 [01:19:03] Art Bell:  
-Right.
+All right.
 
 [01:19:05] Caller 19:  
-She would tell him that. You know, they they trust women to to raise their children. You know, they'll trust them with that job, but they won't trust them with anything else. Yes. Have they never heard of the the phrase " the hand that rocks the cradle"?
+She would tell him that. You know, they trust women to raise their children. You know, they'll trust them with that job, but they won't trust them with anything else.
+
+[01:19:15] Art Bell:  
+Yes.
+
+[01:19:16] Caller 19:  
+Have they never heard of the phrase " the hand that rocks the cradle"?
 
 [01:19:20] Art Bell:  
 Rules the world.
@@ -1278,13 +1351,13 @@ Rules the world.
 Right.
 
 [01:19:22] Art Bell:  
-Maybe maybe that's what's behind it. Maybe they knew that when they laid down all these laws about how women are supposed to behave.
+Maybe that's what's behind it. Maybe they knew that when they laid down all these laws about how women are supposed to behave.
 
 [01:19:29] Caller 19:  
-Right, and I think another thing they're scared of is the reason they don't want them to vote. There's more of them, and they could take over if they really wanted to. Wasn't
+Right, and I think another thing they're scared of is the reason they don't want them to vote. There's more of them, and they could take over if they really wanted to.
 
 [01:19:36] Art Bell:  
-There an expression about anyway? It's too late. How are you going to keep them down on the farm once they've seen Paris?
+Wasn't there an expression about anyway? It's too late. How are you going to keep them down on the farm once they've seen Paris?
 
 [01:19:42] Caller 19:  
 You got it.
@@ -1296,13 +1369,10 @@ Well, I think they've seen Paris.
 You bet. Yeah, I think you'll let the women take care of them.
 
 [01:19:49] Art Bell:  
-There you go. All right. Thank you very much for the call. Yep. How are you going to do that once they've seen Paris? That's it. Well, we've had more than one generation that have seen Paris, and they're not going back on the farm. And I don't think the freemen are going to end up with an all male jury of their peers, which would probably mean, in their case, people who believe exactly what they believe, and they said under those conditions, we'd be exonerated, and I'm sure they would. We'll be back. You're listening to live all night talk radio, so the radio station you're listening to ought to be thanked. Every now and then, you might pick up the phone, give them a call, and thank them for carrying this show.
-
-[01:20:36] Unknown Speaker 5:  
-We'll be right back.
+There you go. All right. Thank you very much for the call. Yep. How are you going to do that once they've seen Paris? That's it. Well, we've had more than one generation that have seen Paris, and they're not going back on the farm. And I don't think the freemen are going to end up with an all male jury of their peers, which would probably mean, in their case, people who believe exactly what they believe, and they said under those conditions, we'd be exonerated, and I'm sure they would. We'll be back. You're listening to live all night talk radio, so the radio station you're listening to ought to be thanked. Every now and then, you might pick up the phone, give them a call, and thank them for carrying this show. We'll be right back.
 
 [01:21:18] Art Bell:  
-The volcano Montserrat is about to let go. They think in the Caribbean. If it does, we'll get you fairly close reporting in the Caribbean. We'll talk to some people in the Caribbean if she lets go, and it's really going to let go. The scientists say it may be the big one. In Montana, negotiations have broken off with the Freemen. Absolutely broken off. No new talks are scheduled. They let one reporter in from one Soldier of Fortune reporter got in and reported back that they demand their own trial, their own common law grand jury, which they say will be all or must be, excuse me, all male. And I wondered a little bit about why all male. And then someone sent me a fax and explained it. Part of the reason that the freemen have been have asked that the jury be all male is rooted in legal terms. Testimony is derived from the Latin testes and basically means to swear upon one's testicles. Since women have no testes, they're under the law qualified to neither offer up nor to hear testimony. Hope this enlightens you to their view. Well, I guess it does. That's from Dale in Payette, Idaho. And there has been quite a bit of reaction to that. I might say, women ought to be barefoot, pregnant, and ought not be in the courts, one way or the other. And I sort of wondered out loud what would happen if a free man was accused of murder, and the only one who could testify in his defense didn't have the proper body parts. Would he turn her down, or would would there be a courtroom conversion? One has to wonder. And we've also talked a little bit about this awful story from the Associated Press, printed in the Sarasota Herald-Tribune, and I guess a lot of other people have seen it too. This guy tied a cat up by its tail and hung it from a tree, and then allegedly encouraged his pit bull to attack it, which did ripped it open, and the cat had to be put put to sleep. Now, I thought the interesting caller was Leonard. My comment, of course, as a cat lover, was if I saw somebody doing this to my cat, I'd probably kill them, and then I'd probably go to jail. If I saw the thing coming down, I probably I couldn't guarantee what I would do. That's of course not justified taking a human life because a cat life is being taken. It's not justified, and I know I'd go to jail. It would be murder. Perhaps with extenuating or aggravating circumstances, it would be murder. Though it might be murder of passion, really wouldn't be preplanned. Anyway, I know it would be wrong to take a human life for that reason. And Leonard called, preacher Leonard called from South Dakota, and said that the only thing you ought to do is take cat down and bury. No problem at all. In other words, animals are a man's domain to do with as he wishes, and so this ought not be a problem. In fact, this man, if convicted, could be sentenced to five years in prison and fined five thousand dollars. And do you think that's far too harsh? Not harsh enough? Do you believe, as Leonard did, is is that really the Christian view of things that such a life, albeit just a cat's life, doesn't matter? Is just not important. It is a animal without a soul. Somebody pointed out they eat him in China. They do. So I guess it depends on how you look at things. West of the Rockies, you're on the air. Hello.
+The volcano Montserrat is about to let go. They think in the Caribbean. If it does, we'll get you fairly close reporting in the Caribbean. We'll talk to some people in the Caribbean if she lets go, and it's really going to let go. The scientists say it may be the big one. In Montana, negotiations have broken off with the Freemen. Absolutely broken off. No new talks are scheduled. They let one reporter in from one Soldier of Fortune reporter got in and reported back that they demand their own trial, their own common law grand jury, which they say will be all or must be, excuse me, all male. And I wondered a little bit about why all male. And then someone sent me a fax and explained it. Part of the reason that the freemen have been have asked that the jury be all male is rooted in legal terms. Testimony is derived from the Latin testes and basically means to swear upon one's testicles. Since women have no testes, they're under the law qualified to neither offer up nor to hear testimony. Hope this enlightens you to their view. Well, I guess it does. That's from Dale in Payette, Idaho. And there has been quite a bit of reaction to that. I might say, women ought to be barefoot, pregnant, and ought not be in the courts, one way or the other. And I sort of wondered out loud what would happen if a free man was accused of murder, and the only one who could testify in his defense didn't have the proper body parts. Would he turn her down, or would there be a courtroom conversion? One has to wonder. And we've also talked a little bit about this awful story from the Associated Press, printed in the Sarasota Herald-Tribune, and I guess a lot of other people have seen it too. This guy tied a cat up by its tail and hung it from a tree, and then allegedly encouraged his pit bull to attack it, which did ripped it open, and the cat had to be put to sleep. Now, I thought the interesting caller was Leonard. My comment, of course, as a cat lover, was if I saw somebody doing this to my cat, I'd probably kill them, and then I'd probably go to jail. If I saw the thing coming down, I probably I couldn't guarantee what I would do. That's of course not justified taking a human life because a cat life is being taken. It's not justified, and I know I'd go to jail. It would be murder. Perhaps with extenuating or aggravating circumstances, it would be murder. Though it might be murder of passion, really wouldn't be preplanned. Anyway, I know it would be wrong to take a human life for that reason. And Leonard called, preacher Leonard called from South Dakota, and said that the only thing you ought to do is take cat down and bury. No problem at all. In other words, animals are a man's domain to do with as he wishes, and so this ought not be a problem. In fact, this man, if convicted, could be sentenced to five years in prison and fined five thousand dollars. And do you think that's far too harsh? Not harsh enough? Do you believe, as Leonard did, is that really the Christian view of things that such a life, albeit just a cat's life, doesn't matter? Is just not important. It is a animal without a soul. Somebody pointed out they eat him in China. They do. So I guess it depends on how you look at things. West of the Rockies, you're on the air. Hello.
 
 [01:25:09] Caller 20 (Mike):  
 Good morning, Art. Mike in Denver.
@@ -1326,13 +1396,13 @@ I can tell you roughly how it is.
 Okay.
 
 [01:25:28] Art Bell:  
-They have two heads, two spinal spinal columns, three or four-they're not sure-lungs, and everything below the waist is shared.
+They have two heads, two spinal columns, three or four-they're not sure-lungs, and everything below the waist is shared.
 
 [01:25:40] Caller 20 (Mike):  
-Okay, I'm I am wondering if what's going to happen when one expires. That is one of the I don't like because I know they share. Well,
+Okay, I'm I am wondering if what's going to happen when one expires. That is one of the I don't like because I know they share.
 
 [01:25:50] Art Bell:  
-I I believe the answer would be they would both die because there are too many shared internal organs that would cause life to stop.
+Well, I believe the answer would be they would both die because there are too many shared internal organs that would cause life to stop.
 
 [01:26:00] Caller 20 (Mike):  
 Okay, because I know there was wasn't there three lungs and two stomachs and
@@ -1346,61 +1416,61 @@ I guess I guess my concern was is if if one of the and I don't want to this soun
 [01:26:18] Art Bell:  
 All right. Wow, what an awful question. I would presume that if there was some traumatic damage to the brain of one, that one could possibly even go into a coma, while the other remained completely conscious. That could occur. But I believe if there was an affliction that would affect one of the common organs, then obviously both would die. And again, I want to thank the lady that sent me the tape on these two little girls. The Oprah Show. I saw it. Remarkable, absolutely astounding. As a matter of fact, and they're nice little girls. very nice little girls, and they may grow up and lead. You can't say a perfectly normal life, but right now the doctors really don't know. I mean, they've never seen this occur really. Never tracked it. They're not exactly sure, even from X-rays about the internal organs, but they think they've got it right. And these are just two absolutely remarkable little girls. Remarkable. A first-time caller line. You're on the air. Hi.
 
-[01:27:30] Caller 21 (Tom Call):  
-Hi. This is Tom Call from Montana.
+[01:27:30] Caller 21 (Tom):  
+Hi. This is Tom calling from Montana.
 
 [01:27:33] Art Bell:  
 Yes, sir.
 
-[01:27:34] Caller 21 (Tom Call):  
+[01:27:34] Caller 21 (Tom):  
 Actually, I'm calling from the Bitterroot, where we had a quite a bit of a stir last year with the militia. It really crushed us as far as our tourism industry went
 
 [01:27:45] Art Bell:  
 Well. Things have not exactly improved this year so far.
 
-[01:27:48] Caller 21 (Tom Call):  
-No, no, it's not going very good. But I want to give you a little bit of insight on on some of the feelings that we have here in Montana, or at least in the Bitterroot, where where it was, you know, pretty hot. There's about half the people that I know, and I work in a in the restaurant industry, and I have a lot of contact with people.
+[01:27:48] Caller 21 (Tom):  
+No, no, it's not going very good. But I want to give you a little bit of insight on some of the feelings that we have here in Montana, or at least in the Bitterroot, where it was, you know, pretty hot. There's about half the people that I know, and I work in a in the restaurant industry, and I have a lot of contact with people.
 
 [01:28:08] Art Bell:  
 Yes, sir.
 
-[01:28:09] Caller 21 (Tom Call):  
-Who feel that this is actually might even be a good thing because they don't want all the nuts, they don't want all the coots coming out here. They want to keep it rural. A lot of the people, and some of the other people are really hurting financially, economically. I'm
+[01:28:09] Caller 21 (Tom):  
+Who feel that this is actually might even be a good thing because they don't want all the nuts, they don't want all the coots coming out here. They want to keep it rural. A lot of the people, and some of the other people are really hurting financially, economically.
 
 [01:28:25] Art Bell:  
-Sure.
+I'm sure.
 
-[01:28:26] Caller 21 (Tom Call):  
+[01:28:26] Caller 21 (Tom):  
 And it's just something I wanted to bring up to it's and then I heard Rush Limbaugh the other day.
 
 [01:28:33] Art Bell:  
 Before you go on with that, maybe you can help me out here.
 
-[01:28:36] Caller 21 (Tom Call):  
+[01:28:36] Caller 21 (Tom):  
 Yeah,
 
 [01:28:37] Art Bell:  
 It has been just about universally totally true that the people like yourself from Montana have not been sympathetic generally to the freemen, and everybody outside Montana is. Now, how do you figure that?
 
-[01:28:54] Caller 21 (Tom Call):  
+[01:28:54] Caller 21 (Tom):  
 Well, you know that I-
 
 [01:28:57] Art Bell:  
-No, no, I want to correct that. Not everybody outside Montana is, and and people have since changed their minds. But when this thing first began, man, I was getting calls from L.A., San Francisco, you name the big city, and they they were saying right on, right on, these guys are right on. And so I decided, well, let's hear from the people who live there. So for two or three days, I opened the line to Montana, and to the person, except for one guy who really wasn't in Montana, it turned out. The people in Montana said, " We hate this. You know, these people actually have been terrorizing us, and and I'm talking about the people close in now in Jordan, and we're sick of it."
+No, no, I want to correct that. Not everybody outside Montana is, and people have since changed their minds. But when this thing first began, man, I was getting calls from L.A., San Francisco, you name the big city, and they were saying right on, right on, these guys are right on. And so I decided, well, let's hear from the people who live there. So for two or three days, I opened the line to Montana, and to the person, except for one guy who really wasn't in Montana, it turned out. The people in Montana said, " We hate this. You know, these people actually have been terrorizing us, and I'm talking about the people close in now in Jordan, and we're sick of it."
 
-[01:29:36] Caller 21 (Tom Call):  
-Yeah. Well, as far as the people in Jordan go, I really can't say anything about that, but I do know about the militia members that were, you know, that was highly publicized in the Bitterroot here. I know a few of them, and and I've had the pleasure to, you know, spend even a little bit of time with them. Really nice people.
+[01:29:36] Caller 21 (Tom):  
+Yeah. Well, as far as the people in Jordan go, I really can't say anything about that, but I do know about the militia members that were, you know, that was highly publicized in the Bitterroot here. I know a few of them, and I've had the pleasure to, you know, spend even a little bit of time with them. Really nice people.
 
 [01:29:59] Art Bell:  
 Isn't that interesting?
 
-[01:30:00] Caller 21 (Tom Call):  
+[01:30:00] Caller 21 (Tom):  
 However, you know, there's some other circumstances too. I mean, like the Freeman. I've heard what isn't publicized. I don't think too much is the fact that they are, you know, they're covering. I think their butts on like some debts and stuff. They wrote bad checks and stuff like that. Man, you know, when everybody has responsibility, if they take out a loan to pay the loan, you sign an agreement. It's a done deal. You know, you're supposed to make payments. It's a good faith thing.
 
 [01:30:26] Art Bell:  
 Yeah, that's how it works. All right.
 
-[01:30:28] Caller 21 (Tom Call):  
+[01:30:28] Caller 21 (Tom):  
 And as far as their political views goes, I do agree with some of them. But you know, like I said, I'm just calling to kind of let you know that there is a you know, there's a lot of people who think differently here about it.
 
 [01:30:42] Art Bell:  
@@ -1413,7 +1483,13 @@ Oh, Hi, Art. It's been difficult getting you. I should be getting you on WOAI. I
 He'll be unhappy to hear that.
 
 [01:33:01] Caller 22:  
-I'm sure he will be. Although, if he truly thinks he is, then a message to Leonard would be: I'm sure you'll see a few in hell. And that's all I can say about Leonard. But I wanted to address the issue of the police in California. All right. Pulled over the.
+I'm sure he will be. Although, if he truly thinks he is, then a message to Leonard would be: I'm sure you'll see a few in hell. And that's all I can say about Leonard. But I wanted to address the issue of the police in California.
+
+[01:33:21] Art Bell:  
+All right.
+
+[01:33:21] Caller 22:  
+Pulled over the.
 
 [01:33:22] Art Bell:  
 Yes.
@@ -1425,10 +1501,10 @@ Immigrants.
 Yes.
 
 [01:33:24] Caller 22:  
-I I've been thinking about this for several days. I have a son-in-law that's a police officer, and I have a dear friend that's a police officer. They both thought it was excessive, but they both seem to empathize with the fact that in both cases, the policemen get an adrenaline rush, and I came up with an idea that maybe, and I asked each one of them at separate times, if you were involved in something like that, and you did get the adrenaline rush, if you knew you had the okay to once the people were cuffed, to beat hell out of the car or the vehicle they were in to release that adrenaline, you know? Think of it,
+I've been thinking about this for several days. I have a son-in-law that's a police officer, and I have a dear friend that's a police officer. They both thought it was excessive, but they both seem to empathize with the fact that in both cases, the policemen get an adrenaline rush, and I came up with an idea that maybe, and I asked each one of them at separate times, if you were involved in something like that, and you did get the adrenaline rush, if you knew you had the okay to once the people were cuffed, to beat hell out of the car or the vehicle they were in to release that adrenaline, you know? Think of it,
 
 [01:34:06] Art Bell:  
-All right? All right, all right. I appreciate the call. Thank you. In other words, to dissipate one's adrenaline by taking it out on the vehicle, you are authorized to beat the hell out of that vehicle, smash it into little pieces, while the owners lay cuffed on their bellies on the side of the road, and they watch the piece by piece destruction by baton of their vehicles, and the exhaustion of the adrenaline rush the officers otherwise would would use to beat up the individuals. Hey, Art, I have two items. I'm dismayed by the lack of coverage of the tensions in the Korean Peninsula. Both the local and national news that I've seen barely mentions it. Well, you're quite correct, and what's going on over there is horrendously dangerous. Now, I have not heard any news in the last, I believe, twelve hours, but the Koreans, North Koreans, are sending hundreds of armed troops into the DMZ. It's kind of a show of-I don't know what it's a show of. It's either the precursor to the resumption of hostilities on the Korean Peninsula, or it's just some sort of political ploy. One of the two, and it's going to be hard to tell until somebody either takes a shot or not. But the South Koreans are sitting on pins and needles, on very high alert, as is the U.S. About two million people are starving to death in North Korea, and it's a crazed regime anyway, dictatorship, and you should imagine that they might do something stupid. Even the Chinese are telling them to cool it, and they're not. So we'll have to see where that one goes. First time caller line, you're on the air. Hello.
+All right? All right, all right. I appreciate the call. Thank you. In other words, to dissipate one's adrenaline by taking it out on the vehicle, you are authorized to beat the hell out of that vehicle, smash it into little pieces, while the owners lay cuffed on their bellies on the side of the road, and they watch the piece by piece destruction by baton of their vehicles, and the exhaustion of the adrenaline rush the officers otherwise would use to beat up the individuals. Hey, Art, I have two items. I'm dismayed by the lack of coverage of the tensions in the Korean Peninsula. Both the local and national news that I've seen barely mentions it. Well, you're quite correct, and what's going on over there is horrendously dangerous. Now, I have not heard any news in the last, I believe, twelve hours, but the Koreans, North Koreans, are sending hundreds of armed troops into the DMZ. It's kind of a show of-I don't know what it's a show of. It's either the precursor to the resumption of hostilities on the Korean Peninsula, or it's just some sort of political ploy. One of the two, and it's going to be hard to tell until somebody either takes a shot or not. But the South Koreans are sitting on pins and needles, on very high alert, as is the U.S. About two million people are starving to death in North Korea, and it's a crazed regime anyway, dictatorship, and you should imagine that they might do something stupid. Even the Chinese are telling them to cool it, and they're not. So we'll have to see where that one goes. First time caller line, you're on the air. Hello.
 
 [01:36:24] Caller 23 (Dave):  
 Hello, Art.
@@ -1455,7 +1531,7 @@ If Rodney King was entitled to five million, and these illegal Mexicans are suin
 Now see, in her case, she's actually not a U.S. citizen, nor did the beating occur on U.S. territory, so it may be a little different. Those GIs, as you know, were subject to Japanese justice, and it was meted out.
 
 [01:37:08] Caller 23 (Dave):  
-Yeah, it's just kind of a rhetorical question in terms of just the morality of it and the the magnitude of it. But regarding the cat, I wanted to say that Leonard makes a mistake that a Christian can make. He, you remember, he made he before he said his comment. He said that his father was had common sense.
+Yeah, it's just kind of a rhetorical question in terms of just the morality of it and the magnitude of it. But regarding the cat, I wanted to say that Leonard makes a mistake that a Christian can make. He, you remember, he made he before he said his comment. He said that his father was had common sense.
 
 [01:37:33] Art Bell:  
 Yes.
@@ -1512,16 +1588,13 @@ Yes.
 Yeah. You know, and I think everybody's got the whole thing wrong. I think really, it wouldn't be up to us to judge. I think what we should do is get a hold of this guy and treat him in the same manner.
 
 [01:39:10] Art Bell:  
-Well, my my guess actually is that when we are judged one day, you know, I believe in a God and Leonard does too, but they're different gods apparently because I think when we're judged, we will be judged by how we treat all life.
+Well, my guess actually is that when we are judged one day, you know, I believe in a God and Leonard does too, but they're different gods apparently because I think when we're judged, we will be judged by how we treat all life.
 
 [01:39:27] Caller 24:  
-Well, I was thinking of something a little more quicker than that. Actually,
+Well, I was thinking of something a little more quicker than that, actually.
 
 [01:39:30] Art Bell:  
-I
-
-[01:39:31] Art Bell:  
-Understand you wanted real world. [passage omitted]
+I understand. You wanted real world. [passage omitted]
 
 [01:39:37] Caller 24:  
 No, I was thinking, [passage omitted]
@@ -1548,7 +1621,7 @@ Yeah. Well, I suppose.
 Thank you very much for the call. That would just be. That's what one of those sort of what would you do if your wife was raped or killed questions. It's not the same because it's an animal. Obviously, it's an animal.So it is probably wrong to feel as I feel, but I do. So, without apology, I feel that way about animals. And I, I kind of wonder at the-is it the Christian belief? And I think it is, really, that an animal is simply unimportant, and that's what Leonard really was saying, not making any excuses for him because he said it. But is that part of the Christian ethic that an animal's life is simply irrelevant? So forget it. Guy doesn't need to be punished or anything else. Just take the cat and bury it. Forget about the whole thing. Somebody wants to use an animal in that way. I believe the logic goes, God put them on the earth for our enjoyment, and if that enjoyment is stringing a cat up and setting our pit bull on it to tear its guts out, watch that, and that's our enjoyment, then that's why God put these animals here. That must be the religious take on it. At least that's the way I received it. We'll be right back.
 
 [01:42:17] Art Bell:  
-Good morning, everybody. Whatever's on your minds, fair game. Hi, Art. I'm really excited about RealAudio. While my local station droned on tonight with a local baseball game, I jumped on the internet, tuned in WPSL, then WOAI, and reception is great with RealAudio. Looking forward to the day somebody puts a show on demand through RealAudio. I think your sponsors would be elated about being on the air 24 hours a day. I know I would be. I guess what he means is somebody would replay it during different portions of the day. I'm not exactly sure, but I am very excited about RealAudio. It's just part of the technology that we're jumping into: Vidian, two-way video, audio, bulletin boards, the internet, the web page, RealAudio going around the world, international toll-free lines. We're in the middle of it all, and coming next in logical sequence is shortwave. We're really jumping into the middle of this one, folks, and I'm really looking forward to it. We're going to try to hook up with a European, Eastern European shortwave broadcaster in the million watt range, and get it from here to there by mid-Atlantic satellite. Then go up and cover Europe and Asia and South America, just like a big blanket. Anyway, in the meantime, if you're hearing us through whatever means on the internet, or by long-distance coverage, WOAI, for example, goes blazing. We now know into Belize. We've got a fellow who sits down there in a hammock, listening to a Sony Walkman, WOAI. So try and imagine that for a signal from San Antonio. Anyway, if you're out there internationally, no matter where you are, it is now toll-free to call us because we have an international toll-free line. So it doesn't matter where you are. The way you do it is get hold of the AT&T operator or get the AT&T USA Direct Access number for your country. Dial that and then eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. And from any place in the world, you'll be able to call us toll free. Art, why am I sour on religion? Leonard's everywhere are the reason. Those psychos claim to worship a god who counts all the hairs on our heads and all the sparrows in the trees. Then say of a cruelly killed cat, no big deal. If that's Christianity, get it the hell away from me, Bill in Seattle. Well, I wouldn't go that far, Bill, and I wouldn't also classify all Christians as in Leonard's corner with regard to the way they feel about animals. Not at all. So I don't want to paint with a broad brush, but with regard to Leonard, who is very strictly religious, obviously that is the way he feels. A dear Art Kogo reporting at one o'clock, a 3.2 earthquake in the Dakotas, south of Mount Rushmore. A lot of Dakota earthquakes lately, have you noticed? East of the Rockies, you're on the air. Hello.
+Good morning, everybody. Whatever's on your minds, fair game. Hi, Art. I'm really excited about RealAudio. While my local station droned on tonight with a local baseball game, I jumped on the internet, tuned in WPSL, then WOAI, and reception is great with RealAudio. Looking forward to the day somebody puts a show on demand through RealAudio. I think your sponsors would be elated about being on the air 24 hours a day. I know I would be. I guess what he means is somebody would replay it during different portions of the day. I'm not exactly sure, but I am very excited about RealAudio. It's just part of the technology that we're jumping into: Vidian, two-way video, audio, bulletin boards, the internet, the web page, RealAudio going around the world, international toll-free lines. We're in the middle of it all, and coming next in logical sequence is shortwave. We're really jumping into the middle of this one, folks, and I'm really looking forward to it. We're going to try to hook up with a European, Eastern European shortwave broadcaster in the million watt range, and get it from here to there by mid-Atlantic satellite. Then go up and cover Europe and Asia and South America, just like a big blanket. Anyway, in the meantime, if you're hearing us through whatever means on the internet, or by long-distance coverage, WOAI, for example, goes blazing. We now know into Belize. We've got a fellow who sits down there in a hammock, listening to a Sony Walkman, WOAI. So try and imagine that for a signal from San Antonio. Anyway, if you're out there internationally, no matter where you are, it is now toll-free to call us because we have an international toll-free line. So it doesn't matter where you are. The way you do it is get hold of the AT&T operator or get the AT&T USA Direct Access number for your country. Dial that and then eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. And from any place in the world, you'll be able to call us toll free. Art, why am I sour on religion? Leonard's everywhere are the reason. Those psychos claim to worship a god who counts all the hairs on our heads and all the sparrows in the trees. Then say of a cruelly killed cat, no big deal. If that's Christianity, get it the hell away from me, Bill in Seattle. Well, I wouldn't go that far, Bill, and I wouldn't also classify all Christians as in Leonard's corner with regard to the way they feel about animals. Not at all. So I don't want to paint with a broad brush, but with regard to Leonard, who is very strictly religious, obviously that is the way he feels. A dear Art KOGO reporting at one o'clock, a 3.2 earthquake in the Dakotas, south of Mount Rushmore. A lot of Dakota earthquakes lately, have you noticed? East of the Rockies, you're on the air. Hello.
 
 [01:45:45] Caller 25:  
 Art.
@@ -1560,13 +1633,7 @@ Yes. Turn your radio off, Sir.
 Okay, hold on.
 
 [01:45:50] Art Bell:  
-That's first thing you got to do is get your radio turned off, or it will totally and utterly confuse you.
-
-[01:45:56] Unknown Speaker 6:  
-So have it closed.
-
-[01:45:56] Art Bell:  
-Yeah,
+That's first thing you got to do is get your radio turned off, or it will totally and utterly confuse you. So have it closed. Yeah,
 
 [01:45:57] Caller 25:  
 Art.
@@ -1623,7 +1690,7 @@ Yeah. Well, we'd both end up in jail.
 Yeah.
 
 [01:47:09] Art Bell:  
-All right. Have a good morning. Thank you. Here's a what if for you. Somebody faxing me a what if. What if we gave the freemen their own little country right here in the middle of the USA and then refused them any food, money, or help of any kind? We block off the borders of their little country, don't let anyone in or out, and let them fend for themselves. What do you think would happen to them? Well, they'd eventually starve to death, and then we'd be forced to give them billions in foreign aid. That's that's my first take. West of the Rockies, you're on the air. Hi.
+All right. Have a good morning. Thank you. Here's a what if for you. Somebody faxing me a what if. What if we gave the freemen their own little country right here in the middle of the USA and then refused them any food, money, or help of any kind? We block off the borders of their little country, don't let anyone in or out, and let them fend for themselves. What do you think would happen to them? Well, they'd eventually starve to death, and then we'd be forced to give them billions in foreign aid. That's my first take. West of the Rockies, you're on the air. Hi.
 
 [01:47:46] Caller 26 (Lee):  
 Yeah, is this Art?
@@ -1659,43 +1726,43 @@ I know
 That, and then with the other, you know, what do you call it? Oh, the you know the minimum wage go up. That you know I'm getting caught in this middle, you know, and you know like I worked out here about 10 years ago. I'm working for the same wage I was 10 years ago, but doing twice the equipment, twice the work, you know, stuff like that. And listening to these two senators is what I'm. I'm kind of a question I I would really like to ask is, you know, I I understand a person trying to better themselves anywhere they are at, but you know, I've seen us over the last how many years now pump money into Mexico. Their economy has not gotten any better.
 
 [01:50:02] Art Bell:  
-Well, that that is true. Thank you. Of just about anybody or anything you give money to, when you give it, it rarely accomplishes its goal. When it is earned, it does with regard to the aliens that were beaten. No amount of complaining justifies the manner of the beating. It was excessive. It was clearly excessive. Now, having said that, if we would properly police our borders, then this wouldn't happen. So, when you take the kind of approach you're taking, it does run the risk of being dubbed racism or racist. Instead, try taking the tack that I take, and that is that every country is sovereign, every nation, and we are a sovereign nation. We have not only a right, but a duty to protect our borders. And I'm not talking about locking everybody out. I'm talking about having whatever it takes-a wall, physical or electronic, or both-so that we know exactly who comes and goes from America. Now, I realize that crops need to be picked, some jobs need to be done that Americans don't do. A lot of industries are dependent on these workers. There's nothing wrong with having them here, and there is every possibility that we could allow, as on an as-needed basis, people in to do work.We can certainly allow people to come and visit, and have a manner of tracking them so we know where they are. I assure you, when you travel as an American with an American passport, they know where you are and what your business is when you come into their country, and we've got every right to do that here. And if we were doing it, then we wouldn't be concerned about chasing a truckload of illegal aliens down at 80 to 100 miles an hour, because they wouldn't have made it that far. Am I clear? I don't begrudge these people wanting to make a better living, and if I was in Mexico, I'm sure I'd be considering exactly the same thing. particularly since we make it so damn easy. First time caller line, you're on the air. Hello.
+Well, that is true. Thank you. Of just about anybody or anything you give money to, when you give it, it rarely accomplishes its goal. When it is earned, it does with regard to the aliens that were beaten. No amount of complaining justifies the manner of the beating. It was excessive. It was clearly excessive. Now, having said that, if we would properly police our borders, then this wouldn't happen. So, when you take the kind of approach you're taking, it does run the risk of being dubbed racism or racist. Instead, try taking the tack that I take, and that is that every country is sovereign, every nation, and we are a sovereign nation. We have not only a right, but a duty to protect our borders. And I'm not talking about locking everybody out. I'm talking about having whatever it takes-a wall, physical or electronic, or both-so that we know exactly who comes and goes from America. Now, I realize that crops need to be picked, some jobs need to be done that Americans don't do. A lot of industries are dependent on these workers. There's nothing wrong with having them here, and there is every possibility that we could allow, as on an as-needed basis, people in to do work.We can certainly allow people to come and visit, and have a manner of tracking them so we know where they are. I assure you, when you travel as an American with an American passport, they know where you are and what your business is when you come into their country, and we've got every right to do that here. And if we were doing it, then we wouldn't be concerned about chasing a truckload of illegal aliens down at 80 to 100 miles an hour, because they wouldn't have made it that far. Am I clear? I don't begrudge these people wanting to make a better living, and if I was in Mexico, I'm sure I'd be considering exactly the same thing. particularly since we make it so damn easy. First time caller line, you're on the air. Hello.
 
-[01:52:36] Caller 27 (Clam Man):  
+[01:52:36] Caller 27:  
 Oh, hello, Art.
 
 [01:52:37] Art Bell:  
 Hi.
 
-[01:52:38] Caller 27 (Clam Man):  
+[01:52:38] Caller 27:  
 This is a clam man from Delaware.
 
 [01:52:39] Art Bell:  
 Yes, sir.
 
-[01:52:41] Caller 27 (Clam Man):  
+[01:52:41] Caller 27:  
 Listen, Art, I've been listening to this about the illegal aliens.
 
 [01:52:45] Art Bell:  
 Yes.
 
-[01:52:45] Caller 27 (Clam Man):  
-And I I want to say that there's at least one view, and and it's mine, is that that Americans are are born everywhere in the world. People who yearn for and really strive for liberty and justice for all, and and seek out our country. Many of them, even born in Mexico or born in in Bosnia or born anywhere else in the world,
+[01:52:45] Caller 27:  
+And I want to say that there's at least one view, and it's mine, is that Americans are born everywhere in the world. People who yearn for and really strive for liberty and justice for all, and seek out our country. Many of them, even born in Mexico or born in Bosnia or born anywhere else in the world,
 
 [01:53:10] Art Bell:  
 Yes,
 
-[01:53:11] Caller 27 (Clam Man):  
+[01:53:11] Caller 27:  
 Are more American in my view than many of the people who would close our borders are. I understand that we have to control our borders, but I think that we have to recognize that the American dream has more to do with liberty and justice for all than it does to do with jobs or lower wages or raising wages or your view of the future or anything else. The idea of America, for me, is an idea that's impossible anywhere else in the world. But that is the idea of liberty and justice.
 
 [01:53:41] Art Bell:  
-Well, I really think Ronald Reagan had it right, and they've been showing that recently. A clip of Ronald Reagan about America. He said, " You can go live in France, but you can't be French. You can go live in Japan, but you can't be Japanese. Only in America can you come from another place and come here and be be an American."
+Well, I really think Ronald Reagan had it right, and they've been showing that recently. A clip of Ronald Reagan about America. He said, " You can go live in France, but you can't be French. You can go live in Japan, but you can't be Japanese. Only in America can you come from another place and come here and be an American."
 
-[01:53:59] Caller 27 (Clam Man):  
-Absolutely. We've had a Secretary of State who was born in in Europe. We've had we we can have almost anything except a president, I think, who is not born in this country.
+[01:53:59] Caller 27:  
+Absolutely. We've had a Secretary of State who was born in Europe. We've had we can have almost anything except a president, I think, who is not born in this country.
 
 [01:54:10] Art Bell:  
-All right, sir. I appreciate your call. Thank you. I too believe that, and I too believe that immigration at at some certain level is good for us, not bad, but good. And I wouldn't stop it. I would simply control it. Now, if you look at the difference between those numbers that we legally allow to immigrate to the U.S. from Mexico, or take any country but Mexico, and then you look at the numbers that are illegally here, there is such a difference, such a tremendous difference that something has got to be done, and it is our federal government's charge to do it. And if you want to concentrate your efforts on something, your energies on something, petition your local representative to get something done about it. It's as simple as that. I don't want to close the door. I just want to control the door.On the first-time caller line, you're on the air.
+All right, sir. I appreciate your call. Thank you. I too believe that, and I too believe that immigration at some certain level is good for us, not bad, but good. And I wouldn't stop it. I would simply control it. Now, if you look at the difference between those numbers that we legally allow to immigrate to the U.S. from Mexico, or take any country but Mexico, and then you look at the numbers that are illegally here, there is such a difference, such a tremendous difference that something has got to be done, and it is our federal government's charge to do it. And if you want to concentrate your efforts on something, your energies on something, petition your local representative to get something done about it. It's as simple as that. I don't want to close the door. I just want to control the door.On the first-time caller line, you're on the air.
 
 [01:55:35] Caller 28:  
 No kidding.
@@ -1713,7 +1780,7 @@ An old soul, yeah.
 And we both love your program.
 
 [01:55:57] Art Bell:  
-That's very nice. I've got one cat who is so human in in the way this cat acts, and so loving. It's my shadow. That we believe if there is reincarnation, that this one comes back next time as a human. In other words, this one's so close that the next jump is to humanity.
+That's very nice. I've got one cat who is so human in the way this cat acts, and so loving. It's my shadow. That we believe if there is reincarnation, that this one comes back next time as a human. In other words, this one's so close that the next jump is to humanity.
 
 [01:56:16] Caller 28:  
 Well, yes, and I, I offer this observance only partially.
@@ -1749,7 +1816,7 @@ Unyielding belief in the Bible. Yes. Yes, I am.
 So were the inquisitors.
 
 [01:56:50] Art Bell:  
-I, I know. I appreciate your call, ma'am. I look. I've listened to Leonard over the years, and I know that he is sincere and driven, and has a very narrow interpretation of that which he reads. So he is sincere. It's just that there's a whole lot of people who would disagree with him, and I am one of them. That an animal is just an animal. It's no big deal, you know. No big deal. This guy hung it from a tree and had the pit bull attack it. Just an animal. Bury it. Forget it. Don't decry that kind of behavior. It's no big deal. It's only an animal. It is an interesting insight, I believe, into Leonard and into religious extremism,Because that's what I think it is-religious extremism-and I guess that's why I'm not so structured in my beliefs. I have them, but I fully believe that the God I know would definitely have some harsh words for you when you get up there. If you did that sort of thing when you were here, I mean, you would be judged. It seems to me on that sort of behavior. So it's not a non-issue, and that's that's kind of what Leonard was saying-that you know, it's just an animal. It's a total non-issue. None of that sort of behavior is relevant to man's relationship with God. East of the Rockies, you're on the air. Hello.
+I, I know. I appreciate your call, ma'am. I look. I've listened to Leonard over the years, and I know that he is sincere and driven, and has a very narrow interpretation of that which he reads. So he is sincere. It's just that there's a whole lot of people who would disagree with him, and I am one of them. That an animal is just an animal. It's no big deal, you know. No big deal. This guy hung it from a tree and had the pit bull attack it. Just an animal. Bury it. Forget it. Don't decry that kind of behavior. It's no big deal. It's only an animal. It is an interesting insight, I believe, into Leonard and into religious extremism,Because that's what I think it is-religious extremism-and I guess that's why I'm not so structured in my beliefs. I have them, but I fully believe that the God I know would definitely have some harsh words for you when you get up there. If you did that sort of thing when you were here, I mean, you would be judged. It seems to me on that sort of behavior. So it's not a non-issue, and that's kind of what Leonard was saying-that you know, it's just an animal. It's a total non-issue. None of that sort of behavior is relevant to man's relationship with God. East of the Rockies, you're on the air. Hello.
 
 [01:58:28] Caller 29 (Ryan):  
 Hey, Art.
@@ -1779,7 +1846,7 @@ No, you don't have to apologize for it.
 I just don't want everybody to think that's what everybody thinks about you down here.
 
 [01:58:48] Art Bell:  
-Oh well, that's that's quite all right. Look, people have very mixed views of me and what I do, and that's fine. If I wasn't getting strong reactions, then I wouldn't be doing much at all. So I'm here not to have a happy little rose garden club, but we're here to talk about things that are very controversial, and because we do that, people have strong reactions to what we do, then that's good.
+Oh well, that's quite all right. Look, people have very mixed views of me and what I do, and that's fine. If I wasn't getting strong reactions, then I wouldn't be doing much at all. So I'm here not to have a happy little rose garden club, but we're here to talk about things that are very controversial, and because we do that, people have strong reactions to what we do, then that's good.
 
 [01:59:18] Caller 29 (Ryan):  
 Okay. Art. One thing I was going to say was, what if the world as we know it was just a speck?
@@ -1821,16 +1888,10 @@ That's good. No, you still got to turn it down.
 I'm trying. There we go.
 
 [02:00:36] Art Bell:  
-That's good. No, you still got to turn it. I still
+That's good. No, you still got to turn it down.
 
-[02:00:39] Caller 30:  
-Got
-
-[02:00:39] Art Bell:  
-It
-
-[02:00:39] Caller 30:  
-Up here. There. There we go. We got it. Good. first time caller, obviously.
+[02:00:38] Caller 30:  
+I still got it up here. There. There we go. We got it. Good. First time caller, obviously.
 
 [02:00:45] Art Bell:  
 Obviously, where are you?
@@ -1869,7 +1930,7 @@ Well, thank you.
 Been listening for a couple years, driving up and down I five at night, and just wanted to say good job, thanks.
 
 [02:01:12] Art Bell:  
-Well, that's very kind of you. Thank you, and I appreciate your call. And sometimes calls like that are just nice to get. We do a lot of different things on this program, and I'm firmly convinced that is why it succeeds the way it does.It's not agenda driven. It's not driven by anything in particular. If current events or what's hot, we do that. If not, there's a million other things to do. There is more to life. I am convinced than politics. A person can only take so much politics. And for some reason, talk radio at some point has decided, for some unknown reason, and I think it may have to do with Rush Limbaugh, that to be successful, it must be political. It just isn't so. It is not even an accurate reflection of life. I mean, look at those people around you, in your office, in your home, your acquaintances, people you know, how much time do you personally, or with your friends, spend in a discussion of Clinton versus Dole, or the Republicans versus the Democrats? In real life, tell me, how much of your time do you spend doing that? I think the answer is not not full time. That you have a life that goes beyond that, right? Way beyond that, and that if anything, that's a minimum amount of your time. So
+Well, that's very kind of you. Thank you, and I appreciate your call. And sometimes calls like that are just nice to get. We do a lot of different things on this program, and I'm firmly convinced that is why it succeeds the way it does.It's not agenda driven. It's not driven by anything in particular. If current events or what's hot, we do that. If not, there's a million other things to do. There is more to life. I am convinced than politics. A person can only take so much politics. And for some reason, talk radio at some point has decided, for some unknown reason, and I think it may have to do with Rush Limbaugh, that to be successful, it must be political. It just isn't so. It is not even an accurate reflection of life. I mean, look at those people around you, in your office, in your home, your acquaintances, people you know, how much time do you personally, or with your friends, spend in a discussion of Clinton versus Dole, or the Republicans versus the Democrats? In real life, tell me, how much of your time do you spend doing that? I think the answer is not full time. That you have a life that goes beyond that, right? Way beyond that, and that if anything, that's a minimum amount of your time. So
 
 [02:03:30] Art Bell:  
 Once again, here we go into the world of the unknown. Feel free if you like to bring up anything. Start us off on a path or a direction that you would like to see us go on. This is Open Line, unscreened Talk Radio. It's all up to you. East of the Rockies, you're on the air. Hi,
@@ -1881,7 +1942,7 @@ I'm on the air.
 You're on the air.
 
 [02:04:12] Caller 31:  
-Well, the reason I was calling, I wanted to make a comment about the Christian view of how to care for animals. The there's scripture to believe that the the righteous man cares for his animals. That's in Proverbs.
+Well, the reason I was calling, I wanted to make a comment about the Christian view of how to care for animals. The there's scripture to believe that the righteous man cares for his animals. That's in Proverbs.
 
 [02:04:27] Art Bell:  
 Yes, we've been told that already.
@@ -1890,7 +1951,7 @@ Yes, we've been told that already.
 Okay, and that a sparrow does not fall apart from the father being there, and also Jesus talked about the who among you would not leave the ninety nine and go after the last of his sheep that's lost. So there's many scripture references that people care for their animals, and we have the same nature as the father once we're born again.
 
 [02:04:53] Art Bell:  
-I will understand that, thank you. I will understand that, but it would seem true that some people have a different interpretation, and that's religion. That's everything else. Everybody puts their own little stamp on it. It seems it's like interpretation of the Constitution. You can read it in many ways. and it's obvious that Leonard reads it in his very own way. But again, it reminds me of those religious fanatics that have tried to beat religion into their offspring. It seems to me that you can be too fanatical about anything, even religion. You would say, " Well, extremism in the cause of God." There's nothing wrong with that. I was a little bent on Barry Goldwater's statement, but but there can be, there absolutely can be extremism anywhere. Can be a negative. Can be taken too far. Things can be taken too far, right? First time caller line, you're on the air. Hello.
+I will understand that, thank you. I will understand that, but it would seem true that some people have a different interpretation, and that's religion. That's everything else. Everybody puts their own little stamp on it. It seems it's like interpretation of the Constitution. You can read it in many ways. and it's obvious that Leonard reads it in his very own way. But again, it reminds me of those religious fanatics that have tried to beat religion into their offspring. It seems to me that you can be too fanatical about anything, even religion. You would say, " Well, extremism in the cause of God." There's nothing wrong with that. I was a little bent on Barry Goldwater's statement, but there can be, there absolutely can be extremism anywhere. Can be a negative. Can be taken too far. Things can be taken too far, right? First time caller line, you're on the air. Hello.
 
 [02:06:04] Caller 32 (George):  
 Hi.
@@ -1944,13 +2005,7 @@ Yes.
 Are you? Do you know how they do their clothes? Do they take? Do they have a big place to put underwear and things like that, or?
 
 [02:07:09] Art Bell:  
-Oh, I imagine. Or. I imagine her stockings are probably hanging from some of the more important equipment up there, and.
-
-[02:07:16] Caller 32 (George):  
-I see.
-
-[02:07:17] Art Bell:  
-Slamming the Russian astronauts and the cosmonauts, excuse me, in the face.
+Oh, I imagine. Or. I imagine her stockings are probably hanging from some of the more important equipment up there, and I see slamming the Russian astronauts and the cosmonauts, excuse me, in the face.
 
 [02:07:20] Caller 32 (George):  
 You know, one hundred and forty days-that's a long time to try and.
@@ -1968,7 +2023,7 @@ Yes.
 Well,
 
 [02:07:30] Art Bell:  
-I mean, haven't you ever walked into the bathroom and ducked under the the hanging hose?
+I mean, haven't you ever walked into the bathroom and ducked under the hanging hose?
 
 [02:07:35] Caller 32 (George):  
 Oh Yeah.
@@ -2016,10 +2071,10 @@ He feels apparently that the agent is within, or the disease is within. That it 
 Yeah, he does. And he, well, personally, I think he's not okay. But given his IQ and given the predilection of certain people who have been French people in mathematics before, they in many cases they've been right.
 
 [02:10:07] Art Bell:  
-I realize that. Thank you. And we talked about this yesterday. That is there not a possibility that if you could visit a hundred or two hundred years into the future, that you would find history books praising the Unabomber, not not for what he did, not for the manner of the message delivery, but for the accurate portrayal of exactly what was going on, that technology eventually will be the downfall of mankind, that there will be some sort of revolution akin to the one that Mao had, with a purging of intellectuals and those who forward the concept of a technology that it will that will crash and burn, and those who had anything to do with the technological age will be as the Chinese did in their revolution, purged, and there will be some sort of phoenix that will rise from the ashes of the technological civilization. Some sort of phoenix that will be a very different future for what is left of mankind after the catastrophic event. And I kind of took it from there and said, " What would you expect to rise from the ashes of that civilization?" Anybody else want to try that wild card line? You're on the air.
+I realize that. Thank you. And we talked about this yesterday. That is there not a possibility that if you could visit a hundred or two hundred years into the future, that you would find history books praising the Unabomber, not for what he did, not for the manner of the message delivery, but for the accurate portrayal of exactly what was going on, that technology eventually will be the downfall of mankind, that there will be some sort of revolution akin to the one that Mao had, with a purging of intellectuals and those who forward the concept of a technology that it will that will crash and burn, and those who had anything to do with the technological age will be as the Chinese did in their revolution, purged, and there will be some sort of phoenix that will rise from the ashes of the technological civilization. Some sort of phoenix that will be a very different future for what is left of mankind after the catastrophic event. And I kind of took it from there and said, " What would you expect to rise from the ashes of that civilization?" Anybody else want to try that wild card line? You're on the air.
 
 [02:11:45] Caller 34 (Gerhart):  
-Good morning, Art. Gerhart in Oakland, California. I I'm one of these people who I think I've told you this before. I would, and I have, and I continue to. I put out food for homeless cats and dogs, but homeless people I would just step right over. In in every case, animals are humane, but people not quite so. So for that reason, I would say that I would put, especially cats and dogs, on the same level as people. And when it comes to liberals, I would even put them above liberals. Okay, but I think Leonard's problem is he's he's hung around too many cows for too long. You know, animals do have souls. There is no doubt about that whatsoever.
+Good morning, Art. Gerhart in Oakland, California. I I'm one of these people who I think I've told you this before. I would, and I have, and I continue to. I put out food for homeless cats and dogs, but homeless people I would just step right over. In every case, animals are humane, but people not quite so. So for that reason, I would say that I would put, especially cats and dogs, on the same level as people. And when it comes to liberals, I would even put them above liberals. Okay, but I think Leonard's problem is he's hung around too many cows for too long. You know, animals do have souls. There is no doubt about that whatsoever.
 
 [02:12:42] Art Bell:  
 Well, there is doubt.
@@ -2034,10 +2089,10 @@ There is. And I regard, I regard you, based on what you just said, as extreme on
 Now I
 
 [02:12:55] Art Bell:  
-Have. Why would you regard animals above people? Why would you step over a human homeless person without a thought, not considering the individual plight, and and and feed stray animals and dogs? I mean, cats and dogs. That just, you know, it's as extreme in one direction as he is in the other.
+Have. Why would you regard animals above people? Why would you step over a human homeless person without a thought, not considering the individual plight, and feed stray animals and dogs? I mean, cats and dogs. That just, you know, it's as extreme in one direction as he is in the other.
 
 [02:13:11] Caller 34 (Gerhart):  
-Well, because the people will will stab you in the back as soon as you go across the corner.
+Well, because the people will stab you in the back as soon as you go across the corner.
 
 [02:13:16] Art Bell:  
 Not every.
@@ -2100,7 +2155,7 @@ Yes.
 He said his his point was that people don't people in the Western culture are you know they they gross out on stuff like that, but that we don't think the same way about you know us slaughtering cows and pigs and stuff like that.
 
 [02:15:06] Art Bell:  
-All right, but look, here's the difference, folks. Even though I abhor the idea of eating dogs and cats because I we in the West have them as pets, even though we don't like the idea that people are eating these animals that we regard as pets, they're not torturing them. And the discussion we're having is with regard to torture, torture, and that would apply to a cow. I wouldn't torture a cow. I wouldn't condone the torture of a cow. Why would you want to torture a cow, even if you're going to use it for food? You you kill it in the most humane way possible, and I would regard the torture of a cow the same way I would regard the torture of a cat. I wouldn't regard it well at all, and the person who would do it I think would be in a moral mortal danger. Their soul would be in danger, for I feel it is a sin. Doesn't matter what kind of animal it is or person. You don't torture a life when you torture life. You show a reckless disregard for it, and I doubt that our Maker is going to be real happy about that. So as you ascend, if you do, you know try quoting the passages that you think support the torture of animals, and I doubt you're going to get very far. Level one, maybe. Wildcard line, you're on the air. Hello.
+All right, but look, here's the difference, folks. Even though I abhor the idea of eating dogs and cats because I we in the West have them as pets, even though we don't like the idea that people are eating these animals that we regard as pets, they're not torturing them. And the discussion we're having is with regard to torture, torture, and that would apply to a cow. I wouldn't torture a cow. I wouldn't condone the torture of a cow. Why would you want to torture a cow, even if you're going to use it for food? You kill it in the most humane way possible, and I would regard the torture of a cow the same way I would regard the torture of a cat. I wouldn't regard it well at all, and the person who would do it I think would be in a moral mortal danger. Their soul would be in danger, for I feel it is a sin. Doesn't matter what kind of animal it is or person. You don't torture a life when you torture life. You show a reckless disregard for it, and I doubt that our Maker is going to be real happy about that. So as you ascend, if you do, you know try quoting the passages that you think support the torture of animals, and I doubt you're going to get very far. Level one, maybe. Wildcard line, you're on the air. Hello.
 
 [02:16:36] Caller 37:  
 All right, let me get this radio here.
@@ -2121,13 +2176,13 @@ The Unabomber.
 Yes, sir.
 
 [02:16:48] Caller 37:  
-I think this guy is missing a big point here, and and and and this is why I don't think we'll ever see the Unabomber being appreciated down the road. Is the fact that technology is as much a part of our nature as human beings,
+I think this guy is missing a big point here, and this is why I don't think we'll ever see the Unabomber being appreciated down the road. Is the fact that technology is as much a part of our nature as human beings,
 
 [02:17:09] Art Bell:  
 Yes,
 
 [02:17:09] Caller 37:  
-As it is for lions to chase down impalas on the savanna.We can't help it. It's what we do. It's part of what we are. Whether or not this technology eventually will overcome us and destroy us, now that's another matter. You know that's possible. That could happen. But it's not something that's unnatural for us. It's natural for us to to build houses, ships, planes, computers, artificial hearts, whatever.
+As it is for lions to chase down impalas on the savanna.We can't help it. It's what we do. It's part of what we are. Whether or not this technology eventually will overcome us and destroy us, now that's another matter. You know that's possible. That could happen. But it's not something that's unnatural for us. It's natural for us to build houses, ships, planes, computers, artificial hearts, whatever.
 
 [02:17:41] Art Bell:  
 Right.
@@ -2145,7 +2200,7 @@ Now, now that's a good possibility. That's a good possibility. We are progressin
 I'm not sure the social structure or change is keeping up with the change in technology.
 
 [02:18:04] Caller 37:  
-Well, no, no, I agree with you there. The more I look around, the more I look around at at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we socially spring forth from. Yeah, socially.
+Well, no, no, I agree with you there. The more I look around, the more I look around at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we socially spring forth from. Yeah, socially.
 
 [02:18:21] Art Bell:  
 All right, sir. Thank you very much for the call, and have a good morning. Again, let me go to my international line. You're on the air. Good morning.
@@ -2181,7 +2236,7 @@ Just a test. Well, a test.
 Yes.
 
 [02:18:59] Art Bell:  
-That that would unnerv me too if I were in Taipei.
+That would unnerve me too if I were in Taipei.
 
 [02:19:03] Caller 38:  
 Yeah, but I think everything's pretty settled down, and the financial markets are all settled down, and things look pretty good here, really.
@@ -2193,7 +2248,7 @@ That's exactly what I've heard, and I'm glad to hear it.
 Yeah. Well, I I always listened to you back home in Sacramento, so I figured I'd give you a call over here.
 
 [02:19:20] Art Bell:  
-Well, I'm glad you did, and and feel free to call any time and give us a report if anything happens. We're going to depend on you to get on the phone right away.
+Well, I'm glad you did, and feel free to call any time and give us a report if anything happens. We're going to depend on you to get on the phone right away.
 
 [02:19:27] Caller 38:  
 I'll be your correspondent.
@@ -2228,20 +2283,23 @@ Oh no, I I've been mentioning Montserrat now for days.
 [02:20:23] Caller 39 (Jim):  
 Oh, have you?
 
+[02:20:24] Art Bell:  
+Okay. Mm-hmm.
+
 [02:20:25] Caller 39 (Jim):  
-Okay. Mm-hmm. Because why we get you till three.
+Because why we get you till three.
 
 [02:20:28] Art Bell:  
 Oh, I see.
 
 [02:20:29] Caller 39 (Jim):  
-On WJBL, and then I have to listen to you if I can on my car radio while I'm doing my paper route, either on seven ninety, eight ten, or five fifty.
+On WJBO, and then I have to listen to you if I can on my car radio while I'm doing my paper route, either on seven ninety, eight ten, or five fifty.
 
 [02:20:40] Art Bell:  
 I see.
 
 [02:20:41] Caller 39 (Jim):  
-And they fade real bad. But I wanted to mention a couple of things about the the the cat and also pit bulls in general.
+And they fade real bad. But I wanted to mention a couple of things about the cat and also pit bulls in general.
 
 [02:20:50] Art Bell:  
 Sure.
@@ -2253,7 +2311,7 @@ And also had another. You remember those country western songs you had last week
 I do indeed.
 
 [02:21:08] Caller 39 (Jim):  
-There was an article when I was a teenager in it called " The Cruellest Game Since Rome," and it was about pit bull fighting or dog fighting, which isn't limited to pit bulls. Actually, Shar-Peis are a fighting breed, and there's a lot of outlawed other breeds. But the whole article went on to describe this fight and describe this guy how he'd taken his dog to the fight, [passage omitted] Boy, but this guy, you know, his dog won the fight and died later from internal injuries. And then the the parting statement of the whole article was, the guy goes, " Yeah, it's pretty tough when you lose a dog. When you have a sport like this, you just really gotta love dogs." And it was just, you know, I don't know if that was artistic license on the part of the writer, but you know, I I know how some of these people seem to be. I've known a person that fought dogs here in Louisiana. It's common in some areas. We're still having problems with cockfighting here.
+There was an article when I was a teenager in it called " The Cruellest Game Since Rome," and it was about pit bull fighting or dog fighting, which isn't limited to pit bulls. Actually, Shar-Peis are a fighting breed, and there's a lot of outlawed other breeds. But the whole article went on to describe this fight and describe this guy how he'd taken his dog to the fight, [passage omitted] Boy, but this guy, you know, his dog won the fight and died later from internal injuries. And then the parting statement of the whole article was, the guy goes, " Yeah, it's pretty tough when you lose a dog. When you have a sport like this, you just really gotta love dogs." And it was just, you know, I don't know if that was artistic license on the part of the writer, but you know, I know how some of these people seem to be. I've known a person that fought dogs here in Louisiana. It's common in some areas. We're still having problems with cockfighting here.
 
 [02:22:17] Art Bell:  
 Well, when I was overseas, they used to have what were called habu mongoose fights, and that's snake and yeah,
@@ -2271,7 +2329,7 @@ I just anytime you pit an ass like you know this thing going on with Marty Stouf
 Right, right. I just I couldn't be a part of any of it really. Right, but I guess I'm just soft.
 
 [02:23:02] Caller 39 (Jim):  
-And and also I I think you sound identical on the phone too. The guy from New Orleans called Friday talking about it, and then I and I have to say I almost said it a couple of times, but. I don't see any difference.
+And also I think you sound identical on the phone too. The guy from New Orleans called Friday talking about it, and then I and I have to say I almost said it a couple of times, but. I don't see any difference.
 
 [02:23:17] Art Bell:  
 All right, sir. Thank you very much. We're going to have a great controversy about everything. How I sound on the phone compared to how I sound on the radio. Some think it's totally different. Some say it's exactly the same. It's not really worth arguing about. We'll be back.
@@ -2286,16 +2344,16 @@ Yeah, hello, Art Bell.
 Yes.
 
 [02:24:19] Caller 40:  
-How you doing? I I got a couple commentaries to make on your program here. I listen to you talk about a lot of diverse subjects. When you always have time for UFOs and time for immortals and stuff along that nature of supernatural and demonic, but when anyone ever starts talking about Christianity or being born again or some true spirituality, you seem to cut them off.
+How you doing? I got a couple commentaries to make on your program here. I listen to you talk about a lot of diverse subjects. When you always have time for UFOs and time for immortals and stuff along that nature of supernatural and demonic, but when anyone ever starts talking about Christianity or being born again or some true spirituality, you seem to cut them off.
 
 [02:24:45] Art Bell:  
 That's ridiculous. We've spent hours on that this morning.
 
 [02:24:47] Caller 40:  
-Well, I've
+Well, I've heard-
 
 [02:24:49] Art Bell:  
-Picked a kind of an unusual, strange day to make that complaint.
+You picked kind of an unusual, strange day to make that complaint.
 
 [02:24:52] Caller 40:  
 You are a very worldly man, and you purport many ideologies of the underworld, including the UFOs, the fact of immortals. If they are immortals, they're vampires because they're sucking the life force out of people. Demons are masquerading in many forms, and you are their talking boy.
@@ -2313,13 +2371,16 @@ Well, then, then don't chase. Then, then, sir, you should not chase them.
 I do not.
 
 [02:25:37] Art Bell:  
-Well, then, don't worry about it. I am in league with Jesus in the Bible, and I know the interpretation of the Bible says man should.
+Well, then, don't worry about it.
+
+[02:25:38] Caller 40:  
+I am in league with Jesus in the Bible, and I know the interpretation of the Bible says man should.
 
 [02:25:43] Art Bell:  
-Well, then you are. Then, sir, you are comfortable within your own faith. That's fine. What's
+Well, then you are. Then, sir, you are comfortable within your own faith. That's fine.
 
 [02:25:47] Caller 40:  
-That?
+What's that?
 
 [02:25:48] Art Bell:  
 I say, then you are.
@@ -2355,34 +2416,28 @@ I did. How can you justify bringing up subjects that don't exist. None of this s
 Anything they want on this program. Anything.
 
 [02:26:22] Caller 40:  
-You give full credence to the fact that there might be people from outer space. There
+You give full credence to the fact that there might be people from outer space.
 
 [02:26:26] Art Bell:  
-Might.
+There might.
 
 [02:26:27] Caller 40:  
 Where in the Bible did God ever talk about creating another world? He said created one world.
 
 [02:26:31] Art Bell:  
-Only us, huh? We're the only ones in this vast universe. Wait a minute! In this vast universe,
+Only us, huh? We're the only ones in this vast universe. Wait a minute! In this vast universe, there,
 
 [02:26:38] Caller 40:  
-There, yes, I truly believe that
+Yes, I truly believe that
 
 [02:26:40] Art Bell:  
 If there
 
 [02:26:41] Caller 40:  
-Is anything
-
-[02:26:41] Art Bell:  
-Else out
-
-[02:26:42] Caller 40:  
-There, it's demons.
+Is anything else out there, it's demons.
 
 [02:26:43] Art Bell:  
-All right. Well, I look, sir. I wouldn't tamper with your faith. If you want to believe that any other life anywhere is demonic, be my guest. Be my guest. And if you want to believe I'm the devil incarnate, be my guest. Frankly, I don't give a damn. All right, I I would not challenge nor belittle your faith, and I don't do that with anybody. And I don't like it when it's done with regard to mine. And you don't know what I believe. You only think you do. My mind is open. If that makes me the devil's talking boy, then so be it. You know, if you don't like it, turn it off. Your radio has an off off button. Go turn it off. Why are you listening? Why are you torturing yourself this way? That's what I would say. So if that's the way you feel, well, you know, that's the way you feel. That's life. Turn it off. Or are you compelled to listen?
+All right. Well, I look, sir. I wouldn't tamper with your faith. If you want to believe that any other life anywhere is demonic, be my guest. Be my guest. And if you want to believe I'm the devil incarnate, be my guest. Frankly, I don't give a damn. All right, I would not challenge nor belittle your faith, and I don't do that with anybody. And I don't like it when it's done with regard to mine. And you don't know what I believe. You only think you do. My mind is open. If that makes me the devil's talking boy, then so be it. You know, if you don't like it, turn it off. Your radio has an off button. Go turn it off. Why are you listening? Why are you torturing yourself this way? That's what I would say. So if that's the way you feel, well, you know, that's the way you feel. That's life. Turn it off. Or are you compelled to listen?
 
 [02:27:40] Art Bell:  
 First time caller line, you're on the air. Hi.
@@ -2400,7 +2455,7 @@ Someone told me that. I didn't know it until just recently. I've only been liste
 Oh, yes.
 
 [02:28:03] Caller 41 (Lori):  
-And I have an interesting question. I I don't know if you've ever talked about it before, but I've spent most of my life having precognitive dreams.
+And I have an interesting question. I don't know if you've ever talked about it before, but I've spent most of my life having precognitive dreams.
 
 [02:28:15] Art Bell:  
 Mm-hmm.
@@ -2415,13 +2470,13 @@ Do you dream about taxes at all? Because that that would be about the not
 So far, but I did. I dreamed lottery numbers one time, and I didn't buy the ticket.
 
 [02:28:57] Art Bell:  
-That's that's like telling the story about the big one that got away. But okay.
+That's like telling the story about the big one that got away. But okay.
 
 [02:29:01] Caller 41 (Lori):  
-I I wanted to ask you if you know that someone is going to die. Do Do you think there's a clear cut answer on whether you should try to prevent it?
+I wanted to ask you if you know that someone is going to die. Do you think there's a clear cut answer on whether you should try to prevent it?
 
 [02:29:15] Art Bell:  
-No, there's no clear-cut answer because I'm not I'm not I'm not clear-cut about destiny. Are you? In other words, in other words, even if you are blessed or cursed with knowledge of these sorts of things, no matter how you would look at that,
+No, there's no clear-cut answer because I'm not clear-cut about destiny. Are you? In other words, in other words, even if you are blessed or cursed with knowledge of these sorts of things, no matter how you would look at that,
 
 [02:29:33] Caller 41 (Lori):  
 Right? Which there are two ways to look at.
@@ -2436,7 +2491,7 @@ I have actually. I've prevented a number of things from happening.
 How do you know that?
 
 [02:29:55] Caller 41 (Lori):  
-My my friends and family have well for for one. one example, there was one of those I don't I don't know what they're called one of those things that are attached to a fluorescent light in my parents' basement, and I I dreamed of a fire in my parents' house, and I was extremely alert to it, and it started smoking a day or two after the dream.
+My friends and family have well for one example, there was one of those I don't know what they're called one of those things that are attached to a fluorescent light in my parents' basement, and I dreamed of a fire in my parents' house, and I was extremely alert to it, and it started smoking a day or two after the dream.
 
 [02:30:30] Art Bell:  
 Yes.
@@ -2454,21 +2509,21 @@ Oh, it's kind of hard to follow up a couple of calls ago.
 Yeah, that was someone.
 
 [02:31:24] Caller 42:  
-It was. It was horrible. He's a. He's a perfect example of the, of the, the people who want to censor everything that want to take take people like you off the air.
+It was. It was horrible. He's a. He's a perfect example of the, of the, the people who want to censor everything that want to take people like you off the air.
 
 [02:31:37] Art Bell:  
 Well, look, I don't mind.
 
-I mean, I really don't mind. This is an open program, and we need to hear all views, including those like his. I don't object to it. Oh,
+I mean, I really don't mind. This is an open program, and we need to hear all views, including those like his. I don't object to it.
 
 [02:31:45] Caller 42:  
-I agree with you, Art. And there's a lot of people out there that would, you know, just because they don't agree with the show or the topics on the on a show, they just they want to take it all off the air because they don't agree with it. I know. I think that that's bogus because you know there are people out there like me who enjoy tremendously both of your shows all week long, and you know every night I wake up about four o'clock as my girlfriend goes to work, and I listen to you for about two hours, and then I work. I listen. I work on Saturday, on Sunday evenings, I listen to your Dreamland show, and I I enjoy it tremendously. And for he said something about men of faith don't believe in things like that. I tell you, I'll tell you a little story. When I was give me just a second. When I was growing up, I was when I was about eight years old. We were living in a an older house in a small town in Kansas. And oh, I'm calling from Oklahoma City.
+Oh, I agree with you, Art. And there's a lot of people out there that would, you know, just because they don't agree with the show or the topics on the on a show, they just they want to take it all off the air because they don't agree with it. I know. I think that that's bogus because you know there are people out there like me who enjoy tremendously both of your shows all week long, and you know every night I wake up about four o'clock as my girlfriend goes to work, and I listen to you for about two hours, and then I work. I listen. I work on Saturday, on Sunday evenings, I listen to your Dreamland show, and I enjoy it tremendously. And for he said something about men of faith don't believe in things like that. I tell you, I'll tell you a little story. When I was give me just a second. When I was growing up, I was when I was about eight years old. We were living in a an older house in a small town in Kansas. And oh, I'm calling from Oklahoma City.
 
 [02:32:43] Art Bell:  
 Oh yes, sir.
 
 [02:32:45] Caller 42:  
-This this small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a a minister come to the house, and he no longer was in the house. Maybe ten minutes, and he said that there was a oh he got scared himself just being in the house.
+This this small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a minister come to the house, and he no longer was in the house. Maybe ten minutes, and he said that there was a oh he got scared himself just being in the house.
 
 [02:33:12] Art Bell:  
 Sure.
@@ -2483,7 +2538,7 @@ Sure.
 And he said the house itself changed his opinion of he had never sensed or felt anything like that, and I never have.
 
 [02:33:25] Art Bell:  
-I I can't say that I've ever felt. Well, that's that's not right. I have once, but I've never really felt the presence of something. I just destroyed my own argument. I did once, and this would really drive people totally bats batsoid, but I I I felt that I've felt the presence of a cat I once had.
+I can't say that I've ever felt. Well, that's not right. I have once, but I've never really felt the presence of something. I just destroyed my own argument. I did once, and this would really drive people totally bats batsoid, but I felt that I've felt the presence of a cat I once had.
 
 [02:33:49] Caller 42:  
 Oh, really?
@@ -2498,13 +2553,13 @@ Oh, I'm so sorry.
 And I didn't know that it was shot. I saw the wound, but I never related it to a bullet wound. And it in fact healed, but the poor cat died of lead poisoning. And I never knew it until afterward. It was it was horrible. It died in my lap, and I I once that it was a cat named Jesu, and it was the saddest thing that ever happened to me. But I once and in fact a few times I felt the presence of that cat. Now see that'll really drive people crazy. the soul of an animal returned. Oh
 
 [02:34:32] Caller 42:  
-Yeah, there was you know you would you would take showers. I know my mom. I was I wasn't really old enough to to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
+Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
 
 [02:34:53] Art Bell:  
 I
 
 [02:34:53] Caller 42:  
-And you know if windows would fog up, you know your your your mirrors in the in the bathroom would fog up.
+And you know if windows would fog up, you know your mirrors in the bathroom would fog up.
 
 [02:34:58] Art Bell:  
 Sure.
@@ -2522,7 +2577,7 @@ Or
 I wouldn't like that at all. Well,
 
 [02:35:24] Caller 42:  
-It was it was really strange. The whole house. I remember, you know, a lot of things about that house that just to this day, it's. I wanted to show on sightings. It just I had to turn it off because of that that house.
+It was really strange. The whole house. I remember, you know, a lot of things about that house that just to this day, it's. I wanted to show on sightings. It just I had to turn it off because of that house.
 
 [02:35:36] Art Bell:  
 All right, sir. Well, listen, I've got to run. I appreciate your call and your story. I wouldn't like that at all. Showers are very important private places where you do a lot of very where I do a lot of very important thinking. I've done some of my better thinking in a shower, and I would want to be there by myself. And if I found that somebody else was sloshing about in my shower, I'd be very upset.
@@ -2576,12 +2631,12 @@ I think so.
 And you know, I hope in one sense that this guy didn't do this for these animal rights activists to get these pit bulls banned in certain areas. You know, my grandmother passed away here about a year ago, and I was back in Cincinnati. And there's a county over there, I think it's Washington, that you're not even allowed to have a pit bull in your in that county.
 
 [02:38:29] Art Bell:  
-There are a number of cities and areas like that now, sir. No, look, I I don't want to enter the whole pit bull controversy again because I think we pretty well settled it. While the pit bull may be capable of a greater physical response, and there therefore is favored by people who would train dogs to be mean, to eat cats or people or whatever, I don't think the pit bull is necessarily any meaner than any other animal. It's how you raise it. It's just the capability of the pit bull that makes people raise it to to to attack, be an attack dog. And it's that capability, and perhaps some breeding toward that end, but mostly the capability of the breed that makes people want to train it in a certain way. West of the Rockies, you're on the air. Hello.
+There are a number of cities and areas like that now, sir. No, look, I don't want to enter the whole pit bull controversy again because I think we pretty well settled it. While the pit bull may be capable of a greater physical response, and there therefore is favored by people who would train dogs to be mean, to eat cats or people or whatever, I don't think the pit bull is necessarily any meaner than any other animal. It's how you raise it. It's just the capability of the pit bull that makes people raise it to attack, be an attack dog. And it's that capability, and perhaps some breeding toward that end, but mostly the capability of the breed that makes people want to train it in a certain way. West of the Rockies, you're on the air. Hello.
 
 [02:39:27] Caller 45:  
 Yeah.
 
-Well, I just want to say, you know, I'm kind of old-fashioned. These people that torture animals, I think they ought to be horsewhipped. Some of them. But I was wondering, Art, if what if kind of for me, if if you died and there was like a, you could do your show in the on a universal level. Who would be some of your guests on Dreamland? Do you think your first guest, like for example, like Ben Franklin or Hitler or Jesus or something like that? Who do you think some of your guests would?
+Well, I just want to say, you know, I'm kind of old-fashioned. These people that torture animals, I think they ought to be horsewhipped. Some of them. But I was wondering, Art, if what if kind of for me, if you died and there was like a, you could do your show in the on a universal level. Who would be some of your guests on Dreamland? Do you think your first guest, like for example, like Ben Franklin or Hitler or Jesus or something like that? Who do you think some of your guests would?
 
 [02:39:52] Art Bell:  
 You mean if I could have any of those?
@@ -2608,7 +2663,7 @@ Next week, hear what really happened from Amelia Earhart. That'd
 Be cool. I'll tune in when I'm there.
 
 [02:40:17] Art Bell:  
-Maybe I'll make a list, a wish list of guests. You know, and and we'll see what happens.
+Maybe I'll make a list, a wish list of guests. You know, and we'll see what happens.
 
 [02:40:23] Caller 45:  
 All right. All right. Take it easy.
@@ -2653,7 +2708,10 @@ All right.
 I just want to comment on that Unabomber. I think that he's given everyone a bad reputation over here in Montana.
 
 [02:41:16] Art Bell:  
-Montana's had a rough go of it lately. There is no question about it. Yeah, I don't know. You just you know that and the Freemen, you know everyone that comes up here. You know they just you know they only talk about. You know they don't really talk about really everything else that's good about it.
+Montana's had a rough go of it lately. There is no question about it.
+
+[02:41:20] Caller 46:  
+Yeah, I don't know. You just you know that and the Freemen, you know everyone that comes up here. You know they just you know they only talk about. You know they don't really talk about really everything else that's good about it.
 
 [02:41:35] Art Bell:  
 Well, somebody sent me a fax not long ago and said, well, at least it's a change up from A River Runs Through It that was bringing all these Californians out here. Now maybe they'll stay home.
@@ -2683,22 +2741,22 @@ Oh yeah, that messed up my whole train of thought. This Mike in Cheyenne.
 Yes, Mike. 180
 
 [02:42:09] Caller 47 (Mike):  
-K Ray Country.
+KRAE Country.
 
 [02:42:10] Art Bell:  
 You bet.
 
 [02:42:12] Caller 47 (Mike):  
-Just wanted to send a message out if those guys up there, Justice Compound, are listening up there, knock it off. You're giving those those of us who like our guns a bad name.
+Just wanted to send a message out if those guys up there in Justus Compound are listening up there, knock it off. You're giving those of us who like our guns a bad name.
 
 [02:42:24] Art Bell:  
-Well, they haven't used any yet. They've just carried them, and they they can do that. But yeah,
+Well, they haven't used any yet. They've just carried them, and they can do that. But yeah,
 
 [02:42:29] Caller 47 (Mike):  
-Fuels fuels the fire for the Democrats.
+Fuels the fire for the Democrats.
 
 [02:42:32] Art Bell:  
-I I just feel sorry for the people in Montana who haven't had this much negative publicity since you know Montana became a state.
+I just feel sorry for the people in Montana who haven't had this much negative publicity since you know Montana became a state.
 
 [02:42:40] Caller 47 (Mike):  
 Yeah, we're directly south of there, and it's beautiful state, and I hope it doesn't get vilified by all this.

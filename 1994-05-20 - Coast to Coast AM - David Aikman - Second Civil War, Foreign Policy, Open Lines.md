@@ -324,10 +324,10 @@ All right. The IAEA inspectors are now there, but the fuel rods have been pulled
 Well, the inspections the North Koreans are permitting would give the International Atomic Energy Agency a chance to look at the sort of nuclear history of the last few months, which is one of the things that has most concerned the UN. Because if you can follow the nuclear history, you can find out whether plutonium has been removed or not, and if plutonium has not been removed, at least that means that the North Koreans have not been doing anything that they shouldn't have been doing in the last, let's say, eight weeks, and that's an important change.
 
 [00:27:13] Art Bell:  
-It is, but the consensus seems to be that they may well already have one or two nuclear devices, perhaps crude, and our president had said the North Koreans must not be allowed to have one. Right. So again, he kind of did the two shovel there. Right.
+It is, but the consensus seems to be that they may well already have one or two nuclear devices, perhaps crude, and our president had said the North Koreans must not be allowed to have one. Right. So again, he kind of did the two shovel there.
 
 [00:27:32] David Aikman:  
-That's true, and of course, he has made about as unequivocal statements as you can make without looking. Let's hope he doesn't, but without looking, very very Uncertainty backs down.
+Right. That's true, and of course, he has made about as unequivocal statements as you can make without looking. Let's hope he doesn't, but without looking, very very uncertain if he backs down.
 
 [00:27:47] Art Bell:  
 All right, to another call on our toll free line. You're on the air with David Aikman. Good evening.
@@ -407,7 +407,7 @@ Hi. This is Larry in Vista, California.
 Hi, Larry.
 
 [00:33:37] Caller 4 (Larry):  
-I had a question regarding seemingly the lack of military decisiveness by the and how that could how important is that in increasing the instability in the world.
+I had a question regarding seemingly the lack of military decisiveness by the U.S. and how that could how important is that in increasing the instability in the world.
 
 [00:33:54] David Aikman:  
 Well, I think you're right. I think the lack of decisiveness, not only military but general foreign policy decisiveness, is a very worrying feature of the present administration. And fact, what's interesting, Art, is that in Washington now, it's not just the conservative columnists and observers who are saying this is dangerous because it encourages more Saddam Husseins, but it's even liberal commentators who are saying it. So the perception has gone beyond the usual sort of predictable sectors of criticism of this kind of government.
@@ -464,7 +464,7 @@ Yeah, where they're destroying the forest with illegal aliens. The Weber, the fe
 What is your question, sir?
 
 [00:38:46] Caller 5:  
-Well, the question here is in foreign policy, where these real severe things are taking place, the American people do want do not want the military youth now. At the same time that this happens, they are closing up military bases now. This is with Time Magazine, and if they would print in Time Magazine, right, the amount of people, foreign people, foreign people that we have now, presently, undocumented foreign people in the United States. That's part of policy. I would buy the magazine. Secondly,
+Well, the question here is in foreign policy, where these real severe things are taking place, the American people do want do not want the military used. Now, at the same time that this happens, they are closing up military bases now. This is with Time Magazine, and if they would print in Time Magazine, right, the amount of people, foreign people, foreign people that we have now, presently, undocumented foreign people in the United States. That's part of policy. I would buy the magazine. Secondly,
 
 [00:39:37] David Aikman:  
 Well, actually,
@@ -484,7 +484,7 @@ I think that was true last year, Art. I don't think it's true anymore. The simpl
 But in fairness to the mainstream press, I don't think they've held back at all from, you know, a very thorough criticism of the Clintons. And if you want any real, certain evidence of this, you just have to listen to Hillary Clinton decrying this kind of press attacks on her.
 
 [00:41:21] Art Bell:  
-Well, in fact, they have been pretty vicious, David, of late. Very vicious, actually. I have heard charges that Bill Clinton is a drug smuggler, that Bill Clinton is a is a murderer. There are people like Larry G. What's his name? Larry something or another, going around on the right and making some quite very incredible charges against Bill Clinton. And I worry about this because they are by and large unsubstantiated, and it seems to me the charges are beginning to get to be so wild that they there's a danger they will obscure something that's really wrong.
+Well, in fact, they have been pretty vicious, David, of late. Very vicious, actually. I have heard charges that Bill Clinton is a drug smuggler, that Bill Clinton is a murderer. There are people like Larry, gee, what's his name? Larry something or another, going around on the right and making some quite very incredible charges against Bill Clinton. And I worry about this because they are by and large unsubstantiated, and it seems to me the charges are beginning to get to be so wild that they there's a danger they will obscure something that's really wrong.
 
 [00:42:02] David Aikman:  
 Yes, I think you're right, and I think there's another danger too, that if you go to extremism in attacking a political adversary within the kind of system we have, which basically assumes fairness in the end. Okay, a rough fight, but in the end, we agree on who won and who's in and who's out.
@@ -584,7 +584,7 @@ Huh.
 And very often you cannot get hold of those through the regular video channels. You have to go directly to the network. I think it was ABC.
 
 [00:49:26] Caller 6:  
-I tried ABC. Nobody knows unless I won something off a 20/20. They don't know about it.
+I tried ABC. Nobody knows unless I want something off of 20/20. They don't know about it.
 
 [00:49:30] David Aikman:  
 Oh, really?
@@ -654,7 +654,7 @@ Well, I think he'd probably establish a commission to talk about it. Maybe he'd 
 That's great. He'd go on MTV. He probably would. You're right. On our wild card line, you're on the air with David Aikman. Good evening.
 
 [00:55:18] Caller 7 (Brian):  
-Good evening. This is Brian from KOPE Country here in Bedford, Oregon.
+Good evening. This is Brian from KOPE Country here in Medford, Oregon.
 
 [00:55:22] Art Bell:  
 Yes.
@@ -687,10 +687,7 @@ It's a TV miniseries, which. Well,
 I know that. Yes, I'm aware of that. So I had to offer a reward here locally to get a copy of it. That someone had an extra copy. That's the only way I could get it.
 
 [00:56:01] David Aikman:  
-Well, maybe you should set up in business. That's
-
-[00:56:03] Caller 7 (Brian):  
-Very welcome.
+Well, maybe you should set up in business. I think you'd be very wealthy.
 
 [00:56:04] Art Bell:  
 Any questions, Brian?
@@ -807,7 +804,7 @@ Well, your I guess again we can tell them a little bit. The people in the West i
 That's correct. Yes.
 
 [01:00:25] Art Bell:  
-That be exactly the way it would be, David. I guarantee it. So you hit that one on the head on the wild card line. You're on the air with David Aikman. Hello.
+That'd be exactly the way it would be, David. I guarantee it. So you hit that one on the head on the wild card line. You're on the air with David Aikman. Hello.
 
 [01:00:33] Caller 10:  
 Good morning, Albuquerque.
@@ -1085,7 +1082,7 @@ Merced, California.
 Merced. All right.
 
 [01:21:01] Caller 15:  
-KYS Country.
+KYOS Country.
 
 [01:21:02] Art Bell:  
 Yes.
@@ -1106,7 +1103,13 @@ Even that's going to smell pretty bad.
 Well, it will. But the curious thing is, nobody wants Rostenkowski, however heinous his alleged activities may have been. Nobody wants him out of commission because he's absolutely central to getting a whole bunch of business done in the Congress this year,
 
 [01:22:04] Art Bell:  
-Like the health care program. Exactly. All right, David Aikman, hold on. We'll be right back to you. This is the CBC Radio Network. If you're just tuning in, this is David Aikman. He's my guest, senior foreign correspondent for Time Magazine, author of a fascinating book that I'm telling you is a great read. We're going to tell you how to get hold of it again. It's called When the Almond Tree Blossoms. It's about America's next civil War. Now, listen, we're close to the top of the hour. If you can give me one more hour, I'll take it.
+Like the health care program.
+
+[01:22:05] David Aikman:  
+Exactly.
+
+[01:22:06] Art Bell:  
+All right, David Aikman, hold on. We'll be right back to you. This is the CBC Radio Network. If you're just tuning in, this is David Aikman. He's my guest, senior foreign correspondent for Time Magazine, author of a fascinating book that I'm telling you is a great read. We're going to tell you how to get hold of it again. It's called When the Almond Tree Blossoms. It's about America's next civil War. Now, listen, we're close to the top of the hour. If you can give me one more hour, I'll take it.
 
 [01:22:35] David Aikman:  
 Okay, I'd be happy to.
@@ -1127,7 +1130,7 @@ Thank you for taking my call. I'll hang up.
 Let's move on. Where are you, by the way?
 
 [01:23:13] Caller 16:  
-Oh, I'm calling to you from Columbia, Missouri, I listened to you on KFRIU in Columbia.
+Oh, I'm calling to you from Columbia, Missouri, I listened to you on KFRU in Columbia.
 
 [01:23:17] Art Bell:  
 All right, great, thank you.
@@ -1136,7 +1139,7 @@ All right, great, thank you.
 Okay.
 
 [01:23:19] Art Bell:  
-All right, David. Yoff, he's not re-elected. What about Gore and what about the Republican side? Who's up? Who's down?
+All right, David. Yeah, if he's not re-elected. What about Gore and what about the Republican side? Who's up? Who's down?
 
 [01:23:28] David Aikman:  
 Well, Gore's chances, I think, diminish significantly for the foreseeable future if Bill Clinton is defeated in the next election. And by the way, Clinton himself has made some almost dark allusions to the possibility that he may not complete his term, whether heaven forbid something really unpleasant should happen, or whether he should face some kind of legal difficulties mid-term.
@@ -1339,7 +1342,7 @@ Good morning, Art, Mr. Aikman.
 Where are you, sir?
 
 [01:35:28] Caller 19 (Joe):  
-Oh, I'm sorry. This is Joe Albuquerque.
+Oh, I'm sorry. This is Joe in Albuquerque.
 
 [01:35:30] Art Bell:  
 Okay.
@@ -1351,7 +1354,7 @@ I want to ask Mr. Aikman, what kind of threat do you consider Rafsanjani of Iran
 All right.
 
 [01:35:47] David Aikman:  
-Okay. First of all, Rafsanjani is Iran. I don't think Iran at this juncture is a serious military threat to its neighbors, but I think it could become so. For one thing, the Iranians are very eager to acquire nuclear weapons, and my novel actually projects an American military expedition to try and deal with a situation in which Iran had just acquired nuclear weapons and was sort of threatening to use them. So, the acquisition of military of nuclear weapons by Iran would be a very destabilizing element.
+Okay. First of all, Rafsanjani's Iran. I don't think Iran at this juncture is a serious military threat to its neighbors, but I think it could become so. For one thing, the Iranians are very eager to acquire nuclear weapons, and my novel actually projects an American military expedition to try and deal with a situation in which Iran had just acquired nuclear weapons and was sort of threatening to use them. So, the acquisition of military of nuclear weapons by Iran would be a very destabilizing element.
 
 As for what was the second question, the oh, the Babylon.
 
@@ -1425,9 +1428,9 @@ Is he familiar with the book "Tragedy and Hope" written by Carroll Quigley, and 
 All right, thank you. "Tragedy and Hope."
 
 [01:38:28] David Aikman:  
-That's a very interesting question because I was aware of the name Carroll Quigley as one of the people cited extensively by Pat Robertson in his book "The New World Order." Quigley, for most listeners who are sure not familiar with his background, was a professor at Georgetown University, where Clinton studied before going to Yale Law School. And Quigley's view was that, in fact, there had been a deliberate effort by establishment politicians and commercial leaders to set up a sort of supranational entity that could kind of coordinate, you know, global activity.
+That's a very interesting question because I was aware of the name Carroll Quigley as one of the people cited extensively by Pat Robertson in his book "The New World Order." Quigley, for most listeners who I'm sure are not familiar with his background, was a professor at Georgetown University, where Clinton studied before going to Yale Law School. And Quigley's view was that, in fact, there had been a deliberate effort by establishment politicians and commercial leaders to set up a sort of supranational entity that could kind of coordinate, you know, global activity.
 
-Now, Quigley, interestingly, was cited by Bill Clinton in at least one of his speeches as one of the major teaching influences on his life. And yet, of course, Clinton's particular brand of liberal democracy, some people might say, is moving the United States much more in the direction of the kind of globalist society that Quigley himself wrote about, and in fact, he cried.
+Now, Quigley, interestingly, was cited by Bill Clinton in at least one of his speeches as one of the major teaching influences on his life. And yet, of course, Clinton's particular brand of liberal democracy, some people might say, is moving the United States much more in the direction of the kind of globalist society that Quigley himself wrote about, and in fact, decried.
 
 [01:39:49] Art Bell:  
 A little while ago, you said something very intriguing about Bill Clinton and as sort of a darker, meditative side of Bill Clinton, as though he may not believe that he's going to finish his term. Do you think he will finish his term?
@@ -1528,7 +1531,7 @@ Yes, Mr. Aikman, do you read the Jerusalem Post?
 I do.
 
 [01:45:40] Caller 23:  
-As you know, there's a column called " I Am the Media," which frequently reflects on what it perceives to be a palpable left-wing bias in American news magazines in the Middle East, including Time. What say you?
+As you know, there's a column called "Eye on the Media," which frequently reflects on what it perceives to be a palpable left-wing bias in American news magazines in the Middle East, including Time. What say you?
 
 [01:45:51] Art Bell:  
 All right.
@@ -1628,7 +1631,7 @@ Well, what he said was that he did. He knew of you, but he didn't know you wante
 Ha ha ha ha ha.
 
 [01:51:23] Caller 25:  
-He said his schedule had told him.
+He said his scheduler hasn't told him.
 
 [01:51:25] Art Bell:  
 Yeah, right. Yeah, right.
@@ -1640,7 +1643,7 @@ And he was going to.
 Yeah, right. Well, I've talked to his. I've talked to his attorney. I've talked to his producer people several times. That's silly.
 
 [01:51:36] Caller 25:  
-Yeah, he said he was going to tell his schedule to get a hold of you.
+Yeah, he said he was going to tell his scheduler to get a hold of you.
 
 [01:51:39] Art Bell:  
 Yeah, right. I'll really look forward to that.
@@ -1688,7 +1691,7 @@ Okay, and are you familiar with any of the writings of Dennis Prager?
 Yes, I am. I think he's a wonderful speaker and writer.
 
 [01:54:00] Caller 26:  
-Yeah, C.R. says that this country's main problems are spiritual and moral.
+Yeah, he says that this country's main problems are spiritual and moral.
 
 [01:54:04] David Aikman:  
 Right.
@@ -1737,13 +1740,13 @@ A heavy price, yes. On the toll free line, you're on the air with David Aikman. 
 Good evening. I read the book, and it's a marvelous book.
 
 [01:56:40] David Aikman:  
-Oh, thank.
+Oh, thank you.
 
 [01:56:41] Caller 27:  
 And thank you so much for writing it.
 
 [01:56:43] David Aikman:  
-Thank.
+Thank you.
 
 [01:56:43] Caller 27:  
 The question I wanted to ask is: Are you aware of the new treaty that just passed with the United Nations, which is the Right to the Child?
@@ -1767,7 +1770,7 @@ Well, I'm not familiar with the particular treaty you refer to, but of course Hi
 I'm curious, David. Now, almost well into our third hour here, I can judge that you are politically quite conservative, and I'm curious how you fare with your colleagues, who I'm sure, for the most part, are not.
 
 [01:59:17] David Aikman:  
-Well, that's a good question. I think I sometimes wonder myself how I fare. But I think one of the things that has maybe possible for me to function, so to speak, has been that I have generally focused on foreign affairs and foreign policy. And when you get into those areas, the issues of political liberalism or conservatism are much less apparent. In fact, there's probably more consensus. It's when you get into domestic issues that your political views become much trickier to handle. And of course, that could be quite difficult.
+Well, that's a good question. I think I sometimes wonder myself how I fare. But I think one of the things that has made it possible for me to function, so to speak, has been that I have generally focused on foreign affairs and foreign policy. And when you get into those areas, the issues of political liberalism or conservatism are much less apparent. In fact, there's probably more consensus. It's when you get into domestic issues that your political views become much trickier to handle. And of course, that could be quite difficult.
 
 [01:59:57] Art Bell:  
 Still, when you're kicking around the office and you're kind of interacting with your colleagues in view of the business you're in. There must be an awful lot of opportunity for clash.
@@ -2049,7 +2052,7 @@ It was. It got infected, and that's how I found out.
 All right, thank you very much.
 
 [02:21:09] Caller 31:  
-The other thing I was going to say, you know, did you happen to watch? And I can't stand the woman, but I did have to watch today. Did you see Sally Jesse Raphael about Paula Jones today?
+The other thing I was going to say, you know, did you happen to watch? And I can't stand the woman, but I did have to watch today. Did you see Sally Jessy Raphael about Paula Jones today?
 
 [02:21:20] Art Bell:  
 No. What was it?
@@ -2105,7 +2108,7 @@ Good morning.
 Yes, sir.
 
 [02:23:26] Caller 32 (Marcus):  
-Yes, I'm Marcus Collins from Sacramento.
+Yes, I'm Marcus calling from Sacramento.
 
 [02:23:29] Art Bell:  
 Hi, Marcus. Go ahead.
@@ -2189,7 +2192,7 @@ You made a there was a guy that you had on your show last night talking about he
 And that's a good point.
 
 [02:28:15] Caller 32 (Marcus):  
-And all right, guy Charlie's an idiot.
+And that guy Charlie's an idiot.
 
 [02:28:18] Art Bell:  
 Well, all right, thank you.
@@ -2273,7 +2276,7 @@ Okay, okay, I'll accept.
 Okay, good.
 
 [02:32:13] Caller 2 (Sunshine):  
-Yeah, I was afraid you were going to say each day wasn't be that long.
+Yeah, I was afraid you were going to say each day was going to be that long.
 
 [02:32:16] Art Bell:  
 It is. It is very exciting, though.
@@ -2354,10 +2357,7 @@ Well, no, they won't.
 The simplest way to prevent it would be to throw out the baby with the bathwater and ban all religious discussions.
 
 [02:35:56] Art Bell:  
-Well, I'm not going to do that. I'm not going to do that, Leonard, because that's part of life. Religion is as much a part of life as, for some people like you, breathing is.
-
-[02:36:07] Art Bell:  
-In which case, I would not do that, Leonard.
+Well, I'm not going to do that. I'm not going to do that, Leonard, because that's part of life. Religion is as much a part of life as, for some people like you, breathing is. So I would not do that, Leonard.
 
 [02:36:09] Caller 34 (Leonard):  
 In which case, if God Himself were to call in, you might forbid Him to quote His Word.
@@ -2495,7 +2495,7 @@ Yes, sir.
 I'm on KPNW radio. My name is Leonard from Albany. Different Leonard.
 
 [02:41:38] Art Bell:  
-All right, Leonard number two will call you.
+All right, Leonard number two, we'll call you.
 
 [02:41:42] Caller 36 (Leonard):  
 Anyway, I was listening to your guest earlier this morning about the Civil War thing, and you were talking about what's going on over North Korea, and he was talking about the guy over in Saddam Hussein about. he thought if something happened in North Korea that he might just march back into Kuwait.
@@ -2706,7 +2706,7 @@ I think he deserves one, and I think there should be. And I'll tell you why. The
 All right. All right. Listen, listen. I want you for a debate, Doc. Just based on what you just said. Hold on, please.
 
 [02:51:23] Caller 38 (Doctor Democrat):  
-Already.
+All righty.
 
 [02:51:24] Art Bell:  
 All right. Let's do a debate on this. He thinks that the Dan Rostenkowski should be pardoned by the president for whatever his sins may be, and there are certainly a multitude of allegations about Dan Rostenkowski. So what I want now is somebody who'd like to debate this with Doc, somebody who thinks, for example, that a pardon would not be such a good idea. If that's the way you feel, pick up the telephone now, and I'll put you on the air with Doc, and we'll let you all have a bit of a discussion about the possibility of pardon for Dan. I almost can't say it the way it's supposed to be said, Rostenkowski. All right, let's see. Here's Doc. Are you there, Doc?
@@ -3057,10 +3057,7 @@ Yeah,
 I'm Nick the Radical.
 
 [03:03:49] Caller 44:  
-You're crazy.
-
-[03:03:51] Unknown Speaker 5:  
-I'm so tired of you people.
+You're crazy. I'm so tired of you people.
 
 [03:03:55] Art Bell:  
 Turn your, ma'am. Turn your whoever's got the radio on. Turn it off.
@@ -3382,7 +3379,7 @@ Oh, I was just suggesting.
 [03:14:50] Art Bell:  
 Suggesting. Well, see. All right. Thank you, Larry Nichols.
 
-Here's the facts, dear Art. Pauline, Pauline, and I sent a fax last night, but it's almost 4:00 a.m. and you didn't comment on it. Our question was, if Mrs. Kennedy was going to be buried with Jack Kennedy or with Onassis. The front page today of the Arizona Republic says she'll be buried at Arlington alongside the slain president. Also, why do you think it's so important for her comments after the assassination to be kept from the American public, only to be revealed 50 years after her children's death? Think it's possible for them to be released sooner? Her death to us is devastating. She will be missed, but we have to remember she is with and has been with Jack for over a day now. They've got a lot of catching up to do. I'm sure they're so happy now together again. That's from Curtis in Phoenix.
+Here's a fax. Dear Art, Pauline, Pauline, and I sent a fax last night, but it's almost 4:00 a.m. and you didn't comment on it. Our question was, if Mrs. Kennedy was going to be buried with Jack Kennedy or with Onassis. The front page today of the Arizona Republic says she'll be buried at Arlington alongside the slain president. Also, why do you think it's so important for her comments after the assassination to be kept from the American public, only to be revealed 50 years after her children's death? Think it's possible for them to be released sooner? Her death to us is devastating. She will be missed, but we have to remember she is with and has been with Jack for over a day now. They've got a lot of catching up to do. I'm sure they're so happy now together again. That's from Curtis in Phoenix.
 
 Yes, I don't know how to comment on that. I think that Jacqueline should be buried where she wanted to be buried, and I'm sure that's what's occurring. That I guess is my comment. On the toll free line, you're on the air. Hello.
 

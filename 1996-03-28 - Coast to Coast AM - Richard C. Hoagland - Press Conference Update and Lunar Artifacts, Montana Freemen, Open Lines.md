@@ -7,9 +7,9 @@
 [00:00:24] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening and good morning across this great land of ours and beyond, actually worldwide via the net, and I'll tell you all about that in a moment. And our 800 international line, we're going to give it another try tonight. Thanks to AT&T, they've been working their heinies off, trying to get it working. They may have it. If not tonight, then within the next couple of days, they think they'll have it all straightened out. I'll be telling you about that. Richard C. Hoagland is here for an update to tell you what went on in Washington with Sarah McClendon and company. So we're going to be doing that. A lot of stuff is coming up. In other words, the Montana standoff continues. We'll get back to that and a lot more. So it's going to be a full night of live, unscreened, spontaneous-you name it-talk radio, and we'll talk about it. That's the fun of it all, I guess. Anyway, listen.
 
-Where to begin? Let me hit the international line right here at the beginning, just in case it might be working. Here's the deal: if you're in a foreign country somewhere, and that may well be the case, because of course we're now carried on RealAudio by WPSL in Fort St. Lucie, Florida, and WOAI in San Antonio, Texas. The one radio station that probably doesn't need the internet, but has it nevertheless. You can you can pick us up on RealAudio if you have a computer and you have the appropriate program software, which is freeware. You can get it for free up on the net. On my web page, you can jump over and you can listen to the program from any obscure corner of the world from which you can access the internet. 
+Where to begin? Let me hit the international line right here at the beginning, just in case it might be working. Here's the deal: if you're in a foreign country somewhere, and that may well be the case, because of course we're now carried on RealAudio by WPSL in Fort St. Lucie, Florida, and WOAI in San Antonio, Texas. The one radio station that probably doesn't need the internet, but has it nevertheless. You can pick us up on RealAudio if you have a computer and you have the appropriate program software, which is freeware. You can get it for free up on the net. On my web page, you can jump over and you can listen to the program from any obscure corner of the world from which you can access the internet. 
 
-So, let me tell you about our international line. Doesn't mean it's working. They're working on it, but they might have it. They might have it. So, if you are in a foreign country, other than Canada or Mexico, try calling your AT&T America Direct Access number, and you you can get that locally, or you should know what it is. Your AT&T Direct Access number. Japan would be zero zero three nine one one one. The United Kingdom would be zero five zero zero eight nine zero zero one one. That's a lot of numbers. Then I guess you will get a dial tone, and then simply call our 800 number internationally. One eight hundred eight nine three zero nine zero three. Let me give that to you one more time. One eight hundred eight nine three zero nine zero three. I guess I better give it once more internationally. If it's working, one eight hundred eight nine three zero nine zero three. And if we, we'll see if we get any international calls. They may not have it together yet, but we thought this morning we'd give it a try and see what happened. 
+So, let me tell you about our international line. Doesn't mean it's working. They're working on it, but they might have it. They might have it. So, if you are in a foreign country, other than Canada or Mexico, try calling your AT&T America Direct Access number, and you can get that locally, or you should know what it is. Your AT&T Direct Access number. Japan would be zero zero three nine one one one. The United Kingdom would be zero five zero zero eight nine zero zero one one. That's a lot of numbers. Then I guess you will get a dial tone, and then simply call our 800 number internationally. One eight hundred eight nine three zero nine zero three. Let me give that to you one more time. One eight hundred eight nine three zero nine zero three. I guess I better give it once more internationally. If it's working, one eight hundred eight nine three zero nine zero three. And if we, we'll see if we get any international calls. They may not have it together yet, but we thought this morning we'd give it a try and see what happened. 
 
 Now my internet web page, which will contain some photographs that didn't go up very well the first time, but are up there just fine now. Photographs of the moon that Richard C. Hoagland provided, or the RealAudio Network, or whatever else. By the way, the Portland book signing photographs are up there now, as of tonight. So there's a lot of new stuff on the web page. It is `www.artbell.com`. That's `www.artbell.com`. And by the way, also up there, I am told by my webmaster, is an actual written summary, not summary, but word for word, verbatim transcript of the last time Richard C. Hoagland was on that you can get up on the webpage, all of it. That's `www.artbell.com`. If you have a web browser, just enter Art Bell, and it will lead you forth. 
 
@@ -46,7 +46,7 @@ The point is that we are presenting in this gallery premiere the actual negative
 Oh, that's nice.
 
 [00:06:58] Richard C. Hoagland:  
-This is the this is the actual negatives that the astronauts brought back from the moon a couple of generations down the road because obviously the originals are somewhere in Houston.
+This is the actual negatives that the astronauts brought back from the moon a couple of generations down the road because obviously the originals are somewhere in Houston.
 
 [00:07:08] Art Bell:  
 Sure.
@@ -73,13 +73,13 @@ For sure.
 Well,
 
 [00:07:50] Art Bell:  
-Now, now we've got to put this in perspective. This was pretty much at the invitation of Sarah McClendon. You've got to back up for this audience a little bit. You, you had a meeting set up. Well, that was last night, Sarah McClendon.
+Now, now we've got to put this in perspective. This was pretty much at the invitation of Sarah McClendon. You've got to back up for this audience a little bit. You had a meeting set up. Well, that was last night, Sarah McClendon.
 
 [00:08:03] Richard C. Hoagland:  
 That was last night. That was in Washington. This is
 
 [00:08:05] Art Bell:  
-I know, but but see, they didn't hear about that.
+I know, but see, they didn't hear about that.
 
 [00:08:07] Richard C. Hoagland:  
 Ah, okay. Well, we're going to get to the Sarah McClendon thing.
@@ -124,9 +124,9 @@ All right, I need to ask for some support from your audience. If anybody taped t
 What was the matter of the retraction?
 
 [00:10:02] Richard C. Hoagland:  
-Let me let me tell you what they did last week. And I have not heard any of this because I have been running about Warp Nine,
+Let me tell you what they did last week. And I have not heard any of this because I have been running about Warp Nine,
 
-[00:10:07] Unknown Speaker 1:  
+[00:10:07] Art Bell:  
 Sure,
 
 [00:10:08] Richard C. Hoagland:  
@@ -136,7 +136,7 @@ Which is why we're calling this now the Enterprise Mission. You know, we don't d
 I had a number of reports of it, so I.
 
 [00:10:50] Richard C. Hoagland:  
-Okay, I've not heard it. Anyway, what NPR did tonight is to basically bite the bullet, and they said forthrightly that they had gotten a lot of mail, hundreds of letters, if not thousands, and that 99 percent of it was very negative and hostile, and told them basically they had been bad boys and girls, that they had not done a job on covering our press event, that was up to the standard that they expected from NPR and All Things Considered, and then to cap it, and I've got to give them credit, all right? They actually played a a tape from a listener somewhere in the Midwest who said that his local paper, you know, just a two-bit local rag, had done a very fair and objective report in contrast to NPR's slipshod, demeaning effort at humor. And then they apparently, to have the last word, had the comedian come on, and he called up Buzz Aldrin, the second man on the moon,
+Okay, I've not heard it. Anyway, what NPR did tonight is to basically bite the bullet, and they said forthrightly that they had gotten a lot of mail, hundreds of letters, if not thousands, and that 99 percent of it was very negative and hostile, and told them basically they had been bad boys and girls, that they had not done a job on covering our press event, that was up to the standard that they expected from NPR and All Things Considered, and then to cap it, and I've got to give them credit, all right? They actually played a tape from a listener somewhere in the Midwest who said that his local paper, you know, just a two-bit local rag, had done a very fair and objective report in contrast to NPR's slipshod, demeaning effort at humor. And then they apparently, to have the last word, had the comedian come on, and he called up Buzz Aldrin, the second man on the moon,
 
 [00:11:54] Art Bell:  
 Yes,
@@ -154,7 +154,7 @@ Without a substantial amount of pressure, what is really important is, and I don
 That's correct.
 
 [00:12:41] Richard C. Hoagland:  
-And All Things Considered is in the afternoon. So there's a difference in shifts and schedules. Now there probably is some crossover, but not a lot. So the reason this is important politically is that without any urging on our part, a lot of Americans listening to NPR realized that something was radically wrong, that they were not getting the full story, as Paul Harvey used to say, and they let their voices be heard. And NPR responded. Now they haven't called us yet and asked for an interview, so we can sit down and discuss data as opposed to accusations. But the fact that they went through this folderol this evening and even played a listener, you know, and his comments, I got to give him credit. And the credit really goes ultimately to the American people who are are politically doing exactly what is what is expected. Now let me back into the Sarah McClendon thing, because you know that that C-SPAN is the other holdout.
+And All Things Considered is in the afternoon. So there's a difference in shifts and schedules. Now there probably is some crossover, but not a lot. So the reason this is important politically is that without any urging on our part, a lot of Americans listening to NPR realized that something was radically wrong, that they were not getting the full story, as Paul Harvey used to say, and they let their voices be heard. And NPR responded. Now they haven't called us yet and asked for an interview, so we can sit down and discuss data as opposed to accusations. But the fact that they went through this folderol this evening and even played a listener, you know, and his comments, I got to give him credit. And the credit really goes ultimately to the American people who are politically doing exactly what is expected. Now let me back into the Sarah McClendon thing, because you know that that C-SPAN is the other holdout.
 
 [00:13:37] Art Bell:  
 Yes.
@@ -174,7 +174,7 @@ You bet.
 [00:13:56] Richard C. Hoagland:  
 And we weren't there. They, without prompting, then picked up their telephones and dialed C-SPAN in Washington. And at ten thirty, I'm standing at the podium, and I notice this camera crew come galloping through the door, setting up their cameras. It was C-SPAN.
 
-[00:14:13] Unknown Speaker 1:  
+[00:14:13] Art Bell:  
 Yes.
 
 [00:14:13] Richard C. Hoagland:  
@@ -184,7 +184,7 @@ And they recorded the last forty-five minutes. Well, of course, the big question
 Sarah's apartment.
 
 [00:14:42] Richard C. Hoagland:  
-Sarah's apartment. I just kind of naively said, " Sarah, do you know Brian Lamb?" And she says, " Well, of course, he's one of my best friends." And I said, " Why don't you give him a call and find out when he's going to run the press conference?" And I gave her this whole story. So while we're sitting there, Carrie Clark and myself and my cameraman who had come down to to photograph last night's event, Sarah McClendon picks up the telephone and calls Brian Lamb, and dictates to his assistant. He was at some meeting, a very lengthy memo. The bottom line was, please call me back. This is important. I want to find out when you're going to run the Hoagland press conference.
+Sarah's apartment. I just kind of naively said, " Sarah, do you know Brian Lamb?" And she says, " Well, of course, he's one of my best friends." And I said, " Why don't you give him a call and find out when he's going to run the press conference?" And I gave her this whole story. So while we're sitting there, Carrie Clark and myself and my cameraman who had come down to photograph last night's event, Sarah McClendon picks up the telephone and calls Brian Lamb, and dictates to his assistant. He was at some meeting, a very lengthy memo. The bottom line was, please call me back. This is important. I want to find out when you're going to run the Hoagland press conference.
 
 [00:15:15] Art Bell:  
 Sure.
@@ -228,11 +228,11 @@ You think? Well, what do you think of the prospects of getting a private return 
 [00:19:16] Richard C. Hoagland:  
 Tonight at the gallery, I met. Well, I can't tell you who I met because there are some confidences I have to keep. But I met somebody who has more money than God, who wants to talk about the private mission. That makes three people who I met in the last two weeks who are serious, who have the resources, and who have come to me.
 
-[00:19:35] Unknown Speaker 2:  
+[00:19:35] Art Bell:  
 Well,
 
 [00:19:35] Richard C. Hoagland:  
-I think it's doable. I've already talked with the engineering people in certain aerospace companies who are dying to have the chance to do this and demonstrate what they can do. We're looking aren't at a renaissance here. We're looking at the space program that we really should have had. Only this time, instead of government playing pussy with it, it's going to be those real people out there who really want to know who are going to get to go themselves or get to go with technology.
+I think it's doable. I've already talked with the engineering people in certain aerospace companies who are dying to have the chance to do this and demonstrate what they can do. We're looking at a renaissance here. We're looking at the space program that we really should have had. Only this time, instead of government playing pussy with it, it's going to be those real people out there who really want to know who are going to get to go themselves or get to go with technology.
 
 [00:20:01] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you.
@@ -251,7 +251,7 @@ Well, for one thing, you have to understand that different monitors on different
 That's true
 
 [00:22:11] Richard C. Hoagland:  
-The other night when Keith Rowland and I were comparing notes that when I've been uploading them, I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
+The other night when Keith Rowland and I were comparing notes that when I've been uploading them, I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
 
 [00:22:40] Art Bell:  
 Right,
@@ -265,7 +265,7 @@ All right, what are they seeing in the Zond photographs, exactly? What are they 
 [00:22:53] Richard C. Hoagland:  
 Well, the Zond photographs are two images taken in 1965 on July 20th at a distance of approximately 6,000 miles from the center of the Moon by a spacecraft that was flying by, sent by the Russians, and they are part of a 28-frame sequence.
 
-We have been able to secure now two of those 28 frames, and the first frame shows in the upper right-hand portion of the curved lunar limb, the edge of the moon, at about the one thirty-two o'clock position, if you're thinking of the moon as a, as a clock, a tower, a striking twenty-mile-high tower. That's right, twenty miles, and it is pointed straight up and down. So that if you follow that long part down, it would eventually go through the center of the moon. In other words, this artifact, this thing on the photo, knows where the local lunar vertical is. It knows the gravity of the moon. It knows where down is.
+We have been able to secure now two of those 28 frames, and the first frame shows in the upper right-hand portion of the curved lunar limb, the edge of the moon, at about the one thirty-two o'clock position, if you're thinking of the moon as a clock, a tower, a striking twenty-mile-high tower. That's right, twenty miles, and it is pointed straight up and down. So that if you follow that long part down, it would eventually go through the center of the moon. In other words, this artifact, this thing on the photo, knows where the local lunar vertical is. It knows the gravity of the moon. It knows where down is.
 
 [00:23:59] Art Bell:  
 You're saying it is precisely vertical.
@@ -289,7 +289,7 @@ What are the odds that this streak would know where lunar vertical was? So you l
 How do you determine that it is twenty miles high?
 
 [00:24:25] Richard C. Hoagland:  
-Oh well, it's really simple. We know because the Russians gave us the specifications, the distance of the spacecraft, the lens, all those things. You look at the curvature of the horizon; you can calculate the scale. We know the size of the moon, which is two thousand one hundred and sixty miles in diameter, and by simple, very simple geometry, that any textbook in geometry in high school will give you. You simply compare the size of that that spike, that tower, with the curvature of the moon, and that tells you that it's got to be about 20 miles tall.
+Oh well, it's really simple. We know because the Russians gave us the specifications, the distance of the spacecraft, the lens, all those things. You look at the curvature of the horizon; you can calculate the scale. We know the size of the moon, which is two thousand one hundred and sixty miles in diameter, and by simple, very simple geometry, that any textbook in geometry in high school will give you. You simply compare the size of that spike, that tower, with the curvature of the moon, and that tells you that it's got to be about 20 miles tall.
 
 [00:24:57] Art Bell:  
 Okay.
@@ -301,7 +301,7 @@ Now, what we don't know yet, because I have not literally had the time since we 
 Right.
 
 [00:25:34] Richard C. Hoagland:  
-The the first picture I just talked about came from Jane's Publishing, the same Jane's that publishes you know Jane's aircraft and Jane's ships and all that. It's a big London clearinghouse for basically high tech and military hardware.
+The first picture I just talked about came from Jane's Publishing, the same Jane's that publishes you know Jane's aircraft and Jane's ships and all that. It's a big London clearinghouse for basically high tech and military hardware.
 
 [00:25:49] Art Bell:  
 You bet.
@@ -323,7 +323,7 @@ If you look very carefully at what's on the frame, not the edge of the frame, bu
 All right, well that's very important. It's very important, Richard, because people are will say inevitably this is a photographic anomaly. Well, maybe once, but not twice.
 
 [00:27:18] Richard C. Hoagland:  
-Well, what you see if you look carefully at the picture, and again I will upload a better version. We we got we refined another version. I will upload that shortly. You know, next day or so, you can actually see between the two pictures extraordinary commonality, and this of course is important because it means that the imaging from the Soviet spacecraft to the Earth, the transmission, the scanning, the reproduction was very accurate because because each detail seen in frame number one is reproduced in frame number two.
+Well, what you see if you look carefully at the picture, and again I will upload a better version. We got we refined another version. I will upload that shortly. You know, next day or so, you can actually see between the two pictures extraordinary commonality, and this of course is important because it means that the imaging from the Soviet spacecraft to the Earth, the transmission, the scanning, the reproduction was very accurate because each detail seen in frame number one is reproduced in frame number two.
 
 [00:27:49] Art Bell:  
 That's important evidence.
@@ -335,13 +335,13 @@ And what's really interesting, if you look carefully, there are vertical lines t
 Yes. Oh, it's incredibly important.
 
 [00:28:12] Richard C. Hoagland:  
-Meaning, yes, exactly, that we're looking at a real what we call parallaxic displacement, a real geometry perspective change as the as the Zond was arrowing behind the moon in a curving path and taking a later set of pictures. And what happened is between the frame we've got now from Jane's, and the second frame, which was actually the first one that we found, they had moved several thousand miles around the moon further, and and it was further in the sequence. It wasn't the next picture. It probably was two or three pictures later.
+Meaning, yes, exactly, that we're looking at a real what we call parallactic displacement, a real geometry perspective change as the Zond was arrowing behind the moon in a curving path and taking a later set of pictures. And what happened is between the frame we've got now from Jane's, and the second frame, which was actually the first one that we found, they had moved several thousand miles around the moon further, and it was further in the sequence. It wasn't the next picture. It probably was two or three pictures later.
 
 [00:28:42] Art Bell:  
 All right. Well, that
 
 [00:28:43] Richard C. Hoagland:  
-By which time the tower had set around the the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large twenty-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
+By which time the tower had set around the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large twenty-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
 
 Now, what's really important in terms of consistency is these two anomalies are the same height, indicating that's the top altitude. And that altitude, by the way, has now we have checked it and found that it is the height of the glass of the domes that were photographed on the film that I showed to Sarah McClendon's group last night in Washington, shot by Apollo 10 as they made their lunar passes over the front side of the moon. The dome altitudes now are about 20 miles. We have that from American data and from Soviet data.
 
@@ -351,7 +351,7 @@ I've got to agree with you. This is very important evidence, Richard, and bolste
 [00:30:12] Richard C. Hoagland:  
 There's been some pretty interesting publicity. I must tell you, this is a newsflash. Mel Gibson's personal assistant called me two days ago,
 
-[00:30:20] Unknown Speaker 1:  
+[00:30:20] Art Bell:  
 And
 
 [00:30:21] Richard C. Hoagland:  
@@ -364,7 +364,7 @@ Yes,
 They are considering a project with us on this subject.
 
 [00:30:32] Art Bell:  
-All right. Here's my question: In all this publicity, astronauts have been contacted. Alan Bean is is an example.
+All right. Here's my question: In all this publicity, astronauts have been contacted. Alan Bean is an example.
 
 [00:30:40] Richard C. Hoagland:  
 Yes,
@@ -379,7 +379,7 @@ What kind of response do you want from me, Art?
 Anything you'd offer. In other words,
 
 [00:31:10] Richard C. Hoagland:  
-All I all I want to do is to put on the record that we now have Alan Bean, esteemed military officer, U.S. astronaut, artist, on record to ABC, claiming there's nothing there.
+All I want to do is to put on the record that we now have Alan Bean, esteemed military officer, U.S. astronaut, artist, on record to ABC, claiming there's nothing there.
 
 We have photographs, and I'll get to the photographs in a minute because there's a new development on the photographic front. I must tell you, we have photographs showing Alan Bean in front of incredibly interesting structures on the moon. Even more interesting, maybe, we have Alan Bean on record to Newsweek two years ago, when asked to describe what the lunar surface looked like in terms of the space itself above the moon.
 
@@ -396,13 +396,10 @@ The photographs you have of Alan Bean, those are on the net now.
 Those are on the net.
 
 [00:32:21] Art Bell:  
-Which
+Which one is?
 
-[00:32:21] Unknown Speaker 3:  
-One
-
-[00:32:21] Richard C. Hoagland:  
-Is? This is the new news, I must tell you.
+[00:32:22] Richard C. Hoagland:  
+This is the new news, I must tell you.
 
 [00:32:23] Art Bell:  
 All right.
@@ -420,13 +417,13 @@ From here to Washington, we stopped by the Goddard Space Flight Center. Remember
 Right.
 
 [00:32:43] Richard C. Hoagland:  
-Mister Johnston, former head of photo and data, yes, you know, control at at the Lunar Receiving Laboratory for Northrop Brown and Root. I wanted to check. I always want to check everything. So the first instinct I had was, okay, here are Ken's pictures, carefully preserved outside of NASA for 30 years? Let's see what the National Archives, the NSSDC Archives, of current NASA data has to say. Let's compare the photographs. And it took us from December, Art, until last evening to get our hands on copies, current copies from NSSDC.
+Mister Johnston, former head of photo and data, yes, you know, control at the Lunar Receiving Laboratory for Northrop Brown and Root. I wanted to check. I always want to check everything. So the first instinct I had was, okay, here are Ken's pictures, carefully preserved outside of NASA for 30 years? Let's see what the National Archives, the NSSDC Archives, of current NASA data has to say. Let's compare the photographs. And it took us from December, Art, until last evening to get our hands on copies, current copies from NSSDC.
 
 [00:33:24] Art Bell:  
 Okay, you got them. What are the results?
 
 [00:33:25] Richard C. Hoagland:  
-Well, let me tell you how we got them. We're on our way down. We're driving from New York, and on a cell phone, we called our our very important contact at Goddard, who sat in a parking lot for 90 minutes with this packet of pictures in his lap on the front seat, waiting to give the handoff to us. He didn't trust even leaving them at the guard gate. It was that important.
+Well, let me tell you how we got them. We're on our way down. We're driving from New York, and on a cell phone, we called our very important contact at Goddard, who sat in a parking lot for 90 minutes with this packet of pictures in his lap on the front seat, waiting to give the handoff to us. He didn't trust even leaving them at the guard gate. It was that important.
 
 [00:33:49] Art Bell:  
 Deep space.
@@ -450,7 +447,7 @@ We will. Now, Mr. Bean has a very interesting quandary, because like Hillary Cli
 That's true.
 
 [00:34:45] Richard C. Hoagland:  
-Notwithstanding the the content of that case, whether you believe her or don't believe her, the fact is on the prima facie circumstantial evidence, Ms. Clinton has a lot to answer for.
+Notwithstanding the content of that case, whether you believe her or don't believe her, the fact is on the prima facie circumstantial evidence, Ms. Clinton has a lot to answer for.
 
 [00:34:56] Art Bell:  
 Indeed.
@@ -471,7 +468,7 @@ When a person looks at these photographs, Richard, are they going to be? Are the
 Well, all right. This is an interesting philosophical point because it's like: is anything in life clear to a casual viewer?
 
 [00:35:40] Art Bell:  
-It's a good question. If you really care about something, you know, I say that because a lot of people listen to this program and they go up there and they download pictures and they they look at them and they say, " Oh, come on, I don't see anything."
+It's a good question. If you really care about something, you know, I say that because a lot of people listen to this program and they go up there and they download pictures and they look at them and they say, " Oh, come on, I don't see anything."
 
 [00:35:49] Richard C. Hoagland:  
 Because they don't know how to look.
@@ -492,7 +489,7 @@ And basically said to a man and a woman, " This is important. We've given this f
 Sure,
 
 [00:36:46] Richard C. Hoagland:  
-Is is lunacy, pun intended. You know what people are expecting from me apparently is a McDonald's sign.
+Is lunacy, pun intended. You know what people are expecting from me apparently is a McDonald's sign.
 
 [00:36:54] Art Bell:  
 The newspapers I noted couldn't restrain themselves from the overuse of that word. Incidentally,
@@ -513,10 +510,10 @@ It's true.
 That's what you have to do, guys.
 
 [00:37:11] Art Bell:  
-No, it's true. He he came back and actually apologized. He wrote a very scathing…
+No, it's true. He came back and actually apologized. He wrote a very scathing…
 
 [00:37:15] Richard C. Hoagland:  
-Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots on the, on the window.”
+Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots on the window.”
 
 [00:38:08] Art Bell:  
 Well, I think your recent evidence overcomes that one.
@@ -614,7 +611,7 @@ Here's a fax I think you should hear: “Dear Art, I went by the UFO museum here
 
 And I want to thank KBIM, our affiliate in Roswell, for keeping me on top of this. I want to thank the people at the museum, the local newspaper, who are providing me with a color photograph of this fragment turned in by somebody who did the cleanup at Roswell. What a surprise, huh? After all this time, it was kept privately, secretly framed, and is now in the hands of the police chief of Roswell, New Mexico. So I wanted to keep you updated on that story. We'll have the photograph for your viewing pleasure here in the next day or two. I continue to follow that story.
 
-Now, I guess we'll turn to what's going on in Montana. NBC again ran this as their top story. It's getting top billing all over now. NBC reported on the windswept, cold, bleak plains of northern Montana. A standoff continues between. In the first paragraph, they used the the word a militant group. You notice not militias, called the Freemen, and federal officials, but then in the next paragraph they slid back, watching impatiently from the sidelines, local residents and law enforcement officials who almost took radical action on their own against this militia. Again, they slip back and use that word. Even though some of those holed up in the compound are family or friends, this is a fairly remarkable story. And before you think that the people, the general population in Montana, backs these people, you better understand the depth of fright, the depth of terrorism these people feel. It was so serious that these folks, farmers, relatives in many cases, of people holed up in the compound or farmhouse, whatever you want to call it, were themselves going out and buying assault weapons. They had two secret meetings with the sheriff there. So damn concerned, they were ready. In fact, so was the sheriff. Apparently, they had two secret meetings, and they were prepared to deputize a bunch of farmers, heavily armed, who would go in and do what the FBI hopes to get done eventually, and that is bring these people to justice without the U. Fact: They held two meetings, twenty to thirty farmers, heavily armed, now disbanded because, of course, finally the FBI did show up. But you really ought to know that these are not viewed as heroic, anti-government, repressed people by the by the local residents there in Montana. You really should know that, and I think any militias or groups around anywhere who are contemplating packing up their bags and heading to help these people, they ought to know that there is very little to no local sympathy whatsoever. In fact, there is more fear and loathing than anything else. Only question at this hour is how it will end, peacefully or violently. And I would imagine, though the FBI is keeping its distance and trying not to engender a collision, I would rather imagine that it's going in the end to be up to the people in that compound. If they fire on the FBI, it is not going to end peacefully. It simply will not. Now they will wait. They'll do the best they can, and they're not picking a fight. It's clear the FBI is not picking a fight. But at some point, no doubt, there'll be an opportunity for gunfire. And that will be the point of choice. Either this will end with peace and court, and they'll have their say with the courts, or there's going to be dead bodies coming out of there. One of the two. So it's not a good situation either either way. But I really felt that you should, and that's why I opened up those lines to Montana last night. You'll hear more tonight. People in the Billings area, the FBI command center now is just outside of Billings, and it's pretty tense. No question about it, pretty tense. So if you have continuing comments on that, you are welcome to make them. We had some Freemen call in last night. They're welcome to call, as everybody else is. This program-it's an open forum. I don't screen calls, so I'll put you on the air. And I've got, needless to say, endless faxes on the Freemen situation. We'll get to some of them.
+Now, I guess we'll turn to what's going on in Montana. NBC again ran this as their top story. It's getting top billing all over now. NBC reported on the windswept, cold, bleak plains of northern Montana. A standoff continues between. In the first paragraph, they used the word a militant group. You notice not militias, called the Freemen, and federal officials, but then in the next paragraph they slid back, watching impatiently from the sidelines, local residents and law enforcement officials who almost took radical action on their own against this militia. Again, they slip back and use that word. Even though some of those holed up in the compound are family or friends, this is a fairly remarkable story. And before you think that the people, the general population in Montana, backs these people, you better understand the depth of fright, the depth of terrorism these people feel. It was so serious that these folks, farmers, relatives in many cases, of people holed up in the compound or farmhouse, whatever you want to call it, were themselves going out and buying assault weapons. They had two secret meetings with the sheriff there. So damn concerned, they were ready. In fact, so was the sheriff. Apparently, they had two secret meetings, and they were prepared to deputize a bunch of farmers, heavily armed, who would go in and do what the FBI hopes to get done eventually, and that is bring these people to justice without the U. Fact: They held two meetings, twenty to thirty farmers, heavily armed, now disbanded because, of course, finally the FBI did show up. But you really ought to know that these are not viewed as heroic, anti-government, repressed people by the local residents there in Montana. You really should know that, and I think any militias or groups around anywhere who are contemplating packing up their bags and heading to help these people, they ought to know that there is very little to no local sympathy whatsoever. In fact, there is more fear and loathing than anything else. Only question at this hour is how it will end, peacefully or violently. And I would imagine, though the FBI is keeping its distance and trying not to engender a collision, I would rather imagine that it's going in the end to be up to the people in that compound. If they fire on the FBI, it is not going to end peacefully. It simply will not. Now they will wait. They'll do the best they can, and they're not picking a fight. It's clear the FBI is not picking a fight. But at some point, no doubt, there'll be an opportunity for gunfire. And that will be the point of choice. Either this will end with peace and court, and they'll have their say with the courts, or there's going to be dead bodies coming out of there. One of the two. So it's not a good situation either way. But I really felt that you should, and that's why I opened up those lines to Montana last night. You'll hear more tonight. People in the Billings area, the FBI command center now is just outside of Billings, and it's pretty tense. No question about it, pretty tense. So if you have continuing comments on that, you are welcome to make them. We had some Freemen call in last night. They're welcome to call, as everybody else is. This program-it's an open forum. I don't screen calls, so I'll put you on the air. And I've got, needless to say, endless faxes on the Freemen situation. We'll get to some of them.
 
 The House has passed a health care bill. This bill would allow small companies to get together and pool coverage and get coverage for their employees. We'll see where it goes.
 
@@ -644,7 +641,7 @@ Oh.
 And it was taken by an astronomer, I believe, from New York, some university in New York, and he at this time, and these weren't, these were real vivid photographs of metal structures, tripod in, in you know, and there were three, and varying heights, and he at that time said that he believed that they raised and lowered from below the surface of the moon because he had tracked that area of the moon before and had not gotten any, and if any of your listeners can, I don't know how you do it, but don't they keep?
 
 [00:56:50] Art Bell:  
-Oh, sure, on microfiche. You can go down to the paper or the library and get a copy of that. Just go back to that date and get a copy, and I'd love to see it. so pass it along. I thought what Richard C. Hoagland had to say last hour was significant, and I would suggest to you that you get the photographs on the website, look at those, particularly as I said, the zoned photographs. Take a good look, take a careful and as much as you're able, scientific look. Do as Richard suggested, and make them manipulate them to a smaller size and take a look. In other words, make them less pixely. Now I thought what he had to say was critically important and scientifically verifiable, and that is that there would be new photographs that offer second frames of many of the photographs we now have. This is really truly important evidence. People can laugh it off if they want to, but I don't think it's so easily done. In other words, these photographs show the same structures that are shown in a in another photograph from thousands of miles further on in orbit, and yet they show the same structures. That would seem to me to absolutely rule out the possibility of a photographic anomaly. And so I think Richard, along with Sarah McClendon, is on to a an important addition or piece of evidence backing up his story. First time caller line, you're on the air.
+Oh, sure, on microfiche. You can go down to the paper or the library and get a copy of that. Just go back to that date and get a copy, and I'd love to see it. so pass it along. I thought what Richard C. Hoagland had to say last hour was significant, and I would suggest to you that you get the photographs on the website, look at those, particularly as I said, the Zond photographs. Take a good look, take a careful and as much as you're able, scientific look. Do as Richard suggested, and make them manipulate them to a smaller size and take a look. In other words, make them less pixely. Now I thought what he had to say was critically important and scientifically verifiable, and that is that there would be new photographs that offer second frames of many of the photographs we now have. This is really truly important evidence. People can laugh it off if they want to, but I don't think it's so easily done. In other words, these photographs show the same structures that are shown in a in another photograph from thousands of miles further on in orbit, and yet they show the same structures. That would seem to me to absolutely rule out the possibility of a photographic anomaly. And so I think Richard, along with Sarah McClendon, is on to a an important addition or piece of evidence backing up his story. First time caller line, you're on the air.
 
 [00:58:34] Caller 2 (Richard):  
 Hi. Hi. This is Richard in Sacramento.
@@ -653,7 +650,7 @@ Hi. Hi. This is Richard in Sacramento.
 Hi, Richard.
 
 [00:58:37] Caller 2 (Richard):  
-Hi. I had a I had a question about Hyakutake.
+Hi. I had a question about Hyakutake.
 
 [00:58:40] Art Bell:  
 Yes.
@@ -665,7 +662,7 @@ The comet.
 Yes.
 
 [00:58:41] Caller 2 (Richard):  
-Okay. It it has a tail on it, but it it's in a there's no friction out there. I'm wondering how does it develop that tail with no friction?
+Okay. It has a tail on it, but it's in a there's no friction out there. I'm wondering how does it develop that tail with no friction?
 
 [00:58:50] Art Bell:  
 Well, there is in a sense friction. The tail are particles that are burned off from the comet. In other words, the sun is the energy that's burning off. Traditionally, it is thought from a comet, little particles of comet may be a hard core with a mainly ice and snowball, and little particles break off it, courtesy of the energy of the sun, and are left behind.
@@ -674,7 +671,7 @@ Well, there is in a sense friction. The tail are particles that are burned off f
 Just from the pull of the sun.
 
 [00:59:20] Art Bell:  
-Yes, when not the pull, no, the heat energy of the sun.
+Yes, well, not the pull, no, the heat energy of the sun.
 
 [00:59:25] Caller 2 (Richard):  
 And what's the diameter? How big is this comet?
@@ -713,7 +710,7 @@ Turning down the radio. Okay, good morning, Art.
 Good morning, sir.
 
 [01:00:13] Caller 3:  
-Richard just blows me away every time I listen to him. I have a question, seriously. Now, what do you think? I know about four months ago, you were still questioning Richard's, or at least the the moon's evidence. What do you think now?
+Richard just blows me away every time I listen to him. I have a question, seriously. Now, what do you think? I know about four months ago, you were still questioning Richard's, or at least the moon's evidence. What do you think now?
 
 [01:00:31] Art Bell:  
 I think he's got some strong evidence.
@@ -728,7 +725,7 @@ Yes,
 It's
 
 [01:00:37] Art Bell:  
-It's strong evidence, and and anybody with any ethical, ethical look at this can't just joke about it, and if they do, then the joke's on them.
+It's strong evidence, and anybody with any ethical, ethical look at this can't just joke about it, and if they do, then the joke's on them.
 
 [01:00:52] Caller 3:  
 Yeah. Hey, on to something lighter. Yes, someone donated me a old military ham radio.
@@ -737,7 +734,7 @@ Yeah. Hey, on to something lighter. Yes, someone donated me a old military ham r
 Yes.
 
 [01:01:03] Caller 3:  
-The big it's like a box. It's weighs about seventy pounds, and you can carry it around. I don't have a a power supply, or is it still available? I mean, I think it still works.
+The big it's like a box. It's weighs about seventy pounds, and you can carry it around. I don't have a power supply, or is it still available? I mean, I think it still works.
 
 [01:01:17] Art Bell:  
 I don't know what you have, sir. So, how can I answer that?
@@ -770,13 +767,10 @@ Well, then that means you've got to go.
 Okay. Well, good night, America. Love you.
 
 [01:01:57] Art Bell:  
-There's a commercial coming on.
-
-[01:01:59] Art Bell:  
-We'll be right back.
+There's a commercial coming on. We'll be right back.
 
 [01:02:40] Art Bell:  
-Top of the morning to you, and I don't frequently do this. I just don't do it. I get a million faxes like this, but I want you to understand how serious it is. There is, there are, I guess I should say, quite a number of fax networks across America For these patriot groups, in quotes, please. One of them is the American Patriot Fax Network. I just had one roll in, and it's so typical. It's so typical, and it's the reason I'm discussing what's going on, frankly, in Montana, and talking with the people of Montana, so that you can hear what they say. Nothing fed through the media screening system. Nothing that got left on the cutting room floor. But I've got my lines open to the people of Montana, and the real thing. But just listen to what this American Patriot Fax Network wrote. I'll read from about the last third of this news release entitled " More Lies from the Media." Did you see this? It says Sam Donaldson and ABC declare war on the people of the United States of America. Did Sam do that? It says it is clear the Zionists, Zionists who own ABC, have declared war on the people, having chosen Donaldson and Jennings to be their generals to lead the charge. They have chosen the public media, which they dominate, to launch a campaign of slander and half truth. They're talking about Montana now. We must use our arsenal to destroy their economy by destroying their economy, we remove the ammunition for their media cannons, and remove the fuel for their gigantic media engine. It is clear that Donaldson, Jennings, and ABC must be commercially denied. They must pay the price for their actions, and they must be added to the growing list of treasonous individuals who would bring our great nation to its collective knees. The gauntlet has been thrown down. The battle has begun. The enemy has finally shown his face to the public, and in the light of day. Steady, men, steady. We have finally seen the whites of their eyes, and it's time to let fly. Let us match paper with paper and musket ball, with musket ball, if we need to. So that's you know that's the kind of thing that's flying around in these fax networks right now about what's going on in Montana. They perceive this as a relatively innocent group of people-men, women, and some children. These these men who have done nothing but under are under a terrible assault from an oppressive, repressive socialist government, and you know that's just so much absolute garbage. The people of their very own community were getting to the point where they were going to take legal action on their own. They were to the point, friends, neighbors, even relatives of these people, where they went out and bought themselves assault rifles and guns. They were going to be deputized, and they were going to go in there and do what they thought the federal government wouldn't do. I mean, that's what's really going on there, and this is dangerous, very, very dangerous. And I feel some need; I'm compelled to let you all hear the truth. Whether or not you're getting it from the major media is one thing, but you're going to get it here. You're going to hear from the people who are there. Why don't you listen to them? I mean, I get I get faxes from people who say, " God, what a sellout you are, Bell, to the the feds, you know, and the government." No, I'm not. I'm looking at this. I hope and I think objectively. These people are not heroes. These people don't fit my definition of a patriot, and I think that that is also true of the people who live in Montana. And so, those of you who would pick up your muskets and cannonballs or whatever it is, as suggested in here, musket balls and muskets. You better listen carefully, and you better you better be damn careful about what kind of banner you pick up and march off as to war against anybody. Better know what you're defending before you decide to defend it. Because a lot of people out there, in their blind and sometimes somewhat justified hatred and distrust of the federal government, will take up sides and issues with anybody. Don't do that. Know what it is you're defending. Know whether there's been real crimes committed here or not before you go defending anybody. East of the Rockies, you're on the air.
+Top of the morning to you, and I don't frequently do this. I just don't do it. I get a million faxes like this, but I want you to understand how serious it is. There is, there are, I guess I should say, quite a number of fax networks across America For these patriot groups, in quotes, please. One of them is the American Patriot Fax Network. I just had one roll in, and it's so typical. It's so typical, and it's the reason I'm discussing what's going on, frankly, in Montana, and talking with the people of Montana, so that you can hear what they say. Nothing fed through the media screening system. Nothing that got left on the cutting room floor. But I've got my lines open to the people of Montana, and the real thing. But just listen to what this American Patriot Fax Network wrote. I'll read from about the last third of this news release entitled " More Lies from the Media." Did you see this? It says Sam Donaldson and ABC declare war on the people of the United States of America. Did Sam do that? It says it is clear the Zionists, Zionists who own ABC, have declared war on the people, having chosen Donaldson and Jennings to be their generals to lead the charge. They have chosen the public media, which they dominate, to launch a campaign of slander and half truth. They're talking about Montana now. We must use our arsenal to destroy their economy by destroying their economy, we remove the ammunition for their media cannons, and remove the fuel for their gigantic media engine. It is clear that Donaldson, Jennings, and ABC must be commercially denied. They must pay the price for their actions, and they must be added to the growing list of treasonous individuals who would bring our great nation to its collective knees. The gauntlet has been thrown down. The battle has begun. The enemy has finally shown his face to the public, and in the light of day. Steady, men, steady. We have finally seen the whites of their eyes, and it's time to let fly. Let us match paper with paper and musket ball, with musket ball, if we need to. So that's you know that's the kind of thing that's flying around in these fax networks right now about what's going on in Montana. They perceive this as a relatively innocent group of people-men, women, and some children. These men who have done nothing but under are under a terrible assault from an oppressive, repressive socialist government, and you know that's just so much absolute garbage. The people of their very own community were getting to the point where they were going to take legal action on their own. They were to the point, friends, neighbors, even relatives of these people, where they went out and bought themselves assault rifles and guns. They were going to be deputized, and they were going to go in there and do what they thought the federal government wouldn't do. I mean, that's what's really going on there, and this is dangerous, very, very dangerous. And I feel some need; I'm compelled to let you all hear the truth. Whether or not you're getting it from the major media is one thing, but you're going to get it here. You're going to hear from the people who are there. Why don't you listen to them? I mean, I get faxes from people who say, " God, what a sellout you are, Bell, to the feds, you know, and the government." No, I'm not. I'm looking at this. I hope and I think objectively. These people are not heroes. These people don't fit my definition of a patriot, and I think that that is also true of the people who live in Montana. And so, those of you who would pick up your muskets and cannonballs or whatever it is, as suggested in here, musket balls and muskets. You better listen carefully, and you better be damn careful about what kind of banner you pick up and march off as to war against anybody. Better know what you're defending before you decide to defend it. Because a lot of people out there, in their blind and sometimes somewhat justified hatred and distrust of the federal government, will take up sides and issues with anybody. Don't do that. Know what it is you're defending. Know whether there's been real crimes committed here or not before you go defending anybody. East of the Rockies, you're on the air.
 
 [01:08:20] Caller 4 (Scott):  
 Hi. Hi, it's Scott from Minneapolis.
@@ -794,7 +788,7 @@ Yes, Scott. What's on your mind?
 Yeah, has there been any recent reports of any Bigfoot sightings or anything like that?
 
 [01:08:32] Art Bell:  
-Not that I'm not that I'm aware of.
+Not that I'm aware of.
 
 [01:08:34] Caller 4 (Scott):  
 Oh, any updated? I have another quick question too. I just tuned in and I was just wondering these photographs. What are they evidence of?
@@ -818,16 +812,16 @@ The next best thing, I guess.
 Thank you.
 
 [01:09:01] Art Bell:  
-Would be to subscribe to our newsletter. We're going to be getting them in there. I realize there are many people who don't have computers. The only other thing I can think to do as a way of getting all this out there is to is to put them in the newsletter and publish them, and hope that they are then published by others. So, naturally, anybody wanting to publish what we put in the newsletter needs to come to us and secure our permission to do so. But we have been very liberal with that, and will continue to be because the object is to get them out there. So, if you want a copy of our newsletter, ongoing every month, we do more and more and more. It's in there. Subscribe. The number is one eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight. West of the Rockies, you're on the air. Hi.
+Would be to subscribe to our newsletter. We're going to be getting them in there. I realize there are many people who don't have computers. The only other thing I can think to do as a way of getting all this out there is to put them in the newsletter and publish them, and hope that they are then published by others. So, naturally, anybody wanting to publish what we put in the newsletter needs to come to us and secure our permission to do so. But we have been very liberal with that, and will continue to be because the object is to get them out there. So, if you want a copy of our newsletter, ongoing every month, we do more and more and more. It's in there. Subscribe. The number is one eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight. West of the Rockies, you're on the air. Hi.
 
 [01:10:09] Caller 5:  
-Yes. Hello. Hello. I I went to to Idaho for a while, and while I was there, I had a girlfriend, who her manager lived in Billings.
+Yes. Hello. Hello. I went to Idaho for a while, and while I was there, I had a girlfriend, who her manager lived in Billings.
 
 [01:10:22] Art Bell:  
 Why did she have a manager?
 
 [01:10:23] Caller 5:  
-Well, she worked at this pizza place, and the manager there, he was Billings.
+Well, she worked at this pizza place, and the manager there, he was from Billings.
 
 [01:10:30] Art Bell:  
 I see. All right. Yes.
@@ -839,7 +833,7 @@ And he and his uncle were both Freemen.
 Okay.
 
 [01:10:39] Caller 5:  
-And his name was Ralph, and the manager's name was Ralph, and his uncle's name was Fred. And they, you know, they seemed to be on shady side of thing all the time. And I don't know. They they wanted me to come and listen to some of the things they were, you know, wanting to talk about and stuff. And some of the things they said was just, you know, way out of hand.
+And his name was Ralph, and the manager's name was Ralph, and his uncle's name was Fred. And they, you know, they seemed to be on shady side of thing all the time. And I don't know. They wanted me to come and listen to some of the things they were, you know, wanting to talk about and stuff. And some of the things they said was just, you know, way out of hand.
 
 [01:11:06] Art Bell:  
 Oh, so you went and listened?
@@ -854,7 +848,7 @@ Well, then how do you know the things they were talking about?
 When they would just talk like just in general to you.
 
 [01:11:13] Art Bell:  
-I see. All right. Well, thank you. That's sort of a second-hand or third-hand report. Once again, I would enjoy hearing from the Billings area. I think it's important. I really do think it's important because the stories and the faxes and the paranoia is just flying around out there in the patriot, so-called patriot community. You have no idea how widespread all of this is. Just absolutely tremendous, and it needs to be countered. and the the only way I think we're going to prevent some sort of awful tragedy is to get the truth out. West of the Rockies, you're on the air. Hello.
+I see. All right. Well, thank you. That's sort of a second-hand or third-hand report. Once again, I would enjoy hearing from the Billings area. I think it's important. I really do think it's important because the stories and the faxes and the paranoia is just flying around out there in the patriot, so-called patriot community. You have no idea how widespread all of this is. Just absolutely tremendous, and it needs to be countered. and the only way I think we're going to prevent some sort of awful tragedy is to get the truth out. West of the Rockies, you're on the air. Hello.
 
 [01:12:09] Caller 6 (Jim):  
 Hey, Art.
@@ -872,13 +866,13 @@ Yes.
 Yeah. Since I've been hearing about this, I've been amazed about some of the callers that are outside of Montana. And well,
 
 [01:12:23] Art Bell:  
-There there is a very great chasm of difference between the calls we get from people in Montana and those we get from outside Montana. Typically, I'll get a call from Los Angeles or some other metropolitan area, and the people will be all on the side of these poor, suppressed, repressed, innocent freemen. But then I get calls from Montana, and they say, " Thank God the FBI is here. It's about time. We've been scared to death. It's been sort of like a siege here. It's been terrorism. Thank God they're here. We would have had to do something ourselves."
+There is a very great chasm of difference between the calls we get from people in Montana and those we get from outside Montana. Typically, I'll get a call from Los Angeles or some other metropolitan area, and the people will be all on the side of these poor, suppressed, repressed, innocent freemen. But then I get calls from Montana, and they say, " Thank God the FBI is here. It's about time. We've been scared to death. It's been sort of like a siege here. It's been terrorism. Thank God they're here. We would have had to do something ourselves."
 
 [01:13:01] Caller 6 (Jim):  
-Well, that's absolutely right. I've been to Jordan. I've talked to the judge out there, and by the way, his name is Art also, and he, you know, he only has one sheriff and one deputy, and they are, I am sure, because the way they have things done there, they try to keep things in house as best as possible. But this has gone way out of hand, and right now you got-I mean, when I listen to all your callers that are coming outside the area, I can see why they wanted to keep things within house. And right now, I don't blame them. It's gotten way out of hand, and they they they are welcoming federal federal help out there. And you know, a lot of us that are watching them from from here are are thinking the same thing too.
+Well, that's absolutely right. I've been to Jordan. I've talked to the judge out there, and by the way, his name is Art also, and he, you know, he only has one sheriff and one deputy, and they are, I am sure, because the way they have things done there, they try to keep things in house as best as possible. But this has gone way out of hand, and right now you got-I mean, when I listen to all your callers that are coming outside the area, I can see why they wanted to keep things within house. And right now, I don't blame them. It's gotten way out of hand, and they are welcoming federal help out there. And you know, a lot of us that are watching them from here are thinking the same thing too.
 
 [01:13:49] Art Bell:  
-I appreciate your call, sir. And and there's a young man in Montana. Let's let's do it again. I guess there really is no other way. The allegations flying around in the fax networks are that the major networks, A, B, C, N, B, C, all the rest of them, in this one, A, B, C, are serving up nothing but lies to the American people. Lies, demonizing these poor freemen, and I think the American Patriot Fax Network and the other networks that are doing this are making a tragic mistake in backing these people. I don't know why they're doing it. I guess it's a knee-jerk kind of " quote patriot" end quote reaction, without really looking into the facts of what's been going on with these so-called freemen, without listening to the people in the area. This is not Waco, folks. Even though there were assorted rumors of child molestation and the rest of it at Waco,The great majority of the real news coming out of Waco, both before and after the incident, from the people of Waco, was that well, the people out at the compound are not a problem. We're not threatened. Oh, there were a few gunshots on a range behind the behind the compound at Waco, but nothing serious. The people of Waco basically were not disturbed about it. I recall an interview with the sheriff at Waco saying, " You know, this could have I could have handled this. They should have come to me. They didn't have to do all of that." So the community around Waco was not disturbed. The community around Jordan is damn disturbed, and these these situations are not the same, and yet these organizations like FBN and the rest of them, in a knee jerk way, seem to be leaping to the defense of these freemen. It is a mistake. It will affect their credibility, which I had already been questioning for a long time. So, west of the Rockies, you're on the air. Hello.
+I appreciate your call, sir. And there's a young man in Montana. Let's do it again. I guess there really is no other way. The allegations flying around in the fax networks are that the major networks, A, B, C, N, B, C, all the rest of them, in this one, A, B, C, are serving up nothing but lies to the American people. Lies, demonizing these poor freemen, and I think the American Patriot Fax Network and the other networks that are doing this are making a tragic mistake in backing these people. I don't know why they're doing it. I guess it's a knee-jerk kind of " quote patriot" end quote reaction, without really looking into the facts of what's been going on with these so-called freemen, without listening to the people in the area. This is not Waco, folks. Even though there were assorted rumors of child molestation and the rest of it at Waco, the great majority of the real news coming out of Waco, both before and after the incident, from the people of Waco, was that well, the people out at the compound are not a problem. We're not threatened. Oh, there were a few gunshots on a range behind the compound at Waco, but nothing serious. The people of Waco basically were not disturbed about it. I recall an interview with the sheriff at Waco saying, " You know, this could have I could have handled this. They should have come to me. They didn't have to do all of that." So the community around Waco was not disturbed. The community around Jordan is damn disturbed, and these situations are not the same, and yet these organizations like FBN and the rest of them, in a knee jerk way, seem to be leaping to the defense of these freemen. It is a mistake. It will affect their credibility, which I had already been questioning for a long time. So, west of the Rockies, you're on the air. Hello.
 
 [01:16:15] Caller 7 (Brian):  
 Morning, Art.
@@ -932,7 +926,7 @@ I think Carter came before Reagan.
 No, I know he did.
 
 [01:17:38] Art Bell:  
-Well, not not in your presentation. I'm sorry.
+Well, not in your presentation. I'm sorry.
 
 [01:17:43] Art Bell:  
 Oh, he hung up. Well, politics is at best difficult, and you just had it a little wrong. That's all. Not sure what you were trying to say, but I appreciate you're trying to say it anyway. A wildcard line-you're on the air.
@@ -962,10 +956,10 @@ Okay, thanks. I was sort of disturbed and really surprised at NPR today because 
 Yes.
 
 [01:18:15] Caller 8 (Steve):  
-And the interviewer was really sort of he asked he asked him sort of in a clownish way, you know, about it, and Buzz Aldrin said, " Absolutely not! It's ridiculous." And he said, " The interviewer said, ' That thanks you, you know, saved my career.'" Yeah.
+And the interviewer was really sort of he asked him sort of in a clownish way, you know, about it, and Buzz Aldrin said, " Absolutely not! It's ridiculous." And he said, " The interviewer said, ' That thanks you, you know, saved my career.'" Yeah.
 
 [01:18:35] Art Bell:  
-You mean his career was threatened by his his comedy routine?
+You mean his career was threatened by his comedy routine?
 
 [01:18:38] Caller 8 (Steve):  
 Apparently, I guess. And I came home and I wanted to tape this thing because All Things Considered, here in South Dakota, comes on twice a day,
@@ -980,7 +974,7 @@ And I couldn't get it. And I heard Richard C. Hoagland tonight saying, if anybod
 That you didn't have it.
 
 [01:18:56] Caller 8 (Steve):  
-No, I couldn't get it. Well, but I, I, I'm so fascinated by this whole thing, and I'd really like to help him out. I got, I have a telescope, but I don't have a computer. I'm computer illiterate, and I was reading. There's a friend of mine that has one, and he downloaded some material here from your web.
+No, I couldn't get it. Well, but I'm so fascinated by this whole thing, and I'd really like to help him out. I got, I have a telescope, but I don't have a computer. I'm computer illiterate, and I was reading. There's a friend of mine that has one, and he downloaded some material here from your web.
 
 [01:19:18] Art Bell:  
 Yes.
@@ -1004,19 +998,19 @@ Well, there are some people that you know don't have that don't have computers, 
 Well, then they wouldn't be able to get there anyway, would they?
 
 [01:19:49] Caller 8 (Steve):  
-They they could mail for the photographs though.
+They could mail for the photographs though.
 
 [01:19:52] Art Bell:  
 All right, sir.
 
 [01:19:53] Caller 8 (Steve):  
-Thank you for for the time.
+Thank you for the time.
 
 [01:19:54] Art Bell:  
 You bet. Thank you for the call. Apparently, our toll-free international line is still not fully operable. I notice they've got the lockout in this country pretty well taken care of. That's nice, and they may not have the gateway open just yet, but they're close. I know they're close. If you would like to try it internationally, who knows? Somebody might be able to get through from some country out there. It is toll-free from all over the world. When they get it working, it might work now. So if somebody out there would try it, I would appreciate it. All you do is call your AT&T USA Direct Access number. That's your AT&T USA Direct Access number, and then our 800 number. If you get through, it will be toll free. The number is 800-893-0903. That's 800-893-0903, and it would be indeed grand if somebody managed to get through. And one of these nights, folks, and I think soon, assuming they're able to work their magic, all of a sudden it's going to open up, and we're going to begin to get international calls. It will happen. It's just a matter of when. Now I jump the gun a little bit because I noticed the lockout was now in effect. They still, I think, don't have the gateway open. But give it a try. You never know. All right, we're going to break here at the top of the hour. Get the latest in news, and we'll be right back.
 
 [01:22:40] Art Bell:  
-Art, your caller who described the succession of presidents got it right. You did not understand. Here's what the caller said: Two popular presidents, Nixon and Reagan. Well, I don't. Nixon was and is in some circles popular. I'm not sure that I'd bestow on him an overall popularity rating. Were replaced with less popular one-termers, Ford and Bush. Both of these were replaced by Southern Democrats. Carter replaced Ford, and Clinton replaced Bush. The caller was trying to say that since Carter lost, so will Clinton. Point is moronic and hardly worth noting, but he was trying to make a pattern. What he forgets is that both Reagan and Clinton were extremely charismatic candidates. He did not account for Dole's total lack of charisma. Well, I guess that's true. And if I misheard what that caller said, I'm sorry. I just somehow I didn't get it. I thought he was trying to tell me that somebody other than who he was suggesting was previous to Carter. So I thought he had the chronology wrong. If if he had it right and I had it wrong, I'm sorry about that. East of the Rockies, you're on the air. Hello.
+Art, your caller who described the succession of presidents got it right. You did not understand. Here's what the caller said: Two popular presidents, Nixon and Reagan. Well, I don't. Nixon was and is in some circles popular. I'm not sure that I'd bestow on him an overall popularity rating. Were replaced with less popular one-termers, Ford and Bush. Both of these were replaced by Southern Democrats. Carter replaced Ford, and Clinton replaced Bush. The caller was trying to say that since Carter lost, so will Clinton. Point is moronic and hardly worth noting, but he was trying to make a pattern. What he forgets is that both Reagan and Clinton were extremely charismatic candidates. He did not account for Dole's total lack of charisma. Well, I guess that's true. And if I misheard what that caller said, I'm sorry. I just somehow I didn't get it. I thought he was trying to tell me that somebody other than who he was suggesting was previous to Carter. So I thought he had the chronology wrong. If he had it right and I had it wrong, I'm sorry about that. East of the Rockies, you're on the air. Hello.
 
 [01:23:54] Caller 9:  
 Yeah, I was calling in reference to the previous caller called from Montana.
@@ -1031,7 +1025,7 @@ About the Freemen.
 Yes.
 
 [01:24:03] Caller 9:  
-And I'm calling from down here in Houston, and it seems to me that those folks have been having serious problems, I guess for I guess for about three or four years now, and local officials have been threatened by these folks.
+And I'm calling from down here in Houston, and it seems to me that those folks have been having serious problems, I guess for about three or four years now, and local officials have been threatened by these folks.
 
 [01:24:19] Art Bell:  
 Yes.
@@ -1040,13 +1034,13 @@ Yes.
 And it's kind of I'm kind of glad to see that the federal government has decided to step in and assist their local law enforcement. But I'm kind of glad they've also waited this long to basically set up not quite a perimeter, but basically just to keep an eye on things.
 
 [01:24:39] Art Bell:  
-Well, I guess they've got what they call I guess they've got what they call rolling roadblocks, and so they're trying to keep people as best they can out of the area, but you know they haven't set up a situation like they had at Waco.
+Well, I guess they've got what they call rolling roadblocks, and so they're trying to keep people as best they can out of the area, but you know they haven't set up a situation like they had at Waco.
 
 [01:24:50] Caller 9:  
-And I hope they can take and solve this in a in a peaceful, meaningful manner without having to reach that type of episode. But if it does come to that, at least they have some people that can actually take care of the problem without it getting out of hand.
+And I hope they can take and solve this in a peaceful, meaningful manner without having to reach that type of episode. But if it does come to that, at least they have some people that can actually take care of the problem without it getting out of hand.
 
 [01:25:05] Art Bell:  
-Quite correct. I I couldn't agree more. Thank you very much for the call. And I think in the end that it's going to come down to those who are holed up in that house or compound or farmhouse or whatever it is you want to call it. We get all caught up in terms, and the media does certainly a disservice by describing these people as militia people. They're not, to the best of my knowledge, they certainly are not. They more aptly described, I suppose, as militants. That's the word that I would have chosen. It's the one NBC finally used, and then in the second paragraph of their reporting, it was back to militia again. Farmhouse or compound? I don't know. A place where people are presently holed up and won't come out. What I want to prevent here is a misunderstanding of who these people are. And if you read the various faxes that are flying about in these so-called Patriot fax networks, these are innocent, downtrodden, oppressed people. The government has simply decided to move in on with for no discernible reason, and it's simply not true. And if you want to avoid a tragedy, you will look into this and find that out for yourself. It's not the quote, what was it, Zionist media that's perpetrating all of this. It just simply is not the case. All right, I'll tell you what I'm going to do. I'm going to take care of a little bit of business here. Then I'm going to let the audience at this hour hear a phone call I got from a man who declared himself to be a free man last night. This call really must be heard. So we'll be doing that in just a moment.
+Quite correct. I couldn't agree more. Thank you very much for the call. And I think in the end that it's going to come down to those who are holed up in that house or compound or farmhouse or whatever it is you want to call it. We get all caught up in terms, and the media does certainly a disservice by describing these people as militia people. They're not, to the best of my knowledge, they certainly are not. They more aptly described, I suppose, as militants. That's the word that I would have chosen. It's the one NBC finally used, and then in the second paragraph of their reporting, it was back to militia again. Farmhouse or compound? I don't know. A place where people are presently holed up and won't come out. What I want to prevent here is a misunderstanding of who these people are. And if you read the various faxes that are flying about in these so-called Patriot fax networks, these are innocent, downtrodden, oppressed people. The government has simply decided to move in on with for no discernible reason, and it's simply not true. And if you want to avoid a tragedy, you will look into this and find that out for yourself. It's not the quote, what was it, Zionist media that's perpetrating all of this. It just simply is not the case. All right, I'll tell you what I'm going to do. I'm going to take care of a little bit of business here. Then I'm going to let the audience at this hour hear a phone call I got from a man who declared himself to be a free man last night. This call really must be heard. So we'll be doing that in just a moment.
 
 What I'm going to do, because it was key, and I realize you will hear in my voice some frustration, and you may feel it yourself as you listen to the following telephone call that occurred last night from a man who said he was a free man in Montana. Listen very carefully to the following telephone call. Roll it, Montana. I believe Bozeman, Montana. You're on the air. Good morning.
 
@@ -1054,7 +1048,7 @@ What I'm going to do, because it was key, and I realize you will hear in my voic
 Thank you, Art. I guess I've been in the middle of this whole thing for about a year. I was there yesterday in the arraignment. They physically attacked me as I was talking to some of the reporters there, and hauled me to jail.
 
 [01:28:00] Art Bell:  
-Who who physically attacked you?
+Who physically attacked you?
 
 [01:28:02] Caller 10:  
 Oh, the deputy sheriff, the U.S. marshals. I know there was about ten of them.
@@ -1063,10 +1057,10 @@ Oh, the deputy sheriff, the U.S. marshals. I know there was about ten of them.
 Why did they attack you?
 
 [01:28:10] Caller 10:  
-Well, they said that there was a warrant for my arrest out of Baldwin, which there had not been one because I've been fighting
+Well, they said that there was a warrant for my arrest out of [inaudible], which there had not been one because I've been fighting
 
 [01:28:19] Art Bell:  
-On on on what charge?
+On what charge?
 
 [01:28:22] Caller 10:  
 Leaving the county.
@@ -1087,7 +1081,7 @@ No, I know.
 Well, no. Now, wait, come on now! Don't just fluff over this. People don't issue warrants for no reason. Now, were you ordered to stay in the county because of some prior offense?
 
 [01:28:38] Caller 10:  
-Well, they were. They were trying to say that yes, there there was an order. That order, if if you get into the situation of the emergency war powers act, I don't know if you're familiar with.
+Well, they were. They were trying to say that yes, there was an order. That order, if you get into the situation of the emergency war powers act, I don't know if you're familiar with.
 
 [01:28:53] Art Bell:  
 No, don't hit me with emergency war powers. Tell me.
@@ -1096,7 +1090,7 @@ No, don't hit me with emergency war powers. Tell me.
 Well, it all ties into that.
 
 [01:28:57] Art Bell:  
-Well, all right, fine, but let's let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
+Well, all right, fine, but let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
 
 [01:29:10] Caller 10:  
 Well, on and I've been in contact with the Freemen. I guess, unlawful acts. What I would consider from, you know, agents, the county government, basically on the right to travel. And
@@ -1123,7 +1117,7 @@ Well, I know it's not legal, but we have a saying up here.
 Yes.
 
 [01:29:55] Caller 10:  
-That is, they can't do that, can they? And they do it, and they do it, and they do it. And anyway, that's kind of what what drove Leroy. Leroy Schweitzer came from the same area, went through the same battles that I've been going through for a year on the right to travel.
+That is, they can't do that, can they? And they do it, and they do it, and they do it. And anyway, that's kind of what drove Leroy. Leroy Schweitzer came from the same area, went through the same battles that I've been going through for a year on the right to travel.
 
 [01:30:18] Art Bell:  
 No, no. See, again, you're being very at the moment disingenuous with us because you're not telling us what this is really about.
@@ -1135,7 +1129,7 @@ Well,
 Nobody they can't order me to not leave the county unless I have done something to justify it. The order has to be based on something that I've done. Maybe I'm charged or I've been convicted of something, or for a specific legal reason, lay that out for us, sir. What is it?
 
 [01:30:49] Caller 10:  
-Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I as I can.
+Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I can.
 
 [01:30:57] Art Bell:  
 Well, I'm really sorry, but you're going to have to do better. Now, there is a specific. Let me lay it out slowly and easily so you can understand it. There has to be a specific reason for any court order that would limit your travel. In other words, you would have had to have been convicted of something.
@@ -1170,7 +1164,7 @@ No.
 [01:32:48] Art Bell:  
 Okay, sir.
 
-One quick question for you. Do you do you pay income tax, or do you believe that that is also unconstitutional and illegal?
+One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
 [01:32:55] Caller 10:  
 Well, Article One, Section Nine says there will be no direct tax.
@@ -1200,10 +1194,10 @@ You do. How do you think those get there?
 What did I just say?
 
 [01:33:33] Art Bell:  
-Ah, you said there was a tax on gasoline, but not all of the money to build those roads, sir, nor many other roads, comes from only that tax. It comes from general revenues and the the highway appropriations bill.
+Ah, you said there was a tax on gasoline, but not all of the money to build those roads, sir, nor many other roads, comes from only that tax. It comes from general revenues and the highway appropriations bill.
 
 [01:33:47] Caller 10:  
-Do you pay a tax on every battery, on every belt that you put on your car, on every tire, on every car, on every truck, on every trailer? It could go on and on. There are excise taxes; those are lawful, legitimate taxes. In fact, if you read the Constitution, it says that the lawful taxes are excise taxes, import taxes, and impost duties. Now, we ran this country for a hundred and basically fifty years without income taxes, and it says specifically in the Constitution, in Article One, Section Nine, I think it's that there will be no direct tax. Now they tried back in the early late 1800s, 1900s to to get an income tax.
+Do you pay a tax on every battery, on every belt that you put on your car, on every tire, on every car, on every truck, on every trailer? It could go on and on. There are excise taxes; those are lawful, legitimate taxes. In fact, if you read the Constitution, it says that the lawful taxes are excise taxes, import taxes, and impost duties. Now, we ran this country for a hundred and basically fifty years without income taxes, and it says specifically in the Constitution, in Article One, Section Nine, I think it's that there will be no direct tax. Now they tried back in the early late 1800s, 1900s to get an income tax.
 
 [01:34:42] Art Bell:  
 All right, I am familiar with the arguments against income tax. Are you? Do you consider yourself a free man?
@@ -1221,13 +1215,13 @@ Now, in conjunction with that, I would like to read a couple of definitions here
 All right, read me a definition of a free man.
 
 [01:34:59] Caller 10:  
-Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says what is a free man? One who enjoys liberty, or who is not subject to the will of another. That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah's the Webster's Dictionary, eighteen twenty eight.
+Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says what is a free man? One who enjoys liberty, or who is not subject to the will of another. That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah Webster's Dictionary, eighteen twenty eight.
 
 [01:35:24] Art Bell:  
-Which which definition do you subscribe to?
+Which definition do you subscribe to?
 
 [01:35:28] Caller 10:  
-Well, these are all part of the the same thing. Those those two came out of Webster's, I guess.
+Well, these are all part of the same thing. Those two came out of Webster's, I guess.
 
 [01:35:33] Art Bell:  
 Okay, one who enjoys a peculiar privilege. That's an interesting definition.
@@ -1266,18 +1260,18 @@ No, don't answer the question.
 Well,
 
 [01:36:39] Art Bell:  
-I, I mean, it's a good question, sir.
+I mean, it's a good question, sir.
 
 [01:36:41] Caller 10:  
 Yes, it is, and I'm going to try to explain that.
 
 [01:36:44] Art Bell:  
-It's a relative term. There's no such thing as total absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you have you seen that would be freer?
+It's a relative term. There's no such thing as total absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you seen that would be freer?
 
 [01:36:55] Caller 10:  
 Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there,
 
-[01:37:02] Unknown Speaker 4:  
+[01:37:02] Art Bell:  
 And
 
 [01:37:03] Caller 10:  
@@ -1323,7 +1317,7 @@ They are trying to book him in, and he is, I guess, exerting his constitutional 
 What have they? What have they charged him with?
 
 [01:37:50] Caller 10:  
-Well, I guess though he was one of the two that was arrested at the at the.
+Well, I guess though he was one of the two that was arrested at the.
 
 [01:37:57] Art Bell:  
 I'm aware of that. Yes.
@@ -1349,7 +1343,7 @@ Good morning.
 Hi. Turn your radio off, please.
 
 [01:41:03] Caller 11 (Richard):  
-I was during that delay. Hi.
+I was hearing that delay. Hi.
 
 [01:41:05] Art Bell:  
 Yes.
@@ -1394,7 +1388,7 @@ I'm multiplying. That's fine. All right, we'll be back to you, and from Los Ange
 And I have a gentleman here from Los Angeles. Maybe it was prophetic. I prophesized somebody from LA would call and defend the Freemen. It would be kind of fun to get somebody from Montana, from the Jordan or Billings area of Montana. So let me hold open my West of the Rockies line for that at 1-800-618-8255. The Billings Jordan area at 1-800-618-8255. Somebody who's living with this right now would be very interesting to have. but right now back to Los Angeles, and I want to let you have your say, sir. So go ahead.
 
 [01:43:35] Caller 11 (Richard):  
-All right, I would volunteer to move to Montana, but unfortunately, it's a little late to have built up enough lifetime there to to be able to tell you. But my roommate from college was there, so maybe that'll serve. Anyway, allow me a brief but pertinent lead-in will help establish my credibility. First thing you probably or may not know, Leroy does teach a course. It's on video now in the filing of common law liens. I have not personally studied it, but I do work closely with four extremely experienced people in the law who have the fruit on the tree.
+All right, I would volunteer to move to Montana, but unfortunately, it's a little late to have built up enough lifetime there to be able to tell you. But my roommate from college was there, so maybe that'll serve. Anyway, allow me a brief but pertinent lead-in will help establish my credibility. First thing you probably or may not know, Leroy does teach a course. It's on video now in the filing of common law liens. I have not personally studied it, but I do work closely with four extremely experienced people in the law who have the fruit on the tree.
 
 [01:44:08] Art Bell:  
 Right.
@@ -1463,7 +1457,7 @@ You're in Montana.
 That's correct.
 
 [01:47:16] Art Bell:  
-Where are Where are you?
+Where are you?
 
 [01:47:17] Caller 12:  
 I'm in Billings.
@@ -1475,7 +1469,7 @@ Billings. All right. Well, you're right there then.
 Yeah.
 
 [01:47:21] Art Bell:  
-What can you tell us about what you know about the the people in Montana, the people around you, the people right there that are experiencing all of this with regard to the Free Men?
+What can you tell us about what you know about the people in Montana, the people around you, the people right there that are experiencing all of this with regard to the Free Men?
 
 [01:47:34] Caller 12:  
 Okay. First of all, I have to applaud you because you are at least being honest and using common sense on this. Most of the people in Billings on the local talk show here in the morning are, first of all, they're shocked that you know this is great as far as local press coverage, and now it's national press coverage of such a terrible event, and everyone has this misperception of what's going on up here. most people are absolutely opposed to what these freemen have been doing. I mean, they've been basically terrorizing this area for about a year now.
@@ -1493,7 +1487,7 @@ Illegal. Of dealing with the IRS. Now let's.
 Okay,
 
 [01:48:24] Art Bell:  
-Well, you said give us specific. So let's let's have them. What specifically have these men been doing?
+Well, you said give us specific. So let's have them. What specifically have these men been doing?
 
 [01:48:32] Caller 12:  
 Okay, you want me to say?
@@ -1514,13 +1508,13 @@ I mean in a literal.
 You mean really hang him?
 
 [01:49:00] Caller 12:  
-Yeah. As a matter of fact, out on their compound right now, and by the way, their compound is a double wide trailer. Just for everyone's knowledge out there, you know they have a hangman noose out there, along with a no trespassing, and this this would be the penalty if you if you do trespass on our property is you will be hanged.
+Yeah. As a matter of fact, out on their compound right now, and by the way, their compound is a double wide trailer. Just for everyone's knowledge out there, you know they have a hangman noose out there, along with a no trespassing, and this would be the penalty if you do trespass on our property is you will be hanged.
 
 [01:49:20] Art Bell:  
 So they wanted to actually hang.
 
 [01:49:22] Caller 12:  
-Yeah, they they've literally wanted to hang, and apparently on this, how they caught these gentlemen is with a sting operation. These two gentlemen that were just caught.
+Yeah, they've literally wanted to hang, and apparently on this, how they caught these gentlemen is with a sting operation. These two gentlemen that were just caught.
 
 [01:49:31] Art Bell:  
 Yes,
@@ -1532,10 +1526,10 @@ It was a sting operation, is what it was. They were passing bogus money orders. 
 Million dollars. I know they offered a million dollars in ransom if somebody would bring them. Was it your county prosecutor?
 
 [01:49:56] Caller 12:  
-Yeah, and you know, there's a lot of people they want to, and of course they've been they've issued, and this is not a common thing. They've issued warrants for the arrest because they want to they want to arrest, try, and then hang or execute not just the county prosecutors, the district attorneys in Musselshell County, they also have threatened the sheriffs and things of that nature. All
+Yeah, and you know, there's a lot of people they want to, and of course they've been they've issued, and this is not a common thing. They've issued warrants for the arrest because they want to arrest, try, and then hang or execute not just the county prosecutors, the district attorneys in Musselshell County, they also have threatened the sheriffs and things of that nature.
 
 [01:50:20] Art Bell:  
-Right, caller, did you hear that?
+All right, caller, did you hear that?
 
 [01:50:23] Caller 11 (Richard):  
 Sure, I did. What it leaves me with this, and again, I don't know these guys. I'm not trying to take their part. I am trying to take the part of common sense as far as evidence is concerned. Which of these incidents does your has your caller from Montana personally witnessed?
@@ -1568,7 +1562,7 @@ Yeah, it's quite common knowledge. You know, Art, you just played a call from a 
 Right.
 
 [01:51:12] Caller 12:  
-Which I find amazing. If he was arrested, how was it? He was calling you that same night. So, and when they when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of eighty thousand people. Everybody knows everything that's going on in this town.
+Which I find amazing. If he was arrested, how was it? He was calling you that same night. So, and when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of eighty thousand people. Everybody knows everything that's going on in this town.
 
 [01:51:52] Art Bell:  
 Moreover, it is also true that prior to the arrival of the FBI, actual relatives of the people in the compound and neighbors, farmers, were arming themselves. had had two meetings with the sheriff there, and they were going to take matters into their own hands, deputize people, and go take care of it themselves. That's how terrorized the people in that area are.
@@ -1580,7 +1574,7 @@ Well, what they've done is they've made up their own name for their own town up 
 Caller,
 
 [01:52:57] Caller 11 (Richard):  
-I don't know. He he tells he tells me that all of this is hearsay. I I only know that I don't know. I'm only trying to get some kind of equity into this show, because in fact what's occurring is that this is being tried in the media. Not just you. You're probably being, frankly, I don't know whether you're being more balanced or not than the other. I do know that I was the one who forwarded to you the APFN fax, and I was very disappointed in how you left out all the facts and only went to the op-ed part. Well, that was extremely unprofessional, Art.
+I don't know. He tells me that all of this is hearsay. I only know that I don't know. I'm only trying to get some kind of equity into this show, because in fact what's occurring is that this is being tried in the media. Not just you. You're probably being, frankly, I don't know whether you're being more balanced or not than the other. I do know that I was the one who forwarded to you the APFN fax, and I was very disappointed in how you left out all the facts and only went to the op-ed part. Well, that was extremely unprofessional, Art.
 
 [01:53:31] Art Bell:  
 Look, no, it wasn't.
@@ -1595,7 +1589,7 @@ It wasn't, sir. Because I said exactly what I was reading of the fax.
 Yeah, but you didn't say that you were leaving out the facts. The facts that, and you said either last night or the night before that they stole television equipment.
 
 [01:53:47] Art Bell:  
-NBC, not not CBS, not ABC, sir.
+NBC, not CBS, not ABC, sir.
 
 [01:53:50] Caller 12:  
 It was ABC equipment.
@@ -1607,7 +1601,7 @@ No, it was NBC.
 Was it?
 
 [01:53:53] Art Bell:  
-Brokaw reported straight out factually that their television, their television camera and their videotape were taken at gunpoint with shotguns from men who pulled up behind the NBC van. Uh huh. So, so that was NBC. This ABC thing is a totally different story, sir.
+Brokaw reported straight out factually that their television camera and their videotape were taken at gunpoint with shotguns from men who pulled up behind the NBC van. Uh huh. So, so that was NBC. This ABC thing is a totally different story, sir.
 
 [01:54:16] Caller 11 (Richard):  
 Okay.
@@ -1619,7 +1613,7 @@ Okay.
 However, if you were at NBC and they did that, what would you do?
 
 [01:54:22] Art Bell:  
-What would I do if I was at NBC? If somebody if somebody pulled a shotgun out, if somebody pulled a shotgun out on me, no, no, listen to me.
+What would I do if I was at NBC? If somebody pulled a shotgun out, if somebody pulled a shotgun out on me, no, no, listen to me.
 
 [01:54:29] Caller 11 (Richard):  
 You didn't. This is you do this. You get part of an answer and you jump on it. I said, you're back in New York. You hear this happen to your guys out there. You're going to sit on it. You're going to let it happen, or you're going to take some action right then.
@@ -1628,7 +1622,7 @@ You didn't. This is you do this. You get part of an answer and you jump on it. I
 Like what?
 
 [01:54:41] Caller 11 (Richard):  
-Like if the if the county, excuse me, if the local police aren't up to it, and I don't know, there's still county sheriff. There's a state marshal. Where's this FBI coming from? It doesn't fit. There's something missing here. That's all I'm trying to point out. We don't have all the story, and for you to say, well,
+Like if the county, excuse me, if the local police aren't up to it, and I don't know, there's still county sheriff. There's a state marshal. Where's this FBI coming from? It doesn't fit. There's something missing here. That's all I'm trying to point out. We don't have all the story, and for you to say, well,
 
 [01:54:58] Art Bell:  
 I'm trying to just say.
@@ -1643,7 +1637,7 @@ How it's going to end.
 Is how long can they hold out?
 
 [01:55:05] Art Bell:  
-No, I, I didn't say that. No, I didn't say that. I'll bring you my words back, sir.
+No, I didn't say that. No, I didn't say that. I'll bring you my words back, sir.
 
 [01:55:10] Caller 11 (Richard):  
 No, that's fine.
@@ -1658,7 +1652,13 @@ That's fine. Okay.
 And that in the end, I believe it's going to be up to the people in that whatever you want to call it, farmhouse compound, double wide, whatever.
 
 [01:55:23] Caller 12:  
-Unfortunately, Art, what I think has happened, what I find amazing is how many people just they want so bad for this to be another Waco, Texas. They want-they're looking for an excuse to have a shootout, so they can point fingers and say, " See, we told you so." And I don't really-who knows? They-they say there's between five and twenty people in the compound. Apparently, there are women and children there, but I'm not sure on the numbers or anything like that. The two people that were arrested were apparent leaders of this Freemen group, I guess. But you know, some of the rumors that that they have spread. For instance, one guy mentioned that you know, Sheriff Maxwell here in Billings hogtied these guys and threw them down on the on you know cold cell floors. Yep. And you know, wrong. No way. That's not going to happen. Not with the type of media coverage that's going on. and if anything, especially the sheriff in Musselshell County, he played it very cool. He said, " Look, I'm just going to leave them alone," which is what he did, and I'm not going to mess with them. And when they're ready to come down and surrender, they'll go ahead and do it because I'm not going to look for a confrontation. So it's not like the authorities here are out there looking for a confrontation at all.
+Unfortunately, Art, what I think has happened, what I find amazing is how many people just they want so bad for this to be another Waco, Texas. They want-they're looking for an excuse to have a shootout, so they can point fingers and say, " See, we told you so." And I don't really-who knows? They-they say there's between five and twenty people in the compound. Apparently, there are women and children there, but I'm not sure on the numbers or anything like that. The two people that were arrested were apparent leaders of this Freemen group, I guess. But you know, some of the rumors that they have spread. For instance, one guy mentioned that you know, Sheriff Maxwell here in Billings hogtied these guys and threw them down on the on you know cold cell floors.
+
+[01:56:07] Art Bell:  
+Yep.
+
+[01:56:08] Caller 12:  
+And you know, wrong. No way. That's not going to happen. Not with the type of media coverage that's going on. and if anything, especially the sheriff in Musselshell County, he played it very cool. He said, " Look, I'm just going to leave them alone," which is what he did, and I'm not going to mess with them. And when they're ready to come down and surrender, they'll go ahead and do it because I'm not going to look for a confrontation. So it's not like the authorities here are out there looking for a confrontation at all.
 
 [01:56:34] Art Bell:  
 All right, I appreciate your call, sir, in Montana.
@@ -1673,10 +1673,16 @@ Thank you very much.
 Please don't misunderstand. I think he sounds like a reasonable man, and he's and all to his credit.
 
 [01:56:43] Art Bell:  
-All right, all I all I want to I want to point something out to you. All right, and that is now for the second night in a row, I've been taking calls from people in Montana, right up there in the Billings area, right in the very area where all of this is occurring, and not one of them, not one so far, has said, " Gee, these free men are really good guys." The government's moved in on them. It's going to be another Waco, or it's going to be another Ruby Ridge. To the person, they have all said, " Thank God the FBI's here. We've been terrorized up here." And these are people in the area. Now, I don't know how we get any closer or more accurate an idea of what really is going on up there than doing what I'm doing.
+All right, all I want to point something out to you. All right, and that is now for the second night in a row, I've been taking calls from people in Montana, right up there in the Billings area, right in the very area where all of this is occurring, and not one of them, not one so far, has said, " Gee, these free men are really good guys." The government's moved in on them. It's going to be another Waco, or it's going to be another Ruby Ridge. To the person, they have all said, " Thank God the FBI's here. We've been terrorized up here." And these are people in the area. Now, I don't know how we get any closer or more accurate an idea of what really is going on up there than doing what I'm doing.
 
 [01:57:33] Caller 11 (Richard):  
-No, and my lines are open. Your position, you don't, and you're doing a public service to be doing what you're doing. In that, you've got the lines open. That's good. What I noticed was we're not hearing from any officials. We're not hearing from anybody. I believe, as much as I've heard, I've only heard a couple hours. Who says I saw this? This happened, you know. That's partial. That's one thing. But you know, you are of course you're doing a great public service in many ways, and keeping these lines open and encouraging people from the area to call in is very valuable. And I'm not in any way. I hope he certainly the other caller was not intending that I that we wanted another Ruby Ridge here. But let me ask you, how many people in the press were saying good things about Ruby Ridge or Waco at the time?
+No.
+
+[01:57:33] Art Bell:  
+And my lines are open.
+
+[01:57:34] Caller 11 (Richard):  
+In your position, you don't, and you're doing a public service to be doing what you're doing. In that, you've got the lines open. That's good. What I noticed was we're not hearing from any officials. We're not hearing from anybody. I believe, as much as I've heard, I've only heard a couple hours. Who says I saw this? This happened, you know. That's partial. That's one thing. But you know, you are of course you're doing a great public service in many ways, and keeping these lines open and encouraging people from the area to call in is very valuable. And I'm not in any way. I hope he certainly the other caller was not intending that I that we wanted another Ruby Ridge here. But let me ask you, how many people in the press were saying good things about Ruby Ridge or Waco at the time?
 
 [01:58:18] Art Bell:  
 All right.
@@ -1712,10 +1718,13 @@ Yes, I'm familiar with Red Beckman and his case, but I don't believe he was a me
 Ah, I think that the Freemen, some of them, also went to the Red Beckman gathering.
 
 [02:01:40] Art Bell:  
-That would be not associating red with them.
+That would be
+
+[02:01:41] Caller 13 (Frank):  
+I'm not associating Red with them.
 
 [02:01:42] Art Bell:  
-I I understand. I'm sure there would be would have been
+I understand. I'm sure there would be would have been
 
 [02:01:46] Caller 13 (Frank):  
 Destroyed Red Beckman's house.
@@ -1771,16 +1780,16 @@ All right. Look, I'm going to have to break it off there. Thank you very much fo
 Got another good fax from Montana here. I'll read you in a moment. Good morning, everybody. Good to be here. It is a kind of a wild night, second one in a row. Mostly talking about what's going on in Montana. Back to it in just a moment. Dear Art, this is Nick in Billings, Montana. I'm a native Montanan. I come from a ranching background, and I'm a gun owner. I grew up in eastern Montana, about 100 miles from where all this is going on, Montanans are very independent. We prize this trait in ourselves and others. I don't care if someone wants to belong to a militia. I don't care if someone wants to call himself a free man. America is a free country. They can believe whatever makes them happy. However, when their freedom begins to threaten my freedom, or my neighbors', I begin to care. This little group of free men have been threatening local officials and private citizens for over a year. They've issued their own arrest warrants for dozens of people, on film. he emphasizes that bold type. On film, their leader has stated they're authorized to shoot anyone who resists them. About a month ago, they tried to buy over a million dollars worth of weapons and ammunition. Only reason they didn't get the arms is they tried to pay for it with their make-believe money. The gun dealer preferred to be paid in real money. Your listener in Los Angeles can believe in conspiracies if he wants, but I don't want heavily armed people in my backyard who believe that they have the right to shoot anyone who disagrees with them. This is what it's all about. Sincerely, Nick in Billings, Montana, west of the Rockies, you're on the air. Hello.
 
 [02:06:48] Caller 14 (Bob):  
-Yes, this is Bob from Helena, Montana, the capital. I work with constitutional law and natives of the state and everything. And I think you're using a good common approach on this. I think you should emphasize too. Last night, that Washington State militia leader said that they're not following what the militia believes in, even. And here's another little side on that. Last fall, the local police and sheriff brought in the head of the Montana militia from western Montana to advise them what to do with these freemen. He went into the freemen's area, and they absolutely do not believe in in the law, as you know, state and federal. So he came out and advised the law enforcement people to cut off electricity and to get them out that way, right? And they were so upset in the Freeman that they put a warrant out on him, like they did everyone else.
+Yes, this is Bob from Helena, Montana, the capital. I work with constitutional law and natives of the state and everything. And I think you're using a good common approach on this. I think you should emphasize too. Last night, that Washington State militia leader said that they're not following what the militia believes in, even. And here's another little side on that. Last fall, the local police and sheriff brought in the head of the Montana militia from western Montana to advise them what to do with these freemen. He went into the freemen's area, and they absolutely do not believe in the law, as you know, state and federal. So he came out and advised the law enforcement people to cut off electricity and to get them out that way, right? And they were so upset in the Freeman that they put a warrant out on him, like they did everyone else.
 
 [02:07:37] Art Bell:  
 That's what I heard.
 
 [02:07:38] Caller 14 (Bob):  
-Yeah, so that's kind of a an interesting twist too. But you know, this sort of hysteria has been in northern Idaho mainly, and the the group that really watches this is the Southern Poverty Law Center out of Atlanta, Georgia, on all these hate groups in the United States. But this is a very small number. The main thing I like to say is that this doesn't represent, you know, any significant portion of Montana's thinking.
+Yeah, so that's kind of a an interesting twist too. But you know, this sort of hysteria has been in northern Idaho mainly, and the group that really watches this is the Southern Poverty Law Center out of Atlanta, Georgia, on all these hate groups in the United States. But this is a very small number. The main thing I like to say is that this doesn't represent, you know, any significant portion of Montana's thinking.
 
 [02:08:02] Art Bell:  
-No, it does not. And what though is dangerous about it is that America is kind of on a hair trigger right now because of what has happened in the past, and a lot of people around the country, not in Montana, mind you, but around the country, are seeing this as just one more Waco, one more Ruby Ridge, and they're not listening. They they've just got anti-government fever, and no matter what anybody says. I had Chuck on here a little while ago. He's been following and preaching about Waco now ever since, with with some good cause. Even he doesn't believe what he's hearing. He's saying, well, these people in Montana are just part of the the greater American press that's making these people in Devils so that they can pull in the tanks, you know.
+No, it does not. And what though is dangerous about it is that America is kind of on a hair trigger right now because of what has happened in the past, and a lot of people around the country, not in Montana, mind you, but around the country, are seeing this as just one more Waco, one more Ruby Ridge, and they're not listening. They've just got anti-government fever, and no matter what anybody says. I had Chuck on here a little while ago. He's been following and preaching about Waco now ever since, with some good cause. Even he doesn't believe what he's hearing. He's saying, well, these people in Montana are just part of the greater American press that's making these people into devils so that they can pull in the tanks, you know.
 
 [02:08:53] Caller 14 (Bob):  
 Okay, but I think you can lessen the tension on this and have everyone on both sides not leap to judgment on this thing until we can. see what can be done over there, and it shouldn't trigger all these insecurities over these other areas and these other emotional issues and things like that. Over the Montana legislature last time, which I will say is both houses are controlled by Republicans, they passed a bill to the Senate to the governor that every federal agent from that comes into Montana must register with the county officers before they can investigate anyone.
@@ -1789,7 +1798,7 @@ Okay, but I think you can lessen the tension on this and have everyone on both s
 Right.
 
 [02:09:27] Caller 14 (Bob):  
-And the governor vetoed that, but you know that's a sort of mentality that encouraged these people, I think, to to go on this anti-government thing. And I think real hate radio has facilitated a lot of this ferment too, which is unfortunate. And we've got to cleanse our system out of that. I think the government isn't the enemy in this country, and it's really sad to see that occur.
+And the governor vetoed that, but you know that's a sort of mentality that encouraged these people, I think, to go on this anti-government thing. And I think real hate radio has facilitated a lot of this ferment too, which is unfortunate. And we've got to cleanse our system out of that. I think the government isn't the enemy in this country, and it's really sad to see that occur.
 
 [02:09:49] Art Bell:  
 I agree.
@@ -1807,7 +1816,7 @@ And we have more movie stars than freemen, so don't worry about this.
 Okay. Thank you. By the way, I well, I saw a movie yesterday. I'm going to stop right in the middle of all this, and I'm going to recommend a movie to you. And I don't recommend many. I've recommended perhaps three or four in the years I've done radio. And yesterday I saw one that set me back. It was the most dramatic, incredible presentation of any movie of the genre I've ever seen. It was called Seven. Just what I needed yesterday morning. I happened to have it. I had heard, I think, on the recommendation of one of you in the audience, that it was a good movie, and it just appeared in the rental market. So, on the recommendation of somebody in the audience here a few days ago, I rented Seven, and I was blown away, absolutely, positively blown away. As far as I'm concerned, the acting in that movie, and I'm not going to give away what it was about, except to say it was about a serial killer. Now, there have been many movies done about serial killers, and you probably roll your eyes and say, " Oh God, not another one of those." Well, it's not another one of those. Seven was unique, different, intellectual, challenging, frightening, and kept you on the edge of your seat every second you watched it. It's one of the best movies I've seen in years. Do yourself a favor, go to your video store and rent Seven. The movie called Seven. Let me know what you think. East of the Rockies, you're on the air. Hi.
 
 [02:11:45] Caller 15 (Mike):  
-Yes, Art. This Mike in Clarksville.
+Yes, Art. This is Mike in Clarksville.
 
 [02:11:48] Art Bell:  
 Hi, Mike.
@@ -1861,16 +1870,16 @@ Last evening.
 Yes,
 
 [02:12:43] Caller 15 (Mike):  
-And they they said that there was no warrants for anybody inside, so I'm kind of curious why why are the FBI even there?
+And they said that there was no warrants for anybody inside, so I'm kind of curious why are the FBI even there?
 
 [02:12:52] Art Bell:  
-Well, I'm not sure of the status on warrants for people who are inside right now. I know there have been two. Some people say three arrested. I've lately heard only two. Schweitzer and and Petersen.
+Well, I'm not sure of the status on warrants for people who are inside right now. I know there have been two. Some people say three arrested. I've lately heard only two. Schweitzer and Petersen.
 
 [02:13:11] Caller 15 (Mike):  
 Yes.
 
 [02:13:12] Art Bell:  
-So I don't know the status, legal status of those who are who remain inside. I. I can't tell you. All I can tell you is that. As a matter of fact, that's a very very good question, and I I will pursue that. We'll find somebody who can tell us that. All right.
+So I don't know the status, legal status of those who are who remain inside. I. I can't tell you. All I can tell you is that. As a matter of fact, that's a very very good question, and I will pursue that. We'll find somebody who can tell us that. All right.
 
 [02:13:31] Caller 15 (Mike):  
 All right.
@@ -1885,10 +1894,10 @@ And oh, one more thing.
 Yes.
 
 [02:13:33] Caller 15 (Mike):  
-I was kind of wondering if why didn't the sheriff just go go about it the
+I was kind of wondering if why didn't the sheriff just go about it the way
 
 [02:13:40] Art Bell:  
-Way they were about to, sir?
+They were about to, sir?
 
 [02:13:42] Caller 15 (Mike):  
 They should have been.
@@ -1915,7 +1924,7 @@ Not agreeing with that. But well,
 On film, their leader has stated they are authorized to shoot anyone who resists them. They tried to buy a million dollars worth of weapons and ammo with a bad check.
 
 [02:14:48] Caller 15 (Mike):  
-Yes, I don't, I don't, I don't agree with that either. You don't, as far as bad checks go, that's that's wrong.
+Yes, I don't, I don't, I don't agree with that either. You don't, as far as bad checks go, that's wrong.
 
 [02:14:55] Art Bell:  
 Uh huh. All right. Well, thank you very much for the call. It is interesting to me, again, and I'll say this again, that most of the calls that tend toward wanting to support the freemen, one way or the other, like this caller said, was looks to me like another Waco. These calls come from elsewhere. The calls that come from Montana are not in support of them at all. They're in support of the FBI being there. Now, why do you suppose that would be? Well, I've got an answer. It's because there is a lot of anti-government sentiment out there, more than you can imagine, and it's frustrated. And with regard to this particular incident, I believe it is misinformed. and it's just coming forth as it usually does. Whoosh! The government's doing this; they're automatically wrong. They're automatically baby killers. There's going to be another slaughter. It's the government doing another slaughter, just like they did at Waco. West of the Rockies, you're on the air. Hello.
@@ -1939,7 +1948,7 @@ Charlie, liberal in California.
 Hello.
 
 [02:16:18] Caller 17 (Charlie):  
-Yeah. First of all, let me just say that that I agree with your points on these individuals in Montana. I think what's what's really unfortunate is that in what a lot of people don't understand is that the actions that these people are taking are not hurting the federal government. They are hurting these people's neighbors.
+Yeah. First of all, let me just say that I agree with your points on these individuals in Montana. I think what's really unfortunate is that in what a lot of people don't understand is that the actions that these people are taking are not hurting the federal government. They are hurting these people's neighbors.
 
 [02:16:41] Art Bell:  
 That's right.
@@ -1951,16 +1960,16 @@ And they don't understand that.
 They don't understand that. As a matter of fact, to the degree that the neighbors had gone out and purchased guns themselves in self-defense, they were going to have to be part of an official posse that was going to have to go and do the job themselves with the sheriff.
 
 [02:16:56] Caller 17 (Charlie):  
-Exactly. And I think the thing of it is, is that you know, instead of these people calling themselves the free men or whatever they they call themselves, they should call themselves the free loaders, which is exactly what they are. And it's really it's really unfortunate that these people do not understand that the government the government could care less about them.
+Exactly. And I think the thing of it is, is that you know, instead of these people calling themselves the free men or whatever they call themselves, they should call themselves the free loaders, which is exactly what they are. And it's really unfortunate that these people do not understand that the government could care less about them.
 
 [02:17:17] Art Bell:  
 Well, seems like a lot of people think a lot of people seem to think it's okay to write bad checks as long as it's on the government. Now, if they personally received a bad check, they'd be screeching like a wounded owl.
 
 [02:17:30] Caller 17 (Charlie):  
-Well, exactly, and they they picture the government as this big, non feeling type of whatever thing. They but they don't understand that they are their actions are hurting people. They are making life terrible on people, and those people are not the people in Washington D.C. They're the people of Montana. That's the that's the thing that they don't under that these individuals don't understand. Although maybe they understand that and they just don't care about it. Maybe maybe they're so selfish that they care about only themselves.
+Well, exactly, and they picture the government as this big, non feeling type of whatever thing. They but they don't understand that they are their actions are hurting people. They are making life terrible on people, and those people are not the people in Washington D.C. They're the people of Montana. That's the thing that they don't under that these individuals don't understand. Although maybe they understand that and they just don't care about it. Maybe they're so selfish that they care about only themselves.
 
 [02:17:59] Art Bell:  
-Well, maybe maybe maybe they're so conditioned by some wrong things that the government has done, Charles, and we could get into a whole discussion on Waco, which I don't really want to. That they're simply being reactive, and I'm trying my best to give them real information from people in Montana.
+Well, maybe they're so conditioned by some wrong things that the government has done, Charles, and we could get into a whole discussion on Waco, which I don't really want to. That they're simply being reactive, and I'm trying my best to give them real information from people in Montana.
 
 [02:18:20] Caller 17 (Charlie):  
 Well, you know the thing about the government: the government makes terrible decisions. The government's run by human beings, and human beings make stupid decisions.
@@ -1969,7 +1978,7 @@ Well, you know the thing about the government: the government makes terrible dec
 That's correct.
 
 [02:18:29] Caller 17 (Charlie):  
-A hell of a lot, but I don't think that that that human beings necessarily are all evil, whether they're in the government or or any place else.
+A hell of a lot, but I don't think that human beings necessarily are all evil, whether they're in the government or any place else.
 
 [02:18:38] Art Bell:  
 That's correct.
@@ -1981,16 +1990,16 @@ I don't think you can say that the government itself is evil. I don't think the 
 I don't say that.
 
 [02:18:45] Caller 17 (Charlie):  
-I think there are some individuals who are just stupid who make dumb decisions, but they're everywhere. So I I don't think you should place every that these people place everything on the government and say the government is all evil. I think they're terribly wrong on that. Let me say lastly on on this guy who talks about spacefaring civilizations. Let me say that I happen to believe I happen to believe as you do in I take it this I take it from this concept though. Every single civilization will face the same type of tragedy no matter where they are, and that is that eventually their star is going to die. It's going to start to expand. The oceans are going to start to evaporate, and they are going to be faced with one decision: either to leave their planet, leave their star system, or become extinct. And eventually, our descendants are going to have who won't look anything like us, but they'll still be our descendants. Will have that same choice to make. So every single advanced technological society that survives long enough to the end of its star has to develop interstellar space travel.
+I think there are some individuals who are just stupid who make dumb decisions, but they're everywhere. So I don't think you should place every that these people place everything on the government and say the government is all evil. I think they're terribly wrong on that. Let me say lastly on this guy who talks about spacefaring civilizations. Let me say that I happen to believe as you do in I take it this I take it from this concept though. Every single civilization will face the same type of tragedy no matter where they are, and that is that eventually their star is going to die. It's going to start to expand. The oceans are going to start to evaporate, and they are going to be faced with one decision: either to leave their planet, leave their star system, or become extinct. And eventually, our descendants are going to have who won't look anything like us, but they'll still be our descendants. Will have that same choice to make. So every single advanced technological society that survives long enough to the end of its star has to develop interstellar space travel.
 
 [02:19:54] Art Bell:  
 I don't disagree.
 
 [02:19:55] Caller 17 (Charlie):  
-So I believe that they're out there. The only problem is, is though, is that these these civilizations are looking for some place to inhabit to stay. So so by that nature, which would mean that they would be rather aggressive, and that I think that that that is something
+So I believe that they're out there. The only problem is, is though, is that these civilizations are looking for some place to inhabit to stay. So by that nature, which would mean that they would be rather aggressive, and that I think that that that is something
 
 [02:20:14] Art Bell:  
-That that's entirely possible. It kills me to agree with Charlie, or to have Charlie agree with me. He is, of course, correct. Every star has a life. Talking about the one that burns up there, and eventually it will burn out. Eventually, the ongoing nuclear fission process will be exhausted, and one of several things will happen. Whatever whatever that is, it will require that we not be here at the time, and this will occur in other places as well. And again, I do happen to agree with the Brookings Institution report. If you get a chance, read it. It's up on my web page. I think I'm going to do something for myself here for a moment. I am going to put up the commercial two-way version of Vidian. So if any of you out there happen to already have installed, and I know there are a number, the two-way version of Vidian, call now. And not only will you see me, but if it's operating properly, I will see you. So for the next, oh I don't know, 30 minutes. If you've got just the demo version, do not call. It will not connect. If you've got the full two-way version and have your camera hooked up, then call my Vidian number, the same one I've been using for the demo. And I've got the full two-way version on right now, and I would be able to see you as well. That would be really cool. All of you have been able to look at me for so long, and I've been unable to look back. I would love a chance to be able to look back. So, if you've got the commercial version set up, give me a call, and we'll do a two way here. West of the Rockies, you're on the air. Hi.
+That's entirely possible. It kills me to agree with Charlie, or to have Charlie agree with me. He is, of course, correct. Every star has a life. Talking about the one that burns up there, and eventually it will burn out. Eventually, the ongoing nuclear fission process will be exhausted, and one of several things will happen. Whatever that is, it will require that we not be here at the time, and this will occur in other places as well. And again, I do happen to agree with the Brookings Institution report. If you get a chance, read it. It's up on my web page. I think I'm going to do something for myself here for a moment. I am going to put up the commercial two-way version of Vidian. So if any of you out there happen to already have installed, and I know there are a number, the two-way version of Vidian, call now. And not only will you see me, but if it's operating properly, I will see you. So for the next, oh I don't know, 30 minutes. If you've got just the demo version, do not call. It will not connect. If you've got the full two-way version and have your camera hooked up, then call my Vidian number, the same one I've been using for the demo. And I've got the full two-way version on right now, and I would be able to see you as well. That would be really cool. All of you have been able to look at me for so long, and I've been unable to look back. I would love a chance to be able to look back. So, if you've got the commercial version set up, give me a call, and we'll do a two way here. West of the Rockies, you're on the air. Hi.
 
 [02:22:01] Caller 18 (Bill):  
 Hello.
@@ -2019,7 +2028,7 @@ My radio is down, and I'm calling from Montana.
 Yes, sir. Where are you in Montana?
 
 [02:22:15] Caller 18 (Bill):  
-Of Missoula.
+Missoula.
 
 [02:22:16] Art Bell:  
 Excellent.
@@ -2073,10 +2082,9 @@ No, but I will tell you this: I've been here for a year and a half, and I moved 
 All right, sir. Look, I'm going to have to leave you at this point. We're at the bottom of the hour. Thank you for the call and the info. We'll be right back.
 
 [02:24:41] Art Bell:  
-Gee, what a treat! I've got somebody on my Vidian for a change. I'm looking at them. It's Bill. Hi, Bill. You bet I see you. Bill has Bill's obviously a ham radio operator. I can see his ham ham set in the background. I can see what looks like Tahiti behind him. It's a it's a beautiful photograph he's got behind me. I don't know how he's done that. I'd like to figure that out myself. That's what I need behind me, sort of a Tahitian background. It looks like the ocean crashing in behind his ham rig there. And Bill's giving me a big smile. God, this is fun. And if I had my audio on, which I don't, I can't really put it on right now. I'm going to wire it eventually into the board. I'd let Bill talk to you. Bill I are in a teleconference right now. How totally cool! I wonder where Bill is from. Bill, hit your chat, or I'll put the chat up for you. Let me do that, and you can tell me where you are. But I'm sitting here looking at Bill with a big, broad grin on his face and his hammock behind him. And this is the first time that I've had a two-way Vidian. Just type on your keyboard, Bill, where your where you're calling from. You move that chat box if you want out of the way, and type where you're calling from. He says okay, and I wonder what city. It's hard to know where Bill could be from anywhere. I suppose this is absolutely amazing. What a beautiful, beautiful picture I'm getting. It is. Let me tell you how good this picture is. Okay, I can see every. I can see the meter on his ham rig in the background. And if I look carefully enough, I think I might be able to read it. That's how good it is. I can see the books. He's got some books stacked over behind his ham rig. I'll tell you, Bill, it's a beautiful, beautiful picture. Let's see, West Covina. Okay, Bill's in West Covina, and he's got the full two-way version of video. It's the first time I've ever put it up, and this is a real treat. You can't know how exciting this is. I mean, you guys have been watching me now for two months. The first time I've had a chance to look back at one of you. He's a good-looking guy, too. Hey, Bill. Ha ha ha ha ha ha! Cheesh! What a total treat. All right, I've got some information for you, Art. According to KOGO, a 5.3 earthquake has occurred in Ecuador at Quito. Seventeen are dead. This is from Derek in San Diego. Thank you very much. Now a little review. I'm so tickled at being able to see somebody else on video. Ah, what a kick!
+Gee, what a treat! I've got somebody on my Vidian for a change. I'm looking at them. It's Bill. Hi, Bill. You bet I see you. Bill has Bill's obviously a ham radio operator. I can see his ham set in the background. I can see what looks like Tahiti behind him. It's a beautiful photograph he's got behind me. I don't know how he's done that. I'd like to figure that out myself. That's what I need behind me, sort of a Tahitian background. It looks like the ocean crashing in behind his ham rig there. And Bill's giving me a big smile. God, this is fun. And if I had my audio on, which I don't, I can't really put it on right now. I'm going to wire it eventually into the board. I'd let Bill talk to you. Bill I are in a teleconference right now. How totally cool! I wonder where Bill is from. Bill, hit your chat, or I'll put the chat up for you. Let me do that, and you can tell me where you are. But I'm sitting here looking at Bill with a big, broad grin on his face and his ham rig behind him. And this is the first time that I've had a two-way Vidian. Just type on your keyboard, Bill, where you're calling from. You move that chat box if you want out of the way, and type where you're calling from. He says okay, and I wonder what city. It's hard to know where Bill could be from anywhere. I suppose this is absolutely amazing. What a beautiful, beautiful picture I'm getting. It is. Let me tell you how good this picture is. Okay, I can see every. I can see the meter on his ham rig in the background. And if I look carefully enough, I think I might be able to read it. That's how good it is. I can see the books. He's got some books stacked over behind his ham rig. I'll tell you, Bill, it's a beautiful, beautiful picture. Let's see, West Covina. Okay, Bill's in West Covina, and he's got the full two-way version of video. It's the first time I've ever put it up, and this is a real treat. You can't know how exciting this is. I mean, you guys have been watching me now for two months. The first time I've had a chance to look back at one of you. He's a good-looking guy, too. Hey, Bill. Ha ha ha ha ha ha! Cheesh! What a total treat. All right, I've got some information for you, Art. According to KOGO, a 5.3 earthquake has occurred in Ecuador at Quito. Seventeen are dead. This is from Derek in San Diego. Thank you very much. Now a little review. I'm so tickled at being able to see somebody else on video. Ah, what a kick!
 
-[02:27:25] Art Bell:  
-I'll leave it up for the. Well, maybe I'll leave it up for a couple of hours, even after I'm off the air, for those of you that have the full two commercial commercial two way version of video. God, this is a kick! If you want the commercial two way version, I'm going to be going completely to the two way version. I would guess. Oh, in about three more weeks, and I just thought I'd throw it up tonight for the fun of it and see if I could draw somebody in who had the two-way version. Sure enough, I did. What a kick! Sheesh, Mr. Bell, what's the problem here? Do you have rocks in your head or what? My wife and I seen the movie Seven. Have seen, I would say, movie Seven, and we both agreed it was a total piece of crap. What a waste of time and film! Not to mention the money we spent on a Saturday night date. It's films like that which make our communities and youth into the animals they turn out to be. In nearly all cases, we agree with you. Don't have a clue to what possibly you could have seen in that piece of trash, there are plenty of good, decent movies to advertise. Pick a movie with taste to talk about and encourage people to see. Use your head, think. David in Eagle Point, Oregon, and I will say this, and I'll say it again: Seven is one of the best movies I've ever seen in my whole life. All right, let me be very, very clear about that. It's one of the best movies I've seen in my whole life. So I disagree with you, my friend. But I will issue a warning, which Dan in Eugene, Oregon, also says: Art the movie Seven makes Silence of the Lambs look like The Wizard of Oz. You'd better warn your listeners: the film is very disturbing and not for all tastes.It affected me like no other film since the original * Night of the Living Dead* did when I was very young. Well, I wouldn't compare it in any way to * Night of the Living Dead*. However, I guess I am not as affected by. You know, I don't want to go into. I don't want to ruin the movie for anybody, so I don't want to go into the plot and to discuss the nature of the violence in it. And there certainly is violence. It's about a serial killer, but it's not like any other movie you've ever seen. I guarantee. About a serial killer, the focus. I just can't do it without giving away the plot, and I don't want to do that. But the acting was class A triple plus. I guess it depends on how you look at it. Or this art. I just heard you raving as well. You should about the film Seven. I happen to have an extra copy of the original script. If you would like a copy, would I like a copy? Would I like a copy? Oh, I would. I'd find a way to frame it or something. I'm listening to the show now. So if you say yes, you want it. Yes, I want it. And give me the post office box to ship it to. I'll be glad to get it out to you tomorrow. Sure. My address is post office box four seven five five four seven five five. In fact, I'll give you the whole address after I finish reading your fax. I'm a writer here in Hollywood, and I do all of my writing at night while the mundanes sleep. There are many times I thank the gods for your intellect and programming keep the juices flowing, so to speak. Another video I think you'd enjoy is the prophecy. I happen to have a post-production copy of the original film when it was titled God's Army. Christopher Walken plays the archangel Gabriel, but I guarantee you it's like you would never have dreamed of in a hundred lifetimes. It'll keep you going almost as well as Seven. Take care. I'll be listening. Oh yes. Are you kidding? These are both down my alley. To have a copy of the script of Seven, I would be honored. Seven was A remarkable, remarkable piece of work that I do not in any way consider to have been a display, as obviously of facts. Or in Oregon, did a gratuitous display of violence. It wasn't that, not in my opinion. Maybe it was in the mood you're in when you saw it or something. But I have never been held as much on the edge of my seat as I was with Seven. God, it was remarkable, just remarkable.
+I'll leave it up for the. Well, maybe I'll leave it up for a couple of hours, even after I'm off the air, for those of you that have the full two commercial commercial two way version of video. God, this is a kick! If you want the commercial two way version, I'm going to be going completely to the two way version. I would guess. Oh, in about three more weeks, and I just thought I'd throw it up tonight for the fun of it and see if I could draw somebody in who had the two-way version. Sure enough, I did. What a kick! Sheesh, Mr. Bell, what's the problem here? Do you have rocks in your head or what? My wife and I seen the movie Seven. Have seen, I would say, movie Seven, and we both agreed it was a total piece of crap. What a waste of time and film! Not to mention the money we spent on a Saturday night date. It's films like that which make our communities and youth into the animals they turn out to be. In nearly all cases, we agree with you. Don't have a clue to what possibly you could have seen in that piece of trash, there are plenty of good, decent movies to advertise. Pick a movie with taste to talk about and encourage people to see. Use your head, think. David in Eagle Point, Oregon, and I will say this, and I'll say it again: Seven is one of the best movies I've ever seen in my whole life. All right, let me be very, very clear about that. It's one of the best movies I've seen in my whole life. So I disagree with you, my friend. But I will issue a warning, which Dan in Eugene, Oregon, also says: Art the movie Seven makes Silence of the Lambs look like The Wizard of Oz. You'd better warn your listeners: the film is very disturbing and not for all tastes. It affected me like no other film since the original *Night of the Living Dead* did when I was very young. Well, I wouldn't compare it in any way to *Night of the Living Dead*. However, I guess I am not as affected by. You know, I don't want to go into. I don't want to ruin the movie for anybody, so I don't want to go into the plot and to discuss the nature of the violence in it. And there certainly is violence. It's about a serial killer, but it's not like any other movie you've ever seen. I guarantee. About a serial killer, the focus. I just can't do it without giving away the plot, and I don't want to do that. But the acting was class A triple plus. I guess it depends on how you look at it. Or this art. I just heard you raving as well. You should about the film Seven. I happen to have an extra copy of the original script. If you would like a copy, would I like a copy? Would I like a copy? Oh, I would. I'd find a way to frame it or something. I'm listening to the show now. So if you say yes, you want it. Yes, I want it. And give me the post office box to ship it to. I'll be glad to get it out to you tomorrow. Sure. My address is post office box four seven five five four seven five five. In fact, I'll give you the whole address after I finish reading your fax. I'm a writer here in Hollywood, and I do all of my writing at night while the mundanes sleep. There are many times I thank the gods for your intellect and programming keep the juices flowing, so to speak. Another video I think you'd enjoy is The Prophecy. I happen to have a post-production copy of the original film when it was titled God's Army. Christopher Walken plays the archangel Gabriel, but I guarantee you it's like you would never have dreamed of in a hundred lifetimes. It'll keep you going almost as well as Seven. Take care. I'll be listening. Oh yes. Are you kidding? These are both down my alley. To have a copy of the script of Seven, I would be honored. Seven was A remarkable, remarkable piece of work that I do not in any way consider to have been a display, as obviously of facts. Or in Oregon, did a gratuitous display of violence. It wasn't that, not in my opinion. Maybe it was in the mood you're in when you saw it or something. But I have never been held as much on the edge of my seat as I was with Seven. God, it was remarkable, just remarkable.
 
 West of the Rockies, you're on the air. Hello.
 
@@ -2099,10 +2107,10 @@ I know the writer of that movie pretty well, Andy Walker.
 Really?
 
 [02:32:33] Caller 19:  
-Yeah, I played cards with him a couple times, and and believe it or not, he is one of the the funniest, wittiest guys that you can imagine.
+Yeah, I played cards with him a couple times, and believe it or not, he is one of the funniest, wittiest guys that you can imagine.
 
 [02:32:42] Art Bell:  
-Well, you'd have to be a great intellect to to write that. I, you know, it was it was astounding. I thought. Now, I do give that warning, and and I'm sure you would agree with me. It's not going to be to everybody's taste.
+Well, you'd have to be a great intellect to write that. I, you know, it was astounding. I thought. Now, I do give that warning, and I'm sure you would agree with me. It's not going to be to everybody's taste.
 
 [02:32:55] Caller 19:  
 Oh, definitely. It's more of a you know people kind of they walk out of it and they don't quite know what to think. It's almost a movie they have to watch twice. But it basically is just a psychological thriller.
@@ -2125,7 +2133,7 @@ And the ending is. I'm just going to say the ending really surprised me.
 Yes, well that's why you can say because
 
 [02:33:25] Caller 19:  
-We were we were sitting around one night and you know we're asking Andy, well how's Seven going? He goes, well I'm still there, Brad Pitt and Morgan Freeman and blah blah, and it's going real well and you know the whole production is going great and he goes, we're just filming the ending today and even even the actors were just freaked out, you know, by the whole thing.
+We were sitting around one night and you know we're asking Andy, well how's Seven going? He goes, well I'm still there, Brad Pitt and Morgan Freeman and blah blah, and it's going real well and you know the whole production is going great and he goes, we're just filming the ending today and even the actors were just freaked out, you know, by the whole thing.
 
 [02:33:44] Art Bell:  
 Sure.
@@ -2137,16 +2145,16 @@ The way ended like that.
 I can believe it.
 
 [02:33:47] Caller 19:  
-Yeah, yeah. So I just want to let you know he's he's really a funny guy.
+Yeah, yeah. So I just want to let you know he's really a funny guy.
 
 [02:33:51] Art Bell:  
-Well, I I thought it was a tremendous movie, and if you know him, tell him I said it was absolutely astounding.
+Well, I thought it was a tremendous movie, and if you know him, tell him I said it was absolutely astounding.
 
 [02:33:56] Caller 19:  
 I'll let him know that.
 
 [02:33:57] Art Bell:  
-Thank you. I am rarely rarely blown away by movies. I mean, just flat blown away. This movie was so intense. I'm not kidding you, folks. I had to stop it about three times and just take a rest. I literally had to stop the movie and take a rest. You know, it was so intense that I just really couldn't go on with it. So I would stop it, take a little rest, and come back to it. And I I've seen it all. Believe me, I I collect movies. Wildcard line, you're on the air. Hi.
+Thank you. I am rarely rarely blown away by movies. I mean, just flat blown away. This movie was so intense. I'm not kidding you, folks. I had to stop it about three times and just take a rest. I literally had to stop the movie and take a rest. You know, it was so intense that I just really couldn't go on with it. So I would stop it, take a little rest, and come back to it. And I've seen it all. Believe me, I collect movies. Wildcard line, you're on the air. Hi.
 
 [02:34:32] Caller 20 (Rio):  
 How you doing? Okay. This is Rio from California.
@@ -2167,7 +2175,7 @@ Oh, I have something that might support that.
 Okay.
 
 [02:35:04] Caller 20 (Rio):  
-Let me see. In eighty-seven, not eighty-nine. Yes. Newsweek, a Newsweek article called. Excuse me, I'm a little nervous here. Called “In Search of Eve.” Have you have you seen that?
+Let me see. In eighty-seven, not eighty-nine. Yes. Newsweek, a Newsweek article called. Excuse me, I'm a little nervous here. Called “In Search of Eve.” Have you seen that?
 
 [02:35:19] Art Bell:  
 Not yet. Sounds interesting.
@@ -2185,84 +2193,84 @@ And they said they come to no other conclusion that Eve had to be black because 
 What got to me was the suggestion that whites have come from other planets and are descendant of the Nordics, and actually are aliens.
 
 [02:36:12] Caller 20 (Rio):  
-Yeah, that that sounds a little bit far-fetched for me. I I don't know what to think about that. But when he mentioned the part about brown-skinned people being the originals, race of planet Earth, that made me right there, right away. That brought back the article. It was a cover story too. Name of it was " In Search of Eve." It was Newsweek.
+Yeah, that sounds a little bit far-fetched for me. I don't know what to think about that. But when he mentioned the part about brown-skinned people being the originals, race of planet Earth, that made me right there, right away. That brought back the article. It was a cover story too. Name of it was " In Search of Eve." It was Newsweek.
 
 [02:36:37] Art Bell:  
-I'm gonna I'm gonna have to get it and read it. I I can do that. I'll simply grab it online. I I thank you for the call, my friend. You take care, and I'll follow up on that and read the article. And I said said this the other night. Was that on Dreamland? I think it was on Dreamland. The suggestion that the white people are descendant, or about two thirds of them, I believe it was, are descendant of the Nordics, meaning not Nordic as we think of it, but Nordic as in aliens from another planet. And that the actual inhabitants of Earth are brown and black skinned, which to which I thought about that for a few moments, and I thought, gee, I'm an alien, married to an Earth chick. Gotta remember my wife is part Oriental, part Puerto Rican, part Hawaiian, part Chinese, so she has to be an Earth chick, right? So I'm an alien married to an Earth chick. West of the Rockies, you're on the air. Hello,
+I'm gonna have to get it and read it. I can do that. I'll simply grab it online. I thank you for the call, my friend. You take care, and I'll follow up on that and read the article. And I said this the other night. Was that on Dreamland? I think it was on Dreamland. The suggestion that the white people are descendant, or about two thirds of them, I believe it was, are descendant of the Nordics, meaning not Nordic as we think of it, but Nordic as in aliens from another planet. And that the actual inhabitants of Earth are brown and black skinned, which to which I thought about that for a few moments, and I thought, gee, I'm an alien, married to an Earth chick. Gotta remember my wife is part Oriental, part Puerto Rican, part Hawaiian, part Chinese, so she has to be an Earth chick, right? So I'm an alien married to an Earth chick. West of the Rockies, you're on the air. Hello,
 
-[02:37:38] Caller 21 (Mitch the Magic Christian):  
+[02:37:38] Caller 21 (Mitch):  
 Art.
 
 [02:37:38] Art Bell:  
 Yes.
 
-[02:37:39] Caller 21 (Mitch the Magic Christian):  
+[02:37:39] Caller 21 (Mitch):  
 Have you released the West of the Rockies line?
 
 [02:37:41] Art Bell:  
 Ah, yes.
 
-[02:37:42] Caller 21 (Mitch the Magic Christian):  
+[02:37:42] Caller 21 (Mitch):  
 Okay, this is Mitch, the Magic Christian, calling you from beautiful Ventura by the sea.
 
 [02:37:46] Art Bell:  
 Okay.
 
-[02:37:46] Caller 21 (Mitch the Magic Christian):  
+[02:37:46] Caller 21 (Mitch):  
 And beautiful coastal Southern California.
 
 [02:37:49] Art Bell:  
 Uh huh.
 
-[02:37:49] Caller 21 (Mitch the Magic Christian):  
-Yeah, the information that you had with Richard this evening was intriguing. It's really a bonus, I think, that he's enlisted the alliance of Sarah McClendon. I think that'll be a a big plus in the future.
+[02:37:49] Caller 21 (Mitch):  
+Yeah, the information that you had with Richard this evening was intriguing. It's really a bonus, I think, that he's enlisted the alliance of Sarah McClendon. I think that'll be a big plus in the future.
 
 [02:38:02] Art Bell:  
-I quite agree, and I also thought the additional evidence that he's come upon is very important. You might imagine a photographic anomaly, or even a group of them, but when you take the same frame and document document the same thing.
+I quite agree, and I also thought the additional evidence that he's come upon is very important. You might imagine a photographic anomaly, or even a group of them, but when you take the same frame and document the same thing.
 
-[02:38:18] Caller 21 (Mitch the Magic Christian):  
+[02:38:18] Caller 21 (Mitch):  
 Two different sources, yeah.
 
 [02:38:19] Art Bell:  
 From a different geographic location, that is not a photographic anomaly.
 
-[02:38:23] Caller 21 (Mitch the Magic Christian):  
+[02:38:23] Caller 21 (Mitch):  
 Exactly. Have you seen that piece of film that has been spoken about?
 
 [02:38:27] Art Bell:  
 No.
 
-[02:38:28] Caller 21 (Mitch the Magic Christian):  
+[02:38:28] Caller 21 (Mitch):  
 Boy, that sounds like I mean, you had a caller a couple days ago that called you about that. That I think he flew back and was at the press conference.
 
 [02:38:34] Art Bell:  
 Yes.
 
-[02:38:35] Caller 21 (Mitch the Magic Christian):  
+[02:38:35] Caller 21 (Mitch):  
 And then he said he was a friend of Richard's and had seen, I think, privately,
 
 [02:38:38] Art Bell:  
 Right,
 
-[02:38:39] Caller 21 (Mitch the Magic Christian):  
+[02:38:39] Caller 21 (Mitch):  
 That film, and he said it was mind blowing.
 
 [02:38:40] Art Bell:  
 I know. I want to see it.
 
-[02:38:42] Caller 21 (Mitch the Magic Christian):  
+[02:38:42] Caller 21 (Mitch):  
 Well, I tell you what, it's going to be a slow juggernaut in the press. It seems because it seems like they're resistant.
 
 [02:38:48] Art Bell:  
 Of course, of course.
 
-[02:38:49] Caller 21 (Mitch the Magic Christian):  
+[02:38:49] Caller 21 (Mitch):  
 But it doesn't seem like they're going to be able to stop this slowly building juggernaut from eventually rolling over them.
 
 [02:38:56] Art Bell:  
 I quite agree. Okay.
 
-[02:38:59] Caller 21 (Mitch the Magic Christian):  
+[02:38:59] Caller 21 (Mitch):  
 Well, I just thought I checked in, Art, and tell you to keep up the good work.
 
 [02:39:02] Art Bell:  
@@ -2302,7 +2310,7 @@ Well, that is yet to be officially determined. I guess they are charged.
 Well, that's what I think they are.
 
 [02:39:53] Art Bell:  
-And by the way, to answer to answer a question for an earlier caller, there are two apparently two men still inside that have warrants for their arrest. and there were three men arrested originally. The third, well, I don't need to name him, but there are two men still in there that have warrants out.
+And by the way, to answer a question for an earlier caller, there are two apparently two men still inside that have warrants for their arrest. and there were three men arrested originally. The third, well, I don't need to name him, but there are two men still in there that have warrants out.
 
 [02:40:14] Caller 22:  
 Can I ask you another question?
@@ -2332,10 +2340,7 @@ A receiver or a?
 I just bought a receiver. It's a great big radio. It's got an antenna tuner on it. It's it goes from way down below. I think all the way up to forty megahertz.
 
 [02:40:40] Art Bell:  
-All right. Do you?
-
-[02:40:42] Art Bell:  
-But
+All right. Do you? But
 
 [02:40:42] Caller 22:  
 It says it was made in nineteen forty-seven.
@@ -2356,25 +2361,25 @@ Well, this one's got the top. You open up, and it's got nine tubes inside.
 Nine tubes. Yeah.
 
 [02:40:58] Caller 22:  
-And it's really a nice, nice little radio. That's that's what I'm listening to you on.
+And it's really a nice, nice little radio. That's what I'm listening to you on.
 
 [02:41:02] Art Bell:  
 Well, excellent. It's a good radio. It's I had it. It was the NCX series. Yes. Is that what yours is?
 
 [02:41:11] Caller 22:  
-Yeah, it's that series, but I don't think the guy realized what he had, and you know, for a hundred bucks, I I had to buy it. You know, it worked. I plugged it in, and and it's really got a good tone to it. It's got you can put earphones on it and everything. It's really a nice radio.
+Yeah, it's that series, but I don't think the guy realized what he had, and you know, for a hundred bucks, I had to buy it. You know, it worked. I plugged it in, and it's really got a good tone to it. It's got you can put earphones on it and everything. It's really a nice radio.
 
 [02:41:28] Art Bell:  
 Well, you bring back memories to me, my friend.
 
 [02:41:31] Caller 22:  
-Well, I love old radios, and that's what I do. I collect old radios, and that's that's just stuff. But I hear you always talk about. I'm going to have to talk to you sometime. Of course, I can't give my callers over the air, but.
+Well, I love old radios, and that's what I do. I collect old radios, and that's that's just stuff. But I hear you always talk about. I'm going to have to talk to you sometime. Of course, I can't give my call letters over the air, but.
 
 [02:41:42] Art Bell:  
 Well, please don't. But
 
 [02:41:43] Caller 22:  
-Sometimes I sometimes I will catch you on what what do you run usually? Yeah, thirty thirty five twenty two or somewhere in that area.
+Sometimes I will catch you on what do you run usually? Yeah, thirty thirty five twenty two or somewhere in that area.
 
 [02:41:50] Art Bell:  
 No, you'll find me up around thirty eight eighty five.
@@ -2386,7 +2391,7 @@ Thirty eight eighty five. How often do you get on?
 Well, how does about ten minutes from now sound?
 
 [02:41:58] Caller 22:  
-That would sound good, but I'm wondering if I can hear you from from Leavenworth to.
+That would sound good, but I'm wondering if I can hear you from Leavenworth to.
 
 [02:42:02] Art Bell:  
 Oh, that's right, that's right, Leavenworth, huh?
@@ -2425,7 +2430,7 @@ No, that's not true. Well, that's not quite true. In other words,
 It just seems that he's so dry. He doesn't. To me, he doesn't seem like he's got the spunk that Bill Clinton's got.
 
 [02:42:41] Art Bell:  
-Well, maybe he'll rise to the occasion. Listen, I've got to run. You bring back memories. I'll yeah I'll jump on 38.85 here. You give me about five or ten minutes after the show and I'll come up on frequency. I have no idea what kind of condition the band is in, but that brought back memories. An NCX three I think is what I had. That's a long time ago. I was KR6BK on the island of Okinawa. I was considered to be rare DXN and I had an NCX three that I operated on the island and talked back stateside all the time with that thing. Great little radios. It's all ham radio talk. I'll jump on there 38.85 after the show, but you've got to give me a few minutes to get get prepared. All right, let me see where am I going. Let's do it again. East of the Rockies, you're on the air. Good morning.
+Well, maybe he'll rise to the occasion. Listen, I've got to run. You bring back memories. I'll yeah I'll jump on 38.85 here. You give me about five or ten minutes after the show and I'll come up on frequency. I have no idea what kind of condition the band is in, but that brought back memories. An NCX three I think is what I had. That's a long time ago. I was KR6BK on the island of Okinawa. I was considered to be rare DXN and I had an NCX three that I operated on the island and talked back stateside all the time with that thing. Great little radios. It's all ham radio talk. I'll jump on there 38.85 after the show, but you've got to give me a few minutes to get prepared. All right, let me see where am I going. Let's do it again. East of the Rockies, you're on the air. Good morning.
 
 [02:43:33] Caller 23 (Andrew):  
 Good morning. This is Andrew. Listen to KSD in St. Louis.
@@ -2440,7 +2445,7 @@ Hi. Yes, I appreciate you trying to keep have people keep cool heads with this i
 I just want to prevent misinformation. That's all. And boy, there's a lot of it out there right now.
 
 [02:43:53] Caller 23 (Andrew):  
-Okay, and I'm thinking that as far as the release of the the photographs and all that by Richard C. Hoagland, I think they're going to fight that tooth and nail. But because I think if the reality comes out that there is life out there, they'll do more than I think they're going to lose their grip on power. I think the way that things are set up, they haven't put into their equation or their computer. What if we find out that they've been lying to us for all this time? You know, I think we're going to lose faith in them.
+Okay, and I'm thinking that as far as the release of the photographs and all that by Richard C. Hoagland, I think they're going to fight that tooth and nail. But because I think if the reality comes out that there is life out there, they'll do more than I think they're going to lose their grip on power. I think the way that things are set up, they haven't put into their equation or their computer. What if we find out that they've been lying to us for all this time? You know, I think we're going to lose faith in them.
 
 [02:44:27] Art Bell:  
 Well, I'm not so sure that that would cause a collapse because we found out, for example, they fed radiation to children, pregnant women in some cases. That's a big lie. It went on for a long time, right?
