@@ -2674,31 +2674,31 @@ And here we are trying to learn how to operate, trying to allow our consciousnes
 [02:12:19] Art Bell:  
 Yes. So, Wildcard line, you're on the air with Pamela Reynolds. Hi.
 
-[02:12:25] Caller 12 (Adam Collins):  
+[02:12:25] Caller 12 (Adam):  
 Yes. Hi, Art. How are you?
 
 [02:12:27] Art Bell:  
 Okay, sir.
 
-[02:12:27] Caller 12 (Adam Collins):  
-Hello to you, Pam, too. My name is Adam Collins from L.A. Yeah. What struck me the most about what she said was the downloading of information.
+[02:12:27] Caller 12 (Adam):  
+Hello to you, Pam, too. My name is Adam calling from L.A. Yeah. What struck me the most about what she said was the downloading of information.
 
 [02:12:36] Art Bell:  
 Yes.
 
-[02:12:36] Caller 12 (Adam Collins):  
+[02:12:36] Caller 12 (Adam):  
 And how I mean, I've been listening to your show now a couple weeks, so I'm brand new, but I heard the Sean David Morton show.
 
 [02:12:44] Art Bell:  
 Yes.
 
-[02:12:44] Caller 12 (Adam Collins):  
+[02:12:44] Caller 12 (Adam):  
 On the remote viewing, and a lot of what she said ties into that.
 
 [02:12:47] Art Bell:  
 Yes,
 
-[02:12:48] Caller 12 (Adam Collins):  
+[02:12:48] Caller 12 (Adam):  
 My question was, when this downloading, this like open-mindedness, Pam, is this something that's continual now?
 
 [02:12:55] Pamela Reynolds:  
@@ -2710,7 +2710,7 @@ And some of this information, then, as time goes on, is becoming more clear to y
 [02:13:26] Pamela Reynolds:  
 Exactly, exactly. It seems to pop up as I need it.
 
-[02:13:30] Caller 12 (Adam Collins):  
+[02:13:30] Caller 12 (Adam):  
 That's yeah. That was my other question: was how clear is it? It's like when you have a dream when you're awake. Immediately, you have this very vivid you know image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite. Exactly. Whereas you show you, it's sort of like you took a picture and now you're able to examine the details of the picture.
 
 [02:13:48] Pamela Reynolds:  
@@ -2719,13 +2719,13 @@ And it's all as if it's happening right now. It's not a memory of an event that 
 [02:13:57] Art Bell:  
 That's
 
-[02:13:58] Caller 12 (Adam Collins):  
+[02:13:58] Caller 12 (Adam):  
 Really really fascinating.
 
 [02:13:59] Art Bell:  
 Yeah, it is. It is. Go ahead.
 
-[02:14:02] Caller 12 (Adam Collins):  
+[02:14:02] Caller 12 (Adam):  
 I'm sorry. No. Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about, and Dannion and others.
 
 [02:14:18] Art Bell:  
