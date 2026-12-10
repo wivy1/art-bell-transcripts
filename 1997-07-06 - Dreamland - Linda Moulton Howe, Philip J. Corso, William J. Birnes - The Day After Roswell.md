@@ -410,7 +410,7 @@ It came from Roswell. Roswell. Now, when we moved to the integrated circuit, the
 Right.
 
 [01:15:20] Philip J. Corso:  
-He said any scientists are working on it. Right. Get plan of action on how we're going to do all this. So if I can help me plan to do it to him here, okay. Then we would find scientists and people who are working in that area, particular area, and we would infuse in there Ronald research and development proposals, not the item itself, but proposals describing it. These are supposed to be normal R and D, weekend type operations.
+He said, any scientists that are working on it, write me a plan of action on how we're going to do all this. So I finally came up with a plan and gave it to him here, located, and we would find scientists and people who were working in that area, particular area, and we would infuse in there normal research and development proposals, not the item itself, but proposals describing it. These are supposed to be normal R and D type operations.
 
 [01:15:52] Art Bell:  
 In other words, you would come up with a proposal that would suggest, for example, what about the concept of developing an integrated circuit, an IC circuit?
