@@ -19,43 +19,43 @@ Now, stopping a loaded semi on an ice glazed road is one thing no trucker will d
 
 And Mark, if you would like to get hold of me and talk on the air about this, I would love to speak with you. All right. Why don't we do open lines for the balance of this particular hour, and then, as I said, it's going to be, I think, very very interesting to hear an astronomer speak on the subject of aliens, an alien spacecraft. You don't frequently get an astronomer to do that. Actually, this one has written some books on the subject, so it should be pretty interesting. Here we go. First-time caller line. You're on the air. Hello.
 
-[00:12:20] Caller 1 (Joe Callis):  
+[00:12:20] Caller 1 (Joe):  
 Hey, you are.
 
 [00:12:20] Art Bell:  
 Hey, sir.
 
-[00:12:21] Caller 1 (Joe Callis):  
-This is Joe Callis in Jackson, Mississippi.
+[00:12:21] Caller 1 (Joe):  
+This is Joe calling from Jackson, Mississippi.
 
 [00:12:23] Art Bell:  
 Yes, sir.
 
-[00:12:24] Caller 1 (Joe Callis):  
+[00:12:24] Caller 1 (Joe):  
 I've been listening to you for about six years.
 
 [00:12:26] Art Bell:  
 Well, thank you.
 
-[00:12:27] Caller 1 (Joe Callis):  
+[00:12:27] Caller 1 (Joe):  
 I've got a request for you.
 
 [00:12:29] Art Bell:  
 Okay.
 
-[00:12:29] Caller 1 (Joe Callis):  
+[00:12:29] Caller 1 (Joe):  
 On the show you did on the fourth, your open lines, you talked of a story of some guys that drilled a hole into the earth.
 
 [00:12:36] Art Bell:  
 That's right.
 
-[00:12:37] Caller 1 (Joe Callis):  
+[00:12:37] Caller 1 (Joe):  
 And they played recordings and sounds.
 
 [00:12:39] Art Bell:  
 That's correct.
 
-[00:12:40] Caller 1 (Joe Callis):  
+[00:12:40] Caller 1 (Joe):  
 Could you tell that story again and play that recording?
 
 [00:12:47] Art Bell:  

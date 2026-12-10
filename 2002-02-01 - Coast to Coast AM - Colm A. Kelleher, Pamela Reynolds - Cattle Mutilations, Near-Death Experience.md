@@ -2497,37 +2497,37 @@ And here we are trying to learn how to operate, trying to allow our consciousnes
 [02:20:40] Art Bell:  
 Yes. Wild card line. You're on the air with Pam Reynolds. Hi.
 
-[02:20:45] Caller 2 (Adam Collins):  
+[02:20:45] Caller 2 (Adam):  
 Yes. Hi, Art. How are you?
 
 [02:20:47] Art Bell:  
 Okay, sir.
 
-[02:20:48] Caller 2 (Adam Collins):  
-Hello to you, Pam, too. My name is Adam Collins from L.A.
+[02:20:48] Caller 2 (Adam):  
+Hello to you, Pam, too. My name is Adam calling from L.A.
 
 [02:20:52] Art Bell:  
 Yeah.
 
-[02:20:52] Caller 2 (Adam Collins):  
+[02:20:52] Caller 2 (Adam):  
 What struck me the most about what she said was the downloading of information.
 
 [02:20:56] Art Bell:  
 Yes.
 
-[02:20:57] Caller 2 (Adam Collins):  
+[02:20:57] Caller 2 (Adam):  
 And how? I mean, I've been listening to your show now couple weeks. I'm brand new, but I heard the Sean David Morton show.
 
 [02:21:04] Art Bell:  
 Yes,
 
-[02:21:04] Caller 2 (Adam Collins):  
+[02:21:04] Caller 2 (Adam):  
 On the remote viewing, and a lot of what she said ties into that.
 
 [02:21:07] Art Bell:  
 Yes,
 
-[02:21:08] Caller 2 (Adam Collins):  
+[02:21:08] Caller 2 (Adam):  
 My question was, when this downloading, this like open mindedness, Pam, is this something that's continual?
 
 [02:21:14] Pamela Reynolds:  
@@ -2539,13 +2539,13 @@ And some of this information, then, as time goes on, is becoming more clear to y
 [02:21:46] Pamela Reynolds:  
 Exactly. It seems to pop up as I need it.
 
-[02:21:50] Caller 2 (Adam Collins):  
+[02:21:50] Caller 2 (Adam):  
 That's yeah. That was my other question: was how clear is it? It's like when you have a dream, when you when you're awake, immediately you have this very vivid, you know, image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite.
 
 [02:22:02] Pamela Reynolds:  
 Exactly.
 
-[02:22:03] Caller 2 (Adam Collins):  
+[02:22:03] Caller 2 (Adam):  
 Where as you go, you it's sort of like you took a picture, and now you're able to examine the details of the picture.
 
 [02:22:08] Pamela Reynolds:  
@@ -2554,13 +2554,13 @@ And it's all as if it's happening right now. It's not a memory of an event that 
 [02:22:17] Art Bell:  
 Huh.
 
-[02:22:18] Caller 2 (Adam Collins):  
+[02:22:18] Caller 2 (Adam):  
 That's really really fascinating.
 
 [02:22:19] Art Bell:  
 Yeah, it is. It is. Go ahead. I'm sorry.
 
-[02:22:23] Caller 2 (Adam Collins):  
+[02:22:23] Caller 2 (Adam):  
 No. Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about,
 
 [02:22:37] Art Bell:  

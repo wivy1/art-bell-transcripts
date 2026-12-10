@@ -1723,85 +1723,85 @@ What I liked especially was the sleeping bag catching on fire.
 [02:13:13] Art Bell:  
 Ah, yes, yes. He's sleeping. I, you know, I don't think I've told that story in a whole long time. But when I'm I met my wife, there could have been no more romantic a setting than where we were. We spent the night in the desert, in the open, and in a place near Las Vegas called Red Rock Canyon, which is spectacular. I don't know whether you've ever seen the Red Rock Canyon to the west of Las Vegas, but it is spectacular. And we found a spot, you know, out among the cactus and the rocks and the desert and the hills, and we laid out sleeping bags-no, let's be honest, sleeping bag-and started a little campfire to keep our feet warm. Well, as we were in the middle of really getting to know each other really well, she said, "I believe first, my feet are hot." And to which I probably replied, "Yeah, I know mine too." But they actually were hot, and so we looked down. Attention drawn temporarily away from more interesting things, and God, it was on fire. Our sleeping bag was burning, and I mean really on fire. And so that motivated, you know, the adrenaline goes, and we put out the fire, stamping on it right. And this sucker really was on fire, and then resumed our former stance. And damn if the thing didn't catch it-you know, it just didn't get put out. It caught on fire again, and it-it really, it really burned. So that was the experience that caller was referring to on the international line. You're on the air. Good morning.
 
-[02:15:30] Caller 3 (Mike Callum):  
+[02:15:30] Caller 3 (Mike):  
 Good morning, Mr. Bell. Hi. How you doing today?
 
 [02:15:33] Art Bell:  
 Well, just fine. Where are you?
 
-[02:15:35] Caller 3 (Mike Callum):  
-It's Mike Callum from Saskatoon, Saskatchewan. All right. How you doing tonight? I already asked you that. Sorry. Just a quick thought here. I was listening to Dr. Michio Kaku last week.
+[02:15:35] Caller 3 (Mike):  
+It's Mike calling from Saskatoon, Saskatchewan. All right. How you doing tonight? I already asked you that. Sorry. Just a quick thought here. I was listening to Dr. Michio Kaku last week.
 
 [02:15:47] Art Bell:  
 Yes.
 
-[02:15:48] Caller 3 (Mike Callum):  
+[02:15:48] Caller 3 (Mike):  
 And he was talking about internet progression.
 
 [02:15:51] Art Bell:  
 That's correct.
 
-[02:15:52] Caller 3 (Mike Callum):  
+[02:15:52] Caller 3 (Mike):  
 And I thought, you know, with all this internet stuff, the radio wave is really going to become a defunct thing.
 
 [02:16:01] Art Bell:  
 I think that's probably right, but it's a long ways away. Internet radio is going to happen, but it hasn't happened yet.
 
-[02:16:12] Caller 3 (Mike Callum):  
+[02:16:12] Caller 3 (Mike):  
 So my thought on that is not only with when you look at the SETI project, not only do you have to search all these planets and galaxies, you have to hit that 200 year time frame perfectly.
 
 [02:16:23] Art Bell:  
 Right.
 
-[02:16:24] Caller 3 (Mike Callum):  
+[02:16:24] Caller 3 (Mike):  
 So I mean, it seems to me that it's almost an impossible task to find something unless it's a tremendous amount of luck.
 
 [02:16:31] Art Bell:  
 Maybe eventually they will decide to announce themselves on the internet. Had you thought of that? Wouldn't that be an effective thing to do?
 
-[02:16:45] Caller 3 (Mike Callum):  
+[02:16:45] Caller 3 (Mike):  
 Oh, it'd be kind of hard to. It'd be effective as hell, but it'd be kind of hard to trust something like that. Unlike an old visual, you know, landing on top of the White House. Now that's going to impress some.
 
 [02:16:58] Art Bell:  
 Probably be something like `www.we'rehere.com`. Or I suppose it would have to be .org.
 
-[02:17:04] Caller 3 (Mike Callum):  
+[02:17:04] Caller 3 (Mike):  
 Yes. Another quick thing: when you have your guests, speaker.
 
 [02:17:09] Art Bell:  
 Or maybe it would be `www.we'rehere.new.world.order`, dot order.
 
-[02:17:16] Caller 3 (Mike Callum):  
+[02:17:16] Caller 3 (Mike):  
 Oh, lovely. That's just what we need to hear. Yeah. But one quick point, Art. When you have your guest speakers on, can you get the international line up and running for them to use?
 
 [02:17:30] Art Bell:  
 No, no, because the international line is the line I use for guests, as you all know. So.
 
-[02:17:38] Caller 3 (Mike Callum):  
+[02:17:38] Caller 3 (Mike):  
 Oh, really? So that's why I can't get through.
 
 [02:17:40] Art Bell:  
 That is why you cannot get through. That's right. But even though you're in Canada, you can use the east or west of the Rockies line. Up there.
 
-[02:17:48] Caller 3 (Mike Callum):  
+[02:17:48] Caller 3 (Mike):  
 Oh, really?
 
 [02:17:48] Art Bell:  
 Oh, yeah.
 
-[02:17:49] Caller 3 (Mike Callum):  
+[02:17:49] Caller 3 (Mike):  
 Oh well, I didn't know that.
 
 [02:17:50] Art Bell:  
 Well, now you do.
 
-[02:17:51] Caller 3 (Mike Callum):  
+[02:17:51] Caller 3 (Mike):  
 Okay. Well, I'm presently in Calgary. Do I? Which line would I be using? That's sort of. We're an hour from the Rockies. We're an hour east of the Rockies, so I might.
 
 [02:18:01] Art Bell:  
 Well, that you just answered your question.
 
-[02:18:04] Caller 3 (Mike Callum):  
+[02:18:04] Caller 3 (Mike):  
 Okay. All right. I wanted to know then.
 
 [02:18:06] Art Bell:  

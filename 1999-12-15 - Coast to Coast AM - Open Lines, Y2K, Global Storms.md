@@ -516,19 +516,19 @@ All right. Here's the story from Framingham, Massachusetts. It's called Y2K Bunk
 [01:09:52] Art Bell:  
 This is from a friend of mine here in town, here in Pahrump. Another ham, fellow ham. He sends me the following. Thank you, Paul. By the way, Hillary Clinton died and went to heaven. Saint Peter was giving her a tour of heaven. When she noticed there were dozens of clocks on the wall, each clock displayed a different time of day. When she asked Saint Peter about the clocks, he replied, " Well, we have a clock for each person on earth, and every time they tell a lie, the hands move. The clocks tick off one second each time a lie is told. Special attention was given to two clocks. The clock belonging to Mother Teresa had never moved, ever, indicating she never had told a lie. The clock for Abraham Lincoln had only moved twice, indicating he only told two lies in his life. Hillary asked, " Where is Bill's clock?" Saint Peter said, " God has that one in his office. He's using it as a ceiling fan." East of the Rockies, you're on the air. Hello.
 
-[01:10:59] Caller 9 (Frank Collins):  
-Hi, Art. This is Frank Collins from Palm Beach, New York.
+[01:10:59] Caller 9 (Frank):  
+Hi, Art. This is Frank calling from Palm Beach, New York.
 
 [01:11:02] Art Bell:  
 Hi, Frank. How are you?
 
-[01:11:04] Caller 9 (Frank Collins):  
+[01:11:04] Caller 9 (Frank):  
 Good. Just curious, what your thoughts on how exactly it's going to be after January first are?
 
 [01:11:15] Art Bell:  
 You know that's an honest question, and I'm really going to give you an honest answer. I think that we need to worry about two things near term, and they are the power, and that's anybody's guess because they really haven't done anything about those embedded chips, so the grid may go down, or it may not. And the other is water, with about forty percent of the plants being not compliant, so you might have to worry about water. That's right away. Otherwise, I don't think the effects of Y2K are going to be noticed until the first business day back.
 
-[01:11:53] Caller 9 (Frank Collins):  
+[01:11:53] Caller 9 (Frank):  
 Yeah,
 
 [01:11:53] Art Bell:  

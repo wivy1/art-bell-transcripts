@@ -532,37 +532,37 @@ Well, I hope so.
 [00:38:11] Art Bell:  
 All right, sir. Thank you. So he understood what there was to understand about the universe. That would be nice, wouldn't it? Like that equation, perhaps the length of your thumb, that would explain everything-the theory of everything. A first-time caller line. You're on the air. Hello.
 
-[00:38:31] Caller 11 (Ken Collins):  
+[00:38:31] Caller 11 (Ken):  
 How you doing, Art?
 
 [00:38:32] Art Bell:  
 I'm doing all right, sir. What's up?
 
-[00:38:33] Caller 11 (Ken Collins):  
+[00:38:33] Caller 11 (Ken):  
 I want to say something in regards to you. I've been listening to your show for seven years now.
 
 [00:38:39] Art Bell:  
 You're on a cell phone, not that easy to understand. But go ahead.
 
-[00:38:43] Caller 11 (Ken Collins):  
+[00:38:43] Caller 11 (Ken):  
 Okay, I'm fighting a cold. That's why.
 
 [00:38:45] Art Bell:  
 So you've got a cell phone and a cold. That's exactly.
 
-[00:38:48] Caller 11 (Ken Collins):  
-Ken Collins from Las Vegas.
+[00:38:48] Caller 11 (Ken):  
+Ken calling from Las Vegas.
 
 [00:38:50] Art Bell:  
 Yes, sir.
 
-[00:38:50] Caller 11 (Ken Collins):  
+[00:38:50] Caller 11 (Ken):  
 You know, most of us look at a hero as a guy with a cape who can jump over a building in a single bound, you know, spin himself around and drill through the earth and come out the other side. All just you know, jumping, going out of space. Well, in actuality, no pun intended. You know, he's a guy that can fall off a horse and paralyze himself. But we don't look at a hero as a true hero is a person who can get millions of people to listen to him, like Jesus did, and that's what you do. And you got this power that you don't, you know, you got it, but you don't want it. You're afraid to use it. That's this power of I don't want to say prayer, but you.
 
 [00:39:34] Art Bell:  
 No, I'm afraid you misuse it.
 
-[00:39:36] Caller 11 (Ken Collins):  
+[00:39:36] Caller 11 (Ken):  
 I know. I know you are.
 
 [00:39:38] Art Bell:  

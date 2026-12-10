@@ -1964,22 +1964,22 @@ The- the cat- the cat was screaming at the top of its lungs, and the next thing 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.
 
-[02:14:55] Caller 29 (Bill Collins):  
-Hi, Art. This is Bill Collins from the Seattle neighborhood of Capitol Hill.
+[02:14:55] Caller 29 (Bill):  
+Hi, Art. This is Bill calling from the Seattle neighborhood of Capitol Hill.
 
 [02:14:58] Art Bell:  
 Hi, Bill.
 
-[02:14:59] Caller 29 (Bill Collins):  
+[02:14:59] Caller 29 (Bill):  
 Hi. I've heard a lot of really crazy, fantastic tales tonight, but mine's kind of pretty much down-to-earth. Thing that maybe a first timer might understand. When I lived in Lawrence, Kansas, I lived in a house that was said to have been haunted, and my roommate told me about, you know, kind of strange poltergeist-type episodes and things.
 
-[02:15:18] Caller 29 (Bill Collins):  
+[02:15:18] Caller 29 (Bill):  
 And one night I was sitting in this large room with a bunch of friends of mine, and my- one of my friends, my roommate, had been without studying, and I thought he came home, and I saw him walk past the door, and I was going to, like, play a trick on him, you know, kind of pat him on the back or jump on him or something.
 
 [02:15:32] Art Bell:  
 Sure.
 
-[02:15:33] Caller 29 (Bill Collins):  
+[02:15:33] Caller 29 (Bill):  
 And he wasn't there. And then there's a bathroom at the end of the hall, and I thought he turned the corner in the bathroom, went in his room, and he wasn't there. And after I moved out of the house, people reported- you know, people- I knew people that lived there, and they reported some really strange-
 
 [02:15:51] Art Bell:  
