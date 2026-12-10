@@ -2,7 +2,7 @@
 **Date:** 2002-05-23 (mixed-date transfer: opens with duplicate October 16, 2002 material, Art's opening and the Stan Abrams interview, about 00:00:15-00:39:53; Higbee programme from 00:41:32)  
 **Host:** Art Bell  
 **Guest:** Donna Good Higbee  
-**Topics:** Spontaneous Human Invisibility, Open Lines  
+**Topic:** Spontaneous Human Invisibility  
 
 [00:00:15] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, as the case may be, wherever you are in all time zones concerned around the globe. I'm Art Bell, and this is Coast to Coast AM. Going to be a very interesting and busy night tonight. Before I dive in here, a little bit of news. I'm going to tell you about a couple things that I've been that I have put up on the website for you. Oh my God! On nights when I'm not present here, many times I'm on 75 meters. You know, I'm a ham radio operator, and let me tell you, folks, there have been moments, and there have been moments on ham radio. But what you're going to hear, you've got a computer because I can't really, I can't. I tell you, I would play it on the air, but I can't do it. I can't. They really frown upon putting ham radio transmissions on the air, you know, short of emergencies and hurricane reports and that kind of thing. So I'm not going to do that, but I can put it on the net, and that's what I've done. This was a classic moment, I guarantee you, in ham radio, and then in maybe all of ham radio. I don't know. There may be others, but this one is incredible.

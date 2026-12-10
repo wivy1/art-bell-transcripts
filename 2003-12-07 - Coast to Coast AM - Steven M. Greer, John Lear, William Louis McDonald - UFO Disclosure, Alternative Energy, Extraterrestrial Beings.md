@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 2003-12-07  
 **Host:** Art Bell  
-**Guests:** Steven M. Greer, John Lear, William Louis McDonald  
+**Guests:** Steven M. Greer, William Louis McDonald  
 **Topics:** UFO Disclosure, Alternative Energy, Extraterrestrial Beings  
 
 [00:00:27] Art Bell:  
