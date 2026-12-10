@@ -109,61 +109,67 @@ Well, in the last century, some people found the way to enhance creativity. One 
 [00:25:07] Art Bell:  
 Ah, okay. Well, you know, I quit. Look, here's what it comes down to: enhance creativity. I listen. If somebody attacks us with a biological agent that kills millions, a chemical agent that causes many to die horribly, or God forbid, with a nuclear weapon, then screw them and the proper response is to light them up, melt them, and I'll tell you something else. History proves with regard to cycles, sir. It proves that those who are weak and do not protect themselves. I'm not talking about going adventuring in a war here. I'm talking about protection. You know, like it's provided for in the Second Amendment. Individually, if somebody comes into your house, going to harm you, your family, try to kill you, you have the right to shoot them first. The same thing goes for countries. If somebody wants to demolish our country and they attack us with some sort of weapon of mass destruction, then I think we should melt them. I'm trying to put it as bluntly as I can to you, but melt them. End of story. Period. Now, whether it comes in cycles and can or cannot be predicted, or is tied into sun cycles, or the way a mouse runs across the floor, I don't care. It's called protecting yourself and those you love, and that's the end of that story for me. Wildcard line, you're on the air. Hello.
 
-[00:26:45] Caller 2 (George Cohen):  
-Good evening, Art. Hello, George Cohen from WABC in New York.
+[00:26:45] Caller 2 (George):  
+Good evening, Art.
+
+[00:26:46] Art Bell:  
+Hello.
+
+[00:26:47] Caller 2 (George):  
+George calling from WABC in New York.
 
 [00:26:50] Art Bell:  
 Ah, WABC. Yes, George.
 
-[00:26:52] Caller 2 (George Cohen):  
+[00:26:52] Caller 2 (George):  
 Yes. I'd like to talk about the new forms of life that are attempting to be created.
 
 [00:26:59] Art Bell:  
 Ah, yes.
 
-[00:27:00] Caller 2 (George Cohen):  
+[00:27:00] Caller 2 (George):  
 Just before I get into that, just a quick note on that girl Spanish girl harmonizing group that you like to play.
 
 [00:27:08] Art Bell:  
 Yes.
 
-[00:27:09] Caller 2 (George Cohen):  
+[00:27:09] Caller 2 (George):  
 I don't know if you know it, but that song has been dubbed the Ketchup Song.
 
 [00:27:13] Art Bell:  
 Oh, I'm well aware. Yes.
 
-[00:27:14] Caller 2 (George Cohen):  
+[00:27:14] Caller 2 (George):  
 Okay, okay. Let's get into the new life. Yes. There's something that is so obvious that the scientists may not be recognizing if they create a form of life which they think has all the protection features that it gets out of the environment, that it'll self destruct, that it can reproduce, etc., etc.
 
 [00:27:36] Art Bell:  
 Yeah.
 
-[00:27:37] Caller 2 (George Cohen):  
+[00:27:37] Caller 2 (George):  
 The thing that looks like it's obvious that they're missing is the chance for mutation. And mutation, we know, can generate another new naturally a new form of life, which may not have the exact same characteristics which they intended to start out with.
 
 [00:27:56] Art Bell:  
 You're dead on, sir. I mean, of course, that's what life does. It struggles and clings to life, whether it's us, you know, human beings we're talking about, or microorganisms. And if clinging to life means that it must amorph into something else, that's exactly what it will do. That's how it all works. You change or you die, and so you're right. This new life will probably try to cling to what we give it, and then God knows what might occur. I think we're stepping off onto a very slippery slope.
 
-[00:28:36] Caller 2 (George Cohen):  
+[00:28:36] Caller 2 (George):  
 Yes, indeed, I agree with you wholeheartedly that there should be, perhaps even these scientists should be put into question before they continue their work and try to finish it up.
 
 [00:28:49] Art Bell:  
 There's a lot, sir, of what science has done in recent years that I really think the public has a right not only to know about, but in essence to debate. And you know, these are such big questions. The wrong move, and we all could die. And so, why not let everybody know what they're going to do, and we could all judge the relative merits of going ahead? But I think the creation of life, you know, the godlike creation of life is no small matter. It's a big thing, and it's a you know really a big thing.
 
-[00:29:22] Caller 2 (George Cohen):  
+[00:29:22] Caller 2 (George):  
 Yeah, all they're concerned about is the making the breakthroughs. They think they're carrying out science to another level. In the meantime, they probably haven't figured out all the ramifications of what they're doing.
 
 [00:29:34] Art Bell:  
 Yeah, and one is that it may whatever it is they produce may grow up and eat them.
 
-[00:29:41] Caller 2 (George Cohen):  
+[00:29:41] Caller 2 (George):  
 Exactly.
 
 [00:29:42] Art Bell:  
 You have a good night, sir.
 
-[00:29:44] Caller 2 (George Cohen):  
+[00:29:44] Caller 2 (George):  
 You take care.
 
 [00:29:44] Art Bell:  

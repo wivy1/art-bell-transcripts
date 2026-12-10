@@ -136,7 +136,7 @@ Thank you very much, and have a good night, good morning, whatever.
 Thanks.
 
 [00:19:21] Art Bell:  
-All right. Yeah, you can hear it in her voice, munching on ribs with Harris, huh? I'm Art Bell from the High Desert. It goes your way tonight. Open lines Friday night, Saturday morning. Anything you want to talk about's fair game. It is a strange world, isn't it? Full of all kinds of different people who want different things.
+All right. Yeah, you can hear it in her voice, munching on ribs with Harrison, huh? I'm Art Bell from the High Desert. It goes your way tonight. Open lines Friday night, Saturday morning. Anything you want to talk about's fair game. It is a strange world, isn't it? Full of all kinds of different people who want different things.
 
 [00:20:59] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1786,7 +1786,7 @@ Hi. Hi, Art.
 Yes, sir.
 
 [01:55:52] Caller 27 (John):  
-This is John from Golden, Minnesota.
+This is John from [inaudible], Minnesota.
 
 [01:55:55] Art Bell:  
 Hi, John.

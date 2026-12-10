@@ -718,7 +718,7 @@ Yes.
 Yes, sir. Yes.
 
 [00:59:27] Caller 12:  
-Wow, this is incredible. Yes, my prediction is I listened to your show with Mr. Hatzman.
+Wow, this is incredible. Yes, my prediction is I listened to your show with Mr. Hessman.
 
 [00:59:38] Art Bell:  
 Oh, yes.
@@ -1870,7 +1870,7 @@ Right. Well, you know, I that's my prediction. I think Scientology is going to g
 All right. Scientology. Let's see. Scientology. What declines? I'll be easy on you. I don't think so, though. You know, I've looked into Scientology, and as I told that man, there are good aspects of it, and in America, you're allowed to believe in whatever you want to believe in. And if Scientology is your thing, then I don't know. I don't have a problem with it. Whether they're persecuting him personally or not, maybe send me evidence, sir. I'll look at it. That's kind of hard to believe. They're probably ignoring him. Scientology is very, very, very interesting. First-time caller line, you're on the air. Hello.
 
 [02:06:19] Caller 29 (Sam):  
-Well, hi there, Art. This is Sam in Fallsburg, Washington.
+Well, hi there, Art. This is Sam in Fallsville, Washington.
 
 [02:06:25] Art Bell:  
 Yes, Sam.
@@ -2230,10 +2230,10 @@ And I would like to find out was that ever rescinded by our new president?
 I think it would be rescinded, my dear, at the push of a button. You follow me?
 
 [02:21:14] Caller 32:  
-Yes, I do. Yeah,
+Yes, I do.
 
 [02:21:16] Art Bell:  
-I don't.
+Yeah, I don't.
 
 [02:21:17] Caller 32:  
 And are our warheads back up and running? Because there was also something to the effect that they had shut down the silos, and it would take what, like twenty minutes or so to get them back to arming positions.
