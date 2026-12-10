@@ -29,13 +29,7 @@ Haven't been on this show in years.
 In years, huh? When you say this show, I guess you used to be on with Ray Bream on KABC in L.A.
 
 [00:21:22] Jerry Pournelle:  
-Yes, right. Yeah, it's sort of the Insomniacs hour on at
-
-[00:21:26] Unknown Speaker 2:  
-On
-
-[00:21:26] Jerry Pournelle:  
-Friday nights particularly.
+Yes, right. Yeah, it's sort of the Insomniacs hour on Friday nights particularly.
 
 [00:21:28] Art Bell:  
 Doctor, I'll tell you what. We're almost going to have to ask you to switch to a phone. I know it's not going to be as good for you, but the audio's just not coming through. Yes, a second. Okay, thank you. He's got a headset there. Is that
@@ -86,22 +80,13 @@ That is a lot.
 But most of it burns up in the higher atmosphere, and you don't you don't know about it. Every now and then, you get something like the Tunguska event of nineteen five in Siberia, where a stony asteroid went off with about ten megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
 
 [00:24:42] Art Bell:  
-If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this.
-
-[00:24:51] Jerry Pournelle:  
-To
-
-[00:24:52] Art Bell:  
-Stop it, do we have the?
+If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this. To stop it, do we have the?
 
 [00:24:54] Jerry Pournelle:  
-If you mean, no, we do not. We, if you mean, could we have the ability in the sense that could we do something that would now that would let us be able to do it in a reasonably near future? Yes, but we don't have any strategic defense. We don't have any. It surprises most people in this country that we have no missile defenses. As an example,
-
-[00:25:18] Unknown Speaker 3:  
-To
+If you mean, no, we do not. We, if you mean, could we have the ability in the sense that could we do something that would now that would let us be able to do it in a reasonably near future? Yes, but we don't have any strategic defense. We don't have any. It surprises most people in this country that we have no missile defenses. As an example.
 
 [00:25:18] Art Bell:  
-Speak of, we don't, do we?
+To speak of, we don't, do we?
 
 [00:25:19] Jerry Pournelle:  
 We have none. Zero. If we knew that a missile had been launched from Libya to land in in in New York City, or the Chinese recently said that if we interfered with their operations in Taiwan, that we really wouldn't want to do that because Los Angeles is more important to us than Taiwan.
@@ -629,13 +614,7 @@ Like putting a firecracker under a can when you were a kid, and then suppose you
 Fascinating.
 
 [00:51:18] Jerry Pournelle:  
-And that-that's Orion, and it would work. It certainly would work. But the best way to get to the moon is the way Buck Rogers did it, which is-or to get space, the way Buck Rogers did it, which is to say, you take a ship, you fill it up with fuel, you fly it space, you bring it back, you fill it up, you fly it again, like you do an
-
-[00:51:39] Unknown Speaker 4:  
-Airplane.
-
-[00:51:41] Jerry Pournelle:  
-Instead of these disintegrating totem poles that we use,That basically throw most of the ship away on its way up.
+And that-that's Orion, and it would work. It certainly would work. But the best way to get to the moon is the way Buck Rogers did it, which is-or to get space, the way Buck Rogers did it, which is to say, you take a ship, you fill it up with fuel, you fly it space, you bring it back, you fill it up, you fly it again, like you do an airplane. Instead of these disintegrating totem poles that we use,That basically throw most of the ship away on its way up.
 
 [00:51:49] Art Bell:  
 All right, I had a member of one of those disintegrating phone poles on my show recently. Apollo 14 astronaut Edgar Mitchell. He's coming back.
@@ -872,22 +851,7 @@ Doctor, I wanted to ask about
 First time callers area 702-727-1222.
 
 [01:04:39] Jerry Pournelle:  
-Read any of
-
-[01:04:40] Unknown Speaker 5:  
-Howard
-
-[01:04:41] Unknown Speaker 6:  
-Stern
-
-[01:04:41] Jerry Pournelle:  
-Books? I listened to him on the radio a couple
-
-[01:04:46] Unknown Speaker 6:  
-Of
-
-[01:04:46] Jerry Pournelle:  
-Times when I was in New York to do speeches and things, but really I am not very familiar with Howard.
+Read any of Howard Stern's books? I listened to him on the radio a couple of times when I was in New York to do speeches and things, but really I am not very familiar with Howard.
 
 [01:04:51] Art Bell:  
 Good answer. West of the Rockies, you're on the air with Doctor Pournelle. Hi.
@@ -992,10 +956,7 @@ Well, I really don't know. Have you at all looked at the Roswell films?
 I've I've seen I think all of them, Doctor. And and there's something even more interesting than that. About three weeks ago now, somebody sent me a letter and what purports to be debris from Roswell, from the Roswell crash, and I actually have pieces of metal.
 
 [01:08:53] Unknown Speaker 9:  
-What What is it like? Is it a Is it an odd metal? Is
-
-[01:08:56] Unknown Speaker 10:  
-It?
+What What is it like? Is it a Is it an odd metal?
 
 [01:08:56] Art Bell:  
 It is an odd metal. It's extremely light. I've got photographs of it up on the internet now.
@@ -1073,13 +1034,7 @@ Well, my impression is I really don't believe because I don't want to, but I I d
 Sure I do.
 
 [01:11:25] Jerry Pournelle:  
-People say, well, why are they wearing radiation suits and and and because it's a biological hazard? Well, because radiation suits are what would be around at the that that heavy bomber wing. And why are the autopsies done so clumsily? Well, because they're flight surgeons, for God's sake, they're not professional pathologists
-
-[01:11:48] Unknown Speaker 11:  
-That
-
-[01:11:48] Jerry Pournelle:  
-Are doing this. They've got deteriorating corpses, and they're flight surgeons, and they're wearing this clumsy equipment because it's the only thing they've got. And you know, it's kind of a scary situation. There isn't anything, in other words, that doesn't ring. I think it was probably staged, I but only because that's the probability, if you understand what I mean.
+People say, well, why are they wearing radiation suits and and and because it's a biological hazard? Well, because radiation suits are what would be around at the that that heavy bomber wing. And why are the autopsies done so clumsily? Well, because they're flight surgeons, for God's sake, they're not professional pathologists that are doing this. They've got deteriorating corpses, and they're flight surgeons, and they're wearing this clumsy equipment because it's the only thing they've got. And you know, it's kind of a scary situation. There isn't anything, in other words, that doesn't ring. I think it was probably staged, I but only because that's the probability, if you understand what I mean.
 
 [01:12:09] Art Bell:  
 But there's no specific hole you. But
@@ -1475,7 +1430,13 @@ Well, that sounds good. I love your show. I I've only been listening for a coupl
 Well, I'm glad you enjoy it, sir. Yes, take a little stroll in the woods. Take a tape recorder with you, and that way, if there's an attack, I doubt the chupacabra would want to eat the radio or the tape recorder. So there'd be a record left. Probably awful. All we'd hear is munching sounds, or maybe just one, and then you'd be gone. East of the Rockies? No, make that first-time caller line. You're on the air.
 
 [01:32:53] Caller 12:  
-All right. Yes. This is Jeff from Tucson, Arizona.
+Art?
+
+[01:32:53] Art Bell:  
+Yes?
+
+[01:32:54] Caller 12:  
+This is Jeff from Tucson, Arizona.
 
 [01:32:56] Art Bell:  
 How you doing, Jeff? I heard chupacabras down in Arizona now.
@@ -1759,11 +1720,8 @@ You were a medic.
 [01:46:22] Art Bell:  
 I was.
 
-[01:46:24] Caller 16:  
-Ah.
-
-[01:46:25] Caller 15:  
-Sir, Doctor, was I down at Lackland?
+[01:46:24] Caller 15:  
+Ah. Sir, was that down at Lackland?
 
 [01:46:27] Art Bell:  
 I was at Lackland. Thank you for eight torturous weeks, then I was. Then I went to tech school, Greenville, Mississippi, and Gunner Air Force Base in Alabama. Then over to Amarillo Air Force Base in Texas, and then they kicked me out of the country altogether. I went to the Far East.
@@ -1774,7 +1732,7 @@ Oh, you never went over to Europe at all?
 [01:46:47] Art Bell:  
 No, not Europe. I'm going to Europe this summer.
 
-[01:46:49] Caller 16:  
+[01:46:49] Caller 15:  
 A nice place over there.
 
 [01:46:51] Art Bell:  
@@ -1784,10 +1742,10 @@ Well, we'll find out. Thank you very much for the call. Going, going on vacation
 Yes, Art, Steve from South Dakota.
 
 [01:47:17] Art Bell:  
-Steve, how are
+Steve, how are you doing?
 
 [01:47:19] Caller 17:  
-You doing?
+[inaudible]
 
 [01:47:19] Art Bell:  
 Fine.
@@ -1892,13 +1850,7 @@ Don't think that'd be such a good idea. Why would you want to call something lik
 Well, of course you want to capture it. Be ready to capture it. That's the main thing. But you had a recording of the Bigfoot scream.
 
 [01:49:07] Art Bell:  
-No, I like this one better.
-
-[01:49:09] Caller 18:  
-Out.
-
-[01:49:10] Art Bell:  
-Out. By the way, that's a wave file now available on my web page as a wave file for anybody who wants it.
+No, I like this one better. Out. By the way, that's a wave file now available on my web page as a wave file for anybody who wants it.
 
 [01:49:17] Caller 18:  
 Well, my other question is: Have you ever had anybody talking about electric vehicles and if they're going to ever be practical?
@@ -1922,10 +1874,10 @@ Yes. Uh huh.
 I was you went off the air here in Minneapolis, and I was wondering, was there any reaction to that or?
 
 [01:51:18] Art Bell:  
-No, there wasn't. Only yours. People did not pick up on it. Don't ask me why. Okay. I guess we'll leave it alone then. All right.
+No, there wasn't. Only yours. People did not pick up on it. Don't ask me why. Okay.
 
-[01:51:26] Caller 20:  
-All we want to talk about.
+[01:51:23] Caller 19:  
+Well, I guess we'll leave it alone then. That's all I wanted to talk about.
 
 [01:51:27] Art Bell:  
 All right. Thank you. Yeah, no particular reaction to it. He he wanted to see a dream sheet. In other words, on the ballot, you would make a first choice and then other choices, second, third choices, and so forth, so that your vote would mean something. West of the Rockies, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hi.
@@ -2081,22 +2033,19 @@ Telling you, it's not true.
 Ooh, not true. Ooh, don't! It's two o'clock. I'm in the kitchen alone.
 
 [01:55:26] Art Bell:  
-That's right. It's not true.
-
-[01:55:29] Unknown Speaker 17:  
-Snap line,
-
-[01:55:34] Art Bell:  
-You're on the air. Hello.
+That's right. It's not true. Wildcard line, you're on the air. Hello.
 
 [01:55:35] Caller 23:  
-Hi, Art. This is Bill calling from Youngstown, Ohio. Hi, Bill. As per Chupacabra, I don't think I have too much to contribute. Nor did I call to name drop, but I have done some readings for some people in very high places in Puerto Puerto Rico and the government. And I've had three calls, maybe over the past month, just asking me if I can get any take on this. And all I I have a feeling they might be involved with UFOs. It's just a gut feeling, but I can tell you this that these official people are very very scared. They're taking it very seriously.
+Hi, Art. This is Bill calling from Youngstown, Ohio.
+
+[01:55:38] Art Bell:  
+Hi, Bill.
+
+[01:55:39] Caller 23:  
+As per Chupacabra, I don't think I have too much to contribute. Nor did I call to name drop, but I have done some readings for some people in very high places in Puerto Puerto Rico and the government. And I've had three calls, maybe over the past month, just asking me if I can get any take on this. And all I I have a feeling they might be involved with UFOs. It's just a gut feeling, but I can tell you this that these official people are very very scared. They're taking it very seriously.
 
 [01:56:13] Art Bell:  
-I
-
-[01:56:14] Art Bell:  
-Know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, " Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but but I I don't know what. East of the Rockies, you're on the air. Hello.
+I know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, " Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but but I I don't know what. East of the Rockies, you're on the air. Hello.
 
 [01:56:53] Caller 24:  
 Hi, Art.
@@ -2279,10 +2228,7 @@ Boy, it's murder getting hold of you.
 I know. Where are you?
 
 [02:01:47] Caller 27:  
-I'm in Fort Smith. This
-
-[02:01:48] Caller 27:  
-Is Jason again.
+I'm in Fort Smith. This is Jason again.
 
 [02:01:48] Art Bell:  
 Fort Smith, Arkansas. All right.
@@ -2329,29 +2275,17 @@ Yeah, I talked to you last night, and I just wanted to say that you know, it was
 [02:04:22] Art Bell:  
 Everybody is Shane when they first get on.
 
-[02:04:24] Caller 29:  
-Well, Art, I'd like to bring up that here's two names for you that you can ask about the Chupacabra, Dr. Jacques Vallée did a book called Confrontations in 1990, where he went down for a few years to Brazil to
-
-[02:04:41] Caller 28:  
-Study a thing called the Chupas,
-
-[02:04:43] Art Bell:  
-And
-
-[02:04:44] Caller 28:  
-Chupas have been accused of killings.
-
-[02:04:46] Unknown Speaker 18:  
-Okay,
+[02:04:24] Caller 28:  
+Well, Art, I'd like to bring up that here's two names for you that you can ask about the Chupacabra, Dr. Jacques Vallée did a book called Confrontations in 1990, where he went down for a few years to Brazil to study a thing called the Chupas. And Chupas have been accused of killings.
 
 [02:04:46] Art Bell:  
-And
+Okay.
 
 [02:04:48] Caller 28:  
-There's a an American reporter, Bob Pratt from Florida, who also wrote another book, but I don't know the name of it. But he wrote it in 93, and these guys are pretty good in the field. Dr. Jacques Vallée is a good UFO researcher. I
+And there's an American reporter, Bob Pratt from Florida, who also wrote another book, but I don't know the name of it. But he wrote it in 93, and these guys are pretty good in the field. Dr. Jacques Vallée is a good UFO researcher.
 
 [02:05:05] Art Bell:  
-Know exactly who he is. Yes,
+I know exactly who he is, yes.
 
 [02:05:06] Caller 28:  
 Right now I was surprised to see that he wrote a book. Now I'm doing a study on this, and I thought I'd keep you informed. And his book is called Confrontation, and it was published in 1990.
@@ -2399,37 +2333,34 @@ To lay a five foot egg?
 Yeah. Well, why not? I mean, if there's chupacabra, if there's Bigfoot, if there's life on the moon,
 
 [02:06:39] Art Bell:  
-Then why not? Why
-
-[02:06:39] Unknown Speaker 19:  
-Not a
+Then why not?
 
 [02:06:39] Caller 32:  
-20 foot chicken?
+A 20 foot chicken?
 
 [02:06:40] Art Bell:  
-Why not a 20 foot chicken? Why
+Why not a 20 foot chicken?
 
 [02:06:42] Caller 32:  
-Not?
+Why not?
 
 [02:06:42] Art Bell:  
 Well, it could be. Could be. Could be.
 
-[02:06:45] Caller 33:  
+[02:06:45] Caller 32:  
 Something to give consideration to.
 
 [02:06:46] Art Bell:  
 Something for Colonel Sanders to get his hands on.
 
-[02:06:49] Caller 28:  
-Watch out for those big drumsticks,
+[02:06:49] Caller 32:  
+Watch out for those big drumsticks, Art.
 
 [02:06:51] Art Bell:  
-Art. All right, thank you. A five-foot egg. I I don't know if I believe this. Now I've had two reports. They say they've got it. They say they've detected signs of life inside. How many of you believe that? Hold up your hands. It's getting weird out there. Really getting weird out there. Wildcard line, you're on the air.
+All right, thank you. A five-foot egg. I I don't know if I believe this. Now I've had two reports. They say they've got it. They say they've detected signs of life inside. How many of you believe that? Hold up your hands. It's getting weird out there. Really getting weird out there. Wildcard line, you're on the air.
 
 [02:07:15] Caller 34:  
-Hey, Art, this is Eric and Pullman.
+Hey, Art, this is Eric in Pullman.
 
 [02:07:17] Art Bell:  
 Hi, Eric.
@@ -2458,11 +2389,8 @@ Uh huh. A second point was on.
 [02:07:35] Art Bell:  
 No, no, no, no. You're you're fading out on us.
 
-[02:07:38] Caller 35:  
-Hold on a second. Is
-
-[02:07:41] Caller 34:  
-That better?
+[02:07:38] Caller 34:  
+Hold on a second. Is that better?
 
 [02:07:43] Art Bell:  
 Oh, you've got a portable phone, don't you?
@@ -2564,13 +2492,7 @@ Well, I think when you when you spend it on the elderly, you make sure they're t
 Yeah, but what liberals do that conservatives object to, is that no matter what the problem is, the solution is throwing money at it.
 
 [02:18:06] Caller 37:  
-Oh, I don't know if that's necessarily true. I think that's I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to to spend money
-
-[02:18:16] Unknown Speaker 20:  
-If
-
-[02:18:18] Caller 37:  
-If if you can get a positive result. And I think the conservatives the conservatives basic basically believe that that that people should just be left out in the cold.
+Oh, I don't know if that's necessarily true. I think that's I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to to spend money if you can get a positive result. And I think the conservatives the conservatives basic basically believe that that that people should just be left out in the cold.
 
 [02:18:27] Art Bell:  
 Yeah, but Charlie, Charlie, the difference is that Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it. Come
@@ -2600,7 +2522,7 @@ About you know something. If I I I honestly wish what you were saying is true, b
 All right, Charles. Look, you're wrong, and the difference between liberals and conservatives is not that we don't have compassion. It's that we've got good clear sight, and we can see that programs administered at the federal level generally take about eighty or ninety cents to get ten cents to anybody at the user end, because of the godforsaken bureaucracy that's generated by these liberal programs. And so the latest greatest idea of the conservatives, and it's a good one, is to get these things done at the local level, so that you can have real people looking and talking to real people, and ensuring there are real problems before real checks are cut. And I think you're going to be amazed, Charles, when you see some of these programs finally come to local, state, local levels, and you see how much less fraud and waste there is. Then the people that you claim you want to care for will be cared for, and a lot of people who could be out there working when they're warm and their backsides on a couch, courtesy of the federal government, get off these programs. That's the difference. There's compassion, and there's just blind spending. First-time caller line, you're on the air.Going what's gone west of the Rockies? You're on the air.
 
 [02:21:50] Caller 39:  
-Good morning, Art. This is Reggie Andvleho. Hey, I have a thought concerning your five foot egg.
+Good morning, Art. This is Reggie in Vallejo. Hey, I have a thought concerning your five foot egg.
 
 [02:21:56] Art Bell:  
 Not mine. My five foot egg. The reported five foot egg. With my luck lately, somebody will send me a five foot egg. That'd be interesting.
@@ -2624,28 +2546,13 @@ Here I am, and here they are.
 Tonight's the night we're gonna make it happen. Tonight we'll put all other things aside. Give in this time and show me some affection.
 
 [02:23:40] Art Bell:  
-I tell you, it'll get your blood going.
-
-[02:23:42] Unknown Speaker 21:  
-These
-
-[02:23:42] Unknown Speaker 16:  
-Are the
-
-[02:23:44] Art Bell:  
-Pointer Sisters. I
+I tell you, it'll get your blood going. These are the Pointer Sisters.
 
 [02:23:46] Unknown Speaker 16:  
-Want to love you, feel you, wrap myself around you. I want to squeeze you, please you. I just can't get enough. And if you move real slow, I'll Yes.
+I want to love you, feel you, wrap myself around you. I want to squeeze you, please you. I just can't get enough. And if you move real slow, I'll Yes.
 
 [02:24:03] Art Bell:  
-Ooh. Art about the five foot egg.
-
-[02:24:08] Unknown Speaker 16:  
-Wouldn't be
-
-[02:24:11] Art Bell:  
-A kick in the pants if when it cracks open, about a dozen baby chupas pop out. Of course, from the reports, the chupa isn't big enough to lay a five foot egg unless all the chupas running around are also babies. Imagine, imagine a thirty foot chupa. From Kevin in Phoenix, where the chupa has been last seen. Yeah, that's right. It's in Arizona.
+Ooh. Art, about the five foot egg. Wouldn't it be a kick in the pants if when it cracks open, about a dozen baby chupas pop out. Of course, from the reports, the chupa isn't big enough to lay a five foot egg unless all the chupas running around are also babies. Imagine, imagine a thirty foot chupa. From Kevin in Phoenix, where the chupa has been last seen. Yeah, that's right. It's in Arizona.
 
 [02:24:40] Unknown Speaker 16:  
 God,
@@ -2663,10 +2570,10 @@ Got a little supposed news release here. I don't believe it, but you never know.
 Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back back to the phones. West of the Rockies, you're on the air.
 
 [02:25:50] Caller 40:  
-Hi. Hi, this is Dan from Garden Grove, California. How you doing? Fine,
+Hi. Hi, this is Dan from Garden Grove, California. How are you doing?
 
-[02:25:53] Art Bell:  
-Dan.
+[02:25:52] Art Bell:  
+Fine, Dan.
 
 [02:25:53] Caller 40:  
 I got a couple of statements and a couple of questions. All right, that's all right. Statements first. Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
@@ -2720,7 +2627,7 @@ Yes. I was wondering if you could tell me what Gordon Cooper had to say on paran
 Sure. Yes, I will. He said that when he was at Edwards Air Force Base, there was a flying saucer that came down and landed. He, moreover, stated that a military film crew, who happened to be filming some training exercises, filmed this flying saucer. And when it landed, they rushed toward it, filming as they went. It lifted off, retracted its landing gear, and shot straight up like a bat out of hell. And that they got all of this on film. A report was filed. The film was sent to Washington. It's not been seen since. That came from Gordon Cooper. U.S. astronaut Gordon Cooper. Believe it if you wish. West of the Rockies, you're on the air. Hello.
 
 [02:30:42] Caller 42:  
-Hi, Art. This is Robert Everett.
+Hi, Art. This is Robert in Everett.
 
 [02:30:44] Art Bell:  
 Robert in Everett, yes.
@@ -2830,9 +2737,6 @@ Yeah.
 [02:33:57] Caller 46:  
 A single wound goes in, and then the damage is on the inside from the barb. That's your. That's what must be. Yeah,
 
-[02:34:03] Unknown Speaker 22:  
-But
-
 [02:34:03] Art Bell:  
 But what about when the fishhook pulls out?
 
@@ -2885,10 +2789,7 @@ It's kind of no, it's there's something there. It's some kind of a. It's not a b
 Well, hold on to it or send it to Richard Hogland, and don't miss the Hogland Mitchell debate coming up Wednesday. I wonder how that's going to turn out. I really, really, really wonder how that's going to turn out. That's going to be quite something. No doubt about it. Again, the magic of radio takes us to Cheyenne, Wyoming, and our affiliate there, KRAE. You're in Cheyenne, sir.
 
 [02:35:53] Jimmy:  
-Yes,
-
-[02:35:54] Jimmy:  
-Hi, Art.
+Yes, hi, Art.
 
 [02:35:54] Art Bell:  
 Hi.
@@ -3145,14 +3046,8 @@ Yes.
 [02:45:43] Art Bell:  
 So
 
-[02:45:44] Unknown Speaker 25:  
-We
-
-[02:45:44] Art Bell:  
-Thought
-
-[02:45:45] Caller 49:  
-It was just a small Texas chicken.
+[02:45:44] Caller 49:  
+We thought it was just a small Texas chicken.
 
 [02:45:49] Art Bell:  
 Thank you, sir.
@@ -3431,28 +3326,10 @@ Well, I agree with you, but if you come across in a strong, clear, assertive fas
 Yeah, I guess so. That and that's a shame because it hurts everybody. You're listening to CBC.
 
 [02:58:04] Unknown Speaker 26:  
-Midnight at the Oasis. Sing your camel to bed. Shadows painting on faces. Traces of romance in our heads. Heaven's holding a half moon, shining just for Once again, can you believe it? The weeks, the
+Midnight at the Oasis. Sing your camel to bed. Shadows painting on faces. Traces of romance in our heads. Heaven's holding a half moon, shining just for
 
-[02:58:57] Art Bell:  
-Months, they just race by now, don't
-
-[02:58:59] Unknown Speaker 26:  
-They? A
-
-[02:59:02] Art Bell:  
-Five foot eight.
-
-[02:59:15] Unknown Speaker 26:  
-Love
-
-[02:59:15] Unknown Speaker 27:  
-This.
-
-[02:59:19] Art Bell:  
-All right, my email address for those of you that would like to send me email is Art Bell. That's A R T B E L L, no spaces in there at aol dot com. That's Art Bell at aol dot com. East of the Rockies, you're on the
-
-[02:59:36] Unknown Speaker 28:  
-Air.
+[02:58:48] Art Bell:  
+Once again, can you believe it? The weeks, the months, they just race by now, don't they? A five foot egg. I love this. All right, my email address for those of you that would like to send me email is Art Bell. That's A R T B E L L, no spaces in there at aol dot com. That's Art Bell at aol dot com. East of the Rockies, you're on the air.
 
 [02:59:36] Unknown Speaker 29:  
 Good morning, Art. How are you today?
@@ -3587,13 +3464,10 @@ It is going to be hard for him.
 Yeah,
 
 [03:03:33] Art Bell:  
-And I you know
-
-[03:03:34] Unknown Speaker 30:  
-What
+And you know what?
 
 [03:03:34] Sampson:  
-I think it's necessary. You know I I celebrate the debate.
+I think it's necessary. I celebrate the debate.
 
 [03:03:37] Art Bell:  
 Yeah, I know. So do I.

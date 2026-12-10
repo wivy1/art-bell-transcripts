@@ -136,14 +136,14 @@ Yeah. Okay. Well, thanks again, Art.
 [00:14:48] Art Bell:  
 Yeah, you're very welcome. Wildcard line, you're on the air. Hello.
 
-[00:14:52] Unknown Speaker 1:  
-Hello. Hello.
+[00:14:52] Caller 3:  
+Hello.
+
+[00:14:52] Art Bell:  
+Hello.
 
 [00:14:54] Caller 3:  
-Hi. I was calling for
-
-[00:14:55] Caller 4:  
-Bell.
+Hi. I was calling for Art Bell.
 
 [00:14:56] Art Bell:  
 You were. Why would? Why did you want to speak with him?
@@ -431,7 +431,13 @@ No, I don't. It's you know what? It's something that I think I'll if I'm able to
 Oh, I would love that because it's one of the most. I mean, I've done a Google on it before, and it's this heavy mystical thing, but it's fascinating.
 
 [00:30:07] Art Bell:  
-Oh, I I couldn't agree more. Thank you very very much for your call. I I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are now. You're on the air. Hi. Good morning, Art. Good morning.
+Oh, I I couldn't agree more. Thank you very very much for your call. I I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are. Now you're on the air. Hi.
+
+[00:30:45] Caller 11:  
+Good morning, Art.
+
+[00:30:46] Art Bell:  
+Good morning.
 
 [00:30:46] Caller 11:  
 It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the. I
@@ -516,9 +522,6 @@ I'm on 95 South, going towards the Cross Bronx.
 
 [00:37:01] Art Bell:  
 Okay.
-
-[00:37:01] Unknown Speaker 3:  
-And
 
 [00:37:01] Caller 13:  
 That's where you slow down to about 35, 40 miles an hour.
@@ -1376,10 +1379,10 @@ Yes. Well, not exactly sound like, but certainly he had a wonderful
 Brogue.
 
 [01:34:37] Art Bell:  
-Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First time caller line, you're on the air with Father Coomaraswamy. Hi,
+Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First time caller line, you're on the air with Father Coomaraswamy.
 
-[01:34:52] Unknown Speaker 5:  
-Art.
+[01:34:52] Caller 14:  
+Hi, Art.
 
 [01:34:52] Art Bell:  
 Hello.
@@ -1502,16 +1505,10 @@ And I just wanted to ask the Father if he agreed with this statement. I think it
 Oh, how interesting!
 
 [01:41:08] Caller 16:  
-Wondered what comment he had on that. Well,
-
-[01:41:11] Art Bell:  
-If
-
-[01:41:11] Caller 16:  
-It's,
+I wondered what comments he had on that.
 
 [01:41:11] Rama P. Coomaraswamy:  
-I think that that's that that's a good point.
+Well, I think that that's a good point.
 
 [01:41:18] Art Bell:  
 Is it a good point? In other words, if if there was love in in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil. Well,
@@ -1679,10 +1676,10 @@ Yeah, that is correct. The longest he got, the the best results he got with the 
 That's quite. That's quite a while.
 
 [01:51:16] Caller 18:  
-It is right,
+It is.
 
 [01:51:17] Rama P. Coomaraswamy:  
-But it still did not involve connecting up the spinal cord.
+Right, but it still did not involve connecting up the spinal cord.
 
 [01:51:23] Art Bell:  
 Right.
@@ -1739,13 +1736,10 @@ Okay, we all know that the the Catholic Church maintains extensive archives belo
 Mm-hmm.
 
 [01:54:15] Art Bell:  
-Are there many things down there, Father, that would surprise
-
-[01:54:20] Unknown Speaker 7:  
-Us? Well,
+Are there many things down there, Father, that would surprise us?
 
 [01:54:21] Rama P. Coomaraswamy:  
-I can't say because I've never been down there.
+Well, I can't say because I've never been down there.
 
 [01:54:24] Art Bell:  
 Good answer. Do you suspect there are many things down there that would surprise us?
@@ -1924,11 +1918,8 @@ Okay, praise God. Now, I have heard that that's that it was the Catholic Church 
 [02:02:42] Art Bell:  
 All right, maybe
 
-[02:02:43] Unknown Speaker 9:  
-I'm
-
-[02:02:44] Caller 24:  
-Ignorant. I don't understand.
+[02:02:43] Caller 24:  
+I'm ignorant. I don't understand that.
 
 [02:02:45] Art Bell:  
 No, I think we get the direction of the question. Absolutely. It
@@ -2126,7 +2117,13 @@ Come up out of his seat and he pointed his fingers at me, and what I saw in his 
 Once again, Father Coomaraswamy, Father, welcome back. Thank you. Here we go again. First time caller line, you're on the air.
 
 [02:10:19] Caller 28:  
-Yes. Hi. Thanks for taking my call. Sure. My name is Michelle. I'm calling from Orange County.
+Yes. Hi. Thanks for taking my call.
+
+[02:10:21] Art Bell:  
+Sure.
+
+[02:10:21] Caller 28:  
+My name is Michelle. I'm calling from Orange County.
 
 [02:10:24] Art Bell:  
 Yes.
@@ -2197,16 +2194,7 @@ Not but it's in most in many cases it's valid. The the problem is that not all t
 What
 
 [02:15:01] Rama P. Coomaraswamy:  
-The answer to that
-
-[02:15:03] Rama P. Coomaraswamy:  
-Question is a little complex, because on the one hand they claim to recognize his authority,
-
-[02:15:11] Rama P. Coomaraswamy:  
-And on the other hand they say that his excommunications
-
-[02:15:15] Rama P. Coomaraswamy:  
-Are invalid.
+The answer to that question is a little complex, because on the one hand they claim to recognize his authority, and on the other hand they say that his excommunications are invalid.
 
 [02:15:16] Art Bell:  
 All right.
@@ -2239,13 +2227,7 @@ I confess, I haven't heard the entirety of the conversation tonight, so I hope y
 A sedevacantist.
 
 [02:16:12] Caller 32:  
-Okay, and because you made a comment concerning the Novus Ordo Missae, and commented to one of the callers that you didn't blame her for not attending that mass in the absence of a Roman Rite Tridentine mass,
-
-[02:16:29] Unknown Speaker 10:  
-And.
-
-[02:16:29] Caller 32:  
-It occurs to me that that really may be doing a disservice to to fellow Catholics, and
+Okay, and because you made a comment concerning the Novus Ordo Missae, and commented to one of the callers that you didn't blame her for not attending that mass in the absence of a Roman Rite Tridentine mass, and it occurs to me that that really may be doing a disservice to to fellow Catholics, and
 
 [02:16:42] Art Bell:  
 That may be so, sir. But that's his central point of the night, actually. That that it is the wrong mass, and that's everything that is wrong. Is that correct, Father?
@@ -2271,11 +2253,11 @@ And if the Pope acts in such a way that it's no longer Catholic, then one has to
 [02:19:06] Art Bell:  
 First time caller line, you're on the air with Father Coomaraswamy. Hello, hello,
 
-[02:19:13] Unknown Speaker 11:  
+[02:19:13] Caller 33:  
 Hello.
 
 [02:19:13] Art Bell:  
-Yes, hello.
+Yes.
 
 [02:19:15] Caller 33:  
 Hi, this is Lorene calling from Cape Girardeau, Missouri.
@@ -2296,10 +2278,7 @@ Well, you know, suffering is something very mysterious. often said that we can't
 Yes,
 
 [02:20:46] Rama P. Coomaraswamy:  
-Impossible to to deal with. That doesn't do them very much good. But there are others who offer up their suffering, accept it, and as it were, go with the flow. and
-
-[02:21:00] Rama P. Coomaraswamy:  
-It sounds like this young man, who was visited with angels, didn't complain about his suffering, and.
+Impossible to to deal with. That doesn't do them very much good. But there are others who offer up their suffering, accept it, and as it were, go with the flow. And it sounds like this young man, who was visited with angels, didn't complain about his suffering.
 
 [02:21:09] Art Bell:  
 No, it didn't. But she was, and and
@@ -2325,7 +2304,7 @@ So I think that most people do know when they're close to the end.
 [02:22:05] Art Bell:  
 Wildcard line, you're on the air with Father Rama P. Coomaraswamy. Hello.
 
-[02:22:10] Unknown Speaker 12:  
+[02:22:10] Caller 34:  
 Hello.
 
 [02:22:11] Art Bell:  

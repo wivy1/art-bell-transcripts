@@ -207,14 +207,14 @@ That's right.
 [00:18:22] Marshall Barnes:  
 They they became part of the boat, and I believe something went wrong with this electromagnetic field. And even for a split second, and it could have happened because of the pulsing nature of the of the force field. It could have happened maybe in like one particular area or another, but as opposed to like the entire ship. But something could have happened where affected those guys in one particular area. you know, for a split second, and you know they fell right into the boat. It could have been some kind of a surge of traveling along the deck in a particular spot, or maybe some kind of an arc or something. Who, you know, I don't know, you know, because hey, I haven't conducted the thing, and I haven't talked anybody who supposedly was there and saw what happened.
 
-[00:19:03] Unknown Speaker 5:  
-So,
+[00:19:03] Art Bell:  
+But that
 
-[00:19:03] Marshall Barnes:  
-But that is that would be a good explanation. It
+[00:19:04] Marshall Barnes:  
+That would be a good explanation.
 
 [00:19:06] Art Bell:  
-Disrupted. You're suggesting it disrupted the molecular structure of everything for just an instant, long enough for somebody to become part of the solid ship. What a horrible thought!
+It disrupted. You're suggesting it disrupted the molecular structure of everything for just an instant, long enough for somebody to become part of the solid ship. What a horrible thought!
 
 [00:19:17] Marshall Barnes:  
 Yeah, and the thing about it is, see, I just got that out of a college textbook on physics. Now, Al Bielek has a different reason for why he thinks it happened, but I can't find that reason verified in any other kind of a text, but here in a college textbook, I've got you know an example here where it says how our bodies are held together by these electromagnetic forces, and so it's easy if you're messing around with a really high intensity electromagnetic field and something goes wrong, it's easy how to see how something like that could happen and someone could become part of a boat. I mean, it's really freaky, but what they were trying to do was really freaky.
@@ -241,13 +241,7 @@ So that told me two important things one that they were going for a mirage effec
 So
 
 [00:23:46] Marshall Barnes:  
-That made me think well I need to start seeing if with does refraction light cause weird optical effects and so through one of these weird coincidences called synchronicity it just so happens that the lenses for a special kind of glasses that went with a a videotape I produced, which was a psychoactive rock music video album. These the lenses in these glasses caused strange optical illusions, and it turned out that what the what the lenses were called was do it. They were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we we tested it inside, outside, daytime, nighttime, little objects, large objects,
-
-[00:24:36] Unknown Speaker 2:  
-We
-
-[00:24:37] Marshall Barnes:  
-Even we even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
+That made me think well I need to start seeing if with does refraction light cause weird optical effects and so through one of these weird coincidences called synchronicity it just so happens that the lenses for a special kind of glasses that went with a a videotape I produced, which was a psychoactive rock music video album. These the lenses in these glasses caused strange optical illusions, and it turned out that what the what the lenses were called was do it. They were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
 
 [00:24:45] Art Bell:  
 Sure.
@@ -283,19 +277,7 @@ Well this is what happened
 And so it must have continued and I wonder where we are today.
 
 [00:29:16] Marshall Barnes:  
-Well, okay, here to give you some insight on that. Basically, what we what we have is situation where the way the story goes, it went wrong. It said, " Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war.
-
-[00:29:30] Art Bell:  
-And
-
-[00:29:30] Marshall Barnes:  
-So they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically.
-
-[00:29:36] Unknown Speaker 2:  
-So,
-
-[00:29:36] Marshall Barnes:  
-But after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
+Well, okay, here to give you some insight on that. Basically, what we what we have is situation where the way the story goes, it went wrong. It said, " Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
 
 [00:30:27] Unknown Speaker 6:  
 Rainbow,
@@ -318,11 +300,8 @@ And yeah, in fact, all you have to do is read Ben Rich's book, Skunk Works. The 
 [00:31:55] Art Bell:  
 Well, I've had a lot of reports of you know they come in as UFO reports, but people will say objects blinking in and blinking out. Right now,
 
-[00:32:04] Unknown Speaker 7:  
-I
-
-[00:32:05] Marshall Barnes:  
-Actually saw one of these myself. It was I don't believe it was a UFO. I believe it was a top secret plane that they were testing because usually when they fly these top secret planes, as doing you know, the flight test, they'll be escorted by two regular planes. Okay, and what I saw was an object that I believe I was looking at from the rear, which is why it had a kind of a saucer kind of shape too, but not exactly a saucer. But you know, I'm I was really trying to you know pay attention where I was seeing and not just jump to conclusions.
+[00:32:04] Marshall Barnes:  
+I actually saw one of these myself. It was I don't believe it was a UFO. I believe it was a top secret plane that they were testing because usually when they fly these top secret planes, as doing you know, the flight test, they'll be escorted by two regular planes. Okay, and what I saw was an object that I believe I was looking at from the rear, which is why it had a kind of a saucer kind of shape too, but not exactly a saucer. But you know, I'm I was really trying to you know pay attention where I was seeing and not just jump to conclusions.
 
 [00:32:37] Art Bell:  
 And
@@ -450,14 +429,8 @@ How do magnetics work in space?
 [00:44:35] Marshall Barnes:  
 Yeah. Yeah, there's nothing to do with the Philadelphia experiment, so
 
-[00:44:38] Art Bell:  
-Why don't
-
-[00:44:38] Unknown Speaker 9:  
-You
-
-[00:44:39] Caller 1:  
-Get it done? No, but I was wondering if you knew anything about that.
+[00:44:38] Caller 1:  
+No, but I was wondering if you knew anything about that.
 
 [00:44:41] Art Bell:  
 Well, I would imagine they work just fine.
@@ -489,17 +462,14 @@ Yeah,
 [00:45:34] Art Bell:  
 All right. West of the Rockies, you're on the air with Marshall Barnes.
 
-[00:45:36] Unknown Speaker 10:  
-Hi.
-
-[00:45:37] Caller 2:  
-Where
+[00:45:36] Caller 2:  
+Hi. How are you doing? [inaudible]
 
 [00:45:38] Art Bell:  
-Are you, sir?
+Where are you, sir?
 
 [00:45:39] Caller 2:  
-I'm passing to California. In fact, I'm in the military base that Einstein used to work out
+I'm in Pasadena, California. In fact, I'm in the military base that Einstein used to work out
 
 [00:45:45] Art Bell:  
 Oh no, kidding.
@@ -532,12 +502,9 @@ I don't know. I mean, I I have no evidence to support it. I mean, it's you know,
 All right, fine. Then let me ask you about that. Before the news, I said, " Give me, if you can, your best evidence that this experiment did occur."
 
 [00:47:23] Marshall Barnes:  
-Well, my my best evidence is that it was possible, not that it actually occurred. I can't prove conclusively that it happened, but I can prove that the optical people researchers lying when they say this stuff is only a bit only possible. You know, experiments of this kind only possible in Roman science fiction because I've got all the evidence to back up how you would go about doing the experiment. The only thing we got to figure out is the exact nature of you know the voltages and the current density and all that kind of stuff and electromagnetic fields and everything. But would
+Well, my my best evidence is that it was possible, not that it actually occurred. I can't prove conclusively that it happened, but I can prove that the optical people researchers lying when they say this stuff is only a bit only possible. You know, experiments of this kind only possible in Roman science fiction because I've got all the evidence to back up how you would go about doing the experiment. The only thing we got to figure out is the exact nature of you know the voltages and the current density and all that kind of stuff and electromagnetic fields and everything.
 
-[00:47:51] Unknown Speaker 12:  
-You
-
-[00:47:52] Art Bell:  
+[00:47:51] Art Bell:  
 Would you like an opportunity to try and duplicate it?
 
 [00:47:54] Marshall Barnes:  
@@ -559,31 +526,16 @@ Well, I mean, obviously we would take safeguards, and again I said I'm not talki
 All right, wildcard line, you're on the air with Marshall Barnes. Hi.
 
 [00:48:50] Caller 3:  
-Hi. Hey, I'm calling from St. Paul, Minnesota, KSTP area. Yes,
+Hi. Hey, I'm calling from St. Paul, Minnesota, KSTP area.
 
 [00:48:54] Art Bell:  
-Sir.
+Yes, sir.
 
 [00:48:55] Caller 3:  
-Yes. In you previously mentioned Dr. Hawking, in a brief history of time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic. Enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as? an anomaly
-
-[00:49:32] Marshall Barnes:  
-In
-
-[00:49:32] Unknown Speaker 13:  
-The
-
-[00:49:32] Caller 3:  
-Horizon.
+Yes, you previously mentioned Dr. Hawking, in A Brief History of Time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic. Enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as an anomaly in the horizon?
 
 [00:49:33] Marshall Barnes:  
-Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat.
-
-[00:49:44] Unknown Speaker 2:  
-And
-
-[00:49:46] Marshall Barnes:  
-In terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. but the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
+Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. but the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
 
 [00:50:22] Art Bell:  
 All right, thank you very much, Marshall. What do we know about the eyewitnesses? What is the best eyewitness testimony regarding Philadelphia?
@@ -637,13 +589,13 @@ And not only that, if you do it in the wrong place, it's going to mess up people
 Then you're really in trouble. I'm sure that's true. First-time caller line, you're on the air with Marshall Barnes. Where are you, please?
 
 [00:53:35] Caller 5:  
-I'm in
+I'm in Albuquerque.
 
 [00:53:35] Art Bell:  
-Albuquerque. Albuquerque. All right.
+Albuquerque. All right. Go ahead.
 
 [00:53:38] Caller 5:  
-Go ahead. Hello, Marshall. My name is David. I I want to make a comment and then ask you a question. I believe, first of all, in in UFOs, and I know that's not the subject, but it came up in your discussion about the stealth planes.
+Hello, Marshall. My name is David. I want to make a comment and then ask you a question. I believe, first of all, in UFOs, and I know that's not the subject, but it came up in your discussion about the stealth planes.
 
 [00:54:00] Art Bell:  
 But not not with respect to UFOs. It did not. Well, it came up with respect to real research and real aircraft that exist now.
@@ -841,7 +793,7 @@ And and so those are the kind of things I looked at, like the stuff that I found
 Yeah, I think your investigative approach is a different one, and that's why I find it interesting. You came at this in a whole different way. West of the Rockies, you're on the air with Marshall Barnes. Hello.
 
 [01:08:54] Caller 10:  
-Yeah, Art. This is Brian from Pueblo.
+Yeah, Art. This is Brian from Puyallup.
 
 [01:08:56] Art Bell:  
 Hi, Brian.
@@ -874,10 +826,7 @@ Right?
 And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were they were just better at it, right? So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
 
 [01:10:19] Caller 10:  
-Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if
-
-[01:10:25] Caller 10:  
-It saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
+Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
 
 [01:10:32] Unknown Speaker 15:  
 Right.
@@ -943,19 +892,16 @@ Yeah. the The main thing I'm going to have to try to do is see what records I ca
 Well, I think the course of investigation you've taken is a good one. It's approached it from a different angle, as you say, instead of trying to go after the government, get them to admit what they're not going to admit. Take a different tact, and I think that's a good idea. East of the Rockies, you're on the air with Marshall Barnes. Hi.
 
 [01:14:57] Caller 12:  
-Hi. This Jack in Charleston, South Carolina.
+Hi, this is Jack in Charleston, South Carolina.
 
 [01:14:59] Art Bell:  
 Yes, Jack.
 
 [01:15:00] Caller 12:  
-I was wondering what became of the ship the Eldridge after World War II. That's it. That's a
+I was wondering what became of the ship, the Eldridge, after World War II.
 
-[01:15:05] Marshall Barnes:  
-Good
-
-[01:15:05] Caller 12:  
-Question.
+[01:15:04] Art Bell:  
+That's a good question.
 
 [01:15:06] Marshall Barnes:  
 They got sold to the Greeks. The Greeks renamed it the Leon.
@@ -1065,11 +1011,8 @@ All right, Marshall, did that? Did that make sense to you?
 [01:18:20] Marshall Barnes:  
 Yeah, yeah, he's he's yeah, he's in the right ballpark. Yeah, I'm with him.
 
-[01:18:25] Unknown Speaker 18:  
-All
-
 [01:18:25] Art Bell:  
-Right.
+All right.
 
 [01:18:25] Marshall Barnes:  
 Because the field the what they supposedly had was at least three fields, okay, that were rotating and they were feeding into each other. They were pulling electromagnetic fields feeding into each other, and they were they were rotating at different angles, okay. And
@@ -1090,13 +1033,10 @@ Right?
 Which turns the wave into itself.
 
 [01:18:47] Art Bell:  
-All right, now I understand. I I couldn't pictured from a single source
+All right, now I understand. I couldn't picture it from a single source.
 
-[01:18:50] Unknown Speaker 19:  
-Which
-
-[01:18:51] Caller 13:  
-Art creates a implosion.
+[01:18:50] Caller 13:  
+Which, Art, creates an implosion.
 
 [01:18:55] Marshall Barnes:  
 Okay.
@@ -1492,7 +1432,7 @@ And he wasn't. I mean, he was really down to earth about it too. That was the be
 Yes, I thought so.
 
 [01:44:35] Caller 17:  
-Well, I had a question for you, quickly, and then a little comment about the Freeman here in Montana.
+Well, I had a question for you, quickly, and then a little comment about the Freemen here in Montana.
 
 [01:44:40] Art Bell:  
 Sure.
@@ -1516,16 +1456,10 @@ Of okay. I thought maybe he didn't have a publisher. I own a publishing company.
 Taking opportunity. Opportunity. Yeah, I
 
 [01:45:07] Caller 17:  
-Sleep on anything that's been on the six million listeners. Sure. Anyway, the other thing was that I just heard on our local news that Bo Gride thinks there's been some misunderstanding, and that he thinks the people in the Free Man compound think that they're going to have some of the charges dropped, and our state prosecutor is saying no way. He said it's a complete misunderstanding. Really?
+Sleep on anything that's been on the six million listeners. Sure. Anyway, the other thing was that I just heard on our local news that Bo Gritz thinks there's been some misunderstanding, and that he thinks the people in the Free Man compound think that they're going to have some of the charges dropped, and our state prosecutor is saying no way. He said it's a complete misunderstanding. Really?
 
 [01:45:31] Art Bell:  
-Now that's the way. Look, I watched in or CNN at nine o'clock,
-
-[01:45:37] Unknown Speaker 22:  
-And
-
-[01:45:37] Art Bell:  
-The understanding was clearly, publicly, that the all state charges from Montana would be dropped. Now that doesn't mean they wouldn't face federal charges on the check-kiting business.
+Now, that's the way. Look, I watched CNN at nine o'clock, and the understanding was clearly, publicly, that the all state charges from Montana would be dropped. Now that doesn't mean they wouldn't face federal charges on the check-kiting business.
 
 [01:45:51] Caller 17:  
 Oh, maybe that's where I'm misunderstanding because they had the, I know they they they asked if they could see the state legislature.
@@ -1534,7 +1468,7 @@ Oh, maybe that's where I'm misunderstanding because they had the, I know they th
 That's right. Yes.
 
 [01:45:59] Caller 17:  
-That's right. The state legislature refused them and told them no way, not until you you know, not until you turn yourselves in, and then maybe they'd give them a public forum. But that's why Bob Drake said, well, they're you know they're having a they're celebrating almost inside the compound. But he goes, I think they're misunderstanding that that they're not free of all the charges. But so maybe there's some kind of confusion going on there. I just thought I'd mention it. As far as the ghost wolf thing goes, how would I get in contact with him? To you, you'd given out his number, and I know that you don't keep that stuff right around there. If somebody happens to remember the number to reach him. Maybe they could give it back out on the air. I could write it down.
+The state legislature refused them and told them no way, not until you you know, not until you turn yourselves in, and then maybe they'd give them a public forum. But that's why Bo Gritz said, well, they're you know they're having a they're celebrating almost inside the compound. But he goes, I think they're misunderstanding that that they're not free of all the charges. But so maybe there's some kind of confusion going on there. I just thought I'd mention it. As far as the ghost wolf thing goes, how would I get in contact with him? To you, you'd given out his number, and I know that you don't keep that stuff right around there. If somebody happens to remember the number to reach him. Maybe they could give it back out on the air. I could write it down.
 
 [01:46:33] Art Bell:  
 All right, all right. Thank you. I'll see what I can do. You're right. I don't keep it handy. I have so many guests on a guest a day sometimes, and so we don't. I don't keep it all handy. It would be burdensome, but I do have it, and we'll see what we can do for you. West of the Rockies, you're on the air. Good morning.
@@ -1564,10 +1498,10 @@ Okay.
 That's good. Yes, I saw Paranormal Borderline. What segment are you talking about?
 
 [01:47:17] Caller 18:  
-I'm talking about the Paul Helm. His daughter was. I
+I'm talking about the Paul Helm. His daughter was.
 
 [01:47:21] Art Bell:  
-Think it's Paul Hill, isn't it?
+I think it's Paul Hill, isn't it?
 
 [01:47:23] Caller 18:  
 Paul Hill, maybe that's it.
@@ -1579,10 +1513,10 @@ Right.
 And what about getting this Dr. Robert Wood or Richard Paul on for an interview? Evidently, this Paul.
 
 [01:47:34] Art Bell:  
-Paul
+Paul Hill?
 
-[01:47:34] Caller 18:  
-Hill. Yeah, I had I had interviewed some people from the Apollo project, our program there.
+[01:47:35] Caller 18:  
+Yeah, I had interviewed some people from the Apollo project, our program there.
 
 [01:47:40] Art Bell:  
 That's right. Well, he apparently collected all of this data on anomalous flying craft over the years. Worked for NASA, and then his daughter took the manuscript, and it's being published. It's all very interesting. Yes. Yes, it is. I'll see if I can pursue him as a guest, sir. Thank you very much. Yes, that was a good segment. Now the next segment of Paranormal Borderline, which runs on the UPN network, is going to have Gordon Cooper on. And Gordon Cooper is apparently going to say that he saw UFOs. He saw craft while he was in space. That's my understanding of what he's going to say. If he does, it's going to rock a lot of people. First time caller line, you're on the air.
@@ -1612,7 +1546,13 @@ And I got something for you to chew on here. I heard another one of your callers
 All right, you got your radio on, don't you?
 
 [01:48:55] Caller 19:  
-Yes, I do. Turn it off. Okay, sir.
+Yes, I do.
+
+[01:48:56] Art Bell:  
+Turn it off.
+
+[01:48:57] Caller 19:  
+Okay, sir.
 
 [01:48:58] Art Bell:  
 Please, thank you.
@@ -1630,10 +1570,10 @@ And talking about respirators and stuff like that and breathing oxygen. Well, if
 Well, it sounds like it'd be an awful way to go. That's what I would comment on. Have you seen the drawings of this Chupacabra? Ugly, ugly, ugly creature. Looks almost prehistoric. Oh, by the way, while we're on the subject of prehistoric, the Randolph Winters photographs of dinosaurs are now on my web page. So for everybody who's been driving me nuts about the dinos, they're up there. Go take a look. Be my guest. They look like dinosaurs to me, not as clear as you might want them. But there are several generations of photographs, as a matter of fact. But it's to me, they're clearly dinosaurs. You can say what you want. There are people who said, " Well, it's from some movie. I don't think so. It does not look to me as though they're from some movie. I can't verify they're really dinosaurs. Certainly look like dinosaurs. Anyway, they're on my web page, and that is `www.artbell.com`. See the dinos. `www.artbell.com`. East of the Rockies, you're on the air. Hello.
 
 [01:50:39] Caller 20:  
-Yes. Hello, Mr. Bell. Very interesting program. Once again, keep up the good work, please. Thank
+Yes. Hello, Mr. Bell. Very interesting program. Once again, keep up the good work, please.
 
 [01:50:44] Art Bell:  
-You.
+Thank you.
 
 [01:50:44] Caller 20:  
 The dissemination of information that is information valuable, like Einstein talked about, good theories. The Chupacabra that seems maybe a blend of mammal possible and reptilian there. yeah. I saw the installed mysteries there last week. Now I've got a little more background here. Excuse me about these dinosaur photos. I probably don't have a computer system. I'm sort of a quote unquote dinosaur in a way, if you say. But I got a few friends helping me to climb that information ladder there.
@@ -1768,7 +1708,7 @@ Good morning, Mr. Bell.
 Good morning, Mr. Caller.
 
 [01:59:27] Caller 23:  
-This is Reggie Envelajo. I have a couple of questions I've written down for people to think about.
+This is Reggie in Vallejo. I have a couple of questions I've written down for people to think about.
 
 [01:59:33] Art Bell:  
 Okay.
@@ -1786,19 +1726,19 @@ Correct.
 That'd be a pathetic ending, wouldn't it?
 
 [01:59:59] Caller 23:  
-Yes,
+Yes, sir.
 
 [01:59:59] Art Bell:  
-Sir. For all the striving and sweat of mankind to blink out in one instant.
+For all the striving and sweat of mankind to blink out in one instant.
 
 [02:00:06] Caller 23:  
 Another way to annoy people is to call a national radio program and forget what you want to say.
 
 [02:00:13] Art Bell:  
-That's true. That's why you write it down, huh? Yes,
+That's true. That's why you write it down, huh?
 
 [02:00:16] Caller 23:  
-Sir.
+Yes, sir.
 
 [02:00:16] Art Bell:  
 All right. Well, I appreciate that, and so does everybody. That happens to people. They get through. They get nervous. They go into utter mental block. I'm fairly used to it. It occurs to you. They're so surprised. They're so shocked to get through. They just sort of mentally gridlock. Wildcard line, you're on the air.
@@ -1950,11 +1890,8 @@ Yeah, but that's that's not Gabriel's Horn. I'm telling you, it's got a it's got
 [02:05:33] Caller 25:  
 Well, there's one other suggestion,
 
-[02:05:34] Unknown Speaker 30:  
-And
-
 [02:05:34] Art Bell:  
-That is
+And that is?
 
 [02:05:34] Caller 25:  
 A film called The Lord of the Flies.
@@ -1975,115 +1912,82 @@ Very good.
 Thank you. We're having a Gabriel's Horn contest, actually, and the I will know it when I hear it. Not that I'm an expert, but I mean I've seen the movies where they represent it to be Gabriel's Horn. It's got a certain sound to it. I need that. Can't find it. So, in a moment of desperation, I have turned to you, the audience. I'm satisfied that somebody and I will give credit where credit is due. Whoever comes up with what sounds like the real thing, I'll give you credit. First time caller line, you're on the air. Hello.
 
 [02:06:54] Caller 26:  
-All right, Bill. This is John from Albany, Oregon.
+Hi, Bill. This is John from Albany, Oregon.
 
 [02:06:56] Art Bell:  
 How you doing, John?
 
 [02:06:57] Caller 26:  
-Real good. Hey, I don't mean to get you off track, but the question I want to ask you about-you know-you've been talking about UFOs and all that with Mr. Hogland the whole bit. My question is, what do you?
+Real good. Hey, I don't mean to get you off track, but the question I want to ask you about-you know-you've been talking about UFOs and all that with Mr. Hoagland and the whole bit. My question is, what do you?
 
 [02:07:10] Art Bell:  
 Richard Hoagland does not talk about UFOs. Where do you get that? I've never heard Richard Hoagland talk about UFOs.
 
 [02:07:16] Caller 26:  
-Okay. Okay. Okay.
-
-[02:07:18] Caller 25:  
-Okay.
-
-[02:07:18] Art Bell:  
-The
-
-[02:07:21] Caller 25:  
-Question I
-
-[02:07:22] Caller 26:  
-Want to ask
-
-[02:07:23] Caller 25:  
-You
-
-[02:07:23] Caller 26:  
-Is: Yes.
-
-[02:07:23] Caller 25:  
-What's your guys' theories on the crop circles?
+Okay, okay, okay. The question I want to ask you is, what's your guys' theories on the crop circle?
 
 [02:07:26] Art Bell:  
 UFOs. I don't know. I have no idea. The answer is I have no idea. If I knew what crop circles were, I'd have told you all long ago. For all I know, they're musical notes. Messages. You stop that down there. Something like that. I have no idea. No idea. East of the Rockies, you're on the air.
 
-[02:07:53] Unknown Speaker 31:  
+[02:07:53] Caller 40:  
 Hi, Art. This is Scott from Minneapolis.
 
 [02:07:56] Art Bell:  
 Yes, sir.
 
-[02:07:57] Unknown Speaker 31:  
+[02:07:57] Caller 40:  
 I wanted to test your memory a little bit.
 
 [02:07:59] Art Bell:  
 Okay.
 
-[02:08:00] Unknown Speaker 31:  
+[02:08:00] Caller 40:  
 A while back, you did a show on remote viewing.
 
 [02:08:04] Art Bell:  
 That's right.
 
-[02:08:05] Unknown Speaker 31:  
+[02:08:05] Caller 40:  
 And in Minneapolis, we don't get to hear your program till the end. We get cut off. So I never did find out what you were looking at. I was wondering if you could tell me.
 
 [02:08:15] Art Bell:  
 Of course, I had been looking at a piece of marble somebody had sent me from Los Angeles. This wonderful piece of marble in which they had laser cut my image, and it was a piece of marble sitting in a metal frame. And believe it or not, two people hit it dead on. One scared the hell out of me. He sent me a fax showing this marble or this picture of me in stone because it was thick, sitting in a metal frame. Now, what are the odds of that?
 
-[02:08:53] Unknown Speaker 31:  
-Huh? I don't know. I guess you should have asked them for
-
-[02:08:57] Art Bell:  
-The
-
-[02:08:57] Unknown Speaker 31:  
-Next week's lottery numbers.
+[02:08:53] Caller 40:  
+Huh? I don't know. I guess you should have asked them for next week's lottery numbers.
 
 [02:08:58] Art Bell:  
 Yeah, that's right. It was really, really, really eerie, and it actually scared me a little bit.
 
-[02:09:03] Unknown Speaker 31:  
+[02:09:03] Caller 40:  
 Yeah.
 
 [02:09:04] Art Bell:  
 People, you know, I felt like there was an intrusion going on. My wife was sitting in the other room. She said she felt like people were around her. Really weird.
 
-[02:09:14] Unknown Speaker 31:  
+[02:09:14] Caller 40:  
 Yeah, that's really strange. Yeah, I was driving around in my car when you were doing that show, and for some reason, a box of Kleenex kept popping into my head.
 
 [02:09:25] Art Bell:  
 No.
 
-[02:09:25] Unknown Speaker 31:  
-Not that's what you were looking at.
+[02:09:25] Caller 40:  
+I thought that's what you were looking at.
 
 [02:09:27] Art Bell:  
 Not even close.
 
-[02:09:28] Unknown Speaker 31:  
+[02:09:28] Caller 40:  
 Right.
 
 [02:09:28] Art Bell:  
-You don't get the jump.
+You don't get the job. Thank you.
 
-[02:09:30] Unknown Speaker 31:  
-Thank
-
-[02:09:32] Art Bell:  
-You.
-
-[02:09:32] Unknown Speaker 31:  
-Yeah, thanks. Take
+[02:09:32] Caller 40:  
+Yeah, thanks.
 
 [02:09:33] Art Bell:  
-Care. No, that's what it was, and it was really a weird night. That was the night we were talking about remote viewing. My memory is very good about this, and we decided to try that experiment. We let the audience remotely view, and two people hit it dead on the head. Now that's impossible. Of all the things that could have been to nail down a marble image, there's a company in L.A. that produces it. By the way, it's wonderful. But to nail that down and the metal frame that held it, it was kind of a weird little frame that held it, was impossible, absolutely impossible. And yet two people did it. One did it with a fax. Just absolutely impossible. It was eerie. Gave me the heebie-jeebies. First time caller line. You're on the air.
+Take care. No, that's what it was, and it was really a weird night. That was the night we were talking about remote viewing. My memory is very good about this, and we decided to try that experiment. We let the audience remotely view, and two people hit it dead on the head. Now that's impossible. Of all the things that could have been to nail down a marble image, there's a company in L.A. that produces it. By the way, it's wonderful. But to nail that down and the metal frame that held it, it was kind of a weird little frame that held it, was impossible, absolutely impossible. And yet two people did it. One did it with a fax. Just absolutely impossible. It was eerie. Gave me the heebie-jeebies. First time caller line. You're on the air.
 
 [02:10:25] Caller 27:  
 I can't believe it.
@@ -2092,22 +1996,22 @@ I can't believe it.
 Well, you can believe it.
 
 [02:10:28] Caller 27:  
-Is this Art Bill?
+Is this Art Bell?
 
 [02:10:29] Art Bell:  
 Yes.
 
 [02:10:30] Caller 27:  
-Okay, my name is Cam from Phoenix, Arizona.
+Okay, my name is Kay, I'm from Phoenix, Arizona.
 
 [02:10:33] Art Bell:  
-Hi, Cam.
+Hi, Kay.
 
 [02:10:33] Caller 27:  
 I have called about seven times tonight. Got the sound.
 
 [02:10:38] Art Bell:  
-Okay, Turn your radio off.
+Kay, turn your radio off.
 
 [02:10:40] Caller 27:  
 Okay. That's
@@ -2125,7 +2029,7 @@ What do you think all that means?
 I think it means that entry lines exist, power entry lines for space vehicles, and one of them, I think, on the entry line, got dropped off in Roswell, New Mexico.
 
 [02:11:45] Art Bell:  
-Well, it may also mean that Trump Nevada is going to be the one world headquarters.
+Well, it may also mean that Pahrump, Nevada, is going to be the one world headquarters.
 
 [02:11:51] Caller 27:  
 I can believe that, but the important thing. I went to sleep tonight, and when I woke up, it was where the man was talking about the turning yourself inside out or turning something inside out.
@@ -2140,13 +2044,7 @@ Hi,
 You are Charles. Hello, Charles. There is someone who knows how to give his first name.
 
 [02:12:59] Caller 28:  
-Thank
-
-[02:13:00] Art Bell:  
-You.
-
-[02:13:01] Caller 28:  
-Yeah, that was pretty simple. Hey, you know, I like your idea about this cable horn, but don't you think that you're going to get quite a bit of accusations from these about the antichrist thing?
+Thank you. Yeah, that was pretty simple. Hey, you know, I like your idea about this cable horn, but don't you think that you're going to get quite a bit of accusations from these about the antichrist thing?
 
 [02:13:18] Art Bell:  
 Well, I've been getting that right along.
@@ -2155,7 +2053,7 @@ Well, I've been getting that right along.
 Yeah, I mean, I think it's going to step up quite a bit.
 
 [02:13:25] Art Bell:  
-Well, hey, I've got a tough height.
+Well, hey, I've got a tough hide.
 
 [02:13:28] Caller 28:  
 Well, you know, I know that.
@@ -2179,54 +2077,45 @@ I know. No, I feel like today's news or much of the news that we get demands Gab
 Well, I agree.
 
 [02:13:52] Art Bell:  
-See, there
-
-[02:13:52] Caller 28:  
-You are.
-
-[02:13:53] Art Bell:  
-So, I just, all I need now is a good, believable Gabriel's horn.
+See, there you are. So, I just, all I need now is a good, believable Gabriel's horn.
 
 [02:13:57] Caller 28:  
 Well, Maybe we'll wake up a lot of people.
 
 [02:14:02] Art Bell:  
-Maybe we will. Thank you, my friend, and don't worry about it. They're coming after me all the time. West of the Rockies, you're on the
+Maybe we will. Thank you, my friend, and don't worry about it. They're coming after me all the time. West of the Rockies, you're on the air.
 
-[02:14:11] Unknown Speaker 32:  
-Air.
-
-[02:14:11] Unknown Speaker 33:  
-Hey, Art, come from L.A.
+[02:14:11] Caller 41:  
+Hey, Art, calling from L.A.
 
 [02:14:12] Art Bell:  
 Yes, sir.
 
-[02:14:13] Unknown Speaker 33:  
+[02:14:13] Caller 41:  
 I was calling because I just went to a movie. It's an animated movie called All Dogs Go to Heaven Part Two, and it's all about this evil dog trying to steal Gabriel's horn, and it falls out of the sky, and the other dog has to go and try to bring it back to earn his wings.
 
 [02:14:28] Art Bell:  
 But probably any Gabriel's horn, and that would have barking dogs in it. I don't think that'd be appropriate.
 
-[02:14:32] Unknown Speaker 33:  
+[02:14:32] Caller 41:  
 No, They did have a thing where they blew it to get back into heaven or whatever. And unless, like in animation, they used a cheap you know regular horn. But I
 
 [02:14:43] Art Bell:  
 Think probably it's true that all dogs do go to heaven.
 
-[02:14:45] Unknown Speaker 33:  
+[02:14:45] Caller 41:  
 Well, the movie is about that. I'm not
 
 [02:14:48] Art Bell:  
 Sure about all cats.
 
-[02:14:49] Unknown Speaker 33:  
+[02:14:49] Caller 41:  
 Somebody has access to it.
 
 [02:14:51] Art Bell:  
 All right. Well, we'll check that one out.
 
-[02:14:53] Unknown Speaker 33:  
+[02:14:53] Caller 41:  
 Good luck.
 
 [02:14:53] Art Bell:  
@@ -2269,12 +2158,12 @@ Well, It depends. Like for me, from just being a viewer on TV, you know, I just 
 You like to hear that out in the woods?
 
 [02:16:39] Caller 29:  
-Oh, I
+Oh, I believe now.
 
 [02:16:41] Art Bell:  
-Believe now. Me too. All right, sir. Thank you very much. West of the Rockies, you're on the air. Hello.
+Me too. All right, sir. Thank you very much. West of the Rockies, you're on the air. Hello.
 
-[02:16:45] Caller 30:  
+[02:16:45] Caller 31:  
 Yeah, Emory from Everett.
 
 [02:16:47] Art Bell:  
@@ -2299,13 +2188,7 @@ Okay.
 Every time I do it, it turns out poorly, Emory. I'm sorry.
 
 [02:17:00] Caller 31:  
-No
-
-[02:17:00] Unknown Speaker 34:  
-Problem,
-
-[02:17:01] Unknown Speaker 35:  
-Partner.
+No problem, partner.
 
 [02:17:01] Art Bell:  
 All right, thank you. Every time I let somebody tell a joke, I end up having to hit the bleep er button, like that guy who couldn't stop saying his last name here a few minutes ago. Then couldn't get started once he did. East of the Rockies, you're on the air. Hello.
@@ -2350,13 +2233,10 @@ And he's talking about selling off 12 million,
 Well, so that's not even one day's supply. So how much of an effect can that really have?
 
 [02:18:08] Art Bell:  
-Well, if he can affect the spot price, it will have an effect. Now, one day's supply is more than you might imagine, and it might start the price moving in the right direction. I don't know. I just know that it's going to do a lot more than. Well,
-
-[02:18:23] Unknown Speaker 36:  
-And
+Well, if he can affect the spot price, it will have an effect. Now, one day's supply is more than you might imagine, and it might start the price moving in the right direction. I don't know. I just know that it's going to do a lot more than that.
 
 [02:18:23] Caller 30:  
-And then the other thing was talking about buying up some cattle or something to help the price of the beef
+Well, and then the other thing was talking about buying up some cattle or something to help the price of the beef
 
 [02:18:29] Art Bell:  
 To raise the price of beef.
@@ -2374,16 +2254,7 @@ Yeah. Should our government be involved in that?
 It's a different question.
 
 [02:18:50] Caller 30:  
-Yeah. Well, I don't think they should be. I think
-
-[02:18:54] Unknown Speaker 37:  
-They
-
-[02:18:55] Art Bell:  
-Mess up
-
-[02:18:55] Caller 30:  
-Economy every time they get involved in those kinds of things.
+Yeah. Well, I don't think they should be. I think they mess up the economy every time they get involved in those kinds of things.
 
 [02:18:58] Art Bell:  
 Probably not is the answer. I would agree with that. Probably not. However, when you look at it realistically, and I'll say it once again, just to be really sure that you understand, that's the only way you're ever going to affect the price, if it can be done at all. Should it be done? That's a very different question. But if it is, as we believe it is, supply and demand, then giving more supply is going to result in lower prices. When you have more available than you have people who wish to buy it, then inevitably the price is going to come down. So I was simply approving the method. Now whether it ought to be done or not, that's an entirely different question. I have to think about that. I would say that you're on the right track. That it's not going to make a great deal of difference. The method is correct. Yeah, I'll think about that a little bit. It's a point well made. Well, all right, we're going to break here at the bottom of the hour. We'll be right back with more unscreened talk radio, spontaneous. When we continue in a moment,
@@ -2404,18 +2275,28 @@ Song.
 Hello, Mr. Bishop. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. I know it's coming up. About now. Oh, that do something to your spine. Let's go lay down on the thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.
 
 [02:22:34] Caller 32:  
-Hi, Art. Jeff calling from Ellensburg, Washington. Hi, Jeff. Good to talk to you, first-time caller. Been listening to you now for a little over a year, and I want to say I really, really do enjoy your show.
+Hi, Art. Jeff calling from Ellensburg, Washington.
+
+[02:22:36] Art Bell:  
+Hi, Jeff.
+
+[02:22:38] Caller 32:  
+Good to talk to you, first-time caller. Been listening to you now for a little over a year, and I want to say I really, really do enjoy your show.
 
 [02:22:45] Art Bell:  
-Thank
+Thank you. It is weird.
 
 [02:22:46] Caller 32:  
-You.
+Yeah, yeah, it's different.
 
-It is weird. Yeah, yeah, it's different. Yeah, different. Different is good, though. That's what they
+[02:22:49] Art Bell:  
+Different.
 
-[02:22:52] Unknown Speaker 39:  
-Say.
+[02:22:50] Caller 32:  
+Yeah, different. Different is good, though.
+
+[02:22:51] Art Bell:  
+That's what they say.
 
 [02:22:53] Caller 32:  
 A couple of things here, and I don't want to run it to ground, but everybody's talking about the quickening. I'm an ER nurse. Have been for about eight years now.
@@ -2432,8 +2313,8 @@ That's why.
 [02:23:11] Caller 32:  
 You know, and I don't know in The you know short eight years I've been in the ER you know you see these things firsthand and you see the apathy and the lack of inhibitions of people and it's getting worse.
 
-[02:23:28] Unknown Speaker 40:  
-I know
+[02:23:28] Art Bell:  
+I know.
 
 [02:23:29] Caller 32:  
 It's a sad and scary thing.
@@ -2442,13 +2323,7 @@ It's a sad and scary thing.
 Well, I'm not sure where it's all headed, but I guess a lot of us are going to find out.
 
 [02:23:37] Caller 32:  
-Yeah, I hope I'm around to see it. So kind of
-
-[02:23:41] Art Bell:  
-See
-
-[02:23:41] Caller 32:  
-The end of the story,
+Yeah, I hope I'm around to see it, see the end of the story.
 
 [02:23:42] Art Bell:  
 The rest of the story. That's right. All right, thank you very much. All right,
@@ -2529,10 +2404,10 @@ Yeah, me too.
 Thank you.
 
 [02:26:54] Caller 33:  
-Okay, thank you. See you
+Okay, thank you.
 
 [02:26:55] Art Bell:  
-Later. I think that had more do with devils within than without, and that's that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First time caller line, you're on the air.
+Bye-bye. I think that had more to do with devils within than without, and that's that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First time caller line, you're on the air.
 
 [02:27:19] Caller 34:  
 Hi, Art. This is Tom from Phoenix. How are you this evening?
@@ -2607,16 +2482,10 @@ Don't know. I don't know.
 Aren't the people in Phoenix asking themselves that?
 
 [02:28:20] Caller 34:  
-You know, I really don't know. Probably, I think that things have definitely got a lot more violent here.
-
-[02:28:28] Art Bell:  
-Or is it
-
-[02:28:28] Caller 34:  
-Just? I'm a native.
+You know, I really don't know. Probably, I think that things have definitely got a lot more violent here. I'm a native.
 
 [02:28:30] Art Bell:  
-Is it just a point where we hear this kind of news and we go,
+Is it just to the point where we hear this kind of news and we go, hmm?
 
 [02:28:34] Caller 34:  
 Yeah, you're shocked at first, and then it just kind of dissipates.
@@ -2634,10 +2503,10 @@ The fire department just happened to be nearby.
 Yes.
 
 [02:28:46] Art Bell:  
-I'm afraid I don't miss much. No,
+I'm afraid I don't miss much.
 
 [02:28:49] Caller 34:  
-You don't.
+No, you don't.
 
 [02:28:50] Art Bell:  
 People wonder why I want Gabriel's Horn.
@@ -2646,13 +2515,10 @@ People wonder why I want Gabriel's Horn.
 Well, that was my suggestion.
 
 [02:28:55] Art Bell:  
-I appreciate
+I appreciate it.
 
-[02:28:55] Unknown Speaker 42:  
-It. Great
-
-[02:28:56] Caller 34:  
-Movie, though.
+[02:28:55] Caller 34:  
+Great movie, though.
 
 [02:28:56] Art Bell:  
 Oh yes, it truly a great movie. A battle between heaven and hell.
@@ -2664,13 +2530,13 @@ Right.
 Thank you. Very, very good movie. If you haven't seen it yet, check it out. Christopher Walken, boy, he's perfect. Perfect in that. Absolutely perfect. It's like the part was made for him, eerily so. I mean, it was really eerie. I don't know whether you've had a chance to see it or not. It's running pay per view, and I think you can rent it. It's called The Prophecy. East of the Rockies, you're on the air. Hi.
 
 [02:29:32] Caller 35:  
-Good morning, Nard Bell. How are you today?
+Good morning, [inaudible]. How are you today?
 
 [02:29:33] Art Bell:  
 Fine.
 
 [02:29:34] Caller 35:  
-This is Bob in Nova Scotia, Canada. Colin.
+This is Bob in Nova Scotia, Canada. [inaudible]
 
 [02:29:37] Art Bell:  
 Nova Scotia.
@@ -2730,13 +2596,7 @@ Yeah.
 So it's one of our affiliates.
 
 [02:30:28] Caller 35:  
-I guess so. Yeah. Is it your program?
-
-[02:30:30] Art Bell:  
-Is it like
-
-[02:30:31] Caller 35:  
-Greenland the other night?
+I guess so. Yeah. They're carrying some of your programming, like Dreamland the other night.
 
 [02:30:31] Art Bell:  
 Is it? Is it? Sir, is it WWTN? W.
@@ -2805,10 +2665,10 @@ Glad to know we've got a listener in Nova Scotia.
 Yeah, well, put a little flag there in the map for New Glasgow, Nova Scotia.
 
 [02:31:56] Art Bell:  
-All right, my friend. Thank
+All right, my friend. Thank you.
 
 [02:31:57] Caller 35:  
-You. Have a good day, Art.
+Have a good day, Art.
 
 [02:31:59] Art Bell:  
 Take care. That's nice. Nova Scotia. Wow. Yeah, we're all over the place. It's amazing to me. Wildcard line, you're on the air. Good morning.
@@ -2907,54 +2767,45 @@ No.
 Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or mabys or they say or something like that. Nice talking to you, Art. Take care, sir. You're holding the road there, man. Well, see
 
 [02:35:16] Art Bell:  
-You later. That's right. Don't turn into roadkill. West of the Rockies, you're on the
+You later. That's right. Don't turn into roadkill. West of the Rockies, you're on the air.
 
-[02:35:21] Unknown Speaker 44:  
-Air. Good
-
-[02:35:21] Unknown Speaker 45:  
-Morning, Hart. Hello. This is Lou from Las Cruces, Mexico.
+[02:35:21] Caller 42:  
+Good morning, Art. Hello. This is Lou from Las Cruces, New Mexico.
 
 [02:35:24] Art Bell:  
 Yes, sir.
 
-[02:35:25] Unknown Speaker 45:  
+[02:35:25] Caller 42:  
 I think I missed something tonight. Did your guests ever say what year or time frame the experiment took place in?
 
 [02:35:34] Art Bell:  
 Well, there's a lot of documentation about that, sir.
 
-[02:35:36] Unknown Speaker 45:  
+[02:35:36] Caller 42:  
 Was this during the war, or do you
 
 [02:35:40] Art Bell:  
 Know? let's see. The Philadelphia Experiment, nineteen. I don't want to say it and be wrong. So it was.
 
-[02:35:51] Unknown Speaker 45:  
+[02:35:51] Caller 42:  
 The reason I ask is that.
 
 [02:35:52] Art Bell:  
 You know, I think it was pre-war. I think it was forty. I'm thinking forty-three, but I'm not sure.
 
-[02:35:57] Unknown Speaker 45:  
-Reason I ask is he mentioned Tulsa. Tulsa died in 1943,
-
-[02:36:01] Art Bell:  
-And
-
-[02:36:02] Unknown Speaker 45:  
-He wasn't in decline. Oh, for about 20 years or so, he died at 86 years old.
+[02:35:57] Caller 42:  
+Reason I ask is he mentioned Tesla. Tesla died in 1943, and he was in a decline for about 20 years or so, he died at 86 years old.
 
 [02:36:08] Art Bell:  
 Well, that's the year that first occurred to me was 43.
 
-[02:36:11] Unknown Speaker 45:  
+[02:36:11] Caller 42:  
 Right. So, and he probably didn't do anything since the 30s or so. So I was wondering how Tesla could have.
 
 [02:36:18] Art Bell:  
 I don't know. I I may have been wrong about the year. It's may have been earlier 40s. I don't know.
 
-[02:36:23] Unknown Speaker 45:  
+[02:36:23] Caller 42:  
 Okay, well I'll look into it on myself and have a good morning.
 
 [02:36:25] Art Bell:  
@@ -2972,11 +2823,8 @@ Hi, Art.
 [02:36:39] Art Bell:  
 Hi, sir.
 
-[02:36:40] Unknown Speaker 46:  
-This is
-
 [02:36:40] Caller 38:  
-Scott in Oregon.
+This is Scott in Oregon.
 
 [02:36:41] Art Bell:  
 Yes, Scott.
@@ -3033,19 +2881,10 @@ That guy that killed all the people down in Australia, was he centered at the ce
 Oh, I'm sure he was, but I'm sure he was driven by fear.
 
 [02:38:27] Art Bell:  
-It's sir, thank you. I don't know, fear of what? First time caller line, hello there. Hi. Hi. You've only got time to tell America and beyond. Good night.
+All right, sir. Thank you. I don't know, fear of what? First time caller line, hello there. Hi. Hi. You've only got time to tell America and beyond. Good night.
 
 [02:38:39] Caller 39:  
-Ah well, this is Cannon Reno saying good night, America.
+Ah well, this is Ken Reno saying good night, America.
 
 [02:38:42] Art Bell:  
-You did it just right. There's a
-
-[02:38:44] Art Bell:  
-Good listener, you know he is. Thank you all very much. We'll do this again tomorrow night, same time, same station.
-
-[02:38:52] Caller 39:  
-From the high desert. Good night,
-
-[02:38:54] Art Bell:  
-America.
+You did it just right. There's a good listener, you know he is. Thank you all very much. We'll do this again tomorrow night, same time, same station. From the high desert, good night, America!

@@ -48,10 +48,16 @@ That's good. Turn it off.
 First time caller.
 
 [00:22:35] Art Bell:  
-Yes,
+Yes, sir.
 
 [00:22:36] Caller 1:  
-Sir. Calling from KTRH. Houston. Yes, sir. And I'm a over the road truck driver. I don't get to listen to you very often. The last time I listened, you had a I can't remember the gentleman's name, a philanthropist, Tom, that was talking about the fusion cold pack.
+I'm calling from KTRH.
+
+[00:22:37] Art Bell:  
+Houston.
+
+[00:22:38] Caller 1:  
+Yes, sir. And I'm an over-the-road truck driver. I don't get to listen to you very often. The last time I listened, you had a I can't remember the gentleman's name, a philanthropist, Tom, that was talking about the fusion cold pack.
 
 [00:22:54] Art Bell:  
 That would have been a physicist.
@@ -173,13 +179,10 @@ Oh three.
 Four four three.
 
 [00:31:11] Caller 3:  
-Four
+Four. Four. Three.
 
-[00:31:11] Unknown Speaker 1:  
-Four
-
-[00:31:11] Art Bell:  
-Three. Dash zero three three six.
+[00:31:12] Art Bell:  
+Dash zero three three six.
 
 [00:31:15] Caller 3:  
 Three three six.
@@ -557,7 +560,7 @@ I love your show, and you have a good evening.
 Thank you. I am a, I'm an ex-military person. I know what it means to follow lawful orders, and I do not agree with the UN. I do not agree with our participation. I don't want our men under command of anybody else. Thank you very much. They need to be under the command of American officers. I agree with that, but I am able in my head to separate that. the United States has made lawful treaties with member nations of the UN. They are lawful treaties. They are the law of the land. When Michael News said he would not adorn that on his uniform, which he was ordered to, he was breaking a portion of the UCMJ that says you will, you will obey lawful orders. And by God, it was lawful. Now, if you don't think it's lawful, you're out here in the private sector. Maybe you have a chance to change it. You get on the phone to Congressman or your senator and tell us to get the hell out of those treaties. To vote to get us out of those treaties, the proper way is for you to do it, for whoever doesn't like it to do it, not for Michael New to do it. First time caller line, you're on the air.
 
 [00:57:13] Caller 10:  
-Hi, this is Art Bell.
+Hi, is this Art Bell?
 
 [00:57:14] Art Bell:  
 Yes,
@@ -598,14 +601,14 @@ That's about all I needed to know.
 [00:57:50] Art Bell:  
 All right, sir. Have a good morning. In other words, if my recollection of the Scallion predictions is accurate, that is not what is is about to occur right now. I believe, and I'm this is supposition. This is Art Bell doing recollection of his interview with Mr. Scallion. All right, the four hour interview. And by the way, I recommend to you that you get the four hour interview we we did with Gordon Michael Scallion on Coast. It is the most comprehensive, the longest interview, as far as I know, Gordon Michael Scallion has ever done anywhere now? If my recollection is correct, this-if this should this particular cycle of eight-point earthquakes manifest itself, there would then be a period of time where there would be a lot of refugees from the west coast. I'm recalling this now from the long interview. There would then be another cycle of quakes that would be real earth movers, if you will, and those are the ones that would reshape the map. Now that is my general recollection of the the general tone of the last large interview we did with Gordon Michael Scallion. I would appreciate any of you jogging your memories and backing me up or correcting me. Okay, Art, I'm an ex-Marine like your mom. I'm sick and tired of hearing how U.S. forces in Bosnia will not be placed in harm's way. If we're going to do this, let's do it with the attitude that they had in 1776. Remember, don't tread on me. This not going into harm's way sounds wimpy. Well, he's right about that. They certainly are going into harm's way. That's Dennis from Missoula. We'll be right back.
 
-[01:01:21] Unknown Speaker 3:  
-The.
+[01:01:40] Ross Mitchell:  
+You're listening to Art Bell, Somewhere in Time, tonight featuring a replay of Coast to Coast AM from December 6th, 1995.
 
 [01:01:49] Art Bell:  
 Hi, everybody. Well, I guess Nightline did a piece on Gingrich's latest problems, and I got a fax from Larry, listening in Kansasville, Land up there in the Bay Area. And he says, first, I don't understand why the press is so interested in Newt's improprieties, while Clinton, it seems, can literally get away with murder. Well, I. I know why. It's karma. It's get back time. You'll recall Newt Gingrich had a lot to do with getting Jim right, and he was vilified, and now Newt is being vilified. The Democrats going after Newt. That's all there is to it. It is a straight on payback. You can be sure of it. A lot of the charges against Newt Gingrich are pure bull, but that doesn't matter. They're going after him anyway. It is political payback. That's all there is to it. They're going after him. Hey Art, if you asked the dinosaurs, 65 million years ago, would you like to be extinct? They would have said, " Bad idea." But if not for that change, we, as in Homo sapiens, would not be here. You, my friend, are just another dinosaur. Jeff and Pam from Eugene. Well, you're probably right. That doesn't change my answer. If they would ask me, " Do I want to be extinct?" I would still respond, " Bad idea." Though I might be about to turn into somebody's future petroleum supply, I still think it's bad idea. I just cannot get behind this new age. Welcome it with open arms. You know, if it's coming, whatever change is coming, welcome it. The human condition is going to improve. Ah, sure. Oh, yeah. Well, maybe millions will die, but through it all, on the other end, we're going to come out stronger-or not at all. Whatever the case is, that way of looking at it, I just-I've been unable to bring myself to that point. I don't want major disasters and earthquakes. Thank you very much. West of the Rockies, you're on the air. Hello.
 
 [01:04:14] Caller 11:  
-Hi. Hi. Roxanne. I'm in Bend, Oregon.
+Hi. This is Roxanne. I'm in Bend, Oregon.
 
 [01:04:17] Art Bell:  
 Hello, Roxanne.
@@ -617,31 +620,25 @@ Oh, this is a thrill. This is an absolute thrill.
 Well, here you are.
 
 [01:04:24] Caller 11:  
-I really appreciate your information on what's going on. We need to know. I think it's very informative, and the quickening is an excellent word for it because when I was younger, I thought it was going to be happening in five years. I didn't know what to name it, and
-
-[01:04:42] Caller 11:  
-Here
-
-[01:04:43] Caller 11:  
-We are. Here we are, 1995, almost 96.
+I really appreciate your information on what's going on. We need to know. I think it's very informative, and the quickening is an excellent word for it because when I was younger, I thought it was going to be happening in five years. I didn't know what to name it, and here we are. Here we are, 1995, almost 96.
 
 [01:04:47] Caller 11:  
 We're
 
 [01:04:48] Caller 11:  
-Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right
+Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  
-Now. I know. Are you getting that
-
-[01:05:27] Caller 11:  
-Edge too?
-
-[01:05:27] Art Bell:  
-Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do.Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words,I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic.How do you feel about that? West of the Rockies, you're on the air. Hello. Hey
+I know, I know. Are you getting that edge too? Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do.Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words,I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic.How do you feel about that? West of the Rockies, you're on the air. Hello.
 
 [01:08:18] Caller 12:  
-Art, how you doing? This is Joe from LA. Hi Joe. Hey, you know you got to watch the quickening. You got to watch how many passports to Switzerland go through, and then you'll know that it's the quickening.
+Hey, Art, how you doing? This is Joe from L.A.
+
+[01:08:21] Art Bell:  
+Hi, Joe.
+
+[01:08:22] Caller 12:  
+Hey, you know, you got to watch the quickening. You got to watch how many passports to Switzerland go through, and then you'll know that it's the quickening.
 
 [01:08:31] Art Bell:  
 Really?
@@ -790,16 +787,16 @@ Yes, Art, I disagree with you on this thing about this serviceman who's who's re
 Things. Based based based on what?
 
 [01:13:03] Caller 14:  
-Well, I listened to his defense attorney. All right, he was being interviewed on a local show, and he brought out and he read chapter and verse of the Universal Code of Military Justice. It said you won't wear anything on your uniform that has not been approved by Congress, and that was that was or as uniform, and that sir,
+Well, I listened to his defense attorney. All right, he was being interviewed on a local show, and he brought out and he read chapter and verse of the Universal Code of Military Justice. It said you won't wear anything on your uniform that has not been approved by Congress, and that was that was or as uniform, and that
 
 [01:13:22] Art Bell:  
-Sir,
+Sir, sir, sir.
 
-[01:13:22] Unknown Speaker 4:  
-Sir,
+[01:13:23] Caller 14:  
+Yes, sir?
 
 [01:13:23] Art Bell:  
-Yes, sir. When Congress approves a treaty, it becomes the supreme law of the land.
+When Congress approves a treaty, it becomes the supreme law of the land.
 
 [01:13:28] Caller 14:  
 Yes, sir. You and I both know that treaties, all right. Right now, it's the president's word, and the president's word, in order to become a treaty, has to be done with advice and consent and approval of two thirds of the U.S. Senate. And I think you're well aware of
@@ -820,16 +817,10 @@ Yes, but essentially NATO is going in there. France is coming out. It's not NATO
 Yeah.
 
 [01:14:06] Caller 14:  
-And as you're well aware, also, I think what Schwartzkopf says is true: that the United States is rapidly becoming overextended, we we we have. That's
+And as you're well aware, also, I think what Schwartzkopf says is true: that the United States is rapidly becoming overextended, we we we have.
 
-[01:14:17] Unknown Speaker 6:  
-A
-
-[01:14:18] Art Bell:  
-Different no no sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael knew had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. west of the Rockies, you're on the
-
-[01:15:02] Art Bell:  
-Air.
+[01:14:17] Art Bell:  
+That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael knew had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
 
 [01:15:03] Caller 15:  
 Hey, Arnold. Pope calling you from Fairfax, California. I need to turn my radio down just for half a
@@ -883,10 +874,7 @@ No.
 Yeah.
 
 [01:16:23] Art Bell:  
-Ah, that's probably a good idea, sir. Thank you very much. And my fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine, and I am all for getting the French to stop that idiotic testing out in the Pacific. And that doesn't make me a tree hugger. Again, I'm very pragmatic about it, and I think nuclear detonations are a bad idea. We know by now they work. There should be some sort of universal test ban treaty. It should stop. I do agree with that, by the way. Wildcard line, you're on the
-
-[01:17:10] Art Bell:  
-Air.
+Ah, that's probably a good idea, sir. Thank you very much. And my fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine, and I am all for getting the French to stop that idiotic testing out in the Pacific. And that doesn't make me a tree hugger. Again, I'm very pragmatic about it, and I think nuclear detonations are a bad idea. We know by now they work. There should be some sort of universal test ban treaty. It should stop. I do agree with that, by the way. Wildcard line, you're on the air.
 
 [01:17:11] Caller 16:  
 Hi, I heard something in the news a couple months ago they had to do a military order about a fellow who refused to fly with women because it was against his religion, and for that reason they let him go. They didn't charge him or anything. Do you know anything about that?
@@ -1087,28 +1075,16 @@ Well, we're heading there. We shouldn't even go.
 Well, it's a little late for that. I mean, they're already arriving.
 
 [01:34:59] Caller 18:  
-Well, hope there's nothing like Vietnam or like they think it's going
-
-[01:35:04] Caller 18:  
-To be Kuwait. Our boys over
+Well, hope there's nothing like Vietnam or like they think it's going to be Kuwait. Our boys over
 
 [01:35:05] Caller 18:  
-There is what they're thinking. They think they're coming out of
-
-[01:35:08] Caller 18:  
-The holes with white flags.
+There is what they're thinking. They think they're coming out of the holes with white flags.
 
 [01:35:10] Caller 18:  
 Not going to happen.
 
 [01:35:11] Art Bell:  
-No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are six million mines buried in the ground. No,
-
-[01:35:47] Unknown Speaker 9:  
-There are six.
-
-[01:35:48] Art Bell:  
-It's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
+No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are six million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
 
 [01:35:59] Caller 18:  
 Hey, this is Charlie, liberal in California.
@@ -1117,10 +1093,7 @@ Hey, this is Charlie, liberal in California.
 Of course.
 
 [01:36:02] Caller 18:  
-First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to
-
-[01:36:21] Caller 18:  
-Him.
+First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
 
 [01:36:21] Art Bell:  
 Did you think Jim Wright deserved everything that occurred to him?
@@ -1222,10 +1195,10 @@ I believe that.
 See, that's where I.
 
 [01:38:47] Art Bell:  
-Yes, yes. To answer your question, I believe
+Yes, yes. To answer your question, I believe that.
 
 [01:38:50] Caller 18:  
-That. I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other. stuff, you know. You look at, there's going to be three million people in prison in in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think I think you're a doomsayer.
+I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other. stuff, you know. You look at, there's going to be three million people in prison in in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
 Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes.Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
@@ -1414,10 +1387,7 @@ Yeah. Well, it just is when the people see this sleazy stuff, they don't like it
 Resurrecting the word sleazy from the old Jim Wright days, are you, Doc?
 
 [01:47:20] Caller 21:  
-Well, certainly, and he had to go, so that's why, in in the name of fairness, New Gingrich has to
-
-[01:47:25] Caller 21:  
-Go.
+Well, certainly, and he had to go, so that's why, in in the name of fairness, Newt Gingrich has to go.
 
 [01:47:26] Art Bell:  
 Yeah.
@@ -1521,10 +1491,7 @@ Yes.
 I interviewed him a few days ago. Where were you?
 
 [01:50:13] Caller 22:  
-I wasn't able to get to
-
-[01:50:15] Caller 22:  
-The radio, and
+I wasn't able to get to the radio, and
 
 [01:50:18] Art Bell:  
 Well, that's too bad because we did a four-hour interview with him, and you missed it.
@@ -1539,10 +1506,7 @@ Book here anyway. I've been reading it; is fascinating.
 Yes, it is.
 
 [01:50:28] Caller 22:  
-So, I just wondered if you had ever heard
-
-[01:50:30] Caller 22:  
-Of it.
+So, I just wondered if you had ever heard of it.
 
 [01:50:30] Art Bell:  
 Ah,
@@ -1595,16 +1559,10 @@ Oh, tomorrow's Pearl Harbor Day.
 Yes.
 
 [01:51:11] Caller 24:  
-The seventh. Okay. Now, what I was going to say was that when that happened, December the seventh, nineteen forty-one, the war really started in Europe in nineteen thirty-nine. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the first, nineteen thirty-nine, that England and France declared war on Germany. Now, in nineteen forty, the Germans invaded Denmark. Try
-
-[01:51:40] Unknown Speaker 10:  
-And
+The seventh. Okay. Now, what I was going to say was that when that happened, December the seventh, nineteen forty-one, the war really started in Europe in nineteen thirty-nine. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the first, nineteen thirty-nine, that England and France declared war on Germany. Now, in nineteen forty, the Germans invaded Denmark.
 
 [01:51:40] Art Bell:  
-Give me a sense of why we're reviewing all this
-
-[01:51:42] Unknown Speaker 11:  
-History.
+Try and give me a sense of why we're reviewing all this history.
 
 [01:51:43] Caller 24:  
 Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the seventh, 1941, because they they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
@@ -1625,10 +1583,7 @@ Yeah.
 That's a wonderful lesson. Where are you going with this?
 
 [01:52:19] Caller 24:  
-Well, that how on earth can anyone criticize Mr. Roosevelt? They say he he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get
-
-[01:52:34] Unknown Speaker 12:  
-Involved,
+Well, that how on earth can anyone criticize Mr. Roosevelt? They say he he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get involved,
 
 [01:52:34] Art Bell:  
 Ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
@@ -1670,13 +1625,31 @@ Well, I still say this is a disaster, but I still say that thank God for the tal
 Well, we can talk about it, but I'm beginning to feel a little powerless about doing anything about it, you know. I kind of thought, well, Bob Dole, who would, you know, carry the banner, and he could have, but he didn't. No. Gingrich could have, but he hasn't. No. There will be a as soon as Bob Dole can twist enough arms, an expression of support from the Senate for this madness.
 
 [01:55:53] Caller 23:  
-Well, I'm going to support the troops, but I am not. I'll never support this
+Well, I'm going to support the troops, but I am not going to, I'll never support this policy. So we'll just see what happens.
 
-[01:55:56] Art Bell:  
-Policy. So we'll we'll just see what happens. It's crazy, huh? It sure is. All right, and I sure appreciate your your show. Thank you. Thank you. Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
+[01:55:59] Art Bell:  
+It's crazy, huh?
+
+[01:56:00] Caller 23:  
+It sure is, Art, and I sure appreciate your show.
+
+[01:56:03] Art Bell:  
+Thank you. Thank you. Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
 
 [01:56:37] Caller 25:  
-Yes, this is Beastly Bob from Columbia, Missouri, listening to you on KFRU. Beastly Bob. Yes, from Columbia, Missouri. Yes, sir. Yes, I was wanting to call and tell you or answer a couple of your questions that you've been talking about lately.
+Yes, this is Beastly Bob from Columbia, Missouri, listening to you on KFRU.
+
+[01:56:43] Art Bell:  
+Beastly Bob?
+
+[01:56:45] Caller 25:  
+Yes, from Columbia, Missouri.
+
+[01:56:47] Art Bell:  
+Yes, sir.
+
+[01:56:48] Caller 25:  
+Yes, I was wanting to call and tell you or answer a couple of your questions that you've been talking about lately.
 
 [01:56:55] Art Bell:  
 All right.
@@ -1772,22 +1745,10 @@ Oh, I don't know exactly. Probably about I don't know, probably at least ten bel
 Not sure. Ten below zero, twenty below something like that.
 
 [01:59:06] Caller 26:  
-Maybe
+Maybe twenty below. Yeah.
 
-[01:59:06] Caller 25:  
-Twenty below,
-
-[01:59:07] Unknown Speaker 13:  
-Yeah. You know,
-
-[01:59:07] Caller 25:  
-But
-
-[01:59:08] Caller 26:  
-A
-
-[01:59:08] Art Bell:  
-Lot of people in Anchorage, the way I remember it, there's a lot of parties that start going on.
+[01:59:07] Art Bell:  
+You know, but a lot of people in Anchorage, the way I remember it, there's a lot of parties that start going on.
 
 [01:59:13] Unknown Speaker 14:  
 Oh
@@ -2282,10 +2243,7 @@ Each other, it was the most marvelous thing.
 I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
 
 [02:28:35] Caller 31:  
-Yes,
-
-[02:28:36] Caller 31:  
-Mr. Bell.
+Yes, Mr. Bell.
 
 [02:28:37] Art Bell:  
 I can barely hear you there, sir.
@@ -2306,22 +2264,19 @@ Yes.
 And I have to agree with you a hundred percent. I'm 38, and I've never been in the service myself, but I still agree with you completely. I think anybody who joins the service should fill out their obligation, no matter what it is.
 
 [02:29:11] Art Bell:  
-Well, they should follow legal orders. Now there are circumstances under which you can be given an order that is not legal. Then it is your obligation
+Well, they should follow legal orders. Now there are circumstances under which you can be given an order that is not legal. Then it is your obligation to disobey.
 
 [02:29:22] Caller 31:  
-To
+That is true.
 
 [02:29:23] Art Bell:  
-Disobey. That is true. To disobey, you don't. If you're told to burn a village full of children, you don't do it.
+You don't. If you're told to burn a village full of children, you don't do it.
 
 [02:29:30] Caller 31:  
 That would be considered illegal, of course.
 
 [02:29:32] Art Bell:  
-That's there. You are all right. So otherwise, if you get a legal order, you do what you are ordered to do. And we can take it Joe's way and discuss whether Michael knew is some sort of hero. To me, he is not. If you wish to change the obligation the UN has through treaty to other UN member nations, then you do that by changing the treaties. You don't do it by joining the U.S. military, holding up your hand, promising to uphold the U.S. Constitution. And if you'll check out the U.S. Constitution, you will find that treaties, when they are made, become the supreme law of the land. And then disobey it. That isn't the way you do it. You run for Congress, you petition your Congress people, your Senate people, even the president, whoever you want to petition, to see to it that that treaty is abrogated. That's the way you do it. You don't go into the military and then refuse to take an order. And when you do, you get court-martialed. Now, you may consider Michael New a hero. I don't. I don't. I consider him somebody who has disobeyed a lawful order, and properly faces a court martial. Wildcard line, you're on the
-
-[02:30:52] Art Bell:  
-Air.
+That's there. You are all right. So otherwise, if you get a legal order, you do what you are ordered to do. And we can take it Joe's way and discuss whether Michael knew is some sort of hero. To me, he is not. If you wish to change the obligation the UN has through treaty to other UN member nations, then you do that by changing the treaties. You don't do it by joining the U.S. military, holding up your hand, promising to uphold the U.S. Constitution. And if you'll check out the U.S. Constitution, you will find that treaties, when they are made, become the supreme law of the land. And then disobey it. That isn't the way you do it. You run for Congress, you petition your Congress people, your Senate people, even the president, whoever you want to petition, to see to it that that treaty is abrogated. That's the way you do it. You don't go into the military and then refuse to take an order. And when you do, you get court-martialed. Now, you may consider Michael New a hero. I don't. I don't. I consider him somebody who has disobeyed a lawful order, and properly faces a court martial. Wildcard line, you're on the air.
 
 [02:30:53] Caller 32:  
 Well, there, calling from San Diego.
@@ -2501,105 +2456,93 @@ All right, and what what do you have to say?
 It's this. Actually, what I really think it is, it's this band here in Columbia, the Flying Scully MacAttack. They're just rocking so hard. They're blasting everyone all over the world with their sound.
 
 [02:37:18] Art Bell:  
-All right, sir. Thank you. That was a sneaky little plug. Wildcard line, you're on the
+All right, sir. Thank you. That was a sneaky little plug. Wildcard line, you're on the air.
 
-[02:37:23] Art Bell:  
-Air.
-
-[02:37:23] Unknown Speaker 17:  
+[02:37:23] Caller 38:  
 Radio Free America.
 
 [02:37:24] Art Bell:  
-Hey,
+Hey, hey.
 
-[02:37:25] Unknown Speaker 18:  
-Hey.
-
-[02:37:25] Unknown Speaker 17:  
+[02:37:25] Caller 38:  
 Fifty-one percent approve of Clem's handling, huh?
 
 [02:37:28] Art Bell:  
 That's what it says.
 
-[02:37:30] Unknown Speaker 17:  
+[02:37:30] Caller 38:  
 Boy, the majority-he can fool the majority of the people all the time.
 
 [02:37:35] Art Bell:  
 Well, or at least most of the time.
 
-[02:37:37] Unknown Speaker 19:  
-You
-
-[02:37:37] Unknown Speaker 17:  
-Know, art and dumb as rocks. But anyway, you know the Gingrich deal.
+[02:37:37] Caller 38:  
+You know, Art, and dumb as rocks. But anyway, you know the Gingrich deal.
 
 [02:37:42] Art Bell:  
 Yeah.
 
-[02:37:42] Unknown Speaker 17:  
+[02:37:42] Caller 38:  
 You know, he might have done something wrong, but I mean, they're nitpicking, and we got a guy, a president, who's been charged with drug dealing, money laundering, and what looks to me-I hesitate to use a word, but looks to me like murder in Foster's case.
 
 [02:38:03] Art Bell:  
 Well, that puts you way out in an extreme limb.
 
-[02:38:08] Unknown Speaker 17:  
+[02:38:08] Caller 38:  
 Well, you know, me being the extremist that I am,
 
 [02:38:11] Art Bell:  
 I
 
-[02:38:12] Unknown Speaker 17:  
+[02:38:12] Caller 38:  
 Of course have to say that.
 
 [02:38:13] Art Bell:  
 Well, nobody has officially charged him with murder. Nobody has officially charged him with drug dealing, as far as I know. And if you know that, that is, you know, when you make an allegation like that, allegations.
 
-[02:38:26] Unknown Speaker 17:  
+[02:38:26] Caller 38:  
 Wall Street Journal's made those allegations.
 
 [02:38:28] Art Bell:  
-Yeah, but see, the word allegation and the word charged with are different. Charged with is like indicted by a grand jury, or charged with by the police or the FBI, arrested for charged
+Yeah, but see, the word allegation and the word charged with are different. Charged with is like indicted by a grand jury, or charged with by the police or the FBI, arrested for, charged with.
 
-[02:38:43] Art Bell:  
-With.
-
-[02:38:43] Unknown Speaker 17:  
-Okay. Okay. As
+[02:38:43] Caller 38:  
+Okay. Okay.
 
 [02:38:44] Art Bell:  
-Opposed to allegation.
+As opposed to allegation.
 
-[02:38:45] Unknown Speaker 17:  
+[02:38:45] Caller 38:  
 Okay, they've been alleged, but they really haven't been pursued or investigated.
 
 [02:38:50] Art Bell:  
 Thank you.
 
-[02:38:51] Unknown Speaker 17:  
+[02:38:51] Caller 38:  
 Now, you know, and I think that that's a heck of a lot more troubling to me than than Benedict Gingrich, who I'm no fan of, as you know, of his college Corsa dilly dally.
 
 [02:39:03] Art Bell:  
 That's simple political revenge.
 
-[02:39:06] Unknown Speaker 17:  
+[02:39:06] Caller 38:  
 Do you think that Starr is ever going to come out with anything? I mean, what has he been doing?
 
 [02:39:11] Art Bell:  
 Well, I'm not privy to what he's doing, but the rumors are-I can tell you this: the rumors are there's some pretty heavy-duty whitewater-related stuff about to come up, bubbling up.
 
-[02:39:25] Unknown Speaker 17:  
+[02:39:25] Caller 38:  
 You know, you said payback-you know-for for Wright, but wasn't Hillary Clinton? Wasn't she an attorney against Nixon too?
 
 [02:39:34] Art Bell:  
-I believe she was. Would that be
+I believe she was, yes.
 
-[02:39:36] Unknown Speaker 17:  
-Considered payback also?
+[02:39:36] Caller 38:  
+Would that be considered payback also?
 
 [02:39:39] Art Bell:  
 Well, I do know that what's happening to Gingrich is pure political payback. Yeah.
 
-[02:39:44] Unknown Speaker 17:  
+[02:39:44] Caller 38:  
 I'll talk to you later.
 
 [02:39:45] Art Bell:  
@@ -2689,10 +2632,7 @@ Okay, buddy.
 Thank you. See
 
 [02:41:50] Art Bell:  
-You later. You got to maintain a sense of humor. West of the Rockies, you're on the
-
-[02:41:58] Art Bell:  
-Air.
+You later. You got to maintain a sense of humor. West of the Rockies, you're on the air.
 
 [02:41:59] Dan:  
 Good morning.
@@ -2773,13 +2713,13 @@ Well, I hope it doesn't. But I hope the people, when election comes, starts list
 I agree with you. Well, I'll tell you, you'll know. You always know when to worry. When you see Peter Arnett in Bosnia, maybe up on one of those platforms, then you got to worry. You watch for Peter Arnett. He's like a harbinger. When you see Peter Arnett, you know action's coming. Wildcard line, you're on the air.
 
 [02:44:11] Caller 37:  
-Hi, this is Steve.
+Hi, this is Steve in
 
 [02:44:13] Art Bell:  
 Ah,
 
 [02:44:14] Caller 37:  
-Willamette Valley Sea Trench, also known as Portland.
+the Willamette Valley Sea Trench, also known as Portland.
 
 [02:44:20] Art Bell:  
 Yes, sir. Sounds like you're actually in a barrel. Are you on some sort of? Well,

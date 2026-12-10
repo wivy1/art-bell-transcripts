@@ -407,13 +407,7 @@ Big figure.
 Oh, we have some pretty good names in amateur radio. Yes, Barry Goldwater, and golly, he's been a good friend of mine for oh, thirty, forty years now.
 
 [00:37:54] Art Bell:  
-Barry Goldwater had a very famous conversation with a with with a certain general named LeMay.
-
-[00:38:03] Unknown Speaker 3:  
-You
-
-[00:38:03] Art Bell:  
-Heard about that?
+Barry Goldwater had a very famous conversation with a with with a certain general named LeMay. You heard about that?
 
 [00:38:05] Wayne Green:  
 No, I haven't. But of course, I knew General LeMay quite well.
@@ -448,7 +442,7 @@ That's one of the reasons I'm crazy. By the way, is that I do look into these th
 [00:39:17] Art Bell:  
 Well, that makes
 
-[00:39:17] Unknown Speaker 3:  
+[00:39:17] Wayne Green:  
 Me crazy.
 
 [00:39:18] Art Bell:  
@@ -457,11 +451,8 @@ Right. In 1989, two research chemists announced they had triggered a nuclear fus
 [00:40:10] Wayne Green:  
 Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs budge their figures
 
-[00:40:28] Unknown Speaker 4:  
-To
-
 [00:40:28] Art Bell:  
-Prove it doesn't work. Hold hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
+To prove it didn't work. Hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
 
 [00:41:21] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -641,13 +632,10 @@ Money.
 Right. There is no money coming from anybody that wants cold fusion, and there's plenty of money coming from people who want to stop it. It's like anything else.
 
 [00:50:08] Art Bell:  
-How do we? There
-
-[00:50:09] Unknown Speaker 5:  
-Is
+How do we?
 
 [00:50:09] Wayne Green:  
-No constituency for progress.
+There is no constituency for progress.
 
 [00:50:13] Art Bell:  
 How do we poke a hole in that? I mean, well,
@@ -658,8 +646,8 @@ My my suggestion is very simple, and it's NRA, and that doesn't stand for Nation
 [00:50:39] Art Bell:  
 What about getting a go to
 
-[00:50:41] Unknown Speaker 3:  
-The heart of it?
+[00:50:41] Wayne Green:  
+The heart of it? Right.
 
 [00:50:42] Art Bell:  
 What about getting a larger scale demonstration at at some point or in some place? Something that they cannot ignore.
@@ -1184,13 +1172,7 @@ Right.
 What do we know about that?
 
 [01:18:40] Wayne Green:  
-Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along,
-
-[01:18:48] Unknown Speaker 6:  
-And
-
-[01:18:48] Wayne Green:  
-Then all of a sudden they just dropped it for the new the new fad, and it seems to have an awful lot of value. There's a book out on on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
+Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along, and then all of a sudden they just dropped it for the new the new fad, and it seems to have an awful lot of value. There's a book out on on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
 
 [01:19:16] Art Bell:  
 Oh, really?
@@ -1211,10 +1193,7 @@ For
 People that don't know which end of the soldering iron is hot, actually, any kid of eight that knows how to solder should be able to put this together. But there's a lot of people that are terrified by electronics, and he's got them going for two hundred dollars. But these are not to be used on humans; they are plant growth stimulators.
 
 [01:19:53] Art Bell:  
-And
-
-[01:19:53] Unknown Speaker 7:  
-There's
+And there's
 
 [01:19:54] Wayne Green:  
 Another jack in there,
@@ -1414,11 +1393,8 @@ I needed it.
 [01:30:20] Art Bell:  
 Yes. Oh, Wayne. Ah.
 
-[01:30:23] Unknown Speaker 8:  
-But
-
-[01:30:24] Wayne Green:  
-No, I've had most of the shots, and but now I know that I should have had religious reasons for not having
+[01:30:23] Wayne Green:  
+But no, I've had most of the shots, and but now I know that I should have had religious reasons for not having
 
 [01:30:32] Art Bell:  
 Them. Does that work?
@@ -1561,11 +1537,8 @@ Right, down in in probably in Nevada or New Mexico or Nevada, probably. The moon
 [01:35:05] Art Bell:  
 What about the Russians? They went to the moon. Did they fake it? No,
 
-[01:35:07] Unknown Speaker 9:  
-They
-
-[01:35:08] Wayne Green:  
-Didn't go to the moon.
+[01:35:07] Wayne Green:  
+They didn't go to the moon.
 
 [01:35:10] Art Bell:  
 No, maybe they.
@@ -1751,10 +1724,7 @@ Well, the government is pretty good at keeping secrets. At times, I know that I'
 Wasn't there a news item? They believed they had found her remains or remains of the airplane on a South Pacific island.
 
 [01:40:02] Wayne Green:  
-There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just thirty years ago by Fred Gorner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies
-
-[01:40:29] Unknown Speaker 12:  
-Here.
+There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just thirty years ago by Fred Gorner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
 
 [01:40:29] Art Bell:  
 Well, I'll buy it. What happened to her?
@@ -1997,10 +1967,7 @@ Was I just kind of dozed off listening to your show. I was wondering.
 Well, I don't blame you.
 
 [01:49:13] Caller 3:  
-I
-
-[01:49:14] Caller 3:  
-Was wondering if you can repeat your address again. Way to contact you.
+I was wondering if you can repeat your address again. Way to contact you.
 
 [01:49:18] Art Bell:  
 All right, sure. I'll give it. It's Wayne Green in Peterborough, New Hampshire, and the zip code is zero three four five eight. How do you spell Peterborough?
@@ -2054,7 +2021,7 @@ Wayne, with regard to the stuff about the moon, number one, if I write to your a
 Oh, sure. That's in my list of books. You're crazy if you don't read.
 
 [01:50:15] Caller 4:  
-Okay, and also one more thing. So, all right, get back to those other callers. Did what is your belief about Richard Hogan's feelings about stuff being on the moon?
+Okay, and also one more thing. So I'll get back to the other callers. Did what is your belief about Richard Hoagland's feelings about stuff being on the moon?
 
 [01:50:24] Art Bell:  
 Yeah, good question.
@@ -2078,10 +2045,7 @@ There's any pictures like that, they were probably taken somewhere in the, you k
 All right, then. If that's the case, what the hell are they doing with big glass structures out west?
 
 [01:50:53] Wayne Green:  
-Well, I just visited one down
-
-[01:50:55] Wayne Green:  
-In Arizona.
+Well, I just visited one down in Arizona.
 
 [01:50:56] Art Bell:  
 Biosphere.
@@ -2121,12 +2085,6 @@ No, I used to live in New York.
 
 [01:51:46] Art Bell:  
 Really?
-
-[01:51:46] Unknown Speaker 13:  
-I
-
-[01:51:46] Unknown Speaker 14:  
-Can
 
 [01:51:46] Wayne Green:  
 I can talk the language.
@@ -2258,13 +2216,7 @@ Ah, I wouldn't tell you that.
 Okay, don't tell me that.
 
 [01:55:51] Art Bell:  
-All right. Somebody on our in our chat room listening to you on KARN nine twenty in Little Rock, Arkansas. I make all of my coworkers listen to you at the Arkansas Democrat Gazette, the home of Bill Clinton.
-
-[01:56:05] Unknown Speaker 15:  
-That's
-
-[01:56:07] Art Bell:  
-What it says. West of the Rockies, you're on the air. Hello.
+All right. Somebody on our in our chat room listening to you on KARN nine twenty in Little Rock, Arkansas. I make all of my coworkers listen to you at the Arkansas Democrat Gazette, the home of Bill Clinton. That's what it says. West of the Rockies, you're on the air. Hello.
 
 [01:56:10] Caller 9:  
 Hey, how's it going?
@@ -2315,16 +2267,10 @@ Well, I don't think so because his his theory is that.
 Well, all of the other physicists think though
 
 [01:57:25] Caller 9:  
-Think so. Well, I think I don't think it's now at
-
-[01:57:28] Unknown Speaker 16:  
-RPI. I
-
-[01:57:29] Caller 9:  
-Don't think it works the way you say it
+Think so. Well, I think I don't think it's now at RPI. I don't think it works the way you say it does.
 
 [01:57:31] Wayne Green:  
-Does. Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischman's. No,
+Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischman's. No,
 
 [01:57:39] Caller 9:  
 No, we weren't.
@@ -2345,16 +2291,7 @@ Neutrons.
 All right, and how do you? Okay, now pause. How do you answer that, Wayne?
 
 [01:58:16] Wayne Green:  
-I I say that it does not generate those neutrons. Do the calculations. Run the numbers. I know. I have published very scientific articles on this with all of the calculations. It doesn't matter.
-
-[01:58:28] Unknown Speaker 17:  
-It doesn't
-
-[01:58:29] Caller 9:  
-Matter
-
-[01:58:29] Wayne Green:  
-Where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
+I I say that it does not generate those neutrons. Do the calculations. Run the numbers. I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
 
 [01:58:35] Art Bell:  
 Look, look, look! Caller, caller!
@@ -2708,13 +2645,7 @@ Well, if you send me a couple dollars, I'll send you an overview on cold fusion,
 That'll be great. I'll do that. All right. And I got one more question, sir. Sure. If I made that AIDS and the the virus killer. Right. you talked about patents. Is that legal to make it, and just as long as I didn't sell it?
 
 [02:12:49] Wayne Green:  
-Oh yes, the patents that have been granted on that are by the hospitals for taking the blood out of the body
-
-[02:12:56] Unknown Speaker 20:  
-And
-
-[02:12:57] Wayne Green:  
-Passing it through an electric current. There are no patents on the device for doing it in the body, in vivo, as they call it.
+Oh yes, the patents that have been granted on that are by the hospitals for taking the blood out of the body and passing it through an electric current. There are no patents on the device for doing it in the body, in vivo, as they call it.
 
 [02:13:04] Art Bell:  
 I also read a little bit of research that was done with some effect, Wayne. People taking slowly the blood out of the body, heating it to a certain temperature, then cooling it and returning it to the body, and they thought and had some good results with that, with regard to AIDS.
@@ -3286,7 +3217,7 @@ He said that he used sodium bicarbonate.
 All right. Thank you, West of the Rockies. You're on the air with Wayne Green. Hi.
 
 [02:31:13] Caller 20:  
-Good morning, Art and Wayne Dennis. I have Portland calling.
+Good morning, Art and Wayne. Dennis from Portland calling.
 
 [02:31:15] Art Bell:  
 Yes, Dennis.
@@ -3322,13 +3253,7 @@ Yes, he had, but that is how the Roswell story was broken. A fellow that he used
 I'll be darned! I didn't know that.
 
 [02:31:58] Caller 20:  
-Yeah, I spent some time with Stanton Friedman, and he relayed that story to me. Pretty interesting how it broke
-
-[02:32:04] Art Bell:  
-Through the
-
-[02:32:05] Caller 20:  
-Ham radio.
+Yeah, I spent some time with Stanton Friedman, and he relayed that story to me. Pretty interesting how it broke through the ham radio.
 
 [02:32:05] Art Bell:  
 Yeah, fascinating. Well, score one more for ham radio. Thank you. East of the Rockies, you're on the air with Wayne Green. Hi.
@@ -3388,19 +3313,19 @@ I'm in Baker, California, right now. I'm Steve from California. I actually live 
 All
 
 [02:34:08] Caller 22:  
-Right. My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Peru, and I'm having problems with the radio signal. What is the station to listen to it through there?
+Right. My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
 Try eight forty KVEG in Las Vegas, or eight ninety from Utah. Okay. Either one of those, or one thousand from Seattle. Okay.
 
 [02:34:28] Caller 22:  
-All right. Thank you very much. Is that it. My question
+All right. Thank you very much.
 
-[02:34:31] Art Bell:  
-For
+[02:34:29] Art Bell:  
+Is that it?
 
-[02:34:31] Caller 22:  
-You, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, " Well, why don't you read the book?" Brian, I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
+[02:34:30] Caller 22:  
+My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, " Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
 Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
@@ -3435,11 +3360,8 @@ No, but I've read enough about UFOs over the years to be quite convinced that th
 [02:37:52] Art Bell:  
 No, nor do I. Nor do I. No, there is something to it. There's certainly something. There's
 
-[02:37:56] Unknown Speaker 23:  
-A
-
 [02:37:56] Wayne Green:  
-Lot to it.
+A lot to it.
 
 [02:37:57] Art Bell:  
 Yep.
@@ -3541,10 +3463,10 @@ Well, thank you, Art. I've had a wonderful time. Just really enjoyed it. Looking
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:42:22] Art Bell:  
-Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, " Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want.Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello. This
+Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, " Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want.Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello.
 
 [02:47:56] Caller 24:  
-Is Andy from 1190 KEX.
+This is Andy from 1190 KEX.
 
 [02:47:58] Art Bell:  
 Hello, Andy. What's on your mind?
@@ -3559,10 +3481,10 @@ No.
 No.
 
 [02:48:02] Art Bell:  
-No. How about
+No.
 
-[02:48:03] Caller 24:  
-Those quick phone calls?
+[02:48:02] Caller 24:  
+How about those quick phone calls?
 
 [02:48:04] Art Bell:  
 No, not tonight, Andy. But thanks for the call. East of the Rockies, you're on the air.
@@ -3592,10 +3514,7 @@ Lafayette, Indiana.
 All right.
 
 [02:48:19] Caller 25:  
-I wanted to ask
-
-[02:48:19] Caller 25:  
-You a question about
+I wanted to ask you a question about
 
 [02:48:20] Caller 25:  
 Your geo metros.
@@ -3874,16 +3793,13 @@ Uh huh. Turned around, went back the other way.
 Oh yeah, real fast.
 
 [02:56:03] Art Bell:  
-I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there east of the Rockies. You're on the air. Hi. Yes.
+I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there east of the Rockies. You're on the air. Hi.
 
 [02:56:19] Caller 30:  
-Good
-
-[02:56:19] Unknown Speaker 26:  
-Morning,
+Yes, good morning, Art.
 
 [02:56:19] Art Bell:  
-Art. Good morning to you.
+Good morning to you.
 
 [02:56:21] Caller 30:  
 Good morning. I'm calling from Winnipeg, Manitoba.
@@ -3892,10 +3808,10 @@ Good morning. I'm calling from Winnipeg, Manitoba.
 Yes, sir.
 
 [02:56:24] Caller 30:  
-And my name is
+And my name is Val.
 
 [02:56:25] Art Bell:  
-Val. All right, Val.
+All right, Val.
 
 [02:56:26] Caller 30:  
 And that's short for Valentine. How are you?
@@ -3967,13 +3883,7 @@ Yes. Well, it'll be it'll be here. And what what is the name of that bill, pleas
 I'm sorry, I have no idea.
 
 [02:57:54] Caller 30:  
-Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage
-
-[02:58:52] Unknown Speaker 28:  
-The transmission
-
-[02:58:53] Caller 30:  
-Into neutral, and then it will engage as soon as you take your foot off the brake.
+Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage the transmission into neutral, and then it will engage as soon as you take your foot off the brake.
 
 [02:59:00] Art Bell:  
 All right. Well, I'm not an expert on cars, but as far as I know, that is roughly what automatic transmissions do. There's very, very little, and and of course that depends on your idle speed as well. I'm not an automotive expert, so we'll have to ask somebody else. We will be right back. This is CBC. Sing
@@ -4015,16 +3925,16 @@ This is Rick in Greenville, South Carolina, listening to you on W O R D.
 How you doing, Rick?
 
 [03:01:26] Caller 31:  
-Oh, just fine. I wanted to ask you about Gordon Michael. I
+Oh, just fine. I wanted to ask you about Gordon Michael.
 
 [03:01:30] Art Bell:  
-Haven't heard
+Sure.
 
 [03:01:30] Caller 31:  
-You
+I haven't heard you say anything tonight.
 
-[03:01:30] Art Bell:  
-Say anything tonight. Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air. Oh, I missed. I missed. I was listening on and off through the night. I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
+[03:01:31] Art Bell:  
+Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air. Oh, I missed. I missed. I was listening on and off through the night. I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
 
 [03:01:46] Caller 31:  
 Well, don't have a computer, but could you just tell me what basically what his announcement was? Would you mind?
@@ -4048,66 +3958,63 @@ Phobos, yes.
 Yes.
 
 [03:02:18] Art Bell:  
-All right. Well, yeah. There's nothing in this letter about that. As a matter of fact, though, I've got a request in to Mr. Scallion to find out exactly what it is he said. Actually, in a lot of ways, this is far more important. So, if you'd like to go up to my web page, the Scallion letter is there. If you know somebody with a computer, ask them; they'd be glad to get it for you, I'm sure. And aside from that, it's about a page and a half, and I'll try and get it repeated either Sunday on Dreamland or Monday night, Tuesday morning, when we resume the week. Hey, do you have a cat nearby? Somebody sent me this sound. as a what's called a computer wave file, and I tried it on my cats. I've got a big 17 pounder, you know. And he goes nuts. Absolutely crazy. They sent me email and said, " Try this on your cat." So you know what I did? I put it in Windows. Every time I go into Windows or go out of Windows, I get this cat noise, and it has my cats on the edge of total paranoia. I mean, they are running around from window to window, to area to area, trying to figure out where this sound is coming from. I'm having a blast with it. So get your cat off your lap if you have a cat on your lap right now. Get it off, because here comes the sound once again. Ha ha ha ha! I think that is the sound of a cat getting its tail stepped on. At least that's what it reminds me of. It's severe trauma of some kind or another. One more time. See how your cat responds to that. East of the Rockies, you're on the
+All right. Well, yeah. There's nothing in this letter about that. As a matter of fact, though, I've got a request in to Mr. Scallion to find out exactly what it is he said. Actually, in a lot of ways, this is far more important. So, if you'd like to go up to my web page, the Scallion letter is there. If you know somebody with a computer, ask them; they'd be glad to get it for you, I'm sure. And aside from that, it's about a page and a half, and I'll try and get it repeated either Sunday on Dreamland or Monday night, Tuesday morning, when we resume the week. Hey, do you have a cat nearby? Somebody sent me this sound. as a what's called a computer wave file, and I tried it on my cats. I've got a big 17 pounder, you know. And he goes nuts. Absolutely crazy. They sent me email and said, " Try this on your cat." So you know what I did? I put it in Windows. Every time I go into Windows or go out of Windows, I get this cat noise, and it has my cats on the edge of total paranoia. I mean, they are running around from window to window, to area to area, trying to figure out where this sound is coming from. I'm having a blast with it. So get your cat off your lap if you have a cat on your lap right now. Get it off, because here comes the sound once again. Ha ha ha ha! I think that is the sound of a cat getting its tail stepped on. At least that's what it reminds me of. It's severe trauma of some kind or another. One more time. See how your cat responds to that. East of the Rockies, you're on the air.
 
-[03:04:01] Unknown Speaker 31:  
-Air.
-
-[03:04:01] Unknown Speaker 32:  
+[03:04:01] Caller (Mike):  
 Hello, Mister Bell. This is Mike in Casper, Wyoming.
 
 [03:04:04] Art Bell:  
-Hello, Mike. Good night. Yes, sir. Yeah,
+Hello, Mike. Good night. Yes, sir.
 
-[03:04:06] Unknown Speaker 32:  
-I've got a question. Have you ever considered putting yourself on a pseudo subcarrier of USSB? I'm sure there's got to be a channel out there with space for you on one of their foreign language broadcasts.
+[03:04:06] Caller (Mike):  
+Yeah, I've got a question. Have you ever considered putting yourself on a pseudo subcarrier of USSB? I'm sure there's got to be a channel out there with space for you on one of their foreign language broadcasts.
 
 [03:04:19] Art Bell:  
 Of of what? A subcarrier on what?
 
-[03:04:22] Unknown Speaker 32:  
+[03:04:22] Caller (Mike):  
 You know the wonderful people who brought us the 18-inch satellite dishes.
 
 [03:04:25] Art Bell:  
 United
 
-[03:04:26] Unknown Speaker 32:  
+[03:04:26] Caller (Mike):  
 States satellite
 
 [03:04:27] Art Bell:  
 Broadcast. Well, we're we're working on that right now. Funny. You are. sure.
 
-[03:04:30] Unknown Speaker 32:  
+[03:04:30] Caller (Mike):  
 Okay, is there any channel? You have any idea where where you'll be?
 
 [03:04:35] Art Bell:  
 I do, but I I can't say.
 
-[03:04:37] Unknown Speaker 32:  
+[03:04:37] Caller (Mike):  
 Oh, rat.
 
 [03:04:39] Art Bell:  
 Well, well, I will say as soon as we're there and it's a done deal, I'll let you know all about it.
 
-[03:04:43] Unknown Speaker 32:  
+[03:04:43] Caller (Mike):  
 Are you by any chance on C band right now?
 
 [03:04:46] Art Bell:  
 Yes.
 
-[03:04:46] Unknown Speaker 32:  
+[03:04:46] Caller (Mike):  
 Okay. what bird? What transponder?
 
 [03:04:50] Art Bell:  
 All right, satellite F one or C one. F one
 
-[03:04:54] Unknown Speaker 32:  
-Or C
+[03:04:54] Caller (Mike):  
+Or C one.
 
 [03:04:55] Art Bell:  
-One. Yeah, whatever you want to call it, they call it. And transponder number five, five point eight wideband audio, and that's in the clear. Okay. All right.
+Yeah, whatever you want to call it, they call it. And transponder number five, five point eight wideband audio, and that's in the clear. Okay. All right.
 
-[03:05:06] Unknown Speaker 32:  
+[03:05:06] Caller (Mike):  
 Thank you very much, Art.
 
 [03:05:07] Art Bell:  
@@ -4156,7 +4063,7 @@ And and I don't know if people in other areas do that, but it's particularly hot
 Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.
 
 [03:07:22] Caller 33:  
-Only one. Yeah, this is Charlie from California.
+Hello, this is Charlie from California.
 
 [03:07:25] Art Bell:  
 Now the weekend is complete.
@@ -4267,7 +4174,7 @@ Oh, hi, Art.
 Hi.
 
 [03:15:23] Caller 35:  
-Came from California.
+Ken from California.
 
 [03:15:25] Art Bell:  
 Yes, sir.
@@ -4390,22 +4297,13 @@ About the cold fusion thing?
 Yes, sir.
 
 [03:19:47] Caller 37:  
-Yeah, you must have missed the videotape I sent you. It's
-
-[03:19:50] Caller 37:  
-A copy of ABC News's Nightline, February seventh.
+Yeah, you must have missed the videotape I sent you. It's a copy of ABC News's Nightline, February seventh.
 
 [03:19:53] Art Bell:  
 No, I
 
-[03:19:54] Unknown Speaker 33:  
-I the
-
 [03:19:54] Caller 37:  
-Whole show
-
-[03:19:55] Caller 37:  
-To Mr. Patterson.
+It devoted a whole show to Mr. Patterson.
 
 [03:19:56] Art Bell:  
 I saw it.
@@ -4432,10 +4330,13 @@ Well, on that note, I'm going to give you an opportunity to have the honors, and
 I sure don't, sir.
 
 [03:20:32] Art Bell:  
-You don't? No, I never. The honors
+You don't?
 
-[03:20:34] Unknown Speaker 34:  
-Aren't.
+[03:20:33] Caller 37:  
+No, I never hear these.
+
+[03:20:34] Art Bell:  
+You don't know what the honors are?
 
 [03:20:35] Caller 37:  
 KCMO cut you off at 5:30.
