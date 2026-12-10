@@ -19,22 +19,16 @@ Hi, Art. It's Anthony from St. Louis. Long time no talk.
 Well, it has been a long time. How you doing?
 
 [00:27:20] Caller 1:  
-Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got today it was autographed. Excellent job,
+Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got today it was autographed. Excellent job, Art.
 
 [00:27:28] Art Bell:  
-Art. Oh, thank you. It is. It really is a good
-
-[00:27:30] Unknown Speaker 1:  
-One.
+Oh, thank you. It is. It really is a good [inaudible]
 
 [00:27:30] Caller 1:  
-I got ham
-
-[00:27:31] Caller 2:  
-Radio license
+I got a ham radio license too.
 
 [00:27:32] Art Bell:  
-Too. Oh my gosh, did you really?
+Oh my gosh, did you really?
 
 [00:27:33] Caller 1:  
 Yeah, I'm only a technician, but.
@@ -52,25 +46,16 @@ No, don't make shrines to me, Anthony.
 Really? Why shouldn't I? Well,
 
 [00:28:06] Art Bell:  
-Actually, I guess you could. You need to develop a chant, though.
+Actually, I guess you could. You need to develop a chant, though. Art! Art! Art! Art!
 
-[00:28:10] Unknown Speaker 2:  
-Art, art, art,
-
-[00:28:11] Caller 1:  
-Art. That'll be. Oh, there's just one little substantial thing that I wanted to talk to you about tonight.
+[00:28:12] Caller 1:  
+That'll be nice. Oh, there's just one little substantial thing that I wanted to talk to you about tonight.
 
 [00:28:17] Art Bell:  
 One little thing? Huh?
 
 [00:28:19] Caller 1:  
-Yeah, it was about. Is about Michael New. I mean, everybody's up there talking about Michael New.
-
-[00:28:24] Unknown Speaker 3:  
-I
-
-[00:28:25] Caller 1:  
-Think you're wrong in the fact Michael New is a great national hero. But I think you did raise a good point about treaty power and the fact that we did ratify the UN treaty and that diluted our constitution. In fact, there was a debate with Anthony. Anthony,
+Yeah, it was about. Is about Michael New. I mean, everybody's up there talking about Michael New. I think you're wrong in the fact that Michael New is a great national hero. But I think you did raise a good point about treaty power and the fact that we did ratify the UN treaty and that diluted our constitution. In fact, there was a debate with Anthony. Anthony,
 
 [00:28:40] Art Bell:  
 What we did-we don't actually have a treaty with the UN. What we have is a treaty with member nations of the UN, Anthony. And what I have said for so long and will continue saying, again and again and again, is that Michael New has disobeyed a lawful, legal order. And the way to protest that, if you don't want any involvement in the UN, is to put pressure on our politicians to withdraw either from the UN or from the treaties that we have signed, not to join the military, hold your hand up, and swear to obey lawful, lawfully given orders, and then not do so. No, no, no, no.
@@ -259,10 +244,7 @@ My name is Michael.
 Yes, Michael.
 
 [00:34:46] Caller 5:  
-Oh, I'm sorry. I didn't know. I thought you were like holding me for a
-
-[00:34:49] Caller 5:  
-Second.
+Oh, I'm sorry. I didn't know. I thought you were like holding me for a second.
 
 [00:34:50] Art Bell:  
 Michael, we don't have a screener. When you hear my voice, you're on the air. That's it. Yeah,
@@ -319,19 +301,13 @@ But that's like Bill Clinton trying to explain to GIs why they
 Should be ordered. No, no, no, no. To go. No, I have no. I have no concept. I mean, as far as what he goes through, I wouldn't even know. But men have. He must have a conscience that is like unbelievably wide.
 
 [00:36:42] Art Bell:  
-Resilient, resiliencer, very resilient
-
-[00:36:44] Unknown Speaker 7:  
-Conscience,
+Resilient. Resilient, sir. Very resilient conscience.
 
 [00:36:45] Caller 6:  
 Because like he's like to what's going on is unbelievable.
 
 [00:36:50] Art Bell:  
-All right, sir. Thank you very much for the call. Yes, Bill Clinton must have a very resilient conscience. Such a kind way to put it. West of the Rockies, you're on the air.
-
-[00:37:08] Unknown Speaker 8:  
-Hi.
+All right, sir. Thank you very much for the call. Yes, Bill Clinton must have a very resilient conscience. Such a kind way to put it. West of the Rockies, you're on the air. Hi.
 
 [00:37:09] Caller 7:  
 Hi there. Let me get my friend to turn the radio down here.
@@ -346,13 +322,10 @@ He did. Thank you. A couple things in the question for you. One of them is I don
 I've thought the same thing, and maybe the answer is, sir, they're just cranking HAARP up now, and they're at low power levels, and they need to get it going. So maybe they're not ready to use it yet.
 
 [00:37:43] Caller 7:  
-Okay, that could be so. That could be. The other one is about that baby. I'm wondering if, since I do believe in walk-ins, if that child might be a walk-in now, and if it is, that's one heck of a strong walk-in. That's not as I'm
+Okay, that could be so. That could be. The other one is about that baby. I'm wondering if, since I do believe in walk-ins, if that child might be a walk-in now, and if it is, that's one heck of a strong walk-in. That's not.
 
-[00:37:56] Unknown Speaker 9:  
-Afraid
-
-[00:37:57] Art Bell:  
-I don't understand the term walk-in.
+[00:37:56] Art Bell:  
+I'm afraid I don't understand the term walk-in.
 
 [00:38:00] Caller 7:  
 It's the I believe it was in Revelations by Brad Steiger. The walk-in was a star star child who would come. I
@@ -409,13 +382,7 @@ Okay. Well,
 They're investigating. Eduardo Rivera will go over there, and they'll they'll open it up or something. I don't know. We're waiting to find out.
 
 [00:39:44] Caller 7:  
-Okay.
-
-[00:39:44] Unknown Speaker 10:  
-All right. Well,
-
-[00:39:45] Caller 7:  
-Thanks a lot.
+Okay. All right. Well, thanks a lot.
 
 [00:39:46] Art Bell:  
 Thank you very much for the call. I know about fifty ufologists out there sat straight up and their blood began to pump when I said that. First time caller line, you're on the air. Good morning.
@@ -496,13 +463,7 @@ We'll put all other things aside in this time.
 Networks presents Art Bell Somewhere in Time. Tonight's program originally aired December 5th, 1995.
 
 [00:43:08] Art Bell:  
-Tally ho, everybody! This is Cusco. In case you didn't already know, for those of you who've been getting infected by this music, it is very infectious. Okay, what are we talking about? Well, we're talking about Bosnia, of course. Norman Schwarzkopf was on NBC yesterday with some pretty frightening words about the reduction already in the military and what's going to happen if we get involved in Bosnia, which we are, at already troop levels that are increasing beyond what they told us. And then he said, if somebody ought to should come racing across the DMZ in Korea, where Saddam acts up, we could be in trouble. And Bob Dole has put off the vote on Bosnia because he doesn't have the votes till next week. Try to twist some more arms. Bob Dole needs to twist some more arms to get people over on the president’s side. I took the trouble in the first hour, and you may rehear it if you get the first hour repeated, To read the letter that Bill Clinton wrote, I thought it was an appropriate time to do it, when he was wiggling out of military service himself, and I think it is very revealing of the man who now orders so many into harm's way. Good time. So hope you heard that. If not, catch the first hour in repeat. The other thing we're talking about is the baby in Kalamazoo, Michigan, premature, dead, purple, not breathing, no brain waves, declared officially dead by the doctors.They've got a special program there where mothers who have was born preemie and mothers who have dead babies are allowed to hold them for hours. It allows them to bond with the child and perhaps reduce the psychological damage to the mother from what happened. Three and a
-
-[00:45:21] Art Bell:  
-Quarter hours later, doctors and nurses were standing around. This story, by the way, ran on CNN at 9 p.m. Pacific time last night. Probably is still running. The doctors and nurses themselves gasped, ran over, grabbed the child from the the dead child now gasping for breath from its mother's arms, and last word was it's doing fine. They don't know whether there is any brain damage. They don't know anything. How could they? This child was dark purple. No signs of life for three and a quarter hours. What is the word you use for that? Well, that has provoked a lot of talk and a lot of faxes, and I'll read you a few of the faxes that I've. It's a it's a miracle. That's the only word. A miracle in Kalamazoo. Dear Art, about the baby, do you think this child is perhaps an immortal. This is the second child reported like this. The other, unless it is the same, was born still. Also came back to life after many hours. From J A listening to K S D P in Minneapolis. Another facts. Art. The population of immortals on this earth has just increased by one. Unsigned. This one. Art. No. It was not a miracle. The child survived. Almost anything is possible, except God, of course. People are too quick to assign these kind of matters to religion.Just calm down. The child was simply very, very lucky. Signed, Mark, the atheist in Louisiana. So that'll give you a little bit of sense of what we've been talking about with regard to Mr. Clinton and particularly Bosnia. Scott writes, and I thought this is just absolutely right on target. Art Clinton refusing to arm the Bosnians, and I let me preface this by telling you that Bob Dole wants to, as part of an exit strategy, whatever that might be, wants to arm the Bosnians. President Clinton still will not do it,And so, part of the authorization of the money or the support resolution the Senate is going to try to pass, if Bob Dole can twist enough arms, is going to include an exit strategy that would arm the Bosnians. Only Clinton doesn't want to do it. And Scott writes, " Aren't Clinton refusing to arm the Bosnians when we pull out?" is kind of like bailing the water out of a sinking boat, but not patching the hole. Clinton's letter would be humorous were it not so pathetic. It proves his ability to rationalize his morality started at a very young age. A man that can talk about Vietnam the way he did, and do what he is doing now with regard to our troops, is the perfect definition of a hypocrite. And about the baby, no matter what happens, the scientific community is going to explain it away as poor medical care. They will contend the baby never died; the doctors failed to monitor its life signs properly. There is no room for miracles in science. Is that true? East of the Rockies, you're on the
-
-[00:49:20] Unknown Speaker 13:  
-Air.
+Tally ho, everybody! This is Cusco. In case you didn't already know, for those of you who've been getting infected by this music, it is very infectious. Okay, what are we talking about? Well, we're talking about Bosnia, of course. Norman Schwarzkopf was on NBC yesterday with some pretty frightening words about the reduction already in the military and what's going to happen if we get involved in Bosnia, which we are, at already troop levels that are increasing beyond what they told us. And then he said, if somebody ought to should come racing across the DMZ in Korea, where Saddam acts up, we could be in trouble. And Bob Dole has put off the vote on Bosnia because he doesn't have the votes till next week. Try to twist some more arms. Bob Dole needs to twist some more arms to get people over on the president’s side. I took the trouble in the first hour, and you may rehear it if you get the first hour repeated, To read the letter that Bill Clinton wrote, I thought it was an appropriate time to do it, when he was wiggling out of military service himself, and I think it is very revealing of the man who now orders so many into harm's way. Good time. So hope you heard that. If not, catch the first hour in repeat. The other thing we're talking about is the baby in Kalamazoo, Michigan, premature, dead, purple, not breathing, no brain waves, declared officially dead by the doctors.They've got a special program there where mothers who have was born preemie and mothers who have dead babies are allowed to hold them for hours. It allows them to bond with the child and perhaps reduce the psychological damage to the mother from what happened. Three and a quarter hours later, doctors and nurses were standing around. This story, by the way, ran on CNN at 9 p.m. Pacific time last night. Probably is still running. The doctors and nurses themselves gasped, ran over, grabbed the child from the the dead child now gasping for breath from its mother's arms, and last word was it's doing fine. They don't know whether there is any brain damage. They don't know anything. How could they? This child was dark purple. No signs of life for three and a quarter hours. What is the word you use for that? Well, that has provoked a lot of talk and a lot of faxes, and I'll read you a few of the faxes that I've. It's a it's a miracle. That's the only word. A miracle in Kalamazoo. Dear Art, about the baby, do you think this child is perhaps an immortal. This is the second child reported like this. The other, unless it is the same, was born still. Also came back to life after many hours. From J A listening to K S D P in Minneapolis. Another facts. Art. The population of immortals on this earth has just increased by one. Unsigned. This one. Art. No. It was not a miracle. The child survived. Almost anything is possible, except God, of course. People are too quick to assign these kind of matters to religion.Just calm down. The child was simply very, very lucky. Signed, Mark, the atheist in Louisiana. So that'll give you a little bit of sense of what we've been talking about with regard to Mr. Clinton and particularly Bosnia. Scott writes, and I thought this is just absolutely right on target. Art Clinton refusing to arm the Bosnians, and I let me preface this by telling you that Bob Dole wants to, as part of an exit strategy, whatever that might be, wants to arm the Bosnians. President Clinton still will not do it,And so, part of the authorization of the money or the support resolution the Senate is going to try to pass, if Bob Dole can twist enough arms, is going to include an exit strategy that would arm the Bosnians. Only Clinton doesn't want to do it. And Scott writes, " Aren't Clinton refusing to arm the Bosnians when we pull out?" is kind of like bailing the water out of a sinking boat, but not patching the hole. Clinton's letter would be humorous were it not so pathetic. It proves his ability to rationalize his morality started at a very young age. A man that can talk about Vietnam the way he did, and do what he is doing now with regard to our troops, is the perfect definition of a hypocrite. And about the baby, no matter what happens, the scientific community is going to explain it away as poor medical care. They will contend the baby never died; the doctors failed to monitor its life signs properly. There is no room for miracles in science. Is that true? East of the Rockies, you're on the air.
 
 [00:49:21] Unknown Speaker 14:  
 Hi, Art.
@@ -523,22 +484,7 @@ Hey. Hey. I love to talk to you. think that when our troops get into Bosnia, and
 Get behind the president.
 
 [00:49:51] Unknown Speaker 14:  
-And I think what's going to happen is we're going to-it's going to be like an O.J. Simpson thing-that everybody is going to be watching the TV.
-
-[00:50:00] Caller 9:  
-That
-
-[00:50:00] Unknown Speaker 14:  
-You
-
-[00:50:00] Caller 9:  
-Know, like
-
-[00:50:03] Unknown Speaker 14:  
-It's
-
-[00:50:03] Caller 9:  
-Going to be like a media event.
+And I think what's going to happen is we're going to-it's going to be like an O.J. Simpson thing-that everybody is going to be watching the TV, that, you know, like, it's going to be like a media event.
 
 [00:50:06] Art Bell:  
 All right, thank you. Well, it already is that the networks have been building camera platforms in Tuzla. Have any of you seen the camera platforms? Actually, they look like they're building gallows. They're built out of wood, and they're big old high platforms where a cameraman can stand, so they can take pictures, presumably, of our troops and any fighting that might occur. Now, be damned if I would stand up on a platform in Tuzla, in Bosnia. You might as well put a target on the jacket you're wearing and say, " Here, sniper! Here, sniper!" West of the Rockies, you're on the air. Hello.
@@ -638,11 +584,8 @@ Well, I wouldn't judge your view. I mean, you can have whatever view you want, I
 [00:54:52] Caller 10:  
 Yeah.
 
-[00:54:52] Unknown Speaker 16:  
-I
-
-[00:54:53] Art Bell:  
-Would say that probably makes you fairly consistent. I really thought that we did have business resisting North Vietnam from consolidating their communist hold on the whole country. I thought the West had business, national security interest type business, doing that, or at least there was a good argument for it. There is far less argument for putting men and women in harm's way in Bosnia. Far less, and that's why I read the letter from the president.
+[00:54:52] Art Bell:  
+I would say that probably makes you fairly consistent. I really thought that we did have business resisting North Vietnam from consolidating their communist hold on the whole country. I thought the West had business, national security interest type business, doing that, or at least there was a good argument for it. There is far less argument for putting men and women in harm's way in Bosnia. Far less, and that's why I read the letter from the president.
 
 [00:55:23] Caller 10:  
 I I enjoyed listening to it.
@@ -777,10 +720,7 @@ It's kind of I'm curious because the one time I visited Salt Lake, it was such a
 Yeah. Well, how long ago was that, Art?
 
 [00:59:17] Art Bell:  
-That
-
-[00:59:17] Art Bell:  
-Was when I was very young, sir. After I got out of the military, so long time ago.
+That was when I was very young, sir, after I got out of the military, so a long time ago.
 
 [00:59:21] Caller 11:  
 So a couple years ago,
@@ -873,13 +813,7 @@ That's right.
 All right, sir. I appreciate your call. Hey, I
 
 [01:01:33] Caller 11:  
-Appreciate
-
-[01:01:33] Art Bell:  
-It,
-
-[01:01:33] Caller 11:  
-Art.
+Appreciate it, Art.
 
 [01:01:33] Art Bell:  
 Thank you. Take care, Salt Lake City. Particularly the the third shift. There are a lot of really fun games which I will not go into for his sake and all the other officers' sake out there. I won't go into it. We did we did some some really stupid things as well. Cops like practical jokes, and I I can remember one cop, for example, [passage omitted]. Well, you can pretty well imagine what the guys in the cop car did when they started going off under their bumper. They were about two miles down the street. Sick stuff, and that's some of the lighter stuff. Actually, we'll be back.
@@ -1242,10 +1176,7 @@ A precedent. Well, but see, but I'm right and you're wrong, sir. I I appreciate 
 You're listening to Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995. Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995.
 
 [01:24:39] Art Bell:  
-Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about thirty percent. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, sixteen weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: " You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art.Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the
-
-[01:33:19] Unknown Speaker 21:  
-Air.
+Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about thirty percent. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, sixteen weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: " You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art.Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
 
 [01:33:20] Caller 19:  
 Oh,
@@ -1314,10 +1245,7 @@ Right.
 And I was wondering, how can he even sleep knowing he's going to be sending thousands of young men and women to be slaughtered.
 
 [01:35:18] Art Bell:  
-Well, I think that when you, in essence, sign your soul over, you begin to sleep well at night. Just as I believe Charlie, who calls the show occasionally, sleeps well at night. If you have no conscience, you have nothing to stir you and keep you awake. So you sleep very well. Thank you very much for the call. You sleep very well indeed. It's hard for people with a conscience and with a high sense of ethics and morality to understand even the existence of those without it. It seems impossible, but it is true. And if you listen to that letter from Bill Clinton, you understand that at a very early age, he committed himself to a political life. And in a way, that means you sign your soul over because to be the consummate politician, you have got to be a good liar. Being a good politician means being a good liar. In modern America, it does. Now, it may not have always been that way, but in modern America, you better be a good liar. You've got to be able to-I mean, look people in the face and say things like " Read my lips: No new, no new taxes, and you know, just know that you don't mean it. Sorry, George. West of the Rockies, you're on the
-
-[01:36:54] Unknown Speaker 24:  
-Air.
+Well, I think that when you, in essence, sign your soul over, you begin to sleep well at night. Just as I believe Charlie, who calls the show occasionally, sleeps well at night. If you have no conscience, you have nothing to stir you and keep you awake. So you sleep very well. Thank you very much for the call. You sleep very well indeed. It's hard for people with a conscience and with a high sense of ethics and morality to understand even the existence of those without it. It seems impossible, but it is true. And if you listen to that letter from Bill Clinton, you understand that at a very early age, he committed himself to a political life. And in a way, that means you sign your soul over because to be the consummate politician, you have got to be a good liar. Being a good politician means being a good liar. In modern America, it does. Now, it may not have always been that way, but in modern America, you better be a good liar. You've got to be able to-I mean, look people in the face and say things like " Read my lips: No new, no new taxes, and you know, just know that you don't mean it. Sorry, George. West of the Rockies, you're on the air.
 
 [01:36:54] Unknown Speaker 25:  
 Hi, Art. Hello. Everett.
@@ -1335,13 +1263,7 @@ I do.
 Okay. Now let me. I I don't care about Clinton and.
 
 [01:37:04] Art Bell:  
-You don't
-
-[01:37:05] Unknown Speaker 25:  
-Care
-
-[01:37:05] Art Bell:  
-About Clinton. You don't care about the president of the U.S.
+You don't care about Clinton. You don't care about the president of the U.S.
 
 [01:37:07] Unknown Speaker 25:  
 Well, I mean, it could be it could be let's say somebody from Presidently Woodrow Wilson.
@@ -1353,22 +1275,16 @@ Huh?
 It could be Woodrow Wilson.
 
 [01:37:17] Art Bell:  
-No, it couldn't. He's dead. Yes,
+No, it couldn't. He's dead.
 
 [01:37:18] Unknown Speaker 25:  
-It could. Yes,
+Yes, it could, because
 
 [01:37:19] Art Bell:  
-It could because no, he's dead.
+No, he's dead.
 
 [01:37:21] Unknown Speaker 25:  
-Oh, okay. Well,
-
-[01:37:22] Art Bell:  
-All
-
-[01:37:22] Unknown Speaker 25:  
-Right. Let's say we put troops in there, okay? And we and we.
+Oh, okay. Well, all right. Let's say we put troops in there, okay? And we and we.
 
 [01:37:28] Art Bell:  
 No, let's not say it. They're already there.
@@ -1395,43 +1311,22 @@ I can't find another word for it. It'd
 Be nice to know if he or she lived to make a full recovery after that.
 
 [01:38:48] Art Bell:  
-Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable.Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, " Whoa!" I
+Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable.Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, " Whoa!"
 
 [01:39:13] Caller 20:  
-Don't know.
-
-[01:39:14] Art Bell:  
-I
-
-[01:39:14] Caller 20:  
-Don't know
-
-[01:39:14] Art Bell:  
-What to
-
-[01:39:14] Caller 20:  
-Think.
+I don't know. I don't know what to think.
 
 [01:39:15] Art Bell:  
 Exactly, and I think that's exactly the way most people feel. And I've been chewing over-you know-I had more of a a chance to chew it over. The story ran at nine o'clock last night, and the more I thought about it, the more I thought, " Wow!"
 
 [01:39:31] Caller 20:  
-I didn't get to see it.
-
-[01:39:32] Art Bell:  
-I would
-
-[01:39:32] Caller 20:  
-Like to see it.
+I didn't get to see it. I would have liked to have seen it.
 
 [01:39:33] Art Bell:  
-Well, I bet CNN is still running it. Oh,
-
-[01:39:36] Unknown Speaker 26:  
-They'll
+Well, I bet CNN is still running it.
 
 [01:39:36] Caller 20:  
-Probably play it all day tomorrow. All right, thank you, thank you very much. I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time. Oh, Max, Max. That's no, I didn't get Max. It was some archaeological find.
+Oh, they'll probably play it all day tomorrow. All right, thank you, thank you very much. I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time. Oh, Max, Max. That's no, I didn't get Max. It was some archaeological find.
 
 [01:40:00] Art Bell:  
 Oh, you got to get. And I wasted about
@@ -1452,22 +1347,25 @@ Max the crystal skull. It's Max dot gif. I think.
 Okay.
 
 [01:40:11] Art Bell:  
-I think. Okay. Have a good night, Art. Right. Take care. And the new ghost photograph is cool. I mean, cool. I don't put them up there unless you know. There's really good cause, and this one is cool. So if you're interested in this sort of thing, I've got to remember to mention that again tomorrow night. Ooh, it's cool. East of the Rockies, you're on the air. Hello.
+I think. Okay.
+
+[01:40:12] Caller 20:  
+Have a good night, Art.
+
+[01:40:13] Art Bell:  
+Right. Take care. And the new ghost photograph is cool. I mean, cool. I don't put them up there unless you know. There's really good cause, and this one is cool. So if you're interested in this sort of thing, I've got to remember to mention that again tomorrow night. Ooh, it's cool. East of the Rockies, you're on the air. Hello.
 
 [01:40:36] Caller 21:  
-Yeah, this is Chris from Kansas
-
-[01:40:37] Unknown Speaker 27:  
-City.
+Yeah, this is Chris from Kansas City.
 
 [01:40:37] Art Bell:  
 How you doing?
 
 [01:40:38] Caller 21:  
-Great. What's going
+Great. What's going on?
 
 [01:40:39] Art Bell:  
-On? Well, first of all, what's going on is your radio, and it needs to be going off.
+Well, first of all, what's going on is your radio, and it needs to be going off.
 
 [01:40:45] Caller 21:  
 Okay, turn the radio off.
@@ -1497,22 +1395,10 @@ When he calls, we'll do the show.
 Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Likas is coming in Kansas City?
 
 [01:41:18] Art Bell:  
-Yes, I I I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January. I
+Yes, I I I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
 
-[01:41:32] Unknown Speaker 28:  
-Was
-
-[01:41:33] Caller 21:  
-Just
-
-[01:41:33] Unknown Speaker 29:  
-Wondering
-
-[01:41:34] Art Bell:  
-If you want me asking
-
-[01:41:34] Caller 21:  
-Any questions for you.
+[01:41:32] Caller 21:  
+I just wanted to know if you wanted me to ask him any questions for you.
 
 [01:41:39] Art Bell:  
 No, I I I'd just soon take the high road here.
@@ -1560,13 +1446,10 @@ You think of the one who against Miami?
 I think they've got a good chance. Yes.
 
 [01:42:12] Caller 21:  
-I think so too. All right. Well, it was great talking to you. All
+I think so, too. Well, it was great talking to you.
 
 [01:42:14] Art Bell:  
-Right. Take care. The only the only gripe I have with the Chiefs is that they have always screwed me up. In other words, if I go bet on them because I think they're romping stomping, they screw me up and I lose my bet every time almost. And if I bet against them, they get a they have a good week and they absolutely tromp the team. So in other words, I have not had good betting luck with the Chiefs. But they're a great football team. There's no doubt about that. It's just they have they've let me down so many times. West of the Rockies, you're on the air.
-
-[01:42:53] Unknown Speaker 31:  
-Hi.
+All right. Take care. The only the only gripe I have with the Chiefs is that they have always screwed me up. In other words, if I go bet on them because I think they're romping stomping, they screw me up and I lose my bet every time almost. And if I bet against them, they get a they have a good week and they absolutely tromp the team. So in other words, I have not had good betting luck with the Chiefs. But they're a great football team. There's no doubt about that. It's just they have they've let me down so many times. West of the Rockies, you're on the air. Hi.
 
 [01:42:54] Caller 22:  
 Hi. I'm confused. On one hand, you sort of say that in the past Clinton committed himself to politics, but then by sending the troops to Bosnia, you're also saying that it's no political advantage that he's not thinking of politics.
@@ -1602,34 +1485,31 @@ I'm sorry.
 Why did you say that Woodrow Wilson would hit that comet?
 
 [01:44:02] Art Bell:  
-Why? Well, because he may just fly off, and the comet actually would hit him. You see, it it wouldn't be wouldn't be the other way around. He's not flying out. But you said it. You did say that. Yeah, I said that. Would yeah. Okay.
-
-[01:44:18] Unknown Speaker 32:  
-Okay. Okay.
-
-[01:44:18] Unknown Speaker 33:  
-Does
-
-[01:44:19] Unknown Speaker 32:  
-That make
-
-[01:44:19] Art Bell:  
-You happy?
+Why? Well, because he may just fly off, and the comet actually would hit him. You see, it it wouldn't be wouldn't be the other way around. He's not flying out. But you said it. You did say that. Yeah, I said that. Would yeah. Okay. Okay. Does that make you happy?
 
 [01:44:20] Caller 22:  
-Yeah. All
+Yeah.
 
 [01:44:20] Art Bell:  
-Right. Goodbye. That guy is utterly full of nonsense. So I thought I would, for a change, meet him at his own level, which is nowhere near commentary. That was a a not commentary, but commentary. Oh boy! On the first time caller line, you're on the air, but I just realized I'm coming into a break here. Are you there?
-
-[01:44:44] Unknown Speaker 34:  
-Yes,
+All right. Goodbye. That guy is utterly full of nonsense. So I thought I would, for a change, meet him at his own level, which is nowhere near commentary. That was a a not commentary, but commentary. Oh boy! On the first time caller line, you're on the air, but I just realized I'm coming into a break here. Are you there?
 
 [01:44:44] Caller 23:  
-I am.
+Yes, I am.
 
 [01:44:45] Art Bell:  
-You are. Where are you? I'm from Portland, Oregon. Portland, Oregon. That's a pretty cool place to be. Do you want to hold on? Yeah, sure. All right. Well, then hold on through the break, and we will come back to you in Portland. Woodrow Wilson is out there. That comet better be careful. We'll be right back. You're
+You are? Where are you?
+
+[01:44:46] Caller 23:  
+I'm from Portland, Oregon.
+
+[01:44:47] Art Bell:  
+Portland, Oregon. That's a pretty cool place to be. Do you want to hold on?
+
+[01:44:50] Caller 23:  
+Yeah, sure.
+
+[01:44:50] Art Bell:  
+All right. Well, then hold on through the break, and we will come back to you in Portland. Woodrow Wilson is out there. That comet better be careful. We'll be right back. You're
 
 [01:44:59] Ross Mitchell:  
 Listening to Art Bell somewhere in time on Premiere Radio Networks tonight an encore presentation of Coast to Coast AM from December 5th, 1995. Radio Networks presents Art Bell Somewhere in Time. Tonight's program originally aired December 5th, 1995.
@@ -1644,10 +1524,10 @@ Hi. Hi. My name is Sedan. What's going on?
 I don't know.
 
 [01:46:35] Unknown Speaker 35:  
-I've been listening to your show for about two years now. I got turned on to it by a friend of mine. I just wanted you to know that I really honor you for all the things you do. Well, thank
+I've been listening to your show for about two years now. I got turned on to it by a friend of mine. I just wanted you to know that I really honor you for all the things you do.
 
-[01:46:46] Art Bell:  
-You.
+[01:46:45] Art Bell:  
+Well, thank you.
 
 [01:46:46] Unknown Speaker 35:  
 Being in Japan, I think you know what that means.
@@ -1674,13 +1554,7 @@ Oh, I'll call it. I'll call it as it happens. I'm going to provide color for the
 Yeah. Well, I've been watching what's been going on here around Bosnia and stuff. I really wouldn't be surprised if, like, because all the parties involved, somebody just finally gets fed up and blows up the entire area. The emotions are running that high.
 
 [01:47:50] Art Bell:  
-Well, there's going
-
-[01:47:50] Unknown Speaker 35:  
-To
-
-[01:47:50] Art Bell:  
-Be trouble.
+Well, there's going to be trouble.
 
 [01:47:51] Unknown Speaker 35:  
 Yeah, there's definitely going to be trouble. Wars are in anything but trouble.
@@ -1689,22 +1563,10 @@ Yeah, there's definitely going to be trouble. Wars are in anything but trouble.
 Yeah. Yeah, and and this war isn't over. I mean, it's like because they initial and we bombed them to initial in Dayton, and then we're going to continue that threat to get them to sign in Paris. We think it's over, but I don't think they think it's over, and that they're the ones that count.
 
 [01:48:14] Unknown Speaker 35:  
-Just one more question, a little
-
-[01:48:15] Art Bell:  
-Bit
-
-[01:48:15] Unknown Speaker 35:  
-More closer to home.
+Just one more question, a little bit more closer to home.
 
 [01:48:17] Art Bell:  
-Sure,
-
-[01:48:17] Unknown Speaker 35:  
-Doesn't
-
-[01:48:18] Art Bell:  
-Involve Mister Wilson, does it?
+Sure, it doesn't involve Mister Wilson, does it?
 
 [01:48:20] Unknown Speaker 35:  
 No, it doesn't. Actually, I did go to a high school named after him, but anyway, I'm living on the streets currently, you know, here in Portland. I just happened to be blessed with being over to friends' place, so I could give you a call.
@@ -1794,13 +1656,16 @@ Yes, I'm wondering how we can hear you longer. We get you from one to four in th
 Well, what do they do at four o'clock?
 
 [01:52:08] Caller 24:  
-Well, have somebody else come
+Well, have somebody else come on.
 
-[01:52:11] Unknown Speaker 37:  
-On. Well,
+[01:52:11] Art Bell:  
+Well, I don't know. I would say call KFH.
 
-[01:52:12] Art Bell:  
-I don't know. I would say call KFH. Oh, cool. And you know, now if you know when radio stations begin their morning show at like five o'clock, then there's not a lot you can do about it because that's when they start their morning show, and that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
+[01:52:13] Caller 24:  
+Okay.
+
+[01:52:14] Art Bell:  
+And you know, now if you know when radio stations begin their morning show at like five o'clock, then there's not a lot you can do about it because that's when they start their morning show, and that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
 
 [01:52:33] Caller 24:  
 I'll do that. I have several things I want to get in here, so I'll go quick.
@@ -1833,10 +1698,7 @@ Okay, I'm sorry, but I went. I called, made a lot of calls, trying to find out w
 Of course.
 
 [01:53:22] Caller 24:  
-But anyway, I was tickled to get
-
-[01:53:23] Unknown Speaker 38:  
-Them.
+But anyway, I was tickled to get them.
 
 [01:53:24] Art Bell:  
 They're going to be in our newsletter this month. Haha.
@@ -2133,19 +1995,10 @@ I did it for about six or seven minutes. And what I did is, and I, you know, I r
 Understand it. You know, there's there aren't a lot of idiots out there.
 
 [02:02:17] Art Bell:  
-And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care. I
+And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care.
 
 [02:02:29] Caller 27:  
-I'm not
-
-[02:02:30] Art Bell:  
-I'm
-
-[02:02:30] Unknown Speaker 41:  
-Not
-
-[02:02:31] Caller 27:  
-Disbelieving. I just want to know the distance of that that you actually did it for.
+No, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
 
 [02:02:34] Art Bell:  
 Five or six five or six minutes at about seventy five miles an hour.
@@ -2207,56 +2060,35 @@ How you doing, John?
 [02:04:01] Caller 28:  
 I want to make reference to one of your earlier callers. That you know, sometimes there'll be really tough, bad things happening in the world, and they'll show the leaders of the the world, the country. They're pretty relaxed and smiling, like it's no big deal. Like possibly they know something that we don't. And I was just thinking about like Yeltsin and Clinton, you know, when they were laughing at the media before we're going to Bosnia and all this.
 
-[02:04:36] Unknown Speaker 42:  
-I remember
-
 [02:04:36] Art Bell:  
-That, yeah.
+I remember that, yeah.
 
-[02:04:37] Unknown Speaker 43:  
-Well,
-
-[02:04:38] Caller 28:  
+[02:04:37] Caller 28:  
 Well, my contention is that these people certainly know about a lot of stuff that the public isn't privy to, and also I think technology and reality is possibly way beyond what the normal public knows about.
 
 [02:04:57] Art Bell:  
 All right, sir, we'll have to hold it there. In other words, they know may know about the graves and the saucers and Area 51, and so they're laughing. We'll be back.
 
-[02:05:04] Unknown Speaker 44:  
-You're
-
 [02:05:04] Ross Mitchell:  
-Listening to Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995. Art
+You're listening to Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995.
 
-[02:06:12] Ross Mitchell:  
-Bell Somewhere in Time on Premiere Radio Networks tonight, an encore presentation of Coast to Coast AM from December 5th, 1995.
+[02:06:11] Ross Mitchell:  
+You're listening to Art Bell, Somewhere in Time on Premiere Radio Networks tonight, an encore presentation of Coast to Coast AM from December 5th, 1995.
 
 [02:06:21] Art Bell:  
 There's a full moon out there, big old full moon out there. Now I don't know technically if it's full, but when I go out and look at it, sure does look full to me. Somebody actually might call me. Let me know. Is it technically full tonight? It sure sounds like it.
 
 [02:06:37] Unknown Speaker 45:  
-I tell
+[inaudible]
 
-[02:06:37] Unknown Speaker 46:  
-Me
+[02:06:40] Art Bell:  
+I've got a couple of faxes here you've got to hear. But first, I had to get my blood going. These are the gals that do it.
 
-[02:06:41] Art Bell:  
-How you want. I've got a couple of facts here. You've got to hear. first, I had to get my blood going. These are the gals that do it. Give
+[02:06:50] Unknown Speaker 45:  
+Hold me. Give you all that you need. [inaudible] around me. So excited, I can feel you getting hotter. Oh baby, I'll take you down. I'll take you down where no one's ever gone before.
 
-[02:06:52] Unknown Speaker 45:  
-You
-
-[02:06:52] Art Bell:  
-All
-
-[02:06:53] Unknown Speaker 47:  
-That
-
-[02:06:53] Unknown Speaker 45:  
-You need. Naturally,
-
-[02:07:13] Art Bell:  
-Walk around me. You're so tight, and I can feel you getting hotter. Oh baby, I'll take you down. I'll take you down. They had to use this for people with low blood pressure, you know. It would work. I love it. Pointer Sisters. You know who they remind me of? I saw a movie this last weekend that I thought was absolutely tremendous. It was called Sugar Time. Has anybody seen that out there? I think the McGuire sisters are sort of the Pointer sisters, and the Pointer sisters are kind of the McGuire sisters of their time. Both of them, birth of a preacher man, and in both cases they went on to get real popular. I, you know, anybody seen Sugar Time? Boy, that was a good movie, and it was the story of Phyllis McGuire, who by the way lives now in Las Vegas. I understand. You get an opportunity to see that movie. See it. It's called Sugar Time, and it sucked me right in. Boy, was it good. You know who I would really, really like to interview, Phyllis McGuire. I bet she wouldn't do it. But if you get an opportunity, have any of you seen Sugar Time? Wouldn't it be cool to interview Phyllis McGuire? Just a tremendous movie. You get a chance, go rent it or something. It's called Sugar Time, and it's about Las Vegas, and it's about the McGuire sisters, and it's about Phyllis McGuire. And I have no way of knowing how much of it is true or not. But I would give my right arm to be able to interview Phyllis McGuire and ask her about it. Wildcard line, you're on the air. Hi.
+[02:07:12] Art Bell:  
+They had to use this for people with low blood pressure, you know. It would work. I love it. Pointer Sisters. You know who they remind me of? I saw a movie this last weekend that I thought was absolutely tremendous. It was called Sugar Time. Has anybody seen that out there? I think the McGuire sisters are sort of the Pointer sisters, and the Pointer sisters are kind of the McGuire sisters of their time. Both of them, birth of a preacher man, and in both cases they went on to get real popular. I, you know, anybody seen Sugar Time? Boy, that was a good movie, and it was the story of Phyllis McGuire, who by the way lives now in Las Vegas. I understand. You get an opportunity to see that movie. See it. It's called Sugar Time, and it sucked me right in. Boy, was it good. You know who I would really, really like to interview, Phyllis McGuire. I bet she wouldn't do it. But if you get an opportunity, have any of you seen Sugar Time? Wouldn't it be cool to interview Phyllis McGuire? Just a tremendous movie. You get a chance, go rent it or something. It's called Sugar Time, and it's about Las Vegas, and it's about the McGuire sisters, and it's about Phyllis McGuire. And I have no way of knowing how much of it is true or not. But I would give my right arm to be able to interview Phyllis McGuire and ask her about it. Wildcard line, you're on the air. Hi.
 
 [02:08:50] Caller 29:  
 Morning, Art.
@@ -2430,10 +2262,10 @@ Yes.
 Wow, that's about all you can say.
 
 [02:15:58] Art Bell:  
-It it makes you reflective, doesn't
+It makes you reflective, doesn't it?
 
 [02:16:01] Caller 31:  
-It? Yes, it does.
+Yes, it does.
 
 [02:16:03] Art Bell:  
 Thanks, Dave. in other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on there.
@@ -2442,10 +2274,7 @@ Thanks, Dave. in other words, in other words, that's animation of the dead. That
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the
 
 [02:17:17] Art Bell:  
-Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible.Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the
-
-[02:18:41] Unknown Speaker 54:  
-Air.
+Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible.Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
 [02:18:41] Caller 32:  
 This is a miracle. It truly is. Hi, kid. What's going on?
@@ -2486,11 +2315,8 @@ Thirty.
 [02:19:24] Art Bell:  
 Some fella called earlier and said we weren't on. So they.
 
-[02:19:26] Unknown Speaker 56:  
-I
-
-[02:19:27] Caller 32:  
-Know. You know. I'm really sorry. Oklahomans really aren't all that smart sometimes.
+[02:19:26] Caller 32:  
+I know. You know. I'm really sorry. Oklahomans really aren't all that smart sometimes.
 
 [02:19:33] Art Bell:  
 You mean his name
@@ -2498,41 +2324,20 @@ You mean his name
 [02:19:34] Caller 32:  
 Really Steve?
 
-[02:19:34] Unknown Speaker 57:  
-Did
-
 [02:19:35] Art Bell:  
-He
-
-[02:19:35] Unknown Speaker 58:  
-Ever
-
-[02:19:35] Caller 32:  
-Say that?
-
-[02:19:36] Art Bell:  
-Do you mean he was just flat wrong?
+Did he ever say that? Do you mean he was just flat wrong?
 
 [02:19:38] Caller 32:  
-Yeah, I'm
+Yeah, I'm sorry.
 
-[02:19:39] Art Bell:  
-Sorry.
+[02:19:40] Art Bell:  
+I think he just got the wrong station.
 
-[02:19:40] Unknown Speaker 59:  
-I
-
-[02:19:41] Caller 32:  
-Think he he just got the wrong station. Maybe I don't know. I catch you from from San Antonio until three o'clock, and then I go to WKY.
+[02:19:42] Caller 32:  
+Maybe I don't know. I catch you from from San Antonio until three o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.
-
-[02:19:50] Unknown Speaker 60:  
-Have
-
-[02:19:50] Art Bell:  
-You?
 
 [02:19:50] Caller 32:  
 Has anyone ever correlated the happenings in Australia with the horses you were talking about?
@@ -2598,13 +2403,10 @@ Sensitive,
 Yeah, okay. Yeah, okay. And one of the girls, there was a lecture, and one of the girls said, " No, I forgot what I was talking about. I hate it when I do that."
 
 [02:21:35] Art Bell:  
-It's a brain brain lock.
-
-[02:21:37] Unknown Speaker 63:  
-It
+It's a brain lock.
 
 [02:21:37] Caller 32:  
-Really is, yeah. And I'm sure it's the heart project. I'll blame it on that. That sounds that sounds good.
+It really is, yeah. And I'm sure it's the HAARP project. I'll blame it on that. That sounds that sounds good.
 
 [02:21:42] Art Bell:  
 Yeah, someone threw a switch up there and all stopped in mid-sentence. All right, dear. Not really. I'm
@@ -2727,13 +2529,7 @@ Well, that's fine. Now we've done it. We've screwed up the jet stream. Damn rock
 Thank you.
 
 [02:24:45] Art Bell:  
-Launching all those rockets eastward,
-
-[02:24:48] Unknown Speaker 20:  
-And
-
-[02:24:51] Art Bell:  
-East of the Rockies, you're on the air. Hello.
+Launching all those rockets eastward. And east of the Rockies, you're on the air. Hello.
 
 [02:24:55] Caller 34:  
 Hi there. This is Mike from Peoria.
@@ -2760,16 +2556,13 @@ Boy, I tell you what, things are turned so far upside down these days. I it woul
 He's really right about this. I believe there would be lines. I mean, it'd be it'd be more impressive than the opening of a movie. I bet you. What
 
 [02:26:01] Caller 34:  
-I really called you about is you got to talking about the Pointer Sisters a while ago. Oh,
+I really called you about is you got to talking about the Pointer Sisters a while ago.
 
 [02:26:05] Art Bell:  
-I love the Pointer Sisters,
-
-[02:26:06] Unknown Speaker 67:  
-And
+Oh, I love the Pointer Sisters.
 
 [02:26:06] Caller 34:  
-I know somebody else that you love a lot. And you happened to ask a question within I think it was within the last week, and you said, " Boy, you know what? I'd really love to have
+And I know somebody else that you love a lot. And you happened to ask a question within I think it was within the last week, and you said, " Boy, you know what? I'd really love to have
 
 [02:26:15] Art Bell:  
 A photograph of Maria Muldaur.
@@ -2790,76 +2583,40 @@ All right. Well, then I'll set the mood for it. Ha ha. Here she is. This is Mari
 Midnight at the Oasis. Sing your camel to bed.
 
 [02:26:42] Art Bell:  
-I am told she is one of the cutest. Shadows
+I am told she is one of the cutest.
 
 [02:26:44] Unknown Speaker 68:  
-Painting our
+Shadows painting our faces. Tracing the romance in our [inaudible]
 
-[02:26:48] Unknown Speaker 69:  
-Faces. Tracing the romance
-
-[02:26:48] Unknown Speaker 68:  
-In our. I
-
-[02:26:52] Art Bell:  
-Want to see her photograph when she sang this. Heaven's
+[02:26:51] Art Bell:  
+I want to see her photograph when she sang this.
 
 [02:26:54] Unknown Speaker 68:  
-Holding a half moon. I
+Heaven's holding a half moon.
 
 [02:26:57] Art Bell:  
-Love this song.
+I love this song.
 
 [02:26:58] Unknown Speaker 68:  
 Shining
 
 [02:27:01] Art Bell:  
-All about my desert, the high desert.
+It's all about my desert, the high desert.
 
 [02:27:04] Ross Mitchell:  
-You're listening to Art Bell somewhere in time on Premiere Radio Networks tonight. An encore presentation of Coast to Coast AM from December 5th, 1995. Cactuses
+You're listening to Art Bell somewhere in time on Premiere Radio Networks tonight. An encore presentation of Coast to Coast AM from December 5th, 1995.
 
-[02:27:13] Unknown Speaker 70:  
-On
-
-[02:27:14] Unknown Speaker 68:  
-Fire, deep warmth out the way. Come on, till the evening ends. Midnight at the oasis. Send your camel to bed. Shadows painting
+[02:27:13] Unknown Speaker 68:  
+Cactuses on fire, deep warmth out the way. Come on, till the evening ends. Midnight at the oasis. Send your camel to bed. Shadows painting
 
 [02:27:46] Ross Mitchell:  
 Listening to Art Bell Somewhere in Time on Premiere Radio Networks tonight. An encore presentation of Coast to Coast AM from December 5th, 1995.
 
 [02:27:56] Art Bell:  
-See, when you've got your own talk show, you can do whatever you want,
+See, when you've got your own talk show, you can do whatever you want, including playing the same bumper music twice in a row. Not only do I feel very special about Maria, but you know when it was my birthday. This last time I had my birthday, my wife somehow found Maria Muldaur, found her somewhere out there, and Maria sent me this. Listen.
 
-[02:28:02] Unknown Speaker 68:  
-Including
-
-[02:28:06] Art Bell:  
-Playing the same bumper music twice in a row. Not only do I feel very special about Maria, but you know when it was my birthday. This last time I had my birthday, my wife somehow found Maria Muldaur, found her somewhere out there, and Maria sent me this. Listen.
-
-[02:28:33] Unknown Speaker 71:  
-Happy
-
-[02:28:34] Unknown Speaker 72:  
-Birthday to you. Happy birthday to
-
-[02:28:40] Unknown Speaker 73:  
-You. Happy
-
-[02:28:41] Unknown Speaker 68:  
-Fiftieth birthday to you, Art Bell. Happy
-
-[02:28:48] Unknown Speaker 74:  
-Birthday
-
-[02:28:50] Unknown Speaker 68:  
-To you and many more. All
-
-[02:28:55] Unknown Speaker 75:  
-Right,
-
-[02:28:56] Unknown Speaker 72:  
-This is Maria Maldar calling you from the Oasis, wishing you the happiest of fiftieth birthdays. Meet me at midnight.
+[02:28:33] Unknown Speaker 68:  
+Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. All right, this is Maria Muldaur calling you from the Oasis, wishing you the happiest of fiftieth birthdays. Meet me at midnight.
 
 [02:29:08] Art Bell:  
 So you ask? I mean, yeah, I want a photograph of her. Hi there! You're back on the air again.
@@ -2907,13 +2664,7 @@ Well, I was very fortunate being a musician for most of my life. I got to meet h
 Really?
 
 [02:30:12] Caller 34:  
-And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so
-
-[02:30:25] Unknown Speaker 76:  
-Because
-
-[02:30:26] Caller 34:  
-I happened to be at a party that that some managers were throwing. There
+And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so because I happened to be at a party that that some managers were throwing. There
 
 [02:30:31] Art Bell:  
 Are certain things you remember all your life. I I once got to kiss Olivia Newton-John.
@@ -2930,11 +2681,8 @@ Well,
 [02:30:38] Caller 34:  
 Hey, a lot of people might joke about that, but you know,
 
-[02:30:42] Unknown Speaker 78:  
-I
-
 [02:30:42] Art Bell:  
-Know they would. But at the time,She was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
+I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
 
 [02:31:03] Caller 34:  
 Were several.
@@ -2946,16 +2694,7 @@ The musical.
 Well, Grease.
 
 [02:31:06] Art Bell:  
-Grease, thank you, Grease. If you can remember back to the days of Grease, I went to a press party for her, and I
-
-[02:31:14] Unknown Speaker 79:  
-Got to kiss her. It was so neat.
-
-[02:31:17] Unknown Speaker 80:  
-You
-
-[02:31:17] Art Bell:  
-Know, since we're reminiscing about things we've done, listen, sir. Thank you very, very much for your call, and I will pick up that CD.
+Grease, thank you, Grease. If you can remember back to the days of Grease, I went to a press party for her, and I got to kiss her. It was so neat. You know, since we're reminiscing about things we've done, listen, sir. Thank you very, very much for your call, and I will pick up that CD.
 
 [02:31:27] Caller 34:  
 Oh, I'm telling you what, if you thought Olivia's eyes were something, wait till you see Marie's. They'll just melt you right down.
@@ -2964,25 +2703,19 @@ Oh, I'm telling you what, if you thought Olivia's eyes were something, wait till
 That's covered. We'll get the photograph right here in the studio. Thank you very much. Put it next to the one of Shannon Dowdery here. Mr. Bell, a moment of your time to discuss a serious matter. I am very nervous about my new neighbor. I live in an apartment complex full of only one-bedroom apartments. No, I've seen many come and go, but now I'm very nervous about this new one. Art. His name is Steve. And there's little skull and crossbones there. Imagine my horror when he told me his name. All I could do is grab my crucifix, the one I had around my neck, and run away screaming, " Die, spawn of Satan!"What actions can I take, Art? Silver bullet through the heart. What? Very disturbed and afraid. Mark in Vegas. And there is a unsmiling face there, Mark. I can't tell you what to do. When you're steved, it's. I mean, it's like you're you're marked. So you'll just have to sort of take it a day at a time, Mark. West of the Rockies, you're on the air. Hello.
 
 [02:32:45] Unknown Speaker 81:  
-Hi,
-
-[02:32:45] Caller 35:  
-Art.
+Hi, Art.
 
 [02:32:45] Art Bell:  
-Hello. I'd
+Hello.
 
 [02:32:46] Unknown Speaker 81:  
-Like to comment on Miss Miracle, if I may.
+I'd like to comment on this miracle, if I may.
 
 [02:32:50] Art Bell:  
 You may.
 
 [02:32:51] Unknown Speaker 81:  
-Also, I just talked to my son's friend in in Thorne Bay, Alaska,
-
-[02:32:59] Unknown Speaker 82:  
-Yesterday.
+Also, I just talked to my son's friend in in Thorne Bay, Alaska, yesterday.
 
 [02:32:59] Art Bell:  
 Yes.
@@ -3048,19 +2781,10 @@ And that little girl was just as perfect as any could be, except her mother's be
 Said. I said that seems impossible.
 
 [02:35:36] Unknown Speaker 81:  
-I know, but it it it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish
-
-[02:35:48] Unknown Speaker 83:  
-Developing.
+I know, but it it it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
 
 [02:35:49] Art Bell:  
-Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully.The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. what is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic.
-
-[02:37:22] Unknown Speaker 84:  
-The
-
-[02:37:22] Art Bell:  
-Seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening. Signed, one of your listeners. It is the most cogent facts I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.
+Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully.The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. what is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic. The seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening. Signed, one of your listeners. It is the most cogent facts I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.
 
 [02:37:48] Caller 36:  
 Hi. This is Chris from Peoria.
@@ -3093,19 +2817,16 @@ You're just definitely not going. Did they call? Did they call you back?
 No, they'll probably call today.
 
 [02:38:08] Caller 36:  
-Yeah. I'm not
-
-[02:38:10] Unknown Speaker 85:  
-Going
+Yeah.
 
 [02:38:10] Art Bell:  
-To do it.
+I'm not going to do it.
 
 [02:38:11] Caller 36:  
-I had sent you a fact. I didn't know if you got
+I had sent you a fax. I didn't know if you had gotten it.
 
 [02:38:13] Art Bell:  
-It. You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind, or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
+You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind, or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
 
 [02:38:33] Caller 36:  
 That's too bad. They couldn't do something where they didn't actually want to come into your studio.
@@ -3165,27 +2886,18 @@ Well, I was kind of interested that they were going to do a show on you because 
 Really?
 
 [02:39:59] Caller 36:  
-I'm
-
-[02:40:00] Caller 37:  
-Not kidding.
+I'm not kidding.
 
 [02:40:00] Art Bell:  
 When was that?
 
 [02:40:01] Caller 36:  
-I
-
-[02:40:02] Caller 37:  
-Was there from ' 84
-
-[02:40:03] Caller 36:  
-To '
+I was there from '84 to '88.
 
 [02:40:03] Art Bell:  
-88\. ' 84 to ' 88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much. All
+'84 to '88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much. All
 
-[02:40:08] Caller 37:  
+[02:40:08] Caller 36:  
 Righty.
 
 [02:40:09] Art Bell:  
@@ -3201,31 +2913,31 @@ Yes,
 They have been unable to defeat or achieve a victory against the Muslims. In any event, I think that if we were able to release this embargo, I think that very quickly this thing would come to a stalemate.
 
 [02:43:27] Art Bell:  
-Well, exactly right. Thank you for the call, and that's what the big fight's going to be about. Bob Dole has delayed the vote in the Senate for a couple of really good reasons. One, he doesn't have the votes. Two, he wants an end strategy, an end to the Bosnian incursion, clearly defined, and part of that end is rearming the Bosnians. The president is not willing to do that. Still not willing to do that. And for the U.S. to go in and do what we're about to do, and then to leave without giving the Bosnians the opportunity to defend themselves, is one of the most totally insane things I've ever heard in my whole life. So one can only sit and puzzle at the president's inscrutable, and it is inscrutable, foreign policy ideas. I I just absolutely cannot understand what this man is all about. East of the Rockies, you're on the
-
-[02:44:39] Unknown Speaker 87:  
-Air.
+Well, exactly right. Thank you for the call, and that's what the big fight's going to be about. Bob Dole has delayed the vote in the Senate for a couple of really good reasons. One, he doesn't have the votes. Two, he wants an end strategy, an end to the Bosnian incursion, clearly defined, and part of that end is rearming the Bosnians. The president is not willing to do that. Still not willing to do that. And for the U.S. to go in and do what we're about to do, and then to leave without giving the Bosnians the opportunity to defend themselves, is one of the most totally insane things I've ever heard in my whole life. So one can only sit and puzzle at the president's inscrutable, and it is inscrutable, foreign policy ideas. I I just absolutely cannot understand what this man is all about. East of the Rockies, you're on the air.
 
 [02:44:39] Unknown Speaker 88:  
-Hi, WDKXY, Sarasota. Sarasota.
+Hi, WKXY, Sarasota.
 
-[02:44:43] Art Bell:  
-You
+[02:44:42] Art Bell:  
+Sarasota.
 
-[02:44:44] Unknown Speaker 88:  
-Know the death clinics. Yeah. I think it's kind of a hopelessness when people give the welfare or responsibility of their living over to the government. They're too willing to turn the responsibility of their dying over. Yep. Okay. And on the BBC now you've got the camera coming in and no, I
+[02:44:42] Unknown Speaker 88:  
+You know the death clinics. Yeah. I think it's kind of a hopelessness when people give the welfare or responsibility of their living over to the government. They're too willing to turn the responsibility of their dying over.
 
-[02:45:01] Unknown Speaker 89:  
-Don't.
+[02:44:55] Art Bell:  
+Yep.
 
-[02:45:02] Unknown Speaker 88:  
-No, I mean you're not going to do it. No,
+[02:44:55] Unknown Speaker 88:  
+Okay. And on the BBC now you've got the camera coming in and
 
-[02:45:04] Unknown Speaker 90:  
-I'm
+[02:45:01] Art Bell:  
+No, I don't.
 
-[02:45:04] Art Bell:  
-Not.
+[02:45:01] Unknown Speaker 88:  
+No? I mean, you're not going to do it.
+
+[02:45:03] Art Bell:  
+No, I'm not.
 
 [02:45:04] Unknown Speaker 88:  
 This is why that I agree with you. Okay, the camera and the people and the lights, and then the pictures they get are not the pictures that we get when we listen. You're you're
@@ -3249,10 +2961,7 @@ That's as good a line as any. Thank you, dear.
 Okay, dear.
 
 [02:45:33] Art Bell:  
-Bye, bye. I'm just going to tell them the truth. It's what I keep telling them. I don't like it. I don't like TV. I don't like going out in crowds. I don't like going up on stage. You know the radio stations I used to have where they would have a like a glass cubicle. I hated that. I did that. I've done that in my career where it's like you're a fish in a fishbowl, you know, and you're doing a radio show, and people can come by and look in at you. They peer in at you like you're a little goldfish or something. It always it totally unnerved me, totally unnerved me, and it just it's not the same. So I'm going to try to be smart enough not to allow things to change on this radio program. I don't care how big it gets. I wouldn't do it any differently if it were one radio station, or the 241 it is now, or the 500 it might be, I don't want it to change. Wildcard line, you're on the
-
-[02:46:38] Unknown Speaker 91:  
-Air.
+Bye, bye. I'm just going to tell them the truth. It's what I keep telling them. I don't like it. I don't like TV. I don't like going out in crowds. I don't like going up on stage. You know the radio stations I used to have where they would have a like a glass cubicle. I hated that. I did that. I've done that in my career where it's like you're a fish in a fishbowl, you know, and you're doing a radio show, and people can come by and look in at you. They peer in at you like you're a little goldfish or something. It always it totally unnerved me, totally unnerved me, and it just it's not the same. So I'm going to try to be smart enough not to allow things to change on this radio program. I don't care how big it gets. I wouldn't do it any differently if it were one radio station, or the 241 it is now, or the 500 it might be, I don't want it to change. Wildcard line, you're on the air.
 
 [02:46:39] Unknown Speaker 92:  
 Hi, Art.
@@ -3266,11 +2975,8 @@ How are you doing?
 [02:46:41] Art Bell:  
 Okay.
 
-[02:46:42] Unknown Speaker 93:  
-It's
-
 [02:46:42] Unknown Speaker 92:  
-Been raining real hard here in Utah.
+It's been raining real hard here in Utah.
 
 [02:46:45] Art Bell:  
 Really?
@@ -3293,29 +2999,26 @@ About every 15 years or something like that.
 [02:47:04] Art Bell:  
 No, angels don't play that harp, sir.
 
-[02:47:06] Unknown Speaker 94:  
-I
-
 [02:47:06] Unknown Speaker 92:  
-Heard that. So that's-I think you outdid yourself on that
+I heard that show. I think you outdid yourself on that one.
 
 [02:47:09] Art Bell:  
-One. Well, I always try to outdo myself.
+Well, I always try to outdo myself.
 
 [02:47:12] Unknown Speaker 92:  
 Oh. Very interesting. I've been noticing, like in the networks and that. There's, you know, I've been listening to your show for about a year and that, you know, and I've been. Oh, it seems like a lot of the networks are starting to pick up on the type of stuff you do.
 
 [02:47:26] Art Bell:  
-I know, isn't it something? It's
+I know, isn't it something?
 
 [02:47:28] Unknown Speaker 92:  
-Something else.
+It's something else.
 
 [02:47:29] Art Bell:  
-I wonder about that myself. I I marvel at that, that a lot of what people used to tell me I was absolutely out of my mind for putting on the air, now is showing up as regular fare on the regular broadcast networks. It blows my mind. It
+I wonder about that myself. I I marvel at that, that a lot of what people used to tell me I was absolutely out of my mind for putting on the air, now is showing up as regular fare on the regular broadcast networks. It blows my mind.
 
 [02:47:46] Unknown Speaker 92:  
-Is.
+It is.
 
 [02:47:48] Art Bell:  
 So I'm happy about that. I mean, it's like people are waking up. Not all is negative. A lot of consciousness out there is being raised.
@@ -3324,13 +3027,13 @@ So I'm happy about that. I mean, it's like people are waking up. Not all is nega
 Well, maybe there's hope.
 
 [02:48:00] Art Bell:  
-Sir, there's always hope. All
+Sir, there's always hope.
 
 [02:48:01] Unknown Speaker 92:  
-Right. Good night,
+All right. Good night, Art.
 
 [02:48:03] Art Bell:  
-Art. You take care. And to our first-time caller line, without a lot of time, you're on the air.
+You take care. And to our first-time caller line, without a lot of time, you're on the air.
 
 [02:48:09] Caller 38:  
 Good morning, Art. This is Bill in Portland.

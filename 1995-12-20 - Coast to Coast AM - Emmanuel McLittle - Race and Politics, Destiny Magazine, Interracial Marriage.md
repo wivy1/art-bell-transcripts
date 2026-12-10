@@ -71,11 +71,8 @@ Yes.
 [00:08:24] Art Bell:  
 But Bonanza was certainly not. it was not anywhere near the black culture. It depicted a very, almost perfect, as you pointed out, value laden picture of a rather well to do white early Western family. Yes. In very close time.
 
-[00:08:46] Unknown Speaker 1:  
-And
-
-[00:08:47] Emmanuel McLittle:  
-At that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
+[00:08:46] Emmanuel McLittle:  
+And at that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
 
 [00:09:42] Art Bell:  
 Is your is your father alive now?
@@ -401,19 +398,7 @@ Well, I'll tell you what, it's going to be an interesting one this morning. My g
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
 [00:45:26] Unknown Speaker 5:  
-Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible. So the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up. But I think it's set up now, and it's working just the way they like it. We need a systemic
-
-[00:46:10] Art Bell:  
-Change
-
-[00:46:11] Unknown Speaker 5:  
-In order
-
-[00:46:11] Art Bell:  
-To
-
-[00:46:12] Unknown Speaker 5:  
-Let the Republic be representative of the people again.
+Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible. So the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up. But I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [00:46:39] Art Bell:  
 All right, back now to Emmanuel McLittle. Emmanuel, and oh, I want to specify. I'm going to restrict my East of the Rockies line. McLittle's birthplace, Inner City Detroit, and we're about to take calls here. So Inner City Detroit only. The number is 1-800-825-5033. This will be very interesting. All the other lines, as usual, but Inner City Detroit only on the East of the Rockies line at 1-800-825-5033. Now Emmanuel McLittle, he doesn't want a country where there are mixed marriages. He's against them. Blacks should not marry whites. Whites not blacks, and so forth. He says he doesn't want reparations for blacks. Now I'm beginning to hear a few similarities with what he's saying and what Louis Farrakhan says. Louis Farrakhan is many things, but he is an intellectual. He is interesting to listen to, and I'd love to interview him. So in some ways, it's not like I'm interviewing Farrakhan here, but I do want to ask. Farrakhan says, if black people were given reparations, Emmanuel, in the form of money, that money would soon and quickly disappear non-productively. What Farrakhan wants is, in a way, what I'm going to ask you whether you want, and that is, he wants land, land in America. He wants a place where black people in America can be by themselves. How do you react to that?
@@ -676,28 +661,7 @@ All right, listen, you two, hold it, hold it, hold it, hold it. We're out of tim
 It's going to be an interesting ride this morning. Emmanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emmanuel may think of his. I am simply looking for people who would comment from that area which he came.
 
 [01:07:12] Unknown Speaker 6:  
-Take Coast to Coast AM with you anywhere on your mobile phone. Coast to Coast AM dot com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, twenty four seven. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth,
-
-[01:07:44] Ross Mitchell:  
-You'll
-
-[01:07:44] Unknown Speaker 6:  
-Find it
-
-[01:07:45] Ross Mitchell:  
-On
-
-[01:07:46] Unknown Speaker 6:  
-Coast
-
-[01:07:46] Ross Mitchell:  
-To
-
-[01:07:46] Unknown Speaker 6:  
-Coast
-
-[01:07:46] Ross Mitchell:  
-AM.
+Take Coast to Coast AM with you anywhere on your mobile phone. Coast to Coast AM dot com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, twenty four seven. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth, you'll find it on Coast to Coast AM.
 
 [01:07:47] Unknown Speaker 2:  
 I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time. It
@@ -807,11 +771,8 @@ Thinks for himself.
 [01:13:17] Caller 2:  
 That's right.
 
-[01:13:17] Unknown Speaker 8:  
-If
-
 [01:13:17] Emmanuel McLittle:  
-You think for one second that Clarence Thomas, who, while I love him, he's a good friend of mine, I would not have intermarried. Does his own personal business. I love him no less because he did, but if you think for one second that his free thinking didn't scare the hell out of American liberals who have for years guided blacks in their thinking, guided them towards the failure and the hostility that we champion and nearly every program that you see on TV for blacks, and yet they don't champion it for their own kids. And so, so I say to you that I am used to for 12 or 15 years now whites who look at me and say, " How dare you separate from your people? How dare you think for yourself and be as you want to be and find appreciation in a white program like Bonanza, as though it were not possible for there to be values there.
+If you think for one second that Clarence Thomas, who, while I love him, he's a good friend of mine, I would not have intermarried. Does his own personal business. I love him no less because he did, but if you think for one second that his free thinking didn't scare the hell out of American liberals who have for years guided blacks in their thinking, guided them towards the failure and the hostility that we champion and nearly every program that you see on TV for blacks, and yet they don't champion it for their own kids. And so, so I say to you that I am used to for 12 or 15 years now whites who look at me and say, " How dare you separate from your people? How dare you think for yourself and be as you want to be and find appreciation in a white program like Bonanza, as though it were not possible for there to be values there.
 
 [01:14:21] Caller 2:  
 Well, well, this is what happened to me, and I'm fond of. I've been calling shows for years, talking about the fact that you
@@ -826,34 +787,13 @@ Contrast?
 No, no, Emmanuel, stop it. I'm not looking for anything in particular.
 
 [01:14:41] Emmanuel McLittle:  
-Well, I thought I heard you say you were looking for contrast.
-
-[01:14:45] Caller 2:  
-Well,
-
-[01:14:46] Emmanuel McLittle:  
-Here's a
-
-[01:14:47] Caller 2:  
-Contrast for you.
-
-[01:14:48] Emmanuel McLittle:  
-I used
-
-[01:14:48] Unknown Speaker 9:  
-To be
-
-[01:14:48] Emmanuel McLittle:  
-Black.
+Well, I thought I heard you say you were looking for contrast. Well, here's a contrast for you. I used to be black.
 
 [01:14:49] Art Bell:  
 You're making too many assumptions, Emmanuel. About
 
 [01:14:52] Emmanuel McLittle:  
-You. I listen to your words. You said the word contrast. That's not an assumption. You said
-
-[01:14:58] Unknown Speaker 10:  
-It.
+You. I listen to your words. You said the word contrast. That's not an assumption. You said it.
 
 [01:14:59] Art Bell:  
 I don't recall saying contrast. I think I said that I was looking for people in the area that you came from.
@@ -898,16 +838,7 @@ Hold it a second. If Destiny Magazine is to reach out and to teach people what y
 But we haven't talked about Destiny Magazine. We've talked about
 
 [01:16:02] Art Bell:  
-Well,
-
-[01:16:02] Unknown Speaker 11:  
-But
-
-[01:16:03] Emmanuel McLittle:  
-Yes,
-
-[01:16:03] Art Bell:  
-We have.
+Well, but that... Yes, we have.
 
 [01:16:04] Emmanuel McLittle:  
 We strangely have talked about interracial marriages.
@@ -1018,13 +949,10 @@ We can open the lines and say only people, only people.
 I would have never restricted the line from the east to people in Detroit alone.
 
 [01:19:20] Art Bell:  
-Well, that but you
-
-[01:19:21] Unknown Speaker 12:  
-See, is
+Well, that's what I, you see.
 
 [01:19:21] Emmanuel McLittle:  
-Full of people.
+The East is full of people.
 
 [01:19:22] Art Bell:  
 You you see though, I'm running the show.
@@ -1047,11 +975,11 @@ Well, that's fine. That's fine. Look, this is your bio. You sent it to me. Yes. 
 [01:20:07] Emmanuel McLittle:  
 From there for 25 years. I wouldn't know how to get around in it now.
 
-[01:20:13] Emmanuel McLittle:  
-No. No. You're fixated to
+[01:20:12] Art Bell:  
+No?
 
-[01:20:15] Unknown Speaker 14:  
-It.
+[01:20:13] Emmanuel McLittle:  
+No. You're fixated to it.
 
 [01:20:16] Art Bell:  
 No, I'm not. No, I'm not. And let us go to that line. You're on the air with Emmanuel McLittle. Hello.
@@ -1078,13 +1006,10 @@ Way? I'm just outside of Portland, Oregon, in Vancouver, Washington. Okay, you t
 Beautiful country up there, isn't
 
 [01:20:57] Caller 4:  
-It? It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful. Newer, Newer,
+It? It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
 
-[01:21:03] Unknown Speaker 15:  
-Newer,
-
-[01:21:04] Emmanuel McLittle:  
-Grants Pass, Melford area.
+[01:21:03] Emmanuel McLittle:  
+[inaudible], Grants Pass, Medford area.
 
 [01:21:06] Caller 4:  
 Uh huh. Southern. Yes. Yes, it's beautiful down there.
@@ -1099,31 +1024,22 @@ It is. I have a question, sir. I respect everything you've done, and I commend y
 Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of of non interracial marriages, I don't get the naturalness of it.
 
 [01:21:51] Emmanuel McLittle:  
-Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result, progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view. All right,
+Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result, progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
 
-[01:23:11] Art Bell:  
-Emmanuel. We
+[01:23:04] Art Bell:  
+All right, Emmanuel.
 
-[01:23:11] Caller 4:  
-Handled
+[01:23:05] Emmanuel McLittle:  
+We handled it all right when we were eight, but there was another chance to do it when we were 25 or 26.
 
-[01:23:12] Unknown Speaker 16:  
-It
+[01:23:10] Art Bell:  
+All right, Emmanuel.
 
-[01:23:12] Caller 4:  
-All right
-
-[01:23:12] Unknown Speaker 17:  
-When we were eight, but
+[01:23:11] Emmanuel McLittle:  
+No, I understand.
 
 [01:23:12] Art Bell:  
-There was another chance to do it when we were fair, you said you've kind of gone from you are against the whole concept. I don't.
-
-[01:23:21] Unknown Speaker 18:  
-Wait a
-
-[01:23:21] Art Bell:  
-Minute. Now, now.
+Ma'am, hold on just one second. Emmanuel, to be fair, you said you've kind of gone from you are against the whole concept of it.
 
 [01:23:22] Emmanuel McLittle:  
 Yes,
@@ -1171,10 +1087,10 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time. The best of luck to you, lady. Thank you, sir. Thank
+Oh well, okay. I I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time. The best of luck to you, lady. Thank you, sir. Thank you.
 
 [01:25:49] Art Bell:  
-You. Welcome. So there are differences, and to some degree, Emmanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
+You're welcome. So there are differences, and to some degree, Emmanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
 
 [01:26:02] Emmanuel McLittle:  
 How so? How so? Overreactive. I simply see what I see, and I say what I see, and that's fine. And I'm not a nice guy. I say what I see. I'm a real free thinker. I hope to make friends with Art Bell, but I'm going to say exactly what I see coming out of Art Bell. Well, just as I would, the guy that I stand in back of in the grocery store, I'll probably be a little more friendly.
@@ -1870,22 +1786,7 @@ And this is not the home of your normal talk radio.
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
 [02:13:00] Unknown Speaker 24:  
-Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know, giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that
-
-[02:13:20] Unknown Speaker 3:  
-Government.
-
-[02:13:21] Unknown Speaker 24:  
-So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible, so the process itself has been intentionally manipulated to facilitate a certain style of government,
-
-[02:13:38] Unknown Speaker 25:  
-And
-
-[02:13:38] Unknown Speaker 3:  
-It's taken a while to set up,
-
-[02:13:40] Unknown Speaker 24:  
-But I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
+Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know, giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible, so the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up, but I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [02:14:13] Art Bell:  
 My guest, of course, is Emmanuel McLittle. He is the founder, publisher, and editor in chief of Destiny Magazine. We'll tell you at the end of the hour here once again how to get a copy of that if you would like it. We'll give out the eight hundred numbers, so get a pencil ready. Right now, he's back on the air with Charlie. Both of you are back on the air again.
@@ -2322,10 +2223,7 @@ I think there's a way to look at the conflict and understanding. I think Emmanue
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what what I do is I'd like to ask a question of Emmanuel. Sir, if how do you feel about the no-fault divorce? My my feeling on that is
-
-[02:36:28] Caller 17 (Ed):  
-That didn't help us very much.
+And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what what I do is I'd like to ask a question of Emmanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.

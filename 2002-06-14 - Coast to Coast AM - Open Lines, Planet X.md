@@ -584,16 +584,10 @@ You? Would you? Would you lead them as king?
 I wouldn't. I would. I would not. Well, that's not my aspiration. But my. But
 
 [00:56:44] Art Bell:  
-But you would. But but but but but you might. But wait a minute. You might take the job if you had
+But you would. But but but but but you might. But wait a minute. You might take the job if you had to?
 
-[00:56:49] Unknown Speaker 1:  
-To.
-
-[00:56:51] Unknown Speaker 2:  
-Yes.
-
-[00:56:53] Caller 10:  
-If I had to, yeah. Yeah. There you go. Survive. All right. You know, I'll do whatever is necessary to survive.
+[00:56:51] Caller 10:  
+Yes. If I had to, yeah. Yeah. There you go. Survive. All right. You know, I'll do whatever is necessary to survive.
 
 [00:56:59] Art Bell:  
 All right, Your Highness.
@@ -806,10 +800,7 @@ Why does the Bible talk about one third?
 Well, yeah, but it talks about one third of all all these things happening, right?
 
 [01:08:03] Caller 12:  
-No, one third of mankind will die. One third of the
-
-[01:08:06] Caller 12:  
-Waters. One third of everything. So I don't think it's as bad as they think, as far as nine out of ten.
+No, one third of mankind will die. One third of the waters. One third of everything. So I don't think it's as bad as they think, as far as nine out of ten.
 
 [01:08:10] Art Bell:  
 You got to admit, though, even a third, that would be Real serious. I mean, there's six billion people on the planet right now, so that would mean what? Two billion people would die. Two billion people, even if it's just as you say.
@@ -1111,62 +1102,53 @@ Yes.
 [01:19:58] Art Bell:  
 Uh huh. All right. Well, I listen. I I appreciate your honesty. See, folks, there you've got it. There is. You just heard a potential warlord. He laid it right on the table. You know, there would be of these survivors, there would be followers and sheep, and there would be people like this last caller who would, ravage across the land, and if you disagreed with him, you would be liquidated with prejudice on the spot. Otherwise, you would join up. Yeah, there'd be there'd be a lot of that. Wildcard line, you're on the air. Hello.
 
-[01:20:40] Unknown Speaker 4:  
-Hey,
-
-[01:20:41] Unknown Speaker 5:  
-Art.
+[01:20:40] Caller:  
+Hey, Art, how you doing?
 
 [01:20:41] Art Bell:  
-How you doing? Oh, you're on a cell phone on the road, aren't you?
+Oh, you're on a cell phone on the road, aren't you?
 
-[01:20:44] Unknown Speaker 4:  
+[01:20:44] Caller:  
 Yeah, but
 
 [01:20:45] Art Bell:  
 Look, back away from your cell phone. Don't shout at me.
 
-[01:20:49] Unknown Speaker 4:  
+[01:20:49] Caller:  
 Okay.
 
 [01:20:50] Art Bell:  
 Yeah, that's it. Lower your voice even more. All
 
-[01:20:52] Unknown Speaker 4:  
+[01:20:52] Caller:  
 Right.
 
 [01:20:53] Art Bell:  
 Is it sounding slightly better? All right, go ahead.
 
-[01:20:55] Unknown Speaker 4:  
+[01:20:55] Caller:  
 Well, I just wanted to say that I definitely try to survive it, and there's some things that I see in the Bible that says this is going to happen.
 
 [01:21:10] Art Bell:  
 Ah, so well, there'd probably be need for truck drivers.
 
-[01:21:14] Unknown Speaker 4:  
-Yeah, but I
-
-[01:21:17] Art Bell:  
-Believe
-
-[01:21:17] Unknown Speaker 4:  
-That
+[01:21:14] Caller:  
+Yeah, but I believe that,
 
 [01:21:18] Art Bell:  
 Once we got roads again,
 
-[01:21:20] Unknown Speaker 4:  
+[01:21:20] Caller:  
 There'd definitely be needs for guns. But the the Bible says there'll be these demon things flying around immediately after it the mountains hit through the atmosphere. You know.
 
 [01:21:32] Art Bell:  
 Yes.
 
-[01:21:33] Unknown Speaker 4:  
-And then there'll be two prophets to battle with. The guns
+[01:21:33] Caller:  
+And then there'll be two prophets to battle with.
 
 [01:21:36] Art Bell:  
-Wouldn't do any good against those. The bullets would go right through them, and the demons wouldn't die. You see, because demons are already dead, so the guns wouldn't help you there. Afraid. East of the Rockies, you're on the air. Hello.
+The guns wouldn't do any good against those. The bullets would go right through them, and the demons wouldn't die. You see, because demons are already dead, so the guns wouldn't help you there. Afraid. East of the Rockies, you're on the air. Hello.
 
 [01:21:53] Caller 17:  
 Hi.
@@ -1196,19 +1178,10 @@ Huh.
 And I heard him on your show interviewed, but it was usually about spirits and things like that. But I knew Malachi Martin for his political interests.
 
 [01:22:18] Art Bell:  
-Well, many times. Well, his political interests centered pretty much around the Catholic Church, which is extremely political, and he had a lot to say on the subject. And if you look at today's headlines, it would seem to bear out everything the man said. No, I'd probably be one of the survivors. I'd try anyway, like the song,
+Well, many times. Well, his political interests centered pretty much around the Catholic Church, which is extremely political, and he had a lot to say on the subject. And if you look at today's headlines, it would seem to bear out everything the man said. No, I'd probably be one of the survivors. I'd try anyway, like the song, like the song says.
 
-[01:22:37] Unknown Speaker 6:  
-Like
-
-[01:22:38] Art Bell:  
-The song says.
-
-[01:22:40] Unknown Speaker 6:  
-You meet an
-
-[01:22:43] Art Bell:  
-Obstacle, you go around it.
+[01:22:39] Music:  
+No foolish dream to make me cry. You meet an obstacle, you go round it.
 
 [01:23:59] Ross Mitchell:  
 Midnight bell, night, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1666,16 +1639,7 @@ Huh. Yeah, there are there are those known comics.
 So, which tier of comedians do you think you'd be in?
 
 [01:42:29] Caller 23 (David):  
-Probably the the the the losing tier. Oh yeah,
-
-[01:42:35] Art Bell:  
-No,
-
-[01:42:37] Unknown Speaker 7:  
-That
-
-[01:42:37] Caller 23 (David):  
-That's probably what would happen.
+Probably the the the the losing tier. Oh yeah, no, that's probably what would happen.
 
 [01:42:39] Art Bell:  
 You know, it's really necessary, you know, to laugh about all of this a little bit. You have to.
@@ -1858,10 +1822,7 @@ Well, you were asking, you know, like what would you do?
 Yeah, indeed.
 
 [01:56:56] Caller 25:  
-Okay, well, I'm not a robust person. I'm a diabetic and an older, heavyset woman. Stephen, what
-
-[01:57:04] Unknown Speaker 8:  
-I'm
+Okay, well, I'm not a robust person. I'm a diabetic and an older, heavyset woman. Stephen, what I'm
 
 [01:57:05] Art Bell:  
 Well, I did I did say earlier though that plump people would be looked at perhaps down the line as in a new, very respectful way.
@@ -2277,10 +2238,7 @@ That is a trip. How big a catamaran do you think you'll be able to get?
 Well, I'm hoping at least at least forty to forty forty five forty eight feet.
 
 [02:14:18] Art Bell:  
-Uh huh.
-
-[02:14:20] Unknown Speaker 10:  
-So
+Uh huh. So
 
 [02:14:20] Caller 30:  
 You sleep six or eight people.
@@ -2345,11 +2303,8 @@ But, you know, why do why would your faith be destroyed?
 [02:16:26] Caller 30:  
 Well, at that young of an age, understanding that the parents the parents that raised me were Southern Baptist missionaries.
 
-[02:16:31] Unknown Speaker 11:  
-I
-
-[02:16:32] Art Bell:  
-Know, but what I'm saying is, even if there are aliens here, and it's certainly possible, I too have seen some inexplicable things. But but but even if they're here, why does that mean there's not a creator?
+[02:16:31] Art Bell:  
+I know, but what I'm saying is, even if there are aliens here, and it's certainly possible, I too have seen some inexplicable things. But but but even if they're here, why does that mean there's not a creator?
 
 [02:16:46] Caller 30:  
 Ah, it depends on how you view the concept of the creator. Yes, do I do I honestly believe that some entity, whether it's extraterrestrial or whatever, created life here on Earth? Absolutely, I believe that part of the races were seeded. I believe that there, part of a couple of the core races are terrestrial, but I also believe that a couple might be.

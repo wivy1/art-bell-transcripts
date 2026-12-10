@@ -62,10 +62,7 @@ Yeah, great. Hey, first time caller, a long time listener. Really, really enjoy 
 Thank you.
 
 [00:29:38] Caller 1 (Earl):  
-I don't know. I just, I guess, I just wanted to
-
-[00:29:43] Caller 1 (Earl):  
-Say hi.
+I don't know. I just, I guess, I just wanted to say hi.
 
 [00:29:44] Art Bell:  
 That's it, huh?
@@ -104,10 +101,10 @@ True.
 I mean, it took like ten million years from like a horse to get from the size of a dog to the size of it is now, and like, and you know, just throwing some figures around, like two million years for the human to evolve from.
 
 [00:33:22] Art Bell:  
-Yes, but
+Yes, but I'm not sure.
 
 [00:33:22] Caller 2 (Dave):  
-I'm not sure. Correct us to where we are now.
+Homo erectus to where we are now.
 
 [00:33:24] Art Bell:  
 Yes, indeed, but I'm not sure that our evolution is evidence of extraterrestrial visitation at all. I'm just not sure. If you meant to ask whether I believe, no, I wouldn't say I believe. I would say I continue to investigate it, but I have seen even even the Roswell footage. Supposed, sighed for a second. I really haven't seen anything that would cause me to say I believe. So, that's your answer. Even though I'm sure a lot of people out there have other ideas. Even though I investigate intensely, things in this area. Do I believe, as an article of faith, we're being visited? No, I don't. Does that surprise you? Any more than I would say I believe or have faith in other things that I cannot put my hand on yet. Wildcard line, you're on the air. Hi.
@@ -297,10 +294,10 @@ Are you going to keep them? Are you going to try to keep the money?
 You know, you know. The here's the way I feel about it. I have have actually always wanted to to give the money back. And well,
 
 [00:49:12] Art Bell:  
-You tried, didn't
+Well, you tried, didn't you?
 
 [00:49:13] Patrick Combs:  
-You? Yeah, I did try. You know, I was I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put in different safety deposit box.
+Yeah, I did try. You know, I was I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put in different safety deposit box.
 
 [00:49:21] Art Bell:  
 Yeah, that's right.
@@ -549,10 +546,7 @@ Well, you are now the George Plimpton of banks.
 But I did. I wrote a book called Major in Success.
 
 [00:58:43] Art Bell:  
-Major in Success. Yes. All right. It's
-
-[00:58:45] Unknown Speaker 4:  
-About
+Major in Success. Yes. All right. It's about
 
 [00:58:45] Patrick Combs:  
 Success in your career and in your life.
@@ -786,16 +780,13 @@ It does.
 Yes. Here is a simple fact that a lot of Americans don't seem to understand: cashiers' checks can be voided by the issuer. And if he went to this bank and bought the cashier's check, and it's their cashier's check,They have a record of the number of the cashier's check, and they know what it is. They're trying to get a hold of the piece of paper that's in the safety deposit box. It's just a loose end.
 
 [01:13:41] Art Bell:  
-All right, that all right. That was
+All right, that all right. That was done.
 
-[01:13:42] Unknown Speaker 5:  
-The caller is the caller is incorrect. Yeah, that's what I
-
-[01:13:45] Unknown Speaker 6:  
-Thought
+[01:13:42] Patrick Combs:  
+The caller is the caller is incorrect.
 
 [01:13:45] Art Bell:  
-Too.
+Yeah, that's what I thought too.
 
 [01:13:46] Patrick Combs:  
 He's correct in the fact that the issuing bank can void a cashier's check. He's incorrect about what it takes for them to void a cashier's check. Let me put it two different ways to you. Number one, if the caller goes to Brady's on bank checks and looks up what it takes for a bank to cancel a cashier's check, he'll see that that the majority of courts rule that even if a bank has a good defense, it cannot cancel its own cashier's check unless the court tells it it can. Any cancellation before that results in my having the right for a civil suit. The second way I'll tell you that the caller is wrong is if he calls the author of Brady's on Bank Checks, the definitive book on banking law that that First Interstate Bank told me they use themselves. The author told me if they cancel your cashier's check, you get a lawyer because you have a civil suit.
@@ -1122,10 +1113,7 @@ And I think I like it. Oh
 Yeah.
 
 [01:28:17] Art Bell:  
-A
-
-[01:28:25] Art Bell:  
-Lot of new stations joining at this hour, so a brief recap. We all get junk mail. You've seen them. NBC covered this last night. You know, the envelope arrives and you look at it, and through the little window you can see what looks like a check made out to you, right? So you rip open the envelope, thinking it's a refund or something, and it's some incredible amount of money offered to you. This could be yours. It will say, " If only you are the grand prize winner." And the check, of course, always says non-negotiable on it. As did this check. The check in question. Patrick Combs of San Francisco got one of these in the amount of $95,093.35, according to NBC. We'll check that out with him in a moment. Because yes, he's our guest.
+A lot of new stations joining at this hour, so a brief recap. We all get junk mail. You've seen them. NBC covered this last night. You know, the envelope arrives and you look at it, and through the little window you can see what looks like a check made out to you, right? So you rip open the envelope, thinking it's a refund or something, and it's some incredible amount of money offered to you. This could be yours. It will say, " If only you are the grand prize winner." And the check, of course, always says non-negotiable on it. As did this check. The check in question. Patrick Combs of San Francisco got one of these in the amount of $95,093.35, according to NBC. We'll check that out with him in a moment. Because yes, he's our guest.
 
 And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the ninety-five thousand dollars in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, " Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
@@ -1225,10 +1213,7 @@ If I had that much in legal fees, I couldn't. I couldn't afford this. I couldn't
 You did say you're an author, though, right?
 
 [01:35:08] Patrick Combs:  
-I am. I
-
-[01:35:08] Patrick Combs:  
-Wrote a book called Major in Success.
+I am. I wrote a book called Major in Success.
 
 [01:35:10] Art Bell:  
 Might be. Might be the subject for a hell of a book.
@@ -1375,13 +1360,13 @@ And if the tide was turned, and it was, and it was off your back, and you were l
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
-I think that each of us have got a moral character. Exactly,
+I think that each of us have got a moral character.
 
-[01:45:35] Unknown Speaker 10:  
-But
+[01:45:34] Patrick Combs:  
+Exactly, but don't you want your country to have a moral character?
 
-[01:45:35] Caller 12 (Greg):  
-Don't you want the country law? No matter what the law states, I believe that your moral character is first and foremost. And for you to compromise your own moral character with some kind of appeasement and rationalization just diminishes your own character.
+[01:45:37] Caller 12 (Greg):  
+No matter what the law states, I believe that your moral character is first and foremost. And for you to compromise your own moral character with some kind of appeasement and rationalization just diminishes your own character.
 
 [01:45:52] Patrick Combs:  
 The first thing I'd like to say is that I agree with this man wholeheartedly, because what he's saying is I have no ethical or moral claim to that money whatsoever. And if I've been misheard on this radio to say that I believe I have an ethical moral claim or that I am trying to keep the money, I have I have been misheard because in every step through on every interview I've done, I have said I want to give the money back.
@@ -1517,13 +1502,10 @@ So that's not really doing them a lot of good.
 No, it was. It's really. It's a non-issue.
 
 [01:54:53] Art Bell:  
-So you you could tell them keep my account. Give me my check. Yeah, it
-
-[01:54:57] Unknown Speaker 11:  
-Would
+So you could tell them keep my account. Give me my check.
 
 [01:54:57] Patrick Combs:  
-Be a it would be a great trade.
+Yeah, it would be a great trade.
 
 [01:54:58] Art Bell:  
 Now, what would happen if you went into the bank and tried to get that check out? Would they have to let you get it, or could they seize it the moment you went in with your key and they put their key the way they do?
@@ -1673,18 +1655,9 @@ I want to talk to Patrick about a check is a check is a check, and he's entirely
 I guess the key is whether it's on a banana peel. I've heard them written on banana peels. If you write non-negotiable on it, that peel is still negotiable.
 
 [02:00:54] Caller 17 (Kirk):  
-Right. Yeah. Yeah. The caller. Everyone is just the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
+Right. Yeah. Yeah. The caller. Everyone has just missed the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
 
-[02:01:13] Unknown Speaker 13:  
-I
-
-[02:01:13] Caller 17 (Kirk):  
-Don't think
-
-[02:01:13] Unknown Speaker 14:  
-Entirely.
-
-[02:01:14] Patrick Combs:  
+[02:01:13] Patrick Combs:  
 I appreciate it. The you know the the labels of immoral don't bother me because the one thing that I've done throughout this whole thing is say I have got to retain my integrity through doing this, and you know if I know I've retained my integrity, it may not match other people's integrity.
 
 [02:01:33] Art Bell:  
@@ -1786,17 +1759,8 @@ I'd probably give it back because because my work is really important to me. I m
 [02:07:28] Art Bell:  
 If they push it that far. Then yeah,
 
-[02:07:30] Unknown Speaker 16:  
-If
-
 [02:07:30] Patrick Combs:  
-They push it that far, I
-
-[02:07:31] Art Bell:  
-Would
-
-[02:07:31] Patrick Combs:  
-Doubt. I believe the bank has a bigger legal staff than I do.
+If they push it that far, I would doubt. I believe the bank has a bigger legal staff than I do.
 
 [02:07:35] Art Bell:  
 By a lawyer or two. All very interesting. You're just one of those people who have done one of those things that it will be at least in your life a footnote. Look, I'm giving you a chance to plug your book. You've spent two hours with me, and that's above and beyond the call of duty out in your time zone. It was the NBC story that caught my attention last night, so I could not resist. So, plug your book.
@@ -1849,10 +1813,7 @@ I thought the Encounters show last night was fabulous. All about Noah's Ark. The
 
 An archaeologist, in fact, the very guy who the Indiana Jones movies were modeled after, is beginning a dig on Mount Ararat this summer. Now, this this thing that they think is Noah's Ark is larger than the Queen Mary. Try and imagine that, larger than the Queen Mary. What would it be doing up on Mount Ararat if it is not Noah's Ark? On the other hand, if it is Noah's Ark, oh my, that's going to change a lot of things, isn't it?
 
-There are a number of stories right now in the headlines, including the Roswell or wherever autopsy films, and we had real breaking news on that on Dreamland Sunday. To Noah's Ark. You know we are on the we're we're at a very interesting precipice right now, this human race of ours, and it's a very narrow little fence we're sitting on. And I really, frankly, wonder what would occur socially if they prove this is Noah's Ark on Mount Ararat. Try and imagine it. Try and think about it. Try and dream about it. What if this is it, and they think it is? What does that mean? Fair amount, actually, when you think about it, it happened once before. The Earth flooded so that mankind, basically, with the exception of those who were saved in Noah's Ark, perished. Everybody else gone. The animals two by two. Remember? Could this be it? If it is, what does it mean? Quite a bit. If these, if these, if these aliens that are depicted in this film are real, what does that mean? I should say quite a bit. Going to be broadcast on Fox August 28th worldwide. In fact, West of the Rockies, you're on the air.
-
-[02:16:29] Unknown Speaker 19:  
-Hi.
+There are a number of stories right now in the headlines, including the Roswell or wherever autopsy films, and we had real breaking news on that on Dreamland Sunday. To Noah's Ark. You know we are on the we're we're at a very interesting precipice right now, this human race of ours, and it's a very narrow little fence we're sitting on. And I really, frankly, wonder what would occur socially if they prove this is Noah's Ark on Mount Ararat. Try and imagine it. Try and think about it. Try and dream about it. What if this is it, and they think it is? What does that mean? Fair amount, actually, when you think about it, it happened once before. The Earth flooded so that mankind, basically, with the exception of those who were saved in Noah's Ark, perished. Everybody else gone. The animals two by two. Remember? Could this be it? If it is, what does it mean? Quite a bit. If these, if these, if these aliens that are depicted in this film are real, what does that mean? I should say quite a bit. Going to be broadcast on Fox August 28th worldwide. In fact, West of the Rockies, you're on the air. Hi.
 
 [02:16:29] Caller 21 (Arthur):  
 Hi. This is Arthur in Santa Clara.
@@ -1897,7 +1858,7 @@ Well, it proved that that part of the Bible is true.
 That's that you said it all, sir. You said it all. It proves that part of the Bible is true, and with real scientific proof, that a major portion, frankly, an unbelievable portion of the Bible, for a lot of people, is true. The whole Noah's Ark story. You think that'll have an impact? You bet it will. If we are on the at that magic moment when we're about to prove aliens are real, will that have an effect? Oh, you bet your bottom dollar it will. There are a number of stories right now that are really, really interesting. Wildcard line, you're on the air.
 
 [02:18:22] Caller 22 (Carl):  
-Hi, Art. I'm Carl Abish. First time caller.
+Hi, Art. I'm Carl. First time caller.
 
 [02:18:24] Art Bell:  
 Yes, sir.
@@ -1933,8 +1894,6 @@ Yeah, that's true. Another thing is that the federal government is going to be i
 Yes
 
 [02:19:19] Caller 22 (Carl):  
-Comes into federal jurisdiction.
-
 Comes into the federal jurisdiction.
 
 [02:19:21] Art Bell:  
@@ -2159,11 +2118,8 @@ But so he just went down in the first place and deposited to see if he could get
 [02:28:48] Art Bell:  
 All he did was take it and put it in a deposit envelope, throw it into the ATM, punch up the numbers, and waited a few days, and the money showed up in his account.
 
-[02:29:00] Unknown Speaker 20:  
-Well, well,
-
-[02:29:02] Caller 24:  
-I don't think he'll end up getting to keep it, but if he does, I guess.
+[02:29:00] Caller 24:  
+Well, I don't think he'll end up getting to keep it, but if he does, I guess.
 
 [02:29:07] Art Bell:  
 Would would you?
@@ -2383,19 +2339,10 @@ Right now, John, and this relates to something else going on in the news. As you
 John, put the cigarette in. I smoke them. It's real. I'm no Franklin Roosevelt. I didn't mean to compare myself, but in the sense that I'm not going to bow to the political correct crowd. They can go all go jump in the largest lake they can find, long walk off a short pier, all that kind of thing. No, put it in is the answer. Wildcard line, you're on the air. Hi. Hello.
 
 [02:36:28] Caller 26:  
-Hello. Hold on, just a second. There
+Hello. Hold on, just a second. There you go.
 
 [02:36:30] Art Bell:  
-You go. There
-
-[02:36:30] Unknown Speaker 22:  
-You
-
-[02:36:30] Caller 26:  
-Go.
-
-[02:36:30] Art Bell:  
-Where are you?
+There you go. Where are you?
 
 [02:36:31] Caller 26:  
 I am in Havre, Montana, on a cellular.
@@ -2455,10 +2402,7 @@ Hello.
 Sir, let
 
 [02:39:32] Caller 27:  
-Me ask. I'm not even sure I
-
-[02:39:33] Caller 27:  
-Have the right number.
+Me ask. I'm not even sure I have the right number.
 
 [02:39:34] Art Bell:  
 Wait, but you might not. Who are you trying to reach?
@@ -2515,16 +2459,7 @@ I am aware of the story. Yes. By the way, where are you calling from?
 From Louisiana.
 
 [02:40:19] Art Bell:  
-Louisiana. All right. So,
-
-[02:40:20] Unknown Speaker 23:  
-Yes. All
-
-[02:40:21] Caller 27:  
-Right. Let's
-
-[02:40:22] Unknown Speaker 24:  
-Bypass.
+Louisiana. All right. So, yeah, bypass.
 
 [02:40:23] Caller 27:  
 I think I heard the end of the story yesterday as I was coming in from bed. That I think that James lost his job. James Norman lost his job because of this.

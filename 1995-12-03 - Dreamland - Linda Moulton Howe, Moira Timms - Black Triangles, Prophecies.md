@@ -28,23 +28,17 @@ Life. That would be a good understatement. Dominate your professional life? Yes,
 [00:05:44] Linda Moulton Howe:  
 Well, thanks. I'm trying, and I really feel that Dreamland is an important connection to the world because hearing from people about their eyewitnesses' accounts, which we can report and then encourage other people to report back, I think are is forming a kind of strong network here, and I'm really grateful that I can make these reports each Sunday on Dreamland. And one of the updates that I wanted to bring to our listeners was that last Sunday I interviewed author Jim Mars about his latest investigations beyond the JFK assassination into remote viewing research by the United States government. Two days later,
 
-[00:06:28] Unknown Speaker 1:  
-Nightline.
+[00:06:28] Art Bell:  
+Nightline?
 
 [00:06:29] Linda Moulton Howe:  
-Yes, Nightline, Associated Press, all over the place. There were stories, and the Associated Press story I thought was especially apropos. It began: for 20 years, the United States has secretly used psychics in attempts to hunt down Libyan leader Muammar Gaddafi, to find plutonium in North Korea, and to help drug enforcement agencies. Unquote. This statement was confirmed by the Central Intelligence Agency, which said the remote viewing research was codenamed Stargate, which is an interesting code name to begin
-
-[00:07:07] Unknown Speaker 1:  
-With. That
+Yes, Nightline, Associated Press, all over the place. There were stories, and the Associated Press story I thought was especially apropos. It began: for 20 years, the United States has secretly used psychics in attempts to hunt down Libyan leader Muammar Gaddafi, to find plutonium in North Korea, and to help drug enforcement agencies. Unquote. This statement was confirmed by the Central Intelligence Agency, which said the remote viewing research was codenamed Stargate, which is an interesting code name to begin with.
 
 [00:07:07] Art Bell:  
 Sure is.
 
-[00:07:08] Unknown Speaker 2:  
-And
-
 [00:07:08] Linda Moulton Howe:  
-That, as recently as July 1995, this summer, at least three remote viewers continued to work out of Fort Meade, Maryland, which is usually associated with the location of the National Security Agency and the Defense Intelligence Agency, according to University professors Ray Hyman, a psychologist [unclear: Timms; a psychologist] at the University of Oregon, and Jessica Utts, a statistician at the University of California in Davis. The remote viewing study reported mixed success with an accuracy rate of about fifteen percent. Both researchers agreed that the remote viewers were not reliable enough to be used alone, but might be helpful in combination with other intelligence gathering operations. Professor Jessica Utts said the statistical results were promising enough that research should continue. She said, " Quote: I would like to see funding in the open science world. I think that we are at the point that something needs to be explained, and I think this is one of the things we've all been hoping is is that the broader general academic world would begin to focus attention on areas that some of us know have some kind of a reality here. But up until these recent times, the general university population has tended to ignore what we would call some of the more psychic or phenomena of the unseen.
+And that, as recently as July 1995, this summer, at least three remote viewers continued to work out of Fort Meade, Maryland, which is usually associated with the location of the National Security Agency and the Defense Intelligence Agency, according to University professors Ray Hyman, a psychologist [unclear: Timms; a psychologist] at the University of Oregon, and Jessica Utts, a statistician at the University of California in Davis. The remote viewing study reported mixed success with an accuracy rate of about fifteen percent. Both researchers agreed that the remote viewers were not reliable enough to be used alone, but might be helpful in combination with other intelligence gathering operations. Professor Jessica Utts said the statistical results were promising enough that research should continue. She said, " Quote: I would like to see funding in the open science world. I think that we are at the point that something needs to be explained, and I think this is one of the things we've all been hoping is is that the broader general academic world would begin to focus attention on areas that some of us know have some kind of a reality here. But up until these recent times, the general university population has tended to ignore what we would call some of the more psychic or phenomena of the unseen.
 
 [00:08:41] Art Bell:  
 I know Linda. Do you think it's getting any easier out there? I'll tell you this: as a talk show host, dealing with this kind of stuff all the time, and I do on this show and my regular show, I take a lot of hits. There are a lot of less than open-minded people out there who like to come after me because I investigate this sort of thing. Now, obviously, when it begins to break into the Nightline,
@@ -53,22 +47,16 @@ I know Linda. Do you think it's getting any easier out there? I'll tell you this
 Right?
 
 [00:09:06] Art Bell:  
-When we begin to get prophecy fulfillment, when we begin to get films like the one of the Sakura question mark dissection. No
+When we begin to get prophecy fulfillment, when we begin to get films like the one of the Socorro question mark dissection.
 
-[00:09:18] Unknown Speaker 3:  
-One
-
-[00:09:19] Linda Moulton Howe:  
-Has proved to be false yet, and even Time and Newsweek acknowledge that.
+[00:09:18] Linda Moulton Howe:  
+No one has proved to be false yet, and even Time and Newsweek acknowledge that.
 
 [00:09:23] Art Bell:  
 I heard a report from somebody who called up again, taking a shot at me the other night on some of their show, and he said, " Oh, you know that was a what's called a blood knife. That was a knife that produces blood." He said, and so Art Bell's full of baloney. Oh,
 
-[00:09:37] Unknown Speaker 4:  
-That's not
-
 [00:09:37] Linda Moulton Howe:  
-What medical people say. Walking
+That's not what medical people say. Walking
 
 [00:09:40] Art Bell:  
 Back, I know.
@@ -83,10 +71,10 @@ And the mayor called me. He says Eddie, I need to see you because they I have a 
 On the side of the cow's neck.
 
 [00:14:00] Unknown Speaker 5:  
-That is correct. Were
+That is correct.
 
 [00:14:00] Linda Moulton Howe:  
-Any other parts of the tissue, the ears, the eyes, jaw?
+Were there any other parts of the tissue, the ears, the eyes, jaw, tongue?
 
 [00:14:05] Unknown Speaker 5:  
 They were not attacked, no way. Nothing. There was no other way. The the only thing that we had on the cow that she was in pain. She was actually crying out that in pain, and we I looked, I opened up her eyes. Her eyes were completely, almost vanished. They were completely black.
@@ -149,7 +137,7 @@ Linda. I've got a scoot. Thanks a million.
 And thank you, I.
 
 [00:20:18] Art Bell:  
-Take care. That, of course, is Linda Moulton Howe, and in a moment, Moira Timms. Copies of Moira Timms' book. What does the future hold for us as we approach the new century? Are we on the brink of enlightenment or the eve of destruction? Prophets from Nostradamus to Edgar Casey have made dramatic predictions about the period leading up to the year 2012. Predictions ranging from a cataclysmic shifting of the Earth's poles to the dawning of a new order of the ages. Many have seen the current decade as a time for purification, a healing crisis that will either lead to an entirely new phase of evolution or our annihilation? The outcome uncertain. This timely and important book synthesizes the major world prophecies, including including those of the Hopi, the Mayans, Babylonians, the Bible, Nostradamus, Edgar Casey, and the Great Pyramid, into a compelling, unified theory with an inescapable message: the choices we collectively make today create our tomorrow. Positive changes in the mass consciousness and constructive actions can modify our planetary karma and avert catastrophe. Co-operated throughout, scientists, seismological, and environmental documentation beyond prophecies and predictions issues an urgent call to action that we cannot afford to ignore. So, a very important and timely interview coming up. Moira Timms, M.S., is the author of the best-selling " Beyond Prophecies and Predictions," Random House book, by the way. Prophecies and predictions, and the six o'clock bus. Find out about that. She is a researcher and an archaic futurist. That's interesting, specializing in the beginnings and endings of historical cycles. Her work blends Egyptian mysteries, prophecy, mythology, and science. As we approach the turn of the century. Moira's ability to synthesize diverse aspects into the big picture is a gift to empower your highest purpose. And here from Eugene, Oregon, she is. Hi, Moira.
+Take care. That, of course, is Linda Moulton Howe, and in a moment, Moira Timms. Copies of Moira Timms' book. What does the future hold for us as we approach the new century? Are we on the brink of enlightenment or the eve of destruction? Prophets from Nostradamus to Edgar Cayce have made dramatic predictions about the period leading up to the year 2012. Predictions ranging from a cataclysmic shifting of the Earth's poles to the dawning of a new order of the ages. Many have seen the current decade as a time for purification, a healing crisis that will either lead to an entirely new phase of evolution or our annihilation? The outcome uncertain. This timely and important book synthesizes the major world prophecies, including including those of the Hopi, the Mayans, Babylonians, the Bible, Nostradamus, Edgar Cayce, and the Great Pyramid, into a compelling, unified theory with an inescapable message: the choices we collectively make today create our tomorrow. Positive changes in the mass consciousness and constructive actions can modify our planetary karma and avert catastrophe. Co-operated throughout, scientists, seismological, and environmental documentation beyond prophecies and predictions issues an urgent call to action that we cannot afford to ignore. So, a very important and timely interview coming up. Moira Timms, M.S., is the author of the best-selling " Beyond Prophecies and Predictions," Random House book, by the way. Prophecies and predictions, and the six o'clock bus. Find out about that. She is a researcher and an archaic futurist. That's interesting, specializing in the beginnings and endings of historical cycles. Her work blends Egyptian mysteries, prophecy, mythology, and science. As we approach the turn of the century. Moira's ability to synthesize diverse aspects into the big picture is a gift to empower your highest purpose. And here from Eugene, Oregon, she is. Hi, Moira.
 
 [00:22:43] Moira Timms:  
 Hello, Bob.
@@ -251,10 +239,10 @@ That could be the atomic bomb, you know, an old prototype, you know, that kind o
 Little
 
 [00:30:23] Moira Timms:  
-Boy and Fat
+Boy and Fat Man.
 
 [00:30:23] Unknown Speaker 6:  
-Man. Mm-hmm.
+Mm-hmm.
 
 [00:30:25] Moira Timms:  
 And so anyway, the other thing that I'm thinking of that is similar is in the Great Pyramid. Now there's a little bit of misunderstanding about the Great Pyramid. You do not see prophecies inscribed in there, but there's a chronological timeline that's been gone over with a fine tooth comb by all kinds of researchers and people, so it's beyond a doubt. But there is this timeline, and so when you get up into the uppermost chamber, it's been progressing like a month, an inch for a month, and then it changes at a certain point. Anyway, the midpoint of the king's chamber translates out to the date of 1945, when the first atomic testing was done.
@@ -341,13 +329,10 @@ All right, Moira.
 So you feel helpless?
 
 [00:36:48] Art Bell:  
-You do, Moira. Moira, Moira, hold on a moment. We're at the top of the hour. Relax. We'll be back to you, all right? Moira Timms is my guest from an area near Dreamland. This
-
-[00:37:04] Unknown Speaker 7:  
-Is Dreamland. From the
+You do, Moira. Moira, Moira, hold on a moment. We're at the top of the hour. Relax. We'll be back to you, all right? Moira Timms is my guest from an area near Dreamland. This is Dreamland.
 
 [00:37:28] Ross Mitchell:  
-Kingdom of night, You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio
 
 [00:37:52] Art Bell:  
 Network. It is indeed. Good evening, everybody. I'm Art Bell. My guest is Moira Timms, and she has written a book called Beyond Prophecies and Predictions: Everyone's Guide to the Coming Changes. And we'll get back to her in just a moment. Just got off the phone with Golden, Colorado, and there is no confirmation of this second quake that was faxed to me. However, the first quake at 8.0 is confirmed by Golden, Colorado. So again, no confirmation of any other quake. However, I have a sheet here, looking back just over the last day or so, two days actually. I can probably read about 10 or 15 quakes. The largest of them being 8.0. Some of them in the six and five point range. Some that look as though they occurred just prior to the big one, and some of a similar magnitude after the big one. So the action there was prior to and continues following the big one. all know what information is all about. If you want to be plugged in to the latest on UFOs, all of the phenomena that surrounds them, encounters, sightings, abductions, government cover-up, the whole thing, there is a new publication for you called UFO News World Report. It is a very concisely written newsletter, and as a special holiday offer, you can get it for nineteen dollars and ninety-five cents a year. It covers the world for you, formatted and written by seasoned journalists. Find out what's happening. Call one eight hundred eight thirty ninety eight thirty. That's one eight hundred eight thirty ninety eight thirty twenty four hours a day or send a check for nineteen dollars and ninety five cents to box twenty seven fifty seven Anaheim California zip code nine two eight one four. Guaranteed you're going to love this or your money back. Call one eight hundred eight thirty ninety eight thirty. Back now to Moira Timms. Moira,
@@ -374,16 +359,7 @@ That's right.
 Just to kind of, and it's not for any one person to say what, because this is a great mystery, you see. But what I think it has to do with is it's an evolutionary change that we're coming to very rapidly. It's in the natural scheme of things, whether it's totally negative or just like scary positive. It you know we don't know how that's going to turn out at this point, but it's the way I kind of hold it in my mind. Art. It's like you know you're up above the snow line, for instance, and you're coming down with the ice floes at spring thaw, and you've got your little canoe, and the water is moving very fast. And if you are not intirecable, if you don't just do it just right, you will be capsized. You will be crushed by the big ice floes. So you navigate your way down there as fast as you can, but you just keep your mind on it and you just do it because there is no choice. You know what I mean? And it's that kind of a challenge that we're facing. So it requires a lot of courage. It requires commitment to the growing sense of what is positive. And I don't think there's a blueprint out there. I don't think there's any manual on this stuff. But I think there's a deep part of us, you know, as individuals and collectively, that we go by the feeling of what it is.
 
 [00:44:05] Art Bell:  
-Yeah,
-
-[00:44:06] Moira Timms:  
-Look, I
-
-[00:44:06] Unknown Speaker 8:  
-Just
-
-[00:44:06] Art Bell:  
-Put it more. I put it a simpler way. I put it this way: animals have instincts. We're animals. I think we have instincts. I can feel it. I can feel something like the other shoe is about to drop, and I've been feeling it for some time now. So have a lot of other people. It's just a simple, I believe, instinctual feeling. That's what you're describing.
+Yeah, I just put it, Moira, I put it a simpler way. I put it this way: animals have instincts. We're animals. I think we have instincts. I can feel it. I can feel something like the other shoe is about to drop, and I've been feeling it for some time now. So have a lot of other people. It's just a simple, I believe, instinctual feeling. That's what you're describing.
 
 [00:44:28] Moira Timms:  
 Yes, and that is that is the guidance that really is. And so, one way to kind of make that more coherent, I think, is to look at myth. We're just getting now that myth is not fable and story and fantasy the way we thought of it, but it's kind of like metaphor. It's an encoding of ancient wisdom that has come down in story form, but it's true for all people in every culture throughout every age. And when you strip away all the fancy parts of all of the world and global myths, it gets to be very, very simple. It really boils down to the fact that there's a beginning of things and an end of things. It's not a linear movement through time. It's cyclical. Patterns of meaning tend to repeat themselves over time. And so, when we look at that, we can see from the myths that have been left us clues that could form a blueprint so that we can navigate the future. Because myth is predicated on the fact that what has happened in the past, in a slightly different way, will happen again.
@@ -532,11 +508,8 @@ However, that is true. But we have the force of history behind us in the sense t
 [00:55:36] Art Bell:  
 The golden age. Hold it right there, Moira. We're at the bottom of the hour. Rest for about four minutes. We'll come back and get to some phone calls shortly. You have a question for Moira Timms? Get your phone warmed up. We're going to the phones here in just a moment. This is Dreamland.
 
-[00:55:57] Unknown Speaker 10:  
-From the
-
 [00:56:08] Ross Mitchell:  
-Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:56:39] Art Bell:  
 Once again, here I am. My guest is Moira Timms. She has written a book called Beyond Prophecies and Predictions, Everyone's Guide to the Coming Changes, indicating there will be changes. And I've got some updates for you, Art. This is from Rick in Reno. And by the way, everybody, you can stop sending me USGS reports. I've got about a million of them, confirming there have been in the last two days a total of fifteen quakes in the Kuril Islands, and that's I said fifteen, culminating in an 8.0 earthquake, but with earthquakes, earthquake in the chain, but it is a 7.2, not 8.2. So there you have it, a total of sixteen earthquakes. 7.2 would be the largest quake since the 8.0 quake. Also, I would like to read to you a fax that I got from Stan Dale, and I know a lot of you follow Stan very closely. Artichoke, his little pet name for me. I am hesitant to announce the following. I feel I must, though, in the light of the unofficial reports of magnetic field anomalies in California two days ago. The official report which I sent you says no no anomalies occurred yet. I continue to get pilots' reports, etc., saying it did occur. For four days, I've been watching three tremendous thermal changes grow in size, off the coasts of Nicaragua, the Guatemala-Mexican border, and Baja California, up to San Francisco. I have not posted these on my webpage, as I'm not sure yet what to say. Florida, the Bahamas, Chile, Argentina, North Australia, Southern Coast Australia, Adelaide, North Island New Zealand, Romania, Bulgaria, Turkey, Japan, and Kamchatka Peninsula should all be on alert for action as well. Still trying to assess the changes here. Storms may be confusing the mantle's thermal effects along the east coast of the U.S. So there you are. He said, " I'm not sure of this call, but I think we've got a problem brewing." Regards, Stan Dale. In a moment, back to Moira Timms. Be back now to Moira Timms. Are you there?
@@ -590,19 +563,7 @@ Proposed.
 In fact, if California, Moira, if California falls in the ocean, there's nothing people can do about it.
 
 [01:00:22] Moira Timms:  
-Well, you see, the big picture is that that is part of the overall scenario because what we're coming into with the end of the prophecy cycle is like big time earth changes all over the place. You see, so
-
-[01:00:35] Art Bell:  
-I
-
-[01:00:35] Unknown Speaker 6:  
-Do.
-
-[01:00:36] Unknown Speaker 11:  
-I
-
-[01:00:36] Moira Timms:  
-Just feel that by focusing unduly on every single anomalous thing, it just puts people deep into despair. You know, So it's not that they wouldn't want to know about it, but that is the hard news. It gets in your face and it gets your your attention. So I'm presenting soft news here, which is to say, chaos will increase, disorder and crime in the streets will increase. It's the nature of the times, and this is the nature of the challenge. We're coming down the birth canal, as it were. Yes. At the end of this cycle, at the end of the cycle is always the beginning of another one. So it never was comfortable coming down the birth canal. It it was just like total chaos, total fright. But it was the beginning of something wonderful and new, and so this is sort of what's going on right now. So the point I want to make before you open it to callers is that at such a time when Intellectual considerations and technology is not going to help us out of these situations. What occurs, according to people like Carl Jung, the psychologist, or Teilhard de Chardin, the Christian philosopher, something happens to the group mind. Archetypes of wholeness emerge from the collective unconsciousness, and you don't have to understand what they mean or even know one when you see one for it to affect the way you think and feel. But there, but what these images are that come out of the mind are sort of unconscious. And primarily, I would just point to what happened when we got into space in 1969. There we were out there. We were looking back at Mother, the planet Earth, our home in the middle of space, and suddenly, you know, you've heard this said before. There were no boundaries, there was no latitude and longitude and geographic boundaries. It was just our planet where we all live, and so that a sphere is the archetypal symbol of the complete whole self. You know, that is a symbol of the center, and the center is the organizing principle, the creative generator of everything that to do with life and happiness and perfection. So when we have such images, and the world tree is another one. You know, the world tree has its roots in the ground and the branches in the heavens. It links heaven and earth, and what you see with what you don't see. That kind of thing. These affect the way we think and are creeping into people's dreams right now. They're showing up in art. There are people all over the planet that are not reported in news, doing ceremony to bring these symbols forth and and just, ex them into the collective consciousness so they can act as mobilizing forces for the way we think and the way we do things. So I just wanted to say, this is what's happening right now as things get more and more intense and as the quickening gets quicker. So there's no place to stand, and that's the nature of chaos. And people really don't have a sense of where they're going. You know, you look at all the urban sprawl. You look at the cancer center cellar, the cancer cell. It's all the same thing. You see, it's growth without restriction. There's no pattern of meaning, and so
+Well, you see, the big picture is that that is part of the overall scenario because what we're coming into with the end of the prophecy cycle is like big time earth changes all over the place. You see, so I do. I just feel that by focusing unduly on every single anomalous thing, it just puts people deep into despair. You know, So it's not that they wouldn't want to know about it, but that is the hard news. It gets in your face and it gets your your attention. So I'm presenting soft news here, which is to say, chaos will increase, disorder and crime in the streets will increase. It's the nature of the times, and this is the nature of the challenge. We're coming down the birth canal, as it were. Yes. At the end of this cycle, at the end of the cycle is always the beginning of another one. So it never was comfortable coming down the birth canal. It it was just like total chaos, total fright. But it was the beginning of something wonderful and new, and so this is sort of what's going on right now. So the point I want to make before you open it to callers is that at such a time when Intellectual considerations and technology is not going to help us out of these situations. What occurs, according to people like Carl Jung, the psychologist, or Teilhard de Chardin, the Christian philosopher, something happens to the group mind. Archetypes of wholeness emerge from the collective unconsciousness, and you don't have to understand what they mean or even know one when you see one for it to affect the way you think and feel. But there, but what these images are that come out of the mind are sort of unconscious. And primarily, I would just point to what happened when we got into space in 1969. There we were out there. We were looking back at Mother, the planet Earth, our home in the middle of space, and suddenly, you know, you've heard this said before. There were no boundaries, there was no latitude and longitude and geographic boundaries. It was just our planet where we all live, and so that a sphere is the archetypal symbol of the complete whole self. You know, that is a symbol of the center, and the center is the organizing principle, the creative generator of everything that to do with life and happiness and perfection. So when we have such images, and the world tree is another one. You know, the world tree has its roots in the ground and the branches in the heavens. It links heaven and earth, and what you see with what you don't see. That kind of thing. These affect the way we think and are creeping into people's dreams right now. They're showing up in art. There are people all over the planet that are not reported in news, doing ceremony to bring these symbols forth and and just, ex them into the collective consciousness so they can act as mobilizing forces for the way we think and the way we do things. So I just wanted to say, this is what's happening right now as things get more and more intense and as the quickening gets quicker. So there's no place to stand, and that's the nature of chaos. And people really don't have a sense of where they're going. You know, you look at all the urban sprawl. You look at the cancer center cellar, the cancer cell. It's all the same thing. You see, it's growth without restriction. There's no pattern of meaning, and so
 
 [01:03:46] Art Bell:  
 Moira,
@@ -644,10 +605,7 @@ Art.
 Oh, good. I've got it. Yes, sir.
 
 [01:05:40] Caller 1:  
-Greetings from
-
-[01:05:41] Caller 1:  
-A fellow ham radio operator.
+Greetings from a fellow ham radio operator.
 
 [01:05:42] Art Bell:  
 Ah, indeed. Yes.
@@ -695,13 +653,10 @@ Then, if he was the Son of God, God is perfect, and God cannot be an error. So t
 What did I say it wasn't?
 
 [01:08:13] Caller 1:  
-No, but I'm wondering why you're trying to maybe mix it up. You know, it's like a little bit of this and a little
-
-[01:08:20] Unknown Speaker 12:  
-Bit
+No, but I'm wondering why you're trying to maybe mix it up. You know, it's like a little bit of this and a little bit of that.
 
 [01:08:21] Moira Timms:  
-Of that. Oh, you compare it. Well, just because some people want to hear all science, that's what's real to them. Some people are only Christian and they only want to hear Christian information. So what I've done is put the whole enchilada together so that we can emphasize our similarities. Because what is said in the Bible is said by other world traditions, and I think Christians would benefit to know that although it isn't, that there's no difference, there's no separation. It's only in the perception.
+Well, just because some people want to hear all science, that's what's real to them. Some people are only Christian and they only want to hear Christian information. So what I've done is put the whole enchilada together so that we can emphasize our similarities. Because what is said in the Bible is said by other world traditions, and I think Christians would benefit to know that although it isn't, that there's no difference, there's no separation. It's only in the perception.
 
 [01:08:49] Caller 1:  
 Now that that comment, I don't understand. One first, see, I may ask a question. I do not understand what you just said.
@@ -784,11 +739,8 @@ And I'm comfortable with that, centered with that, as you would say. I've got a 
 [01:16:39] Moira Timms:  
 Yes, we had a thing called the Fall, and that was where we ate of the tree of knowledge, and we disqualified ourselves from paradise.
 
-[01:16:49] Unknown Speaker 15:  
-Now we
-
 [01:16:49] Art Bell:  
-Got thrown out. Actually,
+We got thrown out, actually.
 
 [01:16:51] Moira Timms:  
 We fell out of the tree.
@@ -863,10 +815,19 @@ Yes, I have a comment to make to the gentleman who called in, trying to say that
 Well, he was taking the typical Christian view, sir, there is no prophet walking the earth unless there is a 100% correct prophet, which of course would have been Jesus, and therefore there can be no prophets on earth now other than false prophets.
 
 [01:22:42] Caller 3:  
-Yeah, well I have to differ with him because first of all, all the prophecies concerning the end of the world they pertain to the destruction of Jerusalem in 70 A.D., thus being fulfilled almost you know 2,000 years ago. I'd have to agree more with your host that we're going into a new time period, or as you would say yourself, into this quickening where we're evolving into a higher being. But not to insult that man, but I just think it'd probably be a little bit better if most fundamental Christians would just do a little more research and studying, and they'd probably find find some of this stuff to be true. Okay, thank
+Yeah, well I have to differ with him because first of all, all the prophecies concerning the end of the world they pertain to the destruction of Jerusalem in 70 A.D., thus being fulfilled almost you know 2,000 years ago. I'd have to agree more with your host that we're going into a new time period, or as you would say yourself, into this quickening where we're evolving into a higher being. But not to insult that man, but I just think it'd probably be a little bit better if most fundamental Christians would just do a little more research and studying, and they'd probably find some of this stuff to be true.
+
+[01:23:16] Art Bell:  
+Okay, thank you very much.
 
 [01:23:17] Moira Timms:  
-You very much. I'd like to add a little something to that. Thank you, caller. Sure. I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all times, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale. You
+I'd like to add a little something to that. Thank you, caller.
+
+[01:23:19] Art Bell:  
+Sure.
+
+[01:23:20] Moira Timms:  
+I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all times, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale. You
 
 [01:23:51] Art Bell:  
 See. Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?
@@ -938,31 +899,22 @@ I do, yes. I think it's extremely interesting that it's showing up right now, an
 One point five AU, according to the astronomers. Of course, that's all we know right now. Wildcard line, you're on the air with Moira Timms.
 
 [01:29:43] Caller 4:  
-Hi. Hi. I'm really pleased to get through, and. Where are you? I'm in Columbia, Missouri. My name's Julia.
+Hi. Hi. I'm really pleased to get through, and
 
-[01:29:51] Unknown Speaker 17:  
-Hi,
+[01:29:47] Art Bell:  
+Where are you?
+
+[01:29:48] Caller 4:  
+I'm in Columbia, Missouri. My name's Julia.
 
 [01:29:51] Art Bell:  
-Julia. To
+Hi, Julia.
 
-[01:29:52] Caller 4:  
-Speak to my host of my favorite radio show and the author of my favorite prophecy book,
-
-[01:29:57] Caller 4:  
-And
-
-[01:29:59] Caller 4:  
-I really enjoyed this book because it's so coherent. When I read your book, you really you put things in a really good framework. And I even have like some notes from your book here, a timeline that I made because I've read many prophecy books in the last few years. And you really do go beyond just the the sort of hittiness approach many of them have. And it is you did make things very coherent, and I
+[01:29:51] Caller 4:  
+To speak to the host of my favorite radio show and the author of my favorite prophecy book, and I really enjoyed this book because it's so coherent. When I read your book, you really you put things in a really good framework. And I even have like some notes from your book here, a timeline that I made because I've read many prophecy books in the last few years. And you really do go beyond just the sort of hit-and-miss approach many of them have. And it is you did make things very coherent, and I appreciate that.
 
 [01:30:27] Moira Timms:  
-Appreciate that.
-
-[01:30:28] Caller 4:  
-Thank you, Julia. I appreciate
-
-[01:30:28] Moira Timms:  
-You letting me know.
+Thank you, Julia. I appreciate you letting me know.
 
 [01:30:29] Caller 4:  
 Oh, good. And I was wondering, I had written down for the year 1995. You had written that we're in the beginning of a six-year process transforming our relationship to the sun and magnetism. And I was just curious, you know, Art's gotten a lot of calls lately from people about changes in the magnetic field-the the feeling that it has changed-and I know that in Columbia, Missouri, as silly as it sounds, several people have noticed lately that we're at a different place on the compass than than we used to be. And I was just wondering if you could talk a little bit about that. What what you meant about transforming our relationship to the sun and and the relationship to magnetism? If you could elaborate. All
@@ -971,13 +923,10 @@ Oh, good. And I was wondering, I had written down for the year 1995. You had wri
 Right, Julia. Thank you, Moira.
 
 [01:31:17] Moira Timms:  
-I'll try and be distinct, Julia. It is a fact that the magnetic field of the of the magnetic poles of the Earth have been shifting incredibly fast the mid 50s, they've been updating the navy maps, isogonic maps, every five years. Magnetic poles used to shift about two percent a year, and since 55, it's been 400 percent a year. So they've had a satellite up to look at this to understand the mechanism at work. But the magnetic field of the planet is generated by the spin, and so as the planet slows down, the gravitation seems to weaken also, and that diminishes the shielding around the planet, so that cosmic cosmic energies like the ultraviolets and the holes in the ozone layer are more likely to penetrate the Earth. It's an interesting phenomena. It's part of the pole shift cycle, I believe, scientists are not clear whether the magnetic poles shift at the same time as the geographic poles. I think periodically it could be both together. But the last time, is interestingly enough, the last time the magnetic poles shifted was at the time of the flood. That would have been about 10,400 BC. And so the magnetism controls the planetary grid. I could say something a little bit more about planetary grid. Let
+I'll try and be distinct, Julia. It is a fact that the magnetic field of the of the magnetic poles of the Earth have been shifting incredibly fast the mid 50s, they've been updating the navy maps, isogonic maps, every five years. Magnetic poles used to shift about two percent a year, and since 55, it's been 400 percent a year. So they've had a satellite up to look at this to understand the mechanism at work. But the magnetic field of the planet is generated by the spin, and so as the planet slows down, the gravitation seems to weaken also, and that diminishes the shielding around the planet, so that cosmic cosmic energies like the ultraviolets and the holes in the ozone layer are more likely to penetrate the Earth. It's an interesting phenomena. It's part of the pole shift cycle, I believe, scientists are not clear whether the magnetic poles shift at the same time as the geographic poles. I think periodically it could be both together. But the last time, is interestingly enough, the last time the magnetic poles shifted was at the time of the flood. That would have been about 10,400 BC. And so the magnetism controls the planetary grid. I could say something a little bit more about planetary grid.
 
-[01:32:47] Unknown Speaker 18:  
-Me
-
-[01:32:48] Art Bell:  
-Ask this, Moira. Do you believe that the pole change, when it occurs, is a slow, gradual process from a mortal point of view, or is it an instantaneous process?
+[01:32:47] Art Bell:  
+Let me ask this, Moira. Do you believe that the pole change, when it occurs, is a slow, gradual process from a mortal point of view, or is it an instantaneous process?
 
 [01:33:00] Moira Timms:  
 Historically, it's been an instantaneous process, and so what I'm thinking, and this is pure speculation, of course, if everybody acted appropriately for one day, you know, whatever that means, that would create incredible change on the planet, right? I believe what we do collectively influences this kind of thing. I think there's a misunderstood connection between, you know, human consciousness and geophysical realities. So I would suggest that if we could all do it right or improve the way we do things, then it could be a gradual process, because it is a process that needs to occur to recur periodically. On the other hand, if we continue to screw up the way we have, it could be entirely catastrophic, and so we don't really know. But anyway, when I was talking about a change in our relationship to the sun, this was related to the fact that the sunspotting cycle has also been irregular, and since I think 75, there have been more sunspots than usual. So these solar storms that periodically recur have been out of phase and more intense. And it's a scientific fact that sunspotting does affect human consciousness in various measurable ways. So this all has to do with this evolutionary shift that we're we're embarked upon.
@@ -1052,13 +1001,13 @@ Yes, this is possible. I think I think it's still the outcome is still uncertain
 All right. East of the Rockies, you're on the air with Moira Timms. Hi.
 
 [01:38:41] Caller 7:  
-Yes, this is Mark from
+Yes, this is Mark from Collinsville, Illinois.
 
 [01:38:43] Art Bell:  
-Collinsville, Illinois. All
+All right.
 
 [01:38:44] Caller 7:  
-Right. Hello, Art. Hi, Moira. Earlier, earlier, you mentioned the shaking of the heavens, and I believe you said that the Greek translation of heaven was the planet Uranus.
+Hello, Art. Hi, Moira. Earlier, earlier, you mentioned the shaking of the heavens, and I believe you said that the Greek translation of heaven was the planet Uranus.
 
 [01:38:56] Moira Timms:  
 No, I said the word is Uranus.
@@ -1169,10 +1118,34 @@ Yes.
 So that would mean there would be many paths. One more quick question, wildcard line. You're on the air with Moira Timms. Hello.
 
 [01:47:16] Caller 10:  
-Hello. This is Switzon Phoenix. Hi, Fritz. Just a quick comment. Yes. Art, as a student of life, and you know, I've been calling and listening to this show for years. Oh, yeah. In my opinion, that mankind, as we know it, has reached the point of no return in the early seventies. All right. Now, if only 50 percent of all the prediction come true that were given to us by all the prophets the last 500 years, the human animal, that what we are, will in the end learn to live together and respect creation and
+Hello. This is Fritz from Phoenix.
+
+[01:47:17] Art Bell:  
+Hi, Fritz.
+
+[01:47:18] Caller 10:  
+Just a quick comment.
+
+[01:47:19] Art Bell:  
+Yes.
+
+[01:47:19] Caller 10:  
+Art, as a student of life, and you know, I've been calling and listening to this show for years.
+
+[01:47:24] Art Bell:  
+Oh, yeah.
+
+[01:47:24] Caller 10:  
+In my opinion, that mankind, as we know it, has reached the point of no return in the early seventies.
+
+[01:47:30] Art Bell:  
+All right.
+
+[01:47:31] Caller 10:  
+Now, if only 50 percent of all the prediction come true that were given to us by all the prophets the last 500 years, the human animal, that what we are, will in the end learn to live together and respect creation and nature.
 
 [01:47:47] Art Bell:  
-Nature. All right. Thank you. That's going to have to do it, Moira. Where can people get your book?
+All right. Thank you. That's going to have to do it, Moira. Where can people get your book?
 
 [01:47:52] Moira Timms:  
 Well, they can get it nationwide in all bookstores. If they're out of it, it can be special ordered, or they can call me on my voicemail, and I'll be happy to take their name and address.

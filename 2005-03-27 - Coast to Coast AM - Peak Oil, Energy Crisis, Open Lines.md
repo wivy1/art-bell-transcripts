@@ -49,10 +49,7 @@ Yes. I'd say at that time I would be working with my family, and we'd try to poo
 Right, let's go backwards a little bit because the first question, I guess, is the most relevant. Do you think the crisis, as I outlined it through that article, is real? Is it real?
 
 [00:26:14] Caller 1 (James):  
-I don't, I don't really think so. But I don't, I don't have enough information to really determine. But it, I don't think there
-
-[00:26:26] Unknown Speaker 1:  
-Is. But
+I don't, I don't really think so. But I don't, I don't have enough information to really determine. But it, I don't think there is.
 
 [00:26:26] Art Bell:  
 Meaning, you think that there's enough oil in the ground to go round?
@@ -112,10 +109,7 @@ Yeah, I mean this is this is sort of a no brainer. Our government's being run by
 Of us. Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.
 
 [00:28:53] Caller 2 (Robert):  
-You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only twenty one dollars a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, " Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions
-
-[00:29:20] Unknown Speaker 2:  
-Of dollars.
+You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only twenty one dollars a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, " Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
 
 [00:29:21] Art Bell:  
 Well, with China and India now, it's up to fifty-five dollars a barrel. There's no such thing as local oil really anymore. I mean, it's all world spot oil, so it's the world price. You know, whatever. It's a demand market. We want the oil. We'll pay X number of dollars. We'll get it for now. But at some point, there won't be any sell at any price, almost or at least at least before we ever get to that conundrum, we get to the we can't afford it anyway price.
@@ -340,13 +334,10 @@ Maybe maybe because they don't know the solution themselves and what's the point
 You know what? And I agree with that statement a hundred percent. But I think they need to say, you know what? Maybe not in our lifetime, Mister Bell, but in the in the next lifetime, I think we really need to make our governments know that we all have the right to know exactly what's going on, whether it's going to hurt us.
 
 [00:40:52] Art Bell:  
-Maybe in the next lifetime, like that guy was talking about, gas will be fifty-nine cents. But we're not going to get to it in this lifetime,
+Maybe in the next lifetime, like that guy was talking about, gas will be fifty-nine cents. But we're not going to get to it in this lifetime.
 
-[00:40:59] Unknown Speaker 4:  
-Unless
-
-[00:41:00] Caller 5:  
-We, you know, go back to Star Star Trek ways.
+[00:40:59] Caller 5:  
+Unless we, you know, go back to Star Trek ways.
 
 [00:41:02] Art Bell:  
 Right. That's right. Now, if it came down to it,
@@ -544,11 +535,8 @@ Well, two quick comments. You know, one, I think the crisis is real. I think wha
 [00:51:12] Art Bell:  
 Seriously.
 
-[00:51:13] Unknown Speaker 7:  
-You
-
 [00:51:13] Caller 7 (Jim):  
-Know, I mean, the cost of having a hotel in Paris right now is fifty percent higher than it was, you know, two years ago.
+You know, I mean, the cost of having a hotel in Paris right now is fifty percent higher than it was, you know, two years ago.
 
 [00:51:18] Art Bell:  
 Oh, that that gets me. I stayed there. I love Paris. Oh man.
@@ -578,55 +566,25 @@ Well, you you bought gas in Europe. I mean, we we were happy to cruise around at
 But at five dollars a gallon, your lifestyle would radically begin to change.
 
 [00:52:26] Caller 7 (Jim):  
-Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I have a bad back, so I've you know, I've. But I will say it'll make everybody happy to hear that my Chevy Suburban is parked right now.
-
-[00:52:35] Unknown Speaker 8:  
-You
-
-[00:52:36] Caller 7 (Jim):  
-Know, partially because you know, it's I have another car to use that's cheaper when I need it.
-
-[00:52:39] Unknown Speaker 8:  
-So
-
-[00:52:39] Caller 7 (Jim):  
-It has effects, but no. But that my lifestyle is not everybody's lifestyle. People really are pinched on this. You're right. You know, especially you know people that are on on you know assistance or something. Well,
+Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I have a bad back, so I've you know, I've. But I will say it'll make everybody happy to hear that my Chevy Suburban is parked right now. You know, partially because you know, it's I have another car to use that's cheaper when I need it. So it has effects, but no. But that my lifestyle is not everybody's lifestyle. People really are pinched on this. You're right. You know, especially you know people that are on on you know assistance or something.
 
 [00:52:49] Art Bell:  
-How do you think your brothers and sisters will behave when? You let me take you back. I you're you're old enough, right? You remember. Thirty-seven. I
+Well, how do you think your brothers and sisters will behave when? You let me take you back. I you're you're old enough, right? You remember.
 
-[00:52:57] Caller 7 (Jim):  
-Remember. I was a kid. I remember the gas lines.
+[00:52:56] Caller 7 (Jim):  
+Thirty-seven. I remember. I was a kid. I remember the gas lines.
 
 [00:52:59] Art Bell:  
 Do you and the fights and all that stuff?
 
 [00:53:01] Caller 7 (Jim):  
-Oh yeah, it was seventy seventy something, and I was a little kid, and I remember sitting in the car going, " Wow, why are we waiting so long
-
-[00:53:06] Unknown Speaker 9:  
-To
+Oh yeah, it was seventy seventy something, and I was a little kid, and I remember sitting in the car going, " Wow, why are we waiting so long to get gas?"
 
 [00:53:06] Art Bell:  
-Get gas?" People were punching each other in
-
-[00:53:08] Unknown Speaker 10:  
-The
-
-[00:53:08] Caller 7 (Jim):  
-Face. We had it
-
-[00:53:08] Unknown Speaker 11:  
-Was
+People were punching each other in the face. It was awful.
 
 [00:53:09] Caller 7 (Jim):  
-We
-
-[00:53:09] Unknown Speaker 12:  
-Had
-
-[00:53:09] Caller 7 (Jim):  
-Odd days. We had odd days and even days in California.
+We had odd days and even days in California.
 
 [00:53:11] Art Bell:  
 Yep,
@@ -644,19 +602,10 @@ Well, let me be comparative again. I mean, the latest hot sale at Macy's wasn't 
 Would you steal or kill to feed yourself or your family?
 
 [00:53:41] Caller 7 (Jim):  
-Well, I mean, yeah. I mean, yeah,
-
-[00:53:42] Art Bell:  
-Absolutely. I mean,
-
-[00:53:43] Unknown Speaker 13:  
-I mean,
-
-[00:53:43] Caller 7 (Jim):  
-To say it realistically in that
+Well, I mean, yeah. I mean, yeah, absolutely. I mean, to say it realistically in that situation.
 
 [00:53:44] Art Bell:  
-Situation. No, that's all I want. And and and then to extend that to the entire nation, if America was on its knees and someone somewhere had oil, which they probably will, the Saudis, whoever, would would you support the U.S. going to war?
+No, that's all I want. And and and then to extend that to the entire nation, if America was on its knees and someone somewhere had oil, which they probably will, the Saudis, whoever, would would you support the U.S. going to war?
 
 [00:53:57] Caller 7 (Jim):  
 Well, I promise I'll make this concise, but it is-it's a bit of an answer because it's a comparative economic point again. If the U.S. is at its knees, then in the global economy, the world is at its knees. So if we continue our existing policy of working in concert with other nations to have military conquest to secure safe oil for everybody, then yeah, I support it. You know, our Alaskan oil goes to Japan. A lot of the Iraqi oil also goes to other places than us. And true, you know, so so we are actually right now fighting for the rest of the world to keep oil.
@@ -667,32 +616,26 @@ That's right.
 [00:54:24] Caller 7 (Jim):  
 And so a final quick point: a two percent reduction in oil supply would cause the economic chaos that everybody is fearing. So I mean, it's people don't understand how critical it is to the world's functioning. Now, can we change our consumer habits? That's the answer.
 
-[00:54:35] Unknown Speaker 14:  
-That's
+[00:54:35] Art Bell:  
+That's a good question.
 
-[00:54:36] Art Bell:  
-A good question. I
-
-[00:54:38] Caller 7 (Jim):  
-Mean, look at we have thirty billion or thirty trillion in private debt. Everybody's worried about a government debt.
+[00:54:36] Caller 7 (Jim):  
+I mean, look at we have thirty billion or thirty trillion in private debt. Everybody's worried about a government debt.
 
 [00:54:43] Art Bell:  
 I know.
 
 [00:54:43] Caller 7 (Jim):  
-Yeah. So you know, we could go on and on about this, but I hope I've been able to be a good guest and answer some of the questions and answer that final one honestly. Yeah, we would we would kill each other if it came down to
-
-[00:54:53] Unknown Speaker 15:  
-It.
+Yeah. So you know, we could go on and on about this, but I hope I've been able to be a good guest and answer some of the questions and answer that final one honestly. Yeah, we would we would kill each other if it came down to it.
 
 [00:54:53] Art Bell:  
 Thanks for the call, sir.
 
 [00:54:54] Caller 7 (Jim):  
-You're
+You're welcome.
 
 [00:54:54] Art Bell:  
-Welcome. And take care. This is a pretty interesting study, isn't it? And people are obviously being very honest, which I very much appreciate. I really do. This is some crisis we face, and it's coming real quick. Not the part where we actually run out of oil. The point that Kunstler was trying to make with the whole article was that you know all of these things that are going to start happening that are not so pretty are going to start happening soon, much before we run out of oil. It's when it gets to an unsustainable point for for y'all. That's when we're going to run into real trouble. East of the Rockies, you're on the air. Hello.
+And take care. This is a pretty interesting study, isn't it? And people are obviously being very honest, which I very much appreciate. I really do. This is some crisis we face, and it's coming real quick. Not the part where we actually run out of oil. The point that Kunstler was trying to make with the whole article was that you know all of these things that are going to start happening that are not so pretty are going to start happening soon, much before we run out of oil. It's when it gets to an unsustainable point for for y'all. That's when we're going to run into real trouble. East of the Rockies, you're on the air. Hello.
 
 [00:55:34] Caller 8 (Kevin):  
 Hi. Is this you talking to me?
@@ -745,16 +688,7 @@ Where's Congress? Where's Congress on these issues?
 They're greedy too. They're greedy too.
 
 [00:58:11] Caller 8 (Kevin):  
-Well, maybe they shouldn't be there. Maybe the people need to start voting for other people and getting these people out of office.
-
-[00:58:19] Unknown Speaker 16:  
-Because
-
-[00:58:20] Art Bell:  
-I
-
-[00:58:20] Caller 8 (Kevin):  
-Mean, they have no vision. They're just going to
+Well, maybe they shouldn't be there. Maybe the people need to start voting for other people and getting these people out of office. Because I mean, they have no vision. They're just going to
 
 [00:58:22] Art Bell:  
 Remember the who drag it all down. Remember The Who? New boss, Same as the old boss, right?
@@ -781,13 +715,10 @@ Yeah.
 And then the Enron tapes came out.
 
 [00:59:00] Art Bell:  
-I know. I read
-
-[00:59:01] Unknown Speaker 17:  
-Them.
+I know.
 
 [00:59:01] Caller 9:  
-Where they're talking about shutting down a grid.
+They're talking about shutting down a grid.
 
 [00:59:03] Art Bell:  
 I know.
@@ -887,7 +818,7 @@ You can believe this if all of this is true. Maybe even if it isn't, to be king 
 [01:07:38] Caller 11 (Scott):  
 Yeah, Art. Yes, sir.
 
-This is Scott Callen from Lake Mead, Nevada.
+This is Scott calling from Lake Mead, Nevada.
 
 [01:07:42] Art Bell:  
 Oh, hi, Scott.
@@ -957,11 +888,8 @@ I'm calling from Kentucky. I wanted to talk about.
 [01:11:02] Art Bell:  
 All right, you're going to have to get close to the phone and yell at us. Okay,
 
-[01:11:04] Unknown Speaker 22:  
-Is
-
-[01:11:05] Caller 12:  
-That is that better?
+[01:11:04] Caller 12:  
+Is that is that better?
 
 [01:11:05] Art Bell:  
 Ever so much, yes.
@@ -994,10 +922,7 @@ What what we need, and and so if it gets down and dirty.
 Well, that's that's something else I wanted to talk about. If it does get down and dirty, if we're talking about the Mad Max world where it's just complete anarchy in the streets. Yes. I don't think it'll get to that point. The government, if you listen to the guests that you and George have on the show, we talk about the government wanting more control. They want to control our internet traffic, monitor it. They want ID tags. I mean, depending on who you listen to, they want to know where we're at every second of the day. So, if you go by that idea that the government wants more control, which we're being led to believe. Do you think they're just going to turn the country over to anarchy, or are they going to have an answer for it?
 
 [01:12:54] Art Bell:  
-I don't think anybody ever turns something over to anarchy. Anarchy
-
-[01:12:58] Unknown Speaker 23:  
-Is something.
+I don't think anybody ever turns something over to anarchy.
 
 [01:12:59] Caller 12:  
 Well, that's true. I didn't necessarily mean that they're just going to step back and say, " Okay."
@@ -1057,22 +982,13 @@ Well,
 Of course, they're not going to say it exists because they'll, that they don't want, foreign countries to to copy the technology, so they're going to deny its existence. But they have hydrogen fusion technology from alien craft that has been secured underground, subterranean.
 
 [01:15:11] Art Bell:  
-Well,
-
-[01:15:11] Unknown Speaker 25:  
-I
-
-[01:15:11] Art Bell:  
-Hope you're right.
+Well, I hope you're right.
 
 [01:15:12] Caller 13 (Sla):  
-Well, you have these guests on your show, Mr. Bell, so I'm sure it doesn't sound. I
+Well, you have these guests on your show, Mr. Bell, so I'm sure it doesn't sound awful.
 
-[01:15:16] Unknown Speaker 26:  
-Do,
-
-[01:15:17] Art Bell:  
-But none of them have proven to me that underground somewhere lies, you know, alien technology that will save us from the whole. There's
+[01:15:16] Art Bell:  
+I do, but none of them have proven to me that underground somewhere lies, you know, alien technology that will save us from the whole. There's
 
 [01:15:25] Caller 13 (Sla):  
 No way they're going to bring you the documented proof. The government will not allow this information.
@@ -1117,13 +1033,7 @@ Hey, you know, I was-I think it was Alex Jones on his website. I was reading tha
 Yes, probably true.
 
 [01:17:02] Caller 14:  
-And he quoted, I believe, it was something like two point one million barrels a day that they use. And I thought that was rather interesting because, you know, you talked about going to war over oil.
-
-[01:17:16] Unknown Speaker 27:  
-I
-
-[01:17:17] Caller 14:  
-Think we, depending on who's in office, who the president is, I think they do it in a heartbeat.
+And he quoted, I believe, it was something like two point one million barrels a day that they use. And I thought that was rather interesting because, you know, you talked about going to war over oil. I think we, depending on who's in office, who the president is, I think they do it in a heartbeat.
 
 [01:17:23] Art Bell:  
 So do I.
@@ -1267,13 +1177,7 @@ So not also conservative up here, or you know, but in 1979, I used to work for a
 Well, you know, we were kind of talking about this little bit earlier. Domestic supplies, whatever the U.S. has left in the ground, we did peak. We've gone past peak oil, like in 1970, but we still got a fair amount of oil in the ground. I'm all in favor of leaving it there, and and yours too, pretty much leaving it there and using up other oil around the world.
 
 [01:22:52] Caller 15:  
-No, that sounds good
-
-[01:22:53] Unknown Speaker 28:  
-To
-
-[01:22:53] Caller 15:  
-Me.
+No, that sounds good to me.
 
 [01:22:53] Art Bell:  
 Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit 55 dollars per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at 55 dollars a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be seventy-five dollars a barrel, a hundred dollars a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
@@ -1374,11 +1278,8 @@ That's that's correct.
 [01:33:32] Art Bell:  
 And at what price would your life begin to change?
 
-[01:33:34] Unknown Speaker 30:  
-I would
-
-[01:33:35] Caller 16 (Stephanie):  
-Agree with another one of your callers that it would be somewhere around five to six dollars.
+[01:33:34] Caller 16 (Stephanie):  
+I would agree with another one of your callers that it would be somewhere around five to six dollars.
 
 [01:33:39] Art Bell:  
 In other words, where Europe is now. Would Would you steal or kill if you had to to feel to feed your family, I mean, your answer is going to be, I'd grow my own.
@@ -1390,13 +1291,7 @@ Well, actually, it's the other way around. I have taken great precautions over t
 Oh my God!
 
 [01:34:07] Caller 16 (Stephanie):  
-Yes,
-
-[01:34:07] Unknown Speaker 31:  
-I
-
-[01:34:08] Caller 16 (Stephanie):  
-Am not the only one. We farmers that talk speak this language among ourselves.
+Yes, I am not the only one. We farmers that talk speak this language among ourselves.
 
 [01:34:15] Art Bell:  
 I'm very thankful you came on the air this morning. Do you think the United States, if it needed to do so, would go to war in a second for energy?
@@ -1617,7 +1512,7 @@ So if you pumped another 20 million barrels of oil a day, well, we can't refine 
 Well, no matter whether it's a big conspiracy or not, if it gets down to the Mad Max place, would you steal or kill to feed your own family if you had to? In a heartbeat. In a heartbeat. Okay, I really appreciate your call. Thank you. In a heartbeat. That's what he said. In a heartbeat. And I would say I don't know what fifty, sixty percent of the people have basically said that. Maybe not in a heartbeat, but said the same thing. That's a pretty sobering thought, isn't it? Very sobering thought, actually. West of the Rockies, you're on the air. Good morning.
 
 [01:43:27] Caller 19 (Mercury Man):  
-Oh, good morning. All right. Hi. This is Easter. What a day, huh?
+Oh, good morning, Art. Hi. This is Easter. What a day, huh?
 
 [01:43:31] Art Bell:  
 Yes. What an Easter. What is your first name?
@@ -1650,10 +1545,10 @@ Yeah, I suppose you could make the argument that way.
 So we wrote a we wrote a book based on this from what the guests were saying, and tried to bring it to the end so we had some way to have some hope for getting out of this because mercury, as a poison, has a shelf life. It's listed as eternal.
 
 [01:45:04] Art Bell:  
-Well, what is the way to get out
+Well, what is the way to get out of it?
 
 [01:45:05] Caller 19 (Mercury Man):  
-Of it? Well, I would imagine that the research and the Stanford pod show us that we're going to have to basically create a miracle. And so, when you when you were when you were interviewing Doctor Eaton, you had a you had a couple callers call in that say that said that orcas had the ability to to heal, like with autistic children.
+Well, I would imagine that the research and the Stanford pod show us that we're going to have to basically create a miracle. And so, when you when you were when you were interviewing Doctor Eaton, you had a you had a couple callers call in that say that said that orcas had the ability to to heal, like with autistic children.
 
 [01:45:32] Art Bell:  
 Yeah, you know, I should I should say I remember now all of that the orcas and all the rest of it. I think it's all wonderful and warm and fuzzy feeling, but I don't think that it really addresses the question we're dealing with here, and I don't think the orcas are going to save the world for us, nor make the decisions about petroleum and wars and all the rest of that for us. So, as interesting as Doctor Eaton was to listen to with respect to that subject, I think that it's completely separate from this international line. You're on the air. Hello.
@@ -1695,10 +1590,7 @@ Okay. Yeah. But
 But if you want to echo what he said, go ahead. You
 
 [01:47:01] Caller 20:  
-Know, to be quite honest, it's not exactly that I want to echo what he said because I don't necessarily support everything he said. But but I do, living in this country, obviously with an outsider perspective in terms of the United
-
-[01:47:12] Unknown Speaker 32:  
-States.
+Know, to be quite honest, it's not exactly that I want to echo what he said because I don't necessarily support everything he said. But but I do, living in this country, obviously with an outsider perspective in terms of the United States.
 
 [01:47:13] Art Bell:  
 Yes.
@@ -1818,13 +1710,7 @@ What's that?
 If you start us on the Schiavo case, I'm doomed.
 
 [01:53:15] Caller 20:  
-No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is is that, like I say, with with power comes tremendous responsibility, and like I say, outsiders looking in the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots.
-
-[01:54:21] Unknown Speaker 37:  
-And
-
-[01:54:21] Caller 20:  
-I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
+No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is is that, like I say, with with power comes tremendous responsibility, and like I say, outsiders looking in the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots. And I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
 
 [01:54:29] Art Bell:  
 In other words, something like this could never happen anywhere but the U.S., huh?
@@ -1833,13 +1719,10 @@ In other words, something like this could never happen anywhere but the U.S., hu
 No, that's that's not what I'm saying at all.
 
 [01:54:35] Art Bell:  
-Well, it is sort of. I mean, you're pointing you're you're pointing that out as an example of what we're doing here in the United States, and
+Well, it is sort of. I mean, you're pointing you're you're pointing that out as an example of what we're doing here in the United States.
 
-[01:54:43] Unknown Speaker 38:  
-I
-
-[01:54:44] Caller 20:  
-Speak of the new world order and one world government. You know that doesn't just have to do with the United States. But what I'm saying is that Bush and his cronies and the entire Congress are all in on it. That's what I'm saying.
+[01:54:43] Caller 20:  
+Well, I speak of the new world order and one world government. You know that doesn't just have to do with the United States. But what I'm saying is that Bush and his cronies and the entire Congress are all in on it. That's what I'm saying.
 
 [01:54:54] Art Bell:  
 All right, thank you very much. For one thing, you know, if you want to, if you really want to look at what President Bush has done, he's been on the side of life here, not on the the so-called new world order, population reduction. Let's just whisk them away side. He hasn't been on that side at all. So I don't know why you're coming down on him for that. All right, now look, biodiesel. The last time when I had Willie on, I got a lot of faxes saying, " Oh yeah, but what will it do to the environment?" I mean, it seems so reasonable, doesn't it? Bio diesel, but it'll screw up the environment. They said, well, that's wrong. Here are the facts. Here are some facts. Bio diesel reduces carbon dioxide exhaust emissions by up to eighty percent. Bio diesel produces a hundred percent less sulfur dioxide than petroleum-based diesel, and sulfur dioxide is the major component of acid rain. Bio diesel reduces exhaust smoke, particulates, emissions up to seventy-five percent. So the usual black cloud associated with diesel engines gone. The smell of bio diesel far more pleasant than petroleum-based products, sometimes smelling like popcorn or donuts if the fuel is made from a waste vegetable oil feedstock of some sort, biodiesel smells better than diesel fuel, so it is a pleasant experience refilling the vehicle's tank. Mmm, good. Biodiesel is much easier to handle; does not require mechanics to use barrier cream on their hands to protect their skin from cracking or redness. Biodiesel is much less dangerous. Put in a vehicle's fuel tank, as the flash point of biodiesel is about 150 degrees centigrade, 300 Fahrenheit, as opposed to petroleum diesel, which is at about plus or minus 70.
@@ -1874,11 +1757,8 @@ Yes, sir.
 [01:58:35] Art Bell:  
 You do. Okay. By the way, a slim majority, but definitely a majority does believe it's real. All right. Number two, do you think that most Americans can accept this much reality-that we're facing this size of a crisis? Can they be told the truth?
 
-[01:58:52] Unknown Speaker 39:  
-I
-
-[01:58:54] Caller 21 (Nick):  
-Would say no.
+[01:58:52] Caller 21 (Nick):  
+I would say no.
 
 [01:58:57] Art Bell:  
 At what pump price?
@@ -1905,13 +1785,10 @@ Yes, but I well.
 Go ahead.
 
 [01:59:13] Art Bell:  
-Yes, but if they if your family was starving to death, yes,
+Yes, but if they if your family was starving to death?
 
-[01:59:17] Unknown Speaker 40:  
-I
-
-[01:59:18] Caller 21 (Nick):  
-Would. You know that-that's the truth. Because I would have to protect my children,
+[01:59:17] Caller 21 (Nick):  
+Yes, I would. You know that-that's the truth. Because I would have to protect my children,
 
 [01:59:22] Art Bell:  
 And
@@ -1944,10 +1821,10 @@ Well, I don't care what people say, and they can interpret this as Bush bashing 
 Absolutely.
 
 [02:01:12] Art Bell:  
-Thanks for the call. Thank
+Thanks for the call.
 
 [02:01:13] Caller 21 (Nick):  
-You.
+Thank you.
 
 [02:01:13] Art Bell:  
 Take care. That's that's what I think, and yes, I'm complaining about the current administration's lack of apparent attention to something of this magnitude, but I I promise you I'm not. I kind of like President Bush in most ways. To be honest with you, I'm not a Bush basher. This would apply to any president who would be in office right now, and it applies to those who have been in office previously. Some gave lip service. A few put solar panels on the White House. Others came along, had them taken back down. Again, the direction for our nation, as a matter of national security, of the highest priority, has got to be to start doing these things to mitigate the coming crisis, and I do believe it's coming. So we need to start mitigation right now. Wildcard line, you're on the air. Hi.
@@ -2058,13 +1935,10 @@ Yeah.
 To protect our oil.
 
 [02:04:02] Art Bell:  
-It's already going on. And
+It's already going on.
 
-[02:04:02] Unknown Speaker 41:  
-Let
-
-[02:04:03] Caller 22:  
-Me ask you a question. You had a guest on that said the reason that we went into Iraq was because of the the conversion from American dollars to Euro dollars.
+[02:04:02] Caller 22:  
+And let me ask you a question. You had a guest on that said the reason that we went into Iraq was because of the the conversion from American dollars to Euro dollars.
 
 [02:04:13] Art Bell:  
 Well, you remember that? Yeah, I remember.
@@ -2106,16 +1980,7 @@ And it ran on it.
 And
 
 [02:06:37] Caller 23:  
-After some more refining, when we progressed to where we have a 55 Chevy, he says, " Here, let's try it in your '55 Chevy." So we fill up the tank.
-
-[02:06:49] Art Bell:  
-A
-
-[02:06:50] Caller 23:  
-Lot of things it runs on it.
-
-[02:06:52] Unknown Speaker 42:  
-And
+After some more refining, when we progressed to where we have a 55 Chevy, he says, " Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
 
 [02:06:53] Art Bell:  
 What happened to this man?
@@ -2124,31 +1989,16 @@ What happened to this man?
 That's another story.
 
 [02:06:57] Art Bell:  
-Well, let's hear it. This
+Well, let's hear it.
 
-[02:06:58] Unknown Speaker 43:  
-Guy
-
-[02:06:59] Caller 23:  
-Is a single guy, and
+[02:06:58] Caller 23:  
+This guy is a single guy, and
 
 [02:07:01] Art Bell:  
 So what became of him?
 
 [02:07:03] Caller 23:  
-Well, he got he tried to do something with this, and they come in and confiscated all of his stuff
-
-[02:07:12] Art Bell:  
-And
-
-[02:07:12] Caller 23:  
-Took it away and all. And
-
-[02:07:15] Art Bell:  
-Do you
-
-[02:07:15] Unknown Speaker 44:  
-Believe?
+Well, he got he tried to do something with this, and they come in and confiscated all of his stuff and took it away and all.
 
 [02:07:15] Art Bell:  
 Do you believe all this?
@@ -2217,82 +2067,55 @@ Us. A group of you.
 And we still know who each other are.
 
 [02:08:10] Art Bell:  
-You do, and where, and but you don't know where the
-
-[02:08:12] Unknown Speaker 45:  
-Manual
+You do, and where, and but you don't know where the manual is.
 
 [02:08:13] Caller 23:  
-Is. Oh, I know where. Yeah.
+Oh, I know where. Yeah.
 
 [02:08:14] Art Bell:  
-Oh, you do know where it is. Yes, I
+Oh, you do know where it is.
 
 [02:08:16] Caller 23:  
-Do. You must have a you must have a death wish. Yeah, right.
+Yes, I do.
 
-[02:08:20] Art Bell:  
-Calling a talk show like this with a story like that.
-
-[02:08:23] Unknown Speaker 46:  
-How
+[02:08:17] Art Bell:  
+You must have a you must have a death wish. Yeah, right. Calling a talk show like this with a story like that.
 
 [02:08:23] Caller 23:  
-Do we get that out without dying? Ended up in the same problem he had.
+How do we get that out without dying? Ended up in the same problem he had.
 
 [02:08:30] Art Bell:  
 I imagine a big oil truck rolled over him or something, right?
 
 [02:08:34] Caller 23:  
-I don't know what happened to
+I don't know what happened to him.
 
 [02:08:36] Art Bell:  
-Him. The equivalent of that
+The equivalent of that
 
 [02:08:38] Caller 23:  
-Ceased to come home, and they sold his house. Somebody sold his house. We never
-
-[02:08:46] Unknown Speaker 47:  
-Saw
+Ceased to come home, and they sold his house. Somebody sold his house. We never saw him.
 
 [02:08:47] Art Bell:  
-Him. I don't know, sir. I, you know, I have to be skeptical about these kinds of claims.
+I don't know, sir. I, you know, I have to be skeptical about these kinds of claims.
 
 [02:08:52] Caller 23:  
 But how would you get something like that? That was my question.
 
 [02:08:56] Art Bell:  
-In other words, in other words, assuming you had the manual, assuming you have the manual, how would you get
+In other words, in other words, assuming you had the manual, assuming you have the manual, how would you get it out?
 
 [02:09:01] Caller 23:  
-It out? Somebody has a
-
-[02:09:02] Unknown Speaker 48:  
-Manual.
-
-[02:09:02] Caller 23:  
-How would you get it out without in the same scenario that he wound up in? You have an answer for that?
+Somebody has a manual. How would you get it out without in the same scenario that he wound up in? You have an answer for that?
 
 [02:09:11] Art Bell:  
-No, no, I don't. I don't. Given a little thought about it, then maybe. I mean, we've got the internet. I suppose publicizing this manual thought
+No, no, I don't. I don't. Given a little thought about it, then maybe. I mean, we've got the internet. I suppose publicizing this manual worldwide. Well, that would be a good start. I mean, just publicize it worldwide. How about that?
 
-[02:09:23] Caller 23:  
-Of but
+[02:09:30] Caller 23:  
+Yeah, I guess that possibly. You know,
 
-[02:09:24] Art Bell:  
-Worldwide. Well, that would be a good start. I mean, just publicize it worldwide. How about that? Yeah,
-
-[02:09:30] Unknown Speaker 49:  
-I
-
-[02:09:31] Caller 23:  
-Guess that possibly.
-
-[02:09:33] Unknown Speaker 50:  
-You know, go
-
-[02:09:35] Art Bell:  
-To an internet cafe somewhere. But
+[02:09:33] Art Bell:  
+Go to an internet cafe somewhere. But
 
 [02:09:37] Caller 23:  
 Then you don't take anything off of it.
@@ -2307,13 +2130,10 @@ Well, both. would like to make some too.
 Well, I would imagine, if verified, such thing would be worth a very great deal of money. Of course, you know when you went up to Larry King or whoever and said, " Look, yeah, right."
 
 [02:10:02] Caller 23:  
-So I'm just to hear what you would say
-
-[02:10:06] Unknown Speaker 51:  
-With that
+So I wanted just to hear what you would say with that scenario.
 
 [02:10:06] Art Bell:  
-Scenario. I don't know now. See, how would you want to make money? Look, I got to go. I'm at the top of the hour. You want to make money with it? If you didn't want to make money, then fine. Publish it on the internet. Give it to the world.
+I don't know now. See, how would you want to make money? Look, I got to go. I'm at the top of the hour. You want to make money with it? If you didn't want to make money, then fine. Publish it on the internet. Give it to the world.
 
 [02:11:57] Ross Mitchell:  
 With Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2375,13 +2195,10 @@ In a lot of ways, we've forgotten those kind of hard times a long time ago. At w
 Wow! Wow! I think five dollars. I have four cars in my household now. It with insurance and just keeping them running. But yeah, five dollars a gallon. We're going to start riding bikes or something.
 
 [02:18:16] Art Bell:  
-If it came down to a Mad Max kind of deal, would you be prepared, steal, or even killed in
+If it came down to a Mad Max kind of deal, would you be prepared to steal or even kill?
 
-[02:18:22] Unknown Speaker 52:  
-A heartbeat
-
-[02:18:23] Caller 24 (Joe):  
-To protect my family? I'd do what it took to protect my family.
+[02:18:22] Caller 24 (Joe):  
+In a heartbeat. To protect my family, I'd do what it took to protect my family.
 
 [02:18:29] Art Bell:  
 As you hear more and more people honestly admitting that this morning, we've got to figure out a way not to get to this place, or it's going to be exactly what we're hearing this morning. Exactly.
@@ -2407,13 +2224,7 @@ Yeah, if it wasn't for that, I wouldn't be able to listen at all.
 Right.
 
 [02:19:25] Caller 25 (Sean):  
-But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back a hundred years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the the way that it eased our lives and everything, and
-
-[02:20:01] Caller 25 (Sean):  
-No one ever stopped
-
-[02:20:02] Caller 25 (Sean):  
-To consider what
+But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back a hundred years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the the way that it eased our lives and everything, and no one ever stopped to consider what
 
 [02:20:05] Caller 25 (Sean):  
 The long-term ramifications of building up a world economy that depends on this fuel source I mean it's not just you know.
@@ -2595,13 +2406,10 @@ Daniel, Los Angeles.
 Yes.
 
 [02:28:22] Caller 27 (Daniel):  
-Anyone who steals or kills for food or oil in an apocalyptic Mad Max scenario is a spiritual fool fool, because physically you can run, but you cannot hide spiritually. You will
-
-[02:28:35] Unknown Speaker 56:  
-Be
+Anyone who steals or kills for food or oil in an apocalyptic Mad Max scenario is a spiritual fool fool, because physically you can run, but you cannot hide spiritually. You will be judged.
 
 [02:28:35] Art Bell:  
-Judged. Well, perhaps so. But there would be even you must admit there. You can know there will be many of them, and you've heard them on this program this morning.
+Well, perhaps so. But there would be even you must admit there. You can know there will be many of them, and you've heard them on this program this morning.
 
 [02:28:46] Caller 27 (Daniel):  
 Well, hopefully they'll change their mind after hearing this, because under this scenario, the sooner you surrender to the new totalitarian military New World Order and are executed for refusing the mark of the beast, the better for you then and for the eternity of your soul. And only a fool would steal or kill for food or oil and damn his soul to hell forever.
@@ -2634,13 +2442,10 @@ I'm in Tennessee, Morristown, Tennessee.
 Morristown, Tennessee. Okay, sir.
 
 [02:30:24] Caller 29:  
-Listen to you a long time. First time caller. I've been waiting about an hour now
+Listen to you a long time. First time caller. I've been waiting about an hour now to get on.
 
 [02:30:30] Art Bell:  
-To
-
-[02:30:30] Unknown Speaker 57:  
-Get on. Uh huh.
+Uh huh.
 
 [02:30:31] Caller 29:  
 And I've got to put my two cents worth on this energy crisis.
@@ -2669,13 +2474,7 @@ Paris? Oh my God, gay Paris!
 I love Paris.
 
 [02:34:47] Caller 30:  
-Wonderful. I live in
-
-[02:34:48] Unknown Speaker 58:  
-Montmartre.
-
-[02:34:50] Caller 30:  
-In right near Sacré-Cœur.
+Wonderful. I live in Montmartre, right near Sacré-Cœur.
 
 [02:34:51] Art Bell:  
 Oh my goodness.
@@ -2686,11 +2485,8 @@ You've been there.
 [02:34:53] Art Bell:  
 I well, I've been near it. Yeah. Well, you have
 
-[02:34:55] Unknown Speaker 59:  
-An
-
 [02:34:55] Caller 30:  
-Open. I'm in a similar business to you. I'm a film producer and I'm a Canadian. Oh my God. Another Canadian. Oh my.
+I'm in a similar business to you. I'm a film producer and I'm a Canadian. Oh my God. Another Canadian. Oh my.
 
 [02:35:05] Art Bell:  
 Another Canadian.
@@ -2750,13 +2546,7 @@ Absolutely.
 So it's going to get real expensive, and this is going to bring on certain changes.
 
 [02:37:08] Caller 30:  
-You have some very you have some logistical problems in America. Yes. And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile,
-
-[02:37:19] Unknown Speaker 60:  
-As you
-
-[02:37:20] Caller 30:  
-Know, starting in the fifties and the sixties. You have freeways. You have an infrastructure that is basically designed around the automobile.
+You have some very you have some logistical problems in America. Yes. And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile, as you know, starting in the fifties and the sixties. You have freeways. You have an infrastructure that is basically designed around the automobile.
 
 [02:37:29] Art Bell:  
 It's fact.
@@ -2788,11 +2578,8 @@ Oh
 [02:39:28] Caller 30:  
 Well. The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
 
-[02:39:36] Unknown Speaker 63:  
-That's
-
 [02:39:36] Art Bell:  
-Another. Well, that's really getting out on a limb. I thank you for the call, the way from Europe. I do appreciate it, but that's that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not we're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
+That's another. Well, that's really getting out on a limb. I thank you for the call, the way from Europe. I do appreciate it, but that's that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not we're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
 
 [02:41:02] Caller 31:  
 Hello.
@@ -2882,10 +2669,7 @@ You think our demise is inevitable?
 I wish you hadn't asked me that. Probably.
 
 [02:43:37] Caller 31:  
-Yeah,
-
-[02:43:37] Unknown Speaker 65:  
-I.
+Yeah, I.
 
 [02:43:38] Art Bell:  
 You know, unless, as you say, there is a complete attitude change, and frankly, I don't see that happening. Right. Mhm. So, thank you very, very much for the call. It it is indeed a very, very, very important show. If you absorb it, if you understand it, then you understand the dire situation that is presented. Wildcard line, you're on the air. Hello.
@@ -2966,10 +2750,7 @@ All right. Thank you. I wanted to talk concerning the oil thing. You say there's
 What I said was that oil is now a world commodity. The price of oil is determined by the entire world, not just what the U.S. is willing to pay. China, India, all these other countries-they're bidding for the same barrels that we're using, sir.
 
 [02:47:05] Caller 33:  
-For for some years, like the man said, for a hundred years before we have been depending on oil. And if we've learned anything from history, we must have learned from the Indians, but we don't still kill. We take the animals out in the forest, which we would survive by, but we wouldn't need necessarily oil for that. But we would need horses. I mean, that's what we started off with. That's what George Washington drove in on. I mean, he he was the first president of the United
-
-[02:47:33] Unknown Speaker 66:  
-States.
+For for some years, like the man said, for a hundred years before we have been depending on oil. And if we've learned anything from history, we must have learned from the Indians, but we don't still kill. We take the animals out in the forest, which we would survive by, but we wouldn't need necessarily oil for that. But we would need horses. I mean, that's what we started off with. That's what George Washington drove in on. I mean, he he was the first president of the United States.
 
 [02:47:34] Art Bell:  
 So are you? You are you ready to saddle up?
@@ -2987,13 +2768,10 @@ Saddle up, sir.
 Not that, but we're just too dependent on oil. I mean, it's like we're taking something. No, no, no. I'm just asking if you're
 
 [02:47:44] Art Bell:  
-If you're ready to saddle up. Are you ready to get on a horse and do your
+If you're ready to saddle up. Are you ready to get on a horse and do your daily?
 
-[02:47:48] Unknown Speaker 68:  
-Daily? I'm
-
-[02:47:49] Caller 33:  
-Saying that we should adapt because that's what we have been doing over the years of technology, and we should adapt to something new. And there's always going to be something new because it even says that in the Bible.
+[02:47:48] Caller 33:  
+Well, I'm just saying that we should adapt because that's what we have been doing over the years of technology, and we should adapt to something new. And there's always going to be something new because it even says that in the Bible.
 
 [02:48:00] Art Bell:  
 It?

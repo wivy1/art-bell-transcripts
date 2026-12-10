@@ -791,13 +791,7 @@ The room got real cold real fast. There was no bad smell or anything, but it was
 That'd be that'd be enough for me. Now, what I want to know first of all before you continue is, I'd be out of there. I mean, in a flash, I'd be out of there. Light begins to form where there ought not be light. The room gets cold. That'd be all I'd need.
 
 [01:03:20] Caller 7 (Dennis):  
-Well, since my friend and I had been doing it for, you know, on a semi-regular basis for a couple years, you know, we were fairly fluent at least up to that point. We hadn't, you know, gotten anything that strong before, but you know, we pretty much knew how to, you know, deal with it once it got to that point.
-
-[01:03:44] Unknown Speaker 3:  
-You
-
-[01:03:45] Caller 7 (Dennis):  
-My friend started getting sick to his stomach. I started, you know, getting a little bit of a headache. So we we stopped, you know, with the board itself, and basically moved back away, relaxed ourselves, started saying some prayers, started at least I started imagining a golden light around myself, you know, which is what I consider a protective light, and you know, went from there.
+Well, since my friend and I had been doing it for, you know, on a semi-regular basis for a couple years, you know, we were fairly fluent at least up to that point. We hadn't, you know, gotten anything that strong before, but you know, we pretty much knew how to, you know, deal with it once it got to that point. You know, my friend started getting sick to his stomach. I started, you know, getting a little bit of a headache. So we we stopped, you know, with the board itself, and basically moved back away, relaxed ourselves, started saying some prayers, started at least I started imagining a golden light around myself, you know, which is what I consider a protective light, and you know, went from there.
 
 And we just left the board alone, and the light did fade. We turned on the the room lights itself, and you know, the light just you know faded faded out.
 
@@ -1360,11 +1354,8 @@ We'll be back. There'll be more. This is Ghost to Ghost AM.
 [01:39:45] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
-[01:39:52] Unknown Speaker 4:  
-Actually, everybody,
-
-[01:40:20] Art Bell:  
-This is Ghost to Ghost AM. Good morning, I'm Art Bell. We're telling ghost stories tonight, maybe tomorrow night. Oh, and they're weird, very weird.
+[01:40:17] Art Bell:  
+Actually, everybody, this is Ghost to Ghost AM. Good morning, I'm Art Bell. We're telling ghost stories tonight, maybe tomorrow night. Oh, and they're weird, very weird.
 
 [01:40:34] Art Bell:  
 Take this one, for example: "Art, as soon as you suggested we turn down the lights, if we dare, the lights in my room dimmed by half as I write this. They're still dim." Oh, that's weird, really weird. This is the night for weird.
@@ -1590,10 +1581,7 @@ Yeah, just kind of huge grunts. So we figured it was probably a bear out there h
 Don't like grunts.
 
 [01:55:21] Caller 17 (Scott):  
-Yeah, and so after a while, the grunts seemed to get louder,
-
-[01:55:26] Caller 17 (Scott):  
-And we heard like big rocks hitting each other, you know how you can hear the crack of rocks,
+Yeah, and so after a while, the grunts seemed to get louder, and we heard like big rocks hitting each other, you know how you can hear the crack of rocks,
 
 [01:55:32] Art Bell:  
 Of course.
@@ -1859,7 +1847,7 @@ Uh huh.
 And I mean, it was just it was really scary. And then one night I was missing home really bad, and I thought, well, my mom.
 
 [02:07:45] Art Bell:  
-All right, Teru, your phone is breaking up.
+All right, sir, your phone is breaking up.
 
 [02:07:47] Caller 19:  
 Okay, can you hear me better?
@@ -2949,32 +2937,8 @@ All right. Stay right there, in Cheyenne, where it's beginning to get cold. Woul
 [02:53:14] Ross Mitchell:  
 We continue with your calls to the Kingdom of Nye and coast to coast AM with Art Bell. Now here again is Art.
 
-[02:53:27] Unknown Speaker 5:  
-Hey there,
-
-[02:53:31] Art Bell:  
-It's Halloween.
-
-[02:53:33] Unknown Speaker 5:  
-Ain't got enough dough to pay the rent.
-
-[02:53:36] Art Bell:  
-Have I freaked you out yet? Have they? I'm
-
-[02:53:41] Unknown Speaker 5:  
-Black broke, but I don't care. Well, right by with my tail in the air. Stay tuned. Straight cat, son,
-
-[02:53:49] Unknown Speaker 6:  
-I'm a thief cat. I have
-
-[02:53:52] Unknown Speaker 5:  
-A
-
-[02:53:54] Unknown Speaker 7:  
-Feeling ' cause I know, but hey, man, that's not. Yeah, the shoes run at me from a needleman. Getting my the high desert,
-
-[02:54:04] Art Bell:  
-Where the moon hangs by about half, it's kind of eerie out there right now. This is Coast to Coast. Now, Ghost to Ghost AM. And now back to our ghostly young lady. And you're back on the air again. Hello.
+[02:53:27] Art Bell:  
+Hey there, it's Halloween. Have I freaked you out yet? Have they? Well, stay tuned. From the high desert, where the moon hangs by about half, it's kind of eerie out there right now. This is Coast to Coast. Now, Ghost to Ghost AM. And now back to our ghostly young lady. And you're back on the air again. Hello.
 
 [02:54:25] Caller 29 (Angela):  
 Hi. Hi. Okay. My brother was really devastated about this young lady when he found out that she is passing away. He was a friend.

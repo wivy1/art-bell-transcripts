@@ -1720,17 +1720,8 @@ Project
 [01:46:18] Caller 15:  
 HAARP. Yes, sir. Allow me. When I say this, these two things, I'm going to get off the line very quickly.
 
-[01:46:25] Unknown Speaker 5:  
-That's
-
 [01:46:25] Art Bell:  
-Fine.
-
-[01:46:25] Caller 15:  
-Say
-
-[01:46:26] Unknown Speaker 5:  
-It.
+That's fine. Say it.
 
 [01:46:27] Caller 15:  
 What the people are going to witness is the plague the detrimental plague that takes place? Happens in Southern New York. It comes from Manhattan Island. It will appear as a radiation cloud that is caused by HAARP itself.
@@ -1904,18 +1895,10 @@ May.
 There may have been a couple of zeros after that. Right.
 
 [01:50:04] Caller 16:  
-And I know you have an eye for a pretty woman. She is the most gorgeous woman I've ever met. Really. That's a hell of a story.
+And I know you have an eye for a pretty woman. She is the most gorgeous woman I've ever met. Really.
 
-And
-
-[01:50:14] Art Bell:  
-Now,
-
-[01:50:14] Unknown Speaker 7:  
-Now,
-
-[01:50:14] Art Bell:  
-Do you think that was your daughter?
+[01:50:12] Art Bell:  
+That's a hell of a story. Now, do you think that was your daughter?
 
 [01:50:17] Caller 16:  
 No, she was not not not
@@ -2479,7 +2462,7 @@ Okay.
 All right, sir. I appreciate the the call. I'm not sure on the life form scale, where that call placed you. We'll let the audience be the judge of that. On my alien immortal line, you're on the air.
 
 [02:09:56] Caller 23:  
-Art Bell. Yes. This is Nat Kong from Eugene.
+Art Bell. Yes. This is [inaudible] calling from Eugene.
 
 [02:09:59] Art Bell:  
 Are you an immortal?
@@ -2883,16 +2866,10 @@ Moon,
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
 [02:25:21] Unknown Speaker 18:  
-I
+I don't like this radio program.
 
-[02:25:25] Art Bell:  
-Don't like this radio program.
-
-[02:25:29] Unknown Speaker 2:  
-Oh
-
-[02:25:31] Art Bell:  
-My! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again. Okay. And it sounds like a very, very interesting story.
+[02:25:29] Art Bell:  
+Oh, my! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again. Okay. And it sounds like a very, very interesting story.
 
 [02:25:45] Caller 27 (Gabriella):  
 It is very interesting, and I'm still learning every day.
@@ -3086,67 +3063,67 @@ Bye bye. Bye.
 [02:31:57] Art Bell:  
 Live long and prosper, as they say. West of the Rockies, you're on the air. Hello.
 
-[02:32:02] Caller 28:  
+[02:32:02] Caller 28 (Scott):  
 Hello, Art. Hi. This is Scott in San Jose. I'm listening to KSFO, where right is all the way to the left.
 
 [02:32:08] Art Bell:  
 And I'll tell you something about KSFO.
 
-[02:32:11] Caller 28:  
+[02:32:11] Caller 28 (Scott):  
 Yes.
 
 [02:32:12] Art Bell:  
 The ratings are out. Yeah. And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in in a book in a ratings book, sir. That's
 
-[02:32:26] Caller 28:  
+[02:32:26] Caller 28 (Scott):  
 Three months.
 
 [02:32:27] Art Bell:  
 Yeah. Wow. Is that cool or is that cool?
 
-[02:32:32] Caller 28:  
+[02:32:32] Caller 28 (Scott):  
 You're doing something right.
 
 [02:32:34] Art Bell:  
 Yeah, I'm doing something. Anyway.
 
-[02:32:35] Caller 28:  
+[02:32:35] Caller 28 (Scott):  
 Yeah. remember I asked you about one of your pieces of buffer music a couple of times, and we weren't quite able to identify it.
 
 [02:32:43] Art Bell:  
 I think that it's classical gas by
 
-[02:32:46] Caller 28:  
+[02:32:46] Caller 28 (Scott):  
 Anderson. Can I can I can I play about ten seconds of it?
 
 [02:32:49] Art Bell:  
 Go ahead.
 
-[02:32:50] Caller 28:  
+[02:32:50] Caller 28 (Scott):  
 All right, hold on. Let me just get it on here. My neighbors are going to kill me, but whatever.
 
 [02:32:53] Art Bell:  
 No, that's that's all right. Hot talk five sixty. That's just low. My affiliate, I guess that's okay. Oh. Oh. Okay, if you can't identify that. Oh yeah, sure. That's Nyman. His name is Nyman,
 
-[02:33:17] Unknown Speaker 22:  
-And yeah,
+[02:33:17] Caller 28 (Scott):  
+And, uh,
 
 [02:33:18] Art Bell:  
-That's it.
+Yeah, that's it.
 
-[02:33:18] Caller 28:  
+[02:33:18] Caller 28 (Scott):  
 That's it, right? Yeah. How do you spell that?
 
 [02:33:21] Art Bell:  
 N y m a n, and I'm trying to think of his first name now, and I'm sorry I can't. But yeah, that's the piece. You know, is that the composer or the? His last name is Nyman. N y m a n. You know the name of the piece? I'm sorry, not this instant. But now that we've identified it, I guarantee we'll nail it down.
 
-[02:33:44] Caller 28:  
+[02:33:44] Caller 28 (Scott):  
 And is it available on CD. You think?
 
 [02:33:46] Art Bell:  
 Yes.
 
-[02:33:46] Caller 28:  
+[02:33:46] Caller 28 (Scott):  
 Oh, great. Okay, but one more thing. Why do you like Shannen Doherty so much? Or just her face, or what?
 
 [02:33:52] Art Bell:  
@@ -3207,10 +3184,7 @@ No,
 No. You're avoiding my question. You are the dude.
 
 [02:36:36] Caller 29 (Mike):  
-I'm not. It's on
-
-[02:36:37] Caller 29 (Mike):  
-Me.
+I'm not. It's on me.
 
 [02:36:37] Art Bell:  
 It's on you.
@@ -3273,10 +3247,10 @@ Oh, I see.
 Have to wear gloves wherever I go.
 
 [02:38:08] Art Bell:  
-That would work. and of course, your shoes might have to be a little larger, wider. That is, but
+That would work. and of course, your shoes might have to be a little larger, wider, that is.
 
 [02:38:15] Unknown Speaker 24:  
-Order, my shoes.
+Yeah, they have to special order my shoes.
 
 [02:38:16] Art Bell:  
 I see, and so you sound young. I mean, the crash, of course, was back in the forties. So
@@ -3330,13 +3304,10 @@ Yes, that's
 That's that's disgusting. That's really disgusting. You know, can you imagine that we think would think of that as disgusting?
 
 [02:39:38] Unknown Speaker 24:  
-Yes, but for us, it's rather it's a
+Yes, but for us, it's rather, it's a
 
 [02:39:41] Art Bell:  
 Life and death.
-
-[02:39:41] Unknown Speaker 26:  
-It's a
 
 [02:39:41] Unknown Speaker 24:  
 Wonderful scent.
@@ -3369,13 +3340,7 @@ Yes, but there are other species also that need that too. We're not the only. We
 This is really the worst yet.
 
 [02:40:21] Unknown Speaker 24:  
-And one
-
-[02:40:22] Art Bell:  
-Time,
-
-[02:40:22] Unknown Speaker 24:  
-Guys, it was even caught on a video of a space shuttle, one of our missiles.
+And one time, you guys, it was even caught on a video of a space shuttle, one of our missiles.
 
 [02:40:28] Art Bell:  
 Ah, you're referring to STS 48.
@@ -3419,14 +3384,11 @@ All right. Area code seven zero two. Seven two seven. Eight four nine nine.
 [02:41:32] Caller (unidentified):  
 Thank you.
 
-[02:41:33] Unknown Speaker 27:  
-Have a good
-
 [02:41:33] Unknown Speaker 28:  
-Weekend. Yep. You too. And my internet address
+Have a good weekend. Yep, you too.
 
-[02:41:39] Art Bell:  
-Is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the air.
+[02:41:35] Art Bell:  
+And my internet address is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the air.
 
 [02:42:03] Caller 30:  
 Hi, is this the immortal line?

@@ -285,17 +285,14 @@ On the first time caller line, you're on the air. Hi. Oh, I can barely hear you.
 [00:34:18] Caller 3:  
 Oh my goodness, I'll talk louder. Can you hear me now?
 
-[00:34:21] Unknown Speaker 1:  
-A
-
 [00:34:21] Art Bell:  
-Little bit. Well, just get right into that phone and project like you're giving a speech.
+A little bit. Well, just get right into that phone and project like you're giving a speech.
 
 [00:34:26] Caller 3:  
-Okay. Now that's
+Okay.
 
-[00:34:28] Art Bell:  
-More like it. Sure, that's better. Where are you?
+[00:34:27] Art Bell:  
+Now that's more like it. Sure, that's better. Where are you?
 
 [00:34:30] Caller 3:  
 I'm in Baton Rouge, Louisiana.
@@ -1171,12 +1168,9 @@ Yeah. Tetrahedral,
 There you go.
 
 [01:17:27] Caller 14 (Jeff):  
-And following through on with what was happening in Dayton, Ohio, at Wright-Patt, you know, and I kept kind of like thinking, well, you know, you're right. Nobody's said anything on the news. They're being real secretive about the gentleman and coming, as you had mentioned, that they might go down for that long elevator ride to to see what is actually. Yeah. By
+And following through on with what was happening in Dayton, Ohio, at Wright-Patt, you know, and I kept kind of like thinking, well, you know, you're right. Nobody's said anything on the news. They're being real secretive about the gentleman and coming, as you had mentioned, that they might go down for that long elevator ride to to see what is actually going on.
 
-[01:17:49] Unknown Speaker 3:  
-The
-
-[01:17:50] Art Bell:  
+[01:17:49] Art Bell:  
 By the way, there was not one word of news on NBC anyway last night about the talks at Wright-Patt. The, the curtain of silence and secrecy has now descended.
 
 [01:18:02] Art Bell:  
@@ -1438,10 +1432,10 @@ Do you, do you consider that to be a little more than passing strange?
 Well, I do now. I didn't know the background circumstances to this case when I agreed to look at a questioned document. I've now heard a lot of the background circumstances, and it does look as though there are a lot of questions to be answered. I believe the investigation is still going on.
 
 [01:38:04] Art Bell:  
-Doctor, I want to thank you for joining us. I know you've got a very busy schedule, and we will scoot off now. But you really, really have added a great deal to what we've been trying to learn. Thank you. Thank
+Doctor, I want to thank you for joining us. I know you've got a very busy schedule, and we will scoot off now. But you really, really have added a great deal to what we've been trying to learn. Thank you.
 
 [01:38:17] Reginald E. Alton:  
-You for ringing me. I hope your people will forgive me for boring them with these details, which are not easy unless you've got the thing in front of you.
+Thank you for ringing me. I hope your people will forgive me for boring them with these details, which are not easy unless you've got the thing in front of you.
 
 [01:38:25] Art Bell:  
 Not boring, Doctor. Thank you. Take care. Bye. That's Doctor R. E. Alton from Oxford. And if you did not buy a lot of what Chris Ruddy had to say, then perhaps you absorbed what Doctor Alton just said. Now, Doctor Alton's job is not to deal with the implications of what the forgery means. That's our job. Do you realize what it means? Do you realize what it means? It means there was, at the very least, obstruction of justice. At worst, at worst case, a murder. Now, for no investigative body, congressional or senate, to have contacted what the world's leading expert in handwriting analysis, is in itself a bit of a puzzle. Now, why, oh why would not 60 Minutes, which went after Chris Ruddy, you'll recall, be interested in pursuing this? Why didn't we see this story last Sunday, or why didn't it go beyond next Sunday? In other words, where is the media?
@@ -1509,8 +1503,8 @@ They're going to decide her fate tomorrow.
 [01:43:50] Art Bell:  
 I, I, I have... you know, I'm shaking my head. It's only time. I wish it was TV. Thank you, my friend. I've got to go. Look, I don't know what to say about that kind of thing. It's good we can watch stars be born because otherwise it seems sometimes like we're watching the death of the human race.
 
-[01:44:59] Unknown Speaker 5:  
-Never, never,
+[01:45:33] Announcer:  
+Premiere Networks presents Art Bell, Somewhere in Time. Tonight featuring Coast to Coast AM from November 2nd, 1995.
 
 [01:45:42] Art Bell:  
 Live talk radio throughout the night time because the radio station you're listening to right now cares enough about you to have live talk radio on. So every now and then you might pick up the phone and call them up and say thank you. Because otherwise, who knows what you might be getting? Some regurgitated, recycled, relentless, repeat. I don't know. Anybody can do it.
@@ -1819,10 +1813,7 @@ Thank you.
 Take care. Ah, Fort Myers, Florida. Wow. Thanks for the call. That's some DXing. Some night we'll, we'll see how far we really get. You know, we'll just... What I really wish I had is an international line. That'd be fun, huh? We're also on satellite, by the way, for those of you that are not aware. If you've got a home dish system, we are on F one, transponder number five, six point eight wideband audio, and they carry the entire program, and Dreamland, and a lot of other network products. So, so there you are. That's where we're located. East of the Rockies, you're on the air. Good morning.
 
 [01:56:39] Caller 20:  
-Good
-
-[01:56:39] Caller 20:  
-Morning, Art.
+Good morning, Art.
 
 [01:56:40] Art Bell:  
 Oh, you have hum on your line.
@@ -1834,10 +1825,7 @@ Hello.
 Yes, hi. You have hum on your line.
 
 [01:56:47] Caller 20:  
-I I
-
-[01:56:47] Caller 20:  
-Can't understand you, Art.
+I I can't understand you, Art.
 
 [01:56:48] Art Bell:  
 Well, that's, that's cool because I can't understand you either. Well, I can. I mean, but you have hum on your line.
@@ -2396,9 +2384,6 @@ That is about my attitude. And I don't commute anymore, so my, my odds of gettin
 
 [02:16:42] Caller 25:  
 Well, and I'm disabled, so I don't hardly go anywhere either.
-
-[02:16:45] Unknown Speaker 10:  
-So.
 
 [02:16:45] Art Bell:  
 Well, there you are. All right. Thank you very much for the call. And just hang in there. Dealing with current events and news and the things I do, you have to learn some sort of balance. And as I said, I do not always succeed. I'm human, like everybody else. Some of the Scallion stuff gets to me. But again, you know, what are you gonna do? I suppose if California drops off and falls into the ocean or something, I'll take notice and I'll say, "Well, gee whiz, better move east." But I don't know where you're gonna go. If Scallion's future map were to be, life on this planet would never be the same again, ever.

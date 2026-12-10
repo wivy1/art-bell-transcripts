@@ -36,10 +36,7 @@ That's what you can do. And to do that, first thing I'm going to do is admit to 
 Well, that Peace in the Light's good. I'm happy enough that you're reading that.
 
 [00:06:46] Art Bell:  
-Well, I haven't
-
-[00:06:47] Art Bell:  
-Read it. It's in front of me. It's very good. I just got it. So in a way, it's going to make it a lot easier. Let's go back to your first experience, and if you would describe in your own words what really happened to you that first time on the telephone.
+Well, I haven't read it. It's in front of me. It's very good. I just got it. So in a way, it's going to make it a lot easier. Let's go back to your first experience, and if you would describe in your own words what really happened to you that first time on the telephone.
 
 [00:07:03] Dannion Brinkley:  
 All right, take the situation. I'm 20 years later, as I told, as I talk to you now, Art. I'm 20 years later, 20 years. But he was a guy who starts his life as a complete jerk that really has a self-centered, antagonistic type nature that thought that power would be represented by how you know I'm literally how brutal you could believe being played sports and interaction and fistfights and reaction and understanding how to do damage to things as a way of life as a mentality for for what I thought was my identity and then ending up in the Vietnam era and going through whole types of situations where I ended up doing intelligence work doing work in contracts for various agencies where everything that I did was a lot of times for the government but the reinforcement part would come in that I did a good job blowing something up or destroying something and so I had a continuous cycle of of perpetuating an identity of myself.
@@ -75,28 +72,16 @@ So you got out of the Marine Corps. huh. After Nam, you got out of the Marine Co
 Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life is true. That way has created a moral decay in this country that's really unfortunate because we let our that it was that instead of facing it and dealing with it and dealing with it and we chose to do the clandestine world which builds whole empires. I mean, you know, I lived in that from from the time I was 19 years old. I was 25 years old, and I still have knowledge and stuff of being around a lot of of things that go on in that world.
 
 [00:11:02] Art Bell:  
-Danyon, without you having to say anything, you know, looking at what Hazel O'Leary has admitted we've done to our own people, or looking at Nightline and the other programs that have recently come forward and said, " Guess what, folks? We've been doing remote viewing officially part of the U.S. government for 20 years now."
+Dannion, without you having to say anything, you know, looking at what Hazel O'Leary has admitted we've done to our own people, or looking at Nightline and the other programs that have recently come forward and said, " Guess what, folks? We've been doing remote viewing officially part of the U.S. government for 20 years now."
 
 [00:11:23] Dannion Brinkley:  
-Yeah, that's pretty wonderful.
+Yeah, that's pretty wonderful. So, you're absolutely right. Yeah. So to tell you that I was a part of that, and that was the way the character operated. Then one day, now I mean, just a guy from South Carolina who grew up in the 50s and 60s. You know, I'm a baby boomer. That's what this book is dedicated to. To the baby boomers.
 
-[00:11:24] Unknown Speaker 1:  
-So, you're
+[00:11:44] Art Bell:  
+You mean you're talking about this new book now?
 
-[00:11:25] Unknown Speaker 2:  
-Absolutely
-
-[00:11:27] Dannion Brinkley:  
-Right. Yeah. So to tell you that I was a part of that, and that was the way the character operated. Then one day, now I mean, just a guy from South Carolina who grew up in the 50s and 60s. You know, I'm a baby boomer. That's what this book is dedicated to. To the baby boomers. You
-
-[00:11:44] Unknown Speaker 3:  
-Mean
-
-[00:11:44] Unknown Speaker 1:  
-You're
-
-[00:11:44] Dannion Brinkley:  
-Talking about some new book now? Yeah. To those, but that's what it's been dedicated to. So I'm 25. I go and I come home from my life, which was to go and do reconnaissance or whatever it was, and this was the fall of the Anastasio Somoza regime was not as was coming up the Sandinistas the Monroe Doctrine was in play so we weren't going to have any foreign governments here it wasn't going to be democracy but really what it was was it didn't suit how the system was working in Central and South America so [passage omitted] which then you reinstall who you want that's just how we've operated you know that's how we operate so I come home quiet little life very comfortable, real tight, without without ever anybody knowing what I did. I worked within my family.
+[00:11:46] Dannion Brinkley:  
+Yeah. To those, but that's what it's been dedicated to. So I'm 25. I go and I come home from my life, which was to go and do reconnaissance or whatever it was, and this was the fall of the Anastasio Somoza regime was not as was coming up the Sandinistas the Monroe Doctrine was in play so we weren't going to have any foreign governments here it wasn't going to be democracy but really what it was was it didn't suit how the system was working in Central and South America so [passage omitted] which then you reinstall who you want that's just how we've operated you know that's how we operate so I come home quiet little life very comfortable, real tight, without without ever anybody knowing what I did. I worked within my family.
 
 [00:12:51] Art Bell:  
 One, just one thing I wonder: how do you jump from a private, excuse me, a public sector life, doing the kind of stuff you were doing, and how do you make that pay your way in the private sector?
@@ -141,22 +126,13 @@ Yeah,
 You were in the NDE at that second.
 
 [00:16:24] Dannion Brinkley:  
-Oh no, no, I was on fire. You
+Oh no, no, I was on fire.
 
-[00:16:26] Unknown Speaker 4:  
-Were
-
-[00:16:27] Unknown Speaker 1:  
-On
+[00:16:26] Art Bell:  
+You were on fire?
 
 [00:16:27] Dannion Brinkley:  
-Fire. It was as though I drank battery acid. I mean, I was seriously burning. I couldn't move. What I was thinking about was my wife. What I thought had happened, because as many a cold day and night, when I came to get them, somebody had come to even the score. Is what my mindset was. It was just my time. So that's what I thought had happened. I couldn't determine was a rocket grenade or hand grenade or C4, C3, Fantic. Well, it was kind of explosive, but I couldn't move. That makes sense. Yeah. See, my automatic reflexes: [passage omitted] See, you know, recon. See how much of these left
-
-[00:17:08] Unknown Speaker 1:  
-That's
-
-[00:17:08] Dannion Brinkley:  
-Fired on. That's my mindset. I'm worried about my wife because I didn't know I couldn't move and I couldn't get to her and I'm terrified and I'm burning and I can't hardly I can't see and I don't know what had happened and all of a sudden I'm in this blue-gray place, a blue-gray, a blue-gray place. Comfortable and it's as though I'm floating and it's not like like in a swimming pool but it's more brilliant than that you know it's not like in the water but it was more brilliant and I roll over and I see myself lying across the bed I see me I see her down the hall wow I see her turn and look and I'm watching myself and I'm amazed at how much more brilliant and how much more wondrous the colors were of the things that were around me and so many things that that I that had been in this bedroom for as long as I'd lived in the place that I'd never saw, and the way I was seeing it. And now, my watching her come down the hall, I watched her try to work on me. The guy was on the other end. The phone heard the explosion. He came straight over.
+It was as though I drank battery acid. I mean, I was seriously burning. I couldn't move. What I was thinking about was my wife. What I thought had happened, because as many a cold day and night, when I came to get them, somebody had come to even the score is what my mindset was. It was just my time. So that's what I thought had happened. I couldn't determine was a rocket grenade or hand grenade or C4, C3, Fantic. Well, it was kind of explosive, but I couldn't move. That makes sense. Yeah. See, my automatic reflexes: [passage omitted] See, you know, recon. See how much of it's left, and fight on. That's my mindset. I'm worried about my wife because I didn't know I couldn't move and I couldn't get to her and I'm terrified and I'm burning and I can't hardly I can't see and I don't know what had happened and all of a sudden I'm in this blue-gray place, a blue-gray, a blue-gray place. Comfortable and it's as though I'm floating and it's not like like in a swimming pool but it's more brilliant than that you know it's not like in the water but it was more brilliant and I roll over and I see myself lying across the bed I see me I see her down the hall wow I see her turn and look and I'm watching myself and I'm amazed at how much more brilliant and how much more wondrous the colors were of the things that were around me and so many things that that I that had been in this bedroom for as long as I'd lived in the place that I'd never saw, and the way I was seeing it. And now, my watching her come down the hall, I watched her try to work on me. The guy was on the other end. The phone heard the explosion. He came straight over.
 
 [00:18:16] Art Bell:  
 Can you can you remember what you looked like on the bed?
@@ -201,13 +177,13 @@ Were you were you during this period of time conscious enough to be asking yours
 I was too amazed by it. Just an amazed. Yeah, I mean, it was just the most awesome, wondrous, curious, loving kind of thing I'd ever seen. That you know, I'd ever been a part of. It was the most wondrous thing. And this is, and what I'm describing are happens to everybody. It's not just uniquely Dannion Brinkley or the other 14 million people out there who've had one of these. But in the United States, the estimate, but more than 14 million people have had a near death experience and talked about it. Right. Okay, so it's not just me. This happens to us all. But I wasn't thinking that this guy was working on me. Now I'm paying attention to a lot more things then than I've ever paid attention I was in an ambulance, and this is-I was in an ambulance, and I had never been in the new truck-type ambulances before. It was like the same car that was the hearse. Then all of a sudden, you had a truck that was a paramedic. This is how it happened in the South. All
 
 [00:22:44] Art Bell:  
-Right, Danyon, we've got to hold it there. We're at the bottom of the hour, so you're in the ambulance, and we'll pick it up right there as we come back. All right. Thank you, stay right where you are, Danyon Brinkley, Mike. Twenty-four hours a day, because frequently people forget things until the last minute. One eight hundred five
+Right, Dannion, we've got to hold it there. We're at the bottom of the hour, so you're in the ambulance, and we'll pick it up right there as we come back. All right. Thank you, stay right where you are, Dannion Brinkley, Mike. Twenty-four hours a day, because frequently people forget things until the last minute. One eight hundred five
 
 [00:23:04] Dannion Brinkley:  
 Six two six four three eight.
 
 [00:23:06] Art Bell:  
-Back now to Danyon Brinkley. Danyon, welcome back.
+Back now to Dannion Brinkley. Dannion, welcome back.
 
 [00:23:10] Dannion Brinkley:  
 Great to be back.
@@ -285,16 +261,10 @@ Okay, but you saw the physical form of your own hand.
 Oh yes, absolutely. I mean, and it was there. I could literally almost see through it, but I could see that it existed. The the ethereal body that I had a body and I was in one, and the one that I just left. You could have it. I didn't care about where it was. They were rushing it to the hospital. They were sticking needles in it. They were pounding on it. They just they they say they resuscitated me. Some say that they didn't. Then they lost me again. Another fifteen minutes has passed, and they covered me with a sheet and roll me into a little room next to the emergency room and turn the light out. I filled out the papers and left them on the top, and they turned the light out because they were busy that night. In the this was a medical university. They were busy that night in the hospital. So that's what's going on while they're rushing me to the to the hospital in the ambulance. But I'm in this place where this being comes. I don't know all that stuff. Those are stories that were told to me by the doctors and the people that were there. I don't I don't know any of that. And then I'm in this place and I am watching how how it it's alive and the light, this bright, brilliant light. I'm as much of a part of it. It is a it is a part of me. And I know this is where I came from. I know that this is the place I'm supposed to be, and this is where I came from. And I begin to watch as this is this happens. This being moves closer to me. being comes close to me. I feel this energy, this feeling about being surrounded and comfortable and loving. And these are the most important. This this perspective is the perspective that is in play. Then it's not my analytical, military-minded, rock and roll position. That's gone. That doesn't even exist as a in any format in what I'm going through. And then this being gets close to me. All of a sudden, I start feeling all the childlike feelings that you feel as a kid. And then I start forming opinions about them, like in the young adulthood or teenage years, or no, in an adolescence, you form opinions about what you like and what you dislike. But all of a sudden, I have a panoramic life review, 360-degree panoramic life review. Literal of everything I had ever seen, ever gone through, ever touched, had ever happened, everything. When all of a sudden, as I'm watching all of this and I'm living it, I'm not only experiencing my entire life from birth to the day I got struck by lightning. I am watching it from an overview, and I'm also observing it. It's as though I'm three perspectives looking at it. This was wild. This was pretty wild for me, Art. I had it wild
 
 [00:31:12] Art Bell:  
-For anybody, but Danyon. Considering how you described your earlier life, did you, as you reviewed your life in almost three dimensions, I guess, guilt, anger,
+For anybody, but Dannion. Considering how you described your earlier life, did you, as you reviewed your life in almost three dimensions, I guess, guilt, anger,
 
 [00:31:24] Dannion Brinkley:  
-Revulsion. Oh,
-
-[00:31:29] Unknown Speaker 1:  
-Art.
-
-[00:31:31] Dannion Brinkley:  
-It hasn't even started getting good to you yet. Wait to hear this next part, and remember, this is going to happen to you too. Everybody that's listening, this is not just one guy from South Carolina. I mean, this is just one guy from South Carolina. But this is how you leave this world too. Not care what anybody tells you. This is the way your mom will, your dad will, your brothers and your sisters will. This is how. This is how. This is the way you leave this world. So, not only did I see and feel everything I went through, I literally became every person that I had ever encountered in my life, and I got to feel the direct results of my interaction between me and those people. I now I not only got to feel the anger, frustration, humiliation, pain, literally horror, that I inflicted on thousands of people, you know, in lots of different countries and lots of different places. In that, in that 25 years, that it was awesome to me. It was the most humiliating pain, but the humiliation was not so much in that in in that I had done it, but I got to feel. That tells me there's justice and there's fairness and there's righteousness and there is a day of judgment. But guess who judges you? You judge you. It's you who looks at you. You mean people think that there's a God or a devil or they're going to be judged by by a force outside of themselves? They're making a mistake.
+Revulsion. Oh, listen, it hasn't even started getting good to you yet. Wait to hear this next part, and remember, this is going to happen to you too. Everybody that's listening, this is not just one guy from South Carolina. I mean, this is just one guy from South Carolina. But this is how you leave this world too. Not care what anybody tells you. This is the way your mom will, your dad will, your brothers and your sisters will. This is how. This is how. This is the way you leave this world. So, not only did I see and feel everything I went through, I literally became every person that I had ever encountered in my life, and I got to feel the direct results of my interaction between me and those people. I now I not only got to feel the anger, frustration, humiliation, pain, literally horror, that I inflicted on thousands of people, you know, in lots of different countries and lots of different places. In that, in that 25 years, that it was awesome to me. It was the most humiliating pain, but the humiliation was not so much in that in in that I had done it, but I got to feel. That tells me there's justice and there's fairness and there's righteousness and there is a day of judgment. But guess who judges you? You judge you. It's you who looks at you. You mean people think that there's a God or a devil or they're going to be judged by by a force outside of themselves? They're making a mistake.
 
 [00:32:57] Art Bell:  
 You know, Dannion, even those of us who've not had death experiences-I'm calling yours a death experience. We all, as we begin to get older, begin to judge ourselves. I think we start to review, as a natural course, our life.
@@ -382,30 +352,24 @@ Much the same?
 Yes. And so will everyone else. The way I'm describing is the way it happened. Okay.
 
 [00:43:10] Art Bell:  
-All right. Hold it. That's the place to hold it. When we come back, we'll go down the Scallion alley a little bit here and see what can say about that. Danyon Brinkley is my guest in South Carolina. You're listening to the CBC Radio Network.
+All right. Hold it. That's the place to hold it. When we come back, we'll go down the Scallion alley a little bit here and see what can say about that. Dannion Brinkley is my guest in South Carolina. You're listening to the CBC Radio Network.
 
 [00:43:33] Ross Mitchell:  
 Card line at 702-727-1295. At 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:43:54] Art Bell:  
-My
-
-[00:43:54] Art Bell:  
-Guest is Dannion Brinkley. If you have missed the first hour, there's no way I can encapsulate it for you properly. Dannion Brinkley is known to you by reputation worldwide. He lives in South Carolina.
+My guest is Dannion Brinkley. If you have missed the first hour, there's no way I can encapsulate it for you properly. Dannion Brinkley is known to you by reputation worldwide. He lives in South Carolina.
 
 When he was a young man, he was bad man.
 
 [00:44:14] Art Bell:  
-Rough youngster, and then he went to Vietnam and did a lot of things that he, I believe, regrets now. Then he had two, what I call death experiences. One after being struck by lightning, which took many months to recover from, was really the first study done by Raymond Moody, and later a second death experience during open heart surgery. We're talking about it. We'll be back to him in just a moment. New technology is one of my favorite things, as you know. And seven two. Back now to South Carolina and Danyon Brinkley. Danyon, you're on the air again. I mentioned prior to the hour, Gordon Michael Scallion. When you had the experiences you had, and I don't know whether it was one or both times. Well, first let me say this: I followed Gordon, and his predictions are made in an interesting way. He'll talk of three television screens he sees, one more brightly than the other. The most likely future course for the events that he's portrayed on these screens, and he has become more and more specific lately. Danyon predicting a series of earth-changing events, and frankly, his hit rate, damn it all, appears to be too close for comfort. Is the or the words I would use? A recent earthquake, well, one in Japan, eight point oh, north of Japan, then another one in the Indian Ocean, Pacific Ocean region that he has just predicted. Should this cycle continue, horrendous things are predicted. Did you see any of the same sort of thing, or in in any way?
+Rough youngster, and then he went to Vietnam and did a lot of things that he, I believe, regrets now. Then he had two, what I call death experiences. One after being struck by lightning, which took many months to recover from, was really the first study done by Raymond Moody, and later a second death experience during open heart surgery. We're talking about it. We'll be back to him in just a moment. New technology is one of my favorite things, as you know. And seven two. Back now to South Carolina and Dannion Brinkley. Dannion, you're on the air again. I mentioned prior to the hour, Gordon Michael Scallion. When you had the experiences you had, and I don't know whether it was one or both times. Well, first let me say this: I followed Gordon, and his predictions are made in an interesting way. He'll talk of three television screens he sees, one more brightly than the other. The most likely future course for the events that he's portrayed on these screens, and he has become more and more specific lately. Dannion predicting a series of earth-changing events, and frankly, his hit rate, damn it all, appears to be too close for comfort. Is the or the words I would use? A recent earthquake, well, one in Japan, eight point oh, north of Japan, then another one in the Indian Ocean, Pacific Ocean region that he has just predicted. Should this cycle continue, horrendous things are predicted. Did you see any of the same sort of thing, or in in any way?
 
 [00:46:17] Dannion Brinkley:  
 Oh yeah, I mean I know Gordon Michael. I think he's terrific. A lot of that stuff I I don't focus so much on earthquakes. See, here's what happened to me, Art. After I had the panoramic life review and the being of light. I travel with this being of light to a place that were like crystal cities. The only way I could describe them. I went into this building that was the most magnificent, most wondrous thing I'd ever seen in my life. I mean, I marvelled at what it was built of. It was built of glass, and it radiated. And as I was there, I came before these twelve beings. First, there was nothing, no one else there but me, and then these twelve magnificent beings in front of me. And as I watched each of these beings, they transmitted to me in a box, what I would call a video box, much like Michael is Gordon Michael is describing. It would come at me from each of these beings. It would send its own box, and the box would open up, and I would look in. And then all of a sudden, I was back sudden, I was back in physical reality. I was living these events. I was watching things go on. Like in 1975, I said that there would be a nuclear accident in the Soviet Union in 1986, and then there would be a second nuclear accident in 1995 between Norway and between Russia and Norway. And I said there would be an economic collapse of America, and it would come in the in ' 94 to ' 96. And I said America would go to war, and the Soviet Union would collapse in 1989, and that America would go to war in the first weeks of August of 1990, and it would be called Storm something, and would be in the Middle East. And I mean, on and on and on and on and on. One of the things that also is that as America moves into economic instability, that there will be a series of major earthquakes worldwide.
 
 [00:48:06] Art Bell:  
-Right. I
-
-[00:48:07] Art Bell:  
-Want to stop you for a second. Your friend, in the introduction I read when we began the interview, said ninety-six out of one hundred and seventeen visions that you had have come true.
+Right. I want to stop you for a second. Your friend, in the introduction I read when we began the interview, said ninety-six out of one hundred and seventeen visions that you had have come true.
 
 [00:48:17] Dannion Brinkley:  
 Now, now remember where this came from.
@@ -494,46 +458,40 @@ I
 [00:53:32] Art Bell:  
 Doubt I could based on what you told me. I am a talk show host. I haven't died. I haven't had a, thanks, an NDE or a death experience. I haven't seen what Gordon says he's seen. But I've been doing this program or a form of it all night long for eleven years now, and I perceive that events, economic, political, social, all areas of human endeavor, right now, are accelerating, quickening, quickening, moving quickly toward. I don't know for.
 
-Well, okay, I don't know what I don't. I, you know, I
-
-[00:54:12] Art Bell:  
-Haven't seen that, but I
-
-[00:54:15] Art Bell:  
-Do perceive
-
-[00:54:16] Art Bell:  
-What I call a quickening. And then there's one other thing, and this is maybe a little on the negative side, but I'll run it by you very quickly, and and that is that remember the old movie *High and Mighty*? They're going from Honolulu to San Francisco, and in those days, you only had enough gas to get from point A to point B, not extra, so that by the time you're out in the mid-Pacific, past the halfway point, you reach what was called a point of no return, and that meant no matter what the heck happened to the aircraft, you had to go on. You're going on. You're sure as hell weren't going back because you didn't have enough gas to get back. So I kind of think that we passed that point. I feel that we passed that point of no return. Now that doesn't mean I think the end of the world's coming. It just means that I think that we're going to go on to whatever is next, and that it's not very far away.
+Well, okay, I don't know what I don't. I, you know, I haven't seen that, but I do perceive what I call a quickening. And then there's one other thing, and this is maybe a little on the negative side, but I'll run it by you very quickly, and and that is that remember the old movie *High and Mighty*? They're going from Honolulu to San Francisco, and in those days, you only had enough gas to get from point A to point B, not extra, so that by the time you're out in the mid-Pacific, past the halfway point, you reach what was called a point of no return, and that meant no matter what the heck happened to the aircraft, you had to go on. You're going on. You're sure as hell weren't going back because you didn't have enough gas to get back. So I kind of think that we passed that point. I feel that we passed that point of no return. Now that doesn't mean I think the end of the world's coming. It just means that I think that we're going to go on to whatever is next, and that it's not very far away.
 
 [00:55:16] Dannion Brinkley:  
-I agree 100. And I don't think that the time has passed. I think we're in it in 1975 and 76. In conversations that are recorded on cassettes, it's written down. It's in newspaper articles. I said that 1994 to 1996 would be the year that we would make the greatest impact, and to put our spiritual selves in order, and to really catch our breath. And I believe that we would do that. I believe that it's happening, and so we we have the ability to alter much of the future that's coming as powerful spiritual beings. And we must accept that place, and we must identify with that place. And the near death experience affords the greatest opportunity for people outside of religion and government and institutions to look at how and who we really are, to identify ourselves, to look at the death issue, to get past that, because this world is going to change. It's going to go as economically. It's going to go. going to go physiologically and environmentally because the shift and change is happening naturally, as well as that we are at a certain juncture in the growth process of the spiritual, physical dimension we call this life. All right, then I I'll just lay this out. Should these changes occur?
+I agree 100. And I don't think that the time has passed. I think we're in it in 1975 and 76. In conversations that are recorded on cassettes, it's written down. It's in newspaper articles. I said that 1994 to 1996 would be the year that we would make the greatest impact, and to put our spiritual selves in order, and to really catch our breath. And I believe that we would do that. I believe that it's happening, and so we we have the ability to alter much of the future that's coming as powerful spiritual beings. And we must accept that place, and we must identify with that place. And the near death experience affords the greatest opportunity for people outside of religion and government and institutions to look at how and who we really are, to identify ourselves, to look at the death issue, to get past that, because this world is going to change. It's going to go as economically. It's going to go. going to go physiologically and environmentally because the shift and change is happening naturally, as well as that we are at a certain juncture in the growth process of the spiritual, physical dimension we call this life.
 
-[00:56:36] Unknown Speaker 1:  
-That
+[00:56:31] Art Bell:  
+All right, then I'll just lay this out. Should these changes occur?
 
-[00:56:36] Dannion Brinkley:  
-Should. They are going to occur. Okay, when they occur. Yeah, now you're talking. When
+[00:56:35] Dannion Brinkley:  
+Not should. They are going to occur.
+
+[00:56:37] Art Bell:  
+Okay, when they occur.
+
+[00:56:39] Dannion Brinkley:  
+Yeah, now you're talking.
 
 [00:56:40] Art Bell:  
-They occur, I'll stick with your vocabulary here. Yeah. When they occur, a lot of people. I mean, it's like right now you're talking to a lot of
+When they occur, I'll stick with your vocabulary here. Yeah. When they occur, a lot of people. I mean, it's like right now you're talking to a lot of people who aren't going to be here.
 
-[00:56:52] Unknown Speaker 1:  
-People who aren't going to be here. Not
+[00:56:54] Dannion Brinkley:  
+Isn't that great?
 
-[00:56:55] Dannion Brinkley:  
-Great.
-
-[00:56:56] Unknown Speaker 1:  
-Yeah, not great. Lucky dog. Lucky dog.
+[00:56:55] Unknown Speaker 1:  
+Isn't that great? Lucky dogs. Lucky dogs.
 
 [00:56:58] Art Bell:  
-All right. So when you know laying it really out straight for them, and if somebody were to ask you, look, Danyon, tell me about death.
+All right. So when you know laying it really out straight for them, and if somebody were to ask you, look, Dannion, tell me about death.
 
 [00:57:07] Dannion Brinkley:  
 The greatest, most wondrous part in that number one, it doesn't happen. Number two, you know, as a powerful and mighty spiritual being, that in you what you're supposed to be doing and how you're supposed to be doing it, you know that, and most of us are doing that. The crisis comes in that we have been so driven into a fear-based psychology that death is some ultimate end, final judgment. You go to heaven and hell. That it is the greatest control mechanism and the greatest, the greatest hope ever put upon us. I recommend, and I say this all over. I lecture all over the world. I talk about it that if you go do hospice work, if you go and get yourself involved in this issue, put yourself in a place because you're going to be there anyway, but in a lot more turbulent times, you're going to find out how deeply powerful and spiritual you are. You're going to find out how to identify, how to deal with the issues going on, how to reduce stress in your life. That's what I write about. I mean, that's what all I talk about. As I see this stuff happening, it's not me trying to be the next prophet or the next guru. It's me trying to be a guy that sees the future, that watched it come true, that seen the ideals and how death and all the things that they showed me was so accurate. That I have to stand up and I have to defend and talk to my generation because we are the ones that'll make the difference. Here comes ' 96 an election year. What is the number one issue? Managed care, health care. I'm supposed to think that that crowd that I saw 20 years ago didn't know what they were talking about when I'm watching it happen on CNN today. Raymond and I used to sit and be awfully amazed. It's always amazed me. You know, I'm not. This stuff happened 20 years ago, and I just happened to remember it and write it down, and it's indelibly placed in my mind. You can trust that.
 
 [00:59:12] Art Bell:  
-All right, here's here's that. How would you deal with this, based on what you've told us about death so far? It's from Rick who says you're an incredible guy. Could you please ask Danyon how you explain the near-death experiences of those who claim to have gone to hell and back?
+All right, here's here's that. How would you deal with this, based on what you've told us about death so far? It's from Rick who says you're an incredible guy. Could you please ask Dannion how you explain the near-death experiences of those who claim to have gone to hell and back?
 
 [00:59:31] Dannion Brinkley:  
 I would have it easy. You have about three percent of the people who have near-death experiences that a lot of that have hellish experiences. Now, I don't, I don't, I mean, if anybody was going to hell, I would have been going. I can promise you that, pal. And if I didn't go, the odds of most people listening to this broadcast are slim to none. I'll get, I can cover that issue right off the top. The next point is that people who have hellish experiences-I'm not saying that they don't happen-but a lot of people who are describing near death experiences aren't are having are having shock reaction. They're having hallucinations. Yes, they're going through shock of chemicals. They're going through anesthesia shock. They're having a temporal lobe seizure. They're having a frontal lobe seizure. They have an oxygen brain deprivation. We're having the things that a lot of medical a lot of people in medicine are saying that are the complete explanation of the near death experience. Okay, I agree and I believe in that. I mean, I've looked at this process and watched it and gone back and studied myself and talked to people because when you when you speak about people trusting you talking about the value of life and death, then you better not. You better speak with an open, honest place and you better check it and look at it for yourself. You better be honest with them because if the stuff that the panoramic life reviews in place, then you're looking at how you're affecting the lives of people, and that I will be each of them. And people better believe I'm careful with what I'm telling them.
@@ -544,20 +502,17 @@ But look, you've seen-I'll bet you've seen the physician on television who I for
 [01:01:41] Dannion Brinkley:  
 Last. Yeah. The dead side bonds breaking down, causing endorphin release. The tunnel comes from neuro, neuro, the neurochemical nature of the brain, sparking and reacting.
 
-[01:01:52] Unknown Speaker 1:  
-Yeah, yeah,
-
-[01:01:53] Unknown Speaker 6:  
-Yeah.
+[01:01:52] Art Bell:  
+Yeah, yeah, yeah.
 
 [01:01:53] Dannion Brinkley:  
-Oxygen brain
+Oxygen brain deprivation.
 
-[01:01:53] Unknown Speaker 1:  
-Deprivation. Yeah, you've got it.
+[01:01:54] Art Bell:  
+Yeah, you've got it.
 
 [01:01:55] Dannion Brinkley:  
-Yeah, our temporal seizures or frontal seizures. I look at all of those. I mean, I look at them. I've looked at them and talked to people who who are describing near death experiences that are having anesthesia reaction and hallucinating. I mean, I mean, I'm watching this. I go through it a lot of times in my hospice work with people who are in their final hours of being alive, and I'm sitting there next to him. I'm watching this happen. There is a stark difference between the two. I believe that we have a biological, neurological shutdown, and a lot of these things that are described occur. But a near-death experience is complete, completely different. Because you can hear people who say they've had these type of experiences, but the transformative nature of the near-death experience and the true event is so awesome and so transforming that these people come back not afraid of dying, not only looking at their lives but growing spiritually, becoming hospice volunteers, changing their whole way as a person who had one of these experiences that are hellish or that was an hallucination or apoplectic shock or any of these types of things. They're just going about their life and just deal with it as nothing occurred. That is the greatest point, and the panoramic life review is as though your life passes before you. Which I know in drowning victims, it's a very common thing to have your life pass before you as you begin to breathe water into your lungs or what appears to be that.
+Yeah, our temporal lobe seizures or frontal lobe seizures. I look at all of those. I mean, I look at them. I've looked at them and talked to people who who are describing near death experiences that are having anesthesia reaction and hallucinating. I mean, I mean, I'm watching this. I go through it a lot of times in my hospice work with people who are in their final hours of being alive, and I'm sitting there next to him. I'm watching this happen. There is a stark difference between the two. I believe that we have a biological, neurological shutdown, and a lot of these things that are described occur. But a near-death experience is complete, completely different. Because you can hear people who say they've had these type of experiences, but the transformative nature of the near-death experience and the true event is so awesome and so transforming that these people come back not afraid of dying, not only looking at their lives but growing spiritually, becoming hospice volunteers, changing their whole way as a person who had one of these experiences that are hellish or that was an hallucination or apoplectic shock or any of these types of things. They're just going about their life and just deal with it as nothing occurred. That is the greatest point, and the panoramic life review is as though your life passes before you. Which I know in drowning victims, it's a very common thing to have your life pass before you as you begin to breathe water into your lungs or what appears to be that.
 
 [01:03:18] Art Bell:  
 So in other words, you would just have to say to that doctor, " Sounds good, but listen, lady,
@@ -566,76 +521,49 @@ So in other words, you would just have to say to that doctor, " Sounds good, but
 Control freak doctors who become gods themselves, so to speak, because they live in life and death. it's the nature of the profession.
 
 [01:03:46] Art Bell:  
-Danyon, bottom of the hour, rest. We'll be right back to you. My guest is Danyon Brinkley, and we'll both be back, I think, in a moment.
+Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
 
 [01:04:07] Ross Mitchell:  
-Talk on the FM you best. We're Talk
-
-[01:04:15] Unknown Speaker 7:  
-One
-
-[01:04:17] Caller 1:  
-And Two, WTAC.
+Talk on the FM? You bet. We're Talk 102, [inaudible].
 
 [01:05:19] Unknown Speaker 8:  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
 
 [01:05:37] Unknown Speaker 9:  
-I'm Sean Kim. Life is no lullaby for children growing up in poverty. And children are the largest group of Americans living in poverty. But this is a problem we can solve. Programs that provide kids with proper medical care, balanced meals, and counseling are truly making a difference. Become part of the solution. Volunteer now. You don't need any special skills. Just a desire to help children. For more information, call one eight hundred six children. Change the world of a child, and you change the world. A public service
+I'm Sean Kim. Life is no lullaby for children growing up in poverty. And children are the largest group of Americans living in poverty. But this is a problem we can solve. Programs that provide kids with proper medical care, balanced meals, and counseling are truly making a difference. Become part of the solution. Volunteer now. You don't need any special skills. Just a desire to help children. For more information, call one eight hundred six children. Change the world of a child, and you change the world. A public service announcement coming in.
 
-[01:06:14] Unknown Speaker 10:  
-Announcement
-
-[01:06:15] Caller 1:  
-Coming in.
-
-[01:06:18] Dannion Brinkley:  
-I
-
-[01:06:20] Caller 1:  
-Want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid. More people die each year from cigarette related diseases than from illegal drugs, murders, suicide, car accidents, and AIDS combined. It's time to do something about it.
+[01:06:18] Unknown Speaker 25:  
+I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid. More people die each year from cigarette related diseases than from illegal drugs, murders, suicide, car accidents, and AIDS combined. It's time to do something about it.
 
 [01:07:16] Unknown Speaker 11:  
-A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call one eight hundred three four one six six nine nine. That's one eight hundred three four one six six nine nine. Coverage is available in most states. This
-
-[01:08:21] Unknown Speaker 12:  
-Is
+A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call one eight hundred three four one six six nine nine. That's one eight hundred three four one six six nine nine. Coverage is available in most states.
 
 [01:08:21] Unknown Speaker 13:  
-Danielle Lynn, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
+This is Danielle Lynn, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
 
 [01:08:37] Unknown Speaker 11:  
-Every Saturday and Sunday morning at ten Pacific time, Danielle Lynn will educate you on a variety of health topics. Listen in on Talk Radio Network. I'm
+Every Saturday and Sunday morning at ten Pacific time, Danielle Lynn will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Caller 1:  
-Fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
+[01:09:00] Unknown Speaker 26:  
+We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
 [01:09:17] Unknown Speaker 14:  
-Brought to you by
+Brought to you by this station and the National Association of Broadcasters.
 
 [01:09:23] Unknown Speaker 11:  
-This station and the National Association of Broadcasters. You're listening to Coast to Coast AM here on Talk 102. This
+You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:27] Unknown Speaker 15:  
-Hour of artbell
-
-[01:09:32] Caller 1:  
-Was recorded for rebroadcast at this time. Please
+This hour of Art Bell was recorded for rebroadcast at this time. Please do not call.
 
 [01:09:44] Ross Mitchell:  
-Free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network. Certainly
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network. Certainly
 
 [01:10:14] Art Bell:  
-Is. Good morning. I guess you know by now. My guest from South Carolina, near Columbia, actually is Dannion Brinkley. This should say it all. It's a fax from Carol and Mesa. Fantastic program, Danyon, you're amazing. I want to thank you for being there to educate people. You're doing a truly marvelous service for mankind and planet Earth. Saw the TV movie about your life a few weeks back and thought it was great. Learned an awful lot about who and what Danyon Brinkley is. You certainly are an anomaly. Interesting, an anomaly. I guess he is, isn't he? And he'll be right back. Listen, if you suffer from pain, not the kind that Daniel, Danyon rather, counsels for generally, but the more minor stuff, rheumatism, arthritis, joint pain, that kind of thing, there is now liquid aspirin. Whoever told you you had to take aspirin, two of them, and call me in the morning, whatever the line is, was wrong. This is liquid aspirin. It doesn't have to go into your digestive system. You can spray it right where it hurts, and it's just about miraculous. Actually, it's just aspirin in liquid form. It's called Laprina. Why somebody did not invent it 50 years ago, I don't know, but it's here now. The people at Health Naturally can sell it to you. In fact, if you ask, they'll tell you how you can get an even better bargain price. Call Health Naturally for Laprina at one eight hundred three zero eight four five six five. one eight hundred three zero eight four five six five one other item, and that is the secret of making money. Most people know it's having it to begin with, or maybe having a rich relative die and leaving you a big bundle. Short of that, if you want to make it yourself, you've got to invest. You've got to have something to make some. Then you've got to invest it profitably, and that means the right business in the right time. Those who wait are generally, it's you know like the big one that got away. This might be that microtech telecommunications, an eighty two hundred dollar investment, not in licensed lotteries or something like that, but in actually establish telecommunications facilities in cities across America. Many of them already built could return to you twenty, thirty, forty thousand dollars or more, plus a yearly income for the rest of your life, and could go right into your IRA or retirement plan, if you will. It is though an investment. That means an up and downside. Why they call it an investment? We'll send you a free video cassette. It'll explain all about it. Sit down, watch it, decide for yourself. The call and the video cassette are free. You can call twenty four hours a day, including right now. One eight hundred four four four one zero four nine. That's one eight hundred four four four one zero four nine. And I've been bad. I know. I don't have the lines open yet. I've got one. I've actually got a lot of faxes here, but one I've got to ask Danyan about immediately, and that is, you apparently have had a vision recently. Told Danyan, according to this fax, something about the secrets or evidence of Atlantis found hidden in the tomb of Ramses II in Egypt. That's a question from Lexington, Kentucky. What do you? Is there
-
-[01:14:00] Art Bell:  
-Something to that, Danyan?
+Is. Good morning. I guess you know by now. My guest from South Carolina, near Columbia, actually is Dannion Brinkley. This should say it all. It's a fax from Carol and Mesa. Fantastic program, Dannion, you're amazing. I want to thank you for being there to educate people. You're doing a truly marvelous service for mankind and planet Earth. Saw the TV movie about your life a few weeks back and thought it was great. Learned an awful lot about who and what Dannion Brinkley is. You certainly are an anomaly. Interesting, an anomaly. I guess he is, isn't he? And he'll be right back. Listen, if you suffer from pain, not the kind that Daniel, Dannion rather, counsels for generally, but the more minor stuff, rheumatism, arthritis, joint pain, that kind of thing, there is now liquid aspirin. Whoever told you you had to take aspirin, two of them, and call me in the morning, whatever the line is, was wrong. This is liquid aspirin. It doesn't have to go into your digestive system. You can spray it right where it hurts, and it's just about miraculous. Actually, it's just aspirin in liquid form. It's called Laprina. Why somebody did not invent it 50 years ago, I don't know, but it's here now. The people at Health Naturally can sell it to you. In fact, if you ask, they'll tell you how you can get an even better bargain price. Call Health Naturally for Laprina at one eight hundred three zero eight four five six five. one eight hundred three zero eight four five six five one other item, and that is the secret of making money. Most people know it's having it to begin with, or maybe having a rich relative die and leaving you a big bundle. Short of that, if you want to make it yourself, you've got to invest. You've got to have something to make some. Then you've got to invest it profitably, and that means the right business in the right time. Those who wait are generally, it's you know like the big one that got away. This might be that microtech telecommunications, an eighty two hundred dollar investment, not in licensed lotteries or something like that, but in actually establish telecommunications facilities in cities across America. Many of them already built could return to you twenty, thirty, forty thousand dollars or more, plus a yearly income for the rest of your life, and could go right into your IRA or retirement plan, if you will. It is though an investment. That means an up and downside. Why they call it an investment? We'll send you a free video cassette. It'll explain all about it. Sit down, watch it, decide for yourself. The call and the video cassette are free. You can call twenty four hours a day, including right now. One eight hundred four four four one zero four nine. That's one eight hundred four four four one zero four nine. And I've been bad. I know. I don't have the lines open yet. I've got one. I've actually got a lot of faxes here, but one I've got to ask Dannion about immediately, and that is, you apparently have had a vision recently. Told Dannion, according to this fax, something about the secrets or evidence of Atlantis found hidden in the tomb of Ramses II in Egypt. That's a question from Lexington, Kentucky. What do you? Is there something to that, Dannion?
 
 [01:14:02] Dannion Brinkley:  
-Well, let me do this one first. First, for the person, the lady from Mesa, Arizona. Mesa, I guess
-
-[01:14:08] Unknown Speaker 16:  
-Arizona.
+Well, let me do this one first. First, for the person, the lady from Mesa, I guess Arizona.
 
 [01:14:09] Art Bell:  
 Arizona, yes.
@@ -680,13 +608,13 @@ If somebody who's still they
 Would be dead now. I believe. See, I believe that a lot of this stuff is still being contained. There's, you know, there's so much of the stuff that is being contained. What the fun part is that I didn't have sense enough 20 years ago to know the difference. I just describe what I saw, what would happen, and I've watched how after 20 years the scenarios create themselves. I believe that there there is groups of conspiracies trying to retain and keep the information. I have absolutely no question that one of the greatest supporters and believers in Gordon Michael Scallion is the Federal Emergency Preparedness Act. After I read what the Federal Emergency Preparedness Act is, I know
 
 [01:19:07] Dannion Brinkley:  
-It is somebody who knows that all this stuff is going to happen. Yep, they know the same thing that Gordon Michael's saying, that Danyon Brinkley's saying, that fifty other people out there in the world are saying. I came across it when I was dead. You know, that's when I came across this information to people, and they would say, you know, I wasn't out ranting and raving about the the predictions, because my concept of being able to look into the future was based on the fact that that would give me no place to run, that I would have to stay stick and do what I was appointed and what I was told to do to get it done. And I never looked at being a prophet as a very, very you know, I never had a good effect on that. You know, I these
+It is somebody who knows that all this stuff is going to happen. Yep, they know the same thing that Gordon Michael's saying, that Dannion Brinkley's saying, that fifty other people out there in the world are saying. I came across it when I was dead. You know, that's when I came across this information to people, and they would say, you know, I wasn't out ranting and raving about the the predictions, because my concept of being able to look into the future was based on the fact that that would give me no place to run, that I would have to stay stick and do what I was appointed and what I was told to do to get it done. And I never looked at being a prophet as a very, very you know, I never had a good effect on that. You know, I these
 
 [01:19:54] Art Bell:  
 Are I guess these are just words. I don't know whether you call it prophecy or things that you relate that are coming because visions you had.
 
 [01:20:00] Dannion Brinkley:  
-Yeah, this is what I see as the future, and what Mike, what Gordon, isn't the idea? I know. Who is somebody who knows that all this stuff is going to happen? You know, they know the same thing that Gordon Michael's saying that Danyon Brinkley is saying that fifty other people out there in the world came across this information. All right, and it's stayed with me. It keeps coming true. Well, I have a much higher security clearance than I've got. Well, what? So that's how I came about it, and I've watched it come true. We have the ability to change. We must watch. We must watch Bosnia. Bosnia is the position where the the the war between religions begins, Muslim and Islam. We must watch this, and we must be strong in our spiritual way we look at it, and we must keep our consciousness and look at it as a as an issue of this country that really affects its moral, mental, physical, spiritual fiber. It could be World War Three is what it could be, or it could be the beginning that that's where World War One started, World War Two started. We can affect change in those things. We can have conscious thoughts about these things.
+Yeah, this is what I see as the future, and what Mike, what Gordon, isn't the idea? I know. Who is somebody who knows that all this stuff is going to happen? You know, they know the same thing that Gordon Michael's saying that Dannion Brinkley is saying that fifty other people out there in the world came across this information. All right, and it's stayed with me. It keeps coming true. Well, I have a much higher security clearance than I've got. Well, what? So that's how I came about it, and I've watched it come true. We have the ability to change. We must watch. We must watch Bosnia. Bosnia is the position where the the the war between religions begins, Muslim and Islam. We must watch this, and we must be strong in our spiritual way we look at it, and we must keep our consciousness and look at it as a as an issue of this country that really affects its moral, mental, physical, spiritual fiber. It could be World War Three is what it could be, or it could be the beginning that that's where World War One started, World War Two started. We can affect change in those things. We can have conscious thoughts about these things.
 
 [01:21:11] Art Bell:  
 What do you think the most likely outcome there is?
@@ -710,7 +638,7 @@ Why?
 Yeah, because there because somewhere along the line, the line, art somewhere in this this grand scheme, the art of free will came into play. That the art of free will that was never conceived that we ourselves would would try to maintain a certain existence out of fear or out of control, so in two ways that we would be afraid of leaving here. I think that that still baffles the spiritual side. I think that they can't figure out what in the hell locks us here, or those people who try to control other people. But also in this, only the greatest of the spiritual beings come into this system. These are the great fighters. These are the great champions. Everyone who's listening to this program is an old ancient, powerful spiritual being with history and heritage and greatness and grandeur, and they give all that up and they separate from it and they come within these bodies to work out an existence that somehow benefits all of men, kind, all of spiritual kind, and keeps in the way that the systems of evolution it keeps broadening the horizons of the ability to the consciousness to comprehend or God, whatever that is. When people ask me, " Is did I see God?" I would know God if I've seen God, seen where God lived and felt that presence of that loving nature. Daniel, Daniel, let me stop you. What? If I don't, if I don't make calls? Okay, Okay, I'm sorry. I'm in trouble. I'm sorry.
 
 [01:23:19] Art Bell:  
-No, no. Let's take a few. Let's let a few people ask you questions. East of the Rockies, someplace or another. You're on the air with Danyon Brinkley. Where are you calling from?
+No, no. Let's take a few. Let's let a few people ask you questions. East of the Rockies, someplace or another. You're on the air with Dannion Brinkley. Where are you calling from?
 
 [01:23:28] Caller 2 (Mike):  
 From Minneapolis.
@@ -719,7 +647,7 @@ From Minneapolis.
 Minneapolis. Yes. Yes. KSPP.
 
 [01:23:31] Caller 2 (Mike):  
-Yes, sir. Thank you so much, Danyon.
+Yes, sir. Thank you so much, Dannion.
 
 [01:23:34] Art Bell:  
 Your name?
@@ -733,16 +661,16 @@ I have read the book *Embraced by the Light*, by Betty, Betty, Betty Eadie or Ed
 We're different, Mike. I don't have a lot of religion as I attach to it. Minor, clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is saved by the light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you you understand the spiritual side of yourself as we deal with what the future holds.
 
 [01:24:29] Caller 2 (Mike):  
-Okay, I was just curious on what you did think of the Bible. Are we living, Reverend?
+Okay, I was just curious on what you did think of the Bible. Are we living revelations?
 
 [01:24:33] Dannion Brinkley:  
-Oh, I like the Bible. Do
+Oh, I like the Bible.
 
-[01:24:35] Unknown Speaker 1:  
-Ya?
+[01:24:34] Art Bell:  
+Do you?
 
-[01:24:36] Dannion Brinkley:  
-Yeah, it's fun. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual of thank you. All right, caller, thank you. You pose. I'm
+[01:24:35] Dannion Brinkley:  
+Yeah, it's [inaudible]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual of thank you. All right, caller, thank you. You pose. I'm
 
 [01:25:33] Art Bell:  
 Going to follow up on that caller's question. You mentioned Betty Eadie.
@@ -774,35 +702,26 @@ Were you were you favored by your family?
 [01:26:54] Dannion Brinkley:  
 Well, I think they liked me pretty well, but you know, they knew what kind of kid I was. Well, a lot of people are met by their relatives. Yes, are met by someone. Angels come to them. I've had people who I know weren't hallucinating who breathe their last breath and talk to me about angels or their mom or the person that they would most need to come to them to help them know it was a safe journey. And I've heard them describe angels and their moms and beings of light. And I've been here for seventeen years and a hundred and fifty people and families in dealing with these issues. And I write about them. And in dealing with the issues, I I have to say that there's some things about how people look at stuff. Because Betty, I like Betty Eadie. I mean, I like her. A lot of that stuff I don't quite go along with. But you look at Betty, knowing that she was an Indian raised in a Catholic mission where they beat it into you, then became a Mormon, you know, trying to find a religious context to put it in, and hers is a description of all of that. I mean, I can't say that it's different from me, but I'm going to stick with what I say.
 
-[01:28:06] Unknown Speaker 1:  
-All right, well, good enough.
+[01:28:06] Art Bell:  
+All right, well, good enough. West of the Rockies, you're on the air with Dannion Brinkley. Hi.
 
-[01:28:07] Art Bell:  
-West of the Rockies, you're on the air with Dannion Brinkley. Hi. I'm
-
-[01:28:10] Unknown Speaker 1:  
-On the air.
+[01:28:10] Caller 3 (Paul):  
+I'm on the air?
 
 [01:28:11] Art Bell:  
-On the air, you are. Yes, turn your radio off. Call the Wild Card Line, area 702-727-1295. Well, we've got to do that. The one thing we can't do is give last names on the air. So
+On the air, you are. Yes, turn your radio off. Call the Wild Card Line, area 702-727-1295. Well, we've got to do that. The one thing we can't do is give last names on the air, so...
 
-[01:28:23] Unknown Speaker 1:  
-Your name, Jim West.
+[01:28:23] Caller 3 (Paul):  
+[inaudible] give my last name.
 
 [01:28:24] Art Bell:  
-Oh, I'm sorry.
-
-[01:28:25] Unknown Speaker 1:  
-You're Paul Ware.
+Oh, I'm sorry. You're Paul where?
 
 [01:28:26] Caller 3 (Paul):  
 I'm in La Crosse, Wisconsin.
 
 [01:28:28] Art Bell:  
-Oh, La Crosse. Okay. Hi,
-
-[01:28:29] Dannion Brinkley:  
-Paul.
+Oh, La Crosse. Okay. Hi, Paul.
 
 [01:28:30] Unknown Speaker 1:  
 Right line and all that there. Yes, you're on.
@@ -822,7 +741,7 @@ Thank you. This has always been a science bug, and I was wondering if you know w
 Slipping in this one simple phrase: parallel universes, antimatter to exist, Paul. You must be defining a parallel universe. All right. Well, there are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how how very specific and defined that this integrated universe operates. All right, here's a really good one for you. Then,
 
 [01:31:40] Art Bell:  
-Do you think do you think possible, Danyon, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough? And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to. Suddenly make that breakthrough, and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
+Do you think do you think possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough? And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to. Suddenly make that breakthrough, and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
 
 [01:32:50] Unknown Speaker 1:  
 Oh, of course I will. In fact, I was trying to. You don't want to do another hour, do you, Dan?
@@ -831,19 +750,7 @@ Oh, of course I will. In fact, I was trying to. You don't want to do another hou
 Yeah, I'll do another hour.
 
 [01:32:58] Art Bell:  
-You do another half hour.
-
-[01:32:59] Unknown Speaker 1:  
-All right, well,
-
-[01:33:01] Dannion Brinkley:  
-You know,
-
-[01:33:01] Unknown Speaker 1:  
-If you are going to do a half hour, you might as well do an hour. You
-
-[01:33:06] Dannion Brinkley:  
-Shouldn't do just half hours. You can do another hour standing on your head.
+You do another half hour. All right, well, you know, if you are going to do a half hour, you might as well do an hour. You shouldn't do just half hours. You can do another hour standing on your head.
 
 [01:33:08] Unknown Speaker 1:  
 Okay,
@@ -861,55 +768,28 @@ But what I mean is, but we're going to get to talk to people. People are going t
 That's right. That's right. Okay, could it happen that you apparently heartbells suck someday?
 
 [01:33:20] Dannion Brinkley:  
-Oh,
-
-[01:33:20] Unknown Speaker 1:  
-It could break. Look at
-
-[01:33:20] Dannion Brinkley:  
-Remote healing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a as a therapeutic modality is into place, and and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true. I mean, a lot of people think that
+Oh, it's there now. Look at remote viewing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a as a therapeutic modality is into place, and and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true. I mean, a lot of people think that
 
 [01:34:01] Art Bell:  
-There are many people with this knowledge, Danyon, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.
+There are many people with this knowledge, Dannion, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.
 
 [01:34:13] Dannion Brinkley:  
-Oh, absolutely, they're doing it. I don't have any doubt about it. I'm full support that, like UFOs, and I never believed any of this kind of stuff. I never, you know, you couldn't get me. And I've been dead a couple of times, and I still didn't believe it. You know, the stuff about and all
+Oh, absolutely, they're doing it. I don't have any doubt about it. I'm full support that, like UFOs, and I never believed any of this kind of stuff. I never, you know, you couldn't get me. And I've been dead a couple of times, and I still didn't believe it. You know, the stuff about UFOlogies and all the mysteriologies, because when I worked in intelligence, it was so compartmentalized. Art, it was so compartmentalized that it would be sometimes ten years before I knew what I was doing when I was doing it there. I had, you know, it was need to know. I had one job. I didn't know what everybody else was doing, and there might have been thirty people there.
 
-[01:34:30] Unknown Speaker 1:  
-The
-
-[01:34:31] Dannion Brinkley:  
-Theories, because when I worked in intelligence, it was so compartmentalized. Art, it was so compartmentalized that it would be sometimes ten years before I knew what I was doing when I was doing it there. I had, you know, it was need to know. I had one job. I didn't know what everybody else was doing, and there might have been thirty people there.
-
-[01:34:48] Unknown Speaker 1:  
-All right, look.
-
-[01:34:51] Art Bell:  
-Well, seven minutes or something. Just rest, and we'll be back to you. All right. What a compelling interview. Danyon Brinkley is my guest from South Carolina, and yes, we'll lay heavily on the phones in the next hour, which we just squeezed from him. You're listening
-
-[01:35:09] Unknown Speaker 17:  
-To CBC. Oh,
-
-[01:35:12] Unknown Speaker 1:  
-My guest Brinkley. It is a rare, rare opportunity indeed for you to speak to him. And the phones just about entirely. So, Dannion, thank you first of all for staying another hour.
+[01:34:48] Art Bell:  
+All right, look. Well, seven minutes or something. Just rest, and we'll be back to you. All right. What a compelling interview. Dannion Brinkley is my guest from South Carolina, and yes, we'll lay heavily on the phones in the next hour, which we just squeezed from him. You're listening to CBC. Oh, my guest is Dannion Brinkley. It is a rare, rare opportunity indeed for you to speak to him. And the phones just about entirely. So, Dannion, thank you first of all for staying another hour.
 
 [01:35:33] Dannion Brinkley:  
-Thank you for having me.
+Thank you for having me on.
 
-[01:35:34] Unknown Speaker 1:  
+[01:35:34] Art Bell:  
 I squeezed pretty hard, but the
 
 [01:35:37] Dannion Brinkley:  
-And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kid. I would write for this kid. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives, in our everyday lives, it's going to come to that, isn't it? Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For for people who are not really paying attention to their spiritual selves and their their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old ten thousand a day are turning fifty years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from nineteen forty, eighty one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that it's not their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying by my books, but when you look at it, yeah. Let's
+And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kid. I would write for this kid. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives, in our everyday lives, it's going to come to that, isn't it? Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For for people who are not really paying attention to their spiritual selves and their their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old ten thousand a day are turning fifty years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from nineteen forty, eighty one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that it's not their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying buy my books, but when you look at it.
 
-[01:37:31] Unknown Speaker 1:  
-Do that for
-
-[01:37:31] Unknown Speaker 18:  
-A
-
-[01:37:32] Art Bell:  
-Second. I mean, in a hard way. I've been meaning to do that. Two things are coming up. One is you're going to Las Vegas. I know you are, right?
+[01:37:31] Art Bell:  
+Yeah, let's do that for a second. I mean, in a hard way. I've been meaning to do that. Two things are coming up. One is you're going to Las Vegas. I know you are, right?
 
 [01:37:39] Dannion Brinkley:  
 Yes.
@@ -924,37 +804,28 @@ I'm going to Las Vegas on the 20th for to deal with hospice and to talk about we
 I want to drag this from you. Where are you going to be and when? On the 20th. Do you know when? 20th.
 
 [01:38:09] Dannion Brinkley:  
-I'm in Las Vegas, and In Light Times magazine in Las Vegas is putting it on, and I don't know anything else about it. All right, all right. Well, we'll all have to find out then. Melanie
+I'm in Las Vegas, and In Light Times magazine in Las Vegas is putting it on, and I don't know anything else about it.
 
-[01:38:23] Unknown Speaker 1:  
-Does that.
+[01:38:19] Art Bell:  
+All right, all right. Well, we'll all have to find out then.
 
-[01:38:24] Dannion Brinkley:  
-I don't. All right. You know, I want to. I'm going there because of a group of people who are really interested in uplifting consciousness. I think that Las Vegas is a place that has a really high spiritual group of people in it. But when I was there, I went there for a show, and I never looked at it from any other point except to go in and do what I was doing and leave. But I went talking about the near death experience, and I realized that a lot of people who go to Las Vegas, the closest they get to spirituality is Lady Luck, and I lived through part of that in the early days, which is like *At Peace in the Light*, but in the early days, how I would use the perceptive capability that I gained out of this to do things like that, like I would be able to call blackjack, and I would bet on horses. I could deal with things that was alive, that were alive, or I couldn't do roulette or numbers, but I could do living things. I could tell win or what was going to win, or call bowling games and pins and what would be left, and people would bet on it.
-
-[01:39:26] Unknown Speaker 1:  
-All right,
+[01:38:23] Dannion Brinkley:  
+Melanie does that. I don't. All right. You know, I want to. I'm going there because of a group of people who are really interested in uplifting consciousness. I think that Las Vegas is a place that has a really high spiritual group of people in it. But when I was there, I went there for a show, and I never looked at it from any other point except to go in and do what I was doing and leave. But I went talking about the near death experience, and I realized that a lot of people who go to Las Vegas, the closest they get to spirituality is Lady Luck, and I lived through part of that in the early days, which is like *At Peace in the Light*, but in the early days, how I would use the perceptive capability that I gained out of this to do things like that, like I would be able to call blackjack, and I would bet on horses. I could deal with things that was alive, that were alive, or I couldn't do roulette or numbers, but I could do living things. I could tell win or what was going to win, or call bowling games and pins and what would be left, and people would bet on it.
 
 [01:39:26] Art Bell:  
-Look, I'm going to make you do it. Your two books, Saved by the Light, and your new book, At Peace in the Light. These I take it. What are they? By their book, Harper Collins. Harper Collins. Hardcover. Yeah. Well, I've got the hardback version of the new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
+All right, look, I'm going to make you do it. Your two books, Saved by the Light, and your new book, At Peace in the Light. These I take it. What are they? By their book, Harper Collins. Harper Collins. Hardcover. Yeah. Well, I've got the hardback version of the new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
 
-[01:39:49] Unknown Speaker 1:  
-Yeah. Yep. All right. That's good. That's good. Thank you very
+[01:39:48] Dannion Brinkley:  
+Yeah. Yep.
+
+[01:39:49] Art Bell:  
+All right. That's good. That's good.
 
 [01:39:51] Dannion Brinkley:  
-Much, Art.
+Thank you very much, Art. Thank everybody for listening. Thanks for going and buying my book.
 
-[01:39:52] Unknown Speaker 1:  
-Well, everybody
-
-[01:39:53] Dannion Brinkley:  
-For listening.
-
-[01:39:54] Unknown Speaker 1:  
-Thanks for going and buying my book. All right, west of the Rockies, you're
-
-[01:39:59] Art Bell:  
-On the air with Danyon Brinkley. Hello.
+[01:39:57] Art Bell:  
+All right, west of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [01:40:01] Caller 4 (Barbara):  
 Hi, Art. This is Barbara in Oregon.
@@ -963,7 +834,7 @@ Hi, Art. This is Barbara in Oregon.
 Barbara in Oregon.
 
 [01:40:05] Caller 4 (Barbara):  
-Hi, Danyon. Art, I want to thank you for being so open-minded and and and having people like Danyon on the on the on your show. Sure. Danyon, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, " what's the big deal with this book. And it sold a lot of copies. It sold a couple million copies. Yeah, I, I just, I wanted to thank you. There's, there's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the 60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
+Hi, Dannion. Art, I want to thank you for being so open-minded and and and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, " what's the big deal with this book. And it sold a lot of copies. It sold a couple million copies. Yeah, I, I just, I wanted to thank you. There's, there's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the 60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
 
 [01:41:21] Dannion Brinkley:  
 Happens to a lot of us, honey. It took
@@ -987,37 +858,19 @@ It moved me around a little bit, but my question has to do with my kids. What is
 You let them be *Saved by the Light*. It's a good place. And you sit down and get your children involved. Say, " Hey, look, guys, there's a little moral decay going on around here, but it's the opening voice before a great spiritual awakening. The more information in one and two page paragraphs that a a parent takes out and lays around the house. You know, look at Celestine prophecy. Look at books and information that you put around the house that's just opening up their conscious. Put a couple of tabloids around. Get something that's short that they can read and look to touch a spiritual nature. Because the moment that those are ancient and apostle spiritual beings as surely as they are your children, and your job is to give them as much open access to what is spiritual. So in other words, that experience. No, don't underestimate their ability to. Absolutely not. They rolled in. They're here for the same reason you're here, sister. They're here because they come to prepare for series of events that will occur after 2004 to 2014, I don't I don't really know what's going what's going to be all of that, Barbara. See, I don't know, but I know up to 2004 what's going to be happening. But by the year 2009, 10, or 11, we will be in a spiritual position so unique and so unfathomable by us at this point that it's useless to think about it. It's dealing with every day. The more information that these kids have about spirituality, not morality, because they live in a world where all that's kind of been pushed aside.
 
 [01:43:18] Art Bell:  
-What do you see between now and 2004, Barbara?
-
-[01:43:22] Unknown Speaker 19:  
-No, you.
-
-[01:43:23] Art Bell:  
 What do you see between now and 2004?
 
-[01:43:25] Unknown Speaker 1:  
-You
+[01:43:20] Dannion Brinkley:  
+Who, Barbara?
 
-[01:43:25] Unknown Speaker 20:  
-Said you do
+[01:43:22] Art Bell:  
+No, you. What do you see between now and 2004?
 
-[01:43:26] Dannion Brinkley:  
-See some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful. All right. We're going through the evolution of our of our government. We don't have a government anymore. It's collapsed.
+[01:43:25] Dannion Brinkley:  
+You said you do see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful. All right. We're going through the evolution of our of our government. We don't have a government anymore. It's collapsed.
 
-[01:44:11] Unknown Speaker 1:  
-All
-
-[01:44:12] Art Bell:  
-Right. But
-
-[01:44:12] Dannion Brinkley:  
-Here,
-
-[01:44:13] Art Bell:  
-Here, Billy from El Paso good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote " being" end quote that he saw. Is that the way you would describe what occurred to
-
-[01:44:33] Art Bell:  
-You? Secular?
+[01:44:11] Art Bell:  
+All right. But here, Billy from El Paso asks a good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote " being" end quote that he saw. Is that the way you would describe what occurred to you? Secular?
 
 [01:44:36] Dannion Brinkley:  
 Oh no, no. Because you see, man, I said when we were prefacing as we began, I said this is 20 years later. To describe the near-death experience is to describe that there is a great and powerful loving Lord God, and that there is a life after death, and it is a system that is so wonderful and so spiritual. I can't use the term God so much, although I know there is a God, but I didn't see God. I saw the most wondrous series of events in this world of how a person leaves this world, and then as being a hospice volunteer, dying with people and living right there with them as they're breathing in and out their last breaths and the conversations and the things and some I've known for some I got to know for years, some only knew for one day. That how do I take what I've learned and how do I take what I know and apply it in this world every day so that we're growing spiritually before we get to the other side to prepare us, and that's what my whole nature is about. But I mean, that's what I thought we've been talking about. But there is a great and wondrous God. There a great and powerful spiritual nature that is also us. I I
@@ -1032,25 +885,22 @@ In in the way that you recall it, and there will be a lot of people out there, a
 Well,
 
 [01:45:59] Art Bell:  
-They want it described in terms that will give them comfort, and I understand that, and I don't put them down at all for it. But they're just never going to agree, and they're going to say, " Come on, Danyon, say it. It was God. If you don't say it, then it's a bunch of bunk you're saying."
+They want it described in terms that will give them comfort, and I understand that, and I don't put them down at all for it. But they're just never going to agree, and they're going to say, " Come on, Dannion, say it. It was God. If you don't say it, then it's a bunch of bunk you're saying."
 
 [01:46:14] Dannion Brinkley:  
 Okay, if that'll help them find their spiritual self, it was God. It was God. I want people listen. Our mission is that people don't die alone. I hear you. My mission is to get my generation in the streets, learning how to deal with this issue and to use techniques that I've learned from being on both sides, and that I know what it's like to be afraid, pal. I know what it's like to face death. I know what it's like to die. I know what it's like to see the other side. I know what it's like to have to come back and live, and to go through years of pain and stuff to get to where I am and to be able to look at it. But all that, everybody's going to get to do. We're all going to go through that process. We're all going back over there. But I better talk to people about how to use it here. Better write about how to use it here. Better not philosophize. Better say this is this is the way, and then you can get out and you can test it. We have a faith system, but we've built our beliefs off of institutions, religions, and government. That's right. That is crumbling. We must have a belief system. I really put our faith in, and I'm trying from just what one fool from South Carolina had happened to him, put it in a in a context with people just who like I am. Okay, Bob, you're dead right,
 
 [01:47:28] Art Bell:  
-Dannion. Remember, because you and I, I'm a little older than you are. You remember early on when you were young. You remember the FBI, for example, would come out and there would be a television news bulletin, and they'd come to the podium and they would make a statement. It was like the FBI would say something, and it was like it was written, you know, on a tablet and brought down. I mean, you could believe it, flat out believe it. The institution of the FBI, unquestioned.
-
-[01:47:55] Unknown Speaker 1:  
-The president, they were
+Dannion. Remember, because you and I, I'm a little older than you are. You remember early on when you were young. You remember the FBI, for example, would come out and there would be a television news bulletin, and they'd come to the podium and they would make a statement. It was like the FBI would say something, and it was like it was written, you know, on a tablet and brought down. I mean, you could believe it, flat out believe it. The institution of the FBI, unquestioned. The president, unquestioned.
 
 [01:47:56] Dannion Brinkley:  
-Lying,
+[inaudible]
 
-[01:47:56] Unknown Speaker 1:  
-Unquestioned. Well, that may be, but the institution or concept of the institutions is
+[01:47:57] Art Bell:  
+Well, that may be, but the institution or concept of the institutions is crumbling all around us.
 
-[01:48:02] Dannion Brinkley:  
-Crumbling all around us. Absolutely, the way it should be. In order for the new to live, the old must surely pass away.
+[01:48:04] Dannion Brinkley:  
+Absolutely, the way it should be. In order for the new to live, the old must surely pass away.
 
 [01:48:09] Art Bell:  
 All right, look, I promise phone calls east of the Rockies. We're on the air with Dannion Brinkley. Hello.
@@ -1094,7 +944,7 @@ When we die, what helps a person when they die? Hospice work. Listen to me, Jack
 But can another person do the kind of work you're doing without having experienced what?
 
 [01:50:32] Dannion Brinkley:  
-Oh, absolutely! You can. It's-it's like getting all the benefits from what I went through, and not have to pay the medical bill. You know, I don't recommend. I have what I call the Danyon Long Course and the Danyon Short Course. Right. The Danyon Long Course is listen to three hours of you and I talk. The Danyon Short Course is [passage omitted]. Any way you want to learn it, it suits me, and we'll all just stand around. I'll wait for you to get up. I don't have a problem about it. I want people to say, " Okay, let's see what happened to this fool, and let's listen to what he's done with it, and let's look at that." And then let's, if it's really done this stuff, and he's been doing this for twenty years, and you know he's been really doing this, then why not? Let's try to find out. He's taking twenty years to figure out what good it is to know that there's a life after death. Not be caught up in that. It is because anybody who's listening or who's not listening that thinks it's not a life after death-that's a fool.
+Oh, absolutely! You can. It's-it's like getting all the benefits from what I went through, and not have to pay the medical bill. You know, I don't recommend. I have what I call the Dannion Long Course and the Dannion Short Course. Right. The Dannion Long Course is listen to three hours of you and I talk. The Dannion Short Course is [passage omitted]. Any way you want to learn it, it suits me, and we'll all just stand around. I'll wait for you to get up. I don't have a problem about it. I want people to say, " Okay, let's see what happened to this fool, and let's listen to what he's done with it, and let's look at that." And then let's, if it's really done this stuff, and he's been doing this for twenty years, and you know he's been really doing this, then why not? Let's try to find out. He's taking twenty years to figure out what good it is to know that there's a life after death. Not be caught up in that. It is because anybody who's listening or who's not listening that thinks it's not a life after death-that's a fool.
 
 [01:51:31] Art Bell:  
 All right, a personal hard question for you, Daniel. And then this is: Have you ever examined your own reason for doing the work with the dying? All this hospice work. Are you certain that you are not trying to confirm what you believe to be true through your true experiences? In other words, the camp of your work is for you.
@@ -1103,10 +953,10 @@ All right, a personal hard question for you, Daniel. And then this is: Have you 
 Oh, I would say that all of it's for me. That's not the reason, but it's just as selfish as you can possibly be. I honestly admit, and I write in the book that I miss the other side so much. But the closest when I first started doing hospice work, after the first one or two people, which were friends of my father, I started hospice work. With my father asked me to go see somebody that was a friend of his that was in his eighties, and that I had watched through the years the friendship between my father and this person, and because I had helped a bunch of people, you know, deal with this. Sure, he said, " Would you go and talk to the friends of his?" And I went, and that's how I started hospice. But I got, as I got into it, I realized that I missed that place so much. But that's why I did it. I like to be around that place because I can experience a lot of what I experienced. Must be a great comfort for a lot of people.
 
 [01:52:53] Unknown Speaker 1:  
-Bottom of the hour clock. I have attention to it. Danyon Brinkley is my guest. He'll be right
+Bottom of the hour clock. I have attention to it. Dannion Brinkley is my guest. He'll be right
 
 [01:52:57] Art Bell:  
-Back. I'm Art Bell. And by the way, you can begin calling that number now if you wish, Danyon. This question: Have you ever heard of any NDE near-death experiences where one does not remember seeing anything, but actually has gone through some sort of transformation from a near-death experience.
+Back. I'm Art Bell. And by the way, you can begin calling that number now if you wish, Dannion. This question: Have you ever heard of any NDE near-death experiences where one does not remember seeing anything, but actually has gone through some sort of transformation from a near-death experience.
 
 [01:53:18] Dannion Brinkley:  
 Melvin Morse and Ken Ring write a lot about that. In Melvin Morse's book, *Closer to the Light*, he talks about kids changing and never and never remembering until they're like six and seven years old what happened. And some people changing and going back and doing hypnosis, being realized they had a near-death experience. But a lot of people block it out because dealing with being on the other side makes it really hard to to do the stuff that you came back for. But a lot of people say they've been given a choice on it. You know, it's really systematic and wondrous about how the near-death experience affords such a comfort and understanding that we don't die, so we can get on about living. But a lot of people, a lot of people, when they're dealing with it, they are given a choice whether to come or to stay. No one ever gave me a choice because if someone had given me a choice, we wouldn't be having this conversation. You'd be gone. Oh, you can forget this. That means I wouldn't even think about it. Well, that's the first time. The second time when I, when I was given a choice, but it's not really was a choice. I wanted to come back. I would not miss these times. And with what I go through, I wouldn't miss these times and the chance for to spiritually evolve from what I've seen to all the events that are coming. I wouldn't miss them to go back over there and say this is the greatest time for growth and unfoldment and understanding and the greatest opportunity that we as physical, mental, spiritual beings will ever get. Yeah, these are going to be
@@ -1118,7 +968,7 @@ Interesting years, aren't they?
 These are the most mag. The next ten or twelve years aren't are they going to be the most wondrous, ever evolving, erupting, changing, chaotic, horrendous, marvellous, terrific times that's been? I mean, I don't think that's ever come since the since the
 
 [01:55:14] Art Bell:  
-I know. I've not had your experiences, but I I certainly can feel that. That's true. East to the Rockies, back home, Danyon. Discipline, discipline, discipline. Yeah, east to the Rockies. You're on the air with Danyon Brinkley. Hello.
+I know. I've not had your experiences, but I I certainly can feel that. That's true. East to the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east to the Rockies. You're on the air with Dannion Brinkley. Hello.
 
 [01:55:28] Caller 6:  
 Hello, Art.
@@ -1139,7 +989,7 @@ Bet. Right.
 Okay. Right.
 
 [01:55:37] Caller 6:  
-Hello, Danyon. I really enjoyed watching your movie on TV.
+Hello, Dannion. I really enjoyed watching your movie on TV.
 
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
@@ -1150,8 +1000,8 @@ Yeah.
 [01:55:46] Dannion Brinkley:  
 I mean, I you know it's hard watching yourself in two hour TV movies and things like that, but I think it came across a lot of of what I felt of what really happened to me. You know,
 
-[01:55:59] Unknown Speaker 1:  
-Fairly representative.
+[01:55:59] Art Bell:  
+Fairly representative?
 
 [01:56:00] Dannion Brinkley:  
 Yeah, it was pretty did a pretty good job. I was a lot worse than they they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they.
@@ -1159,29 +1009,11 @@ Yeah, it was pretty did a pretty good job. I was a lot worse than they they made
 [01:56:10] Caller 6:  
 That kind of leads into my question to you, Dannion, is do you think that the way we act is mainly is the effect of past lives that we have lived? And I also wanted to ask you if you were familiar with mental procedures called Avatar.
 
-[01:56:31] Unknown Speaker 23:  
-All
-
-[01:56:32] Unknown Speaker 1:  
-Right, thank you.
-
-[01:56:33] Unknown Speaker 24:  
-Avatar,
-
-[01:56:34] Dannion Brinkley:  
-Does
-
-[01:56:34] Unknown Speaker 1:  
-That ring
+[01:56:31] Art Bell:  
+All right, thank you. Avatar, does that ring a bell?
 
 [01:56:35] Dannion Brinkley:  
-A
-
-[01:56:35] Unknown Speaker 1:  
-Bell?
-
-[01:56:35] Dannion Brinkley:  
-Oh, yeah. and the other question was. Yeah, the other question was this: I believe that we, as I watch regression therapy, and I'm watching it, and with Wilford Lucas and Brian Weiss and some of the people who were monsters in the field. Sure. And it's because I get to to them because I'm like a big shot now. I get to walk up to them and ask them questions. You you know. Before, you know, I'm just this little guy. Still, this little guy, but I walk up to him and I can talk to him now. And I listen to these people speak very sanely, and how regression therapy as a as a therapeutic modality is seriously helping people get over a lot of things, a lot of problems that they're having emotionally and psychologically. So I can't deny it. I don't believe that everything is rooted in our past. I'm not a karma believer. I'm not a person that believes in karma that you got to always keep coming back here till you get it right. Because from what I saw, those of us who are here would never come for that reason. It would have to be less than ten or fifteen percent for you to come back to keep doing it till you get it right, but your first and main mission is is the evolution of the spiritual nature of all of creation, and somehow through some dynamic, this earth life does that for this particular system of spiritual growth, and that we're in this one little planet in a group of planets. I don't think we're by ourselves anymore, but we're in this particular group operating in our identity, and that that that in itself is one of the most powerful things that exists. That's the most powerful, and that we are here, and so all of us that are here are that way. So when when you say that you come back over and
+Oh, yeah. And the other question was. Yeah, the other question was this: I believe that we, as I watch regression therapy, and I'm watching it, and with Wilford Lucas and Brian Weiss and some of the people who were monsters in the field. Sure. And it's because I get to to them because I'm like a big shot now. I get to walk up to them and ask them questions. You you know. Before, you know, I'm just this little guy. Still, this little guy, but I walk up to him and I can talk to him now. And I listen to these people speak very sanely, and how regression therapy as a as a therapeutic modality is seriously helping people get over a lot of things, a lot of problems that they're having emotionally and psychologically. So I can't deny it. I don't believe that everything is rooted in our past. I'm not a karma believer. I'm not a person that believes in karma that you got to always keep coming back here till you get it right. Because from what I saw, those of us who are here would never come for that reason. It would have to be less than ten or fifteen percent for you to come back to keep doing it till you get it right, but your first and main mission is is the evolution of the spiritual nature of all of creation, and somehow through some dynamic, this earth life does that for this particular system of spiritual growth, and that we're in this one little planet in a group of planets. I don't think we're by ourselves anymore, but we're in this particular group operating in our identity, and that that that in itself is one of the most powerful things that exists. That's the most powerful, and that we are here, and so all of us that are here are that way. So when when you say that you come back over and
 
 [01:58:24] Dannion Brinkley:  
 Over on reincarnation, so that stuff from some past life experiences, uh huh, because you were here first to fight and to protect and keep a certain right, to perform a certain function. You're here second for yourself, and third for some kind of something you might have felt bad about or something you had to keep doing. Because by the time you got here, you were ancient and powerful and wondrous. This is not the place for the little league. This is the big league.
@@ -1270,13 +1102,7 @@ Thank you very much.
 I just want to point out word. I'm sorry. I just wanted like to point out that Dr. Moody might have had it slightly wrong. He's called them NEDs. Perhaps y'all should label them E N D N. Experience near death. N. Get it?
 
 [02:05:29] Dannion Brinkley:  
-Well, I I call them near life experiences because I was more alive when I was on the other side than I ever was here. And when I I'm doing my lectures, matters I listen. I tell people I said, look, this is dead. I say, listen. I I don't want to get anybody really depressed or anything. But let me tell you something. This is as dead as you're ever going to get. We are
-
-[02:05:51] Unknown Speaker 1:  
-The
-
-[02:05:51] Dannion Brinkley:  
-Dead. You're right now as dead as you're ever going to get. You'll never get any more dead than this. And once you realize that, I like that. What is the truth? Well, I like it. And once you realize that, you got to realize that forever is not near as long as you think it is. It's a whole lot longer, and you're gonna find out. You're gonna find a lot of stuff to do to keep yourself busy if you're going to be around forever. So we're actually we're actually room temperature right
+Well, I I call them near life experiences because I was more alive when I was on the other side than I ever was here. And when I I'm doing my lectures, matters I listen. I tell people I said, look, this is dead. I say, listen. I I don't want to get anybody really depressed or anything. But let me tell you something. This is as dead as you're ever going to get. We are the dead. You're right now as dead as you're ever going to get. You'll never get any more dead than this. And once you realize that, I like that. What is the truth? Well, I like it. And once you realize that, you got to realize that forever is not near as long as you think it is. It's a whole lot longer, and you're gonna find out. You're gonna find a lot of stuff to do to keep yourself busy if you're going to be around forever. So we're actually we're actually room temperature right
 
 [02:06:16] Art Bell:  
 Now.

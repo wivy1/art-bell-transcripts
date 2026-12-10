@@ -614,9 +614,6 @@ Well, it's easy to see if you're really doing what you claim why they would be i
 [00:59:45] John Hutchison:  
 Oh yeah, I know they. They although when I do television shows, I will get a guest on like Colonel Alexander or Jack Houck or many others who are witness to the experiments, and they'll back me up in a way that they were there and seen these things happen.
 
-[01:00:01] Unknown Speaker 2:  
-And
-
 [01:00:01] Art Bell:  
 John Alexander has seen these things occur. I thought you said that by and large it was a failure.
 
@@ -932,11 +929,8 @@ Yes,
 [01:15:48] John Hutchison:  
 And basically he was showing video footage of my experiments too, Nick, which he aired. And basically, Boyd Bushman said we have the technology now. We're going to make it fly. And shortly after that, Nick put together a book called *The Hunt for Zero Point*, where I'm featured in the back part of this book. And when I got a copy of it in 2002,
 
-[01:16:12] Unknown Speaker 3:  
-And
-
-[01:16:13] Art Bell:  
-What do they, you know, just paraphrasing, say about you in that part of the book?
+[01:16:12] Art Bell:  
+And what do they, you know, just paraphrasing, say about you in that part of the book?
 
 [01:16:18] John Hutchison:  
 Oh, it's quite a lengthy section with photographs. They go into all the mysteries and mystiques, yeah, and all that neat stuff about yours truly that I didn't know about. And you know I'm reading this stuff, and Nick Cook's an excellent writer and journalist. He works for *Jane's Defence Weekly* as the chief aviation editor, and I'm sort of rolling on the floor laughing because I didn't know these things happened that he found out about and was writing about. So I thought, okay, if they have the technology in that, according to what was on TLC, you know, I should get a little bit of recognition for it, maybe.
@@ -1110,13 +1104,7 @@ Well,
 I mean, if what you're saying is true, it's incredible, and of course, it's just the very beginning, John. I mean,
 
 [01:23:29] John Hutchison:  
-Let me sort of mention something here that maybe you can relate to in the audience too. That there was a there's a surplus store. Let's say in
-
-[01:23:40] Unknown Speaker 5:  
-In
-
-[01:23:41] John Hutchison:  
-Ohio, there, Fair Radio. They used to sell these barium titanate cylinders, and it's classified as self-reactive material. And these things would constantly, forever, maybe for hundreds of years, put out a constant voltage up and down. There would fluctuate in amplitude, and these units used to sell for from Phil. They're in at Fair Radios. Sells for around twenty-nine dollars.
+Let me sort of mention something here that maybe you can relate to in the audience too. That there was a there's a surplus store. Let's say in Ohio, there, Fair Radio. They used to sell these barium titanate cylinders, and it's classified as self-reactive material. And these things would constantly, forever, maybe for hundreds of years, put out a constant voltage up and down. There would fluctuate in amplitude, and these units used to sell for from Phil. They're in at Fair Radios. Sells for around twenty-nine dollars.
 
 [01:24:09] Art Bell:  
 Yeah.
@@ -1152,10 +1140,7 @@ Again. That's right, Art.
 All right, John Hutchison is my guest, and we're talking about energy virtually from we really don't know. Maybe the minds of many. I'm Art Bell.
 
 [01:26:55] Ross Mitchell:  
-Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art
-
-[01:27:03] Unknown Speaker 6:  
-Bell's
+Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:27:04] Art Bell:  
 Magic of the Night. You know, John Hutchison is my guest, and if what he says is true, then he's levitated objects in the air. There's proof of it-stills, video, levitated material things in the air. And we'll talk about what those are. He's developed a power cell, a battery that scavenges whatever it is out there for power. And you know, if all of this really were true, the Canadian government, yeah, they'd take his lab, and they'd probably truss him up like a Christmas turkey. In a moment, we'll continue. You know, I've always been very, very skeptical about people with claims, whether it be a carburetor that goes 150 miles, or whether it be a little black box that produces more output than it does, you know, have input. In other words, an energy generating device. All of these things. They have fairs where people bring these things and demonstrate them. And can I look in the box? Oh, you can't look in the box. That's proprietary. You know, can't look in the box. But they make these claims. And I've always been, and I think properly, extremely skeptical of these claims. However, here we have John, who's talking about levitating things, who's talking about turning metals into a moving jelly-like substance as a result of this radiation process that he's come up with. And I would normally be every bit as skeptical, and the battery, of course, one volt, nearly continuous, and builds right back up again, hardly any current, but nevertheless one volt. Now, you know, normally I just sort of laugh this off, I think, but I put up this recent antenna, you all know about, thousand foot loop times two, two thousand foot loops, and I'll be damned if there's not all kinds of anomalous energy coming from this thing. you know, about 400 volts. I don't know what kind of current yet, AC and DC components. I mean, really weird. This is coming from. Well, I don't know where the hell it's coming from. Is really the bottom line. It's pretty anomalous right now. Since I've got you on the line, John, you know about it, maybe or something about it. Where do you think it's coming from?
@@ -1461,13 +1446,7 @@ In Alaska, and they're producing a harmonic output that they will do. They claim
 I met some ham radio operators, Art, that said that they were doing an experiment along with the HAARP project, where the HAARP people reverse the polarity of the ionosphere and they could communicate around the world. I wonder if you heard anything about that one.
 
 [01:39:21] Art Bell:  
-No, I haven't heard anything about that. I've heard HAARP on the air on shortwave frequencies. I've heard them operating and testing, but in terms of anybody reversing, you see,
-
-[01:39:30] Unknown Speaker 7:  
-The
-
-[01:39:31] Art Bell:  
-Only reversal I know about occurs on the sun every 11 years.
+No, I haven't heard anything about that. I've heard HAARP on the air on shortwave frequencies. I've heard them operating and testing, but in terms of anybody reversing, you see, the only reversal I know about occurs on the sun every 11 years.
 
 [01:39:36] John Hutchison:  
 Okay,
@@ -1536,10 +1515,7 @@ Well, it kind of anything can happen, except in the later years I had it down to
 Yeah.
 
 [01:42:10] John Hutchison:  
-So we could get a lot of stuff covered, and that would be the late ' 80s. So get a lot of stuff covered that way too,
-
-[01:42:20] Unknown Speaker 8:  
-And
+So we could get a lot of stuff covered, and that would be the late ' 80s. So get a lot of stuff covered that way too, and
 
 [01:42:21] Art Bell:  
 You mean you would just set the process in motion?
@@ -2145,13 +2121,7 @@ Yes, indeed you are. You're on.
 Crazy.
 
 [02:13:47] Caller 1:  
-Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably
-
-[02:14:02] Caller 1:  
-The the one thing I want to make sure
-
-[02:14:04] Caller 1:  
-I I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a of a one on one. Well, not necessarily one on one, but be in a room with you and be able
+Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the the one thing I want to make sure I I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a of a one on one. Well, not necessarily one on one, but be in a room with you and be able
 
 [02:14:21] Caller 1:  
 To.
@@ -2210,11 +2180,8 @@ So if you have such an invitation, you'd be inclined to accept it. Have people g
 [02:16:25] John Hutchison:  
 Oh, I think through Rumor Mills
 
-[02:16:26] Unknown Speaker 11:  
-Emailed
-
-[02:16:27] Art Bell:  
-You Rumor Mills.
+[02:16:26] Art Bell:  
+Emailed you Rumor Mills.
 
 [02:16:28] John Hutchison:  
 I think it's Rumor Mills. There's a coast has up there a display of videos and
@@ -2644,13 +2611,13 @@ I'm like interacting with people.
 [02:32:27] Art Bell:  
 Well, here's a here's a person on the international line. You're on the air with with John. Where are you calling from, please?
 
-[02:32:34] Caller 5 (Jeff from the UK):  
+[02:32:34] Caller 5 (Jeff):  
 Hello, Art. It's Jeff. I'm calling from the UK.
 
 [02:32:36] Art Bell:  
 Yes, Jeff.
 
-[02:32:37] Caller 5 (Jeff from the UK):  
+[02:32:37] Caller 5 (Jeff):  
 Hi. I I was wondering actually if John had anything that he might know about. Well, actually, quite a lot of companies now that are dealing in anti-gravity. There's American Antigravity, TransDimensional Technologies, Jean-Louis Naudin Labs. They're doing a lot on lifter technology. Then there's ones that were just taken out the X Prize. They were trying to get in. They're Hungary-based. I think they were funded by Joe Fermi or something, but they have a company called Gravity Controlled Technologies. Even British Aerospace is in on the act with Project Greenglow. But the one that most interests me is a Dr. Ning Li. She used to be working under a NASA grant in Huntsville, Alabama, and she was progressing Eugene Podkletnov's research that he was doing in Finland. And apparently, the equipment that they've made was able to do a bit of levitation. So I was just wondering if you had any comments on those.
 
 [02:33:33] John Hutchison:  

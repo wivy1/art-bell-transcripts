@@ -74,13 +74,7 @@ Verified. Now that is, he's got that verified. I just received an email today fr
 What were the nature of the threats?
 
 [00:04:51] Marshall Masters:  
-The threats, as I understand them, is basically general harassment, especially against crop circle researchers that are using the ultralights. So they're threatening to basically deny them access to the air and other things. So there's a lot of it. There's
-
-[00:05:07] Unknown Speaker 2:  
-A
-
-[00:05:07] Unknown Speaker 3:  
-Right now. There's a lot of noise and a lot of bad stuff happening over there. It's not one big happy family.
+The threats, as I understand them, is basically general harassment, especially against crop circle researchers that are using the ultralights. So they're threatening to basically deny them access to the air and other things. So there's a lot of it. Right now there's a lot of noise and a lot of bad stuff happening over there. It's not one big happy family.
 
 [00:05:14] Art Bell:  
 I understand that the crop circles in England suddenly stopped. Yes,
@@ -437,10 +431,7 @@ Tomorrow's premium gas.
 There you go.
 
 [00:40:14] Art Bell:  
-I'm
-
-[00:40:14] Unknown Speaker 3:  
-Gonna let it myself.
+I'm unleaded myself.
 
 [00:40:19] Art Bell:  
 So you're going to continue your your monitoring of this situation. There's no way, obviously, to get the messages that were either erased or prevented. So we're going to have to wonder what would have been said.
@@ -751,11 +742,8 @@ Good.
 [00:59:14] Caller 4:  
 When I woke up, came back. They were there. Fires signaling. Okay, they they were speaking in a language that that I didn't didn't know, but I understood.
 
-[00:59:23] Unknown Speaker 5:  
-All
-
 [00:59:23] Art Bell:  
-Right,
+All right.
 
 [00:59:24] Caller 4:  
 Fine. Which was come with us, come along with us, be with us. And I was very, very, very scared.
@@ -803,19 +791,16 @@ So you think that the guys in the triangular craft are not our friends?
 Guys and gals.
 
 [01:01:20] Art Bell:  
-Well, okay, guys and gals. And that the ones make
+Well, okay, guys and gals. And then the ones
 
-[01:01:22] Unknown Speaker 6:  
-That
-
-[01:01:23] Caller 4:  
-Clear because
+[01:01:22] Caller 4:  
+Make that clear, because I
 
 [01:01:23] Art Bell:  
-I. But the ones in
+But the ones that
 
 [01:01:24] Caller 4:  
-Contact was with a woman.
+My final contact was with a woman.
 
 [01:01:26] Art Bell:  
 Wait a minute! Oh, really?
@@ -908,19 +893,10 @@ Well, I kind
 Of keep it supposed to.
 
 [01:07:58] Art Bell:  
-You know, I look. I do have a website.
-
-[01:07:59] Caller 6 (Steve from Portland):  
-People
-
-[01:08:00] Unknown Speaker 7:  
-That
-
-[01:08:00] Art Bell:  
-Aren't in Pahrump, we have a hard time. But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So rather than give it out on the air, I'm not going to.
+You know, look, I do have a website. People that aren't in Pahrump, we have a hard time. But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So rather than give it out on the air, I'm not going to.
 
 [01:08:14] Caller 6 (Steve from Portland):  
-Find easy enough to. Anyways, okay, well, we all miss you, and we hope that you come back and visit us very, you know, often as you can. Thank you.
+I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, often as you can. Thank you.
 
 [01:08:23] Art Bell:  
 You're very welcome. Take care. You know, there are some some websites that I have an interest in, or or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, coast to coast AM on the wildcard line. Hello.
@@ -1561,13 +1537,7 @@ I think that they're not aware of of the effect that they have on men, and that 
 Oh, I don't know about that. I think women are generally aware of the effect they have on men.
 
 [01:40:27] Caller 17 (Mary):  
-Well, in a general way, but not specifically.
-
-[01:40:30] Unknown Speaker 9:  
-So
-
-[01:40:30] Caller 17 (Mary):  
-I think that if if men want their daughters to be safe, they ought to tell them how to how to protect themselves. I said they shouldn't shouldn't. But
+Well, in a general way, but not specifically. So I think that if men want their daughters to be safe, they ought to tell them how to how to protect themselves. I said they shouldn't shouldn't. But
 
 [01:40:41] Art Bell:  
 Generally, you think women? Expose themselves so much. Women? Oh, I've got it. All right, so women should women should cover up.
@@ -1963,10 +1933,7 @@ I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's r
 There you have it. Lust was exorcised. Well, that's one I hadn't heard before. That's for sure. That stuff comes up out of the deep south, where they-well, you could hear the accents. Where they do that kind of thing. They do that kind of thing sometimes, even publicly. It's pretty wild. You're on the air, Coast to Coast AM, on the first time caller line. Hello.
 
 [02:00:47] Caller 22 (Joanne):  
-Hi,
-
-[02:00:47] Caller 22 (Joanne):  
-This is Joanne from Milwaukee.
+Hi, this is Joanne from Milwaukee.
 
 [02:00:49] Art Bell:  
 Hey, Joanne.
@@ -2105,13 +2072,8 @@ Yeah, and but here's the crazy thing though. I went home later that night. I wen
 [02:12:36] Art Bell:  
 No, sure, obviously. All right, well, you know, this kind of a story is, I don't know, it's a typical contact story. What else can you say? It is a typical contact story. It's happened to millions of people. Now, but what does it mean? We see these things. Are they observing us? They're screwing around with our cows. They're screwing around with our wheat fields. They're purportedly sending messages. I mean, what is this all about? Really, what is it all about? It is substantial. It's real. It's happening. But what is it? If there's a message, what is it? If they're just observing, they're doing it in kind of a haphazard way. The whole thing is very hard to figure out. West of the Rockies, you're on the air. Hello.
 
-[02:13:28] Unknown Speaker 14:  
-Yeah.
-
 [02:13:28] Caller 25 (Mike):  
-Hello, Art.
-
-This is Mike. I'm calling from Phoenix.
+Hello, Art. This is Mike. I'm calling from Phoenix.
 
 [02:13:31] Art Bell:  
 Hey, Mike.
@@ -2368,11 +2330,8 @@ Yes, Art.
 [02:22:39] Art Bell:  
 That would be me.
 
-[02:22:41] Unknown Speaker 16:  
-And
-
-[02:22:42] Caller 28 (Paul):  
-This is Paul from Baltimore.
+[02:22:41] Caller 28 (Paul):  
+And this is Paul from Baltimore.
 
 [02:22:43] Art Bell:  
 Yo, Paul.

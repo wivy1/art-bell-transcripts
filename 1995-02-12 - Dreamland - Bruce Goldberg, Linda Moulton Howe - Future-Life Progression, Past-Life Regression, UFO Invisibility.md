@@ -49,11 +49,8 @@ Yeah. Well, last week I received a letter from another Dreamland listener who he
 [00:06:58] Art Bell:  
 Oh my! Shades of the Philadelphia experiment.
 
-[00:07:01] Unknown Speaker 1:  
-He is
-
-[00:07:05] Unknown Speaker 1:  
-An engineer. Had been an engineer since college. Ended up in management in probably by the time he was in his 40s, and somehow got associated with the CIA. He was in Washington, D.C., and very smart man. And my husband had been an engineer, and so we we would talk engineering. I had a little concept of what he was discussing. It was fun, and then once we got into some of the things that, you know, well, gee, you're going off to Vienna and you're going off here and there, you're doing a lot of top secret things, aren't you? And he'd kid me a little bit and say, no, of course not, Linda, I wouldn't ever be able to do anything like that. And just, you know, enough so I began to realize that he was involved in some things with the CIA, technical type of things that really were none of my business, and so I probably shouldn't pursue it.
+[00:07:06] Unknown Speaker 1:  
+He is an engineer. Had been an engineer since college. Ended up in management in probably by the time he was in his 40s, and somehow got associated with the CIA. He was in Washington, D.C., and very smart man. And my husband had been an engineer, and so we we would talk engineering. I had a little concept of what he was discussing. It was fun, and then once we got into some of the things that, you know, well, gee, you're going off to Vienna and you're going off here and there, you're doing a lot of top secret things, aren't you? And he'd kid me a little bit and say, no, of course not, Linda, I wouldn't ever be able to do anything like that. And just, you know, enough so I began to realize that he was involved in some things with the CIA, technical type of things that really were none of my business, and so I probably shouldn't pursue it.
 
 One night, however, after many, many months of just kidding around, he said to me, okay, tell you what, I'll discuss something with you that's very interesting that I've been involved in for a while, and obviously this is something for you alone, and we were in an area where no one else would have heard. And he told me, were working on a very top secret airplane that would be invisible. It would fly over, you would not see it, you would not hear it. Everyone knows there's technology that can, I guess, inhibit sound. That's not a problem. But is there something that literally someone can walk in front of you or something that passes in front and you won't see it? I said, well, how on earth does that work? And he said, well, it's altering of the cones and the rods in your eyes when it passes by. And I don't really know the technology, but taking a picture or whatever else, you know, you've got to have the lens working and and all the little mechanisms have to be working to receive the light into the eyes so that it registers. And something cuts off the light. I don't know. You'd have to ask an engineer how that works, but that is indeed the way they would do it. So it's there. It flies by. It, it doesn't do anything to itself. It does something to your cones and your rods so that you cannot receive the light to see it. Remember him telling me that there was indeed a project and it did indeed work. So whatever the reasons and the plans for it, I don't know.
 
@@ -759,13 +756,10 @@ But basically, these deeper dreams. Is there something else you're trying to mak
 [01:05:30] Art Bell:  
 You'd have physical signs. Right. Yeah. 
 
-Okay. Let's let's move on. You're on the air, coast to coast, with Dr. Bruce Goldberg. Good evening. No, you're not. Let's see here. Lost in
+Okay. Let's let's move on. You're on the air, coast to coast, with Dr. Bruce Goldberg. Good evening. No, you're not. Let's see here.
 
 [01:05:43] Unknown Speaker 3:  
-A
-
-[01:05:43] Bruce Goldberg:  
-Dream.
+Lost in a dream.
 
 [01:05:43] Art Bell:  
 Yeah, that's lost in a dream. Dr. Bruce Goldberg is my guest, and you're on the air. Hello.
@@ -800,7 +794,7 @@ Slumming? Did you say slumming?
 Yes.
 
 [01:07:37] Bruce Goldberg:  
-Well, yes. I mean, there there are times. For example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was was an attempt at a past life possession, which of course doesn't work very well. 
+Well, yes. I mean, there there are times. For example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was an attempt at a past life possession, which of course doesn't work very well. 
 
 But sure, there there are entities that float around. There are no real demons or evil spirits per se. What there are are poltergeists or ghosts or astral bodies, as we call them, that simply have not reincarnated and they simply hang around. Sometimes they annoy people. Sometimes they just simply are wandering and troubled spirits. 
 
