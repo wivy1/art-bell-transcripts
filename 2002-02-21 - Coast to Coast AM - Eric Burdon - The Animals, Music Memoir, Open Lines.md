@@ -1334,7 +1334,19 @@ My guest is Eric Burdon. That's the title of his new book, by the way. We'll be 
 If you listen to the words of John's song, and you approach communism as just an ideal, you know, a perfect ideal, which I suppose, if it was implemented perfectly, it might have been. Then that's what he was singing about. But he was just an idealist, wasn't he?
 
 [01:48:07] Eric Burdon:  
-I think John Lennon's communist experience, if he had one, was probably being a member of the Beatles, and he found out it didn't work. But I think that the John's stance, if he had one, and what shaped his character was the fact his mother was run down by a policeman in Liverpool when he was a kid, and from that point on, he hated any form of authority, authoritarian. Yeah, I think that probably shaped him more than anything.
+I think John Lennon's communist experience, if he had one, was probably being a member of the Beatles, and he found out it didn't work. But I think that the John's stance, if he had one, and what shaped his character was the fact his mother was run down by a policeman in Liverpool when he was a kid, and from that point on, he hated any form of
+
+[01:48:36] Art Bell:  
+Authority.
+
+[01:48:36] Eric Burdon:  
+Authoritarian?
+
+[01:48:38] Art Bell:  
+Yeah.
+
+[01:48:38] Eric Burdon:  
+I think that probably shaped him more than anything.
 
 [01:48:41] Art Bell:  
 I'm, I guess, I'm kind of curious. You make comments about UFOs and being in the desert and all the rest of it. Have you heard? Had you heard my program before?

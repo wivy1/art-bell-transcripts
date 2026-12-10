@@ -3401,7 +3401,7 @@ Illinois.
 All right.
 
 [02:36:55] Caller 2 (Steve):  
-I'm calling representing the Art Bell chat room. I'm Delnett. My screen name's Alien Intelligence. And we just, you know, the majority of the room, we feel this is a hoax. We really do. We've looked at all the pictures, and I'm not buying it, and we're not buying it. And I want to know. And I'm just going to ask my question and get off.
+I'm calling representing the Art Bell chat room on DALnet. My screen name's Alien Intelligence. And we just, you know, the majority of the room, we feel this is a hoax. We really do. We've looked at all the pictures, and I'm not buying it, and we're not buying it. And I want to know. And I'm just going to ask my question and get off.
 
 [02:37:14] Art Bell:  
 Yep.

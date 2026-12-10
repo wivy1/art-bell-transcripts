@@ -2459,7 +2459,7 @@ Okay, hi Rod. That's international.
 Yeah, kind of international, I guess.
 
 [02:52:36] Art Bell:  
-Hello, Canada.
+I love Canada.
 
 [02:52:36] Caller 5 (Rod):  
 You're up here in the boonies. First off, welcome back, Art. I know you're sick of hearing that, but it's

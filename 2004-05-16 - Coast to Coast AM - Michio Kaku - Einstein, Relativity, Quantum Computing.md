@@ -20,7 +20,7 @@ Hey, Art.
 Hey.
 
 [00:25:49] Caller 1 (Rio):  
-This is Rio Cone from Santaquin, Utah.
+This is Rio calling from Santaquin, Utah.
 
 [00:25:51] Art Bell:  
 Where?
