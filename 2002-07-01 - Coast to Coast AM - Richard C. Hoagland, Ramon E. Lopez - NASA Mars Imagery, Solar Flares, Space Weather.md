@@ -113,19 +113,7 @@ Together collectively, and a lot of brain power went into it. And across a week 
 Right,
 
 [00:13:23] Richard C. Hoagland:  
-And heard nothing,
-
-[00:13:24] Unknown Speaker 1:  
-And
-
-[00:13:24] Richard C. Hoagland:  
-Heard nothing,
-
-[00:13:26] Art Bell:  
-And
-
-[00:13:26] Richard C. Hoagland:  
-Heard nothing. Well, we heard some excuses like oh there's a dust storm and you know we can't really point the camera now because we can't see what's down there and anyway months dragged on and more months dragged on and Peter and I had basically forgotten about it except a few weeks ago a couple three weeks ago Peter had sent an email followed with a phone call to headquarters basically saying look you know you guys agreed to take these pictures we put a lot of effort into it spent some money put up a website to you know publish them unless you are forthcoming I'm really thinking about a lawsuit and so lo and behold last Tuesday morning he got a collective call from Jim Garvin and Don Savage pursuant to the letter implying strongly a suit would be forthcoming so he emailed me, and we put our heads together, and we decided that we wanted to let him get back to Sedona so he could consult with his original files because he works as a public defender in Holbrook, which is a little tiny town threatened by fires as much of Arizona is these days, and did not have access to the original memos and correspondence. So we we got them to postpone the call until today.
+And heard nothing, and heard nothing, and heard nothing. Well, we heard some excuses like oh there's a dust storm and you know we can't really point the camera now because we can't see what's down there and anyway months dragged on and more months dragged on and Peter and I had basically forgotten about it except a few weeks ago a couple three weeks ago Peter had sent an email followed with a phone call to headquarters basically saying look you know you guys agreed to take these pictures we put a lot of effort into it spent some money put up a website to you know publish them unless you are forthcoming I'm really thinking about a lawsuit and so lo and behold last Tuesday morning he got a collective call from Jim Garvin and Don Savage pursuant to the letter implying strongly a suit would be forthcoming so he emailed me, and we put our heads together, and we decided that we wanted to let him get back to Sedona so he could consult with his original files because he works as a public defender in Holbrook, which is a little tiny town threatened by fires as much of Arizona is these days, and did not have access to the original memos and correspondence. So we we got them to postpone the call until today.
 
 [00:14:39] Art Bell:  
 But
@@ -232,11 +220,8 @@ Is dumb. They are taking every precaution to ensure that the global surveyor is 
 [00:17:26] Art Bell:  
 Take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry. Well,
 
-[00:17:44] Unknown Speaker 2:  
-It's
-
 [00:17:44] Richard C. Hoagland:  
-Even worse.
+It's even worse.
 
 [00:17:45] Art Bell:  
 But is that about it?
@@ -404,10 +389,7 @@ He promised he would send me copies of said email. That's only one of several th
 Right.
 
 [00:27:21] Richard C. Hoagland:  
-To move the same targets over to the Odyssey list for both infrared and color photography, which even though it is a lower resolution, if we got color at 18 meters of some of these things, it would tell us so much more. If we got infrared at 100 meters, it would tell us so much more of the nature of these objects. And we picked them because they look like artifacts. he then said that he would go to his colleague, who is a scientist in charge of the German camera on the ESA mission, the European Space Agency, has a
-
-[00:27:57] Richard C. Hoagland:  
-Mission leaving for Mars next year,
+To move the same targets over to the Odyssey list for both infrared and color photography, which even though it is a lower resolution, if we got color at 18 meters of some of these things, it would tell us so much more. If we got infrared at 100 meters, it would tell us so much more of the nature of these objects. And we picked them because they look like artifacts. he then said that he would go to his colleague, who is a scientist in charge of the German camera on the ESA mission, the European Space Agency, has a mission leaving for Mars next year,
 
 [00:27:59] Art Bell:  
 Right?
@@ -521,10 +503,7 @@ All right, good.
 In addition to offering to go to the Germans to let us use their camera, which is a two meter framing camera and a twenty meter stereo camera, which he offered to act as a go between and send me copies of the email he
 
 [00:31:27] Richard C. Hoagland:  
-Sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution art, inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper where he lists
-
-[00:32:08] Richard C. Hoagland:  
-What he heard.
+Sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution art, inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper where he lists what he heard.
 
 [00:32:09] Art Bell:  
 Yep, yep, yep.
@@ -596,10 +575,7 @@ Ahead. Look exactly. They promised us, and again, this is going to be part of th
 Doesn't mean dilly squat. If we're on the outside looking in, and you're on the inside, and you're NASA, and we're not, it's not going to work. So he then spent the second hour going through a series of recommendations to me, basically, and to the other scientists, you know, as part of the extended enterprise family, like Carlotto and Lan Fleming and Bob Williams and you know, Dr. Crater and McDaniel and all those people that you know. That we create a proposal, which then will come into headquarters to be reviewed and he indicated as strongly as he could without saying it that the review, as part of the publish or perish process, would this time be favorable. Because I told him, look, you know we've been to these conferences, we've been to LPI, we've been to the AGU, and every time we send in an abstract, it's killed. I said you can't very well have a dialogue with people who don't think you're in the same universe. He admitted we had strong points. He then suggested that he is controlling the setup in the next year or so of an international, second international Mars conference. They did one in ' 99, and he proposed, pursuant to this conversation as it evolved in the two hours, that he set up something called a Martian enigmas panel, and that our guys either be invited to present papers or present in a live roundtable discussion, similar to what was held at Caltech back during the Mariner days, Mariner nine, a discussion of the enigmas, the artifacts, what they look like, what they might be telling us, and how we can further pursue to resolve the issues. This is such a sea change in content and in atmosphere from the adversarial " We're NASA and you're not, go away, stop bothering us." Yes, we've had for the last generation. That frankly, I think today was not a bad day for artifacts.
 
 [00:36:42] Art Bell:  
-Well, Richard, if the new photos are taken, if the IRs are released, and you know, why why do you suppose, having not seen them, that
-
-[00:36:55] Art Bell:  
-He would make a a comment as I don't know, provocative, I guess that'd be the right word, as that about how happy you'll be to see them. I mean, he knows what boils your blood, right? So then I know what he means, and that that means that.
+Well, Richard, if the new photos are taken, if the IRs are released, and you know, why why do you suppose, having not seen them, that he would make a a comment as I don't know, provocative, I guess that'd be the right word, as that about how happy you'll be to see them. I mean, he knows what boils your blood, right? So then I know what he means, and that that means that.
 
 [00:37:11] Richard C. Hoagland:  
 Gosh, you don't suppose this all could be a political dance, do you? That certain people have to save face by coming to this at this time in history and not earlier. That there is a new agenda that we're on a timetable. I mean, I've been told by my political guys representing the administration, the voice of the administration, that this is a preparation for a united front when the president makes the announcement. We're going.
@@ -878,19 +854,10 @@ That's right. That's right. And in fact, depending on how how massive the star i
 Really
 
 [00:58:34] Ramon E. Lopez:  
-By even you know Earth standards. In
+By even you know Earth standards, we're talking tens of millions of years.
 
 [00:58:37] Art Bell:  
-Other words, tens
-
-[00:58:38] Unknown Speaker 9:  
-Of
-
-[00:58:38] Ramon E. Lopez:  
-Millions of years.
-
-[00:58:38] Art Bell:  
-The bigger they are, the faster they burn.
+In other words, the bigger they are, the faster they burn.
 
 [00:58:41] Ramon E. Lopez:  
 The faster they burn, and and the bigger the bang when they go out.
@@ -1010,16 +977,7 @@ And Mercury does have a magnetic field.
 Oh whoa, whoa! This is all confusing me. I thought that a magnetic field was absolutely a function of the mass.
 
 [01:09:10] Ramon E. Lopez:  
-No, no. Magnetic fields are set up by currents that are flowing internal in the planet. And Mars doesn't have a magnetic field, so it must not have a liquid core like the Earth. And why Mercury might still have that? Maybe because it's so close to the Sun, the tidal forces still keep it molten inside. But Venus,
-
-[01:09:31] Art Bell:  
-Wait
-
-[01:09:31] Unknown Speaker 11:  
-A minute,
-
-[01:09:31] Ramon E. Lopez:  
-Which is about the same size as the Earth, Venus in many ways is very much like the Earth, and in other ways is surprisingly different from the Earth.
+No, no. Magnetic fields are set up by currents that are flowing internal in the planet. And Mars doesn't have a magnetic field, so it must not have a liquid core like the Earth. And why Mercury might still have that? Maybe because it's so close to the Sun, the tidal forces still keep it molten inside. But Venus, which is about the same size as the Earth, Venus in many ways is very much like the Earth, and in other ways is surprisingly different from the Earth.
 
 [01:09:39] Art Bell:  
 Well, now wait a minute. If it doesn't have, if these planets don't have a magnetic field, then presumably you could not launch a satellite, which would orbit around one of those planets minus a magnetic field, because there would be nothing to, to, to there would be no, there'd be nothing to orbit around. There'd be no magnetic field from which you could fix a satellite at a certain distance to orbit.
@@ -1393,11 +1351,8 @@ Do you think they don't want the public to understand something of that magnitud
 [01:42:51] Ramon E. Lopez:  
 I think certainly, from the point of view of an airline executive, you know, they would probably say, well, they don't really need to know that. And the last thing you want to do in public communications is to use the R word, you know, radiation. That really just frightens people because it's something that's you know unknowable and nasty and has you know unexpected consequences.
 
-[01:43:14] Unknown Speaker 14:  
-Yeah, I
-
 [01:43:14] Art Bell:  
-Know, but they have like on booze and and cigarettes and things like that. They have all these warnings for pregnant women, right?
+Yeah, I know, but they have like on booze and and cigarettes and things like that. They have all these warnings for pregnant women, right?
 
 [01:43:20] Ramon E. Lopez:  
 Right, and I wouldn't be surprised if over time we start to see more of that in the airline industry, like in Europe, that the the European Union has adopted these kinds of guidelines, and those guidelines have not been adopted here in the states yet. But the airlines are aware of this, and they're already dealing with some of
@@ -1582,9 +1537,6 @@ Maybe it's just one of those things that people know and they don't go out and t
 [01:59:05] Ramon E. Lopez:  
 Yeah, but I I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's that's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to to operate in in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to to whatever you can think of. They try to look at is there a correlation between human
 
-[01:59:47] Unknown Speaker 16:  
-That's
-
 [01:59:48] Art Bell:  
 Human behavior and human
 
@@ -1607,10 +1559,7 @@ Want to give him that out.
 No, I guess I wouldn't either. Now, there's-I want to talk to you a little bit about using the sun or using solar winds to travel in space. There are solar winds, aren't there? These particles that are just washing along like ocean waves.
 
 [02:01:14] Ramon E. Lopez:  
-That's right. Just a million miles an hour, generally blowing out
-
-[02:01:17] Unknown Speaker 17:  
-From
+That's right. Just a million miles an hour, generally blowing out from
 
 [02:01:18] Art Bell:  
 A million miles an hour. So I've read lots of good science fiction where they put up these giant solar sails, and they catch these waves, and pretty soon, before you know it, they're doing darn near the speed of light.
@@ -1622,13 +1571,7 @@ Well, you won't do a speed of light because you'll get up to a million miles an 
 Kilometers. Yeah, I said darn near.
 
 [02:01:37] Ramon E. Lopez:  
-But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There, there is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse. a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mockup
-
-[02:02:23] Unknown Speaker 18:  
-Really
-
-[02:02:24] Ramon E. Lopez:  
-Of the satellite in in their clean room in the space research institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
+But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There, there is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse. a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
 
 [02:02:33] Art Bell:  
 So that would mean that satellites, instead of having a finite amount of fuel in which to do their station keeping, could, like a boat sails on the ocean, simply tack. Put the sail out. Essentially,
@@ -1832,10 +1775,7 @@ Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be 
 That. Yeah, but and the ozone hole has actually made it to above you.
 
 [02:19:15] Ramon E. Lopez:  
-Then then you're you're even in more danger from from the the bad ultraviolet. the the whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a
-
-[02:19:31] Ramon E. Lopez:  
-man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the the hole is continuing to grow, and and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't I don't know where where we stand with predictions of when that's going to happen.
+Then then you're you're even in more danger from from the the bad ultraviolet. the the whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the the hole is continuing to grow, and and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't I don't know where where we stand with predictions of when that's going to happen.
 
 [02:20:02] Art Bell:  
 Well, we don't we don't make changes that affect economics very frequently. We just don't do it at that of that magnitude. So science must have been pretty damn sure that we were contributing to the size of the ozone hole, or it must have been a good enough bet to to cause the economic dislocation that the change in not using a freon anymore, you know, and all the rest of it caused.
@@ -1958,10 +1898,7 @@ That's kind of amazing.
 It is. Your other question?
 
 [02:26:15] Caller 3:  
-They know why, if the surface is only eight thousand degrees, why the corona is a million degrees or whatever it
-
-[02:26:23] Unknown Speaker 21:  
-Is?
+They know why, if the surface is only eight thousand degrees, why the corona is a million degrees or whatever it is?
 
 [02:26:23] Art Bell:  
 Good. If you hadn't asked that, I would have called her. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.
@@ -2062,14 +1999,11 @@ There's one I'd never heard of: oil pipelines.
 [02:35:41] Ramon E. Lopez:  
 Yeah, they get an electric current running in the oil pipeline, and you get corrosion.
 
-[02:35:47] Unknown Speaker 24:  
-I
-
 [02:35:47] Art Bell:  
-Never thought
+I never thought about that.
 
 [02:35:48] Ramon E. Lopez:  
-About. So oil companies also pay attention to space weather forecasts, and they are monitoring their pipelines, and they'll bias the voltages and try to keep currents from running through those pipes, because if you do have current running through the pipe, then you get like electroplating in reverse. You get corrosion, and the the lifetime of the pipes drops dramatically.
+So oil companies also pay attention to space weather forecasts, and they are monitoring their pipelines, and they'll bias the voltages and try to keep currents from running through those pipes, because if you do have current running through the pipe, then you get like electroplating in reverse. You get corrosion, and the the lifetime of the pipes drops dramatically.
 
 [02:36:11] Art Bell:  
 Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
@@ -2120,16 +2054,10 @@ As far as the global warming issue goes, I don't know which is more important. T
 Well, I hate to inject politics, but it's unavoidable. I mean, we are not implementing the Kyoto Treaty. There was a big brouhaha here recently, where the president, he said, bureaucracy released a report saying that indeed man's hand is responsible for what's going on. All the rest of it. The president went berserk, said it came from his own bureaucracy, and he didn't agree with the report at all. And we're not going to really take any action. It looks as though other than what we did for with respect to the ozone, but with respect to global warming, we are not going to implement any change that will affect our economy, which is already highly affected right now anyway. Any comments on all that?
 
 [02:39:45] Ramon E. Lopez:  
-Well, my my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation.
-
-[02:40:14] Unknown Speaker 26:  
-Remediation
-
-[02:40:15] Ramon E. Lopez:  
-To deal with with. What
+Well, my my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
 
 [02:40:16] Art Bell:  
-Do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.
+What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.
 
 [02:40:26] Ramon E. Lopez:  
 I my personal feeling is that right now it's not necessarily the time to have a major restructuring of our economy to to deal with with this issue. I mean, that's that's a but that. See, now I've stepped away from myself as a scientist, and I'm talking is just an ordinary citizen with political views.

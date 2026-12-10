@@ -85,37 +85,25 @@ That's
 Right. They did. Huh?
 
 [00:06:41] Ken Goddard:  
-Yeah, we were shut down for
-
-[00:06:42] Unknown Speaker 1:  
-Three weeks.
+Yeah, we were shut down for three weeks.
 
 [00:06:44] Art Bell:  
-I understand though, that you also get public donations. Through the
+I understand though, that you also get public donations?
 
-[00:06:50] Ken Goddard:  
-Fish and Wildlife Foundation, we can get donations. We're not allowed to have donations sent directly to us.
+[00:06:48] Ken Goddard:  
+Through the Fish and Wildlife Foundation, we can get donations. We're not allowed to have donations sent directly to us.
 
 [00:06:55] Art Bell:  
 Oh, no kidding!
 
 [00:06:56] Ken Goddard:  
-That would be the conflict of interest
+That would be the conflict of interest situation.
 
 [00:06:59] Art Bell:  
-Situation. Okay. I've got. They gave me a mailing address here. If people wanted to make a donation, is it okay
+Okay. I've got. They gave me a mailing address here. If people wanted to make a donation, is it okay to give that out?
 
-[00:07:08] Unknown Speaker 2:  
-To
-
-[00:07:08] Art Bell:  
-Give that out?
-
-[00:07:09] Unknown Speaker 3:  
-Sure.
-
-[00:07:10] Ken Goddard:  
-We we would have to direct the money actually to the Fish and Wildlife Foundation in Washington D.C. If you sent it to the Department of Interior, would go there and would would get to us eventually. We just can't take it directly.
+[00:07:09] Ken Goddard:  
+Sure. We would have to direct the money actually to the Fish and Wildlife Foundation in Washington D.C. If you sent it to the Department of Interior, would go there and would would get to us eventually. We just can't take it directly.
 
 [00:07:22] Art Bell:  
 Oh, in that case, I can't give out. Somebody from your agency sent me an address in Eagle Point, Oregon. and I guess I guess maybe that is not not the right one, huh?
@@ -139,37 +127,34 @@ Oh, sure, it is. Okay, well, I mean, we can't get the money, but I mean,
 They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's one eight hundred four six zero seven eight four nine. Again, one eight hundred four six zero seven eight four nine. That's separate entity, and it cares for for birds, right? Yep. All right, and so that's that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
 
 [00:08:25] Ken Goddard:  
-I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll I'll mail you an address once
+I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll I'll mail you an address once I get back to work.
 
 [00:08:34] Art Bell:  
-I get back to work. All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls out east to the Rockies. We go. You're on the air with Ken. Hi. Good morning, Art. Good morning, Dee. Where are you, sir?
+All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.
 
-[00:08:45] Unknown Speaker 2:  
-And Ken.
+[00:08:42] Caller 1:  
+Good morning, Art.
 
-[00:08:45] Unknown Speaker 4:  
-I'm in the
+[00:08:43] Art Bell:  
+Good morning to you. Where are you, sir?
 
-[00:08:47] Caller 1:  
-Detroit area. Yeah. Good morning. Listening to WJR, but for the first time since you came on here October 30th, Art, they've taken you off the air after the four o'clock news.
+[00:08:45] Caller 1:  
+And Ken, I'm in the Detroit area. Good morning. Listening to WJR, but for the first time since you came on here October 30th, Art, they've taken you off the air after the four o'clock news.
 
 [00:08:57] Art Bell:  
 After the four o'clock news, yeah, I know they made a shift there, and hopefully it'll shift back. But it's just a one-hour shift.
 
 [00:09:02] Caller 1:  
-Oh, so that is a temporary thing.
+Oh, so that is a temporary thing?
 
-[00:09:05] Unknown Speaker 5:  
-I have
-
-[00:09:06] Art Bell:  
-No idea. You'd have to give WJR a call.
+[00:09:05] Art Bell:  
+I have no idea. You'd have to give WJR a call.
 
 [00:09:08] Caller 1:  
-Okay, that's what I'll do. I just wanted to make you aware of that. Evidently, you are, and
+Okay, that's what I'll do. I just wanted to make you aware of that. Evidently, you are, and I wanted to thank you for a good show tonight.
 
 [00:09:14] Art Bell:  
-I wanted to thank you for the show tonight. All right, thank you. I very much appreciate it. And Wildcard Line, you're on the air with Ken Goddard.
+All right, thank you. I very much appreciate it. And Wildcard Line, you're on the air with Ken Goddard.
 
 [00:09:22] Caller 2:  
 Hello there.
@@ -178,19 +163,16 @@ Hello there.
 Oh yes. Hi. Where are you?
 
 [00:09:24] Caller 2:  
-I'm Janesville, Wisconsin.
+I'm in Janesville, Wisconsin.
 
 [00:09:26] Art Bell:  
 Yes, sir.
 
 [00:09:27] Caller 2:  
-And I would like to know what I, as a just one person in the world, can do to alleviate the problem of the spreading of disease.
+And I would like to know what I, as just one person in the world, can do to alleviate the problem of the spreading of the disease.
 
 [00:09:37] Art Bell:  
-No, no. Actually, in a lot of ways, that's a very
-
-[00:09:39] Art Bell:  
-Good question from Wisconsin, Ken. What can any single individual do. The
+Well, actually, in a lot of ways, that's a very good question from Wisconsin, Ken. What can any single individual do. The
 
 [00:09:46] Ken Goddard:  
 One issue is be thoughtful about, for example, if you travel to a foreign country, bringing things back that don't go through quarantine. That's the whole point of a quarantine to make sure there's nothing in these fruits, vegetables, or animals that could impact our own resident species, plant and animal. Lots will try to smuggle things through, you know, being afraid they'll be a problem. They could cause immense damage.
@@ -238,13 +220,7 @@ I beg your pardon.
 Are you coming to Portland all by yourself?
 
 [00:11:30] Art Bell:  
-I am coming to
-
-[00:11:31] Art Bell:  
-Portland. Well, no,
-
-[00:11:33] Art Bell:  
-I'm not by myself.
+I am coming to Portland. Well, no, I'm not by myself.
 
 [00:11:34] Caller 3:  
 I like to see your cat.
@@ -319,10 +295,10 @@ Ken.
 Can you name this bumper music? Ha ha ha ha. The full deal. Number to call: one eight hundred five six two six four three eight. I'll give it to you again. Write it down: one eight hundred. Phone calls heavily now. Back with Ken Goddard. Are you there, Ken? Absolutely. All right, let's rock. East of the Rockies, rocking. Speaking of rocks, you're on the air with Ken Goddard. Where are you calling from, please?
 
 [00:14:27] Caller 5:  
-I'm calling from Memphis, Tennessee. Yes,
+I'm calling from Murfreesboro, Tennessee.
 
 [00:14:29] Art Bell:  
-Sir.
+Yes, sir.
 
 [00:14:30] Caller 5:  
 Okay, Mister Goddard. Yes. Okay, I was listening to your show and and your discussion on DNA and genetic research. huh. Okay, how far along down the road do you see my one of my instructors at the university was talking about designer babies?
@@ -411,16 +387,7 @@ Where are you going?
 I'd be amazed about because Ashland doesn't seem to be the type of city that runs anybody.
 
 [00:18:53] Caller 6 (Jeff):  
-No, exactly. It's
-
-[00:18:54] Unknown Speaker 7:  
-A
-
-[00:18:54] Ken Goddard:  
-Pretty mild.
-
-[00:18:55] Caller 6 (Jeff):  
-I used to play soccer there in high school and in tournaments.
+No, exactly. It's pretty mild. I used to play soccer there in high school and in tournaments.
 
 [00:18:58] Art Bell:  
 Okay, where are you going with this?
@@ -495,13 +462,10 @@ Yeah, but you remember the movie? They threw pictures of the women and children 
 That's right. And you guys decide: Do you you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
 
 [00:24:28] Art Bell:  
-Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking, we're talking elimination of the city if that behavior is contained
-
-[00:25:05] Unknown Speaker 8:  
-By
+Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking, we're talking elimination of the city if that behavior is contained by a continent.
 
 [00:25:07] Ken Goddard:  
-Continent. Except people get on airplanes.
+Except people get on airplanes.
 
 [00:25:09] Art Bell:  
 Well, yeah. We're gonna. We may have a chance to find out about that right now with this rabbit virus in Australia. Do you think it'll be contained to Australia? Is there a reason to think
@@ -576,13 +540,10 @@ Hi, I'm a little nervous. I've never called into a show. Oh, don't.
 I'm very easy to talk. You can ask anything you wish.
 
 [00:26:56] Caller 8 (Lynn):  
-Okay. I got to give you a little background first. the early eighties, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take a an injection for forty dollars, and they said it was sponsored by the United States government. Of what? I'm sorry. I'm sorry. What was the injection of? I'm not sure. They didn't tell us. Okay.
+Okay. I got to give you a little background first. the early eighties, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take a an injection for forty dollars, and they said it was sponsored by the United States government. Of what? I'm sorry. I'm sorry. What was the injection of? I'm not sure. They didn't tell us.
 
-[00:27:41] Unknown Speaker 9:  
-And and
-
-[00:27:42] Art Bell:  
-Did you volunteer?
+[00:27:41] Art Bell:  
+Okay. And did you volunteer?
 
 [00:27:43] Caller 8 (Lynn):  
 Yes, I did. Forty dollars. I have been to you. And
@@ -606,19 +567,10 @@ All right. Thank you. God, What a great question, though. In a way, good questio
 Yes, I can't. I'm not aware of any agency that would do anything like that. I would never want to.
 
 [00:28:22] Art Bell:  
-Do you ever hear something? You ever hear of the Tuskegee experiments, Ken? Yeah, yeah. So I don't know that your statement's operative. Yeah, I'd like to think
+Do you ever hear something? You ever hear of the Tuskegee experiments, Ken? Yeah, yeah. So I don't know that your statement's operative.
 
-[00:28:31] Unknown Speaker 10:  
-We're
-
-[00:28:32] Ken Goddard:  
-More civilized and
-
-[00:28:33] Art Bell:  
-Intelligent,
-
-[00:28:34] Ken Goddard:  
-And a few other things. Maybe I'm being optimistic.
+[00:28:30] Ken Goddard:  
+Yeah, I'd like to think we're more civilized and intelligent than a few other things. Maybe I'm being optimistic.
 
 [00:28:36] Art Bell:  
 Well, then I do believe also there was the announcement by a member of this administration that they fed plutonium to some children. That sort of thing. Recently? No, no, no, no. In the past. Oh, yes. Yeah, I'm sadly very much aware of that. I don't think we talk about recent stuff. You know, that's 20 years from now. Yeah. But I mean, if we were doing that kind of thing 20 years ago, I wonder what the hell we're doing now.
@@ -711,13 +663,10 @@ We try we we try to take our work seriously, but not ourselves seriously.
 Yeah, I wanted to make a couple of comments first. That that guy that that guy that hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people. All right,
 
 [00:33:44] Art Bell:  
-But again, that is kind of off topic, and that's that's why. And he even wandered further than that, so I don't see how that necessarily applies to something. Well,
+But again, that is kind of off topic, and that's that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
 
-[00:33:51] Unknown Speaker 11:  
-I
-
-[00:33:52] Caller 9:  
-Just wanted to make that small comment. But my my my the reason I started the call about an hour ago, right, was was the immortality thing. Oh yeah, oh yeah, immortality question. Is that
+[00:33:51] Caller 9:  
+Well, I just wanted to make that small comment. But my my my the reason I started the call about an hour ago, right, was was the immortality thing. Oh yeah, oh yeah, immortality question. Is that
 
 [00:34:01] Ken Goddard:  
 A wonderful question?
@@ -981,19 +930,22 @@ Yeah,
 Uh huh,
 
 [00:43:35] Art Bell:  
-Yeah, and when you get up there with your boss, he might say, " Now listen here, Ken, I'm sorry, but you know what we've got here is a panic situation." Sure. So you might not pick up phone call on the bell
+Yeah, and when you get up there with your boss, he might say, " Now listen here, Ken, I'm sorry, but you know what we've got here is a panic situation." Sure. So you might not pick up phone call or a bell at all.
 
-[00:43:48] Unknown Speaker 14:  
-At all. Huh?
-
-[00:43:49] Ken Goddard:  
-Maybe I. Actually, it might make it difficult on you. Pull you into that same emotional
+[00:43:48] Ken Goddard:  
+Huh. Maybe I... Actually, it might make it difficult on you. Pull you into that same emotional conflict.
 
 [00:43:54] Art Bell:  
-Conflict. All right, west of the Rockies, you're on the air with Ken Goddard. Hi. Hello there. Hi. Yes, you're on the air, sir. We don't just pre-screen calls. Where are you? Hello. Hello. Are you there? Last chance. I guess not. Wildcard line, you're on the air with Ken Goddard. Good morning. Hi, Art. This is
+All right, west of the Rockies, you're on the air with Ken Goddard. Hi.
 
-[00:44:16] Caller 10:  
-Mark McConnell. I just wanted to add a little information to the stuff you were talking about-the horses in Australia. Oh yes, please. Okay, it was about seven months ago. It was at a horse stud farm that out a little ways from Brisbane on the northeast coast of Queensland. There were about nine horses that came down with this unknown virus. Was it a lung infection? Yeah, it was a lung infection.
+[00:43:59] Unknown Speaker 14:  
+Hello there.
+
+[00:44:00] Art Bell:  
+Hi. Yes, you're on the air, sir. We don't just pre-screen calls. Where are you? Hello. Hello. Are you there? Last chance. I guess not. Wildcard line, you're on the air with Ken Goddard. Good morning.
+
+[00:44:15] Caller 10:  
+Hi, Art. This is Mark [inaudible]. I just wanted to add a little information to the stuff you were talking about-the horses in Australia. Oh yes, please. Okay, it was about seven months ago. It was at a horse stud farm that out a little ways from Brisbane on the northeast coast of Queensland. There were about nine horses that came down with this unknown virus. Was it a lung infection? Yeah, it was a lung infection.
 
 [00:44:45] Art Bell:  
 Did I have it about right when I said it? Because I think I read it in a news release. It dissolved the lungs.
@@ -1005,22 +957,10 @@ Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a fa
 There's no question about it. But if it can make it to 50 miles, [passage omitted] Now, if all the rabbits here in the U.S. were to die, somebody might say, " Who cares?" Well, it
 
 [00:46:07] Caller 10:  
-Sounds like there may be a one, three, five percent of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary. All right, thank you very
+Sounds like there may be a one, three, five percent of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
 
-[00:46:53] Unknown Speaker 15:  
-Much
-
-[00:46:53] Art Bell:  
-For
-
-[00:46:53] Unknown Speaker 16:  
-The
-
-[00:46:55] Caller 10:  
-Call.
-
-[00:46:56] Art Bell:  
-It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken.
+[00:46:52] Art Bell:  
+All right, thank you very much for the call. It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken.
 
 [00:47:07] Ken Goddard:  
 Well, we got
@@ -1053,10 +993,7 @@ I don't know. That's a that's a nice one. Yeah. I'm trying to imagine what a wha
 Are. In fact, in fact, don't they vector specifically with viruses to introduce genetic material? So, so in other words, let us extend this. Suppose suddenly some little virus were to mutate by itself and go in there and turn that aging switch we were talking about.
 
 [00:49:39] Ken Goddard:  
-You want to be a fiction writer? This
-
-[00:49:40] Ken Goddard:  
-Is good.
+You want to be a fiction writer? This is good.
 
 [00:49:41] Art Bell:  
 Oh, I
@@ -1074,10 +1011,7 @@ It's not likely. But boy, what an idea!
 What a cool question, huh? East of the Rockies, you're on the air with Ken Goddard. Hi.
 
 [00:49:54] Caller 11:  
-Hi. I was curious if you were aware that
-
-[00:49:59] Caller 11:  
-Those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to twenty two percent. At least that's what I've heard.
+Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to twenty two percent. At least that's what I've heard.
 
 [00:50:21] Art Bell:  
 In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for twenty two percent of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up eighty seven percent.
@@ -1144,22 +1078,19 @@ All right. Well, do you agree with that, or Ken? Or do you think that?
 I don't intend on being a drone. First of all, I want to fight back. I'd rather go as a human.
 
 [01:04:48] Art Bell:  
-There you go. All right. Good answer. And I'm now going to bring up something that's really odd. I don't know how to address this with you, except to tell you I know it's true. In the New Yorker magazine, the new issue of the New Yorker magazine, there is an article saying that sperm counts, male sperm counts, human worldwide, are going down at a rate they have never seen before. And if you were to project the rate of decline would go to zero in our lifetime. Oh
+There you go. All right. Good answer. And I'm now going to bring up something that's really odd. I don't know how to address this with you, except to tell you I know it's true. In the New Yorker magazine, the new issue of the New Yorker magazine, there is an article saying that sperm counts, male sperm counts, human worldwide, are going down at a rate they have never seen before. And if you were to project the rate of decline would go to zero in our lifetime.
 
 [01:05:19] Ken Goddard:  
-Really?
+Oh, really?
 
 [01:05:20] Art Bell:  
 Yeah.
 
 [01:05:20] Ken Goddard:  
-And you sure wouldn't think it by seeing the the population explosion.
-
-[01:05:26] Unknown Speaker 17:  
-But
+Hmm. You sure wouldn't think it by seeing the population explosion, but okay.
 
 [01:05:28] Art Bell:  
-Okay. Ah yes, for now. Okay. Yeah,
+Ah yes, for now. Okay. Yeah,
 
 [01:05:30] Ken Goddard:  
 Sure.
@@ -1306,16 +1237,7 @@ From what I understand, about half of the people, maybe 55 percent, will ultimat
 Which may we need to find out why their immune systems can do that.
 
 [01:10:07] Caller 13 (Mike):  
-Yeah, that
-
-[01:10:08] Unknown Speaker 18:  
-May
-
-[01:10:08] Ken Goddard:  
-Be our key.
-
-[01:10:08] Caller 13 (Mike):  
-I I hope I'm one of those that will be asymptomatic. I'm not HIV positive. I have checked that out, but I wanted to just comment. Art, keep up the good work, and glad to hear that there's a lot of people here in Phoenix that support your show. Oh, it's
+Yeah, that may be our key. I hope I'm one of those that will be asymptomatic. I'm not HIV positive. I have checked that out, but I wanted to just comment. Art, keep up the good work, and glad to hear that there's a lot of people here in Phoenix that support your show. Oh, it's
 
 [01:10:24] Art Bell:  
 Incredible. Thank you very much for the call. I appreciate it. West of the Rockies, you're on the air with Ken Goddard. Good morning.
@@ -1468,16 +1390,13 @@ It sounds like a you know that it's a it's something that could happen. Now, wha
 How many viruses do we know about? Ken in history that have, in essence, burned themselves out. Ebola, for example, burns quickly and then burns out as long as it's not a densely populated area. I was wondering, did did they ever find the sources? Not to my knowledge.
 
 [01:16:53] Ken Goddard:  
-Yeah. You know, whether it burned out or went to a a stable state in a host, waiting for another better
-
-[01:17:00] Unknown Speaker 19:  
-Host.
+Yeah. You know, whether it burned out or went to a a stable state in a host, waiting for another better host.
 
 [01:17:01] Art Bell:  
-It's like it's always sitting there waiting, isn't
+It's like it's always sitting there waiting, isn't it?
 
 [01:17:03] Ken Goddard:  
-It? Yeah. Yeah, that that would be the unnerving part. I think is is determining what it's what would you call it? A dormant host might be.
+Yeah. Yeah, that that would be the unnerving part. I think is is determining what it's what would you call it? A dormant host might be.
 
 [01:17:17] Art Bell:  
 Scary crime scene work. Yes, exactly right. All right, west of the Rockies, you're on the air with Ken Goddard. Good morning.

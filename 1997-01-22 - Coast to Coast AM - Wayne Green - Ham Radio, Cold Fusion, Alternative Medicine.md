@@ -315,10 +315,7 @@ Yes, why? Well,
 Well,
 
 [00:22:27] Art Bell:  
-Okay,
-
-[00:22:27] Art Bell:  
-That that that answers it. The question is why are they able to get their youngsters involved and we're not?
+Okay, that that that answers it. The question is why are they able to get their youngsters involved and we're not?
 
 [00:22:33] Wayne Green:  
 Because they have the radio clubs in schools. Peer pressure. So
@@ -1691,7 +1688,7 @@ But for goodness' sake, let's find out more about it. And if anybody out there k
 The important zip code zero three four five eight. Right, right, all right. Wildcard line, you're on the air with Wayne Green. Hello.
 
 [01:51:21] Caller 5 (Mr. White):  
-Hello, this is Mr. White, Phoenix, Arizona.
+Hello, Art. This is Mr. White, Phoenix, Arizona.
 
 [01:51:25] Art Bell:  
 Yes, sir.
@@ -1869,13 +1866,8 @@ And you're just a little bit younger than I, and I've been a ham for thirty six 
 [02:01:33] Art Bell:  
 Really.
 
-So
-
-[02:01:34] Unknown Speaker 6:  
-We, you know,
-
-[02:01:36] Caller 7 (Dave):  
-Through the years you find out all kinds of things like that. I'm listening to you guys on KCMO 810 here in Kansas City, and listening to the Heard Island Expedition the other year, and that can be kind of interesting and teach you some geography. We learned a lot of geography in the last 36.
+[02:01:34] Caller 7 (Dave):  
+So, you know, through the years you find out all kinds of things like that. I'm listening to you guys on KCMO 810 here in Kansas City, and listening to the Heard Island Expedition the other year, and that can be kind of interesting and teach you some geography. We learned a lot of geography in the last 36.
 
 [02:01:54] Wayne Green:  
 I love going on the expeditions.
@@ -1971,10 +1963,7 @@ Yeah, but I wonder how much it would take to just simply disrupt that magic litt
 Yeah, I think that that is something that Wilhelm Reich was working on with his orgone. And of course, they arrested him, destroyed his laboratory and all of his equipment, and put him in prison where he kind of mysteriously died.
 
 [02:08:34] Art Bell:  
-Wild Card Line, you're on the air with Wayne Green.
-
-[02:08:37] Unknown Speaker 7:  
-Hi.
+Wild Card Line, you're on the air with Wayne Green. Hi.
 
 [02:08:39] Caller 9:  
 Hi, Art.
@@ -1986,10 +1975,10 @@ Hi, I can barely hear you there, dear. You're going to have to scream at us. Whe
 I'm in Las Vegas.
 
 [02:08:43] Art Bell:  
-All right. Is
+All right.
 
-[02:08:44] Unknown Speaker 7:  
-That better?
+[02:08:44] Caller 9:  
+Is that better?
 
 [02:08:45] Art Bell:  
 That's better.
@@ -2274,16 +2263,7 @@ Right, so they're going to have to pay more. That's all.
 Yeah,
 
 [02:24:21] Wayne Green:  
-But
-
-[02:24:21] Art Bell:  
-You
-
-[02:24:21] Unknown Speaker 10:  
-Know,
-
-[02:24:22] Wayne Green:  
-A couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and and getting poisoned. All
+But, you know, a couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and and getting poisoned. All
 
 [02:24:28] Art Bell:  
 Right, where? So, what route do you suggest for them if they want to buy one of these machines?
@@ -2298,13 +2278,10 @@ All right, all right, that's good. And the way to get in touch with you, I don't
 Okay, eight hundred numbers are two seven four seventy three seventy three and and six seven seven eight eight three eight. Or just drop a note to Wayne Green, Peterborough, New Hampshire, O three four five eight.
 
 [02:25:18] Art Bell:  
-Ah, that's P E T E R B O R O U G H. Peterborough. That's
+Ah, that's P E T E R B O R O U G H. Peterborough.
 
-[02:25:25] Unknown Speaker 11:  
-Right. But
-
-[02:25:26] Wayne Green:  
-You would you wouldn't believe the spellings that I get.
+[02:25:25] Wayne Green:  
+That's right, but you wouldn't believe the spellings that I get.
 
 [02:25:28] Art Bell:  
 Yes, I would. I live in Pahrump, Nevada. You'll see what they put down for that. First-time caller line, you're on the air with Wayne Green. Hello.
@@ -2349,28 +2326,13 @@ So, do you have a, do you have your tape or a?
 Yeah, I have it. I have tapes available for that, and it's on my list of stuff that I send out. I have a booklet also on how to pass the the the five word a minute code test with less than one hour of study. You're kidding. No, I'm not kidding.
 
 [02:28:20] Caller 14:  
-And this is,
-
-[02:28:20] Unknown Speaker 1:  
-I can find this in your. You'll find
-
-[02:28:23] Unknown Speaker 12:  
-This
+And this is, I can find this in your...
 
 [02:28:23] Wayne Green:  
-In
+You'll find this in my list of stuff that Wayne puts out.
 
-[02:28:23] Unknown Speaker 1:  
-My
-
-[02:28:23] Unknown Speaker 13:  
-In
-
-[02:28:24] Wayne Green:  
-My list of stuff that Wayne puts out. All
-
-[02:28:26] Unknown Speaker 1:  
-Right. All right. The second the second question is real quick. The ARRL, we were talking. You were talking about the fact that it was composed of a lot of old-timers that just don't want to get rid of that code because of the fact that they had to learn it. Exactly. And anyone that doesn't doesn't know the code is
+[02:28:26] Caller 14:  
+All right. All right. The second the second question is real quick. The ARRL, we were talking. You were talking about the fact that it was composed of a lot of old-timers that just don't want to get rid of that code because of the fact that they had to learn it. Exactly. And anyone that doesn't doesn't know the code is
 
 [02:28:44] Wayne Green:  
 Never mind that
@@ -2618,13 +2580,10 @@ Yeah. Oh, I knew they were on there, but I didn't know they had TV until. Oh yea
 Thousands. Thousands of hams on TV. You bet. They're having a ball with it. And I think ham radio is going to make a big comeback. People get tired of paying their cellular bill.
 
 [02:36:28] Art Bell:  
-That may well be. But I think it's wishful thinking. We need something startlingly new for ham radio, and
-
-[02:36:40] Unknown Speaker 15:  
-Or
+That may well be. But I think it's wishful thinking. We need something startlingly new for ham radio, and, uh...
 
 [02:36:40] Wayne Green:  
-At least we used to do all of the development and inventing of new technologies, and once we got killed 30 years ago, we pretty well stopped doing that. But up until then, we invented and pioneered narrowband FM, which is all that's used on VHF these days. We invented, essentially, embedded single sideband, which is what's used for shortwave communications.
+We used to do all of the development and inventing of new technologies, and once we got killed 30 years ago, we pretty well stopped doing that. But up until then, we invented and pioneered narrowband FM, which is all that's used on VHF these days. We invented, essentially, embedded single sideband, which is what's used for shortwave communications.
 
 [02:37:06] Art Bell:  
 Oh, listen! Here's a way to jump into the middle of a good controversy. On 75 meters, this is for the hams out there. Indeed, single sideband is the preferred mode, but there are a lot of people clinging to or reviving AM and using up massive amounts of spectrum at 75 meters. What do you say about that?
@@ -2641,25 +2600,25 @@ Well, maybe narrowband spark.
 [02:37:44] Art Bell:  
 East of the Rockies, You're on the air with Wayne Green. Hello. Ah,
 
-[02:37:50] Caller 19:  
+[02:37:50] Caller 19 (Dwight):  
 Good morning, sir.
 
 [02:37:51] Art Bell:  
 How are you? Where are you?
 
-[02:37:52] Caller 19:  
-I'm in Tennessee. This is Dewatt in Tennessee.
+[02:37:52] Caller 19 (Dwight):  
+I'm in Tennessee. This is Dwight in Tennessee.
 
 [02:37:55] Art Bell:  
 Yes, sir.
 
-[02:37:55] Caller 19:  
+[02:37:55] Caller 19 (Dwight):  
 Good morning, Mister Green.
 
 [02:37:57] Wayne Green:  
 Howdy. How are you, sir? Well, so far so good. Trans something. Okay.
 
-[02:38:01] Caller 19:  
+[02:38:01] Caller 19 (Dwight):  
 I'm a ham operator, also. I guess you're getting a lot of calls tonight about that. And what have you heard about the proposal that they've come up with about limiting limiting that to 50 watts on HF here tonight.
 
 [02:38:16] Art Bell:  
@@ -3094,13 +3053,10 @@ And it's well, and it's very simple. All you do is measure your pulse and find o
 What?
 
 [02:58:36] Wayne Green:  
-And then avoid it. That is
-
-[02:58:39] Unknown Speaker 19:  
-That is. Now
+And then avoid it.
 
 [02:58:39] Caller 25:  
-Say it again.
+That is... Now, say it again.
 
 [02:58:40] Wayne Green:  
 I'm. It's the pulse test. It's a five dollar book by Dr. Albert Coca, C O C A, and it's put out by one of the major publishers. And it's on my list of books that you're absolutely totally insane if you don't read. Great. Sounds wonderful. All right. I guess we. Give my address again.
@@ -3187,13 +3143,7 @@ Yeah,
 And should this couple, since they broke a half a dozen federal and state regulations, should they be arrested and prosecuted?
 
 [03:01:22] Art Bell:  
-All right. The
-
-[03:01:23] Art Bell:  
-Cellular reception of
-
-[03:01:24] Art Bell:  
-Newt Gingrich and company.
+All right. The cellular reception of Newt Gingrich and company.
 
 [03:01:27] Wayne Green:  
 Well, there's more than small question as to whether it was this couple or whether this was a more organized effort than that. So I think we're going to get into the mix, into some deep waters with that. But on the surface of it, yes, it was illegal and they should get in trouble for it. But you know who's going to do it?

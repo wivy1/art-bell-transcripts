@@ -70,10 +70,7 @@ Hello, Art.
 This is Greg from WABC Country over here in New York.
 
 [00:27:11] Art Bell:  
-All right, Greg, get into that telephone and project like there were millions
-
-[00:27:15] Unknown Speaker 4:  
-Listening.
+All right, Greg, get into that telephone and project like there were millions listening.
 
 [00:27:16] Caller 2 (Greg):  
 Okay, then I'll use my former AFRTS voice.
@@ -100,10 +97,7 @@ Well, that that sounds that sounds interesting to me. I'm still going to listen 
 Yes, I know. Thank you very, very much. That's the highest compliment. Not everything that you hear on Coast to Coast AM is true, or comes true, obviously. However, I think one reason for the show's phenomenal success over the years is that a whole lot of what you hear does come true. Things that are heard here, three, six, even twelve months later, come to pass, and so you get to hear them here first. And that's always been part of the beauty of the show, in that we deal with things and people that other shows wouldn't touch with a ten-foot pole. And sometimes that results in silliness or BS, and sometimes it results in magic, absolute magic. East of the Rockies, you're on the air.
 
 [00:29:23] Caller 3 (Alessandra):  
-Hi. Hi,
-
-[00:29:25] Caller 3 (Alessandra):  
-This is Alessandra listening in Chicago.
+Hi. Hi, this is Alessandra listening in Chicago.
 
 [00:29:27] Art Bell:  
 Well, all right.
@@ -156,20 +150,11 @@ Ah,
 [00:30:47] Art Bell:  
 Well, what the heck, huh?
 
-[00:30:49] Unknown Speaker 5:  
-So
-
-[00:30:50] Caller 3 (Alessandra):  
-Cool. So will you keep us posted on that?
+[00:30:49] Caller 3 (Alessandra):  
+So cool. So will you keep us posted on that?
 
 [00:30:52] Art Bell:  
-Depend on
-
-[00:30:52] Caller 3 (Alessandra):  
-It.
-
-[00:30:53] Art Bell:  
-Yeah, sure.
+Depend on it. Yeah, sure.
 
 [00:30:54] Caller 3 (Alessandra):  
 Yeah. Okay. Well, I mean, I mean, so how would we find out? You know, that I mean, just to have closure on. Oh,
@@ -184,10 +169,7 @@ Wonderful. Okay, two things about sleep. What was that little technique that you
 Guaranteed to work every time. Here is what you do: you're tossing, you're turning, you're saying, " Why am I even in bed trying? This is painful." And so here's what you do: you lie in bed, you take two gigantically deep breaths, then you close your eyes and one thing at a time. One, you consciously work on this in your mind. You relax your hand, you relax your arm, you relax your upper body, you relax your leg, your feet, your legs, one at a time. You go through it mentally. One, it's like counting sheep, except you're not. You're you're consciously relaxing each part of your body, and if you're not asleep by then, which you probably will be before you finish off all the body parts, you take a couple of more big deep breaths of oxygen, and baby, you're gone. You're you're asleep.
 
 [00:32:28] Caller 3 (Alessandra):  
-Okay. Well, I won't do it until Coast is over. And and here is the other thing that I have been wanting to ask you for a long time. A few years ago, you were telling us about these dreams that you were having, where you actually felt like it was a second existence. something about being a person in Mississippi. Remember
-
-[00:32:52] Unknown Speaker 6:  
-This?
+Okay. Well, I won't do it until Coast is over. And and here is the other thing that I have been wanting to ask you for a long time. A few years ago, you were telling us about these dreams that you were having, where you actually felt like it was a second existence. something about being a person in Mississippi. Remember this?
 
 [00:32:52] Art Bell:  
 No.
@@ -196,19 +178,7 @@ No.
 Oh, you said you were having all these dreams.
 
 [00:32:55] Art Bell:  
-I was in Mississippi once. I remember
-
-[00:32:58] Unknown Speaker 7:  
-That.
-
-[00:32:58] Caller 3 (Alessandra):  
-Oh, you
-
-[00:32:58] Unknown Speaker 8:  
-Said
-
-[00:32:59] Art Bell:  
-Greenville Air Force Base.
+I was in Mississippi once. I remember that. Greenville Air Force Base.
 
 [00:33:00] Caller 3 (Alessandra):  
 No, you said you were having these dreams, and it was actually like a second life, and it kept recurring and recurring and recurring.
@@ -235,13 +205,16 @@ The call. Thank you.
 It's been great talking to you.
 
 [00:33:50] Art Bell:  
-Take care. Yeah. Lately, I've been I've been sleeping exceptionally well, which probably indicates that I have a fairly, you know, that life is pretty good right now, and I've been getting a lot of sleep, which I think also is good. I think the body, you know, does a lot of healing. It's best healing work when it's getting deep sleep. But what do I know? West of the Rockies, you're on the air.
+Take care. Yeah. Lately, I've been I've been sleeping exceptionally well, which probably indicates that I have a fairly, you know, that life is pretty good right now, and I've been getting a lot of sleep, which I think also is good. I think the body, you know, does a lot of healing. It's best healing work when it's getting deep sleep. But what do I know? West of the Rockies, you're on the air. Hi.
 
-[00:34:13] Unknown Speaker 10:  
-Hi. Hi,
+[00:34:13] Caller 4:  
+Hi, Art.
 
-[00:34:14] Caller 4:  
-Art. Hello. Yesterday, Fox News, Reuters News, the Italian news service, and then an Italian cardinal got on the air and said that the Pope had died and gone home to Jesus.
+[00:34:14] Art Bell:  
+Hello.
+
+[00:34:15] Caller 4:  
+Yesterday, Fox News, Reuters News, the Italian news service, and then an Italian cardinal got on the air and said that the Pope had died and gone home to Jesus.
 
 [00:34:26] Art Bell:  
 Right.
@@ -256,16 +229,13 @@ Right.
 Do you think it's possible that Pope John Paul II was physically unable to perform his duties as pope, and that the the Vatican wanted to move into a new direction, and that he agreed to step down and then picked April Fool's Day as his departure date, and once they discovered that that was a signal date being April Fool's, they changed it to April the second today.
 
 [00:34:56] Art Bell:  
-Well,
-
-[00:34:58] Unknown Speaker 11:  
-And
+Well, in a word, no.
 
 [00:34:58] Caller 4:  
-Then in a word, no. And then Father Wingate's prediction. You should get Father Wingate
+And then Father Wingate's prediction. You should get Father Wingate on.
 
 [00:35:03] Art Bell:  
-On. Why?
+Why?
 
 [00:35:05] Caller 4:  
 Because he George Noory believes that Father Wingate is a Catholic priest and that he met with Pope John Paul II, and all of his predictions have come true. And George says he will he will continue to have him on as a guest, regardless if there's some flaws in his prediction. But I, I believe that the Pope is still alive and in exile.
@@ -411,10 +381,7 @@ Five of us.
 Five.
 
 [00:48:57] Barbara McBeath:  
-We want to say hello to Barry. He's sick tonight and can't be here with
-
-[00:49:02] Unknown Speaker 15:  
-Us.
+We want to say hello to Barry. He's sick tonight and can't be here with us.
 
 [00:49:02] Art Bell:  
 All right, you're going to have to speak up a little for me, Barbara. Get real close to the phone.
@@ -581,11 +548,8 @@ And there's no reason not to. And I believe in one of the tracks you hear me tal
 [00:57:43] Art Bell:  
 Absolutely.
 
-[00:57:44] Unknown Speaker 16:  
-I
-
 [00:57:44] Brendan Cook:  
-Mean, not only for EVP, but you can document all the everything that we're doing that night. Everything. I mean, it just kind of all culminates into one little machine.
+I mean, not only for EVP, but you can document all the everything that we're doing that night. Everything. I mean, it just kind of all culminates into one little machine.
 
 [00:57:55] Art Bell:  
 Do you guys have other regular, everyday jobs? Yes, we
@@ -668,11 +632,8 @@ Is there anything that the two of you think that you've learned about the nature
 [01:01:07] Brendan Cook:  
 I believe that these voices that we record. I mean, you can hear the personality in them. You can hear the emotion that they that they display, and I think that you know, however you act in life is how you're going to act on the other side. And I mean, obviously there are a lot of loving and caring and nice people in the world now, and the majority of them so,
 
-[01:01:34] Unknown Speaker 17:  
-And
-
 [01:01:34] Art Bell:  
-A lot of grumpy SOBs. There are
+And a lot of grumpy SOBs. There are
 
 [01:01:37] Brendan Cook:  
 A lot of,
@@ -725,11 +686,8 @@ Well, all right. Is there anything that I've missed in all of this? I mean, I al
 [01:04:00] Brendan Cook:  
 See, now I'm glad you brought that up because that really is one of the biggest, biggest questions that people come up to us with.
 
-[01:04:08] Unknown Speaker 19:  
-Of
-
 [01:04:08] Art Bell:  
-Course.
+Of course.
 
 [01:04:09] Brendan Cook:  
 You know, how how do you know this isn't a CB transmission or anything like that?
@@ -813,16 +771,7 @@ That are somewhat threatening.
 Yes,
 
 [01:11:54] Brendan Cook:  
-But I believe this. I mean it all varies by location, and this goes back to what I was saying that it's your personality that survives. So if we are, say, recording in a prison,
-
-[01:12:05] Art Bell:  
-Right?
-
-[01:12:05] Unknown Speaker 22:  
-A
-
-[01:12:05] Brendan Cook:  
-Lot of things are going to be threatening. These people were not nice in life; they were very unhappy.
+But I believe this. I mean it all varies by location, and this goes back to what I was saying that it's your personality that survives. So if we are, say, recording in a prison, right? A lot of things are going to be threatening. These people were not nice in life; they were very unhappy.
 
 [01:12:11] Art Bell:  
 You're probably in a prison or a graveyard, or maybe tonight, like we're going to be in a mental hospital after a while. Because, why? Why? Why these places of, oh, I don't know, pain and disturbance? In the case of a mental hospital, why?
@@ -845,11 +794,8 @@ All right. Well, I should first mention that what we have done, and we did this 
 [01:14:14] Art Bell:  
 Okay, and they will want to do that. And your website is
 
-[01:14:18] Unknown Speaker 23:  
-It's
-
 [01:14:18] Brendan Cook:  
-Ghostpics dot com.
+It's Ghostpics dot com.
 
 [01:14:21] Art Bell:  
 Ghostpics, indicating there's pictures as well up there, right?
@@ -933,28 +879,13 @@ And it just cracked me up the way he does this and the way he says that.
 All right. Well, here it comes, folks.
 
 [01:17:12] Unknown Speaker 24:  
-This was the other. This was the main guy, Dr. Edward Woodruff. Wife, very
+This was the other. This was the main guy, Dr. Edward Woodruff. Wife,
 
 [01:17:19] Unknown Speaker 25:  
-Feisty. Very
+Very feisty. Very feisty. Very feisty.
 
-[01:17:23] Unknown Speaker 26:  
-Feisty.
-
-[01:17:25] Unknown Speaker 24:  
-Very
-
-[01:17:26] Unknown Speaker 27:  
-Feisty.
-
-[01:17:28] Unknown Speaker 24:  
-Okay,
-
-[01:17:30] Art Bell:  
-So there's no question. I heard that very clearly, very feisty. No question about it. We'll do this one more time for those who are listening, and I know that people are listening very carefully. So we're going to do this again. And the the pre-dialog was, this was yeah, this was the main guy, Dr. Edward Woodruff, and his wife, and that's where the human voices stop in this case, and the voice that you're going to hear is going to say, very feisty.
-
-[01:18:00] Unknown Speaker 28:  
-Listen.
+[01:17:28] Art Bell:  
+Okay, so there's no question. I heard that very clearly, very feisty. No question about it. We'll do this one more time for those who are listening, and I know that people are listening very carefully. So we're going to do this again. And the the pre-dialog was, this was yeah, this was the main guy, Dr. Edward Woodruff, and his wife, and that's where the human voices stop in this case, and the voice that you're going to hear is going to say, very feisty. Listen.
 
 [01:18:00] Unknown Speaker 24:  
 This was yeah. This was the main guy. [unclear]
@@ -968,14 +899,8 @@ This was yeah. This was the main guy. [unclear]
 [01:18:10] Unknown Speaker 29:  
 [unclear]
 
-[01:18:14] Unknown Speaker 24:  
-All
-
-[01:18:16] Unknown Speaker 30:  
-Right.
-
-[01:18:19] Art Bell:  
-Very feisty. There you have it. The way I might have described my wife Ramona. She's a. I love her dearly, but boy, I'll tell you what. She is one feisty woman. No question about it. So this man. Described his wife that way. That's fine. And and you caught it. Now. There was personality in that. A lot of personality in the way he said that,
+[01:18:14] Art Bell:  
+All right. Very feisty. There you have it. The way I might have described my wife Ramona. She's a. I love her dearly, but boy, I'll tell you what. She is one feisty woman. No question about it. So this man. Described his wife that way. That's fine. And and you caught it. Now. There was personality in that. A lot of personality in the way he said that,
 
 [01:18:45] Barbara McBeath:  
 Right?
@@ -1056,37 +981,25 @@ Yes, and you're going to hear a a friend of ours say, " You know, that's the one
 To. It's interesting. This lady, you can hear almost an English accent. I mean, it's very. It definitely doesn't sound like any of us.
 
 [01:22:25] Art Bell:  
-Really? Okay, here it comes. That one place I have not been to, Northern California. I would not
+Really? Okay, here it comes.
 
-[01:22:32] Unknown Speaker 24:  
-Mind that at all.
+[01:22:27] Unknown Speaker 24:  
+That one place I have not been to, Northern California. I would not mind that at all.
 
 [01:22:32] Unknown Speaker 25:  
-This
-
-[01:22:39] Unknown Speaker 32:  
-Room. This room. This room.
+This room. This room. This room.
 
 [01:22:42] Art Bell:  
-All right. I I could quite yes, an English accent. I think that's right. I hope that I'm not falling victim to suggestion. In other words, Brendan and Barbara are telling us what we're going to hear. Now, this is done in the interest of time, but there is always the possibility of of suggestion of the you know that they're telling me I'm going to hear a woman's voice that it's going to seem like it has an English accent. But if we were to do it any other way, it would we just would never get through all of these. Nor if I keep talking all the time. Here it is one more time. I
+All right. I I could quite yes, an English accent. I think that's right. I hope that I'm not falling victim to suggestion. In other words, Brendan and Barbara are telling us what we're going to hear. Now, this is done in the interest of time, but there is always the possibility of of suggestion of the you know that they're telling me I'm going to hear a woman's voice that it's going to seem like it has an English accent. But if we were to do it any other way, it would we just would never get through all of these. Nor if I keep talking all the time. Here it is one more time.
 
 [01:23:20] Unknown Speaker 24:  
-Said one place I have not been to Northern California.
+I said one place I have not been to Northern California. I would not mind that at all.
 
-[01:23:23] Unknown Speaker 25:  
-I
-
-[01:23:23] Unknown Speaker 33:  
-Would
-
-[01:23:24] Unknown Speaker 24:  
-Not mind that
-
-[01:23:25] Unknown Speaker 33:  
-At all.
+[01:23:27] Unknown Speaker 25:  
+Let's go. Let's go. Let's go.
 
 [01:23:35] Art Bell:  
-Let's go. Let's go. Let's go. All right, let's address that very quickly. This suggestion business. Clearly, I heard what you suggested I would hear. How big of an issue is this suggestion? If you weren't telling us what we were about to hear beforehand,
+All right, let's address that very quickly. This suggestion business. Clearly, I heard what you suggested I would hear. How big of an issue is this suggestion? If you weren't telling us what we were about to hear beforehand,
 
 [01:23:50] Brendan Cook:  
 In some cases it's definitely power of suggestion. I mean, it's very subjective, and in other cases it is so blatantly clear what is being said that I mean, everybody you play it for that you haven't even told them what you think it sounds like
@@ -1118,11 +1031,8 @@ Do you recall what you thought it was?
 [01:24:50] Barbara McBeath:  
 I can't make out for sure what she's saying, but I don't think that it's what what has been decided on. Which
 
-[01:24:59] Unknown Speaker 34:  
-I
-
-[01:25:00] Brendan Cook:  
-Mean, that's basically what it is. It's a vote between the members on how many people think it says this and how many think it says that.
+[01:24:59] Brendan Cook:  
+I mean, that's basically what it is. It's a vote between the members on how many people think it says this and how many think it says that.
 
 [01:25:07] Art Bell:  
 Sure. It it is nevertheless important for the show. Otherwise, we'd get hopelessly bogged down, I suppose, and we'd we'd never get through the list at all.
@@ -1130,11 +1040,8 @@ Sure. It it is nevertheless important for the show. Otherwise, we'd get hopeless
 [01:25:18] Brendan Cook:  
 That's true.
 
-[01:25:19] Unknown Speaker 35:  
-I
-
-[01:25:20] Art Bell:  
-Think I think we've got time for one more. Number three.
+[01:25:19] Art Bell:  
+I think we've got time for one more. Number three.
 
 [01:25:23] Brendan Cook:  
 Okay. Now this one, this was also recorded in Barbara and Roger's house, and it should be mentioned that both Barbara and Rogers, and Jenny and I's house, I believe, are both haunted now. And I'm not sure if this is something that's followed us or something that's maybe always been here. I'm betting that something that has followed us from some investigation.
@@ -1149,52 +1056,34 @@ All right. Now, what you're going to hear is Barbara saying, " But he was by him
 Ha ha! Alrighty.
 
 [01:26:15] Unknown Speaker 36:  
-But he was by himself when he got that voice. He wasn't in that room. What's
+But he was by himself when he got that voice. He wasn't in that room.
 
 [01:26:22] Unknown Speaker 24:  
-The picture?
-
-[01:26:27] Unknown Speaker 37:  
-Ha ha! I
+What's the picture?
 
 [01:26:27] Art Bell:  
-Heard it.
+Ha ha! I heard it.
 
-[01:26:28] Unknown Speaker 38:  
-What's the
-
-[01:26:32] Unknown Speaker 25:  
-Picture? What's the picture? Oh, that
+[01:26:28] Unknown Speaker 24:  
+What's the picture? What's the picture?
 
 [01:26:34] Art Bell:  
-One was great. A little, a little attitude there.
+Oh, that one was great. A little, a little attitude there.
 
 [01:26:38] Unknown Speaker 36:  
-But he was by himself when he got that voice.
+But he was by himself when he got that voice. He wasn't in that room.
 
-[01:26:43] Unknown Speaker 24:  
-He wasn't in that room. What's
+[01:26:47] Unknown Speaker 24:  
+What's the picture? What's the picture? What's the picture?
 
-[01:26:47] Unknown Speaker 25:  
-The picture? What's the picture? What's the picture? All
-
-[01:26:53] Unknown Speaker 39:  
-Right,
-
-[01:26:54] Unknown Speaker 25:  
-There
-
-[01:26:58] Art Bell:  
-You got it. My guests are Brendan Cook and Barbara McBeath, two of the five members of the Ghost Investigator Society, the GIS, from the High Desert, middle of the night. I'm Art Bell. Good morning. Stay where you are, and be warned. It's going to get rough.
+[01:26:53] Art Bell:  
+All right, there you got it. My guests are Brendan Cook and Barbara McBeath, two of the five members of the Ghost Investigator Society, the GIS, from the High Desert, middle of the night. I'm Art Bell. Good morning. Stay where you are, and be warned. It's going to get rough.
 
 [01:27:25] Unknown Speaker 25:  
 To the wind blow, watch the sunrise. Run in the shadows, damn your love, damn your lies. And if you
 
 [01:27:45] Unknown Speaker 40:  
-But now they're gone. Romeo
-
-[01:28:15] Unknown Speaker 25:  
-And
+But now they're gone. Romeo and Juliet
 
 [01:28:59] Ross Mitchell:  
 Talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three, from west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. This
@@ -1203,10 +1092,7 @@ Talk with Art Bell, call the Wildcard Line at area code seven seven five seven t
 Piece of bumper music fits in so well with so much of what I do, including tonight. The GIS are here. Brendan Cook, Barbara McBeath are part of a group that record the voices of the dead. That is what I think we're listening to tonight. And rougher stuff is directly ahead. Soon, they'll take us to a mental hospital, and that will be rough stuff. Stay right there.
 
 [01:30:24] Unknown Speaker 36:  
-But he was by himself when he got that voice. He
-
-[01:30:29] Unknown Speaker 24:  
-Wasn't in that room.
+But he was by himself when he got that voice. He wasn't in that room.
 
 [01:30:32] Unknown Speaker 41:  
 What's the witcher? What's the witcher? What's the witcher?
@@ -1274,17 +1160,11 @@ Yeah. Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he
 [01:33:16] Jenny:  
 Did you hear about that girl in Texas? That Walmart girl.
 
-[01:33:20] Art Bell:  
+[01:33:20] Unknown Speaker 24:  
 Yeah. Yeah.
 
-[01:33:27] Unknown Speaker 24:  
-Okay. Yeah,
-
-[01:33:33] Unknown Speaker 42:  
-That
-
-[01:33:35] Art Bell:  
-Seems like that's what it's saying. All right, he cut. What did he cut?
+[01:33:27] Art Bell:  
+Okay. Yeah, that seems like that's what it's saying. All right, he cut. What did he cut?
 
 [01:33:39] Barbara McBeath:  
 And I don't know if that girl was cut. I know he. I know that the man shot her. but I don't know. We we tried to research that, and we haven't been able to find anything about that.
@@ -1301,11 +1181,8 @@ So there is beginning to be some reason to believe that there are some number of
 [01:34:12] Brendan Cook:  
 You know, we talked about this, and I almost wonder if these voices kind of project how they're feeling. So if for some reason the person feels very young and and vibrant, they come off sounding younger and almost like a child. like a child, but at other times they can sound, you know, like an old lady or a young man.
 
-[01:34:36] Unknown Speaker 43:  
-Do
-
-[01:34:37] Art Bell:  
-The sounds of the voices come through unimpeded, or is there some common sort of sound with the voices that you hear?
+[01:34:36] Art Bell:  
+Do the sounds of the voices come through unimpeded, or is there some common sort of sound with the voices that you hear?
 
 [01:34:52] Brendan Cook:  
 You know, sometimes we actually we have noticed that maybe a second, two seconds before you hear a voice, there is a almost a popping noise.
@@ -1344,10 +1221,7 @@ Oh yeah, definitely. I mean,
 The other side of something.
 
 [01:36:46] Brendan Cook:  
-Yes, it
-
-[01:36:46] Unknown Speaker 44:  
-Is recording something.
+Yes, it is recording something.
 
 [01:36:49] Art Bell:  
 All right, let's move on. Number five.
@@ -1400,20 +1274,11 @@ See, in Ireland, where they have the euros, it was less expensive.
 [01:38:56] Art Bell:  
 I seek delirium.
 
-[01:38:59] Unknown Speaker 47:  
-I
-
-[01:39:04] Art Bell:  
-Don't know.
-
-[01:39:04] Unknown Speaker 48:  
-I
-
-[01:39:05] Barbara McBeath:  
-Don't hear that,
+[01:39:03] Barbara McBeath:  
+I don't know. I don't hear that, Art.
 
 [01:39:06] Art Bell:  
-Art. No, huh? Okay, we'll see what the audience says. It may be another language, and it may be something out there that somebody can decode. How frequently do you get other languages?
+No, huh? Okay, we'll see what the audience says. It may be another language, and it may be something out there that somebody can decode. How frequently do you get other languages?
 
 [01:39:18] Brendan Cook:  
 Not very, and I think a lot of that has to do with the location that we're in. I mean, obviously the primary language is English, and I really, I really don't think that you know we've recorded. Well, let's say maybe five ten percent at the most has been some form of other language, whether it's German, Spanish,
@@ -1458,22 +1323,13 @@ Others haven't, but some of us have.
 Some of you have. Okay. All right, number six.
 
 [01:41:42] Barbara McBeath:  
-All right. This one was recorded at Brendan and Jenny's house. I was listening to a recording with my headphones on, and I'm referring to this recording. And we had stepped outside during this recording, and I I say, boy, we were out for a long time, and this voice was recorded that says, " Let me go,
+All right. This one was recorded at Brendan and Jenny's house. I was listening to a recording with my headphones on, and I'm referring to this recording. And we had stepped outside during this recording, and I I say, boy, we were out for a long time, and this voice was recorded that says, " Let me go."
 
 [01:42:07] Art Bell:  
-Let me go." Okay, here we go.
+Let me go? Okay, here we go.
 
-[01:42:10] Unknown Speaker 44:  
-We
-
-[01:42:10] Unknown Speaker 49:  
-Were
-
-[01:42:10] Unknown Speaker 44:  
-Out
-
-[01:42:11] Unknown Speaker 24:  
-For a long time.
+[01:42:10] Unknown Speaker 24:  
+We were out for a long time.
 
 [01:42:14] Art Bell:  
 Oh yeah. That's that's very clear. Let me go is very clear, and the implications of it are a little scary. I think. Let me go. Let me go.
@@ -1646,11 +1502,8 @@ We never have children. Any we we don't allow anyone under the age of eighteen a
 [01:56:42] Art Bell:  
 How do you interpret that splashing and thrashing?
 
-[01:56:46] Unknown Speaker 50:  
-To
-
 [01:56:46] Brendan Cook:  
-Me, listening to this over and over and over again, and and this is what really bothers me. I, Barbara and I, and the rest of the GIS had a big debate on whether this should even be included in the show because I thought it was almost too disturbing to to play. But to me, it sounds like what you're hearing is a kid saying, " Help me! I can't breathe! I couldn't breathe!"
+To me, listening to this over and over and over again, and and this is what really bothers me. I, Barbara and I, and the rest of the GIS had a big debate on whether this should even be included in the show because I thought it was almost too disturbing to to play. But to me, it sounds like what you're hearing is a kid saying, " Help me! I can't breathe! I couldn't breathe!"
 
 [01:57:13] Art Bell:  
 A child drowning is what you think?
@@ -1674,22 +1527,13 @@ There was absolutely no water in this building. The water, I mean, this building
 All right, let's let everybody decide for themselves. Here it Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says rough translation. Kid, help me! Can't breathe. I couldn't breathe. Deep man's voice. Murder, kid. I can't breathe. Very low man's voice. I couldn't breathe. Kid's voice continues. Not sure what's being said. Woman's voice. I couldn't breathe. Just after this, you begin hearing the water thrashing sounds for around fifteen or twenty seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?
 
 [02:02:14] Barbara McBeath:  
-We have never heard anything like this. We've recorded. I
-
-[02:02:17] Unknown Speaker 14:  
-Mean, this
-
-[02:02:18] Barbara McBeath:  
-Or anybody else that's recorded anything like this.
+We have never heard anything like this. We've recorded. I mean, this or anybody else that's recorded anything like this.
 
 [02:02:21] Brendan Cook:  
 When I heard this, when I was going over the tape or the recording, and I heard this, I was so bothered by it because I mean, when I first heard it, that was the only way I could take it is that's what's happening.
 
-[02:02:36] Unknown Speaker 52:  
-And
-
-[02:02:38] Art Bell:  
-I I mean, is this a a murder caught in some giant horrible loop? Is it the echo of the murder, the the incredibly strong emotions involved in a moment of that sort, or is it somebody's memory? Or my God, what are we hearing?
+[02:02:36] Art Bell:  
+I mean, is this a murder caught in some giant horrible loop? Is it the echo of the murder, the the incredibly strong emotions involved in a moment of that sort, or is it somebody's memory? Or my God, what are we hearing?
 
 [02:02:57] Barbara McBeath:  
 Yeah, exactly. That's what you know. What is this?
@@ -1718,11 +1562,8 @@ I think Roger, you know, the day that I recorded this and brought it over to to 
 [02:04:44] Art Bell:  
 Well, I've got to agree. It's a shot. There's a child's voice there, clearly a child's voice. The thrashing, the thump. God, that is disturbing.
 
-[02:04:56] Unknown Speaker 14:  
-And I, you
-
-[02:04:57] Barbara McBeath:  
-Know, and I almost want to hire somebody to dive down that well.
+[02:04:56] Barbara McBeath:  
+And I, you know, and I almost want to hire somebody to dive down that well.
 
 [02:05:01] Art Bell:  
 Really?
@@ -1740,25 +1581,19 @@ No.
 No, but this this makes me want to.
 
 [02:05:14] Art Bell:  
-Yeah. I guess.
-
-[02:05:17] Unknown Speaker 53:  
-I
+Yeah. I guess. I mean,
 
 [02:05:17] Brendan Cook:  
-Mean, I tried, I tried everything to rationalize this and try and pass it off as, you know, could it be a radio signal that we've picked up?
+I tried everything to rationalize this and try and pass it off as, you know, could it be a radio signal that we've picked up? And then I started thinking, radio show playing.
 
-[02:05:27] Unknown Speaker 54:  
-And then
+[02:05:29] Art Bell:  
+That didn't sound
 
-[02:05:27] Unknown Speaker 14:  
-I
+[02:05:30] Barbara McBeath:  
+No,
 
-[02:05:27] Barbara McBeath:  
-Started thinking, radio show plans. That didn't sound. No,
-
-[02:05:30] Art Bell:  
-That that didn't sound like any radio show.
+[02:05:31] Art Bell:  
+That didn't sound like any radio show.
 
 [02:05:33] Barbara McBeath:  
 Uh huh.
@@ -1842,13 +1677,10 @@ No, I really don't think so. I mean, especially a ghost-I don't see that they wo
 It would have worked for me, guarantee you. Incidentally, what was your review of White Noise? Some number of people were somewhat disappointed in it, or their expectations were higher. You know, people who listen to this kind of program and the kind of stuff we do here. How about you all?
 
 [02:10:09] Brendan Cook:  
-You know, to be honest, we we heard such horrible things that we have yet
-
-[02:10:14] Unknown Speaker 55:  
-To
+You know, to be honest, we we heard such horrible things that we have yet to see it.
 
 [02:10:15] Art Bell:  
-See it. Really,
+Really,
 
 [02:10:16] Brendan Cook:  
 We. I mean, everything that we heard in email and reviews, you know, message board posts on our website was just so horrible. I just decided, you know, this technically really doesn't have anything to do with EVP, so why go see it?
@@ -1931,14 +1763,8 @@ He's been cut open. All right. You're in the bank
 [02:18:44] Unknown Speaker 44:  
 Right
 
-[02:18:44] Unknown Speaker 25:  
-Wait
-
 [02:18:57] Art Bell:  
-A minute. That's a that's that's a woman's voice, isn't
-
-[02:19:01] Unknown Speaker 25:  
-It?
+Wait a minute. That's a woman's voice, isn't it?
 
 [02:19:01] Barbara McBeath:  
 Yes.
@@ -1950,16 +1776,7 @@ Oh, okay. You agree with that? I thought you were saying it was a man's voice. N
 You're in the bank. You're in customer service.
 
 [02:19:15] Unknown Speaker 25:  
-You
-
-[02:19:19] Unknown Speaker 57:  
-Enter.
-
-[02:19:20] Unknown Speaker 25:  
-You
-
-[02:19:22] Unknown Speaker 58:  
-Enter. You enter.
+You enter. You enter. You enter.
 
 [02:19:24] Art Bell:  
 Again, no relationship to anything around you that you knew of, right?
@@ -2372,10 +2189,7 @@ Yes, sir.
 And I have a theory about why there's so many children EVPs.
 
 [02:38:49] Art Bell:  
-I'd like to hear
-
-[02:38:50] Unknown Speaker 64:  
-That.
+I'd like to hear that.
 
 [02:38:50] Caller 8 (Clayton):  
 Okay, first, what we always tell children to do when they're young is don't go to strangers. if they don't recognize. You know, if they don't recognize the stranger.
@@ -2482,19 +2296,10 @@ That's much better.
 [02:42:30] Caller 10:  
 Yes. Okay. It's really great to speak with you, my favorite talk show host and my favorite guest.
 
-[02:42:35] Unknown Speaker 25:  
-Thank
-
-[02:42:36] Art Bell:  
-You.
+[02:42:35] Art Bell:  
+Thank you.
 
 [02:42:36] Caller 10:  
-Thank
-
-[02:42:36] Unknown Speaker 25:  
-You.
-
-[02:42:37] Caller 10:  
 I have a brother who is an electronics genius, and I have really tried to take the George Meek ball and run with it, trying to find any of his relatives or associates to glean any information on reproducing the equipment, I've been unsuccessful. So I wanted to ask you, Art or Barbara or Brenda, Barbara or Brendan, who, if you might know anybody who has a bit more information for my brother to, you know, grab onto this and really try to make a go of it.
 
 [02:43:10] Art Bell:  
@@ -2534,13 +2339,7 @@ I mean, right now, I think they are one of the most downloaded things on our web
 Well, and for good reason. I mean, for those of you who didn't hear it on on Halloween, I played this Spiricom tape, and it was long, involved. If you didn't know what you were hearing, you'd say, " Oh, gee, isn't that boring?" But if you did, it stood the hair on the back of your neck up. I guarantee. Okay. And so, I'm pleading for people with the technical specs that we had on the web to please follow up. This man's work needs to be continued, ongoing, real-time communication with the dead is possible. He proved it. We need to follow up. It's
 
 [02:45:07] Caller 11:  
-Surprising
-
-[02:45:08] Unknown Speaker 65:  
-That
-
-[02:45:08] Caller 11:  
-The ball got dropped.
+Surprising that the ball got dropped.
 
 [02:45:10] Unknown Speaker 65:  
 Yeah.
@@ -2555,19 +2354,10 @@ Hi. I'm calling you back. Track seven, Barbara, Brendan, and Art.
 Huh. I was listening to that and you played it over and over, and I swear every time, during the water thrashing part, yes, I heard gasping.
 
 [02:45:31] Brendan Cook:  
-Yes.
-
-[02:45:32] Caller 12:  
-Did we? We
-
-[02:45:32] Unknown Speaker 66:  
-Did too.
-
-[02:45:33] Unknown Speaker 14:  
-Okay,
+Yes. So did we. We did too.
 
 [02:45:33] Caller 12:  
-You hadn't mentioned it, and I wanted to make sure that someone else heard it too.
+Okay, you hadn't mentioned it, and I wanted to make sure that someone else heard it too.
 
 [02:45:37] Art Bell:  
 Well, I didn't hear it.
@@ -2608,10 +2398,13 @@ Yeah, that goes without saying.
 [02:46:49] Art Bell:  
 First-time caller line, you're on the air with the GIS. Good morning.
 
-[02:46:53] Unknown Speaker 67:  
-Hello. Hello.
+[02:46:53] Caller 13 (Laurie):  
+Hello.
 
-[02:46:55] Caller 13 (Laurie):  
+[02:46:53] Art Bell:  
+Hello.
+
+[02:46:54] Caller 13 (Laurie):  
 Oh, hi.
 
 This is Laurie from Portland, Oregon.
@@ -2649,11 +2442,8 @@ Yeah.
 [02:47:44] Art Bell:  
 Well, I can do anything.
 
-[02:47:45] Unknown Speaker 68:  
-It
-
-[02:47:46] Caller 13 (Laurie):  
-Just was. It came across so clear to me. But of course, I'm on kind of you know AM radio, and it's my little clock radio. So who knows?
+[02:47:45] Caller 13 (Laurie):  
+It just came across so clear to me. But of course, I'm on kind of you know AM radio, and it's my little clock radio. So who knows?
 
 [02:47:56] Art Bell:  
 All right, here. Listen carefully.
@@ -2673,38 +2463,26 @@ Okay.
 [02:48:09] Unknown Speaker 24:  
 Thank you. Okay. Okay.
 
-[02:48:11] Unknown Speaker 25:  
-And
-
 [02:48:18] Caller 13 (Laurie):  
-That sounded a bit different that time because I'm on the phone.
+That sounded a bit different that time because I'm on the phone, I guess.
 
 [02:48:22] Art Bell:  
 Really? Really?
 
 [02:48:23] Caller 13 (Laurie):  
-Yeah, because I wasn't listening to my radio just now. I'm just listening to you guys on the phone,
-
-[02:48:27] Unknown Speaker 70:  
-So
+Yeah, because I wasn't listening to my radio just now. I'm just listening to you guys on the phone, so
 
 [02:48:28] Art Bell:  
 Maybe
 
-[02:48:28] Unknown Speaker 71:  
-It
-
 [02:48:28] Caller 13 (Laurie):  
-Didn't quite sound like that, like what I thought.
+It didn't quite sound like that, like what I thought.
 
 [02:48:30] Art Bell:  
-You know, it ought to come over on the on the phone and the radio just the same way. It really
+You know, it ought to come over on the on the phone and the radio just the same way.
 
-[02:48:35] Unknown Speaker 72:  
-Ought to. It was
-
-[02:48:36] Caller 13 (Laurie):  
-A bit clearer on the phone, but it's just you know that's reception for you.
+[02:48:35] Caller 13 (Laurie):  
+It really ought to. It was a bit clearer on the phone, but it's just you know that's reception for you.
 
 [02:48:39] Art Bell:  
 That's the way it goes. Okay. But
@@ -2755,10 +2533,7 @@ I mean, there's definitely there's been a lot of talk about it. You know, people
 There you are, caller. So you go to the scene of the crime.
 
 [02:49:40] Caller 14 (Joe):  
-That's what I'm going to do. And I'm going to actually, before I investigate, I'm going to try it and see if I can get a name before I actually know who it
-
-[02:49:47] Unknown Speaker 73:  
-Is.
+That's what I'm going to do. And I'm going to actually, before I investigate, I'm going to try it and see if I can get a name before I actually know who it is.
 
 [02:49:48] Art Bell:  
 That's a way to do it. Thanks. Thank you very much, and take care. Hey, you two. Sort of a related, loosely related topic, and for the whole audience too. My wife and I have stumbled into this incredible new program called Medium. Have you seen it?
@@ -2770,28 +2545,19 @@ We actually we haven't seen it.
 Then then make plans and see it. It's a weekly show. It's called Medium, based on the true life of some gal in Arizona.
 
 [02:50:14] Brendan Cook:  
-Yeah, we have heard a lot about
-
-[02:50:15] Unknown Speaker 74:  
-It. Actually,
+Yeah, we have heard a lot about it. Actually,
 
 [02:50:15] Art Bell:  
 It's well done. Boy, is it well done! Okay, east of the Rockies, you're on the air with the GIS. Good morning.
 
-[02:50:24] Unknown Speaker 14:  
-Good
-
 [02:50:24] Caller 15:  
-Morning.
+Good morning.
 
 [02:50:24] Art Bell:  
 Hi.
 
-[02:50:25] Unknown Speaker 14:  
-I have a suggestion way out
-
-[02:50:27] Caller 15:  
-Of the past. You're familiar how, when you're soldering eutectic solder, that it comes down to a certain temperature and congeals. If you would have seen a man a century ago doing plenums with a soldering iron, that plenum would be a sound box, and the trail of the cooling eutectic solder would be a recording of the sounds of people talking at the moment. You could go clear back and catch a dinosaur roaring as it was bleeding to death, or so. By the chemical differences, say in congealing blood,
+[02:50:25] Caller 15:  
+I have a suggestion way out of the past. You're familiar how, when you're soldering eutectic solder, that it comes down to a certain temperature and congeals. If you would have seen a man a century ago doing plenums with a soldering iron, that plenum would be a sound box, and the trail of the cooling eutectic solder would be a recording of the sounds of people talking at the moment. You could go clear back and catch a dinosaur roaring as it was bleeding to death, or so. By the chemical differences, say in congealing blood,
 
 [02:51:02] Art Bell:  
 Maybe so. I I don't know, sir. Maybe you're onto something. I I don't know.
@@ -2806,19 +2572,16 @@ It may be that
 Yeah,
 
 [02:51:17] Art Bell:  
-You know, there's a theory, you two, that, and this may even relate to EVPs. For all I know, but there is a theory that everything-chairs, tables, windows, particularly windows-actually have some kind of memory, and if we knew how to draw out from them, we could hear things from the past. Has this ever been presented to
-
-[02:51:44] Unknown Speaker 75:  
-You?
+You know, there's a theory, you two, that, and this may even relate to EVPs. For all I know, but there is a theory that everything-chairs, tables, windows, particularly windows-actually have some kind of memory, and if we knew how to draw out from them, we could hear things from the past. Has this ever been presented to you?
 
 [02:51:44] Brendan Cook:  
 Oh yeah, we've we've definitely heard of that, and you know I really think that plays into what we were mentioning on track seven, this residual haunting and this this almost recording that's being played back for some reason. I do think, you know, that it is some kind of memory that the location retains.
 
 [02:52:02] Art Bell:  
-That the location retains. Well, is there any way of going back to find out if there ever was a bathtub in that room, a pool in that room, some something? I'm
+That the location retains. Well, is there any way of going back to find out if there ever was a bathtub in that room, a pool in that room, some something?
 
 [02:52:12] Unknown Speaker 76:  
-Researching that now.
+I'm researching that now.
 
 [02:52:14] Art Bell:  
 You're on it now, huh? All right. First time caller line, you're on the air with the GIS. Hello.
@@ -2835,11 +2598,8 @@ And I just have a theory about what we're hearing about those Those voices.
 [02:52:30] Art Bell:  
 Sure.
 
-[02:52:31] Unknown Speaker 77:  
-And
-
 [02:52:31] Caller 16:  
-I'm kind of a religious person myself, and I agree with you on the fact that you said you find it hard to believe that God would let a mental person stick around as an insane person in another lifetime.
+And I'm kind of a religious person myself, and I agree with you on the fact that you said you find it hard to believe that God would let a mental person stick around as an insane person in another lifetime.
 
 [02:52:48] Art Bell:  
 I do, but I don't know God's mind, so. No,

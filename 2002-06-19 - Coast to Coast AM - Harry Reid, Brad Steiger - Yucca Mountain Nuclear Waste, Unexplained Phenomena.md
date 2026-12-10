@@ -59,13 +59,7 @@ What What are the What are the options? What else could be done besides sending 
 Let
 
 [00:09:43] Harry Reid:  
-Me say two things. First of all, these nuclear utilities, which have spent in the last three years thirty million dollars lobbying Congress, getting campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days, what what what we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So, so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston. They're putting it in what they call dry cask storage containers. The scientists say it would be safe there for a hundred years. It's cheap.
-
-[00:10:38] Unknown Speaker 3:  
-It
-
-[00:10:38] Harry Reid:  
-Would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting
+Me say two things. First of all, these nuclear utilities, which have spent in the last three years thirty million dollars lobbying Congress, getting campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days, what what what we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So, so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston. They're putting it in what they call dry cask storage containers. The scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting
 
 [00:11:02] Art Bell:  
 It. And that is a solution for at least the next hundred years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?
@@ -85,14 +79,8 @@ More risky,
 [00:12:14] Harry Reid:  
 And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a longtime member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. [passage omitted]
 
-[00:12:38] Unknown Speaker 4:  
-Aye
-
 [00:12:38] Art Bell:  
-Aye
-
-[00:12:39] Unknown Speaker 4:  
-Aye.
+Aye, aye, aye.
 
 [00:12:39] Harry Reid:  
 And and you know they're trying to ship this. [passage omitted] These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
@@ -161,10 +149,7 @@ So you don't you you don't even entertain that discussion. If if if all finally 
 I'm a realist, and my realism tells me there is nothing there. What there's nothing to give us. Well, why why in the world would would who would give it to us? I mean, the president already has told us how he feels about Nevada. You know, he he's got problems with education and all kinds of things. He's not going to give any money for Nevada. We get. I mean, it just is a question without an answer that makes any sense. The answer is
 
 [00:19:43] Art Bell:  
-There's no
-
-[00:19:44] Unknown Speaker 4:  
-Money.
+There's no money.
 
 [00:19:44] Harry Reid:  
 No, there's no money to give us, and where is it going to come from? We going to take it from education? We going to take from transportation? We're going to take it from? Are we going to take it from Pennsylvania? They'd be happy to give us their money. I mean, it just it won't work. So the answer is people who think we're going to get monetary gain from this are foolish. When that repozi, if that repository ever came into being, it would create less than two hundred permanent jobs. Will that many people quit a job every day at the MGM?
@@ -173,13 +158,7 @@ No, there's no money to give us, and where is it going to come from? We going to
 That's right. That's right. Maybe you would like to comment on some recent news of, and this is sort of unrelated. Maybe, maybe it's related to the way you do what you do, responding to federal judges' orders. This is a lead story of this hour. The Bush administration turned over thousands of documents today related to Vice President Dick Cheney's energy task force, and now most of the papers were blanked out. Now, I wonder if trouble in this area, in in some loose way, with regard to behavior, relates to what's going on with the the whole dump site.
 
 [00:20:49] Harry Reid:  
-Of course it does, and that is why that I've joined in the litigation
-
-[00:20:54] Unknown Speaker 6:  
-That
-
-[00:20:54] Harry Reid:  
-Has been filed against the vice president. Shouldn't we, as the American people, know who he met with to come up with an energy policy for this country? I don't think that's asking too much. We're asking who he met with, when he met with him, and where they met. We're not asking even to divulge all the information. Although I think that's going to come out someday. And you know, there people said, well, aren't other presidents that that you've worked with? Haven't they tried to keep things secret? The answer is absolutely yes. I've worked with a lot of them, but once I understand why they keep try to keep things close to their chest. But once they've been discovered, they just give the stuff up. But not here. There's something more than meets the eye here. I do not understand this,
+Of course it does, and that is why that I've joined in the litigation that has been filed against the vice president. Shouldn't we, as the American people, know who he met with to come up with an energy policy for this country? I don't think that's asking too much. We're asking who he met with, when he met with him, and where they met. We're not asking even to divulge all the information. Although I think that's going to come out someday. And you know, there people said, well, aren't other presidents that that you've worked with? Haven't they tried to keep things secret? The answer is absolutely yes. I've worked with a lot of them, but once I understand why they keep try to keep things close to their chest. But once they've been discovered, they just give the stuff up. But not here. There's something more than meets the eye here. I do not understand this,
 
 [00:21:38] Art Bell:  
 Senator. We all know what politics is, and you know, you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a they told lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a boldface lie to to get the last few votes.
@@ -317,13 +296,13 @@ That's also correct. Many see that now.
 Yeah. So again, I think this is really interesting. So Friday, now this, I started probably maybe three weeks ago, really getting an influx, and now you've been getting them for a week.
 
 [00:29:48] Art Bell:  
-Well, my program, of course, acts, you know. Of
+Well, my program, of course, acts, you know. Well, of
 
 [00:29:50] Brad Steiger:  
-Course, it does. You
+Course, it does.
 
 [00:29:51] Art Bell:  
-Know, it's kind of a lightning point for for this. Yeah, it's the catalyst. So you're going to hear about it here first, and then and then elsewhere. So we both began getting news of this at about the same time. About
+You know, it's kind of a lightning point for for this. Yeah, it's the catalyst. So you're going to hear about it here first, and then and then elsewhere. So we both began getting news of this at about the same time. About
 
 [00:30:02] Brad Steiger:  
 The same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The the glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.
@@ -377,13 +356,7 @@ Well, to start in detail, and this is a two-part story. Now I'll move it quickly
 Protected, yeah. You reacted.
 
 [00:38:27] Brad Steiger:  
-I reacted. I got up, and like I say, at that time, I was in great physical shape, pumping iron, jogging every day, the whole thing. I could have done someone a lot of damage if I'd landed a good square blow. But I just-it was like a balloon. I'll never forget it. I just started to crumble, and then I started to cry, because you know what is more humiliating for a strong man than to be powerless? Powerless.
-
-[00:38:58] Unknown Speaker 6:  
-I
-
-[00:38:58] Brad Steiger:  
-Couldn't move.
+I reacted. I got up, and like I say, at that time, I was in great physical shape, pumping iron, jogging every day, the whole thing. I could have done someone a lot of damage if I'd landed a good square blow. But I just-it was like a balloon. I'll never forget it. I just started to crumble, and then I started to cry, because you know what is more humiliating for a strong man than to be powerless? Powerless. I couldn't move.
 
 [00:39:00] Art Bell:  
 What do you think that being was doing? Waving. You said moving its hand in a circular motion above the two of you.
@@ -938,10 +911,7 @@ Ohio.
 And numerous of them. Ohio is, you know, it's one of the heaviest states for UFO sightings,
 
 [01:16:06] Art Bell:  
-And
-
-[01:16:06] Unknown Speaker 12:  
-There's
+That's right.
 
 [01:16:07] Brad Steiger:  
 All kinds of interesting things. I have some dear friends who live in Ohio, and and you know, continually strange things happen in that state. And strange things happen all over, as we know.
@@ -971,10 +941,7 @@ You know what hit me about it was that it's it. You can see you have perspective
 Right.
 
 [01:16:47] Art Bell:  
-And you can see roughly the distance to the trees, and then this is obviously in the sky, way behind the trees. So it gives perspective to it.
-
-[01:16:55] Unknown Speaker 13:  
-I.
+And you can see roughly the distance to the trees, and then this is obviously in the sky, way behind the trees. So it gives perspective to it. I don't know.
 
 [01:16:55] Brad Steiger:  
 It looks Pleiadian, as you say, and it also reminds me of the George Stock series of photographs from Passaic, New Jersey.
@@ -983,10 +950,13 @@ It looks Pleiadian, as you say, and it also reminds me of the George Stock serie
 Mm-hmm.
 
 [01:17:05] Brad Steiger:  
-You're familiar with those. I am. Yeah,
+You're familiar with those.
 
-[01:17:07] Unknown Speaker 14:  
-I know you are
+[01:17:06] Art Bell:  
+I am.
+
+[01:17:07] Brad Steiger:  
+Yeah, I know you are.
 
 [01:17:08] Art Bell:  
 Very similar. And so, I don't know. Do we imagine a connection?Do we imagine a connection between ufology, these things that are obviously seen? We've got photographs of them, and and the existence. I mean, have they been here that long? For example.
@@ -1025,10 +995,7 @@ Yeah, that's right. But it's all connected. All connected. And now
 You can't separate it.
 
 [01:19:00] Art Bell:  
-And now, well, you know, I I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality, and everything exists in this non locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that
-
-[01:19:26] Art Bell:  
-The veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
+And now, well, you know, I I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality, and everything exists in this non locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
 
 [01:19:38] Brad Steiger:  
 You've asked me that many, many times, as you said, and I think my answer has been a little different each time. This time, I'm going to say, I, to me, the evidence is extraordinarily firm that the veil is becoming exceedingly thin, and I think we are in a cycle where phenomena. People are having such incredible experiences. People who didn't dream of having them, who even scoffed at them, are having profound spiritual, metaphysical experiences. I think the veil is becoming very very thin, and now you're going to ask what I think that means, and I think it's the fact that the seen and unseen world, or the shadow world as I call it, with the shadow people, is
@@ -1270,11 +1237,11 @@ I see. So what had his doctors told him about it? Do you recall?
 [01:28:55] Brad Steiger:  
 Just. I mean, we're going. You know, as I say, this was WW2. So we're in that time context, and he was very good natured about it. He laughed about it. He, you know, wasn't reluctant to to moon you and show you the tail.
 
-[01:29:11] Unknown Speaker 16:  
+[01:29:11] Art Bell:  
 And.
 
 [01:29:16] Brad Steiger:  
-Just hope someone from the hometown isn't listening now, because okay,
+I just hope someone from the hometown isn't listening now, because okay,
 
 [01:29:20] Art Bell:  
 But I mean, did the doctors actually go that far out on a limb to say it was a residual tail, or it was just
@@ -1446,11 +1413,8 @@ You know, so many died there, and that it has something to do with the people wh
 [01:38:10] Brad Steiger:  
 Mm-hmm.
 
-[01:38:10] Unknown Speaker 20:  
-And
-
-[01:38:11] Art Bell:  
-Again, so there there energy from the other side of the veil, and that's the way they're manifesting, and not so different than the physical balls that people are. Now
+[01:38:10] Art Bell:  
+And again, so there there energy from the other side of the veil, and that's the way they're manifesting, and not so different than the physical balls that people are. Now
 
 [01:38:21] Brad Steiger:  
 We must, at this point, mention the phenomena of ball lightning, which I'm sure you have.
@@ -1631,8 +1595,11 @@ Here they come.
 [01:47:34] Art Bell:  
 First time caller line. You're on the air with Brad Steiger. Good morning.
 
-[01:47:39] Unknown Speaker 23:  
-Hello. Hello.
+[01:47:39] Caller 5 (John):  
+Hello?
+
+[01:47:39] Art Bell:  
+Hello.
 
 [01:47:40] Caller 5 (John):  
 Hello. This is John from Orlando.
@@ -1749,13 +1716,10 @@ Fascinating.
 Really strange. Yeah, the whole thing is really strange. But I got a lot of good pictures and all. I will try to get them to you. I sent my phone number, so I keep my phone number in case I can't get through this time. I'll try to keep getting them through.
 
 [01:50:35] Art Bell:  
-All right, and I can clearly see why it didn't. I'm going to try and rename this. When you see it, you're going
-
-[01:50:40] Unknown Speaker 24:  
-To
+All right, and I can clearly see why it didn't. I'm going to try and rename this.
 
 [01:50:40] Caller 5 (John):  
-Be really excited because there's a lot more to it. Nobody's listened to me about this for a long time, and I finally finally get to tell you about it.
+When you see it, you're going to be really excited because there's a lot more to it. Nobody's listened to me about this for a long time, and I finally finally get to tell you about it.
 
 [01:50:46] Art Bell:  
 Well, no, there he had to know something. He had to obviously had to be onto something,
@@ -2138,14 +2102,11 @@ More risky,
 [02:15:17] Harry Reid:  
 And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. [passage omitted]
 
-[02:15:41] Unknown Speaker 4:  
-Aye
-
-[02:15:42] Art Bell:  
-Aye
+[02:15:41] Art Bell:  
+Aye, aye, aye.
 
 [02:15:42] Harry Reid:  
-Aye. And and you know they're trying to ship this. [passage omitted] These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
+And and you know they're trying to ship this. [passage omitted] These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
 
 [02:16:08] Art Bell:  
 Holy mackerel! 43 states. Yep. And

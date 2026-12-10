@@ -466,25 +466,25 @@ Well, I'm kind of stuck on it too. So, you know, you're not the only one.
 [01:06:20] Art Bell:  
 All right. Thank you very much for the call. Here's another one. USAF Hercules went down in a UFO hot zone at 7:30 p.m. on Friday, November 22nd. U.S. Air Force Reserve CH-130 Hercules crashed 60 miles west of the northern California coast, killing all but one member of its 11-man crew. The four-engined turboprop plane of the 304th Rescue Squadron was on a routine training mission from its base in Portland, Oregon, to San Diego. The Hercules went down shortly after one turboprop engine mysteriously failed, then a second engine shut down, then the plane suffered a complete electrical failure. What, however, went unreported in the mainstream media was the two-year-old UFO flap that has taken place in that exact area. According to a report of Vanessa Blackburn, during the last year and a half, Humboldt and Del Norte County residents have reported multiple UFO sightings, and some of those reports are from more than 50 people at one time. Now, Telstar 401 missing from orbit. Scientists at AT&T are still scratching their heads, wondering what might have occurred to their multi-million-dollar geosynchronous communication satellite, Telstar 401, that disappeared from its Earth orbit early Saturday. No signs. I repeat, no signs of impending problems were detected. All circuits were functioning normally, and suddenly, all signals coming from the bird simply stopped. The North American Air Defense Command, located in Colorado Springs, Colorado, did report a large unknown object near the position of Telstar 401 just moments before the satellite quit working. " Quote: It looked like a large meteor closing in on 401," said NORAD commander Major General John Yancey Jr. However, on the next sweep of the tracking radar, there was nothing there-no meteor, no satellite, no debris. We don't know what happened. Now there's one for you, a big television communication satellite. Gone, just gone. West of the Rockies, you're on the air. Hello.
 
-[01:09:12] Caller 2 (Darren Carter):  
-Hi Art, this is Darren Carter from Reno.
+[01:09:12] Caller 2 (Darren):  
+Hi Art, this is Darren calling from Reno.
 
 [01:09:14] Art Bell:  
 Yes sir.
 
-[01:09:15] Caller 2 (Darren Carter):  
+[01:09:15] Caller 2 (Darren):  
 It is Seguin, Texas.
 
 [01:09:17] Art Bell:  
 Seguin, all right.
 
-[01:09:18] Caller 2 (Darren Carter):  
+[01:09:18] Caller 2 (Darren):  
 And I I used to be a subscriber to to the MUFON magazine, and it was the I guess they're based in Seguin, Texas.
 
 [01:09:27] Art Bell:  
 Man, you ought to see this thing. Now there are some there are some people say it came from a tank, some kind of a tank or something.
 
-[01:09:34] Caller 2 (Darren Carter):  
+[01:09:34] Caller 2 (Darren):  
 Yeah.
 
 [01:09:35] Art Bell:  
@@ -493,43 +493,43 @@ But it doesn't make sense. It's perfectly round. If you look at it, you will see
 [01:09:57] Art Bell:  
 You betcha.
 
-[01:09:58] Caller 2 (Darren Carter):  
+[01:09:58] Caller 2 (Darren):  
 What kind of a valve? I
 
 [01:10:00] Art Bell:  
 Don't know, and it's not shown in the only photograph we've got. What I've got is up on the website right now. If you get a chance to go up and look,
 
-[01:10:08] Caller 2 (Darren Carter):  
+[01:10:08] Caller 2 (Darren):  
 Art.
 
 [01:10:08] Art Bell:  
 Yes.
 
-[01:10:09] Caller 2 (Darren Carter):  
+[01:10:09] Caller 2 (Darren):  
 I have a host suggestion, not a host, but a guest suggestion for you. I guess Laura Lee is the lady that does the show on Saturdays.
 
 [01:10:20] Art Bell:  
 She has a show on the paranormal, very much like mine.
 
-[01:10:24] Caller 2 (Darren Carter):  
+[01:10:24] Caller 2 (Darren):  
 Yes. For some reason, I was under the impression that Uri Geller was dead.
 
 [01:10:29] Art Bell:  
 No,
 
-[01:10:29] Caller 2 (Darren Carter):  
+[01:10:29] Caller 2 (Darren):  
 I didn't know where I got that idea, but I've read some of his books from quite a while ago actually, and I caught just the very end of the show that she didn't. She had him on.
 
 [01:10:41] Art Bell:  
 Uh huh.
 
-[01:10:41] Caller 2 (Darren Carter):  
+[01:10:41] Caller 2 (Darren):  
 Have you ever had Uri on?
 
 [01:10:44] Art Bell:  
 Long, long ago, I think I did, but it's a good idea, and I'll consider having.
 
-[01:10:49] Caller 2 (Darren Carter):  
+[01:10:49] Caller 2 (Darren):  
 I think it would be a really good possibility because that man does a lot of other things. He doesn't just bend spoons. I mean, he was talking a little bit about UFOs also at the end of her show that he had seen several UFOs and that they play some part in his in his life story and whatnot.
 
 [01:11:06] Art Bell:  
@@ -560,13 +560,7 @@ Yeah, I just heard that today. I didn't hear. I just heard a little news clip on
 Yes.
 
 [01:12:20] Caller 3:  
-That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill
-
-[01:12:34] Unknown Speaker 2:  
-And
-
-[01:12:35] Caller 3:  
-Was really in a similar situation that Boris Yeltsin was in. Would our
+That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill and was really in a similar situation that Boris Yeltsin was in. Would our
 
 [01:12:43] Art Bell:  
 Vice president would take over?
@@ -638,16 +632,7 @@ Can you hear me okay?
 Well, I hear you. It sounds like you're at the bottom of a barrel.
 
 [01:16:20] Caller 4 (Bill):  
-Oh, really?
-
-[01:16:20] Unknown Speaker 3:  
-But
-
-[01:16:21] Art Bell:  
-What's
-
-[01:16:21] Caller 4 (Bill):  
-Wrong with the phone?
+Oh, really? But what's wrong with the phone?
 
 [01:16:22] Art Bell:  
 It's all right. Anyway.
@@ -1022,16 +1007,10 @@ Right?
 We could destroy China, no question about it. We could utterly destroy China, but the fact of the matter is we have no business pushing them around. Oh yeah, with regard to Hong Kong, or Taiwan may be a slightly different case, but the contract with regard to Hong Kong is sadly a good one.
 
 [01:51:46] Caller 10:  
-The Chinese do have a large nuclear arsenal, though.
+The Chinese do have a large nuclear arsenal, though, also.
 
 [01:51:50] Art Bell:  
-Also,
-
-[01:51:51] Unknown Speaker 4:  
-Oh yeah,
-
-[01:51:51] Art Bell:  
-Absolutely. I mean, we huffed and puffed, thank you, about Taiwan, and they said what you ought to be worried about is a nuclear detonation in Los Angeles. And my guess is they were not kidding. So no, we can't pressure them with regard to Hong Kong. Subtle pressure, perhaps, asking, requesting, wishing for yes, but demanding no. But it's sad. I'll tell you, it's really sad. And I wonder what the people in Hong Kong are feeling right now. Scared, I suspect. They were scared when I was there. But now it's getting really close, and the Chinese are huffing and puffing, and they're basically saying goodbye human rights. And that's really going to change Hong Kong. What a vibrant, beautiful city that is! What a shame. First time caller line, you're on the air. Hi.
+Oh yeah, absolutely. I mean, we huffed and puffed, thank you, about Taiwan, and they said what you ought to be worried about is a nuclear detonation in Los Angeles. And my guess is they were not kidding. So no, we can't pressure them with regard to Hong Kong. Subtle pressure, perhaps, asking, requesting, wishing for yes, but demanding no. But it's sad. I'll tell you, it's really sad. And I wonder what the people in Hong Kong are feeling right now. Scared, I suspect. They were scared when I was there. But now it's getting really close, and the Chinese are huffing and puffing, and they're basically saying goodbye human rights. And that's really going to change Hong Kong. What a vibrant, beautiful city that is! What a shame. First time caller line, you're on the air. Hi.
 
 [01:53:00] Caller 11 (Steve):  
 All right, hello, Art. Pleasure to speak with you.
@@ -1192,11 +1171,8 @@ I've, I've, go ahead.
 [01:56:24] Caller 12 (Danielle):  
 I know, but we were you were talking about dreams the other night, and I just couldn't stand it. All right. Well, you know, you're you know how you have the redial buttons on your phone. Mm-hmm. On people have I have a whole bunch.
 
-[01:56:34] Unknown Speaker 5:  
-Yes. Well,
-
 [01:56:34] Caller 12 (Danielle):  
-You're number one on my phone, honey.
+Well, you're number one on my phone, honey.
 
 [01:56:36] Unknown Speaker 6:  
 Yes.
@@ -1273,11 +1249,8 @@ What?
 [01:57:47] Art Bell:  
 I'm just kidding.
 
-[01:57:48] Unknown Speaker 7:  
-I
-
-[01:57:49] Caller 12 (Danielle):  
-Know that.
+[01:57:48] Caller 12 (Danielle):  
+I know that.
 
 [01:57:49] Art Bell:  
 I gotta go. You can't mess with that girl, can you? I thought I could put her in a in a catatonic state, but she just went right along with it. Just doesn't work. That's hard, Danielle. West of the Rockies, you're on the air, hello.
@@ -1345,14 +1318,8 @@ Yes.
 [01:58:51] Caller 13 (Sam):  
 And I don't know what the subject is now, but
 
-[01:58:56] Unknown Speaker 9:  
-Are
-
-[01:58:57] Caller 13 (Sam):  
-You not? You've
-
-[01:58:57] Art Bell:  
-Been listening to the show. You had to go turn off your radio, so you should know what subject is.
+[01:58:56] Art Bell:  
+Are you not? You've been listening to the show. You had to go turn off your radio, so you should know what subject is.
 
 [01:59:01] Caller 13 (Sam):  
 I just I just turned it on right now. I just came back from work.
@@ -1397,13 +1364,10 @@ It looks like well, there's it's an image of something under the ice, but but bu
 Right?
 
 [02:02:18] Caller 14:  
-And let's see, what else was I? Something else you were bringing up. Oh, boy! Have
-
-[02:02:25] Unknown Speaker 10:  
-You
+And let's see, what else was I? Something else you were bringing up. Oh, boy!
 
 [02:02:25] Art Bell:  
-Read? Have you read the article I keep touting?
+Have you read? Have you read the article I keep touting?
 
 [02:02:28] Caller 14:  
 No, I haven't done that yet.
@@ -1493,13 +1457,16 @@ The only difference.
 Driving right now.
 
 [02:12:14] Art Bell:  
-I understand. All right, my friend. Thank you very much for the call. Look, the only difference between 1907, with regard to the documentation of the weight loss, and today would be digital scales that are available today. The documentation was quite good then, and there should have been by now all kinds of follow up. Or are we afraid to follow up on this kind of thing? Are we afraid to know what the truth might be? Read the article. I'm telling you, it's on my website now. Glad to share it with you. `www.artbell.com`. `www.artbell.com`. East of the Rockies, you're on the air. Hi. Good morning,
+I understand. All right, my friend. Thank you very much for the call. Look, the only difference between 1907, with regard to the documentation of the weight loss, and today would be digital scales that are available today. The documentation was quite good then, and there should have been by now all kinds of follow up. Or are we afraid to follow up on this kind of thing? Are we afraid to know what the truth might be? Read the article. I'm telling you, it's on my website now. Glad to share it with you. `www.artbell.com`. `www.artbell.com`. East of the Rockies, you're on the air. Hi.
 
-[02:13:03] Unknown Speaker 11:  
-Art. Good
+[02:13:03] Caller 16:  
+Good morning, Art. Good morning. This is in Oklahoma City.
 
-[02:13:07] Caller 16:  
-Morning. This is in Oklahoma City. Yes. I've known about those studies for a long time. I thought they were commonly known. Weren't they conducted to decide whether or not animals had a soul?
+[02:13:09] Art Bell:  
+Yes.
+
+[02:13:10] Caller 16:  
+I've known about those studies for a long time. I thought they were commonly known. Weren't they conducted to decide whether or not animals had a soul?
 
 [02:13:22] Art Bell:  
 No, ma'am. They were conducted to find out whether humans had a soul.
@@ -2054,10 +2021,7 @@ Well, a lot of people, sir, have mentioned it, but I've never seen the actual me
 I was getting a call. It was actually was about the solar system. Had an idea. He's mentioning about the asteroid belt. Now we talked about that before on another show about where it could have come from. Is I was thinking maybe if we had a binary star system, which most stars, larger number of them are, and had a collision, created the asteroid belt and caused nuclear fusion, nova, created the Jupiter, Neptune, Uranus, Neptune, the gaseous planets outward, and all the gases that went towards the sun was absorbed, and would create the asteroid belt that Neptune, at a different orbit, angular orbit from the other planets and the like, was occurring to me might be a thought, and Earth might have been the center when it fused, basically class the view.
 
 [02:41:16] Art Bell:  
-Well, that might be. I appreciate the thought. I don't know how it was all formed. I don't know. Wildcard line? No. First time caller line. You're on the air.
-
-[02:41:27] Unknown Speaker 14:  
-Hi.
+Well, that might be. I appreciate the thought. I don't know how it was all formed. I don't know. Wildcard line? No. First time caller line. You're on the air. Hi.
 
 [02:41:28] Caller 27 (Jack):  
 Hi, Arthur. This Jack from Kansas City, Missouri.
@@ -2149,13 +2113,7 @@ Hi. Hi, Art. I won't be able to reach an internet cafe till tomorrow, but I was 
 Telstar 401.
 
 [02:43:53] Caller 28:  
-Yes.
-
-[02:43:54] Unknown Speaker 15:  
-That
-
-[02:43:55] Caller 28:  
-Would be much appreciated if you could do that, because that sounds very important. It sounds official.
+Yes. That would be much appreciated if you could do that, because that sounds very important. It sounds official.
 
 [02:44:00] Art Bell:  
 Ah, it is official. I mean, it's gone. Now they don't know what killed it, but what can kill a satellite and not even leave a trace of it in orbit?
