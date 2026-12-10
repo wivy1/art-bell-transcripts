@@ -548,7 +548,21 @@ Now that's a good question. I have not been able to move physical items. I have 
 Wow!
 
 [01:02:28] Albert Taylor:  
-And what I wanted to do is, you know, if you think about it, how can you keep having a show over and over again without and just telling basically the kind of experiences I have? You have to have a storyline that progresses. I didn't want it to come to that hocus pocus. So what I did is I looked at the capabilities that a lot of people have reported. I also looked at the Indian gurus or avatars or saints, as we call them, like the Sai Baba and Paramahansa Yogananda and the different people like that, and some of the things that they were capable of doing. So to me, I think we all are on this progressive path of becoming these spiritually aware individuals, and with that kind of awareness comes certain capabilities. So I use those kind of capabilities that other people have been able to talk about, such as levitating, also, and I slowly put that into the storyline where the character, the soul traveler, slowly progresses and is capable of doing some of these things.
+And what I wanted to do is, you know, if you think about it, how can you keep having a show over and over again without and just telling basically the kind of experiences I have? You have to have a storyline that progresses.
+
+*[From the alternate recording of this programme (sources, file dated 1997-09-07), 00:46:28-00:47:19; not in the selected recording. The selected recording cuts from "progresses" to "I didn't want it to come to that hocus pocus."]*
+
+And that is one of the things that I've written later on in the series, where the character begins to understand how to actually move physical items while out of body.
+
+Art Bell:  
+Oh, listen, I can see that going on for years. Yes. Yeah, but yes, it would have to be progressively more interesting in the abilities of the person who is doing it.
+
+Albert Taylor:  
+Right. It has to move, otherwise you become redundant and boring. So I did, and, you know, the thing about it, like you said, they were going to come up with ideas and start saying, well, why don't you do this, or why don't you have smoke and mirrors? And I wanted to think, how can I make this still something that is tangible and possible in that state? I don't want to say, okay, now he's going to start creating Mercedes-Benz for his neighbors and stuff out of astral substance.
+
+*[The selected recording resumes.]*
+
+I didn't want it to come to that hocus pocus. So what I did is I looked at the capabilities that a lot of people have reported. I also looked at the Indian gurus or avatars or saints, as we call them, like the Sai Baba and Paramahansa Yogananda and the different people like that, and some of the things that they were capable of doing. So to me, I think we all are on this progressive path of becoming these spiritually aware individuals, and with that kind of awareness comes certain capabilities. So I use those kind of capabilities that other people have been able to talk about, such as levitating, also, and I slowly put that into the storyline where the character, the soul traveler, slowly progresses and is capable of doing some of these things.
 
 [01:03:31] Art Bell:  
 All right, back to sleep paralysis because I've never gone past that point. Al, how do I get past that point?
@@ -811,6 +825,11 @@ All right.
 [01:35:40] Albert Taylor:  
 Some things are going to happen.
 
+*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:03:20-01:03:42; not in the selected recording. The alternate then plays "Want to know about soul travel? ... Stay right where you are.", the same audio as this reader's 01:48:51 turn.]*
+
+Art Bell:  
+All right. We're at the bottom of the hour, and when we come back, I want to know what that thing was. Okay. All right, Albert Taylor is my guest. Can you imagine that, going into the future and seeing something in your future life that you didn't like? Could you change it? Did he change it? We'll find out when we get back.
+
 [01:35:42] Art Bell:  
 All right. Now you warn people about time travel, and so I want to follow up on that before we leave it. What is the danger?
 
@@ -1032,6 +1051,13 @@ When he knew what was occurring to him the other day, he called his cousin. His 
 
 [01:55:47] Albert Taylor:  
 I would not doubt it. Dannion, being very, very rooted in what we've just been talking about, would have a in-depth understanding of this capability of spirit. Dannion has said many, many times. I echo his thoughts. We are powerful spiritual beings. You probably heard him say that a million times. When he says that, I'm not just talking about in your beliefs and understandings. I'm talking about, and he is too in your capabilities,
+
+*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:12:46-01:13:02; not in the selected recording.]*
+
+We aren't fully aware of what we really, truly can do.
+
+Art Bell:  
+All right, hold it there. We're at the top of the hour. When we come back, yes, we will go to the phones. So if you have a question, get on the phone now, and we'll let you ask it. I'm Art Bell, and this is Coast to Coast.
 
 [01:56:17] Art Bell:  
 Albert. We talked about time travel, and you gave warnings with respect to travel in the future, and that makes sense to me. But how about travel into the past?
@@ -1429,7 +1455,108 @@ Eventually, I just put it in as simple terms as I could. I said, "Doc, when I go
 [02:22:03] Art Bell:  
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.
 
-[02:22:08] Caller 6 (Todd):  
+*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:20:51-01:28:55; not in the selected recording. In the alternate these calls follow the line announcement above; the selected recording goes from it straight to Todd's call.]*
+
+Caller 6:  
+Good morning, Albert.
+
+Albert Taylor:  
+Good morning.
+
+Caller 6:  
+Hi. I want to recommend advice to your listeners of how to use lucid dreams to remember past lives and even to accomplish what you're recommending. And the way I have lucid dreams is I fall asleep listening to the radio, and I pick a commercial that I hear sometimes in my sleep, and I practice thinking every time I hear that commercial, I will wonder if I'm dreaming. And to test this, I cover my ear canals with my thumbs. If I still hear the commercial, I know I'm dreaming. And then I do dream experiments in these lucid dreams. And there's something that I'm doing that's very good. It's amplified hypnosis. And what I do is I use a VCR like a regular audio tape recorder, and I record the first part of a radio talk show that has commercials on it that I use to have lucid dreams, and then the amount of time it takes for me to get to sleep, you know, within that time, and then after that I have past life regression hypnosis tape that I hear in my sleep, having a lucid dream, you know, and that amplifies the hypnosis, and I remember past lives very vividly and very intensely.
+
+Art Bell:  
+You're using the marker of a commercial, then, as a post-hypnotic suggestion, sir.
+
+Caller 6:  
+Well, that's the cue that I'm dreaming now. I just make a language out of it. I know that's the commercial.
+
+Art Bell:  
+But I want you to stop putting your thumb in your ears when the commercial comes on. Now, how's that going to help me?
+
+Caller 6:  
+Oh, I pay attention to the commercial because I know that's the dream commercial.
+
+Art Bell:  
+I see.
+
+Albert Taylor:  
+Yeah. Well, it sounds like you're using that to achieve an altered state of consciousness.
+
+Caller 6:  
+Yes, and I would like to collaborate with you about this if we could contact each other. I don't have email [unclear] to really give information, so I don't know what to do.
+
+Art Bell:  
+All right. Albert, is there a way that people can contact you?
+
+Albert Taylor:  
+The best way would be to, if you call the 1-800 number, the 1-800-220-2289, they will forward any messages to me. I mean, that's how Amberwave Media got a hold of me, and they will forward any messages to me. And I generally either, be it if it's email or letters written or even phone calls, I generally return everything.
+
+Art Bell:  
+All right. 1-800, slower, please.
+
+Albert Taylor:  
+1-800-220-2289. And I want to remind people that when you order the book, in ten of those books, there's $20 in there that I stuck in there to help you pay for the book, and you may end up with a free book.
+
+Art Bell:  
+That's such a cool idea.
+
+Albert Taylor:  
+I thought it was kind of neat, and I just did it.
+
+Art Bell:  
+How did you think that one up?
+
+Albert Taylor:  
+It just came to me, so I don't know, Art. It was divine guidance.
+
+Art Bell:  
+Maybe I should put hundreds in The Quickening.
+
+Albert Taylor:  
+I thought about that too, Art, but, you know, it could cut into profits.
+
+Art Bell:  
+I don't know. I'll suggest it to my publisher. West of the Rockies, you're on the air with Albert Taylor. Hello.
+
+Caller 7 (Jim):  
+Yeah, this is Jim up in the mountains above Reno.
+
+Art Bell:  
+Hi, Jim.
+
+Albert Taylor:  
+Hello, Jim.
+
+Caller 7 (Jim):  
+Yeah, hi. And thank God for your program, Art, and to the work you're doing, Albert. It is so needed right now. It's unbelievable. And a thought came to me this, all day today. I've been praying for Dannion and going, in my own way, shamanically out and saying, "Dannion, we need you now, man. Too many are leaving the planet at once here, and we need you." And it occurred to me, listening to you, Albert, that a lot of the ways you're describing, and even the guy who just called in, lucid dreams, you know, you may not have a church, Albert, but you've got a hell of a congregation. And if we all go out there and say, "Dannion, we really, stick around here. We need you," that this may be more powerful than going to the hospital and praying there.
+
+Albert Taylor:  
+Right, right.
+
+Caller 7 (Jim):  
+And I got a question for you. Have you, Albert, heard of, taking this out of the New Age a little bit, which a lot of people probably think this is, there was a book written back in 1914 called Letters from the Light: An Afterlife Journal from the Self-Lighted World. It was actually through a woman in France who was getting these automatic writings, and she found after she started to get these writings that a judge friend had died three days before she started getting these writings. She didn't know that when she started receiving these writings. It was literally a report from the other side, and it is so absolutely consistent with what your experiences have been and Dannion's experiences have been that it's one more piece. It's so comforting for people to get past this, you know, background fear that I think most of us have about death.
+
+Art Bell:  
+I object to this whole New Age lumping thing, anyway. In other words, anything that doesn't fit into somebody's structured religion is New Age and automatically taboo.
+
+Albert Taylor:  
+Well, you know, in actuality, what we're talking about is really old age. This is so ancient. It's been around since we have been around. This has been hidden in the occult section of most bookstores and subjects for eons. This is older than the hills, and it's really something that I think we need to get back to. And I don't know, I'm going to take a few daggers for this, Art, but religion is something that man created, believe it or not. Christ never said, "I want you to create Christianity." Buddha never said, "I want you to create Buddhism." That's something that man did, and that's okay, but you've got to remember we were still spirits before we put these labels on us. But that's what we need to get back to.
+
+Caller 7 (Jim):  
+Absolutely. There's one part that I think you'll really resonate with, that came through, that hit me the strongest from this book, and he talks about that we really are in co-creation when we're in the body, when we're living. At that moment, whether we know it or not, we're co-creating with God our afterlife. And in fact, what we co-create now as we're still alive is what we get when we die. And our imaginations, if we think it's that, it's more than that, that will take us right to that place. I've been working with some really old folks, 90, 95-year-old people, in a nursing home in discussion groups, reading some chapters from these far-out reports from the other side, with the intention to get the discussion going around death, which they are really open to, with nurses and the lay people as well, to help get people and myself in the process to be more comfortable and more and more comfortable with death, when people are dying. And so that I think we all, I had the lucky experience of being with my mother when she died, and I think that if we were all a little more comfortable with death, we could really be with people as they were crossing over, which is without a doubt the biggest gift for the person crossing over, but it's also the biggest gift for us to be there.
+
+Art Bell:  
+All right, sir, I'm out of time here. I really appreciate your call.
+
+Caller 7 (Jim):  
+Good deal. Thank you. Thank you, Albert.
+
+Art Bell:  
+Hang tight. Okay. We'll be right back to you. It is once again the top of the hour, and it looks like we're going to go the whole way. All right? We're going to go the whole distance. That's it. Stay right there. All right. Anybody remember this one? Johnny, what's his name now? I'll give it to you. Rivers.
+
+[02:22:08] Caller 8 (Todd):  
 Hi, this is Todd from Oklahoma City.
 
 [02:22:10] Art Bell:  
@@ -1438,25 +1565,25 @@ Hi, Todd.
 [02:22:11] Albert Taylor:  
 Hi, Todd.
 
-[02:22:12] Caller 6 (Todd):  
+[02:22:12] Caller 8 (Todd):  
 I was curious as to possibly locations affecting what we're talking about tonight.
 
 [02:22:19] Albert Taylor:  
 Locations?
 
-[02:22:21] Caller 6 (Todd):  
+[02:22:21] Caller 8 (Todd):  
 Yeah, the reason is it happened to me one time, and I was flying for a company up in Alaska, up in St. Mary's, Alaska. And there's a hangar that we used to have, and when we get fogged in, sometimes I'd go up there and catch some shut eye, and that's the only time it's ever happened up there.
 
 [02:22:42] Albert Taylor:  
 Now, are you sure it didn't have anything to do with your sleep pattern? I mean, seeing that you were you in a different time zone than you normally would be?
 
-[02:22:54] Caller 6 (Todd):  
+[02:22:54] Caller 8 (Todd):  
 No, no, it was pretty much a location I worked at for gosh, probably six to nine months.
 
 [02:23:00] Art Bell:  
 Maybe being in an aircraft hangar helped you take off.
 
-[02:23:04] Caller 6 (Todd):  
+[02:23:04] Caller 8 (Todd):  
 Yeah, it was kind of like a pre-flight. Well, you know, I was thinking at first St. Mary's out there. There's a lot of history out there, and I was thinking just the place was haunted at first because I was another guy that I flew with once I moved into Anchorage, and he was based out there as well, and we both, you know, slept in that same location, and it just kind of conversation brought up in one of our flights one day, and I told him about it, and he says, yeah, the same thing has happened to him out there, and he thought the place was haunted, but he didn't want to tell anybody, so we kind of kept it between the two of us. But it was a very scary situation when it happened. You know, I was definitely I was on my back, like what you said earlier, and that's when it worked. I was definitely on my back, and I could see the room, but I couldn't move, and it seemed like there was something there, something about ready to get me, and so I started moving the hand or finger a little bit, and, you know, trying to get out of this thing the best I could, and finally I jerked myself awake. But it was a pretty alarming experience. Right.
 
 [02:24:13] Albert Taylor:  
@@ -1477,25 +1604,25 @@ So I'm not sure if a geographical location does or does not have an effect on it
 [02:25:04] Art Bell:  
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.
 
-[02:25:08] Caller 7 (David):  
+[02:25:08] Caller 9 (David):  
 Good morning. Hi there.
 
 [02:25:10] Art Bell:  
 Turn your radio off, please.
 
-[02:25:11] Caller 7 (David):  
+[02:25:11] Caller 9 (David):  
 I just did.
 
 [02:25:12] Art Bell:  
 That's good.
 
-[02:25:13] Caller 7 (David):  
+[02:25:13] Caller 9 (David):  
 Good morning. This is David from Dearborn, Michigan.
 
 [02:25:15] Art Bell:  
 Hello, David.
 
-[02:25:17] Caller 7 (David):  
+[02:25:17] Caller 9 (David):  
 You caught me in the middle of eating some lunch here. I wanted to ask a question about
 
 [02:25:23] Albert Taylor:  
@@ -1504,25 +1631,25 @@ Lunch.
 [02:25:23] Art Bell:  
 I was going to say the same thing.
 
-[02:25:25] Caller 7 (David):  
+[02:25:25] Caller 9 (David):  
 I work at night.
 
 [02:25:26] Art Bell:  
 Oh, okay.
 
-[02:25:27] Caller 7 (David):  
+[02:25:27] Caller 9 (David):  
 I wanted to know about the initial stage, right before leaving the body. I've felt this ever since I was really little. I felt like almost a Doppler effect, something coming towards me, and then as it passed, something leaving me, and it got really, really loud. You know, the vibration stage. Right. And I never knew what it was until I heard your previous program on the Art Bell show, and then I said, "Wow, this sounds a lot like what I what happened to me." But it happened so fast that I have no time to say, "Okay, settle down, just let it happen." It just happens, and it feels like I fly five feet out of the air and then smack right back down on the ground, and I feel like my arms and legs are everywhere. But then when I look around, you know, my arms are at my side and my legs are straight out, and I'm on my back like I was, you know, originally. And I, you know, I want to be able to have some control so I can let it happen. And I, you know, I've even, you know, when I was little and had sleepovers, and you know, my friend next to me, I said, "Hey, did you see that, or did you feel that? Did you see me fly up in the air?" And he's looking at me like, "What's wrong with you?" And you know, it's something I knew was happening.
 
 [02:26:49] Albert Taylor:  
 It's a sensation that you felt, but it was not a visual sensation or something someone else could see.
 
-[02:26:55] Caller 7 (David):  
+[02:26:55] Caller 9 (David):  
 Right.
 
 [02:26:57] Albert Taylor:  
 The loud noise is definitely prerequisite to the experience, and it was extremely loud, wouldn't you say?
 
-[02:27:06] Caller 7 (David):  
+[02:27:06] Caller 9 (David):  
 Oh yeah, like almost deafening.
 
 [02:27:07] Albert Taylor:  
@@ -1540,7 +1667,7 @@ Al, I've heard that, and it's you're right. It's deafening, and it's also fright
 [02:27:44] Albert Taylor:  
 Mm hmm. It can- The thing that you want to do is transition past that as rapidly as possible. Now, you said that you were able to feel as if your arms and legs were swinging out in all directions or something like that. Yeah. Well, the astral body. What's interesting about the astral body is, yes, it does simulate arms, legs, and a torso and a head. But it is like it's totally. It's like you remember the old green Gumbys we used to have when we were kids, the little green thing you could bend in any direction. That's kind of how the astral form is. It can achieve. It can pretty much simulate any shape or distance or stretch or curve or even turn yourself into the astral body is capable of doing anything because, of course, it's boneless, boneless and muscleless, and it's only a product of thought. So that might be why you felt that your arms and legs were all over the place, but then when you looked at your physical body, they weren't.
 
-[02:28:44] Caller 7 (David):  
+[02:28:44] Caller 9 (David):  
 Right. But what I'm saying is, at that point, I mean, it comes and goes so quickly that I have no time to allow it to, you know, when that as that vibration leaves, it's like I'm back in my body and everything.
 
 [02:29:02] Albert Taylor:  
@@ -1591,67 +1718,67 @@ Again.
 [02:36:47] Art Bell:  
 Good. First time caller line. You're on the air with Albert Taylor. Hi.
 
-[02:36:50] Caller 8:  
+[02:36:50] Caller 10:  
 How you doing, Albert?
 
 [02:36:52] Art Bell:  
 Okay, where are you?
 
-[02:36:53] Caller 8:  
+[02:36:53] Caller 10:  
 I'm in Missouri.
 
 [02:36:54] Art Bell:  
 Missouri, you're gonna have to speak right into your phone.
 
-[02:36:56] Caller 8:  
+[02:36:56] Caller 10:  
 How's this? Is this better?
 
 [02:36:57] Art Bell:  
 Well, into the mouthpiece, yeah.
 
-[02:36:59] Caller 8:  
+[02:36:59] Caller 10:  
 Okay. You were talking about these spirit guides not being evil, and I had an experience when I was in the Air Force that kind of really scared me. And my mother has done exactly what you're talking about for a really long time. And I used to ask her about it. She never would talk to me about it until I grew up. And I wrote her a letter once and asked her if it was okay to do this because I was unsure. She said, "Yes, it's fine." So I was stationed in Wyoming at the time, and I decided that I was going to do this and go home. So I laid down in my bed and I concentrated on home really bad. And the next thing I know, I'm sitting up out of my body, and a buddy of mine walked through the bathroom that we shared because I lived in a dormitory, and it's like somebody grabbed me by the back of the head and just pulled me back down. And it scared me so bad I said I'd never do this again. Well, I had this experience about like a month later where I was sleeping and I dreamt that I floated up out of my body about two feet, and from the corner of the right-hand corner of the room, this thing, it was black. That's all I know. Attacked me, and we started rolling around in the air and wrestling. And it wouldn't talk to me with its mouth, but it would, I guess, I could hear its thoughts. I don't know how it was communicating to me, but it was, and it was telling me that it was going to get into my body. Well, it scared me. It scared me really bad, and eventually, I sunk down into my body, and I woke up thinking I had a really bad dream. Until I sat up at the end of my bed, I saw that creature, and he was laughing at me. And I mean, this was four years ago, and I've seen him since then. I'll see him in the house. I'll see him in the basement.
 
 [02:39:02] Albert Taylor:  
 So you see him whether you're in the paralysis or not. You see him just walking around.
 
-[02:39:07] Caller 8:  
+[02:39:07] Caller 10:  
 Yeah, and actually he doesn't walk around too much. He just stares. He just stands there and stares at me sometimes. I mean, like I'll be walking down the stairs or something, and he'll be in a corner, and it's totally unexpected. It doesn't scare me anymore. It startles me a little bit, but I mean, I don't understand what to make of it.
 
 [02:39:25] Art Bell:  
 Sure as hell would scare me.
 
-[02:39:26] Caller 8:  
+[02:39:26] Caller 10:  
 It would scare me too. It scares the hell out of me because he was laughing at me, and I remember he was black blacker than a shadow. Okay, he had dark blue hair. Don't ask me how I saw the color of his hair, but I did. And his teeth were as white as ivory, and he was laughing at me, and I could see the whites of his eyes.
 
 [02:39:49] Albert Taylor:  
 Very bad. That's a new one on me, especially since you see it whether you're in the state of paralysis or not. While out of body, I could probably give you some examples of what you might be seeing. But the fact that you see it when you're walking around the physical, I don't. I'm not exactly sure what to make of that. I'm not the only person. I did say that I don't. I don't label the entities that I've run into as evil, but I have. I do say that I have run into some that have tried to play games with me and scare me and do a lot of other things. But what I realized is, is that I'm not on uneven ground. I'm very much equal to them. I just didn't know it. And if I could control my fear, usually I'm very capable of handling the situation.
 
-[02:40:38] Caller 8:  
+[02:40:38] Caller 10:  
 Well, see, I thought that I was the only person seeing this thing for a long time, but my wife has seen it. All my friends, well, my close friends.
 
 [02:40:46] Art Bell:  
 That's even worse.
 
-[02:40:47] Caller 8:  
+[02:40:47] Caller 10:  
 Have seen it, and it's like it follows me around. I mean, I moved down here from Wyoming, and it's sometimes I'll see it here in my house.
 
 [02:40:57] Albert Taylor:  
 Have you ever tried to communicate with it?
 
-[02:40:59] Caller 8:  
+[02:40:59] Caller 10:  
 No.
 
 [02:41:00] Albert Taylor:  
 Maybe next time. And this is just an experiment that I would want you to do. If I were studying the case, I would want you to ask it, "What do you want? Who are you?" Some kind of queries. You never know. It may not answer, but you never know. It may have something to input.
 
-[02:41:18] Caller 8:  
+[02:41:18] Caller 10:  
 Well, it used to scare the hell out of my wife because one night we were sleeping and she woke me up screaming and she said there was somebody on the ceiling. I thought you got to be crazy. It's four in the morning. There's nobody on the ceiling. But she said and she described exactly what I had seen. And then the same night or the night a night later, I don't remember, she had seen the same thing. Only he was sitting on the floor looking at it. This is I don't understand what to make of it and it scares me.
 
 [02:41:45] Art Bell:  
 Are you know? I'll give you some advice. Go see an exorcist. I'm serious.
 
-[02:41:52] Caller 8:  
+[02:41:52] Caller 10:  
 I've never thought about that.
 
 [02:41:53] Art Bell:  
@@ -1666,25 +1793,25 @@ Yeah.
 [02:41:55] Albert Taylor:  
 I'm not a very superstitious person or anything like that. But if you're having a situation that is frightening like that, and more than one person is seeing it, I would seek alternative methods to rid yourself of the problem.
 
-[02:42:09] Caller 8:  
+[02:42:09] Caller 10:  
 I sent my buddy in.
 
 [02:42:10] Albert Taylor:  
 You have nothing to lose.
 
-[02:42:11] Caller 8:  
+[02:42:11] Caller 10:  
 I sent my buddy into my house one night because he didn't believe me. Mm-hmm. I sent him in there, and he came out and he said he'll never go into my house alone again.
 
 [02:42:20] Art Bell:  
 Yep. Well, there you are.
 
-[02:42:21] Caller 8:  
+[02:42:21] Caller 10:  
 He never did tell me what he saw.
 
 [02:42:23] Art Bell:  
 Trust me, see an exorcist. All right.
 
-[02:42:25] Caller 8:  
+[02:42:25] Caller 10:  
 I'll do it.
 
 [02:42:26] Art Bell:  
@@ -1708,7 +1835,7 @@ Well, well, during the life experience, during a lifetime, we learn a lot of thi
 [02:44:39] Art Bell:  
 All right, wildcard line. You're on the air with Albert Taylor. Hi.
 
-[02:44:44] Caller 9:  
+[02:44:44] Caller 11:  
 Yeah. I would just like to say hello. Goodbye.
 
 [02:44:48] Art Bell:  
@@ -1720,37 +1847,37 @@ That was probably Baba Booey or something.
 [02:44:51] Art Bell:  
 Yeah, and he forgot that part. Some of those guys have that problem. East of the Rockies. You're on the air with Albert Taylor. Hello.
 
-[02:44:59] Caller 10:  
+[02:44:59] Caller 12:  
 Oh, Good morning. I want to briefly send my loving prayers to Dannion Brinkley. I can't get him off my mind. But first of all, I'd like to ask him a question. You told a story earlier about the lady who was using soul travel to find missing keys and stuff like that.
 
 [02:45:15] Albert Taylor:  
 Well, really, she was using an altered state of consciousness right before going to sleep.
 
-[02:45:19] Caller 10:  
+[02:45:19] Caller 12:  
 So, could I use that similar thing to find a missing relative?
 
 [02:45:22] Albert Taylor:  
 You could, yes.
 
-[02:45:23] Caller 10:  
+[02:45:23] Caller 12:  
 Now, my one concern is, I thought the answer would be yes, but I'm not sure this person is living or not. And what would happen? What would you suspect if I found this person and they weren't living?
 
 [02:45:33] Albert Taylor:  
 Well, if you were, let's excuse me. Let's say you left your body and you want to use astral projection or soul travel to find the relative.
 
-[02:45:42] Caller 10:  
+[02:45:42] Caller 12:  
 Right.
 
 [02:45:43] Albert Taylor:  
 If they were deceased and you were thinking about them, they would come to you. You would see their spirit. So that would be one way of verifying what's going on. If they were living, you would be drawn to them.
 
-[02:45:56] Caller 10:  
+[02:45:56] Caller 12:  
 There would be no danger involved if they were not living.
 
 [02:45:58] Albert Taylor:  
 No, there's no danger at all.
 
-[02:46:00] Caller 10:  
+[02:46:00] Caller 12:  
 Okay, thank you.
 
 [02:46:00] Albert Taylor:  
@@ -1759,25 +1886,25 @@ You're welcome.
 [02:46:01] Art Bell:  
 Thank you very much. Over to west of the Rockies, you're on the air with Albert Taylor. Good morning.
 
-[02:46:07] Caller 11 (Dan):  
+[02:46:07] Caller 13 (Dan):  
 Good morning. Good morning. My name is Dan. Calling from Spokane, Washington.
 
 [02:46:12] Art Bell:  
 Hello, Dan.
 
-[02:46:13] Caller 11 (Dan):  
+[02:46:13] Caller 13 (Dan):  
 Hi. It's a pleasure to talk to both of you, Albert. I love your show. Thank you. I got a couple. I'd like to share a couple of experiences I've had kind of along this, and I always never really thought much about it. I'm Native American, so I don't know if that I'm. I seem to be kind of more spiritual than most people. I'm. I'd give you that. And I during about a six month period, I started having really intense dreams and kind of like what the one of the callers said previously about a black figure during these experiences. I started experiencing this through, like I said, a series of dreams that lasted about three months, and they were a lot more than dreams, and they all varied. I actually could have swore I've talked to people that were deceased and deceased. Yes. Mm-hmm. And I total strangers. Mm-hmm. And I thought it was really odd that you know they said, well, you know, we're dead, I was amazed by this, and they told me that in the afterlife that it the existence of it was whatever you wanted, whatever you can imagine that was the existence. Right. And I thought that was really odd, you know. I told my mom about it, and you know she's very spiritual as well. So, you know she told me that I communicated with the deceased. Well, you know, so that was just one of these strange dreams I had. I taught myself to fly in my dreams, and that kind of started out this whole series of dreams was teaching myself to fly because this black figure would chase me.
 
 [02:47:55] Art Bell:  
 And we go again.
 
-[02:47:56] Caller 11 (Dan):  
+[02:47:56] Caller 13 (Dan):  
 Yeah, it was very odd, and it would always appear as a silhouette or a shadow, and very ominous, very ominous. And chase me in large buildings with what appeared to be buildings, I guess, with no doors. You know, experiences like that. And then I started to realize I had, I guess, what you would call a guide, an elder Indian, Native American, came to me and basically taught me that I could be anything in my dreams that I wanted, anything I could imagine. Well, one time, this black figure is chasing me in this dream, or what I perceived to be as a dream, and it was very real. I mean, much more real feeling than any dream I've ever had. Very vivid. Yes, very, very vivid. I mean, smells, the, I mean, adrenaline was unbelievable, and the utter fear, and basically, this figure was chasing me, and it entwined me. I mean, it was shapeless at times, and totally entwined me, and I was struggling to get free, and then I realized I remembered what this older Native American had told me, and I transformed myself into a wolf, and actually overcame this dark being, and ever since I overcame this being, I have not been able to reach that point of dream awareness, and I guess overall, my question is, how could I start to, I guess, get back into that state of mind or that state of spiritual or dream awareness?
 
 [02:49:36] Albert Taylor:  
 Have you read very many books on the subject?
 
-[02:49:39] Caller 11 (Dan):  
+[02:49:39] Caller 13 (Dan):  
 No, I haven't.
 
 [02:49:40] Albert Taylor:  
@@ -1789,7 +1916,7 @@ Yeah, I imagine. It's actually kind of an instruction manual.
 [02:49:48] Albert Taylor:  
 Yeah, it is. It's a guide. It's a guide to help you achieve exactly what you just asked me about. And I dedicated the entire the I dedicated Chapter 14 to techniques on how to do this. You can read the others, which kind of gives you a lot of familiar things that have happened to me and a lot of things that I've learned along the way. But the Chapter 14 pretty much has the techniques on how to do this, and I suggest that you read that, and in Chapter 14, the most valuable piece of information that I could possibly offer anybody is the interrupted sleep technique. And read it and perform it exactly as I said, without any reservations or ideas on how it should turn out, and just do it several times in a row. Just you know, and you'd be surprised that you probably will have some kind of result.
 
-[02:50:41] Caller 11 (Dan):  
+[02:50:41] Caller 13 (Dan):  
 Great, Art. Could you give that number again for the this book?
 
 [02:50:44] Art Bell:  
@@ -1819,43 +1946,43 @@ Plus a dollar.
 [02:51:29] Art Bell:  
 East of the Rockies, you're on the air. We don't have a lot of time with Albert Taylor. Hi.
 
-[02:51:33] Caller 12:  
+[02:51:33] Caller 14:  
 Hello, Art, and hello, Albert. Hello. I am calling from Akron, Ohio.
 
 [02:51:36] Art Bell:  
 Yes, sir.
 
-[02:51:37] Caller 12:  
+[02:51:37] Caller 14:  
 And I just was listening to your callers about the black figure.
 
 [02:51:40] Art Bell:  
 Yes.
 
-[02:51:41] Caller 12:  
+[02:51:41] Caller 14:  
 I'm also I'm a theology student and a biblical student studied the Bible. Those guys had a run-in with the Prince of Darkness.
 
 [02:51:49] Art Bell:  
 Yeah, you know.
 
-[02:51:49] Caller 12:  
+[02:51:49] Caller 14:  
 That's really scary stuff.
 
 [02:51:50] Art Bell:  
 I know. I was thinking the same thing, and I think we may have opened a whole new can of worms.
 
-[02:51:55] Caller 12:  
+[02:51:55] Caller 14:  
 Yes, absolutely.
 
 [02:51:56] Art Bell:  
 That we may explore next week.
 
-[02:51:59] Caller 12:  
+[02:51:59] Caller 14:  
 That would be a great idea because you know I want to tell all the callers out and all the listeners don't fool around with that stuff because it's really serious. Those could be fallen angels. The Bible specifically mentions fallen angels and evil entities. You know, this place sold. This place sold.
 
 [02:52:19] Art Bell:  
 I hear you. We.
 
-[02:52:20] Caller 12:  
+[02:52:20] Caller 14:  
 And that's what you want to fool around with.
 
 [02:52:22] Art Bell:  
