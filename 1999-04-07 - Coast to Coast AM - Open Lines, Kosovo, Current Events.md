@@ -126,6 +126,9 @@ Maybe if I get public awareness, I can get my own phone under my name instead of
 [00:15:33] Art Bell:  
 I see. Well, I'm sorry to hear about what you went through, Joe, but you screw with the Bell System, and they have a long, long memory. A very, very long memory. That's the Bell System. God, I love talk radio. All right. Well, anyway, I'm sorry that happened to Joe, but it's not the doing of it, Joe. It's the getting caught part. Anyway, we'll leave it there. I have no idea what otherwise to say to poor Joe, who's- That's like getting your license. That's like getting a bunch of speeding tickets and having them suspend your license, not for a month or a year, but for the rest of your natural life. You will never again ever drive a car, and if you're caught behind the wheel of one, you'll go to jail for the rest of your natural life. Imagine that. It's kind of like that with the telephone, I guess. Anyway, we'll break here. Come right back and go back to open lines once again. Anything you want to talk about on this program, as you know, is fair game. We don't screen calls. We don't know what's coming next, and actually, that's a lot of the fun. We'll be right back.
 
+Ross Mitchell:  
+This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
+
 [00:17:44] Art Bell:  
 Other weird time zones besides Nepal would include, for example, Newfoundland, Tehran, Bombay, Calcutta, New Delhi, Darwin, and Adelaide in Australia. Now they all are on the half hour. Did you know that you can win money at bars with information like that? That the guy they had on the World's- Anybody see the World's Funniest Videos the other day? They had this guy. If there's anybody else out there who can do it, I'd love to hear from you. But they demonstrated on video. This guy was able to stick out his tongue. Try it yourself. He was able to stick out his tongue and touch his eyebrow with it. Now, how about you? How can you do your best effort? I can't even get to the top of my mustache, much less my eyebrows. Can you imagine that? They showed it on video. Wouldn't have believed it unless I'd seen it with my own eyes. We're going to be talking to Nepal and Broughton Coburn at the top of the hour. Wrote a book called Everest: Mountain Without Mercy. Did a lot of writing for National Geographic. It's really a fascinating topic. In the meantime, open lines. All right, back to open lines, and who knows what. West of the Rockies, you're on the air. Top of the morning.
 
@@ -268,21 +271,33 @@ I was working one night, and I don't know what I saw in the sky, but something w
 Is this like a human waste treatment plant?
 
 [00:22:58] Caller 3 (Dave):  
-No, it's more of a- We take in different chemicals and break them down. It's-
+No, it's more of a- We take in different chemicals and break them down.
+
+[00:23:06] Art Bell:  
+Mm-hmm.
+
+[00:23:06] Caller 3 (Dave):  
+It's-
 
 [00:23:08] Art Bell:  
-Maybe you had a chemical they had a particular interest in.
+Maybe you had a chemical they
+
+[00:23:10] Caller 3 (Dave):  
+No.
+
+[00:23:10] Art Bell:  
+had a particular interest in.
 
 [00:23:12] Caller 3 (Dave):  
 No, it wasn't anything from that. I hadn't been anywhere near any of the chemicals that night.
 
-[00:23:14] Art Bell:  
+[00:23:16] Art Bell:  
 No, I didn't mean you personally.
 
-[00:23:15] Caller 3 (Dave):  
+[00:23:18] Caller 3 (Dave):  
 Oh.
 
-[00:23:16] Art Bell:  
+[00:23:18] Art Bell:  
 I meant the craft. In other words, at the treatment center there.
 
 [00:23:21] Caller 3 (Dave):  
