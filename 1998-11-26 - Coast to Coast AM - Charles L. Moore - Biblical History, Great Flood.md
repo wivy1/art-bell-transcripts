@@ -969,7 +969,7 @@ What my theological statement of that: the Noah flood was a bolide hit. The Eart
 [00:56:58] Art Bell:  
 Absolutely, Father. Hold on, we'll pick it up at that point when we come back. The great flood, a bolide. Well, if it was that, how did Noah have time to prepare the ark? Because the bolide would have been not quite immediate, but nearly immediately disaster.
 
-[00:57:44] Ross Mitchell:  
+[00:57:52] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:58:36] Art Bell:  
@@ -1251,8 +1251,8 @@ Yes, I do it on the radio on occasion. I used to do it on Seeing Beyond, as a st
 [01:17:50] Art Bell:  
 Okay, stay right where you are, Father. This should be absolutely, positively fascinating. My guest is a Catholic priest, and one who began as a very conservative Catholic priest, Father Charles L. Moore. And if you've heard the last hour and you don't have questions, I suggest you check your pulse. Holy smokes! He was recommended to me by Zecharia Sitchin, who was on earlier in the week. And after the news, we'll open the phone lines. Buckle in.
 
-[01:19:23] Ross Mitchell:  
-Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:19:22] Ross Mitchell:  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:01] Art Bell:  
 Once again, here I am. I am not easily blown away. I mean, I do a show that deals with the unusual, don't I? So I'm not easily affected heavily. This morning, I'm blown away. My guest is Father Charles L. Moore, and he is here at the recommendation of Zecharia Sitchin, who I interviewed earlier in the week. Zecharia might have warned me what I was in for; he didn't. And all I can say is wow. If you've heard the last hour, no doubt you have many, many questions. Father Moore comes from a very conservative Catholic background. He validates much of what Zecharia Sitchin says. Actually, almost all of it. Father Moore says the Third Secret of Fatima has been released. It is a bolide that is going to hit Earth June 30, 1999. The same date that Graham Hancock has predicted this event will occur. Bolides, floods, fire from the sky, mountains-that's biblical mountains-or lesser events. All right, let's make sure that I've got this right. Father Moore, welcome back.
@@ -1530,13 +1530,13 @@ No, I am not. As a matter of fact, but I believe that it wouldn't be too hard to
 [01:35:40] Art Bell:  
 Internet and all. All right, Father. Hold on. Father Charles L. Moore is my guest. June 30, 1999. The father says that is the third secret of Fatima, and then on that date a bolide is going to strike Earth, land or sea, and it's more or less a moot point which it is for us. This is Coast to Coast-
 
-[01:36:45] Ross Mitchell:  
-Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:36:44] Ross Mitchell:  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
-[01:37:28] Art Bell:  
+[01:37:29] Art Bell:  
 Boy, you know Zecharia Sitchin might have warned me what I was about to walk into with Father Moore. Holy mackerel!
 
-[01:37:36] Art Bell:  
+[01:38:01] Art Bell:  
 Indeed, at least up until June 30th, huh? Good morning, everybody. I'm Art Bell, and my guest is Father Charles L. Moore. We'll get back to him in a moment, and your questions. All right, back now to Father Moore, and Father Moore, I have a question for you. With what we've already had from the Vatican, would you expect that between now and that fateful date, June 30th of '99, that there would be official statements from the Vatican?
 
 [01:38:44] Charles L. Moore:  
@@ -1792,9 +1792,9 @@ Sure.
 All right. Good. Father Moore is my guest. Father Charles L. Moore. He says the Third Secret of Fatima has been released. He says the third secret is that this coming June 30th, as Graham Hancock, he says, also predicts, is going to be when a bolide hits Earth, water or land-it may be somewhat academic for all of us. It doesn't really matter. But that would be about it. And the trumpet sounded. Stay right where you are.
 
 [01:56:27] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
-[01:57:10] Art Bell:  
+[01:57:12] Art Bell:  
 It sure is. Father Moore is my guest, and he'll be right back. I'll tell you, this program is constantly a surprise to me, and tonight is certainly no exception. Father Charles L. Moore is a very traditional Catholic priest, or he was, or he still is. I'm not sure. We'll ask. Anyway, he says that very likely a bolide is headed our way, June 30, 1999, and he cites as evidence for this a release of the Third Secret of Fatima, as well as Graham Hancock's statement, same date. And so we're having a rather interesting program that ought to have you on the edge of your seat. Now will something intervene as it did once before? He maintains, when the Nephilim were destroyed by the great flood, extraterrestrial intervention. Perhaps so. Anyway, to be sure, a fascinating show, and Father Moore will be right back. All right, here we go again, Father Moore. This is very interesting, and I'm glad somebody faxed me and reminded me. The Vatican, not long ago, against all odds, against all environmental considerations that would have prevented anybody else or any organization or even university from going on top of Mount Graham in Arizona, muscled their way on top of Mount Graham and built an observatory to look at something or for something in space.
 
 [01:59:19] Charles L. Moore:  
@@ -2205,8 +2205,8 @@ Yes, I am aware of it. I have been down there to the mesas, and I spent time wit
 [02:16:06] Art Bell:  
 All right. Well, it'll have to hold for the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
-[02:16:56] Ross Mitchell:  
-Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[02:16:55] Ross Mitchell:  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:17:34] Art Bell:  
 Once again, here I am. Interestingly, I've got a fax here from Richard Hoagland, who is up in Seattle, and I can't read it all. Richard, you've got to work on your handwriting. But he says, Art, the object the Good Father is describing is in fact one of the, and I can't make it out, meteors, which we have discussed. The black ops people, then about are going to try to shift it out of the way if they choose to, as Tom Bearden and I have pointed out several weeks ago. That's from Richard Hoagland, still in Seattle. So I didn't quite get it all, but it's an obvious reference to what my guest, Father Charles Moore, has been saying tonight. Well, I'll tell you, when you sit in the seat I'm sitting in on any given night, you never ever know what you're going to walk into, and this is a perfect example. Well, all right. In a moment, it's back to Father Charles L. Moore.
@@ -2824,8 +2824,8 @@ July 6th is the date that Nostradamus gives for the bolide. June 30th is the one
 [02:57:34] Art Bell:  
 Indeed, Father, hold on. Let me get a couple of things on the air here at a break point. One is that I can well understand that many of you will want to have a copy of this program, and I'm already getting many questions about that. So, if you want a copy, this program or any other with a guest that I do on Coast or Dreamland is available by calling 1-800-917-4278. You can call that number 24 hours a day, including right now. In the case of this program, you would want to ask about the four-hour interview with Father Charles L. Moore, or whatever other guest I've had that you would like to get a copy of the show of. Once again, that number is 1-800-917-4278 1-800-917-4278. We will be right back.
 
-[02:59:15] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[02:59:24] Ross Mitchell:  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:00:09] Art Bell:  
 Well, good morning. Father Charles L. Moore is my guest, and he'll be back in a moment. You know, I was just on my own website. I do that every now and then, and there is an interview that I did with the New Times, and I'm sitting here reading the interview myself and going, "Wow, it's a pretty good interview." I had forgotten that I even gave the interview. I've given so many, and somehow Keith got hold of it, and the entire interview is up there, period. And it's actually a very good interview. It's kind of funny to sit here and read your own words coming back at you so much later, and thinking, "Yeah, you know, I said the right things. I said what I meant." It's a pretty long interview, so if you get an opportunity to go to my website, as a matter of fact, there are all kinds of things to see up there. That interview you can read. There is a 1978 UFO photograph, quite a good one, ostensibly taken in Pahrump. There is the Fatima website link now that Keith just got up there, and there is a brand new ghost photo. Don't forget, we're going to tell ghost stories tomorrow night. Boy, are we going to tell ghost stories! There is a ghost photograph from the year 1916 in Kansas that you really ought to take a look at. All of that is up on my website right now. Father Moore, we'll be right back. All right. With that, we go into the final segment with Father Moore. You've held up very well, Father. Indeed.
