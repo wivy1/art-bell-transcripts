@@ -58,8 +58,12 @@ It begin, and what can you tell us about it?
 [00:03:04] Preston Nichols:  
 Well, as far as we know, it traces back to about 1947, when they decided to restart the Philadelphia experiment to find out what actually went wrong and why the people on the boat were not able to take the field.
 
-As we've all heard before, the Philadelphia experiment is where they attempted to make a ship, a navy ship, radar invisible. They got total invisibility, and the thing disappeared. They got sucked into a hole in hyperspace between 1943 and 1983. Excuse me.
+As we've all heard before, the Philadelphia experiment is where they attempted to make a ship, a navy ship, radar invisible. They got total invisibility, and the thing disappeared. They got sucked into a hole in hyperspace between 1943 and 1983. Excuse me. I have a little bit of an allergy problem right now.
 
+Art Bell:  
+Yeah, it's bad all over the United States. Allergies are high everywhere.
+
+Preston Nichols:  
 So what actually happened is they did a lot of R and D work. The project split into two. The engineering went to Los Alamos, we believe, and that's where they developed the stealth technology that's on the third level of the stealth aircraft these days.
 
 The other part of the project, which was the human factors project, went to Brookhaven National Laboratories, which was the largest human factors research in the United States. This is now about 1950, we believe. It joined what was known as the Phoenix Project, which was a very large, all-encompassing research project involving research into the human mind, the mind of man, starting back in World War One and World War Two with propaganda, PA systems, leaflets, dropping this sort of thing, has evolved up through chemical research, drug research.
@@ -301,6 +305,18 @@ God, that's incredible.
 [00:18:20] Preston Nichols:  
 You know, wanted to program somebody to be an assassin.
 
+Art Bell:  
+Yeah, I was just about to say, the latest incident occurred yesterday, and I'm not saying that the two are tied together. I'm not going to say that, but there was an incident in Florida, just like so many that we've had, a long chain of them, Preston, in which individuals, for almost unknowable reasons, get a gun and start shooting people.
+
+Preston Nichols:  
+Yeah, I know. We've been seeing this quite often. I've wondered myself if this is some sort of programming that's being activated. I'm not going to say it is. I really don't know.
+
+Art Bell:  
+Well, it's a possibility. It's something to wonder about.
+
+Preston Nichols:  
+Yes, that I would agree with.
+
 [00:18:22] Art Bell:  
 Preston, is time travel possible?
 
@@ -335,7 +351,43 @@ All right, Preston Nichols is my guest. He was involved in the Montauk Project, 
 [00:22:35] Art Bell:  
 Preston Nichols is my guest. He's a man who was involved in the Montauk Project, and we're finding out what the Montauk Project is all about. And it's more than just-it's apparently involved in related weapons systems development that was going on with the Philadelphia experiment, but mind control, apparently, and more.
 
-This is a fax that came. Actually, it's not. It came to me on America Online, on a computer service, Internet, and it was Greg in San Diego. Your guest tonight has remarked that a particular technology had to be reduced to accommodate humans. Could he elaborate on that statement without violating the secrecy agreement with the government? In other words, is there anything at all that you can tell us about the adaptation of the technology to be biologically friendly?
+Preston, are you there?
+
+Preston Nichols:  
+Yes, I am.
+
+Art Bell:  
+All right, this is a fax that came. Actually, it's not. It came to me on America Online, on a computer service, Internet, and it was Greg in San Diego. Been listening for a couple of years, loves the show. Tonight's show, if I can't get in, ask your guest about the creature. I say again, the creature that was brought forward in time to the present. Actually, 1983, I think it was. It was some sort of, he said it was some sort of Bigfoot creature. It did a lot of damage at the project, maybe killed some people. I've heard that it might have been 10 to 20 feet high. Please ask him to talk about this. Do you know anything about it?
+
+Preston Nichols:  
+Yes, I was there when the thing was generated. I didn't see it personally. I heard about it. And we believe it was precipitated out of the subconscious of the person sitting at the input of the transmitter named Duncan Cameron, who surfaced a monster out of the subconscious, just like the plot of Forbidden Planet.
+
+Art Bell:  
+Yeah, the-
+
+Preston Nichols:  
+It can be done, people.
+
+Art Bell:  
+The monster from the id.
+
+Preston Nichols:  
+Yes, it can be done. And this thing was precipitated. It was big, hairy, hungry, nasty, mean. We have photographs of it. If you go even to the present day, stand on the roof of the radar tower at Montauk and shoot towards a bunker, which is southwest of the radar tower, you'll see a form, a humanoid form, on the bunker.
+
+Art Bell:  
+Oh?
+
+Preston Nichols:  
+Although it's not there physically, there's enough of a pattern there that photographic equipment picks it up. I saw a tape called the Montauk Tour, where we have shots from the roof, and you can see the monster in motion, moving very fast. He turns around and walks within a frame of a TV picture.
+
+Art Bell:  
+Is it what others have called Bigfoot?
+
+Preston Nichols:  
+It sure looks like Bigfoot. I really don't know. I did not hear that it killed anybody. I heard it just scared the people.
+
+Art Bell:  
+Well, it would scare you, all right. Oh, yes. Your guest tonight has remarked that a particular technology had to be reduced to accommodate humans. Could he elaborate on that statement without violating the secrecy agreement with the government? In other words, is there anything at all that you can tell us about the adaptation of the technology to be biologically friendly?
 
 [00:23:34] Preston Nichols:  
 Well, let's say first that there are three levels of stealth. The first two we hear about quite often, which is the radar cross section, which is how much radar signal does the thing reflect. The second level is absorbing the radar signal. Now, if you've seen a picture or seen a stealth bomber or stealth fighter, you'll know darn well it's a huge pancake and it's got gives a lot of radar cross section.
@@ -386,6 +438,24 @@ Huh?
 
 [00:26:18] Preston Nichols:  
 They go from either zero being in our reality or ninety degrees out being in the imaginary reality. That point, the object is gone.
+
+Art Bell:  
+Where is the object?
+
+Preston Nichols:  
+It exists, we believe, in another reality which parallels ours, which is an orthogonal rotation of 90 degrees, where there's length and width but no height. Now, if you go 180 away, you're in an antimatter reality that parallels us.
+
+Art Bell:  
+And what is that?
+
+Preston Nichols:  
+We really don't know. I don't know what anyone's doing there.
+
+Art Bell:  
+And come back, anyway.
+
+Preston Nichols:  
+Yeah.
 
 [00:26:28] Art Bell:  
 What are they doing at Montauk now?
@@ -877,8 +947,32 @@ All right, let us go to the telephones and see what's out there. For Preston Nic
 [00:50:56] Caller 1:  
 I'm calling from Bourbon, Missouri.
 
+Art Bell:  
+Bourbon, Missouri. Turn your radio off, sir. You have it? Okay, you got it?
+
+Caller 1:  
+Yeah.
+
 [00:50:58] Art Bell:  
 All right, you're on the air with Preston Nichols. Go ahead.
+
+Caller 1:  
+Okay, sure. Hello, Preston?
+
+Preston Nichols:  
+Yes. Excuse me.
+
+Caller 1:  
+You got the same cold problem I got.
+
+Preston Nichols:  
+Yeah, I know. It's just the late nighttime and the early spring atmosphere.
+
+Caller 1:  
+Okay. Terrible, isn't it?
+
+Preston Nichols:  
+Yes, it is. Pollen is terrible.
 
 [00:51:01] Caller 1:  
 Anyway, I wonder if you ever heard of a guy named Edward Teller.
@@ -993,13 +1087,31 @@ We all had itchy sores and sickness and felt disoriented for a couple of days af
 [00:54:18] Art Bell:  
 All right, on the wild card line, you're on the air with Preston Nichols. Good evening.
 
-[00:54:22] Caller 2:  
+Caller 2:  
+Good evening, sir. I hope you'll bear with me and give me as much time as you did your last caller.
+
+Art Bell:  
+Well, I don't know. It depends on what you've got to say.
+
+Caller 2:  
+A couple of questions there. Hey, Preston?
+
+Preston Nichols:  
+Mm-hmm.
+
+Caller 2:  
+Okay, these things you've been talking about now, okay, it kind of relates back to where the Jews-
+
+Art Bell:  
+All right, that's it. On the wild card line, you're on the air. Hello. Would have been on the air. Let me see. Let's go to the toll free line. You're on the air. Good morning.
+
+[00:54:22] Caller 3:  
 Oh, good evening, Art. Yes, sir. I had a question for your guest before the last commercial break. He spoke briefly about him and his some of his colleagues turning against this project because things were getting, he said, evil. If you could have him expand on that and tell us a little bit more about exactly what he meant by the evil nature the project was taking.
 
 [00:54:43] Art Bell:  
 All right. Where are you, please? All right, where are you?
 
-[00:54:46] Caller 2:  
+[00:54:46] Caller 3:  
 I'm in St. Louis, Missouri.
 
 [00:54:47] Art Bell:  
@@ -1034,13 +1146,13 @@ I can tune in and listen and hear the stuff.
 [00:56:12] Art Bell:  
 All right, back to the telephone lines, and let's see what questions everybody has on the toll-free line. You're on the air with Preston Nichols. Hello.
 
-[00:56:21] Caller 3 (Leonard):  
+[00:56:21] Caller 4 (Leonard):  
 Hello, Leonard. This is Leonard from Albany, Oregon, and I've been listening to you and your guest. And the one thing you said just before the news, we're talking about all the bad things going on around the country. You know the shootings and the mindless crimes and that kind of thing. But what I'm wondered about is actually changing the mind of people so that they might vote in a in a
 
 [00:56:50] Art Bell:  
 Certain way
 
-[00:56:51] Caller 3 (Leonard):  
+[00:56:51] Caller 4 (Leonard):  
 In a certain way. You know, like and I've wondered about that sometimes when the polls, you know, say so-and-so is way ahead, and here comes a competitor charging out of the woodwork. You know, with no apparent change in his campaign tactics, and all of a sudden, and I know there's, you know, the science, the surveys, even the most scientific ones, have a margin of error. But sometimes it just almost looks like unexplainable, and I'm wondering if they're already doing something like that.
 
 If that might be an explanation for
@@ -1054,7 +1166,7 @@ It's possible, and what he's saying might be correct. I really don't know. I don
 [00:57:49] Art Bell:  
 Wildcard line, you're on the air with Preston Nichols. Hello.
 
-[00:57:52] Caller 4 (Charlie):  
+[00:57:52] Caller 5 (Charlie):  
 Yes, my name is Charlie. I've had two quick questions for you, sir. The first thing is on time travel. Einstein was asked the question on time travel once, and he brought up a very interesting situation, saying that if you were to travel back in time and prevent yourself from being born, you would create an absurdity because you already exist. And since absurdities don't exist in science, doesn't that mean that time travel, as far as going backwards, is impossible?
 
 [00:58:27] Preston Nichols:  
@@ -1062,13 +1174,13 @@ Not impossible. It's just you become part of history.
 
 And you really can't affect history because you become part of it.
 
-[00:58:36] Caller 4 (Charlie):  
+[00:58:36] Caller 5 (Charlie):  
 Wouldn't you have to? Wouldn't it mean that there would have to be almost two different? Is it possible that there might be two realities, parallel realities?
 
 [00:58:45] Preston Nichols:  
 This is what's being suggested by quantum physicists tonight, and a lot of other people. Parallel realities is what comes out of the whole metaphysical thing as well.
 
-[00:58:56] Caller 4 (Charlie):  
+[00:58:56] Caller 5 (Charlie):  
 So let me understand this. There could be a reality which is just as valid, which is just as valid, that I, Charlie, am actually say a host of a radio show, and say Art Bell is actually a liberal calling in.
 
 That could actually be reality in another parallel existence.
@@ -1076,16 +1188,16 @@ That could actually be reality in another parallel existence.
 [00:59:20] Preston Nichols:  
 There are some people that say what you think up in your mind is a parallel reality.
 
-[00:59:25] Caller 4 (Charlie):  
+[00:59:25] Caller 5 (Charlie):  
 Ah, that's very that's very interesting. One last point. Now, I had been in a debate with a fellow. I think it was a Christian or something. Anyway, he was under the impression that the Earth was very young, about six thousand years old.
 
-[00:59:42] Caller 4 (Charlie):  
+[00:59:42] Caller 5 (Charlie):  
 Clarify this up. You're a scientist.
 
 [00:59:45] Preston Nichols:  
 I don't know where he got that from.
 
-[00:59:47] Caller 4 (Charlie):  
+[00:59:47] Caller 5 (Charlie):  
 Clarify this up. Explain to the audience because there's a lot of people out there who don't have any scientific knowledge. Could you quickly? I know this is a little bit off the subject, but could you quickly explain to people out in the audience who are listening, why it's unlikely that the Earth is that young?
 
 [01:00:04] Art Bell:  
@@ -1103,31 +1215,31 @@ That's what I would say because you know the whole dating system and the sedimen
 [01:00:31] Art Bell:  
 All right, on the first time caller line, you're on the air with Preston Nichols. Hello.
 
-[01:00:35] Caller 5:  
+[01:00:35] Caller 6:  
 Yes, I have two questions. One of them, I was interested in Al Bielek. He talked about an age regression, and I was interested if Preston Nichols knew exactly how to pull this off.
 
 [01:00:46] Art Bell:  
 All right, where are you, sir?
 
-[01:00:48] Caller 5:  
+[01:00:48] Caller 6:  
 St. Louis, Missouri. I have one more question.
 
 [01:00:50] Art Bell:  
 All right.
 
-[01:00:50] Caller 5:  
+[01:00:50] Caller 6:  
 Quick question. I have a book called " Mind Machines You Can Build" by G. Harry Stine, and in the book, it's a little diagram on an instrument he called a wishing machine.
 
 [01:01:01] Preston Nichols:  
 A what machine?
 
-[01:01:02] Caller 5:  
+[01:01:02] Caller 6:  
 A wishing machine.
 
 [01:01:03] Preston Nichols:  
 Wishing?
 
-[01:01:04] Caller 5:  
+[01:01:04] Caller 6:  
 Yes. It uses the device. He says that it was, I guess, originally built back in the '40s, and he said it uses a audio amplifier, a couple of copper plates, an antenna, a six volt battery, and you know a couple other little simple things like that.
 
 And he said that you would use a picture, and you would put it in between the two copper plates.
@@ -1135,7 +1247,7 @@ And he said that you would use a picture, and you would put it in between the tw
 [01:01:25] Preston Nichols:  
 This sounds like a radionics device.
 
-[01:01:28] Caller 5:  
+[01:01:28] Caller 6:  
 Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a ninety percent kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
@@ -1223,39 +1335,63 @@ You haven't heard of the nine rulers of the White Lodge?
 No, that's a new one on me. I've heard of the Order of Twelve and that sort of thing.
 
 [01:07:20] Art Bell:  
-But not the nine. All right. Well, that disposes of that quickly. On the toll-free line, you're on the air with Preston Nichols. Hello.
+But not the nine. All right. Well, that disposes of that quickly. On the wild card line, you're on the air with Preston Nichols. Hello.
 
-[01:07:28] Caller 6:  
+Caller 7:  
+Hello, how's it going tonight?
+
+Art Bell:  
+Okay, sir. Where are you?
+
+Caller 7:  
+I am in Kansas City, Missouri, Art.
+
+Art Bell:  
+Okay.
+
+Caller 7:  
+Love your show.
+
+Art Bell:  
+Thank you.
+
+Caller 7:  
+Just listening, and really don't have too much to say other than enjoying the show. Keep up what you're doing.
+
+Art Bell:  
+Sir, thank you very much for the call. On the toll-free line, you're on the air with Preston Nichols. Hello.
+
+[01:07:28] Caller 8:  
 Yes, hi, Art.
 
 [01:07:29] Art Bell:  
 Hello, sir.
 
-[01:07:30] Caller 6:  
+[01:07:30] Caller 8:  
 Yes, I'm from Long Island originally, and I just recently moved about a year and a half ago.
 
 [01:07:37] Art Bell:  
 Where are you now?
 
-[01:07:38] Caller 6:  
+[01:07:38] Caller 8:  
 I'm in Youngstown, Ohio.
 
 [01:07:40] Art Bell:  
 Okay.
 
-[01:07:41] Caller 6:  
+[01:07:41] Caller 8:  
 And now I'm 28 years old, and I'm intelligent. I know for a fact that I've got a 138 IQ, borderline genius. Yet at the same time, I've always wondered why I was never in tune with what was going on politically. I never could quite understand the political process.
 
 [01:08:05] Unknown Speaker 1:  
 You're not the only one.
 
-[01:08:08] Caller 6:  
+[01:08:08] Caller 8:  
 Yeah. No, I'm from Suffolk County. I'm from Huntington, and I moved in. It was July of eighty one, of ninety one rather. July of ninety one, I moved from Suffolk County. I moved into Elmont in Nassau. That was where I had.
 
 [01:08:24] Preston Nichols:  
 We call Suffolk County and Nassau County.
 
-[01:08:27] Caller 6:  
+[01:08:27] Caller 8:  
 Yeah, that was where I first started listening to political commentary on talk radio. After that, I moved to New Orleans, and I really started to get involved. I started to know what was going on.
 
 [01:08:42] Unknown Speaker 2:  
@@ -1264,13 +1400,13 @@ Well, what's the question?
 [01:08:43] Art Bell:  
 Yeah, what is the question. How does this relate to my guest, sir?
 
-[01:08:46] Caller 6:  
+[01:08:46] Caller 8:  
 Well, what I'm saying is, well, you, you, you, you're talking about mind control. As as fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
 
 [01:09:00] Preston Nichols:  
 This is what a lot of people say because they're completely blind. Completely blind. What's happening? There's a lot going on. Uh huh. In fact,
 
-[01:09:09] Caller 6:  
+[01:09:09] Caller 8:  
 We'll fix this. Art was talking about the people just all of a sudden shooting.
 
 It confounds me how how I was so blind until I moved out of Suffolk County until I moved off of Long Island really. Now I'm just here.
@@ -1278,7 +1414,7 @@ It confounds me how how I was so blind until I moved out of Suffolk County until
 [01:09:24] Preston Nichols:  
 You're sitting right in the midst of this emanation.
 
-[01:09:27] Caller 6:  
+[01:09:27] Caller 8:  
 Exactly. It just sounds so fantastic, and Art, I can tell by by your voice, by you know the entire conversation you've been having. It just sounds so fantastic. But it makes sense. I don't know.
 
 [01:09:40] Art Bell:  
@@ -1342,37 +1478,91 @@ If you can create interference from one particle to another particle,
 [01:11:49] Art Bell:  
 I've got you. All right, I've got a caller on the wild card line. You're on the air with Preston Nichols. Hello.
 
-[01:11:54] Caller 7 (Lance):  
+Caller 9 (Bob):  
+I'm calling for Art Bell.
+
+Art Bell:  
+Yes, that's me.
+
+Caller 9 (Bob):  
+Art?
+
+Art Bell:  
+Yes.
+
+Caller 9 (Bob):  
+This is Bob, down here in Santa Maria, California, KSMA, 1240?
+
+Art Bell:  
+Yes, sir.
+
+Caller 9 (Bob):  
+Good morning, sir. I've been trying to call you. I'm a long-time listener, first-time caller.
+
+Art Bell:  
+Okay.
+
+Caller 9 (Bob):  
+You got a copy on me, sir?
+
+Art Bell:  
+I hear you fine.
+
+Caller 9 (Bob):  
+Okay, okay. I had a complaint, but now I don't think I want to complain. I'd just like to talk to you and share a little of my situation with you, if I might.
+
+Art Bell:  
+Well, I have a guest, sir. Are you calling for my guest?
+
+Caller 9 (Bob):  
+No, I was just calling.
+
+Art Bell:  
+All right. Well, thank you very much, but please call back at another time. And on the toll free line, you're on the air with Preston Nichols. Good evening.
+
+Caller 10:  
+Yes. Hello?
+
+Art Bell:  
+Hello.
+
+Caller 10:  
+Yeah, I just wondered if you can tell me, he advertised the shortwave radio the other night, and I didn't get the telephone number.
+
+Art Bell:  
+All right, I'll give it to you. 1-800-522-8863. 1-800-522-8863. On the wild card line, you're on the air with Preston Nichols. Hello.
+
+[01:11:54] Caller 11 (Lance):  
 Oh, hello, Art.
 
 [01:11:55] Art Bell:  
 Hi,
 
-[01:11:55] Caller 7 (Lance):  
+[01:11:55] Caller 11 (Lance):  
 Lance in Seattle, KVI.
 
 [01:11:57] Art Bell:  
 Okay.
 
-[01:11:58] Caller 7 (Lance):  
+[01:11:58] Caller 11 (Lance):  
 That mind control device that he's talking about is manufactured here. It's in a suitcase. It's like a small suitcase, and it says on the side of it, " For animal control use only." And when it's used for people control, you can call the FCC and file a complaint, and they know all about it. It's nothing new.
 
 [01:12:19] Art Bell:  
 Well, it sure is new to me. What is it?
 
-[01:12:21] Caller 7 (Lance):  
+[01:12:21] Caller 11 (Lance):  
 Been around since about eighty.
 
 [01:12:22] Art Bell:  
 What is it? What is it, sir?
 
-[01:12:24] Caller 7 (Lance):  
+[01:12:24] Caller 11 (Lance):  
 Well, it just focuses on a specific part of the brain, and then your mind starts looking that area, and you can see things in your own mind and hear things. It sounds like you're in a room full of people, and there's nobody around, or you can see eyes blinking in front of you and all kind of things. It's all in your own mind. It's not outside your mind like a hologram, but it does exist, and it doesn't take anything except call the FCC to find out.
 
 [01:12:50] Art Bell:  
 Well, I've never seen one. I've never heard of one.
 
-[01:12:53] Caller 7 (Lance):  
+[01:12:53] Caller 11 (Lance):  
 Well, just thought I'd add it to your program.
 
 [01:12:54] Art Bell:  
@@ -1428,19 +1618,19 @@ Remember, the mind itself, the brain, will automatically even out a change in le
 [01:14:34] Art Bell:  
 Can't deal with it. All right. On the wild card line, you're on the air with Preston Nichols. Good morning.
 
-[01:14:38] Caller 8:  
+[01:14:38] Caller 12:  
 Okay. Talk about time travel, right?
 
 [01:14:41] Preston Nichols:  
 Yep.
 
-[01:14:41] Caller 8:  
+[01:14:41] Caller 12:  
 Do you think time travel like happens in your psychic ability, your dreams?
 
 [01:14:48] Preston Nichols:  
 Yeah, some people believe that.
 
-[01:14:50] Caller 8:  
+[01:14:50] Caller 12:  
 Okay. Now, how can they apply this to technology and science and stuff?
 
 [01:14:55] Preston Nichols:  
@@ -1453,7 +1643,13 @@ All right, sir. Thank you. That's exactly how it was done. In other words, the h
 It's actually a virtual state signal.
 
 [01:15:20] Art Bell:  
-It's what? I don't reduce that so I can understand it.
+It's what?
+
+Preston Nichols:  
+It's what we call a quantum wave. It does not fully exist in our reality. It exists in the reality that the imaginary solutions in our mathematics, you know, the sine functions, represent.
+
+Art Bell:  
+You're starting to lose me, Preston. I don't reduce that so I can understand it.
 
 [01:15:24] Preston Nichols:  
 Well, you know, when you do a complex calculation, the figure phase angle, you get sine, cosine function, real world, imaginary function.
@@ -1462,24 +1658,36 @@ Well, you know, when you do a complex calculation, the figure phase angle, you g
 Yes.
 
 [01:15:33] Preston Nichols:  
-Yes. The human emanations are based upon the imaginary functions, not the real. But you're 100% right. The real world emanations from a human being are very weak, but the imaginary world emanations are very strong. This is why you need typically vacuum potentials to detect this stuff.
+Yes. The human emanations are based upon the imaginary functions, not the real. But you're 100% right. The real world emanations from a human being are very weak, but the imaginary world emanations are very strong. This is why you need typically vacuum potentials to detect this stuff. This is why you're better off with an older vacuum tube receiver. And of course, I think you're well aware of the debate over which works better.
 
 [01:15:51] Art Bell:  
-On the wild card line, you're on the air with Preston Nichols. Hello.
+I certainly am, yes. On the wild card line, you're on the air with Preston Nichols. Hello.
 
-[01:15:55] Caller 9:  
+Caller 13:  
+Marty, what about the nuclear waste? What about the nuclear waste?
+
+Art Bell:  
+Well, I don't think we're going to deal with that one. On the wild card line, you're on the air with Preston Nichols. Hello.
+
+Caller 14:  
+Radio Free America.
+
+Art Bell:  
+Hello.
+
+[01:15:55] Caller 14:  
 Hello, Mr. Nichols. How are you doing?
 
 [01:15:58] Preston Nichols:  
 Okay.
 
-[01:15:58] Caller 9:  
+[01:15:58] Caller 14:  
 Art, I tell you what. You know, I wouldn't have bought this for a second if if there wasn't something really weird going on in the world today. But my question is, and Linda Thompson talked about the holograph, but and you're talking about cracking into the underworld. Could this could could this be described as hell?
 
 [01:16:19] Preston Nichols:  
 Hell is whatever you make it.
 
-[01:16:22] Caller 9:  
+[01:16:22] Caller 14:  
 Well, I'm talking about you know the biblical aspects of what you're describing in an underworld. And have you ever seen any alien beings?
 
 [01:16:33] Art Bell:  
@@ -1550,19 +1758,49 @@ Oh, about thirty odd people.
 [01:18:11] Art Bell:  
 Thirty odd people. All right. On the toll free line, you're on the air with Preston Nichols. Hello.
 
-[01:18:16] Caller 10 (Sean):  
+Caller 15:  
+Hi. Mr. Bell?
+
+Art Bell:  
+Hi. Where are you, please?
+
+Caller 15:  
+I'm calling from New Orleans.
+
+Art Bell:  
+New Orleans, Louisiana. Okay.
+
+Caller 15:  
+I wanted to talk a little bit about the gun issue. Is that okay?
+
+Art Bell:  
+Well, that's not what we're talking about right now, sir. I've got a guest.
+
+Caller 15:  
+Oh, I didn't know, because your show is not on yet.
+
+Art Bell:  
+I see.
+
+Caller 15:  
+I'm on our radio. All right, I'll check back another time.
+
+Art Bell:  
+All right, I appreciate it. Thank you. That's New Orleans, Louisiana, about to come on.
+
+[01:18:16] Caller 16 (Sean):  
 Yeah. Hi, Art. This is Sean calling from Las Vegas.
 
 [01:18:19] Art Bell:  
 Hi, Sean.
 
-[01:18:20] Caller 10 (Sean):  
+[01:18:20] Caller 16 (Sean):  
 Hi, Mr. Nichols. With the very low frequency, could we manipulate the weather to use the weather as a pattern for weapons against other countries, such as lightning?
 
 [01:18:33] Preston Nichols:  
 This is called weather war.
 
-[01:18:35] Caller 10 (Sean):  
+[01:18:35] Caller 16 (Sean):  
 Weather war. Yeah, I've read about it in the book called The Third Millennium.
 
 Are you familiar with that book?
@@ -1623,7 +1861,7 @@ That's not normal for a hurricane. A hurricane is a centrifugal thing, and as th
 [01:20:22] Art Bell:  
 Wildcard line, you're on the air with Preston Nichols. Hello.
 
-[01:20:26] Caller 11:  
+[01:20:26] Caller 17:  
 Yeah, Art. I'm curious. These kind of projects have to involve great deals of money.
 
 [01:20:34] Art Bell:  
@@ -1632,19 +1870,19 @@ No doubt about it.
 [01:20:35] Preston Nichols:  
 No doubt. Yes.
 
-[01:20:36] Caller 11:  
+[01:20:36] Caller 17:  
 And and and they say to solve all mysteries, you follow the money trail.
 
 [01:20:41] Preston Nichols:  
 True.
 
-[01:20:41] Caller 11:  
+[01:20:41] Caller 17:  
 Isn't anybody checking what's going on? I mean, if Area 51 exists, there's got to be billions going into that. And if he's talking, there's got to be billions going into this. Is anybody keeping track of the money?
 
 [01:20:52] Art Bell:  
 Well,
 
-[01:20:53] Caller 11:  
+[01:20:53] Caller 17:  
 You know, that's that's are the senators aware of this?
 
 [01:20:57] Art Bell:  
@@ -1804,91 +2042,91 @@ A record 27.9 million Americans receiving food stamps, at latest count, the Food
 
 All right. Well, that's it. I'll get the phone lines open now. I I'm just well. We're in just a moment. I will. I can't tell you how upset I am about this latest gun ban. Again, it's not quite across the line because it's not yet taking anybody taking any guns away from anybody. It simply is preventing future acquisition. But man, it's getting close. Wildcard line, you're on the air.
 
-[01:42:23] Caller 12:  
+[01:42:23] Caller 18:  
 Radio Free America.
 
 [01:42:24] Art Bell:  
 Hello.
 
-[01:42:24] Caller 12:  
+[01:42:24] Caller 18:  
 That story about Kelly and change?
 
 [01:42:27] Art Bell:  
 Yeah.
 
-[01:42:27] Caller 12:  
+[01:42:27] Caller 18:  
 Gotta be kidding me.
 
 [01:42:28] Art Bell:  
 Well, that's what I thought when I read it too.
 
-[01:42:31] Caller 12:  
+[01:42:31] Caller 18:  
 That should be front page. Unbelievable.
 
 [01:42:33] Art Bell:  
 Yeah, if it's true. Now, I don't know what the McAlvany intelligence advisor is, but you know, we need to follow up on this. I just I felt all of you needed to hear it, anyway.
 
-[01:42:46] Caller 12:  
+[01:42:46] Caller 18:  
 And the gun confiscation, Art. I mean, this guy's like right out of Orwell, really.
 
 [01:42:53] Art Bell:  
 Well, I'm not sure that's going to happen either. I would tend toward doubting it, and I reported it as rumor, but it's a strong one right now.
 
-[01:43:02] Caller 12:  
+[01:43:02] Caller 18:  
 Yeah, you know, this guy's going to get us in a war in Korea, Art.
 
 [01:43:06] Art Bell:  
 I know.
 
-[01:43:06] Caller 12:  
+[01:43:06] Caller 18:  
 And the Operation Slice, the helicopter photo. The guy should get a Pulitzer for that photograph. The Marine sitting there.
 
 [01:43:15] Art Bell:  
 Oh, the Marine saluting.
 
-[01:43:16] Caller 12:  
+[01:43:16] Caller 18:  
 Yeah, in the guy with you know tying his golf shoes.
 
 [01:43:19] Art Bell:  
 I know. You know, and it has to be one of the largest gaffes any administration's made in a long time, and it is a big deal. And all I can say is I don't know how they can keep a straight face in the White House.
 
-[01:43:30] Caller 12:  
+[01:43:30] Caller 18:  
 Well, I'm going to let you fill in the last word of this, but this guy crawled out from Little Rock, and now all of us in America are in big.
 
 [01:43:39] Art Bell:  
 Yeah. All right. Thank you. Have a good morning, and we'll all apply our imaginations to that. On the wild card line, you're on the air. Hello.
 
-[01:43:47] Caller 13 (Bob):  
+[01:43:47] Caller 19 (Bob):  
 Hi, Art. Bob from Phoenix.
 
 [01:43:49] Art Bell:  
 Hi, Bob.
 
-[01:43:49] Caller 13 (Bob):  
+[01:43:49] Caller 19 (Bob):  
 You know, I think I'd kind of like to have somebody. If Hillary's going to run for president in the year 2000, yes, I'd like to see somebody like Linda Thompson run against her.
 
 [01:44:00] Art Bell:  
 Would you now?
 
-[01:44:00] Caller 13 (Bob):  
+[01:44:00] Caller 19 (Bob):  
 Oh yeah.
 
 [01:44:01] Art Bell:  
 Well, I think that if Linda Thompson makes her move with guns in Washington, there will never be such an opportunity.
 
-[01:44:08] Caller 13 (Bob):  
+[01:44:08] Caller 19 (Bob):  
 Yeah, Art. I think she's going to size that down to an unarmed march. I really do. I think we need something like that. We really need an unarmed march. I think the states have about had it with the feds.
 
 [01:44:19] Art Bell:  
 Well, I'll tell you, that'd be a whole different story. But I've seen no sign yet that she's changing or modifying what she's saying. Have you?
 
-[01:44:26] Caller 13 (Bob):  
+[01:44:26] Caller 19 (Bob):  
 No, the lady's got a lot of guts, and she's serious. You know how Russia more or less broke up.
 
 [01:44:34] Art Bell:  
 Yes.
 
-[01:44:34] Caller 13 (Bob):  
+[01:44:34] Caller 19 (Bob):  
 Because of the, you know, the socialism, the communism. And you hear, I don't know about yourself, but I listen to a lot of talk radio shows, and I hear a lot of the Western states are talking about possible, possibly, maybe if it continues to go in the route that it's going, as far as the federal government getting more and more power over the states, talking about seceding from the union. Yeah. Do you think it's ever going to get to that where we seriously?
 
 [01:45:02] Art Bell:  
@@ -1896,49 +2134,49 @@ Yes, I do. Yes, I do. I think that the sovereignty movements, these Tenth Amendm
 
 When that will come and what issue it will be over, I cannot tell you, but I tell you it's coming.
 
-[01:45:22] Caller 13 (Bob):  
+[01:45:22] Caller 19 (Bob):  
 Well, you know, what is it, Sarah Brady? The was it gun control incorporator? They call themselves.
 
 [01:45:28] Art Bell:  
 Yeah, that issue might do it.
 
-[01:45:30] Caller 13 (Bob):  
+[01:45:30] Caller 19 (Bob):  
 From what I understand, that the first step was a Brady bill. The second is the banning of certain rifles, which was is already history. The next two steps are registrations and licensing, and after that, it's confiscation.
 
 [01:45:44] Art Bell:  
 Yep.
 
-[01:45:44] Caller 13 (Bob):  
+[01:45:44] Caller 19 (Bob):  
 If it comes to confiscation, do you think that could actually trigger an insurrection?
 
 [01:45:48] Art Bell:  
 Yes. You asked my opinion. I'm giving it to you honestly.
 
-[01:45:52] Caller 13 (Bob):  
+[01:45:52] Caller 19 (Bob):  
 Yeah, I've thought about that.
 
 [01:45:53] Art Bell:  
 Yeah, if they're going to start to try to actually take guns away from people, then it's a whole new ball game, and I think that could begin an insurrection because there would be incidents, there would be shooting, there would be killing, and there would be martyrdom, and those are the ingredients from which comes a real civil war.
 
-[01:46:11] Caller 13 (Bob):  
+[01:46:11] Caller 19 (Bob):  
 Okay, Art.
 
 [01:46:12] Art Bell:  
 All right.
 
-[01:46:12] Caller 13 (Bob):  
+[01:46:12] Caller 19 (Bob):  
 I'll talk to you later.
 
 [01:46:13] Art Bell:  
 Thank you. On the toll-free line, you're on the air. Hello.
 
-[01:46:17] Caller 14 (Phil):  
+[01:46:17] Caller 20 (Phil):  
 Okay, this is Phil from KEX Country.
 
 [01:46:19] Art Bell:  
 Yes.
 
-[01:46:20] Caller 14 (Phil):  
+[01:46:20] Caller 20 (Phil):  
 What would be wrong with or how would that work to just warn the people over there around that plant in Korea and tell them you got 20 The bomb is on its way. We're going to erase it.
 
 [01:46:33] Art Bell:  
@@ -1946,13 +2184,13 @@ Y'all, I'll tell you something. That you might take out the nuclear plant, you'd
 
 Number two, the areas where they're developing these nuclear weapons are widely thought to be underground, and inaccessible by air power.
 
-[01:46:55] Caller 14 (Phil):  
+[01:46:55] Caller 20 (Phil):  
 Oh.
 
 [01:46:56] Art Bell:  
 So we got real trouble on this Korean business.
 
-[01:46:59] Caller 14 (Phil):  
+[01:46:59] Caller 20 (Phil):  
 We just have to sit on the edge of our chair and just wait till they lob one a five or ten up at us.
 
 [01:47:06] Art Bell:  
@@ -1969,97 +2207,97 @@ So there it is. It's full tonight. It's particularly beautiful in the desert. We
 
 You're not tied to any of the topics that I've laid out for you. Just a few things to think about. Wildcard line, you're on the air though. Hello,
 
-[01:50:32] Caller 15:  
+[01:50:32] Caller 21:  
 Radio Free America.
 
 [01:50:33] Art Bell:  
 Hello there,
 
-[01:50:34] Caller 15:  
+[01:50:34] Caller 21:  
 Art. Listen, you know you've been talking about if you Linda was going up to Washington with a peaceful protest, you'd join in.
 
 [01:50:44] Art Bell:  
 That's what I've said. Yes.
 
-[01:50:45] Caller 15:  
+[01:50:45] Caller 21:  
 Well, I think that we should do something like that. I'm willing to get it off, start it off, and before September 19th rolls around and a bunch of people get killed, maybe in July 4th, around there, we need to get something to where we headed up to Washington in a peaceful manner. Bring your video cameras so that no one, if anyone starts shooting at us, we got them on video. But no guns, just a peaceful protest. Have people contribute only for transportation to Washington and get something like that on the ground, so nothing major happens.
 
 [01:51:24] Art Bell:  
 Well, what you've got to do if you want to do that is to begin an organization.
 
-[01:51:28] Caller 15:  
+[01:51:28] Caller 21:  
 Right. Well, I'll fax you, you know, my number and stuff, and maybe you'll be willing to, you know, bring this, you know, to your to your listeners. And let me see if any feedback, good feedback, is coming back from any of the listening audience, because if Linda goes up there, it's going to be disaster. Probably winding up in a revolution and us losing it all.
 
 [01:51:50] Art Bell:  
 Tell me something. Have you talked to Linda and tried to talk her out of this?
 
-[01:51:54] Caller 15:  
+[01:51:54] Caller 21:  
 I have not. You know, she's a hard lady to get. They're serious about this, Art. They're very serious. I know. I, I, I can tell you something. I, I sympathize with their point of view, but it's almost like the government wants us to do this. It's almost like we're playing into their hands.
 
 [01:52:11] Art Bell:  
 Well, I don't know. If I, I've tried to put my position, myself in the position of the government, and if they were to move against Linda right now, for example, they would only succeed in martyring her.
 
-[01:52:22] Caller 15:  
+[01:52:22] Caller 21:  
 Oh yeah.
 
 [01:52:23] Art Bell:  
 Seriously, martyring.
 
-[01:52:24] Caller 15:  
+[01:52:24] Caller 21:  
 They're not that dumb.
 
 [01:52:25] Art Bell:  
 If, on the other hand, they wait until something happens, then they've got a lot of martyrs and maybe a real revolution on their hands. So I don't, I'm not sure what I would do if I were the government.
 
-[01:52:37] Caller 15:  
+[01:52:37] Caller 21:  
 Well, I'm going to listen to people that are willing to go up there and peacefully protest. And remember, you know, those who can't get there, contributions will only be used for transportation only.
 
 [01:52:51] Art Bell:  
 Well, before you can solicit anything like that, you've got to have an organization put together and bank accounts and trusts and all the rest.
 
-[01:52:57] Caller 15:  
+[01:52:57] Caller 21:  
 Alrighty, alright. Well, I'll work on that and get back to you.
 
 [01:53:01] Art Bell:  
 Alright. Well, let me know.
 
-[01:53:02] Caller 15:  
+[01:53:02] Caller 21:  
 Alright.
 
 [01:53:03] Art Bell:  
 Bye. Bye. Yeah, that's follow up on the whole Linda Thompson business. Strange. Very, very strange. Wildcard line, you're on the air. Hello.
 
-[01:53:24] Caller 16 (Gary):  
+[01:53:24] Caller 22 (Gary):  
 Hi, Art. This is Gary in Tacoma.
 
 [01:53:26] Art Bell:  
 Hi, Gary.
 
-[01:53:27] Caller 16 (Gary):  
+[01:53:27] Caller 22 (Gary):  
 Yeah, I wanted to make a comment on gun control.
 
 [01:53:29] Art Bell:  
 Yes.
 
-[01:53:29] Caller 16 (Gary):  
+[01:53:29] Caller 22 (Gary):  
 But a but a quick comment before that about that question you had while you were talking to Preston Nichols. The Eldridge could easily have generated the power that Al Bielek was talking about because it was working off of Tesla's black box theory, which I've actually seen the guts of a copy of the black box. There's a guy up here in the Seattle area who has the patent for.
 
 [01:53:56] Art Bell:  
 Well, sir, at best, it is a dispute about a rather small or significant technical detail, but not about the larger project itself.
 
-[01:54:07] Caller 16 (Gary):  
+[01:54:07] Caller 22 (Gary):  
 Okay, well, I just wanted to say that. But about gun control, do they have gun control in Vancouver, Washington? And the rate of violence does not decrease with the disappearance of guns. People just turn to other forms of violence, other weapons.
 
 [01:54:23] Art Bell:  
 Well, I don't know. Is it worth pointing out? Is it really worth you know, ad nauseam? I have to point this out. But for example, look at Africa right now. There have been so far a half million people killed, and 90 percent of them have died of what?
 
-[01:54:43] Caller 16 (Gary):  
+[01:54:43] Caller 22 (Gary):  
 Probably machetes.
 
 [01:54:45] Art Bell:  
 Machete wounds. Yeah, that's right. So if you want to kill, you're going to find a way to kill, even if it's by the tens or hundreds of thousands, gun or no gun. It's human behavior, and I get so tired of preaching that.
 
-[01:55:00] Caller 16 (Gary):  
+[01:55:00] Caller 22 (Gary):  
 Yeah, you know, and it would just create a black market in the United States if they eradicated guns.
 
 [01:55:04] Art Bell:  
@@ -2068,58 +2306,58 @@ I know. Thank you very much for the call. I'm livid about this last little slice
 [01:55:15] Art Bell:  
 You know, you know what got that done? The president who wanted to mollify some of his liberal critics, ' cause he had to go and do the back shuffle on the MFN for China. The White House feared so much criticism that they threw in a gun ban just to quiet the left. Us, this this guy's getting to be too much. This guy's getting to be too much. Wildcard line, you're on the air. Hello.
 
-[01:55:49] Caller 17 (Bronx Brother):  
+[01:55:49] Caller 23 (Bronx Brother):  
 Good morning, Art.
 
 [01:55:50] Art Bell:  
 Hello.
 
-[01:55:50] Caller 17 (Bronx Brother):  
+[01:55:50] Caller 23 (Bronx Brother):  
 The Bronx brother from KPNW.
 
 [01:55:53] Art Bell:  
 Oh yes.
 
-[01:55:54] Caller 17 (Bronx Brother):  
+[01:55:54] Caller 23 (Bronx Brother):  
 How you been?
 
 [01:55:54] Art Bell:  
 Fine.
 
-[01:55:55] Caller 17 (Bronx Brother):  
+[01:55:55] Caller 23 (Bronx Brother):  
 Very good. Just calling to remind everyone that you know this guy called the president, whoever he is-a Reagan, a Clinton, a Perot-they're all just puppets.
 
 [01:56:07] Art Bell:  
 When the and the and the real strings are are being pulled by
 
-[01:56:11] Caller 17 (Bronx Brother):  
+[01:56:11] Caller 23 (Bronx Brother):  
 The corporations of America, not the mom and pop shops. Yeah, the mom and pop ones, but the big guys,
 
 [01:56:19] Art Bell:  
 The big ones,
 
-[01:56:20] Caller 17 (Bronx Brother):  
+[01:56:20] Caller 23 (Bronx Brother):  
 The guys that have foot in the bill for the senators, the congressmen, and the president, and they're just there to take the heat for the corporations.
 
-[01:56:29] Caller 17 (Bronx Brother):  
+[01:56:29] Caller 23 (Bronx Brother):  
 But but that's all aside. That's an aside. That's you know, and like I say, divide and conquer. If they can keep us thinking liberal, conservative, boom, they've divided us. So they're doing what they want to do, no matter what, and we're just sitting around debating liberal, conservative.
 
 [01:56:42] Art Bell:  
 Well, there's not much choice when they're doing the kinds of things they're doing. People like myself can't stay quiet about it. Can't stay silent. I mean, to do so is deadly.
 
-[01:56:54] Caller 17 (Bronx Brother):  
+[01:56:54] Caller 23 (Bronx Brother):  
 Right, but then you talk about the Reagan principles last night.
 
 [01:56:57] Art Bell:  
 Yeah.
 
-[01:56:58] Caller 17 (Bronx Brother):  
+[01:56:58] Caller 23 (Bronx Brother):  
 Okay.
 
 [01:56:58] Art Bell:  
 As in that he had some, and this guy doesn't.
 
-[01:57:02] Caller 17 (Bronx Brother):  
+[01:57:02] Caller 23 (Bronx Brother):  
 Okay, well, well, okay, okay. Let's say, let me take a for example. Releasing severely mentally sick people into the population just because we don't have money for mental hospitals no more.
 
 [01:57:15] Art Bell:  
@@ -2129,55 +2367,55 @@ I have watched administrations of cities, of states, of the federal government a
 
 And they've gone to court, for example, and had people that were being studied released, released. People who I think almost any of you, on looking, you know, looking at this person or listening to them for a while, would agree that they are very psychologically troubled. The left went to court to have them cut loose and got them cut loose. New York is a good example. Wildcard line, you're on the air.
 
-[01:58:31] Caller 18 (Jason):  
+[01:58:31] Caller 24 (Jason):  
 Howdy, Art. This is Jason in Bellingham.
 
 [01:58:33] Art Bell:  
 Hello, Jason.
 
-[01:58:34] Caller 18 (Jason):  
+[01:58:34] Caller 24 (Jason):  
 Still, I just wanted to call up and still put the challenge to any creationists out there about what I mentioned last night, and also I have two more things.
 
 [01:58:41] Art Bell:  
 Well, they've already answered that. I thought many of them very well. So why renew it?
 
-[01:58:47] Caller 18 (Jason):  
+[01:58:47] Caller 24 (Jason):  
 Oh, they I didn't hear.
 
 [01:58:49] Art Bell:  
 Your challenge was with regard to.
 
-[01:58:53] Caller 18 (Jason):  
+[01:58:53] Caller 24 (Jason):  
 Oh,
 
 [01:58:53] Art Bell:  
 The stars, right?
 
-[01:58:54] Caller 18 (Jason):  
+[01:58:54] Caller 24 (Jason):  
 Right. Exactly.
 
 [01:58:55] Art Bell:  
 Uh huh. I think that's been thoroughly discussed.
 
-[01:58:58] Caller 18 (Jason):  
+[01:58:58] Caller 24 (Jason):  
 Within the last day.
 
 [01:59:00] Art Bell:  
 Yep.
 
-[01:59:00] Caller 18 (Jason):  
+[01:59:00] Caller 24 (Jason):  
 Oh, I didn't hear anybody. What what they had to say.
 
 [01:59:03] Art Bell:  
 Well, even Preston Nichols commented on it.
 
-[01:59:05] Caller 18 (Jason):  
+[01:59:05] Caller 24 (Jason):  
 What was it?
 
 [01:59:06] Art Bell:  
 Well, it all has to do with the age of the earth and all the rest of it. Anyway, sir, go ahead.
 
-[01:59:10] Caller 18 (Jason):  
+[01:59:10] Caller 24 (Jason):  
 Okay. Well, the next ones are why do when humans are embryos or all mammals, for that matter, do they have gill slits?
 
 And the second one is, is a challenge to the Bible of how did Noah possibly get all the species, all the known and all the unknown species, and the provisions for them on a boat for 120 days? And he would have to get all the marine organisms on the boat too because they couldn't survive the.
@@ -2185,37 +2423,37 @@ And the second one is, is a challenge to the Bible of how did Noah possibly get 
 [01:59:34] Art Bell:  
 And when he came off, how poorly did he smell? Thanks for the call. 120 days on a boat with all the world's animals, boy, you'd come off reeking. Hello there on the toll free line. You're on the air.
 
-[01:59:50] Caller 19:  
+[01:59:50] Caller 25:  
 Hi, Art. Goodness, I about fell over. This is in Glendale, KFYI, I wanted to say hi to King Arthur of the Kingdom of Nye. I think that's kind of neat.
 
 [02:00:09] Art Bell:  
 And I greet you.
 
-[02:00:10] Caller 19:  
+[02:00:10] Caller 25:  
 Okay, what I wanted to say is that man's name is the McElhaney Report. I've heard people from his organization, you know, on some of the shows, the talk shows, and they're very good.
 
 [02:00:27] Art Bell:  
 I think there's a V in there, McAlvany.
 
-[02:00:30] Caller 19:  
+[02:00:30] Caller 25:  
 McElhaney or McAlvany?
 
 [02:00:32] Art Bell:  
 McAlvany, I think it is. McAlvany, yes.
 
-[02:00:34] Caller 19:  
+[02:00:34] Caller 25:  
 Yeah, McAlvany, and they're real good. That may be a V. I've never seen it in writing, so it's kind of hard to understand.
 
 [02:00:42] Art Bell:  
 All right, it's M C A L v a n y McAlvany, it would seem, Intelligence Advisor.
 
-[02:00:48] Caller 19:  
+[02:00:48] Caller 25:  
 That's it, okay. And what you were saying also that about the possibility of the president signing an executive order this weekend makes me very angry too.
 
 [02:01:03] Art Bell:  
 Well, now look, it's listen to me. It's only a rumor. I wouldn't report it as more than a rumor, and that's the way the person who sent the fax reported it. So take that.
 
-[02:01:12] Caller 19:  
+[02:01:12] Caller 25:  
 I understood you say that, but that still it just irks the Dickens out of me. I mean, just the.
 
 [02:01:18] Art Bell:  
@@ -2227,31 +2465,31 @@ So my inclination is to believe that it is not true. Could be wrong.
 
 Hello there, on the first time caller line, you're on the air.
 
-[02:02:00] Caller 20 (Lynn):  
+[02:02:00] Caller 26 (Lynn):  
 Oh, I'm on the air.
 
 [02:02:01] Art Bell:  
 You're on the air. Turn your radio off.
 
-[02:02:03] Caller 20 (Lynn):  
+[02:02:03] Caller 26 (Lynn):  
 Okay. Okay. This is Lynn from Phoenix, Arizona.
 
 [02:02:07] Art Bell:  
 Hi, Lynn.
 
-[02:02:08] Caller 20 (Lynn):  
+[02:02:08] Caller 26 (Lynn):  
 And what I wanted to ask you, do you know that the Kitty Hawk is going to leave for Korea next week?
 
 [02:02:15] Art Bell:  
 The Kitty Hawk will leave for Korea. No, I hadn't heard that.
 
-[02:02:18] Caller 20 (Lynn):  
+[02:02:18] Caller 26 (Lynn):  
 Uh huh. I didn't know whether it was common knowledge or not. I happened to be in a position to overhear a young man who was stationed aboard it. He was home on leave and said that he was shipping out next week on the Kitty Hawk for Korea.
 
 [02:02:32] Art Bell:  
 Well, I'll tell you. I'm glad it's not wartime, or probably they'd have us both put away for what you just said.
 
-[02:02:39] Caller 20 (Lynn):  
+[02:02:39] Caller 26 (Lynn):  
 That's what I'm afraid of.
 
 [02:02:41] Art Bell:  
@@ -2260,31 +2498,31 @@ But it wouldn't surprise me, and I'm afraid the situation in Korea is deteriorat
 [02:02:57] Art Bell:  
 Huh. Thank you.
 
-[02:02:57] Caller 20 (Lynn):  
+[02:02:57] Caller 26 (Lynn):  
 You're welcome.
 
 [02:02:58] Art Bell:  
 Bye. Ah, Bill, in his rose-colored glasses. I don't think he can keep it up very much longer. I'm afraid that push is just about coming to shove. On the toll-free line, you're on the air. Good morning.
 
-[02:03:16] Caller 21 (Robert):  
+[02:03:16] Caller 27 (Robert):  
 Hi, Art. This is Robert Everett.
 
 [02:03:18] Art Bell:  
 Hi, Robert.
 
-[02:03:19] Caller 21 (Robert):  
+[02:03:19] Caller 27 (Robert):  
 Yeah, guess what? I want to throw a big curve at you. I want to talk about Jupiter.
 
 [02:03:24] Art Bell:  
 Okay, let's do it.
 
-[02:03:25] Caller 21 (Robert):  
+[02:03:25] Caller 27 (Robert):  
 Right now, all the planets are at a situation they haven't been for about two thousand years. I mean, that's pretty biblical, but that's a fact. And would you ask him what that that you know what that all about?
 
 [02:03:44] Art Bell:  
 Well, I'm not clear on your question that there is some kind of alignment right now.
 
-[02:03:48] Caller 21 (Robert):  
+[02:03:48] Caller 27 (Robert):  
 Well, there's going to be, like through this summer and then November of next year. I mean, every planet will be on one side of the sun, and that hasn't happened for 2,000 years.
 
 And I, you know, I'm not real biblical, but you know, 2,000 years, everybody calls you always talks about that.
@@ -2292,31 +2530,31 @@ And I, you know, I'm not real biblical, but you know, 2,000 years, everybody cal
 [02:04:06] Art Bell:  
 Boy, I'll tell you, you're right about that. Everything points toward the year 2,000. Thank you. Sure, I'll try to remember that. For the first time ever, all planets will be aligned on one side of the sun. What does that mean, if anything? On the wild card line, you're on the air. Hello.
 
-[02:04:26] Caller 22 (Marie):  
+[02:04:26] Caller 28 (Marie):  
 Yeah, this is Marie in Marysville, and when he was talking to him about the reversal, he mentioned that
 
 [02:04:33] Art Bell:  
 Yes,
 
-[02:04:34] Caller 22 (Marie):  
+[02:04:34] Caller 28 (Marie):  
 It's happened before quite a few times on the plate magnetic, the north and south.
 
 [02:04:40] Art Bell:  
 How do we know that?
 
-[02:04:42] Caller 22 (Marie):  
+[02:04:42] Caller 28 (Marie):  
 It's in the records. You can find, you know, in the center of the Atlantic Ocean they have a ridge.
 
 [02:04:47] Art Bell:  
 Yes.
 
-[02:04:48] Caller 22 (Marie):  
+[02:04:48] Caller 28 (Marie):  
 And if you study and read any books on plate tectonics, you will notice that the magnetic poles have reversed themselves quite a few times. It will point when you have rocks that come up hot; they freeze the magnetic north or south, and it shows that right in the ridge it's happened before.
 
 [02:05:07] Art Bell:  
 Oh, I see. So by the various directions that they turn in the strata, you can say, well, this many thousands of years ago, the pole shifted.
 
-[02:05:18] Caller 22 (Marie):  
+[02:05:18] Caller 28 (Marie):  
 Yes, it's happened before. They they're not quite sure what happens, but it has happened, and that may be where you get a lot of movement of the plates. So that could be that too.
 
 But I just kind of had a question that you know how you've been down on Clinton so much, and I have too. Have you ever noticed that the banging on the table starting quite a bit?
@@ -2324,85 +2562,85 @@ But I just kind of had a question that you know how you've been down on Clinton 
 [02:05:40] Art Bell:  
 Yeah, he almost every. You're right. Every public appearance lately, he's been banging on the table. It's true.
 
-[02:05:46] Caller 22 (Marie):  
+[02:05:46] Caller 28 (Marie):  
 Okay, you should get a hold of some psychology books on body language, and how to forcefully.
 
 [02:05:53] Art Bell:  
 And what would I discover?
 
-[02:05:54] Caller 22 (Marie):  
+[02:05:54] Caller 28 (Marie):  
 Well, I think you find that he is doing a lot like Hitler too. It's to emphasize points. He's trying to control what we feel, even though everything is going the wrong way. He's trying to take control of it, and it just across TV. It just irks me.
 
 [02:06:12] Art Bell:  
 So what we're viewing then is Bill Clinton's slow descent into psychosis.
 
-[02:06:18] Caller 22 (Marie):  
+[02:06:18] Caller 28 (Marie):  
 Well, I don't think it's into psychosis more than it's trying to take control.
 
 [02:06:23] Art Bell:  
 Geez,
 
-[02:06:24] Caller 22 (Marie):  
+[02:06:24] Caller 28 (Marie):  
 I just have a correspondence between what Hitler sitting there watching him and watching Clinton, and that's how it's coming across. I don't know if he's listening, but it's sure coming across.
 
 [02:06:35] Art Bell:  
 Should we be watching for a mustache soon?
 
-[02:06:38] Caller 22 (Marie):  
+[02:06:38] Caller 28 (Marie):  
 Oh, I think so. I think we better watch him, and I think that just everything is just changing so fast. He has to push it so fast to get it across without thinking.
 
 [02:06:52] Art Bell:  
 All right. Well, I, you know, I appreciate your call. Wildcard line, you're on the air. Hello.
 
-[02:06:57] Caller 23 (Pat):  
+[02:06:57] Caller 29 (Pat):  
 Yes, sir. This is Pat from Albuquerque, KQEO.
 
 [02:07:00] Art Bell:  
 Hi, Pat.
 
-[02:07:02] Caller 23 (Pat):  
+[02:07:02] Caller 29 (Pat):  
 You were talking about the Chinese and most favored nation.
 
 [02:07:07] Art Bell:  
 Yes.
 
-[02:07:09] Caller 23 (Pat):  
+[02:07:09] Caller 29 (Pat):  
 Clinton, I guess, signed that order banning all guns and ammunition
 
 [02:07:15] Art Bell:  
 From China.
 
-[02:07:15] Caller 23 (Pat):  
+[02:07:15] Caller 29 (Pat):  
 Yeah, it's going to dry it up to some extent, but there are other countries like Egypt, Yugoslavia, and other places that you'll be still be able to get ammunition from
 
 [02:07:30] Art Bell:  
 Well, the main supplier has definitely been China.
 
-[02:07:34] Caller 23 (Pat):  
+[02:07:34] Caller 29 (Pat):  
 Yeah,
 
 [02:07:34] Art Bell:  
 And I've seen a lot of ammo out there and been in a lot of gun stores.
 
-[02:07:37] Caller 23 (Pat):  
+[02:07:37] Caller 29 (Pat):  
 Well, it's pretty much dried up here in Albuquerque. It's dried up to about five boxes per customer. Most places,
 
 [02:07:46] Art Bell:  
 Rather, and
 
-[02:07:49] Caller 23 (Pat):  
+[02:07:49] Caller 29 (Pat):  
 It's in. Well, you know, it's just something. You know, if you have any, it's best not to go out and just you know plink with it because you may need it somewhat sometime down the road.
 
 [02:07:59] Art Bell:  
 Well, I certainly agree with that. I tell you, this latest thing has made me sick.
 
-[02:08:07] Caller 23 (Pat):  
+[02:08:07] Caller 29 (Pat):  
 I I it I've seen this coming for about ten years now, and it's been expected for quite a while, and I think a lot of people have noticed the changes over the years. You know the way the government has tried to ban different things and you know take away our rights.
 
 [02:08:31] Art Bell:  
 Well, what are you going to do, personally? What are you going to do?
 
-[02:08:36] Caller 23 (Pat):  
+[02:08:36] Caller 29 (Pat):  
 Well, what I do is I reload, and I do. You know, have been doing a lot of it recently, and just stockpiling, and even primers and stuff like that. Primers are hard to come by now.
 
 One of the local gun stores, when he gets them, allocates 300 primers per customer of one type. not. I mean, if you buy something like small rifle primers, you're only allowed 300 per order.
@@ -2413,13 +2651,13 @@ Boy, boy, sir, I've got to go. I'm at the top of the hour. I appreciate your cal
 [02:11:03] Art Bell:  
 Toll-free line, you're on the air. Hi.
 
-[02:11:05] Caller 24:  
+[02:11:05] Caller 30:  
 Yes, I'd like to disagree with you on. Well, I agree with you with the part where you oppose Clinton's flip flopping on it, but I disagree with you as to the intelligence of his final choice on the China policy.
 
 [02:11:17] Art Bell:  
 Oh, I think it was the only choice, and I'll make my case, but I'll let you make yours first. Why do you think he should have stuck with the link between human rights and trade?
 
-[02:11:28] Caller 24:  
+[02:11:28] Caller 30:  
 Well, for one thing, he had stated very strongly for at least two years that there was this link, that it was correct that there be a link, and that Bush, who had also conceded that there should be a link, had not enforced what Bush had said.
 
 So by doing what he did, aside from the fact that I believe morally China is a you know corrupt morally and has killed millions of Chinese and is destroying Tibet, which never receives any notice in news media, for this reason, I believe that it just shows the Chinese can just thumb their noses at us at any time, which they've been doing for years.
@@ -2433,19 +2671,19 @@ There are certain things that we cannot ignore. Those that that believe me is on
 
 And while it's great to hold the flag up for human rights, we've got to go on eating, so to speak.
 
-[02:13:02] Caller 24:  
+[02:13:02] Caller 30:  
 Well, you know, see, this is a self-fulfilling prophecy problem. You can say, yes, it'll be the biggest economy in so many years. Well, that's not that's not foreordained. I mean, in 1945.
 
 [02:13:12] Art Bell:  
 Yes, it is. Yes, sir. No, sir. You're wrong. It is. It is.
 
-[02:13:14] Caller 24:  
+[02:13:14] Caller 30:  
 In 1945, who would have foreordained that Japan would have been the second economy in the world? I mean, it was possible, but you can't assume that.
 
 [02:13:22] Art Bell:  
 Well, you can project that any and just about any good economist and will project it. Believe me, China is inevitable. I suppose if we would have nothing to do with them, we might change the timeline a little bit, but not the final result. So, you know, if you're a hard-bitten realist and you know that that's true, then you're cutting off your own nose.
 
-[02:13:47] Caller 24:  
+[02:13:47] Caller 30:  
 Okay, let me point out something I think you will agree with. We'll see that at least if he, I personally, I think that he should have held out for more human for some minimal human rights at least in Tibet.
 
 But failing that, he could have at least gotten some concrete concessions, enforcing them to make the North Koreans allow total inspection of their country for nuclear material. We,
@@ -2453,19 +2691,19 @@ But failing that, he could have at least gotten some concrete concessions, enfor
 [02:14:11] Art Bell:  
 I'll tell you, sir, we may have to go to war with Korea.
 
-[02:14:15] Caller 24:  
+[02:14:15] Caller 30:  
 I agree with you. I hate it, but I mean he didn't get. What I'm saying is he did not get one concession.
 
 [02:14:20] Art Bell:  
 Well, that's the yeah, but that is the. How do you know? How do you know that he did not get concessions about the Korean scenario and what now is going to have to be done?
 
-[02:14:31] Caller 24:  
+[02:14:31] Caller 30:  
 Well, based on Clinton, the way he's just based on following him the last few months, I sincerely doubt that he's gotten anything.
 
 [02:14:41] Art Bell:  
 God, I wish I wish I wish that you would not have taken that approach, because I I am almost forced to agree that's a possibility. Sad, but it is a possibility.
 
-[02:14:50] Caller 24:  
+[02:14:50] Caller 30:  
 I mean I hate I hate to say that about, but I believe Clinton's a one term president, and I hope the Republicans get their act together because if they don't do an incompetent job of campaigning, like in 1992, they could get it back.
 
 But I have, unfortunately, I have faith in the Republicans as being almost as incompetent as the Democrats. I mean, I'm a Republican, but I think they're going to salivate, and then they're going to end up putting some candidate in there who's weak, who Clinton can attack.
@@ -2489,46 +2727,46 @@ Over the last 20 years, we've had the war on drugs, the war on crime, the buildi
 
 On the toll-free line, you're on the air. Hello.
 
-[02:17:31] Caller 25:  
+[02:17:31] Caller 31:  
 Good morning, Art.
 
 [02:17:32] Art Bell:  
 Good morning.
 
-[02:17:33] Caller 25:  
+[02:17:33] Caller 31:  
 I don't know whether I'm listening to you live because I here on Klamath Falls. I think I think you are live.
 
-[02:17:41] Caller 25:  
+[02:17:41] Caller 31:  
 You're talking about China.
 
 [02:17:41] Art Bell:  
 Yeah.
 
-[02:17:42] Caller 25:  
+[02:17:42] Caller 31:  
 Because when they when you first came on the air here, they had a they had they weren't they were like an hour behind or something. I don't know how they used to schedule you.
 
 [02:17:52] Art Bell:  
 Well, I don't know. Do you have your radio there?
 
-[02:17:56] Caller 25:  
+[02:17:56] Caller 31:  
 Yeah.
 
 [02:17:56] Art Bell:  
 Well, you're live now.
 
-[02:17:57] Caller 25:  
+[02:17:57] Caller 31:  
 Oh, okay.
 
 [02:17:58] Art Bell:  
 Yes,
 
-[02:17:58] Caller 25:  
+[02:17:58] Caller 31:  
 But Anyway, you mentioned that you know, economic wise, we needed to go ahead and trade with China. Now, I don't, I don't disagree with that necessarily.
 
 [02:18:11] Art Bell:  
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
 
-[02:18:26] Caller 25:  
+[02:18:26] Caller 31:  
 Okay, so let's let's talk about sort of a hypothetical thing here with with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10 percent cheaper than I have to pay if it came from someplace else"?
 
 Is there a limit? Is there some? Is there any point that the people of the United States care about humanity and suffering?
@@ -2536,7 +2774,7 @@ Is there a limit? Is there some? Is there any point that the people of the Unite
 [02:19:16] Art Bell:  
 All right, look. All right, look. All right, I've got it. I've got it. All right, I'm going to make you president for a second. All right, let me do that. Let me make you president. Can I?
 
-[02:19:26] Caller 25:  
+[02:19:26] Caller 31:  
 Mm-hmm.
 
 [02:19:27] Art Bell:  
@@ -2548,31 +2786,31 @@ Plus the billion people in China and the inevitability of their economy.
 
 So weigh those two factors against the human rights violations and give me a decision. So what is your decision?
 
-[02:20:36] Caller 25:  
+[02:20:36] Caller 31:  
 Well, a lot of times you have to pay. The price gets greater as you as you do not face a problem head on.
 
 [02:20:47] Art Bell:  
 I agree.
 
-[02:20:48] Caller 25:  
+[02:20:48] Caller 31:  
 You try and cite now. Now a politician has to be reelected. That's why it's really hard to find a man with or a woman who will stand by their a Something that I mean, not just any old principle.
 
 [02:21:02] Art Bell:  
 All right, all right, fine, fine. So we've got you, Mr. President, and we realize you're a hell of a guy, and you don't care about your reelection. You're going to do what's right for America. So now we need your decision, Mr. President. We gave you the factors. What do you say?
 
-[02:21:15] Caller 25:  
+[02:21:15] Caller 31:  
 Well, I like the way back down, Saddam Hussein, with our military. If Clinton hadn't cut our military, if we were a powerful nation again, you know, I mean, we're with Desert Storm.
 
 [02:21:29] Art Bell:  
 Mr. President, Mr. President,
 
-[02:21:30] Caller 25:  
+[02:21:30] Caller 31:  
 If my president's words stood for something, if people knew that the United States stand for something, I mean, we're not going to back down. They wouldn't call our bluff because they know that we meant business.
 
 [02:21:41] Art Bell:  
 Why don't you be a politician? You don't answer the question.
 
-[02:21:45] Caller 25:  
+[02:21:45] Caller 31:  
 Well, I do what? No, I wouldn't. I mean, the question is, I'd say, no, we're not going to call out these violations. You guys want to go to war? We got the military, but we got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
 
 [02:22:09] Art Bell:  
@@ -2582,19 +2820,19 @@ What's best for America? Clearly, the answer is that strategically and economica
 
 Wildcard line, you're on the air. Hello.
 
-[02:22:52] Caller 26 (Rob):  
+[02:22:52] Caller 32 (Rob):  
 Good morning, Mr. Bell. This is Rob from Oahu. How you doing, sir?
 
 [02:22:55] Art Bell:  
 Just fine.
 
-[02:22:56] Caller 26 (Rob):  
+[02:22:56] Caller 32 (Rob):  
 Well, I tell you, if I was president, the first thing I'd set in stone is I'd be the only one using the presidential helicopter. And you know, it's like I told you yesterday. It's hard enough to hide one of them monsters on a golf course,
 
 [02:23:09] Art Bell:  
 But two of them, yeah.
 
-[02:23:10] Caller 26 (Rob):  
+[02:23:10] Caller 32 (Rob):  
 We're going to have. They must have parked that one behind the country club.
 
 [02:23:13] Art Bell:  
@@ -2602,31 +2840,31 @@ Well, I'll tell you right now, that picture with the Marine saluting and the guy
 
 that is going to go down as one of the visuals from this administration and one of the great visuals of all time, to perhaps even rival the kiss in Paris.
 
-[02:23:34] Caller 26 (Rob):  
+[02:23:34] Caller 32 (Rob):  
 That's classic. I mean, that poor Marine is the epitome of grace under pressure.
 
 [02:23:40] Art Bell:  
 Oh man, you've got that right.
 
-[02:23:41] Caller 26 (Rob):  
+[02:23:41] Caller 32 (Rob):  
 You know, it's hard to salute somebody in golf shoes.
 
 [02:23:44] Art Bell:  
 Yeah, but
 
-[02:23:45] Caller 26 (Rob):  
+[02:23:45] Caller 32 (Rob):  
 Just will and take them serious.
 
 [02:23:47] Art Bell:  
 I mean, doing the Marine thing. God bless the Marines. But he was standing there stiff boy in that salute, and it was it was like the president himself was right there.
 
-[02:23:55] Caller 26 (Rob):  
+[02:23:55] Caller 32 (Rob):  
 Oh well, he was doing his job, wasn't he?
 
 [02:23:57] Art Bell:  
 Yeah,
 
-[02:23:58] Caller 26 (Rob):  
+[02:23:58] Caller 32 (Rob):  
 You got it. You got to give him that.
 
 If I could, I'd I'd like to take a minute and issue kind of you know kind of a stern warning to people that have sons and daughters in the military. What they share with you in confidence needs to stay that way. I can't stress this enough.
@@ -2634,7 +2872,7 @@ If I could, I'd I'd like to take a minute and issue kind of you know kind of a s
 [02:24:23] Art Bell:  
 Yeah, they used to say, " Loose lips sink ships."
 
-[02:24:26] Caller 26 (Rob):  
+[02:24:26] Caller 32 (Rob):  
 Well, that's very true. On top of being a major breach of security, and possibly it coming back to that person, you may never see your loved ones alive again. You know, and if you want to see censorship in America, well, hey, you know, thanks did it in World War II.
 
 [02:24:44] Art Bell:  
@@ -2650,100 +2888,100 @@ Everybody else wishing to oppose that position at the bottom of the hour, call 7
 
 On the wild card line, you're on the air. Hello.
 
-[02:26:12] Caller 27 (Bob):  
+[02:26:12] Caller 33 (Bob):  
 Well, this is Bob from Sacramento.
 
 [02:26:14] Art Bell:  
 Hi, Bob.
 
-[02:26:15] Caller 27 (Bob):  
+[02:26:15] Caller 33 (Bob):  
 Yeah, the last couple times I called, you've been cutting me off.
 
 [02:26:19] Art Bell:  
 Well, what did you say that caused me to cut you off?
 
-[02:26:21] Caller 27 (Bob):  
+[02:26:21] Caller 33 (Bob):  
 Ah, I don't. I can't get into that. I wanted to make a point, though, Bob.
 
 [02:26:26] Art Bell:  
 Well, well, then I can't believe that I cut you off, Bob.
 
-[02:26:28] Caller 27 (Bob):  
+[02:26:28] Caller 33 (Bob):  
 Well, listen, I want to make a point about Haiti.
 
 [02:26:30] Art Bell:  
 All righty, go right ahead.
 
-[02:26:32] Caller 27 (Bob):  
+[02:26:32] Caller 33 (Bob):  
 Well, the thing goes that there's a ton of cocaine flowing out of Haiti into America every month, and the Bank of Miami had the greatest cash reserve of any bank in the states, and now that cash reserve has transferred over to the Los Angeles banks because of NAFTA, and now.
 
 [02:26:59] Art Bell:  
 Wait a minute. What would NAFTA have to do with it?
 
-[02:27:02] Caller 27 (Bob):  
+[02:27:02] Caller 33 (Bob):  
 The NAFTA has to do with the Mexican truckers coming through without being stopped.
 
 [02:27:07] Art Bell:  
 I see.
 
-[02:27:08] Caller 27 (Bob):  
+[02:27:08] Caller 33 (Bob):  
 And the truck drivers under NAFTA.
 
 [02:27:11] Art Bell:  
 What money laundering? You mean? Are you talking? Are you talking about drug money laundering?
 
-[02:27:16] Caller 27 (Bob):  
+[02:27:16] Caller 33 (Bob):  
 Yes.
 
-[02:27:17] Caller 27 (Bob):  
+[02:27:17] Caller 33 (Bob):  
 Huh. And you know, you think about a ton of cocaine coming out of Haiti every month. That's big bucks.
 
 [02:27:22] Art Bell:  
 That's big bucks. Yes.
 
-[02:27:23] Caller 27 (Bob):  
+[02:27:23] Caller 33 (Bob):  
 And there's a book written by Mark Levine, DEA, Drug Enforcement Agency.
 
 [02:27:29] Art Bell:  
 Yes.
 
-[02:27:29] Caller 27 (Bob):  
+[02:27:29] Caller 33 (Bob):  
 Called the Great White Lie.
 
 [02:27:31] Art Bell:  
 Yes.
 
-[02:27:31] Caller 27 (Bob):  
+[02:27:31] Caller 33 (Bob):  
 And it implicates the CIA in cocaine and drug running.
 
 [02:27:37] Art Bell:  
 Ah, bah humbug.
 
-[02:27:38] Caller 27 (Bob):  
+[02:27:38] Caller 33 (Bob):  
 Listen,
 
 [02:27:38] Art Bell:  
 You know, I think some look.
 
-[02:27:40] Caller 27 (Bob):  
+[02:27:40] Caller 33 (Bob):  
 It'll turn your head around.
 
 [02:27:41] Art Bell:  
 Yeah, all right. Well, I think definitely the CIA was involved in some of that from South America, but it was
 
-[02:27:47] Caller 27 (Bob):  
+[02:27:47] Caller 33 (Bob):  
 The Nicaraguan army was armed with drug money.
 
 [02:27:51] Art Bell:  
 All right,
 
-[02:27:51] Caller 27 (Bob):  
+[02:27:51] Caller 33 (Bob):  
 You have the best talk show on the air.
 
 [02:27:53] Art Bell:  
 Thank you, Bob.
 
-[02:27:54] Caller 27 (Bob):  
+[02:27:54] Caller 33 (Bob):  
 Good evening.
 
 [02:27:54] Art Bell:  
@@ -2753,25 +2991,25 @@ As far as the Contras are concerned, I'm sure some of the pilots that went down 
 
 On the toll-free line, you're on the air. Hello.
 
-[02:28:44] Caller 28:  
+[02:28:44] Caller 34:  
 Oh, hi.
 
 [02:28:45] Art Bell:  
 Hi.
 
-[02:28:46] Caller 28:  
+[02:28:46] Caller 34:  
 Is this Mr. Bell?
 
 [02:28:47] Art Bell:  
 It is. Yes. Hi, sir.
 
-[02:28:48] Caller 28:  
+[02:28:48] Caller 34:  
 Yeah, I was going to ask you a little bit. I was just talking or listening to you about the Chinese war that we possibly might have. And my father, who's passed away now, when he came back from Korea, had said that that the Chinese could walk across the ocean six abreast, and that they could take or one of their leaders, I can't remember his name, have said that they would take democracy and this country without ever firing a shot. I can't.
 
 [02:29:24] Art Bell:  
 Well, I think it is important. Where are you calling from, sir?
 
-[02:29:27] Caller 28:  
+[02:29:27] Caller 34:  
 I'm calling from Eastern Washington.
 
 [02:29:29] Art Bell:  
@@ -2786,85 +3024,85 @@ And then of course there's Korea. We'll be back.
 [02:32:21] Art Bell:  
 Here again, I am, and just before I get this discussion going, and I forgot to screen for calls, so I'm going to have to screen for calls here in a minute on the air. That's always a blast. On the wild card line, you're on the air.
 
-[02:32:35] Caller 29 (Doctor Democrat):  
+[02:32:35] Caller 35 (Doctor Democrat):  
 Ah, Doctor Democrat.
 
 [02:32:36] Art Bell:  
 Well, hello there.
 
-[02:32:37] Caller 29 (Doctor Democrat):  
+[02:32:37] Caller 35 (Doctor Democrat):  
 Good morning, Art.
 
 [02:32:38] Art Bell:  
 Good morning.
 
-[02:32:39] Caller 29 (Doctor Democrat):  
+[02:32:39] Caller 35 (Doctor Democrat):  
 I'm certainly glad that Dan Rostenkowski has decided to fight rather than switch.
 
 [02:32:46] Art Bell:  
 Well, yeah, isn't that something? I've been hearing that as well.
 
-[02:32:48] Caller 29 (Doctor Democrat):  
+[02:32:48] Caller 35 (Doctor Democrat):  
 I love a Democrat that fights. You know.
 
 [02:32:52] Art Bell:  
 Well, most of them just retire and take the money and run.
 
-[02:32:55] Caller 29 (Doctor Democrat):  
+[02:32:55] Caller 35 (Doctor Democrat):  
 Right, but this way he can stay in the Congress at least, and he can fight for health care and the rest of Clinton's agenda, and he can drag this court case out for a year or two.
 
 [02:33:05] Art Bell:  
 Well, he certainly could probably, Doc. It is true. Now there may be moves by Republicans to eject him once he's indicted.
 
-[02:33:16] Caller 29 (Doctor Democrat):  
+[02:33:16] Caller 35 (Doctor Democrat):  
 Yeah, but I don't think they can do it because a man's innocent till proven guilty.
 
 [02:33:20] Art Bell:  
 Another thing I had heard, Doc, that if he chose to fight, that the indictment could come very quickly. So I would think within hours, literally, the indictment could come down.
 
-[02:33:33] Caller 29 (Doctor Democrat):  
+[02:33:33] Caller 35 (Doctor Democrat):  
 Right, but before he gets a court date, that could be six months, eight months, who knows?
 
 [02:33:37] Art Bell:  
 It's true.
 
-[02:33:38] Caller 29 (Doctor Democrat):  
+[02:33:38] Caller 35 (Doctor Democrat):  
 And his lawyer can drag it on and drag it on. It could be ninety-six before he goes to trial.
 
 [02:33:43] Art Bell:  
 It could be now. Whether he can keep his seat all that time is a political question.
 
-[02:33:48] Caller 29 (Doctor Democrat):  
+[02:33:48] Caller 35 (Doctor Democrat):  
 Right now, did you hear about Bob Barker?
 
 [02:33:52] Art Bell:  
 What did I hear about Bob? He had an affair
 
-[02:33:56] Caller 29 (Doctor Democrat):  
+[02:33:56] Caller 35 (Doctor Democrat):  
 With Dian Parkinson.
 
 [02:33:57] Art Bell:  
 Yeah, allegedly, and she is going to sue him. Is that right?
 
-[02:34:01] Caller 29 (Doctor Democrat):  
+[02:34:01] Caller 35 (Doctor Democrat):  
 No, allegedly, what she said was that he's guilty of sexual harassment, and he says he didn't do it. And Bob Barker understands that if he doesn't tell the truth.
 
 [02:34:11] Art Bell:  
 Well, now wait a minute, wait a minute, wait a minute. I heard the word affair, right?
 
-[02:34:15] Caller 29 (Doctor Democrat):  
+[02:34:15] Caller 35 (Doctor Democrat):  
 Right. That's what Barker said.
 
 [02:34:17] Art Bell:  
 Affair. Well, okay, an affair is not sexual harassment.
 
-[02:34:21] Caller 29 (Doctor Democrat):  
+[02:34:21] Caller 35 (Doctor Democrat):  
 No, she accused him of sexual harassment.
 
 [02:34:23] Art Bell:  
 I understand that, but if she went to bed with him on voluntarily.
 
-[02:34:27] Caller 29 (Doctor Democrat):  
+[02:34:27] Caller 35 (Doctor Democrat):  
 Right. According to Bob Barker, she said she started the affair. She came on to him. Now, Bob Barker understands that if he doesn't tell the truth, he's going to have to pay the consequences. And I understand also that Dian Parkinson might be willing to settle out of court if the price is right.
 
 [02:34:47] Art Bell:  
@@ -2886,49 +3124,49 @@ And so I don't know. In cases where people are going to claim later that it was 
 
 On the toll free line, you're on the air.
 
-[02:35:57] Caller 30:  
+[02:35:57] Caller 36:  
 Hi, good morning. How you doing?
 
 [02:35:58] Art Bell:  
 Just fine.
 
-[02:35:59] Caller 30:  
+[02:35:59] Caller 36:  
 Oh, this is What I was calling about is I don't know if I can mention the name. I've got a shortwave, and you seem to be pretty knowledgeable. I was in the Navy as a radio man in the Navy.
 
 [02:36:09] Art Bell:  
 Yeah, go ahead. You can mention it.
 
-[02:36:10] Caller 30:  
+[02:36:10] Caller 36:  
 Okay, it's a Sony ICF-SW.
 
 [02:36:13] Art Bell:  
 Yes. SW
 
-[02:36:14] Caller 30:  
+[02:36:14] Caller 36:  
 One.
 
 [02:36:15] Art Bell:  
 Right.
 
-[02:36:15] Caller 30:  
+[02:36:15] Caller 36:  
 I was wondering what you thought of that as a radio for shortwave. It does. It doesn't have sideband though.
 
 [02:36:21] Art Bell:  
 Well, that's a big drawback as far as I'm concerned. I mean, if you get seriously into shortwave and you don't have a beat frequency oscillator, at least much less individual filters, you're going to be very disappointed.
 
-[02:36:34] Caller 30:  
+[02:36:34] Caller 36:  
 I see. Okay. Well, I just enjoy your show. Just want to let you know that. Oh, has that buffoon, intellectually vapid liberal Charlie called tonight? I just turned you on.
 
 [02:36:44] Art Bell:  
 Yes, he did.
 
-[02:36:45] Caller 30:  
+[02:36:45] Caller 36:  
 Oh, did he?
 
 [02:36:45] Art Bell:  
 Yeah, he called a couple hours ago.
 
-[02:36:47] Caller 30:  
+[02:36:47] Caller 36:  
 All right. Well, you have a good night, and I hope it goes quick for you.
 
 [02:36:50] Art Bell:  
@@ -2938,19 +3176,19 @@ When I'm, you know, when I'm doing a show, when I'm really having fun, and that'
 
 First time caller line, you're on the air.
 
-[02:37:08] Caller 31 (Leonard):  
+[02:37:08] Caller 37 (Leonard):  
 Good morning, Mr. Bell. It's Leonard in South Dakota. On the I would like to stand up for your guns.
 
 [02:37:14] Art Bell:  
 I beg your pardon.
 
-[02:37:16] Caller 31 (Leonard):  
+[02:37:16] Caller 37 (Leonard):  
 I'd like to get on your debate for your guns.
 
 [02:37:18] Art Bell:  
 Oh, I see. You're against guns, are you, Leonard?
 
-[02:37:21] Caller 31 (Leonard):  
+[02:37:21] Caller 37 (Leonard):  
 I'm against confiscation of our guns.
 
 [02:37:23] Art Bell:  
@@ -2962,73 +3200,73 @@ So we're looking for somebody now that wants to confiscate the guns, thinks they
 
 Hi there, you're on the air. Do you think the guns ought to be confiscated?
 
-[02:38:04] Caller 32 (Charlie, Big C):  
+[02:38:04] Caller 38 (Charlie, Big C):  
 Immediately.
 
 [02:38:06] Art Bell:  
 Oh Lordy. All right, hold on. All right, so there he is, the big C. Anybody want to argue against that position on the wild card line? You're on the air.
 
-[02:38:22] Caller 33 (Stan):  
+[02:38:22] Caller 39 (Stan):  
 Good morning, Art. Stan out here in San Diego's Hot Talk. KOGO, KOGO.
 
 [02:38:27] Art Bell:  
 KOGO, the mighty. Yes, sir.
 
-[02:38:29] Caller 33 (Stan):  
+[02:38:29] Caller 39 (Stan):  
 The mighty mighty. Yes, Mr. Clinton. I'm afraid that he is going to. He's trying every which way he can to get us into Haiti, into a skirmish in Haiti. He's he's desperately trying. I mean, he's got the black caucus now because he needs their votes certainly, and we know hunger strikes work.
 
 [02:38:50] Art Bell:  
 Well, that's exactly what has shaped our Haitian policy is a hunger strike. And Rangel once again yesterday was out calling for an invasion of Haiti. The vice president, the vice president hinted we may be about to invade, and I am convinced we are.
 
-[02:39:04] Caller 33 (Stan):  
+[02:39:04] Caller 39 (Stan):  
 That's right, and of course, it's always good to get the country get some extra votes, especially if you're slipping a little bit. And but timing's important there, you know. And
 
 [02:39:14] Art Bell:  
 What do you think of the prospect of Hillary Clinton as president?
 
-[02:39:19] Caller 33 (Stan):  
+[02:39:19] Caller 39 (Stan):  
 Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite some time ago, I said to you, I said, you know, Art, I had this terrible, terrible thought, and you said, what was that? I said, well, eight years of Clinton, eight years of Gore, eight years of Hillary.
 
 [02:39:34] Art Bell:  
 I just think you've got the order wrong.
 
-[02:39:37] Caller 33 (Stan):  
+[02:39:37] Caller 39 (Stan):  
 Back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's that's amazing. Well,
 
 [02:39:46] Art Bell:  
 Even contemplating eight years of Hillary Clinton.
 
-[02:39:50] Caller 33 (Stan):  
+[02:39:50] Caller 39 (Stan):  
 And it is a horrible thought, isn't it?
 
 [02:39:52] Art Bell:  
 Oh my god!
 
-[02:39:53] Caller 33 (Stan):  
+[02:39:53] Caller 39 (Stan):  
 I mean, it's almost like surreal.
 
 [02:39:55] Art Bell:  
 Yeah, and you know what? It's possible.
 
-[02:39:57] Caller 33 (Stan):  
+[02:39:57] Caller 39 (Stan):  
 I know. Let's laugh first, because otherwise you'd cry.
 
 [02:40:01] Art Bell:  
 That's right.
 
-[02:40:02] Caller 33 (Stan):  
+[02:40:02] Caller 39 (Stan):  
 Let me say something about Jacqueline Kennedy, if I may.
 
 [02:40:04] Art Bell:  
 Yes, you may.
 
-[02:40:04] Caller 33 (Stan):  
+[02:40:04] Caller 39 (Stan):  
 You know, this was a woman that she had. She carried herself with dignity. Yes. She had an elegance about her.
 
 [02:40:11] Art Bell:  
 Yes.
 
-[02:40:11] Caller 33 (Stan):  
+[02:40:11] Caller 39 (Stan):  
 She went through hell, and she was courageous, and she wanted to be private, and so forth. And so, and this Camelot thing, and the whole thing. And here we saw somebody we say some nice things about.
 
 But boy, you should hear people saying, " Well, she never did anything for the country, and she wasn't even." But she owed us some reasons, and she owed us this, and she owed us that. I mean, anything to tear somebody down. It was-it was sort of an elegant lady. I mean, that we can say that much.
@@ -3038,49 +3276,49 @@ After all, another thing can be said. It raises the old-the old story that she a
 [02:40:43] Art Bell:  
 She made him a millionaire.
 
-[02:40:44] Caller 33 (Stan):  
+[02:40:44] Caller 39 (Stan):  
 Yeah, he used to be a billionaire.
 
 [02:40:45] Art Bell:  
 I see. All right. Thank you very much for the call. Made him a millionaire. On our wild card line, you're on the air. Good morning.
 
-[02:40:56] Caller 34 (Larry):  
+[02:40:56] Caller 40 (Larry):  
 Good morning, Art. This is Larry calling from Las Vegas.
 
 [02:40:59] Art Bell:  
 Hello, Larry.
 
-[02:40:59] Caller 34 (Larry):  
+[02:40:59] Caller 40 (Larry):  
 How are you?
 
 [02:41:00] Art Bell:  
 Fine.
 
-[02:41:01] Caller 34 (Larry):  
+[02:41:01] Caller 40 (Larry):  
 I was going to ask a favor of you. Would you consider fielding a question on your program to the American public?
 
 [02:41:08] Art Bell:  
 Of course.
 
-[02:41:09] Caller 34 (Larry):  
+[02:41:09] Caller 40 (Larry):  
 I would really appreciate it if you would ask those folks out there if they think it might be possible that when God gave us the Bible, made it possible for us to have it, and it's been preserved all these years, did He do it because He thought we needed a manual of instruction for life, much like we come with your Ford or your Chevy?
 
 [02:41:36] Art Bell:  
 Okay.
 
-[02:41:37] Caller 34 (Larry):  
+[02:41:37] Caller 40 (Larry):  
 I just, I just think you might get some interesting responses. I think a lot of people think of the Bible as nothing but a sort of a sanctimonious bunch of fairy tales or something, and I just thought it might be kind of interesting. It might get people to thinking that there might be some answers in that book to our problems that we're facing,
 
 [02:41:54] Art Bell:  
 All right,
 
-[02:41:54] Caller 34 (Larry):  
+[02:41:54] Caller 40 (Larry):  
 Crime and all this other stuff.
 
 [02:41:56] Art Bell:  
 All right. Thank you very much.
 
-[02:41:57] Caller 34 (Larry):  
+[02:41:57] Caller 40 (Larry):  
 You bet.
 
 [02:41:58] Art Bell:  
@@ -3090,339 +3328,339 @@ All right. So I've got the Big C here on line one. Anybody wishing to take him o
 
 And wait till you see what I've got coming up. I've got a state representative for the state of Alaska of Gun Owners of America who's going to take on Big C in just a moment here. That's what I'm going to call him from now on, the Big C. And away we go. Big C, are you there?
 
-[02:42:44] Caller 32 (Charlie, Big C):  
+[02:42:44] Caller 38 (Charlie, Big C):  
 Yes.
 
 [02:42:45] Art Bell:  
 All right, good. Here is a representative, state representative for Gun Owners of America in Alaska. Where are you in Alaska?
 
-[02:42:54] Caller 35:  
+[02:42:54] Caller 41:  
 I'm in the soon-to-be new capital of Wasilla.
 
 [02:42:58] Art Bell:  
 Wasilla, Alaska, soon to be the new capital. All right.
 
-[02:43:01] Caller 35:  
+[02:43:01] Caller 41:  
 Correct.
 
 [02:43:01] Art Bell:  
 You both are on the.
 
-[02:43:02] Caller 35:  
+[02:43:02] Caller 41:  
 One thing to let you know, Art. If you contact Larry Pratt at our office in Washington, he'll be glad to come on your on your show.
 
 [02:43:11] Art Bell:  
 I'd love to have him, and so.
 
-[02:43:13] Caller 35:  
+[02:43:13] Caller 41:  
 If you like, I'll give you the office number and give it to you over the air. There's no problem with that.
 
 [02:43:18] Art Bell:  
 Well, don't do that. Fax it to me or send it to me.
 
-[02:43:21] Caller 35:  
+[02:43:21] Caller 41:  
 I don't have the fax. Don't have access to a fax. I'm not like a government employee who's calling on government time.
 
 [02:43:28] Art Bell:  
 All right, I'm going to bow out. We'll get it. Don't worry. I've got it. Go ahead, you two. Subject: Guns.
 
-[02:43:36] Caller 32 (Charlie, Big C):  
+[02:43:36] Caller 38 (Charlie, Big C):  
 First of all, let me assure you, sir, that one day your worst fears and my dreams will come true. I think you and I are in a war, and I think it's a war for the heart of America.
 
 And I believe that the lives of many Americans depend on my side winning that war, and we will do that.
 
-[02:43:57] Caller 35:  
+[02:43:57] Caller 41:  
 One thing, sir. One thing to let you know is that if your side ever attempts to go ahead and confiscate our weapons, there will be lives of many people shed. And as Jefferson stated, tree of liberty will be fertilized with the blood of patriots and traitors.
 
-[02:44:19] Caller 32 (Charlie, Big C):  
+[02:44:19] Caller 38 (Charlie, Big C):  
 Let me tell you something. You can make your idle threats as much as you like.
 
-[02:44:22] Caller 35:  
+[02:44:22] Caller 41:  
 These are not idle threats, sir.
 
-[02:44:26] Caller 32 (Charlie, Big C):  
+[02:44:26] Caller 38 (Charlie, Big C):  
 Well,
 
-[02:44:26] Caller 35:  
+[02:44:26] Caller 41:  
 These are not idle threats. That's exactly. Chinese American and all kinds of weapons used and turned upon each other. If you attempt to take weapons,
 
-[02:44:38] Caller 32 (Charlie, Big C):  
+[02:44:38] Caller 38 (Charlie, Big C):  
 Let me assure you.
 
-[02:44:38] Caller 35:  
+[02:44:38] Caller 41:  
 Why don't you go ahead and exercise the same rights or exercise the same restrictions on the other constitutional rights? What is going to happen? What are you going to start making a law about? Which church you're going to go to or can't go to?
 
-[02:44:53] Caller 32 (Charlie, Big C):  
+[02:44:53] Caller 38 (Charlie, Big C):  
 Because you are under the false impression that you have a constitutional right in the Second Amendment. Let me assure you that you don't.
 
-[02:44:59] Caller 35:  
+[02:44:59] Caller 41:  
 Excuse me, excuse me. The Constitution is not a right.
 
-[02:45:03] Caller 32 (Charlie, Big C):  
+[02:45:03] Caller 38 (Charlie, Big C):  
 The Second Amendment is not a right. The Second Amendment is not. The Second Amendment is is totally misunderstood by you guys.
 
-[02:45:10] Caller 35:  
+[02:45:10] Caller 41:  
 No, no, it's not.
 
-[02:45:11] Caller 32 (Charlie, Big C):  
+[02:45:11] Caller 38 (Charlie, Big C):  
 You do not have a right there.
 
-[02:45:13] Caller 35:  
+[02:45:13] Caller 41:  
 The Supreme Court has upheld that the right of the individual is the same as when they are referring to the people. They're referring to the right of the individual. Well, we do. So that means the people. That means the corporations only have the right of free speech. The corporations only have the right of free worship.
 
-[02:45:35] Caller 32 (Charlie, Big C):  
+[02:45:35] Caller 38 (Charlie, Big C):  
 Oh, that's fine.
 
-[02:45:36] Caller 35:  
+[02:45:36] Caller 41:  
 Am I correct?
 
-[02:45:37] Caller 32 (Charlie, Big C):  
+[02:45:37] Caller 38 (Charlie, Big C):  
 No, what I'm saying.
 
-[02:45:37] Caller 35:  
+[02:45:37] Caller 41:  
 No, if you're going to use.
 
-[02:45:40] Caller 32 (Charlie, Big C):  
+[02:45:40] Caller 38 (Charlie, Big C):  
 What I'm saying.
 
-[02:45:41] Caller 35:  
+[02:45:41] Caller 41:  
 You're going to use the same analogy. You're going to use it throughout.
 
-[02:45:44] Caller 32 (Charlie, Big C):  
+[02:45:44] Caller 38 (Charlie, Big C):  
 What I'm saying is that what I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we in the courts, the courts have said it.
 
-[02:45:54] Caller 35:  
+[02:45:54] Caller 41:  
 The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the if you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
 
-[02:46:15] Caller 32 (Charlie, Big C):  
+[02:46:15] Caller 38 (Charlie, Big C):  
 When Oswald took that gun and pointed it at John Kennedy's head, was he part of the militia? When when when Robert Kennedy was shot after the victory celebration, was was that was that guy part of the militia?
 
-[02:46:28] Caller 35:  
+[02:46:28] Caller 41:  
 Not an American.
 
-[02:46:29] Caller 32 (Charlie, Big C):  
+[02:46:29] Caller 38 (Charlie, Big C):  
 You are asked
 
-[02:46:29] Caller 35:  
+[02:46:29] Caller 41:  
 By definition, he was not a he was not considered part of a part of the militia.
 
-[02:46:35] Caller 32 (Charlie, Big C):  
+[02:46:35] Caller 38 (Charlie, Big C):  
 Why not? Oswald's an American citizen, isn't he?
 
-[02:46:37] Caller 35:  
+[02:46:37] Caller 41:  
 Oswald was not either.
 
-[02:46:38] Caller 32 (Charlie, Big C):  
+[02:46:38] Caller 38 (Charlie, Big C):  
 Why not?
 
-[02:46:39] Caller 35:  
+[02:46:39] Caller 41:  
 But I don't believe Oswald had taken back his American citizenship when he went to Russia.
 
-[02:46:44] Caller 32 (Charlie, Big C):  
+[02:46:44] Caller 38 (Charlie, Big C):  
 Well, let me let me put it this way: Are gangbangers a part of the militia?
 
-[02:46:48] Caller 35:  
+[02:46:48] Caller 41:  
 What gangbangers are you talking about? The ones or the lady
 
-[02:46:52] Caller 32 (Charlie, Big C):  
+[02:46:52] Caller 38 (Charlie, Big C):  
 Gangbanger?
 
-[02:46:52] Caller 35:  
+[02:46:52] Caller 41:  
 Does the paragliding?
 
-[02:46:53] Caller 32 (Charlie, Big C):  
+[02:46:53] Caller 38 (Charlie, Big C):  
 Are those part of the militia?
 
 [02:46:54] Art Bell:  
 All right, hold it, hold it, yeah, hold it. You you cannot both talk at the same time.
 
-[02:46:57] Caller 32 (Charlie, Big C):  
+[02:46:57] Caller 38 (Charlie, Big C):  
 Let's face it: people doing people. Everybody who owns a gun is not part of the militia.
 
-[02:47:03] Caller 35:  
+[02:47:03] Caller 41:  
 Yes, they are.
 
-[02:47:04] Caller 32 (Charlie, Big C):  
+[02:47:04] Caller 38 (Charlie, Big C):  
 Evil. There are some evil, crazy people out there who you would not want to be part of.
 
-[02:47:09] Caller 35:  
+[02:47:09] Caller 41:  
 You're correct. You're correct, Charlie. I'm the same that there are some evil, crazy people, and if you look in the mirror, you will see one of them.
 
-[02:47:15] Caller 32 (Charlie, Big C):  
+[02:47:15] Caller 38 (Charlie, Big C):  
 Well, no, I think here's what's going to happen in the next 20 years. Because I don't think I don't think right now it'd be possible to confiscate guns.
 
 But I think in the next 20 years, because I, the way we're going to go about this, and I think this is the best way to do it, is that it's kind of like a landing on a beach. You first have to bombard, and after you bombard, then you can invade. And I think you guys are going to be in the next 20 years. You guys, the gun nuts like yourself, are going to be turned basically into pariahs in this country.
 
-[02:47:48] Caller 35:  
+[02:47:48] Caller 41:  
 I believe it's going to be the other way around, sir. You guys are going to be the ones that are going to be turned into the what you called pariahs.
 
-[02:47:55] Caller 32 (Charlie, Big C):  
+[02:47:55] Caller 38 (Charlie, Big C):  
 Obviously, you're sleeping, sir. Look at the numbers. Look at what's happening
 
-[02:48:00] Caller 35:  
+[02:48:00] Caller 41:  
 The numbers.
 
-[02:48:01] Caller 32 (Charlie, Big C):  
+[02:48:01] Caller 38 (Charlie, Big C):  
 Look at what happened. Look at what happened with the ban on assault weapons. If I'd have said five years ago that we could get a ban on assault weapons, you'd have said I was crazy. And you know what? You'd have been right. But what's happening is as those numbers are slowly turning around, sir.
 
-[02:48:17] Caller 35:  
+[02:48:17] Caller 41:  
 These bans have done nothing but to encourage the gun sales of guns.
 
-[02:48:21] Caller 32 (Charlie, Big C):  
+[02:48:21] Caller 38 (Charlie, Big C):  
 We can talk about it.
 
-[02:48:23] Caller 35:  
+[02:48:23] Caller 41:  
 In the past three,
 
-[02:48:24] Caller 32 (Charlie, Big C):  
+[02:48:24] Caller 38 (Charlie, Big C):  
 We can talk about it.
 
-[02:48:25] Caller 35:  
+[02:48:25] Caller 41:  
 In the past few months alone, the rate of gun sales and gun ammunition in this country has surpassed the rate of it for the several previous years combined.
 
-[02:48:40] Caller 32 (Charlie, Big C):  
+[02:48:40] Caller 38 (Charlie, Big C):  
 I know, and I would have imagined that because you do have a lot of gun extremists out there?
 
-[02:48:46] Caller 32 (Charlie, Big C):  
+[02:48:46] Caller 38 (Charlie, Big C):  
 I think the majority.
 
-[02:48:47] Caller 35:  
+[02:48:47] Caller 41:  
 No, we're not having extremists, sir.
 
-[02:48:49] Caller 32 (Charlie, Big C):  
+[02:48:49] Caller 38 (Charlie, Big C):  
 But the tide-
 
-[02:48:50] Caller 35:  
+[02:48:50] Caller 41:  
 The people that are-the people that are buying the guns are the and weapons are people who would never have thought about buying a weapon before.
 
-[02:49:00] Caller 32 (Charlie, Big C):  
+[02:49:00] Caller 38 (Charlie, Big C):  
 Sir, the inevitable-they will die. The inevitable tide is turning. You don't. And I'm. You want to know something? I'm happy that you do not see that the tide is turning because when because by the time you realize that it's going to be too late for you. And I think that'll be and I think that'll be best for this country. You're going to wake up. You're going to wake up.
 
-[02:49:20] Caller 35:  
+[02:49:20] Caller 41:  
 That the militia as a whole will not tolerate that.
 
-[02:49:24] Caller 32 (Charlie, Big C):  
+[02:49:24] Caller 38 (Charlie, Big C):  
 The militia will be turned. Let me tell you something. All you guys are a bunch of hicks with some gun racks on the back of your trucks. You guys are in the minority. You guys are going to lose. That's the bottom line. You deserve to lose.
 
-[02:49:38] Caller 35:  
+[02:49:38] Caller 41:  
 And if you want to resort to name calling, you're the bureaucrat, not myself. You're the one.
 
-[02:49:43] Caller 32 (Charlie, Big C):  
+[02:49:43] Caller 38 (Charlie, Big C):  
 You guys.
 
-[02:49:43] Caller 35:  
+[02:49:43] Caller 41:  
 You're the one who is. You're the one who is calling on government time and government expense, not myself.
 
-[02:49:49] Caller 32 (Charlie, Big C):  
+[02:49:49] Caller 38 (Charlie, Big C):  
 Well, I mean, paid vacation
 
-[02:49:51] Caller 35:  
+[02:49:51] Caller 41:  
 And government expense. When I work for private enterprise,
 
-[02:49:55] Caller 32 (Charlie, Big C):  
+[02:49:55] Caller 38 (Charlie, Big C):  
 I'm still doing my job. But let's not make me the issue. The issue.
 
-[02:49:59] Caller 35:  
+[02:49:59] Caller 41:  
 Hold it. My tax dollars are being spent to go ahead and let you call.
 
-[02:50:04] Caller 32 (Charlie, Big C):  
+[02:50:04] Caller 38 (Charlie, Big C):  
 Yeah. Talk show. That's the way life goes, buddy. But let me just let me just let me just say let me just say something. You will wind up on the ash heap of history. And you want to know something? You guys deserve it because what you guys are doing, you guys are responsible for the blood on the street.
 
 You guys are responsible for the disorder. We're trying to do something about it. We're going to succeed in that. You guys,
 
-[02:50:26] Caller 35:  
+[02:50:26] Caller 41:  
 Adolf Hitler succeeded in that.
 
-[02:50:28] Caller 32 (Charlie, Big C):  
+[02:50:28] Caller 38 (Charlie, Big C):  
 You want to know why you guys are going to lose your weapons?
 
-[02:50:30] Caller 35:  
+[02:50:30] Caller 41:  
 And Joseph Stalin succeeded in that.
 
-[02:50:32] Caller 32 (Charlie, Big C):  
+[02:50:32] Caller 38 (Charlie, Big C):  
 When we take your weapons, don't blame us.
 
-[02:50:34] Caller 35:  
+[02:50:34] Caller 41:  
 When you take my weapons, you're going to kill me. When you take the American people's weapons, you're going to kill a lot of Americans.
 
-[02:50:41] Caller 32 (Charlie, Big C):  
+[02:50:41] Caller 38 (Charlie, Big C):  
 The American people, the American people will voluntarily give up their weapons. And you want to know why?
 
-[02:50:47] Caller 35:  
+[02:50:47] Caller 41:  
 How many people have turned them over in California, sir?
 
-[02:50:50] Caller 32 (Charlie, Big C):  
+[02:50:50] Caller 38 (Charlie, Big C):  
 They will give up their.
 
-[02:50:51] Caller 35:  
+[02:50:51] Caller 41:  
 How many people have turned them in California, percentage-wise, since California has banned them?
 
-[02:50:57] Caller 32 (Charlie, Big C):  
+[02:50:57] Caller 38 (Charlie, Big C):  
 California.
 
-[02:50:58] Caller 35:  
+[02:50:58] Caller 41:  
 That's your state. Come on, let's talk here.
 
-[02:51:00] Caller 32 (Charlie, Big C):  
+[02:51:00] Caller 38 (Charlie, Big C):  
 No, no, let me tell you.
 
-[02:51:01] Caller 35:  
+[02:51:01] Caller 41:  
 Come on, put up or shut up.
 
-[02:51:03] Caller 32 (Charlie, Big C):  
+[02:51:03] Caller 38 (Charlie, Big C):  
 You something your timetable is obviously different from mine. I'm not saying I'm not saying the American people are going to have. I am not saying that the American people
 
-[02:51:10] Caller 35:  
+[02:51:10] Caller 41:  
 Turned their weapons in the state of California.
 
-[02:51:12] Caller 32 (Charlie, Big C):  
+[02:51:12] Caller 38 (Charlie, Big C):  
 I am no, but I'm not saying the American people are going to wake up tomorrow.
 
-[02:51:17] Caller 35:  
+[02:51:17] Caller 41:  
 The American people are going to wake up and start turning their weapons on these people who want to confiscate it.
 
-[02:51:20] Caller 32 (Charlie, Big C):  
+[02:51:20] Caller 38 (Charlie, Big C):  
 Let me tell you something. I can give you a perfect example.
 
 Perfect example was the civil rights movement in the 1960s. Somebody had gone if somebody out of 1962 had been told that you could go into the South right now and a black guy could go and do anything he basically wanted in the South, that person would have told you that you're crazy. That was only 25, 30 years ago,
 
-[02:51:45] Caller 35:  
+[02:51:45] Caller 41:  
 The right to keep their arms is also a civil right.
 
-[02:51:49] Caller 32 (Charlie, Big C):  
+[02:51:49] Caller 38 (Charlie, Big C):  
 I can guarantee you.
 
-[02:51:51] Caller 32 (Charlie, Big C):  
+[02:51:51] Caller 38 (Charlie, Big C):  
 It is not an inalienable right. You guys are going to find out.
 
-[02:51:55] Caller 35:  
+[02:51:55] Caller 41:  
 The right to have a weapon and the right to protect yourself is an inalienable right.
 
-[02:52:00] Caller 32 (Charlie, Big C):  
+[02:52:00] Caller 38 (Charlie, Big C):  
 Yeah, but
 
-[02:52:00] Caller 35:  
+[02:52:00] Caller 41:  
 What are you going to do, Charlie?
 
-[02:52:01] Caller 32 (Charlie, Big C):  
+[02:52:01] Caller 38 (Charlie, Big C):  
 But you want to know?
 
-[02:52:02] Caller 35:  
+[02:52:02] Caller 41:  
 What are you going to do when somebody breaks into your house and tries to rape your wife?
 
-[02:52:06] Caller 32 (Charlie, Big C):  
+[02:52:06] Caller 38 (Charlie, Big C):  
 Oh come on! What are you going to do?
 
-[02:52:08] Caller 35:  
+[02:52:08] Caller 41:  
 What are you going to do? Oh good!
 
-[02:52:11] Caller 32 (Charlie, Big C):  
+[02:52:11] Caller 38 (Charlie, Big C):  
 Please don't do this!
 
-[02:52:11] Caller 35:  
+[02:52:11] Caller 41:  
 No, you're going to go ahead and grab your handgun and try and blow the sucker away.
 
-[02:52:16] Caller 32 (Charlie, Big C):  
+[02:52:16] Caller 38 (Charlie, Big C):  
 No, what's going to happen is that your wife's going to get mad at you one night, like happens thousands of times in the U.S. every night, and blow you away. That's what's going to happen.
 
 [02:52:24] Art Bell:  
