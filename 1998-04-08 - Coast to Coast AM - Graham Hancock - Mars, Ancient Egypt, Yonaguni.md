@@ -214,420 +214,420 @@ Sure.
 [00:40:31] Art Bell:  
 All right. When we come back, your opportunity with Graham Hancock. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning, everybody. My guest is Graham Hancock, and he's going to be back in a moment. This hour, I'm going to give you an opportunity to ask him any question you wish about his works, his investigations, his books. Just a couple: Fingerprints of the Gods. Many of you have read that. The Message of the Sphinx. The Sign and the Seal. A new book coming on Mars shortly. At any rate, it's going to be your opportunity with Graham Hancock. Just one caution: I'm going to ask you to be short and to the point, because there is, of course, a transatlantic delay. So it would be best if you ask your question and then pause and allow him to answer that question. Otherwise, it gets kind of mixed up with the delay between here and Great Britain because he's with us live from Great Britain. So coming up shortly, Graham Hancock
 
-[00:42:07] Ross Mitchell:  
+[00:42:10] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial their access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
-[00:42:51] Art Bell:  
+[00:42:54] Art Bell:  
 It is indeed, and I'll tell you what-we are going on this incredible cruise next month, May tenth through the seventeenth. There's going to be a great debate on board. It will be Doctor Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, a Doctor Ed Krupp, and I will moderate all of this. And it's really going to be something. And of course, it's going to be a wonderful cruise. Now, at the bottom of the hour, I'll tell you how. I'll give you a number to call if you wish to come along, because we can still fit you in. I think. Come back.
 
-[00:43:26] Graham Hancock:  
+[00:43:29] Graham Hancock:  
 Hi Art. Yes.
 
-[00:43:27] Art Bell:  
+[00:43:30] Art Bell:  
 Hi there.
 
-[00:43:28] Graham Hancock:  
+[00:43:31] Graham Hancock:  
 Hear you again.
 
-[00:43:28] Art Bell:  
+[00:43:31] Art Bell:  
 I would very much now like to allow you to talk to some of the people out there that have a lot of questions. We've got an awful lot. Boy, how many books have you sold, Graham?
 
-[00:43:38] Graham Hancock:  
+[00:43:41] Graham Hancock:  
 Well, Fingerprints of the Gods actually has actually sold four and a half million copies.
 
-[00:43:44] Art Bell:  
+[00:43:47] Art Bell:  
 Wow! Around the world. That's absolutely astounding.
 
-[00:43:47] Graham Hancock:  
+[00:43:50] Graham Hancock:  
 Yeah, it's the book has been something of a phenomenon, and this definitely annoys the entire historical establishment who basically are envious of the book sales and of the response that it's had in the public. But the book survives and continues to sell, and I think that if it was fundamentally wrong in any area, that wouldn't have happened.
 
-[00:44:14] Art Bell:  
+[00:44:17] Art Bell:  
 I quite agree with you. Let's go to the phones as promised. First time caller line, you're on the air with Graham Hancock. Where are you calling from, please?
 
-[00:44:21] Caller 1 (Glen):  
+[00:44:24] Caller 1 (Glen):  
 Good morning. This is Glen calling from Denver, Colorado.
 
-[00:44:24] Art Bell:  
+[00:44:27] Art Bell:  
 Denver. Yes,
 
-[00:44:25] Caller 1 (Glen):  
+[00:44:28] Caller 1 (Glen):  
 I'm listening to you on 6:30 a.m. here.
 
-[00:44:27] Art Bell:  
+[00:44:30] Art Bell:  
 Yes, sir. Okay. How? You have a question for Graham? Go ahead.
 
-[00:44:30] Caller 1 (Glen):  
+[00:44:33] Caller 1 (Glen):  
 Yes, I do, Graham. I have two quick questions for you regarding Fingerprints of the Gods. Yeah. The first question is: the Great Pyramid is very interesting in terms of its geometry, which requires very accurate measurements of its dimensions, and yet we know that the facing stones from the Great Pyramid have largely been removed. So I'm curious about how that problem was dealt with by the scientists and others who examined it.
 
-[00:45:01] Art Bell:  
+[00:45:04] Art Bell:  
 Hold on, sir. One at a time. Go ahead, Graham.
 
-[00:45:04] Graham Hancock:  
+[00:45:07] Graham Hancock:  
 Okay. Yes. Let me reply to that first. Fortunately, some fragments of the original facing stones of the Great Pyramid at the base have survived, and we have quite a lot of the original cladding of the second pyramid near the summit, which has survived. And from this information, it's been possible to do, I believe, highly accurate projections. These have been done by completely orthodox Egyptologists and scientists, which give us the precise dimensions, exterior dimensions of the Great Pyramid before the cladding fell off. It's a relatively routine mathematical problem, and it's been solved fully to my satisfaction. So I think we can count on the dimensions that have been well worked out since the end of the nineteenth century.
 
-[00:46:14] Art Bell:  
+[00:46:17] Art Bell:  
 And your second question.
 
-[00:46:16] Caller 1 (Glen):  
+[00:46:19] Caller 1 (Glen):  
 My second question concerns the caption underneath a very interesting photograph of the object in the King's Chamber, which is referred to as a sarcophagus. In the information under the caption, you mentioned the speed with which a tubular drill apparently removed this material-very, very hard granite material-I'm wondering how you arrived at that conclusion.
 
-[00:46:40] Graham Hancock:  
+[00:46:43] Graham Hancock:  
 Well, I rely on the work of two men: one, Flinders Petrie, a great Egyptologist at the turn of the 19th, beginning of the 20th century, and the other, Christopher Dunn, a machine toolmaker who lives just south of Chicago and who has been involved in the machine toolmaking and specifically drill making business for most of his life, and who, by the way, has a book on the engineering of the Great Pyramid coming out. Now, Chris Dunn's work and Petrie's work both concur that this object, whatever it is, and we shouldn't jump to the conclusion that it's a sarcophagus. That this object was hollowed out using incredibly high-speed drills. Not only this object, but other granite objects in Egypt as well have been found, which were cut in this way. And in some cases, the drill cores have survived. You get a core with a tubular drill, which cuts down into the stone and leaves a central core, which is then knocked out, and another drilling is done, and gradually they hollow the object out. Now, what's interesting from the drill cores is that it's possible to calculate the speed at which the drill was turning. And both Flinders Petrie at the turn of the 19th century and Chris Dunn in the last decade have demonstrated beyond any doubt, beyond any shadow of doubt, in my view, that these drills were turning at an uncannily fast rate. In fact, fast as fast or faster than modern power drills, and this becomes just one more of the many enigmas of Giza, which has rather been brushed under the carpet by academics.
 
-[00:48:13] Art Bell:  
+[00:48:16] Art Bell:  
 So that people understand what it is you're telling them right now, you're talking about a higher speed drill than we have now in the modern day, and this would have been done how long ago?
 
-[00:48:24] Graham Hancock:  
+[00:48:27] Graham Hancock:  
 Well, at least four and a half thousand years ago, if we accept the orthodox dating for the pyramid, and perhaps long before that. It's a very disturbing and troubling finding, and as I say, it's a finding which really can't be written off as a sort of lunatic fringe speculation of the real solidity of the two people separated by almost a hundred years, who came up with this information, Flinders Petrie in the early 1900s was completely baffled. I mean, this was perhaps one of the most orthodox of all orthodox egyptologists, and he really believed that he demolished most 19th century speculation about the pyramid. But he was baffled, baffled, baffled by this one issue of the speed of the drills, because the ancient Egyptians in that period, the period of the construction of the Great Pyramid, are really supposed to have only had copper tools, and any fool knows that copper cannot cut into a stone as hard as granite. Indeed, no matter how much you temper the copper, you just can't drill granite with it. And if you embed, for example, jewels into the tip of the tubular drill, you then have the question of the pressure that's applied to the drill, and that pressure would collapse any copper tube. So we have a real problem here, which has never been resolved, and which hints very strongly at a lost technology at Giza.
 
-[00:49:48] Art Bell:  
+[00:49:51] Art Bell:  
 Graham, I had the opportunity while I was there to lie in what is called the sarcophagus.
 
-[00:49:54] Graham Hancock:  
+[00:49:57] Graham Hancock:  
 Well, me too. I've done that. It's a great place to be.
 
-[00:49:57] Art Bell:  
+[00:50:00] Art Bell:  
 Yes, and I noticed there were some very, very, very unusual acoustic properties when one speaks in there, and Borasaid and others have done acoustic work in that chamber and have found some pretty strange things. Do you have any comments on the acoustics of that?
 
-[00:50:16] Graham Hancock:  
+[00:50:19] Graham Hancock:  
 Well, they're extremely, extremely powerful. They have an extremely powerful effect on any person uttering sound in that chamber. It's best to be in it alone, really.
 
-[00:50:25] Art Bell:  
+[00:50:28] Art Bell:  
 Yes.
 
-[00:50:26] Graham Hancock:  
+[00:50:29] Graham Hancock:  
 Or at most with one or two other people who are prepared to keep absolutely silent.
 
-[00:50:30] Art Bell:  
+[00:50:33] Art Bell:  
 But that that was the case, Graham. And I must say, I cannot even find words to tell you what I experienced.
 
-[00:50:37] Graham Hancock:  
+[00:50:40] Graham Hancock:  
 Yes, it's a really disturbing sound. It quite shakes you up. And of course, I'm convinced that the entire chamber and the so-called sarcophagus were designed to produce such effects. I have been convinced for a long time that the notion that the Great Pyramid was simply the tomb of some megalomaniac pharaoh is a completely idiotic idea, which unfortunately has been foisted upon us with great success by Egyptologists during most of the last century. I'm sure that the purpose and function of these monuments has been completely misunderstood by Egyptologists, and that they're designed to have an effect on human consciousness, and that they do have that effect, and that they have it in many by many different means. One of which is found.
 
-[00:51:24] Art Bell:  
+[00:51:27] Art Bell:  
 All right, let's keep moving. A wild card line. You're on the air with Graham Hancock in Great Britain. Where are you, please?
 
-[00:51:32] Caller 2 (Marshall):  
+[00:51:35] Caller 2 (Marshall):  
 Yes. Hi.
 
-[00:51:33] Art Bell:  
+[00:51:36] Art Bell:  
 Hello. Speak up, good and loud. Where are you, sir?
 
-[00:51:35] Caller 2 (Marshall):  
+[00:51:38] Caller 2 (Marshall):  
 I'm Marshall from Vancouver, B.C.
 
-[00:51:38] Art Bell:  
+[00:51:41] Art Bell:  
 Vancouver, British Columbia. Okay. Do you have a question?
 
-[00:51:40] Caller 2 (Marshall):  
+[00:51:43] Caller 2 (Marshall):  
 Yes, I have two.
 
-[00:51:41] Art Bell:  
+[00:51:44] Art Bell:  
 Fire away.
 
-[00:51:42] Caller 2 (Marshall):  
+[00:51:45] Caller 2 (Marshall):  
 First question is: Hi, Graham.
 
-[00:51:44] Graham Hancock:  
+[00:51:47] Graham Hancock:  
 Hi.
 
-[00:51:45] Caller 2 (Marshall):  
+[00:51:48] Caller 2 (Marshall):  
 Have you ever read the Keys of Enoch?
 
-[00:51:47] Graham Hancock:  
+[00:51:50] Graham Hancock:  
 Yes, I have read the Keys of Enoch, and I know Jim Hurtak.
 
-[00:51:51] Caller 2 (Marshall):  
+[00:51:54] Caller 2 (Marshall):  
 You do.
 
-[00:51:52] Graham Hancock:  
+[00:51:55] Graham Hancock:  
 It's a very interesting book.
 
-[00:51:53] Caller 2 (Marshall):  
+[00:51:56] Caller 2 (Marshall):  
 It is very interesting because he makes references to the tunnels, in page 73 and page 74, of their of the tunnels. He makes-
 
-[00:52:04] Graham Hancock:  
+[00:52:07] Graham Hancock:  
 I've always felt that in this respect and in other respects of his analysis of Giza, that James Hurtak, by some means which I don't fully understand, managed to be very far ahead of the game back there in the early '70s when he wrote that book.
 
-[00:52:19] Caller 2 (Marshall):  
+[00:52:22] Caller 2 (Marshall):  
 Yes, it's '73 actually when he published this book. Yeah,
 
-[00:52:22] Graham Hancock:  
+[00:52:25] Graham Hancock:  
 Yeah, no, it's quite extraordinary. He's he also highlights the connection with Orion, which really didn't get properly into the public domain until Robert finally put the pieces together, and Robert Bauval, and came up with the Orion correlation theory, which makes sense of all that. Now, Hurtak didn't speak of an Orion correlation, but he did speak of a connection between the pyramid and Orion, and he did so way back in '73. So, again, I don't know how he did it, but it's a great achievement.
 
-[00:52:51] Caller 2 (Marshall):  
+[00:52:54] Caller 2 (Marshall):  
 Right, right. When did they first start to make extensive excavation or research the tunnels under the pyramid and the Sphinx?
 
-[00:53:02] Graham Hancock:  
+[00:53:05] Graham Hancock:  
 Well, we don't really know how long this has been going on. It's written that since the early '70s, there has been a series of projects which have addressed themselves to this mystery, the mystery of tunnels and chambers under the Sphinx, and indeed inside the Great Pyramid, and one of the odd things is the way that virtually every project which has ever got going on this has sooner or later been stopped by the Egyptian authorities. But that may simply be because so many of these projects do actually turn out to have a hidden agenda. It's difficult to say why, but the history of exploration and excavation at Giza over the last 20 plus years has been very peculiar, and it does seem that there has been an ongoing, continuous concern regarding the possibility of tunnels and chambers. And personally, I'm absolutely sure that the whole of the Giza plateau, what we see above the ground is matched by an enormous tunnel system under the ground. It stands to reason that anybody who could build up as successfully as the pyramid builders did could also build down. And indeed, they were masters of hewing out of solid rock the most amazing construction.
 
-[00:54:18] Caller 2 (Marshall):  
+[00:54:21] Caller 2 (Marshall):  
 Right. My drafting eleven teacher told me that the pyramids, from where he stood and understood, could only have been built from the top down.
 
-[00:54:29] Graham Hancock:  
+[00:54:32] Graham Hancock:  
 Well, yeah, I find that difficult to see how that could be. I must say, the issue of putting the cladding on is another matter. I think there's no doubt that the pyramid was built from the base up, as far as the core structure of the pyramid goes, which is the structure that we see today, the two and a half million gigantic blocks that make up the body of the pyramid. But the issue of the cladding, the covering of the pyramid, which fell off in antiquity, is another matter, and much does suggest that that must have been laid in place from the top down.
 
-[00:55:07] Art Bell:  
+[00:55:10] Art Bell:  
 Now, while I realize Graham that you have a sort of a new communication with Zahi Hawass, I've got to ask about this. When I was in Egypt, I asked Zahi about the allegation that he will invite various institutions and groups to Egypt to do ground penetrating radar work and all other sorts of work, and then just when they find something, that's the moment that somehow or another they manage to get kicked off the plateau. And a lot of people feel the work then goes on in secret. Now, of course, he said that's asinine and ridiculous. What do you say?
 
-[00:55:44] Graham Hancock:  
+[00:55:47] Graham Hancock:  
 Well, what I say is that if a research group gets a properly authorized excavation and investigation permit, a scientific permit as opposed to a commercial license, which simply allows people to make films and so on, and if that group sticks honestly to the terms of that permit, then there is no way that they're going to be thrown off the site. But if, on the other hand, as has been the case in the past, a group does not stick to the terms of its permit. If, for example, it has a commercial license and it starts doing scientific work, or if it has a scientific license but is actually doing different scientific work from the work set out in the license, then that group can definitely expect to be stopped. So it's incumbent upon anybody wanting to work at Giza. First of all, again, you know, some of us in the West find this hard to deal with, but we have to accept the fact that Egypt is a sovereign government and has a right to run its affairs the way it wants. We have to work within the ball game that they set. What I detect is a new openness, a new willingness to consider proposals. And as long as those proposals are stuck to by the group concerned, I believe that they will be allowed to do their work.
 
-[00:56:56] Art Bell:  
+[00:56:59] Art Bell:  
 Well, but then that, of course, has to be balanced. I realise the sovereignty, and I have great respect for it. But the message, if it is there, is for the entire world, not just Egypt.
 
-[00:57:08] Graham Hancock:  
+[00:57:11] Graham Hancock:  
 Yeah, that's why it's so important that everybody working in this field is completely honest and open. If people really are looking for hidden chambers under the Sphinx, then they must tell the Egyptian authorities that that's what they're doing. They mustn't try to pull a fast one on the Egyptian authorities. They mustn't say, " Well, we're here to do some you know some kind of survey or other, but not really specify hidden chambers," when actually their whole objective is to search for hidden chambers. Now, the problem in the past has been that the Egyptian government really wouldn't say yes to any team that was looking for hidden chambers, and therefore there was a natural tendency on the part of those teams to somewhat disguise their motive.
 
-[00:57:50] Art Bell:  
+[00:57:53] Art Bell:  
 I understand.
 
-[00:57:51] Graham Hancock:  
+[00:57:54] Graham Hancock:  
 My view is that this situation has changed, and I believe that it has changed because of the voice of the public, the voice of the public that's been heard in the last two years. And I believe that the Egyptian government is very sensitive and very concerned to be seen to be doing the right thing. So I think there's a new spirit of investigation afoot, and I think that this offers an opportunity for serious research at Giza into extraordinary possibilities. But those doing the research must be honest about their objectives.
 
-[00:58:21] Art Bell:  
+[00:58:24] Art Bell:  
 All right. East of the Rockies, you're on the air with Graham Hancock in Great Britain. Hi.
 
-[00:58:25] Caller 3 (Joanne):  
+[00:58:28] Caller 3 (Joanne):  
 Yes. Thank you for taking my call. I'm thrilled to be talking with your guest.
 
-[00:58:29] Art Bell:  
+[00:58:32] Art Bell:  
 Sure. Where are you calling from?
 
-[00:58:30] Caller 3 (Joanne):  
+[00:58:33] Caller 3 (Joanne):  
 Gainesville, Georgia. My name is Joanne.
 
-[00:58:32] Art Bell:  
+[00:58:35] Art Bell:  
 Hi, Joanne.
 
-[00:58:33] Caller 3 (Joanne):  
+[00:58:36] Caller 3 (Joanne):  
 I have a very important question. I was intrigued with The Sign and the Seal, and I was wondering what, if anything, does Mr. Hancock know about the Israelis' plans for rebuilding of the Third Temple? Ah.
 
-[00:58:46] Graham Hancock:  
+[00:58:49] Graham Hancock:  
 Well, the answer to your question is not very much. I doubt. I've always doubted that the government of Israel would put itself directly behind any attempt to build the Third Temple, because the issue is so explosive politically. But there's no doubt that there are important groups in Israel which are absolutely determined to build the Third Temple, and which indeed have fully developed architectural plans in place, and are just waiting for their moment.
 
-[00:59:19] Caller 3 (Joanne):  
+[00:59:22] Caller 3 (Joanne):  
 Do you know, have any information, or know anything about the so-called unblemished red heifer that has been born?
 
-[00:59:25] Graham Hancock:  
+[00:59:28] Graham Hancock:  
 Well, I have to confess that side of things interests me much less than others. I'm not impressed by the work concerning the red heifer and the various bits of dust and oils that have been found in the Dead Sea area and so on. I just think that it just makes very little sense to me.
 
-[00:59:53] Art Bell:  
+[00:59:56] Art Bell:  
 On the other hand, if you were to see the signs rapidly unfolding, it would get your attention, I'm sure.
 
-[00:59:59] Graham Hancock:  
+[01:00:02] Graham Hancock:  
 Well, one thing I can tell you is that certain signs are rapidly unfolding, and those signs are there for anybody to see. And that is that we live in a very dangerous time. And anybody who has studied biblical prophecy will be aware of the prophecy of the last of days and the end of time. And one thing for sure, and again, I don't know how it came about, is that all the conditions of that terrible prospect are in place today.
 
-[01:00:28] Art Bell:  
+[01:00:31] Art Bell:  
 Yes, and I take it you feel that it is so close, Graham, the danger so great and so close that we had better get to finding out what the message is while we have time.
 
-[01:00:38] Graham Hancock:  
+[01:00:41] Graham Hancock:  
 First of all, a change of heart. A species like ours, the human beings today, this problem, worldwide problem of paedophilia people who murder children for pleasure, people who annihilate whole countries just because they feel like doing it. These are members of our species, and while we allow this kind of grotesque outrage to continue, we will never ever ever come to grips with the real danger that faces us from the cosmos.
 
-[01:01:06] Art Bell:  
+[01:01:09] Art Bell:  
 I could not have said it better. Graham Hancock, stand by, and now I am going to ask the audience to get a piece of paper and a pencil, because when we come back after this break, I will take a moment and tell you how you can still, if you wish, come along on this incredible cruise. I mean, the cruise by itself is something that will remain with you for all your life. I guarantee. I've been there. I know. But the debate on board. Oh my! This is one you don't want to miss. So, get some paper and a pencil, and we'll be right back.
 
-[01:01:47] Art Bell:  
+[01:01:50] Art Bell:  
 Good morning. I'm Art Bell. My guest is Graham Hancock, and he is one of the participants who'll be along on this incredible cruise. Trust me when I tell you, it's once in a lifetime when you've seen a gigantic glacier coming down to water that is as clear as any water you've ever seen in your entire life. As a matter of fact, it's kind of like a mirror. There is no way. I put some photographs on the website. Last time I went to Alaska, there is no way to describe to you the majesty and the understanding that's imparted to you when you go on this cruise. It's something important you can do with money. You know, money really has limited use once you're comfortable. Once you have enough to be comfortable, one of the only good uses for it, in my opinion, is to travel and to see things that you would not otherwise ever see. We'll be on a deluxe ship, the Statendam, Holland America Lines, and believe me, it is luxurious, very luxurious. It'll be May tenth through the 17th. I'll be going through the Inside Passage in Alaska. Two days cruising the Inside Passage. It just it'll be with you for the rest of your life.
 
 But then, as kind of a gigantic bonus to the whole thing, on the way back down from Alaska toward Vancouver, itself a great destination, there will be a great debate on board this ship, and I mean a great debate with Dr. Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp. I will moderate this whole thing. If you would like to come along, there still is an opportunity for you to do so. Here's how you do it. Nationwide, you can call 1-800-888-5509. Let me give that again. 1-800-888-5509. Actually, it's what about a month? It's about a month now, and we'll be on our way. 1-800-888-5509, or in California, if you're in California, you must call area code 310-568-0138. That's area code 310-568-0138. Love to have you come along. You'll remember it all your life. I guarantee. To Great Britain and Graham Hancock.
 
 Graham, I've got a fax I want to read here. It says, "When I read The Sign and the Seal, I couldn't put it down. Graham's investigation and storytelling are completely engrossing. Whenever I meet someone from Ethiopia, I tell them I know they have the Ark of the Covenant, and they smile and seem very proud." Indeed, do they have it, Graham?
 
-[01:04:54] Graham Hancock:  
+[01:04:57] Graham Hancock:  
 Oh yes, I'm quite. I'm quite sure they do. That's why I wrote a 580-page book saying so. Really, the circumstantial evidence is compelling that that's where this extraordinary lost object is. And you know, I think that a reasonable approach to the evidence will lead any sensible person to the conclusion that the Ethiopian claim has an enormous amount of merit to it.
 
-[01:05:22] Art Bell:  
+[01:05:25] Art Bell:  
 Will the world get an opportunity to see it, or will the guards remain where they are?
 
-[01:05:29] Graham Hancock:  
+[01:05:32] Graham Hancock:  
 No, the world will not get an opportunity to see it, and the world was never meant to see the Ark of the Covenant. It's a sacred object and it's a power object, and it's an object that, from its very beginning, has been in the custodianship of a lineage of priests. And since it's been like that for several thousands of years, I think it's probably quite good if it stays that way.
 
-[01:05:56] Art Bell:  
+[01:05:59] Art Bell:  
 All right, first time caller line, you're on the air with Graham Hancock in Great Britain, where are you, please?
 
-[01:06:02] Caller 4:  
+[01:06:05] Caller 4:  
 I'm in Tinley Park, Illinois.
 
-[01:06:04] Art Bell:  
+[01:06:07] Art Bell:  
 All right.
 
-[01:06:05] Caller 4:  
+[01:06:08] Caller 4:  
 And I have a question. It's concerning a paper we mentioned by François Chabas concerning a wand that was used by the ancient Hebrews and Egyptians from the Museum of Art and Archaeology in France. And I was wondering what he thought that wand did.
 
-[01:06:22] Graham Hancock:  
+[01:06:25] Graham Hancock:  
 Sorry, I don't. I didn't mention this paper, and I don't know what you're talking about.
 
-[01:06:27] Art Bell:  
+[01:06:30] Art Bell:  
 Oh, he's talking about a wand. Is that right, caller?
 
-[01:06:31] Caller 4:  
+[01:06:34] Caller 4:  
 Yes. Uh-huh.
 
-[01:06:32] Art Bell:  
+[01:06:35] Art Bell:  
 I guess he is not familiar with it.
 
-[01:06:35] Graham Hancock:  
+[01:06:38] Graham Hancock:  
 I don't know anything about this paper.
 
-[01:06:38] Caller 4:  
+[01:06:41] Caller 4:  
 All right. It was mentioned in one of your books by François Chabas.
 
-[01:06:42] Graham Hancock:  
+[01:06:45] Graham Hancock:  
 Well, maybe I'm not understanding your pronunciation.
 
-[01:06:45] Caller 4:  
+[01:06:48] Caller 4:  
 It was called De la Usage Des Petans of the ancient Hebrews and the Egyptians.
 
-[01:06:53] Graham Hancock:  
+[01:06:56] Graham Hancock:  
 I don't. Give me the name. I really don't understand this name.
 
-[01:06:56] Caller 4:  
+[01:06:59] Caller 4:  
 François Chabas.
 
-[01:06:58] Graham Hancock:  
+[01:07:01] Graham Hancock:  
 François, yes.
 
-[01:07:00] Caller 4:  
+[01:07:03] Caller 4:  
 Chabas, C H A B A S.
 
-[01:07:03] Graham Hancock:  
+[01:07:06] Graham Hancock:  
 Chabas. It doesn't. It doesn't ring a bell. Which book was this in? It was in The Sign and the Seal.
 
-[01:07:08] Caller 4:  
+[01:07:11] Caller 4:  
 Yes.
 
-[01:07:09] Graham Hancock:  
+[01:07:12] Graham Hancock:  
 Oh. Well, I referred to more than 1,000 separate individual sources. You'll have to forgive me for having forgotten one of them.
 
-[01:07:16] Art Bell:  
+[01:07:19] Art Bell:  
 Yeah, that's part of the problem, I guess, of being as prolific as you are.
 
-[01:07:21] Graham Hancock:  
+[01:07:24] Graham Hancock:  
 Well, I wrote The Sign and the Seal eight years ago, and since writing the Sign and the Seal, I've written several other enormous books, and all of these books draw on a huge database. And in fact, that's part of the service that I really try to provide to my readers: is to give them access to all the original sources I used, which in every case runs into well over a thousand. And those are there in the footnotes and the references, and people can follow up those sources themselves. My objective really isn't to provide final answers to people, but to provide intelligent and inquiring people with food for thought to follow their own quest.
 
-[01:07:58] Art Bell:  
+[01:08:01] Art Bell:  
 I would really like to ask you a question, Graham. As a talk show host, I have dealt in this kind of material now for years, and I have made the assessment through thousands, if not tens of thousands, of letters that I receive commenting on my various programs. That the kind of material we are now discussing inevitably makes about 20 percent of the people who write to me very, very angry, and I'm sure that you must get a great deal of correspondence. What percentage would you say reacts in that way?
 
-[01:08:32] Graham Hancock:  
+[01:08:35] Graham Hancock:  
 Well, it's curious. I do get a great deal of correspondence, and it runs into tens of thousands of letters.
 
-[01:08:38] Art Bell:  
+[01:08:41] Art Bell:  
 Yes.
 
-[01:08:39] Graham Hancock:  
+[01:08:42] Graham Hancock:  
 And they keep coming, and the correspondence is almost always very interesting. My one regret is that it's so overwhelming that it's been impossible for me to answer it individually. I just can't deal with the deluge. I find myself I'd spend my whole life writing letters if I did.
 
-[01:08:57] Art Bell:  
+[01:09:00] Art Bell:  
 No, I fully understand,
 
-[01:08:58] Graham Hancock:  
+[01:09:01] Graham Hancock:  
 But the problem is, I have not, to be honest, encountered very significant hostility. In fact, the percentage of hostile letters is so small, such a fraction of one percent, as to be almost negligible. By and large, it's been very very positive. These letters don't tend to be just saying thank you for writing a nice book. They tend to be raising queries and questions, which are exactly what I hope these books would do. But no, not hostility, not anger. That's come exclusively from the academic establishment, and the academic establishment have certainly reacted with hostility and anger to all my books and to the public support that these books get. And that's why I feel this cruise that we're doing is so important because it's the first time ever, the first time ever, that there is going to be a serious debate between orthodox academics. Ed Krupp is a major astronomer. Zahi Hawass, as we all know, who he is, and people like myself and Robert Bauval. The first time that we've actually had the opportunity in public to sit down and debate the big issues, and I'd like to thank Abbas Nadim, the gentleman who first thought of this conference and set it in motion.
 
-[01:10:14] Art Bell:  
+[01:10:17] Art Bell:  
 Yes, indeed, what an incredible concept. Even with all said about Zahi Hawass, and I know that you seem to have a new relationship with him. I noticed when I was there, there are two Dr. Hawasses. One is the Dr. Hawass, who would like to greet you and shepherd you through seeing whatever it is you want to see while you're there, and the other is another Dr. Hawass, who has a very quick flash temper. Would you agree?
 
-[01:10:46] Graham Hancock:  
+[01:10:49] Graham Hancock:  
 Yes, I would agree. I have quite a temper myself, although I'm trying to keep it. I try to keep it under control. But Zahi Hawass is a powerful personality and a charismatic man. Oh yes. He's a great talker, and he has. I have found through my meetings with him in December, which included six hours at the Sphinx and then a very long private discussion afterwards. I found him to be much more open-minded than I imagined him to be when he was just a bogeyman who I hadn't met, and I hadn't encountered his public statements, but I hadn't encountered him as an individual. Encountering him as an individual was a very interesting experience for me. First off, because I've said a lot of hard things about Zahi Hawass over the last couple of years, things which have certainly reached his ears in all manner of shape and form.
 
-[01:11:40] Art Bell:  
+[01:11:43] Art Bell:  
 Well, I believe at one-
 
-[01:11:41] Graham Hancock:  
+[01:11:44] Graham Hancock:  
 He was willing to set that aside and sit down and discuss with me, and we got into quite a hot discussion about the antiquity of the Sphinx and about the meaning of the pyramids.
 
-[01:11:52] Art Bell:  
+[01:11:55] Art Bell:  
 At one time, I believe that he responded to something you said by suggesting that he would have you thrown in a very deep pit and sever your head.
 
-[01:12:03] Graham Hancock:  
+[01:12:06] Graham Hancock:  
 And that wasn't my head. That was Robert Bauval's head. Although Robert Bauval and I stand side by side on all of these issues. But yes, in the period of intense controversy and intense public speaking on these matters, there's no doubt that we said harsh things about Zahi, and Zahi said harsh things about us. And the conclusion we've come to is that this exchange of personal insults is absolutely useless to anybody.
 
-[01:12:34] Art Bell:  
+[01:12:37] Art Bell:  
 Not productive. You're not productive.
 
-[01:12:36] Graham Hancock:  
+[01:12:39] Graham Hancock:  
 Yeah, it's just not productive, and it was actually blocking any step forward in this area. I do feel that the most important development of the last two years was the huge public interest in the matter, and the thousands and thousands, and I can tell you, it was many thousands of letters that were written to Egyptian embassies and to the Egyptian government. I think what these letters did was they made people in Egypt realise the depth of feeling on these matters, and that's why I'm pretty confident that we'll find Egypt much more responsive to our concerns in the future. And this conference is the first sign of that, that at least there's a willingness to sit down and really debate the issues, and to do so in public, not in private.
 
-[01:13:17] Art Bell:  
+[01:13:20] Art Bell:  
 Now I realise that it's a horrible thing to contemplate. However, I think the following is true: because of the State Department, U.S. State Department warnings to Americans not to go to Egypt because of terrorist forecasts, and because they're very hungry over there, and because there is nobody going to Egypt right now, is it not more likely that they would be open to any grand project, properly administered?
 
-[01:13:42] Graham Hancock:  
+[01:13:45] Graham Hancock:  
 Oh, there's no doubt that it's more likely. There's no doubt of that. I think the most important issue in all of this is to be completely honest about human nature, and there's no doubt that the Egyptians are desperate to see tourists return to Egypt.
 
-[01:14:01] Art Bell:  
+[01:14:04] Art Bell:  
 All right,
 
-[01:14:01] Graham Hancock:  
+[01:14:04] Graham Hancock:  
 And realize that this particular debate, this particular issue of the antiquity and meaning of the last surviving wonder of the ancient world, is an issue that really does have a huge resonance in the public all around the world. So, but I see this-I see this as a natural development from what has happened, and it does-it does create the opportunity for a new style of investigation to get underway in Egypt. And certainly, there is a new spirit afoot. And I'd like to repeat, and I can only-I can only repeat my own impression. I have made more than 40 visits to Egypt, and I travelled very extensively in that country. And my honest opinion, following the terrible disaster that happened last year, is that the Egyptian authorities have finally woken up to the necessary security steps that must be taken to protect tourists. If one is going to Egypt as a tourist, I would urge people often as possible to travel independently to Egypt. The large tour group is inevitably a target.
 
-[01:15:11] Art Bell:  
+[01:15:14] Art Bell:  
 Target, yes.
 
-[01:15:12] Graham Hancock:  
+[01:15:15] Graham Hancock:  
 But the individual travelling alone is not a target. And I can't tell you how many Egyptians came up to me in the street. They just came up to me in the street, not knowing me from anybody, and just said sorry. They said we're so so sorry about what happened at the Temple of Hatshepsut last year. I can't. The people of Egypt are devastated by this. It's such a contravention of their traditions and of their genuine warmth and hospitality that were such a thing ever to start again. You can be sure that the people of Egypt themselves would do everything they could to prevent it.
 
-[01:15:48] Art Bell:  
+[01:15:51] Art Bell:  
 I certainly hope so. Wildcard line, you're on the air with Graham Hancock in Great Britain. Where are you, please?
 
-[01:15:53] Caller 5:  
+[01:15:56] Caller 5:  
 Art, this is 50,000 watts of power. KOH in Reno.
 
-[01:15:56] Art Bell:  
+[01:15:59] Art Bell:  
 Reno, Nevada. Yes, sir.
 
-[01:15:57] Caller 5:  
+[01:16:00] Caller 5:  
 Graham, I first I got two quick questions. I'll take an answer on the phone. I agree with what you say about the security of Egypt because the beggars in the streets, and I used to live in Egypt for about a year. We're always glad to see you, and they thank you, and they were glad you were Americans, and they were glad you were there.
 
-[01:16:13] Graham Hancock:  
+[01:16:16] Graham Hancock:  
 Absolutely.
 
-[01:16:14] Caller 5:  
+[01:16:17] Caller 5:  
 My two quick questions are: I'd heard a professor from the university who taught Egyptian history for decades there, and I heard him on a daily basis during my year living there to guide me and give me the education. Two quick questions you couldn't answer, exactly to my liking. One was: Do they have a date now that they settled on when the great pyramids were built.
 
-[01:16:32] Graham Hancock:  
+[01:16:35] Graham Hancock:  
 Well, yes, orthodox Egyptologists haven't changed their position on this throughout the 20th century, and they put the date at around 2,500 BC. A little known study of the mortar that was used to join the blocks together, mortar that contains organic materials and therefore is susceptible to carbon dating, has indicated that this date is incorrect and that the pyramid may be up to a thousand years older than Egyptologists believe it to be. But certainly not 12 and a half thousand years old. That's not indicated by the carbon dating. So what the carbon dating indicates, and I have to stress with carbon dating, you can only date organic materials, and there are organic materials in the mortar. What it indicates is that the Egyptological scenario for the pyramid is completely wrong, but that the pyramid is not twelve and a half thousand years old, and that fits with my own views. I think the pyramid was probably built over a period of several hundred years, about in the fourth millennium BC, rather than in the third millennium BC. But I think that other aspects of the site, particularly the Great Sphinx, especially the Great Sphinx and the massive megalithic temples beside it, are vastly older and do date back twelve and a half thousand years. I think this is a site that's been completely misunderstood by orthodox academics, and that it has tremendous secrets to reveal to us.
 
-[01:17:53] Caller 5:  
+[01:17:56] Caller 5:  
 I tend to agree with you, from what I heard from him. The second question is, the Nile has switched its route of flowing along several places from Luxor to Abu Simbel up through Cairo, has anybody done any soundings and God forbid, like core drillings, within about a mile and a half or so of where they were presently at, and the river where it presently runs, and/or is there some phase now that HAARP could give some locations of any underground buildings or structures like old mine shafts that they can do? I understand
 
-[01:18:20] Graham Hancock:  
+[01:18:23] Graham Hancock:  
 Undoubtedly the case. Aerial surveys are revealing new evidence all the time. I can give you an example of this, not at Giza but at Angkor in Cambodia, where NASA aerial photographs have revealed an evidence, very I mean, convincing, definite evidence of a much earlier layer of construction at Angkor. So Angkor Wat, as it looks today, was built in 1150 A.D., but what this aerial photography has shown is that it stands on top of a much more ancient site, and I think that the same techniques applied to Egypt-and they haven't been applied to Egypt extensively yet-could yield fascinating information. And the old course of the Nile, which in the Giza area is not so different today from how it was many thousands of years ago, is a particularly promising area for excavation.
 
-[01:19:12] Art Bell:  
+[01:19:15] Art Bell:  
 Well, Graham, you know we're rapidly running out of time. Your books, all of them, I take it, now, save the one that you're still writing about Mars at the moment. That's the-
 
-[01:19:21] Graham Hancock:  
+[01:19:24] Graham Hancock:  
 Mars Mystery. It's coming out on June 15th, and I'm going to be travelling in America to talk about that book for two weeks at the end, in the second half of June.
 
-[01:19:30] Art Bell:  
+[01:19:33] Art Bell:  
 Well, in that case, obviously by then we will all be back from the cruise and the great debate, and there would I would hope be another opportunity while you're here in the States to interview you again.
 
-[01:19:42] Graham Hancock:  
+[01:19:45] Graham Hancock:  
 I'd love to do that, Art, because the story of Mars is just the most mysterious story in the solar system, and it tells us so much about ourselves and our predicament on this planet.
 
-[01:19:54] Art Bell:  
+[01:19:57] Art Bell:  
 One last real clincher question: You expressed that you feel there is great danger for Earth and that it is imminent. Do you have any sort of timeline?
 
-[01:20:05] Graham Hancock:  
+[01:20:08] Graham Hancock:  
 Yes, I do. Before the year 2030, it's the fragments of a giant comet. This is what the whole book that I've done on Mars is really focusing on: it's the fragments of a giant comet. The astronomy behind this is absolutely 100% sound. The top academics and what the you see a comet in itself is a relatively for a comet a full comet to hit the Earth is something that doesn't easily happen. But what people don't understand is that when these comets fragment and when you have a giant comet which is 400 kilometres across fragmenting, then these fragments spread out along the whole of the orbit of the original comet and they create a much bigger target for the Earth to collide with. And the evidence is that we have a 30 kilometre fragment of comet on an Earth crossing orbit which will hit us before the year 2030 unless we do something about it.
 
-[01:20:56] Art Bell:  
+[01:20:59] Art Bell:  
 Kind of like a sawed-off shotgun, Graham. We're out of time.
 
-[01:20:59] Graham Hancock:  
+[01:21:02] Graham Hancock:  
 Yes, nice to talk to you.
 
-[01:21:00] Art Bell:  
+[01:21:03] Art Bell:  
 I will see you in Alaska in May.
 
-[01:21:03] Graham Hancock:  
+[01:21:06] Graham Hancock:  
 Looking forward to it.
 
-[01:21:04] Art Bell:  
+[01:21:07] Art Bell:  
 Take care, my friend.
 
-[01:21:05] Graham Hancock:  
+[01:21:08] Graham Hancock:  
 Thank you. Bye bye.
 
-[01:21:06] Art Bell:  
+[01:21:09] Art Bell:  
 Bye bye. That's Graham Hancock. I'm Art Bell. This is Coast to Coast AM.
