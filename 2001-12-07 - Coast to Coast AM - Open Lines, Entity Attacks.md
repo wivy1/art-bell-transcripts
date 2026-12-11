@@ -1276,13 +1276,19 @@ And from the corner of my room, inside of the vent that the heater comes from, I
 Yeah, yeah. You know, both open closet doors and vents which lead into cavernous areas connected to each other have got to be breeding grounds for crap like this. But anyway, so it came out the vent.
 
 [01:11:25] Caller 12:  
-It came out the vent. I tried to think that maybe it was just my imagination. I grabbed my hands. I pulled my hands up. And it became larger, like a huge moving ink blot, and started to like. Well, it didn't. But the room, I noticed a smell, and I became nervous. And I tried to get up. I couldn't. It became larger, and it hovered over me. I became completely frightened, more fear than anything I'd ever experienced. I tried to move. I looked. I could barely move my head. Over. I couldn't move my arms. I saw it growing larger and larger. I closed my eyes. It began to press me like into my bed. I tried to scream. Gurgles came through my throat. My grandparents were down the hall. There was no way they could hear me. Gurgles when I tried to scream. I was pressed into my bed.
+It came out the vent. I tried to think that maybe it was just my imagination. I grabbed my hands. I pulled my hands up. And it became larger, like a huge moving ink blot, and started to like. Well, it didn't. But the room, I noticed a smell, and I became nervous. And I tried to get up. I couldn't. It became larger, and it hovered over me. I became completely frightened, more fear than anything I'd ever experienced. I tried to move. I looked. I could barely move my head. Over. I couldn't move my arms. I saw it growing larger and larger. I closed my eyes. It began to press me like into my bed. I tried to scream. Gurgles came through my throat. My grandparents were down the hall. There was no way they could hear me. Gurgles when I tried to scream.
+
+[01:12:18] Art Bell:  
+Mm-hmm.
+
+[01:12:19] Caller 12:  
+I was pressed into my bed.
 
 [01:12:20] Art Bell:  
-You mean a scream? A scream turned into a nothing more than
+You mean a scream? A scream turned into a- nothing more than a gurgle?
 
 [01:12:24] Caller 12:  
-I could. I couldn't even get a breath out. It was so intense, and I couldn't believe this was happening to me. Instantly, like the last caller who said that he prayed to Jesus and he tried to get something, nothing happened. Well, that wasn't the case for me. I prayed to Jesus and I prayed to the Lord and I asked them to cast whatever it was out of my room, and it took no longer than ten. It felt like an hour, and it smelled. It smelled really bad. Like rotten eggs.
+I could- I couldn't even get a breath out. It was so intense, and I couldn't believe this was happening to me. Instantly, like the last caller who said that he prayed to Jesus and he tried to get something, nothing happened. Well, that wasn't the case for me. I prayed to Jesus and I prayed to the Lord and I asked them to cast whatever it was out of my room, and it took no longer than ten. It felt like an hour, and it smelled. It smelled really bad. Like rotten eggs.
 
 [01:12:53] Art Bell:  
 Like rotten eggs. Okay, well, we're going to dub that one the Mister Hinky Monster. It hovered over him, and it was foul. That's actually scary stuff, you know. I mean, it's really scary stuff. What are these things? What are these things? West of the Rockies, you're on the air. Hello.
@@ -1318,13 +1324,19 @@ Okay. When I was about eight, probably about eight years old, I remember I was a
 So, if I'd been on the bottom bunk, I would have seen this giant indentation forming, right, as it pressed toward me.
 
 [01:14:56] Caller 13:  
-And you would have also heard the thump that came when I bounced off the bed and hit the ceiling directly from it, and
+Yeah, you probably would've.
+
+[01:14:57] Art Bell:  
+Uh-hm. All right.
+
+[01:14:57] Caller 13:  
+And you would have also heard the thump that came when I bounced off the bed and hit the ceiling directly from it, and-
 
 [01:15:04] Art Bell:  
-You hit the ceiling
+You hit the ceiling?
 
 [01:15:06] Caller 13:  
-Because it was really close to the ceiling, anyways. And it was a pretty bouncy mattress, but when it pushed me, and I bounced, and I hit the ceiling.
+I hit the ceiling because it was really close to the ceiling, anyways. And it was a pretty bouncy mattress, but when it pushed me, and I bounced, and I hit the ceiling.
 
 [01:15:13] Art Bell:  
 Yeah.
@@ -1717,7 +1729,7 @@ Oh no! Again, I remember I used to be a assistant pastor in the church.
 Right.
 
 [01:32:21] Caller 16 (Paul):  
-Had stuff under the heart. I heard many, many stories in the church. I went to a with Catholic. I'm sorry, what's called those guys?
+Had to stop 'cause of the heart. I heard many, many stories in the church. I went to a- with Catholic, uh, past- um, I'm sorry, what do you call those guys? I'm-
 
 [01:32:37] Art Bell:  
 Could have been a bishop.
@@ -1960,10 +1972,16 @@ And so I guess that accounts for a lot of it. I wonder why she, though, with her
 Well, hers was more in the healing arts. She was she could heal with anything. She had a lot of the used a lot of the Indian ways to heal.
 
 [01:42:35] Art Bell:  
-But why would she been attracted to such a mean man? Have you?
+But why would she have been attracted to such a mean man? Have you ever-
 
 [01:42:40] Caller 18 (Mary):  
-I'm not sure. I think it was she was her second husband, and he promised to take care of her and her family, and treat her kids as if they were his own. But he didn't. Well, actually, he did too, I guess, because he was equally cruel.
+I'm not sure.
+
+[01:42:41] Art Bell:  
+Uh-huh.
+
+[01:42:41] Caller 18 (Mary):  
+I think it was- she was her second husband, and he promised to take care of her and her family, and treat her kids as if they were his own. But he didn't. Well, actually, he did too, I guess, because he was equally cruel.
 
 [01:42:57] Art Bell:  
 Equally cruel.

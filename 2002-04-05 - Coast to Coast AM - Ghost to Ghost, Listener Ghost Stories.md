@@ -7,7 +7,7 @@
 Coast to coast with Art Bell on KOMO AM 1000, Voice of the Northwest.
 
 [00:00:52] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon. For here it is a my time zone is a Friday night, Saturday morning. The darkness surrounds us, and once again we meet here to do a program called Ghost to Ghost AM. Going to be an interesting night, I'm sure. And let me sort of lay down what it is we're going to do tonight. Sort of unlike any other program we do in a lot of ways. All we do is tell ghost stories all night long. Now I'm not going to bar any that are not of a high caliber, but I am going to say that number one, I have found there are many many attack stories, actual physical attack stories. So I'm particularly interested in those. You might even call them entity attacks, and I'm not sure there's any difference between entity and ghost. You know, when you really think about it, we don't know what all these things are, anyway. Do we? I mean, we really don't. We don't know if these are human beings. Apparently, in some cases, they are human beings, or at least once were human beings. Correct? We don't. These entities, we don't know for sure. We sort of lumped them all into one category and call them ghosts. For any physical, actual physical attack stories, I would be extremely interested in tonight. I've been getting an awful lot of them lately. A next item, straight up on my website. If you'll head up there tonight, there are several interesting photographs, which I will describe a couple of. I think couple not so interesting, and then a couple that are downright jaw droppers. The first one, it's under you know what's new. First item under What's New, Ghost to Ghost photos. Click on that, and it shows some water, and in the water you can clearly see a face. You know, water tumbling, and you can see a face. No question about it, face there. But I don't know how impressed with that I am. And in fact, we've got another fire picture with another face, and you seem to be able to. I'll tell you what impresses me. The second one down. Oh my God, the second one down. This just went up on the website, and I'm not going to get over this one. Leave me for a while. The photograph was taken at my grandmother's house. It says about a year ago in Williamsburg, Virginia, I was setting up a new computer, taking a test picture with a QuickCam, and then came, that came with it. I saved the file in an attempt to show my grandmother how to use a computer, saving files and stuff. I really didn't see what was in the picture until a couple of weeks later, when I was installing new software. What do you think it is? By the way, the evening this picture was taken, my grandmother's neighbor passed away from natural causes. And when you see this photograph, if you don't, I you know I recommend if you scare easily that you don't go look at the second photograph down. There's a picture, a clear picture of the living room, and there's a woman coming through the door. She's embedded in the door itself. She's actually in, and I've always wondered about this. You know, you have people tell you stories, right, about entities or ghosts that pass through walls, ceilings, windows, closed windows, that kind of thing. But rarely do you ever get what we've got right here. And what I've got right here is a photograph of an entity, either actually in the door or passing through the door. Damnedest picture you ever saw. I'll tell you, incredible. Then below that is a fire picture with a clear face in it. You know, a clear face. Again, that goes, you know, as a good friend of mine would say, in my gray box. And then down below that, it's another oh my god jaw dropper. This photograph. Oh God. The image I'm sending you is an unretouched photo taken in 1980 in Louisville, Kentucky. The subject in the chair is my cousin. His face blurred to protect him. My brother took the picture. He passed away 11/11/97. I was not present when the photo was taken. In the 20 plus years since the photo was taken, I'm asked over and over again if they used some sort of trick to get the image. The answer always was and remains no to this day. Look closely at the helmet resting on the table. The subject in the chair was recovering from a bad motorcycle accident. Well, let me tell you, folks. The subject, when you look at the helmet, which just happens to be sitting on a table by a Walkman, it's a white helmet with a black a visor, a full visor, and inside the visor is the picture of the accident victim. No, I shouldn't say picture. I should say I understand. He says it still makes me uneasy. We've got a number of other photographs up there, and we are always on a hunt for good ghost photographs. And tonight is no, will not be any different. So, if you have a first class ghost photograph, send it to `webmaster@artbell.com` right now, and it may well end up on the web tonight. Keith will have the honor of sorting through them. We generally don't take what are called smoke pictures, just because they are too so subjective. You know, I it's in my gray basket. Borrowed that from a good friend up north. Gray basket. It's good. It's a good item. A gray basket. Where you put things that you know are sort of maybe interesting, but it only kind of goes that far. So that's where we would. I would put a lot of smoke photographs of ghosts. But when I start seeing one of a woman in the middle of a door, in the middle of going through a closed door, I guess I should have said that for those of you who don't have computers, the door was closed. The woman's in the center of the closed door. This is a chiller. No question about it. All right. So we're doing ghost to ghost. So I'm going to be looking for the very best of the ghost stories out there tonight. And it's just the two of us. So, if you have never told this, and look, I do. Leave me understand that a lot of you are hesitant to come forward with stories, and I would be too under normal circumstances. But you know, circumstances are beginning to change, and people are beginning to come forward with things now that they never would before. So, all I can say is join the crowd. I would like to let's get some official stuff done here. Welcome WMMV in Cocoa Beach, Florida. Well, actually, Cocoa, Melbourne, Florida, 1350 on the dial. They have been our affiliate. They are now joined by their sister WMMB, as in boy, in Melbourne, Florida, 1240 on the dial. So, in order to better cover Melbourne, we are now available on two places in the dial. On the dial, which seems somewhat piggish, but I guess there is a sort of an overlapping coverage area owned by the same people, so it's all pretty cool. The GM there is Barbara Latham. PD there is Larry Brewer. Welcome to the network. It's an interesting night for you to be joining this program. Believe me. And then I would like to add this as well. This is kind of neat. I think this is very cool. Whether or not you know it, this program is carried on the island of Guam. Very happy to be on in Guam, and we've been on now in Guam for better than a year, I think, year and a half. I don't even, I don't know, long time. And I got an email from KGUM AM in Guam a little while ago, and it simply says, " Hey, Art, I work at KGUM AM, News Talk K57 on the island of Guam in the Pacific. We will be running your Ghost to Ghost show live on our station this weekend. Normally, doesn't run live because of the time difference. Oh, there's a real monster of a time difference, all right. When your Ghost to Ghost show runs live here, it's going to be 4 to 8 p.m. Saturday afternoon, April 6. He says Guam is very unique when it comes to ghost stories. We have stories that'll blow you away. News Talk K57 is running the show live to give the people of Guam the opportunity to call in and share their stories with you and your listeners. So, hopefully, you'll get some calls from Guam talking about the white lady. That's from Terry Joe in production at KGUM. Now, yes, indeed. What is the white lady? And at any rate, for those of you on Guam, I don't know what to tell you. You can try. I don't. I don't know what category you fall under, but I think you can use the international line in Guam. Let's see if you can. The international line is. You can call the AT&T operator. One way to do it, and or dial 1-800-893-0903. That's 1-800-893-0903. Now, I doubt that the phone company would you know put you in under west of the Rockies because they could even put you in under east of the Rockies. They're across the date line, so see if actually if you're across the date line, then you probably. Be no. You wouldn't, would you? Be east? No, you wouldn't be east of the Rockies. See, so I don't know what you are. At any rate, try the international line. That's what I would say if you're on Guam and want to get through and know anything about this white lady, or have had any experience. 1-800-893-0903. Now I've got a couple of stories for you that I've received an email that I'll sort of drop in as we go this morning. But make no mistake about it, I am interested in hearing the stories that you would not tell anybody else. I am particularly exceedingly interested in actual physical attack stories. Just been getting those left and right. So many suddenly, so many. You know, you would think that a ghost or an entity, right, couldn't really physically attack anybody because they don't have physical presence in this dimension. You see, there. I mean, what the hell do I really know? I don't know that. I mean, maybe they can manifest physically in this dimension. I really don't know. In fact, I guess you would almost have to say that because you get so many physical attack stories. And to attack, you've got to manifest in some way other than your misty self, right? I don't mean to be flippant, but you've got to get some sort of physical presence to be able to batter somebody around, scratch somebody. Some of the craziest stories you've ever heard. Anyway, that's what we're all about tonight. That's really good stuff for a night like this, isn't it? Hey, listen, they have been gone now for months and months. We have not had this super agent radio, and I'm here tonight to offer you. Well, after months, finally we have this shipment in. But guess what? This shipment is the last shipment of super agent radios that will ever come from South Africa. Now that's going to make these collectors' items will make them collectors' items as this technology continues. This, of course, is right now at the top of the technology. I mean, this is incredible radio. I just wanted to let you know that you could be, you know, buying a special item here. AM, FM, short wave. That's right. AM, FM, and short wave. That's pretty big news right there, right? Ah, ten continuous bands of short wave on this radio, and it carries its own power. It's got a crank on the side. You turn that crank for thirty seconds, and the radio, and then this wonderful LED light that recesses into the radio and comes out on a tinsel cord. Both of them, the radio operates on at full room volume. Just cranking. Thirty seconds, folks. For thirty minutes, the radio operates at full room volume, and the light stays on. So, it's kind of like the best emergency radio ever made, or you can use it every single day. They're $129.95, $129.95. C. Crane will donate $10 from the sale of every Freeplay Super Bejind to the Freeplay Foundation to benefit the people of South Africa. And this is the final shipment of the original South African radios, folks. This is it. Call the C. Crane Company on Saturday. Yes, they're open nine five at 1-800-522-8863. That's 1-800-522-8863. On the web, of course, at `ccradio.com`. `Ccradio.com`. Now, imagine erasing ten years of your life in ten weeks. In ten weeks, you're going to feel ten years younger. Try and imagine that. You actually can't, of course, because you have aged one day at a time, and you will have no idea what a ten-year jump would be like unless you try. Human growth hormone, HGH. Curious about it? I bet you are. It's safe. Now, that would be you know what everybody would first ask: Is it safe? Right. Well, it's safe because it's not the injectable kind of human growth hormone. It is your own body generating more of its own HGH, so it's your own HGH. And safe. Oh my! You know, after the ten years of feeling younger in just ten weeks, then actual physical, measurable changes begin. Everything you would associate with getting younger: better sex, better vision, a better hearing, a better memory, improved cholesterol profile, regeneration of heart, lungs, liver, kidneys, mood elevation, stronger bones. I could go through a whole list, but it's really everything that you associate with getting younger begins to happen. It's about $33 a month, if you would like to try it. That compares to say a hundred bucks for other competitive products, but that's a good price. And oh, gee, if it does half of what I say, right? And it does. So, call Great American Products. Oh, we'll throw in a twenty-dollar value book with your first order, so you can read about the changes going on in your body. The number is 1-800-557-4627. Great American Products at 1-800-557-4627. All right, just a couple of fair quickies here. You know, I'm inundated with stories, of course, and I just plucked a couple of the more recent ones from my email, and they're pretty good. Just to give you a little background, I'm currently a graduate student, and I live in an apartment by myself in a building which houses many other students in my program. About two months ago, I woke in the early morning to see someone kneeling beside my bed, staring at me. I could see the outline, a smoking outline of a man, almost transparent, with an expressionless face. To my disbelief, I closed and opened my eyes repeatedly, thinking that I must have been dreaming. Only I continued to see the figure kneeling and staring at me, frightened, I threw two quick punches at my intruder's head. I have a black belt in karate. Only see my fists and arms pass straight through this entity as it slowly drifted back into the night. Obviously, I was frightened and confused. Was I dreaming? Earlier this week, I was again awakened in the middle of the night by someone or something grabbing at my wrist. So I shot up in bed and again saw the smoking outline of my visitor. This time, it was holding my arm and staring directly at me. No time to react as the figure slowly, simply faded into the dark again. Was I dreaming? Convinced this might all be in my head, I only told two of my closest friends about the ordeal. That was until last night. You see, I was at a school function, sitting with many of my fellow students when the conversation turned to the supernatural. That's when one of my classmates embarrassingly admitted that he and his roommate believe there is an entity visiting their apartment. Though they haven't seen the ghost, apparently their visitor makes itself known by moving objects around the apartment and knocking other items over. Couldn't believe what I heard. Turned white as chills ran down my spine. You must understand, Art. The two students who told us that story, lived in the apartment across the hall, directly across the hall from mine. I don't know if I'm going to have time to get this in or not. It's from a police officer. Now he says, " Here's my ghost story." Art, I'm a cop. When I was 13, we lived in an old church parsonage on the Saline Sioux County line in Nebraska. The church and the small country cemetery was just south of the house. My bedroom was on the southwest corner of the house. One November night near Thanksgiving, I had just turned out the light from reading. It was an air full moon out. I could see the church and cemetery like daylight. I lay back in my bed, which was inches from the door. As was the light switch, was facing the door. When I heard footsteps coming up the stairs, I assumed it was my dad. It was not unusual for him to check on me. I like to stay up. He admonished me to get to sleep. I'd step and read. I heard steps coming closer. Feigned sleep, but kept my eyes partly open. As the steps entered my room, I saw not my dad but a shadowy figure, tall, male, no features. I repeat, no features. It had a white collar. The moon, a light in my room, almost like a nightlight. Should have been able to see any face that was there, but it was just a shadow. I about filled my drawers. I walked toward the window, stood there as if looking at the church. It was a solid figure as the moonlight didn't shine through it. It turned, started back toward the door. Now, me, I pulled the covers over my head and shook until I fell asleep. Several years later, when I was an adult, my dad and I were driving about having Barbie Bops. We drove by the house, the church. I asked dad if anything strange ever happened there. My dad told me this story when he was when it was cold. Often when it was cold, we'd shut the sliding doors to the large parlor so we wouldn't have to heat it. Dad would often wake to pounding on the sliding doors as they were taped shut. He actually, on occasion, would see the doors move as they were pounded on. You know the old you see it in the movies, right? Boom, boom, boom, door bosing, that kind of thing. I was going to, it just goes on and on. In other words, his dad had seen the same thing. I'm just, I'm. There's not going to be enough time for me to finish the story, but there's another case you see of an independent confirmation. Hey, as I said earlier, a lot of people think you know they see these things, they experience these things, and they don't want to talk about them for obvious reasons and because somebody's a you know you're afraid somebody will think you're nuts, right? Well, you're not nuts, and so tonight you will hear stories, and we're about to go to the phones from people who I can assure you, most of them are not nuts. Now, of course, it's going to be a few, but most of them are not nuts at all. What's happening is real.
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon. For here it is a my time zone is a Friday night, Saturday morning. The darkness surrounds us, and once again we meet here to do a program called Ghost to Ghost AM. Going to be an interesting night, I'm sure. And let me sort of lay down what it is we're going to do tonight. Sort of unlike any other program we do in a lot of ways. All we do is tell ghost stories all night long. Now I'm not going to bar any that are not of a high caliber, but I am going to say that number one, I have found there are many many attack stories, actual physical attack stories. So I'm particularly interested in those. You might even call them entity attacks, and I'm not sure there's any difference between entity and ghost. You know, when you really think about it, we don't know what all these things are, anyway. Do we? I mean, we really don't. We don't know if these are human beings. Apparently, in some cases, they are human beings, or at least once were human beings. Correct? We don't. These entities, we don't know for sure. We sort of lumped them all into one category and call them ghosts. For any physical, actual physical attack stories, I would be extremely interested in tonight. I've been getting an awful lot of them lately. A next item, straight up on my website. If you'll head up there tonight, there are several interesting photographs, which I will describe a couple of. I think couple not so interesting, and then a couple that are downright jaw droppers. The first one, it's under you know what's new. First item under What's New, Ghost to Ghost photos. Click on that, and it shows some water, and in the water you can clearly see a face. You know, water tumbling, and you can see a face. No question about it, face there. But I don't know how impressed with that I am. And in fact, we've got another fire picture with another face, and you seem to be able to. I'll tell you what impresses me. The second one down. Oh my God, the second one down. This just went up on the website, and I'm not going to get over this one. Leave me for a while. The photograph was taken at my grandmother's house. It says about a year ago in Williamsburg, Virginia, I was setting up a new computer, taking a test picture with a QuickCam, and then came, that came with it. I saved the file in an attempt to show my grandmother how to use a computer, saving files and stuff. I really didn't see what was in the picture until a couple of weeks later, when I was installing new software. What do you think it is? By the way, the evening this picture was taken, my grandmother's neighbor passed away from natural causes. And when you see this photograph, if you don't, I you know I recommend if you scare easily that you don't go look at the second photograph down. There's a picture, a clear picture of the living room, and there's a woman coming through the door. She's embedded in the door itself. She's actually in, and I've always wondered about this. You know, you have people tell you stories, right, about entities or ghosts that pass through walls, ceilings, windows, closed windows, that kind of thing. But rarely do you ever get what we've got right here. And what I've got right here is a photograph of an entity, either actually in the door or passing through the door. Damnedest picture you ever saw. I'll tell you, incredible. Then below that is a fire picture with a clear face in it. You know, a clear face. Again, that goes, you know, as a good friend of mine would say, in my gray box. And then down below that, it's another oh my god jaw dropper. This photograph. Oh God. The image I'm sending you is an unretouched photo taken in 1980 in Louisville, Kentucky. The subject in the chair is my cousin. His face blurred to protect him. My brother took the picture. He passed away 11/11/97. I was not present when the photo was taken. In the 20 plus years since the photo was taken, I'm asked over and over again if they used some sort of trick to get the image. The answer always was and remains no to this day. Look closely at the helmet resting on the table. The subject in the chair was recovering from a bad motorcycle accident. Well, let me tell you, folks. The subject, when you look at the helmet, which just happens to be sitting on a table by a Walkman, it's a white helmet with a black a visor, a full visor, and inside the visor is the picture of the accident victim. No, I shouldn't say picture. I should say I understand. He says it still makes me uneasy. We've got a number of other photographs up there, and we are always on a hunt for good ghost photographs. And tonight is no, will not be any different. So, if you have a first class ghost photograph, send it to `webmaster@artbell.com` right now, and it may well end up on the web tonight. Keith will have the honor of sorting through them. We generally don't take what are called smoke pictures, just because they are too so subjective. You know, I it's in my gray basket. Borrowed that from a good friend up north. Gray basket. It's good. It's a good item. A gray basket. Where you put things that you know are sort of maybe interesting, but it only kind of goes that far. So that's where we would. I would put a lot of smoke photographs of ghosts. But when I start seeing one of a woman in the middle of a door, in the middle of going through a closed door, I guess I should have said that for those of you who don't have computers, the door was closed. The woman's in the center of the closed door. This is a chiller. No question about it. All right. So we're doing ghost to ghost. So I'm going to be looking for the very best of the ghost stories out there tonight. And it's just the two of us. So, if you have never told this, and look, I do. Leave me understand that a lot of you are hesitant to come forward with stories, and I would be too under normal circumstances. But you know, circumstances are beginning to change, and people are beginning to come forward with things now that they never would before. So, all I can say is join the crowd. I would like to let's get some official stuff done here. Welcome WMMV in Cocoa Beach, Florida. Well, actually, Cocoa, Melbourne, Florida, 1350 on the dial. They have been our affiliate. They are now joined by their sister WMMB, as in boy, in Melbourne, Florida, 1240 on the dial. So, in order to better cover Melbourne, we are now available on two places in the dial. On the dial, which seems somewhat piggish, but I guess there is a sort of an overlapping coverage area owned by the same people, so it's all pretty cool. The GM there is Barbara Latham. PD there is Larry Brewer. Welcome to the network. It's an interesting night for you to be joining this program. Believe me. And then I would like to add this as well. This is kind of neat. I think this is very cool. Whether or not you know it, this program is carried on the island of Guam. Very happy to be on in Guam, and we've been on now in Guam for better than a year, I think, year and a half. I don't even, I don't know, long time. And I got an email from KGUM AM in Guam a little while ago, and it simply says, " Hey, Art, I work at KGUM AM, News Talk K57 on the island of Guam in the Pacific. We will be running your Ghost to Ghost show live on our station this weekend. Normally, doesn't run live because of the time difference. Oh, there's a real monster of a time difference, all right. When your Ghost to Ghost show runs live here, it's going to be 4 to 8 p.m. Saturday afternoon, April 6. He says Guam is very unique when it comes to ghost stories. We have stories that'll blow you away. News Talk K57 is running the show live to give the people of Guam the opportunity to call in and share their stories with you and your listeners. So, hopefully, you'll get some calls from Guam talking about the white lady. That's from Terry Joe in production at KGUM. Now, yes, indeed. What is the white lady? And at any rate, for those of you on Guam, I don't know what to tell you. You can try. I don't. I don't know what category you fall under, but I think you can use the international line in Guam. Let's see if you can. The international line is. You can call the AT&T operator. One way to do it, and or dial 1-800-893-0903. That's 1-800-893-0903. Now, I doubt that the phone company would you know put you in under west of the Rockies because they could even put you in under east of the Rockies. They're across the date line, so see if actually if you're across the date line, then you probably. Be no. You wouldn't, would you? Be east? No, you wouldn't be east of the Rockies. See, so I don't know what you are. At any rate, try the international line. That's what I would say if you're on Guam and want to get through and know anything about this white lady, or have had any experience. 1-800-893-0903. Now I've got a couple of stories for you that I've received an email that I'll sort of drop in as we go this morning. But make no mistake about it, I am interested in hearing the stories that you would not tell anybody else. I am particularly exceedingly interested in actual physical attack stories. Just been getting those left and right. So many suddenly, so many. You know, you would think that a ghost or an entity, right, couldn't really physically attack anybody because they don't have physical presence in this dimension. You see, there. I mean, what the hell do I really know? I don't know that. I mean, maybe they can manifest physically in this dimension. I really don't know. In fact, I guess you would almost have to say that because you get so many physical attack stories. And to attack, you've got to manifest in some way other than your misty self, right? I don't mean to be flippant, but you've got to get some sort of physical presence to be able to batter somebody around, scratch somebody. Some of the craziest stories you've ever heard. Anyway, that's what we're all about tonight. That's really good stuff for a night like this, isn't it? Hey, listen, they have been gone now for months and months. We have not had this super agent radio, and I'm here tonight to offer you. Well, after months, finally we have this shipment in. But guess what? This shipment is the last shipment of super agent radios that will ever come from South Africa. Now that's going to make these collectors' items will make them collectors' items as this technology continues. This, of course, is right now at the top of the technology. I mean, this is incredible radio. I just wanted to let you know that you could be, you know, buying a special item here. AM, FM, short wave. That's right. AM, FM, and short wave. That's pretty big news right there, right? Ah, ten continuous bands of short wave on this radio, and it carries its own power. It's got a crank on the side. You turn that crank for thirty seconds, and the radio, and then this wonderful LED light that recesses into the radio and comes out on a tinsel cord. Both of them, the radio operates on at full room volume. Just cranking. Thirty seconds, folks. For thirty minutes, the radio operates at full room volume, and the light stays on. So, it's kind of like the best emergency radio ever made, or you can use it every single day. They're $129.95, $129.95. C. Crane will donate $10 from the sale of every Freeplay Super Bejind to the Freeplay Foundation to benefit the people of South Africa. And this is the final shipment of the original South African radios, folks. This is it. Call the C. Crane Company on Saturday. Yes, they're open nine five at 1-800-522-8863. That's 1-800-522-8863. On the web, of course, at `ccradio.com`. `Ccradio.com`. Now, imagine erasing ten years of your life in ten weeks. In ten weeks, you're going to feel ten years younger. Try and imagine that. You actually can't, of course, because you have aged one day at a time, and you will have no idea what a ten-year jump would be like unless you try. Human growth hormone, HGH. Curious about it? I bet you are. It's safe. Now, that would be you know what everybody would first ask: Is it safe? Right. Well, it's safe because it's not the injectable kind of human growth hormone. It is your own body generating more of its own HGH, so it's your own HGH. And safe. Oh my! You know, after the ten years of feeling younger in just ten weeks, then actual physical, measurable changes begin. Everything you would associate with getting younger: better sex, better vision, a better hearing, a better memory, improved cholesterol profile, regeneration of heart, lungs, liver, kidneys, mood elevation, stronger bones. I could go through a whole list, but it's really everything that you associate with getting younger begins to happen. It's about $33 a month, if you would like to try it. That compares to say a hundred bucks for other competitive products, but that's a good price. And oh, gee, if it does half of what I say, right? And it does. So, call Great American Products. Oh, we'll throw in a twenty-dollar value book with your first order, so you can read about the changes going on in your body. The number is 1-800-557-4627. Great American Products at 1-800-557-4627. All right, just a couple of fair quickies here. You know, I'm inundated with stories, of course, and I just plucked a couple of the more recent ones from my email, and they're pretty good. Art, just to give you a little background, I'm currently a graduate student, and I live in an apartment by myself in a building which houses many other students in my program. About two months ago, I woke in the early morning to see someone kneeling beside my bed, staring at me. I could see the outline, a smoky outline of a man, almost transparent, with an expressionless face. To my disbelief, I closed and opened my eyes repeatedly, thinking that I must have been dreaming. Only I continued to see the figure kneeling and staring at me. Frightened, I threw two quick punches at my intruder's head (I have a black belt in karate), only to see my fists and arms pass straight through this entity as it slowly drifted back into the night. Obviously, I was frightened and confused. Was I dreaming? Earlier this week, I was again awakened in the middle of the night by someone or something grabbing at my wrist. So I shot up in bed and again saw the smoky outline of my visitor. This time, it was holding my arm and staring directly at me. No time to react as the figure slowly, simply faded into the dark again. Was I dreaming? Convinced this might all be in my head, I only told two of my closest friends about the ordeal. That was until last night. You see, I was at a school function, sitting with many of my fellow students when the conversation turned to the supernatural. That's when one of my classmates embarrassingly admitted that he and his roommate believe there is an entity visiting their apartment. Though they haven't seen the ghost, apparently their visitor makes itself known by moving objects around the apartment and knocking other items over. Couldn't believe what I heard. Turned white as chills ran down my spine. You must understand, Art. The two students who told us that story, lived in the apartment across the hall, directly across the hall from mine. I don't know if I'm going to have time to get this in or not. It's from a police officer. Now he says, " Here's my ghost story." Art, I'm a cop. When I was 13, we lived in an old church parsonage on the Saline-Seward County line in Nebraska. The church and the small country cemetery was just south of the house. My bedroom was on the southwest corner of the house. One November night near Thanksgiving, I had just turned out the light from reading. It was a near-full moon out. I could see the church and cemetery like daylight. I lay back in my bed, which was inches from the door. As was the light switch, was facing the door. When I heard footsteps coming up the stairs, I assumed it was my dad. It was not unusual for him to check on me. I like to stay up. He'd admonish me to get to sleep. I'd stay up and read. I heard steps coming closer. Feigned sleep, but kept my eyes partly open. As the steps entered my room, I saw not my dad but a shadowy figure, tall, male, no features. I repeat, no features. It had a white collar. The moonlight in my room, almost like a nightlight. Should have been able to see any face that was there, but it was just a shadow. I about filled my drawers. I walked toward the window, stood there as if looking at the church. It was a solid figure as the moonlight didn't shine through it. It turned, started back toward the door. Now, me, I pulled the covers over my head and shook until I fell asleep. Several years later, when I was an adult, my dad and I were driving about having Barbie Bops. We drove by the house, the church. I asked dad if anything strange ever happened there. My dad told me this story when he was when it was cold. Often when it was cold, we'd shut the sliding doors to the large parlor so we wouldn't have to heat it. Dad would often wake to pounding on the sliding doors. They were taped shut. He actually, on occasion, would see the doors move as they were pounded on. You know the old- you see it in the movies, right? Boom, boom, boom. Door bows in, that kind of thing. I was going to- it just goes on and on. In other words, his dad had seen the same thing. I'm just- there's not going to be enough time for me to finish this story, but there's another case you see of an independent confirmation. Hey, as I said earlier, a lot of people think you know they see these things, they experience these things, and they don't want to talk about them for obvious reasons and because somebody's a you know you're afraid somebody will think you're nuts, right? Well, you're not nuts, and so tonight you will hear stories, and we're about to go to the phones from people who I can assure you, most of them are not nuts. Now, of course, it's going to be a few, but most of them are not nuts at all. What's happening is real.
 
 [00:29:18] Ross Mitchell:  
 Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -37,13 +37,19 @@ Well, I was. Let's see. I was doing an antique show in Texas, and on the way bac
 Right.
 
 [00:34:34] Caller 1:  
-And so she was taking me on like a tour that most people don't go on, showing me interesting stuff. And she goes, " Oh, I got to show you this. I got to show you this. It's the LeBeau Plantation House. We drove by it, and it's owned by a fairly famous sugar company. Any grocery store that you would go into, you'd see sugar packages. So they ended up buying up this plantation and the property next. Right. And it's all boarded up. Place looks real spooky and everything like that. She starts telling me the stories about this, and the first thing that I said after she started telling me this is, " We have got to go in there. We've got." And she started laughing, going, " Ever since I moved here, I've been waiting for you to get down here because I've been wanting to see this."
+And so she was taking me on like a tour that most people don't go on, showing me interesting stuff. And she goes, "Oh, I got to show you this. I got to show you this. It's the LeBeau Plantation House." We drove by it, and it's owned by a fairly famous sugar company. Any grocery store that you would go into, you'd see sugar packages. So they ended up buying up this plantation and the property next.
+
+[00:34:54] Art Bell:  
+Right.
+
+[00:34:55] Caller 1:  
+And it's all boarded up. Place looks real spooky and everything like that. She starts telling me the stories about this, and the first thing that I said after she started telling me this is, "We have got to go in there. We've got-" And she started laughing, going, "Ever since I moved here, I've been waiting for you to get down here because I've been wanting to sneak in."
 
 [00:35:10] Art Bell:  
 So in other words, you would intentionally go into such an environment.
 
 [00:35:14] Caller 1:  
-Crazy as it sounds, yes.
+As crazy as it sounds, yes.
 
 [00:35:17] Art Bell:  
 Okay, fine. So you and who went?
@@ -70,37 +76,67 @@ Well, I'd rather just kind of get to what happened.
 Okay. Well, we sneak. We go behind VFW Hall, which is back behind this place, and we got to go a roundabout way to sneak over the fence and this that and the other, and it's kind of like right out of an X Files episode, you know, going through sugar tankers in the middle of the night, standing too high, and all this stuff. We get into the house finally, and I'd like to say that we didn't really destroy anything except like a little eight-inch board trying to get in, but we get into this place and it's huge, and there's like eight rooms on the bottom floor, and so we start making our way around, and we're looking for a staircase, and you have to imagine that we're not supposed to be there. We're.
 
 [00:36:34] Art Bell:  
-I understand that you did this voluntarily, so anyway, but
+I understand that you did this voluntarily. So anyway, what happened?
 
 [00:36:38] Caller 1:  
-Also we're trespassing, and you know, so we're more afraid of security than there we are, go.
+Well, and also we're trespassing, and, you know-
+
+[00:36:40] Art Bell:  
+Mm.
+
+[00:36:40] Caller 1:  
+So we're more afraid of security than we are of ghosts.
 
 [00:36:46] Art Bell:  
 All right, I've got the picture.
 
 [00:36:48] Caller 1:  
-And so, one of the first things that happened, this was really bizarre. Okay, because you know, I'm pointing the flashlight down at the ground. I'm using the towel to kind of like block out the light, so we're not lighting up an entire room at a time, but only little bit, so that we're not going to be seen from the outside.
+And so, one of the first things that happened, and this was really bizarre. Okay, because you know, I'm pointing the flashlight down at the ground. I'm using the towel to kind of like block out the light, so we're not lighting up an entire room at a time, but only little bit, so that we're not going to be seen from the outside.
 
 [00:37:05] Art Bell:  
 Yes.
 
 [00:37:05] Caller 1:  
-And now, my wife and my sister saw this better than I did. I saw it out of the corner of my eye, but they saw it. Does he tell me what happened? A flashing light shot across the room, buddy, in like a swooping motion, going upwards and then down and then back up again,
+And now, my wife and my sister saw this better than I did. I saw it out of the corner of my eye, but they saw it.
+
+[00:37:13] Art Bell:  
+Just tell me what happened.
+
+[00:37:14] Caller 1:  
+A flashing light shot across the room, but in like a swooping motion, going upwards and then down and then back up again,
 
 [00:37:21] Art Bell:  
 Like in Ghostbusters.
 
 [00:37:23] Caller 1:  
-Yeah, it just shot across. Now I only saw it out of the corner of my eye, and they saw it. So I turned out the flashlight because I'm thinking somebody's, you know, security's coming. They're flashing a light every. Oh yeah, sure. Of course, you can't think that. So we're like, shh, be quiet, be quiet, be quiet. And we all go, we go stand by the doors, and we're looking out. The doors are boarded up, but you know, there's places where you can see out. We're looking to see, and we're like three, four hundred yards from it, from in any direction from anything.
+Yeah, it just shot across. Now I only saw it out of the corner of my eye, and they saw it. So I turned out the flashlight because I'm thinking somebody's, you know, security's coming. They're flashing a light, everything.
+
+[00:37:33] Art Bell:  
+Oh yeah, sure. Of course you would think that.
+
+[00:37:35] Caller 1:  
+And so we're like, shh, be quiet, be quiet, be quiet. And we all go, we go stand by the doors, and we're looking out. The doors are boarded up, but you know, there's places where you can see out. We're looking to see, and we're like three, four hundred yards from it, from in any direction from anything.
 
 [00:37:49] Art Bell:  
-And.
+And?
 
 [00:37:49] Caller 1:  
-And so we're just standing there being quiet. Then my sister goes, I just saw a light up in the through the floorboards and the ceiling. Abba, she goes, I just saw a light up there. I say, get out! And I and I'm looking up, and then I see it in a different place. And there's like light coming through the floorboards, but yet there's like big holes here and there, and the holes weren't illuminated at all. Just little cracks of light. I mean, not coming from everywhere. Okay, I get it. Really, really bizarre. Okay, so then we go on, and I'm like, yeah, yeah, yeah, because you know, we you're sitting there, you say, none of this is happening. You know, you're just paranoid and all this stuff. And so we go walking.
+And so we're just standing there being quiet. Then my sister goes, "I just saw a light up in the-" It's through the floorboards in the ceiling above us. She goes, "I just saw a light up there." I went, "Get out!" And I'm looking up, and then I see it in a different place. And there's like light coming through the floorboards, but yet there's like big holes here and there,
+
+[00:38:13] Art Bell:  
+Yeah.
+
+[00:38:13] Caller 1:  
+And the holes weren't illuminated at all. Just little cracks of light. I mean-
+
+[00:38:19] Art Bell:  
+Not coming from everywhere. Okay, I get it.
+
+[00:38:21] Caller 1:  
+Really, really bizarre. Okay, so then we go on, and I'm like, "Nah, nah, nah," because, you know, we- you're sitting there, you're saying, "None of this is happening." You know, you're just paranoid and all this stuff. And so we go walking.
 
 [00:38:33] Art Bell:  
-Not about thirty seconds, sir.
+Got about thirty seconds, sir.
 
 [00:38:35] Caller 1:  
 Oh, I'm sorry. I'm sorry. We go around to the. We make the first pass of the first floor, and then we notice that we couldn't find the staircase. So we start going through again. The second time through, I this is the weirdest thing. We heard. I mean, this is like it sounds like a classic haunting type of thing, but I swear it sounded like, you like a large metal handle door, and something swinging closed.
@@ -115,7 +151,13 @@ The wind started blowing, and everything's boarded up, but and it dropped like w
 Okay, we're at about the end of the time here.
 
 [00:39:20] Caller 1:  
-Oh, that's the shame because it gets better. Well, it's going to have to do it real quick. Well, basically, I go over by the end all be all is we heard the what sounded like the voices of like slaves calling, like adult black men calling to.
+Oh, that's a shame, because it gets better.
+
+[00:39:23] Art Bell:  
+Well, it's going to have to do it real quick.
+
+[00:39:25] Caller 1:  
+Well, basically, I go over by the- the end-all, be-all is we heard what sounded like the voices of, like, slaves calling, like adult Black men calling to each other, like working-
 
 [00:39:40] Art Bell:  
 And where was this again, please?
@@ -250,28 +292,64 @@ Right,
 And they he said, you know, something happened last night. It was really weird, and they checked the records, and it turns out that something like 20 years before, like 19, I don't know, 1957, something like that.
 
 [00:45:20] Art Bell:  
-New York City Fire Department keeps long records.
+New York City's Fire Department keeps long records, huh?
 
 [00:45:22] Caller 2 (Pat):  
-Oh, of course. Yeah. I mean, records back to the so 2020.
+Oh, of course.
+
+[00:45:23] Art Bell:  
+Yeah.
+
+[00:45:23] Caller 2 (Pat):  
+I mean, records back to the 1800s.
 
 [00:45:25] Art Bell:  
-Oh, okay.
+So, twenty- oh, okay. So, twenty-
 
 [00:45:26] Caller 2 (Pat):  
-So anyway, they found out that at that particular hour and that particular date, there was a fire a fireman in rescue one who had was between tours. In other words, he wasn't on duty. Right. He was between tours. Right. They had a fire. This guy went to the fire, between tours, he wasn't officially on duty. Came back to the firehouse, went up to that particular rack, that particular bed, and died of a heart attack.
+So anyway, they found out that at that particular hour and that particular date, there was a fireman in rescue one who had- was between tours. In other words, he wasn't on duty.
+
+[00:45:40] Art Bell:  
+Right.
+
+[00:45:41] Caller 2 (Pat):  
+He was between tours.
+
+[00:45:42] Art Bell:  
+Right.
+
+[00:45:42] Caller 2 (Pat):  
+They had a fire. This guy went to the fire, between tours, he wasn't officially on duty. Came back to the firehouse, went up to that particular rack, that particular bed, and died of a heart attack.
 
 [00:45:59] Art Bell:  
-Oh my God! Really?
+Oh my God!
 
-[00:46:02] Caller 2 (Pat):  
-At the exact time. Yes, twenty years. Yeah, my. And it was documented, and from what he told me, the widow of the firefighter, and I don't know his name, but the widow of the firefighter never received any compensation. For that, you know, there was so
+[00:46:00] Caller 2 (Pat):  
+Really.
+
+[00:46:01] Art Bell:  
+At the exact time, twenty years-
+
+[00:46:04] Caller 2 (Pat):  
+Yes.
+
+[00:46:04] Art Bell:  
+Oh, my.
+
+[00:46:05] Caller 2 (Pat):  
+Yes. And it was documented, and from what he told me, the widow of the firefighter, and I don't know his name, but the widow of the firefighter never received any compensation for that, you know, there was-
 
 [00:46:20] Art Bell:  
-Well. Then you could imagine a motive, perhaps, for the heart attack. No, is that what he says?
+So, well, then you could imagine a motive, perhaps, for the haunting.
 
-[00:46:26] Caller 2 (Pat):  
-Who knows?
+[00:46:24] Caller 2 (Pat):  
+Well, I-
+
+[00:46:24] Art Bell:  
+I don't know. Is that what you're saying?
+
+[00:46:25] Caller 2 (Pat):  
+Well, who knows? Who knows?
 
 [00:46:26] Art Bell:  
 Yeah, who knows?
@@ -481,16 +559,34 @@ Yes, it did.
 And did what?
 
 [01:10:29] Caller 4:  
-I was sitting there in a chair, and then all of a sudden, like I said, it's very warm evening. Must've been in the mid eighties. Had the windows open, and it walked right up next to me. And all of a sudden, I was freezing. The hair stood up on the back of my neck, and I got gooseflesh. It was totally creepy, and I felt this-you know how you can tell when your wife's angry, eh? I-I seriously doubt. Seriously doubt you don't experience that much, but
+I was sitting there in a chair, and then all of a sudden, like I said, it's very warm evening. Must've been in the mid eighties. Had the windows open, and it walked right up next to me. And all of a sudden, I was freezing. The hair stood up on the back of my neck, and I got gooseflesh. It was totally creepy, and I felt this-you know how you can tell when your wife's angry at you?
+
+[01:10:53] Art Bell:  
+Uh, oh, yeah.
+
+[01:10:54] Caller 4:  
+I seriously doubt-
+
+[01:10:56] Art Bell:  
+Sure.
+
+[01:10:56] Caller 4:  
+Seriously doubt you don't experience that much, but-
 
 [01:10:58] Art Bell:  
 Oh, don't you kid yourself!
 
 [01:10:59] Caller 4:  
-But you know, you could feel the anger. Yes, I could just feel it. I was going, oh, jeez, I'm sorry.
+But you know, you could feel the anger.
+
+[01:11:03] Art Bell:  
+Yes.
+
+[01:11:03] Caller 4:  
+I could just feel it. I was going, "Oh, jeez, I'm sorry I said anything," you know.
 
 [01:11:06] Art Bell:  
-Very, very good analogy, sir. Very good. Every man out there, and probably every woman too, from the other side, knows exactly what you're talking about. Oh yes, I know that. Oh yeah. Oh yes.
+Actually, that's a very, very good analogy, sir. Very good. Every man out there, and probably every woman too, from the other side, knows exactly what you're talking about. Oh yes, I know that. Oh yeah. Oh yes.
 
 [01:11:18] Caller 4:  
 And that's the only thing I've gotten to that one. But in the previous house, we used to have windows fly open, doors fly open, lights go on, banging, pounding on doors. We called them Bob.
@@ -742,7 +838,13 @@ Yeah, inhabited you. I was going to say for a period of time.
 Yeah, and now, and what was really weird when I pulled into this rest area, like when us drivers pull in late at night in the rest area, you can't find a parking spot.
 
 [01:22:01] Art Bell:  
-I hear you. I've got a big I've got a big RV, and I've tried to fight for those spots. So I know.
+I hear you. I've got a big-
+
+[01:22:02] Caller 6:  
+And there was only-
+
+[01:22:03] Art Bell:  
+I've got a big RV, and I've tried to fight for those spots. So I know.
 
 [01:22:06] Caller 6:  
 Yeah, but see, there was only two other trucks there. I'm like, this is strange.
@@ -772,19 +874,19 @@ No, not necessarily. If I can help it,
 You're a federal law enforcement officer.
 
 [01:33:07] Caller 7:  
-Yeah, I can verify all this on the side if you want to get information without being here. I am.
+Yeah, I can verify all this on the side if you want to ever get this information without being heard.
 
 [01:33:15] Art Bell:  
-Sure.
+I understand, sure.
 
 [01:33:15] Caller 7:  
-I we're the federal officers in the unmarked truck that ride along the government property to keep people out where they shouldn't be.
+We're the federal officers that you see in the unmarked trucks that ride along the government property to keep people out where they shouldn't be.
 
 [01:33:23] Art Bell:  
 Okay.
 
 [01:33:24] Caller 7:  
-I have two quick things to say. One, I had two experiences in my life. One recently, and one when I was about seventeen. We had a oh, it's an old house in Detroit in an old area, and I was the only bright one out of the nine kids. In a certain part of the house, always had some strange happenings, and Things got worse to the point where I started putting locks in the door. Well, one night I wasn't sleeping. I woke up and my door was actually just ripped from the hinges, and nothing was missing. But I slept through that, which I'm a very light sleeper.
+I have two quick things to say. One, I had two experiences in my life. One recently, and one when I was about seventeen. We had a- oh, it's an old house in Detroit in an old area, and I was the only brave one out of the nine kids that slept in a certain part of the house that always had some strange happenings. And things got worse to the point where I started putting locks in the door. Well, one night I went to sleep and I woke up and my door was actually just ripped from the hinges, and nothing was missing. But I slept through that, which I'm a very light sleeper.
 
 [01:33:55] Art Bell:  
 You slept through your door being ripped off the hinges.
@@ -802,7 +904,13 @@ No, it was just ripped up and laid down right there on the floor.
 Okay.
 
 [01:34:10] Caller 7:  
-And recently I was with another officer, and we were going into a closed area, an area where nobody should be whatsoever. Right. And we both went through the gate, and we closed the gate behind us, and we looked up front, and he says, " Do you see that, yeah? Yeah, there's something up there." We got the truck, we gunned it, and this person could run about seventy miles an hour, or they just got away from us. And we're in an area where you can see everything within about four square miles. But it's strange that two people can see the same thing, and we both looked at each other and says, " We got them."
+And recently I was with another officer, and we were going into a closed area, an area where nobody should be whatsoever.
+
+[01:34:18] Art Bell:  
+Right.
+
+[01:34:18] Caller 7:  
+And we both went through the gate, and we closed the gate behind us, and we looked up in front of us. He says, "Do you see what I see?" "Yeah, there's something up there." We got the truck, and we gunned it, and either this person could run about seventy miles an hour, or they just got away from us. And we were in an area where you could see everything within about four square miles. But it's strange that two people can see the same thing, and we both looked at each other and says, " We got them."
 
 [01:34:42] Art Bell:  
 No, it's not.
@@ -922,7 +1030,25 @@ I was listening to your show when I heard one of the police officers call, and h
 Oh, the dog-like creature. Yes.
 
 [01:41:55] Caller 9 (Mark):  
-Right. Okay. Well, I got a story similar to that only it's not a it's not but it has similarities. When I was a kid, I grew up in a family of I was the youngest of five, and I was sharing a bedroom with my sister who was the second youngest from me. I was the youngest; she was the next one up. Right. And so I was I'm going to say maybe gosh I don't know seven or eight years old the first time I saw this thing. Yes. It's a very distinctive memory for me, and it's hard for me to even talk about it without getting the chills. I was asleep, or not quite yet asleep. I was in bed. My sister was her bed was in the corner of the bedroom, farthest from the door. My bed was closest to the door. Right. It was dark. It was nighttime. I have no idea. Trying to remember how late it was, but I know.
+Right. Okay. Well, I got a story similar to that, only it's not a dog, but it has similarities. When I was a kid, I grew up in a family of I was the youngest of five, and I was sharing a bedroom with my sister who was the second youngest from me. I was the youngest; she was the next one up.
+
+[01:42:21] Art Bell:  
+Right.
+
+[01:42:21] Caller 9 (Mark):  
+And so I was- I'm going to say maybe, gosh, I don't know, seven or eight years old the first time I saw this thing.
+
+[01:42:29] Art Bell:  
+Yes.
+
+[01:42:31] Caller 9 (Mark):  
+It's a very distinctive memory for me, and it's hard for me to even talk about it without getting the chills. I was asleep, or not quite yet asleep. I was in bed. My sister was- her bed was in the corner of the bedroom, farthest from the door. My bed was closest to the door.
+
+[01:42:54] Art Bell:  
+Right.
+
+[01:42:56] Caller 9 (Mark):  
+It was dark. It was nighttime. I have no idea. Trying to remember how late it was, but I know.
 
 [01:43:01] Art Bell:  
 Doesn't matter. Go ahead.
@@ -931,22 +1057,28 @@ Doesn't matter. Go ahead.
 Yeah, everybody in the house was asleep. The lights were off, and I saw something come through the bedroom door. At first.
 
 [01:43:10] Art Bell:  
-Now, when you say " come through the bedroom door," do you mean like your picture?
+Now, when you say "come through the bedroom door," do you mean-
 
-[01:43:14] Caller 9 (Mark):  
-Only this had no definition on that picture on your website.
+[01:43:13] Caller 9 (Mark):  
+Like your picture. Only this had no definition. On that picture on your website-
 
 [01:43:16] Art Bell:  
-Oh, you see, have you seen that picture?
+Oh, you've seen- have you seen that picture?
 
 [01:43:18] Caller 9 (Mark):  
 Yeah, you could make out eye sockets and things on your picture.
 
 [01:43:21] Art Bell:  
-I mean, oh my God, that thing is!
+I mean, oh my God, that thing is either in-
 
 [01:43:23] Caller 9 (Mark):  
-I almost thought that door looked like there was something superimposed. It's so because changes color.
+I almost thought that door looked like there was something superimposed, too.
+
+[01:43:25] Art Bell:  
+It's, uh, either in that door-
+
+[01:43:26] Caller 9 (Mark):  
+Because, I mean, the door changes color.
 
 [01:43:28] Art Bell:  
 It's either in that door or coming through it.
@@ -1018,7 +1150,13 @@ One night, the dispatch supervisor ran out of paper in her computer and wanted m
 Right.
 
 [01:48:34] Caller 10:  
-We went up the front door, which was a double glass door, and unlocked the door. And when I opened the door and put my I had a flashlight, didn't want to turn the lights on. And there's a set of stairs, and at the top of the stairs, you like cats. You'll enjoy this. There was a ghost cat standing there, and when I shine my light on it, he raised his back up like a cat will, and hissed at me, and attacked me. Ran down the stairs and ran at me. Ran up my body.
+We went up the front door, which was a double glass door, and unlocked the door. And when I opened the door and put my I had a flashlight, didn't want to turn the lights on. And there's a set of stairs, and at the top of the stairs, you like cats. You'll enjoy this. There was a ghost cat standing there, and when I shine my light on it, he reared his back up like a cat will, and hissed at me, and attacked me. Ran down the stairs
+
+[01:49:03] Art Bell:  
+What?
+
+[01:49:03] Caller 10:  
+And ran at me. Ran up my body.
 
 [01:49:05] Art Bell:  
 What?
@@ -1042,16 +1180,22 @@ When I it shocked me so bad, I just lost my composure there for a minute. I drop
 I don't know what to say about that.
 
 [01:49:42] Caller 10:  
-This cat was a this cat was scared to death. I mean, it was not a physical cat. It was a. She told me that from that day forward, she'd never go back in there again. And she said that was the first time.
+This cat was a- this cat scared me to death. I mean, it was not a physical cat. It was a- she told me that from that day forward, she'd never go back in there again. And she said that wasn't the first time.
 
 [01:49:55] Art Bell:  
-I don't blame her. I wouldn't do it either. In fact, I'd probably quit, go find another job, or transfer or something. Listen, I gotta go. We're up here at the top of the hour. I appreciate your call.
+I don't blame her. I wouldn't do it either. In fact, I'd probably quit, go find another job, or even transfer or something. Listen, I gotta go. We're up-
+
+[01:50:02] Caller 10:  
+Okay.
+
+[01:50:03] Art Bell:  
+Up here at the top of the hour. I appreciate your call.
 
 [01:50:05] Caller 10:  
 You're welcome.
 
 [01:50:05] Art Bell:  
-Thank you very much, officer. And take care. So many law enforcement officers, people who are trained to observe things. A cat that attacks and hisses.
+Thank you very much, officer. And take care. So many law enforcement officers, people who are trained to observe things. A cat that attacks and hisses, arches its back, attacks you and jumps right through. Ay, ay, ay.
 
 [01:52:24] Bill Fox:  
 KOMO Seattle, Fisher. ABC and KOMO for news. First for local news from ABC News. I'm Bill Fox. Leaving on a trip that will take him to meetings in the Middle East. Secretary of State Colin Powell takes off tomorrow evening. Says the BBC's Paul Wood in Jerusalem. First of all, he's going to see Arab leaders around the region. The United States is very worried about, for instance, Egypt and Jordan reducing their diplomatic ties with Israel. These are the only two Arab states which have signed peace agreements with Israel. He will see Ariel Sharon. Whether he sees Yasser Arafat depends on progress in talks between Mr. Arafat's officials and the U.S. special envoy, General Anthony Zinni. So far, there are no plans to have Powell meet with Yasser Arafat. Something Middle East analyst Judith Kipper feels is a major error. If it is the case that Secretary Powell will not be meeting with Yasser Arafat. I think the U.S. is setting itself up for a tremendous amount of trouble, and that it's a very, very serious mistake. President Bush says the U.S. can do without Yasser Arafat. He's not vital to the peace effort, and when it comes to getting the Israelis to withdraw their troops and stop the attacks in Palestinian areas, the president says that major events in that part of the world don't happen overnight. But neither side has given up violence, despite the calls to do so. The day after President Bush called on Israel to stop the military incursions, the violence intensified. Friday, at least 27 Palestinians were killed in several firefights. Among the dead, two men believed to have masterminded the attack on Passover, which killed 26 Israelis. An Israeli military official said the campaign against Palestinian militants could go on for eight more weeks. Lisa Sestero, ABC News, Washington. The head of the Los Angeles Roman Catholic Archdiocese has been accused of sexual abuse. Cardinal Roger Mahony denies the claims of a California woman that he abused her when she was a student at a Catholic high school back in the 1970s. The cardinal says he has asked both the Roman Catholic Church and the local police to investigate. You're listening to ABC News.
