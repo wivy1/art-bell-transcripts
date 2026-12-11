@@ -1,0 +1,2189 @@
+**Program:** Coast to Coast AM  
+**Date:** 1998-05-27  
+**Host:** Art Bell  
+**Guest:** Robert Ghost Wolf  
+**Topics:** Hopi Prophecy, Seven Thunders  
+
+[00:00:29] Art Bell:  
+From the High Desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many time zones stretching from the Hawaiian and Asian island chains out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the Pole. Worldwide on the internet, this is Coast to Coast AM. Hello there, I'm Art Bell, and we're going to do many things tonight. One of which will be next hour to talk to Robert Ghost Wolf. Robert Ghost Wolf, with respect to the Seven Thunders, and we've briefly touched on them in previous shows, but never really done a careful examination of what these Seven Thunders are. And believe me, it's thunder indeed. So we'll do that. We'll do open lines this hour. A couple of items to kick us off. President Clinton has turned down Whitewater prosecutors' requests to voluntarily testify in the Monica Lewinsky investigation. So the president is not going to volunteer to testify. The Associated Press has learned that Clinton has declined as many as four or five such invitations since February, citing a variety of reasons. Four months ago, Clinton vowed to present the facts about his relationship with Lewinsky separately. Today, a federal judge ordered two presidential aides to testify about their consultations with Clinton about Lewinsky. Now somebody sent this to me while we're on the subject, and I also heard a blurb earlier. Now I don't have that in the news, but I heard, and maybe it was incorrect, but I heard that Lewinsky was perhaps calling on the president to fire the special prosecutor. Could that be? Could that be correct? Is that correct? Somebody sent me this last summer. The president and Mrs. Clinton were vacationing in their home state of Arkansas. On a venture one day, they stopped at a service station to fill up their car with gas. Even the president would have to do that, right? Seeing that the owner of the station was once Hillary's high school love, so they exchanged blows, and then the White House couple went on their way. As they were driving on to their final destination. Bill put his arm around Hillary and said, " Well, honey, if you'd stayed with him, you'd now be the wife of a service station owner." She smirked and replied, " No. If I'd stayed with him, he would be president of the United States." Pakistan's getting ready to do it. Latest intelligence indicates they're ready to detonate a nuclear device. Tells us they are about to detonate a nuclear weapon, and there are two ways: is that nuclear weapons will proliferate and destabilize the region, and the other is they will stabilize the region. We were talking about this a little bit last night with Richard. It really is a very interesting question, and that is: is the mad scenario a constant, mutually assured destruction? It kept us from going to war with the Russians or anybody else since the end of the Second World War. And when I say war, I mean you know a full-out throw everything you got, Adam kind of war. It has not happened because of mutually assured destruction. So I guess if I were Pakistani, I would want to be exploding a bomb real quick. I don't see how they have any choice. On the other hand, you have to worry about proliferation, and you've got to imagine one day somebody is going to do the unthinkable, right? There are reports, or were reports, in newspapers today that Senator Goldwater's health, already known to be poor, was declining rapidly. His wife, however, said no. Susan Goldwater said Barry and God will decide when it's time, and you can imagine who will have the last word. I have all my life admired Barry Goldwater, and I had hoped that before he leaves us, I'd have an opportunity to interview him. He's a ham, as I am, but I understand his health is declining, and I've always admired his steadfast willingness to say any damn thing he wants to say. You know, I really enjoy that in a person, and I try to do a bit of it myself when I can. Scientists have shown, check this out, folks! For the first time, solar flares produce seismic waves in the sun's interior that resemble those created by earthquakes here on Earth. They observed a flare-generated solar quake that contained about 40,000 times the energy released in the 1906 earthquake that devastated San Francisco. Matter of fact, as a matter of fact, the size of the quake, if here on Earth, Richter scale-wise, would be 11, 11.3 on the Richter scale. Now that's a quake. That's a real quake. So we, they're now talking about earthquakes on the sun. Surprised am I? No. Japan is about to send a small unmanned spacecraft to Mars, that's right. Japan will send a small unmanned spacecraft to Mars in July for a two-year exploratory mission. Now, this is from Kyodo News Service. The spacecraft to be launched July 4th is going to be one of the smallest ever flown to Mars. They gave no dimensions. The craft will be launched some 616 miles southwest of Tokyo. The Planet B spacecraft, developed by the Institute of Space and Astronautical Science Division of Education Ministry, be launched by an M5 rocket. Isn't that interesting? What do you suppose? What do you suppose the Japanese are launching a rocket to Mars for? Or said another way, what could they possibly see on Mars or do on Mars that we have not already seen or done? Why would the Japanese spend a whole lot of money, and folks, it does cost a lot of money to send anything to Mars, to duplicate an effort that we have already made? That, by the way, was a piece from the New York Times. That's really, really something to think about. Why would they do that? Maybe some of you have an answer. Here's a note from somebody who's 20 miles from the Coupeville crop patterns in Washington State, and he says, " I went out there today to check them out. I knew they would after I aired this last night. As stated by your guests last night, they're not circles at all, but about 40 acres of patterns and shapes with an overall rectangle shape or outline. I hope someone gets an aerial shot to see if they really fit together. There's a large hill above them, but it's still hard to see explicit shapes. This is a winter wheat field, and the stalks are about three feet high. There was an access road that enters the field, and the patterns take off and are scattered over that acreage. If they are man-made, it had taken an awful lot of people or very few, a very long time to produce this. On inspection of the wheat, it does appear strange the way it lays down. Most curious was the way it laid down in two or more directions. For instance, this one small patch at the north end of the field was about 12 feet across. All the stalks on the left side of the pattern were bent or flattened west to east. The other half bent nearly exactly 45 degrees in a northeast to southwest direction. All straight, and the two directions gave the wheat a braided appearance. This is a rural area by no means. The field borders a major highway, and there would have been several residences that overlooked the fields. I'd be curious to know if the occupants of the houses noticed the changes, seen or heard anything at all, or have these patterns appeared in other years. There was an official-looking white Suburban above the site. It was unmarked but had several antennas on the roof. I assumed some sort of government, local, or whatever. According to a couple I met, there is supposed to be another site nearby. They visited there, said it was smaller but similar. About five miles away, I found another field with flattened patterns. This is yet a different field, as it is grass or hay. The patterns were well laid within the field, not near the perimeters, as with the wheat fields. Walked the field, and there was no sign of any other entry. I made the only track in and out of the field. If these patterns were man-made, they came and left from above. That's from Patrick. Thank you, Patrick. And there are several people who have gone out to see the fields that we talked about yesterday. Very, very interesting. Hey, listen, if you're down in San Antonio, Texas, a guest I'm going to have on next Friday. I've had him on before. I know you really enjoy him, Lloyd Pye. Lloyd Pye is going to be speaking at the Art Bell Chat Club in San Antone at the Unlimited Thought Bookstore. It's a good name, isn't it? Unlimited thought. I like the concept. And he'll also be my guest on the fifth, as I said. That's next Friday night, Saturday morning. So if you want to see Lloyd Pye, and he is a fascinating guy, you're going to want to make your way over to the Unlimited Thought Bookstore in San Antonio. All right, I'm going to break here, and then we'll come back, and we will begin to take calls. Anything you want to talk about, of course, is fair game. I operate by the clock here. I've got to. I mean, when the clock says I break, either I break, or they break me. It doesn't matter. By the way, scientists are saying they have discovered another planet, not in our system, but attached, they believe, to a nearby star. So we're getting an awful lot of that. They say to be about twice the size of Jupiter, and that is one big mama of a planet. If you know how big Jupiter is, imagine twice the size of Jupiter. Believe me, you would not want to meet any of the beings that evolved on a planet like that. Talk about the Krypton effect. There is enough gravity on Jupiter to turn you into applesauce. And so, imagine something twice the size of Jupiter. Now, imagine something that walked upright on two legs that has evolved from that planet. It's the unthinkable. East of the Rockies, you're on the air. Hello.
+
+[00:13:27] Caller 1 (Arnold):  
+Yeah. Yeah. This is Arnold from St. Paul.
+
+[00:13:31] Art Bell:  
+Hello, Arnold.
+
+[00:13:32] Caller 1 (Arnold):  
+Yeah, I wanted to ask a couple questions. First, the response on the thing about Japan. The reason why they're sending that up there is no doubt because they're tired of getting lies from the United States. They're trying to get what? They're tired of getting lies.
+
+[00:13:47] Art Bell:  
+Lies from the U.S. You mean from NASA?
+
+[00:13:49] Caller 1 (Arnold):  
+Yeah, about that face on Mars.
+
+[00:13:50] Art Bell:  
+Well, wouldn't it be something Japanese sent up this little craft and it went around? We saw all kinds of things we haven't seen before. It is interesting. Now, most other countries remember Russia sent a couple, and they all met with some sort of dastardly fate.
+
+[00:14:07] Caller 1 (Arnold):  
+I thought France did too. They were doing some kind of joint mission with England or something a while back, this they were. I think it was before they found that face on Mars. A way back.
+
+[00:14:21] Art Bell:  
+But honestly, though, all other things equal, don't you consider it strange the Japanese are sending a rocket to Mars? I mean, why? Really, honestly, why?
+
+[00:14:29] Caller 1 (Arnold):  
+Well, maybe they're trying to check to see if Mars is Y2K compliant.
+
+[00:14:35] Art Bell:  
+All right. Well, enough of you. Watch, Kim. No, I looked at that and I read it, and then I thought, well, why would the Japanese send a rocket to Mars? Why? What would they glean that we don't already know times ten? We've had spacecraft crawling along the ground on Mars. We're mapping the planet. We were there also long ago. We know an awful lot. We have an awful lot of photographs and information. What could the Japanese possibly effectively spend their money on that we haven't thought about? West of the Rockies, you're on the air. Hi. No, you're not. I didn't push the button. Now I did. You're on the air. Hello.
+
+[00:15:24] Caller 2:  
+Good evening, Art.
+
+[00:15:25] Art Bell:  
+Good evening.
+
+[00:15:25] Caller 2:  
+Maybe they didn't have any trouble sending our probe because they knew NASA wasn't going to tell us the truth.
+
+[00:15:30] Art Bell:  
+Well, that's what the last guy said.
+
+[00:15:32] Caller 2:  
+And about just before you left to Egypt, I sent you a couple CDs, and I don't know if you ever got them because I know your mail's backed up.
+
+[00:15:38] Art Bell:  
+Ah, yeah, backed up.
+
+[00:15:40] Caller 2:  
+Tried to email in you once, and
+
+[00:15:43] Art Bell:  
+And the email's full, right?
+
+[00:15:44] Caller 2:  
+No, I guess I went through. I was using my friend's computer.
+
+[00:15:48] Art Bell:  
+Well, an awful lot of it doesn't. I, you know, I'm getting so much mail and so much email now, that it's almost beyond my capacity to handle.
+
+[00:15:58] Caller 2:  
+I bet.
+
+[00:15:58] Art Bell:  
+Yeah.
+
+[00:15:58] Caller 2:  
+What sent you, Ian Anderson and Robbie Robertson?
+
+[00:16:02] Art Bell:  
+I think I have those, sir.
+
+[00:16:04] Caller 2:  
+Okay, I just wanted to make sure you got them.
+
+[00:16:06] Art Bell:  
+Yep. Thank you very much. I do. Take care. It really is getting to that point. If you saw how much mail I get, it's brought in giant bins. And effectively, it's almost. I'm telling you, it's almost to the point where I can't handle it. And where even with my wife's help, there's just no way. So I don't know. I'm doing the best I can. Same with email. It's absolutely astounding. I mean, the volume of email. If I don't know how many my box holds 300 or something, but if I empty them, two hours later it's full again. Can you imagine that? And so it's almost like now there are not enough hours in the day, and I'm not exactly certain, folks, what I'm going to do about that. There are only so many hours in any given day, and the information overload is really beginning to sneak up on me. But I'm going to keep plugging away at it for as long as I can because you have to read your own mail, otherwise you lose touch. We'll be right back. This is Coast to Coast AM, the deal.
+
+[00:19:41] Art Bell:  
+This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away, Art. You know how they are with cameras. Maybe they'll show us what we want to see on Mars. George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, may have succeeded in unmasking a sexual relationship between two consenting adults. End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
+
+[00:22:00] Caller 3:  
+Yeah. How you doing, Art?
+
+[00:22:01] Art Bell:  
+Oh, fine.
+
+[00:22:02] Caller 3:  
+Great night. I'm looking forward to hearing from Mr. Ghost Wolf. By the way, great program last night.
+
+[00:22:10] Art Bell:  
+Thank you.
+
+[00:22:12] Caller 3:  
+And one of the reasons I'm calling, well, first of all, I promised you about a well a week ago Tuesday that I'd send you something, and once again, it has to do with the mail. I imagine if you get it, you get it. If you don't, you don't. I don't trust the mail myself, but it was a description of a book, Dust a novel.
+
+[00:22:36] Art Bell:  
+How many times have you sent mail and not have it had it arrive at the other end as it was supposed to? I don't mean just to me, but to anybody.
+
+[00:22:45] Caller 3:  
+Last this past February, twice. I mean, I sent two for stamps by mail. You know where you order stamps through to the post office? Sure. I sent the letter to them. They lost it.
+
+[00:22:57] Art Bell:  
+They lost a letter to the post office?
+
+[00:22:59] Caller 3:  
+Yeah, and they really goofed me up twice that month. I mean, really royal and.
+
+[00:23:06] Art Bell:  
+That's I wasn't expecting. That was a good answer.
+
+[00:23:11] Caller 3:  
+One of the reasons I called is because I came across something recently, you know, all this talk about the pyramids and hyperdimensional physics,
+
+[00:23:20] Art Bell:  
+Yes,
+
+[00:23:21] Caller 3:  
+And Egypt, and I've been reading a book. It's a collection of essays. Among the contributors are Dr. Stan Grof, Terence McKenna.
+
+[00:23:33] Art Bell:  
+Oh yes.
+
+[00:23:34] Caller 3:  
+And a number of others. It's called Gateway to Inner Space.
+
+[00:23:38] Art Bell:  
+And I love Terence. He is so much fun to interview.
+
+[00:23:40] Caller 3:  
+Oh, definitely, definitely. I've read so many of his works for so many years, and there's always he just blows me away.
+
+[00:23:50] Art Bell:  
+It actually makes a. You want to know something? It makes a lot of people angry. Do you know why? Because of course Terence has done. Apparently has led a rather pharmaceutical life, and yet he still remains so on top of it, so articulate. It's not exactly a poster point for the war on drugs.
+
+[00:24:16] Caller 3:  
+Well, that's a we both know where you and I and so many others know where what the war on drugs is about and where it's going.
+
+[00:24:24] Art Bell:  
+Yes, we do.
+
+[00:24:25] Caller 3:  
+Something I thought you might find really interesting out of this is because you've been in the sarcophagus and the great pyramid.
+
+[00:24:34] Art Bell:  
+Yes.
+
+[00:24:34] Caller 3:  
+I hate to read at you. I've done it too often before, but
+
+[00:24:40] Art Bell:  
+No, don't read to me. Just tell me.
+
+[00:24:43] Caller 3:  
+Okay. Basically, what the Great Pyramid was about, Dannion was right about it being a machine.
+
+[00:24:50] Art Bell:  
+Uh huh.
+
+[00:24:51] Caller 3:  
+And he said, it's the Egyptians believed in the reality of human metamorphosis. And it's a they accept. I hate. It's kind of hard to put this in any other. These are this is so well done in a single sentence.
+
+[00:25:09] Art Bell:  
+All right, a single sentence I can handle.
+
+[00:25:11] Caller 3:  
+Okay, they accelerated the metamorphic process towards an other than merely molecular type of body, a body able to function in a higher kind of objectivity, comprehending more than the kinto sensory or five sensory world and the real dream world. In other words, this is a tomb was not known in our nihilistic sense. Being called an Egyptian, the Chamber of Transformations.
+
+[00:25:37] Art Bell:  
+Well, I can buy that. Believe it or not, I know that. Thank you. It's going to sound strange to a lot of people, but I can buy that. The Chamber of Transformations. Look, I apologize for not being able to tell you adequately, and I still can't. I really can't. What I felt, I you know, I lay in the sarcophagus, and you there's there aren't words. There are not words to describe it, and I have thought about it so many times since. There's just not words. If you get a chance to do it, do it yourself. See if you can find words. It is an experience for which there are no words. You knew that you were in some sort of an altered state. That's the best way I can put it. That you knew you were in some sort of altered state. I mean, there was simply no question about it. But to put words to what the feeling was, I haven't been able to do it yet, and I should be able to do it. It's my business to put things in words. And I've actually tried off the air, you know. So I wouldn't make a fool of myself by trying to do it on the air. But I'm still not there. I really don't have words for it. It's fascinating. First time caller line, you're on the air. Hi.
+
+[00:26:59] Caller 4:  
+Hey, what's up, Art?
+
+[00:27:00] Art Bell:  
+You at the moment? Where are you? At Philadelphia. Philadelphia. W P H T.
+
+[00:27:06] Caller 4:  
+What's that?
+
+[00:27:07] Art Bell:  
+That's W P H T. It's what you're listening to.
+
+[00:27:09] Caller 4:  
+Yep, W P H T.
+
+[00:27:11] Art Bell:  
+Right.
+
+[00:27:11] Caller 4:  
+How's it going?
+
+[00:27:13] Art Bell:  
+Mmm, it's going.
+
+[00:27:15] Caller 4:  
+We call it.
+
+[00:27:16] Art Bell:  
+Turn your radio off, sir.
+
+[00:27:17] Caller 4:  
+I'm sorry.
+
+[00:27:18] Art Bell:  
+That's all right. Everybody makes that mistake.
+
+[00:27:20] Caller 4:  
+Yeah, kind of nervous. Yeah, first time listener.
+
+[00:27:23] Art Bell:  
+All right. Well, it's better your radio is not just first time listener.
+
+[00:27:27] Caller 4:  
+I mean, for first time caller.
+
+[00:27:28] Art Bell:  
+You are nervous.
+
+[00:27:29] Caller 4:  
+Yeah. All right.
+
+[00:27:30] Art Bell:  
+What's up?
+
+[00:27:30] Caller 4:  
+Highly nervous. I'm very rambunctious type.
+
+[00:27:33] Art Bell:  
+Mm-hmm. Well, when I get nervous, it helps me to close my eyes, and imagine about 15 million people listening to every single little tiny word that I'm saying, right? Waiting for me to make a mistake. Does that help?
+
+[00:27:52] Caller 4:  
+No, my parts jumping out of my head right now.
+
+[00:27:57] Art Bell:  
+You'll get used to it anyway. What's on your mind?
+
+[00:28:00] Caller 4:  
+Just you know, calling up saying you know I like your show and everything, and it's very interesting.
+
+[00:28:07] Art Bell:  
+Well, it is, and it is.
+
+[00:28:11] Caller 4:  
+What'd you like to say about that hyperdimensional space?
+
+[00:28:13] Art Bell:  
+Yes.
+
+[00:28:14] Caller 4:  
+I think or hyperdimensional physics is it?
+
+[00:28:17] Art Bell:  
+Yes.
+
+[00:28:18] Caller 4:  
+I think you got to die for the answer.
+
+[00:28:22] Art Bell:  
+There probably will be people who die for the answer to that one, and I hope it's not all of us. No. you know, some. You remember the de Sitter space the scientist was talking about, right? From Hawaii, right. Just punch one little hole, and we all blink out.
+
+[00:28:42] Caller 4:  
+Right. Yeah, I think that's something that's ungraceful. I think you got to kind of go into the next level as with the.
+
+[00:28:52] Art Bell:  
+You mean like death?
+
+[00:28:53] Caller 4:  
+Yeah, I think death. I think it's death.
+
+[00:28:55] Art Bell:  
+It might be in a way. Look, it's as good a conclusion to come to as any other. Absolutely.
+
+[00:29:03] Caller 4:  
+But I enjoy your show. You know, I don't leave on a bad note. Okay. But the other thing about the Y2K.
+
+[00:29:12] Art Bell:  
+Yes.
+
+[00:29:13] Caller 4:  
+About controlling computers and stuff like that.
+
+[00:29:17] Art Bell:  
+Yes.
+
+[00:29:18] Caller 4:  
+I think we're going to talk about the Antichrist. Just a prophecy show.
+
+[00:29:24] Art Bell:  
+Yes. In a way, we're going to have a prophecy show tonight. Right. Believe me, Robert Ghost Wolf is it's serious prophecy. Oh boy, is it serious?
+
+[00:29:34] Caller 4:  
+Right. I missed his last show.
+
+[00:29:37] Art Bell:  
+Will you catch this one? He's describing.
+
+[00:29:39] Caller 4:  
+Yeah, I'm around tonight.
+
+[00:29:40] Art Bell:  
+What are known as the seven thunders. You don't want to miss it. Right.
+
+[00:29:43] Caller 4:  
+Well, they talk about the weather changing and everything, and about the computers. They say the Antichrist was born in '63 in the Gaza Strip. Well, I'm told that he is alive now, and that's how he's trying to control it, something like that. You know, he's trying to control it through computers and stuff like that. But I don't know; it's kind of hard to believe sometimes. But guess, strangest things have happened.
+
+[00:30:10] Art Bell:  
+What do you suppose the Antichrist is doing right now?
+
+[00:30:14] Caller 4:  
+I think he's out in front of his computer, probably going crazy.
+
+[00:30:17] Art Bell:  
+All right, thank you. In front of his computer, going crazy. That's not a bad answer, actually. Anybody else have one? What do you think the Antichrist is doing right now? There are many, many, many who believe Antichrist is now among us. And so, what do you imagine he would be doing right now? The Antichrist. Something evil, huh? East of the Rockies, you're on the air.
+
+[00:30:48] Caller 5:  
+Hi. Yes.
+
+[00:30:48] Art Bell:  
+Hello.
+
+[00:30:49] Caller 5:  
+Hi. How are you?
+
+[00:30:50] Art Bell:  
+Extinguish your radio and clue us in to where you are.
+
+[00:30:53] Caller 5:  
+Sure. Calling from Florida.
+
+[00:30:56] Art Bell:  
+Florida.
+
+[00:30:56] Caller 5:  
+Okay. Listening on WINZ.
+
+[00:30:59] Art Bell:  
+WINZ?
+
+[00:30:59] Caller 5:  
+AM down here 940 on the dial. That's listening to Charlie Rose tonight.
+
+[00:31:05] Art Bell:  
+That's Miami in Miami, right?
+
+[00:31:07] Caller 5:  
+Yes.
+
+[00:31:08] Art Bell:  
+Okay, Charlie Rose.
+
+[00:31:10] Caller 5:  
+Yes, NASA tomorrow at one o'clock is going to release a picture from Hubble detailing an extrasolar satellite.
+
+[00:31:17] Art Bell:  
+Well, detailing a planet, they think they've got a photograph of a planet outside of our solar system. They believe adjacent is. I heard on CNN adjacent some close star.
+
+[00:31:33] Caller 5:  
+Yeah, the fellow that was on Ed Weiler of the NASA Origins program didn't specify the star or any nature of the planet, but
+
+[00:31:41] Art Bell:  
+All right, we'll find out tomorrow though. And twice the size of Jupiter.
+
+[00:31:44] Caller 5:  
+Yeah, I think that's probably been listed in the actually in the print media that particular star. That was one of the first ones that they discovered. But
+
+[00:31:53] Art Bell:  
+Well, I'll tell you, that's one big mother of a planet, twice the size of Jupiter. I said a little while ago, and I'll say it again. If you were on Jupiter right now, there'd be enough gravity that you'd be a puddle of goo. And so imagine twice the size of Jupiter, and imagine now, sentient being of some sort that walked up right on two feet. If that being ever got here. Makes Superman look like a 90-pound weakling.
+
+[00:32:22] Caller 5:  
+Yeah, I think it would be. I think it would be pretty interesting. They had another fellow that was on, also from Time Magazine, who Michael Lemonick, who just published another book called Other Worlds.
+
+[00:32:35] Art Bell:  
+Yes.
+
+[00:32:35] Caller 5:  
+And that Ed Weiler fellow sounded pretty interesting. Some of the new satellites that they're going to be putting up in orbit around 2008 to 2012, looking for some of these extrasolar planets.
+
+[00:32:50] Art Bell:  
+Well, they're finding planets right and left. It turns out planets are a common thing, not an uncommon thing. So what that means is that the chances of life are incredibly high.
+
+[00:33:03] Caller 5:  
+Well, I've always believed that planets are a lot more common, but that's you know human beings we're just getting out of the medieval era, believing that we're the center of the universe. Anyway, it's taken about 500 years to do that.
+
+[00:33:19] Art Bell:  
+You mean we're not the center of the universe?
+
+[00:33:23] Caller 5:  
+No, I hate to tell the people on the planet of the apes, but no, you're not.
+
+[00:33:29] Art Bell:  
+Believe it or not, there are a lot of people who will be very disturbed by that concept. They we view ourselves as really special, but we may not be really special. We may be just average.
+
+[00:33:42] Caller 5:  
+Well, we're special in the sense of we've achieved some degree of success on a relatively small planet on the what did they say in The Hitchhiker's Guide to the Galaxy on the western suburbs of the galaxy. So that's it.
+
+[00:34:00] Art Bell:  
+All right, my friend. Listen, I've got to scoot, but I appreciate the call.
+
+[00:34:03] Caller 5:  
+Are you going to post that picture by any chance on your website?
+
+[00:34:06] Art Bell:  
+Oh, I'm sure we will. I hope it's a good one. I hope you can actually discern a planet. That would be really cool.
+
+[00:34:14] Caller 5:  
+Well, Weiler was saying that he's worked on Hubble for 20 years now, and originally they would be just happy to get even one little pixel. So I think he's probably got a lot more than one pixel.
+
+[00:34:26] Art Bell:  
+Well, the tube will tell the story later tomorrow. Thanks.
+
+[00:34:30] Caller 5:  
+All right.
+
+[00:34:31] Art Bell:  
+You take care. On the international line, you're on the air. Good morning.
+
+[00:34:35] Caller 6:  
+Good morning, Art Bell.
+
+[00:34:35] Art Bell:  
+Hi. Where are you? Where are you?
+
+[00:34:39] Caller 6:  
+I'm calling from Jamaica.
+
+[00:34:41] Art Bell:  
+Jamaica?
+
+[00:34:42] Caller 6:  
+Yes.
+
+[00:34:42] Art Bell:  
+Hey, now that's really cool, Jamaica. Do you know what? I think you're my first caller from Jamaica.
+
+[00:34:46] Caller 6:  
+Well, this is the most expensive toll-free call I ever made. I had to go on vacation to do it.
+
+[00:34:52] Art Bell:  
+Ah. Well, how's Jamaica?
+
+[00:34:57] Caller 6:  
+Oh, it's great.
+
+[00:34:59] Art Bell:  
+I'm sure it is. So you're on vacation.
+
+[00:35:02] Caller 6:  
+Yes, sir.
+
+[00:35:03] Art Bell:  
+Poor you. Lucky you. Well, good. I'm glad to have you. What's on your mind other than Jamaica?
+
+[00:35:11] Caller 6:  
+Ah. I was wondering if you've ever interviewed a Dr. Ellen Crystal.
+
+[00:35:17] Art Bell:  
+No.
+
+[00:35:17] Caller 6:  
+About the Northeast UFO phenomenon.
+
+[00:35:22] Art Bell:  
+The Northeast UFO phenomenon? No, I don't think so. But I'd love to.
+
+[00:35:27] Caller 6:  
+It's well documented in the papers and radio programs up here in the Northeast on the Hudson Valley.
+
+[00:35:34] Art Bell:  
+Uh huh. Oh, the Hudson Valley. Yes, I know about that. And as a matter of fact, I've got a guest coming up on that, so hang in there.
+
+[00:35:41] Caller 6:  
+Oh, really?
+
+[00:35:42] Art Bell:  
+Ah, sure.
+
+[00:35:42] Caller 6:  
+Well, I grew up in the town that they talk about. It's Pine Bush, New York, and she wrote a book called Silent Invasion, and it's well documented.
+
+[00:35:54] Art Bell:  
+Well, hang in there. That is a very well documented case, and I am going to have a guest, if not her, somebody on Hudson Valley. Listen, is Jamaica full of native girls and drinks with little umbrellas and lots of sun and sand and all that stuff, or what?
+
+[00:36:08] Caller 6:  
+It sure is. It is. It sure is.
+
+[00:36:11] Art Bell:  
+Well, that gives us the rest of us hope. How long are you going to be there?
+
+[00:36:16] Caller 6:  
+Till Sunday. I'm here with my wife and my child, so.
+
+[00:36:21] Art Bell:  
+Well, please say hello to both of them. And again, you now go down in the record books of coast to coast AM as the first call from Jamaica.
+
+[00:36:31] Caller 6:  
+I had to figure out some way of getting through.
+
+[00:36:33] Art Bell:  
+Well, you have made it, and just under the wire too, because we're going to the news.
+
+[00:36:38] Caller 6:  
+All right. Thank you very much.
+
+[00:36:39] Art Bell:  
+Thank you. Take care. How about that? The first call from Jamaica. Ham radio operators have a little thing where they try and work all countries, you know, and you get a special little award when you work a hundred countries and then two hundred and then three hundred. You get a little award when you've talked to all fifty states. Well, I've done that, but I wonder how many countries I've talked to, and I wonder if there's a talk show award for like talking to a hundred countries. Probably not. I'm Art Bell from the High Desert. Robert Ghost Wolf coming up next with the Seven Thunders. This is Coast to Coast AM. Do yourself a big favor and keep the dial right where it is. And by the way, if you're disturbed by this kind of programming, prophecy, you'll want to tune out now. Otherwise, turn it up.
+
+[00:39:12] Art Bell:  
+Well, good morning. We sort of were general last hour. One of the items we discussed was why Japan is sending a rocket to Mars. They're sending a rocket to Mars, and why? What could the Japanese possibly learn that we have not already learned by crawling on the surface, mapping the surface, taking photographs? You've got to ask yourself, why are the Japanese sending a rocket to Mars? They are, and I think it begs a whole bunch of questions. Here's one answer. Comes from somebody who faxes me without signature. All right, no one knows why Japan's sending another probe to Mars. Perhaps it is just something they yen to do. Tells you how mystified we are by what they're doing. People writing this kind of stuff. They yen to do it. The yen's about one fifty-seven now to the dollar, something like that. Keeps doing this. We'd be like the old days. Just before we go to Robert Ghost Wolf, a couple of program notes that relate to what you're going to hear tonight. Tomorrow night, Don Zaidle. He wrote a book called American Man-Killers. Folks, this is about the animal world attacking the human population. I'm sure ghost seers are pricking up at this one. Listen to just a couple of the points that we're going to discuss tomorrow night. Listen closely. The explosive increase in animal attacks and resultant human deaths. And then this: missing persons, particularly children, who were in all probability killed and eaten by wild predators, that'll be tomorrow night, and it kind of backs up, not kind of, it does back up what Ghost Wolf has said about, for example, mountain lions beginning to stalk human beings, hunters. And then the following night we'll have Whitley Strieber, and this is really, really going to be something, along with Jaime Maussan, who did the 60 Minutes Mexican version of 60 Minutes, and a volcanologist. And there is breaking news about what's going on in Mexico. One of the volcanoes in Mexico is about to let go. That's what they think. We'll talk about that. There's a lot of volcanism going on in Mexico. I mean, it is really strange what's going on down there. And I know Robert Ghost Wolf has something on that tonight as well. So here he is, Robert Ghost Wolf. Robert, welcome back to the show, my friend.
+
+[00:42:19] Robert Ghost Wolf:  
+How are you doing?
+
+[00:42:20] Art Bell:  
+I'm doing very well. Tell me, Robert. Tell me about yourself. In other words, you are not speaking for any tribe. We always start out by sort of giving that disclaimer. You're not speaking officially for any tribe or any group of elders.
+
+[00:42:38] Robert Ghost Wolf:  
+No, I am a Métis, Art. I'm a mixed blood. It's a very simple thing. I work a lot with elders. I've worked with elders all of my life, and I still work with them. I work with a lot of the tribes. I just came back from a week up in Alaska just before your trip, where I was working with the tribes up there working on Native rights issues, and they have a few prophecies themselves about things that are coming down, which all seem to correlate with everything else that's going on.
+
+[00:43:08] Art Bell:  
+Yes, I heard you were there. Where were you in Alaska?
+
+[00:43:10] Robert Ghost Wolf:  
+I was up in Anchorage.
+
+[00:43:11] Art Bell:  
+Anchorage. All right.
+
+[00:43:12] Robert Ghost Wolf:  
+We did a seminar up there with Nick Begich, and it was a really great show.
+
+[00:43:18] Art Bell:  
+Excellent. I love Alaska. I used to live there. I love. There's once you've been to Alaska, it's very. There's no other
+
+[00:43:24] Robert Ghost Wolf:  
+Place like it anywhere.
+
+[00:43:25] Art Bell:  
+No, there really isn't. And people just think, ah, wilderness. You know, I've seen it in Oregon or California. No, not like Alaska. Anyway, listen. So your background, you're Métis, means your background is what? Mixed blood. What's the blood?
+
+[00:43:42] Robert Ghost Wolf:  
+Mixed blood, American, Native American, and European. So there's Lakota blood in there. There's Iroquois blood in there. There's Italian blood in there, and there's German blood in there.
+
+[00:43:52] Art Bell:  
+Lakota, Iroquois, German, and Italian.
+
+[00:43:55] Robert Ghost Wolf:  
+And if you go to other parts of my family, there's Cherokee.
+
+[00:43:58] Art Bell:  
+Cherokee as well.
+
+[00:43:59] Robert Ghost Wolf:  
+And I think that you had a guest on the other night, Black Fox.
+
+[00:44:03] Art Bell:  
+Yep.
+
+[00:44:03] Robert Ghost Wolf:  
+Who explained the Métis situation quite eloquently, actually.
+
+[00:44:09] Art Bell:  
+It was very interesting. Yes.
+
+[00:44:10] Robert Ghost Wolf:  
+Very gentle soul, and like most people are of that, and so we are what you would call the ghost children.
+
+[00:44:20] Art Bell:  
+The ghost children, yes. You know the whole point of his book, since you brought his name up, was that these ghost children, these Métis, these mixed blood, are now beginning to receive calls to return to their tribes, and the applications to return to tribes are going through the roof suddenly. Pretty bizarre, huh?
+
+[00:44:43] Robert Ghost Wolf:  
+Yep, it is.
+
+[00:44:44] Art Bell:  
+Quite a change.
+
+[00:44:46] Robert Ghost Wolf:  
+Quite a change. But I think everybody right now is searching for their roots. I think that you know there's been so much that has been revealed in the last ten years, about bloodlines, about not just Native American all over the world, the bloodlines of the royal families, the written documents behind the actual Bible, and what actually was said versus what's been printed. It's a wonderful time for discovering truth, but unfortunately, truth can be diserting to a lot of people.
+
+[00:45:29] Art Bell:  
+May I ask you a question that I asked him?
+
+[00:45:31] Robert Ghost Wolf:  
+Go ahead.
+
+[00:45:31] Art Bell:  
+And I have found this to be universally true because I've booked a lot of guests. You know, it's my business, and what I've noticed is the elders that you speak of and you speak to that I don't. They don't go on the air, Robert. They won't go on the air. They won't go on the air. Period.
+
+[00:45:50] Robert Ghost Wolf:  
+If you wanted to do a show, I could get you probably four or five elders who would be willing to come up on the radio and talk.
+
+[00:45:58] Art Bell:  
+Really?
+
+[00:45:59] Robert Ghost Wolf:  
+At this time, because they feel really, really, because they feel that we are basically dealing with regarding the changes in the world the way it is. We're dealing with months.
+
+[00:46:11] Art Bell:  
+Months.
+
+[00:46:11] Robert Ghost Wolf:  
+Months, not years. We're not talking about the days to come like it's some future experience that's going to come in a hundred years that we don't really know when it's going to happen. They feel that we are in the middle of the beginning of what can no longer be altered.
+
+[00:46:26] Art Bell:  
+So you're telling me that elders who would not come on before because we're so close now, would be willing to.
+
+[00:46:34] Robert Ghost Wolf:  
+People feel that their voices have to be heard, and the stories have to be heard, so that the children of today can have a legacy, and at least a direction toward the truth of what they're about and where they come from, and what's going to happen. So a lot of those attitudes that existed for a long time, and I think that the attitudes are justified, because a lot of the words have been misinterpreted, a lot of the elders have been misrepresented, and they don't necessarily understand the sophistication of the media. I've seen a lot of shows where they'll have elders up there speaking, and they chop it up so much that it has nothing to do with what they were saying. Do you know what I'm saying?
+
+[00:47:17] Art Bell:  
+Yes, of course. Do I know?
+
+[00:47:18] Robert Ghost Wolf:  
+So they're like, well, I'm not going to go into that because then it looks like I said this and I've seen it and that's not what I said.
+
+[00:47:24] Art Bell:  
+All right. Will you tell them this radio program is not like that? In other words, they will have, A, enough time to say what they want to say, and B, no one's going to edit what they say.
+
+[00:47:33] Robert Ghost Wolf:  
+Well, next week I'm going to be talking to the Hopi elders.
+
+[00:47:36] Art Bell:  
+Well, look, do it if you want. I'll get to you and- Here's what I'd like to do. I think.
+
+[00:47:40] Robert Ghost Wolf:  
+Okay.
+
+[00:47:41] Art Bell:  
+I'd like if you can get a or two Hopi elders to come on. I'd like to have you on with them.
+
+[00:47:48] Robert Ghost Wolf:  
+I will. I will talk to them about that this weekend.
+
+[00:47:51] Art Bell:  
+Let's do it.
+
+[00:47:52] Robert Ghost Wolf:  
+Okay.
+
+[00:47:53] Art Bell:  
+All right. Now, that having been said, obviously you've been talking to the elders, and you, first of all, what are the seven thunders?
+
+[00:48:05] Robert Ghost Wolf:  
+There are many prophecies, many prophecies. I mean, I have two books out now that are just, you know, they're doing really well. People are getting attention from all over the world. I mean, literally all over the world. I know, and they only scratch the beginning of the prophecies that I went through, that I learned, that were given to me to hold and to express. And we are now at a point where the other prophecies, meaning that which is hidden within the Mayan records, that which is hidden within the Inca, that which has been hidden within the tribes here in North America that have been held back because of after 500 years of persecution, you learn to keep your mouth shut.
+
+[00:48:55] Art Bell:  
+Yeah,
+
+[00:48:55] Robert Ghost Wolf:  
+And there are so many things in the prophecies that relate to our previously fixed agenda on what religion was and where everybody came from and how it happened that it would only result in great detrimental harm to the people who had the stories. There was also because of the persecution and the genocide that went on here in this country, and it went on all over the place. But what happened here? There were people who would speak about the prophecies, and they would literally have their eyes burned out or their tongues cut out. And we're not talking about a hundred years ago. I'm talking thirty years ago.
+
+[00:49:33] Art Bell:  
+Thirty years ago,
+
+[00:49:35] Robert Ghost Wolf:  
+Yes. And so at that time, nobody was willing to come out. It was too dangerous. But now we're at a point where I think that the elders are looking at what's going on in the world universally, especially what's happening with the children, because it's no longer an isolated situation that's happening somewhere far off the rez down in L.A. It's happening right on the reservation. It's happening in Canada. It's happening in Alaska. It's happening in China.
+
+[00:50:03] Art Bell:  
+Slow up a little bit. I know about everything. You know what occurred in Oregon and what's occurred. I've got a list of the school killings recently, and it's a mile long. Now, I didn't know it was going on on the reservation.
+
+[00:50:16] Robert Ghost Wolf:  
+Well, actually, for several years now, I've been working with people up in Canada, where the suicide rate of the youth up there, between the ages of 15 and 18, has been over 50 percent.
+
+[00:50:30] Art Bell:  
+What?
+
+[00:50:30] Robert Ghost Wolf:  
+That's right, because they just feel a sense of hopelessness. There's like, where do we go? What do we do? I mean, there is nothing. Everything that we have is a lie. So where do we go?
+
+[00:50:41] Art Bell:  
+Ah, that's beyond the pale. Over 50 percent in some tribes in Canada.
+
+[00:50:48] Robert Ghost Wolf:  
+Yeah, I'm not even close to exaggeration. And we're talking about now the situation with many elders. I know it's there's a tragic thing going on right now up in Alaska, where the elders are mortgaging their properties and selling their properties to try to get rights for their own land to operate their own corporations, so they can sell their own resources and feed everybody in the tribe. And it's turned into a vicious cycle. We have another really tragic situation going on in San Carlos, Arizona, with the Apache elders down there, where basically you have outside influences and corporate influences coming in and abusing tribal funds, abusing tribal resources. And the thing is, there's a block against a lot of this news getting out. And so they feel that because of situations like that, that they have reached the point of no return, of hopelessness, and that they are more concerned. Though this is the part that's important, they're more concerned about the human element and the fact that the youth of this world, which is tomorrow's future, is basically giving up. And if they give up, where are we going to go? What are we going to have? It's like the world that we know is is coming to a closure in many ways. We're going through so many changes so fast that even if you are sitting in the newsrooms of CBS or CNN or listening to the Art Bell show, it's overwhelming. It's just overwhelming the sense of malaise and hopelessness is overwhelming. So what they're saying is, why don't we come out and at least let our stories be heard? Because everyone keeps coming and knocking at the doors. And I am talking about elders. I am not talking about people. There are people who resent them wanting to do that. There is a definite, real danger to them doing that, both from the outside and from the inside. So it's a very courageous thing. I just came from working with an eighty-something-year-old grandmother. I don't remember her age, up in Cordova, Alaska, who's the last grandmother to speak the language of her tribe. And she's trying to put together a cultural center so that the culture of the people at least stays alive. Otherwise, it will pass with her passing.
+
+[00:53:22] Art Bell:  
+My God, what a terrible responsibility to be the last one to speak the language of your tribe and to be in your eighties.
+
+[00:53:27] Robert Ghost Wolf:  
+She's yes, it is.
+
+[00:53:29] Art Bell:  
+Listen, I want to run something by you that somebody sent me, and I can't get out of my mind. You just spoke about all the problems going on in the schools and with the young people, and somebody faxed last night. Why is it not reasonable to consider that the behavior of the whales and the dolphins, seemingly suicidal, inexplicable, beaching themselves, killing themselves? They're mammals. Why is it not reasonable to conclude that we are being affected by whatever it is that's affecting them.
+
+[00:54:06] Robert Ghost Wolf:  
+Are you asking me why it's not conceivable?
+
+[00:54:10] Art Bell:  
+Why it's not reasonable?
+
+[00:54:12] Robert Ghost Wolf:  
+It's totally reasonable. I think it's total reality.
+
+[00:54:14] Art Bell:  
+Yes, so do I.
+
+[00:54:16] Robert Ghost Wolf:  
+We, you know, we live along with these other beings. Yes, we are mammals. Now, I believe that I've read some scientific reports where they actually say that, for the most part, dolphins are more intelligent than we are.
+
+[00:54:31] Art Bell:  
+Well, yeah, I've heard that.
+
+[00:54:33] Robert Ghost Wolf:  
+Utilize more of their brain than we do.
+
+[00:54:34] Art Bell:  
+I've heard that too.
+
+[00:54:35] Robert Ghost Wolf:  
+And yes, they feel it. And you know, and then we're missing the whole other point of it is that all life is connected. You know, it sounds in the '70s like you know some metaphorical utopian concept, but it's a total reality. When you turn around and blow up five atomic bombs in the belly of the Earth, then the beings on that Earth are going to feel what she's feeling. It's the same way when something happens to someone in your family, and you have a premonition that I have to call Uncle Joe.
+
+[00:55:10] Art Bell:  
+Right.
+
+[00:55:10] Robert Ghost Wolf:  
+And then you call up Uncle Joe, and you find out that Uncle Joe's passing, or he might have already passed. Right. We are interconnected with these feelings, and so we have a situation where we keep plundering the Earth. Period. Regardless of who's to blame, my purpose here is not to point fingers. It's that we have to change the way we're looking at things. If we are going to make it through the next four years, we have to change the way we're looking at things.
+
+[00:55:39] Art Bell:  
+Rather quickly.
+
+[00:55:41] Robert Ghost Wolf:  
+We better do it last week.
+
+[00:55:44] Art Bell:  
+All right. Well, I just, you know, it just struck me, and I have no idea what's causing whales to beach themselves. People speculate about lines of magnetics, and well,
+
+[00:55:53] Robert Ghost Wolf:  
+There are stories of birds committing suicide.
+
+[00:55:55] Art Bell:  
+I know. There's all kinds of things you can speculate about lines of magnetic influence, that sort of thing. You can speculate about chemicals. You can speculate about air pollution. Whatever you want to speculate about, but whatever it is, and I don't know what it is, it's reasonable to assume that all mammals are affected.
+
+[00:56:18] Robert Ghost Wolf:  
+Well, here's an interesting.
+
+[00:56:19] Art Bell:  
+The higher the order, the more of the effect.
+
+[00:56:21] Robert Ghost Wolf:  
+Here's an interesting thought to think along with that. You have several groups of migratory birds that are no longer returning to their nesting grounds all over North America. You also have a situation going up in Alaska, and up along the rivers through Canada, where the salmon are not returning to spawn.
+
+[00:56:40] Art Bell:  
+I know.
+
+[00:56:40] Robert Ghost Wolf:  
+And you also have a situation going on where several indigenous tribes throughout the world have stopped having children. Was that a coincidence? That
+
+[00:56:48] Art Bell:  
+I didn't know.
+
+[00:56:50] Robert Ghost Wolf:  
+Is that a coincidence? I mean, down in Australia there are many Aboriginal people who have simply stopped having children because they feel that this is not a time to bring youth into world.
+
+[00:57:00] Art Bell:  
+All right, hold it right there. We'll be back after a break here at the bottom of the hour. But think about it. Are all of these are all of these behaviors linked? It makes more common sense to imagine they are than to reject it. These aberrant, inexplicable behaviors are they linked? I'd almost be willing to put money on it.
+
+[00:59:36] Art Bell:  
+Good morning, Robert Ghost Wolf is my guest, and he'll be right back. We're about to get into the Seven Thunders. It's prophecy. Bear that in mind. It's prophecy. But according to Robert, tonight we are now only months away from it. So close that elders that previously would not come on the air now are going to. Is that something? And believe me, that is something, because I tried. Earlier, last hour, somebody was speculating about it. Was talking about the Antichrist, and there are many who believe the Antichrist is now alive. And I just got the following. All right, because I was asking, what do you suppose the Antichrist is doing right now? I mean, right now, if he's actually alive and on Earth right now, what do you suppose he's doing? Speculation, right? Invitation. All right, the Antichrist is obviously talking to his dad about preparations for taking over the family business. Thanks, Wally. One other quick item. No, I'll hold this for you for a second. We are going to be talking volcanism on Friday with Whitley Strieber. There's some heavy-duty stuff going on in Mexico, and I just got a fax from Ray, who says, " Art, volcanoes, you better check out the Mammoth Lakes area. Wow, you want to talk about movement? There are so many dots there in the last 24 hours that the red dots have begun to turn black. Check the website. We've got a link to that, by the way, on my website. So if you want to go see what's going on at Mammoth, they put a little dot wherever there has been earth movement that is magma related. They believe. Just a couple of quick things here, Robert, that I would like to read. One, from Canada, Art, Stacy from Vancouver here with an interesting tidbit, disappearing food supplies and so forth. As you may know, there's been a bit of a salmon war going up here, on up here between my country and yours, regarding fishing off the coast. The salmon stock is dwindling to the point of extinction. Tonight, listening to CFUN 1410, that's my affiliate in Vancouver. During a news break, the news was reported that the current thinking on the shrinking salmon stock is that global warming has driven the fish further north, out of normal territory. Question must be asked: How will this migration affect the salmon's race memory for returning to its spawning grounds? And one step further, will they find instead that global warming and the changing environment have simply killed off the salmon stock? And would they tell us if that was so? Any comments, Robert?
+
+[01:02:32] Robert Ghost Wolf:  
+Well, if you were to go up to Alaska and you were to talk to many of the native people up there, they would tell you that in fact many of the rivers that once had salmon are now totally depleted of the salmon.
+
+[01:02:44] Art Bell:  
+Oh, I know.
+
+[01:02:45] Robert Ghost Wolf:  
+And they did tell me that if they migrate and they move, this is what happens: they simply don't spawn. So what we're talking about is the extinction of life in the oceans.
+
+[01:02:58] Art Bell:  
+One other, Art, could you please ask Ghost Wolf? My information tells me that about two or three years ago there was one Hopi elder left who still lived on his land, the way the Hopi have all through time. I was told when he dies there'd be no one left living the life taught by the ancients. Is he still alive?
+
+[01:03:20] Robert Ghost Wolf:  
+I believe that who they're speaking about is grandfather Titus, and Titus has passed away. And there was a lot of controversy when Titus left, just prior to his leaving, because in the end the story goes that what he did was he sang one of the songs that he was not supposed to sing, which would start the earth changes. And he felt that it was time for things to change because the way the world was going, there wouldn't be a world and there wouldn't be a people.
+
+[01:03:51] Art Bell:  
+All right, so we're going to begin with the Seven Thunders, but again, I want to be sure that I understand.
+
+[01:03:56] Robert Ghost Wolf:  
+Well, let me go back to the point of where do they come from? Basically, back in the '80s, I'd say the beginning of the '80s, '82, '82. About then, there was a council, a meeting in the mountains of Taos.
+
+[01:04:13] Art Bell:  
+Uh huh.
+
+[01:04:13] Robert Ghost Wolf:  
+It was basically called the Rainbow Walk.
+
+[01:04:17] Art Bell:  
+Okay.
+
+[01:04:17] Robert Ghost Wolf:  
+And it had to do. It was started by elders from the Algonquin people of the Northeast.
+
+[01:04:22] Art Bell:  
+Right.
+
+[01:04:22] Robert Ghost Wolf:  
+And they went around and spoke to the elders of various nations, and where all these different nations got together to bring their prophecies and talk about things that they thought would be occurring because it was quite evident to them that we were coming into the time of change that we were coming that the warnings were starting to come.
+
+[01:04:38] Art Bell:  
+That makes sense.
+
+[01:04:39] Robert Ghost Wolf:  
+And from there, I remember sitting there listening to. I mean, there were Hopi, there were Lakota, there were Algonquin, there were Cherokee.
+
+[01:04:47] Art Bell:  
+They were basically comparing notes on prophecy.
+
+[01:04:49] Robert Ghost Wolf:  
+They were comparing notes, and one of the things that they spoke about was the seven thunders. And what has happened over the years is that as I would go around and talk about the seven thunders and ask questions about them, I found out that the stories were quite involved and layered, and that there were various prophecies that connected to it. And when I put out first book, Last Cry, I was already working on the Seven Thunders, which was originally supposed to be part of that book, but the book just got too big, so we put it out in the second book, which is Winds of Change, which is like volume two. And what the Seven Thunders had to do with were basically, as the thunder would come from the mountains. There would be a rolling thunder across this earth. There would be a warning each time that the eagle put his talons into the earth and shook it, and there would be a great shaking. And that there would be certain warnings. The first three thunders would be warnings that we would have time to turn around and change our attitudes to change things. But then, by the time the fourth thunder came, if it had to come, in other words, between each thunder, you would have time to change. You would have time to realize what was going on. If you didn't change, another thunder would come. But by the time we hit the fourth thunder, which we've already well well into the fourth thunder, by the time we hit the fourth thunder, the course of events could no longer be altered. That they would fall down in a certain manner, and that the world would then become a very strange place. That we would see things that we never thought that we could see. We would see beings that we never thought were there. We would start to have communication again with the stars. We would notice dimensional rips, and the Earth itself would create a war with valued life. The Earth itself would rebel against what was being done to her.
+
+[01:06:45] Art Bell:  
+There are inescapable parallels to the Bible.
+
+[01:06:52] Robert Ghost Wolf:  
+Yes.
+
+[01:06:53] Art Bell:  
+Inescapable, absolutely. All right. Let's begin with what already has happened. What was past tense? The first thunder.
+
+[01:07:06] Robert Ghost Wolf:  
+The first three thunders. We're starting with the first one. Should be a good place. But the first thunder had to do with the fact that there would be millions of starving children all over the world. They saw millions of starving children and starving people, and that basically the cries of these people would go unanswered. They would be ignored. It would appear that little groups would try to do things, but nothing would ever happen, and that this would start off in a small area, and it would start to spread. And we have seen this, you know, all over the world in what we call in America third world countries.
+
+[01:07:40] Art Bell:  
+Yes.
+
+[01:07:41] Robert Ghost Wolf:  
+And now we're seeing it back home. We're seeing it right here. Many people in America, I think, because we're so media blind, we're so drugged out by movies and media and what the pictures are and what's going on, and we live our life letting everybody do everything for us on TV or in the movies rather than do it ourselves, that we tend to forget that the majority of the world does not live by the American perception. So we have thousands of children in Africa going around starving. With Rwanda, we have it in China, we have it in Indonesia, we have it in South America, we have it in Europe. We then would move into the second thunder. The first one was the starving people, where no help would be.
+
+[01:08:30] Art Bell:  
+Well, and with regard to nature, there's something too in the first, right? In other words, we'd be pushing nature to the limit.
+
+[01:08:37] Robert Ghost Wolf:  
+We would start to be. We would start to go against the laws of nature, and that nature would start to rebel. We would start to see the waters become tainted. We would start to see the trees react. We would start to see the disappearance of certain vegetation.
+
+[01:08:53] Art Bell:  
+All right. Well, that's long since occurred.
+
+[01:08:55] Robert Ghost Wolf:  
+Yes. Then we move into the second thunders, and the second thunder had to do with the coming of the comet. Hale-Bopp. Hale-Bopp. Yeah, I was just with him up there in Anchorage. He's interesting guy, Mr. Bopp.
+
+[01:09:12] Art Bell:  
+Oh, Mr. Bopp. Yeah, I've talked with Alan Hale many times, but never Thomas Bopp.
+
+[01:09:19] Robert Ghost Wolf:  
+He's real interesting. He spent most of his time salmon fishing, but and he's really trying to set up an incredible program for kids where they can come on and work and learn astronomy through the internet and set up some telescopes where anybody can come from a school and go in and find out and learn how to use the telescopes through internet. It's pretty interesting what he's doing.
+
+[01:09:40] Art Bell:  
+So then the comet to the Native American was what's the right word, a warning, a marker.
+
+[01:09:46] Robert Ghost Wolf:  
+It was a warning. It was a warning that this was the what preluded the coming of the purifier that we would see and I'm going to go to the Hopi end of it because they're most articulate on it that we would see the twins return to the Earth and the comet would be known by a blue and a white tail.
+
+[01:10:09] Art Bell:  
+It had that
+
+[01:10:10] Robert Ghost Wolf:  
+And it had that and that the twins would come. One twin works with the North Pole. One twin works with the South Pole. They're the guardians of the entryway to the inner Earth and that as they came they would start to move the Earth. They would start to move the frequencies that cause consciousness to work, that there would be changes within our consciousness, within our perception, and within the Earth itself, because again, all things are connected in a web.
+
+[01:10:38] Art Bell:  
+Let me go to science. Are you talking? We talked a little bit about this last night. Are you talking about the Schumann resonance frequency, the virtual frequency of the Earth itself?
+
+[01:10:47] Robert Ghost Wolf:  
+I'm talking about the frequency of the Earth, but that was a very interesting point that was brought up last night. I am not talking about the Schumann theory.
+
+[01:10:53] Art Bell:  
+Okay.
+
+[01:10:53] Robert Ghost Wolf:  
+The Schumann theory, to me, is the Schumann theory. It's an interesting theory, and it's based upon one perception of finding out what's going on with frequency based from moving radio waves.
+
+[01:11:05] Art Bell:  
+Yeah, one way of measuring something. It's one way of measuring something,
+
+[01:11:09] Robert Ghost Wolf:  
+But if we one was to really want to go into understanding Earth frequency, I would suggest that they read the books on the Mayan prophecies by José Argüelles, or and they would get into understanding the work of Nikola Tesla,
+
+[01:11:25] Art Bell:  
+Right?
+
+[01:11:25] Robert Ghost Wolf:  
+Because he actually worked with the frequencies. He understood the frequencies. He made it work. He turned around and produced electricity from the ground, understanding how it worked. That's right. And many of the principles of the physics that's used in HAARP today are programs that were initiated by Tesla, and we find that the Earth frequency is actually somewhere around 10,000 to 12,000 hertz. When Tesla worked with energy, he worked above 400 hertz, so it would not have harm to human beings and to other living beings on the planet, he tried to explain this as a warning when they were doing the Philadelphia Experiment, saying you can't do this with a 60 hertz power generator. You're going to create too low a frequency. You're going to have grotesque things occur.
+
+[01:12:15] Art Bell:  
+They did,
+
+[01:12:16] Robert Ghost Wolf:  
+And they did. But so no, I'm not talking about that Schumann theory. You're talking about if we go to The Mayan Factor. Excuse me, that's the name of a book. The Mayans talk about that the Earth frequency is eight. They keep referring to it being eight. Eight. Okay, whatever that means, and that we will speed up that frequency will intensify, and I think that we have a lot of signs today of things speeding up.
+
+[01:12:49] Art Bell:  
+No kidding.
+
+[01:12:50] Robert Ghost Wolf:  
+I mean, life speeding up. With like where you were saying earlier on the show, there's not enough time in a day to do what we have to do. Had a grandpa do it? We don't know. So we're talking about Earth frequencies changing, and we're talking about electromagnetic pole shifting. If we talk North and South Pole, and we talk about the twins coming back and playing with the pole, well, we definitely have a flux going on with the electromagnetic fields.
+
+[01:13:12] Art Bell:  
+We do
+
+[01:13:13] Robert Ghost Wolf:  
+Back and forth, and it's a continuous thing. It's constantly changing. They've constantly got to revamp their equipment on airplanes, on shuttles, on satellites to keep everything in balance.
+
+[01:13:25] Art Bell:  
+Again, we were talking about that last night scientifically, though, that a lot of what are regarded as constants by science are not constants at all are now being found not to be constants at all because they're changing.
+
+[01:13:39] Robert Ghost Wolf:  
+Yes, yes, absolutely. And I thought it was an interesting thing that you and Richard brought up about. It was good to hear someone actually say, from a scientific neighborhood, that the sun had to do with hyperdimensional physics. Yep. And like, hooray, we're finally getting people to realize it. And we're dealing with the fact that the sun is affected by planets. The planets affect the sun, not the other way around, because the sun really has a very small degree, maybe one percent, and then the planets are the other ninety-nine percent. We are going through shifts right now in our solar system, where the planets are realigning, where the whole galaxy is literally realigning itself and changing positions. And that, based on what was said last night, now here from another perspective, you're going to see a lot of chaos between now and August.
+
+[01:14:37] Art Bell:  
+Now August
+
+[01:14:38] Robert Ghost Wolf:  
+22nd, you've got a situation going on where you've got five planets in alignment, pulling on each other, and you've also got an eclipse that's going to last an eclipse, a solar eclipse that's going to last some 52 hours.
+
+[01:14:53] Art Bell:  
+Excuse me, 52 hours.
+
+[01:14:55] Robert Ghost Wolf:  
+52 hours. That's a guesstimate. So if it lasts 53, and I was wrong, but it's going to last a lot longer than two days. Now I don't know if that's going to be the whole world. I don't believe it's going to be the whole world. It depends upon the angle of the sun. We go into the third thunder, and the third thunder talks about what had come from the comet that's known as the green mist. Now I struggled with that one for a while, but I think I have an answer for what the green mist was, and the green mist has got to do with fungus that's on the plants, fungus that's in the wheat, fungus that is causing, and it talks about there's a result of this. There would be three devils, three demons. Two of the demons could possibly be controlled, but the third one could not be controlled, and they would cause disease and havoc amongst all life forms. All life forms, because all things need water. When we would reach a point where the animals would start to begin to be born with mutations, and we know well now that we've seen the frogs with five legs, the fish with two heads,
+
+[01:16:07] Art Bell:  
+Oh sure,
+
+[01:16:08] Robert Ghost Wolf:  
+The snakes, the rabbits with four ears. I mean, these things now are like all over anybody's newspaper that they can go in. Even up in Spokane, they had it in the newspaper.
+
+[01:16:18] Art Bell:  
+That's right.
+
+[01:16:19] Robert Ghost Wolf:  
+And they said that when that happens, it would be roughly a year to two years before we would start to see that in human beings. And there have been reports of children now being born in Mexico without organs, with extra limbs, without brains, and this would be the beginning of the warning of the fourth thunder. Now, all of these things have happened slowly over a period of years, but they have happened.
+
+[01:16:51] Art Bell:  
+No, it's right. We just keep getting the stories, and we sort of, on a daily basis, like a slow-cooking frog, we digest them.
+
+[01:16:58] Robert Ghost Wolf:  
+Now we sit and we're dealing with these little demons, which was a very good word for them, and we're talking about the fungus. Now, why did I say fungus? Well, a lot of the disease that's going on now, and there's a tremendous outbreak of tuberculosis. Everybody is suffering from respiratory things.
+
+[01:17:18] Art Bell:  
+Yes,
+
+[01:17:19] Robert Ghost Wolf:  
+The smoke that's coming up from Mexico is coming from fields that have been sprayed. The smoke that came down through Montana and Wyoming.
+
+[01:17:28] Art Bell:  
+God, I never thought about that.
+
+[01:17:30] Robert Ghost Wolf:  
+Canada is coming from fields that have been sprayed and used for experimental purposes.
+
+[01:17:35] Art Bell:  
+God, I never thought of that.
+
+[01:17:37] Robert Ghost Wolf:  
+And I'm saying this now, but if someone wanted to like write to me, I have the documentation of all this. It's not just I sat there one day and said, " Wow."
+
+[01:17:45] Art Bell:  
+Look, you don't have to document this. I know full well.
+
+[01:17:48] Robert Ghost Wolf:  
+We well, I have scientists and physicists and doctors all over the world who are now starting to write to us and confirm what we're talking about. And with and I said, " Well, what are these things?" I mean, we try to use the natural means of curing these things, and they seem to have an intelligence of their own.
+
+[01:18:04] Art Bell:  
+Robert, people down in Texas are really, really getting sick. It's no joke. People are staying indoors, and the health warnings mean exactly what they say.
+
+[01:18:14] Robert Ghost Wolf:  
+The scary thing, Art, and we'll get into it after your break, is that I don't think it's entirely nature.
+
+[01:18:19] Art Bell:  
+All right, great. The third thunder is already occurred, and we're in the fourth. I never thought about that. They sprayed those fields, didn't they?
+
+[01:20:06] Art Bell:  
+Good morning from the High Desert. My guest is Native American Métis Robert Ghost Wolf. Going to be talking about well, we are talking about the seven thunders. The first three have already occurred, and I'll briefly go over those. And we are now in the fourth. The fourth marks, according to prophecy, the point of no return. That's what I call it, anyway. A time during which, if you have not corrected your ways, what is to come is inevitable. We'll continue with all of that in a moment. Well, all right. The seven thunders. This is Native American prophecy, a lot of it Hopi prophecy you're hearing, and we have already gone through the first three thunders, and the first three thunders really have already occurred. For example, number one, testing nature to the limits. We've done that. Definitely have done that, haven't we? Second thunder, and I'm giving these are very short. There was much more to them. Are the ocean beginning to die, with marine life escaping to land? Sound familiar? The third thunder. The crossbreeding of animals will begin. Tampering with DNA will begin. Cloning. Cloning soulless people for slavery, flesh-eating viruses, no perceivable cure. In the third thunder, we are now in the fourth thunder, and Robert tells me that with the fourth thunder, in essence, I use the phrase the point of no return. In other words, by the time you're actually in the fourth thunder, it is going to go forward inevitably. Robert,
+
+[01:22:17] Robert Ghost Wolf:  
+What is going to occur cannot be reversed; it can only be softened. We can change the outcome, the
+
+[01:22:25] Art Bell:  
+Degree of it,
+
+[01:22:26] Robert Ghost Wolf:  
+The degree of it, if we catch hold of what the fourth thunder is all about, and it comes back. We're not quite through with the third thunder yet,
+
+[01:22:36] Art Bell:  
+All right?
+
+[01:22:37] Robert Ghost Wolf:  
+Because it has to do with the fact that everything on this earth, everything that's doing with living life, organic life, trees, birds, fish, people, every flowers, it's all connected to water, and the water and the cycles of the water that move up to the clouds, that come down to the mountains. All the ecosystem is all connected like a fine net, like the little cells inside your hard drive, and if those on a computer, and if those cells are not communicating properly, what you have is a distortion. So what you have now is going back to the third thunder, and it's not all the earth doing to us; it's more or less what we're doing to the earth and how the earth is reacting. We're coming now to the fact that we have been using since World War II zillions and zillions of tons and gallons of petrochemicals that we convert to fertilizer, that we create to bug sprays. This goes into the soils, and we're seeing the soils becoming devastated and lifeless. They can't support life. Then they come out with something else that's a chemical distortion to try to supercharge the soil with life to create plants that we now eat. That we're now eating the chemicals. The animals are now eating the chemicals, and we're eating food. The animals are eating food that no longer has the minerals, that no longer has the resources that it has to sustain life in a balanced way. We're also seeing, as a result of this, as it goes through the water cycle, we're seeing the atmosphere itself start to become diseased. And the atmosphere of the Earth is very close in the way that I've been taught to look at it. It is very similar to the skin on the body. It is the largest organ that we have. So the atmosphere, even though we see through it, we think, is basically the largest organ on the Earth. And this atmosphere becomes ill. We start to see holes in the sky. Well, what are holes in the ozone? Are they not holes in the sky?
+
+[01:24:36] Art Bell:  
+They are.
+
+[01:24:37] Robert Ghost Wolf:  
+And this then lets these detrimental radiations and whatnot come down and mingle with life forms here, causing them to further distort in their duplication. Then we have now we even have holes in the ionosphere that we are plugging in the ionosphere. That the scientists say, don't worry, we can close them up. Well, I think I read some stuff by Edgar Cayce a long time ago where they did that on Atlantis, and they said the same thing. You are tampering with the natural order of things, not understanding what the natural order is.
+
+[01:25:12] Art Bell:  
+You also said something before the news that I want to be sure this audience gets regarding the fires in Mexico and the smoke here in the U.S. Those fires are carrying particulate material from fields that have been really sprayed,
+
+[01:25:29] Robert Ghost Wolf:  
+Really spread, and we're dealing with things that have been sprayed with chemicals that are recycled from biological warfare. In essence, we're dealing with experiments with plant RNA and human DNA, where they actually, in the fields of wheat up in Canada, tried to see how they could cross these two species. So you're creating now.
+
+[01:25:57] Art Bell:  
+Do you mean by that? What do you mean, human?
+
+[01:26:00] Robert Ghost Wolf:  
+Well, what I mean is that plant life basically reproduces itself, and the cells are composed of RNA.
+
+[01:26:06] Art Bell:  
+Right.
+
+[01:26:06] Robert Ghost Wolf:  
+When you're dealing in the human body or the animal body, you're dealing with DNA.
+
+[01:26:11] Art Bell:  
+And they tried to combine all.
+
+[01:26:12] Robert Ghost Wolf:  
+And they tried to crossbreed the two factors.
+
+[01:26:16] Art Bell:  
+Great.
+
+[01:26:16] Robert Ghost Wolf:  
+They tried to do this with plant life. They're doing this with plant life all over the place. And where they have experimented with the fields, like in the valleys of California, like in the valleys of Arizona, up in Canada, the wheat that grew as a result could not be used to make bread because basically it was infected with a fungus and it wouldn't rise.
+
+[01:26:39] Art Bell:  
+Wow.
+
+[01:26:40] Robert Ghost Wolf:  
+So what they did was, and here's where it gets a little diabolical. What they did was they sold it to pasta companies because you don't have to make pasta rise.
+
+[01:26:50] Art Bell:  
+That's right.
+
+[01:26:51] Robert Ghost Wolf:  
+The other thing that they did was they gave it to third world countries, including Native Americans, as surplus food. And now all these people are eating this food with the fungus in them, and they're all developing liver ailments. They're all developing respiratory illness. They're all developing Alzheimer, and so it was like, well, what are they doing? The same thing in another theater is happening to the fields in Mexico. They spray the weeds so that people don't collect organic herbs. They spray them so they don't bring pot up here. So they just fly at random through a jungle and spray a whole section of you know several square miles, just dropping the stuff from the sky.
+
+[01:27:37] Art Bell:  
+And all of that's burning.
+
+[01:27:39] Robert Ghost Wolf:  
+All of this is burning now. What is it? What is it? Is something that you're going to start hearing a lot about now. They're called prions, and the prion is basically your basic protein building block of all life. And what's happened in the prion is, we're getting reports and different sources that are saying, well, we have all these viruses. We recognize the symptoms, we recognize the causes. As a matter of fact, I think they even had a program on 60 Minutes a couple of weeks ago about this subject, where they were talking about they can see the symptoms, they can see what's resulting, but they can't find the virus. Well, they can't find the virus because basically it's mechanical in nature, and what it is is frequency virus. It's called a stealth virus, the same thing that goes into your computer and infects the computer. And when you read these reports side by side, when you look at what they say about what's happening to the computers and how you're losing memory, how programs are locking up, and they refer to hard drive. If you transpose them side by side, what they're saying is what's happening in the human being as symptoms of disease: Alzheimer's, cor pulmonale syndrome, respiratory illness.
+
+[01:29:05] Art Bell:  
+I'll give you one.
+
+[01:29:06] Robert Ghost Wolf:  
+Okay, they're identical.
+
+[01:29:07] Art Bell:  
+Down in Los Angeles, they've been running a story. Linda reported. Lynne Maltow reported on it last Sunday. There is now something called, for lack of a better name, the X Files disease, whatever that is. Now that means they have no idea what it is. Some kind of virus, apparently, where people one day are feeling fine, then the next day they're not feeling so well. They begin to notice symptoms that are typical of the flu, and within 24 hours they're dead. Their lungs have filled. They have a type of pneumonia, and they're dead. And I know of nothing. And this is killing people in their 20s and 30s, healthy people, healthy people.
+
+[01:29:54] Robert Ghost Wolf:  
+Well, we're working. We're working with these for a better word, lack of a better word. I'm going to call them electronic viruses, and the electronic viruses can be easily manipulated by frequency. They're experimenting with this now in new forms of warfare, where HAARP is part of that experiment, where they're working with certain frequencies that can cause changes and effects within a human being. Everything from emotional to effects that lead them into total disorientation. They come down with strange flu-like symptoms that seem to come up out of nowhere.
+
+[01:30:31] Art Bell:  
+That's it.
+
+[01:30:33] Robert Ghost Wolf:  
+The other thing that a lot of people are suffering from today is is something called chronic fatigue, where all of a sudden you're walking along, you feel fine, and you feel like your legs are going to go out from under you. You feel like you're going pass out, and you just have to lie down. You're wondering what the heck this is,
+
+[01:30:48] Art Bell:  
+Right?
+
+[01:30:48] Robert Ghost Wolf:  
+And it comes out of nowhere, and then it seems to go for no reason, and then you're fine for a period of time, and then all of a sudden it hits again. And when it hits, it just wells you over.
+
+[01:30:56] Art Bell:  
+What do you think it is?
+
+[01:30:58] Robert Ghost Wolf:  
+It's absolutely these stealth viruses. It's absolutely electronic created viruses that are responding to frequencies and experimentation. See, the thing is, we can't look at everything like nature is killing us. Everything that's alive is bad, and the gods are punishing us. What we're experiencing now, and this is the important point, I think, that the elders are trying to get across right now, and allowing me to talk about, is that what we're seeing is what we're doing ourselves, because we are not getting the information. People are not finding out about these things. They have people all over the place working on cures for this, but people are as afraid not to come out and talk about what they're discovering as Bob Dean's reluctant to come out and produce the evidence that he has, because you'll have the men in black pull up to your door, your clinic will be shut down, your practice will be shut down, and you won't be able to work.
+
+[01:31:59] Art Bell:  
+So this is all part of the fourth thunder. Another thing that's part of the fourth thunder, the devil winds, you call them, huh?
+
+[01:32:07] Robert Ghost Wolf:  
+The beginning of the fourth thunder, we would start to see the devil winds, and the devil winds would be these strange windstorms that would come up out of nowhere and blow beyond 200 miles an hour. Eventually, they would start to pick up. We would see El Nino come, and El Nino not only having the effects in the ocean, where the ocean itself would heat up, sometimes 15 and 20 degrees higher than it should be. We would see strange abnormalities going on because of El Nino, where, like on South America, they're experiencing tides that are up to 15 feet higher than they should be. We're seeing entire portions of the coastline of Peru and Colombia washing into the ocean. On the other side of the Earth, we're seeing the other extreme of it. We're seeing drought fires in Australia and in Indonesia. We're seeing very low tides. It's all part of El Nino.
+
+[01:32:58] Art Bell:  
+We're seeing something really weird that was on last night's program. I got a fax from a person in Oklahoma, who said they had a whole line of tornadoes, and that's not unusual for Oklahoma, of course. But what was weird was these tornadoes were actually going in the opposite direction, and that was confirmed by all. It was a big buzz on the radio, talk radio there, and television that they actually had photographs of the rotation of tornadoes the wrong way. That's almost impossible, but they've got the film.
+
+[01:33:32] Robert Ghost Wolf:  
+I'd like to get a copy of that.
+
+[01:33:34] Art Bell:  
+Yeah, hurricanes, which when they're in the West are not hurricanes actually. They build to much larger proportions, and I forget what it was, 200 and some odd miles per hour, and they're called typhoons. But we've never seen or recorded winds.
+
+[01:33:56] Robert Ghost Wolf:  
+Were there just winds about a month or so ago, six weeks ago, in Indonesia that were in excess of 239 miles an hour?
+
+[01:34:03] Art Bell:  
+Yeah.
+
+[01:34:05] Robert Ghost Wolf:  
+And I've seen winds in Montana that basically lifted up bleachers in schoolyards and carried them across the football field, and then they were gone. There were tornadoes in Idaho. You don't see tornadoes in Idaho.
+
+[01:34:21] Art Bell:  
+There have been tornadoes in the Bay Area. That's what. There have been tornadoes all over the country where there ought not be, and of course everything gets blamed on El Nino, including the Mexican fires right now. All the rest of it, everything gets blamed on El Nino. And I've got Sandeau in Australia saying, " Hey, Art, I watch the maps, and guess what? This El Nino may be letting up, but the other one's cranking up, so it's coming right back."
+
+[01:34:49] Robert Ghost Wolf:  
+Well, that's also I talk about that in Winds of Change because basically Winds of Change got its name from El Nino, and we are now dealing with El Ninos. Used to come up every so many years,
+
+[01:35:02] Art Bell:  
+Four years,
+
+[01:35:03] Robert Ghost Wolf:  
+And now they're coming up right on top of each other.
+
+[01:35:05] Art Bell:  
+Correct.
+
+[01:35:05] Robert Ghost Wolf:  
+So again, we have this reaction of the Earth in the physical to everything that's being done. The result of what we're seeing in the emotional stress, we're seeing in the mental fatigue, and we're seeing in basically what we could call now, because the world is a global society, we're seeing the decline of a global situation. A global civilization is imploding, and the result is the violence we see on the streets, the violence we see in our homes, the sense of hopelessness that's going on with people going out and working two jobs, not having time to be with their families, and they still can't get out of debt. We're dealing basically with the collapse. This goes back now to the Mayan prophecies, where in this time we would see the collapse of all structures, meaning religious structures, science structures, social structures, and financial structures. And this is exactly what we are in the middle of now. The result being from the cause, which is the fourth thunder, is that that which made up the consciousness of man, that held the world together, would begin to implode. When that starts to implode, when you start to lose your spirituality, when you start to lose your connection to the earth, when you start to lose your connection to who you are and how you walk this life, how you walk this path, when you lose that, you implode.
+
+[01:36:46] Art Bell:  
+All right, here's a pretty good question, layman's question. If you look from the first to wherever it is we are now in the fourth thunder,
+
+[01:36:54] Robert Ghost Wolf:  
+We're actually in the fifth.
+
+[01:36:56] Art Bell:  
+We're in the fifth.
+
+[01:36:57] Robert Ghost Wolf:  
+We're in the fifth, but we'll get there.
+
+[01:36:58] Art Bell:  
+But if you were to look through what we have discussed so far, the first through the fourth,
+
+[01:37:04] Robert Ghost Wolf:  
+Right?
+
+[01:37:05] Art Bell:  
+What kind of? It's very hard to look ahead or into the future with regard to prophecy, but we can look back on the timeline involved in number one to number four. We can do that.
+
+[01:37:19] Robert Ghost Wolf:  
+Yes, we can look back. We can actually see how it occurred.
+
+[01:37:21] Art Bell:  
+Yeah, exactly. So when do you think the first began? When do you believe the first began?
+
+[01:37:28] Robert Ghost Wolf:  
+I think the first began in the '80s.
+
+[01:37:32] Art Bell:  
+In the '80s,
+
+[01:37:34] Robert Ghost Wolf:  
+Toward the latter part of the '80s, it was already beginning.
+
+[01:37:38] Art Bell:  
+Good Lord! So we've gone from the first through the now into the beginning of the fifth.
+
+[01:37:44] Robert Ghost Wolf:  
+What's happening now is that the fourth and the fifth are sort of overlaying, because you've got the collapse of the atmosphere. This is causing all this harmful radiation to come in, and then you get into science. What is the harmful rays causing? How is it causing cells to mutate? How is it causing animal life to mutate? Why are the rivers lifeless? Why do I go to the woods now and ten years ago I would find 37 herbs. I go now if I find two growing, I'm lucky. Why is this occurring? Why are life forms disappearing from this earth? Why are there again new life forms appearing on the Earth? Now, whether chupacabra is real or whether chupacabra is a story, we can go back and forth on that.
+
+[01:38:27] Art Bell:  
+Sure.
+
+[01:38:27] Robert Ghost Wolf:  
+But the one thing that we know that science has already said is that there's new microbes being developed in the oceans. There's new life forms being developed. They're finding new forms of vegetation.
+
+[01:38:37] Art Bell:  
+That is true.
+
+[01:38:38] Robert Ghost Wolf:  
+They're finding new forms of insect life. So this is now being documented from that level and that perception that new life forms are appearing. So the prophecies are holding true. And the wonderful thing about now, the wonderful thing about looking at this is we are being given an opportunity to do a life review right here. We don't have to wait till we go to the next world.
+
+[01:39:06] Art Bell:  
+All right, hold it right there. We're at the bottom of the hour. The prophecy is so much on top of us that last hour, Robert Ghost Wolf said there are elders who are going to actually be on my program. It is so close, so much on top of this, they have agreed to appear on the air. And believe me when I tell you, that's really unheard of. So that's ahead of us. Robert Ghost Wolf is here. This is Coast to Coast AM.
+
+[01:41:40] Art Bell:  
+Boy, I think those words fit right in. Good morning, everybody. Robert Ghost Wolf is here, and we are rolling through the Seven Thunders. This is Native American prophecy. What you are hearing is a kind of compilation of Native American prophecies from many tribes that was compared and compiled at a meeting we'll tell you about again in a moment. All right, back to Robert Ghost Wolf and the Seven Thunders, and these again were a kind of a, I guess, a consensus of many elders that met when and where again, Robert. This is in the Taos Mountains of New Mexico, back in the early '80s. Back in the early '80s. So this was actually, they then made these, came up with these combined prophecies as the first thunder was just about to occur.
+
+[01:42:42] Robert Ghost Wolf:  
+They realized that the clock was ticking very fast and so they came out with the information amongst themselves back then. It's taken this long to put them all together and get them into written form. And if I may interject for a moment, because I am getting a strain on my website already, and we don't want to repeat ourselves and blow out the website, maybe I could give a phone number so people who want to get more of this information or get the books can get it.
+
+[01:43:12] Art Bell:  
+You sure can.
+
+[01:43:13] Robert Ghost Wolf:  
+They can get the books about what we're talking about, which go into everything we're discussing with a lot more detail.
+
+[01:43:19] Art Bell:  
+Okay, I wanted to read this to you. This comes from Ken. Email says, " Art, thought you might like some feedback on the Wolf Lodge materials. Yesterday, I received the book, manuscript, tape, and photos that I'd ordered from Robert Ghost Wolf immediately following his last appearance on Coast. The two volumes are beautiful; they're first class. Also, I was impressed with the fact that the photos were real glossy prints, not the photocopies I'd expected. Robert is one of my favorite guests. He goes on. I appreciate you having him on. Blah blah blah blah. Anyway, there you have it. People love them, and it really is extremely high quality stuff that you put out. So, thank you. Thought I'd read that. Anyway, listen. Let us now continue. We're in between the fourth and beginning the fifth.
+
+[01:44:08] Robert Ghost Wolf:  
+Well, what happens now in the fourth is we begin to see the breakdown of the cosmology of the planet that literally holds the consciousness together. But we also start to see, as this starts to break down, we start to see the discovery of many things that have been kept hidden until this time, if we want to use that terminology, such as ancient cities start to appear. We start to find out about the secrets of the pyramid and the Sphinx. We start to find ancient texts that have been buried for hundreds of years. We start to find, and that goes for all sides. We are seeing that with the Mayan. We're seeing that with the Egyptian, and we're also seeing that in the Judeo-Christian faiths. We're seeing that there's an incredible book out, " Bloodline of the Holy Grail" by Sir Laurence Gardner, who is head of the Celtic Church over in Ireland, and he has put out from actual documents. He's not writing a story; he's simply recording his events of the bloodlines and the events that happened that were basically removed from the Bibles that we're reading today. The Bible itself is an incredible work if you can find one that's whole, and all of these things are coming up to the surface now. Sphinx that I discovered.
+
+[01:45:46] Art Bell:  
+So far, everything you've said regarding the fifth thunder, it's already happening. It's
+
+[01:45:54] Robert Ghost Wolf:  
+Already happening. Now, as we go into the fifth thunder itself, this is where we are now working with again the cosmology. The Earth is collapsing.
+
+[01:46:08] Art Bell:  
+Consciousness. Okay, I want to stop you there. You said consciousness is beginning to collapse. How does that manifest itself? I mean, what are we looking for?
+
+[01:46:18] Robert Ghost Wolf:  
+We lived for so long under pretexts of what reality was. We lived for how many hundreds, perhaps thousands of years, listening to what was dictated to us as this is the nature of reality, this is as far as you can go. There is nothing more beyond this. Everything is external. Everything is outside of you. So on and so forth. This is the way it happened. There is no other way it happened. In my books, I go quite extensively into the fact of the prophets who were here on this side of the earth. The Pale Prophet, who many people relate to as the Christ, the Nazarene, who actually walked with the people here. There were written documents to this effect that are all throughout this land. It's written on the rocks in Celtic writing, as a matter of fact. And when we did the show on the Sphinx and some of the petroglyphs that I found, we have deciphered many of those petroglyphs and the Celtic writing that was in the petroglyphs that literally give dates of things that occurred back then that they expect to occur now. They talk about an anomaly that happened with the sun that the sun swelled up. These are the words used in the Celtic text, and the sun swelled up and it gave birth to a fire that scorched the earth. Now, if we go back, say a thousand years ago, we will find that many of these ancient sites seem to be scorched, like either they were hit with a laser beam or some intense heat. And I would be really interested to go back to some of the ancient writings that Sir Laurence Gardner has access to because he's a sir he's a knight he can go into places that you and I can't go and look at these documents and see what they wrote about what happened in that time period. Based on the Native American writings, what happened in that time period is there was what we would today call a solar flare that engulfed many parts of the Earth.
+
+[01:48:26] Art Bell:  
+Let me also back up to the cities. Let me tell you something. Boris Said, Graham Hancock, they just got back from Okinawa, where their Boris is telling me there is no question, a hundred feet underwater, there is what's left of a city that you know they're afraid to date it, but they think it goes back tens of thousands of years.
+
+[01:48:49] Robert Ghost Wolf:  
+Square granite slabs.
+
+[01:48:51] Art Bell:  
+Oh yeah. Staircases. I mean, they're finding all kinds of things. It's incredible.
+
+[01:48:57] Robert Ghost Wolf:  
+Well, that's part of the incredible part about what's going on. It's like you know we have to look at what's not so nice in order to appreciate what is so nice.
+
+[01:49:07] Art Bell:  
+Well, or we have to look at the past to know the future. If you look at the past, in other words, there may well have been a civilization that came and went.
+
+[01:49:18] Robert Ghost Wolf:  
+Maybe a few.
+
+[01:49:19] Art Bell:  
+Maybe a few. That's right. Maybe
+
+[01:49:22] Robert Ghost Wolf:  
+They didn't all come from here.
+
+[01:49:23] Art Bell:  
+Maybe there's ruins under ruins.
+
+[01:49:26] Robert Ghost Wolf:  
+Well, they're going to find that out in Mexico pretty soon.
+
+[01:49:28] Art Bell:  
+Yeah, I think so.
+
+[01:49:30] Robert Ghost Wolf:  
+A strange situation down there, Art, because you've got two volcanoes on top of each other, and the top one, which is the one that's getting ready to burp now, basically will cause the bottom one. And in the prophecies, it speaks about how the tail of the turtle would break. This would be a sign that we were going into the sixth thunder. During the fifth thunder, you would have all these. The fourth thunder, you have the dimensional shifts going on, changes in frequencies. The twins come back. The twins view how we have lived our life, and they give their report to the purifier. The purifier then sets forth and starts to enter into our earthly domain and our little solar system.
+
+[01:50:18] Art Bell:  
+What is the purifier?
+
+[01:50:22] Robert Ghost Wolf:  
+The purifier is not so much an entity to my perception as it is a time of cleansing and rebirth. We're going back to the Earth being a living organism, a living being. She was just shot in the hip with five atomic bombs in India. She's feeling that wound. We're feeling that wound. Look at the weather. Every time they do this, there's something with the weather. And based on the information you spoke about last night, I think it might be an interesting thing if you go to the globe and you look at where Mexico is right now, Mexico City, and you look at the volcanic action that's going on there. You're talking about. I think we spoke a little bit earlier. You have ground temperatures in excess of 200 degrees.
+
+[01:51:08] Art Bell:  
+You and I spoke about it privately. I know it to be true. Yes, 200 degree ground temperatures in Mexico. Actually, you know what? There is actually reports of animals bursting into flames, walking on the ground.
+
+[01:51:21] Robert Ghost Wolf:  
+Wow,
+
+[01:51:23] Art Bell:  
+That's freaky.
+
+[01:51:24] Robert Ghost Wolf:  
+That's that really very freaky. But go back to Mexico and take your finger and take it on a direct latitude line around to the other side of the Earth, and guess what's there? India. Right where they blew the bombs up. Now, is this all happening at 19.5?
+
+[01:51:43] Art Bell:  
+Yeah, I think so. Pakistan is getting ready to follow suit now. It could be in hours or days,
+
+[01:51:48] Robert Ghost Wolf:  
+If they haven't already done it.
+
+[01:51:49] Art Bell:  
+If well, no, I think
+
+[01:51:52] Robert Ghost Wolf:  
+They have some really strange earthquakes going on there.
+
+[01:51:54] Art Bell:  
+Yep, yep. By the way, Mammoth is going nuts right now too. So there's a lot of volcanism. The volcanism is without question. I mean, it's covering a lot of the U.S. right now with smoke. The smoke we talked about.
+
+[01:52:10] Robert Ghost Wolf:  
+We've had since April six volcanoes take off on the surface. Over 20 volcanoes spewing out under the water. We've had just in the month of May, just in the last two weeks, around the Ring of Fire, more than six earthquakes, greater than a five magnitude.
+
+[01:52:33] Art Bell:  
+It says, under the sixth and seventh thunders, many undersea volcanoes will erupt, blowing sulfur breezes. Clouds will drop black dust upon cars. Huge Canadian Great Lakes and Mississippi Valley volcano action will cause land to rise as high as the Himalayas.
+
+[01:52:56] Robert Ghost Wolf:  
+There is a shelf in the Gulf of Mexico that the native people there refer to cities under the Gulf of Mexico, called the Cities of Prophecy, and they're supposedly domed cities under the earth. And there's a shelf in there. If we look at the geometry, geography of the Earth, if we look at the configuration of the plates, there's a shelf there, very similar to the Himalayas. When you have this volcanic action going on in that area, it will push that plate up because right now it's pushing against the northern plate. It's pushing up against Louisiana and Texas. There is no place for it to go but up. And according to the prophecies, when this starts, as we start with a chain of events which I spoke about back in December, which would start in Mexico, it would start with a volcano blowing up in Mexico.
+
+[01:53:52] Art Bell:  
+I well remember you said.
+
+[01:53:54] Robert Ghost Wolf:  
+And when that started, it would start a whole chain reaction straight up the California coast, and again that that fault line ends right in the San Juan Islands off Washington State. It would start an action up there, which would kick off seismographic activity in the Cascade Mountains that would not cease, and that we would start to see large portions of land break off and fall into the water. Now we are seeing that already in South America. We're seeing that. We're seeing the other part of the prophecy which talks about these volcanic reactions and the heating up of the Earth because of it. This is all the Earth's attempt to try to purify everything.
+
+[01:54:36] Art Bell:  
+I don't want to give anything away. I ought not, and I hope I'm not doing that. But I got a call earlier tonight from Whitley Strieber. We've got a show planned for Friday. He will bring on, along with Jaime Maussan, he'll bring on a volcanologist from Mexico who's going to tell us the truth about what's happening there. And part of that truth is, they expect Mount I call it Poco, because I can't pronounce it. They expect that to blow shortly. There's a lot of news that we are not getting about what's going on with volcanoes in Mexico. We're going to get that Friday, but I mean that fits, unfortunately, right in.
+
+[01:55:14] Robert Ghost Wolf:  
+We are now reacting to what we are doing to the Earth. Have you ever noticed that when something happens over in Asia, within a few days or a week or so, something happens on this side?
+
+[01:55:29] Art Bell:  
+Sure.
+
+[01:55:30] Robert Ghost Wolf:  
+When we blow something up in India, something happens over here. It's all connected.
+
+[01:55:34] Art Bell:  
+I've noticed. I even noticed back when the French did their testing.
+
+[01:55:37] Robert Ghost Wolf:  
+Yes, and then we had that huge rip that's gone on in the Pacific Ocean, where the land just literally opened up, and you have billions of gallons an hour pouring into this hole, going down into the inner Earth. That's a whole other discussion. What is the inner Earth? But we are seeing all of this happen, and we are seeing the reaction of our own. You know, we are emotionally connected to the Earth. We're emotionally connected to all things. Anyone who's ever driven to the wilds of Montana to live in the wilderness and has walked through a place that they just got through clear cutting. You feel something,
+
+[01:56:20] Art Bell:  
+Yep.
+
+[01:56:21] Robert Ghost Wolf:  
+Just like you felt something when you were in the king's pyramid,
+
+[01:56:23] Art Bell:  
+Sure.
+
+[01:56:24] Robert Ghost Wolf:  
+I mean, the king's chamber in the pyramid.
+
+[01:56:25] Art Bell:  
+That was not easy. I still can't put words to it, and it's probably like that. I mean, I'm sure you're right. I'm sure you feel. Of course, we're connected to the Earth. Anybody who says not has screws loose. Elevators not going to the right floor, or whatever.
+
+[01:56:40] Robert Ghost Wolf:  
+Well, as we keep blowing these things up, as we keep doing these things, as the Earth keeps getting damaged, do we not become more and more of an angry, violent society globally?
+
+[01:56:50] Art Bell:  
+Gee, I haven't noticed that.
+
+[01:56:51] Robert Ghost Wolf:  
+Oh, I'm glad. It's one thing leads to the other. It's an echo.
+
+[01:56:57] Art Bell:  
+That's cynical humor.
+
+[01:56:58] Robert Ghost Wolf:  
+It's the echo principle.
+
+[01:57:00] Art Bell:  
+Yeah. It also says here, Mount Rainier in Washington will break up the Cascade ranges. The Pacific rim will shift into little islands. All ocean forms will be extinguished. All of this will throw.
+
+[01:57:14] Robert Ghost Wolf:  
+We are looking right now, because to some people that might they might say, well, that's a pretty wild supposition. But you know, we can go back to 1980s when Jacques Cousteau, who they took off the air after he took his stand, turned around and said, 80% of the life in the Mediterranean is dead. 70% of the life in the Atlantic is dead.
+
+[01:57:37] Art Bell:  
+Yep.
+
+[01:57:37] Robert Ghost Wolf:  
+And now it's going to hit the Pacific. And we talked about that on previous shows where now we have we had the red tide coming into Alaska. We had the fish dying, we had the whales dying. You have to go farther and farther out. Where they used to have, you know, like you can go, we can go to the Black Sea in Georgia, where they used to have so many different varieties of fish, and now they have two or three. So we're talking about the life forms within the oceans themselves vanishing, and now we're seeing the same thing going on here. My concern is that people, if they don't understand the truth, if they don't read about the truth, start to base it on superstition. Well, it must be the chupacabras that are eating all the bighorn sheep up in the Rockies. No, they're dying off because their food source is dying off. Their food source is polluted. We're dealing with this bacteria again, this prion that comes with smoke down through Canada, down through Montana, down through Wyoming, where we're seeing the deer drop dead. We're seeing the elk drop dead. Ranchers are freaking out. They're blaming it on a virus that they claim that the buffalo has, and so you have the buffalo wars going on. And in reality, if we could take away their fear and show them the scientific evidence, it has to do with this fungus, with the stuff they're spraying everything with.
+
+[01:59:02] Art Bell:  
+And animals, Robert, are attacking humans. You were the one to first tell me that. Now I've got a guest coming on tomorrow night who confirms everything you said. He's got the stats: animal attacks against humans are up unbelievably. I thought you'd be interested in that confirmation.
+
+[01:59:20] Robert Ghost Wolf:  
+Well, Grandpa Martin once said that one day you'll be having a picnic and the rabbits will attack you.
+
+[01:59:25] Art Bell:  
+Hold it right there. We're going to break here at the top of the hour. My guest is Robert Ghost Wolf, and you are listening to not Robert's thunders, but a compilation of many elders' prophecy and what is not coming, but upon us now. This is Coast to Coast AM.
+
+[02:02:27] Art Bell:  
+Good morning, everybody. Tomorrow night, Don Zaidle. And animal attacks on human beings drastically increasing. Friday night, Whitley Strieber, Jaime Maussan, and a Mexican volcanologist. So that you might know what's really going on. Here we go, Robert Ghost Wolf, back again, and we're going to try and bear in on the phones, in the segment, if that's okay with you, Robert. Let's go. All right, here we go. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:03:03] Caller 7:  
+Hey, it's great to talk to you. Have a great show tonight.
+
+[02:03:06] Art Bell:  
+Thank you.
+
+[02:03:07] Caller 7:  
+Well, I've been listening to you since you came on at ABC.
+
+[02:03:10] Art Bell:  
+Oh, you're in New York.
+
+[02:03:13] Caller 7:  
+I'm in New Jersey. I'm from New York. Okay. And your show is great. I wish it was on the whole five, six hours or whatever.
+
+[02:03:18] Art Bell:  
+Well, it's five hours, and they have morning shows and stuff.
+
+[02:03:21] Caller 7:  
+I know. They only get three hours of it, but it's a great show you got. Keeping me up all night tonight. I have a question for Robert. My question is, what else do they see for the Northeast area, like New York and New Jersey area? I live up here.
+
+[02:03:36] Robert Ghost Wolf:  
+Weather-wise, you're going to start to shift into very long winters up there. Very severe winters up there. You're going to have a lot of problems with water, and you're going to have a lot of problems with the collapse of social systems there, especially as we start to move into this new European dollar, debit dollar thing. We have to move in very shortly to this computerized means of money because that's the way they've got it set up. It's almost like it was deliberately forethought. But basically, your main problems over there are going to have to do with the earth, with the pollution, a lot of pollution, a lot of disease is going to break out along there. It's viruses. You, it's going to be rough to do that unless you get a source of clear water, and unless you start learning how to grow your own food again. Can't rely on what they're feeding us in the supermarkets.
+
+[02:04:39] Caller 7:  
+We're going to personally get good water. I mean, because I know the water is like really the tap water is really bad. I get bottled water, but I mean, where else can a person get water other than bottled water? Do you think get wells or
+
+[02:04:51] Robert Ghost Wolf:  
+Try to get wells,
+
+[02:04:53] Caller 7:  
+And that's it, or what else? Anything else?
+
+[02:04:57] Robert Ghost Wolf:  
+Or you can try to get the bottled water for as long as it's there. But what are you going to do once the supermarkets don't have the water?
+
+[02:05:02] Art Bell:  
+Good point.
+
+[02:05:03] Caller 7:  
+And I because I could tell the water is already polluted in New Jersey where I live. Everybody buys bottled water,
+
+[02:05:11] Robert Ghost Wolf:  
+And I think that's pretty prevalent no matter where you travel these days.
+
+[02:05:16] Caller 7:  
+And as for the ice storms, we had a bad ice storm six days with rain, ice for days, and we had no electricity already for six days and six nights. So it was horrendous on the whole east coast about two years ago. So I think that you're getting at Baygen radio. One of the prophecies came through already, but you have a great show, Art, and keep up the great work.
+
+[02:05:40] Art Bell:  
+Take care, my friend. All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there.
+
+[02:05:47] Caller 8 (Whispering Oak):  
+Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called Caligastia, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
+
+[02:06:12] Robert Ghost Wolf:  
+What I think about that is that there's much too much negativity and the perceptions that the person is putting upon what the truth is, and that's all I really want to say about it. The truth hasn't come out only because it hasn't been thoroughly investigated, which is an ongoing situation, and there are more places that reflect to that. I can't help people who want to hold on to doom and gloom because that's not necessarily the picture.
+
+[02:06:47] Caller 8 (Whispering Oak):  
+I just wanted you to confirm our feelings about what he had told us, and I appreciate it very much.
+
+[02:06:53] Art Bell:  
+All right, thank you very much, ma'am, for your call, and take care. Diplomacy, that's good. First-time caller line. You're on the air with Robert Ghost Wolf.
+
+[02:07:02] Caller 9:  
+Oh, hi. I'm calling from San Diego.
+
+[02:07:04] Art Bell:  
+Okay, you're going to have to pick up a real phone. You must be on a, some sort of speakerphone.
+
+[02:07:08] Caller 9:  
+Yeah, talking to Bugs Bunny.
+
+[02:07:09] Art Bell:  
+Yeah, Bugs Bunny. Well, pick up the real phone if you would please for us.
+
+[02:07:14] Caller 9:  
+The only problem is, is the only one I have.
+
+[02:07:17] Art Bell:  
+You only have a Bugs Bunny. Yeah.
+
+[02:07:19] Caller 9:  
+See, I can't afford very much.
+
+[02:07:21] Art Bell:  
+All right. Okay, so talk into Bugs closely, and we'll see what we can do.
+
+[02:07:26] Caller 9:  
+Okay. First of all, I just want to say this is the best show I've ever heard you done. You do and also for Robert Ghost Wolf.
+
+[02:07:40] Robert Ghost Wolf:  
+Yes.
+
+[02:07:41] Caller 9:  
+Uh huh. I wanted to ask you about the Oraibi rock, the Prophecy Rock.
+
+[02:07:48] Robert Ghost Wolf:  
+Mhm.
+
+[02:07:50] Caller 9:  
+I have in a book Meditations with the Hopi. Mhm. I have there's a couple of pictures. There's like a swastika and a sun type of thing, and then there seems to be like a dress or a woman's dress and a baseball cap kind of design.
+
+[02:08:05] Robert Ghost Wolf:  
+Mhm.
+
+[02:08:06] Caller 9:  
+I'm wondering if you know anything about that.
+
+[02:08:08] Robert Ghost Wolf:  
+About the baseball cap?
+
+[02:08:10] Caller 9:  
+Yeah, or the it looks like a woman's.
+
+[02:08:11] Robert Ghost Wolf:  
+Well, I think that refers to what you're speaking of, because we're not looking at the picture. But what you're referring to is the Pahana, which will be known by a red robe or wearing these red hats, and that's got to do with the prophecies of the light that comes from the north, the night that reunites the people and brings about a new way during a time where it appears that we almost fall into total devastation.
+
+[02:08:37] Art Bell:  
+Bugs Bunny telephones. I think that marks the near end. Myself, wildcard line. You're on the air with Robert Ghost Wolf. Hello.
+
+[02:08:44] Caller 10 (Casey):  
+Hi. This is Casey from Nashville, Tennessee.
+
+[02:08:47] Art Bell:  
+Hello, Casey.
+
+[02:08:48] Caller 10 (Casey):  
+Hi. Number one, I just want to say real quickly, and then I will ask my question. I am 22 years old, so I'm fairly young, and so many people my age, and just as society in general, but especially people my age, are so uninformed about what is going on, and when you try to talk to them about these things, they just kind of look at you like you're crazy. And I've read your book, The Quickening, and I listen to your show all the time, and have introduced it to a lot of my friends. And I want to thank you for making the information that you have available to us.
+
+[02:09:24] Art Bell:  
+Thank you.
+
+[02:09:25] Caller 10 (Casey):  
+So I want to ask, Mr. Ghost Wolf, I feel really disheartened and apprehensive about all the things that I'm hearing here. And I mean, anybody that listens to this would. But I'm wondering, do you see any part of our world that is going to like survive this in any normal fashion, or I mean, is everything just going to collapse?
+
+[02:09:52] Art Bell:  
+Fair question.
+
+[02:09:55] Robert Ghost Wolf:  
+There's going to be many areas where people are going to take a stand and start to turn the tide back the other way. These things that happen, and the purpose of prophecy, you know, prophecy basically is to warn. It's like this is what the weather looks like. There's a storm coming in. The purpose of prophecy is not ever to say this is absolutely the way it is. What is saying is that this is coming. If you know that a severe storm is coming, then you have the means to prepare for it. If you don't know that it's coming, then you're taken by surprise. Many of the people who will suffer greatly with what we're going to go through, as far as physical cataclysmic earth changes, as they start to intensify, will be those who didn't listen.
+
+[02:10:43] Caller 10 (Casey):  
+Right.
+
+[02:10:44] Robert Ghost Wolf:  
+Those who were uninformed get swept away. All of a sudden, it's like, wow, what do I do? I don't have any water. What do I do? I can't eat my vegetables. What is it's like? There's so much information coming out now that's giving us all of the tools that we need to prepare for what's going to happen. But to hide our heads in the sand and use ostrich medicine isn't going to work.
+
+[02:11:06] Caller 10 (Casey):  
+Okay. Let me ask you this: Where can I look, or what can I read? I'm assuming that maybe your books cover this, and if not, briefly tell me if you have time. What are the things that we need to be doing? I'm an individual. I'm not any. I'm not a part of any major organization. I don't have a big team of people behind me. So what do I need to do as a person?
+
+[02:11:29] Robert Ghost Wolf:  
+There's a lot in my books, or you can get a book. There are.
+
+[02:11:31] Caller 10 (Casey):  
+Okay.
+
+[02:11:32] Robert Ghost Wolf:  
+Called the Hopi Survival Kit.
+
+[02:11:34] Caller 10 (Casey):  
+Okay.
+
+[02:11:35] Robert Ghost Wolf:  
+These will give you a lot of basics. Okay. Or you can read Mother Earth News.
+
+[02:11:41] Caller 10 (Casey):  
+Mother Earth News. Okay. Well, I think we've covered everything I need to know at this point, and thank you once again. Thank you. Okay.
+
+[02:11:49] Art Bell:  
+Take care. Bye. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:11:53] Caller 11:  
+Hey, good morning, Art. How you doing?
+
+[02:11:54] Art Bell:  
+Fine. Where are you?
+
+[02:11:55] Caller 11:  
+I'm calling you all the way from St. Thomas in the Virgin Islands. Your WSTA affiliate.
+
+[02:11:59] Art Bell:  
+All right. Good morning, Virgin Islands.
+
+[02:12:01] Caller 11:  
+Hey, listen, you guys, you get me thinking, you get me scared, you get me worried, but I can't stop listening.
+
+[02:12:08] Art Bell:  
+It's the way it is for me too, sir.
+
+[02:12:10] Caller 11:  
+Yeah, I'd like to ask, Mr. Ghost Wolf, er, what does he see for our area, Caribbean, you know, Puerto Rico, Virgin Islands, things like that.
+
+[02:12:20] Robert Ghost Wolf:  
+Well, a lot of the places there probably going to turn out. You'll be on a mountaintop, literally. There's going to be, you know, there's always a lot of activity down there. There's always storms. There's always things going on. But I think, you know, I wouldn't get too close to the beach. But you're going to suffer a lot of wind storms down there, and the rains will become torrential down there. So you're going to have a lot of uprooting of trees and that kind of thing. But basically, a lot of those places are going to be fairly highly protected.
+
+[02:12:56] Caller 11:  
+Well, that's good.
+
+[02:12:56] Robert Ghost Wolf:  
+Where you are in St. Thomas is not a bad place to be at all.
+
+[02:13:00] Caller 11:  
+Really?
+
+[02:13:01] Robert Ghost Wolf:  
+Neither is Puerto Rico, except for the military base over there.
+
+[02:13:05] Caller 11:  
+Wow. So I was thinking, how about like moving inside Mother Earth, as they say, like you know, underground areas like this.
+
+[02:13:15] Robert Ghost Wolf:  
+If you move into rock,
+
+[02:13:17] Caller 11:  
+Yes, solid rock.
+
+[02:13:18] Robert Ghost Wolf:  
+You know, if you move into the mud, well, it's not really going to protect you.
+
+[02:13:21] Caller 11:  
+No, well, you know, it's pretty mountainous and pretty hard rock here, you know.
+
+[02:13:25] Robert Ghost Wolf:  
+And I think that the other thing is, you know, as you get closer to nature and literally try to communicate. You're going to find that she responds. You know, it's like when you have a garden and you love what you're growing; everything seems to grow. I mean, the Hopi grow corn without water. So if they can do that without water, you can communicate with where you are, and you'll be told more or less, " This is what you need. This is a good thing to do." The main problem with people is they've shut themselves off from themselves, never mind the earth.
+
+[02:13:58] Caller 11:  
+This much is for sure. I really appreciate that. Thank you.
+
+[02:14:03] Art Bell:  
+All right, you take care, my friend, all the way from the Virgin Islands, west of the Rockies. You're on the air with Robert Ghost Wolf. Hello.
+
+[02:14:10] Caller 12 (Dr. Singh):  
+Hello, Admiral. This is Doctor Singh.
+
+[02:14:12] Art Bell:  
+Doctor Singh, I can barely hear you.
+
+[02:14:14] Caller 12 (Dr. Singh):  
+Well, can hear me now.
+
+[02:14:15] Art Bell:  
+Not very well.
+
+[02:14:17] Caller 12 (Dr. Singh):  
+This phone is giving up on me too.
+
+[02:14:19] Art Bell:  
+Yeah, it is giving up. Very quickly. Do you have a question?
+
+[02:14:22] Caller 12 (Dr. Singh):  
+Yes, Ghost Wolf. Phone. I have a question. Yes, go ahead.
+
+[02:14:27] Art Bell:  
+Go ahead.
+
+[02:14:27] Caller 12 (Dr. Singh):  
+Ghost Wolf. First thing, this is Doctor Singh.
+
+[02:14:30] Robert Ghost Wolf:  
+Well, Doctor Singh.
+
+[02:14:31] Caller 12 (Dr. Singh):  
+I'd like to thank you for getting your wife, Laurie, to communicate with me. Thank you. I. We have a little more work to do.
+
+[02:14:40] Robert Ghost Wolf:  
+Yes, I most certainly do.
+
+[02:14:43] Caller 12 (Dr. Singh):  
+I'm looking from the Sanskrit text in India. Yes. And it prophecies to in connection to what is happening out here. They speak about similar things, catastrophic things back in the fifties, they started releasing this information, and in a lot of the prophecies, they speak about similar changes in the around the world. Right. Now, what I wanted to ask you about is if you looked at any of the Eastern religions.
+
+[02:15:25] Art Bell:  
+All right, I, you know, I suppose it's a valid question, but you're not a biblical scholar. You're an expert on Native American prophecy, and have you looked at Eastern religions?
+
+[02:15:39] Robert Ghost Wolf:  
+I read a lot of the Vedas, and there's very close parallels between what they have to say. Also, a lot of the solutions lie in the Ayurvedic texts, in the way healing will go, the way medicine, if we call it medicine, is actually healing, the way it will work. They're very advanced in the understanding of energies and why things affect us the way they do, and how our bodies are imbalanced and not imbalanced, and how diet affects us. And so, they're very, very accurate.
+
+[02:16:16] Art Bell:  
+All right. First-time caller line. You're on the air with Robert Ghost Wolf. Hi.
+
+[02:16:22] Caller 13 (Jeff):  
+Yeah. Hi. This is Jeff calling from Vancouver, British Columbia.
+
+[02:16:25] Art Bell:  
+Hi, Jeff.
+
+[02:16:26] Caller 13 (Jeff):  
+I have a question. In the area that I live in, are Alberta. I'm considering moving to Alberta, which would be the better place to go.
+
+[02:16:37] Robert Ghost Wolf:  
+Alberta's a good place. It's the grandmotherland. That's going to become the breadbasket of the world.
+
+[02:16:43] Art Bell:  
+Really?
+
+[02:16:44] Caller 13 (Jeff):  
+Oh, that I like to hear.
+
+[02:16:47] Robert Ghost Wolf:  
+It's the grandmotherland.
+
+[02:16:50] Caller 13 (Jeff):  
+Okay, that's all I had to ask.
+
+[02:16:52] Art Bell:  
+Well, all right. That's a good, straightforward answer. The breadbasket of the world, huh?
+
+[02:16:55] Caller 13 (Jeff):  
+Yes, sir.
+
+[02:16:57] Art Bell:  
+Okay. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:17:01] Caller 14 (Peter):  
+Hi, Art Bell.
+
+[02:17:02] Art Bell:  
+Yes.
+
+[02:17:02] Caller 14 (Peter):  
+It's a pleasure to speak to you and Mister Ghost Wolf.
+
+[02:17:05] Art Bell:  
+Welcome, sir. Where are you?
+
+[02:17:07] Caller 14 (Peter):  
+I'm calling from Central Minnesota. My name is Peter.
+
+[02:17:10] Art Bell:  
+Okay.
+
+[02:17:11] Caller 14 (Peter):  
+And I have a quick comment and a question.
+
+[02:17:13] Art Bell:  
+Fire away.
+
+[02:17:14] Caller 14 (Peter):  
+Fire away. Mister Ghost Wolf. I have sort of an idea of clairvoyant, this sort of prophecies, more along the lines of four or five dimensional kinds of thinking. Have you ever heard that idea? Yes. And then the other comment was, have you ever heard of the author Alan Alford?
+
+[02:17:36] Robert Ghost Wolf:  
+No, I'm not familiar.
+
+[02:17:38] Caller 14 (Peter):  
+Just came out well many months ago in Britain. It was on the bestseller list for a long time, and he's basically compiled all of the Zecharia Sitchin work and taken the work further and explains how the Great Pyramid functioned in very ancient times, functioned as a machine.
+
+[02:17:56] Robert Ghost Wolf:  
+Yes, it does.
+
+[02:17:57] Caller 14 (Peter):  
+It's a book called Gods of the New Millennium, and I highly recommend that you try and acquire it, and perhaps get him as a guest on the show.
+
+[02:18:07] Art Bell:  
+All right, I appreciate the advice. As far as the pyramid being a machine, we discussed that earlier. That is, Dannion's view as well. I don't know that I absolutely believe that, but there is something completely inexplicable about the pyramid. There's no question about that. Robert, hold on. We're at the bottom of the hour, and for clarity, every now and then I do this. I am presently in a chat room on AOL in a place called the Grassy Knoll, and if you would like to join us there, you certainly are welcome to. Just log on to AOL, go to Keyword. You just click on keyword and type in Art Bell, A-R-T-B-E-L-L. You'll go to the Grassy Knoll. Click on the word says Grassy Knoll, and you can come on in. I've been there for a little while. Generally, when people are in there, somebody has sent me some emails that there was an impersonator in there. So I thought, and indeed that was an impersonator, but I'm there now. So there you are. If you'd like to come into a chat room where I'm located, it's the Grassy Knoll on AOL. Remember, just go to keyword, type in Art Bell, and whoosh, along you come to the Grassy Knoll. Is that a name for a chat room or what? From the High Desert, this is Coast to Coast AM.
+
+[02:21:31] Art Bell:  
+I told you earlier, love, beyond any shadow of any doubt, is the strongest force in the universe. All right, we're in the stretch run now with Robert Ghost Wolf. Robert, are you there?
+
+[02:21:49] Robert Ghost Wolf:  
+We're here.
+
+[02:21:49] Art Bell:  
+All right, here we go. First,
+
+[02:21:51] Robert Ghost Wolf:  
+Some of you, your people, might be interested, and I'm going to be talking to you. We're talking about the Art Bell Chat Club.
+
+[02:21:57] Art Bell:  
+Oh yes.
+
+[02:21:58] Robert Ghost Wolf:  
+And I'm going to be in Seattle with the Art Bell Chat Club in July.
+
+[02:22:01] Art Bell:  
+You're kidding?
+
+[02:22:02] Robert Ghost Wolf:  
+Yeah. And then in September, I'm going to be down in Phoenix with the Art Bell Chat Club down there.
+
+[02:22:08] Art Bell:  
+Wow.
+
+[02:22:08] Robert Ghost Wolf:  
+And I'll be bringing out some new information, new prophecies, and some new information on what's going on with you know the healing and whatnot. Because I've sort of taken a year off from public appearances because I'm working very hard putting these healing centers together up here. And then I'm going to be with David Oates in at the Sky Festival, July 18th to 19th, down in San Diego. We're going to pull him out of the closet. It won't burn you out.
+
+[02:22:35] Art Bell:  
+All right. First time caller line, you're on the air with Robert Ghost Wolf. Hello.
+
+[02:22:39] Caller 15:  
+Hello. I have a question for each of you, if I may.
+
+[02:22:43] Art Bell:  
+You may.
+
+[02:22:45] Caller 15:  
+First, Mister Bell, what does it take to get a refund from Cytech? I haven't heard from them after I sent my module back about two months ago.
+
+[02:22:55] Art Bell:  
+Well, first of all, as far as I know, I have no idea what the refund policy is. I don't recall that there was any guaranteed refund, so I can't answer your question. There certainly was never one advertised.
+
+[02:23:09] Caller 15:  
+Well, I wish I knew what to do because I don't get any kind of response, and I sent it in, and I don't get anything.
+
+[02:23:20] Art Bell:  
+Well, you should have done without, you know, without. In other words, if somebody when they advertise, they don't say it's guaranteed return policy of some sort or refund. You should always write a letter first.
+
+[02:23:30] Caller 15:  
+I did, and I also called, and I can't get hold of a human being, and I can't get a response. Mr. Please spell your guest's last name.
+
+[02:23:42] Art Bell:  
+Go ahead, Robert. Spell it for me.
+
+[02:23:45] Robert Ghost Wolf:  
+G-H-O-S-T, as in ghost, and W-O-L-F, as in wolf.
+
+[02:23:50] Caller 15:  
+W-O-L-F.
+
+[02:23:53] Art Bell:  
+Yes, Wolf, as in Wolf.
+
+[02:23:54] Caller 15:  
+Okay. What do you think of the area of Eureka, Illinois? That's between Peoria and Bloomington.
+
+[02:24:06] Robert Ghost Wolf:  
+I think that you should get a hold of some organic seeds. Wheat. Wheat, but make sure they're organic. Make sure they're old seeds. There's a lot of hybrid things going on there.
+
+[02:24:16] Caller 15:  
+Well, can I get it right from the farmer?
+
+[02:24:19] Robert Ghost Wolf:  
+Most of the farmers in that area, to my knowledge, have hybrid seeds, and you can't regrow crops from that. But there are a lot of areas that you could research where they still sell those kinds of seeds. It's you know you're in a big flat area that's filled with a lot of commercial farming and a lot of commercial fertilizer.
+
+[02:24:45] Caller 15:  
+Oh yes.
+
+[02:24:46] Robert Ghost Wolf:  
+You know, so I would definitely start a little garden.
+
+[02:24:49] Caller 15:  
+How do I search for this organic seed?
+
+[02:24:54] Robert Ghost Wolf:  
+There are several magazines you could get. You could get like the Herb Quarterly. They usually have that down at most better newsstands or bookstores. And there's a few of them there near your area.
+
+[02:25:04] Art Bell:  
+So you can still get good organic seeds.
+
+[02:25:08] Robert Ghost Wolf:  
+If the government has their way, we're not going to be able to in six months.
+
+[02:25:13] Art Bell:  
+What?
+
+[02:25:14] Robert Ghost Wolf:  
+They've put new restrictions on organic seeds. They're controlling all organic seeds. It's full bore in Canada through an organization called Codex, which basically Codex, C-O-D-E-X, which is basically the UN, which is where they're trying to control the growth of all herbs everywhere. You can't even go into Canada now with comfrey; it's considered a felony.
+
+[02:25:39] Art Bell:  
+You're kidding?
+
+[02:25:40] Robert Ghost Wolf:  
+No. If you try to cross the border from America over there, you can't bring it. They confiscate it. They impound your car. It's a little bit bizarre.
+
+[02:25:48] Art Bell:  
+Wow. War on herbs, huh?
+
+[02:25:50] Robert Ghost Wolf:  
+The war on herbs.
+
+[02:25:52] Art Bell:  
+Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
+
+[02:25:56] Caller 16 (Donna):  
+Hello.
+
+[02:25:56] Art Bell:  
+Hello.
+
+[02:25:57] Caller 16 (Donna):  
+Hi. This is Donna from Pomona, California.
+
+[02:25:59] Art Bell:  
+Hello, Donna.
+
+[02:25:59] Caller 16 (Donna):  
+Hi. This is the first time listening to your show, and I wish I would have heard about it a lot sooner.
+
+[02:26:06] Art Bell:  
+Well, we've been here a long time. Yeah.
+
+[02:26:07] Caller 16 (Donna):  
+I was interested in a question for Ghost Wolf. Sure. About well, about a year ago, I started meditation. So I've done a lot of meditation and healing energy and all that. What I was wondering is is there a healing group in the area that is familiar with like ghost wolf prophecies and whatnot to help heal the planet?
+
+[02:26:32] Robert Ghost Wolf:  
+In your area?
+
+[02:26:33] Caller 16 (Donna):  
+Yeah, Pomona, California.
+
+[02:26:34] Robert Ghost Wolf:  
+I don't know. I don't start groups. No. So I.
+
+[02:26:39] Caller 16 (Donna):  
+Well, the reason I was wondering, and the meditation group that I am in, we were doing.
+
+[02:26:44] Robert Ghost Wolf:  
+I mentioned several things in my books, which are basically very simple and very undogmatic. They don't take on anybody's particular philosophy because it depends on where you're coming from with them. But they're basic principles that can be applied very simply, even by a child, which can help you change your frequency and your perception of self. It all comes down to love.
+
+[02:27:12] Caller 16 (Donna):  
+Right, right.
+
+[02:27:13] Robert Ghost Wolf:  
+And I don't know if you're familiar with Dannion Brinkley, but he can speak quite well about what prayers and love can do.
+
+[02:27:21] Caller 16 (Donna):  
+Who is that, Dan?
+
+[02:27:22] Art Bell:  
+Dannion Brinkley. He's a frequent guest. You'll get to hear him. Don't worry.
+
+[02:27:25] Caller 16 (Donna):  
+Okay.
+
+[02:27:26] Art Bell:  
+All right.
+
+[02:27:27] Caller 16 (Donna):  
+And can I share a quick poem that I wrote a couple months ago with Robert Ghost Wolf?
+
+[02:27:32] Art Bell:  
+I would prefer that you send it, if you wouldn't mind.
+
+[02:27:34] Caller 16 (Donna):  
+Oh, no problem.
+
+[02:27:35] Art Bell:  
+Okay. Thank you very much, and take care. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:27:41] Caller 17 (Tim):  
+Oh, good afternoon.
+
+[02:27:42] Art Bell:  
+Good morning, actually. It's definitely morning.
+
+[02:27:44] Caller 17 (Tim):  
+Yes, indeed. This is Tim in Orlando.
+
+[02:27:47] Art Bell:  
+Yes, sir.
+
+[02:27:48] Caller 17 (Tim):  
+And got the head, Robert. I did. Let's say hello. I wanted to ask you about New Mexico. I sent you some faxes, Art. I understand you bought land in New Mexico too.
+
+[02:28:01] Art Bell:  
+Yes.
+
+[02:28:02] Caller 17 (Tim):  
+May I ask whereabouts?
+
+[02:28:03] Art Bell:  
+Yep. I call it Edge World. It's east of Albuquerque at about 7,000 feet.
+
+[02:28:10] Caller 17 (Tim):  
+Oh, up around Moriarty.
+
+[02:28:12] Art Bell:  
+Edgewood, actually.
+
+[02:28:14] Caller 17 (Tim):  
+Edgewood. Okay. It's interesting. There's a lot of people starting to find this state. For me, it's a an old family type thing. I go back many generations in New Mexico, and I feel kind of indigenous in a way too.
+
+[02:28:29] Art Bell:  
+I call it Edge World. I just joke about. That's a good word.
+
+[02:28:32] Caller 17 (Tim):  
+Yeah, it is. It's way up there if you get up on Sandia.
+
+[02:28:34] Art Bell:  
+That's right.
+
+[02:28:35] Caller 17 (Tim):  
+My area is up around Raton and Cimarron, and I'm wondering if that area, if you've got any kind of insight into that, there, Robert.
+
+[02:28:45] Art Bell:  
+Good question. I'll second that. How about that area?
+
+[02:28:49] Robert Ghost Wolf:  
+You know, if you're up into Sandias, you have a lot of good water. Thanks. If you're up north of Taos, you have a lot of good water. The problem with a lot of New Mexico, because I lived there for close to 15 years outside of Santa Fe, and the problem with a lot of New Mexico is you have hundreds, if not thousands, of miles of underground tunnels that the government installed, and they put a lot of pollutants and whatnot that they buried in there. The trains would come in all the time at three o'clock in the morning, and they would dump their refuse right on the side of the road by the reservations. Or they would take it, and then trucks would come and bury it in these tunnels. And the thing is that you have a lot of radioactivity going on in the water. So you, I would say, check out your water. Have your water tested and see what it's like in the area. And also turn around and take a look at the wildlife. See if it's healthy and abundant. And what are the trees like? You know, like New Mexico's got its own unique kind of forest. You know, first time I ever saw a New Mexico forest and looked at three foot tall trees, I wondered how big the cows were. You know, but because they must be real little. But it's like check the water and check the way things are growing. If there's an abundance of wildlife, if there's an abundance of birds singing, you're probably in a safe area.
+
+[02:30:09] Art Bell:  
+All right. Well, that's a really good test to bear in mind. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there. Going? Yes, ma'am.
+
+[02:30:20] Caller 18:  
+Oh, I'm from New Mexico.
+
+[02:30:22] Art Bell:  
+All right for you.
+
+[02:30:24] Caller 18:  
+And I was wondering, all this bad stuff I heard tonight about people are going to freeze to death and they're going to get diseases and they're going to die and the government's going to go broke and we're going to be in a maelstrom, as they call it. Mm-hmm. And so, what can you do to prepare for anything like that?
+
+[02:30:44] Art Bell:  
+I guess that's a fair question. General preparation type stuff, Robert.
+
+[02:30:52] Robert Ghost Wolf:  
+Well, most people in New Mexico are pretty ornery and self-sufficient.
+
+[02:30:57] Art Bell:  
+Yeah, they are.
+
+[02:30:58] Robert Ghost Wolf:  
+And like I said, I lived there a long time, and there is a lot of great pockets in New Mexico. As far as people freezing to death and diseases, well, actually, it's not prophecy anymore; it's happening.
+
+[02:31:10] Art Bell:  
+Yeah.
+
+[02:31:11] Robert Ghost Wolf:  
+And you know, in the area that you're in, I think your winters are getting a little more severe. I think the winters down in New Mexico are getting pretty severe. At the same time, there's a lot of gentle areas. You have a lot of little microclimates down in there, and you're dealing with some very old spirits and some very old places that are pretty okay. But it depends on where you go. You just have to be, you know, discerning about where you go. If you go to a place and the economy is really busted and people are dying and trees are not growing and people are getting weird growths and cancer, it's the basic thing in New Mexico is to think about the water. But at the most part, you still have enough of the wilderness and you can live off most of the land in New Mexico.
+
+[02:31:52] Art Bell:  
+That's right. East of the Rockies, you're on the air with Robert Ghost Wolf. Where are you, please?
+
+[02:31:57] Caller 19:  
+In Oklahoma, a pleasant. Good morning to both you, gentlemen.
+
+[02:31:59] Art Bell:  
+Yes, sir. Good morning to you.
+
+[02:32:00] Caller 19:  
+I was curious earlier in the show. I wanted to make sure I didn't misunderstand you. What date you said that was in August for the eclipse, or was it you talking about the planetary alignment?
+
+[02:32:11] Robert Ghost Wolf:  
+No, talking about August 22nd.
+
+[02:32:13] Caller 19:  
+Uh huh. And that was for the.
+
+[02:32:14] Robert Ghost Wolf:  
+There's to be a major eclipse that could last up to 52 hours, maybe longer. And you've got at least five planets coming into alignment. I don't have the map sitting in front of me.
+
+[02:32:25] Caller 19:  
+Now, when you say alignment, do you mean just do you mean a conjunctive alignment or just the alignment like they are now?
+
+[02:32:31] Robert Ghost Wolf:  
+No, no. We're talking about a straight line. They're all coming into a straight line. So the pulls and the pushes, it's like you know how the moon affects tides and things here. And whenever you have an eclipse or whenever you have planets coming into an alignment, you have strange things going on. You have strange emotions going on. You have strange things going on with weather. So I think it's going to be really interesting to watch, compiled with what's been going on with the nuclear blast that they're doing, and they're I mean, how far can you push the earth? She's reacting right now.
+
+[02:33:07] Caller 19:  
+I can't disagree with that. The only thing I can disagree with is if it was me and I was going to look for an annular eclipse, I'd look the day before.
+
+[02:33:16] Art Bell:  
+All right, thank you very much for the call and good morning. West of the Rockies. You're on the air with Robert Ghost Wolf. Hello.
+
+[02:33:21] Caller 20 (Olin):  
+Yes, this is Olin in Culver City, California.
+
+[02:33:26] Art Bell:  
+Yes, sir.
+
+[02:33:26] Caller 20 (Olin):  
+I was just wanting to ask if all of these planets being in alignment behind us and the sun in front of us, if that's causing seismic strains in the Earth's surface as we rotate, because that might be activating all these volcanoes underwater and underground.
+
+[02:33:51] Art Bell:  
+Well, it may be. Certainly, there are strains caused by those alignments. There's no question about that.
+
+[02:33:58] Robert Ghost Wolf:  
+One body affects another body, and but we don't have enough information on Earth yet to give a clear, precise diagnosis of exactly what it's causing. But these planets are shifting, and they're shifting their orbits. They're shifting their positions. The whole solar system is moving. So I would say, without a question of a doubt, it's affecting things here.
+
+[02:34:24] Art Bell:  
+I would agree. First time caller line, you're on the air with Robert Ghost Wolf. Hi. Hello. Hi. Call us toll free at 1-800-618-8255. Okay, we're going to have to start again. We don't allow last names on the air, so.
+
+[02:34:39] Caller 21 (Ron):  
+Oh. I'm sorry about that.
+
+[02:34:42] Art Bell:  
+Again, your name is Ron, and you're in Superior, Wisconsin. We'll have to go with that.
+
+[02:34:45] Caller 21 (Ron):  
+Yes.
+
+[02:34:46] Art Bell:  
+Okay, turn your radio off, please. Again. Okay. Go ahead.
+
+[02:34:51] Caller 21 (Ron):  
+Yeah, this is Ron in Superior, Wisconsin.
+
+[02:34:54] Art Bell:  
+Right.
+
+[02:34:54] Caller 21 (Ron):  
+And I'd like to have some information, basically, what's going to be going on around here in Wisconsin, around Superior area.
+
+[02:35:03] Robert Ghost Wolf:  
+I'm not familiar exactly where that is.
+
+[02:35:05] Caller 21 (Ron):  
+It's right by Duluth, Minnesota, right across the water from Duluth, Minnesota.
+
+[02:35:10] Robert Ghost Wolf:  
+Okay. Well.
+
+[02:35:11] Caller 21 (Ron):  
+In Superior.
+
+[02:35:12] Robert Ghost Wolf:  
+You're not that far from a lot of herbs, you know. You have a lot of things growing up there. There'll be a lot of resources for you to gather from when things get crazy.
+
+[02:35:28] Caller 21 (Ron):  
+Yeah.
+
+[02:35:29] Robert Ghost Wolf:  
+So you're in a relatively good place, and there's a lot of. I know I have a lot of Ojibwe friends up there, and there's some very good places to be up there. But if you're too close to the lake, you're going to get a little wet.
+
+[02:35:45] Caller 21 (Ron):  
+Yeah, I heard they're supposed to be like the lake is supposed to flood over, and it's supposed to come over. It's supposed to flood Superior.
+
+[02:35:51] Robert Ghost Wolf:  
+They're going to flood over into each other and create one big lake.
+
+[02:35:56] Caller 21 (Ron):  
+Oh.
+
+[02:35:58] Art Bell:  
+So I'd avoid shorefront property.
+
+[02:35:59] Caller 21 (Ron):  
+Maybe I should be living across on the other side of the lake, up on top of the hill in Duluth. That would be good. They're up on top of the hill. I figure they're safe there.
+
+[02:36:10] Art Bell:  
+So high ground is good.
+
+[02:36:11] Caller 21 (Ron):  
+Oh, high ground is good.
+
+[02:36:13] Robert Ghost Wolf:  
+If you're living near the water, if what you know, they're going to go up at least 200 feet. Excuse me. Shorelines are going to go up 200 feet. Two lakes are not excluded. 200 feet. The oceans will go up at least two to three hundred feet. That was in one of the prophecies.
+
+[02:36:31] Art Bell:  
+Okay. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
+
+[02:36:35] Caller 22 (Rick):  
+Yeah. Good morning. It's Rick in Mississauga, listening on 610 CKTB.
+
+[02:36:39] Art Bell:  
+Where are you again, sir?
+
+[02:36:40] Caller 22 (Rick):  
+Mississauga, Ontario. Okay.
+
+[02:36:41] Art Bell:  
+Oh, Ontario. Okay.
+
+[02:36:42] Caller 22 (Rick):  
+Just outside Toronto.
+
+[02:36:43] Art Bell:  
+Yes, sir.
+
+[02:36:44] Caller 22 (Rick):  
+What about this area?
+
+[02:36:48] Robert Ghost Wolf:  
+There's going to be a lot of seismographic activity up in that area, but again, a lot of Canada is going to be spared a lot of devastation, from my understanding, because it is the grandmotherland. British Columbia will be hit very hard, and I'm not sure exactly where your area is. I'm not that familiar with little places in Canada, so forgive me. I just.
+
+[02:37:11] Art Bell:  
+So Toronto is pretty big, actually.
+
+[02:37:13] Caller 22 (Rick):  
+Yeah, we just outside Toronto, off of Lake Ontario.
+
+[02:37:15] Art Bell:  
+Right. So near Lake Ontario, so some of what you just heard a few moments ago would apply.
+
+[02:37:21] Caller 22 (Rick):  
+Meaning the Great Lakes will spill over and make one big lake. So.
+
+[02:37:26] Robert Ghost Wolf:  
+Yeah, and that's you know understand that that kind of an occurrence is going to cause. There's got to be a lot going on for that to happen. So you probably have a lot of rain, amongst other things. That's what causes land to shift. Is young mountain ranges and loose soil. It makes everything slide, like they're seeing right now down in Peru. The things that are going on in Peru are almost apocalyptic.
+
+[02:37:50] Caller 22 (Rick):  
+But people around here, where we're surrounded by nuclear reactors with our atomic power plants here, right?
+
+[02:37:56] Robert Ghost Wolf:  
+Because well, that would be a good reason for me to consider moving.
+
+[02:37:59] Caller 22 (Rick):  
+Yeah, the problem is we're surrounded by them. We've got one up on Lake Huron, two down here on Lake Ontario, and there's one up in the Ottawa area, up on the Ottawa River. So we're in, you know, dead ground here.
+
+[02:38:13] Art Bell:  
+Nuclear power plants and earth changes don't go together.
+
+[02:38:16] Robert Ghost Wolf:  
+No, not at all. So, there's another aspect you may want to consider, and listeners may want to consider is keep keeping away from pipelines, gas pipelines, and oil pipelines because absolutely, the Southwest is going to hit pretty hard with that stuff.
+
+[02:38:31] Art Bell:  
+Yep, I appreciate your call, sir, and we are woefully, completely, utterly out of time. But we do have time because I reserved it away for you to get the information out on your books one more time, Robert.
+
+[02:38:43] Robert Ghost Wolf:  
+They can get the books and the information is constantly being upgraded, and the books are now also being carried by Barnes and Noble and most of the big bookstores.
+
+[02:38:53] Art Bell:  
+Oh, they are.
+
+[02:38:54] Robert Ghost Wolf:  
+Yeah, they're all over the place.
+
+[02:38:57] Art Bell:  
+Oh, excellent. I didn't know that. When did you get them into the bookstores?
+
+[02:39:01] Robert Ghost Wolf:  
+About six weeks ago to eight weeks ago, they went into started going into all the bookstores, and for some reason, Art, they're putting me right next to you.
+
+[02:39:11] Art Bell:  
+That's absolutely excellent. All right, Robert, thank you so very much. We'll do it again, of course,
+
+[02:39:18] Robert Ghost Wolf:  
+And I'll let you know what happens in Arizona.
+
+[02:39:20] Art Bell:  
+Please do. We'll be in touch.
+
+[02:39:23] Robert Ghost Wolf:  
+Thank you. Good night, my friend.
+
+[02:39:24] Art Bell:  
+That is Robert Ghost Wolf, and I'm Art Bell, and I'm sorry, but the clock says we are out of time. That's the Zeit Clock. So tomorrow, I think you're going to be interested in what we've got coming. It's Don Zaidle, who wrote a book called "American Man-Killers" about animal attacks on humans drastically increasing from the high desert. Good night.
