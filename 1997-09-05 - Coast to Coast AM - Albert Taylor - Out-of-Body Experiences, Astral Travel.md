@@ -550,8 +550,6 @@ Wow!
 [01:02:28] Albert Taylor:  
 And what I wanted to do is, you know, if you think about it, how can you keep having a show over and over again without and just telling basically the kind of experiences I have? You have to have a storyline that progresses.
 
-*[From the alternate recording of this programme (sources, file dated 1997-09-07), 00:46:28-00:47:19; not in the selected recording. The selected recording cuts from "progresses" to "I didn't want it to come to that hocus pocus."]*
-
 And that is one of the things that I've written later on in the series, where the character begins to understand how to actually move physical items while out of body.
 
 Art Bell:  
@@ -559,8 +557,6 @@ Oh, listen, I can see that going on for years. Yes. Yeah, but yes, it would have
 
 Albert Taylor:  
 Right. It has to move, otherwise you become redundant and boring. So I did, and, you know, the thing about it, like you said, they were going to come up with ideas and start saying, well, why don't you do this, or why don't you have smoke and mirrors? And I wanted to think, how can I make this still something that is tangible and possible in that state? I don't want to say, okay, now he's going to start creating Mercedes-Benz for his neighbors and stuff out of astral substance.
-
-*[The selected recording resumes.]*
 
 I didn't want it to come to that hocus pocus. So what I did is I looked at the capabilities that a lot of people have reported. I also looked at the Indian gurus or avatars or saints, as we call them, like the Sai Baba and Paramahansa Yogananda and the different people like that, and some of the things that they were capable of doing. So to me, I think we all are on this progressive path of becoming these spiritually aware individuals, and with that kind of awareness comes certain capabilities. So I use those kind of capabilities that other people have been able to talk about, such as levitating, also, and I slowly put that into the storyline where the character, the soul traveler, slowly progresses and is capable of doing some of these things.
 
@@ -825,8 +821,6 @@ All right.
 [01:35:40] Albert Taylor:  
 Some things are going to happen.
 
-*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:03:20-01:03:42; not in the selected recording. The alternate then plays "Want to know about soul travel? ... Stay right where you are.", the same audio as this reader's 01:48:51 turn.]*
-
 Art Bell:  
 All right. We're at the bottom of the hour, and when we come back, I want to know what that thing was. Okay. All right, Albert Taylor is my guest. Can you imagine that, going into the future and seeing something in your future life that you didn't like? Could you change it? Did he change it? We'll find out when we get back.
 
@@ -1051,8 +1045,6 @@ When he knew what was occurring to him the other day, he called his cousin. His 
 
 [01:55:47] Albert Taylor:  
 I would not doubt it. Dannion, being very, very rooted in what we've just been talking about, would have a in-depth understanding of this capability of spirit. Dannion has said many, many times. I echo his thoughts. We are powerful spiritual beings. You probably heard him say that a million times. When he says that, I'm not just talking about in your beliefs and understandings. I'm talking about, and he is too in your capabilities,
-
-*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:12:46-01:13:02; not in the selected recording.]*
 
 We aren't fully aware of what we really, truly can do.
 
@@ -1454,8 +1446,6 @@ Eventually, I just put it in as simple terms as I could. I said, "Doc, when I go
 
 [02:22:03] Art Bell:  
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.
-
-*[From the alternate recording of this programme (sources, file dated 1997-09-07), 01:20:51-01:28:55; not in the selected recording. In the alternate these calls follow the line announcement above; the selected recording goes from it straight to Todd's call.]*
 
 Caller 6:  
 Good morning, Albert.
