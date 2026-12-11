@@ -1,0 +1,1283 @@
+**Program:** Coast to Coast AM  
+**Date:** 1998-03-16  
+**Host:** Art Bell  
+**Guests:** Linda Moulton Howe, Tom Van Flandern  
+**Topics:** HAARP, Mars, Exploding Planet Hypothesis  
+
+[00:00:02] Art Bell:  
+From the high desert as the great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land of ours. From the Tahitian and Hawaiian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole and worldwide on the we do get around. This is Coast to Coast AM. I'm Art Bell, and we've got a lot going on tonight. In a moment, Linda Moulton Howe and updates on the HAARP project, a view from the other side, and then in the next hour, astronomer Tom Van Flandern, and he's got a lot to say about Mars and a lot more. So all of that this night, I cannot open the program without commenting on the Kathleen Willey story. Of course, I saw it on 60 Minutes, like the rest of the world, and I thought she was credible. I thought that on balance, she was telling the truth, and this is just a judgment call based on listening although 60 Minutes and others have built this as somebody has perjured themselves, it's still he says, she says, and until they get proof that he what he said is true or what she said is true, unlikely in this case, or until they prove suborning perjury or some other impeachable offense, there is going to be no change in the White House and the people who are either clamoring for it, hoping for it, or saying it will happen are whistling Dixie because it is not going to happen until there is proof of a crime, and then there will be a resignation, not a moment before. That's my take on it. That's actually as much as I have to say about it. McKinney has been reduced in rank. He'll leave the army as a master sergeant, and will likely have his retirement benefits cut. But he has been reprimanded and demoted, and that's all that will occur. As a matter of fact, all the charges by all the women were dismissed. He was not guilty, and so the one thing they got him on was obstruction of justice in a phone call. So there you have that, and as I said, in a moment, we're going to get to Linda Moulton Howe, and follow that with Dr. Tom Van Flandern. I think you're going to find that really riveting, and I'll give you a kind of a rundown on the rest of the week as I can. If you have the opportunity, go and grab a piece of paper and pencil. Linda Moulton Howe is going to be making some appearances in the next week or so in Florida and then Alabama. So you might want to get a paper and pencil ready before the hour is out. We will tell you where and so forth and so on, who to call, that kind of thing. Anyway, here she comes from Philadelphia, Pennsylvania. Our science reporter, our environmental reporter, our investigator of crop circles, animal mutilations, things of high strangeness. Indeed, a winner of several awards for her documentaries from Philadelphia, Pennsylvania. Here's Linda Moulton Howe. Linda, hi.
+
+[00:03:59] Linda Moulton Howe:  
+Hi, Art. Well, this past week, the Centers for Disease Control and Prevention held the 1998 International Conference on Emerging Infectious Diseases in Atlanta. The main subject was how bacteria and viruses are spreading in unexpected ways now because of so much world travel. One case summed up the problem. Last year, an airliner took off from Argentina and stopped in Lima, Peru, to pick up meals for the flight back to the United States. Those meals were contaminated with cholera. The passengers got off in Los Angeles and boarded other planes to go home. Consequently, those people became ill with cholera all over the country, creating the largest number of cholera cases at one time in the U.S. since the 1970s. CDC's associate director Stephen Ostroff confirmed that infectious disease is now the number three killer in the United States after cancer and heart disease. He told the media, "Quote, partly it's because of the globalization of disease by airplane. No place on Earth now is much more than 36 hours away from anywhere else. People are simply more mobile across borders, time zones, and environments than ever before."
+
+[00:05:19] Art Bell:  
+What worries me, Linda, is not only the natural possibilities, but the unnatural ones. A lot of people worry about subways and so forth for biological agents. I worry about airports.
+
+[00:05:29] Linda Moulton Howe:  
+Yes. Well, and you and I both have experienced more than once getting on an airplane inside of that circulated confined air, and you get off the plane, and two days later you're sick.
+
+[00:05:41] Art Bell:  
+I remember telling you just prior to your last trip to Tokyo, Linda, when you get to Tokyo, you are going to get sick.
+
+[00:05:48] Linda Moulton Howe:  
+Right.
+
+[00:05:49] Art Bell:  
+And you, it was so bad you couldn't even talk. You completely-
+
+[00:05:53] Linda Moulton Howe:  
+Lost my voice. And for all of us, we should be going through life a little more offensively now, and finding something, I guess, to breathe on the planes like Michael Jackson has put over his mouth.
+
+[00:06:05] Art Bell:  
+You know, I've been told by certain people that if you, I don't know if you're supposed to do this or not, but that if you tell the crew, you know, the stewardess when you get on the plane that you've got breathing problems,
+
+[00:06:17] Linda Moulton Howe:  
+Right?
+
+[00:06:18] Art Bell:  
+They will give you little canisters to breathe from.
+
+[00:06:22] Linda Moulton Howe:  
+Oh, I'll try that.
+
+[00:06:23] Art Bell:  
+That's a hint for the traveler.
+
+[00:06:24] Linda Moulton Howe:  
+Yeah, I will try that. Well, diseases are also being released from rainforest destruction. And last week, a leader of Brazil's primitive Yanomami Indians pleaded for help to put out huge fires that have devastated the Amazonian region where the Indians live for the last two months. 1.24 million acres have burned up from fires set by farmers clearing land for crops.
+
+[00:06:48] Art Bell:  
+How many acres?
+
+[00:06:49] Linda Moulton Howe:  
+1.24 million.
+
+[00:06:51] Art Bell:  
+Two months. The Yanomami have enough serious problems of their own right now.
+
+[00:07:00] Linda Moulton Howe:  
+Oh, at every level from disease to every issue of survival, and the situation is out of control now because of the drought in Brazil caused by El Nino. This is the worst drought ever seen in the region. For five months there has been no rain at all, and now even more humid rainforests are being consumed by smoke and fire. It is really truly a tragedy that the entire planet should be concerned about, and as the world rapidly changes into the 21st century global economy, a new dangers and concerns emerge about our environment. Tonight, I would like to help lessen fear about one issue: Project HAARP, the High Frequency Active Auroral Research Program in Alaska. The idea for HAARP, according to the program's manager John Heckscher, started back in 1990 after the collapse of the Soviet Union. The United States government had purchased land in Gakona, Alaska, about 200 miles northeast of Anchorage, to build an over-the-horizon radar installation as part of our Cold War defense system. When the Cold War ended, so did funding for the radar site. But ionospheric physicists talk to congressmen about their need to study the Arctic ionosphere, a region charged with the plasmas of auroras and electrical disturbances. As more satellites have been put into orbit around the Earth, ionospheric disturbances, now known as space weather, are increasingly important to understand. If there is turbulence in the ionosphere, it can affect satellite communications for television, radio, shortwave, and the military. So a congressional initiative was approved in 1990 to allocate money for ionospheric research on the abandoned Over the Horizon radar site at Gakona. Congress also asked the United States Air Force and Navy to but it was never an official Defense Department, a fully formally authorized and funded program. Since then, there has been growing public confusion and controversy. The past few years about what happens when HAARP is turned on, which has happened only two or three times a year. The last experiment was in June 1997. I wanted to talk with a scientist considered to be an expert in ionospheric physics who has no vested political interest in HAARP or the military. I located Cornell University professor of electrical engineering Michael Kelley, who also has a PhD in physics from UC Berkeley. Dr. Kelley has written a textbook used throughout universities entitled "The Earth's Ionosphere: Plasma Physics and Electrodynamics," published by Academic Press. Professor Kelley was at the HAARP facility in Gakona, Alaska, for some of the early experiments. He said HAARP's radio frequencies are from 600 kilohertz to 1.7 megahertz, radio frequencies just above the AM radio band, and not microwaves, as some misinformed media reports said in years past. Professor Kelley is now working on another ionospheric experiment at Cornell's research facility in Arecibo, Puerto Rico, where he talked with me by phone a few days ago. I asked Professor Kelley if HAARP is transmitting only high frequency radio waves, as television, radio, and short waves do, then why have some people been concerned that putting energy into the ionosphere could cause damage to the environment or be used for weather and mind control? Here is Cornell University's Professor Michael Kelley.
+
+[00:10:52] Michael Kelley:  
+You can go to Alaska any night of the year and lay on your back, look up at the sky, see an aurora, basically horizon to horizon, even on the quietest night. And in the more typical night, you have aurora again, horizon to horizon, and also maybe two, three hundred kilometers north and south. So when you look at that and figure out how many square kilometers, talking about 200,000 square kilometers that you can just see with your own eyes, and every bit of that is getting more energy put in by natural phenomena than is put in a small spot in the sky by HAARP. So in terms of energy issues, it's absolutely a non-issue. So that's point number one. Point number two is the effects go away. There's no long-lasting effect. There's more long-lasting effect of the aurora on the atmosphere by far, orders and orders of magnitude than the radio signal. Third, the radio signal, the voice of America, puts out. Doesn't transmit up. It transmits it horizontally. Puts out megawatts of power. It's a radio transmitter, and of course, that's not some mysterious doomsday machine. It's a radio transmitter. It's you know if you go to your radio station, in fact, the nearby radio station in Grotona, there's a high power, a Christian radio station that has you know very large field strengths in the parking lot of the high school, higher than the field strengths measured on the road going by the HAARP facility. The same phenomenon. It's electromagnetic radiation from a radio transmitter. There is no credible evidence that the aurora affects the weather. Now the aurora is much more widespread a phenomenon than the small amount of heating of electrons that goes on with the transmitter. And there's no, as I said, there's no credible evidence that the aurora itself has any effect on the weather. So, really, affecting the weather on the Earth or the Earth is just absolutely, completely off the wall. And nonsense when it comes to the energy that HAARP is putting at that's high-frequency radio signals in the ionosphere.
+
+[00:13:13] Linda Moulton Howe:  
+Correct. And could you possibly describe for the listener what actually is happening from the time that the radio transmitter in Gakona is turned on and aimed at some altitude in the ionosphere? What is happening?
+
+[00:13:29] Michael Kelley:  
+Television, then that signal will go straight through the ionosphere, essentially leaving none of its energy behind. Now if you just get a perfect reflection off the ionosphere, as is usually the case, then the signal hits the ionosphere, bounces off, comes back to the ground, hits the earth, back up to the ionizer. In the case of a higher power system like Luxembourg Radio was the first one that did this. The radio at Luxembourg, AM Radio, was very powerful, and it started to modulate other radio stations because of its effect when it hit the ionizer. That's how this effect was discovered. What happens is the radio wave goes up, and what causes the signal to reflect is the fact that the electrons are put in motion, and they re-radiate the signal back to the ground. That's what happens when light waves hit your mirror at home. When you look in your mirror, the light wave from your face hits the mirror, the electrons in the metal reflect the signal, and it comes back, and you see yourself. The same happens with the ionosphere. Now, if the power is high enough, the ionosphere, the electrons will move fast enough that they start to create their own plasma-physical phenomenon that interacts with the reflection process. So at some threshold, the ionosphere no longer acts like a mirror. It acts more like an absorbing medium. And that's that boundary transition that's utilized by the physics of thermonuclear.
+
+[00:15:25] Linda Moulton Howe:  
+Could this in any way be used as a military weapon?
+
+[00:15:30] Michael Kelley:  
+No, the military interest, as far as I understand, I don't have any pretty plans, but as far as I know it's primarily for communication. The idea of this modulation of ELF, ways to create signals to submarines is a credible and probably justifiable military interest in HAARP-type science. As you may know, even today I think there's ELF radio transmitters in the Upper Peninsula of Michigan and Wisconsin. This was a big thing in the 70s and 80s. In fact, some of the movies we've seen, they talk about getting the ELF signal. I think Crimson Tide, there was a little blurb on the ELF, as they called it. That's one of the research interests of HAARP is to be able to do away with ground-based transmitters. Which, to be honest, if there was any effect, would be much more of an effect if you lived near a ground-based transmitter than if your transmitter is sitting up in the ionosphere, where it's more efficiently coupled to the Earth ionosphere waveguide, and you don't have ground-based transmitters. So the idea here is to use the existing, already existing current system in the ionosphere and just modulate that at these ELF frequencies. And then the ELF frequencies can penetrate the earth and the ocean and communicate a signal to the sub. Correct. There's also an interest in prospecting and location of underground things like the dominoes and the bunkers. Like that. So you can not only penetrate the ocean but you can penetrate the ground. So there's few physicists who use Okay, just like any other radio signal beamed upward, if the radio signal is below the maximum so-called plasma frequency in the ionosphere, the signal will reflect. So when you get long-wave radio transmission around the world, like ham radio people use, so forth, they're doing the same thing that HAARP does. If they had a signal such that it's low enough frequency that it slams off the ionosphere, or just as if it were a mirror. If you raise the frequency up to television-type frequencies, FM radio and television, modulate naturally occurring and therefore uncontrollable ELF and ELF signals to do underground processing.
+
+[00:17:23] Linda Moulton Howe:  
+So you could take HAARP and modulate in the ionosphere to extreme low frequencies to look for, as it says in the Senate authorization bill, to look for underground tunnels, shelters, and structures.
+
+[00:17:36] Michael Kelley:  
+Yep.
+
+[00:17:38] Linda Moulton Howe:  
+And could we, at this point, be so refined with HAARP that we could locate all of the underground structures in Iraq that Saddam Hussein has?
+
+[00:17:45] Michael Kelley:  
+Well, we had a. At this point, the answer, the simple answer, is no. But that's why it's called a research project. It is possible, and people have been looking for underground tunnels. People know, for example, where old mines and iron mines are in Alaska. And, you know, they've been saying, could we find them? And I've seen some pretty convincing evidence that, yeah, you could find a hole in the ground by looking at the two amateurs. And the waves come down, they penetrate the earth, and they themselves get reflected. And if there's no change in conductivity of the ground, then you just get a kind of a mundane pattern but if there's a hole in the ground or if there's some conducting material, then you get a change. It's like a basically a metal detector. It's almost totally analogous to when you walk through the metal detector at the airport.
+
+[00:18:38] Art Bell:  
+All right, we're going to have to hold it right there. I'm Art Bell and from the High Desert this is Coast to Coast AM.
+
+[00:19:30] Ross Mitchell:  
+Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+
+[00:19:57] Art Bell:  
+Once again, here I am, and we will continue with Linda Moulton Howe's interview in just a moment. Boy, do I have some bones to pick with this ionospheric physicist, and we'll pick them at the end of the interview. Philadelphia, to continue the interview, here is Linda Moulton Howe. Linda?
+
+[00:20:13] Linda Moulton Howe:  
+Thanks, Art. Professor Kelly is explaining how extreme low frequencies can be used to look for underground tunnels, structures, and shelters and metal objects as we continue now.
+
+[00:20:26] Michael Kelley:  
+Totally analogous to when you walk through the metal detector at the airport, the change of the magnetic field is that because you have some metal on your body, it's changed and then detected by the instrument. So that's a perfect analogy to happen.
+
+[00:20:43] Linda Moulton Howe:  
+And hasn't the concern been by the political activists in Alaska that if you can't modulate the ionosphere to an extreme low frequency signal and it beams back down to submarines, that that signal might in some way affect human minds.
+
+[00:21:02] Michael Kelley:  
+Well, you know, this is just so ridiculous. These signal levels are very small. Signals that are generated by this very complicated process are almost undetectable by great incidents, let alone affecting the human mind. A much bigger signal that you could deal with.
+
+[00:21:39] Linda Moulton Howe:  
+So just to get it really clear, the amount of extreme low frequency that is coming that from just the Schumann cavity resonance of the Earth from lightning storms, wars, and everything else adds up to a much greater signal that is overwhelming to a certain extent. Any ELF modulation that you have in HAARP and that you have to use extremely refined and sophisticated technology to even get out of the background ELF of the Earth, the signal that would come down from the ionosphere.
+
+[00:22:13] Michael Kelley:  
+Yep. That's in a nutshell. And the reason it's possible is that it's a known frequency. If you know, if you have a signal that basically the natural signals are basically spread out to what we call a spectrum. So there's, if you look at it on a oscilloscope or on a TV screen, you'd see fluctuations in your eye, which were at all frequencies. If you know that you have a certain frequency, because that's the frequency that's being used that day, then you can filter the data right around that frequency and pull that signal out of the background noise, which is natural. So, you know, when you make this data, people say, well, you know, if it's varied by the noise, how could you possibly see it? But scientists and technologists do this all the time. GPS, for example, is a very important global positioning satellite system. The signal that comes from GPS to ground receivers, your little handheld GPS thing, the signal is actually much less, much less, by a factor of a hundred than the noise level from, say, the galaxies that are also generating electromagnetic waves. But because you know the character of the signal, you can do signal processing to pull that signal out. The same thing is true with the ELF that comes from HAARP. It's a tough thing to detect, let alone use to try to control someone's behavior. One thing I do want to mention, which sometimes comes up and I'd like to clarify, people ask me a legitimate question, Are we, by affecting the ionosphere, are we creating ourselves some sort of health hazard much as the ozone problem with chlorofluorocarbons? And that's a great question; it's definitely worth answering. And here's the answer: What protects the Earth is the Earth's atmosphere, supposedly. The ionosphere, the very existence of the ionosphere, is an indication that the harmful rays from the sun have been absorbed. So the ionosphere is a byproduct of the shielding process. So you could remove the ionosphere tomorrow and it would not affect life on the Earth because the atmosphere, which you did not remove, is already there and it would just form another ionosphere.
+
+[00:24:25] Linda Moulton Howe:  
+And by removing the atmosphere, you mean the strip electrons from the solar wind interaction with the upper atmosphere, they're creating this plasma.
+
+[00:24:32] Michael Kelley:  
+Yes. Yeah, and it's not just the solar wind. In fact, earlier I was worried that you meant when the sunlight itself hits the atmosphere is when the ionosphere is formed. Okay. So the sunlight shining on the day side of the Earth that trades this value from 70 kilometers up to 2,000. Then farther out, you have the wind interactions that can affect this magnetic field and so forth. So by and large, the atmosphere is created by the absorption of harmful radiation from the sun, like X-rays and extreme ultraviolet. So that's our first line of defense from the sun's higher energy electromagnetic radiation is the upper atmosphere. And the ionosphere is a byproduct of that. When you absorb that energy, it strips from electrons and forms ionosphere. Now, if you made... People say, well, what happens if you make a hole in ionosphere? As you can sort of do with these fences, you can sort of make a region in which you have a lower electron density. Question, Is that letting in harmful radiation? The fact is, it's not, because the atmosphere is not affected. It only affects the electron. And the atmosphere is still there. So if, because these would do this at night, but if it was the daytime, we'd just immediately ionize again, and therefore continue to protect the Earth. So there's no, it's a very good question, but the answer is that there is no, the answer itself is does not heal the Earth from the X-rays if we haven't, and we're not affecting it.
+
+[00:26:01] Linda Moulton Howe:  
+Is there any question about any unknown result or effect that could be set in motion by focusing bursts of high-frequency radio waves in the ionosphere?
+
+[00:26:18] Michael Kelley:  
+I don't have any idea of how that could create any problem. I really don't. The power densities, as I said, with the full HAARP, are comparable to your run-of-the-mill aurora. And aurora is a beautiful phenomenon. And, you know, like I said, it's wall-to-wall, like, beautifully structured and so forth. And there is no known effect of the aurora on the depth of lower atmosphere.
+
+[00:26:53] Linda Moulton Howe:  
+I also talked with HAARP program manager John Heckscher. He is an electrical engineer at the Air Force Research Laboratory, formerly known as the Phillips Lab at Hanscom Air Force Base in Massachusetts, he said that Congress has funded HAARP only in bits and pieces of pork barrel money known as "plus up," ranging annually from two million to eleven million dollars. Each year, he's uncertain what funding he will have to keep building the phased array antennas and transmitters, or what experiments can be paid for. Although they have done one ELF underground test, Project HAARP manager John Heckscher.
+
+[00:27:30] John Heckscher:  
+As I say, it's only a quarter built, and we've been working on it ten years. See, the way the money comes is very-you never, we don't ever know how much money we're going to get correct. In fact, I don't even have '98 money yet. All of it, I've only gotten like a third of it.
+
+[00:27:53] Linda Moulton Howe:  
+And who keeps changing and putting in these numbers? Congress, and that's with the unknown as far as you're concerned.
+
+[00:28:01] John Heckscher:  
+Well, we know where it comes from. It comes out of the Senate Appropriations Committee. But you see, that's everybody votes on that. All senators. I mean, you know, it's not one- One senator may put it in, but another senator from another state will put something else in. So you know that's how politics works. You vote for this, I'll vote for that. And when it's fully constructed, will cover about ten acres.
+
+[00:28:33] Linda Moulton Howe:  
+And when do you think it'll be done?
+
+[00:28:35] John Heckscher:  
+At the rate we are being funded, like Congress, I will have retired.
+
+[00:28:43] Linda Moulton Howe:  
+Well, if it is one quarter done after ten years, it will be about forty years.
+
+[00:28:46] John Heckscher:  
+That's right.
+
+[00:28:46] Linda Moulton Howe:  
+Okay. Well, then going back to June of 1997 and before, how were you doing research toward this goal of being able to find underground tunnel structures and shelters? You put some ELF modulation
+
+[00:29:06] John Heckscher:  
+On the radio waves that you're sending up, and the ionosphere essentially demodulates frequencies, which in this case was ELF. Okay, now we have a very, very, very, very weak ELF signal. But we have the advantage that we know when it was generated. So we can use a very sophisticated receiver on the ground called a correlation receiver. And what it does, it integrates the noise out and builds the signal up, so we can see that we have a signal, even though it's very, very, very weak.
+
+[00:29:53] Linda Moulton Howe:  
+Mhm.
+
+[00:29:57] John Heckscher:  
+Those are the types of signals that we used to look for underground anomalies. And what we did was we looked to see if we could image a mine shaft in Alaska. We make measurements all over the surface above the mine, and take the data and invert it, and we can, if we're lucky, get a an image of that mine. We were able to do that.
+
+[00:30:25] Linda Moulton Howe:  
+One Anchorage, Alaska resident who has spearheaded citizen concerns about HAARP having potentially dangerous military applications is Nick Begich, past president of the Alaska Federation of Teachers. Mister Begich wrote and published the book Angels Don't Play This HAARP. I shared the comments of Professor Kelly and John Heckscher with him, and suggested that HAARP might not be such a concern if it's only 25 percent constructed and operates transmitters two or three times a year. Nick Begich.
+
+[00:30:59] Nick Begich:  
+You know, I would say that you know at this point the fact that it's not fully powered is you know is certainly a relief. I mean, in the sense that what could possibly happen with a bigger system, but I don't think it takes us out of the woods. The only difference between this and other projects like this is it's discovered at its infancy rather than at its termination or as end point. We would agree that the defense applications, as we've articulated them, if they can be done safely, are certainly the kinds of applications that defense arsenal, but what we would not like to see is undue risk-the kind of undue risk that the military is famous for now, for the other programs that they've developed. And I would also agree that the Cold War is over, and that maybe the need for developing sophisticated weapons technologies are not there if it's to protect satellites. Although some have raised the possibility that these could in fact damage satellites. In fact, the military talks about the use of these systems for anti-satellite applications. So again, you know, the question of are we enhancing the situation or are we harming it? And we think that there is a lot broader scope than what the military offers in this program.
+
+[00:32:12] Art Bell:  
+All right.
+
+[00:32:14] Linda Moulton Howe:  
+And one footnote: John Heckscher said he will have another HAARP open house in Gakona, Alaska, this coming August. Said everyone from anywhere is welcome. That they can come and walk anywhere they want to around the transmitters, talk to scientists, and there will be people there to ask and answer all questions.
+
+[00:32:35] Art Bell:  
+All right, Linda. I have a couple of comments. One is, I invited John Heckscher, who will certainly give you the party line because he directs the project on HAARP, to debate Nick Begich, and he declined. That was all well over a year ago now, and I had quite a long talk with him, and he did not want to have to answer questions. Now, with respect to Professor Kelly, I was sitting here pounding the table. You couldn't hear it because I had the mic down. Here are the questions that I would have. Number one, he laid out an analogy of a radio station and said he made field strength readings in the parking lot that were a lot higher in the radio station than they were near the HAARP project. Of course, that is true. A radio station radiates horizontal energy, right? To be heard by the local community, it intends to radiate in that direction. HAARP, on the other hand, Linda, radiates straight up. Moreover, and much more importantly, and this is something you need or I need to ask him about. One of us does. The HAARP antenna array is designed to do the exact opposite of what normal antenna arrays are, even ones that radiate to the ionosphere. For example, normally we radiate a very broad signal from the ground, and I'm sorry, very narrow signal from the ground. And by the time it gets to the ionosphere, it is very broad. In the case of HAARP, the antenna array is the exact opposite. It is designed to have a very broad signal from the ground, from the array itself. Over that's why they put it over a big piece of geography, and then end up as a pinpoint of energy at the ionosphere. So the professor was wrong with respect of a radio station. There is no possible way that that analogy works. That's number one. Number two, when we get to a hundred billion watts of power, which is the final stage of HAARP, then you have real ionospheric concerns, and I believe safety and health concerns. Now I understand that they're modulating a small amount of ELF, but they're modulating that to get to an underground tunnel or bunker right through us, and we have reaction to ELF. There's no question about it. Now those are my comments, and I think they deserve answers from the professor. His analogy just was not technically accurate.
+
+[00:35:16] Linda Moulton Howe:  
+Well, fortunately, as John Heckscher pointed out, the funding and the construction is going slowly, and that tonight I talked with Nick Begich, and he would like to see some sort of an open forum organized there, perhaps in association with this August open house, in which John Heckscher or somebody who works with him, John Kelley, other scientists, Nick Begich, that they could actually do some sort of a forum, and that we do have the time now, when things really are not at any kind of an intense development level, to get more answers and pose more questions. And I will get in touch again with Professor Kelley on these-
+
+[00:36:00] Art Bell:  
+All right, I've got an announcement for you, Linda. Let me make that. Linda Moulton Howe is going to be speaking at the Project Awareness Conference in Pensacola Beach, Florida. That'll be this coming Saturday and Sunday, this coming weekend, March 21 and 22. She'll be talking about crop circle symbols, the human abduction syndrome, and government knowledge and cover-ups based on her new book, Glimpses of Other Realities, Volume Two: High Strangeness. Edited for nationwide bookstores in a couple of weeks. The publisher, Paper Chase Press, now taking advance orders for that book at a toll free number 1-800-658-9959. That's a new number, 800-658-9959. After the conference on Sunday, Linda will then be in Mobile, Mobile, Alabama. I guess it is Mobile, Alabama, at the Books-A-Million store. That's at 3960 Airport Boulevard at 3 p.m. to share information from her new book and to sign autographs. There's your chance, folks. That Sunday, March 22, at the Books-A-Million in Mobile, Alabama, at three o'clock in the afternoon at 3960 Airport Boulevard. And we're woefully short on time now, Linda.
+
+[00:37:21] Linda Moulton Howe:  
+Well, I sure do look forward to all of our listeners. Anyone who can make the conference, the book signing, and I'm glad that we were able to spend this time tonight. Art, on this important HAARP issue.
+
+[00:37:33] Art Bell:  
+Indeed, and we will see you this coming Sunday on Dreamland, right?
+
+[00:37:37] Linda Moulton Howe:  
+That's right. I'll be reporting from Pensacola, Gulf Breeze, live.
+
+[00:37:41] Art Bell:  
+And by the way, if anybody would like to send Linda a fax on the HAARP project business that we just got a little contentious about, you can do it at area code 215-491-9842. Right, Linda.
+
+[00:37:57] Linda Moulton Howe:  
+Thank you, Art.
+
+[00:37:59] Art Bell:  
+See you Sunday.
+
+[00:38:00] Linda Moulton Howe:  
+Yeah, happy St. Patrick's Day.
+
+[00:38:01] Art Bell:  
+Have a good trip to Florida.
+
+[00:38:02] Linda Moulton Howe:  
+Thank you. Bye bye.
+
+[00:38:03] Art Bell:  
+All right, when we come back, Professor Tom Van Flandern, I'm Art Bell. This is Coast
+
+[00:38:15] Ross Mitchell:  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222 seven zero two seven two seven twelve twenty two. Now here again is Art.
+
+[00:38:43] Art Bell:  
+Boy, are you in for a treat in a few moments? Tom Van Flandern, Doctor, Professor, received his PhD degree in astronomy from Yale University in 1969. And we're going to be talking about Mars, comets, exploding planets, exploding universes-you know the Big Bang. What's on Mars? What we're about to find out about what's on Mars-that sort of thing-should be more than just a little interesting. And by the way, if you want to read some of what you're about to hear, I suggest you go to my website and scroll on down to the guest area and click on Dr. Van Flandern's name. It'll take you over to his website, and you will learn. It's very well done, actually. So all of that ahead of us. Yes, I saw the Kathleen Willey interview on 60 Minutes, and yes, I did believe her. She told a very reasonable, credible thought. However, and this is a big however. Those 60 Minutes said one of them has committed perjury. Until that is proven, it is not a crime. And as far as I know, there are no witnesses. So from a practical point of view, it turns into a he said she said situation. And until something is proven, I think that you've still got President Clinton right where he is. His detractors are saying that's it, he's gone, he's going to have to resign. Don't you believe it? Unless they come up with suborning to perjury, unless they come up with a crime that has been committed, one that can be proved, then he's going to stay right where he is. Would be my view. So yes, I did see it. Yes, I did find it credible. No, I don't see that any sort of crime can be drawn from this as yet. One that would pressure a resignation, or failing that, support a impeachment. The Sanyo 917. Remember the other day we spent I don't know how long with our guest from SETI talking about spread spectrum. It is, it's ten times more powerful than a normal cordless phone. I'm talking about the 917 Sanyo 917 digital spread spectrum cordless phone. There simply is not a better phone on the face of the earth today. It's $179.95. Now, I'll tell you what, C. Crane Company is a record so far from the phone to the base of 5.8 miles. This is a cordless phone, a cordless phone with perfect audio, and they have managed to go 5.8 miles from the base. Digital encoding of this sort, of course, means nobody can listen to your conversations, not even our favorite government. It's the finest cordless phone made today. Period. It's $179.95. We have one other version, in just in case you want hands free operation. It's remarkable. The C. Crane Company has converted the phone, so you plug a little headset into it, and the headset has a mic. And you don't even have to use your hands. You plug, you just plug it in, and then flip the phone onto your belt or whatever, and you can walk around talking on the phone using both your hands for whatever else you want to use them for. That's up to you. That's a very special phone for people with special needs. $349.95. The number to call at seven thirty in the morning, before either one or both of these versions would be 1-800-522-8863. If you demand the best, here it is, 1-800-522-8863. The C. Crane Company at zero zero. You want the ignition system Art Bell has on his hot rod Metro? It's like a heart transplant for your car. That's 1-800-627-8800. And check out their web page at `www.jacobselectronics.com`. Now comes Professor Tom Van Flandern. Tom received his Ph.D. degree in astronomy from Yale University in 1969. He spent twenty years at the U.S. Naval Observatory, where he became the chief of the celestial mechanics branch. In '91, Tom formed a Washington D.C. based organization, Meta Research, to foster research into ideas not otherwise supported solely because they conflict with mainstream theories in astronomy. Tom is editor of the Meta Research Bulletin, which specializes in reporting anomalies, evidence that does not fit with standard theories in the field. He is also a research associate at the University of Maryland, working on improving the accuracy of the Global Positioning System. North Atlantic Books is the publisher of his nineteen- Dark Matter, Missing Planets and New Comets, and it all fits together. Believe me, as with his research papers, the book is critical of many standard models in astronomy, such as the Oort cloud, the dirty snowball, and Big Bang theories. Tom just returned from an expedition for 100 people to the Galapagos Islands for viewing the February 26 total solar eclipse. During his career as a professional research astronomer, Tom has been honored by a prize from the Gravity Research Foundation. Served on the council of American Astronomical Society's Division on Dynamical Astronomy. Taught astronomy at the University of South Florida, and the Navy Department, and to a Navy Department employee group, has been consulted to NASA's Jet Propulsion Lab, has done several spots for the Project Universe series that continues to air occasionally on public television. Here he is, Doctor Van Flandern. Doctor, welcome to the program.
+
+[00:45:24] Tom Van Flandern:  
+Well, thank you very much. Our pleasure to be here.
+
+[00:45:27] Art Bell:  
+Boy, am I glad to have you here. There's been a lot of news about you floating around the scientific community for some time now, with regard to Mars, and I guess I'll begin with that. Linda Moulton Howe interviewed Dr. Malin with regard to the imaging of Mars by the mission that we have there now. So I wonder if you can catch us up. I mean, let's begin with what the mission is, what you know about the current status of the mission, and we'll go from there.
+
+[00:46:08] Tom Van Flandern:  
+Okay. Well, last year we sent two spacecraft to Mars. The first one had the lander, the Pathfinder, as it's called, that took the shots of one particular spot on Mars where the lander happened to come down, and we some actual measurements of the contents of various rocks on the surface of Mars at that spot.
+
+[00:46:37] Art Bell:  
+I understand the craft. By the way, the little vehicle is deader than a doornail now. Declared so the other day.
+
+[00:46:44] Tom Van Flandern:  
+That's right. Yes, it was only expected to have a finite lifetime until its batteries ran out. But we learned quite a bit about surface at that spot, including about the huge, huge flood, unlike anything we seem to have ever had here on Earth. That must have occurred on Mars that left sand dunes 60 feet high in the sand as ripples.
+
+[00:47:10] Art Bell:  
+That's a big flood. That's a huge flood. Was that the biggest you think?
+
+[00:47:15] Tom Van Flandern:  
+Probably yes. They knew about the flood before, but this startling local evidence of just how massive and how sudden it was beyond anybody's expectations.
+
+[00:47:30] Art Bell:  
+What does that mean? Does that mean Mars had an atmosphere?
+
+[00:47:33] Tom Van Flandern:  
+It would seem so. Indications are that at one time Mars had an atmosphere at least as dense as Earth's atmosphere today.
+
+[00:47:46] Art Bell:  
+Really? It's worth asking what, Doctor, could strip away an atmosphere as dense as our ours from a planet? What could do that?
+
+[00:47:59] Tom Van Flandern:  
+Well, there's a package of evidence about Mars that fits right in with a completely different line of evidence that there have has been one or more planets in our solar system in the past that are no longer present today, and what we seem to have left behind in their place is streams of asteroids that orbit the sun.
+
+[00:48:25] Art Bell:  
+I believe your contention is that these planets, one or more, blew actually blew up.
+
+[00:48:34] Tom Van Flandern:  
+That's right.
+
+[00:48:35] Art Bell:  
+How, Doctor, does a planet blow up?
+
+[00:48:37] Tom Van Flandern:  
+Well, there are a number of theories about what causes both planets and, blow up. All of these theories are incomplete. There is. It may surprise some of your listeners to know that even though we have no doubt at all that stars blow up, those are called novas for average size stars and supernovas for large stars.
+
+[00:49:01] Art Bell:  
+Sure.
+
+[00:49:02] Tom Van Flandern:  
+We still don't have a complete theory of these explosions, but it's obvious they do happen, and a lot of models have been proposed, which are out there for testing.
+
+[00:49:12] Art Bell:  
+What would be your best guess?
+
+[00:49:15] Tom Van Flandern:  
+In the case of planets, to give just an example out of many, for small planets, we know that conditions are very intense in the core of a planet. That pressures and temperatures are kinds of chemicals and drastically change the temperature and pressure, they can undergo a sudden change called a change of state. It's like what happens to water when you freeze it to ice. It's still H2O, but it's in a completely different chemical form.
+
+[00:49:51] Art Bell:  
+Right.
+
+[00:49:52] Tom Van Flandern:  
+It's now solid instead of liquid. Changes of state can also occur in the core of a planet when you increase the temperature or pressure beyond certain limits. Of course, there we're talking about heavy elements such as iron and uranium. But a sudden change of state in the core of a planet can cause either an implosion the type of change it is,
+
+[00:50:16] Art Bell:  
+Balance us either way.
+
+[00:50:18] Tom Van Flandern:  
+Yes, that's right. As inhabitants of a planet, we have certainly a vested interest in stability.
+
+[00:50:24] Art Bell:  
+We do. What do we know about the center of our Earth? I think we know more about Mars than we do what's down in the middle of the Earth. What is there? Do you think is it molten? Is it an iron core? I've heard all kinds of theories of rotating iron cores and molten stuff. And what's down there anyway?
+
+[00:50:46] Tom Van Flandern:  
+Sorry, for Earth or for Mars? Earth, okay. In Earth, yes. As you go deeper and deeper, the weight of the layers above adds more and more pressure, so it's getting hotter and more packed, denser, get down through the mantle, which is what the layers above the core, you cross a boundary and you're in the core, which is molten, temperatures of millions of degrees, pressures unlike anything we experience here on the surface, and primarily iron. Although the density isn't right for pure iron, so it's mixed in with some uranium and very heavy stuff, and also some lighter stuff. Hydrogen, perhaps from water, has been proposed as one of the lighter ingredients in the core.
+
+[00:51:38] Art Bell:  
+Okay, do we know this for sure, or is this the best guess?
+
+[00:51:41] Tom Van Flandern:  
+This is best guess. That is, we can make certain properties, such as the density from the gravity field, such as the where the how deep the transition is from the mantle to the core through seismic waves from earthquakes that pass right through the earth. We can make all kinds of measurements, but then from those measurements, we're just making our best guess of what the chemical composition is and what the conditions are like down there.
+
+[00:52:11] Art Bell:  
+All right, let us presume for the sake of the conversation that is exactly the case. What kind of change of state could occur, and what could cause such a change of state that would so destabilize a planet that it would implode or explode?
+
+[00:52:26] Tom Van Flandern:  
+Well, planet- Taking ours as an example, as you have described it, you would have to gradually be changing the conditions to cause something to happen. Because if a planet reaches a steady state where there's a balance between heat intake and heat radiated, then not much is likely to happen to it, even in the deep interior. However, we know from actual measurements of the outer planets in the solar system today-Jupiter, Saturn, Uranus, and Neptune-that these planets are radiating more heat back into space. In Jupiter's case, twice as much heat is radiated back into space than it's presently taking in from the sun. So there have to going on inside the planet that are generating heat too, and at a rate that is at least as strong as the heat coming in from the sun. In the Earth, there is also an excess of heat outflow from heat intake, but it's relatively small. The dominant source of the Earth's heat is the sun, and the extra heat from the interior is believed to be caused from the decay of radioactive elements in the deep interior of the Earth.
+
+[00:53:43] Art Bell:  
+So, would be your view that though we're not perfectly stable, we're probably stable enough that we're not going to blow up or implode?
+
+[00:53:50] Tom Van Flandern:  
+That's right. Yes, we should reassure the audience that certainly the Earth is stable enough that nothing is likely to happen in the next good millions of years.
+
+[00:54:01] Art Bell:  
+Glad to hear that. Now, again, let's go back to Mars. Something took Mars' atmosphere. Your theory is that there were other planets nearby, and that one of them or more of them blew up in the manner you described.
+
+[00:54:20] Tom Van Flandern:  
+That's right. And the key about Mars is that apparently Mars was a moon of this planet, formerly orbiting the sun in the orbit where Mars is now. The planet that blew up, it was a larger planet than either Earth or Mars, and Mars was apparently a moon. It probably had one or more other moons as well, and they the chief piece of evidence that Mars was right there at the time of the explosion, is that one half of Mars, and it's almost exactly one half, has been pelted so intensely that the craters on that half of Mars are shoulder to shoulder so densely that any new crater that forms today has to destroy old craters underneath it. There's no room for more craters; they're that dense.
+
+[00:55:14] Art Bell:  
+Wow.
+
+[00:55:15] Tom Van Flandern:  
+The other hemisphere, on the other hand, is relatively sparse in cratering.
+
+[00:55:19] Art Bell:  
+So one side of it, it's like one side of it got hit by a gigantic shotgun.
+
+[00:55:24] Tom Van Flandern:  
+That's right. And correspondingly, the crust of Mars on that side is built up to a thickness of kilometers, thicker than the crust on the opposite side of Mars.
+
+[00:55:34] Art Bell:  
+I believe you also think that this exploding planet accounts for the majority of comets that we see that return to this area, the scene of the crime, so to speak, again and again and again, as well as asteroids, which are big chunks of rock and come back again and again and again. Is that correct?
+
+[00:55:56] Tom Van Flandern:  
+Yes, that is correct. Reconstructing the history of the solar system as best we can from evidence from comets, from asteroids, and from meteorites-the bits of asteroids and comets that land here on Earth, where we can actually take them in the laboratory and measure them. Reconstructing this, and also using the geological record and rock samples from the Moon that astronauts have brought back, we've been able to put together a chronology. And it kind of looks as though the main asteroid belt, the gap between Mars and Jupiter, contained one large planet up until probably a few hundred million years ago, when it apparently blew up, forming 80 percent of the asteroids of the main belt. Then, about 65 million years ago, that's the that date is the same as the date of the death of the dinosaurs on Earth. Apparently, now isn't that an interesting coincidence?
+
+[00:56:57] Art Bell:  
+Yeah. Other words, you're suggesting that this large planet, of which Mars was a moon, blew up, created comets, created asteroids, and threw off a whole bunch of stuff all at once, and that occurred at the same time that our friends, the dinosaurs, died during that Tunguska, was it?
+
+[00:57:24] Tom Van Flandern:  
+No,
+
+[00:57:24] Art Bell:  
+Tunguska. No, I'm the KT event. KT. KT.
+
+[00:57:27] Tom Van Flandern:  
+That's right. Thank you. The KT boundary. Exactly. So, you know, all the talk right now in the field is about the Chicxulub crater in Yucatan, but there are six major impact craters scattered around the Earth that from the same epoch, plus the one of the largest episodes of volcanism in the history of the Earth, the Deccan Traps in India, all occurred at the same time. Changes in the atmospheres and oceans globally. I was amused because I think, of course, that the Earth was suffering from this planetary explosion and not just from a chance single large impact at Chicxulub. But there was a recent NASA survey down there where they were trying to find more samples of meteorites from the big impact in Mexico, and in the course of looking for debris from the large impact, they discovered two additional craters from the same epoch down in Mexico.
+
+[00:58:36] Art Bell:  
+So right around the same time, Mars got hit. We got hit, and no doubt other planets got hit as well. Even our own moon, presumably.
+
+[00:58:46] Tom Van Flandern:  
+That's right. Yeah, and that was from the event 65 million years ago, which was the explosion of the parent of Mars, and that would have been the one that pelted Mars on one side, blew away most of its atmosphere,
+
+[00:58:58] Art Bell:  
+And it would have been Mars would have been from space a blue planet.
+
+[00:59:03] Tom Van Flandern:  
+Mars is a red planet.
+
+[00:59:06] Art Bell:  
+I understand red now, Doctor. Hold on for just a moment. We'll be right back. This is Coast
+
+[00:59:57] Ross Mitchell:  
+What does code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+
+[01:00:13] Art Bell:  
+It is Dr. Tom Van Flandern is my guest, and he'll be back in a moment. Just a brief note, Art. Greetings from Fairbanks, Alaska. The solar wind or something must be howling up there. We're being treated to one of the best displays of the Northern Lights aurora I've ever seen. That would be in my 22 years in Alaska. Sorry to be missing it. Somebody get out there with a camera and send me a photo. Van Flandern and Doctor, when I said was Mars blue back when it had apparently a lot of water, and lots of atmosphere. Surely, at least in portions of the planet where there was lots of oxygen and lots of water, it wouldn't have been all red.
+
+[01:00:59] Tom Van Flandern:  
+Yes, I see the picture you're painting there. However, that also wouldn't produce a massive flood on this scale either. And probably the evidence tells us that Mars couldn't have had stable oceans for very long geologically. Rather than have oceans of its own at all, I think it's more likely that the water that produced these floods was itself the result of one of these explosions, actually a later one than the one we were just talking about.
+
+[01:01:36] Art Bell:  
+But it did at one time have an atmosphere. Do we have any idea what it would have been composed of, primarily?
+
+[01:01:43] Tom Van Flandern:  
+Well, the present atmosphere, the main ingredient is carbon dioxide, and that may be a leftover residue of the original atmosphere. So, carbon dioxide may have been the principal ingredient there.
+
+[01:01:59] Art Bell:  
+Well, it's interesting to consider what could destroy a planet's atmosphere. Now, obviously, your theory is, I guess, that this planet exploded, thundering Mars, which was very close, with all of this material, and I suppose just blowing the atmosphere away is that-
+
+[01:02:22] Tom Van Flandern:  
+That's right. Yes, really, and producing a sudden tilt of the pole of Mars as well.
+
+[01:02:33] Art Bell:  
+I know this is a very contentious issue with your colleagues. Are you beginning to get some support for this theory? I mean, as they look at the fact that, gee, all these dirty snowballs keep returning, these comets and these rocks keep returning. It must mean that they were once in the area in some other form, and so that seems like pretty good, pretty good science. What do other astronomers say when confronted with your idea?
+
+[01:03:03] Tom Van Flandern:  
+Yes, well there are a lot of specific questions that arise. There is no one objection to the idea that has persisted over the years. Each objection that has been raised has been answered, and as a result, papers on the subject have passed peer review and are in the technical literature. Even though they always get a lot of criticism in the review process.
+
+[01:03:30] Art Bell:  
+Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that
+
+[01:03:45] Tom Van Flandern:  
+Lose 99 percent of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
+
+[01:04:19] Art Bell:  
+It is, but let us define big trouble. If we were hit by, say, an asteroid five miles wide made of very dense material, what would result be?
+
+[01:04:30] Tom Van Flandern:  
+The result would be devastation of the biosphere. There would be, of course, a huge impact crater in a one locale, such as the Chicxulub crater that we mentioned in the Yucatan, and that would send a lot of dust and debris up into the atmosphere, and there would be global darkening and nuclear winters, so to speak, for several years, and it would kill a lot of vegetation, a lot of life, both in on land and in the oceans. But it would probably not be fatal to life on Earth. It would just be very unpleasant for a very long time.
+
+[01:05:14] Art Bell:  
+Well, there are two possibilities. One more likely than the other. The first is that it would hit water. We are two thirds water. Better chance it's going to hit water, right?
+
+[01:05:25] Tom Van Flandern:  
+Yes, that's true.
+
+[01:05:25] Art Bell:  
+Now, if it hit water, something five miles wide, what would happen? Say it came down in the middle of the Pacific.
+
+[01:05:33] Tom Van Flandern:  
+Well, it would still churn up a lot of debris into the atmosphere because the oceans itself are barely five miles thick in places. But of course, the principal thing is going to do is cause a huge tidal wave to sweep over the coastal regions of all the continents.
+
+[01:05:58] Art Bell:  
+So, depending on the size of what hit us, if we were hit, most of the plant and animal life on Earth could go the way of the dinosaurs.
+
+[01:06:10] Tom Van Flandern:  
+Yes, that's true. If something as large as five to ten miles were to hit Earth today, we'd be in serious trouble as far as the biosphere goes. Luckily, impacts of objects that large are in the category of one every 50 million years or so on average. So I don't think that impacts that big are something that we ought to stay up nights worrying about because, first, the impacts are that large, we have probably discovered most of by now. It's the objects that are one mile big, such as that one that made the news last week.
+
+[01:06:53] Art Bell:  
+I was about to bring that up. Yes, it was very interesting. Everybody got a sort of a quiet scare. Something that's going to happen thirty years away, perhaps. Now we think that it's not going to happen. 600,000 miles is what NASA says. Anyway, the point is that I interviewed Alan Hale that day, actually the next day, and Alan said, "Yes, but we've only identified one out of ten objects of about that size." He estimated one out of ten, so it's pretty good chance the other nine are going to get you unless you identify them eventually.
+
+[01:07:35] Tom Van Flandern:  
+That's right. Yes, these figures are very close to on target. There, we have discovered almost 200 objects of that size or larger, which are potential threats to Earth. And from the rate of discovery and the frequency of duplicate discoveries, we can estimate that there are about ten times that many waiting to be discovered. Where we don't have, where we no one on Earth has ever seen any trace of the objects yet. They're orbiting out there and can usually only be discovered when they happen by chance to swing relatively close to Earth.
+
+[01:08:10] Art Bell:  
+I have quoted you a number of times recently, and I hope fairly accurately, you have said that I think you've said that you believe in the region of Cydonia, the face on Mars, the other objects that society had better prepare itself because when we get good, clear images, God, I hope we do, of Cydonia, it is going to prove you believe that the objects there are not natural objects. Is that a fair rendition of what you have said?
+
+[01:08:50] Tom Van Flandern:  
+Yes, it is. The tests of artificial versus natural origin for the objects in are eight such tests have already indicated to the satisfaction of myself and many colleagues that these objects are likely to turn out to be artificial, which was a great surprise. But still, one has to propose the tests, do the experiments, and see what the results are. And now, all the tests that have been proposed are indicating artificial origin.
+
+[01:09:28] Art Bell:  
+All right, if can you give sort of a one and one to people of why you believe that, how you came up with the numbers that you came up with, why you believe this? I mean, it's an amazing thing to contemplate that that face was put there to be seen from space. You believe that, Doctor? What's the supporting evidence?
+
+[01:09:48] Tom Van Flandern:  
+Well, indeed, it is a surprise, and I was originally the author or the one in the middle of the hundred to one bet. Did I mention that to your audience before? One of our more convinced colleagues offered to bet at a hundred to one odds that Cydonia, the face, would turn out to be an artificial structure, and I recommended a neutral position rather than taking a position until the before the evidence was in, because that creates biases. Yes, and while I was discussing that online on the internet, one of my more skeptical astronomer colleagues offered to bet anyone at a hundred to one odds that Cydonia was of natural origin, and I took both ends of the bet to make the point that, of course, for every dollar bet both ways, I'm going to be $99 richer. But I thought both sides were going to extremes based on the evidence at the time. But now some new evidence has come in, and I think that we now do have enough information to make that call.
+
+[01:11:00] Art Bell:  
+All right, I'd like to hear what that is, and I'm sure everybody would. In other words, what could come in evidence? What kind of evidence could come in to so quickly and radically change your mind? Pull you off the fence.
+
+[01:11:13] Tom Van Flandern:  
+Let me one of the lines of evidence that I mentioned myself as a possible test, but others did the work on. And then I'll tell you the one where I did the work. Okay. One of the tests was bilateral symmetry. We originally saw only half of the face, one eye socket, the bridge of the nose, part of the mouth, and the headrest on one side. And with that view only, we were able to make a simple prediction: the other invisible side that was in shadow would, if this were by chance, a feature that happened to resemble half a human side would be random desert sand or piles of rubble or rock or meteor craters or whatever, but it would not be a mirror image face, right? But now we have computer enhanced enhancements of images taken at a higher sun angle, and we can see detail in that shadowed side, and even the skeptics like Mike Malin agree that it bears a passable resemblance to a symmetric human face.
+
+[01:12:27] Art Bell:  
+Nevertheless, in an interview with Linda Moulton Howe recently, he suggested the odds of it being not a natural object would be in the order of about 55 million to one.
+
+[01:12:37] Tom Van Flandern:  
+Yes, a fallacy that I've commented on myself many times. In a colloquium to NASA at Goddard Space Flight Center, there's a very big difference between long odds against something and something where the odds are unknown. In this case, we do don't have enough information to even begin to estimate odds because we don't know the probability that the galaxy is inhabited, that the that all the terrestrial planets have already been explored by other beings in the past. For all we know, all of the galaxy has already been explored, and the probability of finding artifacts on any one of them is nearly a hundred percent.
+
+[01:13:19] Art Bell:  
+All right, but let's stay with Mars for a second, in the face and the other objects, the pyramid objects, and so on and so on.
+
+[01:13:26] Tom Van Flandern:  
+Okay, now the new evidence that's come along to one of your listeners in a past show. Someone wrote in to me on the internet following a discussion that we had about the exploded planet hypothesis in Mars, and he said, "Well, gee, if what about Cydonia? We weren't talking about that in particular, but he said, ' What about Cydonia? Maybe the exploded planet is what did in the builders of those objects if they were built.' And he said, ' In that case, the building must have taken place. The building of the objects must have taken place before that big pole shift on Mars, which regular Martian geologists have published in the literature.
+
+[01:14:18] Art Bell:  
+So in other words, you are now leaning toward the concept that there was a Martian civilization, some sort of intelligence on Mars. It would take that to build that. If indeed it is not natural, it assumes that either there were Martians or that somebody came by and built it there. But you lean toward the idea that there were in fact Martians.
+
+[01:14:46] Tom Van Flandern:  
+Ah, well, actually, we'll see in the second when I develop the line of evidence that probably it was not indigenous Martians.
+
+[01:14:53] Art Bell:  
+Okay.
+
+[01:14:55] Tom Van Flandern:  
+But indeed there would have had to have been builders, on Mars today. The face, if it's supposed to have been built and looked like a face, doesn't really serve the purpose because it's not built right side up. It's tipped over at 31 degree angle. And if you wanted it to look like a face, why would you do that? It can't be seen from the Earth or any other planet because we're too far away. Even with our biggest telescopes, it can't be seen from the ground on Mars. Who is this supposed to have been built for? And if the only place you can see it from is is above Mars in orbit or on a passing spacecraft, if it's supposed to be viewed as a face from there, Why wouldn't you put it on a conspicuous place like the equator of Mars, where you could see it from any approach direction, rather than at a random place like 41 degrees north latitude, where it is? Well, the answer to that suddenly popped out when we looked at the old position of the Mars pole, because lo and behold, we took the coordinates of the old pole as.
+
+[01:16:05] Art Bell:  
+Oh my God! I know right where you're going. You're saying it was on the equator.
+
+[01:16:09] Tom Van Flandern:  
+It was exactly on the Martian equator before this pole shift, and with the correct orientation, right side up.
+
+[01:16:18] Art Bell:  
+Oh my. And oh my my!
+
+[01:16:19] Tom Van Flandern:  
+With Mars as a moon of the parent planet, it would have been built so as to be visible from the parent planet. So all these little pieces of the puzzle, all these mysteries suddenly clear up.
+
+[01:16:31] Art Bell:  
+How far would you estimate that Mars would have been? We are 250,000 miles, roughly, from our moon. How far would Mars have been from its parent?
+
+[01:16:41] Tom Van Flandern:  
+Probably of the order of fifty to one hundred thousand kilometers.
+
+[01:16:47] Art Bell:  
+And from that distance, under those conditions, from the equator, it would have been completely visible.
+
+[01:16:52] Tom Van Flandern:  
+It would have been. That's a good point. It would have been visible in binoculars, but there are two two possibilities that could enhance its view from its parent planet. Although, but binoculars would be sufficient. One is that you could have illuminated it so that when it was nighttime on Mars, something on our own moon to be visible from Earth.
+
+[01:17:17] Art Bell:  
+That's exactly what I was about to suggest. That one day we may in fact build something on the moon to be seen from Earth.
+
+[01:17:27] Tom Van Flandern:  
+That's right. It's totally a credible idea, and if we put it on the dark side and illuminate it, then it will stand out on its own.
+
+[01:17:38] Art Bell:  
+Ah, so now I think I understand. You are suggesting that this was built by the people who lived on the parent planet.
+
+[01:17:46] Tom Van Flandern:  
+Yes, that's right.
+
+[01:17:47] Art Bell:  
+Or the beings, I guess I should say.
+
+[01:17:50] Tom Van Flandern:  
+Yes, that's what seems to make most sense. And Mars was a moon of that planet, just as our moon orbits the Earth today.
+
+[01:17:59] Art Bell:  
+Would you imagine that they built that face as a replica of themselves, or possibly as a deity that they would have worshipped?
+
+[01:18:11] Tom Van Flandern:  
+Well, that's an interesting point because the face looks like a human face rather than an alien face. And one of the interesting lines of conjecture to follow from this, and this is just conjecture now, we're going beyond the realm where the facts can take us.
+
+[01:18:31] Art Bell:  
+I understand.
+
+[01:18:32] Tom Van Flandern:  
+If it looks like a human face, and coincidentally, we didn't finish the chronology of explosions, but apparently the most recent of these explosions dates from 3.2 million years that's the one that produced the final pole shift on Mars, then that would mean that possibly the inhabitants of this the inhabitants who built these the structure on Mars may have been looking for a new home as recently as three million years ago, and that's just the date as nearly as we can estimate it for the origin of the hominid species here on Earth. Missing link and all is about three million years ago. So this conjectural line of evidence suggests that maybe they are
+
+[01:19:26] Art Bell:  
+Us.
+
+[01:19:27] Tom Van Flandern:  
+Yes, maybe we evolved somewhere else and transferred to this planet.
+
+[01:19:33] Art Bell:  
+Who? Well, now you've really got some people angry. It does, however, fortunately or unfortunately, it does make sense. It really does make sense. Now, I take it that you have run this by some of your peers, and I wonder what sort of reaction you're. Well, I'll tell you what. We're at the top of the hour. This is a lot of information, and I want to be sure I understand it. So when we come back from the break, it's a good long one for you. We will again roll over the evidence, the new evidence that causes Dr. Van Flandern to suggest the world had better get ready for a surprise on Mars. I'm Art Bell, and this is Coast to Coast AM.
+
+[01:20:59] Ross Mitchell:  
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+
+[01:21:29] Art Bell:  
+It is my guest is Dr. Tom Van Flandern. It's a serious oh my god moment. We'll roll over it again for those of you who have the misfortune of just joining the program. You hear this, and then we'll move from there. That's 1-800-232-5665. All right, back now to Dr. Van Flandern, and there will be some who just unfortunately joined at this hour in Los Angeles, and I don't want them to miss out. Basically, you contend that there was a that Mars was once the moon of a larger planet, which exploded. Now that when that explosion occurred, it literally devastated Mars, stripped away the atmosphere, large floods occurred on Mars, and now we observe this face on Mars, which you think was intended to be seen from the mother planet, the one that blew up. And you said that it is at 44 degrees. Why you said would anybody put it there? Doesn't make sense. But when you look at the polar shift that occurred, the face would have been straight up. It would have been at the equator where it would have been seen by the mother planet. And do we know for sure that the polar shift would have been exactly that, Doctor, to shift the face just that way?
+
+[01:23:04] Tom Van Flandern:  
+Yes, we do. That's a result by a Martian geologist, Peter Schultz. He had he was wasn't thinking of anything to do with Cydonia or anything to do with exploding planets. It was just based on a study of Martian surface features. He detected an old location of the geographic pole in the geological past. He wasn't able to tell how long ago this had happened, but that there was a sudden shift in the location of the geographic pole. One of the many mysteries about Mars to the regular planetary geologists that is cleared up greatly when we view Martian history in the light of the exploded planet hypothesis.
+
+[01:23:49] Art Bell:  
+Uh-huh. With that evidence independently gathered and the new photographic evidence or enhanced photographic evidence showing that this face has not one eye but two, has one on the other side, and so forth and so on. Then, when you begin to calculate the odds that this face is not natural, what do you come up with?
+
+[01:24:17] Tom Van Flandern:  
+Well, the combined odds of all these tests being passed are rather overwhelming. Four of the tests, four of the eight tests I mentioned, stand on their own two feet as statistically significant all by themselves without the help of their of the others. So even just the location and orientation statistical significance to say we ought to be paying attention to the likelihood that an object as interesting as the face was built right on the equator or appears right on the equator. That's unlikely to happen by chance. But when you look at something like bilateral symmetry, the chances of that happening-remember the shadowed side resembling a mere human face-yes, by rights we should be looking at desert sand rubble and not a symmetric human face. The odds against that are almost incalculably large.
+
+[01:25:26] Art Bell:  
+Fifty million to one.
+
+[01:25:29] Tom Van Flandern:  
+Perhaps so.
+
+[01:25:30] Art Bell:  
+So you have been sort of issuing warnings to people: get ready, because if they do some good high resolution imaging of the Cydonia region, there's going to be big, big shock for the world, and part of the shock, of course, is going to be as you explained right at the end of the last hour, that if Mars was the moon of the larger planet, and whoever lived on that planet built this face to be seen from that planet, as it reasonably seems they would, and the face is humanoid, then there is every chance that whoever lived on that planet, as recently as three million years ago, was looking for a new home, and of course we would be the third rock from the sun. Close by would be their best opportunity. We already know they would have to be space-faring people, for they could not have built the face, so they could travel in space. Would they have had? Now I understand we're getting into the area of conjecture, but would they have had warning of what was going to occur to their planet, Doctor? Enough warning that they could have, in effect, seeded Earth with life. Us.
+
+[01:26:49] Tom Van Flandern:  
+Yes, they would have been plenty of time to prepare for this, and if they had the capability of space travel, the most reasonable thing would do when faced with such a catastrophe would be to try to mount an expedition. In fact, I've remarked a couple of times on the perhaps coincidence of what the logical course of action would have been for such a civilization, and some of the most ancient writings preserved on this planet. In other words, you're on a planet that's going to blow up. You know it's coming. What are you going to do? You're going to try to get a craft together that will carry as many inhabitants as you possibly can save to the distant planet. You're going to try to take two of every kind of species,
+
+[01:27:46] Art Bell:  
+Space, space ark.
+
+[01:27:48] Tom Van Flandern:  
+Yeah, you possibly can plant and animal to preserve as much of what you have as possible, and you're going to set off on a voyage of indefinite duration across the cosmos and try to start again in this new world.
+
+[01:28:08] Art Bell:  
+Well, it wouldn't have been an unreasonable voyage. I believe it's thought that we can go to Mars in what about eighteen months?
+
+[01:28:15] Tom Van Flandern:  
+That's right, with our technology now.
+
+[01:28:18] Art Bell:  
+So, assuming that they were fairly sophisticated spacefarers, and they must have been to build that base, they could have conceivably and reasonably made that trip?
+
+[01:28:30] Tom Van Flandern:  
+Yes, that's right. That would not be an unreasonable trip at all for them to make. Once they get here, chances are they're not going to be adapted to our atmosphere. They would probably not find it immediately breathable without spacesuits. But we're talking about in this conjectural scenario. We're talking about civilization that had long since reached the point of space travel. So it's not an unreasonable additional conjecture that they knew a little bit more about DNA than we know now, and we are already finding out some amazing things about DNA.
+
+[01:29:08] Art Bell:  
+Oh yes, we are.
+
+[01:29:11] Tom Van Flandern:  
+The way they would have dealt with the circumstance that they couldn't breathe our air directly is. Chances are they would merge their DNA with the most viable native species already here on the planet, the primates, to produce offspring that had their genetic characteristics, but which was adapted to breathing this air and eating the food and resources on this planet.
+
+[01:29:37] Art Bell:  
+Doctor, have the evolutionists yet conclusively proven their point? They have not, have they? There is a missing link, isn't there?
+
+[01:29:45] Tom Van Flandern:  
+That's what I understand. But evolutionary biology is not my own field, but I do follow what I read in the journals, and that seems to be the case.
+
+[01:29:55] Art Bell:  
+They just can't quite figure it out. As a matter of fact, there was a really interesting recent story about I think it was Cro-Magnon I'm not sure man not being particularly closely related to present humans from a DNA perspective.
+
+[01:30:10] Tom Van Flandern:  
+Yes, that's right.
+
+[01:30:12] Art Bell:  
+Now, so it is reasonable then to conclude that somebody might have come along with that kind of technology and made a DNA change to enable them to live, to live and breathe as it were, on a planet like ours.
+
+[01:30:30] Tom Van Flandern:  
+Yes, this is still conjectural, but it all would seem to follow reasonably given the circumstances that we imagine must have happened if there were intelligent beings on this
+
+[01:30:45] Art Bell:  
+Going to? You're familiar with the Brookings report, of course.
+
+[01:30:56] Tom Van Flandern:  
+Yeah.
+
+[01:30:56] Art Bell:  
+If we get these images and we find out that this is not a natural thing on Mars, then everybody is going to quickly rush to you and to embrace your theory. And it is going to. How do you see that affecting the civilization, our social structures, science, religion? What? How do you see if one day suddenly the announcement is made? How do you see that who we are as a species, as a people of the universe. Do you necessarily see a conflict with Let There Be Light?
+
+[01:31:43] Tom Van Flandern:  
+Well, that's an interesting question. Some people, when we talk about discovering artifacts on Mars that must have been built, feel a little bit of implied threat there because that to them it means there must be them, there must be aliens out there with advanced capabilities, and since we don't know anything about them, could they be hostile? Other people look at the same evidence and say, "Gee, maybe that's our own history, and maybe some of these stories in the ancient preserved writings are actually remembrances of the history of our species and the stories of the Garden of Paradise and the Noah's Ark and so on that have come down to us through the Western Bible. But the same kind of stories are in the sacred writings of all the cultures.
+
+[01:32:41] Art Bell:  
+I caught the parallel when you talked about the two of each.
+
+[01:32:46] Tom Van Flandern:  
+Yes, perhaps these are stories of our own history, and that what we're getting is just a slightly different spin on them than we've had up to now. But that in a sense, science is discovering the kinds of things that religious people have believed for a long time. So you could see this as a threat, or you could see it as a confirmation, according to your personal bent.
+
+[01:33:09] Art Bell:  
+I believe the Brookings report suggested one of the greatest impacts would be on science, would be on scientists. As you look around at your colleagues, should this prove out to be the case, and that day comes, what would you think? How would you think they would take it?
+
+[01:33:30] Tom Van Flandern:  
+Well, that's also a very interesting topic. I have had some lengthy discussions with some of my colleagues just about the more modest possibility that the exploded planet hypothesis all by itself might be the correct model for the history of the solar system, rather than the solar nebula hypothesis that is currently in favor. There's an awful lot of evidence for the exploded planet hypothesis, and I summarize that that in my book, Dark Matter. The I talk to my colleagues about it, and very often the experts in this field feel a little bit personally challenged and threatened by such a drastic change of perspective from what they have thought and developed their theories and written books and papers on for so many years now,
+
+[01:34:31] Art Bell:  
+That would be the exploding careers hypothesis.
+
+[01:34:33] Tom Van Flandern:  
+Yes, there's a bit of that. I had one comet expert say, "Well, if that turned out to be true, he'd dig ditches for a living."
+
+[01:34:43] Art Bell:  
+Well, that's what I mean. So, you've been sort of issuing these warnings, and they've been circulating all over the place. And I think that they're well founded warnings. Now that brings us to Dr. Malin and the present mission. In the interview done by Linda Moulton Howe with Dr. Malin, I felt as though he was dancing all over the place. I would really love to talk to the man myself. I understand that the aerobraking has gone through some change of plans and so forth and so on. But he seemed to really go out of his way to suggest that look, there's a significant possibility we'll never get pictures of the Cydonia region. Richard Hoagland was disturbed because the camera was turned off. I believe the camera is off now. Is that correct?
+
+[01:35:40] Tom Van Flandern:  
+Yes, it is.
+
+[01:35:41] Art Bell:  
+And he suggested we'll be missing a very good opportunity to get some pictures of Cydonia. Dr. Malin did not at all seem convinced. He said, "I certainly am going to try," but he didn't seem convinced at all that he would get pictures of Cydonia. So. My question is, if you embrace Brookings, and I do, I think it's correct. There would be a great disruption of the force, Doctor. Even if he did get a photograph, now he says, "Of course, you know, I'd be the most famous man around, and I'd get a Nobel and all the rest of it if I were to prove this." I am not convinced that that information would be released. Are you?
+
+[01:36:30] Tom Van Flandern:  
+Well, it's a question worthy of being asked. But the that decision and the information itself will be in the hands of Mike Malin, not anybody else at NASA. And Mike Malin is not a NASA employee. He's a private contractor, but he has been charged as the principal investigator of this mission. He built the camera that is on the spacecraft. He determines its usage. He gets the images as they come in. Sets the priorities for the targeting and does the quick look on the images and decides what's going to be released and when.
+
+[01:37:16] Art Bell:  
+Are you happy with that?
+
+[01:37:18] Tom Van Flandern:  
+I would be a lot happier if Mike Malin, in particular, approached this matter with the same kind of objectivity that I recommended earlier when I talked about the hundred to one bet, but he has made some public statements. The most recent of which disturbs me greatly. He is quoted on his website as saying that, "Well, what if we get pictures of the face and it still looks like a face?"
+
+[01:37:50] Art Bell:  
+That seems to be a sort of a setup for the fact that he may believe that now there is in fact a face there, or one might even jump another notch and say, maybe he's already seen the pictures.
+
+[01:38:09] Tom Van Flandern:  
+Well, I- It's possible, of course, one's imagination wild, but
+
+[01:38:16] Art Bell:  
+Well, such a statement invites that sort of speculation, doesn't it?
+
+[01:38:21] Tom Van Flandern:  
+Well, it made me think that he doesn't take seriously the possibility that the structure could be built. He seems to be saying it looks like a face by chance now, and it might still look like a face by chance when we get better pictures.
+
+[01:38:40] Art Bell:  
+Do you think that the recent, very interesting work done on showing the symmetrical features of the face, where not one eye but two and so forth and so on, do you think that might have caused him to make that statement?
+
+[01:38:54] Tom Van Flandern:  
+Well, it's difficult to read someone else's mind, but I and Mike Malin is in a difficult situation too. He can't promise us pictures because there are so many things that can go wrong with this experiment: instrument failure, Martian dust storms, so on.
+
+[01:39:11] Art Bell:  
+Yes, yes.
+
+[01:39:11] Tom Van Flandern:  
+And even if all goes well, the mapping mission is still at the mercy of whatever happens to go pass under the lens of the camera. So he's in no position to guarantee what we'll get, and therefore doesn't want to make promises and create unrealistic expectations.
+
+[01:39:31] Art Bell:  
+Are you completely comfortable that if he does get a good image of Cydonia, he will release it? I'll let you think about that during the break. That's not an easy question, Professor Tom Van Flandern is my guest. This is Coast to Coast AM.
+
+[01:39:58] Ross Mitchell:  
+The Talk Station, AM 1500 KSTP. Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+
+[01:40:54] Art Bell:  
+Once again, here I am, Doctor Tom Van Flandern, who, by the way, in case you haven't heard, received his PhD degree in astronomy from Yale University in 1969. Is my guest spent twenty years at the U.S. Naval Observatory, where he became chief of celestial mechanics with celestial mechanics, and he'll be back in a moment.   All right, now back to Professor Van Flandern, Doctor. The question was a tough one, I know. And Mike Malin, of course, Doctor Malin is going to have and does have, as we both know, control over these photographs for a period of time. Now, if he were to suddenly get one definitively showing that, voila, this certainly is not natural. I would think that he would go through a certain thinking process before he were to release the photograph, and part of that process would probably include talking to the people at NASA, talking to the people in our government, and then how do you calculate the odds of the photograph being released?
+
+[01:42:39] Tom Van Flandern:  
+Well, yeah, these are all interesting issues that you raise. I would feel a lot better about it if Mike Malin expressed his scientific objectivity on the matter and reassured us that he was not going to be influenced by peer pressure or personal beliefs. But that hasn't happened. Yes, he would probably have to go to NASA with the pictures. He would certainly not take it upon himself to either release them or to suppress them without consulting with other officials. And I'd say with something of this importance, the decision would ultimately go that the decision would ultimately be to release the information. After all, it's knowledge, knowledge which is part of NASA's mission and in the public domain. This is not part of any classified or military or secret program. It's it is for the benefit of mankind.
+
+[01:43:54] Art Bell:  
+Let me tell you a little story, personal story. I'm now on the air at 400 radio stations. I don't know millions, 15 million people maybe. Anything I say gets magnified a million times. Any little sentence, any little utterance doesn't matter. I play on the edge with my radio program, and I'm liable to have anybody on. If I have somebody on who claims to be, for example, a witch, or somebody who will come on and explain they practice the darker crafts, or that they don't believe precisely in the God of the Bible as described in the Bible, I assure you, Doctor, 20 percent of the mail and responses that I get, which number in the thousands over any given show of that sort, will feel that I am the devil incarnate, that I ought to be burned at the stake, that I shouldn't be allowed into or even allow to be broadcasted, this kind of material, I will get threats. I just can't begin to tell you. A good 20 percent, doctor, really go off the deep end in response to any sort of broadcast of that sort. Now, I think that translates pretty well into the general population.
+
+[01:45:26] Tom Van Flandern:  
+Uh-huh.
+
+[01:45:27] Art Bell:  
+And I think that it validates the Brookings concerns. That's just my observation from my input.
+
+[01:45:37] Tom Van Flandern:  
+Well, does this argue that we should suppress the knowledge?
+
+[01:45:42] Art Bell:  
+It might. It might. It might. The American Revolution was accomplished with a much smaller percentage.
+
+[01:45:50] Tom Van Flandern:  
+Let's ask some of those people out there if they would rather not know at all than learn something that is contrary to their present beliefs.
+
+[01:45:58] Art Bell:  
+I can absolutely promise you the, by and large, the reaction on the phone is going to be if we start taking calls. Oh yes, I want to know. I want to know. But there'll be a good 20 percent hanging out there, saying this stuff is of the devil, of the devil, doctor. And I'm just saying that those are pretty serious concerns. I think that what you have laid out is perfectly credible, quite probable, and very dangerous. So I think we've got that out. There is one other thing I want to cover with you. Well, actually, several. One is the Big Bang. I just finished reading a wonderful book by Richard Preston, who's kind of a friend now, called First Light. It's a kind of a love letter to Palomar Observatory about the history of Palomar and all the rest of it. And there's an awful lot of astronomy, and it's a really wonderful book. But in one chapter, they cover the Big Bang. And I'm trying to come to terms with this Big Bang, and I'm trying to understand it. In here, I could read it to you, and I don't think I'll elaborate it. But basically, what it suggests is that at one point there was nothing. There was something the size smaller than a quark, if that can even be imagined, and that everything we now see, everything that may go out to 15 billion years of lookback time, came from an explosion of this one little tiny thing smaller than a quark. And I just can't buy it. It is the Big Bang theory, and I know you don't buy it either. What's wrong with the Big Bang theory?
+
+[01:47:48] Tom Van Flandern:  
+Well, it's even stranger than what you've described, and that's already strange enough.
+
+[01:47:51] Art Bell:  
+Well, they can't. When it gets small, too small, then they can't explain it. You know, they stop. They say, "Well, we don't know."
+
+[01:47:58] Tom Van Flandern:  
+Yes, that's true. But also, it's not just an explosion of matter into preexisting space. It's an explosion of space itself and of time, if you can imagine such things. And I can't, I frankly. But this is supposed to be the beginning of space itself.
+
+[01:48:23] Art Bell:  
+The beginning of space itself. Then one, of course, must ask: Well, what was there before the space?
+
+[01:48:31] Tom Van Flandern:  
+Conceptually, according to this theory, nothing. This is not an explosion into space. It's an explosion of space.
+
+[01:48:37] Art Bell:  
+But nothing is still empty space.
+
+[01:48:39] Tom Van Flandern:  
+Yes, these are good philosophical questions. I the theory just does not stand up to sound logical underpinnings of its philosophy. But more, we can debate philosophy forever. More relevant is, does it stand up to observational tests of its own prediction?
+
+[01:49:01] Art Bell:  
+Well, as evidence, of course, they will cite the fact that everything seems to be flying apart, and they will cite as evidence of that the increasing redshift, as though it all came from one place originally.
+
+[01:49:19] Tom Van Flandern:  
+Yes, that is one of the underpinnings of the Big Bang theory that, as we look at galaxies surrounding our own galaxy in the distant universe, the fainter and therefore presumably further away a galaxy is, the more its light is redshifted.
+
+[01:49:40] Art Bell:  
+Right.
+
+[01:49:40] Tom Van Flandern:  
+And the normal thing that would cause light to be redshifted would be movement away from us. Yes. However, that's not the only thing that can cause light to redshift. Anything that causes that light to lose energy as it travels would also cause it to redshift.
+
+[01:50:00] Art Bell:  
+Uh-huh.
+
+[01:50:00] Tom Van Flandern:  
+And there are ways to test whether the light of galaxies is redshifted due to motion away from us or whether it's due to energy loss. And those tests are published in the Astrophysical Journal, and they show that it appears to be more likely that the redshift is due to energy loss than due to motion away from us. So it may be that even that most fundamental underpinning of the Big Bang theory, the idea that the universe is expanding, it has not yet been proven observationally, and the newest observational evidence suggests the contrary.
+
+[01:50:38] Art Bell:  
+Well, if we didn't all spring from the Big Bang, and if we're not all flying apart from each other, then what would you rather imagine occurred? That we have always been here. When I say we, I refer to the planets and suns, and I realize that it's an ever-changing process. But is is that what you believe versus the little tiny miniature quark exploding and everything.
+
+[01:51:04] Tom Van Flandern:  
+Well, I puzzled over such matters myself for most of my life, and I found that trying to guess the origin of the universe and the nature of things led to theory after theory after theory, which were easily shot down. It seems to me it's an insurmountable task asking us to guess by induction what the origin of things was. In frustration, I tried a completely different approach, one that's never been tried before in coming up with a theory of cosmology or any talked about, and this is what my book is about: using deductive reasoning instead of inductive, in order to get answers to such questions. So, for example, in my book, I say, "Let's imagine that we have nothing-not just vacuum, not just empty space, but nothing-and then into this total void, let's introduce one unit of something not otherwise described." We discuss its properties. It turns out that this something. What would it mean if we said it was moving? It isn't moving with respect to anything, so there wouldn't be any way to tell if it was moving or not moving.
+
+[01:52:26] Art Bell:  
+No reference.
+
+[01:52:27] Tom Van Flandern:  
+No reference. In this way, we discuss what properties are possible in a universe with only one unit of something in it. There are no properties, but when we put in two units of something and start to build a real universe, then properties begin to appear. And instead of imposing those properties on the universe, we let them come naturally out of the process as we conceptually build a universe. And the amazing thing is that when we get well downstream, we eventually arrive at properties that resemble the force of gravity, forces in general of nature. We arrive at a natural mechanism that explains why light would redshift as it traveled, and lots of other things resemble the real universe even better than our conventional models do, and this is all described in my book Dark Matter, Missing Planets, and New Comets.
+
+[01:53:24] Art Bell:  
+And by the way, where can people get that book?
+
+[01:53:26] Tom Van Flandern:  
+Well, linking to your website will allow them to link to mine, where there are instructions, or one can order from the publisher, North Atlantic Books, or through the major bookstores such as Well, I shouldn't.
+
+[01:53:41] Art Bell:  
+Yeah, doesn't matter.
+
+[01:53:41] Tom Van Flandern:  
+B. Dalton is one that I can think of. Barnes and Noble is another in the area.
+
+[01:53:47] Art Bell:  
+In other words, nationwide.
+
+[01:53:48] Tom Van Flandern:  
+Yes, and it's called Dark Matter, Missing Planets, and New Comets.
+
+[01:53:52] Art Bell:  
+Huh?
+
+[01:53:52] Tom Van Flandern:  
+That's right.
+
+[01:53:55] Art Bell:  
+So, I'm still not sure that I understand. You said, imagine nothing. I'll try. It's hard, but I imagine nothing, nothing, and then something-a unit of something-and then, then what? Well, from the kaboom.
+
+[01:54:14] Tom Van Flandern:  
+No, no boom. No boom. We just start with one unit of substance and develop all the properties we possibly can, which, with one unit of substance, mainly means we're impressed with the absence of properties.
+
+[01:54:33] Art Bell:  
+Okay.
+
+[01:54:33] Tom Van Flandern:  
+When we have a second unit of substance, conceptually, we just introduce it with our mind into this universe.
+
+[01:54:37] Art Bell:  
+Yes.
+
+[01:54:38] Tom Van Flandern:  
+There is now a difference that occurs because, while there are two units of substance and they're apart. Agree. Can't even know about each other's existence. But if they came into contact, they could. So there are two distinguishable conditions: apart and together. And so now suddenly we have the possibility of change in this universe-a distinguishable change that could occur conceptually. But if the if two units of substance are apart and then together and apart again and together again, you can't tell if the interval between contacts is a microsecond or a billion years or infinity. Basically, there's no scale against which to refer. Just as there wasn't any scale for distance, you can't tell if these things are large or small.
+
+[01:55:40] Art Bell:  
+So you really, even though it's a different theory, you still have the same problem with origins that those who embrace the Big Bang do.
+
+[01:55:46] Tom Van Flandern:  
+At this beginning point, these things are undefined. But as we build and build, we gradually see these properties do emerge from the model. And the model that comes out tells us, by deductive reasoning, that the universe at large, at least in this model, which agrees very well with all the observations, must be infinite. But not just infinite in space, infinite in time, and infinite in scale as well, meaning that it's infinitely composed of smaller and smaller things all the way down, and there are infinite structures on ever larger scales all the way up.
+
+[01:56:28] Art Bell:  
+Did dark matter contribute to the somethings that we're asked to imagine?
+
+[01:56:41] Tom Van Flandern:  
+The answer to that is no,
+
+[01:56:43] Art Bell:  
+No, because there was nothing.
+
+[01:56:46] Tom Van Flandern:  
+Right, and the reason why dark matter is a popular theory in astronomy today is because there seems to be a failure of the law of gravitation for large scale structures in the universe.
+
+[01:56:57] Art Bell:  
+I know.
+
+[01:56:58] Tom Van Flandern:  
+Yes, it looks as though of gravity doesn't work right, so we invent dark matter to make everything work right. But in this model, there is a natural reason why the law of gravity should fail for large scales, and it fails in just the way that the model predicts. And so there shouldn't, we don't need to invent dark matter anymore. What we see is what there is.
+
+[01:57:23] Art Bell:  
+Do you believe that there are multiple dimensions?
+
+[01:57:28] Tom Van Flandern:  
+Well, these things oughtn't to be a matter of belief. We can formulate hypotheses and test them in science.
+
+[01:57:38] Art Bell:  
+Do you think the hypothesis of multiple dimensions is a sound hypothesis?
+
+[01:57:44] Tom Van Flandern:  
+You would have to define your terms in order for me to answer that, but I would say that we have evidence for five dimensions and no evidence for dimensions beyond that, as nearly as I can evaluate the tests that have been done.
+
+[01:57:59] Art Bell:  
+Are you familiar with Dr. Kaku?
+
+[01:58:01] Tom Van Flandern:  
+No, I'm sorry, I'm not.
+
+[01:58:03] Art Bell:  
+Dr. Michio Kaku, he is a theoretical physicist at New York City University, and he believes that there are ten universes. He also believes that there are many civilizations, which he classes for the for convenience into the category, into different categories: type zero, type one, type two, and type three. Is of course us. Type one would, for example, be able learn to utilize the power of a planet, not as we do now, but more directly. Would get to zero point energy, that sort of thing. A type two would utilize the power of a star, that sort of thing. And that the chances of any type zero ever becoming a type one are slim indeed. And that many many type zeros arise and of course meet their demise either bringing it on themselves or through some other catastrophic occurrence. But very rarely does a type zero make it one, and I don't know that I'm doing justice to what he said, but that's roughly it. How does that sound to you? Likely, unlikely. I mean, do you consider life to be very likely with so many stars and planets, or rather unlikely?
+
+[01:59:35] Tom Van Flandern:  
+Well, given an infinite universe with infinite time to evolve things, shall we say that the model that I think matches reality best certainly doesn't have any problem with there being enough time for evolution to occur. And to my way of thinking, probably life is evolving at all scales, not just the ones that we can see, because there wouldn't be anything special about our scale. In other words, if we imagine in our mind that that a neutron, an atomic ingredient of atoms, might be something like a planet, there would be one would expect that life would also evolve at that scale too.
+
+[02:00:23] Art Bell:  
+Indeed, Doctor, hold on, we'll be right back. This is Coast to Coast AM.
+
+[02:00:42] Ross Mitchell:  
+It's time. To talk with Art Bell in the Kingdom of Nye from outside the U.S., first, dial your access number to the USA. Then, 800-893-0... then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+
+[02:02:05] Art Bell:  
+It is, and we are about to go to the phones with Doctor Van Flandern. So if you have a question, be a good time to come. And I can see already here. Everything's lit. So we'll get to your questions in a moment. The Baygen Freeplay radio is on sale, and guess what, folks? Listen very closely. Attention, please. This is the last day for the spring sale of the spring powered radios. The last day for everything. Last night, last day. This is it. The Baygen is a seven pound radio, AM/FM, shortwave, seven shortwave bands. It doesn't require being plugged into the wall, nor does it use batteries because it has the Baylis clockwork generator, a remarkable device. You turn it for thirty seconds, the radio plays for thirty minutes at full room volume on AM/FM or shortwave. Normally, it's $119.95. Is on sale today only. Last day, $109.95. Word to the wise. Then there is the second Baygen. It is the one I think you ought to have. The one I personally prefer. They're both great. I mean, it's a great radio, but this second one has a modification installed by the C. Crane Company, so you can only get it from them. It's got a little jack on the back. You plug in a mag light into it. They supply the mag light. It's got an LED light emitting in it. Actually, three of them. And now, you plug this in. You wind up the radio. Why I say wind it up? Wind the turn the crank for thirty seconds, and now the radio will play for thirty minutes, and the light will light for thirty minutes. Enough light to light a room, to read by, certainly to get by in an emergency. And listen, the light, the LED, will last 100,000 hours. Normally, it's $149.95. Today only. Today only. Are you listening? $139.95. Tomorrow it goes back up to the regular price, limited quantity. However, Bob does say he'll give rain checks even when they run out today, which they probably will. They'll give rain checks to you, so this is your one opportunity. Don't blow it. The number to call in the morning at seven thirty Pacific time is 1-800-522-8863. Repeating seven thirty Pacific, ten thirty Eastern. 1-800-522-8863. One eight hundred five two six five thousand. All right. Well, the good doctor is in Washington D.C. as our nation's capital. It's three hours away. That means he's up really late, doctor.
+
+[02:05:15] Tom Van Flandern:  
+Yes.
+
+[02:05:15] Art Bell:  
+Answer some questions from the audience?
+
+[02:05:19] Tom Van Flandern:  
+Hi, okay. Let's give it a try.
+
+[02:05:21] Art Bell:  
+Yeah, let's give it a try.
+
+[02:05:22] Tom Van Flandern:  
+I'll do my best to just remain coherent.
+
+[02:05:24] Art Bell:  
+All right. First time caller line. You're on the air with Dr. Van Flandern. Where are you, please?
+
+[02:05:30] Caller 1 (Rob):  
+Hi, I'm Rob from Milwaukee, Wisconsin.
+
+[02:05:32] Art Bell:  
+Yes, sir.
+
+[02:05:33] Caller 1 (Rob):  
+Hi. I would first like to make a comment and then ask that make a recommendation for a guest on your show.
+
+[02:05:41] Art Bell:  
+Do you have a question for my guest?
+
+[02:05:43] Caller 1 (Rob):  
+Yes. All right. Yes. Yes. Since, if my understanding of the Big Bang Theory is correct, that there was an explosion, and I something to explode in. I guess what, but his. I guess according to his theories, it's. Excuse me. I guess my question is, what was before the explosion?
+
+[02:06:16] Art Bell:  
+Well, that is the sixty-four gazillion-dollar question. We don't know, and that it begins to get philosophical at that point because there's no science to explain it, really. So I guess we're going to have to leave you with that. I that's what I got too. There's really no science to explain the instant of creation or what was there prior to it. Is that right, Doctor?
+
+[02:06:41] Tom Van Flandern:  
+Yes, that is correct. The explosion was an space, but not into some pre-existing space, into nothingness, placing nothingness. And there are theories that these explosions occur cyclically, expand and collapse over and over again. And other theories are that this is a one-time event. But this is all just philosophy.
+
+[02:07:07] Art Bell:  
+That is, you can. Here's another one for you. Is it not true that not everything is redshifted? Some things are blue shifted. Is that correct?
+
+[02:07:15] Tom Van Flandern:  
+Ah well, yes, there are blue shifted things. For example, among stars in our own galaxy. But of all the galaxies we see in the universe around us, all but one or two of the very closest neighbors are redshifted.
+
+[02:07:33] Art Bell:  
+Okay, so that that would imply that if you buy redshift says things are getting farther away, that would imply that everything is flying away.
+
+[02:07:42] Tom Van Flandern:  
+Yes, that's right.
+
+[02:07:43] Art Bell:  
+Another interesting thing, of course, is that when you look at our placement, when you look at Earth in the larger scheme of things, we are really in the outback, aren't we? We're not very close to the center of real action.
+
+[02:07:59] Tom Van Flandern:  
+We're not close to the center of our own galaxy. Our galaxy is named the Milky Way, and we're sitting out, sort of, not exactly on the edge, but well out of the center about thirty thousand light years away from the center of our galaxy.
+
+[02:08:21] Art Bell:  
+So, if the center were New York, we're somewhere in Connecticut.
+
+[02:08:26] Tom Van Flandern:  
+Yes, perhaps even further out than that.
+
+[02:08:29] Art Bell:  
+Vermont, New Hampshire, Maine.
+
+[02:08:32] Tom Van Flandern:  
+Yes.
+
+[02:08:32] Art Bell:  
+Wildcard line, you're on the air with Dr. Van Flandern. Hello.
+
+[02:08:35] Caller 2 (Ethan):  
+Yes, Ethan, San Diego. Well, I actually want to mention about a couple things, and that's about the universe being infinite. Basically, it's creating the electromagnetic radiation that's called gravity. It's created by every other object except for the object or objects that you're speaking of with a gravitational force, and also that electromagnetic radiation, slowing it down further away from you know its point of origin. As the observer would be more redshifted or slowed down further it goes. Plus, also is about the asteroid belt. Basically, if you think of it as being a larger object colliding with another object and create a nuclear fusion instantaneously, would create that gaseous planets like Jupiter, Saturn, Uranus, Neptune, Pluto, well Neptune, and the outside and the inside planets basically would absorb the gas when it detonated, and it'd be pulled into the sun and create the asteroid belt, and that too, and traveling at a different orbit as the rest of the other planets too. Was wondering about those. What do you thought about that?
+
+[02:09:54] Tom Van Flandern:  
+Well, those are all interesting ideas. You seem to have a talent for theorizing, and what you need to do with various any ideas that you come up with is work out all their logical consequences, and then propose ways to test them. And the success or failure of the tests are what that plus how well they fare at interpreting all the existing experiments and data are what determine accept hypotheses at the scientific table or we don't.
+
+[02:10:34] Art Bell:  
+Doctor, I believe looking out a way out as they are now able to do with Hubble or with the larger telescopes on Earth, they look for pulsars, for example, don't they? Because they are so very bright, and then measure the red shift of the pulsars in order to see how far back they're looking. Is that roughly correct?
+
+[02:10:58] Tom Van Flandern:  
+Perhaps you might be thinking of quasars.
+
+[02:11:01] Art Bell:  
+Quasars. I'm sorry. I always get. I always do that. Quasars. Yes. Yes.
+
+[02:11:05] Tom Van Flandern:  
+In the Big Bang theory, quasars are the active cores of primitive galaxies. That's but yes, when you're looking at quasars, then you're looking at the most distant objects that we can see.
+
+[02:11:22] Art Bell:  
+Okay, how far back we looked?
+
+[02:11:24] Tom Van Flandern:  
+Let's see. The look back time is now back to approximately 800 million years after the Big Bang. That is according to the Big Bang theory.
+
+[02:11:37] Art Bell:  
+800 million. Wait a minute. 800 million years after the Big Bang.
+
+[02:11:41] Tom Van Flandern:  
+Yes, that's right.
+
+[02:11:42] Art Bell:  
+Well, now wait a minute. The Big Bang occurred 15 billion years ago. I think.
+
+[02:11:47] Tom Van Flandern:  
+Right. Right. Yes.
+
+[02:11:48] Art Bell:  
+So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, it's you could mark and say okay redshift aha fifteen billion years, but after that there should be nothing, nothing that you could see. How could there be if all matter? Yeah, I'm confused.
+
+[02:12:19] Tom Van Flandern:  
+Yeah, the answer again goes back to the nature of the theory. The big bang. This is not my idea. Now I'm explaining the conventional big bang theory as it is in astronomy.
+
+[02:12:31] Art Bell:  
+I understand.
+
+[02:12:32] Tom Van Flandern:  
+Not an explosion of matter into space.
+
+[02:12:33] Art Bell:  
+Well, it sounds like an explosion of the big bang theory.
+
+[02:12:36] Tom Van Flandern:  
+Yes, in a real sense, I like that analogy. But they're talking about an explosion of space itself, and therefore, when you had the release that this microwave background that spreads all through space, so everybody sees that constantly in all directions ever thereafter. And when we're looking back, as far as we can see, the further out we go, the closer we get to being able to say 800 million years after the Big Bang. I'm talking about if the Big Bang was 15 billion years ago, then we can look back 14 billion, 200 million years.
+
+[02:13:17] Art Bell:  
+Okay, what do you think? Once you get out to 15 billion years, what do you think would be beyond that?
+
+[02:13:26] Tom Van Flandern:  
+Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe. Yes. In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory.
+
+[02:13:52] Art Bell:  
+Okay. Who would think there would be then infinity as one possibility, and another would be that if you could look back far enough, be again looking at yourself. In other words, that it's one large circle.
+
+[02:14:05] Tom Van Flandern:  
+Yes, that's right. Well, the Big Bang Theory makes certain specific predictions, and according to the Big Bang, as we look back to these most distant objects, they should be very, very primitive, just newly formed galaxies with young stars in them.
+
+[02:14:19] Art Bell:  
+Yes.
+
+[02:14:19] Tom Van Flandern:  
+And so far, that's not panning out with the observational evidence. On my website, which can be linked to from yours, a summary of the top ten problems with the Big Bang theory, and that's one of them. There are problems with the look back that things don't look younger necessarily as we find.
+
+[02:14:39] Art Bell:  
+All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern. Where are you, please? Hello.
+
+[02:14:59] Caller 3:  
+I'm a professor from Xavier University in Cincinnati.
+
+[02:15:03] Art Bell:  
+Yes, sir.
+
+[02:15:03] Caller 3:  
+Oh, yes. How are you? I just thought I'd encourage this business about the Great Stone Face or Old Man of the Mountain in New Hampshire. I think it's just a rock formation, but it's at the right angle. That's just a side remark I make that people might be able to test various criteria of whether it's natural or not. But interestingly, if you once get evolution going any way you can, however you get it going, however you get it going, then of course it can go ahead and do things if you have the time. They're utterly fantastic because it can develop and develop. Now, to some of our graduate students, oh, about three decades ago, about cosmic engineering, the idea that you take the matter around a star instead of having concentrating small planets, from that star over a much larger area, rather than letting all of most of it, all of it go by missing the small surface of little globes. And he went so far as to suggest that if you had it spread out into large spheres, so you captured most of it, then evidence that there's such were going on would be you'd have a dim heat coming off from the outside of that because the energy would be being used along the way instead of allowing most of it to fly on by. Now, if evolution works and it works anywhere, then you wouldn't disintegrate by say electromagnetic radiation by say Walsh waves, which are not subject to the effects, as Professor John Hart pointed out quite some time ago, and you would then want to communicate the choice of one in four, choice of one in four, choice of one in four business. It doesn't tell him how to make, somehow put together. You give an operational definition of the molecules by transmitting through wash waves, which be invulnerable to the Doppler shift.
+
+[02:16:57] Art Bell:  
+Excuse me, Doctor Tom. Can you translate that for us? A little bit too much too fast.
+
+[02:17:05] Caller 3:  
+Well, all right. The idea of cosmic engineering that those who cosmic engineer not want the power, the energy being released by stars, So you'd want to spread the matter out, which was eventually available to you, maybe in form of like a high area energy absorbers and users, rather than let it go by. Now the evidence that Professor Peterson saw a single, a dim glow of the large sphere of these energy used vibrations, the cosmic engineered ones, rather than just having the matter concentrated so tiny and losing most of it, and so you might be able to see evidence that such is going on. I say if there is such going on, and evolution is going there, and you want to send the specs, so to speak, of how to do them, you would say that specs by giving operational definitions how to make things through a choice of one in four, choice of one in four, choice of one in four. Try, but say, rather than sideways.
+
+[02:18:10] Art Bell:  
+Yes, doctor. Excuse me, doctor.
+
+[02:18:12] Caller 3:  
+You, doctor, affected by the Doppler shift.
+
+[02:18:14] Art Bell:  
+Doctor, excuse me. You've said it again, and I still don't understand it. And I'm sure that's my fault, not you. Getting this?
+
+[02:18:22] Tom Van Flandern:  
+Well, what you're talking about it seems to be what's popularly called Dyson spheres, which basically are ways to capture the energy emitted by a star by building a structure all around it and getting all the energy. And that we might be able to detect such things if there were other civilizations by looking for infrared radiation leaking out of such things.
+
+[02:18:42] Art Bell:  
+In other words, if I've got this straight, boil all that down. He's saying a civilization that would have learned to harness the power of a star. Is that yes?
+
+[02:18:51] Tom Van Flandern:  
+That's right. That is right.
+
+[02:18:54] Art Bell:  
+That then is roughly Dr. Kaku's a description of a civilization that would be a civil turned to harness the power of a star. Doctor, have we seen any such evidence?
+
+[02:19:12] Tom Van Flandern:  
+Ah, well, I think the short answer is no. Nothing that we would credit as being likely to be Dyson spheres. So these things, if they exist, either don't leak much or they're not very abundant in the galaxy around us.
+
+[02:19:28] Art Bell:  
+So no evidence of that at all yet?
+
+[02:19:33] Tom Van Flandern:  
+That's right.
+
+[02:19:34] Art Bell:  
+Okay. West of the Rockies, you're on the air with Doctor Van Flandern. Hello.
+
+[02:19:40] Caller 4 (Darren):  
+Yeah, hello. This is Darren in Carson City.
+
+[02:19:44] Art Bell:  
+Yes, sir.
+
+[02:19:44] Caller 4 (Darren):  
+Listening to you on your oldest affiliate, KOH.
+
+[02:19:45] Art Bell:  
+You bet.
+
+[02:19:46] Caller 4 (Darren):  
+Thank you for having me on the show. But I have a question and an idea I'd like the doctor's ideas on.
+
+[02:19:58] Art Bell:  
+All right. Is your question a quick one?
+
+[02:19:59] Caller 4 (Darren):  
+Yeah, the question is quick. So quick I could throw it at the end, and so is the idea.
+
+[02:20:04] Art Bell:  
+All right. Well, give us the question first, very quickly.
+
+[02:20:05] Caller 4 (Darren):  
+Question is, I didn't catch the very beginning of the show, but the parent planet theory to Mars. Do we know how big it would have been?
+
+[02:20:16] Art Bell:  
+Ah, all right. And on that note, we will break here at the half hour point. Caller, hold on. It is a good question. If Mars was the moon of much larger planet, how big was that planet? How much gravity would there have been, and what type of beings would have evolved? I'm Art Bell. This is Coast to Coast AM.
+
+[02:20:42] Ross Mitchell:  
+The talk station, AM 1500 KSTP. From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Please call 1-800-825-5033. West of the Rockies, including Montana, Wyoming, eight two five five. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+
+[02:21:37] Art Bell:  
+My guest now again here's Art. Now again here's Professor Van Flandern coming up at a moment. Oh boy! Interrupting my own announcer, great, huh? I just got a letter from a Mr. Anderson in Hackensack, New Jersey, and I guess I've got to ask the rest of you for a confirmation of this. Your show on WABC in New York, 770 AM. And thought following might interest you. This past weekend, I saw a trailer for a soon-to-be-released movie called Mercury Rising, starring Bruce Willis. I advise his character as quote Special Agent Art Bell unquote. I'm in memory for a while, then I finally put two and two together. Rather interesting, wouldn't you say? Oh no! Does anybody else out there have any confirmation of that? It's not really true. First Mars Attacks!, and now this.  All right. Once again, Doctor Van Flandern, if Mars was the moon of a planet, would you guess that planet would be?
+
+[02:23:03] Tom Van Flandern:  
+Yes, it's very difficult to estimate, but best guess would be a place as big as the Earth.
+
+[02:23:10] Art Bell:  
+And Mars is smaller than the Earth, correct?
+
+[02:23:14] Tom Van Flandern:  
+Yes, the mass of the Earth.
+
+[02:23:16] Art Bell:  
+All right, so there would have been then, by definition, a lot of gravity on that planet. Bigger planet, more gravity. Is that true?
+
+[02:23:26] Tom Van Flandern:  
+It's true that more mass would mean more gravity. But if it were a larger in radius, the surface gravity, because it's further from the center, might actually wind up being less.
+
+[02:23:38] Art Bell:  
+Really? Oh well, then that destroys my challenge because I would have said, "How would you get humanoid-looking creatures with, say, double the gravity?" But you're saying that that wasn't the case. All right, caller. Anything else?
+
+[02:23:51] Caller 4 (Darren):  
+Yeah, I have a suggestion. I love the theory that of the planet targeting to the face on Cydonia. Not if we are see if the human race on Earth is was seeded here from the race on the face on Cydonia may have been directed towards us. And the theory that I have the answer to that, and I'd like the doctors to get you know comments on, suggests that. You know how you see people see faces in cottage cheese ceilings and everything. I'm totally susceptible to that. I see faces in everything, but I've never been able to see the face of the man on the moon.
+
+[02:24:41] Art Bell:  
+Oh, that's now. Wait a minute now. Okay, that is mythical.
+
+[02:24:45] Caller 4 (Darren):  
+That's what I'm saying. But what if the thought of the face on the moon isn't of the planetary there? In
+
+[02:24:53] Art Bell:  
+Other words, in other words, how an old myth was derived.
+
+[02:24:57] Caller 4 (Darren):  
+Right, and that somehow was planted in us when we were planted here on Earth, so that we would know where to look for our origins.
+
+[02:25:04] Art Bell:  
+You mean kind of like the story of the ark?
+
+[02:25:08] Caller 4 (Darren):  
+I'm not sure how you mean that.
+
+[02:25:09] Art Bell:  
+Well, in other words, as Mars or as rather the parent planet was preparing to blow up, bring everything on, seed a new planet.
+
+[02:25:19] Caller 4 (Darren):  
+Right. They knew their own planet was demise was coming, and so they sent yes a start here and built on their own moon, a face with answers to our own origins.
+
+[02:25:34] Art Bell:  
+Mm-hmm. All right. I suppose, Doctor, if you can imagine one, you can imagine the other.
+
+[02:25:41] Tom Van Flandern:  
+Yes, sir. Certainly, if these structures, I'd say, don't turn out to be artificial, I think there would be a definite perception of some of those you mentioned earlier, Art, that that wouldn't want a follow-up mission to land there and in those structures.
+
+[02:25:59] Art Bell:  
+Oh my yes, but it would be it'd be a wild time on the old planet before we came to terms with it. I guarantee you. First time caller line, you're on the air with Doctor Tom Van Flandern. Hello, where are you? Hello.
+
+[02:26:14] Caller 5:  
+Hello.
+
+[02:26:14] Art Bell:  
+Yes, where are you?
+
+[02:26:15] Caller 5:  
+I'm in Amherst, New York.
+
+[02:26:17] Art Bell:  
+Amherst, New York. All right, you're going to have to yell at us a little bit. You're not very loud.
+
+[02:26:21] Caller 5:  
+All right, I'm sorry. I have a rather thought-provoking question to ask. I'd like to get what you know, you think about it. One of my professors once asked me if aliens could had such advanced technology that they could see our planet from where they live, many, many millions of light years away, since light travels so slowly. Would they see the dinosaurs?
+
+[02:26:42] Tom Van Flandern:  
+The answer to that is yes. But of course, you'd have to be 65 million light years away in order to look back 65 million years, because that's how far light would travel with our technology, as best we know it, the answer would be no. Because by the time light had traveled that distance, you wouldn't have enough resolving power left to be able to see anything as small as dinosaurs, or even or the Earth, for that matter. But perhaps a very advanced species could solve that problem in some way.
+
+[02:27:22] Caller 5:  
+What is your belief about time?
+
+[02:27:27] Tom Van Flandern:  
+Well, as I mentioned before, time would be in this alternative model of the nature of the universe, it would be infinite. It doesn't passes, comes into or passes out of existence, but rather forms in the universe simply get built up and destroyed. That is, but destroyed just means broken down into much smaller, tiny pieces. The energy remains. Energy becomes something else. Yes, as extremely tiny particles. Things in the universe are always changing form, but never really passing into or out of existence. So time would simply the universe.
+
+[02:28:10] Art Bell:  
+So there really is no time. Time is our invention. It's the measurement of two objects or three objects or relative movement. Time is is really nothing at all except our way of measuring change.
+
+[02:28:28] Tom Van Flandern:  
+Yes, that that's good way to put it. Time is a way of making a measurement of the rate at which change is going.
+
+[02:28:38] Art Bell:  
+I can buy that one easily. Wildcard line, you are on the air with Doctor Van Flandern. Hello.
+
+[02:28:44] Caller 6 (Kathy):  
+Oh, sorry. Good morning, Art. Good morning, Mister Van Flandern. This is Kathy in Reno.
+
+[02:28:48] Art Bell:  
+That'd be Doctor Van Flandern.
+
+[02:28:50] Caller 6 (Kathy):  
+Oh, Doctor. I'm sorry.
+
+[02:28:51] Art Bell:  
+Hi, Kathy.
+
+[02:28:53] Caller 6 (Kathy):  
+I really hi. I liked that moon one of that last caller. That was a good one. Okay. Short question, and then Art, I'll listen off the air. All right. Okay. First, Mister Van Flandern, I agree with your theories in this area of discussion. As far as the missing planet, I've been following that line of logic for a long time. Okay, earlier in the conversation, you brought up what I have been looking for a long time. You mentioned when following a line of theory, you know, a theory line, and then after you've inspected it from all angles, you said that you can have it tested, your theory tested.
+
+[02:29:37] Tom Van Flandern:  
+Yes.
+
+[02:29:39] Caller 6 (Kathy):  
+Could you please and then I'll hang up. Could you please say over the air how you go about doing that and who you contact to do that?
+
+[02:29:47] Art Bell:  
+All right. Good question. In other words, how do you submit for peer review? I guess.
+
+[02:29:53] Tom Van Flandern:  
+Well, I was speaking generally about hypotheses, anything that that the an idea.
+
+[02:30:00] Art Bell:  
+Well, take your example, moon of a larger planet. Let's take that one, since you're most familiar with it. How do you test that?
+
+[02:30:07] Tom Van Flandern:  
+Okay. Well, first you confront it with the existing observational evidence. We know that Mars was has a thicker crust by 20 kilometers on one side than the other. We know that it's heavily cratered on one half and lightly cratered on the other half. We know that the present atmosphere is a small fraction of what it used to be. We know that the pole of Mars suddenly was tilted. We know that there are radioactive isotopes present on Mars and nowhere else, suggesting that it was close to a big explosion. All those things fit with the model, but those aren't predictions in forward time. The model also predicts take rocks, the explosion 65 million years ago associated with the demise of the dinosaurs here on Earth, we should Mars are 65 million years old, where we can actually get rock samples back here to Earth and date them. So there's a definite prediction of the model that those craters are going to date much younger than any astronomer presently believes they will.
+
+[02:31:09] Art Bell:  
+Answer, Kathy. Now my question before we go back to the phones. In recent days, weeks, and months, Doctor, we have been experiencing something rather unusual on Earth. In Greenland, something gigantic came down and kaboom in the kiloton range, and they're going to go look for that when the snow melts. Something exploded over El Paso with about a half a kiloton of power, equivalent power. In Denver, in the San Francisco Bay Area, in Georgia, I could go on and on and on every single day with the reports. Large objects creating fireballs seem to have been entering Earth. Now, we are not in the middle of any planned or known meteor shower that I'm aware of, and it just seems like a lot of unusual activity, and nobody seems to be able to explain it. Can you?
+
+[02:32:08] Tom Van Flandern:  
+Well, I am aware already of a set of circumstances that might offer some insight. Of course, if any phenomenon is going on constant in a truly random phenomenon, you're going to get accidental clusterings here and there. But what's the phenomenon? Well, it turns out that we know that there are so many of these. We talked before about the large asteroids that are a threat to Earth, right? A kilometer in diameter or more. There may be millions of much smaller objects, the size of what happened at Tunguska in Siberia in 1903.
+
+[02:32:53] Art Bell:  
+That's not very comforting. Wait, millions of them?
+
+[02:32:57] Tom Van Flandern:  
+There may be millions of Earth-crossing orbit. When we get down to smaller objects, yet the kinds that that produced airbursts, it's estimated that once in the upper atmosphere there is an impact that explodes with the energy of the Hiroshima atomic bomb once a day. Just statistically, from the amount of debris we're running into. Of course, most of the time, as in the upper atmosphere, nothing ever gets to the surface, and we don't notice.
+
+[02:33:29] Art Bell:  
+Right.
+
+[02:33:29] Tom Van Flandern:  
+With modernity and a lot more people aware of goings on above us, I think that we're tending to notice these events a lot more than was possible any time in the past.
+
+[02:33:38] Art Bell:  
+That may well be so. Now, one other question: This coming November, I'm hearing a mainstream press reports that the Leonid meteor shower is going to be perhaps the one in a hundred. Like everybody, that it's going to be tremendous. It may knock out communication satellites. That we're really in for quite a show in November. Is that? Could that be?
+
+[02:34:03] Tom Van Flandern:  
+Yes, it is a possibility, but not a likelihood. What you're referring to there is to give rise to the showers that are the Leonid meteor showers around the second week of November. Every time the parent comet comes by again, which is every 33 years, we get extra intense showers, and on a few occasions, the showers have been what are called meteor storms. Some people who, the startled people who saw it, said they had the impression of the Earth rushing through space. In 1833, the first great storm recorded in modern times, people all across the United States were awakened during their sleep by the flash of the fireballs outside. Some of these storms have been truly intense, not in the sense of threatening, but in the sense of spectacular. Either this year, 1998 in November, or in 1999,
+
+[02:35:10] Art Bell:  
+Should something of that magnitude occur, would the world's communication at jeopardy.
+
+[02:35:15] Tom Van Flandern:  
+I'd have to say yes. Even though these are very very small meteorites, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
+
+[02:35:40] Art Bell:  
+I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band, I would be I'd be gone.
+
+[02:35:52] Tom Van Flandern:  
+Well, I'm going to bear that in mind. Space is so large, fortunately, that the probability suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time. And if it did occur,
+
+[02:36:13] Art Bell:  
+Like in space, nobody would be able to hear me scream.
+
+[02:36:16] Caller 7 (Steve):  
+Hi, Art. Steve from South Dakota.
+
+[02:36:20] Art Bell:  
+Yes, sir.
+
+[02:36:21] Caller 7 (Steve):  
+Yes, Doctor Van Flandern, you mentioned that the face might have been located at one time at the equator of Mars.
+
+[02:36:28] Tom Van Flandern:  
+Yes, that's right.
+
+[02:36:29] Caller 7 (Steve):  
+We do have somewhat of an artifact analog on our own moon, and that's the 16 mile crater Eucert that reflects an equilateral triangle.
+
+[02:36:37] Tom Van Flandern:  
+Yes,
+
+[02:36:38] Caller 7 (Steve):  
+At certain times of the month, if you're standing there at Eucert, the Earth would be directly overhead, right at the sub Earth point. That's rather unusual thing. One side of Mars was more heavily, you know, cratered than the other side.
+
+[02:36:52] Art Bell:  
+Yes, very much so. Like it was slammed with a shotgun.
+
+[02:36:57] Caller 7 (Steve):  
+Well, our moon, besides being egg shaped, the you know, crust on the far side seems to be thicker and more, you know, heavily cratered than the near side. And there's not that much. There's very little, you know, maria. Would the exploded planet hypothesis be working to affect the moon's geology in this way? And that would be assuming if the moon would already be in, you know, tidal lock when this occurred. Not the air. Thank you.
+
+[02:37:27] Tom Van Flandern:  
+Right. Yes, the reason for why it keeps the same face towards the Earth today? Why the particular side that faces us does it? Probably also has to do with the history of planetary explosions throughout the four and a half billion year age of our solar system. We mentioned before that, in particular, there was probably one way back at the beginning, a gas giant planet that apparently exploded and gave rise to what astronomers call the early heavy bombardment, which is largely responsible for the huge cratering and the Mare, or so-called seas, the dark areas on the visible side of the Moon, and that would have preferentially hit one face of the Moon over the other, and probably gave rise to the big impacts and the huge outflows that occurred on the side that faces us constantly, because it actually has these mass concentrations just beneath the surface.
+
+[02:38:30] Art Bell:  
+Doctor, we are at the top of the hour. I have one more hour of program left, but it is five o'clock where you are, and my presumption is that you need to get some sleep.
+
+[02:38:40] Tom Van Flandern:  
+I'm sorry to say that's true, although this has been a delight.
+
+[02:38:45] Art Bell:  
+It has been a delight, and I really, really thank you for coming on tonight. Was in such short notice, I really appreciate it. Is when next time I have you on, I want to know why planets are round. Okay, all right. So we'll hold that question, Doctor. Thank you, thank you, and good night. That's Doctor Tom Van Flandern. I'm Art Bell, and this is Coast to Coast AM.
