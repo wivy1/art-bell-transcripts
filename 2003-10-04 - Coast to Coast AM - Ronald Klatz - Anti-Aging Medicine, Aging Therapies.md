@@ -179,7 +179,7 @@ Hey, good morning, Art.
 Good morning, sir. Where are you?
 
 [00:36:17] Caller 4 (Vince):  
-This is Vince Cohen from the Mile High City of Denver.
+This is Vince calling from the Mile High City of Denver.
 
 [00:36:19] Art Bell:  
 Yes, sir.

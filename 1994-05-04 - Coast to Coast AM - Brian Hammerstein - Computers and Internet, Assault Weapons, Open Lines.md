@@ -1756,85 +1756,85 @@ No, I didn't.
 [01:41:34] Art Bell:  
 Well, it was one of the most frightening programs I've ever seen. All right, listen on the air. As far as Waco is concerned, my feeling about Waco is that there was wrong on both sides. That those people didn't have to die, should not have died, shouldn't have died, not not over the issue of guns that were stored, that were longer or shorter or more powerful or not registered or not taxed or whatever it was. Those people shouldn't have died over that. That's what I think about Waco. Otherwise, a lot of it's up in the air. I don't know what else to tell you. That's that's all I know in my heart. Those people shouldn't have died for that. On the first time caller line, you're on the air.
 
-[01:42:28] Caller 20 (Jerry Conley):  
+[01:42:28] Caller 20 (Jerry):  
 Hi.
 
 [01:42:28] Art Bell:  
 Hi.
 
-[01:42:30] Caller 20 (Jerry Conley):  
-Yeah, this is Jerry Conley from Kansas City area, Overland Park, Kansas.
+[01:42:30] Caller 20 (Jerry):  
+Yeah, this is Jerry calling from Kansas City area, Overland Park, Kansas.
 
 [01:42:34] Art Bell:  
 Hi, Jerry.
 
-[01:42:35] Caller 20 (Jerry Conley):  
+[01:42:35] Caller 20 (Jerry):  
 Is this Art Bell?
 
 [01:42:36] Art Bell:  
 It is. Yes.
 
-[01:42:36] Caller 20 (Jerry Conley):  
+[01:42:36] Caller 20 (Jerry):  
 Okay. I was listening to radio there. No, I just want to call about this gun ban. It's really it really has me upset. Just like millions of other Americans are upset about it, and just like I don't know today, some guy from California, Congressman Gonzales or something, he's a lifetime member of the NRA.
 
 [01:42:57] Art Bell:  
 Yep.
 
-[01:42:57] Caller 20 (Jerry Conley):  
+[01:42:57] Caller 20 (Jerry):  
 And he turns his back.
 
 [01:42:59] Art Bell:  
 Yeah, and if you listen to his explanation of why he did it, was totally pathetic. He said, he said, well, you know, even if it doesn't do anything, it's going to make people feel more secure, and that's why I'm voting for it. Now that was limp.
 
-[01:43:15] Caller 20 (Jerry Conley):  
+[01:43:15] Caller 20 (Jerry):  
 Yeah. Well, the thing I like to ask you about would be, okay, let's say this. It does, like you said, it does kind of look like it's going to pass. And let's say it does pass. Okay. Now, Congress makes a law. It's a federal law to no longer sell these nineteen firearms. Right.
 
 [01:43:33] Art Bell:  
 That's correct. In fact, the law says you may not even manufacture them.
 
-[01:43:37] Caller 20 (Jerry Conley):  
+[01:43:37] Caller 20 (Jerry):  
 Okay, you can't manufacture. Okay, once this law is in effect, that person goes out and purchases one of these assault weapons that's been banned.
 
 [01:43:47] Art Bell:  
 You can't do it.
 
-[01:43:48] Caller 20 (Jerry Conley):  
+[01:43:48] Caller 20 (Jerry):  
 Well, I mean, you you probably will be able to somewhere.
 
 [01:43:51] Art Bell:  
 Well, not
 
-[01:43:52] Caller 20 (Jerry Conley):  
+[01:43:52] Caller 20 (Jerry):  
 Legally.
 
 [01:43:53] Art Bell:  
 Legally. Oh, illegally. Illegally. All right. Yes.
 
-[01:43:55] Caller 20 (Jerry Conley):  
+[01:43:55] Caller 20 (Jerry):  
 All right. Then you're caught with it, right?
 
 [01:43:57] Art Bell:  
 Right.
 
-[01:43:58] Caller 20 (Jerry Conley):  
+[01:43:58] Caller 20 (Jerry):  
 All right. Let's say you're caught with it. The FBI gets you or somebody. Anyway, you're arrested for it. You're charged with it. You're waiting to go to court. And when you get to court, it seems to me that you could plead the Second Amendment. That you had to. I mean, this seems to me like it doesn't seem like it's the end of the line, even if they do pass this damn law.
 
 [01:44:20] Art Bell:  
 Well, it's not the end of the story. You're exactly right, and somebody will take it. Maybe the NRA will take it up to the U.S. Supreme Court, and we're getting closer and closer to a full Second Amendment test.
 
-[01:44:33] Caller 20 (Jerry Conley):  
+[01:44:33] Caller 20 (Jerry):  
 A good showdown.
 
 [01:44:36] Art Bell:  
 Are you sure you want that?
 
-[01:44:37] Caller 20 (Jerry Conley):  
+[01:44:37] Caller 20 (Jerry):  
 Yeah, I do. I guarantee. I know what it says.
 
 [01:44:39] Art Bell:  
 What if it doesn't come out the way you want it to come out, though?
 
-[01:44:43] Caller 20 (Jerry Conley):  
+[01:44:43] Caller 20 (Jerry):  
 Well, then we might as well burn the Constitution. I mean, that's the end of the line because once that Constitution is, you know,
 
 [01:44:51] Art Bell:  

@@ -1460,61 +1460,61 @@ Okay. Thanks.
 [02:38:14] Art Bell:  
 See you later. Yeah, I'm obviously getting over it here. You know, it still it lingers. little Little lingering bits of it remain, but I'm obviously much better. West of the Rockies, you're on the air. Hello.
 
-[02:38:34] Caller 17 (Cody Coleman):  
+[02:38:34] Caller 17 (Cody):  
 Hey, Art. What's happening?
 
 [02:38:36] Art Bell:  
 Well, quite a bit, actually.
 
-[02:38:38] Caller 17 (Cody Coleman):  
-Yeah, sounds that way. That's Cody Coleman from Denver.
+[02:38:38] Caller 17 (Cody):  
+Yeah, sounds that way. That's Cody calling from Denver.
 
 [02:38:42] Art Bell:  
 Yes, sir.
 
-[02:38:42] Caller 17 (Cody Coleman):  
+[02:38:42] Caller 17 (Cody):  
 I just got just got off of work, of course, and I had talked to you a while back. It was about a picture that I had snapped. I remember who you had talked to on the radio, of course. It was about the Aurora aircraft.
 
 [02:39:00] Art Bell:  
 Oh, the Aurora aircraft. Yes. Oh, yes, yes, yes.
 
-[02:39:03] Caller 17 (Cody Coleman):  
+[02:39:03] Caller 17 (Cody):  
 And well, I don't know. I just been kicking it around a little bit, talking it over with some friends and stuff, and yeah, I'd like to maybe get it on your web. What do you say?
 
 [02:39:13] Art Bell:  
 Well, you know me. I'll put up a picture of an Aurora.
 
-[02:39:16] Caller 17 (Cody Coleman):  
+[02:39:16] Caller 17 (Cody):  
 Well,
 
 [02:39:17] Art Bell:  
 I'll fight the guys in the suits. No problem. You send me a picture. I'll put it up there.
 
-[02:39:21] Caller 17 (Cody Coleman):  
+[02:39:21] Caller 17 (Cody):  
 Hey, that's what's gonna do. I tell you what, it's a good clear picture of it, and oh boy, you can just see it splitting the air in two. I tell you, high speed photography.
 
 [02:39:30] Art Bell:  
 Well,
 
-[02:39:31] Caller 17 (Cody Coleman):  
+[02:39:31] Caller 17 (Cody):  
 Hey,
 
 [02:39:32] Art Bell:  
 You send it. I'll get it up there. All right.
 
-[02:39:35] Caller 17 (Cody Coleman):  
+[02:39:35] Caller 17 (Cody):  
 Sounds like a deal. So you got over your cold, eh?
 
 [02:39:38] Art Bell:  
 Yes.
 
-[02:39:39] Caller 17 (Cody Coleman):  
+[02:39:39] Caller 17 (Cody):  
 Good to hear.
 
 [02:39:40] Art Bell:  
 Yes, the rest of us do.
 
-[02:39:41] Caller 17 (Cody Coleman):  
+[02:39:41] Caller 17 (Cody):  
 So, hey, take it easy.
 
 [02:39:43] Art Bell:  

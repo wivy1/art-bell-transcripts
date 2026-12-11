@@ -3333,19 +3333,19 @@ But in fact, it seems to be to keep again information from the people who are pa
 [02:45:47] Art Bell:  
 All right. One last. I think wildcard line. You're on the air with Richard C. Hoagland. Hello.
 
-[02:45:52] Caller 17 (Pat Goll):  
-Yes. Good morning. This is Pat Goll from Pennsylvania.
+[02:45:52] Caller 17 (Pat):  
+Yes. Good morning. This is Pat calling from Pennsylvania.
 
 [02:45:54] Art Bell:  
 Yes.
 
-[02:45:55] Caller 17 (Pat Goll):  
+[02:45:55] Caller 17 (Pat):  
 Richard, you were talking how the piece of a pyramid that Art is missing is radioactive.
 
 [02:46:03] Richard C. Hoagland:  
 No, no, no, no, no, no, no. I did not say it's radioactive.
 
-[02:46:05] Caller 17 (Pat Goll):  
+[02:46:05] Caller 17 (Pat):  
 Right.
 
 [02:46:06] Richard C. Hoagland:  

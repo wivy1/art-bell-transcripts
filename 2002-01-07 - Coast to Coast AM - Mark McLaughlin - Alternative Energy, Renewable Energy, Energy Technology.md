@@ -2263,25 +2263,25 @@ That's right.
 [02:19:18] Art Bell:  
 All right, I'm with you. Wildcard line, you're on the air with Mark McLaughlin. Hello.
 
-[02:19:23] Caller 17 (Vince Collins):  
+[02:19:23] Caller 17 (Vince):  
 Good morning, Art.
 
 [02:19:24] Art Bell:  
 Good morning, sir.
 
-[02:19:24] Caller 17 (Vince Collins):  
-This is Vince Collins from Denver, listening on KHOW
+[02:19:24] Caller 17 (Vince):  
+This is Vince calling from Denver, listening on KHOW
 
 [02:19:28] Art Bell:  
 In Denver, of course.
 
-[02:19:29] Caller 17 (Vince Collins):  
+[02:19:29] Caller 17 (Vince):  
 Yeah, and my question falls under the category of whatever happened to.
 
 [02:19:35] Art Bell:  
 Okay.
 
-[02:19:37] Caller 17 (Vince Collins):  
+[02:19:37] Caller 17 (Vince):  
 Tamara, I heard a, I actually saw a TV report on ABC News where they interviewed a French engineer who had perfected a car that ran on compressed air. They, he spoke English. Interviewed him. They showed him driving around.
 
 [02:19:51] Art Bell:  
@@ -2293,31 +2293,31 @@ I haven't. I'm not familiar with this.
 [02:19:55] Art Bell:  
 You're not. Yeah. There was this guy. I got a million emails about it who claimed to have invented a car that ran on compressed air.
 
-[02:20:02] Caller 17 (Vince Collins):  
+[02:20:02] Caller 17 (Vince):  
 Well, they showed him driving in it.
 
 [02:20:04] Art Bell:  
 Oh sure. I'm sure he was.
 
-[02:20:05] Caller 17 (Vince Collins):  
+[02:20:05] Caller 17 (Vince):  
 They he claimed that on
 
 [02:20:07] Art Bell:  
 Sir, how did he compress the air?
 
-[02:20:10] Caller 17 (Vince Collins):  
+[02:20:10] Caller 17 (Vince):  
 Well, just like you go up to a filling station and like yeah
 
 [02:20:14] Art Bell:  
 I know but I mean, where did the energy come from to compress the air?
 
-[02:20:18] Caller 17 (Vince Collins):  
+[02:20:18] Caller 17 (Vince):  
 Well, obviously from whatever power source powered the gas station, I guess.
 
 [02:20:24] Art Bell:  
 In other words, electricity or
 
-[02:20:26] Caller 17 (Vince Collins):  
+[02:20:26] Caller 17 (Vince):  
 Natural gas or something. Okay.
 
 [02:20:29] Art Bell:  

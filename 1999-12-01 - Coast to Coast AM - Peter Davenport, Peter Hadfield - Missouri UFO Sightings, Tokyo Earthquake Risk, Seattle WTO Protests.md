@@ -1670,19 +1670,19 @@ Please do it because the laws need to be changed. You've already said it, and by
 [02:46:57] Art Bell:  
 Well, that's why I aired it all, sir, to to get some butts moving. I mean, it's just it's insane. You know, we pride ourselves on being a a fair and reasonable people. In fact, in the so-called justice system, The word reasonable is used a lot. Reasonable attorneys' fees. What a reasonable person would conclude. Well, in this situation, obviously yes, there has to be some protection of patients' privacy. But if the issue is that somebody's about to get murdered by a patient that's about to get released, what not be? Then where should the scales tip? Well, a reasonable person would suggest that the person who is about to be assaulted be warned, right? Just a simple warning. Either yes, this person is still in custody and will not be a threat to you, or sorry, a or whatever occurred, and the person is loose and they're headed your way. You better duck. But when you know when your whole family's life is at stake, do not tell them this is insanity, complete, absolute, unadulterated insanity. Plus, to the Rockies, you're on the air.
 
-[02:48:22] Caller 14 (Brian Collins):  
+[02:48:22] Caller 14 (Brian):  
 Wow, I don't believe it. Adulterated.
 
 [02:48:25] Art Bell:  
 Well, turn turn off your radio.
 
-[02:48:26] Caller 14 (Brian Collins):  
-Yes, sir. Just plugged it in. This is Brian Collins from Spokane, Washington.
+[02:48:26] Caller 14 (Brian):  
+Yes, sir. Just plugged it in. This is Brian calling from Spokane, Washington.
 
 [02:48:32] Art Bell:  
 Yes, sir.
 
-[02:48:32] Caller 14 (Brian Collins):  
+[02:48:32] Caller 14 (Brian):  
 And I've got a little bit of a well, my own opinion on what's going on on the western side of the state.
 
 [02:48:42] Art Bell:  
@@ -1691,25 +1691,25 @@ Yep.
 [02:48:42] Art Bell:  
 What's your opinion?
 
-[02:48:43] Caller 14 (Brian Collins):  
+[02:48:43] Caller 14 (Brian):  
 Well, it looks as though we've got a bunch of people that might have legitimate complaints.
 
 [02:48:50] Art Bell:  
 Yes.
 
-[02:48:51] Caller 14 (Brian Collins):  
+[02:48:51] Caller 14 (Brian):  
 That are basically GWIs. I missed the anti-Vietnam protest. I missed the civil rights protest, and I missed Woodstock. And this is their way of acting out. And then if you add in another two percent of absolute anarchists, you've got a volatile situation.
 
 [02:49:17] Art Bell:  
 Well, I think you're wrong.
 
-[02:49:19] Caller 14 (Brian Collins):  
+[02:49:19] Caller 14 (Brian):  
 How so?
 
 [02:49:20] Art Bell:  
 I think that this was not just something that people joined in on because they, you know, there've been it's been x number of years since we've had a big protest and they wanted to be part of it. So sort of a bandwagon kind of thing. I don't think it's that at all. I think the issues are legitimate and big and important issues. And if they don't protest, then how will there be any voice to change what otherwise is going to occur?
 
-[02:49:51] Caller 14 (Brian Collins):  
+[02:49:51] Caller 14 (Brian):  
 Well, they need to demonstrate their protest in a more focused attitude, such as maybe holding up signs that say, " If our gross domestic product is so high, why is our national debt even higher?"
 
 [02:50:11] Art Bell:  

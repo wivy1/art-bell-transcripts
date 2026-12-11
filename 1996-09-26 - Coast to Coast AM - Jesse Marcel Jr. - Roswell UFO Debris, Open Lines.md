@@ -1273,49 +1273,49 @@ What I'm trying to say is all these different theories that with the shafts and 
 [01:15:54] Art Bell:  
 Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued. open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
 
-[01:17:32] Caller 9 (Nathan Collins):  
-Yes, this is Nathan Collins from San Antonio with the mighty WAI.
+[01:17:32] Caller 9 (Nathan):  
+Yes, this is Nathan calling from San Antonio with the mighty WAI.
 
 [01:17:36] Art Bell:  
 Hi there.
 
-[01:17:37] Caller 9 (Nathan Collins):  
+[01:17:37] Caller 9 (Nathan):  
 I have a couple of questions.
 
 [01:17:39] Art Bell:  
 Okay.
 
-[01:17:39] Caller 9 (Nathan Collins):  
+[01:17:39] Caller 9 (Nathan):  
 You mentioned about the tones the other day, and I had gotten off work late. I missed the the latter part of that conversation. What exactly were those tones that you were talking about?
 
 [01:17:48] Art Bell:  
 Well, they you didn't hear the show?
 
-[01:17:50] Caller 9 (Nathan Collins):  
+[01:17:50] Caller 9 (Nathan):  
 No, I I missed the.
 
 [01:17:52] Art Bell:  
 Okay, number one, you've got to turn your radio off, or we can't talk.
 
-[01:17:55] Caller 9 (Nathan Collins):  
+[01:17:55] Caller 9 (Nathan):  
 Okay.
 
 [01:17:56] Art Bell:  
 Can you do that?
 
-[01:17:57] Caller 9 (Nathan Collins):  
+[01:17:57] Caller 9 (Nathan):  
 Yes.
 
 [01:17:58] Art Bell:  
 I'll wait.
 
-[01:17:58] Caller 9 (Nathan Collins):  
+[01:17:58] Caller 9 (Nathan):  
 Okay, Jennifer in
 
 [01:18:00] Art Bell:  
 Jennifer, thank you.
 
-[01:18:01] Caller 9 (Nathan Collins):  
+[01:18:01] Caller 9 (Nathan):  
 Yeah, Jennifer, thank you.
 
 [01:18:04] Unknown Speaker 15:  
@@ -1324,49 +1324,49 @@ Okay.
 [01:18:05] Art Bell:  
 There were some tones, an auto dialer that broke into the middle of a conversation after two and a half hours, and Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after two and a half hours of the line being open between Whitley Streber and myself.
 
-[01:18:35] Caller 9 (Nathan Collins):  
+[01:18:35] Caller 9 (Nathan):  
 Oh, I see.
 
 [01:18:37] Art Bell:  
 Okay, that's it.
 
-[01:18:38] Caller 9 (Nathan Collins):  
+[01:18:38] Caller 9 (Nathan):  
 Interesting. Okay. Well, in fact, there was a Whitley Streber symposium up in Austin that I was going to go to. I heard about that. Did you heard of it? Here, had you heard about that?
 
 [01:18:46] Art Bell:  
 No.
 
-[01:18:47] Caller 9 (Nathan Collins):  
+[01:18:47] Caller 9 (Nathan):  
 Okay, I missed that. I wanted to go see that. Supposedly, he was going to speak there. I'd been understanding that he was from San Antonio, and I wanted to hear him.
 
 [01:18:56] Art Bell:  
 He is, and I had him on the air for three hours the other night. You missed it.
 
-[01:19:00] Caller 9 (Nathan Collins):  
+[01:19:00] Caller 9 (Nathan):  
 I did. I did. I listen to your show all the time, and I love it.
 
 [01:19:03] Art Bell:  
 So you missed the show, and you missed the symposium.
 
-[01:19:06] Caller 9 (Nathan Collins):  
+[01:19:06] Caller 9 (Nathan):  
 I do have another question for you. Do you mind?
 
 [01:19:08] Art Bell:  
 No. Go ahead.
 
-[01:19:09] Caller 9 (Nathan Collins):  
+[01:19:09] Caller 9 (Nathan):  
 Okay. When we decide actually to send a probe to Mars and and explore it,
 
 [01:19:15] Art Bell:  
 Do
 
-[01:19:15] Caller 9 (Nathan Collins):  
+[01:19:15] Caller 9 (Nathan):  
 They have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the
 
 [01:19:22] Art Bell:  
 Sidonia, sir, Sidonia is the region. Oh,
 
-[01:19:25] Caller 9 (Nathan Collins):  
+[01:19:25] Caller 9 (Nathan):  
 Sidonia.
 
 [01:19:26] Art Bell:  
