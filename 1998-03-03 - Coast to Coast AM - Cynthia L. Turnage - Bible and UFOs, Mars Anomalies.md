@@ -2213,13 +2213,13 @@ With respect to that, it is not a natural formed.
 Well, there is one oddity about the moon that I have given some credence, and that is when we have an eclipse, is it not odd that the moon precisely from any point on the Earth fits right over the sun? It's not larger, it's not smaller, it precisely fits over the sun during an eclipse. So so that we might see a corona. As a matter of fact, that's the only way you can. It's the only way you can see a corona.
 
 [01:54:08] Caller 20:  
-Art, you know, knows the answer to that one.
+Art, you know who knows the answer to that one?
 
 [01:54:10] Art Bell:  
 Who?
 
 [01:54:10] Caller 20:  
-Your friend Richard C. Hoagland. He's the only one who would know that. If it's the same size and the size of the disk, and you happen to look at it, it's the same size as the sunglasses covering your eye. And you take out your watch, and it's the same. Well, it all means something.
+Your friend Richard Hoagland. He's the only one who would know that. If it's the same size and the size of the disk, and you happen to look at it, it's the same size as the sunglasses covering your eye. And you take out your watch, and it's the same. Well, it all means something.
 
 [01:54:23] Art Bell:  
 Well, look, I'll say this much. It's a whopper of a coincidence. Now, I don't know if I can go any farther than that, but just about anybody out there has to admit that for the moon, its size to be precisely from the Earth at an exact distance to block precisely no further and no less the sun, so that we get a corona is pretty weird. East of the Rockies, you're on the air with Cynthia Turnage. Hi.
