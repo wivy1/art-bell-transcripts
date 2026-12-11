@@ -1784,7 +1784,7 @@ It's just, you know, we all have a given sort of. Some of us get some abilities,
 Fascinating. All right, east of the Rockies, you're on the air with Neil Slade. Hello.
 
 [02:08:35] Caller 3 (Steve):  
-Hi, I'm Neil. Hi. This is Steve Malott. I mean, whoops.
+Hi, I'm Neil. Hi. This is Steve. I mean, whoops.
 
 [02:08:40] Art Bell:  
 Steve, where are you?
