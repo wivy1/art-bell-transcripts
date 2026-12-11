@@ -1,11 +1,283 @@
 **Program:** Coast to Coast AM  
 **Date:** 1998-11-06  
 **Host:** Art Bell  
-**Guest:** Erich von Däniken  
-**Topics:** Ancient Astronauts, Nazca Lines  
+**Guests:** Erich von Däniken, Robert Raith  
+**Topics:** Ancient Astronauts, Nazca Lines, Alien Encounter Claims  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be in this great cosmos, this greater Earth of ours. Actually, this program stretching from the Hawaiian and Tahitian Islands out west, eastward to the Caribbean, south into South America, north, all the way to the pole. That's commercially, and then worldwide on `broadcast.com`. Thank you, `broadcast.com`. This show is Coast to Coast AM, and I'm Art Bell, and it's great to be here. Friday night, Saturday morning. Always a very strange show. Tonight, a man I have heard about all my life, but I have never interviewed, never spoken with, and I have never heard him speak. Erich von Däniken. His latest, the Arrival of the Gods. Remember Chariots of the Gods, of course. Now, Arrival of the Gods, and we'll talk with Erich von Däniken if all goes well, next hour. All right. In a moment, as promised, Erich von Däniken, author of, originally, of course, Chariots of the Gods, Chariots of the Gods, and now, kind of an update, the Arrival of the Gods. Interested? Erich von Däniken coming up next.
+From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be in this great cosmos, this greater Earth of ours. Actually, this program stretching from the Hawaiian and Tahitian Islands out west, eastward to the Caribbean, south into South America, north, all the way to the pole. That's commercially, and then worldwide on `broadcast.com`. Thank you, `broadcast.com`. This show is Coast to Coast AM, and I'm Art Bell, and it's great to be here. Friday night, Saturday morning. Always a very strange show. Tonight, a man I have heard about all my life, but I have never interviewed, never spoken with, and I have never heard him speak. Erich von Däniken. His latest, the Arrival of the Gods. Remember Chariots of the Gods, of course. Now, Arrival of the Gods, and we'll talk with Erich von Däniken if all goes well, next hour.
+
+Dear Mister Bell, we have films of an extraterrestrial and its craft, taken with a video and 35-millimeter camera as well. The films and the story that go with them are like no other anyone has seen or heard to date. Doctor Jonathan Reed, the person that had this experience, desires to make this information known exclusively on your program first, if you are interested. Soon to be published, it is an emotional, incredibly compelling truth that's backed up with unmistakable test- testworthy visual evidence. The films and the accompanying story make the Alien Autopsy and Victor's film look sparse in comparison. Hearing the story, and I'm understanding when I say it's shocking. Seeing the videos is an experience anyone interested in ufology would give nearly anything to see and hear. We feel honored and hopeful in offering you and your audience this exclusive opportunity to experience an incredible journey that continues to this day. I hope you might see this letter tonight. We have given our phone numbers below, and we will be available tonight if you'd like to call. We believe the timing of your return and Doctor Reed's decision to tell his story now is no accident. Wanna take a ride? Signed, Robert, and I won't give Robert's last name unless he wants to give it. You want to give your last name, Robert?
+
+Robert Raith:  
+Absolutely.
+
+Art Bell:  
+What is your last name?
+
+Robert Raith:  
+Raith.
+
+Art Bell:  
+Raith. Robert Raith, author of "Link: An Extraterrestrial Odyssey," soon to be published. A lot of publishing going on here. All right. Now, the "Wanna Take a Ride" offer - I take it that is sort of metaphorical.
+
+Robert Raith:  
+Absolutely.
+
+Art Bell:  
+Mm-hmm. So the ride would be a ride to see the crispy 35-millimeter photographs and the films to go with. Is that correct?
+
+Robert Raith:  
+Absolutely. The ride would be that and the incredible story that it surrounds.
+
+Art Bell:  
+Mm-hmm. How - describe to me what's on film and what's on video and how clear it is.
+
+Robert Raith:  
+Well, first off, the video and the pictures are incredibly clear. It's not black and white. It's not all foggy and confused. They are very clear.
+
+Art Bell:  
+Very clear.
+
+Robert Raith:  
+Very, very clear.
+
+Art Bell:  
+As clear as, for example, the Billy Meier photographs?
+
+Robert Raith:  
+As clear.
+
+Art Bell:  
+As clear.
+
+Robert Raith:  
+You can't mistake what you're looking at for anything other than it is.
+
+Art Bell:  
+All right, I'll take your word on that. How? Let's see. Where to begin? A million questions. Where did this experience occur?
+
+Robert Raith:  
+This experience occurred in Washington, state of Washington.
+
+Art Bell:  
+State of Washington. Mm-hmm.
+
+Robert Raith:  
+In the forest. A gentleman, Doctor Reed, was hiking through the woods.
+
+Art Bell:  
+Doctor Jonathan Reed. What kind of doctor is he?
+
+Robert Raith:  
+He's a psychologist.
+
+Art Bell:  
+Psychologist. All right.
+
+Robert Raith:  
+He was hiking through the woods with his dog when he lost track of his dog, and what happened was he began to hear that she was in some kind of fight or conflict.
+
+Art Bell:  
+Right.
+
+Robert Raith:  
+So he moved to find out where she was. Well, when he found her, she was attacking this creature, and this creature was an alien.
+
+Art Bell:  
+Can you give us some sketchy idea of what this creature looked like?
+
+Robert Raith:  
+The creature is childlike in dimensions, but it has a large head. It has large dark eyes. I guess it -
+
+Art Bell:  
+Hmm.
+
+Robert Raith:  
+It doesn't look like the classical gray. For one thing, it has very distinct features. It looks very old. It has long thin arms and long thin legs.
+
+Art Bell:  
+Okay, I think I get the picture. And the craft?
+
+Robert Raith:  
+The craft looks like a marquise diamond. It's a large black thing we call the obelisk.
+
+Art Bell:  
+The obelisk.
+
+Robert Raith:  
+And what we have are photographs of it hovering. Very clear.
+
+Art Bell:  
+You have photographs of it hovering?
+
+Robert Raith:  
+And we have video.
+
+Art Bell:  
+And video.
+
+Robert Raith:  
+Mm-hmm.
+
+Art Bell:  
+All right. Here's what we should do. You should get as much photographic evidence to me by next day mail as you can get. Is that a possibility?
+
+Robert Raith:  
+Absolutely.
+
+Art Bell:  
+It is, huh? Is Jon- Doctor Reed willing to come on the air?
+
+Robert Raith:  
+Yes, he is.
+
+Art Bell:  
+He is.
+
+Robert Raith:  
+He's not with me tonight.
+
+Art Bell:  
+Mm-hmm.
+
+Robert Raith:  
+He's not with me right now. But yes.
+
+Art Bell:  
+Why? How did you get involved?
+
+Robert Raith:  
+I was doing some investigative work involving other things when I received a call from Doctor Reed. At first, I wasn't sure if this guy was just nuts or what the story was.
+
+Art Bell:  
+Mm-hmm.
+
+Robert Raith:  
+But I was intrigued. So I met with him, and we talked for quite some time, long into the night. When he showed me the photographic evidence and some other evidence, some documentation as well, that's when I said, "I want to be involved." Absolutely.
+
+Art Bell:  
+Uh-huh. So you were - in other words, there is no question when you look at this material that you're looking at the real McCoy, huh?
+
+Robert Raith:  
+Absolutely, no question whatsoever.
+
+Art Bell:  
+Well, I must say this is pretty exciting. Is Doctor Reed a resident of Washington as well?
+
+Robert Raith:  
+He's been pretty much on the move since this incident happened to him.
+
+Art Bell:  
+On the move.
+
+Robert Raith:  
+Yes.
+
+Art Bell:  
+As in frightened, scared? What?
+
+Robert Raith:  
+Yes. He lost his credentials. A few people involved in the situation. One has disappeared. One is dead.
+
+Art Bell:  
+Whoa.
+
+Robert Raith:  
+So it's been very difficult for him, and of course he lost his dog as well. What happened was the dog had - or the alien had killed the dog. Doctor Reed had killed the alien and then took it home.
+
+Art Bell:  
+Oh my God!
+
+Robert Raith:  
+Yeah.
+
+Art Bell:  
+So the alien killed his dog. He was angry and killed the alien. Now, did he have a gun with him? How did he dispatch?
+
+Robert Raith:  
+He used a large wooden stick, which he found.
+
+Art Bell:  
+He beat it to death with a stick?
+
+Robert Raith:  
+He had clubbed it over the head with a stick, yeah.
+
+Art Bell:  
+With a stick.
+
+Robert Raith:  
+Mm-hmm.
+
+Art Bell:  
+So he's got the body.
+
+Robert Raith:  
+He had the body.
+
+Art Bell:  
+Had the body.
+
+Robert Raith:  
+Until individuals cleaned out his house.
+
+Art Bell:  
+MIBs.
+
+Robert Raith:  
+Basically, yes.
+
+Art Bell:  
+Holy Jehoshaphats, Robert.
+
+Robert Raith:  
+We have. We also have audio of the creature screaming.
+
+Art Bell:  
+You do?
+
+Robert Raith:  
+Yes, we do.
+
+Art Bell:  
+You don't happen to have that handy, do you?
+
+Robert Raith:  
+I don't have it handy, no.
+
+Art Bell:  
+Oh, too bad.
+
+Robert Raith:  
+But we'll get it to you. We'll get it to you.
+
+Art Bell:  
+And I suppose that the good doctor, if I were to get him, would be from an undisclosed location.
+
+Robert Raith:  
+Yes, he would be.
+
+Art Bell:  
+Mm-hmm. And he's told you he's willing to come on the air and present this story exclusively on my program.
+
+Robert Raith:  
+Yes, absolutely. What happened was we were actually ready to go forward just after you announced -
+
+Art Bell:  
+That I was leaving the air.
+
+Robert Raith:  
+That you were leaving the air.
+
+Art Bell:  
+Ah.
+
+Robert Raith:  
+And we waited, hoping and praying that A, you are all right, and B, that you would come back on, because we really wanted to give this story to you. We both feel that you're a pioneer, and we respect you, and that's why we wanted to go with you.
+
+[00:01:30] Art Bell:  
+All right. In a moment, as promised, Erich von Däniken, author of, originally, of course, Chariots of the Gods, Chariots of the Gods, and now, kind of an update, the Arrival of the Gods. Interested? Erich von Däniken coming up next.
 
 First discovered in 1927, the origins of the massive Earth etchings at Nazca, high in the remote deserts of Peru, have for years puzzled archaeologists. Until now, that is. Erich von Däniken, author of the best-selling Chariots of the Gods, and over 20 other books on unsolved phenomena, recently uncovered startling new evidence on the riddle of Nazca. In Arrival of the Gods, Arrival of the Gods, I said, he exclusively reveals his story about the mile-long landing strips, vivid etchings of people, birds, and animals, and the immense geometric designs. This extraordinary book begins with the history of the theories of Nazca's origins and purposes. Then, using over 140 integrated photographs, specially designed maps, models, and drawings, von Däniken begins to explain his solution to one of our planet's greatest enigmas. Erich von Däniken was born in Switzerland in 1935, and of course, his first book, Chariots of the Gods, published in 1968, became a bestseller in 38 countries. His 21 titles have sold more than 55 million copies worldwide. And here from New Hampshire is Erich von Däniken. Erich, welcome to the show.
 
