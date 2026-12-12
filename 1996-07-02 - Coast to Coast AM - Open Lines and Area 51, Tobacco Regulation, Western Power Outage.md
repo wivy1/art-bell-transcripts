@@ -2898,13 +2898,13 @@ Yeah.
 Yeah.
 
 [02:36:53] Caller 55 (Steve):  
-[passage omitted]
+[passage omitted] and it'll blow the hell out of stuff.
 
 [02:36:59] Art Bell:  
 [passage omitted]
 
 [02:37:00] Caller 55 (Steve):  
-[passage omitted]
+[passage omitted] That's a really cruel bomb.
 
 [02:37:04] Art Bell:  
 Yeah, it would be.

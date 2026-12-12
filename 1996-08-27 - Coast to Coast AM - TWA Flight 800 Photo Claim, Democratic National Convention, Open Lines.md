@@ -168,7 +168,7 @@ Okay, last night you were going to talk. You said you were going to talk about g
 Okay,
 
 [00:35:30] Caller 5 (Bernard):  
-And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out [passage omitted] when they choose weapons with which to defend themselves. [passage omitted] Americans, tell me, what should we choose [passage omitted] when we decide to defend ourselves? [passage omitted] And I want your listeners to start thinking, what should we choose? [passage omitted] All right,
+And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. [passage omitted] Americans, tell me, what should we choose [passage omitted] when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? [passage omitted] All right,
 
 [00:36:33] Art Bell:  
 Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that. you would appear to be asking what is the right equipment to stock up for for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
@@ -1803,7 +1803,7 @@ Okay, because I have some friends who are in the military, and they have some ex
 Right.
 
 [02:13:55] Caller 33:  
-And, you know, I've discussed it with them, and [passage omitted] the plane was, you know, still pretty low to the ground.
+And, you know, I've discussed it with them, and they don't, you know, none of them, and me included, can't see a way [passage omitted] you know, in that short time, because you got to look at the plane was, you know, still pretty low to the ground.
 
 [02:14:15] Art Bell:  
 Oh, I don't think there'd be any problem at all. Look, this plane was hit at 13,000 feet, [passage omitted]
@@ -2313,7 +2313,7 @@ And I had fun, but I didn't take an HF rig with me. I took VHF UHF.
 All right. Well, I'm an enthusiast listener, and I got everybody here at work listening to you, and I enjoy enjoy your programming immensely.
 
 [02:38:26] Art Bell:  
-All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. It is possible when you're on a ship, which is out at sea, you know, away from land, [passage omitted] And an individual, not that I would ever do anything like this, of course, an individual can have a great deal of fun talking to the officers and crew of a cruise ship. Again, emphasizing that I, of course, would never do anything like this. I'm just telling you what can be done. Wildcard line, you're on the air. Hello.
+All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. It is possible when you're on a ship, which is out at sea, you know, away from land, to discern through the auspices of a scanner the ship's operating frequencies. The officers on the ship have one set of UHF radios, and the crew, which mans the lifeboats and the- so forth and so on, has a VHF group of frequencies that they use. And it is possible to discern these frequencies with a scanner and then program them into a handheld. And an individual, not that I would ever do anything like this, of course, an individual can have a great deal of fun talking to the officers and crew of a cruise ship. Again, emphasizing that I, of course, would never do anything like this. I'm just telling you what can be done. Wildcard line, you're on the air. Hello.
 
 [02:39:57] Caller 40:  
 Hello. Corporate welfare is five times a year more than helping the poor. It costs over 150 billion dollars a year, whereas helping the poor costs 30 billion or so.

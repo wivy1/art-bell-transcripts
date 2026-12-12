@@ -899,7 +899,7 @@ Saul Krugman, New York University Medical Center, another documented biological 
 My God!
 
 [01:13:08] Leonard G. Horowitz:  
-Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. [passage omitted] and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. [passage omitted] Of course, all of these are associated with chronic fatigue.
+Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. [passage omitted] and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. [passage omitted] such as the herpes viruses, the Epstein-Barr viruses, the cytomegaloviruses, the herpes B viruses. Of course, all of these are associated with chronic fatigue.
 
 [01:14:05] Art Bell:  
 Sure.

@@ -496,19 +496,19 @@ We know about those. In fact, there was an interesting story about they they bui
 Great, great.
 
 [00:48:54] Philip Hoag:  
-It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, [passage omitted]
+It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, and it had this, you know, combination push-button thing on the door, you know, to get in. [passage omitted]
 
 [00:49:31] Art Bell:  
 Really?
 
 [00:49:34] Philip Hoag:  
-And so then you went down these stairways, [passage omitted] And so we just walked down, and there was- looked like a guy about ready for retirement. He was the security officer there, and we said we'd like to get some brochures. And the guy about wet his pants. You know, you know, he's looking around. How did you get in here? [passage omitted] You know, keeps getting on the phone trying to get somebody to come out to get rid of us. You know, and we're we're scoping out the whole operation.
+And so then you went down these stairways, and then there were two massive blast doors that went down to a security gate. And so we just walked down, and there was- looked like a guy about ready for retirement. He was the security officer there, and we said we'd like to get some brochures. And the guy about wet his pants. You know, you know, he's looking around. How did you get in here? And they had security cameras, and I could look at his monitor screens, you know, shooting down these tunnels and everywhere. You know, keeps getting on the phone trying to get somebody to come out to get rid of us. You know, and we're we're scoping out the whole operation.
 
 [00:50:11] Art Bell:  
 And you're already deep inside the security, requesting brochures.
 
 [00:50:15] Philip Hoag:  
-And then finally they they brought they wouldn't even give us brochures. They brought us out this application that we had to send to the state FEMA director, you know, to even qualify to get the brochures. And so then we went outside [passage omitted] which I thought were pretty poorly constructed. And you know, and we were raising some eyebrows, like what are these people doing out here?
+And then finally they they brought they wouldn't even give us brochures. They brought us out this application that we had to send to the state FEMA director, you know, to even qualify to get the brochures. And so then we went outside and we inspected their air intake and exhaust ducts for their generators, which I thought were pretty poorly constructed. And you know, and we were raising some eyebrows, like what are these people doing out here?
 
 [00:50:43] Art Bell:  
 Well, now that is the weak weak link, right? In other words, for any shelter underground, you've got to have access to air at some point, somewhere above ground.
@@ -634,7 +634,7 @@ Yeah, you're fried. You're just you're toasted. So my point to people is, if you
 Well, there's a lot of people in wrong places.
 
 [01:02:08] Philip Hoag:  
-Right. Well, it's not hard to figure out if you're in the wrong place. And the other thing that the unilateral disarmament group have perpetuated to the mainline media is that the whole United States is going to be devastated. That's not the case, and I've got the charts and everything in my book that show you what the overpressure and the heat effects are from the detonation of both groundburst weapons and airburst weapons. And I talk about the whole technology of weapons and the detonation of weapons and what the effects are on populated areas. [passage omitted] And most of the weapons in the U.S. and Soviet arsenal have been tailored down [passage omitted]
+Right. Well, it's not hard to figure out if you're in the wrong place. And the other thing that the unilateral disarmament group have perpetuated to the mainline media is that the whole United States is going to be devastated. That's not the case, and I've got the charts and everything in my book that show you what the overpressure and the heat effects are from the detonation of both groundburst weapons and airburst weapons. And I talk about the whole technology of weapons and the detonation of weapons and what the effects are on populated areas. [passage omitted] And most of the weapons in the U.S. and Soviet arsenal have been tailored down to kiloton weapons [passage omitted]
 
 [01:03:17] Art Bell:  
 All right. Well, two questions. One picks up on what we were talking about before the bottom there, and that is, why have we not built an ABM system that, as you mentioned, is defensive, simply meant to stop incoming ICBMs or whatever? What's wrong with that?
@@ -829,7 +829,7 @@ Hello, Art. My name's Ted. I'm calling from Longview, Texas.
 Yes, sir.
 
 [01:19:31] Caller 1 (Ted):  
-Listening over AudioNet. My question - I don't have a question yet - but I want to tell you about a little something. There is a local regional supermarket chain in our area that has a distribution center that services 250 stores. And this supermarket chain, it's widely known, has has a trained security force which is prepared for the event of a major emergency. [passage omitted] and the security force does train [passage omitted] in the event that there'll be some sort of a run on the distribution center. And I was wanting to ask wanted to ask Philip, if there, if he has heard of any other companies which have plans in place like this.
+Listening over AudioNet. My question - I don't have a question yet - but I want to tell you about a little something. There is a local regional supermarket chain in our area that has a distribution center that services 250 stores. And this supermarket chain, it's widely known, has has a trained security force which is prepared for the event of a major emergency. They have 15-foot perimeter fences around the entire distribution center. [passage omitted] and the security force does train the practice of automatic weapons in the event that there'll be some sort of a run on the distribution center. And I was wanting to ask wanted to ask Philip, if there, if he has heard of any other companies which have plans in place like this.
 
 [01:20:20] Philip Hoag:  
 No, that's very interesting, and I'd love to see some documentation on it. It doesn't surprise me in the least bit. But no, I'm sorry, I, I haven't seen anything like this elsewhere in the country. But it stands to reason, especially, I would imagine, if you investigated around the major population areas, you'd probably see similar situations.

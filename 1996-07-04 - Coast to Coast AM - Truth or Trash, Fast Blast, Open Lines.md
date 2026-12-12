@@ -822,7 +822,7 @@ Yes.
 How would you make a bat bomb?
 
 [00:44:39] Caller 20 (Bill):  
-Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, [passage omitted]
+Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, [passage omitted] over Japanese cities.
 
 [00:44:54] Art Bell:  
 Drop bats from B-29s?

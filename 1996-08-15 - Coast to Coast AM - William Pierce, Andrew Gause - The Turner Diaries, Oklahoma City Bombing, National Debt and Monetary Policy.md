@@ -452,7 +452,7 @@ Well, the folks who were fighting against the government in The Turner Diaries w
 Yes.
 
 [00:54:36] William Pierce:  
-[passage omitted]
+And the computers were in the basement of the FBI headquarters, [passage omitted]
 
 [00:54:42] Art Bell:  
 Actually, almost a Unabomber kind of message, really.

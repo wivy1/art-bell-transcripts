@@ -766,7 +766,7 @@ If we have you on as a guest, we would allow you to do that, but under normal ci
 Huh. Okay. Well, let me let me go on then with some of the things that I felt very was very neat within your the predictions, and that is in 1997, someone called in saying that New York was thought to be bombed, and I also have those same feelings. I looked. I got my information from the Bible. in fact, in Psalms, if you coincide the yearly events due to some of the things that go on, I feel very strongly, and yeah, it was the ninety sixth caller, in fact, which is this year ninety six. That's right. So, so they all line up. All
 
 [00:54:25] Art Bell:  
-Right. Well, very interesting. I will review your materials, and you never know-you might be guest material. If you were a terrorist, what target would you go after? Unfortunately, we are now in the era of terrorism, and we are going to be hit. We have been hit, and we will be hit again. [passage omitted] That's what you're trying to create. When terrorism, by its very nature, tries to scare people, [passage omitted] East of the Rockies, you're on the air. Hello.
+Right. Well, very interesting. I will review your materials, and you never know-you might be guest material. If you were a terrorist, what target would you go after? Unfortunately, we are now in the era of terrorism, and we are going to be hit. We have been hit, and we will be hit again. Now, the question is, what would you hit for maximum terror? That's what you're trying to create. When terrorism, by its very nature, tries to scare people, [passage omitted] There is no question about that. East of the Rockies, you're on the air. Hello.
 
 [00:55:49] Caller 14:  
 Hello.
