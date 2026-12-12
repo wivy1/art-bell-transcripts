@@ -192,7 +192,7 @@ All right. Now, said then that they found forty percent of the AIDS virus or the
 Well, it is the HIV envelope gene, the envelope gene surrounding the AIDS virus. So it does not give you AIDS. Obviously, it is not the complete AIDS virus. And to be any more specific than that, I'd have to refer you to them because it's really not my area of expertise.
 
 [00:34:58] Art Bell:  
-All right. [passage omitted] what then do you have?
+All right. If you took that, though, [passage omitted] what then do you have?
 
 [00:35:08] Joyce Riley:  
 Well, [passage omitted] then, that's my understanding. You get Mycoplasma incognitus, and what you get then is a disease that mimics the AIDS virus. It mimics it in many, many different ways. For instance, you first get the night sweats, the lymph node swelling, the rash, headache, inability to eat, nausea, and then it goes on to different other problems. But you see, this is where the person usually goes to the doctor and says, " I've got this horrible chronic fatigue, this horrible rash, I can't function, I don't feel well." And the doctor says, " Wow, I need to test you for AIDS." It happens universally.

@@ -551,7 +551,7 @@ That's correct. Now that's that's interesting. See, because most people don't kn
 I've got you. If AIDS ever became airborne, what would the result be?
 
 [00:39:55] Leonard G. Horowitz:  
-Well, again, it's hard to predict that. There are, you know, there's the incubation periods, and then AIDS itself is, I mean, it's not. It's a bloodborne pathogen, so it's a difficult virus to go through the air. But like I said to you, [passage omitted] and we have the documentation to prove, [passage omitted]
+Well, again, it's hard to predict that. There are, you know, there's the incubation periods, and then AIDS itself is, I mean, it's not. It's a bloodborne pathogen, so it's a difficult virus to go through the air. But like I said to you, [passage omitted] or like they did, and we have the documentation to prove, [passage omitted]
 
 [00:40:27] Art Bell:  
 In other words, you vector it.
