@@ -2,7 +2,7 @@
 **Date:** 1996-06-05  
 **Host:** Art Bell  
 **Guest:** Gerald Uelmen  
-**Topics:** O. J. Simpson Trial, Alaska Wildfire, Open Lines (Alternate Recording)  
+**Topics:** O. J. Simpson Trial, Alaska Wildfire, Open Lines  
 
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good morning, good evening, dependent on your time zone across all these many, from the Tahitian and Hawaiian island chains Eastward all the way over, all of us fly over the country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide, on the internet, this is coast to coast AM. Top o' the morning, everybody. USA Radio Network just reported: milk and cookies are more harmful, more likely to give you cancer than secondhand smoke. So, milk and cookies in all households obviously have got to go. Isn't that incredible? Milk and cookies. Had a few earlier today. All right, as promised, coming up here shortly, Professor Gerald Uelmen. who was O.J. Simpson's attorney, one of them, and lessons his book lessons from the trial, which I happen to think is a wonderful title, and we'll get to all of that shortly.
