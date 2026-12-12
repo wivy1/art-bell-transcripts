@@ -169,16 +169,16 @@ I think that's a beautiful name, and I wish you all the best. And I truly enjoy 
 [00:25:22] Art Bell:  
 Somebody just fast blasted me. She will come out with " Made in China" stamped on her butt.
 
-[00:25:28] Caller 3 (Allie):  
+[00:25:30] Caller 3 (Allie):  
 Happy Thanksgiving.
 
-[00:25:28] Art Bell:  
+[00:25:31] Art Bell:  
 And thank you very much for the call, hon.
 
-[00:25:31] Caller 3 (Allie):  
+[00:25:32] Caller 3 (Allie):  
 Okay, bye-bye.
 
-[00:25:32] Art Bell:  
+[00:25:36] Art Bell:  
 Oh boy, let's go here to the wildcard line and say hello. You're on the air.
 
 [00:25:42] Caller 4:  
