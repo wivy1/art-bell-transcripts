@@ -597,7 +597,7 @@ Yes. Yes. Yeah, they don't see the consequences of using them. The generation be
 I think your point is tremendously well taken, and I'll add to it a little bit. Thank you, dear. I think she's right. I think that this generation has forgotten the effects, and I'll tell you something. There are some truly beautiful women that I've admired. I'm a connoisseur. I love beautiful women, as you know. And I have seen some of them in recent years, last couple of years, totally screw themselves up. And I mean women who just were stunningly beautiful, who have gotten into either booze or cocaine, and they have, in a span of about two years, taken a face to die for, and aged it right in front of my eyes. And I'm talking, and I won't name them, but I'm talking about public people now, Hollywood types. And it's obvious. I mean, you look at this once beautiful face, and it is wasted, hollow, aged, with lines where there ought not be lines. Yet for years and years and years, and like the picture of Dorian Gray, in the last couple of years, they've just literally disintegrated in front of my eyes, and it is sad. So I think this young lady is absolutely correct. I think that this generation is experiencing what they considered to be the benefits of drugs without having seen the downside. So I think that's a very good answer to why suddenly it's all happening again.
 
 [01:00:35] Art Bell:  
-Good morning, everybody. I'm Art Bell from wherever you are. We're glad to have you along, and it sure is good to be back. Yes, live back from vacation. think second and third show back this week, right? Third. Hi, Art. Your Israeli-like policy toward terrorists is right on target. Israel has survived so long because of its quick, harsh response to aggressors. They learned long ago you treat terrorists like dogs. When a dog attacks, it's got to be disciplined immediately, or it doesn't get the message. Same is true with terrorists. You hit them ten times harder than they hit you. You make them sorry they ever thought about attacking you. It is what the Russians do, always have done, and still do. [passage omitted] He goes on. Bill Clinton doesn't strike me as the kind of president that would could act with that kind of decisiveness. I have no doubt that Bob Dole would be that kind of president. With terrorism becoming more common on our soil, voters ought to take that into account come November. Scott in Butte Creek Farm, Oregon. Yes, Scott. I would tend to agree. I'm not certain about what Bob Dole would do, I think it's more likely he would act with that kind of decisiveness than would our current president. I can sure as hell tell you what I'd do, and I wouldn't hesitate for a second. Anyway, back to it in a moment. Well, here's another one, Art. It was reported on the news tonight. Reason for sending the wreckage to NASA was for it to be studied by those who investigated the Challenger explosion. That is true, of course. But I think the move toward NASA also is to help nail down the possibility of a missile. I would say, in from my way of thinking now, a missile is more probable than a bomb. It could still be either one. And my conclusion about what we should do is the same, regardless of which it is. And as far as I'm concerned, we just need to go get take care of business when we determine who did this. If a nation is behind it, then, as far as I'm concerned, we're at war. This is an act of war. This is not a crime, as we think of domestic crimes. In my opinion, shouldn't be handled by the courts and the judges and the appeal system. This is an act of war, and it should be responded to as an act of war is responded to by any nation acting unilaterally. You know what I mean? East of the Rockies, you're on the air. Hello.
+Good morning, everybody. I'm Art Bell from wherever you are. We're glad to have you along, and it sure is good to be back. Yes, live back from vacation. think second and third show back this week, right? Third. Hi, Art. Your Israeli-like policy toward terrorists is right on target. Israel has survived so long because of its quick, harsh response to aggressors. They learned long ago you treat terrorists like dogs. When a dog attacks, it's got to be disciplined immediately, or it doesn't get the message. Same is true with terrorists. You hit them ten times harder than they hit you. You make them sorry they ever thought about attacking you. It is what the Russians do, always have done, and still do. The Russians had some of their people being held a long time ago, and what they did was collect up some of the people responsible and the relatives of those - and I'm not saying we should do that - and, I think, shipped some of their body parts off to those who committed the act as a message, and it did get through. He goes on. Bill Clinton doesn't strike me as the kind of president that would could act with that kind of decisiveness. I have no doubt that Bob Dole would be that kind of president. With terrorism becoming more common on our soil, voters ought to take that into account come November. Scott in Butte Creek Farm, Oregon. Yes, Scott. I would tend to agree. I'm not certain about what Bob Dole would do, I think it's more likely he would act with that kind of decisiveness than would our current president. I can sure as hell tell you what I'd do, and I wouldn't hesitate for a second. Anyway, back to it in a moment. Well, here's another one, Art. It was reported on the news tonight. Reason for sending the wreckage to NASA was for it to be studied by those who investigated the Challenger explosion. That is true, of course. But I think the move toward NASA also is to help nail down the possibility of a missile. I would say, in from my way of thinking now, a missile is more probable than a bomb. It could still be either one. And my conclusion about what we should do is the same, regardless of which it is. And as far as I'm concerned, we just need to go get take care of business when we determine who did this. If a nation is behind it, then, as far as I'm concerned, we're at war. This is an act of war. This is not a crime, as we think of domestic crimes. In my opinion, shouldn't be handled by the courts and the judges and the appeal system. This is an act of war, and it should be responded to as an act of war is responded to by any nation acting unilaterally. You know what I mean? East of the Rockies, you're on the air. Hello.
 
 [01:04:16] Caller 9 (Jim):  
 Hi, this is Jim from Houston.
@@ -746,17 +746,14 @@ Well, we don't. Well, then I'm all for giving them their wish, but not with the 
 [01:10:10] Caller 11 (John):  
 Then they will have to take care of the families.
 
-[01:10:12] Unknown Speaker 1:  
-That
+[01:10:12] Art Bell:  
+That... Well, we don't know.
 
-[01:10:13] Art Bell:  
-Well, we don't know.
-
-[01:10:14] Unknown Speaker 2:  
-No,
+[01:10:14] Caller 11 (John):  
+The children, mothers and fathers.
 
 [01:10:15] Art Bell:  
-I don't know. No, no, no, no, no.
+No, I... No, no, no, no, no, no, no.
 
 [01:10:17] Caller 11 (John):  
 And those who say that Clinton wouldn't do it.
@@ -924,25 +921,16 @@ Yeah.
 But your other caller had hit it right on the head too with with with the idea about the the high school. When I went to high school, it was easier to go out and buy a bag of marijuana than it was to to buy a buy a six pack of beer. you know, and it's. I think it's going to come down to that too. A lot more kids are going to start smoking if they if they go and if they go and make this a prescription only thing.
 
 [01:19:39] Art Bell:  
-Think of it. If they do that, even you know, rolling papers that were traditionally used generally for rolling joints, marijuana, they would be completely illegal because once once tobacco is in essence illegal without prescription, then there is no reason at
-
-[01:19:57] Caller 14:  
-All.
-
-[01:19:58] Art Bell:  
-There's no reason at all then to have no
+Think of it. If they do that, even you know, rolling papers that were traditionally used generally for rolling joints, marijuana, they would be completely illegal because once once tobacco is in essence illegal without prescription, then there is no reason at all. There's no reason at all then to have them.
 
 [01:20:00] Caller 14:  
-Reason even to
-
-[01:20:00] Unknown Speaker 3:  
-Have them. That's
+Yeah, there's no reason even to have them.
 
 [01:20:01] Art Bell:  
-Right.
+That's right.
 
-[01:20:01] Caller 14:  
-Yeah, I can I can see where all this might be going.
+[01:20:02] Caller 14:  
+Hmm. Huh? Well, yeah, I can see where all this might be going.
 
 [01:20:07] Art Bell:  
 So can I.
@@ -960,7 +948,7 @@ Yeah.
 Because they have not behaved well. They have literally slashed and burned the the entire budget for fighting drugs. I mean, about eighty percent of it. It's outrageous, shameful, even. That, however, is not the totality of the reason why people are using. Once again, we'll be back.
 
 [01:21:20] Art Bell:  
-Good morning. We're back, and it's good to be here. We are discussing two, maybe three topics this morning. I had a guest scheduled, Doctor Hurtak, and he will be here next week. We've offset that because of the breaking news concerning Flight 800. And I will burden you only once more because there are stations joining us at this hour briefly with the outline of our discussion. The news is that something called PETN, PETN, a chemical used in plastic, has been found on a piece of the wreckage. [passage omitted] In addition, some parts of the aircraft had been sent without explanation to NASA, the space administration, to examine. Don't forget, there were about a hundred eyewitnesses that saw something rise to this aircraft before it blew up. Now, there are several ways to look at this. One is that the U.S. somehow brought it down by mistake. I tend to dismiss this possibility because, a, we track missiles with this kind of capability very carefully. B, it would require a massive cover-up on the part of our military and our investigative agencies, and I don't believe that. So I tend to dismiss, not entirely, but dismiss the possibility that the U.S. brought it down by accident. Therefore, I think it is one of two things, and both are terrorist actions: either it was domestic terrorism or foreign. Either it was a small cell acting independently, unlikely now with this revelation, or it was a cell backed by a foreign government with foreign money, which is probably the highest likelihood. Either way, as far as I am concerned, this is an act of war. Whether it be civil or foreign, it's an act of war. This transcends what I would call a crime. This, in my estimation, is not a crime in the sense that we should identify and then arrest and put through the normal justice system those individuals responsible. Not that kind of a crime. This is an act of war, and when we find those responsible, we should do as Israel does and take them out-an executive order to just simply take them out. Goodbye, good night. You're dead. That's it. Now I know we are the U.S. and we don't do that kind of thing, but we should. In this case, we should. I'm sorry, but I don't view this as a traditional crime worthy of consideration by 12, 12 jurors, and then the full appeal system and all the rest of that. I'm sorry, and I know it sounds wrong, but to hell with that.When we find them, let's dust them. Is that too rough for you? That's my line of thinking. You may recall again, a hundred witnesses saw something going up to that plane. You may recall a couple of military pilots who said, without ambiguity, that this was a missile. And I think with the evidence we have now, that it's ever more likely. So we are discussing that. That's one. The other is this drug thing. And here we've got the worst news in three decades. Three decades about drugs, every category of drugs, up to pandemic proportions, as it was 30 years ago. The use of cocaine up 166 percent over the last year, and and we've got an administration's going after cigarettes. They're going to make cigarettes a controlled drug. Well, that's going to help. This administration slashed and burned the budget to fight drugs, and I mean slashed and burned. They deserve some blame for what's going on. Not all the blame, not by a long shot. Maybe not even the majority, but they sure as hell didn't help.A young lady called in the first, or was it the second hour of the show? I don't know. Said, " I think what's going on, and I think she's dead right, is that people have forgotten about what drugs do. That's why they're using them again because it feels good. Because this is a very instant gratification generation, which means that we're probably in more trouble than we were thirty years ago. There is no genetic memory about what drugs do. That's really why people stopped using them. I said this to the earlier audience, and I'll say it one more time, and then I won't repeat it. But you know, there are. I'm very much appreciative of the female form, and there are a lot of starlets and stars, beautiful young ladies that I have seen in Hollywood. That, much like the the picture of Dorian Gray, whether it's through alcohol, or speed, or cocaine use, have destroyed themselves. I've watched it happen. I could name them, but I'm not going to. It's not necessary. Faces that were beautiful, faces to die for, that have wrinkled up, aged before their years, gum lines receding, wrinkles setting in, a very hollow look. You've seen it.I bet you've seen it. If you're old enough to remember, you've seen it. Even if you paid careful attention these days, you've seen it. But this generation-and this is really why there's a lot of increased drug use-they don't know. They don't remember. They weren't around for last time, and about the right amount of time has gone by-about 30 years. There is no genetic memory. So, in other words, here we go again. The drug problem is back, and I think it's going to be worse this time. And what is the response of this administration? To go after cigarettes. Great.All right, back to it. We go east of the Rockies. You're on the air. Hi.
+Good morning. We're back, and it's good to be here. We are discussing two, maybe three topics this morning. I had a guest scheduled, Doctor Hurtak, and he will be here next week. We've offset that because of the breaking news concerning Flight 800. And I will burden you only once more because there are stations joining us at this hour briefly with the outline of our discussion. The news is that something called PETN, PETN, a chemical used in plastic, has been found on a piece of the wreckage. Now, the piece of wreckage found would indicate that this explosion occurred on Flight 800 between rows 15 and 25. Not far, I guess, from the center of the aircraft. PETN is used in military explosives, primarily used, I guess, by the military. I've got an article on it here. It's very, very powerful, much more powerful than TNT. It, I think, increases the likelihood this was a missile that took down this aircraft. In addition, some parts of the aircraft had been sent without explanation to NASA, the space administration, to examine. Don't forget, there were about a hundred eyewitnesses that saw something rise to this aircraft before it blew up. Now, there are several ways to look at this. One is that the U.S. somehow brought it down by mistake. I tend to dismiss this possibility because, a, we track missiles with this kind of capability very carefully. B, it would require a massive cover-up on the part of our military and our investigative agencies, and I don't believe that. So I tend to dismiss, not entirely, but dismiss the possibility that the U.S. brought it down by accident. Therefore, I think it is one of two things, and both are terrorist actions: either it was domestic terrorism or foreign. Either it was a small cell acting independently, unlikely now with this revelation, or it was a cell backed by a foreign government with foreign money, which is probably the highest likelihood. Either way, as far as I am concerned, this is an act of war. Whether it be civil or foreign, it's an act of war. This transcends what I would call a crime. This, in my estimation, is not a crime in the sense that we should identify and then arrest and put through the normal justice system those individuals responsible. Not that kind of a crime. This is an act of war, and when we find those responsible, we should do as Israel does and take them out-an executive order to just simply take them out. Goodbye, good night. You're dead. That's it. Now I know we are the U.S. and we don't do that kind of thing, but we should. In this case, we should. I'm sorry, but I don't view this as a traditional crime worthy of consideration by 12, 12 jurors, and then the full appeal system and all the rest of that. I'm sorry, and I know it sounds wrong, but to hell with that.When we find them, let's dust them. Is that too rough for you? That's my line of thinking. You may recall again, a hundred witnesses saw something going up to that plane. You may recall a couple of military pilots who said, without ambiguity, that this was a missile. And I think with the evidence we have now, that it's ever more likely. So we are discussing that. That's one. The other is this drug thing. And here we've got the worst news in three decades. Three decades about drugs, every category of drugs, up to pandemic proportions, as it was 30 years ago. The use of cocaine up 166 percent over the last year, and and we've got an administration's going after cigarettes. They're going to make cigarettes a controlled drug. Well, that's going to help. This administration slashed and burned the budget to fight drugs, and I mean slashed and burned. They deserve some blame for what's going on. Not all the blame, not by a long shot. Maybe not even the majority, but they sure as hell didn't help.A young lady called in the first, or was it the second hour of the show? I don't know. Said, " I think what's going on, and I think she's dead right, is that people have forgotten about what drugs do. That's why they're using them again because it feels good. Because this is a very instant gratification generation, which means that we're probably in more trouble than we were thirty years ago. There is no genetic memory about what drugs do. That's really why people stopped using them. I said this to the earlier audience, and I'll say it one more time, and then I won't repeat it. But you know, there are. I'm very much appreciative of the female form, and there are a lot of starlets and stars, beautiful young ladies that I have seen in Hollywood. That, much like the the picture of Dorian Gray, whether it's through alcohol, or speed, or cocaine use, have destroyed themselves. I've watched it happen. I could name them, but I'm not going to. It's not necessary. Faces that were beautiful, faces to die for, that have wrinkled up, aged before their years, gum lines receding, wrinkles setting in, a very hollow look. You've seen it.I bet you've seen it. If you're old enough to remember, you've seen it. Even if you paid careful attention these days, you've seen it. But this generation-and this is really why there's a lot of increased drug use-they don't know. They don't remember. They weren't around for last time, and about the right amount of time has gone by-about 30 years. There is no genetic memory. So, in other words, here we go again. The drug problem is back, and I think it's going to be worse this time. And what is the response of this administration? To go after cigarettes. Great.All right, back to it. We go east of the Rockies. You're on the air. Hi.
 
 [01:29:37] Caller 15:  
 Hello. Hi there. How's it going?
@@ -1032,16 +1020,13 @@ Chupacabra.
 Chupacabra.
 
 [01:31:01] Caller 15:  
-There
-
-[01:31:02] Unknown Speaker 4:  
-You
+There you go.
 
 [01:31:02] Art Bell:  
-Go. See, I can't. I can't quite get it, but I'll work on it. All right. A
+See, I can't quite get it, but I'll work on it. All right.
 
 [01:31:05] Caller 15:  
-Little practice.
+A little practice.
 
 [01:31:05] Art Bell:  
 Uh huh.
@@ -1454,20 +1439,17 @@ Of her friends were involved drugs, and I think that's probably a modest estimat
 [01:57:06] Art Bell:  
 Really.
 
-[01:57:06] Unknown Speaker 5:  
-And
-
-[01:57:07] Caller 21 (Beth):  
-And that has not changed. I'm just an average teacher. Do
+[01:57:06] Caller 21 (Beth):  
+And that has not changed. I'm just an average teacher, and I think...
 
 [01:57:12] Art Bell:  
-You do you teach now?
+Do you teach now?
 
 [01:57:14] Caller 21 (Beth):  
-Yes,
+Yes, uh-huh.
 
 [01:57:14] Art Bell:  
-I do teach now. As you look out over your class, what do you teach?
+You do teach now. As you look out over your class, what do you teach?
 
 [01:57:19] Caller 21 (Beth):  
 Language
@@ -1530,57 +1512,51 @@ I don't know that Ronald Reagan was the the replacement for prayer in school, th
 No, that I mean that too, and kids and and parents teaching their kids the basics and and and yeah, abdicating responsibility. I agree with that also. It is a number of factors, but I still say the key factor is spiritual because I was a total pothead in high school. I mean, I smoked. I was in half. Half of high school was a cloud for me. But one day I said yes to Jesus Christ. I never smoked another joint in my life. Have no desire to. Never wanted to. So I mean, you know, we can sit here and talk about all these things. I'm telling you what worked for me, and I, you know, God just does something for you that I can't explain. But He can help you through all kinds of things. You, you may. It doesn't matter what the temptation is. If you just, we just sometimes you just got to, even if you don't know God, just ask God for help, and it's amazing what can happen.
 
 [02:03:38] Art Bell:  
-All right, sir. I appreciate the perspective, and I am absolutely certain that for many of the faith, it does work. However, again, I would argue that even even after the prayer came out of the schools, just with the the school of hard knocks, just with the reality of what drugs were doing, a lot of people could see it. They went through it. They saw it. They said, " The hell with this." They stopped doing it. Demand dropped. Demand dropped. And for a long time, people weren't doing drugs this way. And now, all of a sudden, just like then, we're right back where we started from. Like Maxine said, we are. We're right back where we started from. I mean, here it is, thirty years ago. Again, there's no genetic memory.This is maybe this is something that has to be learned and relearned and relearned and relearned again and again and again. Forget the law business for a minute. Forget the laws. You know what drugs do to people. Do we have to see it again and again and again and go through this cycle forever? First time caller line, you're on the air.
+All right, sir. I appreciate the perspective, and I am absolutely certain that for many of the faith, it does work. However, again, I would argue that even even after the prayer came out of the schools, just with the the school of hard knocks, just with the reality of what drugs were doing, a lot of people could see it. They went through it. They saw it. They said, " The hell with this." They stopped doing it. Demand dropped. Demand dropped. And for a long time, people weren't doing drugs this way. And now, all of a sudden, just like then, we're right back where we started from. Like Maxine said, we are. We're right back where we started from. I mean, here it is, thirty years ago. Again, there's no genetic memory.This is maybe this is something that has to be learned and relearned and relearned and relearned again and again and again. Forget the law business for a minute. Forget the laws. You know what drugs do to people. Do we have to see it again and again and again and go through this cycle forever? First time caller line, you're on the air. Hi.
 
-[02:04:53] Unknown Speaker 7:  
-Hi.
-
-[02:04:54] Caller 23 (David):  
-Good morning, Art Bell. This is David Honolulu.
+[02:04:54] Caller 23 (Dave):  
+Good morning, Art Bell. This is Dave in Honolulu, Hawaii.
 
 [02:04:56] Art Bell:  
 Yes, sir.
 
-[02:04:57] Caller 23 (David):  
+[02:04:57] Caller 23 (Dave):  
 Well, here lately we've had even the police have reported we've had a lot of Mexicans come moving in. Drug use has gone up rampantly, and we now have gangs all over, really, really bad. And the freeway signs look like they did in look like they do in Los Angeles. We we never had that before. In the last eighteen months or the twenty four months, it's unbelievable the graffiti that's showing up all over the beautiful island.
 
 [02:05:22] Art Bell:  
 Well, I guess Hawaii is not by itself. It's perhaps lagging a little bit, but here in the continental U.S., it's even worse.
 
-[02:05:35] Caller 23 (David):  
+[02:05:35] Caller 23 (Dave):  
 Yeah, I know. I when I go to Los Angeles or San Diego or just about any big city, it's just unbelievable. I think what we might have to do is legalize some of the lesser drugs like marijuana, and we have to start cracking down on these gangs. And whether we like a particular brand of religion or not, you know, it does have an effect of of helping people.
 
 [02:05:59] Art Bell:  
 Sure, it does, but but you can't mandate that. No,
 
-[02:06:04] Caller 23 (David):  
+[02:06:04] Caller 23 (Dave):  
 But we could put prayer back in the schools. I mean, we put condoms in the schools. I don't really see. I don't go to church myself, so and I do believe in God, but I don't believe in some of this far out religion. You know, some of the. But what I'm saying is, I don't really see that prayer hurts. I mean, you know, we've got guns in schools and condoms. Why can't we have
 
 [02:06:23] Art Bell:  
 Prayer?
 
-[02:06:24] Caller 23 (David):  
+[02:06:24] Caller 23 (Dave):  
 The Bible, yeah.
 
 [02:06:25] Art Bell:  
-No, it's a it's a it's a good argument. It's a good argument.
+No, it's a good argument. It's a good argument. I...
 
-[02:06:29] Unknown Speaker 8:  
-I.
-
-[02:06:30] Caller 23 (David):  
+[02:06:30] Caller 23 (Dave):  
 I'm sorry, sir.
 
 [02:06:31] Art Bell:  
 No, we've got a little delay here. Go ahead.
 
-[02:06:34] Caller 23 (David):  
+[02:06:34] Caller 23 (Dave):  
 Yeah, I'm sorry. You know, I noticed reading Bill Gates's book, The Road Ahead. You know, he's mentioning or indicating in there that we're going to have cameras pretty soon under every streetlight, and here on some of our streets, Copalani Boulevard, Kalanihanioli. Some of these big streets, the Nemus Highway. We already have cameras, and a lot of the big businesses and new buildings that have gone up, big high rises. They have charge-coupled device cameras, very tiny cameras, the size of your fingernail that you can't see. Sure. And we are getting into a society where we don't trust each other, where drugs are rampant, where gangs are rampant, and we're watching each other. And pretty soon, all of our.
 
 [02:07:11] Art Bell:  
 But we're not paranoid. We have good reason to be doing
 
-[02:07:15] Caller 23 (David):  
+[02:07:15] Caller 23 (Dave):  
 That. But we are going to be paranoid because pretty soon, just like the animals out on the savanna that have to keep their head on a swivel all the time looking for the the other beasts, the lions or whatever that's going to eat you, we're doing the same thing with the criminals, and then pretty soon we're doing the same thing with the government agencies watching us-the federal, the state, local-you know-all types of agencies-and it's either some drive-by shooting. We're starting to have drive-by shootings here that we've never had before. Hostage situations that we've never had
 
 [02:07:42] Art Bell:  
@@ -1998,10 +1974,10 @@ Yes, this Art?
 It is. Where are you?
 
 [02:33:54] Caller 30 (Chief Full of Reality and Humor):  
-I'm in
+Oh, I'm in St. Louis.
 
 [02:33:55] Art Bell:  
-St. Louis. St. Louis, yes sir.
+St. Louis, yes, sir.
 
 [02:33:56] Caller 30 (Chief Full of Reality and Humor):  
 Yeah, my nickname is Chief Full of Reality and Humor, and I've been wanting to call you up and tell you about some of the things I know about legal drugs and illegal drugs.
