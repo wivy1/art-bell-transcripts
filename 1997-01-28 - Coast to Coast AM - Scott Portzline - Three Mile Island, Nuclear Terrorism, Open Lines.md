@@ -44,7 +44,7 @@ Sure. I could go into a great deal of technical analysis,
 But now keep it so we can understand it. But in other words, the chronology of the accident, how it proceeded.
 
 [00:10:33] Scott Portzline:  
-[passage omitted] the reactor.
+Right. I'll give you the condensed version. At four o'clock in the morning, was a sign of first trouble when the turbine tripped because of a loss of flow through the secondary system. There's three loops of coolant actually in a nuclear reactor, and very rapidly the reactor trips. Eight seconds after this stoppage in the flow, a relief valve sits on top of the reactor, and that opened up, allowing steam, which is radioactive, and the radioactive coolant, literally, to flow out of the reactor core, and that is supposed to shut. But this valve fails to shut, and so we have a release going on. It's called a loss of coolant accident, and all the coolant is coming out of this relief valve that sits on top of the reactor.
 
 [00:11:23] Art Bell:  
 So in other words, if I've got this straight, a valve that should have closed instead remained open. The coolant escaped, and that caused the first trip. In other words, an automatic shutdown of the turbine. Is that correct?
@@ -56,13 +56,13 @@ Well, the trip caused the pressure to go up in the reactor. The trip of the turb
 Happened. What caused the turbine to trip?
 
 [00:11:50] Scott Portzline:  
-[passage omitted]
+The blockage of flow in a system called the condensate polisher system. It's a filter system, and they were having some trouble with that and trying to unclog it for the previous twelve hours.
 
 [00:12:03] Art Bell:  
 Okay, so that tripped, then that caused the coolant problem.
 
 [00:12:09] Scott Portzline:  
-[passage omitted]
+Yes, that when that trips, then you have a blockage of flow. The secondary loop, which includes the turbine, that stops the reactor. Pressure goes up. It scrams automatically because things are starting to go haywire, and that's when the relief valve opens, starting the accident.
 
 [00:12:25] Art Bell:  
 Okay, so we start to lose coolant. At that point, the reactor should have been scrambling, shouldn't it? In other words, shutting itself down.
@@ -74,13 +74,13 @@ Yes, and it was, but the temperatures are so high, and the nuclear reaction cont
 Okay. All right. So then, where was the danger? It should have, in an hour and a half, safely shut down, right?
 
 [00:13:03] Scott Portzline:  
-[passage omitted]
+Right. Well, they lost the ability to feed it emergency feed water, and the reason that happened was emergency feed water valves were closed. They still don't know why those valves were closed. In fact, they still don't know for sure why the condensing polisher system failed, which led to the turbine trip and so forth.
 
 [00:13:25] Art Bell:  
-[passage omitted]
+Right. So the valves that should put emergency cooling water in. We're close, and they couldn't get any cooling water to it, so the scram sequence was now blown completely, and this reactor was beginning to do what? Get hotter and hotter and hotter. What?
 
 [00:13:44] Scott Portzline:  
-[passage omitted]
+Yes, very rapidly. The pressure goes up, the temperature goes up. You're losing your cooling out the top, so you're having steam voids appearing in the system and through the piping, and now you can't even pump water because you have voids where there's steam. You can't pump steam, and you can't pump vacuum, and you can't pump air.
 
 [00:14:05] Art Bell:  
 What are the reactor people doing while all this is going on? The personnel?
@@ -89,10 +89,10 @@ What are the reactor people doing while all this is going on? The personnel?
 Well, they're confused. In fact, they're so confused. I would hate to have been a reactor operator on that day. you would have had to want to run home because nothing made sense. Your control panel was giving you certain information that was incorrect and inaccurate. Their manuals on how to take the reactor down during this process didn't describe the situation that they were seeing, and nothing they knew to do was helping. They'd adjust something, think they have it under control, and 15 minutes later, be the exact opposite or just going haywire again. So they had a great deal of trouble, especially during the first few hours, understanding what was happening.
 
 [00:14:49] Art Bell:  
-[passage omitted]
+Well, wouldn't physical observation have helped? In other words, didn't they have cameras placed? Couldn't they see this cooling water flowing out where it should not have been. Didn't they know those valves that were closed were closed?
 
 [00:15:06] Scott Portzline:  
-[passage omitted]
+It took eight minutes until they discovered that the valves were closed, and that happened by luck. That a man coming in early to work walked right over to that panel and saw that the emergency feedwater valves were closed. So he opened them immediately, but did not tell anybody that he had opened them. If he had communicated that, or they had understood that, it would have helped them analyze part of what was going wrong.
 
 [00:15:35] Art Bell:  
 Would those valves under all normal conditions be open?
@@ -104,13 +104,13 @@ They're required to be open.
 Required to be open. So that means somebody had to shut them.
 
 [00:15:47] Scott Portzline:  
-[passage omitted]
+Yes, they did conclude that they had to been shut by a human and not from a control panel and not automatically.
 
 [00:15:56] Art Bell:  
 Uh huh. So in all the years, while the plant is operational, so that I've got this straight in my mind, those valves would absolutely always be open.
 
 [00:16:09] Scott Portzline:  
-[passage omitted]
+Yes, unless there's a test going on and you are required to sign a piece of paper saying you're closing them at what time and again when you open them.
 
 [00:16:19] Art Bell:  
 I know they keep or they should keep very careful records at a nuclear power plant, right? Yes. So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test.
@@ -134,7 +134,7 @@ Yes.
 Is that what was beginning?
 
 [00:17:45] Scott Portzline:  
-Oh, absolutely. In fact, it wasn't until oh, I'd say four or five years ago that one of the laboratories in Idaho that works with nuclear discovered that we were saved by good fortune or luck, if you want to call it that, because the fuel started to melt at the top of the core. [passage omitted] And we had a situation where nobody knew for years that the fuel was melting on the bottom of the core. I think more than 50 percent of that core collapsed to the bottom of the reactor, [passage omitted] and it would have been just a terrible instantaneous catastrophe at that point.
+Oh, absolutely. In fact, it wasn't until oh, I'd say four or five years ago that one of the laboratories in Idaho that works with nuclear discovered that we were saved by good fortune or luck, if you want to call it that, because the fuel started to melt at the top of the core. The water level is below the fuel. It's heating up to over 5,000 degrees, and it starts to melt. The control rods and the fuel rods burst open, and the fuel pellets literally have become molten and fall to the bottom of the core. The fuel melted not only once, but it melted the second time when it reached the bottom of the reactor, and it has rumbled in such a geometric formation that the proximity allowed another nuclear chain reaction to spark. And we had a situation where nobody knew for years that the fuel was melting on the bottom of the core. I think more than 50 percent of that core collapsed to the bottom of the reactor, and what happened was a vacuum of air and steam. Well, steam wouldn't be a vacuum. I guess air wouldn't either. But you had vacuum and steam voids between the molten fuel and the stainless steel reactor, and that prevented the fuel from melting through the steel of the reactor and onto the basement floor. And hitting the water that's now drained out on the reactor floor would have had tremendous steam flashes, an over pressurization of the reactor building, which could lead to loss of containment or even an explosion of a steam nature, and it would have been just a terrible instantaneous catastrophe at that point.
 
 [00:19:30] Art Bell:  
 Well, actually, I would like to know what would have occurred had that occurred, and we'll ask you about that. I'm not sure anybody really knows, but I guess they have studied such a possibility. We're talking with Scott Portzline, who has testified before many people who wanted to know about this kind of thing, and now you about Three Mile Island, about what really happened at Three Mile Island. There'll be more of it in a moment.
@@ -179,7 +179,7 @@ Yeah, and then some would linger for up to a year.
 Could that still happen today?
 
 [00:23:51] Scott Portzline:  
-Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, [passage omitted] Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
 
 [00:24:24] Art Bell:  
 You lose the wires, you lose the control.
@@ -278,13 +278,13 @@ Well, there was the next question, and I hesitate to ask you publicly, but since
 It's
 
 [00:31:42] Scott Portzline:  
-Very simple. [passage omitted] And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
+Very simple. Using publicly available documents, I could formulate a dozen different plans. Some of them with stealth, some of them with commandos, others with bombs. But maybe the simplest one to do would be to disable the diesel generators and to take down the off-site power supply lines to the plant. And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
 
 [00:32:16] Art Bell:  
 Insiders.
 
 [00:32:16] Scott Portzline:  
-[passage omitted]
+And so diesel generators have been sabotaged in the past. And if you lose the diesel generator system and the off-site power supply system, you now have no electricity
 
 [00:32:26] Art Bell:  
 To
@@ -293,13 +293,13 @@ To
 Control your plant.
 
 [00:32:30] Art Bell:  
-[passage omitted]
+What about a more violent approach? For example, in Lebanon, the truck bomb was used to great effect and blew the hell out of a building from quite a distance. I wonder what that size of a bomb in a truck would have done to a containment.
 
 [00:32:47] Scott Portzline:  
-[passage omitted]
+Yes, in some plants, the containment might remain intact at Three Mile Island. That had to be designed to withstand the impact of a 747. But at other nuclear plants around the country, the Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable-sized charge, that is to say, a truck bomb, at large setback distances. In fact, greater than the protected area for most plants.
 
 [00:33:28] Art Bell:  
-[passage omitted]
+Suppose I had an armor-penetrating missile, something designed to kill a tank, say, which unfortunately these sorts of things are available to people who look for them. Would that penetrate a containment?
 
 [00:33:47] Scott Portzline:  
 I don't know enough about the weaponry, but I have been told that it could.
@@ -308,25 +308,25 @@ I don't know enough about the weaponry, but I have been told that it could.
 It would be very difficult for a terrorist, short of a biological attack, to kill that many people with any sort of conventional bomb. But here we've got all of these nuclear plants just sitting there, waiting. What should be done?
 
 [00:34:12] Scott Portzline:  
-Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of on blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. [passage omitted]
+Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of on blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. And so what we have at Three Mile Island, which is one of the smallest plants in the country, you could still drive a truck bomb through the north gate, past the vehicle barrier, which is open 50% of the day.
 
 [00:35:00] Art Bell:  
 Good Lord.
 
 [00:35:00] Scott Portzline:  
-[passage omitted]
+You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism so that's http pages.prodigy.com slash nuclear terrorism you can see a picture of the gate you could drive the truck bomb within about 75 feet
 
 [00:35:30] Art Bell:  
 Oh boy
 
 [00:35:31] Scott Portzline:  
-[passage omitted]
+Of the use of the spent fuel pool and if you detonated a truck bomb from that site of sufficient size you would have a terrible catastrophe
 
 [00:35:43] Art Bell:  
 What would you have
 
 [00:35:45] Scott Portzline:  
-[passage omitted]
+Well you would have tons of spent fuel literally boiling the water dry and then releasing radioactivity into the air that would all take place within a few hours if not immediately depending on what is that fuel?
 
 [00:36:01] Art Bell:  
 Is that plutonium?
@@ -344,13 +344,13 @@ You know 240.
 So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
 
 [00:36:28] Scott Portzline:  
-[passage omitted]
+Well, yeah, the caches are out farther from the plant than even the protected area in some cases. It's an attractive target, I'm afraid.
 
 [00:36:40] Art Bell:  
 Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas or what they already know about this?
 
 [00:37:15] Scott Portzline:  
-Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. [passage omitted] The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, it wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to say that the information I had given them was accurate. They were familiar with me from my testimonies and that they would seriously consider activating the plan. They did not do it.
+Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. They did a nighttime mock assault on an electrical substation at their training camp. The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, it wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to say that the information I had given them was accurate. They were familiar with me from my testimonies and that they would seriously consider activating the plan. They did not do it.
 
 [00:38:37] Art Bell:  
 They didn't do it.
@@ -386,7 +386,7 @@ Okay. The clips that I have are other testimonies, but that's what we'll do.
 All right. Good, Scott. We'll be right back. Stay right where you are, everybody. Scott Portzline is my guest. We're talking about things nuclear, things not so nice. Stay right where you are.
 
 [00:41:26] Art Bell:  
-My guest is Scott Portzline from Harrisburg, Pennsylvania. He has been investigating the accident question mark We'll treat it fairly at Three Mile Island for many, many years, ever since it has occurred. He has testified about it before the NRC. He has testified before the the U.S. Senate in Pennsylvania, not U.S. Senate, but the Pennsylvania Senate. And I'm reading now from his website, [passage omitted] Reading from his, the threat of nuclear terrorism most often brings images of a city totally flattened and incinerated by a nuclear bomb. While the press continues to focus on the problems associated with stolen weapons-grade nuclear materials, particularly those originating from the former Soviet Union, the greater threat may actually be an attack against a nuclear power plant. Terrorists would be able to skip the formidable task of assembling or stealing a nuclear bomb. There are more than a few terrorist experts who believe that a nuclear power plant will be successfully assaulted before terrorists ever have the ability to deliver a nuclear weapon. Considering the fact that a nuclear plant houses more than a thousand times, I said a thousand times, the radiation has released in an atomic burst. The magnitude of a single attack could reach beyond one hundred thousand deaths and the immediate loss of tens of billions of dollars, the land and properties destroyed, your insurance will not cover it. By the way, would remain useless for decades, and would become a stark monument reminding the world of the terrorist ideology. And that's just a portion of what's on his website. I suggest you go take a look. [passage omitted] Back now to Scott Portzline. Scott, here. just theoretically, if everything had gone instead of in a lucky direction, but it had gone wrong, and there had been a full meltdown through the containment, what would have happened?
+My guest is Scott Portzline from Harrisburg, Pennsylvania. He has been investigating the accident question mark We'll treat it fairly at Three Mile Island for many, many years, ever since it has occurred. He has testified about it before the NRC. He has testified before the the U.S. Senate in Pennsylvania, not U.S. Senate, but the Pennsylvania Senate. And I'm reading now from his website, and you can get there by going to my website. We've got a link up there right now, and if you want to see an oh my god photograph, there is a barrier gate. You've got to see that photograph. Trust me, you go up to my website, you'll see a link right over to his. Reading from his, the threat of nuclear terrorism most often brings images of a city totally flattened and incinerated by a nuclear bomb. While the press continues to focus on the problems associated with stolen weapons-grade nuclear materials, particularly those originating from the former Soviet Union, the greater threat may actually be an attack against a nuclear power plant. Terrorists would be able to skip the formidable task of assembling or stealing a nuclear bomb. There are more than a few terrorist experts who believe that a nuclear power plant will be successfully assaulted before terrorists ever have the ability to deliver a nuclear weapon. Considering the fact that a nuclear plant houses more than a thousand times, I said a thousand times, the radiation has released in an atomic burst. The magnitude of a single attack could reach beyond one hundred thousand deaths and the immediate loss of tens of billions of dollars, the land and properties destroyed, your insurance will not cover it. By the way, would remain useless for decades, and would become a stark monument reminding the world of the terrorist ideology. And that's just a portion of what's on his website. I suggest you go take a look. And as I said, he referred to a photograph of a barrier called the North Gate, and it says, Why won't this NRC-approved vehicle barrier prevent a terrorist truck bomb attack? And we will ask that in a moment. Back now to Scott Portzline. Scott, here. just theoretically, if everything had gone instead of in a lucky direction, but it had gone wrong, and there had been a full meltdown through the containment, what would have happened?
 
 [00:44:50] Scott Portzline:  
 That was discussed in a report by a man named Rasmussen, who, right before the accident, a week before, withdrew his report, stating that he could not determine whether it was accurate, and that the chance of these consequences were greater or less, but the consequences could be the state of an area the size of the state of Pennsylvania, coincidentally, could be rendered useless, and could kill 130,000 people.
@@ -425,7 +425,7 @@ Yeah, and then some would linger for up to a year.
 Could that still happen today?
 
 [00:47:06] Scott Portzline:  
-Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, [passage omitted] Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
 
 [00:47:39] Art Bell:  
 You lose the wires, you lose the control.
@@ -509,22 +509,22 @@ Yeah. Also, they're exposed to the elements and acts of sabotage.
 Well, there was the next question, and I hesitate to ask you publicly, but since you're going to talk about it, I will ask you: If you Scott were a bad guy and you wanted to sabotage a nuclear plant and cause an accident the magnitude of or greater than Three Mile Island. How hard would it be?
 
 [00:54:57] Scott Portzline:  
-It's very simple. [passage omitted] And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
+It's very simple. Using publicly available documents, I could formulate a dozen different plans. Some of them with stealth, some of them with commandos, others with bombs. But maybe the simplest one to do would be to disable the diesel generators and to take down the off-site power supply lines to the plant. And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
 
 [00:55:30] Art Bell:  
 Insiders,
 
 [00:55:31] Scott Portzline:  
-[passage omitted]
+And so diesel generators have been sabotaged in the past. And if you lose the diesel generator system and the off-site power supply system, you now have no electricity to control your plant.
 
 [00:55:45] Art Bell:  
-[passage omitted]
+What about a more violent approach? For example, in Lebanon, a truck bomb was used to great effect and blew the hell out of a building from quite a distance. I wonder what that size of a bomb in a truck would have done to a containment.
 
 [00:56:02] Scott Portzline:  
-[passage omitted]
+Yes, in some plants, the containment might remain intact. At Three Mile Island, that had to be designed to withstand the impact of a seven forty-seven. What did other nuclear plants around the country. The Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable size charge, that is to say, a truck bomb, set at large setback distances. In fact, greater than the protected area for most plants.
 
 [00:56:43] Art Bell:  
-[passage omitted]
+Suppose I had an armor-penetrating missile, something designed to kill a tank, say, which unfortunately these sorts of things are available to people who look for them. Would that penetrate a containment?
 
 [00:57:01] Scott Portzline:  
 I don't know enough about the weaponry, but I have been told that it could.
@@ -533,25 +533,25 @@ I don't know enough about the weaponry, but I have been told that it could.
 It would be very difficult for a terrorist, short of a biological attack, to kill that many people with any sort of conventional bomb. But here we've got all of these nuclear plants just sitting there, waiting. What should be done?
 
 [00:57:26] Scott Portzline:  
-Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of bomb blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. [passage omitted]
+Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of bomb blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. And so what we have at Three Mile Island, which is one of the smallest plants in the country, you could still drive a truck bomb through the north gate, past the vehicle barrier, which is open 50% of the day.
 
 [00:58:14] Art Bell:  
 Good Lord.
 
 [00:58:15] Scott Portzline:  
-[passage omitted]
+You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism, so that's http pages.prodigy.com slash nuclear terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
 
 [00:58:45] Art Bell:  
 Of
 
 [00:58:45] Scott Portzline:  
-[passage omitted]
+The use of the spent fuel pool, and if you detonated a truck bomb from that site of sufficient size, you would have a terrible catastrophe.
 
 [00:58:58] Art Bell:  
 What would you have?
 
 [00:59:00] Scott Portzline:  
-[passage omitted]
+Well, you would have tons of spent fuel, literally boiling the water dry, and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on what is that fuel?
 
 [00:59:16] Art Bell:  
 Is that plutonium?
@@ -563,13 +563,13 @@ Well, there be some plutonium there. At that point, you have more than 240 nucle
 So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
 
 [00:59:43] Scott Portzline:  
-[passage omitted]
+Well, yeah, the caches are out farther from the plant than even the protected area in some cases. It's an attractive target, I'm afraid.
 
 [00:59:54] Art Bell:  
 Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas, or would they already know about this?
 
 [01:00:29] Scott Portzline:  
-Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. [passage omitted] The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to state that the the information I had given them was accurate.
+Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. They did a nighttime mock assault on an electrical substation at their training camp. The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to state that the the information I had given them was accurate.
 
 [01:01:44] Art Bell:  
 Scott, I'd like to get phone lines open here shortly, but I would like to ask you a couple of things. One is what you know about Chernobyl. I've heard so many rumors. 60 Minutes did a really frightening program on what's going on inside that sarcophagus they've built over Chernobyl. What's going on there? Do you know? I
@@ -659,7 +659,7 @@ We need to contact our legislators, state and federal legislators. We, our inspe
 Of national security.
 
 [01:10:18] Art Bell:  
-Well, it absolutely is, and I want to remind everybody in the audience right now: [passage omitted] And back to the lines, I guess. West of the Rockies, you're on the air with Scott Portzline. Hi.
+Well, it absolutely is, and I want to remind everybody in the audience right now: If you go to my website, we've got a link to Scott's, and he's got some very chilling photographs up there of nuclear power plants and of a gate that's open about half the day. Just wait till you see some of those photographs. And back to the lines, I guess. West of the Rockies, you're on the air with Scott Portzline. Hi.
 
 [01:10:46] Caller 4 (Pete):  
 Hi. Good evening, Art. This is Pete in Portland.
@@ -680,7 +680,7 @@ Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was de
 You know what he's talking about?
 
 [01:11:37] Scott Portzline:  
-Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the only industry that was allowed to build the house before they could design the outhouse. In other words, they couldn't come up with an explanation for what to do with the waste. And the spent fuel is very dirty and much more highly radioactive than brand new fuel units. There's been crashes of trucks carrying new fuel, and just last week there was a crash in Minnesota carrying a radioactive turbine diaphragm. And or no, that that was actually the blade from the turbine crashed right into a bridge. The crash that happened with the new fuel, the driver didn't even have a driver, a valid driver's license. So, I followed a just the last year I followed a truck hauling nuclear waste [passage omitted] in a 55 mile an hour zone, doing 72 miles per hour. Got all the license number on the cab, the trailer, everything I could get. Stopped a sheriff, reported it to the sheriff that he needs to catch up with this trucker and bring it in, reported it to the NRC and Department of Transportation. Never did find anybody who followed up on it.
+Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the only industry that was allowed to build the house before they could design the outhouse. In other words, they couldn't come up with an explanation for what to do with the waste. And the spent fuel is very dirty and much more highly radioactive than brand new fuel units. There's been crashes of trucks carrying new fuel, and just last week there was a crash in Minnesota carrying a radioactive turbine diaphragm. And or no, that that was actually the blade from the turbine crashed right into a bridge. The crash that happened with the new fuel, the driver didn't even have a driver, a valid driver's license. So, I followed a just the last year I followed a truck hauling nuclear waste down Route 81 through Harrisburg in a 55 mile an hour zone, doing 72 miles per hour. Got all the license number on the cab, the trailer, everything I could get. Stopped a sheriff, reported it to the sheriff that he needs to catch up with this trucker and bring it in, reported it to the NRC and Department of Transportation. Never did find anybody who followed up on it.
 
 [01:12:47] Art Bell:  
 Great. East of the Rockies, you're on the air with Scott Portzline. Hi.
@@ -731,7 +731,7 @@ But what do you disagree on?
 What about the reactor is not stainless steel. It's carbon steel. I've I personally did actually work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island. Right. I went to work at Calvert Cliffs right after Three Mile Island. They instituted well, let's put it this way: there are three
 
 [01:15:24] Unknown Speaker 3:  
-[passage omitted] Everything is redundant as I'll get out. Chernobyl proved that the China syndrome is not true. It
+They instituted three diesel generators as backup. Everything is redundant as I'll get out. Chernobyl proved that the China syndrome is not true. It
 
 [01:15:35] Caller 6 (Lenny):  
 Will not melt down through the earth. The containment structures will hold. No, he didn't say that. I did. Oh, I'm sorry. I called. By By the way, I called Chernobyl two weeks before it happened. A friend of mine said, " When's it going to happen?" I said, " Well, every day that they run, there's an accident waiting to happen." Well, you heard his description. I'm sure of of what occurred at Three Mile Island. Right. Do you disagree with me? Well, I tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The. All
@@ -746,7 +746,7 @@ Occurred? Well, it was an accident. There there was no plot. That's been proven 
 The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically
 
 [01:17:09] Scott Portzline:  
-Reactor coolant. So let me prove to your caller that I do know what I'm talking about. Okay, prove it. I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, [passage omitted] I agree with that. Am I accurate?
+Reactor coolant. So let me prove to your caller that I do know what I'm talking about. Okay, prove it. I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, if they had paid attention to their temperatures on the other side of the pour valve, the high temperatures indicated that they had hot coolant going through that valve and they should have known it was still open. I agree with that. Am I accurate?
 
 [01:17:54] Caller 6 (Lenny):  
 Yes, on that you're accurate. Okay, and the fact the guy that did it is now an instructor teaching how not to do it?
@@ -779,10 +779,10 @@ Bib overalls, yeah. And
 Stainless steel?
 
 [01:18:14] Caller 6 (Lenny):  
-Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, [passage omitted] Well, you don't do, and also there's also,
+Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, and that is the emergency backup valves were shut, turned off. Well, you don't do, and also there's also,
 
 [01:18:30] Unknown Speaker 3:  
-No, no, sir. [passage omitted] It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared
+No, no, sir. They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared
 
 [01:18:54] Caller 6 (Lenny):  
 Each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
@@ -802,7 +802,7 @@ And a cult down the street. That's all bull. You haven't seen what I've seen. I'
 I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He
 
 [01:19:57] Scott Portzline:  
-Didn't believe. So there are obviously human errors that happened during that accident, but no one knows how it started. [passage omitted] Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
+Didn't believe. So there are obviously human errors that happened during that accident, but no one knows how it started. No one can explain why emergency feedwater valve. No one can explain why the door stuck open. No one can explain why the hotwell line was broken. Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
 
 [01:20:19] Art Bell:  
 All right, look.
@@ -886,7 +886,7 @@ Yes.
 Well, that certainly would make inverted sense, I'm
 
 [01:26:31] Scott Portzline:  
-Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, [passage omitted] There's a ten thousand dollar reward if anybody knows who did that. I
+Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, put some sort of glue-like substance into switches that you need to turn a key, a key lock switch, and then rendered that equipment disabled on a backup panel. If the plant had some sort of serious problem and they were losing control of the reactor and they needed to use the backup control panel; it was unavailable, and it could have had dire consequences. There's a ten thousand dollar reward if anybody knows who did that. I
 
 [01:27:07] Art Bell:  
 Take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
@@ -910,7 +910,7 @@ And I have friends who have been there recently working at the Whoop's plant, an
 That's right, and he even had a deliberate release in the 40s.
 
 [01:27:57] Caller 9 (Jim):  
-Well, we had at the Whoop's plant, they released, excuse me, they had a runaway, and it only the first one only lasted about two and a half minutes. Slow down, a runaway. Watch. That means the reactor got away from them. It's called a power excursion. About four years ago. Oh. And the problem was the core that they loaded in there was an anomaly in it, and one gentleman had calculated for it and said, I can't prove it, but we shouldn't start up. They overrode him, and it got away from him for about two and a half minutes. And because it's only about oh four percent nuclear fuel rich, instead of having a blowup, it petered out. They tried it a second time, and it got away from them again. And it took them. They canned the guy. It took them two and a half years to repeat his calculations. Say, well, he might have been right, but they went ahead and made this little jargony report, put it in, buried in a local paper, and the NRC approved it so that nobody except a nuclear engineer would understand what that really meant. Now, the reason why this is so dangerous is one of my friends discovered on a routine inspection [passage omitted] But he was demoted and demoted and demoted. It would have been fired, except he got a lawyer. And then finally, he left and got a job in a computer chip industry. And another one of my friends, these are good Christian people. They worked in the nuclear industry for over ten years each. He had found out [passage omitted] He was canned. This
+Well, we had at the Whoop's plant, they released, excuse me, they had a runaway, and it only the first one only lasted about two and a half minutes. Slow down, a runaway. Watch. That means the reactor got away from them. It's called a power excursion. About four years ago. Oh. And the problem was the core that they loaded in there was an anomaly in it, and one gentleman had calculated for it and said, I can't prove it, but we shouldn't start up. They overrode him, and it got away from him for about two and a half minutes. And because it's only about oh four percent nuclear fuel rich, instead of having a blowup, it petered out. They tried it a second time, and it got away from them again. And it took them. They canned the guy. It took them two and a half years to repeat his calculations. Say, well, he might have been right, but they went ahead and made this little jargony report, put it in, buried in a local paper, and the NRC approved it so that nobody except a nuclear engineer would understand what that really meant. Now, the reason why this is so dangerous is one of my friends discovered on a routine inspection that the fire doors, the big doors that slam shut when an event happens, are defective. They have not been corrected yet. But he was demoted and demoted and demoted. It would have been fired, except he got a lawyer. And then finally, he left and got a job in a computer chip industry. And another one of my friends, these are good Christian people. They worked in the nuclear industry for over ten years each. He had found out that there's a little catalytic converter type thing that that if there's a release of tritium gas, you know, a nuclear radioactive gas, right? That it sucks that through this little catalytic converter and sequesters all of it. Well, he did the calculations on it and realized that just having one of them wasn't sufficient. If there was a big event, it could melt down and radiation would be released to the outside. He was canned. This
 
 [01:30:31] Scott Portzline:  
 Happens on a monthly basis, by the way, where engineers realize these things, and the most of the time, the utilities quiet them and demote them and punish them.
@@ -964,13 +964,13 @@ He was employed there wearing his ankle bracelet while the court saw fit to keep
 Just listen to some degree.
 
 [01:35:15] Scott Portzline:  
-They do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies [passage omitted]
+They do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies by dumping something like draino into the water.
 
 [01:35:40] Art Bell:  
 Great.
 
 [01:35:41] Scott Portzline:  
-[passage omitted]
+Onto the assemblies.
 
 [01:35:42] Art Bell:  
 Wildcard line, you're on the air with Scott Portzline. Hello.
@@ -1123,13 +1123,13 @@ Real quick, I'll mention a few questions. I'll let you get on with the show. Did
 No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him? I believe that problem
 
 [01:44:46] Scott Portzline:  
-Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. and I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. [passage omitted] So I think that's what that problem was, and and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And and sometimes what the new industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
+Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. and I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. In other words, these are controlled with electric drive motors, and gravity will allow them to drop very quickly into the core. They must meet a guideline of how quickly they drop, and over a period of time, they develop some sort of crud, and they can't drop quickly enough. So I think that's what that problem was, and and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And and sometimes what the new industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
 
 [01:45:46] Art Bell:  
 Uh huh. And what was that about power lines cut?
 
 [01:45:50] Scott Portzline:  
-I believe it was 1986. A group of saboteurs. It's the only incident I know of in the United States where they weren't members of the nuclear industry sabotaging a plant. They deliberately, well, I'd rather not say how they did it. [passage omitted] They were trying to send a message that they were against nuclear power, and I think that's a very poor way to do it.
+I believe it was 1986. A group of saboteurs. It's the only incident I know of in the United States where they weren't members of the nuclear industry sabotaging a plant. They deliberately, well, I'd rather not say how they did it. Of course, it's not too hard to figure out how to take down a power line. But they did it in a stealthy manner with vehicles, and they lost lost three of the four off-site power supply lines to the plant. They did it at a time when the reactors were all shut down. So I guess they knew what they were doing. They were trying to send a message that they were against nuclear power, and I think that's a very poor way to do it.
 
 [01:46:32] Art Bell:  
 East of the Rockies, you're on the air with Scott Portzline. Hi.
@@ -1153,7 +1153,7 @@ Okay.
 Did you know anything about the Sheboygan, Wisconsin, power plant,
 
 [01:46:48] Scott Portzline:  
-Nuclear power plant? Is that Point Beach? Yes, I believe that's the one. I don't know too much about it. Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion. Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cap. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. [passage omitted] Why we seem to be going in reverse? Why is it? Money. It's always money. You have to have a certain amount of guards. You have to have a lot of time spent on security, going checking these people and using metal detectors and logging them in buildings and out of buildings, and it takes a lot of time and slows down work. They don't want to slow down work. They want to be more competitive with the other electrical generators.
+Nuclear power plant? Is that Point Beach? Yes, I believe that's the one. I don't know too much about it. Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion. Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cap. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. But what that does indicate is, if you have a commando style attack, and let's say they're doing it through stealth, someone could use a small charge to gain access to some of the locked doors, and they could blow the door open. Navy SEAL team, and this was brought up at one of the hearings, could render these locked doors useless within 15 seconds. But the NRC has recently seen fit to do away with the locked door requirements, and now players can leave their doors unlocked if they wish to. Why we seem to be going in reverse? Why is it? Money. It's always money. You have to have a certain amount of guards. You have to have a lot of time spent on security, going checking these people and using metal detectors and logging them in buildings and out of buildings, and it takes a lot of time and slows down work. They don't want to slow down work. They want to be more competitive with the other electrical generators.
 
 [01:48:55] Art Bell:  
 West of the Rockies, you're on the air with Scott Portzline. Hello.
@@ -1195,22 +1195,22 @@ Hi, Tom from Kansas.
 Hi, Tom.
 
 [01:51:44] Caller 17 (Tom):  
-I just had a couple of couple of things. [passage omitted] That's not true.
+I just had a couple of couple of things. He brought up diesel generators and basically mentioned that you could disable a unit by taking out the diesel generators and the power coming into the plant. That's not true.
 
 [01:52:02] Scott Portzline:  
-[passage omitted]
+That's not exactly what I meant to say. The plant would have to be in trouble to some degree, and they must not have any other source of power, which could be a second or third reactor at the plant.
 
 [01:52:13] Caller 17 (Tom):  
-[passage omitted]
+A second or third react. Well, they have another source of power that you haven't brought up. What's that? Batteries. Correct. They
 
 [01:52:20] Scott Portzline:  
-[passage omitted]
+Only last for a short period of time and cannot operate the heavy pumps that would be necessary to move water contained in 12 and 14
 
 [01:52:29] Caller 17 (Tom):  
-[passage omitted]
+Inch pipes and even larger. absolutely. You're absolutely correct. The problem, my problem, is you can't wait until a diesel generator starts. You have to have batteries online so that if you do lose power from the outside, you have to have the batteries to keep the control room active. That's right. And those, actually, those batteries, they can run for up to about 12 hours on those batteries.
 
 [01:52:54] Art Bell:  
-[passage omitted]
+Yeah, but his point was they can't. Control room cans. Large pumps can't. Right. His point was they can't supply enough current
 
 [01:53:02] Caller 17 (Tom):  
 [passage omitted]
@@ -1279,7 +1279,7 @@ Art. To tell you to speak with you and your guest, this is Clark from Chicago.
 Yes, Clark.
 
 [01:55:40] Caller 20 (Clark):  
-I'm a truck driver over the road. I drive a tanker, and about a year and a half ago, I delivered down in the southeast to a nuclear power plant. Now, you know, a lot of these trucking companies are hurting for people, and I could imagine them hiring some people that have some untoward intentions toward our country. [passage omitted]
+I'm a truck driver over the road. I drive a tanker, and about a year and a half ago, I delivered down in the southeast to a nuclear power plant. Now, you know, a lot of these trucking companies are hurting for people, and I could imagine them hiring some people that have some untoward intentions toward our country. And I noticed passing the first security gate, how so-called easy it was to get into this power plant. I mean, of course, I had an appointment. They expected me. But if I had un, you know, perverted intentions toward our beloved country, I could have done some serious damage, you know, because I had to leave my truck for about five minutes or so, and I was less than a thousand feet from these. I don't know. I guess there are these discharges where they have the. They look like mushrooms when you cut them off. The little stems left in the ground that spew up this smoke. Are those where the power the nuclear reactors are?
 
 [01:56:35] Scott Portzline:  
 No, I think what you're describing is the air exchange. I'm really not sure what you're describing.
@@ -1396,7 +1396,7 @@ Through a truck
 Through
 
 [02:00:40] Art Bell:  
-The border like that. All right. Well, I'll tell you what. [passage omitted] Can I
+The border like that. All right. Well, I'll tell you what. You visit his web page, and the answer is going to be staring you right in the face. That's what I would suggest. Can I
 
 [02:00:50] Scott Portzline:  
 Describe the intrusion? Do I have time to do that?
@@ -1405,7 +1405,7 @@ Describe the intrusion? Do I have time to do that?
 Yes, sure.
 
 [02:00:53] Scott Portzline:  
-[passage omitted]
+Okay, just before seven o'clock in the morning on the seventh of February, nineteen ninety-three, a thirty-one-year-old man suffering from mental illness drove alongside the river towards the plant and goes past the unarmed guard at the north gate. You'll see the picture of the gate now with the new vehicle barrier. At that point, he's breached the outer level of security called the owner-controlled area. He continues across the bridge and crashes through a closed fenced gate, and he's now breached the inner, the second area called the protected area. His car pushes the bottom of the gate upward, pivoting upward, allows his car to pass through, and he drives another 190 feet or so, and literally crashes right through the turbine building door. The door falls down on his car. His car stops 63 feet inside the turbine building, and he now exits the vehicle. He hides in the darkened condenser, the darkened belly of the condenser pit, for nearly four hours before he's caught.
 
 [02:01:52] Art Bell:  
 All right, I think you answered that perfectly, Scott. Scott, thank you for being with us this morning. You have informed many, many people. Thank you, my friend.
@@ -1456,7 +1456,7 @@ Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a coupl
 Chupacabra? Oh, you mean the, the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
 
 [02:13:01] Caller 26:  
-Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. [passage omitted] I know.
+Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
 
 [02:13:31] Unknown Speaker 11:  
 Because it wouldn't just be the wind that took the radiation with the water. The
@@ -1852,7 +1852,7 @@ Is Doc from Denton, Texas.
 Yes, Sir.
 
 [02:35:28] Caller 37 (Doc):  
-I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, [passage omitted] How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. [passage omitted] In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
+I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays. They do? Yes. You said underwater hangars? There's a runway that runs into a lake. It stretches, it goes like a hangar, not a hangar, but an aircraft carrier. It's a runway that goes along the lake, and at the end of it is the deepest part of the lake. How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. There's a bike route around it, and that's it. At a certain time, at 3:20 every morning, yes, the lights around the lake, which is a park area, shut off. And that's to allow the aurora to rise from the water. Well, yes, and they have four black, unmarked helicopters that go out and hover into the middle of the lake, which escort it over the city, and then that's when it leaves the city area. In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
 
 [02:38:21] Art Bell:  
 Why would they want to take a chance at hovering in such a public location?

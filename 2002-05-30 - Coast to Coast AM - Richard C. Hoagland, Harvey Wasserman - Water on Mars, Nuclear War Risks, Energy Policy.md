@@ -1244,43 +1244,43 @@ Right. There'll be dolphins and cockroaches left. But you know, the reality is t
 And that includes what we did in Japan, from your point of view.
 
 [01:12:56] Harvey Wasserman:  
-Well, I tend to be, you know, I wasn't born at the time, but in studying the history of it, I'm highly dubious about the use of the nuclear weapons in Hiroshima and Nagasaki. I don't think, in general, that it should have been done. But I'm not going to make a blanket statement that it absolutely absolutely shouldn't have been. And there were statements, by the way, from Dwight Eisenhower and others who felt that they shouldn't have been used and they opened the Pandora's box. But that's history. And what we what we should learn now is, especially from the test program, where the U.S. and the Soviets exploded so many weapons and killed so many people of their own population with fallout. That and now from Chernobyl and Three Mile Island, and from the danger that we under underwent on September 11th, [passage omitted] That what really is at stake here is fallout.
+Well, I tend to be, you know, I wasn't born at the time, but in studying the history of it, I'm highly dubious about the use of the nuclear weapons in Hiroshima and Nagasaki. I don't think, in general, that it should have been done. But I'm not going to make a blanket statement that it absolutely absolutely shouldn't have been. And there were statements, by the way, from Dwight Eisenhower and others who felt that they shouldn't have been used and they opened the Pandora's box. But that's history. And what we what we should learn now is, especially from the test program, where the U.S. and the Soviets exploded so many weapons and killed so many people of their own population with fallout. That and now from Chernobyl and Three Mile Island, and from the danger that we under underwent on September 11th, when those jets, the first jet in particular, flew directly over two nuclear plants on the Hudson River. That what really is at stake here is fallout.
 
 [01:13:55] Art Bell:  
-[passage omitted]
+Well, I asked you then, and I seem to recall, and I will ask you again: If something the size of the jets that plowed into the World Trade Center were to hit a nuclear reactor, an American nuclear reactor with our double famous double shield compared to the Russians, or most of, or some of what the Russians have,
 
 [01:14:14] Harvey Wasserman:  
 Right?
 
 [01:14:14] Art Bell:  
-[passage omitted]
+Would it or would it not hold up, or would there be a meltdown?
 
 [01:14:19] Unknown Speaker 4:  
-[passage omitted]
+Not a single of the 103 reactors in the United States that license operate could withstand a crash of a jet like the one that hit the World Trade Center.
 
 [01:14:28] Art Bell:  
-[passage omitted]
+It could not. You're saying the containment containment would be breached.
 
 [01:14:32] Unknown Speaker 4:  
-[passage omitted]
+Absolutely. If not by the by the crash itself, then certainly by the follow up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
 
 [01:14:52] Art Bell:  
 Okay, so the inevitable result of that would be China Syndrome meltdown.
 
 [01:14:56] Unknown Speaker 4:  
-More than one. [passage omitted] You'd have thousands of square miles of radioactive real estate. We would talk be talking now about hundreds of thousands of Americans dead already, millions more suffering from cancers and other fallout-related diseases. It would have been the worst thing that ever happened, and it would have been definitely comparable to an attack by a nuclear weapon. [passage omitted] By far more than Chernobyl, more than Three Mile Island, and the the radioactive fallout would have been. You can't you can't say Holocaust. It's an apocalypse. All of New York City now would be a radioactive wasteland. [passage omitted] I mean, it's you can't begin to comprehend the death and destruction. And well, they were trying to
+More than one. For example, had the jet that hit the Trade Center dive down one minute earlier and hit Indian Point on the Hudson River, 40 miles north, two reactors there would have melted. Three spent fuel pools would might well have melted. The Hudson River would be a permanent dead zone. You'd have thousands of square miles of radioactive real estate. We would talk be talking now about hundreds of thousands of Americans dead already, millions more suffering from cancers and other fallout-related diseases. It would have been the worst thing that ever happened, and it would have been definitely comparable to an attack by a nuclear weapon. You wouldn't have had the explosion, but you would have had more fallout because the amount of burden of radioactivity inside the Indian Point reactors and most reactors in the United States, which have operated now for twenty to thirty years, many of them, is incalculable. Many times more radiation in the in the two in the important reactors and the three spent fuel pools there than was released at Hiroshima and Nagasaki. By far more than Chernobyl, more than Three Mile Island, and the the radioactive fallout would have been. You can't you can't say Holocaust. It's an apocalypse. All of New York City now would be a radioactive wasteland. The World Trade Centers would be every bit as unusable, have the jet hit Indian Point, as they are today. You know, being gone, having been hit directly by the jet. I mean, it's you can't begin to comprehend the death and destruction. And well, they were trying to
 
 [01:16:27] Art Bell:  
-[passage omitted]
+Cause as much death and destruction as they could, as you just pointed out, they flew right over it. So wise as they were said to be in this sneaked attack, why didn't they do that instead of what they did?
 
 [01:16:40] Harvey Wasserman:  
-I have no idea. I couldn't even begin to put myself in the head of these people and why they would do what they did to begin with, and why they didn't do what they didn't do. But the reality is that the maximum. Well, and what's what's so perverse about this, and what makes me so upset, is that these reactors are still operating. I mean, why is it here we are on high alert? We're taking away our civil liberties. We've got the FER, the CIA. We've torn up the Constitution. The Bill of Rights is out the window. [passage omitted]
+I have no idea. I couldn't even begin to put myself in the head of these people and why they would do what they did to begin with, and why they didn't do what they didn't do. But the reality is that the maximum. Well, and what's what's so perverse about this, and what makes me so upset, is that these reactors are still operating. I mean, why is it here we are on high alert? We're taking away our civil liberties. We've got the FER, the CIA. We've torn up the Constitution. The Bill of Rights is out the window. You know, we've put another hundred billion dollars into our defense budget, and yet we're continuing to operate commercial nuclear power plants that are essentially ticking time bombs for any terrorist group. Not even necessary to hijack a jetliner. I'm not going to discuss details, but there are hundreds of ways that these people could go after and could subvert a nuclear power plant. They are incredibly vulnerable, and we do not need that power. We get 18% of our electricity from commercial reactors, less than 8%.
 
 [01:17:36] Art Bell:  
-We're not giving anything away to terrorists here. [passage omitted]
+We're not giving anything away to terrorists here. But would a handheld, a shoulder-fired, armor-piercing round get through the containment?s
 
 [01:17:47] Unknown Speaker 4:  
-[passage omitted] And that's where the real danger is. These reactors are very complicated. They're very vulnerable. They cannot be protected. Certainly not from the air. Barely from the ground. There's nothing to be done with them except shut them down.
+It might, but what it could also do, unfortunately, is hit the control room or the backup power supply or the cooling system and achieve the same end. And that's where the real danger is. These reactors are very complicated. They're very vulnerable. They cannot be protected. Certainly not from the air. Barely from the ground. There's nothing to be done with them except shut them down.
 
 [01:18:07] Art Bell:  
 How much power? If we were to shut down all of the nuclear power plants operating within the within U.S. borders tomorrow, how much? What percentage of our power nationwide would suddenly not be there?
@@ -1304,7 +1304,7 @@ Yes, it could be in the short term, but the grid overall has more than enough. T
 Believe? Do you believe under the current circumstances, with the nuclear threat, that we have entertained the idea privately in government of shutting down the nuclear reactors?
 
 [01:19:09] Harvey Wasserman:  
-Apparently not. I mean, I don't think the Bush administration has taken that option seriously. [passage omitted] I mean, they have not taken steps anywhere near what needs to be taken to protect these.
+Apparently not. I mean, I don't think the Bush administration has taken that option seriously. I mean, and it really is a travesty because these reactors, not they don't even need terrorist attack. I mean, we just won in Ohio, as you know, Davis-Besse near Toledo that turned up with a six-inch hole in its in its most one of its most important containment mechanisms. So these reactors are obsolete. They're dangerous. They're getting more dangerous, and they are certainly vulnerable to attack. And I would have to say that on a scale of one to ten, what has been done to make these reactors more secure since September 11th is basically about a one. I mean, they have not taken steps anywhere near what needs to be taken to protect these.
 
 [01:19:52] Art Bell:  
 Yeah, I've had some very worrisome reports from Linda Moulton Howe about people breaching security at nuclear reactors with great ease, indeed, and being in trucks and coming in and doing all kinds of horrifying things that you just wouldn't imagine possible in this kind of atmosphere. And you're saying they haven't done that much to change.
@@ -1406,7 +1406,7 @@ Absolutely. Well, what you're doing is you're taking 70,000 tons of the most rad
 Poisonous. Okay,
 
 [01:27:41] Unknown Speaker 4:  
-[passage omitted]
+But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for
 
 [01:27:59] Art Bell:  
 Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they they they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
@@ -1442,13 +1442,13 @@ But but but that number
 Harvey, like you said, that's history. You know, it's
 
 [01:29:16] Harvey Wasserman:  
-Created. Number two is it's got to stay where it is. You cannot move this stuff. [passage omitted] And the amount of radiation that could spread from just one of these shipments is very high.
+Created. Number two is it's got to stay where it is. You cannot move this stuff. You've got 70 targets, but if you start moving it, you got 3,000 targets. And you know, all you got to do is hit one of them. You wipe out a freeway. You wipe out I 70 or I 80 or I 90, and you've got a disaster on your hands of unparalleled importance. And the amount of radiation that could spread from just one of these shipments is very high.
 
 [01:29:43] Art Bell:  
 Right.
 
 [01:29:44] Unknown Speaker 4:  
-[passage omitted] But you got to remember, look, this technology is not new. This, the first commercial reactor went online in the ' 50s, and you know, at that time they said there was going to be, you know, we would certainly have a solution to this problem in the near future. It's 50 years later, a half a century,
+And the ability to hit them is very. What you really have to do at the nuclear sites, the 70 reactor sites, after you shut the reactors, is put hardened containments over the spent fuel pools. You got to remove the fuel from the reactors and let the stuff sit and make sure it's protected until we can figure out what to do with it. But you got to remember, look, this technology is not new. This, the first commercial reactor went online in the ' 50s, and you know, at that time they said there was going to be, you know, we would certainly have a solution to this problem in the near future. It's 50 years later, a half a century,
 
 [01:30:17] Art Bell:  
 And we're
@@ -2087,10 +2087,10 @@ No, all all right, all right, all right. Caller, hold on.
 The technology never worked, man.
 
 [02:09:03] Art Bell:  
-Look, let's let's back up on that argument a little bit, and let's face the current argument. We face terrorism. There's no question about it. Caller, you know we do. [passage omitted]
+Look, let's let's back up on that argument a little bit, and let's face the current argument. We face terrorism. There's no question about it. Caller, you know we do. So there are the nuclear plants. They are obvious targets. That's pretty overwhelming argument against making more targets.
 
 [02:09:22] Caller 1 (Brian):  
-Well, it's like you said. [passage omitted]
+Well, it's like you said. I mean, the containment buildings that we have, you know, you are not going to have this massive release of radioactive material if something were to collide into one of these containment
 
 [02:09:35] Harvey Wasserman:  
 Buildings.
@@ -2099,7 +2099,7 @@ Buildings.
 You're wrong. The
 
 [02:09:36] Unknown Speaker 4:  
-Industry has conceded. [passage omitted] There were no commercial jets. You know, B-52s, but there were no commercial jets of the size that crashed into the World Trade Center. [passage omitted]
+Industry has conceded. No, that not one reactor in this country can withstand the crash of the jet that hit the World Trade Center on September 11th. Not one. Every reactor in this country that's operating now, lies 102 since Davis-Besse went down, was designed prior to 1974. There were no commercial jets. You know, B-52s, but there were no commercial jets of the size that crashed into the World Trade Center. And the idea that a jet would crash into a nuclear plant was not considered a credible event, and therefore the containment domes were not required to be built to withstand the crash of a commercial jetliner when they were designed prior to 1974. When the jets, the size of the one that hit the World Trade Center, did not exist. There is not a single containment dome in the United States at 102 operating reactors that could withstand what happened on September 11th.
 
 [02:10:31] Art Bell:  
 Well, I think the answer to a conflict between India and Pakistan is somewhere in between what you're suggesting and what he was saying. It seems to me it would be catastrophic in many ways, not not the end of the world. And well, be
@@ -2147,7 +2147,7 @@ General Eisenhower and the World War II Joint Chief of Staff Chairman all said n
 I'm sure there was some of that.
 
 [02:13:04] Caller 2:  
-And and so what I'm getting at is that [passage omitted] as barbaric as the 2,800 people that were killed by this gang of terrorists, they in a way seem to have a greater moral compunction [passage omitted] than some within our media and the top levels of our government, who call for I think an even more sociopathic, indiscriminate nuclear attack against nuclear and non-nuclear countries, even under the conditions quote if there's any surprising military developments unquote. So with these loudly declared what I consider nuclear terrorist threats by the Bush administration against specific countries, I think we've got to look at the moral authority of this government and lecturing and talking to other people. And in effect, we're perpetrating and proposing and have perpetrated thousands of trade tower bombings, two of them every month against Iraq. Six thousand children die by starvation and preventable disease as a result of the sanctions. The millions in in in Vietnam, you consider you know
+And and so what I'm getting at is that when you were talking about the overflight of the Indian Point reactors, a minute away from the trade towers, as barbaric as the 2,800 people that were killed by this gang of terrorists, they in a way seem to have a greater moral compunction in bypassing this apocalyptic Indian Point reactors than some within our media and the top levels of our government, who call for I think an even more sociopathic, indiscriminate nuclear attack against nuclear and non-nuclear countries, even under the conditions quote if there's any surprising military developments unquote. So with these loudly declared what I consider nuclear terrorist threats by the Bush administration against specific countries, I think we've got to look at the moral authority of this government and lecturing and talking to other people. And in effect, we're perpetrating and proposing and have perpetrated thousands of trade tower bombings, two of them every month against Iraq. Six thousand children die by starvation and preventable disease as a result of the sanctions. The millions in in in Vietnam, you consider you know
 
 [02:14:17] Art Bell:  
 All these. But sir, Iraq is presently building as fast as they are able biological and nuclear weapons to be used against us, and that that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?

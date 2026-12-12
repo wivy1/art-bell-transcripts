@@ -1052,19 +1052,19 @@ Okay, let me talk a little bit about this whole thing.
 All right,
 
 [01:08:27] Wayne Green:  
-I heard a couple of years ago that a fellow named Bob Beck had come up with a solution to the AIDS problem, and I had known him a little bit for several years. So I got in touch with him, and he faxed me a bunch of information, including a copy from Science News of the information that the Albert Einstein College of Medicine had discovered and announced that they had a cure for AIDS. [passage omitted]
+I heard a couple of years ago that a fellow named Bob Beck had come up with a solution to the AIDS problem, and I had known him a little bit for several years. So I got in touch with him, and he faxed me a bunch of information, including a copy from Science News of the information that the Albert Einstein College of Medicine had discovered and announced that they had a cure for AIDS. And what they did was pass a small, a very small, electric current through the blood, and they claimed that this then prevented the white, the virus HIV virus from hooking on to the white cells, and that the virus would then die. So, they have gone ahead since then, and patented that process where they take the blood out of the arm, pass it through the electric current through it, and then put it back in the arm again. And of course, this is a way that can take six months or so to do that, and cost twenty to fifty thousand dollars in the process. It has a drawback in that the virus, whatever it is, seems to live in the lymph glands and stay there, kind of hold up in the lymph glands, and then come out after a period of years. So what Bob Beck did was said, well, now golly, if you want to pass electric current through the blood, you don't have to take it out to do that. You can just put a couple of electrodes on your arteries, and you don't want to pass electric current through the heart, so let's do it on the arteries down at the ankles, and put a small voltage on there. Takes actually about 25 volts, and this will pass the 50 microamperes of current through the blood that you want, and should clear it up. And indeed, according to the Albert Einstein Hospital, it clears up not only any virus, but any bacteria, fungus, parasites, or anything else that are living in the blood.
 
 [01:10:31] Art Bell:  
 That's remarkable.
 
 [01:10:32] Wayne Green:  
-[passage omitted]
+So Beck promoted this, and I said, " Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the twenty-five volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
 
 [01:10:49] Art Bell:  
 So it's changing polarities. He's
 
 [01:10:51] Wayne Green:  
-Changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, " Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, [passage omitted]
+Changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, " Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, the May issue, I have a circuit diagram and the parts list and everything for a very simple what is called a bioelectrofire, which will generate the voltage necessary for this, and do it all electronically. Beck's unit used a little relay to flip back and forth to change the voltage, and we do it with a couple of transistors instead or ICs. So, at any rate, I have upgraded the AIDS booklet as I call it, but of course it works for syphilis, gonorrhea. Epstein Barr, herpes, or just about any other rotten thing that's floating around in the blood. Beck came up with one other. Does
 
 [01:12:55] Art Bell:  
 It have any? Does it have any side effects? Negative side effects?
@@ -1082,13 +1082,13 @@ It would go through the heart.
 Sure.
 
 [01:13:10] Wayne Green:  
-And if you have a pacemaker, it would it might stop your heart, and that would might be considered negative. So, [passage omitted]
+And if you have a pacemaker, it would it might stop your heart, and that would might be considered negative. So, what they're doing now is taking the two arteries that are on either the left or the right wrist, and if you feel there, you'll feel just on either side. You can feel these two arteries.
 
 [01:13:28] Art Bell:  
 Sure.
 
 [01:13:28] Wayne Green:  
-[passage omitted]
+And they put a little with flannel wrapped around it, tied with silk thread, and soak that in salt water, and use a little strap, one of these elastic straps with Velcro to hold it in place to hold those electrodes over the over the arteries. And as you turn up the voltage, you can feel it go bump, bump, bump, bump, bump. Wow! And what I've been using it, and what I do is I take an afternoon nap every day for about an hour, and I put this on there and just go to sleep and let it bump away for an hour while I'm sleeping.
 
 [01:14:05] Art Bell:  
 How does it do what it does?
@@ -1100,13 +1100,13 @@ Well, what it does is pass this minute electric current through the blood, and a
 Yes,
 
 [01:14:28] Wayne Green:  
-[passage omitted]
+And this was the unique thing that Bob Beck came up with, and that is he wound a coil of wire about 150 turns on a one-inch spool, and you can take an old spool from a VCR tape and put a couple boards on it to hold the wire, wind the coil, and put that in series with the light and a flash gun, and this gives you a very short, very high voltage zap,And that coil then generates a about a twenty thousand gauss field for a moment, and you put that up near the lymph glands. But first, you work for two or three weeks clearing the blood of anything that's in it. And this is the report. I'm the reporter here, not a doctor. And then once you've done that, you want to get this out of the lymph glands, and you put this coil up there by the lymph glands and shoot it a few times, and you can feel the difference because it makes you a little bit sluggish as these things come out of the lymph glands into the blood, and then your purifier or bioelectrifier, whatever you want to call it,
 
 [01:15:43] Art Bell:  
 Takes care of it.
 
 [01:15:44] Wayne Green:  
-Takes care of it, [passage omitted]
+Takes care of it, and then you use it on a few more lymph glands, and you can look in Gray's Anatomy, which is in any library and is available for about ten or eleven bucks from bookstores, to find out where all the lymph glands are. So, but Beck reported another side effect. Excuse me, side effect to this generator of the electric field. He used it on his head, and when he gave his talk at Tampa back in January, he had a full head of hair after having male pattern baldness for several years.
 
 [01:16:23] Art Bell:  
 Really, it even grows hair.
@@ -1202,7 +1202,7 @@ Another jack in there,
 And that's why he's got to sell them, right?
 
 [01:19:57] Wayne Green:  
-[passage omitted]
+Right, and there's another jack in there that comes out with a couple of silver wires that you put into distilled water with a little bit of salt in it to make your own silver colloids. And you want to learn about that because that is almost a magical solution that you can make yourself in a few minutes, just with a couple batteries and two silver wires.
 
 [01:20:19] Art Bell:  
 This is amazing. You want to
@@ -1316,7 +1316,7 @@ The the sun.
 The sun.
 
 [01:27:32] Wayne Green:  
-Right. And he proves this by pointing out that the you have a number of places around the world where there are no tides. You have some places where there's one tide a day, and so forth. He proves about transmutation because he set up a little experiment, which he describes in his book, [passage omitted]
+Right. And he proves this by pointing out that the you have a number of places around the world where there are no tides. You have some places where there's one tide a day, and so forth. He proves about transmutation because he set up a little experiment, which he describes in his book, where anybody could set up with some carbon and some carbon rods and a generator for arc welder and some calcium carbide and make their own volcano, and it'll keep right on going once you turn the voltage off, and you have a heck of a job stopping it.
 
 [01:28:16] Art Bell:  
 Really,
@@ -1382,7 +1382,7 @@ Right.
 Oh, Wayne.
 
 [01:30:13] Wayne Green:  
-[passage omitted]
+And I used a checker as the with a rubber stamp and so forth
 
 [01:30:18] Art Bell:  
 Where
@@ -1661,25 +1661,25 @@ We're both fine.
 Great. That brings up a you a couple of great questions. One, I was wondering how you step down the voltage to 30 volts to use in this, I guess, abstract Patterson device.
 
 [01:37:18] Wayne Green:  
-[passage omitted]
+Well, with a transformer,
 
 [01:37:20] Caller 1:  
-[passage omitted]
+Just a plain old transformer from AC to DC. Well, you want to rectify
 
 [01:37:25] Wayne Green:  
-[passage omitted]
+It too. The transformer works on AC, and then you have a rectifier which changes it into DC, and any power there are any number of power supplies on the market, hundreds of them.
 
 [01:37:35] Art Bell:  
-[passage omitted]
+One would think you could even use batteries.
 
 [01:37:38] Wayne Green:  
-[passage omitted]
+One can use batteries.
 
 [01:37:39] Caller 1:  
-[passage omitted]
+Would that last for the several days that it takes to? If you can buy enough batteries, sure. That's a good point.
 
 [01:37:45] Wayne Green:  
-[passage omitted]
+This you can you can use car batteries, and you know they provide 12 volts. So by the time you have three of those, you've got 36 volts, and you're in pretty good shape.
 
 [01:37:57] Caller 1:  
 That sounds fascinating. For what it's worth, this is purely anecdotal. But I had an acquaintance that was working on one of the government research facilities out west, and he had mentioned that he had seen an actual device was about the size of a suitcase. he said they flipped it open. It had two probes. There was no external power source. It was all inside the suitcase. It was designed to stick the two probes in the ground into sandy soil, and it generated enough energy to fuse the sand into glass. So you could have an instant hard stand for some purpose out in a sandy area.
@@ -2438,19 +2438,19 @@ Do read that book.
 All right. I know it's painful, Wayne, but I've got a whole stack of facts here saying, " Come on, get them to repeat the cold fusion experiment." We missed the first part of the show, so I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
 
 [02:04:12] Wayne Green:  
-[passage omitted]
+Okay. Let's see now. You use potassium carbonate in water, and it doesn't make an awful lot of difference what your concentration is, and you have a couple of nickels which you hang into it, put some either solder on or clip leads onto them, but don't have anything but the nickel in the water, and you pass a current through it. And if you have a couple of batteries there, 24 to 30 volts or something like that, will generate enough current so that you can heat that water. You put a thermometer in the water and then a thermometer outside so that you can measure the difference in heat. And you will find after a few hours and maybe a couple of days, it depends on how fast the hydrogen from the liquid goes into the into the nickel, that heat will start being generated and the temperature of the liquid will go way up. And then you want to have a little stir in there to stir it, and that's a simple experiment that you can do on your all right. Well, we didn't quite
 
 [02:05:19] Art Bell:  
-[passage omitted]
+Cover all the details. Now you can solder on to the two nickels,
 
 [02:05:23] Wayne Green:  
-[passage omitted]
+Right?
 
 [02:05:23] Art Bell:  
-[passage omitted]
+But you say that you don't want that copper portion of the wire in the water.
 
 [02:05:28] Wayne Green:  
-[passage omitted]
+That's right.
 
 [02:05:29] Art Bell:  
 [passage omitted]
@@ -2462,34 +2462,34 @@ All right. I know it's painful, Wayne, but I've got a whole stack of facts here 
 [passage omitted]
 
 [02:05:35] Art Bell:  
-[passage omitted]
+Yeah,
 
 [02:05:36] Wayne Green:  
-[passage omitted]
+But Doctor Patterson has been very successful with his nickel coated and then palladium coated on top of that.
 
 [02:05:43] Art Bell:  
-[passage omitted]
+Okay, but, Dwayne, you would solder the wire to the edge of the nickel and then just dip the nickel into the water?
 
 [02:05:50] Wayne Green:  
-[passage omitted]
+That's correct.
 
 [02:05:51] Art Bell:  
-[passage omitted]
+Okay, and you do that on each side of the glass, and you pass about 36 volts, 40 volts, something like that?
 
 [02:05:58] Wayne Green:  
-[passage omitted]
+Anything around there, sure.
 
 [02:06:01] Art Bell:  
-[passage omitted]
+And then the temperature will begin to build, and this process,
 
 [02:06:04] Wayne Green:  
-[passage omitted]
+As the hydrogen there in there heat loads up, you will find that it begins to generate extra heat. What happens is that the if you use a lithium bath, the hydrogen plus the lithium fuses together and becomes beryllium, and then another hydrogen fuses onto that, making it into boron. And when you look at the chemical weights of that, you find that when you've made two hydrogens and lithium together, you have a little extra mass left over, and that is what generates your heat, because you know we have Einstein's formula, E equals MC squared, which means that a little tiny bit of matter makes an awful lot of extra energy. Makes sense?
 
 [02:06:51] Art Bell:  
 Ah, yes. And one other warning, and that is that the water will continue to get hot, and then if you don't cool that water in some way, it will either boil off or possibly even explode.
 
 [02:07:04] Wayne Green:  
-[passage omitted]
+Well, if it boils up, then you can generate-you know-it just will take off on its own. So don't let it do that, and just just use it to test out the principle, and then you'll find that this works.
 
 [02:07:17] Art Bell:  
 All right.
@@ -2615,7 +2615,7 @@ I say, why should I be cheap about it?
 Sure. Okay. When I transfer the heat energy, I'm going to try that experiment. What would be the easiest way to transfer the energy to usable energy?
 
 [02:11:29] Wayne Green:  
-[passage omitted]
+Well, you want to build a little something a little bit larger than a glass on the table for that.
 
 [02:11:33] Unknown Speaker 19:  
 Right.
@@ -2624,10 +2624,10 @@ Right.
 Right.
 
 [02:11:36] Wayne Green:  
-[passage omitted]
+And the best way is to have a you know some kind of a cell with your metal in it and the electrolyte and just exchange that into whatever you want to radiate the heat from.
 
 [02:11:51] Art Bell:  
-[passage omitted]
+In other words, for example, caller seems to me you could you could build a unit and literally put it inside of a water heater, for example. Right. And heat the water for your house.
 
 [02:12:05] Caller 10:  
 Yep. Yeah, that's interesting. I might try that. I also got a question. Where can I get your cold fusion magazine?

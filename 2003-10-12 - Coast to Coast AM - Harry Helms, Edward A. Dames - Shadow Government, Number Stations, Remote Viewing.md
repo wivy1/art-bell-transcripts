@@ -110,19 +110,19 @@ Or USB,
 Right?
 
 [00:12:38] Unknown Speaker 1:  
-[passage omitted]
+During the daytime, it operates on 10493 kilohertz.
 
 [00:12:43] Art Bell:  
-[passage omitted]
+10493? No kidding.
 
 [00:12:45] Unknown Speaker 1:  
-[passage omitted]
+And at night, 5211 kilohertz, and the call sign they use is WGY 912.
 
 [00:12:55] Art Bell:  
-[passage omitted]
+WGY 912?
 
 [00:12:58] Unknown Speaker 1:  
-[passage omitted]
+912.
 
 [00:12:58] Art Bell:  
 And that's that's Mount. At Mount Weather,
@@ -140,7 +140,7 @@ That is the main FEMA national emergency frequency.
 I've got that, but I mean, are they coming up and transmitting as sort of a daily test or what's the deal?
 
 [00:13:22] Harry Helms:  
-[passage omitted] They were quite humming in the first few days after September 11th, 2001.
+They test about once a week, and also whenever there is a national emergency or a pending national emergency, those are the two frequencies you want to check. They were quite humming in the first few days after September 11th, 2001.
 
 [00:13:37] Art Bell:  
 Oh, were they?
@@ -152,19 +152,19 @@ Yes, indeed.
 Did you monitor any of the traffic?
 
 [00:13:41] Harry Helms:  
-The traffic was primarily encoded, [passage omitted]
+The traffic was primarily encoded, but some of the call signs I copied of the stations included, and these were all tactical call signs. One was Lions Den. Another one was called American Girl.
 
 [00:13:54] Art Bell:  
-[passage omitted]
+Lion's Den, American Girl?
 
 [00:13:57] Unknown Speaker 1:  
-[passage omitted]
+Ajax Cleaner.
 
 [00:13:58] Art Bell:  
-[passage omitted]
+Ajax Cleaner. I don't even want to know what that one was.
 
 [00:14:02] Unknown Speaker 1:  
-[passage omitted]
+And Alert Lab.
 
 [00:14:04] Art Bell:  
 Alert Labs. Wow. And so you see, folks, you don't need a special license nor anything else to listen to what Harry's talking to you about. This is hot stuff, and it's going on daily, and and he monitored during nine eleven. This this kind of stuff is wild, and and so that is Mount Weather. I'll be damned. I'll be listening, okay.
@@ -172,7 +172,7 @@ Alert Labs. Wow. And so you see, folks, you don't need a special license nor any
 And
 
 [00:14:27] Unknown Speaker 1:  
-[passage omitted]
+The main FEMA station, FEMA headquarters, is WGY 903.
 
 [00:14:32] Art Bell:  
 Oh, really?
@@ -238,7 +238,7 @@ Yes, we know they are being transmitted from the CIA's location transmitting fac
 No kidding. Now, how do you know that?
 
 [00:18:08] Harry Helms:  
-[passage omitted] [passage omitted]
+They have been traced by listeners using portable shortwave receivers near these sites, and as you might imagine, they'll drop the antenna down so that's as minimally sensitive as possible, and the receiver will still overload near these transmitter sites.
 
 [00:18:25] Art Bell:  
 That's true,
@@ -682,13 +682,13 @@ Well, of course, because many of the FCC employees felt that same magic in their
 Good answer. All right, I've got a million fast blasts wanting the frequencies of Mount Weather again, and about what times the appropriate times to listen. They're really interested in that, obviously. So lay it out one more time.
 
 [00:40:08] Unknown Speaker 1:  
-[passage omitted]
+Okay, during the daytime, and this is daytime on the East Coast, they operate on 10493 kilohertz.
 
 [00:40:17] Art Bell:  
 Right.
 
 [00:40:18] Unknown Speaker 1:  
-[passage omitted]
+At night, and again, this is night on the East Coast. Five two one one kilohertz. Both times in both frequencies in upper sideband. They run drills at irregular times, but usually once a week. But if there is a significant natural disaster or a terrorist strike, those are the two frequencies come to life almost 24 hours a day.
 
 [00:40:44] Art Bell:  
 Yes. Did you did you hear what you would describe as even though you might not be able to understand a transmission, you can understand perhaps if it sounds frantic or it sounds dramatic in or different in some way than a normal test.
@@ -1376,7 +1376,7 @@ But we're not just going to put them in space. While they're vulnerable to groun
 And they are.
 
 [01:40:40] Edward A. Dames:  
-They're not going to let us do that because all that costs money, and we're not going to be able to do it because China may just go ahead and use their weapon. If we don't have the money to do this very expensive project, then China wins by default. And so what the most secret weapon is is very diabolical and very brilliant. [passage omitted] When that happens, the economies will drop to pieces virtually overnight. Now, Chinese eat rice and soy, don't they?
+They're not going to let us do that because all that costs money, and we're not going to be able to do it because China may just go ahead and use their weapon. If we don't have the money to do this very expensive project, then China wins by default. And so what the most secret weapon is is very diabolical and very brilliant. It is a bio-engineered biological warfare agent, a phytopathological agent that attacks only wheat. And if they launch that thing in the United States surreptitiously, they will have plausible denial, and the wheat crop in North America will become quickly infected. When that happens, the economies will drop to pieces virtually overnight. Now, Chinese eat rice and soy, don't they?
 
 [01:41:30] Art Bell:  
 Yes.
@@ -1415,10 +1415,10 @@ Both.
 If we knew economically, it would be the end of our country, perhaps Canada's economy as well, because right now we we we have to use we don't have sustainable farming to begin with.
 
 [01:43:12] Art Bell:  
-It's I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. [passage omitted]
+It's I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. This would have to be some sort of bioengineered item that would perpetuate its own existence, like some sort of horrible virus that would sweep across all of our wheat.
 
 [01:43:32] Edward A. Dames:  
-Well, it's exactly that. [passage omitted]
+Well, it's exactly that. It would either be a fungi or a virus, and there are a number that attack wheat. Now we they have to be careful too, because soy and rice, for instance, are also grasses. Maize, sorghum, wheat, corn-they're all grasses. So you've got to be really careful when you genetically engineer this new particular agent that has to be highly virile and fast acting.
 
 [01:43:57] Art Bell:  
 They could be committing suicide.
@@ -1427,22 +1427,22 @@ They could be committing suicide.
 Correct. Yeah.
 
 [01:44:00] Art Bell:  
-[passage omitted]
+By letting loose something like that, but you do honestly believe you know they have such a weapon now.
 
 [01:44:07] Edward A. Dames:  
-I I know it via remote viewing, and I also know what's what's possible because of my own involvement in in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. [passage omitted] So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
+I I know it via remote viewing, and I also know what's what's possible because of my own involvement in in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
 
 [01:44:56] Art Bell:  
 Yeah, well, I can see, for example, that the Chinese as a state would certainly not directly do something like that, but would they put it in the hands of some terrorist who would just love to see the U.S. economy go up in flames and starving people and whatever it would produce?
 
 [01:45:11] Edward A. Dames:  
-[passage omitted] It's still a Chinese weapon, and the and the and the goal of that particular weapon is to break us economically so that we cannot achieve the military high ground. So this is a big, broad picture here, and I'm not shelling it for you.
+Mark, if they put it in the hands of a terrorist or if they did it themselves, it doesn't make any difference. It's still a Chinese weapon, and the and the and the goal of that particular weapon is to break us economically so that we cannot achieve the military high ground. So this is a big, broad picture here, and I'm not shelling it for you.
 
 [01:45:32] Art Bell:  
 But you're saying that at the highest levels, we would know it came from the Chinese, but we would have to.
 
 [01:45:39] Edward A. Dames:  
-No, no, no, no. We would never know. [passage omitted] That's one. That's a weapon of mass destruction. It's anti-crop warfare.
+No, no, no, no. We would never know. They must have plausible denial, or we would attack them with nuclear weapons. That's one. That's a weapon of mass destruction. It's anti-crop warfare.
 
 [01:45:50] Art Bell:  
 But if Ed knows this, then don't you suppose the CIA is aware of the Chinese work on this kind of a weapon?
@@ -1457,7 +1457,7 @@ You don't. You don't think they're aware?
 No, they are not. They're aware of the possibility. But even if they're aware of the possibility, they would never be able to have chain of custody if it really happened, Art. That's why it's so classified. That's why clandestine special operations-you never know what hits you. Who was that masked man? You don't know what country it was.
 
 [01:46:18] Edward A. Dames:  
-Our CIA guys, who you know, were hired guns. [passage omitted] What it's all about.
+Our CIA guys, who you know, were hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. you don't have have chain of custody tracked back to the United States. What it's all about.
 
 [01:46:35] Art Bell:  
 Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is coast to coast AM.
@@ -1881,7 +1881,7 @@ How's that? I caught that. I was wondering, given that man has a time on Earth a
 Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a a figure? Ed,
 
 [02:19:20] Edward A. Dames:  
-You know, it's interesting. Geophysical events are just as easy as pie. For instance, if Yellowstone was going to pop, you could find out. It very easily, very easily. However, large events like nuclear weapons use, for instance, or something like that, very easy to look at ahead of time. But when you're dealing with individual people and individual decisions, where you have just a few people making decisions, it's then the over horizon radar. The screen becomes really gray. It's a fuzzy zone. It's not clear and cut. And we've seen this before, time and time again, by trying to track this loose Al Qaeda cell within the boundaries of the continental United States. Every time we look at what they want to hit, you know, it's just a plan. Yes. And you know they may. And we sometimes, in the case of San Diego, for instance, San Diego Harbor, where we told Navy security and Coast Guard security. [passage omitted] Did we or did we prevent that from happening or not? So I don't know if we're dealing with a paradox or whatever.
+You know, it's interesting. Geophysical events are just as easy as pie. For instance, if Yellowstone was going to pop, you could find out. It very easily, very easily. However, large events like nuclear weapons use, for instance, or something like that, very easy to look at ahead of time. But when you're dealing with individual people and individual decisions, where you have just a few people making decisions, it's then the over horizon radar. The screen becomes really gray. It's a fuzzy zone. It's not clear and cut. And we've seen this before, time and time again, by trying to track this loose Al Qaeda cell within the boundaries of the continental United States. Every time we look at what they want to hit, you know, it's just a plan. Yes. And you know they may. And we sometimes, in the case of San Diego, for instance, San Diego Harbor, where we told Navy security and Coast Guard security. What the plan was in order to mine, set mines there at the harbor to take out our boomers. Did we or did we prevent that from happening or not? So I don't know if we're dealing with a paradox or whatever.
 
 [02:20:30] Art Bell:  
 Our own government has exactly the same difficulty. I mean, they they have called potential certainly warnings of potential strikes by terrorists that have not come to pass. Well, did they prevent something that was about to occur by exposing the fact that they knew and were ready for it, or did it just not happen? Well, who knows?

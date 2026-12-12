@@ -455,7 +455,7 @@ The Fibonacci numbers are. But anyway, so in any way, what I did is instead of w
 Oh.
 
 [00:51:34] Kevin Mitnick:  
-[passage omitted]And and and at first he couldn't believe, you know, how how how is Kevin getting all this? You know, how is he getting this? And it became like this cat mouse, you know, pranksterism game between my teacher and myself. And eventually, you know, after I told him, he gave me an A for the for the program. Actually, gave me a lot of attaboys. He was actually impressed.
+And when he'd go to sign on to the computer, it would appear as he was signing on to the computer, but it was actually running a program. So he was signing on to my program, and the program would take his username and password or it would store it in a file, and then it would log him onto the computer.And and and at first he couldn't believe, you know, how how how is Kevin getting all this? You know, how is he getting this? And it became like this cat mouse, you know, pranksterism game between my teacher and myself. And eventually, you know, after I told him, he gave me an A for the for the program. Actually, gave me a lot of attaboys. He was actually impressed.
 
 [00:52:08] Art Bell:  
 Yeah.
@@ -647,13 +647,13 @@ Explorer.
 Oh,
 
 [00:58:41] Kevin Mitnick:  
-And Internet Explorer is like riddled with security vulnerabilities. That's why. That's why, like a lot of people of the I think even Gartner advise people to switch to Firefox, a different browser, because what happens if if your browser, your Internet Explorer browser, is vulnerable? [passage omitted]
+And Internet Explorer is like riddled with security vulnerabilities. That's why. That's why, like a lot of people of the I think even Gartner advise people to switch to Firefox, a different browser, because what happens if if your browser, your Internet Explorer browser, is vulnerable? If you are persuaded or influenced to go to a particular website, or somebody sends you an email with a hyperlink and you click on it, right? And you go to a website that has certain code to exploit that vulnerability, the bad guy could take complete control over your computer by simply installing software like a like like you know common piece of software would be like a keystroke logger, or a piece of spyware that monitors everything you do on your computer.
 
 [00:59:26] Art Bell:  
 No, let's stop it. Keystroke logger means that every key you hit, whether you're typing an email or doing anything else on your computer, is preserved and then transmitted to somebody else. Yes,
 
 [00:59:38] Kevin Mitnick:  
-Absolutely. It's like a it's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured [passage omitted]
+Absolutely. It's like a it's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
 
 [01:00:01] Art Bell:  
 All right. Would you differentiate for me, please? Somebody Harold sends an email that says, " Hey Art, I've noticed just about everything on the web nowadays installs what's called a data miner to slow down our computers by running in the background, even logging offline. Some are even breaking my AdAware remover that is hardened against such attacks. I wonder, is there ever going to be a cure? Now, is a data miner like a key? Well,
@@ -707,7 +707,7 @@ Offer marketing and advertising, and what?
 All right, well, that's fairly mundane. I mean, that's that's not too bad. But you also have the feeling that these data miners or keystroke things or whatever could be a lot more malignant in in their intent.
 
 [01:02:50] Kevin Mitnick:  
-Oh, certainly. I mean, the adware, while it's while people don't appreciate being tracked, you know, for privacy purposes, the most insidious type of software is the real spyware, which monitors what you're doing. [passage omitted]And eventually, got caught because what he was doing this was for identity theft.
+Oh, certainly. I mean, the adware, while it's while people don't appreciate being tracked, you know, for privacy purposes, the most insidious type of software is the real spyware, which monitors what you're doing. In fact, there was this guy in New York who went to all the different Kinko's copier establishments out in New York and installed keystroke loggers on all those computers. So anyone that would use their online banking or sign on to sensitive email from Kinko's, all all all their communications were essentially and all their keystrokes were were monitored by the bad guy.And eventually, got caught because what he was doing this was for identity theft.
 
 [01:03:31] Art Bell:  
 Oh boy!
@@ -728,7 +728,7 @@ Yes
 Or your social security number, and and people think these pieces of information are private, but anybody with an internet connection and a credit card could easily obtain these details and then become you.
 
 [01:04:42] Art Bell:  
-Those are very important details, Kevin. Hold on, we're at the bottom of the hour. [passage omitted]
+Those are very important details, Kevin. Hold on, we're at the bottom of the hour. When you call Social Security, talk about Social Security. They want to know your mother's maiden name and a couple other things, and then they know it's you.
 
 [01:06:50] Ross Mitchell:  
 Take a ride? To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -773,7 +773,7 @@ Yeah,
 Well, otherwise known as hackers that have come into the main world. Listen, ID theft-that is a big concern to me, and I I know a fair amount about my computers. I've got I don't know too many of them, about thirteen or fourteen, for my business and so forth. But so I know a fair amount. But I know enough to know how much I don't know, and so only somebody like you can tell me how much danger I'm really in.
 
 [01:10:00] Kevin Mitnick:  
-Well, usually with with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the the the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. [passage omitted]I mean, it's a real simple process, and that's because of how the system with identity works here in America.
+Well, usually with with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the the the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. All the requester has to know is the person's full name, date of birth, place of birth, mother's name, father's name. Then the bad guy gets a copy of the birth certificate, and they can essentially become you.I mean, it's a real simple process, and that's because of how the system with identity works here in America.
 
 [01:11:22] Art Bell:  
 No, you're absolutely right, and I've seen all the ads on TV. How widespread is it? How likely is anybody out there to get their ID stolen and and then their money spent or whatever else?
@@ -803,7 +803,7 @@ Yeah, I get those all the time
 Too. But that's not what you're talking about, is it?
 
 [01:12:22] Kevin Mitnick:  
-No, not not the spam. We're talking about you know information, and I mean, and why I give this information out, like what I was going to give you. I won't give the site unless you want me to. [passage omitted]
+No, not not the spam. We're talking about you know information, and I mean, and why I give this information out, like what I was going to give you. I won't give the site unless you want me to. But there are certain sites out there that have birth records, like for Kentucky, Texas, and California. And on every birth record is obviously the mother's maiden name. So anyone with the on the internet for free, can go look up anybody's mother's maiden name, like in California.
 
 [01:12:50] Art Bell:  
 All right, if you say you get that, and obviously you can get that. With that, what can you do?
@@ -833,7 +833,7 @@ Right.
 Oh, jeez. So, but to actually get to somebody's money, it seems like it just wouldn't be that easy. It couldn't be that easy. Just your mother's maiden name. There'd have to be a. That's
 
 [01:14:00] Kevin Mitnick:  
-[passage omitted]Somebody stole my identity and opened up a cellular phone account in Denver and ran up you know hundreds of dollars worth of long distance calls, and then I got the bill for it. It took me a little you know I had to prove it wasn't me, which was very time consuming. But at the end of the day, I didn't have to pay the bill because it simply wasn't me.
+Also security number, which also there's there's sites out there, primarily for private investigators and underwriters, that pretty much anybody can get an account at by filling out the appropriate paperwork, and then you can basically pull the person's social security number and date of birth, and you have the mother's maiden name. And it's quite simple for identity thieves to get extensions of credit in your name.Somebody stole my identity and opened up a cellular phone account in Denver and ran up you know hundreds of dollars worth of long distance calls, and then I got the bill for it. It took me a little you know I had to prove it wasn't me, which was very time consuming. But at the end of the day, I didn't have to pay the bill because it simply wasn't me.
 
 [01:14:45] Art Bell:  
 God, but it costs you a lot of money to prove it wasn't you.
@@ -944,25 +944,25 @@ To persuade or to influence rather a trusted person inside a company to either r
 Give me an example.
 
 [01:20:48] Kevin Mitnick:  
-[passage omitted]
+Example: A guy walks into a building, a building of a company, and during the day when the receptionist is quite busy,
 
 [01:20:59] Art Bell:  
 Yes,
 
 [01:20:59] Kevin Mitnick:  
-[passage omitted]
+Walks up to the receptionist. Maybe ten minutes after sitting down, the person's dressed in the suit, so the person has that authority. You know, looks like a typical business man or woman.
 
 [01:21:10] Art Bell:  
-[passage omitted]
+Probably a briefcase.
 
 [01:21:11] Kevin Mitnick:  
-[passage omitted]
+Briefcase. You know, immaculate hairstyle. You know, typical, the trappings of a business person.
 
 [01:21:18] Art Bell:  
 Yes.
 
 [01:21:19] Kevin Mitnick:  
-[passage omitted]
+Hands the receptionist the five dollar bill and says, " Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, " Okay, well, thank you so much." And then about person sits down. Fifteen or twenty minutes later, the person goes back up to the same receptionist and says, " Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for ten or fifteen minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
 
 [01:21:59] Art Bell:  
 Yes.
@@ -980,7 +980,7 @@ Yes.
 Course,
 
 [01:22:59] Kevin Mitnick:  
-[passage omitted]
+The bad guy has complete access to the company from the parking lot over radio.
 
 [01:23:04] Art Bell:  
 This is a modern grift. This is grifting, Kevin.
@@ -1055,16 +1055,16 @@ Sure they're happy to hear that.
 But I did do what I'm going to tell you.
 
 [01:24:25] Art Bell:  
-[passage omitted]
+I bet they're all checking checking their Ethernet ports right now for little notes.
 
 [01:24:30] Kevin Mitnick:  
-[passage omitted]
+Little notes, property of premier security, right? So listen to this. Imagine you're in the you know you're in the elevator, into the restroom, and you find a CD, you know, like in a red jewel case, and it has the logo of Premiere Radio networks on there, you look at it. You found it on the elevator. Someone must have dropped it, and it says " extremely proprietary and confidential payroll salary history second quarter two thousand five." Right?
 
 [01:24:58] Art Bell:  
 Yeah.
 
 [01:24:58] Kevin Mitnick:  
-[passage omitted]
+What are the chances that somebody you know, you know, that was in the elevator or whomever is going to take that back to their computer and just do a quick check? What do their bosses make? What do their colleagues make? They put in the CD. It comes up with like an Excel, an Excel document. They click on it, and nothing happens. It says it's corrupted or whatever.
 
 [01:25:20] Art Bell:  
 They
@@ -1076,13 +1076,13 @@ Forget it. Toss the CD, or they give it to human resources.
 They say, " What a bunch of bull! Somebody stupid joke." But what? But what
 
 [01:25:26] Kevin Mitnick:  
-[passage omitted]
+Happens is, what do they do after clicking that document and install the piece of malicious software on their computer that can essentially do anything the bad guy wants. That's because under Windows, usually everyone runs with administrator rights.
 
 [01:25:38] Art Bell:  
 Good. So God, this is diabolical.
 
 [01:25:40] Kevin Mitnick:  
-[passage omitted]
+Right. So then you have a keystroke logger that's sitting there, you know, basically installed a wiretap on the victim's computer that clicked on that spreadsheet, or worse yet, is it's a program that attempts to connect out from that person's computer to the internet to another machine, that another computer that the bad guy had compromised, so now they could use that as a tunnel into Premiere Radio Networks network.
 
 [01:26:03] Art Bell:  
 What idiot let you into our building?
@@ -1145,19 +1145,19 @@ Well, I I mean with the ubiquitous wireless connectivity these days, especially 
 There are literally tens of thousands, hundreds of thousands, millions. What
 
 [01:32:29] Kevin Mitnick:  
-I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I I've been traveling all around the world doing speeches on security, and in in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, [passage omitted]And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your your data. And
+I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I I've been traveling all around the world doing speeches on security, and in in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their into their network, and it's pretty scary.And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your your data. And
 
 [01:33:19] Art Bell:  
 Is 128 bit encryption safe? No,
 
 [01:33:23] Kevin Mitnick:  
-Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. [passage omitted]
+Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a with a program called Etherial or Ethereal was another way of saying it.
 
 [01:33:46] Unknown Speaker 8:  
 Yes.
 
 [01:33:47] Kevin Mitnick:  
-[passage omitted]So what you have to do is you have to treat your wireless access point as basically a completely untrusted entity, and you know, run VPN over it.
+Then you could take the output from this program and run it through another program called WebCrack, and basically derive the Web key. And so, for any companies that are running, you know, with Web enabled, those are also also easily hacked. Yes.So what you have to do is you have to treat your wireless access point as basically a completely untrusted entity, and you know, run VPN over it.
 
 [01:34:13] Art Bell:  
 Well, all right. I'll tell you this. I, in my own personal situation, I have, for example, a wireless network in my home. I think a lot of people do now. I, mine is not that protocol. It's not eight hundred two eleven B. It's something else, which I won't say. But it's something else, less likely to perhaps be attacked, but certainly not impossible. So,
@@ -1175,10 +1175,10 @@ Yes, I'm sure. So these things are all over the place. So you know, I have a fri
 [passage omitted]
 
 [01:35:04] Kevin Mitnick:  
-[passage omitted]
+Just hop on somebody else's.
 
 [01:35:06] Art Bell:  
-[passage omitted]So it's an incredible, incredible world we live in today.
+Yeah, and if for some reason he can't, then he just turns the beam and finds another one.So it's an incredible, incredible world we live in today.
 
 [01:35:15] Kevin Mitnick:  
 Yeah, in Las Vegas every year they have a big hacker conference called DEF CON. You should go.
@@ -1217,7 +1217,7 @@ Absolutely. There's the balance. There's the magic balance. And imagine a social
 Good lord!
 
 [01:37:02] Kevin Mitnick:  
-[passage omitted]
+And be into the corporate network. So you could follow these steps through.
 
 [01:37:08] Art Bell:  
 Is there
@@ -1319,13 +1319,13 @@ Like a chat room.
 Sure.
 
 [01:40:39] Kevin Mitnick:  
-And this guy from India, whose name was Khalid Abraham, or I mean, is Khalid Abraham, and what he was doing is he's actively recruiting hackers to break into government and government, military, and DoD contractor sites. And these kids, because they were kind of lulled into the thrill of it all, one was doing it for money, one was doing it for the thrill. They were breaking into like Chinese universities, the Atomic Research Center in India, Lockheed Martin, and Boeing, and they actually actually successfully penetrated Boeing, [passage omitted]And they were able to get the schematics to the nose of the 747 aircraft for this for this guy in India, which turned out to be part of a terrorist group that may have been associated with Osama bin Laden. So, what's scary about this is, you know, are these you know foreign adversaries? Are potential terrorists trying to recruit kids, you know, or young, very young people that are impressionable on the internet into doing their dirty work for them and essentially being their cutout?
+And this guy from India, whose name was Khalid Abraham, or I mean, is Khalid Abraham, and what he was doing is he's actively recruiting hackers to break into government and government, military, and DoD contractor sites. And these kids, because they were kind of lulled into the thrill of it all, one was doing it for money, one was doing it for the thrill. They were breaking into like Chinese universities, the Atomic Research Center in India, Lockheed Martin, and Boeing, and they actually actually successfully penetrated Boeing, and were able to get into their mail server from the outside. And this was through exploiting actually a known vulnerability. They put in what they call a sniffer. It's basically a program that you know captures all the network traffic, and they were able from the network traffic to obtain enough information to get further into Boeing's network.And they were able to get the schematics to the nose of the 747 aircraft for this for this guy in India, which turned out to be part of a terrorist group that may have been associated with Osama bin Laden. So, what's scary about this is, you know, are these you know foreign adversaries? Are potential terrorists trying to recruit kids, you know, or young, very young people that are impressionable on the internet into doing their dirty work for them and essentially being their cutout?
 
 [01:42:11] Art Bell:  
 There is a lot of that going on. I mean, you cited just that example. Do you think there's a lot of it?
 
 [01:42:17] Kevin Mitnick:  
-It's. I don't know, Art. You know, it's really, you know, I would think that they would. You know, I mean, this is just common sense. You know, this is common sense. But in this particular case, what was interesting? Then these guys, and this was part of another hacking group called Global Hell, is they broke into the White House server, [passage omitted]and then this guy was on IRC with Khalid again, Khalid sent one of these kids, you know, hey, you know, I'm writing a paper on hacking, and I was curious if you had any hacking incidents you can, you know, tell me about. And then the kid emailed back, yeah, we just broke into the White House. We just broke into the White House, and and about 15 minutes later, the system administrator from the White House logged onto the site and was running his own sniffer, basically a network monitor to look like to look at what was going on, which was really strange. That right after they told this guy in India that they were on the White House site, that all of a sudden the White House administrators is looking around. Within a couple weeks, these guys were all busted by the FBI and were rounded up, and in in in the court documents, it said the FBI had learned that these guys had you know compromised the White House by from an informant in India.
+It's. I don't know, Art. You know, it's really, you know, I would think that they would. You know, I mean, this is just common sense. You know, this is common sense. But in this particular case, what was interesting? Then these guys, and this was part of another hacking group called Global Hell, is they broke into the White House server, the mail server, no, the web server, and then from that they were able to get to the mail server,and then this guy was on IRC with Khalid again, Khalid sent one of these kids, you know, hey, you know, I'm writing a paper on hacking, and I was curious if you had any hacking incidents you can, you know, tell me about. And then the kid emailed back, yeah, we just broke into the White House. We just broke into the White House, and and about 15 minutes later, the system administrator from the White House logged onto the site and was running his own sniffer, basically a network monitor to look like to look at what was going on, which was really strange. That right after they told this guy in India that they were on the White House site, that all of a sudden the White House administrators is looking around. Within a couple weeks, these guys were all busted by the FBI and were rounded up, and in in in the court documents, it said the FBI had learned that these guys had you know compromised the White House by from an informant in India.
 
 [01:43:39] Art Bell:  
 Was the whole thing a sting?
@@ -1526,7 +1526,7 @@ So I go, and he was announcing it to the class like he's come up with the soluti
 And I know exactly what you clicked your way in.
 
 [01:57:30] Kevin Mitnick:  
-I clicked my way in, right? And I remember the teacher's face went as white as a ghost because you know it's it totally embarrassed him [passage omitted]
+I clicked my way in, right? And I remember the teacher's face went as white as a ghost because you know it's it totally embarrassed him when I was able just to pulse out the number on the switch hook and make the same phone call anyway.
 
 [01:57:44] Art Bell:  
 Actually, you can still pulse, can't you?
@@ -1538,7 +1538,7 @@ Yeah, you can still do it.
 You can go.
 
 [01:57:49] Kevin Mitnick:  
-[passage omitted]
+Yeah, you basically, you know, you can basically, you know, if you have the timing right, you can basically through the switch hook dial telephone numbers, you know, through dial pulse.
 
 [01:57:57] Art Bell:  
 So they actually have not disabled pulse. How much longer is pulse going to be part of the system? They'll eradicate it at some point, won't they?
@@ -1676,7 +1676,7 @@ Don't use Internet Explorer. I mean, I heard Bill Gates recently was at some con
 And
 
 [02:03:20] Kevin Mitnick:  
-There's a lot of different programs out there. Microsoft has released one, a free one that people can use. But I've tested a lot of these, and what I did is I took [passage omitted]And how they market it to get away with it is if you're an employer and want to watch your employees, or if you're
+There's a lot of different programs out there. Microsoft has released one, a free one that people can use. But I've tested a lot of these, and what I did is I took there's a program, a company called SpectorSoft. SpectorSoft is the biggest commercial spyware vendor. What they do is they market products like eBlaster. It's basically a program you install on somebody's computer, and it will it will monitor everything they do and it will email it to you.And how they market it to get away with it is if you're an employer and want to watch your employees, or if you're
 
 [02:03:54] Art Bell:  
 A parent
@@ -1694,13 +1694,13 @@ But you know who's buying those programs, right? The people that are buying thos
 And
 
 [02:04:03] Kevin Mitnick:  
-Get this, all right. This is what's really scary. [passage omitted]
+Get this, all right. This is what's really scary. You go out and you buy a copy of SpectorSoft, right? Which is malicious code. It's basically used to spy on people. And you install it like on your computer. Your AVG, or if you're running Norton Antivirus 2005, and all these programs that claim to identify spyware.
 
 [02:04:23] Art Bell:  
 Right.
 
 [02:04:24] Kevin Mitnick:  
-[passage omitted]So how do you find this stuff? One of the best programs that I found, and I think you could get like a, you could use it for 30 days for free, is SpyCop.
+It doesn't detect it because they won't put a signature in for that because they can get sued by SpectorSoft because it's a legitimate commercial company. So a lot of these antivirus vendors will not detect commercially available keystroke loggers. So what do the bad guys do? They go out and they, you know, go to like Rite Aid. They get a prepaid credit card and they just order the product. So now they have it, or they use a stolen credit card and they get the product and they install it on the target's computer.So how do you find this stuff? One of the best programs that I found, and I think you could get like a, you could use it for 30 days for free, is SpyCop.
 
 [02:05:05] Art Bell:  
 SpyCop. S p y c o
@@ -2177,7 +2177,7 @@ No, no, no, no, no.
 It's
 
 [02:24:59] Unknown Speaker 41:  
-[passage omitted]
+Basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
 
 [02:25:07] Caller 11:  
 Okay.
@@ -2342,7 +2342,7 @@ Well, that's if you're accessing like sheriff information, I'd be using somethin
 Okay.
 
 [02:30:34] Kevin Mitnick:  
-So so that way, the only threat is for denial of service attacks, [passage omitted]but at least the information that's being transmitted is fully encrypted using a, a you know a stronger protocol than the WEP, than the Wired Equivalent Privacy. Okay. Well, thank you very much, sir. Okay.
+So so that way, the only threat is for denial of service attacks, and that's where somebody takes a stronger transmitter and tries jamming the radio signal, which you really have no defense for,but at least the information that's being transmitted is fully encrypted using a, a you know a stronger protocol than the WEP, than the Wired Equivalent Privacy. Okay. Well, thank you very much, sir. Okay.
 
 [02:30:59] Art Bell:  
 All right. Take care. I use a virtual private network myself for certain things, Kevin. So it's fairly secure.
@@ -2381,7 +2381,7 @@ Right, but I mean, okay, we could guess with the other. It's the same, probably.
 I'm not saying.
 
 [02:32:00] Kevin Mitnick:  
-Hey, you know what? It's quite quite funny. I was also in a conference in New York a couple days ago, and I turned on my Nokia, [passage omitted]So, but with the your, what was your question on the wireless network again?
+Hey, you know what? It's quite quite funny. I was also in a conference in New York a couple days ago, and I turned on my Nokia, and I and I just scanned to see, you know, who had Bluetooth enabled in the room. There were like three or four people, you know, and you completely when people don't realize the vulnerability of having Bluetooth on, because you could basically snag somebody's address book, you know, through Bluetooth.So, but with the your, what was your question on the wireless network again?
 
 [02:32:26] Art Bell:  
 I don't even want to re ask it because we're rolling in music here to the bottom of the hour. So hold tight, we'll be right back with Kevin Mitnick. Is a guy who worries me. The whole the whole thing worries me. How much reality can the American people take? We're finding out tonight, and believe me, we'll find out tomorrow night.
@@ -2543,7 +2543,7 @@ Never imagine the company that you're conducting the transaction is it a reputab
 So you you never explain man-in-the-middle really.
 
 [02:44:48] Kevin Mitnick:  
-Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. [passage omitted]
+Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you when you're connecting to your bank, you're really going through my computer, and I'm and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
 
 [02:45:23] Art Bell:  
 Got it.

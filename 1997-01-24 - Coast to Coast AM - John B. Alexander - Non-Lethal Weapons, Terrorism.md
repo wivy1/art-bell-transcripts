@@ -180,13 +180,13 @@ I'm sorry, what Ken? What?
 What did we drop? said the largest non-nuclear explosion. What was it? Was it?
 
 [00:19:33] John B. Alexander:  
-Oh, it was a special bomb that was built. I believe actually using the big penetrating system. [passage omitted]
+Oh, it was a special bomb that was built. I believe actually using the big penetrating system. It was taking a, I believe it was a 105 tube, and filling it with explosives, and it was strictly a high explosive type system that they just were able to put a lot of very compact high explosives in.
 
 [00:20:02] Art Bell:  
 All right, we're at the bottom of the hour, doctor. So we're going to break here for a moment. When we come back, I want to ask him about that device versus a fuel-air explosive device, which I had always heard was the next best thing to a nuke for killing.
 
 [00:21:52] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Back now to Dr. John Alexander. And, Doctor, you were talking about a device dropped in Iraq. I take it in the middle of a desert somewhere. The largest non-nuclear explosion ever seen. Now, I had always heard the fuel-air explosive, [passage omitted], was probably the worst thing short of a nuke. But you're saying they made something even worse.
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Back now to Dr. John Alexander. And, Doctor, you were talking about a device dropped in Iraq. I take it in the middle of a desert somewhere. The largest non-nuclear explosion ever seen. Now, I had always heard the fuel-air explosive, or the mist that they drop and then ignite, literally igniting or depriving the area of oxygen, was probably the worst thing short of a nuke. But you're saying they made something even worse.
 
 [00:22:41] John B. Alexander:  
 Well, I don't know if it's worse or better. I mean, that's a pejorative comment. It was just a - it's a big bang. And of course, the point was that by using the psychological operations, we probably saved a lot of lives. We certainly had the Iraqis surrendering in droves. By the way, it dropped in Kuwait, not in Iraq.
@@ -228,10 +228,10 @@ Well, that's true.
 So bringing them down, it is true that you can harden systems, but you pay a tremendous price for that. And so it gets much like we did with the Soviets. It's just too expensive to harden everything, so you can't protect them. Tremendous amounts of pulse power induced into electrical grids. We know will burn out selected electrical equipment. You can short things out. I mean,
 
 [00:26:49] Art Bell:  
-May I stop you? [passage omitted]
+May I stop you? Is there a way to induce a gigantic pulse, for example, into a nation's electrical system, short of a nuclear detonation.
 
 [00:27:04] John B. Alexander:  
-[passage omitted] It's just more exaggerated in the nuclear one. And that, of course, we found out after World War II as kind of an unexpected side effect. But you get a huge footprint. One of the problems, excuse me, with such systems is that you got to be quite a ways away from them yourself, or you have this tremendous fratricide issue because your equipment can be as subjected to the pulse as is the adversaries.
+Sure, and one of the things we have now, of course, is with precision weapons, you can fly very close to your target, so that electrical pulse can be produced, you know, by standard explosives as well as by nuclear. It's just more exaggerated in the nuclear one. And that, of course, we found out after World War II as kind of an unexpected side effect. But you get a huge footprint. One of the problems, excuse me, with such systems is that you got to be quite a ways away from them yourself, or you have this tremendous fratricide issue because your equipment can be as subjected to the pulse as is the adversaries.
 
 [00:27:54] Art Bell:  
 Is there work being done on on the ability to produce a directed pulse of the kind we're talking about, short of a nuclear explosion or a conventional iron bomber smart bomb, you know, dropped on transformers? In other words, are we are we close to beam weapons?
@@ -270,10 +270,10 @@ How do they do that?
 With great difficulty, and I'm very skeptical of the people who say they can do that, and that comes from a lot of years of looking at that sort of problem, and the problem art is this: electrical systems even from one car to another vary tremendously, and it also varies even more so if you start looking at diesel engines, for instance. When we have tested various electronic equipment, we find tremendous variability from one system, from one identical piece in a system to the to a identical piece in another system. In other words, the same pulse to the same type of equipment does not respond the same way every time. The other issue that you have is the one that I mentioned earlier, and that's fratricide. If I have a pulse that will wipe out the car that I'm chasing, it'll probably get mine and all of the other cars that are just coincidentally in the area. I'm very skeptical of that. I keep hearing tremendous claims, and I have yet to see it work where where law enforcement agencies would be comfortable using it.
 
 [00:31:06] Art Bell:  
-I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical or very difficult to use. [passage omitted]
+I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical or very difficult to use. On the other hand, if you could bring it in, bring the weapon in, and leave it like a time bomb, so that it would go off and then get the hell out of the way, then it might have some application.
 
 [00:31:46] John B. Alexander:  
-Or, as I was saying before, with precision-guided systems, you can now fly them in. [passage omitted] If I have that kind of precision, then I can control the collateral effects.
+Or, as I was saying before, with precision-guided systems, you can now fly them in. If you get back to the nation-state kind of target, I mean, you can fly within a few meters of the target that you're trying to hit. If I have that kind of precision, then I can control the collateral effects.
 
 [00:32:07] Art Bell:  
 Doctor, you know, you talk about the information-rich societies, societies that depend for their infrastructure on computers, I can't think of any that is more dependent than we are. So if we're if we're designing this technology, and if you look at the world in general, it seems to me we are one of the richest targets for this kind of technology. Maybe the richest in the world.
@@ -288,10 +288,10 @@ So how vulnerable are we?
 Tremendously. And the the problem that you run into here is a question of how much security do you want, and how much of your civil rights are you willing to trade off to obtain that?
 
 [00:32:54] Art Bell:  
-Mm-hmm. [passage omitted] Then would that would make the conventional truck bomb look like a firecracker?
+Mm-hmm. If I had a large weapon capable of pulsing, even if it was pretty good size. If I could get it somewhere near the Pentagon or an important computer record center, I could do some very, very serious damage. Then would that would make the conventional truck bomb look like a firecracker?
 
 [00:33:20] John B. Alexander:  
-Yeah, the targets you selected there happen to be ones that tend to be very hardened because they are aware of it. [passage omitted]
+Yeah, the targets you selected there happen to be ones that tend to be very hardened because they are aware of it. If you go to the key target, but if I were to go, as you know, here in Las Vegas, we have something you know, Bank America down here. Your all of financial transactions, for instance, tend to be that are not through the federal government per se are really vulnerable. All the telecommunications systems, again, that don't belong to the government-you know, the backup systems that are there for national emergencies-all of the commercial ones-they're the ones that are vulnerable, and they handle the bulk of the information load in the country.
 
 [00:34:08] Art Bell:  
 What about Wall Street?
@@ -386,13 +386,13 @@ For instance, well, you can't maim. Some people don't know it. You know the M si
 Yes.
 
 [00:49:19] John B. Alexander:  
-Before that, we had the AR fifteen, [passage omitted]
+Before that, we had the AR fifteen, and initially, the bullet that was fired from that was barely stable, and the point was that as it would go through the air, It would start to tumble,
 
 [00:49:31] Art Bell:  
 Right?
 
 [00:49:31] John B. Alexander:  
-And it was banned. [passage omitted] It would tear limbs off and whatnot. So that would be considered maiming. I mean, the whole set of rules. You know, I can stick you, but and I can burn you if I intend to kill you. I just can't do it if I intend to hurt you.
+And it was banned. They had to come up with a higher power one that had more stability because the tumbling system would probably not kill you, but it would cause excessive damage. It would tear limbs off and whatnot. So that would be considered maiming. I mean, the whole set of rules. You know, I can stick you, but and I can burn you if I intend to kill you. I just can't do it if I intend to hurt you.
 
 [00:50:01] Art Bell:  
 Well, who set up these rules? As a matter of interest, I mean, where do they come from?
@@ -428,7 +428,7 @@ And it was while he was on the approach to the airport, and I think it was Decem
 I refuse to believe that our military is not, if it is an effective weapon, working really hard on laser technology to blind the other guy's pilots.
 
 [00:52:14] John B. Alexander:  
-Well, let me address that because there are things that can be done with lasers with that are eye safe. [passage omitted] That you can, you're familiar with the heads up display or the HUD.
+Well, let me address that because there are things that can be done with lasers with that are eye safe. In other words, rather than working on blinding the pilot per se against the eyeballs, you can take a wave laser, use it against the cockpit. And as you know, inside the cockpit there really are little tiny fractures. So as the light hit, it diffracts, meaning the pilot cannot see outside. I haven't damaged his eyeballs or not, but these are bright enough, and we did this when I was at Los Alamos. That you can, you're familiar with the heads up display or the HUD.
 
 [00:52:53] Art Bell:  
 Sure.
@@ -476,7 +476,7 @@ Oh, they've done that.
 Yeah. I've also seen it done, and I forget whether it was at Los Alamos or White Sands or somewhere or another. They actually showed on television a demonstration of a missile blown up in mid-flight in the atmosphere from the ground.
 
 [00:57:38] John B. Alexander:  
-Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. [passage omitted] And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's that's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
+Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. And it turns out that at about three kilometers, the amount of energy that is needed to push any further is starts rising almost exponentially. And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's that's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
 
 [00:58:37] Art Bell:  
 What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're not doing it.
@@ -491,7 +491,7 @@ Oh, we are.
 Yeah, the airborne laser lab, which has been on and off. Should I put this? I the guy who ran SDI, or it became ballistic missile defense, was my boss at one point, and he was eventually a lieutenant general with a PhD in laser physics, and did not have a lot of faith. He preferred much more the hit to kill mechanism. In other words, a kinetic system where I actually hit the device and bring it down. That they have greater confidence in it, and I think it's a good bit of it's just a confidence issue.
 
 [00:59:47] Art Bell:  
-Well, it is true, isn't it, that a kinetic weapon, in other words, something that would approximate a shotgun shell extraordinaire, fired at something, [passage omitted]
+Well, it is true, isn't it, that a kinetic weapon, in other words, something that would approximate a shotgun shell extraordinaire, fired at something, would it would only take a little tiny thing the size of a BB kinetically to hit this thing and disable it and blow it up?
 
 [01:00:08] John B. Alexander:  
 That's correct.
@@ -566,13 +566,13 @@ It is extremely difficult. We have looked for the holy grail for I don't know ho
 Right.
 
 [01:08:33] John B. Alexander:  
-I say that as opposed to just relaxing them. Are you familiar with the dead man's switch? [passage omitted]
+I say that as opposed to just relaxing them. Are you familiar with the dead man's switch? You know where the terrorist holds a hand grenade with a pin pulled, so if he relaxes, it still goes off.
 
 [01:08:45] Art Bell:  
 Sure.
 
 [01:08:46] John B. Alexander:  
-[passage omitted] Most of these things operate based on body weight and health condition. So, a substance that would stop a, say, a 200-pound man that's in good condition would easily kill a lot of other people.
+The problem with trying to incapacitate people quickly is that if you do it, say chemically, which has certainly been looked at quite a bit, either through darts or gas or whatever, there is too much variability in human makeup. Most of these things operate based on body weight and health condition. So, a substance that would stop a, say, a 200-pound man that's in good condition would easily kill a lot of other people.
 
 [01:09:26] Art Bell:  
 That's a good point.
@@ -640,7 +640,7 @@ I'm sorry, you're getting a little weaker.
 All right, my question was, what does a wooden bullet do to you when it hits you?
 
 [01:16:47] John B. Alexander:  
-It gives you a big bruise. [passage omitted] I've got a picture taken in the the. of San Jose Mercury, where you can see the individual getting hit. He's chasing the police officers with an axe, and as he gets hit, I mean, it literally rocks him back, so his heels are off the ground. So it packs quite a thud, and you you'll definitely have a bruise the next morning, but most likely not be dead.
+It gives you a big bruise. It's just a matter of, it's fired from a device like a grenade launcher, a standard grenade launcher, and it's about a 40-millimeter somewhere in the 38- to 40-millimeter wood round, and it's just a tremendous thud. I've got a picture taken in the the. of San Jose Mercury, where you can see the individual getting hit. He's chasing the police officers with an axe, and as he gets hit, I mean, it literally rocks him back, so his heels are off the ground. So it packs quite a thud, and you you'll definitely have a bruise the next morning, but most likely not be dead.
 
 [01:17:38] Art Bell:  
 And you'll probably think you were killed. Here's a question for you, Doctor. Please ask Doctor Alexander about any involvement or knowledge he may have about the MK Ultra Project Monarch. Do you know anything about that?
@@ -742,7 +742,7 @@ Okay. Now this is this is getting a little farfetched, but I've seen a flying sa
 Right.
 
 [01:32:26] Caller 2:  
-Now everybody is theorizing that most likely this is being caused by some sort of a high intensity magnetic field being generated by the ship's propulsion system, etc., etc. Would this be some? [passage omitted]
+Now everybody is theorizing that most likely this is being caused by some sort of a high intensity magnetic field being generated by the ship's propulsion system, etc., etc. Would this be some? You know, if the technology was developed, would this be possible to have this put aboard a police car without disabling a police car's engine also and then crippling everybody on the highway for about a half a mile around you, like some sort of a close proximity high intensity disruptor beam or something?
 
 [01:33:02] John B. Alexander:  
 UFO literature, of course, stopping engines is a common topic. One difference between using electrical pulse systems that we were talking about and what you hear with the UFOs is the engines come back on. The engines that are stopped with electrical pulse power don't come out because the reason they stop is that you have burned out one of the components of the engine.
@@ -1135,13 +1135,13 @@ Oh, I was talking there. One of the sensitive systems we didn't talk about, or t
 Well you're exactly right. Give me an example of you say there are bugs that would eat trash. Interesting, but very scary. If you apply that technology to the battlefield, how how would you apply that technology theoretically to the battlefield? Sure.
 
 [02:13:07] John B. Alexander:  
-[passage omitted]
+The simplest thing is to look at oil. I mean, oil is a major reserve. Petroleum products are needed by all militaries to move.
 
 [02:13:13] Art Bell:  
 Oh yes.
 
 [02:13:18] John B. Alexander:  
-Now, one thing you've got to remember: these act quite slowly. [passage omitted] you know, [passage omitted] Remember, these very same bugs that I'm describing are treatment of choice in oil slicks. We want them. They're considered good. They're considered bad if you talk about it in another context.
+Now, one thing you've got to remember: these act quite slowly. We're talking about something that's going to take a few months. You're not going to go out and sprinkle bugs on the battlefield and have all of the gasoline get eaten up in a short period of time? That's not the way it's going to work. But as a strategic system, if I wanted to degrade, say, a country's entire oil supply, you could do that over, you know, inoculate it and have this happen over a long period of time. Remember, these very same bugs that I'm describing are treatment of choice in oil slicks. We want them. They're considered good. They're considered bad if you talk about it in another context.
 
 [02:14:03] Art Bell:  
 How likely is it that we would create a bug that would begin eating but wouldn't stop when we wanted it to?
@@ -1153,7 +1153,7 @@ My project manager on that used to call it the bug that ate Cleveland.
 Yeah.
 
 [02:14:15] John B. Alexander:  
-And we said, well, we'd give up Cleveland, but you know, no. The reality is that sorry, Cleveland. [passage omitted] And by and large, they just they have never encountered a system that becomes omnipotent.
+And we said, well, we'd give up Cleveland, but you know, no. The reality is that sorry, Cleveland. Organisms have natural selections, and they die out. We have never encountered something that would continue to grow. This was one of the questions when they started looking at biological attacks on the coca plants. They said, well, if it eats coca, and after that crop is gone, what happens if it mutates to something else? And by and large, they just they have never encountered a system that becomes omnipotent.
 
 [02:14:54] Art Bell:  
 That's fascinating. All right, first time caller line, you're on the air with Dr. John Alexander. Where are you, please?
@@ -1222,7 +1222,7 @@ Yes. Good morning, General and Doctor Doctor and Art. It's Bob from Pocatello.
 Yes, Bob.
 
 [02:19:14] Caller 9 (Bob):  
-Yes, sir. You know, the black research it was being conducted by the National Reconnaissance Office under the National Security Agency, which is probably gets about as black as you can get. I mean, it follows up On some of the observations in the book *The Body Electric* by Dr. Becker of the VA, and he expressed concern on secret naval experimentation following up on the principles of the Soviet Lita machine. [passage omitted] So, getting test subjects to hear voices in their heads, you know, if a person doesn't say there might not be a political overview of this, and of course, I I understand that we we have to understand what a potential enemy might be able to do, but but looking at the possibilities of HAARP, and I think, and I think you're stonewalling this person that called before the break and talking to Art during the break is indicative there that I mean this might be one of those classified areas, but I think the general public has a right to know that the you know that there are capabilities in this area, and and be warned, don't you?
+Yes, sir. You know, the black research it was being conducted by the National Reconnaissance Office under the National Security Agency, which is probably gets about as black as you can get. I mean, it follows up On some of the observations in the book *The Body Electric* by Dr. Becker of the VA, and he expressed concern on secret naval experimentation following up on the principles of the Soviet Lita machine. That is, you know, and separate two RF carriers at the whole body or brain cage resonance. You separate those two carriers by 10 to 15 hertz, which you know the brain delta waves. You induce sleep. And he spoke of a whole autotram of people being put to sleep by relatively low power. And he was concerned because they were also experimentation at sinus heart rhythm frequencies, in which case they were able to get some effect there, and in audio modulation, of course, a neurophone operates on these principles. So, getting test subjects to hear voices in their heads, you know, if a person doesn't say there might not be a political overview of this, and of course, I I understand that we we have to understand what a potential enemy might be able to do, but but looking at the possibilities of HAARP, and I think, and I think you're stonewalling this person that called before the break and talking to Art during the break is indicative there that I mean this might be one of those classified areas, but I think the general public has a right to know that the you know that there are capabilities in this area, and and be warned, don't you?
 
 [02:21:06] Art Bell:  
 All right. Are you stonewalling, Doctor?
@@ -1343,22 +1343,22 @@ It depends on. I'm not sure what they're getting at. One of the things that we d
 That's right.
 
 [02:31:29] John B. Alexander:  
-One of the things we were interested in is stopping engines. Exactly. [passage omitted]
+One of the things we were interested in is stopping engines. Exactly. And certainly getting you can do it with acetone or halons or getting any kind of something that basically gets in and stops the combustion system from operating.
 
 [02:31:50] Art Bell:  
 Flame out and down she goes.
 
 [02:31:52] John B. Alexander:  
-Yeah, basically. Now the problem is doing it in the air. You can look at that's extremely difficult. [passage omitted] Having said that, one of the problems is with most of the systems. All they have to do is you know wait for the gas to dissipate and you can turn it back on again.
+Yeah, basically. Now the problem is doing it in the air. You can look at that's extremely difficult. Getting the concentrations necessary on the ground are more feasible. Having said that, one of the problems is with most of the systems. All they have to do is you know wait for the gas to dissipate and you can turn it back on again.
 
 [02:32:14] John B. Alexander:  
-There there [passage omitted]
+There there are things that can go in and just burn up the engine, which is more effective if you're not worried about what happens to the engine. Some people worry about doing this in the air, and the problem there is a density issue. Getting the concentrations necessary at the right place at the right time is exceedingly difficult.
 
 [02:32:36] Art Bell:  
 Missiles still do a better job.
 
 [02:32:39] John B. Alexander:  
-Yeah, you're back to really. [passage omitted]
+Yeah, you're back to really. If you want to bring it down, hit the kill is about as good as it gets.
 
 [02:32:45] Art Bell:  
 All right, first time caller line. Call the wildcard lines area 702-727-1295. All right, we're going to have to take that out. We don't allow last names on the air, sir. So
@@ -1493,7 +1493,7 @@ Before I ask the doctor my particular question, I don't know if you talked to hi
 No.
 
 [02:39:20] Caller 14 (Pete):  
-Okay, Doctor. In Tom Clancy's one of his recent books, " Dead of Honor," [passage omitted] Could you comment on that?
+Okay, Doctor. In Tom Clancy's one of his recent books, " Dead of Honor," He describes a weapon used by our boys as being a three million candle watt searchlight that shines into the eyes of Japanese pilots and knocks them out straight through their optic nerve. I was wondering if maybe it might really be something more like a pulsing light that does brainwave entrainment, sort of an artificial epileptic fit at a distance. Could you comment on that?
 
 [02:39:49] John B. Alexander:  
 Interesting.
@@ -1502,7 +1502,7 @@ Interesting.
 Yes.
 
 [02:39:51] John B. Alexander:  
-Yeah. Tom actually got that from me, and as a matter of fact, the first raid in Debt of Honor is a total non-lethal weapons thing that we had. [passage omitted] It gets back to the problem of using any system against people. They they will work on one person and not on the next.
+Yeah. Tom actually got that from me, and as a matter of fact, the first raid in Debt of Honor is a total non-lethal weapons thing that we had. This I feed him stuff like that, and what he actually in using the light as he did there-that was at the an airport in Japan, and it was showing that the fallibility of non-lethal weapons because the plane crashes and over they blinded the pilot and he couldn't land. As far as pulsing, the problem with that is that you epileptic seizures, but predominantly in people who are predisposed. It's one of the problems you've had in discos and whatnot, where you have strobe lights. If you find people who've had EEGs and you see delta waves that are embedded in there, you can trigger them, but it's more. It gets back to the problem of using any system against people. They they will work on one person and not on the next.
 
 [02:40:59] Art Bell:  
 And presumably, if that was a weapon of choice, you wouldn't have pilots subject to epileptic seizure.
@@ -1550,19 +1550,19 @@ Oh no. I'm sorry. I must have been taking a bathroom break.
 I see. Well, during your bathroom break, I mentioned that, and I think the doctor's answer was that that may well or may well not be, but nevertheless they did explode something over there that, short of a nuclear weapon, was a gigantic bang.
 
 [02:42:10] Caller 15:  
-[passage omitted]
+Yeah, my understanding was it releases a fuel spray, and then what happens is it's ignited.
 
 [02:42:17] Art Bell:  
 Yes.
 
 [02:42:17] Caller 15:  
-[passage omitted]
+And it actually creates a megaton explosion.
 
 [02:42:22] Art Bell:  
 Mm-hmm. Is that roughly accurate, doctor?
 
 [02:42:23] John B. Alexander:  
-Well, I wouldn't give it any specific. You can, you know, control. It depends on the amount of fuel is put in. [passage omitted] One of the areas that it was looked for, looked at initially, was as a for clearing minefields because you cause a uniform blast overpressure.
+Well, I wouldn't give it any specific. You can, you know, control. It depends on the amount of fuel is put in. It's called fuel air because it's a double hit where you send in the you put in the fuel, have it disperse, and then ignite, and You get tremendous blast overpressure. One of the areas that it was looked for, looked at initially, was as a for clearing minefields because you cause a uniform blast overpressure.
 
 [02:42:59] Art Bell:  
 That's right, and it would just set them off. Right. Wildcard line, you're on the air with Dr. Alexander. Where are you, please?

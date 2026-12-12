@@ -1040,7 +1040,7 @@ Yes. Whether or not the person's killed or not, if you kill them, you're probabl
 Well, yes, but the presumption of that question is that is what you're doing. Now it goes back to what this caller said about the kneecap shot. In other words, if you're a good enough shot that you could disable him by taking out his knee, should you do that or should you shoot to kill?
 
 [01:32:30] Alexander Jason:  
-Well, you really you really shouldn't define it that way because in a real emergency event where you're going to use deadly force, you're lucky to hit the guy at all, [passage omitted]
+Well, you really you really shouldn't define it that way because in a real emergency event where you're going to use deadly force, you're lucky to hit the guy at all, and you should aim for the center of mass, not because that's the most deadly spot, is that gives you the best hit probability, because you're going to be very nervous, things are moving quickly, he's maybe moving, you're moving, you just want to get some shots there to stop him from attacking you or stop him from doing what he's doing, to prevent him from shooting you or stabbing you or whatever he's trying to do, and that is you just you just shoot. You don't you don't think about I'm going to wound him, I'm going to kill him. And if you do, if you if you have that presence of mind, don't say that. When the police get there, you say I shot him. You know, I don't know where I hit him in the knee, whatever. You don't say. You know, I thought I just hit him in the knee because I knew I know that I can kill him. So I thought that then it sounds like you're you're some kind of nut. This is kind of weird. Where you're picking your shots and stuff. Just the guy threatened my life and I shot him.
 
 [01:33:26] Art Bell:  
 The great. What about the great? Remember the great case? I can't remember the guy's name just offhand right now. It'll come back to me. The subway in New York. Hey,
@@ -1088,7 +1088,7 @@ That's exactly right. But you know, on the subject of bullets, like like choice 
 True. We really have not talked about guns specifically. Alex, do you have any suggestions for the average homeowner?
 
 [01:36:16] Alexander Jason:  
-Yeah. Well, I can just say this. Look, all the stuff about bullets and this bullet and that bullet, and you get into all this ammunition. You read gun magazines. You're really going down the wrong path. The difference between bullets, basic bullet design, is very little. And whether black tail is going to do more than a silver tip, or so on, is a very little difference. [passage omitted] Right. But don't get caught up in the stuff. You know, your brain doesn't know the difference between a black talent and a gray talent. Or
+Yeah. Well, I can just say this. Look, all the stuff about bullets and this bullet and that bullet, and you get into all this ammunition. You read gun magazines. You're really going down the wrong path. The difference between bullets, basic bullet design, is very little. And whether black tail is going to do more than a silver tip, or so on, is a very little difference. What you want is a bullet that penetrates deeply, and that is a bullet that has a lot of mass to it and will stay together. And the black talent is a good bullet. I mean, I'm not selling any things or promoting any of them. Right. But don't get caught up in the stuff. You know, your brain doesn't know the difference between a black talent and a gray talent. Or
 
 [01:36:56] Art Bell:  
 That's true.
@@ -1100,7 +1100,7 @@ A bullet that suffers your spinal cord is going to be a bullet that suffers your
 Well, I think there's two things you consider, right? Mass and velocity.
 
 [01:37:19] Alexander Jason:  
-Okay, velocity is not important in wounding, and with handgun bullets is one of the greatest myths that velocity has anything to do with. That you want low velocity, not high velocity. High velocity causes bullets to come apart, and if you get a high enough velocity, there have been tests with bullets like like 8,000 feet per second. These are in special laboratory situations. And what happens when a bullet hits tissue is it just breaks up and blows up essentially. So it makes a very nasty surface wound, but it won't do anything to the vital organs which are deep inside. So the more velocity you get, the more distortion of the bullet you're going to get, flattening out and breakup of the bullet, and it won't penetrate as far because you get too much you get too much frontal area and it increases the drag. [passage omitted]
+Okay, velocity is not important in wounding, and with handgun bullets is one of the greatest myths that velocity has anything to do with. That you want low velocity, not high velocity. High velocity causes bullets to come apart, and if you get a high enough velocity, there have been tests with bullets like like 8,000 feet per second. These are in special laboratory situations. And what happens when a bullet hits tissue is it just breaks up and blows up essentially. So it makes a very nasty surface wound, but it won't do anything to the vital organs which are deep inside. So the more velocity you get, the more distortion of the bullet you're going to get, flattening out and breakup of the bullet, and it won't penetrate as far because you get too much you get too much frontal area and it increases the drag. So you want a bullet actually a 38 is better than a 357. A lot of people out there right now jumping on their chairs thinking I'm crazy. You want a nice low velocity like a 38 158 grain lead hollow point.
 
 [01:38:14] Art Bell:  
 Something that'll go thump.
@@ -1270,13 +1270,13 @@ All right. In your in your judgment about a specific handgun load and its abilit
 Oh, I have lots of data. Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.
 
 [01:51:48] Alexander Jason:  
-It makes a hole, and where it hits, it destroys that tissue. If the tissue is not vital to the body's operational functioning, it doesn't do much in terms of stopping a person immediately. [passage omitted] Now there are people who who you shoot at, and you hit them in the pinky or skin them like I described, and they'll fly backwards. But that doesn't mean that the bullet had any particular effect. It's the reaction to it, and you can't attribute that to velocity. Velocity, the only velocity needed, bullet is is the minimum amount to penetrate deeply, and beyond that is counterproductive. It gives you more recoil, it does more harm to the gun, and it causes the bullet to over distort and come apart, which doesn't is not a good idea. So
+It makes a hole, and where it hits, it destroys that tissue. If the tissue is not vital to the body's operational functioning, it doesn't do much in terms of stopping a person immediately. If it hits them in the spine or the central nervous system, the person will generally go down immediately. That's the important thing. Now there are people who who you shoot at, and you hit them in the pinky or skin them like I described, and they'll fly backwards. But that doesn't mean that the bullet had any particular effect. It's the reaction to it, and you can't attribute that to velocity. Velocity, the only velocity needed, bullet is is the minimum amount to penetrate deeply, and beyond that is counterproductive. It gives you more recoil, it does more harm to the gun, and it causes the bullet to over distort and come apart, which doesn't is not a good idea. So
 
 [01:52:33] Art Bell:  
 Your argument is you want mass on target.
 
 [01:52:35] Alexander Jason:  
-[passage omitted]
+You want bullet placement is the most important thing, placement and penetration that the bullet is placed in a vital area and it can penetrate deeply enough to hit like the aorta, the central, the spine, the front, that sort of thing.
 
 [01:52:48] Art Bell:  
 All right, makes sense. Wildcard line, you're on the air with Alex Jason. Hi.
@@ -1297,25 +1297,25 @@ Well, thank you.
 I've been a firearms instructor for security in Las Vegas for about 14 years, and I've got a burning question for you. I need to preface it real quick. We teach our officers that to have a justifiable homicide, you have to have four elements. That would be ability, opportunity, manifest intent, and then preclusion. And I'm sure you're familiar with all those terms. We teach our officers that a primary objective in using deadly forces to incapacitate an opponent. And my question is, we also train them to to use a two round incapacitation tat. What's your take on that?
 
 [01:53:44] Alexander Jason:  
-Well, the the [passage omitted] So, well, the first of all, as you say, police and and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him. take away his capacity to do you great bodily injury, yes, or to a hostage or whatever else. So let's put that aside. [passage omitted] And I testified in cases where the police have shot people, and they say, " Well, we shot them five times. Isn't that excessive force?" No, I don't think so.
+Well, the the second shot is for insurance. So, well, the first of all, as you say, police and and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him. take away his capacity to do you great bodily injury, yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that that's justified. And I testified in cases where the police have shot people, and they say, " Well, we shot them five times. Isn't that excessive force?" No, I don't think so.
 
 [01:54:51] Caller 8:  
 I always have a student ask me, " What's that second shot for?" And what we tell them is that
 
 [01:54:57] Alexander Jason:  
-[passage omitted]
+In the heat of combat,
 
 [01:54:59] Alexander Jason:  
-[passage omitted]
+If you're going to have to draw and fire quickly, the second shot is to ensure that
 
 [01:55:06] Unknown Speaker 2:  
-[passage omitted]
+You get one end where it's supposed to go because the first one may not go where it's supposed
 
 [01:55:11] Alexander Jason:  
-[passage omitted] Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. and she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited because she did her thing. Fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again before he died. Killed her.
+Go. Well, sure, but I think you should continue to shoot. Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. and she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited because she did her thing. Fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again before he died. Killed her.
 
 [01:55:39] Caller 8:  
-[passage omitted]
+We tell him two rounds center mass, then the pelvic girdle, and then the last shot
 
 [01:55:42] Alexander Jason:  
 [passage omitted]
@@ -1327,13 +1327,13 @@ I always have a student ask me, " What's that second shot for?" And what we tell
 Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a like a like a piece of glass. That's complete nonsense. [passage omitted]
 
 [01:56:21] Art Bell:  
-All right, so no hard and fast rule. [passage omitted]
+All right, so no hard and fast rule. Keep shooting until they're down. That
 
 [01:56:25] Alexander Jason:  
-[passage omitted]
+Until they're not doing what they're,
 
 [01:56:27] Art Bell:  
-[passage omitted]
+What they've threatened to do.
 
 [01:56:28] Art Bell:  
 All right, that certainly makes sense. East of the Rockies, you're on the air with Alex Jason. Good morning.
@@ -1587,7 +1587,7 @@ Right.
 Be impractical. So there are vests and there are vests. Now, the vests that stop rifle bullets have to have, by current technology, steel or ceramic in them. They can't be the Kevlar, polyaramid type fibers alone. They have to have something more than that, but for handgun bullets, you can generally stop almost all handgun bullets. The normal handgun bullets with fabric.
 
 [02:12:52] Caller 11 (John):  
-Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. [passage omitted]
+Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls.
 
 [02:13:33] Alexander Jason:  
 Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's that's a hell of a gun. But I hope you don't deny me the right to have a . 22 if that's what I wanted.
@@ -1607,7 +1607,7 @@ You know.
 So the fact of the matter is, I believe the . 22 is the weapon of choice for professional assassins. Is that true or a myth?
 
 [02:14:03] Alexander Jason:  
-It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their their equipment load, because there's so few. [passage omitted] [passage omitted] [passage omitted] So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
+It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
 
 [02:14:48] Art Bell:  
 All right, Wildcard Line, you're on the air with Alex Jason in San Francisco. Hi, where are you?
@@ -1793,19 +1793,19 @@ I've seen this tape.
 The deadly weapons tape, probably.
 
 [02:23:44] Caller 14:  
-Right, and it was beautiful. It was excellent. I loved it. In fact, I was about 18. No, I was 20 years old when I saw it. I'm 30 now, and I have reflected back on it many times. [passage omitted]
+Right, and it was beautiful. It was excellent. I loved it. In fact, I was about 18. No, I was 20 years old when I saw it. I'm 30 now, and I have reflected back on it many times. Is this the tape, or at the end, you actually do shoot the engine block with a 60 caliber?
 
 [02:23:58] Alexander Jason:  
-[passage omitted]
+Well, we shoot a car with caliber machine gun.
 
 [02:24:01] Caller 14:  
-[passage omitted]
+50 caliber machine gun. It does go through the block, actually. Armored
 
 [02:24:05] Alexander Jason:  
-[passage omitted]
+Piercing incendiary
 
 [02:24:07] Caller 14:  
-[passage omitted] Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right? Yes,
+Bullet. Right. It shot through the seat. Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right? Yes,
 
 [02:24:15] Alexander Jason:  
 Yes.
@@ -1850,7 +1850,7 @@ Yeah, we're here. Well, what we got, what we had going on is I had this gentlema
 No, no, it's a very good point. Yeah, I can imagine he would perceive his life was in danger if he didn't comply in one way or the other.
 
 [02:28:47] Alexander Jason:  
-But here's the bottom line on it. Now, what would how the police would look at it is this: Let's say, so you, you, he went through this whole thing, and then you, meanwhile, got the gun up under your seat and just shot him. And they would say, well, now wait a minute. You know, the guy who didn't threaten you, and he may have said that the choice number three, he didn't, but there was no imminent threat. [passage omitted] But what what the police are looking for is an understanding that there was a threat to bodily harm or a crime that's being committed, a serious crime, one of the serious crimes, rape, robbery, murder, that sort of thing. He was intending to do that. So it's got an odd situation. So if you said, well the guy told me this and he told me that and then he said I had three choices and he didn't name the third one, so I figured that was a bodily harm, so I just took my gun and shot him. I don't know, you know the people we taking a close look at that. Now then it would come up to like, what's the press saying about this? Poor innocent hitchhiker killed by savage white racist or you know how this this portrayed, and that would make a big difference. So in that situation, you did the right thing.
+But here's the bottom line on it. Now, what would how the police would look at it is this: Let's say, so you, you, he went through this whole thing, and then you, meanwhile, got the gun up under your seat and just shot him. And they would say, well, now wait a minute. You know, the guy who didn't threaten you, and he may have said that the choice number three, he didn't, but there was no imminent threat. Now, if he just jumped in the car, and you pulled your gun and shot him, you sort of have a better case than if you had this chat with him about what he wants and so on, because then the assumption be jumping the car, he's gonna he's gonna rob you, he's gonna get you. But what what the police are looking for is an understanding that there was a threat to bodily harm or a crime that's being committed, a serious crime, one of the serious crimes, rape, robbery, murder, that sort of thing. He was intending to do that. So it's got an odd situation. So if you said, well the guy told me this and he told me that and then he said I had three choices and he didn't name the third one, so I figured that was a bodily harm, so I just took my gun and shot him. I don't know, you know the people we taking a close look at that. Now then it would come up to like, what's the press saying about this? Poor innocent hitchhiker killed by savage white racist or you know how this this portrayed, and that would make a big difference. So in that situation, you did the right thing.
 
 [02:30:06] Art Bell:  
 All right, a question for you, general question, Alex. Do we have a fair justice system? In your opinion, I know it's a very general question, but is it fair? I mean, the perception is, if you've got money, if you're accused of a crime, you can get the right experts, maybe people like you, the right attorneys, dream teams, that sort of thing. Your chances of walking are much better. Is that fair, or just the way it is?
@@ -1874,7 +1874,7 @@ I wanted to know if he could give me a little more information about both the BB
 All right, well we just covered that one.
 
 [02:31:38] Alexander Jason:  
-Well, I got to say one thing about guard dogs. I know there was a case where somebody, I think they murdered. Well, was convicted of murdering his wife by ordering his dog to attack the wife and it killed her pit bull, I think, and he was convicted of murder. [passage omitted] So by any instrument, by any any method, that that's illegal. Now if someone's attacking you and you want a dog to attack them, yeah, that's okay. A dog, dog is not generally considered deadly force, but I don't think it's really been defined. I know I had a case once where we had to use some dogs, and I got this guy I knew at the San Francisco Police Department, his dog expert. I said, " Now, you know, if I take the dog out of somebody, is that my is the same as shooting somebody, or what is it?" We had a big discussion about it.
+Well, I got to say one thing about guard dogs. I know there was a case where somebody, I think they murdered. Well, was convicted of murdering his wife by ordering his dog to attack the wife and it killed her pit bull, I think, and he was convicted of murder. So any instrument you use, you know, if you tell a two year old, if you could train a two year old, a three year old, go over there and stick this in into mommy or whatever. I mean, you can commit murder, not the child. It wouldn't be considered murder, but you would. So by any instrument, by any any method, that that's illegal. Now if someone's attacking you and you want a dog to attack them, yeah, that's okay. A dog, dog is not generally considered deadly force, but I don't think it's really been defined. I know I had a case once where we had to use some dogs, and I got this guy I knew at the San Francisco Police Department, his dog expert. I said, " Now, you know, if I take the dog out of somebody, is that my is the same as shooting somebody, or what is it?" We had a big discussion about it.
 
 [02:32:33] Art Bell:  
 All right, here's a question I'd like to ask you, which you're free not to answer, Alex. But somebody with your depth of knowledge of crime scenes, ballistics, all the rest of it, if you wanted to commit a murder and not be caught, could you?
@@ -1886,7 +1886,7 @@ You have to be able to control all the variables, and that's very difficult to s
 Yeah.
 
 [02:33:30] Alexander Jason:  
-So you have both hands in close proximity to the gun. You have gunshot residue perhaps on both hands. You have, you just can't tell. So sometimes that happens. I'm sure it does. [passage omitted] Well, you saw some of the stuff from the OJ trials. Sure. The depth of forensic science now, when they really go to town and collect everything properly and analyze it properly, you have a hard time getting away with something.
+So you have both hands in close proximity to the gun. You have gunshot residue perhaps on both hands. You have, you just can't tell. So sometimes that happens. I'm sure it does. But could I plan one? Oh gosh, I have to wear a decontamination suit. I mean, you wouldn't believe that. Well, you saw some of the stuff from the OJ trials. Sure. The depth of forensic science now, when they really go to town and collect everything properly and analyze it properly, you have a hard time getting away with something.
 
 [02:33:53] Art Bell:  
 Awful lot of difference. Awful lot of difference between now and a hundred years ago,
@@ -1989,13 +1989,13 @@ There's one one thing that Alex hasn't mentioned.
 All right.
 
 [02:38:19] Caller 18:  
-And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self defense that you don't want to have to do is shoot anyone. [passage omitted]
+And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self defense that you don't want to have to do is shoot anyone. And the best way to avoid that is to use guns with a large hole. In other words, if you're using a pistol to defend yourself, use a . 45. Because when someone sees that big hole, they know that you mean what you're going to say. And when you're using, above all else, a shotgun, any time a woman points a 12 gauge shotgun at someone, he's going to jump out the window down the stairs.
 
 [02:38:59] Art Bell:  
 Oh yeah.
 
 [02:39:00] Caller 18:  
-He is not going to face it, [passage omitted]
+He is not going to face it, and if he does, you better shoot him immediately.
 
 [02:39:05] Art Bell:  
 Well, that's going to be crazy. He's nuts. Oh, yeah.
@@ -2028,7 +2028,7 @@ Just a couple of quick points to make, and then I'll let you take over. The firs
 Yeah, oh, that is that that is a very good point.
 
 [02:40:00] Alexander Jason:  
-If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The the the skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you you generally don't know if you shot someone. [passage omitted]
+If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The the the skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you you generally don't know if you shot someone. If they fall down, look at what they what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
 
 [02:40:58] Art Bell:  
 So when we in a movie in a movie when we see somebody shot and they literally fly across the room, that's right. That's generally baloney.

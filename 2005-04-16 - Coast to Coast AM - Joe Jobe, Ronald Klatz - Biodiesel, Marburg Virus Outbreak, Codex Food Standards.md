@@ -566,16 +566,16 @@ Does anybody yet, Doctor, know what the vector is? In other words, this this Ebo
 Well, they know that it it's that it it can be carried or it can be transmitted through green monkeys. Now, green monkeys are kind of interesting because green monkeys are one of the favorite research animals used by virologists and other infectious disease researchers in Africa. But they don't know what other vectors are involved.
 
 [00:57:22] Art Bell:  
-Well, as sorry as I am for those in Africa, and I'm sure most Americans would join me in this, I read this horrid little novel recently, which actually was, I'm afraid, quite good. [passage omitted]
+Well, as sorry as I am for those in Africa, and I'm sure most Americans would join me in this, I read this horrid little novel recently, which actually was, I'm afraid, quite good. And it was a scenario in which, in this case, there was a horrible outbreak of something not even as bad as Marburg in China, and a couple of Al Qaeda terrorists went in and got blood samples, and they went away to a secret little location and started culturing this crap, and set it loose. Well, that would seem like a valid worry with respect to Marburg. I mean, for example, if somebody got a Marburg sample of the current Marburg in Africa and let it loose in Chicago,
 
 [00:58:08] Ronald Klatz:  
-It would not be pretty. [passage omitted]
+It would not be pretty. It seems to be this new this new strain, and one again wonders how it went from a twenty three percent lethality to you know its current ninety percent plus lethality.
 
 [00:58:25] Art Bell:  
 Anybody have any thoughts like you?
 
 [00:58:27] Ronald Klatz:  
-Well, it it it would seem to be a a very you know a very good candidate for biological weapon, as you suggest. Now, maybe someone is playing around with it. [passage omitted] Now, again, I'm I just want to make it real clear for your listeners that you know my my background is in biotechnology and biomedical research, and I am not a specialist in infectious disease. And you know, I'm happy to have this conversation, but I don't want to mislead anyone to say that I'm giving you any deep inside information. I know as much as other physicians know who read medical websites and who are plugged into CDC and the World Health Organization, other groups like that.
+Well, it it it would seem to be a a very you know a very good candidate for biological weapon, as you suggest. Now, maybe someone is playing around with it. As a matter of fact, chances are very good that you know many someone's are playing around with these sort of things. And certainly, it's been suggested in some circles that you know many of these infections that we're seeing now, including West Nile virus, and you know you know even AIDS, was you know was in one way or another due to some either research or weapon research or biological experiments that got out of hand. Now, again, I'm I just want to make it real clear for your listeners that you know my my background is in biotechnology and biomedical research, and I am not a specialist in infectious disease. And you know, I'm happy to have this conversation, but I don't want to mislead anyone to say that I'm giving you any deep inside information. I know as much as other physicians know who read medical websites and who are plugged into CDC and the World Health Organization, other groups like that.
 
 [00:59:41] Art Bell:  
 Huh. When I spoke to you the other day on the phone, I heard what is usually a very optimistic, forward-looking guy sounding kind of depressed. Would you say that's a fair assessment? Okay,
@@ -736,7 +736,7 @@ Get in a car and go.
 Well, I would certainly, I would strongly consider. I would either consider hunkering down and staying where I was, and not coming in contact with too many people.
 
 [01:14:55] Unknown Speaker 3:  
-[passage omitted]
+If there was a deliberate spread of Marburg in Chicago, or for that matter, any major U.S. city, you know, with a very dense central population, as our cities have, and it was intentionally spread in places like subways.
 
 [01:15:12] Art Bell:  
 And I, I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How, how long might Marburg virus last on a surface? Typically,
@@ -745,64 +745,64 @@ And I, I don't know. You can just imagine how horrible it really could be. I, I,
 I have no idea what the latency of it, what what its its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.
 
 [01:15:40] Art Bell:  
-If all right, then let me try this little scenario on you. [passage omitted][passage omitted]
+If all right, then let me try this little scenario on you. Since we apparently. this Marburg can be caught through aerosolized a device.If it were, if a little airplane flew over Chicago and sprayed Marburg, what are the likely results?
 
 [01:16:00] Ronald Klatz:  
-Oh, catastrophic! [passage omitted]
+Oh, catastrophic! If this material can be spread by droplet, and I believe, you know, the chances are good that it can. If it was to be spread efficiently through aerosolization from a crop dusting plane or a spraying device,
 
 [01:16:22] Art Bell:  
 Exactly,
 
 [01:16:22] Art Bell:  
-[passage omitted]
+You could potentially infect hundreds of thousands of people in the space of a day.
 
 [01:16:35] Unknown Speaker 3:  
-[passage omitted]
+If you were going to test a newer, deadlier version of Marburg with a very, very high.
 
 [01:16:43] Ronald Klatz:  
-Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. [passage omitted]
+Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. So if it was if it was sprayed during the day and it was you know any reasonable exposure to you know high intensity sunlight that would tend to deactivate the virus.
 
 [01:17:05] Unknown Speaker 3:  
-[passage omitted]
+Well, then they wouldn't spray it during the
 
 [01:17:08] Art Bell:  
-[passage omitted]
+Day.
 
 [01:17:08] Ronald Klatz:  
 Well, okay. Well, let's hope they don't spray it ever.
 
 [01:17:11] Art Bell:  
-Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. [passage omitted]
+Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, " Oh yeah, another outbreak in Africa. What else is new?"
 
 [01:17:41] Ronald Klatz:  
-Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. [passage omitted] Well, that's a good question, aren't?
+Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
 
 [01:18:17] Unknown Speaker 3:  
-[passage omitted]
+How hard would it be for a terrorist to go to this part of Africa and perhaps come up with a blood sample?
 
 [01:18:25] Ronald Klatz:  
 Probably not that difficult.
 
 [01:18:28] Unknown Speaker 3:  
-[passage omitted]
+How hard would it be once you had that blood sample to culture additional quantities or big quantities of Marburg?
 
 [01:18:37] Art Bell:  
-[passage omitted]
+If you had a if you had a biological laboratory,
 
 [01:18:42] Art Bell:  
 Yes,
 
 [01:18:43] Art Bell:  
-[passage omitted]
+And you know it wouldn't have to be a terribly sophisticated biological laboratory.
 
 [01:18:47] Art Bell:  
 Was going to be
 
 [01:18:47] Unknown Speaker 3:  
-[passage omitted]
+My next question: How sophisticated would it have to be?
 
 [01:18:51] Ronald Klatz:  
-Well, not you know. [passage omitted]
+Well, not you know. As the World Health Organization said, they sent out they sent out their samples to four thousand laboratories around the world. So there's at least four thousand laboratories that are capable of handling biological tissue and probably amplifying biological tissues, and that's and that's WHO approved laboratories. So if you assume that this would not be an approved laboratory, there's probably quite a few more. It would not have to be that sophisticated. It would be certainly within the reach of anyone who had access to standard. microbiological technologies, hospitals technologies. You know, you would not need this. Is not Star Wars stuff,
 
 [01:19:40] Art Bell:  
 Doctor. Once you've unfortunately, once you've contracted Marburg, is there anything that you, as a doctor, can do to save that person's life? Anything at all?
@@ -937,7 +937,7 @@ So that means guys in spacesuits, virtually Exactly. Sealed sealed rooms, air ov
 Exactly.
 
 [01:32:20] Art Bell:  
-All right. So, bio level four danger. Now, in America, with bio level four agents, we do have the spacesuits. We have labs. We have locked, sealed, over pressurized rooms, and that's kind of precautions people take. But somehow, see what worries me is that's one picture in labs where that it can be safely handled, I guess. [passage omitted]
+All right. So, bio level four danger. Now, in America, with bio level four agents, we do have the spacesuits. We have labs. We have locked, sealed, over pressurized rooms, and that's kind of precautions people take. But somehow, see what worries me is that's one picture in labs where that it can be safely handled, I guess. But now, think about an African village or villages, perhaps even in a region. Well, see, I'm thinking maybe as a terrorist would think, they might not. They might have a hard time getting into that level four lab and stealing, but they might not have as hard a time getting to that area of Africa being stricken right now, right?
 
 [01:33:08] Ronald Klatz:  
 No, I would not imagine it would be difficult at all.
@@ -949,13 +949,13 @@ All right, I just sort of thought of a term during the news. Think of the term "
 All right,
 
 [01:33:23] Unknown Speaker 3:  
-[passage omitted]
+Vectoring martyrs. Now that would only be a concerning thing, of course, if you had people willing to die for their cause, right?
 
 [01:33:33] Ronald Klatz:  
 Certainly, certainly, some of these people are willing to die for their cause. Yes,
 
 [01:33:40] Unknown Speaker 3:  
-[passage omitted]
+Vectoring martyrs. That's a terrible phrase and a terrible thought. So, you know, with that with those things in mind, and I don't see how you cannot have them in mind. Shouldn't there be United Nations forces surrounding this area, preventing people from from getting in?
 
 [01:34:04] Ronald Klatz:  
 Well, I don't know that you really can prevent people because they don't know where the viruses is. It would be nice if if if the virus was confined to a nice, clean, small area, but it's already around in several countries. It's in Angola and in several surrounding countries as well. So it's not that nice and neat a deal, and that's that's really the problem.
@@ -1531,7 +1531,7 @@ It is, and we kind of specialize in having people at the top of their game on th
 Ever wonder who?
 
 [02:14:34] Art Bell:  
-You know, I have a computer next to me, handily displaying the message that is sent. Well, messages sent in by all of you with a service called Fast Blast on the website. You can type a question in and send it to me, and I get well thousands during the program. But to give you some idea of what there's a lot of good people in the world, and this is really going to the core of what Dr. Klatz and myself have been talking about for a couple of hours right now. There are a lot of good people in the world, but there is another element out there. I've got this cute little picture of a kitten that fell asleep on top of a ball of yarn on my webcam, and so somebody calling himself Craig from Flagstaff, Arizona, writes to me. Hey Jew boy, [passage omitted] Now, the conspiracy fruitcakes out there have thought that I. They're just certain that I'm Jewish. There's web pages devoted to it out there. I'm not, by the way. I'm Lutheran, but you know that fits in their category of vicious hate thinking. You know, and that's the kind of vicious hate thinking that's going on out there. Hey, Jew boy! [passage omitted] Thanks, Greg. Yeah, that's cool. See, those are the kind of people, Doctor Klatz, that we're in a race with. You know?
+You know, I have a computer next to me, handily displaying the message that is sent. Well, messages sent in by all of you with a service called Fast Blast on the website. You can type a question in and send it to me, and I get well thousands during the program. But to give you some idea of what there's a lot of good people in the world, and this is really going to the core of what Dr. Klatz and myself have been talking about for a couple of hours right now. There are a lot of good people in the world, but there is another element out there. I've got this cute little picture of a kitten that fell asleep on top of a ball of yarn on my webcam, and so somebody calling himself Craig from Flagstaff, Arizona, writes to me. Hey Jew boy, someone needs to slip and light an M eighty under that cat's head on the webcam. Now, the conspiracy fruitcakes out there have thought that I. They're just certain that I'm Jewish. There's web pages devoted to it out there. I'm not, by the way. I'm Lutheran, but you know that fits in their category of vicious hate thinking. You know, and that's the kind of vicious hate thinking that's going on out there. Hey, Jew boy! Someone needs to slip and light an M80 under that cat's head on the webcam. Thanks, Greg. Yeah, that's cool. See, those are the kind of people, Doctor Klatz, that we're in a race with. You know?
 
 [02:16:12] Ronald Klatz:  
 Well, I wish it was that simple, Art. Those people don't bother me so much. I mean, I shouldn't say they don't bother me. They don't scare me as much as the people I think we are in a race with, and that's people who have a completely separate agenda for which way the world is going.
