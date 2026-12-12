@@ -840,7 +840,13 @@ They they go after it like attack dogs. They will they will use everything they 
 Exactly right, Graham. Hold it right there. We're again at the bottom of the hour. Time is just flying right by. Man, this is this is classic stuff. I'm Art Bell. Stay right where you are. No one can stop us now, and that's very nearly true. Never say never. But the fact that Coast to Coast AM has succeeded beyond all expectations is in itself a kind of a hopeful fact against all odds. This program grabbed more listeners than anybody could possibly imagine, and a lot of people were very upset by that fact, and still are. So the fact that we exist and we're virtually unstoppable at this point, in it in itself, says an awful lot. I'm Art Bell. Graham's back right after this. By the way, if you'd like to communicate with me, you can do it very easily on the internet. `artbell@mindspring.com`. That's `artbell@mindspring.com`. Graham, if people want to communicate with you, and after what you've led us through tonight, they're going to. Is there a way to do that?
 
 [02:21:05] Graham Hancock:  
-Yes, absolutely. First of all, through through my my website `www.grahamhancock.com`, I can be reached at graham at grahamhancock dot com, [passage omitted], and and indeed my site mail just transfers through to that Google Mail address, which I've recently I've recently set up. I used to receive all my site mail on a on a a dial up modem, and it just became overwhelming and too much. And I finally, I still feel guilty about this. I finally just couldn't, I just couldn't deal with it anymore. It was taking too long to deal with. But I've now created this new account, and that should be the easier. Now I can't promise to reply to everybody, but I will do. I will do my level best to get to them in due course.
+Yes, absolutely. First of all, through my website `www.grahamhancock.com`, I can be reached at graham at grahamhancock dot com, or I can be reached directly on a Google Mail address, which is graham dot contact at googlemail dot com, and indeed my site mail just transfers through to that Google Mail address, which I've recently set up. I used to receive all my site mail on a dial-up modem, and it just became overwhelming and too much.
+
+[02:21:40] Art Bell:  
+Yes.
+
+[02:21:40] Graham Hancock:  
+And I finally... I still feel guilty about this. I finally just couldn't deal with it anymore. It was taking too long to deal with. But I've now created this new account, and that should be the easier. Now I can't promise to reply to everybody, but I will do my level best to get to them in due course.
 
 [02:21:57] Art Bell:  
 All right, good enough. Wildcard line three. It would be Ralph in Sacramento. You're on with Graham.

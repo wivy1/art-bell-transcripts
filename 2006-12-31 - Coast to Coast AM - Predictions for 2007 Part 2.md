@@ -1867,7 +1867,19 @@ I believe I got a premonition about this, and it's not that unusual, but I think
 That would take a gigantic change in mindset in the country. What do what do you think could produce that, sir?
 
 [02:06:37] Caller 47 (Larry):  
-The indications, like the ice that broke off last week in satellite photos, that's floating around out there that may hit ships, and here in Fort Lauderdale, [passage omitted] All it takes is a few feet, and hotels are underwater. And takes just one little thing like that, combined with several others around the country, to where people say, " You know what? We do have a problem here."
+The indications, like the ice that broke off last week...
+
+[02:06:42] Art Bell:  
+Oh yes.
+
+[02:06:42] Caller 47 (Larry):  
+Satellite photos, that’s floating around out there that may hit ships.
+
+[02:06:45] Art Bell:  
+Right.
+
+[02:06:46] Caller 47 (Larry):  
+And here in Fort Lauderdale, I'm, what, a mile and a half from the Atlantic Ocean near Commercial Boulevard. All it takes is a few feet, and hotels are underwater. And takes just one little thing like that, combined with several others around the country, to where people say, " You know what? We do have a problem here."
 
 [02:07:04] Art Bell:  
 I think that there is the light bulb is going on for more and more people. As you know, I've been involved in this now for years. I've known for years what was happening, and I really I can, I can feel the change. The scientists in the last couple of years have started to collectively get together and say, " Well, sorry, but it's true. It's really happening, and so they're pretty much in agreement now. There's very little dissension on the whole subject of global warming, but I think it's beginning to spread to the people. So you never know.
