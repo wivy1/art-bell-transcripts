@@ -429,37 +429,37 @@ Well, I think for the sake of the audience, because if they heard anything onlin
 [01:12:20] Art Bell:  
 Well, I know some of the audience is going to recall the night that I played that forty minutes, which was pretty hard to listen to, but I couldn't avoid it. It was so fascinating. So, track three, you say, back at the network, go ahead and cue up, and let's play track three.
 
-[01:12:36] William O'Neil:  
+[01:12:38] William O'Neil:  
 So I just turned the camera, TV camera on, sir.
 
 [01:12:42] George Mueller:  
 What did you say, William?
 
-[01:12:42] William O'Neil:  
+[01:12:44] William O'Neil:  
 I said I just turned the TV camera on.
 
-[01:12:44] George Mueller:  
+[01:12:46] George Mueller:  
 Oh, very well.
 
-[01:12:46] William O'Neil:  
+[01:12:48] William O'Neil:  
 You never know, Doctor.
 
 [01:12:49] George Mueller:  
 Yes, I understand, William. All right now, very well. Now let's get on with this. And what I suggest, William, is that we disregard this audio project.
 
-[01:12:54] William O'Neil:  
+[01:13:02] William O'Neil:  
 Audio project?
 
-[01:12:56] George Mueller:  
+[01:13:04] George Mueller:  
 Yes. In your words, Spiricom, and get on with the television aspects.
 
-[01:12:57] William O'Neil:  
+[01:13:12] William O'Neil:  
 Oh, I see. Yeah, I see.
 
-[01:12:58] George Mueller:  
+[01:13:15] George Mueller:  
 How much better it would be, not only to be able to speak, but to visualize the subject you're speaking to. You understand what I mean?
 
-[01:13:19] William O'Neil:  
+[01:13:25] William O'Neil:  
 Yeah, I understand. Just a minute, sir. Just a minute!
 
 [01:13:32] Art Bell:  
