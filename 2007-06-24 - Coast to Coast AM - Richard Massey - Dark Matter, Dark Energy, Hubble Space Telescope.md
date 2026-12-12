@@ -31,295 +31,307 @@ I'm-I'm a little well. I'm no better than the next guy, but the thing is, is tha
 [00:22:30] Art Bell:  
 Oh, what kind of vegetable?
 
-[00:22:33] Caller 2 (Greg):  
+[00:22:33] Caller 1 (Greg):  
 Well, basically, there's a there's a number of different ones, but I I disagree with using food for fuel.
 
 [00:22:42] Art Bell:  
 Well, then why are you involved in in a company that's doing that?
 
-[00:22:46] Caller 2 (Greg):  
+[00:22:46] Caller 1 (Greg):  
 I'm sorry.
 
 [00:22:47] Art Bell:  
 Oh, why are you then involved in a company that's doing exactly that?
 
-[00:22:51] Caller 2 (Greg):  
+[00:22:51] Caller 1 (Greg):  
 Oh no, we we use we can use plants that are you know are not used for fuel right now.
 
 [00:23:01] Art Bell:  
 Oh,
 
-[00:23:02] Caller 2 (Greg):  
+[00:23:02] Caller 1 (Greg):  
 Yeah, it's not it's not.
 
 [00:23:04] Art Bell:  
 Well, like what? I mean, can you tell us, or is it a trade secret?
 
-[00:23:08] Caller 2 (Greg):  
+[00:23:08] Caller 1 (Greg):  
 Well, some are secrets, but the thing is, is that some can be grown here in the United States, but aren't being grown here yet, but only in certain areas, and that's one of the things that needs to be addressed. Also,
 
 [00:23:24] Art Bell:  
 See, you're not you're not exactly opening up with me here.
 
-[00:23:29] Caller 2 (Greg):  
+[00:23:29] Caller 1 (Greg):  
 Okay, there's certain there's certain plants that are known, but are not grown in the United States yet. But the thing is, is that they they grow them in other parts of the world. I mean, the thing is, is that here's the difference between, say, the way that bio diesel is made now. That that's used as heat. We don't use the heat process. We use a chemical process.
 
 [00:23:53] Art Bell:  
 Okay.
 
-[00:23:55] Caller 2 (Greg):  
+[00:23:55] Caller 1 (Greg):  
 So it reduces the amount of pollution. It also reduces by about thirty percent the cost of processing whatever plant matter or product or oil that we're processing.
 
 [00:24:15] Art Bell:  
 Tell me what you're using.
 
-[00:24:17] Caller 2 (Greg):  
+[00:24:17] Caller 1 (Greg):  
 Let's say that that we bought some rancid soybean oil.
 
 [00:24:21] Art Bell:  
 Rancid soybean oil.
 
-[00:24:23] Caller 2 (Greg):  
+[00:24:23] Caller 1 (Greg):  
 Right, that you couldn't use for human consumption.
 
 [00:24:26] Art Bell:  
 Right.
 
-[00:24:27] Caller 2 (Greg):  
+[00:24:27] Caller 1 (Greg):  
 All right, we could process that into fuel that you could burn into a vehicle right now.
 
 [00:24:33] Art Bell:  
 No changes in the engine.
 
-[00:24:36] Caller 2 (Greg):  
+[00:24:36] Caller 1 (Greg):  
 Well, we've got actually. Let Let me back up here. I apologize. I'm a little nervous. I'm sorry.
 
 [00:24:46] Art Bell:  
 Nervous?
 
-[00:24:47] Caller 2 (Greg):  
+[00:24:47] Caller 1 (Greg):  
 Yeah, I'm a little nervous.
 
 [00:24:49] Art Bell:  
 Back up.
 
-[00:24:50] Caller 2 (Greg):  
+[00:24:50] Caller 1 (Greg):  
 Okay, we've got basically three configurations of fuel that work in diesel engines.
 
 [00:24:59] Art Bell:  
 Okay.
 
-[00:25:00] Caller 2 (Greg):  
+[00:25:00] Caller 1 (Greg):  
 One is for off-road with no road tax. One is for a diesel engine with no modifications, and one is for diesel engines with modifications.
 
 [00:25:13] Art Bell:  
 Okay.
 
-[00:25:14] Caller 2 (Greg):  
+[00:25:14] Caller 1 (Greg):  
 Which meaning? Which means adding heat so that changes the viscosity of the fuel.
 
 [00:25:19] Art Bell:  
 Okay.
 
-[00:25:20] Caller 2 (Greg):  
+[00:25:20] Caller 1 (Greg):  
 It thins it out so that it can work correctly, and we've got some fleets working on this fuel for two years now in in in in practice or in in in service for two years. We'll have the results of these trials probably within the next couple of months.
 
 [00:25:43] Art Bell:  
 Okay.
 
-[00:25:43] Caller 2 (Greg):  
+[00:25:43] Caller 1 (Greg):  
 But I've approached some people who are doing the the E85 alcohol stuff, and they're they're interested in bringing this along at a later date as an adjunct to what they're doing now. But the thing is, is that we've got a number of patents on these things. We've got a lot of
 
 [00:26:07] Art Bell:  
 Okay. What what is the what is the purpose of your call to me? What is it you're trying to say? Other than what you've already said, I mean.
 
-[00:26:16] Caller 2 (Greg):  
+[00:26:16] Caller 1 (Greg):  
 Yes, I understand, and I'm well. I'm confused as to where I can go to actually make a pilot plant, get the financing for it, and actually implement it into this country without going to another country, say China.
 
 [00:26:34] Art Bell:  
 It's a challenge. I don't. Well, I don't have that answer for you, of course. I don't know. Anything like this takes a lot of money, and then, of course, you know, there's the other problem. Even if you've got a good fuel, you've got to have an infrastructure set up to, you know, distribute the fuel.
 
-[00:26:48] Caller 2 (Greg):  
+[00:26:48] Caller 1 (Greg):  
 Right. I understand. And then we've got a fourth fuel in the laboratory. It replaces gasoline with no modifications in your regular vehicle, the gasoline engine.
 
 [00:26:58] Art Bell:  
 Really?
 
-[00:26:59] Caller 2 (Greg):  
+[00:26:59] Caller 1 (Greg):  
 Yeah, and that's 100% vegetable fuel.
 
 [00:27:02] Art Bell:  
 100% and no mods in the in the vehicle at all.
 
-[00:27:06] Caller 2 (Greg):  
+[00:27:06] Caller 1 (Greg):  
 Yes, correct.
 
 [00:27:09] Art Bell:  
 All right, look, here's what you better do. If you would please send an email to me, I'm easy to get hold of, and I'm very interested in all of this, of course. I want to know. Maybe there is a way I can help. I'll do what I can. Get me an email. I'm Art Bell at `aol.com` or artbell at `mindspring.com`. That's a r t b e l at `aol.com` or artbell at `mindspring.com`, and I'll see what I can do. I mean, if it's if it's a legitimate replacement and it's easy to do and doesn't take away from our food crops, then I say by all means, West of the Rockies, you're on the air. Hi,
 
-[00:27:45] Caller 3:  
+[00:27:45] Caller 2:  
 Hi, Art. How are you doing?
 
 [00:27:47] Art Bell:  
 Pretty well.
 
-[00:27:48] Caller 3:  
+[00:27:48] Caller 2:  
 Thanks for taking my call. I wanted to make a few phone, sorry, a few comments on your interview last night with Dale Brown. I would say that I agree pretty much with everything that he said, as far as our strategy with the Middle East. Also, I've seen a couple of programs on cable very well, and I did a little bit of background research on them. Also, about the ties to the radical Islamists, they've been around a long time. So, I definitely agree with him that we need to make that point very, very clear. I also agree with you 100. There definitely has been some very good work, and I probably would assume a little bit of luck, in that we haven't had any attacks here in the U.S. since 9/11, and it's mostly good work. There has to be a lot of what would be considered illegal activity out in the public realm for us to be able to combat radical Islamists, because they have no rules. So, of course, we have to do things that would normally go against the Constitution. I can't see any other way to do this if we're going to protect our people in our cities. So, I wanted to comment on that. Also, I wanted to suggest Mexican football, American style, for for border patrol. You want to hear the idea?
 
 [00:29:13] Art Bell:  
 I'm not sure. After that little pre-statement about it, but go ahead.
 
-[00:29:20] Caller 3:  
+[00:29:20] Caller 2:  
 Okay, let's use the ones that are already here to help us protect the border. And what we do is we assign a team, you know, to cover like a two-mile area. Maybe a quarter of the team. Let's say there's 50 of them, and then 10.
 
 [00:29:36] Art Bell:  
 When you say when you say 50 of them, you mean illegal aliens?
 
-[00:29:40] Caller 3:  
+[00:29:40] Caller 2:  
 Of the illegal aliens, right? We we'll go ahead and hire them to to do two things: watch the border as part of the team construct the wall.
 
 [00:29:48] Art Bell:  
 No, I'm I can't get next to that idea. I'm sorry. Look, an illegal alien is an illegal alien, and I think they're being hired, in essence, by the government to prevent what they just did is somehow just doesn't work in my brain. I'm sorry, it was an illegal act in the first place, and that's that. I mean, the law right now says that if you want to come into the U.S., there are prescribed ways to do that. They're lengthy and they're difficult, but it can be done. And you know, our borders should be protected. Now, as far as Islam is concerned, we are definitely at war with with extreme Islam. The thing that I'm not sure about, and I I don't think that I've heard any real figures. I I don't understand how much of the Islamic world is radicalized. You know, we we say we're at war with the Islamic extremists. Well, how many does that mean? In the U.S., we don't really-I don't think we understand. We we don't comprehend how much of Islam hates our guts. Certainly, a great deal of people in that religion do not hate our guts. Don't hate anybody's guts. But it's unclear to me how much extremism there really is in Islam. I and I think we need to understand that so we understand the the magnitude of the problem that we have in front of us, and that's what I haven't seen in the press. What percentage of of the Islamic world is radicalized or hates us? We know some, but how many? You never see stories about that, do you? East of the Rockies, you're on the air. Hello.
 
-[00:31:44] Caller 4 (Tanya):  
-Hi. Hi. My name is Tanya [passage omitted].
+[00:31:44] Caller 3 (Tanya):  
+Hi.
+
+[00:31:45] Art Bell:  
+Hi.
+
+[00:31:46] Caller 3 (Tanya):  
+My name is Tanya.
 
 [00:31:48] Art Bell:  
 Okay, Tanya. We don't allow last names on the air, so I had to dump that, and we're going to have to start all over again. Your name is Tanya, right?
 
-[00:31:56] Caller 4 (Tanya):  
+[00:31:56] Caller 3 (Tanya):  
 Tanya. Yeah.
 
 [00:31:57] Art Bell:  
 Yes. Okay. And where are you?
 
-[00:31:59] Caller 4 (Tanya):  
+[00:31:59] Caller 3 (Tanya):  
 I am
 
-[00:32:00] Caller 5:  
+[00:32:00] Caller 4:  
 Sheridan, Wyoming.
 
-[00:32:00] Caller 4 (Tanya):  
+[00:32:00] Caller 3 (Tanya):  
 I was Sheridan in Wyoming. Me and my my fiance are driving west. We're moving. We're moving to Seattle.
 
 [00:32:07] Art Bell:  
 Yes, I hear him prompting you in the background.
 
-[00:32:10] Caller 4 (Tanya):  
+[00:32:10] Caller 3 (Tanya):  
 Yes, he probably wants to say something to you as well.
 
 [00:32:13] Art Bell:  
 Okay, go ahead. Hello,
 
-[00:32:14] Caller 5:  
+[00:32:14] Caller 4:  
 How are you today?
 
 [00:32:15] Art Bell:  
 Just fine.
 
-[00:32:16] Caller 5:  
+[00:32:16] Caller 4:  
 I'm in the middle of driving. I apologize. I was really interested in the show that was aired last night. I don't know if if that was a repeat or not, but you said you were going to have another episode with this gentleman. He's a pretty smart man. He was talking about the, I guess, the exponential problems that are going to arise if we just continue to use the fuel that we're using. And
 
 [00:32:41] Art Bell:  
 Yes,
 
-[00:32:42] Caller 5:  
+[00:32:42] Caller 4:  
 I have and a suggestion. I wish you would bring it up with him about Perendev model perpetual motion generators based on electromagnetic repulsion.
 
 [00:32:55] Art Bell:  
 Okay, I'll bring it up. But as far as I know, there has not been scientifically demonstrated anywhere ever. Perpetual motion.
 
-[00:33:04] Caller 5:  
+[00:33:04] Caller 4:  
 Yeah, but that's just what they call it. That's just what they label it. It's not exactly perpetual, but it it kind of you know kind of acts as a good prime mover.
 
 [00:33:12] Art Bell:  
 Okay, but if it's not exactly perpetual, then it's not perpetual.
 
-[00:33:17] Caller 5:  
+[00:33:17] Caller 4:  
 Yeah, we're not. What we're talking about is just an alternative to fuel right now. You know, if we look at some of the things they're doing, I believe Switzerland is contracting them for a city car that uses their principles along with a. It's a hybrid of that and an electric car. Something about putting the signal back into an electric coil and then sending the signal back into the the engine itself. I don't know how valid this is, but I find it fascinating. And any any kind of feedback on that would be wonderful from you.
 
 [00:33:49] Art Bell:  
 All right, I appreciate the call. I'm fascinated by the whole field, but I, you know, I've said this for years. Send me a toy, send me a little toy that that runs perpetually, and I'll be a believer. Just a little toy, anything at all that runs perpetually, that draws its energy from the atmosphere, from the ozone, from anything at all, from zero point. Any of these claimed eternally moving free energy machines, if they're really out there, bring it on. I'll tell the world. Wild line, you're on the air.
 
-[00:34:31] Caller 6 (Mike):  
+[00:34:31] Caller 5 (Mike):  
 Hi, Art.
 
 [00:34:32] Art Bell:  
 Hello.
 
-[00:34:33] Caller 6 (Mike):  
+[00:34:33] Caller 5 (Mike):  
 Hi, this is Mike from Evansville, Indiana. I was calling in to talk to you about the story you're running about. They're trying to ban knives in England, is it?
 
 [00:34:41] Art Bell:  
 Yes.
 
-[00:34:42] Caller 6 (Mike):  
+[00:34:42] Caller 5 (Mike):  
 That's just insane. Now, I've I've had some martial arts experience. I wonder how many of these lawmakers really understand what what they're actually accomplishing when they pass laws like this. Because
 
 [00:34:52] Art Bell:  
 Long pointy, long pointy knives, sir.
 
-[00:34:57] Caller 7:  
-[passage omitted]
+[00:34:57] Caller 5 (Mike):  
+Even a short, like a three-inch knife, can cause serious damage.
+
+[00:35:02] Art Bell:  
+I know.
+
+[00:35:02] Caller 5 (Mike):  
+They're actually more fatal than guns within their range.
 
 [00:35:05] Art Bell:  
 Oh well, the world is insane. You know, I mean, it's behavior. For as long as people want to kill people, they're going to find a mechanism to do it, banning guns and now knives and probably big rocks and God knows where they're going. You know.
 
-[00:35:23] Caller 6 (Mike):  
+[00:35:23] Caller 5 (Mike):  
 Yeah. Well, the fact the fact is, when they ban weapons, criminals tend to are tend to be encouraged by that. It seems.
 
 [00:35:31] Art Bell:  
 As the saying goes, when they take take away our long pointy knives, then only the criminals will have long pointy knives.
 
-[00:35:38] Caller 6 (Mike):  
+[00:35:38] Caller 5 (Mike):  
 Well, the you take away the long pointy knives, the criminals are still going to have guns, which are already banned, and they already have.
 
 [00:35:43] Art Bell:  
 That's exactly right.
 
-[00:35:45] Caller 6 (Mike):  
+[00:35:45] Caller 5 (Mike):  
 I looking back at the Virginia Tech shooting that happened a while back, I wonder how closely that person followed the news that that campus had banned all weapons from their campus less than a year before. I think that he probably factored that into his plans.
 
 [00:36:02] Art Bell:  
 Hundreds and thousands were killed with machetes in Africa. Look, people will find a way.
 
-[00:36:07] Caller 6 (Mike):  
+[00:36:07] Caller 5 (Mike):  
 Exactly.
 
 [00:36:08] Art Bell:  
 So it's thank you very much. It's human behavior that has to be modified, not the means, not the gun, not the knife, not the rock, not the machete, or whatever else people will come up with. But the intent. Wildcard line, you're on the air.
 
-[00:36:26] Caller 8:  
+[00:36:26] Caller 6:  
 Is this Art Bell?
 
 [00:36:30] Art Bell:  
 It is indeed. Yes.
 
-[00:36:33] Caller 8:  
+[00:36:33] Caller 6:  
 This is Art Bell?
 
 [00:36:35] Art Bell:  
 Yes. Once again, yes, it is Art Bell.
 
-[00:36:38] Caller 8:  
+[00:36:38] Caller 6:  
 Okay. I'm sorry. I've got a little, kind of a miracle story I'd like to tell you, when I was when I was a when I was a kid, when I was five, six, seven years old, I used to go over to my uncle and my cousin's house, and I had a cousin my age, and we were the we were the best of friends, but we'd always end up in a fistfight every time I went to his house. You know, competition over video games and stuff like that. We had one of those kind of you know kid relationships.
 
 [00:37:12] Art Bell:  
 Yes.
 
-[00:37:12] Caller 8:  
+[00:37:12] Caller 6:  
 And so when usually after we'd end up in the fistfight, his house was like two houses from the corner of the street that he lived on, and he was out in the country a little bit. And I would walk down the I would take a walk down the street, and there was like a hill, and I would walk down the hill, and this happened to me more than once. I would walk down the hill, and when I got down to the bottom of the hill, I would turn around, and I would be in a completely different place. And so I'd walk back up the same hill, and my uncle's house would not be there. I'd be in a completely different like country area, and so what I do is I get scared, and I turn back around, and I'd walk back down the hill, and I turn back around, and then I come back up up the hill, and I'd be back, you know, back in my back in my uncle's neighborhood. And I am not like a crazy insane person. I've never had a delusion. I've never seen a ghost. Anything like that. But this has stuck with me since childhood because this happened to me at least three times, you know. So I guess I'm wondering what you think of that. And also, wanted to tell you quick, I did have a recent miracle lately. I'm recently I'm an ex an ex alcoholic, and I've been clean about a month and a half now. And I got I went to the hospital about a month and a half ago, and my blood pressure when I first got there was actually 210 over 140, which is really you know dangerous.
 
 [00:38:47] Art Bell:  
 Oh yes.
 
-[00:38:48] Caller 8:  
+[00:38:48] Caller 6:  
 And so I'm praying and praying and praying, and I ended up not having a heart attack, and so they released me from the hospital. Whatever they put in my system, and I go on about my business. And five days later, I start feeling sick and chest pains again. I go to the hospital. Now, mind you, I hadn't touched alcohol or anything.
 
 [00:39:10] Art Bell:  
 Very quickly, those hours about it.
 
-[00:39:13] Caller 8:  
+[00:39:13] Caller 6:  
 Okay, my blood pressure was one eighty to one thirty, and I made it through again. Bottom line, that's the miracle of what I'm telling you. I believe that the Lord stepped in, even though I didn't feel any kind of a miracle situation. I didn't feel anything come through my body or nothing like that.
 
 [00:39:27] Art Bell:  
@@ -1049,19 +1061,19 @@ Oh yeah, it is perfectly stable and will be for a very, very long time to come. 
 But have have there been some observations, Professor, of of what were thought to be relatively stable stars going nova?
 
 [01:46:13] Richard Massey:  
-Not that I know of. Oh, that they weren't expected.
+Not that I know of.
 
-[01:46:18] Unknown Speaker 1:  
-So.
+[01:46:15] Art Bell:  
+Oh.
+
+[01:46:16] Richard Massey:  
+That weren't expected, so...
 
 [01:46:18] Art Bell:  
 Oh, okay, good. That's very comforting.
 
-[01:46:20] Unknown Speaker 2:  
-But
-
-[01:46:21] Richard Massey:  
-Supernovae. I mean, we we do understand why why these things happen, and they're very useful, in fact, in many ways. So, I mean, the reason is that we happen to know how bright they ought to be. That the same in certain types of these these supernovae, they the same sort of physical processes are going on, and we know that they ought to be of a certain brightness. And if you know how bright they are, then and how how bright intrinsically they are, and how bright they appear to us, then you can work out how far away they are, and they're sort of a distance ruler to the universe. We can work out how far away things are in three D.
+[01:46:20] Richard Massey:  
+But supernovae tend... I mean, we do understand why these things happen, and they're very useful, in fact, in many ways. So, I mean, the reason is that we happen to know how bright they ought to be. That the same in certain types of these these supernovae, they the same sort of physical processes are going on, and we know that they ought to be of a certain brightness. And if you know how bright they are, then and how how bright intrinsically they are, and how bright they appear to us, then you can work out how far away they are, and they're sort of a distance ruler to the universe. We can work out how far away things are in three D.
 
 [01:46:56] Art Bell:  
 Okay. Well, your work now with dark matter is it on hold until Hubble is repaired?
@@ -1186,13 +1198,13 @@ See how it can help.
 [02:00:03] Art Bell:  
 Let's see what happens. Let's go to Phil in South Carolina. You're on with Professor Massey.
 
-[02:00:09] Caller 9 (Phil):  
+[02:00:09] Caller 7 (Phil):  
 Hi, Professor Massey. It's my honor to talk with you. My question is really two parts. I'm fascinated with comets. Okay, ever since I saw Kohoutek and and then Halley's. I'm 45 years old, and I guess when will be the next comet that we may see at least here on the East Coast with the naked eye, or perhaps with binoculars. And my second question has to deal with the first. What do you recommend as far as a type of instrument to for the novice just to see stars in a non-light polluted area, the heavens and stars, planets.
 
 [02:00:49] Art Bell:  
 I mean, what's a good telescope?
 
-[02:00:51] Caller 9 (Phil):  
+[02:00:51] Caller 7 (Phil):  
 Yes.
 
 [02:00:53] Art Bell:  
@@ -1234,7 +1246,7 @@ I'm not really ready to answer that. And but I mean I don't know. They are they 
 [02:02:47] Art Bell:  
 Well, I suppose once you've once you've been with Hubble, why nothing else will do. All right, let's go to Blake in St. Louis, Missouri. Hi, Blake. You're on with the professor.
 
-[02:03:03] Caller 10 (Blake):  
+[02:03:03] Caller 8 (Blake):  
 Oh yes, Professor, Art. Thank you for taking my call. Hey, I noticed the the practical application part of dark matter. How that it does exert energy. You can readily see it when you notice that there's frost that forms on the surface of a windshield or on the grass, and you notice that the weather isn't below freezing. That tells you the direct energy force coming from the deep recesses of space that is is is in anti matter, and it's actually slowing the electron movement and causing freezing to occur before the the normal 32 degree weather temperature point. so looking at that dark matter band being you know at an extreme distance and our our our whole gal all galaxies in the universe we know encapsulated by this spherical black apparatus of exerting forces equid equidistantly on us you can see how gravity actually pushes when two two objects eclipse themselves they they have a vacuum zone between them and the sum of all those vectors are pushing the objects together so gravity actually really does push by virtue of dark matter my concern is is this project that is attempting to form a dark matter particle or a black hole, and not knowing the degree of energy that goes into these formations or is released in the collapse of these formations, seeing as dark matter repels dark matter and it attracts the mass of light matter, my concern is that it might impinge itself in the in the light matter physical make up of our our world and and and go into a continuous expanding state at an energy level that we can't comprehend and become a planet buster.
 
 [02:05:04] Art Bell:  
@@ -1252,7 +1264,7 @@ Yes, when air is moving moving faster. It gets rarefied. It gets less dense, and
 [02:06:50] Art Bell:  
 Okay, John in Florida, you're on with Professor Richard Massey. Hi,
 
-[02:06:54] Caller 11 (John):  
+[02:06:54] Caller 9 (John):  
 Hi. Good evening. I had a question about harnessing the dark matter. Once you discover that it's really there, and if you were able to harness it, wouldn't travel to other places be almost instantaneous?
 
 [02:07:10] Richard Massey:  
@@ -1273,7 +1285,7 @@ Applications always tend to be spinoffs from from sort of pure blue sky science.
 [02:08:14] Art Bell:  
 Right.
 
-[02:08:14] Caller 11 (John):  
+[02:08:14] Caller 9 (John):  
 There's there's evidence on Earth now because of the pyramids that it had been harnessed in the past?
 
 [02:08:20] Richard Massey:  
@@ -1288,7 +1300,7 @@ Oh yeah, yeah.
 [02:08:35] Art Bell:  
 Bob in Pennsylvania, you're on with Professor Massey. Hello.
 
-[02:08:39] Caller 12 (Bob):  
+[02:08:39] Caller 10 (Bob):  
 Yeah, it's an honor, Art, to be on your show. I have one question, Professor. Do you believe in multiple universes?
 
 [02:08:47] Unknown Speaker 3:  
@@ -1312,19 +1324,19 @@ And that the dark matter. So and these might be reasonably near to each other, b
 [02:11:11] Art Bell:  
 Okay, somebody calling himself Rat Man in Hoagie Land. You're on with Professor Massey.
 
-[02:11:19] Caller 13 (Rat Man):  
+[02:11:19] Caller 11 (Rat Man):  
 Good morning, guys. Yes, Hoagie Land is in South Philadelphia.
 
 [02:11:23] Art Bell:  
 Okay.
 
-[02:11:24] Caller 13 (Rat Man):  
+[02:11:24] Caller 11 (Rat Man):  
 And it's famous for its sandwiches, not for being Richard C. Hoagland's cousin.
 
 [02:11:30] Art Bell:  
 That's right.
 
-[02:11:31] Caller 13 (Rat Man):  
+[02:11:31] Caller 11 (Rat Man):  
 But I'm fascinated by all this crossover between dark matter and black holes. And earlier, fortunately, someone had asked a question where tiny black holes had been brought up, and I was wondering if either Professor Hawking or someone else, Dr. Massey, has decided how small a sustainable black hole might be, and would we be able to detect it the way you're inferring dark matter currently?
 
 [02:12:02] Richard Massey:  
@@ -1342,7 +1354,7 @@ Well, I asked how small a sustainable black hole might be.
 [02:13:17] Richard Massey:  
 Oh yeah, how small? There is a minimum mass needed for it. Well, black holes sort of live by feeding and and slowly get more and more massive.
 
-[02:13:27] Caller 14:  
+[02:13:27] Caller 12:  
 Exactly.
 
 [02:13:28] Richard Massey:  
@@ -1354,7 +1366,7 @@ Well, that would be an important cutoff point, wouldn't it? In other words, if y
 [02:14:11] Richard Massey:  
 You would, yes. But these, these, I mean, if you're worried back about the particle accelerator, then the energies that that we are going to reach in this particle accelerator are still below those that those the energies of those particles that are slamming into the Earth's atmosphere all the time. So it really is not a worry that we're going to create anything big enough to start running away. You would need.
 
-[02:14:34] Caller 13 (Rat Man):  
+[02:14:34] Caller 11 (Rat Man):  
 May I ask? May I ask about a tie-in? Would a black hole eat dark matter?
 
 [02:14:40] Art Bell:  
@@ -1363,7 +1375,7 @@ Huh?
 [02:14:41] Richard Massey:  
 Yes, it would. Yeah, completely. That the black hole pulls things in through its gravity, and dark matter does interact through the gravitational force. Things fall to it, and it falls to other things. So yeah, dark matter will will go into a into a black hole and increase its mass, just like any ordinary matter.
 
-[02:14:59] Caller 13 (Rat Man):  
+[02:14:59] Caller 11 (Rat Man):  
 So we create black holes eventually, which could go out and eat dark matter and scoop new parts of the universe for the kind of matter. One day, if we ever expand that far.
 
 [02:15:11] Richard Massey:  
@@ -1378,13 +1390,13 @@ Yeah, exactly. In fact, our whole galaxy would would fly apart because it's spin
 [02:16:07] Art Bell:  
 Fascinating. All right, Walt in Indiana, you're on with Professor Massey. Good morning.
 
-[02:16:12] Caller 15 (Walt):  
+[02:16:12] Caller 13 (Walt):  
 Hi. You've sort of covered my question already, but I was going to ask if dark matter and energy could be clues to the existence of other dimensions, and you said that yes, it could be multiple universes, the different sheets theory.
 
 [02:16:29] Art Bell:  
 Well, how about this? Could dark matter
 
-[02:16:31] Caller 15 (Walt):  
+[02:16:31] Caller 13 (Walt):  
 Dimensions?
 
 [02:16:32] Art Bell:  
@@ -1393,31 +1405,31 @@ Yeah, could well, yes, exactly. Could dark matter perhaps be used to confirm the
 [02:16:44] Richard Massey:  
 Yes, and and because we don't know anything, well, we know scant details about it at the moment. We're we're basically piecing together the simplest possible theory that we live in the universe as we think and know it should know it is around us. But there's then this extra dark matter. Well, as we find out more about dark matter and particularly more about dark energy and the way that gravity works, all these as we sort of learn more about all these facts, we start. We might find some flaws in this simple model, and this is how science has always gone throughout the ages: you start with a simple model, assume the simplest thing, and then try to find flaws in it, and try to find things that don't work. That the model predicts one thing, but you observe another. And as we start observing more things, then that's the big hope that we'll find some scientific revolution, and maybe one of these different theories of cosmology will explain things better than our simple picture at the moment.
 
-[02:17:35] Caller 15 (Walt):  
+[02:17:35] Caller 13 (Walt):  
 Could I ask a follow-up?
 
 [02:17:37] Art Bell:  
 You may very quickly.
 
-[02:17:38] Caller 15 (Walt):  
+[02:17:38] Caller 13 (Walt):  
 What you explained about something new being discovered. There's an astronomer, Halton Arp, who questioned the component, the velocity component of redshift, which is what you guys use.
 
 [02:17:51] Art Bell:  
 Hey, caller, listen, we're at a break point. I'm going to hold you over. All right?
 
-[02:17:55] Caller 15 (Walt):  
+[02:17:55] Caller 13 (Walt):  
 Okay.
 
 [02:17:55] Art Bell:  
 So just sit, rest, and we'll be right back to you. Professor Richard Massey is my guest. I'm Art Bell. Indeed, so my guest is Professor Richard Massey. He's had time on the Hubble Telescope. He's an astronomer, and if you have a question that is in his area of concern, we'd very much appreciate it. We've got a caller online. We'll get back to him and the professor in a moment. Okay, Walt. Thank you very much for hanging on. You're on the air once again with Professor Massey.
 
-[02:18:25] Caller 15 (Walt):  
+[02:18:25] Caller 13 (Walt):  
 Thank you. We were talking about multiple universes and dimensions, and that's obviously very difficult to prove scientifically through replicable measurements. How come when somebody challenges something, particularly in a deep science like astronomy, and I'd mention this guy Halton Arp, who questions redshift, which is the equivalent of Doppler for the universe, like how far away everything is. He seems to have come up with some proof that the velocity component of redshift isn't the only thing you should consider. That there's an inherent component. Do you know anything about that controversy? Because he was essentially, from what I understand, totally barred from time on any telescope. And the funny thing is, that's Hubble's law, I believe, the redshift thing. And he started out working for Hubble when he was alive. Do you know anything about that?
 
 [02:19:28] Richard Massey:  
 Right. Yes, you're right. That's exactly what Hubble was was designed to do, and what Hubble Hubble's.
 
-[02:19:34] Caller 15 (Walt):  
+[02:19:34] Caller 13 (Walt):  
 No, I'm talking about Edwin Hubble, the astronomer. This guy worked with him, and he's challenged that quasars and redshifts and controversies. I think that was a book he wrote. Can you add any light? Because it seems that it's very difficult if you have something that's far out in science to get through to other people. They seem closed off. Your community of fellow astronomers say, " Well, look, there's questions about the Big Bang. I mean, I'm not sure. Logically, it just doesn't seem right to me." And I I think people need to be more open to other ideas, and it seems like you guys crush any opposition to some idea. That
 
 [02:20:23] Art Bell:  
@@ -1426,19 +1438,19 @@ All right. Well, let's stick with the redshift for a moment. It's a very interes
 [02:20:37] Richard Massey:  
 Yeah. Well, I mean, okay. So I should leap to the defense of scientists a bit here. That we, of course, we do tend to be quite conservative, just from the sort of nature that of the scientific method that we really do demand quite strict, right?
 
-[02:20:53] Caller 15 (Walt):  
+[02:20:53] Caller 13 (Walt):  
 Falsifiable
 
 [02:20:54] Richard Massey:  
 Ideas. Right. Yeah. So we're naturally skeptical about ideas. You're right. It's not not always fair to immediately say something's wrong and and and and not work on it further, and we perhaps do that a bit too much. But in terms of in terms of redshift, redshift now is really quite well set up as as an estimate of of distance, and there have been lots of new techniques, for example, things that the Hubble Space Telescope has done to really confirm that things that are further away from us really are redshifted, and that in other words, they just appear redder to us. And those techniques include things like the supernovae that we know that are expected to be at to all have the same intrinsic brightness, and sure enough, the ones that are redshifted do appear fainter, as if they're further away from us. But then it's again, it's not just the one one observational evidence or one bit of observational evidence that confirms this. There are other techniques, such as in this gravitational lensing that I work on, that galaxies which are more redshifted are also lensed, but more just because they're further away from us, and so there's more dark matter between them and us, and we can see that galaxies which are redshifted really are further away.
 
-[02:22:08] Caller 15 (Walt):  
+[02:22:08] Caller 13 (Walt):  
 I agree with what you're saying, but it just seems to me that Arp may have found one out of a thousand examples that doesn't agree with the whole redshift thing, and it would be a red flag to me that we better explain. He has, I think, his best example was something called NGC 4319, and Markarian 205, a quasar, two quasars, I guess. That he says that the way you astronomers, I'm not an astronomer, obviously, calculate these things doesn't take into account an inherent shift in the red that's caused by some of these quasars. They have galaxies, and NASA. There are a couple of other examples where NASA wipes these connections between a quasar and a galaxy out of the photograph because they can't explain it, and that's what bothers me. You know what I'm talking about? Don't
 
 [02:23:15] Richard Massey:  
 I don't know.
 
-[02:23:15] Caller 15 (Walt):  
+[02:23:15] Caller 13 (Walt):  
 Arp got totally thrown out of astronomy because.
 
 [02:23:18] Art Bell:  
@@ -1450,13 +1462,13 @@ No, actually, no, I I don't, and I don't think NASA really are in in the habit o
 [02:24:40] Art Bell:  
 All right, John in Ohio, you're on with Professor Richard Massey.
 
-[02:24:46] Caller 16 (John):  
+[02:24:46] Caller 14 (John):  
 Hello. I was wondering. You know how we got the atoms, and then the protons and electrons and neutrons.
 
 [02:24:53] Richard Massey:  
 Yeah, sure.
 
-[02:24:54] Caller 16 (John):  
+[02:24:54] Caller 14 (John):  
 That that is the so-called smallest known object. Like the smallest thing we know so far.
 
 [02:25:03] Richard Massey:  
@@ -1474,13 +1486,13 @@ Okay, we haven't seen quarks yet. So otherwise, the smallest we've seen, he was.
 [02:25:36] Richard Massey:  
 Oh, okay, sure.
 
-[02:25:37] Caller 16 (John):  
+[02:25:37] Caller 14 (John):  
 Yeah. So my question was, like, is there any way possible that this dark matter could be a form of the smaller objects of atoms? You know, protons, electrons, neutrons, before they were combined to create these, you know, atoms that we know today.
 
 [02:25:56] Richard Massey:  
 Right. Yeah. That's yeah. That's really interesting. And of course, this is the kind of thing that people first went out and started to investigate. Yeah. We found this extra matter. Rather than inventing something completely new, let's just go through at least through a checklist of things that we know are there, like the protons and neutrons, and see if they could possibly be the the culprit, and so we went through, and it can't be protons. It turns out because protons have an electric charge, so they would interact through the electric force, the electromagnetic force, and that does things like it makes light scatter off a proton. So protons would emit and reflect light, so you'd be able to see them. So, and dark matter is completely invisible, so we can strike that off the list. So it's not it's not protons. Neutrons now they're electrically neutral, so they don't interact via this force, but they would interact via gravity. So maybe it's them, but it turns out that a neutron, if it's on its own, is electrically neutral, but it decays, and it has over after about fifteen minutes. It turns out any neutron that's on its own will turn into a proton and electron, and also give off some light as well. So we'd eventually see those as well. So it can't be can't be a neutron either. Now there is another particle that it could have been the neutrino, which is amongst the sort of known roster of particles in the standard zoo. And it could have been the neutrino. This is a very very lightweight particle which whizzes around the universe at almost the speed of almost the speed of light. And it was thought for a while that it could perhaps be a neutrino. But again, we sort of went back to the observations and figured out what what they would look like or what what we'd expect things to look like if dark matter were made of neutrinos. And it turns out that because it's so fast, it would whiz around the universe and basically smear out the the structures, rather than seeing these fairly crisp interconnected network of dark matter, it would see fuzzy blobs where the the if it where the dark matter, if it were made of neutrinos, would have spread out and whizzed off in all sorts of directions at the speed of light. So it can't be the can't be the neutrinos either. And we've basically got to the point where we've where we've run out of candidates of what it could be, and therefore started invoking different symmetries to come up with new particles and suggest that it's probably one of those.
 
-[02:28:17] Caller 16 (John):  
+[02:28:17] Caller 14 (John):  
 What could it possibly be? The very like the smallest possible thing ever.
 
 [02:28:23] Art Bell:  
@@ -1492,25 +1504,25 @@ We could speculate, but then there are as I say, there are these really strong f
 [02:29:16] Art Bell:  
 Okay, Roger in California, you're on the air with Professor Massey. Hi.
 
-[02:29:20] Caller 17 (Roger):  
+[02:29:20] Caller 15 (Roger):  
 Hi, Art. I love your work. Total addict for your show and for your guest, Dr. Massey.
 
 [02:29:26] Art Bell:  
 Okay, you're going to have to speak up good and loud. You're not too loud.
 
-[02:29:29] Caller 17 (Roger):  
+[02:29:29] Caller 15 (Roger):  
 Okay. Hello, Richard.
 
 [02:29:31] Richard Massey:  
 Hi.
 
-[02:29:32] Caller 17 (Roger):  
+[02:29:32] Caller 15 (Roger):  
 Exciting point I heard tonight was the about the dark matter filaments forming a scaffolding or skeleton for the formation of ordinary baryonic matter. And there was a ancient Indian text, Hindu text, talked about a god who, at the beginning of time, cast a net out which covered the whole universe and which still is here. And I'm wondering if you cosmologists are getting your talking points from these ancient texts.
 
 [02:30:00] Richard Massey:  
 A really good analogy. Oh, great! What what text is that? That that sounds very interesting.
 
-[02:30:06] Caller 17 (Roger):  
+[02:30:06] Caller 15 (Roger):  
 You know, I can't give you a quote right there and a cite right now, but I read about it recently again in The Divine Matrix by Gregg Braden.
 
 [02:30:13] Art Bell:  
@@ -1522,25 +1534,25 @@ Yeah, a net is is an analogy we use all the time. So that it's amazing these anc
 [02:30:26] Art Bell:  
 Well, it yeah. So that's interesting. It could be who knows. Jody in Texas, you're on with Professor Massey. Hi.
 
-[02:30:34] Caller 18 (Jody):  
+[02:30:34] Caller 16 (Jody):  
 Ah yes, you're talking to me, sir.
 
 [02:30:36] Art Bell:  
 I am.
 
-[02:30:37] Caller 18 (Jody):  
+[02:30:37] Caller 16 (Jody):  
 Yes, sir. Thank you for taking my call.
 
 [02:30:39] Art Bell:  
 You're welcome.
 
-[02:30:40] Caller 18 (Jody):  
+[02:30:40] Caller 16 (Jody):  
 I I have a question for the professor.
 
 [02:30:43] Richard Massey:  
 Hi.
 
-[02:30:43] Caller 18 (Jody):  
+[02:30:43] Caller 16 (Jody):  
 And my question is if if dark matter is invisible and you really can't measure it, how did you come up with the figure that it's there's six times more dark matter than matter?
 
 [02:30:55] Richard Massey:  
@@ -1549,13 +1561,13 @@ Okay, so that's from basically doing a budget or trying to account for for the t
 [02:32:16] Art Bell:  
 Okay, Mark in Tahoe, you're on with Professor Massey.
 
-[02:32:21] Caller 19 (Mark):  
+[02:32:21] Caller 17 (Mark):  
 Great weekend of programming, Art. Thank you.
 
 [02:32:24] Art Bell:  
 Thank you,
 
-[02:32:25] Caller 19 (Mark):  
+[02:32:25] Caller 17 (Mark):  
 Doctor. I wanted to ask: Has the cosmology community considered that the universe may be of a static size, and everything within it, including time, is shrinking?
 
 [02:32:38] Richard Massey:  
@@ -1567,13 +1579,13 @@ Well, it has to be true if the two departments are coming back together.
 [02:34:30] Richard Massey:  
 Oh well, there you go. Yes, you see.
 
-[02:34:32] Caller 19 (Mark):  
+[02:34:32] Caller 17 (Mark):  
 And if I can just make one other comment, ah, we could use whoever's prayers up here in Tahoe. We've lost 165 homes and 2,000 acres to a wildfire tonight.
 
 [02:34:46] Art Bell:  
 Yes, I've seen it on the news. And indeed, the prayers go to you. Kimberly in Oregon. You're on with Professor Massey.
 
-[02:34:54] Caller 20 (Kimberly):  
+[02:34:54] Caller 18 (Kimberly):  
 Good morning, gentlemen.
 
 [02:34:55] Art Bell:  
@@ -1582,7 +1594,7 @@ Good morning.
 [02:34:56] Richard Massey:  
 Hello.
 
-[02:34:57] Caller 20 (Kimberly):  
+[02:34:57] Caller 18 (Kimberly):  
 I was my question was with regards about the Bullet Cluster, fender bender, as you put it. Oh, I was wondering, applying our law of physics as we know it, and considering the different attributes of dark matter versus dark energy, as you explain them, looking at the unexpected behavior of the dark matter after the impact, is there any possibility that the dark matter was converted to dark energy?
 
 [02:35:34] Richard Massey:  

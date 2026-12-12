@@ -2349,13 +2349,19 @@ I have a question.
 Sure.
 
 [02:25:49] Caller 23 (Brandy):  
-Something that a caller brought up earlier that, and then, then I had something I wanted to talk to you about that you mentioned. [passage omitted]
+Something that a caller brought up earlier that, and then, then I had something I wanted to talk to you about that you mentioned. Real quick, what would 700 pounds of dynamite do?
 
 [02:26:00] Art Bell:  
-A lot of damage. I mean, a lot of damage. [passage omitted]
+A lot of damage. I mean, a lot of damage. And, you know, we recently had some little jerk who took a trip through the Midwest and put...
+
+[02:26:11] Caller 23 (Brandy):  
+Yeah.
+
+[02:26:11] Art Bell:  
+Relatively low-level pipe bombs in mailboxes. So you tell me, what do you think 700 pounds of dynamite would do?
 
 [02:26:16] Caller 23 (Brandy):  
-Well, I don't know. [passage omitted] You know, in relation to anything else, I have no clue about.
+Well, I don't know. I just... I didn't know how, you know, like if they were... If some... If you're mining and you use dynamite, how much do you use? You know, in relation to anything else, I have no clue about.
 
 [02:26:28] Art Bell:  
 That was a big, big stock of mining dynamite.

@@ -417,16 +417,16 @@ Yeah, yeah.
 Sodom and Gomorrah, though.
 
 [00:36:37] Art Bell:  
-That's right. Yes, of course. All right, sir. Thank you very much. I appreciate it and your view on the movie. Seems to be getting a lot of acclaim, doesn't it? I guess maybe I will have to go and see it. Maybe this is one of those very rare movies that I'll have to leave my chair for and go see. First time caller line, you're on the air.
+That's right. Yes, of course. All right, sir. Thank you very much. I appreciate it and your view on the movie. Seems to be getting a lot of acclaim, doesn't it? I guess maybe I will have to go and see it. Maybe this is one of those very rare movies that I'll have to leave my chair for and go see. First time caller line, you're on the air. Hi.
 
-[00:36:56] Unknown Speaker 2:  
+[00:36:56] Caller 11 (Trinity):  
 Hi.
 
 [00:36:57] Art Bell:  
-Hi. Hello.
+Hello.
 
 [00:37:00] Caller 11 (Trinity):  
-I'm on the air.
+I'm on the air?
 
 [00:37:00] Art Bell:  
 Yes.
@@ -2371,11 +2371,11 @@ Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. 
 [02:09:32] Ross Mitchell:  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[02:09:58] Unknown Speaker 7:  
-Can some people really
+[02:09:58] Promo Announcer:  
+Can some people really find water?
 
-[02:09:59] Ross Mitchell:  
-Find water? To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:11:01] Ross Mitchell:  
+To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:42] Art Bell:  
 And the internet is a very interesting place. I have a computer next to me, and on that computer, you listeners can send me messages. Fast blast, it's called. It can be done from the `coasttocoastam.com` website, and and I must say, the response to Jan Newcombe Hodges so far is very, very interesting, and it ranges from those who buy it, like Mike in Toledo, Ohio, who says, "Logically, Art, he's in the design and maybe even experimental stages of string theory application. He'd have to have to be to go to the next level. Something to consider." On the one hand, on the other hand, we've got Martin from San Rafael, California, who is smelling something fishy. Says he checked out the the name on the net, nada, n-a-d-a, nothing except his own website. Nothing in robotics or Chernobyl. No academic history. Is there an actual laboratory? Anyone who worked with him, maybe a complete phony. So, a pretty wide range of opinion there. I would say. In a moment, we'll try and find out more. We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
@@ -2699,10 +2699,31 @@ Well, there's different kinds of countermeasures depending on who has it. Let's 
 Sure.
 
 [02:27:12] Jan Newcombe Hodges:  
-[passage omitted] So it's called the soldier platform, turning a soldier actually into a computerized platform itself with its own IP address and detecting everything around it within its his possession. What about in the civilian application? Let's say let's say you you had a brand new car with the stuff in the primer paint. [passage omitted] I mean, we're human beings. It just one thing will lead to another market. [passage omitted]
+[passage omitted] So it's called the soldier platform, turning a soldier actually into a computerized platform itself with its own IP address and detecting everything around it within its... his possession.
+
+[02:27:31] Caller 17:  
+What about in the civilian application?
+
+[02:27:33] Jan Newcombe Hodges:  
+Let’s say we... Let’s say you had a brand new car with the stuff in the primer paint.
+
+[02:27:38] Art Bell:  
+Huh.
+
+[02:27:38] Jan Newcombe Hodges:  
+Yeah, you probably go to the black market and get a device that’d fit on your bumper that would block it out. I mean, we’re human beings. It’s just, one thing will lead to another market.
+
+[02:27:46] Art Bell:  
+Mm-hmm.
+
+[02:27:46] Caller 17:  
+So some kind of a transmitter.
+
+[02:27:47] Jan Newcombe Hodges:  
+Yeah, that's right. It'll just transmit on that particular frequency and jam it.
 
 [02:27:51] Caller 17:  
-It, mask it over,
+Mask it over.
 
 [02:27:53] Jan Newcombe Hodges:  
 Mask it over.
@@ -2986,10 +3007,7 @@ Yes, ma'am.
 And I had a question for your guest. I wanted to know: Have you ever done any experiments with microwaves, such as the kind that go into your brain when you're using a cell phone, and if you know what the effect might be on the human brain?
 
 [02:42:42] Jan Newcombe Hodges:  
-Yeah, it's about 13.5 megahertz, and it's not really going to
-
-[02:42:48] Jan Newcombe Hodges:  
-Wait. Gigahertz. I'm sorry. Let me get on my notes again. It's been a long night. It's the same frequency basically that we're using on passive RFID tags. Also, it's a great frequency for emissions, and it doesn't really affect us. Not at all. I I'm not concerned about that in the least.
+Yeah, it's about 13.5 megahertz, and it's not really going to... Wait. Gigahertz. I'm sorry. Let me get on my notes again. It's been a long night. It's the same frequency basically that we're using on passive RFID tags. Also, it's a great frequency for emissions, and it doesn't really affect us. Not at all. I I'm not concerned about that in the least.
 
 [02:43:09] Art Bell:  
 You're not worried about the biological effects of microwave. Okay.

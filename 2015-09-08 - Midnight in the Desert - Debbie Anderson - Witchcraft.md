@@ -224,7 +224,13 @@ The person whom you're trying to reach is currently unavailable.
 Yes, yes, thank you. All right, let me try it this way. I can actually call on the air. I think so. I'm going to do it. No, I'm not. I'm going to take a call from this person. Hello there.
 
 [00:19:54] Caller 1 (Sharon):  
-Well, hello there, Art Bell. Hi, my name is Sherry. I'm calling from Winnipeg, Canada.
+Well, hello there, Art Bell.
+
+[00:19:56] Art Bell:  
+Hi.
+
+[00:19:56] Caller 1 (Sharon):  
+My name is Sherry, calling... I'm calling from Winnipeg, Canada.
 
 [00:19:59] Art Bell:  
 Okay. Well, I'm just using you to take up time between now and the break that's coming up when I get my guest back.
@@ -440,10 +446,10 @@ Okay.
 Twenty four years as a in a formal coven structure.
 
 [00:32:28] Art Bell:  
-Yes, and covenant of the goddess, an officer and member of something. Is it Louis
+Yes, and Covenant of the Goddess, an officer and member of something. Is it...
 
-[00:32:36] Unknown Speaker 3:  
-Goaziou?
+[00:32:36] Debbie Anderson:  
+Louis Goaziou?
 
 [00:32:36] Art Bell:  
 Louis Goaziou. It really is that. Okay, Louis Goaziou, lodge of Freemasonry. How does Freemasonry, before we get back to witchcraft, fit into witchcraft, or does it not?
@@ -890,19 +896,16 @@ We we we like it here on planet Earth. We we're not looking to get off. We're lo
 Is it actually possible to get off the wheel, as you put it? In other words, to not be reincarnated?
 
 [01:05:25] Debbie Anderson:  
-Probably, I think so. I my understanding is that there are a few Buddhists who have achieved that status, but that's not something
+Probably, I think so. My understanding is that there are a few Buddhists who have achieved that status, but that's not something that...
 
 [01:05:36] Art Bell:  
-That sound like fun to me. Spend
+Doesn't sound like fun to me.
 
-[01:05:37] Unknown Speaker 5:  
-A
-
-[01:05:37] Debbie Anderson:  
-Lot of time with
+[01:05:36] Debbie Anderson:  
+That we spend a lot of time with.
 
 [01:05:38] Art Bell:  
-Probably like sitting in a Chevrolet dealer's waiting room. You know, you can have coffee and you go thinking back to earlier in the day. So if you're not reincarnated, then what? Is there a heaven? Is there a hell? You don't think so, right? Or do you?
+It's probably like sitting in a Chevrolet dealer's waiting room. You know, you can have coffee and you go thinking back to earlier in the day. So if you're not reincarnated, then what? Is there a heaven? Is there a hell? You don't think so, right? Or do you?
 
 [01:05:58] Debbie Anderson:  
 I there's some sort of afterlife. I presume I will find it when I get there. If if I can explain it this way, and this is not to pick on Catholics because I love Catholics. I I find a lot of similarities between Catholicism and witchcraft. They we have gods and goddesses. They have saints, but a Catholic will say God is unknowable, and then spend five hundred or a thousand pages writing about God. We say the goddess is unknowable. Do you have another question?
@@ -1121,10 +1124,10 @@ Hi, Larry.
 Hi. How you doing?
 
 [01:21:45] Art Bell:  
-Doing very well. Thank you
+Doing fine. Go ahead.
 
-[01:21:46] Unknown Speaker 3:  
-Yourself.
+[01:21:45] Debbie Anderson:  
+Very well, thank you. Yourself?
 
 [01:21:48] Caller 6 (Larry):  
 Yeah, for your guest, my question is this: You are identifying as a witch and a mason. I mean, so what are your views on Lucifer?
@@ -1531,19 +1534,19 @@ I would probably work harder to help them if I knew that they were guilty of som
 A witch. Really?
 
 [01:41:01] Debbie Anderson:  
-Yes. Especially practicing in D.C. Something that I have learned is this week's criminal, and I'm using criminal in Brad's air quotes.
+Yes. Especially practicing in D.C. Something that I have learned is this week's criminal, and I'm using criminal in Brad's air quotes, was last week’s victim.
 
 [01:41:13] Art Bell:  
-Was last week's victim? I was going to say is next week, Senator.
+Is next... Oh, I was going to say, is next week’s senator. I'm sorry.
 
-[01:41:22] Unknown Speaker 7:  
-Poor President, I. Yeah,
+[01:41:22] Debbie Anderson:  
+Or president! I...
+
+[01:41:28] Art Bell:  
+Ay yi yi.
 
 [01:41:28] Debbie Anderson:  
-Yeah,
-
-[01:41:28] Unknown Speaker 8:  
-Yeah.
+Thank you.
 
 [01:41:29] Art Bell:  
 All right. Well, you said humor was all right, Matthew. You are Matthew. You're on here.
@@ -1699,13 +1702,13 @@ No, sir.
 Okay. Email. Go ahead.
 
 [01:48:30] Debbie Anderson:  
-[passage omitted] That is my business. Well, it's a it's a general email.
+D-C-A-N-D-E-0-1 at Gmail.com. That is my business... Well, it's a general email, but I will... Please...
 
 [01:48:39] Art Bell:  
-I know he's scrambling for a pencil or a pen, and probably just now has it. So repeat it.
+Yeah, you know he's scrambling for a pencil or a pen, and probably just now has it. So repeat it.
 
-[01:48:45] Unknown Speaker 3:  
-[passage omitted]
+[01:48:45] Debbie Anderson:  
+D-C-A-N-D-E-0-1 at Gmail.com.
 
 [01:48:54] Art Bell:  
 Okay. And if if he gets to you, then you will attempt to help him.
@@ -2310,8 +2313,8 @@ It's Larkin has just changed it, and bear with me. It is Art Bell Fans Under Cov
 [02:19:55] Art Bell:  
 Boy, he has changed it again. That's a fact. All right, and your email address one more time, please.
 
-[02:20:02] Unknown Speaker 3:  
-[passage omitted]
+[02:20:02] Debbie Anderson:  
+D-C-A-N-D-E-0-1 at Gmail.com.
 
 [02:20:10] Art Bell:  
 All right, Debbie the attorney, Debbie the witch, Debbie the wise lady, thank you for being here. It has been a fantastic program.

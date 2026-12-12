@@ -378,11 +378,8 @@ You too. Bye bye.
 [00:42:35] Art Bell:  
 Stan Deyo. Coming up in a moment. The glasses get a little rosier. Major Ed Dames. I'm Art Bell.
 
-[00:42:44] Unknown Speaker 2:  
-Move under moon and
-
 [00:43:55] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two, east of the Rockies call eight hundred eight two five five zero three three, and west of the Rockies call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell,
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two, east of the Rockies call eight hundred eight two five five zero three three, and west of the Rockies call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell,
 
 [00:44:40] Art Bell:  
 Easily the most loved and hated guest that I've ever had on the air, Major Ed Dames. Major Ed Dames, a retired military officer, was a remote viewing instructor for the U.S. Armed Services. I've seen his entire military record. I can tell you right now, he did exactly what he said he did for exactly whom he said he did it for. He instructed in our government's now admitted remote viewing program. That's what he did. Our government spent twenty million dollars on remote viewing over many, many years, actually decades, I guess. And though in the end they denied that it was effective, they sure spent a lot of money and an awful lot of time investigating something they eventually concluded was not effective. There were, however, endless examples of why it was indeed effective, and the end of it was mostly political. So coming up in a moment, if you'll stay right where you are, we call him affectionately Doctor Doom. He acquired that earlier in his career, not certainly from me, Major Ed Dames. Stay right where you are. Loved and hated-that's the mark of an effective person. Actually, the world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army retired, is a decorated military intelligence officer and an original member of the U.S. Army prototype remote viewing training program. He served as the training and operations officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit, currently serves as Executive Director for the Matrix Intelligence Agency, a private consulting group, and is a technical consultant for the feature film *Suspect Zero*. I don't know if you knew that, a Tom Cruise, Paula Wagner production, and he plays the role of an FBI remote viewing instructor in the movie as well. Shouldn't be a hard role for him, really. Ed, welcome back to the program.
@@ -430,7 +427,7 @@ No, it gives me a headache to think about it. You know, I'm a technician. I'm no
 I want to read you something, Ed, so that we can get it out of the way and hit you with it right here at the very beginning. All right.
 
 [00:50:22] Art Bell:  
-Here it comes. It's an email and it will echo what many said and requested that I ask Ed. And so let's do it. It says, Hi Art, I see that you are having Major Ed Dames on tonight. Last time he was on with George, he said, in quotes here, when we start the war against Iraq, North Korea will go into South Korea and it will be a trick. [passage omitted] As you see, as yet this has not happened. Would you please ask Ed about this. Sort of made me angry when he says this, and nothing happened. What does he have to say about this, Ed?
+Here it comes. It's an email and it will echo what many said and requested that I ask Ed. And so let's do it. It says, Hi Art, I see that you are having Major Ed Dames on tonight. Last time he was on with George, he said, in quotes here, when we start the war against Iraq, North Korea will go into South Korea and it will be a trick. They want the U.S. to push them back, whereas they will set off a nuke that is already in place in an underground tunnel. As you see, as yet this has not happened. Would you please ask Ed about this. Sort of made me angry when he says this, and nothing happened. What does he have to say about this, Ed?
 
 [00:51:07] Edward A. Dames:  
 That as that was my opinion as a strategist, not as a remote viewer.
@@ -922,7 +919,7 @@ Possible. It's not a guaranteed ride at all.
 No,
 
 [01:32:29] Art Bell:  
-Not the way we're going at the moment. And by the way, while we're on the subject of something like that landing, I just read a very interesting book and really an interesting book. If the concept was that the United States had begun to disintegrate into civil unrest and civil war and acts of terrorism by our own, we've already experienced a little bit of that. But I mean, on a massive scale, so massive that the president in this novel is forced to concoct an alien threat, [passage omitted] and so the president at the time, you know, with an approval rating of plus one or something terrible like that, actually manages to turn the entire country around. A lot of people have to die for this to happen, but all of a sudden now we have a common enemy, something to be scared of that's seemingly beyond us right now. And I wonder if you imagine anything like that's ever been considered.
+Not the way we're going at the moment. And by the way, while we're on the subject of something like that landing, I just read a very interesting book and really an interesting book. If the concept was that the United States had begun to disintegrate into civil unrest and civil war and acts of terrorism by our own, we've already experienced a little bit of that. But I mean, on a massive scale, so massive that the president in this novel is forced to concoct an alien threat, actually construct a ship with organisms on board that would pass muster after the crash, and they simulate a crash, and about ten thousand people are killed by this gas let off by this spacecraft as it crashes, and so the president at the time, you know, with an approval rating of plus one or something terrible like that, actually manages to turn the entire country around. A lot of people have to die for this to happen, but all of a sudden now we have a common enemy, something to be scared of that's seemingly beyond us right now. And I wonder if you imagine anything like that's ever been considered.
 
 [01:33:46] Edward A. Dames:  
 Oh, it doesn't have to be. That fantasy doesn't have to be entertained. We're going to have the real thing here in the summer as it begins.
@@ -1108,13 +1105,7 @@ How does that show up in their work?
 They begin to they lose the target. They begin to go all over the place. They can't maintain consistent.
 
 [01:46:13] Art Bell:  
-In other words, all the discipline, the military, and still, hold on, Ed, we're at a break point. It breaks down totally, and you're no longer with the team. You're out there on your own limb from the high desert. This is coast to coast AM in the
-
-[01:46:29] Unknown Speaker 3:  
-Canyon.
-
-[01:46:30] Art Bell:  
-Darkness, I'm Art Bell. I have to shout only for you.
+In other words, all the discipline, the military, and still, hold on, Ed, we're at a break point. It breaks down totally, and you're no longer with the team. You're out there on your own limb. From the high desert, this is Coast to Coast AM. In the darkness, I'm Art Bell.
 
 [01:47:52] Art Bell:  
 Good morning, everybody. Major Ed Dames is here, and I have a bigger way to get this in. “Year of the Cat.” Love this song, and I absolutely love saxophone. And there is a piece of this that, for me, just sort of sets the brain cells all lined up together and working in perfect unison. It's just perfect saxophone, and it's right here. Gotta admit, it's kind of nice.
@@ -1453,13 +1444,22 @@ If I needed to know if a spy was recruitable, an agent as a spy master, I needed
 It's not quite, quite on that level, but yeah, blood, sweat, and tears. I mean, I'm a good friend of mine says no project worth doing ever completes itself without personal injury, you know, and so I've got a lot of myself into this. Okay, back to your question. So, you've sketched this out, you've looked at it. What do you know?
 
 [02:12:45] Edward A. Dames:  
-No, I just know how the darn thing is huge. Well, yeah. I haven't been on your property, but my God, it looks like if Premiere ever goes down, they don't have anything to worry about. You can pick up the programming.
+No, I just know how... The darn thing is huge.
 
-[02:12:59] Unknown Speaker 4:  
-You
+[02:12:48] Art Bell:  
+Well, yeah.
 
-[02:12:59] Art Bell:  
-Don't even know where to go from here.
+[02:12:48] Edward A. Dames:  
+I haven't been on your property, but my God, it looks like...
+
+[02:12:51] Art Bell:  
+It is, yeah.
+
+[02:12:52] Edward A. Dames:  
+If Premiere ever goes down, they don't have anything to worry about. You can pick up the programming.
+
+[02:13:03] Art Bell:  
+Well, I don't even know where to go from here.
 
 [02:13:04] Edward A. Dames:  
 They ain't got nothing on this.
@@ -1803,17 +1803,8 @@ There, there is our progenitors. Yes, appear to be doing that.
 [02:29:39] Art Bell:  
 All right, we'll be right back.
 
-[02:29:55] Unknown Speaker 2:  
-Rolling and riding and sniffing and
-
-[02:29:58] Unknown Speaker 7:  
-Sliding, it's magic. Well, you.
-
-[02:29:59] Unknown Speaker 2:  
-Hair, the prettiest green
-
 [02:31:14] Ross Mitchell:  
-To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. East of the Rockies, call eight hundred eight two five five zero three three. And west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. East of the Rockies, call eight hundred eight two five five zero three three. And west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
 
 [02:31:59] Art Bell:  
 Is
@@ -1980,13 +1971,10 @@ The viewing of Lucifer itself, I have long maintained, Ed, and I still do now, t
 Everything was coldly and it is cold and beautiful as ice, crystalline beauty, but ice cold. Like it could absorb your soul if you were near it, just like a vacuum cleaner, right into it. That's the only metaphor I could use to describe this thing. And it's like you know, I do not want to be around that beautiful, just beautiful, crystalline type of entity in the mind's eye, but that if you were near it, it would suck the soul right out from you, and you'd become part of it.
 
 [02:40:36] Art Bell:  
-A very cold beauty,
-
-[02:40:39] Unknown Speaker 8:  
-Ice,
+A very cold beauty.
 
 [02:40:39] Edward A. Dames:  
-Ice, ice, crystalline beauty. Yeah, but
+Ice, ice, ice, crystalline beauty. Yeah, but...
 
 [02:40:44] Art Bell:  
 Having described that, though, again, you were affected, Ed. You had to know that in some manner you were profoundly and perhaps permanently affected.

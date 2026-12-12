@@ -878,7 +878,7 @@ Two.
 Wow.
 
 [01:38:49] Bill Sweet:  
-[passage omitted] There were, there was, there's a whole list of things. One is is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and yeah, but
+And the point involved is that they didn't want to get the store where they bought the guns in trouble, so they went in a completely different direction out of a county. And it's very strange why they would go to such extreme. There were, there was, there's a whole list of things. One is is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and yeah, but
 
 [01:39:26] Art Bell:  
 This was nothing new. I mean, there was this intense, perhaps hatred of what Spindrift was doing.
@@ -899,7 +899,7 @@ Okay,
 You're right about that. Okay,
 
 [01:40:06] Art Bell:  
-Yeah, fine. I'm willing to go along with that. But I mean, for that to have to suspicion that that's what drove these men [passage omitted]
+Yeah, fine. I'm willing to go along with that. But I mean, for that to have to suspicion that that's what drove these men to put shotguns and blow their heads off.
 
 [01:40:15] Bill Sweet:  
 It doesn't fit.
@@ -986,7 +986,7 @@ Yeah, Bill. Toward the end of this document, was there anything indicating they 
 They were wrapping up their experiments at this time, and were going to go on a vacation. So and it doesn't lead anywhere, does it, Art?
 
 [01:44:36] Art Bell:  
-Well, it leads all in the wrong direction. Now you're now you're saying they were going to go on a vacation. That's anticipating something good, [passage omitted]
+Well, it leads all in the wrong direction. Now you're now you're saying they were going to go on a vacation. That's anticipating something good, not a time when you put a shotgun in your mouth.
 
 [01:44:45] Bill Sweet:  
 Yeah, they were going to. That's right. And they had ordered. And funny thing was, after the suicides, a chair and a bed. Let's say I don't know which, maybe both that they had ordered. They had ordered a new chair for their computer desk, and it came after the suicides, and they just ordered. And John Klingbeil was going to get a new dog, and he had it all picked out and everything. The here's the answer to the question: It doesn't make sense.
