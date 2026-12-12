@@ -652,7 +652,7 @@ Yes, I met with a representative of the Executive Office of the President as my 
 [01:32:06] Art Bell:  
 It sounded like a warning to me. Andrew, welcome back. You mentioned something about a quantum bomb
 
-[01:32:14] Andrew D. Basiago:  
+[01:32:15] Andrew D. Basiago:  
 Shell, yes. It's a shell, yes. It truly is, Art, so I hope you're sitting down.
 
 [01:32:20] Art Bell:  

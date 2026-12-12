@@ -1318,7 +1318,7 @@ There's a fascinating piece of footage on YouTube entitled "Ghost Screaming in H
 
 DarkMatterNews has obtained a photo of an Air Chinese passenger jet that hit a metallic orb while in flight, an alleged UFO hit the jet, causing an Air China Boeing 757 to perform an emergency landing. The mid-air collision occurred at 26,000 feet. The Air China flight was traveling from Chengdu to Guangzhou. No injuries were reported. The pilot of the aircraft didn't notice the object strike the plane, but immediately experienced noticeable change to the plane's performance. Experts are puzzled by what may have caused the damage to the front of the plane. A bird strike is ruled out, as neither blood nor feathers are visible at the point of impact. The pilots reported a mechanical failure, but these images taken by a passenger tell a very different story. In these images, the damage to the airplane is visible. The front of the Air China Boeing 757 had been pushed in, and scratches and scrapes along the paintwork. The nose of the aircraft shows evidence of the collision. The question here is, what did this Boeing 757 collide with at 26,000 feet? With so much chemtrailing and drones flying around, many say the FAA is not supposed to report these incidents, but rather cover them up, just like they do with all the pilot sightings of UFOs. Commercial pilots have learned that if they want to keep their jobs, they better keep their mouths shut and do not report UFO sightings. Take a look at the photos we've obtained, and let us know what you think might have caused such damage. `DarkMatterNews.com`.
 
-[02:00:37] Art Bell:  
+[02:00:36] Art Bell:  
 Father?
 
 [02:00:38] Jack Ashcraft:  

@@ -228,7 +228,7 @@ For Dark Matter News, I'm Leo Ashcraft. Our next story comes to us from Open Min
 
 A new theory suggests that humans with blood type Rh negative belong to an extraterrestrial lineage. Humans can have four general blood types: A, B, AB, and O. This classification is derived according to scientists from proteins which are found on the surface of cells which are designed to fight off bacteria and viruses in the human body. The vast majority of human beings on this planet have these proteins, which means they are Rh positive. But a minor group, the Rh negative lacks these proteins. So, how is this crucial difference explained scientifically, and why does it even exist? Throughout the years, several scientific studies have searched for the answer. Now, scientists believe they have found out a fascinating thing in regards of Rh positive and negative. According to the scientific theory, in the distant past, extraterrestrial beings visited the Earth and created through genetic manipulation the Rh negative, with an intention of creating a race of slaves. The Basque people of Spain and France have the highest percentage of Rh negative blood. About 30 percent have Rh negative, and about 60 percent carry one Rh negative gene. But aliens, really? According to investigators, this would explain why Rh negative mothers do not tolerate fetuses with Rh positive blood. Rh positive and Rh negative groups tend to repel each other instead of merging. Interestingly, the Rh negative strain is characteristic, for example, of the British royal family, which has generated controversial theories about a possible extraterrestrial lineage. Although this hypothesis has not been confirmed, the disturbing questions it generates floats in the air. How civilized world would react to the fact that a small portion of Earth's population has a genetic code that has been altered in the distant past by highly advanced extraterrestrial beings? What if it is possible, after all of our skeptical views, that in the end the negative Rh group of people have a connection to beings not from Earth? And what if there still is a mysterious bond that connects them? How would life on Earth change? I'm Leo Ashcraft for Dark Matter News.
 
-[00:27:09] Art Bell:  
+[00:27:10] Art Bell:  
 Seth, welcome back. Okay, I think welcome back. There you are. All right, Seth. A lot to talk about. So we had the Wow signal, and then you had been working for what many many years, right?
 
 [00:27:25] Seth Shostak:  
@@ -1528,7 +1528,7 @@ All right. Well, Seth is here. I don't know what he's going to make out of that,
 [01:46:20] Seth Shostak:  
 Well, Masam, I don't know. You said that my voice turned into a robotic voice. Is that what you heard? It suddenly became robotic.
 
-[01:46:29] Caller 12 (Masam):  
+[01:46:30] Caller 12 (Masam):  
 Yeah, I can play it to you. Let me do that.
 
 [01:46:33] Art Bell:  
@@ -1540,7 +1540,7 @@ Okay.
 [01:46:37] Seth Shostak:  
 Example of how this might not have happened if the asteroid that wiped out the dinosaurs and about two-thirds of all other land-dwelling life forms 65 million years ago had arrived ten hours earlier.
 
-[01:46:53] Art Bell:  
+[01:46:54] Art Bell:  
 Okay, all right. I can handle it from here. That was a digital recording or a digital playback that obviously began to get in trouble, and it wasn't a robotic voice you heard. You heard digital stuttering is the way to put it. Seth, you want to back that up?
 
 [01:47:15] Seth Shostak:  
@@ -1662,7 +1662,7 @@ For Dark Matter News, I'm Leo Ashcraft. Researchers say that ancient humans had 
 
 Have you ever wanted to talk to an astronaut orbiting hundreds of miles above the Earth? Wouldn't it be nice to ask about the view from the International Space Station? If you're active on Twitter and a fan of all things space-related, you're probably following a number of astronauts, usually designated by the astro in their handles. These social media savvy space explorers have given us a lot of insight into life in zero gravity from their tweets. But Twitter isn't the only way to reach out to the ISS. There's another, perhaps more personal, way to connect with the astronauts, and people have been doing it for years, all over the world. Some amateur radio enthusiasts, known as hams, have made a hobby out of contacting the ISS. The goal is to enjoy short conversations with astronauts from the comfort of their own ham radio setups. Recently, the Telegraph reported such an exchange between a United Kingdom man and the ISS, Adrian Lane from Gloucester was able to make contact with the space station from his backyard shed. Lane is among the ranks of hams who have made successful contact with the ISS. The hobby is not limited to the Earthbound either. The astronauts aboard the ISS are able to make unscheduled ham calls in their free time. It's an activity that they can enjoy before or after work or on the weekends. If you're interested in reaching out to the ISS, the internet contains many resources for hams seeking a cosmic chat. So, where did this specific hobby come from? We have astronaut Owen Garriott to thank for the ham radio program. In 1983, Garriott took a handheld radio with him aboard Space Shuttle Columbia to engage with students. That was the beginning of the Shuttle Amateur Radio Experiment Program. While the International Space Station is hundreds of miles above us, making contact might just be a ham radio call away, and that's way out of this world. Roswells and 73s from WW5LEO. I'm Leo Ashcraft for Dark Matter News.
 
-[01:58:49] Art Bell:  
+[01:58:50] Art Bell:  
 All right, back now to our guest Seth Shostak and our caller who was talking about a quote that he read from Larry King. Caller?
 
 [01:59:01] Caller 14:  

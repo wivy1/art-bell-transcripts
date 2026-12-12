@@ -11,7 +11,7 @@ All right, real quick in the news, Trump says Fox was mean to him. Mean, and I t
 
 All right. So in a moment, Travis Walton. I looked him up on Wiki. I've interviewed Travis probably six or ten years ago or something. Travis, Wiki says, is an American logger who was allegedly, and I scratched that word out, who was abducted by UFO, a UFO, on November 5th, 1975, after working with a logging crew in the Apache National Forest in Arizona. Walton could not be found, but in fact reappeared after a five-day intensive search. The case received mainstream publicity, remains one of the best-known instances of alien abduction. Again, I went right past “alleged.” UFO historian Jerome Clark writes that few abduction reports have generated as much controversy as the Walton case. It was made, you know, into a movie, a very, very popular movie called Fire in the Sky. And prior to doing tonight's interview, I again watched Fire in the Sky with my wife, who was utterly freaked out, completely freaked out. And so I imagine she is sitting intently, listening to this interview. So what's going to happen is coming up in a moment. The real McCoy. That's what he is. The real McCoy, Travis Walton. Stay right where you are. These interviews are few and far between. This is Midnight in the Desert, and I'm Art Bell, as usual, raging in the nighttime.
 
-[00:07:19] Ross Mitchell:  
+[00:07:18] Ross Mitchell:  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:07:31] Art Bell:  
@@ -305,7 +305,7 @@ For Dark Matter News, I'm Leo Ashcraft. NASA's one-ton Curiosity rover landed on
 [00:29:53] John G:  
 After last night's show on Bigfoot, we've had earthquakes, meteors, asteroids, UFOs, volcanic activity, and something has shaken loose. Earlier today, young Eric Walters had an experience that will change his life forever. Today, a Boone man trying to enjoy a little bit of time in the North Carolina mountains had a run-in with Sasquatch. His little doggy was able to chase it away. Due to some licensing issues on YouTube, we were not able to get the audio or the video for this. I am going to attempt to reenact today's video. No Zippy, no Zippy. No, no, no, no. Okay, we're safe. That's about it. And while he was breathing heavy and saying no, Zippy, off to the right seemed to be a humanoid beast, a little shorter than normal. Might have been maybe a teenage, younger Sasquatch or Szechuai or Sedimentary. The Yeti seemed to be crouched and crawling away to the right. Seems a little shorter than most. Yeah, that's right. Height doesn't matter. This little guy was moving pretty quick for your normal Sasquatch, but hey, maybe he had to go when nature calls. We enhanced some of the audio using our spectrometer vocalizer by subtracting the first and second tracks. Here's what we found. It continues to haunt me. E may no a vacation ve. According to our Pig Latin specialist, he was saying that he was on vacation. Eric's memory of this is corroded and polluted by the horrible smell. He said it was somewhere between a dead rotting flesh and the sweet pungent smell of a freshly sprayed skunk. Bigfoot investigators and enthusiasts from all over the area have swarmed to this little North Carolina town. Hopefully we'll find out soon what they have. This is John G with Dark Matter News.
 
-[00:32:51] Ross Mitchell:  
+[00:32:50] Ross Mitchell:  
 To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [00:33:00] Art Bell:  
@@ -593,7 +593,7 @@ And he said, "Travis, you've been gone five days. Feel your face." And I had a f
 [00:52:20] Art Bell:  
 All right, Travis, hold it right there. We've got a quick break. Travis Walton is my guest. I'm Art Bell, and this is Midnight in the Desert. Stay right where you are.
 
-[00:53:36] Ross Mitchell:  
+[00:53:35] Ross Mitchell:  
 Want to take a ride? From the High Desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:53:53] Art Bell:  
@@ -832,7 +832,7 @@ I wouldn't miss it for the world, man. Go ahead.
 [01:24:12] John G:  
 And with North Korea rolling their time back 30 minutes, you may not even have heard this yet. And for those of you following politics, Fox News and Facebook will no longer be hosting GOP debates. The WWE has picked up the contract. And after Trump's shrewd remarks during the debate, Rosie O'Donnell fires back with this crazy tweet. It continues to haunt me. This is John G with Dark Matter News.
 
-[01:26:04] Art Bell:  
+[01:26:03] Art Bell:  
 The numbers by now, I hope. There is going to be an upcoming documentary. In other words, there has been a lot of information since all this happened, since the movie was made. Not everything in the movie was just so. So there's a brand new, I guess, brand new 90-minute documentary called Travis. Tell us about it.
 
 [01:26:28] Travis Walton:  
@@ -1171,7 +1171,7 @@ Is Travis. I didn't name it. That's not my ego playing there. They named it Trav
 [01:44:58] Art Bell:  
 Oh, you deserve a documentary name. No problem. We'll tell everybody how to get it. Stay right there. We're up against break. It'll be a quick one, and we'll be right back. Travis Walton is my guest. His story is always the same. A few new things, but always the same.
 
-[01:46:11] Ross Mitchell:  
+[01:46:36] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:51] Art Bell:  
@@ -1554,7 +1554,7 @@ For Dark Matter News, I'm Leo Ashcraft. Is our universe a fake, an elaborate com
 
 The HAARP Project in Alaska, the subject of many conspiracy theories, is being blamed by some in Moscow for the failure of the wheat crop and the smoke that has been choking the city in recent weeks. The Russian government said it will suspend wheat exports until December because of the severe drought that has hit much of the country. Moscow's tabloid press has even speculated that the United States orchestrated the heat wave in order to favor its own grain exporters by blasting Russia with harmful rays from a research station in Alaska known as HAARP. But the paranoia goes beyond the comments of some newspaper editors. Andrei Areshev, the deputy director of the Strategic Culture Foundation, said the real purpose of the high-frequency active auroral research project in Alaska is to build a weapon in order to destabilize environmental and agricultural systems in local countries. At the moment, climate weapons may be reaching their target capacity and may be used to provoke droughts, erase crops, and induce various anomalous phenomena in certain countries. These harsh words were published in an article written by Andrei. The article has been carried by publications throughout Russia, including International Affairs. As far as weather control goes, HAARP states on its website that its transmitter array of 180 antennas has no impact on that part of the atmosphere. They say transmitted energy and the frequency ranges that will be used by HAARP is not absorbed in either the ionosphere or the stratosphere, the two levels of the atmosphere that produce the Earth's weather. But Russia isn't alone placing blame on the United States HAARP project. Iran has also recently blamed the U.S. HAARP project for the recent heat wave permeating the country this summer. Othana Zuck, an Air Force spokesman, said HAARP is scheduled to be handed over on August 11 to the University of Alaska. A ceremony for the handover is also scheduled to take place later this month. That agreement allows access for two years, which will provide the university and the Air Force time to negotiate an agreement regarding the transfer of the land. They say the facility has been dormant this summer and don't expect to be operational until next spring because of Alaska's harsh winter. Russia and Italy, on the other hand, don't believe a word of that. I'm Leo Ashcraft for Dark Matter News.
 
-[02:18:44] Ross Mitchell:  
+[02:18:48] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [02:18:56] Art Bell:  

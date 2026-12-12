@@ -885,7 +885,7 @@ So I hear all kinds of things, including stories about little gray men with larg
 [01:10:49] Art Bell:  
 Speaking of the X-Files, by the way, the X-Files are coming back. Mike, hold on. What a great interview. My guest is Mike Rugg, and he's a Bigfoot investigator. We're going to get around to phone calls, so relax. It's coming. And perhaps so is Bigfoot. Do you really want an encounter? If Mike can tell you to have an encounter. Would you like to give it a try? This is Midnight in the Desert.
 
-[01:13:17] Ross Mitchell:  
+[01:13:16] Ross Mitchell:  
 To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:13:28] Art Bell:  
