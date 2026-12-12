@@ -434,7 +434,7 @@ Colm, when-
 [00:50:50] Colm Kelleher:  
 And then you've got a succession of- Sorry?
 
-[00:50:59] Art Bell:  
+[00:50:52] Art Bell:  
 I'm sorry. I interrupted you. I was going to just ask, when did NIDS first learn of what was going on at this ranch?
 
 [00:51:00] Colm Kelleher:  
