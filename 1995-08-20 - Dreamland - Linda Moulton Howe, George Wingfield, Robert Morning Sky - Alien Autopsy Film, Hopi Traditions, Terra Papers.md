@@ -391,7 +391,7 @@ Oh, absolutely. We, we're in the final descent stage, and we need to decide wher
 We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this this madness that we are responsible for to continue, or for the sake of our our children and our grandchildren, make some changes for their sake.
 
 [00:56:21] Art Bell:  
-In modern America, Robert, there does appear to be a great deal of madness. I just dealt with the story toward the end of last week about a father [passage omitted]. This is madness.
+In modern America, Robert, there does appear to be a great deal of madness. I just dealt with the story toward the end of last week about a father who glued his five-year-old daughter's eyes shut with superglue. This is madness.
 
 [00:56:39] Robert Morning Sky:  
 I I marvel here. I mean, I had not heard that story, and I think you're, you're being very generous and very kind when you say madness. I I cannot imagine a human being doing that.
@@ -892,11 +892,11 @@ They'd have burned me with you.
 [01:45:11] Denny Sargent:  
 Probably.
 
-[01:45:12] Unknown Speaker 4:  
-I
+[01:45:12] Art Bell:  
+Uh-huh.
 
 [01:45:12] Denny Sargent:  
-Suspect we're kindred souls.
+I suspect we're kindred souls.
 
 [01:45:14] Art Bell:  
 Probably. First time caller line. You're on the air with Denny Sargent. Hi.
@@ -1184,10 +1184,7 @@ Yes, or perhaps consciousness is the perception of time, Doctor?
 Yes, definitely. I think that time is a layer of consciousness. It's a degree of consciousness, and since we're, I feel here all about learning in some way or another, we are here in fact to learn about time as well.
 
 [02:05:28] Art Bell:  
-A good, good answer. First time caller line. You're on the air with Dr. Snow.
-
-[02:05:32] Unknown Speaker 8:  
-Hi.
+A good, good answer. First time caller line. You're on the air with Dr. Snow. Hi.
 
 [02:05:33] Caller 17 (Terry):  
 Hi, Art. This is Terry from Monterey, California.
@@ -1204,16 +1201,13 @@ Yes, it is. Or the déjà vu often is a, in a sense, a past experience coming ba
 The kind of precognition, which is the second form, frequently comes when your mind, which at its different levels of consciousness can go outside of linear time, shoots forward to present to you an event or or a feeling, an emotion, or sometimes even a face of an individual that will be an important player in your learning process in your life.
 
 [02:06:38] Caller 17 (Terry):  
-Okay,
+Okay, so is there...
 
-[02:06:38] Unknown Speaker 9:  
-So
-
-[02:06:38] Unknown Speaker 10:  
-Then so
+[02:06:38] Dr. Snow:  
+And if you see them that way.
 
 [02:06:40] Caller 17 (Terry):  
-Then we we generally should look upon that as as something that we should think about. I think…
+So then we we generally should look upon that as as something that we should think about. I think…
 
 [02:06:45] Dr. Snow:  
 I think it's something that you ought to take into consideration. I wouldn't change everything just because you had such an experience, because sometimes the mind plays tricks on us. But I do feel that, yes, in general, it is certainly a warning, something to look into, and then say, “How, how is this fitting into my life, and what can I do to make it better?”

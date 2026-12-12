@@ -2193,7 +2193,13 @@ Yes.
 So you you agree with Stan Deyo?
 
 [02:42:15] Dorian Weisel:  
-Oh, absolutely. We are 100 percent dependent on our coral reefs. They produce some some statistical amount, 40 percent of our oxygen or something, comes from coral reefs. Coral reefs are some of the most sensitive biological environments. It's ridiculous. They they are dependent on the ocean level being at a level. They are dependent upon all sorts of things that are disruptive. I mean, I just got I get articles. People cut out newspaper article. I get article about how we are taking cyanide and using it in the in the in like Indonesia and and and they're about there they're fishing for fish with it [passage omitted] and then harvesting the stung fish and selling them for for eating in China and killing reefs by the day.
+Oh, absolutely. We are 100 percent dependent on our coral reefs. They produce some some statistical amount, 40 percent of our oxygen or something, comes from coral reefs. Coral reefs are some of the most sensitive biological environments. It's ridiculous. They they are dependent on the ocean level being at a level. They are dependent upon all sorts of things that are disruptive. I mean, I just got I get articles. People cut out newspaper article. I get article about how we are taking cyanide and using it in the in the in like Indonesia and and and they're about there they're fishing for fish with it by spraying it on the coral reef...
+
+[02:42:56] Art Bell:  
+Oh, my God.
+
+[02:42:56] Dorian Weisel:  
+... and then harvesting the stung fish and selling them for for eating in China and killing reefs by the day.
 
 [02:43:04] Art Bell:  
 Oh, good. Yes, sure. Serve me up some nice cyanide fish. Yum yum. He is right up there next to the crater, quarter mile, one quarter mile from the crater. That means that you could just like walk to the crater for a little exercise.

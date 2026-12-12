@@ -1708,7 +1708,7 @@ Well, you made a misstatement. You said that Kevorkian didn't aid in the death o
 No, you you said earlier that he killed them.
 
 [01:59:02] Caller 22 (Dave):  
-Well, sure he did. When he put that needle into their arm and turned that medicine on into their body, he's killing them. [passage omitted]
+Well, sure he did. When he put that needle into their arm and turned that medicine on into their body, he's killing them. When he put that exhaust hookup from the car, a mask over their face, and turned that car on and says, "Go ahead and relax now. Everything's going to be better in a few minutes." He's killing those people. There's no other way around it. He aided in doing those. Some of those people couldn't even put the mask on their face. He did that for them, turned the gas on.
 
 [01:59:24] Caller 23 (John):  
 You see, you're sitting in judgment on him as one individual.

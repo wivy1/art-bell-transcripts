@@ -718,10 +718,13 @@ See, nobody. As long as I was watching, I couldn't discern that anybody admitted
 [00:57:58] Caller 11 (Jack):  
 Well, like I said, he did. He was accepted as a volunteer, and of course, you're going to say, " Mr. Foster's dead," but Vince Foster he recommended his hiring, the hiring of Mr. Livingstone, while FBI check was being done on him was when William Kennedy was hired, and at first, Mr. Kennedy said that he had hired him.
 
-So, to me, it's more or less he was recommended for it. Check was done, and then he was in the job. As far as those Secret Service, the their list, according to the woman, Lisa. Oh, what was her name? It doesn't matter. Wetzl,
+So, to me, it's more or less he was recommended for it. Check was done, and then he was in the job. As far as those Secret Service, the their list, according to the woman, Lisa. Oh, what was her name?
 
-[00:58:42] Unknown Speaker 2:  
-Who
+[00:58:41] Art Bell:  
+It doesn't matter. I know who...
+
+[00:58:42] Caller 11 (Jack):  
+Wetzl, who testified...
 
 [00:58:43] Art Bell:  
 Pretty pretty good looking gal.
@@ -1391,16 +1394,13 @@ All right, all right. Having said that, I believe that certainly about the speci
 Well, the storyline-actually, the storyline. Without giving away particulars, centers around. No,
 
 [01:43:18] Art Bell:  
-No, no, no, no, no! I just want a rating, not a
-
-[01:43:21] Unknown Speaker 3:  
-Rating,
+No, no, no, no, no! I just want a rating, not a...
 
 [01:43:21] Caller 22 (Joe):  
-Not
+Oh, a rating?
 
-[01:43:22] Art Bell:  
-A right.
+[01:43:21] Art Bell:  
+Not an... Right.
 
 [01:43:22] Caller 22 (Joe):  
 A rating. I would give it a nine on a scale of ten. I could see this being very huge with families and children. Although there's a little bit of salty language.
@@ -2176,7 +2176,7 @@ Yeah.
 Because I don't think I should give my beliefs, impose my beliefs in other people. If somebody else wants to do it, fine. Myself, I won't do it. I will not let it do it. You know, so I agree with you. You have your beliefs, believe in them, but don't impose them on other people.
 
 [02:31:45] Art Bell:  
-All right, sir. Thank you very much. I don't know. There is, I don't know. Abortion is kind of a different deal. And my my belief on abortion is that it is life. It is life. When you abort a child, even even late-term abortions. My God, that's really awful. You imagine that partial birth? You know what that means? That means when all of the child has exited the the mother's uterus, but the head, [passage omitted]. Now, I'm no supporter of that. To me, that's murder. 
+All right, sir. Thank you very much. I don't know. There is, I don't know. Abortion is kind of a different deal. And my my belief on abortion is that it is life. It is life. When you abort a child, even even late-term abortions. My God, that's really awful. You imagine that partial birth? You know what that means? That means when all of the child has exited the the mother's uterus, but the head, they reach up with a pair of scissors and stick it in the back of the baby's head. Now, I'm no supporter of that. To me, that's murder. 
 
 However, I am a supporter of birth control, and that's that's choice. You know, you're choosing not to get pregnant. I'm a big supporter of that. And what's biggest thing gets in the way of that? Catholic Church. And I'm not a supporter of that for that reason. You know, I I see nothing wrong with preventing the birth, preventing the the horrible choice that inevitably, no matter what we argue about and talk about, people are going to make. They've got a pregnancy they don't want. A lot of them are going to turn to abortion, and you and I both know that's right. What, two and one and a half million a year? Shameful. We should be preventing these births. That's the answer to abortion. 
 
@@ -2545,13 +2545,22 @@ Oh my God!
 Hey, what a way to end a show.
 
 [02:45:59] Caller 41 (Rittmeister Gerhard):  
-Well, from from California, which is going to be proud to have the honor to be the millstone around Bill Clinton's liberal extremist. How come that?
+Well, from from California, which is going to be proud to have the honor to be the millstone around Bill Clinton's liberal extremist...
 
-[02:46:09] Unknown Speaker 5:  
-How come that
+[02:46:08] Art Bell:  
+How come that...
+
+[02:46:09] Caller 41 (Rittmeister Gerhard):  
+November.
 
 [02:46:09] Art Bell:  
-Is? Wait a minute, hey Rittmeister. Good night, America. Meister, Meister, hold it. It's not time. Hold on. Good night. That isn't what the polls say. Clinton's leading in California. Last poll I saw.
+How come that is? Wait a minute, hey, hey, Rittmeister.
+
+[02:46:12] Caller 41 (Rittmeister Gerhard):  
+Good night, America.
+
+[02:46:13] Art Bell:  
+Rittmeister, Rittmeister, hold it. It's not time. Hold your good night. That isn't what the polls say. Clinton's leading in California. Last poll I saw.
 
 [02:46:20] Caller 41 (Rittmeister Gerhard):  
 Well, wait till the polls say in five months. Okay.

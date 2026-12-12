@@ -132,7 +132,13 @@ And there have been crashes out here, and it's true. The public would never know
 [00:15:30] John Lear:  
 Exactly. I heard one of one that that landed, didn't crash, but landed just maybe a few miles outside of downtown Albuquerque.
 
-And these teams are located all over the United States. They're in underground facilities. They have helicopters. They have people who are technicians and heavy equipment operators who have passes and authority to go to any civilian or military base and and drive right off with this heavy equipment. And their job is to go and and keep us from being seen. And one of the first things they do is they have these portable walls that are put in place, and then they secure the area. [passage omitted] They do really interesting things to keep the people from seeing it.
+And these teams are located all over the United States. They're in underground facilities. They have helicopters. They have people who are technicians and heavy equipment operators who have passes and authority to go to any civilian or military base and and drive right off with this heavy equipment. And their job is to go and and keep us from being seen. And one of the first things they do is they have these portable walls that are put in place, and then they secure the area. If it's like near a freeway, what they can do is have a heavy truck purposely have a wreck right there to block the freeway several miles from the crash...
+
+[00:16:27] Art Bell:  
+Wow.
+
+[00:16:28] John Lear:  
+...or the landing. They can also start fires. They do really interesting things to keep the people from seeing it.
 
 Anyway, they erected they erected these portable walls around this thing, and everybody stood around trying to figure out what to do. I think it was there for about five hours, and then all of a sudden it just left.
 
@@ -1451,49 +1457,49 @@ Oh.
 [01:52:43] Art Bell:  
 Thank you very much for the call and the try. On the wild card line. You're on the air with John Lear. Hi.
 
-[01:52:48] Caller 10 (Bryson):  
+[01:52:48] Caller 10 (Bryce):  
 Hi, Art. How are you?
 
 [01:52:49] Art Bell:  
 Fine. Where are you?
 
-[01:52:50] Caller 10 (Bryson):  
-This is Bryson Wichita.
+[01:52:50] Caller 10 (Bryce):  
+This is Bryce in Wichita.
 
 [01:52:51] Art Bell:  
 All right.
 
-[01:52:52] Caller 10 (Bryson):  
+[01:52:52] Caller 10 (Bryce):  
 Hi, John. Glad to talk to you.
 
 [01:52:53] John Lear:  
 Hey, how you doing?
 
-[01:52:54] Caller 10 (Bryson):  
+[01:52:54] Caller 10 (Bryce):  
 Good.
 
 [01:52:55] John Lear:  
 Been a long time since I've been in Wichita.
 
-[01:52:56] Caller 10 (Bryson):  
+[01:52:56] Caller 10 (Bryce):  
 I bet it has. I wondered, are you familiar with the writings of René Guénon or [unclear: Fifth Japshun]?
 
 [01:53:05] John Lear:  
 No. What's, what's that?
 
-[01:53:06] Caller 10 (Bryson):  
+[01:53:06] Caller 10 (Bryce):  
 Religious writings concerning metaphysical how about stuff like the Tibetan Book of the Dead? You said you go you go toward the dark light instead of the the light. Are you familiar with? Have you read that?
 
 [01:53:24] John Lear:  
 No, but that's that's an interesting thing - a dark light. I haven't heard that before.
 
-[01:53:28] Caller 10 (Bryson):  
+[01:53:28] Caller 10 (Bryce):  
 Yeah, you gotta you gotta read the Tibetan Book of the Dead, and I would recommend people like you to get in touch with people like, say, the Dalai Lama, and and talk to them about this kind of stuff and see what they think.
 
 [01:53:39] Art Bell:  
 Well, all right.
 
-[01:53:40] Caller 10 (Bryson):  
+[01:53:40] Caller 10 (Bryce):  
 That are people that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
 
 [01:53:49] Art Bell:  
@@ -1508,8 +1514,8 @@ All right, fatalistic.
 [01:54:15] John Lear:  
 Yeah, I I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and and when I found out as much as I did, it was just-it was, it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did. So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
 
-[01:54:44] Unknown Speaker 3:  
-I know,
+[01:54:44] Art Bell:  
+I know.
 
 [01:54:45] John Lear:  
 And but I think I found out pretty much what's going on, and so I'm continuing my life.
@@ -2387,31 +2393,31 @@ Somebody did it. Some entity, some something did. I think most of us, most of us
 
 All right, on the toll-free line, you're on the air with John Lear. Good morning.
 
-[02:34:44] Caller 29:  
+[02:34:44] Caller 29 (Juan):  
 Okay, hi, good morning. I'd like to say that just out of common sense, and it's one entity and stuff like that. There, there probably is, even if there is one entity. I'm not saying there probably is, but even if there is, and I go through life and have to go see him in Judgment Day, I'm going to appeal to a higher court because he's got peers. I mean, it would have to be that. But anyway, on this time travel-
 
 [02:35:10] Art Bell:  
 Yes.
 
-[02:35:11] Caller 29:  
+[02:35:11] Caller 29 (Juan):  
 Okay. Time travel. The way the way you're looking at it, I think time travel back in the past, there's no way you can see time from back in the past, but you'll never you'll never be able to travel it. You only see the light from it. And as far as in the future, that you might be able to do that too, but you'll never be able to come back to your own time. Just on, you know.
 
 [02:35:34] Art Bell:  
-All right, Juan, what are you basing these comments?
+All right, Juan, uh, Juan, what are you basing these comments?
 
-[02:35:37] Caller 29:  
+[02:35:37] Caller 29 (Juan):  
 Well, it's just like okay, let's say the extraterrestrials. Okay, you'd be a fool to think that we're the only ones in the in the universe.
 
 [02:35:47] Art Bell:  
 Well, wait a minute, you are switching topics.
 
-[02:35:48] Caller 29:  
+[02:35:48] Caller 29 (Juan):  
 No, this is- I'm going to explain that.
 
 [02:35:50] Art Bell:  
 All right, all right.
 
-[02:35:52] Caller 29:  
+[02:35:52] Caller 29 (Juan):  
 Okay, it's like planets in other galaxies. We can look at them right now, and what we're looking at isn't what you know isn't right now. It's time from way back when.
 
 [02:36:03] Art Bell:  
@@ -2420,7 +2426,7 @@ We're in the light from way back when.
 [02:36:04] Art Bell:  
 That's true.
 
-[02:36:05] Caller 29:  
+[02:36:05] Caller 29 (Juan):  
 So there may be inhabitants on what we're seeing, and we just you know the only way we're ever going to know is to be able to travel faster than the speed of light. That's the only way we'll ever know.
 
 [02:36:14] John Lear:  
@@ -2428,19 +2434,19 @@ Which certainly can be done and very easily if you have the technology.
 
 But I'll have to disagree with you on time travel. You can certainly go forward in time, and you can come back.
 
-[02:36:24] Caller 29:  
+[02:36:24] Caller 29 (Juan):  
 Well, I'm sure you can go forward, but I doubt doubt very seriously you'll be able to come back.
 
 [02:36:28] John Lear:  
 Yeah. Well.
 
-[02:36:29] Caller 29:  
+[02:36:29] Caller 29 (Juan):  
 Okay. Well, we disagree on that. It's just on common sense, though. I mean, I don't I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just you're thinking you go in forward in time and you're you're never leaving the time that you're let- you know, your time stands still while you're gone.
 
 [02:36:48] Art Bell:  
 Where are you calling from, please?
 
-[02:36:49] Caller 29:  
+[02:36:49] Caller 29 (Juan):  
 Everett, Washington.
 
 [02:36:50] Art Bell:  
@@ -3075,11 +3081,8 @@ Right. Anyways, I missed the first couple hours because KUAI doesn't play those 
 [03:05:40] Art Bell:  
 I see.
 
-[03:05:41] Unknown Speaker 9:  
-So,
-
 [03:05:41] Caller 41 (Greg):  
-So he this may have already been answered, but I got three short questions for John. Number one, are you a member of the Trilateral Commission?
+So, so this may have already been answered, but I got three short questions for John. Number one, are you a member of the Trilateral Commission?
 
 [03:05:50] John Lear:  
 No.
@@ -3222,13 +3225,10 @@ Yeah, I heard that.
 And why? Apparently, they came and offered their their help to the American leadership at one time or another, and it wasn't accepted. Well, I'm just kind of wondering-is that just because they weren't giving, they weren't offering technology?
 
 [03:13:15] John Lear:  
-They're
+Yeah, weapons.
 
 [03:13:15] Caller 43 (Bob):  
-Offering
-
-[03:13:16] Unknown Speaker 12:  
-Help,
+They're just offering help?
 
 [03:13:16] John Lear:  
 Weapons. We wanted weapons, and the Grays offered to give us the weapons, and the Pleiadians did not.
