@@ -10,9 +10,6 @@ You're listening to the Dark Matter Radio Network.
 [00:02:10] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon around the world in all the world's time zones covered by this program. Midnight in the Desert. I'm Art Bell, and it's Friday. Now, 18 to 20 years ago, respectively, I interviewed a young man named Mike Marcum, who I affectionately dubbed Madman Marcum. And that that is affectionate too. I called him Madman because the things he was proposing to do, I thought, would get him cooked like a French fry, and it may yet do that. I have, thanks to my producer, Heather Wade, located Madman. We've got him secreted away to a very special location where he can do an interview. That's right, Madman Marcum. Mike Marcum is here. Thank God. Frankly, I thought he had toasted himself, and of course you can't ever rule that out with this young man. So that's where we're going tonight. We're going to interview Madman Marcum. What an incredible, incredible find. Just a couple of things. My usual Skype lecture. No, you don't get away from that. I'll try and make it short. One great way to call us, whether you're in North America or the world, is by Skype. If you have a smartphone, and most do now, download Skype. It's free. Go to your toy store or your update center or whatever, and download Skype. When you do that, don't go to the place where you dial the phone. Go to Add a contact. That's usually a little plus symbol that you want to find. Add a contact, and then you add us. If you're in North America, Canada, or America, you add MITD51 Midnight in the Desert 51 MITD51, and then we will appear in your list of contacts. Simple as that. You can press the button in your contacts and call us, and it'll sound really good. Same deal outside of North America, anywhere else in the rest of the world. Only you put in MITD55, Midnight in the Desert, MITD, just the initials, upper or lowercase doesn't matter, 55. All right. That said, let's see what else. Is there anything else critical? I want to thank everybody. I usually thank Telos, Keith Rowland, Heather, especially Heather Wade tonight. Stream guys, `LV.net` sales, Pete Everhart, TuneIn Radio, Leo Ashcraft for Dark Matter News. Of course, my wife and my daughter, who put up with my being gone and working a lot of the day. That said, in a moment, coming up is a man that you probably haven't heard. Well, maybe on tape. A lot of people have reviewed the interview of Madman years ago, but certainly you have not heard him in years. So coming up in a moment, the man who traveled in time. And yes, ladies and gentlemen, you'll learn tonight he really did travel in time. Midnight in the Desert. I'm Art Bell, and we are rocking tonight. Oh, by the way, Art Bell 51 on Twitter. We may do a periscope later if I get in the mood. So, Art Bell 51.
 
-[00:09:00] Unknown Speaker 2:  
-Sin, yeah. Please start
-
 [00:09:46] Ross Mitchell:  
 Clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
 
@@ -74,7 +71,7 @@ Yeah. Basically, I wanted to do something a little bit different, so I decided t
 Okay. So if if I remember correctly, the original one was about how tall? Not not that tall.
 
 [00:12:27] Michael Marcum:  
-Oh yeah, it wasn't all that powerful. I mean, it was. [passage omitted]
+Oh yeah, it wasn't all that powerful. I mean, it was. I mean, I used clothes hanger wires, so I think it was something like a couple kilowatts.
 
 [00:12:36] Art Bell:  
 Couple of kilowatts. Okay.
@@ -86,7 +83,7 @@ Yeah. And I had I had no way to measure the the laser power, but it was it was h
 And that arc was about how big?
 
 [00:12:51] Michael Marcum:  
-Well, [passage omitted] So, probably at the at the longest at the top before it extinguished, probably seven or eight inches long.
+Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longest at the top before it extinguished, probably seven or eight inches long.
 
 [00:13:03] Art Bell:  
 All right. Now, with that early experiment, Mike, was there that little thing appearing above the the Jacob's ladder?
@@ -344,31 +341,43 @@ Like fifty years, so.
 So, so the one that you actually used was what?
 
 [00:24:38] Michael Marcum:  
-Well, a bunch of them were [passage omitted] So.
+Well, a bunch of them were 7,200 slash 12,470 wye. So...
 
 [00:24:45] Art Bell:  
-You're basically you're [passage omitted]
+So you're basically, you're using them backwards and then putting them in series.
 
 [00:24:51] Michael Marcum:  
-Yeah, basically. Yeah, what they do is step power line voltage down to 220 to 40 for your house. [passage omitted]
+Yeah, basically. Yeah, what they do is step power line voltage down to...
+
+[00:24:54] Art Bell:  
+Right.
+
+[00:24:54] Michael Marcum:  
+220, 240 for your house.
+
+[00:24:56] Art Bell:  
+That's right.
+
+[00:24:56] Michael Marcum:  
+Well, I was basically feeding it backwards, putting 240 in it...
+
+[00:24:58] Art Bell:  
+Right.
+
+[00:24:59] Michael Marcum:  
+And getting 12,000 out of it.
 
 [00:25:00] Art Bell:  
 That's right. And then going, I guess. So you used only one, or did you actually have them in?
 
 [00:25:07] Michael Marcum:  
-[passage omitted]
-
-[00:25:19] Art Bell:  
-Oh, good lord!
-
-[00:25:21] Michael Marcum:  
-So
+Eventually, I was going to wire them. Basically, the other... I was then going, eventually going to use four of them and basically make them, basically parallel the primaries and series the secondaries. So, and get...
 
 [00:25:21] Art Bell:  
-And
+Oh, good lord!
 
 [00:25:22] Michael Marcum:  
-[passage omitted] That
+And get like 50,000 volts out of it that way.
 
 [00:25:23] Art Bell:  
 You never did that.
@@ -380,19 +389,22 @@ No, I ended up getting busted before that.
 Okay, but you did do. I guess you got to do one exper or some experiments with one transformer wired up.
 
 [00:25:36] Michael Marcum:  
-Yep. [passage omitted]
+Yep. And well, basically these days I know to use some sort of ballast or whatever because if you short it out without a ballast, it’ll draw about twenty times what it’s rated for.
 
 [00:25:47] Art Bell:  
 Wow.
 
 [00:25:48] Michael Marcum:  
-So yeah, and [passage omitted]
+So yeah, and it was a 25 kVA trans... Well, wait a minute. I mean, no, that one was sitting in the living room. I was only using a, I think a 10 kVA was on the back porch at the time.
+
+[00:25:58] Art Bell:  
+Uh-huh.
 
 [00:25:59] Michael Marcum:  
-Huh. So, [passage omitted] Right.
+So, but without a ballast, 10 kVA times... That's 200,000 watts, so...
 
-[00:26:04] Art Bell:  
-That's right.
+[00:26:03] Art Bell:  
+Right. That's right.
 
 [00:26:05] Michael Marcum:  
 Anyhow, when you draw that kind of power, you end up crashing a good sized chunk of the grid. But I didn't crash it all together. But I was browning out a good sized chunk of the town. So.
@@ -419,13 +431,13 @@ Yeah, and I couldn't use clothes hanger wire for that because it would simply me
 Okay, so what are you using now for the the ladder?
 
 [00:27:05] Michael Marcum:  
-I think it was like [passage omitted] So.
+I think it was like a half-inch metal rod. So.
 
 [00:27:08] Art Bell:  
 Good idea.
 
 [00:27:09] Michael Marcum:  
-[passage omitted] So yeah. Yeah,
+Aluminum. So yeah. Yeah,
 
 [00:27:10] Art Bell:  
 Good idea. Okay. What about laser? Did you still fire it with a laser?
@@ -596,10 +608,7 @@ Yeah, and I didn't. Yeah, it's like I didn't make a basically a resist arrest, a
 Yeah, so so the power company gets their transformers back. You go away for sixty days. That must have screwed up your life, but good, because by then I don't know you probably don't have a job anymore.
 
 [00:42:21] Michael Marcum:  
-Yeah, my former employer thought I contaminated his plant with PCBs, so that's I don't think he wanted me to come back after that.
-
-[00:42:30] Unknown Speaker 4:  
-So
+Yeah, my former employer thought I contaminated his plant with PCBs, so that's I don't think he wanted me to come back after that. So...
 
 [00:42:31] Art Bell:  
 All right, so that's the early Madman story, and I of course I thought, and I called you Madman because I was convinced you were going to absolutely fry yourself alive and turn into a French fry. There are other people who have been involved in time travel, Mike, that I've had on the show, and honest to God, Mike, they're gone. I I don't know where they are, whether it's Titor or Anderson, others that we've had on the show, they're gone. I mean, they're gone. Can't find them. Anyway, so we need to come up to date from the story back then. I I know that after I did the show with you, you you gave out your phone number and address and stuff on the air, right? Yeah. And by the way, that was you. You volun you volunteered to do that. Remember?
@@ -680,13 +689,19 @@ So.
 Okay. All right, so you we're now at a new location, and now you've got a warehouse, and you've got enough money to be dangerous. So you, at this point, start building what?
 
 [00:45:30] Michael Marcum:  
-Well, long story short, I realized that actually I did a lot of did a lot of thinking in jail when I was in jail. What could have caused this? I mean, sixty days in jail that gives me a lot of time to think. It
+Well, long story short, I realized that actually I did a lot of thinking in jail when I was in jail. What could have caused this? I mean, sixty days in jail that gives me a lot of time to think.
 
-[00:45:42] Unknown Speaker 6:  
-Does. So
+[00:45:42] Art Bell:  
+It does.
 
 [00:45:43] Michael Marcum:  
-I ended up realize. Basically, long story short, I realized that it would be more efficient if I use magnetic. Because I was thinking maybe okay, maybe that there's a maybe it's a rotating plasma that causes this. Right. So I figured okay, maybe it'll be more efficient if I use instead of using basically heat from a laser in a cold room, the differential the the temperature difference between those two to stir the plasma. Maybe even more efficient if I use the magnetic field to stir it. So that's what I ended up doing.
+So I ended up realize... Basically, long story short, I realized that it would be more efficient if I use magnetic. Because I was thinking maybe okay, maybe that there's a maybe it's a rotating plasma that causes this.
+
+[00:45:57] Art Bell:  
+Right.
+
+[00:45:58] Michael Marcum:  
+So I figured okay, maybe it'll be more efficient if I use instead of using basically heat from a laser in a cold room, the differential the temperature difference between those two to stir the plasma. Maybe even more efficient if I use the magnetic field to stir it. So that's what I ended up doing.
 
 [00:46:18] Art Bell:  
 Use the magnetic field to do what?
@@ -710,22 +725,25 @@ Well, is what I ended up using was a bunch of cascaded transformers.
 Cascaded transformers. So, how much at that point? How much voltage were you producing?
 
 [00:47:14] Michael Marcum:  
-Three million three million volts [passage omitted]
+Three million volts at one amp, but there was 24 phases, so...
 
 [00:47:20] Art Bell:  
-Three million volts [passage omitted] Yep. Good God, that's enough. Yeah,
+Three million volts at an amp.
+
+[00:47:22] Michael Marcum:  
+Yep.
+
+[00:47:22] Art Bell:  
+Good God. That's enough.
 
 [00:47:24] Michael Marcum:  
-That was basically big spark. So.
+Yeah, that was basically big spark. So.
 
 [00:47:28] Art Bell:  
 And you were pulling this from the power company this time, I presume. Well,
 
 [00:47:32] Michael Marcum:  
-Not all of it from the power company. Basically, I had generators too. Basically, I was trying to avoid raising a stink with the utility, so I learned from that too.
-
-[00:47:42] Unknown Speaker 7:  
-So.
+Not all of it from the power company. Basically, I had generators too. Basically, I was trying to avoid raising a stink with the utility, so I learned from that too. So...
 
 [00:47:43] Art Bell:  
 Yes. Okay. So. You built a large Jacob's ladder. I mean, this time, how big?
@@ -755,7 +773,31 @@ Not directly. I mean, I've heard of it basically, but I didn't know. I knew they
 Right.
 
 [00:48:52] Michael Marcum:  
-I'm basically I'm at the I was at the other side of the spectrum. I was using low frequencies. So in the plasma, it wasn't just like like from my original Jacob's ladder. It was just plain old sixty hertz sine wave DC that you get from any outlet. [passage omitted] Right. So because you can't find you can't really find it's hard to find variacs rated at megawatts. So
+Basically, I was at the other side of the spectrum.
+
+[00:48:55] Art Bell:  
+Magnetic.
+
+[00:48:55] Michael Marcum:  
+I was using low frequencies.
+
+[00:48:57] Art Bell:  
+Okay.
+
+[00:48:57] Michael Marcum:  
+So, in the plasma, it wasn’t just like from my original Jacob’s ladder. It was just plain old sixty hertz sine wave...
+
+[00:49:03] Art Bell:  
+Right.
+
+[00:49:03] Michael Marcum:  
+AC that you get from any outlet. Well, this was, it was, I was using square waves to where I could actually, it was easy controlling the duty cycle. It’s easy to control the voltage that way.
+
+[00:49:14] Art Bell:  
+Right.
+
+[00:49:14] Michael Marcum:  
+So, because you can't find, you can't really find, it's hard to find variacs rated at megawatts, so...
 
 [00:49:20] Art Bell:  
 Man, I'll tell you, if you're using square waves, I bet the ham operators heard you for miles.
@@ -782,7 +824,7 @@ So. Ah. Okay.
 So yeah, and that was the long commutes. I most of the time I just hung out. I just hung out the where I most of the time I just ate and slept at the warehouse. So.
 
 [00:49:59] Art Bell:  
-Right. Got it. Three million volts [passage omitted] So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
+Right. Got it. Three million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
 
 [00:50:14] Michael Marcum:  
 Yeah. Instead of just two metal rods, spark in between. Basically, well, at any at any one time, there's actually twenty three sparks because there it's actually each one of those three million volts.
@@ -791,22 +833,22 @@ Yeah. Instead of just two metal rods, spark in between. Basically, well, at any 
 Right.
 
 [00:50:25] Michael Marcum:  
-There [passage omitted] It's like three phase industrial power, one hundred twenty degrees out of phase for that.
+There are 15 degrees... There's 24 phases, 15 degrees out of phase. It's like three phase industrial power, one hundred twenty degrees out of phase for that.
 
 [00:50:34] Art Bell:  
 Right.
 
 [00:50:34] Michael Marcum:  
-Well, this was [passage omitted]
+Well, this was like 24 phases, 15 degrees...
 
 [00:50:37] Art Bell:  
-Wow. Each
+Wow.
 
 [00:50:38] Michael Marcum:  
-Other.
+Each other, so...
 
 [00:50:39] Art Bell:  
-So. Okay, so you two of these separated in in a Jacob's like ladder configuration, right?
+Okay, so you, two of these separated in a Jacob's-like ladder configuration, right?
 
 [00:50:45] Michael Marcum:  
 Yeah. And
@@ -842,7 +884,7 @@ Yeah, I think in the electric chair it's like 2,500 volts, something like that.
 Yeah,
 
 [00:51:37] Art Bell:  
-This is three million volts [passage omitted] Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
+This is three million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
 
 [00:51:47] Michael Marcum:  
 Oh, geez, I would say probably eighteen months, I guess.
@@ -956,7 +998,7 @@ Oh, it was basically, going from memory, I would say about the outer diameter of
 Really.
 
 [00:56:04] Michael Marcum:  
-35 feet off the ground, basically. Well, three million volts is difficult to insulate. [passage omitted]
+35 feet off the ground, basically. Well, three million volts is difficult to insulate. Now, basically, having the... That was actually part of the reason for the 24-phase stuff, because basically adjacent phases are a lot less voltage than three million.
 
 [00:56:18] Art Bell:  
 Sure.
@@ -1049,16 +1091,13 @@ Well, when did you begin considering? I remember interviewing you, and you were 
 Yeah, I mean, well, I mean, I got pretty confi-I mean, I got pretty bold and confident after so many successful tests. There was one test where I tried a grapefruit or an orange-I can't remember what it was. It was something similar to that, some citrus fruit, and that was never retrieved. So I don't know if it ended up in space, disintegrated, or what. So, but I tossed-if I remember right-I tossed in like 200 objects, animals altogether. There was like 200 some odd tests. So,
 
 [01:05:54] Art Bell:  
-Boy, that warehouse-just
+Boy, that warehouse must have...
 
-[01:05:56] Michael Marcum:  
-One unretrieved under unretrieved objects.
+[01:05:55] Michael Marcum:  
+And that was the only one unretrieved object, so...
 
-[01:06:00] Unknown Speaker 8:  
-That
-
-[01:06:00] Art Bell:  
-That warehouse must have smelled like ozone.
+[01:05:59] Art Bell:  
+Okay, that warehouse must have smelled like ozone.
 
 [01:06:03] Michael Marcum:  
 Oh my God! Yeah, I yeah basically I had to there's well in the roof if I remember right or near the top of the roof there was like ventilation fans and yeah we had to keep those running to keep from poisoning everybody from it with nitrous oxide. So.
@@ -1145,10 +1184,7 @@ Well, long story short, it feels like I got hit with a flashbang, and I wake up 
 800 miles east, and two years gone.
 
 [01:10:28] Michael Marcum:  
-Yeah. Well, so basically what I did, I then I cranked. I more or less, well, it's not very scientific in hindsight, but what I did is cranked everything max, basically to the max. So, because I wanted to make sure that it actually leap, because rather than hit the floor.
-
-[01:10:46] Unknown Speaker 9:  
-So,
+Yeah. Well, so basically what I did, I then I cranked. I more or less, well, it's not very scientific in hindsight, but what I did is cranked everything max, basically to the max. So, because I wanted to make sure that it actually leap, because rather than hit the floor. So...
 
 [01:10:48] Art Bell:  
 So when you woke up, did you have memory of what you had done? I mean, what condition were you in when?
@@ -1424,25 +1460,16 @@ So those two years, it's like they they just don't exist for you, which means th
 Yeah, I mean, it's it's. I mean, long story short I mean as far as the the time travel aspect of it is it basically works the same way as general basically relativity.
 
 [01:30:54] Art Bell:  
-All your long stories are I'm noticing short. So we we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell. When
-
-[01:31:29] Unknown Speaker 10:  
-The sun
+All your long stories are I'm noticing short. So we we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell.
 
 [01:31:49] Leo Ashcraft:  
-Dark Matter News. I'm Leo Ashcraft. And
+Dark Matter News. I'm Leo Ashcraft.
 
-[01:31:52] Unknown Speaker 11:  
-1985
+[01:31:52] Trailer Narrator:  
+And 1985 is not his year, but Dr. Brown is about to change all that.
 
-[01:31:53] Unknown Speaker 12:  
-Is not his year, but Dr. Brown is about to change all that. Are
-
-[01:31:59] Unknown Speaker 13:  
-You
-
-[01:31:59] Unknown Speaker 3:  
-Telling me you built a time machine out of a DeLorean?
+[01:31:59] Film Clip:  
+Are you telling me you built a time machine out of a DeLorean?
 
 [01:32:03] Leo Ashcraft:  
 Well, not exactly, but some creative and enterprising people in Japan have come up with what could be the next best thing. True, it may not be as good as a time machine made from a DeLorean, but it's certainly got to be the coolest way to get people interested in recycling. Michihiko Iwamoto, when he's not piloting a stainless steel dream machine, is no slacker. He helms a Tokyo company called Jeplin that focuses on innovative recycling technologies. It's through this firm that his DeLorean DMC-12, a carbon copy of the one from the mega popular Back to the Future, has come into being. This transforms a lifelong dream into a reality, not just for Mr. Iwamoto, but for legions of fans around the world who long to see a working model of one of the most famous cars in movie history. Iwamoto and his company Jeplin have gotten the attention of NBC Universal Entertainment Japan and intend to mobile market the eye-catching idea for all it's worth, driving their gull wing ride right up to the film famous date of October 21st of this year, which as fans of Back to the Future already know is the date where the film's heroes take off to a place where they don't need roads. So does the DeLorean reach 88 miles per hour like in the film? Well, fortunately for the Tokyo Metropolitan Police, it does not. But latest accounts, the bioethanol powered vehicle can hit a whopping 30 kilometers per hour and motor along for about 40 minutes on a single charge. But on the plus side, it doesn't need to be driven flat out in a thunderstorm with a sky full of lightning bolts either. By processing the cotton fibers from discarded clothing collected from all over Japan, Japlin and NBC Universal Japan hope to fuel a nationwide frenzy over the exciting project. So far, there doesn't seem to be anything that can get in the way of the October 21st arrival date in Tokyo. Well, that is unless Biff gets wind of the idea. 
@@ -1482,7 +1509,7 @@ If you check out, I mean, there's plenty of YouTube videos where everybody, I me
 Really?
 
 [01:42:19] Michael Marcum:  
-Yeah, I mean, yeah. If there's all, I mean, there's just about everything on YouTube. I mean, if you look hard enough, but there's all sorts of weird things on YouTube, including that stuff, [passage omitted] So
+Yeah, I mean, yeah. If there's all, I mean, there's just about everything on YouTube. I mean, if you look hard enough, but there's all sorts of weird things on YouTube, including that stuff, and including some guys standing on top of electric trains, basically just reaching up and grabbing the 25,000 volts of power of the train, and when you do that, it zaps you like a bug. So
 
 [01:42:46] Art Bell:  
 That's right. All right. Somebody wants to know because there was a rumor, Mike, that you did an experiment with a cat. Is that true or not?
@@ -1548,10 +1575,7 @@ Thank you.
 I wanted to ask the key thing that you really need the most is funding, right?
 
 [01:45:46] Michael Marcum:  
-Funding or equipment.
-
-[01:45:48] Unknown Speaker 14:  
-So.
+Funding or equipment. So...
 
 [01:45:49] Caller 1:  
 Okay. Well, if you could travel into the future, or even if you can travel into the past, wouldn't the number one thing would be to find out what the numbers are going to be for tomorrow and come back and play those numbers, and and you'd be able to fund yourself with millions of dollars.
@@ -1596,16 +1620,13 @@ You know, I've got to say that even going forward in in hops, going forward in h
 Yeah. Well, I mean, the the foolish looking back on the foolish thing I done. I mean, basically was I didn't wear a Faraday cage when I jumped into it. I didn't think I needed one.
 
 [01:48:32] Art Bell:  
-I
+I guess...
 
-[01:48:33] Unknown Speaker 15:  
-Guess
-
-[01:48:34] Michael Marcum:  
-Know better now.
+[01:48:33] Michael Marcum:  
+I know better now, so...
 
 [01:48:36] Art Bell:  
-So guess you did. All right. Let's go to I don't know Kansas City on the phone. Hi, you're on the air.
+Guess you did. All right. Let's go to I don't know Kansas City on the phone. Hi, you're on the air.
 
 [01:48:43] Caller 2:  
 Hello, Art. How you doing?
@@ -1857,10 +1878,7 @@ Well, kind of. Technically, the Millennium wasn't. Depending on who you ask, the
 Good point. It is depending on who you ask, indeed. but of course, it just gone, huh?
 
 [02:03:38] Michael Marcum:  
-Yeah, pretty much. I mean, it was kind of depressing, but I'm more. I was at that point. I was more excited than depressed.
-
-[02:03:46] Unknown Speaker 17:  
-So
+Yeah, pretty much. I mean, it was kind of depressing, but I'm more. I was at that point. I was more excited than depressed. So...
 
 [02:03:46] Art Bell:  
 I completely understand. All right, I believe it's Trey from Atlanta. Hi, Trey.
@@ -1869,13 +1887,13 @@ I completely understand. All right, I believe it's Trey from Atlanta. Hi, Trey.
 Hey, Art. I'm sort of reticent to say this, but you know, I feel like with Madman here, and it it is a huge honor to talk to you. I do. You feel like even if you haven't personally, in perhaps this reality, have hit time travel, do you think an alternate version of you has?
 
 [02:04:11] Art Bell:  
-Ooh, that's a pretty cool question. A lot
+Ooh, that's a pretty cool question. A lot of...
 
 [02:04:15] Michael Marcum:  
-Of yeah. When you well, if you if you consider like the multiverse theory, I guess if there's infinite versions, I mean, some yeah, I guess so. I mean, if you think of it that way. I
+Yeah. When you, well, if you consider like the multiverse theory, I guess if there's infinite versions, I mean, some... Yeah, I guess so. I mean, if you think of it that way.
 
 [02:04:26] Caller 6 (Trey):  
-Mean, it's definitely a possibility.
+I mean, it's definitely a possibility.
 
 [02:04:28] Michael Marcum:  
 Yeah. Well, yeah. I mean, by definition, basically, yeah, I mean with infinite possibilities, everything that could possibly happen has happened, as far as that goes. But yeah, I'm kind of more concerned about me rather than alternate me's. So,
@@ -2088,19 +2106,16 @@ Right, but these people were at the warehouse when everything went down, while t
 Either that either that, sir, or they didn't want any evidence of this.
 
 [02:14:30] Caller 9 (Dimitri):  
-True, true. Well, in any case, fascinating story. Loved it, and you know what, I I really hope that Mike can go forward with this, and you know what, maybe put out a shout out because I know there's a lot of people listen to the show that would probably like to contribute, just like the folks back in the day did, and you know. You know what I
+True, true. Well, in any case, fascinating story. Loved it, and you know what, I really hope that Mike can go forward with this, and you know what, maybe put out a shout out because I know there's a lot of people listen to the show that would probably like to contribute, just like the folks back in the day did, and you know.
 
-[02:14:54] Unknown Speaker 18:  
-Think?
+[02:14:54] Art Bell:  
+You know what I think? I...
 
-[02:14:55] Art Bell:  
-I
-
-[02:14:55] Caller 9 (Dimitri):  
-I go forward.
+[02:14:54] Caller 9 (Dimitri):  
+I'd just really love to see this go forward.
 
 [02:14:55] Art Bell:  
-Okay, I thank you. I I honestly think that one of the better paths now for Mike might be to find a publicist and sit down with the publicist and even if you have to do regressive therapy, you know, in order to bring back some of the details that got blasted away when you went through, somehow commit all of this to paper and do exactly what everybody else in the world does: write a book.
+Okay, I thank you. I honestly think that one of the better paths now for Mike might be to find a publicist and sit down with the publicist and even if you have to do regressive therapy, you know, in order to bring back some of the details that got blasted away when you went through, somehow commit all of this to paper and do exactly what everybody else in the world does: write a book.
 
 [02:15:24] Michael Marcum:  
 Yep. Yep. That's and I'm actually looking at the the this one guy suggests I'm actually looking at the website now. Go go to tell him to set up a GoFundMe account.
@@ -2119,12 +2134,6 @@ Yeah, that's well yeah I mean as far as that goes that's what basically well he 
 
 [02:16:22] Art Bell:  
 There are a few things that we do know for sure we know you did the experiment we know you ended up 800 miles away from the point of the experiment, and we know that two years disappeared. People are asking questions about the warehouse, but I kind of understand if everything was gone, you'd just kind of I don't know, throw up your hands in dismay, and you'd probably be a little disoriented. Hold tight. Madman Marcum is my guest. He is not a French fry yet, and he may do it again, or maybe not. Maybe he'll just write a book.
-
-[02:19:45] Unknown Speaker 19:  
-My
-
-[02:19:54] Unknown Speaker 3:  
-Eyes at Waterloo
 
 [02:20:20] Ross Mitchell:  
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
@@ -2313,16 +2322,22 @@ I'm still here. Yeah, like alternate reality. Yeah, it would it
 Would make sense even you know if all your stuff is vanished.
 
 [02:29:01] Michael Marcum:  
-Well,
+Well...
 
 [02:29:01] Caller 14:  
-None of your stuff. I mean, the changing technology. You would really expect
+None of your stuff has vanished.
 
-[02:29:04] Unknown Speaker 21:  
-None
+[02:29:02] Michael Marcum:  
+Well, I mean, the changing technology...
 
-[02:29:04] Art Bell:  
-Of your stuff. Well, the changing technology. Wait a minute. Wait a minute. One one at a time here. Caller, go ahead.
+[02:29:03] Caller 14:  
+You would really expect none of your stuff...
+
+[02:29:04] Michael Marcum:  
+Well, the changing technology...
+
+[02:29:05] Art Bell:  
+Wait a minute. Wait a minute. One at a time here. Caller, go ahead.
 
 [02:29:09] Caller 14:  
 You would really expect none of your stuff to be around. It would be missing. It wouldn't be in the warehouse.
@@ -2370,19 +2385,19 @@ Yeah. Yeah. My family. Hold on, caller. Hold on. We're getting an answer. Go ahe
 Yeah. Well, my family thought basically thought I more or less vaporized myself. And as far as everybody, that's why actually when I went basically when I went back there, that's why I ended up that was one of the first things I did was do a search of myself and see if I can find the. Like I said, missing persons reports.
 
 [02:31:15] Art Bell:  
-All right. All
-
-[02:31:15] Unknown Speaker 22:  
-Right. All
+All right. All right.
 
 [02:31:15] Michael Marcum:  
-That stuff. Both of you. The record.
+All that stuff.
+
+[02:31:16] Art Bell:  
+Both of you...
+
+[02:31:16] Caller 15 (Ryan):  
+Do you have the record...
 
 [02:31:17] Art Bell:  
 Yeah. Both of you. Hold on. I'll bring you back, caller. Stay right where you are. We're in break.
-
-[02:31:21] Unknown Speaker 3:  
-Seasons don't
 
 [02:31:48] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Individuals have allegedly stolen the head of F.W. Murnau, director of the famous 1922 vampire flick. Traces of wax were left behind, along with a candle, with authorities suggesting that the skull could have been lifted for ritualistic practices. This isn't the first time that the grave has been disturbed. In the 1970s, would-be grave robbers damaged his iron casket and attempts to breach the coffin also occurred this past February. He was killed in a California car crash along with his chauffeur in 1931, and was entombed in Germany Stansford's southwestern cemetery at a family plot. His movie is the earliest known film adaptation of Bram Stoker's Dracula. His contributions to iconic German expressionist film were a major influence on the emerging silver screen genre of horror movies, such as Universal's Dracula starring Bela Lugosi, inspiring spooky movies for generations to come. A team of physicists at the Large Hadron Collider, working with researchers from the University of Kansas, has created a small amount of plasma similar to the plasma thought to have been at the beginning of the universe, this plasma was created by colliding a lead nucleus and a proton particle inside the compact muon solenoid detector at CERN. The quark gluon based particle is the absolute highest temperature particle that has ever been formed in a lab, and scientists are still trying to understand how physics work at these extreme temperatures. Lead scientists for the CMS detector expect the discovery to aid their knowledge in the area of high energy physics. Within the study of Big Bang cosmology is thought to have been the very slight period of time which the temperature of the universe became so hot that the four fundamental forces were singular. In the beginning, our universe was in a dense state of energy extreme heat. The lab created the quark gluon plasma particle with a temperature of seven million degrees Fahrenheit.

@@ -515,7 +515,7 @@ Well, unless you really thought that you were called to do it. I felt that I was
 Well, that's right. So you're out of the vehicle. Now what?
 
 [01:00:17] Craig Winn:  
-Oh, I cross what's called no man's land, which is a terrible mix of of barbed wire and fences and and in broken buildings and and armed guards roaming around. And that's about 200 yards long. [passage omitted] And from that point on, we go through streets that are lined with men and boys carrying automatic weapons.
+Oh, I cross what's called no man's land, which is a terrible mix of of barbed wire and fences and and in broken buildings and and armed guards roaming around. And that's about 200 yards long. And there's a van that has been described to me that blinks its lights three times. I see it. We have a series of passwords that we will exchange. I get in this van. We exchange the passwords, and the driver says nothing more. And from that point on, we go through streets that are lined with men and boys carrying automatic weapons.
 
 [01:01:00] Art Bell:  
 And
@@ -608,7 +608,7 @@ Yes, and there's there are two very different answers depending on which group y
 Okay.
 
 [01:07:41] Craig Winn:  
-The first group I met with was a political group of terrorists. They were members of Fatah. Fatah is the political party. It's a it's a socialist communist party, was founded by Yasser Arafat. Yasser Arafat, by the way, did not found the the PLO. PLO was founded by Nasser, a communist in in Egypt at the at the time. But Fatah was the political organization that these three men belonged to. Was a captain and two lieutenants. They described themselves as army men that were part of the al-Aqsa Martyrs Brigade. Now, they said that they were not terrorists. They said that they were army men following orders. So the first thing, of course, I asked them was, " Well, whose orders are you following?" And the captain said, " I'm a direct report to Yasser Arafat." I said, " All right, what kind of orders does Yasser Arafat give you?" And these three men just all burst out laughing. I mean, just grinning from ear to ear. And I said, " You're going to share with me what you're laughing about?" And they said, " Well, you know, two days ago, you know what happened?" And I said, " No, not the bus to Emmanuel." Said, " Yes, the bus to Emmanuel. [passage omitted] and we were not terrorists because we didn't blow ourselves up. I said, but eleven children and women, unarmed, had their heads blown off by men wielding M16s like the one sitting right here on this desk in front of me. And they said, " Yeah, that was us." I said, " You killed the three of you killed those eleven innocent souls." Yes, they were gleeful about it. And by the way, they said, " You know, we don't have a problem with America. We don't want Americans dead. If it wasn't for America, we wouldn't have our guns. You gave us these guns."
+The first group I met with was a political group of terrorists. They were members of Fatah. Fatah is the political party. It's a it's a socialist communist party, was founded by Yasser Arafat. Yasser Arafat, by the way, did not found the the PLO. PLO was founded by Nasser, a communist in in Egypt at the at the time. But Fatah was the political organization that these three men belonged to. Was a captain and two lieutenants. They described themselves as army men that were part of the al-Aqsa Martyrs Brigade. Now, they said that they were not terrorists. They said that they were army men following orders. So the first thing, of course, I asked them was, " Well, whose orders are you following?" And the captain said, " I'm a direct report to Yasser Arafat." I said, " All right, what kind of orders does Yasser Arafat give you?" And these three men just all burst out laughing. I mean, just grinning from ear to ear. And I said, " You're going to share with me what you're laughing about?" And they said, " Well, you know, two days ago, you know what happened?" And I said, " No, not the bus to Emmanuel." Said, " Yes, the bus to Emmanuel. We blew the axles off that bus, and we were not terrorists because we didn't blow ourselves up. I said, but eleven children and women, unarmed, had their heads blown off by men wielding M16s like the one sitting right here on this desk in front of me. And they said, " Yeah, that was us." I said, " You killed the three of you killed those eleven innocent souls." Yes, they were gleeful about it. And by the way, they said, " You know, we don't have a problem with America. We don't want Americans dead. If it wasn't for America, we wouldn't have our guns. You gave us these guns."
 
 [01:09:37] Art Bell:  
 Well, you mentioned they had some M16s.
@@ -686,16 +686,25 @@ It's either believe or die. And so I was in the position that really everyone th
 Prior to your meeting with them, you had studied Islam, had you not?
 
 [01:15:16] Craig Winn:  
-I had.
+I had. I...
 
 [01:15:18] Art Bell:  
-I so so as
-
-[01:15:19] Unknown Speaker 5:  
-They
+So, as they...
 
 [01:15:19] Craig Winn:  
-Now have probably, I think, last count, about ten thousand hours into the study of it. But but I didn't. I did not at the time. I had you know. I I knew probably you know a thousandfold more than the average American about Islam. Did you now? I probably know more than any American about Islam.
+Now have probably, I think, last count, about ten thousand hours into the study of it.
+
+[01:15:23] Art Bell:  
+That's...
+
+[01:15:24] Craig Winn:  
+But I didn't. I did not at the time. I had, you know, I knew probably, you know, a thousandfold more than the average American about Islam.
+
+[01:15:32] Art Bell:  
+Did you...
+
+[01:15:32] Craig Winn:  
+And now I probably know more than any American about Islam.
 
 [01:15:36] Art Bell:  
 Right. Did you know enough about Islam at that point to understand that you were hearing perversions in in the quotes?
@@ -818,7 +827,7 @@ Yes, that would be me. What an honor to be in here for George. Thank you very mu
 I'm used to it. Okay. Let me do this and this and this, which is supposed to insure against that kind of baloney. And rephrase my question. Did you did you happen to hear it? No idea. Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what what he did say.
 
 [01:29:19] Craig Winn:  
-Well, had I been in his shoes, what I would have said is that that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" [passage omitted]"Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.
+Well, had I been in his shoes, what I would have said is that that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" as they were slitting the stewardesses' throats and forcing their ways into the cabin. "Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.
 
 [01:30:17] Art Bell:  
 All right,
@@ -833,10 +842,13 @@ Well, you've already qualified what you've said sufficiently. I think. I mean, i
 Well, the first thing that you would do is to understand the nature of the doctrine that causes men to behave such so madly.
 
 [01:31:17] Art Bell:  
-Let us assume that. Okay,
+Let us assume that...
 
-[01:31:18] Unknown Speaker 7:  
-And
+[01:31:18] Craig Winn:  
+Okay.
+
+[01:31:18] Art Bell:  
+That we understand...
 
 [01:31:18] Craig Winn:  
 And let me give you a great example. In 1924, Adolf Hitler wrote *Mein Kampf*.
@@ -1267,8 +1279,8 @@ Yeah, this is what Americans need to understand. Instead of listening to these p
 [02:02:34] Craig Winn:  
 They are wrong. They're they're talking about ingredients that are used in medical research, and that's not what they're going to use. [passage omitted]
 
-[02:02:43] Unknown Speaker 10:  
-[passage omitted]
+[02:02:43] Art Bell:  
+Sure.
 
 [02:02:45] Craig Winn:  
 [passage omitted]
@@ -1328,7 +1340,19 @@ Going to have to I'm going to have to consider the the phrase perpetual virgin a
 No, and these perpetual virgins are a special creation. They're not women from from Earth. In fact, according to Mohammed, he went to hell and he saw that most of the inhabitants of hell were women, and they were women because they complained.
 
 [02:04:41] Art Bell:  
-Okay, well, anyway, suffice to say, there will be no shortage of martyrs [passage omitted] So, the next thing is access. [passage omitted] It's going to kill a lot of people. And is it going to be possible for them to get that close without detection, or is the great homeland security that's going to has been created going to protect us by detecting these nasty things as they come.
+Okay, well, anyway, suffice to say, there will be no shortage of martyrs or anybody to throw the coffee can up or whatever.
+
+[02:04:46] Craig Winn:  
+That's correct.
+
+[02:04:47] Art Bell:  
+So, the next thing is access. I mean, with the North Koreans and the Iranians and others having these sister products, as you pointed out, of nuclear plants.
+
+[02:04:56] Craig Winn:  
+Yeah, daughter products.
+
+[02:04:56] Art Bell:  
+There’s going to be no shortage. Daughter products, whatever relative of this stuff. It's going to kill a lot of people. And is it going to be possible for them to get that close without detection, or is the great homeland security that's going to has been created going to protect us by detecting these nasty things as they come.
 
 [02:05:16] Craig Winn:  
 No, that's counterproductive. [passage omitted]
@@ -1352,16 +1376,13 @@ But isn't that always the trade-off? Right. I mean, it's freedom for safety, rig
 No. As a matter of fact, it should be exactly the the opposite.
 
 [02:06:37] Art Bell:  
-Why no?
+Well, I know, but I'm saying...
 
 [02:06:37] Craig Winn:  
-But the reason that's what
-
-[02:06:38] Unknown Speaker 11:  
-It
+The reason...
 
 [02:06:38] Art Bell:  
-Is.
+That's what it is, though.
 
 [02:06:39] Craig Winn:  
 Yes. The reason that that we have not had another Al Qaeda type, what's called an Al Qaeda kind of attack, but a fundamentalist Islamic suicide attack with a yelling "Allahu akbar" and flying planes into buildings. Is it's very difficult for them to maintain the control, the indoctrination over the suicide bomber when they move them to a free society. The reason you see them in Israel all the time, in Pakistan all the time, and in India all the time, and in Indonesia all the time, and in Russia where they have so many Muslims all the time, is they're able to control the environment. They can't control the environment in America. All right. We're making the kind of environment in America that will make it easier for them.
@@ -1523,13 +1544,13 @@ Maybe you could point me to the Quran where it says that.
 Well,
 
 [02:19:14] Craig Winn:  
-I can point you to the Quran where it says, " Don't do that." Yeah.
+I can point you to the Quran where it says, "Don't do that."
 
-[02:19:17] Unknown Speaker 13:  
-Well,
+[02:19:17] Art Bell:  
+Yeah.
 
-[02:19:18] Unknown Speaker 14:  
-Look.
+[02:19:17] Caller 10 (Michael):  
+Well, look.
 
 [02:19:19] Art Bell:  
 Well, that's important, caller. I mean, come on, that's important. You're you're suggesting something which I thought was interesting, but these people don't negotiate; they they kill.
@@ -1625,16 +1646,31 @@ Well, it is, but it's all about oil for only one reason, not for the reasons the
 Too far. You know, Saddam Hussein supported terrorists in in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
 
 [02:24:52] Craig Winn:  
-Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to to do. But understand that what we put ourselves in is a situation that if we continue to to send a billion dollars over there a day, we are only paying for our own funeral, and so we we have some very hard choices to make. And if we if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. Well, and so I think
+Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to to do. But understand that what we put ourselves in is a situation that if we continue to to send a billion dollars over there a day, we are only paying for our own funeral, and so we we have some very hard choices to make. And if we if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
 
-[02:25:25] Unknown Speaker 15:  
-That
+[02:25:24] Art Bell:  
+Well, then move that up to an inevitability. In other words...
 
-[02:25:25] Art Bell:  
-Move move that up to an inevitability. In other words, because I much as I I like the you know the gung ho sound of your solution, it ain't going to happen. Of course not. Yes, of course not. So then, okay, so the money will keep flowing. That's correct, and we're going
+[02:25:28] Craig Winn:  
+Yes.
 
-[02:25:39] Craig Winn:  
-To pay for our own funeral, and we're going to die. That's what's going to happen.
+[02:25:28] Art Bell:  
+Because I, much as I like the, you know, the gung ho sound of your solution, it ain't going to happen, Craig.
+
+[02:25:35] Craig Winn:  
+Of course not.
+
+[02:25:35] Art Bell:  
+Yes.
+
+[02:25:36] Craig Winn:  
+Of course not.
+
+[02:25:36] Art Bell:  
+So then, okay, so the money will keep flowing. So then...
+
+[02:25:38] Craig Winn:  
+That's correct, and we're going to pay for our own funeral, and we're going to die. That's what's going to happen.
 
 [02:25:42] Art Bell:  
 Okay, first time caller line, you're on the air with Craig Winn. Hello. Hello there.
