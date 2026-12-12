@@ -2044,22 +2044,22 @@ Well, the only reason I told that story is because how could somebody get it tha
 Oh, but I heard it before when it was on the air. I've been listening. I'm celebrating a a promotion and one year of listening to you because I started a year ago working at night and that's when I first heard you.
 
 [02:08:11] Art Bell:  
-But I mean, this lady wrote me a letter and called me a monster, a horrible horrible monster [passage omitted]
+But I mean, this lady wrote me a letter and called me a monster, a horrible horrible monster for putting peanut butter and jelly on a cat and throwing it up in the air.
 
 [02:08:20] Caller 34 (Doug):  
-[passage omitted]
+But try this if you really want an explosion. What do you think would happen if you took two cats and like duct-taped them together back to back and then dropped them?
 
 [02:08:33] Art Bell:  
 Oh man!
 
 [02:08:35] Caller 34 (Doug):  
-[passage omitted]
+Somewhere down the way, they both decide to turn over, and there'd be quite a fight.
 
 [02:08:41] Art Bell:  
 Yeah.
 
 [02:08:42] Caller 34 (Doug):  
-[passage omitted]
+And then maybe depending on how far you dropped them from quite a splat.
 
 [02:08:45] Art Bell:  
 Really horrible. That's a horrible thought, but it is.
@@ -2068,13 +2068,16 @@ Really horrible. That's a horrible thought, but it is.
 Maybe now you remember me.
 
 [02:08:50] Art Bell:  
-It is an intriguing thought, though. [passage omitted]
+It is an intriguing thought, though. If you took two cats and duct-taped them together, which cat would land on its feet? Probably the heavier one.
 
 [02:09:01] Caller 34 (Doug):  
-Well, yeah. Now they were roughly the same weight.
+Well, yeah.
+
+[02:09:01] Art Bell:  
+Now, if they were roughly the same weight...
 
 [02:09:04] Caller 34 (Doug):  
-[passage omitted]
+You'd have to do it like boxers, you know, get them weight class.
 
 [02:09:07] Art Bell:  
 That's horrible, sir. Horrible. You have a twisted mind.
@@ -2089,7 +2092,7 @@ Yeah. Okay. Okay. Well, that that is truly twisted, and I I appreciate your call
 I will.
 
 [02:09:23] Art Bell:  
-Right, but but God, that's terrible. But it is it is in a dark sort of way intriguing. [passage omitted] See, don't try that. West of the Rockies, you're on the air. Hello.
+Right, but but God, that's terrible. But it is it is in a dark sort of way intriguing. Two cats and duct tape them together, then drop them. Which cat? Maybe the midair gravitational cat pull of each cat would even out, and they both fall on their sides and get hurt. See, don't try that. West of the Rockies, you're on the air. Hello.
 
 [02:09:50] Caller 35:  
 Well, hello.
@@ -2116,13 +2119,13 @@ How you doing tonight?
 Ah, all right.
 
 [02:10:00] Caller 35:  
-Yeah, okay. [passage omitted] I'm not sure I can top that one.
+Yeah, okay. Well, duct tape and cats together. I'm not sure I can top that one.
 
 [02:10:05] Art Bell:  
-Well, it's pretty awful, but when you think about it, is intriguing. And as I said before, you just picked up. You probably didn't hear it. [passage omitted]
+Well, it's pretty awful, but when you think about it, is intriguing. And as I said before, you just picked up. You probably didn't hear it. I've concluded that if the cats were roughly the same weight, that whatever cat gravitational thing causes them to land on their feet, they both land on their side and they both get hurt.
 
 [02:10:24] Caller 35:  
-Well, [passage omitted]
+Well, didn't Galileo or Newton prove that by dropping two weights of different weights off the Leaning Tower of Pisa or something?
 
 [02:10:31] Art Bell:  
 Yeah, at least he didn't drop cats.
@@ -2450,7 +2453,7 @@ Bye.
 See you later. Well, that was a good call, and I happen to agree with Elizabeth this morning. All of that would occur, and this is no slam on Richard Hoagland because I think what he has to offer is very valuable. It's just going to be challenged, ridiculed, just as the person who said, " Now wait a minute, here the Earth is round." Well, as you recall, that person and those people from that point on were absolutely castigated, ridiculed, made fun of. Round? Are you out of your mind? Round? Where would you get this kind of garbage? We all know the world is flat. Come on out there, you'll fall right off. Well, they didn't. We'll be right back.
 
 [02:25:11] Art Bell:  
-Tell you what I'd like to do here. They tell me that the gal at AT&T has been slaving over a hot keyboard, and she now has the East of the Rockies line working all the way from Canada to Puerto Rico, East of the Rockies, or a certain state. So, if you are east of the Rockies, actually, let me read this. If you are east of, let me see here. If you are east of Montana, Wyoming, Colorado, and New Mexico, then I would like you to try my east line. I don't know if we can really call it east of the Rockies anymore. See, that's the problem. But if you're east of those areas, try calling 1-800-825-5033. 1-800-825-5033. If you get a sorry, you can't connect from this area to that area. You can't get from there to here. Whatever it is they say, send me a fax so that I know it and I can get it straightened out. Okay, now if you get a busy signal or you get a ring, that's good, and that means it's okay. Only if you get a message saying you cannot dial this number should you then fax me. All right, are we straight? If you're if you're east of Montana, Wyoming, Colorado, and New Mexico, give it a try. If you get that little recorded message saying you cannot dial, then send me a fax and tell me where you are, and we will get it straightened out for your area. That number again, 1-800-825-5033. Now if you're in Montana, Wyoming, Colorado, or New Mexico, and West, including Hawaii, and you get the message. Also, send me a fax. That number would be 1-800-618-8255. If you're West, and you call 1-800-618-8255, and you can't get through, send me a fax, and we'll straighten it out. They're working on the international line. That should be ready tomorrow. They tell me. My wildcard line should be fixed by tomorrow. All I can say is, when you give the phone company instructions and turn them loose, stand back and look out, because anything can happen. But we're breaking new territory here, so. anyway, Art, wouldn't it be ironic if God saved the world by revealing extraterrestrial life, which would in turn destroy religion? So we'd no longer have anything to kill each other over, and we'd work together to save ourselves from the E.T.s. Tom the bomb in Mesa, Arizona. Sounds like something Reagan said once. Or check this out: the protective layer of stratospheric ozone over the Arctic and northern polar zone has thinned to an even lower record level, according to the World Meteorological Organization, or WMO. The agency says, get this, measurements had shown an unprecedented 45 percent deficiency over an area covering northern Greenland, Scandinavia, and western Siberia. WMO officials blame the extremely worrisome development on the continued use of chlorofluorocarbons, which cause a chemical reaction as they reach high altitudes, converting the ozone into other gases. Now, I have no idea whether it's CFCs, but I do believe the measurements, and I have for some time believed these to be true. The WMO has done very careful measurements with NASA, and they're showing a 45 percent deficiency. That, folks, is serious. And once again, if it all ends, do you think mankind will get his cleaning deposit back? Probably not. This is from Bryn Marie in San Francisco. The alternate juror who wore the Starfleet uniform was Barbara Adams. When queried by the media, she explained to the press she always wears her uniform for what she calls formal and social occasions. Ms. Adams was summarily dismissed from the jury pool, not for wearing her uniform, but for talking to the press. Live long and prosper, Bryn. And then this: P.S. [passage omitted] Ha ha ha ha ha! Oh boy, don't try that, folks. Art, my opinion is that Dole should offer Buchanan the running mate position, especially since Ross Perot is going to run. Most of Perot's people are Buchanan people. The things I see would benefit all would be that if Pat were to be the running mate, one it would prevent a split vote between the three parties. Two, it would once again reunite the Republican Party and kick in automatic damage control. After all, you've got to expect a little hair pulling in a good political battle. Three, Bob Dole would be sure to win. I have actually heard Clinton voters say they'd vote Republican if Pat was involved. I like you was a Perot person. However, I would not favor Perot if Pat was included as Bob Dole's running mate. Thanks for the great show and letting me express my opinion, Dan in Wichita,Listening, of course, to the mighty K F H. How about the rest of you? Would you become a dole person if Buchanan was on the ticket? It is a particularly intriguing question. On my first time caller line, you're on the air. Hi.
+Tell you what I'd like to do here. They tell me that the gal at AT&T has been slaving over a hot keyboard, and she now has the East of the Rockies line working all the way from Canada to Puerto Rico, East of the Rockies, or a certain state. So, if you are east of the Rockies, actually, let me read this. If you are east of, let me see here. If you are east of Montana, Wyoming, Colorado, and New Mexico, then I would like you to try my east line. I don't know if we can really call it east of the Rockies anymore. See, that's the problem. But if you're east of those areas, try calling 1-800-825-5033. 1-800-825-5033. If you get a sorry, you can't connect from this area to that area. You can't get from there to here. Whatever it is they say, send me a fax so that I know it and I can get it straightened out. Okay, now if you get a busy signal or you get a ring, that's good, and that means it's okay. Only if you get a message saying you cannot dial this number should you then fax me. All right, are we straight? If you're if you're east of Montana, Wyoming, Colorado, and New Mexico, give it a try. If you get that little recorded message saying you cannot dial, then send me a fax and tell me where you are, and we will get it straightened out for your area. That number again, 1-800-825-5033. Now if you're in Montana, Wyoming, Colorado, or New Mexico, and West, including Hawaii, and you get the message. Also, send me a fax. That number would be 1-800-618-8255. If you're West, and you call 1-800-618-8255, and you can't get through, send me a fax, and we'll straighten it out. They're working on the international line. That should be ready tomorrow. They tell me. My wildcard line should be fixed by tomorrow. All I can say is, when you give the phone company instructions and turn them loose, stand back and look out, because anything can happen. But we're breaking new territory here, so. anyway, Art, wouldn't it be ironic if God saved the world by revealing extraterrestrial life, which would in turn destroy religion? So we'd no longer have anything to kill each other over, and we'd work together to save ourselves from the E.T.s. Tom the bomb in Mesa, Arizona. Sounds like something Reagan said once. Or check this out: the protective layer of stratospheric ozone over the Arctic and northern polar zone has thinned to an even lower record level, according to the World Meteorological Organization, or WMO. The agency says, get this, measurements had shown an unprecedented 45 percent deficiency over an area covering northern Greenland, Scandinavia, and western Siberia. WMO officials blame the extremely worrisome development on the continued use of chlorofluorocarbons, which cause a chemical reaction as they reach high altitudes, converting the ozone into other gases. Now, I have no idea whether it's CFCs, but I do believe the measurements, and I have for some time believed these to be true. The WMO has done very careful measurements with NASA, and they're showing a 45 percent deficiency. That, folks, is serious. And once again, if it all ends, do you think mankind will get his cleaning deposit back? Probably not. This is from Bryn Marie in San Francisco. The alternate juror who wore the Starfleet uniform was Barbara Adams. When queried by the media, she explained to the press she always wears her uniform for what she calls formal and social occasions. Ms. Adams was summarily dismissed from the jury pool, not for wearing her uniform, but for talking to the press. Live long and prosper, Bryn. And then this: P.S. If two identical cats are tied together back to back and dropped from a moderate height, after the bottoms of their paws are smeared with butter, they will remain suspended in midair. Ha ha ha ha ha! Oh boy, don't try that, folks. Art, my opinion is that Dole should offer Buchanan the running mate position, especially since Ross Perot is going to run. Most of Perot's people are Buchanan people. The things I see would benefit all would be that if Pat were to be the running mate, one it would prevent a split vote between the three parties. Two, it would once again reunite the Republican Party and kick in automatic damage control. After all, you've got to expect a little hair pulling in a good political battle. Three, Bob Dole would be sure to win. I have actually heard Clinton voters say they'd vote Republican if Pat was involved. I like you was a Perot person. However, I would not favor Perot if Pat was included as Bob Dole's running mate. Thanks for the great show and letting me express my opinion, Dan in Wichita,Listening, of course, to the mighty K F H. How about the rest of you? Would you become a dole person if Buchanan was on the ticket? It is a particularly intriguing question. On my first time caller line, you're on the air. Hi.
 
 [02:31:49] Caller 39:  
 Hi.

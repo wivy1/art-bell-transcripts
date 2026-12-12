@@ -1514,31 +1514,31 @@ Very good question. They have to be very precisely put in a geometric patterns.
 Yeah, is there a way you can describe distances or or the exact patterns they they're in or how far apart they are?
 
 [01:23:14] John Hutchison:  
-[passage omitted]
+Actually within... Okay, how far apart they would be? Perhaps maximum three feet.
 
 [01:23:22] Art Bell:  
-[passage omitted]
+Three feet apart.
 
 [01:23:23] John Hutchison:  
-[passage omitted]
+Yeah, and I found always that things, units put in threes, work best.
 
 [01:23:29] Art Bell:  
 Mm-hmm.
 
 [01:23:30] John Hutchison:  
-[passage omitted]
+And as I advanced into this more and more, of course I would put things in coils and Van de Graaffs in twos and threes. But the DC component is extremely important in this area too. I found out in my later research and that’s pulsating DC spheres and...
 
 [01:23:49] Art Bell:  
 Pulsating DC what?
 
 [01:23:51] John Hutchison:  
-[passage omitted]
+Spheres like round balls.
 
 [01:23:54] Art Bell:  
 Yes.
 
 [01:23:55] John Hutchison:  
-[passage omitted]
+I would charge them up to 200,000 volts direct current through Siemens transformers.
 
 [01:23:59] Art Bell:  
 Right.
@@ -1643,7 +1643,7 @@ I mentioned I had an interesting talk with Ken Shoulders.
 Even on a smaller scale, John.
 
 [01:28:25] John Hutchison:  
-[passage omitted]
+Yeah, I would recommend start working with Tesla coils and Van de Graaff generators together.
 
 [01:28:35] Caller 5:  
 Okay.
@@ -1652,13 +1652,13 @@ Okay.
 You may get some interesting results and expand from there.
 
 [01:28:42] Caller 5:  
-Okay. So what do like like what do I like just basics? What do I what I would do with them? How do I make them interact? [passage omitted]
+Okay. So what do I, like, what do I, like, just basics? What I would do with them? How do I make them interact? Just put them in proximity to each other and...
 
 [01:28:51] John Hutchison:  
-You
+You could...
 
 [01:28:51] Caller 5:  
-[passage omitted]
+Activate them?
 
 [01:28:52] John Hutchison:  
 I would. You could do that, but I'd recommend highly follow your own instincts in this area.
@@ -1904,7 +1904,25 @@ Yes, John. Question for you on your work out there. Have you ever, or were you e
 Do you mean put the equipment on a spinning table?
 
 [01:36:55] Caller 9:  
-Yeah, yeah, yeah. An inside-out motor will levitate because we've done it here in Pittsburgh with a PhD that was part of the Philadelphia experiment. He should be able to do the same thing. [passage omitted] But you should try it if you haven't tried it.
+Yeah, yeah, yeah. An inside-out motor will levitate because we've done it here in Pittsburgh with a PhD that was part of the Philadelphia experiment.
+
+[01:37:05] John Hutchison:  
+Hmm.
+
+[01:37:05] Caller 9:  
+He should be able to do the same thing. In that the Tesla effect of the coils in the Philadelphia Experiment, they use four. He’s only using three, but the concept there of the coils and the frequency of DC...
+
+[01:37:20] Art Bell:  
+Yes.
+
+[01:37:21] Caller 9:  
+You should be able, if you can get a table to get up to 2,000 revolutions by its power, it’ll probably take over and levitate for you. It’s called an inside-out motor.
+
+[01:37:31] Art Bell:  
+Mm-hmm.
+
+[01:37:31] Caller 9:  
+And then, of course, other cooling to control it. But you should try it if you haven’t tried it.
 
 [01:37:36] John Hutchison:  
 Well, I'm always open to interesting.

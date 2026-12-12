@@ -825,7 +825,7 @@ How would you make a bat bomb?
 Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, [passage omitted]
 
 [00:44:54] Art Bell:  
-[passage omitted]
+Drop bats from B-29s?
 
 [00:44:57] Caller 20 (Bill):  
 [passage omitted]
@@ -834,10 +834,10 @@ Well, see, what they were going to do is take thousands of bats, and Japan was a
 [passage omitted]
 
 [00:45:01] Art Bell:  
-[passage omitted]
+And the bats would fly out.
 
 [00:45:02] Caller 20 (Bill):  
-[passage omitted]
+This would be during the day, and bats roost in crevices of buildings.
 
 [00:45:06] Art Bell:  
 That's true.
@@ -873,7 +873,7 @@ You're kidding! That's the damnest thing I've ever heard. So, they what did they
 [passage omitted] I'm not really sure.
 
 [00:45:39] Art Bell:  
-Oh man, that is an incendiary story. Actually, yes, absolutely amazing. All right, all right, Bill. Bill's bat bomb story, man, that's incredible. Can you imagine that? [passage omitted] and it's true, of course. [passage omitted] and that was an alternative plan, says Bill, to the to the atom bomb, if it didn't work. That's incredible. West of the Rockies, Bill's bat bomb story. What do you think? Truth or trash?
+Oh man, that is an incendiary story. Actually, yes, absolutely amazing. All right, all right, Bill. Bill's bat bomb story, man, that's incredible. Can you imagine that? [passage omitted] and it's true, of course. The buildings in Japan were mostly all wood, so they would nest, and then they would go off, and that was an alternative plan, says Bill, to the to the atom bomb, if it didn't work. That's incredible. West of the Rockies, Bill's bat bomb story. What do you think? Truth or trash?
 
 [00:46:22] Caller 21:  
 Hey there.
@@ -951,7 +951,7 @@ True.
 Yeah, I read a book called The Environmental Wars, and they talk about something just like that. Crazy as it sounds, and
 
 [00:47:15] Art Bell:  
-That's absolutely amazing. [passage omitted] Every one of them says it is a true story.
+That's absolutely amazing. All right, all right, that's three in a row who say true, and so there you are, Bill. Every one of them says it is a true story.
 
 [00:47:25] Caller 23:  
 Yes, it is a true story.

@@ -194,16 +194,10 @@ That is 800% more efficient than our present generators.
 Well, and why don't we use them?
 
 [00:28:53] Caller 3:  
-Pretty obvious, isn't it? Can't put a meter
+Pretty obvious, isn't it? Can't put a meter on it.
 
-[00:28:54] Unknown Speaker 1:  
-No, it's
-
-[00:28:55] Caller 3:  
-On it.
-
-[00:28:56] Art Bell:  
-It's not.
+[00:28:54] Art Bell:  
+No, no, it's not.
 
 [00:28:56] Caller 3:  
 And
@@ -889,22 +883,19 @@ No, sir, I was not. No, my wife puts up with me. I didn't. I wasn't screaming or
 Well, what do you mean against Perot?
 
 [01:02:58] Caller 14:  
-Well, I mean I think Buchanan would be the better of the two.
+Well, I mean, I think Buchanan would be the better...
 
 [01:03:02] Art Bell:  
-Oh, yeah,
+Of the two. Oh, yeah.
 
 [01:03:03] Caller 14:  
-Yeah,
+Yeah, the man to put up...
 
 [01:03:03] Art Bell:  
-The man to
+Oh, yes. Mm-hmm.
 
 [01:03:04] Caller 14:  
-Put up instead of Perot. I,
-
-[01:03:07] Unknown Speaker 3:  
-I,
+Instead of Perot. I... Incidentally...
 
 [01:03:07] Art Bell:  
 I don't think that's the question. I think, is he- Thank you, sir. Is he the man to put up instead of Dole? And I would, I would rather see Pat Buchanan than I would Bob Dole. But I'm going to be honest with you. I'm not excited about either one completely. I've not picked anybody, in essence. That kind of bothers me. I wish I had somebody I could go yay, yay, yay for, but there is no such person yet.
@@ -1115,19 +1106,10 @@ Ah, yes.
 And that was a hard one. But
 
 [01:16:50] Art Bell:  
-Then all of a sudden there we were. Can
+Then all of a sudden there we were. KMPC.
 
 [01:16:52] Caller 18:  
-There
-
-[01:16:52] Art Bell:  
-You
-
-[01:16:52] Unknown Speaker 4:  
-Were
-
-[01:16:52] Caller 18:  
-And now I'm really upset because I was a big fan of Alan Brandstaters, and you're taking most of his time up.
+There you were, and now I'm really upset because I was a big fan of Allen Brandstater’s, and you're taking most of his time up.
 
 [01:17:01] Art Bell:  
 And I'm sorry, I don't know him.
@@ -1392,22 +1374,19 @@ Yeah, you just can't do that kind of thing in America anymore. Whatever happened
 First-time caller line, you're on the air.
 
 [01:28:53] Caller 22 (Heidi):  
-Ah,
+Ah, hello.
 
 [01:28:54] Art Bell:  
 Hello.
 
 [01:28:54] Caller 22 (Heidi):  
-Hello.
-
-[01:28:54] Caller 22 (Heidi):  
-This is Darbell.
+Is this Art Bell?
 
 [01:28:55] Art Bell:  
 It is. Yes.
 
 [01:28:56] Caller 22 (Heidi):  
-This is Heidi in Bellingham, Washington.
+Hi. This is Heidi in Bellingham, Washington.
 
 [01:28:59] Art Bell:  
 Yes, Heidi.
@@ -1527,7 +1506,7 @@ Oh, absolutely not!
 You've been watching too many Roadrunner cartoons.
 
 [01:31:34] Art Bell:  
-All right, thank you very much. See, that really is typical, and I'm not putting women down at all. It's just that they don't think the same stuff is cool that men do. That's all. Look, I'm not joking. I'm telling you, it would be a blast. Sorry, it would be fun. F-U-N, fun. I don't mean to be hitting you with sickening, mistaken metaphors. It would be fun, and I played with M-80s. You remember those, don't you? Silver-colored with the fuse in the middle. They're about as close as you can get without really being there. [passage omitted] East of the Rockies, you're on the air.
+All right, thank you very much. See, that really is typical, and I'm not putting women down at all. It's just that they don't think the same stuff is cool that men do. That's all. Look, I'm not joking. I'm telling you, it would be a blast. Sorry, it would be fun. F-U-N, fun. I don't mean to be hitting you with sickening, mistaken metaphors. It would be fun, and I played with M-80s. You remember those, don't you? Silver-colored with the fuse in the middle. They're about as close as you can get without really being there. Now, somebody who knows might tell me, one average stick of dynamite, how much more of a bang does that produce than an M80? I seem to recall somebody saying an M80 was like a quarter of a stick or something like that. East of the Rockies, you're on the air.
 
 [01:32:36] Caller 23:  
 Good morning.
@@ -1684,7 +1663,7 @@ Good morning, Art. What saddens me most about Mickey Mantle's passing, boy, ther
 Wildcard line, you're on the air. Hi.
 
 [01:39:10] Caller 25 (Clayton):  
-Oh, good morning, Art. This is Clayton Dunlopman.
+Oh, good morning, Art. This is Clayton down in Laughlin.
 
 [01:39:13] Art Bell:  
 Yes, sir.
@@ -2002,10 +1981,7 @@ Well, I wonder if it'll work if she drops out. I mean, is it a story then that e
 Oh, sure. That she's going to say I was pushed out. Of course. You know, that's the whole deal. But what really rubs me the wrong way, boy, she's got this team of feminist lawyers, and they get on TV, and oh man, we are just really filled up here with it.
 
 [01:56:25] Art Bell:  
-Is it in the news there a lot,
-
-[01:56:28] Unknown Speaker 6:  
-Logan?
+Is it in the news there a lot locally?
 
 [01:56:28] Caller 30 (Chuck):  
 Oh, it's all over the news every day, you know. And it means, you know, the Citadel means a lot to me because I was raised on campus, and my father retired from there. And you know, I saw the system and how it worked. And now these boys are being deprived of a single-gender education, and that's the whole crux of the matter, right there.
@@ -2305,7 +2281,7 @@ They are. Listen, I have got a newscast. Now is your chance to go on hold. What 
 [02:09:31] Art Bell:  
 Jacob in Bakersfield, California asks if drugs are not food by definition. What about pot brownies? I don't know.  
 
-Art, did you hear the one about the good old boy, who asked the sheriff to go fishing. Well, when they get out on the lake, [passage omitted] The sheriff- sheriff responded, "You can't do that." Well, the good old boy [passage omitted] and said, "You're going to just sit there, or you go and fishing."  
+Art, did you hear the one about the good old boy, who asked the sheriff to go fishing. Well, when they get out on the lake, the good old boy opened up the tackle box, pulled out a stick of dynamite, lit it, and threw it in the water. The sheriff- sheriff responded, "You can't do that." Well, the good old boy lit yet another one, handed it to the sheriff, and said, "You're going to just sit there, or you go and fishing."  
 
 I just, I just heard the news, the Associated Press news at the top of the hour, and they're already talking about the hurricane headed toward North Carolina. It's still way out there, and you know they're giving out these big warnings about how you shouldn't go into the water now. But that's exactly the time. It's the most fun to go in, not when there's a full-blown hurricane there, but when the surf begins to really get going from a hurricane churning out somewhere. That's the most fun. That's the best time. I tell you, we're losing track of everything in this country. Now I'm not trying to say go out and go surfing in a hurricane, but when a hurricane is out there pushing the waves and you're really getting some real rip-snorters coming in, you know, waves about the size of a house. That's a lot of fun to go out in those. 
 
@@ -2444,10 +2420,10 @@ Yeah, my first time caller from
 Seattle. Seattle, yes
 
 [02:17:14] Caller 36:  
-Sir, Coma. Yeah, XKVI. [passage omitted]
+Sir, Coma. Yeah, XKVI. Quarter stick of dynamite. We buy dynamite out here... Well, good fireworks from Indian reservations, and M2000s is what we usually get. We call a quarter stick of dynamite.
 
 [02:17:33] Art Bell:  
-[passage omitted] You buy that up there?
+You can get an M2000? You buy that up there?
 
 [02:17:35] Caller 36:  
 Oh yeah, twenty bucks.
@@ -2507,10 +2483,10 @@ Well, let me put it to you this way: if she does make it through, which I think 
 Yes, Art.
 
 [02:20:02] Art Bell:  
-Yes,
+Yes, sir.
 
 [02:20:02] Caller 37 (Jim):  
-Sir. My name is Jim, from Owensboro, Kentucky.
+My name is Jim, from Owensboro, Kentucky.
 
 [02:20:06] Art Bell:  
 Hi, Jim.

@@ -1792,19 +1792,19 @@ Oh yes.
 Right.
 
 [01:51:55] Caller 30 (Jay):  
-[passage omitted]
+[passage omitted] And I would even consider high-powered searchlights at night...
 
-[01:52:02] Unknown Speaker 13:  
-Being
+[01:52:02] Art Bell:  
+Mm-hmm.
 
 [01:52:03] Caller 30 (Jay):  
-[passage omitted]
+Being operated totally during the nighttime hours to completely illuminate the area.
 
 [01:52:09] Art Bell:  
 Sure.
 
 [01:52:09] Caller 30 (Jay):  
-[passage omitted]
+So that they would not have any way, unless they could cover their windows, they couldn't go to sleep because the lights would be penetrating their quarters.
 
 [01:52:20] Art Bell:  
 All right, sir. Thank you. Harassment. I'm glad that I don't have to make the decision about what has to be done about the Freeman. There's a hell of a lot hanging on this, unfortunately, and it seems to me that law enforcement should be able to simply demand they come out, as they would in any other situation. But this is politically charged. Memories of Waco and Ruby Ridge linger. The government is afraid, and with some cause. There's a lot of militia groups out there and fringe groups that are ready to come rush to the assistance of these people. And nobody in their right mind wants a war. But on the other hand, you just can't allow it to go on forever. You cannot allow people to flaunt the law at the at the point of a gun and the threat of deadly violence, or else that's going to be the way it's going to be, and anybody with a gripe, bitch, or whatever against the government or against their bank because their mortgages come due because they haven't been making payments, anybody is going to do that. I mean, it's going to become the thing to do, and they can't let this. This, you remember when George Bush said this will not stand? Well, this cannot stand either. But I'm sure glad I'm not the person trying to make a decision about when it's going to end. Hard, very hard. West of the Rockies, you're on the air. Hello.
@@ -2116,7 +2116,7 @@ Good morning, Ark. This is this is God, and I've got a little message for you. B
 See, even God doesn't turn down his radio.
 
 [02:09:39] Caller 37 (God):  
-[passage omitted]
+Yeah. Okay. I ask you to build an ark. Build the ark with beehives and drop behind the Freemen compound. When this is done, the women and children will come out first, and two days later the men will follow.
 
 [02:09:52] Art Bell:  
 Well, it's kind of ungodlike.
@@ -2371,10 +2371,10 @@ Oh, yes.
 Why don't we just bury him? Pull a Khrushchev on him. Just bury him.
 
 [02:18:26] Art Bell:  
-That would
+That would be...
 
 [02:18:26] Caller 41 (Chris):  
-[passage omitted]
+Just fly over, drop concrete, just keep going till the house is just buried.
 
 [02:18:30] Art Bell:  
 You mean kind of like the reactor in Russia?
@@ -2392,13 +2392,10 @@ No, a of the Amintella Tadello or whatever it is, like old horror story.
 Pretty cruel, actually. It's great to see them.
 
 [02:18:53] Caller 41 (Chris):  
-Well,
-
-[02:18:53] Caller 41 (Chris):  
-[passage omitted]
+Well, I have a feeling that they will come flying out real quick when they realize that hey, they're not going to stop dropping the concrete. If they don't come out, they never will.
 
 [02:19:03] Art Bell:  
-Will. Entombed in concrete. God, you guys are cruel.
+Entombed in concrete. God, you guys are cruel.
 
 [02:19:08] Caller 41 (Chris):  
 [passage omitted]
@@ -2407,7 +2404,13 @@ Will. Entombed in concrete. God, you guys are cruel.
 Don't you think a fuel-air explosion would would upset the patriot community?
 
 [02:19:31] Caller 41 (Chris):  
-[passage omitted]
+Oh, immensely! But they got to prove what it was first.
+
+[02:19:35] Art Bell:  
+Well...
+
+[02:19:35] Caller 41 (Chris):  
+Hey, they could have had a propane tank explosion in there. We wouldn't know.
 
 [02:19:39] Art Bell:  
 All right,

@@ -638,7 +638,7 @@ Yep. Yeah, I mean that's serious. You know, I've seen that project. I wouldn't g
 No, why?
 
 [00:56:47] Ky Michaelson:  
-[passage omitted]
+He's changed the... Well, because of the way the propellant and it doesn't produce enough power compared to a solid motor, and the hydrogen peroxide weighs I think something around thirteen pounds per gallon. Specific impulse is off on it, so it's not a real good way of doing it. And also, the peroxide itself-it's hard to get, hard to store. I mean, I've messed around hydrogen peroxide motors for years and years and years. So I've got over 700 firings of hydrogen peroxide motors.
 
 [00:57:16] Art Bell:  
 Oh, so they-they do work.
@@ -704,7 +704,7 @@ Over and over and over.
 So what went wrong at Snake Canyon?
 
 [00:59:59] Ky Michaelson:  
-[passage omitted] I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hats off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many many times in your life.
+Well, they didn't test that particular rocket. Actually, the fellow that built the rocket motor itself is a pretty sharp guy. But the vehicle design was horrible. I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hats off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many many times in your life.
 
 [01:00:26] Art Bell:  
 Now, knowing as much about rockets as you do, you would not have done that. Oh, you might have.
@@ -844,7 +844,7 @@ Well, going to keep trying. I'll keep trying because I want to see this thing. A
 Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the fifties and the sixties, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to to make things like that.
 
 [01:08:53] Art Bell:  
-[passage omitted]
+Well, see, I tried to build rockets, and I built bombs
 
 [01:08:55] Ky Michaelson:  
 [passage omitted] And actually, a rocket is nothing more than a controlled explosion.

@@ -345,7 +345,7 @@ Doctor. We'll pick up on on this note. We're at the top of the hour here, so jus
 Call Art Bell. He's at one three. This is the CBC Radio Network.
 
 [00:39:05] Art Bell:  
-It was the subject story on sixty. Survey and indeed, his motivation for doing what he did may have been revenge for Waco. I think that's clearly probable. Again, his method was nearly identical to that method described in your book, [passage omitted] I mean, that's pretty close.
+It was the subject story on sixty. Survey and indeed, his motivation for doing what he did may have been revenge for Waco. I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:39:49] William Pierce:  
 Yeah,
@@ -588,13 +588,16 @@ Yes.
 And it's true. We are seeing a lot more hatred, a lot more hostility, a lot more tension building up in this society than than anybody is is comfortable with. And people, "Oh, we've got to stop this hatred. It's a bad thing," and I agree. But I think that the only way that we are going to stop it is to look at the causes of it and try to undo those causes. I think that when we have this conflict developing between the races as a consequence of these programs to force the races together to force them to mix, we've got to say, " Hey, maybe this program, this idea that that everybody will be happy if if we force them all together, maybe maybe we were wrong on that. Maybe what we need to do is the sort of thing that Mr. Farrakhan has been advocating. We need to let people do their own thing. We need to allow them to separate if they want to, and then perhaps we can decrease some of this hostility.
 
 [01:01:37] Art Bell:  
-In your book, there is a very provocative chapter about the Day of the Rope. The Day of the Rope. This is when all race traitors, traitors mainly white white people, [passage omitted]
+In your book, there is a very provocative chapter about the Day of the Rope. The Day of the Rope. This is when all race traitors, mainly white people, would be hung from lampposts and stop signs and such. Yes?
 
 [01:01:56] William Pierce:  
-[passage omitted]
+Yes, you know there was a civil war going on in the book, and the revolutionaries had captured Southern California, but they had not pacified Southern California. There was all sorts of turmoil going on. There was sniping and assassination and sabotage, and so the...
 
-[01:01:56] William Pierce:  
-Yes. Yes, you know there was a civil war going on in the book, and the revolutionaries had captured Southern California, but they had not pacified Southern California. There there was all sorts of turmoil going on, on, there was sniping and assassination and sabotage, and so the sort of like Southern California today. Yeah, sort of like Southern California today. And so there was a a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.
+[01:02:21] Art Bell:  
+Sort of like Southern California today.
+
+[01:02:23] William Pierce:  
+Yeah, sort of like Southern California today. And so there was a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.
 
 [01:02:43] Art Bell:  
 Would who for what offense in that in that book would one be hung?

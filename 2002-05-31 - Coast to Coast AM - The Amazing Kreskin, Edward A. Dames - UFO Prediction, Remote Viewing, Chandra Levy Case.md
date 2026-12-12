@@ -1123,7 +1123,7 @@ No, it was Diablo Canyon
 Nuclear Power Plant. That's right, Diablo
 
 [01:31:13] Edward A. Dames:  
-Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. [passage omitted] By the way, you can get to that website by your your Rowan has link up, yeah, link up there, and you can get it get to the website via via your site.
+Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. That target is up on the MIA website, and you'll see Warning Notice. By the way, you can get to that website by your your Rowan has link up, yeah, link up there, and you can get it get to the website via via your site.
 
 [01:31:40] Art Bell:  
 So so you've got you have the target information on the website.
@@ -1171,13 +1171,13 @@ Okay, that'll take you to the the remote viewing campus.
 Okay, I'm there.
 
 [01:32:33] Edward A. Dames:  
-[passage omitted]
+Okay, go down, scroll down the page, and click on Matrix Intelligence Agency under my bio.
 
 [01:32:41] Art Bell:  
 Let's see. Okay, I'm doing that now, and boom, I'm there.
 
 [01:32:47] Edward A. Dames:  
-[passage omitted]
+Okay, you got, and then you go down to Warning Notice.
 
 [01:32:52] Art Bell:  
 Ah, let's see. I don't have anything that says that. I've got it says Matrix Intelligence Agency. global executive mission support, blah blah blah, knowledge mapping, and then there's a link direct all inquiries to and director, and that's all I got, Ed.
@@ -1192,28 +1192,34 @@ Yeah. There should be
 Five. Oh,
 
 [01:33:13] Art Bell:  
-[passage omitted]
+I'm sorry. Warning notice. There it is on the left.
 
 [01:33:16] Edward A. Dames:  
-[passage omitted]
+Yeah. Click that on.
 
 [01:33:19] Art Bell:  
-[passage omitted]
+Should I click on target, or should I click on the other one?
 
 [01:33:24] Edward A. Dames:  
-[passage omitted]
+You can click on either one, but I've actually named it there in red.
 
 [01:33:31] Art Bell:  
-Red. Oh yeah, I see it.
+Oh yeah, I see it clearly.
 
 [01:33:34] Edward A. Dames:  
-Okay. Now I'm not going to say the name on the air, but I'd like to explain this to you, Art. [passage omitted]
+Okay. Now I'm not going to say the name on the air, but I'd like to explain this to you, Art. This is a very brilliant idea, because the target is while all of our eyes are now watching the skies, the land, and the sea for those reactors that are around the ocean.
 
-[01:34:08] Unknown Speaker 1:  
-[passage omitted]
+[01:33:52] Art Bell:  
+Mm-hmm.
+
+[01:33:53] Edward A. Dames:  
+Nuclear reactors. A foreign terrorist group is targeting the second largest hydroelectric facility in the United States. They're targeting not the dam, but the power plant itself.
+
+[01:34:08] Art Bell:  
+Uh...
 
 [01:34:09] Edward A. Dames:  
-[passage omitted] So, as you might guess, I've sent notices to the FBI, to Ridge's office, and to all of the cognizant authorities connected with that particular site.
+And the security at that site is abysmally poor. So, as you might guess, I've sent notices to the FBI, to Ridge's office, and to all of the cognizant authorities connected with that particular site.
 
 [01:34:25] Art Bell:  
 Okay, that brings up a really interesting question that I would like answered. you remote view something as a target. You know that there are enemy resources being directed against this target. Does your telling the government or coming on this program and naming that target, or telling people where they can get the name in this case, does that almost automatically change the outcome?
