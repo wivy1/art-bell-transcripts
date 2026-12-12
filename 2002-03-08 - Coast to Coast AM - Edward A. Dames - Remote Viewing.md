@@ -1249,7 +1249,7 @@ Sure.
 Anyway, current target is the Shasta Dam and power plant in Redding, California. They're looking to take out the power plant beneath Shasta Dam. [passage omitted] And that is what this team, this Al Qaeda cell, is going after right now.
 
 [01:43:38] Art Bell:  
-Heck, I've seen stories about LP gas being used as an explosive. You know, mainstream stories about plans that they've had to explode or drive. [passage omitted] So,
+Heck, I've seen stories about LP gas being used as an explosive. You know, mainstream stories about plans that they've had to explode or drive. [passage omitted] and all kinds of things. So,
 
 [01:43:53] Edward A. Dames:  
 Well, this is the one that they're going after, and I think from a tactician's perspective, and all things considered, that it's probably a good one. [passage omitted] Though after your show tonight, it'll be higher. We know that.

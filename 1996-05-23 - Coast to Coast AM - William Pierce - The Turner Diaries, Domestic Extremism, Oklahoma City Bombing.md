@@ -351,10 +351,10 @@ It was the subject story on sixty. Survey and indeed, his motivation for doing w
 Yeah,
 
 [00:39:50] William Pierce:  
-[passage omitted] building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
+[passage omitted] for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
 
 [00:40:14] William Pierce:  
-Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, [passage omitted]
+Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, [passage omitted] no question about it.
 
 [00:40:39] Art Bell:  
 But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to to deny.

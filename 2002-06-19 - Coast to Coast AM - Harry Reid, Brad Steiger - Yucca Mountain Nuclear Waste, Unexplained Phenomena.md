@@ -2255,7 +2255,7 @@ But
 The four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?
 
 [02:33:29] Art Bell:  
-Absolutely. I I had a report from one of our science reporters that [passage omitted] Incredible, but true.
+Absolutely. I I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant [passage omitted] Incredible, but true.
 
 [02:33:43] Harry Reid:  
 Yeah, and and and for someone to say we've never had a nuclear accident-that's poppycock. We just all we know is just a matter four months ago on the Utah-Nevada border at Wendover, they said, " What is this leaking out of this truck?" And the truck driver said, " Well, I'm hauling low-level nuclear waste, so that's all it can be." So we've had that experience. We had also a few months ago the tunnel outside of Baltimore that caught fire. As you know, that that that tunnel was locked up for one week, almost shut down the city of Baltimore. There could have been a nuclear waste train in there. Luckily, there wasn't. But we cannot haul this stuff. I repeat, a hundred thousand truckloads plus twenty thousand trainloads, it can't happen safely.

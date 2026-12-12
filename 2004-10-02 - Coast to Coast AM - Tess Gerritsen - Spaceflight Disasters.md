@@ -970,7 +970,7 @@ Well, I'm going to fall back on your book again a little bit to sort of ask this
 You know, when I wrote that book, I was looking at payloads and how they are delivered to
 
 [01:21:02] Tess Gerritsen:  
-NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA.[passage omitted] And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, " Is this possible?" And they said, " Yeah, that's kind of a little loophole there. We hadn't thought about."
+NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA. But when they are delivered to the launch site, [passage omitted] And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, " Is this possible?" And they said, " Yeah, that's kind of a little loophole there. We hadn't thought about."
 
 [01:21:36] Art Bell:  
 Oh, you're kidding?
@@ -1631,7 +1631,7 @@ You know, it's an interesting disease in that we think it's prolonged contact, b
 A predisposition.
 
 [02:02:03] Tess Gerritsen:  
-Right. They find that actually husbands and wives don't really pass it to each other very often. That it's more likely to go from mother to child. So there is a genetic predisposition to It's a. It's caused by a bacterium. It's actually a relative of tuberculosis bacterium. So it, you know, it doesn't grow very well.[passage omitted]
+Right. They find that actually husbands and wives don't really pass it to each other very often. That it's more likely to go from mother to child. So there is a genetic predisposition to It's a. It's caused by a bacterium. It's actually a relative of tuberculosis bacterium. So it, you know, it doesn't grow very well. The one way to culture it, interestingly enough, [passage omitted] That is one way to culture it.
 
 [02:02:31] Art Bell:  
 Huh. That's all amazing. I didn't know any of that. And and so, how effective is modern medicine in fighting leprosy? Can it be cured? Is it curable?

@@ -1361,7 +1361,7 @@ No, that's counterproductive. [passage omitted]
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. [passage omitted] None. We have zero way in the United States to detect it. [passage omitted] So
+Without detection. [passage omitted] there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, [passage omitted] So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?
