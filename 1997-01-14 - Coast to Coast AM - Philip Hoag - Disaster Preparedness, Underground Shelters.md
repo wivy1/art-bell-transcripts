@@ -679,13 +679,10 @@ Oh yes.
 And so, you know, this is this is a a very real concern that we don't have an anti-ballistic missile system in this country.
 
 [01:06:08] Art Bell:  
-All right, another another question I have, and and you're right, is that almost seems to me to be treasonous. President
-
-[01:06:15] Unknown Speaker 4:  
-The
+All right, another question I have, and you're right, is that almost seems to me to be treasonous. But...
 
 [01:06:15] Philip Hoag:  
-Constitution, the government has the responsibility for the common defense.
+It says in the Constitution the government has the responsibility for the common defense.
 
 [01:06:23] Art Bell:  
 Right, that's the common defense.
@@ -727,7 +724,7 @@ Right, and now we start looking at North Korea, and they have bought ICBM delive
 That's correct.
 
 [01:08:42] Philip Hoag:  
-And you know, we start looking at the proliferation of technology in third world Arab countries that hate us, and this gets to be a very frightening issue. I know Nostradamus pretty clearly indicated a, the possibility of a nuclear strike on New York City. [passage omitted] There was an interesting movie. In fact, I just saw this the other day. Have you ever seen that movie, By Dawn's Early Light?
+And you know, we start looking at the proliferation of technology in third world Arab countries that hate us, and this gets to be a very frightening issue. I know Nostradamus pretty clearly indicated a, the possibility of a nuclear strike on New York City. And when you start thinking about the fact that there are more Jewish people living in New York City than there are in Israel, you can see that it's prime target for an Arab terrorist act. There was an interesting movie. In fact, I just saw this the other day. Have you ever seen that movie, By Dawn's Early Light?
 
 [01:09:23] Art Bell:  
 Yes.
@@ -870,55 +867,55 @@ Shielding.
 [01:22:04] Art Bell:  
 Yeah, okay. Wildcard line, you're on the air with Philip Hoag, hi.
 
-[01:22:10] Caller 2:  
-Hi, can you hear me? Okay.
+[01:22:10] Caller 2 (Will):  
+Hi, can you hear me okay?
 
 [01:22:11] Art Bell:  
 I hear you fine. Where are you?
 
-[01:22:14] Caller 2:  
+[01:22:14] Caller 2 (Will):  
 This is Will, Madison, Wisconsin, listening through the great WTDY.
 
 [01:22:18] Art Bell:  
 Yes, sir.
 
-[01:22:19] Caller 2:  
+[01:22:19] Caller 2 (Will):  
 I just came back by a train traveling through Russia by a route few Western people take. Everywhere in the small train stop stations were still hanging on the walls pictures of Lenin in the conductor's room.
 
 [01:22:40] Art Bell:  
 Oh, I know.
 
-[01:22:41] Caller 2:  
+[01:22:41] Caller 2 (Will):  
 Not necessarily in the small lobby.
 
 [01:22:43] Art Bell:  
 Oh, I look. I I went to a broadcast facility in Saint Petersburg, and there was Lenin, a big bust of Lenin. Trust me, he's right. It's all over the place.
 
-[01:22:54] Caller 2:  
+[01:22:54] Caller 2 (Will):  
 Oh yes, and one of the towns, big towns, there still stands a big statue in the square of Lenin. No, it's not all over yet. Until it's all over. Now, I have a question of the guest. Now we have a problem, and even Art has mentioned it in some of his advertisers. We are deeply in debt. Our debt is not decreasing, but it is increasing.
 
 [01:23:22] Art Bell:  
 That's right.
 
-[01:23:23] Caller 2:  
+[01:23:23] Caller 2 (Will):  
 And we're fudging with the budget. We talk about on budget and off budget. And the off budget to take care of our paying of the interest, etc. The money's been taken from our Social Security, from our Medicare, etc., etc. We're in a very hideous situation. And I would like the guest. I I don't know how much the guest knows about what kind of skulduggery has gone on in the past. And I apologize, Art, if I I you know go into something a little bit and you cut me short if I'm getting on some tender nerves. If you understand what I'm talking about.
 
 [01:24:04] Art Bell:  
 Well, spend less time worrying about that and telling us what you want to tell us, sir. Go go ahead.
 
-[01:24:09] Caller 2:  
+[01:24:09] Caller 2 (Will):  
 Okay. And I thank you, kindly. And I thank your holders of your radio network for allowing average people to get on. Right.
 
 [01:24:18] Art Bell:  
 Go right ahead, sir. Okay.
 
-[01:24:20] Caller 2:  
+[01:24:20] Caller 2 (Will):  
 There has been a sugar daddy who has put a lot of money into a certain politician. And these men who play this game, they find young men who they invest money into, so to speak. They're their horses. And every now and then these fellows meet. They call it the Landau Club, and they chat with how's their candidate doing. Somebody's got him in as mayor. Somebody as governor, etc., etc. Finally, this sugar daddy got his horse to the finish line, got him into the nice big tent in Washington.
 
 [01:25:02] Art Bell:  
 All right, you're going to have to finish this up now. What what what is your point?
 
-[01:25:05] Caller 2:  
+[01:25:05] Caller 2 (Will):  
 The point is that that man now is sugar daddy, Robert Rubin, Secretary of Treasury, and he has made billions playing the high leverage foreign currency derivatives markets. And these gentlemen are ruining our currency and our country. And this man may be right on. Maybe we may have to prepare for something. So lastly, how do you prevent yourself from nerve gas?
 
 [01:25:31] Art Bell:  
@@ -1033,10 +1030,16 @@ Yes.
 I'm in Salt Lake, and I'd kind of like to know before I go to bed tonight if we're a target area. You mentioned target areas.
 
 [01:33:30] Philip Hoag:  
-Well, Salt Lake's a pretty good target area. [passage omitted]
+Well, Salt Lake's a pretty good target area. Where you've got fuel refineries... I discuss this in the book again and go through potential target areas. Fuel refineries. You've got some pretty good-sized military bases up north of Salt Lake there.
 
 [01:33:46] Caller 5:  
-We also have [passage omitted] and you know they're destroying chemical weapons there.
+We also have the Tooele Army Depot, and you know they’re...
+
+[01:33:49] Philip Hoag:  
+Right.
+
+[01:33:50] Caller 5:  
+Destroying chemical weapons there.
 
 [01:33:52] Philip Hoag:  
 Right.
@@ -1582,23 +1585,26 @@ You're in Philadelphia.
 [02:05:16] Caller 14:  
 Yeah, because it's after five, and I tried to get you then. I switched from Charlotte or or Cleveland to Chicago, and I I can't find it tonight.
 
-[02:05:28] Art Bell:  
-I see. Well, I mean, radio conditions being what they are.
+[02:05:26] Art Bell:  
+I see. Well, I mean, radio conditions being what they are...
 
 [02:05:30] Caller 14:  
-Yeah, sometimes. Oh, I I love you, and thanks for so much spiritual wisdom, and maybe that's exaggerated, but I wish you'd be more positive about you know we'd all love to have a shelter, but if you think positively, don't let that negative stuff happen. You know. Well, that's prepare, but but but pray and
+Oh, yeah.
 
-[02:05:56] Unknown Speaker 7:  
-Keep
+[02:05:31] Art Bell:  
+You know, sometimes.
 
-[02:05:57] Art Bell:  
-Keep
+[02:05:32] Caller 14:  
+Oh, I love you, and thanks for so much spiritual wisdom, and maybe that's exaggerated, but I wish you'd be more positive about... You know, we'd all love to have a shelter, but if you think positively, don't let that negative stuff happen. You know.
 
-[02:05:57] Caller 14:  
-It a giveaway. Well,
+[02:05:52] Art Bell:  
+Well, that’s...
+
+[02:05:53] Caller 14:  
+Prepare, but pray and keep the negative away.
 
 [02:05:58] Art Bell:  
-I think I think that's what he was saying. Look, I'm all for thinking positively, but I'm also very aware of what's going on in the world. And what Mr. Hoag said was pretty much right on. With regard to Russia, China, Korea, the world situation, what may occur the next few years, what I call the quickening, however you want to put it together, he was pretty much right on. Now, there are attitudes, like the guy said, called me a little while ago about my attitude. There are attitudes, and if your attitude is who cares, then who cares? You know, just live your life. First time caller line, you're on the air.
+Well, I think that's what he was saying. Look, I'm all for thinking positively, but I'm also very aware of what's going on in the world. And what Mr. Hoag said was pretty much right on. With regard to Russia, China, Korea, the world situation, what may occur the next few years, what I call the quickening, however you want to put it together, he was pretty much right on. Now, there are attitudes, like the guy said, called me a little while ago about my attitude. There are attitudes, and if your attitude is who cares, then who cares? You know, just live your life. First time caller line, you're on the air.
 
 [02:06:42] Caller 15:  
 Yes, sir. This is a reference to the guest he had on last night.
@@ -1646,19 +1652,19 @@ Yep. All right.
 Is there any other information that I need to provide for this? Just ask with the catalog.
 
 [02:07:35] Art Bell:  
-Yeah. I. I mean. I. I think it was a buck or something.
+Yeah, I mean, I think it was a buck or something.
 
-[02:07:38] Unknown Speaker 8:  
-Okay. All
+[02:07:38] Caller 15:  
+Okay.
 
 [02:07:39] Art Bell:  
-Right. All
+All right?
 
-[02:07:39] Unknown Speaker 8:  
-Right.
+[02:07:39] Caller 15:  
+All right. Thank you so very much.
 
-[02:07:40] Art Bell:  
-Thank you so very much. Take care, and I'll look forward to those of you who get the catalog, and call me up and tell me I should get one myself. You really ought to send me one for having him on. I should have mentioned that. Be cool to have on your - you know, even if you don't get the machine, just the catalog on your coffee table. Imagine that. Time travel catalog out there with National Geographic. East of the Rockies, you're on air.
+[02:07:41] Art Bell:  
+Take care, and I'll look forward to those of you who get the catalog, and call me up and tell me I should get one myself. You really ought to send me one for having him on. I should have mentioned that. Be cool to have on your - you know, even if you don't get the machine, just the catalog on your coffee table. Imagine that. Time travel catalog out there with National Geographic. East of the Rockies, you're on air.
 
 [02:08:10] Caller 16:  
 Yes, sir. there. This is Katz in Kansas City, Missouri, and I have the theory that there are times when death is a blessing.
@@ -1859,7 +1865,7 @@ All right.
 Yes.
 
 [02:15:32] Caller 19 (Morning Star):  
-Oh gosh. This is Morningstar in Las Vegas.
+Oh gosh. This is Morning Star in Las Vegas.
 
 [02:15:36] Art Bell:  
 How you doing?
