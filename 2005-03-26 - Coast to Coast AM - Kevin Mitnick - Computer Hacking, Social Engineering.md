@@ -1166,16 +1166,16 @@ Well, all right. I'll tell you this. I, in my own personal situation, I have, fo
 Yeah, if you're running A, B, or G, those are the most common protocols attacked.
 
 [01:34:39] Art Bell:  
-Yes, I'm sure. So these things are all over the place. So you know, I have a friend I won't name him in Las Vegas [passage omitted]
+Yes, I'm sure. So these things are all over the place. So, you know, I have a friend, I won't name him, in Las Vegas who put up a beam antenna, you know, a Yagi.
 
-[01:34:52] Unknown Speaker 8:  
-[passage omitted]
+[01:34:52] Kevin Mitnick:  
+Mm-hmm.
 
 [01:34:52] Art Bell:  
-[passage omitted]
+At his house. And he can turn this Yagi 360 degrees, and he found... I... He doesn't even have to pay for Internet anymore. Just...
 
-[01:35:04] Kevin Mitnick:  
-Just hop on somebody else's.
+[01:35:03] Kevin Mitnick:  
+Yeah, he can just hop on somebody else's.
 
 [01:35:06] Art Bell:  
 Yeah, and if for some reason he can't, then he just turns the beam and finds another one.So it's an incredible, incredible world we live in today.
@@ -1463,13 +1463,16 @@ No, no, nothing I can do about it. But I'm, you know, in today's world, I, I, I,
 Really good work. You cannot be good at what you do without studying the dark side.
 
 [01:54:36] Kevin Mitnick:  
-Exactly. You know, well, there's well, I look at it this way. You could be, you, you can, you can, you can go to university and you can take acting school and you could be a darn good actor and actress, or you could have the naturally, you know, or you could have the talent. You could be naturally gifted in that area. I think for myself, I was naturally gifted in in technology, and in in this area because since I was a very young boy, when I got involved in amateur radio when I was twelve and graduated into telephones and then into computers, I just had this this this knack for for technology. It was just a real strong passion. And then as a kid in that young age, I was a real you know you know prankster. So I mixed the two, and you know, at first I would use my knowledge of computers and telephones to pull pranks on friends that shared similar interests. For example, I remember this guy Steve that lived in Pasadena, and he was a phone phreaker as well. And I remember getting into the it was Pacific Bell at the time, or Pacific Telephone actually. [passage omitted]So whenever he tried to make a call, it would say, " Please deposit a dime." Oh,
+Exactly. You know, well, there's well, I look at it this way. You could be, you, you can, you can, you can go to university and you can take acting school and you could be a darn good actor and actress, or you could have the naturally, you know, or you could have the talent. You could be naturally gifted in that area. I think for myself, I was naturally gifted in in technology, and in in this area because since I was a very young boy, when I got involved in amateur radio when I was twelve and graduated into telephones and then into computers, I just had this this this knack for for technology. It was just a real strong passion. And then as a kid in that young age, I was a real you know you know prankster. So I mixed the two, and you know, at first I would use my knowledge of computers and telephones to pull pranks on friends that shared similar interests. For example, I remember this guy Steve that lived in Pasadena, and he was a phone phreaker as well. And I remember getting into the it was Pacific Bell at the time, or Pacific Telephone actually. And I remember getting into the switch electronically and changing his home phone number to the line class code or line or the service of a payphone. So whenever he tried to make a call,
 
-[01:55:53] Unknown Speaker 29:  
-That's
+[01:55:49] Art Bell:  
+Oh. Oh.
+
+[01:55:50] Kevin Mitnick:  
+It would say, "Please deposit a dime."
 
 [01:55:54] Art Bell:  
-So cruel!
+Oh, that's so cruel!
 
 [01:55:55] Kevin Mitnick:  
 Yeah, yeah, yeah. Like electronically, he had the eight digits. Deposit
@@ -1502,13 +1505,19 @@ So you know, so I love doing that. Like and when I was in high school, like you 
 It could have gone the other way, though.
 
 [01:56:30] Kevin Mitnick:  
-Definitely, I remember the teacher. This is this is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti one hundred and ten baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure,
+Definitely, I remember the teacher. This is this is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti one hundred and ten baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
 
-[01:57:01] Unknown Speaker 30:  
-And
+[01:57:02] Art Bell:  
+Hmm.
 
 [01:57:02] Kevin Mitnick:  
-[passage omitted]So he brought he brings into class one day this like lock, you know, these old phone locks that you put in the number one.
+And how I used to do it was just simply call the zero operator, pretend I was the teacher, and have the operator connect me to the USC dial-up number.
+
+[01:57:11] Art Bell:  
+Yeah.
+
+[01:57:12] Kevin Mitnick:  
+Right? So he brought... He brings into class one day this, like, lock, you know, these old phone locks that you put in the number one.
 
 [01:57:18] Art Bell:  
 I I remember, and you couldn't dial. Couldn't

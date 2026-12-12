@@ -1108,10 +1108,10 @@ Well, I hope you will keep Scott informed, and definitely please keep me informe
 How you doing, Art? Nice to meet you, Scott. Real quick, I'm in Arizona, Phoenix, right now. Two questions. One on the topic. We have a nuclear power plant here west of Phoenix called Palo Verde.
 
 [01:43:54] Scott Portzline:  
-Palo Verde, [passage omitted] Yes,
+Palo Verde, the only site where off-site saboteurs took down the off-site power lines, three of the four power lines.
 
 [01:44:02] Caller 14:  
-Sir. Unless last year we had a problem with some cooling rods, I believe.
+Yes, sir. And last year we had a problem with some cooling rods, I believe.
 
 [01:44:05] Scott Portzline:  
 That's right.
@@ -1210,13 +1210,19 @@ Only last for a short period of time and cannot operate the heavy pumps that wou
 Inch pipes and even larger. absolutely. You're absolutely correct. The problem, my problem, is you can't wait until a diesel generator starts. You have to have batteries online so that if you do lose power from the outside, you have to have the batteries to keep the control room active. That's right. And those, actually, those batteries, they can run for up to about 12 hours on those batteries.
 
 [01:52:54] Art Bell:  
-Yeah, but his point was they can't. Control room cans. Large pumps can't. Right. His point was they can't supply enough current
+Yeah, but his point was they can't supply...
+
+[01:52:56] Scott Portzline:  
+The control room can. Large pumps can't.
+
+[01:52:59] Art Bell:  
+Right. His point was they can't supply enough current to, uh...
 
 [01:53:02] Caller 17 (Tom):  
-[passage omitted]
+To run a pump. And he's correct. And that's where I... You almost have to have a loss of the... You know, well, coming back, you talked a little bit about truck bombs and things like that. The problem I'm having here is seeing how you can... You almost have to have a loss of the emergency feedwater, the cooling water, to actually have a serious problem.
 
-[01:53:36] Unknown Speaker 10:  
-One.
+[01:53:34] Scott Portzline:  
+Well, there's many ways to have a serious problem. You're just mentioning one.
 
 [01:53:38] Art Bell:  
 Okay. All right. Thank you very much, caller. Wildcard line, you're on. Whoops, would have been on the air. East of the Rockies, you're on the air with Scott Portzline. Hello. Oh,
