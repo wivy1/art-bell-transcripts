@@ -2505,7 +2505,7 @@ Well, it it's not exactly. I know what you're talking about. This is slightly di
 [02:31:53] Art Bell:  
 All right. Well, I don't know. That's a question that would be utterly outside of Joseph's realm. So sorry about that. And by the way, regarding predictions that are made after the fact, I'm not very impressed. Predictions made after the occurrence, whatever it is, really are not too impressive. In other words, predicting a falling out between two people, or predicting an airplane crash-you know, like two or three days after it happens-it's just not all that impressive to me. All right, we'll take a break here at the bottom of the hour and do one more segment. Joseph DeLouise is my guest. This is Coast to Coast AM.
 
-[02:34:29] Art Bell:  
+[02:35:00] Art Bell:  
 My guest is Joseph DeLouise, who has been for all his life a psychic. Now in his 70s, he's got a very long record of hits in his predictions. He's our guest. He'll be right back.
 
 [02:35:42] Art Bell:  
