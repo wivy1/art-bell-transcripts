@@ -4,7 +4,7 @@
 **Guest:** Rebecca O'Donnell  
 **Topics:** Ghost Stories, Ghost Photo Contest  
 
-[00:01:34] Ross Mitchell:  
+[00:01:33] Ross Mitchell:  
 Wanna take a ride? From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -49,7 +49,7 @@ Okay, well, boy, he did a good job. I mean, to be able to catch something like t
 [00:05:00] Rebecca O'Donnell:  
 Oh, it spooked him. It spooked him very much so, and he didn't even really know what he had captured until he had seen it in his phone. You know, really saw it. So it was before all those applications.
 
-[00:05:15] Art Bell:  
+[00:05:14] Art Bell:  
 Go ahead.
 
 [00:05:15] Rebecca O'Donnell:  
@@ -78,7 +78,7 @@ Take care. All right. That is Rebecca O'Donnell, the winner of the radio and the
 
 Do you listen to Dark Matter? Do you enjoy it? I know many of you do, but you may not have found the right radio yet. Well, congratulations. Tonight, you have found the right radio. It's called the Grace Victoria Wi-Fi Internet Radio. Now listen very, very, very carefully. It will allow connection to your current internet Sirius XM account, so it works with XM baby. With the Grace Victoria Wi-Fi Internet Radio, you can listen to Dark Matter without having to use a computer or a smartphone or a tablet, all you need is a Wi-Fi internet connection. It includes a remote control, twelve memory presets, a clock with five alarms, a great speaker, so it sounds great. The Grace Victoria Wi-Fi internet radio is powered by an included AC adapter, or you. And by the way, oh look at this-it's loaded already. In other words, when you get it, it's got 17,000 free radio stations. Good Lord, as well as other popular services like Sirius XM. The controls on the Grace Victoria are easy to operate, but if you need any help getting set up? The great staff at C. Crane can give you a hand. Order the Grace Victoria Wi-Fi radio. Isn't that hot stuff? For $199.95, by calling C. Crane right now at 800-522-8863. That's 800-522-8863 online at `ccrane.com`. All right, Spooky Matter underway for Halloween night. I'm Art Bell.
 
-[00:10:46] Ross Mitchell:  
+[00:10:44] Ross Mitchell:  
 You're listening to Spooky Matters with Art Bell. Tell your tale of terror now at 1-855-REAL-UFO. That's 855-732-5836.
 
 [00:11:01] Art Bell:  
@@ -588,7 +588,7 @@ Yeah. Say that that gate hadn't been there in a couple years, and I don't really
 [00:43:33] Art Bell:  
 Well, it's yeah, it is. All right, thank you very much. It's a. I'm not sure what to call that story, but these odd things do happen. Yeah, and I understand. Sometimes you don't say it was a ghost. I kind of like my guess actually. They asked about a gate that hadn't been there in a long, long time in a very weird way, and I'm guessing they went back to whatever it was time wise when that gate was there. I could be wrong. It's just a guess. You're listening to Spooky Matter on Halloween. I'm Art Bell. Don't forget picture of my little Halloween girl, Asia Rayne Bell, on the website `artbell.com`.
 
-[00:46:08] Ross Mitchell:  
+[00:46:07] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:46:25] Art Bell:  
@@ -846,7 +846,7 @@ It is.
 [01:05:34] Art Bell:  
 All right. Thank you very very much. That is a creepy story. It really is. Can you imagine being told not to do something by your daughter who could not possibly have known that you were doing it? Oh boy, that's creepy. All right, it's about that time. We'll pause here. No, wait a minute. I already did that, didn't I? Let's do this. There you go. Let's pause. It's Spooky Matter on Halloween night. It's solidly dark here now on the West Coast, as it should be.
 
-[01:07:54] Ross Mitchell:  
+[01:07:53] Ross Mitchell:  
 If you have a serious dark matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [01:08:04] Art Bell:  
@@ -1331,7 +1331,7 @@ Oops. Hello. Oh my. She got cut off. Oh Lord. Hey. All those bones. All those th
 [01:42:31] Art Bell:  
 That one sent the shivers.
 
-[01:43:34] Ross Mitchell:  
+[01:43:33] Ross Mitchell:  
 The Prime Directive disallows dark matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [01:43:48] Art Bell:  
@@ -1601,10 +1601,10 @@ Exactly. I mean, and you know Debbie's taking these photos, and she's not seeing
 [02:04:28] Art Bell:  
 Yeah, absolutely. I listen. I'm with you all the way. You might expect lights. You know orbs. I don't know. I've orbs have been said to be souls, and I don't know about that. Streaks of light, normal in photography, right? But one getting shoved by something, not at all normal. And number two, a man appearing in a photograph where there was no man. Really, really strange. All right, we'll break here. This is Spooky Matter on Halloween night. I'm Art Bell.
 
-[02:08:01] Ross Mitchell:  
+[02:07:55] Ross Mitchell:  
 You're listening to Spooky Matters with Art Bell. Tell your tale of terror now at 1-855-REAL-UFO. That's 855-732-5836.
 
-[02:08:10] Art Bell:  
+[02:08:09] Art Bell:  
 That's quite a laugh he's got, isn't it? All right, let's see who's been hanging. Colorado's been hanging. Hi, Darren.
 
 [02:08:18] Caller 20 (Darren):  
@@ -2081,7 +2081,7 @@ Yeah, and you know, I obviously lived. I don't know what that was. I went back d
 [02:56:06] Art Bell:  
 Right, I got you. Let me tell you what I think, and it's just what I think. It's not what I know. You were watching. You said a séance on television. You were watching somebody manipulate a Ouija board on TV, and this is just a wag. But listen, these things invite things to you, and it may well be that even on television, it does not matter if you're watching this kind of material, or I might add, listening to a program like the one you're listening to right now. That discussion of these things invites things to you that you might not want. Just a word of warning. But even through the TV, Ouija boards, séances-no, No, no, no, no. Not good. Maybe okay tonight, but otherwise not good.
 
-[02:58:38] Ross Mitchell:  
+[02:58:37] Ross Mitchell:  
 The Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [02:58:53] Art Bell:  

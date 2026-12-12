@@ -4,7 +4,7 @@
 **Guests:** Michael Sebastian, Nicole Sebastian  
 **Topics:** Night Terrors, Dreams  
 
-[00:01:35] Ross Mitchell:  
+[00:01:34] Ross Mitchell:  
 Want to take a ride? From the high desert and the Great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:48] Art Bell:  
@@ -18,7 +18,7 @@ If you're listening to this show right now on a computer, sitting on a desk some
 
 All right, coming up in a moment. Featured on A&E, E!, VH1, the Reverend Doctor Nicole and the Reverend Doctor Michael Sebastian M.A., A.B.D., a.k.a., the Dream Team, are co-founders of the Dream Team Celebrity Life Coaching, creators of the Trust Yourself System, and the Trust Yourself Therapy, as authors of count them four books, folks. Celebrity life coaches, dream experts, addictions therapist and behavioral sociologist, they deliver wise counsel, using traditional methods coupled with unique tools of dream, sound, synchronicity, intuition, and quantum physics for guidance and direction. So, coming up in just a few moments, we're going to talk with the dream team about, well, dreams, folks. Coming right up. I'm Art Bell.
 
-[00:14:59] Ross Mitchell:  
+[00:14:56] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:15:10] Art Bell:  
@@ -288,7 +288,7 @@ You go ahead, honey.
 [00:38:58] Art Bell:  
 Yeah, go ahead, honey. You know what? Here's a good place to take a break. Let's take a break, and we'll be back with the dream team, Nicole and Michael. Oh, it's like stumbling into the middle of a dream. Hey, everybody. I'm Art Bell, and this is Dark Matter, raging in the night.
 
-[00:40:58] Ross Mitchell:  
+[00:41:39] Ross Mitchell:  
 From the Kingdom of... do I really need to say it? This is Dark Matter, exclusively on Sirius XM Radio with Art Bell.
 
 [00:41:48] Art Bell:  
@@ -570,7 +570,7 @@ In the astral, yeah, you go to - astral police, put you in astral jail. It's not
 [01:08:53] Art Bell:  
 All right. On that note, we'll be right back. Nicole and Michael. I'm Art Bell, and this is Dark Matter, or not so dark.
 
-[01:11:07] Ross Mitchell:  
+[01:11:06] Ross Mitchell:  
 Something bad is happening out there. Fortunately, you're in here, surrounded by Dark Matter, with Art Bell.
 
 [01:11:14] Art Bell:  
@@ -774,7 +774,7 @@ One would think, but then again, if we look at it from the viewpoint of what I j
 [01:34:37] Art Bell:  
 Isn't that something? All right, we're at another break point, so hang loose, guys. We're talking to the dream team, Nicole and Michael, and they have written a number of books, some of which I'm sure you're going to be interested in. If you want to solve, well, whatever it is that that comes to you in a dream that you don't like, you're listening to Dark Matter in the night.
 
-[01:37:32] Ross Mitchell:  
+[01:37:30] Ross Mitchell:  
 If you have a serious dark matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [01:37:42] Art Bell:  
@@ -1089,7 +1089,7 @@ And you know, at that point, you can read it in a book, or if I tell you, you ca
 [02:00:44] Art Bell:  
 Ought to ask that of a guy named Matthew Alper. Hold tight, we're at a break point, and so that's exactly what we'll do. I want to remind you that I have a an announcement tomorrow night of some great significance that will come, I think, at the end of tomorrow night's program. And of course, tomorrow night is Spooky Matter, and that's when we're going to talk about ghosts. Oh my, are we going to talk about ghosts, all of you, from the high desert and the great American Southwest, this is Dark Matter.
 
-[02:03:37] Ross Mitchell:  
+[02:03:36] Ross Mitchell:  
 The SiriusXM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [02:03:53] Art Bell:  
@@ -1737,7 +1737,7 @@ Sometimes this would be my take on that if it were my dream. Sometimes in the dr
 [02:56:41] Art Bell:  
 It's a really good disguise. All right, hold it right there. We'll be right back. In the nighttime, in the dark, you're listening to Dark Matter. I'm Art Bell.
 
-[02:58:29] Ross Mitchell:  
+[02:58:27] Ross Mitchell:  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [02:58:39] Art Bell:  
@@ -2055,7 +2055,7 @@ Yeah, and I would agree. I would agree with that, Art. A lot of times it feels l
 [03:19:24] Art Bell:  
 Okay. All right. We're going to take a break. Our final break right here. Stay right where you are. And gee, I wonder if I wanted to do a show one night on trucking. You think we could get enough calls from truckers to do a show like that? I'll have to give that some thought. From the High Desert, the Great American Southwest. This is Dark Matter, proceeding, raging in the night.
 
-[03:21:49] Ross Mitchell:  
+[03:21:46] Ross Mitchell:  
 The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [03:21:58] Art Bell:  

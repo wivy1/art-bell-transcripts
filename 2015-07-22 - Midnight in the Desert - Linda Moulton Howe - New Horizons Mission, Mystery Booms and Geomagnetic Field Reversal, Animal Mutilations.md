@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you good morning, g
 
 And now I've got one just briefly to curl your blood. It certainly curled mine. If this doesn't do it, I don't know what will. Like thousands of everyday devices, from coffee makers, power plants, cars, increasingly everything is, we know now, connected to what? The internet. This enables drivers to stream music, watch videos, and use GPS. Even listen to this program, but it also exposes their cars and therefore the drivers as well to brace yourself, hackers. The hackers exploited a weak spot in something called UConnect. That's an internet-connected feature on about 471 Fiat Chrysler late-model automobiles, most of them in the U.S. Using a laptop computer and a burner phone, they were able to send a series of commands to the car. The UConnect computers are linked directly to the internet by Sprint's cellular network. The bottom line is, from wherever they care, with a laptop computer, they could do things like make your windshield wipers go, make the spray come up, confuse you, turn your radio on, change the station. But it gets worse. They can turn your engine off. Imagine that-75 miles an hour on the freeway. It gets worse if you're in reverse. They can take over your steering wheel. Good Lord! So that's the kind of world we live in right now, and that got me thinking. I am convinced, personally. I understand the big media didn't cover it, but I think that Anonymous took down Wall Street. No, they didn't report it. I know, but there were all kinds of legit messages up on the internet showing a message that came the night before from Anonymous saying, "Wall Street is going to have a difficult day tomorrow." So I've got a request. I want somebody from Anonymous. I want to interview somebody from Anonymous. Now I know this is a fraught with danger request, probably for me personally, but I want to interview somebody from Anonymous. I've seen a number of their statements on the internet. This is a really, really serious group of really serious people, and I don't know how we're going to accomplish it. I would assume Anonymous has the ability to probably A, disguise their voice, and B, disguise their origin. They could come in by computer. I'm a little concerned about that, or they could come in on the phone or through, you know, bounces or I don't know. But I'd like to get somebody from Anonymous. So if anybody can help me out with that, please do. I have- I'm Art Bell at `artbell.com`. You can send me a message, which I'll probably be afraid to respond to. Okay, so there is that. Now, very quickly, rules of the show: very quickly, no bad language, only one call per show. If you're able to do it, for heaven's sakes, put Skype on your phone, whatever kind of smartphone you've got, put it on your phone because that is a cool way to call the show. No, if you want to really sound good, that's that'll do the trick. Trust me. So everybody, stay right where you are because coming up in just a moment is Linda Moulton Howe, and she is going to have an awful lot to say. She's got so much cool stuff to talk about. You're not going to want to miss a minute of it. Stay right where you are. You, of course, are listening to Midnight in the Desert. I'm Art Bell, and we're just going to rock through the night with all kinds of scary information.
 
-[00:07:31] Art Bell:  
+[00:07:30] Art Bell:  
 Incarnation, and apparently some time before any incarnation, at 36 years, investigating this, really?
 
 [00:07:41] Linda Moulton Howe:  
@@ -104,7 +104,7 @@ The black belt. They think are these tholins, and the question about the whole t
 [00:26:09] Art Bell:  
 All right, hold tight, Linda. We'll be right back. Yes, where would the energy come from out that far, in that kind of temperature, minus 300 Fahrenheit. There's nothing that could do that, right? Or is there?
 
-[00:26:26] Leo Ashcraft:  
+[00:26:52] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. As automobile manufacturers add more and more special features to their cars, the systems that these vehicles rely on become more and more complex and also more and more vulnerable to outside tampering. Now, hundreds of thousands of vehicles produced by one major manufacturer are vulnerable to remote hacking that can take over critical systems like brakes, steering, and transmission. An ongoing investigation into the security of Chrysler vehicles bears some pretty startling conclusions. In a couple of weeks, security researchers will reveal the details of a zero-day exploit that affects some 471,000 cars. Put bluntly, hackers can take complete control of the cars from thousands of miles away. For now, owners of vehicles with the UConnect feature should install the update as soon as possible. The patch must be manually installed via USB stick or by dealership mechanics.
 
 Many researchers have come to the conclusion that human beings are not from Earth. After a balloon came back from a high altitude flight, it was covered with microscopic life forms that originated from space, fueling debate about whether life on Earth began here or elsewhere in space. Other scientists have argued that life originated on Mars due to a mineral found in Martian meteorites, a concept that is crucial for the genesis of life. Another experiment showed that amino acids could have arrived with comet impacts, suggesting life could be widespread in our solar system. A new book by American ecologist Dr. Ellis Silver: Humans Are Not from Earth, looks at things differently. The author argues that humans may not be natives to Earth and may have arrived separately from elsewhere. Silver provides arguments based on human physiology, suggesting that we have not evolved along with other life forms on Earth, but that we actually come from elsewhere in the universe, brought here by extraterrestrial beings tens of thousands of years ago. This is Dark Matter News.
@@ -113,7 +113,7 @@ Robotic surgery-it's on the rise as doctors look to make procedures less invasiv
 
 The search for intelligent life in the universe is getting an injection of resources, brains, and money from Silicon Valley. Tech investor Yuri Milner, alongside physicist Stephen Hawking and famed astrophysicist and cosmologist Lord Martin Rees, announced the Breakthrough Initiatives on Monday. Over the next 10 years, Milner will invest some $100 million. It will give scientists access to powerful technology, including some of the best telescopes in the world. Milner said that the idea is to bring a Silicon Valley type approach to the research. It'll be able to gather more data in a single day than any previous search gathered in an entire year. Its scope will include a million nearby stars, the galactic center, 100 nearby galaxies, and the entire plane of the Milky Way. All the data collected will be open to the public, and the hardware and open source software will be compatible with telescopes around the world, so other countries and researchers can join the research. Breakthrough Listen will team up with SETI@home, an existing platform of nine million computers that lets citizen scientists participate in the quest by donating spare computing power. I'm Leo Ashcraft for Dark Matter News.
 
-[00:31:28] Ross Mitchell:  
+[00:31:27] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD55. That's MITD55.
 
 [00:31:41] Art Bell:  
@@ -251,7 +251,7 @@ Well, it goes to the heart of agenda, and that's what I meant. If we knew the tr
 [00:50:34] Art Bell:  
 Right. Okay. Well, I think in the next hour, and we're coming toward a break, we'll move on. But boy, this has been absolutely fascinating stuff. You never fail us, Linda. Never, never, never. I too, by the way, have had some things happen to me that I cannot, and in some cases, will not discuss. Things that probably I should discuss, but I can't bring myself to do it. You and I need to get together sometime, have a little chat about all of this. All right, Linda. Linda Moulton Howe is my guest. Yes, there are a few things that I just don't talk about. How about the rest of you? Afraid to talk about an experience? Not surprised. I'm Art Bell, and this is Midnight.
 
-[00:52:27] Ross Mitchell:  
+[00:52:25] Ross Mitchell:  
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:45] Art Bell:  
@@ -329,7 +329,7 @@ That's all right. This is good. The first six months of 2014, the Swarm satellit
 [01:09:52] Art Bell:  
 So, in other words, we're way overdue, Linda. I'm also overdue for a break, so I have to do it. Stay right there for a moment. Way overdue for a pole flip, and the next question would be.
 
-[01:11:15] Ross Mitchell:  
+[01:11:14] Ross Mitchell:  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:11:27] Art Bell:  
@@ -367,7 +367,7 @@ This in Saturday, November 29, 2014, less than a year ago. There were booms hear
 [01:18:22] Art Bell:  
 That's incredible. All right, Linda, hold tight. We're at break. I've got to go, so we'll be right back. And we may be lucky. God, or somebody may be timing this just right because if we do get a pole flip, I'm a ham operator, and I know the sun is about to go into a period, perhaps a period of complete inactivity. Wouldn't that be a lucky break for us?
 
-[01:18:47] Leo Ashcraft:  
+[01:19:05] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A French teenager infected at birth with HIV has shown the ability to control levels of the infection in her body without being on antiviral treatment. The finding provides new hope that a functional cure for HIV, where the virus is brought down to low levels but not eradicated in the body, may one day be possible. The 18-year-old female, whose mother was HIV positive, was given antiviral treatment soon after birth, but stopped at age six and has since maintained undetectable levels of the virus in her blood, known as remission, for 12 years. This is the first time long-term remission has been shown in children or adolescents. The researchers believe there may be something unique in her biology that, combined with early treatment, enabled her to control the infection. But for now, the reasons remain a mystery.
 
 Four years after the disaster at Japan's Fukushima nuclear power plant, strange things are happening to the plants and animals there. Recent years have brought reports of deformed fruit and mutant butterflies, but the latest is a remarkable photo of a deformed daisy posted on Twitter. The photo was taken in a city which lies about 70 miles from Fukushima. A tweet describes how the daisies growing there have apparently been impacted by exposure to radiation since the March 2011 incident, which resulted in the meltdown of three of Fukushima's six reactors following a devastating tsunami. While one of the daisies grew up normally, one of them split into two stems to have two flowers connected to each other. Another having four stems of flower tied like a belt. The one with four stems grew up to be tied to each other, and it had the ring-shaped flower. The atmospheric dose is 0.5 microsieverts at one meter above the ground. This radiation dose is classified as safe for medium to long-term habitation. That no doubt played a part in the Japanese government's recent decision to allow more than 7,000 residents of a town near the Fukushima plant to return home four years after being evacuated. This is Dark Matter News.
@@ -376,7 +376,7 @@ Video of a handgun fired from a hovering drone into a wooded area has been poste
 
 The U.S. Geological Survey says the fault that produced a 4.0 magnitude earthquake in Fremont early Tuesday morning is expected to produce another major earthquake any day now, and the Bay Area residents should be prepared. The 2:41 a.m. earthquake on the border of Fremont and Union City occurred at the Hayward Fault at a depth of five miles. The quake caused some BART delays early Tuesday, but appears to have caused no major damage. At least 13 smaller quakes or aftershocks have been reported near the same location since 6:42 a.m. The largest of which was a 2.7 magnitude at 2:56 a.m. While damage from the quake was minimal, scientists warn that a much larger one is expected on the Hayward Fault, which extends from San Pablo Bay in the north to Fremont in the south and passes through the heavily populated areas including Berkeley, Oakland, Hayward, and Fremont. The last big earthquake on the fault, estimated to have a 6.8 magnitude, occurred in 1868. It killed about 30 people and caused extensive damage in the Bay Area, particularly in the city of Hayward, from which the fault derives its name. A research geophysicist with the United States Geological Survey says the population is now 100 times bigger in the East Bay, so we have many more people that may be impacted. The past five major earthquakes on the fault have been about 140 years apart, and now we're just at 147 years from the 1868 earthquake. The United States Geological Survey is urging residents to take steps to prepare for a major earthquake. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:14] Ross Mitchell:  
+[01:24:13] Ross Mitchell:  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:24:27] Art Bell:  
@@ -454,7 +454,7 @@ Well, the one thing that I think has been healthy in the appearance of this arti
 [01:43:27] Art Bell:  
 Hold it right there. Yes, I know about the earthquakes here, you feel it. The warnings.
 
-[01:44:08] Art Bell:  
+[01:44:07] Art Bell:  
 We've got to cover, for example, Linda. I guess you know I'm a real cat person, Linda.
 
 [01:44:17] Linda Moulton Howe:  
@@ -521,7 +521,7 @@ That was one metaphor for that one woman.
 [02:01:33] Art Bell:  
 It made me think of the Native Americans that when they kill an animal, you know I think they thank it and they thank the earth. Just something that occurred to me when you said that. Hold tight, Linda. We'll be right back. We've got to get to the phones. Actually, I'm sure lots of people have questions for you. What a presentation, Linda Moulton Howe.
 
-[02:03:16] Ross Mitchell:  
+[02:03:31] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:43] Art Bell:  
@@ -587,7 +587,7 @@ That became his science, sort of for science research, and then George Knapp wor
 [02:10:27] Art Bell:  
 All right, we've got to hold it right there. Caller, thank you, and Linda. Thank you. Welcome back in just very few moments. News coming up. I'm Art Bell, and you're listening to Midnight in the Desert. Stay right there.
 
-[02:10:41] Leo Ashcraft:  
+[02:11:04] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A creationist group in the United States has raised $20 million to reconstruct a full-scale working model of Noah's Ark, the ship that saved Noah and all the world's animals from a flood, in the Bible's Book of Genesis. The Kentucky-based Christianity-defending group Answers in Genesis is now two-thirds of the way to reaching its fundraising target of $29.5 million. All thanks to donations from thousands across the world who want to see its Ark Encounter project take sail. Answers in Genesis, a group that believes the world is around 6,000 years old, is basing the construction of the Ark on the dimensions provided in the Bible, Genesis 6, and in accordance with the sound established nautical engineering practices of that era.
 
 NASA has confirmed that the Earth will experience 15 days of total darkness between November 15 and November 29, 2015. The event, according to NASA, hasn't occurred in over one million years. So says the website NewsWatch 33. While the article seems legit and the NASA official cited in the article, Charles Bolden does work for NASA. According to Snopes, the website NewsWatch 33 is not a legitimate news outlet. Snopes says that NewsWatch 33 hoaxed social media users a number of times since its inception, falsely claiming supporters raised $4 million for the defense of Charleston shooting suspect Dylann Roof, that a girl was electrocuted by her iPhone earbuds, that Jay Z and Beyoncé purchased the rights to the Confederate flag, and that the government had impregnated inexpensive cigars with listening devices. The moral of the story: Be careful what you read while surfing the internet. This is Dark Matter News.
@@ -596,7 +596,7 @@ A caller to a popular conspiracy talk radio show out of Ozark, Alabama, which is
 
 You might think, with the vast reach of the Western world, there's no longer remains of any peoples unaware of the conveniences of modern society. We didn't look further than the Andaman Islands in the Bay of Bengal to disprove this notion, and they're one of the last uncontacted people on the Earth. Estimates on their population vary greatly, in large part due to the hostility expressed by the islanders. Counts range from as low as 40 to as high as 500. Contact efforts have been made by Indian officials many times in the last century, and none of them have ended well. All recent observations of the island have been made from a great distance, and as such, getting an accurate head count remains difficult. The Sentinelese people are hunter-gatherers and are thought to have directly descended from the first human populations to emerge from Africa and have probably lived in the Andaman Islands for up to 60,000 years. As hunter-gatherers, it goes without saying that this group doesn't have any agricultural capabilities. More interestingly, there's no evidence that the Sentinelese have controlled fire. They're about as primitive of a people as one might hope to find in 2015. But don't expect to visit this island paradise soon, as the inhabitants of this isolated, remote island kill all visitors on sight. I'm Leo Ashcraft for Dark Matter News.
 
-[02:15:38] Ross Mitchell:  
+[02:16:00] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:16:17] Art Bell:  
@@ -743,7 +743,7 @@ Hello.
 [02:29:41] Art Bell:  
 Hello. Hello. Go ahead. Speak. Hello on Skype. Going once. Going twice. I guess they're frozen. Gone. Oak Harbor, Washington. You're on with Linda. It's Midnight. Hi.
 
-[02:29:59] Caller 8:  
+[02:30:00] Caller 8:  
 Hi. Hello.
 
 [02:30:03] Art Bell:  
