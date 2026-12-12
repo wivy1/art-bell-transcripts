@@ -1483,13 +1483,19 @@ Well, I, I have figured out a way to defeat it. Even if they get it through, I k
 Okay.
 
 [01:42:42] Art Bell:  
-All right. Now the way they do this is with new high-speed computers. They don't actually have guys sitting there listening to conversations. What they do is they use computers and they look for keywords. The computer is searching for keywords in conversations, [passage omitted]
+All right. Now the way they do this is with new high-speed computers. They don't actually have guys sitting there listening to conversations. What they do is they use computers and they look for keywords. The computer is searching for keywords in conversations, like "kilo."
 
 [01:43:02] Caller 16 (Mark):  
-[passage omitted]
+Oh, okay.
 
 [01:43:03] Art Bell:  
-[passage omitted]
+Or "gun," or "bomb," or "explosion." And so, from now on, if they pass this, everybody in America during any normal conversation, right in the middle somewhere, just say, "Kilo, kilo, kilo," and they'll end up listening to so many conversations...
+
+[01:43:23] Caller 16 (Mark):  
+Uh-huh.
+
+[01:43:23] Art Bell:  
+That they'll just give up on the whole plan.
 
 [01:43:25] Caller 16 (Mark):  
 Oh, I heard on San Antonio station two. This is changing the subject, but there was another girl. She was thirteen. She was convicted today of, of suffocating two babies that she was babysitting.

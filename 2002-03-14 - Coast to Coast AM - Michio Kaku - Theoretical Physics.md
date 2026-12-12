@@ -94,10 +94,10 @@ They're probably dead planets. When we go into outer space in the future and vis
 When the When the Berlin Wall came down and the Soviet Union collapsed, we all went hooray, you know, and they moved the the doomsday clock back many minutes, and we thought it was all over. Well, gee, just the other day, the Bulletin of Atomic Scientists moved the clock forward an unprecedented two minutes in reaction to the 911 affair, what's going on in the Middle East, the war in Afghanistan, and the whole mess. So in this race right now, it seems like we've just taken about two steps to the rear.
 
 [00:11:06] Michio Kaku:  
-That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. [passage omitted]
+That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. There, for example, 4.4 pounds of highly enriched uranium that are missing from the Russian stockpile, and no matter how many times we ask the Russians to account for all their enriched uranium, there's four pounds of unaccounted-for enriched uranium that's missing.
 
 [00:11:32] Art Bell:  
-[passage omitted]
+Four pounds. Four pounds.
 
 [00:11:33] Michio Kaku:  
 Now that's not enough for an atomic bomb yet. [passage omitted] But it's not comforting knowing that weapons-grade materials now, not just ordinary reactor grade or hospital grade, but highly enriched uranium. Some of it is unaccounted for in in Russia.
@@ -106,7 +106,7 @@ Now that's not enough for an atomic bomb yet. [passage omitted] But it's not com
 There are even those who say there are actual bombs unaccounted for.
 
 [00:11:57] Michio Kaku:  
-Well, you know, I live in New York City, not that far from the World Trade Center. Right. And there was that blip in the news last month. [passage omitted] And that would really ruin my day if a ten kiloton nuclear bomb were to blow up in New York Harbor.
+Well, you know, I live in New York City, not that far from the World Trade Center. Right. And there was that blip in the news last month. Time magazine reported the fact that perhaps a ten-kiloton nuclear weapon could be smuggled into New York City, the same way that heroin comes into New York City. And that would really ruin my day if a ten kiloton nuclear bomb were to blow up in New York Harbor.
 
 [00:12:19] Art Bell:  
 Hundreds of thousands, ultimately, of deaths. Correct.
@@ -148,7 +148,7 @@ Sure, surely though, Doctor Doctor Teller must have made some kind of moral argu
 Well, you see, I'm a physicist, and we physicists are challenged by puzzles. And a hydrogen bomb, believe it or not, it's built like a watch. And
 
 [00:14:08] Michio Kaku:  
-[passage omitted]
+And the explosion takes place in stages, a microsecond by microsecond.
 
 [00:14:13] Art Bell:  
 Right.
@@ -1289,7 +1289,7 @@ Aha. Well, I guess there is some resemblance.
 [01:25:05] Art Bell:  
 There is, kind of, actually. Okay, onward we move. First-time caller line, you're on the air with Professor Kaku. Hello.
 
-[01:25:13] Caller 2:  
+[01:25:13] Caller 2 (Kara):  
 Yes, I'm Kara from Denver, listening on KHOW. I had a question about Tesla and Einstein. I understand from actually the After Dark newsletter that the the Tesla's unified field theory was placed in front of, or maybe they actually met. I'm not sure, in front of Einstein, and he could not understand it. He could not make heads or tails. And I wondered if you might be able to comment on that, Dr. Kaku.
 
 [01:25:45] Michio Kaku:  

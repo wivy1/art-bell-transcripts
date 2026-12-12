@@ -316,75 +316,75 @@ There, we're more on a conservative side than you know, a liberal side. It just 
 [00:46:56] Art Bell:  
 Well, let me let me give you my answer. I would give absolutely in this case not one word of advice. First time caller line, you're on the air. Hi.
 
-[00:47:06] Caller 5:  
-Hi, Art. This is Sam from Western Kentucky.
+[00:47:06] Caller 5 (Sam):  
+Hi, Art. This is Sam from Lexington Kentucky.
 
 [00:47:08] Art Bell:  
 Yes, sir.
 
-[00:47:09] Caller 5:  
+[00:47:09] Caller 5 (Sam):  
 Got a suggestion.
 
 [00:47:10] Art Bell:  
 All right.
 
-[00:47:11] Caller 5:  
+[00:47:11] Caller 5 (Sam):  
 Take a picture of Ghost, scan it, put it up on your BBS.
 
 [00:47:14] Art Bell:  
-I've I've already I've already done it. Great, great.
+I've already done it.
+
+[00:47:19] Caller 5 (Sam):  
+Great, great.
 
 [00:47:20] Art Bell:  
 Actually, you know the picture that I took? I'll tell you, this will strike everybody as horrendously egotistical, but it was just meant to be funny.
 
-Ghost is now, as I told you, on the bathroom floor, with a newspaper down in the in the cage with food food and water. So I went in and I put my foot on the cage and gave the fist of power sign, while my wife took a photograph. Maybe I'll put that one up on the on
+Ghost is now, as I told you, on the bathroom floor, with a newspaper down in the cage with food and water. So I went in and I put my foot on the cage and gave the fist of power sign, while my wife took a photograph. Maybe I'll put that one up on the... on the forum.
 
-[00:47:51] Unknown Speaker 2:  
-The floor. And
-
-[00:47:52] Caller 5:  
-Unfortunately, yes, the UN did lead our parade here in Lexington.
+[00:47:52] Caller 5 (Sam):  
+And unfortunately, yes, the UN did lead our parade here in Lexington.
 
 [00:47:56] Art Bell:  
 Oh, you're you you've got to be kidding.
 
-[00:47:59] Caller 5:  
+[00:47:59] Caller 5 (Sam):  
 No, sir, I'm not.
 
 [00:48:01] Art Bell:  
 What was the reception like?
 
-[00:48:04] Caller 5:  
+[00:48:04] Caller 5 (Sam):  
 I'll be honest with you. I worked third shift. I did not. By the time I got up, the parade was over, so I didn't really get to catch it. There was nothing about it on the evening news.
 
 [00:48:13] Art Bell:  
 That's totally disgusting. You know why didn't I hear about this last night? Darn it! I asked. I said, "Is it true?"
 
-[00:48:18] Caller 5:  
+[00:48:18] Caller 5 (Sam):  
 I tried.
 
 [00:48:19] Art Bell:  
 You tried. Yeah, I understand. So the UN led your Fourth of July celebration parade in Lexington, Kentucky.
 
-[00:48:27] Caller 5:  
+[00:48:27] Caller 5 (Sam):  
 The mayor figured she could kill two birds with one stone. Some kind of anniversary or something for the UN. She figured she could combine them both. I guess try to save the city a little money.
 
 [00:48:38] Art Bell:  
 I mean, you've got to be kidding!
 
-[00:48:40] Caller 5:  
+[00:48:40] Caller 5 (Sam):  
 No, sir, I'm not. I wish I were.
 
 [00:48:46] Art Bell:  
 You know, I wonder if they'll want to change the name of the day eventually to International Day, maybe. How about that Independence Day, International Day? That day sort of kind rolls right off tongue, same way there. Independence Day, International Day.
 
-[00:49:02] Caller 5:  
+[00:49:02] Caller 5 (Sam):  
 I'd like to make an apology. I've had trouble connecting to your BBS, and I heard you make a statement the other day about it might be your comm software.
 
 [00:49:11] Art Bell:  
 Yes.
 
-[00:49:12] Caller 5:  
+[00:49:12] Caller 5 (Sam):  
 And I said to myself, "Ah, he's full of it." Well, I tried, and I can connect.
 
 [00:49:17] Art Bell:  
@@ -853,7 +853,7 @@ Hey, listen. If there's anybody, one of the FCC people out there, yes, I know yo
 East of the Rockies, you're on the air. Hi.
 
 [01:21:27] Caller 13:  
-Hi, I'm Cedar Spring, Texas.
+Hi, Art. Cedar Spring, Texas.
 
 [01:21:28] Art Bell:  
 Yes, sir.
@@ -1359,7 +1359,7 @@ I've got a story on immigration. O.J., the trial gets going again tomorrow, and 
 
 I was talking about Blue Tip matches yesterday morning, and this fellow Gunner, he calls himself in Palm Desert, sends the following: Art, a Blue Tip match story. When I was eight, eight years of age, [passage omitted] in an attempt to make a homemade rocket sled.
 
-Our home had hardwood floors and a very long hallway. [passage omitted] The result exceeded my wildest imagination. Fire shot out [passage omitted] a good ten feet, accompanied by copious acrid smoke. Unfortunately, the vehicle lacked control and crashed soon after takeoff. After the crash, it sat there madly spinning, shooting fire out the nozzle. The damn thing nearly burnt the house down. Wanted to share it with you. Gunner, Palm Desert.
+Our home had hardwood floors and a very long hallway. [passage omitted] The result exceeded my wildest imagination. Fire shot out the end of the Coke bottle a good ten feet, accompanied by copious acrid smoke. Unfortunately, the vehicle lacked control and crashed soon after takeoff. After the crash, it sat there madly spinning, shooting fire out the nozzle. The damn thing nearly burnt the house down. Wanted to share it with you. Gunner, Palm Desert.
 
 It's a man after my own heart. Hardwood floor, huh? Oh boy. So back to the phones. East of the Rockies, you're on the air. Hi.
 
@@ -1912,16 +1912,10 @@ And let's see. The UFO investigating group in San Diego, or Ryan, is investigati
 Oh yes.
 
 [03:08:11] Caller 27:  
-There have been some reports of balloons being sent up with candles, sort of as a joke. But this group here says, "No, it wasn't anything like that."
-
-[03:08:24] Unknown Speaker 4:  
-You
-
-[03:08:24] Caller 27:  
-Know,
+There have been some reports of balloons being sent up with candles, sort of as a joke. But this group here says, "No, it wasn't anything like that." And...
 
 [03:08:24] Art Bell:  
-You know what I always thought would be cool if you wanted to hoax it. You get a - you get a big balloon. You can buy them; they're industrial balloons, and you fill it up, and below it you hang a battery operated strobe light.
+You know, you know what I always thought would be cool if you wanted to hoax it. You get a - you get a big balloon. You can buy them; they're industrial balloons, and you fill it up, and below it you hang a battery operated strobe light.
 
 [03:08:40] Caller 27:  
 Oh,

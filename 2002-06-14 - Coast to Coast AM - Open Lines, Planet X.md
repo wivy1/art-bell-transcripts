@@ -2007,7 +2007,7 @@ You'd shoot them.
 Well, yeah, I mean, you would do that in war.
 
 [02:01:48] Art Bell:  
-[passage omitted] Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
+Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
 
 [02:02:04] Caller 27 (Natalie):  
 And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
@@ -2717,19 +2717,28 @@ This is Kathy calling from somewhere in Arkansas, listening on XM Radio.
 XM, all right.
 
 [02:37:15] Caller 37 (Kathy):  
-Yeah. Godsend to be able to listen to you all the time. First of all, my husband had the idea [passage omitted]
+Yeah. Godsend to be able to listen to you all the time. First of all, my husband had the idea that we'd wait for the government to come out of the bunkers...
+
+[02:37:26] Art Bell:  
+Huh. Yeah.
 
 [02:37:26] Caller 37 (Kathy):  
 And then take them out.
 
-[02:37:28] Unknown Speaker 12:  
+[02:37:28] Art Bell:  
 Yeah.
 
 [02:37:28] Caller 37 (Kathy):  
-Frankly, I think they'll have seals in there, so I don't really think that we would be able to do that.
+Frankly, I think they'll have SEALs in there, so I don't really think that we would be able to do that. But...
 
 [02:37:35] Art Bell:  
-[passage omitted]
+Well, wouldn't it be easier to, like, seal them in? I mean, you know...
+
+[02:37:40] Caller 37 (Kathy):  
+Yeah, I think it would. I think it would.
+
+[02:37:42] Art Bell:  
+Maybe put a big boulder in front of their door or something?
 
 [02:37:45] Caller 37 (Kathy):  
 Yeah, that would probably work. I'd try to convince my family first of all that it was real. If I became convinced, give them the option to join my husband and myself out on the ten acres we own on pretty high ground in Missouri to try to survive the situation. Probably the next thing I do is try to find David in Bullhead City and take him out. And

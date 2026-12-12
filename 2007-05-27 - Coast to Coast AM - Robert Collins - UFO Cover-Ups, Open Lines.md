@@ -345,7 +345,7 @@ My name is Kim. I'm in Florida, and you asked how that we would end the sufferin
 Yes.
 
 [00:33:38] Caller 10 (Kim):  
-Well, this I'm serious. This is what I would do. [passage omitted]
+Well, this I'm serious. This is what I would do. I would put Bush, Cheney, the Israeli Ariel Sharon, his agents Wolfowitz, Richard Perle, and Feith in straitjackets. I would load them onto a cargo plane, fly them to Iraq, and push them out over Baghdad.
 
 [00:33:58] Art Bell:  
 This this whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the the straightjackets was kind of a macabre touch. First time caller line, you're on the air. Hello.
@@ -951,7 +951,13 @@ Well, TA TA 49 is the was the original facility that was the called the what the
 Right?
 
 [01:07:33] Robert Collins:  
-And then there were there's a few other locations, but we don't know a whole lot about them. And one of them is in what's TA. I can't remember that one. Was that TA TA forty? But yeah, was TA forty. [passage omitted]
+And then there were there's a few other locations, but we don't know a whole lot about them. And one of them is in what's TA. I can't remember that one. Was that TA TA forty? But yeah, was TA forty. TA-40 is now the alternate entryway into TA-49.
+
+[01:08:01] Art Bell:  
+Huh.
+
+[01:08:02] Robert Collins:  
+Because in TA-49, they closed up that entryway back in around 2001 because of all the security leaks.
 
 [01:08:09] Art Bell:  
 What was there that you know of?
@@ -969,7 +975,7 @@ I have never been in that facility, but Rick has, and I understand.
 What does what does Rick say?
 
 [01:08:23] Robert Collins:  
-Well, it's pretty huge. There was and there's a they always use front organizations to hide what they're really trying to do in some places, and that's that's normally designated as the munitions testing area. [passage omitted] And he said the underground facility there, which is which we we we call the Dulce Complex, was pretty extensive.
+Well, it's pretty huge. There was and there's a they always use front organizations to hide what they're really trying to do in some places, and that's that's normally designated as the munitions testing area. But then, in a certain building, you'd walk into and you'd go to a certain elevator, and this elevator was behind a vault door, and they'd have to open the vault door up before you could go in the elevator. And this elevator would go down around five stories or so, and it would open up on the bottom. And he said the underground facility there, which is which we we we call the Dulce Complex, was pretty extensive.
 
 [01:09:06] Art Bell:  
 And what did he see?
@@ -2010,7 +2016,7 @@ How you doing?
 Fine.
 
 [02:11:44] Caller 30 (Sean):  
-I'm fine. Go ahead.
+I'm sorry, go ahead.
 
 [02:11:46] Art Bell:  
 I said fine.

@@ -323,16 +323,16 @@ In my opinion, I'm not sure he ought to be qualified in either case. I mean, tha
 Right.
 
 [00:34:12] Art Bell:  
-And he might be telling the absolute honest God's truth, but then again, he might not. And and so, well, I want a signed document. See, this is life we're talking
+And he might be telling the absolute honest God's truth, but then again, he might not. And so...
 
-[00:34:22] Unknown Speaker 3:  
-About. Right.
+[00:34:19] Caller 7 (Paul):  
+Well...
 
-[00:34:22] Art Bell:  
-Well,
+[00:34:19] Art Bell:  
+I want a signed document. See, this is life we're talking about. So...
 
 [00:34:22] Caller 7 (Paul):  
-The thing is, if he came forward and had said she told me that she didn't want to live under these circumstances, I'd have a lot easier time with that.
+Right. Well, the thing is, if he came forward and had said she told me that she didn't want to live under these circumstances, I'd have a lot easier time with that.
 
 [00:34:31] Art Bell:  
 I I wouldn't.
@@ -416,13 +416,10 @@ Is
 The pilot.
 
 [00:36:55] Art Bell:  
-All right,
-
-[00:36:56] Unknown Speaker 4:  
-This is
+All right.
 
 [00:36:56] Caller 9 (Joe):  
-Gonna die now.
+This is gonna die now.
 
 [00:36:57] Art Bell:  
 Okay. Off, off, Joe. There we go. Off. Okay, go ahead. All right. Okay, go.
@@ -508,26 +505,26 @@ Yes,
 [00:39:20] Caller 11:  
 They have no control over how they're killed. And I was thinking, even if she had signed something, and they were just going to take away her feeding tube and not give her any water,
 
-[00:39:33] Unknown Speaker 5:  
-That
-
 [00:39:33] Art Bell:  
-Is
+Mm-hmm.
 
 [00:39:34] Caller 11:  
-A very terrible way to die.
+That is a very terrible way to die.
 
 [00:39:36] Art Bell:  
 No, it's not.
 
 [00:39:38] Caller 11:  
-I I went on a fast for 18
-
-[00:39:40] Unknown Speaker 6:  
-Days.
+I went on a fast for 18 days.
 
 [00:39:41] Art Bell:  
-It may be a terrible way for a conscious person to die, but I
+It may be a terrible way for a conscious person to die...
+
+[00:39:42] Caller 11:  
+And it was... It was...
+
+[00:39:44] Art Bell:  
+But...
 
 [00:39:45] Caller 11:  
 I had water to drink, but no food, and the the water aspect. When I ever I failed to drink water, there was great suffering that started to happen. Lots of physical pain,
@@ -550,14 +547,11 @@ Okay, I I agree with you. I agree.
 [00:40:17] Caller 11:  
 Yeah, we should have the right to be euthanized in a
 
-[00:40:20] Unknown Speaker 7:  
-I
-
 [00:40:21] Art Bell:  
-Agree
+I agree.
 
 [00:40:21] Caller 11:  
-Humanistic way. The way we do is a small animal.
+Humanistic way, the way we do with small animals.
 
 [00:40:25] Art Bell:  
 Right, big syringe full of morphine. Good night. Whatever you know, sure. I think I agree with that. We have the right to dictate how it goes. There's way too much suffering that goes on. I think I disagree with the young lady in terms of, you know, doctors have said that slow that starvation like that is not as bad as it sounds. Perhaps for a fully conscious person it would be horrible, but for somebody already essentially out, they do say she's in a vegetative state. I, you know, that's arguable, I guess, but I don't think it's that horrible. But personally, I agree with the young lady. I mean, why not dictate the way you're going to go? If if you're going to dictate that you don't want to stay in that condition, then one quick shot, whatever. Maybe that's a better way. This way, I don't know. It's easier for everybody, right? If they simply remove the feeding tube, then nobody has to take a positive action. Nobody has to fill a syringe with something and actually step forward and do it. So maybe it makes it easier. Instead of giving something, you simply take something a little extra away, and that ends life. Some world. First time caller line. You're on the air. Hi. Hello. Going once. Going twice. Go on. Wild card line. You're on the air. Hi.
@@ -575,13 +569,10 @@ Yeah. National Public Radio reported on the Spirit Rover resurrection, and they 
 How about that?
 
 [00:42:17] Caller 12:  
-Yeah, that was on National Public Radio. Oh, I ran into Bob Dean at the Laughlin UFO Congress a couple weeks ago. He'd love to debate Richard C. Hoagland on past and present life on Mars. Wouldn't that be fun? Making Richard C. Hoagland a conservative.
-
-[00:42:30] Unknown Speaker 8:  
-I
+Yeah, that was on National Public Radio. Oh, I ran into Bob Dean at the Laughlin UFO Congress a couple weeks ago. He'd love to debate Richard C. Hoagland on past and present life on Mars. Wouldn't that be fun making Richard Hoagland a conservative?
 
 [00:42:33] Art Bell:  
-Don't know. Sounds like it might be a fun debate, though. That's for sure. And I'm all for going to Mars. In fact, I consider it suspicious. How's that for a word? Actually, I consider it suspicious that we have not been back to the moon. What do you think? Isn't it a little suspicious? Look how long it's been. We haven't been back to the moon with a man. We haven't gone to Mars. We haven't done a damn thing since we got to Mars. It's almost suspicious. I mean, what did we find that we don't want to go back and have to deal with? How's that for a possible conspiracy theory? That we saw something or another up there that scared the the lunar ambition right out of us. This is Coast to Coast AM. I'm Art Bell.
+I don't know. Sounds like it might be a fun debate, though. That's for sure. And I'm all for going to Mars. In fact, I consider it suspicious. How's that for a word? Actually, I consider it suspicious that we have not been back to the moon. What do you think? Isn't it a little suspicious? Look how long it's been. We haven't been back to the moon with a man. We haven't gone to Mars. We haven't done a damn thing since we got to Mars. It's almost suspicious. I mean, what did we find that we don't want to go back and have to deal with? How's that for a possible conspiracy theory? That we saw something or another up there that scared the the lunar ambition right out of us. This is Coast to Coast AM. I'm Art Bell.
 
 [00:43:30] Unknown Speaker 9:  
 Foolish people. I never dreamed that I'd meet somebody like you. And I never
@@ -680,13 +671,13 @@ No, I think that's we're really taken to task for that, and that's not what we s
 But if there if there is other intelligent life, it like us is going to be trying to contact others at some point in its development, wouldn't you think?
 
 [00:50:17] Peter Ward:  
-I would think so, unless, of course, it's an underwater intelligence. And the problem with being underwater is there's no electronics,
+I would think so, unless, of course, it's an underwater intelligence. And the problem with being underwater is there's no electronics.
 
-[00:50:23] Unknown Speaker 14:  
-And
+[00:50:23] Art Bell:  
+Yeah.
 
 [00:50:24] Peter Ward:  
-Therefore you would have no way of sending radio beams or picking them up, and have therefore no appreciation of anything else out there.
+And therefore you would have no way of sending radio beams or picking them up, and have therefore no appreciation of anything else out there.
 
 [00:50:32] Art Bell:  
 All right, let's talk a little bit about extinction. What is the so-called Great Dying?
@@ -694,11 +685,11 @@ All right, let's talk a little bit about extinction. What is the so-called Great
 [00:50:40] Peter Ward:  
 Well, really, it ties right back into this whole idea of of life in space. I began my work and my career looking at mass extinctions. I started my work looking at what killed the dinosaurs, which was certainly an asteroid, and then went back to an even bigger extinction, 250 million years ago, about 90 percent of all species die out. So if the dinosaurs died in fire and brimstone from an asteroid, surely a bigger extinction was just a bigger asteroid. And many of us in this business went out expecting that, and to our surprise, could find no evidence of asteroid collision at all in the rocks of that age.
 
-[00:51:19] Unknown Speaker 9:  
-So
+[00:51:19] Art Bell:  
+Hmm.
 
-[00:51:19] Peter Ward:  
-Other explanations had to be sought for. And to give the sort of the life in space bent, the great dying was as close as our planet has come to the extinction of all life. I mean, we really had a terrible, terrible depression of the diversity on planet Earth. And once you start asking,
+[00:51:20] Peter Ward:  
+So other explanations had to be sought for. And to give the sort of the life in space bent, the great dying was as close as our planet has come to the extinction of all life. I mean, we really had a terrible, terrible depression of the diversity on planet Earth. And once you start asking,
 
 [00:51:38] Art Bell:  
 When was that?
@@ -871,20 +862,14 @@ So in 20 years, methane converts to CO2. It goes from CH4 to CO2. It takes up ox
 [00:57:41] Art Bell:  
 Peter, what could trigger a methane release? How how can we imagine that might occur?
 
-[00:57:46] Unknown Speaker 15:  
-The
-
 [00:57:46] Peter Ward:  
-Scariest scenario comes from a guy at Northwestern, a chemical engineer named Gregory Ryskin, and he's written two papers. The scientific publications, the normal mainstream scientific publications, wouldn't publish them, although I thought they were pretty good science. I saw them at pre-publications. This this ought to be published. He has suggested that there's enough methane in the Black Sea that could come out of solution as a big bubble,
+The scariest scenario comes from a guy at Northwestern, a chemical engineer named Gregory Ryskin, and he's written two papers. The scientific publications, the normal mainstream scientific publications, wouldn't publish them, although I thought they were pretty good science. I saw them at pre-publications. This this ought to be published. He has suggested that there's enough methane in the Black Sea that could come out of solution as a big bubble,
 
 [00:58:13] Art Bell:  
-Right?
-
-[00:58:13] Unknown Speaker 16:  
-And
+Right.
 
 [00:58:13] Peter Ward:  
-His point is, if it comes out as a bubble and then it's struck by lightning, methane of course is natural gas. It explodes in the atmosphere, and so he had a sort of tongue in cheek, but maybe not, saying that he could envision China disappearing in an instant.
+And his point is, if it comes out as a bubble and then it's struck by lightning, methane of course is natural gas. It explodes in the atmosphere, and so he had a sort of tongue in cheek, but maybe not, saying that he could envision China disappearing in an instant.
 
 [00:58:30] Art Bell:  
 That'd be like a fuel air bomb.
@@ -926,13 +911,13 @@ Well, sort of the just even the global warming aspects of it would be so catastr
 Right.
 
 [01:00:51] Peter Ward:  
-If we have a methane explosion or a methane change of climate, what you see very quickly now is is changing crop yield.
+If we have a methane explosion or a methane change of climate, what you see very quickly now is changing crop yield.
 
-[01:00:59] Unknown Speaker 17:  
-I
+[01:00:59] Art Bell:  
+Huh.
 
 [01:01:00] Peter Ward:  
-Mean, we're we're seeing it right now. Washington State is looking at this drought, and we're going to have a tremendous reduction. You guys, with all that rain, doesn't do any good in the desert. I mean, nobody's growing crops down in Southern Arizona and Nevada.
+I mean, we're seeing it right now. Washington State is looking at this drought, and we're going to have a tremendous reduction. You guys, with all that rain, doesn't do any good in the desert. I mean, nobody's growing crops down in Southern Arizona and Nevada.
 
 [01:01:13] Art Bell:  
 Not yet.
@@ -961,14 +946,8 @@ And his bottom line is that we will have a thousand parts per million carbon dio
 [01:03:00] Art Bell:  
 In a hundred years.
 
-[01:03:01] Unknown Speaker 18:  
-Hundred
-
 [01:03:01] Peter Ward:  
-Years, we're looking at a world warm enough. The Washington State has palm trees and crocodiles, and I don't mind palm trees and crocodiles. But here's what I really mind: I don't want malaria, dengue fever, Ebola, and all the other goodies that the tropics have. That's that's the whirlwind that we
-
-[01:03:19] Unknown Speaker 19:  
-Reap.
+Hundred years, we're looking at a world warm enough that Washington State has palm trees and crocodiles, and I don't mind palm trees and crocodiles. But here's what I really mind: I don't want malaria, dengue fever, Ebola, and all the other goodies that the tropics have. That's the whirlwind that we reap.
 
 [01:03:19] Art Bell:  
 Yes, and in a hundred years, let's move north a little bit into Canada and the Yukon and Alaska. What's that going to look like in a hundred years?
@@ -1078,11 +1057,11 @@ Do you project this scenario to the universe in general? In other words, when we
 [01:13:36] Peter Ward:  
 Well, I actually just gave a lecture on what causes mass extinctions, and on the PowerPoint that I use, I have right at the bottom, the general cause of mass extinction would be the rise of intelligent life. I think any time life gets intelligence, you get pointed elbows, so to speak, and I think you do dastardly things to your planet. So we're not evil in being alone in this. My my suspicion is that every time a species goes from sort of non-technology to technology, a whole lot of other species die at the same time.
 
-[01:14:07] Unknown Speaker 9:  
-So
+[01:14:07] Art Bell:  
+Hmm.
 
-[01:14:07] Peter Ward:  
-I think what we're doing probably isn't unique in terms of cycles of dying. I don't I don't think we're going to exterminate ourselves. I just think things are going to get miserable.
+[01:14:08] Peter Ward:  
+So I think what we're doing probably isn't unique in terms of cycles of dying. I don't I don't think we're going to exterminate ourselves. I just think things are going to get miserable.
 
 [01:14:18] Art Bell:  
 Miserable, right? But but but enough of a cycle that it would depress a planet from the ability to go look for others, or perhaps develop past a certain point. These mass extinctions would stop that making alien life contacting us all the the less possible or probable.
@@ -1280,13 +1259,10 @@ You know his predictions get so dire, and then he just gets quiet. John John Lea
 Well, we did get through that. You know, there was no no Russian Holocaust.
 
 [01:26:39] Art Bell:  
-All right, hold on. I'm going to play a love song right in the middle of all of this. A simple love song from the High Desert in the middle of the night. I'm Art Bell. My guest is a scientist, Peter Ward, and the words well, the words are kind of dire. You
-
-[01:26:59] Unknown Speaker 9:  
-Think writing
+All right, hold on. I'm going to play a love song right in the middle of all of this. A simple love song from the High Desert in the middle of the night. I'm Art Bell. My guest is a scientist, Peter Ward, and the words well, the words are kind of dire.
 
 [01:27:03] Ross Mitchell:  
-With the After Dark newsletter. Subscribe by calling one eight eight eight seven two seven fifty five zero five.
+Get it in writing with the After Dark newsletter. Subscribe by calling one eight eight eight seven two seven fifty five zero five.
 
 [01:28:29] Ross Mitchell:  
 To talk with Art Bell, call the Wild Card line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
@@ -1301,16 +1277,13 @@ Well, that's a really interesting question that we in the scientific world are w
 But but what if they have? I mean, what if they're not already in in essence accepting what it is you've said tonight, and concluded that we really can't do all that much about it. So why turn the economy upside down? Might as well keep the roses around to smell for as long as we can, since it's going to happen anyway.
 
 [01:31:02] Peter Ward:  
-Could be. I mean, that very well could be the point they're taking. They certainly took that point of view about drilling up in the Arctic. I think their point was they're realizing the gasoline prices are going to go through the roof,
+Could be. I mean, that very well could be the point they're taking. They certainly took that point of view about drilling up in the Arctic. I think their point was they're realizing the gasoline prices are going to go through the roof.
 
-[01:31:12] Unknown Speaker 9:  
-And
-
-[01:31:13] Unknown Speaker 23:  
-The
+[01:31:13] Art Bell:  
+Yes.
 
 [01:31:13] Peter Ward:  
-Funny said we're going to get less flak over killing a lot of Arctic wildlife than we are about three dollar a gallon gasoline. So there is certainly a cynical, realpolitik that seems to have taken hold there.
+And they finally said we're going to get less flak over killing a lot of Arctic wildlife than we are about three dollar a gallon gasoline. So there is certainly a cynical, realpolitik that seems to have taken hold there.
 
 [01:31:23] Art Bell:  
 Let me be fair here. I'm not sure that we killed very much Arctic wildlife with the Prudhoe Bay adventure, in fact, actually the the evidence is somewhat to the contrary. Unless that's all oil company hoo-ha, but I mean, you hear about the caribou mating near the warm, you know, pipeline and all the rest of this stuff. That the pipeline never hurt the hair on the head of anything.
@@ -1322,13 +1295,13 @@ Well, you do hear about the twenty million extra caribou, and I've seen all that
 What it is, propaganda?
 
 [01:31:54] Peter Ward:  
-Well, again, the people I talk to up there say that near the pipeline, an awful lot of of what has happened to that landscape is is frightening compared to what it used to be, its native state. And I guess it's really, do you appreciate wildlife and local ecosystems, or do you appreciate it when we go in and use them to our advantage,
+Well, again, the people I talk to up there say that near the pipeline, an awful lot of of what has happened to that landscape is is frightening compared to what it used to be, its native state. And I guess it's really, do you appreciate wildlife and local ecosystems, or do you appreciate it when we go in and use them to our advantage, and I...
 
-[01:32:16] Unknown Speaker 24:  
-And
+[01:32:17] Art Bell:  
+Hmm.
 
-[01:32:17] Peter Ward:  
-It's a tough call.
+[01:32:18] Peter Ward:  
+You know, it's a tough call.
 
 [01:32:18] Art Bell:  
 It's a tough call. What about ANWR?
@@ -1378,17 +1351,17 @@ Well, you're yeah, but you're taking me back to politicians here. When I'm askin
 [01:36:23] Peter Ward:  
 Well, I don't think you actually need a new energy source. I think all the energy sources that we have around us are going to be sufficient. The first thing you would do is go back to nuclear energy and make it safe. If we brought in, I think, some really good twenty-first, twenty-second century solutions to the reactor situation,
 
-[01:36:42] Unknown Speaker 9:  
-You
+[01:36:42] Art Bell:  
+Yeah.
 
 [01:36:42] Peter Ward:  
-Could shut down all the coal-fired plants. An awful lot of my friends in industry think we have to do just that. We have to go nuclear. That's certainly an almost unlimited source of energy right off the bat. There,
+You could shut down all the coal-fired plants. An awful lot of my friends in industry think we have to do just that. We have to go nuclear. That's certainly an almost unlimited source of energy right off the bat there.
 
-[01:36:53] Unknown Speaker 9:  
-It's
+[01:36:53] Art Bell:  
+Hmm.
 
 [01:36:53] Peter Ward:  
-Much less dangerous if you can take care of the containment and can take care of the waste issues.
+It's much less dangerous if you can take care of the containment and can take care of the waste issues.
 
 [01:37:01] Art Bell:  
 Ah, the waste issues. Yes, there was just a story this last week that some scientist lied about Yucca Mountain, that that place very adjacent to where I live. As a matter of fact,
@@ -1400,10 +1373,10 @@ I saw that. Well, I'm
 Did you about about the possibility of all this getting into the water table? It seems like a very serious place to tell a lie.
 
 [01:37:20] Peter Ward:  
-It is. Well, the
+It is. Well, the...
 
-[01:37:21] Unknown Speaker 25:  
-Very
+[01:37:21] Art Bell:  
+Very.
 
 [01:37:22] Peter Ward:  
 Going out at Hanford, we've got it right next to the Columbia River, and plutonium is moving into the water table there. So, I mean, that's no surprise that these are government scientists, of course. Lies.
@@ -1454,22 +1427,25 @@ I just suspect that the trauma coming out of that, where you say you lose tens o
 Well, let's hope it doesn't. That's certainly one of the things threatened right now, and you can be absolutely sure that if those who want us dead could get their hands on one of these things, that's they would use it that way or in some equally dramatic, traumatic way. No question about it, right?
 
 [01:41:02] Peter Ward:  
-Yeah, I suspect that they would if they could get it. And to me, that's the greatest single fear. [passage omitted]
+Yeah, I suspect that they would if they could get it. And to me, that's the greatest single fear. We live... Where I live in Seattle is a port town. We have these containers coming in
+
+[01:41:10] Art Bell:  
+Sure.
+
+[01:41:10] Peter Ward:  
+All the time.
 
 [01:41:11] Art Bell:  
-All the time,
+All the time.
 
 [01:41:12] Peter Ward:  
-[passage omitted] This was about five or six years ago, and these people are nuts.
+And this is a target. We know they already tried to blow up the Space Needle. This was about five or six years ago, and these people are nuts.
 
 [01:41:20] Art Bell:  
-Well, then let's look at proliferation for a moment. Peter, is that something you know anything at all about? We're pressuring
+Well, then let's look at proliferation for a moment. Peter, is that something you know anything at all about? We're pressuring...
 
-[01:41:29] Unknown Speaker 26:  
-Proliferation.
-
-[01:41:30] Peter Ward:  
-I just know what I read, which is just probably the same stuff you do.
+[01:41:29] Peter Ward:  
+Proliferation? I just know what I read, which is just probably the same stuff you do.
 
 [01:41:34] Art Bell:  
 Uh huh. We're pressuring North Korea right now to give it up. Doesn't seem likely they're going to do so. Iran is working very hard on a nuclear weapon. I don't know what what stage they are, and who knows what other countries are doing it. Inevitable, almost.
@@ -1481,13 +1457,10 @@ I don't think so. I don't think it has to be inevitable. But I think again, the 
 Well, they are. I remember the last gas crisis? I went through that, and it was a little hiccup compared to what could happen. Well, we are how dependent on foreign oil are we now?
 
 [01:42:55] Peter Ward:  
-Oh, hugely! About half of the oil that's coming into my neck of the woods, at least, is Middle
+Oh, hugely! About half of the oil that's coming into my neck of the woods, at least, is Mideast oil.
 
 [01:43:01] Art Bell:  
-East
-
-[01:43:01] Unknown Speaker 27:  
-Oil. Half.
+Half.
 
 [01:43:01] Peter Ward:  
 So it's probably in some areas even more. It's a gigantic problem, and I think it it pushes all of the foreign policy aspects about the Middle East are just
@@ -1519,11 +1492,8 @@ Well, that could be an event, but I think a much bigger event is going to be cli
 [01:45:29] Art Bell:  
 No, no, that's all right.
 
-[01:45:30] Unknown Speaker 28:  
-It
-
 [01:45:30] Peter Ward:  
-All comes back to that. And I think the event that is going to really finally have to wake everybody up will be American agricultural production dropping drastically. You know, in spite of everything else, we're still the major powerhouse for agriculture. Everybody eats, and if we start having a huge drop in farm productivity, and this could easily be spurred by let's let's continue the drought system we have now and lock it in permanently, and let's make the entire Midwest, which is our richest grain belt, let's just dry it out as we did in the Dust Bowl years. Then we certainly didn't have any sort of policies that could stop all that erosion from taking place. Now we're in much better shape, but let's face it: if you stop rainfall to the middle part of the United States,
+It all comes back to that. And I think the event that is going to really finally have to wake everybody up will be American agricultural production dropping drastically. You know, in spite of everything else, we're still the major powerhouse for agriculture. Everybody eats, and if we start having a huge drop in farm productivity, and this could easily be spurred by let's let's continue the drought system we have now and lock it in permanently, and let's make the entire Midwest, which is our richest grain belt, let's just dry it out as we did in the Dust Bowl years. Then we certainly didn't have any sort of policies that could stop all that erosion from taking place. Now we're in much better shape, but let's face it: if you stop rainfall to the middle part of the United States,
 
 [01:46:15] Art Bell:  
 Yes,
@@ -1576,11 +1546,8 @@ Talk
 [01:50:28] Ross Mitchell:  
 With Art Bell, call the Wildcard line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three.
 
-[01:51:01] Unknown Speaker 29:  
-Yeah, me
-
 [01:51:20] Art Bell:  
-Too. Sometimes this this piece of bumper music is just the right thing at just the right time. My guest is Peter Ward, and he'll be right back. Peter Ward, my guest, has a brand new book. It's called Gorgon. Oh, there's a title for you, Gorgon, and you ought to see the monster that is depicted right below. Well, it seems like the moon's up there. Where's that Earth? No, I think it's a moon. And then there's this horrible monster. Horrible monster. It says Gorgon, the monsters that ruled the planet before dinosaurs and how they died in the greatest catastrophe in Earth's history. And that's your new book, right?
+Yeah, me too. Sometimes this piece of bumper music is just the right thing at just the right time. My guest is Peter Ward, and he'll be right back. Peter Ward, my guest, has a brand new book. It's called Gorgon. Oh, there's a title for you, Gorgon, and you ought to see the monster that is depicted right below. Well, it seems like the moon's up there. Where's that Earth? No, I think it's a moon. And then there's this horrible monster. Horrible monster. It says Gorgon, the monsters that ruled the planet before dinosaurs and how they died in the greatest catastrophe in Earth's history. And that's your new book, right?
 
 [01:52:17] Peter Ward:  
 The mouthful, is it? Yes, it is.
@@ -1651,17 +1618,11 @@ None.
 [01:53:18] Peter Ward:  
 Big teeth, nice, great, big eye sockets, big brain-that's us.
 
-[01:53:22] Unknown Speaker 30:  
-I
-
 [01:53:23] Art Bell:  
-Don't know, but the
-
-[01:53:24] Unknown Speaker 31:  
-Ralph
+I don't know about brain.
 
 [01:53:24] Peter Ward:  
-Steadman cartoons.
+You know, it's your Ralph Steadman cartoons.
 
 [01:53:25] Art Bell:  
 I thought they had little pea-sized brains.
@@ -1775,16 +1736,13 @@ Yep,
 George Bush would be blamed.
 
 [01:59:21] Peter Ward:  
-Well, the point is, if New York City was vaporized, we would immediately start looking at somebody to shoot at immediately. And at what point can you get to the president in such a crisis and say, " Hey, look, on line six, there's this pointy-headed professor who's trying to tell you that it was an asteroid."
+Well, the point is, if New York City was vaporized, we would immediately start looking at somebody to shoot at immediately. And at what point can you get to the president in such a crisis and say, " Hey, look, on line six, there's this pointy-headed professor who's trying to tell you that it was an airburst asteroid."
 
-[01:59:39] Unknown Speaker 33:  
-People
-
-[01:59:39] Unknown Speaker 34:  
-Are
+[01:59:38] Art Bell:  
+A rock, yeah. Um...
 
 [01:59:41] Peter Ward:  
-Seriously trying to get the government's attention to get a conduit in because of it.
+People are seriously trying to get the government's attention to get a conduit in because of this.
 
 [01:59:46] Art Bell:  
 Is there truly none now? I mean, if if one of our cities vaporized, is there no level-headed person that would imagine it might be something other? I mean, after all, we wouldn't have it. We've got satellites looking for stuff in boost phase, right? From any logical place where they could be launched, in Russia and China and wherever, you know, we we have this this looking shield, don't we? And we could say, well, we didn't see anything in the boost phase, so
@@ -1834,11 +1792,11 @@ I don't. Well, because you don't know who sent this, I'm trying to imagine that 
 [02:02:12] Peter Ward:  
 Or could you? The pressure was certainly on to do something. If you're a leader who has to show decisiveness, we've been attacked. We've been attacked. I mean, that's that's what it would be. Do something quickly. Certainly, the military would go to full-scale alert, and then you always have a greater problem than a further accident. You know, it's going to be provocation. Somebody does something. Somebody does something, and so it is a dangerous scenario, and it is a totally natural scenario.
 
-[02:02:38] Unknown Speaker 35:  
-So,
+[02:02:38] Art Bell:  
+Huh.
 
 [02:02:39] Peter Ward:  
-In some ways, again, I'm telling you, the world is much less dangerous than we thought. But because of these small things, at least to extinction or invisible, the world is almost a much more dangerous as we start learning the frequency by which this sort of event takes
+So in some ways, again, I'm telling you, the world is much less dangerous than we thought. But because of these small things, at least to extinction or invisible, the world is almost a much more dangerous as we start learning the frequency by which this sort of event takes
 
 [02:02:53] Art Bell:  
 Place. I don't know, Peter. Even your supposed good news is somewhat apocalyptic.
@@ -1883,13 +1841,10 @@ Well, no, I'm thinking of one actually hitting.
 Yeah, it's got to be bigger than 50 meters, and the chances are you've got a much better chance of seeing something like that coming in. But the scary class are the 50 meter because there's a lot more of them and they are invisible.
 
 [02:04:48] Art Bell:  
-Well, if if I have
-
-[02:04:49] Unknown Speaker 36:  
-To
+Well, if...
 
 [02:04:49] Peter Ward:  
-Ask, what they do to water, Art, I've never thought of that.
+I'll have to ask what they do to water, Art. I've never thought of that.
 
 [02:04:52] Art Bell:  
 Probably nothing good. I mean, anything hitting that hard is going to displace a lot of water. We just had an experience with a tsunami, pretty bad one.
@@ -1976,22 +1931,34 @@ And
 They came up to the conclusion that there was less risk of asteroid impact than there was. I think, oh, they had to prorate it over hundreds of years, and so it came out to to you had less risk of dying from an asteroid impact than from being hit by lightning. But the fact that all the deaths happened in one year, and they looked at it over sort of thousand year timescales, didn't make me feel any happier about this.
 
 [02:09:34] Art Bell:  
-Well, did they conclude that a nuclear device could explode it on the surface, or what? Board in as they did in the movie, or how would it be done? Yeah,
+Well, did they conclude that a nuclear device could explode it on the surface, or what? Board in as they did in the movie, or how would it be done?
 
 [02:09:44] Peter Ward:  
-You did they
+Yeah, you...
 
 [02:09:45] Art Bell:  
-Conclude it could be done?
+Could... Did they conclude it could be done?
 
-[02:09:46] Peter Ward:  
-[passage omitted] I mean, this whole idea of landing on the surface and doing all that crap-that's just nonsense. I can't
+[02:09:47] Peter Ward:  
+You just... You explode it as it's going by. I mean, this whole idea of landing on the surface and doing all that crap, that's such nonsense. I can't...
 
 [02:09:53] Art Bell:  
-Nonsense. That's nonsense. [passage omitted]
+Nonsense.
+
+[02:09:54] Peter Ward:  
+Nonsense.
+
+[02:09:54] Art Bell:  
+That's all right. So instead, you explode it very close by?
 
 [02:09:58] Peter Ward:  
-[passage omitted]
+Yeah, and that's just going to give it a nudge. And don't forget that these things, all you have to do is just have a very slight course change.
+
+[02:10:06] Art Bell:  
+Mm-hmm.
+
+[02:10:06] Peter Ward:  
+And given the distances it would still have to go, because you want to get it when it's some ways away, it's going to miss the Earth.
 
 [02:10:12] Art Bell:  
 So they concluded it could be done.
@@ -2027,13 +1994,10 @@ That's where it is.
 Okay, you got to plug your book once in a while, Peter. Anyway, I've got a couple of fast blasts here before we go to the phone. That I thought I'd share with you. They may or may not. One applies to you, it seemingly, and the other may apply to both. Both of us. Ernest in Calgary says, " Die, you nasty American." I'm not sure who he's referring to there. And and then Steve in Tucson, Arizona says, " Mr. Ward, self-proclaimed old communist. That's in quotes there. Doesn't offer many new solutions when asked. Oil sands, new scientific methods to extract the oil without harming the environment would solve our oil supply problem. What say you, Mister SUV Fuzzy Math Ward?"
 
 [02:14:54] Peter Ward:  
-Yeah, oil sand takes a lot of energy to get it out. That's the problem. Is it became so expensive just because it was a huge energy sink to get the energy. That seems like counterproductive to
+Yeah, oil sand takes a lot of energy to get it out. That's the problem. Is it became so expensive just because it was a huge energy sink to get the energy. That seems like counterproductive to me.
 
-[02:15:05] Unknown Speaker 37:  
-Me.
-
-[02:15:06] Art Bell:  
-All right, let's go to the phones and see what love awaits us there. First time caller line, you're on the air with Peter Ward. Good morning.
+[02:15:07] Art Bell:  
+Hmm. All right, let's go to the phones and see what love awaits us there. First time caller line, you're on the air with Peter Ward. Good morning.
 
 [02:15:14] Caller 13 (Alan):  
 Hello, am I on?
@@ -2063,13 +2027,10 @@ Wow.
 I mean, now with such outrageous profits, don't you guys smell a rat somewhere?
 
 [02:15:38] Art Bell:  
-No, I see
+No, I smell a lot of profit.
 
-[02:15:38] Unknown Speaker 38:  
-A
-
-[02:15:38] Caller 13 (Alan):  
-Lot of profit. Don't you think there's something wrong somewhere? I mean, is this is there really a shortage? Have they given us reasonable explanation of why it's gone skyrocketing prices?
+[02:15:39] Caller 13 (Alan):  
+Don't you think something... Don't you think there's something wrong somewhere? I mean, is this is there really a shortage? Have they given us reasonable explanation of why it's gone skyrocketing prices?
 
 [02:15:50] Art Bell:  
 I don't feel like I don't feel like I've received a reasonable explanation. What about you, Peter?
@@ -2113,11 +2074,8 @@ A big void.
 [02:17:41] Peter Ward:  
 The planets are so far apart that I mean, the best you could expect is that you have some gravitational effect. But gee, you know, everything the distances are so unbelievably huge from planet to planet to planet that I doubt there's going to be much of an effect whatsoever. However, there will be an effect on astrologers the world over, and so so I take that back.
 
-[02:18:04] Unknown Speaker 39:  
-Their
-
 [02:18:04] Art Bell:  
-Blood pressure will rise exponentially.
+Their blood pressure will rise exponentially.
 
 [02:18:07] Peter Ward:  
 Got it,
@@ -2233,11 +2191,11 @@ Began. And what life there was somehow escaped to the clouds. Are you serious?
 [02:24:53] Peter Ward:  
 Yeah, we're quite serious. Microbial life, and there's there's a number of pretty good indicators that it could still be there now. Actually, one of my colleagues, David Grinspoon of Arizona, was the first to work out the fact that you could probably expect to have carbon life.
 
-[02:25:09] Unknown Speaker 40:  
-It's going
+[02:25:09] Art Bell:  
+Huh.
 
 [02:25:09] Peter Ward:  
-To love acid, but it's going to be high in the clouds because there's a lot of acid in the clouds of Venus, and that it has everything it needs. Nutrients are up there, energy's up there, and were if there had been life that evolved on Venus surface, it could certainly have been carried up into the clouds.
+It's going to love acid, but it's going to be high in the clouds because there's a lot of acid in the clouds of Venus, and that it has everything it needs. Nutrients are up there, energy's up there, and were if there had been life that evolved on Venus surface, it could certainly have been carried up into the clouds.
 
 [02:25:27] Art Bell:  
 Is there anything once Venus ran away, Peter, is there anything cosmologically that you could imagine that would start Venus out of this cycle?
@@ -2276,16 +2234,10 @@ This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande
 Okay.
 
 [02:26:12] Caller 16 (Paul):  
-I have three comments. First off, the the cycle of global warming and global cooling is about fifty thousand years, and since we were in the depths of the last ice age about twelve thousand years ago, I would think that if it's if the cycle is more or less sinusoidal, that we're probably right now about at the zero crossover, which at which point you have the greatest rate of change of heating. So we still aren't at at the highest point of the global heating that follows the global cooling. Are
-
-[02:26:51] Unknown Speaker 42:  
-You
-
-[02:26:51] Caller 16 (Paul):  
-Are
+I have three comments. First off, the the cycle of global warming and global cooling is about fifty thousand years, and since we were in the depths of the last ice age about twelve thousand years ago, I would think that if it's if the cycle is more or less sinusoidal, that we're probably right now about at the zero crossover, which at which point you have the greatest rate of change of heating. So we still aren't at at the highest point of the global heating that follows the global cooling. My second...
 
 [02:26:51] Art Bell:  
-You okay with this so far, Peter?
+Are you okay with this so far, Peter?
 
 [02:26:53] Peter Ward:  
 No, I'm going to disagree gently, but go ahead. Let's finish up.
@@ -2327,13 +2279,13 @@ Well, let's think about the first one though, and that's a really interesting po
 Yeah, you said fifty thousand year cycles.
 
 [02:28:39] Peter Ward:  
-Yeah, it's not. It turns out that we have ninety thousand years of hot and ten thousand years of cold,
+Yeah, it's not. It turns out that we have ninety thousand years of hot and ten thousand years of cold.
 
-[02:28:46] Unknown Speaker 41:  
-And
+[02:28:46] Art Bell:  
+Hmm.
 
 [02:28:47] Peter Ward:  
-We've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
+And we've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
 
 [02:29:01] Unknown Speaker 43:  
 That's
@@ -2368,11 +2320,8 @@ Well,
 [02:32:49] Art Bell:  
 That was by request, and as much as I could get in there, I've been begged to do that. I always play little pieces. There, you've got it.
 
-[02:32:59] Unknown Speaker 41:  
-You
-
 [02:34:37] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wild Card line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:18] Art Bell:  
 Those are the conduits to get to us, and us would be represented by Peter Ward. He's my guest. I'm Art Bell. This is Coast to Coast AM. Don't move. A scientist on board this morning. His name is Peter Ward, and it's been kind of grim in in a lot of ways. A lot of this has been kind of grim, but I guess that's just the way it is. And we're continuing to take calls for Peter. Peter Peter, again, I really do. When my guests don't come out and plug the heck out of their own books, I sort of have to make them. So, do you want to plug Gorgon more, or your new one coming, or what?
@@ -2396,16 +2345,13 @@ Good morning. Hi, hi, Peter.
 Hi. You're going to have to yell at us a little. You're not too loud.
 
 [02:36:58] Caller 17:  
-Okay. I just had a quick question about meteorites. You said they're like a 50 meter meteorite. If it was to hit a city, would destroy the whole city. I was just wondering if it was possible for one to maybe blow up like a nuclear bomb and then have double the effect of just a meteorite hitting the city. And I'll hang up and let you answer that. Thanks,
+Okay. I just had a quick question about meteorites. You said they're like a 50 meter meteorite. If it was to hit a city, would destroy the whole city. I was just wondering if it was possible for one to maybe blow up like a nuclear bomb and then have double the effect of just a meteorite hitting the city. And I'll hang up and let you answer that. Thanks.
 
-[02:37:21] Unknown Speaker 44:  
-Peter.
+[02:37:21] Art Bell:  
+Peter?
 
-[02:37:21] Caller 17:  
-You'd have to have some bomb
-
-[02:37:23] Peter Ward:  
-Already present in the city, and I hate to think that there are too many nukes in American cities. But I guess I wouldn't put it past our military. Most nuclear weapons are-they are difficult to to explode, and they have to have some actual electrical stuff happen to them. As far as I know, I don't think an air burst would actually probably do that. But who knows? So maybe.
+[02:37:22] Peter Ward:  
+You'd have to have some bomb already present in the city, and I hate to think that there are too many nukes in American cities. But I guess I wouldn't put it past our military. Most nuclear weapons are-they are difficult to to explode, and they have to have some actual electrical stuff happen to them. As far as I know, I don't think an air burst would actually probably do that. But who knows? So maybe.
 
 [02:37:47] Art Bell:  
 Huh. Have you worked at all in the nuclear weapon arena, Peter, or did you ever have that career path open to you?
@@ -2585,28 +2531,19 @@ That was a comet that came in. And just you know, one of the reasons that SETI d
 Right. Have you had debates with SETI people?
 
 [02:48:39] Peter Ward:  
-Oh, over and over and over. I mean, I debated Frank Drake on national radio. I've debated Shostak about six times in front of the public. I've debated Jill Tarter. Really doesn't like me. Really,
+Oh, over and over and over. I mean, I debated Frank Drake on national radio. I've debated Shostak about six times in front of the public. I've debated Jill Tarter. Really doesn't like me.
 
-[02:48:54] Unknown Speaker 47:  
-I've
+[02:48:55] Art Bell:  
+Oh, really?
 
-[02:48:55] Peter Ward:  
-Had a lot of debates with him.
+[02:48:56] Peter Ward:  
+No, I've had a lot of debates with him.
 
-[02:48:57] Unknown Speaker 48:  
-Do
-
-[02:48:57] Art Bell:  
-You think Jill would debate you again?
+[02:48:58] Art Bell:  
+Do you think Jill would debate you again?
 
 [02:49:00] Peter Ward:  
-She might. I mean, there was a really funny moment. I was with Paul Allen when when she was trying to talk Paul out of the twelve million dollars, and I handed him a copy of my book Rare Earth, which had just come out. And it was kind of like the scene in The Exorcist. It was like it burns!
-
-[02:49:16] Unknown Speaker 49:  
-It
-
-[02:49:16] Peter Ward:  
-Burns! Get away from him! He's the devil.
+She might. I mean, there was a really funny moment. I was with Paul Allen when when she was trying to talk Paul out of the twelve million dollars, and I handed him a copy of my book Rare Earth, which had just come out. And it was kind of like the scene in The Exorcist. It was like, "It burns! It burns! Get away from him! He's the devil!"
 
 [02:49:19] Art Bell:  
 Yes. Well, I can see how they would think of you that way. All right, East of the Rockies. You're on the air with Peter Ward. Good morning. Hello there. East of the Rockies. going once, going twice. Are you there?
@@ -2693,16 +2630,13 @@ This isn't a good question for Peter Ward.
 I I didn't listen to the show.
 
 [02:51:26] Art Bell:  
-Yeah, there
-
-[02:51:27] Unknown Speaker 50:  
-You are.
+Yeah, there you are.
 
 [02:51:27] Peter Ward:  
-I don't quite know what you're referring
+I don't quite know what you're referring to.
 
-[02:51:28] Art Bell:  
-To. It was about Gnostic knowledge, ancient knowledge, and and totally unfair to voice that off. That's not me. Sorry. Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.
+[02:51:29] Art Bell:  
+It was about Gnostic knowledge, ancient knowledge, and and totally unfair to voice that off. That's not me. Sorry. Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.
 
 [02:51:39] Caller 23 (Jason):  
 Good morning, Art. This is Jason in Portland, listening on 1190 KEX.
@@ -2713,11 +2647,11 @@ That's way to promo. Yes, sir.
 [02:51:45] Caller 23 (Jason):  
 I was just wondering. I heard the, like, you know, the reason that we have the moon and is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
 
-[02:51:58] Unknown Speaker 51:  
-But
+[02:51:58] Art Bell:  
+Mm-hmm.
 
-[02:52:00] Caller 23 (Jason):  
-Maybe it wasn't. Maybe it it wasn't just all by accident, but maybe that it was constructed to be that way. And a part about the changing of the center of mass from the sun and the planets.
+[02:51:59] Caller 23 (Jason):  
+But maybe it wasn't. Maybe it wasn't just all by accident, but maybe that it was constructed to be that way. And a part about the changing of the center of mass from the sun and the planets.
 
 [02:52:16] Art Bell:  
 Well, let's not rush by the constructed that way, Peter. You want to comment on that? In other words,
@@ -2729,19 +2663,13 @@ I real
 Designed that way, created that way. Yeah, so unique.
 
 [02:52:26] Peter Ward:  
-I'm not a I'm not a fan of intelligent design. In science, we have something called parsimony, which tries to get the simplest possible explanation, like
+I'm not a I'm not a fan of intelligent design. In science, we have something called parsimony, which tries to get the simplest possible explanation.
 
-[02:52:35] Unknown Speaker 52:  
-Occam's
+[02:52:35] Caller 23 (Jason):  
+Like Occam's razor, right?
 
-[02:52:36] Caller 23 (Jason):  
-Razor,
-
-[02:52:36] Unknown Speaker 53:  
-Right?
-
-[02:52:36] Peter Ward:  
-It's a lot. Well, yeah, it's a lot simpler to invoke physical laws than than to invoke something as absolutely as complicated as the creator. Making a creator is really hard. Making gravity is a lot easier. But
+[02:52:35] Peter Ward:  
+It's a lot... Well, yeah, it's a lot simpler to invoke physical laws than to invoke something as absolutely as complicated as the creator. Making a creator is really hard. Making gravity is a lot easier. But
 
 [02:52:49] Art Bell:  
 But you're saying it's rare, you know, rare earth. But but it's not so rare that it causes you to embrace the possibility of intelligent design,
