@@ -680,10 +680,10 @@ Okay.
 [00:41:09] Art Bell:  
 Dome on the moon. Maybe that's what I'm saying here. Maybe, and if it is a dome on the moon, then as Richard pointed out, there's only one of three possibilities, and all of them are pretty cool, right? Twas us. Twas aliens. I kind of like. I kind of like the. It was us. We'll be right back.
 
-[00:42:42] Art Bell:  
+[00:42:53] Art Bell:  
 Oh, you caught me!
 
-[00:42:45] Ross Mitchell:  
+[00:42:55] Ross Mitchell:  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL UFO. That's 1-855-732-5836.
 
 [00:43:08] Art Bell:  
@@ -1169,7 +1169,7 @@ They won't. That's the huge sociological things in this culture, which we have t
 [01:08:28] Art Bell:  
 All right, Richard, hold it there. We're going to take a short break. Domes. I've been saying this for the last few days because I think it goes over well. Trust me on this. This is such a cool idea. Do you have an FM transmitter? Probably not. I'm suggesting you get one, and I've got one for you to get. Now, this transmitter will transmit anything you want. You just plug a little wire into your iPhone and or your iPad, your iPod, your smartphone, your computer, your internet radio, your Sirius XM radio, or if you've got me coming in on your iPhone, you can plug the iPhone into it, and this transmitter will transmit throughout your house. It'll transmit my show to any FM radio in your house on any part of the FM dial. Pretty cool stuff, I'm telling you. Now I want to remind everybody not to attach a 30-inch wire for improved distance. I want to remind you not to go on the internet and read about the C. Crane transmitter. And I want to. I want to tell you. I guess I better not say anything else. I want to tell you that it comes with an AC adapter. It can run on a couple of AA batteries. But seriously, my friends, this thing will. Well, it'll fill you with joy when you hear this program or whatever else coming out of your FM radio on the other side of the house. It's $59.95. That's cheap for an FM transmitter. Take it from somebody who's bought a lot of them. Call C Crane now at 800-522-8863. You're asking for, the C Crane FM transmitter, 1-800-522-8863, and of course you can get a free catalog and see it at `ccrane.com`. So, I'm contemplating domes on the moon, and you should be too. I mean, if there is a chance that there is a dome on the moon, that means one of three incredible things. Wouldn't that be something? Somebody else built it, or even if it was us a long time ago. Don't think it was the Russians, but a prior civilization. Yeah, baby. We'll be right back.
 
-[01:12:57] Ross Mitchell:  
+[01:12:56] Ross Mitchell:  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:11] Art Bell:  
