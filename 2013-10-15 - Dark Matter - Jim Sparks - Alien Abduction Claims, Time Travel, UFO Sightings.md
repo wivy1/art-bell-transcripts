@@ -380,8 +380,8 @@ Yes, that's exactly it.
 [01:09:57] Art Bell:  
 Okay, hold on where you are. We're going to do a break here, a quick break, and we'll be right back. Jim Sparks, and you know, as you listen to this, you'd have to. I say to myself, you can't make this stuff up. Well, I guess you could, but it would be one hell of a make up, wouldn't it? From the high desert and the great American Southwest, you're listening to Dark Matter raging in the night.
 
-[01:11:55] Ross Mitchell:  
-Kingdom of - well, you know this is Dark Matter with Art Bell, exclusively on SiriusXM Radio. And now here's Art.
+[01:12:54] Ross Mitchell:  
+From the Kingdom of - well, you know. This is Dark Matter with Art Bell, exclusively on SiriusXM Radio. And now here's Art.
 
 [01:13:03] Art Bell:  
 I love this song. I absolutely love this song. You can actually listen to the words. Ah yeah, me too. All right. Yeah, baby. We've got a rough phone connection with Jim Sparks really rough and it's begun to sort of get a little digital in nature. He's on a landline phone, so I'm not sure what we're facing here, but we'll attempt a reconnect in the next break. See if we can improve things. Get a little rough, Jim. You're certain. You know, starting to break up every now and then, but please let us continue and see how we do.
@@ -596,7 +596,7 @@ Well, I think that had a lot to do with it. You know, now that you know the abdu
 [01:59:48] Art Bell:  
 All right, hold on, Jim, hold on. We're going to do this break. It's very difficult doing this with such a great delay between here and Australia. And yes, thanks for the suggestion. We already talked about Skype. His internet is not so good, so we decided not to try it. But keep trying with Jim, we will. Anybody out there remember any of this? Any of you? I bet there are
 
-[02:01:29] Ross Mitchell:  
+[02:02:11] Ross Mitchell:  
 If you have a serious dark matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [02:02:20] Art Bell:  
@@ -728,8 +728,8 @@ And I'm standing behind her, and I'm watching this. And to myself, I'm going, " 
 [02:25:12] Art Bell:  
 All right, hold tight. Hold tight. We're going to take a break, Jim. Jim Sparks is my guest, all the way from Australia, opposite side of the dimming globe, the smokier globe. This is Dark Matter. I'm Art Bell.
 
-[02:26:53] Ross Mitchell:  
-Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
+[02:27:22] Ross Mitchell:  
+The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:27:35] Art Bell:  
 Emerging AM lifeforms. Hi everybody, my guest is Jim Sparks. He's calling from Australia. So, if you notice that the line sounds a little less than usual, why that would be the reason. All the way across the world, and unfortunately, we have no Skype connection. So, back now to Jim, and Jim, you said at one point you discerned that there was a meaning even deeper than the state of our world, that our world, in effect, was dying. Would you like to elaborate on that?
@@ -1192,8 +1192,8 @@ And so, I mean, I know of you know when you're at a conference that he was you k
 [03:18:11] Art Bell:  
 Well, yeah, the details of the actual abduction itself and the ship are pretty. I guess the word might be gruesome. It was pretty gross, kind of. All right, hold tight, Jim. We'll be back. We're going to break here. 855-REAL-UFO. This is Dark Matter.
 
-[03:20:10] Ross Mitchell:  
-Collective await your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
+[03:20:35] Ross Mitchell:  
+The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [03:20:46] Art Bell:  
 I played this so I would remember to ask Jim the following question. Jim, I wonder before going back to lines very quickly. We don't have much time left actually. Was there any sense ever given to you of a religion, worship, any sort of concept of God or a maker of any kind? It's a pretty important question.

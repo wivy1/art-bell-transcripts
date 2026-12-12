@@ -4,7 +4,7 @@
 **Guest:** Roger Leir  
 **Topics:** Alien Implants, Turkish UFO Footage  
 
-[00:01:25] Ross Mitchell:  
+[00:01:34] Ross Mitchell:  
 Wanna take a ride? From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
