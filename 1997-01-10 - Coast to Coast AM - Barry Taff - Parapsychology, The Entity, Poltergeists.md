@@ -815,13 +815,13 @@ She's sleeping on the floor with her kids, and a friend stayed over. And all of 
 Sure.
 
 [01:17:27] Barry Taff:  
-And we were obtaining some pictures of lights that we couldn't explain. They looked like tracer bullets traveling in excess of 80 miles an hour, sometimes up to 211 miles per hour. Very similar to the entity case, but a little smaller in size. One of the subsequent nights, September 4th of '89, it's very late, and Jeff's back up in the attic with some other people, and he's everyone's coming down. He's about to come down. He's the last one. We hear a moan, and one of our photographers, a named Gary Boehm turns back and he was a trained photographer. He fired the camera several times and as he approaches Jeff, he sees Jeff as being hung. Yet there's no one near him. Jeff's the only person up there. That that you know, [passage omitted]
+And we were obtaining some pictures of lights that we couldn't explain. They looked like tracer bullets traveling in excess of 80 miles an hour, sometimes up to 211 miles per hour. Very similar to the entity case, but a little smaller in size. One of the subsequent nights, September 4th of '89, it's very late, and Jeff's back up in the attic with some other people, and he's everyone's coming down. He's about to come down. He's the last one. We hear a moan, and one of our photographers, a named Gary Boehm turns back and he was a trained photographer. He fired the camera several times and as he approaches Jeff, he sees Jeff as being hung. Yet there's no one near him. Jeff's the only person up there. That that you know, and we... there's something wrapped around his neck and it's got him hung up on a huge nail coming out of one of the rafters and it's hanging him literally.
 
 [01:18:23] Art Bell:  
 Hanging him. We've got
 
 [01:18:24] Barry Taff:  
-And this is one of the pictures I sent you.
+Hanging Jeff. And this is one of the pictures I sent you.
 
 [01:18:26] Art Bell:  
 And and it's one of the pictures I've got on the web page. This man Jeff Wheatcraft,
@@ -839,7 +839,7 @@ Right.
 What what was wrapped around his neck?
 
 [01:18:38] Barry Taff:  
-[passage omitted] and it produced a very deep rope burn. And had not had it not been for Gary Boehm, Jeff would have been killed
+A piece of plastic clothesline tied in a bowline knot. A bowline's... not a bowline knot, and it was intricately wrapped around his neck, and it produced a very deep rope burn. And had not had it not been for Gary Boehm, Jeff would have been killed
 
 [01:18:52] Art Bell:  
 Very quickly. I should imagine.

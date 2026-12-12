@@ -587,13 +587,10 @@ It surely is true, and
 It's cost us as taxpayers enormously because they're not all insured, and often these people they run out of they run out of insurance, and then we as taxpayers pick it up. You know, in charity cases, we have no choice.
 
 [00:51:08] Art Bell:  
-Well, present radiation and chemotherapy that is used to fight cancer is a real blunderbuss technology. It does indeed do a job against cancerous cells, but frequently it does a job, of course, against the healthy cells as well.
-
-[00:51:26] Unknown Speaker 1:  
-So,
+Well, present radiation and chemotherapy that is used to fight cancer is a real blunderbuss technology. It does indeed do a job against cancerous cells, but frequently it does a job, of course, against the healthy cells as well. So...
 
 [00:51:26] J.W. McGinnis:  
-Knock out the immune system.
+It knocks out the immune system.
 
 [00:51:28] Art Bell:  
 That's right. So anything that would focus specifically on a particular cellular material would be incredibly helpful.
@@ -882,19 +879,25 @@ What we need to do is to first of all situate a couple of ovens there that can c
 [01:11:04] Art Bell:  
 All right, we've got a lot of people wanting to get in. I've got to pay attention to them. On the wild card line, you're on the air with J.W. McGinnis. Hi.
 
-[01:11:12] Caller 3 (Linda):  
-Good evening, Art. Good evening, Mr. McGinnis. This is Linda Moulton
+[01:11:12] Caller 3 (Ray):  
+Good evening, Art. Good evening, Mr. McGinnis. This is Ray...
+
+[01:11:14] J.W. McGinnis:  
+Good evening.
+
+[01:11:14] Caller 3 (Ray):  
+Mountain Home.
 
 [01:11:15] Art Bell:  
-Mountain Home, Idaho.
+Mountain Home, Idaho?
 
-[01:11:16] Caller 3 (Linda):  
+[01:11:16] Caller 3 (Ray):  
 You bet.
 
 [01:11:17] Art Bell:  
 All right.
 
-[01:11:17] Caller 3 (Linda):  
+[01:11:17] Caller 3 (Ray):  
 It's been a while, Mr. McGinnis. In in the area of energy and production of energy by the Earth, I was wondering if you've been following any of any of the research that's being done that they talk about. When I was living in Alaska, apparently two years ago, Senator Stevens got a large appropriation for about $25 million to buy a Cray supercomputer for the University of Fairbanks, and they were studying. There's an Asian professor up there by the name of Doctor Naguchi or something like that that's been studying the possibility of extracting energy from the aurora borealis. Have you been following that at all?
 
 [01:11:59] J.W. McGinnis:  
@@ -909,14 +912,11 @@ Borealis.
 [01:12:43] J.W. McGinnis:  
 Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be could be harvested. I don't think we have to take those dramatic steps to to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
 
-[01:13:19] Caller 3 (Linda):  
-You
+[01:13:19] Caller 3 (Ray):  
+Can you discuss HAARP?
 
 [01:13:20] J.W. McGinnis:  
-Just got a harp. Well, we're talking about HAARP, but not to get into that specifically. I'd rather reserve that for just
-
-[01:13:26] Unknown Speaker 3:  
-Harp.
+Well, we're talking about HAARP, but not to get into that specifically. I'd rather reserve that for just HAARP.
 
 [01:13:27] Art Bell:  
 Well, well, okay, but, but briefly, we have quite a bit of information about Project HAARP, Mr. McGinnis, and we've been sort of following it. We received information that it is a kind of a two-part project. Part one would attempt to affect the ionosphere by discharging large, large amounts of RF energy into the ionosphere, and part two was an attempt to map the inside of the Earth. Now, is that your understanding?
@@ -1030,7 +1030,19 @@ Well, it is, except they've never found the meteor. They've never found the crat
 True.
 
 [01:18:35] J.W. McGinnis:  
-They don't know what has caused it all, but the thinking is right now that it may have been Tesla and the work that he was doing on his magnifying transmitter, that was causing the problem, but it did give the, the, the, the basis for what the government is now trying to do. Tesla had stepped away from it. But before this HAARP project came up, we had Project Argus and Project Starfish, and they preceded this whole thing. In 1959, the Navy exploded three atomic bombs. [passage omitted] In addition, they exploded two more hydrogen bombs. [passage omitted]
+They don't know what has caused it all, but the thinking is right now that it may have been Tesla and the work that he was doing on his magnifying transmitter, that was causing the problem, but it did give the, the, the, the basis for what the government is now trying to do. Tesla had stepped away from it. But before this HAARP project came up, we had Project Argus and Project Starfish, and they preceded this whole thing. In 1959, the Navy exploded three atomic bombs. They're the one-kiloton fission type.
+
+[01:19:12] Art Bell:  
+Mm-hmm.
+
+[01:19:13] J.W. McGinnis:  
+This was at about 480 kilometers above the South Atlantic in the Van Allen belt closest to the Earth's surface.
+
+[01:19:20] Art Bell:  
+Hmm.
+
+[01:19:20] J.W. McGinnis:  
+In addition, they exploded two more hydrogen bombs. These are the fusion devices, 160 kilometers above Johnston Island in the Pacific.
 
 [01:19:29] Art Bell:  
 What were they trying to do?

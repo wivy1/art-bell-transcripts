@@ -407,7 +407,7 @@ I think there would be one instance where that might be the case, and that was w
 Oh of course.
 
 [00:42:03] Edward A. Dames:  
-The Hanta virus. There was there was another problem that that aggravated the the Hanta virus epidemic, and that was what was called an algal bloom. [passage omitted] We were pretty sure that this was going to and I did. I I was on the the phone with the Center for Disease Control and other agencies, but not quickly enough.
+The Hanta virus. There was there was another problem that that aggravated the the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I I was on the the phone with the Center for Disease Control and other agencies, but not quickly enough.
 
 [00:42:55] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.
@@ -455,7 +455,19 @@ Just dead water. Well, because many of the organisms that live in the water, the
 Well, dead water, widespread dead water, would lead to dead people.
 
 [00:45:26] Edward A. Dames:  
-Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will will thrive under these in these circumstances. [passage omitted]
+Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will will thrive under these in these circumstances. And you know what else will thrive? That blue-green algae.
+
+[00:45:45] Art Bell:  
+Mm.
+
+[00:45:45] Edward A. Dames:  
+Blue-green algae is one of the Earth's most primitive organisms. Most primitive. It flourished in an environment where Earth had high levels of ultraviolet radiation. It will flourish again. The problem, as I alluded to with the hantavirus toxicological insult, was that blue-green algae is probably the most toxic. The metabolite, the waste products, the toxin that's produced by the algae is one of the most toxic things known to man. In fact, it's so toxic that those of us who were involved in the U.S. biological warfare program when it existed as an offensive program. Blue-green algae toxin was the weapon of choice...
+
+[00:46:28] Art Bell:  
+Great.
+
+[00:46:28] Edward A. Dames:  
+After years of experimentation.
 
 [00:46:30] Art Bell:  
 Well, I know this. Without plankton, the entire food chain begins to collapse,

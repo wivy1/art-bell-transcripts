@@ -505,16 +505,19 @@ All right, what is the question for him?
 What about the people who went to the Social Security office or other offices in that building who weren't even federal employees? What? How did they deserve this kind of treatment that they got? No warning, no nothing, just dead.
 
 [00:31:57] Douglas Palaschak:  
-I think that maybe it's a learning experience, and maybe we should stay away from buildings that house the DEA and the BATF and maybe city codes. Maybe
+I think that maybe it's a learning experience, and...
 
-[00:32:09] Unknown Speaker 1:  
-The
+[00:32:01] Caller 6 (Kathy):  
+Oh!
 
-[00:32:09] Caller 6 (Kathy):  
-DEA
+[00:32:02] Douglas Palaschak:  
+Maybe we should stay away from buildings that house the DEA and the BATF and maybe city codes. Maybe city...
+
+[00:32:07] Caller 6 (Kathy):  
+Those people probably didn't even know that the DEA was in there!
 
 [00:32:09] Douglas Palaschak:  
-Was in there. I'm sorry. Are you going to give me a chance to answer the question, or you want to just go ahead?
+I'm sorry. Would you... Are you going to give me a chance to answer the question, or you want to just go ahead?
 
 [00:32:13] Caller 6 (Kathy):  
 Well, I'm. I yes, sir. I go ahead.
@@ -1098,7 +1101,7 @@ Well, yes, but each of those factual situations will lie or fall on the evidence
 But you forgot to answer the one guy that we had before the break. Wanted to know why McVeigh didn't just use a sniper job.
 
 [01:04:10] Art Bell:  
-Fine. I didn't mean to answer him. I meant for you to answer him. Okay, I got a quick answer. What the man's saying is, if it had been the federal government he wanted to target, [passage omitted] instead of blowing up all the women, children, secretaries, innocents, people in Oklahoma City, all the rest of it. It is a good question.
+Fine. I didn't mean to answer him. I meant for you to answer him. Okay, I got a quick answer. What the man's saying is, if it had been the federal government he wanted to target, he could have taken out some BATF guys as they came out of the building, or something like that, instead of blowing up all the women, children, secretaries, innocents, people in Oklahoma City, all the rest of it. It is a good question.
 
 [01:04:33] Douglas Palaschak:  
 Yes, well, I'm not in the killing business, so I really don't know what would have been the best way, and I certainly wouldn't have advocated any killing. So I'm really speculating here, but I'm thinking that had it been one or two people, the government could have covered it up or said that it was for some other reason and it was just a nutcake. And who really would deserve it? If you follow this to its logical conclusion, then you're suggesting that he kill the person who was ultimately responsible. And one of the rules of war, as I understand them, is you don't kill the leaders.
@@ -1629,25 +1632,19 @@ The answer is that since Timothy McVeigh and the Patriots are such small groups,
 Well, thank God. I mean, what if he pulled up and said, "Okay, you people, you've got 51 days to get out of the federal building." Do you think they would have come out, or would they have stayed in?
 
 [01:30:59] Douglas Palaschak:  
-They would have stayed in and arrested him. And we
-
-[01:31:02] Unknown Speaker 3:  
-Probably
+They would have stayed in and arrested him. And we probably wouldn't have heard nothing about it.
 
 [01:31:02] Caller 24 (Keith):  
-Wouldn't have heard nothing
+The people in the federal building would have stayed in?
 
-[01:31:04] Douglas Palaschak:  
-About
+[01:31:05] Douglas Palaschak:  
+Huh?
 
-[01:31:04] Unknown Speaker 4:  
-It.
+[01:31:06] Caller 24 (Keith):  
+The people in the federal building would have stayed in?
 
-[01:31:05] Caller 24 (Keith):  
-The people in the federal building would have stayed in. Huh? The people in the federal building would have stayed in. If he had said, "I'm going to bomb this on the 51st day,"
-
-[01:31:10] Douglas Palaschak:  
-He'd be in jail.
+[01:31:08] Douglas Palaschak:  
+If he had said, "I'm going to bomb this on the 51st day," he'd be in jail.
 
 [01:31:12] Art Bell:  
 Yeah, that's a good point. It's probably true. First-time caller line, you're on the air with Douglas.
@@ -1975,16 +1972,13 @@ Well, he is a lawyer, also, you know.
 Yeah, God. As I said, you're just doing wonderful justification to all the lawyer jokes I've ever heard. West of the Rockies, you're on the air with Douglas.
 
 [01:48:35] Caller 33 (Leilani):  
-Aloha from Hawaii.
+Aloha from Kauai.
 
 [01:48:36] Art Bell:  
-From Hawaii, Hawaii.
-
-[01:48:37] Unknown Speaker 5:  
-Hi.
+From Kauai, Hawaii. Hi.
 
 [01:48:38] Caller 33 (Leilani):  
-Hi. This is Leilani listening to KHBA.
+Hi. This is Leilani listening to KHVH.
 
 [01:48:41] Art Bell:  
 Yes, Leilani.
@@ -2138,13 +2132,10 @@ All right. On the wild card line, you're on the air with Douglas.
 Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
 
 [01:58:22] Art Bell:  
-What
-
-[01:58:23] Unknown Speaker 6:  
-Is on
+What is it?
 
 [01:58:23] Caller 38:  
-What you think is going to happen if McVeigh happens to be cut loose, or if he happens to be you know to be, you know, sentenced to death or sentenced to life or or whatever.
+On what do you think is going to happen if McVeigh happens to be cut loose, or if he happens to be, you know, sentenced to death or sentenced to life or whatever.
 
 [01:58:33] Art Bell:  
 All right.

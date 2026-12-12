@@ -867,8 +867,8 @@ Let's see.
 [01:04:19] Art Bell:  
 Yeah, of course. You know that could.
 
-[01:04:25] Caller 11 (Lonnie):  
-The [passage omitted] The plane collides with the mountain, leaving only one survivor who is quietly murdered by the Medevac flight surgeon on board the military helicopter sent to rescue Miss Shelley Kelly.
+[01:04:21] Caller 11 (Lonnie):  
+The beacon switch is com... The beacon switch is completed. The plane collides with the mountain, leaving only one survivor who is quietly murdered by the Medevac flight surgeon on board the military helicopter sent to rescue Miss Shelley Kelly.
 
 [01:04:37] Art Bell:  
 Oh, that doesn't sound like Time at all.

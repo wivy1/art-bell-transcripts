@@ -1673,7 +1673,7 @@ Now is yesterday. Tomorrow is tomorrow.
 Two hours and twenty some odd minutes.
 
 [02:17:35] Caller 19 (Doctor Independent):  
-Anyway, basically, it's this. I'll tell you what's going on, at least from from my point of view. Now, I was never an officer. I was enlisted man of service. [passage omitted]
+Anyway, basically, it's this. I'll tell you what's going on, at least from from my point of view. Now, I was never an officer. I was enlisted man of service. But if I'm going to get in a fight with somebody, I'm going to break his nose or bloody it so he can't breathe. I'm going to cut his eyebrows so he can't... The blood will blind him so he can't see me. Then I'm going to take out one or both of his kneecaps so he can't stand to fight me. Then he's mine.
 
 [02:18:01] Art Bell:  
 And if all that doesn't work, then there's always torture.
@@ -2708,7 +2708,7 @@ But Saddam doesn't get that unless you put something at risk, and this was an ab
 To this point, it's risk-free.
 
 [03:16:15] Caller 36:  
-Yeah, like I say, if if he intends to do more than this, then then I think that was a good opening gambit. But if this is the message in itself, then I think it's not only lost in Saddam, but it's a bad message to send because, like I say, he only understands risk. you know, that's the coin of the realm in the Middle East, and he only understands putting lives at risk. And we, to really show a commitment to this cause, [passage omitted] Now, if we're deciding that that is not our our fish to fry, and our fish to fry is in the south, then fine. Like I say, this is a terrific opening military move, but as a political statement, you know, if the Israelis had invented the cruise missile, they would never use it like this because they understand this.
+Yeah, like I say, if if he intends to do more than this, then then I think that was a good opening gambit. But if this is the message in itself, then I think it's not only lost in Saddam, but it's a bad message to send because, like I say, he only understands risk. you know, that's the coin of the realm in the Middle East, and he only understands putting lives at risk. And we, to really show a commitment to this cause, need to put American pilots in American planes to go and cluster-bomb his young men in their armored columns outside of Erbil. Now, if we're deciding that that is not our our fish to fry, and our fish to fry is in the south, then fine. Like I say, this is a terrific opening military move, but as a political statement, you know, if the Israelis had invented the cruise missile, they would never use it like this because they understand this.
 
 [03:17:01] Art Bell:  
 The whole thing, sir. Look, my program's ending. The whole thing is mysterious with regard to motivation and what we plan. I guess in due time we'll all find out. No time left. Say good night, America.
