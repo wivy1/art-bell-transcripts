@@ -13,7 +13,7 @@ Only one more item, and then off to our guests. And this one, you better pay att
 
 Okay, so once again, just so that you listen to the words and know that I wasn't actually dedicating this to Donald Trump, it was tongue in cheek. It was actually about everybody coming to America. If you listen to the words, it's rather plain actually. I say nevertheless Thursday's debate is going to be worth the watch,  worth the price of admission. Have no idea what's going to happen. Anyway, listen a little bit if you would to the words, and understand that I was trying to imply that the Donald, or no Donald, baby, we're America, and they're coming. That's it, Keith. Let it roll.
 
-[00:11:19] Ross Mitchell:  
+[00:11:20] Ross Mitchell:  
 Want to take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:11:37] Art Bell:  
@@ -687,7 +687,7 @@ Dark Matter News: A massive sinkhole has swallowed up an intersection in Brookly
 
 The fabled Bishopville, South Carolina swamp creature, known as Lizard Man, appears to have surfaced again Sunday afternoon. Sarah, a Sumter woman who says she went to church with a friend Sunday morning, stepped out of the sanctuary to see the lizard man running along the tree line. So she did what anyone else would do. She took a picture with her phone. She says they were just a mile or so from Scape Ore Swamp, the site of a similar spotting of what may also be the lizard man in May. A man who asked not to be identified submitted a short video of what he thought was the lizard man Monday morning. He said he took the video in May while coon hunting, but kept its existence quiet until he saw the reports of lizard man outside a church. Scape Ore Swamp is the area where most of the lizard man sightings over the last 30 years have been focused. Yes, there's quite a lot of local lore surrounding the reptilian humanoid, including the first sighting in the summer of 1988. There have been searches by Destination Truth and Mysteries at the Museum as recently as 2013. In a 2014 episode of Ancient Aliens, the lizard man was mentioned. The tales have been documented in a cryptology book titled Lizard Man: The Story of the Bishopville Monster. But the creature has not been seen in more than a decade. Until now, possibly creating yet another ripple in the swampy waters around Bishopville. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:28] Ross Mitchell:  
+[01:24:29] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:24:44] Art Bell:  
@@ -921,7 +921,7 @@ Yup.
 [01:44:01] Art Bell:  
 Okay. All right. Yup. This is Midnight in the Desert. I'm Art Bell.
 
-[01:45:09] Ross Mitchell:  
+[01:45:10] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:45:21] Art Bell:  

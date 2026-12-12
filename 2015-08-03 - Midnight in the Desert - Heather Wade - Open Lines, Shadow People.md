@@ -4,7 +4,7 @@
 **Guest:** Heather Wade  
 **Topics:** Open Lines, Shadow People  
 
-[00:00:00] Art Bell:  
+[00:00:31] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are in the world, all of which is covered by this program, Midnight in the Desert. My name is Art Bell, and we're going to have an interesting evening. I can tell already. Let me enumerate the rules. That takes about five minutes. No, it takes about one second. No bad language, and only one call per show. No bad language, one call per show. That was more seconds than that. Didn't need that many, did I? All right. I want to thank the usual people at the outset of the show. Telos for the great sound. Joe Talbot, and it is great sound. And I want to say this again. If you have not yet fitted some earbuds into whatever it is you use, oh man, you got to get to it. You really have got to get to it because we are in stereo and it sounds really good. All thanks to Telos, Keith Rowland, my webmaster, the producer position a new person in the seat. Heather Wade, welcome to Midnight in the Desert. Dr. J had a lot on his plate, however, he remains associate producer, and so he is still with us and assisting Heather, who I think is going to be dynamite in the job. The BellGab website, if you dare. People who love Art Bell got to change that name. I just can't say it. Midnight in Desert. That's another chat site. So people are asking, you know, where can I go to chat about the show? You can go to BellGab if you dare, or you can go to Midnight in Desert, and all will be well. BellGab is a little rough, vaguely lovable as always, but rough. And the stream guys who get us out there to you, `LV.net` gets it from here to there, and sales, of course, Peter Eberhart. He is our sales guy up in Alaska, way up north.
 
 Okay, a little announcement. Many are asking for Brendan and Barbara, you know the GIS, Ghost Investigators Society. The 20th. Actually, we were going to have them on this week, but it now looks like it will be the 20th. But they are scheduled for then, so yay! All right, a couple of things. We are actively now. Listen very carefully. If you're a computer person, if you're an app developer, attention! If you're knowledgeable in creating both iOS and Android apps, that's a lot of knowledge. That can access our subscriber database. That's what we're doing. We need a new app. So if you can design something that would access our subscriber database of logins to securely download and play the podcasts on mobile devices, then we need you. Or if you have expertise in adapting-these are not my words- or interfacing with existing membership software to publish a secure, password-protected RSS feed to current podcast players, that might work also. Greek to me. If you're interested, send your proposals to webmaster at `artbell.com`. That's webmaster at `artbell.com`. Okay, I hope somebody out there, and I'm certain there is somebody out there that can do it.
@@ -189,7 +189,7 @@ Maybe I can make a cameo appearance in a film when we get to California. I will 
 [00:31:08] Leo Ashcraft:  
 The robot bounced around the Boston area and was briefly taken to sea. One day it took in a Red Sox game, checking off one of the items on the bucket list created for it. But hitchBOT never made it off the East Coast. The creators were sent an image of the vandalized robot Saturday, but couldn't track its location because the battery was dead. They said they don't know who destroyed it or why. The robot was designed to be a talking travel companion and could toss out factoids and carry limited conversation. A GPS in the robot tracked its location and a camera randomly snapped photos about every 20 minutes to document its travels. During past travels, the robot attended a comic convention and a wedding, and it had its portrait painted in the Netherlands. It once spent a week with a heavy metal band. With the robot destroyed, Zeller said she was concerned about children who loved hitchBOT and followed it on social media. Her team doesn't plan to release the last photo of it to protect young fans who might be distraught. I'm Leo Ashcraft for Dark Matter News.
 
-[00:32:29] Ross Mitchell:  
+[00:32:28] Ross Mitchell:  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:32:40] Art Bell:  
@@ -588,7 +588,7 @@ Okay, bye.
 [00:52:33] Art Bell:  
 I appreciate it. Take care. Well, whatever it was, it was real. That's the one thing I know. It was real. This is Midnight in the Desert.
 
-[00:54:18] Ross Mitchell:  
+[00:54:17] Ross Mitchell:  
 Midnight in the Desert is a wild trip across the day's divider. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:54:30] Art Bell:  
@@ -876,7 +876,7 @@ So far, I don't have any.
 [01:06:11] Art Bell:  
 All right. Thank you very much. You know, one of the cool things about being on the program is that there is about a 30-second time differential between when we actually talk to you live and then when you finish your call. If you turn your radio on or your stream or whatever, you will hear your call. You'll hear the last at least 30 seconds of your call. So once again, that gentleman from Ireland, if you're outside the country, we'd love to have you. You're probably, if it's in Europe, having cup coffee right now or tea, and you're welcome to call us at MITD 55 on Skype. MITD 55. Let us go to. Well, no, we better not. I guess I better get it out of the way. We've got a break coming up, so let me do that. We're in open lines, and we're talking about anything you want. Now, I did bring up the subject of shadow people because I just couldn't keep it inside any longer. I'm Art Bell. This is Midnight in the Desert.
 
-[01:08:07] Ross Mitchell:  
+[01:08:44] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [01:08:52] Art Bell:  
@@ -1573,7 +1573,7 @@ Then local communities could set up their own downlink and an internet service p
 [01:45:24] Art Bell:  
 All right, buddy, I've got to go. I'm at break. Thank you very very much. Thanks. Bye. Take care. He's right, and I'm right too. We'll talk about bandwidth. It's not really so bad for this show.
 
-[01:47:19] Ross Mitchell:  
+[01:47:18] Ross Mitchell:  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:47:31] Art Bell:  
@@ -2197,14 +2197,14 @@ I think so. Yeah, yeah, no problem.
 [02:13:21] Art Bell:  
 All right. It's free. So hang loose. We'll get back to you in Ireland. Worldwide on the internet. This is Midnight in the Desert. I'm Art Bell.
 
-[02:14:07] Leo Ashcraft:  
+[02:14:03] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Flying snakes. While that may sound strange, flying snakes actually exist. The mystery of how flying snakes stay aloft may have been solved by scientists, though. These unusual reptiles, which are found in rainforests in Southeast Asia, are able to fling themselves from trees and elegantly glide through the air. Scientists say that the serpents radically alter their body shape to generate the aerodynamic forces needed to perform this feat. Professor Jake Socha from Virginia Tech, who carried out the study, said the snake is definitely not an intuitive glider. When you look at it, you'd say that thing should not be able to glide, and in its normal body configuration, that's probably true. But when it enters the air, when it takes off and jumps and leaps from a branch, it massively transforms its body. As it jumps, it flattens out from just behind the head to where the tail starts. What it is doing is taking its ribs and rotating them forwards towards the head and upwards towards the spine. The snake's body changes from having a very round cross section to one that is more squashed and concave at the bottom. He said the snake was producing an aerodynamic force that was comparable to that created by a scaled-down plane wing. As it's doing this, it's moving its head from side to side. It is passing waves down the body, and it looks like the animal is swimming in the air. The team says the snake could help to inspire robotic development, potentially leading to machines that can crawl, climb, and glide. This is Dark Matter News.
 
 A new jaw-dropping up-close video displays the eruption of the Piton de la Fournaise volcano, located on Reunion Island in the Indian Ocean near Madagascar. New footage of the eruption, which prompted evacuation on Friday, shows the fiery rivers of lava running down the slopes. The eruption lasted for three days before ending on Sunday, shortly after 11 a.m. local time. This is a World Heritage site and is one of the most active volcanoes in the world. The volcanic activity hampered the work of Malaysian investigators examining suspected debris of the MH370 flight found by beachcombers on Reunion Island on Wednesday. Malaysia Airlines flight MH370 went missing on March 8, 2014, with 239 people on board, shortly after taking off from the Malaysian capital of Kuala Lumpur en route to Beijing. Its disappearance prompted a massive international search lasting more than a year in the South Indian Ocean, the China Sea, and the Gulf of Thailand.
 
 CNN has reported that worms can invade your brain if you eat this common food. Once you consume them, they can move throughout your body, your eyes, your tissues, and most commonly your brain. They leave doctors puzzled in their wake as they migrate and settle to feed on the body they're invading. A classic parasite, but this one can get into your head. A British man was found to have a tapeworm moving inside his brain in 2013. This form of tapeworm had never been seen before in the United Kingdom. The patient had recently visited China, which, along with South Korea, Japan, and Thailand, has more regular occurrences of the parasite known as Spirometra. Four years earlier, the man had first experienced symptoms such as headaches, which the team of doctors had treated as tuberculosis, but then it returned. This time he had new symptoms. The worm was now pushing on a new part of his brain, causing seizures and weakness in his legs. The condition associated with this infection was in fact sparganosis. There is no known drug to effectively treat the infection, meaning that upon diagnosis, doctors had to be quick to remove the worm surgically. The adult form of the Spirometra tapeworm only occurs in the intestines of cats and dogs, but as these animals shed the worm's eggs in their feces, the eggs can enter and contaminate water. The resulting juvenile form of tapeworm, known as larvae, can then stay in water within certain small crustaceans or end up in frogs and snakes. As larvae, they can invade humans through ingestion or direct contact with infected animals. I'm Leo Ashcraft for Dark Matter News.
 
-[02:19:03] Ross Mitchell:  
+[02:19:04] Ross Mitchell:  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART, that's 1-952-225-5278.
 
 [02:19:17] Art Bell:  
