@@ -1244,7 +1244,7 @@ Refined, yes, into the fuel.
 If you have the science,
 
 [02:00:34] Craig Winn:  
-Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. [passage omitted] Two of them in particular have very short half-lives. [passage omitted] In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
+Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. [passage omitted] In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
 
 [02:01:38] Art Bell:  
 Sure.

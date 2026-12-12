@@ -1270,19 +1270,19 @@ Yeah, good morning, Art. It's Dan in McLean, Virginia. I had a question concerni
 Yeah, it's a really good question, Dan. We have been tracking these, and I'm sure you're aware of the controversy, doctor, of these contrails that are not what they used to be. It appears something is being sprayed that is not usual, and we have a million things to speculate about. But a lot of people have thought that perhaps some of this could be used to track emissions that are being made from some place.
 
 [02:32:38] Nicholas J. Begich:  
-That's you know it's plausible. You know I haven't followed that as closely as as a lot of others have, and quite quite frankly, there's maybe even something else that should be considered [passage omitted]
+That's you know it's plausible. You know I haven't followed that as closely as as a lot of others have, and quite quite frankly, there's maybe even something else that should be considered because in the context of electromagnetic weapon systems, [passage omitted]
 
 [02:33:16] Art Bell:  
 Exactly.
 
 [02:33:17] Nicholas J. Begich:  
-And so, in this sense, it's certainly plausible. I mean, we know from the military's own literature that [passage omitted] only the enemy is adversely affected, is the concept. You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
+And so, in this sense, it's certainly plausible. I mean, we know from the military's own literature that this methodology for sort of introducing your troops into the battlefield safely [passage omitted] but only the enemy is adversely affected, is the concept. You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
 
 [02:33:52] Art Bell:  
 Yeah.
 
 [02:33:53] Nicholas J. Begich:  
-[passage omitted] And that research was done in South Africa. It's being done in the United States, and it's being done around the world. So these are not these are all very profound in terms of when you look at them. I mean, we think about the things we saw in mainstream media, cloning. I mean, that whole concept coming into reality from science fiction was a shock to the whole planet.
+[passage omitted] and you've spread some kind of a disease that can cover a whole population. And that research was done in South Africa. It's being done in the United States, and it's being done around the world. So these are not these are all very profound in terms of when you look at them. I mean, we think about the things we saw in mainstream media, cloning. I mean, that whole concept coming into reality from science fiction was a shock to the whole planet.
 
 [02:34:33] Art Bell:  
 Oh, as far as I'm concerned, I would be willing to lay money that in a lab somewhere in the world, a human being has already been cloned.

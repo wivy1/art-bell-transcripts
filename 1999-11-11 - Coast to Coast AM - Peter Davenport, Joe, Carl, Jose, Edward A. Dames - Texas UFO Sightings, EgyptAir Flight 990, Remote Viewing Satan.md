@@ -1320,7 +1320,7 @@ Right. There, the physical security of the depot was was not breached. The locks
 So they could not have been used.
 
 [01:54:32] Edward A. Dames:  
-[passage omitted] There were no instructions where to fly to. [passage omitted] and there's no codes.
+[passage omitted] There were no instructions where to fly to. Don't go to Kiev, [passage omitted] don't go to Moscow, those kinds of things, and there's no codes.
 
 [01:54:46] Art Bell:  
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?

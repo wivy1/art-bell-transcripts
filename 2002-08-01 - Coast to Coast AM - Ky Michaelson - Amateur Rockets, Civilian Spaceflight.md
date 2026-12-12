@@ -850,7 +850,7 @@ Well, see, I tried to build rockets, and I built bombs
 [passage omitted] And actually, a rocket is nothing more than a controlled explosion.
 
 [01:09:02] Art Bell:  
-[passage omitted]
+You know what I use for fuel? [passage omitted]
 
 [01:09:05] Ky Michaelson:  
 Oh yeah.
@@ -862,13 +862,13 @@ Oh yeah.
 Yeah,
 
 [01:09:12] Art Bell:  
-[passage omitted]
+[passage omitted] You know, the entire thing goes off.
 
 [01:09:19] Ky Michaelson:  
 Yeah, I I don't I don't want to see over the air the right way to do it. But you were right on the right track.
 
 [01:09:27] Art Bell:  
-Oh, it produced a wonderful thrust, actually. [passage omitted]
+Oh, it produced a wonderful thrust, actually. Except usually my nozzles destroyed themselves. [passage omitted]
 
 [01:09:38] Ky Michaelson:  
 [passage omitted]
