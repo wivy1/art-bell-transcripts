@@ -1415,7 +1415,7 @@ I mean, if the Bible's already been proven to be the truth, and if there's going
 Then, ma'am, what he just said makes all the sense. What good would it do? In other words, if that is what is coming, what good does it do to know that? If you read your Bible and you believe your Bible, then you know it's coming anyway. So I think your answer is appropriate, Ed. First time caller line, you're on the air with Major Ed Dames.
 
 [01:44:50] Caller 10:  
-Greetings from Birmingham, Alabama.
+Greetings from Birmingham, Alabama, Art.
 
 [01:44:52] Art Bell:  
 Alabama, yes, sir.
@@ -1442,7 +1442,7 @@ Oh, I see. In terms of the prophecies, yes, preparation would be for survival, p
 But my question had to do with a methodological question. Why do you trust remote viewing as opposed to maybe exegesis of those prophecies? I'm referring specifically to your past prognostication about the mark of the beast being an AIDS vaccine, which seems to be clearly absurd considering what the scriptures actually say about it.
 
 [01:46:00] Edward A. Dames:  
-The only way you can trust remote viewing is to actually be skilled in it yourself. I'm not asking anyone who is not skilled in the techniques and the methods to trust it. It would be like, how would you trust that machine over there that is parked on that runway to actually fly? It looks like just a piece of metal to me, and there's no way I'm going to get in that. And you're saying it's going to fly at a thousand miles an hour?
+The only way you can trust remote viewing is to actually be skilled in it yourself. I'm not asking anyone who is not skilled in the techniques and the methods to trust it. It would be like, how would you trust that machine over there that is parked on that runway to actually fly? It looks like just a piece of metal to me, and there's no way I'm going to get in that. And you're saying it's going to fly at a thousand miles an hour? Uh-uh.
 
 [01:46:22] Caller 10:  
 Well, actually, that was not my question. Why I might trust remote viewing. I was asking why do you trust remote viewing? And I might ask him and Sylvia a question. Why would you? I mean, excuse me. What's the distinction between clairvoyance and remote viewing? As well as, in light of what the scriptures say and sacred tradition says, that these forms of divination are actually condemned by the God who has allegedly revealed the revelation.
@@ -2263,7 +2263,7 @@ You're both wrong.
 [02:20:51] Art Bell:  
 Cool. At least you gave us that much. All right, Ed. Hold on. That was my best shot too, and I'm wrong. Oh well. From the high desert, this is Coast to Coast AM where anything, and I mean anything, can happen.
 
-[02:21:44] Ross Mitchell:  
+[02:22:13] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:22:49] Art Bell:  

@@ -1866,7 +1866,7 @@ Whether it hits the earth or doesn't hit the earth, it's like a harbinger. It's 
 [02:44:04] Art Bell:  
 All right, hold it right- hold it right there. We're at the top of the hour, and we will be right back. You're listening to Coast to Coast AM. I'm Art Bell, and what you're listening to is prophecy. I want you to bear that in mind. Want to take a ride? Stay tuned.
 
-[02:44:59] Unknown Speaker 1:  
+[02:45:14] Unknown Speaker 1:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-8033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Network.
 
 [02:46:26] Ross Mitchell:  

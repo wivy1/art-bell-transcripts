@@ -2084,7 +2084,7 @@ I sure will.
 [02:10:01] Art Bell:  
 All right. Stay right there.
 
-[02:11:42] Art Bell:  
+[02:11:53] Art Bell:  
 Good morning, everybody. I'm Art Bell, and I have not told anybody tonight but I've been switching my headsets. You know the headset microphone. I've got a brand new one, and I used it in the first hour, and then in the second hour I went back to my old one, and now I'm coming back to my new one again. And what I just discovered is I can no longer swing around and empty my ashtray in the trash can without ripping my own head off. So there's one big difference right away. Others now that I've said something will say, "Well, yes, I can hear the difference in the audio."
 
 [02:16:05] Art Bell:  
