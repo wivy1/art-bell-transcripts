@@ -618,7 +618,7 @@ Well, that makes all yeah that makes all of us. I do too.
 Yeah, and as for this is Clinton there, and her little comment, I only got one thing to say to her, and the last gentleman you were talking to was supporting her so well. Is it's time to get real and face reality? It's a whole whole other world.
 
 [01:09:46] Art Bell:  
-All right, I thank you for the call, dear Art. The lights flickered here in East San Diego County for a brief time at 11:55 p.m. Simultaneous with that, the signal from KFMB San Diego, where the transmitters are, they're about 55 miles west of here, dropped to about half strength for five seconds before coming back. About 30 seconds later, the lights flickered again, but KFMB was not affected. So something's going on out there, and I'm getting endless numbers of faxes noting a significant magnetic shift from true north. Weird. Check this out. Police waiting out barricaded man with pet rats, Billings, Montana. Tear gas and a water cannon failed to drive Robert Dorton from his motel home Tuesday, where he had been barricaded for two days, keeping police from confiscating his pet rats. Police evacuated the area around the townhouse motel in downtown Billings because Dorton fired several dozen shots from a room that neighbors said has been his home for eight years. The standoff began Monday after Dorton refused to open his door to an animal control officer who was responding to complaints about the rats? Tenants of the motel said they had seen two rats the size of cats. Ooh! In Doran's room, he was seen kissing one of the rodents and referred to them as my brothers. The neighbors complained. [passage omitted] According to Sergeant Ken Dove, we're kind of doing the Freeman thing here, just kind of sitting and waiting. Rats as big as cats, and he's holed up. Ooh, I need to hear from Billings. People in Billings, call me. Is this really going on? Rats as big as cats? Can you imagine a rat as big? I've got a 17-pound cat. You imagine a 17-pound rat? And he's kissing them too. I wonder if a rat really makes a good pet. I mean, they don't look like they make a good pet. They're ugly. That doesn't mean they don't make good pets. Rats, perhaps, are very loving creatures. But I don't know about kissing one of them. I wouldn't do that. First time caller line, you're on the air. Hello.
+All right, I thank you for the call, dear Art. The lights flickered here in East San Diego County for a brief time at 11:55 p.m. Simultaneous with that, the signal from KFMB San Diego, where the transmitters are, they're about 55 miles west of here, dropped to about half strength for five seconds before coming back. About 30 seconds later, the lights flickered again, but KFMB was not affected. So something's going on out there, and I'm getting endless numbers of faxes noting a significant magnetic shift from true north. Weird. Check this out. Police waiting out barricaded man with pet rats, Billings, Montana. Tear gas and a water cannon failed to drive Robert Dorton from his motel home Tuesday, where he had been barricaded for two days, keeping police from confiscating his pet rats. Police evacuated the area around the townhouse motel in downtown Billings because Dorton fired several dozen shots from a room that neighbors said has been his home for eight years. The standoff began Monday after Dorton refused to open his door to an animal control officer who was responding to complaints about the rats? Tenants of the motel said they had seen two rats the size of cats. Ooh! In Doran's room, he was seen kissing one of the rodents and referred to them as my brothers. The neighbors complained. Firefighters tried unsuccessfully to break into the room with a chainsaw. Police fired tear gas into the room when the pepper spray had no apparent effect. Doran, who police suspect has a gas mask, responded with gunshots. Officers also fired water into the apartment with a remote-controlled nozzle elevated on a fire truck ladder. Thornton did not come out. According to Sergeant Ken Dove, we're kind of doing the Freeman thing here, just kind of sitting and waiting. Rats as big as cats, and he's holed up. Ooh, I need to hear from Billings. People in Billings, call me. Is this really going on? Rats as big as cats? Can you imagine a rat as big? I've got a 17-pound cat. You imagine a 17-pound rat? And he's kissing them too. I wonder if a rat really makes a good pet. I mean, they don't look like they make a good pet. They're ugly. That doesn't mean they don't make good pets. Rats, perhaps, are very loving creatures. But I don't know about kissing one of them. I wouldn't do that. First time caller line, you're on the air. Hello.
 
 [01:13:11] Caller 16 (Chris):  
 Yeah, hang on, Art. Let me get the radio.
@@ -1176,19 +1176,19 @@ Well, he's got like 16 of them in there, I guess.
 Oh, that's a lot. Especially in the motel room, that's no good.
 
 [01:49:06] Caller 24 (Mike):  
-[passage omitted]
+Yeah, he's in his bathroom. Or this is when they put the tear gas in there.
 
 [01:49:11] Art Bell:  
-[passage omitted]
+He took off into the bath. So that's how he escaped the tear gas.
 
 [01:49:15] Caller 24 (Mike):  
-[passage omitted]
+Yeah, he locked himself in the bathroom and put a mattress up against the doors.
 
 [01:49:18] Art Bell:  
 Yeah.
 
 [01:49:19] Caller 24 (Mike):  
-[passage omitted]
+And then he's got gas mask and everything.
 
 [01:49:22] Art Bell:  
 I suppose he brought all his rats in with him.
@@ -1779,10 +1779,10 @@ And then coming back in on it and merging with.
 There was a radar signature, and then there, you know, as there always is with this kind of thing, they later said no, it was just a radar anomaly or an echo or something. You know, that's what they always say.
 
 [02:12:59] Caller 33:  
-[passage omitted]
+So I mean, what's happening then is, I mean, is it really possible for a handheld missile to circle an aircraft like that?
 
 [02:13:12] Art Bell:  
-[passage omitted]
+Yes.
 
 [02:13:12] Caller 33:  
 [passage omitted]
