@@ -196,7 +196,7 @@ Yes. I know. See, I knew there'd be a use for those things before it was all ove
 [00:26:36] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
-[00:26:46] Art Bell:  
+[00:26:44] Art Bell:  
 I realize that it is cruel and wrong of me to laugh about BlackBerry. So I am consider me properly, personally chastened. Sorry about that. I don't know why it just it gets me. Patrick, welcome back. Patrick Burns is my guest, and unless he got angry and left because the BlackBerry left, so we're about to get down to it. But so that is what you use BlackBerry, and that's fine. It's a digital recorder, which is interesting because you get, you know, in the old days people used reel-to-reel recorders and tape sets and all that stuff, and of course that added so damn much noise to already hard-to-hear things that that what you're using is. Wait a minute, I'm getting something here, Patrick. I don't know anything about you, do I? Except you know what was written here from my producer, right? Never known you or anything, and yet I sense you're the cat story in the news. You're a cat person, right?
 
 [00:27:55] Patrick Burns:  
@@ -649,7 +649,7 @@ Oh, more fire ant mounds.
 [00:59:58] Unknown Speaker 1:  
 Be nice.
 
-[00:59:58] Patrick Burns:  
+[00:59:59] Patrick Burns:  
 Oh, more fire ant mounds.
 
 [01:00:00] Unknown Speaker 1:  
@@ -661,19 +661,19 @@ Oh, oh, that was very, very clear, and I'm going to have you do it one more time
 [01:00:11] Patrick Burns:  
 Absolutely.
 
-[01:00:13] Patrick Burns:  
+[01:00:14] Patrick Burns:  
 Oh, more fire ant mounds.
 
-[01:00:13] Unknown Speaker 1:  
+[01:00:15] Unknown Speaker 1:  
 Be nice.
 
-[01:00:13] Patrick Burns:  
+[01:00:16] Patrick Burns:  
 Oh, more fire ant mounds.
 
-[01:00:13] Unknown Speaker 1:  
+[01:00:18] Unknown Speaker 1:  
 Be nice.
 
-[01:00:13] Patrick Burns:  
+[01:00:19] Patrick Burns:  
 Oh, more fire ant mounds.
 
 [01:00:20] Unknown Speaker 1:  
@@ -685,7 +685,7 @@ That's really something. All right, my guest is an amazing guy, Patrick Burns. A
 [01:01:19] Ross Mitchell:  
 No call screening. No waiting on hold. No requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
-[01:01:32] Art Bell:  
+[01:01:33] Art Bell:  
 Okay, so Elizabeth says I'm listening intently and cannot hear these EVPs. I think that Patrick needs to change his equipment. The GIS group provided very clear EVPs. These are much more difficult to hear. I disagree, Elizabeth. I hear them just fine. Now, if you're listening on a phone or an iPad or something like that, I would say get some headphones. You need headphones. But I am hearing the EVPs just fine. And I heard that be nice very very clearly. So let's try another and see how we hear it, Patrick.
 
 [01:02:15] Patrick Burns:  
@@ -835,7 +835,7 @@ Yeah.
 [01:10:48] Patrick Burns:  
 Let me play it again.
 
-[01:10:51] Unknown Speaker 2:  
+[01:10:52] Unknown Speaker 2:  
 Chuck. Chuck. Chuck.
 
 [01:10:58] Art Bell:  
@@ -1132,19 +1132,19 @@ Oh.
 [01:29:23] Patrick Burns:  
 Her name comes through. She was present with me on this tour this evening, and you'll hear a male voice say Marley.
 
-[01:29:32] Patrick Burns:  
+[01:29:33] Patrick Burns:  
 We're on the south side of 432 Abercorn.
 
 [01:29:38] Unknown Speaker 2:  
 Marley. Marley. Marley. Marley.
 
-[01:29:46] Patrick Burns:  
+[01:29:44] Patrick Burns:  
 Who- Yeah.
 
 [01:29:46] Art Bell:  
 I do hear it. I hear Marley. It's not really loud, but it is there.
 
-[01:29:51] Patrick Burns:  
+[01:29:50] Patrick Burns:  
 No, it's not really loud.
 
 [01:29:51] Art Bell:  
@@ -1189,7 +1189,7 @@ I've gotten some really good responses in cemeteries. I know some people, you kn
 [01:31:40] Art Bell:  
 That's right. You know. All right, hold tight. We're going to break here. And when we come back, more EVPs and your questions as well.
 
-[01:32:14] Ross Mitchell:  
+[01:32:16] Ross Mitchell:  
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:32:34] Art Bell:  
@@ -1327,7 +1327,7 @@ Really?
 [01:41:38] Patrick Burns:  
 Yeah. Let's listen.
 
-[01:41:43] Art Bell:  
+[01:41:48] Art Bell:  
 Well, that said Go away, Chuck.
 
 [01:41:51] Patrick Burns:  
@@ -1339,7 +1339,7 @@ Yeah. Yeah.
 [01:41:54] Patrick Burns:  
 Let's hear it. Okay.
 
-[01:42:01] Patrick Burns:  
+[01:41:59] Patrick Burns:  
 Oh! You're absolutely right. You're absolutely right. Okay.
 
 [01:42:06] Art Bell:  
@@ -1360,7 +1360,7 @@ A close call to me.
 [01:42:19] Patrick Burns:  
 Yeah, I hear Chuck again.
 
-[01:42:22] Art Bell:  
+[01:42:23] Art Bell:  
 Chuck is
 
 [01:42:23] Patrick Burns:  
@@ -1372,7 +1372,7 @@ Not real close to camera. Go.
 [01:42:25] Patrick Burns:  
 Yeah. I definitely-
 
-[01:42:27] Art Bell:  
+[01:42:35] Art Bell:  
 How did you get camera out of that?
 
 [01:42:37] Patrick Burns:  
@@ -1387,7 +1387,7 @@ Yeah, we'll see what they think. Like I said, I this is the thing you know about
 [01:43:24] Art Bell:  
 Let's pause here. We're going to open the phone lines. So if you have questions about any of the past ones, you want them repeated? That's fine. If you have any comments, positive, negative, that's fine. Here are the phone numbers. The public line is area code 952-225-5278. Put a one in front of that, so it's 1-952-225-5278. If you're calling otherwise, of course, we are available on Skype. If you're in North America, MITD51, MITD51. Outside, rest of the world, MITD55. That's Midnight in the Desert, MITD55. Just go to the little plus sign in Skype, add us as a contact, and then you will find us in your contact list, and you can call us. So, all that said, let's take a break right here, and we'll come back with Patrick Burns and your questions, your observations, whatever it is you want to say. That's what we're here for. This is Midnight in the Desert, exploring some pretty unusual areas, some of them clearly beyond.
 
-[01:44:59] Ross Mitchell:  
+[01:45:12] Ross Mitchell:  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:25] Art Bell:  
@@ -1792,7 +1792,7 @@ I'm sitting outside in the dark. I live out in the country. It's pitch black out
 [01:57:30] Art Bell:  
 I gotta go, Abby. I gotta go.
 
-[01:57:44] Ross Mitchell:  
+[01:57:58] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:14] Art Bell:  

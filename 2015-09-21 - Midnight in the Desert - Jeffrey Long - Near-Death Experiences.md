@@ -426,20 +426,32 @@ Dark Matter News. I'm Leo Ashcraft. The crowded field of competitors for the Rep
 [01:12:00] Unknown Speaker 1:  
 First recording from space station.
 
+[01:12:03] Unknown Speaker 3:  
+Ten, nine.
+
 [01:12:05] Chris Hadfield:  
 What is a spaceship but another form of ship.
 
 [01:12:07] Unknown Speaker 2:  
-For over 30 years, the space shuttle turned space history.
+For over 30 years, the space shuttle earned its place in history.
 
 [01:12:10] Chris Hadfield:  
 The whalers and the explorers and the merchant traders that were sailing all around the world.
 
-[01:12:16] Unknown Speaker 2:  
+[01:12:14] Unknown Speaker 3:  
+Seven, six.
+
+[01:12:16] Unknown Speaker 4:  
+Discovery, you have a go for... start on time.
+
+[01:12:17] Unknown Speaker 2:  
 One final time from the start of a sentimental journey into history.
 
 [01:12:20] Chris Hadfield:  
 They were in this little microcosm of humanity, and they understood their experience better because they sang the songs that describe it with each other. They wrote them as they went.
+
+[01:12:22] Unknown Speaker 3:  
+All three engines up and burning. Two, one.
 
 [01:12:34] Leo Ashcraft:  
 Space Sessions: Songs from a Tin Can is the first album set to be released by retired Commander Chris Hadfield on October 9th. His guitar and vocal tracks were entirely recorded in space during a six-month stay on the International Space Station, with the rest of the album being multi-tracked back on Earth. Hadfield had brought a guitar to the space station on his first space mission as a gift about 20 years ago. Some tracks were earlier compositions, while others were written in his tiny sleeping pod, the quietest place in the very noisy environment. After testing various ways to complete the task, he resorted to using his iPad stuck to the wall with Velcro, a slim Larrivee parlor acoustic guitar, and a microphone for recording equipment. No microphone stand was required in the zero gravity environment; it just floated there in front of him with ease. He had to adjust the strumming and holding the guitar in a new way, referring to it as if playing on Earth, but almost like standing on your head. His singing voice was also affected on the recordings from having his sinuses blocked. His first song, "The Jewel of the Night," released via YouTube on Christmas Eve, 2012. He had a smashing hit with a cover of David Bowie's "A Space Oddity," recorded on a Saturday with the help of his terrestrial son, Evan Hadfield. Bowie himself loved the song, stating that it was possibly the most poignant version of the song ever created. Thanks to Commander Hadfield's active social media accounts, interest in NASA and space exploration has increased around the globe. And sporting a bushy mustache might actually be cool again too. What do you think of Hadfield's version of "Space Oddity" compared to other covers of the song? Do you think mustaches were cool in the first place? For more about Chris and his music, visit his official homepage at chrishadfield.ca. I'm Leo Ashcraft. Dark Matter News.

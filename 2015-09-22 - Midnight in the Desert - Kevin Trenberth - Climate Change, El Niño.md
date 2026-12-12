@@ -689,7 +689,7 @@ Yes, sir. All right, doctor, hold tight. We're at a kind of a short break here. 
 [01:50:34] Kevin Trenberth:  
 Yes, all right.
 
-[01:50:35] Art Bell:  
+[01:50:36] Art Bell:  
 So here we go, Scott. You're on the air.
 
 [01:50:39] Caller 8 (Scott):  
@@ -843,13 +843,13 @@ At least not on the global basis. But of course, people do build barriers of var
 [02:04:34] Art Bell:  
 There you go. I mean, look-it's just science, doggone it! How come people don't get that? Ocean levels are higher; they're going higher. That's science. It's fact. And for some reason, I just-I don't get it. People don't want to accept it, no matter what. They don't want to accept it. Escondido, you're on the air. Hello. Hello. Going once. Going twice.
 
-[02:04:59] Caller 11:  
+[02:04:58] Caller 11:  
 Art?
 
-[02:05:00] Art Bell:  
+[02:04:58] Art Bell:  
 Yes?
 
-[02:05:00] Caller 11:  
+[02:04:59] Caller 11:  
 Art, hello. Hi. I'd like to ask the professor about all this volcanic activity that we're in right now. This has been the most underwater and above the water in precedented history. Well, we going to charge them for their carbon output, or what?
 
 [02:05:16] Art Bell:  
