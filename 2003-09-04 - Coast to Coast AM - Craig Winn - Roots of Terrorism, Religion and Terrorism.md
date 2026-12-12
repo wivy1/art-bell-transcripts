@@ -1226,7 +1226,7 @@ Yes. In fact, when I talk with the Mossad, they they believe as I do that it's a
 Yeah, isn't a dirty bomb the most likely?
 
 [01:59:10] Craig Winn:  
-Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. [passage omitted]
+Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. [passage omitted]
 
 [01:59:27] Art Bell:  
 Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, " Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
@@ -1244,7 +1244,7 @@ Refined, yes, into the fuel.
 If you have the science,
 
 [02:00:34] Craig Winn:  
-Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. [passage omitted] In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
+Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. [passage omitted] Two of them in particular have very short half-lives. [passage omitted] In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
 
 [02:01:38] Art Bell:  
 Sure.
@@ -1262,7 +1262,7 @@ All you do is, in fact, what I did so that America would understand it in *Tea w
 Sure. And
 
 [02:02:03] Craig Winn:  
-[passage omitted] A million people would die.
+[passage omitted] New York would be uninhabitable for a century. A million people would die.
 
 [02:02:13] Art Bell:  
 That's a dirty bomb. a dirty bomb,
@@ -1283,7 +1283,7 @@ They are wrong. They're they're talking about ingredients that are used in medic
 Sure.
 
 [02:02:45] Craig Winn:  
-[passage omitted]
+[passage omitted] We've had 1,000 thefts in the last five years. [passage omitted]
 
 [02:02:58] Art Bell:  
 Well, there was once a day in the world when you could say to yourself nobody'd be crazy enough to do that because it'd be suicidal.

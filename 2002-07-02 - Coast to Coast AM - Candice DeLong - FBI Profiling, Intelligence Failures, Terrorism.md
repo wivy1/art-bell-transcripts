@@ -999,7 +999,7 @@ I see. All right. Well, do they? I don't know whether you have enough connection
 I do not know. I do not know. I haven't heard a single thing about it other than what I saw on TV last week, and it was just a brief headline. that
 
 [01:42:01] Art Bell:  
-There was really a lot of misinformation about that when it first happened. You know, they said, " Ah, this is crude. This is absolutely crude," or it was stolen from a lab or something or another. And then as time went on, they did genetic testing and they said, " Oh no, this isn't crude at all. [passage omitted] That it was extremely sophisticated.
+There was really a lot of misinformation about that when it first happened. You know, they said, " Ah, this is crude. This is absolutely crude," or it was stolen from a lab or something or another. And then as time went on, they did genetic testing and they said, " Oh no, this isn't crude at all. [passage omitted] that would equal biowarfare material." That it was extremely sophisticated.
 
 [01:42:30] Art Bell:  
 So all of that really changed. But boy, they sure did put out this. It was a crude nothing kind of story in the beginning.
@@ -1298,7 +1298,7 @@ Yes. I'll tell you what. Not enough was made of that. Art, [passage omitted]
 Yes.
 
 [02:08:03] Candice DeLong:  
-That plane would be in the Atlantic, and that was December twenty third. We'd still be looking for the pieces. It would have been determined within hours who Robert Reid was, the problems that he had had gotten on the plane. British intelligence knew that he was he was running around in in the mosque with a with one of the with Moussaoui, Zacarias Moussaoui. They went to the same mosque. We would have known what I'm saying if that flight 63, I think it was, had gone down, [passage omitted] And I don't think enough was made of that. I think that you you would have seen air travel all over the world just grind to a halt for the Christmas season, no less. And I just don't think enough was made of it. I you know, and here's this doofus guy. What the heck was he doing? Why did they have him do it? And we know from previous people that have been arrested that it was one of their plans to guy, Ramzi Yousef, who was convicted, one of the eleven, the leaders of the group in New York. It was he was the one that masterminded the first World Trade Center attack in 1993. He was after he fled a bomb factory that he was in when a bomb accidentally went off. He fled it, and the Filipino secret intelligence service found information that they shared with us his plan. [passage omitted]
+That plane would be in the Atlantic, and that was December twenty third. We'd still be looking for the pieces. It would have been determined within hours who Robert Reid was, the problems that he had had gotten on the plane. British intelligence knew that he was he was running around in in the mosque with a with one of the with Moussaoui, Zacarias Moussaoui. They went to the same mosque. We would have known what I'm saying if that flight 63, I think it was, had gone down, and it would have gone down [passage omitted] And I don't think enough was made of that. I think that you you would have seen air travel all over the world just grind to a halt for the Christmas season, no less. And I just don't think enough was made of it. I you know, and here's this doofus guy. What the heck was he doing? Why did they have him do it? And we know from previous people that have been arrested that it was one of their plans to guy, Ramzi Yousef, who was convicted, one of the eleven, the leaders of the group in New York. It was he was the one that masterminded the first World Trade Center attack in 1993. He was after he fled a bomb factory that he was in when a bomb accidentally went off. He fled it, and the Filipino secret intelligence service found information that they shared with us his plan. [passage omitted]
 
 [02:09:35] Art Bell:  
 Right.
@@ -1823,7 +1823,7 @@ One more quick question, perhaps. East of the Rockies, you're on air with Candic
 Yeah, I would like to ask Candice how she feels about biological attacks. I worry about that-a silent attack being next. Yeah.
 
 [02:51:19] Candice DeLong:  
-Well, it's scary. I I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. [passage omitted]
+Well, it's scary. I I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, [passage omitted]
 
 [02:51:54] Art Bell:  
 If it's in a missile, yeah. If

@@ -966,7 +966,7 @@ I hold it, Art. I took a look at that down and dirty at that gyre object. Oh. It
 Really? Yeah.
 
 [01:44:42] Edward A. Dames:  
-So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. [passage omitted] Now, where do you think we
+So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. [passage omitted] Now, where do you think we
 
 [01:45:23] Art Bell:  
 Test those? Australia.

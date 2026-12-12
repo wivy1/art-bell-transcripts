@@ -755,13 +755,13 @@ This shamrock apparently is from an air freight company's logo. These aircraft h
 Somebody out there will know what that logo means and get it to us. Great, guarantee you. Okay, let us finish up with Patty. I know we're gonna have to get some phone calls in here. There is one other question, though, that I have. Just one more, William. It didn't get answered. It was asked earlier in a fax, and that is, if people out there encounter this goo or whatever in the hell it is, what do you say to them about, you know, attempting to collect it? Is that potentially dangerous?
 
 [01:21:21] William Thomas:  
-It is. [passage omitted] It is vital, though, that people videotape or take still pictures of the goo in the situation they find it. All
+It is. [passage omitted] The tests are expensive. I have a source now that may be able to do that for us. It is vital, though, that people videotape or take still pictures of the goo in the situation they find it. All
 
 [01:21:56] Art Bell:  
 Right.
 
 [01:21:56] William Thomas:  
-[passage omitted]
+[passage omitted] That's messed up many of the samples so far.
 
 [01:22:16] Art Bell:  
 Right, Patty. Anything else you want to get to us?

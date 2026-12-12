@@ -1872,7 +1872,7 @@ In Iran, I'm sorry.
 In Iran? Yes. I don't know. I suppose that if somebody else doesn't, Israel will get around to it.
 
 [01:51:27] Caller 10:  
-Yeah, and I think that would cause big problems. But I think nobody would mess with Russia at this point, considering what they have gone through. [passage omitted]
+Yeah, and I think that would cause big problems. But I think nobody would mess with Russia at this point, considering what they have gone through. And after that, they need to send out special forces units [passage omitted]
 
 [01:51:46] Art Bell:  
 The Russians do a lot of that, sir. In fact, you may recall that the Russians, at various times, challenged to be as awful as they could be, lived up to every minute of it. When Russians were kidnapped, the Russian KGB or whatever agency in Russia had a number of the terrorists killed and sent their body parts back to those who were holding Russians for ransom. And I think, if I remember correctly, they were promptly released. The Russians play real hard, and they've been hit terribly. I mean, if you can imagine two hundred children and then what, another hundred and some odd adults destroyed, killed in that attack. I believe Russia, and I believe that they will do exactly what they have said they will do, and it could cause a number of international problems. It's hard to go marching into another country and just go after people, but that's exactly what they're going to do. We live in very dangerous times. Wildcard line, you're on the air.

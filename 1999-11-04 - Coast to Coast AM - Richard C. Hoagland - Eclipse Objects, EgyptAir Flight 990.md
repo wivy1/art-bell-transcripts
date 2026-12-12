@@ -214,7 +214,7 @@ This was of the transponder. I understand.
 Gotcha. Gotcha. Gotcha. I got you. But what does it mean?
 
 [00:22:39] Richard C. Hoagland:  
-Well, it means that something attacked that aircraft from. Now, don't take me wrong when I say this, but from inside, this is an airplane that is flown by computers. [passage omitted] The thing that I am hoping they're going to do, besides bringing up the black boxes, is get the avionics from this aircraft to see what happened in those computers. Because if it was terrorism, and again I point to bright star going on with no mention at all in the press at all. [passage omitted]
+Well, it means that something attacked that aircraft from. Now, don't take me wrong when I say this, but from inside, this is an airplane that is flown by computers. [passage omitted] The thing that I am hoping they're going to do, besides bringing up the black boxes, is get the avionics from this aircraft to see what happened in those computers. Because if it was terrorism, and again I point to bright star going on with no mention at all in the press at all. That would have been a much more elegant way to, quote, "leave no fingerprints," to make it look as if it was just mechanical failure.
 
 [00:23:25] Art Bell:  
 Could an airplane be hacked?

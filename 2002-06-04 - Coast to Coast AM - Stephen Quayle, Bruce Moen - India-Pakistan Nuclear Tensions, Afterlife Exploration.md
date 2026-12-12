@@ -8,7 +8,7 @@
 In the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. first time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:09] Art Bell:  
-Sure is. My guest is Stephen Quayle. You've got to have a an attitude about this kind of thing. You know, if they're going to go to war, there's not a whole hell of a lot we can do about it. Or maybe there is. I don't. You know, Richard Hoagland the other night was saying there is. We have the we could actually stop it if it got started. I'm not as confident about that. This is what Stephen Quayle has on his website is really cool. I don't know, I kind of like it. By the way, you'll notice on my website tonight on on the webcam photo, I've got a Premiere Network Operations T-shirt on. They just sent that to me. Thank you very much, guys. And in celebration of that, I think, see, I'm on the Map Blaster page, and so where is my network there in Sherman Oaks, California? [passage omitted] And let's see, there's the network. Oh no, wouldn't be there. Wouldn't be there. In fact, it blasts out to Burbank actually. So now there went the network. All right, in a moment back to Stephen Quayle. Well Stephen, I really like your map damage setup here. Destroying the network was actually somewhat satisfying. Hitting that red button. You know you could, you know how you could make it even a a little better, you need you would need some moving GIFs. But what you have is you have a mushroom cloud, and you show it detonating at the precise place, and then a spreading out, and then you have little red rays that are the radiation. Just a suggestion.
+Sure is. My guest is Stephen Quayle. You've got to have a an attitude about this kind of thing. You know, if they're going to go to war, there's not a whole hell of a lot we can do about it. Or maybe there is. I don't. You know, Richard Hoagland the other night was saying there is. We have the we could actually stop it if it got started. I'm not as confident about that. This is what Stephen Quayle has on his website is really cool. I don't know, I kind of like it. By the way, you'll notice on my website tonight on on the webcam photo, I've got a Premiere Network Operations T-shirt on. They just sent that to me. Thank you very much, guys. And in celebration of that, I think, see, I'm on the Map Blaster page, and so where is my network there in Sherman Oaks, California? So I think I'm going to blow them up. Let's see why. Well, let's go. [passage omitted] And looks like it detonates somewhere near Oxnard Street. And let's see, there's the network. Oh no, wouldn't be there. Wouldn't be there. In fact, it blasts out to Burbank actually. So now there went the network. All right, in a moment back to Stephen Quayle. Well Stephen, I really like your map damage setup here. Destroying the network was actually somewhat satisfying. Hitting that red button. You know you could, you know how you could make it even a a little better, you need you would need some moving GIFs. But what you have is you have a mushroom cloud, and you show it detonating at the precise place, and then a spreading out, and then you have little red rays that are the radiation. Just a suggestion.
 
 [00:03:15] Stephen Quayle:  
 Yeah, the other thing good about that is you can show the fallout pattern. The fallout pattern would be good too. You could extrapolate
@@ -35,7 +35,7 @@ No.
 No, huh? And that's India's bitching about that, and and I suppose in a sense we are too. What What do you really think that the U.S. position in all this is? I I had Richard C. Hoagland on the other night. You know what he said? He said that we have the technology to actually blast those things in the in the in the lift phase and prevent that war essentially from occurring. We we we do you think we do?
 
 [00:06:37] Stephen Quayle:  
-Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. [passage omitted] Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
+Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. [passage omitted] We have our different space-based weapons platforms that are operational. [passage omitted] Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
 
 [00:08:05] Art Bell:  
 It's a real macabre way to look at all this for sure.
@@ -122,7 +122,7 @@ And then the deal is U.S. Air Force using that that specific computer program. T
 That's what 35 times the size of Hiroshima Nagasaki, right?
 
 [00:14:42] Stephen Quayle:  
-Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. [passage omitted]
+Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. [passage omitted]
 
 [00:15:04] Art Bell:  
 I would guess pretty much. How do you kill more people with a surface burst or an airburst?
@@ -131,7 +131,7 @@ I would guess pretty much. How do you kill more people with a surface burst or a
 Probably in in the the density of population, the the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
 
 [00:15:21] Art Bell:  
-[passage omitted]
+Wouldn't it be lower tech to have a surface burst? [passage omitted]
 
 [00:15:26] Stephen Quayle:  
 Oh yeah, [passage omitted] You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
@@ -923,13 +923,13 @@ He said counter innocent sucker. He said if it's run perfectly, you pretend to b
 Right?
 
 [01:18:21] Bruce Moen:  
-[passage omitted]
+You go to his place and you steal his, [passage omitted]
 
 [01:18:25] Art Bell:  
 Yeah.
 
 [01:18:26] Bruce Moen:  
-[passage omitted]
+Because you're then sitting in your own home waiting for this fellow to come in, and when he comes in, you flip on the lights and reveal that you know he's playing innocent sucker. [passage omitted]
 
 [01:18:40] Art Bell:  
 Well, but how do you kill someone who's already dead?

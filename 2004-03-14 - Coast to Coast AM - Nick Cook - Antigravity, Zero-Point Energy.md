@@ -610,7 +610,7 @@ No, no, I know you didn't. But I have read it in kind of some of the more extrem
 Well, if you okay. Well, if you think like our top defense chiefs would have to think. Then one of the things that you would have to think would be, if we have a war, the first thing that we want to knock out is the enemy's satellites. They've got to go, boom, like that. They've got to be the first thing that goes. Take communications away from them, and you take, you know, you... So I just, I guess, for one second, I don't believe that we don't have the capability to blast a satellite the hell out of space if we want to.
 
 [00:49:59] Nick Cook:  
-Oh, I am. I have no doubt that that capability exists. I mean, you're absolutely right. Given that, as you say, modern warfare relies, if not wholly, then almost wholly, on the ability to rely on information derived from space, and America knows that. America's rivals know that. [passage omitted] and I've no doubt that that capability is ready for deployment. But that doesn't mean that it's up there waiting in space.
+Oh, I am. I have no doubt that that capability exists. I mean, you're absolutely right. Given that, as you say, modern warfare relies, if not wholly, then almost wholly, on the ability to rely on information derived from space, and America knows that. America's rivals know that. And if you want to disable that capability, the capability of your enemy, you're absolutely right. [passage omitted] and I've no doubt that that capability is ready for deployment. But that doesn't mean that it's up there waiting in space.
 
 [00:50:35] Art Bell:  
 But how could you not test it?
@@ -631,10 +631,10 @@ Well, [passage omitted]
 Well, you know, anti-satellite weapons have been around for while. In fact, you know, almost 20 years ago, the states deployed what it called was an ASAT, an anti-satellite weapon, launched from a fighter aircraft, actually, which was a missile that could head off into space, attack a a particular satellite. But you're right, beam weapons are also out there. I mean, the most identifiable beam weapon is the laser. The Soviets tested very high power lasers during the 1980s, and we can only presume that that capability still exists. The states too had a very adept laser capability. [passage omitted]
 
 [00:52:27] Art Bell:  
-Well, I'm not all that great with physics, Nick, Nick, but [passage omitted]
+Well, I'm not all that great with physics, Nick, Nick, but it seems to me that a laser, with its limitations in going through the atmosphere [passage omitted]
 
 [00:52:46] Nick Cook:  
-Well, it would be, but still we have the capability even now to overcome. I mean, you're right. [passage omitted] The Russians did. The state has that capability too. Of course, it's more effective if you do it in space, but it doesn't have to be there.
+Well, it would be, but still we have the capability even now to overcome. I mean, you're right. Getting a beam to propagate correctly through a dense atmosphere is a very challenging requirement, [passage omitted] The Russians did. The state has that capability too. Of course, it's more effective if you do it in space, but it doesn't have to be there.
 
 [00:53:23] Art Bell:  
 All right, we're really here tonight to talk about zero point. Well, you know, we'll probably talk about a lot of things, but I do want to talk about if the world doesn't come up with something pretty soon to replace fossil fuels, then either we're going to run out of them, or we're going to so damage our planet ecologically that it won't matter. So, so a new energy source is really important, and everybody's heard a lot about this zero-point energy, so called. Nobody's really exactly seen it yet? As far as I know, what do you know about it so far?

@@ -868,7 +868,7 @@ Yeah,
 Yeah, I I don't I don't want to see over the air the right way to do it. But you were right on the right track.
 
 [01:09:27] Art Bell:  
-[passage omitted]
+Oh, it produced a wonderful thrust, actually. [passage omitted]
 
 [01:09:38] Ky Michaelson:  
 [passage omitted]
@@ -877,7 +877,7 @@ Yeah, I I don't I don't want to see over the air the right way to do it. But you
 Really,
 
 [01:09:52] Ky Michaelson:  
-[passage omitted]
+That will withstand the heat, yes.
 
 [01:09:55] Art Bell:  
 God, if only I had known, it would have saved a limb of my mother's. Anyway, would have saved the rug in her living room. Now you put rockets on all kinds of things, like bicycles. You put wheelchair. You put rockets on a wheelchair.

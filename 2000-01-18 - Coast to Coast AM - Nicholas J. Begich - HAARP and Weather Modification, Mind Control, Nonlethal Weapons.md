@@ -623,7 +623,7 @@ You know, I I don't think so. And where I think the the technology is going, and
 Do you have any idea over what sort of geographic area? In other words, how how small would be the area affected by this EMP pulse, or how big would it be?
 
 [01:03:03] Nicholas J. Begich:  
-Well, if you look at the if you look at a U.S. patent, the one I was referencing earlier by the Department of Energy, it's [passage omitted], and it says this invention relates generally to the transmission of pulses of energy, and more particularly, the propagation of localized pulses of electromagnetic or acoustic energy over long distances without divergence.
+Well, if you look at the if you look at a U.S. patent, the one I was referencing earlier by the Department of Energy, it's patent number 4959559, and it says this invention relates generally to the transmission of pulses of energy, and more particularly, the propagation of localized pulses of electromagnetic or acoustic energy over long distances without divergence.
 
 [01:03:25] Art Bell:  
 Right.
@@ -968,7 +968,7 @@ That technology is possible. That technology exists. I mean, even the the contro
 Technology. Okay, doctor. I think most of us know that you can detonate a nuclear weapon high up in the atmosphere and take out perhaps a great part of North America's transistors. In other words, goodbye computers, goodbye everything that is solid state just-it's gone. Now, are you saying that, for example, a weapon has been developed in your view that could do that without the detonation of a nuclear device?
 
 [01:55:42] Nicholas J. Begich:  
-Absolutely. In fact, it it is cited within the documents on HAARP, and it's also cited on smaller scale weaponry down to the size weapons that are used for disabling an automobile for for policing use, for instance. In fact, we have a Justice Department of Justice article on on that very device and the patent that goes along with it. You know, all of this is is from a small scale to a large scale. [passage omitted] in one big burst.
+Absolutely. In fact, it it is cited within the documents on HAARP, and it's also cited on smaller scale weaponry down to the size weapons that are used for disabling an automobile for for policing use, for instance. In fact, we have a Justice Department of Justice article on on that very device and the patent that goes along with it. You know, all of this is is from a small scale to a large scale. The principles apply. [passage omitted] in one big burst.
 
 [01:56:46] Art Bell:  
 Right. Yes. Oh, I can certainly imagine that. I can certainly imagine that. Well, I'm not exactly sure where this leaves us. It seems to me it leaves us. reasonably defenseless. In other words, right now, as you said, how about at the government level? In other words, if an energy device like that was unleashed on us, would we have a way? I mean, we can't even stop ballistic missiles. Can we stop something coming at the speed of light? I I don't
@@ -1276,7 +1276,7 @@ That's you know it's plausible. You know I haven't followed that as closely as a
 Exactly.
 
 [02:33:17] Nicholas J. Begich:  
-And so, in this sense, it's certainly plausible. [passage omitted] You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
+And so, in this sense, it's certainly plausible. I mean, we know from the military's own literature that [passage omitted] only the enemy is adversely affected, is the concept. You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
 
 [02:33:52] Art Bell:  
 Yeah.
