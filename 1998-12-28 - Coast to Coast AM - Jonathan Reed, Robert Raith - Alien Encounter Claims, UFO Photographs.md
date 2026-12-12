@@ -2602,7 +2602,7 @@ Dr. Reed,
 Where are you, sir?
 
 [02:03:09] Caller 22:  
-Well, I'm stationed at Porterville, California.
+Well, I'm stationed at Fort Irwin, California.
 
 [02:03:11] Art Bell:  
 All right.
