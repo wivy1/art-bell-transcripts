@@ -164,7 +164,13 @@ Yes, within within certain perimeters. the way they the way they do that is the 
 Yes.
 
 [00:21:52] Nicholas J. Begich:  
-The way the patents read, and see, we found the 12 patents associated with this specific project, and those we describe very carefully in the book, and we break out exactly what they mean. [passage omitted]
+The way the patents read, and see, we found the 12 patents associated with this specific project, and those we describe very carefully in the book, and we break out exactly what they mean. But with that mirror that they create, they have the ability to move it, and focus it, and direct it.
+
+[00:22:08] Art Bell:  
+Wow.
+
+[00:22:09] Nicholas J. Begich:  
+So that that pulsed energy coming off of it actually goes directionally the way they want it to go.
 
 [00:22:14] Art Bell:  
 Oh boy! So in other words, if we were in a battle, take take situation for example in Iraq.
@@ -206,19 +212,37 @@ Right, and I and I have picked up some of that same same data, and and you know 
 Speculative. But but but I wanted to add to that. On top of the night, we had all this magnetic anomaly baloney going on. I started getting faxes from people. You may have even heard me read one from people who said, you know, it's funny thing, we were in this wonderful mood, and the other day, and on the very day the magnetic business occurred, and all of a sudden, a light-hearted, happy mood turned into a depressed, for no reason, and there was a whole group, a depressed, unusual, strange mood, just like that.
 
 [00:25:51] Nicholas J. Begich:  
-Yeah, and that can happen, [passage omitted] The text has three hundred and fifty-seven footnoted sources, so as people roll through, they can actually go to those source documents and see for themselves. [passage omitted] Now let's talk about what the military said when we interviewed them about the earth penetrating tomography application.
+Yeah, and that can happen, and... But what it requires in order to happen is it requires an ELF in the low range, in the one to thirty hertz range, is what the research shows, and we point to that research in the text. The text has three hundred and fifty-seven footnoted sources, so as people roll through, they can actually go to those source documents and see for themselves. But when you're operating in that low frequency range, if it's delivered in the right waveform at the right frequency, you can create these effects. Now let's talk about what the military said when we interviewed them about the earth-penetrating tomography application. What they told us...
 
 [00:26:25] Art Bell:  
-In other words, looking for underground tunnels and bunkers and so
+In other words, looking for underground tunnels and bunkers and so on.
 
 [00:26:28] Nicholas J. Begich:  
-On. Right, and it will, and they can do that. [passage omitted] The only difference is is that it's coherent or it's rhythmic. But that's exactly the condition you need to create these debilitating effects. [passage omitted]
+Right.
 
-[00:27:11] Art Bell:  
-Modulated
+[00:26:28] Art Bell:  
+Mm-hmm.
 
-[00:27:12] Nicholas J. Begich:  
-[passage omitted] and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the the way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time,What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that and that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy. You
+[00:26:29] Nicholas J. Begich:  
+And it will, and they can do that. But they also are operating in that one to thirty hertz range, is what they acknowledge. And they said, "But you know, it's no problem because we're operating... When the energy comes back to Earth, it's essentially the same as what otherwise might naturally occur in the Earth." The only difference is that it's coherent or it's rhythmic. But that's exactly the condition you need
+
+[00:26:53] Art Bell:  
+Yes.
+
+[00:26:53] Nicholas J. Begich:  
+To create these debilitating effects. In fact, José Delgado at Yale showed that you only needed energy levels at one fiftieth, one over five zero, of the Earth's naturally occurring energy strength, if you will.
+
+[00:27:07] Art Bell:  
+Uh-huh.
+
+[00:27:08] Nicholas J. Begich:  
+The only difference is it had to be coherent or rhythmic.
+
+[00:27:10] Art Bell:  
+Pulsed. Uh-huh. Modulated. Pulsed.
+
+[00:27:13] Nicholas J. Begich:  
+That's right. And so here's what we have: we have HAARP that's able to be directed over a very large area, create conditions fifty times more powerful than what's necessary, and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the the way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time,What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that and that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy. You
 
 [00:28:10] Nicholas J. Begich:  
 Can't see it. All right, Doctor, you said there were other ionospheric heaters about the world. Again, I'm a ham radio operator, and for years we suffered with something that we called the woodpecker, right,
@@ -239,7 +263,7 @@ It's you know it it is and here's how it here's how it chases back when we when 
 Can you can you tell us how that occurs? In other words, normally, from a dipole radiator, as you pointed out earlier, the radiation starts with a narrow beam, and as it goes out, further it goes out, it spreads out. How do you technically reverse that process?
 
 [00:31:10] Nicholas J. Begich:  
-[passage omitted] One of the other things that we found in those patents, and this is what really triggered my interest from the very beginning, is there were these references to two New York Times articles, one from 1915 and one from 1940. And I thought you know what the heck is a New York Times articles referenced in a patent? that's from the 1980s, going back that far. And the first thing that jumps in my mind is it's got to be Tesla. And when I pulled those New York Times articles, that's exactly what it was. And it was about his weapon system that people, you know, still talk about and remember, which was this system that would melt engines at distance and would create all of these really highly unusual effects. And people equated it with particle beams and all different kinds of things. But those were the that was the stimulus for Bernard Eastlund's genius as he applied it to this particular technology.
+What they're doing is they're firing them in series, which is creating a cyclotron resonance. And so, if you think about it, it's sort of corkscrewing it up as it's focusing it. But it's a firing sequence that's unique to this heater, and the way they sequenced it created this focused beam, but it required a larger array and the ability to fire in a certain sequence to create that effect. And we had some radio engineers take a look at all of these patents and tell us, you know, tell us, "Will this work? How will this work?" And then we pulled the original patent file, which actually diagrammed this effect that I'm describing. But in simple terms, it was the firing sequence with the antennas and the particular antenna configuration and design that created this effect. One of the other things that we found in those patents, and this is what really triggered my interest from the very beginning, is there were these references to two New York Times articles, one from 1915 and one from 1940. And I thought you know what the heck is a New York Times articles referenced in a patent? that's from the 1980s, going back that far. And the first thing that jumps in my mind is it's got to be Tesla. And when I pulled those New York Times articles, that's exactly what it was. And it was about his weapon system that people, you know, still talk about and remember, which was this system that would melt engines at distance and would create all of these really highly unusual effects. And people equated it with particle beams and all different kinds of things. But those were the that was the stimulus for Bernard Eastlund's genius as he applied it to this particular technology.
 
 [00:32:49] Art Bell:  
 Do you think what they called a beam weapon then was focused RF?
@@ -335,13 +359,13 @@ Problem is, it's a little messy, okay, from a technological standpoint. But thin
 An EMP pulse without a nuclear detonation.
 
 [00:42:26] Nicholas J. Begich:  
-Right. So you have an EMP without radiation, [passage omitted]
+Right. So you have an EMP without radiation, and you can directionally direct it using ionospheric mirrors.
 
 [00:42:31] Art Bell:  
 How narrow do you think the beam width at at the point back on Earth would be? Do you have any guesses?
 
 [00:42:38] Nicholas J. Begich:  
-[passage omitted]
+Well, they're saying, like, I think... My memory serves me, it's about 30 degrees.
 
 [00:42:44] Art Bell:  
 Thirty degrees. All right. Well, listen, everybody. Again, we're we're talking about radiation in frequencies between one and thirty hertz, which has a distinct biological effect on human beings. It confuses them. It we really don't quite altogether know what it does, but it affects the biological human being. Physiologically affects you.
@@ -350,10 +374,10 @@ Thirty degrees. All right. Well, listen, everybody. Again, we're we're talking a
 I think we do know what it is. I mean, it it will definitely disrupt mental function. There's no question. The literature is clear, and and we lay that literature out in a in a very pragmatic way as we approach it. And we only cite military documents and mainstream science, mainstream media, because that's all you need. There's enough.
 
 [00:43:27] Art Bell:  
-All right. What have you got? Have you got confusion? What actually happens to a person subjected at at what power levels, at these frequencies? What happens to that
+All right. What have you got? Have you got confusion? What actually happens to a person subjected at what power levels, at these frequencies? What happens to that person?
 
 [00:43:36] Nicholas J. Begich:  
-Person? [passage omitted] Now, if you think about, let me just kind of go through where where that's at. In the lower range, say one hertz to around four hertz, is a state that you're in when you're in very very deep sleep. The next level, which is called theta, which is running from about four to say seven hertz, is is a state that you're in, sort of in a semi-sleep state. You might even hit some of that when you're awake. Alpha state, next state up, is a good state for creative work, creative thinking. And then above that, above say 13 hertz, you get into beta, which is sort of an awake, alert state. But the higher you go, the more agitated you get. So as you hit 30 hertz as a predominant brainwave frequency, that's what you're doing when you're screaming at somebody at a very, very loud decibel,
+At one fiftieth a power level that would naturally occur in the earth, which is, you know, that's the power level necessary to create, say, mood swings, to create a state where you just can't think clearly, things are confused. And what you're talking about is it has to be the right waveform, pulsed at the right frequency, and that frequency range is at one to thirty hertz. Now, if you think about, let me just kind of go through where where that's at. In the lower range, say one hertz to around four hertz, is a state that you're in when you're in very very deep sleep. The next level, which is called theta, which is running from about four to say seven hertz, is is a state that you're in, sort of in a semi-sleep state. You might even hit some of that when you're awake. Alpha state, next state up, is a good state for creative work, creative thinking. And then above that, above say 13 hertz, you get into beta, which is sort of an awake, alert state. But the higher you go, the more agitated you get. So as you hit 30 hertz as a predominant brainwave frequency, that's what you're doing when you're screaming at somebody at a very, very loud decibel,
 
 [00:44:47] Art Bell:  
 Or
@@ -753,10 +777,13 @@ I'm familiar with this concern because it has been explored here in Alaska. And 
 Yes.
 
 [01:35:08] Nicholas J. Begich:  
-Will it will it make those flaps move when they're when they when and limit the pilot from being able to control them? Exactly. And what the Air Force has done is the answer is yes, it can. And the Air Force here in Alaska, when they set the system up, set up a radar that supposedly is supposed to capture anyone coming into the area and shut the transmitter off if they get too close to
+Will it will it make those flaps move when they're when they when and limit the pilot from being able to control them? Exactly. And what the Air Force has done is the answer is yes, it can. And the Air Force here in Alaska, when they set the system up, set up a radar that supposedly is supposed to capture anyone coming into the area and shut the transmitter off if they get too close.
+
+[01:35:29] Art Bell:  
+Ah, okay.
 
 [01:35:29] Nicholas J. Begich:  
-Don't create the effect. But here's the other part of that equation: at the same time, they're saying they're guarding against it. In the documents that we found that they produced, they're looking to create what they're describing as a runaway effect in the ionosphere, where there's a huge energy effect. And then the question is, can they shut it off? And that's a really, really important question for pilots to be asked.
+So you don't create the effect. But here's the other part of that equation: at the same time, they're saying they're guarding against it. In the documents that we found that they produced, they're looking to create what they're describing as a runaway effect in the ionosphere, where there's a huge energy effect. And then the question is, can they shut it off? And that's a really, really important question for pilots to be asked.
 
 [01:35:54] Art Bell:  
 It is. In addition, when they go to this hundred billion watt mode, and you're talking about a 30 degree beam width coming back to Earth. How do you control aircraft in such a wide zone as that?
@@ -1001,7 +1028,13 @@ Becker extensively in our text. We quote his book Cross Currents in particular, 
 And you think that's exactly what HAARP is going to do?
 
 [01:53:58] Nicholas J. Begich:  
-Exactly. And and what we had said earlier, and I think several hours ago, was the idea that Jose Delgado, while working at Yale University, one of the brightest folks in terms of of this kind of technology, in terms of brain entrainment and manipulation of brain patterns, [passage omitted] So in that sense, you know, we have tremendously more energy available with HAARP and systems like HAARP to create those effects.
+Exactly. And what we had said earlier, and I think several hours ago,
+
+[01:54:04] Art Bell:  
+Yes.
+
+[01:54:04] Nicholas J. Begich:  
+Was the idea that José Delgado, while working at Yale University, one of the brightest folks in terms of this kind of technology, in terms of brain entrainment and manipulation of brain patterns, found that energy levels at one fiftieth, one over five zero, of the Earth's naturally occurring energy, was sufficient as long as the energy was rhythmic, you know, or the frequency was rhythmic and in the right waveform. So in that sense, you know, we have tremendously more energy available with HAARP and systems like HAARP to create those effects.
 
 [01:54:36] Art Bell:  
 Well, to imagine that our government would not, given the opportunity, like to be able to control behavior around the world or in areas of conflict, remotely electronically, to imagine they would not move forward in these areas, you would have to be one of the more naive people walking the face of the planet. Wildcard line, you're on the air with Dr. Nick Begich. Hi. Hi, KABC
@@ -1028,7 +1061,13 @@ Okay, Schumann resonance.
 Right.
 
 [01:55:33] Nicholas J. Begich:  
-The the answer is is yes. Okay, but you know the Schumann resonance at 7.83 hertz, which is sort of the natural pulsation of the Earth. It does vary from place to place slightly. Okay. Okay. [passage omitted] Now, going back to the question about Zhirinovsky and what he was saying, I believe this is exactly the class of weapons and weapons similar to this that he was speaking about. And I think the scalar technologies, which is a whole other area that that you know we could spend four hours on on that as well. And it's an area that, from my perspective, I just don't have enough. It would take me another year of research to come back and talk four hours and feel like I could be halfway intelligent about it. But the fact is, that's a whole new area, and there's a lot of things going on in that area. I believe that our government, Soviet government, and other developed governments have those kinds of technologies, but the HAARP system itself generating scalar waves is kind of the wrong word. But scalers is certainly one of the capabilities. When you think of them creating standing waves using two of these, you know, creating those scalar scalar
+The the answer is is yes. Okay, but you know the Schumann resonance at 7.83 hertz, which is sort of the natural pulsation of the Earth. It does vary from place to place slightly, okay?
+
+[01:55:45] Art Bell:  
+Okay.
+
+[01:55:46] Nicholas J. Begich:  
+But if you zero in on that resonance and you are pulsing energy at the same frequency, then you're disturbing the Earth itself. In other words, you can create this small input again, large output. If they hit that window frequency, that's at the right pulsation of already naturally occurring frequencies, they can create a very large output. And that's where when we were talking earlier, could it create a pole shift? Could it create some kind of a magnetic shift or some kind of other, you know, potential disaster? I think the answer is yes. If it's at the right frequency, right energy level, that resonance effect is extremely powerful. Now, going back to the question about Zhirinovsky and what he was saying, I believe this is exactly the class of weapons and weapons similar to this that he was speaking about. And I think the scalar technologies, which is a whole other area that that you know we could spend four hours on on that as well. And it's an area that, from my perspective, I just don't have enough. It would take me another year of research to come back and talk four hours and feel like I could be halfway intelligent about it. But the fact is, that's a whole new area, and there's a lot of things going on in that area. I believe that our government, Soviet government, and other developed governments have those kinds of technologies, but the HAARP system itself generating scalar waves is kind of the wrong word. But scalers is certainly one of the capabilities. When you think of them creating standing waves using two of these, you know, creating those scalar scalar
 
 [01:57:19] Nicholas J. Begich:  
 Effects.

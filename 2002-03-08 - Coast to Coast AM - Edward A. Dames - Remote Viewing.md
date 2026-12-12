@@ -1195,16 +1195,16 @@ That's right.
 Okay.
 
 [01:38:53] Edward A. Dames:  
-But what we can do is establish targets on somebody's targeting list, and it appears that there is one Al Qaeda cell on the loose in on the U.S. mainland, and the bureau has not rolled these folks up yet, and they're still out there. [passage omitted] The one they're looking at right now, and the one that they they have they have set their sights on, literally, is can I say this in the air?
+But what we can do is establish targets on somebody's targeting list, and it appears that there is one Al Qaeda cell on the loose in on the U.S. mainland, and the bureau has not rolled these folks up yet, and they're still out there. And we think, we firmly believe, that they did not acquire an aircraft and were after a jet airliner and didn't make it. That this jet airliner was going to be crashed into a nuclear power plant on the West Coast, and that was the target. But this was frustrated because the planes were grounded before they could get one into the air, hijack one and get it into the air. But they have been working, and they have come up with their own plan, independent of any orders from... They're cut off communications, but they're still looking at targets. The one they're looking at right now, and the one that they they have they have set their sights on, literally, is can I say this in the air?
 
 [01:40:00] Art Bell:  
 I don't know.
 
 [01:40:02] Edward A. Dames:  
-[passage omitted]
+It's a hydroelectric power plant. It's a... It's not the dam.
 
 [01:40:05] Art Bell:  
-Yeah, I mean, I mean, you can. [passage omitted]
+Yeah, I mean, you can. I mean, look, we got news just recently that the government knew or strongly suspected, you know, at some point that a ten-kiloton nuclear weapon was being brought into New York City.
 
 [01:40:20] Edward A. Dames:  
 No.
@@ -1219,16 +1219,28 @@ No, no, but I'm telling you, we know that that's not the case. Well, that is not
 Well, that yeah, we've subsequently found that out. But they admitted they thought that. Ed, hold on, we're at the bottom of the hour. We'll be right back and continue from this point. Stay right there.
 
 [01:41:14] Art Bell:  
-Well, so anyway, the answer really is yes. I want to know because I guess we've heard it almost all by now. [passage omitted] So I can't see that naming what they think is going to be what they're planning from your point of view is a bad thing. Ed, what do you think?
+Well, so anyway, the answer really is yes. I want to know because I guess we've heard it almost all by now. I mean, we all know that nuclear plants are a possible target, and that planes actually flew over them on the way to the World Trade Center and the Pentagon. Flew right over nuclear plants, so they could be a target. Dams, we all know Boulder Dam is being protected. I think we all, most adults in this country, understand that we have a lot of vulnerabilities in this country, and so naming a target that has been discerned through remote viewing can only have, in my opinion, positive consequences, meaning that something will be protected more heavily, somebody will regard it as possible intelligence and look into it or whatever. So I can't see that naming what they think is going to be what they're planning from your point of view is a bad thing. Ed, what do you think?
 
 [01:42:18] Edward A. Dames:  
-Well, I would agree, and I've gotten very positive feedback on on these projects from from law enforcement. Very positive feedback, indeed. [passage omitted] What do you do? You still have a mission, right? Right. [passage omitted]
+Well, I would agree, and I've gotten very positive feedback on on these projects from from law enforcement. Very positive feedback, indeed. [passage omitted] What do you do? You still have a mission, right?
+
+[01:42:50] Art Bell:  
+Right.
+
+[01:42:50] Edward A. Dames:  
+Mission is terror, and if your general mission is still to incapacitate a power plant, and that scares a lot of people, for instance.
 
 [01:43:00] Art Bell:  
 Sure.
 
 [01:43:00] Edward A. Dames:  
-[passage omitted] That's two million people without power. That's scary because now you have shown you've terrorized two million people plus.
+Let's say you took out Diablo Canyon Nuclear Power Plant.
+
+[01:43:04] Art Bell:  
+Yep.
+
+[01:43:05] Edward A. Dames:  
+Which was... happened to be on a target list. That's two million people without power. That's scary because now you have shown you've terrorized two million people plus.
 
 [01:43:14] Art Bell:  
 Sure.
@@ -1738,13 +1750,13 @@ Happens to a lot of people actually.
 Well, I'm turning them off and turning them on. Sometimes whole banks of them.
 
 [02:19:00] Edward A. Dames:  
-Yeah, it's actually a fairly common phenomenon. It
+Yeah, it's actually a fairly common phenomenon.
 
-[02:19:03] Unknown Speaker 8:  
-Is. It sure is.
+[02:19:02] Art Bell:  
+It is. It sure is.
 
 [02:19:03] Edward A. Dames:  
-Is and it's strange.
+It is, and it's strange.
 
 [02:19:05] Caller 9:  
 Well, I'm sure glad to hear you say that. It doesn't seem like it happens when when it's a it's not a conscious effort. It it seems just the second my mind lapses from conscious to unconscious, it does it.
@@ -1839,16 +1851,19 @@ Okay, that was my question. Thank you both.
 Ah, you're very welcome. Take care. No, I think she got the description perfectly, perfectly accurately, and there was nothing reptilian said about it, nor even hinted about it. I I think what is described is kind of scarier in a way than any reptile you could describe. I mean, something beautiful, powerful, ultimate, without emotion, without caring, without even a soul.
 
 [02:24:47] Edward A. Dames:  
-I don't know about the soul part. That just obviously it's some
+I don't know about the soul part. That just... Obviously, it's...
 
 [02:24:51] Art Bell:  
-You add. It's just a
-
-[02:24:51] Unknown Speaker 10:  
-Word
+Something you add. It's just a word we use.
 
 [02:24:52] Edward A. Dames:  
-We use. It's the imagination, but it looks like it could freeze my soul.
+It's just imagination.
+
+[02:24:53] Art Bell:  
+Yeah. Yeah.
+
+[02:24:53] Edward A. Dames:  
+But it looks like it could freeze my soul.
 
 [02:24:55] Art Bell:  
 Yeah, yeah, yep, yep, yep. First time caller line. You're on the air with Major Ed Dames. Hello. Ah, hello. Yes, sir. Where are you?
@@ -2060,9 +2075,15 @@ Yeah. We're told to back off.
 Well, Joel, thank you for asking that provocative question. You were told to back off.
 
 [02:34:42] Edward A. Dames:  
-Yeah, we were getting in the way of an investigation, and that happens a lot. So, if we don't have the cooperation of law enforcement and authorities, on it doesn't matter whether we finger someone. [passage omitted]
+Yeah, we were getting in the way of an investigation, and that happens a lot. So, if we don't have the cooperation of law enforcement and authorities, on it doesn't matter whether we finger someone. We... If they're, for instance... Let's say I announce tonight, for instance, that this al-Qaeda cell was very serious... is now very seriously looking at the power plant...
 
-[02:35:08] Unknown Speaker 12:  
+[02:35:07] Art Bell:  
+Right.
+
+[02:35:07] Edward A. Dames:  
+Shasta Dam.
+
+[02:35:08] Art Bell:  
 Right.
 
 [02:35:09] Edward A. Dames:  

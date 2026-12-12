@@ -2850,13 +2850,13 @@ That's my
 Nature.
 
 [02:36:18] Caller 55 (Steve):  
-Hey, you know the Fourth of July is just around the corner, and you know everybody's trying to cheer you up, so I might as well try too, huh? [passage omitted]
+Hey, you know the Fourth of July is just around the corner, and you know everybody's trying to cheer you up, so I might as well try too, huh? You know what? Guys like to blow up stuff, right?
 
 [02:36:27] Art Bell:  
 Yeah.
 
 [02:36:27] Caller 55 (Steve):  
-[passage omitted]
+Have you ever made a dry ice bomb?
 
 [02:36:30] Art Bell:  
 No.
@@ -2925,7 +2925,7 @@ All right.
 Have a nice Fourth, man.
 
 [02:37:16] Art Bell:  
-Right. Thanks. See you later. Homemade fireworks. [passage omitted] No, I've never heard of that. Never have heard of that. It's a new one. First time caller line. You're on the air. Hi,
+Right. Thanks. See you later. Homemade fireworks. A dry ice bomb. No, I've never heard of that. Never have heard of that. It's a new one. First time caller line. You're on the air. Hi,
 
 [02:37:30] Caller 56:  
 Art Bell.

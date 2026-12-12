@@ -521,19 +521,19 @@ Again, we we are capacity constrained, and we do have an in-house project in add
 Interested.
 
 [00:55:27] Art Bell:  
-Well, I I'll I'll let you decide on the priority. I think
+Well, I'll let you decide on the priority.
 
 [00:55:30] Ed Dames:  
-I'd like to to go after Mr. Kramer
+I think I'd like to go after Mr. Kramer.
 
 [00:55:32] Art Bell:  
-Or his or
+Mr. Kramer.
 
-[00:55:34] Unknown Speaker 2:  
-His remains.
+[00:55:32] Ed Dames:  
+Or his... Or his remains.
 
 [00:55:35] Art Bell:  
-Nevertheless, you would be willing at some future date to to go and look and try and figure out who did this.
+Nevertheless, you would be willing at some future date to go and look and try and figure out who did this.
 
 [00:55:41] Ed Dames:  
 Of course, it would be a lot of a lot of fun.
@@ -581,7 +581,7 @@ Wow.
 Would it be possible at a distance? Forget the efficacy of doing such a thing for a second. Would it be possible to kill at a distance?
 
 [00:59:30] Ed Dames:  
-Negative. You cannot do that using mind alone. The the Czechs foisted that kind of idea upon the Russians early in the Cold War, and it's a complete farce. It was called psychotronics in those days. Psychotronics has evolved into other things these days. But no, you can't do it. You must use machinery to kill at a distance. [passage omitted] but you can't do it mind to mind.
+Negative. You cannot do that using mind alone. The the Czechs foisted that kind of idea upon the Russians early in the Cold War, and it's a complete farce. It was called psychotronics in those days. Psychotronics has evolved into other things these days. But no, you can't do it. You must use machinery to kill at a distance. And there, we're talking about attacking the clocking system of a human, that's our brain waves and our neurosystems, and effecting damage, but you can't do it mind to mind.
 
 [01:00:02] Art Bell:  
 All right, not all with Hale-Bopp is quite as every normal comet is, is it, Ed?
@@ -653,13 +653,13 @@ Well, the meteor showers that will be associated with Hale-Bopp are going to be 
 An engineered plant pathogen.
 
 [01:07:56] Ed Dames:  
-An engineered plant pathogen. Mm-hmm. And that plant pathogen will strike down, will actually lay a swath across initially equatorial Africa, [passage omitted] and will start to eliminate everything that's green. [passage omitted]
+An engineered plant pathogen. Mm-hmm. And that plant pathogen will strike down, will actually lay a swath across initially equatorial Africa, and it will quickly infect anything that's green, beginning with trees. And the equatorial region will act as an incubator. And this pathogen, and we're still looking at the biochemistry of it, will spread like wildfire, just like out of a science fiction book, The Andromeda Strain or what have you, and will start to eliminate everything that's green. We think it goes after the nitrogen fixation mechanism in the plants, but we need to do more work on this, and we will.
 
 [01:08:37] Art Bell:  
 It will kill everything.
 
 [01:08:39] Ed Dames:  
-All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, [passage omitted] And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. you'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines on this too.
+All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. you'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines on this too.
 
 [01:09:20] Art Bell:  
 Timelines, yes. I'm
@@ -743,7 +743,7 @@ It's out of our hands right now. We're going to be we're starving humans. We're 
 Well.
 
 [01:14:37] Ed Dames:  
-Now, luckily, luckily it does not attack phytoplankton in the ocean. Otherwise, we'd be really deprived of oxygen a great deal. [passage omitted] So we're lucky there.
+Now, luckily, luckily it does not attack phytoplankton in the ocean. Otherwise, we'd be really deprived of oxygen a great deal. It's going after land chlorophyll type. It's going after land plants, and it does not appear to affect the phytoplankton in the upper 200 feet of the ocean, which produce a lot of the oxygen that we breathe. So we're lucky there.
 
 [01:15:00] Art Bell:  
 Will some survive?
@@ -755,7 +755,7 @@ Yes, there will be some people survive. So what I, especially in developed count
 What are we talking about?
 
 [01:15:39] Ed Dames:  
-Greenhouses? We're talking about a greenhouse that's protected using filters [passage omitted] so that plants can grow and produce food isolated from the environment. That's not a difficult technology, but we're going to need to start to do that now at at at household level and at village level, so to speak.
+Greenhouses? We're talking about a greenhouse that's protected using filters to filter out probably one micron or better particulate matter like spores or whatever the heck this is that's going to be in the air, so that plants can grow and produce food isolated from the environment. That's not a difficult technology, but we're going to need to start to do that now at at at household level and at village level, so to speak.
 
 [01:16:09] Art Bell:  
 An engineered
@@ -872,7 +872,7 @@ I don't have the answer to that question. All bets are off mid next year. I mean
 You know, it's interesting, Ed. All the things that you said in past shows-babies dying, the jet stream coming to the ground, the environment worsening rapidly-all of these things fit into what you're now saying, which is, check me if I'm wrong. But Comet Hale-Bopp has, in some way, attached to it a hollow sphere.
 
 [01:26:10] Ed Dames:  
-A actually, it's a cylinder filled with very solid spheres. These spheres appear to to disintegrate. They they appear. It looks as if it would be meteoroids or a meteor shower coming in the Earth, but they essentially think of the use the analogy of dissolving in the atmosphere as they hit the atmosphere. [passage omitted]
+A actually, it's a cylinder filled with very solid spheres. These spheres appear to to disintegrate. They they appear. It looks as if it would be meteoroids or a meteor shower coming in the Earth, but they essentially think of the use the analogy of dissolving in the atmosphere as they hit the atmosphere. There really doesn't seem to be an impact per se, but they come in a swath over equatorial Africa, dissolve in the atmosphere, and in it are... We actually have some pretty good sketches of these particular spore-like things. They look like diatoms with spikes on them, little sticky spikes.
 
 [01:26:49] Art Bell:  
 We will perceive it as a meteor shower due to the debris from Hale-Bopp. Correct.
@@ -959,13 +959,10 @@ Definitely different than what Courtney said, but not by a country mile. In othe
 Well, well, Courtney went on to say that the sphere was a spaceship filled with Andromedans and Pleiadians.
 
 [01:35:30] Art Bell:  
-Yes,
-
-[01:35:31] Unknown Speaker 5:  
-He
+Yes, he did.
 
 [01:35:31] Ed Dames:  
-Did. In this case, it wasn't Andromedans; it's an Andromeda strain. That is a country mile, Art. Well, about about it's as much a country mile as saying that a swarthy, dark Arab-looking person fired a shoulder-fired missile at TWA Flight 800, when in fact the air-driven pump in System Three broke. That's a country mile, Art.
+In this case, it wasn't Andromedans; it's an Andromeda strain. That is a country mile, Art. Well, about about it's as much a country mile as saying that a swarthy, dark Arab-looking person fired a shoulder-fired missile at TWA Flight 800, when in fact the air-driven pump in System Three broke. That's a country mile, Art.
 
 [01:35:50] Art Bell:  
 All right, a country mile.
@@ -1129,17 +1126,14 @@ Well, I suppose an executor's blade, if viewed swinging in the sun and glinting,
 [01:51:46] Caller 1 (John):  
 Hi. How y'all doing?
 
-[01:51:48] Unknown Speaker 6:  
-Well,
+[01:51:48] Ed Dames:  
+Fine, thank you.
 
-[01:51:49] Art Bell:  
-You're
-
-[01:51:49] Unknown Speaker 7:  
-Listening. A
+[01:51:48] Art Bell:  
+Well, you're listening...
 
 [01:51:49] Caller 1 (John):  
-Very interesting show. I got several questions, if I can ask about two or three.
+A very interesting show. I got several questions, if I can ask about two or three.
 
 [01:51:54] Art Bell:  
 All right. Where are you?
@@ -1181,13 +1175,10 @@ That's good to know. How hard is that going to affect the people that are living
 Well, you're going to have. I would speculate a certain degree of a Mad Max scenario when the food stocks start to be depleted. Then you have a global economic collapse. It's not going to be pretty on the streets.
 
 [01:53:07] Art Bell:  
-Of
-
-[01:53:08] Unknown Speaker 8:  
-Course,
+So you...
 
 [01:53:08] Ed Dames:  
-It's not very pretty there now.
+Of course, it's not very pretty there now.
 
 [01:53:09] Art Bell:  
 It's not pretty there now. But one can imagine, were it really to get out of control, Ed, you're right. It'd be like Mad Max.
@@ -1283,22 +1274,16 @@ Right.
 And this medium said that I'll talk to your wife, and she can talk through me to you, and he went ahead and did that, and he went back four times, and they and there was no way that he didn't get the right answers. So he began to believe it. So then he started talking to his wife, asking what it was like after death, and she said, " I live in an unrestricted, time is no problem. I can be in two places almost instantly." She, her image, and everything like that. She could walk through tables or walls or anything she wanted because I got to thinking about that, and I figured that if you believe in mental telepathy, the medium and the dead. There has to be some medium there. There has to be some transmission. And and my my concept was that when we die, our soul dies because that's part of our mind, but our spirit is transmitted.
 
 [01:58:49] Art Bell:  
-All right. Well, I'm not sure that I. Okay. Let
+All right. Well, I'm not sure that I...
 
-[01:58:52] Ed Dames:  
-Me address this. It's a very very complex area. Again, it deals with the the subject is the discipline is called continuity of consciousness. But I'll give you a quick down and dirty vis a vis this topic. When you die, your soul goes away. Not your
+[01:58:51] Ed Dames:  
+Okay, let me address this. It's a very, very complex area. Again, it deals with the... The subject is... The discipline is called continuity of consciousness. But I'll give you a quick down and dirty vis-a-vis this topic. When you die, your soul goes away. In about twenty... after...
 
-[01:59:08] Unknown Speaker 9:  
-Soul.
+[01:59:07] Caller 3:  
+No, not your soul. I don't believe that.
 
-[01:59:08] Caller 3:  
-I
-
-[01:59:08] Unknown Speaker 10:  
-Don't believe
-
-[01:59:08] Unknown Speaker 2:  
-That. Your soul departs. Your your mind is like a cocoon that's shucked off by. what remains behind when a butterfly leaves, so your mind stays behind, but your soul goes goes away. So it's the inverse.
+[01:59:09] Ed Dames:  
+Your soul departs. Your mind is like a cocoon that's shucked off by... It's what remains behind when a butterfly leaves, so your mind stays behind, but your soul goes away. So it's the inverse.
 
 [01:59:23] Art Bell:  
 All right,
@@ -1517,13 +1502,10 @@ The Hawaiian photo.
 That's right.
 
 [02:13:41] Caller 6 (Clyde):  
-Have you ever spoken with a James Lloyd? He's had a prayer vigil over the air about speaking with you. Art ever heard anything about him? No,
+Have you ever spoken with a James Lloyd? He's had a prayer vigil over the air about speaking with you, Art. Ever heard anything about him?
 
-[02:13:53] Unknown Speaker 11:  
-I'm
-
-[02:13:54] Art Bell:  
-Sorry. Run that one by me again. He has had a prayer vigil about speaking with me.
+[02:13:53] Art Bell:  
+No, I'm sorry. Run that one by me again. He has had a prayer vigil about speaking with me?
 
 [02:13:58] Caller 6 (Clyde):  
 Yes, as amazing as may seem, again another shortwave broadcast. I don't know, hundred thousand watts or so around the world.
@@ -1744,11 +1726,8 @@ The first is to you, Art, about the soul containing body weight.
 [02:25:41] Art Bell:  
 Yes.
 
-[02:25:41] Unknown Speaker 12:  
-You
-
-[02:25:42] Caller 10:  
-Know, like when you tense up, how you weigh more. Could it be when you die, your organs are relaxing?
+[02:25:41] Caller 10:  
+Well, you know, like when you tense up, how you weigh more. Could it be when you die, your organs are relaxing?
 
 [02:25:48] Art Bell:  
 No, wait a minute. When you tense up, you do not weigh more.
@@ -1880,19 +1859,34 @@ Over by what?
 It'll be over by ten years, he said.
 
 [02:30:30] Caller 12:  
-Oh, oh, okay. So, in terms of the quickening, three and a half years-the original prediction. Ed's
+Oh, oh, okay. So, in terms of the quickening, three and a half years - the original prediction.
 
 [02:30:42] Art Bell:  
-Saying mid ninety eight.
+Ed's saying mid ninety-eight.
 
 [02:30:43] Ed Dames:  
-I'm saying that there. I think he's referring to this discontinuity. What my company calls a discontinuity, we have not discerned. Yeah, it seems to be
+I'm saying that there... I think he's referring to this discontinuity, what my company calls a discontinuity.
 
-[02:30:52] Unknown Speaker 15:  
-Around in
+[02:30:48] Caller 12:  
+Yeah.
 
-[02:30:52] Caller 12:  
-Terms of Teilhard de Chardin, so and the Omega Point.
+[02:30:49] Art Bell:  
+Yeah. Oh, okay.
+
+[02:30:49] Ed Dames:  
+We have not discerned...
+
+[02:30:50] Art Bell:  
+All right.
+
+[02:30:50] Caller 12:  
+Yeah, yeah.
+
+[02:30:51] Ed Dames:  
+It seems to be around...
+
+[02:30:51] Caller 12:  
+I was talking in terms of Teilhard de Chardin, so... and the Omega Point.
 
 [02:30:59] Ed Dames:  
 I don't know what those are. We have to explore those as topics. All that we know is we have this event that's out there. Whereas remote viewers, if we look at ourselves, we can't see ourselves anymore. It's very nonplussing to us, to say the least. We thought it was death, but it's not. And it's out about three and a half or four years, and we still don't know what it is.
@@ -1940,13 +1934,7 @@ To ask, Mr. Sergeant Ed.
 No, not Sergeant. That's a big demotion. He's Major Ed Dames.
 
 [02:32:40] Caller 13:  
-Major Ed
-
-[02:32:40] Unknown Speaker 17:  
-Dames.
-
-[02:32:43] Caller 13:  
-When 80 percent of the population dies, now would you guys were talking about these nuclear plants and stuff? Who would keep those up in order for the rest of population?
+Major Ed Dames. When 80 percent of the population dies, now would... You guys were talking about these nuclear plants and stuff. Who would keep those up in order for the rest of the population?
 
 [02:32:54] Ed Dames:  
 Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the the old reactors in Bulgaria and and places around
@@ -1997,7 +1985,7 @@ Just millennial madness, Art.
 No, it's not. No, there's something very real going on, and a lot of people know it, but they don't. They don't know the specifics of it, and that's what remote viewing you're saying.
 
 [02:36:55] Ed Dames:  
-That's what technical remote viewing does. We have to be technically correct. For instance, when we turn our attention to something like this specific pathogen, we're going to look at this pathogen. We have no idea what it is and its effects, [passage omitted] in order to perhaps come up with or help plant pathologists understand what they're dealing with. That's the kind of thing that we do.
+That's what technical remote viewing does. We have to be technically correct. For instance, when we turn our attention to something like this specific pathogen, we're going to look at this pathogen. We have no idea what it is and its effects, so we're going to need to go down to the molecular level as technical remote viewers and to look at its effects at molecular action sites and at the plant cell level in order to perhaps come up with or help plant pathologists understand what they're dealing with. That's the kind of thing that we do.
 
 [02:37:28] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Where are you, please?
@@ -2014,14 +2002,11 @@ Excuse me for the bad connection. It's fixed now. First of all, regarding affect
 [02:38:30] Ed Dames:  
 Yeah, I'll get the radionics in a moment. The only experience that I and my team have in something blocking us is with angels. That's the only thing we've ever run into.
 
-[02:38:42] Unknown Speaker 18:  
-Angels are
+[02:38:42] Caller 15:  
+Angels block you?
 
-[02:38:43] Unknown Speaker 19:  
-Real,
-
-[02:38:43] Ed Dames:  
-And they can edit information. They can they can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It it it was different from user to user, so it wasn't useful to us as a military tool.
+[02:38:42] Ed Dames:  
+Angels are real, and they can edit information. They can they can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It it it was different from user to user, so it wasn't useful to us as a military tool.
 
 [02:39:27] Caller 15:  
 Could it be very effective at times and other times not effective at all?
@@ -2141,25 +2126,16 @@ It was in in the first of the newscast. They have the regular CBS News.
 Yes.
 
 [02:46:27] Caller 17:  
-And then they have the local KFMB news. Following that, and
-
-[02:46:31] Unknown Speaker 20:  
-It
+And then they have the local KFMB news following that, and it was during the local section.
 
 [02:46:31] Art Bell:  
-Was during
-
-[02:46:32] Caller 17:  
-The local section.
-
-[02:46:33] Art Bell:  
-Okay.
+Right. Okay.
 
 [02:46:34] Caller 17:  
-But they specifically said JPL. All
+But they specifically said JPL.
 
 [02:46:36] Art Bell:  
-Right. Thank you very much.
+All right. Thank you very much.
 
 [02:46:38] Caller 17:  
 Okay.
@@ -2315,31 +2291,31 @@ You're right about that. All right, first time caller line. You're on the air wi
 Hi, I'm calling from West Los Angeles, and Ed, I would like to know if the techniques that a blind person would need to use for remote viewing would be any different than anyone else.
 
 [02:57:13] Ed Dames:  
-We think not. In fact, my challenge that I would like to take on would be Stephen Hawking's, because of the techniques that we use using the autonomic nervous system. We think that not only is it quite easy for a blind person to learn this, I think I would like to personally teach Stephen Hawking, the famous English physicist. Would I be
+We think not. In fact, my challenge that I would like to take on would be Stephen Hawking's, because of the techniques that we use using the autonomic nervous system. We think that not only is it quite easy for a blind person to learn this, I think I would like to personally teach Stephen Hawking, the famous English physicist.
 
-[02:57:38] Unknown Speaker 23:  
-Able
-
-[02:57:38] Caller 22:  
-To use Would I be able to use your video course to achieve this?
+[02:57:37] Caller 22:  
+Would I be able to use your video course to achieve this?
 
 [02:57:42] Ed Dames:  
-Only if there's somebody else there. You can't. We use illustrations. There's two important things that we illustrate in the video that you have to see prior to using our our protocols or checklist that comes with the video. And you have to have somebody take your hand, hold and hold it literally, hold your hand and produce some marks on the paper in a certain way. After you experience that, there's no problem any longer. So once that, you need someone to do that one time.
+Only if there's somebody else there. You can't. We use illustrations. There's two important things that we illustrate in the video that you have to see prior to using our our protocols or checklist that comes with the video. And you have to have somebody take your hand, hold and hold it literally, hold your hand and produce some marks on the paper in a certain way. After you experience that, there's no problem any longer.
 
-[02:58:10] Unknown Speaker 24:  
-So
+[02:58:09] Caller 22:  
+So once that...
 
-[02:58:11] Caller 22:  
-Once that's over with you, I can just go on and do the rest of my own.
+[02:58:09] Ed Dames:  
+You need someone to do that one time.
+
+[02:58:10] Caller 22:  
+So once that's over with, I can just go on and do the rest on my own?
 
 [02:58:13] Ed Dames:  
-That's it.
+That's it. No problem.
 
-[02:58:13] Caller 22:  
-No problem. All right. Thanks. All
+[02:58:14] Caller 22:  
+All right. Thanks a lot.
 
 [02:58:15] Art Bell:  
-Right. Thank you, sir. Wildcard line. You're on the air with Major Ed Dames. Good morning.
+All right. Thank you, sir. Wildcard line. You're on the air with Major Ed Dames. Good morning.
 
 [02:58:20] Caller 23 (Joe):  
 Hi. This is Joe in Carson City.
@@ -2363,13 +2339,13 @@ Actually, one of the military team members, one of the first of this country's r
 And
 
 [02:58:57] Ed Dames:  
-It appears that, unfortunately, I did not want to believe this, nor did I for many years. It appears that one. This is cursory information. We did not double check the work, but but we do have two remote viewing sessions to indicate [passage omitted]
+It appears that, unfortunately, I did not want to believe this, nor did I for many years. It appears that one. This is cursory information. We did not double check the work, but but we do have two remote viewing sessions to indicate that the flechette that punctured JFK's Adam's apple was fired from within the vehicle.
 
 [02:59:22] Caller 23 (Joe):  
 Wow!
 
 [02:59:23] Ed Dames:  
-[passage omitted] How bizarre! That's sad because, of course, it it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for ninety nine years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
+But not from a pistol, from a device. How bizarre! That's sad because, of course, it it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for ninety nine years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
 
 [02:59:55] Caller 23 (Joe):  
 Certainly.
@@ -2444,16 +2420,10 @@ Yes, I have a couple questions here, so don't hang up on me, Art. After I get do
 UFOs are you referring to?
 
 [03:06:51] Caller 25:  
-The ones here on Earth, the
+The ones here on Earth, the ones we see every day.
 
-[03:06:52] Unknown Speaker 2:  
-Ones we see every
-
-[03:06:53] Caller 25:  
-Day.
-
-[03:06:54] Ed Dames:  
-There's if you if you name a specific sighting, that's what we target. If you look at UFOs in general, there's all kinds of species.
+[03:06:52] Ed Dames:  
+Which ones? There's... If you name a specific sighting, that's what we target. If you look at UFOs in general, there's all kinds of species.
 
 [03:07:03] Caller 25:  
 Right. That well, those are some of the most important questions that we have. Now I got another question. I just want to know if you could describe the inside of a UFO after I finish the second question. It it would seem to me that if you could remote view something, the first thing you would be remote viewing would be the well the UFOs here. I already said that. Okay, but you call it technically remote viewing, right?
@@ -2474,10 +2444,7 @@ But it would sure look great on the website.
 I'll tell you what. Why don't you take our home study course and do it yourself?
 
 [03:08:01] Caller 25:  
-Well, I was curious why you don't talk about
-
-[03:08:04] Unknown Speaker 2:  
-It.
+Well, I was curious why you don't talk about it.
 
 [03:08:04] Ed Dames:  
 Because there are so many aspects of this problem to talk about. If you would like me to discuss one aspect, I would be glad to. There are lots of different vehicles. Some are manned, some are unmanned, and I use that term loosely. There are a number of different races. Let me give you an example of a problem here. It is a good question. Let's take the Billy Meier beam ship stuff.
@@ -2489,19 +2456,16 @@ Yeah.
 That's all fake.
 
 [03:08:25] Caller 25:  
-Well, I
+Well, I never said it wasn't.
 
-[03:08:25] Unknown Speaker 2:  
-Know.
+[03:08:25] Ed Dames:  
+On the other hand, the Carlos Diaz plasma ship...
 
-[03:08:25] Unknown Speaker 25:  
-On
+[03:08:30] Caller 25:  
+Yeah.
 
-[03:08:25] Caller 25:  
-The other hand, the
-
-[03:08:27] Ed Dames:  
-Carlos Diaz plasma ship is not a ship at all. It is it is a it is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
+[03:08:31] Ed Dames:  
+Is not a ship at all. It is it is a it is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
 
 [03:09:05] Caller 25:  
 Well, on the next time you're on art show, can you get up a artistic rendition of the inside of an alien that you've remotely viewed?
@@ -2569,23 +2533,17 @@ Ed, what is your P.O. box?
 [03:11:34] Ed Dames:  
 P.O. box three seven six two, Beverly Hills, California.
 
-[03:11:40] Unknown Speaker 26:  
-Huh.
+[03:11:40] Caller 26:  
+Uh-huh.
 
 [03:11:41] Ed Dames:  
 Nine zero two one two.
 
 [03:11:43] Art Bell:  
-You
-
-[03:11:43] Unknown Speaker 2:  
-Better do it.
+You better do it...
 
 [03:11:43] Caller 26:  
-Nine zero
-
-[03:11:45] Unknown Speaker 27:  
-Two one two.
+Nine oh two one two.
 
 [03:11:45] Art Bell:  
 Yeah, do it again, Ed, please.
@@ -2624,7 +2582,7 @@ Can you confirm the biological, in addition to the chemical weapons used, that m
 Very, very good question. Thank you.
 
 [03:13:12] Ed Dames:  
-Okay, listen carefully. The not all of, most of the so-called Gulf War syndrome was a result of something that was totally unpredictable. Think of water. If you have oxygen and hydrogen, who would have ever imagined that if you put those two together and light a match, you have this wonderful new substance that's liquid and flows? Well, I use that as an analogy. You notice that all of the troops were given a tablet and they were forced to take this tablet. This tablet was pyridostigmine bromide. It was an experimental drug made by a Swiss company, and the drug was supposed to ward off the effects of nerve gas. I use " ward off" loosely, and I don't want to get into technical details. It was used for prophylaxis of nerve gas treatment, as Nurse Riley knows. [passage omitted] and and that is what caused the Gulf War Syndrome. But the Department of Defense is not going to take credit for that, nor assume responsibility for it, because of the of the amount of money that it would have to pay to those veterans and their families afflicted with that genetic disease. That is the long and the short of it. Most of the casualties were not by enemy bio or chemical warfare, it was by our own inadvertent, naive ignorance about the effects. It was unpredictable. It wasn't. It was a mistake, an accident, but nevertheless, it happened. [passage omitted]
+Okay, listen carefully. The not all of, most of the so-called Gulf War syndrome was a result of something that was totally unpredictable. Think of water. If you have oxygen and hydrogen, who would have ever imagined that if you put those two together and light a match, you have this wonderful new substance that's liquid and flows? Well, I use that as an analogy. You notice that all of the troops were given a tablet and they were forced to take this tablet. This tablet was pyridostigmine bromide. It was an experimental drug made by a Swiss company, and the drug was supposed to ward off the effects of nerve gas. I use " ward off" loosely, and I don't want to get into technical details. It was used for prophylaxis of nerve gas treatment, as Nurse Riley knows. But when in combination with the volatile aromatic hydrocarbons from the burning oil fields constantly, constant, in combination with the pyridostigmine bromide in the system, it produced an absolutely horrifying abnormality, a genetic malady that was totally unpredictable, and and that is what caused the Gulf War Syndrome. But the Department of Defense is not going to take credit for that, nor assume responsibility for it, because of the of the amount of money that it would have to pay to those veterans and their families afflicted with that genetic disease. That is the long and the short of it. Most of the casualties were not by enemy bio or chemical warfare, it was by our own inadvertent, naive ignorance about the effects. It was unpredictable. It wasn't. It was a mistake, an accident, but nevertheless, it happened. Pyridostigmine bromide in combination with volatile aromatic hydrocarbons.
 
 [03:15:17] Art Bell:  
 All right, west of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -2729,39 +2687,36 @@ Yes. Ed.
 I
 
 [03:20:14] Ed Dames:  
-Don't know. I just want to qualify one thing. [passage omitted] So I'm not discounting that. Marilyn Monroe, don't know. There's just too many things to look at, Art.
+Don't know. I just want to qualify one thing. Although there was a flechette fired from close range in the JFK assassination, there was also a high-powered round that came in from the outside. So I'm not discounting that. Marilyn Monroe, don't know. There's just too many things to look at, Art.
 
 [03:20:31] Art Bell:  
 I know a whole world full of them, and not a lot of time left. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
-[03:20:39] Caller 29:  
+[03:20:39] Caller 29 (Lisa):  
 Hi.
 
 [03:20:40] Art Bell:  
 Where are you?
 
-[03:20:42] Caller 29:  
+[03:20:42] Caller 29 (Lisa):  
 This is Lisa in Colorado.
 
 [03:20:43] Art Bell:  
-Lisa, I can barely hear you. Get into that phone and yell at
+Lisa, I can barely hear you. Get into that phone and yell at us.
 
-[03:20:46] Art Bell:  
-Us.
-
-[03:20:46] Caller 29:  
+[03:20:46] Caller 29 (Lisa):  
 Okay, this is Lisa in Colorado.
 
 [03:20:48] Art Bell:  
 Right. Go ahead.
 
-[03:20:51] Caller 29:  
+[03:20:51] Caller 29 (Lisa):  
 Yes. Well, this may sound strange, however, I find this kind of a relief to hear what Major Dames has been talking about tonight. I'm 44 now. Since I was 10, I've had a picture of the end of the millennium that people would be going bonkers, that people would be killed for food, and just widespread insanity. And to actually have some kind of confirmation of that gives me something to to work on. And along with this picture, I had, I felt this need for people to remain solid, to you know be kind of a rock, you know maintain sanity, and so this this strengthens my resolve.
 
 [03:21:53] Ed Dames:  
 Now you need to do something, and that's to find like-minded people, people like yourself.
 
-[03:21:59] Caller 29:  
+[03:21:59] Caller 29 (Lisa):  
 Yes,
 
 [03:22:00] Unknown Speaker 28:  
@@ -2770,7 +2725,7 @@ Yeah,
 [03:22:00] Ed Dames:  
 And I mean, actually, be with them during these times because those are the type of people that will survive.
 
-[03:22:07] Caller 29:  
+[03:22:07] Caller 29 (Lisa):  
 Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, " Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  

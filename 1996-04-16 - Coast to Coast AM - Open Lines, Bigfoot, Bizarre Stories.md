@@ -1910,13 +1910,16 @@ The the overall story itself was fairly believable the way it was told. [passage
 That's what really threw me on it immediately. I picked up on that, and then of course, as the army sniper was talking about Newton's law, you can't get around that.
 
 [01:58:26] Art Bell:  
-No, no, you can't get around that. However, however, the animal-I mean, to the shooter-it may have. In fact, the animal may have done that in reaction to being hit that way. [passage omitted]
+No, no, you can't get around that. However, however, the animal-I mean, to the shooter-it may have. In fact, the animal may have done that in reaction to being hit that way. Now, that doesn't mean that the bullet, the physics - I understand what you're saying about the physics of it - but the animal may have reacted in that manner when it was hit.
 
 [01:58:46] Caller 28 (Fred):  
-Possibly, but according to Bugs, the animal was charging toward him. He's talking about a 300-pound animal, and
+Possibly, but according to Bugs, the animal was charging toward him. He's talking about a 300-pound animal.
 
-[01:58:54] Caller 28 (Fred):  
-[passage omitted]
+[01:58:51] Art Bell:  
+Mm-hmm.
+
+[01:58:51] Caller 28 (Fred):  
+And whether you want to talk about a .44 Magnum being able to stop something in its tracks or knock it backwards, you still have the momentum of the animal. It's charging toward him, and to throw it back three or four feet is, you know, virtually impossible.
 
 [01:59:06] Art Bell:  
 Let me ask you a question. You are a police officer.
@@ -2101,16 +2104,34 @@ So so maybe you know if there was three of them, maybe they had different weapon
 Don't.
 
 [02:09:50] Caller 31 (Mark):  
-Yeah, well, and and that that may very well be. [passage omitted] I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
+Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
 
 [02:10:09] Art Bell:  
 Well, he could have more easily, in the thread of his story, just told us the caliber he was using without telling us that he had loaded them to a certain to this degree. In other words, he didn't have to add that to the story. He could have left it at we use the following following calibers, right?
 
 [02:10:30] Caller 31 (Mark):  
-[passage omitted] Who
+Yeah, if he'd have done that. And then that's like I say, that, you know, there might be... There's a lot of obscure bullet manufacturing companies.
+
+[02:10:38] Art Bell:  
+Yes.
+
+[02:10:38] Caller 31 (Mark):  
+If this fella reloaded, who knows? They might make...
 
 [02:10:40] Art Bell:  
-Knows? Especially for hunters, or they might have done reloads. I know. All right, listen. One more thing. Well, one more thing. I I've got a newscast coming up. Do you want to hold?
+Especially for hunters, or they might have done reloads. I know. All right.
+
+[02:10:43] Caller 31 (Mark):  
+Yeah.
+
+[02:10:43] Art Bell:  
+Listen, I...
+
+[02:10:44] Caller 31 (Mark):  
+One more thing.
+
+[02:10:45] Art Bell:  
+Well, one more thing. I've got a newscast coming up. Do you want to hold?
 
 [02:10:48] Caller 31 (Mark):  
 Yeah, if you'd let me.
@@ -2131,7 +2152,7 @@ What's going on?
 Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, " Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap as he lost his cat mind. And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, " Have you lost your cat mind? You're actually on a human being. What's matter with you?"
 
 [02:14:50] Art Bell:  
-All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, " I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. [passage omitted] So, who knows? Aren't the solution to your Bigfoot problem is easy? Bug should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. [passage omitted] Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could you could get such a gun. I don't know if you're going to be out, honey. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. [passage omitted] An animal can run a long distance. [passage omitted] Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a three hundred and fifty-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, " This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
+All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, " I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. [passage omitted] So, who knows? Aren't the solution to your Bigfoot problem is easy? Bug should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. [passage omitted] Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could you could get such a gun. I don't know if you're going to be out, honey. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. [passage omitted] An animal can run a long distance. Usually, after the impact of the first bullet, the animal's adrenaline kicks in, and in the following shots, unless bones are hit, seem to have very little effect. With reference to the caller that stated that the impact of a bullet would not knock the animal back three or four feet, I have a video of 200-pound deer actually being lifted off their feet and knocked back at least three feet. Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a three hundred and fifty-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, " This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
 
 [02:21:06] Caller 31 (Mark):  
 Hey, thanks, Art. With with regard to the the 44, hey, I believe that, and I really think this guy's story is credible. [passage omitted]
@@ -2638,16 +2659,16 @@ Pictures.
 Well, that's very interesting. I'll see what I can find out about it and follow up on it. But yes, there is quite a bit of legitimate research now being done into the retention of memories or sounds or visual images with regard to material objects, it's a really weird science. But believe me, they're doing a lot of research. So I'll check into that one. East of the Rockies, you're on the air. Hello.
 
 [02:50:31] Caller 42 (Larry):  
-Hey, Arthur.
+Hey, Art?
 
 [02:50:32] Art Bell:  
 Hello.
 
 [02:50:33] Caller 42 (Larry):  
-This is Larry Mobile.
+This is Larry, Mobile.
 
 [02:50:34] Art Bell:  
-Hello, Larry Mobile, Alabama.
+Hello, Larry. Mobile, Alabama.
 
 [02:50:36] Caller 42 (Larry):  
 Yes, sir. Are we still on the air?

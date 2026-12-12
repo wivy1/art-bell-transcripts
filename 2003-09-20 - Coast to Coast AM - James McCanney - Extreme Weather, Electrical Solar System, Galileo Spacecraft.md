@@ -493,7 +493,13 @@ Well, it it works like this. A Tesla coil is an amplifier, and it's also like a 
 Mm-hmm.
 
 [00:54:12] James McCanney:  
-[passage omitted] Let's say that's the boom boom boom boom that they hear, and what it does is it flips the dipoles of the of the of the atoms of the molecules in the atmosphere, and it flips them up and down and up and down in unison because typically the dielectric in the air is due to the fact that all of these molecules are randomly oriented, and so when you go plus minus plus minus, it starts orienting all of these all the way up straight up in a vertical line above the tower, and it takes a tremendous amount of power to do this. As you being a radio operator, you would imagine this would take a lot of power to synchronize the motion of all those molecules all the way up to the ionosphere. It's about eighty to a hundred miles. I should say.
+And it... Through the center of it is a long metal rod, and what happens is you have a spark or some kind of trigger, basically. And they were running this probably around 30 hertz, 30 cycles per second.
+
+[00:54:27] Art Bell:  
+Mm-hmm.
+
+[00:54:27] James McCanney:  
+And basically that metal rod sticking up in the air is going between let's say 100,000 volts plus and 100,000 volts minus, alternating every... about 30 times a second. Let's say that's the boom boom boom boom that they hear, and what it does is it flips the dipoles of the of the of the atoms of the molecules in the atmosphere, and it flips them up and down and up and down in unison because typically the dielectric in the air is due to the fact that all of these molecules are randomly oriented, and so when you go plus minus plus minus, it starts orienting all of these all the way up straight up in a vertical line above the tower, and it takes a tremendous amount of power to do this. As you being a radio operator, you would imagine this would take a lot of power to synchronize the motion of all those molecules all the way up to the ionosphere. It's about eighty to a hundred miles. I should say.
 
 [00:55:29] Art Bell:  
 I mean, this but this is some incredible allegation you're making. You're suggesting a Tesla-like experiment caused the entire Northeast power outage, and that this was going on in Canada, a joint U.S.-Canadian project. Are you really sure of what you're saying? No. Want to say that,
@@ -552,7 +558,7 @@ Well, there were two aspects. First, it takes a lot of power to drive that Tesla
 Yes,
 
 [00:58:11] James McCanney:  
-[passage omitted]
+And I mean, it took probably forty-five minutes to an hour to two hours, possibly, of this alternating to actually drill through the atmosphere.
 
 [00:58:23] Art Bell:  
 And then once they once they got through.
@@ -792,13 +798,13 @@ Great. The other possibility, which is probably more viable, is to get up above 
 Well, how would you imagine that the Russians would stand technically stand by their claim to be able to create a cyclone? It would probably be the opposite of what you're talking about.
 
 [01:18:54] James McCanney:  
-[passage omitted]
+Right. There you would try to do basically a Tesla-type of situation where you create the artificial, so to speak, cloud and then extension up to the atmosphere. So you would pick a cloud that's a nice big one.
 
 [01:19:11] Art Bell:  
 Yeah.
 
 [01:19:12] James McCanney:  
-[passage omitted] And there's your cyclone.
+And you would run your laser beam right up through the middle of it to the ionosphere and cause that electrical current to come down. And there's your cyclone.
 
 [01:19:21] Art Bell:  
 Huh. What about traditional weather theories of formulation of storms like that? That the the warm water of the the South Atlantic and and or the South Pacific in the case of typhoons contributes to the building of these storms. It's a factor. I'm sure it has to be right.
@@ -879,10 +885,10 @@ And you're saying we're now in the business of manipulation of these storms. Do 
 No, no, I don't believe so. I don't believe that they're at the point where they can actually manipulate yet. But I believe.
 
 [01:24:44] Art Bell:  
-But you've got a scheme. You've got a scheme for manipulation that you just described to
+But you've got a scheme. You've got a scheme for manipulation that you just described to us.
 
-[01:24:47] Unknown Speaker 5:  
-It.
+[01:24:47] James McCanney:  
+Right.
 
 [01:24:48] Art Bell:  
 Why not give it a shot? Why not try?
@@ -892,12 +898,6 @@ I think so. And also, the the the idea that trailer courts attract tornadoes is 
 
 [01:25:00] Art Bell:  
 Hold on to that thought. We'll get right back to you. I I knew that had to be true. This is Coast to Coast AM.
-
-[01:25:09] Unknown Speaker 6:  
-All
-
-[01:25:15] Unknown Speaker 7:  
-The times
 
 [01:25:29] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two, twenty-two, or use the wildcard line at one seven seven five seven two seven twelve ninety-five to reach Art on the toll-free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -936,25 +936,31 @@ Well, art I have.
 You have
 
 [01:32:17] James McCanney:  
-Back in the nineties, yes. I presented that to them and the Air Force. [passage omitted]
+Back in the nineties, yes. I presented that to them and the Air Force. And in fact, with the Air Force, we had a method of taking B-52s up over the... flying them up over and through the eye, basically, and dropping another type of tether. Basically, it's a weighted tether.
 
 [01:32:38] Art Bell:  
 Right?
 
 [01:32:38] James McCanney:  
-[passage omitted]
+Where a metal weight drops out, and with somewhat of a balloon-type of situation, but the metal carbon fiber tether drops down and literally drops through the hurricane. It... You know, you just literally blanket the hurricane with these, and in the same manner...
 
 [01:32:59] Art Bell:  
-What what are you blanketing?
+What are you blanketing?
+
+[01:32:59] James McCanney:  
+Short it out.
 
 [01:33:00] Art Bell:  
-You're sure. Well, yes, but how do you do that from a plane?
+You're short... Well, yes, but how do you do that from a plane?
 
 [01:33:04] James McCanney:  
-[passage omitted]
+Well, you just drop them and drop them. You know, you drop thousands of these things...
+
+[01:33:08] Art Bell:  
+Oh!
 
 [01:33:09] James McCanney:  
-[passage omitted]
+Out, and as they unravel, basically you have a balloon with, like, a spindle and a, you know, a 6,000-mile cord of carbon fiber, very, very fine carbon fiber, and this just runs out.
 
 [01:33:23] Art Bell:  
 Gotcha.
@@ -1332,19 +1338,37 @@ Well, it's the the Tesla coil is a transformer,
 Right?
 
 [02:02:30] James McCanney:  
-[passage omitted]
+Hooked to an amplifier, and basically the way it works is you have a trigger on a DC power supply, and that trigger snaps, let's say, thirty times a second.
+
+[02:02:42] Art Bell:  
+Uh-huh.
+
+[02:02:42] James McCanney:  
+Just like the points on the old type of car.
 
 [02:02:44] Art Bell:  
 Yes.
 
 [02:02:45] James McCanney:  
-[passage omitted]
+Okay. So you've got a... You've basically got a very high vertical spike, and that then is amplified hundreds of thousands of times in your transformer. It's a step-up transformer with thousands of coils.
+
+[02:02:59] Art Bell:  
+Mm-hmm.
 
 [02:03:00] James McCanney:  
-[passage omitted]
+And so you're getting, let's say, 100,000 volts at the top of your coil.
+
+[02:03:07] Art Bell:  
+Mm-hmm.
 
 [02:03:07] James McCanney:  
-[passage omitted] Once you've tapped into this, now you've got to deal with the power that starts to come down for free.
+And then when it comes back down, it drops down to a negative hundred thousand volts.
+
+[02:03:12] Art Bell:  
+Mm-hmm.
+
+[02:03:12] James McCanney:  
+And this is your pipe that's sticking up in the air, two hundred feet, and around that you have basically a collecting tower. Once you've tapped into this, now you've got to deal with the power that starts to come down for free.
 
 [02:03:28] Art Bell:  
 All right, here's here's here's my question, James. Why haven't you, or somebody who you've been able to engage and believe all of this, built something like this to demonstrate it, or is that a good way to get yourself killed?

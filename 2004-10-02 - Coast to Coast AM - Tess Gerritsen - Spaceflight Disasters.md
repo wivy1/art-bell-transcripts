@@ -756,7 +756,7 @@ Yeah, that's right, and that's what they would show.
 That's right. And the other thing that it must be a little eerie, knowing is that in a bunker at Cape Canaveral, there is what they call range safety officers. These are Air Force officers who are there to really to blow up the shuttle in case the shuttle should have a problem and the trajectory takes it over a populated area instead of over water where it's supposed to go.
 
 [01:09:10] Art Bell:  
-[passage omitted]
+So there are explosives set in the shuttle, and they can be activated by...
 
 [01:09:16] Tess Gerritsen:  
 They can be activated, and that's to protect people on the ground.
@@ -1475,7 +1475,13 @@ What if? What if he? You know, to me, that's almost like somebody coming up to y
 Oh!
 
 [01:53:34] Tess Gerritsen:  
-And I thought, what if this really twisted guy is using blood tests to determine who his next victim is? That because of something about your blood, he says, " I'm going to go kill you."[passage omitted]
+And I thought, what if this really twisted guy is using blood tests to determine who his next victim is? That because of something about your blood, he says, "I'm going to go kill you." And of course,
+
+[01:53:46] Art Bell:  
+Oh.
+
+[01:53:46] Tess Gerritsen:  
+Because he's in the lab, he has your lab slip. He knows where you live. He knows about your, you know, all kinds of information.
 
 [01:53:50] Art Bell:  
 Of course.
@@ -1715,7 +1721,13 @@ I wasn't aware of this particular culinary delicacy.
 No, this is my first exposure too.
 
 [02:06:30] Tess Gerritsen:  
-But in that area, one thing you do when you come to visit somebody's house is it's considered a nice gift to bring them a sack of squirrel heads.[passage omitted]
+But in that area, one thing you do when you come to visit somebody's house is it's considered a nice gift to bring them a sack of squirrel heads.
+
+[02:06:39] Art Bell:  
+Oh.
+
+[02:06:39] Tess Gerritsen:  
+And what they do is they fry the heads, the little heads, in a cast-iron skillet and break open the skulls and suck out the brains.
 
 [02:06:45] Art Bell:  
 Oh, lovely! And so that's a gift, you know. Like, welcome to the neighborhood. Here's your basket of heads for you. Yeah,
@@ -1748,7 +1760,7 @@ Yes, and if it was if you could spread it from human to human, that would sort o
 How do these things happen, Doctor? I mean, how do they suddenly mix and get a genetic partial code from something else enough to let it jump to that species? How does that happen?
 
 [02:08:01] Tess Gerritsen:  
-Well, they happen because sometimes DNA can get mixed.[passage omitted]
+Well, they happen because sometimes DNA can get mixed. They have the capacity. You know, bacteria have the capacity, for instance, to exchange genes by using little viral packets as messengers.
 
 [02:08:14] Art Bell:  
 Yes.
@@ -1772,16 +1784,28 @@ That's right, and that's how we get bacterial resistance to to antibiotics.
 But what would have to happen? I mean, between the bird flu and the human, I mean, how does that get mixed up suddenly? Any any guesses?
 
 [02:08:50] Tess Gerritsen:  
-[passage omitted]
+I would assume it would be in one particular host.
 
 [02:08:56] Art Bell:  
-Okay, but but but you mean somebody just
+Okay, but you mean somebody just caught the bird...
 
 [02:09:01] Tess Gerritsen:  
-[passage omitted]
+Somebody perhaps might be infected by both at the same time.
 
 [02:09:05] Art Bell:  
-Uh huh. Oh, I see.[passage omitted]
+Uh-huh. Oh, I see. Both at the same time, and so we end up with a sort of a...
+
+[02:09:11] Tess Gerritsen:  
+A superbug.
+
+[02:09:11] Art Bell:  
+Plus and plus equals so-and-so.
+
+[02:09:14] Tess Gerritsen:  
+Yes.
+
+[02:09:15] Art Bell:  
+And that's evolution.
 
 [02:09:16] Tess Gerritsen:  
 That's evolution.
@@ -1853,7 +1877,7 @@ Now I caution people who want to go on and find it that this is pre-9/11. That t
 Right.
 
 [02:16:11] Tess Gerritsen:  
-[passage omitted] And he just sort of looked at me and he said, You know, we don't usually think of things like this.
+So I went to an engineer there and I said, "How do I make a shuttle crash so that the contents are not too badly smashed?" And he just sort of looked at me and he said, You know, we don't usually think of things like this.
 
 [02:16:22] Art Bell:  
 I'm sure not.
@@ -1865,16 +1889,19 @@ So I said, Well, okay, well, tell me about my scenario. These people, these astr
 Yeah. So I guess would be a human would have to do the following.
 
 [02:16:44] Tess Gerritsen:  
-Right. He said a human hand needs to flip three switches.[passage omitted]
+Right. He said a human hand needs to flip three switches. They need to flip a switch that starts the deorbit burn to get them out of orbit. I said, "Okay."  They need to flip another switch as it's coming in for a landing to launch the air data probes to give the computers enough data so that it can land.
 
 [02:17:02] Art Bell:  
 Right.
 
 [02:17:02] Tess Gerritsen:  
-[passage omitted]
+And then a human hand has to flip a third switch to lower the landing gear.
+
+[02:17:07] Art Bell:  
+Mm-hmm.
 
 [02:17:07] Tess Gerritsen:  
-And I said, Thank you. You've just answered my question because that's exactly what goes wrong in the book.[passage omitted]
+And I said, "Thank you. You've just answered my question," because that's exactly what goes wrong in the book, is they... The pilot goes unconscious between the second and the third switch.
 
 [02:17:17] Art Bell:  
 That's right.

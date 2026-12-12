@@ -190,13 +190,19 @@ Well, I'm up here from Fort Worth in my little airplane. It's a long easy. I bui
 No, tell me about it. What kind of airplane is it?
 
 [00:25:27] Caller 3:  
-[passage omitted]
+Well, it's a Long-EZ. It's got 120-horsepower Lycoming in it, but we had it bored, stroked, and fixed it up a little bit. It usually flies around one forty to one sixty indicated airspeed. I'm right now at seven thousand feet. You know where this place called Indian Springs is?
 
 [00:25:43] Art Bell:  
-[passage omitted]
+Indian Springs, yes.
 
 [00:25:44] Caller 3:  
-[passage omitted]
+Yeah. Well, I've been flying now for about forty-five, forty-nine minutes here between Beatty - is that what you call it? - and Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base.
+
+[00:26:04] Art Bell:  
+Listen...
+
+[00:26:04] Caller 3:  
+And I'm right outside this restricted zone.
 
 [00:26:06] Art Bell:  
 Listen to me. When you fly, when you fly into that zone, yeah, they are going to either force you down or shoot you down. Don't you know that?
@@ -208,7 +214,7 @@ Well, you know, I've been in a lot of Air Force bases, but I'm in the Air Force 
 How long, how long do you estimate it's going to be before you?
 
 [00:26:47] Caller 3:  
-I think about 14, 12, 14 minutes. [passage omitted] Got a lot of desert up here, don't you, boys?
+I figure about 14, 12, 14 minutes. Let me crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you, boys?
 
 [00:27:17] Art Bell:  
 A lot of desert, yes.
@@ -226,7 +232,7 @@ I'm sorry, sir. You have to speak the loud. I cranked this engine all the way up
 I said. I said you're liable to get yourself killed.
 
 [00:27:30] Caller 3:  
-Well, we'll get up there in a few minutes, John. We're just going to see what's going to happen [passage omitted]
+Well, we'll get up there in a few minutes, John. We're just going to see what's going to happen because this is a... I've got red crosses painted on this baby, and I got "Hospital" on it. See, and maybe they're going to think that I'm on some kind of a mercy flight, and I'm just off course, and I've got the radios cut off. So you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six, five, sixty-eight hundred feet.
 
 [00:27:58] Art Bell:  
 Why are you doing this? Why are you doing this?
@@ -235,31 +241,28 @@ Why are you doing this? Why are you doing this?
 I'm going to get to the bottom of this. I'm a American. My family has been American for years, and I'm going to get down in here and I'm going to find out what's happening.
 
 [00:28:08] Art Bell:  
-[passage omitted]
+All right, then why are you doing it at night?
 
 [00:28:11] Caller 3:  
-[passage omitted]
+Because that's the best place to get in here.
 
 [00:28:14] Art Bell:  
-[passage omitted]
+But even if you manage to overfly the area, what do you...
 
 [00:28:18] Caller 3:  
-[passage omitted] I see a bunch of lights out there. It's like some kind of a searchlight coming on.
+I'm in the restricted zone. I just entered the restricted zone. I see a bunch of lights out there. It's like some kind of a searchlight coming on.
 
 [00:28:26] Art Bell:  
-[passage omitted]
+You're in the restricted zone now?
 
 [00:28:28] Caller 3:  
-[passage omitted]
+I just crossed that restricted zone. I'm going to drop this baby down. Hold on.
 
 [00:28:31] Art Bell:  
-[passage omitted]
+I'm telling you you're going to get shot down.
 
 [00:28:32] Caller 3:  
-Hold
-
-[00:28:33] Caller 3:  
-On here now. [passage omitted] What's going on?
+Hold on here now. I got my pressure suit on. I don't really need one in this kind of aircraft. It's not like a jet, but it helps when I make some tight turns here, and I'm going to cut down here. Now let's see what these boys are going to do. I don't see anybody coming up here yet. I just see a bunch of lights, but I'm pretty far from that Area 51. I figure about another eight, nine minutes here, and, uh, it's hard to calculate it right now trying to talk to you. I'm trailing an antenna out here about 30 feet, so I can keep this phone conversation. If we get cut off, then... But I'm going to go up here and see what's going on. They say there's a bunch of UFOs and there's all kinds of things out here, and we're gonna... I want to get this baby right down here about a thousand feet, and we're going to see if there's any UFOs or anything out here, what's going on?
 
 [00:29:26] Art Bell:  
 Listen, I think you're making a mistake.
