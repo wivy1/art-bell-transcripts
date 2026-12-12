@@ -773,7 +773,7 @@ Right. If an American general made a similar statement, well, let's see that he 
 Listen, if if the Chinese attacked Los Angeles, I can assure you, Charles, there wouldn't be talk. There would be action, and it would it would decapitate the Chinese political establishment. It would decapitate and destroy the Chinese military. It would take out their infrastructure, and it would take out cities. It would be suicide.
 
 [01:22:27] Charles R. Smith:  
-Now let's put this into the the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities [passage omitted]
+Now let's put this into the the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon [passage omitted]?
 
 [01:22:44] Art Bell:  
 Same deal.
@@ -1055,7 +1055,7 @@ What's that?
 You do see the concern there, though, right?
 
 [01:49:26] Charles R. Smith:  
-Well, right. The Chinese have basically the same thing with the DF twenty one, the DF fifteen, and DF eleven conventionally armed long range ballistic missiles. How can we tell if they're not nuclear armed? Well, our satellites already know whether they've moved the nuke warheads out and hooked them up. [passage omitted]
+Well, right. The Chinese have basically the same thing with the DF twenty one, the DF fifteen, and DF eleven conventionally armed long range ballistic missiles. How can we tell if they're not nuclear armed? Well, our satellites already know whether they've moved the nuke warheads out and hooked them up. Their satellites are probably not that adept. [passage omitted]
 
 [01:50:05] Art Bell:  
 Well, we'd want them to know about it before they launch.

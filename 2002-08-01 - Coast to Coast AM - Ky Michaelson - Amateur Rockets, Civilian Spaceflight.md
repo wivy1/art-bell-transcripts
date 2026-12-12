@@ -868,10 +868,10 @@ Yeah,
 Yeah, I I don't I don't want to see over the air the right way to do it. But you were right on the right track.
 
 [01:09:27] Art Bell:  
-Oh, it produced a wonderful thrust, actually. Except usually my nozzles destroyed themselves. [passage omitted]
+Oh, it produced a wonderful thrust, actually. Except usually my nozzles destroyed themselves. And then on occasion [passage omitted] then it was a bomb.
 
 [01:09:38] Ky Michaelson:  
-[passage omitted]
+Yeah. [passage omitted]
 
 [01:09:51] Art Bell:  
 Really,

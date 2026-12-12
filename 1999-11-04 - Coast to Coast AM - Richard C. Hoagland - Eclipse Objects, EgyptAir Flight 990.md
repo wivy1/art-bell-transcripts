@@ -226,7 +226,7 @@ Well, you'd have to have somebody either with a very sophisticated onboard exper
 Yes.
 
 [00:23:34] Richard C. Hoagland:  
-And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator. Yes. For the NTSB, we know that security at many of these airports is not what it's cracked up to be. [passage omitted] This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
+And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator. Yes. For the NTSB, we know that security at many of these airports is not what it's cracked up to be. [passage omitted] so that the poor guys, at a certain time, at a certain altitude, suddenly find they're not in control of the aircraft. This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
 
 [00:24:21] Art Bell:  
 So in other words, yeah, they said it almost broke the sound barrier. So there's no way, which means it was a power
