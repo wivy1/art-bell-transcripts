@@ -33,7 +33,7 @@ Sure.
 [00:07:56] Art Bell:  
 Okay, good. Hold it right there. This should be interesting. And again, Doctor Grindlay, I really thank you for being here, way below your pay grade, to address this. In my opinion, but you may get a pretty good argument. This is Midnight.
 
-[00:09:20] Ross Mitchell:  
+[00:09:19] Ross Mitchell:  
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:09:35] Art Bell:  
@@ -1614,7 +1614,7 @@ No, no, no, no head injury.
 [01:45:44] Art Bell:  
 Look, look, look here. We're at a break point. I'm going to hold you over, all right? We've got to explore this. I've got to try to understand. There's got to be wait. Hold on. This is midnight. I'm Art Bell.
 
-[01:47:30] Ross Mitchell:  
+[01:47:29] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD 55. That's MITD 55.
 
 [01:47:42] Art Bell:  
@@ -1914,7 +1914,7 @@ Well, Art, that brings me to a very paranoid feeling, and I have these equations
 [02:03:27] Art Bell:  
 All right. Well, I'm sorry. We don't have time for the equations, but feel free to email them to me. Be happy to take a look. In the meantime, buy a gun. If you've really got that, they're going to get you. From the high desert, the great American Southwest. This is Midnight in the Desert, rocking in the nighttime, and taken over.
 
-[02:04:29] Ross Mitchell:  
+[02:05:13] Ross Mitchell:  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:05:27] Art Bell:  
@@ -2148,7 +2148,7 @@ Yeah, it was really fun tonight.
 [02:13:51] Art Bell:  
 All right, I've got to go. I'm at a break. We'll be back. This is Midnight in the Desert. I'm Art Bell.
 
-[02:14:15] Leo Ashcraft:  
+[02:14:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Southeast Asia braces for what could be a devastating blow from the super typhoon. Food, water, cots, generators, and other federal emergency supplies were rushed Tuesday from Hawaii and Guam to help Saipan after Typhoon Soudelor blasted the tiny U.S. island in the Western Pacific. After hitting the island, the typhoon strengthened into the Earth's most powerful storm of 2015, equivalent to a Category 5 hurricane with sustained winds of 180 miles per hour. As it continued Monday across the Pacific Ocean, by Tuesday evening the typhoon was downgraded from a super typhoon with winds around 130 miles an hour and gusts of 161, which is equal to a Category 4 storm. The typhoon was taking aim at Taiwan, China, and some of Japan's southern islands.
 
 Be prepared to grab a lawn chair or a warm blanket and look up. It's time for the best meteor shower of the year. The Perseids are the year's most popular and anticipated shower due to two factors: the warm weather and abundance of meteors that streak across the sky. Meteor showers occur as Earth passes through the dust left over from a passing comet. In this case, Earth is passing through particles left over from comet Swift-Tuttle. The small particles then enter Earth's atmosphere, come in around 59 kilometers an hour, and then quickly burn up in our atmosphere, creating a shooting star. The best part of this year is that it's almost a new moon, so even faint meteors will be visible. The Perseids are active from July 13th to August 26th. They peak on the night of August 12th through the 13th, with as many as 100 meteors an hour being visible from dark locations. This is Dark Matter News.
@@ -2437,10 +2437,10 @@ You did not.
 [02:33:25] Art Bell:  
 This is J.C.? No.
 
-[02:33:27] Unknown Speaker 3:  
+[02:33:28] Unknown Speaker 3:  
 AM 640. AM 640.
 
-[02:33:28] Art Bell:  
+[02:33:30] Art Bell:  
 Yeah, it's not. It's not J.C. It sounded like J.C., didn't it? That's not J.C. J.C. has not been on his Facebook page in a long time. Something. I hope nothing has happened to JC. Nothing untoward has occurred to JC. Anyway, Kurt, your turn. You're on the air.
 
 [02:33:55] Caller 17 (Kurt):  

@@ -737,7 +737,7 @@ All right, we're at a break point. That break point I told you about. We'll be r
 [00:53:32] Ross Mitchell:  
 Come on, men and women, Sky-
 
-[00:53:34] Art Bell:  
+[00:53:36] Art Bell:  
 Oh, that got cut off, didn't it? Let's try it again.
 
 [00:53:41] Ross Mitchell:  
@@ -1922,7 +1922,7 @@ That's a fair way, Doctor. Hold tight. We're at a break point. We'll be right ba
 [02:13:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:13:22] Unknown Speaker 2:  
+[02:13:25] Unknown Speaker 2:  
 Oh, come on now. Be good boys. Be good boys. Be good boys.
 
 [02:13:32] Leo Ashcraft:  

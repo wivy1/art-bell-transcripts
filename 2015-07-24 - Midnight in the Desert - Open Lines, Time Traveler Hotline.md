@@ -243,7 +243,7 @@ You are listening to Dark Matter News on Midnight in the Desert. A southwestern 
 
 There are places in this world that seem unworldly in their ability to draw you in with the mystique and beauty that they conjure. One such particular place is called Suicide Forest. It is the second most popular in the world to take one's life. It happens to reside at the base of Mount Fuji, where the vastness of the dense forest can draw in people whose corpses are found in hundreds by volunteers who will annually search areas of the woods. Around 10 to 30 bodies will be found every month. In certain areas, ropes had been found hanging cut where the noose had been. Shoes of every color and style are set out from an array of travelers that either left the forest, deciding that life is worth living, and they go on, and the ones that decide to stay only add to the paranormal feel of entities calling in the lost that are weak and wander. The seclusion of the forest makes it the perfect place to commit suicide. People come to either simply enjoy the majestic views of Mount Fuji or those interested in tales of the macabre. Only when you see this forest firsthand do you understand just how apt the moniker "Suicide Forest" really is. Some visitors to the famed Suicide Forest are just curious, but others enter without any plan to ever leave the dark, creepy forest that looms in the shadows of Mount Fuji. I'm Leo Ashcraft for Dark Matter News.
 
-[00:32:24] Ross Mitchell:  
+[00:32:55] Ross Mitchell:  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:13] Art Bell:  
@@ -1217,7 +1217,7 @@ Want to take a ride?
 [01:13:50] Art Bell:  
 Yes, indeed. All right. Well, listen. Thank you very much for the call. On my time traveler line, they're all ringing. Everything in here is lit up like a Christmas tree. Remember, ArtBell51. That's my Twitter, ArtBell51. Maybe toward the bottom of the hour, I'm going to go on Periscope. So this is midnight.
 
-[01:14:59] Ross Mitchell:  
+[01:15:38] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:55] Art Bell:  
@@ -1307,7 +1307,7 @@ No. All right, so that's just connected. Anyway, it's great to have you. I'm one
 [01:20:30] Art Bell:  
 Thank you, buddy. Take care. I gotta go. We're on break. Bye bye.
 
-[01:20:59] Leo Ashcraft:  
+[01:21:02] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A breakthrough in space warp-based propulsion appears to have been made by a physicist in Omaha using a do-it-yourself-made apparatus built in his garage. University of Nebraska at Omaha professor David Pares has built and apparently demonstrated a device that appears to compress the very fabric of space-time, of which is considered the holy grail of sci-fi: faster-than-light propulsion methods, such as Star Trek's warp drive. Using observations made by pilot Bruce Gernon's encounter with an unexplained meteorological phenomenon in the Bermuda Triangle in 1970, Pares set out to replicate the conditions of the odd storm, including an apparent propulsive effect on the aircraft, albeit a smaller scale that could be replicated in a laboratory. While the effects of the device are subtle, Pares has demonstrated that it is causing compression effects on a laser beam that was affected by the device's electric field, such as a red shift in the beam's wavelength. The device has been able to generate movement in a 3.5 pound weight and can apparently cause movement in other non-magnetic objects. Despite his apparent success with the device, Pares isn't optimistic about the scientific community taking notice of his work. He said, "If NASA did what we did and had the measurements we have today, they'd be parading them around and getting the Nobel Prize in physics."
 
 A cataract is the clouding of the eye's lens and accounts for over half of all cases of blindness worldwide. Though cataracts can be effectively treated with surgery, it's costly and requires trained surgeons. This is a problem for developing countries with poor health systems. Drug treatments have the potential to be a game changer in providing cheap and accessible treatment, but there are many hurdles. A new study that used eye drops to shrink cataracts in dogs may have made an important step in overcoming them. They've developed eye drops that contain lanosterol as a drug treatment for cataracts. To test whether the eye drops could reduce cataracts, researchers isolated lenses from rabbits that had cataracts and placed them in a lanosterol solution for six days. They found that this reduced the cataract severity and increased lens clarity. But the solution only lasted a few months, so the cataracts are likely to have reoccurred after the drops stopped. Eye drops will likely become a key in treating cataracts as surgery will not be able to cope with the growing needs of the world's aging population.
@@ -1316,7 +1316,7 @@ This is Dark Matter News. Crews have put out a fire that burned underground in s
 
 There have been numerous reports around the country of creepy clowns running around cemeteries and city streets, scaring people. A recent incident occurred in Chicago with one of these nocturnal clowns earlier this month. She caught it on cell phone video. The video shows a person dressed in a clown suit trespassing in historic Rosehill Cemetery in the dead of night. The victim says she was freaked out at the figure as it ran towards the main gate. She and her husband were driving by at 10 p.m. The first picture her husband snapped was the clown scaling the seven-foot-tall gate at the Ravenswood Avenue entrance. The feat is no easy task, especially for someone wearing a clown suit. Officials don't know what to make of this because, other than the trespass, there are no complaints of vandalism. It got weirder when the victim and her husband hung around to get a better look. The clown was not deterred or afraid. He waved slowly at the couple. Incidents like this aren't isolated. A video of creepy clowns surprising people in the streets of California went viral last year. In New York, a clown was seen making a daytime excursion last year while holding some balloons. Chicago police say there have been no other bizarre clown sightings. I'm Leo Ashcraft for Dark Matter News.
 
-[01:25:56] Ross Mitchell:  
+[01:25:57] Ross Mitchell:  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:26:09] Art Bell:  

@@ -634,7 +634,7 @@ Oh, it's amazing! I can't ask people enough to just try this. You know, if you s
 [00:45:19] Art Bell:  
 Well, I know a lot of people who have medical problems take off to Bangkok in Thailand, get them taken care of, come home with extra money. That's one kind of travel for your health, and you're talking about an entirely different one, which is just so much harder for me. I can never get past that buzz. Just never get past. Well, this is, of course, Midnight in the Desert. I'm Art Bell.
 
-[00:47:08] Ross Mitchell:  
+[00:47:07] Ross Mitchell:  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [00:47:14] Art Bell:  
@@ -682,10 +682,10 @@ But yeah, it was scary. It definitely was.
 [00:49:26] Art Bell:  
 Describe that one, if you would please. Hostile ghosts. You pop- Well,
 
-[00:49:30] Preston Dennett:  
+[00:49:33] Preston Dennett:  
 Right.
 
-[00:49:30] Art Bell:  
+[00:49:33] Art Bell:  
 I'm sorry. I need to get away. I've got so many questions in my brain, and one is this. It seems to me that the time this occurs is in that I don't know weird little time between consciousness and sleep. There's this little weird gray area, right?
 
 [00:49:52] Preston Dennett:  
@@ -910,7 +910,7 @@ Imagine this for a moment: you pop out of your body, you pop out on the other si
 [01:02:25] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
-[01:02:36] Art Bell:  
+[01:02:38] Art Bell:  
 The screaming lady. All right, Preston Dennett is my guest, and we're talking about a lot of things. We're talking about OBEs mainly, and they are amazing, absolutely amazing. And I'm sure that all of you can also hear it in his voice. This is real. If you've got the guts, and if you do, after hearing all of the, well, call it the downside or the possible dangers. That actually, you know, as a point here in the interview, well, it does say what are the dangers. You did say there are no dangers earlier, right?
 
 [01:03:16] Preston Dennett:  
@@ -1102,7 +1102,7 @@ Right. If you did, I doubt I'd be interviewing you right now. Preston Dennett is
 [01:15:02] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Debris found in the Western Indian Ocean on Wednesday appears to be part of a Boeing 777, the same model as Malaysia Airlines Flight 370 that disappeared in 2014. A source close to the investigation says there's a unique element to the Boeing 777's wing flap component that Boeing observers believe- -iking resemblance to Michael Jackson. She says it certainly is very spooky. The image is so clear. Sometimes you can see these things in photos. It's an image of something, but you're almost willing it to be something else. But you look at it and it's clearly a face, and it does look like Michael Jackson. A physicist is building a time machine to reconnect with his dead father. His scientific papers were published years ago, filled with equations wrought by the energies of a younger man. But at 69, theoretical physicist Ron Mallett still goes to work every day to build a time machine. Boyd Mallett died when Ron was 10. He vowed as a boy to sail back through time in a device to warn the older Mallett of the heart attack that would take his life on the night of his 11th wedding anniversary. A University of Connecticut research professor who for years taught in the classroom, Mallett immersed himself in the mysteries of time and space, crafting equations derived from the work of Albert Einstein. This year is a milestone for both his heroes: the 100th anniversary of Einstein's general theory of relativity, that made time travel a serious topic among today's theoreticians, and the 60th anniversary of his father's death. The number of lectures that Mallett gives has doubled because of the Einstein anniversary. Their current model is a series of stacked ring lasers, each glowing green ring circulating at its level around a glass tube. The whole stack theoretically twisting the space inside. The equation near the beginning of his story was published in 2000 in the first of Mallett's two breakthrough scientific papers. It begins with the Greek letter omega and describes how a neutron can be moved or dragged because the space it occupies is being twisted by laser light. Einstein connected space and time. If space can be twisted, so can time, twisted and bent back onto itself to form loops. No longer linear, time becomes a circular highway that can be traveled in both directions, to the past and future. He says, "Think of a cup of coffee. The coffee represents empty space. The spoon is the laser stirring that space. Drop a coffee bean, a neutron, into the cup, and it swirls and swirls in the coffee vortex, pulled around by a process known to scientists as frame dragging. Enough intense swirling, space twists and time twists and loops back onto itself." Will Mallett finally succeed in this lifelong dream of building a time machine? Only time will tell. I'm Leo Ashcraft for Dark Matter News.
 
-[01:19:05] Ross Mitchell:  
+[01:19:07] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [01:19:20] Art Bell:  
@@ -1294,7 +1294,7 @@ Yeah, that's true. I think, but if you read the books about it, you'll see that 
 [01:29:34] Art Bell:  
 Giant gray hands, giant gray hands, they're a problem for me, and obviously for Deanna. Are you, Triana?
 
-[01:29:40] Caller 3 (Trina):  
+[01:29:41] Caller 3 (Trina):  
 Very much.
 
 [01:29:41] Art Bell:  
@@ -1378,7 +1378,7 @@ Yeah, it's a little offensive. Sorry about that.
 [01:32:14] Art Bell:  
 Yeah, it's two fingers-
 
-[01:32:16] Caller 4:  
+[01:32:17] Caller 4:  
 Up in the air.
 
 [01:32:18] Art Bell:  

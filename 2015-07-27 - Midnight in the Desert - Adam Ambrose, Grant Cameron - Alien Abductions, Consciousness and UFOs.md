@@ -289,7 +289,7 @@ Okay.
 [00:27:15] Art Bell:  
 All right, Adam, thank you very, very much for joining us. It's not every day that you get a kid, actually, grown up now, who was seen walking through a brick wall. It just doesn't happen with brick walls. Anyway, my guest coming up in a moment, Grant Cameron, I'm sure, is going to have lots to say about this. You're listening to Midnight in the Desert.
 
-[00:28:07] Leo Ashcraft:  
+[00:28:08] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. This is one devilish controversy. A controversial statue unveiled in Detroit. The group behind it took great efforts to make it a private, exclusive party. At least 100 people eagerly waiting for what's been kept well under wraps. Some drove in as far away as upstate New York to see the Satanic Temple unveil a nine-foot-tall bronze statue of a goat-headed Satan. Security inside was tight. No cameras or media was allowed in, and no cell phones or photographs allowed. The secretive nature of the event didn't prevent a few protesters from attending.
 
 [00:28:44] Unknown Speaker 1:  

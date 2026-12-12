@@ -13,7 +13,7 @@ Only one more item, and then off to our guests. And this one, you better pay att
 
 Okay, so once again, just so that you listen to the words and know that I wasn't actually dedicating this to Donald Trump, it was tongue in cheek. It was actually about everybody coming to America. If you listen to the words, it's rather plain actually. I say nevertheless Thursday's debate is going to be worth the watch,  worth the price of admission. Have no idea what's going to happen. Anyway, listen a little bit if you would to the words, and understand that I was trying to imply that the Donald, or no Donald, baby, we're America, and they're coming. That's it, Keith. Let it roll.
 
-[00:11:21] Ross Mitchell:  
+[00:11:19] Ross Mitchell:  
 Want to take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:11:37] Art Bell:  
@@ -439,7 +439,7 @@ What's your reaction then to Ben Rich's statement that they're 70 years ahead of
 [00:50:42] Art Bell:  
 All right, guys, hold tight, hold tight. We'll get to that. We'll be right back. This is midnight.
 
-[00:52:24] Ross Mitchell:  
+[00:52:27] Ross Mitchell:  
 Midnight in the desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [00:52:39] Art Bell:  
@@ -687,7 +687,7 @@ Dark Matter News: A massive sinkhole has swallowed up an intersection in Brookly
 
 The fabled Bishopville, South Carolina swamp creature, known as Lizard Man, appears to have surfaced again Sunday afternoon. Sarah, a Sumter woman who says she went to church with a friend Sunday morning, stepped out of the sanctuary to see the lizard man running along the tree line. So she did what anyone else would do. She took a picture with her phone. She says they were just a mile or so from Scape Ore Swamp, the site of a similar spotting of what may also be the lizard man in May. A man who asked not to be identified submitted a short video of what he thought was the lizard man Monday morning. He said he took the video in May while coon hunting, but kept its existence quiet until he saw the reports of lizard man outside a church. Scape Ore Swamp is the area where most of the lizard man sightings over the last 30 years have been focused. Yes, there's quite a lot of local lore surrounding the reptilian humanoid, including the first sighting in the summer of 1988. There have been searches by Destination Truth and Mysteries at the Museum as recently as 2013. In a 2014 episode of Ancient Aliens, the lizard man was mentioned. The tales have been documented in a cryptology book titled Lizard Man: The Story of the Bishopville Monster. But the creature has not been seen in more than a decade. Until now, possibly creating yet another ripple in the swampy waters around Bishopville. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:30] Ross Mitchell:  
+[01:24:28] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:24:44] Art Bell:  
@@ -921,7 +921,7 @@ Yup.
 [01:44:01] Art Bell:  
 Okay. All right. Yup. This is Midnight in the Desert. I'm Art Bell.
 
-[01:45:10] Ross Mitchell:  
+[01:45:09] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:45:21] Art Bell:  
@@ -1212,7 +1212,7 @@ Good.
 [02:01:17] Art Bell:  
 Okay. All right, you two, hold tight. We're at a break point. Stanton Friedman, Jay Weidner, my guests. We're discussing now all kinds of things. At the moment, it seems radiation levels. I'm Art Bell and this is Midnight in the Desert.
 
-[02:02:59] Ross Mitchell:  
+[02:03:16] Ross Mitchell:  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:03:28] Art Bell:  
@@ -1321,7 +1321,7 @@ It's a ghost town and former city in Ottawa County, Oklahoma. Formerly a major n
 
 Surgeons in Manchester have performed the first bionic eye implant in a patient with the most common cause of sight loss in the developed world. Ray Flynn, age 80, has dry age-related macular degeneration, which has led to the total loss of his central vision. He is using a retinal implant, which converts video images from a miniature video camera worn on his glasses. He can now make out the direction of white lines on a computer screen using the retinal implant. Mr. Flynn said he was delighted with the implant and hoped in time it would improve his vision sufficiently to help him with day to day tasks like gardening and shopping. The images from his glasses are converted into electrical pulses and transmitted wirelessly to an array of electrodes attached to the retina. The electrodes stimulate the retina's remaining cells, which send the information to the brain. In a test two weeks after surgery, Mr. Flynn was able to detect the pattern of horizontal, vertical and diagonal lines on a computer screen using the implant with his eyelids closed. Macular degeneration can be a devastating condition, and many people are now affected as we live longer. These are early trials, but in time this research may lead to a really useful device for people who lose their central vision. I'm Leo Ashcraft for Dark Matter News.
 
-[02:17:24] Ross Mitchell:  
+[02:17:23] Ross Mitchell:  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:34] Art Bell:  
