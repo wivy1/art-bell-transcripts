@@ -83,7 +83,7 @@ Exactly. It is an outright from the beginning hoax.
 [00:11:49] Art Bell:  
 All right. So two people were murdered in that house, right? Or a family?
 
-[00:11:54] Joel Martin:  
+[00:11:53] Joel Martin:  
 Six people.
 
 [00:11:54] Art Bell:  
@@ -370,7 +370,7 @@ The best I can do on this show. All right. So, really ticked off, and he does wh
 [00:34:51] Joel Martin:  
 Weber goes to court. Weber is going to bring a lawsuit. Weber wants his cut of the money. He wants his share of what was his part of the creation and that became a book and then a movie.
 
-[00:35:03] Art Bell:  
+[00:35:01] Art Bell:  
 But wait a minute. If Weber does this, I'm just looking at people's motives here. If Weber does this, he exposes himself to being disbarred.
 
 [00:35:13] Joel Martin:  
@@ -613,7 +613,7 @@ Yes, I'll give you some of the. I'll go very quickly and give you some of the na
 [00:46:30] Art Bell:  
 I don't want to- hold on. I don't want to break this up because we've got a break coming up, and I want to get the whole story-the Amityville hoax. Now, what comes after? I think starting with the interview that Joel did with Weber continues in a very bizarre way, and we'll get to that. Believe me, we'll get to that. Then we'll get down to biz. This is Midnight in the Desert. I'm Art Bell.
 
-[00:47:02] Art Bell:  
+[00:47:03] Art Bell:  
 You know, if I didn't tell you, if I didn't go through this with you, then I wouldn't be worth being on the air, in my opinion. I mean, if Amityville, one of the biggest things that happened in American paranormal history, is BS, and I don't air that, then I'm BS. So that's just the way I feel. So Joel, welcome back. I do want to tie this up, but there were other deaths that occurred very quickly and very weirdly, also associated with this. After all this happened, right?
 
 [00:47:42] Joel Martin:  
@@ -877,7 +877,7 @@ Okay, but there was a death involved on a certain day, and there would be record
 [01:11:31] William Birnes:  
 I could. That the problem is this person's identity because he wanted to do a book. That was the whole point of this person's contacting me. And this was after the Corso book, and he said, " Look, I really want to do a book about my life and my involvement with strange black box, black book things about my life because I really want the people around me to at least know my story that I can't tell." And so we talked about that for a while. We visited a couple of publishers. He couldn't do it as nonfiction, so he wanted to do it as fiction. And this particular publisher said, " We this will never fly as a novel.
 
-[01:12:15] Art Bell:  
+[01:12:14] Art Bell:  
 Oh, I'm sure.
 
 [01:12:15] William Birnes:  
@@ -991,7 +991,7 @@ All right. So we've just about debunked the world. You guys claim you can give s
 [01:30:44] William Birnes:  
 Go ahead, Joel.
 
-[01:30:44] Joel Martin:  
+[01:30:45] Joel Martin:  
 Me? You want me to go ahead? Because they have been there for so long that you cannot call something anecdotal when it's been reported by millions of people. It fails the anecdotal test. I've had in all my life one experience with one apparition in Bonn, Germany, and anybody who says they see ghosts all the time makes me suspicious because the phenomenon just doesn't work that way. The phenomenon tends to be more selective. It tends to be rather discreet, and you tend to see not too many things. I saw an apparition of a nun in the basilica in Bonn, the church in Bonn, Germany. This is several years ago, but when you look at some place like the White House, which Bill and I have written about, the haunting of the White House, The Haunting of the Presidents, to be specific, the title of the book. You realize that these were men and women, the first families, who have no reason to lie. In fact, have more to lose than gain. So Harry Truman, who believed in none of this and called it bunk, has a page that Bill has from his diary, and the page says he hears something walking around at night on the second floor in the private quarters of the president, and it creeps him out, and he's disgusted with it, and he'll hear somebody banging on the door. He'll open the door, nobody will be there, and it goes on and on like that.
 
 [01:32:06] Art Bell:  
@@ -1060,6 +1060,7 @@ That'll be great.
 [01:35:51] Art Bell:  
 All right. Yeah. Terribly sorry. You know, I don't want somebody to get ten words out and then cut them off. So what we're going to do is take our break now, the scheduled break that I must take. Actually, there are two guests here. I'm Art Bell. Bill Birnes is one, and Joel Martin is the other. It's been a big double punch, to be sure. The revelation that Amityville was total fake, and that Malachi Martin was acting for the CIA. If you have questions along these lines, feel free to join us.
 
+[01:36:31] Art Bell:  
 Gentlemen, you're back, and so is John. Thank you for waiting, John. Fire away.
 
 [01:36:36] Caller 2 (John):  
@@ -1245,7 +1246,7 @@ The other guy is Bill.
 [01:46:15] Caller 3:  
 House, blah blah blah. Yeah. The other guy-
 
-[01:46:15] William Birnes:  
+[01:46:16] William Birnes:  
 Yeah, the other guy is me.
 
 [01:46:16] Caller 3:  
@@ -1476,7 +1477,7 @@ Hi.
 [01:57:08] Caller 5:  
 Hello, Art.
 
-[01:57:09] Art Bell:  
+[01:57:08] Art Bell:  
 Hi.
 
 [01:57:09] Caller 5:  
@@ -1512,7 +1513,7 @@ All right. Good. So you claim, and again, this goes to your new book, and I thin
 [01:59:40] Joel Martin:  
 Well, the United States and England both have reputations as being incredibly haunted. Possibly because we're open societies, we're more democratic societies, and because we allow the kind of research that in many countries they simply keep hidden. For example, the old Soviet Union did tremendous amounts of this research, but you had some job getting it. I'm sure you interviewed those women who wrote the Psychic Discoveries Behind the Iron Curtain years ago, and it was true in other countries too. It was the government that proceeded to find out what was going on. Therefore, they didn't have to do anything with it. In this country, we were able to do it on our own, meaning the people who were the parapsychologists, the psychic community, and so we were able to release whatever we were able to discover. And is there any question that the government was involved? No. I mean, there's enough evidence to do a 10 hour show on that. Bill can tell you from his perspective, and I know from what I went through. There's not a question about that part, but you just have to accept that on our honesty and faith right now. But I mean, what can you say? Yes, of course they knew, and they didn't want to release it. So you have more information here that gets out, so to speak. It's a free and open society. It's that simple.
 
-[02:01:03] Art Bell:  
+[02:01:04] Art Bell:  
 Okay.
 
 [02:01:04] William Birnes:  
@@ -1717,7 +1718,7 @@ Okay.
 [02:13:54] Caller 9 (Al):  
 I saw a documentary years ago, and can you still hear me?
 
-[02:13:59] Art Bell:  
+[02:13:58] Art Bell:  
 Sure.
 
 [02:13:59] Caller 9 (Al):  
@@ -1840,10 +1841,10 @@ Yeah, or Joel, either one of you.
 [02:21:07] William Birnes:  
 He was alone. Yeah, he was alone in the apartment
 
-[02:21:10] Joel Martin:  
+[02:21:11] Joel Martin:  
 Correct.
 
-[02:21:10] Caller 11:  
+[02:21:11] Caller 11:  
 Right.
 
 [02:21:11] William Birnes:  
@@ -1870,7 +1871,7 @@ Sure,
 [02:21:37] Caller 12 (Sean):  
 I appreciate it.
 
-[02:21:38] Art Bell:  
+[02:21:37] Art Bell:  
 Yep.
 
 [02:21:39] Caller 12 (Sean):  
@@ -1894,7 +1895,7 @@ I would consider that yes, but again, that doesn't exactly relate to what we're 
 [02:22:21] Caller 13 (Tom):  
 Hello.
 
-[02:22:22] Art Bell:  
+[02:22:21] Art Bell:  
 Hello.
 
 [02:22:23] Caller 13 (Tom):  
@@ -1966,7 +1967,7 @@ Yes, sir.
 [02:25:17] William Birnes:  
 And UFO Hunters book two comes out in January.
 
-[02:25:20] Art Bell:  
+[02:25:21] Art Bell:  
 All right, Joel and Bill, thank you both for a shocking night.
 
 [02:25:26] Joel Martin:  
@@ -1975,8 +1976,8 @@ Thank you.
 [02:25:27] Art Bell:  
 Good night.
 
-[02:25:28] William Birnes:  
+[02:25:27] William Birnes:  
 Thank you.
 
-[02:25:28] Art Bell:  
+[02:25:30] Art Bell:  
 Wow. This one, this one, I won't soon forget. From the high desert and the great American Southwest in all 25 time zones. Thank you all. Good night.

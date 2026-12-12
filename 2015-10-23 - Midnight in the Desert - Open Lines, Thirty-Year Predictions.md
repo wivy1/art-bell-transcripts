@@ -188,7 +188,7 @@ Hi, Art. I'm eight.
 [00:23:45] Art Bell:  
 You're eight?
 
-[00:23:46] Caller 3 (Garrett):  
+[00:23:47] Caller 3 (Garrett):  
 Yep!
 
 [00:23:47] Art Bell:  
@@ -859,7 +859,7 @@ Yeah, and the sad part was that he was a preacher. You know, so Christian preach
 [00:56:34] Art Bell:  
 I hope not.
 
-[00:56:36] Caller 9 (Michelle):  
+[00:56:35] Caller 9 (Michelle):  
 I hope not too. Anyway,
 
 [00:56:37] Art Bell:  
@@ -868,7 +868,7 @@ Thank you.
 [00:56:37] Caller 9 (Michelle):  
 Good luck. Keep on keeping on.
 
-[00:56:38] Art Bell:  
+[00:56:39] Art Bell:  
 That's not a train, is it?
 
 [00:56:41] Caller 9 (Michelle):  
@@ -1329,7 +1329,7 @@ Hello.
 [01:21:55] Art Bell:  
 Yes, your name.
 
-[01:21:57] Caller 16:  
+[01:21:56] Caller 16:  
 Oh.
 
 [01:22:00] Art Bell:  

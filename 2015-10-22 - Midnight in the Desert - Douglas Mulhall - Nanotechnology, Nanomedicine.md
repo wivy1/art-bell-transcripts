@@ -13,7 +13,7 @@ Now, on to other things. Last night I told you I had big news, right? And it was
 
 Coming up in a moment, we're going to turn our attention toward nanotechnology. Joining us from Germany is Douglas Mulhall. It's been a long, long time since I've interviewed him. Douglas has a best-selling book called Our Molecular Future, which was one of the first to describe how nanotechnology, robotics, genetics, and artificial intelligence are leading to, get this, folks, the technological singularity. The book is still in print, 14 years later. Was selected for the New Scientist magazine must-read list, featured on the Discovery Channel's Modern Marvels, translated into Chinese, Japanese, and Korean. Douglas Mulhall's subsequent work on nanomedicine is featured in the network television documentary Dangerous Calcium. Dangerous calcium. His work on topics like nanoecology appear in publications including the Dekker Encyclopedia of Nanoscience and Nanotechnology, the Springer Encyclopedia of Sustainability Science and Technology. He is a contributor to the award-winning Cradle to Cradle Design Protocol used for designing thousands of products, and is co-author of Materials Passports, that was launched in Europe this year in a 10 million EU initiative. The water recycling systems he designed provide safe sanitation for 100,000 survivors of the 2009 Haiti earthquake. Presently, he works on business development with EPEA International in Germany, and is a research fellow at Technical University Munich and guest researcher at the Technical University of Delft in the Netherlands. He also trains hundreds of companies and agencies. So coming up in just a moment, we'll talk about the small stuff. Believe me when I tell you, this small stuff is really big stuff. Really, really big stuff. Prepare yourselves. Anybody out there want to live to be 150? Well, stay tuned.
 
-[00:11:14] Ross Mitchell:  
+[00:11:35] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:11:46] Art Bell:  
@@ -88,7 +88,7 @@ Why, I know I haven't.
 [00:18:30] Douglas Mulhall:  
 And the answer is probably not.
 
-[00:18:31] Art Bell:  
+[00:18:32] Art Bell:  
 Yeah, I haven't got my copy, so
 
 [00:18:34] Douglas Mulhall:  
@@ -163,7 +163,7 @@ But all strains release the cells. In other words, the bacterial cells release t
 [00:26:03] Art Bell:  
 Okay, all right.
 
-[00:26:05] Douglas Mulhall:  
+[00:26:04] Douglas Mulhall:  
 And the nanoparticles-
 
 [00:26:05] Art Bell:  
@@ -175,7 +175,7 @@ Okay.
 [00:26:11] Art Bell:  
 And we will be right back. My guest is Douglas Mulhall, and we're just about to hear, I think, about what Cuba did about the particular strain they had, and only they did it apparently. Bacterial meningitis, bad stuff, definitely can kill you. And as he pointed out, it goes to the brain, up the spine to the brain.
 
-[00:27:09] Ross Mitchell:  
+[00:27:08] Ross Mitchell:  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:20] Art Bell:  
@@ -349,7 +349,7 @@ That's right. And with impunity, and claiming that they were doing a good thing 
 [00:46:09] Art Bell:  
 Well, are you in dreamland when you say these drugs will be available to the masses and they'll be cheap? Hold the answer to that. We're at a break. We'll be right back. Yeah, I do think it's dreamland, but you know I hope I'm wrong. This is Midnight in the Desert. I'm Art Bell.
 
-[00:46:29] Ross Mitchell:  
+[00:47:01] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please direct your finger digits and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:12] Art Bell:  
@@ -364,7 +364,7 @@ I do hear the Canadian in the voice. Okay, so Mary Beth, maybe I should explain.
 [00:48:28] Douglas Mulhall:  
 Mhm.
 
-[00:48:29] Art Bell:  
+[00:48:30] Art Bell:  
 Mhm.
 
 [00:48:30] Douglas Mulhall:  
@@ -454,10 +454,10 @@ It is, yes, it is.
 [00:56:44] Douglas Mulhall:  
 I think you could think of something like a Fukushima-type event.
 
-[00:56:47] Art Bell:  
+[00:56:49] Art Bell:  
 Fukushima.
 
-[00:56:47] Douglas Mulhall:  
+[00:56:49] Douglas Mulhall:  
 So something that would be localized.
 
 [00:56:51] Art Bell:  
@@ -520,7 +520,7 @@ Yes,
 [01:00:43] Douglas Mulhall:  
 It's going to happen.
 
-[01:00:43] Art Bell:  
+[01:00:44] Art Bell:  
 Mm-hmm.
 
 [01:00:44] Douglas Mulhall:  
@@ -550,7 +550,7 @@ All right, right.
 [01:03:44] Douglas Mulhall:  
 Ten years-
 
-[01:03:44] Art Bell:  
+[01:03:45] Art Bell:  
 Just before you get there, I'm sorry. Can you define for me and the audience what you mean by the term technological singularity?
 
 [01:03:54] Douglas Mulhall:  
@@ -703,7 +703,7 @@ Because it's called the Environmental Protection Encouragement Agency. But it's 
 [01:15:20] Art Bell:  
 Unfortunately, Douglas, you've got to hold it there. We've got a break. Midnight in the Desert, talking small stuff.
 
-[01:15:44] Ross Mitchell:  
+[01:15:56] Ross Mitchell:  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:07] Art Bell:  
@@ -897,7 +897,7 @@ Who ever dreamed that you would have a tidal wave that would come in and close d
 [01:35:12] Art Bell:  
 Maybe we'll only annihilate, I don't know, a hemisphere. That'd be a positive way to look at it.
 
-[01:35:18] Douglas Mulhall:  
+[01:35:16] Douglas Mulhall:  
 Well, yeah, right.
 
 [01:35:19] Art Bell:  
@@ -957,7 +957,7 @@ Correct.
 [01:41:04] Art Bell:  
 All right, that's to the point. Let's go to our first time caller line. You're on the air. Hello.
 
-[01:41:11] Caller 2 (Mike):  
+[01:41:12] Caller 2 (Mike):  
 Hello. It's Mike KXNT.
 
 [01:41:16] Art Bell:  
@@ -1002,7 +1002,7 @@ It's quite all right. Do you have a question?
 [01:42:05] Caller 2 (Mike):  
 Yes. Let's say nano is X. Okay. Is for downscale and then upscale of what the organism or whatever you call it would go, and then is there a hive mentality? And would it? Can it? Would it become sentient?
 
-[01:42:29] Douglas Mulhall:  
+[01:42:30] Douglas Mulhall:  
 Yeah, okay.
 
 [01:42:31] Art Bell:  
@@ -1083,7 +1083,7 @@ No, I'll just continue to listen. Thanks, Art. It's just it's horrifying and exc
 [01:47:15] Art Bell:  
 When you're back from all those websites, give me a call in about a month.
 
-[01:47:18] Caller 3 (Sharon):  
+[01:47:19] Caller 3 (Sharon):  
 Thanks, Art.
 
 [01:47:20] Art Bell:  
@@ -1293,7 +1293,7 @@ That's for sure. And you know, talking about the so-called conspiracy theory, an
 [02:00:32] Art Bell:  
 Indeed. Well, I'm sorry, I was about to absolutely calcify you for lighting a cigarette after all this ecological talk, but it was a guy in London. Sorry about that. All right, Doug. Doug, you're on with the well with Doug.
 
-[02:00:49] Douglas Mulhall:  
+[02:00:50] Douglas Mulhall:  
 The two Dougs.
 
 [02:00:51] Art Bell:  
@@ -1305,13 +1305,13 @@ I'll answer his question.
 [02:01:09] Art Bell:  
 Really, He didn't ask-
 
-[02:01:11] Douglas Mulhall:  
+[02:01:10] Douglas Mulhall:  
 That was a joke.
 
 [02:01:11] Art Bell:  
 That was a joke. You actually told a joke.
 
-[02:01:14] Douglas Mulhall:  
+[02:01:12] Douglas Mulhall:  
 For those of you who are interested in how to approach this whole thing. In Portland between November 7th and 10th, there's a Sustainable Nanotechnology Organization meeting that anyone on the West Coast might want to have a look at. They've got let me see now ten. It's a non-profit organization, mostly students. They've got ten topics ranging from food to energy to urban systems and education. So if anyone's interested in approaching sustainable nanotechnology, November 7 to 10, Portland. You can Google it.
 
 [02:01:50] Art Bell:  
@@ -1332,7 +1332,7 @@ It could.
 [02:02:11] Douglas Mulhall:  
 I think they looked at that possibility and rejected it.
 
-[02:02:13] Caller 7 (Mike):  
+[02:02:11] Caller 7 (Mike):  
 Or possibly antimatter. Antimatter?
 
 [02:02:16] Art Bell:  
@@ -1347,7 +1347,7 @@ Yeah, so it's just blinking at us to have fun with us.
 [02:02:41] Douglas Mulhall:  
 But they went through that with the pulsars as well. We went through all the excitement years ago about that, so I don't think-
 
-[02:02:45] Caller 7 (Mike):  
+[02:02:43] Caller 7 (Mike):  
 Well, a friend of mine actually met Patrick Flanagan, who wrote the Pyramid Power book.
 
 [02:02:52] Art Bell:  
@@ -1446,7 +1446,7 @@ I don't think so. But now I'm worried.
 [02:11:17] Art Bell:  
 I'm worried too.
 
-[02:11:18] Douglas Mulhall:  
+[02:11:17] Douglas Mulhall:  
 You should be.
 
 [02:11:20] Art Bell:  
@@ -1533,7 +1533,7 @@ Yes, wonderful. But the possible downside to that would be that we are all being
 [02:16:08] Douglas Mulhall:  
 Yeah, and it's a major issue with routers in homes because they have to pump out a lot of energy in your home in order to get this nice wireless internet access that everybody has.
 
-[02:16:20] Art Bell:  
+[02:16:21] Art Bell:  
 Oh, yes.
 
 [02:16:21] Douglas Mulhall:  
