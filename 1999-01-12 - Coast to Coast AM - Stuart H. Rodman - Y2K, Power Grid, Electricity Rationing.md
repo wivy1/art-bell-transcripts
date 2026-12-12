@@ -658,31 +658,31 @@ Yeah.
 [00:35:23] Caller 5 (Carol):  
 I said, " I listened to Art Bell."
 
-[00:35:28] Art Bell:  
+[00:35:24] Art Bell:  
 You're kidding.
 
-[00:35:29] Caller 5 (Carol):  
+[00:35:25] Caller 5 (Carol):  
 I am not.
 
-[00:35:34] Art Bell:  
+[00:35:26] Art Bell:  
 She honestly said, " How did you know about that?"
 
-[00:35:39] Caller 5 (Carol):  
+[00:35:28] Caller 5 (Carol):  
 Yes, she did.
 
-[00:35:40] Art Bell:  
+[00:35:29] Art Bell:  
 Oh, I'm just feeling all the warm and fuzzies about this whole thing.
 
-[00:35:45] Caller 5 (Carol):  
+[00:35:32] Caller 5 (Carol):  
 I know you would be. I just had to get through. So there we are.
 
-[00:35:45] Art Bell:  
+[00:35:38] Art Bell:  
 All right. Thanks.
 
-[00:35:46] Caller 5 (Carol):  
+[00:35:38] Caller 5 (Carol):  
 Okay, thank you.
 
-[00:35:47] Art Bell:  
+[00:35:39] Art Bell:  
 See you later. Yeah. Doesn't that make you feel all warm inside? You ask if it's Y2K. She says, " How did you know about that?" I wish I knew the truth about Y2K. I wish I knew the truth, and I really don't. I'm seeing stories on both sides, big time. Anyway, if you stick around, that is what we're going to talk about. Stuart H. Rodman is my guest, and he's going to be talking about the power grid. Now, that should be close to the hearts of all of you out there. You know, the power grid. Any idea what it's like to go without power? Well, you're going to find out. Actually, you can find out right now if you want. If you feel like doing it, and you can do it safely, to just go turn off the main circuit breaker to your house and sit there for a couple hours. It's like being in a tomb. We really do depend heavily on electricity. We depend on it being there. So that's going to be the topic of discussion coming up next from the High Desert. I'm Art Bell, and this is the Go Anywhere, Coast to Coast AM. We're going to be talking about Y2K. Get a comfortable seat. We'll be right back.
 
 [00:37:16] Stuart H. Rodman:  
@@ -1684,10 +1684,10 @@ Basically, as I said, I think that they feel that they are going to do everythin
 [01:32:59] Art Bell:  
 All right, Stuart. Hold on, hold it right there. What I want to do is the following. I am going to begin taking calls when we come back. If you work for a power company, I want to hear from you. Now, you need not identify yourself nor the company you work for. I would just like to. I think I would like to get a feel for whether people generally agree with what they've been hearing this morning, or whether they think it's all a bunch of hooey. And what better people to hear from than people that work in power plants? So again, all of my phone lines. Please, everybody, just hang up. Hang up the phone, unless you work for a power company, and if you do, I'll put you on the air anonymously. You need not even say where you're calling from and what company you work for. I don't want to know, and I would appreciate your honest assessment. I don't think that's ever been done on the air before, and it seems to me with Stuart Rodman here, it would be a good time to do it. Therefore, that's my plan. This next hour, if you work for a power company, call me now. This is Coast to Coast AM.
 
-[01:34:28] Ross Mitchell:  
+[01:34:40] Ross Mitchell:  
 From the Kingdom of-
 
-[01:34:29] Art Bell:  
+[01:34:42] Art Bell:  
 ... identify yourself, even by first name, location, or the company you work for. And so, I want to advise the listening audience that obviously, with anonymous sources, you will have to use your own reasoning and judgment with regard to what you're about to hear. But all of my phone lines are now closed to everybody except power company employees. It should be interesting. Federal Emergency Management Agency, or FEMA, dated Washington, Dateline Washington, January 6, 1999. FEMA officials are urging the Emergency Management, Fire, and Emergency Services communities and the public to get ready now for Y2K. Quote: It is very important that counties, municipalities, school districts, and other organizations that have not yet begun to work on Y2K issues start now. End quote. FEMA Deputy Director Mike Walker said, while some failures will be minor annoyances, there may be some that have more serious consequences. The Y2K issue is worldwide and refers to electronic and computer system problems that may occur because of the inability of date-sensitive devices to compute 2000 when systems move from 1999 to the year 2000 or Y2K. Virtually all systems, listen now, that rely on computers or electronic devices that refer to date and time may be affected by Y2K in one way or another. This includes power, dispatch, and communication systems, 911 systems, microcomputers, and much more. It goes on from there. That is the government's own recently posted advice. And once again, here is Stuart. Stuart, we've got a lot of power company employees on the phone, but you wanted to relate a personal story.
 
 [01:36:52] Stuart H. Rodman:  
@@ -2347,7 +2347,7 @@ Well, my pleasure. Thanks again.
 [02:10:15] Art Bell:  
 All right, in some markets, we'll be back with more. Stay right where you are, or as the old saying goes, and don't touch that dial.
 
-[02:10:29] Ross Mitchell:  
+[02:10:55] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:11:39] Art Bell:  
