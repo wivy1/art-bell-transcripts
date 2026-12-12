@@ -79,7 +79,7 @@ I'm sorry, sir. You have to speak so loud. I cranked this engine all the way up 
 I said. I said you're liable to get yourself killed.
 
 [00:02:55] Caller 1:  
-Well, we'll get up there in a few minutes, young. [passage omitted]
+Well, we'll get up there in a few minutes, young. We're just going to see what's going to happen because this is a... I've got red crosses painted on this baby and I got "Hospital" on it, see? And maybe they're going to think that I'm on some kind of a mercy flight and I'm just off course. And I've got the radios cut off, so you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six five, sixty-eight hundred feet.
 
 [00:03:23] Art Bell:  
 Why are you doing this? Why are you doing this?
@@ -127,7 +127,7 @@ I think we have not really, because you know they have these K11 and K15 satelli
 How long have you been planning this?
 
 [00:05:35] Caller 1:  
-I got this thing down here by a thousand. I've been planning this thing now. I'm right on the deck. Not right on the deck. I'm at a thousand feet. Boy, they got light bulbs popping up everywhere. I'm telling you, they got searchlights. There's about four up on here, and I've been planning this now for oh, anywhere from a month to six weeks. [passage omitted] The only thing that sticks to this gel coat I got on this thing. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G's, positive ten G's. Think it's overbuilt. I tell you what, I'm going to get down here and burn my like a little frog that's been dipped on by big dogs. When I get down here, a few minutes here, I'll tell you that. Because I'm not going to. Hey, looks like there's an F-16 coming up here.
+I got this thing down here by a thousand. I've been planning this thing now. I'm right on the deck. Not right on the deck. I'm at a thousand feet. Boy, they got light bulbs popping up everywhere. I'm telling you, they got searchlights. There's about four up on here, and I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had to use that Imron. The only thing that sticks to this gel coat I got on this thing. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G's, positive ten G's. Think it's overbuilt. I tell you what, I'm going to get down here and burn my like a little frog that's been dipped on by big dogs. When I get down here, a few minutes here, I'll tell you that. Because I'm not going to. Hey, looks like there's an F-16 coming up here.
 
 [00:06:20] Art Bell:  
 I wouldn't be surprised. You're making a mistake.

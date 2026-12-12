@@ -1947,7 +1947,7 @@ Well, she she.
 I finally found something I can give you points for. But if you don't like cats, I don't know about you at all.
 
 [02:12:05] Caller 18 (J.C.):  
-Well, I don't like them. They're filthy animals. You know what? [passage omitted]
+Well, I don't like them. They're filthy animals. You know what? Whenever they come around my yard, I shoot my air gun at them, and I've hit a couple.
 
 [02:12:13] Art Bell:  
 You shoot cats?
@@ -2406,7 +2406,7 @@ I remember that. Yes.
 I'd make every person who owes money, U.S. wise, to pay up.
 
 [02:34:54] Art Bell:  
-[passage omitted]
+Well, the trouble is that unless you could gather them all, the debtors, that is, in one general area...
 
 [02:35:02] Caller 23 (Morris):  
 Huh, yeah,

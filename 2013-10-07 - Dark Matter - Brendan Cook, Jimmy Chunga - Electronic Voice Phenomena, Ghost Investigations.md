@@ -11,7 +11,7 @@ Ride? From the high desert and the Great American Southwest, exclusively on Siri
 Extra Terrestrial Radio, actually. Hey there, everybody. It's another Monday, and thus begins another week of Dark Matter. Great to be here, and I really mean that. It is great to be here. I've got good news and bad news. Let's cover the good news first. I think. Number one, we're doing ghost stories, and on Halloween we shall rename the show " Spooky Matter," which I think is just great. Credit to BellGab. Now, in order to do this properly, I want a little bit of help, and here's the way it goes. I'm hoping that many of you, well, I know already that many of you have ghost stories, and I want good ones, scary ones. The word " spooky" implies just what I want: spooky. So, if you have a good ghost story, give me only a very brief summary of it, and include your phone number. And on Halloween night, as Spooky Matter commences, we may well call you. That's right, sort of a roundabout approach, but it'll work. So, you know, just give me a paragraph, sort of an outline of your ghost story, okay? And send it to Art Bell at artbell. dot com. Couldn't be easier. Art Bell at artbell. dot com. Really soliciting ghost stories and people. And remember now, when you send this, you have to be by your telephone on the appointed evening, okay? So, because we'll call you if you have a good ghost story, we're going to call you. I notice that others are copying that. Come right along. Okay, now with regard to ghost pictures, again a grand opportunity for you. In fact, we're going to have a contest. I have decided it begins tonight, and I want ghost pictures. I want the best you've got. If you have a good ghost photograph, I want you to email it to me. And here's what we're going to do: we're going to let the audience decide, I guess, by reaction who the winner is, and the winner is going to get a Sirius XM gift certificate. Another, and what I'm what what I'm striving for here is a year of free service. You know, Sirius. They haven't said that yet. They said yes, a gift certificate, and we'll have to confirm if it's a year. But you know, better be. Should be. I guess I can't. Shouldn't say better be. Better be. a year. A year would be great, and we'll give it to the person who sends in. I mean, that's not a minor thing. A free year of Sirius XM. Yeah, baby. Okay, the government is still closed. They're sort of piecemealing it. Now you know I I haven't I have said that I'm not going to do much politics on this program, but we're going to get to something I am going to do. With regard to our government being closed the way it is, I have gone from amazement to anger. I notice CNN is measuring everybody's anger, and everybody's really angry. And now finally, to for me anyway, indifference. I just don't give a damn anymore. But there is something I do care about, and we'll cover that here in a few minutes. I have a lot of reason for you to go to `artbell.com` tonight. I have two things that you should drag your tail end over there and look at definitely. Both of them are excellent. One is a YouTube video. We've got it right up there of Sasquatch. Now, listen to me. This Sasquatch, it it's it claims that Sasquatch sings. I don't know about that, but Sasquatch definitely says brother. I mean, definitely says brother. It's a video, and there purports to be video. I haven't seen much in the video, but the audio is pretty amazing. So, if you want to hear Sasquatch at the very least and see where it was recorded, it's up at `artbell.com` right now. Also, I mean, it's pretty good stuff. Also, that was recorded. By the way, it's recent, October 7th. We also have a UFO video recorded, I believe, October 2nd, in Southeast Michigan. This is good stuff, folks. Now, it was recorded by a security cam, and there is no question about the camera because you can see the glow in the sky from a nearby city, and it never moves. So, this is a legit UFO video, unidentified flying object. Now, you may not think much at first. It's slow to start, but you've got to watch the whole thing. This thing will kind of knock your socks off. I'm telling you. So we've got two things at `artbell.com`: Sasquatch and a UFO video. Both of them have gone up there tonight, and of course a lot of other new stuff as well. So get, you know, get on your computer, get your browser pointed to `artbell.com`, and take a look. These are both worth going to look at. Don't forget ghost pictures. If you get them, let me see. Do I want them sent directly to me? No, no. If you get a ghost photograph and want to enter the contest with it, send it to webmaster at `artbell.com`. That way, it goes directly to the man. Webmaster at `artbell.com`. That's Keith Rowland's address. He is doing `artbell.com`. Did then is now. And remember, if you've got a guest that you want to have on the program, particularly if you have contact information, please contact Paul Bowman. Just click on his name on the website `artbell.com`. Same place. And if at all possible, give him contact info. All right. Let's see. What else have I got for you tonight? Ah. The 90 minute, the infamous 90 minute timeout. We got it fixed for computers here across America, but the poor Tasty Canadians still suffer the 90 minute timeout. Now, the American branch of Sirius XM is talking to their brethren, the Tasty Canadians, about possibly instituting the same thing up there. So that's in the works, and I thought I'd tell you tonight. Tasty Canadians, stand by. All right, I have a warning, a couple of warnings for you tonight. Warning number one is this program. This is going to be a frightening program that you're going to hear tonight. I really sincerely mean that. It is genuinely frightening. So two things: one, if this kind of thing scares the out of you, turn it off now. If you have you know sensitive people around you who can't take this kind of thing, then turn it off. What you're going to be hearing tonight are the legitimate voices of ghosts, people who have passed on. And I will go through how we know it's legitimate, but it is legitimate and it is scary. So please do me a favor, and if you have anybody sensitive to this kind of thing, get them out of the room. Okay, that's my big warning. And then on the other hand, if you like this kind of thing, turn the lights off and see how long you can take it. Okay, if I got everything out, I think I do. Just one more thing, and here's where I said, well, you know, normally I'm just not going to discuss politics because, frankly, too much of it I have become indifferent. But, and this is really a big but. If those bastards, excuse my French, but I mean it. If they're crazy enough to allow the United, I mean closing the government is one thing, but a United States default, which is coming up rapidly, would be entirely a different ball game. If they're crazy enough to let that happen, I just don't believe they're going to be. Well, let me tell you what the Treasury Department said. According, a default would be unprecedented. has the potential to be catastrophic. Credit markets could freeze. The value of the dollar could plummet. U.S. interest rates could skyrocket. The negative spillovers could reverberate around the world. Now that's the Treasury Department, and I'm here to tell you that, in my opinion, if they're really crazy enough, and you know they're being tested now. How crazy are they? Crazy enough to let the government be closed, but would they really let us go to default? Listen to me. This is just my opinion, but in my opinion, if we go into default, what happened in 2008 would be child's play. I'm serious, child's play. I think it would bring on a depression, a severe depression. Could they be that out of their minds? Yeah, they could be. I don't anticipate it. I don't think they could be that nuts. But we live in strange times. And if I see a default really coming, I will take my marbles and go. And my marbles include what shekels I have that can be converted to another currency. My wife and my daughter and I'm out of here, back to the Philippines. Because what would follow would be horrible. And I'm serving this up to you this way because I want you to watch too and protect yourself, protect your family with whatever you can do. A default would be a whole different ballgame. A default means the United States simply defaults on payments. Markets all around the world would crash.
 
 [00:14:11] Art Bell:  
-Anyway, I don't want to dwell on it, and if I do have to do that, why I'm sure that Sirius XM can, you know, I've got a got the ability to do a show from the Philippines. I would hope I wouldn't have to do that. So anyway, I wanted to cover that with you. I know it sounds crazy, but look into it. And we're going to look into a guest on the subject of what would come with a default. As I said, I don't dwell on politics, but this is of a such it's of such a very serious nature that I thought I'd bring it up. All right, on with the show, as it says. A lot of people, a lot of you that I've talked to, who have had trouble, you know, and thinking that it's SiriusXM dropping out. Well, guess what? In a lot of cases, because I know, because I've called people, you know, they email me. Oh, Art, it's just no good. It keeps dropping out. Well, guess what? About well, better than fifty percent of the time, it's turned out that the reason people are having dropouts is because their internet is too weak, their Wi-Fi signal is too weak, and so you get dropouts. It's dependent on that Wi-Fi signal, right? Well, if you would like to boost your Wi-Fi signal. I've got it right here. The Super USB Wi-Fi Antenna Three. This thing kicks butt. It's like a little wand with a couple of suction cups on each end, a 15 foot cord. All the electronics, by the way, are in the wand. A 15 foot cord and a USB plug on the end. So all you do is plug this baby into your computer. You've got a 15 foot cord. Suction cup it to a window. And when you check, you're going to be seeing Wi-Fi signals that are coming from far, far away. And you're gonna go, oh my goodness! [passage omitted] Now, if you're a trucker, there isn't anything better in the world. You pull into a truck stop or something, suction cup it to the window, put it to your computer, and you'll be seeing Wi-Fi signals emanating from all over the place-coffee houses [passage omitted] And of course, if you just have a weak Wi-Fi signal, this is gonna lock you in. So, what can I tell you? It is $ 99.95, and it's worth every penny. Call C. Crane right now and get one on the way. The number is eight hundred five two two eight eight six three. Once again, and operators are sitting around right now waiting for you to call. You know, trust me on this. As everything I sell from C. Crane, it's good stuff. Eight hundred five two two eight eight six three. The C. Crane Company. I'm Art Bell and this is Dark Matter.
+Anyway, I don't want to dwell on it, and if I do have to do that, why I'm sure that Sirius XM can, you know, I've got a got the ability to do a show from the Philippines. I would hope I wouldn't have to do that. So anyway, I wanted to cover that with you. I know it sounds crazy, but look into it. And we're going to look into a guest on the subject of what would come with a default. As I said, I don't dwell on politics, but this is of a such it's of such a very serious nature that I thought I'd bring it up. All right, on with the show, as it says. A lot of people, a lot of you that I've talked to, who have had trouble, you know, and thinking that it's SiriusXM dropping out. Well, guess what? In a lot of cases, because I know, because I've called people, you know, they email me. Oh, Art, it's just no good. It keeps dropping out. Well, guess what? About well, better than fifty percent of the time, it's turned out that the reason people are having dropouts is because their internet is too weak, their Wi-Fi signal is too weak, and so you get dropouts. It's dependent on that Wi-Fi signal, right? Well, if you would like to boost your Wi-Fi signal. I've got it right here. The Super USB Wi-Fi Antenna Three. This thing kicks butt. It's like a little wand with a couple of suction cups on each end, a 15 foot cord. All the electronics, by the way, are in the wand. A 15 foot cord and a USB plug on the end. So all you do is plug this baby into your computer. You've got a 15 foot cord. Suction cup it to a window. And when you check, you're going to be seeing Wi-Fi signals that are coming from far, far away. And you're gonna go, oh my goodness! And if you're lucky, you can lock on to one of them. Now, if you're a trucker, there isn't anything better in the world. You pull into a truck stop or something, suction cup it to the window, put it to your computer, and you'll be seeing Wi-Fi signals emanating from all over the place-coffee houses and who knows who, you know, houses and businesses - and you're gonna be in business for Wi-Fi. And of course, if you just have a weak Wi-Fi signal, this is gonna lock you in. So, what can I tell you? It is $ 99.95, and it's worth every penny. Call C. Crane right now and get one on the way. The number is eight hundred five two two eight eight six three. Once again, and operators are sitting around right now waiting for you to call. You know, trust me on this. As everything I sell from C. Crane, it's good stuff. Eight hundred five two two eight eight six three. The C. Crane Company. I'm Art Bell and this is Dark Matter.
 
 [00:17:59] Unknown Speaker 1:  
 On
@@ -185,13 +185,16 @@ Yeah,
 We did not think it was going to work. We thought you were crazy.
 
 [00:31:44] Art Bell:  
-My question is, why did it work? We don't know. Right,
+My question is, why did it work?
 
-[00:31:50] Unknown Speaker 4:  
-You know
+[00:31:48] Jimmy Chunga:  
+We don't know.
 
-[00:31:51] Jimmy Chunga:  
-That's one of the hardest things as a paranormal investigator, and I'm sure, Art, you know, doing the show as long as you've done this, it seems to me that the more answers you you find, the more questions you have. And yeah, sure, we found that digital technology works well. You can actually record EVPs on your cell phone, your smartphone. Why? We don't know. I've got video of light anomalies flying into recording devices, floating into recording devices at the same time, you capture an EVP.
+[00:31:50] Art Bell:  
+Right, I...
+
+[00:31:50] Jimmy Chunga:  
+You know, that's one of the hardest things as a paranormal investigator, and I'm sure, Art, you know, doing the show as long as you've done this, it seems to me that the more answers you you find, the more questions you have. And yeah, sure, we found that digital technology works well. You can actually record EVPs on your cell phone, your smartphone. Why? We don't know. I've got video of light anomalies flying into recording devices, floating into recording devices at the same time, you capture an EVP.
 
 [00:32:22] Art Bell:  
 You do?
@@ -818,10 +821,10 @@ No, I'm sorry.
 Yeah, that was in a Boston funeral home.
 
 [01:10:52] Art Bell:  
-Okay. Good, but still a Boston funeral home, probably late at night. I imagine. Good,
+Okay. Good. But still, a Boston funeral home, probably late at night, I imagine.
 
-[01:11:00] Unknown Speaker 6:  
-But
+[01:10:58] Brendan Cook:  
+Well, I don't think it's that good, but...
 
 [01:11:00] Jimmy Chunga:  
 Yeah, it's not exactly the ball crawl at McDonald's, you know.
@@ -1161,17 +1164,26 @@ Well, yeah. Oh, yeah. I'm sorry.
 [01:33:27] Jimmy Chunga:  
 I was trying to lead you into that, Brendan.
 
-[01:33:29] Unknown Speaker 13:  
-Brendan
+[01:33:30] Jimmy Chunga:  
+Brendan was ready for a smoke.
 
-[01:33:30] Unknown Speaker 16:  
-Was ready
+[01:33:31] Art Bell:  
+Let's just...
 
-[01:33:31] Caller 1:  
-For a smoke.
+[01:33:32] Jimmy Chunga:  
+'Cause he sounds like, "Right, I'm done."
 
-[01:33:32] Brendan Cook:  
-Yeah, I'm done. Where's my Dunkin' Donuts?
+[01:33:32] Art Bell:  
+Yeah.
+
+[01:33:34] Brendan Cook:  
+I'm like...
+
+[01:33:35] Art Bell:  
+Let's...
+
+[01:33:35] Jimmy Chunga:  
+Where's my Dunkin' Donuts?
 
 [01:33:37] Art Bell:  
 Let's play it. This is done in the private home you just heard about. Listen carefully. What you're going to hear is hate you? Is that correct, guys?
@@ -1447,19 +1459,31 @@ Here, we thought we had at one point. We thought we had been able, and it was at
 No, I don't hear that in any of these. Yeah, if there was some kind of broadcast, something I, I would, I would know instantly.
 
 [01:51:58] Brendan Cook:  
-Yeah, we've done that once when we used the old recorders, like the old, old recorders. I and this is again fifteen years ago. Yeah, we recorded radio stuff. I think twice, and we knew
+Yeah, we've done that once when we used the old recorders, like the old, old recorders. I and this is again fifteen years ago. Yeah, we recorded radio stuff. I think twice, and we knew that's what it was.
 
 [01:52:12] Jimmy Chunga:  
-That it's very clearly radio when you. Yeah, exactly. It's clear,
+It's very clearly radio when you...
 
-[01:52:16] Unknown Speaker 6:  
-And
+[01:52:14] Brendan Cook:  
+Yeah, exactly.
+
+[01:52:15] Jimmy Chunga:  
+Yeah, it's clear.
+
+[01:52:16] Brendan Cook:  
+And then...
 
 [01:52:16] Art Bell:  
-I'd know right away. Yeah, I'd know right away. That's not what this is because
+I'd know right away.
+
+[01:52:17] Brendan Cook:  
+Yeah.
+
+[01:52:18] Art Bell:  
+I'd know right away. That's not what this is.
 
 [01:52:19] Brendan Cook:  
-They have that voice, they have that tonnage, they have the that you know what it is, and then when we recorded this lady's voice saying. Finally, I think it was the eighth or ninth time we had done this investigation." She just said, " I'm completely dead," and it was like
+You would, because they have that voice, they have that tonnage, they have the that you know what it is, and then when we recorded this lady's voice saying. Finally, I think it was the eighth or ninth time we had done this investigation." She just said, " I'm completely dead," and it was like
 
 [01:52:41] Jimmy Chunga:  
 Intelligent.
@@ -1509,17 +1533,11 @@ All right, we're listening for “they’re coming home”. Here it comes.
 [01:55:06] Unknown Speaker 21:  
 It's four Wednesday eight twelve a.m.
 
-[01:55:17] Unknown Speaker 22:  
-Oh God!
-
 [01:55:24] Art Bell:  
-Yeah, it's pretty clear. Yeah, it
-
-[01:55:29] Unknown Speaker 23:  
-Sounds
+Oh God! Yeah, it's pretty clear.
 
 [01:55:29] Jimmy Chunga:  
-Evil, but I guess it wasn't.
+Yeah, it sounds evil, but I guess it wasn't.
 
 [01:55:31] Brendan Cook:  
 Yeah, they they actually said in their email that this was comforting, and to hear that voice and the sound, I don't know how you could think that. But
@@ -1680,14 +1698,41 @@ No way.
 [02:04:27] Brendan Cook:  
 No way.
 
-[02:04:37] Art Bell:  
-No way. Huh? No way. Huh. Well, so
+[02:04:33] Brendan Cook:  
+No way.
 
-[02:04:42] Unknown Speaker 6:  
-You know,
+[02:04:36] Art Bell:  
+Huh. No way. Huh.
+
+[02:04:41] Jimmy Chunga:  
+Well, and then...
 
 [02:04:42] Art Bell:  
-You hear the amount of talk. Who said no way? Who said no way? You can hear the amount of talk. Brendan, okay, that's Brendan's voice. So you hear, I'm a good boy. Brendan saying, no way. I assume that was when you saw him.
+So...
+
+[02:04:42] Jimmy Chunga:  
+You know, you can hear the amount of talk.
+
+[02:04:43] Art Bell:  
+Who said, who said no way?
+
+[02:04:45] Jimmy Chunga:  
+Brendan.
+
+[02:04:45] Art Bell:  
+Who said no way?
+
+[02:04:46] Jimmy Chunga:  
+You can hear the amount of talk.
+
+[02:04:47] Art Bell:  
+Brendan, okay, that's Brendan's voice.
+
+[02:04:49] Jimmy Chunga:  
+It is.
+
+[02:04:50] Art Bell:  
+So you hear, I'm a good boy. Brendan saying, no way. I assume that was when you saw him.
 
 [02:04:54] Brendan Cook:  
 Yeah, that was responding to what I just seen in the mirror, and then the kid laughing right after I did that. That's
@@ -1786,16 +1831,10 @@ That's a child. Is
 There is there is there anything in the well? I guess there is history. I you know if if there were people practicing the craft, there could have been, I suppose, sacrifices that went on.
 
 [02:09:37] Brendan Cook:  
-Exactly, and that's what I thought. You know, because you're in these people when they contacted us, and again, what Jimmy was saying, we don't normally do cases like that because normally, what you're dealing with when you are into different things like that, where you're inviting stuff, it's demonic, and that's not what we do. We don't.
-
-[02:10:01] Unknown Speaker 24:  
-All
+Exactly, and that's what I thought. You know, because you're in these people when they contacted us, and again, what Jimmy was saying, we don't normally do cases like that because normally, what you're dealing with when you are into different things like that, where you're inviting stuff, it's demonic, and that's not what we do. We don't actually seek that out.
 
 [02:10:01] Art Bell:  
-Right, it's speak
-
-[02:10:02] Unknown Speaker 6:  
-That out.
+All right, it's...
 
 [02:10:02] Art Bell:  
 I understand. It's coming up once more here, folks. Understand that what you're hearing is the result of hundreds of hours of work listening to basically nothing until you get to one of these EVPs here.
@@ -2190,10 +2229,16 @@ In its entirety, which is an eternity when you're talking about EVPs. It was rec
 Right.
 
 [02:37:36] Jimmy Chunga:  
-In its lifetime, it was a variety of things. It was a you know an insane asylum, and it was a you know a small hospital, and it was also a rehab facility. At one point, there had been numerous deaths. There was a mass murder there at one point. There was a you know a bunch of suicides. There's been a lot of agony and trauma and pain in this building. Right. We recorded this EVP, and again, you know, this is just incredibly sad to listen to. I want to warn everybody ahead of time: very, very sad to listen to. It is what you're going to hear was recorded in a room that was once a surgical suite inside this building. Keep in mind, there is no running water. There has not been any running water in this building since the early 1970s. We set up a laptop with a condenser mic in the surgical suite, which is on the main floor of this building. And we left Brendan, Barbara, the other members of the GIS, and I left the building. And we had Brendan. How long was it? About 25 minutes. Oh yeah. Of silence. Yeah, easy,
+In its lifetime, it was a variety of things. It was a you know an insane asylum, and it was a you know a small hospital, and it was also a rehab facility. At one point, there had been numerous deaths. There was a mass murder there at one point. There was a you know a bunch of suicides. There's been a lot of agony and trauma and pain in this building. Right. We recorded this EVP, and again, you know, this is just incredibly sad to listen to. I want to warn everybody ahead of time: very, very sad to listen to. It is what you're going to hear was recorded in a room that was once a surgical suite inside this building. Keep in mind, there is no running water. There has not been any running water in this building since the early 1970s. We set up a laptop with a condenser mic in the surgical suite, which is on the main floor of this building. And we left Brendan, Barbara, the other members of the GIS, and I left the building. And we had, Brendan, how long was it? About 25 minutes?
 
-[02:38:43] Unknown Speaker 27:  
-Easy.
+[02:38:41] Brendan Cook:  
+Oh yeah.
+
+[02:38:41] Jimmy Chunga:  
+Of silence.
+
+[02:38:42] Brendan Cook:  
+Yeah, easy. Easy.
 
 [02:38:44] Jimmy Chunga:  
 You can hear, you know, you know, random cars passing in the back, and then this happened, and it is absolutely stunning.
@@ -2444,13 +2489,10 @@ Yeah, so I don't touch it. I I don't touch it at all. It's all done by Brendan, 
 Right.
 
 [02:56:26] Jimmy Chunga:  
-Because
-
-[02:56:27] Unknown Speaker 29:  
-The
+Because it sounds like the...
 
 [02:56:27] Art Bell:  
-Voices are are what they are. Caller, thank you. The voices are what they are. And as I said, if you're skeptical,
+The voices are what they are. Caller, thank you. The voices are what they are. And as I said, if you're skeptical,
 
 [02:56:34] Jimmy Chunga:  
 Go try it. Yeah.
@@ -2459,13 +2501,16 @@ Go try it. Yeah.
 Absolutely, go try it for yourself. Now we've done that in times past, and inevitably I get all these people coming back to me in email, sending me EVPs, telling me, " Oh yeah, people don't realize this goes back to the beginning of sound, to Alexander Graham Bell, and on from there."
 
 [02:56:57] Brendan Cook:  
-Kind of like what we said before, where you know people say, " Well, you're skeptical," and hey, you know, we tell them go try it, and then they say, " Well, you guys have some kind of companionship or partnership with Sony, or and that's why you're telling us to go try it because then we're going to go out and buy a Sony recorder, and we're going to, you know, you it's you can't win, and we don't want people to I
+Kind of like what we said before, where you know people say, " Well, you're skeptical," and hey, you know, we tell them go try it, and then they say, " Well, you guys have some kind of companionship or partnership with Sony, or and that's why you're telling us to go try it because then we're going to go out and buy a Sony recorder, and we're going to, you know, you it's you can't win, and we don't want people to...
 
-[02:57:27] Art Bell:  
-Know
+[02:57:26] Art Bell:  
+I know. I know.
+
+[02:57:28] Brendan Cook:  
+Do that.
 
 [02:57:28] Jimmy Chunga:  
-Do that. You want to know something too? I'm going to throw you kind of a curveball here. Or this goes back to you know back in the days of vaudeville when they were trying to find ways to amplify voices in theaters, they would use copper wiring that would run down through the perimeter of a theater, and they they would try to find. I don't know how much you know about this, but you know actors would report hearing voices, picking up EVP off of this copper wiring, out of this reaction in theaters. And so you know the reports of EVPs and this phenomena going on goes way back to before there was any sort of electrified sound. And and it would you know challenge yourself. Go read this stuff and grab a tape recorder and go out to a cemetery and just try it on your own. And when you do that, it's like somebody opening up the window shade to an entirely different world. When you know yourself that there was nobody there with you, and yet you have
+Hey, you want to know something too? I'm going to throw you kind of a curveball here, Art. This goes back to you know back in the days of vaudeville when they were trying to find ways to amplify voices in theaters, they would use copper wiring that would run down through the perimeter of a theater, and they they would try to find. I don't know how much you know about this, but you know actors would report hearing voices, picking up EVP off of this copper wiring, out of this reaction in theaters. And so you know the reports of EVPs and this phenomena going on goes way back to before there was any sort of electrified sound. And and it would you know challenge yourself. Go read this stuff and grab a tape recorder and go out to a cemetery and just try it on your own. And when you do that, it's like somebody opening up the window shade to an entirely different world. When you know yourself that there was nobody there with you, and yet you have
 
 [02:58:25] Art Bell:  
 All right, all right. Dark matter, you're on the air with the GIS. Hi.

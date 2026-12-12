@@ -25,13 +25,7 @@ They have certainly become legendary in UFO circles. Huge, silent, running, flyi
 To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:27] Art Bell:  
-It is indeed. Good morning, everybody. We're about to go into open lines, so if you have something that is absolutely riveting, fascinating, and has to be told, those are the numbers. In a moment, we're coming your way. Hey! Actually, I don't need one of those insidious toys to get shocked. My big antenna does that for me, and whenever I've been out working on it, you know, you're splicing wires or whatever, and you go, yo! It really gives you a jolt, a really good jolt. And I was inside one time, and I had a few guys out there making changes. As a matter of fact, and it was-I know it's perhaps not nice to laugh at other people, but it's irresistible when they get shocked. That's why I had Ramona shock herself here a little while ago. It's there's something in the human psyche that definitely enjoys hearing somebody else's shock. Don't ask me what it is about us, but it's something. And so they were out there working and splicing away, and you could hear these dull coming through the wall. Yow,
-
-[00:23:57] Unknown Speaker 1:  
-Yow.
-
-[00:23:58] Art Bell:  
-You know that's how it is working on this antenna. That's just the way it is. A lot of voltage there. All right. Here we go, as promised. First time caller line. You have arrived. You're on the air. Hello.
+It is indeed. Good morning, everybody. We're about to go into open lines, so if you have something that is absolutely riveting, fascinating, and has to be told, those are the numbers. In a moment, we're coming your way. Hey! Actually, I don't need one of those insidious toys to get shocked. My big antenna does that for me, and whenever I've been out working on it, you know, you're splicing wires or whatever, and you go, yo! It really gives you a jolt, a really good jolt. And I was inside one time, and I had a few guys out there making changes. As a matter of fact, and it was-I know it's perhaps not nice to laugh at other people, but it's irresistible when they get shocked. That's why I had Ramona shock herself here a little while ago. It's there's something in the human psyche that definitely enjoys hearing somebody else's shock. Don't ask me what it is about us, but it's something. And so they were out there working and splicing away, and you could hear these dull coming through the wall. Yow! Yow! You know that's how it is working on this antenna. That's just the way it is. A lot of voltage there. All right. Here we go, as promised. First time caller line. You have arrived. You're on the air. Hello.
 
 [00:24:10] Caller 1:  
 Hi. Hi. I don't have any strong views on the war in Iraq and Afghanistan, but I did hear Pat Buchanan express some real solid common sense views on the war this morning on Meet the Press. Meet the Press. It's a pretty good show, and other similar talking head shows, just like it, do a pretty good job of spreading some information. I don't see them as any hard hitting purveyors of propaganda or right wing extremism. But I was thinking of how you spoke about
@@ -178,22 +172,16 @@ I got a buddy of mine who lives down there in Punta Gorda, and he lived in one o
 All right, we've got to keep this very short because the connection is just terrible.
 
 [00:32:51] Caller 4:  
-It is.
+It is?
 
 [00:32:51] Art Bell:  
 Yeah.
 
-[00:32:52] Unknown Speaker 2:  
-All
-
-[00:32:52] Unknown Speaker 3:  
-Right.
-
-[00:32:53] Caller 4:  
-Okay. Thanks.
+[00:32:51] Caller 4:  
+Sorry. Okay, thanks.
 
 [00:32:54] Art Bell:  
-All right, we'll take care then. See, you know I just I'll tell you something I that was digital communications what you just heard was a very poorly I almost asked him you know I should start asking what companies what kind of cell phones they're using and then you can judge for yourself the quality of audio that these various companies are dispensing you know that's what I had to do I had to start asking in my opinion cell phones have been a step into reverse for mankind yes they're portable yes they may save lives so there's an upside to them you know you can report terrible things but aside from that in terms of replacement for the average phone they're total caca. And the digital world has not yet reached prime time. Digital voice has not yet reached prime time. I just did an interview for what's called Ham Radio Newsline, Amateur Radio Newsline. You can go to Google and you can listen to it, but it involves a Federal Communications Commission proposal with reference to the concept of let's say setting up a new set of rules for ham radio based on bandwidth. And the whole concept is to push ham radio toward the digital world, and if that's what it's going to sound like, like that last call. Then it's just not yet ready for prime time. So in that interview, you can hear my comments on the proposal that has been put up. It's called Ham Radio Newsline or Amateur Radio Newsline. If you go to Google and put that in Ham Radio Newsline, you will find it, and you will then find the interview. Wildcard Line, you're on the air. Hello.
+All right, well, take care then. See, you know I just I'll tell you something I that was digital communications what you just heard was a very poorly I almost asked him you know I should start asking what companies what kind of cell phones they're using and then you can judge for yourself the quality of audio that these various companies are dispensing you know that's what I had to do I had to start asking in my opinion cell phones have been a step into reverse for mankind yes they're portable yes they may save lives so there's an upside to them you know you can report terrible things but aside from that in terms of replacement for the average phone they're total caca. And the digital world has not yet reached prime time. Digital voice has not yet reached prime time. I just did an interview for what's called Ham Radio Newsline, Amateur Radio Newsline. You can go to Google and you can listen to it, but it involves a Federal Communications Commission proposal with reference to the concept of let's say setting up a new set of rules for ham radio based on bandwidth. And the whole concept is to push ham radio toward the digital world, and if that's what it's going to sound like, like that last call. Then it's just not yet ready for prime time. So in that interview, you can hear my comments on the proposal that has been put up. It's called Ham Radio Newsline or Amateur Radio Newsline. If you go to Google and put that in Ham Radio Newsline, you will find it, and you will then find the interview. Wildcard Line, you're on the air. Hello.
 
 [00:34:55] Caller 5 (Ben):  
 Yes. Good evening, there, Rafa. This is Ben from Oregon.
@@ -307,22 +295,19 @@ Yes.
 And see, so besides that, you must have tapes and stuff, so you'd be registered. But see, maybe you keyed them in, and they thought, " Well, we'll check it out." And then they did. So you'd have your movie, and it turned out to actually be contact.
 
 [00:39:54] Art Bell:  
-You know what? That'd be so cool.
+I know.
 
-[00:39:56] Caller 7 (Paul):  
-Get the actual credit.
+[00:39:54] Caller 7 (Paul):  
+You know what?
 
-[00:39:57] Art Bell:  
-Everybody,
+[00:39:55] Art Bell:  
+That'd be so cool.
 
-[00:39:58] Caller 7 (Paul):  
-Thanks a lot. Have
-
-[00:39:59] Unknown Speaker 4:  
-A
+[00:39:55] Caller 7 (Paul):  
+You might get the actual credit. Hey, buddy, thanks a lot. Have a good one.
 
 [00:39:59] Art Bell:  
-Good. Yeah, take care. Yeah, wouldn't that be something? Anyway, it was what they did. Discover was discovered by the SETI at Home project, and so it was confirmed through more than one source. And again, there's, I guess, some doubt that it was alien at this point. But you, you never know. West of the Rockies, you're on the air. Hello.
+All right, yeah, take care. Yeah, wouldn't that be something? Anyway, it was... What they did discover was discovered by the SETI at Home project, and so it was confirmed through more than one source. And again, there's, I guess, some doubt that it was alien at this point. But you, you never know. West of the Rockies, you're on the air. Hello.
 
 [00:40:23] Caller 8 (Richard):  
 Hi.
@@ -784,22 +769,16 @@ Talk with Art Bell, call the Wildcard line at area code seven seven five seven t
 Living on the edge of a dream. Indeed, that would be us in the nighttime. But you know, so many times what we talk about here on the air today's fantasy or almost science fiction absolutely becomes tomorrow's reality. And tonight with Rupert Sheldrake, this is one of those things. Would you? A character named Vassil, writing from Carbondale, Colorado, says, " Hey, Art. [passage omitted] Soldiers know about this, Rupert.
 
 [01:29:53] Rupert Sheldrake:  
-Oh, yes, they definitely do. [passage omitted] And I've interviewed a whole lot of security guards, detectives, surveillance personnel, people whose job it is to watch others, and they all know about this. And of course, it's big in the Japanese and the Chinese martial arts. They have training procedures where you can train yourself to become more sensitive to being looked at from behind.
+Oh, yes, they definitely do. I mean, this is... the British military, too, have similar guidelines, and you know, if you're creeping up in our special armed services, the SAS, they tell them just the same. And I've interviewed a whole lot of security guards, detectives, surveillance personnel, people whose job it is to watch others, and they all know about this. And of course, it's big in the Japanese and the Chinese martial arts. They have training procedures where you can train yourself to become more sensitive to being looked at from behind.
 
 [01:30:32] Art Bell:  
 All of this, and certainly precognition, Professor, seem to be exclusive of time and space. They really do. In other words, they seem instant. They seem the communication seems to occur. I don't know, right away. And sometimes there's time involved, as in with precognition. So this, you know, it clearly indicates that something is operating independently of linear time as we're measuring it here on Earth, right?
 
 [01:31:09] Rupert Sheldrake:  
-Well, I wouldn't go so far as to say independently, because most precognitions refer to things that are going to happen in the fairly near future, a few days ahead. Right. It's not like we're getting flashes from. Well, we may be getting flashes from centuries or millennia ahead. We just wouldn't know because we wouldn't live long enough to find out. But generally speaking, these precognitions are fairly short-term. There are a few examples of longer-term ones,
+Well, I wouldn't go so far as to say independently, because most precognitions refer to things that are going to happen in the fairly near future, a few days ahead. Right. It's not like we're getting flashes from. Well, we may be getting flashes from centuries or millennia ahead. We just wouldn't know because we wouldn't live long enough to find out. But generally speaking, these precognitions are fairly short-term. There are a few examples of longer-term ones. The earthquake things with... You see, if it was independent of time and space, dogs would be getting excited about possible earthquakes all the time.
 
-[01:31:37] Unknown Speaker 3:  
-The
-
-[01:31:37] Rupert Sheldrake:  
-Earthquake things. With see, if it was independent of time and space, dogs would be getting excited about possible earthquakes all the time. That's
-
-[01:31:44] Unknown Speaker 7:  
-Good point.
+[01:31:44] Art Bell:  
+That's a good point.
 
 [01:31:45] Rupert Sheldrake:  
 And actually, they only do it just before one.
@@ -1186,13 +1165,13 @@ All right. Thanks. I just, I first of all, when we talk about the human psychic 
 All right, all right, that's all right, sir. Hold on, that's a very, very, very good question, professor. There are a lot of people who claim to be able to see an aura, something surrounding living things. Has been Kirlian photography of auras. Auras do see. It seems like they are something. Or in your research, do you think they are nothing?
 
 [02:23:05] Rupert Sheldrake:  
-Well, I think they're a name for something that one could call, which I would call a field. You see, I think that organisms have fields around them. I think we have fields around us, and most people don't see them. I don't see auras myself. There are some people who say they do see them, and I think what's happening is that they're somehow picking up on the fields around people or animals. So I think that the way what people see when they're seeing an aura is interpreting the field in their own way. I've done experiments on this with. I did some in Cambridge with oddly enough with John Cleese, the British actor and comedian. We got some psychics there who said they could see auras. There was a group of people there, and we sent them out of the room, and then we asked them in one by one to describe my aura and John Cleese's aura,
+Well, I think they're a name for something that one could call, which I would call a field. You see, I think that organisms have fields around them. I think we have fields around us, and most people don't see them. I don't see auras myself. There are some people who say they do see them, and I think what's happening is that they're somehow picking up on the fields around people or animals. So I think that the way what people see when they're seeing an aura is interpreting the field in their own way. I've done experiments on this with. I did some in Cambridge with oddly enough with John Cleese, the British actor and comedian. We got some psychics there who said they could see auras. There was a group of people there, and we sent them out of the room, and then we asked them in one by one to describe my aura and John Cleese's aura.
 
-[02:24:00] Unknown Speaker 10:  
-And
+[02:24:00] Art Bell:  
+Mm-hmm.
 
 [02:24:01] Rupert Sheldrake:  
-They gave, each one of them gave a description of our auras, and we sent them to another room. The next one came in. Their descriptions were quite different. They were different colours, different sizes, different shapes. So I think that some of what people are seeing in the aura is what they're adding subjectively to something that may well be there. It's their interpretation.
+And they gave... Each one of them gave a description of our auras, and we sent them to another room. The next one came in. Their descriptions were quite different. They were different colours, different sizes, different shapes. So I think that some of what people are seeing in the aura is what they're adding subjectively to something that may well be there. It's their interpretation.
 
 [02:24:20] Art Bell:  
 Interesting. All right. What about the Kirlian photography of auras? Do you believe it? What's being seen there actually is a depiction of the field we're talking about right now, or do you think that's baloney?
@@ -1308,11 +1287,11 @@ Right.
 [02:35:56] Rupert Sheldrake:  
 Some of them have shown very significant effects. Well, I think it's very important that people have started studying prayer in this experimental way because, after all, millions of people pray on a regular basis, and the majority of Americans, the majority of British people pray. And what's going on? I think that one of the things that my own research shows, and telepathy research in general, is that if you form an intention, if you're thinking about a particular person, if you form an intention related to that person, your intention can reach out and affect them just telepathically without prayer. I mean, just I'm now talking about establishing a connection. A dog can know when its owner's intending to come home from many miles away, so we can measure this effect. We can actually observe the dog responding. So we know that our intentions reach out. A person can pick up your intention to phone them on the telephone. They start thinking about you, and when you ring, they say, " That's amazing. I was just thinking about you." I think that in prayer, one of the things that can happen is that when we focus our intention on another person, no matter how far away they are, that establishes a kind of link, which is normally the basis of telepathy.
 
-[02:37:17] Unknown Speaker 3:  
-I
+[02:37:17] Art Bell:  
+Mm-hmm.
 
 [02:37:18] Rupert Sheldrake:  
-Think prayer is more than just telepathy. I think it involves an extra healing power that I don't pretend to understand. But I mean, in so far as people are invoking God, the Holy Spirit, the power of the saints, or whatever, in their prayers, they are adding something in to this mere telepathic connection. But I think that provides a channel through which the prayer can work.
+I think prayer is more than just telepathy. I think it involves an extra healing power that I don't pretend to understand. But I mean, in so far as people are invoking God, the Holy Spirit, the power of the saints, or whatever, in their prayers, they are adding something in to this mere telepathic connection. But I think that provides a channel through which the prayer can work.
 
 [02:37:43] Art Bell:  
 Would you be disturbed, Professor, if you found out that one prayer group and its results were equal to another group which did not pray to the name of God that something happened, but nevertheless concentrated on an event occurring, a healing specifically, and they had the same results as the people who invoke the name of God? How would you treat that information?

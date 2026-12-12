@@ -68,25 +68,22 @@ Right.
 Is there some of that here?
 
 [00:06:05] Ellen Muth:  
-It's funny you should ask that because I've been asked that before, and I found that I have a very deadpan sense of humor. But in terms of you know like her family dynamics, that I can't relate to. But as far as her actual personality, I would say that I am very deadpan and sarcastic, and I do have actually trouble with authority. That
+It's funny you should ask that because I've been asked that before, and I found that I have a very deadpan sense of humor. But in terms of you know like her family dynamics, that I can't relate to. But as far as her actual personality, I would say that I am very deadpan and sarcastic, and I do have actually trouble with authority.
 
-[00:06:39] Unknown Speaker 1:  
-That would
-
-[00:06:40] Art Bell:  
-Be Hank.
+[00:06:39] Art Bell:  
+That would be Hank in this case.
 
 [00:06:41] Ellen Muth:  
 Not with Hank. I was just about to say not with Hank though.
 
 [00:06:45] Hank Cohen:  
-Oh, of course not. We go off great.
+Oh, of course not. We get along great.
 
 [00:06:46] Ellen Muth:  
-He doesn't boss me around.
+He doesn't boss me around, so.
 
-[00:06:48] Unknown Speaker 2:  
-Oh,
+[00:06:48] Hank Cohen:  
+No.
 
 [00:06:48] Art Bell:  
 Oh, that's good.
@@ -110,16 +107,10 @@ Yeah, she's starting to accept,
 You know. Art, one thing I you know I know you asked that to Ellen, but the I think our producers John Masius and Stephen Godchaux, who write and run the show, have done a great job this year because you know so many times in television shows come along and you know you really like the show the first season and it's pretty much virtually the same characters for five years and I think in in from one season to the next these guys our characters have grown so much which people do in real life and I think it's odd that a show that that you know I don't think anyone would argue that you know we don't have proof that there really are Grim Reapers out running around there so it is somewhat fantasy but the growth of our characters from one season to the next has been enormous and I think people really do grow that way and I think it reflects real life and I think George last year was struggling with sort of you know her passing I think this year she's struggling with living. And I think it's a throwback to where she was before the toilet seat hit her.
 
 [00:08:20] Art Bell:  
-Well, yeah,
-
-[00:08:21] Unknown Speaker 3:  
-That's
-
-[00:08:22] Art Bell:  
-Also
+Well, yeah, the toilet seat.
 
 [00:08:22] Hank Cohen:  
-One difference. You know, Ellen, you forgot to point out that between the real life Ellen and George is that when the toilet seat hit you and you were real real life Ellen, it just wounded you. It didn't kill you.
+That's also one difference. You know, Ellen, you forgot to point out that between the real life Ellen and George is that when the toilet seat hit you and you were real real life Ellen, it just wounded you. It didn't kill you.
 
 [00:08:32] Ellen Muth:  
 This is true.
@@ -452,16 +443,13 @@ It is, and the first season is out on DVD and doing very well.
 And does it look like the ratings will sustain three and four? I mean, how far ahead do you look?
 
 [00:30:28] Hank Cohen:  
-You know, Showtime has been a great supporter of the show, and in everything that they tell me, they're very, very happy with the show. We're certainly, if not the highest rated, we're one of their highest rated shows, and the numbers just continue to grow, and they're solid. So I have to be positive and hopeful for a season three.
+You know, Showtime has been a great supporter of the show, and in everything that they tell me, they're very, very happy with the show. We're certainly, if not the highest rated, we're one of their highest rated shows, and the numbers just continue to grow, and they're solid. So I have to be positive and hopeful for a season three, four.
 
 [00:30:48] Art Bell:  
-I okay, I am too. I take
-
-[00:30:50] Unknown Speaker 8:  
-It
+Okay, I am too. I take it...
 
 [00:30:50] Ellen Muth:  
-Too because I need to move to Malibu.
+I do too because I need to move to Malibu.
 
 [00:30:52] Art Bell:  
 You're really going to move to Malibu, huh?
@@ -1083,10 +1071,7 @@ Yeah. Well, it's going to be a monster, and more and more people are going to ca
 I'm glad it's coming out on DVD.
 
 [01:12:47] Art Bell:  
-Me too. Thank you. All right, buddy, take care. Yes, indeed. Just an amazing, amazing concept. You know, the whole conceptual thing about Dead Like Me is so different, so very different and intriguing. East of the Rockies, you're on the air.
-
-[01:13:06] Unknown Speaker 16:  
-Hi.
+Me too. Thank you. All right, buddy, take care. Yes, indeed. Just an amazing, amazing concept. You know, the whole conceptual thing about Dead Like Me is so different, so very different and intriguing. East of the Rockies, you're on the air. Hi.
 
 [01:13:06] Caller 2 (Dustin):  
 Hi. How you doing?
@@ -1095,7 +1080,7 @@ Hi. How you doing?
 Pretty, pretty well, sir. Where are you?
 
 [01:13:08] Caller 2 (Dustin):  
-This is Dustin in Ontario, listening on AM 800 together with you.
+This is Dustin in Ontario, listening on AM 800 CKLW.
 
 [01:13:12] Art Bell:  
 Yes, sir.
@@ -1415,11 +1400,8 @@ No, they're coming to take me away, haha.
 [01:25:01] Art Bell:  
 That's it. That's what it was. Oh, you've got your lyrics down, that's for sure. Remember that? They're coming to take me away, huh? Well, be careful who you tell about the voices. Would be my advice, or they will be coming to get you. As far as being abnormal, I don't know. I mean, you were just basically telling me you could control your own thoughts. That's not so abnormal. We'll be right back.
 
-[01:25:29] Unknown Speaker 17:  
-As talk
-
 [01:26:27] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:08] Art Bell:  
 Good morning, everybody. We're in open lines. You know, I'm curious, how many of you believe in an afterlife? Next week, I'm going to be interviewing one of the best afterlife guests anybody's ever had, and I've had some really, really good ones. I've had. There was a young lady I had on who I will never forget for as long as I live. She came on this program and gave us a graphic description of her after death experience, and she did in fact clinically die. Oh, it was awful. Anyway, she gave us a description that, to it's just one of those things that chills you and stands the hair up on the back of your neck. And she gave one of those. And we've got another one coming up next Sunday. And in fact, it's the same physician who's bringing this guest to us. These stories are amazing, and you know they're so consistent with people who die. Not all, but when we do get the stories, they're all consistent with each other. This one was just particularly chilling. I know some of you recall. All right, we're in open line. So if you have something of some cosmic importance that you would like to share with everybody. Those are the relevant numbers. Our guest tonight, unfortunately, is going to have to be rescheduled. We could not get a good phone connection, which would launch me on another one of my tirades. Actually, it was not a cell connection in this case; it was a like a hotel connection. But I'm not so sure that we did well breaking up the phone companies. I've had a lot of concern about that lately. We used to have such nice connections. Everybody had plug-in telephones. It was a good world for a talk show host. And then they invented cell phones. And then they broke up the phone company. I don't know if it was in that order, but either way, all of this happened and contributed to a general deterioration, and you can't hear the pin drop anymore. Wildcard line, you're on the air. Hello.
@@ -1878,16 +1860,13 @@ What would you do at this point?
 I'm going to be absolutely honest with you. I think exactly what he's done, and he's basically, I believe, said that Russia will now go after terrorists wherever they are in the world. That implies that Russia will take preemptive unilateral action to go into any country in the world where they think there are terrorists and take them out.
 
 [01:51:03] Caller 10:  
-Well, I you know I say good for them. [passage omitted]
+Well, I you know I say good for them. I think what they could do first and do the world a favor is go in and take out that nuclear reactor before Israel does or we do.
 
 [01:51:14] Art Bell:  
-Which nuclear reactor in
+Which nuclear reactor in Iran?
 
-[01:51:16] Unknown Speaker 18:  
-Iran?
-
-[01:51:17] Caller 10:  
-I'm sorry,
+[01:51:16] Caller 10:  
+In Iran, I'm sorry.
 
 [01:51:17] Art Bell:  
 In Iran? Yes. I don't know. I suppose that if somebody else doesn't, Israel will get around to it.
@@ -1908,19 +1887,22 @@ Sure.
 I've called three or four times before. Talked to George and relayed some UFO stories and time warp stories. What I want to relay now is something I find more important, especially being that it's September 12th. These are my political views. I have three little things I want to mention here. I'll try to go as quickly as I can. I think, thank you, sir. The I think it is extremely important first and foremost to complete a viable fence that stretches along the Mexican U.S. border.
 
 [01:53:32] Art Bell:  
-What kind of a fence would that be?
+What kind of defense would that be?
 
 [01:53:33] Caller 11:  
-Fence, fence, a fence,
+Fence, fence.
 
 [01:53:35] Art Bell:  
-A
+A fence.
 
-[01:53:36] Unknown Speaker 19:  
-Real
+[01:53:35] Caller 11:  
+Fence.
+
+[01:53:36] Art Bell:  
+A real fence!
 
 [01:53:36] Caller 11:  
-Fence, a real fence. Let's get some big concrete slabs, barbed wire, thrower down, put the money in it. Let let stop wasting money on a drug war. I find is not in complete best interest of the American public, and be pork-barrel politics. Money put into finding out what type of peanuts Americans prefer? You know, and stop not only illegal aliens from crossing over, but it seems now the Middle Eastern people are taking the notion of it's easy to hey let's just cross over, do it in mass numbers. Some of us will slip through.
+A real fence. Let's get some big concrete slabs, barbed wire, thrower down, put the money in it. Let let stop wasting money on a drug war. I find is not in complete best interest of the American public, and be pork-barrel politics. Money put into finding out what type of peanuts Americans prefer? You know, and stop not only illegal aliens from crossing over, but it seems now the Middle Eastern people are taking the notion of it's easy to hey let's just cross over, do it in mass numbers. Some of us will slip through.
 
 [01:54:20] Art Bell:  
 All right, I appreciate your call. I wonder what everybody else thinks about the concept of a fence all the way along our southern border. Do you really think such an idea would fly? I don't think so. I think probably parallels would be made to the Berlin Wall and that sort of thing. And I'm not sure that even with a fence, while it might certainly stop some drug traffic, make it tougher on the drug traffickers. It would mostly stop the average, for example, Mexican or South American trying to make it across our border to better their lives. It would stop them, but would it stop somebody intent on doing us real harm? I don't think so. I think they would still find a way to do it. So a fence might be seen by the rest of the world in a pretty ugly way, but that's a small point. If we needed it, then so be it. I just think it would stop mostly the poor illegal aliens who want to make it over here to earn a better living, and would not stop those who wish us dead. East of the Rockies, you're on the air. Hi.
@@ -2055,7 +2037,7 @@ Are you really sure you want to understand what this is about? You sound like yo
 Yes, I am.
 
 [02:01:06] Art Bell:  
-Okay, Catholic.
+Okay, Catholic?
 
 [02:01:09] Caller 14:  
 No, Christian.

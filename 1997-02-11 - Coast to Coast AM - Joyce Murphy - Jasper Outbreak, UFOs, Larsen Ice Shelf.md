@@ -2049,7 +2049,7 @@ Well, I should say so.
 Some of the other things I thought I'd pass along to you. I have a friend that was a 22-year veteran of the Air Force. He was a senior master sergeant, and he said that back before they started dropping Agent Orange in Vietnam, that they experimented on it around the Eureka Springs area. So just let you know that there's a possibility that the government can do things like that.
 
 [01:53:13] Art Bell:  
-Oh, there's no question about it. Sure, they can. But can you imagine? How could anybody, even I mean, you know, you say the government, but the government is people, and when it gets right down to it, there's got to be a person who says, okay, you know, [passage omitted] I mean, come on now. Think about that.
+Oh, there's no question about it. Sure, they can. But can you imagine? How could anybody, even I mean, you know, you say the government, but the government is people, and when it gets right down to it, there's got to be a person who says, okay, you know, we're going to fly a jet over this little town in Arkansas, or we're going to drive a truck by, and we're going to spray these kids in a schoolyard. I mean, come on now. Think about that.
 
 [01:53:42] Caller 20 (Blue Biker):  
 Oh yeah, but I think we've historically found out that the government does things that we're not too happy about later when we find out about it.
@@ -2741,7 +2741,7 @@ Yes.
 And to be so inhumane.
 
 [02:24:01] Art Bell:  
-Well, I look. I don't. All right, thank you. I don't know for sure that the government did anything. I have no proof of that. But with respect to past actions by the government, yeah, the government is people. I mean, ultimately, [passage omitted] Could you do that? Are you surprised that there are people out there who can do that?
+Well, I look. I don't. All right, thank you. I don't know for sure that the government did anything. I have no proof of that. But with respect to past actions by the government, yeah, the government is people. I mean, ultimately, somebody's got to push a button, pull a switch, yank a lever, do something that is going to spray something or another onto the civilian population. Could you do that? Are you surprised that there are people out there who can do that?
 
 [02:24:34] Unknown Speaker 7:  
 I am.
