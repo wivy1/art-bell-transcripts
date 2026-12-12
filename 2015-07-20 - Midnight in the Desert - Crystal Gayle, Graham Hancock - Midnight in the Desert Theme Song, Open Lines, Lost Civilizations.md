@@ -350,7 +350,7 @@ Welcome back, Art!
 [00:31:42] Art Bell:  
 Thank you. Take care, Rose. Wow, that was a call to remember. You're listening to Midnight in the Desert. I'm Art Bell, and we're gonna have fun!
 
-[00:33:09] Leo Ashcraft:  
+[00:33:08] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. The Associated Press says scores of low-flying planes circling American cities are part of a civilian air force operated by the FBI and obscured behind fictitious companies. The AP said it traced at least 50 aircraft back to the FBI and identified more than 100 flights in 11 states over a 30-day period since late April. They were orbiting both major cities and rural areas. At least 115 planes, including 90 Cessna aircraft, were mentioned in a federal budget document from 2009. For decades, the planes have provided support to FBI surveillance operations on the ground, but now the aircraft are equipped with high-tech cameras and, in rare circumstances, technology capable of tracking thousands of cell phones, raising questions about how these surveillance flights affect Americans' privacy. The FBI says the planes are not equipped or used for bulk collection activities or mass surveillance. They say the surveillance equipment is used for ongoing investigations, but generally without a judge's approval.
 
 The Earth could be headed for a mini ice age, according to researchers. A new study claims to have cracked predicting solar cycles. It says that between 2020 and 2030, solar cycles will cancel each other out. This they say will lead to a phenomenon known as the Maunder Minimum, which has previously been known as a mini ice age when it hit between 1646 and 1715, even causing London's River Thames to freeze over. The new model of the sun's solar cycle is producing unprecedentedly accurate predictions of irregularities within the sun's 11-year heartbeat. It draws on dynamo effects in two layers of the sun, one close to the surface and one deep within its convection zone. Predictions from the model suggest that solar activity will fall by 60% during the 2030s, to conditions last seen during the mini ice age that began in 1645.
@@ -369,7 +369,7 @@ Ham radio, it's not your granddaddy's radio anymore.
 [00:37:06] Leo Ashcraft:  
 A University of Alaska spokesman has advised in an email that control of the High Frequency Active Auroral Research Program, better known as HAARP, would be transferred from direct federal control to their institution in August. Currently, the Air Force Research Lab has control of the HAARP facility until August 11th. After that, the university will have access to the site under the terms of an agreement between the University of Alaska Fairbanks and the Air Force, the officially reported purpose of the HAARP installation was study of the ionosphere. The facility has a complex array of radio equipment meant to generate heat in the upper atmosphere from about 37 miles to 620 miles above the Earth's surface. But the mysterious nature of some of the experiments put the HAARP facility at the center of plenty of speculation. The troubling factor in this story is that although the Air Force is ostensibly transferring control to the civilian university, the bulk of the funding is still coming from the Pentagon. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:41:07] Ross Mitchell:  
+[00:41:05] Ross Mitchell:  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial one nine five two Call Art. That's one nine five two two two five fifty two seventy eight.
 
 [00:41:19] Art Bell:  
@@ -471,7 +471,7 @@ Yeah, I think that what is being captured in some of these accounts, again, it c
 [00:59:42] Art Bell:  
 All right, hold it hold it right there. We're at a break point, and we'll be right back. Graham Hancock. I'm Art Bell.
 
-[01:03:35] Ross Mitchell:  
+[01:03:33] Ross Mitchell:  
 To reach Midnight in the Desert via Skype worldwide. If on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:03:45] Art Bell:  
@@ -601,7 +601,7 @@ Broadcasting from near the banks of the Upper Cumberland River. This is WTWW, Le
 [01:22:27] Art Bell:  
 That should jog a few memories, huh? What is that voice? Does it remind you of somebody? Sure. Oh yeah, Dreamland.
 
-[01:22:36] Ross Mitchell:  
+[01:22:37] Ross Mitchell:  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial one nine five two, call Art. That's one nine five two two two five fifty two seventy-eight.
 
 [01:22:50] Art Bell:  
@@ -679,7 +679,7 @@ I don't know. I just know that what we've got now is really bad, and it isn't se
 [01:31:24] Art Bell:  
 All right, Graham Hancock, hold tight. We'll be back to you. He is our guest and the man has a lot to say. I'm Art Bell, and this is Midnight in the Desert.
 
-[01:32:14] Leo Ashcraft:  
+[01:32:26] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. The owner of Jordan Lobster Farms said he can't bear to sell or cook a massive lobster that is nearly a century old. The crustacean is so big, employees are surprised by it, and customers would rather take pictures with it than eat it.
 
 [01:32:44] Unknown Speaker 4:  
@@ -727,7 +727,7 @@ In the early hours after the tsunami, it was ham radio that was on the air, savi
 [01:35:56] Leo Ashcraft:  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of a fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
-[01:40:14] Ross Mitchell:  
+[01:40:13] Ross Mitchell:  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell, invites you to call now. One nine five two, call Art. That's one nine five two two two five fifty two seventy-eight.
 
 [01:40:26] Art Bell:  
@@ -1115,7 +1115,7 @@ Well, you have to, at least in token, join one of these churches. When I say chu
 [02:18:02] Art Bell:  
 Okay, hold it right there. We're gonna bypass. So in other words, praise the Lord. Pass the ayahuasca. All right, hold it right there. Graham Hancock is my guest. Good morning. Whatever it is, wherever you are, this is Midnight in the Desert.
 
-[02:21:44] Ross Mitchell:  
+[02:21:49] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:21:59] Art Bell:  
@@ -1227,13 +1227,13 @@ Organizers of a Russian town's annual mosquito festival said this year's event w
 [02:35:05] Unknown Speaker 11:  
 In the early hours after the tsunami, it was ham radio that was on the air saving lives. Florida was ripped by hurricane. The hams were there in the critical moments after the attack of 9/11. It was the hams who coordinated emergency messages when disasters strike. The hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the ARRL, the National Association for Amateur Radio, at 1-800-326-3942.
 
-[02:35:37] Leo Ashcraft:  
+[02:36:06] Leo Ashcraft:  
 The world's first full head transplant could take place as soon as 2017 if the controversial plans by Italian neuroscientist Dr. Sergio Canavero come to pass. Wheelchair-bound Valery Spiridonov, who has the muscle-wasting Werdnig-Hoffmann disease, has volunteered to have his head transplanted onto a healthy body in a day-long operation. The proposed surgery is highly controversial, and its feasibility has been questioned by experts. But Dr. Canavero's plans also raise complex philosophical and ethical issues. A natural question is whether a living person with Spiridonov's head and someone else's body would be the same person as Spiridonov. If what matters to Spiridonov is mental continuity as well as having a healthy body, then it will not be possible to determine whether the surgery is successful in these terms until after the event. The impact of head transplants on our mental lives remains unknown. For Dark Matter News, I'm Leo Ashcraft.
 
-[02:37:28] Unknown Speaker 1:  
+[02:38:07] Unknown Speaker 1:  
 Broadcasting from near the banks of the Upper Cumberland River, this is WTWW Lebanon, Tennessee.  USA.
 
-[02:38:59] Ross Mitchell:  
+[02:39:35] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's one nine five two, call Art.
 
 [02:39:51] Art Bell:  

@@ -13,7 +13,7 @@ So, after reading this, I said to myself, "Okay, this is the one." I mean, clear
 
 Anyway, Nassim Haramein was born in Geneva, Switzerland, in 1962. As early as nine years old, he was already discovering the universal dynamics of matter and energy, which led him on a journey toward pioneering a new approach to quantum gravity and continual developments in unified field theory. He grew up in eastern Canada with an innate reverence for the design of nature and a determination to discover the basic building blocks of creation. Nassim dedicated most of his time to independent investigation into physics, geometry, chemistry, biology, consciousness-that's a big one, archaeology, various world religions. His dedication to scientific exploration, combined with his keen observation of behavior of nature, led him to a specific geometric pattern, which is at the core of his approach and the new perspective in unified field theory. He's got a couple of young sons that he raises in Hawaii. However, at the moment, believe it or not, what a world! He's in a hotel room in Paris, France, which is where we're going to be going shortly. He's quite an amazing individual, in my opinion, just an absolutely amazing individual. So, we're going to have fun. We're going to talk to him. We're going to ask him about, I think, you know, the things we all want to know about. So, that's coming up. This is Midnight in the Desert. Stay right where you are. Paris, France. Can you believe that? What a world! And wait till you hear how he sounds. It's all coming up next.
 
-[00:13:08] Ross Mitchell:  
+[00:13:07] Ross Mitchell:  
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:22] Art Bell:  
@@ -164,7 +164,7 @@ The extremely controversial Jade Helm 15 military exercise, which is scheduled t
 
 This is Dark Matter News. Those bright spots on Ceres just won't go away, will they? While New Horizons and the dwarf planet Pluto might have been hogging the limelight recently, the Dawn spacecraft deserves its fair share of attention too, and it may be close to solving the mystery of the bright spots on fellow dwarf planet Ceres. Ever since Dawn entered orbit around Ceres earlier this year, scientists have been left baffled by the appearance of bright spots seemingly redirecting sunlight in craters on the surface. Theories of their origin have ranged from ice exposed by impacts on the surface to salt flats or even cryovolcanoes. Now scientists might be closer to solving the mystery by spotting a haze above the group of spots, suggesting their origin is ice. The latest findings were revealed by Christopher Russell, the principal investigator on the mission, at an exploration meeting at NASA's Ames Research Center earlier this week. If confirmed, this could be the first such haze ever found in the asteroid belt and could indicate the presence of ice turning into gas, known as sublimation, on Ceres. The haze was found confined to the Occator crater, which contains the most famous spots on the surface, labeled Spot Five. More than a quarter of Ceres' mass is thought to be composed of water, the other three quarters rock much more than is thought to be present on asteroids. Whether these spots are made up of water ice, though, or something else entirely, has been up for debate. Now, this discovery of haze lends strong evidence to the ice theory. Dawn is continuing to spiral closer and closer to Ceres as it lowers its orbit, and by August it will be 1,500 kilometers above the surface, compared to less than 4,000 kilometers now. It will also use its infrared spectrometer, which should be able to work out if the spots are made of ice or salt. By August, then, we can expect to have much better understanding of the bright spots, whatever they turn out to be. The answer is sure to provide a fascinating insight into some of the processes taking place on Ceres. I'm Leo Ashcraft for Dark Matter News.
 
-[00:33:37] Ross Mitchell:  
+[00:33:36] Ross Mitchell:  
 Come on, men and women, Skype up! Call Midnight in the Desert at MITD51. That's MITD51.
 
 [00:33:46] Art Bell:  
@@ -362,7 +362,7 @@ Yeah, there's been spotting, which is typical of what we've observed from record
 [00:51:40] Art Bell:  
 How about the word precursor? Precursors to a pole shift, right? Now you are the second person, Nassim to say that to me, in two days. Hold, hold it right there. Stand by. We're going to take a break. Second person to say that in two days. Pole shift. Doesn't sound good, does it? Doesn't sound good to me anyway, at all. Pole shift, north to south, south to north, and who knows what the plates do. You're listening to Midnight in the Desert.
 
-[00:53:51] Ross Mitchell:  
+[00:53:50] Ross Mitchell:  
 Midnight matter can be explored on Midnight in the Desert with Art Bell. If using Skype from your computer, please be sure to use a headset mic and call MITD51. That's MITD51.
 
 [00:54:03] Art Bell:  
@@ -545,7 +545,7 @@ Could it be dark matter?
 [01:11:28] Nassim Haramein:  
 Yeah, dark energy.
 
-[01:12:31] Ross Mitchell:  
+[01:12:30] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:42] Art Bell:  
@@ -787,7 +787,7 @@ It absolutely does. You know, you're in the mind-boggling business. No question 
 
 And then the same deal goes for international calls. If you're somewhere outside the North American universe, put in MITD55. That's MITD55. Now, again, it will appear in your contact list, right? And after it's in the list, you can go there and even though we haven't connected as buds, you can call it anytime you want. And by the way, it's free, absolutely free. And the reason I'm suggesting all this to all of you is because when you do call by Skype, oh my, you get really, really good connections, as you can tell. Tonight, I've been talking to somebody in Paris, France. Well, guess what? Though we've had maybe a hiccup or two, what a connection from Paris, huh? Way better than the average phone company could do. So it's kind of necessary for me to take a moment out and explain to people how they can call. Now you can also do that from the computer of your choice, Apple or everybody's favorite Windows. Same deal, and of course that's the way you receive the show. We come to you on the internet or on your local station, whatever the case may be, and through TuneIn. God bless TuneIn, getting us from here to there. So I hope I've explained it reasonably because the phone lines are about to open, and we'd love to have your questions because boy, this is really, really good stuff. I'm Art Bell, Midnight in the Desert, Rory.
 
-[01:41:16] Ross Mitchell:  
+[01:41:15] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please direct your finger digits and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:41:28] Art Bell:  
@@ -979,7 +979,7 @@ Okay, man.
 [01:54:29] Art Bell:  
 All right. Take care. Oh my. All right. We're going to do an early break. Trying to squeeze as much as I can in. You know the phone numbers. You know the Skype way in. I hope. Now there was an example of somebody who did it, and boy, does it ever work! If you use Skype the right way on your smartphone, you'll sound like a million dollars. But I'm not going to send anything out.
 
-[01:56:50] Ross Mitchell:  
+[01:56:49] Ross Mitchell:  
 Wanna take a ride from the high desert and the Great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:57:07] Art Bell:  

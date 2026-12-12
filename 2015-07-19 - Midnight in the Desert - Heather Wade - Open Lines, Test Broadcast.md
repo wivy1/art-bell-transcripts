@@ -7,7 +7,7 @@
 [00:00:03] Unknown Speaker 1:  
 This is the world-famous WBCQ, Monticello, Maine, USA.
 
-[00:00:48] Art Bell:  
+[00:00:47] Art Bell:  
 From the high desert in the great American Southwest, I bid you all good morning, good afternoon, good evening, wherever you may be in God's great universe. Welcome to Midnight in the Desert. This is a test. Had this been an actual emergency, you'd have been instructed to put your head between your legs. Well, you know. Ah, yes. Well, everybody, here we are. All this time, all this waiting, all this amazing waiting. It's been. I've got to tell you, it's been really, really hard on me. My heart is good. I know that much. Or by now I would have, well, stroked out or had a heart attack or something. All the waiting's been killing me. I'm glad to be back on the air. It is a pleasure to be back with you all. I have so much that I've got to say, and that I'm about to say, which will help you get into the show. The first great rule that this show has is no bad language. No, no, no, no bad language. We don't need it. We have listeners of all ages, eight to eighty, and of course, you know, the bad word comes sailing through. Mom and Dad get upset and they shut it off right away. I certainly would. Now, I'm going to move through a few things that I want you to know about very much. Number one, I have these people to thank, and then we'll go into the how to get into the show part.
 
 Tonight is an amazing night, and you wouldn't believe how much had to happen for all of this to be happening right now. This is again just a test, but to make this happen, so many people have helped, and I'll start with Telos. It's an amazing story. The gear that gets the show from here to there, the gear that creates telephone lines from internet for me, and that hopefully makes it sound good. And I hope it does sound good. Are provided by a company called Telos, and one day I called Telos, you know, inquiring to spend a lot of money. And the gal at Telos said, "Well, you know, the fellow, the chief engineer, the big guy for Telos, lives in Pahrump, Nevada." And I went, "No." Turns out he’s a fellow named Joe Talbot, and he fixed me up big time, more than just me. So this new equipment that sends out what's called a 48-kilobit AAC signal, we've got both AAC and MP3, but here's the cool thing about AAC: it actually sounds as good the 48 AAC as 120, 128, like that. So, thank you, Telos. Thank you, Joe Talbot.
@@ -33,7 +33,7 @@ Monster! Help me! It's coming!
 [00:16:22] Unknown Speaker 3:  
 Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
-[00:17:57] Ross Mitchell:  
+[00:18:07] Ross Mitchell:  
 Want to take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That’s 1-952-225-5278.
 
 [00:18:26] Art Bell:  
@@ -204,7 +204,7 @@ Okay.
 [00:27:40] Caller 2 (James):  
 An old- a broken camera out of a Nokia and putting a new one in.
 
-[00:27:43] Art Bell:  
+[00:27:44] Art Bell:  
 Okay. So in the great debate between Apple and Android,
 
 [00:27:48] Caller 2 (James):  
@@ -255,7 +255,7 @@ Or you might have to go to another caller. I think I've. I've lost audio.
 [00:29:06] Art Bell:  
 Okay. Well, here I was promoting. Thank you very much. Here I was promoting everything like crazy that it was going to work flawlessly, and can I get to rate this call? How would you rate that call? I'd say it's fair. I'll put down fair. That's the best I'm going to give him. Too bad. I hope he calls back because I have many, many more calls for him. All right, so we've got a break here. Yeah, we've got something unique coming up at the bottom of the hour. I want you to listen very closely. Don't walk away. It's not a normal newscast by a long means. You're listening to Midnight in the Desert from the High Desert. I'm Art Bell. Great to be back. So keep yourself planted. Don't forget, overseas. I want to hear from you!
 
-[00:30:28] Leo Ashcraft:  
+[00:30:24] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. The owner of Jordan Lobster Farms said he can't bear to sell or cook a massive lobster that is nearly a century old. The crustacean is so big, employees are surprised by it, and customers would rather take pictures with it than eat it.
 
 [00:30:42] Unknown Speaker 4:  
@@ -306,7 +306,7 @@ Researchers have discovered the world's oldest fossilized sperm. According to th
 [00:35:22] Unknown Speaker 11:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements-the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
-[00:38:22] Ross Mitchell:  
+[00:38:18] Ross Mitchell:  
 Come on, men and women, Skype up! Call Midnight in the Desert at MITD51. That's MITD51.
 
 [00:38:30] Art Bell:  
@@ -891,7 +891,7 @@ The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved m
 [01:00:13] Unknown Speaker 1:  
 WBCQ, Monticello, Maine, USA.
 
-[01:01:29] Ross Mitchell:  
+[01:01:44] Ross Mitchell:  
 Midnight matter can be explored on Midnight in the Desert with Art Bell. If using Skype from your computer, please be sure to use a headset mic and call MITD51. That's MITD51.
 
 [01:01:55] Art Bell:  
@@ -1320,7 +1320,7 @@ All right. So we will be back shortly with more of whatever it is we're doing. I
 [01:21:22] Unknown Speaker 11:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminant such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today. The Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
-[01:23:26] Ross Mitchell:  
+[01:23:25] Ross Mitchell:  
 Worldwide on the internet, this is Midnight in the Desert with your host Art Bell. To call the show, resolutely dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:23:40] Art Bell:  
@@ -1482,7 +1482,7 @@ She's one of a kind.
 [01:29:48] Art Bell:  
 Well, I hope not. I hope we can find one. All right, Redacted. Stay right where you are. We break.
 
-[01:30:44] Leo Ashcraft:  
+[01:30:49] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Given the fundamental importance of our DNA, it is logical to assume that damage to it is undesirable and spells bad news. After all, we know that cancer can be caused by mutations that arise from such injury. But a surprising new study is turning that idea on its head, with the discovery that brain cells actually break their own DNA to enable us to learn and form memories. While that may sound counterintuitive, it turns out that the damage is necessary to allow the expression of a set of genes called early response genes, which regulate various processes that are critical in the creation of long-lasting memories. These lesions are rectified pronto by repair systems, but interestingly, it seems that this ability deteriorates during aging, leading to a buildup of damage that could ultimately result in the degeneration of our brain cells. These findings could have important implications because earlier work has demonstrated that aging is associated with the decline in the expression of genes involved in the processes of learning and memory formation. It therefore seems likely that the DNA repair system deteriorates with age, but at this stage it is unclear how these changes occur. So the researchers plan to design further studies to find out. Tales of black-eyed children began appearing on online forums in the late 1990s. Explanations as to what they are include alien human hybrids, demon possessed children, and cryptoterrestrials. Regardless of their origin, one thing is certain: they're terrifying. Recently, reports of black eyed kid sightings have resurfaced. Black eyed children have become a staple in conversations of the strange and unknown. And almost every reported encounter is eerily similar. Children as young as six years old to adult age approach people alone or with a partner and beg for help. Please let us in. Give us a ride. Follow us here. Permission to enter is always a legendary trait of a vampire. For some reason, these children frighten you. And as your hand reaches up to open the door, you see why. Their eyes are black. No iris. No whites. Just an empty, soulless void. Many are convinced that these children and people like them aren't human, at least not anymore. It is unspecified what happens should you comply with their demands. As no reports of the black-eyed kids have included that happening, possibly indicating the death of those that comply. Whatever these entities are, the fact is people around the globe are encountering beings that look human but are something else, something dark. Organizers of the Russian town's annual mosquito festival said this year's event will include a most delicious girl contest for women who don't mind bug bites. The festival features the contest with women in shorts and vests standing still for 20 minutes to allow the blood-sucking insects to feast. This is Dark Matter News.
 
 [01:33:47] Unknown Speaker 10:  
@@ -1500,7 +1500,7 @@ Monster, help me! It's coming!
 [01:37:22] Unknown Speaker 3:  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery, and now through your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history. Jump into The Circle.
 
-[01:38:14] Ross Mitchell:  
+[01:38:50] Ross Mitchell:  
 Midnight in the Desert is a wild trek across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:04] Art Bell:  
@@ -1638,10 +1638,10 @@ Yes, this is the joy of live radio.
 [01:46:12] Art Bell:  
 Okay, so you tell me. Maybe you are somebody just said you need to remove some-
 
-[01:46:29] Unknown Speaker 12:  
+[01:47:04] Unknown Speaker 12:  
 Stand by, everyone. We'll try and get Art back. I guess he got a little digitally disconnected there. We're going to try to reconnect. Maybe the thunderstorms came in.
 
-[01:47:14] Art Bell:  
+[01:47:57] Art Bell:  
 And it said, "You’ve gone offline." That scared the heck out of me.
 
 [01:48:02] Heather Wade:  
@@ -1668,7 +1668,7 @@ I'm so sorry. Art, can you hear me?
 [01:48:39] Art Bell:  
 Well, I hear you, but you're.
 
-[01:48:44] Unknown Speaker 12:  
+[01:48:55] Unknown Speaker 12:  
 Oh, we're losing him again. The feared thunderstorms.
 
 [01:49:07] Art Bell:  
@@ -1842,7 +1842,7 @@ Bye bye.
 [01:59:39] Unknown Speaker 11:  
 Did you know that you can bring Berkey purification power anywhere with a Sport Berkey filtration bottle? It's ideal for sporting games, camping, and boating. The Sport Berkey bottle is small enough to store in a glove box, so it's the ideal backup for unexpected emergencies like blackouts, floods, or earthquakes. It's simply the best personal water filtration system available. So effective, it filters raw, untreated water from lakes, rivers, and streams. Unlike other sport models, this sport features proprietary filter formulation. Removes cysts, parasites, harmful bacteria, and chemicals like herbicides and pesticides. It even reduces pharmaceutical drugs and heavy metals. This lightweight, rugged twenty-two ounce filter.
 
-[02:02:21] Ross Mitchell:  
+[02:02:12] Ross Mitchell:  
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:02:30] Art Bell:  
@@ -1866,10 +1866,10 @@ Hey, hey,
 [02:03:44] Art Bell:  
 Tazar.
 
-[02:03:44] Caller 16 (Tazar):  
+[02:03:45] Caller 16 (Tazar):  
 Can you hear me?
 
-[02:03:45] Art Bell:  
+[02:03:46] Art Bell:  
 I sort of hear you.
 
 [02:03:47] Caller 16 (Tazar):  
@@ -2223,10 +2223,10 @@ Hey.
 [02:20:45] Art Bell:  
 Hey, Drew.
 
-[02:20:45] Caller 20 (Drew):  
+[02:20:46] Caller 20 (Drew):  
 Hello?
 
-[02:20:45] Art Bell:  
+[02:20:46] Art Bell:  
 Would you please extinguish your device?
 
 [02:20:49] Caller 20 (Drew):  
@@ -2331,8 +2331,8 @@ Yeah, yeah, yeah, yeah. Nine-land ham. Just.
 [02:29:05] Art Bell:  
 Oh, this is bad. This is bad. Redacted. It sounds like we lost that call. Like we lost Redacted. All right. Yep, we've lost Redacted. So, what are we gonna do? What I think we should do is end the show for the evening, and because obviously we're just sort of in and out, in and out, in and out. So, we're gonna end the show. It's a test show, and so we're gonna end the show for the night. And let me see. Let me do that. It's the only right thing to do. Nobody can hear anybody. It's just sort of a big mess out there. I'm sorry it's working out this way, folks, but that's why we did a test show to see what would happen. So we'll end it here. Thank you all so very much. See you, I think, I hope, tomorrow evening for Midnight in the Desert. I'm Art Bell. Have a good night.
 
-[02:32:01] Unknown Speaker 2:  
+[02:31:52] Unknown Speaker 2:  
 Help me! It's coming!
 
-[02:32:01] Unknown Speaker 3:  
+[02:31:56] Unknown Speaker 3:  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery. And now, through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from an award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
