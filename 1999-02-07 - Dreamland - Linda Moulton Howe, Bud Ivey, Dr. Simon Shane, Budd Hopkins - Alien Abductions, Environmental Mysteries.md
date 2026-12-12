@@ -81,10 +81,10 @@ Could be, could be. Or it's been there for a long time. We just didn't see it. I
 [00:08:45] Linda Moulton Howe:  
 In other news, recently there were Louisiana newspaper headlines such as quote, Dying Blackbirds Rain Down on North Louisiana Town unquote. The facts are this: the birds were grackles, not red-winged blackbirds, and thousands of grackles were on their normal migration south. The official Louisiana Department of Wildlife and Fisheries and Department of Agriculture counted the dead birds at only about 500, not thousands. What caused the grackles to drop into yards, unable to walk, and stretching and twisting their heads back before dying, as residents in Morehouse Parish reported? Well, the possible answer came this week from Dr. Simon Shane, professor in the Department of Epidemiology and Community Health at the School of Veterinary Medicine, Louisiana State University in Baton Rouge. Dr. Shane has been on a team that has examined several of the dead grackles. What did they find? Here is Dr. Simon Shane.
 
-[00:09:43] Art Bell:  
+[00:09:49] Art Bell:  
 Should be interesting.
 
-[00:09:44] Dr. Simon Shane:  
+[00:09:51] Dr. Simon Shane:  
 There was no consistent bacterial infection. The microscopic examinations failed to show any signs which could be consistent with either a bacterial or a viral disease.
 
 [00:10:04] Art Bell:  

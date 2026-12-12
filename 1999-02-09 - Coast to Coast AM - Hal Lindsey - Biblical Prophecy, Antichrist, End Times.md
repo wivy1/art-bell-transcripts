@@ -229,7 +229,7 @@ Yeah, it's just locked on, and this is exactly what the Hebrew prophets predicte
 [00:18:14] Art Bell:  
 Apocalypse. All right, Hal, hold on. Stay right there. We will be right back. Not much changes, huh? Anybody see the movie Seventh Sign with Demi Moore? If not, you ought to go out and rent it. That's the Seventh Sign, Demi Moore. Anyway, Hal Lindsey is my guest, and we will be right back.
 
-[00:18:58] Ross Mitchell:  
+[00:19:25] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:04] Art Bell:  
@@ -2005,7 +2005,7 @@ One way or the other, as the Scripture says, "Try the spirits to see if they be 
 [01:59:10] Art Bell:  
 A few minutes of rest. We'll be right back.
 
-[01:59:14] Art Bell:  
+[01:59:30] Art Bell:  
 Now here is the voice of an angel. Good morning everybody. Her name is Crystal. I'm Art Bell and this is Coast to Coast AM.
 
 [02:00:28] Ross Mitchell:  

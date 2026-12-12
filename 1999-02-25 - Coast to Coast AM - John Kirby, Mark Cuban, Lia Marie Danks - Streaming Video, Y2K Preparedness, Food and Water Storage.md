@@ -984,7 +984,7 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 [00:59:39] Art Bell:  
 Well, all I can tell you is this song gives me goosebumps, serious goosebumps every time I hear it. I love this thing. It's Gordon Lightfoot. He's a Canadian, by the way. You know.
 
-[00:59:49] Art Bell:  
+[01:00:01] Art Bell:  
 That line has been rolling around, battering around in my head back and forth now for weeks, like a movie star burned in a three-way script. Good morning, everybody. Lia Danks is here, and she's giving us hard tips on how to prepare for Y2K. She'll be right back. All right, back to my guest, Lia Danks. Lia, welcome back. All right. All right. We're still with food here. Your refrigerator idea is superb. If you live in the country,
 
 [01:00:38] Lia Marie Danks:  
@@ -1374,7 +1374,7 @@ Okay.
 [01:15:52] Art Bell:  
 All right, Lia Danks is my guest. If you want to know more, there's a link on my website to Lia's. Take a look there. You can also go to `Amazon.com` through my website by clicking on Lia's name and go get her book. It sounds like it's good sound advice. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:16:29] Ross Mitchell:  
+[01:16:47] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:17:25] Art Bell:  
@@ -2285,10 +2285,10 @@ You bet.
 [01:56:14] Art Bell:  
 Stay right where you are. Lia Danks is my guest. Her book is available at 1-888-240-9074. If you want a copy of this program, it's 1-800-917-4278. We'll be right back.
 
-[01:56:44] Ross Mitchell:  
+[01:56:57] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255.
 
-[01:57:30] Art Bell:  
+[01:57:47] Art Bell:  
 Good morning, everybody. Lia Danks is here. And this, of course, is Neil Diamond. And I'll tell you something. If you were in one of those countries that he's singing about right now, you had a chance to come to America, you'd be here and you wouldn't look back. There's only one way you can know that's right. And that's to travel. I plan on it before the first of the year. God, I love this song. It is. Be interesting to see if we can hold on to it, huh? Now, here's an interesting note from Sean and Richard in St. Petersburg, Florida. Now that we see your streaming video, my coworker and myself cannot help but wonder if you've planted your tobacco crop yet. As Y2K looms ever so close, from the looks of it, that must be your top priority. Sean and Richard, you're absolutely correct. Have I planted my- No. Tobacco does not really grow well in the desert. I will lay in a supply, and then after my supply is gone, I will simply go mad. I will go mad. I will go out and pillage until I find cigarettes. You know, while in one way I'm joking, in another way I'm not. Smokers, you know what I mean. Lia, oh, welcome back.
 
 [01:59:53] Lia Marie Danks:  

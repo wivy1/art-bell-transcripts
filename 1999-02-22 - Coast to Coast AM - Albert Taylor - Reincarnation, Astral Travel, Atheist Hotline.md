@@ -366,7 +366,7 @@ I hear you. All right, Albert, hold on. We'll be right back to you, Albert Taylo
 [00:20:47] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255.
 
-[00:21:23] Art Bell:  
+[00:21:34] Art Bell:  
 You ever get a chance to see her? See her? That's Loreena McKennitt, and she really is something else. You can sort of get lost in that. Good morning, everybody. Well, I've got another guest coming up Wednesday on Y2K. This time it's going to be a woman, and she's going to have the woman's perspective and a lot of hints for you on how to get ready. And I think you're really going to enjoy it, or maybe enjoy is the wrong word. It's going to open your eyes a little further, so you're not going to want to miss that.
 
 [00:22:14] Art Bell:  
@@ -714,6 +714,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 [00:45:11] Art Bell:  
 Wonder if they'd let me wear my skull and crossbones on Larry King. I bet they wouldn't. I'll be on Larry King Live March fifth, Friday. Albert Taylor is here, and we're going to do something a little different this morning, just for fun. My kind of fun, I guess. I would like-I'm going to open an atheist line. You know, I've had clergymen on before, people of the cloth, men of the cloth, and I've had atheists on with them, but Albert Taylor is a spiritualist. I don't think you'd call him a person of the cloth. He's a spiritualist. He wrote Soul Traveler, and he thinks we have a soul, and moreover, he knows that we can travel with that soul, and that we have an eternal soul, and that near death is but a taste of after death, meaning there is eternal life. And so, it struck me as kind of interesting as I sat here and thought about it to get some atheists on the line. Therefore, a call now goes out to atheists only. Everybody else, in fact, on all lines, just hang up, hang your phone up, stop calling, stop trying to get through, stop. And I'm going to open all my lines for atheists, and I'm going to talk to them and let Al Taylor talk to them, and just sort of curious what would come out of a couple of conversations like that. So, all lines are hereby closed for any anything and everything except atheists only for the next little while. I don't know why I think this will be intriguing, but I think it'll be intriguing. So, whatever line you're able to get through on, if you are a true atheist, pick up the phone and call me. Al Taylor will be right back.
 
+[00:47:04] Art Bell:  
 Well, all right, back we go to Al Taylor. Hey, Al.
 
 [00:47:06] Albert Taylor:  
@@ -1973,7 +1974,7 @@ The thing that shocked me was that my friend had the same perception of a past l
 [01:44:30] Art Bell:  
 Gotcha. All right, hold it right there. We'll be right back.
 
-[01:44:36] Ross Mitchell:  
+[01:45:34] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:46:14] Art Bell:  
@@ -2768,7 +2769,7 @@ All right. Hold it right there. What we're going to do when we come back is talk
 [02:27:20] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255.
 
-[02:27:44] Art Bell:  
+[02:27:51] Art Bell:  
 Good morning, everybody. That's always been a very important song to me. Never break that chain.
 
 [02:28:04] Art Bell:  
