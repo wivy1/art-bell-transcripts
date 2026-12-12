@@ -1841,7 +1841,7 @@ All right. Here you go.
 [01:53:00] Barry:  
 Hope there's no bodies down there.
 
-[01:53:06] EVP recording:  
+[01:53:02] EVP recording:  
 Talk to the dead.
 
 [01:53:06] Art Bell:  

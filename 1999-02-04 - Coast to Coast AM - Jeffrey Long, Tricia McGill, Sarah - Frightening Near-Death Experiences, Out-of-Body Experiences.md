@@ -4,7 +4,7 @@
 **Guests:** Jeffrey Long, Tricia McGill, Sarah  
 **Topics:** Frightening Near-Death Experiences, Out-of-Body Experiences  
 
-[00:00:00] Art Bell:  
+[00:00:36] Art Bell:  
 Neil Diamond, where are my pictures? God, I love this song. Good morning, everybody. Welcome in.
 
 [00:00:47] Ross Mitchell:  
@@ -669,7 +669,7 @@ Well, I spoke about it when I first came out and back to my body. I actually was
 [00:38:42] Art Bell:  
 That I can, Sarah. Hold on, we'll come right back to you and to Doctor Jeffrey Long and Tricia McGill as well. I'm Art Bell.
 
-[00:38:59] Ross Mitchell:  
+[00:39:56] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:40:48] Art Bell:  
@@ -990,7 +990,7 @@ Wow.
 [00:58:59] Art Bell:  
 Enough of this place. All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown sixty feet by an automobile.
 
-[00:59:48] Ross Mitchell:  
+[01:00:25] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:01:04] Art Bell:  
@@ -1353,7 +1353,7 @@ Okay, thanks. Bye, bye.
 [01:19:21] Art Bell:  
 Thank you very much. All right. Wow. Doctor Jeff Long and Tricia McGill back after the break.
 
-[01:19:29] Ross Mitchell:  
+[01:20:01] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:20:17] Art Bell:  

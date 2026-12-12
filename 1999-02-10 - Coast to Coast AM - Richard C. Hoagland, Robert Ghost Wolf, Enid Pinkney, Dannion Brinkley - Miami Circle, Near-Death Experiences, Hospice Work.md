@@ -555,7 +555,7 @@ I am hopeful, and I can't give you a specific other than the trend curve on the 
 [00:36:29] Art Bell:  
 All right, then. In that case, I thank all of you, Robert Ghost Wolf, Richard C. Hoagland, and Enid Pinkney, for what you have contributed tonight. And there is your update, folks. To me, and again, I'm the hard-bitten realist in all of this, I see no legal restraint save perhaps the international federal approach, if that is a legitimate one. I hope it is. That would stop this. That's your update. You're up to the moment now on what's going on in Miami. And remember, you have a part of that. That is your concern. I don't care where you are. Should be concerned to all of us. I'm Art Bell. This is Coast to Coast AM.
 
-[00:38:14] Art Bell:  
+[00:38:55] Art Bell:  
 Good morning from the High Desert. I'm Art Bell. Oh, Neil Diamond. Where are my pictures? This guy is absolutely incredible. Well, good morning everybody. Coming up in a moment. This is so good, isn't it? My very good friend Dannion Brinkley. I could hear that whole thing. Just absolutely incredible. All right, this is going to be very interesting. He's a good friend of mine, and he is the most famous dead guy in the modern world. In the modern world, I'll add that little caveat. He is Dannion Brinkley. He wrote "Saved by the Light," "At Peace in the Light." He leads a group called Compassion in Action, he's a very interesting individual. Here is Dannion Brinkley. Hey, Dan.
 
 [00:41:22] Dannion Brinkley:  
@@ -1242,7 +1242,7 @@ No, I don't believe that.
 [01:35:59] Art Bell:  
 All right, I've got it. I've got it. Thank you. All right, Dannion Brinkley is here. I'm here. We'll take calls pretty soon. This is Coast to Coast AM.
 
-[01:36:43] Art Bell:  
+[01:36:50] Art Bell:  
 I wonder if it's true that we all live as long as we're ghosts that you can see, even though we're gone. Is that the way it works?
 
 [01:37:44] Art Bell:  
@@ -1986,7 +1986,7 @@ Well, Lazarus, there's two. I mean, Christ called Lazarus from the tomb. From th
 [02:18:05] Art Bell:  
 Dan, hold it there. We got a break. We'll be right back.
 
-[02:19:46] Art Bell:  
+[02:19:54] Art Bell:  
 Can you imagine being in a green room, that little waiting room before you go on a TV show, and hearing an astronaut's handler tell him what he can't talk about? Can you imagine that? First time for that one tonight. Dannion Brinkley will be right back. Listen, preparation for what? I don't know. Y2K. Going to have Gary North on at the end of next week. He'll tell you about Y2K. And if it doesn't come on by itself as a problem, we may create it ourselves. Who knows? I don't know. We'll talk about that. It's kind of an interesting aspect of the whole thing.
 
 I'm going to read you something that I hope I don't get in trouble for reading it, but I'm going to do it whether I do or not. It's to Ann Landers. It appeared in Ann Landers' nationally syndicated newspaper column. November 11th, the world observed the 80th anniversary of the end of World War I. 80 years ago on that date, a reporter wrote last night, for the first time since August in the first year of the war, there was no light of gunfire in the sky, no sudden stabs of flame through darkness, no spreading glow above black trees where, for four years of nights, human beings were smashed to death. The fires of hell had been put out. Those who put the fires of hell out were our nation's veterans. All Americans owe eternal gratitude to them. Not only those who fought in World War I, but those who served in World War II, Korea, Vietnam, the Gulf War, and so many others. Our veterans have always responded when their country called. No matter what dangers they had to face, no matter what trials they had to undergo, and I might add, no matter what kind of war they were told they had to fight.
