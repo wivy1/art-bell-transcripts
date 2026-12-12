@@ -1320,7 +1320,7 @@ Right. There, the physical security of the depot was was not breached. The locks
 So they could not have been used.
 
 [01:54:32] Edward A. Dames:  
-[passage omitted] There were no instructions where to fly to. Don't go to Kiev, [passage omitted] don't go to Moscow, those kinds of things, and there's no codes.
+[passage omitted] There were no instructions where to fly to. Don't go to Kiev, don’t go to [passage omitted] don't go to Moscow, those kinds of things, and there's no codes.
 
 [01:54:46] Art Bell:  
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?
@@ -2370,7 +2370,7 @@ On the on the JFK assassination.
 Sure.
 
 [03:13:56] Edward A. Dames:  
-There was a device inside of the car. [passage omitted] And it went through his Adam's apple, out the back of his neck. [passage omitted] So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the the data whether you like it or not, and this happened to be the data.
+There was a device inside of the car. It was not a handheld device. [passage omitted] And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. [passage omitted] So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the the data whether you like it or not, and this happened to be the data.
 
 [03:15:08] Art Bell:  
 Speaking of data,

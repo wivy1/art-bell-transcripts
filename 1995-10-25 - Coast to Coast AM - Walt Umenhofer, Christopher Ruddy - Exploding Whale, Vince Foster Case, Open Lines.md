@@ -134,7 +134,7 @@ I have no idea.
 I mean, because how would you calculate a whale?
 
 [00:13:08] Walt Umenhofer:  
-He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." I said, "You know, if you want to obliterate [passage omitted]"
+He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." I said, "You know, if you want to obliterate the whale, [passage omitted]"
 
 [00:13:40] Art Bell:  
 Mm.

@@ -200,22 +200,22 @@ In other words, being being a very giving person, right?
 The specifically the charities that are outlined by Jesus in the New Testament.
 
 [00:27:02] Art Bell:  
-Does he actually outline them? I mean, like the red cross. Yes,
+Does he actually outline them? I mean, like the Red Cross-
 
 [00:27:04] Caller 2 (The Prophet):  
-Sir, he does.
+Yes, sir, he does.
 
 [00:27:05] Art Bell:  
-Really? Yes, he
+Really?
 
 [00:27:06] Caller 2 (The Prophet):  
-Does. He says, " For these things that you do for the least of my brethren, meaning sisters too,
+Yes, he does. He says, "For these things that you do for the least of my brethren," meaning sisters too-
 
 [00:27:10] Art Bell:  
-Yes,
+Yes.
 
 [00:27:11] Caller 2 (The Prophet):  
-You do for him."
+"You do for him."
 
 [00:27:12] Art Bell:  
 All right, so then obviously the man is suggesting, the prophet, excuse me, is suggesting that those who do not clothe the nude and the rest of it are are bound here on earth as mere shadows of what they were, lurking near the place of their death. Heh. You better get out there and start doing some good stuff, folks. East of the Rockies, you're on the air. Hello,
@@ -468,49 +468,58 @@ Okay, you know, in Genesis says, God said, " Let us make man in our own image."
 Yes.
 
 [00:34:48] Caller 6 (Jerry):  
-But then in the next verse, he said, " Well,
+But then in the next verse, he said, "Well-"
 
-[00:34:49] Unknown Speaker 2:  
-I
-
-[00:34:50] Art Bell:  
-Don't think it was plural."
+[00:34:49] Art Bell:  
+I don't think it was plural.
 
 [00:34:51] Caller 6 (Jerry):  
-Oh, wasn't
+Oh, wasn't it?
 
 [00:34:52] Art Bell:  
-It? You know, there's only one God.
+You know, there's only one God.
 
 [00:34:53] Caller 6 (Jerry):  
 That's what I think.
 
 [00:34:54] Art Bell:  
-Yeah. You
+Yeah.
 
 [00:34:55] Caller 6 (Jerry):  
-Know, and I'm saying, well, why would he say it that other way? You know.
+You know, and I'm saying, well, why would he say it that other way? You know.
 
 [00:34:58] Art Bell:  
 It's a good point. I don't think it says it. Does it really say it that way?
 
 [00:35:02] Caller 6 (Jerry):  
-Yeah. He said, " Let
+Yeah. He said, "Let us-"
 
 [00:35:04] Art Bell:  
-Us our image." Right. That that word.
+Our, our image?
+
+[00:35:05] Caller 6 (Jerry):  
+Right.
+
+[00:35:06] Art Bell:  
+That, that word.
 
 [00:35:07] Caller 6 (Jerry):  
-And then it turns.
+And then it turns around, says he-
 
 [00:35:07] Art Bell:  
-Doesn't sound right.
+That doesn't sound right.
 
 [00:35:08] Caller 6 (Jerry):  
-Decided to make God in our own in my own image.
+Decided to make God in our own- in my own image.
 
 [00:35:11] Art Bell:  
-In my own image, yeah, that's a little different. All right, thank you very much. So sure, that's right. Maybe, maybe we resemble what the way God thinks of Himself. Now you don't think of God with a physical body, right? But maybe when He thought of Himself with a physical body, He thought, " let me create this." West of the Rockies, you are on the air. Good morning.
+In my own image.
+
+[00:35:12] Caller 6 (Jerry):  
+Yeah.
+
+[00:35:12] Art Bell:  
+Is- that's a little different. All right, thank you very much. So sure, that's right. Maybe, maybe we resemble what the way God thinks of Himself. Now you don't think of God with a physical body, right? But maybe when He thought of Himself with a physical body, He thought, " let me create this." West of the Rockies, you are on the air. Good morning.
 
 [00:35:37] Caller 7 (T):  
 Good morning.
@@ -685,11 +694,11 @@ No, what I'm asking is: how do you know that the argon gas didn't get in that ro
 [00:47:30] Hank Wesselman:  
 Ah, because what you're doing is you're vaporizing the crystal and you're releasing the gas which is inside the crystal itself, not on the outside. It's a way of preventing contamination.
 
-[00:47:42] Unknown Speaker 3:  
-But
+[00:47:42] Art Bell:  
+But-
 
 [00:47:42] Hank Wesselman:  
-A very exact science now.
+It's a very exact science now.
 
 [00:47:44] Art Bell:  
 Oh, but but what I don't understand is how you could be sure that. I mean, you describe the process that gets the argon gas, but what what if the argon gas got there through some other process? Is that possible?
@@ -1238,13 +1247,13 @@ Yeah.
 Uh huh. Some people look at society today and see a de-evolutionary process going on, and you know you could make that case. In
 
 [01:24:29] Hank Wesselman:  
-The way in which this began for me, as I began to have these out-of-the-body experiences, in which I would find myself bumping along the ridgepole of my tent at night, and I would suddenly find myself on the ceiling of my tent, and I turn around and look down, and there would be my body asleep on the floor of the tent. Now, to say I was disturbed would be an understatement of vast proportions. I was really freaked, and I would find myself zipping back into my physical body. This is not unlike what Robert Monroe-that's
+The way in which this began for me, as I began to have these out-of-the-body experiences, in which I would find myself bumping along the ridgepole of my tent at night, and I would suddenly find myself on the ceiling of my tent, and I turn around and look down, and there would be my body asleep on the floor of the tent. Now, to say I was disturbed would be an understatement of vast proportions. I was really freaked, and I would find myself zipping back into my physical body. This is not unlike what Robert Monroe-
 
-[01:24:55] Unknown Speaker 4:  
-right-wrote
+[01:24:55] Art Bell:  
+That's right.
 
 [01:24:55] Hank Wesselman:  
-About in his book Journeys Out of the Body.
+Wrote about in his book Journeys Out of the Body.
 
 [01:24:57] Art Bell:  
 Right, out of the body experience.
@@ -1690,7 +1699,7 @@ Aren't the ones that people are really worried about. They're worried about all 
 Yeah,
 
 [01:51:47] Hank Wesselman:  
-[passage omitted] You know, there nobody knows where they are. I mean, the people in Washington are very frightened about this,
+[passage omitted] and they’ll kill everybody for a hundred miles. You know, there nobody knows where they are. I mean, the people in Washington are very frightened about this,
 
 [01:52:00] Art Bell:  
 And they should be. I mean, there's a lot of fear coming from Washington. The American people fear feel a lot of fear, and for you know, I guess good reason. God, we're getting the warnings every single day. These are people who, it seems, Professor, just simply want to kill us. And

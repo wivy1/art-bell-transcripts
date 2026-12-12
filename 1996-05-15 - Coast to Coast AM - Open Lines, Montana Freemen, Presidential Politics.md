@@ -1768,7 +1768,7 @@ I have some ideas on what could possibly be done to drive those people out.
 What?
 
 [01:49:32] Caller 30 (Jay):  
-Well, first of all, I think the FBI or whoever is surrounding those people [passage omitted]
+Well, first of all, I think the FBI or whoever is surrounding those people should divide into two groups: one, a security team, the other is the harassment team. [passage omitted]
 
 [01:49:55] Art Bell:  
 Only there's only one problem with that idea, and I've thought of that too. If you have a gun loaded with rubber bullets and you shoot at somebody, they're probably not even going to know it's a rubber bullet. And if they've got a gun, they're going to shoot back, and I doubt theirs will be rubber.
@@ -1786,7 +1786,7 @@ Let me finish. [passage omitted] And what they should do is not directly attack 
 Oh yes.
 
 [01:51:26] Caller 30 (Jay):  
-[passage omitted] Do nothing directly against the compound [passage omitted]
+[passage omitted] Do nothing directly against the compound where they’re inhabiting it. [passage omitted]
 
 [01:51:54] Art Bell:  
 Right.
@@ -2398,7 +2398,7 @@ Well, I have a feeling that they will come flying out real quick when they reali
 Entombed in concrete. God, you guys are cruel.
 
 [02:19:08] Caller 41 (Chris):  
-Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, [passage omitted] just flatten the whole place. This at least would give them an opportunity to come out.
+Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over [passage omitted] just flatten the whole place. This at least would give them an opportunity to come out.
 
 [02:19:22] Art Bell:  
 Don't you think a fuel-air explosion would would upset the patriot community?

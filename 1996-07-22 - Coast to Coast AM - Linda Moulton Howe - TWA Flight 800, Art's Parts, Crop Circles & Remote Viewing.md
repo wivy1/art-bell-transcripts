@@ -95,7 +95,7 @@ No, I said number one choice is probably a bomb. Number two choice is a missile.
 Right.
 
 [00:22:36] Art Bell:  
-[passage omitted] and that's what I said I thought might have occurred. So it was either a bomb or it was a missile.
+So that would mean somebody in a boat in the water [passage omitted] and that's what I said I thought might have occurred. So it was either a bomb or it was a missile.
 
 [00:22:54] Caller 2 (Jim):  
 Well, I believe I know why it was done, and I believe it was a missile.

@@ -875,7 +875,7 @@ That's right.
 That's right.
 
 [01:35:52] Nicholas J. Begich:  
-And there were many deaths resulting from that. Yet, if you look at Bosnia, where for one year peacekeeping forces with live ammunition never shot anyone. The fact is, non-lethals are not non-lethal in all instances. [passage omitted] The fact is, all non-lethal weapons have the possibility of lethality. And the reality is, that's exactly what happened.
+And there were many deaths resulting from that. Yet, if you look at Bosnia, where for one year peacekeeping forces with live ammunition never shot anyone. The fact is, non-lethals are not non-lethal in all instances. [passage omitted] and believe me, it’s lethal. The fact is, all non-lethal weapons have the possibility of lethality. And the reality is, that's exactly what happened.
 
 [01:36:18] Art Bell:  
 Hold it right there, Doctor Nick Begich is my guest. We're talking about non-lethal question mark weapons and technology that's being developed right now that may be affecting you. Would you know it if it were affecting you? No, you wouldn't. We'll be right back.
