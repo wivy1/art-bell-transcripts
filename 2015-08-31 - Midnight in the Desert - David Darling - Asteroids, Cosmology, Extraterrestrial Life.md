@@ -15,7 +15,7 @@ By the way, somebody sent me a wormhole message asking Art, wondering if you rea
 
 All right, coming up now, David Darling, Doctor Darling, is a British astronomer and science writer who has written many books on subjects such as extraterrestrial life, the origin of the universe, megacatastrophes-look, gotta love those-and the nature of consciousness. And you know I love that. He lectures widely, plays in a rock band. How many astronomers play in a rock band? And runs a popular science website `www.daviddarling.info`. You might want to check it out. His latest books are Mayday! about pioneering aviators and a new edition of The Extraterrestrial Encyclopedia. He lives in Dundee, Scotland. What an interesting place to be! I would love to go to Scotland. I have been around the world no less than three or four times, and I have never touched the ground in Scotland. I don't know why. I never have. Anyway, coming up in a moment, Doctor Darling, and we will talk about things above, things that may enter here below. I'm Art Bell. This is Midnight in the Desert.
 
-[00:08:59] Ross Mitchell:  
+[00:09:07] Ross Mitchell:  
 In that darkest time, between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:09:15] Art Bell:  
@@ -108,7 +108,7 @@ There you are. You know what I really? I'm sorry, Doctor. You know what I really
 [00:17:02] David Darling:  
 Mm-hmm.
 
-[00:17:02] Art Bell:  
+[00:17:03] Art Bell:  
 Yeah, and it's like something pretty big passed the Earth really close, and we didn't hear about it until the day after.
 
 [00:17:14] David Darling:  
@@ -300,7 +300,7 @@ All right, doctor. I'm sorry, I've got to break you off there and hold on. We're
 [00:46:44] Ross Mitchell:  
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now, here's Art.
 
-[00:46:53] Art Bell:  
+[00:46:54] Art Bell:  
 Here I am. My guest is Doctor David Darling, all the way from Scotland, and we are talking of many, many things, and none of them were on the list here. So it gives we had to get some of that. So, Doctor, you have written a number of books about extraterrestrial life. Do you think that we're going to find the first signs of alien life soon? Maybe on Europa, maybe Mars. I don't know. Is that coming soon? Do you think they'll be announcing, " Aha, we have detected at least microbial life"?
 
 [00:47:33] David Darling:  
@@ -416,16 +416,16 @@ Well, actually, though, there is fairly compelling evidence of things doing stuf
 [01:00:38] David Darling:  
 Yes, they have. It depends who they are and how well documented it is. I always liked and I'm. I don't want to sound like a stick-in-the-mud scientist.
 
-[01:00:49] Art Bell:  
+[01:00:48] Art Bell:  
 No, that's okay.
 
-[01:00:50] David Darling:  
+[01:00:49] David Darling:  
 Whenever somebody tells me something, first of all, I look. I don't just take for granted what they say. I mean, if there's somebody I know well, I'll say, well, obviously you're honest. You tell me something what you believe you saw, but I like to go to the original source. So if I hear something or somebody writes something, I like to go to. Wait a minute. Where did this come from? Where is the evidence? Is first of all, is what they're telling me the actual case? Either they've misinterpreted it, or they're passing on some something they've heard. What you know? Let's get to the actual best known scenario. Once we've got the data, then we can work from that. So if we see an object that's traveling at 20,000 miles an hour and it takes a right-hand turn, where is the documented case of that? The evidence of that? The actual source of that information? Is it the case that that object actually exists? If it does, yes, we have a problem explaining it because there's no natural phenomenon that behaves like that. So what do we do then? Either it's a natural phenomenon that we don't understand, or it's a an entirely different phenomenon.
 
 [01:01:57] Art Bell:  
 Or doctor, how about this? We have objects that have hovered above our strategic rocket areas and actually disabled ICBMs in their launch silos. Now, that's pretty well documented. Whether they actually were the agent that disabled them or not, I don't know. But that did in fact happen. Listen. So let's pick up on that when we get back. We're at a break point here. Doctor David Darling, astronomer, is with us. And man, good stuff. All the way from Scotland. I'm Art Bell, and this is Midnight in the Desert.
 
-[01:03:12] Ross Mitchell:  
+[01:03:11] Ross Mitchell:  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [01:03:18] Art Bell:  
@@ -475,7 +475,7 @@ So fossil fuels are limited. We can't we you know so we're going to have to lear
 [01:12:00] Art Bell:  
 Okay, hold it right there. We'll be right back.
 
-[01:12:14] Ross Mitchell:  
+[01:12:28] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:45] Art Bell:  
@@ -676,7 +676,7 @@ That's fine.
 [01:27:29] Caller 5 (Timothy):  
 My question for Doctor Darling was, what was his thoughts on fast radio bursts? I think the last one happened Australia in May 2010- 2014, I'm sorry.
 
-[01:27:45] Art Bell:  
+[01:27:46] Art Bell:  
 I- I missed it. Fast what?
 
 [01:27:49] Caller 5 (Timothy):  
@@ -739,7 +739,7 @@ My thoughts are it would be the same if it were not for the fact that we can and
 [01:32:08] Art Bell:  
 Hold it right there, doctor. We've got a break. We'll be right back. I'm Art Bell.
 
-[01:32:42] Ross Mitchell:  
+[01:32:39] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:32:56] Art Bell:  
@@ -796,16 +796,16 @@ Right, but you don't find too many scientists willing to express that belief on 
 [01:38:50] David Darling:  
 No, but I'm not. I'm basically a science writer. I'm not. I don't hold a position at a university. Maybe if I did, I'd be a little more careful of what I said because you can easily lose tenure by putting your foot
 
-[01:39:00] Art Bell:  
+[01:39:02] Art Bell:  
 Boy, isn't that the truth?
 
-[01:39:01] David Darling:  
+[01:39:03] David Darling:  
 In things.
 
-[01:39:01] Art Bell:  
+[01:39:04] Art Bell:  
 All right.
 
-[01:39:02] David Darling:  
+[01:39:04] David Darling:  
 So yeah, I speak my mind.
 
 [01:39:07] Art Bell:  
@@ -895,7 +895,7 @@ Well, it's fair to say I think we know where most of the large pieces of space j
 [01:42:32] Art Bell:  
 Yes.
 
-[01:42:32] David Darling:  
+[01:42:33] David Darling:  
 If a bright object is seen reentering the Earth's atmosphere, well, it could be artificial or it could be a it could be a meteorite. I don't know about this. It's hard to comment on something when I don't know the details, but if something has been seen coming down, it doesn't have to be artificial. Of course, meteorites fall to the earth all the time, so we have to know what it was.
 
 [01:42:53] Art Bell:  
@@ -937,10 +937,10 @@ Okay. Well. Well. Yeah. It's now a commonly accepted theory. We don't know wheth
 [01:45:35] Art Bell:  
 Doctor, I'm sorry I have to do this, but we have to break. So, hold tight, and we'll come back and discuss the dimensions.
 
-[01:46:13] Ross Mitchell:  
+[01:46:11] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
-[01:46:27] Art Bell:  
+[01:46:28] Art Bell:  
 You can't help but laugh at the way he does that. Good stuff. Our guest is Dr. David Darling, all the way from Dundee, Scotland, and what an appearance it has been. I wonder if perhaps, as we discuss other dimensions, and we discuss his song, can't put them together, and it may well be that you get reincarnated to another dimension. Doctor, welcome back.
 
 [01:46:55] David Darling:  
@@ -1312,7 +1312,7 @@ Awakenings.
 [02:13:59] Caller 16:  
 Awakenings,
 
-[02:13:59] Art Bell:  
+[02:14:00] Art Bell:  
 Right.
 
 [02:14:00] Caller 16:  
