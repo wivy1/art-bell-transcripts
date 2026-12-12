@@ -1093,7 +1093,7 @@ His mind is outside of time. Time is fourth dimension. Mind is in the fifth dime
 So this person says, you know what? I think Ed was right. Look at this West Nile fever, so-called, that emerged where, in New York, in September, and we've done a lot on the West Nile thing, and there's a very strong probability, Ed, that it was a manufactured virus. The people, the scientists that Linda Maltow has talked to, said it's either one of two things: a natural mutation or a man-made mutation. The West Nile virus. Now, could that have been what you saw?
 
 [01:32:29] Edward A. Dames:  
-No, no. We were very specific. In fact, I remember Nightline, Ted Koppel's Nightline, a few weeks ago, had an entire scenario that matched what my report on your show [passage omitted]
+No, no. We were very specific. In fact, I remember Nightline, Ted Koppel's Nightline, a few weeks ago, had an entire scenario that matched what my report on your show about the potential use of anthrax on the subway or a stadium.
 
 [01:32:45] Art Bell:  
 Right.

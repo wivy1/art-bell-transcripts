@@ -1112,9 +1112,6 @@ Which is about oil.
 [01:23:12] Art Bell:  
 All right, hold on, take a break. Properly a piece of bumper music, I think so. I'm Art Bell. This is Coast.
 
-[01:25:27] Unknown Speaker 4:  
-The
-
 [01:26:09] Art Bell:  
 Hazy Shade of Winter sounds good, doesn't it? Here in Pahrump, Nevada today, it was 118 degrees. That's a little scary. It's midnight after midnight right now. Temperature here is 92 to 95 degrees, depending on where you are in the valley. Imagine that. I wonder what it's going to be tomorrow. Yeah, the news was just talking about the heat wave across America, especially the Southwest right now, and it is brutal. I mean, it's really brutal. It was 118 degrees here today, and California, I understand, went into a stage one alert. That means their electricity is beginning to get into the marginal territory where they might not have enough. And can you imagine a blackout in parts of California reaching the same kind of temperatures it does here? Can you imagine a blackout at 118 degrees or worse, and it is getting worse. Wouldn't be survivable. So, trend-wise, why don't we look a little bit at the state of the world? The the Observer in London, Gerald, just published this World Wildlife Federation thing that said basically we're using up resources so quickly on the planet and plundering the planet so quickly that in by the year 2050, Earth in essence will expire, and we better have a couple of other planets to go to because that's really how bad it is. Now that might be an exaggeration on their part, but they go on to state a lot of facts here about the state of the world's ecology, which is not very good really. And so, if even if you imagine it's somewhere in between the best and what they think, it's not good. What do you think about trends ecologically?
 
@@ -1256,19 +1253,19 @@ Yeah. Do you believe they're out there?
 Yeah, yeah, they were being reported, and and again, and I'm not pumping this book, Trends 2000, but that was the whole beginning of the book. We front loaded it with all these reports that were moving over the wire services of these rings that were were stealing this stuff.
 
 [01:40:21] Art Bell:  
-What do you think? What do What do you think, Gerald, would happen if a suitcase nuke went off [passage omitted]
+What do you think? What do What do you think, Gerald, would happen if a suitcase nuke went off near Wall Street or in Washington, D.C., I would presume the first two probable targets, right?
 
 [01:40:35] Gerald Celente:  
-Yeah, [passage omitted] it'll have the same effect.
+Yeah, even if it's Chicago or Los Angeles or San Diego, it'll have the same effect.
 
 [01:40:40] Art Bell:  
-Yeah, well, [passage omitted] Yeah,
+Yeah, well, if you only have one bomb, you're going to use it where it's going to be.
 
 [01:40:43] Gerald Celente:  
-Right, right.
+Yeah, right, right.
 
 [01:40:44] Art Bell:  
-[passage omitted]
+So probably Wall Street or Washington.
 
 [01:40:46] Gerald Celente:  
 Yeah.
@@ -1343,10 +1340,10 @@ You feel all warm and fuzzy.
 Gone
 
 [01:47:25] Art Bell:  
-Good morning, everybody. My guest is Gerald Celente, one of our nation's top trend people, actually number one, number one trend researcher in America. And so what he says carries some weight. And well, I'll tell you, it feels like a gigantic piece of lead hanging straight over my head. How about you? When the
+Good morning, everybody. My guest is Gerald Celente, one of our nation's top trend people, actually number one, number one trend researcher in America. And so what he says carries some weight. And well, I'll tell you, it feels like a gigantic piece of lead hanging straight over my head. How about you?
 
 [01:47:52] Art Bell:  
-Bullet is gone, that's when you'll know. Good morning, everybody. We'll get back to Gerald Celente directly. Gerald Celente is my guest. His book, by the way, you can zip over to on my website. What Zizi Gave Honeyboy, unusual title, a true story about love, wisdom, and the soul of America. That that is a very unusual. What Zizi Gave Honeyboy. Give me a brief rundown on on that book, Gerald.
+When the bullet hits bone, that's when you'll know. Good morning, everybody. We'll get back to Gerald Celente directly. Gerald Celente is my guest. His book, by the way, you can zip over to on my website. What Zizi Gave Honeyboy, unusual title, a true story about love, wisdom, and the soul of America. That that is a very unusual. What Zizi Gave Honeyboy. Give me a brief rundown on on that book, Gerald.
 
 [01:48:25] Gerald Celente:  
 Well, Zizi's my 86 year old Italian aunt, and I put a human face on trends by listening to her. And she's been around, and she sees life the way it was and what it has become. And and she calls me Honey Boy. And what inspired me to write the book, different than my other books, was that one day I was washing the dishes in her sink. She always prepares meals for me, and she's telling me to sit down. I'm her guest. She could hardly walk, but you know, she's a very generous old woman. And as I'm washing the dishes, she said to me, " You know, Gerald, I listened to the news all day yesterday. What a bunch of you fill in the word. They must think we're all morons." And I saw these words coming from this kind old woman's face, and I realized the wisdom that our so many of our elders have in this country, and how it's really pushed aside as I again look at the media today with the the moronic news, you know, aimed for the young audience. And I thought it's really important for us to understand that a generation is leaving that had their foot in the really the ancient past in so many ways. You know, they were doing things in her little village in Italy the way they were doing them in the medieval days, and now you fast forward in just a short amount of time, and it's you know genetic engineering, cloning, space travel. So this generation has a lot to offer, a lot to look at, and again, it begs the question: Are we really better off today for all the progress that we've made, considering the values that we've lost?
@@ -1543,12 +1540,6 @@ Inconclusive.
 [02:05:40] Art Bell:  
 Yeah. All right. Listen. Hold on. When we get back, we're going to open the phone lines, and this should be extremely, extremely interesting with Gerald Celente. You've heard now what he's had to say and where he thinks we're going. You may wish to agree or perhaps disagree with vigor. Either way, it should be interesting because we will open the phone lines. Mr. Cheer, Gerald Celente is my guest. I'm Art Bell, and from the High Desert, this, of course, is Coast to Coast AM.
 
-[02:07:29] Unknown Speaker 4:  
-We
-
-[02:08:11] Unknown Speaker 5:  
-Couldn't tear
-
 [02:08:33] Art Bell:  
 Well, no question about it. This has been pretty heavy stuff from Gerald Celente, and if you have a question for him or a comment, then we're going to open up the lines right now. Those are the numbers. You know how to reach us, and in a moment, we'll turn it all over to you and Gerald. Here once again, Gerald Celente, and Gerald, is there anything you really want to get out to the audience before I begin to take calls here,
 
@@ -1727,10 +1718,10 @@ Okay, wildcard line. You're on the air with Gerald Celente. Hello.
 Yes, this is Dr. Daniel again.
 
 [02:18:42] Art Bell:  
-Okay, well, you're
+Okay, well,
 
 [02:18:42] Caller 10 (Doctor Daniel):  
-Naive.
+Your naive...
 
 [02:18:43] Art Bell:  
 Don't give me a last name here, doctor.
@@ -1885,9 +1876,6 @@ And and there's nothing wrong with the economy contracting. It's it to us, it's 
 [02:26:03] Art Bell:  
 So so Greenspan can't do it, right? And hold the answer to that question. We'll be right back. We're already here at the bottom of the hour with Gerald Celente. I'm Art Bell. This is Coast to Coast AM.
 
-[02:28:26] Unknown Speaker 6:  
-Don't you
-
 [02:29:07] Art Bell:  
 Sometimes listening to a lot of this puts you in a Layla kind of mood. Layla kind of mood, just sort of laid back and make the best of it you can, right? I'm Art Bell. This is Coast to Coast AM. The trend man Gerald Celente is here, and we're taking your calls. We'll continue to do exactly that in a moment. All right, Gerald Celente is my guest, and actually, he has now authored three books, and they are Trend Tracking, the system to profit from today's trends. We'll engender a question in a moment. Trends 2000: How to Prepare for and Profit from the Changes of the 21st Century, and What Zizi Gave Honeyboy. That's our that's our Gerald Honey Boy, a true story about love, wisdom, and the soul of America, and I think that the first two books would cause me to ask question. With the the trends the way they are today, Gerald, which are not great as we've heard tonight, there inevitably in our society has got to be a way to profit from the doom, gloom, and troubles of others. How do you do that?
 
@@ -1909,11 +1897,11 @@ That's one, and the other thing you're going to see more and more of survival ty
 [02:30:42] Art Bell:  
 Well, how about investing in casket makers, for example?
 
-[02:30:44] Art Bell:  
-Bag companies. Yeah, there you
+[02:30:46] Gerald Celente:  
+Or body bag companies.
 
-[02:30:49] Unknown Speaker 7:  
-Are.
+[02:30:48] Art Bell:  
+Yeah, there you are. Body bag companies, right.
 
 [02:30:49] Gerald Celente:  
 Yeah, there you go. So there's going to be more of that survival thing, and also health. Anything having to do with health is going to be a big one, not only physical, but but emotional and spiritual as well.

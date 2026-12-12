@@ -507,7 +507,7 @@ Well, I believe a process called a herping is how it's referred to here locally.
 For the audience, if you could explain that, for example, if an atomic bomb went off, use that analogy.
 
 [01:05:33] Brent:  
-Oh, okay. [passage omitted] it is possible to use a very large press and a very rapid acceleration to squeeze material into 100 theoretical density. Now, most of your material have small air pockets or porosity associated with them, so they're not quite 100 theoretically dense. If you had a process that could somehow go beyond this 100, and then cool the material fast enough, you would able to be able to freeze the atoms in a tighter structure.
+Oh, okay. Well, part of the wonders of the atomic bomb is that the materials are compressed by an explosive device to get it to the right density, which is higher than one would expect to see in nature. And while we don't use the same process with explosive for HERFing, it is possible to use a very large press and a very rapid acceleration to squeeze material into 100 theoretical density. Now, most of your material have small air pockets or porosity associated with them, so they're not quite 100 theoretically dense. If you had a process that could somehow go beyond this 100, and then cool the material fast enough, you would able to be able to freeze the atoms in a tighter structure.
 
 [01:06:30] Art Bell:  
 Can we do that now?
@@ -671,7 +671,7 @@ No.
 The question is, do do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
 
 [01:17:04] Brent:  
-[passage omitted] the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the the heat of friction through the atmosphere out over the entire surface, which is good. [passage omitted]
+Well, there may have been forty years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
 
 [01:18:11] Art Bell:  
 All right. Well, whatever all of this is, the the early thoughts were that somebody was hoaxing us and just sending us a bunch of junkyard stuff. It isn't that, is it?
@@ -884,7 +884,7 @@ On your piece that you described of the layered magnesium and another material, 
 Yes.
 
 [01:33:20] Caller 5 (Danny):  
-There is a company in Sequim, Washington, [passage omitted] So you can turn one side over, and there'll be copper, let's say copper on one side, and aluminum on the other, for our local aerospace giant.
+There is a company in Sequim, Washington, that bonds material together with dynamite underwater, and they literally slam it together, and it forces it together. So you can turn one side over, and there'll be copper, let's say copper on one side, and aluminum on the other, for our local aerospace giant.
 
 [01:33:46] Linda Moulton Howe:  
 And what is the name of that company?

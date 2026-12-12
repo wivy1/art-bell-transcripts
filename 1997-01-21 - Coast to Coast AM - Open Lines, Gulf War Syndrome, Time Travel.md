@@ -157,7 +157,7 @@ See that way. I
 Oh no, I get the picture. So you can be a mobile pirate station, huh?
 
 [00:17:09] Caller 4:  
-No, what I do I do is [passage omitted]
+No, what I do I do is I put it on the radio station I don't like, and then when these people come by blasting their music on the station I don't like, you know, it gets overridden by my music.
 
 [00:17:21] Art Bell:  
 Ah ha!
@@ -172,7 +172,7 @@ So in other words, when a ghetto blaster type vehicle pulls up next to you,
 Yeah,
 
 [00:17:30] Art Bell:  
-With some heart pounding, throbbing, who knows what, [passage omitted]
+With some heart pounding, throbbing, who knows what, you simply zoom in, blot out their music, and play your own.
 
 [00:17:40] Caller 4:  
 Yeah.
@@ -184,7 +184,7 @@ Well, you're an original thinker, sir. And if you'll contact me privately, I mig
 Thank you much.
 
 [00:17:54] Art Bell:  
-Thank you very much for calling. Ah ha! There is an original idea. The old thumping, rapping music pulls up next to you at about a hundred decibels, [passage omitted] God, there is justice in the world, isn't there? Let's break here. You're listening to the American CBC Radio Network. Open line. It's Wildcard Line. You're on the air. Good morning.
+Thank you very much for calling. Ah ha! There is an original idea. The old thumping, rapping music pulls up next to you at about a hundred decibels, and you simply reach over, click the on switch, tune it until you instead hear the opera music suddenly coming from their hundred-decibel throbbing speakers. God, there is justice in the world, isn't there? Let's break here. You're listening to the American CBC Radio Network. Open line. It's Wildcard Line. You're on the air. Good morning.
 
 [00:18:33] Caller 5 (Steve):  
 Yes, yeah, Art. This is Steve in Tempe,
@@ -776,14 +776,32 @@ Okay. All right. All right. I can't wait until the thirtieth. Ed Dames. Yeah.
 [00:35:03] Art Bell:  
 Yeah. I too wonder what he's going to have to say. Thank you. What big announcement he might have. We'll see. East of the Rockies, you're on the air. Good morning.
 
-[00:35:17] Unknown Speaker 1:  
+[00:35:17] Caller 14:  
 That's me, huh?
 
 [00:35:18] Art Bell:  
-That's you. Hi.
+That's you.
+
+[00:35:18] Caller 14:  
+Hi, Art.
+
+[00:35:19] Art Bell:  
+Hi.
 
 [00:35:21] Caller 14:  
-I have two questions I wanted to ask you. Okay. One was about I listened a while back and it was that guy who had a some kind of a spirit trapped in his house and his his his name was Rodney. Yes, Rodney. Well, I didn't hear what the follow up was on that. What happened?
+I had two questions I wanted to ask you.
+
+[00:35:23] Art Bell:  
+Okay.
+
+[00:35:23] Caller 14:  
+One was about, I listened a while back and it was that guy who had some kind of a spirit trapped in his house and his name was Rodney.
+
+[00:35:31] Art Bell:  
+Yes, Rodney.
+
+[00:35:32] Caller 14:  
+Well, I didn't hear what the follow-up was on that. What happened?
 
 [00:35:34] Art Bell:  
 The spirit escaped and killed everybody in the house.
@@ -873,7 +891,13 @@ But what was something earlier in the show tonight? You were saying that somethi
 Oh yes. I saw a UFO.
 
 [00:38:17] Caller 14:  
-I mean, close. Oh really?
+I mean...
+
+[00:38:18] Art Bell:  
+Close.
+
+[00:38:19] Caller 14:  
+Oh, really?
 
 [00:38:19] Art Bell:  
 150 feet above my head. Both my wife and I had the experience, and you know, once you have seen it, then whatever come what may, you know there is something to all this. That's that was the point of that. I don't I don't want to have to go back and describe that whole thing again. This is CBC. Once again, an earthquake in Northern California, unknown magnitude, unknown location. If anybody out there can confirm it, come ahead. Good morning, everybody. I'm Art Bell. Open lines tonight, tomorrow night. 73 Magazine. Wayne Green will be here. He is something else. Wait till you hear that man.
@@ -1767,13 +1791,7 @@ Another thing was on the UFOs. Yes. people spotting if UFOs. I've never seen one
 So I mean, I'm sure that there be UFOs out there. Just I haven't seen one, and I would like to see one before you know I die. You know, I think that'll be pretty wild.
 
 [01:11:22] Art Bell:  
-It
-
-[01:11:22] Unknown Speaker 3:  
-Wa
-
-[01:11:22] Art Bell:  
-It is.
+It wa- it is.
 
 [01:11:23] Caller 25:  
 Yeah, because I heard on the radio just not too long ago you were saying that you seen one.
@@ -1781,7 +1799,7 @@ Yeah, because I heard on the radio just not too long ago you were saying that yo
 [01:11:27] Art Bell:  
 Just one. Yes, one. And but it was a real doozy, real close-up, very very. I mean, reach out and touch it, kind of close, you know. Really, kind of like Close Encounters of the Third Kind, you know, where the the ship pulls over you and the moon and the stars disappear and they're blanked out. That close, that big, and that will modify your thinking on the subject. I guarantee you forever. Now, considering that I want to be almost fifty years old before I ever saw anything. I can easily imagine that a lot of people will go their entire lives and never see a thing, never. It's odds. First time caller line, you're on the air.
 
-[01:12:12] Unknown Speaker 4:  
+[01:12:12] Caller 26:  
 Hello.
 
 [01:12:13] Art Bell:  
@@ -2686,7 +2704,7 @@ Oh, that was it. I mean, I created the opening.
 Okay. And then, how do you squeeze through the opening?
 
 [01:50:55] Art Bell:  
-Oh, you're just there at the right time. I mean, obviously the guy is gone just before airtime, right? Mysteriously, [passage omitted]. And then make yourself available.
+Oh, you're just there at the right time. I mean, obviously the guy is gone just before airtime, right? Mysteriously, and you quickly wipe off all the blood. Be sure the drain is clean. And then make yourself available.
 
 [01:51:08] Caller 40:  
 But seriously, did you work small markets?
@@ -3411,13 +3429,19 @@ It goes from from federal.
 Yeah, but I alarm the I alarm the public all the time. No sweat here.
 
 [02:25:43] Caller 52 (Kyle):  
-No, but if you want to make a quake prediction, you can do it here. I I literally no, but this is this has been done. The chain of command goes. But sir, I'm giving you a way to
+No, but...
 
-[02:25:55] Unknown Speaker 8:  
-Absolutely.
+[02:25:43] Art Bell:  
+I mean, if you want to make a quake prediction, you can do it here.
+
+[02:25:46] Caller 52 (Kyle):  
+I literally... No, but this has been done. The chain of command goes...
+
+[02:25:51] Art Bell:  
+I'm... But sir, I'm giving you a way to absolutely...
 
 [02:25:55] Caller 52 (Kyle):  
-I will give you a way to contact me because frankly, to alarm the public is not the way to go.
+No, I will give you a way to contact me because frankly, to alarm the public is not the way to go.
 
 [02:26:02] Art Bell:  
 So you're going to call me, give me the prediction, let me make it.
@@ -3435,19 +3459,22 @@ I'm saying we have done
 This. Well, then prove it.
 
 [02:26:19] Caller 52 (Kyle):  
-Prove it in what way? What you had for breakfast? Bagel and cream. No, I
+Prove it in what way? What you had for breakfast? A bagel and cream...
 
-[02:26:23] Art Bell:  
-Just no, no. I just gave you a way. The next time they call you up saying this. No,
+[02:26:21] Art Bell:  
+I just... No, no, I just gave you a way. The next time they call you up saying this...
 
 [02:26:27] Caller 52 (Kyle):  
-No. They. I am completely out of touch with them now because
+No, no, they... I am completely out of touch with them now.
 
-[02:26:31] Caller 52 (Kyle):  
-The layman has retired.
+[02:26:30] Art Bell:  
+Ah.
 
-[02:26:33] Art Bell:  
-All right. So in other words, you don't get any more predictions.
+[02:26:30] Caller 52 (Kyle):  
+Because the liaison has retired.
+
+[02:26:32] Art Bell:  
+So... All right. So in other words, you don't get any more predictions.
 
 [02:26:36] Caller 52 (Kyle):  
 No, I am the one who predict.
@@ -3576,10 +3603,10 @@ Okay. If you'll be courteous enough to hear my mystifying true story, as you kno
 Well, is this the wooden map you've told us about before?
 
 [02:33:02] Caller 55 (Will):  
-Yes, sir. But I don't want to get off on a tangent. Be courteous to me.
+Yes, sir. But I don't want to get off on a tangent. Be courteous to me. Yes, Mr. Wood...
 
 [02:33:07] Art Bell:  
-Yes, Mr. Wood. Well, courteous also requires that I understand what you're talking about, though.
+Well, Will, courteous also requires that I understand what you're talking about, though.
 
 [02:33:13] Caller 55 (Will):  
 Okay.
@@ -4358,29 +4385,26 @@ Not necessarily, because the missile was whole, and it was like a practice missi
 [03:01:41] Art Bell:  
 A practice missile? Well, yes, but all right. Well, listen, thank you very much. But still, number one, they found no holes in the airplane to indicate penetration of that sort, and that's easily discernible by the way the metal would be bent inward because of the outside penetration. Number two, they found no parts from a missile. Or if you're of a mind to imagine conspiracy, they're covering it up. Whatever. West of the Rockies, you're on the air. Hi.
 
-[03:02:13] Caller 64:  
+[03:02:13] Caller 64 (Kenan):  
 Yeah, this is Kenan.
 
 [03:02:15] Art Bell:  
-All right,
+All right.
 
-[03:02:16] Caller 64:  
-And I heard you say earlier that life was without coincidence. Or I'm sorry, you said was, or was that with coincidence? You restate that. I
+[03:02:16] Caller 64 (Kenan):  
+And I heard you say earlier that life was without coincidence. Or, I'm sorry, you said with, or was that with coincidence? Can you restate that?
 
 [03:02:35] Art Bell:  
-Recall discussing coincidences. Yes.
+I recall discussing coincidences, yes.
 
-[03:02:38] Unknown Speaker 11:  
-Yeah.
-
-[03:02:38] Caller 64:  
-Well, if you look up the definition of a conjunction, the the second definition is coincidence, and the first would be astrological bodies within seven degrees of each other. So all that is coincidence. The sum is just ignorance of the astrological thing.
+[03:02:38] Caller 64 (Kenan):  
+Yeah. Well, if you look up the definition of a conjunction, the second definition is coincidence, and the first would be astrological bodies within seven degrees of each other. So all that is coincidence to some is just ignorance of the astrological planes.
 
 [03:03:02] Art Bell:  
 Okay.
 
-[03:03:04] Caller 64:  
-And it's just coming.
+[03:03:04] Caller 64 (Kenan):  
+And it's just a comment.
 
 [03:03:05] Art Bell:  
 All right. Thank you. Not exactly sure what was said there. Wildcard line. You're on the air. Hello.
@@ -4590,19 +4614,13 @@ Oh, I agree.
 But not legal ones. So there is a difference.
 
 [03:09:54] Caller 67 (Kirk):  
-All
+All right then. But...
 
 [03:09:55] Art Bell:  
-Right
-
-[03:09:55] Unknown Speaker 12:  
-Then. Okay. Okay.
-
-[03:09:56] Unknown Speaker 13:  
-Okay.
+Okay?
 
 [03:09:56] Caller 67 (Kirk):  
-Real good.
+Okay, okay, real good.
 
 [03:09:57] Art Bell:  
 Thank you. There are some very, very serious ethical and moral questions involved in this, but not legal ones, and that is an important distinction with reference to the context of the last conversation. First time caller line, you're on the air.
