@@ -730,7 +730,7 @@ Well, thank you for answering my questions. Thank you, Mister Bell.
 [01:25:20] Art Bell:  
 Right, sure. Thank you very much for the call. I appreciate it. We have so many. Let's go to way back to West Virginia.
 
-[01:25:28] Caller 4:  
+[01:25:27] Caller 4:  
 I mean, you can practice it in jail.
 
 [01:25:29] Art Bell:  
@@ -1106,7 +1106,7 @@ A video hitting the mainstream news and making the social circuit seems to show 
 
 The UFO Files latest witnesses report a green UFO hovering above their house in Texas. They stated that the UFOs were making sharp turns and emitting bright lights. They had no idea what the objects were. They said they don't normally see green lights in the sky in their area, so that caught their attention. They said they traveled in a straight line, then suddenly made a sharp turn, and after 10 or 15 minutes, the objects just disappeared. Father Jose Funes, a Jesuit priest and current director of the Vatican Observatory is in the news again for sharing his thoughts on extraterrestrial life. Father Funes says encounters with extraterrestrials could happen in the near future. He says our galaxy contains more than 100 billion stars. Considering the number of exoplanets discovered, it seems that the vast majority of stars in our galaxy at least potentially can have planets where life could develop. He continued saying the discovery of the new planet Kepler-452b revives the idea that contact and why not the encounter with extraterrestrial intelligent beings of an alien civilization could happen in the near future. He says it is probable that there was life and perhaps a form of intelligent life. But what about the fact that extraterrestrials aren't mentioned in the Bible, at least not explicitly? He says the Bible is not a scientific book. Continuing that, if we look for scientific responses to our questions in the Bible, we are making a mistake. The role of Scripture, he adds, is to answer great questions like " What is our role in the universe?" This isn't the first time that Father Funes has talked about extraterrestrials. He's discussed the subject with the press before, including saying in 2010 that he would baptize an extraterrestrial should it request one. I'm Leo Ashcraft for Dark Matter News.
 
-[01:59:50] Art Bell:  
+[01:59:49] Art Bell:  
 I think it's the job of long-form talk radio to examine things that, frankly, you didn't know about, and I think tonight is a perfect example of that. Alana from well, it doesn't say where she's from. Actually, through the Wormhole, asks please ask Blanche if there are any satanic holidays and what do they celebrate and how.
 
 [02:00:16] Blanche Barton:  

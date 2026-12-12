@@ -289,7 +289,7 @@ Yeah, the six remote. I had never heard of remote viewing before, and so what th
 [00:24:17] Art Bell:  
 Okay, Joe, I am so sorry to do this. Hold that thought. We're at this longer break I told you about.
 
-[00:24:24] Leo Ashcraft:  
+[00:24:25] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
 [00:24:28] Unknown Speaker 1:  
@@ -1284,7 +1284,7 @@ Yeah, I don't think it's possible.
 [01:49:58] Art Bell:  
 Okay, all right, hold it there. We are so time-starved. Joe McMoneagle is my guest, probably the world's best remote viewer. If you have questions, we've got phone lines. We've got Skype connections. Boy, what an opportunity for an interview this night. Joe, Welcome back.
 
-[01:50:21] Joseph McMoneagle:  
+[01:50:20] Joseph McMoneagle:  
 Uh-huh.
 
 [01:50:21] Art Bell:  
@@ -1376,7 +1376,7 @@ Okay, real quick, we're up on a break here. What's number three?
 [01:55:46] Caller 5 (Julia):  
 Okay, number three. Number three has to do with remote influencing. What is the jump from remote viewing to remote influencing?
 
-[01:55:58] Leo Ashcraft:  
+[01:55:57] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Yellowstone's ground is so hot right now that the asphalt during the day is turning to soupy mess, according to a park spokesman. Don't stand on the road; your shoes might melt, according to Yellowstone National Park spokesman Dan Hottle. A section of the ground near Old Faithful Geyser became superheated back in June, turning the roadway asphalt to a soupy mess. But rest assured, according to Hottle, there's nothing to worry about. The supervolcano is not going to blow. Park visitors have been warned to stay away from the melting road surface. The road has since been resurfaced. Police are raising alarms about online privacy after they say a hacker sent a 27-year-old Toronto woman intimate photos of herself and her boyfriend watching Netflix from the previous night.
 
 [01:56:46] Unknown Speaker 2:  
@@ -1754,5 +1754,5 @@ It sure did. Thank you, my friend. Good night.
 [02:17:11] Joseph McMoneagle:  
 Thank you. You too.
 
-[02:17:11] Art Bell:  
+[02:17:12] Art Bell:  
 From the High Desert, the Great American Southwest, to the world. Good night, everybody.
