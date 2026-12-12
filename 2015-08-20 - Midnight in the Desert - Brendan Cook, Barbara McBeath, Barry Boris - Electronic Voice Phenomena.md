@@ -568,7 +568,7 @@ Oh man, I heard it that time. All right, I'm going to attempt to give it to you 
 [00:31:34] EVP recording:  
 I hope there's no bodies down there. Talk to the dead.
 
-[00:31:38] Art Bell:  
+[00:31:39] Art Bell:  
 I don't like that one already.
 
 [00:31:42] Brendan Cook:  
@@ -583,7 +583,7 @@ Yeah, and I'm going to do it one more time too. And again, the ghost voice says?
 [00:32:11] Art Bell:  
 Listen very carefully, folks.
 
-[00:32:14] EVP recording:  
+[00:32:13] EVP recording:  
 I hope there's no bodies down there. Talk to the dead.
 
 [00:32:17] Art Bell:  
@@ -643,7 +643,7 @@ Yes.
 [00:34:35] Art Bell:  
 Okay, here it comes.
 
-[00:34:37] EVP recording:  
+[00:34:38] EVP recording:  
 Our death gate.
 
 [00:34:42] Art Bell:  
@@ -667,10 +667,10 @@ Our death gate.
 [00:34:58] Art Bell:  
 Oh man! Why do they have to talk like that? I'm going to do it one more time. Our death gate. Now, again, folks these are not made up. These are not jimmied. These aren't anything. These folks are amateurs. They well, sort of professional in a way, but they don't make money. They don't sell books. They just record these because it's important. Now listen carefully.
 
-[00:35:26] EVP recording:  
+[00:35:27] EVP recording:  
 Our death gate.
 
-[00:35:27] Art Bell:  
+[00:35:31] Art Bell:  
 There are going to be some of you out there who probably should be tuning this out. This scares the hell out of people. Honestly, it does. It even scares me. It always has. There's something about doing this program that just really creeps me out. There's no question about it. Our death gate, great. Barbara, again, you know, I don't mean to come down on your case because you're such a sweetheart, and I know you think that they're mostly okay, but these things sound terrible.
 
 [00:36:06] Barbara McBeath:  
@@ -688,7 +688,7 @@ All right, I'm going to listen again. Here we go.
 [00:36:35] EVP recording:  
 Our death gate.
 
-[00:36:36] Art Bell:  
+[00:36:40] Art Bell:  
 I don't know. I can almost hear chains rattling.
 
 [00:36:44] Brendan Cook:  
@@ -799,10 +799,10 @@ Yes, a little bit,
 [00:42:00] Art Bell:  
 A little bit. Let's listen.
 
-[00:42:04] EVP recording:  
+[00:42:03] EVP recording:  
 But he was by himself when he got that voice.
 
-[00:42:07] Art Bell:  
+[00:42:05] Art Bell:  
 That's Barbara.
 
 [00:42:09] EVP recording:  
@@ -850,7 +850,7 @@ And to be able to hear something that even sounds like a whisper in that four ho
 [00:43:47] Art Bell:  
 All right, we're going to take a brief break. So you two hold it right where you are. Well, no, we've got time to just do this one more time.
 
-[00:43:56] EVP recording:  
+[00:43:57] EVP recording:  
 But he was by himself when he got that voice. He wasn't in that room. Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [00:44:18] Art Bell:  
@@ -934,10 +934,10 @@ The water sound. This building had no running water. No plumbing. Had no plumbin
 [00:48:13] Art Bell:  
 All right. All right. With that as a setup, here it comes. Listen closely at your own peril.
 
-[00:49:28] EVP recording:  
+[00:48:22] EVP recording:  
 Help me. Can't breathe. Can't breathe. Help me. Couldn't breathe. Help me. Can't breathe. Help me. Can't breathe.
 
-[00:49:39] Art Bell:  
+[00:49:34] Art Bell:  
 God. Oh yeah. You know what? I'm going to stop it.
 
 [00:49:41] Brendan Cook:  
@@ -964,10 +964,10 @@ Help me. Can't breathe.
 [00:50:21] Art Bell:  
 And then another voice. Am I right? I need to hear that again. I'm sorry. This is so freaky. Listen to it here.
 
-[00:50:28] EVP recording:  
+[00:50:32] EVP recording:  
 Help me. Can't breathe.
 
-[00:50:30] Art Bell:  
+[00:50:41] Art Bell:  
 That was another voice.
 
 [00:50:42] EVP recording:  
@@ -1141,7 +1141,7 @@ Here it comes.
 [00:58:44] EVP recording:  
 We were out for a long time. We're still out. Let me go. Let me go. Let me go.
 
-[00:58:49] Art Bell:  
+[00:58:58] Art Bell:  
 Well, that's awfully clear. Awfully clear, isn't it?
 
 [00:59:02] Barbara McBeath:  
@@ -1446,7 +1446,7 @@ If anyone's in the car, please get out. We want to go too. We want to go too. We
 [01:14:05] Art Bell:  
 Okay, we're going to hear this again and again. Barbara says, the child says we want to go too. So here you go. Listen very carefully. No, no, no, no! That's wrong. That's wrong. That's wrong.
 
-[01:14:19] EVP recording:  
+[01:14:21] EVP recording:  
 If anyone's in the car, please get out. We want to go too. We want to go too. We want to go too.
 
 [01:14:33] Art Bell:  
@@ -1467,13 +1467,13 @@ All right. I'm sorry, folks. Again.
 [01:14:50] EVP recording:  
 If anyone's in the car, please get out. We want to go too.
 
-[01:14:53] Art Bell:  
+[01:14:55] Art Bell:  
 Oh yeah.
 
-[01:14:54] EVP recording:  
+[01:14:57] EVP recording:  
 We want to go too. We want to go too.
 
-[01:14:55] Art Bell:  
+[01:15:01] Art Bell:  
 Okay, got it that time, thank you. And I know that even you, when you take these things home, you have to listen sometimes, multiple times to understand what's being said. Or maybe you've been listening to ghost voices so long that that's not the case. You tell me.
 
 [01:15:19] Brendan Cook:  
@@ -1539,13 +1539,13 @@ Yeah.
 [01:18:33] Art Bell:  
 Well, you guys just really go to some of the best vacation spots anybody goes to. Prison. All right, let's listen to this. See what we get out of it. You ready?
 
-[01:18:58] EVP recording:  
+[01:18:47] EVP recording:  
 Creepy. Creepy. Wake up! Wake up!
 
 [01:19:00] Art Bell:  
 Ooh.
 
-[01:19:03] EVP recording:  
+[01:19:01] EVP recording:  
 Wake up!
 
 [01:19:03] Art Bell:  
@@ -1563,7 +1563,7 @@ For the most part, they're new. Well, new in the fact we haven't played many of 
 [01:19:35] Art Bell:  
 From the vault. Well, vault is a good word, actually. One more time.
 
-[01:19:44] EVP recording:  
+[01:19:42] EVP recording:  
 Creepy, creepy. Wake up! Wake up! Wake up!
 
 [01:20:02] Art Bell:  
@@ -1635,10 +1635,10 @@ Really? You'll see in a little bit. All right, let's listen to that. Here we go.
 [01:23:08] EVP recording:  
 Flash is gonna do.
 
-[01:23:08] Art Bell:  
+[01:23:09] Art Bell:  
 Wait a minute. Let me stop that and do it again from the beginning.
 
-[01:23:28] EVP recording:  
+[01:23:15] EVP recording:  
 Okay. Wonder what the flash is going to do. We'll see. You'll see in a little bit.
 
 [01:23:28] Art Bell:  
@@ -1701,13 +1701,13 @@ So if you can get over atmosphere. Not a bad deal.
 [01:26:17] Art Bell:  
 All right, so we're going to hear an old man and then say, " Help! I'm in here." Ah, here we go.
 
-[01:26:23] EVP recording:  
+[01:26:28] EVP recording:  
 Help, I'm in here.
 
-[01:26:24] Art Bell:  
+[01:26:30] Art Bell:  
 Oh yeah.
 
-[01:26:30] EVP recording:  
+[01:26:33] EVP recording:  
 Is anybody in here? Help, I'm in here. Help, I'm in here.
 
 [01:26:45] Art Bell:  
@@ -1743,7 +1743,7 @@ Well, here is a little hell for you then, repetition.
 [01:27:48] EVP recording:  
 Help, I'm in here. Is anybody in here? Help, I'm in here. Help, I'm in here.
 
-[01:27:57] Art Bell:  
+[01:28:05] Art Bell:  
 A little hellish repetition. The two of you. Do you think? You don't think that all people, when they die, become stuck here? Do you?
 
 [01:28:23] Barbara McBeath:  
@@ -1800,7 +1800,7 @@ Children.
 [01:30:28] Art Bell:  
 All right, one more time. Here we go.
 
-[01:30:41] EVP recording:  
+[01:30:33] EVP recording:  
 All right, let's see if Barb's upstairs. I can't see. I can't see. I can't see.
 
 [01:30:46] Art Bell:  
@@ -1902,7 +1902,7 @@ You think it's a question?
 [01:35:35] Barbara McBeath:  
 Yes, I think it's asking a question. You guys dead?
 
-[01:35:39] Art Bell:  
+[01:35:38] Art Bell:  
 Huh.
 
 [01:35:39] EVP recording:  
@@ -1953,7 +1953,7 @@ Okay. We're leaving a local funeral home, and Brendan says, " I can hear from ba
 [01:37:08] Art Bell:  
 Meaning they're not done, I guess. All right, here it comes.
 
-[01:37:11] EVP recording:  
+[01:37:13] EVP recording:  
 I can hear it from back here. We're not done.
 
 [01:37:17] Art Bell:  
@@ -1962,7 +1962,7 @@ Oh yeah.
 [01:37:18] EVP recording:  
 We're not done. We're not done.
 
-[01:37:21] Art Bell:  
+[01:37:22] Art Bell:  
 All right, that one is very disturbingly clear. Would you agree with that?
 
 [01:37:28] Barry Boris:  
@@ -1980,7 +1980,7 @@ That are loud and where they aren't so whispery. She has a good strong determina
 [01:37:56] Art Bell:  
 Yes, one last time.
 
-[01:37:58] EVP recording:  
+[01:38:00] EVP recording:  
 I can hear it from back here. We're not done. We're not done. We're not done.
 
 [01:38:10] Art Bell:  
@@ -2034,7 +2034,7 @@ Okay, here we go.
 [01:39:59] EVP recording:  
 Can I see the light, Brendan? Here. Meet me out back. Meet me out back. Meet me out back.
 
-[01:40:11] Art Bell:  
+[01:40:12] Art Bell:  
 Oh, that's a very whispered thing, huh? Very whispered.
 
 [01:40:16] Barbara McBeath:  
