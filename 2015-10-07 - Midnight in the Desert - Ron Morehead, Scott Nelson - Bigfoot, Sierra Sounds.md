@@ -15,7 +15,7 @@ Over the pulsating beat at an exclusive nightclub, the armed smuggler made his p
 
 It's been 50 years since we humans first realized that whales use sound to communicate, right? They also use sonar to hunt, navigate, to see effectively. That's how they see in the world. So, what if what we call whale songs are actually sonic holograms? Wonders Chris Savia, who advises those attempting whale interspecies communication to think like a whale. Now, how do you think like a whale, or how do you think like a Bigfoot? All right, in just a moment, we are going to bring forth a couple of experts on Bigfoot. How would that be? One of them, I guess, is a Bigfoot researcher. Would that be a good way to put it? I think it would. And the other is an interpreter of Bigfoot sounds, or put another way, Bigfoot language. And before the night is over, I suspect you're going to actually hear Bigfoot. So if that tantalizes you, then I suggest you stay right where you are. We'll break here and then bring forth our experts, all three of them. I'm Art Bell and this is Midnight in the Desert. I love this song. Absolutely love girl harmony, in fact, girls too. Gonna be good tonight, guys.
 
-[00:08:20] Ross Mitchell:  
+[00:08:19] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL Art.
 
 [00:08:34] Art Bell:  
@@ -39,7 +39,7 @@ Yes.
 [00:10:43] Art Bell:  
 Okay, good.
 
-[00:10:43] Scott Nelson:  
+[00:10:44] Scott Nelson:  
 Hello, Mr. Bell.
 
 [00:10:44] Art Bell:  
@@ -265,7 +265,7 @@ A recently discovered human ancestor may have used primitive tools and walked mu
 
 A report by the National Science Foundation has found that scientists in Antarctica really like to party. The audit warned of unpredictable behavior from scientists consuming massive amounts of alcohol. According to the report, intoxication led to fights, indecent exposure and employees arriving to work under the influence. 75% of disciplinary incidents reported were related to misuse of substances. While McMurdo Base has three bars and alcohol may be purchased at the Amundsen-Scott South Pole Station, it is illegal to partake in spirits during working hours. The new report may lead to mandatory breathalyzer tests for employees in the near future. This has been Amy Martin with Dark Matter Network News.
 
-[00:31:29] Ross Mitchell:  
+[00:32:11] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:32:19] Art Bell:  
@@ -283,7 +283,7 @@ Yes, I am.
 [00:33:09] Art Bell:  
 Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around like backing away from the phone a lot, well, you judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
 
-[00:35:14] Warren Johnson:  
+[00:35:12] Warren Johnson:  
 That's not nice.
 
 [00:35:22] Art Bell:  
@@ -598,7 +598,7 @@ Happening all over, it seems like.
 [00:51:28] Art Bell:  
 Gentlemen, hold tight. We're at a break, short one, albeit but a break. I'm Art Bell. And this is Midnight in the Desert, raging into the night.
 
-[00:52:46] Ross Mitchell:  
+[00:52:45] Ross Mitchell:  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:59] Art Bell:  
@@ -984,7 +984,7 @@ Dark Matter Network News. I'm Amy Martin. An anti-drone death ray will be up for
 
 Owners of the house which inspired the blockbuster film The Conjuring are reportedly suing Warner Brothers, following threats of violence and hordes of investigators looking to capture poltergeists in a Rhode Island farmhouse. The couple, who weren't the owners of the property at the time of the original paranormal incident, claim the property was inundated by curiosity seekers and trespassers who, at all hours of day and night, come to and on the property, approach and seek to enter the house, take photographs and videos, ignore the no trespassing signs, fences and barriers installed. The movie itself chronicles the real life memoirs of Ed and Lorraine Warren, the paranormal investigators made famous by the Amityville Horror incident. Also founded the oldest ghost hunting group in New England in 1952. The sequel to The Conjuring, scheduled to debut in 2016, will feature the Enfield poltergeist incident, also made famous by the Warrens, though many still consider the original incident to be a hoax. Butt dialing is currently putting a strain on emergency management systems all over the world. According to a study in San Francisco, over 30% of calls placed to the 911 are indeed accidental. For every accidental call, a dispatcher spends an average of one minute and 14 seconds to leave each number a voicemail message. This has been Amy Martin with Dark Matter Network News.
 
-[01:25:29] Ross Mitchell:  
+[01:26:02] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:16] Art Bell:  
@@ -1155,13 +1155,13 @@ I wasn't thinking about it at the time, or I might not have done what I did. But
 [01:33:03] Art Bell:  
 All right, Vocal Exchange Two. Here it comes. I think.
 
-[01:33:07] Unknown Speaker 1:  
+[01:33:17] Unknown Speaker 1:  
 We sure know what it is.
 
 [01:34:13] Ron Morehead:  
 Oh! Oh! Oh! Oh!
 
-[01:34:16] Art Bell:  
+[01:34:15] Art Bell:  
 Yikes! For a good time, come to the fifth tree over the hill.
 
 [01:34:21] Ron Morehead:  
@@ -1197,13 +1197,13 @@ All right, we're going to do this one again. Listen very carefully, everybody, a
 [01:35:34] Unknown Speaker 1:  
 We sure know what it is.
 
-[01:36:33] Art Bell:  
+[01:36:34] Art Bell:  
 Um, that must be something to be out there, and you can tell that you’re getting them going.
 
-[01:36:45] Ron Morehead:  
+[01:36:40] Ron Morehead:  
 Mm-hmm.
 
-[01:36:45] Art Bell:  
+[01:36:41] Art Bell:  
 There's no question about that. I mean, it worked. So-
 
 [01:36:46] Ron Morehead:  
@@ -1308,7 +1308,7 @@ The nature of language would say that if that species wide, if one clan has lang
 [01:43:22] Art Bell:  
 Okay. All right, gentlemen, hold tight. Here we go. One more time.
 
-[01:43:44] Unknown Speaker 1:  
+[01:43:48] Unknown Speaker 1:  
 Right there, just seen him go right through there.
 
 [01:43:54] Art Bell:  
@@ -1728,13 +1728,13 @@ No, that's great, guys. It gives you pause to, you know, rebroadcast some of the
 [02:11:07] Art Bell:  
 Right. I don't think no. I don't think I would take those recordings. You know, out into the woods and just take them out and play them. No, no, no, no, no. Let's go to My goodness, Silverdale, Washington, is that correct? Hello.
 
-[02:11:26] Caller 7 (Trish):  
+[02:11:25] Caller 7 (Trish):  
 Yes, hello?
 
-[02:11:27] Art Bell:  
+[02:11:26] Art Bell:  
 Yes.
 
-[02:11:27] Caller 7 (Trish):  
+[02:11:26] Caller 7 (Trish):  
 Hello.
 
 [02:11:27] Art Bell:  
