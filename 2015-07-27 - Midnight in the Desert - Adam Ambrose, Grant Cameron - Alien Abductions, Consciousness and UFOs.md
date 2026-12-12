@@ -289,7 +289,7 @@ Okay.
 [00:27:15] Art Bell:  
 All right, Adam, thank you very, very much for joining us. It's not every day that you get a kid, actually, grown up now, who was seen walking through a brick wall. It just doesn't happen with brick walls. Anyway, my guest coming up in a moment, Grant Cameron, I'm sure, is going to have lots to say about this. You're listening to Midnight in the Desert.
 
-[00:28:09] Leo Ashcraft:  
+[00:28:07] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. This is one devilish controversy. A controversial statue unveiled in Detroit. The group behind it took great efforts to make it a private, exclusive party. At least 100 people eagerly waiting for what's been kept well under wraps. Some drove in as far away as upstate New York to see the Satanic Temple unveil a nine-foot-tall bronze statue of a goat-headed Satan. Security inside was tight. No cameras or media was allowed in, and no cell phones or photographs allowed. The secretive nature of the event didn't prevent a few protesters from attending.
 
 [00:28:44] Unknown Speaker 1:  
@@ -308,7 +308,7 @@ This is Dark Matter News. The crew of a fishing vessel recorded a huge squid att
 
 China has officially embarked on the next stage towards a new era of stargazing. The construction of the largest radio telescope in the world began in 2011. Now the panels that will make up the giant space viewing machine are finally being assembled. The telescope is called FAST, or the Five-hundred-meter Aperture Spherical Telescope. On Thursday, technicians began inserting the 4,450 triangular reflector panels into place. This whopping reflector will dwarf all other radio telescopes when it comes to its dish size, measuring some 1,640 feet in diameter. Each equivalent triangular panel has a side length of 36 feet. The second largest radio telescope built, the Arecibo Observatory, is in Puerto Rico and is 1,000 feet across in diameter. The telescope will be nestled comfortably in a valley in the karst depression located in the Guizhou province. This site was chosen because it is ideally located in isolation from towns or residents. There is a three-mile area around the dish separating it from any people and therefore any interference. A giant telescope of this size is a sensitive instrument and needs radio silence to pick up accurate signals. They say the telescope's purpose is to help them search for intelligent life outside of the galaxy and explore the origins of the universe. Fortunately for any tourists, the designers of the telescope have prepared for a certain level of public interest. There is an observation platform being built on one of the hills surrounding the telescope. The best place to appreciate a 500-meter piece of technology that will peer into space on our behalf. I'm Leo Ashcraft for Dark Matter News.
 
-[00:32:14] Ross Mitchell:  
+[00:32:57] Ross Mitchell:  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:10] Art Bell:  
@@ -520,7 +520,7 @@ Well, you have the messages that they're giving us. You have the hybrid program,
 [00:51:34] Art Bell:  
 I saw and the world's climate expert, I believe it was Sunday on CNN, regarded as the world's chief climate expert, and he said that if we don't do anything in 50 years, it is now known that we will have a 10-foot rise of our oceans. Now, they can show a picture of New York City, Grant, and show what it would like look like with 10 more feet of water. And Grant, there is not much New York City left, and that applies to all the coastal cities of the world. So maybe they better get busy pretty quickly doing a little messaging about what's going on with the planet's weather. I'll tell you what. Hold on, Grant. We're going to break here. Can you imagine that? 50 years, 10 feet, 10 feet of ocean rise. You know what that's going to look like? It's not going to look like cities. It's going to look like ocean. I'm Art Bell. This is Midnight.
 
-[00:53:14] Ross Mitchell:  
+[00:53:53] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:54:09] Art Bell:  
@@ -640,7 +640,7 @@ I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, a
 [01:03:50] Art Bell:  
 Oh, I so totally get that, honest, I do, Grant. What I want you to do is hold tight. We're going to do an early break. Gives us a little more time on the other side. A religious, like an article of faith. It is that, right? How about the rest of you? Those of you who have seen something really close up, how's that affected your life? This is Midnight.
 
-[01:06:18] Ross Mitchell:  
+[01:06:17] Ross Mitchell:  
 Want to take a ride? From the high desert and the great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:06:35] Art Bell:  
@@ -791,10 +791,10 @@ They did it in the '60s and they're still doing it. A strange gray UFO has cause
 
 A former state trooper from Washington said on Wednesday that he is currently in contact with several Bigfoot creatures and that he feeds them food regularly. The man who provided a name but chose to remain anonymous said that the encounters have been happening since 2009 in a remote area in the North Cascades. He said sometimes it's five to ten minutes, other times they stay for hours. He says he leaves them apples, carrots, beef jerky, cookies and candy bars. The man says he was looking for an old mine in the mountains the first time he came across the alleged beings in 2009. After leaving the food out there for him, he says they seem to have started following him and getting closer. He says he's been as close as 20 feet to some of them. He reports that he was so close to them that he was able to catch some of their language on two different occasions. He said it sounded like Native American and an Asian mix. The creatures reportedly stand between six and seven feet tall and probably weigh in at about 500 pounds, females being a little lighter. He describes them as having a human face, some with dark hair, others red or brown, probably about three to four inches long. Adding that the females had small breasts, he claims he's not the only one to have seen the creatures in the area. Numerous people have also purportedly seen them while accompanying the man. The former state trooper says the creatures have never presented a threat to him and that he leaves them alone and he's not interested in hunting them or gathering physical evidence. Florida resident John Bird last year claimed to feed Bigfoot potatoes and plantains on a regular basis. In the spring of 1982, a soldier training at Fort Leonard Wood Army Base in Missouri claimed to have spotted a seven-foot-tall creature with brown hair that resembles the former state trooper's alleged sighting. Portions on the United States side of the range are part of the North Cascades National Park. Earlier this week, there were reports revealing the intentions of the U.S. Army to annex part of the region as a helicopter training area, drawing criticism from the Forest Service Employees for Environmental Ethics. I'm Leo Ashcraft. This has been Dark Matter News.
 
-[01:26:11] Ross Mitchell:  
+[01:26:10] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
-[01:26:18] Asia Bell:  
+[01:26:19] Asia Bell:  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:36] Art Bell:  
@@ -1072,7 +1072,7 @@ He had the one where he chased it in the plane. He had the other one where he wa
 [01:45:31] Art Bell:  
 Gotcha. All right. Hold tight. Hold tight. Hold tight. Relax. Take a deep breath. We'll check calls when we get back. This is Midnight in the Desert.
 
-[01:46:25] Ross Mitchell:  
+[01:46:40] Ross Mitchell:  
 To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:46:51] Art Bell:  
@@ -1446,7 +1446,7 @@ Well, it-
 [02:13:12] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A strong 6.9 magnitude earthquake hit off the coast of Western Alaska near the Islands of Four Mountains, according to the U.S. Geological Service. The epicenter of the tremor on Monday was 76 kilometers southeast of the Yunaska Island, the largest island in a group in the chain of the volcanic Aleutian Islands that stretch across the northern Pacific from the U.S. to Russia. The quake struck at a depth estimated at 11.9 kilometers. No tsunami alert was issued following the quake. The Aleutian Islands run along the trench of the same name and comprise the northern part of the so-called Pacific Rim of Fire, an area of frequent seismic activity. A new online video shows several cases of collisions and near mid-air collisions between UFOs and airplanes. A YouTube video highlights the dangers that airplane pilots face due to frequent encounters with UFOs during flight. One case involved an Aeromexico airplane and a UFO in Mexico. The UFO hit the airplane near Cancun in southeastern Mexico. Another involved a Cessna airplane near Toluca, which was approached by five UFOs. The UFOs approached the Cessna closely and passed by the other way, barely avoiding collision with the airplane. In yet another incident, a UFO sphere flew past a Boeing 747, and in a separate incident, a light orb has a close brush with an airplane. Ufologists say that the incident of mid-air collisions and near collisions between airplanes and UFOs is higher than acknowledged, and ufologists acknowledge that while most cases in the past involved remote controlled drones, some cases are more difficult to explain. This is Dark Matter News.
 
-[02:15:42] Asia Bell:  
+[02:15:48] Asia Bell:  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:16:06] Art Bell:  

@@ -167,14 +167,14 @@ Well, right. I mean, you've got. I mean, think about the situation back in the 1
 [00:27:03] Art Bell:  
 Well, do you tell the public is a really, really big question, and I have thought about this for years. And I used to say, you know, I think that the answer is probably not. In other words, if they know that we're being visited regularly by some creatures from somewhere, and they really know this for sure, the implications of telling the public, well, Brookings, I felt might have had it right. I'll tell you what. Hold on, we're at a break point. You can actually relax for a few moments. We've got our newscast on. Stay right where you are. We'll be right back to Richard Dolan. I'm Art Bell.
 
-[00:28:14] Leo Ashcraft:  
+[00:28:13] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Earthquakes around an active underwater volcano off the coast of Grenada in the West Indies have locals worried. The residents have noticed more gas bubbles rising to the surface of the ocean this month. The volcano known as Kick-'em-Jenny is about 180 meters below the surface of the ocean. Because of the rise in earthquake shudders, we've had over 200 this month alone, as well as the gas expulsions. The Seismic Research Center at the University of West Indies moved the alert status to orange this week, but has since moved it back to yellow. While Kick-'em-Jenny is located about five miles away from Grenada, the real danger is to boats coming into it and going away from the island, as the volcanic gas and matter could heat up the surrounding waters to a toasty 302 degrees. An exclusion zone has also been marked out for passing boat traffic to stay about three miles away from the volcano. Kick-'em-Jenny has erupted over a dozen times since its discovery in 1939, with its last eruption being in 2001. This is Dark Matter News.
 
 Only 12 people have walked on the Moon, and we haven't been back since 1972. But a new NASA-commissioned study has found that we can now afford to set up a permanent base on the Moon by mining for lunar resources and partnering with private companies. Returning humans to the Moon could cost 90% less than expected, bringing estimated costs down from $100 billion to $10 billion. That's something that NASA could afford on its current deep space human spaceflight budget. Mark Hopkins, the executive committee chair of the National Space Society, said in a press release that a factor of 10 reduction in cost changes everything. The study released this week was conducted by the National Space Society and the Space Frontier Foundation, two nonprofit organizations that advocate building human settlements beyond Earth, and it was reviewed by an independent team of former NASA executives, astronauts, and space policy experts.
 
 Science has a fetish for trying to amalgamate humanity with machine, and its latest endeavor in this pursuit has taken the form of an emergency brain implant technology that would render humans part flesh, part computer. Researchers from the University of California, Berkeley, have come up with a concept they've dubbed neural dust that they say can be implanted into people's brains for data collection purposes. The technology is reportedly so small that humans wouldn't even know it was inside their heads. Using a special wire apparatus, the neural dust can be dipped into a person's cerebral cortex, where it would remain embedded indefinitely. And since it's powered by special piezoelectric materials, this dust wouldn't require a recharge. Which means once it's there, it's there for good. This neural dust contains a complementary metal oxide semiconductor. This allows it to monitor and track a person's brain activity. After gathering data, the dust then transmits it to a special transmitter installed on a person's scalp. The team that came up with the idea claims neural dust could be used to treat chronic diseases and severe disabilities with greater ease. That's the good side of this. The bad side is microscopic cranial implants offer a way for nefarious entities to literally enter the minds of humans, perhaps undetected and track their thoughts and behaviors. Many say this is a much more likely scenario, a type of mark of the beast for one's brain that could allow governments to control people's minds. Consider the fact that the American military has openly admitted to funding brain computer projects capable of controlling people's thoughts and emotions. To the tune of $70 million, the U.S. military funded research into implantable electrodes that could be installed into people's brains to both read and control their emotions. And the reasoning was to help mentally ill people recover from their demons and addictions. How these new brain implants will be used in the future? Only time will tell. But our generation has truly outlived science fiction. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:33:23] Ross Mitchell:  
+[00:33:22] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:33:31] Art Bell:  
@@ -315,7 +315,7 @@ All right, and indeed life goes on. And I might add, it costs some people a lot 
 [00:54:08] Ross Mitchell:  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
-[00:54:25] Art Bell:  
+[00:54:24] Art Bell:  
 Richard Dolan is my guest. We're discussing the state, actually, of ufology. Because that really is a good way to put it. In the world, we're discussing the state. UFO Armageddon? Well, I don't know about that. I'm sure at the moment that that became obvious. It felt like Armageddon, but it's not Armageddon. And onward we go. There's going to be these kinds of mistakes, and we're going to see more of them, aren't we?
 
 [00:54:53] Richard Dolan:  
@@ -432,7 +432,7 @@ Yeah, I suppose of the people involved in the Roswell slides, only one of them i
 [01:08:41] Art Bell:  
 All right, all right, good enough. We're at another break point. So stand by, we'll be right back from the high desert, raging in the nighttime. This is Midnight in the Desert. I'm Art Bell.
 
-[01:10:16] Ross Mitchell:  
+[01:10:40] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD 55. That's MITD 55.
 
 [01:10:53] Art Bell:  
@@ -488,7 +488,7 @@ They should read his work because he's one of the most thoughtful people out the
 [01:20:35] Art Bell:  
 Yes, sir. I've got a break here. We'll be right back. Richard Dolan is my guest. Midnight in Progress.
 
-[01:21:07] Leo Ashcraft:  
+[01:21:06] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A city with no people sounds like a post-apocalyptic nightmare, but this is Mcity, a fake metropolis sprawling across 32 acres of land situated at the University of Michigan in Ann Arbor. The test environment officially opened this month and was formed as a controlled setting to test out driverless cars, complete with connected roads, traffic lights, and pedestrianized areas. It makes sense to test out the driverless cars in real yet human-free scenarios before the modern technology is applied in real life. There are bridges, tunnels, unpaved streets, roundabouts, faded markings on roads, and even graffiti on street signs. The realism is to ensure that even something seemingly minor, such as graffiti obscuring a sign, doesn't impact how automated vehicles handle road situations. Working with the Michigan Department of Transportation, the university hopes that there will be 20,000 connected driverless cars on the street of Michigan by 2021.
 
 Well, we've had a constant stream of brand new information about Pluto in the past few weeks, and fortunately for Pluto enthusiasts everywhere, there's plenty more to come. The revelations continue with icy plains of Pluto and its atmosphere, which we can only see when looking back at the dwarf planet towards the sun. Pluto is covered in a fascinating array of geological features. Images show that a sheet of nitrogen ice flowed along the surface and still might be flowing. Even though the ice is made of nitrogen, not water, it bears similarities to glacier movements on Earth. At Pluto's temperatures of negative 390 degrees Fahrenheit, these ices can flow like a glacier. In the southernmost region of the heart, adjacent to the dark equatorial region, it appears that the ancient, heavy cratered terrain has been invaded by much newer ice deposits. You might have thought the fun was all over once New Horizons passed behind Pluto, but there's still a host of exciting discoveries to ponder. From the backside, Pluto is completely dark, nearly indistinguishable from the blackness of space. But the sun impressively illuminates a gorgeous haze around the planet. For more detailed coverage on any story that you hear, or if you have a tip or suggestion, visit us at `darkmatternews.com`.
@@ -664,10 +664,10 @@ That's going to take them from point A to point B. It's going to be something be
 [01:44:28] Art Bell:  
 All right, all right, I've got to hold right there. Stand by. I'm sorry. I have these absolute deadlines. This is Midnight in the Desert.
 
-[01:44:59] Ross Mitchell:  
+[01:45:42] Ross Mitchell:  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
-[01:45:57] Art Bell:  
+[01:45:56] Art Bell:  
 Sometimes you want to hear the rest of the story. Sometimes you want to hear the rest of the song. Hi everybody, I am Art Bell. My guest is Richard Dolan, and in this last hour, I would like to open the lines. Now, this will take a slight bit of explanation, as we are new. As you well know, we're very new. So, to ask a question, to call us, number one, I would suggest at your first opportunity that you put Skype on your telephone. Got a smartphone? Apple, Android, whatever. Put Skype on your phone, and then kind of try to call us. And by that I mean put in if you're in North America, America, Canada, MITD 51. That's the way to get us on Skype. MITD 51. And then it'll be on your list of people you call, and you can punch it up at any time. If you're outside of North America, it's simple. You put in MITD 55. MITD 55. Beyond that, we have a public line. So if you have a question for Richard, here is the number: area code 952-225-5278. Once again, 952-225-5278. Richard, we will go to the phones in a moment. I want to find out though if you want to finish a thought or you know get another one out before we do.
 
 [01:47:26] Richard Dolan:  
@@ -932,7 +932,7 @@ The majestic documents that follow, I'm not as inclined to dismiss. I think some
 [02:04:10] Art Bell:  
 All right, hold tight. We'll be right back. So, bottom line, disinformation. This is Midnight in the Desert. I'm Art Bell.
 
-[02:05:52] Ross Mitchell:  
+[02:05:51] Ross Mitchell:  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:04] Art Bell:  
@@ -1025,14 +1025,14 @@ And I think that that was a landing.
 [02:11:51] Art Bell:  
 A landing. All right. Well, we'll expand on that. We're at the bottom of the hour. Last break, and we'll be right back. Well, almost right back.
 
-[02:11:59] Leo Ashcraft:  
+[02:12:25] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Not a sport you'd usually associate with Japan, golf had its true boom during the 1980s. However, the leisurely sport is seeing a recent decline in interest. So, what do you do with the land of many massive golf courses, long abandoned after golfers are no longer in play? Japanese electronics manufacturer Kyocera have a hole-in-one plan to turn these large expanses of open land into solar energy power sources. Nuclear energy has fallen out of favor with the population since the 2011 Fukushima disaster. Turning to solar may give the country an alternative renewable and environmentally friendly source of energy.
 
 A new Android hack can take over your phone without any interaction from you, and the vast majority of Android devices are vulnerable. Researchers at Zimperium Mobile Labs, where it was discovered by the vice president of platform research and exploitation Joshua Drake, he claims that up to 95% of Android devices are vulnerable. To initiate the attack, the hacker sends a maliciously modified video message. They'd have near full access to your device, its storage, its camera and microphone. It's said that the device may start processing the message without the user opening the message manually. They think the bug was introduced in Android 2.2, but Zimperium has tested it on builds as recent as the latest release Android 5.1 Lollipop. Devices running a build older than Jelly Bean 4.1 are said to be most vulnerable. However, Google only recently released a fix that can remove and prevent the bug with an over the air update. The bad news is it's up to device manufacturers to send out the patch, and that can take a while. If you've got an older phone that hasn't been updated in ages, as in the case of nearly 11% of active Android phones, it's feasible that it won't get a patch at all. At this point, it's not clear if there's anything Android users can do to protect themselves from this exploit.
 
 Is the Jade Helm 15 exercise involving hundreds of U.S. Special Operations troops that began this month in the Southeast really an exercise involving the use of artificial intelligence? Analysts say it's possible, and that they believe Jade is an acronym for a Defense Advanced Research Projects Agency (DARPA) developed artificial intelligence quantum computing technology that is capable of producing holographic battlefield simulations. The technology they say is heading up the drill in order to master the human domain and learn to predict human responses. A YouTube user by the handle of Level Nine News has posted a 38-minute YouTube video explaining why she believes that Jade Helm is an alt-centric exercise. Under the headline Rise of the Machines, she wrote the Jade Helm is simply an artificial intelligence quantum computing technology that can produce the holographic battlefield simulations and in addition has the ability to use vast amounts of data being collected on the human domain to generate human terrain systems in geographic population-centric locations. All of this used as a means for identifying and eliminating targets, insurgents, rebels, or whatever labels that can be flagged as targets in a global information grid for network-centric warfare environments. In a possibly related story, Windows 10 to be released this month will be equipped with a virtual assistant called Cortana. This virtual assistant will automatically display the kind of thing you like based upon your interest. This means that the virtual assistant will be analyzing your behavior. Second and most importantly is the fact that this virtual assistant does not limit itself in replying to simple questions, but can interact with you and even send an email. She's incredibly smart because her intelligence is based in the cloud and she's scouring the internet, learning about everything. To listen to the complete and detailed report, visit `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
-[02:17:27] Ross Mitchell:  
+[02:17:26] Ross Mitchell:  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:39] Art Bell:  
