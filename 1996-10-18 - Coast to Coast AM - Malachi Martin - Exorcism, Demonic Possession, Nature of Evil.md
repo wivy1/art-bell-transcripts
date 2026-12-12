@@ -2446,4 +2446,1108 @@ You are wonderful.
 Why don't we crown it up and finish it up?
 
 [03:50:54] Art Bell:  
-So we shall stay right there. Relax. It'll be several minutes. We'll be back to you. Okay. Doctor Malachi Martin is my guest, and I've got a couple of questions. One concerning something called the Guff. When we come back, you're listening to the CBC Radio Network. I'm Art Bell.
+So we shall stay right there. Relax. It'll be several minutes. We'll be back to you. Okay. Doctor Malachi Martin is my guest, and I've got a couple of questions. One concerning something called the Guf. When we come back, you're listening to the CBC Radio Network. I'm Art Bell.
+
+[03:52:25] Art Bell:  
+Good morning. I'm Art Bell. My guest is Dr. Malachi Martin, and we'll get back to him in just a moment.
+
+[03:52:43] Art Bell:  
+All right, back now to Dr. Malachi Martin, who is my guest. Doctor, a couple quick questions before we go back to the phones. Doctor, was that movie The Exorcist based on a real case? I meant to ask you that.
+
+[03:52:57] Malachi Martin:  
+Yes, it was. It was. It was based on a real case, but it was highly Hollywoodized. Do you understand me?
+
+[03:53:07] Art Bell:  
+Yes.
+
+[03:53:08] Malachi Martin:  
+Because the reality was very different. It was a landmark case, actually, way back in the 1950s, and it was a genuine possession case of a young boy. They made it into a girl, The Exorcist movie itself.
+
+[03:53:24] Art Bell:  
+Yes.
+
+[03:53:25] Malachi Martin:  
+But it was a landmark case, and was written up only two years ago with the actual thing, the actual history itself, published by Thomas Allen. And he just simply wrote it up as a reporter. It's fascinating stuff.
+
+[03:53:39] Art Bell:  
+I believe it was in the St. Louis area, wasn't it?
+
+[03:53:41] Malachi Martin:  
+That's right, it was. It was. And the actual telling of this thing, the real, the history of it, is much more fascinating than the book. It's much more fascinating. It's an amazing thing, but it's a landmark case.
+
+[03:53:57] Art Bell:  
+Was there a loose connection to the real case?
+
+[03:54:00] Malachi Martin:  
+Yes, there was. There was a loose connection, but it's very loose altogether.
+
+[03:54:06] Art Bell:  
+Nevertheless, I shall never forget the end of that movie. You mentioned there was a case of somebody going out a window.
+
+[03:54:15] Malachi Martin:  
+That's right, there was.
+
+[03:54:17] Art Bell:  
+Where was that?
+
+[03:54:18] Malachi Martin:  
+That was in Washington, D.C.
+
+[03:54:21] Art Bell:  
+It resulted in a death?
+
+[03:54:24] Malachi Martin:  
+Yeah. It is equivalent to defenestration.
+
+[03:54:29] Art Bell:  
+Doctor, there was another movie that I saw once called The Seventh Sign.
+
+[03:54:36] Malachi Martin:  
+I never saw that one.
+
+[03:54:37] Art Bell:  
+No, it doesn't matter. It talked in the movie about the Guf, the place from which souls come, new souls imparted to new human beings born. And it theorized that one day that Guf became empty, and there were no more souls, and it began the end of all. Is there an endless supply of souls?
+
+[03:55:07] Malachi Martin:  
+Well, put it like this: God can go on creating souls as much as he likes. In that sense, there's an endless supply, but they're not just hanging around someplace like in cold storage, waiting for bodies. You know, that's a bit of fancy.
+
+[03:55:23] Art Bell:  
+Yes, no doubt.
+
+[03:55:24] Malachi Martin:  
+It's a bit of fancy.
+
+[03:55:25] Art Bell:  
+All right. Well, this following is not fancy. It's awfully serious. We're drawing a lot of serious comments, and I'm going to read this to you and get your reaction.
+
+[03:55:32] Malachi Martin:  
+Sure.
+
+[03:55:32] Art Bell:  
+"Dr. Martin, I've recently been fighting suicide."
+
+[03:55:35] Malachi Martin:  
+Yes.
+
+[03:55:36] Art Bell:  
+"I was at a point where I gave up on life because of my sexuality."
+
+[03:55:40] Malachi Martin:  
+Yes.
+
+[03:55:40] Art Bell:  
+"I'm gay. I've known that for a long time and have never wanted to be that way."
+
+[03:55:44] Malachi Martin:  
+Yes.
+
+[03:55:45] Art Bell:  
+"I once gave up and came close to suicide and tried to invite forces toward me that would help me attain the goal."
+
+[03:55:51] Malachi Martin:  
+Yes.
+
+[03:55:51] Art Bell:  
+"Now, however, I don't want to die, but I find myself being compelled to this route very often. I feel something is pulling me to kill myself. How do I deal with it? I know the Catholic Church condemns homosexuality, but am I really as evil as these forces that are driving me to kill myself? How do I overcome it?"
+
+[03:56:12] Malachi Martin:  
+The answer is that you are not as evil as these forces would have you believe, and the persuasion that you are evil is merely a means of getting you to despair and say, "What's the point? Let me kill myself." You need a good confessor, you need a good advisor, as well as perhaps some therapy. But therapy won't cure this. It's a question of asking God's mercy and getting it, and getting absolution for sins, and starting the long process of cultivating friendship with God. It can be done, and a good priest will help you. And there are good priests.
+
+[03:56:53] Art Bell:  
+All right. In behalf of a lot of people out there, I'm going to ask this: if someone wanted to try to ask you, Father, a personal question, is there a way to do it by writing to you-
+
+[03:57:07] Malachi Martin:  
+Yes, there is.
+
+[03:57:07] Art Bell:  
+Or is there a- I know you have a web page.
+
+[03:57:10] Malachi Martin:  
+I have a web page, but perhaps they don't- They want to make it more private than that. In that case, they can address a letter to me at the following address.
+
+[03:57:18] Art Bell:  
+Right.
+
+[03:57:18] Malachi Martin:  
+217 East 66th Street, New York, New York, 10021. That will be confidential. I may never answer, but I usually answer all my letters.
+
+[03:57:32] Art Bell:  
+Well, that's going to be a chore. That's going to be some chore. That'll keep you busy.
+
+[03:57:38] Malachi Martin:  
+Yeah. But-
+
+[03:57:40] Art Bell:  
+217th, 217 East 66th Street, New York, New York, 10021.
+
+[03:57:45] Malachi Martin:  
+Two one, that's right.
+
+[03:57:46] Art Bell:  
+All right. In addition, you do have a web page-
+
+[03:57:49] Malachi Martin:  
+I have.
+
+[03:57:50] Art Bell:  
+And I presume somebody could send you email.
+
+[03:57:52] Malachi Martin:  
+Yes, they can.
+
+[03:57:52] Art Bell:  
+All right. That web page is linked on mine, so a lot of my audience will know my web page. You can go there and link immediately to Dr. Martin's. On the first time caller line, you're on the air. Hi.
+
+[03:58:05] Caller 11 (Father Seraphim):  
+Yes, I'm calling from Honolulu, Hawaii.
+
+[03:58:07] Art Bell:  
+Yes, sir.
+
+[03:58:08] Caller 11 (Father Seraphim):  
+My name is Father Seraphim. I'm a member of the Russian Orthodox Church, and-
+
+[03:58:12] Art Bell:  
+Yes, sir.
+
+[03:58:14] Caller 11 (Father Seraphim):  
+Hello, Father Malachi.
+
+[03:58:15] Malachi Martin:  
+Hello, Father. How are you?
+
+[03:58:16] Caller 11 (Father Seraphim):  
+Very good. We've been hearing an awful lot. I'm a member of the Russian Church Abroad, which is Old Calendar and very opposed to the ecumenical movement.
+
+[03:58:26] Malachi Martin:  
+Gotcha.
+
+[03:58:26] Caller 11 (Father Seraphim):  
+With the Balamand document accepting, basically was against uniatism, but-
+
+[03:58:32] Malachi Martin:  
+Yes.
+
+[03:58:32] Caller 11 (Father Seraphim):  
+A mutual acceptance of both the Roman Church and the Eastern Church of sacraments, both ways. And our Patriarch of Constantinople, as you well know, is trained at the Oriental Institute by the Jesuits in Rome.
+
+[03:58:46] Malachi Martin:  
+That's right.
+
+[03:58:47] Caller 11 (Father Seraphim):  
+I was wondering if you have any insight. Both he and Pope John Paul have both expressed their desire for the Church to unite the two, the two, as they say, called the two lungs of the body of Christ, to unite by the year 2000. What insight do you have in this?
+
+[03:59:04] Malachi Martin:  
+Well, I'll tell you, Father. I didn't get your name, Father. What?
+
+[03:59:07] Caller 11 (Father Seraphim):  
+Father Seraphim.
+
+[03:59:08] Malachi Martin:  
+Father Seraphim. Father Seraphim, I wish I had better news for you in this matter. I can tell you exactly where we stand in the matter.
+
+[03:59:17] Caller 11 (Father Seraphim):  
+Uh-huh.
+
+[03:59:18] Malachi Martin:  
+Both Bartholomew and Alexy of Moscow, but talking about Bartholomew as the head of the Constantinople Church, have both stressed that at the present moment there is no, there's nothing in sight, there's no union in sight, for the simple reason that basic questions are so outstanding that unless there was a miracle overnight, we have no solution to the problem of jurisdiction. There is great goodwill. There is no doubt about that. And I expect, Father Seraphim, that within a few years we will have general permission to communicate each other.
+
+[03:59:58] Caller 11 (Father Seraphim):  
+Uh-huh.
+
+[03:59:59] Malachi Martin:  
+I think we will have. De facto, at the present moment there are Greek Orthodox that share Catholic communion and Catholics that share Greek Orthodox communion, with the connivance and the agreement of local priests and local bishops too.
+
+[04:00:14] Caller 11 (Father Seraphim):  
+Right.
+
+[04:00:16] Malachi Martin:  
+That should be done, though, officially by the heads of Orthodoxy and the head of the Roman Catholic Church. We are pretty far from that, I think. Between you and me, Father Seraphim, I'd rather be realistic about it.
+
+[04:00:31] Caller 11 (Father Seraphim):  
+How does the Pope see the Balamand document, which effectively was against uniatism, but did accept on a unilateral basis, it did accept the validity of both churches and their sacraments?
+
+[04:00:45] Malachi Martin:  
+Oh, it did. And by the way, we didn't even need that document because we have always accepted the validity of Orthodox sacraments. My God! Well, for instance, when Greek Orthodox are dying and they have a Catholic spouse or a Catholic, I absolve them with the Greek priest. We both work together.
+
+[04:01:03] Art Bell:  
+Doctor?
+
+[04:01:04] Malachi Martin:  
+Yes.
+
+[04:01:04] Art Bell:  
+A layman's question for me, and we deal with this all the time on the air.
+
+[04:01:09] Malachi Martin:  
+Sure.
+
+[04:01:11] Art Bell:  
+Over all of human history, so many men have killed so many men in the name of their Creator.
+
+[04:01:19] Malachi Martin:  
+That's right, they have.
+
+[04:01:21] Art Bell:  
+We know that.
+
+[04:01:22] Malachi Martin:  
+We know that.
+
+[04:01:22] Art Bell:  
+We're just coming to this realization, but we still do it, you know, to a large degree.
+
+[04:01:30] Malachi Martin:  
+Yes, we do. We still do it, and it is an aberration. I mean, you had, for instance, in the First World War and the Second World War, you had the example of French chaplains, chaplains to the French armed forces, invoking God's grace for victory over the Germans, and you had on the German side, German chaplains invoking God's help for Germans over, trying to have victory over the French, you know.
+
+[04:01:58] Art Bell:  
+I mean, exactly.
+
+[04:02:00] Malachi Martin:  
+I mean, you know, it becomes at a certain stage ridiculous, and it's counterproductive. So this is a stage through which religions have gone, and I think they're now getting to the stage of saying it's all foolishness. There's no such thing as God sanctifying killing, or industrial slaughter.
+
+[04:02:27] Art Bell:  
+That's what I always thought, and I think that has moved many away from faith.
+
+[04:02:32] Malachi Martin:  
+It sure has, and it has disaffected many Catholics and many, many believers, both Jewish and Muslim and Christian and Catholic.
+
+[04:02:39] Art Bell:  
+All right.
+
+[04:02:40] Malachi Martin:  
+Disaffected them, and it's our own fault. It's our own fault. It's not God's fault.
+
+[04:02:47] Art Bell:  
+I suspect much, yes, indeed, I suspect much of what occurs on Earth is free will and all that.
+
+[04:02:52] Malachi Martin:  
+Sure.
+
+[04:02:53] Art Bell:  
+West of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
+
+[04:02:56] Caller 12 (Bob):  
+Yeah, good evening, Art. Good morning, I guess. Good morning, everybody. Bob from Pocatello.
+
+[04:03:01] Malachi Martin:  
+Bob.
+
+[04:03:02] Caller 12 (Bob):  
+Thank you. Yes, sir. Good morning, Father. Art, we thank you for getting some balance in your show and-
+
+[04:03:09] Art Bell:  
+Glad it pleases you. What is your question?
+
+[04:03:11] Caller 12 (Bob):  
+Well, yes. Father Malachi, thank you very much. I am not of your faith, but-
+
+[04:03:17] Malachi Martin:  
+That's all right. You believe in God.
+
+[04:03:19] Caller 12 (Bob):  
+Understood. And we, according to Scripture, give thanks for the good works of all men. And-
+
+[04:03:25] Malachi Martin:  
+Sure, agreed.
+
+[04:03:27] Caller 12 (Bob):  
+Do you feel that essentially that people- I know I got a book written by a man named Courtney Brown, which-
+
+[04:03:38] Malachi Martin:  
+Yes.
+
+[04:03:38] Caller 12 (Bob):  
+Who was a guest on Art's show, and read it. And in that book, I- The question is this, and let me throw the question out before I give the background. Are people sometimes deceived in believing they are following truth and light when they might not be? And let me give you, for instance, in that book, he said that the good spirit that he thought was Christ was a translucent being, but at the same time he said the purpose of his visitation to this man was to write the book, and at the same time he renounced the time of Christ in there, the time or the name of Jesus. And I wonder if you could expand on that as to why the name of Jesus. There's no other name under heaven wherein mankind might be glorified.
+
+[04:04:29] Malachi Martin:  
+Yeah. Well, I'll tell you, the only thing is that Christianity holds there was one Savior. His name was Jesus. He was born in Nazareth. He died in Calvary, and he was the Son of God, and that in his name all men can be saved, all men and women can be saved, to be expanded as we moderners are now. Although all men- But the point is that that's the essence of Christianity, and there's no other name. There's no other name given to us as that of a Savior, the universal Savior, who is God and man. About as much light as I can shed on it.
+
+[04:05:16] Art Bell:  
+Question that has always bothered me, and maybe you can answer it. If I understand correctly, a child that is not a Christian, who becomes an adult and dies without Christianity, may not go to heaven.
+
+[04:05:33] Malachi Martin:  
+May not. May well go to heaven too. It all depends on the child's will, what he or she does with her will. Put it like this, not crudely, but put it as bluntly as possible, Art. If a good Muslim, or a good Jew, or a good Mormon, or a good Buddhist lives their life according to their lights as best they can, if they really avoid sin, then they can get the grace of going to heaven, but that grace comes to them through Jesus, even though they don't know him. So no, they're not excluded from heaven.
+
+[04:06:24] Art Bell:  
+It may be that answers the question I long had. I always was under the impression that if one is not baptized-
+
+[04:06:34] Malachi Martin:  
+Can't go to heaven. No, that's not so.
+
+[04:06:36] Art Bell:  
+It's not so?
+
+[04:06:36] Malachi Martin:  
+That's not so. The equivalent of baptism, the cleansing of sin, and therefore the being pleasing to God, can take place through the grace of Christ.
+
+[04:06:47] Art Bell:  
+There are many paths.
+
+[04:06:49] Malachi Martin:  
+There are many paths. The only thing is that it's difficult to avoid sin. It's difficult to be a good man, a good woman. It's difficult. The grace of God is necessary. And how many men and women achieve that? God only knows. But they're not excluded from heaven just by not being Christians. They can get the grace of Christ by living their lives as they should.
+
+[04:07:14] Art Bell:  
+All right, that's a good answer. East of the Rockies, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:07:19] Caller 13:  
+Good morning, Art and Father Martin.
+
+[04:07:21] Malachi Martin:  
+Good morning, sir.
+
+[04:07:24] Caller 13:  
+First of all, I'd like to say what, that a man like you that- Oh, I'm sorry. I was just trying to be complimentary.
+
+[04:07:36] Art Bell:  
+Where are you, sir?
+
+[04:07:37] Caller 13:  
+I am calling from Valparaiso, Indiana.
+
+[04:07:39] Art Bell:  
+All right, I presume-
+
+[04:07:40] Malachi Martin:  
+Oh, Valparaiso.
+
+[04:07:41] Art Bell:  
+You have a question.
+
+[04:07:42] Caller 13:  
+Yes, I've had a problem since I was a child, and it has to do with what I consider in the harassment category.
+
+[04:07:50] Malachi Martin:  
+Yes.
+
+[04:07:51] Caller 13:  
+They seem to be wolf spirits, and-
+
+[04:07:57] Malachi Martin:  
+Yes.
+
+[04:07:58] Caller 13:  
+And I'm wondering if you have any type familiarity with these type of things. I've had a recent experience, but I can spare you that if you don't have a lot of time.
+
+[04:08:09] Malachi Martin:  
+Well, that depends on Art, really. He's the boss of the time here. But I'll tell you something. This is not an unknown thing. You're not telling me anything new.
+
+[04:08:18] Caller 13:  
+Okay.
+
+[04:08:19] Malachi Martin:  
+And it can be dealt with.
+
+[04:08:21] Art Bell:  
+A wolf spirit. What does that mean, Doctor?
+
+[04:08:24] Malachi Martin:  
+Well, it means that some demon is taking the form of a wolf. That's all it means.
+
+[04:08:32] Caller 13:  
+Is that all it means?
+
+[04:08:33] Malachi Martin:  
+Oh yes, they take the form of wolves or of dogs or snakes.
+
+[04:08:39] Caller 13:  
+When I was a child, I used to watch The Late Late Show, and I was very frightened by, like, Wolf Man movies and things like that. Do they take advantage of fears like those?
+
+[04:08:49] Malachi Martin:  
+Of course they do. But there must have been some- I don't know your history, so we haven't the time. But there must be something in your background, either generational or your parents or yourself.
+
+[04:09:01] Caller 13:  
+I am half French.
+
+[04:09:02] Malachi Martin:  
+Aha! Well, that's still- Les Français sont aussi bien, tu sais.
+
+[04:09:09] Caller 13:  
+One quick thing: a person that claimed to be a seer had said that there was a person that was with me, and when I was at the place that she had said that, there was nobody with me. And they said, she said that this was a large person. Could that have been a guardian angel? And that's the only other question that I have.
+
+[04:09:28] Malachi Martin:  
+It could have been a guardian angel, but by this time the guardian angel should have announced himself.
+
+[04:09:33] Art Bell:  
+Is fear an open door?
+
+[04:09:35] Malachi Martin:  
+Is what?
+
+[04:09:36] Art Bell:  
+Is fear-
+
+[04:09:37] Malachi Martin:  
+Yes, it is.
+
+[04:09:37] Art Bell:  
+An open door?
+
+[04:09:38] Malachi Martin:  
+It is an open door.
+
+[04:09:39] Art Bell:  
+Surely you cannot go into a room to perform an exorcism with fear that overcomes your ability to deal with the fight ahead.
+
+[04:09:48] Malachi Martin:  
+No, you cannot, Art. You're absolutely right. You can't. Fear does open a door. It doesn't open a window. It makes you vulnerable. That's why I said that you can measure your love of God and trust in God by the amount of fear in your heart.
+
+[04:10:01] Art Bell:  
+It's a lot like going into battle as a soldier, isn't it?
+
+[04:10:04] Malachi Martin:  
+It is.
+
+[04:10:05] Art Bell:  
+You cannot, as a soldier, be paralyzed with fear.
+
+[04:10:07] Malachi Martin:  
+No.
+
+[04:10:07] Art Bell:  
+If you do, you're going to be taken down.
+
+[04:10:09] Malachi Martin:  
+You can't fight. You're not going to fight. You'll be taken down.
+
+[04:10:12] Art Bell:  
+All right, Doctor, stand by. We'll be right back to you. You've done very well.
+
+[04:11:22] Art Bell:  
+Good morning, everybody. My guest is Dr. Malachi Martin.
+
+[04:11:38] Art Bell:  
+Now to my guest, Dr. Malachi Martin, in Manhattan, where I suspect the sun is probably beginning to come up.
+
+[04:11:46] Malachi Martin:  
+Well, it's not quite up yet. There's a little bit of rain and rain clouds here.
+
+[04:11:51] Art Bell:  
+I see.
+
+[04:11:52] Malachi Martin:  
+But it's still a good morning, though.
+
+[04:11:54] Art Bell:  
+It's not one of the three-
+
+[04:11:56] Malachi Martin:  
+Not one of the three days of darkness somewhere.
+
+[04:11:58] Art Bell:  
+No, no, no.
+
+[04:11:58] Malachi Martin:  
+It's just good old American rain, you know. And it's probably the tail end of some hurricane or something out in the Atlantic.
+
+[04:12:06] Art Bell:  
+All right.
+
+[04:12:09] Malachi Martin:  
+It's still- Life is good.
+
+[04:12:10] Art Bell:  
+Life is good. Life is great, Doctor. A couple of fax questions. Do possessed people tend to cluster together or associate with each other?
+
+[04:12:20] Malachi Martin:  
+Yes, they do.
+
+[04:12:22] Art Bell:  
+Are there people in high government positions, such as mayors, councilmen, even presidents, national leaders, in your view, who are possessed?
+
+[04:12:33] Malachi Martin:  
+I have known leaders, without saying at what level, municipal, state, or federal, who I have known who are possessed. Yes, I don't say which country even, but yes, certainly.
+
+[04:12:48] Art Bell:  
+Are there things, Father, that in the course of an exorcism have occurred that you would not ever talk about publicly?
+
+[04:13:00] Malachi Martin:  
+Yes, there are. There are things connected with somebody's personal shame. Things that are very derogatory to a country or a race, and then a third category of things, which are forms of blasphemy, and that hurt you to know.
+
+[04:13:30] Art Bell:  
+That hurt you to know.
+
+[04:13:31] Malachi Martin:  
+Even to know it hurts you. Yeah.
+
+[04:13:34] Art Bell:  
+I understand.
+
+[04:13:35] Malachi Martin:  
+Yeah, it hurts you to know it. So I just- No, I wouldn't tell anybody.
+
+[04:13:41] Art Bell:  
+First time caller line, you're on the air with Dr. Martin. Hello.
+
+[04:13:44] Caller 14:  
+Yes, hello.
+
+[04:13:46] Art Bell:  
+Where are you, please?
+
+[04:13:47] Caller 14:  
+From Tujunga, Reverie, California.
+
+[04:13:50] Art Bell:  
+Yes.
+
+[04:13:50] Caller 14:  
+Okay. Good morning, Doctor.
+
+[04:13:52] Malachi Martin:  
+Good morning.
+
+[04:13:52] Caller 14:  
+Good morning, Art.
+
+[04:13:53] Art Bell:  
+Yes.
+
+[04:13:53] Caller 14:  
+Good morning to the world, really.
+
+[04:13:56] Malachi Martin:  
+That's right.
+
+[04:13:58] Caller 14:  
+I'm wondering whether or not a person can be possessed, first part of this question, and not have any fear. Does that mean it's a complete-
+
+[04:14:08] Malachi Martin:  
+Not have any fear?
+
+[04:14:10] Caller 14:  
+Fear.
+
+[04:14:11] Malachi Martin:  
+Not have any fear of what?
+
+[04:14:11] Caller 14:  
+Of anything. Of virtually feeling that from the earliest days of my recollection, my walk onto one side of the hill or the other has allowed me to experience something that I've always had a notion that may be playing with the dark side.
+
+[04:14:34] Malachi Martin:  
+Yeah.
+
+[04:14:36] Caller 14:  
+But I wonder if it's possible to have a possession by, as you say, one generation to the next, with a spirit or a demon that has to be not considered really that malevolent. Someone more like-
+
+[04:14:55] Malachi Martin:  
+Well, you may not consider it so.
+
+[04:14:57] Art Bell:  
+The question is, can you be possessed and be, in effect, comfortable with that? Is that your question?
+
+[04:15:02] Caller 14:  
+Yes, something like if my family went back to the Borgias.
+
+[04:15:06] Art Bell:  
+All right.
+
+[04:15:07] Malachi Martin:  
+Those who are perfectly possessed are quite comfortable and don't want to change.
+
+[04:15:11] Caller 14:  
+You can-
+
+[04:15:12] Malachi Martin:  
+Very comfortable.
+
+[04:15:13] Caller 14:  
+You can have four children and love your children?
+
+[04:15:15] Malachi Martin:  
+Oh yes! Oh yes! Oh yes! Oh yes!
+
+[04:15:18] Art Bell:  
+And love those things in life? Certainly, yes.
+
+[04:15:19] Malachi Martin:  
+Yes, but you will hand on something.
+
+[04:15:25] Caller 14:  
+Hmm.
+
+[04:15:26] Malachi Martin:  
+Because look, my friend, I will probably never have the pleasure of meeting you. But I know this much, that if we were to meet, if you meet anybody, if you have some interchange with anybody, even on the telephone, even by this radio satellite that is linking us now, you modify the person morally. You've modified me already, and I've modified you. And Art has modified me, and I've modified you. There's always- We human beings are not machines. We receive indelible impressions from each other, even at a distance, and therefore you influence everybody according to the good or the bad in you. And therefore you can't simply say that, "I can have four children and love them." He says, "You can, but you're going to give them something that you wouldn't give them if you weren't possessed." You understand?
+
+[04:16:19] Art Bell:  
+You understand exactly what you're being told, don't you, caller?
+
+[04:16:22] Caller 14:  
+Yes, yes, I do. But Doctor-
+
+[04:16:24] Malachi Martin:  
+Yes?
+
+[04:16:24] Caller 14:  
+Do you sense? Do you go by sense or do you go by-
+
+[04:16:30] Art Bell:  
+A knowing?
+
+[04:16:30] Caller 14:  
+Something that you feel, that you know or understand?
+
+[04:16:33] Art Bell:  
+It's a knowing, caller. That's not a hard answer.
+
+[04:16:35] Malachi Martin:  
+It's a knowing.
+
+[04:16:36] Art Bell:  
+All right. I would say to that person, just being a layman, seek somebody out, eh?
+
+[04:16:45] Malachi Martin:  
+That's right. That's right, I would.
+
+[04:16:47] Art Bell:  
+Wildcard line, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:16:50] Caller 15:  
+Yes, is it myself?
+
+[04:16:52] Art Bell:  
+That's you.
+
+[04:16:53] Caller 15:  
+Okay.
+
+[04:16:53] Art Bell:  
+Where are you, sir?
+
+[04:16:54] Caller 15:  
+I'm in Wenatchee, Washington.
+
+[04:16:55] Art Bell:  
+All right.
+
+[04:16:56] Caller 15:  
+And I had a question, but I just was kind of really thrown off by something. Father Malachi, is it?
+
+[04:17:04] Art Bell:  
+Yes.
+
+[04:17:04] Malachi Martin:  
+Yes.
+
+[04:17:04] Caller 15:  
+Can't pronounce it right. When you're talking about there are many roads to salvation-
+
+[04:17:11] Malachi Martin:  
+Yes.
+
+[04:17:11] Caller 15:  
+Am I interpreting that right?
+
+[04:17:13] Malachi Martin:  
+No, I didn't say that. There's only one Savior.
+
+[04:17:16] Caller 15:  
+I believe Art said that.
+
+[04:17:16] Malachi Martin:  
+And one salvation.
+
+[04:17:18] Caller 15:  
+Actually, I think Art said it.
+
+[04:17:20] Art Bell:  
+Well, we were talking about people not of the Christian faith, and I said there may be many paths.
+
+[04:17:25] Caller 15:  
+Many paths.
+
+[04:17:26] Art Bell:  
+But really, there is only one. It's just that it is possible, and the discussion was centering around whether it's possible for somebody not of the Christian faith to be saved, to go to heaven, as we all would wish. And the answer was yes.
+
+[04:17:39] Malachi Martin:  
+The answer is yes.
+
+[04:17:40] Art Bell:  
+In the way you live your life.
+
+[04:17:41] Malachi Martin:  
+And the mechanism itself, which-
+
+[04:17:42] Caller 15:  
+A Scripture reference that I might look at, or-
+
+[04:17:46] Malachi Martin:  
+I beg your pardon?
+
+[04:17:47] Caller 15:  
+Are you basing that on a Scripture reference?
+
+[04:17:50] Malachi Martin:  
+No, I'm not basing it on a Scripture reference because Scripture doesn't contain all the truth I need.
+
+[04:17:54] Caller 15:  
+Okay.
+
+[04:17:55] Malachi Martin:  
+I'm basing it on the teaching of the Church.
+
+[04:17:57] Caller 15:  
+Of the Catholic Church.
+
+[04:17:59] Malachi Martin:  
+Of the Catholic Church, yes. I'm a Catholic priest.
+
+[04:18:01] Caller 15:  
+Right. I just wanted to clarify that. I was thrown off, and I thought, and you know, if there's something- I mean, I don't mind you believing whatever you want. No problem at all.
+
+[04:18:09] Malachi Martin:  
+Well, you should. You should really mind what I believe. I really mind what you believe too. I want you to believe the truth, and I want you to want me to believe the truth.
+
+[04:18:16] Caller 15:  
+Well, I guess maybe I- Yeah, well, whatever.
+
+[04:18:19] Malachi Martin:  
+No, you're not indifferent to my salvation. I'm not indifferent to your salvation. I want you to be saved, and you want me to be saved.
+
+[04:18:25] Caller 15:  
+Oh, sure. Yeah, because hell's a nasty place.
+
+[04:18:26] Malachi Martin:  
+So, you know, I can't be feckless and say, "Oh, do what you like, believe what you like." No, no, no, no. I want you to believe the truth. I said that with great love.
+
+[04:18:34] Art Bell:  
+Yeah, I didn't want to mislead anybody. When I said many paths, I meant for many people-
+
+[04:18:39] Malachi Martin:  
+That's right.
+
+[04:18:40] Art Bell:  
+Around the world, there are- It is possible to achieve salvation without necessarily-
+
+[04:18:45] Malachi Martin:  
+Formally a Christian.
+
+[04:18:46] Art Bell:  
+Thank you. Yes. East of the Rockies, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:18:51] Caller 16:  
+Yeah.
+
+[04:18:51] Art Bell:  
+I can barely hear you, ma'am. Where are you?
+
+[04:18:53] Caller 16:  
+Wisconsin.
+
+[04:18:54] Art Bell:  
+Wisconsin, right?
+
+[04:18:55] Caller 16:  
+Wisconsin.
+
+[04:18:55] Art Bell:  
+Good.
+
+[04:18:56] Caller 16:  
+Yeah, I was wondering if, you know, like if you talk to people about God and they get meaner, what does that mean?
+
+[04:19:08] Art Bell:  
+All right. If you talk to people about God and they get meaner or they get angry, what does that mean?
+
+[04:19:14] Malachi Martin:  
+It does happen, all right. Sometimes it depends on the person, though. Sometimes people may think you're just preaching at them, and they get angry. They don't want to be preached at. Others, because they don't believe in God, and they've shooed away from it, and they don't want to be reminded of it. It can be, there can be various reasons why they get mean, and they shouldn't be mean. They should not get mean.
+
+[04:19:37] Art Bell:  
+If there is a particularly violent reaction, then it might have more meaning, might it?
+
+[04:19:42] Malachi Martin:  
+That's right. It might have that. Yes, it would if it is a particularly violent reaction. And as a Catholic, I often met that in my youth, when there was much more prejudice against Catholics. I'd get a very violent reaction from people, but people are funny, you know.
+
+[04:20:01] Art Bell:  
+Oh, they are. There was a TV show named that, I think.
+
+[04:20:04] Malachi Martin:  
+Yes.
+
+[04:20:04] Art Bell:  
+West of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
+
+[04:20:08] Caller 17:  
+Hello.
+
+[04:20:09] Art Bell:  
+Hello.
+
+[04:20:09] Malachi Martin:  
+Hello.
+
+[04:20:09] Caller 17:  
+Hello, Doctor and Art.
+
+[04:20:11] Malachi Martin:  
+Yes.
+
+[04:20:11] Art Bell:  
+Yes. Where are you, ma'am?
+
+[04:20:12] Caller 17:  
+I'm in Southern California.
+
+[04:20:14] Art Bell:  
+Okay.
+
+[04:20:14] Malachi Martin:  
+Mm-hmm.
+
+[04:20:16] Caller 17:  
+My question is, excuse me, what are your thoughts about multiple personality disorder?
+
+[04:20:23] Malachi Martin:  
+MPDs, as we call them.
+
+[04:20:24] Caller 17:  
+Yes.
+
+[04:20:25] Malachi Martin:  
+I'll tell you, the experience I've had working with psychiatrists is that the cases we've come across, over 50 percent are not what's traditionally called MPDs. They are a question of multiple demonic possession.
+
+[04:20:43] Caller 17:  
+And how would that be determined, which-
+
+[04:20:45] Malachi Martin:  
+Only by exorcism, by trying exorcism. I'll give you one case, concrete case. I'll do it fast, Art. Okay, it's a woman, grandmother, engaged in certain rites, Satanist rites, affecting the life of her grandchild and her own daughter, and doing it in the name of Isabel, one of the personalities, and then suddenly switching to Hilda, and so on, multiple personality. But we decided that it was too Satanist in its tone, and we should try exorcism. And having tried exorcism, we found there were- She was possessed. She entertained these demons.
+
+[04:21:33] Art Bell:  
+Oh my.
+
+[04:21:34] Malachi Martin:  
+Yeah.
+
+[04:21:35] Art Bell:  
+Doctor, is Satanism growing?
+
+[04:21:40] Malachi Martin:  
+Put it like this: the incidence of Satanism, both the clergy and the police find, is, seems to be on the increase.
+
+[04:21:52] Art Bell:  
+Yes.
+
+[04:21:53] Malachi Martin:  
+Seems to be.
+
+[04:21:54] Art Bell:  
+Yes.
+
+[04:21:54] Malachi Martin:  
+Very hard to know. It seems to be. Is it that it's becoming more open, more flaunting? We don't know, but certainly the incidents are much more, much more frequent nowadays. And you never know. It's very hard to know.
+
+[04:22:13] Art Bell:  
+You put that together with an 800 percent increase in the Northeast, where you are, in exorcisms.
+
+[04:22:19] Malachi Martin:  
+Yes, there does seem there's a special influence. Now I should, but it's not relevant, perhaps, but I should tell you the attitude of the Roman Catholic Church for a long time has been that this is especially- It's a time of history, specially, in which Satan, Lucifer, has special liberty, which will end with the year 2000. But it's a part of inner Catholic lore, that.
+
+[04:22:47] Art Bell:  
+East of the Rockies, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:22:51] Caller 18 (Betty):  
+Yes, this is Betty in Kansas City.
+
+[04:22:53] Art Bell:  
+Hello, Betty.
+
+[04:22:54] Caller 18 (Betty):  
+Hi, Doctor. Did I not understand you to say earlier in the program that many of the young priests nowadays don't believe in a hell?
+
+[04:23:03] Malachi Martin:  
+That's right.
+
+[04:23:04] Caller 18 (Betty):  
+You know, I am the wife of a Baptist preacher, and for years now we have, my husband and I have had the theory that so many times we hear the love of God preached, but there's no, the old-fashioned hellfire and brimstone.
+
+[04:23:20] Malachi Martin:  
+I know, that's gone, and from Catholic pulpits.
+
+[04:23:23] Caller 18 (Betty):  
+Yes. That's why we're in such trouble today.
+
+[04:23:25] Malachi Martin:  
+I know it is. I agree with you, ma'am.
+
+[04:23:27] Caller 18 (Betty):  
+Yes.
+
+[04:23:28] Art Bell:  
+Doctor, it's real, isn't it?
+
+[04:23:30] Malachi Martin:  
+It's as real as the nose on your face, Art, and it's not as beautiful as your nose. But just to make a joke to relieve the tension, because I shouldn't be making physical references, but it is an expression in Ireland where I grew up.
+
+[04:23:45] Art Bell:  
+And my nose is an open target. Don't worry about it.
+
+[04:23:48] Malachi Martin:  
+No, it's just, it's like "as plain as the nose in your face." It's a famous phrase in Ireland. They're all saying it. It's as plain as the nose in your face. But he-
+
+[04:23:55] Art Bell:  
+Of course.
+
+[04:23:56] Malachi Martin:  
+But yes, it's real. It's real. It's too real for words, and it's very, very off-putting. I don't want to end up there.
+
+[04:24:09] Art Bell:  
+Well, you know, I've received, I haven't read them all, but I've received a lot of, well, not a lot, a few angry, very angry faxes.
+
+[04:24:19] Malachi Martin:  
+I'm sure you have.
+
+[04:24:20] Art Bell:  
+"How dare you, Art, expose the audience to this old-fashioned, put the fear of God in 'em, hell and fire and brimstone?" You know, people very angry.
+
+[04:24:30] Malachi Martin:  
+Oh, they are. I know they're very angry. And as I say, my reading of the really, really, really angry ones is that this disturbs their way of life. This manifests a weakness. This tells the truth about the way they live, and they don't like to be reminded of it.
+
+[04:24:51] Art Bell:  
+Enough said. West of the Rockies, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:24:55] Caller 19:  
+Morning, Art.
+
+[04:24:56] Art Bell:  
+Good morning, sir. Where are you?
+
+[04:24:58] Caller 19:  
+Kentucky.
+
+[04:24:58] Art Bell:  
+All right.
+
+[04:24:59] Caller 19:  
+Got one real quick question.
+
+[04:25:01] Malachi Martin:  
+Yes.
+
+[04:25:01] Caller 19:  
+For Dr. Malachi. Would you please make some kind of comment or explanation about the Witch of Endor and Saul and Samuel?
+
+[04:25:09] Malachi Martin:  
+There's no doubt about it that the function of the Witch of Endor was what we would say is a channeler, if you know what channeling is nowadays.
+
+[04:25:18] Caller 19:  
+Oh yes.
+
+[04:25:19] Malachi Martin:  
+That's what she was doing, and she was used by Satan to give Saul a sense of despair so that he could commit, so that he finally did commit suicide the following day instead of trusting God.
+
+[04:25:36] Art Bell:  
+When you speak of channeling, there are many means of channeling. Isn't the Ouija board just another channeling avenue?
+
+[04:25:43] Malachi Martin:  
+Of course, of course, that's what it is.
+
+[04:25:46] Art Bell:  
+First time caller line, you're on the air with Dr. Malachi Martin. Hi.
+
+[04:25:50] Caller 20 (Billy):  
+Yes, Art. Good morning.
+
+[04:25:51] Art Bell:  
+Good morning. Where are you?
+
+[04:25:53] Caller 20 (Billy):  
+I'm in Memphis, Tennessee. This is Billy.
+
+[04:25:55] Art Bell:  
+Hi, Billy.
+
+[04:25:56] Caller 20 (Billy):  
+Doctor, I'm quoting from Mark 16. This will be a familiar passage to you. "And he said to them, Go ye into all the world and preach the gospel to every creature. He that believeth and is baptized shall be saved. He that believeth not shall be damned."
+
+[04:26:06] Malachi Martin:  
+That's right.
+
+[04:26:07] Caller 20 (Billy):  
+"And these signs shall follow them that believe. In my name shall they cast out devils."
+
+[04:26:11] Malachi Martin:  
+Yes.
+
+[04:26:12] Caller 20 (Billy):  
+He just said that the requirement there is to believe, cast out devils. Where do you, what do you base your premise on that you have to be of special authority to cast out devils?
+
+[04:26:25] Malachi Martin:  
+I'm not saying that you have to be that. We've just had a man talking to us about an hour ago who has no special authority of any church, but he does cast out devils, he says, and there's no reason to disbelieve him. And I've known the singular case of one or two men and women who were able to do it, but they're very rare. In my church, the habit has been for a long time, for about 1,400 years, to do it under the authority of a bishop, because the bishop does represent Christ.
+
+[04:26:59] Art Bell:  
+Put it this way, Doctor: as a normal course of events, you would not ask your auto mechanic to perform brain surgery.
+
+[04:27:05] Malachi Martin:  
+That's right. Thank you, Art. That's exactly it.
+
+[04:27:09] Art Bell:  
+All right, east of the Rockies, you're on the air with Dr. Malachi Martin. Hello.
+
+[04:27:13] Caller 21 (Scott):  
+Yes, this is Scott from Wichita.
+
+[04:27:16] Art Bell:  
+Yes, Scott.
+
+[04:27:16] Caller 21 (Scott):  
+Yes, I've got a question I'd like to ask the Father there, please.
+
+[04:27:22] Malachi Martin:  
+Yes.
+
+[04:27:24] Caller 21 (Scott):  
+The Pope that we have now-
+
+[04:27:27] Malachi Martin:  
+Yeah.
+
+[04:27:27] Caller 21 (Scott):  
+Is there any comment that he has made on the one that is to be his predecessor? In other words, is he uncomfortable with the next Pope? And then after he answers that, I got another question.
+
+[04:27:44] Malachi Martin:  
+Well, I doubt if he knows who the next Pope is, so he couldn't be uncomfortable with him. You know what I mean? He doesn't- I doubt if he knows who the next Pope is.
+
+[04:27:58] Caller 21 (Scott):  
+Okay. One other real quick question, sir, please. A very good friend of mine here that lives in the same building that I do. We talk about what you've been talking about this evening or this morning, rather.
+
+[04:28:14] Malachi Martin:  
+Yes.
+
+[04:28:15] Caller 21 (Scott):  
+There is two particular demons that I don't know what the names of them are, but he has stated that he has seen one that attacked his wife-
+
+[04:28:28] Art Bell:  
+Very quickly, caller, we're-
+
+[04:28:30] Caller 21 (Scott):  
+In a sexual manner.
+
+[04:28:31] Malachi Martin:  
+Yes.
+
+[04:28:32] Caller 21 (Scott):  
+There is one for men and then one for women. What are those names, please?
+
+[04:28:37] Malachi Martin:  
+I don't know. I don't know. There is- I only know the name of two demons. One is Lucifer, the other is Satan. They are distinct demons.
+
+[04:28:46] Art Bell:  
+Doctor, we're coming to the end of the program. It has been incredible.
+
+[04:28:51] Malachi Martin:  
+I want to thank you very much for having me.
+
+[04:28:53] Art Bell:  
+I want to thank you very much for being here. It has been absolutely incredible, and perhaps one day we will do it again. If not, this will certainly stand as the definitive program we've ever done on this subject.
+
+[04:29:05] Malachi Martin:  
+Art, I tell you, all you've got to do is to call me and tell me, and I will come to you. I'll do your show again, again and again and again. It's too much of a privilege to expect it, but I will do it whenever you ask.
+
+[04:29:17] Art Bell:  
+Thank you, my friend, and have a good rest.
+
+[04:29:19] Malachi Martin:  
+God bless you.
+
+[04:29:20] Art Bell:  
+Take care. Dr. Malachi Martin. I'll tell you this. I'm sure it is a very, very draining experience to do an exorcism. It's also somewhat draining to talk about it and to grasp over a period of time these concepts and ideas. Very interesting. So I want to thank you all. I'm sorry that we are out of time.
