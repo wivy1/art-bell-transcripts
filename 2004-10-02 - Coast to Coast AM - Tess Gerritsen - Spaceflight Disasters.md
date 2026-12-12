@@ -967,10 +967,13 @@ That's right, and you know that's part of the reason I think we really do need a
 Well, I'm going to fall back on your book again a little bit to sort of ask this again. Are you really certain that in every case? I mean, there are all these cultures that are sent up to the space station that the astronauts themselves are not just keepers of some of them without knowing everything that's possible.
 
 [01:20:55] Tess Gerritsen:  
-You know, when I wrote that book, I was looking at payloads and how they are delivered to
+You know, when I wrote that book, I was looking at payloads and how they are delivered
+
+[01:21:01] Art Bell:  
+Yes.
 
 [01:21:02] Tess Gerritsen:  
-NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA. But when they are delivered to the launch site, [passage omitted] And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, " Is this possible?" And they said, " Yeah, that's kind of a little loophole there. We hadn't thought about."
+Um, to NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA. But when they are delivered to the launch site, [passage omitted] And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, " Is this possible?" And they said, " Yeah, that's kind of a little loophole there. We hadn't thought about."
 
 [01:21:36] Art Bell:  
 Oh, you're kidding?
@@ -1813,11 +1816,8 @@ That's evolution.
 [02:09:18] Art Bell:  
 All right, stay right there, doctor. That's the kind of evolution that could devolve the human population. That's what we were just talking about. Tess Gerritsen, Doctor Tess Gerritsen is my guest. I'm Art Bell from the High Desert in the middle of the night where we do our work.
 
-[02:11:13] Unknown Speaker 3:  
-At us,
-
-[02:11:14] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[02:11:27] Ross Mitchell:  
+To talk with Art Bell, call the Wildcard line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:08] Art Bell:  
 Indeed, and my guest, Dr. Tess Gerritsen. You know, as a child, she dissected snakes and collected buckets full of lizards to study, and who knows what all else. And that was as a child. Then, of course, she became a full doctor. In fact, let's see, Phi Beta Kappa, University of Stanford. You get the idea, right? But she's kind of a interesting gal because she has a is it a macabre side or a interest in real medical terror. That's the right word. Medical terror. Interesting gal, and she'll be right back. And of course, we're going to go to the phone. So stay right there. Are you okay? Let's say that Gravity is a guy's book for a second. I'm technical enough. You all know me on the techie side, big time, right? And in the Air Force, I was in medicine. You'll recall, and so I found her book just absolutely accurate. I mean, just accurate here, accurate there, accurate all the way through. Sure, a guy's kind of book, I guess, but you know, and I was surprised. And here, a woman wrote it. So, how did you write a guy's book?
