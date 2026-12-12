@@ -5,13 +5,13 @@
 **Topics:** Chupacabras and UFOs, Militia standoff and gun control, Open Lines  
 
 [00:00:55] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and good morning across all these many time zones, from the Tahitian and Hawaiian Islands, all the way east across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. Well, well, well, we're going to get lots of trouble tonight, I suppose. I've got a lot of neat guests coming up, and I just have a surprise guest for you tonight. Subject: Chupacabra, and I've got a million texts and emails here, dear Art. We saw a report about the goat sucker or chupacabra on our local NBC Channel Four news today out of Los Angeles. The news anchors Ken and Barbie did not seem amused. Looks like some fairly serious stuff. See you on the radio. Regards, Bill. Or here we go again. Right now, 6:20 p.m. CBS affiliate channel two. There is a long report about the chupacabras, saying that there have been accounts all over the outskirts of Los Angeles now where dead animals like chickens and rabbits have been showing up by the dozens with two puncture marks in various parts of their bodies. No blood on the ground. In fact, no blood. No signs of struggle. My skin is crawling. This is getting a little too close to home. That's from an archaeologist in Los Angeles. Or Art just got done watching the six o'clock news on Channel Two. CBS did a long-term segment on Chupacabra or the Goat Sucker. They showed dead goat, chickens, other various animals. This story from Mexico City. Reuters: A giant bat-like creature is terrorizing a village in a northern Mexican state where goats are found dead daily, with their blood sucked dry. Poor farmers from a village there have formed night-time vigilante squads to track down the flying beast that has been dubbed the Goatsucker. We are telling people to keep the women and children locked up and inside at night. This is real. There's something out there. It may be very old. It may be very new. I really couldn't tell you, but I can just tell you that it certainly is out there. So, coming up in just a couple of moments, a few moments, I've got Hector or Tito, as you wish, Armstrong, who is from Puerto Rico. He just happens to be the guy who operates the chupacabra. web page on the internet also happens to be studying this whole thing. is at Princeton University in New Jersey and is as much of an expert as you're going to find these days on Chupacabra, which is some kind of horrible new animal. Here, somehow, unimaginably, either something new, something from somebody's lab, something created, or something that has come through the veils, the openings to elsewhere. We don't know. But we're going to talk about it. And by the way, that is the very topic that is going to be discussed on America Online's Periscope in their Periscope area. If you'd like to join in on the discussion, here's how you do it: You get on America Online quick as you can because it will fill quickly. Matter of fact, I better get on quickly or there won't be room for me. And then you go, you go to Keyword on AOL. Just click on Keyword and enter the word Periscope, P-A-R-A-S-C-O-P-E, Periscope. And then the chat area called the Grassy Knoll. Grassy Knoll. Grassy Knoll. What a what a name for a chat area. yesterday, by the way, resulted in the first cloning of that chat room. So many people in there, it automatically cloned itself. So I would hurry and get in there. The discussion will be, no doubt, about chupacabra, this creature that is now all over our news. First in Puerto Rico, then Mexico, then South America, Central America, Mexico, and now chupacabra looks as though it has landed right here in the good old USA. So in just a moment, we're going to go all the way to Princeton University, and we're going to talk to Hector Armstrong, who is from Puerto Rico and knows about the chupacabra? And by the way, if you want to go up to my webpage, there is a link to Hector's chupacabra page, and you can read all about the chupacabra and see a drawing of it. Ugly, ugly sucker that it is. To Princeton University in New Jersey, we go, and to Hector or Tito Armstrong. Hector, welcome to the program. Thank
+From the High Desert and the Great American Southwest, I bid you all good evening and good morning across all these many time zones, from the Tahitian and Hawaiian Islands, all the way east across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. Well, well, well, we're going to get lots of trouble tonight, I suppose. I've got a lot of neat guests coming up, and I just have a surprise guest for you tonight. Subject: Chupacabra, and I've got a million texts and emails here, dear Art. We saw a report about the goat sucker or chupacabra on our local NBC Channel Four news today out of Los Angeles. The news anchors Ken and Barbie did not seem amused. Looks like some fairly serious stuff. See you on the radio. Regards, Bill. Or here we go again. Right now, 6:20 p.m. CBS affiliate channel two. There is a long report about the chupacabras, saying that there have been accounts all over the outskirts of Los Angeles now where dead animals like chickens and rabbits have been showing up by the dozens with two puncture marks in various parts of their bodies. No blood on the ground. In fact, no blood. No signs of struggle. My skin is crawling. This is getting a little too close to home. That's from an archaeologist in Los Angeles. Or Art just got done watching the six o'clock news on Channel Two. CBS did a long-term segment on Chupacabra or the Goat Sucker. They showed dead goat, chickens, other various animals. This story from Mexico City. Reuters: A giant bat-like creature is terrorizing a village in a northern Mexican state where goats are found dead daily, with their blood sucked dry. Poor farmers from a village there have formed night-time vigilante squads to track down the flying beast that has been dubbed the Goatsucker. We are telling people to keep the women and children locked up and inside at night. This is real. There's something out there. It may be very old. It may be very new. I really couldn't tell you, but I can just tell you that it certainly is out there. So, coming up in just a couple of moments, a few moments, I've got Hector or Tito, as you wish, Armstrong, who is from Puerto Rico. He just happens to be the guy who operates the chupacabra. web page on the internet also happens to be studying this whole thing. is at Princeton University in New Jersey and is as much of an expert as you're going to find these days on Chupacabra, which is some kind of horrible new animal. Here, somehow, unimaginably, either something new, something from somebody's lab, something created, or something that has come through the veils, the openings to elsewhere. We don't know. But we're going to talk about it. And by the way, that is the very topic that is going to be discussed on America Online's Periscope in their Periscope area. If you'd like to join in on the discussion, here's how you do it: You get on America Online quick as you can because it will fill quickly. Matter of fact, I better get on quickly or there won't be room for me. And then you go, you go to Keyword on AOL. Just click on Keyword and enter the word Periscope, P-A-R-A-S-C-O-P-E, Periscope. And then the chat area called the Grassy Knoll. Grassy Knoll. Grassy Knoll. What a what a name for a chat area. yesterday, by the way, resulted in the first cloning of that chat room. So many people in there, it automatically cloned itself. So I would hurry and get in there. The discussion will be, no doubt, about chupacabra, this creature that is now all over our news. First in Puerto Rico, then Mexico, then South America, Central America, Mexico, and now chupacabra looks as though it has landed right here in the good old USA. So in just a moment, we're going to go all the way to Princeton University, and we're going to talk to Hector Armstrong, who is from Puerto Rico and knows about the chupacabra? And by the way, if you want to go up to my webpage, there is a link to Hector's chupacabra page, and you can read all about the chupacabra and see a drawing of it. Ugly, ugly sucker that it is. To Princeton University in New Jersey, we go, and to Hector or Tito Armstrong. Hector, welcome to the program.
 
 [00:06:36] Hector Armstrong:  
-You very much, Art. How
+Thank you very much, Art. How are you?
 
 [00:06:37] Art Bell:  
-Are you? Just fine. What would you prefer to be called, Hector or Tito?
+Just fine. What would you prefer to be called, Hector or Tito?
 
 [00:06:42] Hector Armstrong:  
 Actually, I'll go by my nickname, which is Tito.
@@ -326,13 +326,7 @@ And in also in the U.S. as well. So that that may be a another piece another pie
 Do we know anything about, for example, is it? Do you think a nocturnal beast?
 
 [00:30:58] Hector Armstrong:  
-From I mean, just just from what people have been telling me through email, it seems to be mainly nocturnal, but definitely not limited to this. there's one report in one of the magazine art in one of the magazine articles in the page about a sighting which was, it was the chupacabra was witnessed by a woman in Puerto Rico in broad daylight. So,
-
-[00:31:19] Unknown Speaker 2:  
-When
-
-[00:31:19] Hector Armstrong:  
-It's described in in articles, it's mostly described as diurnal, which means that it's seen both day and night.
+From I mean, just from what people have been telling me through email, it seems to be mainly nocturnal, but definitely not limited to this. There's one report in one of the magazine articles in the page about a sighting which was, it was the chupacabra was witnessed by a woman in Puerto Rico in broad daylight. So, when it's described in articles, it's mostly described as diurnal, which means that it's seen both day and night.
 
 [00:31:28] Art Bell:  
 Great. Has anybody yet managed to take a photograph?
@@ -355,17 +349,23 @@ Yeah, in in a genre called merengue, which is a type of Latin music. Right. Ther
 [00:33:43] Art Bell:  
 Really.
 
-[00:33:43] Unknown Speaker 3:  
-And
+[00:33:44] Hector Armstrong:  
+And another interesting thing is that...
 
-[00:33:45] Hector Armstrong:  
-Interesting thing is that the whole blood sucking motif of the chupacabra has been has been used in political commentary in Mexico. Political chupacabras is is now being used to
+[00:33:46] Art Bell:  
+Oh, man...
 
-[00:33:56] Unknown Speaker 4:  
-Describe
+[00:33:46] Hector Armstrong:  
+The whole bloodsucking motif of the chupacabra has been used in political commentary in Mexico.
+
+[00:33:53] Art Bell:  
+Political?
+
+[00:33:53] Hector Armstrong:  
+The word chupacabras is now being used to describe politicians.
 
 [00:34:00] Art Bell:  
-Politicians. Instead of politicians, chupacabras, huh?
+Instead of politicians, chupacabras, huh?
 
 [00:34:02] Hector Armstrong:  
 Yes, and they've been like I mean, some politicians have been likened to a chupacabra, like sucking the blood out of people. So I mean, it's pretty much very rapidly becoming a part of the vernacular.
@@ -436,26 +436,26 @@ Okay.
 [00:37:56] Art Bell:  
 In your ear, sir. West of the Rockies, you're on the air with Tito Armstrong. Hello.
 
-[00:38:00] Caller 2:  
+[00:38:00] Caller 2 (Bill):  
 Hi, Art.
 
 [00:38:01] Art Bell:  
 Yes.
 
-[00:38:03] Caller 2:  
+[00:38:03] Caller 2 (Bill):  
 This is Bill from Reno.
 
 [00:38:05] Art Bell:  
 Hello, Bill.
 
-[00:38:06] Caller 2:  
+[00:38:06] Caller 2 (Bill):  
 Yes. I believe this Chippa Macabre thing.
 
 [00:38:11] Art Bell:  
 Chupacabra.
 
-[00:38:12] Hector Armstrong:  
-Yes, I believe it to be older than we are, this is more than likely a survivor of the great extinction living underground.
+[00:38:12] Caller 2 (Bill):  
+Yes, I believe it to be older than we are. This is more than likely a survivor of the great extinction living underground.
 
 [00:38:26] Art Bell:  
 Well, now there's something I hadn't thought of, Tito, that this thing may have come from a subterranean location.
@@ -466,20 +466,14 @@ Uh huh. Well, I've been hearing about these subterranean motifs linked to the ch
 [00:38:53] Art Bell:  
 Yeah, I wouldn't reject that. It may have been around for a very long time.
 
-[00:38:57] Hector Armstrong:  
-Well, I think
-
-[00:38:58] Caller 3:  
-It
-
-[00:38:58] Hector Armstrong:  
-Fits in really well as far as all these earthquakes and whatnot, the tunnels are opening.
+[00:38:57] Caller 2 (Bill):  
+Well, I think it fits in really well as far as all these earthquakes and whatnot. The tunnels are opening.
 
 [00:39:03] Art Bell:  
-It's true,
+It's true.
 
-[00:39:04] Hector Armstrong:  
-Like down in Mexico or South Puerto Rico, and then up in Portland. Seems pretty strange that they haven't been cited between the two areas.
+[00:39:04] Caller 2 (Bill):  
+Like down in Mexico or South Puerto Rico, and then up in Portland. Seems pretty strange that they haven't been sighted between the two areas.
 
 [00:39:15] Art Bell:  
 It's a good. It's a good point. Also, I've got a message here that I want to ask you about Tito from the chat room. It says, " Please ask more about the blood that was studied from the animal carcasses." You mentioned that it was an unknown blood type.
@@ -526,11 +520,8 @@ Exactly and basically the the same philosophy that that that that people have be
 [00:42:20] Art Bell:  
 All right Tito hold on we're going to take a break here at the top of the hour my guest is Tito Armstrong the subject an unusual one La Chupacabra which now is making its debut appearance here in the U S so it's worth listening to anybody want to make a blood donation a lot of calls when we come back.
 
-[00:42:54] Unknown Speaker 5:  
-Hector Armstrong;
-
 [00:43:40] Ross Mitchell:  
-Art Bell, Somewhere in Time, tonight featuring Coast to Coast AM from May eighth, nineteen ninety six.
+Welcome to Art Bell, Somewhere in Time, tonight featuring Coast to Coast AM from May eighth, nineteen ninety-six.
 
 [00:43:48] Art Bell:  
 Good morning, everybody. We just did two hours on Chupacabra. You know me; I like doing different stuff. We have Tito Armstrong here from Princeton, New Jersey, who operates the webpage that deals exclusively with Chupacabra. If you want to know more about it, go to my webpage and jump to the Chupacabra page. That jump is there for you now. My webpage is `www.artbell.com`. All right, it's off into the world of open line talk radio, and I'll outline some of what we're going to do here in a few moments. I want to let everybody know Vidian is on. We just brought the Vidian program up, so if anybody wants to call and see me do my thing, now is the time. Off into news here in a moment. Credible sources in the U.S. forecast that unless present federal law is changed and quickly, the next generation in America is going to pay more than eighty percent, eighty percent of their income in taxes. Try and imagine that. I think it'll be a revolution. First, that means you and everybody in America will depend on government for everything over your twenty percent allowance. It is going to happen here unless we stop it. Bad news is we're going to have to stop it, do it ourselves. In case you haven't noticed, government gets its power and your money by convincing you it's acting in your interest. You know I'm from the government here to help you. That's how we got into all of this. Good news is we can absolutely force Washington back on track. It's all in the Sentinel strategy from the American Sentinel Group. The information you're going to have to have to light a fire under Washington's butt. For a limited time only, it's nineteen dollars and ninety-five cents. Call one eight hundred two one nine eight seven eight seven and ask for the Sentinel Strategy. It's your call. The number is one eight hundred two one nine eight seven eight seven. Have Mastercard or Visa ready. Write it down. Call it now. One eight hundred two one nine eight seven eight seven. And one more note on Chupacabra, dear Art. I've seen the website, and you have not seen the look of terror as the victims were overlooking their herd of goats. Somebody needs to interview these people. It was a full blown news story on K M O L in San Antonio, Art. Not. It is Bear. He says Bear County. Bear County is what it is. It is real. How come Linda Moulton Howe hasn't been here by now? These people knew the deal. Well, I would imagine Linda Moulton Howe will make it down there if that's going to be a center of activity for Chupacabra. I wanted to tell you about some guests that I'm working on. I have booked the attorney from the O.J. Simpson trial, Gerald Ullman, who's written a new book called Lessons from the Trial. He'll be here June 3rd. I'm going to book and have been talking with Jerry Purnell, Dr. Jerry Purnell. He wrote, co-wrote actually, a book called Lucifer's Hammer, which I have been a big fan of for a very, very long time.And also, I have been talking with, though I have not booked because he's a busy man, Tom Clancy. I talked to Tom Clancy back and forth with a few email messages early this morning, after the program yesterday morning, actually. Now, and so I even know the title of his new book, but I can't tell. And so, indeed, at some point here, we're going to have Tom Clancy on, and I'm really really looking forward to that. I've wanted to interview Tom Clancy for a long time. So that's a a little bit of what's coming up. Now, this was mentioned on yesterday's show, late in the program, and it appears to be true. Aren't sorry to fill up your mailbox with email, but this new Pepsi drink story is true. There's a new Pepsi drink. Now, it's a pretty strange story. It apparently uses some kind of Brazilian berry. While many Brazilians consider the guanabá berry, I think it is, to be a sexual stimulant, PepsiCo is making no claims like that. It is a new soft drink made with the exotic Amazon fruit. Let's just say people are drawn to the berry by its powerful image and mystery, said Brad Shaw, spokesman for Pepsi at headquarters in Somers, New York. PepsiCo said Monday it is expanding the test marketing of Josta. That's J-O-S-T-A, a carbonated beverage made with this berry that contains caffeine. And they say, they say it is a sexual stimulant. Now they may not be Pepsi; they're not making that claim, but everybody else is saying it. And I think instead of calling it Josta, they should call it Love Potion Number Nine. I don't know if they're going to do that, but I think they ought to. The news from Washington, such as it is, really isn't much. The the big thing today is. the fight over the gas tax. It's kind of dumb. The president had a news conference. Bob Dole had a news conference. The president said he wanted two good clean bills: a temporary repeal of the 4.3 cent gas tax ( temporary through that wording) and a hike in the minimum wage. He'd want that to be permanent. Bob Dole said, " Well, okay, let's do it, but we'll have three clean bills. We'll have we'll have the repeal of the gas tax. I think Bob Dole wants it to be permanent. Yes, we'll have a hike in the minimum wage, and number three, a union labor act, also clean, called the Team Act. Well, late in the day, the president said he'd veto number three, and Bob Dole said, " Un momento, you're going to veto that? Well, then, then we're back to square one. Look, folks, it's what I told you a long time ago about gas prices, and NBC did a big deal on it yesterday. They finally admitted the truth about it all. Gas prices are about to fall anyway. What the president's going to do with one day's supply injected into the system is the only way you'd really affect anything because you're affecting supply and demand. But you know, it's kind of like spitting in the ocean.Good old-fashioned supply and demand-that's really going to cure this, and it is being cured. Foreign oil imports are up, refinery output is up, inventories are up. Wholesale gas in the last week went from 77 to 68 cents. More importantly, crude oil has fallen four dollars per barrel since February. So all of this is going to be apparent at the pump soon. Prices should fall by about the middle of this month, so that you might know what other nations pay for their gas. In the U.S. now, we have an average of one dollar and forty-six cents per gallon. Britain 2.99, Japan 3.90, and in the Netherlands, if you want to tool about, it will cost you four dollars and forty-three cents a gallon. So the whole thing, the political manipulation of this is exactly that, political manipulation, and it's ridiculous. Supply and demand is what is either going to cure or kill all of this. Anyway, it's a useless argument, and what what is of interest is the recent Harris poll that shows Bill Clinton 31 points ahead of Bob Dole, and the obvious question is, is there any way, any way that you can see that Bob Dole could possibly, in any way, beat Bill Clinton. If there is, if you know of any way, I would certainly be interested in knowing about it. And by the way, one of the reasons that I want to bring the author or the co-author of Lucifer's Hammer in is, I'm beginning to get word of a an asteroid that is out there, and I'll try and dig out what information I have on it. We've done a couple of what-if shows regarding asteroids, and yesterday morning, coincidentally, I sat down and watched something. I wonder how many of you recall a movie called Without Warning. Without Warning. I thought that's one of the best things a network ever put together, and I sat down and watched Without Warning again. It is one chilling movie. I don't think you can get a copy of it. I think it was CBS that ran it, and they ran it one time only. it was when was that? Was it Halloween? I think it was Halloween. They did it on the anniversary, on Halloween. And what a frightening movie that was about a comet headed toward Earth. And I wouldn't want to spoil it for anybody who's not seen it yet, but it had a remarkable ending to it. All right, what we're going to do is Open Line Talk Radio. Kavorkian has struck again in Michigan, and he'll probably go end up going on trial once again. There's the guy I'd like to interview, Kavorkin. I'd love to interview Kavorkin. Anybody knows how to get hold of Kavorkin? By all means, get hold of him and tell him I want to interview him. The Whitewater testimony continues. The U.S. is threatening China with sanctions because they keep copying our software, and it's never ending. There's a new report out today saying pollution kills. Ooh, what a surprise! 64,000 Americans meeting their early grave due to pollution. Maybe that's where the chupacabra came from. Who knows? The Court of Appeals has rejected our president's attempt to further delay the Paula Jones case? The president presently has until May 16th to file a petition with the U.S. Supreme Court to get all this stopped. Otherwise, the president goes to trial, be a civil trial. And yesterday we talked a bit about drugs, and I said I didn't say that we should do it. I started something really big. I didn't say that we should do it. Are you listening to me now? I said that it would work, that the government or anybody else could, in effect, interdict some drugs, hardcore drugs, you know, crack cocaine, perhaps, heroin, that sort of thing, and covertly poison those drugs, and the net effect would be people would stop using them. Well, not all people. It's true the hardcore addicts would continue to use those drugs. Of course, they'd be dropping dead, so they wouldn't be back for more. And everybody who was using them socially would go, Ah, I don't want any of that stuff. Thank you. So, you know, that caused all hell to break loose here on the program yesterday when I said that. They called up and said, " But that'd be murder." Well, in a war, people die. In a war, when people die, they don't call it murder. Would it be in this case? Well, I suppose technically so. All right, anything is fair game for talk radio here. Anything at all you want to talk about? Let's rock. West of the Rockies, you're on the air.
@@ -755,22 +746,10 @@ Listen, sir, I've got a break. Do you want to hold on?
 Sure.
 
 [01:01:49] Art Bell:  
-Stay where you are. We'll bring you back after the break. It's Aaron Nickel. These are the Statler
+Stay where you are. We'll bring you back after the break. It's our nickel.
 
-[01:01:57] Unknown Speaker 6:  
-[passage omitted]
-
-[01:02:20] Unknown Speaker 7:  
-[passage omitted]
-
-[01:02:22] Unknown Speaker 6:  
-[passage omitted]
-
-[01:02:39] Unknown Speaker 8:  
-[passage omitted]
-
-[01:02:39] Unknown Speaker 6:  
-[passage omitted]
+[01:01:57] Art Bell:  
+These are the Statler Brothers.
 
 [01:04:16] Ross Mitchell:  
 Listening to Art Bell, Somewhere in Time, tonight, featuring a replay of Coast to Coast AM from May eighth, nineteen ninety six.
@@ -1088,19 +1067,16 @@ Okay, I was curious if I could access one of those. I don't have a computer myse
 Talk to your friends.
 
 [01:17:32] Ben:  
-I will
-
-[01:17:32] Unknown Speaker 10:  
-Do
+I will do that.
 
 [01:17:33] Art Bell:  
-That. All right.
+All right.
 
 [01:17:34] Ben:  
-Thanks a
+Thanks a lot.
 
 [01:17:34] Art Bell:  
-Lot. See you later. Oh, Tupacabra. Can't do that at all. East of the Rockies, you're on the air. Hello.
+See you later. Oh, Chupacabra. Can't do that at all. East of the Rockies, you're on the air. Hello.
 
 [01:17:43] Caller 7:  
 Yes. Hello, Mr. Bell.
@@ -1148,10 +1124,7 @@ Yep.
 Well, you know, the matter of fact, I was, I, I got a, I got a kick out of. I was out in the garage moving things around. I got to get a car and our restoration vehicle, and I heard the person call about the Raptors, and I thought, finally, you know, I mean, that sort of speed, something with that sort of potential.
 
 [01:19:43] Art Bell:  
-Sounds like a Raptor, doesn't
-
-[01:19:45] Unknown Speaker 11:  
-It?
+Sounds like a raptor, doesn't it?
 
 [01:19:45] Caller 7:  
 Well, to have that sort of speed, it you know, the Archaeopteryx was the you know sort of the forefront of the the birds, shall we say, nowadays, the present day or the.
@@ -1196,13 +1169,10 @@ Show.
 Yes.
 
 [01:22:05] John:  
-Just wanted to
-
-[01:22:07] Unknown Speaker 12:  
-Say. That
+Just wanted to say... Doo-doo-doo-doo!
 
 [01:22:09] Art Bell:  
-Was it, huh? I think that was his attempt at Gabriel's horn. wasn't a very good one, was it? That was more like Tim's horn or something. East of the Rockies, you're on the air.
+That was it, huh? I think that was his attempt at Gabriel's horn. Wasn't a very good one, was it? That was more like Tim's horn or something. East of the Rockies, you're on the air.
 
 [01:22:22] Caller 8:  
 Hello. Hello. Yes, who is this, man?
@@ -1349,10 +1319,7 @@ Chupacabra.
 Oh, cute! All right.
 
 [01:27:48] Caller 8:  
-And the way it's got its name is because the first animals that were dead were goats, and the farmer, you know, named the animal chupacabra.
-
-[01:27:56] Unknown Speaker 14:  
-So.
+And the way it's got its name is because the first animals that were dead were goats, and the farmer, you know, named the animal chupacabra. So...
 
 [01:27:57] Art Bell:  
 Well, let's hope it doesn't acquire a taste for a little Puerto Rican girls.
@@ -1375,101 +1342,98 @@ Carry on.
 [01:28:05] Art Bell:  
 Take care. Carry on. Well, carry on. In a moment is going to be some pretty serious stuff. This comes under the category of " I Told You So," I guess. It comes to me from K O N A, our affiliate in Tri Cities, Washington. Thank you, Fred. It is an Associated Press story, and Fred writes to me, Art, a little something this morning to brighten your day. Associated Press, folks, in case you want to know where it's from, Oregon News. Members of the Eastern Oregon Militia say they are prepared to declare war. I said, declare war on the U.S. military if the Freeman Standoff in Montana should turn violent. Walt Hassie, that's H-A-S-S-E-Y, who describes himself as legal adviser to the militia, says there are no civilian targets. He says the targets are going to be the military. the FBI, going on here, issued a nationwide alert to law enforcement agencies on April 23rd, warning of a militia war plan. I told you about that. Hasey says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the freemen and protect their rights. Hasey warns, if federal agents storm in and people are killed in Montana, there's going to be retribution. He says military members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. He says the militia is not involved in terrorism. So the Oregon militia, according to this story, has plans to go to war against the U.S. military if the freemen are attacked. I would like to talk to somebody, maybe this man Massey, or a member of the Oregon militia. So I am hereby setting aside a line for somebody in the Oregon militia or this man Massey to call the program. Everybody else, stop calling my first-time caller line. All right, I'm going to try, ever hopeful, to hold this line open only for members of the Eastern Oregon Militia, or this Massey fellow who appears to be a spokesman for them, and as I said, I'll tell you what this comes under the category of " I told you so." I told you so. Anyway, that number open right now is area code 702-727-1222. Please call right now. 702-727-1222. If you're in the Eastern Oregon Militia, or if you're this Massey fellow, or if you know about this, what do you suppose is going to happen if militias begin declaring war on the U.S. military? If they begin attacking, forget civilian targets. If they begin attacking military targets in the U.S., and I've got a list here in that warning. So now this certainly comes under the category of " here we go again." The story I read you was Associated Press. Cursed to live in interesting times, huh? No wonder the trooper cobra is here. If you suffer from headaches, neck aches, low back discomfort, rheumatism, bursitis, joint pain,If you bent your thumb back the way I did, what an abysmal injury that was! I hurt myself. I really, really hurt myself. I had pain that can only be described as the worst pain you would have when you have a toothache. I mean, sharp, jabbing pain. You wouldn't think your thumb could hurt that way, but I'll tell you what, it can. I used Liprina on it, and it took that pain from a sharp, hurting, jabbing pain right down to a dull ache, and that was an amazing, absolutely amazing transition. This is liquid aspirin. It's real aspirin in a bottle. well, actually in a spray bottle. Soon to be in a roll-on. But right now, a spray bottle. All you do, go chchch, spray it on, rub it in a little bit, and the pain's gone like that. You see, I can snap my finger at my thumb, and you know I can do that again, thanks to Luprina. Health naturally sells it, and you just have got to get yourself some. It belongs in your medicine cabinet. Whoever told you you've got to take aspirin by mouth, I guess just didn't know about Luprina. The number to call to order is one eight hundred three zero eight four five six five. One eight hundred three zero eight four five six five. What we're going to do again? I mean this. If you're calling my first-time caller line, hang up. You'll be wasting your money unless you are a member of the Eastern Oregon Militia, or you are a man named Massey who is the spokesman for them. We're going to set up a little discussion here. I think this is really serious stuff. Can you do that? Can you threaten to attack the military? That's not exactly. I guess it's not exactly calling for the overthrow of the government. It's awfully damn close, isn't it?So if you're in the militia, you call me at area code seven zero two, seven two seven one two two two, and we'll get a bit of a discussion going here. Here we go. This is somebody who are we are going to identify only as J. That's not his real name. He is in Oregon. Is that right? Somewhere in Oregon, not to be identified. Where, right, Jay?
 
-[01:34:54] Caller 9:  
+[01:34:54] Caller 9 (Jay):  
 That's true.
 
 [01:34:55] Art Bell:  
 All right, Jay, are you a member of the militia?
 
-[01:34:58] Caller 9:  
+[01:34:58] Caller 9 (Jay):  
 That's true.
 
 [01:34:59] Art Bell:  
 All right, did you hear the story I just read from the Associated Press?
 
-[01:35:02] Caller 9:  
+[01:35:02] Caller 9 (Jay):  
 I heard the story that that you just read. Do you
 
 [01:35:05] Art Bell:  
 Know that to be roughly accurate?
 
-[01:35:08] Caller 9:  
+[01:35:08] Caller 9 (Jay):  
 I know that to be roughly roughly accurate, and I also know that Oregon is not the only person involved in this.
 
 [01:35:15] Art Bell:  
 I've been hearing about this now for some days, Jay. And the plan would be then, if the freemen are attacked, the Oregon militia, or at least that part of it, and other militias across the country, unnamed, will attack military targets.
 
-[01:35:35] Caller 9:  
+[01:35:35] Caller 9 (Jay):  
 This is true.
 
 [01:35:38] Art Bell:  
 Do you want to give me your reasoning for doing that?
 
-[01:35:44] Caller 9:  
+[01:35:44] Caller 9 (Jay):  
 Simply because the government is overstepping its boundaries here.
 
 [01:35:50] Art Bell:  
 All right. I take it you sympathize with the freemen's plight.
 
-[01:35:55] Caller 9:  
+[01:35:55] Caller 9 (Jay):  
 I sympathize with with all militias and and and all militias and the freemen. Yes, I do.
 
 [01:36:04] Art Bell:  
 Do you worry at all, Jay, that were you to begin attacking the military, there would virtually be a war?
 
-[01:36:13] Caller 9:  
+[01:36:13] Caller 9 (Jay):  
 No, you know, I don't want to talk on this line too long because I'm afraid I'm going to be traced.
 
 [01:36:20] Art Bell:  
 No, you won't be traced, not by me. I promise you. We've got no caller ID here, despite my jokes, and and you're not going to be traced. You're not going to be traced. I look. This is in the major media now, anyway. Here it is in the Associated Press, Jay. So it's not like it's a big secret anymore. Once it hits the AP, it's out.So
 
-[01:36:45] Caller 9:  
+[01:36:45] Caller 9 (Jay):  
 Correct, but they don't know our agenda.
 
 [01:36:49] Art Bell:  
 Well, tell me, what is your agenda?
 
-[01:36:55] Caller 9:  
+[01:36:55] Caller 9 (Jay):  
 We're sick of being limited by government.
 
 [01:37:00] Art Bell:  
 Do you think it's realistic, Jay, to imagine that you can have an effect on the U.S. military, that you can have an effect on U.S. policy by attacking hard targets, military targets?
 
-[01:37:13] Caller 9:  
+[01:37:13] Caller 9 (Jay):  
 I don't know. I, I seriously don't know.
 
 [01:37:17] Art Bell:  
 Don't you think it would be suicidal?
 
-[01:37:24] Caller 9:  
+[01:37:24] Caller 9 (Jay):  
 I probably, but The Afghans has held a hell of a force against Russia.
 
 [01:37:32] Art Bell:  
 They did. It's true. Can you tell me or us, all of us, it's not just you say the Eastern Oregon militia.
 
-[01:37:43] Caller 9:  
+[01:37:43] Caller 9 (Jay):  
 All right, bag off the line. Call you back at a different number.
 
 [01:37:47] Art Bell:  
 I, you know, your chances of getting through are slim and none. But
 
-[01:37:51] Caller 9:  
+[01:37:51] Caller 9 (Jay):  
 I'm protecting myself here.
 
 [01:37:53] Art Bell:  
 I understand. All right. Yes, you may.
 
-[01:37:56] Caller 9:  
+[01:37:56] Caller 9 (Jay):  
 Thank you.
 
 [01:37:56] Art Bell:  
 Take care. Damn. You know, I don't know what to say to that. Except, I guess I've been expecting it. You know how serious this is.
 
-[01:38:14] Unknown Speaker 15:  
-Are
-
 [01:38:20] Art Bell:  
-You ready for this? Are we ready for this? Do the people who are about ready to do this understand what they're going to be doing? God help us. On my first time caller line, you're on the air. Yes, now you're on the air. Hello.
+Are you ready for this? Are we ready for this? Do the people who are about ready to do this understand what they're going to be doing? God help us. On my first time caller line, you're on the air. Yes, now you're on the air. Hello.
 
 [01:38:46] DJ:  
 Hello, calling from Lagrand, Oregon. My name is DJ.
@@ -1552,67 +1516,67 @@ Thank you.
 [01:40:43] Art Bell:  
 Take care. Yeah, I understand what he says. In other words, become proactive at this point. You're becoming offensive. You're going into an offensive posture, and most people are like that man. I mean, they're not going to do anything until somebody ends up at their door, huh? Oh my God. Well, I, I, you know, I'm shocked and I'm saddened, but I'm afraid I'm not surprised. I really did expect this sort of thing, and I knew in my heart, that it was going on below the surface. You know, I've been getting vibes of this now for months, so I knew it was going on. But this is, you know, this is, this is insurrection, folks. This is insurrection, pure d. You may not say the words overthrow the government, but I'll tell you what: if you begin attacking military installations, there's going to be a war. And I'll tell you a funny thing about wars. You know, I've been in them. I know a little about war, and that is, once they start, they're a hell of a lot easier to start than they are to stop. When blood flows, look at Ireland, look at the Middle East, look at Somalia. Look anywhere you want to look where civil wars have raged for years. They sustain themselves no matter what it is that begins a war. Momentum, and bloodletting, and retaliation-all these things keep it going. It's a hell of a lot easier to get going and keep going than it is to stop once it's started. Believe me. First-time caller line, you're on the air.
 
-[01:42:30] Caller 9:  
+[01:42:30] Caller 9 (Jay):  
 This is Jay.
 
 [01:42:31] Art Bell:  
 Oh well, you made it back.
 
-[01:42:33] Caller 9:  
+[01:42:33] Caller 9 (Jay):  
 I made it back.
 
 [01:42:34] Art Bell:  
 All right, good. Jay, I'm-you know-this scares the hell out of me. I mean, doesn't it scare you guys?
 
-[01:42:42] Caller 9:  
+[01:42:42] Caller 9 (Jay):  
 If I-I'll tell you what. ancestors from the Revolutionary War did it scare them to establish freedom in this country?
 
 [01:42:54] Art Bell:  
 Right, I'm sure it did, and a lot of them were hung. A lot of the people who signed the Declaration of Independence swung from trees and had their lives ruined.
 
-[01:43:06] Caller 9:  
+[01:43:06] Caller 9 (Jay):  
 Sir, we we are we're ready to have this
 
 [01:43:08] Art Bell:  
 Done. I I can tell, I I can hear that in your voice, and I can read it in the story that I just got. So I
 
-[01:43:17] Caller 9:  
+[01:43:17] Caller 9 (Jay):  
 My my rights have been violated, sir. My rights have been violated. You're going to tell me what kind of weapon I can own?
 
 [01:43:26] Art Bell:  
 Well,
 
-[01:43:27] Caller 9:  
+[01:43:27] Caller 9 (Jay):  
 You're going to tell me what I can and I cannot say in public.
 
 [01:43:31] Art Bell:  
 What do you want to own, Jay? What kind of weapon do you want to own that you can't? That is,
 
-[01:43:36] Caller 9:  
+[01:43:36] Caller 9 (Jay):  
 Sir, I have been limited to the amount of rounds I can carry in my firearm.
 
 [01:43:43] Art Bell:  
 I tell you what I'm going to do, Jay. I'm coming up on a break. It's the bottom of the hour. I assume that you're on a phone now that you're fairly comfortable with, right?
 
-[01:43:50] Caller 9:  
+[01:43:50] Caller 9 (Jay):  
 I'm, I'm, I'm on a, I'm, I'm on a phone that I am sure that they have the technology to trace. I don't want to sit too long and and and be traced if if it is possible for me to be traced. Not that I that not that I distrust you, Art, because I listen to your program every day.
 
 [01:44:09] Art Bell:  
 All right. Well, look. What I'd like to do is set up a debate between you and anybody else, somebody else. Are you willing to go for that? If I
 
-[01:44:17] Caller 9:  
+[01:44:17] Caller 9 (Jay):  
 Can be sworn to that I am not traced.
 
 [01:44:19] Art Bell:  
 I'm swearing to you that I I certainly will not trace your line, and I wouldn't be part of anything that would. So, as far as I know, you're perfectly safe.
 
-[01:44:27] Caller 9:  
+[01:44:27] Caller 9 (Jay):  
 If I'm perfectly safe, I'm willing to debate anybody on this subject.
 
 [01:44:31] Art Bell:  
 All right, then I'll find somebody for you. In the meantime, you're not going to hear anything during the break. I'll just keep you on hold, standby, James.
 
-[01:44:38] Caller 9:  
+[01:44:38] Caller 9 (Jay):  
 Sir, may I speak to you off the air?
 
 [01:44:39] Art Bell:  
@@ -1624,193 +1588,211 @@ Armstrong;
 [01:46:40] Art Bell:  
 Good morning, everybody. This should be a classic. I've got Jay, who says he's a member of the Eastern Oregon Militia, and I'm going to bring him up on one line. Jay, are you there? Hello,
 
-[01:46:54] Caller 9:  
+[01:46:54] Caller 9 (Jay):  
 Sir.
 
 [01:46:54] Art Bell:  
 All right, and I have for you a debate partner, Jay. The liberal, the liberals, liberal from Southern California. His name is Charlie. Okay. And you both know what the topic is. You both know who the other person is. The air is yours.
 
-[01:47:13] Caller 9:  
+[01:47:13] Caller 9 (Jay):  
 Sure. don't you go
 
 [01:47:16] Charlie:  
 First? I
 
-[01:47:17] Caller 9:  
+[01:47:17] Caller 9 (Jay):  
 Don't have
 
 [01:47:18] Charlie:  
 To
 
-[01:47:18] Caller 9:  
+[01:47:18] Caller 9 (Jay):  
 Go first. You know my position.
 
 [01:47:20] Charlie:  
 Well, yeah, your position is the well. You know what? Let me let me put it this way. Would you say that the act in Oklahoma was that an act of terrorism in your opinion?
 
-[01:47:30] Caller 9:  
+[01:47:30] Caller 9 (Jay):  
 I think that was an act of
 
 [01:47:31] Charlie:  
 Terrorism,
 
-[01:47:32] Caller 9:  
+[01:47:32] Caller 9 (Jay):  
 Yes, sir.
 
 [01:47:33] Charlie:  
 I do. huh. Well, then why wouldn't you say this is? Why would you? Wouldn't you say what you're endorsing is an act of terrorism?
 
-[01:47:39] Caller 9:  
+[01:47:39] Caller 9 (Jay):  
 I'm being violated by the government, sir.
 
 [01:47:42] Charlie:  
 You're being violated by the government. Yes, sir. Do you understand that when you talk about the people who work for the government, I work for the government. I work for the.
 
-[01:47:51] Caller 9:  
-Sir, what I understand is that I understand that every person in this in the United States of America is allowed to own whatever kind of firearm they want to own, you
+[01:47:51] Caller 9 (Jay):  
+Sir, what I understand is that I understand that every person in this in the United States of America is allowed to own whatever kind of firearm they want to own.
 
 [01:48:02] Charlie:  
-Know something, I'm really getting sick and tired of morons like yourself talking about. Oh, you know something, I should own whatever kind of weapon I want to own, and if I can't, I'm going to go out and kill some kind of police officer so that I can do that. Who did I ever say I was going to kill a police
+You know something, I'm really getting sick and tired of morons like yourself talking about. Oh, you know something, I should own whatever kind of weapon I want to own, and if I can't, I'm going to go out and kill some kind of police officer so that I can do that. Who the hell do you think you are?
 
-[01:48:19] Caller 9:  
-Officer? Did I?
+[01:48:17] Caller 9 (Jay):  
+Sir, did I ever say I was going to kill a police officer? Did I?
 
-[01:48:20] Unknown Speaker 18:  
+[01:48:20] Charlie:  
 Who do you think you are?
 
-[01:48:22] Caller 9:  
-Did I? Well,
+[01:48:21] Caller 9 (Jay):  
+Did I? Did I?
 
 [01:48:23] Charlie:  
-Did I
+Well, you...
 
-[01:48:24] Unknown Speaker 19:  
-Ever
-
-[01:48:24] Caller 9:  
-Say I was going to go out and kill a police officer? Did I ever say I was going to kill anybody?
+[01:48:23] Caller 9 (Jay):  
+Did I ever say I was going to go out and kill a police officer? Did I ever say I was going to kill anybody? Did I?
 
 [01:48:27] Charlie:  
-Well, you declared war. No, no,
+Well, you declared war...
 
-[01:48:30] Caller 9:  
-No, no, no, no. Did I say that?
+[01:48:29] Caller 9 (Jay):  
+No, no, no, no, no, no. Did I say that?
 
 [01:48:32] Charlie:  
-Haven't you declared war?
+Haven't you declared war? I don't know if you understand the concept.
 
-[01:48:33] Caller 9:  
-I don't understand this concept. Did I ever say I was going to kill anybody? So you're just like Bill Clinton. I twist my words to mean what you want them to mean. I don't know. You're just like the media. You want to twist my words to make them mean what you want them to mean. This
+[01:48:33] Caller 9 (Jay):  
+Did I, did I say I was going to kill anybody? See, you're just like Bill Clinton.
 
-[01:48:48] Unknown Speaker 20:  
-Is going to come as a major surprise to
+[01:48:38] Charlie:  
+I just...
 
-[01:48:49] Charlie:  
-You, sir. But in most wars, people get killed, don't they?
+[01:48:38] Caller 9 (Jay):  
+You twist my words to mean what you want them to mean. You're just like...
 
-[01:48:53] Caller 9:  
-Don't they? Yeah, and wars people do get killed.
+[01:48:41] Charlie:  
+I don't know...
+
+[01:48:42] Caller 9 (Jay):  
+You're just like the media. You want to twist my words...
+
+[01:48:45] Charlie:  
+Well, here...
+
+[01:48:46] Caller 9 (Jay):  
+To make them mean what you want them to mean, what you want the public to hear, sir.
+
+[01:48:47] Charlie:  
+This is going to come as a major surprise to you, but in most wars, people get killed, don't they?
+
+[01:48:52] Caller 9 (Jay):  
+Well...
+
+[01:48:53] Charlie:  
+Don't they?
+
+[01:48:54] Caller 9 (Jay):  
+Yeah, in wars people do get killed.
 
 [01:48:56] Charlie:  
 Well, then if you declare war on somebody, that means you're going to kill them, don't it?
 
-[01:49:00] Caller 9:  
+[01:49:00] Caller 9 (Jay):  
 Did I say I declared war? Did I say we declared war? No, I did not. Aren't
 
 [01:49:05] Charlie:  
 You? Oh,
 
-[01:49:05] Caller 9:  
+[01:49:05] Caller 9 (Jay):  
 So
 
 [01:49:06] Charlie:  
 They have declared war on you?
 
-[01:49:07] Caller 9:  
+[01:49:07] Caller 9 (Jay):  
 Is that right? You bend my words whichever way you want to bend them, just like your man in Washington bends my words.
 
 [01:49:15] Charlie:  
 So under no circumstances will you pick up a gun and actively go out and kill federal police officers. Is that correct?
 
-[01:49:23] Caller 9:  
+[01:49:23] Caller 9 (Jay):  
 I will not go out and kill federal police officers. I will not. Okay,
 
 [01:49:28] Charlie:  
 And then
 
-[01:49:29] Caller 9:  
+[01:49:29] Caller 9 (Jay):  
 Certainly, father is a police officer, sir.
 
 [01:49:33] Charlie:  
 Well, then, what the heck do you guys? Why don't you guys have any respect for for authority, then?
 
-[01:49:38] Caller 9:  
+[01:49:38] Caller 9 (Jay):  
 I have respect for authority, but I also have respect for my United States Constitution, sir. Oh,
 
 [01:49:43] Charlie:  
 You have respect for your United States Constitution. Yes, I
 
-[01:49:46] Caller 9:  
+[01:49:46] Caller 9 (Jay):  
 Do.
 
 [01:49:46] Charlie:  
 Uh huh. Let me tell you. Let me tell you something. You look at those jerks in Montana. They don't have any respect for the Constitution. What they have respect for is themselves, and that's what you have to understand. They have respect for for the for the for the mighty dollar and for getting as much as they can get, and basically screwing over their people, their neighbors, and that's why their neighbors can't stand them. That's what the problem is. There,
 
-[01:50:10] Caller 9:  
+[01:50:10] Caller 9 (Jay):  
 Southern California. Where do you live?
 
 [01:50:13] Charlie:  
 Where
 
-[01:50:13] Caller 9:  
+[01:50:13] Caller 9 (Jay):  
 Do
 
 [01:50:13] Charlie:  
 I live?
 
-[01:50:13] Caller 9:  
+[01:50:13] Caller 9 (Jay):  
 Yes, sir.
 
 [01:50:14] Charlie:  
 In Riverside.
 
-[01:50:15] Caller 9:  
+[01:50:15] Caller 9 (Jay):  
 Riverside. So you're making pretty good money.
 
 [01:50:18] Charlie:  
 Yeah, I work two decent jobs. Yeah, I'm making pretty good money. Yes.
 
-[01:50:22] Caller 9:  
+[01:50:22] Caller 9 (Jay):  
 So you don't have to worry about them taking thirty percent of your money out of your pocket, do you?
 
 [01:50:27] Charlie:  
 Who is well? Who is them?
 
-[01:50:29] Caller 9:  
+[01:50:29] Caller 9 (Jay):  
 The the United States government.
 
 [01:50:31] Charlie:  
 What is this thing you're talking about? We elect we elect officials who set tax rates. If you don't like the tax rates, then elect somebody else to change them.
 
-[01:50:40] Caller 9:  
+[01:50:40] Caller 9 (Jay):  
 I try
 
 [01:50:42] Charlie:  
 To. Well, maybe if you didn't belong to the extremist moron party and you joined the Republican party, maybe maybe you could do things in straight and normal way.
 
-[01:50:51] Caller 9:  
+[01:50:51] Caller 9 (Jay):  
 Sir, that is the typical response I expect from a liberal
 
 [01:50:54] Charlie:  
 Name calling.
 
-[01:50:55] Caller 9:  
+[01:50:55] Caller 9 (Jay):  
 Blatant
 
 [01:50:56] Charlie:  
 Lies. The typical response from an extremist like yourself, is this? I can't call extremist. You don't know what I can. All you know is
 
-[01:51:05] Caller 9:  
+[01:51:05] Caller 9 (Jay):  
 On one issue, sir.
 
 [01:51:06] Unknown Speaker 21:  
@@ -1819,25 +1801,25 @@ No,
 [01:51:06] Charlie:  
 No, no. This is this is what the tax rates are too high. They're trying to take my guns, so obviously I don't have any power. So I need to get all my guns, and we need to get together and form this little army. And if anybody, we feel anybody's messing with us, we're going to go out and kill them. There, do you believe in your religion,
 
-[01:51:23] Caller 9:  
+[01:51:23] Caller 9 (Jay):  
 Or do you have a religion?
 
 [01:51:25] Charlie:  
 Do I have a religion?
 
-[01:51:26] Caller 9:  
+[01:51:26] Caller 9 (Jay):  
 Yes, sir.
 
 [01:51:27] Charlie:  
 I tend to lead toward agnostic.
 
-[01:51:30] Caller 9:  
+[01:51:30] Caller 9 (Jay):  
 Okay, you lead towards agnostic, so you have absolutely no belief in what our forefathers did to establish this good country, right?
 
 [01:51:37] Charlie:  
 What the hell does?
 
-[01:51:38] Caller 9:  
+[01:51:38] Caller 9 (Jay):  
 No, no, no. I want you to answer my questions, sir.
 
 [01:51:42] Unknown Speaker 22:  
@@ -1846,208 +1828,217 @@ What
 [01:51:42] Charlie:  
 The hell does some sort of weird Baptist religion have to do with what? With
 
-[01:51:47] Caller 9:  
+[01:51:47] Caller 9 (Jay):  
 Your theory, your theory is driving me as a Baptist from the beginning, right? That's
 
 [01:51:51] Charlie:  
 What
 
-[01:51:51] Caller 9:  
+[01:51:51] Caller 9 (Jay):  
 You are going to call me as a Baptist. I don't know what religion you are. What religion are you? It sounds to me like there is a little bit of prejudice there.
 
 [01:51:58] Charlie:  
 No, what was Jefferson? What religion was Thomas Jefferson?
 
-[01:52:02] Caller 9:  
+[01:52:02] Caller 9 (Jay):  
 What religion was Thomas Jefferson, sir?
 
 [01:52:05] Charlie:  
 You
 
-[01:52:05] Caller 9:  
+[01:52:05] Caller 9 (Jay):  
 Know, you should
 
 [01:52:06] Charlie:  
 Know. You
 
-[01:52:07] Caller 9:  
+[01:52:07] Caller 9 (Jay):  
 Are the genius. You tell me. You you seem to be the genius. He wasn't a Bible.
 
 [01:52:10] Charlie:  
 You tell me. What religion was Thomas Jefferson? He was. He was a deist. He wasn't a theist. Excuse me. He wasn't a. The theologian, extremist Christian. Was he a theologian? Did you know
 
-[01:52:21] Caller 9:  
+[01:52:21] Caller 9 (Jay):  
 That? Was he a theologian?
 
 [01:52:22] Charlie:  
 Was he a theologian?
 
-[01:52:24] Caller 9:  
+[01:52:24] Caller 9 (Jay):  
 Yes, sir.
 
 [01:52:25] Charlie:  
 I
 
-[01:52:26] Caller 9:  
+[01:52:26] Caller 9 (Jay):  
 I
 
 [01:52:26] Charlie:  
 Don't
 
-[01:52:26] Caller 9:  
+[01:52:26] Caller 9 (Jay):  
 Believe what religion do theologians belong to? I am done with this man because he has that. Let me just
 
 [01:52:32] Charlie:  
 Say, here's the problem. You should not go around saying this is a problem that I have. And number one,
 
-[01:52:38] Caller 9:  
+[01:52:38] Caller 9 (Jay):  
 You should not be telling me what I have to say because I have freedom of speech, sir.
 
 [01:52:42] Charlie:  
 You have freedom. You have. You guys.
 
-[01:52:44] Caller 9:  
+[01:52:44] Caller 9 (Jay):  
 I have freedom to speak any way I wish. You do not have
 
 [01:52:47] Charlie:  
 Freedom to threaten. You guys. I'm
 
-[01:52:49] Caller 9:  
+[01:52:49] Caller 9 (Jay):  
 Not threatening anybody.
 
 [01:52:50] Charlie:  
 Oh come on, come on. You belong to a militia, do you? Don't you?
 
-[01:52:54] Caller 9:  
+[01:52:54] Caller 9 (Jay):  
 Don't you
 
 [01:52:55] Charlie:  
 Belong to a
 
-[01:52:56] Caller 9:  
+[01:52:56] Caller 9 (Jay):  
 Militia? I belong to a militia.
 
 [01:52:57] Charlie:  
 Why?
 
-[01:52:59] Caller 9:  
-Because I believe in what I believe in. You belong to the liberal Democratic Party.
+[01:52:59] Caller 9 (Jay):  
+Because I believe in what I believe in.
 
-[01:53:05] Unknown Speaker 23:  
-What?
+[01:53:01] Charlie:  
+You belong to a militia because you believe what you believe in.
 
-[01:53:05] Unknown Speaker 24:  
-Why
+[01:53:02] Caller 9 (Jay):  
+Just like you belong to the Liberal Democratic Party.
 
 [01:53:05] Charlie:  
-Do you
+What? You belong to the mili...
 
-[01:53:06] Caller 9:  
-Belong to the Democratic Party? You guys have liberal. No, never wait. Answer my question, sir. Why do you belong to the Liberal Democrat Party? Because they back what you believe in, right? And I'm backing what I believe in.
+[01:53:05] Caller 9 (Jay):  
+Why do you belong to the Democratic Liberal...
+
+[01:53:06] Charlie:  
+You guys have weapons, don't you?
+
+[01:53:08] Caller 9 (Jay):  
+No, no, no, wait. Answer my question, sir. Why do you belong to the Liberal Democrat Party? Because they back what you believe in, right?
+
+[01:53:17] Charlie:  
+In what...
+
+[01:53:17] Caller 9 (Jay):  
+I'm backing what I believe in. So you have absolutely no...
 
 [01:53:19] Charlie:  
-The
+The Liberal Democratic Party doesn't. We don't feel that we need to carry around guns and ammunition because we think the system works. And obviously, you don't think the system works, do you?
 
-[01:53:20] Charlie:  
-Liberal Democratic Party doesn't. We don't feel that we need to carry around guns and ammunition because we think the system works. And obviously, you don't think the system works, do you?
-
-[01:53:29] Caller 9:  
+[01:53:29] Caller 9 (Jay):  
 You think that the system works. So if you call nine one one right now because a man is breaking into your house with a gun, you are going to be saved, right? There's
 
 [01:53:37] Charlie:  
 Nobody to kill you. And what you're basically saying is, you do not feel that the system works. Therefore, it is necessary for you to go out and get some weapons and get some guns to to protect yourself against the quote unquote federal system. Isn't that correct?
 
-[01:53:55] Caller 9:  
+[01:53:55] Caller 9 (Jay):  
 What I'm protecting myself is against a socialist system, which this president and his administration have set up, in which they are, which which they are pushing, in which liberals like yourself want government be involved in every decision that I make.
 
 [01:54:12] Charlie:  
 What? Let me ask you a question. Under what circumstances would you actually use that gun to quote unquote defend yourself against the federal gun government? I'm going to protect myself. Give me the exact circumstance, so I'll know.
 
-[01:54:23] Caller 9:  
+[01:54:23] Caller 9 (Jay):  
 I'm going to protect myself under anything which is deemed unconstitutional by my party.
 
-[01:54:31] Caller 9:  
+[01:54:31] Caller 9 (Jay):  
 Huh.
 
 [01:54:31] Charlie:  
 And so and so, if some guys in your your group tell you that the government did something constitutional, you're going to get your gun and take action, isn't
 
-[01:54:39] Caller 9:  
+[01:54:39] Caller 9 (Jay):  
 Correct? I've got my own mind. I can make up my own mind. All
 
 [01:54:43] Art Bell:  
 Right. Well, all right. Hold it, gentlemen. Gentlemen, hold it a second. The story I've got here, the Associated Press story, says that if the freemen are attacked, if blood flows in Montana, that the Eastern Montana Militia will attack military targets. Is that Eastern
 
-[01:54:56] Caller 9:  
+[01:54:56] Caller 9 (Jay):  
 Oregon, sir?
 
 [01:54:58] Art Bell:  
 Eastern Oregon will attack military targets. Is that correct?
 
-[01:55:00] Caller 9:  
+[01:55:00] Caller 9 (Jay):  
 That is not the only militia that's involved in this, sir.
 
 [01:55:03] Art Bell:  
 I understand, but that is basically a correct statement.
 
-[01:55:08] Caller 9:  
+[01:55:08] Caller 9 (Jay):  
 That is a correct statement.
 
 [01:55:09] Charlie:  
 Do you agree with that action? If that action is taken, would you agree with it?
 
-[01:55:12] Caller 9:  
+[01:55:12] Caller 9 (Jay):  
 If that if that action is taken, I will do whatever I can to preserve what rights I have.
 
 [01:55:16] Charlie:  
 Well, you know that's a you can you know something you don't even have the nerve to sit there. Hold it a second. You don't even have the nerve to sit there and say, you know what? If they take that action, you're damn straight, Art. I'm going to get my gun and I'm going to go out and I'm gonna kill somebody and do whatever I have to do. Why did you say that?
 
-[01:55:33] Caller 9:  
+[01:55:33] Caller 9 (Jay):  
 You're damn straight. Oh,
 
 [01:55:35] Charlie:  
 I finally squeeze that out of you.
 
-[01:55:38] Caller 9:  
+[01:55:38] Caller 9 (Jay):  
 You are damn straight. You've never asked me that question. You are damn straight.
 
-[01:55:42] Caller 9:  
+[01:55:42] Caller 9 (Jay):  
 Huh.
 
 [01:55:43] Charlie:  
 And you don't consider you don't consider yourself a terrorist.
 
-[01:55:46] Caller 9:  
+[01:55:46] Caller 9 (Jay):  
 I do not consider myself a terrorist. I consider myself a rebel.
 
 [01:55:49] Charlie:  
 Uh huh. And and you being a rebel, you're gonna get your gun and you're gonna go out and kill some FBI agents. Is that what you're gonna do?
 
-[01:55:55] Caller 9:  
+[01:55:55] Caller 9 (Jay):  
 In in
 
 [01:55:57] Charlie:  
 In
 
-[01:55:57] Caller 9:  
+[01:55:57] Caller 9 (Jay):  
 1776, John Hancock was a liberal or was a was a rebel. He established what you're living under today. Let me cut. He he established what you're living under today because he was a
 
 [01:56:11] Charlie:  
 Rebel. Let me tell you something, and you get this through your thick skull. If you pick up a gun and you go after federal or police officers, a, you're going to get your butt killed, and you deserve to get killed. Just like the Afghans did.
 
-[01:56:23] Caller 9:  
+[01:56:23] Caller 9 (Jay):  
 You are nothing.
 
 [01:56:23] Charlie:  
 But listen to this.
 
-[01:56:24] Caller 9:  
+[01:56:24] Caller 9 (Jay):  
 Just like the Afghans did, right,
 
 [01:56:26] Charlie:  
 Sir? What you are, what you are, is a criminal, pure and simple. I've never committed a criminal act in my life, and then you can wrap it around. You can say, oh, Thomas Jefferson, and how about the Constitution? Don't give me that crap. Common sense tells me, sir. When you kill
 
-[01:56:43] Caller 9:  
+[01:56:43] Caller 9 (Jay):  
 Innocent people, I've already told you
 
 [01:56:44] Charlie:  
@@ -2056,106 +2047,106 @@ How I believe. Common sense tells me, when you kill innocent people, you are a c
 [01:56:49] Unknown Speaker 25:  
 Period.
 
-[01:56:50] Caller 9:  
+[01:56:50] Caller 9 (Jay):  
 Who have I killed?
 
 [01:56:51] Charlie:  
 And you just went through saying, you just went through saying a minute ago, didn't you, that you wouldn't kill a police officer? Didn't you say that?
 
-[01:56:58] Caller 9:  
+[01:56:58] Caller 9 (Jay):  
 I said
 
 [01:56:59] Charlie:  
 That I would.
 
-[01:57:00] Caller 9:  
+[01:57:00] Caller 9 (Jay):  
 Do what I have been asked to do to military posts. I never said I would kill anybody.
 
 [01:57:05] Charlie:  
 Well, you just said a second ago that if they give the word, you're going
 
-[01:57:09] Caller 9:  
+[01:57:09] Caller 9 (Jay):  
 To have somebody out there, or or what?
 
 [01:57:12] Charlie:  
 Are you confused or something?
 
-[01:57:13] Caller 9:  
+[01:57:13] Caller 9 (Jay):  
 I'm not confused. I just know that I'm beating a dead horse right here.
 
-[01:57:17] Caller 9:  
+[01:57:17] Caller 9 (Jay):  
 Are you going to twist my words? You're going to make me say what you want me to say, just like no, no, no, no, no. I really, I really want me finish.
 
 [01:57:27] Charlie:  
 I'm
 
-[01:57:27] Caller 9:  
+[01:57:27] Caller 9 (Jay):  
 Dead. All right, Charlie buddy, Bill Clinton sitting in that damn White House right now is doing to me. He is restricting my freedoms. He is restricting the freedoms of every American-born person in this country.
 
 [01:57:42] Charlie:  
-Okay, it's Bill. Okay, it's Bill Clinton's fault. Bill Clinton's too liberal. I understand all that. All I want to know, and I really, honestly want to know this: if if if these guys in in Montana are viciously killed, and you know they burn down the building, and it's terrible, and they give and they and they give the orders to
+Okay, it's Bill. Okay, it's Bill Clinton's fault. Bill Clinton's too liberal. I understand all that. All I want to know, and I really, honestly want to know this: if these guys in Montana are viciously killed, and you know they burn down the building, and it's terrible, and they give the orders to you...
 
-[01:58:02] Unknown Speaker 26:  
-You. Were
-
-[01:58:03] Caller 9:  
-The people in Waco massacred, sir?
+[01:58:01] Caller 9 (Jay):  
+Do you believe the people in Waco were massacred, sir?
 
 [01:58:04] Charlie:  
-Well, I'm just I'm just asking you
+Well, I'm just asking you, what are you going to do?
 
-[01:58:06] Caller 9:  
-What are you going to do? I've answered my question. I've answered your questions for the last five minutes. Were the people in Waco massacred?
+[01:58:06] Caller 9 (Jay):  
+Answer my question. I've answered your questions for the last five minutes. Were the people in Waco massacred?
 
 [01:58:12] Charlie:  
-Were they were they massacred? No, not in my opinion, but in your opinion, in your opinion, they were massacred. All I want to all I want to know is a yes or no. If if if these people in Montana are, in your opinion, massacred, are you going to are you going to pick up your gun and take action?
+Were they massacred? No, not in my opinion, but in your opinion...
 
-[01:58:29] Caller 9:  
-I'm telling you, I will do what my commander tells me to
+[01:58:16] Caller 9 (Jay):  
+Okay, and that's exactly what I'm saying right there.
 
-[01:58:31] Unknown Speaker 27:  
-Do. And
+[01:58:17] Charlie:  
+In your opinion, they were massacred. All I want to know is a yes or no. If these people in Montana are, in your opinion, massacred, are you going to pick up your gun and take action?
 
-[01:58:32] Charlie:  
-If your commander tells you to go out and pick, I'm telling
+[01:58:29] Caller 9 (Jay):  
+I'm telling you, I will do what my commander tells me to do.
 
-[01:58:35] Caller 9:  
-You, sir. And I'll leave it at this: what my commander tells me to do, I will do.
+[01:58:31] Charlie:  
+And if your commander tells you to go out and pick...
+
+[01:58:34] Caller 9 (Jay):  
+I'm telling you, sir. And I'll leave it at this: what my commander tells me to do, I will do.
 
 [01:58:40] Charlie:  
-And that's what the. And if your commander, that's the bottom
+And that's what the... And if your commander tells...
 
-[01:58:42] Caller 9:  
-Line. Don't I don't I don't need any more questions. I've told you my bottom line.
+[01:58:41] Caller 9 (Jay):  
+That's the bottom line. Don't... I don't need any more questions. I've told you my bottom line.
 
 [01:58:45] Charlie:  
 That's it. Well, your bottom, your bottom. You know what your bottom line is, John.
 
-[01:58:48] Caller 9:  
+[01:58:48] Caller 9 (Jay):  
 I am done, sir.
 
 [01:58:49] Charlie:  
 Your bottom line is that is that basically you will go out and kill anyone that you have to kill. If it's gotten to if it's gotten to that point, you're just going to get yourself killed and a bunch of innocent people killed. Period.
 
-[01:59:04] Caller 9:  
+[01:59:04] Caller 9 (Jay):  
 I got five words. You're looking at a revolution.
 
 [01:59:07] Charlie:  
 Well, you're looking. You know what you're
 
-[01:59:09] Caller 9:  
+[01:59:09] Caller 9 (Jay):  
 Looking at. That's
 
 [01:59:10] Charlie:  
 It. I'm done
 
-[01:59:11] Caller 9:  
+[01:59:11] Caller 9 (Jay):  
 Talking
 
 [01:59:11] Charlie:  
 To
 
-[01:59:11] Caller 9:  
+[01:59:11] Caller 9 (Jay):  
 This person, Art.
 
 [01:59:12] Charlie:  
@@ -2164,19 +2155,19 @@ Let me tell you something. You're looking at a group of nutcases. a small group 
 [01:59:42] Art Bell:  
 So you're saying, you're saying, Jay, this is going to be a revolution.
 
-[01:59:47] Caller 9:  
+[01:59:47] Caller 9 (Jay):  
 That's what you're looking at, sir. Yes. I'm done talking to Charlie. I'll I'll answer the questions you have to say. But if that man is still here and he's going to call me, what his party is accusing everybody else I'm through talking to the man. If he can talk to me, if he can talk to me civilly, and he can debate the issue without calling me an extremist, without calling me a fascist, without calling me whatever he wants,
 
 [02:00:10] Art Bell:  
 All right. I'll tell you what. Let's do. Let's let's reduce it to this. Let's talk about the freemen in Montana, Jay. I really would like to hear from you. Why you think the freemen need to be defended if necessary with arms and or and or attacks on the military or a revolution or whatever? Why is their protection justified, Jay?
 
-[02:00:30] Caller 9:  
+[02:00:30] Caller 9 (Jay):  
 Sir, they they have they have not been convicted of any crime. If I remember right, in the Constitution of the United States, it says that you are innocent until proven guilty. the the The mainstream media and other programs have these people deemed guilty without ever going to trial. Mr. O.J. Simpson got to have his trial.
 
 [02:00:54] Charlie:  
 Well, you're leaving out. You're leaving out.
 
-[02:00:56] Caller 9:  
+[02:00:56] Caller 9 (Jay):  
 I'm not talking to you. I'm talking to Mr. Hartbell.
 
 [02:00:58] Art Bell:  
@@ -2185,13 +2176,13 @@ Right. All right. I I will allow Charlie to respond. We'll try to keep it civil,
 [02:01:05] Charlie:  
 The part the part that he's leaving out leaving out if had O.J. Simpson locked himself out locked himself in a building and put up a gun and said, you know what, you guys are not going to arrest me. Period. You know what would happen to O.J. Simpson? O.J. Simpson would have would have probably gotten killed. Thing is, is that these guys have not been convicted of anything. Sir, can I ask you a question? Let me make my point. Can I ask you one one question?
 
-[02:01:31] Caller 9:  
+[02:01:31] Caller 9 (Jay):  
 Yeah, Charlie, you believe that O.J. Simpson was guilty or not guilty?
 
 [02:01:34] Charlie:  
 He he he
 
-[02:01:35] Caller 9:  
+[02:01:35] Caller 9 (Jay):  
 Gave himself up to
 
 [02:01:38] Art Bell:  
@@ -2200,37 +2191,37 @@ Trial. Charlie, ask answer his question, Charlie.
 [02:01:40] Charlie:  
 O.J. Simpson was found not guilty.
 
-[02:01:43] Caller 9:  
+[02:01:43] Caller 9 (Jay):  
 No, I want to know what you believe, sir.
 
 [02:01:45] Charlie:  
 I think he was guilty as hell.
 
-[02:01:46] Caller 9:  
+[02:01:46] Caller 9 (Jay):  
 Okay, so he's walking free when he committed a heinous crime as he did.
 
 [02:01:51] Charlie:  
 O.J. Simpson, this is a key point. This is a key point. It's very very important. O.J. Simpson gave himself up to the police. He decided, you know what? So if I give
 
-[02:02:00] Caller 9:  
+[02:02:00] Caller 9 (Jay):  
 Myself up to police, no matter who the hell I've killed, I'm free to go as I wish because I've given myself up to the police, right, sir?
 
 [02:02:08] Charlie:  
 Well, the problem with those guys,
 
-[02:02:09] Caller 9:  
+[02:02:09] Caller 9 (Jay):  
 No, right, sir?
 
 [02:02:10] Charlie:  
 Have those guys
 
-[02:02:10] Caller 9:  
+[02:02:10] Caller 9 (Jay):  
 Gone to giving
 
 [02:02:11] Charlie:  
 Themselves up?
 
-[02:02:12] Caller 9:  
+[02:02:12] Caller 9 (Jay):  
 Tell me,
 
 [02:02:13] Art Bell:  
@@ -2239,35 +2230,32 @@ Charlie, answer his question.
 [02:02:14] Charlie:  
 Which is what?
 
-[02:02:15] Caller 9:  
+[02:02:15] Caller 9 (Jay):  
 So if if I go out and I kill as many military people as I possibly can, if I give myself up to police, I'm free to go, just like OJ Simpson was.
 
 [02:02:24] Charlie:  
 No, if you give yourself up to police, then there's a trial. They'll probably find you but guilty, and you'll probably get the death penalty. But you gave yourself up to police. The guys in Montana. That's
 
-[02:02:35] Caller 9:  
+[02:02:35] Caller 9 (Jay):  
 What I'm telling you. There's a double standard here when it comes when it comes to people that stand on the way that I stand in the way that Charlie wants to see that they stand.
 
 [02:02:43] Charlie:  
 All I want to see is these guys. You know what? You said OJ Simpson
 
-[02:02:47] Caller 9:  
+[02:02:47] Caller 9 (Jay):  
 Was guilty, correct, sir?
 
 [02:02:48] Charlie:  
 Let's say no. Let's say they're innocent. Let's say the guys in Montana. No, I'm not. Let me make my point.
 
-[02:02:52] Caller 9:  
+[02:02:52] Caller 9 (Jay):  
 If he was if he was innocent, sir.
 
 [02:02:54] Charlie:  
-Let's say the guys in Montana are innocent. Let's say they're all innocent, okay? All we're asking is that the guys in Montana give themselves up and go to trial. If you refuse to give yourself up and you're running at the
+Let's say the guys in Montana are innocent. Let's say they're all innocent, okay? All we're asking is that the guys in Montana give themselves up and go to trial. If you refuse to give yourself up and you're running from the cops...
 
-[02:03:07] Unknown Speaker 28:  
-Top,
-
-[02:03:08] Caller 9:  
-Why don't you put them? Why don't you give them a jury of their peers, such as myself, just like OJ Simpson?
+[02:03:06] Caller 9 (Jay):  
+Sir, why don't you put them... Why don't you give them a jury of their peers, such as myself, just like O.J. Simpson?
 
 [02:03:13] Charlie:  
 You can't do it until they give themselves up. Why don't they give themselves up?
@@ -2275,101 +2263,74 @@ You can't do it until they give themselves up. Why don't they give themselves up
 [02:03:16] Art Bell:  
 All right, that's a fair question, Jay. They could give themselves up, and surely they would get a trial, correct?
 
-[02:03:23] Caller 9:  
+[02:03:23] Caller 9 (Jay):  
 Correct, but whose jury would they have? Would they have a jury of people to think like-minded as me, as OJ Simpson did, or would they have people that are not like-minded, like myself, like Charlie?
 
 [02:03:36] Art Bell:  
 In other words, they don't trust the jury system, Charlie.
 
 [02:03:39] Charlie:  
-Oh,
+Oh, I don't know. Maybe Jeff Dahmer should have gotten a whole bunch of, you know, fellow cannibals for his...
 
-[02:03:39] Caller 9:  
-I
-
-[02:03:39] Charlie:  
-Don't know. Maybe, maybe Jeff Dahmer should have gotten a whole bunch of bunch of you know, follow compare this movement to
-
-[02:03:49] Caller 9:  
-Jeffrey Dahmer, who slaughtered children and raped children. Don't even compare them.
+[02:03:44] Caller 9 (Jay):  
+Don't you even... Sir, sir, sir, sir, sir. Don't even compare this movement to Jeffrey Dahmer, who slaughtered children and raped children. Don't even compare them.
 
 [02:03:54] Charlie:  
-Oh
+Oh, no, no, no. All you want to do is go out...
 
-[02:03:54] Caller 9:  
-No,
-
-[02:03:55] Charlie:  
-No,
-
-[02:03:55] Unknown Speaker 29:  
-No!
-
-[02:03:55] Caller 9:  
+[02:03:55] Caller 9 (Jay):  
 That is unfair, and that is unprecedented. That is not even fair.
 
-[02:03:59] Unknown Speaker 30:  
-Don't even compare. All
+[02:03:57] Charlie:  
+No! All you want to...
+
+[02:03:59] Caller 9 (Jay):  
+Don't even compare.
 
 [02:04:00] Charlie:  
-You want to do is go out and shoot police officers. That's what you want to do when you get the word. Don't
+Oh, no. All you want to do is go out and shoot police officers. That's what you want to do when you get the word.
 
-[02:04:05] Unknown Speaker 31:  
-Even compare.
+[02:04:03] Caller 9 (Jay):  
+Don't you even compare.
 
-[02:04:06] Caller 9:  
-Let me say one more story, sir. When it comes to a child who is innocent, who is under ten years old, is being raped and slaughtered by a man, I am not raping and slaughtering anybody under ten years
+[02:04:05] Charlie:  
+Let me tell you... Let me tell you something.
 
-[02:04:16] Unknown Speaker 32:  
-Old. No, you're just going
+[02:04:05] Caller 9 (Jay):  
+That is a totally different story, sir. When it comes to a child who is innocent, who is under ten years old, is being raped and slaughtered by a man, I am not raping and slaughtering anybody under ten years old.
 
 [02:04:16] Charlie:  
-Out.
+No, you're just going out...
 
-[02:04:17] Caller 9:  
-You're
-
-[02:04:18] Unknown Speaker 33:  
-Just
+[02:04:17] Caller 9 (Jay):  
+Don't you even...
 
 [02:04:18] Charlie:  
-Going out killing innocent police officers when you get the word from up above that it's okay. You go out and blast. At least I'll say this for Jeffrey Dahmer. He was crazy. You're not crazy. You're just going to get the word and go out and blast police officers, aren't you?
+You're just going out killing innocent police officers when you get the word from up above that it's okay. You go out and blast. At least I'll say this for Jeffrey Dahmer. He was crazy. You're not crazy. You're just going to get the word and go out and blast police officers, aren't you?
 
-[02:04:31] Caller 9:  
+[02:04:31] Caller 9 (Jay):  
 You have absolutely no idea.
 
 [02:04:33] Charlie:  
-Oh, you just said
+Oh, you just said that's what you want to do.
 
-[02:04:33] Unknown Speaker 34:  
-That's
+[02:04:33] Caller 9 (Jay):  
+You have absolutely no idea.
 
-[02:04:34] Caller 9:  
-What you want to do. You keep in
+[02:04:34] Charlie:  
+You just said that you'll do whatever...
 
-[02:04:35] Charlie:  
-Your mind
+[02:04:35] Caller 9 (Jay):  
+You keep in your mind what the hell you want to keep in your mind, sir.
 
-[02:04:36] Unknown Speaker 35:  
-What
-
-[02:04:36] Caller 9:  
-The hell you want
-
-[02:04:37] Charlie:  
-To
-
-[02:04:37] Caller 9:  
-Keep in your mind, sir.
-
-[02:04:39] Charlie:  
-You just said that you'll do whatever your commander tells you to do. Now that's what you just said.
+[02:04:38] Charlie:  
+You just said that you'll do whatever your commander tells you to do. Now that's what you just said. That's what you just said.
 
 [02:04:43] Art Bell:  
 All right, you two. All right, you two. We're going to hold it right there, and I wanted to give everybody an idea of what's going on out there, and I think they've got that idea. We'll be right back. All right, well that about does it for this half hour, and I'm not sure where you'd go after all that anyway. So we'll be back in most markets in a moment, and you can react to what you've just heard if you wish.Cursed to live in interesting times, right?
 
 [02:07:09] Art Bell:  
-The things that happen in the middle of the night, huh? Good morning, everybody. The largest live overnight talk show in America, in fact, the world. This is Coast to Coast AM. Good to be here. If you don't have a chill running down your spine and a hair in back your neck isn't standing up, then you don't have a spine and you don't have hair. God, are we in trouble? So that you understand what we're talking about this morning, I'm going to kind of update you here. Associated Press story cleared the wire. I don't know, about an hour ago. Associated Press: Members of the Eastern Oregon Militia say they are now prepared to declare war on the U.S. military if the Freeman Standoff in Montana turns violent. Walt Hassy, who describes himself as legal advisor to the militia, says there are no civilian targets. He says the targets will be military. The FBI issued a nationwide alert to law enforcement agencies on April 23, warning of a militia quote war plan end quote. Hassy says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the freemen, protect their rights. Hassy warns if federal agents storm in, people are killed in Montana. There's going to be retribution.He says militia members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. Says the militia is not involved in terrorism. Now, from the Herald and News, Klamath Falls, Oregon, Sunday, May 5th, I have that FBI bulletin, and it reads as follows: The alleged militia war warning that prompted the FBI to issue an alert to law enforcement agencies contained a [passage omitted] A couple of faxes, dear Art. On tonight's local news, it was reported that here in Central Illinois, a group of 30 militia members, calling themselves Freeman sympathizers, have filed liens on the properties of several local government officials. They claim this is going on all around the country, unknown to the officials involved until a check is done on the property for such purposes as loans. As soon as the militia members try to call in liens, The police will attempt to arrest them. Liberals sue in Illinois. Or this, hey militia, wake up! High art. If the militia showed any hint of intelligence, they would realize the futility of their beliefs. This is obvious by looking at both outcomes of militia activity against the U.S. military. One, if the militia engages the military in the U.S., they'll more than likely be crushed. Two, should by some fluke they get the upper hand on the U.S. military, it would leave this country wide open for attacks from other nations. It would be a feeding frenzy between every nation that's ever been hostile to the U.S. The militia would be incapable of defending the U.S. from foreign military aggression. Either way, America loses. If the militia wants to make America work, they'd better learn to have their revolution in the voting booth, not in the streets of America. Well, that's what I've been warning right along. Don't you understand? If this occurs, if a war, an insurrection begins, we all lose. One way or the other. we lose. If the government wins, we lose. If the militia, unlikely, wins, we lose. If there's ongoing conflict, we lose. If there's a war, and there's retribution that begins from both sides, we lose. If this begins, you try and figure a way that we win, because I can't. West of the Rockies, you're on the air.
+The things that happen in the middle of the night, huh? Good morning, everybody. The largest live overnight talk show in America, in fact, the world. This is Coast to Coast AM. Good to be here. If you don't have a chill running down your spine and a hair in back your neck isn't standing up, then you don't have a spine and you don't have hair. God, are we in trouble? So that you understand what we're talking about this morning, I'm going to kind of update you here. Associated Press story cleared the wire. I don't know, about an hour ago. Associated Press: Members of the Eastern Oregon Militia say they are now prepared to declare war on the U.S. military if the Freeman Standoff in Montana turns violent. Walt Hassy, who describes himself as legal advisor to the militia, says there are no civilian targets. He says the targets will be military. The FBI issued a nationwide alert to law enforcement agencies on April 23, warning of a militia quote war plan end quote. Hassy says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the freemen, protect their rights. Hassy warns if federal agents storm in, people are killed in Montana. There's going to be retribution.He says militia members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. Says the militia is not involved in terrorism. Now, from the Herald and News, Klamath Falls, Oregon, Sunday, May 5th, I have that FBI bulletin, and it reads as follows: The alleged militia war warning that prompted the FBI to issue an alert to law enforcement agencies contained a suggested list of targets of opportunity, including federal satellite uplinks and communication centers, military fuel depots, military and law enforcement storage facilities and aircraft on the ground, law enforcement communication centers, troop equipping and staging centers, Internal Revenue Service record facilities, senior federal law enforcement officials, Federal Reserve Board governors, media installations that are, quote, "not providing the people with what's really going on," end quote. Lists ABC, CBS, CNN, and NBC. Continuing, the militia plan concludes, quote, "These are just ideas. There are many other targets of opportunity, things that must, in fact, be protected." On the list of things to be protected, loyal federal, state, and local officials. "We need them," it says, "when this is all over." Secure public water, sewer, and power facilities, things that would otherwise disrupt the civilian population. Move to protect outspoken members of the community. It also calls for seizing jails and sweeping civilian gun stores and confiscating weapons. And then it adds at the end, "Be sure to leave a receipt for what you take." A couple of faxes, dear Art. On tonight's local news, it was reported that here in Central Illinois, a group of 30 militia members, calling themselves Freeman sympathizers, have filed liens on the properties of several local government officials. They claim this is going on all around the country, unknown to the officials involved until a check is done on the property for such purposes as loans. As soon as the militia members try to call in liens, The police will attempt to arrest them. Liberals sue in Illinois. Or this, hey militia, wake up! High art. If the militia showed any hint of intelligence, they would realize the futility of their beliefs. This is obvious by looking at both outcomes of militia activity against the U.S. military. One, if the militia engages the military in the U.S., they'll more than likely be crushed. Two, should by some fluke they get the upper hand on the U.S. military, it would leave this country wide open for attacks from other nations. It would be a feeding frenzy between every nation that's ever been hostile to the U.S. The militia would be incapable of defending the U.S. from foreign military aggression. Either way, America loses. If the militia wants to make America work, they'd better learn to have their revolution in the voting booth, not in the streets of America. Well, that's what I've been warning right along. Don't you understand? If this occurs, if a war, an insurrection begins, we all lose. One way or the other. we lose. If the government wins, we lose. If the militia, unlikely, wins, we lose. If there's ongoing conflict, we lose. If there's a war, and there's retribution that begins from both sides, we lose. If this begins, you try and figure a way that we win, because I can't. West of the Rockies, you're on the air.
 
 [02:14:01] Gary:  
 Good morning, Art. This is Gary in Phoenix.
@@ -2696,13 +2657,10 @@ Well.
 And if he can't get them to surrender, then you know.
 
 [02:37:45] Art Bell:  
-Well, actually, if you recall his words when he came out, at one point he just gave up. He said, " It's not going to work. It's going to end badly. These people's ideology is very close in many ways to that of the people in Waco. In other words, it's going to end in fire and death. Yep. And maybe that is the way it's going to end. And if it ends that way, then apparently there's all these people who are ready to step in and start attacking military targets. They
-
-[02:38:11] Unknown Speaker 37:  
-Say. Well,
+Well, actually, if you recall his words when he came out, at one point he just gave up. He said, " It's not going to work. It's going to end badly. These people's ideology is very close in many ways to that of the people in Waco. In other words, it's going to end in fire and death. Yep. And maybe that is the way it's going to end. And if it ends that way, then apparently there's all these people who are ready to step in and start attacking military targets, they say.
 
 [02:38:11] Kevin:  
-I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, " Hey, we're forming a militia." Now, if these fringe groups want to say, " Well, hey, you know, they formed a militia, went in and took it," then then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
+Well, I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, " Hey, we're forming a militia." Now, if these fringe groups want to say, " Well, hey, you know, they formed a militia, went in and took it," then then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
 
 [02:38:54] Art Bell:  
 All right, sir, I appreciate it. Boy, I'll tell you, this wears you down. I feel worn down after this show this morning. Worn down, discouraged. It's like you see it coming. It's like I used to live in Amarillo, Texas. It's in the Panhandle of Texas, up in the middle of the Panhandle. Amarillo Air Force Base, and we used to have these storms in Amarillo, and you would you would look up and there'd be a blue sky, and then to the horizon there'd be clouds that would build to fifty, sixty thousand feet, and there'd be a storm front headed toward you. And ahead of this storm front, there would be a solid red wall. It was terrifying. Many times they sprouted tornadoes. You know, I used to chase the damn things. But I feel like one of those solid red walls is headed at us right now, and I've got about as much chance to stop it as I did in Amarillo. It's one of those things that you sit back. It's like a spectator sport. You know, you sit back and you watch it, and it will inevitably reach you and come sweeping across you. And you've got about as much chance of stopping what's about to occur as you do one of those red walls.First-time caller line, you're on the air.
@@ -2797,14 +2755,17 @@ I'm not worried about peanuts.
 [02:42:23] Art Bell:  
 And the elephant, the elephant's about to step on you, and you're worried about peanuts.
 
-[02:42:27] Unknown Speaker 38:  
-If we
-
 [02:42:27] Jim (Spokane):  
-Took an, I realize how how disastrous this could be, but the thing of it is, is that if we want to have a debate and listen and find out more about their position, and find out what
+If we took an... I realize how disastrous this could be, but the thing of it is, is that if we want to have a debate and listen and find out more about their position...
+
+[02:42:38] Art Bell:  
+Look, look...
+
+[02:42:38] Jim (Spokane):  
+And find out what makes them tick, at least...
 
 [02:42:39] Art Bell:  
-Makes them tick, look, look, look, look, look. I don't control these debates. I have a situation where I stand back and I let people go at each other on the air. I'm not changing it. So if you're bitching about the fact that they were calling each other names or that Charlie called them names, you're wasting airtime.
+Yeah, yeah, yeah, look, look, look, look, look. I don't control these debates. I have a situation where I stand back and I let people go at each other on the air. I'm not changing it. So if you're bitching about the fact that they were calling each other names or that Charlie called them names, you're wasting airtime.
 
 [02:42:56] Jim (Spokane):  
 Well, I think that you wasted airtime having
@@ -2840,7 +2801,7 @@ All right. Let's see what you think about a couple of the items. All right.
 Okay.
 
 [02:44:11] Art Bell:  
-[passage omitted]
+The list includes federal satellite uplinks, telecommunication centers, military fuel depots, military and law enforcement storage facilities, aircraft on the ground, law enforcement communication centers, troop equipping and staging centers, Internal Revenue records facilities, senior federal law enforcement officials, Federal Reserve Board governors, and media installations.
 
 [02:44:36] Slick Willie:  
 Media.

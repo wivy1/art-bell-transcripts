@@ -2453,19 +2453,16 @@ But you say that you don't want that copper portion of the wire in the water.
 That's right.
 
 [02:05:29] Art Bell:  
-[passage omitted]
+So you only want the nickels in the water?
 
-[02:05:30] Unknown Speaker 18:  
-[passage omitted]
-
-[02:05:31] Wayne Green:  
-[passage omitted]
+[02:05:30] Wayne Green:  
+Just the nickel in the water, right. If you had palladium, that would work a little better, but nickel works fine.
 
 [02:05:35] Art Bell:  
-Yeah,
+Yeah, but you...
 
 [02:05:36] Wayne Green:  
-But Doctor Patterson has been very successful with his nickel coated and then palladium coated on top of that.
+Doctor Patterson has been very successful with his nickel coated and then palladium coated on top of that.
 
 [02:05:43] Art Bell:  
 Okay, but, Dwayne, you would solder the wire to the edge of the nickel and then just dip the nickel into the water?
@@ -3207,11 +3204,17 @@ Yes.
 [02:30:58] Caller 19:  
 He said that he used sodium bicarbonate.
 
-[02:31:01] Unknown Speaker 22:  
-[passage omitted]
+[02:31:01] Wayne Green:  
+Yeah. Potassium carbonate is better.
 
-[02:31:04] Caller 19:  
-[passage omitted]
+[02:31:05] Caller 19:  
+Is potassium bicarbonate better?
+
+[02:31:07] Wayne Green:  
+Yeah.
+
+[02:31:07] Caller 19:  
+Okay. Ah, that's it. Thanks a lot.
 
 [02:31:09] Art Bell:  
 All right. Thank you, West of the Rockies. You're on the air with Wayne Green. Hi.
@@ -3888,26 +3891,17 @@ Okay, number three. Talking about automatic cars with automatic transmissions. I
 [02:59:00] Art Bell:  
 All right. Well, I'm not an expert on cars, but as far as I know, that is roughly what automatic transmissions do. There's very, very little, and and of course that depends on your idle speed as well. I'm not an automotive expert, so we'll have to ask somebody else. We will be right back. This is CBC. Sing
 
-[02:59:34] Unknown Speaker 29:  
-[passage omitted]
-
-[02:59:51] Unknown Speaker 30:  
-[passage omitted]
-
-[02:59:53] Unknown Speaker 29:  
-[passage omitted]
-
 [02:59:56] Art Bell:  
 Actually, it's a full moon up there. It's beautiful too.
 
-[02:59:58] Unknown Speaker 29:  
-[passage omitted]
+[03:00:04] Art Bell:  
+Good morning, everybody. This is Maria.
 
-[03:00:06] Art Bell:  
-Maria. What a voice! That's
+[03:00:28] Art Bell:  
+What a voice! That's my Saturday morning music. Kind of launches me into the weekend.
 
-[03:00:30] Art Bell:  
-My Saturday morning music. Kind of launches me into the weekend. And I'll tell you, with the survey is coming in the way they are, it's going to be a good celebration weekend for me. Number one at L. A. It's
+[03:00:38] Art Bell:  
+And I'll tell you, with the surveys coming in the way they are, it's going to be a good celebration weekend for me. Number one in L.A.!
 
 [03:00:48] Art Bell:  
 Like a kid's dream come true, you know. It really is. L.A. is the second largest market in the United States, and we cleaned it up, along with so many others. It's great. Thank you all. It's going to be a good reason for me to celebrate. Probably get stinky faced later this weekend, and I don't do that very frequently. And I think this weekend's going to be an exception. East of the Rockies, you're on the air. Hello.
