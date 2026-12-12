@@ -312,7 +312,7 @@ Well, it's always good to start with very simple questions like what is the natu
 [00:28:26] Art Bell:  
 Yes.
 
-[00:28:27] Dean Radin:  
+[00:28:26] Dean Radin:  
 Yes. Especially late at night.
 
 [00:28:29] Art Bell:  
@@ -357,7 +357,7 @@ That's right.
 [00:31:57] Dean Radin:  
 Of quantum mechanics,
 
-[00:31:57] Art Bell:  
+[00:31:58] Art Bell:  
 That's right.
 
 [00:31:58] Dean Radin:  
@@ -1136,7 +1136,7 @@ Yes, yes, I'm here.
 [01:33:53] Art Bell:  
 Well, what in the world were you doing?
 
-[01:33:56] Caller 3:  
+[01:33:57] Caller 3:  
 Trying to figure out how it works, but I got it now, Art. Thank you.
 
 [01:34:00] Art Bell:  
@@ -1340,7 +1340,7 @@ Yes, actually.
 [01:49:57] Caller 6 (Blake):  
 Oh, man! I've been a fan of you for so long.
 
-[01:49:59] Art Bell:  
+[01:50:00] Art Bell:  
 Thank you.
 
 [01:50:00] Caller 6 (Blake):  
@@ -1370,7 +1370,7 @@ Hi.
 [01:51:23] Caller 7:  
 Hi, Art.
 
-[01:51:25] Art Bell:  
+[01:51:24] Art Bell:  
 Hi.
 
 [01:51:25] Caller 7:  
@@ -1451,7 +1451,7 @@ There is a thought.
 [01:57:14] Dean Radin:  
 Reduce psychic abilities.
 
-[01:57:14] Art Bell:  
+[01:57:15] Art Bell:  
 Right, there's a thought. Hold that. We'll come back and discuss that.
 
 [01:57:21] Leo Ashcraft:  

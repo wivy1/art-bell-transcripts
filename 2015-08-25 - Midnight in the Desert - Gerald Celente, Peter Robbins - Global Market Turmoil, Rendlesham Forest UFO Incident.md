@@ -923,7 +923,7 @@ Well, obviously you're hurt. Do you want a debate with him over this?
 [01:29:15] Peter Robbins:  
 Oh yes, I'd love to.
 
-[01:29:17] Art Bell:  
+[01:29:16] Art Bell:  
 You would?
 
 [01:29:17] Peter Robbins:  
@@ -1731,5 +1731,5 @@ Guys, listen.
 [02:18:07] Peter Robbins:  
 I'm sorry. I've never been so badly attacked for trying to tell the truth as I have tonight.
 
-[02:18:08] Art Bell:  
+[02:18:11] Art Bell:  
 I know. I understand. I'm sorry. We're actually gonna have to cut it off right there. But thank you, Peter, for being here.

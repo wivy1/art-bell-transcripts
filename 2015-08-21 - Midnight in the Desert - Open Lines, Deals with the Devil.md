@@ -216,7 +216,7 @@ Yeah, I just made it up.
 [00:16:16] Art Bell:  
 So you-
 
-[00:16:17] Caller 3:  
+[00:16:16] Caller 3:  
 I didn't have a book that told me to do that. I just did it.
 
 [00:16:19] Art Bell:  
@@ -360,7 +360,7 @@ Please state your business. Please state your business.
 [00:21:22] Art Bell:  
 What point- Wait a minute. Okay, stop, stop, stop, stop. You're telling me the cops came out with a bullhorn. They're yelling at the saucer to please state your business, or what?
 
-[00:21:34] Caller 4 (Mike):  
+[00:21:35] Caller 4 (Mike):  
 They just wanted to know what's going on. Shine the lights on it, and let me fast forward because I know you're short on time. All the way to the end.
 
 [00:21:43] Art Bell:  
@@ -501,7 +501,7 @@ Oh my goodness!
 [00:29:19] Caller 5 (Lewis):  
 Yeah, it's been over a hundred, and you know the only thing that ever went wrong was just a quick bout of chlamydia, but that got taken care of.
 
-[00:29:30] Art Bell:  
+[00:29:31] Art Bell:  
 Well, you know, listen to me. A clip, a quick bout of chlamydia is going to be nothing compared to what you're headed for. You know.
 
 [00:29:41] Caller 5 (Lewis):  
@@ -720,7 +720,7 @@ Oh, Art, uber Roswells from New Orleans.
 [00:38:58] Art Bell:  
 Thank you. How's New Orleans? By the way?
 
-[00:39:01] Caller 9 (Matt):  
+[00:39:00] Caller 9 (Matt):  
 I wanted to tell you about ten years. Well, ten years ago this week, I was listening to you as Hurricane Katrina approached. I believe you were talking to a friend of yours that worked at a Lake Charles station,
 
 [00:39:12] Art Bell:  
@@ -822,7 +822,7 @@ You know, disregarding the factor of two pi. So the tones that you played for hi
 [00:43:46] Art Bell:  
 Right,
 
-[00:43:46] Caller 10:  
+[00:43:47] Caller 10:  
 Is a high pitch tone. Now he also, you also played a NASA measured tone of our sun.
 
 [00:43:53] Art Bell:  
@@ -924,6 +924,7 @@ Right. Mine was almost to the day 18 years ago.
 [00:46:25] Art Bell:  
 Can you hold on during our break?
 
+[00:46:27] Art Bell:  
 Going back now to our caller. Hello there. You were telling us you had made a deal with the devil, right?
 
 [00:46:35] Caller 12:  
@@ -992,7 +993,7 @@ You're played until I fall asleep.
 [00:49:16] Art Bell:  
 I see. All right. Well, listen.
 
-[00:49:18] Caller 12:  
+[00:49:19] Caller 12:  
 Anyway, I hope I didn't bore your listeners too much.
 
 [00:49:23] Art Bell:  
@@ -1016,7 +1017,7 @@ Listening for eighteen years.
 [00:49:44] Art Bell:  
 Yes, that's right.
 
-[00:49:44] Caller 12:  
+[00:49:45] Caller 12:  
 I guess you heard that.
 
 [00:49:46] Art Bell:  
@@ -1103,7 +1104,7 @@ Oh yes,
 [00:53:51] Caller 14:  
 Health issues,
 
-[00:53:52] Art Bell:  
+[00:53:53] Art Bell:  
 Oh yes,
 
 [00:53:55] Caller 14:  
@@ -1160,7 +1161,7 @@ Malachi Martin.
 [00:55:09] Art Bell:  
 Yes.
 
-[00:55:10] Caller 14:  
+[00:55:11] Caller 14:  
 You know, I mean, I am a, I was a Catholic. I am a.
 
 [00:55:16] Art Bell:  
@@ -1686,7 +1687,7 @@ Yeah, hi Art. This is Mark in Bern. Not only did I make a deal with the devil, I
 [01:13:08] Art Bell:  
 Oh my God! Well, that's a wrong expression too.
 
-[01:13:12] Caller 18 (Mark):  
+[01:13:10] Caller 18 (Mark):  
 Yeah, I was married to her for eighteen years.
 
 [01:13:13] Art Bell:  
@@ -1830,7 +1831,7 @@ I honestly dinnae ken what I phoned for. To be honest, I was just going to phone
 [01:16:35] Art Bell:  
 Time travel would be up pretty near the high end of the list, but I don't know. I'm still exploring subjects, and I think it's going to be a long time before I get done. So I honestly, honestly, can't answer that. If you forced me into a an answer, I would say time travel for now, but you know, we'll see.
 
-[01:16:54] Caller 19 (Raymond):  
+[01:16:55] Caller 19 (Raymond):  
 No problem. It was good talking anyway, Art.
 
 [01:16:57] Art Bell:  
@@ -1971,7 +1972,7 @@ Yes,
 [01:21:54] Caller 22 (Matthew):  
 I am from a small little town, Kingsbury, California.
 
-[01:21:59] Art Bell:  
+[01:22:00] Art Bell:  
 Oh, Matthew, Matthew, you're on my international line, so I'm going to have to ask you to call. I'm sorry, Matthew. Really, I am. I have to enforce that. If I don't enforce it, everybody breaks that rule. So you're going to have to use the 51 line, 55 MITD 55. Is you know, it's for people outside the country, right? In the rest of the world, and it's not easy for them to get through, especially through the rush of people calling from North America, so that's why we set it up. And I, if I don't enforce it, then they won't be able to get through. It's just that simple. But I appreciate the sentiment. I do, Mike. Hello there. You're on the air. Mike.
 
 [01:22:48] Caller 23 (Mike):  
@@ -2178,7 +2179,7 @@ Well, no. This it's hard to explain. I was just out of the military. This was in
 [01:32:28] Art Bell:  
 Okay.
 
-[01:32:28] Caller 26:  
+[01:32:29] Caller 26:  
 And I worked in the semiconductors in Northern California, the Bay Area.
 
 [01:32:33] Art Bell:  
@@ -2253,7 +2254,7 @@ No.
 [01:35:00] Caller 26:  
 So I'm thinking someone knew I was there. Someone's playing a prank. I mean, I'm checking the doors. All the doors are locked. I'm looking under beds. I'm looking in closets. I'm looking. You name it.
 
-[01:35:09] Art Bell:  
+[01:35:10] Art Bell:  
 Yeah.
 
 [01:35:10] Caller 26:  
@@ -2373,7 +2374,7 @@ Thank you, thank you very much. You know, let me tell you something about that. 
 [01:40:11] Caller 28:  
 Hi.
 
-[01:40:14] Art Bell:  
+[01:40:12] Art Bell:  
 Hi.
 
 [01:40:16] Caller 28:  
@@ -2487,7 +2488,7 @@ Okay, was this before or after the deal?
 [01:44:19] Caller 29 (James):  
 After, after. I was a young kid.
 
-[01:44:22] Art Bell:  
+[01:44:21] Art Bell:  
 It doesn't work that way.
 
 [01:44:24] Caller 29 (James):  
@@ -2601,7 +2602,7 @@ It is. There are like parts of it that you can't see. I would have to point the 
 [01:47:01] Caller 30 (Michelle):  
 I got two things for you. First of all, where'd you get that LED clock on the wall? That's cool.
 
-[01:47:06] Art Bell:  
+[01:47:08] Art Bell:  
 Let me give you a good shot of that. I love that clock.
 
 [01:47:11] Caller 30 (Michelle):  
@@ -2921,10 +2922,10 @@ Okay, then. And then I guess I won. Although, thank you, Art, for pointing out h
 [02:02:16] Art Bell:  
 You're very welcome.
 
-[02:02:18] Caller 33:  
+[02:02:17] Caller 33:  
 I really want to say is that the way that I understand Christian theology, it kind of sounds like when you go to heaven, you it like kills your personality and your emotions and whatever. And so to me, it reminds me a lot of a quote from Paradise Lost, where and this is a loose paraphrase. It's like it's better to reign in hell than to serve in heaven. You know, where you can at least still feel pain instead of just being numb to everything and being kind of like a mindless slave in heaven. I don't know. I probably sounds kind of weird, and your viewers are going to- listeners, rather.
 
-[02:02:49] Art Bell:  
+[02:02:48] Art Bell:  
 No, no, no. I can tell you're happy with your deal, and I'm happy for you. And I hope it's a nice SUV. You know, and I hope the passenger seat is filled up with somebody really cool. I guess it is. Hello there, Brenda. I believe it is somewhere in the world.
 
 [02:03:07] Caller 34:  
@@ -2990,10 +2991,10 @@ So you're kind of advertising it now.
 [02:04:47] Caller 34:  
 No, no, no, no, no. I'm not advertising. What I'm trying to say is that since the video was released yesterday on YouTube,
 
-[02:04:54] Art Bell:  
+[02:04:55] Art Bell:  
 Yes.
 
-[02:04:54] Caller 34:  
+[02:04:56] Caller 34:  
 Even long, long time fans,
 
 [02:04:59] Art Bell:  
@@ -3230,7 +3231,7 @@ Patting, patting it.
 [02:11:31] Caller 36 (Cheryl):  
 You like patting it, like yeah, like patting the bottom of my bed, like trying to wake me up.
 
-[02:11:37] Art Bell:  
+[02:11:36] Art Bell:  
 Good heavens!
 
 [02:11:38] Caller 36 (Cheryl):  
@@ -3320,7 +3321,7 @@ Yeah.
 [02:14:36] Caller 37:  
 And I went on there and I told them. I said, "I've worked at a gas station. I know there's a hand pump." And they made that out to sound like I was talking about another electric pump.
 
-[02:14:46] Art Bell:  
+[02:14:45] Art Bell:  
 I see.
 
 [02:14:46] Caller 37:  
