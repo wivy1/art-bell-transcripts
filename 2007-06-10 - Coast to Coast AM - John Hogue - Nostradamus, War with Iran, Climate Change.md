@@ -587,7 +587,7 @@ Okay.
 Yes.
 
 [01:16:32] John Hogue:  
-[passage omitted] You also see a situation. Another scenario is that Iran doesn't do anything if they're attacked, and they play the martyr, and this becomes the Pearl Harbor. The attack, the air attack on Iran, becomes the Pearl Harbor for the Islamic world, and then one out of six people on the planet are against the West. That actually creates the very thing that a lot of people are trying to avoid: a war. As you and I talked before, you once asked me, I think in the last show we did last year, is there a is this really a war of cultures and religions? Is this a religious world war?
+You could see U.S. carriers like fishing a barrel, trying not being able to hit and take down every missile that comes. You also see a situation. Another scenario is that Iran doesn't do anything if they're attacked, and they play the martyr, and this becomes the Pearl Harbor. The attack, the air attack on Iran, becomes the Pearl Harbor for the Islamic world, and then one out of six people on the planet are against the West. That actually creates the very thing that a lot of people are trying to avoid: a war. As you and I talked before, you once asked me, I think in the last show we did last year, is there a is this really a war of cultures and religions? Is this a religious world war?
 
 [01:17:21] Art Bell:  
 That's right.
@@ -707,7 +707,7 @@ And so, in this book, Nostradamus: The War with Iran, I want to bring the contex
 Are you sure? Are you sure, John? That even if Iran martyred itself, the Islamic world would would be set off by it?
 
 [01:37:38] John Hogue:  
-Yes, it's even if Iran doesn't counterattack in our attack by Israel or if or by America or both, that's one scenario. The other scenario is that they mean exactly what they will say, [passage omitted] The U.S. and the world suddenly doesn't have half of its oil resources that Hugo Chavez, which is meeting Ahmadinejad, will boycott and stop pumping sixteen percent of our imports into America.
+Yes, it's even if Iran doesn't counterattack in our attack by Israel or if or by America or both, that's one scenario. The other scenario is that they mean exactly what they will say, and sixty thousand suicide bombers will be let loose in Iraq against our forces. That the Shahab missiles and the Scud twos will come raining down on Saudi Arabian ports. The Strait of Hormuz will be cut off. The U.S. and the world suddenly doesn't have half of its oil resources that Hugo Chavez, which is meeting Ahmadinejad, will boycott and stop pumping sixteen percent of our imports into America.
 
 [01:38:26] Art Bell:  
 For what you say, excuse me, John. For what you say to be true, a very great deal more of Islam has got to be radicalized than the Western world and the Western press has reported. Is that true?
@@ -851,7 +851,7 @@ Well, I hope you're right because what here's the situation that could happen: I
 Why would they make that assumption?
 
 [01:57:31] John Hogue:  
-Be well, it's not in my opinion it's not a sane assumption because they're thinking that Iran, which has a martyr complex with the Shia problem, might be too afraid to hit Israel when Israel can attack with some hundreds of its own atomic weapons, and so there you have a situation where what if Iran doesn't choke, and what if Iran fights back [passage omitted]
+Be well, it's not in my opinion it's not a sane assumption because they're thinking that Iran, which has a martyr complex with the Shia problem, might be too afraid to hit Israel when Israel can attack with some hundreds of its own atomic weapons, and so there you have a situation where what if Iran doesn't choke, and what if Iran fights back and launches its missiles not only on Israel but drops them on the Arab Saudi Arabian oil fields, the Saudi Arabian fuel stations.
 
 [01:58:13] Art Bell:  
 All of that is possible. John, hold on. We're at the top of the hour, so see if you can find that quote, particularly the one with George Bush telling him God, God told him to attack Iraq. All right, John Hogue is my guest. My guess is you've got some questions for John Hogue. That's coming up. Here I am. All right, John Hogue didn't pull that from some unknown orifice. That quote: " It is here and there." I've got something in front of me. Says BBC press releases: " God told me to invade Iraq." Bush tells Palestinian ministers. President George W. Bush told Palestinian ministers that God told him to invade Afghanistan and Iraq, and create a Palestinian state. A new BBC series reveals, and it goes on and on. But apparently, this quote is known elsewhere. So, perhaps so. In a moment, we're going to open the phone lines. I've certainly come a very long way with John Hogue, and we we didn't get through a lot of the interview material because what he had to say about Iraq, pardon me, Iran, stopped me, and I'm sure many of you, cold. We'll be back in a moment. Yeah, it's very interesting. I get, as you know, fast blasts where people are able to say what they're unwilling to say on the phone. You know, because that's kind of like person to person; they're just unwilling to say it, so they'll type it. They'll definitely type it. They'll say things on a computer that they would never, never, never say in person or even on a phone. And one week I'm a Bush lover; the next week I'm a Bush hater. It just it it seems depend on the topic, and actually, as far as President Bush is concerned, I don't think he's nearly as bad as those who hate him, and I don't think he's nearly as good as those who supported and elected him in the first place. So I'm really neither one. I certainly don't hate George Bush, nor am I in love with George Bush, John.
@@ -929,7 +929,7 @@ Yeah, well, you you have done so, and yes, it was referred to, John. Go ahead, J
 Yeah, there there are the they're called the codenamed NATO names, the Sunburn and the Mosquito, [passage omitted]
 
 [02:05:10] Art Bell:  
-Yeah, [passage omitted]
+Yeah, and you're saying the Phalanx or the
 
 [02:05:12] John Hogue:  
 [passage omitted] These these actually they're affectionately called R two D two because they look like the domed robot. They do,
@@ -1145,7 +1145,7 @@ You're welcome. Very welcome to Seth in Monroe, Louisiana.
 Yes, I actually had a two part question. First of all, do you think that our invasion of Afghanistan and Iraq were originally laid out as an eventual invasion of Iran. If you look at the map, Afghanistan is on the east, Iraq is on the west. We have Iran surrounded right now. Secondly, do you think we'll be able to mount a successful naval invasion? I remember him saying something about the rattlesnake, and I just wanted to know whether or not he thinks that if the age system fails as he says it might, with all the missiles that they'd be firing at us, would we still be able to effectively invade from the sea?
 
 [02:30:30] John Hogue:  
-Well, in my book, I talk about the scenario of the future Iwo Jima. [passage omitted]
+Well, in my book, I talk about the scenario of the future Iwo Jima. It would be the battle over an island that's right in the middle of the shipping lanes, and I can't imagine any in the in the Strait of Hormuz. I can't imagine if there's any conflict that that one or both of the brigades or battalions that are that are on the ocean and amphibious expeditionary forces might have to take the island of Abu Musa and the Greater and Lesser Tub Islands because there are four thousand Revolutionary Guards there with Chinese silkworm anti ship batteries, naval installations, and I can't imagine that there would be any conflict in that area without those main bases being seeing Marines landing on the beaches of Abu Musa and fighting an enemy that is just as fanatic as Kuribayashi's Japanese soldiers at Iwo Jima.
 
 [02:31:30] Caller 17 (Seth):  
 Definitely willing to give their lives in that way.
