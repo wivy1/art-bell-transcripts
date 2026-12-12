@@ -296,7 +296,7 @@ We're having so many deaths in that unit. Why?
 Now, again, does this report suggest whose biologicals killed the Iraqi soldiers.
 
 [00:42:01] Joyce Riley:  
-It states that they were killed by their own. It says disease epidemics overwhelm Iraqi cities. Fifty soldiers were killed by their own biological weapons. Fifty soldiers died from spore-related anthrax spores exposure [passage omitted] It goes on and on. It states that it was their weapons. Doesn't make any difference because see.
+It states that they were killed by their own. It says disease epidemics overwhelm Iraqi cities. Fifty soldiers were killed by their own biological weapons. Fifty soldiers died from spore-related anthrax spores exposure due to the destruction of one of the microbiological depots in the Baghdad military area that does development and production of biological weapons following bombardment with two thousand pound bombs from B fifty twos. It goes on and on. It states that it was their weapons. Doesn't make any difference because see.
 
 [00:42:32] Art Bell:  
 No, it doesn't.
@@ -419,7 +419,7 @@ You're saying we did?
 Absolutely. Absolutely, I'm saying that we did. Now this comes from the evidence or the information, the firsthand accounts of those that were responsible for the chemical agents, for those who were responsible for teaching others how to use the chemical agents. We had them on the battlefield. There's no question about that. There's any number of your troops out there that can can give testimony to that, and they were used. There are many troops that have told me that they had weapons with the biohazard emblem on it. They knew exactly what they were. In artillery rounds, primarily is how the U.S. used them. The chemicals were used by the Iraqis primarily via the Scud missiles and artillery rounds.
 
 [00:56:45] Art Bell:  
-Did Did you know there was a report by a U.N. group the other day? [passage omitted]
+Did Did you know there was a report by a U.N. group the other day? Some U.N. inspectors drilled into, drilled into a rocket warhead, and out poured, guess what? Sarin gas.
 
 [00:57:01] Joyce Riley:  
 Well, you know, if they're going to be stupid enough to do that, once it's got the biohazard marking on the outside of it, I mean, I'm surprised because they knew that was sarin gas inside Khamisiyah. They knew it was mustard gas inside Khamisiyah. They didn't need to drill into any rocket to find that. Now, also, Senator Riegle has made a statement. Now, let me just read this. This is from page six, and I can give you the cite on this. This is 103-900 Senate Report. It's an unclassified document. The findings of this report, prepared at the request of Chairman Riegle, detail many other events reported by U.S. servicemen and women that, in some cases, confirm the detection of chemical agents by U.S. forces. In other cases, these reports indicate the need for further investigation. But he said they had actual evidence of chemicals and biologicals that were used during the time of the Gulf War. What are we waiting for? Now, further on, during a November 10, 1993, unclassified briefing for members of the U.S. Senate, in response to direct questioning, then Under Secretary of Defense John Deutch said that the Department of Defense was withholding classified information on the exposure of U.S. forces to biological materials. Now, they made this statement earlier in 1990 or later in 1994. There was no evidence, classified or unclassified, John Deutch either lied or he has admitted to the fact that there is classified material on the exposure of these weapons on our our troops. I can tell you, and I can provide to you individuals who have told the Pentagon we know chemical agents were used. What more does it take than the actual suffering of those that lost their skin and that lost their lives to chemical weapons? What more does it take to prove that biological and chemical agents were used?
@@ -434,7 +434,7 @@ Well, I think it's very possible, and I have no problem with that, but the issue
 Yes.
 
 [01:00:31] Joyce Riley:  
-It worked. [passage omitted] They did not receive biologicals, to my knowledge. But you see, this problem now is spread throughout the world. We've got 28 coalition countries that served alongside of us. We have now sent four million troops into the Persian Gulf arena. We now have people being exposed on three-month rotations to Kuwait that are coming home now and saying they have the illness. They're showing the rash. They're experiencing the same problem. So we are obviously intentionally spreading this disease. Now, what is it going to take America before we call them into accountability? Start with some serious look at the treatment first of all, and then let's bring to justice those who have kept this information from the American
+It worked. But I do have evidence on one of the NBC logs that showed that there was a Scud missile loaded with an agent called GF, a chemical agent, that went into Israel. We do know they received at least one Scud missile full of GF. They did not receive biologicals, to my knowledge. But you see, this problem now is spread throughout the world. We've got 28 coalition countries that served alongside of us. We have now sent four million troops into the Persian Gulf arena. We now have people being exposed on three-month rotations to Kuwait that are coming home now and saying they have the illness. They're showing the rash. They're experiencing the same problem. So we are obviously intentionally spreading this disease. Now, what is it going to take America before we call them into accountability? Start with some serious look at the treatment first of all, and then let's bring to justice those who have kept this information from the American
 
 [01:01:35] Art Bell:  
 People. If this is an AIDS-like disease, let us address that for a moment. I understand that for a lot of what is being called the Gulf War syndrome, penicillin or large doses of antibiotics have been effective. Effective. It does not seem as though that should be the case because certainly antibiotics thrown at AIDS, totally useless.
@@ -446,7 +446,19 @@ Okay, the effectiveness of doxycycline, which is a very very common unpatented g
 Yes,
 
 [01:02:08] Joyce Riley:  
-Is working because, according to Dr. Garth Nicolson, the MD Anderson Cancer Center, and now at the Institute of Molecular Biology in California, he states that the Mycoplasma incognitus, which is the primary biological agent that has been identified. Now, when I say identified, that is because right now we are finding about 60% of our troops are positive for Mycoplasma incognitus. This is what I tested positive for, and about 70% of those are being helped and treated with this. [passage omitted] mycoplasma, which is a microorganism without a cell, is treated effectively with the doxycycline. Does it stop the disease? I don't think so. Does it cure it? I don't think so. But it stops the ravaging effects of the disease, and at least it will buy us some time. Now, the Department of Defense has been told about this research and and work that Dr. Nicolson has done. And the reason that he found out about it was because his stepdaughter was in the 101st Airborne. She came home. She was sick, and the entire family got sick.
+Is working because, according to Dr. Garth Nicolson, the MD Anderson Cancer Center, and now at the Institute of Molecular Biology in California, he states that the Mycoplasma incognitus, which is the primary biological agent that has been identified. Now, when I say identified, that is because right now we are finding about 60% of our troops are positive for Mycoplasma incognitus. This is what I tested positive for, and about 70% of those are being helped and treated with this. The Mycoplasma is significant because inside of it has been inserted 40% of the HIV envelope gene.
+
+[01:02:52] Art Bell:  
+Gosh.
+
+[01:02:53] Joyce Riley:  
+So we are not talking about the AIDS virus. We're talking about part of the envelope gene being added to the Mycoplasma.
+
+[01:03:01] Art Bell:  
+Mm-hmm.
+
+[01:03:02] Joyce Riley:  
+Thus, the mycoplasma, which is a microorganism without a cell, is treated effectively with the doxycycline. Does it stop the disease? I don't think so. Does it cure it? I don't think so. But it stops the ravaging effects of the disease, and at least it will buy us some time. Now, the Department of Defense has been told about this research and and work that Dr. Nicolson has done. And the reason that he found out about it was because his stepdaughter was in the 101st Airborne. She came home. She was sick, and the entire family got sick.
 
 [01:03:34] Art Bell:  
 Well, maybe this is a problem for the Pentagon. Once you admit there is an effective treatment, then you're admitting there's a problem.
@@ -1555,7 +1567,7 @@ These are open lines. You talk about anything you want.
 Okay. Well, you know about the bubonic plague that was acquired by this gentleman that.
 
 [02:30:15] Art Bell:  
-Yes, the man who bought the bubonic plague [passage omitted] Yes.
+Yes, the man who bought the bubonic plague from a lab. Yes.
 
 [02:30:19] Unknown Speaker 13:  
 Huh.
@@ -1564,7 +1576,7 @@ Huh.
 Well, you know, there's still no law against buying it that way.
 
 [02:30:24] Art Bell:  
-That's right. I believe there has been no real change since that documented case of the man [passage omitted] West of the Rockies, you're on the air. Hello.
+That's right. I believe there has been no real change since that documented case of the man who just ordered up bubonic plague. You know, the culture. Here you go, twenty nine ninety five, plus shipping and handling. Arrives a couple days later, all refrigerated and ready for culturing. West of the Rockies, you're on the air. Hello.
 
 [02:30:49] Caller 27:  
 Hello.

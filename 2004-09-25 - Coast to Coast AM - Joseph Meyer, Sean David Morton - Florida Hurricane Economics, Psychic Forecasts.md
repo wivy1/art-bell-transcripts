@@ -810,10 +810,10 @@ And you know a lot of the enemies that I'm talking about. I used to work for som
 Well, not not anything, as you know, Sean. They really can't say anything. However, there's a lot more latitude when you're a public figure, and you are legitimately a public figure,
 
 [00:52:15] Sean David Morton:  
-Right?
+Right. And it’s what they got...
 
-[00:52:15] Unknown Speaker 1:  
-So,
+[00:52:15] Art Bell:  
+So...
 
 [00:52:16] Sean David Morton:  
 But it is what they got away with, as far as you know. The entire, unfortunately, my case was dismissed. As I said, they never once used the truth as their defense. The case was simply dismissed on the ground that I think the judge just said, " Well, this looks like a you know, this is just kind of a pissing contest, and... But
@@ -852,7 +852,13 @@ This being a this would be a record year for hurricanes. But let me point out th
 It has been incredible
 
 [00:56:59] Sean David Morton:  
-And this cycle 23, as they've been calling it, which I think is interesting because you have 23 base pairs of DNA. It's the number 23 has certain mystic and occult significance.[passage omitted] It was one of the most valuable studies that the military has done, I think, in the past 50 years or so,
+And this cycle 23, as they've been calling it, which I think is interesting because you have 23 base pairs of DNA. It's the number 23 has certain mystic and occult significance. Hasn't stopped, and I've also been talking on this show for many, many years about a military white paper that was written quite some time ago, which was called "The Flight of the Kee Bird," which was a B-29 bomber. I think the last one in existence next to the Enola Gay, and that this B-29 bomber was outfitted in the late 1940s, early 50s or so to begin to track magnetics, the magnet, the northern magnetic pole.
+
+[00:57:38] Art Bell:  
+Mm-hmm.
+
+[00:57:39] Sean David Morton:  
+Which is what actually opened up the polar routes to commercial airline travel. It was one of the most valuable studies that the military has done, I think, in the past 50 years or so,
 
 [00:57:45] Art Bell:  
 I was shocked when that happened, and I remember I suddenly planes were going over the pole.
@@ -870,7 +876,7 @@ Oh no, this is well, this is what they discovered. They discovered that there’
 Well, yes, it's been drifting westward, right?
 
 [00:58:43] Sean David Morton:  
-It's been drifting towards the actual axis. In other words, there's the magnetic pole, and then there's what we call true north, which is the actual northern axis of the planet. One of the things that they discovered was that the magnetic poles of the planet were relatively stable from when it was first measured, approximately 1800, somewhere in the late 1800s or so, up until they started actually testing it.[passage omitted]
+It's been drifting towards the actual axis. In other words, there's the magnetic pole, and then there's what we call true north, which is the actual northern axis of the planet. One of the things that they discovered was that the magnetic poles of the planet were relatively stable from when it was first measured, approximately 1800, somewhere in the late 1800s or so, up until they started actually testing it. Up until about, well, when they started doing this, 1946, 47, and one of the things that started really worrying them was that you had magnetic north and true north were starting to come together, and that somehow the Earth had been knocked slightly off its axis, and that this was the result of massive atomic testing that started in 1945, and then of course I think they dropped somewhere to the tune of about 1,500 nuclear bombs on Nevada, you know, our biggest enemy because they dropped the biggest number of bombs there, and that between cobalt bombs and hydrogen bombs and all of the various testing that the Earth had been knocked slightly off kilter, if you will, and that one of the things that they were discovering was magnetic north was drifting towards true north, and the findings, and I'll put this all in a nutshell because we've got so much other things, so many other things to talk about.
 
 [00:59:56] Art Bell:  
 Yes,
@@ -1141,13 +1147,13 @@ And I married a Mormon.
 Yes, so all of this qualifies you to tell us along with your psychic ability where we're headed with Iraq. I want to know.
 
 [01:23:56] Sean David Morton:  
-Okay, well here's you know here's what's going to happen. Bottom line is that Iraq has always been the road to Iran and Syria,
+Okay, well here's you know here's what's going to happen. Bottom line is that Iraq has always been the road to Iran and Syria.
 
-[01:24:05] Unknown Speaker 3:  
-And
+[01:24:05] Art Bell:  
+Mm-hmm.
 
-[01:24:06] Sean David Morton:  
-What has occurred now is that with the U.S. invasion of Iraq, which most people thought would not happen, which is which is occurring now, you now have Bush has now pulled seventy thousand troops out of Europe, primarily is now pulling them out of Germany,
+[01:24:05] Sean David Morton:  
+And what has occurred now is that with the U.S. invasion of Iraq, which most people thought would not happen, which is which is occurring now, you now have Bush has now pulled seventy thousand troops out of Europe, primarily is now pulling them out of Germany,
 
 [01:24:21] Art Bell:  
 Right?
@@ -1174,16 +1180,19 @@ Well, actually, I think he just did. If you watched him the last several days, h
 Well, it's it the way the war is going to expand is that, and you're going to see a change of the mission, and I think a lot of it has been not only about getting Iraqi oil supplies, but has been a great deal about, and I think this is pretty obvious politically, about protecting Israel and a lot of Israeli interests.
 
 [01:25:42] Art Bell:  
-I think we're going to fade off here, but we're going to fade off here.
+Uh-huh.
 
-[01:25:46] Unknown Speaker 4:  
-So,
+[01:25:43] Sean David Morton:  
+I think we're going to fade off here, but we will talk about...
+
+[01:25:45] Art Bell:  
+Yeah, we're going to fade off here, so...
 
 [01:25:46] Sean David Morton:  
-Talk about the draft.
+Talk about the draft. We'll talk about Iran. We'll talk about Syria. We'll talk about religion.
 
-[01:25:47] Art Bell:  
-We'll talk about Iran. We'll talk about Syria. We'll talk about the draft. I want to talk about the draft. I want to talk about a change in mission in Iraq. Also, a change in mission. What do you suppose that might be? Saving the Iraqi people, finding those weapons of mass destruction we haven't been able to find yet. Let's see. It's two a.m.
+[01:25:49] Art Bell:  
+The draft. I want to talk about the draft. I want to talk about a change in mission in Iraq. Also, a change in mission. What do you suppose that might be? Saving the Iraqi people, finding those weapons of mass destruction we haven't been able to find yet. Let's see. It's two a.m.
 
 [01:26:10] Ross Mitchell:  
 The official website of Coast to Coast AM is www. Coast `www.coasttocostam.com`. Log on now.
@@ -1228,13 +1237,13 @@ Okay well here's here's here's how things are going to shift because it's going 
 Yes
 
 [01:32:57] Sean David Morton:  
-To and there were and let me briefly say something that I thought was very, very interesting on this program and on Coast to Coast, on your show and on George’s show as well. When I talked about doing some remote viewing, there was a program inside the Pentagon called Project Foresight, and they'd asked me to do some remote viewing for them. [passage omitted] Red China has an economic stranglehold on the United States, and this was one of the things claiming that the United States are going to hear this more. I think within the next thirty days, the United States demanding some investigation into these WMD sites that were actually razed. The shift in policy is going to be that we want two things. Number one, we want regime change in Iran, and a U.S. presence in Syria to actually protect the northern section of Israel.[passage omitted] The biggest thing is going to be Iran, and I stated on this program even before the Iraq War started that we were going to subvert the government, that the CIA is actively subverting the government in Iran. I also feel, and this is my personal theory, because I know how this technology works, but I think that the earthquake in Bam in Iran was somehow artificially induced; that it was a military earthquake-style machine, if you will.
+To and there were and let me briefly say something that I thought was very, very interesting on this program and on Coast to Coast, on your show and on George’s show as well. When I talked about doing some remote viewing, there was a program inside the Pentagon called Project Foresight, and they'd asked me to do some remote viewing for them. And there were some specific locations that I gave them. On September 8th, there was an announcement on CNN that talked about the... and I actually announced this on the show, and I talked about the two things that I felt the weapons of mass destruction site. That number one, that there were a number of these weapons that were actually moved into Syria into the Al-Bekaa Valley. I talked about it on this program, and then the following, I think it was on a Thursday, and the following Tuesday, there was a general that came on George's show and said, "Absolutely, this is true. They're in the Al-Bekaa Valley." I had said that the United States would be at war with Syria within 30 days, and I think within two weeks. Instead of us going to war with Syria, Israel actually hit a number of spots in the Al-Bekaa Valley. Also on September 8th, as I said of just the last few weeks ago, they're now talking about a number of these WMD sites that had actually been razed and that parts and pieces had been shipped into other countries. Because I had said on this program that the two sites that I saw biochemical weapons facilities were very specifically being run by the Red Chinese, and that the Red Chinese are behind arming Iran, chemical weapons in Iraq, and that they were warned well beforehand in order to not embarrass them, because the current administration has a lot of deals with Red China. Red China has an economic stranglehold on the United States, and this was one of the things claiming that the United States are going to hear this more. I think within the next thirty days, the United States demanding some investigation into these WMD sites that were actually razed. The shift in policy is going to be that we want two things. Number one, we want regime change in Iran, and a U.S. presence in Syria to actually protect the northern section of Israel. Now that we've actually taken Libya off the watch list and actually taken the embargo off of Libya, primarily so that we can get a lot more oil out of Libya, and I think you know due to the pressure by the Bush administration because of their actions, they've abandoned their nuclear weapons program. The biggest thing is going to be Iran, and I stated on this program even before the Iraq War started that we were going to subvert the government, that the CIA is actively subverting the government in Iran. I also feel, and this is my personal theory, because I know how this technology works, but I think that the earthquake in Bam in Iran was somehow artificially induced; that it was a military earthquake-style machine, if you will.
 
 [01:35:41] Art Bell:  
 Okay, but that's a lot. I want to back up a little bit because I want to understand what you mean by the change in mission. Are we going to be at war with Iran, or is it all going to be as you mentioned, CIA behind the scenes, bring them down kind of deal, causing I don't know what a civil war in Iran
 
 [01:35:58] Sean David Morton:  
-Or civil war? They're going to bring down the regime in Iran, [passage omitted]
+Or civil war? They're going to bring down the regime in Iran, and the first way they did it was the Bam earthquake specifically allowed us to place CIA operatives and undercover operatives, basically disguised as aid workers.
 
 [01:36:10] Art Bell:  
 I thought they didn't they refuse aid. I thought they refused it.
@@ -1468,7 +1477,7 @@ Okay,
 And she was referring, I guess, to the Republicans. You know, kind of like well, they'll probably get Osama, and then the poll numbers will go up even further on the other side. I don't know what the why she made the remark. Maybe it was psychic. Maybe it was just sort of I don't know, aggravated. But what do you think about Osama?
 
 [02:04:43] Sean David Morton:  
-Well, I think he's dead, and I've said that over. I said on this show over and over and over again that if they manage to pull him out of a hat somewhere, I'll be the most surprised person. Let me go over very briefly on this program in 2001, December 23rd, I think it was. In 2001, I said that Osama bin Laden would be traveling from place to place, and that the time of danger for him, where I believed that the United States was going to kill him, was going to be between January 25th and approximately February 5th. On February 5th, there was a group of Afghans, if you will, traveling, which they believed to be Osama bin Laden and his entourage, [passage omitted]
+Well, I think he's dead, and I've said that over. I said on this show over and over and over again that if they manage to pull him out of a hat somewhere, I'll be the most surprised person. Let me go over very briefly on this program in 2001, December 23rd, I think it was. In 2001, I said that Osama bin Laden would be traveling from place to place, and that the time of danger for him, where I believed that the United States was going to kill him, was going to be between January 25th and approximately February 5th. On February 5th, there was a group of Afghans, if you will, traveling, which they believed to be Osama bin Laden and his entourage, traveling in an open space that night, he was spotted via satellite, and we then sent a Global Hawk missile to blow up this caravan of individuals.
 
 [02:05:29] Art Bell:  
 But has Al Jazeera been airing things purportedly to be, you know, being Osama bin Laden?
@@ -1498,7 +1507,7 @@ Once again, I asked. I asked an intelligence operative, a very, very high guy in
 Yes.
 
 [02:06:30] Sean David Morton:  
-And you know, he gave me because he heard me on the radio talk about this and said, " Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly. And I'll just give you the rest of what he said. [passage omitted] Was it Uday or? I remember getting them confused.
+And you know, he gave me because he heard me on the radio talk about this and said, " Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly. And I'll just give you the rest of what he said. We had him cornered in a safe house outside of Khost, we sent a Delta Force strike team in. He managed to escape via a series of tunnels underneath the house itself. They blew the house up, which then killed this strike team, which was one of the reasons this led to the decision to actually blow up the house that Osama bin Laden's son, I think, was Uday, was actually in. Was it Uday or? I remember getting them confused.
 
 [02:07:06] Art Bell:  
 Yes,

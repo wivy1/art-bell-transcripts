@@ -438,7 +438,7 @@ Going to happen more and more now? Lately, the CDC seems to be saying, time and 
 Predictable from the standpoint of the way history has worked. These things erupt; they occur, and every now and then, they're going to occur in a fairly devastating manner. You know, we've got a lot of skills, a lot of capabilities to contain these things, and CDC is clearly one of them. How we use it, how thoughtful we are, but you get into things like the HIV or the Ebola, and how you deal with a quarantine This, this, this is population dynamics.
 
 [00:21:49] Art Bell:  
-Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed [passage omitted] In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They they knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, " General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
+Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They they knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, " General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
 
 [00:23:13] Ken Goddard:  
 Was. Yes, probably knowing some of the lethal types of disease vectors they had, the anthrax and things like
@@ -489,10 +489,10 @@ That. Well, yeah. If if Ed was right by a few scientists, his understanding was 
 Well, oh yeah, well maybe not. Certainly,
 
 [00:25:38] Ken Goddard:  
-Maybe not. But there's lots of other things. I mean, [passage omitted]
+Maybe not. But there's lots of other things. I mean, just somebody who doesn't like rabbits here in the United States could get a hold of one and bring it with them.
 
 [00:25:44] Art Bell:  
-Well, or then there's always this: these airplanes. [passage omitted] I went to
+Well, or then there's always this: these airplanes. I mean, how long does it take to fly from, say, Auckland to San Francisco? I went to
 
 [00:25:54] Ken Goddard:  
 Australia, and I think it was like a 16 hour flight. That's not very long.
@@ -510,7 +510,7 @@ It could.
 You got me. I assume there's a mosquito
 
 [00:26:06] Art Bell:  
-Expert out there, but I assume they last a whole lot longer than. And I do think I have you then. So that's my point. [passage omitted] Yeah, sure.
+Expert out there, but I assume they last a whole lot longer than. And I do think I have you then. So that's my point. In other words, on an airplane, one mosquito is not wildly... You don't have to turn your imagination, let it go wild to imagine a mosquito might make it. Yeah, sure.
 
 [00:26:24] Ken Goddard:  
 Yeah, yeah, yeah. This, I mean, we're not in a pristine environment, you know, designed for humans. This is all very interactive, and it's not exactly a wilderness. We've resolved a lot of things, but there's a lot of things out there we don't understand.
@@ -954,7 +954,7 @@ Did I have it about right when I said it? Because I think I read it in a news re
 Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
 
 [00:45:52] Art Bell:  
-There's no question about it. But if it can make it to 50 miles, [passage omitted] Now, if all the rabbits here in the U.S. were to die, somebody might say, " Who cares?" Well, it
+There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, " Who cares?" Well, it
 
 [00:46:07] Caller 10:  
 Sounds like there may be a one, three, five percent of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
@@ -981,7 +981,7 @@ A bit
 More of a commercial load right now. You're listening to CBC. You hear this music on my show almost every night. It's the awesome music of my favorite group, Cusco, on Higher Octave. Are there tests in biochemistry that will confirm and identify the individual that the AIDS virus was contracted from. In other words, it is genetically specific. Please ask Ken, as a forensic scientist, if someone were to use their AIDS virus as a murder weapon. In other words, transmit it with the intent to kill. Are there any statutes presently on the books that would allow for the individual to be actually charged with and convicted of murder?
 
 [00:48:23] Ken Goddard:  
-You're probably asking the wrong person. Although I believe the answer is yes, that you can be charged with, if not murder, at least a high level of assault. If you know you're you have the AIDS virus [passage omitted] I don't believe that's true in all states. You'd have to talk to the local law enforcement people. All right, all right.
+You're probably asking the wrong person. Although I believe the answer is yes, that you can be charged with, if not murder, at least a high level of assault. If you know you're you have the AIDS virus and you assault, transfer blood, seminal fluid, or whatever, I don't believe that's true in all states. You'd have to talk to the local law enforcement people. All right, all right.
 
 [00:48:48] Art Bell:  
 Or this one here. Please ask Ken if a virus can ever mutate to our advantage. In other words, instead of destroying a host, help a host, make it stronger in some way.
