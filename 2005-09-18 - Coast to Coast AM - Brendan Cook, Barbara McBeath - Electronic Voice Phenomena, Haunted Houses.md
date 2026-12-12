@@ -1211,7 +1211,7 @@ No, no. In fact, you know that you go back to the first clip, and Barbara is ask
 Good point. All right, onward. Number nine, the last one in the Wiccan house, right?
 
 [01:39:04] Barbara McBeath:  
-Yes. You will hear me ask the one of the ladies. I say, and what is transpiring here is something that is fearful to you. And she answered yes. And then it sounds like a child who says, "Who says who kissed you?"
+Yes. You will hear me ask one of the ladies, I say, “And what is transpiring here, is something that is fearful to you?” And she answered yes. And then it sounds like a child who says, “Who kissed you?”
 
 [01:39:24] Art Bell:  
 So you're telling me there are two different voices. A woman's voice first.
@@ -1220,7 +1220,7 @@ So you're telling me there are two different voices. A woman's voice first.
 No, the lady of the house replied yes to my question.
 
 [01:39:32] Art Bell:  
-Oh, I see. Ends. Okay, so who kissed you is just
+Oh, I see. And... Okay, so “Who kissed you?” is just...
 
 [01:39:37] Barbara McBeath:  
 Is a child's voice. It sounds like a child.
@@ -1229,10 +1229,28 @@ Is a child's voice. It sounds like a child.
 All right. Here we go.
 
 [01:39:42] EVP recording:  
-And what is transpiring here is
+And what is transpiring here, is it something that’s fearful to you? Yes. Who kissed you?
 
-[01:40:29] Art Bell:  
-It's just me or the audience is sitting out there shaking their heads. Yes, that was clear. Some are going to see, I'm sure, clear to some, and then. But there was no two ways around that. That is what was said there.
+[01:39:50] Art Bell:  
+Ha!
+
+[01:39:52] EVP recording:  
+Who kissed you? Who kissed you?
+
+[01:39:57] Art Bell:  
+Oh, isn’t that one an odd one? My goodness. That’s one of the more clear EVPs that I’ve ever heard. Again, troubling hearing it. Obviously a child. One more time.
+
+[01:40:09] EVP recording:  
+And what is transpiring here, is it something that’s fearful to you? Yes. Who kissed you?
+
+[01:40:17] Art Bell:  
+Huh.
+
+[01:40:19] EVP recording:  
+Who kissed you? Who kissed you?
+
+[01:40:24] Art Bell:  
+Yes, a child. And also very clear. Now, I don’t know if it’s just me or the audience is sitting out there shaking their heads. Yes, that was clear. Some are going to seem, I’m sure, clear to some, and then... But there was no two ways around that. That is what was said there.
 
 [01:40:43] Barbara McBeath:  
 That's what we believe. Yes.
