@@ -163,10 +163,10 @@ Psycho- psychokinetic.
 [00:09:30] Edward A. Dames:  
 It's psychokinetic, but it's also tachyon. And I call it a tachyon device because this communication with the switch is instantaneous. In other words, if - and it is - it's space-time irrelevant. It does not matter how far away you are. Sort of like remote viewing. Remote viewing can detect information through space-time.
 
-[00:10:06] Art Bell:  
+[00:09:57] Art Bell:  
 Yes.
 
-[00:10:06] Edward A. Dames:  
+[00:09:57] Edward A. Dames:  
 This device works through space-time too. If you had a receiver of 17 light years away, and you had-
 
 [00:10:06] Art Bell:  
@@ -256,10 +256,16 @@ A crystal cut for 30 megahertz, a transmitter and a receiver, and they can trans
 [00:14:53] Art Bell:  
 So your receiver is...
 
-[00:14:54] Edward A. Dames:  
+[00:14:58] Edward A. Dames:  
 The crystal in your receiver is your DNA.
 
-[00:14:55] Art Bell:  
+[00:15:03] Art Bell:  
+I see.
+
+[00:15:04] Edward A. Dames:  
+And it works.
+
+[00:15:05] Art Bell:  
 I do see. I do see.
 
 [00:15:06] Edward A. Dames:  
@@ -388,13 +394,13 @@ There's a lot of applications here, but I think primarily just the idea that you
 [00:20:49] Art Bell:  
 Oh, no, no. And there's a lot of private sector applications. No question about it. For a lot of what- for everything PSI TECH does a lot of private sector applications. That's why it's worked so well. I understand that,     but this switch - your old bosses are going to be in there.
 
-[00:21:39] Edward A. Dames:  
+[00:21:11] Edward A. Dames:  
 That's a little surprise.
 
-[00:21:39] Art Bell:  
+[00:21:15] Art Bell:  
 Well, that's amazing. Amazing- Jumping from remote viewing is an obvious extension of remote viewing. An obvious extension.
 
-[00:21:39] Edward A. Dames:  
+[00:21:31] Edward A. Dames:  
 We need it. It's our sister science, and we felt remiss in not investigating our sister science. It's the active side of the psi phenomena. Psi phenomena can be split generally down the middle: a passive side, although that in terms of quantum theory, that's not exactly true anymore. That's remote viewing, being able to discern things at a target at a distance, and that's passive.
 
 [00:21:57] Art Bell:  
@@ -430,7 +436,7 @@ Art, that's an act of war.
 [00:23:53] Art Bell:  
 Yeah, yeah, I agree with you. But if they're doing all of this and we're not, then, you know, we're in a lot of trouble. And that's why I'm personally believing we're in trouble.
 
-[00:23:59] Edward A. Dames:  
+[00:24:14] Edward A. Dames:  
 Well, we've got some fancy things out there, but you have to remember that dialectic materialism as practiced by the former Soviet Union for many years, and I think I've mentioned this before on your show, that's a different mindset. A very different paradigm like that produces different science, and different science results in different technologies. That's why when former Soviet Union said to General Abrahamson in charge of this country's Star Wars program, "If you field this, we will counter it," we snuffed our noses at the Russians, thinking that they couldn't, because their space program was a generation behind ours. And yet, in the end, they were able to counter it using something that was so diabolically different and yet conventional, I can't talk about it, but they were able to counter that program in a way that we had never conceived because their thinking was different. In the West, we use non-destructive testing to look inside of, let's say, an automobile engine and look at the flaws and the heat spots, those kinds of things.
 
 [00:25:27] Art Bell:  
@@ -700,7 +706,7 @@ It's worth doing. It's a good one. It's a good one, and we teach people how to d
 [00:42:08] Art Bell:  
 Well, that's absolutely true. Obviously, if you come back with wreckage- Hold on, Ed. I have some good news and bad news from my friends at Golden Eagle. The good news is that Ramona and I have received our year supply of all natural, storable food. Now, as most of you know, and many agree, we are in a very rapidly changing time, one that I wrote about in The Quickening, my book. It makes good sense to protect ourselves any way we can. Our personal food supply gives great peace of mind. Now, the bad news: the people at Golden Eagle tell me they may be out of the food business in a year or so. Why? Because the year 2000 computer problems that all the experts are talking about may create a long-term disaster that could adversely affect banking, communications, and transportation. Transportation of storable food from Golden Eagle to you, and it's also very likely to affect transportation of food to your neighborhood grocery store. If you'd like to verify the extent of future problems, just call your bank and ask if they're year 2000 compliant. The variety of answers you're going to get without the yes you're looking for should be considered fair warning. Call Golden Eagle now at 1-800-447-7911. Tell them you want a year supply of food like Art and Ramona have. That's 1-800-447-7911. Peace of mind is free. If Ed comes back with wreckage from Amelia Earhart's airplane, I think a lot of argument will stop. And so I see why he's doing it. It's yeah, it's on his website. I mean the precise location. It's very well laid out. It was just released on his website. If you want to get there, get there through mine. `www.artbell.com`. Roll down to the scheduled guest. Click on Ed Dames' name. And over you go. Now obviously it might be a little bit-
 
-[00:50:11] Art Bell:  
+[00:50:34] Art Bell:  
 All right, if you want to know exactly where Amelia Earhart went down, heads up, the map's up right now. Get to my site and you know, it's funny, I just talked to Keith and I was complaining a little earlier that websites ought to have numbers. They shouldn't have all these www, tildes, forwards, reverses. He said, "Well, they do." I said, "Huh?" He said, "Yeah. You want the number for your site?" So, here's the deal. No WWWs, nothing. Just go onto your browser and enter the following numbers and see if it takes you to my site. Are you ready? 206.132.153.32. Three two, that is. Give that to you one more time. That's 206.132.153.32. And that should take you directly to my website. Now, I said, well, how about if I want to go to a specific page on my website? And he said, well, then you've got to have a forward slash or a tilde or something. Why? In other words, why not add another number or two to get to a specific page? Since you've already got that many numbers. Anyway, that's pretty cool. I had no idea you could do that. You can do that if you enter those numbers as I instructed. Keith tells me you will indeed go to my website.         You're back on the air again.
 
 [00:53:47] Edward A. Dames:  
@@ -1196,7 +1202,7 @@ All right, Ed, hold on. We're at the bottom of the hour. We're going to shortly 
 [01:39:51] KNCO announcer:  
 KNCO Grass Valley, a service of Nevada County Broadcasters. In our twentieth year. KNCO News Talk 83.
 
-[01:41:15] Art Bell:  
+[01:41:32] Art Bell:  
 I never step on that one. The sixth seal. And I looked. And when he broke the sixth seal, there was a great earthquake, and the sun became black as sackcloth made of hair. And the whole moon became like blood, and the stars fell to earth, and the sky was split apart like a scroll, and every mountain and island were moved out of its place, and  the kings of the earth and every man, rich and poor, hid themselves in the caves and among the rocks of the earth.  We're about to go back to Ed Dames, but there is this. "Art, the problem you, Ed, are discussing about the plant pathogen- It's already occurring in Angola. You can confirm this with the UNDP, whatever that is, United Nations, something or another. I'm sure. I've worked in Angola since 1990, and I can tell you that this unidentified plant pathogen has become an enormous problem with the agricultural community in the last six months." Hadn't heard that one before, Ed?
 
 [01:42:54] Edward A. Dames:  

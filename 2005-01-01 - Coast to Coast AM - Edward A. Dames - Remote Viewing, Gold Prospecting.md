@@ -1250,7 +1250,7 @@ Well, in this case here, for instance, we specifically those people who are lear
 [01:26:29] Art Bell:  
 Oh, I've got it all right, and we've got the map right on the front page. Hold on, Ed. We're breaking here at the top of the hour. Listen, I will again give you this. The man who did say tsunami - and he did, we have the proof of that - also said that he was one of Ed Dames' students. I'm Art Bell.
 
-[01:27:44] Ross Mitchell:  
+[01:28:11] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:51] Art Bell:  
@@ -2198,7 +2198,7 @@ Right. 9,600 years ago, history all of a sudden, history magically starts. 9,600
 [02:30:56] Art Bell:  
 And it did too. It was a city dropped 2,200 feet. That's like a half mile or a half mile of water rose over it one way or the other. Okay, and hold on. We're here at the bottom of the hour, and we will continue with questions for Major Ed Dames on a program that's called Coast to Coast AM, which does business in the middle of the night. I'm Art Bell.
 
-[02:33:00] Ross Mitchell:  
+[02:33:08] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:49] Art Bell:  

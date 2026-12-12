@@ -272,7 +272,7 @@ Right, and I'm sure we probably are.
 [00:19:34] Art Bell:  
 I'm sure we are. All right, Gordon, hold on. We're at the bottom of the hour. You're listening to U.S. astronaut Gordon Cooper, and this is a unique opportunity to ask him just about every question I can think of about what it's like to be in space, what it's like to sit on top of one of those rockets, and yes, what may be out there that we don't know about, or maybe we simply don't admit it. So we'll try and cover as much of that ground as we can. Gordon Cooper. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:56] Ross Mitchell:  
+[00:21:13] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:49] Art Bell:  

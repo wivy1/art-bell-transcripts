@@ -2172,7 +2172,7 @@ So there's a huge variety. If you're probably protein deficient, your brain is n
 [01:59:25] Art Bell:  
 I've got it. All right, Neil, hold on. We're at the bottom of the hour, and we will be right back. I'm Art Bell.
 
-[01:59:38] Art Bell:  
+[01:59:49] Art Bell:  
 Okay, back we go now to Neil Slade. Neil, are you still there?
 
 [01:59:52] Neil Slade:  
