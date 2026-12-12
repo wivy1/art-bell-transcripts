@@ -558,10 +558,10 @@ Okay.
 Barium, of course, was identified along with the aluminum by two scientists at Wright Patterson Air Force Base, speaking to award-winning reporter Bob Fitrakis about their work on two projects for the U.S. Air Force, one involving aluminum oxide seeding, and the other barium spraying barium antennas they called it in the sky to bounce radio and radar waves over the horizon. Barium, by the way, is more reflective than glass in terms of reflecting sunlight or radio beams. So we have two scientists at Wright Patterson confirming the Air Force project in print. We have the aluminum and barium identified as belonging to these Air Force projects in our lab samples from Edmonton and the aluminum part at least confirmed in Espanola, Ontario. It doesn't get much better than that, I don't think.
 
 [01:13:27] Art Bell:  
-You think that's absolute proof then that somebody is absolutely injecting materials [passage omitted] or what?
+You think that's absolute proof then that somebody is absolutely injecting materials in what jet fuel or spraying them through with external tanks or what?
 
 [01:13:41] William Thomas:  
-[passage omitted] Sure. They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since ' 98.
+The patent called for it to be put into jet fuel. In fact, using airliners to do this, you just switch to your main tank at altitude, and then emit these ten micron particles. Now, a human hair is a hundred microns across, so these are absolutely microscopic. Sure. They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since ' 98.
 
 [01:14:16] Art Bell:  
 Well, again, the fellow who wrote the little critical bit that I read, you know, suggested that if what you say is going on is going on, it would be so logistically a nightmare that it would stick out like a sore thumb. What are you? How do you answer that?
@@ -573,7 +573,7 @@ Well, I answer it by saying the United States Air Force has seven hundred. They 
 No, but I mean the gathering of the materials, the dispensing, the loading, the you know, the whole logistical nightmare associated with a project of that magnitude.
 
 [01:14:53] William Thomas:  
-Yes, I take his point. I guess my counterpoint is the airplanes are fueled. [passage omitted]
+Yes, I take his point. I guess my counterpoint is the airplanes are fueled. The trucks roll onto the apron and fuel. You don't have to tell everybody what's in the trucks that you put into the airplanes.
 
 [01:15:06] Art Bell:  
 That's true, but
@@ -582,7 +582,7 @@ That's true, but
 A major project. Aluminum oxide, I'm told by scientists, is about as common and ubiquitous as sand. It's a pretty easy material to come by.
 
 [01:15:15] Art Bell:  
-Well, okay, that's true, but there would be a point, a place [passage omitted]
+Well, okay, that's true, but there would be a point, a place at which, at some factory where where they would have to introduce this safely to the fuel, right?
 
 [01:15:25] William Thomas:  
 I imagine so. Yes, that and the barium when they use the barium.
@@ -702,10 +702,10 @@ All right, all right, William, hold on. William Thomas is my guest. Subject: Che
 Talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:33] Art Bell:  
-In order to understand a little more about whether all this really could be going on, or whether it's simple fantasy, is to ask yourself the question: If you were a high government official, virtually ruling the country that ran the world, that would be us. Well, at least partially run the world, certainly. And you saw all these catastrophes occurring. You looked at the North Pole and saw it was melting. Saw the South calving away, and you saw the hurricanes getting bigger and fiercer and more damaging. And whether all or deserts encroaching on towns, you saw all this happening in our environment, and you had the power. Wouldn't you turn to your scientists? Incidentally, should you wish to connect with me for some important reason, it's eminently possible. I would be Art Bell, A R T B E L L at `mindspring.com`, or alternately Art Bell at `aol.com`. That would be how you could. Oh, you could also go to my website, or no, incorrect. The website, `coasttocoastam.com`, and go to Fast Blast, and then dispatch me off a quick message, which, with some luck, will appear on my computer. As many have now referenced what we're talking about at the moment with Will Thomas, Jeremy Willett in Greensboro, North Carolina, asks: Have your guest explain [passage omitted] Most particulate matter would simply be vaporized at any such temp.
+In order to understand a little more about whether all this really could be going on, or whether it's simple fantasy, is to ask yourself the question: If you were a high government official, virtually ruling the country that ran the world, that would be us. Well, at least partially run the world, certainly. And you saw all these catastrophes occurring. You looked at the North Pole and saw it was melting. Saw the South calving away, and you saw the hurricanes getting bigger and fiercer and more damaging. And whether all or deserts encroaching on towns, you saw all this happening in our environment, and you had the power. Wouldn't you turn to your scientists? Incidentally, should you wish to connect with me for some important reason, it's eminently possible. I would be Art Bell, A R T B E L L at `mindspring.com`, or alternately Art Bell at `aol.com`. That would be how you could. Oh, you could also go to my website, or no, incorrect. The website, `coasttocoastam.com`, and go to Fast Blast, and then dispatch me off a quick message, which, with some luck, will appear on my computer. As many have now referenced what we're talking about at the moment with Will Thomas, Jeremy Willett in Greensboro, North Carolina, asks: Have your guest explain just how it is that chemtrail chemicals could possibly be introduced into jet fuel when the combustion chamber of a typical jet engine reaches more than eleven hundred degrees Fahrenheit? Most particulate matter would simply be vaporized at any such temp.
 
 [01:30:36] William Thomas:  
-Good question, Art. I asked a former engineer for Alcoa Aluminum that question, and further, I said this sounds highly abrasive.[passage omitted] He also said, without my prompting, it would leave a brilliant white plume in the sky.
+Good question, Art. I asked a former engineer for Alcoa Aluminum that question, and further, I said this sounds highly abrasive.Aluminum oxide wouldn't that destroy the turbine blades in a jet engine? And his answer to both was no, it would survive the temperatures. And he said at that size, you know, a tenth of the diameter of a human hair or smaller. He said, quote, it would polish the blades, but it wouldn't destroy the engine. He also said, without my prompting, it would leave a brilliant white plume in the sky.
 
 [01:31:08] Art Bell:  
 Mm-hmm. All right. How about I mean the same question for you? If you were again in some type of high government position, you would almost surely turn to your top science people and say, " Is there something we can do?" So I just can't imagine that we're not doing something. Certainly the Russians have made some noise about it. What do you know about the Russians, Will? They don't operate under quite the same strict constraints that perhaps we do.
@@ -729,7 +729,7 @@ Yes,
 Will, you'd look to try to do something about all of this. Maybe not just the localized weather, but the entire environment.
 
 [01:33:09] William Thomas:  
-Absolutely. The late Edward Teller stood up at an international emergency seminar on these matters in ' 98 and said, " Let's spray a sunscreen. Let's do the quick fix. People aren't going to park their cars, obviously. So we'll spray these chemicals, reflect one percent of sunlight." He said, " Don't worry. We've run the we've run the computer simulations at Lawrence Livermore, and and it says it will actually work.[passage omitted]" This is the man who gave us the H bomb and the plan to carve new harbors out of the American coastline using atom bombs. Okay, so oh yeah, there's been a I'm certain a concerted rush to do something about this, and primarily financial, not environmental, because your biggest environmental lobby on the planet is not Greenpeace, of course. It's the insurance companies and the reinsurance companies that insure them.
+Absolutely. The late Edward Teller stood up at an international emergency seminar on these matters in ' 98 and said, " Let's spray a sunscreen. Let's do the quick fix. People aren't going to park their cars, obviously. So we'll spray these chemicals, reflect one percent of sunlight." He said, " Don't worry. We've run the we've run the computer simulations at Lawrence Livermore, and and it says it will actually work.If we spray ten million tons of this stuff, we'll have no net warming as we double CO2 by the year 2050." This is the man who gave us the H bomb and the plan to carve new harbors out of the American coastline using atom bombs. Okay, so oh yeah, there's been a I'm certain a concerted rush to do something about this, and primarily financial, not environmental, because your biggest environmental lobby on the planet is not Greenpeace, of course. It's the insurance companies and the reinsurance companies that insure them.
 
 [01:34:07] Art Bell:  
 Yes, I've heard the insurance companies in Florida are quickly, were quickly re-insuring prior to these hurricanes, getting very concerned. I mean, this has been catastrophic in terms of insurance, to be sure. Twenty billion dollars is a bunch of money. Now, there's one other sort of darker aspect to this whole weather control modification bit, and I guess it's got to be considered. We've been considering the possible, you know, benevolent uses of it. Well, it may not all be benevolent. Certainly, the weather could be a weapon as well. You could do mind-boggling damage to a country or a region with the not so benevolent control of weather. So it would be a what I'm saying is it could be a weapon.
@@ -1494,7 +1494,7 @@ This is Olan in Culver City, California.
 Yes, Olan.
 
 [02:28:27] Caller 9 (Olan):  
-A week and a half ago, George Noory interviewed Mark Purdey in Great Britain about his research on mad cow disease. Mark Purdey said that mad cow disease is caused by barium metal in the brain [passage omitted]. Now, this is like human Alzheimer's disease, which is caused by aluminum in the brain. So,
+A week and a half ago, George Noory interviewed Mark Purdey in Great Britain about his research on mad cow disease. Mark Purdey said that mad cow disease is caused by barium metal in the brain , facilitated by organophosphate insecticides, weakening the blood-brain barrier, like malathion. Now, this is like human Alzheimer's disease, which is caused by aluminum in the brain. So,
 
 [02:28:57] Art Bell:  
 Which is something that was mentioned earlier as one of the contaminants,
@@ -1506,7 +1506,7 @@ Right? So, could mad cow disease be caused by spraying barium in the chemtrails?
 All right, it's a good question, and I've heard this one before too. A lot of people have been asking about this, William. You want to take a shot?
 
 [02:29:16] William Thomas:  
-Yes, let's jump on something right here. This is important. The aluminum oxide in chemtrails is an inert substance. I've checked with doctors and medical researchers. It's like sand. It can give you an allergic reaction.[passage omitted] But it is not refined aluminum. Sometimes linked and controversially linked with Alzheimer's. Chemtrails will not give you Alzheimer's. Having said that, we do have anecdotal evidence of people with neurological problems, inability to remember things, even to form coherent sentences. That this is not Alzheimer's and chemtrails. Now the barium is very interesting. I've written extensively on Mad Cow, and I must confess, I'm not up to speed on the barium component. We have identified a barium, and there are varieties of this substance chemically in chemtrails over Edmonton. As I mentioned, I do not have the species, if you like, of that particular barium. Some barium is extremely toxic to humans; some is not. So we'd have to nail down the exact type of barium in chemtrails to see if this could be a factor. And as the caller at least hinted at, this barium would have to cross the blood brain barrier if we inhaled it, for example. And I'm not certain that's possible, but I'm out of my depth here.
+Yes, let's jump on something right here. This is important. The aluminum oxide in chemtrails is an inert substance. I've checked with doctors and medical researchers. It's like sand. It can give you an allergic reaction.It can pick up pathogens in the upper atmosphere and make you sick. But it is not refined aluminum. Sometimes linked and controversially linked with Alzheimer's. Chemtrails will not give you Alzheimer's. Having said that, we do have anecdotal evidence of people with neurological problems, inability to remember things, even to form coherent sentences. That this is not Alzheimer's and chemtrails. Now the barium is very interesting. I've written extensively on Mad Cow, and I must confess, I'm not up to speed on the barium component. We have identified a barium, and there are varieties of this substance chemically in chemtrails over Edmonton. As I mentioned, I do not have the species, if you like, of that particular barium. Some barium is extremely toxic to humans; some is not. So we'd have to nail down the exact type of barium in chemtrails to see if this could be a factor. And as the caller at least hinted at, this barium would have to cross the blood brain barrier if we inhaled it, for example. And I'm not certain that's possible, but I'm out of my depth here.
 
 [02:30:44] Art Bell:  
 All right, and I'm glad you said so. When that happens to be the case, hold on. William Thomas is my guest. We're talking about things that are much bigger than us, right? The weather, that sort of thing. They are bigger than us, right? Or do we own them?
@@ -1752,7 +1752,7 @@ Oh well, no, he's not admitting to that. He's not admitting that they were invol
 But there was a story, saying that he was going to do it. So now, are you telling me he's not admitting they did it?
 
 [02:46:09] William Thomas:  
-No, he's saying no. We're not ready to do that. We don't have enough money to lease the super tanker, [passage omitted]
+No, he's saying no. We're not ready to do that. We don't have enough money to lease the super tanker, the 747 supertanker that would be required to drop. Here's the number for you, Art: 1.7 million pounds. That's about five Air Force tanker loads, not inconceivable at all, driving into the outer edges of a hurricane, not into the middle of it, and weakening, yes, the southwestern edge of a hurricane, or opening a hole.
 
 [02:46:42] Art Bell:  
 Well, as somebody pointed out earlier, and I'm not a meteorologist either, but if you weaken one portion of the storm, you do likely cause it. I think, or at least the possibility of a jog or a movement in direction of the hurricane.
@@ -1800,7 +1800,7 @@ No,
 No, I can see that. All right, well, sorry.
 
 [02:49:37] William Thomas:  
-Let's take the big one. People are always asking me, " Is this a way to cull the population?" Quick answer: No, it's not.[passage omitted]
+Let's take the big one. People are always asking me, " Is this a way to cull the population?" Quick answer: No, it's not.It's too random. And when you spray pathogens from a high altitude, the sun deteriorates them, the atmosphere gets at them, and it just isn't effective. They disperse over a wide area. If you want to cull a population, I say theoretically use the vaccines.
 
 [02:50:01] Art Bell:  
 Well, there might be some terrorists out there, William, who would like to cull the population, and I wonder if our government has investigated the possibility of mass inoculations. And I know the last man could imagine anything like that, but I mean, let's assume a really bad flu.
@@ -1812,7 +1812,7 @@ Yes.
 If there was a killer flu of the 1918 variety, where millions were going to die, could you do a quick and dirty inoculation if you had to from the air?
 
 [02:50:31] William Thomas:  
-No. The answer is no for two reasons, Art.[passage omitted] But by air, absolutely not. That's not a way to inoculate.[passage omitted] and they have already mutated.
+No. The answer is no for two reasons, Art.One, again, the high altitude. By the time it disperses, it would be very ineffective. I guess one B is that it's not targeted to the individual, and number two, there isn't enough vaccine on planet Earth to fill one of these tankers, let alone a fleet of them. Again, I think most of us would line up for the shots, even those of us opposed to vaccines. But by air, absolutely not. That's not a way to inoculate.Could you spread flu? Probably not, for the same reason it would be attenuated or killed by the UV in the atmosphere and other atmospheric effects. However, I am personally convinced, and the scientists at Wright Patterson independently said this without prompting, that anything sprayed at high altitude is going to bring down fungus, viruses, and bacteria not usually seen on the terrestrial part of this watery planet that serve as a matrix and bring these critters down that are floating around and reproducing up there that our immune systems don't recognize. And I am convinced that many mystery ailments are caused by these these pathogens, these germs being brought down from the upper atmosphere, and they have already mutated.
 
 [02:51:49] Art Bell:  
 All right, my friend. Now, listen to me. Our time is up. There's nothing I can do about that, but I do want to promote your latest. Well, audio offering is.
