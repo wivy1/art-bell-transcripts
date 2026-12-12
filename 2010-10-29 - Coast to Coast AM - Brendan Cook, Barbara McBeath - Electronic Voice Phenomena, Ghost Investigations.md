@@ -280,7 +280,7 @@ Okay, he's so little, is what we think we're hearing. He's so is very clear. Lit
 [00:28:21] Brendan Cook:  
 How old are you?
 
-[00:28:28] Unknown Speaker 1:  
+[00:28:25] Unknown Speaker 1:  
 He's so little. He's so little. He's so little.
 
 [00:28:39] Art Bell:  
@@ -358,7 +358,7 @@ It hardly picked me up the first time I said anything.
 [00:32:43] Unknown Speaker 2:  
 This is my room. This is my room. This is my room.
 
-[00:32:55] Art Bell:  
+[00:32:46] Art Bell:  
 Oh. Oh, oh, gee. See, that was ghosty. That was kind of ghosty. That was kind of chilling, and it was quite clear. Now, whether or not I'm a victim of suggestibility, and we all are in this case, is a good question. But I clearly heard this is my room. But of course, you told me I was going to hear that. I want -
 
 [00:33:22] Barbara McBeath:  
@@ -391,7 +391,7 @@ It hardly picked me up the first time I said anything.
 [00:35:31] Unknown Speaker 2:  
 This is my room. This is my room. This is my room.
 
-[00:35:42] Art Bell:  
+[00:35:43] Art Bell:  
 I don't like that. That's kind of creepy. There wouldn't you wouldn't imagine there would be any sense of time. I'm going to refer to it as the other side, on the other side, or in this purgatory in which they find themselves, but there wouldn't be a sense of time, would there?
 
 [00:36:07] Brendan Cook:  
@@ -613,16 +613,16 @@ Alrighty then, number four, please.
 [00:50:28] Barbara McBeath:  
 Is the man that wears the felt hat here?
 
-[00:50:32] Unknown Speaker 3:  
+[00:50:33] Unknown Speaker 3:  
 Back.
 
 [00:50:34] Barbara McBeath:  
 Will you speak to us?
 
-[00:50:42] Unknown Speaker 3:  
+[00:50:44] Unknown Speaker 3:  
 Back. Back.
 
-[00:50:43] Art Bell:  
+[00:50:51] Art Bell:  
 I do hear. I hear his back. And again, I don't know. You know, to be fair, folks, I've got a list in front of me. You know, of what's going to be played and what's said, and I hit his back is what it sounds like. But I've been warned, I've been previewed. We'll do it one more time and see if that's really what you hear, folks. See if you really hear I hit his back. Go ahead, number four again.
 
 [00:51:21] Barbara McBeath:  
@@ -634,7 +634,7 @@ Back.
 [00:51:27] Barbara McBeath:  
 Will you speak to us?
 
-[00:51:36] Unknown Speaker 3:  
+[00:51:37] Unknown Speaker 3:  
 Back. Back.
 
 [00:51:44] Art Bell:  
@@ -649,10 +649,10 @@ I'm not sure.
 [00:52:19] Barbara McBeath:  
 They it was kind of a bad part of town at one time.
 
-[00:52:24] Brendan Cook:  
+[00:52:25] Brendan Cook:  
 A brothel is what you're looking for?
 
-[00:52:25] Barbara McBeath:  
+[00:52:26] Barbara McBeath:  
 Yeah, thank you, Brendan.
 
 [00:52:26] Brendan Cook:  
@@ -688,13 +688,13 @@ Okay, number five, please.
 [00:53:52] Brendan Cook:  
 Can you tell us what it's like where you're at?
 
-[00:53:53] Unknown Speaker 4:  
+[00:53:56] Unknown Speaker 4:  
 I didn't eat today.
 
-[00:53:54] Art Bell:  
+[00:53:58] Art Bell:  
 Oh God.
 
-[00:53:58] Unknown Speaker 4:  
+[00:54:01] Unknown Speaker 4:  
 I didn't eat today. I didn't eat today.
 
 [00:54:09] Art Bell:  
@@ -841,19 +841,19 @@ No, we don't hear it here.
 [01:03:11] Art Bell:  
 Okay. All right. Number six.
 
-[01:03:14] Unknown Speaker 5:  
+[01:03:15] Unknown Speaker 5:  
 What the hell was that pound over there? You heard it too, didn't you?
 
-[01:03:25] Brendan Cook:  
+[01:03:21] Brendan Cook:  
 Yep. Yeah.
 
-[01:03:26] Unknown Speaker 6:  
+[01:03:27] Unknown Speaker 6:  
 I'm seeing a whole bunch down here.
 
 [01:03:30] Art Bell:  
 Huh.
 
-[01:03:37] Unknown Speaker 6:  
+[01:03:30] Unknown Speaker 6:  
 I'm seeing a whole bunch down here. I'm seeing a whole bunch down here.
 
 [01:03:37] Art Bell:  
@@ -889,7 +889,7 @@ I'm seeing a whole bunch down here. I'm seeing a whole bunch down here.
 [01:04:53] Art Bell:  
 See, that time -
 
-[01:04:54] Unknown Speaker 6:  
+[01:04:53] Unknown Speaker 6:  
 I'm seeing a whole bunch down here.
 
 [01:04:55] Art Bell:  
@@ -928,7 +928,7 @@ Okay, so no, no apparent connection. All right, number seven, please.
 [01:06:53] Barry:  
 Hey, is Jimmy Hoffa in there?
 
-[01:07:05] Unknown Speaker 7:  
+[01:06:57] Unknown Speaker 7:  
 Feel that? Feel that? Feel that?
 
 [01:07:07] Art Bell:  
@@ -973,16 +973,16 @@ Okay, let's go.
 [01:08:52] Unknown Speaker 8:  
 Come back! Come back! Come back!
 
-[01:09:08] Art Bell:  
+[01:09:07] Art Bell:  
 All right, we can't have a discussion about this because that would give it all away. So instead, we're going to just play it again. But it's that last part, the EVP voice, and we want you to decide what is being said and fast blast that to me. So number eight, one more time.
 
 [01:09:30] Brendan Cook:  
 Let's go!
 
-[01:09:33] Unknown Speaker 8:  
+[01:09:36] Unknown Speaker 8:  
 Come back! Come back! Come back!
 
-[01:09:45] Art Bell:  
+[01:09:50] Art Bell:  
 All right. I'd love to have a discussion about that, and we will later. But for now, if the audience would just fast blast what was said, we'll see how you do. That's all I can say. To me, it was quite clear. But I, you know, to be honest with you, I'm sitting here reading a, you know, a script of what's going to be said, so I already knew, so I don't count. All right, number nine.
 
 [01:10:15] Brendan Cook:  
@@ -1003,7 +1003,7 @@ Mm-hmm. That again is a child's voice. Gee, we're reaching that fifty percent ma
 [01:11:06] Barry:  
 You stick your camera down there, don't drop it.
 
-[01:11:10] Unknown Speaker 9:  
+[01:11:09] Unknown Speaker 9:  
 Can I see it?
 
 [01:11:10] Art Bell:  
@@ -1036,7 +1036,7 @@ Can I see that? Can I play with that, Daddy? Later. Do you promise, Daddy? And t
 [01:14:18] Brendan Cook:  
 All right, let's go.
 
-[01:14:37] Unknown Speaker 8:  
+[01:14:25] Unknown Speaker 8:  
 Come back. Come back. Come back.
 
 [01:14:39] Art Bell:  
@@ -1186,7 +1186,7 @@ I can see where you would go there, Art.
 [01:27:40] Art Bell:  
 All right, we're going to do it again, but it's very clear, and could she mean exactly what we just said-that you had better not open this door because what comes through you may not be pleased with? Number eleven.
 
-[01:27:54] Unknown Speaker 10:  
+[01:27:55] Unknown Speaker 10:  
 Don't open this door. Don't open this door. Don't open this door.
 
 [01:28:04] Art Bell:  
@@ -1359,7 +1359,7 @@ Number fourteen.
 [01:45:09] Brendan Cook:  
 I'm going to walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23 I am now leaving.
 
-[01:45:26] Unknown Speaker 11:  
+[01:45:38] Unknown Speaker 11:  
 Get out. Get out! Get out!
 
 [01:45:55] Art Bell:  
@@ -1374,7 +1374,7 @@ You know, I wouldn't. I'm being honest with you. I wouldn't. If I came home and 
 [01:46:37] Brendan Cook:  
 Trying to find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:47:14] Unknown Speaker 11:  
+[01:47:04] Unknown Speaker 11:  
 Get out! Get out! Get out!
 
 [01:47:22] Art Bell:  
@@ -1398,7 +1398,7 @@ Okay.
 [01:50:50] Unknown Speaker 12:  
 Hi. Hi.
 
-[01:50:56] Art Bell:  
+[01:50:58] Art Bell:  
 That was a long clip. We'll play that again, but you know, I thought she was saying that was funky, not funny.
 
 [01:51:05] Barbara McBeath:  
@@ -1431,7 +1431,7 @@ Hello. Okay. Does nobody's radio work? Oh my!
 [01:52:41] Unknown Speaker 13:  
 I don't like you. I don't like you. I don't like you.
 
-[01:52:43] Art Bell:  
+[01:52:51] Art Bell:  
 Ah, oh, that's so clear. Obviously, not a friendly place, not a friendly voice, and not a happy camper at all.
 
 [01:53:01] Brendan Cook:  
@@ -1446,7 +1446,7 @@ Hello. Okay. Does nobody's radio work? Oh my!
 [01:53:21] Unknown Speaker 13:  
 I don't like you. I don't like you. I don't like you.
 
-[01:53:28] Art Bell:  
+[01:53:31] Art Bell:  
 Altogether too clear. Ah, my goodness. You know that's so clear. It's so emotional. It's so unambiguous. He doesn't like you. And in the previous clip, oh well. Ah, let's go to the Victorian mansion.
 
 [01:53:56] Brendan Cook:  
@@ -1524,10 +1524,10 @@ The word " knows" is not as clear as it might be, but "she something you're alon
 [01:57:48] Brendan Cook:  
 Are you by yourself? How big are you?
 
-[01:57:55] Unknown Speaker 17:  
+[01:57:56] Unknown Speaker 17:  
 She knows you're alone. She knows you're alone. She knows you're alone.
 
-[01:57:56] Art Bell:  
+[01:58:11] Art Bell:  
 All right, there you have it. That is tonight's roster of voices from wherever, and it's creepy stuff, you two-absolutely creepy stuff. I want to give the audience an opportunity in this next hour to either comment on what they heard, or perhaps even better, try and shoot holes in everything you've heard. Try and shoot holes in it. Come on ahead. If you think it's, I don't know, fake, or radios, or cell phones, or whatever you think it might be, other than voices from the other side, then let's rock and roll. You've got the phone numbers. If not, we'll give them when we get back from Manila in the Philippines. I'm Art Bell. I cannot think of anything that be creepier than what you've heard tonight for Halloween, and just generally creepier any time you hear it. Dan in Bakersfield, California, said, "What explanation, Art, does conventional science give for EVPs? And have there been any scientifically controlled experiments to replicate the phenomena?" Both are very good questions, and I wonder if either one of you, just before the break, can answer either one of those questions. In other words, what does when you submit this or talk to scientists, what do they say? And scientists love to replicate things. That's what science is-replication. Has any scientist been able to replicate this?
 
 [01:59:43] Brendan Cook:  
@@ -1629,13 +1629,13 @@ No, I believe that people have that ability, but I think they're very limited an
 [02:05:57] Art Bell:  
 Well, you're a skep- Yeah, you're a skeptic.
 
-[02:05:59] Brendan Cook:  
+[02:06:00] Brendan Cook:  
 We have -
 
-[02:05:59] Art Bell:  
+[02:06:01] Art Bell:  
 I mean, you really are a skeptic, and -
 
-[02:06:02] Brendan Cook:  
+[02:06:03] Brendan Cook:  
 To be fair, we did -
 
 [02:06:03] Art Bell:  
@@ -1935,10 +1935,10 @@ I'm hidden in back. Okay, caller, thank you very much. We're going to review tha
 [02:25:42] Barbara McBeath:  
 Is the man that wears the felt hat here?
 
-[02:25:45] Unknown Speaker 3:  
+[02:25:47] Unknown Speaker 3:  
 Back.
 
-[02:25:45] Barbara McBeath:  
+[02:25:48] Barbara McBeath:  
 Will you speak to us?
 
 [02:25:58] Unknown Speaker 3:  
