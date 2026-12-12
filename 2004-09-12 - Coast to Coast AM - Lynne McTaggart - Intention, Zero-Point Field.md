@@ -199,7 +199,7 @@ Vaguely.
 Vaguely, and it just is kind of funny that the facilities where they do criticality experiments at Los Alamos are called kivas, and kivas in the Indian culture are some of the most sacred places for worship, highly spiritual places. And I thought that was always extraordinary that the plutonium facilities and the criticality laboratories were considered to be these high spiritual places. I thought that was kind of unusual that that kind of acquisition of Indian spiritualism was acquired by the physicists at Los Alamos.
 
 [00:18:45] Art Bell:  
-Fascinating. Well, one thing's for sure, I wouldn't want to be the one doing criticality experiments [passage omitted] you know, it's tickling the tail of the tiger. I think that was how it was put. Right, west of the Rockies, you're on the air. Hello.
+Fascinating. Well, one thing's for sure, I wouldn't want to be the one doing criticality experiments, and of course that involves getting radioactive materials. Essentially, I guess, seeing how close together you can get them, and when the reaction begins, you know, it's tickling the tail of the tiger. I think that was how it was put. Right, west of the Rockies, you're on the air. Hello.
 
 [00:19:07] Caller 4:  
 Hey, just kind of concerned about the propaganda you guys are running there on the ONDCP. ONDCP. Yeah, the Office of National Drug Control Policy.
@@ -265,13 +265,10 @@ I'm doing quite well. How are you?
 Well, we're sitting here in West Central Georgia waiting for another one to come
 
 [00:24:20] Art Bell:  
-Yeah. And
-
-[00:24:21] Unknown Speaker 1:  
-It's
+Yeah, and...
 
 [00:24:21] Caller 5:  
-Headed right up our way
+Looks like it’s headed right up our way.
 
 [00:24:22] Art Bell:  
 It certainly looks that way right now, doesn't it?

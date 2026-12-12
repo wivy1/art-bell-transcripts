@@ -368,7 +368,7 @@ Well, the tongues are to tell them to shut up about secret electronic spying and
 That'd be like my show, right?
 
 [00:42:17] Caller 6:  
-Right, and and the last message is obey orders or we will cut off your sex organ [passage omitted]
+Right, and the last message is obey orders or we will cut off your sex organ and cut you a new butthole with a red-hot nichrome wire.
 
 [00:42:29] Art Bell:  
 Yeah, well, if that's a message, that has meaning, particularly that last part. It sunk home with me, that's for sure.
@@ -1133,15 +1133,6 @@ There's something coming. You can feel it, right? I think we all can.
 
 [01:47:16] Art Bell:  
 Ask John a little bit about the new world order. He's got a question here that he wants to be asked, which says, " Why is the new world or the new order correct?" Maybe he doesn't mean new world order, new order, or is that a synonym for new world order? Maybe not.
-
-[01:47:59] Unknown Speaker 1:  
-I
-
-[01:48:41] Unknown Speaker 2:  
-Kinda get the feeling of all the things you said. Give your promise to me, and I give mine to you. I need someone to trust
-
-[01:48:44] Unknown Speaker 1:  
-Spiral,
 
 [01:50:18] Art Bell:  
 My guest is John Cogan, who says that ten thousand five hundred years ago, a big rock six miles or better crashed into Earth, sort of hitting a reset button, changing everything. Mid Atlantic, twenty four degrees north latitude, sixty one degrees west longitude. It's an interesting theory. I think he thinks it's a lot more than that. We're going to ask him a couple questions about old order thinking and new order thinking, whatever that means. We're about to find out. And then we're going to open phone lines, and I'm going to let you ask questions as you will. If you see a hole in his theory, well, you'd want to be dialing about now, I imagine.

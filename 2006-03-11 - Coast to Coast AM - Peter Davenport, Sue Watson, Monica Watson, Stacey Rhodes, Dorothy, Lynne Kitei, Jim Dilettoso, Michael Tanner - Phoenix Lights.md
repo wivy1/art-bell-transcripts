@@ -226,34 +226,49 @@ Yeah. Thank you for not tripping up. I'll when you when you quote unquote retire
 [00:25:41] Art Bell:  
 I'll see you later. Okay. Oh man, too many miles on the road. West of the Rockies, you're on the air. Hello.
 
-[00:25:53] Caller 4:  
-Hi. Well, you're having an interesting time tonight. Yeah. This is Edson, and I'm in Los Angeles, a suburb called Sunland. And it's not very sunny here. It's cold here. We had a little snow earlier, and it hasn't snowed here 57 years. It snowed
+[00:25:54] Caller 4 (Edson):  
+Hi, Art. Wow, you’re having an interesting time tonight.
 
-[00:26:10] Art Bell:  
-In L.A.
+[00:25:58] Art Bell:  
+Yeah.
 
-[00:26:11] Caller 4:  
-Yeah. Yeah. Very briefly.
+[00:25:59] Caller 4 (Edson):  
+This is Edson, and I'm in Los Angeles, a suburb called Sunland. And it's not very sunny here. It's cold here. We had a little snow earlier, and it hasn't snowed here 57 years.
 
-[00:26:14] Caller 4:  
-Huh. It lot of traffic jams, a lot of people wondering what that white stuff was coming out of the sky.
+[00:26:09] Art Bell:  
+It snowed in L.A.?
+
+[00:26:11] Caller 4 (Edson):  
+Yeah.
+
+[00:26:11] Art Bell:  
+Yeah.
+
+[00:26:12] Caller 4 (Edson):  
+Very briefly.
+
+[00:26:13] Art Bell:  
+Uh-huh.
+
+[00:26:14] Caller 4 (Edson):  
+It was a lot of traffic jams, a lot of people wondering what that white stuff was coming out of the sky.
 
 [00:26:19] Art Bell:  
 I'm sure when five consecutive flakes hit a highway in L.A., thirteen die.
 
-[00:26:26] Caller 4:  
+[00:26:26] Caller 4 (Edson):  
 Yeah, I'm afraid so. I want to talk about the 150th anniversary of Nikola Tesla this year.
 
 [00:26:35] Art Bell:  
 Tesla again? Yes.
 
-[00:26:36] Caller 4:  
+[00:26:36] Caller 4 (Edson):  
 Yeah, 2006, and there are some celebrations throughout the world. But when is there really going to be a Tesla movie?
 
 [00:26:46] Art Bell:  
 Actually, you know, I've heard they're working on a movie about Tesla. Now, I don't know any of the details, but I've heard very strong rumors they're actually doing it.
 
-[00:26:56] Caller 4:  
+[00:26:56] Caller 4 (Edson):  
 Oh, great! Well, he was such a you know a genius and people. Some people say that he was an alien, or had some type of alien influence, or something like that. But his genius, you know, made our modern world radio, radio control, and there should be some. Wow, maybe a Tesla roundtable. Maybe the coast to coast could have a Tesla roundtable.
 
 [00:27:23] Art Bell:  
@@ -283,67 +298,67 @@ Well, that's fantastic.
 [00:29:22] Art Bell:  
 Yes, it is. I mean, he he was an older man who had, in my opinion, nothing to gain from doing the interviews that he did with me. And I rather believed him. I don't know whether any of you have had the opportunity to hear the Colonel Corso interviews, but if not, they should be immediately resurrected from the archives, and we should definitely make them available for you to hear. That would be a suggestion coming from me. They were very important interviews, and you know, when you get somebody his age and he knows it's near the end of his life, you rather expect to get the truth, and I think we did hear the truth. So, those would be be very important interviews for you to review. A wild card line, you're on the air.
 
-[00:30:09] Caller 6:  
+[00:30:09] Caller 6 (Joey):  
 Hi, Art. This is Joey in Indio, California.
 
 [00:30:12] Art Bell:  
 Hi, Joey.
 
-[00:30:14] Caller 6:  
+[00:30:14] Caller 6 (Joey):  
 Ah, well, I hope you don't decide to retire again, because well, I've missed you for a long time.
 
 [00:30:20] Art Bell:  
 No, it's not going to be that. But I'm going to I'm going to do something rather radical. I'll leave it that. Don't worry, I'm not retiring.
 
-[00:30:30] Caller 6:  
+[00:30:30] Caller 6 (Joey):  
 Anyway, I I have a question. What do you think it would take for for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
 
 [00:30:42] Art Bell:  
 No? It's
 
-[00:30:42] Caller 6:  
+[00:30:42] Caller 6 (Joey):  
 Gonna have to be something major.
 
 [00:30:43] Art Bell:  
-No, that would not do it. What would do it though, and could do it, would be really the smallest thing in a way. For example, a dirty bomb. People say that's not small. In a lot of ways, it is small, sir. [passage omitted] and it really wouldn't kill very many people at all. But the resulting panic from that happening would kill a whole bunch of people. So it would depend. Terrorists could do things. You know, our economy is rather precarious, as was proven by nine eleven. Of course, it did recover, so you could argue it's robust in another way. But anything that would crash the economy, I think, would do the trick.
+No, that would not do it. What would do it though, and could do it, would be really the smallest thing in a way. For example, a dirty bomb. People say that's not small. In a lot of ways, it is small, sir. A dirty bomb is just radioactivity packed with, you know, explosive to scatter it around, and it really wouldn't kill very many people at all. But the resulting panic from that happening would kill a whole bunch of people. So it would depend. Terrorists could do things. You know, our economy is rather precarious, as was proven by nine eleven. Of course, it did recover, so you could argue it's robust in another way. But anything that would crash the economy, I think, would do the trick.
 
-[00:31:23] Caller 6:  
+[00:31:23] Caller 6 (Joey):  
 Right, because I'm a truck driver, and I think if something like that happened, I think a lot of truck drivers would be like, you know, I got to go home and defend the home front, and if freight stops moving,
 
 [00:31:33] Art Bell:  
 Well, what did we what did we learn from New Orleans, sir? All those policemen who chucked it in and just went and you know took care of their families or just plain left or whatever. That's going to happen in that scale of an emergency. Public service workers are human beings too. They're going to take care of their own.
 
-[00:31:55] Caller 6:  
+[00:31:55] Caller 6 (Joey):  
 Right. Yeah. Well, let's hope it doesn't happen. But everybody should get prepared first.
 
 [00:32:00] Art Bell:  
 Let's hope it doesn't. But everybody should be prepared for the possibility. People take oaths, and those oaths are important. But when it comes down, when it really comes down to it, how many of you would say that you would not take care of your loved one, that you would perform your public service without a thought to what's going on at home-the children, the wife, the rest of it. How many of you could honestly say-and I mean, dig down deep for this one-and you would not save your own family first? I think not too many. Right? I think half, maybe. So, that in mind, if there was a national emergency of that scale, I think what that gentleman suggested and what we observed in New Orleans would be repeated. East of the Rockies, you're on the air. Hello.
 
-[00:32:48] Caller 7:  
-Hey, Art. This is Mark in Atlanta and talked to you in a while.
+[00:32:48] Caller 7 (Mark):  
+Hey, Art. This is Mark in Atlanta. Haven’t talked to you in a while.
 
 [00:32:50] Art Bell:  
 Yes, sir.
 
-[00:32:51] Caller 7:  
+[00:32:51] Caller 7 (Mark):  
 You were talking about DVDs a couple of weeks ago. I think HD and that kind of thing.
 
 [00:32:56] Art Bell:  
 Oh,
 
-[00:32:56] Caller 7:  
+[00:32:56] Caller 7 (Mark):  
 Blue. I tried to call you. How about this? I'm looking at a technician holding what appears to be a DVD in his hand. I can almost see through it. It looks butterscotch in color.
 
 [00:33:08] Art Bell:  
 Yeah.
 
-[00:33:09] Caller 7:  
+[00:33:09] Caller 7 (Mark):  
 Inphase Technologies holographic disc can store 40 times as much data as a DVD, or nearly 300 times as much as a CD. Holographic
 
 [00:33:21] Art Bell:  
 Technology. Well, that's awesome. Yeah. I mean, what's coming out shortly is Sony's Blu-ray, and then there's a competing technology called HD DVDs. I hadn't heard what you're talking about, but yeah, we're at the precipice of a gigantic change in this country, a big
 
-[00:33:39] Caller 7:  
+[00:33:39] Caller 7 (Mark):  
 One. Well, it talks about it. A regular DVD does one bit when it's recording. This sucker does one points. Well, let's see. It flash stores one point two million bits of data. That is amazing. This was in the Atlanta Journal Constitution on December eleventh, two thousand five.
 
 [00:34:00] Art Bell:  
