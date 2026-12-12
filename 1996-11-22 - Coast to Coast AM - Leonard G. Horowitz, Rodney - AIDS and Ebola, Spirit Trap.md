@@ -47,7 +47,7 @@ In both ways.
 Uh huh.
 
 [00:03:34] Leonard G. Horowitz:  
-But at any rate, at the time I started to investigate the Florida dental aids tragedy because of this assignment, and I began by researching the Centers for Disease Control's official investigation reports. I found them initially to be scientifically questionable. I later found that they were scientifically bogus. Then I found about a year later that they were fraudulent. They had literally deleted much of the evidence, the incriminating evidence against Dr. [passage omitted]
+But at any rate, at the time I started to investigate the Florida dental aids tragedy because of this assignment, and I began by researching the Centers for Disease Control's official investigation reports. I found them initially to be scientifically questionable. I later found that they were scientifically bogus. Then I found about a year later that they were fraudulent. They had literally deleted much of the evidence, the incriminating evidence against Dr. David Acer, who, the bottom line showed, had intentionally injected his patients with HIV-tainted anesthetics because he believed he needed to express a vendetta against the government. He believed that he was dying from a virus that the government had purposely created, as well as intentionally deployed.
 
 [00:04:26] Art Bell:  
 All right. Have we proven beyond any shadow of a doubt that Dr. Acker did this? In other words, have they looked at what is it that you look at in the AIDS virus that makes it a specific virus traceable from one person to another?
@@ -125,7 +125,7 @@ Well, what that means is that's exactly what I learned. What they did to the mon
 In 1984. Yes.
 
 [00:11:57] Leonard G. Horowitz:  
-And co-investigators Robert King Herrera, Adamson, Stringer, Yang, as well as John Landon at Lytton Biometrics Research Laboratories, they took monkeys, various types of monkeys, rhesus monkeys, wooly monkeys, and they took monkey viruses like SB40, Simian Virus 40, which was the 40th monkey virus ever discovered, and other monkey viruses which were humanly benign, or at least considered at that time to be humanly benign. Although we now know, and we have evidence to suggest that people who said that they caused cancer were defunded and demoted and demoralized. [passage omitted] The cat leukemia caused a laundry list of symptoms, virtually identical to what AIDS patients suffer from.
+And co-investigators Robert King Herrera, Adamson, Stringer, Yang, as well as John Landon at Lytton Biometrics Research Laboratories, they took monkeys, various types of monkeys, rhesus monkeys, wooly monkeys, and they took monkey viruses like SB40, Simian Virus 40, which was the 40th monkey virus ever discovered, and other monkey viruses which were humanly benign, or at least considered at that time to be humanly benign. Although we now know, and we have evidence to suggest that people who said that they caused cancer were defunded and demoted and demoralized. But at any rate, they took these monkeys' viruses, and they recombined them with virtually every animal cancer virus under the sun. They recombine them, for example, with feline leukemia virus RNA, chicken leukemia sarcoma virus RNA, that caused immune suppression, wasting, and death. The cat leukemia caused a laundry list of symptoms, virtually identical to what AIDS patients suffer from.
 
 [00:13:03] Art Bell:  
 What were they ostensibly trying to do? I mean, surely they were not trying to create something horrible, even if it ended up that way. the The purpose of their research, stated at least, must have been something positive.
@@ -269,7 +269,7 @@ Well, my take is on regard to the Ebola that they have been re-releasing Ebola. 
 Re-releasing? Well, I wasn't even aware that they originally released Ebola. I've heard all kinds of things. It comes from the inside of caves, maybe crystals. Nobody really knows for sure where Ebola comes from. Do you?
 
 [00:23:42] Leonard G. Horowitz:  
-Yes, I do. [passage omitted] He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. [passage omitted] The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak? Of
+Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak? Of
 
 [00:24:21] Art Bell:  
 Course.
@@ -401,7 +401,7 @@ Well, that's the issue. I'll show you in Emerging Viruses: Agent Ebola. I show y
 Wouldn't like that. It's not that outrageous because the Reston Virginia case, though it was not infectious to humans, damn well was airborne.
 
 [00:31:45] Leonard G. Horowitz:  
-Right. [passage omitted] Yeah. You know, a couple weeks ago, that movie Pandora's Clock.
+Right. See, I show you that Landon and Bionetics Research Laboratory researchers, including Dr. Robert Gallo, created a combination of influenza and parainfluenza viruses with acute human leukemia viruses. They recombined everything. Yeah. You know, a couple weeks ago, that movie Pandora's Clock.
 
 [00:32:06] Art Bell:  
 Yes.
@@ -611,7 +611,7 @@ That's very true.
 What is it?
 
 [00:43:33] Leonard G. Horowitz:  
-Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some in some fifty five percent of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55 percent of the Gulf War syndrome deaths. [passage omitted]
+Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some in some fifty five percent of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55 percent of the Gulf War syndrome deaths. And he found, in addition to that, 30 percent of those mycoplasmas had a unique gene attached to it, spliced to it.
 
 [00:44:40] Art Bell:  
 Oh.
@@ -674,7 +674,7 @@ Yes, and you know, praise the Lord. This past week, if your listeners simply go 
 How does it get in there?
 
 [00:49:24] Leonard G. Horowitz:  
-[passage omitted]
+Because the manufacturer, the vaccine is manufactured as it was in the 50s in monkey kidney tissues that are fully contaminated with simian virus forty, simian cytomegaloviruses, herpes viruses, Epstein-Barr viruses, all in the monkeys.
 
 [00:49:40] Art Bell:  
 Good Lord, and and we're injecting this into our children.
@@ -797,13 +797,13 @@ Gene for black predisposition for Ebola infection discovered. Gene for sickle ce
 All right, that's true. How much research is being done into not just discovery of these genes and the unraveling of the human genome, but into manipulation of them? I guess with with regards to AIDS research, they have begun, and and other research, they have begun actual experimentation now, open experimentation. Have they not into trying to cure diseases with that information?
 
 [01:02:46] Leonard G. Horowitz:  
-That's exactly where I was going. Thank you, Art. The that's [passage omitted]
+That's exactly where I was going. Thank you, Art. The that's as a matter of fact, yesterday, the day before yesterday, you saw in the newspaper they actually came out in the newspapers and said AIDS virus is currently being used to... for gene therapy. In other words, they're now going to be using the AIDS virus.
 
 [01:03:06] Art Bell:  
-[passage omitted]
+Yes, to vector in other things.
 
 [01:03:07] Leonard G. Horowitz:  
-[passage omitted] Now, let's go one more step. The fact is that last year, a year ago, John, we talked about Kissinger's association with Rockefeller with the Council on Foreign Relations, and it's incredible. The vast majority of Americans are so blind; they have no clue that the Council on Foreign Relations is not a government agency.
+Exactly. Now, so that's what Dr. Gallo says. He says since 1975, they've had the ability to produce designer viruses that can trigger those specific disease predispositions. Now, let's go one more step. The fact is that last year, a year ago, John, we talked about Kissinger's association with Rockefeller with the Council on Foreign Relations, and it's incredible. The vast majority of Americans are so blind; they have no clue that the Council on Foreign Relations is not a government agency.
 
 [01:03:38] Art Bell:  
 No, it isn't.
@@ -899,7 +899,7 @@ Saul Krugman, New York University Medical Center, another documented biological 
 My God!
 
 [01:13:08] Leonard G. Horowitz:  
-[passage omitted] I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. [passage omitted] Of course, all of these are associated with chronic fatigue.
+Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. [passage omitted] Of course, all of these are associated with chronic fatigue.
 
 [01:14:05] Art Bell:  
 Sure.
