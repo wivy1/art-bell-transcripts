@@ -754,10 +754,10 @@ Uh huh.
 [00:42:35] Michio Kaku:  
 The new thing is that they're going to be dropping this probe onto Titan, a moon of Saturn, and you know I too would like to see what the surface of Titan looks like, but you know it's Russian roulette. It could kill the space program one of these days, if one of these radioactive-
 
-[00:42:50] Art Bell:  
+[00:42:51] Art Bell:  
 Could do more than that.
 
-[00:42:51] Michio Kaku:  
+[00:42:52] Michio Kaku:  
 Yeah, if one of these radioactive probes blows up or lands on the Earth. You know the Titan IV missile that launched the Cassini. The next two Titan IV launches blew up. So if the Cassini mission were on any of the last two Titan IV missions,
 
 [00:43:08] Art Bell:  
@@ -1138,10 +1138,10 @@ Okay, you ask two questions. First of all, about M-theory, we now believe that t
 [01:15:06] Art Bell:  
 Doctor, hold it right there and caller, hold it right there. We have to do it. The clock says we have to do it. So we'll pause here and be right back.
 
-[01:16:17] Unknown Speaker 1:  
+[01:16:19] Unknown Speaker 1:  
 This is KWHN, Arklahoma weather.
 
-[01:16:19] Unknown Speaker 2:  
+[01:16:23] Unknown Speaker 2:  
 This is your official KWHN forecast from the Doppler 5 Storm Center. Today's going to be partly cloudy, slight chance of showers and thunderstorms. High in the lower 90s. Tonight, mostly clear, low near 70. Tomorrow's gonna be partly cloudy, slight chance of showers and thunderstorms in the afternoon. High in the lower 90s. Tomorrow night gonna be mostly clear, low in the lower 70s. It is 77 degrees with the one you depend on. KWHN, 1320.
 
 [01:16:48] Unknown Speaker 1:  
@@ -1509,7 +1509,7 @@ That's it, folks. See you Tuesday night. Ciao.
 [01:50:08] Ross Mitchell:  
 Have you subscribed to the After Dark newsletter? What are you waiting for? After Dark is full of all the fun stuff you love about this program: killer viruses, toxic contrails, dire prophecies, visions of the afterlife, and much more. There's Y2K information, articles on recent guests, and editorials from Art himself. Call toll-free 888-727-5505 to subscribe right now. For only $39.95 a year, you'll receive After Dark every month, full of color pictures and articles you can't find in any other magazine or on our website. Give it as a gift. It's great reading, and your favorite Art Bell fan will love it. Do it right now by dialing toll-free 1-888-727-5505. That's 1-888-727-5505. A one-year subscription is only $39.95 for 12 monthly issues. Two years is $64.90. Call right now, 1-888-727-55-
 
-[01:51:11] Unknown Speaker 1:  
+[01:51:43] Unknown Speaker 1:  
 News Talk 1320 KWHN with the KWHN Dateline.
 
 [01:51:47] Unknown Speaker 3:  
@@ -1548,7 +1548,7 @@ Yes, John, it was a moment no one was really ready for. The 363-foot rocket, wei
 [01:54:14] John Belmont:  
 Jim Slade, live at KSC. Neil Armstrong and company will be back for a news conference and dinner this evening. Air traffic control technicians will be out in force today, distributing leaflets at airports. They accuse the FAA of snarling air traffic by rushing equipment into service. You're listening to ABC News.
 
-[01:55:30] John Belmont:  
+[01:55:37] John Belmont:  
 Tomorrow marks three years since the explosion of TWA 800. The feds hope to give a final reason for the accident by the end of the year, but many people involved in the case say they'll never fly an early model 747 again. Family member Aurelie Becker.
 
 [01:55:53] Aurelie Becker:  

@@ -2579,7 +2579,13 @@ I don't know. You could find out for us.
 I'm not going to find out nothing, sir. If someone else finds out, kudos to them.
 
 [02:28:07] Art Bell:  
-All right, thanks. Just keep thinking about it. Take care. West of the Rockies, you're on the air. Hello.
+All right, thanks.
+
+[02:28:08] Caller 23 (Al):  
+Thank you.
+
+[02:28:09] Art Bell:  
+Just keep thinking about it. Take care. West of the Rockies, you're on the air. Hello.
 
 [02:28:16] Caller 24 (Olin):  
 This is Olin in Culver City, California.

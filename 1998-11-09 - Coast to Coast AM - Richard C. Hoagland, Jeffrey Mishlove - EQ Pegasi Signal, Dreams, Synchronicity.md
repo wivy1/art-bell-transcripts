@@ -2119,7 +2119,13 @@ Music and dance also are very, very important, and they have always been importa
 Great, thank you.
 
 [02:24:30] Art Bell:  
-Thank you. Another- Native Americans, for example, music and dance together, very powerful, very powerful.
+Thank you. Another- Native Americans, for example, music and dance together, very power-
+
+[02:24:36] Jeffrey Mishlove:  
+Drumming.
+
+[02:24:37] Art Bell:  
+Very powerful?
 
 [02:24:38] Jeffrey Mishlove:  
 Yes, very powerful.

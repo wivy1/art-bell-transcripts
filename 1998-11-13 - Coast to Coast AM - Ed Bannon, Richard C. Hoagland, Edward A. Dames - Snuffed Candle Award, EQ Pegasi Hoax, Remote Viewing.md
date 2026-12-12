@@ -748,7 +748,7 @@ Oh, it's in phase three of development. There's a consortium that's on the stree
 [00:45:25] Art Bell:  
 Hold on.
 
-[00:48:12] Art Bell:  
+[00:48:36] Art Bell:  
 All you need to do is scroll down to the guest area and click on Ed's name link right there, and over you go, and you can do a lot more reading about technical remote viewing. Once again, here is Ed Dames. Ed.
 
 [00:48:52] Edward A. Dames:  
@@ -1543,7 +1543,7 @@ Develop a better mousetrap.
 [01:58:34] Art Bell:  
 All right, hold it, hold it right there, and we'll be right back. This is Coast to Coast AM. Don't touch that dial.
 
-[01:58:43] Art Bell:  
+[01:58:52] Art Bell:  
 Mr. Dames, hi there. Where are you, please?
 
 [01:58:54] Caller 6 (Harold):  
@@ -1665,6 +1665,9 @@ We said there was a cylinder attached to the comet, yes, an artificial structure
 
 [02:06:03] Caller 7 (Ron):  
 Okay. So what happened to that?
+
+[02:06:03] Edward A. Dames:  
+That detached from the- Hold on.
 
 [02:06:06] Art Bell:  
 Caller, one at a time, please.

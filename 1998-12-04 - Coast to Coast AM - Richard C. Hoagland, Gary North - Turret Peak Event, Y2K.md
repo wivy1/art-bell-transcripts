@@ -596,7 +596,13 @@ Yeah, because I've had a sighting out here, and in fact, it made the UFO Magazin
 Oh, really?
 
 [00:31:57] Caller 4:  
-Yeah, because I'm out here in Exeter, which is a very famous area for the Exeter incident back in '65.
+Yeah, because I'm out here in Exeter, which is a very famous area for the Exeter incident back in
+
+[00:32:03] Art Bell:  
+Mm-hmm.
+
+[00:32:04] Caller 4:  
+'65.
 
 [00:32:05] Art Bell:  
 Right.
