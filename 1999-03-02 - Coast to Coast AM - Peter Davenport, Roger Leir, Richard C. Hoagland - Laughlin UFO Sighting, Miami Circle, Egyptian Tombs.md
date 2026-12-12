@@ -140,7 +140,7 @@ And then I looked behind me, and there was Dr. Leir off to my right. Dr. Leir, o
 [00:17:35] Art Bell:  
 And on that note, hold it right there, Peter. We'll be right back. Peter Davenport and Dr. Roger Leir, who had an experience at the Experiencers' Conference.
 
-[00:17:59] Unknown Speaker 1:  
+[00:18:04] Unknown Speaker 1:  
 KNCO, Grass Valley, a service of Nevada County Broadcasters, in our twentieth year of broadcast excellence. KNCO News Talk 83-
 
 [00:18:13] Art Bell:  
@@ -635,7 +635,7 @@ Well, Dapper Hoagland out.
 [00:59:02] Art Bell:  
 Dapper Hoagland out. All right, it's time to go to bed, Miami. Anyway, I'm Art Bell. This is Coast to Coast AM. Open lines are directly ahead.
 
-[00:59:12] Art Bell:  
+[00:59:24] Art Bell:  
 You know, the really big question is, though, where did we start? Aren't you beginning to wonder a little bit? I am.
 
 [00:59:51] Art Bell:  
