@@ -679,13 +679,13 @@ Okay.
 [00:37:50] Unknown Speaker 2:  
 Looked like the back end of a, like one of them fighter planes.
 
-[00:38:03] Unknown Speaker 1:  
+[00:37:56] Unknown Speaker 1:  
 Okay. Was it just like moving at a slow rate of speed?
 
-[00:38:06] Unknown Speaker 5:  
+[00:37:58] Unknown Speaker 5:  
 Why don't you call the air base and see if they got-
 
-[00:38:12] Unknown Speaker 1:  
+[00:38:00] Unknown Speaker 1:  
 I'm stroking the hell out of this guy. Was it moving at slower speed? Did it dip directly down? I'm gonna start a freaking panic. You guys got freaking UFOs over there?
 
 [00:38:12] Unknown Speaker 5:  
@@ -853,31 +853,31 @@ Go, Kenny.
 [00:46:43] Unknown Speaker 6:  
 That's- County dispatch, can I help you?
 
-[00:47:27] Unknown Speaker 7:  
+[00:46:47] Unknown Speaker 7:  
 Hi, dear. This is Stacy from Thirty Three. This is going to sound really dumb. I hear Liberty Police are in an area that I got a call about a little bit ago. A woman called, claims she saw something in the-
 
-[00:47:27] Unknown Speaker 6:  
+[00:46:59] Unknown Speaker 6:  
 Yeah.
 
-[00:47:27] Unknown Speaker 7:  
+[00:46:59] Unknown Speaker 7:  
 Sky.
 
-[00:47:27] Unknown Speaker 6:  
+[00:47:00] Unknown Speaker 6:  
 Yeah, you called me a little while ago.
 
-[00:47:27] Unknown Speaker 7:  
+[00:47:01] Unknown Speaker 7:  
 Okay. I hear they're out there, and they've got another call.
 
-[00:47:27] Unknown Speaker 6:  
+[00:47:05] Unknown Speaker 6:  
 Yeah, we finally got one on it somewhere.
 
-[00:47:27] Unknown Speaker 7:  
+[00:47:09] Unknown Speaker 7:  
 What the woman told me was on Sampson Drive, like midway in the block. There's a vacant lot or something.
 
-[00:47:27] Unknown Speaker 6:  
+[00:47:16] Unknown Speaker 6:  
 Hold on, I'll let you talk to the Liberty Dispatcher.
 
-[00:47:27] Unknown Speaker 7:  
+[00:47:19] Unknown Speaker 7:  
 Okay.
 
 [00:47:27] Unknown Speaker 1:  
@@ -1132,13 +1132,13 @@ I saw it was red. It was like a pulsating light. It looked like it was the botto
 [00:53:40] Unknown Speaker 1:  
 Okay, we're trying to contact the airbase this time. Standby.
 
-[00:53:42] Unknown Speaker 4:  
+[00:53:47] Unknown Speaker 4:  
 See if there's a number for the tower.
 
-[00:53:47] Unknown Speaker 1:  
+[00:53:52] Unknown Speaker 1:  
 Copy.
 
-[00:53:48] Unknown Speaker 3:  
+[00:53:58] Unknown Speaker 3:  
 Maybe it's a flying Christmas tree.
 
 [00:54:02] Unknown Speaker 4:  
@@ -1318,16 +1318,16 @@ Okay, well, you know, we don't. We I have a. If I was downstairs in the radar ro
 [01:05:53] Unknown Speaker 1:  
 Okay, I just I thought I'd pass along in case somebody was maybe flying without permission and you know night flying or something like that. I didn't know what was going on, but as long as I've done my job, passing along, and I don't want to sound like a crackpot, but that's what we've got in so far. Okay, thank you. Bye.
 
-[01:06:11] Unknown Speaker 4:  
+[01:06:17] Unknown Speaker 4:  
 Nine ninety eight radio.
 
-[01:06:12] Unknown Speaker 1:  
+[01:06:19] Unknown Speaker 1:  
 Nine ninety eight.
 
-[01:06:14] Unknown Speaker 4:  
+[01:06:21] Unknown Speaker 4:  
 I'm clear. I don't see anything right now. What I saw, I have no idea what I saw. It just might have been just a light up in the sky. I don't know. Be in service.
 
-[01:06:25] Unknown Speaker 1:  
+[01:06:31] Unknown Speaker 1:  
 Copy.
 
 [01:06:35] Unknown Speaker 9:  
@@ -1402,7 +1402,7 @@ Okay. Bye bye.
 [01:08:10] Unknown Speaker 1:  
 We've contacted the FAA administration in Warren. They've advised nothing on the radar scope in a 60- mile radius of Youngstown. They did advise they have no communication with any helicopters or any private owned vehicles, air vehicles.
 
-[01:08:29] Unknown Speaker 4:  
+[01:08:34] Unknown Speaker 4:  
 98, they're not aware of anything then, right?
 
 [01:08:38] Unknown Speaker 1:  
@@ -1441,10 +1441,10 @@ Copy.
 [01:09:43] Unknown Speaker 1:  
 998, go ahead.
 
-[01:09:57] Unknown Speaker 4:  
+[01:09:45] Unknown Speaker 4:  
 I'll be out of service for a few minutes. I have to gather my thoughts.
 
-[01:09:58] Unknown Speaker 1:  
+[01:09:51] Unknown Speaker 1:  
 Happy gathering, fifty-eight.
 
 [01:09:59] Kenny Young:  
@@ -1972,22 +1972,22 @@ Your ass!
 [01:28:30] Unknown Speaker 13:  
 No, I'm serious.
 
-[01:28:38] Unknown Speaker 1:  
+[01:28:31] Unknown Speaker 1:  
 Man!
 
-[01:28:38] Unknown Speaker 13:  
+[01:28:32] Unknown Speaker 13:  
 Go straight out your door.
 
-[01:28:38] Unknown Speaker 1:  
+[01:28:34] Unknown Speaker 1:  
 Hold on, Rick.
 
-[01:28:38] Unknown Speaker 13:  
+[01:28:34] Unknown Speaker 13:  
 I'm on Henn Hyde.
 
-[01:28:39] Unknown Speaker 1:  
+[01:28:35] Unknown Speaker 1:  
 Where is it at?
 
-[01:28:39] Unknown Speaker 13:  
+[01:28:36] Unknown Speaker 13:  
 I'm on Henn Hyde, okay?
 
 [01:28:39] Unknown Speaker 1:  
@@ -2353,10 +2353,10 @@ All righty. If I find out anything else, I'll call and let you know.
 [01:38:06] Unknown Speaker 16:  
 All right. Bye.
 
-[01:38:06] Kenny Young:  
+[01:38:10] Kenny Young:  
 Hello, Art.
 
-[01:38:07] Art Bell:  
+[01:38:11] Art Bell:  
 Yes, hi. This is priceless. Priceless, Kenny. I've never heard anything like it except one other incredible tape. I don't know if you ever heard the Michigan tape that I had. Have you ever heard that?
 
 [01:38:23] Kenny Young:  
@@ -2665,7 +2665,7 @@ Okay. Yeah, we can go on vacay. This is Santa.
 [01:53:46] Unknown Speaker 18:  
 22-23 control.
 
-[01:53:48] Unknown Speaker 3:  
+[01:53:55] Unknown Speaker 3:  
 What unit is that UFO?
 
 [01:53:57] Unknown Speaker 12:  
@@ -2761,10 +2761,10 @@ Might try getting a little more rest during the day.
 [01:58:24] Unknown Speaker 14:  
 Right.
 
-[01:58:28] Unknown Speaker 13:  
+[01:58:32] Unknown Speaker 13:  
 And after a decade of midnights, they're probably gonna recommend going to another shift.
 
-[01:58:30] Unknown Speaker 17:  
+[01:58:37] Unknown Speaker 17:  
 I was going to say, there goes a claim for shift rotation for administration.
 
 [01:58:43] Unknown Speaker 13:  
@@ -2803,7 +2803,7 @@ And we need to get more into the star explanation at this point too. After heari
 [01:59:34] Art Bell:  
 Very good. Stay right there, Kenny, as the unadulterated, a raw sound footage comes to you about what occurred in Trumbull County. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:59:59] Ross Mitchell:  
+[02:00:35] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:19] Art Bell:  
@@ -3124,10 +3124,10 @@ Hey-
 [02:10:31] Unknown Speaker 19:  
 Hold on.
 
-[02:10:31] Unknown Speaker 1:  
+[02:10:36] Unknown Speaker 1:  
 Planet showing during a meteor shower.
 
-[02:10:31] Unknown Speaker 20:  
+[02:10:39] Unknown Speaker 20:  
 Yeah, I bet it is.
 
 [02:10:41] Unknown Speaker 19:  
@@ -3388,7 +3388,7 @@ Sounds good.
 [02:18:00] Art Bell:  
 All right, stay right there, Kenny. Now, listen, everybody. For those of you who did not have an opportunity to tape it, poor you. To get a copy of this program, it's going to be a four-hour program. The number is 1-800-917-4278. I can well understand this is one you're going to want to archive. 1-800-917-4278. Now I'm getting already zillions of inquiries, and so please write the number down. It's good 24 hours a day, beginning right now. A four-hour program on Trumbull County. 1-800-917-4278. I'm not sure anybody else has ever done anything like this on the air, quite like this. So, in the next segment, the final segment, we'll take your calls.
 
-[02:20:19] Ross Mitchell:  
+[02:20:46] Ross Mitchell:  
 Here again is Art.
 
 [02:20:48] Art Bell:  
