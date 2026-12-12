@@ -2,7 +2,7 @@
 **Date:** 1996-09-25  
 **Host:** Art Bell  
 **Guest:** Albert Taylor  
-**Topics:** Out-of-Body Experiences, Sleep Paralysis, Astral Travel  
+**Topics:** Out-of-Body Experiences, Astral Travel, Sleep Paralysis  
 
 [00:00:24] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, across all these many varied time zones from the Hawaiian and Tahitian Islands, swiftly moving eastward across this great land to the Caribbean and the U.S. Virgin Islands, and some other Caribbean islands, I might add. Then on down into South America, north to the pole, and worldwide on the internet. This is coast to coast AM live unscreened talk radio, all night long. This comes under the category of you asked for it, so now you're going to get it. And I've been hard at work ever since I've been getting these myriad of unrelenting sleep paralysis calls. All right, I've got it too. It's been going on for days. So tonight, Al Taylor, Albert Taylor, author of something called Soul Traveler, a man who, from a very early age, himself experienced death-like night paralysis, and he researched it, and he knows what it is, and he's going to talk to you about it tonight. So, under the category of " you asked for it," here it comes. We'll get all of that shortly. Let me do a couple of things right up front, and if you'll get and run and get a pencil, the waiting is over. I am going to tell you about the cruise coming up next year and how to get in on it in just a few moments.
