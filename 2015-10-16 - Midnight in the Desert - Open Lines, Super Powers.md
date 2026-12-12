@@ -1224,7 +1224,7 @@ Okay,
 [01:15:07] Art Bell:  
 You got it, buddy. Later. Remember, email your stories to `artbell@knye.com` and put your phone number there.
 
-[01:15:27] Ross Mitchell:  
+[01:15:40] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial one nine five two two two five fifty two seventy eight. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
