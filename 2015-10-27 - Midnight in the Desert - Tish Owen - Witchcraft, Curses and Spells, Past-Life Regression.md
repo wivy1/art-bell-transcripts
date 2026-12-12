@@ -1603,7 +1603,7 @@ All right, listen. Do you want to? Do you want to hold on? We've got a break, sh
 [01:34:00] Caller 4 (Joy):  
 Hi.
 
-[01:34:02] Art Bell:  
+[01:34:01] Art Bell:  
 Hi.
 
 [01:34:02] Caller 4 (Joy):  
@@ -2507,7 +2507,7 @@ Testing.
 [02:17:56] Art Bell:  
 Marto said testing, so he wasn't ready to go on the air on the phone line, hello. Going once.
 
-[02:18:02] Caller 15:  
+[02:18:03] Caller 15:  
 I just wanted to recommend that you name your Halloween show " Mid Fright in the Desert."
 
 [02:18:09] Art Bell:  
@@ -2531,7 +2531,7 @@ On your words.
 [02:18:18] Art Bell:  
 Dead air. Dead air.
 
-[02:18:22] Tish Owen:  
+[02:18:23] Tish Owen:  
 I feel like I'm a duck. I feel like I'm having words thrown over my head.
 
 [02:18:28] Art Bell:  

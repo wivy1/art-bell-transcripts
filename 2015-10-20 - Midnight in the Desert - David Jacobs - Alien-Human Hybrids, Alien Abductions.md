@@ -630,7 +630,7 @@ People are that way. All right, we got to do this, so let's do it. Somebody with
 [01:25:06] Caller 1:  
 Roswells, Art!
 
-[01:25:07] Art Bell:  
+[01:25:08] Art Bell:  
 Thank you.
 
 [01:25:08] Caller 1:  
@@ -705,7 +705,7 @@ So, but that's why all I can do is say it facilitates them. Now, I was once told
 [01:34:09] Art Bell:  
 It makes sense to me, and even your reference to cows makes sense to me in view of the history of what they have done that we know about. All right, every line is full, everything is ringing. We have so many people who want to talk to Professor Jacobs, and we'll try and get you all. Really, I'm going to lay heavily into the phones. So stay right where you are. Invasion is what we're talking about.
 
-[01:35:13] Ross Mitchell:  
+[01:35:12] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:28] Art Bell:  
@@ -1071,7 +1071,7 @@ Okay. My, your mind forgets when you sleep.
 [02:01:02] Art Bell:  
 I'm sorry, Mike. I'm not going to be able to hold the call. I appreciate the effort, but you're just not making it. Let's go to the phones real quick. And hello, you're on the air with Doctor Jacobs.
 
-[02:01:14] Caller 10 (John):  
+[02:01:15] Caller 10 (John):  
 Hello.
 
 [02:01:16] Art Bell:  
@@ -1377,7 +1377,7 @@ Where does it leave us? What can we honestly do?
 [02:19:06] Art Bell:  
 Are you familiar with the initials SOL?
 
-[02:19:10] Caller 14 (Mario):  
+[02:19:11] Caller 14 (Mario):  
 Not off the top of my head.
 
 [02:19:12] Art Bell:  
