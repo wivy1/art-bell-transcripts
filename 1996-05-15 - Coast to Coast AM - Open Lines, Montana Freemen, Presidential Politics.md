@@ -1780,13 +1780,13 @@ Okay, well, let me finish.
 Sure.
 
 [01:50:15] Caller 30 (Jay):  
-[passage omitted]
+Let me finish. [passage omitted] Do not directly attack their housing because the Freemen are looking for an excuse to, one, either shoot FBI agents or, as people did at Waco, kill the people inside, become martyrs by killing themselves and killing each other inside, and we don't want that to occur. So what I suggest is, from what I've seen on TV, these guys are riding around on horses and whatnot. [passage omitted]
 
 [01:51:25] Art Bell:  
 Oh yes.
 
 [01:51:26] Caller 30 (Jay):  
-[passage omitted]
+[passage omitted] Do nothing directly against the compound [passage omitted]
 
 [01:51:54] Art Bell:  
 Right.
@@ -2398,7 +2398,7 @@ Well, I have a feeling that they will come flying out real quick when they reali
 Entombed in concrete. God, you guys are cruel.
 
 [02:19:08] Caller 41 (Chris):  
-[passage omitted]
+Hey, they deserve it. They're criminals. They deserve anything they get. [passage omitted] This at least would give them an opportunity to come out.
 
 [02:19:22] Art Bell:  
 Don't you think a fuel-air explosion would would upset the patriot community?

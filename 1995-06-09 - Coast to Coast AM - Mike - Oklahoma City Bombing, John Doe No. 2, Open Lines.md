@@ -444,13 +444,7 @@ All right. So finally, it is beginning to break.
 Yes, sir.
 
 [00:33:40] Art Bell:  
-It sure did break slowly. Yes,
-
-[00:33:42] Mike:  
-Sir.
-
-[00:33:43] Art Bell:  
-Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the, the media's reluctance to, in effect, say, "Oops." Follow me? I
+It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the, the media's reluctance to, in effect, say, "Oops." Follow me? I
 
 [00:34:08] Mike:  
 Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and, and with definite, you know, definition in their number one standing.
@@ -1815,10 +1809,7 @@ Well, now they've heard a lot more, haven't they?
 [02:06:09] Caller 16:  
 Of course. And the only other thing, Art, I want to say to you, and please take this from my heart because I worry about you because you're so important to us.
 
-One thing that you might think about is this terrorist bill that just passed, and the way that they're claiming people are malicious. Please be careful because we do need you, and I don't really want to ask any questions, but to our audience, please don't get emotional and let the regular course of the law take its way because we need this man. Thank you,
-
-[02:06:36] Unknown Speaker 8:  
-Mark.
+One thing that you might think about is this terrorist bill that just passed, and the way that they're claiming people are malicious. Please be careful because we do need you, and I don't really want to ask any questions, but to our audience, please don't get emotional and let the regular course of the law take its way because we need this man. Thank you, Mark.
 
 [02:06:37] Art Bell:  
 Well, thank you. There is no other way for it to occur, and what Mike is trying to do is to assist the course of the law taking its proper course, right, Mike?
@@ -2259,7 +2250,7 @@ Yeah. Oh. Okay.
 Well, and this gentleman stated that- he stated the bombing was enhanced reflection wave detonation with a duplex charge.
 
 [02:30:01] Art Bell:  
-All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in, in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. [passage omitted] We went through that, and I don't want to rehash it.
+All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in, in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. And we had a lot of discussions about how very little it takes, [passage omitted] We went through that, and I don't want to rehash it.
 
 East of the Rockies, you're on the air.
 
@@ -2607,11 +2598,17 @@ The other question that I had was yesterday, I guess a couple days ago, on your 
 [02:46:56] Art Bell:  
 Well, I- that makes two of us, and it's not just that it was let out, sir. The Pentagon made public the information that they were getting the signal, and it, it was, to me-
 
-[02:47:08] Unknown Speaker 10:  
-I
+[02:47:08] Caller 31 (Charles):  
+Before he was captured.
 
 [02:47:09] Art Bell:  
-Know it was. I know you mean rescued. It's just- yeah. I agree with this caller. Nothing short of amazing. Nothing short of amazing.
+I know, it was-
+
+[02:47:10] Caller 31 (Charles):  
+Which is amazing.
+
+[02:47:10] Art Bell:  
+I know. You mean rescued. It's just- yeah. I agree with this caller. Nothing short of amazing. Nothing short of amazing.
 
 Now, the one aspect of it that I haven't not compared and I haven't looked carefully at is he was rescued about 20 miles from Bihać, not more than about five miles from where he came down, or maybe it was even closer than that. Maybe it was 500 feet. I can't remember. It's very close. And I'm trying to recall exactly where the Pentagon had specified they were getting their signals. Now, maybe that was intentionally to mislead the Serbs with regard to where the signals were coming from. So I would need to carefully compare what they originally said, and I don't know that I can do that anymore. Maybe one of you can.
 

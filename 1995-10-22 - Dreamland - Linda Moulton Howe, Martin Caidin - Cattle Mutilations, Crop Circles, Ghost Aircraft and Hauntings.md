@@ -877,7 +877,7 @@ The big yellow.
 Oh, well, I'm glad you know what he's talking about. What is
 
 [01:18:42] Martin Caidin:  
-David Gower, who's now in Saint Louis, I believe, is a very large and very husky marine, and was leading a patrol into the bush in Vietnam. They were being followed by what they reported to be very large, hairy, about seven foot tall, strange beings that were more animal than human. And the being and they they tried to get away from them, and suddenly they were attacked by them. [passage omitted] And still the creature came at him. That's when David threw away his gun and started to run.
+David Gower, who's now in Saint Louis, I believe, is a very large and very husky marine, and was leading a patrol into the bush in Vietnam. They were being followed by what they reported to be very large, hairy, about seven foot tall, strange beings that were more animal than human. And the being and they they tried to get away from them, and suddenly they were attacked by them. [passage omitted] Most of the slugs were seen going through the creature without any damage. [passage omitted] because David was a marksman. And still the creature came at him. That's when David threw away his gun and started to run.
 
 [01:19:31] Art Bell:  
 Now that I understand.

@@ -607,7 +607,7 @@ Yeah, and we were wiring a finale, and I was talking to this guy, old explosives
 Is there actually Walt any way to calculate how much dynamite it would have taken to, as they wished to do, obliterate or turn into little tiny particles?
 
 [00:39:08] Walt Umenhofer:  
-I think what they should have done, [passage omitted] You'd still have to bury the pieces.
+I think what they should have done, [passage omitted] So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.
 
 [00:39:26] Art Bell:  
 But at least you'd have smaller pieces to bury.
@@ -652,7 +652,7 @@ Yes.
 And then tie a rope and drag it out to sea. Then you blow it up.
 
 [00:39:59] Walt Umenhofer:  
-That's what they probably could have done. In fact, if I remember that time, there was a pretty good-sized tug in Florence, [passage omitted]
+That's what they probably could have done. In fact, if I remember that time, there was a pretty good-sized tug in Florence, and if they had just, you know, got a big net or something and put around it [passage omitted] and dragged it out a couple of miles [passage omitted]
 
 [00:40:13] Art Bell:  
 Well, see, that's why I really the only part of this story that I don't have and I wish I could get, and I will pursue, is the genesis of it. When these guys were sitting around, whether it was in an office or in a bar after work, whatever, you know, how they came up with this, that would be good to know.

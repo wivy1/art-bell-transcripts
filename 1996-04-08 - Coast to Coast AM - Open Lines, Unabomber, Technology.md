@@ -1371,7 +1371,7 @@ Makes me look like Attila the Hun.
 So you don't want to associate yourself with his form of liberalism.
 
 [01:39:36] Caller 17 (Chet):  
-Not quite that far off the deep end. However, in Boulder, we are. You know, there are a lot of people concerned with animal rights and the ecology, et cetera. But the Earth First people, I have seen a booklet that they put out that showed [passage omitted] Great. How to
+Not quite that far off the deep end. However, in Boulder, we are. You know, there are a lot of people concerned with animal rights and the ecology, et cetera. But the Earth First people, I have seen a booklet that they put out that showed with diagrams how to make a landmine [passage omitted] for dirt bikes, motorcycles. Great. How to
 
 [01:39:56] Art Bell:  
 Spike a tree?
