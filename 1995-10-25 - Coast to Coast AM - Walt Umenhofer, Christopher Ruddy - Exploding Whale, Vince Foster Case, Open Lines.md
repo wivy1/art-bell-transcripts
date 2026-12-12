@@ -104,22 +104,28 @@ Yeah, somebody had ripped off the the whole jaw.
 So it was a mutilated twenty-ton whale.
 
 [00:11:57] Walt Umenhofer:  
-So we we kind of stood around there and chatted around there, and they had the people there from the highway department, and we were all kind of talking together. And you know, I said, " Well, what are you going to do?" And this fellow from the highway department, he says, " Well, he's I'm going to blow it up." I thought, " Well, you know, okay, not a problem." So we stood there a while longer, and all of a sudden, this Caterpillar tractor come rumbling down across the sand with a with a huge bucket on the front of it, [passage omitted] So I see that, and I said, " Boy, this is this is going to be big trouble." [passage omitted]
+So we kind of stood around there and chatted around there, and they had the people there from the highway department, and we were all kind of talking together. And you know, I said, "Well, what are you going to do?" And this fellow from the highway department, he says, "Well, I'm going to blow it up." I thought, "Well, you know, okay, not a problem." So we stood there a while longer, and all of a sudden, this Caterpillar tractor come rumbling down across the sand with a huge bucket on the front of it, and in this bucket with twenty cases of sixty percent powder.
+
+[00:12:29] Art Bell:  
+Mm.
+
+[00:12:30] Walt Umenhofer:  
+So I see that, and I said, "Boy, this is going to be big trouble." So I said to this guy, says, "What the hell are you going to do with twenty cases of dynamite?"
 
 [00:12:39] Art Bell:  
 Yeah.
 
 [00:12:40] Walt Umenhofer:  
-He says, " I'm going to blow it out to sea," and I thought, " Yeah, you're going to blow it out to sea. I says, and I says, where do you ever come up with this formula? [passage omitted] That's what he called.
+He says, "I’m going to blow it out to sea," and I thought, "Yeah, you’re going to blow it out to sea." And I says, "Where do you ever come up with this formula?" And he says he talked to somebody, and they said, "Rule of thumb: case of dynamite per ton of whale." That’s what he told me.
 
 [00:12:57] Art Bell:  
-[passage omitted]
+Per ton of whale?
 
 [00:12:58] Walt Umenhofer:  
-Yeah, that's what that was his formula.
+Yeah, that was his formula.
 
 [00:13:00] Art Bell:  
-[passage omitted]
+Now, I wonder if they might have derived that from actually, per ton of rock that you want to displace.
 
 [00:13:06] Walt Umenhofer:  
 I have no idea.
@@ -128,7 +134,13 @@ I have no idea.
 I mean, because how would you calculate a whale?
 
 [00:13:08] Walt Umenhofer:  
-[passage omitted] And and I got into quite a, well, you might say almost an argument about this. I said, you're crazy. You're going to kill somebody. [passage omitted] But anyhow, Vern Atkinson and Wilbur said to me, " Come on, I'm on highway." Says it's really none of your business anyhow, and I says, " Yeah." And he says, and the guy from the highway department he says, he says, anyhow, he says, I'm going to have everybody on top of them dunes up there.
+He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." [passage omitted]
+
+[00:13:40] Art Bell:  
+Mm.
+
+[00:13:42] Walt Umenhofer:  
+Anyhow, Vern Atkinson and Wilbur said to me, "Come on, Umenhofer." Says, "It’s really none of your business anyhow." And I says, "Yeah." And he says, and the guy from the highway department, he says, "Anyhow," he says, "I’m going to have everybody on top of them dunes up there." And I says, "Yeah."
 
 [00:13:56] Art Bell:  
 I'm just curious, Walt. How did you know so much? Or I mean,
@@ -140,7 +152,7 @@ I've had quite a bit of experience, even in the military, with explosives.
 Explosives, yeah.
 
 [00:14:05] Walt Umenhofer:  
-And so I, he says, I'm going to have everybody on top of those dunes up there. And I says, yeah, and I'm going to be the furthest sob on the south I really was, and Vern and Ternic went with me, and everybody went way down the south end of this thing, and they made a you know kind of a big spectacle. [passage omitted] And let me tell you, they touched that sucker off, and it looked like a nuclear explosion. When you see the tape, you'll you'll know what I'm saying.
+And so I, he says, I'm going to have everybody on top of those dunes up there. And I says, yeah, and I'm going to be the furthest S.O.B. on the south end. And I really was, and Vern and Ternic went with me, and everybody went way down the south end of this thing, and they made a you know kind of a big spectacle. They put the dynamite in there and run around with the reel of wire, and then they waved their hard hats for the all clear, and they signaled one another and what have you. And let me tell you, they touched that sucker off, and it looked like a nuclear explosion. When you see the tape, you'll know what I'm saying.
 
 [00:14:45] Art Bell:  
 I was reminded of a fuel-air explosion, or some sort of or near a nuclear explosion. It was unbelievable.
@@ -287,25 +299,28 @@ Good morning, everybody. I am Art Bell. My guest is Blubber Victim Walt Umenhofe
 This, all those many years ago, was the actual KATU Channel Two news report, the whale of a tale, the exploding whale story that many people have thought. In fact, I recall now the panel thought was absolutely a whale of a tale, but a total lie. Well, guess what? It wasn't a total lie, and here's Channel Two's report from way back then.
 
 [00:24:19] KATU reporter:  
-It had to be said, the Oregon State Highway Division not only had a whale of a problem on its hands, it had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the beach near Florence? It had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered, it couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. So dynamite it was [passage omitted] The hope was that the long-dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
+It had to be said, the Oregon State Highway Division not only had a whale of a problem on its hands, it had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the beach near Florence? It had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered, it couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. So dynamite it was, some twenty cases or a half ton of it. The hope was that the long-dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
 
 [00:25:16] George Thornton:  
 Well, I'm confident that it'll work. The only thing is we're not sure just exactly how much explosives it'll take to disintegrate this thing, so the scavengers, seagulls, and crabs and whatnot can clean it up.
 
 [00:25:30] KATU reporter:  
-There any chance it might be more than a one-day job?
+Is there any chance it might be more than a one-day job?
 
 [00:25:33] George Thornton:  
-If there's any large chunks left, and we may have to do some other clean up, [passage omitted]
+If there's any large chunks left, and we may have to do some other clean up, possibly set another charge.
 
-[00:25:41] Unknown Speaker 1:  
-[passage omitted] About seventy-five bystanders, most of them residents who had first found the whale to be an object of curiosity before they tired of its smell, were moved back a quarter of a mile away.
-
-[00:25:57] KATU reporter:  
-The sand dunes there were covered with spectators and land lubber newsmen, shortly to become land blubber newsmen, with a blast blasted blubber beyond all believable bounds.
+[00:25:41] KATU reporter:  
+The dynamite was buried primarily on the leeward side of the big mammal, so as most of the remains would be blown toward the sea. About seventy-five bystanders, most of them residents who had first found the whale to be an object of curiosity before they tired of its smell, were moved back a quarter of a mile away. The sand dunes there were covered with spectators and landlubber newsmen, shortly to become land-blubber newsmen. For the blast blasted blubber beyond all believable bounds.
 
 [00:26:10] Art Bell:  
 What's going on now on the screen is a countdown: ten, nine, eight, seven, six, five, four, three, two, one.
+
+[00:26:24] KATU bystander 1:  
+Hey, look at that!
+
+[00:26:29] KATU bystander 2:  
+All right, Fred, you can take your hands out of your ears. Here comes pieces of...
 
 [00:26:37] KATU reporter:  
 Our cameras stopped rolling immediately after the blast. The humor of the entire situation suddenly gave way to a run for survival as huge chunks of whale blubber fell everywhere. Pieces of meat passed high over our heads while others were falling at our feet. The dunes were rapidly evacuated as spectators escaped both the falling debris and the overwhelming smell. A parked car over a quarter of a mile from the blast site was the target of one large chunk. The passenger compartment literally smashed. Fortunately, no human was hit as badly as the car. However, everyone on the scene was covered with small particles of dead whale. As for the success of the effort, the seagulls who were supposed to clean things up were nowhere in sight, either scared away by the explosion or kept away by the smell. That didn't really matter. The remaining chunks were of such a size that no respectable seagull would attempt to tackle anyway. As darkness began to set in, the highway crews were back on the beach burying the remains, including a large piece of the carcass which never left the blast site. It might be concluded that should a whale ever wash ashore in Lane County again, those in charge will not only remember what to do, they'll certainly remember what not to do.
@@ -598,37 +613,70 @@ I think what they should have done, [passage omitted] You'd still have to bury t
 But at least you'd have smaller pieces to bury.
 
 [00:39:28] Walt Umenhofer:  
-Yeah, but and but this guy thought he was going to [passage omitted] It didn't work that way.
+Yeah, but this guy thought he was going to... By putting the dynamite on the inboard side, he figured he was going to blow the whole thing out in the ocean. It didn't work that way.
 
 [00:39:39] Art Bell:  
-Wildcard line, you're on the air with Walt Umenhofer. Hello. Hello.
+Mm. Wildcard line, you’re on the air with Walt Umenhofer. Hello.
+
+[00:39:42] Caller 9:  
+Hi, Art.
+
+[00:39:43] Art Bell:  
+Hello.
 
 [00:39:43] Caller 9:  
-Hi. Yeah. about that whale. Yes. The right thing to do is put a bar across the whale. Do what? A steel bar. A steel bar. Yeah, and put it across the whale.
+Hi. Yeah, about that whale.
+
+[00:39:46] Art Bell:  
+Yes.
+
+[00:39:47] Caller 9:  
+The right thing to do is put a bar across the whale.
+
+[00:39:50] Art Bell:  
+Do what?
+
+[00:39:51] Caller 9:  
+A steel bar.
+
+[00:39:52] Art Bell:  
+A steel bar?
+
+[00:39:53] Caller 9:  
+Yeah, and put it across the whale.
 
 [00:39:54] Art Bell:  
 Yes.
 
 [00:39:55] Caller 9:  
-And then tie a rope and drag it out to sea. [passage omitted] That's what they probably could have done. In
+And then tie a rope and drag it out to sea. Then you blow it up.
 
-[00:40:01] Walt Umenhofer:  
-Fact, if I remember that time, there was a pretty good sized tug in Florence, [passage omitted]
+[00:39:59] Walt Umenhofer:  
+That's what they probably could have done. In fact, if I remember that time, there was a pretty good-sized tug in Florence, [passage omitted]
 
 [00:40:13] Art Bell:  
-Well, see, that's why I really the only part of this story that I don't have and I wish I could get, and I will pursue, is the genesis of it. When these guys were sitting around, whether it was in an office or in a bar after work, whatever, you know, how they came up with this would be good to know. Yeah. The minutes of the meeting where they planned it. Well,
+Well, see, that's why I really the only part of this story that I don't have and I wish I could get, and I will pursue, is the genesis of it. When these guys were sitting around, whether it was in an office or in a bar after work, whatever, you know, how they came up with this, that would be good to know.
 
-[00:40:36] Unknown Speaker 2:  
-[passage omitted]
+[00:40:32] Walt Umenhofer:  
+Yeah.
 
-[00:40:39] Unknown Speaker 3:  
-[passage omitted]
+[00:40:32] Art Bell:  
+The minutes of the meeting where they planned it.
 
-[00:40:41] Art Bell:  
-[passage omitted] Did you spend a lot of time arguing with him that this was?
+[00:40:35] Walt Umenhofer:  
+Well, somewhere he got a rule of thumb: case of dynamite per ton of whale.
+
+[00:40:40] Art Bell:  
+Per ton of whale. I... Did you spend a lot of time arguing with him that this was a good idea?
 
 [00:40:46] Walt Umenhofer:  
-Yeah, not not well. I got cut off pretty quick, you know. You don't argue with with a bureaucrat when he's in charge. And I tried.
+Yeah, not... Well, I got cut off pretty quick, you know. You don’t argue with a bureaucrat when he’s in charge.
+
+[00:40:55] Art Bell:  
+And...
+
+[00:40:55] Walt Umenhofer:  
+But I tried.
 
 [00:40:57] Art Bell:  
 In the interview, he seemed very confident. Very confident.
@@ -739,10 +787,7 @@ When did you learn about this?
 Well, it's not a breakthrough. I think it's a foundational earthquake.
 
 [00:46:25] Art Bell:  
-Yeah,
-
-[00:46:25] Unknown Speaker 6:  
-Foundation.
+Yeah, foundational earthquake.
 
 [00:46:26] Christopher Ruddy:  
 This is if you thought the Watergate burglary was something significant, I don't think that that even compares to this. Today in Washington, there was a press conference held by Strategic Investment Financial Newsletter, prestigious newsletter. James Dale Davidson, who heads the National Taxpayers Union, hosted it. They brought in three forensic handwriting experts: two from the United States, one formerly with the New York City Police Department, another with the Massachusetts Attorney General's Criminal Unit in Boston, right, and a third one, eminent scholar from Oxford University, 30-year lecturer on handwriting and forgery detection, had ruled on the C. S. Lewis diaries, the noted English author, several years ago. He's been a consultant to British, but he. The bottom line is he is a preeminent, world recognized expert on handwriting.
@@ -1431,13 +1476,16 @@ If you were, you'd know that people can pay. You can either pay for experts, but
 Are you reaching? Boy, are you reaching?
 
 [01:59:55] Caller 15 (Charlie):  
-Experts come basically a dime a dozen. Yeah, right. Again, you guys have this big type dream that you're that you're going to get Bill Clinton. Because actually, that's the only way you guys can beat him. You
+Experts come basically a dime a dozen.
 
-[02:00:05] Unknown Speaker 9:  
-Really,
+[01:59:58] Art Bell:  
+Yeah, right.
+
+[01:59:58] Caller 15 (Charlie):  
+But again, you guys have this big type dream that you're going to get Bill Clinton, because actually, that's the only way you guys can beat him, because you guys can’t...
 
 [02:00:05] Art Bell:  
-You really do think that's you really do think that's what this is, don't you?
+You really do think that's what this is, don't you?
 
 [02:00:09] Caller 15 (Charlie):  
 Well, you guys can't out camp campaign him, and you know the only way that you can win the election. Well, now you got Colin Powell, who's basically a moderate Democrat, if you ask me. But but that's the you guys can't beat Bill Clinton. By
@@ -1572,7 +1620,13 @@ And he said that before the end, the warning would be great acts of mercy, and a
 Down. Well, all right, thank you. It may be, ma'am. It may be, and there was interesting you should mention that because, of course, I'm assuming you heard the facts I read last night about the piece that broke off, which, by the way, is not in the shape of a cross or anything like it, right now there is a spiral that has been noted by recent Hubble photographs-a very strange spiral shape to the debris. There is a piece that is broken off that is not 30 percent of the comet. Somebody worried. It is a piece that simply is reflecting, probably because of the amount of material burning off. You know, you take the dirty snowball, if that's what it is, and you break off piece, and you got fresh snow, and so then that begins to get bright. The question, the good question, is why is it bright at all right now? In other words, it's out beyond the orbit of Jupiter, and whether you're talking about the nucleus of the comet itself or a piece that breaks off, there should not be enough energy from the sun to be melting and scattering debris as we are now seeing. That part of it does not make sense. And again, we will question Richard C. Hoagland about that when he's here Friday night, Saturday morning. I don't want you to miss that program. Friday night, Saturday morning. He's got a lot to say, not so much about the comet, but we will again ask about that because there must be energy to create the burnoff that creates the reflected light that we see. And where is that energy coming from? East of the Rockies, you're on the air. Hello.
 
 [02:09:04] Caller 18 (Tim):  
-Good morning, Art. This is Tim Call from Pekin. The lady who just called not too long ago about the about the the guy who produced or directed Powder.
+Good morning, Art. This is Tim calling from Pekin. The lady who just called not too long ago...
+
+[02:09:11] Art Bell:  
+Yes.
+
+[02:09:12] Caller 18 (Tim):  
+About the guy who produced or directed Powder.
 
 [02:09:16] Art Bell:  
 Yes.
@@ -1580,8 +1634,8 @@ Yes.
 [02:09:16] Caller 18 (Tim):  
 That's a true story. I've got a copy of the story right here by an Associated Press writer.
 
-[02:09:22] Unknown Speaker 11:  
-Huh.
+[02:09:22] Art Bell:  
+Uh-huh.
 
 [02:09:22] Caller 18 (Tim):  
 It's in a newspaper and it shows it shows the young man picketing in front of the theater who had the.
@@ -1643,14 +1697,17 @@ Yeah.
 [02:17:18] Art Bell:  
 So you think this panel of forensic experts, best in the world in handwriting, their analysis saying it's a forgery is meaningless?
 
-[02:17:27] Unknown Speaker 12:  
-I
-
 [02:17:27] Caller 19:  
-Think I think for the O.J. trial, we we know how much these forensic people know about anything. I mean, I'll tell you, tell
+I think for the O.J. trial, we know how much these forensic people know about anything. I mean, I’ll tell you that right now.
+
+[02:17:34] Art Bell:  
+Is that right?
+
+[02:17:35] Caller 19:  
+Sure.
 
 [02:17:36] Art Bell:  
-You that right now. Is that right? You you're not aware of how much of a science handwriting analysis is.
+You’re not aware of how much of a science handwriting analysis is.
 
 [02:17:42] Caller 19:  
 But also Vince Foster, who killed him? Clinton killed him. Harvey Oswald shot him, I suppose.
@@ -1704,19 +1761,13 @@ Yes,
 It's a non-story. I tell you, if the FBI of this country comes out and agrees with those findings, then it would be a story. But keep in mind, the FBI experts in the world.
 
 [02:21:01] Art Bell:  
-Well, bear in mind, Doc, that the FBI is presently about to be examined by an international panel because of allegations regarding evidence that it it may have slanted, allegedly, or even tampered with, Doc. In
+Well, bear in mind, Doc, that the FBI is presently about to be examined by an international panel because of allegations regarding evidence that it may have slanted, allegedly, or even tampered with, Doc.
 
-[02:21:19] Unknown Speaker 13:  
-Other
-
-[02:21:20] Caller 20 (Doctor Democrat):  
-Words, the United States
-
-[02:21:21] Unknown Speaker 14:  
-Is
+[02:21:18] Caller 20 (Doctor Democrat):  
+In other words, the United States is losing its sovereignty.
 
 [02:21:22] Art Bell:  
-Losing its sovereignty. Well, you can look at this as you will. Are you now? I'll do the same thing I did. I'm going to give you the same opportunity that I gave Charlie, and that is an opportunity to say honestly, Doc, can you say that the world's foremost forensic handwriting expert and two others, just a notch below him, coming out and saying, absolutely, this is a forgery. Does not deserve headlines and investigation.
+Well, you can look at this as you will. Are you now? I'll do the same thing I did. I'm going to give you the same opportunity that I gave Charlie, and that is an opportunity to say honestly, Doc, can you say that the world's foremost forensic handwriting expert and two others, just a notch below him, coming out and saying, absolutely, this is a forgery. Does not deserve headlines and investigation.
 
 [02:21:52] Caller 20 (Doctor Democrat):  
 Well, I'm all for looking into it, but I'll tell you this: handwriting analysis is not a perfect science. And if you line up ten experts, you might get five and five, six and four, seven and three. People will disagree on this.
@@ -1830,19 +1881,22 @@ I mean, this was this a reach beyond the pale. Well,
 On his taxes thing and how Clinton's reduced deficit, albeit he may have reduced the deficit, but like you stated, he did raise taxes. And the way he's financing the deficit right now is through short term bonds, and that's going to change here in the next couple years.
 
 [02:25:50] Art Bell:  
-Oh well, yes, that will change very quickly. There's going to be you're quite correct. There's going to be a
-
-[02:25:56] Unknown Speaker 15:  
-Near
+Oh, well, yes, that will change very quickly. There's going to be... You're quite correct. There's going to be a near-term crisis.
 
 [02:25:56] Caller 22 (Kiwi):  
-Term as those bonds come up for renewal and refinancing, the interest rates are considerably higher than they were back when those bonds were originally done. That's
+As those bonds come up for renewal...
 
-[02:26:05] Unknown Speaker 10:  
-Right.
+[02:25:59] Art Bell:  
+Absolutely.
+
+[02:25:59] Caller 22 (Kiwi):  
+And refinancing, the interest rates are considerably higher than they were back when those bonds were originally done. So...
+
+[02:26:05] Art Bell:  
+That's right.
 
 [02:26:06] Caller 22 (Kiwi):  
-That that whole deficit thing is going to change. Anyways, the other thing on Mark the atheist, I wouldn't call myself an atheist, but I definitely say the whole Bible thing, as it's written, is is a load.
+That whole deficit thing is going to change. Anyways, the other thing on Mark the atheist, I wouldn't call myself an atheist, but I definitely say the whole Bible thing, as it's written, is a load.
 
 [02:26:23] Art Bell:  
 Well, I wouldn't. Why would you say that? I'm just curious.
@@ -1854,22 +1908,25 @@ Well, because
 I might question the literal the the literal belief in it, in every word being absolutely infallible. I'm not there, but I'm also not to the place where you are saying it's a load. I mean, how how how can you say that?
 
 [02:26:44] Caller 22 (Kiwi):  
-I believe that there's there's a creator of some kind, but I don't believe that what's written in the Bible is is what's true.
+I believe that there's a creator of some kind, but I don't believe that what's written in the Bible is what's true.
 
-[02:26:52] Unknown Speaker 10:  
-And
-
-[02:26:52] Unknown Speaker 16:  
-I
+[02:26:51] Art Bell:  
+Huh.
 
 [02:26:52] Caller 22 (Kiwi):  
-And I would I would base that on if if God way back when when God delivered the you know the Bible or the words that we were supposed to live by upon us. Why would he only deliver it to one people to be able to you know give it throughout humanity?
+And I would base that on, if God, way back when, when God delivered the, you know, the Bible or the words that we were supposed to live by...
 
-[02:27:12] Unknown Speaker 17:  
-I
+[02:27:03] Art Bell:  
+Yeah.
+
+[02:27:04] Caller 22 (Kiwi):  
+Upon us, why would he only deliver it to one people to be able to, you know, give it throughout humanity?
+
+[02:27:12] Art Bell:  
+I don’t know. I don’t...
 
 [02:27:14] Caller 22 (Kiwi):  
-Don't know. I don't. If God were all knowing, he'd know that humans were corrupt, and he'd know that humans would use this against other people for their own good. So God were all knowing in that case.
+If God were all-knowing, he'd know that humans were corrupt, and he'd know that humans would use this against other people for their own good. So if God were all-knowing in that case...
 
 [02:27:26] Art Bell:  
 Look, sir, sir.
@@ -2046,40 +2103,28 @@ That's true.
 It's hard to force anybody into saying if I were to vote today, but it's fun. All right, sir. Thank you very much for the call. I really appreciate it. I'm going to try and end the show on a lighter note. I promised the audience I would replay this for the late audience, the KATU famous-I mean, famous-just one of the most remarkable television events in all of TV history. And I got their permission yesterday. I called there, went through the hierarchy of Channel Two in Portland, and they were very nice to me. ABC affiliate, I might add, up there. But first, I want to read you and show you how good a sense of humor my sponsor has. Now, you watch them tomorrow night; they'll be off all of a sudden. Dexter has a good sense of humor, though. You remember we were talking last night about the mouse? Actually, that is a true story. You know, the human ear on the back of the mouse. First, I got this Art. Regarding the ear on the mouse story, I concur. Your first reaction to the story is this: is an abomination. To me, the abomination lies in the idea that I don't feel that these little lives are ours to appropriate, and that these kinds of experiments represent a terrible form of cross-species enslavement. To make things worse, in this case, it is a matter of convenience and not necessity. For if we can grow ears and perhaps livers, etc., on other animals, then surely this procedure could be perfected for people. So that was one reaction to it. This was another. Absolutely fresh. We all know the secret to making money is Tommy. Well, Art Bell and Dexter Yard have teamed up to form an exciting new venture: Absolutely Fresh Fingers. We are a finger farm in Western Nevada. All we grow are fingers. With Dexter's vast experience in farming and shipping fresh products and Art's vast stable of rabbits, you can now have fresh fingers delivered next day by FedEx to the surgeon of your choice. No other finger can compare with the freshness, selection, price, or dexterity of ours. They're grown on the backs of rabbits, which are fed 100% organic grains and veggies, the rabbits with finger or fingers attached will arrive in a large rectangular box. All your surgeon has to do is clip off the finger and sew it onto your hand, and you're on your way home to a finger-looking good dinner of roast rabbit. Or you can keep the rabbit as a pet for yourself and/or your kids. Our absolutely fresh fingers are not only good for amputees; they also make excellent gifts for birthdays, Christmas, anniversaries, etc. Imagine, imagine the look on your mother's face when she opens the box and out hops a rabbit with a big thumbs up on its back. She'll know you really care. They're also great for sporting events. There's nothing like an absolutely fresh, fresh, one finger to show support for your favorite team. And if you're mad at your boss or your spouse, you can send them one of our extra large, middle. Well, you get the idea. So many uses, and Dexter will even include a card with a handwritten message for you. You don't find that anymore. All this for one hundred and thirty-nine dollars and ninety-five cents. That's right, one thirty-nine ninety-five. No other finger farm can make this kind of deal. That's because we cut off the middleman. In fact, if you ever find a better deal on fresh fingers, let us know and we'll advertise their product instead. But we know you won't, so call one eight hundred fingers today, and your absolutely fresh fingers will be there tomorrow. That's one eight hundred fingers. You'll be glad you did. I guarantee it. And that, ladies and gentlemen, shows that I have people out there who listen to every single word that I utter. It scares me now. Earlier in the show, we did something in the first hour. The later audience might not have been able to hear. It's almost mythology, but it is true. It is a whale of a tale. A whale showed up on a beach in Oregon. I interviewed earlier the man in the first hour of the show that we'll repeat. The man whose car got crushed by this incredible piece of whale flubber that came down at probably terminal velocity after the explosion and crushed his car. Now, to set it up, for whatever reason, the people in Oregon up there, the highway department, decided that a whale is in many respects like a road in the sense that it is big. So they turned the job of the disposition of this smelly whale over to the Oregon Highway Department. I don't know how they came up with the idea of blowing up the whale, as opposed to doing whatever else, but they did. My wife and I were talking, and I thought, you know, the guys probably got went to a bar somewhere and kicked it around. What are we going to do with this big thing? Well, anyway, the coverage of this story was done by KATU TV, Channel Two in Portland, ABC. They are going to-I'm promoting cross-promoting for them. They're going to broadcast the video from the audio that you're about to hear. They're called the Whale of a Deal. Wednesday, November first, in their new newscasts at five, six thirty p.m., and eleven p.m.With the series airing Thursday and Friday, November two and three, at five, six thirty, and eleven. Thank you, KATU. Here is the story that ran, albeit twenty five years ago, ladies and gentlemen, twenty five years ago, in Portland, Oregon. Thank you, Channel Two, for permission to rebroadcast this. So those of you that are about to hear this will know it is not a myth. It is the truth. Here is that report.
 
 [02:44:45] KATU reporter:  
-It had to be said. The Oregon State Highway Division not only had a whale of a problem on its hands. It had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the beach near Florence, it had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered. It couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. [passage omitted] The hope was that the long dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
+It had to be said. The Oregon State Highway Division not only had a whale of a problem on its hands. It had a stinking whale of a problem. What to do with one forty-five foot, eight-ton whale dead on arrival on the beach near Florence, it had been so long since a whale had washed up in Lane County, nobody could remember how to get rid of one. In selecting its battle plan, the highway division decided the carcass couldn't be buried because it might soon be uncovered. It couldn't be cut up and then buried because nobody wanted to cut it up, and it couldn't be burned. So dynamite it was, some twenty cases or a half ton of it. The hope was that the long dead Pacific gray whale would be almost disintegrated by the blast, and that any small pieces still around after the explosion would be taken care of by seagulls and other scavengers. Indeed, the seagulls had been standing nearby all day. As everything was being made ready, we asked George Thornton, the highway engineer in charge of the project, for his final observation.
 
 [02:45:43] George Thornton:  
 Well, I'm confident that it'll work. The only thing is, we're not sure just exactly how much explosives it'll take to disintegrate this thing, so the scavengers, seagulls, and crabs and whatnot can clean it up.
 
 [02:45:56] KATU reporter:  
-Is there any chance it might be more than a one-day
-
-[02:45:58] KATU reporter:  
-Job?
+Is there any chance it might be more than a one-day job?
 
 [02:46:00] George Thornton:  
-If there's any large chunks left, and we may have to do some other clean-up, [passage omitted]
+If there's any large chunks left, and we may have to do some other clean-up, possibly set another charge.
 
-[02:46:08] Unknown Speaker 20:  
-[passage omitted]
-
-[02:46:24] KATU reporter:  
-The sand dunes there were covered with spectators and land lubber newsmen, shortly to become land blubber newsman for the blast blasted blubber beyond all believable bounds.
+[02:46:08] KATU reporter:  
+The dynamite was buried primarily on the leeward side of the big mammal, so as most of the remains would be blown toward the sea. About seventy-five bystanders, most of them residents who had first found the whale to be an object of curiosity before they tired of its smell, were moved back a quarter of a mile away. The sand dunes there were covered with spectators and landlubber newsmen, shortly to become land-blubber newsmen. For the blast blasted blubber beyond all believable bounds.
 
 [02:46:35] Art Bell:  
-Now on the screen you'd be seeing a countdown like for a shuttle launch: ten, nine, eight, seven, six, five, four, three, two, one. You
+Now on the screen you'd be seeing a countdown like for a shuttle launch: ten, nine, eight, seven, six, five, four, three, two, one. You get the idea.
 
-[02:46:50] Unknown Speaker 10:  
-Get the idea. All right, Fred, you can take
+[02:46:50] KATU bystander 1:  
+Hey, look at that!
 
-[02:46:57] Unknown Speaker 21:  
-Your hands out of
-
-[02:46:59] Unknown Speaker 10:  
-Your ears. Here
-
-[02:47:01] Unknown Speaker 22:  
-Comes the pieces of.
+[02:46:56] KATU bystander 2:  
+All right, Fred, you can take your hands out of your ears. Here comes pieces of...
 
 [02:47:03] KATU reporter:  
 Our cameras stopped rolling immediately after the blast. The humor of the entire situation suddenly gave way to a run for survival as huge chunks of whale blubber fell everywhere. Pieces of meat passed high over our heads while others were falling at our feet. The dunes were rapidly evacuated. The spectators escaped both the falling debris and the overwhelming smell. A parked car over a quarter of a mile from the blast site was the target of one large chunk. The passenger compartment literally smashed. Fortunately, no human was hit as badly as the car. However, everyone on the scene was covered with small particles of dead whale. As for the success of the effort, well, the seagulls who were supposed to clean things up were nowhere in sight, either scared away by the explosion or kept away by the smell. That didn't really matter. The remaining chunks were of such a size that no respectable seagull would attempt to tackle anyway. As darkness began to set in, the highway crews were back on the beach burying the remains, including a large piece of the carcass which never left the blast site. It might be concluded that should a whale ever wash ashore in Lane County again, those in charge will not only remember what to do, they'll certainly remember what not to do.
