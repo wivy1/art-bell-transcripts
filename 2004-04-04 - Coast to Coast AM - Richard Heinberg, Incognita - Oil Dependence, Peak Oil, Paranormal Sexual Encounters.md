@@ -1121,463 +1121,937 @@ From the March edition called Götterdämmerung, he brings up some very interest
 All right, last one first, I guess.
 
 [01:55:53] Richard Heinberg:  
-Ooh, well that's a lot. A different social model. That's a tough one to address. Well, one thing I would say is a different monetary model could help a lot. Right now we have money that is essentially created by banks, and in the process of making loans, and that kind of money, fiat paper-well, it's not always even paper; it's usually electronic money-carries interest because it's the only way it can be created is through the making of loans. And as a result of that, the economy has to continually grow, or the whole system will collapse. Because if the economy doesn't grow, if more people aren't taking out loans, then there won't be the extra capital to pay back the existing loans with interest. And when we've seen historically, when that happens, the economy doesn't just go on in a steady state; it collapses. It has happened during the 1930s. I'm afraid we're entering into a historical period where conventional economic growth, as I said earlier, is not going to be possible because there won't be the cheap energy to fuel it. So what we really need is a different kind of non-debt based, non-interest based money to enable our economy to continue. One of the tragedies of the Great Depression was that you know people still wanted to work. The factories were still there. They still needed all the same stuff that they needed before, but there just wasn't the money available to
+Ooh, well that's a lot. A different social model. That's a tough one to address. Well, one thing I would say is a different monetary model could help a lot. Right now we have money that is essentially created by banks, and in the process of making loans, and that kind of money, fiat paper-well, it's not always even paper; it's usually electronic money-carries interest because it's the only way it can be created is through the making of loans. And as a result of that, the economy has to continually grow, or the whole system will collapse. Because if the economy doesn't grow, if more people aren't taking out loans, then there won't be the extra capital to pay back the existing loans with interest. And when we've seen historically, when that happens, the economy doesn't just go on in a steady state; it collapses. It has happened during the 1930s. I'm afraid we're entering into a historical period where conventional economic growth, as I said earlier, is not going to be possible because there won't be the cheap energy to fuel it. So what we really need is a different kind of non-debt based, non-interest based money to enable our economy to continue. One of the tragedies of the Great Depression was that you know people still wanted to work. The factories were still there. They still needed all the same stuff that they needed before, but there just wasn't the money available to enable the system to run. I think the same thing is possible in the very near future, where we may enter into a deflationary kind of spiral where there just won't be the money, the capital available to enable the system to run. So one thing I think we need is a different kind of monetary system.
 
-[01:57:39] Art Bell:  
-Resulting in you know two or three billion people less.
+[01:58:02] Art Bell:  
+Well, I don't know how you do that without paying back the present debt. And when you look at those numbers and the rate at which we're actually increasing that debt right now-
 
-[01:57:42] Richard Heinberg:  
-Well, quite frankly, I think it's going to be a combination of the two. I doubt if we are going to make the kinds of drastic efforts that will be needed, short of necessity, and that necessity is probably going to come in some pretty nasty forms. Beyond that, I dread to make more specific predictions, except to say that I think your caller is absolutely right that there's a spiritual dimension to this in that. Well, spirituality has a kind of ethical dimension to it, and I think as we awaken to the fact that we are dependent on a force greater than ourselves, namely the Earth, we will find that the ethical path is a kind of eco ethics where we acknowledge that the Earth is has its own consciousness, its own rhythms, and we are here to serve that rather than it to serve us ultimately.
+[01:58:14] Richard Heinberg:  
+It's horrendous. Yeah. Yeah, it's not an easy thing to solve. And again, I don't think it's likely to be solved before we actually arrive at a crisis situation. But when we do, I think it'll be important for there to be models available.
 
-[01:59:00] Art Bell:  
-And you see this kind of transformation taking place among the American people?
+[01:58:31] Art Bell:  
+Are you enough of an economist or would-be economist, Richard, to forecast when that crisis, when we're going to have the gates come tumbling down there?
 
-[01:59:05] Richard Heinberg:  
-Well, as I say, it's going to be a process, and I but I do see hopeful signs. I mean, you know, I'm a college teacher. I have I deal with new crops of students every few months, and you know I don't have to take very long explaining all this stuff to them. They get it right away.
+[01:58:44] Richard Heinberg:  
+Well, I'd shy away from making any specific predictions as to dates, but it may not be that far away because the levels of debt in the U.S. right now are just unsustainable.
 
-[01:59:25] Art Bell:  
-Okay, but still, if you were to examine the life that those students of yours are leading right now, would that be consistent with them getting it?
+[01:58:58] Art Bell:  
+They're incredible.
 
-[01:59:38] Richard Heinberg:  
-Well, maybe I'm fortunate in where I live and the students that get attracted to New College. But most of the students that I have, I think, are already on the path. Maybe they're attracted to my program because they already have this sense. But they know that the world is about to change in profound ways, and they want to be out there in front, leading that change rather than having their lives destroyed by it.
+[01:58:59] Richard Heinberg:  
+Yeah.
 
-[02:00:07] Art Bell:  
-Very good. East of the Rockies, you're on the air with Richard Heinberg. Hi.
+[01:58:59] Art Bell:  
+Absolutely incredible. However, I suppose from a historical perspective, Richard, in some ways you have to give credit to those who have managed our economy so far. They have put us in a sustained period, with little ups and downs, of the most prosperous, continuously prosperous period of time that almost anybody's ever experienced.
 
-[02:00:11] Caller 10 (Tom):  
-Hi, this is Tom. I'm Lafayette, Indiana.
+[01:59:29] Richard Heinberg:  
+That's right.
 
-[02:00:16] Art Bell:  
-Hey, Tom.
+[01:59:29] Art Bell:  
+So, you know, in a way, they've done pretty well.
 
-[02:00:16] Caller 10 (Tom):  
-WLS.
+[01:59:33] Richard Heinberg:  
+Yeah, except that for the past couple of decades, we've basically maintained that degree of prosperity by borrowing-
 
-[02:00:17] Art Bell:  
+[01:59:43] Art Bell:  
+Yeah.
+
+[01:59:43] Richard Heinberg:  
+From our children and grandchildren.
+
+[01:59:45] Art Bell:  
+No, I agree.
+
+[01:59:47] Richard Heinberg:  
+Yeah.
+
+[01:59:47] Art Bell:  
+I know, I know, but still and all-
+
+[01:59:50] Richard Heinberg:  
+We have benefited. Those of us who are sort of in the baby boom generation especially, you know, we have lived during the most prosperous, wealthy period of time in all of human history.
+
+[02:00:03] Art Bell:  
+The champagne years.
+
+[02:00:04] Richard Heinberg:  
+We've enjoyed it and we've used it up. It's been a great party.
+
+[02:00:09] Art Bell:  
+But you can clearly see the first guests beginning to go home, huh?
+
+[02:00:13] Richard Heinberg:  
+Yeah.
+
+[02:00:14] Art Bell:  
+East of the Rockies, you're on the air with Richard Heinberg. Good morning. Hello? Going once, going twice, gone. West of the Rockies, you're on the air with Richard Heinberg. Hi.
+
+[02:00:27] Caller 10 (Terry):  
+Hello?
+
+[02:00:27] Art Bell:  
+Hello.
+
+[02:00:29] Caller 10 (Terry):  
+Yes, this is Terry.
+
+[02:00:30] Art Bell:  
+Hi, Terry.
+
+[02:00:32] Caller 10 (Terry):  
+I wonder, I work at San Diego State University, and we have developed a hybrid electric vehicle that we developed it three years ago, and it runs on biodiesel also, but it gets 80 miles per gallon, and it was made with off-the-shelf components.
+
+[02:00:51] Art Bell:  
+Okay.
+
+[02:00:51] Caller 10 (Terry):  
+Which means that the car companies could have done this.
+
+[02:00:54] Richard Heinberg:  
+Absolutely.
+
+[02:00:54] Caller 10 (Terry):  
+We built this car three years ago.
+
+[02:00:56] Richard Heinberg:  
 Right.
 
-[02:00:18] Caller 10 (Tom):  
-I just wanted to add to the conversation that just this last week, Ford came out with a new gas-electric hybrid. It's called the Ford Escape, and it's an SUV.
+[02:00:57] Caller 10 (Terry):  
+I was wondering if I could give the website so people could look at it. It's-
 
-[02:00:33] Art Bell:  
-It's an SUV. Well, let's see. That's what people want. Well, how does it do? Do they have?
+[02:01:01] Art Bell:  
+Not on the air. No, you can't.
 
-[02:00:37] Caller 10 (Tom):  
-Well, they're claiming 60 miles to the gallon.
+[02:01:03] Caller 10 (Terry):  
+No?
 
-[02:00:40] Art Bell:  
-Oh, well, that would be serious.
+[02:01:03] Art Bell:  
+No, we have a rule against that. But if you want to send me an email, we can get, if it's interesting, we'll get a link up. Okay?
 
-[02:00:41] Caller 10 (Tom):  
-And they also have an Escape that's just plain gas, you know, no hybrid.
+[02:01:08] Caller 10 (Terry):  
+Okay.
 
-[02:00:48] Art Bell:  
-Right.
+[02:01:08] Richard Heinberg:  
+Yeah.
 
-[02:00:48] Caller 10 (Tom):  
-And they say the hybrid's only like two to three thousand more than the plain gas one.
+[02:01:09] Caller 10 (Terry):  
+Well, the thing different, that's different about it is it's 260 horsepower. It's 60 horsepower diesel and 200 horsepower electric. And, hello?
 
-[02:00:53] Art Bell:  
-That's pretty interesting.
+[02:01:21] Art Bell:  
+Yeah, we're listening.
 
-[02:00:54] Caller 10 (Tom):  
-And they're expecting to sell all of them that they can build.
+[02:01:22] Caller 10 (Terry):  
+Okay. Okay, so it's 200 horsepower electric, and it's a two-seat sports car that weighs 2,800 pounds, and we have announced on the radio here in San Diego, or on TV, that we're going to drive it from San Diego to Daytona Beach, Florida, on one tank of gas on the Fourth of July.
 
-[02:00:58] Art Bell:  
-I bet they will. Now, leave it to Ford. You think that's right, Richard? Have you heard of that?
+[02:01:46] Art Bell:  
+Well, I wish you certainly all the luck in the world. Why do you think that the Ford Motor Company or, I don't know, somebody of substance hasn't knocked on your door and said, "Hey"?
 
-[02:01:03] Richard Heinberg:  
-You know, I haven't heard this. I knew that they were planning a hybrid SUV, but I hadn't heard the announcement that it had come out. So, well,
+[02:02:02] Caller 10 (Terry):  
+You know, that's the strange thing. We showed it off in Sacramento at the EVAA. It was EVAA back then, three years ago. And we had it at the Michelin Challenge. We competed in the Michelin Challenge.
 
-[02:01:12] Art Bell:  
-They've got an SUV that'll get 60 miles to the gallon.
+[02:02:16] Art Bell:  
+Well, that's quite a bit of exposure.
 
-[02:01:15] Richard Heinberg:  
-That's true. It's good news.
+[02:02:18] Caller 10 (Terry):  
+Yes, and we've actually, you know, it's funny. The Japanese, when we drove it to the EVAA meeting in Sacramento, the Japanese just kind of all in unison turned their head and looked the other way.
 
-[02:01:17] Art Bell:  
-They would have a really serious seller. Yep. West of the Rockies, you're on the air with Richard Heinberg. Hi.
+[02:02:38] Art Bell:  
+And to what do you attribute that?
 
-[02:01:24] Caller 11 (Elaine):  
-Hi, my name's Elaine. I'm on the Oregon coast.
+[02:02:41] Caller 10 (Terry):  
+I have no idea. Bob Lutz actually talked with us about it. He was there.
 
-[02:01:27] Art Bell:  
-Hello, Elaine.
+[02:02:48] Art Bell:  
+All right. Well, that'll lead to, I guess, a bigger discussion. Richard, let's assume for a second what he's saying is all true.
 
-[02:01:28] Caller 11 (Elaine):  
-I wanted to know whatever happened to the Brutalis engine. The Brutalis, Brutalis. It was a Brayton cycle engine, a constant pressure engine.
+[02:02:56] Richard Heinberg:  
+Yeah.
 
-[02:01:41] Art Bell:  
-And what did this engine do?
+[02:02:56] Art Bell:  
+And they have this vehicle that can do exactly as he said.
 
-[02:01:44] Caller 11 (Elaine):  
-It could burn biomass. Somebody said earlier something about hemp plants, and the designers said, "Well, I wonder if they could finally find a use for kudzu or Scotch broom." Such a good idea.
+[02:02:59] Richard Heinberg:  
+Yeah, I hope so.
 
-[02:02:00] Art Bell:  
-Did you have you heard of that, Richard?
+[02:03:00] Art Bell:  
+Why would you imagine that anybody would turn their head? The Japanese or the Americans or anybody else, for that matter. Why wouldn't somebody immediately grab onto that? Ah, the future! Profit! Money! Let's rock!
 
-[02:02:02] Richard Heinberg:  
-You know, that's something I haven't heard of. There are so many of these things, you know, different energy efficiency devices, different kinds of motors, and so on out there. What we really need, I think, is a blue ribbon commission to look at all of the energy alternatives, everything from nuclear to solar thermal and solar PV, and evaluate all of them across a range of consistent and transparent criteria to see what we should be investing in, because we need to be investing not just a billion here or there, which is what the current administration is doing, but literally hundreds of billions of dollars in this energy transition.
+[02:03:13] Richard Heinberg:  
+Right. Well, I can understand the American car companies doing it just on the basis that that's sort of their standard operating procedure. They've let slip all sorts of opportunities to increase energy efficiency of their fleets. But the Japanese, that's harder to understand because Japan, we have to remember, is a country with no indigenous energy resources, and so they're much more interested in energy efficiency than the Americans are. By the way, there's already a European car that gets 90 miles to the gallon, and that is the Volkswagen Lupo, which is a diesel car. It's a small car. Unfortunately, it is not exported to the U.S. because Volkswagen says that there is no demand for it here.
 
-[02:02:46] Art Bell:  
-Have you been asked to testify in front of Congress?
+[02:04:02] Art Bell:  
+No demand? Well, earlier we were talking about American car companies churning out these SUVs. I don't fault them. I don't fault the American car companies at all. The American car companies have, you know, if they want to stay in business, they have to produce what people want. If they-
 
-[02:02:50] Richard Heinberg:  
-No, I haven't. I have spoken with local government and also members of the House of Representatives, a couple of senators, but I would like to get the message out as to as high a level as possible.
+[02:04:21] Richard Heinberg:  
+They want to make a profit, that's certainly true.
 
-[02:03:06] Art Bell:  
-Hello there, you're on the air with Art Bell and Richard Heinberg. Good morning. Where are you?
+[02:04:23] Art Bell:  
+Well, they want to make a profit. Everything's profit-driven, and the American people want big cars. And so it's not their fault. They have to produce what people want, or they won't be in business. Why do, how do we change the minds and the hearts of Americans to not want the SUV, instead to want the thing that gets 90 miles per gallon? If we could change their minds and hearts, we'd have it.
 
-[02:03:15] Caller 12:  
-Hello, Art. Hello. Yes, I'm in Columbus, Ohio.
+[02:04:49] Richard Heinberg:  
+Well, I think two things could be done. First of all, if we could take away the subsidy that's being given to SUV buyers by the federal government and change that to a subsidy that is directly related to vehicle efficiency, that would certainly help. Then, if the American public, the world for that matter, could be alerted to the fact that in fact energy resources are limited and that we are necessarily going to have to restrict our appetites for abundant energy and become more efficient. You know, right now we have the most effective propaganda machine in the world here in the United States. It's called the advertising industry.
 
-[02:03:18] Art Bell:  
-Okay, welcome. How are you tonight?
+[02:05:31] Art Bell:  
+Oh, yes.
 
-[02:03:20] Caller 12:  
-I'm just fine.
+[02:05:32] Richard Heinberg:  
+People base their behavior on what they're told.
 
-[02:03:21] Art Bell:  
-Welcome to the program.
+[02:05:35] Art Bell:  
+Mm-hmm.
 
-[02:03:22] Caller 12:  
-Thank you very much. I'm a first time caller. My father and I both listen to your show a lot, and we listen to George. And the reason I'm calling is, back in the '70s, I was about during the gas shortage. I was about 16, 17 years old, and my stepfather he owns some oil wells in West Virginia, and the government at that time and the company-I'm not going to mention it-the oil company that he was selling oil to-they subsidized him at that time to quit pumping oil. And also, I don't know if Richard knows much about that, but also they do the same thing with crops up here in Ohio. They subsidize farmers not to grow corn and that type of thing. Yeah, I know. I know that for a fact too.
+[02:05:36] Richard Heinberg:  
+I think we pride ourselves, particularly we intelligent people, that we, you know, we don't pay attention to the advertising, but it's effective. Otherwise, billions of dollars wouldn't be spent on it. So that propaganda stream needs to be altered. It needs to be telling us, in some ways, almost exactly the opposite of the message that it is giving us now. The message we're getting now is buy, consume, waste like there's no tomorrow. And the real message is if we continue to buy and consume and waste the way we are now, there will be no tomorrow.
 
-[02:04:09] Art Bell:  
-Okay, well that's right, Richard. Do you want to comment on that?
+[02:06:09] Art Bell:  
+All right. Well, I'm going to be honest with you, and I was being honest with you when I told you 90% of the time I'm driving a Geo Metro. But out in one of my other garages, Richard, I have a Firebird Trans Am. That baby kicks butt. And I remember the Super Bowl a few years ago, 1998 actually, and in it they debuted this Firebird Trans Am, and my mouth hit the floor. I fell in love with that thing and the power. And, you know, I've got it out there. I don't use it very often, but every now and then, Richard, I want to get out there and I want to feel that mama take off. I want to be pressed back in the seat. I want to feel the velocity. You know, fun car, that's what it is. And frankly, I don't know how you get people to give that up, Richard. I have no idea. And it's going to have to happen, isn't it?
 
-[02:04:12] Richard Heinberg:  
-Yeah, I can't. I have no knowledge of that specific situation.
+[02:07:02] Richard Heinberg:  
+Well, ultimately, it'll just be too expensive for any but the very wealthy to be able to afford that kind of experience on a regular basis.
 
-[02:04:16] Art Bell:  
-Well, they do subsidize farmers to just leave.
+[02:07:11] Art Bell:  
+So-
 
-[02:04:18] Richard Heinberg:  
-Yeah, oh, definitely with agriculture. But the question about the oil well in West Virginia, I yeah, I don't know about that.
+[02:07:12] Richard Heinberg:  
+Well, you know, it's like I said, it's been a great party, and in some ways I think it's worth enjoying as it winds down. What we have, I mean, the automobile as art form. Sure.
 
-[02:04:27] Art Bell:  
-Right, but gee, Richard, farmers to not grow stuff, you were saying we were already at the peak of agriculture, right?
+[02:07:23] Art Bell:  
+Yes.
 
-[02:04:39] Richard Heinberg:  
-Right.
+[02:07:23] Richard Heinberg:  
+I can appreciate that.
 
-[02:04:40] Art Bell:  
-That doesn't make sense. Why don't you stop the subsidies once you get to peak?
+[02:07:25] Art Bell:  
+Yes, there is that. And so how much, even though the first couple of guests may have wandered to the door and be on the way out, the party's ending. For how much longer can we have a general expectation of the party rolling on?
 
-[02:04:44] Richard Heinberg:  
-Right. Well, the problem is with distribution. We actually produce enough food to feed everyone, but the problems of distribution and economics keep it from getting to the people who need it. So it's a complicated situation, and of course there are a lot of marginally producing American oil wells where it actually costs more money to get the oil out of the ground than the oil is actually worth.
+[02:07:42] Richard Heinberg:  
+Well, in terms of normal life as we're used to it-
 
-[02:05:20] Art Bell:  
-So in other words, they will begin to pump that oil at some certain price. All of a sudden, it's going to be magically profitable for them to bring it up.
+[02:07:45] Art Bell:  
+Yes.
 
-[02:05:29] Richard Heinberg:  
-Right. Right. But then we're talking about very expensive oil.
+[02:07:45] Richard Heinberg:  
+Probably not that much longer, because the natural gas crisis is beating down the door right now. We've only averted a, like a really serious, in-your-face natural gas crisis in the last-
 
-[02:05:33] Art Bell:  
-How expensive? In other words, if there's a capped well down in Texas or Oklahoma somewhere right now,
+[02:07:58] Art Bell:  
+Ten years, 15 years, 20 years?
 
-[02:05:38] Richard Heinberg:  
-Right.
+[02:08:01] Richard Heinberg:  
+Oh, no, no, no, no. We're talking about within the next two or three years with natural gas.
 
-[02:05:39] Art Bell:  
-When do you expect they'll rip the cap off?
+[02:08:04] Art Bell:  
+What?
 
-[02:05:42] Richard Heinberg:  
-Well, it depends on the particular well. Now, you know, maybe when oil gets up to $40 a gallon, well, that's or $40 a barrel rather, that might be the trigger that would enable that particular well to be produced. But we may be talking about a well that would only produce you know five, ten, twenty barrels a day. You know there are a lot, thousands, literally thousands of wells in the U.S. that only produce a few barrels a day.
+[02:08:05] Richard Heinberg:  
+Oh, yeah, absolutely.
 
-[02:06:11] Art Bell:  
-Boy, I'll tell you, Richard, your message is pretty chilling. It really is. I mean, when you begin to consider the implications for not just this country but the whole world.
+[02:08:07] Art Bell:  
+What will begin to happen in two or three years? You mean, will, what? It'll be so expensive you can't afford it, or what?
 
-[02:06:24] Richard Heinberg:  
-I mean it to be. You know, I'm not a morose, gloomy character myself. It's this is not something genetic or personality. It's.
+[02:08:13] Richard Heinberg:  
+Well, electricity, for example, will become more expensive. We're generating a lot of our electricity through natural gas, mostly through coal, but we've ordered about $100 billion worth of natural gas-fired power plants over the last few years. And because, of course, natural gas burns clean, and we were told that there were limitless supplies of it. But now that natural gas production is declining rapidly in North America, there's a real question as to where all that gas is going to come from to generate the electricity.
 
-[02:06:33] Art Bell:  
-I've got that.
+[02:08:44] Art Bell:  
+That's right. All right, gotcha. All right, hold on. We're at break point here at the top of the hour. Trouble on the way. And, you know, I thought he was going to say 10 or 20 or 30 years, but really, the next two or three years. Well, I don't know. Then what kind of attitude do you have? Get out there and have a blast.
 
-[02:06:34] Richard Heinberg:  
-This is the information that we need to hear.
+[02:10:12] Ross Mitchell:  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
-[02:06:36] Art Bell:  
-Yeah, I think that I've got that. Richard Heinberg is my guest, and I think I do have it. The Party's Over. His book, you might want to read it: Oil, War and the Fate of Industrial Societies. Us. From the high desert. In the middle of the night. You're listening to Coast to Coast AM.
+[02:10:57] Art Bell:  
+That's such a pretty song, isn't it? Good morning, everybody. My guest is a realist. He's Richard Heinberg, who's written a book called "The Party's Over: Oil, War and the Fate of Industrial Societies," and it's something we're going to have to face up to. There's no question about it. It's coming. It's here, and soon it'll be gone. Wonder when we start planning.
 
-[02:08:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[02:11:35] Art Bell:  
+Richard Heinberg, once again, "The Party's Over," his book. Richard, your book, "The Party's Over." In your book, did you, in what way did you lay it out? Was your main intent exactly that, to have your readers understand the party is really over? Is it documenting that, or does it go forward into, you know, into other areas like where, or all areas, how people can conserve themselves? And by the way, I have questions wanting to go further than you did with the, you know, the personal advice.
 
-[02:09:08] Art Bell:  
-All good things eventually have to end. That's what the party's over is all about. It's not going to be a very popular message, but if you've been listening carefully this morning, it's a well. What is it? It's chilling reality. Well, it's funny you do a show about oil, but you end up talking really about everything else. And I guess that is inevitable since the message here is it's over, and if it's not over today, it's over. In the next few years, it begins to get seriously over. We're running out. That's all there is to it. So you end up talking about a lot of other things. Geothermal, Richard. Geothermal. Is there anything? Is how much substance is there in you know pursuing that angle?
+[02:12:08] Richard Heinberg:  
+Right. Yeah, I try to do all of that. You know, it's not a pleasant message. It's a-
 
-[02:10:06] Richard Heinberg:  
-Well, I live near one of the country's biggest geothermal stations, The Geysers here in Northern California, and it's it supplies a certain percentage of California electricity. It's not a large percentage. It's down in the single digits. I'm not quite sure what the exact number is. Geothermal is site-specific. There are only certain places that have the resource, and then it's actually not renewable, unfortunately, because once you sink the pipe down and get that hot water up and take the heat out of water to turn turbines and generate electricity, well, that resource of hot underground water tends to deplete over time, and most geothermal sites are exhausted within a matter of a few decades.
+[02:12:13] Art Bell:  
+No.
 
-[02:11:02] Art Bell:  
-Ah, let me get your opinion on this. We have well several currently at least viable technologies, including the sun and conversion of that energy. People have had thoughts about putting up satellites and capturing energy in space at a much larger efficiency, and then transmitting it to Earth with microwaves. What else is with the wind? Certainly, in fact, the wind I understand is actually per kilowatt the cheapest right now. Where should we be going, Richard?
+[02:12:14] Richard Heinberg:  
+It's cold face, it's cold water in the face.
 
-[02:11:42] Richard Heinberg:  
-Well, wind is a good investment. There's no doubt about it. As you say, it is relatively inexpensive, and it can be brought online quite quickly. Unlike nuclear, for example, nuclear power plants take a long time to design and install, and they're very expensive. Whereas wind turbines can go up quite rapidly, I think that's where we should be putting most of our investment right now. But there's no single silver bullet. There's no one size fits all for our national energy policy in the future. We're going to have to explore a whole range of alternatives, and all of them together are not going to be able to supply the same kind of continually growing cheap energy supply that we've become used to. So we'll have to change the way we use energy and use it much more efficiently and miserly.
+[02:12:16] Art Bell:  
+Yeah.
+
+[02:12:16] Richard Heinberg:  
+That's what it is.
+
+[02:12:17] Art Bell:  
+It certainly is, yeah.
+
+[02:12:19] Richard Heinberg:  
+And so I emphasize that with the title, "The Party's Over." I want people to know that this is serious news. And we like good news, but sometimes the bad news is more important to hear.
 
 [02:12:35] Art Bell:  
-And our lifestyles will have to change.
+Ah, but you are aware of the fate of messengers?
 
-[02:12:38] Richard Heinberg:  
-That's true.
+[02:12:39] Richard Heinberg:  
+Yes, unfortunately.
 
-[02:12:39] Art Bell:  
-Quite quickly.
+[02:12:41] Art Bell:  
+Yes, uh-huh. So-
 
-[02:12:40] Richard Heinberg:  
-Yeah, we'll have to move producers and consumers closer together. All of this business of you know driving an hour or two every day to go into and from work or to stores to shop and so on, that is going to have to change. And we're also going to have to find ways to do with fewer personal cars. I mean, the idea of car co-ops is, I think, a good one. And also building more public transportation infrastructure, the way they have in Europe. In many ways, I think the Europeans are much better positioned to handle the energy crunch than we are in the U.S.
+[02:12:42] Richard Heinberg:  
+So far I've managed to avoid that fate.
 
-[02:13:19] Art Bell:  
-You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth. Yeah. I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for party be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
+[02:12:44] Art Bell:  
+Have you? Well, yes, but I'm sure in a literary sense, you, I bet you've had people come and attack you for this.
 
-[02:13:48] Richard Heinberg:  
-Yeah.
+[02:12:52] Richard Heinberg:  
+Oh, yeah, absolutely.
 
-[02:13:49] Art Bell:  
-Yikes. I mean, that's a future most Americans just can't even imagine.
+[02:12:53] Art Bell:  
+Uh-huh.
 
-[02:13:55] Richard Heinberg:  
-I agree, and it's taken me a while to get used to the idea too, and I'm certainly not looking forward to the kinds of changes in the economy and otherwise that could be very disruptive in the next few years. I would like to be proven wrong in a lot of what I'm saying, but
+[02:12:54] Richard Heinberg:  
+Yeah, I've gotten some pretty nasty emails.
 
-[02:14:15] Art Bell:  
-I hope you are. I have a nagging suspicion that you're not. First time caller line, you're on the air with Richard Heinberg. Hi,
+[02:12:57] Art Bell:  
+I bet you have. Well, what's the matter with you? Don't you know there's more oil than man can ever use out there?
 
-[02:14:24] Caller 13:  
-How you doing? I'll tell you, you know, I'm calling from Glen Mills, Pennsylvania, and I started listening to you in '96 when I went to Vegas, and I've been listening ever since. You're doing a great job.
+[02:13:04] Richard Heinberg:  
+Yes, worse than that, actually.
 
-[02:14:35] Art Bell:  
-Thank you.
+[02:13:06] Art Bell:  
+I can imagine, actually. First time caller line, you're on the air with Richard Heinberg. Hello.
 
-[02:14:35] Caller 13:  
-I think we ought to invade Rory over there. They're playing us for a sucker. We are.
+[02:13:12] Caller 11 (Ahab):  
+Hello, Art. Hi, Richard. This is Ahab. I'm calling from South Bend, Indiana, listening to you on 890.
 
-[02:14:41] Art Bell:  
-I'm sorry. We invade what?
+[02:13:18] Art Bell:  
+All right.
 
-[02:14:43] Caller 13:  
-Invade OPEC. Make OPEC a memory. Take it over. They're playing us for a sucker.
+[02:13:18] Caller 11 (Ahab):  
+WLS out of Chicago.
 
-[02:14:49] Art Bell:  
-You mean take over the OPEC nations?
+[02:13:20] Art Bell:  
+Yes, sir.
 
-[02:14:52] Caller 13:  
-Take over the whole thing.
+[02:13:21] Caller 11 (Ahab):  
+Well, I got to tell you, I'm pretty hot to talk to the guest tonight because this is my favorite topic.
 
-[02:14:53] Art Bell:  
-The whole thing. Everywhere where there's oil.
+[02:13:27] Art Bell:  
+Okay.
 
-[02:14:56] Caller 13:  
-Well, basically most of it, you know, major parts.
+[02:13:28] Richard Heinberg:  
+Great.
 
-[02:14:58] Art Bell:  
-Take it. Yeah.
+[02:13:28] Caller 11 (Ahab):  
+We are insane in this country. I mean, everything that you're talking about, we've known about since the '70s. Yet the country has not done what it needs to do. We just keep, you know, we're just so, we've had this lull of low prices, and, you know, we haven't had the motivation or the leadership at the government level to start, you know, decentralizing some of the local electric grid power so we don't rely on all these huge plants.
 
-[02:14:59] Caller 13:  
-Yeah, go over. I mean, we're already over there. Yeah, and we're done with Iraq, basically. I mean, we're just
+[02:13:56] Art Bell:  
+Well, I don't know that enough of the audience is old enough, but some will be, to remember we did indeed, we had this crisis, and people began to change the way they think and the way they acted, and all kinds of things happened back during that gas crisis. But boy, did we forget about it fast! I mean, whoa, whoa!
 
-[02:15:05] Art Bell:  
-Move on to Syria. Move on to Syria, Iran.
+[02:14:15] Caller 11 (Ahab):  
+Well, it's almost, I mean, it really, the behavior of the industry in terms of supply and pricing, I mean, it makes me believe every conspiracy thing I've ever heard. I mean, it's almost like as soon as we got on track to getting away from a petro-economy, they cracked the valves open and dropped the prices down, and everybody kind of forgot about everything. The tax credits on renewable energy expired. They didn't get, you know, Congress let them lapse. I mean, I've got a 25-year-old Grumman stainless steel solar water heater that still works to this day. And, you know, but who in their right mind is going to spend a grand on a water heater, even if it lasts 25, 30 years? It's still going great. I don't know how long it's going to last. When you can go to, like, any big, you know, appliance depot type place and, you know, get a gas water heater for, you know, 200 bucks. The government has to get behind and put some incentives so people will make, you know, good choices for our long-term benefit.
 
-[02:15:08] Caller 13:  
-I would say do it because they're starting it. They're playing around with us, and they're playing around with the whole world economy. So I think we have a right to do it.
+[02:15:11] Art Bell:  
+The government is us. And look at us. You just really pointed out how well all of us recovered as though the party's never going to end. Once, you know, the lights went back on, we just started singing where we left off and-
 
-[02:15:16] Art Bell:  
-Okay, I appreciate your point of view. And hey, Richard, you know what? There's going to be a lot of guys out there like him.
+[02:15:25] Caller 11 (Ahab):  
+It's like we have collective amnesia.
 
-[02:15:24] Richard Heinberg:  
-Yeah, I think actually that's pretty close to the game plan. But you know, here we might learn a little lesson from history. There was a big empire around a couple of thousand years ago that also had its military garrisoned in far off countries and was dependent on resources from far away and
+[02:15:27] Art Bell:  
+Yes.
 
-[02:15:49] Art Bell:  
-Would that be the one where the sun never set on it?
+[02:15:28] Caller 11 (Ahab):  
+As soon as those dollars start to drop at the pump, you know, and the prices got back down to like a buck twenty, a buck out here, oh my God, everybody started getting the behemoths again.
 
-[02:15:51] Richard Heinberg:  
-Yeah, well, the Roman Empire is what I'm thinking.
+[02:15:36] Art Bell:  
+We were back in biz.
 
-[02:15:54] Art Bell:  
-Oh, we could go back even further.
+[02:15:38] Caller 11 (Ahab):  
+Right, and I'll tell you, I spent most of my career in professional commercial horticulture, and there are many, many callers I'm sure that could back me up on this. Good old-fashioned ag school crossbreeding has already produced some killer fuel seed crops that grow on transition soil, marginal soil that we're not in use now. I mean, I myself have witnessed some of Michigan State's test crops up in Michigan here, just north of me, where they had a whole field of 25-, 30-foot hemp plants that grew in one season that were just like a giant tree, the size of a small apple tree, solid seeds.
 
-[02:15:55] Richard Heinberg:  
-Yeah, even further. And the tendency of empires was to collapse because they after a while they start spending more on garrisoning their colonial troops than they're spending on infrastructure at home. I think that's what's happening with the U.S. right now. We're actually starting to spend more on keeping our military going abroad, keeping the resource flows going, than we are on our people and their needs. And that's when a society reaches that point. I think it's a dangerous situation.
+[02:16:17] Art Bell:  
+Yes.
 
-[02:16:29] Art Bell:  
-Wildcard line. You're on the air with Richard Heinberg. Good morning.
+[02:16:17] Caller 11 (Ahab):  
+Now you tell me, marginal marshy land where this stuff grows without even any fertilizer. Go out there, crush the seeds. I'm not saying it would solve everything.
 
-[02:16:34] Caller 14:  
-Good morning, Art. Hi, Richard. It's a pleasure to be on.
+[02:16:25] Art Bell:  
+No, you know, you really do raise a good point. It makes you want to believe every damn conspiracy theory out there.
 
-[02:16:39] Richard Heinberg:  
-Good.
+[02:16:32] Caller 11 (Ahab):  
+It does.
 
-[02:16:41] Caller 14:  
-Getting back into the old days in the Industrial Revolution, there was a fellow that invented a machine that was unlike the cotton gin, separating cotton, et cetera, et cetera. What that did to that industry. He invented a machine that separated the fibers from hemp.
+[02:16:33] Art Bell:  
+And what about you, Richard?
 
-[02:17:05] Art Bell:  
-Oh yes.
+[02:16:35] Richard Heinberg:  
+Yeah, well, needless to say, I agree with everything the caller has said. We've suffered from really the curse of cheap energy in a lot of ways. I mean, cheap energy has given us amazing mobility and freedom and power, but it's also made us addicted to a way of life that is ultimately unsustainable.
 
-[02:17:05] Caller 14:  
-And hemp being the fastest renewable biomass plant on the planet.
+[02:16:56] Caller 11 (Ahab):  
+Oh, you said it. I mean, thank you, thank you for somebody saying it. I mean, we are just no better as a nation than some crack addict. They get, you know, busting into people's cars to steal some money to support their habit. Now we can't support our own energy habits, and we got to send, you know, our boys and girls all over the world now to go kick ass and make sure that the pipelines keep running.
 
-[02:17:15] Art Bell:  
-All right, you can stop right there. He's right, Richard. Hemp is a remarkable resource that we have turned our backs on largely in the United States. I read in the Wall Street Journal, Richard, that it would be some incredible number of like $500 billion it could contribute to our economy.
+[02:17:16] Art Bell:  
+Yeah, we better face up to it because that is what we're doing.
 
-[02:17:37] Richard Heinberg:  
-Right. Well, here in Northern California, where I live, it's already the biggest cash crop.
+[02:17:19] Caller 11 (Ahab):  
+I mean, it's just, it's so sad and it's so unnecessary when all the know-how is here. I mean, like that guy that called before. My God, this, you know, I mean, Art, I mean, I know that you know. You were around in the '70s. I mean-
 
-[02:17:42] Art Bell:  
-Well, yeah, I know.
+[02:17:33] Art Bell:  
+I was.
 
-[02:17:44] Richard Heinberg:  
-But that's an aside, really. What your caller is saying is absolutely true. Hemp as an industrial crop. Forget about the mind altering attributes of certain strains of the species.
+[02:17:33] Caller 11 (Ahab):  
+Chrysler had a little Duster that they-
 
-[02:17:59] Art Bell:  
+[02:17:36] Art Bell:  
+I know.
+
+[02:17:36] Caller 11 (Ahab):  
+Replaced half the body parts with aluminum and put an aluminum block in it.
+
+[02:17:38] Art Bell:  
+Yeah, I know. Right.
+
+[02:17:40] Caller 11 (Ahab):  
+Thing was a '74 Duster. What'd they call it? Like a Fuel Miser or something. That got 36 miles to the gallon.
+
+[02:17:45] Art Bell:  
+Sure.
+
+[02:17:46] Caller 11 (Ahab):  
+With early '70s technology.
+
+[02:17:48] Art Bell:  
+I know.
+
+[02:17:49] Caller 11 (Ahab):  
+And it still weighed like 3,200 pounds.
+
+[02:17:51] Art Bell:  
+But again, the government. Thank you, caller. You're a good caller. The government is us. They're not really much different. They represent us and what we want.
+
+[02:18:02] Richard Heinberg:  
 Right.
 
-[02:18:00] Richard Heinberg:  
-As an industrial crop, it's we're crazy not to be taking advantage of it. There are other sources of biomass. Switchgrass actually has been experimented with. Switchgrass, of course, is legal to grow, and could be a very effective crop for growing biomass for energy purposes.
+[02:18:03] Art Bell:  
+And so we're the ones driving this, and same deal with the car companies. They wouldn't sell what we don't want because nobody'd buy it. So it's us driving this. That's what we've got to get through to ourselves, that we are driving this addiction, and they're just the suppliers, you know.
 
-[02:18:22] Art Bell:  
-Seems like you ought to testify in front of Congress. That's what I think, Richard.
+[02:18:19] Richard Heinberg:  
+Right, and we need good information on which to base our decisions. You're right. In a sense, the government is us, but we're going to make bad decisions as long as we have bad information. And right now I think most of us, most Americans, assume that, you know, cheap oil is our birthright, because that's what we've been told.
 
-[02:18:26] Richard Heinberg:  
-Well, I.
+[02:18:42] Art Bell:  
+Our birthright. Wildcard line, you're on the air with Richard Heinberg. Hi.
 
-[02:18:28] Art Bell:  
-Do you think they could? Do you think they could handle that kind of testimony? That kind of reality? Do you think they could handle it?
-
-[02:18:37] Richard Heinberg:  
-I don't expect to be invited anytime soon. I spoke recently with one member of Congress who is actually on the energy and technology subcommittee?
+[02:18:47] Caller 12 (Randall):  
+Okay, is that me?
 
 [02:18:48] Art Bell:  
-Yes, and we could think of them as the hosts of the party, right?
+That's you.
 
-[02:18:52] Richard Heinberg:  
-This individual told me that in private, many of her colleagues are aware of at least some of what I'm talking about now, and but they're really unable to say anything in public because it would be bad for politics. They wouldn't be reelected.
+[02:18:49] Caller 12 (Randall):  
+Okay, this is Randall. I'm a truck driver. I'm calling from Coachella, California.
 
-[02:19:10] Art Bell:  
-Remarkable. All right, east of the Rockies, you're on the air with Richard Heinberg. Hi,
+[02:18:53] Art Bell:  
+Yes, sir.
 
-[02:19:17] Caller 15:  
-Hi. How you doing?
+[02:18:54] Caller 12 (Randall):  
+And since we're talking about oil, I'm a dinosaur. I drive a truck. I'll do 130,000 miles a year. I'm working right now. I pulled off the side of the road so you'd have a good connection on my cell phone here, Art.
 
-[02:19:17] Art Bell:  
-Just great, sir.
+[02:19:06] Art Bell:  
+Thank you.
 
-[02:19:19] Caller 15:  
-The caller two back about that we should just go take over everything and get rid of OPEC and all that.
+[02:19:06] Caller 12 (Randall):  
+I have logged a gazillion miles in the last nine years listening to you, and now, of course, George Noory. I own one car, a 1967 Buick Skylark with a V8, and I've got a bigger V8 sitting in the garage waiting to go in with a Posi-Trac rear end. I love being slammed in the back seat.
 
-[02:19:28] Art Bell:  
-Yes.
-
-[02:19:29] Caller 15:  
-Yeah, that seems to be, you know, the typical kind of muttonhead American idea. You know, people don't realize, you know, yeah, we do need to conserve and everything. But I think a bigger thing is everybody talks about, you know, I mean, what we're in the middle of right now. You know, we're sending over, you know, people, young people, they're dying, and all the money that's wasted. And you know, when this all happened in the '70s, when all of a sudden the squeeze was on and everything, I don't understand. You know, if OPEC or whoever it is, whoever they are over there, if they want to charge us $100 for a barrel of oil, let them charge us $100 for a barrel of oil, but just economically escalate. You know, put the price of all the food that they have to you know import from us over there, just jack the price of that way up, and say, you know, how much of it do you want? We'll take as many barrels as you got.
-
-[02:20:28] Art Bell:  
-All right, Richard. Do we have Richard? Do we then anticipate some sort of food for fuel war?
-
-[02:20:35] Richard Heinberg:  
-Well, that's not outside the range of possibility. What's actually happening right now is that the U.S. adventure in Iraq has alienated, in fact, many of the Arab oil producing nations, and as we spoke about earlier, China is increasing its oil imports dramatically, over 30 percent in one year. So actually, China and the U.S. are in competition for OPEC oil to a much greater degree right now. Actually,
-
-[02:21:10] Art Bell:  
-Richard, wouldn't it scare the neighboring nations to a degree? I mean, it would do a lot of things. Our invasion of Iraq probably has scared the hell out of quite a few countries. There, Syria and Iran come to mind immediately. Shouldn't they? Should they be worried?
-
-[02:21:25] Richard Heinberg:  
-Yes. Although, on the other hand, I think they've seen how the invasion was handled and the incredible ineptitude of many aspects of the invasion and how the U.S. is in a sense mired in place now and really not in any position to invade any more countries. We're having a tough time just handling this one country that we've.
-
-[02:21:54] Art Bell:  
-Well, we are. Yes, we are. Although I have a sort of a theory about that, and it's maybe just grasping at straws, Richard. But my theory is that now that America is in Iraq, literally every terrorist organization from the entire world is probably pouring their assets into Iraq. So in a way, it puts them all in one place where we can do what we're doing. So it's you know a two-edged sword is what I'm saying, and in a sense, perhaps we can have the battleground there, right?
-
-[02:22:32] Richard Heinberg:  
-Well, that was the theory that was put forward by a number of people in the Defense Department, and there's certainly some truth to it. But as we've seen in Spain in the last few weeks, I don't think that Iraq has become the sole focus of international terrorism.
-
-[02:22:50] Art Bell:  
-That's true.
-
-[02:22:51] Richard Heinberg:  
+[02:19:25] Art Bell:  
 Yeah.
 
-[02:22:52] Art Bell:  
-All right, west of the Rockies. Hi, you're on the air with Richard Heinberg.
+[02:19:25] Caller 12 (Randall):  
+Don't drive it very far.
 
-[02:22:56] Caller 16:  
-Good morning, Art.
+[02:19:27] Art Bell:  
+See, we can't give this up. Plus, he's a truck driver. I mean, as a truck driver, when you hear Richard saying the things he's saying, how do you feel about that?
 
-[02:22:57] Art Bell:  
-Good morning.
+[02:19:35] Caller 12 (Randall):  
+Well, I have a feeling, after many years of listening to you, and also just where I'm going, hoping to go spiritually, none of this that he's talking about, and the last caller, I love the guy. You know, the truth of the matter is, he's right. This nation is a nation of addicts of more than one kind. And the bottom line is, without a spiritual awakening, it isn't going to happen unless, and this is my question for you, Richard. Do you believe that the only way this is going to happen is what we've talked about, or I should say you, Art, have talked about, is we're going to have a big reduction in population?
 
-[02:22:58] Caller 16:  
-Good morning, there, Richard.
+[02:20:16] Art Bell:  
+Mm-hmm.
 
-[02:22:59] Richard Heinberg:  
-Yes. Hello.
+[02:20:16] Caller 12 (Randall):  
+Because you alluded to it earlier. You said nature will take care of it. Well, we're not going to stop, you know, and-
 
-[02:23:00] Caller 16:  
-I just want to sum it up in two words here: national security. And the reason being, with their current state of political affairs and their war on terrorism, the you got to think about this for a moment. If we had Joe Schmuckatelli with some type of a free energy system or a real efficient power plant, you got to think about the freedom of mobility and the choke points. We're talking about you have to stop and get fuel. We have to go to the airports. We have to use our waterways. But if you have something that you don't have to stop for fuel, and you could put it in a car that could fly or an airplane, how our world political power is going to, you know, put up these choke points, roadblocks, and stop our freedom of mobility? And I don't see that happening. And besides, even if you have the technology available, you know, to drive a tank round trip from coast to coast, it wouldn't make much difference because the world political power structure, and you know, and the current infrastructure, you know, would cost enormous amount of money. It would take years to put it in the, you know, put it in the infrastructure, and meanwhile, we would rely on the oil to shift the magic bullet to the processing plant to produce something that's more efficient.
+[02:20:25] Art Bell:  
+Well-
 
-[02:24:25] Art Bell:  
-Richard,
+[02:20:26] Caller 12 (Randall):  
+If you look out here right now tonight, there's, you know, hundreds of trucks going into California to deliver.
 
-[02:24:26] Richard Heinberg:  
-I'm not quite sure how to answer that. I think I followed it, but it
+[02:20:32] Art Bell:  
+Yeah.
 
-[02:24:33] Art Bell:  
-Was sort of a, I guess, damned if we do and damned if we don't kind of thing. And if we come up with something to change the infrastructure, is itself going to be
+[02:20:32] Caller 12 (Randall):  
+And there's hundreds of thousands of us doing this job.
 
-[02:24:45] Richard Heinberg:  
-Itself will require
+[02:20:34] Art Bell:  
+Totally.
 
-[02:24:47] Art Bell:  
-So traumatic, so incredibly traumatic, and expensive, and energy consumptive. There, there's probably, well, you know, Richard, in the old days when we had piston aircraft, even now with jet aircraft, really, you have this point when you're crossing the ocean, for example, to Japan, when a little red light comes on in the cockpit and it says point of no return, or it means point of no return, and what that means is, come hell or high water, baby, you just used up over half your fuel. Now you're either you're going on to your destination or you're going into the water, but you're not going home.
+[02:20:35] Caller 12 (Randall):  
+How would you get food?
 
-[02:25:26] Richard Heinberg:  
-Right. Well, we have about half of the oil that nature originally gave us left.
+[02:20:36] Richard Heinberg:  
+That's right.
 
-[02:25:32] Art Bell:  
-Do we really know that scientifically? How the trillion
+[02:20:39] Art Bell:  
+Well, look, first of all, Mother Nature doesn't get angry, she gets even. She just, she evens things out, and I'm afraid, which do you think it'll be? Do you think we will first learn to modify our ways in profound manners, or do you think that nature will foist upon us a balancing act resulting in, you know, two, three billion people less?
 
-[02:25:34] Richard Heinberg:  
-Barrels of oil in the ground.
+[02:21:09] Richard Heinberg:  
+Well, quite frankly, I think it's going to be a combination of the two. I doubt if we are going to make the kinds of drastic efforts that will be needed, short of necessity, and that necessity is probably going to come in some pretty nasty forms. Beyond that, I dread to make more specific predictions, except to say that I think your caller is absolutely right that there's a spiritual dimension to this in that. Well, spirituality has a kind of ethical dimension to it, and I think as we awaken to the fact that we are dependent on a force greater than ourselves, namely the Earth, we will find that the ethical path is a kind of eco ethics where we acknowledge that the Earth is has its own consciousness, its own rhythms, and we are here to serve that rather than it to serve us ultimately.
 
-[02:25:35] Art Bell:  
-We scientifically know that for sure.
+[02:22:26] Art Bell:  
+And you see this kind of transformation taking place among the American people?
 
-[02:25:38] Richard Heinberg:  
-Well, to within a 10 percent margin of error. Now, if that's true, that last trillion barrels of oil is very valuable, and we should be using it for the most important, life-sustaining purposes, rather than just guzzling it down. We should be using it to fund the transition to renewable energies. We should be using it for absolutely essential purposes.
+[02:22:31] Richard Heinberg:  
+Well, as I say, it's going to be a process, and I but I do see hopeful signs. I mean, you know, I'm a college teacher. I have I deal with new crops of students every few months, and you know I don't have to take very long explaining all this stuff to them. They get it right away.
 
-[02:26:03] Art Bell:  
-Yes.
+[02:22:51] Art Bell:  
+Okay, but still, if you were to examine the life that those students of yours are leading right now, would that be consistent with them getting it?
 
-[02:26:04] Richard Heinberg:  
-And that's the kind of thing. Those are the kinds of hard choices we need to be making, triage, in a sense.
+[02:23:04] Richard Heinberg:  
+Well, maybe I'm fortunate in where I live and the students that get attracted to New College. But most of the students that I have, I think, are already on the path. Maybe they're attracted to my program because they already have this sense. But they know that the world is about to change in profound ways, and they want to be out there in front, leading that change rather than having their lives destroyed by it.
 
-[02:26:13] Art Bell:  
-And that's the message. And the party's over, right?
+[02:23:33] Art Bell:  
+Very good. East of the Rockies, you're on the air with Richard Heinberg. Hi.
+
+[02:23:37] Caller 13 (Tom):  
+Hi, this is Tom. I'm Lafayette, Indiana.
+
+[02:23:42] Art Bell:  
+Hey, Tom.
+
+[02:23:42] Caller 13 (Tom):  
+WLS.
+
+[02:23:43] Art Bell:  
+Right.
+
+[02:23:44] Caller 13 (Tom):  
+I just wanted to add to the conversation that just this last week, Ford came out with a new gas-electric hybrid. It's called the Ford Escape, and it's an SUV.
+
+[02:23:59] Art Bell:  
+It's an SUV. Well, let's see. That's what people want. Well, how does it do? Do they have?
+
+[02:24:03] Caller 13 (Tom):  
+Well, they're claiming 60 miles to the gallon.
+
+[02:24:06] Art Bell:  
+Oh, well, that would be serious.
+
+[02:24:07] Caller 13 (Tom):  
+And they also have an Escape that's just plain gas, you know, no hybrid.
+
+[02:24:14] Art Bell:  
+Right.
+
+[02:24:14] Caller 13 (Tom):  
+And they say the hybrid's only like two to three thousand more than the plain gas one.
+
+[02:24:19] Art Bell:  
+That's pretty interesting.
+
+[02:24:20] Caller 13 (Tom):  
+And they're expecting to sell all of them that they can build.
+
+[02:24:24] Art Bell:  
+I bet they will. Now, leave it to Ford. You think that's right, Richard? Have you heard of that?
+
+[02:24:29] Richard Heinberg:  
+You know, I haven't heard this. I knew that they were planning a hybrid SUV, but I hadn't heard the announcement that it had come out. So, well,
+
+[02:24:38] Art Bell:  
+They've got an SUV that'll get 60 miles to the gallon.
+
+[02:24:41] Richard Heinberg:  
+That's true. It's good news.
+
+[02:24:43] Art Bell:  
+They would have a really serious seller. Yep. West of the Rockies, you're on the air with Richard Heinberg. Hi.
+
+[02:24:50] Caller 14 (Elaine):  
+Hi, my name's Elaine. I'm on the Oregon coast.
+
+[02:24:53] Art Bell:  
+Hello, Elaine.
+
+[02:24:54] Caller 14 (Elaine):  
+I wanted to know whatever happened to the Brutalis engine. The Brutalis, Brutalis. It was a Brayton cycle engine, a constant pressure engine.
+
+[02:25:07] Art Bell:  
+And what did this engine do?
+
+[02:25:10] Caller 14 (Elaine):  
+It could burn biomass. Somebody said earlier something about hemp plants, and the designers said, "Well, I wonder if they could finally find a use for kudzu or Scotch broom." Such a good idea.
+
+[02:25:26] Art Bell:  
+Did you have you heard of that, Richard?
+
+[02:25:28] Richard Heinberg:  
+You know, that's something I haven't heard of. There are so many of these things, you know, different energy efficiency devices, different kinds of motors, and so on out there. What we really need, I think, is a blue ribbon commission to look at all of the energy alternatives, everything from nuclear to solar thermal and solar PV, and evaluate all of them across a range of consistent and transparent criteria to see what we should be investing in, because we need to be investing not just a billion here or there, which is what the current administration is doing, but literally hundreds of billions of dollars in this energy transition.
+
+[02:26:12] Art Bell:  
+Have you been asked to testify in front of Congress?
 
 [02:26:16] Richard Heinberg:  
+No, I haven't. I have spoken with local government and also members of the House of Representatives, a couple of senators, but I would like to get the message out as to as high a level as possible.
+
+[02:26:32] Art Bell:  
+Hello there, you're on the air with Art Bell and Richard Heinberg. Good morning. Where are you?
+
+[02:26:41] Caller 15:  
+Hello, Art. Hello. Yes, I'm in Columbus, Ohio.
+
+[02:26:44] Art Bell:  
+Okay, welcome. How are you tonight?
+
+[02:26:46] Caller 15:  
+I'm just fine.
+
+[02:26:47] Art Bell:  
+Welcome to the program.
+
+[02:26:48] Caller 15:  
+Thank you very much. I'm a first time caller. My father and I both listen to your show a lot, and we listen to George. And the reason I'm calling is, back in the '70s, I was about during the gas shortage. I was about 16, 17 years old, and my stepfather he owns some oil wells in West Virginia, and the government at that time and the company-I'm not going to mention it-the oil company that he was selling oil to-they subsidized him at that time to quit pumping oil. And also, I don't know if Richard knows much about that, but also they do the same thing with crops up here in Ohio. They subsidize farmers not to grow corn and that type of thing. Yeah, I know. I know that for a fact too.
+
+[02:27:35] Art Bell:  
+Okay, well that's right, Richard. Do you want to comment on that?
+
+[02:27:38] Richard Heinberg:  
+Yeah, I can't. I have no knowledge of that specific situation.
+
+[02:27:42] Art Bell:  
+Well, they do subsidize farmers to just leave.
+
+[02:27:44] Richard Heinberg:  
+Yeah, oh, definitely with agriculture. But the question about the oil well in West Virginia, I yeah, I don't know about that.
+
+[02:27:53] Art Bell:  
+Right, but gee, Richard, farmers to not grow stuff, you were saying we were already at the peak of agriculture, right?
+
+[02:28:05] Richard Heinberg:  
+Right.
+
+[02:28:06] Art Bell:  
+That doesn't make sense. Why don't you stop the subsidies once you get to peak?
+
+[02:28:10] Richard Heinberg:  
+Right. Well, the problem is with distribution. We actually produce enough food to feed everyone, but the problems of distribution and economics keep it from getting to the people who need it. So it's a complicated situation, and of course there are a lot of marginally producing American oil wells where it actually costs more money to get the oil out of the ground than the oil is actually worth.
+
+[02:28:46] Art Bell:  
+So in other words, they will begin to pump that oil at some certain price. All of a sudden, it's going to be magically profitable for them to bring it up.
+
+[02:28:55] Richard Heinberg:  
+Right. Right. But then we're talking about very expensive oil.
+
+[02:28:59] Art Bell:  
+How expensive? In other words, if there's a capped well down in Texas or Oklahoma somewhere right now,
+
+[02:29:04] Richard Heinberg:  
+Right.
+
+[02:29:05] Art Bell:  
+When do you expect they'll rip the cap off?
+
+[02:29:08] Richard Heinberg:  
+Well, it depends on the particular well. Now, you know, maybe when oil gets up to $40 a gallon, well, that's or $40 a barrel rather, that might be the trigger that would enable that particular well to be produced. But we may be talking about a well that would only produce you know five, ten, twenty barrels a day. You know there are a lot, thousands, literally thousands of wells in the U.S. that only produce a few barrels a day.
+
+[02:29:37] Art Bell:  
+Boy, I'll tell you, Richard, your message is pretty chilling. It really is. I mean, when you begin to consider the implications for not just this country but the whole world.
+
+[02:29:50] Richard Heinberg:  
+I mean it to be. You know, I'm not a morose, gloomy character myself. It's this is not something genetic or personality. It's.
+
+[02:29:59] Art Bell:  
+I've got that.
+
+[02:30:00] Richard Heinberg:  
+This is the information that we need to hear.
+
+[02:30:02] Art Bell:  
+Yeah, I think that I've got that. Richard Heinberg is my guest, and I think I do have it. The Party's Over. His book, you might want to read it: Oil, War and the Fate of Industrial Societies. Us. From the high desert. In the middle of the night. You're listening to Coast to Coast AM.
+
+[02:31:52] Ross Mitchell:  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+
+[02:32:34] Art Bell:  
+All good things eventually have to end. That's what the party's over is all about. It's not going to be a very popular message, but if you've been listening carefully this morning, it's a well. What is it? It's chilling reality. Well, it's funny you do a show about oil, but you end up talking really about everything else. And I guess that is inevitable since the message here is it's over, and if it's not over today, it's over. In the next few years, it begins to get seriously over. We're running out. That's all there is to it. So you end up talking about a lot of other things. Geothermal, Richard. Geothermal. Is there anything? Is how much substance is there in you know pursuing that angle?
+
+[02:33:32] Richard Heinberg:  
+Well, I live near one of the country's biggest geothermal stations, The Geysers here in Northern California, and it's it supplies a certain percentage of California electricity. It's not a large percentage. It's down in the single digits. I'm not quite sure what the exact number is. Geothermal is site-specific. There are only certain places that have the resource, and then it's actually not renewable, unfortunately, because once you sink the pipe down and get that hot water up and take the heat out of water to turn turbines and generate electricity, well, that resource of hot underground water tends to deplete over time, and most geothermal sites are exhausted within a matter of a few decades.
+
+[02:34:28] Art Bell:  
+Ah, let me get your opinion on this. We have well several currently at least viable technologies, including the sun and conversion of that energy. People have had thoughts about putting up satellites and capturing energy in space at a much larger efficiency, and then transmitting it to Earth with microwaves. What else is with the wind? Certainly, in fact, the wind I understand is actually per kilowatt the cheapest right now. Where should we be going, Richard?
+
+[02:35:08] Richard Heinberg:  
+Well, wind is a good investment. There's no doubt about it. As you say, it is relatively inexpensive, and it can be brought online quite quickly. Unlike nuclear, for example, nuclear power plants take a long time to design and install, and they're very expensive. Whereas wind turbines can go up quite rapidly, I think that's where we should be putting most of our investment right now. But there's no single silver bullet. There's no one size fits all for our national energy policy in the future. We're going to have to explore a whole range of alternatives, and all of them together are not going to be able to supply the same kind of continually growing cheap energy supply that we've become used to. So we'll have to change the way we use energy and use it much more efficiently and miserly.
+
+[02:36:01] Art Bell:  
+And our lifestyles will have to change.
+
+[02:36:04] Richard Heinberg:  
+That's true.
+
+[02:36:05] Art Bell:  
+Quite quickly.
+
+[02:36:06] Richard Heinberg:  
+Yeah, we'll have to move producers and consumers closer together. All of this business of you know driving an hour or two every day to go into and from work or to stores to shop and so on, that is going to have to change. And we're also going to have to find ways to do with fewer personal cars. I mean, the idea of car co-ops is, I think, a good one. And also building more public transportation infrastructure, the way they have in Europe. In many ways, I think the Europeans are much better positioned to handle the energy crunch than we are in the U.S.
+
+[02:36:45] Art Bell:  
+You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth. Yeah. I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for party be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
+
+[02:37:14] Richard Heinberg:  
+Yeah.
+
+[02:37:15] Art Bell:  
+Yikes. I mean, that's a future most Americans just can't even imagine.
+
+[02:37:21] Richard Heinberg:  
+I agree, and it's taken me a while to get used to the idea too, and I'm certainly not looking forward to the kinds of changes in the economy and otherwise that could be very disruptive in the next few years. I would like to be proven wrong in a lot of what I'm saying, but
+
+[02:37:41] Art Bell:  
+I hope you are. I have a nagging suspicion that you're not. First time caller line, you're on the air with Richard Heinberg. Hi,
+
+[02:37:50] Caller 16:  
+How you doing? I'll tell you, you know, I'm calling from Glen Mills, Pennsylvania, and I started listening to you in '96 when I went to Vegas, and I've been listening ever since. You're doing a great job.
+
+[02:38:01] Art Bell:  
+Thank you.
+
+[02:38:01] Caller 16:  
+I think we ought to invade Rory over there. They're playing us for a sucker. We are.
+
+[02:38:07] Art Bell:  
+I'm sorry. We invade what?
+
+[02:38:09] Caller 16:  
+Invade OPEC. Make OPEC a memory. Take it over. They're playing us for a sucker.
+
+[02:38:15] Art Bell:  
+You mean take over the OPEC nations?
+
+[02:38:18] Caller 16:  
+Take over the whole thing.
+
+[02:38:19] Art Bell:  
+The whole thing. Everywhere where there's oil.
+
+[02:38:22] Caller 16:  
+Well, basically most of it, you know, major parts.
+
+[02:38:24] Art Bell:  
+Take it. Yeah.
+
+[02:38:25] Caller 16:  
+Yeah, go over. I mean, we're already over there. Yeah, and we're done with Iraq, basically. I mean, we're just
+
+[02:38:31] Art Bell:  
+Move on to Syria. Move on to Syria, Iran.
+
+[02:38:34] Caller 16:  
+I would say do it because they're starting it. They're playing around with us, and they're playing around with the whole world economy. So I think we have a right to do it.
+
+[02:38:42] Art Bell:  
+Okay, I appreciate your point of view. And hey, Richard, you know what? There's going to be a lot of guys out there like him.
+
+[02:38:50] Richard Heinberg:  
+Yeah, I think actually that's pretty close to the game plan. But you know, here we might learn a little lesson from history. There was a big empire around a couple of thousand years ago that also had its military garrisoned in far off countries and was dependent on resources from far away and
+
+[02:39:15] Art Bell:  
+Would that be the one where the sun never set on it?
+
+[02:39:17] Richard Heinberg:  
+Yeah, well, the Roman Empire is what I'm thinking.
+
+[02:39:20] Art Bell:  
+Oh, we could go back even further.
+
+[02:39:21] Richard Heinberg:  
+Yeah, even further. And the tendency of empires was to collapse because they after a while they start spending more on garrisoning their colonial troops than they're spending on infrastructure at home. I think that's what's happening with the U.S. right now. We're actually starting to spend more on keeping our military going abroad, keeping the resource flows going, than we are on our people and their needs. And that's when a society reaches that point. I think it's a dangerous situation.
+
+[02:39:55] Art Bell:  
+Wildcard line. You're on the air with Richard Heinberg. Good morning.
+
+[02:40:00] Caller 17:  
+Good morning, Art. Hi, Richard. It's a pleasure to be on.
+
+[02:40:05] Richard Heinberg:  
+Good.
+
+[02:40:07] Caller 17:  
+Getting back into the old days in the Industrial Revolution, there was a fellow that invented a machine that was unlike the cotton gin, separating cotton, et cetera, et cetera. What that did to that industry. He invented a machine that separated the fibers from hemp.
+
+[02:40:31] Art Bell:  
+Oh yes.
+
+[02:40:31] Caller 17:  
+And hemp being the fastest renewable biomass plant on the planet.
+
+[02:40:41] Art Bell:  
+All right, you can stop right there. He's right, Richard. Hemp is a remarkable resource that we have turned our backs on largely in the United States. I read in the Wall Street Journal, Richard, that it would be some incredible number of like $500 billion it could contribute to our economy.
+
+[02:41:03] Richard Heinberg:  
+Right. Well, here in Northern California, where I live, it's already the biggest cash crop.
+
+[02:41:08] Art Bell:  
+Well, yeah, I know.
+
+[02:41:10] Richard Heinberg:  
+But that's an aside, really. What your caller is saying is absolutely true. Hemp as an industrial crop. Forget about the mind altering attributes of certain strains of the species.
+
+[02:41:25] Art Bell:  
+Right.
+
+[02:41:26] Richard Heinberg:  
+As an industrial crop, it's we're crazy not to be taking advantage of it. There are other sources of biomass. Switchgrass actually has been experimented with. Switchgrass, of course, is legal to grow, and could be a very effective crop for growing biomass for energy purposes.
+
+[02:41:48] Art Bell:  
+Seems like you ought to testify in front of Congress. That's what I think, Richard.
+
+[02:41:52] Richard Heinberg:  
+Well, I.
+
+[02:41:54] Art Bell:  
+Do you think they could? Do you think they could handle that kind of testimony? That kind of reality? Do you think they could handle it?
+
+[02:42:03] Richard Heinberg:  
+I don't expect to be invited anytime soon. I spoke recently with one member of Congress who is actually on the energy and technology subcommittee?
+
+[02:42:14] Art Bell:  
+Yes, and we could think of them as the hosts of the party, right?
+
+[02:42:18] Richard Heinberg:  
+This individual told me that in private, many of her colleagues are aware of at least some of what I'm talking about now, and but they're really unable to say anything in public because it would be bad for politics. They wouldn't be reelected.
+
+[02:42:36] Art Bell:  
+Remarkable. All right, east of the Rockies, you're on the air with Richard Heinberg. Hi,
+
+[02:42:43] Caller 18:  
+Hi. How you doing?
+
+[02:42:43] Art Bell:  
+Just great, sir.
+
+[02:42:45] Caller 18:  
+The caller two back about that we should just go take over everything and get rid of OPEC and all that.
+
+[02:42:54] Art Bell:  
+Yes.
+
+[02:42:55] Caller 18:  
+Yeah, that seems to be, you know, the typical kind of muttonhead American idea. You know, people don't realize, you know, yeah, we do need to conserve and everything. But I think a bigger thing is everybody talks about, you know, I mean, what we're in the middle of right now. You know, we're sending over, you know, people, young people, they're dying, and all the money that's wasted. And you know, when this all happened in the '70s, when all of a sudden the squeeze was on and everything, I don't understand. You know, if OPEC or whoever it is, whoever they are over there, if they want to charge us $100 for a barrel of oil, let them charge us $100 for a barrel of oil, but just economically escalate. You know, put the price of all the food that they have to you know import from us over there, just jack the price of that way up, and say, you know, how much of it do you want? We'll take as many barrels as you got.
+
+[02:43:54] Art Bell:  
+All right, Richard. Do we have Richard? Do we then anticipate some sort of food for fuel war?
+
+[02:44:01] Richard Heinberg:  
+Well, that's not outside the range of possibility. What's actually happening right now is that the U.S. adventure in Iraq has alienated, in fact, many of the Arab oil producing nations, and as we spoke about earlier, China is increasing its oil imports dramatically, over 30 percent in one year. So actually, China and the U.S. are in competition for OPEC oil to a much greater degree right now. Actually,
+
+[02:44:36] Art Bell:  
+Richard, wouldn't it scare the neighboring nations to a degree? I mean, it would do a lot of things. Our invasion of Iraq probably has scared the hell out of quite a few countries. There, Syria and Iran come to mind immediately. Shouldn't they? Should they be worried?
+
+[02:44:51] Richard Heinberg:  
+Yes. Although, on the other hand, I think they've seen how the invasion was handled and the incredible ineptitude of many aspects of the invasion and how the U.S. is in a sense mired in place now and really not in any position to invade any more countries. We're having a tough time just handling this one country that we've.
+
+[02:45:20] Art Bell:  
+Well, we are. Yes, we are. Although I have a sort of a theory about that, and it's maybe just grasping at straws, Richard. But my theory is that now that America is in Iraq, literally every terrorist organization from the entire world is probably pouring their assets into Iraq. So in a way, it puts them all in one place where we can do what we're doing. So it's you know a two-edged sword is what I'm saying, and in a sense, perhaps we can have the battleground there, right?
+
+[02:45:58] Richard Heinberg:  
+Well, that was the theory that was put forward by a number of people in the Defense Department, and there's certainly some truth to it. But as we've seen in Spain in the last few weeks, I don't think that Iraq has become the sole focus of international terrorism.
+
+[02:46:16] Art Bell:  
+That's true.
+
+[02:46:17] Richard Heinberg:  
+Yeah.
+
+[02:46:18] Art Bell:  
+All right, west of the Rockies. Hi, you're on the air with Richard Heinberg.
+
+[02:46:22] Caller 19:  
+Good morning, Art.
+
+[02:46:23] Art Bell:  
+Good morning.
+
+[02:46:24] Caller 19:  
+Good morning, there, Richard.
+
+[02:46:25] Richard Heinberg:  
+Yes. Hello.
+
+[02:46:26] Caller 19:  
+I just want to sum it up in two words here: national security. And the reason being, with their current state of political affairs and their war on terrorism, the you got to think about this for a moment. If we had Joe Schmuckatelli with some type of a free energy system or a real efficient power plant, you got to think about the freedom of mobility and the choke points. We're talking about you have to stop and get fuel. We have to go to the airports. We have to use our waterways. But if you have something that you don't have to stop for fuel, and you could put it in a car that could fly or an airplane, how our world political power is going to, you know, put up these choke points, roadblocks, and stop our freedom of mobility? And I don't see that happening. And besides, even if you have the technology available, you know, to drive a tank round trip from coast to coast, it wouldn't make much difference because the world political power structure, and you know, and the current infrastructure, you know, would cost enormous amount of money. It would take years to put it in the, you know, put it in the infrastructure, and meanwhile, we would rely on the oil to shift the magic bullet to the processing plant to produce something that's more efficient.
+
+[02:47:51] Art Bell:  
+Richard,
+
+[02:47:52] Richard Heinberg:  
+I'm not quite sure how to answer that. I think I followed it, but it
+
+[02:47:59] Art Bell:  
+Was sort of a, I guess, damned if we do and damned if we don't kind of thing. And if we come up with something to change the infrastructure, is itself going to be
+
+[02:48:11] Richard Heinberg:  
+Itself will require
+
+[02:48:13] Art Bell:  
+So traumatic, so incredibly traumatic, and expensive, and energy consumptive. There, there's probably, well, you know, Richard, in the old days when we had piston aircraft, even now with jet aircraft, really, you have this point when you're crossing the ocean, for example, to Japan, when a little red light comes on in the cockpit and it says point of no return, or it means point of no return, and what that means is, come hell or high water, baby, you just used up over half your fuel. Now you're either you're going on to your destination or you're going into the water, but you're not going home.
+
+[02:48:52] Richard Heinberg:  
+Right. Well, we have about half of the oil that nature originally gave us left.
+
+[02:48:58] Art Bell:  
+Do we really know that scientifically? How the trillion
+
+[02:49:00] Richard Heinberg:  
+Barrels of oil in the ground.
+
+[02:49:01] Art Bell:  
+We scientifically know that for sure.
+
+[02:49:04] Richard Heinberg:  
+Well, to within a 10 percent margin of error. Now, if that's true, that last trillion barrels of oil is very valuable, and we should be using it for the most important, life-sustaining purposes, rather than just guzzling it down. We should be using it to fund the transition to renewable energies. We should be using it for absolutely essential purposes.
+
+[02:49:29] Art Bell:  
+Yes.
+
+[02:49:30] Richard Heinberg:  
+And that's the kind of thing. Those are the kinds of hard choices we need to be making, triage, in a sense.
+
+[02:49:39] Art Bell:  
+And that's the message. And the party's over, right?
+
+[02:49:42] Richard Heinberg:  
 Yeah,
 
-[02:26:16] Art Bell:  
+[02:49:42] Art Bell:  
 People can get this on Amazon, places like
 
-[02:26:18] Richard Heinberg:  
+[02:49:44] Richard Heinberg:  
 Oh, absolutely, yeah. In the book, I try to inform the reader just how important oil is to our way of life, and give the scientific arguments for why oil is about to peak in production, and then discuss all the various alternatives from nuclear to solar and wind, and then this in the final chapter talk about the choices that people can make in their individual lives. By the way, we have
 
-[02:26:42] Art Bell:  
+[02:50:08] Art Bell:  
 Such a short, so it's going to be a great book. Grab it up, folks. Just very quickly, the nuclear option. What is your position on that?
 
-[02:26:51] Richard Heinberg:  
+[02:50:17] Richard Heinberg:  
 Well, there are a number of problems with nuclear power. Of course, the safety issue, and also the possible source of weapons and terrorism.
 
-[02:27:04] Art Bell:  
+[02:50:30] Art Bell:  
 Yes, but all that being said, is it viable?
 
-[02:27:06] Richard Heinberg:  
+[02:50:32] Richard Heinberg:  
 As a source of energy, it's it is viable. There's something called energy return on energy investment or energy profit ratio. It takes energy to get energy, and with nuclear power, historically, when you add up all the energy required to build a nuclear plant, operate it, process the fuel, and then decommission the plant at the end of its cycle, it's actually not producing a very high energy profit.
 
-[02:27:32] Art Bell:  
+[02:50:58] Art Bell:  
 I really want to thank you for coming on the air with me tonight, and I think what you said here tonight should be said in front of Congress or the Senate or something. Thank you, Richard.
 
-[02:27:41] Richard Heinberg:  
+[02:51:07] Richard Heinberg:  
 Well, thank you, Art. It's been a pleasure speaking with you and your listeners.
 
-[02:27:45] Art Bell:  
+[02:51:11] Art Bell:  
 Night. There you have it, and I really mean that too. What he just said should be required listening in Congress, in the Senate. Some committee is going to call this man and let him tell the truth, and let them digest this information and see if they really want to do anything about it. Because I know a lot of you do. That's it for the weekend. That's all there is. I've got to go. This is Art Bell from the High Desert in the middle of the night. As always, good night.
