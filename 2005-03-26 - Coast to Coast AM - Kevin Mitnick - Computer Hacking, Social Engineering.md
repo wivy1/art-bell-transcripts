@@ -968,7 +968,7 @@ Hands the receptionist the five dollar bill and says, " Excuse me, miss, I found
 Yes.
 
 [01:22:00] Kevin Mitnick:  
-[passage omitted]
+[passage omitted] So she's thinking about it, and she goes, "Well, sure, I can trust this person." [passage omitted]
 
 [01:22:33] Unknown Speaker 8:  
 [passage omitted]

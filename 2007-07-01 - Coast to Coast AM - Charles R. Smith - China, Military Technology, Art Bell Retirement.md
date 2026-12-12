@@ -368,7 +368,7 @@ The original fuel-air munition, yes, it was something on the order of six to sev
 Right.
 
 [00:44:49] Charles R. Smith:  
-This the BLU unit, better also known as Big Blue, [passage omitted] Well, the fuel air munition has actually been improved with electronics and miniaturized into the form form of a hand portable type of system, very similar to an RPG seven. [passage omitted]
+This the BLU unit, better also known as Big Blue, [passage omitted] and of course it was an extremely large explosive. Well, the fuel air munition has actually been improved with electronics and miniaturized into the form form of a hand portable type of system, very similar to an RPG seven. [passage omitted]
 
 [00:45:45] Art Bell:  
 Wow. Why are the Chinese doing this? In other words, I guess I'm asking what their motives are: political motives? Are they economic motives? Why would they want to upset us, as in the U.S. or the West, by selling to the Taliban?
@@ -977,7 +977,7 @@ And it worked. Now, of course, this was early 1942. Yehudi was actually mounted 
 Okay, what about now? I mean, this is a lot of years later. What do you know about the technology now?
 
 [01:41:44] Charles R. Smith:  
-Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. [passage omitted]
+Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. [passage omitted] You would actually see something - pretty much a lighted or outlined version. [passage omitted]
 
 [01:42:28] Art Bell:  
 So they are there, but there are invisible, virtually invisible aircraft. You're saying from a thousand feet up?
@@ -1037,7 +1037,7 @@ Well, the same thing applies even right down at the battlefield level now, where
 Yeah, somebody can literally sit in the mainland U.S. with a what amounts to a fancy joystick and and fight a war. What kind of weapon is the U.S. developing that can strike anywhere on Earth? You say in thirty minutes.
 
 [01:46:38] Charles R. Smith:  
-Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. [passage omitted] And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. [passage omitted]
+Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. [passage omitted] And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. [passage omitted] Let's say Osama is - we found him in his tunnel in Afghanistan. [passage omitted]
 
 [01:48:33] Art Bell:  
 Right. It is a very interesting concept. One question: How do we? How do we assure other countries around the world that you know what we're obviously launching in an ICBM trajectory is not a nuclear weapon aimed at them.
@@ -1346,7 +1346,7 @@ Well, after listening and all this talk about missiles, I don't really think tha
 That's right.
 
 [02:18:59] Unknown Speaker 3:  
-[passage omitted]
+[passage omitted] and nobody would know where it came from.
 
 [02:19:20] Caller 17 (Phil):  
 So who do you retaliate against? So the the threat of of mutually assured destruction isn't there because we don't have the other end.

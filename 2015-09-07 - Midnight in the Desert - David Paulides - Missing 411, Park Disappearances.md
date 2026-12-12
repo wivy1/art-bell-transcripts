@@ -791,7 +791,7 @@ Are they? I'm sorry.
 The two friends. Did they say anything?
 
 [01:23:37] Caller 1 (Debbie):  
-No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like [passage omitted] That you know, I mean, nobody gives a darn over there. What happens?
+No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like [passage omitted] These people don't do their jobs. [passage omitted] That you know, I mean, nobody gives a darn over there. What happens?
 
 [01:24:20] Art Bell:  
 Okay, David.
@@ -898,13 +898,13 @@ It's irrelevant.
 [01:33:09] Art Bell:  
 Yeah, I I do understand, and it sounds to me as though your guess would be somewhere in the paranormal world. And if I were you, I also wouldn't want to make it. So I guess we wait for evidence, but with the paranormal. Anyway, good. There's a lot of calls for you. Obviously, you know everything's filling up. People want to know about this. I, as I said earlier, it's every parent's nightmare, and hearing these things, I don't think it's going to, despite what you said about carrying a gun, location device. I don't think it's going to encourage people to go into the national parks. and I can't imagine the national park people are at all happy with you. So let's keep taking calls. Hello there, you're on the air with David.
 
-[01:33:57] Caller 4:  
+[01:33:57] Caller 4 (Dean):  
 Hello.
 
 [01:33:58] Art Bell:  
 Hello.
 
-[01:33:59] Caller 4:  
+[01:33:59] Caller 4 (Dean):  
 Yes, hello. This is Dean. First off, I want to start off. There's so many interesting questions I want to ask. David, I'm a USF alumnus also, and I know that the Jesuits and their colleges train us to be fact finders, a and b, to to give service to our fellow human beings. So I thank you for doing this, even if you are writing books. I would like to get to the bottom of this. I in 1980 was in Big Sur area, hiking with American Indian friend of mine. We were about twelve miles back on a very narrow trail that you know way down into God knows what in a canyon on one side and way up very steep, very bushy. There was some kind of a spring twelve miles in. Anyhow, we became separated. I told him for an Indian, he sure didn't walk very fast, but I I went ahead and you know I did break the law because during that period we had the zebra killings going on in the San Francisco area, and I did have a twenty-two pistol with me, and he did also have a firearm. We weren't there to cause any havoc. We were only to shoot them if we got into trouble, and you know, I know people shouldn't be doing this, [passage omitted] Maybe it does help you. But when I came to one part of the trail before dark, as I was headed back out toward the highway one, I did get a really strange feeling. And I'm not someone who I identify as psychic or anything. A very odd feeling as I went into a bend that was very dark, and just something told me something was watching me or someone. And I moved very quickly to get out of there. Anyhow, back after dark, when my friend came into camp, I happened to mention that, and he said that he was in the same area. And being a Native American, he thought perhaps an animal was watching us. But I can say that when I brought this topic up to some teenagers that I work with, because sometimes I will talk about the UFO stuff that my community into, I was shocked where a young man about 16 talked about where it had happened to him recently when he was a little kid a few years back, where he was in a park, he went missing, and they found him the next day, and he said he didn't know where he was. He said I don't know what happened to me. So there's something creepy going on when people will admit to it, and I don't know what what the answer is. But it you know you say you don't want people to break the law, but I'm telling you, next time I go in camp and I'm bringing a pistol with me.
 
 [01:36:43] Art Bell:  
@@ -952,19 +952,19 @@ Correct.
 [01:41:30] Art Bell:  
 All right. Hi, you're on the air with David. Hello.
 
-[01:41:35] Caller 6:  
+[01:41:35] Caller 6 (Justin):  
 Yes, sir.
 
 [01:41:36] Art Bell:  
 Go ahead.
 
-[01:41:36] Caller 6:  
+[01:41:36] Caller 6 (Justin):  
 Yes, sir. Sir, my name is Justin. I am a sheriff's deputy detective with local sheriff's office in Florida.
 
 [01:41:46] Art Bell:  
 Okay.
 
-[01:41:46] Caller 6:  
+[01:41:46] Caller 6 (Justin):  
 And we special. I specialize in agricultural rural crimes, and I represent an organization that is made up of agricultural detectives all over the state of Florida. We get together and we meet and do training once a month. Then once a year, we do a big seminar, and I've been trying to hold Mr. Paulides, and I'd like to know if he'd be willing to come in and teach our guys about this. I mean, these are the kind of guys that if a missing child or missing person happens, we're on scene and we're involved. They'll bring us in from other counties. We'll bring in the four wheelers, the swamp buggies, the airboats, and we're also the kind of guys that we can take a case that started out as a missing person, and if we notice all the signs that there's something up, this is more serious. We can decide, hey, this is now a crime scene. Don't touch the body. Bring in the technicians. We're going to turn this into a crime scene now.
 
 [01:42:37] Art Bell:  
@@ -976,7 +976,7 @@ Well, in the past, I made a presentation in front of the largest search and resc
 [01:43:14] Art Bell:  
 Okay. All right, caller, give give that a try.
 
-[01:43:18] Caller 6:  
+[01:43:18] Caller 6 (Justin):  
 I had sent several emails through that and never got a response.
 
 [01:43:22] Art Bell:  
@@ -1195,7 +1195,7 @@ Exactly. And thank you both. I'll take it off the air.
 [02:05:59] Art Bell:  
 All right. I don't know that there was a question there to answer, but there are, there certainly are places that don't feel right. As a parent, you know about them when when you come up against them. On the phone, you're on the air with David. Hi.
 
-[02:06:14] Caller 11:  
+[02:06:14] Caller 11 (Ray):  
 Hi, Art. This is Ray in Citrus Heights. I have two questions, and I'll take the answers off the air. All right. Number one, I want the an approximation of the ratio of male to female abductions from the national parks and forests. And number two, I know why he won't answer as to a hypothesis, but what I would like to know is why he thinks the feds are being so secretive about this incident, these incidents. And I'll take my answers off the air. Thank you.
 
 [02:06:41] Art Bell:  
@@ -1219,13 +1219,13 @@ And but the circumstances and the clustering effect in Manchester again match th
 [02:08:45] Art Bell:  
 All right, on the phone. You're on the air with David. Hi. Hello. Okay, I can't hear you. We'll go to the next one. Hi.
 
-[02:08:55] Caller 12:  
+[02:08:55] Caller 12 (Tom):  
 Hey, Art. It's Tom for Florida.
 
 [02:08:56] Art Bell:  
 Hi, Tom.
 
-[02:08:57] Caller 12:  
+[02:08:57] Caller 12 (Tom):  
 Yeah, I just wanted to state that I firmly believe that the government knows what's going on. I think that they are possibly because it's taking place in national parks. It possibly could be connected with underground bases, as that's where they're taking the victims and possibly using them for scientific studies. And that's not even throwing out the possibility of the the possible treaty they have with the beings to allow that to happen at a certain percentage.
 
 [02:09:24] Art Bell:  
@@ -1285,13 +1285,13 @@ Yeah,
 [02:11:53] Art Bell:  
 Wow. All right, caller, thank you very much, and I appreciate the quality, by the way, of all the callers. it really has been astoundingly good. Let's, I guess, go to another phone call. Hi, you're on the air with David.
 
-[02:12:09] Caller 14:  
+[02:12:09] Caller 14 (Ryan):  
 Yes, hello, Art and David. I just want to real quick comment, Art. You and Richard C's show is the best five hours of any type of programming out there.
 
 [02:12:19] Art Bell:  
 Thank you.
 
-[02:12:20] Caller 14:  
+[02:12:20] Caller 14 (Ryan):  
 And you're welcome, sir. And I was just a couple quick questions with David. Has he? This is Ryan in the Sonoran Desert, by the way, Buckeye, Arizona. Has David looked into or had anybody come forward from Native American reservations or areas where people got missing around certain sites? And because there's a lot of Information out there and books written about wormholes and portals and some of these locations are very sacred, like the Grand Canyon for the Hopi. The second question, real quick, is: Remote viewers have any come forward to help you out, either privately, or have you reached out to them and have you got any results back? And I take you into the area. Thank you, Art.
 
 [02:13:09] Art Bell:  

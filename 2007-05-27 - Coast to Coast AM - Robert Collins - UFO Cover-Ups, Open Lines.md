@@ -237,7 +237,7 @@ Three quick things you were mentioning about things dying in the ocean. The Book
 Right.
 
 [00:24:32] Caller 6 (Gary):  
-Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war.[passage omitted]
+Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. [passage omitted]
 
 [00:25:15] Art Bell:  
 And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now. Kill
@@ -249,7 +249,7 @@ Them when they try to come in.
 That'd be good too, I suppose.
 
 [00:25:39] Caller 6 (Gary):  
-[passage omitted] You cut off the head of the snake.
+[passage omitted] There's signs posted, "Deadly force unless you use the designated border crossings." You cut off the head of the snake.
 
 [00:25:52] Art Bell:  
 How do you feel about applying the same kind of security to our own borders?

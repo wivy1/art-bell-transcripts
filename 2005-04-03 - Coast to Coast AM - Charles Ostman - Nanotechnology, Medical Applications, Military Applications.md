@@ -1260,7 +1260,7 @@ Maybe not the whole aircraft, but certain key components. If you knew what chemi
 Well, it wouldn't take many key components to.
 
 [01:34:42] Charles Ostman:  
-That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. [passage omitted]
+That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials [passage omitted]
 
 [01:34:55] Art Bell:  
 Of thing. Of course.
@@ -1398,7 +1398,7 @@ First? From proteomic targeting is the other one. What is that? Okay. Well, this
 For example,
 
 [01:42:04] Charles Ostman:  
-[passage omitted]
+[passage omitted] And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
 
 [01:42:28] Art Bell:  
 Right?
@@ -1413,13 +1413,10 @@ And
 In fact go into that cell and only affect one part of the cell, and then do something that's interesting. This is a huge medical breakthrough. This could completely revolutionize healthcare as we know it to be.
 
 [01:43:14] Art Bell:  
-All right,
-
-[01:43:14] Unknown Speaker 24:  
-Weaponize.
+All right, weaponize.
 
 [01:43:15] Charles Ostman:  
-The flip side, the flip side is if you weaponize this, [passage omitted]
+The flip side, the flip side is if you weaponize this, and you said, "I don't like people of, I don't know, Arab descent or African origin or something, whatever." I mean, you could just pick a racial proclivity that you don't like,
 
 [01:43:27] Art Bell:  
 Yes,

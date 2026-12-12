@@ -1765,79 +1765,79 @@ No, I keep archives of all the projects, and then we we my team and I, especiall
 [02:04:01] Art Bell:  
 All right, first time caller line, you're on the air with Major Ed Dames. Good morning.
 
-[02:04:05] Caller 20:  
+[02:04:05] Caller 20 (Bobblehead):  
 Good morning. How are you?
 
 [02:04:06] Art Bell:  
 Fine.
 
-[02:04:07] Caller 20:  
+[02:04:07] Caller 20 (Bobblehead):  
 My name's Bobblehead from Downingtown,
 
 [02:04:09] Art Bell:  
 Okay,
 
-[02:04:09] Caller 20:  
+[02:04:09] Caller 20 (Bobblehead):  
 Pennsylvania.
 
 [02:04:10] Art Bell:  
 Yes, sir.
 
-[02:04:11] Caller 20:  
+[02:04:11] Caller 20 (Bobblehead):  
 Yeah, I had a question about for to for this guy. I I don't know if I really like him. He won't he won't tell us how exactly it works, and if it's a spiritual thing.
 
 [02:04:23] Edward A. Dames:  
 It's okay that you don't like me. That's that's fine. It's not a spiritual thing. I'm telling you over and over again, there is nothing spiritual about remote viewing. It is a mind tool, as much as learning mathematics or number theory or something else like that. Period. Spiritual stuff is is that's what you when you you can't I can't tell you about spiritual stuff because when you deal with the spirit, there are no words. There's no way to communicate. There's thoughts. There is no way to communicate spiritual experiences to another human being because spiritual experiences are not in the mind.
 
-[02:04:55] Caller 20:  
+[02:04:55] Caller 20 (Bobblehead):  
 I don't know. I mean, how do you know that?
 
 [02:05:00] Edward A. Dames:  
 Try it. Try you. You tell me about your experiences and try to get me to to understand that because you can't understand it.
 
-[02:05:08] Caller 20:  
+[02:05:08] Caller 20 (Bobblehead):  
 Oh, I've definitely had a lot of experience, and it's not
 
 [02:05:12] Art Bell:  
 Yeah. But make him make him make him understand it. Is what he's saying.
 
-[02:05:15] Caller 20:  
+[02:05:15] Caller 20 (Bobblehead):  
 Okay. Well, over the last year, you know, I had an instance where I stayed in a graveyard for four days without sleeping or eating, and I was in touch with a lot of spirits.
 
 [02:05:27] Art Bell:  
 Well, I bet you were. You're probably hallucinating your tail end off by the third day.
 
-[02:05:32] Caller 20:  
+[02:05:32] Caller 20 (Bobblehead):  
 No, I'm not. I spent I spent a week and a half in a mental hospital too.
 
 [02:05:36] Art Bell:  
 Uh huh.
 
-[02:05:37] Caller 20:  
+[02:05:37] Caller 20 (Bobblehead):  
 It was over Christmas.
 
 [02:05:38] Art Bell:  
 I rest my case.
 
-[02:05:39] Caller 20:  
+[02:05:39] Caller 20 (Bobblehead):  
 Well, now there's nothing wrong with me.
 
 [02:05:41] Art Bell:  
 I well.
 
-[02:05:42] Caller 20:  
+[02:05:42] Caller 20 (Bobblehead):  
 I mean, I'm perfectly normal.
 
 [02:05:44] Art Bell:  
 Well, then why spend all that time in a mental hospital?
 
-[02:05:47] Caller 20:  
+[02:05:47] Caller 20 (Bobblehead):  
 Well, because my parents wanted to make sure I was all right. Well,
 
 [02:05:50] Art Bell:  
 Then so they were concerned.
 
-[02:05:51] Caller 20:  
+[02:05:51] Caller 20 (Bobblehead):  
 Well, yeah, they were concerned because I was over over Christmas holiday. I wasn't home. I I went from work, and I ended up staying there. But actually, there's a story behind that.
 
 [02:06:02] Art Bell:  
@@ -1883,7 +1883,7 @@ Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time
 Yes,
 
 [02:07:53] Edward A. Dames:  
-And that was not the case. It was a conspiracy. [passage omitted] And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would would take out the president of the United States. I was extremely upset.
+And that was not the case. It was a conspiracy. [passage omitted] and went through his Adam's apple. And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would would take out the president of the United States. I was extremely upset.
 
 [02:08:15] Art Bell:  
 Yeah, I know it's hard to swallow, isn't it?

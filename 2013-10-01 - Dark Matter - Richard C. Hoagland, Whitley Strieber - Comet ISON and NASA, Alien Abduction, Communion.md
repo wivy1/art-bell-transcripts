@@ -1248,7 +1248,7 @@ In May of 1989. That's correct. It says May of eighty of ninety four in.
 All right, you do. You tell me about how it happened, and then we'll discuss the witnesses that I know about.
 
 [02:17:06] Whitley Strieber:  
-I will tell you precisely what happened. It was a May evening. It was warm. The windows were open in our bedroom. About eleven thirty at night, I was up reading, Annie was asleep. I had just turned out the light when I noticed a figure standing in the doorway of the room, which was at the foot of the bed, about ten feet across or fifteen feet across, a bedroom. Now, situation is this: this is a new cabin. Figure, there is a bank of light switches beside the bed, which I can flip on and completely flood the outside of the cabin with floodlights all around the cabin. [passage omitted] And I'm
+I will tell you precisely what happened. It was a May evening. It was warm. The windows were open in our bedroom. About eleven thirty at night, I was up reading, Annie was asleep. I had just turned out the light when I noticed a figure standing in the doorway of the room, which was at the foot of the bed, about ten feet across or fifteen feet across, a bedroom. Now, situation is this: this is a new cabin. Figure, there is a bank of light switches beside the bed, which I can flip on and completely flood the outside of the cabin with floodlights all around the cabin. [passage omitted] a difficult pistol to use, but I do know how to use it. And I'm
 
 [02:18:10] Art Bell:  
 Man. I'm with you all the way. I'd have guns too.

@@ -866,7 +866,7 @@ I went and this was during a period when I was just dead set. The next time they
 And
 
 [01:58:08] Jim Sparks:  
-I'm going to kill you. [passage omitted] And telepathically, he didn't even turn around. His back was towards me. He said, " We know you're not a killer.
+I'm going to kill you. [passage omitted] and my hand was shaking, and I couldn't do it. And telepathically, he didn't even turn around. His back was towards me. He said, " We know you're not a killer.
 
 [01:58:26] Art Bell:  
 I guess they did. Yeah, you're not a killer.
