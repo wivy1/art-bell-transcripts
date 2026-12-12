@@ -828,7 +828,7 @@ Well, see, what they were going to do is take thousands of bats, and Japan was a
 Drop bats from B-29s?
 
 [00:44:57] Caller 20 (Bill):  
-[passage omitted]
+Yeah. [passage omitted]
 
 [00:44:59] Caller 20 (Bill):  
 [passage omitted]
@@ -846,7 +846,7 @@ That's true.
 And
 
 [00:45:08] Caller 20 (Bill):  
-[passage omitted]
+[passage omitted] and would burn the city.
 
 [00:45:13] Art Bell:  
 Oh my God!

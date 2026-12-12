@@ -1287,7 +1287,7 @@ I couldn't either.
 All right. Well, I appreciate your call. Stories of lights. I mean, what do you say?
 
 [01:51:55] Art Bell:  
-I saw a light. Here's an interesting story. Entitled, actually, this should be submitted for an award, a Darwin Award, I do believe. Detroit, Michigan. A loudmouth office showoff blew his brains out when he sat down in the company cafeteria and played Russian roulette [passage omitted] That's a definite nomination. East of the Rockies, you're on the air. Hello.
+I saw a light. Here's an interesting story. Entitled, actually, this should be submitted for an award, a Darwin Award, I do believe. Detroit, Michigan. A loudmouth office showoff blew his brains out when he sat down in the company cafeteria and played Russian roulette [passage omitted] He was so intent on showing us how macho he was that this idiot forgot [passage omitted] One shaken stenographer said, "You don't get many chances when you play the game that way." That's right. So he was going to demonstrate his prowess by playing Russian roulette, but the idiot forgot [passage omitted] so didn't give himself much of a chance. That's a definite nomination. East of the Rockies, you're on the air. Hello.
 
 [01:53:11] Caller 12 (Bill):  
 Yes. Hi, Art Bell.

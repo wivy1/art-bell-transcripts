@@ -1218,7 +1218,13 @@ Yes. Now here's what's interesting, because he did not report the instrument, th
 My God.
 
 [01:55:29] Richard C. Hoagland:  
-The logs that NASA produced claim it had been removed. Now, this is where I'm going to go to a speculation. [passage omitted]
+The logs that NASA produced claim it had been removed. Now, this is where I'm going to go to a speculation. If you want to destroy a spacecraft on the pad, if you want to create a fire that will kill three men and damage the program and probably cripple it, probably wind up killing the whole Apollo mission, [passage omitted]
+
+[01:55:54] Art Bell:  
+That's right.
+
+[01:55:55] Richard C. Hoagland:  
+[passage omitted]
 
 [01:56:01] Art Bell:  
 [passage omitted]

@@ -10,7 +10,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that?
 
 [00:22:53] Unknown Speaker 1:  
-[passage omitted]
+You and I have talked about the possibility of some nation getting very close to the United States [passage omitted] and it's history for us technologically, isn't it?
 
 [00:23:39] Art Bell:  
 Art, I checked out the photograph. The close-up looks interesting, but I am puzzled by something. When one checks further down in the story and sees the picture of the people who were photographed, nothing abnormal in the background. Yet, the story quotes Mrs. Kabot saying her husband notices something in the frame that glows. Why can't we see that glow in the background. Well, my guess would be we only have scans, not the original photograph, to begin with. And secondly, it just may be one of those things that after the news of TWA broke, they went back intentionally and took a look at their photographs and looked very closely, very closely. It did require a blowup of that area to get a good look at it. Now, I'm not saying that's a missile, but if it isn't, what is it? What is it? You go take a look. And again, my thanks to everybody involved. But it finally turned out that we were able to just link to MSNBC and obtain the photograph there, and you'll see that one of them will work for you. One of those links. My web page is `www.artbell.com`. Oh, one more little note. Just received a fax from somebody. It says, " Art, there's been a military takeover of a small town in Pennsylvania." My friend just called me and said that the military, with the infamous black helicopters, have taken over a small town in Pennsylvania. Oh no! Have you heard anything? No. And then this art. I grew up in the 60s and early 70s. Nixon was president when I was a child. Yeah, he influenced my childhood. I was bugging people too. Tom in Tuscaloosa, Alabama. Oh my! And I guess one more here. Why not, dear Art? If it takes a president to raise a child correctly, why in the hell is juvenile crime and drug use worse than it's ever been? The Clintons don't know anything about raising a child. They had their illegal alien nanny do it for them. I don't know about that, Dan. That's Dan in Illinois, but he makes a pretty good. But it takes a president, takes a village, takes this and that. But at the top of the line, it takes a president to raise a child. Oh, come on! East of the Rockies, you're on the air. Top of the morning to you. Hello, hello, hello.
@@ -168,7 +168,7 @@ Okay, last night you were going to talk. You said you were going to talk about g
 Okay,
 
 [00:35:30] Caller 5 (Bernard):  
-And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. [passage omitted] All right,
+And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out [passage omitted] when they choose weapons with which to defend themselves. [passage omitted] Americans, tell me, what should we choose [passage omitted] when we decide to defend ourselves? [passage omitted] And I want your listeners to start thinking, what should we choose? [passage omitted] All right,
 
 [00:36:33] Art Bell:  
 Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that. you would appear to be asking what is the right equipment to stock up for for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
@@ -1785,16 +1785,16 @@ So I mean, what's happening then is, I mean, is it really possible for a handhel
 Yes.
 
 [02:13:12] Caller 33:  
-[passage omitted]
+Okay, because I thought [passage omitted]
 
 [02:13:19] Art Bell:  
-[passage omitted]
+Well, I'm not a military munitions expert, but [passage omitted]
 
-[02:13:31] Unknown Speaker 11:  
-[passage omitted]
+[02:13:31] Caller 33:  
+Uh-huh.
 
 [02:13:31] Art Bell:  
-[passage omitted]
+Then [passage omitted]
 
 [02:13:43] Caller 33:  
 Okay, because I have some friends who are in the military, and they have some experience with, you know, electronic warfare systems and other types of systems like that.
@@ -1803,16 +1803,16 @@ Okay, because I have some friends who are in the military, and they have some ex
 Right.
 
 [02:13:55] Caller 33:  
-[passage omitted]
+And, you know, I've discussed it with them, and [passage omitted] the plane was, you know, still pretty low to the ground.
 
 [02:14:15] Art Bell:  
-[passage omitted]
+Oh, I don't think there'd be any problem at all. Look, this plane was hit at 13,000 feet, [passage omitted]
 
-[02:14:25] Unknown Speaker 12:  
-[passage omitted]
+[02:14:25] Caller 33:  
+Mm-hmm.
 
 [02:14:26] Art Bell:  
-[passage omitted] First-time caller line, you're on the air. Hi.
+I [passage omitted] I appreciate the call, but [passage omitted] There's some controversy about whether it could have reached the aircraft, but there are many differing types of missiles. First-time caller line, you're on the air. Hi.
 
 [02:14:56] Caller 34 (Greg):  
 Hi, Art. This is Greg in Oklahoma City. How you doing?
@@ -2313,7 +2313,7 @@ And I had fun, but I didn't take an HF rig with me. I took VHF UHF.
 All right. Well, I'm an enthusiast listener, and I got everybody here at work listening to you, and I enjoy enjoy your programming immensely.
 
 [02:38:26] Art Bell:  
-All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. [passage omitted] Wildcard line, you're on the air. Hello.
+All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. It is possible when you're on a ship, which is out at sea, you know, away from land, [passage omitted] And an individual, not that I would ever do anything like this, of course, an individual can have a great deal of fun talking to the officers and crew of a cruise ship. Again, emphasizing that I, of course, would never do anything like this. I'm just telling you what can be done. Wildcard line, you're on the air. Hello.
 
 [02:39:57] Caller 40:  
 Hello. Corporate welfare is five times a year more than helping the poor. It costs over 150 billion dollars a year, whereas helping the poor costs 30 billion or so.

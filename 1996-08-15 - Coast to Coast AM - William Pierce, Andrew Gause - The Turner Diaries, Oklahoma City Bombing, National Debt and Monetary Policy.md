@@ -335,7 +335,7 @@ It was a truck bomb that was used to blow up the Marine barracks in Lebanon. Whe
 Yes.
 
 [00:43:12] William Pierce:  
-And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. [passage omitted]
+And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, [passage omitted]
 
 [00:43:38] Art Bell:  
 No question about it. But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.

@@ -89,13 +89,13 @@ Sure.
 I believe that it was a missile, and you believe it was a bomb.
 
 [00:22:02] Art Bell:  
-No, I said number one choice is probably a bomb. Number two choice is a missile. I said on day one, sir, when when this thing first occurred, there was the report of a rising flare. There was a report of radar anomalies. So I had my network, which is very good at doing these kinds of things, contact the military. [passage omitted]
+No, I said number one choice is probably a bomb. Number two choice is a missile. I said on day one, sir, when when this thing first occurred, there was the report of a rising flare. There was a report of radar anomalies. So I had my network, which is very good at doing these kinds of things, contact the military. The military said [passage omitted] a mile being, what, 5,280 feet, right?
 
 [00:22:35] Caller 2 (Jim):  
 Right.
 
 [00:22:36] Art Bell:  
-[passage omitted] So it was either a bomb or it was a missile.
+[passage omitted] and that's what I said I thought might have occurred. So it was either a bomb or it was a missile.
 
 [00:22:54] Caller 2 (Jim):  
 Well, I believe I know why it was done, and I believe it was a missile.

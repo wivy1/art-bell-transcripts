@@ -1324,7 +1324,7 @@ We tell him two rounds center mass, then the pelvic girdle, and then the last sh
 [passage omitted]
 
 [01:55:44] Alexander Jason:  
-Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a like a like a piece of glass. That's complete nonsense. [passage omitted]
+Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a like a like a piece of glass. That's complete nonsense. [passage omitted] We teach them that, but [passage omitted]
 
 [01:56:21] Art Bell:  
 All right, so no hard and fast rule. Keep shooting until they're down. That

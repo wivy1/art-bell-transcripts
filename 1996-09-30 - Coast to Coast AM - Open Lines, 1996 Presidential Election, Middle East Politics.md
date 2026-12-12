@@ -2079,7 +2079,7 @@ It's not. It's not effective anywhere. As you can go out and buy just about any 
 Well, I think it's important that the police on the streets of our cities are not outgunned by the by the street gangs. Well, you didn't hear
 
 [02:16:51] Art Bell:  
-Me. [passage omitted]
+Me. I can outgun a cop [passage omitted]
 
 [02:16:57] Caller 37 (Edward):  
 Well, I'd like to see it continued to to ban that as well.

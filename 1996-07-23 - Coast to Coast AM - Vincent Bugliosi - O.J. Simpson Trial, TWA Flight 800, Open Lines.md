@@ -641,7 +641,7 @@ Right?
 People generally don't fly ultralights at night, do they?
 
 [01:17:28] Caller 3:  
-[passage omitted]
+Not unless they're a terrorist [passage omitted]
 
 [01:17:39] Art Bell:  
 That's right.

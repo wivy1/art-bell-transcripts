@@ -2916,7 +2916,7 @@ Yeah, it would be.
 And it really goes boom, huh?
 
 [02:37:09] Caller 55 (Steve):  
-Oh, it goes boom, good. [passage omitted]
+Oh, it goes boom, good. Yeah, [passage omitted] but don't tell anybody I told you that.
 
 [02:37:14] Art Bell:  
 All right.

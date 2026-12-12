@@ -856,7 +856,7 @@ Uh-huh.
 Wow. He must be a flapp guy. All right, let's hear it.
 
 [01:03:48] Caller 11 (Lonnie):  
-Okay, maintenance chief Nikko Juriak fiddles with the dials on his non-directional radio beacon. In a couple of hours, he will be a rich man. [passage omitted]
+Okay, maintenance chief Nikko Juriak fiddles with the dials on his non-directional radio beacon. In a couple of hours, he will be a rich man. The two American operatives told him, if he can quietly send Ron Brown's airplane into St. John's Hill, [passage omitted]
 
 [01:04:17] Art Bell:  
 Oh,
