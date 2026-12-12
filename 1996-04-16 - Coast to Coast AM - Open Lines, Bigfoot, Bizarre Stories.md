@@ -1904,7 +1904,7 @@ You did.
 Okay.
 
 [01:57:37] Caller 28 (Fred):  
-The the overall story itself was fairly believable the way it was told. [passage omitted] I'm not aware of a nine by fifteen by fifty millimeter Weaver scope being produced, but he may have been, you know, close anyway. [passage omitted]
+The the overall story itself was fairly believable the way it was told. Yes, he would have been able to identify it very easily at night [passage omitted] I'm not aware of a nine by fifteen by fifty millimeter Weaver scope being produced, but he may have been, you know, close anyway. But the cartridges are not available in the bullet weights he was talking about, not from the factory. [passage omitted]
 
 [01:58:15] Caller 28 (Fred):  
 That's what really threw me on it immediately. I picked up on that, and then of course, as the army sniper was talking about Newton's law, you can't get around that.

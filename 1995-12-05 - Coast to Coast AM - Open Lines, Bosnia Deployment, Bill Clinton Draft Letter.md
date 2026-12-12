@@ -816,7 +816,7 @@ All right, sir. I appreciate your call. Hey, I
 Appreciate it, Art.
 
 [01:01:33] Art Bell:  
-Thank you. Take care, Salt Lake City. Particularly the the third shift. There are a lot of really fun games which I will not go into for his sake and all the other officers' sake out there. I won't go into it. We did we did some some really stupid things as well. Cops like practical jokes, and I I can remember one cop, for example, [passage omitted]. Well, you can pretty well imagine what the guys in the cop car did when they started going off under their bumper. They were about two miles down the street. Sick stuff, and that's some of the lighter stuff. Actually, we'll be back.
+Thank you. Take care, Salt Lake City. Particularly the the third shift. There are a lot of really fun games which I will not go into for his sake and all the other officers' sake out there. I won't go into it. We did we did some some really stupid things as well. Cops like practical jokes, and I I can remember one cop, for example, taking a whole bunch of firecrackers [passage omitted] another guy's patrol car. Well, you can pretty well imagine what the guys in the cop car did when they started going off under their bumper. They were about two miles down the street. Sick stuff, and that's some of the lighter stuff. Actually, we'll be back.
 
 [01:02:31] Ross Mitchell:  
 You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from December 5th,

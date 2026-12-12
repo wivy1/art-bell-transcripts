@@ -134,7 +134,7 @@ I have no idea.
 I mean, because how would you calculate a whale?
 
 [00:13:08] Walt Umenhofer:  
-He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." [passage omitted]
+He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." I said, "You know, if you want to obliterate [passage omitted]"
 
 [00:13:40] Art Bell:  
 Mm.
@@ -601,13 +601,13 @@ Yeah. This story kind of reminds me of when I the old days when I used to shoot 
 Doesn't matter. Wherever it was, you were doing a show.
 
 [00:38:27] Caller 8 (Ron):  
-Yeah, and we were wiring a finale, and I was talking to this guy, old explosives guy, and he told me about a story when they were somewhere in Europe blowing bridges up, [passage omitted] And this guy reminds me of this guy telling me this story.
+Yeah, and we were wiring a finale, and I was talking to this guy, old explosives guy, and he told me about a story when they were somewhere in Europe blowing bridges up, and he said, "You know, kid, when you want to blow something up, my teacher told me [passage omitted]" And this guy reminds me of this guy telling me this story.
 
 [00:38:57] Art Bell:  
 Is there actually Walt any way to calculate how much dynamite it would have taken to, as they wished to do, obliterate or turn into little tiny particles?
 
 [00:39:08] Walt Umenhofer:  
-I think what they should have done, [passage omitted] So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.
+I think what they should have done, if they were going to use explosives, you know, [passage omitted] So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.
 
 [00:39:26] Art Bell:  
 But at least you'd have smaller pieces to bury.

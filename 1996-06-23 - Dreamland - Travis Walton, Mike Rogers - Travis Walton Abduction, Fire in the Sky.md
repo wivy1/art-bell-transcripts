@@ -521,7 +521,7 @@ I was trying to stay facing to them, and they started towards me. And when I bum
 Sure,
 
 [00:36:00] Travis Walton:  
-There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that [passage omitted] and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of of escaping.
+There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, [passage omitted] and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of of escaping.
 
 [00:36:46] Art Bell:  
 Were these were these short Travis, or were they tall, or a combination? There.

@@ -2250,7 +2250,7 @@ Yeah. Oh. Okay.
 Well, and this gentleman stated that- he stated the bombing was enhanced reflection wave detonation with a duplex charge.
 
 [02:30:01] Art Bell:  
-All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in, in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. And we had a lot of discussions about how very little it takes, [passage omitted] We went through that, and I don't want to rehash it.
+All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in, in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. And we had a lot of discussions about how very little it takes, and if you know what you're doing, [passage omitted] and all the rest of it. And it was how you laid them out. We went through that, and I don't want to rehash it.
 
 East of the Rockies, you're on the air.
 

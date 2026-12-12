@@ -223,7 +223,7 @@ And some guys got a bomb strapped to his leg.
 Yes, I have a son-in-law on a SWAT team.
 
 [00:32:09] Art Bell:  
-And do you want to take the time to try and rush him, giving him time to set it off, [passage omitted]
+And do you want to take the time to try and rush him, giving him time to set it off, [passage omitted] that's going to put him down immediately?
 
 [00:32:20] Caller 2:  
 Well, definitely you would want to put him down immediately. But if you're in the process of negotiation, that's what I was concerned with. If anyone knew what,
