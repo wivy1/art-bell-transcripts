@@ -35,7 +35,7 @@ No, and in fact, it's very interesting that it was politically correct back in t
 That's right. That's right. The 12 Monkeys scenario. Would a, would a shelter protect one from a biological threat?
 
 [00:07:32] Philip Hoag:  
-Well, you know, yes. In fact, a lot of the shelters that I build, when I build a shelter, I don't build it strictly to deal with a nuclear threat. I look at the biological threat, I look at the nuclear threat, and I also look at the natural disturbance threat, whether it's a massive earthquake or some of the very ethereal things that people talk about, like pole shifts and things that are kind of scientifically hard to get a grasp on in the immediate future. But you know, there are potential out there. But just looking at the biological threat, the main problem in biological is human contact. [passage omitted] the stuff is in the air and it's airborne. If you know that this is going on, of course, then you can go into your shelter, and if you have an air filtration system there, you can isolate yourself until the exposure period is over. Now, the very scary thing about biological agents are that, and many times, like in the case of anthrax, you're not going to know that you've been exposed or that an act of biological terrorism has occurred until long after the fact. In fact, when you start seeing the symptoms, it's going to be too late to treat the disease.
+Well, you know, yes. In fact, a lot of the shelters that I build, when I build a shelter, I don't build it strictly to deal with a nuclear threat. I look at the biological threat, I look at the nuclear threat, and I also look at the natural disturbance threat, whether it's a massive earthquake or some of the very ethereal things that people talk about, like pole shifts and things that are kind of scientifically hard to get a grasp on in the immediate future. But you know, there are potential out there. But just looking at the biological threat, the main problem in biological is human contact. And also, depending on how it's dispersed, if it's an agent that's actually dispersed through the air [passage omitted] the stuff is in the air and it's airborne. If you know that this is going on, of course, then you can go into your shelter, and if you have an air filtration system there, you can isolate yourself until the exposure period is over. Now, the very scary thing about biological agents are that, and many times, like in the case of anthrax, you're not going to know that you've been exposed or that an act of biological terrorism has occurred until long after the fact. In fact, when you start seeing the symptoms, it's going to be too late to treat the disease.
 
 [00:09:07] Art Bell:  
 All right. Since you've researched this a little bit, obviously from the point of view of protecting oneself against, say, a biological threat, if you were Philip, a terrorist, and you wanted to kill massive numbers of people, how would you do it, and what would you use?
@@ -496,7 +496,7 @@ We know about those. In fact, there was an interesting story about they they bui
 Great, great.
 
 [00:48:54] Philip Hoag:  
-It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, and it had this, you know, combination push-button thing on the door, you know, to get in. [passage omitted]
+It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, and it had this, you know, combination push-button thing on the door, you know, to get in. And so we stood there until some guy came up [passage omitted]
 
 [00:49:31] Art Bell:  
 Really?
@@ -2880,7 +2880,7 @@ Little green guys.
 Yeah, like that.
 
 [02:51:30] Art Bell:  
-[passage omitted] Big eyes.
+[passage omitted] That's easy. Big eyes.
 
 [02:51:33] Caller 33 (D-Man):  
 Yeah, bigger gun. But anyhow, just wanted to say I really enjoy your show and thanks for having me on.

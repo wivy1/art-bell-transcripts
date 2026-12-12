@@ -791,7 +791,7 @@ Are they? I'm sorry.
 The two friends. Did they say anything?
 
 [01:23:37] Caller 1 (Debbie):  
-No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like [passage omitted] These people don't do their jobs. I'm sure a simple Google search could turn that up at any point. That you know, I mean, nobody gives a darn over there. What happens?
+No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like if you want to kill your husband or your wife, I mean, [passage omitted] These people don't do their jobs. I'm sure a simple Google search could turn that up at any point. That you know, I mean, nobody gives a darn over there. What happens?
 
 [01:24:20] Art Bell:  
 Okay, David.
