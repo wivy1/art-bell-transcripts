@@ -203,10 +203,16 @@ My theory is the Bible is right. People who die are unconscious until a future d
 Yeah, I've got I've got the picture, and I thank you for the call. Sure, could be. We do not understand the nature of time travel because, of course we don't understand time travel. Period. We can talk about it, we can visualize it, but we can't really know about it because we don't understand the laws of time travel. I've had a number of people explain to me what their theories would be, and there are some whoppers out there, that's for sure. But nobody really knows. First time caller line, you're on the air. Good morning.
 
 [00:37:57] Caller 6:  
-Morning, Art. Yes, good to have you back. Thank
+Morning, Art.
+
+[00:37:58] Art Bell:  
+Yes.
+
+[00:37:58] Caller 6:  
+Good to have you back.
 
 [00:37:59] Art Bell:  
-You.
+Thank you.
 
 [00:38:00] Caller 6:  
 I wanted to make a comment about last Thursday night's show. With George had Maurice on.
@@ -1078,9 +1084,6 @@ He's the seems to me the type of person that would be up late at night in his li
 [01:47:39] Art Bell:  
 Hold that thought. Hold that thought. We'll be right back to it, and that's why we're not taking snail mail here yet. You see, he probably listens to this program.
 
-[01:49:27] Unknown Speaker 1:  
-From are
-
 [01:50:12] Art Bell:  
 Good morning, everybody. My guest is Candice DeLong. Twenty years with the FBI, and that's what we're talking about-the FBI and current situation in America that we're all putting up with every day. Now, we'll get back to it in a moment. Stay right there.
 
@@ -1130,7 +1133,13 @@ Yes.
 Care to describe? Well, of course, it was Unabomber, but I mean, any any foreign type involvements.
 
 [01:53:55] Candice DeLong:  
-Well, back in the early ' 80s, there was a group of Puerto Rican independence extremists, and their initials for their group, the underground group, was the FALN. And they were very active in Puerto Rico, New York, and Chicago. And prior to, they were the most successful terrorist group this country had ever seen. Very few people have heard of them outside of New York, Puerto Rico, and Chicago. But they successfully placed over 120 pipe bombs, and and the one most deadly was put down at Fraunces Tavern on Wall Street on a Friday at lunch and killed five people and injured 60. And then they took credit for it, and they were eventually, 11 of them were apprehended in in the spring of 1980 in Chicago. And a little old lady was looking outside her window and decided not to mind her own business and made a phone call of some suspicious people outside and that that arrest resulted in eleven of them and then several years later another group of them were arrested and and back in those days when I was chasing terrorists around Chicago we didn't have cell phones with you know I don't even think we all had beepers it was just good old fashioned learn the subway and there was this one guy we were following took us a year we we knew he was leaving his house every Tuesday to go somewhere but we kept losing him he'd get on the subway system and he was he was engaging in behaviors that we call dry cleaning he was engaging in behaviors to lose a tail not because he saw a tail, just assumed that he was being watched, and that told us he was going somewhere that he really did not want anyone to follow him. And so, for a year almost of Tuesday nights, we followed him, and every Tuesday night took him a little bit farther, a little bit farther, and then finally took him to the safe house. We figured he was going to some safe house, meeting with his comrades or something. And it turns out, when we went got a search warrant for the safe house after he left, we found 24 pounds of unstable dynamite, 48 blasting caps, and 3,000 rounds of ammo. It was [passage omitted] so that paid off well that that year of surveillance work. And there've been there've been some tremendous terrorism events that were stopped.
+Well, back in the early ' 80s, there was a group of Puerto Rican independence extremists, and their initials for their group, the underground group, was the FALN. And they were very active in Puerto Rico, New York, and Chicago. And prior to, they were the most successful terrorist group this country had ever seen. Very few people have heard of them outside of New York, Puerto Rico, and Chicago. But they successfully placed over 120 pipe bombs, and and the one most deadly was put down at Fraunces Tavern on Wall Street on a Friday at lunch and killed five people and injured 60. And then they took credit for it, and they were eventually, 11 of them were apprehended in in the spring of 1980 in Chicago. And a little old lady was looking outside her window and decided not to mind her own business and made a phone call of some suspicious people outside and that that arrest resulted in eleven of them and then several years later another group of them were arrested and and back in those days when I was chasing terrorists around Chicago we didn't have cell phones with you know I don't even think we all had beepers it was just good old fashioned learn the subway and there was this one guy we were following took us a year we we knew he was leaving his house every Tuesday to go somewhere but we kept losing him he'd get on the subway system and he was he was engaging in behaviors that we call dry cleaning he was engaging in behaviors to lose a tail not because he saw a tail, just assumed that he was being watched, and that told us he was going somewhere that he really did not want anyone to follow him. And so, for a year almost of Tuesday nights, we followed him, and every Tuesday night took him a little bit farther, a little bit farther, and then finally took him to the safe house. We figured he was going to some safe house, meeting with his comrades or something. And it turns out, when we went got a search warrant for the safe house after he left, we found 24 pounds of unstable dynamite, 48 blasting caps, and 3,000 rounds of ammo.
+
+[01:56:07] Art Bell:  
+My God.
+
+[01:56:07] Candice DeLong:  
+It was enough to build up to completely blow up the 41-unit building that we found it in, plus a few of the surrounding buildings. And so that paid off well that year of surveillance work. And there've been some tremendous terrorism events that were stopped.
 
 [01:56:26] Art Bell:  
 Yeah, and we don't generally hear a whole lot about them. Or or are we now in an environment where we will?

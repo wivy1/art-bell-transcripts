@@ -149,13 +149,10 @@ Thanks for having me.
 And take care. Good stuff. I, you know, there you go, folks. Working for Bloomberg, and then before that, the Associated Press should know what he's talking about. It's hard to talk about, and nobody wants to panic anybody. On the other hand, here we are, you know, a week away from the seventeenth, and a little less actually. I just I can't believe they're still toying with this. It's like I don't know. It's like having a short fuse on a stick of dynamite and sitting there playing with matches. Just insane. All right, one more time. Three really good reasons to go up to `artbell.com`. I mean, really good reasons. If you have not yet seen Telekinetic Coffee Shop, you've got to. You might as well laugh up ahead of Armageddon, right? Telekinetic Coffee Shop will give you a hearty chuckle at the very, very least, and you'll probably be sitting there rolling around on the floor. So that's at `artbell.com`. The Denver Airport Skull or Denver Airport Hotel Skull. What is it, by the way, about the Denver Airport? The Denver Airport has always had paranormal vibrations about it. There have been stories about things under the Denver Airport. I got a personal tour of a little bit of it. Places where other people don't get to go in Denver. Nothing I can really talk about. And then there's something up there that's really cool to see, a UFO with seagulls, seagulls flying around. But there's this smaller UFO doing really weird stuff. All of it available to be seen at `artbell.com`. Coming up in a few moments, a really cool guy named John Hogue.
 
 [00:42:34] Art Bell:  
-John
-
-[00:42:35] Unknown Speaker 1:  
-A.
+John.
 
 [00:42:35] John Hogue:  
-Art.
+Hey, Art.
 
 [00:42:36] Art Bell:  
 Actually, it's welcome. You've never been on Dark Matter before.
@@ -215,7 +212,13 @@ Oh yes. In fact, the the prophecies about Syria are something I've been looking 
 It's all right. You don't have to look these things up and quote them. I'm sure you want to.
 
 [00:54:14] John Hogue:  
-Yeah, good. Well, just off the top of my head, basically, he talks about cities along the Orontes River, and Nostradamus used geography extensively in his prophecies. Quite unique in the prophetic traditions, he mentions over 650 geographical locations. Of course, they're all in 16th century and classical Renaissance terms, so one has to learn what he knew in a Renaissance sense, and then in that he talked about a of areas which are the heartland of the Sunni rebellion that run along the Orontes River, where you have Hama and Arastan. He mentions Arastan outright in its arcane name of Erythusa, and Erythusa was or Erythusa was a Greek goddess of lava. And he talks about how when the earth-shaking fire is is in this area, which he describes, doesn't say Syria, but he describes the area by towns and rivers of Syria, that you're going to see Erythusa create a new river that's red. He leaves it over, not red of lava, or maybe the lava of war and fire. He's talking about earth-shaking fire, but also of blood that turned the river red. And so that is his most direct statement about Syria. And since 1997, I have been. We might have even talked about in previous shows that in my books, I take people through the steps of the evolution of my detective work. [passage omitted] In that, but I wrote that in 1997, and I didn't see until later this concept of it being the full fledged civil war. But what is common in Nostradamus's work, and also in another book which I've just refreshed because of these movement that's going on between Israel, America, and Iran, like it seems to be coming to a climax now. I wrote a book in 2007 called Nostradamus: The War with Iran. I updated it and completely revamped it last year, last October, almost to the day. And I just now posted it on Kindle and Nook and Kobo with a new subtitle: Nostradamus: The War with Iran: Islamic Prophecies of the Apocalypse, where I look at how, in a nutshell, the three main potential combatants are underpinned by their conditioning and their traditions to think in apocalyptic terms about the situation. all
+Yeah, good. Well, just off the top of my head, basically, he talks about cities along the Orontes River, and Nostradamus used geography extensively in his prophecies. Quite unique in the prophetic traditions, he mentions over 650 geographical locations. Of course, they're all in 16th century and classical Renaissance terms, so one has to learn what he knew in a Renaissance sense, and then in that he talked about a of areas which are the heartland of the Sunni rebellion that run along the Orontes River, where you have Hama and Arastan. He mentions Arastan outright in its arcane name of Erythusa, and Erythusa was or Erythusa was a Greek goddess of lava. And he talks about how when the earth-shaking fire is is in this area, which he describes, doesn't say Syria, but he describes the area by towns and rivers of Syria, that you're going to see Erythusa create a new river that's red. He leaves it over, not red of lava, or maybe the lava of war and fire. He's talking about earth-shaking fire, but also of blood that turned the river red. And so that is his most direct statement about Syria. And since 1997, I have been. We might have even talked about in previous shows that in my books, I take people through the steps of the evolution of my detective work. So from there to now, what looked like... I said, it looks like there's going to be some major fight between the main communication line of Hezbollah through Syria that maybe Israel will get involved, and actually the Hezbollah forces did get involved with Syria, and I also mentioned it was going to be a point where the Israelis might bomb. And actually, there was three attacks, one of which was right along that area, which was a communication pipeline, weapons pipeline, where the Israelis struck Hezbollah moving some perhaps chemical weapons out of Syria.
+
+[00:56:39] Art Bell:  
+Mm-hmm.
+
+[00:56:40] John Hogue:  
+In that, but I wrote that in 1997, and I didn't see until later this concept of it being the full fledged civil war. But what is common in Nostradamus's work, and also in another book which I've just refreshed because of these movement that's going on between Israel, America, and Iran, like it seems to be coming to a climax now. I wrote a book in 2007 called Nostradamus: The War with Iran. I updated it and completely revamped it last year, last October, almost to the day. And I just now posted it on Kindle and Nook and Kobo with a new subtitle: Nostradamus: The War with Iran: Islamic Prophecies of the Apocalypse, where I look at how, in a nutshell, the three main potential combatants are underpinned by their conditioning and their traditions to think in apocalyptic terms about the situation. all
 
 [00:57:46] Art Bell:  
 Three major. And I believe I believe they do. They they think in exactly those terms. And before this deal came along to get rid of the chemical weapons in Syria, I frankly thought I saw a possible end. I mean, end of the world because it seems to me that if we had gone in and bombed in Syria, that Syria's response probably would have been to fire chemical weapons at Israel, and then Iran would become involved, and pretty soon you'd have what the Bible talks about, which is pretty much the beginning of the end, right? Because Russia would be involved, and they certainly were very involved. It could have been the end, and of course we may not have seen the end yet, right?
@@ -335,7 +338,19 @@ It's very likely because then the book goes into their background. It goes to Am
 Sure, they do.
 
 [01:14:05] John Hogue:  
-And the Samson option is taking biblical metaphor again. When Samson was blinded and about to go down, and he was ribbed and fibbed at in the Philistines' temple, he asked God as he was blinded and his hair was shaved off, his power was gone. Get God grant him one more power to pull these two pillars down and take himself and all the people, the king of Philistine Philistines, all of them down with him. And it's it is a term used in Israeli defense ideas. [passage omitted] So and there's another important thing. I mean, it's not. I'm sure a lot of people are getting pissed. Excuse me. I'm sure a lot of people are being upset with what I'm saying because it sounds, it comes across as simplistic. But I've written a hundred and thirty-five thousand-word book on this to try to explain these difficult issues. That a lot of this is coming from the past trauma of a passive dealing with the Holocaust.
+And the Samson option is taking biblical metaphor again. When Samson was blinded and about to go down, and he was ribbed and fibbed at in the Philistines' temple, he asked God as he was blinded and his hair was shaved off, his power was gone. Get God grant him one more power to pull these two pillars down and take himself and all the people, the king of Philistine Philistines, all of them down with him. And it's it is a term used in Israeli defense ideas. It's kind of what we would call the nuclear option, but they call it the...
+
+[01:14:40] Art Bell:  
+Mm-hmm.
+
+[01:14:41] John Hogue:  
+Samson Option, where they would...
+
+[01:14:42] Art Bell:  
+Yes.
+
+[01:14:43] John Hogue:  
+Basically launch their 250 to 300 nuclear weapons at any... all and anyone who was taking them down. So and there's another important thing. I mean, it's not. I'm sure a lot of people are getting pissed. Excuse me. I'm sure a lot of people are being upset with what I'm saying because it sounds, it comes across as simplistic. But I've written a hundred and thirty-five thousand-word book on this to try to explain these difficult issues. That a lot of this is coming from the past trauma of a passive dealing with the Holocaust.
 
 [01:15:32] Art Bell:  
 You know, if you can break this down in simple language or the simplest language you can, rather, I know you can go off into Nostradamus and biblical quoting. You know, yeah, keep it simple is right.
@@ -401,7 +416,19 @@ Well, there's so much more that I thought I'd.
 All right. All right. The goofs.
 
 [01:27:21] John Hogue:  
-Yeah. The the other thing he described was in the 911 prophecy. This is one that'll take care of both issues. [passage omitted] New York, the new city, the great new city, described. There was no great new city ever built near latitude 45. Got to understand that the maps in his day were off. They only had latitudes, not longitudes, and so that he got right. But he also said that the the hollow mountains would fall into a a boiling cauldron of their own debris into a tub or a cuvee. Cuvee is a cauldron in old terms, but in modern French terms, it's tub. [passage omitted] So those three, all those things happened, but the last line, he said people would be poisoned by sulphurous waters that would flood the tub. Was supposed to break, it didn't. So he's wrong about that.
+Yeah. The the other thing he described was in the 911 prophecy. This is one that'll take care of both issues.
+
+[01:27:29] Art Bell:  
+Okay.
+
+[01:27:30] John Hogue:  
+It described hollow mountains being hit by something from the sky, terror from the sky at 45 degree angle. The planes that went into the North and South Tower in New York, were at a 45 degree angle. New York, the new city, the great new city, described. There was no great new city ever built near latitude 45. Got to understand that the maps in his day were off. They only had latitudes, not longitudes, and so that he got right. But he also said that the the hollow mountains would fall into a a boiling cauldron of their own debris into a tub or a cuvee. Cuvee is a cauldron in old terms, but in modern French terms, it's tub. That's the name of the eight... of the watertight compartment of eight stories deep that tried to keep the Hudson River out of the subway system that was built underneath the two towers. It was called the tub.
+
+[01:28:31] Art Bell:  
+All right.
+
+[01:28:32] John Hogue:  
+So those three, all those things happened, but the last line, he said people would be poisoned by sulphurous waters that would flood the tub. Was supposed to break, it didn't. So he's wrong about that.
 
 [01:28:45] Art Bell:  
 Well, people were poisoned by the air, but not
@@ -478,7 +505,13 @@ But but there could be. It'll take time, but I have not. I at this stage looking
 I'm kind of surprised you didn't toss his name out. I want to move on to a few specifics, if we could. A super volcano erupting for years, in the in the Arctic Circle.
 
 [01:39:27] John Hogue:  
-Yes, it's as large as the Arctic Circle. It's been erupting for years. I started writing about it in my almanacs, which I do at the end of each year for the next year. I'm working on 2014 right now, and will be out just before Christmas. This was I started writing about this in predictions for 2009, predictions to 2010 and 2011, and then once again with 2013, 2014, I also talked about it, which is my most recent book. And it is basically this super volcano. If if it was something you could see, because of what it's ejecting into the atmosphere, it would be a major alarm bell for the world. But because what is ejecting into the atmosphere is methane, because it is coming out of the vents, quote unquote, if you will, of thousands and thousands of methane laced lakes all across the permafrost, ringing the polar ice cap in Russia, Alaska, and Canada. That when people when scientists go out on these lakes in the first frost in the Arctic, when the when the lake ice is clear, you can see the frozen contained bubbles in vast tracts of lakes. [passage omitted] These are happening twenty four seven for years, and they I'm afraid are tipping the climate as we speak.
+Yes, it's as large as the Arctic Circle. It's been erupting for years. I started writing about it in my almanacs, which I do at the end of each year for the next year. I'm working on 2014 right now, and will be out just before Christmas. This was I started writing about this in predictions for 2009, predictions to 2010 and 2011, and then once again with 2013, 2014, I also talked about it, which is my most recent book. And it is basically this super volcano. If if it was something you could see, because of what it's ejecting into the atmosphere, it would be a major alarm bell for the world. But because what is ejecting into the atmosphere is methane, because it is coming out of the vents, quote unquote, if you will, of thousands and thousands of methane laced lakes all across the permafrost, ringing the polar ice cap in Russia, Alaska, and Canada. That when people when scientists go out on these lakes in the first frost in the Arctic, when the when the lake ice is clear, you can see the frozen contained bubbles in vast tracts of lakes. They poke one with a big iron stick, light a little match, and a ten-foot fireball comes out of it.
+
+[01:41:01] Art Bell:  
+Mm-hmm. Methane.
+
+[01:41:02] John Hogue:  
+These are happening twenty four seven for years, and they I'm afraid are tipping the climate as we speak.
 
 [01:41:12] Art Bell:  
 Well, something's tipping it. Do you have any personal predictions about the climate? While we're on the subject,
@@ -586,13 +619,10 @@ All right. Well, a lot of people are going to say you're stupid, John, because y
 Well, that was stupid talking. That's my response, and I will.
 
 [02:03:41] Art Bell:  
-Well, I'm telling you right now. I'm telling you right now. I watch messages, you know, as the show progresses, and as soon as the words " climate change" come out of your mouth, you might as well light a firecracker and throw it in the middle of the crowd, or
+Well, I'm telling you right now. I'm telling you right now. I watch messages, you know, as the show progresses, and as soon as the words "climate change" come out of your mouth, you might as well light a firecracker and throw it in the middle of the crowd, or a stick of dynamite.
 
-[02:03:55] Unknown Speaker 3:  
-A
-
-[02:03:56] John Hogue:  
-Stick of dynamite. A climate change, climate change, climate change. Okay, there's three firecrackers.
+[02:03:55] John Hogue:  
+Well, climate change, climate change, climate change. Okay, there’s three firecrackers.
 
 [02:04:00] Art Bell:  
 Well, trust me, I'm right about that.
@@ -823,13 +853,16 @@ John, when you were a little kid.
 Yeah.
 
 [02:19:05] Art Bell:  
-Right. I think that was an attack. It was some kind of an attack, John, but it was not well well executed because you couldn't hear
+Right. I think that was an attack. It was some kind of an attack, John, but it was not well executed because you couldn't hear...
 
-[02:19:14] Unknown Speaker 5:  
-Flam.
+[02:19:13] John Hogue:  
+The usual moronic slam.
 
 [02:19:15] Art Bell:  
-Yeah, he said he said something dumb, and unfortunately, he didn't say it clearly. So hey, surah. You're on here with John Hogue.
+Yeah, he said something dumb, and unfortunately, he didn’t say it clearly. So, que sera. You’re on the air with John Hogue.
+
+[02:19:24] John Hogue:  
+It sucks for him.
 
 [02:19:25] Caller 4 (Jim):  
 Hi, Art. How you doing?
@@ -889,19 +922,19 @@ Yeah, where are all you hit and runners?
 Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, " Look, something like they're selling." Well, all right. They're trying to sell me on on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
 
 [02:23:15] Caller 5:  
-Hello.
+Yes, hello.
 
 [02:23:16] Art Bell:  
 Hi.
 
 [02:23:16] Caller 5:  
-This is Art. Hi, Art.
+Is this Art? Hi, Art.
 
 [02:23:18] Art Bell:  
 Yes, it is. Hi.
 
 [02:23:19] Caller 5:  
-Double, double Roswell's from the great state of Texas. There.
+Double Roswells from the great state of Texas there.
 
 [02:23:22] Art Bell:  
 Thank you.
@@ -1048,34 +1081,43 @@ Thank you.
 I have two questions for John. first one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
 
 [02:33:12] John Hogue:  
-Wow, let's see. Wow. Well, yes, the five the five evolutions of human politics that will expand the next thousand years. The I
+Wow, let's see. Wow. Well, yes, the five evolutions of human politics that will expand the next thousand years. The...
 
 [02:33:26] Art Bell:  
-Didn't mean to laugh.
+I didn’t mean to laugh.
 
 [02:33:28] John Hogue:  
-No, it is kind of a it's laughable. Yeah, that's
+No, it is kind of a... It’s laughable, but...
 
-[02:33:30] Unknown Speaker 6:  
-A
-
-[02:33:30] Unknown Speaker 7:  
-Huge. I'm sorry,
+[02:33:30] Caller 8 (Derek):  
+Yeah, that’s a huge... I’m sorry, it’s a huge question, almost.
 
 [02:33:31] John Hogue:  
-Politics question almost. Yes, I I'm developing a book on it. A lot of people think everybody in their own time thinks that whatever they have attained is the peak and and the end. It's kind of the hubris of every present period in history, but I look at what's beyond democracy, and there are in prophecy five major evolutions of politics in the human race that can take seven hundred to a thousand years into the future. Wow! And the first.
+Politics. Yes, I'm developing a book on it. A lot of people think everybody in their own time thinks that whatever they have attained is the peak and the end. It's kind of the hubris of every present period in history, but I look at what's beyond democracy, and there are in prophecy five major evolutions of politics in the human race that can take seven hundred to a thousand years into the future.
+
+[02:34:04] Art Bell:  
+Wow!
+
+[02:34:05] John Hogue:  
+And the first, of course...
 
 [02:34:06] Art Bell:  
-I would like to know what is beyond politics. Lay it on us. Beyond democracy. Democracy. I'm sorry. Well,
+I would like to know what is beyond politics. Lay it on us.
 
-[02:34:12] Unknown Speaker 8:  
-I'm ready. I'm ready for something better. I think a lot of.
+[02:34:09] John Hogue:  
+Beyond democracy is...
 
-[02:34:16] Unknown Speaker 9:  
-What is it? Yes. What is it? What is
+[02:34:11] Art Bell:  
+Democracy, I'm sorry.
 
-[02:34:17] Art Bell:  
-It? What is it?
+[02:34:12] Caller 8 (Derek):  
+Well, I'm ready. I'm ready for something better.
+
+[02:34:15] John Hogue:  
+I think a lot of people are ready for that.
+
+[02:34:16] Art Bell:  
+What is it? Yes, what is it? What is it? What is it?
 
 [02:34:18] Unknown Speaker 10:  
 Okay.
@@ -1156,7 +1198,7 @@ My second question is, you know, somebody I think tried to ask you a question si
 Great question. A lot of what I do is collecting knowledge and seeing, like, okay, here's knowledge that gives me five pathways that this thing in the present can go to, and then what becomes divination is that I choose which of the five is what we're going to take. But it is based a little on both when I do that. The other thing is just subjective. Yeah, I can't explain why I wrote in 1983 an article that when Reagan was running for a second term, I wrote in the article that he'd be a two-term president, followed by Bush, senior, as a single-term president, and then there'd be a two-term Democrat in 1992. At that point, I didn't know who it was. Now, you know why that comes out of my mouth, and and and it comes out with a certain ease and a certain quality that makes me respect it, because that's usually when it's very effortless. That's usually when it's got something going.
 
 [02:40:14] John Hogue:  
-In the same article, I almost didn't put it in the article because I was so my buttons were pushed by it. [passage omitted] I said, " Oh man, that is just so specific, but so weird." And I don't feel good with it, but I'll go with it. I'll hang with it, and we can do the with that one too. [passage omitted] And that's when that when that happened, I started thinking, " Wow, that's not coming from my conscious mind, and that's not coming from from extrapolating in a futurological way different possible datas and streams. That's that's coming out of the blue, and I don't know where that's coming from. and so that's about ten percent of my work. Is that where did that come from?
+In the same article, I almost didn't put it in the article because I was so my buttons were pushed by it. I said there was going to be a guy crawling over the fence, the iron fence, who was going to try to abduct Ronald Reagan in the Oval Office because he was a disgruntled employee, and then... and it happened in June. I said, " Oh man, that is just so specific, but so weird." And I don't feel good with it, but I'll go with it. I'll hang with it, and we can do the with that one too. Well, it turned out that there was an unemployed electrician who was climbing over the wrought iron fence and was shot and wounded. And when he was interrogated by the Secret Service, he wanted to abduct Ronald Reagan because he was angry about a job. And that's when that when that happened, I started thinking, " Wow, that's not coming from my conscious mind, and that's not coming from from extrapolating in a futurological way different possible datas and streams. That's that's coming out of the blue, and I don't know where that's coming from. and so that's about ten percent of my work. Is that where did that come from?
 
 [02:41:22] Art Bell:  
 Okay, give me line three, please, because our our ability to control the lines right now is kaput. So give me line three, and I'll say you're on the air with John Hogue. Hello,
@@ -1192,7 +1234,7 @@ Yes, you do. Yes, oui. And and the you know the the great prophecies of the Insp
 To add for a change.
 
 [02:43:55] John Hogue:  
-Yes, and but the the the I wondered why there's such clarity about the Persian Gulf and these this battle between ships that be melted and sunk. Well, how is Nostradamus so clearly talking about the Strait of Hormuz as Carmania, which is what the Persian side, the Iranian coast side of the Strait of, where twenty percent of the oil the world passes, [passage omitted][passage omitted] Why so clear? There must be a French connection here, and there is. The French are building a base in the UAE.
+Yes, and but the the the I wondered why there's such clarity about the Persian Gulf and these this battle between ships that be melted and sunk. Well, how is Nostradamus so clearly talking about the Strait of Hormuz as Carmania, which is what the Persian side, the Iranian coast side of the Strait of, where twenty percent of the oil the world passes, that's where their bases are, where their terror boats would come out. And he's describing the Ishmaelites coming out of there in some suicidal naval attack out of Carmania, which is the northern coast of the Strait of Hormuz in Iran. Why so clear? There must be a French connection here, and there is. The French are building a base in the UAE.
 
 [02:44:42] Art Bell:  
 All right, I'm going to. We've got to move quickly, John, because we don't have a lot of time. But we got a lot of callers. You're on the air as
@@ -1204,13 +1246,13 @@ Fast as I can.
 Okay, call line four, please, back there. Okay, you're on the air with John Hogue.
 
 [02:44:58] Caller 10 (Earl):  
-As well, sir. How are you
+Roswells, Art. How are you doing?
 
 [02:45:00] Art Bell:  
 Very well, thank you.
 
 [02:45:01] Caller 10 (Earl):  
-This is Earl Trudger in South Dakota. I had a question for John. What he thought was going to come out of this current debt crisis with an Obamacare, and I wanted to know what he thought. What kind of legacy that President Obama was going to have after he left office?
+This is Earl, truck driving in South Dakota. I had a question for John. What he thought was going to come out of this current debt crisis with Obamacare, and I wanted to know what he thought. What kind of legacy that President Obama was going to have after he left office?
 
 [02:45:16] Art Bell:  
 Oh, that's a good question. All right, I think I've got control of the lines here again. Go ahead.

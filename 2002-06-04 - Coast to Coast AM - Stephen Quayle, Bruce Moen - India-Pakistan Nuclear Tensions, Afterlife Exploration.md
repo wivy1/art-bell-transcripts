@@ -125,7 +125,7 @@ That's what 35 times the size of Hiroshima Nagasaki, right?
 Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. [passage omitted]
 
 [00:15:04] Art Bell:  
-I would guess pretty much. [passage omitted]
+I would guess pretty much. How do you kill more people with a surface burst or an airburst?
 
 [00:15:09] Stephen Quayle:  
 Probably in in the the density of population, the the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.

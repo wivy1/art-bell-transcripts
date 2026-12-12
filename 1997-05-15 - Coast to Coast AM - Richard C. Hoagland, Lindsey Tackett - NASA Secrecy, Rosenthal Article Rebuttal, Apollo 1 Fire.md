@@ -1119,13 +1119,19 @@ And what they found was right at the moment, just before the astronaut on the on
 Right.
 
 [01:52:25] Richard C. Hoagland:  
-To sense for impurities. Right. Apparently, according to the records that came out in the committee hearings, the night before the fire, that instrument had been removed from the spacecraft. It was not supposed to be there. [passage omitted] Oh my
+To sense for impurities. Right. Apparently, according to the records that came out in the committee hearings, the night before the fire, that instrument had been removed from the spacecraft. It was not supposed to be there. Instead, there was a pair of bare wires running to where it would have been on the floor of the spacecraft, where Grissom's feet would have been.
 
-[01:52:56] Art Bell:  
-God! [passage omitted] In
+[01:52:55] Art Bell:  
+Oh my God. So the suggestion obviously is his foot jogged the wires together.
 
 [01:53:01] Richard C. Hoagland:  
-The report, they basically blame him because remember, Grissom was the one whose whose door hatch on the capsule, the Mercury capsule, mysteriously blew off in 1961 during the second flight of the Mercury spacecraft.
+In the report...
+
+[01:53:02] Art Bell:  
+They shorted.
+
+[01:53:03] Richard C. Hoagland:  
+They basically blame him because remember, Grissom was the one whose door hatch on the capsule, the Mercury capsule, mysteriously blew off in 1961 during the second flight of the Mercury spacecraft.
 
 [01:53:22] Art Bell:  
 I recall that, yes.
@@ -1143,28 +1149,40 @@ The inference in the report on Apollo One was that Gus Grissom again had screwed
 Oh, that's screwed up.
 
 [01:53:54] Art Bell:  
-That's absolutely insane. But that's
+That’s absolutely insane. In other words...
 
 [01:53:56] Richard C. Hoagland:  
-What the innuendo is in the written reports.
+But that’s what the innuendo is in the written report.
 
 [01:53:59] Art Bell:  
-So they
-
-[01:53:59] Richard C. Hoagland:  
-Left
-
-[01:53:59] Art Bell:  
-[passage omitted]
+So they left two bare wires there?
 
 [01:54:01] Richard C. Hoagland:  
-Well, let me let me finish. Yes. Finish, right?
+Well, let me finish.
+
+[01:54:02] Art Bell:  
+Yes.
+
+[01:54:02] Richard C. Hoagland:  
+Let me finish, all right?
 
 [01:54:03] Art Bell:  
 Please.
 
 [01:54:04] Richard C. Hoagland:  
-[passage omitted]
+The theory is that those wires were energized. There was electrical power.
+
+[01:54:08] Art Bell:  
+Voltage.
+
+[01:54:09] Richard C. Hoagland:  
+Yeah, voltage, right.
+
+[01:54:10] Art Bell:  
+Yeah.
+
+[01:54:10] Richard C. Hoagland:  
+And caused sparks in a sixteen-pound-per-square-inch full oxygen pressure vessel.
 
 [01:54:17] Art Bell:  
 Right.
@@ -1206,7 +1224,7 @@ The logs that NASA produced claim it had been removed. Now, this is where I'm go
 [passage omitted]
 
 [01:56:05] Richard C. Hoagland:  
-[passage omitted] This took place according to a precise schedule. Accidents can't happen on a schedule. Art. Now, do you see why I'm so intrigued that Betty Grissom, who knows nothing of our forensic analysis, is independently claiming that these men died and NASA covered up the mechanism of their death?
+But you would then have to know that he would kick the instrument at the right time. In other words, if it's time, that's where we go back to the celestial clock. This took place according to a precise schedule. Accidents can't happen on a schedule. Art. Now, do you see why I'm so intrigued that Betty Grissom, who knows nothing of our forensic analysis, is independently claiming that these men died and NASA covered up the mechanism of their death?
 
 [01:56:36] Art Bell:  
 Well, she definitely said cover up. There's no question about that. In this story, she said NASA's investigation of the Apollo 1 fire was quote a cover up from the beginning unquote. And I don't I don't know what that means. I don't know if it means what you're talking about, but cover up is cover up, and this comes from the widow of somebody who spent thirty years, thirty years as as the U.S. astronaut Hall of Fame governing board were in it.
@@ -1655,7 +1673,7 @@ I actually, while we've been in break, I've had a chance to look at the CNN stor
 Correct.
 
 [02:28:18] Richard C. Hoagland:  
-They claim that he used a key, took it out of the ignition, had it with him as he ran down the alley to get into his getaway car, and then threw the key away. that on none of these pieces of evidence, none, not just one out of three or one out of five, but on none of them, have the independent FBI investigators, of which there were a legion, an army of independent, you know, guys looking at this evidence, have they come up with these fingerprints? Now this again boggles the statistics and raises in my mind a pretty important question, and I'm going to put I'm going to hit it right on the head: is McVeigh the designated fall guy to hide a much deeper problem that people did not want us to explore? It's always bothered me that a guy who has just committed the most heinous crime in American history has away men, women, children in a daycare center. Drive 75 miles up a road in a car without a license plate. Which, by the way, when they walk foot by foot back to Oklahoma City, they have never found that license plate. It literally doesn't exist. And he's found in a car by a state trooper, all by his lonesome on a freeway. They don't call them freeways; they call them toll roads or something up there. He has a gun, a loaded gun. He's just committed a heinous crime of mass murder. There's no one around. [passage omitted] He meekly goes to the police station over a license
+They claim that he used a key, took it out of the ignition, had it with him as he ran down the alley to get into his getaway car, and then threw the key away. that on none of these pieces of evidence, none, not just one out of three or one out of five, but on none of them, have the independent FBI investigators, of which there were a legion, an army of independent, you know, guys looking at this evidence, have they come up with these fingerprints? Now this again boggles the statistics and raises in my mind a pretty important question, and I'm going to put I'm going to hit it right on the head: is McVeigh the designated fall guy to hide a much deeper problem that people did not want us to explore? It's always bothered me that a guy who has just committed the most heinous crime in American history has away men, women, children in a daycare center. Drive 75 miles up a road in a car without a license plate. Which, by the way, when they walk foot by foot back to Oklahoma City, they have never found that license plate. It literally doesn't exist. And he's found in a car by a state trooper, all by his lonesome on a freeway. They don't call them freeways; they call them toll roads or something up there. He has a gun, a loaded gun. He's just committed a heinous crime of mass murder. There's no one around. If he shoots the trooper, he gets away. He meekly goes to the police station over a license
 
 [02:30:01] Art Bell:  
 That's a point well made. I it's point. You know, it's I I know. Like with Heaven's Gate,
