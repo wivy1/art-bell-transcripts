@@ -122,7 +122,7 @@ Hello, Art Bell.
 Yes, sir.
 
 [00:28:33] Caller 4 (Cornelius):  
-God bless you. I'm going to miss you. It's [passage omitted] on 970 AM out of Alexandria, Louisiana.
+God bless you. I'm going to miss you. It's Cornelius on 970 AM out of Alexandria, Louisiana.
 
 [00:28:40] Art Bell:  
 Okay, I can't include your last name, so I had I had to eliminate that. We're we're not allowed to use last names on the air, but I I appreciate your sentiment. That's for sure.
@@ -488,7 +488,7 @@ The answer is a definitive yes. We've already caught two guys last year as part 
 So you're saying we caught them?
 
 [01:01:44] Charles R. Smith:  
-We caught them red-handed. They're convicted. Two of them are; they're both currently serving time. They were caught in California. So La Puente and Rosemead, you're looking at Chao Tung Wu and Yi Kwing Chen, and they were planning on selling some of the most sophisticated surface-to-air systems, man-portable surface-to-air systems available. [passage omitted] to be supplied directly to U.S. agents who are posing as terrorists who wished to shoot down American airliners.
+We caught them red-handed. They're convicted. Two of them are; they're both currently serving time. They were caught in California. So La Puente and Rosemead, you're looking at Chao Tung Wu and Yi Kwing Chen, and they were planning on selling some of the most sophisticated surface-to-air systems, man-portable surface-to-air systems available. They were going to bribe a intermediary, essentially a foreign country, and a couple of officials were going to allow the missiles to be transshipped through their country, re-marked as machine parts, and be brought in regular shipping containers here into the U.S., to be supplied directly to U.S. agents who are posing as terrorists who wished to shoot down American airliners.
 
 [01:02:41] Art Bell:  
 And that's the point I was trying to make a little bit earlier. Nothing awful has happened in the country since nine eleven. Now, one would have expected they would have followed up after nine eleven with with quite a bit. Now, I'm trying to give some credit to some of these agencies that really have prevented terrorism from occurring in the U.S. since 9/11. I think they've been doing a reasonably decent job, but they don't get credit, nor do they even really announce many times when they do catch something underway for intelligence reasons. And so they don't get credit for the good stuff they do. What about that?
@@ -797,13 +797,10 @@ So you would be looking at say twenty to thirty of the largest U.S. cities.
 Well, then you'd be looking at a full nuclear exchange, and there would be no more China.
 
 [01:23:36] Charles R. Smith:  
-In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. [passage omitted]
+In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. [passage omitted] things.
 
-[01:24:09] Unknown Speaker 1:  
-[passage omitted]
-
-[01:24:11] Art Bell:  
-Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And that
+[01:24:09] Art Bell:  
+Mm-hmm. Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And that
 
 [01:24:27] Charles R. Smith:  
 Fits.
@@ -1451,7 +1448,7 @@ Hi, yes, Bonney Lake, Washington, and my question is, sir, have you contemplated
 Okay, and so, so the biblical way it's going to all end. He thinks it will be the Middle East, as as many do believe that.
 
 [02:27:02] Charles R. Smith:  
-Biblical issues aside, the Iranians have been the number one leaders when it comes to terrorism. You and I both know that, and they and the Chinese are hip to hip in many cases with weapon systems and development. And it is very disturbing [passage omitted]
+Biblical issues aside, the Iranians have been the number one leaders when it comes to terrorism. You and I both know that, and they and the Chinese are hip to hip in many cases with weapon systems and development. And it is very disturbing when I read about companies like Zibo Chemet sending spray dryers to Iran, which of course are being put into biological and chemical weapons development.
 
 [02:27:34] Art Bell:  
 All right, let's go to Michael in Amargosa Valley.
@@ -1568,7 +1565,7 @@ Yes, sir. Congratulations. Best wishes to you always. Obviously, I have your ema
 A lot of stories like that. You know anything about it, Charles?
 
 [02:34:59] Charles R. Smith:  
-Possible, but I'm actually betting on the AESA technology currently fielded in the F-22, F-18. In essence, super-powered radar system that can be both used for information warfare [passage omitted]
+Possible, but I'm actually betting on the AESA technology currently fielded in the F-22, F-18. In essence, super-powered radar system that can be both used for information warfare, meaning you can get into computers and start planting viruses with it by a good distance without ever remoting, you know, actually being connected.
 
 [02:35:26] Art Bell:  
 All right, listen, Charles. We're out of time. We are done. I really appreciate your appearing tonight, and thank you very, very much.
