@@ -1138,659 +1138,1214 @@ I am, but I want to talk about one more source of a protein that is guaranteed, 
 [01:57:43] Art Bell:  
 All right. Chlorella and apparently something more. Stay tuned. That's next. This is Coast to Coast AM.
 
-[01:58:31] Art Bell:  
-All right, I'll issue my warning again. Some of what is being discussed tonight is obviously disturbing. Certainly would be to children and even some adults. So if you are disturbed by it, turn it off, or turn to a mindless pablum you can find elsewhere on the dial, up and down, no problem. I would strongly suggest that you do not expose children to this. Exercise your adult option, your parental option, and have them leave the room. They ought to be in bed now anyway. School day, they ought to be in bed, right? So they shouldn't be there anyway. Back now to Major Ed Dames. And hi, Major.
+[01:58:15] Art Bell:  
+We were going to talk about protein. Chlorella is one thing that will grow when nothing else will, which is coming soon. You mentioned there was a second source.
 
-[01:59:39] Edward A. Dames:  
-Hi.
+[01:58:27] Edward A. Dames:  
+Chlorella has all the essential amino acids that we need to stay alive, all of them. And it's very healthy, I might add. But it only has about 2 to 3% protein, and therein lies the problem. But there is something else that is a guaranteed food source in the out years that supplies plenty of protein. And you're not going to want to hear this, but nevertheless it's there, and I want people to remember this: earthworms.
 
-[01:59:39] Art Bell:  
-You sound pretty alert for this time of night yourself.
+[01:58:59] Art Bell:  
+Oh.
 
-[01:59:42] Edward A. Dames:  
-Actually, more sleep than you did.
+[01:59:01] Edward A. Dames:  
+They're not very palatable. In fact, I've seen menus called- incorporating them into what has been termed the surprise pie and other things.
 
-[01:59:45] Art Bell:  
-It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth win, and it just comes naturally. All right, here we go. First time caller line. You're on the air with Major Ed Dames. Hi.
+[01:59:11] Art Bell:  
+Oh yeah, I can imagine sort of a chlorella pie laced with earthworms.
 
-[02:00:00] Caller 6:  
-Hi, how you doing, Art?
+[01:59:17] Edward A. Dames:  
+Well, they're very fecund, very- I was going to say fertile, no pun intended. But they eat anything, any organic material, all waste, including human waste. They are super recyclers, and they multiply like mad. So this worm of the earth has all the protein that you need, and it'll be there. It'll be there, and you don't have- and you just have to prepare the ground the right way. And when it all goes to hell in a handbasket and there's nothing left to eat, if you've got a good menu for these, and there are some out there, by the way-
 
-[02:00:01] Art Bell:  
-All right.
+[01:59:53] Art Bell:  
+How do you prepare a worm in any taste-worthy manner?
 
-[02:00:02] Caller 6:  
-Good. I'm fairly young, and I've you know, obviously, my first time caller, and I'm not too sure I understand the concept of which we're talking here. It sounds almost like a prophecy or something like that. But I'm just kind of concerned, like, how would something like this affect, in the most part, or for the most part, the younger people? Like, I'm talking the real young people, the youth. What's the concern there? And my second point is, as far as the food storage which you're talking about earlier, I've come from a real small area here in New Mexico in wide open land, small town, and we've buried several like military food items in the ground for emergencies and stuff like that. And is that what you're talking about?
+[01:59:58] Edward A. Dames:  
+I don't know, Art. I've seen these. All we know is, as remote viewers, that's one of the things that's there.
 
-[02:00:42] Art Bell:  
-Well, how long have you been listening tonight?
+[02:00:04] Art Bell:  
+Yeah, actually, it does make sense. I mean, they live in the earth, so they would- You'd just be better to go out and throw your arms up and say, "Lord, take me now."
 
-[02:00:45] Caller 6:  
-Pretty much the whole time. Pretty much the whole time.
-
-[02:00:46] Art Bell:  
-All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price. Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
-
-[02:01:24] Caller 6:  
-I'm 26.
-
-[02:01:26] Art Bell:  
-26\.
-
-[02:01:26] Caller 6:  
-What I was thinking about is more like you know teens and stuff like that. Even though they might not be listening, I mean, what was, what is the concern with them?
-
-[02:01:33] Art Bell:  
-No, it's really a good question, Ed.
-
-[02:01:36] Edward A. Dames:  
-Well, my stepdaughter is 15. My son is 15. My youngest son is 13. My youngest son wants to learn remote viewing, and has been. The two 15 year olds, they know the kind of information that I'm putting out tonight. They're aware that I do that. I'm in the unfortunate position to have to, on the one hand, try to convince them that they should stay in school and study hard, and on the other hand, knowing that they're going to have to dig in the next couple of years. They're in the unfortunate position of having restless nights, wondering and nightmares. So it's hard all the way around. I don't know what to say about it.
-
-[02:02:25] Art Bell:  
-What about advice to parents of these children? Any words of advice for them?
-
-[02:02:35] Edward A. Dames:  
-It's a personal decision, aren't they? You know, I've talked to parents about who are remote viewers, and they know that this works. And again, it's a personal decision. What do you do with the information? Do you could stick your head in the sand, or you know, pull your neck in and pretend like nothing's happening. But if you don't do that, and you're aware that something is happening, for instance, here's a 26 year old man who's buried food in the ground, C rations or K rations or something like that. Something told him to do that. Maybe it was an insurance policy. But there's something out there. People smell this coming. You can either choose to ignore it or choose to pay attention to it. One way or another, it's very troublesome.
-
-[02:03:20] Art Bell:  
-You know, Ed. Certainly, it's going to be true that there are some people who are better off not knowing, aren't there?
-
-[02:03:28] Edward A. Dames:  
-I believe so. Yes.
-
-[02:03:29] Art Bell:  
-Not everybody's a fighter. Not everybody's going to eat chlorella and worms and do whatever it takes to stay alive. Nor are they going to want to. And they're just better off. Some of them not knowing. I agree with that. That's a hard harsh statement, but I believe it's true, personally. West of the Rockies, you're on the air with Major Ed Dames. Hi,
-
-[02:03:53] Caller 7 (Lynn):  
-Hello. This is Lynn. I'm speaking to you from Kennewick, Tri-Cities, Washington. Yes, and I'm very pleased to have gotten in touch with you. I've got both your books, and my name is spelled like Lynn Whitely. Spelled his first name. All right. But any rate, my question is: Is there any way for us to see this object, this cylindrical object coming toward us, and is there a way to extrapolate the direction from where it come from? If it's with respect to that.
-
-[02:04:19] Art Bell:  
-Or why? Or why not extrapolate and ask if there's any way to stop it?
-
-[02:04:24] Caller 7 (Lynn):  
-Well, that may be a good question too.
-
-[02:04:26] Art Bell:  
-Yeah. All right, Ed. Could anybody see it coming?
-
-[02:04:29] Edward A. Dames:  
-I have a pretty good feeling that NORAD will pick it up coming in. We're not exactly sure how large it is. We haven't done any target geometries on it. That's one way to use remote viewing. A target geometry is to establish a size and as well as shape. We have not done that, but it's going to at least be as big as a bolide as it comes in. And I've got a sneaking suspicion that NORAD will pick it up. Stopping it, you know, who are we kidding? What are we? Right now, we're talking beyond science fiction fantasy, so that's not going to happen.
-
-[02:05:06] Caller 7 (Lynn):  
-All right.
-
-[02:05:07] Art Bell:  
-Well, there you go, caller.
-
-[02:05:09] Caller 7 (Lynn):  
-Well, yeah, thank you very much. Also, people can listen to your program when they get connected, so they can turn the radio off anytime.
-
-[02:05:14] Art Bell:  
-That's right. All right, thank you. Now take care. All right, here's a pretty good question for you, Ed. Art, what kind of track record does Ed Dames or his remote viewers have in terms of predicting future probabilities? Please ask him to be as specific as possible about what they have predicted and what they have been on target about. In other words, your track record.
-
-[02:05:39] Edward A. Dames:  
-I think first thing to understand is that in terms of predicting and crystal ball stuff like this, we're not doing that. We're extracting information that already exists as 100 likelihood somewhere in another domain. In this case, the collective unconscious. If you look at our website, in the on the website, we have examples of our work and the TWA Flight 800 work that we have shows the work that we've done to indicate what part of the aircraft broke and how it initiated a sequence of events. The frogs, the deformed frogs. Although those frog that information could have been derived from open source literature, that was an example of technical remote viewing done in-house at PSI TECH as a milestone, as a mile marker to predict the collapse of ecological collapse on Earth. I have to think back, but I think the best examples we have are on our website, and they deal not necessarily with the future because we've only been around publicly for about four years.
-
-[02:07:05] Art Bell:  
-Sounds about right.
-
-[02:07:06] Edward A. Dames:  
-Yeah, we did work for Fortune 500 companies quietly for the first five years of the company's existence. So most of our open source work has only been in the last four years or so.
-
-[02:07:19] Art Bell:  
-Okay, but in that time, if you look at the major projects that you have engaged in at PSI TECH, what would the record look like?
-
-[02:07:28] Edward A. Dames:  
-In terms of future stuff.
-
-[02:07:30] Art Bell:  
-Sure,
-
-[02:07:31] Edward A. Dames:  
-Not mostly generic global stuff, generic global ecological things. That's one of the reasons I'm sending you that envelope that I want you to notarize. It details the death of a U.S. leader next year.
-
-[02:07:50] Art Bell:  
-Depend on it. I will do it.
-
-[02:07:51] Edward A. Dames:  
-So our track record is good with regard to as you look on the website with regard to high visibility projects like the like murders and disasters, but we don't have much of a track record yet on future stuff.
-
-[02:08:07] Art Bell:  
-All right, hi Art. Ask Major Dames if he sees the government in Washington relocating elsewhere during this two to four year problem, Mad Max problem time.
-
-[02:08:20] Edward A. Dames:  
-Don't have any information on that. That's not something we've targeted. Although we have looked at the death of a U.S. leader, and we really have concentrated on that. And that's as a result of let's say let's call it an act of God, natural causes.
-
-[02:08:39] Art Bell:  
-I wonder if the somewhat less than Amazing Randi would consider the sealed envelope notarized to be a good test.
-
-[02:08:49] Edward A. Dames:  
-Probably not. I mean, if you think about it, I've been engaging in some Amazing Randi stuff tonight, viz. the Phoenix Lights. That's kind of stuff.
-
-[02:08:58] Art Bell:  
-You have. Yeah, he does. No, it's absolutely true. Wildcard line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, twice, three times, gone. That's one more than I usually give him. First time caller line, you're on the air with Major Ed Dames. Hi.
-
-[02:09:15] Caller 8:  
-Hi.
-
-[02:09:16] Art Bell:  
-Where are you, sir?
-
-[02:09:17] Caller 8:  
-I'm in California.
-
-[02:09:18] Art Bell:  
-All right, go ahead.
-
-[02:09:20] Caller 8:  
-Well, I have a couple questions in regards to.
-
-[02:09:23] Art Bell:  
-You're going to have to speak up.
-
-[02:09:24] Caller 8:  
-Well, I have a couple questions in regards to you know the Project Lucid, you know, which pertains to basically you know ID cards being implanted in you know.
-
-[02:09:38] Art Bell:  
-I can't even hear you, sir. Something about ID cards.
-
-[02:09:41] Caller 8:  
-Yeah. Basically, I was wondering basically, if Major Ed can possibly or has possibly viewed Project Lucid.
-
-[02:09:54] Art Bell:  
-Project Lucid, have you ever heard of that, Ed?
-
-[02:09:58] Edward A. Dames:  
-No, I haven't.
-
-[02:10:02] Caller 8:  
-Basically, pertains to devices or implants in children and possibly, you know, humans in the near future. And if that is all, or if that is a real,
-
-[02:10:20] Art Bell:  
-You're talking about implants, right?
-
-[02:10:23] Caller 8:  
+[02:00:14] Edward A. Dames:  
 Yeah.
 
-[02:10:24] Art Bell:  
-All right, Ed. Do you know anything about implants? Everybody's always worried about implants. The government shall implant us with this and that.
+[02:00:14] Art Bell:  
+It's that or chlorella and worms.
 
-[02:10:30] Edward A. Dames:  
-I know about some work that the French have done in implanting credit cards, miniature credit cards, in under the skin in the wrist area. But other than that, no.
+[02:00:17] Edward A. Dames:  
+Well, there'd be no- there'll probably be no fish, so you have to use earthworms for something.
 
-[02:10:43] Art Bell:  
-Really, the French have actually done some of that.
+[02:00:23] Art Bell:  
+As a matter of fact, fish are already in trouble, and I guess you know about this Pfiesteria business closing waterways now in Maryland, of all places. And it appears as though Pfiesteria is something that lays at the bottom of the ocean and awaits the proper pollutants, which I guess it is now receiving because it's activating, leaving lesions, bloody lesions on fish, and now human beings too. They are learning this is now affecting human beings. So, you know, Ed, you're saying a lot of things that a lot of people don't want to hear, and that makes them angry.
 
-[02:10:45] Edward A. Dames:  
-Yeah, on the in the French Riviera, it's very convenient. You don't have to walk around with a wallet. You can slide your hand underneath a scanner and charge your drink or something like that.
+[02:00:59] Edward A. Dames:  
+But what I want them to remember, and I know how angry people become when they hear this, what I want them to remember is in the out years when they look around and there's very few things left to eat, remember what I said about earthworms and chlorella. This green algae and these earthworms will keep you alive. If you have other problems and you don't know what the source of the problem is, then I would advise you to learn technical remote viewing today as fast as you can.
 
-[02:10:58] Art Bell:  
-But it would be somewhat painful converting from gold to platinum, wouldn't it? I mean, one's got to come out, and the other's got to go in. No, that was a joke, Ed.
+[02:01:29] Art Bell:  
+There would not be enough protein then in chlorella to keep you alive properly over a long period?
 
-[02:11:07] Edward A. Dames:  
-I went over my head.
+[02:01:34] Edward A. Dames:  
+There would be if you ate a lot of it each day. You'd have to have big cakes like the Soylent Green type of cakes that we saw in the movie. And in fact I think that that idea filtered down to the writer's mind when he made the movie, wrote the movie Soylent Green.
 
-[02:11:09] Art Bell:  
-East of the Rockies, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. West of the Rockies. You're on the air with Major Ed Dames. Hi.
+[02:01:49] Art Bell:  
+Well, I'll tell you this: I'd eat a lot of chlorella before my first worm.
 
-[02:11:20] Caller 9 (Kevin):  
-Hey, Art. It's Kevin.
+[02:01:54] Edward A. Dames:  
+Well, you don't know. I've heard that actually people who try these things like surprise pie, that's one of the names of a recipe that I've heard. Evidently it's fairly palatable, but I do not know how they make it palatable right now. I guess I'll research it.
 
-[02:11:21] Art Bell:  
-Yes, Kevin.
+[02:02:10] Art Bell:  
+It's just the idea of it. I mean, if you really didn't know, but the problem is you would know.
 
-[02:11:22] Caller 9 (Kevin):  
-Been calling you for a while now. I'm calling from Glenwood Springs, Colorado. Okay. Hey. Well, I've been trained extensively in survival, and I've done a lot of remote viewing over the years of my own independently, and I've done a lot of research into all the world religions and a lot of prophetic aspects of it. And I'm listening to what he's saying, and a lot of it, I can go right along with. It's a little more vague than what's actually available to me and my sources, and I was just wondering if he had he would consider New York being the most likely target as per a guest you had on a few years back, who made several predictions about New York, and each one of them was accurate right down to the day.
+[02:02:15] Edward A. Dames:  
+Well, Art, pond scum. Pond scum and earthworms. That's what we're talking about here.
 
-[02:12:23] Edward A. Dames:  
-I have not targeted New York as a geographical location on a trajectory. That's what we would do: a place or a person, enterprise, a group of people we could subject to a timeline. In other words, we look at the trajectory of in terms of state space analysis. We apply technical remote viewing to a thing or a place, look at it in time, mark the significant changes, and go in and explore each change. We haven't done that for New York City.
+[02:02:22] Art Bell:  
+Pond scum. Well, that's what chlorella is, really.
 
-[02:12:51] Caller 9 (Kevin):  
-Oh, okay. Because we're looking at what we're looking at is possibly one of these backpack bombs being transported into New York.
+[02:02:25] Edward A. Dames:  
+Yes, freshwater algae with a big central nucleus that can repair damage really easily.
 
-[02:13:01] Edward A. Dames:  
-It could very well be. But the first one's going to pop on the Korean Peninsula, and the second one's going to go on the Iberian Peninsula. After that, don't know.
+[02:02:31] Art Bell:  
+Well, I can stomach that. Really, chlorella is something that I can just barely stomach. And imagine I would eat before I'd starve. Earthworms, marginal, but maybe. All right, let's try a few questions. It's going to lead us, I'm sure, back to places we've already been. Wildcard line, you're on the air with Major Ed Dames. Hello.
 
-[02:13:10] Caller 9 (Kevin):  
-Okay. Well, we'll see. I believe it's going to be New York, and it's going to probably be within the next probably within the next twenty four months.
+[02:02:56] Caller 6:  
+Good evening, Art. Good morning, Art. Hi, Ed. How you doing?
 
-[02:13:19] Art Bell:  
-All right. Thank you very much. There is an old there is another remote viewer who's been saying this for some time. Ed, as you well know, I don't need to name him. You know who he is. That New York would be the target, and that it would be fairly soon.
+[02:03:02] Art Bell:  
+Pushing my VIP button as I should have. Ed, are you there?
 
-[02:13:36] Edward A. Dames:  
-That was one of my errant students.
+[02:03:05] Edward A. Dames:  
+I'm here.
 
-[02:13:39] Art Bell:  
-I know about this. Uh huh. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+[02:03:06] Art Bell:  
+All right, let's try it again. Now, this gentleman calling from where, please?
 
-[02:13:44] Caller 10:  
-Good morning, Art, Ed. How are you?
+[02:03:11] Caller 6:  
+I'm in Las Vegas.
 
-[02:13:46] Art Bell:  
+[02:03:12] Art Bell:  
+All right, you're on the air now with Ed.
+
+[02:03:14] Caller 6:  
+Thanks for taking my call, Art. Hi, Ed.
+
+[02:03:16] Edward A. Dames:  
+Hi.
+
+[02:03:17] Caller 6:  
+Yeah, first of all, I want to tell Art real quick, the first hour you were on, or 40 minutes of your show didn't come through here in Las Vegas.
+
+[02:03:24] Art Bell:  
+I am aware of that.
+
+[02:03:25] Caller 6:  
+Okay.
+
+[02:03:26] Art Bell:  
+They had, you know, transmitter troubles or something, but-
+
+[02:03:28] Caller 6:  
+Oh, I-
+
+[02:03:28] Art Bell:  
+What I did will re-air, obviously, I think in Las Vegas between 3 and 4.
+
+[02:03:36] Caller 6:  
+Right. Okay, great. I want to know, Ed, since I'm a remote sensor, which is a naturally born remote sensor, what your opinion is on remote sensors, since we don't base any of our opinions off large-scale technological, military-funded type psychic cohesiveness, but we nonetheless can predict things and we try to warn people of them. At least we- I would like to think we do.
+
+[02:04:04] Art Bell:  
+All right, but the question, Ed, is reliability, isn't it?
+
+[02:04:08] Edward A. Dames:  
+Well, he's a natural psychic, or people like that are natural psychics, and they are born to the right on the bell curve in terms of getting data, but they're not consistent. And for military purposes and for life or death, in life or death circumstances, we had to have a tool that was on, dead on, all the time, every time. And natural psychics were not consistent enough for us to do that. Now, when we train a natural psychic, if they toe the line, they not only become professionals, but they can become superstars.
+
+[02:04:51] Art Bell:  
+Ah, here's a pretty good question for you. The man I just spent, I thought, saying goodbye to because I thought he was leaving, Dannion Brinkley, is not a natural psychic, but became one when he was struck by lightning. Now, all of this is well documented, Ed. There's absolutely no question about it. I mean, the guy's shoes, the nails in his shoes were riveted to the floor. He was on fire. It disrupted his body to this very day. I mean, terribly. He walked with crutches for months and months, or even years, really. And he became psychic after this occurrence. And this does occur. That's a different kind of psychic, isn't it? Some are born natural psychics. Others seem to have something traumatic that occurs to them that makes them psychic.
+
+[02:05:37] Edward A. Dames:  
+That's correct. There are some famous cases along these lines besides Dannion. Peter Hurkos, the Dutch painter who fell off the scaffold and hit his head, is a case in point. When I was in the Pentagon, I got a lot of the nut letters that were sent to the Pentagon along these lines. And there was an individual, a young man, who was institutionalized by his father about twice a year with paranoid schizophrenia, and he would write us letters and talk about secret projects that were going on in various places, and he was dead on. But that was only- he was only dead on and very accurate during those bouts of paranoid schizophrenia. I would have to subject each one of these cases to technical remote viewing to determine the causal factors that are behind that to understand why, and we have not done that.
+
+[02:06:28] Art Bell:  
+Okay, east of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[02:06:33] Caller 7:  
+Hello, how are you?
+
+[02:06:34] Art Bell:  
+Fine.
+
+[02:06:36] Caller 7:  
+I'd like to ask the Major something first. I have a couple of comments and questions. Speaking specifically about the last incident you described about the young man, I had something that happened to me one morning in my home in my small town, and-
+
+[02:06:59] Art Bell:  
+Where are you, by the way?
+
+[02:07:00] Caller 7:  
+I'm in Louisiana. I'm originally from a small place called Mamou.
+
+[02:07:04] Art Bell:  
+Okay.
+
+[02:07:06] Caller 7:  
+And I was getting into an argument with my parents, so I decided to just walk around the block and do a little bit of prayer and meditation. And I saw this beautiful, fabulous sunrise, and I began to- these words came out of my mouth, saying, "Holy, holy, holy Lord, God of power and might. Heaven and earth are full of your beauty." And I didn't expect anything to happen. And I got back, and I noticed as I walked towards my home, there was something falling out of the air, and I caught it. And the moment it fell into my hands and I looked at it, I knew what it was, and it was manna. And I can describe it. I can tell you what it tastes like, what it looks like. I even had two witnesses who saw it.
+
+[02:08:12] Art Bell:  
+Well, that's like manna of the Bible, Ed. I'll tell you what question it brings to mind, and that is prayer. I should ask you about prayer. They've done a lot of interesting work, Ed, with prayer, and there was- CNN was running a series last week, much like this gentleman was talking about, not specifically, but much like it. And there was a physician on there, and he was saying there is absolutely no question about the power of prayer. Now, he suggested that it may well be like, you know, the sugar pills that people are getting and giving, placebos, that they work 70% or 80% of the time. Placebo will actually work to cure a physical ill. So he said, you know, it may not matter what you have faith in. The key word is faith. Is that why the power of prayer works, Ed? Or do you imagine there to be more to it than that?
+
+[02:09:16] Edward A. Dames:  
+I'm not certain how it works. The factors, the spiritual mind factors, and one's connection and all, I don't know personally. I just know how powerful it is. A whole lot more powerful than remote viewing. And as you might know, there's two. We recognize two types of prayer, generally speaking: intercessory, the thing that many of us are doing for your friend right now as he lays in the hospital, and petitionary prayer, the kind of prayer we do for ourselves. And it's just a very powerful thing, Art, and it's a whole lot more powerful than what I deal with in my business. But it's very personal.
+
+[02:09:59] Art Bell:  
+That's quite a statement to make. I'm surprised to hear you making that. In fact, on what basis do you make that?
+
+[02:10:09] Edward A. Dames:  
+You can't engage in technical remote viewing for a long time without becoming very, very aware that there's something greater up there that you're starting to scaffold your way into. And then you realize that, whoa, this is just a stepping stone to something bigger. And the something bigger is a very, very spiritual environment. I mean, let's not kid ourselves here. We die and our souls leave. They go somewhere. This place is a big garden, this thing that we're destroying that's getting help, outside help now. Souls being harvested here. We're very much like flower heads that are cut and harvested, or ears of corn. Our bodies, or the rest of the green stuff, just goes back to fallow, and our minds kind of slough off, and the energy there dissipates. But these souls, they're harvested, and we hesitate to use the G word a lot, especially us technocrats like me, but that's what's leading this planet.
+
+[02:11:13] Art Bell:  
+Do you have any idea of the nature of souls? In other words, when we die, whether in fact we lead multiple lives, as in reincarnation, or whether our experience here on Earth is a one-time affair? Any thoughts on the nature of the soul?
+
+[02:11:36] Edward A. Dames:  
+Looks like it's a one-time affair.
+
+[02:11:39] Art Bell:  
+One-time affair, one shot, huh?
+
+[02:11:40] Edward A. Dames:  
+One time. I had this idea about past lives, that as remote viewers, we tune into the idea of a past life. It's like just that. We're tuning into a life that's like ours, like on a radio dial. I think I may have talked to you about this before, where our personalities may be very, very much like someone in the past who has lived. That the template or the mold of personality may be so similar that we actually tune into that on the radio band, so to speak. For instance, two AM radio stations can share the same frequency, and you can hear both of them.
+
+[02:12:15] Art Bell:  
+Okay, is this an opinion that comes from Ed Dames, or is this some sort of result of remote viewing?
+
+[02:12:22] Edward A. Dames:  
+It's both. It's not a locked-in thing. I don't hang my hat on it, but the evidence that we have to date, it's in the area of continuity of consciousness. See, we don't have chain of custody on the soul when it leaves.
+
+[02:12:37] Art Bell:  
+That's a good way to put it. Hold on, Ed. We're at a break point. We'll be right back. My guest is Major Ed Dames. This is Coast to Coast AM.
+
+[02:12:46] Art Bell:  
+Major Ed Dames. Major, are you there?
+
+[02:12:49] Edward A. Dames:  
+Still here.
+
+[02:12:50] Art Bell:  
+Good. Well, let's see who wants to kill the messenger and who wants to just ask good questions. West of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[02:13:00] Caller 8 (Dave):  
+Yeah, good morning, gentlemen. This is Dave in Fresno, first-time caller.
+
+[02:13:02] Art Bell:  
+Hi, Dave.
+
+[02:13:03] Caller 8 (Dave):  
+Hi. I was curious, will the spores from this inbound cylinder have any possible negative impact on humans or animals?
+
+[02:13:12] Edward A. Dames:  
+It doesn't appear so. It appears like you could stand right next to the impact crater. In fact, we have sketches of individuals in the impact crater generally having fun, and there's zero impact on mammals and animals.
+
+[02:13:28] Art Bell:  
+Directly.
+
+[02:13:29] Edward A. Dames:  
+Yeah, it appears to be nitrogen-fixing plants.
+
+[02:13:33] Caller 8 (Dave):  
+Ah, that's interesting. And about the Phoenix Lights, something I've been thinking about, could it possibly have been something that was out of phase with a- slightly, just enough for it not to have any radar contact?
+
+[02:13:48] Edward A. Dames:  
+No, as far as we're concerned, no. You know, we stand by our work, our commercial work, the same way we stand by this. It was UV lasers and that's it.
+
+[02:13:59] Caller 8 (Dave):  
+Interesting. Okay, 73s, Art. Get some sleep.
+
+[02:14:02] Art Bell:  
+Take care. Thank you. On the first-time caller line, you're on the air with Major Ed Dames. Hi.
+
+[02:14:08] Caller 9 (Marty):  
+Hello, Art.
+
+[02:14:09] Art Bell:  
+Hello, where are you?
+
+[02:14:10] Caller 9 (Marty):  
+Fine. This is Marty calling from Oakland, New Jersey. How are you this morning?
+
+[02:14:13] Art Bell:  
 Just fine.
 
-[02:13:47] Caller 10:  
-Fine, good. Ed, you were talking about a like-minded community. That was very interesting to me. Is this a community that's already in existence that you're going to meet up with, or are they going to meet up with you?
+[02:14:15] Caller 9 (Marty):  
+Earlier on, your guest, the Major, alluded to a couple of things. One was the Earth's magnetic field, and the other thing he alluded to were these incredible droughts taking place in North Korea, New Guinea, while other places on the globe are now receiving as much rainfall in three days as they normally get in an entire year.
 
-[02:14:00] Edward A. Dames:  
-Well, my point was simply that we're not going to be able to make it alone through hard times for as long as the hard times are going to be in place. It's going to take communities, communities of like-minded people in order to survive.
+[02:14:35] Art Bell:  
+That's fact.
 
-[02:14:17] Caller 10:  
-I think what it's going to be is the start of, I know this sounds religious, the first nation of God on Earth. After all these changes, the only people that are really going to be left, that are actually going to survive all this stuff, are going to be those kind of people. I don't know if you remember, Art, you had a guy on Dreamland earlier in the year, Richard Noone, about 5/5/2000. Oh yes, right. He talked about the Adelphi organization. You were asking how you're going to survive all these things, and he's talking about the group that was going to go up in those pressurized blimps.
+[02:14:36] Caller 9 (Marty):  
+About 15 years ago, there was a story in the news stating that the United States government was going to loan to the Soviet Union two machines known as geomagnetic weather modification units. These are machines that allegedly generate an electromagnetic field 100,000 times more powerful than the Earth's magnetic field. And what these machines do is they use electromagnetic energy to alter regional weather patterns. And the purpose of this loan was to extend the Soviet wheat growing season. Can your guest comment at all about the existence of these machines and the possible effects they're having on the global climate?
 
-[02:14:50] Art Bell:  
-That's right.
-
-[02:14:51] Caller 10:  
-Right. Do you know anything about them, either of you? It's called the Adelphi organization. It's headed by Richard Kieninger.
-
-[02:14:58] Art Bell:  
-Well, I've heard of them.
-
-[02:14:59] Edward A. Dames:  
-I have not.
-
-[02:15:00] Caller 10:  
-Very interesting group. It's a good group to remote view. Very interesting, very special group of people.
-
-[02:15:08] Art Bell:  
-Well, according to Ed, I would think a blimp would not be a place you'd want to be. He's saying you need to be underground, right, Ed?
-
-[02:15:17] Edward A. Dames:  
-Well, if you're in the wind, then you have no wind to blow past you because you're in the wind current. I mean, you know that if you're in a balloon, then there is no wind speed. You're in the wind. That's true. The wind is blowing you, so you're not subject to the kinds of winds that you're subject to if you're stationary.
-
-[02:15:38] Art Bell:  
-So that might be an idea. Interesting idea, huh?
-
-[02:15:41] Edward A. Dames:  
-Uh-huh.
-
-[02:15:42] Art Bell:  
-All right. Well, there's a lot to think about. All right, Ed, hold on. We've got a half hour to go. Stay right there. My guest is Major Ed Dames, PSI TECH's Ed Dames, and he was in the military remote viewing program, and now is in the civilian private sector. And he is a fascinating guy with some pretty worrisome things to say. If you have a question, come now.
-
-[02:16:44] Art Bell:  
-Good morning, everybody. My guest is Major Ed Dames. PSI TECH's Ed Dames, a remote viewer who came from the military program to the private sector, and has been a frequent guest here. Somehow that song really works if you listen to the words, doesn't it? Anyway, good morning. Glad to have you along on the show this morning. Here we go once again, Major Ed Dames, back there. You're in position, and let me push this button. First time caller line, you're on the air. Hi.
-
-[02:17:55] Caller 11:  
-Hi. Am I on?
-
-[02:17:56] Art Bell:  
-You're on.
-
-[02:17:57] Caller 11:  
-Okay.
-
-[02:17:58] Art Bell:  
-Where are you?
-
-[02:17:58] Caller 11:  
-I'm in Mobile, Alabama.
-
-[02:18:00] Art Bell:  
-All right,
-
-[02:18:00] Caller 11:  
-And I have two questions, if I may. The first question is for both of you, okay? Because if you have heard of this man, or even if you haven't, I'd like if perhaps you could get him on as a guest, maybe in sometime in the near future. Have either of you heard of Dr. Carl Baugh? B-A-U-G-H. He is the director of Creation Evidences Museum in Glen Rose, Texas. And
-
-[02:18:25] Art Bell:  
-I'm familiar with his organization.
-
-[02:18:28] Caller 11:  
-Okay, the reason I bring him up is because he speaks a lot about the Earth's electromagnetic field and some of the topics y'all have mentioned tonight.
-
-[02:18:36] Art Bell:  
-Yes,
-
-[02:18:36] Caller 11:  
-As well as you know, evidences for creation. But
-
-[02:18:39] Art Bell:  
-Sure,
-
-[02:18:39] Caller 11:  
-I think that would be a very interesting show as well.
-
-[02:18:42] Art Bell:  
-Okay.
-
-[02:18:42] Caller 11:  
-And my question for the major is, he mentioned earlier what he got or viewed when he did remote viewing on Satan and the Antichrist?
-
-[02:18:52] Art Bell:  
-Yep.
-
-[02:18:53] Caller 11:  
-I was wondering if he's done it on God and also perhaps the person of Jesus Christ as the Son of God and what he got.
-
-[02:19:01] Art Bell:  
-Oh yes, I can tell you. The answer is yes. That was Jesus Christ, of course, would be a favorite, obvious topic, right, Ed?
-
-[02:19:10] Edward A. Dames:  
-Jesus Christ of Nazareth. Jesus Christ, as a technical remote viewing target, produces ideas. I don't want to get into the ideas right now, but Jesus of Nazareth as a person, and then we get an individual. We use, for instance, Jesus of Nazareth and the crucifixion as a training target, so we get to see a centurion and a lean to nailing a person to a board.
-
-[02:19:38] Art Bell:  
-So, so you really get to see that.
-
-[02:19:40] Edward A. Dames:  
-Yes, we do.
-
-[02:19:43] Art Bell:  
-That must be.
-
-[02:19:44] Edward A. Dames:  
-And God, as a matter of fact, yesterday as a I graduated a Taoist priest and a kung fu master, and his blind-that is, he had no idea what the target was. His blind graduation solo was a two-hour solo. Was the origin of God.
-
-[02:20:09] Art Bell:  
-Wow. All right, wildcard line. You're on the air with Major Ed Dames. Hi.
-
-[02:20:15] Caller 12:  
-Another great show, Art.
-
-[02:20:17] Art Bell:  
-Thank you.
-
-[02:20:17] Caller 12:  
-I've been glued to my radio. Good morning, Major Dames.
-
-[02:20:21] Art Bell:  
-Good morning.
-
-[02:20:21] Caller 12:  
-I have two or three questions. I'll go with as many as Art has time for.
-
-[02:20:26] Art Bell:  
-All right. Where are you, by the way?
-
-[02:20:28] Caller 12:  
-I'm in South Carolina.
-
-[02:20:29] Art Bell:  
-Okay.
-
-[02:20:30] Caller 12:  
-First thing I'd like to ask is, where's the nearest place to me that might be suitable for living in the near future?
-
-[02:20:38] Art Bell:  
-Huh?
-
-[02:20:40] Edward A. Dames:  
-Depends on the individuals we find. We hit the search term sanctuary. We get as a technogroup, remote viewing search terms, going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves, caves, caves.
-
-[02:21:23] Art Bell:  
-Remember, caves or lava tubes. Remember keyword underground.
-
-[02:21:27] Caller 12:  
-Yes. Well, I don't think we have anything like that here in South Carolina.
-
-[02:21:32] Art Bell:  
-Then you need to dig.
-
-[02:21:33] Caller 12:  
-That might be a good idea.
-
-[02:21:37] Art Bell:  
-You do have shovels in South Carolina.
-
-[02:21:39] Caller 12:  
-Oh yes, we have those, and we may be using them soon. I'd also like to ask that before the end of the show if you'll give us your web address one more time.
-
-[02:21:48] Art Bell:  
-Ah, mine or Ed's?
-
-[02:21:49] Caller 12:  
-Oh, I'm sorry, I meant to say Ed's.
-
-[02:21:51] Art Bell:  
-Okay, well, we will do that. But if you'll go to my website and just go down to the scheduled guests, you'll see Ed's name there. Just
-
-[02:21:58] Caller 12:  
-I'll be there for a few days.
-
-[02:21:59] Art Bell:  
-Okay.
-
-[02:22:00] Caller 12:  
-I won't be able to get hold of it tonight.
-
-[02:22:02] Art Bell:  
-All right, all right. Well, it's there as an internal link, I'm sure. Nevertheless, Ed, what is the address?
-
-[02:22:08] Edward A. Dames:  
-`Www.trv-psitech.com`. Otherwise, we do have it as a regular link, so
-
-[02:22:21] Art Bell:  
-No problem, folks. Just go to `www.artbell.com` and you'll see Ed's.
-
-[02:22:25] Edward A. Dames:  
-And again, we have a we have staff there all the time in chat rooms and bulletin boards, assisting individuals who are learning TRV via the tapes. So there's always a presence there.
-
-[02:22:36] Art Bell:  
-Very good. All right, first time caller line. You're on the air with Major Ed Dames. Hi.
-
-[02:22:41] Caller 13 (Catherine):  
-Hello. Hello. Hi, this is Catherine from Hollywood, California.
-
-[02:22:45] Art Bell:  
-Hi, Catherine.
-
-[02:22:45] Caller 13 (Catherine):  
-How are you doing?
-
-[02:22:46] Edward A. Dames:  
-Right down the road.
-
-[02:22:47] Caller 13 (Catherine):  
-I had a couple of quick questions for Ed, and then one for you, too, Art. Okay. I was wondering, this interdimensional beings that weren't what they appeared to be-that your viewer, that the gentleman called in, you know, the freaky caller that coupled it last week.
-
-[02:23:00] Art Bell:  
-Oh yes.
-
-[02:23:01] Caller 13 (Catherine):  
-Well, he said they weren't what they appear to be. Yes. Could that possibly be the idea of what Ed was speaking about this false prophet, this like individual that isn't what it appears to be? I mean, I know he had said kind of comment on he you'd either I don't know whether you said that you had remote viewed something to do with that, or you.
-
-[02:23:19] Art Bell:  
-No, it's going to. Is intending to.
-
-[02:23:22] Edward A. Dames:  
-Well, we're going to look at. We're going to use that individual as a jump-off point to find out what's behind that. You know, is this a kosher call or a crank call? And but I'm particularly interested in the actual event of why the plug was pulled on the show in conjunction with that very interesting call. So we want to get behind that. The only interdimensional beings that we're familiar with in terms of technical remote viewing are what the Navajo call shapeshifters, and those are very those appear to be real things, real creatures. I don't want to talk a lot about them tonight.
-
-[02:23:58] Caller 13 (Catherine):  
-Okay. Now that concept you were saying about earlier, about we were saying that you didn't want people to remote view. I think it was the devil because of the images of torturing children, or you said it was the.
-
-[02:24:07] Edward A. Dames:  
-Actually, we never remote viewed the idea of the devil, but we have remote viewed the topic of Satan. And when we do that, each time we do, it's always a similar situation. It's not the same situation each time. The same point in the collective unconscious is what happens.
-
-[02:24:25] Caller 13 (Catherine):  
-Would it be kind of like the idea we had, the proverbial idea of evil? Then, I mean, is that? What I'm saying when you talked about things like the torturing of children or these like horrific type things, I mean, is it maybe an all encompassing evil type concept, and that's why it's not it's the same every time? Or
-
-[02:24:40] Edward A. Dames:  
-It is the same scenario each time. It is the same scenario: children being tortured and killed. So that's what we're pulling down from the collective unconscious when we go up against that search term of Satan. That's all I can say.
-
-[02:24:57] Caller 13 (Catherine):  
-Okay, and Art, I wanted to find out. I know you commented a little earlier, and that you've got Module One yourself.
-
-[02:25:03] Art Bell:  
-Oh yes.
-
-[02:25:04] Caller 13 (Catherine):  
-And I was wondering, you know, because I haven't ordered it yet. I do intend to, but I was wondering, did you have any experiences or like any opinion about it, like other than you do believe, you know, you put a lot of validity in it? I mean, what kind of experiences have you had so far?
-
-[02:25:17] Art Bell:  
-Have I remote viewed? Is that your question? No, I have not yet. I found the module to be incredibly informative, incredibly well produced. The real meat of remote viewing will occur in the second module. The meat of how to do it is, would that be a fair statement, Ed?
-
-[02:25:37] Edward A. Dames:  
-The first one exposes you to the techniques, let you know what it is, and that you can do it, and that it's real. But the second one is there are all the problem solving tools. That's a four tape set.
-
-[02:25:47] Caller 13 (Catherine):  
-Now, Ed, have you also remote viewed anything having to do with them? I mean, this is a real worldly concept, so I don't really know if it would be something. But like the roles of men versus women, like is there any sort of? I'm saying, I mean,
-
-[02:25:59] Edward A. Dames:  
-Only in one regard. Only in one regard, and that is with regard to the idea of the Gaia concept. It appears that the male element on the planet is the extremely violent one, and is what is causing a reaction in terms of Gaia, in terms of the of Earth's response, and you don't see women going around, you know, committing violent acts. It's the male element that is eliciting a response in some regard. Other than that, no.
-
-[02:26:34] Caller 13 (Catherine):  
-Okay. Well, thank you so much.
-
-[02:26:35] Art Bell:  
-All right. Thank you.
-
-[02:26:36] Caller 13 (Catherine):  
-I'll keep listening.
-
-[02:26:37] Art Bell:  
-All right. Good. Somebody asking again about a shift in the magnetic field, saying that you said you would explain it and how we could survive it. He never did explain it. Would you please ask him to explain it this evening?
-
-[02:26:54] Edward A. Dames:  
-It. I'm not sure if that's going to happen. And it looks getting something in '99 that's a very powerful global event that affects the entire Earth at once, and it appears to be a collapsing magnetic field. But we are not exactly sure about that. We haven't paid a lot of attention to it. We're being overcome by events, and in fact, our company has dropped a cure for AIDS as a project. We're on to something, and it was very important to us. We've dropped it completely because of events that are fast upon us.
-
-[02:27:33] Art Bell:  
-Wow!
-
-[02:27:33] Edward A. Dames:  
-So we're not looking out at '99 anymore. We're looking right here at the end of '97 and '98.
-
-[02:27:40] Art Bell:  
-You're suggesting, in effect, that a cure for AIDS is somewhat academic.
-
-[02:27:45] Edward A. Dames:  
-It's doable, but it is academic and now problematic because we're being overcome by events that are eclipsing things like that. Today, what might seem an extremely important, significant thing for our company to be doing, we it's not even on the back burner anymore. We've dropped it.
-
-[02:28:06] Art Bell:  
-All right, east of the Rockies, you're on the air with Major Ed Dames. Hello.
-
-[02:28:10] Caller 14:  
-Hi, Art. Hi. Hello, Major Dames. Several times now, he's been on the program. Major Dames has commented on economic collapse.
-
-[02:28:18] Art Bell:  
-Right.
-
-[02:28:19] Caller 14:  
-Specifically, use those terms, and we've never heard him elaborate.
-
-[02:28:23] Art Bell:  
+[02:15:17] Art Bell:  
 All right.
 
-[02:28:23] Caller 14:  
-My specific question is: Am I better off owning everything free and clear, or should I mortgage to the max?
+[02:15:18] Edward A. Dames:  
+I don't know anything about the machines. I do know about some exchanges that were along the lines of weather modification, but they had nothing to do with geomagnetic field alterations. They were with- in fact we even had a corroboration- corroborating project with the Chinese, and they dealt with cloud seeding. That's all.
 
-[02:28:30] Art Bell:  
-That is an interesting question. Economic collapse, the market is roaring along, up and down, up and down. But basically, the economy is. I saw. I think I saw USA Today. The headline yesterday was sizzling. How long will this sizzling continue?
+[02:15:40] Caller 9 (Marty):  
+Uh-huh. Okay, thanks a lot.
 
-[02:28:48] Edward A. Dames:  
-Until a confluence of events occurs early next year, late spring, actually. Until you have a war, in conjunction with no food, in conjunction with disease, disease to the point where many people do not show up for work. When those three things begin to occur and occur concurrently, that's the beginning of the collapse.
+[02:15:42] Art Bell:  
+All right, thank you very much for the call. Cloud seeding. Do you know of any other weather experimentation that's been done, Ed, besides the seeding of clouds?
 
-[02:29:13] Art Bell:  
-Either that, or when Alan Greenspan says "boo." East of the Rockies, you're on the air with Major Ed Dames. Hi.
+[02:15:54] Edward A. Dames:  
+Yes, but it's based upon classified work, Art, and I can't talk about it. It's particularly in the erstwhile Soviet Union.
 
-[02:29:21] Caller 15:  
-Hi, Art Bell, Major Dames.
+[02:16:04] Art Bell:  
+Okay. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
-[02:29:22] Art Bell:  
-Yes.
+[02:16:10] Caller 10 (Dan):  
+Hi. This is Dan in Virginia.
 
-[02:29:23] Caller 15:  
-I just had a couple quick questions. So the first one was the pulse that Major Dames referred to, happening in 1999. Does he see that as a climax event, or is that just a step in the series of progression, or what's the story there?
+[02:16:12] Art Bell:  
+Yes, sir.
 
-[02:29:39] Edward A. Dames:  
-We just call it discontinuity. It doesn't appear to. It's a break in a number of things. It appears to be a geophysical moment in time, and it appears to affect all humans at the same time. Other than that, I don't know what we're dealing with. And again, we pulled our attention away from it on to the next 14 months or so.
+[02:16:13] Caller 10 (Dan):  
+Ed, you're doing- I'm sorry, Art, you're doing a great job. Seems like you got a second wind.
 
-[02:30:05] Caller 15:  
-And then I want to ask you also, fasting. Do you have any experience with fasting?
+[02:16:18] Art Bell:  
+When you do something you love, it energizes you. That's how it works.
 
-[02:30:11] Edward A. Dames:  
-A little, a little.
+[02:16:23] Caller 10 (Dan):  
+So, I have two questions for Ed. Ed, have you noticed a change in the Schumann frequency? I think about two years ago it was around 8 cycles per second, and now supposedly it's up around about 12 and a half. And I wondered if that influences your remote viewing, because when you do meditation, you try to get the body tied in with the Schumann frequency or the Earth's heartbeat.
 
-[02:30:14] Caller 15:  
-And because I know you had mentioned chlorella and worms as a food source, and I was wondering if you had any experience with
+[02:16:50] Edward A. Dames:  
+We've never, using Faraday shields over the years, movement, everything, we've never had any deleterious effects in changing magnetic fields on our remote viewing.
 
-[02:30:21] Art Bell:  
-Actually, that is a very interesting question. Fasting, I would think, might be an aid to remote viewing.
+[02:17:04] Caller 10 (Dan):  
+The second question is, do you have any idea of what's happening with all these plane crashes, military plane crashes in the last few days? There's one that just disintegrated at an air show out here in Maryland. It's just like some kind of shock wave hit it and it fell apart.
 
-[02:30:30] Edward A. Dames:  
-No, it isn't. In fact, it's exactly the opposite. At least right now, the way we do it, anything that is a physical inclemency that would interfere with the autonomic nervous system's response to the signal from the collective unconscious,
+[02:17:22] Art Bell:  
+Yeah, that was very odd. Are you referring to the stealth 117?
 
-[02:30:44] Art Bell:  
-Yes,
+[02:17:25] Caller 10 (Dan):  
+Yep. Yep.
 
-[02:30:44] Edward A. Dames:  
-Particularly hunger of all things. If you are hungry, you are not going to be remote viewing because your body is saying feed me, and you need that autonomic response as in stage one when you first grab hold of this thought ball, this pattern of information as it exists as a gestalt or sort of a compressed packet of information that you're going to decompress using remote viewing protocols. If you're hungry, your concentration. This is a highly alert state. Your concentration can't be on the task at hand. So fasting, in terms of TRV techniques, is almost forbidden.
+[02:17:26] Art Bell:  
+Very, very odd indeed. I would imagine, Ed, you've not had time to do any work on that yet, but boy, that'd be one to-
 
-[02:31:25] Art Bell:  
-In terms of health. That really is fascinating.
+[02:17:34] Edward A. Dames:  
+No, nor have we had a reason. I mean, it strikes me as synchronicity, but that isn't anything that would spark my interest as much as, say, other anomalies.
 
-[02:31:27] Edward A. Dames:  
-Yeah, it is.
+[02:17:45] Art Bell:  
+What do you like to do these days, by the way?
 
-[02:31:29] Art Bell:  
-All right, west of the Rockies. You're on the air with Major Ed Dames. Hello.
+[02:17:48] Edward A. Dames:  
+I like to research the soul.
 
-[02:31:33] Caller 16 (Kip):  
-Yeah, this is Kip, and
+[02:17:51] Art Bell:  
+That's a good one. All right, that's a good one. All right. Can you really reach far enough with remote viewing to get the real answers about our soul?
 
-[02:31:36] Art Bell:  
-Where are you?
+[02:18:02] Edward A. Dames:  
+We can get a lot of data as long as we connect the data with an existing person, that is, a person here, a physical person in a material life. Then we can get data on the soul. Once an individual, a target individual, dies, then we can't locate the soul any longer. So we research living individuals and their souls.
 
-[02:31:37] Caller 16 (Kip):  
-I'm in San Jose, California.
+[02:18:31] Art Bell:  
+Should remote viewing be able to follow a soul past death?
 
-[02:31:38] Art Bell:  
+[02:18:38] Edward A. Dames:  
+I don't think it can do that. My vice president, Joni Dourif, has an excellent theory and a lecture on this very same topic, and she suggests that the soul is in another sort of a dimension. And because we're in this dimension and it's in another, there's a disconcatenation. There's no way to effectively take- there's no correspondence between information from that dimension to this one here.
+
+[02:19:11] Art Bell:  
+So, what would you say then of people, psychics and so forth, who claim they can communicate with departed souls?
+
+[02:19:24] Edward A. Dames:  
+Well, I have to say, I just don't accept that from my perspective. I mean, I don't have all the answers by any means, but I can't accept that based upon my own experience.
+
+[02:19:37] Art Bell:  
+Fair- no, that's fair enough. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[02:19:44] Caller 11 (Pat):  
+Good morning, gentlemen.
+
+[02:19:45] Art Bell:  
+Good morning. Where are you?
+
+[02:19:46] Caller 11 (Pat):  
+San Antonio, Texas. My name is Pat.
+
+[02:19:48] Art Bell:  
+Hi, Pat.
+
+[02:19:49] Caller 11 (Pat):  
+I've got two questions. I did not hear a time frame as far as the nuclear device being detonated in Korea.
+
+[02:19:59] Art Bell:  
+That's because he said he doesn't yet have that.
+
+[02:20:01] Caller 11 (Pat):  
+Oh, I'm sorry. I missed that. And also, curious, several times, Ed, you've mentioned that living underground would only be suitable in the future. Is that because structures won't be able to handle the climate changes, or what is the specific reason for that? I don't remember.
+
+[02:20:23] Edward A. Dames:  
+Okay, I didn't mention that it would only be suitable in the future. I said that we would have to be living underground in the future, or below ground, because of winds, very high winds, and because of ionizing radiation during the day.
+
+[02:20:41] Caller 11 (Pat):  
+So no structures will be able to protect you from the radiation?
+
+[02:20:46] Edward A. Dames:  
+Structures will be able to do that, but the high winds will require very, very solid structures, and therefore it's much easier to build underground than it is above ground. Some areas will experience exceedingly high winds, cyclonic winds in areas that have never had cyclones before, extratropical cyclonic winds.
+
+[02:21:08] Art Bell:  
+Hmm.
+
+[02:21:09] Caller 11 (Pat):  
+All right, well, thank you very much.
+
+[02:21:11] Art Bell:  
+Thank you very much for the call. Wildcard line, you're on the air with Major Ed Dames. Hello. Oh, they just gave up. First-time caller line, you're on the air with Major Dames. Hi.
+
+[02:21:20] Caller 12 (Evan):  
+Hi, Evan from Jackson.
+
+[02:21:23] Art Bell:  
+Jackson-
+
+[02:21:24] Caller 12 (Evan):  
+Mississippi.
+
+[02:21:25] Art Bell:  
+Mississippi. All right.
+
+[02:21:26] Caller 12 (Evan):  
+Mm-hmm. I want to comment on CNN back in March when they had reports on the incident in Phoenix. There was more than just reports on the lights. There were reports on the V-shaped craft. Almost, I believe the kid described it as like a mirage-like object that he could-
+
+[02:21:46] Art Bell:  
+Mirage. There were all kinds of reports.
+
+[02:21:48] Caller 12 (Evan):  
+Right.
+
+[02:21:48] Art Bell:  
+There were people who saw a solid craft. There were people who saw no stars between lights. There were others who thought they heard a hum. There are a variety of reports. But remember now, with any given incident like a robbery or something that occurs that's very dramatic, you're inevitably going to get eyewitnesses telling a million different stories.
+
+[02:22:09] Caller 12 (Evan):  
+Well, what I was going to say was that the way the kid described the V-shaped craft as it being mirage-like and silent and low-flying was identical to a craft that I saw back in October before any reports of any craft came up. And as a matter of fact, I sent you an email about it. If you look back, an email from- I'm not going to give out the address, but it has the word "spike" in the address. I described exactly what that kid described and his family described. Now I was just wondering if Mr. Dames could comment on that.
+
+[02:22:40] Edward A. Dames:  
+We have targeted those lights. If you look at those lights, some of them are elongated and other photos are shorter. So it's really pretty apparent that if something has lights on the bottom of it, that thing, at least on March 13th and 18th in Phoenix, it had different lights, different fuzzy images, and there was nothing in the sky. There was nothing on radar. There was nothing visual outside of those fuzzy, glowing, what in the laser light show arena is called lumia. That's it.
+
+[02:23:18] Art Bell:  
+Lumia.
+
+[02:23:19] Edward A. Dames:  
+Yeah. That's the made-to-order event that you can order a laser light show company to make for you. That's one of the effects.
+
+[02:23:27] Art Bell:  
+So I could order one for Pahrump.
+
+[02:23:30] Edward A. Dames:  
+You could order one for- Pahrump.
+
+[02:23:34] Art Bell:  
+All right, first-time caller line. You're on the air with Major Ed Dames. Hi.
+
+[02:23:38] Caller 13:  
+Hi.
+
+[02:23:39] Art Bell:  
+Hello. Where are you?
+
+[02:23:41] Caller 13:  
+Tucson, Arizona.
+
+[02:23:42] Art Bell:  
+Okay. Oh, you've got your radio on. Turn that off.
+
+[02:23:45] Caller 13:  
+Okay. There you go.
+
+[02:23:46] Art Bell:  
+Very important. Go right ahead.
+
+[02:23:47] Caller 13:  
 Okay.
 
-[02:31:39] Caller 16 (Kip):  
+[02:23:50] Art Bell:  
+Go.
+
+[02:23:50] Caller 13:  
+Hello?
+
+[02:23:51] Art Bell:  
+Yes. Go, go, go, go.
+
+[02:23:52] Caller 13:  
+Yes, I wanted to talk to the Major.
+
+[02:23:55] Art Bell:  
+Yes.
+
+[02:23:56] Caller 13:  
+And just about- I've had very many psychic experiences, but they tend to be around the idea or the subject of being able to sense and experience the presence of good and evil. And I wondered if, in any of his experiences, if he had any of those types of encounters.
+
+[02:24:21] Art Bell:  
+Oh, a very good question, Ed. What about the subject of good, as in God, and evil, as in the devil?
+
+[02:24:32] Edward A. Dames:  
+We've talked about this briefly in earlier shows. The only time I've run up against something like that where I could conclusively say I think this is evil is in the case of working the topical search, the broad generic term, using technical remote viewing, of Satan and the false prophet, which is a very scary one. And in those two instances, I can pretty much conclusively say I was up against something that any reasonable person would call evil. When you work Satan as a remote viewing topic, and any of you folks who learn remote viewing, I would advise you to stay away from this one because you won't like the results. It deals with torturing and killing children, and you'll get various instances of that against that search term. The topical search on the false prophet is very interesting indeed.
+
+[02:25:30] Art Bell:  
+Would that be the Antichrist?
+
+[02:25:32] Edward A. Dames:  
+No, the Antichrist is a field effect. It's not an individual, whereas the false prophet is, let's call it the objectification of the Antichrist in terms of a- I don't want to call it a person. Looks like a person, but it's not.
+
+[02:25:45] Art Bell:  
+Well, what do you mean by a field effect?
+
+[02:25:47] Edward A. Dames:  
+Field effect would be, think of when we refer to the spiritual side of things.
+
+[02:25:57] Art Bell:  
+Right.
+
+[02:25:58] Edward A. Dames:  
+The idea of spirit is like a radio field, radio waves. It permeates everything, everywhere. That idea of spirit, the idea of Christ and Antichrist are field effects also, but the idea of Satan, or let's say Jesus of Nazareth, those are real people, you know, juxtaposed in time, space, in very interesting ways. But they're flesh-and-blood manifestations of an idea.
+
+[02:26:33] Art Bell:  
+Huh. That's remarkable.
+
+[02:26:36] Edward A. Dames:  
+Higher-level search terms.
+
+[02:26:39] Art Bell:  
+So when you go in and you look at the devil or pure evil, it's something you would not recommend people do. Now you've got a lot of tapes out there, and a lot of people are going to be able to remote view. You wouldn't recommend that as one of the early targets?
+
+[02:26:54] Edward A. Dames:  
+No, I certainly would not. No.
+
+[02:26:56] Art Bell:  
+Is there danger for a person? Now, we've talked about this before. You've generally said there is not danger in remote viewing.
+
+[02:27:05] Edward A. Dames:  
+There isn't any danger per se, but there's a responsibility that comes with information. I mean, if, for instance, one were to remote view a murder-
+
+[02:27:23] Art Bell:  
+Yeah.
+
+[02:27:23] Edward A. Dames:  
+And now know where and who the murderer is-
+
+[02:27:28] Art Bell:  
+Yes.
+
+[02:27:28] Edward A. Dames:  
+What kind of responsibility do you have? I mean, morally and ethically, to do that? I know of a number of different murder cases where a husband or a son, for instance, was the victim, and yet PSI TECH or PSI TECH remote viewers working independently discovered that the husband or son was involved in organized crime or something else.
+
+[02:27:53] Art Bell:  
+Yeah, what do you do with information? In other words-
+
+[02:27:55] Edward A. Dames:  
+It's a personal choice, Art. You make a personal decision, yes or no, on what to do. It all boils down to personal ethics and morals.
+
+[02:28:05] Art Bell:  
+That could be a lot to carry.
+
+[02:28:08] Edward A. Dames:  
+There's a lot of things that are a lot to carry out there, yeah. I think that again, the more balanced- we find that the more balanced an individual is physically, emotionally, intellectually and intuitively, if you've got that degree of balance, you're okay on all those fronts.
+
+[02:28:29] Art Bell:  
+Listen, what is the phone number? I want to give you a chance, make you plug your TRV tapes. There are two numbers, right?
+
+[02:28:37] Edward A. Dames:  
+If you want to learn this, we have TRV modules out there, and our U.S. number is 1-800-556-0391. And for you Canadians it's 1-888-878-0333. And of course, we can be reached on the World Wide Web, and there's technical support at all times on the web, on our bulletin board and in our chat rooms. We have PSI TECH staff and myself on the bulletin board handling and all of your technical questions.
+
+[02:29:14] Art Bell:  
+Okay, Module 1 is available now.
+
+[02:29:16] Edward A. Dames:  
+Yes, it's out there. A lot of people are using it. Rave reviews.
+
+[02:29:20] Art Bell:  
+Oh yes, I know, and it should get rave reviews. The production is superb. I have it. I know. Module 2. When does that come?
+
+[02:29:27] Edward A. Dames:  
+Module 2 is final editing and beta testing at the end of this month and on the streets early October, limited production, and full production in November.
+
+[02:29:40] Art Bell:  
+Hmm. Where will Module 2 take people from where Module 1 took them?
+
+[02:29:48] Edward A. Dames:  
+Module 2 is a four-tape set and it is virtually all the skills they will need to know to solve problems that are quite difficult in nature, to be able to remote view, to be able to gain data, accurate data on a person, a place, a thing or an event, and in some cases a topic. For instance, something like the cure or the cause for AIDS. And we teach you how to do that.
+
+[02:30:15] Art Bell:  
+What is your best guess about what might occur if there were suddenly millions of remote viewers out there? What effect socially, worldwide would that have?
+
+[02:30:30] Edward A. Dames:  
+I don't know. I really don't know. Things are moving too fast, Art, for me to be able to do that. One thing I've noticed is that a very skilled remote viewer does not need faith anymore, which is a very profound thing. They begin to have absolute trust in the universe. See things, they become very trusting in the grand scheme of things. En masse, what kind of effects we're looking at, I don't know.
+
+[02:30:58] Art Bell:  
+In other words, you're saying that people are able to convert what required faith to absolute knowledge.
+
+[02:31:05] Edward A. Dames:  
+Yes, and they move on to absolute trust.
+
+[02:31:08] Art Bell:  
+Ooh, that's pretty neat. All right, you hanging on for the final hour?
+
+[02:31:12] Edward A. Dames:  
+If you want me to.
+
+[02:31:13] Art Bell:  
+I do, I do, I do. All right, stay right where you are. Remember, folks, you don't want to go look at the devil. Not first thing anyway. I'm-
+
+[02:31:39] Art Bell:  
+All right, I'll issue my warning again. Some of what is being discussed tonight is obviously disturbing. Certainly would be to children and even some adults. So if you are disturbed by it, turn it off, or turn to a mindless pablum you can find elsewhere on the dial, up and down, no problem. I would strongly suggest that you do not expose children to this. Exercise your adult option, your parental option, and have them leave the room. They ought to be in bed now anyway. School day, they ought to be in bed, right? So they shouldn't be there anyway. Back now to Major Ed Dames. And hi, Major.
+
+[02:32:47] Edward A. Dames:  
+Hi.
+
+[02:32:47] Art Bell:  
+You sound pretty alert for this time of night yourself.
+
+[02:32:50] Edward A. Dames:  
+Actually, more sleep than you did.
+
+[02:32:53] Art Bell:  
+It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth win, and it just comes naturally. All right, here we go. First time caller line. You're on the air with Major Ed Dames. Hi.
+
+[02:33:08] Caller 14:  
+Hi, how you doing, Art?
+
+[02:33:09] Art Bell:  
+All right.
+
+[02:33:10] Caller 14:  
+Good. I'm fairly young, and I've you know, obviously, my first time caller, and I'm not too sure I understand the concept of which we're talking here. It sounds almost like a prophecy or something like that. But I'm just kind of concerned, like, how would something like this affect, in the most part, or for the most part, the younger people? Like, I'm talking the real young people, the youth. What's the concern there? And my second point is, as far as the food storage which you're talking about earlier, I've come from a real small area here in New Mexico in wide open land, small town, and we've buried several like military food items in the ground for emergencies and stuff like that. And is that what you're talking about?
+
+[02:33:50] Art Bell:  
+Well, how long have you been listening tonight?
+
+[02:33:53] Caller 14:  
+Pretty much the whole time. Pretty much the whole time.
+
+[02:33:54] Art Bell:  
+All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price. Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
+
+[02:34:32] Caller 14:  
+I'm 26.
+
+[02:34:34] Art Bell:  
+26\.
+
+[02:34:34] Caller 14:  
+What I was thinking about is more like you know teens and stuff like that. Even though they might not be listening, I mean, what was, what is the concern with them?
+
+[02:34:41] Art Bell:  
+No, it's really a good question, Ed.
+
+[02:34:44] Edward A. Dames:  
+Well, my stepdaughter is 15. My son is 15. My youngest son is 13. My youngest son wants to learn remote viewing, and has been. The two 15 year olds, they know the kind of information that I'm putting out tonight. They're aware that I do that. I'm in the unfortunate position to have to, on the one hand, try to convince them that they should stay in school and study hard, and on the other hand, knowing that they're going to have to dig in the next couple of years. They're in the unfortunate position of having restless nights, wondering and nightmares. So it's hard all the way around. I don't know what to say about it.
+
+[02:35:33] Art Bell:  
+What about advice to parents of these children? Any words of advice for them?
+
+[02:35:43] Edward A. Dames:  
+It's a personal decision, aren't they? You know, I've talked to parents about who are remote viewers, and they know that this works. And again, it's a personal decision. What do you do with the information? Do you could stick your head in the sand, or you know, pull your neck in and pretend like nothing's happening. But if you don't do that, and you're aware that something is happening, for instance, here's a 26 year old man who's buried food in the ground, C rations or K rations or something like that. Something told him to do that. Maybe it was an insurance policy. But there's something out there. People smell this coming. You can either choose to ignore it or choose to pay attention to it. One way or another, it's very troublesome.
+
+[02:36:28] Art Bell:  
+You know, Ed. Certainly, it's going to be true that there are some people who are better off not knowing, aren't there?
+
+[02:36:36] Edward A. Dames:  
+I believe so. Yes.
+
+[02:36:37] Art Bell:  
+Not everybody's a fighter. Not everybody's going to eat chlorella and worms and do whatever it takes to stay alive. Nor are they going to want to. And they're just better off. Some of them not knowing. I agree with that. That's a hard harsh statement, but I believe it's true, personally. West of the Rockies, you're on the air with Major Ed Dames. Hi,
+
+[02:37:01] Caller 15 (Lynn):  
+Hello. This is Lynn. I'm speaking to you from Kennewick, Tri-Cities, Washington. Yes, and I'm very pleased to have gotten in touch with you. I've got both your books, and my name is spelled like Lynn Whitely. Spelled his first name. All right. But any rate, my question is: Is there any way for us to see this object, this cylindrical object coming toward us, and is there a way to extrapolate the direction from where it come from? If it's with respect to that.
+
+[02:37:27] Art Bell:  
+Or why? Or why not extrapolate and ask if there's any way to stop it?
+
+[02:37:32] Caller 15 (Lynn):  
+Well, that may be a good question too.
+
+[02:37:34] Art Bell:  
+Yeah. All right, Ed. Could anybody see it coming?
+
+[02:37:37] Edward A. Dames:  
+I have a pretty good feeling that NORAD will pick it up coming in. We're not exactly sure how large it is. We haven't done any target geometries on it. That's one way to use remote viewing. A target geometry is to establish a size and as well as shape. We have not done that, but it's going to at least be as big as a bolide as it comes in. And I've got a sneaking suspicion that NORAD will pick it up. Stopping it, you know, who are we kidding? What are we? Right now, we're talking beyond science fiction fantasy, so that's not going to happen.
+
+[02:38:14] Caller 15 (Lynn):  
+All right.
+
+[02:38:15] Art Bell:  
+Well, there you go, caller.
+
+[02:38:17] Caller 15 (Lynn):  
+Well, yeah, thank you very much. Also, people can listen to your program when they get connected, so they can turn the radio off anytime.
+
+[02:38:22] Art Bell:  
+That's right. All right, thank you. Now take care. All right, here's a pretty good question for you, Ed. Art, what kind of track record does Ed Dames or his remote viewers have in terms of predicting future probabilities? Please ask him to be as specific as possible about what they have predicted and what they have been on target about. In other words, your track record.
+
+[02:38:47] Edward A. Dames:  
+I think first thing to understand is that in terms of predicting and crystal ball stuff like this, we're not doing that. We're extracting information that already exists as 100 likelihood somewhere in another domain. In this case, the collective unconscious. If you look at our website, in the on the website, we have examples of our work and the TWA Flight 800 work that we have shows the work that we've done to indicate what part of the aircraft broke and how it initiated a sequence of events. The frogs, the deformed frogs. Although those frog that information could have been derived from open source literature, that was an example of technical remote viewing done in-house at PSI TECH as a milestone, as a mile marker to predict the collapse of ecological collapse on Earth. I have to think back, but I think the best examples we have are on our website, and they deal not necessarily with the future because we've only been around publicly for about four years.
+
+[02:40:13] Art Bell:  
+Sounds about right.
+
+[02:40:14] Edward A. Dames:  
+Yeah, we did work for Fortune 500 companies quietly for the first five years of the company's existence. So most of our open source work has only been in the last four years or so.
+
+[02:40:27] Art Bell:  
+Okay, but in that time, if you look at the major projects that you have engaged in at PSI TECH, what would the record look like?
+
+[02:40:36] Edward A. Dames:  
+In terms of future stuff.
+
+[02:40:38] Art Bell:  
+Sure,
+
+[02:40:39] Edward A. Dames:  
+Not mostly generic global stuff, generic global ecological things. That's one of the reasons I'm sending you that envelope that I want you to notarize. It details the death of a U.S. leader next year.
+
+[02:40:58] Art Bell:  
+Depend on it. I will do it.
+
+[02:40:59] Edward A. Dames:  
+So our track record is good with regard to as you look on the website with regard to high visibility projects like the like murders and disasters, but we don't have much of a track record yet on future stuff.
+
+[02:41:15] Art Bell:  
+All right, hi Art. Ask Major Dames if he sees the government in Washington relocating elsewhere during this two to four year problem, Mad Max problem time.
+
+[02:41:28] Edward A. Dames:  
+Don't have any information on that. That's not something we've targeted. Although we have looked at the death of a U.S. leader, and we really have concentrated on that. And that's as a result of let's say let's call it an act of God, natural causes.
+
+[02:41:47] Art Bell:  
+I wonder if the somewhat less than Amazing Randi would consider the sealed envelope notarized to be a good test.
+
+[02:41:57] Edward A. Dames:  
+Probably not. I mean, if you think about it, I've been engaging in some Amazing Randi stuff tonight, viz. the Phoenix Lights. That's kind of stuff.
+
+[02:42:06] Art Bell:  
+You have. Yeah, he does. No, it's absolutely true. Wildcard line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, twice, three times, gone. That's one more than I usually give him. First time caller line, you're on the air with Major Ed Dames. Hi.
+
+[02:42:23] Caller 16:  
+Hi.
+
+[02:42:24] Art Bell:  
+Where are you, sir?
+
+[02:42:25] Caller 16:  
+I'm in California.
+
+[02:42:26] Art Bell:  
+All right, go ahead.
+
+[02:42:28] Caller 16:  
+Well, I have a couple questions in regards to.
+
+[02:42:31] Art Bell:  
+You're going to have to speak up.
+
+[02:42:32] Caller 16:  
+Well, I have a couple questions in regards to you know the Project Lucid, you know, which pertains to basically you know ID cards being implanted in you know.
+
+[02:42:46] Art Bell:  
+I can't even hear you, sir. Something about ID cards.
+
+[02:42:49] Caller 16:  
+Yeah. Basically, I was wondering basically, if Major Ed can possibly or has possibly viewed Project Lucid.
+
+[02:43:02] Art Bell:  
+Project Lucid, have you ever heard of that, Ed?
+
+[02:43:06] Edward A. Dames:  
+No, I haven't.
+
+[02:43:10] Caller 16:  
+Basically, pertains to devices or implants in children and possibly, you know, humans in the near future. And if that is all, or if that is a real,
+
+[02:43:28] Art Bell:  
+You're talking about implants, right?
+
+[02:43:31] Caller 16:  
+Yeah.
+
+[02:43:32] Art Bell:  
+All right, Ed. Do you know anything about implants? Everybody's always worried about implants. The government shall implant us with this and that.
+
+[02:43:38] Edward A. Dames:  
+I know about some work that the French have done in implanting credit cards, miniature credit cards, in under the skin in the wrist area. But other than that, no.
+
+[02:43:51] Art Bell:  
+Really, the French have actually done some of that.
+
+[02:43:53] Edward A. Dames:  
+Yeah, on the in the French Riviera, it's very convenient. You don't have to walk around with a wallet. You can slide your hand underneath a scanner and charge your drink or something like that.
+
+[02:44:06] Art Bell:  
+But it would be somewhat painful converting from gold to platinum, wouldn't it? I mean, one's got to come out, and the other's got to go in. No, that was a joke, Ed.
+
+[02:44:15] Edward A. Dames:  
+I went over my head.
+
+[02:44:17] Art Bell:  
+East of the Rockies, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. West of the Rockies. You're on the air with Major Ed Dames. Hi.
+
+[02:44:28] Caller 17 (Kevin):  
+Hey, Art. It's Kevin.
+
+[02:44:29] Art Bell:  
+Yes, Kevin.
+
+[02:44:30] Caller 17 (Kevin):  
+Been calling you for a while now. I'm calling from Glenwood Springs, Colorado. Okay. Hey. Well, I've been trained extensively in survival, and I've done a lot of remote viewing over the years of my own independently, and I've done a lot of research into all the world religions and a lot of prophetic aspects of it. And I'm listening to what he's saying, and a lot of it, I can go right along with. It's a little more vague than what's actually available to me and my sources, and I was just wondering if he had he would consider New York being the most likely target as per a guest you had on a few years back, who made several predictions about New York, and each one of them was accurate right down to the day.
+
+[02:45:31] Edward A. Dames:  
+I have not targeted New York as a geographical location on a trajectory. That's what we would do: a place or a person, enterprise, a group of people we could subject to a timeline. In other words, we look at the trajectory of in terms of state space analysis. We apply technical remote viewing to a thing or a place, look at it in time, mark the significant changes, and go in and explore each change. We haven't done that for New York City.
+
+[02:45:59] Caller 17 (Kevin):  
+Oh, okay. Because we're looking at what we're looking at is possibly one of these backpack bombs being transported into New York.
+
+[02:46:09] Edward A. Dames:  
+It could very well be. But the first one's going to pop on the Korean Peninsula, and the second one's going to go on the Iberian Peninsula. After that, don't know.
+
+[02:46:18] Caller 17 (Kevin):  
+Okay. Well, we'll see. I believe it's going to be New York, and it's going to probably be within the next probably within the next twenty four months.
+
+[02:46:27] Art Bell:  
+All right. Thank you very much. There is an old there is another remote viewer who's been saying this for some time. Ed, as you well know, I don't need to name him. You know who he is. That New York would be the target, and that it would be fairly soon.
+
+[02:46:44] Edward A. Dames:  
+That was one of my errant students.
+
+[02:46:47] Art Bell:  
+I know about this. Uh huh. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[02:46:52] Caller 18:  
+Good morning, Art, Ed. How are you?
+
+[02:46:54] Art Bell:  
+Just fine.
+
+[02:46:55] Caller 18:  
+Fine, good. Ed, you were talking about a like-minded community. That was very interesting to me. Is this a community that's already in existence that you're going to meet up with, or are they going to meet up with you?
+
+[02:47:08] Edward A. Dames:  
+Well, my point was simply that we're not going to be able to make it alone through hard times for as long as the hard times are going to be in place. It's going to take communities, communities of like-minded people in order to survive.
+
+[02:47:25] Caller 18:  
+I think what it's going to be is the start of, I know this sounds religious, the first nation of God on Earth. After all these changes, the only people that are really going to be left, that are actually going to survive all this stuff, are going to be those kind of people. I don't know if you remember, Art, you had a guy on Dreamland earlier in the year, Richard Noone, about 5/5/2000. Oh yes, right. He talked about the Adelphi organization. You were asking how you're going to survive all these things, and he's talking about the group that was going to go up in those pressurized blimps.
+
+[02:47:58] Art Bell:  
+That's right.
+
+[02:47:59] Caller 18:  
+Right. Do you know anything about them, either of you? It's called the Adelphi organization. It's headed by Richard Kieninger.
+
+[02:48:06] Art Bell:  
+Well, I've heard of them.
+
+[02:48:07] Edward A. Dames:  
+I have not.
+
+[02:48:08] Caller 18:  
+Very interesting group. It's a good group to remote view. Very interesting, very special group of people.
+
+[02:48:16] Art Bell:  
+Well, according to Ed, I would think a blimp would not be a place you'd want to be. He's saying you need to be underground, right, Ed?
+
+[02:48:25] Edward A. Dames:  
+Well, if you're in the wind, then you have no wind to blow past you because you're in the wind current. I mean, you know that if you're in a balloon, then there is no wind speed. You're in the wind. That's true. The wind is blowing you, so you're not subject to the kinds of winds that you're subject to if you're stationary.
+
+[02:48:46] Art Bell:  
+So that might be an idea. Interesting idea, huh?
+
+[02:48:49] Edward A. Dames:  
+Uh-huh.
+
+[02:48:50] Art Bell:  
+All right. Well, there's a lot to think about. All right, Ed, hold on. We've got a half hour to go. Stay right there. My guest is Major Ed Dames, PSI TECH's Ed Dames, and he was in the military remote viewing program, and now is in the civilian private sector. And he is a fascinating guy with some pretty worrisome things to say. If you have a question, come now.
+
+[02:49:52] Art Bell:  
+Good morning, everybody. My guest is Major Ed Dames. PSI TECH's Ed Dames, a remote viewer who came from the military program to the private sector, and has been a frequent guest here. Somehow that song really works if you listen to the words, doesn't it? Anyway, good morning. Glad to have you along on the show this morning. Here we go once again, Major Ed Dames, back there. You're in position, and let me push this button. First time caller line, you're on the air. Hi.
+
+[02:51:03] Caller 19:  
+Hi. Am I on?
+
+[02:51:04] Art Bell:  
+You're on.
+
+[02:51:05] Caller 19:  
+Okay.
+
+[02:51:06] Art Bell:  
+Where are you?
+
+[02:51:06] Caller 19:  
+I'm in Mobile, Alabama.
+
+[02:51:08] Art Bell:  
+All right,
+
+[02:51:08] Caller 19:  
+And I have two questions, if I may. The first question is for both of you, okay? Because if you have heard of this man, or even if you haven't, I'd like if perhaps you could get him on as a guest, maybe in sometime in the near future. Have either of you heard of Dr. Carl Baugh? B-A-U-G-H. He is the director of Creation Evidences Museum in Glen Rose, Texas. And
+
+[02:51:33] Art Bell:  
+I'm familiar with his organization.
+
+[02:51:36] Caller 19:  
+Okay, the reason I bring him up is because he speaks a lot about the Earth's electromagnetic field and some of the topics y'all have mentioned tonight.
+
+[02:51:44] Art Bell:  
+Yes,
+
+[02:51:44] Caller 19:  
+As well as you know, evidences for creation. But
+
+[02:51:47] Art Bell:  
+Sure,
+
+[02:51:47] Caller 19:  
+I think that would be a very interesting show as well.
+
+[02:51:50] Art Bell:  
+Okay.
+
+[02:51:50] Caller 19:  
+And my question for the major is, he mentioned earlier what he got or viewed when he did remote viewing on Satan and the Antichrist?
+
+[02:52:00] Art Bell:  
+Yep.
+
+[02:52:01] Caller 19:  
+I was wondering if he's done it on God and also perhaps the person of Jesus Christ as the Son of God and what he got.
+
+[02:52:09] Art Bell:  
+Oh yes, I can tell you. The answer is yes. That was Jesus Christ, of course, would be a favorite, obvious topic, right, Ed?
+
+[02:52:18] Edward A. Dames:  
+Jesus Christ of Nazareth. Jesus Christ, as a technical remote viewing target, produces ideas. I don't want to get into the ideas right now, but Jesus of Nazareth as a person, and then we get an individual. We use, for instance, Jesus of Nazareth and the crucifixion as a training target, so we get to see a centurion and a lean to nailing a person to a board.
+
+[02:52:46] Art Bell:  
+So, so you really get to see that.
+
+[02:52:48] Edward A. Dames:  
+Yes, we do.
+
+[02:52:51] Art Bell:  
+That must be.
+
+[02:52:52] Edward A. Dames:  
+And God, as a matter of fact, yesterday as a I graduated a Taoist priest and a kung fu master, and his blind-that is, he had no idea what the target was. His blind graduation solo was a two-hour solo. Was the origin of God.
+
+[02:53:17] Art Bell:  
+Wow. All right, wildcard line. You're on the air with Major Ed Dames. Hi.
+
+[02:53:23] Caller 20:  
+Another great show, Art.
+
+[02:53:25] Art Bell:  
+Thank you.
+
+[02:53:25] Caller 20:  
+I've been glued to my radio. Good morning, Major Dames.
+
+[02:53:29] Art Bell:  
+Good morning.
+
+[02:53:29] Caller 20:  
+I have two or three questions. I'll go with as many as Art has time for.
+
+[02:53:34] Art Bell:  
+All right. Where are you, by the way?
+
+[02:53:36] Caller 20:  
+I'm in South Carolina.
+
+[02:53:37] Art Bell:  
+Okay.
+
+[02:53:38] Caller 20:  
+First thing I'd like to ask is, where's the nearest place to me that might be suitable for living in the near future?
+
+[02:53:46] Art Bell:  
+Huh?
+
+[02:53:48] Edward A. Dames:  
+Depends on the individuals we find. We hit the search term sanctuary. We get as a technogroup, remote viewing search terms, going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves, caves, caves.
+
+[02:54:31] Art Bell:  
+Remember, caves or lava tubes. Remember keyword underground.
+
+[02:54:35] Caller 20:  
+Yes. Well, I don't think we have anything like that here in South Carolina.
+
+[02:54:40] Art Bell:  
+Then you need to dig.
+
+[02:54:41] Caller 20:  
+That might be a good idea.
+
+[02:54:45] Art Bell:  
+You do have shovels in South Carolina.
+
+[02:54:47] Caller 20:  
+Oh yes, we have those, and we may be using them soon. I'd also like to ask that before the end of the show if you'll give us your web address one more time.
+
+[02:54:56] Art Bell:  
+Ah, mine or Ed's?
+
+[02:54:57] Caller 20:  
+Oh, I'm sorry, I meant to say Ed's.
+
+[02:54:59] Art Bell:  
+Okay, well, we will do that. But if you'll go to my website and just go down to the scheduled guests, you'll see Ed's name there. Just
+
+[02:55:06] Caller 20:  
+I'll be there for a few days.
+
+[02:55:07] Art Bell:  
+Okay.
+
+[02:55:08] Caller 20:  
+I won't be able to get hold of it tonight.
+
+[02:55:10] Art Bell:  
+All right, all right. Well, it's there as an internal link, I'm sure. Nevertheless, Ed, what is the address?
+
+[02:55:16] Edward A. Dames:  
+`Www.trv-psitech.com`. Otherwise, we do have it as a regular link, so
+
+[02:55:29] Art Bell:  
+No problem, folks. Just go to `www.artbell.com` and you'll see Ed's.
+
+[02:55:33] Edward A. Dames:  
+And again, we have a we have staff there all the time in chat rooms and bulletin boards, assisting individuals who are learning TRV via the tapes. So there's always a presence there.
+
+[02:55:44] Art Bell:  
+Very good. All right, first time caller line. You're on the air with Major Ed Dames. Hi.
+
+[02:55:49] Caller 21 (Catherine):  
+Hello. Hello. Hi, this is Catherine from Hollywood, California.
+
+[02:55:53] Art Bell:  
+Hi, Catherine.
+
+[02:55:53] Caller 21 (Catherine):  
+How are you doing?
+
+[02:55:54] Edward A. Dames:  
+Right down the road.
+
+[02:55:55] Caller 21 (Catherine):  
+I had a couple of quick questions for Ed, and then one for you, too, Art. Okay. I was wondering, this interdimensional beings that weren't what they appeared to be-that your viewer, that the gentleman called in, you know, the freaky caller that coupled it last week.
+
+[02:56:08] Art Bell:  
+Oh yes.
+
+[02:56:09] Caller 21 (Catherine):  
+Well, he said they weren't what they appear to be. Yes. Could that possibly be the idea of what Ed was speaking about this false prophet, this like individual that isn't what it appears to be? I mean, I know he had said kind of comment on he you'd either I don't know whether you said that you had remote viewed something to do with that, or you.
+
+[02:56:27] Art Bell:  
+No, it's going to. Is intending to.
+
+[02:56:30] Edward A. Dames:  
+Well, we're going to look at. We're going to use that individual as a jump-off point to find out what's behind that. You know, is this a kosher call or a crank call? And but I'm particularly interested in the actual event of why the plug was pulled on the show in conjunction with that very interesting call. So we want to get behind that. The only interdimensional beings that we're familiar with in terms of technical remote viewing are what the Navajo call shapeshifters, and those are very those appear to be real things, real creatures. I don't want to talk a lot about them tonight.
+
+[02:57:06] Caller 21 (Catherine):  
+Okay. Now that concept you were saying about earlier, about we were saying that you didn't want people to remote view. I think it was the devil because of the images of torturing children, or you said it was the.
+
+[02:57:15] Edward A. Dames:  
+Actually, we never remote viewed the idea of the devil, but we have remote viewed the topic of Satan. And when we do that, each time we do, it's always a similar situation. It's not the same situation each time. The same point in the collective unconscious is what happens.
+
+[02:57:33] Caller 21 (Catherine):  
+Would it be kind of like the idea we had, the proverbial idea of evil? Then, I mean, is that? What I'm saying when you talked about things like the torturing of children or these like horrific type things, I mean, is it maybe an all encompassing evil type concept, and that's why it's not it's the same every time? Or
+
+[02:57:48] Edward A. Dames:  
+It is the same scenario each time. It is the same scenario: children being tortured and killed. So that's what we're pulling down from the collective unconscious when we go up against that search term of Satan. That's all I can say.
+
+[02:58:05] Caller 21 (Catherine):  
+Okay, and Art, I wanted to find out. I know you commented a little earlier, and that you've got Module One yourself.
+
+[02:58:11] Art Bell:  
+Oh yes.
+
+[02:58:12] Caller 21 (Catherine):  
+And I was wondering, you know, because I haven't ordered it yet. I do intend to, but I was wondering, did you have any experiences or like any opinion about it, like other than you do believe, you know, you put a lot of validity in it? I mean, what kind of experiences have you had so far?
+
+[02:58:25] Art Bell:  
+Have I remote viewed? Is that your question? No, I have not yet. I found the module to be incredibly informative, incredibly well produced. The real meat of remote viewing will occur in the second module. The meat of how to do it is, would that be a fair statement, Ed?
+
+[02:58:45] Edward A. Dames:  
+The first one exposes you to the techniques, let you know what it is, and that you can do it, and that it's real. But the second one is there are all the problem solving tools. That's a four tape set.
+
+[02:58:55] Caller 21 (Catherine):  
+Now, Ed, have you also remote viewed anything having to do with them? I mean, this is a real worldly concept, so I don't really know if it would be something. But like the roles of men versus women, like is there any sort of? I'm saying, I mean,
+
+[02:59:07] Edward A. Dames:  
+Only in one regard. Only in one regard, and that is with regard to the idea of the Gaia concept. It appears that the male element on the planet is the extremely violent one, and is what is causing a reaction in terms of Gaia, in terms of the of Earth's response, and you don't see women going around, you know, committing violent acts. It's the male element that is eliciting a response in some regard. Other than that, no.
+
+[02:59:42] Caller 21 (Catherine):  
+Okay. Well, thank you so much.
+
+[02:59:43] Art Bell:  
+All right. Thank you.
+
+[02:59:44] Caller 21 (Catherine):  
+I'll keep listening.
+
+[02:59:45] Art Bell:  
+All right. Good. Somebody asking again about a shift in the magnetic field, saying that you said you would explain it and how we could survive it. He never did explain it. Would you please ask him to explain it this evening?
+
+[03:00:02] Edward A. Dames:  
+It. I'm not sure if that's going to happen. And it looks getting something in '99 that's a very powerful global event that affects the entire Earth at once, and it appears to be a collapsing magnetic field. But we are not exactly sure about that. We haven't paid a lot of attention to it. We're being overcome by events, and in fact, our company has dropped a cure for AIDS as a project. We're on to something, and it was very important to us. We've dropped it completely because of events that are fast upon us.
+
+[03:00:41] Art Bell:  
+Wow!
+
+[03:00:41] Edward A. Dames:  
+So we're not looking out at '99 anymore. We're looking right here at the end of '97 and '98.
+
+[03:00:48] Art Bell:  
+You're suggesting, in effect, that a cure for AIDS is somewhat academic.
+
+[03:00:53] Edward A. Dames:  
+It's doable, but it is academic and now problematic because we're being overcome by events that are eclipsing things like that. Today, what might seem an extremely important, significant thing for our company to be doing, we it's not even on the back burner anymore. We've dropped it.
+
+[03:01:14] Art Bell:  
+All right, east of the Rockies, you're on the air with Major Ed Dames. Hello.
+
+[03:01:18] Caller 22:  
+Hi, Art. Hi. Hello, Major Dames. Several times now, he's been on the program. Major Dames has commented on economic collapse.
+
+[03:01:26] Art Bell:  
+Right.
+
+[03:01:27] Caller 22:  
+Specifically, use those terms, and we've never heard him elaborate.
+
+[03:01:31] Art Bell:  
+All right.
+
+[03:01:31] Caller 22:  
+My specific question is: Am I better off owning everything free and clear, or should I mortgage to the max?
+
+[03:01:38] Art Bell:  
+That is an interesting question. Economic collapse, the market is roaring along, up and down, up and down. But basically, the economy is. I saw. I think I saw USA Today. The headline yesterday was sizzling. How long will this sizzling continue?
+
+[03:01:56] Edward A. Dames:  
+Until a confluence of events occurs early next year, late spring, actually. Until you have a war, in conjunction with no food, in conjunction with disease, disease to the point where many people do not show up for work. When those three things begin to occur and occur concurrently, that's the beginning of the collapse.
+
+[03:02:21] Art Bell:  
+Either that, or when Alan Greenspan says "boo." East of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[03:02:29] Caller 23:  
+Hi, Art Bell, Major Dames.
+
+[03:02:30] Art Bell:  
+Yes.
+
+[03:02:31] Caller 23:  
+I just had a couple quick questions. So the first one was the pulse that Major Dames referred to, happening in 1999. Does he see that as a climax event, or is that just a step in the series of progression, or what's the story there?
+
+[03:02:47] Edward A. Dames:  
+We just call it discontinuity. It doesn't appear to. It's a break in a number of things. It appears to be a geophysical moment in time, and it appears to affect all humans at the same time. Other than that, I don't know what we're dealing with. And again, we pulled our attention away from it on to the next 14 months or so.
+
+[03:03:13] Caller 23:  
+And then I want to ask you also, fasting. Do you have any experience with fasting?
+
+[03:03:19] Edward A. Dames:  
+A little, a little.
+
+[03:03:22] Caller 23:  
+And because I know you had mentioned chlorella and worms as a food source, and I was wondering if you had any experience with
+
+[03:03:29] Art Bell:  
+Actually, that is a very interesting question. Fasting, I would think, might be an aid to remote viewing.
+
+[03:03:38] Edward A. Dames:  
+No, it isn't. In fact, it's exactly the opposite. At least right now, the way we do it, anything that is a physical inclemency that would interfere with the autonomic nervous system's response to the signal from the collective unconscious,
+
+[03:03:52] Art Bell:  
+Yes,
+
+[03:03:52] Edward A. Dames:  
+Particularly hunger of all things. If you are hungry, you are not going to be remote viewing because your body is saying feed me, and you need that autonomic response as in stage one when you first grab hold of this thought ball, this pattern of information as it exists as a gestalt or sort of a compressed packet of information that you're going to decompress using remote viewing protocols. If you're hungry, your concentration. This is a highly alert state. Your concentration can't be on the task at hand. So fasting, in terms of TRV techniques, is almost forbidden.
+
+[03:04:33] Art Bell:  
+In terms of health. That really is fascinating.
+
+[03:04:35] Edward A. Dames:  
+Yeah, it is.
+
+[03:04:37] Art Bell:  
+All right, west of the Rockies. You're on the air with Major Ed Dames. Hello.
+
+[03:04:41] Caller 24 (Kip):  
+Yeah, this is Kip, and
+
+[03:04:44] Art Bell:  
+Where are you?
+
+[03:04:45] Caller 24 (Kip):  
+I'm in San Jose, California.
+
+[03:04:46] Art Bell:  
+Okay.
+
+[03:04:47] Caller 24 (Kip):  
 And my question is, let's see. For Ed, have you ever heard of Neo-Tech? That's one question.
 
-[02:31:50] Edward A. Dames:  
+[03:04:58] Edward A. Dames:  
 I don't. I don't believe so.
 
-[02:31:53] Caller 16 (Kip):  
+[03:05:01] Caller 24 (Kip):  
 Okay, because that's pretty interesting that you just talked about a discontinuity because the guy that wrote this book talked about that we are going into another level, like you guys talked before, and he shows a chart that shows a kind of skip when we go to this other level. But I guess since you haven't heard about that,
 
-[02:32:15] Edward A. Dames:  
+[03:05:23] Edward A. Dames:  
 I've seen chart similar charts. I think a guy named Gregg Braden, if I'm not mistaken, something to zero point has talks along those lines. Okay, Awakening to Zero Point, I think is his book.
 
-[02:32:32] Caller 16 (Kip):  
+[03:05:40] Caller 24 (Kip):  
 Okay, and then my other question. Let's see. I'm surprised no one's brought it up. You've talked about before that if you don't tell someone about the remote viewing, then it works. But if you do tell them, then they can kind of change it.
 
-[02:32:52] Art Bell:  
+[03:06:00] Art Bell:  
 You know what? That there would be a paradox created.
 
-[02:32:56] Edward A. Dames:  
+[03:06:04] Edward A. Dames:  
 Except for massive events, events that have a large momentum, particularly things like geophysical events, then it's then the individual has a choice whether or not to participate in the event. There's free will choice involved. If the event is solely connected with an one individual, then we run into the paradox problem.
 
-[02:33:18] Art Bell:  
+[03:06:26] Art Bell:  
 And in your view, in your opinion, is there a single continuity of time, or is it possible that there are various timelines? That in one timeline, a cylinder is going to land, and in some other timeline, some other dimension, some other Earth, it will not occur.
 
-[02:33:38] Edward A. Dames:  
+[03:06:46] Edward A. Dames:  
 No, that's a real New Agey type of I hear all the time, and that would be, for instance, if you had an incurable disease, and I had a group of a pulled together a group of psychics, and some of them said that hey, in one timeline you're fine, and others said in this timeline you're not, then I could come to you and say, Art, don't worry, everything's going to be fine. You're living well in another timeline. I think you get my gist. Or an aircraft accident, an explosion. You know, in another timeline, are those passengers still alive, or did they die twice? We, I'm not sure that God does play dice with the universe. It looks like there is only one timeline most of the time, at least as we discern it.
 
-[02:34:33] Art Bell:  
+[03:07:41] Art Bell:  
 Well, there are theoretical physicists who are beginning to suspect there are multi dimensions.
 
-[02:34:39] Edward A. Dames:  
+[03:07:47] Edward A. Dames:  
 I know that. All I'm saying is down here where the river meets the road, and in my experience, in terms of the practical use of this, what we get if we're able to discern an event, then it's our it already exists and it's going to happen in our experience.
 
-[02:35:01] Art Bell:  
+[03:08:09] Art Bell:  
 Well, as always, here we are through another show. It has been a real, real pleasure having you on, Ed, and I hope that you will tackle as a project. I really enjoyed the Phoenix Lights thing tonight, and I hope you will tackle what occurred with that satellite last week, which has many many of us tremendously puzzled. Now, it seemed like too much of a coincidence that it occurred during that particular call, but even that call totally aside, the fact that they were able somehow to take our satellite away from us is a remarkable thing, and I would love to know the answer to it. So, if there's any way you can go after that, go after it.
 
-[02:35:46] Edward A. Dames:  
+[03:08:54] Edward A. Dames:  
 Well, we'll do that. We go in totally unbiased when we do that, with no preconceived notions, and we are able to discern cause and effect.
 
-[02:35:55] Art Bell:  
+[03:09:03] Art Bell:  
 In the meantime, I will indeed notarize that envelope when it arrives, the one that will predict the death of a world leader. All right,
 
-[02:36:06] Edward A. Dames:  
+[03:09:14] Edward A. Dames:  
 You may not want to see it.
 
-[02:36:08] Art Bell:  
+[03:09:16] Art Bell:  
 Well, I
 
-[02:36:09] Edward A. Dames:  
+[03:09:17] Edward A. Dames:  
 It's coming your way, Art.
 
-[02:36:11] Art Bell:  
+[03:09:19] Art Bell:  
 All right, I'll look for it, Ed. Okay. Thanks. Good night.
 
-[02:36:14] Edward A. Dames:  
+[03:09:22] Edward A. Dames:  
 Good night.
 
-[02:36:15] Art Bell:  
+[03:09:23] Art Bell:  
 All right, folks, that's it. Those of you who get the hour that is to follow will hear a detailed explanation of my incredible trip to see Dannion Brinkley. He is alive. If you want to see a photo of him, a quickly put up photo, it's on my website right now on the webcam, live webcam. Simply click on that, and you will see Dannion, literally hours ago in intensive care. It's been quite a few days. Thank you all from the High Desert. Good night.
