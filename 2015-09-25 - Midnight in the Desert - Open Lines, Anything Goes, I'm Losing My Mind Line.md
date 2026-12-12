@@ -720,7 +720,7 @@ I'm the back seat.
 [00:48:17] Art Bell:  
 Yeah. Okay.
 
-[00:48:18] Caller 9:  
+[00:48:17] Caller 9:  
 Yep.
 
 [00:48:18] Art Bell:  
@@ -855,7 +855,7 @@ Russell. Welcome to the program. And why do you think you're losing your mind?
 [00:53:53] Caller 10 (Russell):  
 Well, it might have something to do with the fact I've been listening to you for thirty years or something like that. I don't know, but
 
-[00:54:00] Art Bell:  
+[00:53:59] Art Bell:  
 Humorous, Russell.
 
 [00:54:00] Caller 10 (Russell):  
@@ -1579,7 +1579,7 @@ Say it.
 [01:23:25] Caller 18 (Richard):  
 I'm a biker.
 
-[01:23:26] Art Bell:  
+[01:23:25] Art Bell:  
 Say it. Say it. I'm mad as hell and I won't take it anymore. You got to say it for it to be a benefit.
 
 [01:23:30] Caller 18 (Richard):  

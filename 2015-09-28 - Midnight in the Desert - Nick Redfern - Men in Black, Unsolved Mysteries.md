@@ -527,6 +527,7 @@ Well, yeah. I mean, as I said, I think most of the men in black reports are sort
 [01:38:49] Art Bell:  
 All right, we've got a break here, Magus. Thank you very much for the call.
 
+[01:38:52] Art Bell:  
 Really, if you could read my mind, I wouldn't like it at all. And you know, that's what we're talking about here, things or beings or part humans that can read our minds, or and or control our minds, and the possibility of an actual invasion. There's no getting away from it. If you heard what Dr. Jacobs said, and you're listening carefully to what Nick said, you can mix and match, and frankly, you can come up with something pretty serious. Peter, you're on the air with my guest. Welcome.
 
 [01:39:31] Caller 5 (Peter):  
