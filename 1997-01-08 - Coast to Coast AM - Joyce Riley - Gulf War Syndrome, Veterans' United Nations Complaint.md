@@ -195,7 +195,7 @@ Well, it is the HIV envelope gene, the envelope gene surrounding the AIDS virus.
 All right. [passage omitted] what then do you have?
 
 [00:35:08] Joyce Riley:  
-Well, [passage omitted] and what you get then is a disease that mimics the AIDS virus. It mimics it in many, many different ways. For instance, you first get the night sweats, the lymph node swelling, the rash, headache, inability to eat, nausea, and then it goes on to different other problems. But you see, this is where the person usually goes to the doctor and says, " I've got this horrible chronic fatigue, this horrible rash, I can't function, I don't feel well." And the doctor says, " Wow, I need to test you for AIDS." It happens universally.
+Well, [passage omitted] then, that's my understanding. You get Mycoplasma incognitus, and what you get then is a disease that mimics the AIDS virus. It mimics it in many, many different ways. For instance, you first get the night sweats, the lymph node swelling, the rash, headache, inability to eat, nausea, and then it goes on to different other problems. But you see, this is where the person usually goes to the doctor and says, " I've got this horrible chronic fatigue, this horrible rash, I can't function, I don't feel well." And the doctor says, " Wow, I need to test you for AIDS." It happens universally.
 
 [00:35:51] Unknown Speaker 1:  
 Right.
@@ -519,10 +519,10 @@ All right, we've got some calls. Let us take them. First time caller line. You'r
 Hi, Art.
 
 [01:13:31] Art Bell:  
-Yes,
+Yes, sir.
 
 [01:13:32] Caller 1:  
-Sir. Yeah, I was just wanting to bring up there. I was in the Marine Corps back in the Gulf War there, and when we deployed to Saudi, then when we went up into the ground offensive into Kuwait, there we would wear our chemical suits, whatever you want to call them, MOPP suits, and we would wrap tape like a strip of tape on your arm and your leg. And when we were going into Kuwait, there we got a you know the signal for gas attack, so we were suiting up there, and I happened to glance down at my chem tape, and it was turning pink, and I looked over at my buddies there, and I was like, hey, look at this, you know, and everybody's like, oh man, you know, I guess they're doing it, and then going on and farther, and we stopped on the outskirts of Kuwait City there. And when we were stopped there after about a couple weeks or so, that's when, you know, we set up in a in a big perimeter there. And all down the line, you know, guys would start getting sick real bad and all. And at the time, I didn't pay much attention to it. I thought it was just because the conditions we were living in, I guess. But then when we got back to the United States, I started talking with guys from an infantry unit farther down from us, and they were talking about, you know, some of their experiences. And they were talking about coming up on Iraqi bunkers and out of the artillery shells, they were leaking out like a paint gel or whatever it was, and they were telling me about an Iraqi captain that came up to him with his hands up in the air, and he was screaming. And they asked the guy, "What's wrong with you?" And he said that they had tried to fire off some of their chemical rounds, and I guess they misjudged the wind, or the wind changed on them, and it blew it right back into them. And then by coincidence, I read in an article a few months back here that in the combat operations log for Second Marine Division that they had actually had it logged in where they had taken casualties from chemical weapons, I believe, though. But it just amazes me, you know, all that evidence right there. All they'd have to do is interview some of those people, and they're going to try to deny it. Still, you know.
+Hi. Yeah, I was just wanting to bring up there. I was in the Marine Corps back in the Gulf War there, and when we deployed to Saudi, then when we went up into the ground offensive into Kuwait, there we would wear our chemical suits, whatever you want to call them, MOPP suits, and we would wrap tape like a strip of tape on your arm and your leg. And when we were going into Kuwait, there we got a you know the signal for gas attack, so we were suiting up there, and I happened to glance down at my chem tape, and it was turning pink, and I looked over at my buddies there, and I was like, hey, look at this, you know, and everybody's like, oh man, you know, I guess they're doing it, and then going on and farther, and we stopped on the outskirts of Kuwait City there. And when we were stopped there after about a couple weeks or so, that's when, you know, we set up in a in a big perimeter there. And all down the line, you know, guys would start getting sick real bad and all. And at the time, I didn't pay much attention to it. I thought it was just because the conditions we were living in, I guess. But then when we got back to the United States, I started talking with guys from an infantry unit farther down from us, and they were talking about, you know, some of their experiences. And they were talking about coming up on Iraqi bunkers and out of the artillery shells, they were leaking out like a paint gel or whatever it was, and they were telling me about an Iraqi captain that came up to him with his hands up in the air, and he was screaming. And they asked the guy, "What's wrong with you?" And he said that they had tried to fire off some of their chemical rounds, and I guess they misjudged the wind, or the wind changed on them, and it blew it right back into them. And then by coincidence, I read in an article a few months back here that in the combat operations log for Second Marine Division that they had actually had it logged in where they had taken casualties from chemical weapons, I believe, though. But it just amazes me, you know, all that evidence right there. All they'd have to do is interview some of those people, and they're going to try to deny it. Still, you know.
 
 [01:15:45] Art Bell:  
 Sounds to me like Joyce should be interviewing you.
@@ -1833,10 +1833,7 @@ Really? How about Jimmy Carter?
 Carter, I'm not. I'm not sure of. I think he was the most intelligent person we had in in Washington, and I think that's one of the reasons he was never reelected because people were so scared of him with his not needing to go looking for the answers to other people like the ordinary presidents
 
 [02:24:45] Art Bell:  
-Sorry, but thank you very much for the call. I see a very small amount of difference in the way recent presidents have run the country. There are large differences in the way they campaign, big differences. And when they don't have big, real differences, they find small, insignificant, dumb differences to argue about. But when any of them get into the White House, they all do roughly the same thing. I'm Sorry, but I have come to believe that, and in this last election, I saw less difference than in any prior election, and I believe in the next one, there will be even less difference. That's me. Maybe I'm wrong, but I don't think so. All right, it's open lines tonight. Anything you guys want to talk about is fair game, and I mean anything under the sun of the moon, which is not out right now. I went out last night and I looked and I looked and I couldn't even find Mars. Very disappointing. Well,
-
-[02:25:57] Unknown Speaker 5:  
-I think
+Sorry, but thank you very much for the call. I see a very small amount of difference in the way recent presidents have run the country. There are large differences in the way they campaign, big differences. And when they don't have big, real differences, they find small, insignificant, dumb differences to argue about. But when any of them get into the White House, they all do roughly the same thing. I'm Sorry, but I have come to believe that, and in this last election, I saw less difference than in any prior election, and I believe in the next one, there will be even less difference. That's me. Maybe I'm wrong, but I don't think so. All right, it's open lines tonight. Anything you guys want to talk about is fair game, and I mean anything under the sun of the moon, which is not out right now. I went out last night and I looked and I looked and I couldn't even find Mars. Very disappointing.
 
 [02:27:03] Art Bell:  
 Here again, I am top of the morning, everybody. Great to be here. Really is great to be here. Very enjoyable. I kind of like it when we're going anywhere, and that's what we're doing this morning. Anywhere you want to go is fine by me.
@@ -1844,37 +1841,37 @@ Here again, I am top of the morning, everybody. Great to be here. Really is grea
 [02:27:39] Art Bell:  
 All right, east of the Rockies, you're on the air. Hi.
 
-[02:27:43] Caller 28:  
+[02:27:43] Caller 28 (Pan):  
 Yes, Art. This is Pan in Nashville.
 
 [02:27:45] Art Bell:  
 Yes, sir.
 
-[02:27:46] Caller 28:  
+[02:27:46] Caller 28 (Pan):  
 And I'm as fond of the mystical explanation of changes in society as anyone, but I notice that people seem to be missing a very tangible, obvious cause for the changes in our society.
 
 [02:27:59] Art Bell:  
 Yes.
 
-[02:28:00] Caller 28:  
+[02:28:00] Caller 28 (Pan):  
 Which is that for the 10,000 years preceding the 1900s, we were an agricultural-based society.
 
 [02:28:07] Art Bell:  
 True.
 
-[02:28:08] Caller 28:  
+[02:28:08] Caller 28 (Pan):  
 And in the subsequent hundred years, less than a hundred years, we have completely transformed ourselves into an information-based society. And the consequences are are tremendous with respect to changes in social patterns, in in religions, in government. I find people with their traditional family values are trying to go back to an agricultural base. But what we need to be doing is looking forward and figuring out what this new economic base is going to produce in terms of social forms.
 
 [02:28:51] Art Bell:  
 Well, what do you think it will produce?
 
-[02:28:54] Caller 28:  
+[02:28:54] Caller 28 (Pan):  
 Well, I don't have a lot of tangible answers. I think what we need to do is consciously derive our social forms. Our social forms prior to this have been sort of accrued through traditional practices, and it may be that we've reached a point where we can actually consciously decide what our forms are going to be. I think the '60s were an example with the communes and some of the alternative lifestyles of a tentative experiment in thrust in that direction, which didn't really work very well.
 
 [02:29:30] Art Bell:  
 Why do you think it did not work?
 
-[02:29:32] Caller 28:  
+[02:29:32] Caller 28 (Pan):  
 Well, certainly partially because it was embedded in a in a in a larger society which had all the traditional restraints with it. It's very hard to grow a new flower in the midst of an of an old weed patch.
 
 [02:29:47] Art Bell:  
