@@ -1248,13 +1248,13 @@ Sure, and think of it like this. In fact, when the movie Andromeda Strain came o
 I remember.
 
 [01:33:44] Charles Ostman:  
-And so that was actually a particularly interesting snapshot of this concept. Even though this film came out, I believe, in the mid ' 60s, it was kind of leaning in that direction. So now we actually have, I think, within a handful of years, perhaps, the ability to begin to unravel how this could actually be done. And I think that the target goal could be, and I'm not saying it's going to be done, but I'm saying that there are people looking at this. [passage omitted]
+And so that was actually a particularly interesting snapshot of this concept. Even though this film came out, I believe, in the mid ' 60s, it was kind of leaning in that direction. So now we actually have, I think, within a handful of years, perhaps, the ability to begin to unravel how this could actually be done. And I think that the target goal could be, and I'm not saying it's going to be done, but I'm saying that there are people looking at this. What if a weapon system could be developed that could, say, target mission-critical materials in vehicles, could disable a tank or disable a truck or maybe even bring an aircraft down because you could target specific chemistries within that structure and then dissolve them on the spot using some kind of a nano device, if you will, or a nanite system?
 
 [01:34:29] Art Bell:  
 Are you saying that an aircraft could just basically eat itself up, vaporize?
 
 [01:34:35] Charles Ostman:  
-[passage omitted]
+Maybe not the whole aircraft, but certain key components. If you knew what chemistries you're looking for, exactly.
 
 [01:34:39] Art Bell:  
 Well, it wouldn't take many key components to.
@@ -1392,7 +1392,7 @@ Exactly right. That was that was the point I was trying to make, and you said th
 All right. The first thing you talked about was selective disassembly, or no? it was the second thing. I'm sorry. What was the
 
 [01:41:09] Charles Ostman:  
-First? From proteomic targeting is the other one. What is that? Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in ' 94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. [passage omitted]
+First? From proteomic targeting is the other one. What is that? Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in ' 94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. But to kind of give a background, the original theme of biowarfare was to create horrible microbes that could do awful things, basically by modifying existing microbes that would be released into the general population. Proteomic targeting says that you make a much more selective microorganism that goes for some specific genetic traits.
 
 [01:42:03] Art Bell:  
 For example,
@@ -1404,7 +1404,7 @@ For example,
 Right?
 
 [01:42:28] Charles Ostman:  
-[passage omitted] Now, the reason this is interesting is because in medicine, for instance, the real problem with today's medicine, for the most part, is that you have to put into the bloodstream or put into the body, a compound that hopefully will correct some kind of physiological problem. Usually, though, the end result of it is it causes other problems. They either have to correct for it with more drugs to counteract the results of the first drugs, and so on. With proteomic targeting, you could very precisely say just go to that one kind of cell,
+That specifically matches because of the RNA structure involved with the exact kind of cell that you're looking for. Now, the reason this is interesting is because in medicine, for instance, the real problem with today's medicine, for the most part, is that you have to put into the bloodstream or put into the body, a compound that hopefully will correct some kind of physiological problem. Usually, though, the end result of it is it causes other problems. They either have to correct for it with more drugs to counteract the results of the first drugs, and so on. With proteomic targeting, you could very precisely say just go to that one kind of cell,
 
 [01:43:04] Art Bell:  
 And
@@ -1425,7 +1425,7 @@ The flip side, the flip side is if you weaponize this, [passage omitted]
 Yes,
 
 [01:43:27] Charles Ostman:  
-[passage omitted] Yes, it could be really, really bad. And the really awful part is, microbes, especially viruses, tend to mutate on their own. You were talking about unexpected consequences. Well, this is just the kind of unexpected consequence that could really be the worst of all possible things. [passage omitted] This could be, you know, the human race could find its ultimate demise rather quickly if a kind of a nanobiological weaponry approach were taken by somebody that we didn't even know were developing it. As an example.
+[passage omitted] Yes, it could be really, really bad. And the really awful part is, microbes, especially viruses, tend to mutate on their own. You were talking about unexpected consequences. Well, this is just the kind of unexpected consequence that could really be the worst of all possible things. Because if you begin to build these kinds of designer delivery systems, where you're hoping to kill off a population and then sort of step in and take over their territory, who's to say that that thing you just hatched wouldn't mutate into something else that you didn't expect? This could be, you know, the human race could find its ultimate demise rather quickly if a kind of a nanobiological weaponry approach were taken by somebody that we didn't even know were developing it. As an example.
 
 [01:44:09] Art Bell:  
 Well, I know that there are Islamic fundamentalists right now.
@@ -1455,10 +1455,7 @@ Yeah, sure, exactly.
 How quickly could it work?
 
 [01:45:24] Charles Ostman:  
-[passage omitted] And here's here's one of the other. If you look at epidemiological trends in today's world, there was a woman named Laurie Garrett who wrote a very good book about this a few years ago, and she went into exhaustive detail to map up precisely the acceleration of epidemic trends as we see them, and it's a combination of changing climate, changing population densities, people traveling much more than they used to in times past. In other words, in a previous era, if something broke out, it would sort of stay in that one area for for a length of time. Nowadays, it could be overnight because somebody could be on a plane that wouldn't even know that they had the thing in
-
-[01:46:06] Unknown Speaker 27:  
-Question.
+Depends on the delivery mechanism. But if it was an airborne solution that was extremely virulent, it could be weeks or a month or two. I mean, it could be pretty quick. And here's here's one of the other. If you look at epidemiological trends in today's world, there was a woman named Laurie Garrett who wrote a very good book about this a few years ago, and she went into exhaustive detail to map up precisely the acceleration of epidemic trends as we see them, and it's a combination of changing climate, changing population densities, people traveling much more than they used to in times past. In other words, in a previous era, if something broke out, it would sort of stay in that one area for for a length of time. Nowadays, it could be overnight because somebody could be on a plane that wouldn't even know that they had the thing in question.
 
 [01:46:06] Art Bell:  
 That's right.
@@ -1791,7 +1788,7 @@ Yes.
 Where? essentially, to be honest with you, AIDS was discussed. They didn't call it AIDS necessarily, but they said exactly what it would do.
 
 [02:06:10] Charles Ostman:  
-Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. [passage omitted] I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
+Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
 [02:06:30] Unknown Speaker 13:  
 God.
