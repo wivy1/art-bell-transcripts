@@ -1300,7 +1300,7 @@ All right, then straighten me out after the break. That comes next.
 [02:59:31] Unknown Speaker 1:  
 News Radio 1110 KFAB. KFAB on air, online, on demand, `KFAB.com`.
 
-[03:00:34] Art Bell:  
+[03:00:43] Art Bell:  
 Twelve Monkeys.
 
 [03:01:10] Art Bell:  

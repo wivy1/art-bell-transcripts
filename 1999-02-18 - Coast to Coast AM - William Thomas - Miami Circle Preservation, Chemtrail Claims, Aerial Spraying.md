@@ -4,7 +4,7 @@
 **Guest:** William Thomas  
 **Topics:** Miami Circle Preservation, Chemtrail Claims, Aerial Spraying  
 
-[00:00:15] Art Bell:  
+[00:01:00] Art Bell:  
 You're about to take a ride, all right. I want to warn you. What you're about to hear may scare you, and it may make you very angry. If you don't want to hear it, it involves the allegation that Americans are being sprayed from the air. I repeat, sprayed from the air. My guest is William Thomas. He's an author and an investigative journalist, and he's really on to a hot one. So I warn you again. This is going to be scary, and it's going to make you angry. And if you don't want to get scared, you don't want to get angry, and you have children in the room, get them out. And if that's you, turn the radio off now, because you're about to take a ride.
 
 [00:01:44] Ross Mitchell:  
@@ -277,7 +277,7 @@ So by all means, take cover. And I do not wish to spread fear and have people ru
 [00:36:58] Art Bell:  
 All right, I like doing that. That's what I do. I let people decide for themselves. William, hold on, stay right where you are. We will be right back.
 
-[00:37:16] Art Bell:  
+[00:37:27] Art Bell:  
 A note. Once again, back to William Thomas. William, just before we proceed into the pathogen world, let me ask you this: contrails. I've seen a lot of study about contrails, or at least a little bit, and so I want to challenge you on a couple of points. One, you say that generally a contrail will persist for about forty seconds or so. Is that not dependent upon weather conditions at altitude, humidity levels, and so forth and so on? In other words, is it not possible that some contrails would in fact persist for long periods of time, given certain weather conditions, temperature conditions, whatever?
 
 [00:38:10] William Thomas:  
@@ -400,7 +400,7 @@ Here's something-
 [00:51:43] Art Bell:  
 This whole topic is so damn serious that it's like if you don't laugh, you're gonna cry. We'll be right back.
 
-[00:51:51] Art Bell:  
+[00:52:07] Art Bell:  
 Ah, me too. Because it doesn't seem sometimes like they could get worse. This is Coast to Coast AM. These computers. I don't know what I'm gonna do. William, welcome back.
 
 [00:52:20] William Thomas:  

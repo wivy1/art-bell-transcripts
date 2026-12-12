@@ -1088,7 +1088,7 @@ Yeah, they voted reincarnation out.
 [01:38:19] Art Bell:  
 I just can't resist. Whenever this subject comes up, this song to me says it all.
 
-[01:38:24] Art Bell:  
+[01:38:32] Art Bell:  
 And we will be right back.
 
 [01:38:55] Art Bell:  
