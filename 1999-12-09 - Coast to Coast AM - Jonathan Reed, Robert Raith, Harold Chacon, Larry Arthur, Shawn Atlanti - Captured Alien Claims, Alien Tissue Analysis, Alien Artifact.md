@@ -1815,7 +1815,7 @@ My my whole thought mindset at that point was I've got to get out of here. I sta
 That's right.
 
 [02:28:21] Jonathan Reed:  
-It's a mylar material. I had that. [passage omitted]
+It's a mylar material. I had that. I thought, okay, I'll take this body. I'll throw the Mylar blanket over it and maybe pile rocks on the blanket around it so no animal will come and eat this thing because they're... You know, the woods are full of animals. And so that's what I started to do. And I laid the blanket out and I attempted to roll this thing into the blanket trying not to touch it at all.
 
 [02:28:55] Art Bell:  
 Kind of like a burrito.
@@ -1827,13 +1827,13 @@ Yes.
 Yes, sir. Okay.
 
 [02:28:59] Jonathan Reed:  
-[passage omitted]
+And I rolled it up inside the thermal blanket just like you'd roll up a sleeping bag.
 
 [02:29:05] Art Bell:  
 And
 
 [02:29:06] Jonathan Reed:  
-[passage omitted] temporary
+I had two straps from my pack. I tied it around kind of midpoint and I figured I'd drag it over to the hillside, which was, you know, probably sixty feet from where I was standing, and pile rocks on top of it, and, or, you know, some branches to sort of a temporary
 
 [02:29:24] Art Bell:  
 Burial place.
@@ -2376,7 +2376,7 @@ So I went home from San Diego.
 We don't have a lot of time here,
 
 [02:51:44] Jonathan Reed:  
-So. Okay, and I when I went when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. [passage omitted] Okay. And
+So. Okay, and I when I went when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. As he pushed me back, I grabbed the gun and I forced it away from the center of my chest, up and to my left, and it went off. Probably because I grabbed it, but it was a reaction. It was not conscious. Okay. And
 
 [02:52:31] Art Bell:  
 And then what?

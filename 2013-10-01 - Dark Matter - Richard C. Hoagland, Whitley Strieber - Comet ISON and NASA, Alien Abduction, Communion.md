@@ -10,11 +10,8 @@ Wanna take a ride? From the high desert and the Great American Southwest exclusi
 [00:01:46] Art Bell:  
 Greetings and welcome to Extra Terrestrial Radio. It's a pleasure to be here. I am Art Bell. And last night we were considering, well, all of you were considering that you didn't like the name I gave for the ghost show on Halloween. No, Dark Matter Halloween. I thought it was all right. Apparently it was far too pedestrian for most of you. So, we have a winner. I'm declaring a winner. The new name is going to be Spooky Matter. That's pretty good, I think. Spooky Matter. Credit goes to Steelbot on BelGab. BelGab is a site. B e l l g a b. BelGab. Actually, they're a bunch of very vicious critics and only vaguely lovable, but it's pretty cool. And so, if you get a chance, you know, go to Google, put in BelGab, and go take a look. It's a you know a site where people. I don't know what they do there. Anyway, they do it. So you might check it out. Now, how do I'm getting a lot of emails from all over the world, Britain, and on and on and on, Far East, all over the world actually, countries all. How do I subscribe? Well, mostly you can't. Here's the deal. Look, Sirius is originally when it was conceived, it was meant to be a U.S. only deal, and then there was a Canadian company, I guess, it formed and carried it in Canada and so forth and so on. So even though the signal goes all over the place, well, it doesn't go to Europe and it doesn't go to Asia. So you you really can't subscribe except for this little nugget of information. If you and you can pass this on to your friends overseas, many of them will hear it because many are listening anyway. If you have a U.S. address, and I'm not saying to do this because probably it's not right, but if you have a U.S. address and you have a credit card in the U.S., well, then you can subscribe. I mean, probably shouldn't be saying that, but it's the truth. All you need is a U.S. address and a U.S. credit card, and they don't know where the heck you are. So, go ahead. Anyway, Sirius is looking into overseas subscribing for these kinds of shows because there's really no reason you shouldn't be able to. Don't forget ghost stories. When you have them, if you have a really good one, briefly tell it. Just encapsulate it, and then include your phone number. Send it to Art Bell at `artbell.com`. That's my email address, artbell at `artbell.com`. And maybe we'll call you during Spooky Matter. Fireballs, fireballs, fireballs. Sightings are becoming alarmingly common these days. From the anomalist, this one gave a spectacular light show as it streaked over Indiana Saturday night. Even more alarming, the report of two dead after a house fire in Ohio, suspected to be the result of a meteorite. That's like one of my biggest fears. That I'll look up and I won't see it streaking across anything. I'll see it as a dot growing larger and larger, coming right at me. What a way to go! Actually, not the worst way to go when you think about it. The deepest earthquake ever recorded. Eight point three. I said deepest, not biggest. about 600 kilometers down. It's very mysterious how these earthquakes happen. This one in the Sea of Okhotsk in Russia, 610 kilometers down, 610 kilometers of overlying rock. Now, the scientists are puzzled. Why? Well, because down that far, there's supposed to be so much pressure that nothing could move around, and yet it is. Scientists are very confused. It was quite a moment, actually. deep earthquakes occur in the transition zone between the upper mantle and lower mantle, from four to seven hundred kilometers below the surface. But it just shouldn't be happening, and so everybody's shaking their head about it. And I wonder if maybe we don't know as much about the inner Earth as we thought we did. You know, what's really down there anyway? Governments closed, but the markets are up. Now, I was wondering about that. The free market, in other words, likes closed government the day before it went down, but the government closed and the market went up. Now, what's that all about? Maybe the free market saying, " Yay, yeah, get out of the way." International inspectors running around in Damascus and elsewhere trying to find all the chemical weapons, supposed to be about a thousand tons of them, and I imagine these other government guys running around with them too. So it'll be a chase. The digital domain is creeping off our desktops and onto our bodies, from music players that match your tunes your heart's beat. To mood sweaters, mood sweaters, is that cool? That change color depending on your emotional state. Blue for calm, red for angry. There are vacuum shoes that clean the floor while you walk, and fitness bracelets, anklets, and necklaces to track your calorie burning. Oh my God! Everyone agrees the race is just beginning, so get ready out there, everybody. I think we're going to see some very big leaps in technological fashion. I guess. Wonder what color it'd be for horny. Wouldn't that make walking down the street an interesting experience? And and you know all day long, all they're doing on TV is doing the government shutdown thing, interviewing politician after politician, and I'm so sick of it. I think if I was a reporter, I'd travel with my microphone and a guy named Guido. And Guido would stand next to me, and I'd ask the politician a question, whether it be from the left or the right. And when he gave me his usual non-answer, my God, they're good at that. Never even actually addressing what you ask, but they can talk. In fact, that applies to some Coast guests too. Anyway, I'd have Guido with me, and I'd you know after my non-answer, I'd say, look, Congressman. You see Guido here. I'm going to ask you the question again. If if Guido doesn't like the expression on my face after I get the answer, if I'm not smiling, Guido's going to rearrange you. Then I bet you you'd get an answer. Yes, sir,ies sir. We've got a stereo check we've got to do here in a minute too. So get ready. We're going to do a. I'm tired of getting emails about it's not coming out of my left channel. It's not coming out of my right channel. So we're going to do a check. But first, I'm going to tell you about the Senta-40 Wooden Headphones. These are hard to advertise. I mean, they really are. These are the most incredible, fantastic headphones you've ever wrapped around your head, but how do you advertise wooden headphones? It sounds vaguely Dutch or something, right? So my job is to advertise wooden headphones. Actually, they're gorgeous. They really are gorgeous. If you want to see them, go to `ccrane.com`. They've got wood housings, and it is my position that these wooden housings, even though they're gorgeous, produce a bass response that you're not ever going to get any other way. I'm serious. It's just it's superb sound, and it's cheap too. Fifty nine ninety five. Somebody noted the other day. Almost everything I sell is fifty nine ninety five. These are remarkable headphones. Trust me on this and order them. You'll never be sorry. I know a lot of people listen in bed or whatever. They've got a folding design so they store very easily. They come with a flexible headband, ultra soft ear cushions. It'll just make love to your ears. Comfortable, lightweight, adjustable, full range of response, best you've heard. So do it. Call them right now. Why wait? The number is one eight hundred five two two eight eight six three. Again, what do you want to ask for? You want to ask for the Senta-40 Wooden Headphones. They they look wonderful and they work even better. One eight hundred five two two eight eight six three, the C Crane Company. Okay. Now we're going to do a stereo test. I've been getting all these emails. Yeah, I don't get the left channel. I don't get the right channel. I don't get it combined. So here we go. Are you ready? Are you listening really carefully? Because the song I'm going to play is going to start in the right channel and then it's going to switch to the left channel. You ready? This is right channel. Right channel.
 
-[00:12:44] Unknown Speaker 1:  
-Talking ' bout
-
 [00:12:44] Art Bell:  
-Left channel, that's a left channel. Now you're rockin' in both channels. This is Dark Matter, I'm Art Bell. We'll be right back. down
+Left channel, that's a left channel. Now you're rockin' in both channels. This is Dark Matter, I'm Art Bell. We'll be right back.
 
 [00:14:17] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
@@ -677,13 +674,16 @@ All right. Okay. So it began when and how?
 Well, in the middle of the night of December the twenty sixth, nineteen eighty five. Let me go back to that time. It was a lovely night in upstate New York, about ninety miles north of New York City, not too far from Woodstock. Beautiful wooded hilly area. Beautiful evening. The sun set early, of course, dead of winter. The snow was falling softly. It was just we took a little walk out on the road. The breeze was cold. Winter breeze was whistling in the pines. It was just gorgeous. Then we went to bed. At some point during the night, I was became aware of noises. It was in fact quite noisy, and I was confused because you know here I am in a cabin in the woods in the middle of the middle of nowhere. There's 15 miles of just straight woods outside my door.
 
 [01:03:29] Art Bell:  
-Okay, noisy in what way? Where I mean,
+Okay, noisy in what way? Where, I mean...
 
-[01:03:31] Unknown Speaker 4:  
-All
+[01:03:31] Whitley Strieber:  
+Oh, like people talking and clangs and...
 
-[01:03:32] Whitley Strieber:  
-Like people talking and clangs and and grunting and thuds and all kinds of things. It was just noisy.
+[01:03:36] Art Bell:  
+Okay.
+
+[01:03:36] Whitley Strieber:  
+Grunting and thuds and all kinds of things. It was just noisy.
 
 [01:03:39] Art Bell:  
 Okay,
@@ -952,12 +952,6 @@ It means this: the soul is real. There is an afterlife, and not only that, we ar
 
 [01:34:01] Art Bell:  
 All right, that's a big wow. Hold it right there. I'll do the break, and we'll come back. That's a good place to break, or a bad place, depending on how you look at it. Wow, there is an afterlife, but not the one we've been taught about. All right, the Senta Ally Bluetooth Speaker. Not an easy transition from Whitley. This is a remarkable product. It's hard to sell because it's hard to describe in a sense. It's about nine inches long, and there is a lot packed into that nine inches. It's just remarkable. It's a speaker, all right, and much more. But think of it as a speaker that will produce sound that is wonderful. If you're used to hearing, you know, your little cell phone or your tablet or whatever, pretty tinny audio, right? But you've got all your favorite music there. So if you don't have headphones on, how are you going to hear the music properly? This is the answer right here. the Senta Ally Bluetooth. That's right, Bluetooth speaker. When you get it, you can mate it up with whatever you want. Your cell phone, your tablet. It's even got a built-in FM radio, by the way. It's got rechargeable batteries. It will last about, get this, folks, ten hours. So you made it up with your cell phone, and all of a sudden, just like that, that fast, your favorite music is coming out of the Senta Ally, and it sounds like I don't know. It sounds like a big hi-fi stereo, and it's just this little thing that you can carry. In fact, it comes with a carrying case. So Bluetooth to anything you want. Built-in FM radio. That's just sort of a gigantic bonus, and it works wirelessly with whatever you've got, including a satellite radio. Anything else you can name that might have Bluetooth connectivity, and if it doesn't, there's a little one-eighth inch cord you can plug in from whatever it is, like a say a satellite radio, and then you're all set. You will get this, and you will show it to one of your friends, and I guarantee you. that friend will go. I want one, or I'm going to take that one, and I'll pay you for it. It's sixty nine dollars and ninety five cents. It's that good. The Senta Ally Bluetooth Speaker. You should call the C. Crane Company right this minute and order one. Trust me on this. You'll be the hit of any gathering you're around. You know, you show it to people, they go berserk. The number is one eight hundred five two two eight eight six three. I'm going to give you the number again and again. You can call it right now and order the Senta Ally Bluetooth Speaker. One eight hundred five two two eight eight six three. C. Crane Company. All right, with us tonight is Whitley Strieber, and his story is, you know, on the one hand, I want to say like no other, and and really it is like no other. Except Whitley's telling you, and I'm telling you, that many others have experienced some portion of or what he did. So it's not as uncommon as you think, but it is scary. This is Dark Matter.
-
-[01:38:59] Unknown Speaker 5:  
-All clear to me
-
-[01:39:39] Unknown Speaker 1:  
-Now.
 
 [01:40:00] Ross Mitchell:  
 Dark matter, much like Sirius XM, is all around you. To beam up with us, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
@@ -1260,19 +1254,19 @@ I will tell you precisely what happened. It was a May evening. It was warm. The 
 Man. I'm with you all the way. I'd have guns too.
 
 [02:18:12] Whitley Strieber:  
-Yeah. Well, exactly. So I'm good with this pistol. I know my both of my weapons, and I know how to use them. And I'm willing. So I see these two people. I've just turned out the light. Within a few minutes, standing at people, people, a woman, and behind her, a man. They are standing there, and now, but this time, I was not afraid of the little gray guys. I would not have thought of. I was meditating with them and stuff. I would not have dreamed of coming after them with a gun, but this was people, and I was scared because I figured someone's coming after me, which had already happened a number of times. And I hear in the backyard a voice say, very quietly, " Condition red." Oh, I forgot. I was disturbed by the sound of gravel crunching in the driveway right before all of this happened, of the sound of a car moving silently toward the house. In other words, someone who had gotten past our locked gate and fencing and everything, and that was not good news. [passage omitted] and I can't move and I can't see. I can still hear and I can still feel. The woman's voice is saying something gentle and soothing. I don't know what it was. I've never been able to remember it. The man, apparently the man, I assume it was the man, is pressing something against the side of my head and pushing it down like into the. He's pressing against my my left temple and ear, and almost pushing my head down into the pillow. Then it ends, and I leap up. [passage omitted] There's all this crashing in the woods. There's a big flash of light. [passage omitted] The alarm system is still armed and still red. It's not been disturbed. I run through the whole house. I even go up through the attic. I do everything. Down in the basement, nothing. Every window is closed. Every door is locked. I finally go back to bed, thinking there must have been some kind of bizarre, vivid nightmare or something. I'm always a type of person who always looks for one of these ordinary explanations, even though I don't get those much. Anyway, I sort of sleep, get up in the morning, tell Ann the story, start to go out and get the paper. I usually drive out and get the paper every morning to a little newsstand, a couple miles away. So, get in the car. I notice immediately that the garage door is wide open, even though the alarm system is still armed. I disarm the system. I get in the car. The car is filled with static electricity. I think it is probably going to blow up on me. I jump out of the car again and run back into the house. Everything seems okay. Then the car gets okay after a few minutes, fifteen or twenty minutes. I call the alarm guy and I say there's something wrong with the system. The garage door was wide open, but the alarm was was not didn't sound activated. It didn't didn't go off.
+Yeah. Well, exactly. So I'm good with this pistol. I know my both of my weapons, and I know how to use them. And I'm willing. So I see these two people. I've just turned out the light. Within a few minutes, standing at people, people, a woman, and behind her, a man. They are standing there, and now, but this time, I was not afraid of the little gray guys. I would not have thought of. I was meditating with them and stuff. I would not have dreamed of coming after them with a gun, but this was people, and I was scared because I figured someone's coming after me, which had already happened a number of times. And I hear in the backyard a voice say, very quietly, " Condition red." Oh, I forgot. I was disturbed by the sound of gravel crunching in the driveway right before all of this happened, of the sound of a car moving silently toward the house. In other words, someone who had gotten past our locked gate and fencing and everything, and that was not good news. So I was ready to turn on the lights when I saw the people. Then I decided, change of plan, go for the shotgun. The next moment, I'm lying on my side. Literally, had been going for the shotgun, and I can't move and I can't see. I can still hear and I can still feel. The woman's voice is saying something gentle and soothing. I don't know what it was. I've never been able to remember it. The man, apparently the man, I assume it was the man, is pressing something against the side of my head and pushing it down like into the. He's pressing against my my left temple and ear, and almost pushing my head down into the pillow. Then it ends, and I leap up. Grab the shotgun. There's all this crashing in the woods. There's a big flash of light. I turn on all the floods. I grab the shotgun. The alarm system is still armed and still red. It's not been disturbed. I run through the whole house. I even go up through the attic. I do everything. Down in the basement, nothing. Every window is closed. Every door is locked. I finally go back to bed, thinking there must have been some kind of bizarre, vivid nightmare or something. I'm always a type of person who always looks for one of these ordinary explanations, even though I don't get those much. Anyway, I sort of sleep, get up in the morning, tell Ann the story, start to go out and get the paper. I usually drive out and get the paper every morning to a little newsstand, a couple miles away. So, get in the car. I notice immediately that the garage door is wide open, even though the alarm system is still armed. I disarm the system. I get in the car. The car is filled with static electricity. I think it is probably going to blow up on me. I jump out of the car again and run back into the house. Everything seems okay. Then the car gets okay after a few minutes, fifteen or twenty minutes. I call the alarm guy and I say there's something wrong with the system. The garage door was wide open, but the alarm was was not didn't sound activated. It didn't didn't go off.
 
 [02:21:55] Art Bell:  
 Yeah.
 
 [02:21:56] Whitley Strieber:  
-He comes over immediately. He's a friend we've had. We know each other pretty well. He comes over and he tests the system. [passage omitted] It's not like a radio wave.
+He comes over immediately. He's a friend we've had. We know each other pretty well. He comes over and he tests the system. And there's this enormously powerful magnetic field around the switch on the garage door. The thing is, a magnetic field has to be generated by something. It's not like a radio wave.
 
 [02:22:18] Art Bell:  
 Of course.
 
 [02:22:18] Whitley Strieber:  
-But there's nothing there. [passage omitted] Not quite the end of the story. Here's what happens next. A couple days later, my ear starts hurting, and I feel my ear, and there's a bump in it. I think, well, now where the heck did that come from?
+But there's nothing there. There's nothing there except this little dinky magnet that's part of the switch. And it's like the magnet has been just supercharged somehow. We can't figure it out. He finally shifts it out, puts in a new system, thing in the system. It's working fine. Not quite the end of the story. Here's what happens next. A couple days later, my ear starts hurting, and I feel my ear, and there's a bump in it. I think, well, now where the heck did that come from?
 
 [02:22:51] Art Bell:  
 Of course.
@@ -1296,16 +1290,13 @@ He saw it. He rushed me into a signals acquisition laboratory, and they said the
 Okay, well, you went to the doctor and and they thought it was cyst. Maybe we'll get to that. They thought it was a little cyst. Did they do any imaging at all before they opened you.
 
 [02:24:00] Whitley Strieber:  
-It's in an X-ray, and it was it was shadowy on the X-ray. Not you couldn't see it. Didn't look like what it was at all. Let me put it that way.
-
-[02:24:11] Unknown Speaker 6:  
-And
+It's in an X-ray, and it was shadowy on the X-ray. Not you couldn't see it. Didn't look like what it was at all. Let me put it that way. And...
 
 [02:24:11] Art Bell:  
-All right, but they knew something. Something was there.
+All right, but they knew something was there.
 
-[02:24:13] Whitley Strieber:  
-Oh yeah.
+[02:24:12] Whitley Strieber:  
+Something was there. Oh yeah.
 
 [02:24:13] Art Bell:  
 All right, now I I should just rush ahead and tell the audience. Look, I had Doctor Roger Leir on. I had the surgeon who operated on Whitley on. I can't recall his name.
@@ -1631,20 +1622,32 @@ Hello.
 [02:48:48] Art Bell:  
 Hello.
 
-[02:48:48] Caller 5:  
+[02:48:48] Whitley Strieber:  
+Hello.
+
+[02:48:50] Caller 5:  
 It's me.
 
 [02:48:51] Art Bell:  
-It is. Well,
+It is.
 
-[02:48:52] Unknown Speaker 8:  
-What do you
-
-[02:48:53] Unknown Speaker 9:  
-Know?
+[02:48:52] Whitley Strieber:  
+Well, what do you know?
 
 [02:48:54] Caller 5:  
-Oh, Roswell's in Stoney is to you, Art. How much we missed you in the distance. Thank you. I was wondering if you've heard of Riley Martin. He does another talk show on Sirius, on 101 on Tuesdays, and he's wrote a book, The Coming of Tan. He's he said he was abducted as a child, and been years, and they finally gave him his memories back, and now he remembers everything, and man, he's got a long story to tell. Have you heard of him?
+Oh, Roswells and Stoneys to you, Art.
+
+[02:48:57] Art Bell:  
+Thank you.
+
+[02:48:57] Caller 5:  
+How much we missed you in the distance.
+
+[02:49:00] Art Bell:  
+Thank you.
+
+[02:49:00] Caller 5:  
+I was wondering if you've heard of Riley Martin. He does another talk show on Sirius, on 101 on Tuesdays, and he's wrote a book, The Coming of Tan. He said he was abducted as a child, and been years, and they finally gave him his memories back, and now he remembers everything, and man, he's got a long story to tell. Have you heard of him?
 
 [02:49:30] Whitley Strieber:  
 I have not.

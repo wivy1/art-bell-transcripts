@@ -83,7 +83,7 @@ And and I believe that, especially since September 11th, we've got to be very ca
 Aye, aye, aye.
 
 [00:12:39] Harry Reid:  
-And and you know they're trying to ship this. [passage omitted] These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
+And and you know they're trying to ship this. One of the proposals is to ship from some of the reactors in the northern part of New York, shipping them down the river, Hudson River. These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
 
 [00:13:04] Art Bell:  
 Holy mackerel, 43 states.
@@ -2106,7 +2106,7 @@ And and I believe that, especially since September 11th, we've got to be very ca
 Aye, aye, aye.
 
 [02:15:42] Harry Reid:  
-And and you know they're trying to ship this. [passage omitted] These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
+And and you know they're trying to ship this. One of the proposals is to ship from some of the reactors in the northern part of New York, shipping them down the river, Hudson River. These things are just-they do not have a plan for transportation. So you are absolutely right on target. It is-it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
 
 [02:16:08] Art Bell:  
 Holy mackerel! 43 states. Yep. And

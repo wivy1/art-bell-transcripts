@@ -347,7 +347,7 @@ I I wouldn't. I just don't want to talk about on the air. There's no need to fri
 But go ahead and tell us what it's going to be and
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to to take a look at what is going down out there in in terms of potential enemies or threats, and PsiTech for a number of years, we we looked at counterterrorism things, and I stumble across this one about a week ago. [passage omitted] The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and and and that's being done. I'll send you a copy
+When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to to take a look at what is going down out there in in terms of potential enemies or threats, and PsiTech for a number of years, we we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and and and that's being done. I'll send you a copy
 
 [00:40:57] Art Bell:  
 Of that. Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Roland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking
@@ -371,10 +371,10 @@ Yes, more of a more of a symbolic symbolic event. Ramadan starts Thursday, gener
 People are always saying, " Well, you know, you never give specifics." Well, actually, you have. It's just that, and I agree with you. This should not be put on the air. No, it's not responsible.
 
 [00:42:13] Edward A. Dames:  
-But it will be. [passage omitted]
+But it will be. It does appear to employ rocket-propelled grenades, perhaps even Stingers, but it looks like RPGs and automatic weapons and a crossfire, an actual ambush zone.
 
 [00:42:30] Art Bell:  
-Ambush zone. And the rough time? Any rough timelines?
+And the rough time? Any rough timelines?
 
 [00:42:33] Edward A. Dames:  
 This month.
@@ -1136,19 +1136,37 @@ Okay, you're going to have to yell at us. You're not so loud.
 Okay, Ed, I was wondering if you or your colleagues have ever remote viewed the JFK assassination. And one information you could tell us about it.
 
 [01:58:01] Edward A. Dames:  
-Yes, we covered that in earlier shows. There was a device in the dashboard of the car that fired on remote control. In addition to the high to the high high velocity heavy caliber round that hit JFK from outside of the car, there was a flashe that was that penetrated his Adam's apple and went through the back of his neck. [passage omitted] So it conspiracy. I did not like that answer at all when I remote viewed it, and when Mel Riley remote viewed it, Mel Riley was this country's first CIA spy. We did that together. I was not happy with the answer, with the, and then I became very angry at the arrogance of somebody in the government who set up the president of the United States for assassination. Did you account for the headshot? We did. We did. The headshot was real. [passage omitted]
+Yes, we covered that in earlier shows. There was a device in the dashboard of the car that fired on remote control. In addition to the high-velocity heavy-caliber round that hit JFK from outside of the car, there was a flechette that penetrated his Adam's apple and went through the back of his neck. And that was fired from inside the car by something that appears to have been in the dashboard. So it was a conspiracy. I did not like that answer at all when I remote viewed it, and when Mel Riley remote viewed it, Mel Riley was this country's first psi spy. We did that together. I was not happy with the answer, with the, and then I became very angry at the arrogance of somebody in the government who set up the president of the United States for assassination.
+
+[01:58:53] Caller 10:  
+Did you account for the headshot?
+
+[01:58:56] Edward A. Dames:  
+We did. We did. The headshot was real. I mean, it was a high-caliber round was fired from outside the car, but everybody knew that. What I didn't know was that the flechette was fired from the inside of the car.
 
 [01:59:08] Art Bell:  
-Of the car. That may answer, in fact, why so many experts have puzzled at the ability get off so many shots in such a short time, so accurately. Let
+That may answer, in fact, why so many experts have puzzled at the ability of Oswald to get off so many shots in such a short time, so accurately.
 
-[01:59:21] Caller 10:  
-Me ask one more question, sir. Sure. Was did Oswald actually fire shots? Was he part of it? I don't know if it was Oswald. All
+[01:59:20] Caller 10:  
+Can I ask one more question, Art?
 
-[01:59:29] Edward A. Dames:  
-We looked at. Well, here's here's how how we remote view. I place my in this case as an advanced as an advanced target. I place myself in the position of JFK in the car. After about twenty minutes of work, conducting remote viewing, I can feel from which direction I'm taking hits, and I can sketch that I'm taking a hit from here, I'm taking a hit from there. Now, this is just an idea in your mind. You are not really there. This is not your out of body experience. It's nothing like that. That's something else. This is the idea as it exists as a pattern of information. [passage omitted] And we lost interest in the outside shots when we found this flakette. Yeah, I can understand
+[01:59:21] Art Bell:  
+Sure.
 
-[02:00:30] Art Bell:  
-How you would. I mean, that would be such a revelation that everything else would sort of be lost after after you found that. Yep. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
+[01:59:22] Caller 10:  
+Was... Did Oswald actually fire shots? Was he part of it?
+
+[01:59:28] Edward A. Dames:  
+I don't know if it was Oswald. All we looked at... Well, here's how we remote view. I place my... In this case, as an advanced target, I place myself in the position of JFK in the car. After about twenty minutes of work, conducting remote viewing, I can feel from which direction I'm taking hits, and I can sketch that I'm taking a hit from here, I'm taking a hit from there. Now, this is just an idea in your mind. You are not really there. This is not your body, biloc... out-of-body experience. It's nothing like that. That's something else. This is the idea as it exists as a pattern of information. So you feel where the hits are coming from, and then you track back the origin of the shots. Now, when I did that, I didn't look at who fired the shots. I only wanted to know what direction and what, how they originated. And we lost interest in the outside shots when we found this flechette.
+
+[02:00:29] Art Bell:  
+Yeah, I can understand how you would. I mean, that would be such a revelation that everything else would sort of be lost after you found that.
+
+[02:00:39] Edward A. Dames:  
+Mm-hmm.
+
+[02:00:40] Art Bell:  
+Yep. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
 
 [02:00:44] Caller 11 (Kay):  
 Yeah, I really am enjoying the show. I'm Kay from Oklahoma.
