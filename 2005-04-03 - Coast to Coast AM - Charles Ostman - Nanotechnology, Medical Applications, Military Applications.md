@@ -1260,16 +1260,16 @@ Maybe not the whole aircraft, but certain key components. If you knew what chemi
 Well, it wouldn't take many key components to.
 
 [01:34:42] Charles Ostman:  
-That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials [passage omitted]
+That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials for the gaskets and all that kind
 
 [01:34:55] Art Bell:  
 Of thing. Of course.
 
 [01:34:55] Charles Ostman:  
-[passage omitted] The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
+[passage omitted] Yes, that would be exactly the target goal. The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
 
 [01:35:22] Art Bell:  
-Yeah, yeah. In other words, [passage omitted] But then this same stuff somehow doesn't get the end of job instruction.
+Yeah, yeah. In other words, [passage omitted] an airplane comes quickly out of the sky. But then this same stuff somehow doesn't get the end of job instruction.
 
 [01:35:41] Charles Ostman:  
 Exactly right, and this is precisely where I have had some particularly heated discussions, saying this is not an area we want to be going in. But you know, I mean, what can I say? I'm just one voice amongst many. But that is an area where I think if there was, and let me continue on in sort of a specific vein with this, because here in this country, in the United States, I think there are a lot of good people who are trying very, very hard, and I mean quite literally the best that they can do, to come up with reasonable protocols and industrial sort of safety codes and that kind of thing to make sure this stuff really doesn't get too crazy.
@@ -1398,7 +1398,7 @@ First? From proteomic targeting is the other one. What is that? Okay. Well, this
 For example,
 
 [01:42:04] Charles Ostman:  
-[passage omitted] And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
+Like a racial trait, people of a certain racial proclivity. [passage omitted] I'll call it a quasi-viral component for a better choice of words. And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
 
 [01:42:28] Art Bell:  
 Right?

@@ -797,7 +797,7 @@ So you would be looking at say twenty to thirty of the largest U.S. cities.
 Well, then you'd be looking at a full nuclear exchange, and there would be no more China.
 
 [01:23:36] Charles R. Smith:  
-In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. [passage omitted] things.
+In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. One of the alternatives for them to prevent a carrier battle group from reinforcing Taiwan is [passage omitted] things.
 
 [01:24:09] Art Bell:  
 Mm-hmm. Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And that
@@ -1037,7 +1037,7 @@ Well, the same thing applies even right down at the battlefield level now, where
 Yeah, somebody can literally sit in the mainland U.S. with a what amounts to a fancy joystick and and fight a war. What kind of weapon is the U.S. developing that can strike anywhere on Earth? You say in thirty minutes.
 
 [01:46:38] Charles R. Smith:  
-Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. [passage omitted] And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. [passage omitted] Let's say Osama is - we found him in his tunnel in Afghanistan. [passage omitted]
+Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. [passage omitted] And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. [passage omitted] Let's say Osama is - we found him in his tunnel in Afghanistan. We know he's going to be there for, say, the next thirty minutes, but that's it. [passage omitted]
 
 [01:48:33] Art Bell:  
 Right. It is a very interesting concept. One question: How do we? How do we assure other countries around the world that you know what we're obviously launching in an ICBM trajectory is not a nuclear weapon aimed at them.
@@ -1274,7 +1274,7 @@ Hey, I'm a defense and science journalist and a combat aviation air-to-air camer
 Okay.
 
 [02:11:52] Caller 15 (Mark):  
-The airborne laser, which I'm pretty much the only journalist that's ever been allowed inside the thing. I did a big cover story for Popular Science a couple years ago on it seems you know through fits and spurts and money problems like Charles was talking about is going to go ahead look at probably to start shooting at missiles in the air probably end of oh eight beginning of oh nine and they've got money for their second one. There's also some other interesting stuff that's going on with taking the Lockheed's Patriot PAC three missile and adapting them and arming them onto F-15Cs. [passage omitted]
+The airborne laser, which I'm pretty much the only journalist that's ever been allowed inside the thing. I did a big cover story for Popular Science a couple years ago on it seems you know through fits and spurts and money problems like Charles was talking about is going to go ahead look at probably to start shooting at missiles in the air probably end of oh eight beginning of oh nine and they've got money for their second one. There's also some other interesting stuff that's going on with taking the Lockheed's Patriot PAC three missile and adapting them and arming them onto F-15Cs. This will be to be put in the Far West Pacific, [passage omitted]
 
 [02:13:08] Art Bell:  
 Okay, Mark, do you have a question for Charles?

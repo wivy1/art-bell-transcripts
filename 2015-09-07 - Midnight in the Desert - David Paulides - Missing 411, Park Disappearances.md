@@ -791,7 +791,7 @@ Are they? I'm sorry.
 The two friends. Did they say anything?
 
 [01:23:37] Caller 1 (Debbie):  
-No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like [passage omitted] These people don't do their jobs. [passage omitted] That you know, I mean, nobody gives a darn over there. What happens?
+No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like [passage omitted] These people don't do their jobs. I'm sure a simple Google search could turn that up at any point. That you know, I mean, nobody gives a darn over there. What happens?
 
 [01:24:20] Art Bell:  
 Okay, David.
@@ -1265,7 +1265,7 @@ Well, scopolamine is something that was used to avoid seasickness in years past.
 Right.
 
 [02:11:12] David Paulides:  
-It it makes you completely immovable, you know what's happening, and that was found in high levels in many of the cases of these people that drowned. [passage omitted]
+It it makes you completely immovable, you know what's happening, and that was found in high levels in many of the cases of these people that drowned. [passage omitted] and the kid's dead.
 
 [02:11:39] Caller 13:  
 And

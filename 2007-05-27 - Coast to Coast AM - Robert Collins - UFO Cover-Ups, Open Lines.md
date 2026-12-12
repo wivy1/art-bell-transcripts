@@ -237,7 +237,7 @@ Three quick things you were mentioning about things dying in the ocean. The Book
 Right.
 
 [00:24:32] Caller 6 (Gary):  
-Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. [passage omitted]
+Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. [passage omitted]
 
 [00:25:15] Art Bell:  
 And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now. Kill

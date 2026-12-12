@@ -968,7 +968,7 @@ Hands the receptionist the five dollar bill and says, " Excuse me, miss, I found
 Yes.
 
 [01:22:00] Kevin Mitnick:  
-[passage omitted] So she's thinking about it, and she goes, "Well, sure, I can trust this person." [passage omitted]
+The receptionist knows that only employees are supposed to be in that conference room, but she thinks, well, you know, she's attributed, she's given a positive attribution of trust to this person [passage omitted] So she's thinking about it, and she goes, "Well, sure, I can trust this person." [passage omitted]
 
 [01:22:33] Unknown Speaker 8:  
 [passage omitted]
@@ -1211,7 +1211,7 @@ Absolutely. There's the balance. There's the magic balance. And imagine a social
 [passage omitted]
 
 [01:36:35] Kevin Mitnick:  
-[passage omitted]
+[passage omitted] And then once that executive is VPNed, you know, in other words, connected to the corporation securely from home, the attackers could hijack that person's connection.
 
 [01:37:01] Art Bell:  
 Good lord!
