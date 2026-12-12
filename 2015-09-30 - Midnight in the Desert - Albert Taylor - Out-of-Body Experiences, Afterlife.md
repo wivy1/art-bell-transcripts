@@ -1245,13 +1245,13 @@ That description almost sounds like you were visiting somebody in jail, you know
 [02:01:53] Caller 7:  
 I kind of felt like it was purgatory. It wasn't hell, but and I knew I was protected because I know how to protect myself, you know, to keep myself protected because I dream a lot.
 
-[02:02:05] Art Bell:  
+[02:02:04] Art Bell:  
 Some story. Whew.
 
 [02:02:06] Caller 7:  
 Family members.
 
-[02:02:07] Albert Taylor:  
+[02:02:06] Albert Taylor:  
 Right. Right.
 
 [02:02:09] Caller 7:  

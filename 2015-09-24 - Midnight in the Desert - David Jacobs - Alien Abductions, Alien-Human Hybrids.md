@@ -35,7 +35,7 @@ Yeah, to me, it's just well, it's unfortunate. I just never get that, and never 
 [00:11:04] Art Bell:  
 Well, you know, I don't know how many legitimate cases of abduction and messaging do you think there have been? I interviewed Travis Walton not long ago. That's a very well witnessed case.
 
-[00:11:21] David Jacobs:  
+[00:11:22] David Jacobs:  
 Oh yeah, good case.
 
 [00:11:23] Art Bell:  
@@ -172,7 +172,7 @@ Air flows through a row of massive fans that are connected to a carbon dioxide-r
 
 A former state trooper from Washington said on Wednesday that he is currently in contact with several Bigfoot creatures and that he feeds them food regularly. The man who provided a name but chose to remain anonymous said that the encounters have been happening since 2009 in a remote area in the North Cascades. He said sometimes it's five to ten minutes, other times they stay for hours. He says he leaves them apples, carrots, beef jerky, cookies, and candy bars. The man says he was looking for an old mine in the mountains the first time he came across the alleged beings in 2009. After leaving the food out there for him, he says they seem to have started following him and getting closer. He says he's been as close as 20 feet to some of them. He reports that he was so close to them that he was able to catch some of their language on two different occasions. He said it sounded like Native American and an Asian mix. The creatures reportedly stand between six and seven feet tall and probably weigh in at about 500 pounds. Females being a little lighter. He describes them as having a human face, some with dark hair, others red or brown, probably about three to four inches long. Adding that the females had small breasts. He claims he's not the only one to have seen the creatures in the area. Numerous people have also purportedly seen them while accompanying the man. The former state trooper says the creatures have never presented a threat to him, and that he leaves them alone, and he's not interested in hunting them or gathering physical evidence. Florida resident John Bird last year claimed to feed Bigfoot potatoes and plantains on a regular basis. In the spring of 1982, a soldier training at Fort Leonard Wood Army Base in Missouri claimed to have spotted a seven-foot-tall creature with brown hair that resembles the former state trooper's alleged sighting. Portions on the United States side of the range are part of the North Cascades National Park. Earlier this week, there were reports revealing the intentions of the U.S. Army to annex part of the region as a helicopter training area, drawing criticism from the Forest Service Employees for Environmental Ethics. I'm Leo Ashcraft. This has been Dark Matter News.
 
-[00:28:27] Art Bell:  
+[00:28:28] Art Bell:  
 He's a very unique individual. He's the only one I know that kind of agrees with me. That these are not necessarily good guys. And for a moment there, I thought that he was about to tell me that abductions don't actually happen. But that's not the case at all. In fact, he very much confirms the fact that they happen again and again and again to certain individuals. So we're going to discuss the nature of them a little bit. So, Doctor, when you get these people under hypnosis, what typically, if there is a typical, what typically do you find out?
 
 [00:29:11] David Jacobs:  
@@ -322,7 +322,7 @@ It is.
 [00:44:02] David Jacobs:  
 It's a difference. It's a difference between species. It makes us a second-class species and them a first-class species. It's not like they're just kissing cousins who live off in somewhere else and they're coming to visit us and all the rest of that stuff. That's not what this is about. You got to remember, this is a global phenomenon. This goes around the world. It does not matter where a person is born, or what their life was like, or what their educational level is, or what their intelligence level is, or where their geographic area or anything. They all say the same thing
 
-[00:44:34] Art Bell:  
+[00:44:35] Art Bell:  
 All right.
 
 [00:44:35] David Jacobs:  
@@ -355,7 +355,7 @@ Exactly right. That it just-I just don't see a wonderful, fulfilling phenomenon 
 [00:47:01] Art Bell:  
 Professor? Hold on, Professor.
 
-[00:47:03] David Jacobs:  
+[00:47:02] David Jacobs:  
 Do not tell me anything bad, I will say to them and do hypnosis.
 
 [00:47:05] Art Bell:  
@@ -384,7 +384,7 @@ I'm being facetious, folks.
 [00:48:57] David Jacobs:  
 Oh, I know, I know, and so am I. But the problem is that since they can control other humans, if you come towards them with your rope
 
-[00:49:08] Art Bell:  
+[00:49:09] Art Bell:  
 Good point.
 
 [00:49:10] David Jacobs:  
@@ -435,7 +435,7 @@ No. How's that?
 [00:54:26] Art Bell:  
 Well, that's a good flat answer.
 
-[00:54:28] David Jacobs:  
+[00:54:27] David Jacobs:  
 We do not know. All right, we don't know the motivation. In other words, we don't know the ultimate why question. Why are- Now, I'm projecting this ahead. I'm calling this global acquisition. I hate to say it, but I'm- This is- You have to remember, this is a global phenomenon. It's not happening. If I found it in my corner of southeastern Pennsylvania, it's not possible that this is where they were setting down the first hubrids to blend into the society. It's just not possible. If I found it here, it's happening everywhere. And so, I mean, the chances are so much against it. So, it's happening everywhere, and that includes Pakistan and Japan and Korea and all through Latin America and all through Europe, of course. And that's what that means. I think it seems to me. I'm extrapolating here. So, the question is, well, why are they doing this? What is this all about? If I call it global acquisition, maybe I'm wrong. Why are they doing this? And we don't know the answer to that.
 
 Now, the interesting thing about not knowing the answer is that this is a phenomenon. The abduction phenomenon is either psychological or it's happening. There's nothing in the middle. With UFO sightings, there's plenty of middle. You see something up there. Everybody sees something up there, and it's not a UFO. They think it's a UFO. They report it. There's an investigation, and it's not a UFO. It's a plane. It's a blimp. It's a cloud. It's whatever. Yeah. And with this phenomenon, it's either psychological or it's happening. There's no way you can explain it in another way. As it's not sexual abuse in childhood, which is nonsensical, is and has no science behind it whatsoever. But the fact is, though, that if this were psychological, they would make up the why, just like they're making everything else up. What's to stop them from making up why? Because they want to, you know, play bowling ball with the planets or something like that, or because you know they're protecting us from ourselves, and they it's around the world, and they have to do it because they're going to wreck other planets or whatever you know. And so, but the insect-like ones simply do not tell their motivations, and when you sometimes people ask hubrids, "Why are you here? You know, what's the point of all this?" They'll say, "My job, my task is to live here. That's all I know." That's all they know. That, they don't know. In other words,
@@ -596,7 +596,7 @@ Oh, how do we know? How do we know that?
 [01:12:49] David Jacobs:  
 Well, hubrids have said this that they have to, you know, they stick with regular humans because they otherwise it's. I guess they think that it's just not spreading out the phenomenon enough in some way. I don't know. But what I-
 
-[01:13:09] Art Bell:  
+[01:13:07] Art Bell:  
 So, hitting on a female hubrid would be useless.
 
 [01:13:14] David Jacobs:  
@@ -726,7 +726,7 @@ Okay, so one would wonder, for example, I'm wondering, would their motive be to 
 [01:26:50] David Jacobs:  
 Yeah, and I don't think it will advance that far. I don't think you have to have everybody on Earth being a part of the game, so to speak, part of the hybrid world, I think that there has to be a. My guess is now once again this I'm just speculating, but my guess is that they'll reach a critical mass at one point when they can control just about everybody, and that's all they need.
 
-[01:27:19] Art Bell:  
+[01:27:18] Art Bell:  
 Oh, that would be all they would need, and it would be indeed a takeover. And at that point, one has to wonder what use they would have for those of us not part of it.
 
 [01:27:36] David Jacobs:  
@@ -965,7 +965,7 @@ Poland. Okay.
 [01:51:50] David Jacobs:  
 Great. Gosh.
 
-[01:51:52] Art Bell:  
+[01:51:51] Art Bell:  
 Yes. So, what do you think about all this? You've been listening tonight, right?
 
 [01:51:56] Caller 3 (Jerusale):  
@@ -1064,7 +1064,7 @@ Well, yeah, but she's saying that-
 [01:58:48] Caller 5 (Sassy):  
 But they don't have any like siblings or parents
 
-[01:58:50] David Jacobs:  
+[01:58:51] David Jacobs:  
 Right. Yeah.
 
 [01:58:51] Caller 5 (Sassy):  
@@ -1142,10 +1142,10 @@ And having people confabulate like crazy
 [02:05:14] Art Bell:  
 Yes.
 
-[02:05:14] David Jacobs:  
+[02:05:15] David Jacobs:  
 This and the other thing, and learning that when somebody says something for the first time, you know, you it's not evidence. You gotta
 
-[02:05:21] Art Bell:  
+[02:05:22] Art Bell:  
 Dig.
 
 [02:05:22] David Jacobs:  
@@ -1154,7 +1154,7 @@ With other people,
 [02:05:23] Art Bell:  
 Right.
 
-[02:05:24] David Jacobs:  
+[02:05:23] David Jacobs:  
 And knowing some of these people for long periods of time, and knowing their families and this and that, I'm fairly certain that this is true. It's as certain as you can get with humans. You know what I mean? Unless you're actually looking in their window as a peeping tom and watching them being abducted.
 
 [02:05:45] Art Bell:  
@@ -1163,7 +1163,7 @@ All right, professor. Hold on. We're at the bottom of the hour.
 [02:05:51] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:05:54] Unknown Speaker 2:  
+[02:05:57] Unknown Speaker 2:  
 Oh, come on now. That's a good boy. Good boy.
 
 [02:06:04] Leo Ashcraft:  
@@ -1257,7 +1257,7 @@ If I'm a defector,
 [02:15:46] Art Bell:  
 Yeah. If you're in essence a defector of theirs, I mean,
 
-[02:15:52] David Jacobs:  
+[02:15:54] David Jacobs:  
 Who me?
 
 [02:15:56] Art Bell:  
@@ -1293,7 +1293,7 @@ Talking about the procreation, going back to how you're saying that these aliens
 [02:19:44] David Jacobs:  
 Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could that people reported. That's the critical events until World War Two, and then there was the Foo Fighters in World War Two, and right after World War Two,
 
-[02:21:06] Caller 9 (Joe):  
+[02:21:03] Caller 9 (Joe):  
 Yes, you weren't-
 
 [02:21:06] David Jacobs:  
@@ -1344,7 +1344,7 @@ Sure, if you want, though. I'm gonna. There's only so much I know about the subj
 [02:23:10] Art Bell:  
 Yeah, but this is not the kind of thing you can just sort of lay on the table and leave it there. You just can't.
 
-[02:23:17] David Jacobs:  
+[02:23:18] David Jacobs:  
 Art, whenever you want me, I'm yours.
 
 [02:23:22] Art Bell:  
