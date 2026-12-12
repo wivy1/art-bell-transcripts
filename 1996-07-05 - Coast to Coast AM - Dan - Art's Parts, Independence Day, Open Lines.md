@@ -694,16 +694,13 @@ Well, magnesium is a much lighter material. Yes. Bismuth is a very very heavy ma
 Right.
 
 [01:03:29] Dan:  
-And but it's also very elastic, which means it will stretch to four or five hundred percent its size. Now this could sound an interesting point if we assume that we have a body, let's call it an airplane wing, that
-
-[01:03:45] Dan:  
-[passage omitted]
+And but it's also very elastic, which means it will stretch to four or five hundred percent its size. Now this could sound an interesting point if we assume that we have a body, let's call it an airplane wing, that has a layer that's a half-inch thick of bismuth intermixed with magnesium, and it's interlaced where you have two parts of bismuth to 20 parts of magnesium.
 
 [01:04:03] Art Bell:  
 Right.
 
 [01:04:04] Dan:  
-Well, if it was being used, let's say it was on a jet and it was flying in a in a war zone, maybe like back in the Vietnam era, [passage omitted]
+Well, if it was being used, let's say it was on a jet and it was flying in a in a war zone, maybe like back in the Vietnam era, and a bullet was shot at it, and the bullet actually penetrated the surface. What would happen is the bismuth would extend to about 500 percent its size, so it would go from like two microns to about 10 microns before it would break. But with a 20-micron separation, it wouldn't allow one layer to interfere with an adjoining layer, and by setting up thirty or forty layers of this stuff, all of a sudden you can have what would look like, from an electrical standpoint, a continuous piece of bismuth. Now, because of its mass, you need to intermix it with something that's a little bit lighter than itself. Well, if we would assume that there was a very, very large charge placed on the bismuth, and I'm talking in the neighborhood of one to two million volts positive charge,
 
 [01:05:00] Art Bell:  
 Right?
@@ -859,7 +856,7 @@ And apparently, I slept right through it-the gunshots and everything.
 How did it occur? I mean, somebody just walk in and shoot him?
 
 [01:13:24] Caller 7 (Gordon):  
-Yeah, apparently, [passage omitted] It was a probably a thing with drugs or something like that. I don't know. You know, they. I tell you what, I'm kind of a late night owl. I sit and listen to your show, and blah blah blah. And after your show, we'll go off here in Columbia or in a news break. I'll go to the kitchen to get a drink of water, and these folks are outside partying. You know, at like four a.m.
+Yeah, apparently, a couple guys came to the door, and I guess he answered, and they blasted him. It was a probably a thing with drugs or something like that. I don't know. You know, they. I tell you what, I'm kind of a late night owl. I sit and listen to your show, and blah blah blah. And after your show, we'll go off here in Columbia or in a news break. I'll go to the kitchen to get a drink of water, and these folks are outside partying. You know, at like four a.m.
 
 [01:13:54] Art Bell:  
 Yeah.
@@ -2542,103 +2539,103 @@ Oh, wonderful! And a great show, and I applaud your courage, man. You take care,
 [02:33:54] Art Bell:  
 Take care. Sure, you know me. I'm nuts. I'll interview anybody. If you haven't figured that out yet, I'll do any topic. Who cares? Getting too old to care. I just, you know, if it comes along, it's interesting. I will do it, as I'm sure you have learned by now. I am the crazy man of late night radio. First time caller line, you're on the air. Hi.
 
-[02:34:19] Caller 34:  
+[02:34:19] Caller 34 (Lynn):  
 Yes, this is Art Bell?
 
 [02:34:20] Art Bell:  
 It is indeed.
 
-[02:34:21] Caller 34:  
-This is [unclear: Lynn], Fort Wayne, Indiana.
+[02:34:21] Caller 34 (Lynn):  
+This is Lynn, Fort Wayne, Indiana.
 
 [02:34:23] Art Bell:  
 Yes, sir.
 
-[02:34:24] Caller 34:  
+[02:34:24] Caller 34 (Lynn):  
 I taped that Wayne Green show you had of him and Bob Beck. My
 
 [02:34:28] Art Bell:  
 First time callers call area 702-727-1222.
 
-[02:34:34] Caller 34:  
+[02:34:34] Caller 34 (Lynn):  
 Went from about five up to about fifty-five. His boyfriend also his T count has gone up using that.
 
 [02:34:42] Art Bell:  
 You're referring to the the
 
-[02:34:45] Caller 34:  
+[02:34:45] Caller 34 (Lynn):  
 Blood purifier,
 
 [02:34:45] Art Bell:  
 The blood purifier, electronic purifier that Wayne Green talked about.
 
-[02:34:49] Caller 34:  
+[02:34:49] Caller 34 (Lynn):  
 Right, right, and he sent off right away. And in fact, Bob Beck, I don't know if he wanted two hundred dollars for it or not, but he sent my boy one free of charge.
 
 [02:35:00] Art Bell:  
 Bob Beck does not does not actually sell the machines. There's a fellow in Colorado that I believe builds the machines.
 
-[02:35:09] Caller 34:  
+[02:35:09] Caller 34 (Lynn):  
 Well, they sent him one free of charge, and they also sent a machine that zaps the lymph glands and takes the virus out of the lymph glands.
 
 [02:35:17] Art Bell:  
 That's right.
 
-[02:35:18] Caller 34:  
+[02:35:18] Caller 34 (Lynn):  
 And puts it into the blood.
 
 [02:35:20] Art Bell:  
 That's good.
 
-[02:35:20] Caller 34:  
+[02:35:20] Caller 34 (Lynn):  
 So far, it's been working good. I mean,
 
 [02:35:23] Art Bell:  
 I know I also have heard very encouraging reports about it. So, I mean, who knows about this kind of thing? But everything I've heard. Now you said your boy was sent one.
 
-[02:35:33] Caller 34:  
+[02:35:33] Caller 34 (Lynn):  
 Yeah, yeah, they sent him one because he's totally blind. He's went blind, and I mean, he's just on his last bird, you know.
 
 [02:35:40] Art Bell:  
 AIDS.
 
-[02:35:40] Caller 34:  
+[02:35:40] Caller 34 (Lynn):  
 AIDS.
 
 [02:35:41] Art Bell:  
 Yeah. I'm sorry.
 
-[02:35:42] Caller 34:  
+[02:35:42] Caller 34 (Lynn):  
 Full blown, and his boyfriend's got it, but because you know he's been gay for a god ten years that I know of.
 
 [02:35:49] Art Bell:  
 Right.
 
-[02:35:50] Caller 34:  
+[02:35:50] Caller 34 (Lynn):  
 And we kept telling him, Lenny, you know, sooner or later something's going to happen, but you know, you still got to live your life, I guess.
 
 [02:35:58] Art Bell:  
 Yeah. Okay. Well,
 
-[02:35:59] Caller 34:  
+[02:35:59] Caller 34 (Lynn):  
 Well, I thought I'd just pass that on, and I hope you can get Wayne Green back on there sometime.
 
 [02:36:04] Art Bell:  
 That's Wayne Green. Have you looked into the protease inhibitors? Are they?
 
-[02:36:10] Caller 34:  
+[02:36:10] Caller 34 (Lynn):  
 Ah, he's taken God. He's taken about four different ones. His boyfriend was taking them, but they told him that with the machine, he can't take the medication, so he stayed off his medication, and he still they strap it to their ankles.
 
 [02:36:25] Art Bell:  
 Yep.
 
-[02:36:26] Caller 34:  
+[02:36:26] Caller 34 (Lynn):  
 And it gives him about twenty minutes a day. He's taking that.
 
 [02:36:29] Art Bell:  
 Yep.
 
-[02:36:30] Caller 34:  
+[02:36:30] Caller 34 (Lynn):  
 And so far, the T count have went way up on both of them.
 
 [02:36:33] Art Bell:  

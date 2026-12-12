@@ -3500,7 +3500,7 @@ Well, no, but you do.
 But that's because you're paranoid. I mean, what would you do if they knocked on your door, wanted your guns? Gonna have to give us your guns, sir.
 
 [02:29:06] Caller 46:  
-I don't know. [passage omitted]
+I don't know. They might find a bullet between the eyes.
 
 [02:29:12] Art Bell:  
 You'd shoot at them.
@@ -3536,10 +3536,10 @@ Well, maybe.
 Maybe. Well, it depends. I mean,
 
 [02:29:53] Art Bell:  
-[passage omitted]
+Usually when you shoot...
 
 [02:29:54] Caller 46:  
-[passage omitted]
+A matter of surprise.
 
 [02:29:55] Art Bell:  
 When you shoot at the feds, a lot of times they shoot back.

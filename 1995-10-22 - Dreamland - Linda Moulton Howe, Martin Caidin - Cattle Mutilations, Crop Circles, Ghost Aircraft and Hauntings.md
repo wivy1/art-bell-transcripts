@@ -1432,42 +1432,42 @@ Well, anyway, then my question is, Martin, could you give us more info on not on
 ELF waves, yes. Oh, extremely low frequency stuff. That
 
 [02:06:41] Caller 11:  
-[passage omitted]
+That's between 16 and 30 hertz.
 
 [02:06:43] Art Bell:  
 Right.
 
 [02:06:43] Martin Caidin:  
-That's the same frequency on which the Earth itself broadcasts. [passage omitted] So this happens to be true.
+That's the same frequency on which the Earth itself broadcasts. What it does is to render the human being unable to think clearly. He loses his judgment, and he gets immediately some sort of vertigo, which makes him helpless flying his airplane. About sixteen helicopters have been subjected to very-low-frequency or extremely-low-frequency radio waves from experimental radio towers, and all have crashed. So this happens to be true.
 
 [02:07:13] Art Bell:  
 Oh my! Nice weapon. West of the Rockies, you're on the air with Martin Caidin. Hi. Hello there. No, east of the Rockies, you're on the air with Martin Caidin. Good evening.
 
-[02:07:25] Caller 12:  
+[02:07:25] Caller 12 (Sky):  
 How are you doing? This is Sky in New Orleans.
 
 [02:07:27] Art Bell:  
 Hi, Scott.
 
-[02:07:27] Caller 12:  
+[02:07:27] Caller 12 (Sky):  
 How are you doing, Mr. Caidin?
 
 [02:07:29] Martin Caidin:  
 Good evening.
 
-[02:07:30] Caller 12:  
+[02:07:30] Caller 12 (Sky):  
 Well, two quick questions. First one is that: when you explain about the the electric fighters, the foo fighters, is that the same as Saint Elmo's fire?
 
 [02:07:42] Martin Caidin:  
 It is very much the same. Saint Elmo's fire and foo fire, foo fighters, are both manifestations of the same unusual electrical condition.
 
-[02:07:52] Caller 12:  
+[02:07:52] Caller 12 (Sky):  
 Okay. And the other thing was, anything in the air involving, say, airborne troops under canopy, such as maybe pilots, you know, that have bailed out in distress or military civilian otherwise of that nature. I mean,
 
 [02:08:06] Martin Caidin:  
 I didn't get your question as to what what happened to them.
 
-[02:08:09] Caller 12:  
+[02:08:09] Caller 12 (Sky):  
 Has there been any kind of unexplained phenomena involving people who have bailed out? No sightings, or even with airborne troops that you know were supposed to be you know in the air under canopy.
 
 [02:08:20] Martin Caidin:  
