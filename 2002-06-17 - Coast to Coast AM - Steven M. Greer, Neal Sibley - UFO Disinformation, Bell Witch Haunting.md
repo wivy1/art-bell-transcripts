@@ -223,19 +223,10 @@ And happy birthday.
 Oh, thank you very much. Good night.
 
 [00:41:41] Steven M. Greer:  
-Good night. One, two,
+Good night.
 
-[00:41:45] Art Bell:  
-Three.
-
-[00:41:50] Art Bell:  
-Huh.
-
-[00:41:51] Unknown Speaker 1:  
-That
-
-[00:41:52] Art Bell:  
-Would be here or there, right?
+[00:41:51] Art Bell:  
+That would be here or there, right?
 
 [00:43:28] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -588,7 +579,7 @@ Well, it eventually just wore him down. It was, of course, psychologically and p
 Yeah,
 
 [01:05:18] Neal Sibley:  
-And it was they did discover a strange bottle of poison of medicine that was not, you know, they did not recognize it, [passage omitted] and within they said about an hour, so the cat died.
+And it was they did discover a strange bottle of poison of medicine that was not, you know, they did not recognize it, and when they took a cat and, you know, took a straw and gave the cat a small dose of it, and within they said about an hour, so the cat died.
 
 [01:05:34] Art Bell:  
 So it was poison.
@@ -939,13 +930,10 @@ Huh?
 It would manifest fruits for her. You know, it was it was doing this to him. You know, to sort of.
 
 [01:20:23] Art Bell:  
-And and again, in front of many many
+And again, in front of many, many witnesses?
 
-[01:20:25] Unknown Speaker 2:  
-Witnesses.
-
-[01:20:26] Neal Sibley:  
-Now they said the first time it did that, everybody freaked out.
+[01:20:25] Neal Sibley:  
+Many people. And they... Now, they said the first time it did that, everybody freaked out.
 
 [01:20:29] Art Bell:  
 I'm sure.
@@ -969,22 +957,25 @@ Well, this thing certainly demonstrated that it had the power to do pretty much 
 Ah, yeah. I mean, what would you do if your deepest and darkest secrets were
 
 [01:22:02] Neal Sibley:  
-Revealed on in Sunday morning at church? Yeah, that's
+Revealed on Sunday morning at church? Yeah, that’s... You can imagine.
 
-[01:22:06] Unknown Speaker 3:  
-You
+[01:22:09] Art Bell:  
+Yeah, you're supposed to go into a little booth. Oh, that’d be the Catholics, right?
 
-[01:22:07] Art Bell:  
-Can imagine. Yeah, you're supposed to go into a little booth. Oh, that'd be the Catholics, right? Yeah, yeah. Confess it, not have it told. Oh my God.
+[01:22:12] Neal Sibley:  
+Yeah.
+
+[01:22:13] Art Bell:  
+Confess it, not have it told. Oh my God.
 
 [01:22:15] Neal Sibley:  
 Now, probably the strangest and the most bizarre event, it, I think, and of course, it did just about everything. But there was a visitor from England. He was, was. They, they never gave his name because he didn't want to be revealed. But anyhow, he stayed for about three months, and this thing really seemed to like him. And it told him, it said, " You have a a mother and brother in England. Give me a message, and I will deliver it in your voice." And he said, " I'll be back in a few minutes." So, after a few minutes, it comes back and it gives a message to him in his mother's voice, basically said, " Son, we don't know what you're doing over there, but we just had the most disturbing incidents. Please come home or quit and come home."
 
 [01:22:56] Art Bell:  
-My
+My God.
 
 [01:22:56] Neal Sibley:  
-God. And the man wrote them back from England. It actually did communicate with us.
+And the man wrote them back from England. It actually did communicate with his...
 
 [01:23:01] Art Bell:  
 What?
@@ -1011,25 +1002,22 @@ Well, there's so many places to go. You know, I guess, I guess We were at the en
 The when the spirit returned, seven years later, and it and it spent three months with John Bell Jr. And it simply was very civil with him. It wanted all it wanted to talk about was the Bible, things to come. It told him of future events like the Depression, World War One and Two. I told him when he would die.
 
 [01:26:35] Art Bell:  
-It accurately forecast all of that.
+It accurately forecast all of that?
 
 [01:26:37] Neal Sibley:  
-Yes,
+Yes.
 
 [01:26:38] Art Bell:  
-And that's
+And that’s all?
 
-[01:26:38] Neal Sibley:  
-All. This wasn't revealed until 1935.
-
-[01:26:41] Unknown Speaker 4:  
-So that's
+[01:26:39] Neal Sibley:  
+Of course, this wasn’t revealed until 1935, so...
 
 [01:26:41] Art Bell:  
-All right. It
+That’s all right.
 
 [01:26:43] Neal Sibley:  
-Told him of the Civil War, and what's interesting is that it told him that the the outcome of the war and that the slaves would be freed because the Creator had already made the decision. It was a done deal.
+It told him of the Civil War, and what's interesting is that it told him that the outcome of the war and that the slaves would be freed because the Creator had already made the decision. It was a done deal.
 
 [01:26:55] Art Bell:  
 Wow.
@@ -1672,17 +1660,17 @@ Yeah. So we're there. So what have what what happened to you?
 [02:02:04] Neal Sibley:  
 Okay. Well, I'm going to try to put this in order. There were so many things happening. Well, first of all, I. of the things that that I probably the first serious encounter was that I decided I can't believe I did this. I was going to change the title. I was starting to get comfortable with it at some point, and I was going to change the title to Touched by a Demon.
 
-[02:02:37] Unknown Speaker 5:  
-Huh. I
+[02:02:37] Art Bell:  
+Uh-huh.
 
 [02:02:38] Neal Sibley:  
-Thought that was cute. You know, Touched by an Angel, Touched by a Demon. Yeah,
+I thought that was cute. You know, Touched by an Angel, Touched by a Demon.
 
-[02:02:40] Unknown Speaker 6:  
-Yeah,
+[02:02:40] Art Bell:  
+Yep, yep, yep.
 
 [02:02:42] Neal Sibley:  
-Yeah. And and it's just like a voice spoke to me. The Holy Spirit just spoke to me just as before, telling me about the book that I needed, and said, " You don't need to go there. You're crossing a border. You know, you're trivializing the demon." And and I understand now what I was doing. You know, I'm taking the the you know the the edge off of this, and I can't believe I did this, but I said, " Loosen up, let's have fun with this." Well, a short time later, my tire went flat, and of course, you know, tires go flat. So I'm not, you know, this doesn't concern me at the time. I'm not getting paranoid.
+And it's just like a voice spoke to me. The Holy Spirit just spoke to me just as before, telling me about the book that I needed, and said, " You don't need to go there. You're crossing a border. You know, you're trivializing the demon." And and I understand now what I was doing. You know, I'm taking the the you know the the edge off of this, and I can't believe I did this, but I said, " Loosen up, let's have fun with this." Well, a short time later, my tire went flat, and of course, you know, tires go flat. So I'm not, you know, this doesn't concern me at the time. I'm not getting paranoid.
 
 [02:03:16] Neal Sibley:  
 The next day, I go to pick up the tire, and the man at the tire shop, I mean, this man is all shook up. He's like, " I've been in this business for 20 years. I've seen it all." And he goes into this long story about how things can end up in tires. He said, " But what happened, what you have, is physically impossible to happen." He said, " I want to know how you did this." He hands me a ratchet extension, six inches long, half inch ratchet extension that's inside the tire.
@@ -1856,13 +1844,22 @@ Right.
 But it ain't supposed to be in my room, you know what I'm saying? And it's not; it's obviously supernatural. And what was incredible about it was you expected to hear lightning or thunder because it was so it had like so much power. All right, so I'm having to go face this thing and basically perform an exorcism. Now, you know, this is my first try, and I did see *The Exorcist*.
 
 [02:19:53] Art Bell:  
-At an exorcist? Oh, I see. You saw the exorcist, so that was your your training. Yeah.
+At an exorcist? Oh, I see. You saw The Exorcist.
 
-[02:19:58] Unknown Speaker 9:  
-Okay. Because
+[02:19:55] Neal Sibley:  
+Yeah.
 
-[02:19:59] Neal Sibley:  
-My Bible school when I was a kid, they did not have you know exorcisms was not part of the training. So anyhow, I basically go through you know the name of Jesus Christ, you know, demand that you leave or whatever. Well, this thing got really excited when I did that. I mean it was obviously did not like that, and I remember thinking to myself, " Lord, don't let this thing get behind me, and don't let it, you know, morph into anything else, kind of like on the Exorcist. You know, I can deal with Tinker Bell here, but don't, you know." After a while, I started sort of gaining confidence.
+[02:19:55] Art Bell:  
+So that was your training?
+
+[02:19:57] Neal Sibley:  
+Yeah.
+
+[02:19:58] Art Bell:  
+Okay.
+
+[02:19:58] Neal Sibley:  
+Okay, because my Bible school when I was a kid, they did not have you know exorcisms was not part of the training. So anyhow, I basically go through you know the name of Jesus Christ, you know, demand that you leave or whatever. Well, this thing got really excited when I did that. I mean it was obviously did not like that, and I remember thinking to myself, " Lord, don't let this thing get behind me, and don't let it, you know, morph into anything else, kind of like on the Exorcist. You know, I can deal with Tinker Bell here, but don't, you know." After a while, I started sort of gaining confidence.
 
 [02:20:32] Art Bell:  
 Tinker Bell.
@@ -1927,9 +1924,6 @@ Right, right. I I had to just turn it over to the Lord. See, I can't defeat the 
 [02:23:31] Art Bell:  
 All right, all right, hold on, Neal. We got to wrap this up in the next segment. Neal Sibley is my guest from the High Desert. This is Coast to Coast AM, and I'm Art Bell.
 
-[02:23:51] Unknown Speaker 10:  
-I see love, mmm,
-
 [02:25:09] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
 
@@ -1972,11 +1966,8 @@ No, no, it it didn't come.
 [02:27:35] Art Bell:  
 That's the way you're supposed to get it.
 
-[02:27:37] Unknown Speaker 11:  
-But
-
 [02:27:37] Neal Sibley:  
-But you know, I was also I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and and I basically told them, " You people don't have enough money." Okay, it's going to be the
+But you know, I was also... I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and and I basically told them, " You people don't have enough money." Okay, it's going to be the
 
 [02:27:58] Art Bell:  
 Way it is. You were told it had to be that way.
@@ -2042,16 +2033,7 @@ What I'm going to have to do is I'm going to have to read. Now here's, you know,
 Uh huh. And and what percentage of the population would you estimate that to be?
 
 [02:32:54] Neal Sibley:  
-Well, there's one less now after my experience.
-
-[02:32:57] Art Bell:  
-Tell
-
-[02:32:57] Unknown Speaker 12:  
-You
-
-[02:33:02] Neal Sibley:  
-Me let me give you a quote from this thing made, which, and again, this was given to John Bell Jr. and and was not revealed until 1934 in the book that was published by Dr. Charles Bailey Bell,
+Well, there's one less now after my experience. Tell you that. Okay, now, let me give you a quote from this thing that made, which, and again, this was given to John Bell Jr. and and was not revealed until 1934 in the book that was published by Dr. Charles Bailey Bell,
 
 [02:33:16] Art Bell:  
 His grandson. Yes, sir.
@@ -2192,19 +2174,10 @@ John, I've
 Seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're they're demons that this guy's talking to.
 
 [02:38:28] Neal Sibley:  
-Yeah, and it's
+Yeah, and it’s strictly forbidden in the Bible.
 
 [02:38:29] Caller 2:  
-Strictly forbidden
-
-[02:38:29] Unknown Speaker 13:  
-In
-
-[02:38:29] Neal Sibley:  
-The Bible.
-
-[02:38:30] Caller 2:  
-Yeah, they're purporting to be loved ones and people that have died, you know, recently or in the past. But those are demons that this guy's communing with, and I guess you know people laugh at you if you say that and stuff, but no, that's the truth.
+You know, they’re... Yeah, they're purporting to be loved ones and people that have died, you know, recently or in the past. But those are demons that this guy's communing with, and I guess you know people laugh at you if you say that and stuff, but no, that's the truth.
 
 [02:38:43] Neal Sibley:  
 It is the truth, and that is strictly forbidden in the Bible, and that is why because you will be deceived. And this thing demonstrated that that it had total knowledge. So this, to me, pretty well solves. Solve that.
@@ -2363,19 +2336,31 @@ But the body in the well, Neal. I
 Don't know near the well. Near the well. The family left North Carolina. All I know is they moved to Tennessee. But as far as I know, they had a very good reputation, and that's why everybody was so. This was such a mystery.
 
 [02:43:38] Caller 4 (Kyle):  
-Okay. Well, they give actual directions to the place too, even to the the Bell Witch Cave and everything. It's a wonderful book. Check it out. Well,
+Okay. Well, they give actual directions to the place too, even to the Bell Witch Cave and everything.
 
-[02:43:45] Neal Sibley:  
-I've.
+[02:43:43] Neal Sibley:  
+Yeah.
+
+[02:43:43] Caller 4 (Kyle):  
+It’s a wonderful book. Check it out.
+
+[02:43:44] Neal Sibley:  
+Well, I’ve...
 
 [02:43:45] Caller 4 (Kyle):  
-Thanks for the. Yeah, I just wanted to back up your story. Thank you. Thank
+Thanks for the...
+
+[02:43:46] Art Bell:  
+All right.
+
+[02:43:46] Caller 4 (Kyle):  
+Yeah, I just wanted to back up your story. Thank you.
 
 [02:43:48] Neal Sibley:  
-You.
+Thank you.
 
 [02:43:48] Art Bell:  
-Very welcome.
+You’re very welcome.
 
 [02:43:49] Neal Sibley:  
 One of the things that that happened when when I began to experience all this and talk about it, I was amazed at the number of people that would tell me their stories, and these are normal churchgoing people that would they don't talk about this stuff.

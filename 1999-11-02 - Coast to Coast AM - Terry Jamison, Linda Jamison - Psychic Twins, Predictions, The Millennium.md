@@ -1450,50 +1450,77 @@ A lot of hype.
 [01:41:13] Art Bell:  
 Yeah, a lot of hype. All right. Wall wildcard line. You're on the air with the Jamison twins.
 
-[01:41:18] Caller 15:  
+[01:41:18] Caller 15 (Jay):  
 Hello.
 
 [01:41:18] Art Bell:  
 Hello there.
 
-[01:41:19] Caller 15:  
-Hi, this is [unclear: Jaycon] from Bakersfield. How you doing tonight? Okay. Great. I was wondering if the twins had any ideas on the cause of the plane crash.
+[01:41:19] Caller 15 (Jay):  
+Hi, this is Jay calling from Bakersfield. How are you doing tonight?
 
-[01:41:30] Unknown Speaker 33:  
-Oh yeah, we sure do. It is a terrorist act. [passage omitted] And then today, I noticed in the news that they were actually using bomb-sniffing dogs in L.A. So we feel like they're onto something too.
+[01:41:22] Art Bell:  
+Okay.
 
-[01:41:57] Caller 15:  
-Yeah, I heard something. Either I read it in the paper or heard it on the news or something about one passenger that had got off in New York. The only passenger
+[01:41:22] Jamison twin 1:  
+Great.
 
-[01:42:07] Unknown Speaker 33:  
-That got off in New York. That person, I feel, didn't have anything to do with it. No,
+[01:41:23] Caller 15 (Jay):  
+I was wondering if the twins had any ideas on the cause of the plane crash.
 
-[01:42:10] Unknown Speaker 34:  
-Actually,
+[01:41:30] Jamison twin 1:  
+Oh, yeah. We sure do.
 
-[01:42:11] Caller 15:  
-That
+[01:41:31] Jamison twin 2:  
+Yeah. It is a terrorist act.
 
-[01:42:11] Art Bell:  
-Person was some sort of airline counseling
+[01:41:33] Jamison twin 1:  
+Yeah, we saw a bomb in a suitcase, and the owner of the suitcase did not board, and it was...
 
-[01:42:14] Caller 15:  
-Person. Yeah, yeah, he worked for for talking to families, the crash victims. Yeah, yeah.
+[01:41:41] Jamison twin 2:  
+Islamic.
 
-[01:42:20] Unknown Speaker 33:  
-That was our that was our sense. Yeah.
+[01:41:41] Jamison twin 1:  
+The suitcase was brought on board in L.A. And then today, I noticed in the news that they were actually using bomb-sniffing dogs in L.A. So we feel like they're onto something too.
 
-[01:42:23] Caller 15:  
-Okay, and another question would it would it be okay to ask if you have any lucky numbers for me?
+[01:41:57] Caller 15 (Jay):  
+Yeah, I heard something. Either I read it in the paper or heard it on the news or something about one passenger that had got off in New York. The only passenger that got off in New York.
 
-[01:42:30] Unknown Speaker 33:  
-How we don't do numbers. No,
+[01:42:07] Jamison twin 1:  
+That person, I feel, didn’t have anything to do with it.
 
-[01:42:32] Unknown Speaker 35:  
-No.
+[01:42:09] Caller 15 (Jay):  
+Really?
 
-[01:42:33] Art Bell:  
-Thank you very much. No, we're not doing we're not doing any personal readings, sir.
+[01:42:10] Art Bell:  
+No, actually that person was some sort of airline counseling person.
+
+[01:42:14] Caller 15 (Jay):  
+Yeah, yeah, he worked for talking to families of...
+
+[01:42:18] Art Bell:  
+Crash victims, that kind of thing, yeah.
+
+[01:42:18] Caller 15 (Jay):  
+Yeah.
+
+[01:42:20] Jamison twin 2:  
+Yeah, no...
+
+[01:42:20] Jamison twin 1:  
+That was our sense, yeah.
+
+[01:42:23] Jamison twin 2:  
+Uh-huh.
+
+[01:42:23] Caller 15 (Jay):  
+Okay, and another question would it be okay to ask if you have any lucky numbers for me?
+
+[01:42:30] Jamison twin 1:  
+We don’t do numbers.
+
+[01:42:32] Art Bell:  
+No, no. All right. Thank you very much. No, we're not doing any personal readings, sir.
 
 [01:42:37] Unknown Speaker 36:  
 Thank you though.
@@ -1594,13 +1621,22 @@ Really? Well, don't hurt yourself, Tulip.
 I thought that I had done that, and so indeed I have. Ladies, you're back on the air again, and here's another call. East of the Rockies, you're on the air with the Jamison sisters. Hi.
 
 [01:47:59] Caller 19 (Tyrone):  
-Hi. How's it going? Hi, how you doing? All right. This is Tyrone from St. Louis. Actually, I was calling to find out. There's a lot of talk around here about an earthquake. Okay, in
+Hi. How's it going? This is...
 
-[01:48:14] Unknown Speaker 46:  
-St. Louis.
+[01:48:00] Jamison twin 1:  
+Hi, how you doing?
 
-[01:48:15] Caller 19 (Tyrone):  
-St. Louis. Yeah, they. Well, it's predicted a while back, and then now there's started talk again.
+[01:48:01] Caller 19 (Tyrone):  
+All right. This is Tyrone from St. Louis. Actually, I was calling to find out. There's a lot of talk around here about an earthquake. Around St. Louis.
+
+[01:48:13] Jamison twin 1:  
+Okay, in St. Louis?
+
+[01:48:15] Jamison twin 2:  
+Missouri?
+
+[01:48:16] Caller 19 (Tyrone):  
+Yeah, they. Well, it's predicted a while back, and then now there's started talk again.
 
 [01:48:22] Unknown Speaker 47:  
 I don't see it. I don't see it.
@@ -1773,16 +1809,11 @@ Yes, this is Marty calling from Cincinnati, Ohio. How are you?
 [01:57:06] Caller 22 (Marty):  
 Good. I wanted to ask earlier, you had said something about young spirits having problems with the vibratory, the faster vibrations of the world. Right. Yes, indeed. And what are some things that a young spirit can do to cope with this?
 
-[01:57:21] Unknown Speaker 57:  
+[01:57:21] Jamison twin 1:  
 I would definitely put meditation, some kind of meditation, first on your list. It's so important for people to be grounded. And another thing that we help people do is something called root walking. All you do is picture roots growing from your feet down, halfway down into the earth, and wrapping around large crystals, and that during the day, throughout the day. Even when you're walking, you are grounded. It's so important.
 
-Daily meditation
-
-[01:57:51] Unknown Speaker 58:  
-And prayer
-
-[01:57:51] Unknown Speaker 57:  
-For groundedness and protection, psychic protection.
+[01:57:49] Jamison twin 2:  
+Yes. Daily meditation and prayer for groundedness and protection, psychic protection.
 
 [01:57:55] Unknown Speaker 58:  
 And really ask your guides to help you stay centered. This is a young soul country, by the way. It's a young soul planet, actually.
@@ -1958,10 +1989,13 @@ Hello, connecting with guides. Did you say?
 Yeah, I didn't get it either, sir.
 
 [02:01:30] Caller 25 (Mike):  
-Or any other tips for accessing your guides or your higher self? Oh,
+Or any other tips for accessing your guides or your higher self?
 
-[02:01:34] Unknown Speaker 66:  
-Accessing guides.
+[02:01:33] Jamison twin 1:  
+Oh, accessing guides.
+
+[02:01:34] Jamison twin 2:  
+Your guides.
 
 [02:01:36] Art Bell:  
 Yes.
@@ -2273,13 +2307,13 @@ I'm calling about several things. The two women, the two ladies, we're talking a
 Yes.
 
 [02:16:56] Caller 30:  
-Earthquakes in San Francisco. I I predicted a few earthquakes myself. Northridge, the Big Bear earthquake. I I kind of sensed sensed this last earthquake a couple days before.
+Earthquakes in San Francisco. I predicted a few earthquakes myself. Northridge, the Big Bear earthquake. I kind of sensed this last earthquake a couple days before.
 
-[02:17:10] Unknown Speaker 2:  
-But
+[02:17:09] Art Bell:  
+Mm-hmm.
 
-[02:17:11] Caller 30:  
-But all I can do is just a few days before I I can't make no long distance predictions at all, but I'm interested in this writing because I never was much of an artist, and I just started drawing about five years ago, and I found out I had some talent.
+[02:17:10] Caller 30:  
+But all I can do is just a few days before. I can't make no long distance predictions at all, but I'm interested in this writing because I never was much of an artist, and I just started drawing about five years ago, and I found out I had some talent.
 
 [02:17:34] Art Bell:  
 Well, congratulations! What they were referring to mostly was automatic writing.

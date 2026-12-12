@@ -160,7 +160,7 @@ I I did a little thing on that one time where we we ruminated about what was cal
 Remember that.
 
 [00:18:48] Art Bell:  
-And the master answer that I finally got was that Americans, GIs, with so many women now in the military, [passage omitted], and their country would be gone before they knew what hit them.
+And the master answer that I finally got was that Americans, GIs, with so many women now in the military, would masquerade as honeymooners, and we would cross at Niagara Falls in force, and their country would be gone before they knew what hit them.
 
 [00:19:08] Caller 2:  
 All in the syrup.
