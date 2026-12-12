@@ -12,7 +12,7 @@ So now on to some housekeeping things. I would like to welcome aboard KKFT Reno 
 
 So open lines. Now I would prefer paranormal if you have paranormal, if you can bring that to the table. But anything goes. Anything at all. We are going to set up, however, a special line suggested by a listener. And when I saw this last night, I called Heather, my producer, and I said, " This has got to be it. It's called our 'scot-free' line." Now, what a great name, a 'scot-free' line. What I want you to do, and I know that all of us, at one time or another, have gotten away with something scot-free, right? Whatever it is. Now, I will make every attempt, even though sometimes I can see a city you might be calling from. I'm going to make every attempt tonight not to say the name of the city, even if I see it. So, if there is something in your life that you would like to unburden yourself about tonight. This would be an obvious chance. So if you can think of something that you got away with scot-free, either now or when you were younger, the special number is area code. Are you ready? 575-208-7787. And by the way, by the way, that number, when you call that number, just so you know, little humor here, that number rings through Roswell, New Mexico, and then comes to me. So the person who set up the numbers for me had an obvious sense of humor. Now let me give that to you again. The Scot-Free number, if you want to unburden yourself about anything at all, the Scot-Free number is one and then area code 575-208-7787. And with that, we're going to break. And when we come back, with a two-drink minimum, maximum. I'm sorry, maximum. With that in mind, please keep that in mind. Anything goes. Let's just have fun tonight.
 
-[00:16:29] Ross Mitchell:  
+[00:16:31] Ross Mitchell:  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952 225 5278. That's 1-952-CALL Art.
 
 [00:16:45] Art Bell:  
@@ -43,13 +43,13 @@ Boy-
 [00:21:11] Caller 1 (Mike):  
 I think it's a Motorola Moto G.
 
-[00:21:11] Art Bell:  
+[00:21:13] Art Bell:  
 Pretty-
 
-[00:21:11] Caller 1 (Mike):  
+[00:21:13] Caller 1 (Mike):  
 That's it.
 
-[00:21:11] Art Bell:  
+[00:21:14] Art Bell:  
 Good for an Android, I'd say. All right. Well, anyway, welcome.
 
 [00:21:17] Caller 1 (Mike):  
@@ -196,7 +196,7 @@ It was an ounce.
 [00:26:17] Art Bell:  
 It was an ounce. I'll tell you what. Thank you very much for the call. You, yes, scot-free is right. They'd had a dog. You'd have been so. You'd have been put away forever. Absolutely forever. Mississippi, long ago, marijuana, not a good mix, brother. Let's see. Where can I go? Let's go over here and say hello to Paul. Paul, you are on the program. On Skype. Well-
 
-[00:26:51] Caller 3 (Paul):  
+[00:26:52] Caller 3 (Paul):  
 I can't believe it.
 
 [00:26:53] Art Bell:  
@@ -208,7 +208,7 @@ Sorry.
 [00:26:56] Art Bell:  
 Extinguish your. Oh yes. All right. I see. We have a break. So Paul, you hold on, extinguish your device, please, and we'll be back.
 
-[00:27:26] Ross Mitchell:  
+[00:27:39] Ross Mitchell:  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952 CALL-ART.
 
 [00:27:55] Art Bell:  
@@ -670,7 +670,7 @@ Oh yeah, for sure. No more Ouija for me or Ouija.
 [00:45:38] Art Bell:  
 Ouija. All right. Thank you very much for the call. I appreciate it. Yes, I'm quite aware the correct pronunciation is Ouija. Ouija board. I will not have anything to do with them. And before you pick up the phone and/or get ready to send me a wormhole message, I will not talk about my experience. And nothing is going to get me to. It was that scary. And I look. I don't think it's the board or any other trinket or anything that you would do. It's just the intent. When you pick up and start playing Ouija or anything else that tries, you know, if you sit in a circle and hold hands and try to summon a spirit, you're probably going to get what you don't want. And so you don't do these things. I mean, if you seek, you will find, and if you're found, it could well go in a direction that you don't really want it to go in. So my advice is, don't do it. Open lines all night long. This is Midnight in the Desert, and I'm Art Bell. Two drink max. Two drink max. Two drink max.
 
-[00:47:14] Ross Mitchell:  
+[00:47:32] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:46] Art Bell:  
@@ -757,7 +757,7 @@ All right, listener, we're out of time for this call. All I can say is be safe. 
 [00:53:08] Caller 10 (Ari):  
 Oh, hello.
 
-[00:53:11] Art Bell:  
+[00:53:09] Art Bell:  
 Hello.
 
 [00:53:11] Caller 10 (Ari):  
@@ -871,7 +871,7 @@ He said that human beings could not take the truth about aliens if we knew about
 [00:57:35] Caller 11:  
 Well, that's just it. I kind of did a little bit of follow up on that Starchild thing, and it's like we'll put it this way: it's quite literally out of this world.
 
-[00:57:45] Art Bell:  
+[00:57:46] Art Bell:  
 Could you take the truth?
 
 [00:57:49] Caller 11:  
@@ -1276,7 +1276,7 @@ Yeah. Thanks, Art.
 [01:15:57] Art Bell:  
 Thank you for the call. Scot-free. Him walking away with that on it stuck to him. That one's good, all right. That's going to be a good night. Someone said I got knocked off Periscope. I'll check it out. From the High Desert, this is Midnight in the Desert. I'm Art Bell.
 
-[01:16:29] Ross Mitchell:  
+[01:16:39] Ross Mitchell:  
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1 952 225 5278.
 
 [01:16:56] Art Bell:  
@@ -1699,7 +1699,7 @@ Right, we don't put those on the air. But all right, thank you very much. I appr
 [01:36:05] Ross Mitchell:  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
-[01:36:15] Art Bell:  
+[01:36:16] Art Bell:  
 Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that prison time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once. Yes.
 
 [01:37:06] Caller 23:  
@@ -1936,7 +1936,7 @@ Listen, listen. You're not letting me talk about how the Canadians are holding R
 [01:46:14] Art Bell:  
 Say goodbye, J.C.
 
-[01:46:15] J.C. Webster:  
+[01:46:16] J.C. Webster:  
 I don't have to take that kind of abuse.
 
 [01:46:18] Art Bell:  
@@ -1945,7 +1945,7 @@ Say goodbye, J.C. Say goodbye, America. Good night, America. Ah, he's gone. So, 
 [01:47:53] Richard Dolan:  
 Hello, I'm Richard Dolan. Please join us at the Greater New England UFO Conference on Friday and Saturday, October 16th and 17th, at Leominster City Hall Auditorium in Leominster, Massachusetts. Other speakers: Marc D'Antonio, Rey Hernandez, Paul and Ben Eno, Jan Harzan, Roxie Zwicker, and more. Admission is $25 for adults, $10 for age 12 and under. Visit the website at `www.newenglandufo.com`.
 
-[01:48:29] Ross Mitchell:  
+[01:49:20] Ross Mitchell:  
 From the Kingdom of Nye in the high desert, this is Midnight in the Desert with Art Bell. Please ring Art's Bell at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:49:33] Art Bell:  
@@ -2362,7 +2362,7 @@ Yeah. Well, if you've been caught, it could have been end days for you, indeed. 
 [02:05:21] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
-[02:05:34] Art Bell:  
+[02:05:33] Art Bell:  
 There is raging on the wormhole a great debate about J.C. That was J.C. No question about it. Now, did J.C. sound better? Oh yes. But then again, we do sound better. You could hear little bits of the quality of his real voice, but you know that was J.C. Absolutely no doubt about it. That was J.C. He has arisen, and I don't know if that's a good or a bad thing, but it is a thing. Ding, on our Scot-Free line, you're on the air. Hello there.
 
 [02:06:17] Caller 30:  
@@ -2797,8 +2797,8 @@ Well, thanks. I feel good now.
 [02:22:44] Art Bell:  
 I did what I could to help and sleep well.
 
-[02:22:48] Caller 34 (Adriana):  
+[02:22:50] Caller 34 (Adriana):  
 Thanks, Art.
 
-[02:22:50] Art Bell:  
+[02:22:52] Art Bell:  
 See you later. Oh, all that J.C. too. Well, okay. That's it for tonight. I hope everybody out there across all the time zones has a great weekend. I am looking forward to a no-drama-type weekend this weekend. I'm just going to relax, and I suggest you all do the same. From the high desert and the great American Southwest, good night.

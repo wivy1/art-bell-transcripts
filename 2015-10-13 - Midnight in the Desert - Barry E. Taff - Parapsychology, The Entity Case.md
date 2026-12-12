@@ -166,7 +166,7 @@ Okay, you're like a human MRI, but go ahead.
 [00:22:31] Barry E. Taff:  
 So I looked at him and I kept rubbing my eyes, and he tugs me to the side. He had cortical atrophy, which is the disease that eats away part of the brain.
 
-[00:22:40] Art Bell:  
+[00:22:41] Art Bell:  
 Oof!
 
 [00:22:41] Barry E. Taff:  
@@ -703,7 +703,7 @@ Exactly.
 More aware.
 
 [01:28:41] Caller 1 (Ricardo):  
-So, as we've made huge strides -,
+So, as we've made huge strides-
 
 [01:28:41] Barry E. Taff:  
 So in a way we're opening up.
@@ -888,10 +888,10 @@ Yeah, go ahead.
 [01:40:54] Caller 4 (Al):  
 Has your guest ever heard of John Hutchison, the Canadian
 
-[01:40:57] Art Bell:  
+[01:40:58] Art Bell:  
 Sure.
 
-[01:40:57] Barry E. Taff:  
+[01:40:58] Barry E. Taff:  
 Yes.
 
 [01:40:58] Caller 4 (Al):  

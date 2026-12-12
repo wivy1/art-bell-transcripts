@@ -1113,7 +1113,7 @@ Right.
 [02:15:13] Caller 11 (James):  
 To ascribe a lot of competency to them when they couldn't even get Trailblazer under their grasp after spending $500 to $800 million on it is sort of nonsensical because what you're talking about with them and other agencies kidnapping this lady and making her assume that she's been abducted sort of strains credulity and I'll tell you why I believe this is because first off, they have to use contractors to do that. SAIC doesn't have that talent,
 
-[02:15:51] Art Bell:  
+[02:15:50] Art Bell:  
 Mm.
 
 [02:15:51] Caller 11 (James):  
@@ -1122,7 +1122,7 @@ And that's why during the outbreak of the global war
 [02:15:52] Steven M. Greer:  
 I didn't say they were doing it. SAIC is-
 
-[02:15:54] Caller 11 (James):  
+[02:15:55] Caller 11 (James):  
 On terror.
 
 [02:15:55] Art Bell:  
