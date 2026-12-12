@@ -2173,7 +2173,7 @@ Ah, but are you able to help me out at all with that? In other words, if you cou
 Actually, actually, technically, technically nothing. Technically, nothing would create you from having that time.
 
 [02:18:05] Art Bell:  
-So, in other words, as you can [passage omitted] and cease to exist in all practical ways.
+So, in other words, as you can take a revolver and put it to your head and blow yourself away and cease to exist in all practical ways.
 
 [02:18:12] David Anderson:  
 The only, the only, the only. First off, if if it's through relativistic physics, travel into negative time. If we accomplish that using relativistic physics, then there is no reason why you couldn't travel to the past and alter the past. Now, there is some speculation that says, well, if you do travel to the past, you end up in a parallel universe in a version of reality that's separate from the other parallel universe that's running on where you didn't go back.

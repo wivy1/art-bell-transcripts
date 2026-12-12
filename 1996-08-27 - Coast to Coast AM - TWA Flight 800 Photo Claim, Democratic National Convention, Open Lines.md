@@ -10,7 +10,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that?
 
 [00:22:53] Unknown Speaker 1:  
-You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, [passage omitted] and it's history for us technologically, isn't it?
+You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then, you know, you launch a nuke into the atmosphere; it detonates, and it's history for us technologically, isn't it?
 
 [00:23:39] Art Bell:  
 Art, I checked out the photograph. The close-up looks interesting, but I am puzzled by something. When one checks further down in the story and sees the picture of the people who were photographed, nothing abnormal in the background. Yet, the story quotes Mrs. Kabot saying her husband notices something in the frame that glows. Why can't we see that glow in the background. Well, my guess would be we only have scans, not the original photograph, to begin with. And secondly, it just may be one of those things that after the news of TWA broke, they went back intentionally and took a look at their photographs and looked very closely, very closely. It did require a blowup of that area to get a good look at it. Now, I'm not saying that's a missile, but if it isn't, what is it? What is it? You go take a look. And again, my thanks to everybody involved. But it finally turned out that we were able to just link to MSNBC and obtain the photograph there, and you'll see that one of them will work for you. One of those links. My web page is `www.artbell.com`. Oh, one more little note. Just received a fax from somebody. It says, " Art, there's been a military takeover of a small town in Pennsylvania." My friend just called me and said that the military, with the infamous black helicopters, have taken over a small town in Pennsylvania. Oh no! Have you heard anything? No. And then this art. I grew up in the 60s and early 70s. Nixon was president when I was a child. Yeah, he influenced my childhood. I was bugging people too. Tom in Tuscaloosa, Alabama. Oh my! And I guess one more here. Why not, dear Art? If it takes a president to raise a child correctly, why in the hell is juvenile crime and drug use worse than it's ever been? The Clintons don't know anything about raising a child. They had their illegal alien nanny do it for them. I don't know about that, Dan. That's Dan in Illinois, but he makes a pretty good. But it takes a president, takes a village, takes this and that. But at the top of the line, it takes a president to raise a child. Oh, come on! East of the Rockies, you're on the air. Top of the morning to you. Hello, hello, hello.
@@ -168,7 +168,7 @@ Okay, last night you were going to talk. You said you were going to talk about g
 Okay,
 
 [00:35:30] Caller 5 (Bernard):  
-And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. [passage omitted] Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? [passage omitted] All right,
+And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO .50-62? Is that it? Which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308. All right,
 
 [00:36:33] Art Bell:  
 Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that. you would appear to be asking what is the right equipment to stock up for for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
@@ -1785,16 +1785,16 @@ So I mean, what's happening then is, I mean, is it really possible for a handhel
 Yes.
 
 [02:13:12] Caller 33:  
-Okay, because I thought [passage omitted] if it had bypassed the plane.
+Okay, because I thought it would have like the proximity detector that if it had bypassed the plane.
 
 [02:13:19] Art Bell:  
-Well, I'm not a military munitions expert, but there are some missiles that, as you point out, [passage omitted]
+Well, I'm not a military munitions expert, but there are some missiles that, as you point out, the second they detect they pass the target, detonate, try to get a proximity hit.
 
 [02:13:31] Caller 33:  
 Uh-huh.
 
 [02:13:31] Art Bell:  
-Then [passage omitted]
+Then there are other missiles, heat sink seekers, and I presume radar-homing missiles as well. That if they miss the target, do have the ability to turn and go back after it.
 
 [02:13:43] Caller 33:  
 Okay, because I have some friends who are in the military, and they have some experience with, you know, electronic warfare systems and other types of systems like that.
@@ -1803,16 +1803,16 @@ Okay, because I have some friends who are in the military, and they have some ex
 Right.
 
 [02:13:55] Caller 33:  
-And, you know, I've discussed it with them, and they don't, you know, none of them, and me included, can't see a way that a handheld missile like that would be able to [passage omitted] you know, in that short time, because you got to look at the plane was, you know, still pretty low to the ground.
+And, you know, I've discussed it with them, and they don't, you know, none of them, and me included, can't see a way that a handheld missile like that would be able to even lock on to a target, you know, in that short time, because you got to look at the plane was, you know, still pretty low to the ground.
 
 [02:14:15] Art Bell:  
-Oh, I don't think there'd be any problem at all. Look, this plane was hit at 13,000 feet, [passage omitted]
+Oh, I don't think there'd be any problem at all. Look, this plane was hit at 13,000 feet, and a 747 is not exactly a trivial target. It's a big heat source.
 
 [02:14:25] Caller 33:  
 Mm-hmm.
 
 [02:14:26] Art Bell:  
-I [passage omitted] sir. I appreciate the call, but [passage omitted] There's some controversy about whether it could have reached the aircraft, but there are many differing types of missiles. First-time caller line, you're on the air. Hi.
+I don't think a missile would have any trouble locking on at all, sir. I appreciate the call, but if anything, a 747 is a hell of a lot easier to lock onto than an F-15 or 16 with the speed it's going. No, I don't think there'd be a lock-on problem. There's some controversy about whether it could have reached the aircraft, but there are many differing types of missiles. First-time caller line, you're on the air. Hi.
 
 [02:14:56] Caller 34 (Greg):  
 Hi, Art. This is Greg in Oklahoma City. How you doing?

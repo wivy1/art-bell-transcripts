@@ -847,31 +847,31 @@ Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a che
 Well, see, I tried to build rockets, and I built bombs
 
 [01:08:55] Ky Michaelson:  
-[passage omitted] And actually, a rocket is nothing more than a controlled explosion.
+Because you probably didn't have a nozzle big enough. And actually, a rocket is nothing more than a controlled explosion.
 
 [01:09:02] Art Bell:  
-You know what I use for fuel? [passage omitted]
+You know what I use for fuel? What? Ohio Blue Tip matches.
 
 [01:09:05] Ky Michaelson:  
 Oh yeah.
 
 [01:09:07] Art Bell:  
-[passage omitted]
+What I found out though is that when you're packing them into the body of the rocket,
 
 [01:09:12] Ky Michaelson:  
 Yeah,
 
 [01:09:12] Art Bell:  
-[passage omitted] You know, the entire thing goes off.
+They hit each other, and and and when they do, you know, the entire thing goes off.
 
 [01:09:19] Ky Michaelson:  
 Yeah, I I don't I don't want to see over the air the right way to do it. But you were right on the right track.
 
 [01:09:27] Art Bell:  
-Oh, it produced a wonderful thrust, actually. Except usually my nozzles destroyed themselves. And then on occasion [passage omitted] then it was a bomb.
+Oh, it produced a wonderful thrust, actually. Except usually my nozzles destroyed themselves. And then on occasion when I built a nozzle that wouldn't destroy itself, then it was a bomb.
 
 [01:09:38] Ky Michaelson:  
-Yeah. [passage omitted]
+Yeah. You need some oh ceramic nozzle or even the same like a like a like a lead pencil, a graphite is actually the ideal thing to build the nozzles out of.
 
 [01:09:51] Art Bell:  
 Really,

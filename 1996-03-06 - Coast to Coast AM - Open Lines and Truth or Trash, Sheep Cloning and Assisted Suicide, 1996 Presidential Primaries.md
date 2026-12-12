@@ -2935,7 +2935,7 @@ All right,
 On the starboard bridge. I've got it. Okay, we've got to hurry along here.
 
 [02:16:35] Caller 61 (Doug):  
-Basically, all it is: [passage omitted]
+Basically, all it is: you start out at T-minus twenty, you do a countdown, and at T-minus ten, they ask you a yes or no question: Is the deck secure?
 
 [02:16:45] Art Bell:  
 Right.

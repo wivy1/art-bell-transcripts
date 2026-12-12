@@ -875,7 +875,7 @@ That's right.
 That's right.
 
 [01:35:52] Nicholas J. Begich:  
-And there were many deaths resulting from that. Yet, if you look at Bosnia, where for one year peacekeeping forces with live ammunition never shot anyone. The fact is, non-lethals are not non-lethal in all instances. [passage omitted] and believe me, it’s lethal. The fact is, all non-lethal weapons have the possibility of lethality. And the reality is, that's exactly what happened.
+And there were many deaths resulting from that. Yet, if you look at Bosnia, where for one year peacekeeping forces with live ammunition never shot anyone. The fact is, non-lethals are not non-lethal in all instances. Even things like sticky foam - put sticky foam on your face - and believe me, it’s lethal. The fact is, all non-lethal weapons have the possibility of lethality. And the reality is, that's exactly what happened.
 
 [01:36:18] Art Bell:  
 Hold it right there, Doctor Nick Begich is my guest. We're talking about non-lethal question mark weapons and technology that's being developed right now that may be affecting you. Would you know it if it were affecting you? No, you wouldn't. We'll be right back.
@@ -968,7 +968,7 @@ That technology is possible. That technology exists. I mean, even the the contro
 Technology. Okay, doctor. I think most of us know that you can detonate a nuclear weapon high up in the atmosphere and take out perhaps a great part of North America's transistors. In other words, goodbye computers, goodbye everything that is solid state just-it's gone. Now, are you saying that, for example, a weapon has been developed in your view that could do that without the detonation of a nuclear device?
 
 [01:55:42] Nicholas J. Begich:  
-Absolutely. In fact, it it is cited within the documents on HAARP, and it's also cited on smaller scale weaponry down to the size weapons that are used for disabling an automobile for for policing use, for instance. In fact, we have a Justice Department of Justice article on on that very device and the patent that goes along with it. You know, all of this is is from a small scale to a large scale. The principles apply. [passage omitted] in one big burst.
+Absolutely. In fact, it it is cited within the documents on HAARP, and it's also cited on smaller scale weaponry down to the size weapons that are used for disabling an automobile for for policing use, for instance. In fact, we have a Justice Department of Justice article on on that very device and the patent that goes along with it. You know, all of this is is from a small scale to a large scale. The principles apply. It's a matter of how big is your target, what is your delivery system, how much power do you have? Can you pulse that energy in a compact way where you don't require some huge source of energy? You just need to be able to release it in a very very short span of time, and that's and that's essentially what's been developed. There was even in at Phillips Lab, which was responsible to development of the HAARP technology. They demonstrate a pulse weapon that's just basically a huge bank of capacitors that store energy, then suddenly discharge it in one big burst.
 
 [01:56:46] Art Bell:  
 Right. Yes. Oh, I can certainly imagine that. I can certainly imagine that. Well, I'm not exactly sure where this leaves us. It seems to me it leaves us. reasonably defenseless. In other words, right now, as you said, how about at the government level? In other words, if an energy device like that was unleashed on us, would we have a way? I mean, we can't even stop ballistic missiles. Can we stop something coming at the speed of light? I I don't
@@ -1270,19 +1270,19 @@ Yeah, good morning, Art. It's Dan in McLean, Virginia. I had a question concerni
 Yeah, it's a really good question, Dan. We have been tracking these, and I'm sure you're aware of the controversy, doctor, of these contrails that are not what they used to be. It appears something is being sprayed that is not usual, and we have a million things to speculate about. But a lot of people have thought that perhaps some of this could be used to track emissions that are being made from some place.
 
 [02:32:38] Nicholas J. Begich:  
-That's you know it's plausible. You know I haven't followed that as closely as as a lot of others have, and quite quite frankly, there's maybe even something else that should be considered because in the context of electromagnetic weapon systems, [passage omitted]
+That's you know it's plausible. You know I haven't followed that as closely as as a lot of others have, and quite quite frankly, there's maybe even something else that should be considered because in the context of electromagnetic weapon systems, one of the things that's well understood is that if a population, for instance, has within them a certain chemical or chemical compound, you can resonate a frequency that triggers some reaction with that chemical compound, or by the same token, inoculates everyone that's been exposed to that chemical compound versus anyone else entering that environment.
 
 [02:33:16] Art Bell:  
 Exactly.
 
 [02:33:17] Nicholas J. Begich:  
-And so, in this sense, it's certainly plausible. I mean, we know from the military's own literature that this methodology for sort of introducing your troops into the battlefield safely [passage omitted] but only the enemy is adversely affected, is the concept. You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
+And so, in this sense, it's certainly plausible. I mean, we know from the military's own literature that this methodology for sort of introducing your troops into the battlefield safely while you've infected everyone else and still be able to hit everyone with a with an invisible weapon system, but only the enemy is adversely affected, is the concept. You know, and carrying that a little further, there's another document that that we located that talks about the idea of developing biological weapons based on genetics that are race-specific,
 
 [02:33:52] Art Bell:  
 Yeah.
 
 [02:33:53] Nicholas J. Begich:  
-[passage omitted] and you've spread some kind of a disease that can cover a whole population. And that research was done in South Africa. It's being done in the United States, and it's being done around the world. So these are not these are all very profound in terms of when you look at them. I mean, we think about the things we saw in mainstream media, cloning. I mean, that whole concept coming into reality from science fiction was a shock to the whole planet.
+And and in these instances, what what it would require is just the touch of an individual on someone of that race, and they would be affected by whatever that disease was. So you could move through a community, for instance, a few people, and just touch a few people, and you've spread some kind of a disease that can cover a whole population. And that research was done in South Africa. It's being done in the United States, and it's being done around the world. So these are not these are all very profound in terms of when you look at them. I mean, we think about the things we saw in mainstream media, cloning. I mean, that whole concept coming into reality from science fiction was a shock to the whole planet.
 
 [02:34:33] Art Bell:  
 Oh, as far as I'm concerned, I would be willing to lay money that in a lab somewhere in the world, a human being has already been cloned.

@@ -1843,7 +1843,7 @@ Well, the new thing is is GHB, which was banned for very spurious reasons. It wa
 Why is it called the date rape drug? I mean, what does it do?
 
 [02:31:59] Ronald Klatz:  
-Well, if you take it [passage omitted] It does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them. [passage omitted] But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted by act of Congress has reclassified this substance as controlled, a controlled substance.
+Well, if you take it and in very large quantities, like tablespoon quantities, yes, with alcohol, it does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them. I see, but it's very hard to mask the the unpleasant flavor of this particular substance, and it's and literally an average individual would have to take a tablespoon or more in alcohol. But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted by act of Congress has reclassified this substance as controlled, a controlled substance.
 
 [02:32:18] Art Bell:  
 Wow, I never did know the story behind that. West of the Rockies, you're on the air with Doctor Klatz and Doctor Howard.

@@ -326,7 +326,7 @@ Doctor. We'll pick up on this note. We're at the top of the hour here, so just r
 He was the subject of the lead story on 60 Minutes this last Sunday. He is an author, Dr. William Pierce, author of The Turner Diaries, widely believed to be sort of a bible to extremist right wing groups, and we're going to ask more about that here in a moment. We have the luxury of having more time than Mr. Wallace, so we explore a bit. Back now to Dr. Pierce, and where we left off was with Timothy McVeigh in the Oklahoma City situation. And Dr. Pierce, while indeed his motivation for doing what he did may have been revenge for Waco, I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:42:47] William Pierce:  
-Yeah, you know, [passage omitted]
+Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building.
 
 [00:42:58] William Pierce:  
 It was a truck bomb that was used to blow up the Marine barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the World Trade Center.
@@ -335,7 +335,7 @@ It was a truck bomb that was used to blow up the Marine barracks in Lebanon. Whe
 Yes.
 
 [00:43:12] William Pierce:  
-And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, [passage omitted]
+And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building.
 
 [00:43:38] Art Bell:  
 No question about it. But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.
@@ -344,7 +344,7 @@ No question about it. But he is also known to have been, in effect, a student of
 Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, " Well, look, we found a copy of this Western novel with him, and in this book, there's a hanging, and they used a rope. They used a rope in this hanging, and this criminal also used a rope. He must have gotten the idea from reading this Western.
 
 [00:44:20] William Pierce:  
-I mean, that's stretching it. [passage omitted]
+I mean, that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
 
 [00:44:32] Art Bell:  
 And I recall doing an interview on the radio. Another radio station was interviewing me, and I began to see the pictures of Oklahoma City, and that moment is sort of ingrained in my memory, the way so many others are throughout our history, the Kennedy assassination, so forth. And that moment when you began to see what was going on in Oklahoma, didn't it flash through your mind?
@@ -452,7 +452,7 @@ Well, the folks who were fighting against the government in The Turner Diaries w
 Yes.
 
 [00:54:36] William Pierce:  
-And the computers were in the basement of the FBI headquarters, [passage omitted]
+And the computers were in the basement of the FBI headquarters, and so that's why they put the bomb there.
 
 [00:54:42] Art Bell:  
 Actually, almost a Unabomber kind of message, really.

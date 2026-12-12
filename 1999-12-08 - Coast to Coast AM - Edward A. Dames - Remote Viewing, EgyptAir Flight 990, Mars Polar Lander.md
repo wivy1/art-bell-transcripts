@@ -966,7 +966,7 @@ I hold it, Art. I took a look at that down and dirty at that gyre object. Oh. It
 Really? Yeah.
 
 [01:44:42] Edward A. Dames:  
-So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. [passage omitted] Now, where do you think we
+So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. Oh yes. Well, you know there are nuclear bunker busters. Did you know that? No. Think of a warhead that has to go down into the earth. You know there are command posts in certain parts of the world that are a mile deep. Sure. How do you get at them? Well, you you build a warhead that can penetrate earth through a through a whole bunch of granite, thousands of feet of granite before it explodes. Now, where do you think we
 
 [01:45:23] Art Bell:  
 Test those? Australia.

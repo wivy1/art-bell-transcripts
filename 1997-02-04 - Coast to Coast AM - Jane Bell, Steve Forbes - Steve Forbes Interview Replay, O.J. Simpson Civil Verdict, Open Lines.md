@@ -2463,7 +2463,7 @@ And you know his mother would go and you know buy. She actually would go and buy
 Really?
 
 [01:53:36] Caller 39 (Gina):  
-And oh, they did all kinds of things like [passage omitted], and you know all that.
+And oh, they did all kinds of things like taking toy cannons and putting touch, drilling touch holes in them, and you know all that.
 
 [01:53:44] Art Bell:  
 I built a lot of rockets that ended up to be more like bombs.

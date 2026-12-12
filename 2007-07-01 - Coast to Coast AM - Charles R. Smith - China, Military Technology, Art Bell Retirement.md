@@ -356,7 +356,7 @@ Yes, I do. I believe it's a generational type of thing. We've seen the various g
 Right, they did do that. It's a good point. Is what is China selling to the Taliban?
 
 [00:42:20] Charles R. Smith:  
-At the moment, the Chinese are selling some fairly advanced equipment to the Taliban. One good piece of equipment is the HN five. This is a man portable surface to air missile, very similar to the Russian Sa seven Grail. It has some improvements that have been modified by the Chinese, of course, in a classic format, the Chinese are very well known for taking weapon systems that are reliable, upgrading them, modifying them, and of course, selling them without a license. The HN five is quite capable of bringing down helicopters, small transport aircraft, even going after combat aircraft such as jet fighters. So there is some worry. We already know that they have supplied a large number of these man portable surface to air missiles to the Taliban. In addition to some fairly low tech type of equipment like the RPG seven, which they have improved, is some indication that they may have also supplied the Taliban with what is referred to as a fuel-air munition. There is a shoulder-launched version of this fuel-air munition. [passage omitted] The fuel-air munition type of system, of course, is quite capable of leveling an entire building. In comparison,
+At the moment, the Chinese are selling some fairly advanced equipment to the Taliban. One good piece of equipment is the HN five. This is a man portable surface to air missile, very similar to the Russian Sa seven Grail. It has some improvements that have been modified by the Chinese, of course, in a classic format, the Chinese are very well known for taking weapon systems that are reliable, upgrading them, modifying them, and of course, selling them without a license. The HN five is quite capable of bringing down helicopters, small transport aircraft, even going after combat aircraft such as jet fighters. So there is some worry. We already know that they have supplied a large number of these man portable surface to air missiles to the Taliban. In addition to some fairly low tech type of equipment like the RPG seven, which they have improved, is some indication that they may have also supplied the Taliban with what is referred to as a fuel-air munition. There is a shoulder-launched version of this fuel-air munition. Basically, instead of a standardized explosive, the device is designed to shoot a shell into a room or bunker or facility, release very quickly a explosive mist and detonate it. The fuel-air munition type of system, of course, is quite capable of leveling an entire building. In comparison,
 
 [00:44:12] Art Bell:  
 Actually, fuel-air explosions, if they're big, are rated right up there next to nuclear explosions, aren't they?
@@ -368,7 +368,7 @@ The original fuel-air munition, yes, it was something on the order of six to sev
 Right.
 
 [00:44:49] Charles R. Smith:  
-This the BLU unit, better also known as Big Blue, [passage omitted] and of course it was an extremely large explosive. Well, the fuel air munition has actually been improved with electronics and miniaturized into the form form of a hand portable type of system, very similar to an RPG seven. [passage omitted]
+This the BLU unit, better also known as Big Blue, was generally rolled out the rear end of a C-130 on a pallet with a parachute, would detonate itself at a relatively low altitude above a target, and of course it was an extremely large explosive. Well, the fuel air munition has actually been improved with electronics and miniaturized into the form form of a hand portable type of system, very similar to an RPG seven. It's a large extended kind of rocket. Instead of exploding on contact, it's designed to be shot through a window or through a fragile area into a building, where the mist is therefore dispersed inside a confined space and then detonated.
 
 [00:45:45] Art Bell:  
 Wow. Why are the Chinese doing this? In other words, I guess I'm asking what their motives are: political motives? Are they economic motives? Why would they want to upset us, as in the U.S. or the West, by selling to the Taliban?
@@ -773,7 +773,7 @@ Right. If an American general made a similar statement, well, let's see that he 
 Listen, if if the Chinese attacked Los Angeles, I can assure you, Charles, there wouldn't be talk. There would be action, and it would it would decapitate the Chinese political establishment. It would decapitate and destroy the Chinese military. It would take out their infrastructure, and it would take out cities. It would be suicide.
 
 [01:22:27] Charles R. Smith:  
-Now let's put this into the the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon [passage omitted]?
+Now let's put this into the the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon in low-altitude space, say over one of our carrier battle groups in the Pacific?
 
 [01:22:44] Art Bell:  
 Same deal.
@@ -797,7 +797,7 @@ So you would be looking at say twenty to thirty of the largest U.S. cities.
 Well, then you'd be looking at a full nuclear exchange, and there would be no more China.
 
 [01:23:36] Charles R. Smith:  
-In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. One of the alternatives for them to prevent a carrier battle group from reinforcing Taiwan is [passage omitted] things.
+In their case, one of their tactical doctrine. This is right out of the PLA headquarters, directly from a conflict combat simulation. One of the alternatives for them to prevent a carrier battle group from reinforcing Taiwan is detonating nuclear weapon in space above the battle group, you would not be destroying anything, but the EMP pulse certainly would knock out a lot of things.
 
 [01:24:09] Art Bell:  
 Mm-hmm. Yeah, I'm sure that's true. I guess we're going to have to live to disagree on this subject. What I am concerned about is the Chinese getting weapons to people who would use them in the continental United States if they could. And that
@@ -965,19 +965,19 @@ Yeah, Son of Blackbird.
 Son of Blackbird. I like the name. All right, Charles, hold it right there, and when we get back, we'll kind of turn in that direction and see what Charles knows about what we've got on the drawing boards or beyond. I'm Art Bell. Good morning, in the middle of the night. Charles R. Smith is my guest, and I've I've had a lot of emails from people. In fact, a couple of photographs that were quite convincing contrails in the sky, and normally you would expect to be able to look at the origin point of a developing contrail and see an aircraft. But you know what? A lot of people have been taking photographs of contrails being formed by things you can't see. Are we developing an invisible to the eye aircraft? We'll ask in a moment. Listen, I want to remind everybody that even though I am retiring, my emails will remain the same. That would be Art Bell at mindspring dot com, a r t b e double l at mindspring dot com, or Art Bell at a o l dot com. Either way, it'll get to me. All right, Charles. I have had, interestingly, a lot of emails from people who claim that they're observing invisible planes by seeing contrails, then looking with you know some sort of magnification and not finding a plane at the lead of the contrail. Now, what's going on?
 
 [01:39:48] Charles R. Smith:  
-The process is known as isoluminescence. The original project, as a lot of most of this technology, dates back to World War II to a project called Yehudi. I know that sounds pretty strange, but yes, it was called Yehudi, run by the U.S. Navy. They discovered very quickly during the early portion of the Second World War that it was quite easy for German U-boats to dive and get away from our very slow patrol planes. Basically, the U-boat could spot them and dive and disappear long before the patrol plane could arrive on the scene. [passage omitted]
+The process is known as isoluminescence. The original project, as a lot of most of this technology, dates back to World War II to a project called Yehudi. I know that sounds pretty strange, but yes, it was called Yehudi, run by the U.S. Navy. They discovered very quickly during the early portion of the Second World War that it was quite easy for German U-boats to dive and get away from our very slow patrol planes. Basically, the U-boat could spot them and dive and disappear long before the patrol plane could arrive on the scene. So what they experimented with was let's put an array of lights along the leading edge and the propeller hubs of the patrol bombers, and use a measuring device to give you the approximate background luminescence, and change those lights to match that background, and therefore mask the patrol bomber until it came right on top of the U-boat.
 
 [01:41:06] Art Bell:  
 Okay,
 
 [01:41:08] Charles R. Smith:  
-And it worked. Now, of course, this was early 1942. Yehudi was actually mounted on some B twenty four, better known as a PBY four, patrol bombers operating in the Atlantic Ocean, they were very successful. Of course, airborne radar made the play immediately after that, and Yehudi went away [passage omitted]
+And it worked. Now, of course, this was early 1942. Yehudi was actually mounted on some B twenty four, better known as a PBY four, patrol bombers operating in the Atlantic Ocean, they were very successful. Of course, airborne radar made the play immediately after that, and Yehudi went away because with radar you could track a submarine from a much greater distance and sneak up on them at a different angle.
 
 [01:41:36] Art Bell:  
 Okay, what about now? I mean, this is a lot of years later. What do you know about the technology now?
 
 [01:41:44] Charles R. Smith:  
-Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. [passage omitted] You would actually see something - pretty much a lighted or outlined version. [passage omitted]
+Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. The light emitting panels can be mounted on the sides in the literally in a conformal array around an aircraft, and you can turn the lighting in essence to match the background. And literally from a thousand feet, it will mask the airplane. Inside a thousand feet, you would actually see something - pretty much a lighted or outlined version. But outside of that, for all practical purposes, it's part of the background sky.
 
 [01:42:28] Art Bell:  
 So they are there, but there are invisible, virtually invisible aircraft. You're saying from a thousand feet up?
@@ -1037,7 +1037,7 @@ Well, the same thing applies even right down at the battlefield level now, where
 Yeah, somebody can literally sit in the mainland U.S. with a what amounts to a fancy joystick and and fight a war. What kind of weapon is the U.S. developing that can strike anywhere on Earth? You say in thirty minutes.
 
 [01:46:38] Charles R. Smith:  
-Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. [passage omitted] And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. [passage omitted] Let's say Osama is - we found him in his tunnel in Afghanistan. We know he's going to be there for, say, the next thirty minutes, but that's it. [passage omitted]
+Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. It actually has a smart submunition warhead that can range all the way on the other side of the planet and release a shower or array of miniature robots, each one of them armed with its own personal explosive. The basic idea here is instead of worrying about sending a battle group in to cut off a Chinese invasion of, say, Taiwan, I could sit on the mainland here and launch a couple of these things, and each one of those submunitions would hunt out either a small ship or a landing craft and destroy them. And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. One munition, frankly, has no explosive warhead at all. It's nothing but a gigantic block of concrete, and again, the idea here is I want to destroy a bunker or an underground tunnel. Let's say Osama is - we found him in his tunnel in Afghanistan. We know he's going to be there for, say, the next thirty minutes, but that's it. You pop one of these out, it reenters at about fifteen thousand miles an hour and dives straight down into the side of the mountain, and of course, with brilliant accuracy, plus or minus three feet.
 
 [01:48:33] Art Bell:  
 Right. It is a very interesting concept. One question: How do we? How do we assure other countries around the world that you know what we're obviously launching in an ICBM trajectory is not a nuclear weapon aimed at them.
@@ -1055,7 +1055,7 @@ What's that?
 You do see the concern there, though, right?
 
 [01:49:26] Charles R. Smith:  
-Well, right. The Chinese have basically the same thing with the DF twenty one, the DF fifteen, and DF eleven conventionally armed long range ballistic missiles. How can we tell if they're not nuclear armed? Well, our satellites already know whether they've moved the nuke warheads out and hooked them up. Their satellites are probably not that adept. [passage omitted]
+Well, right. The Chinese have basically the same thing with the DF twenty one, the DF fifteen, and DF eleven conventionally armed long range ballistic missiles. How can we tell if they're not nuclear armed? Well, our satellites already know whether they've moved the nuke warheads out and hooked them up. Their satellites are probably not that adept. In fact, their air defense system is probably not adept to note something that's incoming until it's getting pretty close. So, unless we're aiming it somewhere close to downtown Beijing or Moscow, they're probably not going to find out about it until after the fact.
 
 [01:50:05] Art Bell:  
 Well, we'd want them to know about it before they launch.
@@ -1232,7 +1232,7 @@ Nothing.
 Nothing.
 
 [02:07:46] Charles R. Smith:  
-Nothing. A lot of chest thumping on all sides, but no action. [passage omitted]
+Nothing. A lot of chest thumping on all sides, but no action. Keep in mind, if you really wanted to hurt the Iranians, you'd only have to have one airstrike at a place where there's virtually no people. Kharg Island. You'd shut off literally all of their oil exports. Almost ninety percent of all the oil that leaves Iran goes out of Kharg Island.
 
 [02:08:10] Art Bell:  
 Okay, and if infiltration of terrorists and insurgents continues from Iran. You don't think into Iraq. You don't think we'll make any moves.
@@ -1274,7 +1274,7 @@ Hey, I'm a defense and science journalist and a combat aviation air-to-air camer
 Okay.
 
 [02:11:52] Caller 15 (Mark):  
-The airborne laser, which I'm pretty much the only journalist that's ever been allowed inside the thing. I did a big cover story for Popular Science a couple years ago on it seems you know through fits and spurts and money problems like Charles was talking about is going to go ahead look at probably to start shooting at missiles in the air probably end of oh eight beginning of oh nine and they've got money for their second one. There's also some other interesting stuff that's going on with taking the Lockheed's Patriot PAC three missile and adapting them and arming them onto F-15Cs. This will be to be put in the Far West Pacific, [passage omitted]
+The airborne laser, which I'm pretty much the only journalist that's ever been allowed inside the thing. I did a big cover story for Popular Science a couple years ago on it seems you know through fits and spurts and money problems like Charles was talking about is going to go ahead look at probably to start shooting at missiles in the air probably end of oh eight beginning of oh nine and they've got money for their second one. There's also some other interesting stuff that's going on with taking the Lockheed's Patriot PAC three missile and adapting them and arming them onto F-15Cs. This will be to be put in the Far West Pacific, because what you can do then you know the missile's about 17 feet. You hang a couple underneath the wings of the Eagle, and when you get some some inkling that short ranged, intermediate, intercontinental ballistic missiles are getting ready to be launched. You would send the Eagles in and shoot them in the boost phase as the missiles were just coming up. We can do that now with the AMRAAM air to air missile to an extent, but it's only a 60 mile range. And with putting the PAC three on there, we'll get a little greater reach.
 
 [02:13:08] Art Bell:  
 Okay, Mark, do you have a question for Charles?
@@ -1346,7 +1346,7 @@ Well, after listening and all this talk about missiles, I don't really think tha
 That's right.
 
 [02:18:59] Unknown Speaker 3:  
-[passage omitted] and nobody would know where it came from.
+And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
 
 [02:19:20] Caller 17 (Phil):  
 So who do you retaliate against? So the the threat of of mutually assured destruction isn't there because we don't have the other end.

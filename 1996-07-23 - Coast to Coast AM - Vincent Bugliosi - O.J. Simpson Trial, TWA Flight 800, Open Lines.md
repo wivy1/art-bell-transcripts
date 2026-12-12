@@ -569,7 +569,7 @@ That's right.
 And I think that someone who was trying to blow the plane up to make some sort of a statement would have had that happen either on the ground or in front of witnesses.
 
 [01:12:59] Art Bell:  
-I, you know what I think. I, I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? [passage omitted] That's it.
+I, you know what I think. I, I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? The only thing you can do to an airplane from a boat is fire a shoulder-fired missile. That's it.
 
 [01:13:15] Caller 1 (Wayne):  
 Well, I see your point. Certainly, I hope that that black box winds up surfacing and can give some some information.
@@ -623,7 +623,7 @@ Okay, I'm sorry. I have got the answer in a roundabout way, but I don't want to 
 Now, why are you saying ultralight?
 
 [01:16:17] Caller 3:  
-Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. [passage omitted] At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had they had come back and landed, and they were being interviewed by CNN,
+Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. Ultralight is the only airframe that you can fire a shoulder-mounted Stinger missile from because of the exhaust system. If you tried to fire one from a conventional airplane, you would fill the cockpit or whatever you were in with complete. At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had they had come back and landed, and they were being interviewed by CNN,
 
 [01:16:57] Art Bell:  
 I believe,
@@ -635,13 +635,13 @@ And CNN asked them the question, " Well, did you see any other airplanes?" And i
 Right?
 
 [01:17:17] Caller 3:  
-[passage omitted]
+And the ultralight is a, as I said, the only platform you could fire a Stinger missile from.
 
 [01:17:24] Art Bell:  
 People generally don't fly ultralights at night, do they?
 
 [01:17:28] Caller 3:  
-Not unless they're a terrorist wanting some vehicle [passage omitted]
+Not unless they're a terrorist wanting some vehicle that they can launch an air-to-air missile. When you're up three or four thousand feet in an ultralight, it becomes an air-to-air missile.
 
 [01:17:39] Art Bell:  
 That's right.

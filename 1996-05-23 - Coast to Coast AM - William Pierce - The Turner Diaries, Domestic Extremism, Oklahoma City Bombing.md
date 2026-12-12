@@ -351,16 +351,16 @@ It was the subject story on sixty. Survey and indeed, his motivation for doing w
 Yeah,
 
 [00:39:50] William Pierce:  
-[passage omitted] for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
+you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
 
 [00:40:14] William Pierce:  
-Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, [passage omitted] no question about it.
+Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building, no question about it.
 
 [00:40:39] Art Bell:  
 But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to to deny.
 
 [00:40:54] William Pierce:  
-Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, " Well, look, we found a copy of this Western novel with him, and in this book, there is a hanging, and they used a rope. They used a rope in this hanging, this criminal also used a rope. He must have gotten the idea from reading this Western. I mean, that's that's stretching it. [passage omitted]
+Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, " Well, look, we found a copy of this Western novel with him, and in this book, there is a hanging, and they used a rope. They used a rope in this hanging, this criminal also used a rope. He must have gotten the idea from reading this Western. I mean, that's that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
 
 [00:41:30] Art Bell:  
 And
@@ -398,7 +398,7 @@ Theories. I'm talking about the news reports.
 Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the the the sort of urban myths, maybe some of them not myths that have grown out of this.
 
 [00:44:05] William Pierce:  
-Right. Well, I, you know, as I said, I was following all this, and it was a while before the conclusion was reached by the based on their investigation, that in fact this had been a truck bomb [passage omitted]
+Right. Well, I, you know, as I said, I was following all this, and it was a while before the conclusion was reached by the based on their investigation, that in fact this had been a truck bomb using ammonium nitrate fertilizer.
 
 [00:44:22] Art Bell:  
 Exactly.
@@ -484,7 +484,7 @@ Well, the the the the folks who were fighting against the government in the Turn
 Yes, and the
 
 [00:51:18] William Pierce:  
-computers were in the basement of the FBI headquarters, [passage omitted]
+computers were in the basement of the FBI headquarters, and so that's why they put the bomb there.
 
 [00:51:23] Art Bell:  
 Actually, almost a Unabomber kind of message, really.

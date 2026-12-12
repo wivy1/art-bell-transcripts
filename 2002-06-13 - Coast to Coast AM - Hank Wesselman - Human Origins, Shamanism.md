@@ -1699,7 +1699,7 @@ Aren't the ones that people are really worried about. They're worried about all 
 Yeah,
 
 [01:51:47] Hank Wesselman:  
-[passage omitted] and they’ll kill everybody for a hundred miles. You know, there nobody knows where they are. I mean, the people in Washington are very frightened about this,
+These are bombs which you can make to look like a rock. You know, you can put them next to a bridge and detonate them, and they’ll kill everybody for a hundred miles. You know, there nobody knows where they are. I mean, the people in Washington are very frightened about this,
 
 [01:52:00] Art Bell:  
 And they should be. I mean, there's a lot of fear coming from Washington. The American people fear feel a lot of fear, and for you know, I guess good reason. God, we're getting the warnings every single day. These are people who, it seems, Professor, just simply want to kill us. And

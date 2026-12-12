@@ -1883,7 +1883,7 @@ Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time
 Yes,
 
 [02:07:53] Edward A. Dames:  
-And that was not the case. It was a conspiracy. [passage omitted] and went through his Adam's apple. And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would would take out the president of the United States. I was extremely upset.
+And that was not the case. It was a conspiracy. There was a flechette that was fired from the, that actually was remotely fired from the dashboard of the car that that man was in, and went through his Adam's apple. And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would would take out the president of the United States. I was extremely upset.
 
 [02:08:15] Art Bell:  
 Yeah, I know it's hard to swallow, isn't it?

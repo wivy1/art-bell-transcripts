@@ -551,7 +551,7 @@ That's correct. Now that's that's interesting. See, because most people don't kn
 I've got you. If AIDS ever became airborne, what would the result be?
 
 [00:39:55] Leonard G. Horowitz:  
-Well, again, it's hard to predict that. There are, you know, there's the incubation periods, and then AIDS itself is, I mean, it's not. It's a bloodborne pathogen, so it's a difficult virus to go through the air. But like I said to you, [passage omitted] or like they did, and we have the documentation to prove, [passage omitted]
+Well, again, it's hard to predict that. There are, you know, there's the incubation periods, and then AIDS itself is, I mean, it's not. It's a bloodborne pathogen, so it's a difficult virus to go through the air. But like I said to you, if you cross the AIDS virus with a influenza virus, or like they did, and we have the documentation to prove, they crossed the leukemia, the human leukemia virus with the influenza respiratory virus.
 
 [00:40:27] Art Bell:  
 In other words, you vector it.
@@ -617,7 +617,7 @@ Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most a
 Oh.
 
 [00:44:40] Leonard G. Horowitz:  
-[passage omitted]
+It was the HIV-1 envelope gene, the AIDS virus envelope gene, spliced, allows it to go deep into the cells.
 
 [00:44:51] Art Bell:  
 Spliced to it.
@@ -893,19 +893,19 @@ Yes, yeah. All the hepatitis viruses are, are you know, coming about again. You 
 Okay.
 
 [01:11:42] Leonard G. Horowitz:  
-Saul Krugman, New York University Medical Center, another documented biological weapons contracting firm, in 1965 started to study what was called the Australian antigen. That was the hepatitis B virus. He used as his study population Willowbrook State School mentally retarded children. he inoculated hundreds of children. Many of them died with what he thought was a cancer virus, hepatitis B, and so many of them developed hepatitis, died, and then by 1970 he was advanced in his research. He felt he was close to developing a vaccine. He then handed the research over to Merck Sharp & Dohme, a fellow by the name of Maurice Hilleman, who was a world-leading vaccine developer for the military as well as the largest pharmaceutical company in the world, Merck. Now they worked, as I said, with the FDA, the Centers for Disease Control, and National Institute for Allergies and Infectious Diseases to develop four subtypes of an experimental hepatitis B vaccine that was used in different parts of the world, [passage omitted] Oh
+Saul Krugman, New York University Medical Center, another documented biological weapons contracting firm, in 1965 started to study what was called the Australian antigen. That was the hepatitis B virus. He used as his study population Willowbrook State School mentally retarded children. he inoculated hundreds of children. Many of them died with what he thought was a cancer virus, hepatitis B, and so many of them developed hepatitis, died, and then by 1970 he was advanced in his research. He felt he was close to developing a vaccine. He then handed the research over to Merck Sharp & Dohme, a fellow by the name of Maurice Hilleman, who was a world-leading vaccine developer for the military as well as the largest pharmaceutical company in the world, Merck. Now they worked, as I said, with the FDA, the Centers for Disease Control, and National Institute for Allergies and Infectious Diseases to develop four subtypes of an experimental hepatitis B vaccine that was used in different parts of the world, and where what they did is they pulled the viruses out of the children. They tried to grow it in the children. They couldn't grow enough in the children. They reported. They then tried to grow the viruses on cultures. They couldn't grow it in the cultures. They ended up saying that they had to grow it and pull it because they needed massive amounts of virus. They ended up growing it in contaminated monkeys. Oh
 
 [01:13:08] Art Bell:  
 My God!
 
 [01:13:08] Leonard G. Horowitz:  
-Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. [passage omitted] and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. [passage omitted] such as the herpes viruses, the Epstein-Barr viruses, the cytomegaloviruses, the herpes B viruses. Of course, all of these are associated with chronic fatigue.
+Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. So they then grow these viruses in the chimps, and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. They then extract these live hepatitis B viruses grown in contaminated monkeys, and of course, then when they extract, they extract all of the live viruses that that monkey contains, such as the herpes viruses, the Epstein-Barr viruses, the cytomegaloviruses, the herpes B viruses. Of course, all of these are associated with chronic fatigue.
 
 [01:14:05] Art Bell:  
 Sure.
 
 [01:14:06] Leonard G. Horowitz:  
-[passage omitted] the Willowbrook children again, the gay men in New York City, the blacks in Central Africa, [passage omitted]
+And then they inoculate these viruses into the Willowbrook children again, the gay men in New York City, the blacks in Central Africa, and then they use those people's serum to make the vaccines.
 
 [01:14:20] Art Bell:  
 Well, I don't know. Have we lost our minds? Yeah, has it gone too far? I know you're out there like a stranger fighting in the wilderness. Has it gone too far? It's

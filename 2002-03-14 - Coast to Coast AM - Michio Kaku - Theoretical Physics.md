@@ -100,7 +100,7 @@ That's right. We're talking about the proliferation of nuclear weapons and nucle
 Four pounds. Four pounds.
 
 [00:11:33] Michio Kaku:  
-Now that's not enough for an atomic bomb yet. [passage omitted] But it's not comforting knowing that weapons-grade materials now, not just ordinary reactor grade or hospital grade, but highly enriched uranium. Some of it is unaccounted for in in Russia.
+Now that's not enough for an atomic bomb yet. To get an atomic bomb, you have to get 10 to 20 pounds of highly enriched uranium. But it's not comforting knowing that weapons-grade materials now, not just ordinary reactor grade or hospital grade, but highly enriched uranium. Some of it is unaccounted for in in Russia.
 
 [00:11:53] Art Bell:  
 There are even those who say there are actual bombs unaccounted for.

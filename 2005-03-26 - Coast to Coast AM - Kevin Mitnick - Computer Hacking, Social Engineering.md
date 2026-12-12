@@ -968,13 +968,13 @@ Hands the receptionist the five dollar bill and says, " Excuse me, miss, I found
 Yes.
 
 [01:22:00] Kevin Mitnick:  
-The receptionist knows that only employees are supposed to be in that conference room, but she thinks, well, you know, she's attributed, she's given a positive attribution of trust to this person [passage omitted] So she's thinking about it, and she goes, "Well, sure, I can trust this person." So he lets the guy into the conference room. [passage omitted]
+The receptionist knows that only employees are supposed to be in that conference room, but she thinks, well, you know, she's attributed, she's given a positive attribution of trust to this person based on the person turning in the five dollar bill that they found on the floor. So she's thinking about it, and she goes, "Well, sure, I can trust this person." So he lets the guy into the conference room. The guy plugs in the laptop into their into an Ethernet jack in the conference room because most companies have their network connectivity for conferences, of
 
 [01:22:33] Unknown Speaker 8:  
-[passage omitted]
+Course,
 
 [01:22:34] Kevin Mitnick:  
-[passage omitted]
+Finds it's a live jack behind the company's firewall. Person plants a wireless access point about the wireless access point being a device that fits about the size in the palm of your hand. Plugs in the wireless access point into this Ethernet jack. Puts a note on the wireless access point: "Please do not remove." Information security department, and then from the parking lot with a directional antenna. Of
 
 [01:22:58] Art Bell:  
 Course,
@@ -1205,13 +1205,13 @@ Fifty-one miles, and they were doing this all. I guess they, I don't know if the
 Oh my God. Oh, that's so frightening, and and yet and it's all our convenience versus security, isn't it? In other words,
 
 [01:36:06] Kevin Mitnick:  
-Absolutely. There's the balance. There's the magic balance. And imagine a social engineering attack with wireless. Right? Imagine an industrial spy wants to get access to a company's secrets. [passage omitted]
+Absolutely. There's the balance. There's the magic balance. And imagine a social engineering attack with wireless. Right? Imagine an industrial spy wants to get access to a company's secrets. So what they do is they will do a little bit of research on on the on the on the person, you know, the family, and what what if the executive, you know, received a gift around Christmas time, purportedly from a company they'd normally do business with, with a wireless access point and with instructions to install it.
 
 [01:36:35] Unknown Speaker 8:  
-[passage omitted]
+What
 
 [01:36:35] Kevin Mitnick:  
-[passage omitted] and then they have complete access to the network and will likely be able to break into the executive’s machine or computer, if you will. And then once that executive is VPNed, you know, in other words, connected to the corporation securely from home, the attackers could hijack that person's connection.
+Are the chances that that executive will just, you know, happily install that at their house, and then they send their operatives, you know, around three to four weeks later, and then they have complete access to the network and will likely be able to break into the executive’s machine or computer, if you will. And then once that executive is VPNed, you know, in other words, connected to the corporation securely from home, the attackers could hijack that person's connection.
 
 [01:37:01] Art Bell:  
 Good lord!

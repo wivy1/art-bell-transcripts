@@ -1320,7 +1320,7 @@ Right. There, the physical security of the depot was was not breached. The locks
 So they could not have been used.
 
 [01:54:32] Edward A. Dames:  
-[passage omitted] There were no instructions where to fly to. Don't go to Kiev, don’t go to [passage omitted] don't go to Moscow, those kinds of things, and there's no codes.
+If they were mounted on a on a missile, it would have just gone up and right back down because there were no instructions where to fly to. Don't go to Kiev, don’t go to Severn, don't go to Moscow, those kinds of things, and there's no codes.
 
 [01:54:46] Art Bell:  
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?
@@ -2370,7 +2370,7 @@ On the on the JFK assassination.
 Sure.
 
 [03:13:56] Edward A. Dames:  
-There was a device inside of the car. It was not a handheld device. [passage omitted] And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. [passage omitted] So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the the data whether you like it or not, and this happened to be the data.
+There was a device inside of the car. It was not a handheld device. It was built into the front, the car itself, the dashboard. It was fired remotely. I'm not going to say how far away, but it was fired remotely. The flechette that penetrated JFK's Adam's apple was fired from that device. A flechette is a small rocket-like aluminum or titanium or hard metallic rocket, and it doesn't expand like a bullet and just goes straight. And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. The high-velocity, heavy-caliber rounds, of course, were fired from outside, but the coup de grace was meant to be delivered from inside the car. So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the the data whether you like it or not, and this happened to be the data.
 
 [03:15:08] Art Bell:  
 Speaking of data,

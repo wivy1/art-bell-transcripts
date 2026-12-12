@@ -77,7 +77,7 @@ I think it's more risky.
 More risky,
 
 [00:12:14] Harry Reid:  
-And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a longtime member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. [passage omitted]
+And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a longtime member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
 
 [00:12:38] Art Bell:  
 Aye, aye, aye.
@@ -2100,7 +2100,7 @@ I think it's more risky.
 More risky,
 
 [02:15:17] Harry Reid:  
-And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. [passage omitted]
+And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for thirty days while they're running the test to find out if they're qualified to work there.
 
 [02:15:41] Art Bell:  
 Aye, aye, aye.
@@ -2246,7 +2246,7 @@ There are a number of other programs there's something that from that a number o
 What about power in America, Senator? Our nuclear power plants, which already were sort of on the the line of being financially viable, they really weren't all that financially viable. Now face an additional expense because they're going to have to be guarded. The security of nuclear plants is going to have to go way up because they're obvious targets. So doesn't that make nuclear plants, new ones, for example, all the less viable?
 
 [02:32:03] Harry Reid:  
-I don't think America is going to build any new nuclear plants. That we haven't built one in almost 25 years, and there are none on the drawing boards. The reason for that is Three Mile Island and a number of other problems, not the least of which is the nuclear waste. But the problem with security existed before September 11. We now are focusing on it as we should. As I indicated earlier in your program, Ed Markey, longtime congressman from Massachusetts, is very, very concerned about what the nuclear power plants are doing when they hire people. [passage omitted] They could be a terrorist while they're there and do some bad things. I I have joined with Joe Lieberman and Hillary Clinton, and I think I shouldn't mention another person's name because I may be wrong. We have a Republican working with us. I see all the names. Again, I don't know who it is, and I don't want to embarrass the person.
+I don't think America is going to build any new nuclear plants. That we haven't built one in almost 25 years, and there are none on the drawing boards. The reason for that is Three Mile Island and a number of other problems, not the least of which is the nuclear waste. But the problem with security existed before September 11. We now are focusing on it as we should. As I indicated earlier in your program, Ed Markey, longtime congressman from Massachusetts, is very, very concerned about what the nuclear power plants are doing when they hire people. They do they hire somebody and then run the background check, which takes 30 to 45 days. During that 30 to 45 days, someone could get a complete layout of the plant. They could be a terrorist while they're there and do some bad things. I I have joined with Joe Lieberman and Hillary Clinton, and I think I shouldn't mention another person's name because I may be wrong. We have a Republican working with us. I see all the names. Again, I don't know who it is, and I don't want to embarrass the person.
 
 [02:33:06] Art Bell:  
 But
@@ -2255,7 +2255,7 @@ But
 The four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?
 
 [02:33:29] Art Bell:  
-Absolutely. I I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant [passage omitted] Incredible, but true.
+Absolutely. I I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant while there was nobody at the guard shack. Incredible, but true.
 
 [02:33:43] Harry Reid:  
 Yeah, and and and for someone to say we've never had a nuclear accident-that's poppycock. We just all we know is just a matter four months ago on the Utah-Nevada border at Wendover, they said, " What is this leaking out of this truck?" And the truck driver said, " Well, I'm hauling low-level nuclear waste, so that's all it can be." So we've had that experience. We had also a few months ago the tunnel outside of Baltimore that caught fire. As you know, that that that tunnel was locked up for one week, almost shut down the city of Baltimore. There could have been a nuclear waste train in there. Luckily, there wasn't. But we cannot haul this stuff. I repeat, a hundred thousand truckloads plus twenty thousand trainloads, it can't happen safely.

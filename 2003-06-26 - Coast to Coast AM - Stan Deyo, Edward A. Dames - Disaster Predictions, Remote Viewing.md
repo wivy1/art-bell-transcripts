@@ -44,7 +44,7 @@ Told me she was looking for a wind map. Yes, and it strangely, wind maps don't e
 Well, I haven't been able to check all the libraries, but this is what this strange individual told us:
 
 [00:15:14] Art Bell:  
-That the wind maps are gone. And now, I told Holly at the time when we talked earlier today that I thought probably had to do with the current terrorism threat. [passage omitted] And I assumed that's why they might have been pulled.
+That the wind maps are gone. And now, I told Holly at the time when we talked earlier today that I thought probably had to do with the current terrorism threat. And obviously, if somebody had a book on wind patterns, they'd be able to determine you know what was a good point to release biological chemical agents and get the most bang for the buck. And I assumed that's why they might have been pulled.
 
 [00:15:36] Stan Deyo:  
 I think so. I know that during Gulf War One, down in Australia, I was I've just been getting information for the second book I wrote, *The Vindicator Scrolls*, and I was at the library there at the university, and there were no maps. Say, if the Persian Gulf region were like better than one to a hundred thousand or something, and I managed to get one of the librarians there who kept a private stash of maps in the back to give me a copy that I could photocopy in color that was you know at the right resolution of that area down to the wells.

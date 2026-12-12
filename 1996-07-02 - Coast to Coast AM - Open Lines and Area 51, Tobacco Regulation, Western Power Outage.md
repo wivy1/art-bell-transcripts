@@ -2868,55 +2868,55 @@ You know how to make one?
 Well,
 
 [02:36:33] Caller 55 (Steve):  
-Well, as far as I know, they're legal in all 48 states, so it's okay. [passage omitted]
+Well, as far as I know, they're legal in all 48 states, so it's okay. You just get a chunk of dry ice about as big as your fist.
 
 [02:36:40] Art Bell:  
 Yeah.
 
 [02:36:40] Caller 55 (Steve):  
-[passage omitted]
+And a two-liter plastic soda bottle.
 
 [02:36:43] Art Bell:  
 Yeah.
 
 [02:36:44] Caller 55 (Steve):  
-[passage omitted]
+And you hack up that piece of dry ice. It'll fit down the neck of the bottle.
 
 [02:36:48] Art Bell:  
 Yeah.
 
 [02:36:48] Caller 55 (Steve):  
-[passage omitted]
+And then you put about a pint of water in it.
 
 [02:36:50] Art Bell:  
 Yeah.
 
 [02:36:51] Caller 55 (Steve):  
-[passage omitted]
+Tighten that cap on as tight as you can get it.
 
 [02:36:53] Art Bell:  
 Yeah.
 
 [02:36:53] Caller 55 (Steve):  
-[passage omitted] and it'll blow the hell out of stuff.
+Put it wherever you want it, and then you wait about two minutes, and it'll blow the hell out of stuff.
 
 [02:36:59] Art Bell:  
-[passage omitted]
+You mean a glass bottle?
 
 [02:37:00] Caller 55 (Steve):  
-[passage omitted] That's a really cruel bomb.
+No, don't use a glass one. That's a really cruel bomb.
 
 [02:37:04] Art Bell:  
 Yeah, it would be.
 
 [02:37:05] Caller 55 (Steve):  
-[passage omitted]
+Use a plastic one.
 
 [02:37:06] Art Bell:  
 And it really goes boom, huh?
 
 [02:37:09] Caller 55 (Steve):  
-Oh, it goes boom, good. Yeah, [passage omitted] but don't tell anybody I told you that.
+Oh, it goes boom, good. Yeah, it'll blow the hell out of a mailbox, but don't tell anybody I told you that.
 
 [02:37:14] Art Bell:  
 All right.

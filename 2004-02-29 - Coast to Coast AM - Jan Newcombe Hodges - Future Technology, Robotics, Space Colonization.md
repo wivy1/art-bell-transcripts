@@ -2699,7 +2699,7 @@ Well, there's different kinds of countermeasures depending on who has it. Let's 
 Sure.
 
 [02:27:12] Jan Newcombe Hodges:  
-He could actually have another device [passage omitted] so nobody would actually be able to detect him. So it's called the soldier platform, turning a soldier actually into a computerized platform itself with its own IP address and detecting everything around it within its... his possession.
+He could actually have another device that would jam anything around him, so nobody would actually be able to detect him. So it's called the soldier platform, turning a soldier actually into a computerized platform itself with its own IP address and detecting everything around it within its... his possession.
 
 [02:27:31] Caller 17:  
 What about in the civilian application?

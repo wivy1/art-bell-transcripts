@@ -2778,7 +2778,7 @@ Seems like inflation makes the makes it worse. But anyway, I wanted to get to th
 I do too.
 
 [02:33:31] Caller 39 (Gary):  
-And if they're so bloodthirsty and want to find out what hell is like, [passage omitted] If they're that bloodthirsty, they want to see how how much into violence that they are. Then, and these are people who
+And if they're so bloodthirsty and want to find out what hell is like, they need to board up all their windows and nail their doors shut, pour a couple gallons of gasoline in the rug around them, wait a couple of minutes, and strike a match. If they're that bloodthirsty, they want to see how how much into violence that they are. Then, and these are people who
 
 [02:33:50] Art Bell:  
 Well, I don't know.

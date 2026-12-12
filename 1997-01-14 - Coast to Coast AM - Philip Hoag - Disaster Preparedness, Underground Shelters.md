@@ -35,19 +35,19 @@ No, and in fact, it's very interesting that it was politically correct back in t
 That's right. That's right. The 12 Monkeys scenario. Would a, would a shelter protect one from a biological threat?
 
 [00:07:32] Philip Hoag:  
-Well, you know, yes. In fact, a lot of the shelters that I build, when I build a shelter, I don't build it strictly to deal with a nuclear threat. I look at the biological threat, I look at the nuclear threat, and I also look at the natural disturbance threat, whether it's a massive earthquake or some of the very ethereal things that people talk about, like pole shifts and things that are kind of scientifically hard to get a grasp on in the immediate future. But you know, there are potential out there. But just looking at the biological threat, the main problem in biological is human contact. And also, depending on how it's dispersed, if it's an agent that's actually dispersed through the air [passage omitted] the stuff is in the air and it's airborne. If you know that this is going on, of course, then you can go into your shelter, and if you have an air filtration system there, you can isolate yourself until the exposure period is over. Now, the very scary thing about biological agents are that, and many times, like in the case of anthrax, you're not going to know that you've been exposed or that an act of biological terrorism has occurred until long after the fact. In fact, when you start seeing the symptoms, it's going to be too late to treat the disease.
+Well, you know, yes. In fact, a lot of the shelters that I build, when I build a shelter, I don't build it strictly to deal with a nuclear threat. I look at the biological threat, I look at the nuclear threat, and I also look at the natural disturbance threat, whether it's a massive earthquake or some of the very ethereal things that people talk about, like pole shifts and things that are kind of scientifically hard to get a grasp on in the immediate future. But you know, there are potential out there. But just looking at the biological threat, the main problem in biological is human contact. And also, depending on how it's dispersed, if it's an agent that's actually dispersed through the air through an aircraft and dusted onto a large area, the stuff is in the air and it's airborne. If you know that this is going on, of course, then you can go into your shelter, and if you have an air filtration system there, you can isolate yourself until the exposure period is over. Now, the very scary thing about biological agents are that, and many times, like in the case of anthrax, you're not going to know that you've been exposed or that an act of biological terrorism has occurred until long after the fact. In fact, when you start seeing the symptoms, it's going to be too late to treat the disease.
 
 [00:09:07] Art Bell:  
 All right. Since you've researched this a little bit, obviously from the point of view of protecting oneself against, say, a biological threat, if you were Philip, a terrorist, and you wanted to kill massive numbers of people, how would you do it, and what would you use?
 
 [00:09:27] Philip Hoag:  
-It's very cost-effective. [passage omitted]
+It's very cost-effective. Anthrax is a real easy one to manufacture. You could put enough in a van and just drive around Manhattan and spray it around on the streets.
 
 [00:09:40] Art Bell:  
 Really?
 
 [00:09:41] Philip Hoag:  
-[passage omitted] and you could kill several million people. [passage omitted]
+And be out of there before people started seeing the symptoms, and you could kill several million people. Now, if you really wanted to be effective, you get a DC-8 aircraft and you load that up and you just fly over and spray large metropolitan areas.
 
 [00:09:57] Art Bell:  
 Yes,
@@ -56,7 +56,7 @@ Yes,
 I mean this is done well researched by government agencies. It's a real threat.
 
 [00:10:06] Art Bell:  
-And do we have detectors for this? [passage omitted]
+And do we have detectors for this? In other words, if a DC-8 was up there spraying cities as it went,
 
 [00:10:14] Philip Hoag:  
 No,
@@ -496,7 +496,7 @@ We know about those. In fact, there was an interesting story about they they bui
 Great, great.
 
 [00:48:54] Philip Hoag:  
-It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, and it had this, you know, combination push-button thing on the door, you know, to get in. And so we stood there until some guy came up [passage omitted]
+It's kind of a sad scenario, but the government has made extensive preparations in spite of downplaying it. The federal emergency management facilities around the country and the regional centers. I went down to the Denver facility. They've got in downtown Denver. There, they've got a mile square federal block there, and and they've got the regional FEMA center there. And we walked up, and it was sort of impressive, and it had this, you know, combination push-button thing on the door, you know, to get in. And so we stood there until some guy came up and pushed the button, and then we just walked in behind him.
 
 [00:49:31] Art Bell:  
 Really?
@@ -634,7 +634,7 @@ Yeah, you're fried. You're just you're toasted. So my point to people is, if you
 Well, there's a lot of people in wrong places.
 
 [01:02:08] Philip Hoag:  
-Right. Well, it's not hard to figure out if you're in the wrong place. And the other thing that the unilateral disarmament group have perpetuated to the mainline media is that the whole United States is going to be devastated. That's not the case, and I've got the charts and everything in my book that show you what the overpressure and the heat effects are from the detonation of both groundburst weapons and airburst weapons. And I talk about the whole technology of weapons and the detonation of weapons and what the effects are on populated areas. [passage omitted] And most of the weapons in the U.S. and Soviet arsenal have been tailored down to kiloton weapons [passage omitted]
+Right. Well, it's not hard to figure out if you're in the wrong place. And the other thing that the unilateral disarmament group have perpetuated to the mainline media is that the whole United States is going to be devastated. That's not the case, and I've got the charts and everything in my book that show you what the overpressure and the heat effects are from the detonation of both groundburst weapons and airburst weapons. And I talk about the whole technology of weapons and the detonation of weapons and what the effects are on populated areas. And if you're out 12 miles away from a groundburst, right, you're not even going to hardly feel the wind from that thing on a one-megaton weapon, all right. And most of the weapons in the U.S. and Soviet arsenal have been tailored down to kiloton weapons because of the effectiveness of multiple warhead weapons, and you get more bang for your buck out of multiple smaller weapons than you do out of the big weapons. You know, the 50-megaton. You know, they only carry those around right now for taking out major hardened targets.
 
 [01:03:17] Art Bell:  
 All right. Well, two questions. One picks up on what we were talking about before the bottom there, and that is, why have we not built an ABM system that, as you mentioned, is defensive, simply meant to stop incoming ICBMs or whatever? What's wrong with that?
@@ -829,7 +829,7 @@ Hello, Art. My name's Ted. I'm calling from Longview, Texas.
 Yes, sir.
 
 [01:19:31] Caller 1 (Ted):  
-Listening over AudioNet. My question - I don't have a question yet - but I want to tell you about a little something. There is a local regional supermarket chain in our area that has a distribution center that services 250 stores. And this supermarket chain, it's widely known, has has a trained security force which is prepared for the event of a major emergency. They have 15-foot perimeter fences around the entire distribution center. [passage omitted] and the security force does train the practice of automatic weapons in the event that there'll be some sort of a run on the distribution center. And I was wanting to ask wanted to ask Philip, if there, if he has heard of any other companies which have plans in place like this.
+Listening over AudioNet. My question - I don't have a question yet - but I want to tell you about a little something. There is a local regional supermarket chain in our area that has a distribution center that services 250 stores. And this supermarket chain, it's widely known, has has a trained security force which is prepared for the event of a major emergency. They have 15-foot perimeter fences around the entire distribution center. There are heavy-gauge steel sniper nests all over the tops of the buildings, and the security force does train the practice of automatic weapons in the event that there'll be some sort of a run on the distribution center. And I was wanting to ask wanted to ask Philip, if there, if he has heard of any other companies which have plans in place like this.
 
 [01:20:20] Philip Hoag:  
 No, that's very interesting, and I'd love to see some documentation on it. It doesn't surprise me in the least bit. But no, I'm sorry, I, I haven't seen anything like this elsewhere in the country. But it stands to reason, especially, I would imagine, if you investigated around the major population areas, you'd probably see similar situations.
@@ -2859,13 +2859,13 @@ Well, I would.
 It's not good form.
 
 [02:51:19] Caller 33 (D-Man):  
-[passage omitted]
+I would aim for windows or whatever.
 
 [02:51:21] Art Bell:  
-[passage omitted] you know,
+Windows, you know,
 
 [02:51:22] Caller 33 (D-Man):  
-[passage omitted]
+Something soft.
 
 [02:51:25] Art Bell:  
 But you saw a little gray shape passing by a window.
@@ -2874,13 +2874,13 @@ But you saw a little gray shape passing by a window.
 Little green guys.
 
 [02:51:28] Art Bell:  
-[passage omitted]
+Headshot.
 
 [02:51:29] Caller 33 (D-Man):  
 Yeah, like that.
 
 [02:51:30] Art Bell:  
-[passage omitted] That's easy. Big eyes.
+Maybe an eye shot. That's easy. Big eyes.
 
 [02:51:33] Caller 33 (D-Man):  
 Yeah, bigger gun. But anyhow, just wanted to say I really enjoy your show and thanks for having me on.

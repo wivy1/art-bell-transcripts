@@ -1266,10 +1266,10 @@ That's exactly right. The more complex system, the more fragile it becomes. That
 Of thing. Of course.
 
 [01:34:55] Charles Ostman:  
-[passage omitted] Yes, that would be exactly the target goal. The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
+If you let loose the right kind of sort of quasi-viral component, like nano devices, I'll just throw it out as a word, that could instantaneously begin to dissolve these or break these things down to the point where they rupture or fail. Yes, that would be exactly the target goal. The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
 
 [01:35:22] Art Bell:  
-Yeah, yeah. In other words, [passage omitted] an airplane comes quickly out of the sky. But then this same stuff somehow doesn't get the end of job instruction.
+Yeah, yeah. In other words, if if you construct something that eats rubber away and fine gaskets and seals fail, an airplane comes quickly out of the sky. But then this same stuff somehow doesn't get the end of job instruction.
 
 [01:35:41] Charles Ostman:  
 Exactly right, and this is precisely where I have had some particularly heated discussions, saying this is not an area we want to be going in. But you know, I mean, what can I say? I'm just one voice amongst many. But that is an area where I think if there was, and let me continue on in sort of a specific vein with this, because here in this country, in the United States, I think there are a lot of good people who are trying very, very hard, and I mean quite literally the best that they can do, to come up with reasonable protocols and industrial sort of safety codes and that kind of thing to make sure this stuff really doesn't get too crazy.
@@ -1398,7 +1398,7 @@ First? From proteomic targeting is the other one. What is that? Okay. Well, this
 For example,
 
 [01:42:04] Charles Ostman:  
-Like a racial trait, people of a certain racial proclivity. [passage omitted] I'll call it a quasi-viral component for a better choice of words. And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
+Like a racial trait, people of a certain racial proclivity. You could you could key on anything that could be genetically mapped could be theoretically targeted by the right kind of designer. I'll call it a quasi-viral component for a better choice of words. And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
 
 [01:42:28] Art Bell:  
 Right?
@@ -1422,7 +1422,7 @@ The flip side, the flip side is if you weaponize this, and you said, "I don't li
 Yes,
 
 [01:43:27] Charles Ostman:  
-[passage omitted] Yes, it could be really, really bad. And the really awful part is, microbes, especially viruses, tend to mutate on their own. You were talking about unexpected consequences. Well, this is just the kind of unexpected consequence that could really be the worst of all possible things. Because if you begin to build these kinds of designer delivery systems, where you're hoping to kill off a population and then sort of step in and take over their territory, who's to say that that thing you just hatched wouldn't mutate into something else that you didn't expect? This could be, you know, the human race could find its ultimate demise rather quickly if a kind of a nanobiological weaponry approach were taken by somebody that we didn't even know were developing it. As an example.
+And then look for those genetic markers. Yes, it could be really, really bad. And the really awful part is, microbes, especially viruses, tend to mutate on their own. You were talking about unexpected consequences. Well, this is just the kind of unexpected consequence that could really be the worst of all possible things. Because if you begin to build these kinds of designer delivery systems, where you're hoping to kill off a population and then sort of step in and take over their territory, who's to say that that thing you just hatched wouldn't mutate into something else that you didn't expect? This could be, you know, the human race could find its ultimate demise rather quickly if a kind of a nanobiological weaponry approach were taken by somebody that we didn't even know were developing it. As an example.
 
 [01:44:09] Art Bell:  
 Well, I know that there are Islamic fundamentalists right now.
@@ -1482,7 +1482,7 @@ I'm not a conspiracy guy, but I say, looking at this from the surface, I go, " t
 In other words, concern about this.
 
 [01:47:33] Charles Ostman:  
-Concern about this, or more importantly, the flip side is, if somebody were planning something that is a release of something horrible, [passage omitted]
+Concern about this, or more importantly, the flip side is, if somebody were planning something that is a release of something horrible, the first step would be to remove those people who could invent an antidote.
 
 [01:47:45] Art Bell:  
 Well, of course, whenever a microbiologist or somebody in one of these fields is in some strange way leaving this earth, it's widely flashed around the internet. So I, I'm not sure if it's a disproportionate number of people who are coming to disagreeable ends, or not, or whether we just hear about it a lot on the internet. I haven't made up my mind about that yet. Have you?

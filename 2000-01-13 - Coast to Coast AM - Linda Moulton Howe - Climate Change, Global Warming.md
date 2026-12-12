@@ -64,13 +64,13 @@ God, that was funny.
 Anyway, we've got a little more work to do here, and then I've got something that will just scare them. You know what? Out of you about Russia, you heard about our problems with Y2K. Apparently, all weekend long we were somewhat, somewhat blind, intelligence-wise, blind. Can you believe that? Of all the problems where you wouldn't expect Y2K to manifest itself, you would think that our ability to look at the other guy's nuclear weapons, you know, would be high on the list of things that you would get taken care of, but now we find out over the whole week they always tell you this later, always later. But virtually the whole weekend we were blind. But if you think that's bad, listen to what I'm about to tell you in a moment about Russia. All right, so I told you that we were virtually blind all weekend long. Something they report to us now after it's over. Our own spy satellite system. Interesting enough, but listen to this. Again, Associated Press, in case you want to check it. Let me read you this. Russia's early warning system is now so decayed
 
 [00:23:13] Unknown Speaker 1:  
-[passage omitted]
+That Moscow is unable to detect United States intercontinental ballistic missile launches for at least seven hours a day, according to U.S. officials and experts. Russia could no longer spot missiles fired from U.S. submarines at all, they said. At most, only four of Russia's 21 early warning
 
 [00:23:42] Art Bell:  
-[passage omitted]
+Satellites were still working. Now that would mean that Russian commanders have no more than 17 hours, and perhaps as little as 12 days
 
 [00:23:54] Unknown Speaker 1:  
-[passage omitted] Now, why is this dangerous? It's dangerous because the entire logic of nuclear deterrence requires both sides to launch their missiles before a surprise attack obliterates them. Right? Isn't that what the whole mad principle was-mutual assured destruction?
+Of daily coverage of the 550 nuclear-tipped ICBM silos in Colorado, Montana, Nebraska, North Dakota, and Wyoming. Against submarines, they basically have no warning. Now, why is this dangerous? It's dangerous because the entire logic of nuclear deterrence requires both sides to launch their missiles before a surprise attack obliterates them. Right? Isn't that what the whole mad principle was-mutual assured destruction?
 
 [00:24:39] Art Bell:  
 Now, the fear is that in the heat of a serious crisis, Russian military and civilian leaders could misread a non-threatening rocket launch of some sort or ambiguous data as a nuclear first strike and launch a salvo at the U.S. and Western Europe. This is really, really dangerous. You might think cool.
@@ -78,7 +78,7 @@ Now, the fear is that in the heat of a serious crisis, Russian military and civi
 You know, it's kind of cool because they can't. We can see them. That is on other than Y2K days, I guess. But they can't see us. Well, it's not so cool that they can't see us. It's kind of a dangerous situation. And I thought you should know about it. It goes on, but basically,
 
 [00:25:24] Art Bell:  
-I just gave you the the genesis of this entire thing. You think about that a little bit. [passage omitted]
+I just gave you the the genesis of this entire thing. You think about that a little bit. Hours and hours every day, the Russians cannot see whether or not we have launched ICBMs against them. And with respect to the most important part of our triad, in my view, our submarines, they have no warning-zero, none.
 
 [00:25:49] Art Bell:  
 This is an extremely, extremely dangerous situation. God, it's dangerous. Anyway, listen. At the top of the hour, Linda Moulton Howe will be here, and she will expand upon a report she did on Sunday with regard to global warming, with regard to sudden climate change, with regard to what's going on all around us right now. Finally, got cold in New York. After I left, it got cold, even snowed.

@@ -822,16 +822,16 @@ Yes.
 How would you make a bat bomb?
 
 [00:44:39] Caller 20 (Bill):  
-Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, [passage omitted] over Japanese cities.
+Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, and what they were going to do is sew incendiaries into these bats and drop them from B-29s over Japanese cities.
 
 [00:44:54] Art Bell:  
 Drop bats from B-29s?
 
 [00:44:57] Caller 20 (Bill):  
-Yeah. [passage omitted]
+Yeah. In cages, and what that would happen at 2,500 feet,
 
 [00:44:59] Caller 20 (Bill):  
-[passage omitted]
+The cages would open up,
 
 [00:45:01] Art Bell:  
 And the bats would fly out.
@@ -846,7 +846,7 @@ That's true.
 And
 
 [00:45:08] Caller 20 (Bill):  
-[passage omitted] and would burn the city.
+within two to six hours, these incendiaries would go off and would burn the city.
 
 [00:45:13] Art Bell:  
 Oh my God!
@@ -870,10 +870,10 @@ And they dropped these bats and it totally destroyed the town.
 You're kidding! That's the damnest thing I've ever heard. So, they what did they do? How did they get the incendiary stuff into the bat?
 
 [00:45:35] Caller 20 (Bill):  
-[passage omitted] I'm not really sure.
+They would throw it onto the wings or onto the body. I'm not really sure.
 
 [00:45:39] Art Bell:  
-Oh man, that is an incendiary story. Actually, yes, absolutely amazing. All right, all right, Bill. Bill's bat bomb story, man, that's incredible. Can you imagine that? [passage omitted] and it's true, of course. The buildings in Japan were mostly all wood, so they would nest, and then they would go off, and that was an alternative plan, says Bill, to the to the atom bomb, if it didn't work. That's incredible. West of the Rockies, Bill's bat bomb story. What do you think? Truth or trash?
+Oh man, that is an incendiary story. Actually, yes, absolutely amazing. All right, all right, Bill. Bill's bat bomb story, man, that's incredible. Can you imagine that? Bats with incendiary devices sewn onto them or into them. You drop it. The cage opens at 2,500 feet, and it's true, of course. The buildings in Japan were mostly all wood, so they would nest, and then they would go off, and that was an alternative plan, says Bill, to the to the atom bomb, if it didn't work. That's incredible. West of the Rockies, Bill's bat bomb story. What do you think? Truth or trash?
 
 [00:46:22] Caller 21:  
 Hey there.

@@ -557,7 +557,7 @@ No. They said, you know, if if you're convinced that you were you want to do thi
 So, going through town, people pointing guns. Yeah,
 
 [01:01:57] Craig Winn:  
-Some of them were just so bizarre because to to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is eight, nine, and ten years old in a group of three or four walk up to the window of your car [passage omitted] nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
+Some of them were just so bizarre because to to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is eight, nine, and ten years old in a group of three or four walk up to the window of your car and chamber a round in a pistol, nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
 
 [01:02:22] Craig Winn:  
 That's an entirely different experience. You know, the trigger doesn't know that that's a child holding it.
@@ -1226,13 +1226,13 @@ Yes. In fact, when I talk with the Mossad, they they believe as I do that it's a
 Yeah, isn't a dirty bomb the most likely?
 
 [01:59:10] Craig Winn:  
-Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. [passage omitted]
+Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's, it's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
 
 [01:59:27] Art Bell:  
 Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, " Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
 
 [01:59:51] Craig Winn:  
-Okay, this is this will be shocking. [passage omitted] That's the reason why Iran has twenty of them, built by the French and the Russians. You've got to ask yourself a question: Why does a country that floats on oil and natural gas need atoms to boil water? That's all a nuclear reactor is: is a giant steam engine. [passage omitted]
+Okay, this is this will be shocking. They're going to use the daughter products of a nuclear reactor. That's the reason why Iran has twenty of them, built by the French and the Russians. You've got to ask yourself a question: Why does a country that floats on oil and natural gas need atoms to boil water? That's all a nuclear reactor is: is a giant steam engine. And the reason is that the daughter products of of those the spent fuel rods, which are called daughter products, form two things that are extremely valuable to them. One is uranium-235, which can be then conditioned into the fuel for a fission bomb.
 
 [02:00:31] Art Bell:  
 Refined, if you
@@ -1244,7 +1244,7 @@ Refined, yes, into the fuel.
 If you have the science,
 
 [02:00:34] Craig Winn:  
-Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. [passage omitted] In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
+Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. The shorter the half-life, the more lethal the material. Strontium-90, cobalt-60, are great examples. One has a five-year half-life. The other is a 25-year half-life. If you were to take a coffee can size container of those two ingredients, which are very easy to come by. In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
 
 [02:01:38] Art Bell:  
 Sure.
@@ -1253,37 +1253,37 @@ Sure.
 Just in the United States.
 
 [02:01:39] Art Bell:  
-[passage omitted]
+And you latch it onto conventional explosives.
 
 [02:01:42] Craig Winn:  
-All you do is, in fact, what I did so that America would understand it in *Tea with Terrorists*. [passage omitted]
+All you do is, in fact, what I did so that America would understand it in *Tea with Terrorists*. I said, if you were to take a sailboat and you were to float it into any one of America's 12 largest cities, all of America's 12 largest cities are on waterways, and you were to put in yacht harbor, and you were to take this coffee can-sized container and you were to throw it up in the air with an RPG, of which you know there are a dime a dozen.
 
 [02:02:03] Art Bell:  
 Sure. And
 
 [02:02:03] Craig Winn:  
-[passage omitted] New York would be uninhabitable for a century. A million people would die.
+You were to throw it up in the air on the Hudson River in a coffee can-sized container, New York would be uninhabitable for a century. A million people would die.
 
 [02:02:13] Art Bell:  
 That's a dirty bomb. a dirty bomb,
 
 [02:02:15] Art Bell:  
-[passage omitted]
+And that's thrown up with a you know a rocket-propelled grenade
 
 [02:02:20] Craig Winn:  
-[passage omitted] It's over.
+Device. Right, get it 200 feet in the air and then let it explode. It's over.
 
 [02:02:25] Art Bell:  
 Yeah, this is what Americans need to understand. Instead of listening to these people who say dirty bomb would be not would be a terrible event, but not a really horrible event, they're wrong, aren't they?
 
 [02:02:34] Craig Winn:  
-They are wrong. They're they're talking about ingredients that are used in medical research, and that's not what they're going to use. [passage omitted]
+They are wrong. They're they're talking about ingredients that are used in medical research, and that's not what they're going to use. They're going to use the daughter products
 
 [02:02:43] Art Bell:  
 Sure.
 
 [02:02:45] Craig Winn:  
-[passage omitted] We've had 1,000 thefts in the last five years. [passage omitted]
+Of nuclear power plants, and they're not going to steal it. Although it's easy to steal it from America, we've had 1,000 thefts in the last five years. They're going to steal it principally from the the refineries in places like Iran.
 
 [02:02:58] Art Bell:  
 Well, there was once a day in the world when you could say to yourself nobody'd be crazy enough to do that because it'd be suicidal.
@@ -1355,13 +1355,13 @@ Yeah, daughter products.
 There’s going to be no shortage. Daughter products, whatever relative of this stuff. It's going to kill a lot of people. And is it going to be possible for them to get that close without detection, or is the great homeland security that's going to has been created going to protect us by detecting these nasty things as they come.
 
 [02:05:16] Craig Winn:  
-No, that's counterproductive. [passage omitted]
+No, that's counterproductive. First, depending on the whether it's an alpha or beta wave, the radioactive nature of of those isotopes can either be contained in a very thin wall of aluminum or in a fairly thick wall of of lead.
 
 [02:05:35] Art Bell:  
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. [passage omitted] there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, [passage omitted] So
+Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a one gallon pail, but you know constructed of the right aluminum and and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?

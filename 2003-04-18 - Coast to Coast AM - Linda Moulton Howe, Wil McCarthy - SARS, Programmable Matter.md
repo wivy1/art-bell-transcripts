@@ -1703,10 +1703,10 @@ That would do these heinous things. I mean,
 You're talking about smuggling weapons, for example, into an airport.
 
 [02:28:01] Art Bell:  
-Yeah, yeah. Oh well. In this case, you wouldn't have to smuggle anything. This is one of the darker sides. [passage omitted].
+Yeah, yeah. Oh well. In this case, you wouldn't have to smuggle anything. This is one of the darker sides. You would simply take some of this material that had been something else. Once it got through all the security checks on the airplane, you'd say you tap there and it'd be a gun.
 
 [02:28:21] Wil McCarthy:  
-[passage omitted]
+Well, it would have to be shaped like a gun before you started, but certainly you could change the material of it to be something that that would pass through a metal detector, and then on the other side turn
 
 [02:28:31] Art Bell:  
 Turn it back

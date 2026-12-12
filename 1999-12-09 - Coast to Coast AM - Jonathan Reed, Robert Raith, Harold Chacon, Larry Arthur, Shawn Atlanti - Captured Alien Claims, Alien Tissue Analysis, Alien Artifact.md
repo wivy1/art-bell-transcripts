@@ -1078,7 +1078,7 @@ Literally torn out of the side of the garage.
 What kind of force would it have taken to do that?
 
 [01:40:17] Larry Arthur:  
-Well, I'd say that it definitely took more than one person to do it and basically, I would say a couple of people with some pry bars [passage omitted]
+Well, I'd say that it definitely took more than one person to do it and basically, I would say a couple of people with some pry bars and bars, tools, you know, to get them to pound the pry bars in past the door framing, and to lever it out.
 
 [01:40:40] Art Bell:  
 Doctor, why would that have been necessary? Can you imagine why?

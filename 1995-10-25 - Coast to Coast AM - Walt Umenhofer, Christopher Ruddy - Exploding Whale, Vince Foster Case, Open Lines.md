@@ -134,7 +134,7 @@ I have no idea.
 I mean, because how would you calculate a whale?
 
 [00:13:08] Walt Umenhofer:  
-He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." I said, "You know, if you want to obliterate the whale, [passage omitted]"
+He says, "I'm going to dig on the inboard side of the whale and put the cases down." He said, "I’m going to blow him out to sea." Well, the powder doesn't work that way. And I got into quite a, well, you might say almost an argument about this. I said, "You’re crazy. You’re going to kill somebody." I said, "You know, if you want to obliterate the whale, if you want to blow up a big rock with dynamite, you put a few sticks of dynamite on the top and put some sand on top, and you'll crack it. You never go underneath, especially with sand because sand is so dense that all power you have is going to go straight up."
 
 [00:13:40] Art Bell:  
 Mm.
@@ -601,13 +601,13 @@ Yeah. This story kind of reminds me of when I the old days when I used to shoot 
 Doesn't matter. Wherever it was, you were doing a show.
 
 [00:38:27] Caller 8 (Ron):  
-Yeah, and we were wiring a finale, and I was talking to this guy, old explosives guy, and he told me about a story when they were somewhere in Europe blowing bridges up, and he said, "You know, kid, when you want to blow something up, my teacher told me [passage omitted]" And this guy reminds me of this guy telling me this story.
+Yeah, and we were wiring a finale, and I was talking to this guy, old explosives guy, and he told me about a story when they were somewhere in Europe blowing bridges up, and he said, "You know, kid, when you want to blow something up, my teacher told me you figure out how much dynamite you need, and you double it." And this guy reminds me of this guy telling me this story.
 
 [00:38:57] Art Bell:  
 Is there actually Walt any way to calculate how much dynamite it would have taken to, as they wished to do, obliterate or turn into little tiny particles?
 
 [00:39:08] Walt Umenhofer:  
-I think what they should have done, if they were going to use explosives, you know, [passage omitted] So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.
+I think what they should have done, if they were going to use explosives, you know, would put some maybe a case or two in single sticks on top of the whale and put sand on top of it. So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.
 
 [00:39:26] Art Bell:  
 But at least you'd have smaller pieces to bury.
@@ -652,7 +652,7 @@ Yes.
 And then tie a rope and drag it out to sea. Then you blow it up.
 
 [00:39:59] Walt Umenhofer:  
-That's what they probably could have done. In fact, if I remember that time, there was a pretty good-sized tug in Florence, and if they had just, you know, got a big net or something and put around it [passage omitted] and dragged it out a couple of miles [passage omitted]
+That's what they probably could have done. In fact, if I remember that time, there was a pretty good-sized tug in Florence, and if they had just, you know, got a big net or something and put around it and put some dynamite in it and dragged it out a couple of miles and then touched it off.
 
 [00:40:13] Art Bell:  
 Well, see, that's why I really the only part of this story that I don't have and I wish I could get, and I will pursue, is the genesis of it. When these guys were sitting around, whether it was in an office or in a bar after work, whatever, you know, how they came up with this, that would be good to know.

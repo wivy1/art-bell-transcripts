@@ -237,7 +237,7 @@ Three quick things you were mentioning about things dying in the ocean. The Book
 Right.
 
 [00:24:32] Caller 6 (Gary):  
-Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. [passage omitted]
+Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. Fill those billets with about a thousand U.S. trained Iraqi soldiers. Break them up into squad-sized units and deploy them every 20 miles along the common borders between Iraq and her neighbors. 20 miles is line of sight. Couple that with binoculars equipped with starlight and infrared for night vision. Each squad can see all the way to the next border crossing on each side.
 
 [00:25:15] Art Bell:  
 And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now. Kill
@@ -249,7 +249,7 @@ Them when they try to come in.
 That'd be good too, I suppose.
 
 [00:25:39] Caller 6 (Gary):  
-[passage omitted] There's signs posted, "Deadly force unless you use the designated border crossings." You cut off the head of the snake.
+And we can use unmanned drones between border crossings, twenty-four seven, and anyone coming through. There's signs posted, "Deadly force unless you use the designated border crossings." You cut off the head of the snake.
 
 [00:25:52] Art Bell:  
 How do you feel about applying the same kind of security to our own borders?

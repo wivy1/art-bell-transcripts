@@ -462,7 +462,7 @@ Yes.
 Kind of show the prescribed method for cat, and believe me,
 
 [00:44:59] Art Bell:  
-[passage omitted]
+Hammer, hammer on the head, I believe it is.
 
 [00:45:01] Caller 7:  
 Yeah, but you know I've dispatched animals the same way, being a hunter and whatnot. But, you know, all they did was knock it out, basically, took it...

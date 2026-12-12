@@ -214,7 +214,7 @@ This was of the transponder. I understand.
 Gotcha. Gotcha. Gotcha. I got you. But what does it mean?
 
 [00:22:39] Richard C. Hoagland:  
-Well, it means that something attacked that aircraft from. Now, don't take me wrong when I say this, but from inside, this is an airplane that is flown by computers. In the modern era, if you want to sabotage an airplane and make it look like an accident, [passage omitted] The thing that I am hoping they're going to do, besides bringing up the black boxes, is get the avionics from this aircraft to see what happened in those computers. Because if it was terrorism, and again I point to bright star going on with no mention at all in the press at all. That would have been a much more elegant way to, quote, "leave no fingerprints," to make it look as if it was just mechanical failure.
+Well, it means that something attacked that aircraft from. Now, don't take me wrong when I say this, but from inside, this is an airplane that is flown by computers. In the modern era, if you want to sabotage an airplane and make it look like an accident, attack the computers. The thing that I am hoping they're going to do, besides bringing up the black boxes, is get the avionics from this aircraft to see what happened in those computers. Because if it was terrorism, and again I point to bright star going on with no mention at all in the press at all. That would have been a much more elegant way to, quote, "leave no fingerprints," to make it look as if it was just mechanical failure.
 
 [00:23:25] Art Bell:  
 Could an airplane be hacked?
@@ -226,7 +226,7 @@ Well, you'd have to have somebody either with a very sophisticated onboard exper
 Yes.
 
 [00:23:34] Richard C. Hoagland:  
-And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator. Yes. For the NTSB, we know that security at many of these airports is not what it's cracked up to be. [passage omitted] so that the poor guys, at a certain time, at a certain altitude, suddenly find they're not in control of the aircraft. This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
+And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator. Yes. For the NTSB, we know that security at many of these airports is not what it's cracked up to be. That a contractor's badge gets you onto an airplane all by yourself. So it wouldn't take much time if you knew what you were doing to reprogram the computers so that the poor guys, at a certain time, at a certain altitude, suddenly find they're not in control of the aircraft. This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
 
 [00:24:21] Art Bell:  
 So in other words, yeah, they said it almost broke the sound barrier. So there's no way, which means it was a power

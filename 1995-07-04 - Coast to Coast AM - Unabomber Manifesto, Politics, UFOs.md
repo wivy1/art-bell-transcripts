@@ -1357,9 +1357,9 @@ The shuttle and Mir undocked at 7:09 a.m. yesterday morning. They will return to
 
 I've got a story on immigration. O.J., the trial gets going again tomorrow, and it's about to get very interesting. The final witness for the prosecution is Nicole Simpson's mom, and after that, it will be the defense turn. The big question: whether or not O.J. will go on the stand. Would you put him on the stand?
 
-I was talking about Blue Tip matches yesterday morning, and this fellow Gunner, he calls himself in Palm Desert, sends the following: Art, a Blue Tip match story. When I was eight, eight years of age, [passage omitted] in an attempt to make a homemade rocket sled.
+I was talking about Blue Tip matches yesterday morning, and this fellow Gunner, he calls himself in Palm Desert, sends the following: Art, a Blue Tip match story. When I was eight, eight years of age, I filled a large glass Coke bottle full of Blue Tip matches and strapped it to a roller skate in an attempt to make a homemade rocket sled.
 
-Our home had hardwood floors and a very long hallway. [passage omitted] The result exceeded my wildest imagination. Fire shot out the end of the Coke bottle a good ten feet, accompanied by copious acrid smoke. Unfortunately, the vehicle lacked control and crashed soon after takeoff. After the crash, it sat there madly spinning, shooting fire out the nozzle. The damn thing nearly burnt the house down. Wanted to share it with you. Gunner, Palm Desert.
+Our home had hardwood floors and a very long hallway, so I pointed it down the hallway and set it off. The result exceeded my wildest imagination. Fire shot out the end of the Coke bottle a good ten feet, accompanied by copious acrid smoke. Unfortunately, the vehicle lacked control and crashed soon after takeoff. After the crash, it sat there madly spinning, shooting fire out the nozzle. The damn thing nearly burnt the house down. Wanted to share it with you. Gunner, Palm Desert.
 
 It's a man after my own heart. Hardwood floor, huh? Oh boy. So back to the phones. East of the Rockies, you're on the air. Hi.
 
@@ -2837,7 +2837,7 @@ Okay, real fast. Clinton has no cop-killer bullets per se, like the magic rhino 
 We know that.
 
 [03:50:35] Caller 38:  
-And remember, I told you over a year and a half ago, they're going to try to get rid of the bullets of any caliber, [passage omitted] will go through a vest.
+And remember, I told you over a year and a half ago, they're going to try to get rid of the bullets of any caliber, anything over a .38 special will go through a vest.
 
 [03:50:47] Art Bell:  
 Yeah. All right. Thank you. Well, you don't have to be a rocket scientist to know they're after the bullets. Of course they are. Of course they are. They're anti-gunners. Wildcard line, you're on the air.

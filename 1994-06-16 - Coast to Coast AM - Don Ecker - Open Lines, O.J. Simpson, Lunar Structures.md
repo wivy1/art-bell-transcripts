@@ -3371,7 +3371,7 @@ Speaking of O.J. Simpson, here's- here's the problem that I have in this case. T
 That doesn't mean it's not a crime of passion, Charlie. I think you're dead wrong. I think it absolutely- if it is, if it is his crime, then it is going to turn out to be one of passion. I guarantee it.
 
 [02:41:27] Caller 42 (Charlie):  
-If, if you find your wife in bed with someone, maybe. [passage omitted] But-
+If, if you find your wife in bed with someone, maybe. But if you actually go to a store, get some gloves so no one can, so no one will find your fingerprints. Get the weapon. Get a ski mask. But-
 
 [02:41:40] Art Bell:  
 Charlie, Charlie, Charlie, look. There's no indication- I haven't heard the ski mask business.

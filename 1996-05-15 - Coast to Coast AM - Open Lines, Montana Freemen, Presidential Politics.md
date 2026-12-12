@@ -1768,7 +1768,7 @@ I have some ideas on what could possibly be done to drive those people out.
 What?
 
 [01:49:32] Caller 30 (Jay):  
-Well, first of all, I think the FBI or whoever is surrounding those people should divide into two groups: one, a security team, the other is the harassment team. [passage omitted]
+Well, first of all, I think the FBI or whoever is surrounding those people should divide into two groups: one, a security team, the other is the harassment team. The harassment team should be totally armed with non-lethal weapons like rubber bullets, tear gas, anything that's non-lethal but could harass them.
 
 [01:49:55] Art Bell:  
 Only there's only one problem with that idea, and I've thought of that too. If you have a gun loaded with rubber bullets and you shoot at somebody, they're probably not even going to know it's a rubber bullet. And if they've got a gun, they're going to shoot back, and I doubt theirs will be rubber.
@@ -1780,19 +1780,19 @@ Okay, well, let me finish.
 Sure.
 
 [01:50:15] Caller 30 (Jay):  
-Let me finish. [passage omitted] And what they should do is not directly attack any of the housing, anywhere where the Freemen are. Do not directly attack their housing because the Freemen are looking for an excuse to, one, either shoot FBI agents or, as people did at Waco, kill the people inside, become martyrs by killing themselves and killing each other inside, and we don't want that to occur. So what I suggest is, from what I've seen on TV, these guys are riding around on horses and whatnot. [passage omitted]
+Let me finish. The harassment team should probably be, and I would think would be put in armored vehicles. And what they should do is not directly attack any of the housing, anywhere where the Freemen are. Do not directly attack their housing because the Freemen are looking for an excuse to, one, either shoot FBI agents or, as people did at Waco, kill the people inside, become martyrs by killing themselves and killing each other inside, and we don't want that to occur. So what I suggest is, from what I've seen on TV, these guys are riding around on horses and whatnot. Do things like drive their horses off. If they have wells outside, disable all their wells, poison them, not- not poison, but put mustard seed in, whatever, make them undrinkable. And every day, set off tear gas at some distance. Like for instance, start off a mile away, get upwind, set off ten tear gas canisters outside. Now you may think that's ineffective, but believe me, at a mile upwind or downwind, you can smell tear gas.
 
 [01:51:25] Art Bell:  
 Oh yes.
 
 [01:51:26] Caller 30 (Jay):  
-[passage omitted] Do nothing directly against the compound where they’re inhabiting it. [passage omitted]
+And every day get closer and closer, but never, never put any tear gas into the- Do nothing directly against the compound where they’re inhabiting it. But believe me, if you set off tear gas every day around that house, those houses, and get closer and closer, they will become very, very uncomfortable, and particularly if you're getting to the point where you could drive around with your armored vehicles and keep them penned up inside.
 
 [01:51:54] Art Bell:  
 Right.
 
 [01:51:55] Caller 30 (Jay):  
-[passage omitted] And I would even consider high-powered searchlights at night...
+With the tear gas, and I would even consider high-powered searchlights at night...
 
 [01:52:02] Art Bell:  
 Mm-hmm.
@@ -2398,7 +2398,7 @@ Well, I have a feeling that they will come flying out real quick when they reali
 Entombed in concrete. God, you guys are cruel.
 
 [02:19:08] Caller 41 (Chris):  
-Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over [passage omitted] just flatten the whole place. This at least would give them an opportunity to come out.
+Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over and drop a fuel-air explosive over it, just flatten the whole place. This at least would give them an opportunity to come out.
 
 [02:19:22] Art Bell:  
 Don't you think a fuel-air explosion would would upset the patriot community?

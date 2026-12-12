@@ -35,7 +35,7 @@ No.
 No, huh? And that's India's bitching about that, and and I suppose in a sense we are too. What What do you really think that the U.S. position in all this is? I I had Richard C. Hoagland on the other night. You know what he said? He said that we have the technology to actually blast those things in the in the in the lift phase and prevent that war essentially from occurring. We we we do you think we do?
 
 [00:06:37] Stephen Quayle:  
-Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. In an intercontinental ballistic missile... We have our different space-based weapons platforms that are operational. But when you're talking about some of the really short-range ballistic missiles, [passage omitted] Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
+Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. In an intercontinental ballistic missile... We have our different space-based weapons platforms that are operational. But when you're talking about some of the really short-range ballistic missiles, I don't think that we have the time because again, seven minutes. Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
 
 [00:08:05] Art Bell:  
 It's a real macabre way to look at all this for sure.
@@ -122,7 +122,7 @@ And then the deal is U.S. Air Force using that that specific computer program. T
 That's what 35 times the size of Hiroshima Nagasaki, right?
 
 [00:14:42] Stephen Quayle:  
-Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. [passage omitted]
+Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. An airburst actually does more damage. The surface burst produces more fallout, and so you know
 
 [00:15:04] Art Bell:  
 I would guess pretty much. How do you kill more people with a surface burst or an airburst?
@@ -131,10 +131,10 @@ I would guess pretty much. How do you kill more people with a surface burst or a
 Probably in in the the density of population, the the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
 
 [00:15:21] Art Bell:  
-Wouldn't it be lower tech to have a surface burst? [passage omitted]
+Wouldn't it be lower tech to have a surface burst? In other words, go off when you hit the ground.
 
 [00:15:26] Stephen Quayle:  
-Oh yeah, [passage omitted] You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
+Oh yeah, and also you could put that in the back of a pickup and get you know somebody to drive it into town. You know, see that's what people forget. The same the same thing with ships. You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
 
 [00:15:43] Art Bell:  
 No, then what about the old mutual assured destruction? And and indeed, a hundred million dead or better-that's mutual assured destruction, suicidal. They are no matter who launches first, they're not going to be able to win and decapitate the other side. The other side is going to be able to react. There's going to be an exchange, and it is utter, absolute suicide. And by the way, I've seen articles saying that after it's all over, the U.S. would have to go in and clean it all up.
@@ -923,13 +923,13 @@ He said counter innocent sucker. He said if it's run perfectly, you pretend to b
 Right?
 
 [01:18:21] Bruce Moen:  
-You go to his place and you steal his, [passage omitted]
+You go to his place and you steal his, and you hope it's something big and heavy like a candlestick.
 
 [01:18:25] Art Bell:  
 Yeah.
 
 [01:18:26] Bruce Moen:  
-Because you're then sitting in your own home waiting for this fellow to come in, and when he comes in, you flip on the lights and reveal that you know he's playing innocent sucker. [passage omitted]
+Because you're then sitting in your own home waiting for this fellow to come in, and when he comes in, you flip on the lights and reveal that you know he's playing innocent sucker. He said then you beat him senseless with a candlestick, drag him out in the street and leave him there, so that he knows it'll leave you alone.
 
 [01:18:40] Art Bell:  
 Well, but how do you kill someone who's already dead?

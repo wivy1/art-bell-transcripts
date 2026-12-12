@@ -1218,16 +1218,16 @@ Yes. Now here's what's interesting, because he did not report the instrument, th
 My God.
 
 [01:55:29] Richard C. Hoagland:  
-The logs that NASA produced claim it had been removed. Now, this is where I'm going to go to a speculation. If you want to destroy a spacecraft on the pad, if you want to create a fire that will kill three men and damage the program and probably cripple it, probably wind up killing the whole Apollo mission, [passage omitted]
+The logs that NASA produced claim it had been removed. Now, this is where I'm going to go to a speculation. If you want to destroy a spacecraft on the pad, if you want to create a fire that will kill three men and damage the program and probably cripple it, probably wind up killing the whole Apollo mission, all you need to do is to put a small pyrotechnic device in that spacecraft.
 
 [01:55:54] Art Bell:  
 That's right.
 
 [01:55:55] Richard C. Hoagland:  
-[passage omitted]
+Masquerading as an instrument that is supposed to be there,
 
 [01:56:01] Art Bell:  
-[passage omitted]
+Or two bare wires with voltage when shorted.
 
 [01:56:05] Richard C. Hoagland:  
 But you would then have to know that he would kick the instrument at the right time. In other words, if it's time, that's where we go back to the celestial clock. This took place according to a precise schedule. Accidents can't happen on a schedule. Art. Now, do you see why I'm so intrigued that Betty Grissom, who knows nothing of our forensic analysis, is independently claiming that these men died and NASA covered up the mechanism of their death?
