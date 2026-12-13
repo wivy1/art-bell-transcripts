@@ -1967,7 +1967,7 @@ Because Dan's perspective is the perspective of an awful lot of people.
 You bet.
 
 [02:39:57] Richard C. Hoagland:  
-And it is killing us. Now, my perspective is different. I don't know whether we're just little furry creatures near a normal star, to quote my dear friend Carl, or whether Carl has gone on to more interesting and wondrous things, and is sitting somewhere wondering when the rest of us are all going to get with the program now. Because you see, that's what this is all about. It's about finding out. Dan has his mind made up. I don't. I am following a yellow brick road,And I'm going to see what is behind the next curve and through the next door and over the next transom, if I can. I don't have an outcome that I'm presupposing or projecting. I want to know.
+And it is killing us. Now, my perspective is different. I don't know whether we're just little furry creatures near a normal star, to quote my dear friend Carl, or whether Carl has gone on to more interesting and wondrous things, and is sitting somewhere wondering when the rest of us are all going to get with the program now. Because you see, that's what this is all about. It's about finding out. Dan has his mind made up. I don't. I am following a yellow brick road, And I'm going to see what is behind the next curve and through the next door and over the next transom, if I can. I don't have an outcome that I'm presupposing or projecting. I want to know.
 
 [02:40:43] Art Bell:  
 Well, you are presupposing though that though you won't tell it, though you can't tell us specifically the method they will use. They will in some way delay the landing of Mars Pathfinder from July 4th to July 20th.

@@ -973,7 +973,7 @@ You know that that's something that really bothered me because you know the time
 Sure,
 
 [00:59:04] Travis Walton:  
-Couldn't have been couldn't have been more than an hour or so at the most, probably less than an hour,In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was this coming to was soon after I was taken on board, or or later on.
+Couldn't have been couldn't have been more than an hour or so at the most, probably less than an hour, In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was this coming to was soon after I was taken on board, or or later on.
 
 [00:59:32] Art Bell:  
 Well, how much? If you have to guess, how much total conscious time can you remember spending in that craft? There were five days in real time that went by. How to you? How much time went by?
@@ -2698,7 +2698,7 @@ That that'd be the thing of nightmare for me.
 Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
-And There've been people that tried to tried to get into,Myself included, but he just doesn't. He's very, very reluctant.
+And There've been people that tried to tried to get into, Myself included, but he just doesn't. He's very, very reluctant.
 
 [02:57:04] Travis Walton:  
 You know, everything that's happened to me-the the the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
@@ -2862,7 +2862,7 @@ Best of Coast to Coast AM with Art Bell, from 1995 and 1996, it's the best of th
 All right, back. Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
 
 [03:09:32] Travis Walton:  
-Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed,People would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean that that he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them in taking off and getting away like that. They they did the only intelligent thing.
+Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed, People would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean that that he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them in taking off and getting away like that. They they did the only intelligent thing.
 
 [03:10:20] Art Bell:  
 Okay.

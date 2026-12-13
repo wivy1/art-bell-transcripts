@@ -301,8 +301,14 @@ The metal. Did Billy Meier hand you this stuff personally?
 [00:31:04] Lee Elders:  
 Yes, he did.
 
+[00:31:04] Brit Elders:  
+Yes, he did.
+
+[00:31:05] Art Bell:  
+He did.
+
 [00:31:05] Lee Elders:  
-Yes, he did. He personally did. He went into the barn, he pulled out an old brown-looking type box, very old. He brought it in. Present with us was Colonel Wendelle Stevens, retired Air Force.
+He personally did. He went into the barn, he pulled out an old brown-looking type box, very old. He brought it in. Present with us was Colonel Wendelle Stevens, retired Air Force.
 
 [00:31:20] Art Bell:  
 Right.
@@ -734,7 +740,7 @@ So my brain kept working on this concept. You know, not only is the sun too brig
 Oh yeah, you don't you don't look at the sun.
 
 [01:14:30] John Bro Wilkie:  
-No way. And the logic of this scheme intensified in my analysis. It seemed simple yet sinister because all that would be required for a special craft to achieve this type of alignment would be a computation of a few measurements and the ability to hover in formation. So my problem was if he's in Antelope Valley and I'm in, you know, Rosita here, which is where it all began. Actually, not Van Nuys.We wouldn't be at the same angle. If they were lining up to hide from him, then I would catch them out of direct alignment.
+No way. And the logic of this scheme intensified in my analysis. It seemed simple yet sinister because all that would be required for a special craft to achieve this type of alignment would be a computation of a few measurements and the ability to hover in formation. So my problem was if he's in Antelope Valley and I'm in, you know, Rosita here, which is where it all began. Actually, not Van Nuys. We wouldn't be at the same angle. If they were lining up to hide from him, then I would catch them out of direct alignment.
 
 [01:15:06] Art Bell:  
 Makes sense. Yes.

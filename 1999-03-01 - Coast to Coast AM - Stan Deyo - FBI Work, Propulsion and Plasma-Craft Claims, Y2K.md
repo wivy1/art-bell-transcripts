@@ -1129,7 +1129,7 @@ Oh, Nevil Shute, yes.
 Yeah, I think it was Australia that was the last to go, wasn't it?
 
 [02:05:53] Stan Deyo:  
-That's right. It's a nuclear war and the spread of the toxins, the radioactive toxins that killed northern hemisphere. The combatants took its time getting down to Australia, and the people here kind of took on a M*A*S*H attitude. You know, the series M*A*S*H where they had fun and did the things they always wanted to do on their way to dying. They thought, well, if we're going to go, we might as well ignore the fact and have fun. So they did, and I think it was a very prophetic book in some respects.
+That's right. It's a nuclear war and the spread of the toxins, the radioactive toxins that killed northern hemisphere. The combatants took its time getting down to Australia, and the people here kind of took on a M\*A\*S\*H attitude. You know, the series M\*A\*S\*H where they had fun and did the things they always wanted to do on their way to dying. They thought, well, if we're going to go, we might as well ignore the fact and have fun. So they did, and I think it was a very prophetic book in some respects.
 
 [02:06:26] Art Bell:  
 Ah, the book was incredible. I'm trying to get a copy of it. First-time caller line. You're on the air with Stan Deyo. Hi.

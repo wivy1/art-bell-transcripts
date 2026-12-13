@@ -151,7 +151,7 @@ I don't know. Maybe.
 I mean, Alexander. What does he have to say? I mean, I look at him as a country performer, country singer. I mean, Buchanan. We can't trust him. Dole is. I mean, you've heard all the negatives against Dole. Forbes is the most positive. I mean, Colin Powell doesn't want to run. Forbes is the outsider.
 
 [00:27:45] Art Bell:  
-Yeah, I guess. But it's kind of like reaching into a basket of fruit and selecting the one piece of fruit that's only about half rotten. Thank you very much for the call, sir. I'm sorry I don't mean to sound so down about it, but it is a little bit that way. I really sort of don't like the field. There, I've said it. I don't like the field of candidates. I don't specifically, actively dislike any of them. They all have their points, but none of them to me stand out as a heartthrob. Does that make sense to you? Nobody starts my heart beating faster.I don't quite embrace anybody, and I'm not quite pleased with the field. And I've been thinking about that, and so then maybe something will happen. Maybe there will be a brokered convention, and Mister Wright for America, that is, will walk in. Who knows? Some days, who cares? A wildcard line. You're on the air. Hello.
+Yeah, I guess. But it's kind of like reaching into a basket of fruit and selecting the one piece of fruit that's only about half rotten. Thank you very much for the call, sir. I'm sorry I don't mean to sound so down about it, but it is a little bit that way. I really sort of don't like the field. There, I've said it. I don't like the field of candidates. I don't specifically, actively dislike any of them. They all have their points, but none of them to me stand out as a heartthrob. Does that make sense to you? Nobody starts my heart beating faster. I don't quite embrace anybody, and I'm not quite pleased with the field. And I've been thinking about that, and so then maybe something will happen. Maybe there will be a brokered convention, and Mister Wright for America, that is, will walk in. Who knows? Some days, who cares? A wildcard line. You're on the air. Hello.
 
 [00:29:16] Caller 3:  
 Hello from a drive that called KABC.
@@ -690,7 +690,7 @@ Well, no. All I'm saying is that I think that it would be awful hard for us to a
 We could do that. How do you know? Until until we try such a thing, how do you know?
 
 [00:55:14] Caller 12:  
-We we really don't know, and and we really could do except that that it would be. Would you accept the responsibility of that we just eliminated a dictator by doing that? Yeah, I mean, would it be? Would you wake up in the morning feeling good that we did it?Is all I'm saying.
+We we really don't know, and and we really could do except that that it would be. Would you accept the responsibility of that we just eliminated a dictator by doing that? Yeah, I mean, would it be? Would you wake up in the morning feeling good that we did it? Is all I'm saying.
 
 [00:55:30] Art Bell:  
 Well, yeah, I could do it.
@@ -1987,7 +1987,7 @@ No, I have more disagreements with Harry than I do Pat. Oh my! No, I'm not a rad
 Yeah.
 
 [02:11:07] Art Bell:  
-But I'm not. Somehow, for me, thank you very much. As a Ross Perot supporter at at one time,I don't translate that support to Pat Buchanan. I don't know why, because Buchanan was supposed to pick up a lot of support from Perot people, and I was at one time a Perot person. God, I thrashed it out. That that killed me. That election killed me in more ways than one. I thought about that every night for the longest time and agonized over how I was going to vote. And I'm sure it'll come to that again. But you know, there's a lot of time between now and election day, and I don't know about you, but I can't stand the possibility of being able to talk about nothing else between now and election day. And I'm not going to let it happen. It's like tonight. It's like I had it right up to here with politics, and all of a sudden I needed a break. And I made again tomorrow night. Maybe even the next night. I don't know. Well, the next night I'll be off. West of the Rockies, you're on the air. Hello.
+But I'm not. Somehow, for me, thank you very much. As a Ross Perot supporter at at one time, I don't translate that support to Pat Buchanan. I don't know why, because Buchanan was supposed to pick up a lot of support from Perot people, and I was at one time a Perot person. God, I thrashed it out. That that killed me. That election killed me in more ways than one. I thought about that every night for the longest time and agonized over how I was going to vote. And I'm sure it'll come to that again. But you know, there's a lot of time between now and election day, and I don't know about you, but I can't stand the possibility of being able to talk about nothing else between now and election day. And I'm not going to let it happen. It's like tonight. It's like I had it right up to here with politics, and all of a sudden I needed a break. And I made again tomorrow night. Maybe even the next night. I don't know. Well, the next night I'll be off. West of the Rockies, you're on the air. Hello.
 
 [02:12:19] Caller 30 (Reggie):  
 Ah, good morning, Art. Good morning to you. This is Reggie. I'm calling from the San Francisco Bay Area.

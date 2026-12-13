@@ -1186,7 +1186,7 @@ So I I agree. So I don't know how we're going to come out of this.
 I I I don't know. I was I was born in ' 62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:08] Art Bell:  
-There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war.Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You really enjoy this. It takes you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
+There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You really enjoy this. It takes you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
 
 [01:26:12] Caller 6:  
 Hello.
@@ -1252,7 +1252,7 @@ Good for you. So
 You have a good vacation when he when he's on and enjoy it.
 
 [01:27:25] Art Bell:  
-Thank you very much. Yeah, we're looking forward to that-an actual vacation where we're not incapacitated in some manner or another. Real vacation, and this this time it's not going to be a. You know, maybe we can prevent. Now, of course, every time I go on have gone on vacation in years past,Something awful has happened, but you see, I've always, I've always flown. You know, my wife and I love Paris, France, and you know, it's very romantic. And so, I, I fly her to Paris when I get the chance. And under ordinary circumstances, by God, I'd fly her to Paris, and we'd sit on the Seine, and you know, eat bread and drink wine, and catch up on each other because we live very busy lives. But not this time. You know, something's changed since nine eleven, and I don't know. It just, it feels better staying domestic. So that's, I'm going to stay pretty close to home. I mean, we're going to take a few trips in the. The giant mobile out there, but but we're going to stay close to home. And and it's just a feeling I have, and I think it's shared by a lot of Americans right now. You know, people are flying. I note for business reasons. Certainly, they're still flying for business reasons, and they're flying when they have to for family reasons. You know, important reasons. I understand that when you go coast to coast, you got to fly. Take five six days to drive it, and you'll be tired when you get there. Otherwise, so gotta fly. But what people are not doing is a whole lot of optional flying. You know, enjoyment flying. You know, let's let's just take off and and go down Mexico for the weekend or something like that. that sort of thing, isn't happening as much since nine eleven. And I feel it too. West of the Rockies, you're on the air. Hello.
+Thank you very much. Yeah, we're looking forward to that-an actual vacation where we're not incapacitated in some manner or another. Real vacation, and this this time it's not going to be a. You know, maybe we can prevent. Now, of course, every time I go on have gone on vacation in years past, Something awful has happened, but you see, I've always, I've always flown. You know, my wife and I love Paris, France, and you know, it's very romantic. And so, I, I fly her to Paris when I get the chance. And under ordinary circumstances, by God, I'd fly her to Paris, and we'd sit on the Seine, and you know, eat bread and drink wine, and catch up on each other because we live very busy lives. But not this time. You know, something's changed since nine eleven, and I don't know. It just, it feels better staying domestic. So that's, I'm going to stay pretty close to home. I mean, we're going to take a few trips in the. The giant mobile out there, but but we're going to stay close to home. And and it's just a feeling I have, and I think it's shared by a lot of Americans right now. You know, people are flying. I note for business reasons. Certainly, they're still flying for business reasons, and they're flying when they have to for family reasons. You know, important reasons. I understand that when you go coast to coast, you got to fly. Take five six days to drive it, and you'll be tired when you get there. Otherwise, so gotta fly. But what people are not doing is a whole lot of optional flying. You know, enjoyment flying. You know, let's let's just take off and and go down Mexico for the weekend or something like that. that sort of thing, isn't happening as much since nine eleven. And I feel it too. West of the Rockies, you're on the air. Hello.
 
 [01:29:24] Caller 7 (John):  
 Hello, Mr. Bell.
@@ -1315,7 +1315,7 @@ When that whole thing went down. It was a horrible time, but you know, I I've li
 Then you know they go across the whole spectrum.
 
 [01:31:18] Caller 7 (John):  
-Yeah, it's I I've listened to the whole cross section, and I I have to say that one thing, and I don't know whether it's a self comforting theory,But I really come to at least one conclusion after listening to you after all these years, and that is that there is definitely powers out there that you know obviously we can't explain. But I believe that there's, albeit creatures or another race or something along those lines.
+Yeah, it's I I've listened to the whole cross section, and I I have to say that one thing, and I don't know whether it's a self comforting theory, But I really come to at least one conclusion after listening to you after all these years, and that is that there is definitely powers out there that you know obviously we can't explain. But I believe that there's, albeit creatures or another race or something along those lines.
 
 [01:31:49] Art Bell:  
 Or as the one caller a little while ago said, even if it's us collectively,
@@ -2028,7 +2028,7 @@ But the altitude differential.
 Is it makes a little barometric pressure difference? I agree with you, but it's pretty small.
 
 [02:08:07] Caller 18 (Gary):  
-Is just the ambient that they need. Well, when they and when they take out all the air pressure on the top,It will then, so to speak, open up the hatch.
+Is just the ambient that they need. Well, when they and when they take out all the air pressure on the top, It will then, so to speak, open up the hatch.
 
 [02:08:18] Art Bell:  
 Right. The
@@ -2214,7 +2214,7 @@ But she's-I don't know if it's something I'd like to find out if any other peopl
 You got it. That all of that is part of what's said about reincarnation. It's absolutely fascinating, and that's a fascinating story, isn't it? What would you do as a parent if you heard all that? What would you do?
 
 [02:19:50] Art Bell:  
-Good morning, everybody. Friday night, Saturday morning. We're getting ready for the big winds to blow around here, and kind of hoping they don't. But it could be an eventful day. In a moment, we'll be back and continue pushing into the night with who knows what.As promised, now back into the darkness. For first-time caller line, your turn. I think you're on the air. Hello.
+Good morning, everybody. Friday night, Saturday morning. We're getting ready for the big winds to blow around here, and kind of hoping they don't. But it could be an eventful day. In a moment, we'll be back and continue pushing into the night with who knows what. As promised, now back into the darkness. For first-time caller line, your turn. I think you're on the air. Hello.
 
 [02:20:36] Caller 22:  
 Yes. Good morning, Art. How you doing this morning?

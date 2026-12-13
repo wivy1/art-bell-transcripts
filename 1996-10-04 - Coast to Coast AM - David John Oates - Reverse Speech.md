@@ -559,7 +559,7 @@ Wait. We are at the top of the hour, so let us hold this one for the audience th
 This is the CBC Radio Network.
 
 [00:39:09] Art Bell:  
-Whatever you're doing right now, I suggest you put it aside, turn the volume on the radio up, and concentrate. Because I assure you, this will blow your mind. My guest is David John Oates. He, for many years, has been developing a technology. Actually, it's a technology called reverse speech. Now, when you speak forward, you say whatever you say. But on occasion,There is what's called reverse speech, and briefly put, if you are telling the truth, a reverse speech clip will affirm that truth. You'll hear it. If you're lying, if you're lying, that will be told in reverse speech. It is eerie. It is strange. It even begins before you can talk in a forward direction. You're going to hear more examples of it coming up shortly. I know some affiliates have just joined the network at this hour, so we'll give you sort of a little catch up and then move forward. Now, you played a series of child's of children, your your own children, and I guess others.
+Whatever you're doing right now, I suggest you put it aside, turn the volume on the radio up, and concentrate. Because I assure you, this will blow your mind. My guest is David John Oates. He, for many years, has been developing a technology. Actually, it's a technology called reverse speech. Now, when you speak forward, you say whatever you say. But on occasion, There is what's called reverse speech, and briefly put, if you are telling the truth, a reverse speech clip will affirm that truth. You'll hear it. If you're lying, if you're lying, that will be told in reverse speech. It is eerie. It is strange. It even begins before you can talk in a forward direction. You're going to hear more examples of it coming up shortly. I know some affiliates have just joined the network at this hour, so we'll give you sort of a little catch up and then move forward. Now, you played a series of child's of children, your your own children, and I guess others.
 
 [00:40:52] David John Oates:  
 Yeah, they were others as well.
@@ -1636,22 +1636,16 @@ I'm selling your grief.
 All right. Let her rip.
 
 [01:22:25] David John Oates:  
-Exactly what TV evangelists
+Exactly what TV evangelists do.
 
 [01:22:27] Art Bell:  
-Do. All right. Well.
+All right. Well.
 
-[01:22:30] David John Oates:  
-Unsailing, Oogie. Unsailing, Oogie.
+[01:22:30] Robert Tilton (reversed recording):  
+Unsailing, Oogie. Unsailing, Oogie. Unsailing, Oogie.
 
-[01:22:31] Robert Tilton (reversed recording):  
-Unsailing, Oogie. [Unclear.]
-
-[01:22:37] Art Bell:  
-There
-
-[01:22:38] David John Oates:  
-We go.
+[01:22:37] David John Oates:  
+There we go.
 
 [01:22:39] Art Bell:  
 Oh my.

@@ -1249,55 +1249,61 @@ I'm sure.
 [01:38:18] Art Bell:  
 Thank you very much for the call. West of the Rockies, you're on the air. Good morning.
 
-[01:38:23] Caller 20 (Clyde and Grandpa):  
-Good morning. Hi. Art, this is Clyde and Grandpa.
+[01:38:23] Caller 20 (Clyde):  
+Morning.
+
+[01:38:24] Art Bell:  
+Hi.
+
+[01:38:25] Caller 20 (Clyde):  
+Art, this is Clyde in Grants Pass.
 
 [01:38:28] Art Bell:  
 Hello.
 
-[01:38:31] Caller 20 (Clyde and Grandpa):  
+[01:38:31] Caller 20 (Clyde):  
 I agree with the decaf part. He looked really good on decaf. Bob, he, heck, the decaf. Let's try some hot cocoa.
 
 [01:38:40] Art Bell:  
 Mm.
 
-[01:38:41] Caller 20 (Clyde and Grandpa):  
+[01:38:41] Caller 20 (Clyde):  
 Sweeten his disposition.
 
 [01:38:43] Art Bell:  
 Mm. I kind of liked Bob Dole when he was at his grumpiest, nastiest best, and he has decided instead to be a sort of a new, warm, fuzzy Bob Dole. Fuzzy is the key phrase here.
 
-[01:38:56] Caller 20 (Clyde and Grandpa):  
+[01:38:56] Caller 20 (Clyde):  
 I like the old type better.
 
 [01:38:58] Art Bell:  
 Yeah, me too. Me too. He might have been viewed as mean spirited, but at least the guy would have given Clinton a run for his money.
 
-[01:39:08] Caller 20 (Clyde and Grandpa):  
+[01:39:08] Caller 20 (Clyde):  
 Yeah. Getting off Bob for a minute. The chupacabra.
 
 [01:39:12] Art Bell:  
 Yes.
 
-[01:39:13] Caller 20 (Clyde and Grandpa):  
+[01:39:13] Caller 20 (Clyde):  
 You said that there was a sighting in Oregon.
 
 [01:39:15] Art Bell:  
 Yes.
 
-[01:39:16] Caller 20 (Clyde and Grandpa):  
+[01:39:16] Caller 20 (Clyde):  
 Where at?
 
 [01:39:17] Art Bell:  
 I'm sorry, I don't know.
 
-[01:39:19] Caller 20 (Clyde and Grandpa):  
+[01:39:19] Caller 20 (Clyde):  
 Okay.
 
 [01:39:19] Art Bell:  
 It didn't say.
 
-[01:39:20] Caller 20 (Clyde and Grandpa):  
+[01:39:20] Caller 20 (Clyde):  
 All righty. Well. Have a good one then, sir.
 
 [01:39:25] Art Bell:  

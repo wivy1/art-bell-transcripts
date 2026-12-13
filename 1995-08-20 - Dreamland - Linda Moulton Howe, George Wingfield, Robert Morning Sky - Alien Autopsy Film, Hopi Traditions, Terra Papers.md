@@ -1162,11 +1162,8 @@ Well, the taste is certainly strong in my mouth. Hold on, just one moment, Rober
 [02:04:46] Unknown Speaker 6:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
-[02:04:50] Unknown Speaker 7:  
-[unclear: Amendment].
-
-[02:04:51] Art Bell:  
-I wish I didn't have to hear all this baloney, but I hope you get something out of this program, and I'm glad you called.
+[02:04:50] Art Bell:  
+Amendment. I wish I didn't have to hear all this baloney, but I hope you get something out of this program, and I'm glad you called.
 
 [02:04:58] Caller 16:  
 Can I ask you one more thing?

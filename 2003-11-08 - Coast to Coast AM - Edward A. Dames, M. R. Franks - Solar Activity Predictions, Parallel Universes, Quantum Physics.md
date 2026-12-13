@@ -1840,37 +1840,37 @@ Long, long ago, we're going back thirty some years, but I worked for Jim Garriso
 [02:42:06] Art Bell:  
 Well, I'm going to do some research on that, and maybe you can help me with that. I would love to have any documentation of that you might have at all. First-time caller line, you're on the air with Professor Franks. Hello.
 
-[02:42:18] Caller 8 (Kevin Isabell):  
+[02:42:18] Caller 8 (Kevin):  
 Hello.
 
 [02:42:19] Art Bell:  
 Yes. Hi.
 
-[02:42:19] Caller 8 (Kevin Isabell):  
-Yes. Hi. This is Kevin Isabell. I wanted to address something about consciousness passing through the frozen tableau of the universe.
+[02:42:19] Caller 8 (Kevin):  
+Yes. Hi. This is Kevin in Sebastopol. I wanted to address something about consciousness passing through the frozen tableau of the universe.
 
 [02:42:30] Art Bell:  
 Okay.
 
-[02:42:31] Caller 8 (Kevin Isabell):  
+[02:42:31] Caller 8 (Kevin):  
 It's actually written about quite eloquently in E. J. Gold's book, Life in the Labyrinth. Are you familiar with Mr. Gold's work?
 
 [02:42:39] M. R. Franks:  
 No, I'm familiar with Borges's book out of the 1930s, okay, but not with the book you refer to, Jorge Luis. That's spelled with a J. Jorge Luis Borges wrote a book back in the 1930s called *Ficciones*. He was, I believe, an Argentinian or a Brazilian, and it has all of this in it. Borges,
 
-[02:43:12] Caller 8 (Kevin Isabell):  
+[02:43:12] Caller 8 (Kevin):  
 Borges, Jorge. Okay,
 
 [02:43:14] M. R. Franks:  
 Forgive my Spanish.
 
-[02:43:16] Caller 8 (Kevin Isabell):  
+[02:43:16] Caller 8 (Kevin):  
 Yes, he's written a lot about parallel universes and alternate alternative realities, sort of the predecessor to Philip K. Dick. Okay, what I'm in I think it's the Life and the Labyrinth. There's a chapter called "Invocation of the Absolute" that talks about the timeless, spaceless state with no qualities, being the absolute, which we can't imagine, right? Because we can't imagine anything that doesn't have, you know, physical coordinates, right? Sure. So nothingness, basically, the clear and shining void, which is the same thing that the Buddhists refer to as nirvana or whatever. So out of the nothingness, almost as a gag reflex to nothingness, there is the creation, the universe, right? And I've often I've heard it referred to as, and this is a weird concept, as God's dead lover.
 
 [02:44:21] M. R. Franks:  
 Oh, I've never heard that.
 
-[02:44:24] Caller 8 (Kevin Isabell):  
+[02:44:24] Caller 8 (Kevin):  
 No, it's actually in some ancient like Persian poetry, mystical poetry.
 
 [02:44:30] M. R. Franks:  

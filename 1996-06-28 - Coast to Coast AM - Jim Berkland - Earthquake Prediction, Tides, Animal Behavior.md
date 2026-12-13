@@ -107,7 +107,7 @@ And so, you know.
 But I mean, you went to the press, or what? How did you get the information?
 
 [00:09:41] Jim Berkland:  
-Well, in most cases, the press came to me. In this case,Things were piling up to such a degree I had to get the word out because I felt that people needed to be informed. Just like if you saw some funnel clouds beginning to drop.
+Well, in most cases, the press came to me. In this case, Things were piling up to such a degree I had to get the word out because I felt that people needed to be informed. Just like if you saw some funnel clouds beginning to drop.
 
 [00:09:53] Art Bell:  
 Yes.

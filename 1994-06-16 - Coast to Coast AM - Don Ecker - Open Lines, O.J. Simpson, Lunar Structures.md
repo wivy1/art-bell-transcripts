@@ -1253,7 +1253,13 @@ They tend to be not like us.
 What did your wife think?
 
 [01:09:18] Art Bell:  
-She hasn't had a chance to see it yet. [unclear: Oh, Don.] I've got it on tape, though. She'll see it. It's, it's very good point.
+She hasn't had a chance to see it yet.
+
+[01:09:20] Caller 17 (Coyote):  
+Oh, darn.
+
+[01:09:21] Art Bell:  
+I've got it on tape, though. She'll see it. It's, it's very good point.
 
 [01:09:23] Caller 17 (Coyote):  
 You know, I, I, I agree with you. You know, the woman's point of view is, is incredibly insightful.
@@ -1342,7 +1348,7 @@ Oh, how are you, Mr. Bell?
 Just fine.
 
 [01:12:16] Caller 19 (Jeremiah):  
-This is Jeremiah Greeley.
+This is Jeremiah in Greeley.
 
 [01:12:17] Art Bell:  
 Yes, Jeremiah. No, no, nothing new on evolution to report to you.
@@ -1439,6 +1445,9 @@ That it's on a three-dimensional view, it's nothing more than a mountain.
 
 [01:14:14] Art Bell:  
 I've seen it.
+
+[01:14:15] Caller 19 (Jeremiah):  
+Hmm?
 
 [01:14:16] Art Bell:  
 I've seen it.
@@ -2538,7 +2547,13 @@ And do you-
 Think you're more important than the country?
 
 [02:03:28] Caller 30:  
-More important than the country? Can you imagine someone asking him that as he was zeroing in on Reagan or Bush on Iran-Contra or something? If someone told Sam, "Why?" [unclear: I think in Sam], the president's a busy man.
+More important than the country? Can you imagine someone asking him that as he was zeroing in on Reagan or Bush on Iran-Contra or something? If someone told Sam, "Hey-"
+
+[02:03:39] Art Bell:  
+Well, I, I think in Sam-
+
+[02:03:39] Caller 30:  
+The president's a busy man.
 
 [02:03:41] Art Bell:  
 I know. I think in Sam's case, he'd probably have to pause and ponder the question carefully, and you never know what you might get for an answer.
@@ -2550,7 +2565,13 @@ No, I agree with your analysis. Though she came- she came across well, and to me
 Yes.
 
 [02:04:01] Caller 30:  
-She was saying, "Can you believe? I mean, if in fact I had cooperated with the governor in his suite, do you really think I would have needed afterwards to talk to him on the way downstairs, saying, 'Hey, does the governor have a girlfriend? If not, I'd be-'" Why would she need him at all? [unclear: She's been cooperative up there in the governor.]
+She was saying, "Can you believe? I mean, if in fact I had cooperated with the governor in his suite, do you really think I would have needed afterwards to talk to him on the way downstairs, saying, 'Hey, does the governor have a girlfriend? If not, I'd be-'" Why would she need him at all?
+
+[02:04:20] Art Bell:  
+And so-
+
+[02:04:20] Caller 30:  
+If she's been cooperative up there in the governor's suite-
 
 [02:04:22] Art Bell:  
 Sir, can you hold on? Can you hold on? Can you hold on? Yeah. All right, then hold on. We'll come back to you, all of you.

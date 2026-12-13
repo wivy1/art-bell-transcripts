@@ -1664,7 +1664,7 @@ No, I haven't.
 Okay. Normally, they deal with things like skateboarding and rock groups and that sort of stuff. For those two days, twelve days before nine eleven, they had a very strong focus, two parter, on Osama bin Laden, the Al Qaeda terrorist network, the oppressive nature of the Taliban, and the inevitability of coming Al Qaeda terrorist attacks against targets within the United States.
 
 [02:40:04] Caller 10 (Mark):  
-Now, my question that I'm trying to form here, obviously, I mean, see, I was asked to record this and play this for six consecutive social studies classes, and I kept thinking, now, why are they showing this to these kids? This is terrible. This is depressing. This is awful. You know. Of course, twelve days later, I knew why. Now, my question is, if it was found with no question, the members, and by the way, they did interview people in the agency,And the spokesman said, " Yes, this is inevitable. This is coming. We've got to, you know, be prepared for this. If you can get a copy of that, and please watch that with an agent's eye, see what that tells you about what was really known."
+Now, my question that I'm trying to form here, obviously, I mean, see, I was asked to record this and play this for six consecutive social studies classes, and I kept thinking, now, why are they showing this to these kids? This is terrible. This is depressing. This is awful. You know. Of course, twelve days later, I knew why. Now, my question is, if it was found with no question, the members, and by the way, they did interview people in the agency, And the spokesman said, " Yes, this is inevitable. This is coming. We've got to, you know, be prepared for this. If you can get a copy of that, and please watch that with an agent's eye, see what that tells you about what was really known."
 
 [02:40:42] Art Bell:  
 Your point. So your point is, they knew everything. They knew it was coming, and and
@@ -1784,7 +1784,7 @@ You know, good point. I figured you were coming at at me with that one. I was ve
 I overachieved.
 
 [02:49:28] Candice DeLong:  
-Little,Yeah, little too much on this one. Maybe this might be the public relations nightmare I've heard about. He eventually admitted it on these tapes, where he talks about the glory of the buildings falling down and how he never expected them to do that. We only expected, I only expected, quote, I only expected the the upper floors above the airplane.
+Little, Yeah, little too much on this one. Maybe this might be the public relations nightmare I've heard about. He eventually admitted it on these tapes, where he talks about the glory of the buildings falling down and how he never expected them to do that. We only expected, I only expected, quote, I only expected the the upper floors above the airplane.
 
 [02:49:52] Art Bell:  
 Yes,

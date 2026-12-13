@@ -496,7 +496,7 @@ And third item is those UFO pieces that were sent to you.
 Okay. Well, before we get to that, you're right. It would have that effect if you pull it out of the hands of the churches. It puts the responsibility where right back with the government.
 
 [00:42:35] Caller 8 (Scott):  
-Oh yes. Yes. Remember, the thing is that for everybody to remember is that prior to the advent of intense socialism and liberalism,Churches and private charities were the organizations that took care of people.
+Oh yes. Yes. Remember, the thing is that for everybody to remember is that prior to the advent of intense socialism and liberalism, Churches and private charities were the organizations that took care of people.
 
 [00:42:51] Art Bell:  
 A thousand points of light.
@@ -2199,7 +2199,7 @@ I I thought by the way that Buchanan did just the right thing with regard to Was
 You know, Art. You know, I can't. You know, I've invested a lot of money with Pat. I'm not going to. I'm going to do what he says. You know, but I'm going to wait to hear what he has to say. And if he doesn't support Dole, I'm not going to support Dole.
 
 [01:58:09] Art Bell:  
-All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I, I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries,And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First time caller line, you're on the air. Hi.
+All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I, I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries, And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First time caller line, you're on the air. Hi.
 
 [01:59:52] Caller 36 (Art):  
 Hi. This is Art.
@@ -2616,7 +2616,7 @@ No. Oh, I. Oh, you listen on the computer there.
 Yeah, I don't have any other choice.
 
 [02:17:47] Art Bell:  
-Oh well, I'm. I'm at least that is a choice. At least we come to New Zealand on on in some way. That's better than no way. All right, my friend. Thank you. Look,Again, going back to I, you know, I don't want to be a politician. I don't want to be a politician. Wouldn't want to be a politician. If I wanted to be doing that, that's what I would be doing. I really, truly, honestly enjoy what I'm doing, and there is no way that I think my tenure as a talk show host, something I I do know how to do marginally, would qualify me to be a politician. Ah, to run this country's affairs. I'm not saying I couldn't do it. I think I could make rational decisions, but I'm not qualified,And there are certain things that that you've got to be a good at to be a good politician. You've got to be, I guess, I qualify in one way. I, you know, I have a way with words at times, but again, that doesn't cross into my making good, solid decisions, national security type decisions, foreign policy type decisions. I don't understand the power structure. And yes, ladies and gentlemen, you've got to understand the power structure. You've got to understand how to get things done, and that only comes from long experience as a politician. Did you know that? The ones who have been most effective have known how to manipulate the system, so when they make decisions, they stick. East of the Rockies, you're on the air. Hi.
+Oh well, I'm. I'm at least that is a choice. At least we come to New Zealand on on in some way. That's better than no way. All right, my friend. Thank you. Look, Again, going back to I, you know, I don't want to be a politician. I don't want to be a politician. Wouldn't want to be a politician. If I wanted to be doing that, that's what I would be doing. I really, truly, honestly enjoy what I'm doing, and there is no way that I think my tenure as a talk show host, something I I do know how to do marginally, would qualify me to be a politician. Ah, to run this country's affairs. I'm not saying I couldn't do it. I think I could make rational decisions, but I'm not qualified, And there are certain things that that you've got to be a good at to be a good politician. You've got to be, I guess, I qualify in one way. I, you know, I have a way with words at times, but again, that doesn't cross into my making good, solid decisions, national security type decisions, foreign policy type decisions. I don't understand the power structure. And yes, ladies and gentlemen, you've got to understand the power structure. You've got to understand how to get things done, and that only comes from long experience as a politician. Did you know that? The ones who have been most effective have known how to manipulate the system, so when they make decisions, they stick. East of the Rockies, you're on the air. Hi.
 
 [02:19:42] Caller 42:  
 Hello, Art.
@@ -2958,7 +2958,7 @@ No.
 But these people are serious, and you know it's just kind of hard to know what to believe.
 
 [02:33:36] Art Bell:  
-It is indeed. I appreciate your call. In the first hour of the program, we had a call from Steve in Utah,Who has two children in the Freeman compound? I have Steve's number, and we're going to try. He's a well. He's a truck driver, and he's. We're going to try to get hold of him and get him on the program. Get him on a better telephone than he had, and get him on the phone. Talk to him a little bit about the Freeman. Wildcard line, you're on the air. Hello.
+It is indeed. I appreciate your call. In the first hour of the program, we had a call from Steve in Utah, Who has two children in the Freeman compound? I have Steve's number, and we're going to try. He's a well. He's a truck driver, and he's. We're going to try to get hold of him and get him on the program. Get him on a better telephone than he had, and get him on the phone. Talk to him a little bit about the Freeman. Wildcard line, you're on the air. Hello.
 
 [02:34:07] Caller 47:  
 Hi, Art. How are you?
@@ -3318,7 +3318,7 @@ Central. Okay, well, it's two hours. So it's already after five o'clock there, a
 I do have a digital dish.
 
 [02:53:14] Art Bell:  
-Oh,Digital, huh? Well, there'll be some news coming on that soon, but I can't give it out right now. So for now, there is no hope.
+Oh, Digital, huh? Well, there'll be some news coming on that soon, but I can't give it out right now. So for now, there is no hope.
 
 [02:53:25] Caller 51:  
 Okay. Oh well. I'll just have to live with the five hours.

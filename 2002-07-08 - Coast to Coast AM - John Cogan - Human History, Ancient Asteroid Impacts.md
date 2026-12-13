@@ -1726,7 +1726,7 @@ Yeah, hi. This is Robert in Northern California, I guess, all Northern Bay Area,
 Seattle would be 1000.
 
 [02:26:40] Caller 15 (Robert):  
-I got one one eight eight on my CC, but God bless Coast to Coast and God bless C. Crane for all the incredible stuff they have, including their spread spectrums. Listen, I cruised across there in 1976. a 42 foot twin diesel Grand Banks 42 actually, and you know we had the radar and everything, so I was able to see the coastline and went from St. Thomas to Coro,sa, Venezuela instead of Jamaica because we had a thousand mile range. Anyway, I can definitely see that, but the reason I called, I'm totally jazzed that I got through. On TLC or Discovery, I saw a listened to a documentary of a gentleman that had a theory about the Great Flood and the ripping apart of the crust, and I think it was triggered by an asteroid that it ripped literally all the way around the planet, and that we had so much subterranean water plus high oceans that it blew into the beyond the atmosphere into outer space, and has come back as identifiable DNA samples of microbes that originated only on the Earth and in meteorites, and it was such an outlandish, far flung theory that it blew me away. And it's so similar to yours, and it could be actually connected in a cyclical means. Or I just wondered if you heard anything about that, John. I'm sorry, I don't didn't write down the name, but it was quite recently.
+I got one one eight eight on my CC, but God bless Coast to Coast and God bless C. Crane for all the incredible stuff they have, including their spread spectrums. Listen, I cruised across there in 1976. a 42 foot twin diesel Grand Banks 42 actually, and you know we had the radar and everything, so I was able to see the coastline and went from St. Thomas to Curaçao, Venezuela instead of Jamaica because we had a thousand mile range. Anyway, I can definitely see that, but the reason I called, I'm totally jazzed that I got through. On TLC or Discovery, I saw a listened to a documentary of a gentleman that had a theory about the Great Flood and the ripping apart of the crust, and I think it was triggered by an asteroid that it ripped literally all the way around the planet, and that we had so much subterranean water plus high oceans that it blew into the beyond the atmosphere into outer space, and has come back as identifiable DNA samples of microbes that originated only on the Earth and in meteorites, and it was such an outlandish, far flung theory that it blew me away. And it's so similar to yours, and it could be actually connected in a cyclical means. Or I just wondered if you heard anything about that, John. I'm sorry, I don't didn't write down the name, but it was quite recently.
 
 [02:28:30] Art Bell:  
 Thank you, Robert.
@@ -1885,7 +1885,7 @@ Okay. Number one: How do we know for sure, despite seeing pictures from space an
 Yeah. Okay.
 
 [02:41:13] Caller 18 (Craig):  
-Number two:How do we know for certain that this existence that we all reside in is actually being alive? What I'm saying.
+Number two: How do we know for certain that this existence that we all reside in is actually being alive? What I'm saying.
 
 [02:41:24] Art Bell:  
 Yes, yes.

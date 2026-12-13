@@ -645,27 +645,27 @@ Oh, okay. Yeah. Hi, Art. Hey, Larry. I've well a bit of a comment and a question
 [02:06:36] Art Bell:  
 Well, I don't know how we provide free electricity to everybody. I don't have a clue how we do that. Nothing in life is free, and that includes solar panels, wind generation, ocean wave generation, hydroelectric, all of it. Nothing is free. So I don't know about providing free stuff to everybody, but beginning to move into the in all of those directions is something that, ladies and gentlemen, if we don't do, I mean, that's about it for us. That's how I feel these days.
 
-Good morning. You're on the air. I think that'd be first-time caller line. Hello,
+Good morning. You're on the air. I think that'd be first-time caller line.
 
-[02:07:15] Caller 4 (Bob):  
-Art.
+[02:07:15] Caller 4:  
+Hello. Art?
 
 [02:07:15] Art Bell:  
 Hi. Yes.
 
-[02:07:16] Caller 4 (Bob):  
-Yeah. I'm Bob Card, New Orleans, WRNO. Great to have you back on. Sorry, missed you.
+[02:07:16] Caller 4:  
+Yeah. Uh, wild card. Uh, New Orleans, WRNO. Great to have you back on. Sorry, missed you.
 
 [02:07:23] Art Bell:  
 Great to be here. I wish. I really wish it was a happier subject to be covering than this.
 
-[02:07:28] Caller 4 (Bob):  
+[02:07:28] Caller 4:  
 But I do too. Congratulations on your family. And there are some crazy rumors going around on Facebook, and it's that workers are first of all coming down with this is on Google. It's hard to find. Also, it's hard to find this information because it seems like it's being so well controlled that people are dropping dead. With according to one of these workers, who seems scared to death of a flu like something that's resistant to over the counter cold medication. Also, that whales are being blown up.
 
 [02:08:11] Art Bell:  
 What?
 
-[02:08:12] Caller 4 (Bob):  
+[02:08:12] Caller 4:  
 That helicopters are flying over and picking up dolphins. That this thing is much worse than we're being told. And good morning, Larry. I wanted to get your take on it, Art, because you always got the you always get your finger on the pulse of this stuff. And you know, are we being told everything? What's going on?
 
 [02:08:33] Larry Schweiger:  

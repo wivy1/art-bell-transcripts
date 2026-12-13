@@ -38,7 +38,7 @@ In essence, this was a technique that was used as a military intelligence tool, 
 And is it with equal difficulty that you view a target in the present, or go into the future or the past? Is it with equal difficulty, or is one tougher than the other?
 
 [00:11:04] Ed Dames:  
-It's for a trained and experienced technical remote viewer. It is not a difficult process. It's just pretty much cut and dried, like any other vocation,And the application of that technology against the present and past targets, and the present and past are of equal value. Sometimes we run into technical problems in analysis in dealing with future targets, and there the problem is not again with the remote viewing itself, with the perceptual part of the process. It's with analysis. Unless you're a very experienced analyst, you are not going to be able to successfully interpret the data of these of the future targets. Let me give you an example. About a week before the Super Bowl, as a training target in my class, we remote viewed the winner of the Super Bowl, and the the psyche, the the unconscious is really in charge of the stratagem, the way in which it it it delivers up the information about the task to the remote viewer. And in this case, across the board, the remote viewers were sketching the colors on the helmets of the winning team.
+It's for a trained and experienced technical remote viewer. It is not a difficult process. It's just pretty much cut and dried, like any other vocation, And the application of that technology against the present and past targets, and the present and past are of equal value. Sometimes we run into technical problems in analysis in dealing with future targets, and there the problem is not again with the remote viewing itself, with the perceptual part of the process. It's with analysis. Unless you're a very experienced analyst, you are not going to be able to successfully interpret the data of these of the future targets. Let me give you an example. About a week before the Super Bowl, as a training target in my class, we remote viewed the winner of the Super Bowl, and the the psyche, the the unconscious is really in charge of the stratagem, the way in which it it it delivers up the information about the task to the remote viewer. And in this case, across the board, the remote viewers were sketching the colors on the helmets of the winning team.
 
 [00:12:16] Art Bell:  
 Really,
@@ -215,7 +215,7 @@ Yikes! Yikes!
 But as you know, the company and at formerly the military team has seen many, many of these types of things over the years.
 
 [00:28:38] Art Bell:  
-All right. Yesterday, I did a very serious program on the subject of Philip Taylor Kramer, and I talked to Philip's sister and his father. He goes by the name of Taylor. Two years ago, he disappeared from the face of the earth, seemingly. Had been in the Group Iron Butterfly, was doing some very esoteric work on fractal technology for data compression. Designed the MX missile guidance system,Pretty heavyweight guy, just poof, gone. And I was asked by Kathy if you would consider remote viewing in this case.
+All right. Yesterday, I did a very serious program on the subject of Philip Taylor Kramer, and I talked to Philip's sister and his father. He goes by the name of Taylor. Two years ago, he disappeared from the face of the earth, seemingly. Had been in the Group Iron Butterfly, was doing some very esoteric work on fractal technology for data compression. Designed the MX missile guidance system, Pretty heavyweight guy, just poof, gone. And I was asked by Kathy if you would consider remote viewing in this case.
 
 [00:29:28] Ed Dames:  
 Ordinarily we wouldn't, but in this case I think we will. It's a very good. The public needs some practical examples of how technical remote viewing can be used in practical cases, and this is a good example. So what I'll do in the next ten days is we'll establish the present location of Philip Taylor Kramer. And but the family has to be aware that we're responsible for the information, and they have to be willing to
@@ -719,7 +719,7 @@ Let it go fallow.
 That's right.
 
 [01:12:26] Ed Dames:  
-For a while and then you replant it. Well, in this case, I think that it's not just that analogy. I think in this case, the Earth is hurting. The we there are some something on the surface of the Earth. Again, I'm still speculating. That's like a cancer,And it's like the cells have have grown out of control, and the Earth needs some help for a disease that it didn't have enough information immunologically to handle. And I think the help is on its way.
+For a while and then you replant it. Well, in this case, I think that it's not just that analogy. I think in this case, the Earth is hurting. The we there are some something on the surface of the Earth. Again, I'm still speculating. That's like a cancer, And it's like the cells have have grown out of control, and the Earth needs some help for a disease that it didn't have enough information immunologically to handle. And I think the help is on its way.
 
 [01:13:05] Art Bell:  
 Well, I
@@ -854,7 +854,7 @@ I think so, particularly the the Catholic Church.
 You really just are going to set a lot of people off here, Ed. What do you? I guess we ought to talk a little bit about what the individual should do to prepare, and I mean really at the individual level, Ed, a lot of us can't go out and and create our own personal greenhouse. We can't move underground easily.
 
 [01:20:24] Ed Dames:  
-I think, Art, my my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium.Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
+I think, Art, my my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium. Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
 
 [01:21:23] Art Bell:  
 All right, Ed, hold it right there. Major Ed Dames is my guest. This is the CBC network.
@@ -2549,7 +2549,7 @@ Nine oh two one two.
 Yeah, do it again, Ed, please.
 
 [03:11:46] Ed Dames:  
-Okay, that's Psi Tech Incorporated. P.O. box three seven six two, Beverly Hills, California.Nine, oh two one two,
+Okay, that's Psi Tech Incorporated. P.O. box three seven six two, Beverly Hills, California. Nine, oh two one two,
 
 [03:12:03] Caller 26:  
 And for art, and then I have a question for Ed. For art, of course, this program is going to be popular beyond belief. You've got a lot of new listeners. Your number for getting tapes of the show.

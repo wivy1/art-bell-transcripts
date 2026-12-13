@@ -824,7 +824,7 @@ All right, then do so. Beat his fiance up. No, that sounds awful. The police did
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:05:35] Art Bell:  
-Here again, I am. Good morning, everybody. You know they really are going to ban these assault weapons. That's going to force me to go out and try to buy another one before the ban goes into effect. I can't afford it. Every time they've got a new ban, I go out and buy a gun. That's my reaction. I'll probably do it again this time too. Huh?What a drag! Hi there. You're back on the air again, sir.
+Here again, I am. Good morning, everybody. You know they really are going to ban these assault weapons. That's going to force me to go out and try to buy another one before the ban goes into effect. I can't afford it. Every time they've got a new ban, I go out and buy a gun. That's my reaction. I'll probably do it again this time too. Huh? What a drag! Hi there. You're back on the air again, sir.
 
 [01:06:03] Caller 10:  
 Yes. As I was saying, two weeks ago this happened. It was a nice day. Our front door was open to our apartment, and when the lady came by, there was a few words exchanged over some problems that was going on. And she proceeded to come and she admitted to the police officers that came. She came into the house and beat on my my fiancee and her daughter, a four year old, threw a bike and hit the four year old with it.

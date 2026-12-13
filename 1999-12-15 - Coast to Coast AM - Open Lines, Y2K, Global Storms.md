@@ -2778,97 +2778,97 @@ It's an honor. Thank you, sir.
 [02:51:08] Art Bell:  
 Take care. They sure did. They put their lives on the line, and there are going to be a lot of people doing that on New Year's Eve. It's going to be quite a night. Ah, west of the Rockies, you're on the air. Hi.
 
-[02:51:22] Caller 41 (Colin):  
-Hey, Colin, from KENI up here in Anchorage.
+[02:51:22] Caller 41:  
+Hey, calling from KENI land up here in Anchorage.
 
 [02:51:25] Art Bell:  
 Anchorage, yes, sir.
 
-[02:51:27] Caller 41 (Colin):  
+[02:51:27] Caller 41:  
 Yeah. Hey, all this talk about the Y2K glitches. Have you actually seen one? And would you like one demonstrated to you for you?
 
 [02:51:36] Art Bell:  
 Sure.
 
-[02:51:37] Caller 41 (Colin):  
+[02:51:37] Caller 41:  
 Ah, well, what you do is you go to your desktop on your computer. You double-click on your clock in the bottom right corner.
 
 [02:51:44] Art Bell:  
 Yes.
 
-[02:51:45] Caller 41 (Colin):  
+[02:51:45] Caller 41:  
 And you change the year to the year 2000.
 
 [02:51:48] Art Bell:  
 Yes,
 
-[02:51:49] Caller 41 (Colin):  
+[02:51:49] Caller 41:  
 Then you go visit a website that is an internet service provider up here in Anchorage, actually out in the valley. Www.
 
 [02:51:57] Art Bell:  
 No, don't give the whole thing.
 
-[02:52:01] Caller 41 (Colin):  
+[02:52:01] Caller 41:  
 Okay, well, I could give it to you, and you could go take a look, and you'll see part of the problem that they're having,
 
 [02:52:08] Art Bell:  
 Which is what
 
-[02:52:10] Caller 41 (Colin):  
+[02:52:10] Caller 41:  
 The JavaScripting that's used to write the web pages or other programs.
 
 [02:52:17] Art Bell:  
 Right,
 
-[02:52:18] Caller 41 (Colin):  
+[02:52:18] Caller 41:  
 Is what's causing the problem, and it doesn't recognize the what it's doing is on that particular web page. Their JavaScripting is going to your computer to get the date, and it will display it as the year nineteen two thousand if you're using Internet Explorer.
 
 [02:52:40] Art Bell:  
 Really?
 
-[02:52:41] Caller 41 (Colin):  
+[02:52:41] Caller 41:  
 It'll display it as the year nineteen one hundred if you're using Netscape. And it's duplicatable on IBM, Macintoshes, Windows 95, 98 Second Edition, Windows 3.11. I talked to Bill at Microsoft, not the Bill, but
 
 [02:53:02] Art Bell:  
 The Bill. I was going to ask. Yes.
 
-[02:53:04] Caller 41 (Colin):  
+[02:53:04] Caller 41:  
 A service technician at Microsoft.
 
 [02:53:06] Art Bell:  
 What do you say?
 
-[02:53:07] Caller 41 (Colin):  
+[02:53:07] Caller 41:  
 I had their entire technical department going and changing dates on computers and going at websites, looking at websites.
 
 [02:53:15] Art Bell:  
 Really?
 
-[02:53:16] Caller 41 (Colin):  
+[02:53:16] Caller 41:  
 Did you not? And they could explain the one I was going to give you, but they could not explain another one why it was reading the same thing. Because what you can do is you can go on this particular website. What you do is when you change your computer clock to year 2000, and you go to this website, what you will see is you will see the date saying December. If you just change the year, it would say December 16th, the year 2000 or 192000. If you use your mouse and you highlight that the date, go up to your view, and you can view source, and what you can see is the JavaScripting that's used to write that web page. You can actually see right there where it says, " Get the year 19 plus 2000."
 
 [02:54:14] Art Bell:  
 All right, well I'll check it out. Listen, sir,
 
-[02:54:17] Caller 41 (Colin):  
+[02:54:17] Caller 41:  
 I wish I could give you the date or the website you.
 
 [02:54:19] Art Bell:  
 I wish you could too, but I've had a bad experience with that or two, where people sent people to X-rated websites. So I-
 
-[02:54:26] Caller 41 (Colin):  
+[02:54:26] Caller 41:  
 This is an internet service provider here in the valley.
 
 [02:54:29] Art Bell:  
 I know, I understand, but I still have to be careful. Listen, program's over. Tell everybody good night.
 
-[02:54:34] Caller 41 (Colin):  
+[02:54:34] Caller 41:  
 Off back to that website.
 
 [02:54:36] Art Bell:  
 All right, tell everybody good night.
 
-[02:54:38] Caller 41 (Colin):  
+[02:54:38] Caller 41:  
 Good night, U.S.
 
 [02:54:39] Art Bell:  

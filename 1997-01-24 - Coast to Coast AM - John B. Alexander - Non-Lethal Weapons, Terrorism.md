@@ -1069,7 +1069,7 @@ Will
 May have diverted the polar jet. That
 
 [02:03:34] Art Bell:  
-Will, Will, Will. Thank you. Yes, Doctor. We're approaching the top of the hour, and Will is exactly right. Actually, one of our satellites,Telstar 401 was just killed by some kind of some kind of pulse and some sort of energy pulse. It slammed into the Earth, and that's a fact. And he's also right about the sunspot cycle. Can you devote one more hour?
+Will, Will, Will. Thank you. Yes, Doctor. We're approaching the top of the hour, and Will is exactly right. Actually, one of our satellites, Telstar 401 was just killed by some kind of some kind of pulse and some sort of energy pulse. It slammed into the Earth, and that's a fact. And he's also right about the sunspot cycle. Can you devote one more hour?
 
 [02:04:04] John B. Alexander:  
 Yeah, can you come up in the break just for a second?

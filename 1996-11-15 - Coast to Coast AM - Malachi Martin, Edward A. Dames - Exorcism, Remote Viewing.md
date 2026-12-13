@@ -41,7 +41,7 @@ That would be that would be in context all right. But I know what you mean. It's
 It may. Might we have you for the audience describe your own background?
 
 [00:04:38] Malachi Martin:  
-Yes, my own background is this: that I was born 76 years ago in a remote corner of Kerry, Ireland, on the on the Atlantic, in a stone house, and I was educated in Dublin, and then I entered the Jesuit order. I became a Jesuit in 1939 on the eve of the war, and I was a Jesuit until 1964. And in the meantime, I did special studies. I was trained as an expert in Semitic languages, Oriental art and archeology, and in anthropology and theology,And getting doctorates out of all that sort of thing, and I ended up as an expert, first of all, on Middle East questions, and gradually I was co-opted into helping a Pope called John the 23rd, the Roncalli pope, Angelo Roncalli, as he was called, and then his successor, Paul the Sixth, who died in 1978, to be succeeded by John Paul II, with an interim Pope of 34 days old, John Paul I. I, but in the year 1963, 64, I went to Paul the Sixth, whom I knew very well, and asked him for permission to leave the Jesuits, to keep my vow of celibacy, but to forsake my vow of poverty, so I could earn my own living, and also forsake my vow of obedience, so that I wouldn't have to obey people, whose policies I did not like, and whose theology I suspected, not being orthodox enough for my mind anyway, whatever. Because one must finally rely on one's own judgment, because you will only be you'll be judged only on your own judgment, not on what anybody else says. And I came to New York in that year, 1965, and I've been here ever since, for my sins and my happiness.
+Yes, my own background is this: that I was born 76 years ago in a remote corner of Kerry, Ireland, on the on the Atlantic, in a stone house, and I was educated in Dublin, and then I entered the Jesuit order. I became a Jesuit in 1939 on the eve of the war, and I was a Jesuit until 1964. And in the meantime, I did special studies. I was trained as an expert in Semitic languages, Oriental art and archeology, and in anthropology and theology, And getting doctorates out of all that sort of thing, and I ended up as an expert, first of all, on Middle East questions, and gradually I was co-opted into helping a Pope called John the 23rd, the Roncalli pope, Angelo Roncalli, as he was called, and then his successor, Paul the Sixth, who died in 1978, to be succeeded by John Paul II, with an interim Pope of 34 days old, John Paul I. I, but in the year 1963, 64, I went to Paul the Sixth, whom I knew very well, and asked him for permission to leave the Jesuits, to keep my vow of celibacy, but to forsake my vow of poverty, so I could earn my own living, and also forsake my vow of obedience, so that I wouldn't have to obey people, whose policies I did not like, and whose theology I suspected, not being orthodox enough for my mind anyway, whatever. Because one must finally rely on one's own judgment, because you will only be you'll be judged only on your own judgment, not on what anybody else says. And I came to New York in that year, 1965, and I've been here ever since, for my sins and my happiness.
 
 [00:06:34] Malachi Martin:  
 I became an American citizen the ritual time five years later.
@@ -2709,8 +2709,11 @@ Right.
 [02:51:07] Malachi Martin:  
 New York, New York. One zero zero two one.
 
-[02:51:11] Malachi Martin:  
-Zero two one. That will get me.
+[02:51:11] Art Bell:  
+Zero two one.
+
+[02:51:12] Malachi Martin:  
+That will get me.
 
 [02:51:13] Art Bell:  
 If I can get it, they can get it. So. All right.
@@ -2979,7 +2982,7 @@ Yes. Hello, Dr. Martin.
 Hello.
 
 [02:59:21] Caller 18:  
-[name unclear] from Los Angeles.
+[unclear: Hieronymus] from Los Angeles.
 
 [02:59:22] Malachi Martin:  
 Yes, sir.

@@ -3194,29 +3194,29 @@ Yes, and a good one, sir. Thank you. We need that question answered. Can you smo
 
 West, no, make that wildcard line. You're on the air.
 
-[02:49:52] Caller 55 (Hauptmeister Gerhard):  
-Hey, Hauptmeister Gerhard, Oakland, California.
+[02:49:52] Caller 55 (Rittmeister Gerhard):  
+Hey, Rittmeister Gerhard, Oakland, California.
 
 [02:49:55] Art Bell:  
-Yes, Hauptmeister.
+Yes, Hype Meister.
 
-[02:49:56] Caller 55 (Hauptmeister Gerhard):  
+[02:49:56] Caller 55 (Rittmeister Gerhard):  
 I recognize what this last guy was saying. As a pot smoker myself, but not ever a tobacco smoker, I can't attest to the fact that your aim improves considerably after a couple of tokes. You know, I don't know what it does after tobacco, but that guy had a good point, and I think that you know smokers' rights people, no matter what they smoke, we can all sort of join hands and march arm in arm down the street to defeat the fascist police state. Well, you know, remember fascists are leftists to defeat the fascist police state. And hey, I'm also not surprised that this might have something to do with a religion, i.e., the Mormons.
 
 [02:50:47] Art Bell:  
 Think so?
 
-[02:50:47] Caller 55 (Hauptmeister Gerhard):  
+[02:50:47] Caller 55 (Rittmeister Gerhard):  
 I this was the gist that I got that you know the Mormons are no smoking, no drinking.
 
 [02:50:53] Art Bell:  
 Well, they are. That's
 
-[02:50:55] Caller 55 (Hauptmeister Gerhard):  
+[02:50:55] Caller 55 (Rittmeister Gerhard):  
 And the guy that said that Mesa is a heavily Mormonized. I you know, this doesn't surprise me at all. I'm
 
 [02:51:04] Art Bell:  
-Well. It does. It does. All right, Hauptmeister. Thank you. It does surprise me. I mean, to me, it's going too far. Too far. Too far.
+Well. It does. It does. All right, Hype Meister. Thank you. It does surprise me. I mean, to me, it's going too far. Too far. Too far.
 
 East of the Rockies, you're on the air. Hello. Hello. Hello.
 

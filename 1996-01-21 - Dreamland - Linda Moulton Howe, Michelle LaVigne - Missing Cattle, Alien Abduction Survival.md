@@ -128,7 +128,7 @@ The local sheriff's office was contacted, and so was the National Weather Servic
 And he said when the orange-glowing balls went away, so did the mutilation. I don't know if there's going to be a link this time, but I'm certainly hoping that our Dreamland listeners up in the West will keep an ear and eye out for any reports locally of any unusual phenomena, whether it's animal mutilations or anything else, because these clearly fall into the category of these very odd red, orange, or orange gold spheres that were reported definitely back in the 60s and the 70s when there were so many flaps back then too.
 
 [00:11:47] Art Bell:  
-All right. Well, this is going to seem weird to a lot of people, but I think the reason a lot of UFOs are not seen by people is because of a laughably simple reason: they don't look up.I'm really serious. You know, at night, if there's a light moving, then that might get your attention. But during the day, we mostly-if you think about it, Linda-look straight ahead.
+All right. Well, this is going to seem weird to a lot of people, but I think the reason a lot of UFOs are not seen by people is because of a laughably simple reason: they don't look up. I'm really serious. You know, at night, if there's a light moving, then that might get your attention. But during the day, we mostly-if you think about it, Linda-look straight ahead.
 
 [00:12:11] Linda Moulton Howe:  
 Yeah.
@@ -473,7 +473,7 @@ Oh, it'd be really hard to put a number to. Probably in the hundreds.
 Oh, that's a lot.
 
 [00:31:59] Michelle LaVigne:  
-Yeah. My abductions. Different times in my life, I either had. I had them. I went through periods of having very intense, very close abductions to having abductions that were sparser.When I was in my early 20s, my abductions seemed to be maybe four or five times a year, and then towards my late 20s, they started speeding up. To sometimes it's night after night after night after night, and other times I might not have encounters for months.
+Yeah. My abductions. Different times in my life, I either had. I had them. I went through periods of having very intense, very close abductions to having abductions that were sparser. When I was in my early 20s, my abductions seemed to be maybe four or five times a year, and then towards my late 20s, they started speeding up. To sometimes it's night after night after night after night, and other times I might not have encounters for months.
 
 [00:32:30] Art Bell:  
 What do you know about what they want with you?
@@ -485,7 +485,7 @@ Well, that's a really difficult question because there seems to be an awful lot.
 Mean like abductee support groups.
 
 [00:33:07] Michelle LaVigne:  
-Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other with other humans and other ETS, and and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something.So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
+Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other with other humans and other ETS, and and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
 
 [00:33:52] Art Bell:  
 Well, okay, hold it. If there's a lot of learning and a lot of teaching, then you ought to be able to more or less answer my question, and that is, what do they want with us?
@@ -601,14 +601,14 @@ Well, I found that if you hum for a half hour, you get a sore, dry throat. Ha! Y
 [00:40:28] Art Bell:  
 I don't know if that's good or bad. Maybe the moral of that story is it's good not to annoy an alien.
 
-[00:40:32] Michelle LaVigne:  
+[00:40:32] Art Bell:  
 I don't know. I don't know.
 
 [00:40:34] Michelle LaVigne:  
-I don't know. Maybe it was good to annoy them in his case because he was he might have been very pleased that the next thing he remembered was being home. All
+I don't know. Maybe it was good to annoy them in his case because he was he might have been very pleased that the next thing he remembered was being home.
 
 [00:40:43] Art Bell:  
-Right.
+All right.
 
 [00:40:43] Michelle LaVigne:  
 So in his subconscious reality, maybe humming worked.
@@ -1175,7 +1175,7 @@ Yes, sir.
 I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. a lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that.
 
 [01:16:08] Art Bell:  
-All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be.Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
+All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
 
 [01:16:43] Michelle LaVigne:  
 But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporally. Could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, " Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, " Well, you know, this is our star, or that's our star." But as far as that goes,

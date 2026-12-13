@@ -779,7 +779,7 @@ It also is not moving precisely with the comet, is it?
 That's correct. It seems to have its own agenda, and it's not a straight path. It's not anything that you can predict.
 
 [01:12:28] Art Bell:  
-If this object were to leave the relative vicinity as it approaches Earth of the comet, and and come close to Earth, or orbit Earth, or come you know graze Earth,What effect would there be?
+If this object were to leave the relative vicinity as it approaches Earth of the comet, and and come close to Earth, or orbit Earth, or come you know graze Earth, What effect would there be?
 
 [01:12:47] Prudence Calabrese:  
 Well, the fact that it is so huge, that it's larger than the Earth, if it got too close to the Earth, it would certainly pull us out of our orbit, which could be devastating. The remote viewing data seems to suggest that that won't happen. We don't know how close it's going to come. It would also most likely, depending on its position, block out the light of the sun and create just a lot of chaos.
@@ -1999,7 +1999,7 @@ Oh, what what a very good question.
 Yes, it's a wonderful question.
 
 [03:05:12] Whitley Strieber:  
-Ah.In all honesty, I don't think that anybody knows. We have some bare ideas, some outlines of what it's like after. Let me tell you where before and after are, though, and maybe this will help. Where we are right now is we're flowing inside the stream of time. We are never outside of time. Where they are is their consciousness is outside of time, looking in, and they are trying to draw us out. And it's like pulling a little fish out of the water into the air. It's hard, but it's not impossible. It's not impossible. Miracles can occur. We're all looking for a miracle here, and I suspect that in that context, when you're looking for miracles, inevitably, if you're human, the arts have to play a role in it. So, yeah, I think they're going to be really important.
+Ah. In all honesty, I don't think that anybody knows. We have some bare ideas, some outlines of what it's like after. Let me tell you where before and after are, though, and maybe this will help. Where we are right now is we're flowing inside the stream of time. We are never outside of time. Where they are is their consciousness is outside of time, looking in, and they are trying to draw us out. And it's like pulling a little fish out of the water into the air. It's hard, but it's not impossible. It's not impossible. Miracles can occur. We're all looking for a miracle here, and I suspect that in that context, when you're looking for miracles, inevitably, if you're human, the arts have to play a role in it. So, yeah, I think they're going to be really important.
 
 [03:06:24] Art Bell:  
 They're part of our soul. Yeah,

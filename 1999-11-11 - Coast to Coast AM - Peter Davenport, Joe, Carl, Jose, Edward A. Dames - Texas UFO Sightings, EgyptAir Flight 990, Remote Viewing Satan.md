@@ -866,7 +866,7 @@ Both saw something similar to what you saw go shooting by them and shook them up
 Go for it, Carl.
 
 [01:08:28] Captain Carl:  
-No, I I would like to hear more from air traffic control, just to just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft,Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
+No, I I would like to hear more from air traffic control, just to just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
 
 [01:09:27] Jose:  
 That.

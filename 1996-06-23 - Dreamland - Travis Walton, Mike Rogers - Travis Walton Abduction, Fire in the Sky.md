@@ -1265,7 +1265,7 @@ Yeah, or done some serious damage. Yeah.
 Were there any physical marks on your body?
 
 [01:27:43] Travis Walton:  
-Well,Yeah, the the examining physician found a puncture wound on the inside of my right arm.
+Well, Yeah, the the examining physician found a puncture wound on the inside of my right arm.
 
 [01:27:50] Art Bell:  
 He did.

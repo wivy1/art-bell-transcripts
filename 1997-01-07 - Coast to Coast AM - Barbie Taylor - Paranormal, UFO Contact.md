@@ -248,7 +248,7 @@ Well, that's why I was asking you early on about the nature of the brain, I I re
 You know, there was a period of time where I was asking each of my clients whether they had ever had what they would consider a paranormal experience, and one of the things that I discovered in asking that was that having some sort of a connection with a deceased loved one seemed to be the most common experience that people reported. And this might have been just a momentary seeing this person or hearing their voice, but I think that there's much more of that that goes on, and people just don't talk about it.
 
 [00:28:23] Art Bell:  
-If I were to ask you about the nature of the other side,Through your research, what have you divined? In other words, I guess I'm asking, what's it like over there?
+If I were to ask you about the nature of the other side, Through your research, what have you divined? In other words, I guess I'm asking, what's it like over there?
 
 [00:28:38] Barbie Taylor:  
 Well, in terms of what I have read, because during this time that I was doing this project, excuse me, one of the things that Mr. Bigelow and I did is we collected all kinds of books from the turn of the century, when there was so much interest in spiritualism, and so I read so much material, and then also, like I said, met with some extraordinary mediums, including I had the opportunity to meet with with George Anderson. You know who he is?

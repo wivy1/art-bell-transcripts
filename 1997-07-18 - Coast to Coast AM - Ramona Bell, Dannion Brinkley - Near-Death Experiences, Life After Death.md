@@ -1396,7 +1396,7 @@ Yes, greatly.
 Thank you.
 
 [03:10:25] Caller 1:  
-I also, you,This isn't a question; it's just a statement. But the I believe that in this day and age, that because we so believe in the antiheroes, that you're kind of one chosen by God. You know, somebody that's not done well early in life, and then God comes and you know puts his lightning bolts to you and so forth, and you know and makes you a different person.
+I also, you, This isn't a question; it's just a statement. But the I believe that in this day and age, that because we so believe in the antiheroes, that you're kind of one chosen by God. You know, somebody that's not done well early in life, and then God comes and you know puts his lightning bolts to you and so forth, and you know and makes you a different person.
 
 [03:11:03] Art Bell:  
 That's a reasonable conclusion. That for some reason, Dannion was chosen, and I wonder why, Dannion. I wonder why.

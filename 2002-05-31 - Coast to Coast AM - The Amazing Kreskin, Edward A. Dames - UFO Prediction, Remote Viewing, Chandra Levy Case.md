@@ -1912,10 +1912,10 @@ Okay, that very much like that confronted you. Obviously, was communicating dire
 Not, not, not like that. But, but we know that angels can shunt. With angels are very real, and they can shunt you away from things. For instance, if if you try to to if you were to try attempt to get into someone's mind for to hurt them or to to to make a manchurian candidate of them or something like that, a guardian angel shunts you off. You would lose the target. So they you can't can't do that. This doesn't appear to be allowed.
 
 [02:22:15] Art Bell:  
-Okay. West of the Rockies, You're on the air with Major Ed Dames. Oh,
+Okay. West of the Rockies, You're on the air with Major Ed Dames. Hello.
 
-[02:22:19] Caller 14 (Peter):  
-Hello. Hi, this is Peter from [unclear].
+[02:22:20] Caller 14 (Peter):  
+Hi, this is Peter from Phoenix.
 
 [02:22:21] Art Bell:  
 Hi, Peter.

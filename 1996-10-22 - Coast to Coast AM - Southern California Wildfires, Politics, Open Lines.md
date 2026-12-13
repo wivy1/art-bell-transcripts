@@ -976,16 +976,16 @@ Oh, good morning.
 Greetings from Duluth, Minnesota.
 
 [00:45:19] Art Bell:  
-Yes,
+Yes.
 
-[00:45:19] Unknown Speaker 4:  
-[unclear: here].
+[00:45:19] Caller 13:  
+[unclear: Dave] here.
 
 [00:45:20] Art Bell:  
-Oh, glad to have you. This
+Glad to have you.
 
 [00:45:21] Caller 13:  
-Is the coolest thing that's happened to me in a long time.
+This is the coolest thing that's happened to me in a long time.
 
 [00:45:23] Art Bell:  
 Oh, really?
@@ -1540,10 +1540,22 @@ Anyway, I just thought I'd mention since people are in a in an election coming u
 And so you blame yourself then. That's right. Well, I guess under those circumstances, there would be nobody else you could blame.
 
 [01:06:46] Caller 21 (Al):  
-That's right. Another comment I'd like to make: I, I just might be crazy enough to, to reserve myself the penthouse suite on on your up and coming trip,
+That's right. Another comment I'd like to make: I, I just might be crazy enough to, to reserve myself the penthouse suite on on your up and coming trip, Art.
 
 [01:06:59] Art Bell:  
-Art. Oh, you would be crazy. I would love to be in that penthouse. Have you seen pictures of the penthouse on that ship? No, sir. I just got the brochure today. Holy Jehoshaphat!s Wait till you see the photographs of that. Fit for a king. Well, I'll look for you one way or the other: penthouse or bottom of the ship. Either way. Okay. All right. Take care. Yeah, the penthouse. They have a penthouse on that ship that you would not believe. But I think there is only one of them. One of them, and he says he's going to grab it. West of the Rockies, you're on the air. Hi.
+Oh, you would be crazy. I would love to be in that penthouse. Have you seen pictures of the penthouse on that ship?
+
+[01:07:05] Caller 21 (Al):  
+No, sir. I just got the brochure today, so-
+
+[01:07:08] Art Bell:  
+Holy Jehoshaphats! Wait till you see the photographs of that. Fit for a king. Well, I'll look for you one way or the other: penthouse or bottom of the ship. Either way.
+
+[01:07:19] Caller 21 (Al):  
+Okay.
+
+[01:07:20] Art Bell:  
+All right. Take care. Yeah, the penthouse. They have a penthouse on that ship that you would not believe. But I think there is only one of them. One of them, and he says he's going to grab it. West of the Rockies, you're on the air. Hi.
 
 [01:07:34] Caller 22 (Bill):  
 Hi, this is Bill in Portland.
@@ -1849,7 +1861,7 @@ Oh, Mr. Bell.
 Yes.
 
 [01:18:27] Caller 27:  
-This is [unclear: Stepenville] in Albuquerque, New Mexico.
+This is [unclear: Stepenville] in Albuquerque, New Mexico. How are you?
 
 [01:18:29] Art Bell:  
 Yes, sir. Oh, I'm fine.
@@ -3220,7 +3232,7 @@ Yeah. May he rest in peace.
 Yeah, oh yeah, he was wonderful.
 
 [02:11:18] Art Bell:  
-All right, listen, I've got a scoot. Thank, thank you very, very much for the call. Take care. That was Wolfman. May he rest in peace, Wolfman. He's passed on, you know. I got a a piece of email earlier in the day from somebody that tells me that my name there's a a company I guess called California Airchecks, and they airchecked a lot of the people who were in California Radio in years past, and my name is listed as having airchecks on file with this group at 91X where I used to work. Extra.I was back in the days when we had drive down to Tijuana, and so I may be able to get my hands on some extra air checks of when I was there. If I do, I'll play them for you. That would be indeed something. So we'll see. I got that email yesterday, and that would be a little further into my career, so I wouldn't sound quite as beginnerish as I did with the old pirate station down at at Amarillo at Amarillo Air Force Base. That was almost embarrassing to play, and I would actually imagine even some of the extra stuff now might be embarrassing. But I bet I bet it'd be fun to listen to. Father Malachi Martin, Friday night, Saturday morning, right here. He is an official spokesman for the Vatican. He, for thirty years, thirty years, has been doing exorcisms for the church. He's going to be my guest Friday night, Saturday morning. So prepare thyself. That's going to be a rough ride. I sense. West of the Rockies, you're on the air.
+All right, listen, I've got a scoot. Thank, thank you very, very much for the call. Take care. That was Wolfman. May he rest in peace, Wolfman. He's passed on, you know. I got a a piece of email earlier in the day from somebody that tells me that my name there's a a company I guess called California Airchecks, and they airchecked a lot of the people who were in California Radio in years past, and my name is listed as having airchecks on file with this group at 91X where I used to work. Extra. I was back in the days when we had drive down to Tijuana, and so I may be able to get my hands on some extra air checks of when I was there. If I do, I'll play them for you. That would be indeed something. So we'll see. I got that email yesterday, and that would be a little further into my career, so I wouldn't sound quite as beginnerish as I did with the old pirate station down at at Amarillo at Amarillo Air Force Base. That was almost embarrassing to play, and I would actually imagine even some of the extra stuff now might be embarrassing. But I bet I bet it'd be fun to listen to. Father Malachi Martin, Friday night, Saturday morning, right here. He is an official spokesman for the Vatican. He, for thirty years, thirty years, has been doing exorcisms for the church. He's going to be my guest Friday night, Saturday morning. So prepare thyself. That's going to be a rough ride. I sense. West of the Rockies, you're on the air.
 
 [02:13:26] Caller 41:  
 Hey, Art Bell, this Italian stallion.

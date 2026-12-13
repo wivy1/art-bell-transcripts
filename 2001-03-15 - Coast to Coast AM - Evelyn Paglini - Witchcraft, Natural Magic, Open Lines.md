@@ -173,7 +173,13 @@ If it was triangular, of course it didn't look like an airplane. I mean, what's 
 Good morning. We're doing headlines from the year 2051. There's another one suggested. Court clears AOL, Time Warner, GE, Disney, Cisco, Ford, RJR, Nabisco, Exxon, Mobil, Clear Channel Radio of Monopoly charges. Ah, let's see. Wildcard line, you're on the air. Hello,
 
 [00:22:10] Caller 4 (Eric):  
-Howdy, howdy. Yeah. First of all, I had a funny little headline, kind of involving cows.
+Howdy.
+
+[00:22:11] Art Bell:  
+Howdy.
+
+[00:22:12] Caller 4 (Eric):  
+Yeah. First of all, I had a funny little headline, kind of involving cows.
 
 [00:22:17] Art Bell:  
 Cows, yes.
@@ -206,7 +212,13 @@ Well, doctors, Doctor Zahi Hawass, who runs Giza with an iron fist, and baby, I 
 He actually pulled up some of the recent photos as well, with Ramona standing out when you were taking a second trip down.
 
 [00:23:17] Art Bell:  
-Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. He stopped everybody and let me lie in that thing, and I felt something through my entire. I mean, there was no question about it through my whole east of the Rockies. Called Whole Free 1-800-825-5033. Hey, now look, I've got to blow that away because you're not allowed to give your last name on the air.
+Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. He stopped everybody and let me lie in that thing, and I felt something through my entire bo- I mean, there was no question about it through my whole-
+
+[00:23:34] Announcer:  
+East of the Rockies, call toll-free 1-800-825-5033.
+
+[00:23:40] Art Bell:  
+Hey, now look, I've gotta, I've gotta blow that away because you're not allowed to give your last name on the air.
 
 [00:23:44] Caller 4 (Eric):  
 Oh no, that's my first name.
@@ -215,13 +227,31 @@ Oh no, that's my first name.
 Your first name is two names?
 
 [00:23:48] Caller 4 (Eric):  
-No, my first name is Eric Collinett of KEX.
+No, my first name is Eric, calling out of KEX.
 
 [00:23:50] Art Bell:  
-Oh, you said Collin? Yeah, I'm sorry. I'm sorry. I thought you were saying your name was Eric Collin.
+Oh, you said calling!
+
+[00:23:52] Caller 4 (Eric):  
+Yeah, from Gresham.
+
+[00:23:52] Art Bell:  
+I thought- I'm sorry.
+
+[00:23:53] Caller 4 (Eric):  
+Gresham, Oregon.
+
+[00:23:54] Art Bell:  
+I'm sorry.
+
+[00:23:54] Caller 4 (Eric):  
+No, that's all right.
+
+[00:23:55] Art Bell:  
+I thought you were saying your name was Eric Collin.
 
 [00:23:56] Caller 4 (Eric):  
-No, I kind of hope not unless it's healthy. Quite frankly, Art, what do you think? As far as I was looking through the book, " Book of Knowledge: The Keys of Enoch" by J.J. Hurtak, kind of making reference to, from a philosophy standpoint, of the pyramids being more of a focal point for celestial time travel, higher light beings.
+No. No. I, God, I hope not, unless it's healthy. Quite frankly, Art, what do you think? As far as I was looking through the book, " Book of Knowledge: The Keys of Enoch" by J.J. Hurtak, kind of making reference to, from a philosophy standpoint, of the pyramids being more of a focal point for celestial time travel, higher light beings.
 
 [00:24:26] Art Bell:  
 It's entirely possible. Absolutely. I mean, most things are in this world. But well, I'll tell you what we know about the pyramids. We know they're not burial places for the dead. And when we, you know, in school, remember school days? Said, well, they were tombs for the dead. No, they were not. They are not. We're not, and are not. Not that at all. In fact, the rare was the person to be buried in there at all. Most of those who built it had catacombs of burial elsewhere, off from the side of Giza. I don't think we truly understand what the pyramids are for, but we know that scientifically they are fascinating in their construction. It's impossible. In fact, even today we could not build those pyramids. Can't be done. Dr. Hawass showed me how you might split the stones, but he had no explanation, nor does anybody else, for how they got up there. And many have tried. The Japanese had a project to show how it was done, and they failed miserably, and so did everybody else. To this very day, we couldn't duplicate it. So we have no idea what they're for. Could they be for time travel? Oh my, yes, of course they could. West of the Rockies, you're on the air. Hello.

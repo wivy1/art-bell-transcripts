@@ -569,7 +569,7 @@ Almost it's all it was almost as bad as actually I think I almost dislocated my 
 Nice. Well, as I was saying, I saw somebody earlier yesterday dislocate their shoulder, but they were in the NFL. Hey, what about that Green Bay? At least something to be happy about. International line, you're on the air. Where are you calling from, please?
 
 [00:32:59] Caller 8 (Max):  
-Hi, Art. This is Maxim Kanda calling.
+Hi, Art. This is Max from Canada calling.
 
 [00:33:01] Art Bell:  
 Okay.

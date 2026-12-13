@@ -1479,7 +1479,7 @@ I I saw.
 In other words, they showed you images of Lemuria, for example, prior to the the great flood.
 
 [01:42:22] Robert D. Miles:  
-Exactly, and the the tilting of the planet, which was the method that that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many many times on Earth, and if and you know yourself, you probably studied Earth changes,And how many times the Earth has gone through these cycles?
+Exactly, and the the tilting of the planet, which was the method that that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many many times on Earth, and if and you know yourself, you probably studied Earth changes, And how many times the Earth has gone through these cycles?
 
 [01:42:47] Art Bell:  
 Yes.
@@ -1530,7 +1530,7 @@ Want to take a ride?
 Why it's back? Sometimes you get more of a ride than you expect. Robert D. Miles is my guest, and what began in a kind of an interesting gentle way just took off like a rocket ship, like one just went out of the park in New York, you know. So we'll get back to Robert in a moment.
 
 [01:48:52] Art Bell:  
-All right. In the beginning of the program, I took quite a special effort to, when I first introduced Robert and got him on the air, to sort of take him through what his life had been, what he had done, and the kind of work he had done, which was very normal, and the kind of thing he had done, building boats that was very adventurous and sailing to Hawaii and oh, on and on, all very normal stuff. And however, however, Robert, when you start talking about, you know,Star Trek, Star Wars kind of stuff, and federations and battles between these guys and these guys, and you start getting stuff like Jim here from Littleton, Colorado, who writes, " This guy inhaled a few too many epoxy fumes when he was building those boats. Next thing you know, he's going to tell us the Federation killed Kennedy." Geez, well, you know that's the kind of thing you're going to get. You've got to understand when you start talking about the kind of things you laid out in the last ten minutes or so. You know, people are going to say, " Hey, we're dealing with whack here."
+All right. In the beginning of the program, I took quite a special effort to, when I first introduced Robert and got him on the air, to sort of take him through what his life had been, what he had done, and the kind of work he had done, which was very normal, and the kind of thing he had done, building boats that was very adventurous and sailing to Hawaii and oh, on and on, all very normal stuff. And however, however, Robert, when you start talking about, you know, Star Trek, Star Wars kind of stuff, and federations and battles between these guys and these guys, and you start getting stuff like Jim here from Littleton, Colorado, who writes, " This guy inhaled a few too many epoxy fumes when he was building those boats. Next thing you know, he's going to tell us the Federation killed Kennedy." Geez, well, you know that's the kind of thing you're going to get. You've got to understand when you start talking about the kind of things you laid out in the last ten minutes or so. You know, people are going to say, " Hey, we're dealing with whack here."
 
 [01:50:03] Robert D. Miles:  
 Yeah, I can appreciate those kind of comments, and I'm quite prepared for it, Art.
@@ -1794,10 +1794,10 @@ And not only to build it, but during the process of building it, to communicate 
 The worst,
 
 [02:06:31] Robert D. Miles:  
-The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to to being on this planet, art,And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
+The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
 
 [02:07:26] Art Bell:  
-Well, maybe,Maybe you have not you have not yet convinced me that you have the answers. You you you sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
+Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You you you sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
 [02:08:14] Unknown Speaker 4:  
 Find

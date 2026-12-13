@@ -92,7 +92,7 @@ I'm a very firm believer because I pretty much believe that aliens have been vis
 Why do you believe that? What evidence do you see?
 
 [00:32:54] Caller 2 (Dave):  
-Well, like the abductions that we have evidence of recently, you know, people saying,Aliens are always tampering with their genitals and such. Who knows what kinds of experiments you know they have been performing in their labs or whatever. But it's
+Well, like the abductions that we have evidence of recently, you know, people saying, Aliens are always tampering with their genitals and such. Who knows what kinds of experiments you know they have been performing in their labs or whatever. But it's
 
 [00:33:09] Art Bell:  
 True.
@@ -777,7 +777,7 @@ Hate to burst your bubble, the bank has its money back.
 It does.
 
 [01:13:06] Caller 7:  
-Yes. Here is a simple fact that a lot of Americans don't seem to understand: cashiers' checks can be voided by the issuer. And if he went to this bank and bought the cashier's check, and it's their cashier's check,They have a record of the number of the cashier's check, and they know what it is. They're trying to get a hold of the piece of paper that's in the safety deposit box. It's just a loose end.
+Yes. Here is a simple fact that a lot of Americans don't seem to understand: cashiers' checks can be voided by the issuer. And if he went to this bank and bought the cashier's check, and it's their cashier's check, They have a record of the number of the cashier's check, and they know what it is. They're trying to get a hold of the piece of paper that's in the safety deposit box. It's just a loose end.
 
 [01:13:41] Art Bell:  
 All right, that all right. That was done.

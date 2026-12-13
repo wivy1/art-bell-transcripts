@@ -371,7 +371,7 @@ Altitude right now. What's your altitude?
 Elevation 2,500. Everything's A-okay.
 
 [00:26:42] Ground crew (recording):  
-Hey, everybody down here says to cut it and get down now. Cut your [inaudible] and come down now. Everyone wants you down now. Can you please?
+Hey, everybody down here says to cut it and get down now. Cut your [unclear: goods] and come down now. Everyone wants you down now. Can you please?
 
 [00:26:49] Larry Walters:  
 It would be unsafe. There's houses. It's unsafe. If I get to safe terrain, yes.
@@ -425,7 +425,7 @@ Well, you try to come down slowly, and if you - you can always, if you start com
 Altitude, 4,750 feet. All systems are normal here.
 
 [00:30:24] Ground crew (recording):  
-You're coming down to the [inaudible] area now, but I can't promise you, but there's so many -
+You're coming down San Pedro area now, but I can't promise you, but there's so many -
 
 [00:30:30] Larry Walters:  
 What?
@@ -449,7 +449,7 @@ Can you cut a few so you can start coming down a little more, and then see if we
 It'd be very hazardous if I did right now. Over.
 
 [00:31:03] Ground crew (recording):  
-We've got the glasses, [inaudible]? We've got the glasses and they're okay. Nothing wrong with the glasses down here. Over.
+We've got the glasses, did they break? We've got the glasses and they're okay. Nothing wrong with the glasses down here. Over.
 
 [00:31:10] Larry Walters:  
 That's good news.
@@ -473,7 +473,7 @@ We can only see your balloons, but maybe when you get over, you're going to go i
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
 [00:31:52] Ground crew (recording):  
-When you look down at the houses now, you're looking at our house. You're looking at my house right now. Over. Can you hear me? [inaudible] now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
+When you look down at the houses now, you're looking at our house. You're looking at my house right now. Over. Can you hear me? You're over our house, [unclear] now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
 
 [00:32:14] Larry Walters:  
 Now, Carol, switch to channel 14. Over.
@@ -482,13 +482,13 @@ Now, Carol, switch to channel 14. Over.
 All righty.
 
 [00:32:25] Radio operator (recording):  
-KLW-91602, this is [name unclear], REACT, KBW-8882, Unit 66. Sir, can you identify your location at this time?
+KLW-91602, this is Santiago REACT, KBW-8882, Unit 66. Sir, can you identify your location at this time?
 
 [00:32:35] Larry Walters:  
 Uh, I can. From my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over. They should have me on radar. Over.
 
 [00:32:47] Radio operator (recording):  
-Roger. What kind of assistance can I obtain for you, sir? This station is equipped with VHF and also [inaudible].
+Roger. What kind of assistance can I obtain for you, sir? This station is equipped with VHF and also landline, ra- uh, telephone.
 
 [00:32:58] Larry Walters:  
 Uh, I'm going into a gradual descent, and where I'll be on the descent, I don't know. And I can see a freeway. I believe I see the interchange of the - I can see the ports of Los Angeles. I can see a freeway, which is probably the 405, so that would make it the Long Beach Freeway. I mean the Long Beach Airport. Over.
@@ -506,19 +506,19 @@ Sir, if you're at 13,000 feet in the air, what airport did you take off from?
 This is KLW-91602. I'm having difficulty picking up your signal. Over. Could you please repeat?
 
 [00:33:57] Radio operator (recording):  
-KLW-91602, do you have [inaudible] capability?
+KLW-91602, do you have sideband capability?
 
 [00:34:02] Larry Walters:  
 I'm talking with a five-watt portable CB handheld unit. Over.
 
 [00:34:09] Ground crew (recording):  
-Breaking into conversation, this is KRR-91405, ground control of [inaudible]. Am I being copied? Over.
+Breaking into conversation, this is KRR-91405, ground control of, [unclear: craft], of- Am I being copied? Over.
 
 [00:34:25] Radio operator (recording):  
 What airport did you depart from?
 
 [00:34:27] Larry Walters:  
-The closest airport would be [inaudible]. That airport would be closest from my departure.
+The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.
 
 [00:34:39] Mark Barry:  
 Mr. Bell. Yes, I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
@@ -554,7 +554,16 @@ Yeah, go ahead.
 Okay.
 
 [00:35:46] Radio operator (recording):  
-[Inaudible] airport? Roger, that's fine. Sir, can you give me the direction of your drift in the winds aloft? Over. [inaudible] KLW-91602, [inaudible].
+Say again the name of the airport?
+
+[00:35:49] Larry Walters:  
+Torrance. Torrance Airport.
+
+[00:35:51] Radio operator (recording):  
+Roger, that's Torrance. Sir, can you give me the direction of your drift in the winds aloft? Over.
+
+[00:36:06] Larry Walters:  
+This is KLW-91602, [unclear].
 
 [00:36:09] Larry Walters:  
 I can make out a path. I can make out what appears to be a cluster of maybe about twelve, maybe like oil storage tanks. Over.
@@ -602,10 +611,13 @@ Could you please repeat?
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:37:28] Larry Walters:  
-Well, the difficulty is, this is an unauthorized balloon launch, and I know I'm interfering with federal airspace, and I'm sure my ground crew has [inaudible] the proper authorities, but just to call them and tell them that I'm okay.
+Well, the difficulty is, this is an unauthorized balloon launch, and I know I'm interfering with federal airspace, and I'm sure my ground crew has [unclear: alerted] the proper authority, but just to call them and tell them that I'm okay.
 
 [00:37:47] Radio operator (recording):  
-Roger. Stand by this frequency. All stations, [inaudible]. Over.
+Roger, that's affirmative. Stand by this frequency.
+
+[00:37:55] Larry Walters:  
+I'll stay on the frequency. Over.
 
 [00:37:57] Larry Walters:  
 Okay.

@@ -703,7 +703,7 @@ All right, sir, but stop for a second.
 Okay.
 
 [00:50:09] Art Bell:  
-As I discussed with Ann earlier, when I took my cat in to be euthanized,Crying and I was just emotionally distraught. And the cat was euthanized. The vet told me he would take care of the body.
+As I discussed with Ann earlier, when I took my cat in to be euthanized, Crying and I was just emotionally distraught. And the cat was euthanized. The vet told me he would take care of the body.
 
 [00:50:25] Caller 1 (Ruel):  
 Right.

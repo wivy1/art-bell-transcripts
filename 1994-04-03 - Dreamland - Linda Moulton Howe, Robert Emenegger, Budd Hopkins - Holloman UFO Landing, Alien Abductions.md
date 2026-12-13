@@ -210,7 +210,7 @@ Sure.
 So therefore, it's a long way away from a sort of a cold-blooded, clear-eyed claim for anybody.
 
 [00:18:25] Art Bell:  
-Well, maybe it's easier for the storyteller, no matter how it is, how real it is to the individual. But maybe it's easier for the storyteller to, in essence, give themselves an out if the other guy, hearing the story, says, "Boy, what a [unclear: once upon a lonely]."
+Well, maybe it's easier for the storyteller, no matter how it is, how real it is to the individual. But maybe it's easier for the storyteller to, in essence, give themselves an out if the other guy, hearing the story, says, "Boy, what a bunch of baloney."
 
 [00:18:39] Budd Hopkins:  
 Yeah. Well, I don't think it's so much the fear, although that does enter into it, the fear of ridicule. It's the fact that if you accept the reality yourself, what this does to your whole belief system about virtually everything in the world.

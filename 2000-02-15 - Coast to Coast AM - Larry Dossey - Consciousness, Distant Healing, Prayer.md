@@ -1670,7 +1670,7 @@ I've considered that really carefully and don't reject it as absolutely possible
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach our at one seven seven five seven two seven twelve twenty-two. The wild card line is open at one seven seven five seven two seven twelve ninety-five. And to call it on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:21:24] Art Bell:  
-Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM.All right, here we go again. Open lines. First time caller line. You're on the air. Good morning.
+Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM. All right, here we go again. Open lines. First time caller line. You're on the air. Good morning.
 
 [02:21:53] Caller 17 (Jasmine):  
 Hi. Hi. This is Jasmine from Iowa.
@@ -1847,7 +1847,7 @@ A lot of people it is, but I'm talking about the medical scientific establishmen
 Think the mainstream is going more spiritual now.
 
 [02:26:42] Art Bell:  
-It is. Oh, that is definitely the direction. There's no question about it. But I'm afraid that the establishment, the the current establishment in science and medicine, is even though they may have a program in a college,Even though Duke may be doing studies, and even though in 75% of the higher institutions of learning in medicine, there may be some sort of attention paid to this, it's still, believe me, on the back burner compared to where it needs to be, based on what we think it can do. West of the Rockies, you're on the air. Hi.
+It is. Oh, that is definitely the direction. There's no question about it. But I'm afraid that the establishment, the the current establishment in science and medicine, is even though they may have a program in a college, Even though Duke may be doing studies, and even though in 75% of the higher institutions of learning in medicine, there may be some sort of attention paid to this, it's still, believe me, on the back burner compared to where it needs to be, based on what we think it can do. West of the Rockies, you're on the air. Hi.
 
 [02:27:20] Caller 20:  
 Yes, Opel.

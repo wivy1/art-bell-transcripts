@@ -631,7 +631,7 @@ Am. Hi, Guy. Thank you for coming on the program.
 Nice to be here.
 
 [00:37:28] Art Bell:  
-Guy,Guy, if you could briefly tell us about yourself, who are you?
+Guy, Guy, if you could briefly tell us about yourself, who are you?
 
 [00:37:34] Guy Kirkwood:  
 Well, I'm a retired pilot. The and as you know, Stephen Greer had requested that I attend the meetings in Washington D.C. to testify into the congressional hearings. This was several months ago. A few weeks ago, I received the package of itinerary and travel arrangements.
@@ -1306,7 +1306,7 @@ Yeah,
 And they're doing it by putting us under the pressure of questions,
 
 [01:21:28] Art Bell:  
-And the pressure is increasing. And that's true. And again, you know, this this that's why I wrote this book because in society right now there's a big argument kind of going on about whether what I call the quickening, without boring everybody by defining it again simply a result of more media, and or whether it's real. And so I thought, you know, do some research and really come up with the answers and try and prove that it's not just more mass media and more communication. That by God, across the whole human spectrum, things are accelerating and we're moving toward something. I don't know what. I'm not a prophet. Tomorrow night, oh, a very rare interview tomorrow night with Elizabeth Clare Prophet. She is one. We'll ask her. But I'm not a prophet. I'm just a you know a talk show host who's been observing the news. And so I thought I would lay it out in this book. And when it gets out, it's going to make a lot of people kind of angry. I think.I
+And the pressure is increasing. And that's true. And again, you know, this this that's why I wrote this book because in society right now there's a big argument kind of going on about whether what I call the quickening, without boring everybody by defining it again simply a result of more media, and or whether it's real. And so I thought, you know, do some research and really come up with the answers and try and prove that it's not just more mass media and more communication. That by God, across the whole human spectrum, things are accelerating and we're moving toward something. I don't know what. I'm not a prophet. Tomorrow night, oh, a very rare interview tomorrow night with Elizabeth Clare Prophet. She is one. We'll ask her. But I'm not a prophet. I'm just a you know a talk show host who's been observing the news. And so I thought I would lay it out in this book. And when it gets out, it's going to make a lot of people kind of angry. I think. I
 
 [01:22:31] Whitley Strieber:  
 Would agree with that, Arnold.

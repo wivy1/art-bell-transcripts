@@ -139,7 +139,7 @@ No, not quite. I have a satellite dish and a cordless telephone.
 Ha ha ha ha.
 
 [00:15:34] Caller 2 (Jessie):  
-But when I was 14, I was spending the night out in the bush. This is a big rite of passage, and my brothers all did it when they were 12. My dad made me to wait till I was 14 because I'm a girl.So I spent the night out there. I had my dog with me, who was about as brave as your average dormouse.
+But when I was 14, I was spending the night out in the bush. This is a big rite of passage, and my brothers all did it when they were 12. My dad made me to wait till I was 14 because I'm a girl. So I spent the night out there. I had my dog with me, who was about as brave as your average dormouse.
 
 [00:15:49] Art Bell:  
 Yeah. By the way, would a girl be a werewolf, technically, or would a girl? Would there be another term for a female?

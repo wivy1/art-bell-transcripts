@@ -1037,7 +1037,7 @@ So the world has changed a very great deal since 1918. If we were to Make a comp
 Well, that's what they're looking at. Is that 1918 was estimates go from 50 to 100 million died in about a year, and with about maybe five or 10 percent death rate. And so they figure that with the current population in the you know Russia and China, especially China and Asia, have gotten really into you know raising chickens and pigs, and you know really gotten into raising these animals. That's how we come up with the number that the CDC says 100 million, and people like Dr. Osterholm said, worst case scenario will be one billion dead.
 
 [01:30:52] Art Bell:  
-For most diseases, doctor, people say, you know, forget getting a flu shot. For God's sake,s just eat and live a healthy life and bolster your immune system, and you're not going to get these things. But if I'm reading what you've written correctly, you're saying the people with really hot immune systems are going to be the first to go down.
+For most diseases, doctor, people say, you know, forget getting a flu shot. For God's sakes, just eat and live a healthy life and bolster your immune system, and you're not going to get these things. But if I'm reading what you've written correctly, you're saying the people with really hot immune systems are going to be the first to go down.
 
 [01:31:17] Gary C. Ridenour:  
 Yeah, that's. I've received a number of emails today from people who've purchased the book and said, " What about selenium? If we take selenium, do you think that would help us to resist this by increasing our immune system,

@@ -259,7 +259,7 @@ Oh, yeah. Do
 Do listeners? You mean they get? The
 
 [00:12:11] Ken Goddard:  
-The author's dream is to be surrounded by hundreds of copies of your books, and you have this illusion that people will be climbing over each other and grab the last one. I was able in a in a shopping mall when the first time I did it, surrounded by all those books, and for a half hour, no one would come near me [unclear: until finding a small chocolate tab. What I was doing up there, if I was really a writer, a lesser little soul,] I talked to her for two minutes, encouraged her to be a writer, and adults finally came towards me. I learned to bring somebody with me to talk to.
+The author's dream is to be surrounded by hundreds of copies of your books, and you have this illusion that people will be climbing over each other and grab the last one. I was able in a in a shopping mall when the first time I did it, surrounded by all those books, and for a half hour, no one would come near me until finally a small [unclear] what I was doing up there, if I was really a writer. Bless her little soul, I talked to her for two minutes, encouraged her to be a writer, and adults finally came towards me. I learned to bring somebody with me to talk to.
 
 [00:12:42] Art Bell:  
 I see. Well, I'll bring my little entourage. I'll bring my wife. She'll be there, and my wife. A few days. You won't put up with it anymore. Hi, mine may not. Well, this is gonna be my only only time I'm ever doing it. All right, let's try one more quick call here for the bottom of the hour. First time caller line. You're on the air with Ken Goddard. Hi. Hi
@@ -405,13 +405,31 @@ Really?
 Really?
 
 [00:19:28] Caller 7 (Steve):  
-No kidding. Wow. Where you?
+No kidding. Wow.
 
 [00:19:30] Art Bell:  
-This
+Where, where are you?
 
 [00:19:31] Caller 7 (Steve):  
-Is my name is Steve. I'm in the Twin Cities. Twin Cities. [unclear: It's Cole.] I have a comment for you and your guest, and then a question. Okay. I've been listening to you, Art, for oh, about a month or so. I've been really impressed. Thank you. And this guest is by far your best, and you are really intelligent. I don't take you that. And this is a great show. I have a question for you. You mentioned last week, or when you introduced Ken as a guest, you said that he would be talking about a virus in Australia. Yes, we've spent a long time doing that. Yeah, you did, and this was concerning rabbits. Yes, I heard something about a virus in Australia, oh, a couple weeks ago that was killing horses. I think it was eating their lungs, and the farmer that owned seven or nine horses that died also caught it. Also caught it and died. Do you know anything about that? Oh
+This is- my name is Steve. I'm in the Twin Cities.
+
+[00:19:34] Art Bell:  
+Twin Cities.
+
+[00:19:35] Caller 7 (Steve):  
+It's cold. I have a comment for you and your guest, and then a question.
+
+[00:19:41] Art Bell:  
+Okay.
+
+[00:19:42] Caller 7 (Steve):  
+I've been listening to you, Art, for oh, about a month or so. I've been really impressed.
+
+[00:19:47] Art Bell:  
+Thank you.
+
+[00:19:48] Caller 7 (Steve):  
+And this guest is by far your best, and you are really intelligent. I don't take you that. And this is a great show. I have a question for you. You mentioned last week, or when you introduced Ken as a guest, you said that he would be talking about a virus in Australia. Yes, we've spent a long time doing that. Yeah, you did, and this was concerning rabbits. Yes, I heard something about a virus in Australia, oh, a couple weeks ago that was killing horses. I think it was eating their lungs, and the farmer that owned seven or nine horses that died also caught it. Also caught it and died. Do you know anything about that? Oh
 
 [00:20:30] Art Bell:  
 No, this caller is exactly right. I don't know whether you've heard about it, Ken.
@@ -615,7 +633,7 @@ You can't design a right, but you can't design a by regulation viruses and send 
 Yeah, that's the that's
 
 [00:31:53] Ken Goddard:  
-The problem. I mean, even to regulate a laboratory, it's very hard to know what's going on in a lab. People have made illicit drugs in college chemistry labs while regular experiments are going on. I mean, you know, most things are white powders.Ah, that's a problem. Yeah, you know how much of a police state you want us to be, and where you've got what hundreds of thousands of what FBI agents, my FBI buddies will whack me on the head, going out looking for these things. We don't do that.
+The problem. I mean, even to regulate a laboratory, it's very hard to know what's going on in a lab. People have made illicit drugs in college chemistry labs while regular experiments are going on. I mean, you know, most things are white powders. Ah, that's a problem. Yeah, you know how much of a police state you want us to be, and where you've got what hundreds of thousands of what FBI agents, my FBI buddies will whack me on the head, going out looking for these things. We don't do that.
 
 [00:32:34] Art Bell:  
 All right, east of the Rockies, you're on the air with Ken Goddard.
@@ -762,22 +780,10 @@ Hey Ken, Ken, we're at the top of the hour. How are you doing? Can you hang
 In? Sure, this is fun.
 
 [00:36:20] Art Bell:  
-All right. Well, there's more fun then ahead for you. A copy of the Seattle Times, Thursday, January 18th, and it is entitled under the sports section, Fish and Wildlife. It says, and I'm quoting the headline: " Deadly virus sweeps through sheep herds." A deadly flu virus that nearly wiped out a herd of southeastern Washington bighorn sheep two months ago, has now spread to the treatment facility, and now other herds roaming the breaks. The virus, called [unclear: the oh no, pasture lucis or something], is infecting and causing pneumonia in sheep at the treatment center in Caldwell, Idaho. They've recovered seventy-four sheep; thirty-five have died thus far of it. And so, there it is, right in the middle of your field. Ken, have you heard of this?
+All right. Well, there's more fun then ahead for you. A copy of the Seattle Times, Thursday, January 18th, and it is entitled under the sports section, Fish and Wildlife. It says, and I'm quoting the headline: " Deadly virus sweeps through sheep herds." A deadly flu virus that nearly wiped out a herd of southeastern Washington bighorn sheep two months ago, has now spread to the treatment facility, and now other herds roaming the breaks. The virus, called the, oh no, pasteurellosis or something, is infecting and causing pneumonia in sheep at the treatment center in Caldwell, Idaho. They've recovered seventy-four sheep; thirty-five have died thus far of it. And so, there it is, right in the middle of your field. Ken, have you heard of this?
 
 [00:37:27] Ken Goddard:  
-Yeah,
-
-[00:37:27] Art Bell:  
-I
-
-[00:37:27] Ken Goddard:  
-Have. Something
-
-[00:37:29] Art Bell:  
-That
-
-[00:37:29] Ken Goddard:  
-[unclear: poked me up. Be aware of is] that we have a laboratory specifically designed to deal with these types of disease vectors. It's the Madison Health Lab in Madison, Wisconsin, that was a part of the Fish and Wildlife Service and is now a part of the National Biological Service. They they go after these things much the way we go after our crime scenes, trying to figure out what's happening, trying to contain, control. They have one heck of a
+Yeah, I have. Something that folks may not be aware of is that we have a laboratory specifically designed to deal with these types of disease vectors. It's the Madison Health Lab in Madison, Wisconsin, that was a part of the Fish and Wildlife Service and is now a part of the National Biological Service. They they go after these things much the way we go after our crime scenes, trying to figure out what's happening, trying to contain, control. They have one heck of a
 
 [00:37:58] Art Bell:  
 Job. Contain and control.
@@ -944,19 +950,31 @@ Hello there.
 [00:44:00] Art Bell:  
 Hi. Yes, you're on the air, sir. We don't just pre-screen calls. Where are you? Hello. Hello. Are you there? Last chance. I guess not. Wildcard line, you're on the air with Ken Goddard. Good morning.
 
-[00:44:15] Caller 10:  
-Hi, Art. This is Mark [inaudible]. I just wanted to add a little information to the stuff you were talking about-the horses in Australia. Oh yes, please. Okay, it was about seven months ago. It was at a horse stud farm that out a little ways from Brisbane on the northeast coast of Queensland. There were about nine horses that came down with this unknown virus. Was it a lung infection? Yeah, it was a lung infection.
+[00:44:15] Caller 10 (Mark):  
+Hi, Art. This is Mark [unclear: of Honolulu]. I just wanted to add a little information to the stuff you were talking about-the horses in Australia.
+
+[00:44:25] Art Bell:  
+Oh yes, please.
+
+[00:44:26] Caller 10 (Mark):  
+Okay, it was about seven months ago. It was at a horse stud farm that out a little ways from Brisbane on the northeast coast of Queensland. There were about nine horses that came down with this unknown virus.
+
+[00:44:42] Art Bell:  
+Was it a lung infection?
+
+[00:44:43] Caller 10 (Mark):  
+Yeah, it was a lung infection.
 
 [00:44:45] Art Bell:  
 Did I have it about right when I said it? Because I think I read it in a news release. It dissolved the lungs.
 
-[00:44:51] Caller 10:  
+[00:44:51] Caller 10 (Mark):  
 Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
 
 [00:45:52] Art Bell:  
 There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, " Who cares?" Well, it
 
-[00:46:07] Caller 10:  
+[00:46:07] Caller 10 (Mark):  
 Sounds like there may be a one, three, five percent of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
 
 [00:46:52] Art Bell:  
@@ -1360,7 +1378,7 @@ How you doing, Ken?
 Just fine.
 
 [01:14:51] Caller 17 (David):  
-I don't know why that guy asked about the MHC complex, but if that really has to do with interleukin one and two, doesn't have anything to do with [unclear: firm firm around keto for the five carbon isoprene grouping], etc. This sounds like a biochemistry.
+I don't know why that guy asked about the MHC complex, but if that really has to do with interleukin one and two, doesn't have anything to do with [unclear] for the five-carbon isoprene grouping, etc. This sounds like a biochemistry.
 
 [01:15:06] Ken Goddard:  
 We need to get him on here. My brain's just trying to unravel. Anyway,
@@ -1431,7 +1449,7 @@ With the swine. I was in China for a while, as foolish as it may sound, a diplom
 See that on your bio.
 
 [01:19:10] Ken Goddard:  
-Well, it was sort of a strange deal. I was sent there to help evaluate whether China and Taiwan could enforce the Endangered Species Act, but I'm not sure that our views were going to be very tremendous views. But I did get to see a lot of China. It was fascinating. I did see a lot of people in [unclear: close round with Twine]. Well,
+Well, it was sort of a strange deal. I was sent there to help evaluate whether China and Taiwan could enforce the Endangered Species Act, but I'm not sure that our views were going to be very tremendous views. But I did get to see a lot of China. It was fascinating. I did see a lot of people in [unclear: close around] with, with swine. Well,
 
 [01:19:37] Art Bell:  
 I too was in China last year. Went up into Communist China, and the density of the population there-sure, unbelievable. Yeah, unbelievable. And if something were to ever become loose there, that certainly could be generated there. It could certainly move very quickly through an awful lot of people in that country. Absolutely.

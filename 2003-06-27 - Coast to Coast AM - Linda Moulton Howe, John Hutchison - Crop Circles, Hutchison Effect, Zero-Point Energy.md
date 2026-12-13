@@ -107,7 +107,7 @@ Linda, this photograph appears to show what you might as well call a plasma ball
 Yeah, and what exactly are these lights? These mysterious lights that in some countries they were referred to as plasmas. Well, this week I talked with Andreas Müller, who produces the International Crop Circle Archive and contributes to the excellent German website `InvisibleCircle.com`. At the bottom of my reports tonight, I have all of the links to all of the great websites, including this wonderful German website. And Andreas has been doing a lot of the surveys in the fields now for five or six years. He's very familiar. He sees and meets a lot of people, and he told me that there has been an extraordinary eyewitness in Germany this year who wants to remain anonymous, doesn't want publicity. But Andreas told me what happened.
 
 [00:19:15] Andreas Müller:  
-The interesting thing is that he saw or he described the very same thing that we had described by an eyewitness from 1997, and it was that of.Unnatural. What he saw this light phenomenon coming out of the ground, and it was behind a tree.
+The interesting thing is that he saw or he described the very same thing that we had described by an eyewitness from 1997, and it was that of. Unnatural. What he saw this light phenomenon coming out of the ground, and it was behind a tree.
 
 [00:19:37] Linda Moulton Howe:  
 What description did he make of the light in terms of its size and the color?
@@ -2061,7 +2061,7 @@ Stay right where you are. So, you've got the numbers. If you'd like to question 
 Always get by. I heat
 
 [02:08:57] Unknown Speaker 10:  
-Up, heat up,From coast to
+Up, heat up, From coast to
 
 [02:09:21] Ross Mitchell:  
 Coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. East of the Rockies, call eight hundred eight two five five zero three three, and West of the Rockies call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell,

@@ -1583,7 +1583,7 @@ You do? Yeah. In other words, you don't actually want people to believe it?
 Fundamentally, no. We actually end with the people who actually become members of the temple. We discourage belief entirely. Everything that we are involved with is intended to be self-validated.
 
 [02:15:17] Art Bell:  
-When you ask the question on your website in bold red, " Do you want to live forever?"Do you really mean that?
+When you ask the question on your website in bold red, " Do you want to live forever?" Do you really mean that?
 
 [02:15:26] Nemo Hennessy:  
 Yes, precisely.

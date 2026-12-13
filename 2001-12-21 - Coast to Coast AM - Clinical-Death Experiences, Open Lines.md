@@ -1726,7 +1726,7 @@ Hello. Good morning, Mr. Bell.
 Yes, sir.
 
 [02:47:02] Caller 19 (Raymond):  
-This is Raymond Conner from South Texas.
+This is Raymond calling from South Texas.
 
 [02:47:04] Art Bell:  
 Okay.

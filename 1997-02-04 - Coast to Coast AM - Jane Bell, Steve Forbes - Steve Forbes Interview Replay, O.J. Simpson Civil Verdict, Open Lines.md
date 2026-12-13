@@ -3624,7 +3624,7 @@ That's true.
 And was wondering if that's part of the chain of fire that's supposed to start. Or
 
 [02:35:09] Art Bell:  
-Well, it's it yeah. There's a circle of fire,Circle of which goes up the west coast of the U.S. to the Orient, down near the Philippine Islands, and then back around to South America and on up again. And this is where earthquakes occur.
+Well, it's it yeah. There's a circle of fire, Circle of which goes up the west coast of the U.S. to the Orient, down near the Philippine Islands, and then back around to South America and on up again. And this is where earthquakes occur.
 
 [02:35:28] Caller 57:  
 Okay, there you go. And two more things. The MCI girl, which you love, I think she is the star in the movie Uncle Buck. And second, and finally, LeAnn Rimes is just one of the greatest country stars ever. If you get a chance, go see her and possibly meet her, because she's a very personal girl.

@@ -460,10 +460,10 @@ Green cheese and bologna, then.
 Yeah,
 
 [00:45:34] Art Bell:  
-All right. West of the Rockies, you're on the air with Marshall Barnes.
+All right. West of the Rockies, you're on the air with Marshall Barnes. Hi.
 
 [00:45:36] Caller 2:  
-Hi. How are you doing? [inaudible]
+How are you doing? Uh...
 
 [00:45:38] Art Bell:  
 Where are you, sir?
@@ -610,7 +610,7 @@ But a believer in what
 Stealth stealth aircraft? A believer that there are that there are machines piloted by someone from somewhere else.
 
 [00:55:41] Art Bell:  
-Well, now see, that's where you lose me. Why does it have to be from somewhere else? It might be, but I would say the odds are better that it's some sort of black project. And Marshall, that's what you talked about earlier-that you saw something as well that, in in effect, blinked out. And it would make sense to me that if the Philadelphia experiment occurred, they wouldn't drop that technology. There's no way in hell they'd continue the research. And if you allowed that many years of research, I would imagine today we can literally cloak.Would you imagine that to be true?
+Well, now see, that's where you lose me. Why does it have to be from somewhere else? It might be, but I would say the odds are better that it's some sort of black project. And Marshall, that's what you talked about earlier-that you saw something as well that, in in effect, blinked out. And it would make sense to me that if the Philadelphia experiment occurred, they wouldn't drop that technology. There's no way in hell they'd continue the research. And if you allowed that many years of research, I would imagine today we can literally cloak. Would you imagine that to be true?
 
 [00:56:17] Marshall Barnes:  
 Yeah, exactly. I've heard other stories about it that were in publications, like I think it was Jane's Defense Weekly or something like that. Was supposedly they have some kind of a unmanned flying vehicle that can change, you know, the way it reflects light so it can cloak itself.
@@ -1231,7 +1231,7 @@ Yes.
 And they threatened you with what?
 
 [01:33:28] Caller 14:  
-With my wife, basically. They took me to a a building, the inside of the vehicle. I could not see where I was going, and so I I haven't been in here since. There's just no way.I don't know what happened
+With my wife, basically. They took me to a a building, the inside of the vehicle. I could not see where I was going, and so I I haven't been in here since. There's just no way. I don't know what happened
 
 [01:33:46] Art Bell:  
 To him. How long ago did this happen?
@@ -2035,7 +2035,7 @@ Well, it may also mean that Pahrump, Nevada, is going to be the one world headqu
 I can believe that, but the important thing. I went to sleep tonight, and when I woke up, it was where the man was talking about the turning yourself inside out or turning something inside out.
 
 [02:12:05] Art Bell:  
-He was talking about no turning an energy force back on itself. That's what he was talking about. Yes, the world will be run from Pahrump Nevada. The world will pay homage to Pahrump Nevada. The whole world will look for leadership and direction to Pahrump Nevada. The world is doomed.East of the Rockies, you're on the air. Hello.
+He was talking about no turning an energy force back on itself. That's what he was talking about. Yes, the world will be run from Pahrump Nevada. The world will pay homage to Pahrump Nevada. The whole world will look for leadership and direction to Pahrump Nevada. The world is doomed. East of the Rockies, you're on the air. Hello.
 
 [02:12:54] Caller 28:  
 Hi,
@@ -2152,7 +2152,7 @@ And I do have one discrepancy with it. I mean, I kind of believe in believing be
 Well, would you have believed more or less if you had seen the yeti suddenly appear?
 
 [02:15:56] Caller 29:  
-Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their their trail had came like within one foot of where the yeti was.How'd
+Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their their trail had came like within one foot of where the yeti was. How'd
 
 [02:16:37] Art Bell:  
 You like to hear that out in the woods?
@@ -2260,7 +2260,7 @@ Yeah. Well, I don't think they should be. I think they mess up the economy every
 Probably not is the answer. I would agree with that. Probably not. However, when you look at it realistically, and I'll say it once again, just to be really sure that you understand, that's the only way you're ever going to affect the price, if it can be done at all. Should it be done? That's a very different question. But if it is, as we believe it is, supply and demand, then giving more supply is going to result in lower prices. When you have more available than you have people who wish to buy it, then inevitably the price is going to come down. So I was simply approving the method. Now whether it ought to be done or not, that's an entirely different question. I have to think about that. I would say that you're on the right track. That it's not going to make a great deal of difference. The method is correct. Yeah, I'll think about that a little bit. It's a point well made. Well, all right, we're going to break here at the bottom of the hour. We'll be right back with more unscreened talk radio, spontaneous. When we continue in a moment,
 
 [02:20:47] Art Bell:  
-Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody.This is Coast to Coast AM, whatever that is.
+Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
 [02:21:06] Unknown Speaker 22:  
 Oh,
@@ -2529,145 +2529,145 @@ Right.
 [02:29:03] Art Bell:  
 Thank you. Very, very good movie. If you haven't seen it yet, check it out. Christopher Walken, boy, he's perfect. Perfect in that. Absolutely perfect. It's like the part was made for him, eerily so. I mean, it was really eerie. I don't know whether you've had a chance to see it or not. It's running pay per view, and I think you can rent it. It's called The Prophecy. East of the Rockies, you're on the air. Hi.
 
-[02:29:32] Caller 35:  
-Good morning, [inaudible]. How are you today?
+[02:29:32] Caller 35 (Bob):  
+Good morning, Art Bell. How are you today?
 
 [02:29:33] Art Bell:  
 Fine.
 
-[02:29:34] Caller 35:  
-This is Bob in Nova Scotia, Canada. [inaudible]
+[02:29:34] Caller 35 (Bob):  
+This is Bob in Nova Scotia, Canada calling.
 
 [02:29:37] Art Bell:  
 Nova Scotia.
 
-[02:29:38] Caller 35:  
+[02:29:38] Caller 35 (Bob):  
 I knew that would probably set you back a little bit.
 
 [02:29:40] Art Bell:  
 It does.
 
-[02:29:41] Caller 35:  
+[02:29:41] Caller 35 (Bob):  
 Yeah, I have a satellite dish, and I I'm getting you on F15.
 
 [02:29:46] Art Bell:  
 That's where we are.
 
-[02:29:48] Caller 35:  
+[02:29:48] Caller 35 (Bob):  
 Yeah, but awful bad. Like you're really low on the horizon for me over here.
 
 [02:29:51] Art Bell:  
 I bet we are.
 
-[02:29:52] Caller 35:  
+[02:29:52] Caller 35 (Bob):  
 And you drift in and out real bad.
 
 [02:29:54] Art Bell:  
 I bet we do.
 
-[02:29:56] Caller 35:  
+[02:29:56] Caller 35 (Bob):  
 So, unfortunately enough, I get on F418. That's WTTN,
 
 [02:30:01] Art Bell:  
 Right?
 
-[02:30:01] Caller 35:  
+[02:30:01] Caller 35 (Bob):  
 WTNN, I believe.
 
 [02:30:02] Art Bell:  
 That's right.
 
-[02:30:03] Caller 35:  
+[02:30:03] Caller 35 (Bob):  
 And it's kind of sporadic. The earlier program seems like then they just cut it right off, and they might go to country music or something like that. I'm not sure why they do that.
 
 [02:30:14] Art Bell:  
 F four eighteen. I didn't even know we were on that.
 
-[02:30:16] Caller 35:  
+[02:30:16] Caller 35 (Bob):  
 Yeah, it's on WTTN or WTNN, something like that. G five eighteen or yeah, G five eighteen. Yeah.
 
 [02:30:23] Art Bell:  
 G five eighteen.
 
-[02:30:25] Caller 35:  
+[02:30:25] Caller 35 (Bob):  
 Yeah.
 
 [02:30:25] Art Bell:  
 So it's one of our affiliates.
 
-[02:30:28] Caller 35:  
+[02:30:28] Caller 35 (Bob):  
 I guess so. Yeah. They're carrying some of your programming, like Dreamland the other night.
 
 [02:30:31] Art Bell:  
 Is it? Is it? Sir, is it WWTN? W.
 
-[02:30:34] Caller 35:  
+[02:30:34] Caller 35 (Bob):  
 It could be WWTN. That's I've only listened to it on a couple occasions.
 
 [02:30:39] Art Bell:  
 Okay, that's in Nashville.
 
-[02:30:41] Caller 35:  
+[02:30:41] Caller 35 (Bob):  
 Yeah. Yeah. Anyways, I had a daylight sighting of a UFO when I was younger, and you know I'm kind of hooked.
 
 [02:30:48] Art Bell:  
 What do you What do you do in Nova Scotia?
 
-[02:30:50] Caller 35:  
+[02:30:50] Caller 35 (Bob):  
 I'm electronics technician, computer repair, stuff like that.
 
 [02:30:54] Art Bell:  
 All right.
 
-[02:30:54] Caller 35:  
+[02:30:54] Caller 35 (Bob):  
 Mm-hmm. I've got a question posed for your listeners, and maybe you might have the answer to yourself. Is there another feed on the satellite dish besides those two?
 
 [02:31:06] Art Bell:  
 No, I mean you knew of one, I didn't even know of. Yeah.
 
-[02:31:11] Caller 35:  
+[02:31:11] Caller 35 (Bob):  
 I've been going to the internet trying to get data, you know, like your affiliates and comparing your affiliates to all the audio carriers that are on the satellite dish. Ah,
 
 [02:31:20] Art Bell:  
 Now we are on real audio on the internet.
 
-[02:31:23] Caller 35:  
+[02:31:23] Caller 35 (Bob):  
 Yeah, I understand that, see, but I'm not fortunate enough at the present time to have a PC in the house right now.
 
 [02:31:29] Art Bell:  
 Oh,
 
-[02:31:30] Caller 35:  
+[02:31:30] Caller 35 (Bob):  
 I you know the only ones I have been is the ones in repair and out the door again.
 
 [02:31:33] Art Bell:  
 Oh, I see.
 
-[02:31:34] Caller 35:  
+[02:31:34] Caller 35 (Bob):  
 But I generally just go to friends' houses. And right now I'm kind of decorating. I'm just waiting to see where the market is going to go with these new five eighty sixes are coming out.
 
 [02:31:42] Art Bell:  
 Mm-hmm.
 
-[02:31:44] Caller 35:  
+[02:31:44] Caller 35 (Bob):  
 But I enjoy your show immensely.
 
 [02:31:47] Art Bell:  
 Well, I'm glad you enjoy it, and it's good to know we've got.
 
-[02:31:49] Caller 35:  
+[02:31:49] Caller 35 (Bob):  
 It was really moving.
 
 [02:31:51] Art Bell:  
 Glad to know we've got a listener in Nova Scotia.
 
-[02:31:53] Caller 35:  
+[02:31:53] Caller 35 (Bob):  
 Yeah, well, put a little flag there in the map for New Glasgow, Nova Scotia.
 
 [02:31:56] Art Bell:  
 All right, my friend. Thank you.
 
-[02:31:57] Caller 35:  
+[02:31:57] Caller 35 (Bob):  
 Have a good day, Art.
 
 [02:31:59] Art Bell:  

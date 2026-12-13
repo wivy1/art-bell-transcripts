@@ -263,7 +263,10 @@ All right. In the real world. Dan, stand by just one moment, please. I've got to
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:27:30] Art Bell:  
-Good evening, everybody. I'm Art Bell. We're running a little late to Budd Hopkins. We'll get to him shortly. I've got Linda Moulton Howe and Dan Drasin in Boulder, Colorado. The subject is the Mars Observer mission, what might be on Mars, and back to them. Folks, You're back on the air once again, [unclear: Harris].
+Good evening, everybody. I'm Art Bell. We're running a little late to Budd Hopkins. We'll get to him shortly. I've got Linda Moulton Howe and Dan Drasin in Boulder, Colorado. The subject is the Mars Observer mission, what might be on Mars, and back to them. Folks, you're back on the air once again.
+
+[00:27:53] Dan Drasin:  
+Art.
 
 [00:27:53] Linda Moulton Howe:  
 The issue here was what possibly could be the motivation for a policy of government silence and all this, and is it just to prevent public panic, or is it to keep the social, financial, and other status quo in place? And if that is the reason, how are we going to move on with getting on to the fact that we're not alone in the universe? And here's Dan.

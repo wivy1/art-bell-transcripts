@@ -254,7 +254,7 @@ And then I, as I continue to turn counterclockwise, now my front fork is facing 
 
 Now as I'm starting to come closer to the rear wheels, I'm hearing you know I'm hearing the sound of the tires now. I'm hearing. Oh yeah. I'm going. Oh God, please let it just be fast. And I- I'm- as I was about my little front tire of the chopper was about I would say an inch. It got an inch close to those rear tires, and I knew it was going to just suck me in and pound on me and blow me up. So I was ready for it, and I'm holding on really tight.
 
-And then suddenly at the last second it just went, wham! It just totally went counterclockwise and shot me out from under that truck across the left-hand lane and into a ditch. Because on Route [unclear: Nine Oh] 95, there's this long, you know, ditch in the middle that just goes on. Anyhow, it threw me into this ditch.
+And then suddenly at the last second it just went, wham! It just totally went counterclockwise and shot me out from under that truck across the left-hand lane and into a ditch. Because on Route nine- oh, I-95, there's this long, you know, ditch in the middle that just goes on. Anyhow, it threw me into this ditch.
 
 Now the bike is on top of me, and I hear in the distance I hear, you know, the truck slowing up. Thank God the guy didn't slow up while I was under there. And I hear, you know, in the distance, and then I hear, and I'm going, oh God, this gas dropping on my hot engine. Now I'm going on. I'm looking, thinking about.
 
@@ -425,7 +425,13 @@ Well, you know what? First of all, it's not that strange that the Bin Laden fami
 And no, and that the Bush Family knew about 9/11.
 
 [00:33:01] Art Bell:  
-No, [unclear: Hogwarts monster]. Give me a break. Come on, give me a break. If the president of the United, come on now. If the president of the United States knew that two buildings in New York and the Pentagon were going to be destroyed or in part destroyed, you think that he would just sit back and do nothing? Do you honestly believe that?
+No, hogwash.
+
+[00:33:03] Caller 4:  
+Monster. A monster plan.
+
+[00:33:03] Art Bell:  
+Oh, oh, oh, give me a break. Come on, give me a break. If the president of the United, come on now. If the president of the United States knew that two buildings in New York and the Pentagon were going to be destroyed or in part destroyed, you think that he would just sit back and do nothing? Do you honestly believe that?
 
 [00:33:23] Caller 4:  
 I believe that paranoia is reality on a finer scale, Art.
@@ -729,7 +735,7 @@ Well, I think after having conversations like this for years with people, includ
 Sure,
 
 [00:52:24] Dean Radin:  
-I've come to the conclusion that you can't convince anybody of anything,Especially if you're starting from a strong position beforehand, and this goes for both believers and skeptics. It's extremely difficult to push somebody's belief away from where it is, provided that it's quite strong to begin with.
+I've come to the conclusion that you can't convince anybody of anything, Especially if you're starting from a strong position beforehand, and this goes for both believers and skeptics. It's extremely difficult to push somebody's belief away from where it is, provided that it's quite strong to begin with.
 
 And just to give you an example from skeptics who read the preface, they come away thinking that I am a super egotistical maniac of some type because I'm making a claim in the preface that I think I know something, and of course, from their point of view, which is on the hard right in political terms, they think that they know what the truth is, and therefore anyone who says anything other than that is basically nuts. And on the other side, if somebody's coming from a strong left position, the New Age position, they will look at what I said and feel confused as to why I'm giving any credence at all to the skeptical side.
 

@@ -881,13 +881,13 @@ And that was based on Jack Anderson's life, right?
 And Jack, I remember you doing a cameo here and there.
 
 [01:28:38] Jack Anderson:  
-I tell you, I don't think that it was. I've had all kinds of Hollywood people wanting to build a TV show around our operation. We had a unique operation. I'll tell you that. The best way to understand our operation would be to you've seen the movie, the TV show, M*A*S*H.
+I tell you, I don't think that it was. I've had all kinds of Hollywood people wanting to build a TV show around our operation. We had a unique operation. I'll tell you that. The best way to understand our operation would be to you've seen the movie, the TV show, M\*A\*S\*H.
 
 [01:29:06] Art Bell:  
 Oh yes, sure.
 
 [01:29:07] Jack Anderson:  
-TV series. We were sort of a Washington M*A*S*H, an irreverent group of reporters who.
+TV series. We were sort of a Washington M\*A\*S\*H, an irreverent group of reporters who.
 
 [01:29:16] Caller 4:  
 Why I'm asking because that sitcom was very, very blunt.

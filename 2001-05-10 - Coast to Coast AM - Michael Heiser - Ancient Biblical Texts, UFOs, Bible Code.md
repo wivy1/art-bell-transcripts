@@ -1522,19 +1522,19 @@ As far as the Bible Code is concerned, we tried that on the Maltese language, wh
 [02:32:25] Art Bell:  
 Well, I agree with that, and Mike obviously agrees with that as well. First time caller, line. You're on the air with Mike Heiser. Hi.
 
-[02:32:32] Caller 11 (Colin):  
-Hi. Thanks for taking my call. I'm Colin from Minneapolis, Minnesota.
+[02:32:32] Caller 11:  
+Hi. Thanks for taking my call. I'm calling from Minneapolis, Minnesota.
 
 [02:32:36] Art Bell:  
 Yes, sir.
 
-[02:32:37] Caller 11 (Colin):  
+[02:32:37] Caller 11:  
 I have two questions. First of all, I really appreciate Mike's tone and attitude. Obviously, very well studied, but also with a very understanding and patient spirit with those of us who aren't as well studied. I'd like to ask two questions. The first, obviously, you have a lot of respect for the scriptures and the accuracy of the scriptures. I'm wondering if you have had chance to argue with or write anything about people such as Timothy Freke, I believe you pronounce his name that way, The Jesus Mysteries, where he bases
 
 [02:33:14] Michael Heiser:  
 Not familiar with it.
 
-[02:33:15] Caller 11 (Colin):  
+[02:33:15] Caller 11:  
 He basically says that the entire Jesus story is mythology based on Orpheus and Dionysus from you know ancient mythologies going back to you know very ancient times, and that basically the entire story is plagiarized from other stories and other settings, you know, from Plato to you know fill in the blank. And I'm wondering if you haven't looked into that, if at some point if you could just jot the name down, there's a whole user group out there in the net, the Jesus Mysteries. If you might post something on your website after looking at that, because they have some pretty compelling things that they have to say regarding that. I won't waste a lot of time. Art, have you heard anything about that?
 
 [02:34:02] Art Bell:  
@@ -1559,7 +1559,7 @@ Well, okay. I wanted to thank your guest first of all because he's the first one
 Right
 
 [02:34:33] Caller 12:  
-Now, one thing that he has not done, though, and I've never again heard anyone discuss this, is what about the use of colloquialisms in the Bible and in other things? I mean, we have these phrases that are just-it's a-it's a coined expression that we just use in a generic fashion, and today it makes sense. Where it won't make sense a hundred or a thousand years from now, like you know, we called on the-I'll just on the television show M*A*S*H. Frank Burns was called Ferret Face. That doesn't mean he was a six-foot-tall walking ferret. That just means that he had a very strange-looking face.
+Now, one thing that he has not done, though, and I've never again heard anyone discuss this, is what about the use of colloquialisms in the Bible and in other things? I mean, we have these phrases that are just-it's a-it's a coined expression that we just use in a generic fashion, and today it makes sense. Where it won't make sense a hundred or a thousand years from now, like you know, we called on the-I'll just on the television show M\*A\*S\*H. Frank Burns was called Ferret Face. That doesn't mean he was a six-foot-tall walking ferret. That just means that he had a very strange-looking face.
 
 [02:35:05] Art Bell:  
 It's a good point.
@@ -2561,7 +2561,7 @@ What he says does make some sense.
 Yep.
 
 [03:26:18] Caller 23 (Jason):  
-This is Jason Con from Portland.
+This is Jason calling from Portland.
 
 [03:26:20] Art Bell:  
 Yes, sir.

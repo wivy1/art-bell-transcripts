@@ -2348,7 +2348,7 @@ Oh, absolutely.
 All right. That's excellent, and I thank you for the call. It was a good one. And I you know it may be a really valid service for some people, both in the giving and the receiving.
 
 [03:29:03] Sylvia Browne:  
-Yeah, especially with somebody like her. But let me tell you something in my own research, and this is not all of them. Most of the time, it's like reading from a script. I mean, I really investigated this quite a bit, and then when I was asked to be on this line, they said, "Well, you can train people."I said, "I can't train people to do this."
+Yeah, especially with somebody like her. But let me tell you something in my own research, and this is not all of them. Most of the time, it's like reading from a script. I mean, I really investigated this quite a bit, and then when I was asked to be on this line, they said, "Well, you can train people." I said, "I can't train people to do this."
 
 [03:29:21] Art Bell:  
 I have always stayed away from 900 lines only because of the public perception of them. It's-

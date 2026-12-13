@@ -1540,31 +1540,37 @@ The fact is that the beat goes on. The research is being done, and we've got som
 [03:23:03] Art Bell:  
 I hear you. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Where are you, please?
 
-[03:23:10] Caller 3 (Mark Gardner):  
-Hello. Hello. Yes, my name is Mark Gardner, Kansas.
+[03:23:10] Caller 3 (Mark):  
+Hello.
+
+[03:23:11] Art Bell:  
+Hello.
+
+[03:23:11] Caller 3 (Mark):  
+Yes, my name is Mark. Gardner, Kansas.
 
 [03:23:14] Art Bell:  
 Hi, Mark.
 
-[03:23:14] Caller 3 (Mark Gardner):  
-KCMO 710 there with attitude.
+[03:23:14] Caller 3 (Mark):  
+Listening to KCMO 710 there with attitude.
 
 [03:23:17] Art Bell:  
 Yeah, with Mike Murphy. There's an air track.
 
-[03:23:21] Caller 3 (Mark Gardner):  
+[03:23:21] Caller 3 (Mark):  
 Yeah, listen to him too. Well, good morning, gentlemen. Say, do you know the organization that has stolen the tapes?
 
 [03:23:31] Richard C. Hoagland:  
 We know exactly who has. And see, I'm not mentioning names tonight because basically I'm playing brinksmanship.
 
-[03:23:36] Caller 3 (Mark Gardner):  
+[03:23:36] Caller 3 (Mark):  
 I see.
 
 [03:23:37] Richard C. Hoagland:  
 If these things and these efforts do not cease and desist, and we don't get our property back, the next show I do with Art, I will name names.
 
-[03:23:46] Caller 3 (Mark Gardner):  
+[03:23:46] Caller 3 (Mark):  
 All right. Okay. Well, I'll be listening then.
 
 [03:23:50] Art Bell:  

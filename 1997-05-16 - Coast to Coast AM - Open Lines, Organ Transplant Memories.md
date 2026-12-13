@@ -2207,8 +2207,11 @@ Yeah, see, there you are.
 [02:01:34] Caller 24:  
 Can I say one more thing?
 
+[02:01:35] Art Bell:  
+One more thing.
+
 [02:01:38] Caller 24:  
-One more thing. and then I'm going to go look up the definition of a pagan or figure one out, and
+And then I'm going to go look up the definition of a pagan or figure one out, and
 
 [02:01:41] Art Bell:  
 I. I wouldn't do that. I just stick with whatever you believe. Anyway, go ahead.

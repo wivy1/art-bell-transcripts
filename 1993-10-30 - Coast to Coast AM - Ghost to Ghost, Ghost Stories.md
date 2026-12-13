@@ -782,7 +782,7 @@ And this girl, without opening her lips or anything, said you know to me, I've c
 Wow.
 
 [01:11:22] Caller 14 (Chris):  
-And I keep saying out loud to this girl who I was- I was, you know, had since not dated. [unclear: Gary], "Do you feel this?" I was wondering if there was a connection between her and me.
+And I keep saying out loud to this girl who I was- I was, you know, had since not dated. Gary, do you, do you feel this? I was wondering if there was a connection between her and me.
 
 [01:11:36] Art Bell:  
 Right.

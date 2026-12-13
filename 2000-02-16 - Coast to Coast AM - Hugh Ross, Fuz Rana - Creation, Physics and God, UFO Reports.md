@@ -581,7 +581,7 @@ Actually, I would say that probably ninety percent or even more of the photograp
 Yeah, about ninety nine percent you can explain as either hoaxes or natural phenomena that people are misinterpreting.
 
 [01:03:43] Art Bell:  
-All right,What about that one percent? What about let's see? How can I explain this to you? I I have had a very close experience with an unidentified flying object, a triangle. I was with my wife so close I could have thrown a rock at this thing. I mean, it just silently floated above my head. It was very large, a triangle, and just floated out across the valley. Now, we may well have anti-gravity technology. We may have noise masking technology, but I must tell you, gentlemen, that short of that, what I saw was completely inexplicable, and it was not a trick of light and shadow. I assure you.
+All right, What about that one percent? What about let's see? How can I explain this to you? I I have had a very close experience with an unidentified flying object, a triangle. I was with my wife so close I could have thrown a rock at this thing. I mean, it just silently floated above my head. It was very large, a triangle, and just floated out across the valley. Now, we may well have anti-gravity technology. We may have noise masking technology, but I must tell you, gentlemen, that short of that, what I saw was completely inexplicable, and it was not a trick of light and shadow. I assure you.
 
 [01:04:32] Hugh Ross:  
 Well, I have to know such things as the date, time, and place that you saw the thing, whether other observers saw the event as well. You know, that's the kind of data you need to really help identify or say, wait a minute, this is in that one percent category.
@@ -754,7 +754,7 @@ Ah, certainly.
 [01:22:58] Art Bell:  
 Okay. In doing that, we have often, frequently, in fact, we've made mistakes.
 
-I saw a movie recently called " At Play in the Fields of the Lord." Have you all seen that? No, no.It's a it's a simple and a complicated story all at once. It's a wonderful movie. It it might be disturbing for you, but it follows some Christians who go into the Amazon jungle to convert heathens. And skipping across a lot of important plot, the end of the story is they end up infecting them with a flu, which ends up killing them. Now, they thought they had converted them, but in fact they really had not converted them at all. And their beliefs at the time of crisis, as they died of this flu, remain their original beliefs. So we do make some mistakes when we try to bring the word elsewhere.
+I saw a movie recently called " At Play in the Fields of the Lord." Have you all seen that? No, no. It's a it's a simple and a complicated story all at once. It's a wonderful movie. It it might be disturbing for you, but it follows some Christians who go into the Amazon jungle to convert heathens. And skipping across a lot of important plot, the end of the story is they end up infecting them with a flu, which ends up killing them. Now, they thought they had converted them, but in fact they really had not converted them at all. And their beliefs at the time of crisis, as they died of this flu, remain their original beliefs. So we do make some mistakes when we try to bring the word elsewhere.
 
 Coming from the rainforest recently has been a number of emerging diseases that would seem to be, or I guess you could look at it as a kind of karmic reaction to our plowing down through the rainforest. Any any comments?
 

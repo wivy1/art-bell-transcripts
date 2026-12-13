@@ -818,7 +818,7 @@ All right, first time caller line. It's Jim in Houston, Texas, for Dr. Begich.
 Hi, so pleased to be on with you, Art. I've been listening to you for years, and anyway,
 
 [02:33:43] Unknown Speaker 1:  
-[inaudible]
+[unclear] for a minute, please.
 
 [02:33:45] Art Bell:  
 Okay. I guess we've got a two-way radio going on in the background there.

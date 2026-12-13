@@ -745,7 +745,7 @@ And I, I don't know. You can just imagine how horrible it really could be. I, I,
 I have no idea what the latency of it, what what its its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.
 
 [01:15:40] Art Bell:  
-If all right, then let me try this little scenario on you. Since we apparently. this Marburg can be caught through aerosolized a device.If it were, if a little airplane flew over Chicago and sprayed Marburg, what are the likely results?
+If all right, then let me try this little scenario on you. Since we apparently. this Marburg can be caught through aerosolized a device. If it were, if a little airplane flew over Chicago and sprayed Marburg, what are the likely results?
 
 [01:16:00] Ronald Klatz:  
 Oh, catastrophic! If this material can be spread by droplet, and I believe, you know, the chances are good that it can. If it was to be spread efficiently through aerosolization from a crop dusting plane or a spraying device,
@@ -1935,7 +1935,7 @@ Not a bad suggestion, Art.
 East of the Rockies, you're on the air with Dr. Ronald Klatz. Good morning.
 
 [02:43:11] Caller 6:  
-Good morning. I was curious about banned vitamins, in particular, a vitamin I heard of in a book I read was [unclear: D13], orotic acid. I was wondering if you heard of that one, and if there's a listing of various vitamins or nutrient supplements that are banned or under threat of being banned on his website.
+Good morning. I was curious about banned vitamins, in particular, a vitamin I heard of in a book I read was D13, orotic acid. I was wondering if you heard of that one, and if there's a listing of various vitamins or nutrient supplements that are banned or under threat of being banned on his website.
 
 [02:43:33] Art Bell:  
 All right, doctor.

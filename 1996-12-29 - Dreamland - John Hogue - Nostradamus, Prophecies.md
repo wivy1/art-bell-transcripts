@@ -233,7 +233,7 @@ And that's to put it bluntly, but compassionately, exactly how our society is cr
 What? How? How far would I have to have my head in the sand for 1997? My way of asking. What can you tell us about this year that lies just ahead?
 
 [00:37:43] John Hogue:  
-In the Jewish calendar, it is the millennium. It is in the solar calendar a few years off from the millennium. It is a time where I think we will see even more dramatic weather changes. I would not at all be surprised if the mainstream news even gets more daring about accepting the fact that we have a global warming condition coming.At the same time, it is a time which will probably see a push and a pull of people who wish to stay righteously involved with what they believe from the past is true, and at the same time reacting to that or responding to that. More and more people are going to want to shake that off.
+In the Jewish calendar, it is the millennium. It is in the solar calendar a few years off from the millennium. It is a time where I think we will see even more dramatic weather changes. I would not at all be surprised if the mainstream news even gets more daring about accepting the fact that we have a global warming condition coming. At the same time, it is a time which will probably see a push and a pull of people who wish to stay righteously involved with what they believe from the past is true, and at the same time reacting to that or responding to that. More and more people are going to want to shake that off.
 
 [00:38:33] Art Bell:  
 All right. Well, a lot of people in your area, there in Seattle, say global warming.

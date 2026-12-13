@@ -841,61 +841,61 @@ Coast to coast and worldwide on the internet, this is Coast to Coast AM with Geo
 [01:04:44] Art Bell:  
 I begin to sense the possibility of a contact night. Is that what it's going to be about? Is contact? If so, then let it be. Good morning, everybody. Open lines. Anything you want to talk about is fair game. A recently seen bumper sticker: Eagles may soar, but weasels don't get sucked into jet engines. On our international line, you're on the air. Hello.
 
-[01:05:15] Caller 5 (Jeff from the UK):  
+[01:05:15] Caller 5 (Jeff):  
 Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 there was a Titchborne formation which showed a planet realignment. Now, because these things are pretty predictable to dates-wise, it's interesting that this alignment actually pointed to a specific date of September the sixth, two thousand and three.
 
 [01:05:35] Art Bell:  
 That's right. So you're obviously not only are you up on all this, but you are there in Great Britain. So I've got a couple of questions for you here. Why do you think that all of a sudden these messages have either stopped or been stopped?
 
-[01:05:52] Caller 5 (Jeff from the UK):  
+[01:05:52] Caller 5 (Jeff):  
 Well, I mean, I do recall. I mean, there was a time I visited Silbury Hill, and I was just looking around the fields, and I could see that there was one field with a little square that had been ploughed out. It's pretty obvious what happened there, and I suppose some of the farmers are doing it for innocent reasons. But there's enough in that area to say that if they stop altogether, if you're talking about any human hoaxed ones, well, then they wouldn't all stop at one go, would they?
 
 [01:06:19] Art Bell:  
 Well, since all the messages appear there in Great Britain, maybe the message is about Great Britain. Has that occurred to you?
 
-[01:06:26] Caller 5 (Jeff from the UK):  
+[01:06:26] Caller 5 (Jeff):  
 Well, I mean, I mean, I have heard the counterclaim. They say that because, like, Linda Moulton Howe was was an Apache helicopter or something in the area. They're saying that the patrolling air wall. That's
 
 [01:06:38] Art Bell:  
 Right.
 
-[01:06:38] Caller 5 (Jeff from the UK):  
+[01:06:38] Caller 5 (Jeff):  
 I haven't seen anything around there, but then I'm in a slightly different part of the UK.
 
 [01:06:43] Art Bell:  
 Yes, but maybe whatever it is that's going to happen is going to happen in the UK. That's what I'm pointing out.
 
-[01:06:48] Caller 5 (Jeff from the UK):  
+[01:06:48] Caller 5 (Jeff):  
 Could be. I mean, certainly we've got the history and we've got the geography to make it an interesting place to start.
 
 [01:06:54] Art Bell:  
 All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there of big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
 
-[01:07:15] Caller 6 (Steve from Portland):  
+[01:07:15] Caller 6 (Steve):  
 Good morning, Art. This is Steve from Portland, Oregon.
 
 [01:07:18] Art Bell:  
 Hello, Steve. Yes, sir.
 
-[01:07:19] Caller 6 (Steve from Portland):  
+[01:07:19] Caller 6 (Steve):  
 How you doing? Long time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
 
 [01:07:32] Art Bell:  
 Well, I gave you know a few clues about that last night. I mean, I stay radio oriented. You know, Ramona and myself have a radio station here in Pahrump, Nevada. That requires no minor amount of attention. I have ham radio, and I have radio, radio, radio. So you know that and basket weaving. I
 
-[01:07:48] Caller 6 (Steve from Portland):  
+[01:07:48] Caller 6 (Steve):  
 Don't know. The basket, yeah. I like the baskets too. So you don't have a website anymore, though.
 
 [01:07:55] Art Bell:  
 Well, I kind
 
-[01:07:57] Caller 6 (Steve from Portland):  
+[01:07:57] Caller 6 (Steve):  
 Of keep it supposed to.
 
 [01:07:58] Art Bell:  
 You know, look, I do have a website. People that aren't in Pahrump, we have a hard time. But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So rather than give it out on the air, I'm not going to.
 
-[01:08:14] Caller 6 (Steve from Portland):  
+[01:08:14] Caller 6 (Steve):  
 I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, often as you can. Thank you.
 
 [01:08:23] Art Bell:  
@@ -1099,7 +1099,7 @@ Well, I work. I work for municipality here. That's the same as working for alien
 [01:18:39] Art Bell:  
 Well, all right. You're not going to come back. Okay, that's a little bit of a misnomer. Let me explain to you on the radio about that. All right, The people who actually listen to this program already know what I'm going to say, and there are a lot of casual listeners, and perhaps I'm here just because I happen to be here tonight. All right. This program, in the larger media, you know, whether it's CNN or whether it's whoever is commenting on this program, you know, the program has been stamped as nothing about but about UFOs and extraterrestrials and spacey things and all the rest of it. But this program is not just that, nor has it ever been just that. This program has taken forays into all kinds of strange areas, anything that's interesting, not just aliens, though they're very interesting, but anything. and so when something interesting in the medical world comes along, when something interesting in the terrorism world comes along, or something that you know really affects us all, then this program does shows on it, and that's always been the case. People have always sort of stamped this as just one thing, but it's not just one thing. So the program will go all over the place. That's just the nature of it. I wouldn't have it any other way. Any other way be boring. East of the Rockies, you're on the air.
 
-[01:19:58] Caller 11 (Jeff from Midland):  
+[01:19:58] Caller 11 (Jeff):  
 Hi.
 
 [01:19:58] Art Bell:  
@@ -1108,7 +1108,7 @@ Hi.
 [01:19:59] Art Bell:  
 Turn your radio off, please.
 
-[01:20:00] Caller 11 (Jeff from Midland):  
+[01:20:00] Caller 11 (Jeff):  
 Yes, sir.
 
 [01:20:00] Art Bell:  
@@ -1116,43 +1116,43 @@ That is something you must do right away.
 
 Okay. What is your first name, and where are you calling from?
 
-[01:20:06] Caller 11 (Jeff from Midland):  
+[01:20:06] Caller 11 (Jeff):  
 This is Jeff calling from Midland, Texas.
 
 [01:20:07] Art Bell:  
 Hey, Jeff.
 
-[01:20:08] Caller 11 (Jeff from Midland):  
+[01:20:08] Caller 11 (Jeff):  
 Listening to you on 550 KCRS.
 
 [01:20:11] Art Bell:  
 Right.
 
-[01:20:11] Caller 11 (Jeff from Midland):  
+[01:20:11] Caller 11 (Jeff):  
 Okay. Had a quick comment for you and two questions.
 
 [01:20:14] Art Bell:  
 Mm-hmm.
 
-[01:20:15] Caller 11 (Jeff from Midland):  
+[01:20:15] Caller 11 (Jeff):  
 Is just wanted to thank you. It's great to hear your voice again.
 
 [01:20:18] Art Bell:  
 Thank you.
 
-[01:20:19] Caller 11 (Jeff from Midland):  
+[01:20:19] Caller 11 (Jeff):  
 The second thing is I think you made a great choice in George Noory.
 
 [01:20:22] Art Bell:  
 Thank you.
 
-[01:20:23] Caller 11 (Jeff from Midland):  
+[01:20:23] Caller 11 (Jeff):  
 A great guy. Okay, first this goes back a couple years, but you were you were on this show *Millennium*.
 
 [01:20:29] Art Bell:  
 Yes, I was.
 
-[01:20:30] Caller 11 (Jeff from Midland):  
+[01:20:30] Caller 11 (Jeff):  
 Okay, I had a question about that.
 
 [01:20:32] Art Bell:  
@@ -1161,34 +1161,34 @@ I'm still getting residual payments from that.
 [01:20:34] Art Bell:  
 Oh, thousands of dollars. No, you want to know the truth? You get these little like dollar fifty checks.
 
-[01:20:40] Caller 11 (Jeff from Midland):  
+[01:20:40] Caller 11 (Jeff):  
 How funny.
 
 [01:20:43] Art Bell:  
 Okay. The truth. It's the truth.
 
-[01:20:45] Caller 11 (Jeff from Midland):  
+[01:20:45] Caller 11 (Jeff):  
 Yeah, I believe you.
 
 [01:20:46] Art Bell:  
 And they're still showing that thing somewhere.
 
-[01:20:48] Caller 11 (Jeff from Midland):  
+[01:20:48] Caller 11 (Jeff):  
 Right. I just wanted you to maybe comment about that experience beyond the residual checks.
 
-[01:20:53] Caller 11 (Jeff from Midland):  
+[01:20:53] Caller 11 (Jeff):  
 The experience of it. Yeah. Number one.
 
 [01:20:56] Art Bell:  
 Yeah.
 
-[01:20:57] Caller 11 (Jeff from Midland):  
+[01:20:57] Caller 11 (Jeff):  
 My second question. I'll listen off the air.
 
 [01:20:59] Unknown Speaker 8:  
 Huh.
 
-[01:20:59] Caller 11 (Jeff from Midland):  
+[01:20:59] Caller 11 (Jeff):  
 Is is there a real Millennium Group beyond a Millennium website, but a true group like that? That's my question.
 
 [01:21:07] Art Bell:  

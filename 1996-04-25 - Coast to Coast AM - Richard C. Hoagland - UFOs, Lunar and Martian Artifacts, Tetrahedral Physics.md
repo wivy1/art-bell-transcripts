@@ -203,7 +203,7 @@ Well, I think the wall is crumbling, and the question, as you phrase it before t
 Yes.
 
 [00:21:38] Richard C. Hoagland:  
-We can paint two scenarios. One is that, like cattle, we are being guided into a chute, not of our making, and herded in a direction not to our liking, to truth not of our, you know, apprehension. The other possibility, which I prefer tonight to maintain, is is at least possible, if not likely, is that there is an inevitability here, and the folks on the inside who obviously know everything we don't know, they know how much there is left for us to find, and what they're seeing is a trend curve, which is rapidly building in this direction, in our favor, and so what you see is the phenomena of what we used to call the rats on the sinking ship. It's every man for himself, and the smartest are getting out in front and claiming, " Well, it was those other guys, it wasn't me."They've been hiding stuff, but not me.
+We can paint two scenarios. One is that, like cattle, we are being guided into a chute, not of our making, and herded in a direction not to our liking, to truth not of our, you know, apprehension. The other possibility, which I prefer tonight to maintain, is is at least possible, if not likely, is that there is an inevitability here, and the folks on the inside who obviously know everything we don't know, they know how much there is left for us to find, and what they're seeing is a trend curve, which is rapidly building in this direction, in our favor, and so what you see is the phenomena of what we used to call the rats on the sinking ship. It's every man for himself, and the smartest are getting out in front and claiming, " Well, it was those other guys, it wasn't me." They've been hiding stuff, but not me.
 
 [00:22:32] Art Bell:  
 Okay, and
@@ -389,7 +389,7 @@ Let's try the same thing out on you, same test, Richard. We've seen the photogra
 Which part?
 
 [00:44:53] Art Bell:  
-About the part that says there are these large protrusions on the moon,These large structures. Could you be wrong?
+About the part that says there are these large protrusions on the moon, These large structures. Could you be wrong?
 
 [00:45:03] Richard C. Hoagland:  
 Sure. That's why I want a mission back. That's why I want to see the originals in NASA's files. That's why I want Ed Mitchell to help me get to the original photographs, and Kerry Clark and the other experts on our team. You know, I have spent a lot of time, thirteen years, trying to find the answer. I have not sat and pontificated and said, up until yesterday, I can't be wrong.
@@ -959,8 +959,17 @@ What about? We understand. Excuse me. We understand how it is propagated. We und
 [01:12:05] Richard C. Hoagland:  
 No, no, no, no, no, no, no, no, no,
 
+[01:12:06] Art Bell:  
+That we don't-
+
 [01:12:07] Richard C. Hoagland:  
-No, no, no. Let me let me correct you. All right. All right. You said our physics can explain television. You're absolutely right. But the physics of 200 years ago could not explain television.
+No, no, no. Let me let me correct you. All right?
+
+[01:12:09] Art Bell:  
+All right.
+
+[01:12:09] Richard C. Hoagland:  
+You said our physics can explain television. You're absolutely right. But the physics of 200 years ago could not explain television.
 
 [01:12:17] Art Bell:  
 That's true.
@@ -1509,7 +1518,7 @@ I am being a little facetious.
 Yes, I understand.
 
 [01:43:02] Richard C. Hoagland:  
-In fact, there are physicists who are in discussion with us, and we're going to be putting their papers on the website. This is this is what now comes from having our own enterprise mission website. We are going to begin to provide not just data on the Moon and Mars, but also on all of these collateral areas of interest. We're going to put on papers, references, commentary,Discussions with real scientists on the real cutting edge, and we're going to bring up very important questions, conundrums, mysteries alike. Why is the gravitational constant currently different than it was when you and I learned physics in high school? And why are current cutting edge labs in New Zealand, in Germany, and here in the United States, Los Alamos, all getting different values when they're trying to measure this most fundamental of constants? By which, by the way, NASA uses every time it calculates how to send a space probe or a spacecraft anywhere off the planet, it has to use this constant of proportionality as part of its its iterations of motions of the solar system.
+In fact, there are physicists who are in discussion with us, and we're going to be putting their papers on the website. This is this is what now comes from having our own enterprise mission website. We are going to begin to provide not just data on the Moon and Mars, but also on all of these collateral areas of interest. We're going to put on papers, references, commentary, Discussions with real scientists on the real cutting edge, and we're going to bring up very important questions, conundrums, mysteries alike. Why is the gravitational constant currently different than it was when you and I learned physics in high school? And why are current cutting edge labs in New Zealand, in Germany, and here in the United States, Los Alamos, all getting different values when they're trying to measure this most fundamental of constants? By which, by the way, NASA uses every time it calculates how to send a space probe or a spacecraft anywhere off the planet, it has to use this constant of proportionality as part of its its iterations of motions of the solar system.
 
 [01:44:18] Art Bell:  
 Right.

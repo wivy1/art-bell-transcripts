@@ -2221,8 +2221,8 @@ Yes.
 [02:42:08] Art Bell:  
 All right, folks. So if anybody's got one of those out there, and we know they're out there, we think they are. Just jot off a quick note to `cavescience@aol.com`. That's Bonnie, cave science, C-A-V-E science, at AOL dot com. All right, running out of time quickly. West of the Rockies, you're on the air with Bonnie Crystal. Hello.
 
-[02:42:28] Caller 7 (Anthony Fairbanks):  
-Hi, this is Anthony Fairbanks. I was wondering, is there any known haunted caves or caves that have any sort of paranormal connection?
+[02:42:28] Caller 7 (Anthony):  
+Hi, this is Anthony in Fairbanks. I was wondering, is there any known haunted caves or caves that have any sort of paranormal connection?
 
 [02:42:35] Art Bell:  
 Good question, Bonnie.

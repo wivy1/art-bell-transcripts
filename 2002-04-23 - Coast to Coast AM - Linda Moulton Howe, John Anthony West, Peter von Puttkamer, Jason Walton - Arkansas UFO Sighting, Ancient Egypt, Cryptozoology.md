@@ -9,12 +9,12 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 We've got a really, really packed show tonight. Linda Moulton Howe with John Anthony West. But first, she'll have a really chilling record for you - an audio on a sighting. It's incredible, and then in the next hour we've got a monster hunter here. I believe it's Peter von Puttkamer who is a monster hunter. He's got a lot of cuts, eyewitness type stuff that we're going to play for you. A monster hunter, so it should be a very, very interesting night.
 
-I just want to first, I want to thank the people of New York City and Los Angeles, California. As always, I try and keep you updated and abreast of what's going on when we get ratings in. And current ratings period is breaking now like crazy, and we are totally bucking the trend. Now, you know, a lot of news talk stations because of the post-9/11 business took a bit of a hit in the ratings, but let me tell you folks, our program. I woke up this morning. My wife woke me up. Said Phil Boyce from WABC called and call him back. And I got on there and he said, Oh Art, number one, [unclear: Ben, check it out, Art Ben], 12 plus a 9.6 share, which in New York that's I mean like totally huge. 25-54 a 7.8 share, a 77 percent increase. I wrote these down as he said them. 35 to 54, number one with an 88 percent increase. 35 to 64, number one with a 10.3 share and a 49 percent increase. That's awesome, totally awesome at a time when the others were, you know, were sort of turning around.
+I just want to first, I want to thank the people of New York City and Los Angeles, California. As always, I try and keep you updated and abreast of what's going on when we get ratings in. And current ratings period is breaking now like crazy, and we are totally bucking the trend. Now, you know, a lot of news talk stations because of the post-9/11 business took a bit of a hit in the ratings, but let me tell you folks, our program. I woke up this morning. My wife woke me up. Said Phil Boyce from WABC called and call him back. And I got on there and he said, Oh Art, number one, men, check it out, Art, men, 12 plus a 9.6 share, which in New York that's I mean like totally huge. 25-54 a 7.8 share, a 77 percent increase. I wrote these down as he said them. 35 to 54, number one with an 88 percent increase. 35 to 64, number one with a 10.3 share and a 49 percent increase. That's awesome, totally awesome at a time when the others were, you know, were sort of turning around.
 
 In Los Angeles, a 7.7 share for adults 25 to 54. Awesome. So listen, I want to thank everybody in New York City and Los Angeles, and we'll kind of keep you informed you know as the ratings come in. But really, truly, from the heart, everybody, for being here, for listening, for supporting everything the way you have, thank you so very much. Get ready, because we've got a big report coming in from Linda.
 
 [00:05:14] Art Bell:  
-She's been a science reporter for us for [unclear: Isaiah] Whitley on Dreamland, of course, and here on Coast for years and years and years now, a lot of years. She has written any number of books on essentially things that go bump in the night, the unexplained, crop circles, animal mutilations, that sort of thing. She has had award-winning documentaries, and it goes on and on. She is Linda Moulton Howe, and when she's here, like Mr. Buffett, people listen because she does the hard science. So what you're about to hear is pretty amazing from somebody of hard science. Linda Moulton Howe, Linda, hi.
+Well, all right, she's been a science reporter for us for- I say us, uh, uh, Whitley on Dreamland, of course, and here on Coast for years and years and years now, a lot of years. She has written any number of books on essentially things that go bump in the night, the unexplained, crop circles, animal mutilations, that sort of thing. She has had award-winning documentaries, and it goes on and on. She is Linda Moulton Howe, and when she's here, like Mr. Buffett, people listen because she does the hard science. So what you're about to hear is pretty amazing from somebody of hard science. Linda Moulton Howe, Linda, hi.
 
 [00:05:57] Linda Moulton Howe:  
 Thanks, Art, and I am still haunted by what happened a week ago on Sunday night, April 14th, 2002.
@@ -647,7 +647,7 @@ Yeah, you're thinking though of the Sphinx at 36,000 years. That's a gigantic ju
 [00:49:57] John Anthony West:  
 Oh yeah, gigantic. Yes, I am. But as I said, though it sounds wild, excuse me, it does correspond to let's say hints within the Egyptian texts themselves, and just the nature of the Sphinx itself.
 
-I'll tell you a funny little anecdote. I can tell it now. Schoch always never wanted me to tell it, but when he first got into the Sphinx enclosure, he stood there, awed, as you do when you're in by the Sphinx and looking around at this tremendously deeply weathered rock. He sort of looked around and he's a geologist, so he sees rock where everyone else sees statue, and he said, "Wow!" He said these rocks look like they're hundreds of thousands of years old. And then he turns to me and said, "[unclear: Wolfy, said] don't quote me on that."
+I'll tell you a funny little anecdote. I can tell it now. Schoch always never wanted me to tell it, but when he first got into the Sphinx enclosure, he stood there, awed, as you do when you're in by the Sphinx and looking around at this tremendously deeply weathered rock. He sort of looked around and he's a geologist, so he sees rock where everyone else sees statue, and he said, "Wow!" He said these rocks look like they're hundreds of thousands of years old. And then he turns to me and said, "Woof," he said, "don't quote me on that."
 
 For years I didn't, but now you know the cat is out of the bag, and I don't mind saying it. But his,
 
@@ -661,7 +661,7 @@ Informed intuition was that this thing was very, very old.
 Listen, you two, we're out of time. I thank you both. Thank you so much, Linda. What an incredible report, and John. John, thank you.
 
 [00:50:57] John Anthony West:  
-And thank you, [unclear: Larry].
+And thank you, Art.
 
 [00:50:58] Art Bell:  
 Good night to both of you. All right, there you have it, folks. Linda Moulton Howe and you heard what they saw. And of course, John Anthony West and Egypt.
@@ -754,7 +754,7 @@ Oh, that's a good place to be if you're going to hunt monsters, anyway, isn't it
 Yeah, there's a few of them up here.
 
 [01:08:11] Art Bell:  
-Now, just out of general curiosity,Peter, how does a person get to be a monster hunter?
+Now, just out of general curiosity, Peter, how does a person get to be a monster hunter?
 
 [01:08:19] Peter von Puttkamer:  
 Well, you know, it's very flattering of you to call me a monster hunter, but I, as a filmmaker, I really consider myself a hunter of monster hunters, because what we were really doing in our show was featuring people that you know have spent many, many years chasing after these elusive creatures, and there's some. There seems to be no limit to number of ways you can chase a monster, and the approaches you can take, and you know, people are coming from all walks of life doing this.
@@ -2180,7 +2180,7 @@ How good of an idea do you think this is? I'm serious. How good an idea do you p
 Well, I, I, I, I just, I mean, personally, I, I don't think it's a good idea to be tinkering around with something in nature like this. I mean, we have no idea. Okay, so maybe the first one will be okay, but you know what? What is going to be the impact down the road, and what you know when you bring something like this into the world?
 
 [03:12:12] Art Bell:  
-Well, and couldn't it not be true that the here'd be my thinking: the natural course of events as evolution plods on and time plods on is that some animals become extinct for some specific reason, either what they eat is gone, or you know climate change has or something or another has changed so that they're extinct. Whatever it is that causes an animal to go extinct, but if you bring them back in a modern world that's not ready for them,Inevitably, as they said in Jurassic Park, there's some mathematical formula that covers this, but it's going to go all wrong.
+Well, and couldn't it not be true that the here'd be my thinking: the natural course of events as evolution plods on and time plods on is that some animals become extinct for some specific reason, either what they eat is gone, or you know climate change has or something or another has changed so that they're extinct. Whatever it is that causes an animal to go extinct, but if you bring them back in a modern world that's not ready for them, Inevitably, as they said in Jurassic Park, there's some mathematical formula that covers this, but it's going to go all wrong.
 
 [03:12:55] Peter von Puttkamer:  
 Yeah, yeah, it's quite possible. I mean, and it's that that's what's so great about this. I mean, what's great about this story is you have sort of one man against the world. I mean, there are other thylacine. It's called the thylacine, another name for the Tasmanian tiger. There's more than one thylacine hunter, but really Col Bailey has been leading the charge here, and he, you know, he's in a race against time now to prove that this animal exists before science goes ahead and tries to clone this thing and maybe creates another monster.
@@ -2739,7 +2739,7 @@ This is a guy who's seen big sea lions. He's seen killer whales. He knows marine
 Which most of these guys do. There's a lot of guys that run tours and things like that. And one fellow that was off in a local marina with a tour group. And the thing with the Cadborosaurus is that we do not really take seriously sightings with bumps unless it is someone quite knowledgeable, like a commercial fisherman. But some people report animals with twelve-foot necks, horse-like head, and several loops behind.
 
 [03:41:26] Art Bell:  
-Okay. Well, again, I've got to ask this question of you, Jason. We covered it earlier, but I mean, even if we actually get a live specimen of one of these things, we live in such a-I don't know-a cynical Photoshop world that I don't care how live it is. You know, it's liable to go on tour, and everybody will view it as some sort of weird oddity or malformation of something, or you know, they'll call it a million things. But will they really scientifically admit?Here's what we've got. I don't know. I don't think that's too likely. How about you?
+Okay. Well, again, I've got to ask this question of you, Jason. We covered it earlier, but I mean, even if we actually get a live specimen of one of these things, we live in such a-I don't know-a cynical Photoshop world that I don't care how live it is. You know, it's liable to go on tour, and everybody will view it as some sort of weird oddity or malformation of something, or you know, they'll call it a million things. But will they really scientifically admit? Here's what we've got. I don't know. I don't think that's too likely. How about you?
 
 [03:42:05] Jason Walton:  
 Well, I think Ed or Paul, being the scientists, they could better answer this question. A number of things could happen. I actually hope that if it happens, it is a dead specimen, so that we don't have to go through, you know, all the moral decisions of what what's going to happen next. There's every possibility we might get a live one. We do have considerations for live marinas here on the island that are friends of theirs that will deal with this if this happens, because we have had a lot of reports of people walking down the beach and seeing what they describe as baby dragons.

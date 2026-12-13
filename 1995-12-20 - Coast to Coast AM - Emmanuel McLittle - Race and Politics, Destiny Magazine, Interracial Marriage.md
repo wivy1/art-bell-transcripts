@@ -1009,7 +1009,7 @@ Beautiful country up there, isn't
 It? It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
 
 [01:21:03] Emmanuel McLittle:  
-[inaudible], Grants Pass, Medford area.
+Near the, near the, near the Grants Pass, Medford area.
 
 [01:21:06] Caller 4:  
 Uh huh. Southern. Yes. Yes, it's beautiful down there.

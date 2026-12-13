@@ -206,7 +206,7 @@ And all of our ceiling lights actually had pull chains. And in the summertime, N
 Very yes.
 
 [01:02:09] Caller 1 (Gene):  
-And there was one room downstairs. It was like a little den off the living room,And my mom insisted that's where I should sleep, and we always had problems with furniture moving around. And of course, I'm a little kid. I'm not sure what's going on. You know how you are. Just everything should be just normal. This must happen all the time. And there was an entity that kept coming through the wall, coming after me, grabbing at me, trying to tug me. One night, it actually got a hold of me. I got away. I started jumping on the bed. I wanted to pull this pull chain. Of course, the next morning, my mom found a light on, and her little thing was to make the string shorter and shorter. And one night, this thing got a hold of me by the feet, drugged me, and of course, I couldn't go through the wall. It did. Got away from it. I literally pulled the wiring off the ceiling to get that light on.
+And there was one room downstairs. It was like a little den off the living room, And my mom insisted that's where I should sleep, and we always had problems with furniture moving around. And of course, I'm a little kid. I'm not sure what's going on. You know how you are. Just everything should be just normal. This must happen all the time. And there was an entity that kept coming through the wall, coming after me, grabbing at me, trying to tug me. One night, it actually got a hold of me. I got away. I started jumping on the bed. I wanted to pull this pull chain. Of course, the next morning, my mom found a light on, and her little thing was to make the string shorter and shorter. And one night, this thing got a hold of me by the feet, drugged me, and of course, I couldn't go through the wall. It did. Got away from it. I literally pulled the wiring off the ceiling to get that light on.
 
 [01:02:58] Art Bell:  
 Oh my god!
@@ -1031,7 +1031,7 @@ I've got a story, and I'd like to follow it up with a question, if I may.
 Sure.
 
 [01:54:32] Caller 14:  
-My story: I worked second shift, and I got an emergency phone call at work, and it was my wife, and she wanted me to come home right away,And of course I did. And when I got home, she was in bed and she was trembling. I mean, just uncontrollably trembling.
+My story: I worked second shift, and I got an emergency phone call at work, and it was my wife, and she wanted me to come home right away, And of course I did. And when I got home, she was in bed and she was trembling. I mean, just uncontrollably trembling.
 
 [01:54:53] Art Bell:  
 Yes, sir.

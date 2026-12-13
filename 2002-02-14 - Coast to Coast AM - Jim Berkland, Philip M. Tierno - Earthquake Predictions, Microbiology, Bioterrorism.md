@@ -1007,7 +1007,7 @@ Absolutely.
 All right, Doctor. Hold it right there with the bottom of the hour, and we'll be right back. Mmm. Yummy.
 
 [01:45:13] Art Bell:  
-Dr. Philip M. Tierno Jr. is my guest. His book, by the way, his book is "Protect Yourself Against Bioterrorism."That's the name of it. "Protect Yourself Against Bioterrorism."You might want to check it out. My website has a link. You can go to `Amazon.com` and places like that and buy it. We'll find out more about that as the morning goes on. Stay right there.
+Dr. Philip M. Tierno Jr. is my guest. His book, by the way, his book is "Protect Yourself Against Bioterrorism." That's the name of it. "Protect Yourself Against Bioterrorism." You might want to check it out. My website has a link. You can go to `Amazon.com` and places like that and buy it. We'll find out more about that as the morning goes on. Stay right there.
 
 [01:45:58] Art Bell:  
 Money, money, money, money. Let's talk a little bit more about money in a slightly different vein. If money is such a good, such good vector, then, Doctor, as a matter of curiosity, what would money be like as a vector mechanism for some sort of terrorist?

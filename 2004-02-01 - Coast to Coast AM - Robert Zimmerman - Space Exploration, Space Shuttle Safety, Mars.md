@@ -1976,7 +1976,7 @@ Hi, this is Jeff calling from Los Angeles.
 Hello, Jeff.
 
 [02:18:38] Caller 14 (Jeff):  
-Hi, Robert. I too am a big advocate of the space station program and the space shuttle program. And my question to you this eveningâ€”you talked a little bit about it. What are your top maybe top three or top five products or processes you see coming out of the ISS? Here's a couple of- I like protein crystal growths. They're much larger and much higher yield in space. Much purer zeolite crystals can be much larger and much more purely grown in space. Glass fibers are clearer with less defects and easier to produce in space, including ZBLAN fibers and antibiotics. There's a tenfold increase in the yield in some antibiotics grown in space. So I was wondering-
+Hi, Robert. I too am a big advocate of the space station program and the space shuttle program. And my question to you this evening-you talked a little bit about it. What are your top maybe top three or top five products or processes you see coming out of the ISS? Here's a couple of- I like protein crystal growths. They're much larger and much higher yield in space. Much purer zeolite crystals can be much larger and much more purely grown in space. Glass fibers are clearer with less defects and easier to produce in space, including ZBLAN fibers and antibiotics. There's a tenfold increase in the yield in some antibiotics grown in space. So I was wondering-
 
 [02:19:20] Art Bell:  
 All of that is remarkable. Does it turn into enough dollars to justify what we put into it?
@@ -2108,13 +2108,13 @@ The astronauts I've spoken to don't talk about that. They have not seen anything
 That must be-
 
 [02:26:31] Robert Zimmerman:  
-The fuel that spills out of the craft, or even ice, it becomes sparkly stars all around your shipâ€”it's really spectacular. But I haven't come across any astronaut at this point that's spoken to me about seeing angels or extraterrestrials. I'm sorry to say that. Once again, if that could be found and seen, it would actually be to everyone in the space program's benefit because it would get us going.
+The fuel that spills out of the craft, or even ice, it becomes sparkly stars all around your ship-it's really spectacular. But I haven't come across any astronaut at this point that's spoken to me about seeing angels or extraterrestrials. I'm sorry to say that. Once again, if that could be found and seen, it would actually be to everyone in the space program's benefit because it would get us going.
 
 [02:26:55] Art Bell:  
 Well, I'm not sure. I don't know about angels.
 
 [02:26:59] Robert Zimmerman:  
-Well, angelsâ€”yeah, that's a little more difficult.
+Well, angels-yeah, that's a little more difficult.
 
 [02:27:02] Art Bell:  
 Yeah, that might be a little over the top. But on the other hand, so would little creatures of any other description be very over the top.

@@ -168,7 +168,7 @@ But I've gone a step farther than that. I've checked with the high school that h
 No, you did just right. The Little A'Le'Inn, I think they call it.
 
 [00:19:28] Stanton Friedman:  
-Okay, when he was up there, two significant things, and I've got a tape of his presentation, or really he was responding to questions. When he was asked what year he got his degree, he hesitated and said, "Well, 1982, I think."Well, nobody who's gotten a master's degree from MIT is going to hesitate about what year he got it in.
+Okay, when he was up there, two significant things, and I've got a tape of his presentation, or really he was responding to questions. When he was asked what year he got his degree, he hesitated and said, "Well, 1982, I think." Well, nobody who's gotten a master's degree from MIT is going to hesitate about what year he got it in.
 
 Second, somebody asked him, and this is questions-the kind of questions that I've asked of his supporters there in Vegas, not only for a resume, but I'm more than 20 years older than Bob, and I can tell you who a lot of my professors were and what my textbooks were and their classmates. He gave the name of a professor of physics from Caltech, who he was sure would remember him. Well, I tracked down that professor. He never taught at Caltech. He did teach at Pierce, and Bob apparently took some courses under him. But at the same time, when he was supposedly at MIT, now I also so there's no evidence that he went to any of those places except Pierce.
 

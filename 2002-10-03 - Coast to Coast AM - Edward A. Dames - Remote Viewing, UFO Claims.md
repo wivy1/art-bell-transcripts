@@ -1168,7 +1168,7 @@ One was a nuclear plant, one was a dam.
 And so, making it public just prior to its occurrence, something like that or of that scale, you can change the outcome. But of some major event like I don't know, California.
 
 [01:40:06] Edward A. Dames:  
-It's problematic, but let's actually talk about what happened when I placed the heat on the [unclear] nuclear reactor on the coast. This is what happened. Okay, I said to the all the sheriff department, the security forces, the FBI, everybody that was involved with the security and the safe operation of that plant, you're looking the wrong way. Do not look up and do not look at the road that comes into your plant. Look at the sea. They're going to come in at night from the sea,
+It's problematic, but let's actually talk about what happened when I placed the heat on, uh, this particular nuclear reactor on the coast. This is what happened. Okay, I said to the all the sheriff department, the security forces, the FBI, everybody that was involved with the security and the safe operation of that plant, you're looking the wrong way. Do not look up and do not look at the road that comes into your plant. Look at the sea. They're going to come in at night from the sea,
 
 [01:40:44] Art Bell:  
 Right?

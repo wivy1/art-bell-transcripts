@@ -377,7 +377,7 @@ Yeah, but there it's clear that there are probably similar species lurking in th
 It's kind of like a bomb set to go off when it gets the right signal.
 
 [00:34:18] Rodney Barker:  
-Certainly, it's a ticking time bomb. And I mean, third world countries that are that don't have the kind of environmental controls that even we do are seeing these kinds of problems too. I mean, it's a.I mean, it's a global issue.
+Certainly, it's a ticking time bomb. And I mean, third world countries that are that don't have the kind of environmental controls that even we do are seeing these kinds of problems too. I mean, it's a. I mean, it's a global issue.
 
 [00:34:32] Art Bell:  
 What has happened to this very brave biologist?

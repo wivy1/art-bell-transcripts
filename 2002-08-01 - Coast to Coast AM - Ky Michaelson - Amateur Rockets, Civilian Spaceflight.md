@@ -1539,7 +1539,13 @@ Within the next sixty days?
 Oh ho! The next sixty days. Yes. All right. Yeah, you're right. You're doer. All right. You know, you've got a lot of technology that you've developed that's gone into the movies. What kind of stuff is being used in motion pictures today that you help develop?
 
 [01:55:07] Ky Michaelson:  
-Well, like these sander,s decelerators. You mean these? You see people falling off buildings and stuff like that.
+Well, like descenders, decelerators.
+
+[01:55:10] Art Bell:  
+You mean these things where you go off the building?
+
+[01:55:10] Ky Michaelson:  
+You see people falling off buildings and stuff like that.
 
 [01:55:13] Art Bell:  
 Yep, yep, yep.

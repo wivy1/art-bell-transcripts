@@ -810,7 +810,7 @@ This is Sean.
 Hi, Sean. good name.
 
 [01:18:00] Caller 2 (Sean):  
-This is Sean Com from Last Best Place, Montana. Anyways, Sean, I have a question for you. You were talking about Vallejo there and Novato and stuff. What about Mount Diablo?
+This is Sean calling from Last Best Place, Montana. Anyways, Sean, I have a question for you. You were talking about Vallejo there and Novato and stuff. What about Mount Diablo?
 
 [01:18:12] Art Bell:  
 Mount Diablo.
@@ -1008,7 +1008,7 @@ I believe that the assassination may in fact occur before the twenty fifth of Ju
 How did they react?
 
 [01:38:03] Sean David Morton:  
-He had a guy come in and he said, " Check this for me." And then after that, I waited in the hallway for a second, and the guy came in and said, " Mr. Morton, would you like some coffee, sir?" And he was actually very nice to me after that happened.We have, according to these Nostradamus predictions, and as I said, we felt strong enough about them to actually tell the Secret Service.
+He had a guy come in and he said, " Check this for me." And then after that, I waited in the hallway for a second, and the guy came in and said, " Mr. Morton, would you like some coffee, sir?" And he was actually very nice to me after that happened. We have, according to these Nostradamus predictions, and as I said, we felt strong enough about them to actually tell the Secret Service.
 
 [01:38:21] Art Bell:  
 Can you tell me where?

@@ -671,7 +671,7 @@ Yeah.
 I was about to ask Lawrence when the dog chased the entity. Did the entity run from it or move from it?
 
 [00:34:13] Lawrence Notts:  
-The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger,And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the other bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
+The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the other bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
 
 [00:34:56] Art Bell:  
 Yeah.
@@ -1091,7 +1091,7 @@ And if he allows darkness to occur, they they start in on him. Now, I I'll tell 
 I did that around the graveyard.
 
 [00:57:27] Art Bell:  
-Yeah, I I that that's what I've just heard this last half hour, and so I'm a little bit unsure. I'm unsure of what to tell you to do.I think I would like to see those videotapes. You know, to a lot of people, Lawrence, what you have on those tapes is evidence of either the survival of spirit after death, or maybe of evil personified in some sort of spirit. You know, I don't know how to put it, but in other words, you have very, very, very important evidence in the eyewitness testimony of your friend.
+Yeah, I I that that's what I've just heard this last half hour, and so I'm a little bit unsure. I'm unsure of what to tell you to do. I think I would like to see those videotapes. You know, to a lot of people, Lawrence, what you have on those tapes is evidence of either the survival of spirit after death, or maybe of evil personified in some sort of spirit. You know, I don't know how to put it, but in other words, you have very, very, very important evidence in the eyewitness testimony of your friend.
 
 [00:58:22] Lawrence Notts:  
 I'm sure one thing is, if you if you wondered whether the Bible was right or not, from something my friend.
@@ -1451,7 +1451,7 @@ I didn't even ask that. He is unable to sleep during nighttime hours at all. I m
 Yeah.
 
 [01:25:21] Art Bell:  
-You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. Dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality,And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
+You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. Dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality, And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
 
 [01:27:59] Katia Romanoff:  
 Is it always the same?
@@ -2120,7 +2120,7 @@ All right. Well,
 That does help.
 
 [02:15:08] Art Bell:  
-Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore.So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
+Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
 
 [02:15:51] Caller 2 (Larry):  
 Hey, Art. It’s I'm Mr. Larry Jetten from Cold Lake, Alberta, Canada.
@@ -2270,7 +2270,7 @@ Name's Wolfe from Winnipeg, Manitoba, Canada.
 Welcome.
 
 [02:25:57] Caller 3 (Wolfe):  
-Hi. Got a story at reality. I was hoping you can help me. Is it sort of like your Paris trip you had years ago? Yes. But it was a conscious thing. I was going along one time with a buddy of mine hunting,And you-you
+Hi. Got a story at reality. I was hoping you can help me. Is it sort of like your Paris trip you had years ago? Yes. But it was a conscious thing. I was going along one time with a buddy of mine hunting, And you-you
 
 [02:26:16] Art Bell:  
 Going to tell me you had an out-of-body experience while you were hunting?

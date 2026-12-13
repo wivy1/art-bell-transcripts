@@ -476,13 +476,25 @@ In Oklahoma, there was a guy who was going to be, well, actually now has been ex
 
 Somebody called earlier in response to the dog-cat discussion we had last week, and it produced the following facts from Aaron in Carson City. Of course, a cat has never pulled somebody from a burning building. If more mountain lions were kept as pets, well, then we might hear of such heroic cat rescues. But there are many stories of cats waking up their owners when a house was on fire. Meow, meow, meow. East of the Rockies, you're on the air. No, you're not. Guess we lost you. Wildcard line, you're on the air. Hi,
 
-[00:47:07] Caller 7 (Steve Marino):  
-Mr. Bell. This is Steve Marino. Yes. Called last week. You said I could call anytime.
+[00:47:07] Caller 7 (Steve):  
+Mr. Bell.
+
+[00:47:08] Art Bell:  
+Mm.
+
+[00:47:09] Caller 7 (Steve):  
+This is Steve, Reno.
+
+[00:47:10] Art Bell:  
+Yes.
+
+[00:47:10] Caller 7 (Steve):  
+Called last week. You said I could call anytime.
 
 [00:47:11] Art Bell:  
 Yes, sir.
 
-[00:47:12] Caller 7 (Steve Marino):  
+[00:47:12] Caller 7 (Steve):  
 I was the one. I'm the guy who gets nauseous over liberals. Okay. I think that deal, that prison. I think that's kind of a- kind of a- we're going to get our bang for the buck here. You know, we even housing you, and we're going to put you death. You're not going to put yourself to death. That's number one.
 
 Number two, you want to quit smoking? I will tell you how to do so. What you do- it is, you figure out how much you actually smoke. Okay, like you smoke a pack a day every day or every couple days. You cut back a cigarette until you're down to virtually nothing. If you can, don't smoke a whole cigarette. Just smoke half of it and kind of snuff the rest of it out. You don't have to destroy the rest cigarette. Just kind of snuff it out. That was a technique used by my mother, and it was successful. She slowly withdrew the nicotine from her system.
@@ -490,31 +502,31 @@ Number two, you want to quit smoking? I will tell you how to do so. What you do-
 [00:47:59] Art Bell:  
 Well, one thing about that is it would cost you a lot of money.
 
-[00:48:04] Caller 7 (Steve Marino):  
+[00:48:04] Caller 7 (Steve):  
 How's that?
 
 [00:48:05] Art Bell:  
 Well, I mean, if you kept smoking at the same rate and snuff them out halfway through,
 
-[00:48:10] Caller 7 (Steve Marino):  
+[00:48:10] Caller 7 (Steve):  
 Yeah,
 
 [00:48:11] Art Bell:  
 You'd be costing yourself twice as much.
 
-[00:48:13] Caller 7 (Steve Marino):  
+[00:48:13] Caller 7 (Steve):  
 Yeah, well, basically what you do is you smoke half a cigarette and you- and that's the reason why you don't destroy it. You just kind of- you just kind of kill the end of the cigarette and you save it for later.
 
 [00:48:23] Art Bell:  
 No, I see.
 
-[00:48:23] Caller 7 (Steve Marino):  
+[00:48:23] Caller 7 (Steve):  
 You save it for later. Oh, I see. You don't destroy it, sir. I
 
 [00:48:26] Art Bell:  
 See.
 
-[00:48:26] Caller 7 (Steve Marino):  
+[00:48:26] Caller 7 (Steve):  
 And you just, like I said, you slowly cut back and you just, you know, you smoke up. Who knows? Maybe by a couple in a couple months, you'd be depending how much you cut back, how fast you cut back, you'd be down to maybe a couple three cigarettes a day.
 
 [00:48:41] Art Bell:  
@@ -2669,7 +2681,7 @@ Yeah, I'm glad you told it. Thank you.
 Oh,
 
 [02:26:12] Art Bell:  
-There's another good one.How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First time caller line, you're on the air.
+There's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First time caller line, you're on the air.
 
 [02:26:36] Caller 39 (Joanne):  
 Oh, my! I didn't right away.

@@ -793,7 +793,7 @@ Thank you, and good afternoon to you. That's Emily Lau, a member of the Hong Kon
 Good morning, everybody. We just spent two hours with Emily Lau, a member of the Hong Kong Legislative Council from Hong Kong. She's a pro-democracy person, and I would like to say that I have great hopes and admiration for her, and I do. But there is a sense within me that tells me that Hong Kong is in big trouble. And believe me when I tell you, that's very sad. Those of you who have been to Hong Kong know what I'm talking about. For those of you who have never been there, I I wouldn't know how to describe it to you. It's vibrant, it's alive, it's a happy place, and I fear that's about to end. At any rate, we'll get underway with open lines and anything you want to talk about for the remainder of the show this morning. In a moment.
 
 [01:32:31] Art Bell:  
-Let me catch you up now on a few things out there, folks. Number one is Philip Taylor Kramer, known as Taylor Kramer, and Kathy Kramer, who is his sister. You may recall she was on the show. You may recall during the course of the program, I asked Kathy if she wanted to have Ed Dames go to work on her situation, and he said yes, he would, and he has. I am going to read you what I've received thus far from Ed Dames, and I only do this after having spoken with Kathy Kramer. The following came from Ed Dames and SciTech. Dear Art, Philip Taylor Kramer is dead. Foul play was involved. SciTech has a site description for the location of Kramer's badly decomposed body in the state of Montana. We are continuing our work as promised, and will keep you and key federal, state, and local officials informed. Edward A. Dames, president, signed. Now, with trepidation, I spoke to Kathy Kramer, and relayed this much information to her. On March sixth, Ed Dames will again be my guest, along with Kathy Kramer. I told this when I read this to Kathy Kramer on the phone. She said, " Oh my God, he's got relatives in Montana." When we have Ed Dames back, he will have more of a description of the site where his body, badly decomposed, it says here, is located. So we will have them both on the program, March 6th. Right now, you know as much as I know. On March 6th, there will be additional information. So the two of them together on that program. That's one. Two. Tomorrow night we are going to have a very remarkable person here. He is John Shepherd, and he comes will be coming to us from Central Lake, Michigan. And for all his adult life, John Shepherd has been trying to contact UFOs, and toward that end, Mr. Shepherd has built the most remarkable, remarkable assemblage of electronic gear that has literally taken over his entire home. I've never seen anything like it in my life. I suggest between now and tomorrow night that you get up to my website and take a look at at at what he has assembled, what John Shepherd has assembled. It is incredible,Absolutely mind-boggling. We've got an entire page, a series of photographs, devoted to Project STRAP and what John Shepherd is doing. So there's obviously, you know, there's going to be gridlock tomorrow night when he's on. So get up there beginning now and take a look at some of, in fact, archive some of these remarkable photographs. This man is amazing. So that's on my website now. It's John Shepherd and Project STRAP. Take a look; you won't believe it. It's at my website `www.artbell.com`. another subject, Mel's hole-a subject of the final hour Saturday morning and two hours of airtime last night-a remarkable story of a hole in Manastash, Washington, or in that area, that seemingly has no bottom. And I'm sure a lot of you heard Mel last night. Some believed him, some didn't. I received a number of media inquiries today, newspapers and media in Washington, wishing to contact Mel. And I'm not going to give his number out without Mel's permission. So I have put a message on his answering machine, indicating there is a lot of media that would like to take a little trip out to Mel's property and confirm what we've been hearing. So I will not give that number out until I get that confirmation. He seemed to indicate last night that that he would not mind doing something of that sort. So I would expect it would be in the affirmative, but I don't know that for certain. So I will await hearing from Mel. And at the moment, I do. Why I will turn his number over to the various media groups that want to go investigate this bottomless hole. Sort of in a " please believe it or not" category. I can't guarantee you that what Mel said was true. true? I have no way of knowing. You literally heard just about everything, short of about five minutes of private conversation that I've heard on the subject. So you either believe it or you don't. Now to another topic: cloning. I am working on Friday night, Saturday morning, having a university professor here who is at the same time, check this out, folks: a geneticist, a Jesuit priest, and a bioethicist, all at the same time. Can you imagine? From a major U.S. university, somebody with all three disciplines combined. I've been trying to figure out exactly who would be right to approach this very incredible subject of cloning. Both what has been done and what you and I both damn damn well know has been done. I'm convinced that we are already cloning human beings, not publicly, but if it can be done, it is being done or will be done. One of the two, and I can think of nobody more qualified to comment than somebody with all of those disciplines as part of their formal education: the religious aspects, the scientific aspects, and the ethical aspects. So I'll be confirming that for you tomorrow. And if it comes, it will be Friday night, Saturday morning. In the meantime, in the news, Clinton acknowledging that he backed donor visits to the White House, letting the wheels come for the meals and the lodging, bed and board, I guess, huh, for donations. Dupont mentally, mentally incapacitated, but guilty third-degree murder. And of course, in Atlanta, it would appear as though we have some sort of right-wing group, Christian group, calling itself the Army of God, bombing things: a gay lesbian nightclub, a lesbian nightclub, abortion clinic, the Centennial Park bombing-all possibly the work of the Army of God. Is that really our God? TNT for our Lord, megatons for our Savior. Not my kind of God, and I suspect not your kind of God, but somebody's kind of God-the God of bombs, bombs for our Lord. Not very funny, really, huh? So, anything at this point that you would like to talk about? If you would like to talk about, and I know that a lot of you do, this entire cloning affair-this is not a trivial matter. In the last several years, I have done a number of programs on clones, on the cloning of human beings. I've known damn well that it was coming, and it's here-surprise! Yesterday's science fiction, today's science fact. I am not surprised. I'm really not. I am surprised that they have acknowledged it publicly. Have the ability to duplicate a human being. Do you understand what really can be done now? One of your cells, one of your cells, a little scraping of your skin, or perhaps more efficiently, a drop of your blood. Anything with your DNA sequence could create a new you, a new, an exact you, a precise a precise John F. Kennedy, a precise Adolf Hitler. It's a new day. I think that it's slowly sinking in. This story is going to get bigger and bigger and bigger as the American people, the world, in fact, begins to realize the implications. What is now possible boggles the mind. The creation of a super race, the possibility that we could create a being. and everybody will say, " Well, we shouldn't do it." I hear them on the news all the time. We can do it, but why would we want to? Don't be silly. With genetic manipulation, it's going to be possible to create a human being an identical you with with organs, pristine organs, lungs, hearts, livers, kidneys that are identical to the ones you have, and we can even create a being who has all of these pristine organs minus a brain. Minus a brain means you've got a living organ bank. You've got enough money. You've got a living organ bank. without a brain, so ethically there shouldn't be so much problem with a growing this clone of you, and we could potentially keep you alive, short of trouble with your brain forever. And it really gets even deeper than that. Wonder how many of you remember the soul catcher business? Soon it may be possible to, in effect, take what is in your brain, store it in a computer, and transfer it to a new receptive brain. In other words, another you. Truly, all mind-boggling, isn't it? But right now, that that little bit of future science fiction, totally aside for a second. Right now, we have the ability to create a new you, to birth an identical you, or presumably to take DNA from somebody who has passed on that we all have admired and want more of. Well, by golly, we're going to be able to have more of them, more John Kennedys, more Ronald Regans. I would imagine an immediate effort to begin to preserve the DNA. of people to reproduce them in the future. Ominous times ahead, folks. Perhaps the men and the women of the planet no longer need the traditional relationships to produce people that we've had. Had you considered that that in fact women no longer will even need men, or at least the traditional use of men in the in the process of reproduction. There are those who will seek immediate laws and regulations to prevent this sort of thing. But since when have laws prevented what men and their egos and women and their egos have wanted to do? The answer is never. Make the laws, make the regulations, and there there will be those with money and power and influence who will not follow the laws and the regulations. And you and I both know it. If governments have the the power to clone warriors, people with a propensity to to fight, to do battle, then you know they will do it. And if we don't, they will. So the genie is out of the bottle. It's out. That's it. The question, the questions are not whether we should do it, because we can ask those, I suppose, till we get blue in the face. The fact of the matter is, we're going to do it. What are we going to do with it? What do you want to see done with it? I think it's going to happen. Not a matter of if, but a matter of when, and on what scale.
+Let me catch you up now on a few things out there, folks. Number one is Philip Taylor Kramer, known as Taylor Kramer, and Kathy Kramer, who is his sister. You may recall she was on the show. You may recall during the course of the program, I asked Kathy if she wanted to have Ed Dames go to work on her situation, and he said yes, he would, and he has. I am going to read you what I've received thus far from Ed Dames, and I only do this after having spoken with Kathy Kramer. The following came from Ed Dames and SciTech. Dear Art, Philip Taylor Kramer is dead. Foul play was involved. SciTech has a site description for the location of Kramer's badly decomposed body in the state of Montana. We are continuing our work as promised, and will keep you and key federal, state, and local officials informed. Edward A. Dames, president, signed. Now, with trepidation, I spoke to Kathy Kramer, and relayed this much information to her. On March sixth, Ed Dames will again be my guest, along with Kathy Kramer. I told this when I read this to Kathy Kramer on the phone. She said, " Oh my God, he's got relatives in Montana." When we have Ed Dames back, he will have more of a description of the site where his body, badly decomposed, it says here, is located. So we will have them both on the program, March 6th. Right now, you know as much as I know. On March 6th, there will be additional information. So the two of them together on that program. That's one. Two. Tomorrow night we are going to have a very remarkable person here. He is John Shepherd, and he comes will be coming to us from Central Lake, Michigan. And for all his adult life, John Shepherd has been trying to contact UFOs, and toward that end, Mr. Shepherd has built the most remarkable, remarkable assemblage of electronic gear that has literally taken over his entire home. I've never seen anything like it in my life. I suggest between now and tomorrow night that you get up to my website and take a look at at at what he has assembled, what John Shepherd has assembled. It is incredible, Absolutely mind-boggling. We've got an entire page, a series of photographs, devoted to Project STRAP and what John Shepherd is doing. So there's obviously, you know, there's going to be gridlock tomorrow night when he's on. So get up there beginning now and take a look at some of, in fact, archive some of these remarkable photographs. This man is amazing. So that's on my website now. It's John Shepherd and Project STRAP. Take a look; you won't believe it. It's at my website `www.artbell.com`. another subject, Mel's hole-a subject of the final hour Saturday morning and two hours of airtime last night-a remarkable story of a hole in Manastash, Washington, or in that area, that seemingly has no bottom. And I'm sure a lot of you heard Mel last night. Some believed him, some didn't. I received a number of media inquiries today, newspapers and media in Washington, wishing to contact Mel. And I'm not going to give his number out without Mel's permission. So I have put a message on his answering machine, indicating there is a lot of media that would like to take a little trip out to Mel's property and confirm what we've been hearing. So I will not give that number out until I get that confirmation. He seemed to indicate last night that that he would not mind doing something of that sort. So I would expect it would be in the affirmative, but I don't know that for certain. So I will await hearing from Mel. And at the moment, I do. Why I will turn his number over to the various media groups that want to go investigate this bottomless hole. Sort of in a " please believe it or not" category. I can't guarantee you that what Mel said was true. true? I have no way of knowing. You literally heard just about everything, short of about five minutes of private conversation that I've heard on the subject. So you either believe it or you don't. Now to another topic: cloning. I am working on Friday night, Saturday morning, having a university professor here who is at the same time, check this out, folks: a geneticist, a Jesuit priest, and a bioethicist, all at the same time. Can you imagine? From a major U.S. university, somebody with all three disciplines combined. I've been trying to figure out exactly who would be right to approach this very incredible subject of cloning. Both what has been done and what you and I both damn damn well know has been done. I'm convinced that we are already cloning human beings, not publicly, but if it can be done, it is being done or will be done. One of the two, and I can think of nobody more qualified to comment than somebody with all of those disciplines as part of their formal education: the religious aspects, the scientific aspects, and the ethical aspects. So I'll be confirming that for you tomorrow. And if it comes, it will be Friday night, Saturday morning. In the meantime, in the news, Clinton acknowledging that he backed donor visits to the White House, letting the wheels come for the meals and the lodging, bed and board, I guess, huh, for donations. Dupont mentally, mentally incapacitated, but guilty third-degree murder. And of course, in Atlanta, it would appear as though we have some sort of right-wing group, Christian group, calling itself the Army of God, bombing things: a gay lesbian nightclub, a lesbian nightclub, abortion clinic, the Centennial Park bombing-all possibly the work of the Army of God. Is that really our God? TNT for our Lord, megatons for our Savior. Not my kind of God, and I suspect not your kind of God, but somebody's kind of God-the God of bombs, bombs for our Lord. Not very funny, really, huh? So, anything at this point that you would like to talk about? If you would like to talk about, and I know that a lot of you do, this entire cloning affair-this is not a trivial matter. In the last several years, I have done a number of programs on clones, on the cloning of human beings. I've known damn well that it was coming, and it's here-surprise! Yesterday's science fiction, today's science fact. I am not surprised. I'm really not. I am surprised that they have acknowledged it publicly. Have the ability to duplicate a human being. Do you understand what really can be done now? One of your cells, one of your cells, a little scraping of your skin, or perhaps more efficiently, a drop of your blood. Anything with your DNA sequence could create a new you, a new, an exact you, a precise a precise John F. Kennedy, a precise Adolf Hitler. It's a new day. I think that it's slowly sinking in. This story is going to get bigger and bigger and bigger as the American people, the world, in fact, begins to realize the implications. What is now possible boggles the mind. The creation of a super race, the possibility that we could create a being. and everybody will say, " Well, we shouldn't do it." I hear them on the news all the time. We can do it, but why would we want to? Don't be silly. With genetic manipulation, it's going to be possible to create a human being an identical you with with organs, pristine organs, lungs, hearts, livers, kidneys that are identical to the ones you have, and we can even create a being who has all of these pristine organs minus a brain. Minus a brain means you've got a living organ bank. You've got enough money. You've got a living organ bank. without a brain, so ethically there shouldn't be so much problem with a growing this clone of you, and we could potentially keep you alive, short of trouble with your brain forever. And it really gets even deeper than that. Wonder how many of you remember the soul catcher business? Soon it may be possible to, in effect, take what is in your brain, store it in a computer, and transfer it to a new receptive brain. In other words, another you. Truly, all mind-boggling, isn't it? But right now, that that little bit of future science fiction, totally aside for a second. Right now, we have the ability to create a new you, to birth an identical you, or presumably to take DNA from somebody who has passed on that we all have admired and want more of. Well, by golly, we're going to be able to have more of them, more John Kennedys, more Ronald Regans. I would imagine an immediate effort to begin to preserve the DNA. of people to reproduce them in the future. Ominous times ahead, folks. Perhaps the men and the women of the planet no longer need the traditional relationships to produce people that we've had. Had you considered that that in fact women no longer will even need men, or at least the traditional use of men in the in the process of reproduction. There are those who will seek immediate laws and regulations to prevent this sort of thing. But since when have laws prevented what men and their egos and women and their egos have wanted to do? The answer is never. Make the laws, make the regulations, and there there will be those with money and power and influence who will not follow the laws and the regulations. And you and I both know it. If governments have the the power to clone warriors, people with a propensity to to fight, to do battle, then you know they will do it. And if we don't, they will. So the genie is out of the bottle. It's out. That's it. The question, the questions are not whether we should do it, because we can ask those, I suppose, till we get blue in the face. The fact of the matter is, we're going to do it. What are we going to do with it? What do you want to see done with it? I think it's going to happen. Not a matter of if, but a matter of when, and on what scale.
 
 [01:49:08] Art Bell:  
 We are the ones. We own the night. Good morning, everybody. I'm Art Bell, and it's great to be here.
@@ -1231,7 +1231,7 @@ And rather than there's really not a whole lot to see out in Gakona at the HAARP
 Well, we're going to get to if you were in Anchorage or Denali.
 
 [02:07:43] Art Bell:  
-Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a of this big a HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, every Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks,Denali. You'll be seeing you'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
+Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a of this big a HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, every Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing you'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
 
 [02:10:56] Art Bell:  
 This is typical of what I'm getting, Art. Please clone Cindy Crawford for me. I promise not to abuse her. Signed, waiting for Cindy, baby. Ah, we're doomed. I'm telling you, folks, this is it. The end is closing in. can't you tell? Do you believe them? I've got a bridge for you, the cloned bridge. They will be interesting times, though. We've been cursed to live through the exciting times, wouldn't you say?
@@ -1339,7 +1339,7 @@ Where do you think such a hole goes?
 I have no idea. It goes forever, and it's unbelievable. Like listening to, you know, trying to hear, trying to find the echo, and you never can find it.
 
 [02:18:16] Art Bell:  
-You know, doggone, I meant to ask Emily Lau about that earlier, but I, I forgot. You know, from Hong Kong, I had her on earlier. You may not have heard that. All right, thank you very much. I mean, she could be on the lookout for the other end of Mel's hole, but Emily's got a lot more to worry about. I have got. Now I know this is the weekly World News, but somebody sent me this story and.It shows a picture of this guy, Ray Bergard. His name is, was, is-he's alive. And it says, " Impotent no more." Guys, you won't want to try this at home. Even though one man swears it worked for him, he cured his impotence with a blast to the groin from a stun gun. That's right. A Ray Bergard, it says, had been impotent for eight years when he decided to take aim at himself with a stun gun and fire away. Now today he's perfectly sexually active and showing no side effects whatsoever. But even the, quote, brave 42-year-old says that he wouldn't suggest this dramatic cure for everyone. He said it hurt. Believe me, he said it hurt a lot. "And a friend of mine who's a nurse said I could have damaged myself permanently, but in my case, I just had a wild idea. Somehow it might help, and believe me, it did." Impotence had taken its toll on him. He blames the condition for ending his marriage in 1992 and making his social life miserable in the following years. Well, sure. Said, "I'd always been pretty successful with the ladies, and for 11 years I had a beautiful wife. But I'd lost my manly abilities. Everything went down the drain. My wife left me, and I couldn't keep a steady relationship." Anyway, check this out. On August 18th, apparently in desperation, he took this stun gun into his hand, and what he did is he called an ambulance, called 911 moments before he pulled the trigger on the stun gun, down to his groin area, pulled the trigger, said, quote, "I think I had a direct hit." "But to tell the truth, the next thing I remember was waking up and seeing the ambulance workers standing over me. The pain was incredible. I thought for sure I'd done the wrong thing." But the next day all of his sexual abilities returned. And then to top it off, it shows a picture of this stun gun, probably about 100,000 volts or something. And at the end of the story, it has a medical warning. It says stun guns are dangerous. Don't try this without a doctor present. Can you imagine walking into a doctor's office with your stun gun, you know, and just having him present while you pull the trigger on yourself? First time caller line. You're on the air. Hello.
+You know, doggone, I meant to ask Emily Lau about that earlier, but I, I forgot. You know, from Hong Kong, I had her on earlier. You may not have heard that. All right, thank you very much. I mean, she could be on the lookout for the other end of Mel's hole, but Emily's got a lot more to worry about. I have got. Now I know this is the weekly World News, but somebody sent me this story and. It shows a picture of this guy, Ray Bergard. His name is, was, is-he's alive. And it says, " Impotent no more." Guys, you won't want to try this at home. Even though one man swears it worked for him, he cured his impotence with a blast to the groin from a stun gun. That's right. A Ray Bergard, it says, had been impotent for eight years when he decided to take aim at himself with a stun gun and fire away. Now today he's perfectly sexually active and showing no side effects whatsoever. But even the, quote, brave 42-year-old says that he wouldn't suggest this dramatic cure for everyone. He said it hurt. Believe me, he said it hurt a lot. "And a friend of mine who's a nurse said I could have damaged myself permanently, but in my case, I just had a wild idea. Somehow it might help, and believe me, it did." Impotence had taken its toll on him. He blames the condition for ending his marriage in 1992 and making his social life miserable in the following years. Well, sure. Said, "I'd always been pretty successful with the ladies, and for 11 years I had a beautiful wife. But I'd lost my manly abilities. Everything went down the drain. My wife left me, and I couldn't keep a steady relationship." Anyway, check this out. On August 18th, apparently in desperation, he took this stun gun into his hand, and what he did is he called an ambulance, called 911 moments before he pulled the trigger on the stun gun, down to his groin area, pulled the trigger, said, quote, "I think I had a direct hit." "But to tell the truth, the next thing I remember was waking up and seeing the ambulance workers standing over me. The pain was incredible. I thought for sure I'd done the wrong thing." But the next day all of his sexual abilities returned. And then to top it off, it shows a picture of this stun gun, probably about 100,000 volts or something. And at the end of the story, it has a medical warning. It says stun guns are dangerous. Don't try this without a doctor present. Can you imagine walking into a doctor's office with your stun gun, you know, and just having him present while you pull the trigger on yourself? First time caller line. You're on the air. Hello.
 
 [02:21:24] Caller 16:  
 Yes, this is a snipe hunter from Illinois.
@@ -1577,85 +1577,85 @@ I think we go the way of ancient Greece.
 [02:27:40] Art Bell:  
 Yeah, so do I. Thank you very much. See, the audience is generally green on this. they're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was seventy-eight or eighty-seven percent of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
 
-[02:28:26] Caller 20 (Caller 20):  
+[02:28:26] Caller 20:  
 KQMS, Redding, California.
 
 [02:28:27] Art Bell:  
 Well.
 
-[02:28:28] Caller 20 (Caller 20):  
+[02:28:28] Caller 20:  
 Well.
 
 [02:28:28] Art Bell:  
 Speaking of things that could be cloned.
 
-[02:28:32] Caller 20 (Caller 20):  
+[02:28:32] Caller 20:  
 Oh, you know, do I have to have my own clone, or can I have somebody else's?
 
 [02:28:37] Art Bell:  
 I suppose, like cattle, there would be theft of clones and all that sort of thing, and clone rustling and. Yeah.
 
-[02:28:46] Caller 20 (Caller 20):  
+[02:28:46] Caller 20:  
 Hey, you know how you laughed at Ramona when you heard her toe?
 
 [02:28:49] Art Bell:  
 Yeah, it was a terrible thing, but it's the truth. I know.
 
-[02:28:52] Caller 20 (Caller 20):  
+[02:28:52] Caller 20:  
 Don't you feel bad? I feel bad because I'm that way too. I had this friend once. He was standing at the top of these stairs.
 
 [02:28:59] Art Bell:  
 Yeah.
 
-[02:28:59] Caller 20 (Caller 20):  
+[02:28:59] Caller 20:  
 And was like stairs, stairs, stairs, stairs. Then a landing, then stairs, stairs, stairs. And he fell down, and he tumbled down like a cartoon. He made all this noise, and it was so funny. I was in total tears by the time he got to the bottom.
 
 [02:29:15] Art Bell:  
 Like
 
-[02:29:18] Caller 20 (Caller 20):  
+[02:29:18] Caller 20:  
 Awful movie. He's going, shut up, get out! I really got hurt.
 
 [02:29:21] Art Bell:  
 I know, here I am.
 
-[02:29:22] Caller 20 (Caller 20):  
+[02:29:22] Caller 20:  
 Look at his bones sticking out here. I know.
 
-[02:29:26] Caller 20 (Caller 20):  
+[02:29:26] Caller 20:  
 You know, she want me to call nine one one or what? And I'm just laughing at him. It was horrible. I felt so guilty. Sophie's listening.
 
 [02:29:33] Art Bell:  
 Well, but you know, being on the receiving end of that, I mean, when I when I did glue my lips shut, it wasn't funny.
 
-[02:29:41] Caller 20 (Caller 20):  
+[02:29:41] Caller 20:  
 It's
 
-[02:29:41] Caller 20 (Caller 20):  
+[02:29:41] Caller 20:  
 Hard too. It was funny.
 
 [02:29:47] Art Bell:  
 I. It wasn't. It. It was not funny.
 
-[02:29:51] Caller 20 (Caller 20):  
+[02:29:51] Caller 20:  
 Yes, it was. It was. It was funny. I said, with his lips glued shut, he might as well have a heart attack. very funny.
 
 [02:30:02] Art Bell:  
 You're still you still appear to be enjoying it.
 
-[02:30:05] Caller 20 (Caller 20):  
+[02:30:05] Caller 20:  
 It was great. I still imagine you have a little sore on your lip too.
 
 [02:30:09] Art Bell:  
 I do. I guess you're lucky. A little sore is a little sore is not the word. There is a portion of this side of my lip that's gone.
 
-[02:30:17] Caller 20 (Caller 20):  
+[02:30:17] Caller 20:  
 That's gone. You'll have to pass that on down to the children.
 
 [02:30:19] Art Bell:  
 Flat gone. It's it was got thrown away in the ashtray.
 
-[02:30:23] Caller 20 (Caller 20):  
+[02:30:23] Caller 20:  
 Listen, like an old World War II story. I lost this piece of my lip and brings new life to the old expression.
 
 [02:30:32] Art Bell:  
@@ -1664,7 +1664,7 @@ Given given someone lip.
 [02:30:33] Art Bell:  
 I could have mailed. I got to go now. I got to go.
 
-[02:30:38] Caller 20 (Caller 20):  
+[02:30:38] Caller 20:  
 You're sick.
 
 [02:30:39] Art Bell:  
@@ -1772,7 +1772,7 @@ Yeah,
 [02:40:25] Art Bell:  
 I appreciate the call, sir. Thank you. I'm thinking of wearing my ABC mask. You know, I bet they wouldn't. You know, she said, " Oh, we wouldn't think anything." My airline stewardess the other night, we wouldn't think anything about it. But if you went in there with an ABC mask, I guarantee they pin your butt up against the wall, and they'd figure you had something horrible with you that you were all set to set loose on an airplane. I know they would, and you know they would too. Or I suppose you could try and make your case through the mask. Well, I don't want to get sick. I don't want to get sick. I want to wait up against the wall. You know I'm right. Wildcard line, you're on the air. Hello.
 
-[02:41:04] Caller 22 (Caller 22):  
+[02:41:04] Caller 22:  
 Let me get my radio real quick.
 
 [02:41:06] Art Bell:  
@@ -1781,37 +1781,37 @@ All right, turn that sucker off.
 [02:41:08] Art Bell:  
 Okay. Okay.
 
-[02:41:10] Caller 22 (Caller 22):  
+[02:41:10] Caller 22:  
 I talked to you earlier this evening about Stephen Gibbs. The reason why I this was before your show.
 
 [02:41:18] Art Bell:  
 Yes, sir.
 
-[02:41:18] Caller 22 (Caller 22):  
+[02:41:18] Caller 22:  
 The reason why I I called you was I had an interesting dream about him that I thought I'd share with you. Basically, I got a phone call from somebody that asked me if I had heard what had happened to Stephen Gibbs. And at first, the name didn't even ring a bell.
 
 [02:41:39] Art Bell:  
 Stephen Gibbs, of course, is the man who claims he has a time machine.
 
-[02:41:43] Caller 22 (Caller 22):  
+[02:41:43] Caller 22:  
 Correct, absolutely. For all of the Art Bell listeners who had missed the Stephen Gibbs show.
 
 [02:41:48] Art Bell:  
 Yep, yep, yep, yep.
 
-[02:41:51] Caller 22 (Caller 22):  
+[02:41:51] Caller 22:  
 Basically, this conversation with this guy, he said that something had happened to it, and so he and I began investigating what had happened to him, and oddly enough, we found out what the government was doing at Mel's Hole. They had tossed Stephen Gibbs into the hole. That was the outcome of the dream.
 
 [02:42:13] Art Bell:  
 Now that is some dream.
 
-[02:42:15] Caller 22 (Caller 22):  
+[02:42:15] Caller 22:  
 It's quite a dream.
 
 [02:42:16] Art Bell:  
 Ah, it may be that you've been listening to my program too long and too much.
 
-[02:42:20] Caller 22 (Caller 22):  
+[02:42:20] Caller 22:  
 I think this fun. I don't doubt that at all.
 
 [02:42:23] Art Bell:  

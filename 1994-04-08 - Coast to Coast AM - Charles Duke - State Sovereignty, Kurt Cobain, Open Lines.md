@@ -31,7 +31,7 @@ I got this fax from Danny Castillo in Albuquerque. Hello, Art. Thank you for you
 
 Then he sends the following messages: Charlie, you don't have to agree with everything that a person says or does, just because you vote for him. I'm certain that if Bill Clinton was inflicted with a pimple on his butt, he would not agree with it. Go put some oxi on yourself and stop making us Democrats look bad. Leonard, stop putting so much starch in your shirts. Mister Socialist, the Feds are broke. We are broke. Find a community clinic. Pavo, rest in peace. Doc Democrat, I agree with you a lot, but say you're wrong on the punishment issue. This kid deserves it. All the conspiracy freaks. The comet to hit Jupiter is a plan schemed by the Clinton administration in order to cover up the upcoming fact that Robert Reich is really a lawn jockey, brought to life by drugs being smuggled into Little Rock and sold to the pharmaceutical giants by Hillary Clinton, the same company where she owns stock. Yeah, not bad.
 
-There is a survey out this morning that was funny. There's a survey out this morning showing that only fifty. Now this is amazing. Only fifty-four percent of America's teenagers think that trying cocaine is a dangerous endeavor.Can you believe that? Only fifty-four percent, a bare majority of America's teens, think trying cocaine would be a dangerous endeavor. And I can only ask, how could this possibly be? How could this be? After all the here we have your brain frying in a frying pan on drugs and blah blah blah, and all the messages. The fact of the matter is, America's teenagers don't believe it.
+There is a survey out this morning that was funny. There's a survey out this morning showing that only fifty. Now this is amazing. Only fifty-four percent of America's teenagers think that trying cocaine is a dangerous endeavor. Can you believe that? Only fifty-four percent, a bare majority of America's teens, think trying cocaine would be a dangerous endeavor. And I can only ask, how could this possibly be? How could this be? After all the here we have your brain frying in a frying pan on drugs and blah blah blah, and all the messages. The fact of the matter is, America's teenagers don't believe it.
 
 Now, I worry that this may be the result of combining marijuana with these other drugs. In other words, they try marijuana and they find that it is not what it was preached to be, the great evil, and so they then conclude automatically that the next step up also is a lie, and of course it isn't. Cocaine is tremendously, terribly dangerous, and so I don't know. It might be that it might be just simple ignorance. It might be they never watch TV or radio. Well, we know that's wrong, right? They watch TV and listen and listen to some radio, maybe not this kind of radio, but some radio.
 
@@ -520,7 +520,7 @@ The reauthorization of OSHA is going to include state and local governments. In 
 What about illegal aliens and mandates in that area with regard to welfare and education and all the rest of it? Would it have any effect there?
 
 [00:49:52] Charles Duke:  
-Well, I believe it would. What this resolution is designed to do is to restore, or let's say, redistribute some of the powers that have been granted to American citizens. It's not claiming anything more or less than we have always had. But certainly, the programs that have been mandated concerning welfare,Illegal aliens, a number of others, are open to review once a state has reclaimed its sovereignty.
+Well, I believe it would. What this resolution is designed to do is to restore, or let's say, redistribute some of the powers that have been granted to American citizens. It's not claiming anything more or less than we have always had. But certainly, the programs that have been mandated concerning welfare, Illegal aliens, a number of others, are open to review once a state has reclaimed its sovereignty.
 
 [00:50:23] Art Bell:  
 What about what about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
@@ -1186,7 +1186,7 @@ Indeed,
 And you just have to have the the will and the determination to claim it for your own.
 
 [01:37:20] Art Bell:  
-All right, back to the telephones, and on our wild card line, you're on the air with Representative Duke in Colorado. Good morning. Hello there.Going once, going twice, gone. On our toll-free line, you're on the air with Representative Duke. Hello.
+All right, back to the telephones, and on our wild card line, you're on the air with Representative Duke in Colorado. Good morning. Hello there. Going once, going twice, gone. On our toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:37:37] Caller 14:  
 God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the the federal Indian reservations within the the borders of the states.

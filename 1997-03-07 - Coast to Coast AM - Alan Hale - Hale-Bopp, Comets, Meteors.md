@@ -1078,7 +1078,7 @@ Otherwise, you cannot miss it.
 That's right. It is a very serious item. How do you think that the present brightness in the morning sky will compare to the best moment in the evening sky when it moves?
 
 [01:21:40] Alan Hale:  
-If it continues to behave itself, that isn't if.It should still be quite a bit brighter when we see it in the evening, toward the end of this month and early April, than it is right now. We still have quite a ways to go.
+If it continues to behave itself, that isn't if. It should still be quite a bit brighter when we see it in the evening, toward the end of this month and early April, than it is right now. We still have quite a ways to go.
 
 [01:21:53] Art Bell:  
 Wow, people are never going to forget this. And you, and just let me. Then we'll go to the phones. Let me ask you about that. You are forevermore, forevermore, going to be associated with this comet and known by this comet. How do you feel about that?
@@ -3087,7 +3087,7 @@ They cut people up into little parts.
 Right, and they're midgets after that, right?
 
 [02:53:51] Art Bell:  
-Goodbye, ma'am. Thank you. Bye, bye. No, I really don't know what goes on at Area 51. If I did, they'd have to kill me.Of course, there have been recent reports of my death. East of the Rockies, you're on the air. Hello,
+Goodbye, ma'am. Thank you. Bye, bye. No, I really don't know what goes on at Area 51. If I did, they'd have to kill me. Of course, there have been recent reports of my death. East of the Rockies, you're on the air. Hello,
 
 [02:54:05] Caller 26 (Will):  
 Will W T D Y Madison, Wisconsin.

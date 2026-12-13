@@ -1168,7 +1168,7 @@ And and you just can't listen to hours and hours of these credible people tellin
 There is. We used to do in fact up until two years ago, we did a show with CBS every year where we'd go on location to a haunted house, and we'd take calls and we'd also do an investigation there. A lot of it was for fun, of course, but during those shows, some pretty funny things occurred.
 
 [01:08:57] Art Bell:  
-I can imagine. Actually,I interviewed a poor fellow the other day in West Virginia. Did you hear that?
+I can imagine. Actually, I interviewed a poor fellow the other day in West Virginia. Did you hear that?
 
 [01:09:03] Beverly Jaegers:  
 West Virginia? No. To be honest, I was teaching that night. I came in at one thirty when he was gone.
@@ -1222,7 +1222,7 @@ Okay, we were at the CRV conference last March, and there was a gentleman there 
 Right.
 
 [01:11:53] Beverly Jaegers:  
-He was extremely skeptical, but he was there to cover it for his magazine. Well,One evening, I believe it was Saturday evening after the banquet, he accompanied me to sit in front of the roaring fire in the lodge, and he was telling me that he wasn't sure what he believed about any of this.
+He was extremely skeptical, but he was there to cover it for his magazine. Well, One evening, I believe it was Saturday evening after the banquet, he accompanied me to sit in front of the roaring fire in the lodge, and he was telling me that he wasn't sure what he believed about any of this.
 
 [01:12:10] Art Bell:  
 Sure.

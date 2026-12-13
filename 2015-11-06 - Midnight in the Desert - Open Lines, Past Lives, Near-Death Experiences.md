@@ -1591,43 +1591,43 @@ Well, I'm just saying maybe that. That's all I had to say.
 [01:25:17] Art Bell:  
 All right, I appreciate it. Thank you. I'm just saying the evidence that was gathered by these people was pretty impressive. It was Gregory Paxson last night, and you can be sure that we're going to have him on again. He was, you know, awesome. Hello there, you're on the air.
 
-[01:25:39] Caller 23 (Plasma Plartown):  
-Hello, Art, this is Plasma Plartown in Richmond, Virginia, listening on WTWW.
+[01:25:39] Caller 23 (Plasmon Polariton):  
+Hello, Art, this is Plasmon Polariton in Richmond, Virginia, listening on WTWW.
 
 [01:25:44] Art Bell:  
 Wait, wait a minute. We got to start all over again. You're not allowed to use your last name on the air. Only your first name.
 
-[01:25:52] Caller 23 (Plasma Plartown):  
+[01:25:52] Caller 23 (Plasmon Polariton):  
 Well, but actually, it's a handle. But the station is WTWW.
 
 [01:25:59] Art Bell:  
 Excellent.
 
-[01:26:00] Caller 23 (Plasma Plartown):  
+[01:26:00] Caller 23 (Plasmon Polariton):  
 In Lebanon, Tennessee, on the banks of the Cumberland River.
 
 [01:26:05] Art Bell:  
 WTWW covers the whole country and way beyond.
 
-[01:26:10] Caller 23 (Plasma Plartown):  
+[01:26:10] Caller 23 (Plasmon Polariton):  
 Yeah, and most nights it's just booming in here. It's a very powerful station and very good quality, by the way, even with shortwave. Considering the fading and all, it still does a great job. The really interesting thing about these megastructures is that to build a megastructure of regular material would, you know, the kind of material we're used to-not dark matter, but regular matter-would be very, very much intensive in tons and tons of material. Be almost impossible to collect that much. But if you were to combine just a slight trace of regular normal matter in the form of metamaterial with dark matter and dark energy, you would make the perfect Dyson sphere because it would have virtually no mass; it'd be weightless. And then, even with a massive, you know, conventional construction, it would be huge, but it would still be able to drift and accidentally collide with Tammy's star if there wasn't some control system to keep the star centered in the middle of the sphere.
 
 [01:27:23] Art Bell:  
 One would imagine if you know an alien race could do all this, they probably could get the trains to run on time and avoid collisions.
 
-[01:27:31] Caller 23 (Plasma Plartown):  
+[01:27:31] Caller 23 (Plasmon Polariton):  
 The way you could do that is use dark energy to repel the Dyson sphere from the central star, and that would effectively make a servo control loop that could keep everything in its place and keep the star at the focus of the sphere. It would also allow you to create a wormhole and send the energy collected to other places.
 
 [01:27:50] Art Bell:  
 There's now some indication that this object is a perfect, perhaps, triangle. And if that were the case, it would be sort of an indication that they want contact. In other words, you don't find triangles very frequently in nature, and so we're waiting to hear if that's what it is.
 
-[01:28:14] Caller 23 (Plasma Plartown):  
+[01:28:14] Caller 23 (Plasmon Polariton):  
 That would be the perfect shape to signal geometry, rather than you know just simple gravity.
 
 [01:28:19] Art Bell:  
 There you have it.
 
-[01:28:20] Caller 23 (Plasma Plartown):  
+[01:28:20] Caller 23 (Plasmon Polariton):  
 This is a perfect way to signal. It's also, if you were to do this with regular matter, it would create tidal forces. It would be huge, which again kind of indicates they're way beyond regular matter. They're using tachyonic matter, dark energy, and dark matter, which kind of ties in with your show's name very nicely.
 
 [01:28:39] Art Bell:  

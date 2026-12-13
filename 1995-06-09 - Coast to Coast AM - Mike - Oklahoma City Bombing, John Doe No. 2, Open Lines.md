@@ -1200,7 +1200,7 @@ Correct.
 Yes.
 
 [01:23:49] Mike:  
-So, as of today, up until this point, our guy has worn nothing but long-sleeve shirts. So, as of yesterday, actually, we finally got some good, [unclear: ideable] close-up videotape that was put on the air of this gentleman's left arm, and it's clear as day a tattoo. So, I mean, I'm 100 convinced that this gentleman has to be questioned and either cleared or charged. Period. I am convinced of that 100. Whether it's John Doe No. 2, I don't know.
+So, as of today, up until this point, our guy has worn nothing but long-sleeve shirts. So, as of yesterday, actually, we finally got some good, ID-able close-up videotape that was put on the air of this gentleman's left arm, and it's clear as day a tattoo. So, I mean, I'm 100 convinced that this gentleman has to be questioned and either cleared or charged. Period. I am convinced of that 100. Whether it's John Doe No. 2, I don't know.
 
 [01:24:21] Art Bell:  
 Let's say, let's say, just for the sake of it, that this guy's out there listening right now or watching Channel Four's reports, which I imagine he would be. I mean, he's got to know. He's got to know that he's the one, and that the investigation's beginning to get awfully close and awfully warm. If not from the FBI, then from the media, and isn't that going to spook him?
@@ -2142,19 +2142,19 @@ So I don't know. All I say is, watch the man Gingrich Sunday. See what you think
 
 Wildcard line, you're on the air.
 
-[02:27:05] Caller 23 (Joseph Sacchetti):  
-Yeah, hi, Joseph Sacchetti. Yeah, are- correct me if I'm wrong. National. When I say Iraqi national, I looked it up in the dictionary, and according to it, it means he's under the protection of the said country.
+[02:27:05] Caller 23 (Joe):  
+Yeah, hi, Joe from [unclear: San Clemente]. Yeah, are- correct me if I'm wrong. National. When I say Iraqi national, I looked it up in the dictionary, and according to it, it means he's under the protection of the said country.
 
 [02:27:17] Art Bell:  
 Well, why don't we call him an Iraqi expatriate? Would that be better?
 
-[02:27:22] Caller 23 (Joseph Sacchetti):  
+[02:27:22] Caller 23 (Joe):  
 Well, actually-
 
 [02:27:24] Art Bell:  
 If you want to know the truth, I don't know what his status is, so-
 
-[02:27:26] Caller 23 (Joseph Sacchetti):  
+[02:27:26] Caller 23 (Joe):  
 I don't know. The people who were involved in the World Trade Center, you know, they had worked with our government over in Pakistan. You know, I guess I came out there to trial, and they were called nationals. Now, is this the same situation?
 
 [02:27:37] Art Bell:  

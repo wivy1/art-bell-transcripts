@@ -1756,8 +1756,8 @@ No, not it. You know, my own whatever problems I had were my own. But the whole 
 [01:58:24] Art Bell:  
 Isn't that interesting? Very quickly, Wildcard Line, you're on there with Chuck Barris. Hello.
 
-[01:58:28] Caller 5 (Dave and Christopher):  
-Hi, hi, Chuck. This is Dave and Christopher. I was wondering, the flavor of the shows that you put together were so different then that it seemed like a very original idea. Is it possible that they were created actually by the company as a vehicle for use further down the road to get their operatives?
+[01:58:28] Caller 5 (Dave):  
+Hi, hi, Chuck. This is Dave in Christopher. I was wondering, the flavor of the shows that you put together were so different then that it seemed like a very original idea. Is it possible that they were created actually by the company as a vehicle for use further down the road to get their operatives?
 
 [01:58:52] Chuck Barris:  
 No, no. The programs are only created by me, and I was trying to just get on. I was trying to get into television with a television idea. I had come from a background at the networks with game shows, and I was trying to think of something that would could get me you know a show on the air. And the only thing I could think of that was different from what they were doing was something that was spontaneous.

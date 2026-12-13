@@ -1548,7 +1548,7 @@ All right, well, if you actually see one, communicate to me, and I'll abide by w
 Hey, most definitely. Like I say, I'm going to be set up to go out here any day, go out and check this out, and like I said, I'd love to see it myself. And if I can get proof myself, believe you me, you're going to be the first one I'm going to tell.
 
 [01:12:36] Art Bell:  
-All right, believe you me, it'll be the first website it'll go up on too. And I mean, boom, like that.I think there's a pretty good probability that a creature exists, or continues to exist. There are many possibilities, or exists in some sort of parallel universe. And occasionally things get mixed up, and things slide through and find portals, and or any of the above. But that there is a reason for all these stories. I think that's possible. Call the Wild Card Line, area 702-727-1295,
+All right, believe you me, it'll be the first website it'll go up on too. And I mean, boom, like that. I think there's a pretty good probability that a creature exists, or continues to exist. There are many possibilities, or exists in some sort of parallel universe. And occasionally things get mixed up, and things slide through and find portals, and or any of the above. But that there is a reason for all these stories. I think that's possible. Call the Wild Card Line, area 702-727-1295,
 
 [01:13:15] Caller 15 (Mel):  
 Arizona.

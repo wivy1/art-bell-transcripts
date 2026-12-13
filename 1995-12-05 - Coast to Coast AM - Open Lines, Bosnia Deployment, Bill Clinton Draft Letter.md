@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Bosnia Deployment, Bill Clinton Draft Letter  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. Good evening, or in more cases than not, good morning, and welcome to another edition of the best in live overnight talk radio. Actually, I think the biggest too. We're picking up a couple of more. One that we lost some time goes back again. K U G R in Green River, Wyoming. Welcome back to the network. Good to have you. And we have picked up, though I don't have the call letters. I'm sorry. We're going. Bob's on the air in Colorado Springs in a big way, and so we'll let you know about that tomorrow. Totaling now 241 affiliates. Yikes. Stretching from Tahiti in the Hawaiian Islands all the way to the U.S. Virgin Islands, south into South America, north to the poles. That more or less covers it. I've got a lot to do, so let's get going. Bosnia troops and supplies really are moving very quickly now, toward an area laden with about six thousand landmines in Fort Sill, Oklahoma. Troops are beginning to get inoculations, making out wills. That is the group that goes to defuse bombs. They're going to be busy, busy, busy people. Now, I told you, I told you, the BBC will tell you things that you don't hear elsewhere, and the BBC is reporting that the US has far more troops on the ground now than the US is actually reporting. We now admit, by the way, to you. You tell me, but it's somewhere between thirty and forty thousand troops that will be in and around Bosnia by mid-December. Thirty to forty thousand. Now, you know these are not minor differences. In other words, we talked about twenty thousand troops, right? Now it's thirty thousand, or if you want to include support troops, it's up around forty thousand. This is already, you know, it's mission creep. Well, not really mission. It's troop creep, but in a way that is certainly mission creep, isn't it? General Norman Schwarzkopf, of Desert Storm fame, apparently is going to be doing assessments for NBC. they probably have hired him. And yesterday, he said, " My concern is, you know, our military now is 30 percent smaller than during Desert Storm. Now that that's a third, almost a third smaller." He said, " If we get deeper and deeper into Bosnia, what's going to happen if Kim Il Sung decides to come roaring across the DMZ in Korea, or Saddam makes a move? It is a valid question," he said, " to ask whether we could handle it. Think about that." He said, " I heard the president say one of the things that guarantees that it's going to be a safe operation, Bosnia, is that we are so well armed. To which the general said, " I should like to remind you, we were also well armed in Vietnam. Know how many casualties we took." And he cautioned, " This whole thing may not go at all the way we expect." The president, speaking today, stressed the compassionate angle of the Bosnian incursion. Presidents Ford and Bush both gave their support. Senator Dole, stumbling a little bit, was going to have a vote. Wanted to have a vote actually to support the president in the Senate, but oh, he doesn't have the votes, so he has delayed that vote until next week. Dole also wants an exit strategy that includes arming the Bosnians. Our president, Clinton, still opposes arming the Bosnians. So, in other words, on exit, the president would like to leave the Bosnians in their present military condition. Now, think about that. That means we leave, and the Serbs get to slaughter again. And this is something that I bet many of you, or most of you, have never heard. Some of you will have heard it, and I think this morning it is appropriate that you do hear it. This is a letter written by Bill Clinton. Was published in the press when he was governor of Arkansas and a candidate for the Democratic presidential nomination. It was written to Colonel Eugene Holmes, director of the Reserve Officers' Training Corps at the University of Arkansas, on December 3, 1969. Now this is our president speaking. I'm sorry to be so long in writing. I know. I promised to let you hear from me at least once a month, and from now on you will. But I've had to have some time to think about this first letter almost daily since my return to England to resume my studies at Oxford University. I've thought about writing about what I ought to say. First, I want to thank you for just just for saving me from the draft, but also for being so kind and decent to me last summer when I was as low as I've ever been. One thing that made the bond we struck in good faith somewhat palatable to me was my high regard for you personally. In retrospect, it seems that the admiration might not have been mutual had you known a little more about me, my political beliefs and activities, at least you might have thought me more fit for the draft than the ROTC. Let me try to explain. As you know, I worked for two years in a very minor position on the Senate Foreign Relations Committee. I did it for the experience and the salary, but also the opportunity, however small, of working every day against a war I opposed and despised. The depth of feeling I had reserved solely for racism in America before Vietnam. I did not take the matter lightly, but studied it carefully. And there was a time when not very many people had more information about Vietnam at hand than I did. I've written and spoken and marched against the war. One of the national organizers of the Vietnam Moratorium is a close friend of mine. After I left Arkansas last summer, I went to Washington to work in the national headquarters of the Moratorium. Then to England to organize the Americans here for demonstrations October 15th and November 16th. Interlocked with the war is draft. Is the draft issue which I did not begin to consider separately until early 1968.For a law seminar at Georgetown, I wrote a paper on the legal arguments for and against allowing, within the Selective Service System, the classification of selective conscientious objection for those opposed to participation in a particular war, not simply to participation in war in any form. From my work, I came to believe the draft system itself is illegitimate. No government really rooted in limited parliamentary democracy should have the power to make its citizens fight and kill and die in a war they may oppose, a war which even possibly may be wrong, a war which in any case does not involve immediately the peace and freedom of the nation. Let me repeat that line of our presidents: a war which, in any case, does not involve immediately the peace and freedom of the nation. The draft was justified in World War II because the life of the people collectively was at stake. Individuals had to fight if the nation was to survive for the lives of their countrymen and their way of life. Vietnam is no such case. Nor was Korea an example where, in my opinion, certain military action was justified, but the draft wasn't for the reasons stated above. Because of my opposition to the draft and the war. I am in great sympathy with those who are not willing to fight, kill, and maybe die for their country. In other words, the particular policy of a particular government, right or wrong. Two of my friends at Oxford are conscientious objectors. I wrote a letter of recommendation for one of them to the Mississippi draft board, a letter which I am more proud of than anything I ever wrote at Oxford last year. One of my roommates at Oxford University is a draft resistor, who is possibly under indictment, may never be able to go home again. He's one of the bravest men I know. His country needs men like him more than they know. That he is considered a criminal is an obscenity. The decision not to be a resister, I'm sorry, and the related subsequent decisions were the most difficult of my life. I decided to accept the draft in spite of my beliefs for one reason: to maintain my political viability within the system. For years, I've worked to prepare myself for a political life, characterized by both political practical ability, concern for rapid social progress. It is a life I still feel compelled to try to lead. I don't think our system of government is by definition corrupt. However, dangerous and inadequate it may have been in recent years, the society may be corrupt, but that is not the same thing. And if that is true, we are all finished anyway. Now, when the draft came, despite political convictions, I was having a hard time facing the prospect of fighting a war that I had been fighting against. That's why I contacted you. ROTC was the only way left in which I could possibly, but not positively, avoid both Vietnam and resistance. Going on with my education, even coming back to Oxford, played no part in my decision to join ROTC.I'm back here, and would have been at Arkansas Law School because there's nothing else I can do. In fact, I'd like to have been able to take a year out, perhaps, to teach in a small college, or work on some community action project, and in the process decide whether to attend law school or graduate school, and how to begin putting what I have learned to use. But the particulars of my personal life are not nearly as important to me as the principles involved. After I signed the ROTC letter of intent, I began to wonder whether the compromise I had made with myself was not more objectionable than the draft would have been, since I had no interest in the ROTC program in itself, and all I seem to have done was to protect myself from physical harm. Also, I began to think I had deceived you, not by lies, there were none, but by failing to tell you all the things I'm writing now. I doubt I had the mental coherence to articulate them then. At that time, after we had made our agreement and you had sent my one D deferment to the draft board, the anguish and loss of my self regard and self confidence really set in. I hardly slept for weeks, and was kept going by eating compulsively and reading until exhaustion brought sleep. Finally, on September 12th, I stayed up all night writing a letter to the chairman of my draft board, saying basically what is in the preceding paragraph, thanking him for trying to help in a case where he really couldn't, stating that I couldn't do the ROTC after all, and would he please draft me as soon as possible? Well, I never mailed that letter, but I did carry it on me every day until I got on a plane to return to England. I didn't mail the letter because I didn't see in the end how my going into the army and maybe going to Vietnam would achieve anything except a feeling that I had punished myself and gotten what I deserved. So I came back to England to try to make something of this second year of my Rhodes Scholarship, and that is where I am now, writing to you because you have been good to me, and have a right to know what I think and feel. I'm writing to you too, in the hope that my telling you this story will help you understand more clearly. So many people have come to find themselves loving their country, but loathing the military, to which you and other good men have devoted years, lifetimes of the best service you could give. To many of us, it is no longer clear what is service and what is disservice. Or if it is clear, the conclusion is likely to be illegal. Forgive the length of this letter. There was much to say. There is still a lot to be said, but it can wait. Please say hello to Colonel Jones for me. Merry Christmas. Sincerely, Bill Clinton. Now I've never read that whole thing on the air before, but I thought somehow I don't even want to say on the eve of the deployment because it really has begun. Again, around Christmas time, we should try and understand the man who is now sending men and women in America squarely into harm's way. If you want to believe what Norman Schwarzkopf had to say, and I think it helps you to understand the man who wrote that letter. We'll be right back. All right, I've got a number of other things I want to cover with you. By the way, it's big full moon out there. I don't know if you've gone out to look. Every time I say that, somebody will call me up and say, " Well, it's not going to be in full until tomorrow." It looks full to me, and that's when I begin saying it is a full moon, and that, in fact, is when you know people begin to react to it. So I expect some reaction this morning. I saw a story on CNN earlier tonight. I think it was their nine o'clock newscast that blew me away, and I don't blow away that easily these days. Story comes from Kalamazoo, Michigan. It was the story of a mother who had a baby, little premature, I believe. The baby had some sort of respiratory problem and stopped breathing and died. Now I swear to you, what you're about to hear is true. In other words, it was reported on CNN as absolute truth, it's probably still running on CNN. If you want to see it, the baby died. It stopped breathing. The doctors declared it dead. There, they have a kind of a bonding experience that occurs between a mother and her dead infant, and the hospital there allows the mother to hold the dead child and sort of bond with it. You know, some sort of. I mean, she carried the child for nine months, so it is not surprising to me that that is a psychologically healing thing for a woman to to do. And to become acquainted with a baby she will never see grow up. Well, this child turned totally purple, stopped breathing for three and a quarter hours. In other words, it was really dead. The mother was holding the child, and it was three and a quarter hours later, and suddenly there was a gasping sound. The doctors and nurses standing nearby totally freaked out. They grabbed the baby from the grieving mother, put it on life support, and as of right now, it's doing fine. They have no idea, nor can they for a while, whether there is any brain damage. Now I don't know what word you would use to describe this, but the one I don't hesitate to use is miracle. What other possible explanation could there be? Nobody, nobody dies for over three hours and comes back. And if you think that's even remotely possible, then we should worry that we are burying a lot of people alive, cremating them, beginning to process them for burial. I have never, in all of my born days, seen such a story. But I guarantee you, in good faith, I just relayed the details to you as given by CNN. Now my word is miracle. If you have another word you would use to describe that story, I would like to hear it. How do you react to that? How could that happen in this world?
+From the High Desert and the Great American Southwest. Good evening, or in more cases than not, good morning, and welcome to another edition of the best in live overnight talk radio. Actually, I think the biggest too. We're picking up a couple of more. One that we lost some time goes back again. K U G R in Green River, Wyoming. Welcome back to the network. Good to have you. And we have picked up, though I don't have the call letters. I'm sorry. We're going. Bob's on the air in Colorado Springs in a big way, and so we'll let you know about that tomorrow. Totaling now 241 affiliates. Yikes. Stretching from Tahiti in the Hawaiian Islands all the way to the U.S. Virgin Islands, south into South America, north to the poles. That more or less covers it. I've got a lot to do, so let's get going. Bosnia troops and supplies really are moving very quickly now, toward an area laden with about six thousand landmines in Fort Sill, Oklahoma. Troops are beginning to get inoculations, making out wills. That is the group that goes to defuse bombs. They're going to be busy, busy, busy people. Now, I told you, I told you, the BBC will tell you things that you don't hear elsewhere, and the BBC is reporting that the US has far more troops on the ground now than the US is actually reporting. We now admit, by the way, to you. You tell me, but it's somewhere between thirty and forty thousand troops that will be in and around Bosnia by mid-December. Thirty to forty thousand. Now, you know these are not minor differences. In other words, we talked about twenty thousand troops, right? Now it's thirty thousand, or if you want to include support troops, it's up around forty thousand. This is already, you know, it's mission creep. Well, not really mission. It's troop creep, but in a way that is certainly mission creep, isn't it? General Norman Schwarzkopf, of Desert Storm fame, apparently is going to be doing assessments for NBC. they probably have hired him. And yesterday, he said, " My concern is, you know, our military now is 30 percent smaller than during Desert Storm. Now that that's a third, almost a third smaller." He said, " If we get deeper and deeper into Bosnia, what's going to happen if Kim Il Sung decides to come roaring across the DMZ in Korea, or Saddam makes a move? It is a valid question," he said, " to ask whether we could handle it. Think about that." He said, " I heard the president say one of the things that guarantees that it's going to be a safe operation, Bosnia, is that we are so well armed. To which the general said, " I should like to remind you, we were also well armed in Vietnam. Know how many casualties we took." And he cautioned, " This whole thing may not go at all the way we expect." The president, speaking today, stressed the compassionate angle of the Bosnian incursion. Presidents Ford and Bush both gave their support. Senator Dole, stumbling a little bit, was going to have a vote. Wanted to have a vote actually to support the president in the Senate, but oh, he doesn't have the votes, so he has delayed that vote until next week. Dole also wants an exit strategy that includes arming the Bosnians. Our president, Clinton, still opposes arming the Bosnians. So, in other words, on exit, the president would like to leave the Bosnians in their present military condition. Now, think about that. That means we leave, and the Serbs get to slaughter again. And this is something that I bet many of you, or most of you, have never heard. Some of you will have heard it, and I think this morning it is appropriate that you do hear it. This is a letter written by Bill Clinton. Was published in the press when he was governor of Arkansas and a candidate for the Democratic presidential nomination. It was written to Colonel Eugene Holmes, director of the Reserve Officers' Training Corps at the University of Arkansas, on December 3, 1969. Now this is our president speaking. I'm sorry to be so long in writing. I know. I promised to let you hear from me at least once a month, and from now on you will. But I've had to have some time to think about this first letter almost daily since my return to England to resume my studies at Oxford University. I've thought about writing about what I ought to say. First, I want to thank you for just just for saving me from the draft, but also for being so kind and decent to me last summer when I was as low as I've ever been. One thing that made the bond we struck in good faith somewhat palatable to me was my high regard for you personally. In retrospect, it seems that the admiration might not have been mutual had you known a little more about me, my political beliefs and activities, at least you might have thought me more fit for the draft than the ROTC. Let me try to explain. As you know, I worked for two years in a very minor position on the Senate Foreign Relations Committee. I did it for the experience and the salary, but also the opportunity, however small, of working every day against a war I opposed and despised. The depth of feeling I had reserved solely for racism in America before Vietnam. I did not take the matter lightly, but studied it carefully. And there was a time when not very many people had more information about Vietnam at hand than I did. I've written and spoken and marched against the war. One of the national organizers of the Vietnam Moratorium is a close friend of mine. After I left Arkansas last summer, I went to Washington to work in the national headquarters of the Moratorium. Then to England to organize the Americans here for demonstrations October 15th and November 16th. Interlocked with the war is draft. Is the draft issue which I did not begin to consider separately until early 1968. For a law seminar at Georgetown, I wrote a paper on the legal arguments for and against allowing, within the Selective Service System, the classification of selective conscientious objection for those opposed to participation in a particular war, not simply to participation in war in any form. From my work, I came to believe the draft system itself is illegitimate. No government really rooted in limited parliamentary democracy should have the power to make its citizens fight and kill and die in a war they may oppose, a war which even possibly may be wrong, a war which in any case does not involve immediately the peace and freedom of the nation. Let me repeat that line of our presidents: a war which, in any case, does not involve immediately the peace and freedom of the nation. The draft was justified in World War II because the life of the people collectively was at stake. Individuals had to fight if the nation was to survive for the lives of their countrymen and their way of life. Vietnam is no such case. Nor was Korea an example where, in my opinion, certain military action was justified, but the draft wasn't for the reasons stated above. Because of my opposition to the draft and the war. I am in great sympathy with those who are not willing to fight, kill, and maybe die for their country. In other words, the particular policy of a particular government, right or wrong. Two of my friends at Oxford are conscientious objectors. I wrote a letter of recommendation for one of them to the Mississippi draft board, a letter which I am more proud of than anything I ever wrote at Oxford last year. One of my roommates at Oxford University is a draft resistor, who is possibly under indictment, may never be able to go home again. He's one of the bravest men I know. His country needs men like him more than they know. That he is considered a criminal is an obscenity. The decision not to be a resister, I'm sorry, and the related subsequent decisions were the most difficult of my life. I decided to accept the draft in spite of my beliefs for one reason: to maintain my political viability within the system. For years, I've worked to prepare myself for a political life, characterized by both political practical ability, concern for rapid social progress. It is a life I still feel compelled to try to lead. I don't think our system of government is by definition corrupt. However, dangerous and inadequate it may have been in recent years, the society may be corrupt, but that is not the same thing. And if that is true, we are all finished anyway. Now, when the draft came, despite political convictions, I was having a hard time facing the prospect of fighting a war that I had been fighting against. That's why I contacted you. ROTC was the only way left in which I could possibly, but not positively, avoid both Vietnam and resistance. Going on with my education, even coming back to Oxford, played no part in my decision to join ROTC. I'm back here, and would have been at Arkansas Law School because there's nothing else I can do. In fact, I'd like to have been able to take a year out, perhaps, to teach in a small college, or work on some community action project, and in the process decide whether to attend law school or graduate school, and how to begin putting what I have learned to use. But the particulars of my personal life are not nearly as important to me as the principles involved. After I signed the ROTC letter of intent, I began to wonder whether the compromise I had made with myself was not more objectionable than the draft would have been, since I had no interest in the ROTC program in itself, and all I seem to have done was to protect myself from physical harm. Also, I began to think I had deceived you, not by lies, there were none, but by failing to tell you all the things I'm writing now. I doubt I had the mental coherence to articulate them then. At that time, after we had made our agreement and you had sent my one D deferment to the draft board, the anguish and loss of my self regard and self confidence really set in. I hardly slept for weeks, and was kept going by eating compulsively and reading until exhaustion brought sleep. Finally, on September 12th, I stayed up all night writing a letter to the chairman of my draft board, saying basically what is in the preceding paragraph, thanking him for trying to help in a case where he really couldn't, stating that I couldn't do the ROTC after all, and would he please draft me as soon as possible? Well, I never mailed that letter, but I did carry it on me every day until I got on a plane to return to England. I didn't mail the letter because I didn't see in the end how my going into the army and maybe going to Vietnam would achieve anything except a feeling that I had punished myself and gotten what I deserved. So I came back to England to try to make something of this second year of my Rhodes Scholarship, and that is where I am now, writing to you because you have been good to me, and have a right to know what I think and feel. I'm writing to you too, in the hope that my telling you this story will help you understand more clearly. So many people have come to find themselves loving their country, but loathing the military, to which you and other good men have devoted years, lifetimes of the best service you could give. To many of us, it is no longer clear what is service and what is disservice. Or if it is clear, the conclusion is likely to be illegal. Forgive the length of this letter. There was much to say. There is still a lot to be said, but it can wait. Please say hello to Colonel Jones for me. Merry Christmas. Sincerely, Bill Clinton. Now I've never read that whole thing on the air before, but I thought somehow I don't even want to say on the eve of the deployment because it really has begun. Again, around Christmas time, we should try and understand the man who is now sending men and women in America squarely into harm's way. If you want to believe what Norman Schwarzkopf had to say, and I think it helps you to understand the man who wrote that letter. We'll be right back. All right, I've got a number of other things I want to cover with you. By the way, it's big full moon out there. I don't know if you've gone out to look. Every time I say that, somebody will call me up and say, " Well, it's not going to be in full until tomorrow." It looks full to me, and that's when I begin saying it is a full moon, and that, in fact, is when you know people begin to react to it. So I expect some reaction this morning. I saw a story on CNN earlier tonight. I think it was their nine o'clock newscast that blew me away, and I don't blow away that easily these days. Story comes from Kalamazoo, Michigan. It was the story of a mother who had a baby, little premature, I believe. The baby had some sort of respiratory problem and stopped breathing and died. Now I swear to you, what you're about to hear is true. In other words, it was reported on CNN as absolute truth, it's probably still running on CNN. If you want to see it, the baby died. It stopped breathing. The doctors declared it dead. There, they have a kind of a bonding experience that occurs between a mother and her dead infant, and the hospital there allows the mother to hold the dead child and sort of bond with it. You know, some sort of. I mean, she carried the child for nine months, so it is not surprising to me that that is a psychologically healing thing for a woman to to do. And to become acquainted with a baby she will never see grow up. Well, this child turned totally purple, stopped breathing for three and a quarter hours. In other words, it was really dead. The mother was holding the child, and it was three and a quarter hours later, and suddenly there was a gasping sound. The doctors and nurses standing nearby totally freaked out. They grabbed the baby from the grieving mother, put it on life support, and as of right now, it's doing fine. They have no idea, nor can they for a while, whether there is any brain damage. Now I don't know what word you would use to describe this, but the one I don't hesitate to use is miracle. What other possible explanation could there be? Nobody, nobody dies for over three hours and comes back. And if you think that's even remotely possible, then we should worry that we are burying a lot of people alive, cremating them, beginning to process them for burial. I have never, in all of my born days, seen such a story. But I guarantee you, in good faith, I just relayed the details to you as given by CNN. Now my word is miracle. If you have another word you would use to describe that story, I would like to hear it. How do you react to that? How could that happen in this world?
 
 [00:20:15] Ross Mitchell:  
 You're listening to Art Bell somewhere in time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from December 5th, 1995. Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995.
@@ -22,7 +22,7 @@ Well, it has been a long time. How you doing?
 Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got today it was autographed. Excellent job, Art.
 
 [00:27:28] Art Bell:  
-Oh, thank you. It is. It really is a good [inaudible]
+Oh, thank you. It is. It really is a good book.
 
 [00:27:30] Caller 1:  
 I got a ham radio license too.
@@ -213,139 +213,139 @@ Lucky coins, rabbits' feets, black cats-it's all a bunch of devil stuff, Art.
 [00:34:07] Art Bell:  
 Right. So I don't know. A miracle. It is a miracle. The source of the miracle. Oh, we'd have a-we'd have big old go-round about that. Lucky coin? I don't know about that. Wildcard line, you're on the air. Hello.
 
-[00:34:29] Caller 5:  
+[00:34:29] Caller 5 (Michael):  
 Hi.
 
 [00:34:30] Art Bell:  
 Hello. Turn turn your radio off, please.
 
-[00:34:33] Caller 5:  
+[00:34:33] Caller 5 (Michael):  
 Yeah, it's down.
 
 [00:34:34] Art Bell:  
 All right. Turn it all the way off.
 
-[00:34:36] Caller 5:  
+[00:34:36] Caller 5 (Michael):  
 It's all the way off.
 
 [00:34:37] Art Bell:  
 Well, that's even better. All right. Good morning. Good morning. Where are you?
 
-[00:34:40] Caller 5:  
+[00:34:40] Caller 5 (Michael):  
 Ah, Anthony's California.
 
 [00:34:42] Art Bell:  
 Okay.
 
-[00:34:42] Caller 5:  
+[00:34:42] Caller 5 (Michael):  
 My name is Michael.
 
 [00:34:46] Art Bell:  
 Yes, Michael.
 
-[00:34:46] Caller 5:  
+[00:34:46] Caller 5 (Michael):  
 Oh, I'm sorry. I didn't know. I thought you were like holding me for a second.
 
 [00:34:50] Art Bell:  
 Michael, we don't have a screener. When you hear my voice, you're on the air. That's it. Yeah,
 
-[00:34:54] Caller 6:  
+[00:34:54] Caller 5 (Michael):  
 I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. it it really hits me every day, and that and I see it in people's lives. You know, it's like I see it like I see it in the way people live their lives. You know.
 
 [00:35:14] Art Bell:  
 What like what? I mean, what are you talking about
 
-[00:35:16] Caller 6:  
+[00:35:16] Caller 5 (Michael):  
 Exactly? Because, like, I have friend. I'm a musician, okay.
 
 [00:35:20] Art Bell:  
 Okay.
 
-[00:35:20] Caller 6:  
+[00:35:20] Caller 5 (Michael):  
 And and I'm struggling, to like try to put some good music out that, especially on the caliber of like some of the people that you play, you know, with that you endorse and so far and you know so forth and so on.
 
 [00:35:34] Art Bell:  
 Well, there's a lot of struggling musicians and artists out there.
 
-[00:35:37] Caller 6:  
+[00:35:37] Caller 5 (Michael):  
 Well, you know, but we are intelligent people, and we are born with a weird gene, I guess.
 
 [00:35:41] Art Bell:  
 Yeah.
 
-[00:35:42] Caller 6:  
+[00:35:42] Caller 5 (Michael):  
 But
 
 [00:35:42] Art Bell:  
 That might be it-a musical gene. I'm
 
-[00:35:44] Caller 6:  
+[00:35:44] Caller 5 (Michael):  
 Sure. Well, you know, but but what comes down to is like, I watch people almost try to destroy themselves, and and it's part of the quickening. It's part of like a like where like all this comes down to like you know they they don't understand what's really happening in the world right now, and I try to explain this to them because. Do
 
 [00:36:05] Art Bell:  
 You understand what's happening?
 
-[00:36:07] Caller 6:  
+[00:36:07] Caller 5 (Michael):  
 Well, I don't understand it. I listen.
 
 [00:36:10] Art Bell:  
 Well, then how can you explain it to them?
 
-[00:36:12] Caller 6:  
+[00:36:12] Caller 5 (Michael):  
 Yes, I do. I do. I explain. I explain to the point that, like, look, there's major change happening right now. Basically, what I come down and I tell people, and I.
 
 [00:36:24] Art Bell:  
 But that's like Bill Clinton trying to explain to GIs why they
 
-[00:36:27] Caller 6:  
+[00:36:27] Caller 5 (Michael):  
 Should be ordered. No, no, no, no. To go. No, I have no. I have no concept. I mean, as far as what he goes through, I wouldn't even know. But men have. He must have a conscience that is like unbelievably wide.
 
 [00:36:42] Art Bell:  
 Resilient. Resilient, sir. Very resilient conscience.
 
-[00:36:45] Caller 6:  
+[00:36:45] Caller 5 (Michael):  
 Because like he's like to what's going on is unbelievable.
 
 [00:36:50] Art Bell:  
 All right, sir. Thank you very much for the call. Yes, Bill Clinton must have a very resilient conscience. Such a kind way to put it. West of the Rockies, you're on the air. Hi.
 
-[00:37:09] Caller 7:  
+[00:37:09] Caller 6:  
 Hi there. Let me get my friend to turn the radio down here.
 
 [00:37:11] Art Bell:  
 Yes, if he is a friend, he will do that.
 
-[00:37:13] Caller 7:  
+[00:37:13] Caller 6:  
 He did. Thank you. A couple things in the question for you. One of them is I don't understand why there's so much worry about the war coming up in Bosnia. I mean, your show Sunday night had to do with HAARP. Why not just aim there? And there's no war.
 
 [00:37:31] Art Bell:  
 I've thought the same thing, and maybe the answer is, sir, they're just cranking HAARP up now, and they're at low power levels, and they need to get it going. So maybe they're not ready to use it yet.
 
-[00:37:43] Caller 7:  
+[00:37:43] Caller 6:  
 Okay, that could be so. That could be. The other one is about that baby. I'm wondering if, since I do believe in walk-ins, if that child might be a walk-in now, and if it is, that's one heck of a strong walk-in. That's not.
 
 [00:37:56] Art Bell:  
 I'm afraid I don't understand the term walk-in.
 
-[00:38:00] Caller 7:  
+[00:38:00] Caller 6:  
 It's the I believe it was in Revelations by Brad Steiger. The walk-in was a star star child who would come. I
 
 [00:38:11] Art Bell:  
 See. I see.
 
-[00:38:12] Caller 7:  
+[00:38:12] Caller 6:  
 Yeah, when a person died or came close to
 
 [00:38:14] Art Bell:  
 Death. Yes.
 
-[00:38:15] Caller 7:  
+[00:38:15] Caller 6:  
 Yeah, like they say, Christ may have been a walkin'. I'm not sure. I don't know.
 
 [00:38:18] Art Bell:  
 Well, it to me, you must. I mean, this child truly was dead. It was, you know, purple. You turn color. You get cold. The heart stops. The brainwave stops. D E A D, dead. Three and a quarter hours in its mother's arms, and after three and a quarter hours, it takes a breath, begins gasping. That's not just an oddity. That's not just, you know, a quirk. That's that's like
 
-[00:38:52] Caller 7:  
+[00:38:52] Caller 6:  
 Makes you speechless.
 
 [00:38:53] Art Bell:  
@@ -357,97 +357,97 @@ God's
 [00:38:59] Art Bell:  
 Hand, or that's, as you suggest, a walk-in. I mean, who can know what that is? But it's really something.
 
-[00:39:07] Caller 7:  
+[00:39:07] Caller 6:  
 It is, and the question I had for you is, going back to, the chamber that was found by the Sphinx, connected
 
 [00:39:15] Art Bell:  
 To the Sphinx. No, no, sir. It is below the Sphinx.
 
-[00:39:19] Caller 7:  
+[00:39:19] Caller 6:  
 Okay. Do you happen to have you heard what was found inside of that chamber?
 
 [00:39:23] Art Bell:  
 You don't know about the saucer.
 
-[00:39:25] Caller 7:  
+[00:39:25] Caller 6:  
 Apparently not. I'm asking you, and I'd like to hear about it.
 
 [00:39:28] Art Bell:  
 Oh, jeez. It's the saucer, of course. No, sir. I have no idea.
 
-[00:39:36] Caller 7:  
+[00:39:36] Caller 6:  
 Okay. Well,
 
 [00:39:36] Art Bell:  
 They're investigating. Eduardo Rivera will go over there, and they'll they'll open it up or something. I don't know. We're waiting to find out.
 
-[00:39:44] Caller 7:  
+[00:39:44] Caller 6:  
 Okay. All right. Well, thanks a lot.
 
 [00:39:46] Art Bell:  
 Thank you very much for the call. I know about fifty ufologists out there sat straight up and their blood began to pump when I said that. First time caller line, you're on the air. Good morning.
 
-[00:40:00] Caller 8:  
+[00:40:00] Caller 7 (Jason):  
 Yeah, Art Bell.
 
 [00:40:01] Art Bell:  
 That's me.
 
-[00:40:02] Caller 8:  
+[00:40:02] Caller 7 (Jason):  
 Jason from Indio, California.
 
 [00:40:05] Art Bell:  
 Where? Indio.
 
-[00:40:06] Caller 8:  
+[00:40:06] Caller 7 (Jason):  
 Yes.
 
 [00:40:06] Art Bell:  
 Okay.
 
-[00:40:07] Caller 8:  
+[00:40:07] Caller 7 (Jason):  
 I'm calling about if you heard about the two Marines in Hawaii who refused to give the DNA test, the blood for the DNA testing.
 
 [00:40:16] Art Bell:  
 Really?
 
-[00:40:17] Caller 8:  
+[00:40:17] Caller 7 (Jason):  
 Yeah, they refused to give it.
 
 [00:40:18] Art Bell:  
 Why?
 
-[00:40:19] Caller 8:  
+[00:40:19] Caller 7 (Jason):  
 Because they felt later on, don't like the military or any government agency or police department would be able to get access to it.
 
 [00:40:27] Unknown Speaker 11:  
 Huh.
 
-[00:40:28] Caller 8:  
+[00:40:28] Caller 7 (Jason):  
 And later on, using that to incriminate them in any way, and as far as them being criminals, or not so far as saying they're criminals, but to commit them to certain.
 
 [00:40:38] Art Bell:  
 Well, I would say they ought to follow in Michael New' shoes and face a court martial. You know, if the military wants blood to make a test, it's a lawful order to take it.
 
-[00:40:50] Caller 8:  
+[00:40:50] Caller 7 (Jason):  
 Yeah, I understand that. I support defend the constitution because I was in the Marines myself. Defend the constitution against the United States against all amendments, laws,
 
 [00:40:57] Art Bell:  
 Or whatever,
 
-[00:40:58] Caller 8:  
+[00:40:58] Caller 7 (Jason):  
 And obey orders from time to time as may be given. That's an oath that we take.
 
 [00:41:03] Art Bell:  
 So, okay, goodbye, court martial. You asked my opinion. They joined the service. They held their hand up. They don't want to do what they're ordered to do. Then goodbye.
 
-[00:41:14] Caller 8:  
+[00:41:14] Caller 7 (Jason):  
 As far as giving blood,
 
 [00:41:15] Art Bell:  
 Yeah, you didn't give blood. I give blood. I give blood, but various tests when I was in the military. As a matter of fact, you know that military people are required to be tested for AIDS on a regular basis. That's blood, sir.
 
-[00:41:26] Caller 8:  
+[00:41:26] Caller 7 (Jason):  
 Yes, I give that.
 
 [00:41:28] Art Bell:  
@@ -463,27 +463,33 @@ We'll put all other things aside in this time.
 Networks presents Art Bell Somewhere in Time. Tonight's program originally aired December 5th, 1995.
 
 [00:43:08] Art Bell:  
-Tally ho, everybody! This is Cusco. In case you didn't already know, for those of you who've been getting infected by this music, it is very infectious. Okay, what are we talking about? Well, we're talking about Bosnia, of course. Norman Schwarzkopf was on NBC yesterday with some pretty frightening words about the reduction already in the military and what's going to happen if we get involved in Bosnia, which we are, at already troop levels that are increasing beyond what they told us. And then he said, if somebody ought to should come racing across the DMZ in Korea, where Saddam acts up, we could be in trouble. And Bob Dole has put off the vote on Bosnia because he doesn't have the votes till next week. Try to twist some more arms. Bob Dole needs to twist some more arms to get people over on the president’s side. I took the trouble in the first hour, and you may rehear it if you get the first hour repeated, To read the letter that Bill Clinton wrote, I thought it was an appropriate time to do it, when he was wiggling out of military service himself, and I think it is very revealing of the man who now orders so many into harm's way. Good time. So hope you heard that. If not, catch the first hour in repeat. The other thing we're talking about is the baby in Kalamazoo, Michigan, premature, dead, purple, not breathing, no brain waves, declared officially dead by the doctors.They've got a special program there where mothers who have was born preemie and mothers who have dead babies are allowed to hold them for hours. It allows them to bond with the child and perhaps reduce the psychological damage to the mother from what happened. Three and a quarter hours later, doctors and nurses were standing around. This story, by the way, ran on CNN at 9 p.m. Pacific time last night. Probably is still running. The doctors and nurses themselves gasped, ran over, grabbed the child from the the dead child now gasping for breath from its mother's arms, and last word was it's doing fine. They don't know whether there is any brain damage. They don't know anything. How could they? This child was dark purple. No signs of life for three and a quarter hours. What is the word you use for that? Well, that has provoked a lot of talk and a lot of faxes, and I'll read you a few of the faxes that I've. It's a it's a miracle. That's the only word. A miracle in Kalamazoo. Dear Art, about the baby, do you think this child is perhaps an immortal. This is the second child reported like this. The other, unless it is the same, was born still. Also came back to life after many hours. From J A listening to K S D P in Minneapolis. Another facts. Art. The population of immortals on this earth has just increased by one. Unsigned. This one. Art. No. It was not a miracle. The child survived. Almost anything is possible, except God, of course. People are too quick to assign these kind of matters to religion.Just calm down. The child was simply very, very lucky. Signed, Mark, the atheist in Louisiana. So that'll give you a little bit of sense of what we've been talking about with regard to Mr. Clinton and particularly Bosnia. Scott writes, and I thought this is just absolutely right on target. Art Clinton refusing to arm the Bosnians, and I let me preface this by telling you that Bob Dole wants to, as part of an exit strategy, whatever that might be, wants to arm the Bosnians. President Clinton still will not do it,And so, part of the authorization of the money or the support resolution the Senate is going to try to pass, if Bob Dole can twist enough arms, is going to include an exit strategy that would arm the Bosnians. Only Clinton doesn't want to do it. And Scott writes, " Aren't Clinton refusing to arm the Bosnians when we pull out?" is kind of like bailing the water out of a sinking boat, but not patching the hole. Clinton's letter would be humorous were it not so pathetic. It proves his ability to rationalize his morality started at a very young age. A man that can talk about Vietnam the way he did, and do what he is doing now with regard to our troops, is the perfect definition of a hypocrite. And about the baby, no matter what happens, the scientific community is going to explain it away as poor medical care. They will contend the baby never died; the doctors failed to monitor its life signs properly. There is no room for miracles in science. Is that true? East of the Rockies, you're on the air.
+Tally ho, everybody! This is Cusco. In case you didn't already know, for those of you who've been getting infected by this music, it is very infectious. Okay, what are we talking about? Well, we're talking about Bosnia, of course. Norman Schwarzkopf was on NBC yesterday with some pretty frightening words about the reduction already in the military and what's going to happen if we get involved in Bosnia, which we are, at already troop levels that are increasing beyond what they told us. And then he said, if somebody ought to should come racing across the DMZ in Korea, where Saddam acts up, we could be in trouble. And Bob Dole has put off the vote on Bosnia because he doesn't have the votes till next week. Try to twist some more arms. Bob Dole needs to twist some more arms to get people over on the president’s side. I took the trouble in the first hour, and you may rehear it if you get the first hour repeated, To read the letter that Bill Clinton wrote, I thought it was an appropriate time to do it, when he was wiggling out of military service himself, and I think it is very revealing of the man who now orders so many into harm's way. Good time. So hope you heard that. If not, catch the first hour in repeat. The other thing we're talking about is the baby in Kalamazoo, Michigan, premature, dead, purple, not breathing, no brain waves, declared officially dead by the doctors. They've got a special program there where mothers who have was born preemie and mothers who have dead babies are allowed to hold them for hours. It allows them to bond with the child and perhaps reduce the psychological damage to the mother from what happened. Three and a quarter hours later, doctors and nurses were standing around. This story, by the way, ran on CNN at 9 p.m. Pacific time last night. Probably is still running. The doctors and nurses themselves gasped, ran over, grabbed the child from the the dead child now gasping for breath from its mother's arms, and last word was it's doing fine. They don't know whether there is any brain damage. They don't know anything. How could they? This child was dark purple. No signs of life for three and a quarter hours. What is the word you use for that? Well, that has provoked a lot of talk and a lot of faxes, and I'll read you a few of the faxes that I've. It's a it's a miracle. That's the only word. A miracle in Kalamazoo. Dear Art, about the baby, do you think this child is perhaps an immortal. This is the second child reported like this. The other, unless it is the same, was born still. Also came back to life after many hours. From J A listening to K S D P in Minneapolis. Another facts. Art. The population of immortals on this earth has just increased by one. Unsigned. This one. Art. No. It was not a miracle. The child survived. Almost anything is possible, except God, of course. People are too quick to assign these kind of matters to religion. Just calm down. The child was simply very, very lucky. Signed, Mark, the atheist in Louisiana. So that'll give you a little bit of sense of what we've been talking about with regard to Mr. Clinton and particularly Bosnia. Scott writes, and I thought this is just absolutely right on target. Art Clinton refusing to arm the Bosnians, and I let me preface this by telling you that Bob Dole wants to, as part of an exit strategy, whatever that might be, wants to arm the Bosnians. President Clinton still will not do it, And so, part of the authorization of the money or the support resolution the Senate is going to try to pass, if Bob Dole can twist enough arms, is going to include an exit strategy that would arm the Bosnians. Only Clinton doesn't want to do it. And Scott writes, " Aren't Clinton refusing to arm the Bosnians when we pull out?" is kind of like bailing the water out of a sinking boat, but not patching the hole. Clinton's letter would be humorous were it not so pathetic. It proves his ability to rationalize his morality started at a very young age. A man that can talk about Vietnam the way he did, and do what he is doing now with regard to our troops, is the perfect definition of a hypocrite. And about the baby, no matter what happens, the scientific community is going to explain it away as poor medical care. They will contend the baby never died; the doctors failed to monitor its life signs properly. There is no room for miracles in science. Is that true? East of the Rockies, you're on the air.
 
-[00:49:21] Unknown Speaker 14:  
+[00:49:21] Caller 8 (John):  
 Hi, Art.
 
 [00:49:21] Art Bell:  
 Hello.
 
-[00:49:22] Unknown Speaker 14:  
+[00:49:22] Caller 8 (John):  
 John from Milwaukee.
 
 [00:49:24] Art Bell:  
 Hi, John.
 
-[00:49:24] Unknown Speaker 14:  
-Hey. Hey. I love to talk to you. think that when our troops get into Bosnia, and when everything keeps going on, that the American public is going to rally just like it did in Desert Storm, and
+[00:49:24] Caller 8 (John):  
+Hey.
+
+[00:49:26] Art Bell:  
+Hey.
+
+[00:49:27] Caller 8 (John):  
+I love to talk to you. I think that when our troops get into Bosnia, and when everything keeps going on, that the American public is going to rally just like it did in Desert Storm, and
 
 [00:49:50] Art Bell:  
 Get behind the president.
 
-[00:49:51] Unknown Speaker 14:  
+[00:49:51] Caller 8 (John):  
 And I think what's going to happen is we're going to-it's going to be like an O.J. Simpson thing-that everybody is going to be watching the TV, that, you know, like, it's going to be like a media event.
 
 [00:50:06] Art Bell:  
@@ -774,16 +780,16 @@ Yeah, yeah. It's pretty exciting work.
 I know the work you guys do.
 
 [01:00:45] Caller 11:  
-Sure,
+As I'm sure sitting in that chair
 
 [01:00:46] Art Bell:  
 Tell me something. Tell me.
 
 [01:00:47] Caller 11:  
-Tell
+is for you.
 
 [01:00:48] Art Bell:  
-Me something. I'll tell you something that they did in [unclear: Monterrey]. Actually, all over the place. Do you guys at night ever play games? Well,
+Tell me something. I, I'll, I'll tell you something that they did in Monterey Cou- Actually, all over the place. Do you guys at night ever play games? Well,
 
 [01:00:58] Caller 11:  
 I better be careful. Some of the guys are probably listening to this. You know what I mean? Oh yeah, yeah. Oh, sometimes you you have to keep things interesting, I should
@@ -1176,7 +1182,7 @@ A precedent. Well, but see, but I'm right and you're wrong, sir. I I appreciate 
 You're listening to Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995. Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995.
 
 [01:24:39] Art Bell:  
-Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about thirty percent. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, sixteen weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: " You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art.Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
+Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about thirty percent. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, sixteen weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: " You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art. Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
 
 [01:33:20] Caller 19:  
 Oh,
@@ -1311,7 +1317,7 @@ I can't find another word for it. It'd
 Be nice to know if he or she lived to make a full recovery after that.
 
 [01:38:48] Art Bell:  
-Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable.Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, " Whoa!"
+Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable. Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, " Whoa!"
 
 [01:39:13] Caller 20:  
 I don't know. I don't know what to think.
@@ -2049,21 +2055,27 @@ Yeah, I know, but how can you even know? For example, how many Boy Scouts have b
 None that I know of.
 
 [02:03:31] Art Bell:  
-Oh well, that's right. See, there you are. So you can't know how many, and it could be that Bigfoot would regard Boy Scouts as particularly munchable, like a snack.Probably spits out the merit badges. Otherwise, down they go. West of the Rockies, you're on the air. Hi. Hello.
+Oh well, that's right. See, there you are. So you can't know how many, and it could be that Bigfoot would regard Boy Scouts as particularly munchable, like a snack. Probably spits out the merit badges. Otherwise, down they go. West of the Rockies, you're on the air. Hi. Hello.
 
-[02:03:57] Caller 28:  
-Hi, Art. Hello. This is John in Rosita.
+[02:03:57] Caller 28 (John):  
+Hi, Art.
+
+[02:03:58] Art Bell:  
+Hello.
+
+[02:03:58] Caller 28 (John):  
+This is John in Reseda.
 
 [02:04:00] Art Bell:  
 How you doing, John?
 
-[02:04:01] Caller 28:  
+[02:04:01] Caller 28 (John):  
 I want to make reference to one of your earlier callers. That you know, sometimes there'll be really tough, bad things happening in the world, and they'll show the leaders of the the world, the country. They're pretty relaxed and smiling, like it's no big deal. Like possibly they know something that we don't. And I was just thinking about like Yeltsin and Clinton, you know, when they were laughing at the media before we're going to Bosnia and all this.
 
 [02:04:36] Art Bell:  
 I remember that, yeah.
 
-[02:04:37] Caller 28:  
+[02:04:37] Caller 28 (John):  
 Well, my contention is that these people certainly know about a lot of stuff that the public isn't privy to, and also I think technology and reality is possibly way beyond what the normal public knows about.
 
 [02:04:57] Art Bell:  
@@ -2079,13 +2091,13 @@ You're listening to Art Bell, Somewhere in Time on Premiere Radio Networks tonig
 There's a full moon out there, big old full moon out there. Now I don't know technically if it's full, but when I go out and look at it, sure does look full to me. Somebody actually might call me. Let me know. Is it technically full tonight? It sure sounds like it.
 
 [02:06:37] Unknown Speaker 45:  
-[inaudible]
+[unclear] Tell me how you want
 
 [02:06:40] Art Bell:  
 I've got a couple of faxes here you've got to hear. But first, I had to get my blood going. These are the gals that do it.
 
 [02:06:50] Unknown Speaker 45:  
-Hold me. Give you all that you need. [inaudible] around me. So excited, I can feel you getting hotter. Oh baby, I'll take you down. I'll take you down where no one's ever gone before.
+Hold me. Give you all that you need. Wrap your love around me. So excited, I can feel you getting hotter. Oh baby, I'll take you down. I'll take you down where no one's ever gone before.
 
 [02:07:12] Art Bell:  
 They had to use this for people with low blood pressure, you know. It would work. I love it. Pointer Sisters. You know who they remind me of? I saw a movie this last weekend that I thought was absolutely tremendous. It was called Sugar Time. Has anybody seen that out there? I think the McGuire sisters are sort of the Pointer sisters, and the Pointer sisters are kind of the McGuire sisters of their time. Both of them, birth of a preacher man, and in both cases they went on to get real popular. I, you know, anybody seen Sugar Time? Boy, that was a good movie, and it was the story of Phyllis McGuire, who by the way lives now in Las Vegas. I understand. You get an opportunity to see that movie. See it. It's called Sugar Time, and it sucked me right in. Boy, was it good. You know who I would really, really like to interview, Phyllis McGuire. I bet she wouldn't do it. But if you get an opportunity, have any of you seen Sugar Time? Wouldn't it be cool to interview Phyllis McGuire? Just a tremendous movie. You get a chance, go rent it or something. It's called Sugar Time, and it's about Las Vegas, and it's about the McGuire sisters, and it's about Phyllis McGuire. And I have no way of knowing how much of it is true or not. But I would give my right arm to be able to interview Phyllis McGuire and ask her about it. Wildcard line, you're on the air. Hi.
@@ -2274,7 +2286,7 @@ Thanks, Dave. in other words, in other words, that's animation of the dead. That
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the
 
 [02:17:17] Art Bell:  
-Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible.Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
+Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
 [02:18:41] Caller 32:  
 This is a miracle. It truly is. Hi, kid. What's going on?
@@ -2586,7 +2598,7 @@ Midnight at the Oasis. Sing your camel to bed.
 I am told she is one of the cutest.
 
 [02:26:44] Unknown Speaker 68:  
-Shadows painting our faces. Tracing the romance in our [inaudible]
+Shadows painting our faces. Tracing the romance in our heads.
 
 [02:26:51] Art Bell:  
 I want to see her photograph when she sang this.
@@ -2700,153 +2712,153 @@ Grease, thank you, Grease. If you can remember back to the days of Grease, I wen
 Oh, I'm telling you what, if you thought Olivia's eyes were something, wait till you see Marie's. They'll just melt you right down.
 
 [02:31:34] Art Bell:  
-That's covered. We'll get the photograph right here in the studio. Thank you very much. Put it next to the one of Shannon Dowdery here. Mr. Bell, a moment of your time to discuss a serious matter. I am very nervous about my new neighbor. I live in an apartment complex full of only one-bedroom apartments. No, I've seen many come and go, but now I'm very nervous about this new one. Art. His name is Steve. And there's little skull and crossbones there. Imagine my horror when he told me his name. All I could do is grab my crucifix, the one I had around my neck, and run away screaming, " Die, spawn of Satan!"What actions can I take, Art? Silver bullet through the heart. What? Very disturbed and afraid. Mark in Vegas. And there is a unsmiling face there, Mark. I can't tell you what to do. When you're steved, it's. I mean, it's like you're you're marked. So you'll just have to sort of take it a day at a time, Mark. West of the Rockies, you're on the air. Hello.
+That's covered. We'll get the photograph right here in the studio. Thank you very much. Put it next to the one of Shannon Dowdery here. Mr. Bell, a moment of your time to discuss a serious matter. I am very nervous about my new neighbor. I live in an apartment complex full of only one-bedroom apartments. No, I've seen many come and go, but now I'm very nervous about this new one. Art. His name is Steve. And there's little skull and crossbones there. Imagine my horror when he told me his name. All I could do is grab my crucifix, the one I had around my neck, and run away screaming, " Die, spawn of Satan!" What actions can I take, Art? Silver bullet through the heart. What? Very disturbed and afraid. Mark in Vegas. And there is a unsmiling face there, Mark. I can't tell you what to do. When you're steved, it's. I mean, it's like you're you're marked. So you'll just have to sort of take it a day at a time, Mark. West of the Rockies, you're on the air. Hello.
 
-[02:32:45] Unknown Speaker 81:  
+[02:32:45] Caller 35:  
 Hi, Art.
 
 [02:32:45] Art Bell:  
 Hello.
 
-[02:32:46] Unknown Speaker 81:  
+[02:32:46] Caller 35:  
 I'd like to comment on this miracle, if I may.
 
 [02:32:50] Art Bell:  
 You may.
 
-[02:32:51] Unknown Speaker 81:  
+[02:32:51] Caller 35:  
 Also, I just talked to my son's friend in in Thorne Bay, Alaska, yesterday.
 
 [02:32:59] Art Bell:  
 Yes.
 
-[02:33:00] Unknown Speaker 81:  
+[02:33:00] Caller 35:  
 And she said they've been having nothing but snow there. That it's been up to the knees.
 
 [02:33:05] Art Bell:  
 Where is that?
 
-[02:33:06] Unknown Speaker 81:  
+[02:33:06] Caller 35:  
 Thorne Bay, at the southern tip of Alaska.
 
 [02:33:09] Art Bell:  
 You mean down toward the capital?
 
-[02:33:11] Unknown Speaker 81:  
+[02:33:11] Caller 35:  
 Ah, so in the southern part of Alaska, they're having snow.
 
 [02:33:14] Art Bell:  
 Well, that would that would that would make sense because the the jet stream has come south. So it would make sense that Juno would be getting dumped on. And by the way, we're going on the air, or we did in Juno. I don't know which. I think we're going on the air, real soon in Juno with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juno.
 
-[02:33:37] Unknown Speaker 81:  
+[02:33:37] Caller 35:  
 Well, this is by Catchcan.
 
 [02:33:39] Art Bell:  
 Catchcan, okay. Then
 
-[02:33:41] Unknown Speaker 81:  
+[02:33:41] Caller 35:  
 Thorne Bay is kind of remote little area. My son is homesteading up there.
 
 [02:33:48] Art Bell:  
 Well, you can still do that. They probably got a lot more moisture because they're near the water. Any, anyway, what about the baby?
 
-[02:33:55] Unknown Speaker 81:  
+[02:33:55] Caller 35:  
 Well, it isn't a surprise to me, or because I'm hoping to write a book on all the miracles that I have seen in my Christian walk for thirty years.
 
 [02:34:05] Art Bell:  
 Well, then I sure would include this one.
 
-[02:34:07] Unknown Speaker 81:  
+[02:34:07] Caller 35:  
 Well, well, I have seen so many miracles. In fact, I held a little miracle on my lap, which kind of goes along with when does life enter? You know, enter the baby. Well, when you plant a flower seed, the life is already there, isn't it? And it starts sprouting very soon. It's the same with human and animal, the sperm is a seed with a life in it. But the little baby, I was sitting in Newberry's in Spokane one day, and sitting out here in the shoe department, this darling little black girl come up, rolling around, wanting to sit on my lap. You know, she was about three, I think.
 
 [02:34:50] Art Bell:  
 Yes.
 
-[02:34:50] Unknown Speaker 81:  
+[02:34:50] Caller 35:  
 That's been about forty years ago. I wish I could run into her again, but her mother seen I was friendly. Yes. She started talking to me, and I was telling her how cute the little girl was. She was awfully tiny, but she was really cute. And her mother said, " Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
 
 [02:35:16] Art Bell:  
 That would have been at that time. They have done incredible things since, you know.
 
-[02:35:22] Unknown Speaker 81:  
+[02:35:22] Caller 35:  
 Well, she she carried her four and one half months. Oh my
 
 [02:35:26] Art Bell:  
 Gosh!
 
-[02:35:27] Unknown Speaker 81:  
+[02:35:27] Caller 35:  
 And that little girl was just as perfect as any could be, except her mother's bed. Pardon? I
 
 [02:35:34] Art Bell:  
 Said. I said that seems impossible.
 
-[02:35:36] Unknown Speaker 81:  
+[02:35:36] Caller 35:  
 I know, but it it it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
 
 [02:35:49] Art Bell:  
-Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully.The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. what is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic. The seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening. Signed, one of your listeners. It is the most cogent facts I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.
+Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully. The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. what is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic. The seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening. Signed, one of your listeners. It is the most cogent facts I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.
 
-[02:37:48] Caller 36:  
+[02:37:48] Caller 36 (Chris):  
 Hi. This is Chris from Peoria.
 
 [02:37:49] Art Bell:  
 Okay, Chris, turn your radio off.
 
-[02:37:51] Caller 36:  
+[02:37:51] Caller 36 (Chris):  
 Okay, it's off, sir.
 
 [02:37:52] Art Bell:  
 Good. Welcome to the show.
 
-[02:37:54] Caller 36:  
+[02:37:54] Caller 36 (Chris):  
 How you doing?
 
 [02:37:54] Art Bell:  
 Fine.
 
-[02:37:55] Caller 36:  
+[02:37:55] Caller 36 (Chris):  
 I just wanted to call and see what the status was on the BBC thing that you were talking about yesterday.
 
 [02:38:02] Art Bell:  
 I'm not going to do it.
 
-[02:38:04] Caller 36:  
+[02:38:04] Caller 36 (Chris):  
 You're just definitely not going. Did they call? Did they call you back?
 
 [02:38:06] Art Bell:  
 No, they'll probably call today.
 
-[02:38:08] Caller 36:  
+[02:38:08] Caller 36 (Chris):  
 Yeah.
 
 [02:38:10] Art Bell:  
 I'm not going to do it.
 
-[02:38:11] Caller 36:  
+[02:38:11] Caller 36 (Chris):  
 I had sent you a fax. I didn't know if you had gotten it.
 
 [02:38:13] Art Bell:  
 You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind, or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
 
-[02:38:33] Caller 36:  
+[02:38:33] Caller 36 (Chris):  
 That's too bad. They couldn't do something where they didn't actually want to come into your studio.
 
 [02:38:37] Art Bell:  
 Or when when when a camera. It's the same as when a camera comes in here. It throws me off my game.
 
-[02:38:43] Caller 36:  
+[02:38:43] Caller 36 (Chris):  
 Well, it kind of takes away from it too.
 
 [02:38:45] Art Bell:  
 I'm used to this sort of one-on-one deal that I have here in my quiet little studio, you know, and it's a very special kind of magic. And when I tamper with it,
 
-[02:38:56] Caller 36:  
+[02:38:56] Caller 36 (Chris):  
 It
 
 [02:38:57] Art Bell:  
 Kicks me in the butt.
 
-[02:38:58] Caller 36:  
+[02:38:58] Caller 36 (Chris):  
 Does it? Show doesn't come out of.
 
 [02:39:00] Art Bell:  
@@ -2855,53 +2867,53 @@ It doesn't. Yeah, no, it doesn't come out the same.
 [02:39:03] Unknown Speaker 86:  
 I'm
 
-[02:39:04] Caller 36:  
+[02:39:04] Caller 36 (Chris):  
 Kind of interested to see if they call you back and see what they have to say.
 
 [02:39:07] Art Bell:  
 Yeah, I'm sure they'll call today, and I'm sure they'll be very disappointed. They'll say, " Well, why?" And then I'll have to try to explain it, and so they
 
-[02:39:17] Caller 36:  
+[02:39:17] Caller 36 (Chris):  
 May not understand that they don't have that over their radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
 
 [02:39:25] Art Bell:  
 Right.
 
-[02:39:26] Caller 36:  
+[02:39:26] Caller 36 (Chris):  
 No, that's right. Just like NBC, ABC, CBS, like that over there. But
 
 [02:39:29] Art Bell:  
 I know, and they don't have presenters, and it's really a very different kind of television. But
 
-[02:39:33] Caller 36:  
+[02:39:33] Caller 36 (Chris):  
 Yeah,
 
 [02:39:34] Art Bell:  
 After I thought about it, I thought, well, if a camera is invasive, or I feel it is, and it throws me off my game, then it's invasive. I don't care whether it's the British camera or American camera doesn't matter. It's invasive.
 
-[02:39:46] Caller 36:  
+[02:39:46] Caller 36 (Chris):  
 Well, I was kind of interested that they were going to do a show on you because when I was over there, they're like almost ten years behind on TV shows in general. You know, they were like when I was there, they were just starting to show Charlie's Angels and stuff like that.
 
 [02:39:58] Art Bell:  
 Really?
 
-[02:39:59] Caller 36:  
+[02:39:59] Caller 36 (Chris):  
 I'm not kidding.
 
 [02:40:00] Art Bell:  
 When was that?
 
-[02:40:01] Caller 36:  
+[02:40:01] Caller 36 (Chris):  
 I was there from '84 to '88.
 
 [02:40:03] Art Bell:  
 '84 to '88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much. All
 
-[02:40:08] Caller 36:  
+[02:40:08] Caller 36 (Chris):  
 Righty.
 
 [02:40:09] Art Bell:  
-Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But but I have learned that I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, " I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And and then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt.First time caller line, you're on the air.
+Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But but I have learned that I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, " I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And and then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt. First time caller line, you're on the air.
 
 [02:42:51] Caller 37:  
 I'd like to revisit the Bosnia subject, okay, and tell you about the way I have interpreted this thing over the last couple of years. It's been obvious through the newspapers and is reported widely that the Serbs have always had superior firepower.

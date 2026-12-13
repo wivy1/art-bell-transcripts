@@ -788,7 +788,7 @@ Do you believe? Do you believe that evil is a that there's really a devil? I mea
 No, I believe that man is has created his own evil. I think that rather than Lucifer and his band of legions, I think we have dark, let's say not color-wise, but inside, dark entities that separated from the very beginning that were just as bad, and we just happen to call them Lucifer and you know the band of. But I think we just have dark entities that are just irretrievable. This shows man's free will choice from the very time that he came from the divine sparkler that he separated from God. That
 
 [01:13:14] Art Bell:  
-Was an interesting question was posed in a religious newspaper, The Spirit Daily. They called it the question of the week. Can the devil and his evil spirits read our every thought? Now I wonder how many of us in our lifetimes have said, you know, if I can just get this, just do this.I swear I'd make a deal with the devil, and they might not have said it out loud, but they might have thought it. And as perhaps God can hear our silent prayers, who's to say that the other entity, even if it's not an entity, but it's just sort of a
+Was an interesting question was posed in a religious newspaper, The Spirit Daily. They called it the question of the week. Can the devil and his evil spirits read our every thought? Now I wonder how many of us in our lifetimes have said, you know, if I can just get this, just do this. I swear I'd make a deal with the devil, and they might not have said it out loud, but they might have thought it. And as perhaps God can hear our silent prayers, who's to say that the other entity, even if it's not an entity, but it's just sort of a
 
 [01:13:48] Sylvia Browne:  
 A force, a

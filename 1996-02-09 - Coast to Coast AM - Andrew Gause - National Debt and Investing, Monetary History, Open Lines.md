@@ -248,7 +248,7 @@ I remember, yes.
 Yeah, whip inflation now as though he didn't understand what it was, or as though we, the people, could do something about it. It's the Federal Reserve banks, plain and simple. They get to decide the volume of money, and you know, whoever controls the volume of money really controls the country.
 
 [00:17:51] Art Bell:  
-Well, there are many profound arguments about this, and I am not necessarily a detractor of the Feds. In other words,Constitutionally, only Congress should be minting money and controlling the supply of money. But when you consider the alternative to the Fed, in other words, I'm kind of a supporter of the Fed, and that gets me in a lot of trouble. In the sense that, if we were to go back to our constitutional way of doing things, putting the money supply, interest rate adjustment, all the rest of that that the Fed now does, into the hands of the people who are doing the unrestrained spending, would be would just simply hasten the end date, as far as I'm concerned.
+Well, there are many profound arguments about this, and I am not necessarily a detractor of the Feds. In other words, Constitutionally, only Congress should be minting money and controlling the supply of money. But when you consider the alternative to the Fed, in other words, I'm kind of a supporter of the Fed, and that gets me in a lot of trouble. In the sense that, if we were to go back to our constitutional way of doing things, putting the money supply, interest rate adjustment, all the rest of that that the Fed now does, into the hands of the people who are doing the unrestrained spending, would be would just simply hasten the end date, as far as I'm concerned.
 
 [00:18:32] Andrew Gause:  
 Actually, what it would do is it would force prudence on them because they would see the Fed enables the Congress to spend our children's money and our grandchildren's money. If Congress did not have the ability to issue bonds, but only had the ability to issue notes,
@@ -2051,79 +2051,79 @@ Yeah, no. Matter of fact, I started out liking Gramm this year.
 [02:10:49] Art Bell:  
 Well, I actually kind of like Phil Gramm too, and I appreciate your call, sir. Thank you. Any other Iowa calls would be welcome. It's funny thing. I kind of like Gramm. I sure like Gramm. Alexander is also probably Lamar Alexander is one of the better candidates, but he's just not caught fire. Buchanan's kind of catching fire, but I have disagreements with Pat, but I really like Pat. Can you understand that? I really like Pat. There are so few people out there. I appreciate his honesty, his forthrightness. He's the kind of guy you can ask him a question, and he gives you the meat. You know, he gives you a meaty, real answer. He doesn't dance. There's so many dancers running now. So I like Pat. Don't fully agree with him, but I like him. Bob Dole, he dances. Bob Dole has not caught fire. If Bob Dole doesn't come out number one in Iowa, he's had it. If Gramm comes out lower than three, he's had it. Could be the death knell for others. It's going to narrow down very quickly. I think that Mr. Forbes demonstrated a temper yesterday that's going to lose him an awful lot of votes. We'll be right back. Wildcard line, you're on the air.
 
-[02:12:25] Caller 25 (Rittmeister):  
-Good morning, Rick Meister Gerhart in Oakland, California.
+[02:12:25] Caller 25 (Rittmeister Gerhard):  
+Good morning, Rittmeister Gerhard in Oakland, California.
 
 [02:12:29] Art Bell:  
 Good morning.
 
-[02:12:30] Caller 25 (Rittmeister):  
+[02:12:30] Caller 25 (Rittmeister Gerhard):  
 I have to agree with Mr. Radio Free America that Bill Clinton's bodies are digging themselves out of the ground as we speak, and they're going to close in.
 
 [02:12:40] Art Bell:  
 I'm not going to be willing to put up with a repeat of yesterday, Rittmeister.
 
-[02:12:45] Caller 25 (Rittmeister):  
+[02:12:45] Caller 25 (Rittmeister Gerhard):  
 R I T T. Now I won't attempt to explain to you what I tried to explain to you yesterday. I'll send that to you in a letter.
 
 [02:12:54] Art Bell:  
 Okay, that's fine.
 
-[02:12:55] Caller 25 (Rittmeister):  
+[02:12:55] Caller 25 (Rittmeister Gerhard):  
 That's history.
 
 [02:12:56] Art Bell:  
 That's fine.
 
-[02:12:57] Caller 25 (Rittmeister):  
+[02:12:57] Caller 25 (Rittmeister Gerhard):  
 I'll explain history
 
 [02:12:59] Art Bell:  
 To you. Be sure be sure in the letter to supply me with the proof of the allegations you're talking about. Okay.
 
-[02:13:04] Caller 25 (Rittmeister):  
+[02:13:04] Caller 25 (Rittmeister Gerhard):  
 No problem.
 
 [02:13:05] Art Bell:  
 I'll look forward to that.
 
-[02:13:06] Caller 25 (Rittmeister):  
+[02:13:06] Caller 25 (Rittmeister Gerhard):  
 Now, Mr. Clinton is unre-electable. He was elected with forty three percent of the popular vote. Correct. And that was before the damage that he did with NAFTA, GATT, the Brady Bill, all these dead Americans coming back from overseas and all these various countries where we had.
 
 [02:13:26] Art Bell:  
 Well, Mr. Mr. Meister. One one little question.
 
-[02:13:30] Caller 25 (Rittmeister):  
+[02:13:30] Caller 25 (Rittmeister Gerhard):  
 Yeah.
 
 [02:13:31] Art Bell:  
 You say not electable. Unre
 
-[02:13:33] Caller 25 (Rittmeister):  
+[02:13:33] Caller 25 (Rittmeister Gerhard):  
 Electable.
 
 [02:13:34] Art Bell:  
 Whatever, Mister Meister. All the polls show that no matter which Republican candidate you pit against Bill Clinton, Bill Clinton wins. So, what do you mean?
 
-[02:13:45] Caller 25 (Rittmeister):  
+[02:13:45] Caller 25 (Rittmeister Gerhard):  
 Well, what I mean is these polls are full of it. I mean, it's like their polls are all. These polls might as well be selling, you know, phony angel photographs and Bigfoot howls and silliness like that. We're talking politics here. I have yet to be wrong on politics.
 
 [02:14:04] Art Bell:  
 Well, I don't know your record, so I can't really verify that. It's like saying
 
-[02:14:09] Caller 25 (Rittmeister):  
+[02:14:09] Caller 25 (Rittmeister Gerhard):  
 Bill Clinton.
 
 [02:14:09] Art Bell:  
 Every time I step up to the bat, I hit a home run. Bill
 
-[02:14:13] Caller 25 (Rittmeister):  
+[02:14:13] Caller 25 (Rittmeister Gerhard):  
 Clinton is damaged goods and just how damaged he is.
 
 [02:14:17] Art Bell:  
 Yeah, but that's in my. You see, see, that's in Meister's mind. And oh,
 
-[02:14:22] Caller 25 (Rittmeister):  
+[02:14:22] Caller 25 (Rittmeister Gerhard):  
 It's not, sir. It is in the public's mind.
 
 [02:14:24] Art Bell:  

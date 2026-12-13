@@ -54,7 +54,7 @@ Okay. Also, David Cerrito was on a little while ago.
 Yes.
 
 [00:15:43] Caller 1 (Aaron):  
-Great guest.He was interrupted by a phone call. Well, I should say a caller called in with an amazing story, which kind of disrupted the program. He said he had three videotapes that he was a security guard, and he was trying to get out this information to you. Any update on that?
+Great guest. He was interrupted by a phone call. Well, I should say a caller called in with an amazing story, which kind of disrupted the program. He said he had three videotapes that he was a security guard, and he was trying to get out this information to you. Any update on that?
 
 [00:16:02] Art Bell:  
 None whatsoever.

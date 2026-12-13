@@ -1004,7 +1004,7 @@ That's exactly right. See the the government. I. wrote an article about this a c
 It's true,
 
 [01:22:16] Leonard G. Horowitz:  
-And you know it's like the Jews walked into those Nazi concentration camps, literally after years of being tortured, believing that they were going to take delousing showers.I mean, I believe that today's-I mean, based on the evidence-today's public health departments, physicians' offices are the gas chambers, and the vaccines are very plausibly the gas, delivering the deadly toxins. All
+And you know it's like the Jews walked into those Nazi concentration camps, literally after years of being tortured, believing that they were going to take delousing showers. I mean, I believe that today's-I mean, based on the evidence-today's public health departments, physicians' offices are the gas chambers, and the vaccines are very plausibly the gas, delivering the deadly toxins. All
 
 [01:22:48] Art Bell:  
 Right, east of the Rockies, you're on the air with Dr. Leonard Horowitz. Hello.
@@ -2362,7 +2362,7 @@ Good morning, Art Bob Pocatello.
 Hi, Bob. What's up?
 
 [02:20:39] Caller 13 (Bob):  
-Well, you know, I was laying there sleeping. I just heard part of this, and I said, " Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But but in any case, you're playing with nitro there, and and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting,When they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
+Well, you know, I was laying there sleeping. I just heard part of this, and I said, " Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But but in any case, you're playing with nitro there, and and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting, When they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
 
 [02:21:56] Art Bell:  
 Oh yeah, it could certainly turn into something negative. Are you at all? I mean, during this whole period, Rodney, surely, especially in the beginning, it must have had you totally freaked out,

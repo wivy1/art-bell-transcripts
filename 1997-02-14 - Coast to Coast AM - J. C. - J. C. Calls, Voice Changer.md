@@ -56,10 +56,13 @@ Impugnation?
 Yes, it was. It was. It was. It was wrong of you to do that. And the fact that that you're trying to discredit me and tie my name into that comet business-that you went out of your way to fake the photographs so you could just tie my name to it. This entire conspiracy that you've been-
 
 [00:02:02] Art Bell:  
-You know what I'm going to do
+You know what I'm going to do for you?
+
+[00:02:03] J. C.:  
+Come on.
 
 [00:02:03] Art Bell:  
-For you. You know what I'm going to do for you?
+You know what I'm going to do for you?
 
 [00:02:04] J. C.:  
 What?

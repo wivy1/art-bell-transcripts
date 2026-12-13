@@ -118,7 +118,7 @@ Fine. It is kind of a cross we've made here. What kind
 Of weird? Yeah, but it's a real nice place out here.
 
 [00:17:23] Art Bell:  
-Oh, it's beautiful [unclear: and cross]. And as a matter of fact, keep your eyes open out there.
+Oh, it's beautiful in Pahrump. And as a matter of fact, keep your eyes open out there.
 
 [00:17:28] George Knapp:  
 Oh, I know. I've heard some very prominent broadcast personalities and seen some interesting things out here.
@@ -656,7 +656,13 @@ I am right now reading a fascinating book by a guy named Marc Davenport. It's ca
 All right, I interviewed John Lear not long ago, and Bob Lazar also came on the program on my syndicated program, and a lot of people seem to think, or there is a rumor going about, that Bob Lazar might be working on some sort of time travel apparatus. And I asked Bob, and he said, "No, I'm not." I said, "Well, Bob, if you were, would you tell me?" And he paused for a long moment and said, "No."
 
 [01:08:40] George Knapp:  
-What- typical classic Bob. Yeah, I talk to Bob on a fairly regular basis, and I think I probably would have caught some wind of if he was working on a time machine of some sort. I think he may have learned enough to where he might be able to work on something like that in the future. Learned enough, in other words, from his experiences at [unclear: four books]. But to my knowledge, he's not doing that now.
+What- typical classic Bob. Yeah, I talk to Bob on a fairly regular basis, and I think I probably would have caught some wind of if he was working on a time machine of some sort. I think he may have learned enough to where he might be able to work on something like that in the future. Learned enough, in other words, from his experiences at S-4, but-
+
+[01:09:02] Art Bell:  
+Precisely.
+
+[01:09:03] George Knapp:  
+But to my knowledge, he's not doing that now.
 
 This book, anyway, by Marc Davenport, it's really a persuasive case that what the technology being exhibited is time travel. And
 

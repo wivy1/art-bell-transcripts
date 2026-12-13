@@ -1530,7 +1530,10 @@ Certainly, if you're not worth the air you breathe, I guess that was a statement
 Because I am inferring here there were a significant number of Americans faxing, asking questions, and someone has decided that that should be turned off at the spigot.
 
 [02:16:50] Art Bell:  
-Well, they sure as hell wouldn't do this over one hundred faxes, would they? I don't think so.
+Well, they sure as hell wouldn't do this over one hundred faxes, would they?
+
+[02:16:54] Richard C. Hoagland:  
+I don't think so.
 
 [02:16:55] Art Bell:  
 I don't think so either. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.

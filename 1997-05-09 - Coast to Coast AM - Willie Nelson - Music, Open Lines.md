@@ -305,7 +305,7 @@ Yeah, the the paper that the Declaration of the Independence was written on was 
 Yep, that one I knew about.
 
 [00:24:30] Willie Nelson:  
-The sails on the ships that sailed around the world were made out of cannabis. That's where the word canvas comes from. Our covered wagons were made out of canvas. This is a great product. It's a very strong, durable product,And but it's also competition to other textiles. So the paper industry didn't want marijuana made legal because hemp is a big competitor to the tree, the wood industry. The William Randolph Hearst people, who own millions of acres of trees all over the world, wanted to make marijuana illegal because one acre of hemp is equivalent to four acres of trees. You can take the biomass from hemp, and you can build houses with it. You can do everything, make paper out of it. Everything you were doing out of our trees and the rainforest could could be done and used to be done with hemp.
+The sails on the ships that sailed around the world were made out of cannabis. That's where the word canvas comes from. Our covered wagons were made out of canvas. This is a great product. It's a very strong, durable product, And but it's also competition to other textiles. So the paper industry didn't want marijuana made legal because hemp is a big competitor to the tree, the wood industry. The William Randolph Hearst people, who own millions of acres of trees all over the world, wanted to make marijuana illegal because one acre of hemp is equivalent to four acres of trees. You can take the biomass from hemp, and you can build houses with it. You can do everything, make paper out of it. Everything you were doing out of our trees and the rainforest could could be done and used to be done with hemp.
 
 [00:25:25] Art Bell:  
 Well, so then why are we so far out of our minds that we're allowing these industrial interests and politicians, with their agenda, to stop this. I mean, we're really out of our minds.
@@ -1905,8 +1905,14 @@ From that time, a few including you and I was wondering if you have any that you
 [01:36:51] Willie Nelson:  
 Well, of course, I remember Bobbie Nugent. Still, you know, I run into him occasionally. He and Kris Kristofferson and some more guys hung out together in New York, and I run into him back in the ' 70s, I guess it was. And he's a good songwriter, good picker. I think he's in California now.
 
-[01:37:12] Art Bell:  
-What was your first question?
+[01:37:12] Caller 17:  
+Mm-hmm.
+
+[01:37:12] Willie Nelson:  
+And what was your first question?
+
+[01:37:12] Caller 17:  
+What about the Supersuckers?
 
 [01:37:14] Art Bell:  
 What was your first question, hon?

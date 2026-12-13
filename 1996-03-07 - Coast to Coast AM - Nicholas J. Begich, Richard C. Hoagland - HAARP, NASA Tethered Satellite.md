@@ -508,7 +508,7 @@ But I think it's much bigger, and I do not think, in fact, they're military. I t
 All right, but Richard, I think you really do both agree. What Nick was saying was that's the local political slant to keep the dollars flowing in the.
 
 [01:17:38] Richard C. Hoagland:  
-Oh, really? Sure. My part is not to make money. It's not to find gold. It's not to see in the end. It's not. It's not a CIA plot to control people's brains or to do any of these things. I believe it is part of the global planetary quickening, Art, that you and I have discussed.Now let me let me let me raise a theory here, a hypothesis, and then you guys can take shots at it if you will. All right. A person who should be participating in this discussion tonight, who is not here yet but will be, I believe, is Graham Hancock. Graham Hancock. Nick, are you familiar with Graham's work?
+Oh, really? Sure. My part is not to make money. It's not to find gold. It's not to see in the end. It's not. It's not a CIA plot to control people's brains or to do any of these things. I believe it is part of the global planetary quickening, Art, that you and I have discussed. Now let me let me let me raise a theory here, a hypothesis, and then you guys can take shots at it if you will. All right. A person who should be participating in this discussion tonight, who is not here yet but will be, I believe, is Graham Hancock. Graham Hancock. Nick, are you familiar with Graham's work?
 
 [01:18:17] Nicholas J. Begich:  
 I don't believe.

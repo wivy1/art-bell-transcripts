@@ -72,7 +72,7 @@ Oh, good. I'm going to give you my reason why I think same-sex marriages should 
 Okay. If you were, if you were the state of Hawaii representing the state of Hawaii, and you were going to go in front of the Supreme Court there, what would you say?
 
 [00:27:32] Caller 2:  
-Well, they seem to be pretty liberal, and I would give them a a very crucial biblical answer, and I would not bat one eye of what they thought.I believe that without that, it is a religious ceremony. It was never created by man. I would go into the detail of how that the man is supposed to leave his parents.
+Well, they seem to be pretty liberal, and I would give them a a very crucial biblical answer, and I would not bat one eye of what they thought. I believe that without that, it is a religious ceremony. It was never created by man. I would go into the detail of how that the man is supposed to leave his parents.
 
 [00:28:03] Art Bell:  
 May I ask you stop? Stop for a second. You say it is a religious ceremony.

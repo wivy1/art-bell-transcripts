@@ -1294,7 +1294,7 @@ That is a good question. That really is a good question. A hundred thousand year
 What if the Egyptians put something in those pyramids that we are constantly spending a billion dollars a year to maintain? We'd be mad at them, wouldn't we?
 
 [01:55:29] Art Bell:  
-Ah,That's an understatement. First time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
+Ah, That's an understatement. First time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
 
 [01:55:36] Caller 21 (Clark):  
 Art. To tell you to speak with you and your guest, this is Clark from Chicago.
@@ -1675,7 +1675,7 @@ Due to the fact that, as I've said before, science is a religion, and anything t
 To mess with. You're exactly right. Thank you very much, sir. Okay, take care. We'll be right back.
 
 [02:22:30] Art Bell:  
-Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the ' 60s and ' 70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that.Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
+Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the ' 60s and ' 70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
 
 [02:24:20] Caller 33 (PJ):  
 Hi. Hi, Art. It's PJ from Canyon Country.

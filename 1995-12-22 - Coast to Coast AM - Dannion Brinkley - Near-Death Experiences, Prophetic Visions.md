@@ -524,7 +524,7 @@ Control freak doctors who become gods themselves, so to speak, because they live
 Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
 
 [01:04:07] Ross Mitchell:  
-Talk on the FM? You bet. We're Talk 102, [inaudible].
+Talk on the FM? You bet. We're Talk 102, WTAZ.
 
 [01:05:19] Unknown Speaker 8:  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
@@ -670,7 +670,7 @@ Oh, I like the Bible.
 Do you?
 
 [01:24:35] Dannion Brinkley:  
-Yeah, it's [inaudible]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual of thank you. All right, caller, thank you. You pose. I'm
+Yeah, it's [unclear: fun]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual of thank you. All right, caller, thank you. You pose. I'm
 
 [01:25:33] Art Bell:  
 Going to follow up on that caller's question. You mentioned Betty Eadie.
@@ -712,7 +712,7 @@ I'm on the air?
 On the air, you are. Yes, turn your radio off. Call the Wild Card Line, area 702-727-1295. Well, we've got to do that. The one thing we can't do is give last names on the air, so...
 
 [01:28:23] Caller 3 (Paul):  
-[inaudible] give my last name.
+[unclear: I didn't] give my last name.
 
 [01:28:24] Art Bell:  
 Oh, I'm sorry. You're Paul where?
@@ -894,7 +894,7 @@ Okay, if that'll help them find their spiritual self, it was God. It was God. I 
 Dannion. Remember, because you and I, I'm a little older than you are. You remember early on when you were young. You remember the FBI, for example, would come out and there would be a television news bulletin, and they'd come to the podium and they would make a statement. It was like the FBI would say something, and it was like it was written, you know, on a tablet and brought down. I mean, you could believe it, flat out believe it. The institution of the FBI, unquestioned. The president, unquestioned.
 
 [01:47:56] Dannion Brinkley:  
-[inaudible]
+They were lying then.
 
 [01:47:57] Art Bell:  
 Well, that may be, but the institution or concept of the institutions is crumbling all around us.

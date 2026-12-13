@@ -707,7 +707,7 @@ Specifically,
 Please,
 
 [01:43:12] Edward A. Dames:  
-Because the devil is the a brilliant mastermind man. We do it to ourselves, but the devil-the devil wants to speed things up. I want to talk about his current stratagems. Now, these stratagems require human contactees,So there's some criteria for contacting. The criteria is hatred and extremism. It requires extremism and a distorted mind, a desire to actually exercise evil and commit sin on the part of the humans.
+Because the devil is the a brilliant mastermind man. We do it to ourselves, but the devil-the devil wants to speed things up. I want to talk about his current stratagems. Now, these stratagems require human contactees, So there's some criteria for contacting. The criteria is hatred and extremism. It requires extremism and a distorted mind, a desire to actually exercise evil and commit sin on the part of the humans.
 
 [01:43:46] Art Bell:  
 That sounds
@@ -881,7 +881,7 @@ I don't know. I actually didn't finish that work art. I know that the assassinat
 I mean, we all imagine Iran or Iraq, perhaps Gaddafi, maybe Syria, which is harboring quite a few terrorists right now. Syria would be probably a pretty good candidate.
 
 [02:13:08] Edward A. Dames:  
-Well, in my business, we don't go into a problem with armed with any preconceived notions. We go in clean. So, having identified this pet project of the commander in chief of the dark force, the devil here on Earth, we have to do more work. For instance,The tape trainees, the people who have been trained in technical remote viewing on tape, one of the there's shortcuts that they have been taught to take to be able to identify the country of origin. What is the target country? For instance, now you can't do this in basic training remote viewing. You can only do it if you know how. That's taught at intermediate skills. You can sketch the symbol of the flag that's associated with the country because symbols are very powerful to the unconscious. Yes, Carl Jung knew.
+Well, in my business, we don't go into a problem with armed with any preconceived notions. We go in clean. So, having identified this pet project of the commander in chief of the dark force, the devil here on Earth, we have to do more work. For instance, The tape trainees, the people who have been trained in technical remote viewing on tape, one of the there's shortcuts that they have been taught to take to be able to identify the country of origin. What is the target country? For instance, now you can't do this in basic training remote viewing. You can only do it if you know how. That's taught at intermediate skills. You can sketch the symbol of the flag that's associated with the country because symbols are very powerful to the unconscious. Yes, Carl Jung knew.
 
 [02:14:01] Art Bell:  
 Sure,
@@ -1448,7 +1448,7 @@ Does that help you?
 Yeah, that helps me a lot.
 
 [03:22:05] Edward A. Dames:  
-All right. So, for instance, if you had a if your child or husband were possessed, you felt they were possessed by an entity, then technical remote viewing could get to the cause of why that person is behaving that way. It would not assume possession, even though you might feel subjectively that the person was possessed.We would go in and look at the cause, where that individual behaving in a way that you describe as possession, but we just attribute to abnormal behavior. We go and look at the cause.
+All right. So, for instance, if you had a if your child or husband were possessed, you felt they were possessed by an entity, then technical remote viewing could get to the cause of why that person is behaving that way. It would not assume possession, even though you might feel subjectively that the person was possessed. We would go in and look at the cause, where that individual behaving in a way that you describe as possession, but we just attribute to abnormal behavior. We go and look at the cause.
 
 [03:22:42] Art Bell:  
 All right, hold it right there, Ed. You know I'm still stuck with a cold, a bright, blindingly white, cold light. Let there be light. Now
@@ -1592,7 +1592,7 @@ Okay, I have just two questions. One is, are you familiar with Hinduism, Ed?
 Yes.
 
 [03:43:52] Caller 6:  
-And you know that they believe that basically they put it in an analogy of four legs of a buffalo, and we are on the last leg of the buffalo, the age of Kali, and that basically what they've predicted all through their texts is pretty much what you're saying here, and I just wonder. I work in the university, and I work with several of the Indian students who are Hindu. And I'm just curious. There's a sense about these people. There's almost. I don't know if you want to say chosen, but in tune with this, even though they may not can consciously acknowledge that, but they just the belief in all the different manifestations of God and carriers of his message. What do you think of that? Do you think that that is a possibility,Or do you think that could be true?
+And you know that they believe that basically they put it in an analogy of four legs of a buffalo, and we are on the last leg of the buffalo, the age of Kali, and that basically what they've predicted all through their texts is pretty much what you're saying here, and I just wonder. I work in the university, and I work with several of the Indian students who are Hindu. And I'm just curious. There's a sense about these people. There's almost. I don't know if you want to say chosen, but in tune with this, even though they may not can consciously acknowledge that, but they just the belief in all the different manifestations of God and carriers of his message. What do you think of that? Do you think that that is a possibility, Or do you think that could be true?
 
 [03:45:03] Edward A. Dames:  
 Well,

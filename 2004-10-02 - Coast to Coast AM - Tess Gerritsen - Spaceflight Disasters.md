@@ -214,7 +214,7 @@ That's for sure.
 Rush. No, no, no. Bear with me. Just take a deep breath. Bear with me. Rush says to his audience, appropriately so, that he is biased. He tells them right up front he is biased. So, if you want to listen to some other radio show that's biased in another direction, listen to that, sir.
 
 [00:31:46] Caller 3:  
-Well, he sounds like Major Frank Burns on M*A*S*H. He thinks there's a commie under every bed, practically, like Major Frank Burns.
+Well, he sounds like Major Frank Burns on M\*A\*S\*H. He thinks there's a commie under every bed, practically, like Major Frank Burns.
 
 [00:31:52] Art Bell:  
 Oh.

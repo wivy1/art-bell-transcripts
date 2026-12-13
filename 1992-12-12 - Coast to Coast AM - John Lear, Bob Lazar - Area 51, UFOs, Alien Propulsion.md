@@ -616,7 +616,7 @@ The exact same question that you just asked was asked by Senator Robert Byrd, wh
 So he said, " I don't remember signing anything on there."
 
 [01:05:38] John Lear:  
-There's nothing under there. So they had another some other questions too.NBC April 20th ran a story about saucer-like objects over Groom Lake.
+There's nothing under there. So they had another some other questions too. NBC April 20th ran a story about saucer-like objects over Groom Lake.
 
 [01:05:47] Art Bell:  
 Yep.
@@ -980,7 +980,7 @@ Okay,
 Stay right there.
 
 [01:34:03] Unknown Speaker 1:  
-Let me ask you, the business owner, would you like to advertise to over 750,000 people in the West per night? Would you like an audience that listens to the radio for information that ranks as number one in listener loyalty? That is growing every night as Coast to Coast AM with Art Bell is proving to be the best late night talk show in America. Would you like to reach the consumer who, much like yourself, has many interests and requires goods and services from a variety of suppliers? Does your business search for the investor who follows world events as a prelude to investment? Coast to Coast AM with Art Bell gives the advertiser an opportunity to reach an audience that has the income and desire for the products that you offer. We get results with adults for our clients. For more information about building your business with the Chancellor Broadcasting Network, call [unclear: two] 798-1798. Bring our listeners to your products or services. Call 702-798-1798 today. That's 702-798-1798.
+Let me ask you, the business owner, would you like to advertise to over 750,000 people in the West per night? Would you like an audience that listens to the radio for information that ranks as number one in listener loyalty? That is growing every night as Coast to Coast AM with Art Bell is proving to be the best late night talk show in America. Would you like to reach the consumer who, much like yourself, has many interests and requires goods and services from a variety of suppliers? Does your business search for the investor who follows world events as a prelude to investment? Coast to Coast AM with Art Bell gives the advertiser an opportunity to reach an audience that has the income and desire for the products that you offer. We get results with adults for our clients. For more information about building your business with the Chancellor Broadcasting Network, call 702-798-1798. Bring our listeners to your products or services. Call 702-798-1798 today. That's 702-798-1798.
 
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
@@ -1108,7 +1108,7 @@ I don't like that either. And let's ask about that. Thank you, ma'am.
 Thank you.
 
 [01:43:11] Art Bell:  
-John,Any explanation for the kind of technology that
+John, Any explanation for the kind of technology that
 
 [01:43:16] John Lear:  
 I don't know how they do that?
@@ -1365,7 +1365,7 @@ They bend or jump through bends in space or create bends in space. How would you
 [02:04:49] Bob Lazar:  
 Well, they essentially create them. They're using a device to artificially create gravity.
 
-[unclear: This ice and turns]. Part of its nature, gravity distorts time and space. It bends space. It bends time. And this is how they this is how they travel. The discussion I got into John was, well, gee, you know, could is it possible to build something like that? Well, yeah, if you did have an antimatter reactor, a gravity amplifier, and somehow could contain the field so it wouldn't crush the occupant, and yeah,
+This device in turns- Part of its nature, gravity distorts time and space. It bends space. It bends time. And this is how they this is how they travel. The discussion I got into John was, well, gee, you know, could is it possible to build something like that? Well, yeah, if you did have an antimatter reactor, a gravity amplifier, and somehow could contain the field so it wouldn't crush the occupant, and yeah,
 
 [02:05:23] Art Bell:  
 I guess I know where there's a gravity amplifier, just not too many miles from here, huh?
@@ -1377,7 +1377,13 @@ Right.
 Getting it's the problem. So, if you could put your hands on something like that, that might be then one practical application of the alien technology.
 
 [02:05:38] Bob Lazar:  
-Well, is it that practical though? [unclear: Well, you did] like that and could turn it on. Sit in a chair, and there's really I don't see any way of going back. But theoretically, there should be.
+Well, is it that practical though?
+
+[02:05:41] Art Bell:  
+Well, that's a good question.
+
+[02:05:42] Bob Lazar:  
+You did something like that and could turn it on. Sit in a chair, and there's really I don't see any way of going back. But theoretically, there should be.
 
 [02:05:52] Art Bell:  
 I did ask John this, and let me try it on you. He couldn't answer it. Said I ought to ask you. If you could, first of all, could a biological entity pass through a black hole without being disrupted or something? And if so, what would be on the other side, Bob?
@@ -1594,7 +1600,7 @@ I just don't know if there are a hundred different civilizations visiting Earth.
 
 I'm.
 
-This possible. I just,I just shy away from that.
+This possible. I just, I just shy away from that.
 
 [02:21:29] Art Bell:  
 All right, this sounds then like an area of disagreement between the two of you.
@@ -2609,7 +2615,7 @@ Yeah, there is a lot.
 A lot of disinformation.
 
 [03:30:03] Caller 28 (Barry):  
-[unclear: Find me.]
+Pardon me?
 
 [03:30:04] John Lear:  
 There is a lot of disinformation.
@@ -2651,7 +2657,7 @@ Oh, isn't that something? All right, thank you. So some of all this could be, in
 Well, when I say they staged it, I mean they staged it with real. Well, I'm not going to get into that.
 
 [03:31:07] Art Bell:  
-I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can you can stretch it to an absurdity,And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
+I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can you can stretch it to an absurdity, And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
 
 [03:31:35] Caller 29:  
 I'm Scottsdale again, Art.
@@ -3023,11 +3029,8 @@ Yes, sir. Don't you really feel that the great threat, the civilization, is the 
 [03:50:14] Art Bell:  
 All right. Thank you, John. Your answer.
 
-[03:50:17] Caller 37:  
-[unclear: Don't be.]
-
-[03:50:19] John Lear:  
-Who has who? Who's the enemy?
+[03:50:18] John Lear:  
+Well, the, uh, who has- who- who's the enemy?
 
 [03:50:22] Art Bell:  
 Well, I guess whatever was the Soviet Union, Russia, and the other individual republics still do have actual physical possession nigh on 30,000 nuclear weapons. So,
@@ -3078,7 +3081,7 @@ What do you think of it?
 It was scary when I read it. Was when I first started this research and I heard about it. I was on my way to the airport. It was a flight from Las Vegas to Cleveland, and I kind of it was it was a night flight. I kind of read it on the way, and when I got to Cleveland, it was an overnighter there. I couldn't turn the light on. I mean, it was it was so real to me. Now a lot of other people have read Communion and then they think it's you know so so, but for me it struck a true note. It felt really, really real to me.
 
 [03:55:23] Caller 39:  
-Okay, I. There's another book I'll call [unclear: "Being" by Michael Redson]. Have you had an opportunity to read that one?
+Okay, I. There's another book out called "Being" by [unclear: Michael Redson]. Have you had an opportunity to read that one?
 
 [03:55:29] John Lear:  
 No, I haven't. He's a British author, isn't he?

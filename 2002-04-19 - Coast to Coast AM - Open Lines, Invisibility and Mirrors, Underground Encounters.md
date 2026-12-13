@@ -1459,7 +1459,7 @@ Awesome. Thank you very much.
 Thank you, Art.
 
 [01:43:22] Art Bell:  
-Good morning. I guess I have to look into the Rosicrucians a little bit, huh?So the cloud is more than just sketchy knowledge people know about this. More interesting by the moment. East of the Rockies, you're on the air. Good morning.
+Good morning. I guess I have to look into the Rosicrucians a little bit, huh? So the cloud is more than just sketchy knowledge people know about this. More interesting by the moment. East of the Rockies, you're on the air. Good morning.
 
 [01:43:43] Caller 22:  
 Hey, good morning, Art.

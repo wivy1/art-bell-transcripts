@@ -1115,7 +1115,7 @@ Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, 
 Coalesced into the moon. Actually, aren't there people who say that the moon, if you fit it in a certain way, would fit right in that the moon was in fact blown off Earth? That somehow it fits into you know the hole. Well,
 
 [01:23:09] Ramon E. Lopez:  
-No, there's no hole. I mean, when this thing hit, when this Mars-like object hit the Earth,The Earth completely remelted, and so it was just totally molten again. And just threw off this huge cloud of material. So there's no, there's no hole left because it just, it recoalesced. I mean, that was very early in the history in the solar system when there were very large impacts.
+No, there's no hole. I mean, when this thing hit, when this Mars-like object hit the Earth, The Earth completely remelted, and so it was just totally molten again. And just threw off this huge cloud of material. So there's no, there's no hole left because it just, it recoalesced. I mean, that was very early in the history in the solar system when there were very large impacts.
 
 [01:23:31] Art Bell:  
 But the theory is that the moon did come from the Earth.
@@ -1448,7 +1448,7 @@ Yeah,
 And there are studies that have shown that exposing people during those long dark days to to sun lamps and things like that does improve their mood and their their physiology. We evolved as tropical animals, so yeah, there's there are so many connections, and so many of them are so subtle. It's really hard to say what's causing what and what the real links are. But yes, the sunlight does affect our mood and our well-being, and the link between mind and body is very strong.
 
 [01:53:05] Art Bell:  
-There are even those who would suggest that it create that it affects overall behavior. In other words, that under certain conditions we have wars.I mean, not just individual behavior, but but but collective behavior. Now, I realize that's a big reach, but if it affects an individual, it affects all individuals. If it affects all individuals, then you could speculate, I suppose, that that large events like war and and or peace or whatever might be some direct or indirect effect from the sun.
+There are even those who would suggest that it create that it affects overall behavior. In other words, that under certain conditions we have wars. I mean, not just individual behavior, but but but collective behavior. Now, I realize that's a big reach, but if it affects an individual, it affects all individuals. If it affects all individuals, then you could speculate, I suppose, that that large events like war and and or peace or whatever might be some direct or indirect effect from the sun.
 
 [01:53:38] Ramon E. Lopez:  
 Well, there there are some things such as you know, on very hot days, people get very irritable, and you can have a lot of
@@ -1826,7 +1826,7 @@ Is the ozone above North America still thinning as we speak, or has it begun to 
 Sorry, Art, you're outside of my expertise. I had read some stuff about the Antarctic ozone hole, but I really don't know about the the North Northern Hemisphere observations, so I can't really answer that.
 
 [02:23:03] Art Bell:  
-I see. Well, yes, there has been a depletion, I know, across North America, but I'll I'll ask around about that one. And again, going back to we were discussing. Remember,Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
+I see. Well, yes, there has been a depletion, I know, across North America, but I'll I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
 
 [02:23:24] Ramon E. Lopez:  
 That's correct. Now, now, how? Well, although the

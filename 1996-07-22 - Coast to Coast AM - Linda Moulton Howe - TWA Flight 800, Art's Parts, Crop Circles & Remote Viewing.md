@@ -1021,7 +1021,7 @@ Do you have a third possibility?
 The third one is probably the one the establishment would like the best, and that is the one that the other man suggested. It was probably done for insurance money.
 
 [01:10:46] Art Bell:  
-Well, that is possible. I all right. I appreciate your call. I do. That is always possible. It always has to be considered, and you know they're reviewing all of the insurance that people took out. I'll bet you people are taking out a lot more insurance now. But you know the truth is the one thing the NTSB.NTSB is it? C NTSB I guess says that is true. Is that even with this occurring, as much in the headlines as it is, it is still safer to fly than it is to drive, and you are more likely to be killed on the street than you are to be blown out of the air by a terrorist or an accident or anything else. So you've got to you've got to keep that in mind. Again, I would like to remind you. Coming up Friday night, Saturday morning, it will be Richard Hoagland. We do not screen calls; we just push buttons here. East of the Rockies, you are the next button. Good morning. You're on the air.
+Well, that is possible. I all right. I appreciate your call. I do. That is always possible. It always has to be considered, and you know they're reviewing all of the insurance that people took out. I'll bet you people are taking out a lot more insurance now. But you know the truth is the one thing the NTSB. NTSB is it? C NTSB I guess says that is true. Is that even with this occurring, as much in the headlines as it is, it is still safer to fly than it is to drive, and you are more likely to be killed on the street than you are to be blown out of the air by a terrorist or an accident or anything else. So you've got to you've got to keep that in mind. Again, I would like to remind you. Coming up Friday night, Saturday morning, it will be Richard Hoagland. We do not screen calls; we just push buttons here. East of the Rockies, you are the next button. Good morning. You're on the air.
 
 [01:11:59] Caller 15 (Ralph):  
 Yeah, Art. This is Ralph from Pasadena.
@@ -3143,67 +3143,67 @@ And basically, like paint metal.
 [02:31:12] Art Bell:  
 It is very much like that. It is a fascinating technology. Thank you. Fascinating how it is done, and that gentleman obviously is following it closely. We are obviously on to something here, folks. What we have is no common part from any common source. What we have is anomalous, weird. Nobody's made it. Nobody knows how to make it. Nobody understands what it would be for. And it is now clearly leading in a direction. Well, as a matter of fact, Richard Hoagland is going to have quite a bit to say about art's parts this coming Friday night, Saturday morning. You're not going to want to miss that. It is weird to be in receipt of such materials. That's all I can tell you. It is also pain in the butt. If you want to know the truth, in other words, not only is it expensive and difficult and worrisome, but it's a trail that you cannot not follow, so you, as Linda would tell you and has, you just have to keep going forward, and that is what we are doing, to wherever it's going to lead. First-time caller line, you're on the air. Hi.
 
-[02:32:32] Caller 44:  
-Good morning, Art. This is [name unclear] in Sacramento.
+[02:32:32] Caller 44 (Joe):  
+Good morning, Art. This is Joe in Sacramento.
 
 [02:32:34] Art Bell:  
 Yes, sir.
 
-[02:32:36] Caller 44:  
+[02:32:36] Caller 44 (Joe):  
 You know, I just finished watching something on C-SPAN2 that was taped earlier today, and it was something about the Christian Coalition. and I'm speaking in reference to your pessimism towards, well, the general pessimism towards Bob Dole getting elected.
 
 [02:33:00] Art Bell:  
 Yes.
 
-[02:33:00] Caller 44:  
+[02:33:00] Caller 44 (Joe):  
 And one of the speakers, the deputy director of the Christian Coalition, noted some interesting facts in history, and I'll read them off here real brief. In 1980, at this point, Jimmy Carter was leading the polls by 17 points over Reagan, and in 1984, Dukakis was leading by 15 points.
 
 [02:33:28] Art Bell:  
 Right.
 
-[02:33:29] Caller 44:  
+[02:33:29] Caller 44 (Joe):  
 And last year at this time, Bill Clinton was in third place.
 
 [02:33:35] Art Bell:  
 However, if you look at that history more carefully, sir, you will find that at this point in the In in in the process of the campaign, it was getting more narrow. The points were narrowing; they were not expanding. Mm-hmm.
 
-[02:33:56] Caller 44:  
+[02:33:56] Caller 44 (Joe):  
 Yeah, that is that is an interesting widening of the fact, but it just it caught me by surprise actually, because being I'm 23 now and just really myself getting into politics, and I I didn't I wasn't aware of the the.
 
 [02:34:11] Art Bell:  
 In my heart, I I I do not think Bob Dole is going to be our next president, sir.
 
-[02:34:15] Caller 44:  
+[02:34:15] Caller 44 (Joe):  
 Well, you know there he has such a a obstacle to surmount, and that is that is liberalism, and I don't I don't mean to say it as a bad word, but it's just so popular.
 
 [02:34:26] Art Bell:  
 He has what what he has so much to surmount. He has. conservative, benign neglect. There's no excitement. He's got the age factor, and
 
-[02:34:42] Caller 44:  
+[02:34:42] Caller 44 (Joe):  
 There seems to be a bit of dissension among
 
 [02:34:45] Art Bell:  
 Among the. A bit of dissension. They're talking about a revolution at the convention. A bit of dissension. There will not be because it is not in the nature of Republican politics to have revolutions.
 
-[02:34:55] Caller 44:  
+[02:34:55] Caller 44 (Joe):  
 No, I guess not.
 
 [02:34:56] Art Bell:  
 So it's going to be Bob Dole. The only surprise is who's going to be the running mate. They'll give that as much drama as they can. Now, it's my understanding that even if Bob Dole picks a, I don't want to say pro-abortion, but I will pro-abortion running mate, that Ralph Reed and company will stay with him, and I find that surprising.
 
-[02:35:19] Caller 44:  
+[02:35:19] Caller 44 (Joe):  
 Well, I think that's the nature of politics, though. You know, with the basis of the two-party system,
 
 [02:35:25] Art Bell:  
 It is, and it's one of the reasons that I am totally, utterly disgusted with politics. I am unexcited by this year so far, so much so that you hardly ever hear me talk about it.
 
-[02:35:39] Caller 44:  
+[02:35:39] Caller 44 (Joe):  
 I sympathize, Art.
 
 [02:35:41] Art Bell:  
 Yeah, well, I appreciate your sympathy, and I thank you for your call.
 
-[02:35:45] Caller 44:  
+[02:35:45] Caller 44 (Joe):  
 Okay,
 
 [02:35:46] Art Bell:  
@@ -3736,64 +3736,70 @@ Okay, because if if I choose the target real careful, I can I can make the the j
 [03:00:47] Art Bell:  
 All right, good enough. Thank you. I will ask. Thank you. Take care. West of the Rockies, you're on the air. Hi.
 
-[03:00:53] Caller 52:  
+[03:00:53] Caller 52 (Dan):  
 Morning, Art.
 
 [03:00:54] Art Bell:  
-Good morning. Are you fine?
+Good morning.
 
-[03:00:55] Caller 52:  
-This is [name unclear] from Gardena.
+[03:00:54] Caller 52 (Dan):  
+How are you?
+
+[03:00:55] Art Bell:  
+Fine.
+
+[03:00:55] Caller 52 (Dan):  
+This is Dan from Gardena.
 
 [03:00:57] Art Bell:  
 Yes, sir.
 
-[03:00:58] Caller 52:  
+[03:00:58] Caller 52 (Dan):  
 Yes, sir. You were talking about the Levitron. Are you familiar with the process of? Excuse me. Of how it works.
 
 [03:01:06] Art Bell:  
 Vaguely so. Yes, I read all their literature and.
 
-[03:01:09] Caller 52:  
+[03:01:09] Caller 52 (Dan):  
 With all the little magnets.
 
 [03:01:11] Art Bell:  
 Ah yes.
 
-[03:01:12] Caller 52:  
+[03:01:12] Caller 52 (Dan):  
 Very strong.
 
 [03:01:12] Art Bell:  
 Yes.
 
-[03:01:13] Caller 52:  
+[03:01:13] Caller 52 (Dan):  
 Yeah. Well,
 
 [03:01:13] Art Bell:  
 Anyway, have you seen it operate, sir? Right. Yeah. It is amazing. Fantastic.
 
-[03:01:18] Caller 52:  
+[03:01:18] Caller 52 (Dan):  
 In fact, I tried it a couple of times myself.
 
-[03:01:22] Caller 52:  
+[03:01:22] Caller 52 (Dan):  
 Huh. I don't have one,
 
 [03:01:22] Art Bell:  
 But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true. Yeah,
 
-[03:01:45] Caller 52:  
+[03:01:45] Caller 52 (Dan):  
 And I think, well, I just you know, my postulation, but it, leave on without, it's based on the theory of chaos, you know.
 
 [03:01:55] Art Bell:  
 No, I didn't. No, I did not know that.
 
-[03:01:58] Caller 52:  
+[03:01:58] Caller 52 (Dan):  
 Yeah, and if you can align all those magnets on both sides, you know, to to where you have either a positive or a negative,
 
 [03:02:07] Art Bell:  
 Right,
 
-[03:02:08] Caller 52:  
+[03:02:08] Caller 52 (Dan):  
 That you will levitate it. And I've done it a couple of times, but it it's very difficult.
 
 [03:02:13] Art Bell:  
@@ -3842,7 +3848,7 @@ She had a lot of clips. She was over there, and she had clips with witnesses one
 Right.
 
 [03:04:27] Caller 53:  
-He said he was watching it fly. This is ABC the other day. [unclear: This is witness], and that it was flying along, and then it fell at a forty-five degree angle. Then there was the white flash, and then the orange fireball. And I was, oh my goodness! Well, that kind of proves it was a TWA situation. See, I'm way different from what my father says. And then, and then they never had that on ABC again. That witness never came back. I watched all day, six p.m., eleven p.m., and I watched Nightline, and we never saw that fat guy.
+He said he was watching it fly. This is ABC, middle of the day. It- [unclear] witness, and that it was flying along, and then it fell at a forty-five degree angle. Then there was the white flash, and then the orange fireball. And I was, oh my goodness! Well, that kind of proves it was a TWA situation. See, I'm way different from what my father says. And then, and then they never had that on ABC again. That witness never came back. I watched all day, six p.m., eleven p.m., and I watched Nightline, and we never saw that fat guy.
 
 [03:04:57] Art Bell:  
 Well, there's a lot of things that have been on one time according to people like yourself, and then never back again. So I don't know what to make of that, and I'm beginning to wonder what to make of all of this period. So

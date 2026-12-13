@@ -347,7 +347,7 @@ Well, there's been a lot of speculation that Area 51 was moved to Utah.
 Yes.
 
 [00:40:54] Art Bell:  
-Now, that's not true. It certainly has not been moved. There may be a new facility in Utah. I have no idea, but I can assure you, Area 51 is every bit as active as it ever was. The article saying that that had changed was disinformation.So what else do you have?
+Now, that's not true. It certainly has not been moved. There may be a new facility in Utah. I have no idea, but I can assure you, Area 51 is every bit as active as it ever was. The article saying that that had changed was disinformation. So what else do you have?
 
 [00:41:16] David Peterson:  
 Okay, so I asked for documentation. Do you have documentation that you are not allowed to question these changes? Simple answer was yes. But the most alarming question was number seven, which I wrote: Where did the orders for this operation originate? Okay, what I got for an answer was, and these words are all run together, no spacing. Can't ensure accuracy. Now, each letter of the beginning of each word is capitalized.
@@ -1405,7 +1405,7 @@ Good night, Art.
 And from the high desert, that in fact is it. Good night to you all. See you tomorrow night. It's going to be an interesting program tomorrow night. I think you're going to enjoy it. So. be here from the high desert, cow.
 
 [02:19:56] Unknown Speaker 5:  
-Oh.Oh.
+Oh. Oh.
 
 [02:23:01] Unknown Speaker 2:  
-Oh.Oh.
+Oh. Oh.

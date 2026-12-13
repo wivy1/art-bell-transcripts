@@ -1671,7 +1671,7 @@ Yes, it will.
 That'll put you on your knees. There's no question about it.
 
 [01:32:05] Caller 18 (Curtis):  
-And after I collected myself a little bit, I went back and looked around the kitchen again, and nothing else was disturbed.I cleaned up the mess. I told my wife about it, and you know she didn't know what to make of it. And the cut on my cheek seemed to take forever to heal, like it was close to a month. Now I've cut myself shaving before, and it never took that long to heal.
+And after I collected myself a little bit, I went back and looked around the kitchen again, and nothing else was disturbed. I cleaned up the mess. I told my wife about it, and you know she didn't know what to make of it. And the cut on my cheek seemed to take forever to heal, like it was close to a month. Now I've cut myself shaving before, and it never took that long to heal.
 
 [01:32:33] Art Bell:  
 Yeah, right. What do you think? What do you think happened? Do you have any idea?

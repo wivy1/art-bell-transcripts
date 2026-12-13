@@ -417,7 +417,7 @@ They went into this hangar, and the lights were turned on. They were blindfolds 
 How intriguing. Then there's 1967. This one's close to home. A big disc, a large disc, hovers over Las Vegas school. It says, and children are sent home. Really?
 
 [00:40:30] John Lear:  
-Yeah, a friend of mine, in fact, Tabitha was, I think, one of the students there, and they this [unclear: discovered over the school], and the children were sent home, and they remember this incident quite clearly. I'm not sure whether it was her or somebody else, but that that did happen in 1967.
+Yeah, a friend of mine, in fact, Tabitha was, I think, one of the students there, and they this disc hovered over the school, and the children were sent home, and they remember this incident quite clearly. I'm not sure whether it was her or somebody else, but that that did happen in 1967.
 
 And along with that, there was a landing at Nellis Air Force Base where a saucer landed, and people got out, and a colonel who was there drew his weapon, and the colonel was paralyzed in place, and the and the weapon rendered inoperative, and a few minutes later they took off.
 
@@ -689,7 +689,7 @@ All right, back now to John Lear. John,
 Yeah.
 
 [01:04:33] Art Bell:  
-All right, we're we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is [unclear: a very picture]. A lot of people are following up on that right now, and the same gentleman at at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
+All right, we're we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is a very [unclear] picture. A lot of people are following up on that right now, and the same gentleman at at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
 
 [01:05:07] John Lear:  
 Well, I first heard about it in 1987 when the Channel Four, I believe it was down there, put out the documentary, and it had Ed Walters' film that he took out the back door of this craft, hovering behind the tree line there, just over the tree line, and it was tremendously interesting.
@@ -1482,7 +1482,7 @@ Good.
 Been a long time since I've been in Wichita.
 
 [01:52:56] Caller 10 (Bryce):  
-I bet it has. I wondered, are you familiar with the writings of René Guénon or [unclear: Fifth Japshun]?
+I bet it has. I wondered, are you familiar with the writings of René Guénon or Frithjof Schuon?
 
 [01:53:05] John Lear:  
 No. What's, what's that?
@@ -2113,7 +2113,7 @@ Yeah, very quickly. Yeah,
 Do do you think that anything will come of this Roswell investigation?
 
 [02:23:40] Art Bell:  
-All right, and yes, Representative Schiff, of course, [unclear: is often running] on the investigation, as you know, John.
+All right, and yes, Representative Schiff, of course, is off and running on the investigation, as you know, John.
 
 [02:23:45] John Lear:  
 Yeah.
@@ -2330,7 +2330,7 @@ Yeah, this is Art in Spokane.
 Hello, Art.
 
 [02:31:17] Caller 27 (Art):  
-And I wanted to ask John what he thought of the possibility that the [unclear: deaths that Dulce] were somehow related to the introduction or the- further introduction of the AIDS virus into population, and also what his feelings are about the government being somehow involved in the development of the AIDS virus.
+And I wanted to ask John what he thought of the possibility that the deaths at Dulce were somehow related to the introduction or the- further introduction of the AIDS virus into population, and also what his feelings are about the government being somehow involved in the development of the AIDS virus.
 
 [02:31:41] Art Bell:  
 All right, thank you. John, yeah, AIDS. What do you think about AIDS?
@@ -3512,7 +3512,7 @@ I, I guess you could call me one of them fat, dumb, and lazy Americans because I
 All right. Well, we did earlier, but we will again, John.
 
 [03:25:27] John Lear:  
-MJ-12 was the the [unclear: government secret, reduced body] that was put together by President Truman in 1947 to review and decide what to do about the alien threat, if any.
+MJ-12 was the the government secret, uh, uh, reduced, uh, uh, body that was put together by President Truman in 1947 to review and decide what to do about the alien threat, if any.
 
 It was given teeth by President Eisenhower when he got in, and regretted by President Eisenhower when he got out. He said, "Beware the military-industrial complex."
 

@@ -1394,13 +1394,19 @@ Well, it's just in my. The older I get, the less I seem to know. I guess what I 
 [02:19:30] Art Bell:  
 I guess I'd answer the same way. I don't know one way or the other. It is certainly an interesting hypothesis. I don't, but I don't know. East of the Rockies, you're on the air with Peter Ward. Hi.
 
-[02:19:41] Caller 10 (Colin):  
-Hi, right? Yes. Hi. Yeah, I'm not one of these people who thinks it's terribly likely that we've been visited by you know anybody, extraterrestrials with advanced civilizations. But I was, I guess, I was under the impression that you thought that there might not be much out there in the way of any kind of life. But it sounded like what you said a few minutes ago. Maybe I was mistaken in that impression. But I was just going to say that you know, given that we have already the propensity for some rather strange forms of life to be able to survive in very hostile environments on our own planet. You know, if you go like very deep down into the bottom of you know very deep oceans on our planet, we've seen some pretty strange life forms down there surviving without sunlight and
+[02:19:41] Caller 10:  
+Hi, Art?
+
+[02:19:42] Art Bell:  
+Yes.
+
+[02:19:43] Caller 10:  
+Hi. Yeah, I'm not one of these people who thinks it's terribly likely that we've been visited by you know anybody, extraterrestrials with advanced civilizations. But I was, I guess, I was under the impression that you thought that there might not be much out there in the way of any kind of life. But it sounded like what you said a few minutes ago. Maybe I was mistaken in that impression. But I was just going to say that you know, given that we have already the propensity for some rather strange forms of life to be able to survive in very hostile environments on our own planet. You know, if you go like very deep down into the bottom of you know very deep oceans on our planet, we've seen some pretty strange life forms down there surviving without sunlight and
 
 [02:20:35] Art Bell:  
 Absolutely.
 
-[02:20:36] Caller 10 (Colin):  
+[02:20:36] Caller 10:  
 And you know, and I guess there's like you know various caves and such where there's no sunlight and what have you. And there's
 
 [02:20:43] Art Bell:  
@@ -1422,21 +1428,21 @@ See, now he's sounding a little like Shostak. If you just like that sense.
 No, I think there's a big difference here. It's just unique means one, and I just personally don't believe that we're it.
 
 [02:21:25] Art Bell:  
-All right, Colin.
+All right. Caller?
 
-[02:21:26] Caller 10 (Colin):  
+[02:21:26] Caller 10:  
 Hello.
 
 [02:21:27] Art Bell:  
-Yep. Yeah.
+Yep.
 
-[02:21:28] Caller 10 (Colin):  
-Well, I basically I wanted to say that you know it would seem to me that there could at least be some form of life, even if it's not you know technologically advanced life. Okay, you agree in various places, you know, in other solar systems, even if the planets in those solar systems have very hostile environments. I'd certainly like to see what's underneath the ice floes of Europa, given that it is covered seems to be covered in water, and you know may in fact, well, we don't know for sure, but you know there's some sort of a possibility that there could be life under underneath the
+[02:21:28] Caller 10:  
+Yeah, I, well, I basically I wanted to say that you know it would seem to me that there could at least be some form of life, even if it's not you know technologically advanced life. Okay, you agree in various places, you know, in other solar systems, even if the planets in those solar systems have very hostile environments. I'd certainly like to see what's underneath the ice floes of Europa, given that it is covered seems to be covered in water, and you know may in fact, well, we don't know for sure, but you know there's some sort of a possibility that there could be life under underneath the
 
 [02:22:04] Art Bell:  
 Yes.
 
-[02:22:04] Caller 10 (Colin):  
+[02:22:04] Caller 10:  
 The ice crust there. So if that's a possibility, then I would say that there's at least a possibility for some form of life in solar systems, even if they do have you know planets that that are rather have rather.
 
 [02:22:17] Art Bell:  

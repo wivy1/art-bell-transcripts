@@ -1074,7 +1074,7 @@ From Minneapolis. Okay. I talked to you a couple weeks back when we did those co
 Yes.
 
 [01:31:16] Caller 11:  
-The reason I'm calling is because I heard something disturbing from a friend of mine today. He has a a close connection to someone who's part of the group that just got laid off from the Area 51.Yes. Location down there. Yes. And what he told me is that this person was so disturbed at what was going on and being laid off and everything that they they shared some bits of information with him. And what he told me was that they were not doing anything involving UFOs or or with aliens. That they had no aliens down there. And what is going on there is for the last 20 years they've been genetically altering human beings. That's an interesting
+The reason I'm calling is because I heard something disturbing from a friend of mine today. He has a a close connection to someone who's part of the group that just got laid off from the Area 51. Yes. Location down there. Yes. And what he told me is that this person was so disturbed at what was going on and being laid off and everything that they they shared some bits of information with him. And what he told me was that they were not doing anything involving UFOs or or with aliens. That they had no aliens down there. And what is going on there is for the last 20 years they've been genetically altering human beings. That's an interesting
 
 [01:32:01] Art Bell:  
 Pilot. Okay, hold on a moment, sir. That is an interesting point. This whole business about genetics. I assume, Dr. O'Leary, that you have seen the purported alien autopsy.
@@ -1134,10 +1134,13 @@ Well, I again I'm not an expert in this field, but my guess is that all of these
 All right, maybe time for one quick one. West of the Rockies, you're on the air with Doctor O'Leary in Maui. Hi.
 
 [01:36:00] Caller 14 (Jack):  
-Love to talk to you. This has been the most awesome week, and Doctor O'Leary just topped it off. I cannot even believe it. This is Jack Cullen from Reading.
+Love to talk to you. This has been the most awesome week, and Doctor O'Leary just topped it off. I cannot even believe it. This is Jack calling from Reading.
 
 [01:36:11] Art Bell:  
-Reading, all right, Jack. Thank you, Jack.
+Reading, uh, all right, Jack. Any-
+
+[01:36:12] Dr. Brian O'Leary:  
+Well, thank you, Jack.
 
 [01:36:13] Caller 14 (Jack):  
 No problem.

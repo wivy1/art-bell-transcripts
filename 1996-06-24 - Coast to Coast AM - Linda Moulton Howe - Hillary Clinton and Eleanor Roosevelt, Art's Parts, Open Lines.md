@@ -998,31 +998,31 @@ All right. Thank you very much. Well, that's as good a way to perhaps influence 
 
 Do you think that works? Sticking pins in a doll. If it did, I'd probably be writhing in pain all the time. Wildcard line, you're on the air. Hello.
 
-[01:08:30] Caller 16:  
+[01:08:30] Caller 16 (Rittmeister Gerhard):  
 Well, I wanted the Antichrist line, but I'll have to do with this.
 
 [01:08:34] Art Bell:  
 Ah, you'll have to make do. Yes.
 
-[01:08:37] Caller 16:  
-Rick Meister Gerhart, conservative in California.
+[01:08:37] Caller 16 (Rittmeister Gerhard):  
+Rittmeister Gerhard, conservative in California.
 
 [01:08:41] Art Bell:  
 Actually, any line you use could be called that.
 
-[01:08:43] Caller 16:  
+[01:08:43] Caller 16 (Rittmeister Gerhard):  
 Yes, and I, you know, it's not what I called about, but I will say since it has come up that the war on drugs is nothing less than a war on American civil liberties. Period.
 
 [01:08:57] Art Bell:  
 No, it's more than that. It is that. It is obviously a war on civil liberties, and they are going to suffer as we continue the war on drugs. But it is more than just a war on civil liberties.
 
-[01:09:08] Caller 16:  
+[01:09:08] Caller 16 (Rittmeister Gerhard):  
 The war on drugs must die because drugs are going to win. Now, I don't use anything. Well, see, I use caffeine. Now that's a drug. I use marijuana occasionally, but that's a beneficial herb. It's far from being an addictive drug.
 
 [01:09:23] Art Bell:  
 You use marijuana?
 
-[01:09:25] Caller 16:  
+[01:09:25] Caller 16 (Rittmeister Gerhard):  
 Yes, sir. Now I feel that you know, since we are no longer being eaten by lions and tigers and bears and other predators, that if people wish to commit suicide by using stupid things like heroin and cocaine, I feel that the human genetic pool is better served that these stupid people commit suicide.
 
 We would have far fewer liberals, for instance. But I know that Houston is online as I speak, so I'd like to send shout out to the so-called Christian identity types like Jeff in Houston who are listening. Jeff, you're a culturally confused white boy. On one hand, you badmouth Jews up, down, and sideways, but on the other hand, you buy lock, stock, and barrel the Bible, which is a book of Jewish mythology, and you worship this this phony YHWH, which is the god of the ancient Jews. Now that's sick.
@@ -1633,7 +1633,7 @@ Hello, Art.
 Yes.
 
 [01:36:16] Caller 30 (Jay):  
-Hi, this is Jay Con from North Bend, Tuesday.
+Hi, this is Jay calling from North Bend, Coos Bay.
 
 [01:36:19] Art Bell:  
 Hi, Jay.

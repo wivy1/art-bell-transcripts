@@ -772,7 +772,7 @@ I thought it was quite appropriate.
 He was in the doghouse. Yes, sir. Well, that's a very interesting story, but I think I shall not submit it. I thank you for telling it to us, but I'm not going to submit it to a panel. It is sort of, it's sort of subjective. In the doghouse, huh? All right. Well, these must be quality stories, now, people. Quality stories. Do you hear me? So when we come back, we'll make another stab at it. A couple of them were pretty good here. So far, the panel, panel's gone down in terrible flames. One, two, three in a row. We only submit the good ones to. These have got to be Rod Serling kind of strange stories, folks.
 
 [00:43:19] Art Bell:  
-What we're doing is playing truth or trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories,No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will, they will, they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
+What we're doing is playing truth or trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories, No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will, they will, they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
 
 [00:43:55] Caller 20 (Bill):  
 Bill.

@@ -230,7 +230,7 @@ No, I was going to say because I did I hitchhiked from Bakersfield. This was in 
 Oh, that's how I went too.
 
 [00:41:43] Caller 4:  
-[unintelligible], Truth or Consequences.
+Gila Bend, Truth or Consequences.
 
 [00:41:44] Art Bell:  
 Absolutely.

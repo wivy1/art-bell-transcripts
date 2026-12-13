@@ -355,7 +355,7 @@ Well, they're like everything else, subject to interpretation.
 Yeah, confusing.
 
 [00:31:21] Art Bell:  
-Yes, very confusing. Thank you very much for the call. Now, you can rate the chances of Earth being hit by a comet or asteroid or some other piece of space junk. How would you rate those chances against the occurrence of something violent on April nineteenth, Friday? You don't have to be Nostradamus to look at this coming Friday and know there could be trouble. I'm still. I'm getting these. In fact, I threw one away. I'm not even going to read it to you, from some militia, about just horrible, threatening stuff. And there's just a lot of nasty stuff going on out there right now, so it would not surprise me. I hope nothing happens, but I've got a feeling that is an important date and.It's beginning to feel a little bit like a living in Israel in this country. In Israel, people have to worry constantly about Katyusha rockets. They've got to worry about people who, you know, strap explosives to themselves and set it off-suicide bombers-and we're not far from that here. So, if something else occurs on April 19th, it's going to begin to mark this day as a day for terror in the U.S. East of the Rockies, you're on the air. Hi.
+Yes, very confusing. Thank you very much for the call. Now, you can rate the chances of Earth being hit by a comet or asteroid or some other piece of space junk. How would you rate those chances against the occurrence of something violent on April nineteenth, Friday? You don't have to be Nostradamus to look at this coming Friday and know there could be trouble. I'm still. I'm getting these. In fact, I threw one away. I'm not even going to read it to you, from some militia, about just horrible, threatening stuff. And there's just a lot of nasty stuff going on out there right now, so it would not surprise me. I hope nothing happens, but I've got a feeling that is an important date and. It's beginning to feel a little bit like a living in Israel in this country. In Israel, people have to worry constantly about Katyusha rockets. They've got to worry about people who, you know, strap explosives to themselves and set it off-suicide bombers-and we're not far from that here. So, if something else occurs on April 19th, it's going to begin to mark this day as a day for terror in the U.S. East of the Rockies, you're on the air. Hi.
 
 [00:32:51] Caller 6:  
 Yes. Hi, Art. I'm calling from Fort Wayne, Indiana.
@@ -690,7 +690,7 @@ I would say probably about two thirty.
 Two thirty in the morning. All right. so that was at the end of what occurred that night.
 
 [00:53:58] Caller 11 (Bugs):  
-Right. We didn't.We we didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
+Right. We didn't. We we didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
 
 [00:54:08] Art Bell:  
 Yeah, I wouldn't go in.
@@ -1849,7 +1849,7 @@ Yeah, yeah. I mean, you know, you can never tell. I mean, people might make up a
 Yeah, but he had a believability in his voice.
 
 [01:55:07] Art Bell:  
-Yeah. Thank you very much. I thought so too. And this is something that I would like to finally see settled. Wouldn't you? Or is it better not to know? I think there's very little choice now, legally and otherwise. I think this has to be followed on. But I will keep my word.Oh my! Problems we make for ourselves, eh? Incredible. So we will be in follow-up contact with the this Bigfoot organization in Oregon, one that has serious resources. They've got helicopters. They've got financing. They're very serious about what they do, and they've communicated with me now two or three times since the facts, and now no doubt up in Oregon. In fact, I would like to get through to them. I'd like to talk to this Bigfoot organization now, maybe even on the air. And the person who heads it knows my private number. If he wants to contact me here at the top of the hour, we'll get your reaction to it. And I don't even know if he's awake at this hour. I would hope that he would have been. Boy, I'll tell you. In the years I've done talk radio, there have been a number of times like this when I just I sort of walk into something and kaboom! All of a sudden, you've got a sort of a situation on your hands. East of the Rockies, you're on the air. Hello.
+Yeah. Thank you very much. I thought so too. And this is something that I would like to finally see settled. Wouldn't you? Or is it better not to know? I think there's very little choice now, legally and otherwise. I think this has to be followed on. But I will keep my word. Oh my! Problems we make for ourselves, eh? Incredible. So we will be in follow-up contact with the this Bigfoot organization in Oregon, one that has serious resources. They've got helicopters. They've got financing. They're very serious about what they do, and they've communicated with me now two or three times since the facts, and now no doubt up in Oregon. In fact, I would like to get through to them. I'd like to talk to this Bigfoot organization now, maybe even on the air. And the person who heads it knows my private number. If he wants to contact me here at the top of the hour, we'll get your reaction to it. And I don't even know if he's awake at this hour. I would hope that he would have been. Boy, I'll tell you. In the years I've done talk radio, there have been a number of times like this when I just I sort of walk into something and kaboom! All of a sudden, you've got a sort of a situation on your hands. East of the Rockies, you're on the air. Hello.
 
 [01:56:52] Caller 28 (Fred):  
 Art.
@@ -2368,7 +2368,7 @@ And you've heard those sounds made then?
 At various times.
 
 [02:30:52] Art Bell:  
-Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this.My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first time caller line, you're on the air. Hi.
+Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first time caller line, you're on the air. Hi.
 
 [02:31:53] Caller 37 (Pam):  
 Good morning.

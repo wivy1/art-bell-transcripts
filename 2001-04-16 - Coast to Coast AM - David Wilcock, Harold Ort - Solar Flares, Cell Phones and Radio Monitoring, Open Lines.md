@@ -728,7 +728,7 @@ And they can be heard, of course, sure. But you know, it is. It's extremely irri
 Well, I know that you stay on top of what's going on in the pirate radio community generally,
 
 [00:53:39] Harold Ort:  
-[unintelligible]
+Generally, yeah.
 
 [00:53:40] Art Bell:  
 Are there cell phone blockers that are beginning to show up underground yet?
