@@ -329,10 +329,10 @@ Thank you. Don't.
 [00:26:31] Caller 5 (Stan):  
 And my mother, after I moved into this house, they told me they heard voices. They heard a voice of a little boy, and he was always in the backyard saying, "Where's my grandpa?"
 
-Art Bell:  
+[00:26:41] Art Bell:  
 Mm-hmm.
 
-Caller 5 (Stan):  
+[00:26:41] Caller 5 (Stan):  
 And one night my mother was coming downstairs to check on me and my son, and she saw a little boy run across right in front of the stairs. She yelled for my father. My father came downstairs with a baseball bat, and nobody was there. Well, about three days after this, I recently put my son down for a nap, and I just got done doing laundry and I folded all his clothes. I went in there to put a load of laundry into my room, and all my- all his clothes was unfolded.
 
 And so about a week or so after that, my little brother was also living at the home at home with my parents at the time. And my son woke up, and I looked at the end of my bed, and I thought it was my little brother sitting at the end of my bed, and I asked him to go get me a bottle. And I just glanced back down at my son, and I looked back up, and
@@ -900,7 +900,7 @@ And I instantly - I mean, I was just terrified. I got up and I went to get anoth
 [00:52:18] Art Bell:  
 Oh, bad!
 
-Caller 11:  
+[00:52:19] Caller 11:  
 He had been within five feet of me, and the police came and they found his footprints all around my house. And I kept thinking, well, maybe it was just - maybe I was lucky.
 
 [00:52:28] Art Bell:  
@@ -1114,7 +1114,7 @@ We, you know, we looked around. We, you know, even for something, you know, a lo
 [01:02:41] Art Bell:  
 I'm sure it did. I'm sure it did, especially at sea, which is kind of an eerie thing anyway. Thank you very much for the call. It is a little eerie to be at sea. There's nothing around, or is there?
 
-Ross Mitchell:  
+[01:03:02] Ross Mitchell:  
 This is CBC.
 
 [01:03:04] Art Bell:  
@@ -1543,10 +1543,10 @@ Oh yes.
 [01:20:58] Caller 17 (Paul):  
 And well, in the summer of 1980, I had I was living with my parents, and they had me had a bed set up for me in the basement. I was sleeping late one morning, and I was having this dream that I was being strangled by like a witch or or a hag.
 
-Art Bell:  
+[01:21:22] Art Bell:  
 Uh-huh.
 
-Caller 17 (Paul):  
+[01:21:22] Caller 17 (Paul):  
 At least I thought it was a dream, and it was very real. And it was so scary that I literally reached up and I tried to push this whatever it was off of me.
 
 [01:21:38] Art Bell:  
@@ -3129,7 +3129,7 @@ Absolutely positively true. You swear on your bathwater, it's true.
 [02:34:50] Caller 34 (Jenny):  
 I swear on the cold bathwater.
 
-Art Bell:  
+[02:34:52] Art Bell:  
 Well, I don't know what I'd do in a case like that, but I'd probably do. I don't know if I'd sit there until the water got cold. I'd, I'd, but then again, I might. Were you just sort of frozen with fear?
 
 [02:35:05] Caller 34 (Jenny):  
@@ -3540,7 +3540,7 @@ Thank you, Art.
 [02:56:30] Art Bell:  
 Take care. Familiar? Do you know what a familiar is? Maybe you don't want to.
 
-Ross Mitchell:  
+[02:56:45] Ross Mitchell:  
 This is CBC.
 
 [02:56:48] Art Bell:  

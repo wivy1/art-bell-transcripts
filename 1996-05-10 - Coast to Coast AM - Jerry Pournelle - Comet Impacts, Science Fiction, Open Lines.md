@@ -44,16 +44,16 @@ Oh, that's very much better.
 All righty.
 
 [00:21:43] Art Bell:  
-Yes, much better. And Doctor, many years ago, your science fiction book, * Lucifer's Hammer*, was the first. It's what introduced me to science fiction. It's what got me going, and I've been a fan all these years.
+Yes, much better. And Doctor, many years ago, your science fiction book, *Lucifer's Hammer*, was the first. It's what introduced me to science fiction. It's what got me going, and I've been a fan all these years.
 
 [00:21:57] Jerry Pournelle:  
 Well, that's terrific.
 
 [00:21:58] Art Bell:  
-And it's just-I think it's one of the best works ever done on the subject. For those who haven't ever read it, it's a classic. And could you, would you give them a brief outline of the premise of * Lucifer's Hammer*?
+And it's just-I think it's one of the best works ever done on the subject. For those who haven't ever read it, it's a classic. And could you, would you give them a brief outline of the premise of *Lucifer's Hammer*?
 
 [00:22:13] Jerry Pournelle:  
-Well, * Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are.
+Well, *Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are.
 
 [00:22:42] Art Bell:  
 And
@@ -2872,37 +2872,37 @@ It is true that the Environmental Protection Agency has notified the Wyoming Hea
 [02:38:28] Art Bell:  
 All right, my friend. Thank you. There, you've got it, folks, and I I appreciate the input from Cheyenne. More and more that kind of thing these days. And there are a lot of people with suppressed immune systems who would be vulnerable. Maybe it's nature's way of sort of. Well, the old survival of the fittest, right?Boy. Cryptosporidium doesn't sound good at all, does it? West of the Rockies, you're on the air.
 
-[02:39:09] Caller (unidentified):  
+[02:39:09] Caller 48 (Jack):  
 Art.
 
 [02:39:10] Art Bell:  
 Yes.
 
-[02:39:10] Caller (unidentified):  
-Yes, I've enlisted Jack here in Vancouver, BC.
+[02:39:10] Caller 48 (Jack):  
+Yes, I've been lis- Jack here in Vancouver, BC.
 
 [02:39:13] Art Bell:  
 Yes, sir.
 
-[02:39:14] Unknown Speaker 23:  
+[02:39:14] Caller 48 (Jack):  
 I've been listening with interest all the Chupacabra discussion going down. I've just been thinking about different places it might have showed up in literature and history. And the first one I thought of was a book from somewhere in the middle eighteen hundreds. It's called The Son of Noah.
 
 [02:39:30] Art Bell:  
 Yes, sir.
 
-[02:39:30] Unknown Speaker 23:  
+[02:39:30] Caller 48 (Jack):  
 It would be an antediluvian fantasy involving the discovery of an advanced race who worship a pterodactyl-like creature.
 
 [02:39:39] Art Bell:  
 Maybe the Chupacabra, or something like it. Do you do if you were to have to hazard a guess about whether this is something old, something new, something that's come through? What do you think it is? Well,
 
-[02:39:54] Caller 48:  
+[02:39:54] Caller 48 (Jack):  
 Most likely would be that it had been warped out of some strange laboratory. I would think if it was if it was new. If it's something old, then then we're probably in trouble. And maybe the five foot egg is a super chupa egg. And
 
 [02:40:11] Art Bell:  
 A super chupa egg. Oh, sir.
 
-[02:40:14] Caller 48:  
+[02:40:14] Caller 48 (Jack):  
 Best I can do.
 
 [02:40:15] Art Bell:  

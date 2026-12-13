@@ -1203,7 +1203,7 @@ That was the original thinking, right? That when remember the internet was origi
 [02:09:05] Art Bell:  
 Wow.
 
-Michio Kaku:  
+[02:09:05] Michio Kaku:  
 So you know it was very depressing when I was first on the internet years and years ago, realizing that this was the doomsday telephone system. I was used to rebuild chemical factories and rebuild hospitals after World War II. It was the doomsday device. And then the Cold War ended, and all of a sudden the Pentagon and the National Science Foundation decided to simply let it loose. And that's why we have the internet. Is because the Soviet Union broke up. If the Soviet Union had not broken up, it would still be the top secret device for scientists to communicate with each other.
 
 [02:09:45] Art Bell:  
@@ -1583,7 +1583,7 @@ Question number two, happening almost at the same day as Election Day, November 
 [02:41:28] Art Bell:  
 All right, there they are. The first one is an obviously politically charged question. It might be noted here that though Gore, earlier in his political life, seemed very environmentally friendly, in the campaign, it hasn't been quite the same. And there are a lot of us who feel it won't make a whole lot of difference one way or the other. But he's right about what was said, and George Bush is an oil guy,
 
-Michio Kaku:  
+[02:41:58] Michio Kaku:  
 [unclear: unlike] me take it really quick. If you look at Al Gore's position, they are very close to Clinton's position, and Clinton, unfortunately, is for the Star Wars program. It took a conservative like Nixon to go to China, and it took a liberal like Clinton to give us Star Wars. Reagan could not push Star Wars on the American public, but Clinton is trying to do it. A Democrat, a Trojan horse, basically trying to give us the Star Wars program.
 
 [02:42:31] Art Bell:  
@@ -1606,10 +1606,10 @@ Sure.
 [02:43:32] Michio Kaku:  
 They go back 12 billion years into the past. But then the question is, what lies beyond the quasars? What lies beyond the quasars? Believe it or not, is the Big Bang. The Big Bang.
 
-Art Bell:  
+[02:43:44] Art Bell:  
 Okay.
 
-Michio Kaku:  
+[02:43:44] Michio Kaku:  
 The Big Bang. Okay. It lies beyond the quasars. Now you can't see it because your eyes are, you know, the eyes of an animal, basically the eyes of an ape, and we cannot see microwaves. Apes cannot, animals cannot see microwave radiation.
 
 [02:43:59] Art Bell:  
@@ -1898,7 +1898,7 @@ Mm-hmm.
 [03:05:46] Caller 4 (Gabriella):  
 And first question: Do you have a regular mail address for computer-deprived people that don't have computers?
 
-Michio Kaku:  
+[03:06:02] Michio Kaku:  
 Email? Well, you can write the City University of New York,
 
 [03:06:13] Caller 4 (Gabriella):  

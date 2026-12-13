@@ -868,7 +868,7 @@ Let me just make two quick comments. Number one on each of the speakers that hav
 [01:52:41] Art Bell:  
 That's right.
 
-Peter Gersten:  
+[01:52:42] Peter Gersten:  
 He can put together some organization with investigation, with PR, with technology, to find out what's going on.
 
 [01:52:48] Art Bell:  

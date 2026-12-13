@@ -58,7 +58,7 @@ Just there, here. I think you need to look further south. See those two bright s
 [00:08:46] Unknown Speaker 2:  
 Oh yeah. They are not, man.
 
-Unknown Speaker 3:  
+[00:08:47] Unknown Speaker 3:  
 Holy shit!
 
 [00:08:47] Unknown Speaker 2:  
@@ -70,7 +70,7 @@ Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
 [00:09:00] Linda Moulton Howe:  
 It cannot be one thing, can it? Brent Cader, retired TV broadcast engineer from Clarksville, Arkansas.
 
-Brent Cader:  
+[00:09:10] Brent Cader:  
 And what I saw when I finally did see them were three lights in a triangle formation, very high, very high up in the stars. Seemingly, all three lights seem to stop almost directly overhead.
 
 [00:09:31] Linda Moulton Howe:  
@@ -128,7 +128,7 @@ There are NASA satellites called clusters launched in July 2000 to study the mag
 [00:14:00] Melvin Goldstein:  
 Then we pulled up the orbit here, and starting on day 104, which is April 14th, and running through day 105, which is the 15th, spacecraft are predominantly in the day side of the Earth, and throughout the entire day, one hundred four till the beginning of April 15th, they're out in front of the Earth on the day side, and it isn't until very late in the day on the fifteenth, which is Monday, that they actually go into the night side of the Earth. So it doesn't seem plausible.
 
-Linda Moulton Howe:  
+[00:14:40] Linda Moulton Howe:  
 So they could not the cluster two satellites could not explain that sighting on Sunday of April 14th.
 
 [00:14:48] Melvin Goldstein:  
@@ -233,115 +233,115 @@ When we come back, Art, we'll go back and back further and further in time.
 [00:23:08] Art Bell:  
 Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. Been a lot of changes. Zahi Hawass is now exalted with a new title. I think John Linda probably will have that. We'll be right back. Time caller line, you're on the air. Hello.
 
-[00:24:01] Unknown Speaker 4:  
+[00:24:01] Caller 1:  
 How are you?
 
 [00:24:02] Art Bell:  
 I'm all right. How old are you?
 
-[00:24:04] Unknown Speaker 4:  
+[00:24:04] Caller 1:  
 13.
 
 [00:24:05] Art Bell:  
 Thirteen. Since you've gotten through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[00:24:15] Unknown Speaker 4:  
+[00:24:15] Caller 1:  
 I'll get a really high allowance.
 
 [00:24:17] Art Bell:  
 Like how big?
 
-[00:24:19] Unknown Speaker 4:  
+[00:24:19] Caller 1:  
 $50 each week.
 
 [00:24:21] Art Bell:  
 $50 a week?
 
-[00:24:23] Unknown Speaker 4:  
+[00:24:23] Caller 1:  
 Yeah. I do so much around here.
 
 [00:24:26] Art Bell:  
 Oh, what do you presently get?
 
-[00:24:28] Unknown Speaker 4:  
+[00:24:28] Caller 1:  
 $5.
 
 [00:24:29] Art Bell:  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[00:24:34] Unknown Speaker 4:  
+[00:24:34] Caller 1:  
 Yeah.
 
 [00:24:34] Art Bell:  
 But what would you be willing to do for that?
 
-[00:24:36] Unknown Speaker 4:  
+[00:24:36] Caller 1:  
 Do laundry, do the dishes, clean the living room, my brothers and sisters' bedrooms.
 
 [00:24:42] Art Bell:  
 That's pretty heavy.
 
-[00:24:43] Unknown Speaker 4:  
+[00:24:43] Caller 1:  
 Yeah.
 
 [00:24:44] Art Bell:  
 Tell your parents, Art said ten times.
 
-[00:24:45] Unknown Speaker 4:  
+[00:24:45] Caller 1:  
 Okay.
 
 [00:24:47] Art Bell:  
 All right.
 
-[00:24:48] Unknown Speaker 4:  
+[00:24:48] Caller 1:  
 Thank you.
 
 [00:24:48] Art Bell:  
 Nice. I'll see you later. I would look for lightning to strike before you get it, but you can ask. A West of the Rockies, you're on the air. Are you going to speak?
 
-[00:25:02] Deborah:  
+[00:25:02] Caller 2 (Deborah):  
 Art?
 
 [00:25:02] Art Bell:  
 Yes.
 
-[00:25:03] Deborah:  
+[00:25:03] Caller 2 (Deborah):  
 This is Deborah in Missoula, Montana.
 
 [00:25:05] Art Bell:  
 How you doing?
 
-[00:25:05] Deborah:  
+[00:25:05] Caller 2 (Deborah):  
 Very good, and I am a satanic feminist.
 
 [00:25:09] Art Bell:  
 A satanic feminist?
 
-[00:25:11] Deborah:  
+[00:25:11] Caller 2 (Deborah):  
 Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was the first satanic feminist. I mean, she starts out as a simple country girl tending a garden.
 
 [00:25:20] Art Bell:  
 Yes.
 
-[00:25:20] Deborah:  
+[00:25:20] Caller 2 (Deborah):  
 Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
 [00:25:31] Art Bell:  
 Well, it was obvious that it was her.
 
-[00:25:33] Deborah:  
+[00:25:33] Caller 2 (Deborah):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
 [00:25:41] Art Bell:  
 You're saying it's for real, huh?
 
-[00:25:42] Deborah:  
+[00:25:42] Caller 2 (Deborah):  
 Well, of course it's for real. Why would I want to lie about something like this?
 
 [00:25:46] Art Bell:  
 Because you're satanic.
 
-[00:25:47] Deborah:  
+[00:25:47] Caller 2 (Deborah):  
 That's right.
 
 [00:25:48] Art Bell:  
@@ -353,31 +353,31 @@ Coast to Coast AM with Art Bell. Anyone for a dentist?
 [00:26:03] Art Bell:  
 East of the Rockies, you're on the air.
 
-[00:26:05] Unknown Speaker 6:  
+[00:26:05] Caller 3:  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
 [00:26:13] Art Bell:  
 Oh.
 
-[00:26:13] Unknown Speaker 6:  
+[00:26:13] Caller 3:  
 And there are many, many crowns with a little Art Bell twist on them.
 
 [00:26:19] Art Bell:  
 Are you serious?
 
-[00:26:20] Unknown Speaker 6:  
+[00:26:20] Caller 3:  
 Yeah, I weave little A's and B's into the anatomy.
 
 [00:26:26] Art Bell:  
 So there are people walking around with my initials in their anatomy and their crown of bridge, yeah. How many of these things do you?
 
-[00:26:35] Unknown Speaker 6:  
+[00:26:35] Caller 3:  
 Oh, I've done thousands.
 
 [00:26:39] Art Bell:  
 That's the best yet. All right, I appreciate it, sir.
 
-[00:26:43] Unknown Speaker 6:  
+[00:26:43] Caller 3:  
 All right, thanks, Art.
 
 [00:26:45] Art Bell:  
@@ -671,29 +671,26 @@ Weather control, the Indiana Hum, Planet X, Earth changes, underground cities, h
 
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
-[00:52:57] Unknown Speaker 7:  
+[00:52:57] Caller 4:  
 I'm with the society, but it's not the Masons. It's an offshoot called the Mystical Order of the Dequodgerble.
 
 [00:53:05] Art Bell:  
 And you lying sucker! The Mystical Order of the Dequodgerble, my eye! I don't believe it for a second.
 
-[00:53:13] Unknown Speaker 7:  
+[00:53:13] Caller 4:  
 Oh really?
 
 [00:53:14] Art Bell:  
 Declawed gerbil. Declawed gerbil. There's no such thing.
 
-Unknown Speaker 7:  
+[00:53:18] Caller 4:  
 Oh yeah, we. It's a rigorous process to get in.
 
 [00:53:22] Art Bell:  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye, you're out of here. This quarter, the declawed gerbil, my butt. That I should
 
-[00:53:59] Unknown Speaker 8:  
-Network News.
-
-[00:54:01] Jason Walker:  
-I'm Jason Walker. The Justice Department coming down on airport workers who have allegedly used false documents to gain access to secure areas. We have more on that story from USA's Connie Lawn.
+[00:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. The Justice Department coming down on airport workers who have allegedly used false documents to gain access to secure areas. We have more on that story from USA's Connie Lawn.
 
 [00:54:17] Connie Lawn:  
 Ninety-four workers at the two airports closest to Washington D.C. Have been arrested and charged with obtaining fraudulent airport security badges. Attorney General John Ashcroft said the action at Reagan National Airport and Dulles Airport is part of an ongoing investigation to ensure that people who have access to secure areas are worthy of the trust granted to them by the public. It is not known whether those arrested were terrorists or were illegal aliens looking for work, Connie Lawn, USA Radio News in Virginia.
@@ -723,11 +720,8 @@ Ohio Congressman James Traficant was convicted April 11th of taking bribes and k
 [00:58:43] Jason Walker:  
 Another losing day on Wall Street Tuesday. The Dow was off 47 points. Active trading on the tech side. The Nasdaq fell 28 points. Jason Walker with news on the USA Radio Network.
 
-[00:58:56] Art Bell:  
-Call
-
-[00:59:02] Art Bell:  
-right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55
+[00:59:01] Art Bell:  
+Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55
 
 [01:00:44] Ross Mitchell:  
 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-27-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -861,13 +855,13 @@ Yeah, it sounds like a woman screaming, but real loud. If you can picture amplif
 [01:16:37] Art Bell:  
 All right, that that's the first cut, and that's about the Jersey Devil, and this one too, Laura Luder, I believe it is, followed by a couple of authors on the Jersey Devil.
 
-Laura Luder:  
+[01:16:48] Laura Luder:  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
 
-Unknown Speaker 10:  
+[01:17:05] Unknown Speaker 10:  
 The Jersey Devil has been called the official state demon of the state of New Jersey. All states have state birds, butterflies, fish, but New Jersey is the only one with a demon.
 
-Unknown Speaker 11:  
+[01:17:16] Unknown Speaker 11:  
 The Jersey Devil has a number of forms. Quite a few monsters just have maybe one form that they're known for, but the Jersey Devil has been anything from a demonic type of shape. One of its most common features, kind of gargoyle looking, with a horse-like head, bat wings. Put that all together, it makes it a kind of a different, unexplained monster.
 
 [01:17:38] Art Bell:  
@@ -876,7 +870,7 @@ And then finally, on the scream of the Jersey Devil.
 [01:17:43] Unknown Speaker 12:  
 Yeah, we're all in. Yeah, I'm good. All right, let's keep going. Mary, Lori, hear something?
 
-Unknown Speaker 13:  
+[01:17:51] Unknown Speaker 13:  
 Yeah, I do.
 
 [01:17:53] Unknown Speaker 14:  
@@ -947,26 +941,26 @@ Right here on Earth, right now. All right, hold on, I'm Art Bell, and we have wi
 
 You are on the air on the international line. Where are you calling from, please?
 
-[01:24:02] Unknown Speaker 15:  
-Vancouver, Scotland.
+[01:24:02] Caller 5:  
+Renfrew, Scotland.
 
 [01:24:03] Art Bell:  
 You are the first caller from Scotland. Where are you, please?
 
-[01:24:06] Unknown Speaker 16:  
+[01:24:06] Caller 6:  
 I'm in Madrid, Spain.
 
 [01:24:07] Art Bell:  
 In Madrid, Spain. On the international line, you're on the air. Hello.
 
-[01:24:10] Maria:  
-Maria from South Africa, Cape Town.
+[01:24:10] Caller 7 (Mario):  
+Mario from South Africa, Cape Town.
 
 [01:24:12] Art Bell:  
 On the international line, you're on the air. Where are you, please?
 
-[01:24:14] Unknown Speaker 17:  
-I'm from Norway.
+[01:24:14] Caller 8:  
+Oslo, Norway.
 
 [01:24:15] Art Bell:  
 Coast to Coast AM with Art Bell.
@@ -974,79 +968,79 @@ Coast to Coast AM with Art Bell.
 [01:24:18] Unknown Speaker 18:  
 Coast to Coast and worldwide.
 
-[01:25:27] Kayla:  
-Hi, this is Kayla. I'd like you about the shadow people I've seen.
+[01:25:27] Caller 9 (Kayla):  
+Hi, this is Kayla. I'd like to tell you about the shadow people I've seen.
 
 [01:25:33] Art Bell:  
 You've seen them?
 
-[01:25:33] Kayla:  
+[01:25:33] Caller 9 (Kayla):  
 Yes, I looked over to the hall, the hallway, the entrance to the hallway, and I saw these figures standing there. I mean, they were shadows, like black shadows of figures of people.
 
 [01:25:44] Art Bell:  
 That's right. Yes. You looked at them. Was there any sign that they knew you were seeing them?
 
-[01:25:51] Kayla:  
+[01:25:51] Caller 9 (Kayla):  
 I got up and I went in my grandma's room and I could not sleep there anymore.
 
 [01:25:59] Art Bell:  
 You've got your radio on, don't you? Turn your radio off.
 
-[01:26:03] Unknown Speaker 19:  
-Is this Harp?
+[01:26:03] Caller 10:  
+Is this Art?
 
-Art Bell:  
+[01:26:05] Art Bell:  
 Yes, it is. Extinguish your radio, please.
 
-[01:26:08] Unknown Speaker 19:  
+[01:26:08] Caller 10:  
 Okay, just a second.
 
 [01:26:08] Art Bell:  
 Yes, turn your radio off.
 
-[01:26:09] Unknown Speaker 19:  
+[01:26:09] Caller 11:  
 Who's this?
 
 [01:26:11] Art Bell:  
 What's your best guess?
 
-[01:26:12] Unknown Speaker 19:  
+[01:26:12] Caller 11:  
 Are you Art Bell?
 
 [01:26:13] Art Bell:  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[01:26:21] Unknown Speaker 20:  
+[01:26:21] Caller 12:  
 Hi.
 
 [01:26:21] Art Bell:  
 Hello.
 
-[01:26:23] Unknown Speaker 20:  
+[01:26:23] Caller 12:  
 Who am I calling?
 
 [01:26:23] Art Bell:  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[01:26:28] Unknown Speaker 20:  
+[01:26:28] Caller 12:  
 I'm trying to reach Art Bell.
 
 [01:26:29] Art Bell:  
 Uh huh. Who do you think you've reached?
 
-[01:26:32] Unknown Speaker 20:  
+[01:26:32] Caller 12:  
 Oh, I have no idea.
 
 [01:26:35] Art Bell:  
 Well, you wanted what kind of pizza?
 
-[01:26:36] Unknown Speaker 20:  
+[01:26:36] Caller 12:  
 Oh, I don't want any pizza.
 
 [01:26:39] Art Bell:  
 No. You did order one, anchovies, right?
 
-[01:26:43] Unknown Speaker 20:  
+[01:26:43] Caller 12:  
 No, no anchovies. I can't stand anchovies.
 
 [01:26:46] Unknown Speaker 21:  
@@ -1055,7 +1049,7 @@ Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're
 [01:26:52] Art Bell:  
 Are you sure you're canceling this order then?
 
-[01:26:57] Unknown Speaker 20:  
+[01:26:57] Caller 12:  
 No pizza.
 
 [01:26:57] Art Bell:  
@@ -1118,10 +1112,10 @@ So
 [01:37:41] Art Bell:  
 In other words, hence the name phantom, huh?
 
-Peter von Puttkamer:  
+[01:37:45] Peter von Puttkamer:  
 Yes.
 
-Art Bell:  
+[01:37:45] Art Bell:  
 Okay. Here's a police officer in the United Kingdom, whose name is a police constable Dave Toon.
 
 [01:37:54] Dave Toon:  
@@ -1188,7 +1182,7 @@ Okay, let's move back one more time to the actual eyewitness accounts.
 [01:45:21] Unknown Speaker 22:  
 And one night, we could hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
-Art Bell:  
+[01:45:41] Art Bell:  
 That goes along with all these reports we had. I mean, we on the job examining these creatures, and this is not somebody's imagination. Something was definitely poking two holes in the neck, and by the way, I might add a very weird way in drawing every bit of blood out. And then there's this other thing, this weird thing about the cadborosaurus, and that's that it's kind of like it came, it traveled, it killed, and then it went away. It went away, and who knows if it's going to be back? But we haven't had reports now for a while. Or are you getting reports?
 
 [01:46:20] Peter von Puttkamer:  
@@ -1253,80 +1247,75 @@ Based on all of the eyewitness.
 [01:51:15] Art Bell:  
 All right, hold that thought. We're at the top of the hour. Hold that thought, and we'll be right back. I'm Art Bell, and we have with us tonight a monster hunter, Peter von Puttkamer. Stay right where you are.
 
-Right
-
-[01:51:53] Art Bell:  
-now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
+[01:51:51] Art Bell:  
+Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 First time caller line, you're on the air.
 
 Hello.
 
-[01:52:50] Unknown Speaker 4:  
+[01:52:50] Caller 1:  
 How are you?
 
 [01:52:50] Art Bell:  
 I'm all right. How old are you?
 
-Unknown Speaker 4:  
+[01:52:53] Caller 1:  
 Thirteen.
 
 [01:52:53] Art Bell:  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[01:53:03] Unknown Speaker 4:  
+[01:53:03] Caller 1:  
 I'll get a really high allowance.
 
 [01:53:06] Art Bell:  
 Like how big?
 
-[01:53:08] Unknown Speaker 4:  
+[01:53:08] Caller 1:  
 $50 each week.
 
 [01:53:10] Art Bell:  
 $50 a week?
 
-[01:53:11] Unknown Speaker 4:  
+[01:53:11] Caller 1:  
 Yeah, I do so much around here.
 
 [01:53:14] Art Bell:  
 Oh, what do you presently get?
 
-[01:53:15] Unknown Speaker 4:  
+[01:53:15] Caller 1:  
 Five dollars.
 
 [01:53:17] Art Bell:  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[01:53:22] Unknown Speaker 4:  
+[01:53:22] Caller 1:  
 Yeah.
 
 [01:53:23] Art Bell:  
 What would you be willing to do for that?
 
-[01:53:24] Unknown Speaker 4:  
+[01:53:24] Caller 1:  
 Do laundry, do the dishes, clean the living room, my brothers and sisters' bedroom.
 
 [01:53:30] Art Bell:  
 That's pretty heavy. Tell your parents, Art said ten times.
 
-[01:53:36] Unknown Speaker 4:  
+[01:53:36] Caller 1:  
 Okay.
 
 [01:53:36] Art Bell:  
 All right.
 
-[01:53:36] Unknown Speaker 4:  
+[01:53:36] Caller 1:  
 Thank you.
 
 [01:53:37] Art Bell:  
 Bye. I'll see you later. I would look for lightning to strike before you get it, but you can ask.
 
-[01:53:59] Unknown Speaker 8:  
-Network News.
-
-[01:54:00] Jason Walker:  
-I'm Jason Walker. No word on the cause of that head-on collision between a commuter train and a freight south of Los Angeles that killed two people. Richard Santiago has the latest.
+[01:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. No word on the cause of that head-on collision between a commuter train and a freight south of Los Angeles that killed two people. Richard Santiago has the latest.
 
 [01:54:15] Richard Santiago:  
 MetroLink Sharon Gavin says they are not responsible for coordinating what trains go through this area.
@@ -1437,7 +1426,7 @@ Well, it's this is a great monster. A
 [02:10:27] Art Bell:  
 Great monster.
 
-Peter von Puttkamer:  
+[02:10:28] Peter von Puttkamer:  
 This is a great monster. This is one I am quite certain exists I think there's really something going on here for one thing if you haven't seen the photograph we've got one on our website monsterhunters.com but it's basically I think the best cryptozoological image that I've ever seen short of maybe that famous Patterson film from Sasquatch days back in 1967 I mean this is there isn't this is better than any image that was ever taken of Loch Ness or any other lake monster there's a picture of a juvenile version of one of these creatures that's been pulled from the belly of a sperm whale and it was propped up on the dock and I was taken by a first aid officer. This is at a whaling station in northern British Columbia, 1937, and these pictures were taken of it.
 
 [02:11:26] Art Bell:  
@@ -1585,109 +1574,109 @@ We'll be right back.
 
 Time caller line, you're on the air. Hello.
 
-[02:24:03] Unknown Speaker 4:  
+[02:24:03] Caller 1:  
 How are you?
 
 [02:24:04] Art Bell:  
 I'm all right. How old are you?
 
-[02:24:07] Unknown Speaker 4:  
+[02:24:07] Caller 1:  
 Thirteen.
 
 [02:24:07] Art Bell:  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[02:24:17] Unknown Speaker 4:  
+[02:24:17] Caller 1:  
 I'll get a really high allowance.
 
 [02:24:19] Art Bell:  
 Like how big?
 
-[02:24:22] Unknown Speaker 4:  
+[02:24:22] Caller 1:  
 $50 each week.
 
 [02:24:23] Art Bell:  
 $50 a week?
 
-[02:24:25] Unknown Speaker 4:  
+[02:24:25] Caller 1:  
 Yeah. I do so much around here.
 
 [02:24:28] Art Bell:  
 Oh, what do you presently get?
 
-[02:24:30] Unknown Speaker 4:  
+[02:24:30] Caller 1:  
 $5.
 
 [02:24:31] Art Bell:  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[02:24:36] Unknown Speaker 4:  
+[02:24:36] Caller 1:  
 Yeah.
 
 [02:24:36] Art Bell:  
 But what would you be willing to do for that?
 
-[02:24:38] Unknown Speaker 4:  
+[02:24:38] Caller 1:  
 Do laundry, do the dishes, clean the living room, my brother's and sister's bedroom.
 
 [02:24:44] Art Bell:  
 That's pretty heavy. Tell your parents, Art said ten times.
 
-[02:24:49] Unknown Speaker 4:  
+[02:24:49] Caller 1:  
 Okay.
 
 [02:24:49] Art Bell:  
 All right.
 
-[02:24:50] Unknown Speaker 4:  
+[02:24:50] Caller 1:  
 Thank you.
 
 [02:24:50] Art Bell:  
 Bye. I'll see you later. I would look for lightning to strike before you get it, but you can ask. A west of the Rockies, you are on the air. Are you going to speak?
 
-[02:25:04] Deborah:  
+[02:25:04] Caller 2 (Deborah):  
 Art?
 
 [02:25:04] Art Bell:  
 Yes.
 
-[02:25:05] Deborah:  
+[02:25:05] Caller 2 (Deborah):  
 This is Deborah in Missoula, Montana.
 
 [02:25:07] Art Bell:  
 How you doing?
 
-[02:25:08] Deborah:  
+[02:25:08] Caller 2 (Deborah):  
 Very good, and I am a satanic feminist.
 
 [02:25:12] Art Bell:  
 A satanic feminist?
 
-[02:25:13] Deborah:  
+[02:25:13] Caller 2 (Deborah):  
 Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was the first satanic feminist. I mean, she starts out as a simple country girl tending a garden.
 
 [02:25:22] Art Bell:  
 Yes.
 
-[02:25:22] Deborah:  
+[02:25:22] Caller 2 (Deborah):  
 Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
 [02:25:33] Art Bell:  
 Well, it was obvious that it was her.
 
-[02:25:35] Deborah:  
+[02:25:35] Caller 2 (Deborah):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
 [02:25:43] Art Bell:  
 You're saying this for real, huh?
 
-[02:25:44] Deborah:  
+[02:25:44] Caller 2 (Deborah):  
 Well, of course it's for real. Why would I want to lie about something like this?
 
 [02:25:47] Art Bell:  
 Because you're satanic.
 
-Deborah:  
+[02:25:49] Caller 2 (Deborah):  
 That's right.
 
 [02:25:50] Art Bell:  
@@ -1699,37 +1688,37 @@ Coast to Coast AM with Art Bell. Anyone for a dentist?
 [02:26:06] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:26:07] Unknown Speaker 6:  
+[02:26:07] Caller 3:  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
 [02:26:14] Art Bell:  
 Oh.
 
-[02:26:15] Unknown Speaker 6:  
+[02:26:15] Caller 3:  
 And there are many, many crowns with a little Art Bell twist on them.
 
 [02:26:20] Art Bell:  
 Are you serious?
 
-[02:26:22] Unknown Speaker 6:  
+[02:26:22] Caller 3:  
 Yeah, I weave little A's and B's into the anatomy.
 
 [02:26:28] Art Bell:  
 So there are people walking around with my initials in their anatomy and their crown of bridge.
 
-[02:26:34] Unknown Speaker 6:  
+[02:26:34] Caller 3:  
 Yeah.
 
 [02:26:34] Art Bell:  
 How many of these things do you?
 
-[02:26:37] Unknown Speaker 6:  
+[02:26:37] Caller 3:  
 Oh, I've done thousands.
 
 [02:26:42] Art Bell:  
 That's the best yet. All right, I appreciate it, sir.
 
-[02:26:45] Unknown Speaker 6:  
+[02:26:45] Caller 3:  
 All right, thanks, sir.
 
 [02:26:46] Art Bell:  
@@ -1738,7 +1727,7 @@ Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. Eve
 [02:27:04] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of- The number to subscribe is 1-888-727-5505 or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-7 two seven five five.
 
-Ross Mitchell:  
+[02:28:53] Ross Mitchell:  
 825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:29:34] Art Bell:  
@@ -1947,7 +1936,7 @@ Actually, it tasted like prawn. That's the interesting part. They're big crabs, 
 [02:46:03] Art Bell:  
 How do you talk yourself into going? You know, into a mile deep into a cave. How do you do that?
 
-Peter von Puttkamer:  
+[02:46:11] Peter von Puttkamer:  
 I had a true fear factor moment there actually as I was descending down, especially because they told us it was going to be a walk in the park and you know it says oh yeah you just walk straight in it's you know easy you know and you go in and I'm looking at chasm in the ground that is as wide as my shoulders, and we're basically going down this corkscrew tunnel, you know, where you're basically stooped over and your head is grazing the ceiling.
 
 [02:46:42] Art Bell:  
@@ -2024,56 +2013,53 @@ Now to reserve your copy of the April issue of the one and only After Dark newsl
 
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
 
-[02:52:54] Unknown Speaker 27:  
+[02:52:54] Caller 13:  
 Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [02:53:00] Art Bell:  
 People, they don't think about these things, but yeah, you could go out and buy a coffin and just sort of try to get used to it.
 
-[02:53:05] Unknown Speaker 27:  
+[02:53:05] Caller 13:  
 Sleeping.
 
 [02:53:06] Art Bell:  
 Oh, that's right. You know, spend a little recreational time in your coffin.
 
-[02:53:10] Unknown Speaker 27:  
+[02:53:10] Caller 13:  
 Put the door down.
 
 [02:53:10] Art Bell:  
 You know, when you have the urge. Every now.
 
-Unknown Speaker 27:  
+[02:53:12] Caller 13:  
 Yeah, but see, I want sound in there.
 
 [02:53:14] Art Bell:  
 Coffins are generally quiet.
 
-[02:53:16] Unknown Speaker 27:  
+[02:53:16] Caller 13:  
 Well, but that doesn't go together, so I decided to be cremated instead because it's too quiet.
 
 [02:53:22] Art Bell:  
 Well, there's a kind of sound with cremation too.
 
-[02:53:24] Unknown Speaker 27:  
+[02:53:24] Caller 13:  
 You mean like the sizzle,
 
 [02:53:26] Art Bell:  
 Like the frying? Like
 
-[02:53:27] Unknown Speaker 27:  
+[02:53:27] Caller 13:  
 Listen. I don't know if I like that sound.
 
 [02:53:34] Art Bell:  
 Well, well, you'll find out. I guess it'll last.
 
-[02:53:38] Unknown Speaker 27:  
+[02:53:38] Caller 13:  
 Look, you know how they cook you for several hours. I might get used to it
 
-Unknown Speaker 8:  
-Network News.
-
-[02:54:00] Jason Walker:  
-I'm Jason Walker. Nearly 100 airport workers in Washington have been arrested, charged with falsifying security applications. Attorney General John Ashcroft.
+[02:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. Nearly 100 airport workers in Washington have been arrested, charged with falsifying security applications. Attorney General John Ashcroft.
 
 [02:54:14] John Ashcroft:  
 Our response has been to weave a web of terrorism prevention that brings together all agencies of justice at every level of government. There will be zero tolerance of security breaches at our nation's airports.
@@ -2208,31 +2194,31 @@ Oh, there's a documentary being made as we speak about this cloning, and it's an
 [03:13:52] Art Bell:  
 All right. Look, we're going to go and take some phone calls now, and let's see what's out there. But that one, I'm not so sure of at all. First time caller line, you're on the air with Peter. Hello.
 
-[03:14:03] Caller 1:  
+[03:14:03] Caller 14:  
 Hello.
 
 [03:14:03] Art Bell:  
 Hi, Art.
 
-[03:14:04] Caller 1:  
+[03:14:04] Caller 14:  
 Hello, Art. Hi, Peter.
 
 [03:14:05] Peter von Puttkamer:  
 Hi there.
 
-[03:14:06] Caller 1:  
+[03:14:06] Caller 14:  
 I've been listening to Art Show for a long time, and that gives me the opportunity to hear different sounds that are emitted by different creatures.
 
 [03:14:15] Art Bell:  
 Yes,
 
-[03:14:16] Caller 1:  
+[03:14:16] Caller 14:  
 And connecting the dot, it seems to me, and I have that question: How do you? What do you think about it? Is that to me, some of these creatures are definitely genetically engineered by aliens, and I say this because of the metallic and machine quality, like of the scream or the sounds they make, and also the energy they have, and you know, in opposition with real Earth monsters that I know exist too, who you can feel have a natural quality to them of the Earth. I don't know how to explain this very well, but
 
 [03:14:54] Art Bell:  
 No, I think you're doing very well. In other words, you're saying that the sound that some of these monsters make is not one of native Earth.
 
-[03:15:03] Caller 1:  
+[03:15:03] Caller 14:  
 No.
 
 [03:15:03] Art Bell:  
@@ -2274,25 +2260,25 @@ Yeah, well, that was certainly one of the theories.
 [03:16:18] Art Bell:  
 Wildcard line, you're on the air with Peter. Good morning.
 
-[03:16:23] Caller 2 (Scott):  
+[03:16:23] Caller 15 (Scott):  
 Good morning, gentlemen.
 
 [03:16:24] Art Bell:  
 Hi,
 
-[03:16:25] Caller 2 (Scott):  
+[03:16:25] Caller 15 (Scott):  
 Scott from your San Francisco.
 
 [03:16:26] Art Bell:  
 Yes, sir.
 
-[03:16:27] Caller 2 (Scott):  
+[03:16:27] Caller 15 (Scott):  
 Back in the '50s when I several of the bull sessions that we were involved in. We had this Texan there, and he was telling us all these fantastic stories, including some about pterodactyls down the Big Bend area. And I kind of passed them off and filed them for future reference, laughingly, until a couple of the people who were related to exozoology on your show happened to mention Texas sightings of pterodactyls.
 
 [03:17:02] Art Bell:  
 Yes.
 
-[03:17:06] Caller 2 (Scott):  
+[03:17:06] Caller 15 (Scott):  
 Ah, I'll grant you, there's an awful lot about places we don't know, and even here in the San Francisco Bay Area, I know for doggone sure there are places in Santa Cruz Mountains where a man has never put his foot.
 
 [03:17:18] Art Bell:  
@@ -2310,7 +2296,7 @@ My wife,
 [03:18:18] Art Bell:  
 Or assistant, or some female.
 
-Peter von Puttkamer:  
+[03:18:19] Peter von Puttkamer:  
 Well, she could get on the line if you like.
 
 [03:18:22] Art Bell:  
@@ -2352,25 +2338,25 @@ Okay.
 [03:19:07] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter von Puttkamer. Hi.
 
-[03:19:13] Caller 3:  
+[03:19:13] Caller 16:  
 Good morning, Art.
 
 [03:19:14] Art Bell:  
 Good morning, sir.
 
-[03:19:15] Caller 3:  
+[03:19:15] Caller 16:  
 Good morning, Peter.
 
 [03:19:16] Art Bell:  
 Where are you?
 
-[03:19:18] Caller 3:  
+[03:19:18] Caller 16:  
 I'm in Denver.
 
-Art Bell:  
+[03:19:19] Art Bell:  
 Denver, okay.
 
-[03:19:20] Caller 3:  
+[03:19:20] Caller 16:  
 My question for Peter is this: Have you ever run across a claim of someone who has had an encounter with Bigfoot of having speaking to it, or having any type of conversation, or it was just sightings.
 
 [03:19:38] Peter von Puttkamer:  
@@ -2409,25 +2395,25 @@ Okay.
 [03:20:38] Art Bell:  
 They're astounding. So, you know, I West of the Rockies, you're on the air with Peter. Good morning.
 
-[03:20:44] Caller 4:  
+[03:20:44] Caller 17:  
 Hello, Art. Hello.
 
 [03:20:46] Art Bell:  
 Where are you, sir?
 
-[03:20:46] Caller 4:  
+[03:20:46] Caller 17:  
 I'm in Tucson.
 
 [03:20:48] Art Bell:  
 Okay.
 
-[03:20:48] Caller 4:  
+[03:20:48] Caller 17:  
 Yeah, reference Sasquatch and chupacabra.
 
 [03:20:54] Art Bell:  
 Chupacabra, yes.
 
-[03:20:54] Caller 4:  
+[03:20:54] Caller 17:  
 Chupacabra. I have a comment, maybe a question. Where is sasquatch, I believe, is a primate who has learned to use the underground for his survival. And chupacabra, I believe, is an animal from the underground worlds who has learned to use the surface for maybe some of his survival reference food.
 
 Yeah. That's a comment. And the question is, has chupacabra been described as reptilian at all? Thinking of the draconian races.
@@ -2489,7 +2475,7 @@ Art and special guest George Carlin.
 [03:24:03] George Carlin:  
 I love an earthquake. I love a bigger earthquake. They're never as big as I'd like. No, we need a twenty-five. Do I think of it as an amusement park ride, Art? It really, I mean, it's such a wonderful thing to realize you have absolutely no control.
 
-Art Bell:  
+[03:24:20] Art Bell:  
 George, a twenty-five would turn entire continents over.
 
 [03:24:23] George Carlin:  
@@ -2501,26 +2487,26 @@ Coast to Coast AM with Art Bell, weeknights on this station.
 [03:25:31] Art Bell:  
 You are on the air on the international line. Where are you calling from, please?
 
-[03:25:34] Unknown Speaker 15:  
-From Scotland.
+[03:25:34] Caller 5:  
+Renfrew, Scotland.
 
 [03:25:35] Art Bell:  
 You are the first caller from Scotland. Where are you, please?
 
-[03:25:37] Unknown Speaker 16:  
+[03:25:37] Caller 6:  
 I'm in Madrid, Spain.
 
-Art Bell:  
+[03:25:38] Art Bell:  
 In Madrid, Spain, on the international line, you're on the air. Hello.
 
-[03:25:42] Maria:  
-I'm from South Africa, Cape Town.
+[03:25:42] Caller 7 (Mario):  
+Mario from South Africa, Cape Town.
 
 [03:25:44] Art Bell:  
 On the international line, you're on the air. Where are you, please?
 
-[03:25:46] Unknown Speaker 17:  
-I'm from Norway.
+[03:25:46] Caller 8:  
+Oslo, Norway.
 
 [03:25:47] Unknown Speaker 18:  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
@@ -2528,67 +2514,67 @@ Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 [03:25:58] Art Bell:  
 You've got your radio on, don't you? Turn your radio off.
 
-[03:26:02] Unknown Speaker 19:  
+[03:26:02] Caller 10:  
 Is this Art?
 
 [03:26:02] Art Bell:  
 Yes, it is. Extinguish your radio, please.
 
-[03:26:05] Unknown Speaker 19:  
-Thank you.
+[03:26:05] Caller 10:  
+Okay, just a second.
 
 [03:26:07] Art Bell:  
 Yes, turn your radio off.
 
-[03:26:08] Unknown Speaker 19:  
+[03:26:08] Caller 11:  
 Who is this?
 
 [03:26:10] Art Bell:  
 What's your best guess?
 
-[03:26:11] Unknown Speaker 19:  
+[03:26:11] Caller 11:  
 Are you Art Bell?
 
 [03:26:12] Art Bell:  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-Unknown Speaker 20:  
+[03:26:20] Caller 12:  
 Hi.
 
 [03:26:20] Art Bell:  
 Hello.
 
-[03:26:20] Unknown Speaker 20:  
+[03:26:20] Caller 12:  
 Who am I calling?
 
 [03:26:22] Art Bell:  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[03:26:29] Unknown Speaker 20:  
+[03:26:29] Caller 12:  
 I was trying to reach Art Bell.
 
 [03:26:29] Art Bell:  
 Uh huh. Who do you think you've reached?
 
-[03:26:30] Unknown Speaker 20:  
+[03:26:30] Caller 12:  
 I have no idea.
 
 [03:26:33] Art Bell:  
 So who? Well, you wanted what kind of pizza?
 
-[03:26:35] Unknown Speaker 20:  
+[03:26:35] Caller 12:  
 Oh, I don't want any pizza.
 
 [03:26:38] Art Bell:  
 No
 
-[03:26:38] Unknown Speaker 20:  
+[03:26:38] Caller 12:  
 Thanks.
 
 [03:26:38] Art Bell:  
 You did order one, anchovies, right?
 
-[03:26:41] Unknown Speaker 20:  
+[03:26:41] Caller 12:  
 No, no anchovies. I can't stand anchovies.
 
 [03:26:45] Unknown Speaker 21:  
@@ -2597,10 +2583,10 @@ Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're
 [03:26:51] Art Bell:  
 Are you sure you're canceling this order then?
 
-[03:26:56] Unknown Speaker 20:  
+[03:26:56] Caller 12:  
 No pizza.
 
-Art Bell:  
+[03:26:58] Art Bell:  
 All right. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu. The secure
 
 [03:28:29] Ross Mitchell:  
@@ -2701,7 +2687,7 @@ Oh, Peter, Peter emailed that to me. Peter, what was the date on that?
 [03:37:24] Peter von Puttkamer:  
 You mean the actual image you wanted to take?
 
-Jason Walton:  
+[03:37:26] Jason Walton:  
 Is something that was kind of unearthed in the last few weeks?
 
 [03:37:29] Peter von Puttkamer:  
@@ -2785,7 +2771,7 @@ It's really hard to say. Ed sometimes has theorized that these might be animals 
 [03:45:03] Art Bell:  
 Sure,
 
-Jason Walton:  
+[03:45:04] Jason Walton:  
 They have everything to lose, so it keeps me speechless constantly.
 
 [03:45:10] Art Bell:  
@@ -2898,48 +2884,43 @@ Good night. Good night to both of you. There you have it, monsters. You're gonna
 
 Absolutely wild stuff from the high desert. Good night.
 
-Military
-
-[03:51:51] Art Bell:  
-weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on ArtBell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
+[03:51:50] Art Bell:  
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on ArtBell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 West of the Rockies, you're on the air. Hello.
 
-[03:53:18] Unknown Speaker 29:  
-Who is it?
+[03:53:18] Caller 18:  
+Who is this?
 
 [03:53:20] Art Bell:  
-Who do you think might be?
+Who do you think it might be?
 
-[03:53:21] Unknown Speaker 29:  
+[03:53:21] Caller 18:  
 I don't know.
 
 [03:53:22] Art Bell:  
 Let's try it differently. So let's try a different approach. Who were you trying to reach?
 
-Unknown Speaker 29:  
+[03:53:29] Caller 18:  
 Art Bell.
 
-Art Bell:  
+[03:53:30] Art Bell:  
 That's me.
 
-Unknown Speaker 29:  
+[03:53:31] Caller 18:  
 No, it's not.
 
 [03:53:32] Art Bell:  
 Oh well. So you think I'm just kidding you?
 
-[03:53:36] Unknown Speaker 29:  
+[03:53:36] Caller 18:  
 Yeah.
 
 [03:53:37] Art Bell:  
 Darn. I try and tell people I'm Art Bell all the time, you know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
 
-Unknown Speaker 8:  
-Network News.
-
-[03:54:00] Jason Walker:  
-I'm Jason Walker. We're learning more now about that head-on collision of a commuter train and a freight near Los Angeles Tuesday that left two people dead.
+[03:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. We're learning more now about that head-on collision of a commuter train and a freight near Los Angeles Tuesday that left two people dead.
 
 [03:54:13] Richard Santiago:  
 NTSB Chairman Marion Blakey says that by the time the trains noticed each other, it was too late for the 67 car and three locomotive freight train to stop.

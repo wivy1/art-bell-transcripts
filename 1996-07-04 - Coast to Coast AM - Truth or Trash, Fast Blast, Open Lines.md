@@ -843,10 +843,7 @@ This would be during the day, and bats roost in crevices of buildings.
 That's true.
 
 [00:45:07] Caller 20 (Bill):  
-And
-
-[00:45:08] Caller 20 (Bill):  
-within two to six hours, these incendiaries would go off and would burn the city.
+And within two to six hours, these incendiaries would go off and would burn the city.
 
 [00:45:13] Art Bell:  
 Oh my God!

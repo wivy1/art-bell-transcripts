@@ -697,7 +697,7 @@ I don't know, Art. I mean, I was only eight years old at the time. I really can'
 [01:27:33] Art Bell:  
 Yes, it does. All right. Circulating around the internet recently, there has been a photograph apparently taken by one of your cute little machines of what absolutely looks like a skull. Now, I'm sure you've seen this photograph. Comments?
 
-Jim Bell:  
+[01:27:48] Jim Bell:  
 I don't know exactly which one you're talking about, and I'm not trying to be coy, to be honest with you, because I've seen an enormous number of rocks and landforms that you know one could say kind of looks like a skull. It looks like a funny rock or whatever, but I don't know exactly which one you're talking about.
 
 [01:28:12] Art Bell:  
@@ -765,7 +765,7 @@ Well, it would change certainly the tides. The Moon is a major cause of the ocea
 [01:34:24] Art Bell:  
 Oh, it sure would.
 
-Jim Bell:  
+[01:34:26] Jim Bell:  
 No more full moon in the sky. Some people have hypothesized that the moon actually helped life on Earth form originally by keeping the Earth's orbit stable and creating these nice tidal environments that are changing in some rhythmic pattern. It's not clear to me that if some somehow the moon were to be catastrophically yanked away from us, that it would dramatically change life on Earth. Except for you know the cycles of tides and life forms that rely on tide pools and things like that, it would dramatically affect those ecosystems. But I would wager that people
 
 [01:35:09] Art Bell:  
@@ -1027,7 +1027,7 @@ Okay, let me tell you the story behind this. When Spirit had the little problem,
 [02:14:13] Jim Bell:  
 A few weeks in, yeah, a few weeks in,
 
-Caller 8 (Jeff):  
+[02:14:14] Caller 8 (Jeff):  
 Yeah, a few weeks. Three weeks in,
 
 [02:14:15] Jim Bell:  
@@ -1200,7 +1200,7 @@ Okay.
 [02:28:03] Art Bell:  
 And then, if you will come down from that, you'll see this comes from one of your missions. If you come from come down from that, you're going to see some astounding close-ups with both darker and lighter.
 
-Jim Bell:  
+[02:28:16] Jim Bell:  
 Oh, cool! No, this is one. That is one of the rocks that I was thinking of. I hadn't seen this one before.
 
 [02:28:24] Art Bell:  
@@ -1248,7 +1248,7 @@ Yep.
 [02:29:47] Art Bell:  
 All right, let me ask you something that I ask the SETI people all the time, and I'm just trying to give me the best answer you can. If Professor, you came across a photograph that you just weren't ready for, something that indicated some larger form of life. I mean, something really, really shocking.
 
-Jim Bell:  
+[02:30:11] Jim Bell:  
 Yep.
 
 [02:30:11] Art Bell:  
@@ -1263,7 +1263,7 @@ That's very very ungovernment like.
 [02:31:31] Jim Bell:  
 Yeah, no, it's wonderful, isn't it? We worked really hard to set this system up, and there's a whole bunch of people around the world who are following along every day, making their own mosaics and panoramas and color pictures using that system. And our goal from the beginning was to be absolutely wide open, just to share everything we possibly can and let people do their own studies and make their own pictures and find their own evidence for whatever they're looking for. So, you know, the truth of the matter is, it would just go out there. Everyone would know at the same time.
 
-Art Bell:  
+[02:32:07] Art Bell:  
 It's so hard to believe. I mean, Professor, the implications of that on society and what it would mean if you really ran into something shocking would be so severe that it's just hard to believe there would not be some process that would I don't know that would halt it at the last moment.
 
 [02:32:26] Jim Bell:  

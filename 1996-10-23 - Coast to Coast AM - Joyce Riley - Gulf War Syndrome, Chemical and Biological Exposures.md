@@ -224,7 +224,7 @@ My evidence, like I said, is eighty-two through eighty-nine. However, I have evi
 We did it.
 
 [00:26:11] Joyce Riley:  
-The issue is that we sold anthrax. We sold * Clostridium botulinum*. We sold * Staph*. We sold * Strep*. We sold * E. coli*, and we have a list of those class three pathogens that were sold to Saddam Hussein.
+The issue is that we sold anthrax. We sold *Clostridium botulinum*. We sold *Staph*. We sold *Strep*. We sold *E. coli*, and we have a list of those class three pathogens that were sold to Saddam Hussein.
 
 [00:26:23] Art Bell:  
 Well, let's say that we even sold him something more horrible, concocted after that Senate hearing. This is the end of side one. Please leave the cassette exactly where it is. We-I mean-you're talking about a disease that's now back in this country, and it is my understanding that whatever in the hell it is, other people are now beginning to get it. People who were not there, relatives, loved ones, correct?

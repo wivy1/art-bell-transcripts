@@ -507,10 +507,10 @@ Hi. Hi.
 [00:51:58] Caller 8 (Heather):  
 Oh, okay, great. I have a million questions to ask you. This is Heather in Providence.
 
-Art Bell:  
+[00:52:05] Art Bell:  
 Hello.
 
-Caller 8 (Heather):  
+[00:52:05] Caller 8 (Heather):  
 Hello. But I guess I'll stick with the mundane. I have a question because I know you're a huge Trump supporter.
 
 [00:52:14] Art Bell:  
@@ -576,7 +576,7 @@ Yeah, I kind of wonder if that's really the reason he cancelled then, because th
 [00:54:32] Art Bell:  
 Well, he did. He cancelled on the advice of the police authorities in Chicago.
 
-Caller 8 (Heather):  
+[00:54:40] Caller 8 (Heather):  
 Oh.
 
 [00:54:41] Art Bell:  
@@ -922,7 +922,7 @@ Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midni
 [01:11:49] Art Bell:  
 It is, and you can get to us on Skype too, here in North America. We're MITD51. That's MITD51 on Skype, and outside of North America, rest of the world. It's MITD55, MITD55. Let it ring till it's answered. You'll know when you hear audio from the show that you're close. So don't hang up. All right, we were discussing, I believe, your wife's anger, sir.
 
-Caller 12 (Mike):  
+[01:12:17] Caller 12 (Mike):  
 She likes Trump, but my concern about him is, is I know he'll have to work with Congress. Will they work with him? And I imagine internationally he has a. Yeah, well, that's what he's been saying. I just don't know how he's going to do that. He hasn't.
 
 [01:12:38] Art Bell:  
@@ -961,7 +961,7 @@ It was insane.
 [01:13:31] Caller 12 (Mike):  
 It was insane.
 
-Art Bell:  
+[01:13:32] Art Bell:  
 In more ways than one. The whole war was insane.
 
 [01:13:34] Caller 12 (Mike):  
@@ -1441,7 +1441,7 @@ Juan.
 [01:42:49] Caller 21 (Juan):  
 Yes. Shout out to all the Believers.
 
-Art Bell:  
+[01:42:52] Art Bell:  
 Huh.
 
 [01:42:52] Caller 21 (Juan):  
@@ -1479,7 +1479,7 @@ Well, I agree with him, sir. Hold on, I agree with him on trade.
 [01:46:03] Caller 22:  
 Well, okay, but that's a good example of how he's living in fantasy land. He mentioned bringing Apple jobs back to the United States. That will never happen because the wages in the United States are not going to be comparable to what you can pay in these other countries like Vietnam or China or wherever. And you can pass all the laws you want and raise the tariffs and whatever.
 
-Art Bell:  
+[01:46:24] Art Bell:  
 Well, no, no, no, no, no. You can get- you can gain something if you take a very hard position and you say, all right, there's going to be like a 45." They were talking about 45 percent tariff, and he said, "That's a you know, that's just a threat." And he's right. The only way you're going to get jobs back into the U.S. is to level a really big threat, and then be prepared to follow through on it if you have to. And that would be very painful for the American people because prices would go up. But ultimately, ultimately, you would see factories starting to come back. I believe that.
 
 [01:46:57] Caller 22:  
@@ -1696,7 +1696,7 @@ Hey there, Art. Hey, I want to transition from this. Here we are listening to yo
 [02:00:02] Art Bell:  
 Well, I say that if we have this human alien hybrid thing going on, then yeah, the rest of it doesn't matter much.
 
-Ross Mitchell:  
+[02:00:25] Ross Mitchell:  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [02:00:48] Art Bell:  
@@ -1842,7 +1842,7 @@ Oh. Because we're not subject to side drafts and things like that as much.
 [02:05:29] Art Bell:  
 So in other words, you're flying as I was describing earlier. I would do that if I had no fear. That was one of my questions tonight. No fear at all. I would do that. I would put on one of those suits. And I would go to a very high mountain somewhere and jump off. No doubt, granting the wish this morning of lots and lots of people. After talking about politics, let's go to the phone and whoever's next, which in this case is Las Vegas? I think. Hello.
 
-Caller 27:  
+[02:06:01] Caller 27:  
 Good to hear your voice, Art. How are you?
 
 [02:06:04] Art Bell:  
@@ -2137,7 +2137,7 @@ Oh, yeah, there's a lot of kinder and gentler out there, sir. But trust me, you 
 [02:21:39] Caller 31:  
 Hello, Art.
 
-Art Bell:  
+[02:21:41] Art Bell:  
 Hi.
 
 [02:21:42] Caller 31:  
@@ -2146,7 +2146,7 @@ How's it going? I'm calling about John Titor.
 [02:21:46] Art Bell:  
 Huh.
 
-Caller 31:  
+[02:21:46] Caller 31:  
 And I don't have a lot of time, but I'm gonna try to explain quickly my involvement in all this.
 
 [02:21:54] Art Bell:  

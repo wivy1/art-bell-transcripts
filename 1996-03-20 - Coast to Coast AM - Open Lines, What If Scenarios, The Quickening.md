@@ -956,7 +956,7 @@ I see.
 Marijuana doesn't have that in it, so you still have the ability to clean your lungs, which is good.
 
 [01:28:41] Art Bell:  
-I'm not fighting for. But still, as I said earlier, I think it's been shown that cigarette for cigarette, or joint for joint, marijuana has more tar[s] and potentially difficult stuff in it for you than does tobacco.
+I'm not fighting for. But still, as I said earlier, I think it's been shown that cigarette for cigarette, or joint for joint, marijuana has more tar and potentially difficult stuff in it for you than does tobacco.
 
 [01:28:58] Caller 16 (Sub Boy):  
 Most definitely, especially since it's been bred from gutter weed to
@@ -1294,13 +1294,10 @@ In other words, it will then lead you into my web page.
 Okay, just just punching Art Bell, and it'll and it'll find itself.
 
 [01:42:39] Art Bell:  
-Yes, sort of.
-
-[01:42:40] Art Bell:  
-Okay,
+Yes, sort of. Mm-hmm.
 
 [01:42:40] Caller 21:  
-I'm computer ignorant, so maybe I should learn up against someday.
+Okay, I'm computer ignorant, so maybe I should learn up against someday.
 
 [01:42:46] Art Bell:  
 Well, go find your friend and have your friend teach you.
@@ -1865,7 +1862,10 @@ You're not on six six six, eh?
 Yeah. Nope.
 
 [02:10:26] Art Bell:  
-Ah, that's good. It's.
+Ah, that's good.
+
+[02:10:26] Caller 31 (Leonard):  
+It's, uh...
 
 [02:10:27] Art Bell:  
 You don't want to listen to that.

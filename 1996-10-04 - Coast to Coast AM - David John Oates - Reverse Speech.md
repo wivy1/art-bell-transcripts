@@ -112,11 +112,8 @@ Correct. My belief is the human psyche was made and born to be honest and truthf
 [00:13:16] Art Bell:  
 Well, then there ought to be a lot of material for you.
 
-[00:13:18] Art Bell:  
-There's a
-
-[00:13:19] David John Oates:  
-Lot of material for me. Yes, there is. And it's interesting. The you know the more the one of the things I teach my analysts, you know, when they're interviewing people, sometimes, you know, there's a tendency on my analysts to push and to tell the truth, and then I say, no, don't let them lie as much as they lie.
+[00:13:18] David John Oates:  
+There's a lot of material for me. Yes, there is. And it's interesting. The you know the more the one of the things I teach my analysts, you know, when they're interviewing people, sometimes, you know, there's a tendency on my analysts to push and to tell the truth, and then I say, no, don't let them lie as much as they lie.
 
 [00:13:38] Art Bell:  
 Let them go because that you'll be able to. So, so really, you help out therapists, or you are? Are you a therapist?
@@ -274,11 +271,11 @@ Okay.
 [00:23:32] Neil Armstrong (forward and reversed recording):  
 It's one small step for man.
 
-[Reversed phrase as interpreted by Oates] Man will spacewalk.
+Man will spacewalk.
 
 It's one small step for man.
 
-[Reversed phrase as interpreted by Oates] Man will spacewalk.
+Man will spacewalk.
 
 [00:23:47] Art Bell:  
 Okay, and that is so clear.
@@ -1135,7 +1132,7 @@ Sure. My vision today is what it was four years ago. I want the American dream o
 And you know, I want the American dream of opportunity for all. And backwards, he says, I can see your soul. Reverse says, I can see your soul. Oh my God. I can see your soul.
 
 [01:03:23] Bill Clinton (reversed recording):  
-[As interpreted by Oates] I can see your soul.
+I can see your soul.
 
 I can see your soul.
 
@@ -1392,7 +1389,7 @@ Now we have a Republican Congress, but we have a president who's vetoed balanced
 And backwards he says the the guys off his head, which is probably how a lot of people feel.
 
 [01:12:05] Bob Dole (reversed recording):  
-[As interpreted on air] Look out, he's off his head.
+Look out, he's off his head.
 
 Look out, he's off his head.
 
@@ -1591,7 +1588,7 @@ Yeah, but I'll tell you something, David. I'm getting a lot of faxes here, and I
 Okay. Well. Okay. Great. That's fantastic. Okay. So here we go. I'll just run it forward.
 
 [01:20:38] O. J. Simpson (reversed recording):  
-[As interpreted by Oates] Damn your lust, never see lovers.
+Damn your lust, never see lovers.
 
 [01:20:42] Art Bell:  
 There we go. That was just clear as can be. Damn your lust, never see lovers. Yeah,
@@ -1963,7 +1960,7 @@ Certainly
 Is. It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
 [01:34:53] Australian television recording:  
-Well, she says it was in your [hand letter unclear].
+Well, she says it was in your handwriting.
 
 [01:34:55] Australian television recording:  
 Well, then she should produce that letter. And let's, let's have a look.

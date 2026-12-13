@@ -152,7 +152,7 @@ And somebody on the internet's wondering whether you went and talked to Dr. Marc
 I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we we go one step beyond even what perhaps the the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
 
 [00:17:09] Art Bell:  
-Indeed, I've got to ask this. Sure. There, you remember back to, * Close Encounters of the Third Kind* and the warm, fuzzy little alien.
+Indeed, I've got to ask this. Sure. There, you remember back to, *Close Encounters of the Third Kind* and the warm, fuzzy little alien.
 
 [00:17:20] Bryce Zabel:  
 You bet.
@@ -167,7 +167,7 @@ We don't think they're we don't think they're warm and fuzzy.
 That's a good answer.
 
 [00:17:30] Bryce Zabel:  
-We we we reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when * Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, " Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
+We we we reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when *Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, " Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
 
 [00:17:50] Art Bell:  
 That's right,

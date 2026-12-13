@@ -830,7 +830,7 @@ All right, here we go.
 If you can speak, will you speak so I can hear you?
 
 [01:00:39] Unknown Speaker 3:  
-*Unclear response, repeated three times.*
+[unclear] [unclear] [unclear]
 
 [01:00:47] Art Bell:  
 I don't know. That one sounds it. I'd go with Brian myself. But I always thought
@@ -845,7 +845,7 @@ All right. One more time.
 If you can speak, will you speak so I can hear you?
 
 [01:01:06] Unknown Speaker 3:  
-*Unclear response, repeated three times.*
+[unclear] [unclear] [unclear]
 
 [01:01:13] Art Bell:  
 Brian. It sure sounds like Brian to me. But maybe it's because I'm looking at what it was supposed to be. But it really sounded like Brian. That was very short. Now, a lot of EVPs. Most of them are pretty short, aren't they?
@@ -889,11 +889,11 @@ All right. Well, here it is.
 [01:02:45] Unknown Speaker 4:  
 Are you alone?
 
-[01:02:52] Unknown Speaker 5:  
-*Unclear recorded comment.*
+[01:02:52] Brendan Cook (recording):  
+It's acting weird.
 
 [01:02:54] Unknown Speaker 4:  
-*Question repeated.* *A faint ‘yeah’ may also be audible.*
+Are you alone? Are you alone?
 
 [01:02:59] Art Bell:  
 Well, you know that's really clear. I mean that there's nothing strange or unusual about that. That sounds like I mean you're absolutely sure that there was no woman there. That sounds like somebody in the room.
@@ -934,11 +934,14 @@ Yes. Sometimes.
 [01:04:21] Art Bell:  
 I mean, this one, for example, it sounded like this was just a woman, you know, in in range of the mic. Let let me do it one more time. Here it is one one more time.
 
-[01:04:39] Unknown Speaker 5:  
-*Unclear recorded comment.*
+[01:04:31] Unknown Speaker 4:  
+Are you alone?
 
-[01:04:41] Unknown Speaker 4:  
-*The recorded question repeats.*
+[01:04:37] Brendan Cook (recording):  
+It's acting weird.
+
+[01:04:39] Unknown Speaker 4:  
+Are you alone? Are you alone?
 
 [01:04:43] Art Bell:  
 Remember, they remember now. They don't get these until later. They're not hearing them as they occur. Is that right?
@@ -1228,8 +1231,14 @@ I felt it for a few days after that. I can be honest.
 [01:17:22] Art Bell:  
 I I can imagine. Here comes again.
 
-[01:17:29] Unknown Speaker 10:  
-*Recording:* Ouch!
+[01:17:28] Art Bell:  
+Ouch!
+
+[01:17:29] Brendan Cook (recording):  
+Damn it!
+
+[01:17:31] Unknown Speaker 9:  
+[unclear] [unclear] [unclear]
 
 [01:17:37] Art Bell:  
 All right. Yeah. Now her voice in the we we do three what is it two or three replays afterwards of just the EVP voice and it's a little bit it's a little easier to hear. So you you do what you you process the audio a little bit?
@@ -1279,8 +1288,8 @@ One more time. Listen carefully now. I think we're going to get it. Here we go.
 [01:21:48] Barry (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:21:51] Unknown Speaker 11:  
-*Unclear recorded response, repeated.*
+[01:21:55] Unknown Speaker 11:  
+[unclear: I almost had the key.] [unclear: I almost had the key.] [unclear: I almost had the key.]
 
 [01:22:04] Art Bell:  
 That's awfully clear. Very, very, very clear. all right. On to the next. Taken in the same place, right?
@@ -2055,8 +2064,8 @@ You can. There is a deep, low voice in that recording.
 [01:59:38] Art Bell:  
 Yes, I heard it the last time. I'm going to play it again now, and everybody listen very carefully and see if you make of that what those people did.
 
-[01:59:47] Unknown Speaker 15:  
-*Wrong clip plays.*
+[01:59:52] Unknown Speaker 15:  
+Help me. Help me.
 
 [01:59:55] Art Bell:  
 No, no, no, no, no, no, no, no, no, no, no, no, no. Wrong one, I think. Clearly, that was something awful. I I don't know if I make a whether I make that of it or not, but it was it was something bad.
@@ -2089,7 +2098,7 @@ I see. I don't like that. You know, if if you're just catching sort of random bi
 Did you scratch that lady? Why would you do that?
 
 [02:02:59] Unknown Speaker 17:  
-*Faint recorded response, words unclear.*
+[unclear: To cause her pain.] [unclear: To cause her pain.] [unclear: To cause her pain.]
 
 [02:03:04] Art Bell:  
 To cause her pain. That's very clear, too clear.
@@ -2479,10 +2488,10 @@ Number ten.
 Number ten. Yep. All right. While we've got this caller on the line, let's let's hit it very quickly. Here we go.
 
 [02:20:32] Brendan Cook (recording):  
-Oh, [unclear].
+Oh, that can't be good.
 
-[02:20:38] Unknown Speaker 23:  
-*Faint recorded response, words unclear.*
+[02:20:36] Unknown Speaker 23:  
+[unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
 Okay. There you go. Still sounds the same.
@@ -2640,8 +2649,8 @@ You'll kind of hear me burp a little bit, and then you'll hear this crash and me
 [02:28:30] Art Bell:  
 Let's try.
 
-[02:28:31] Unknown Speaker 24:  
-*Noisy playback, words unclear.*
+[02:28:38] Caller 16 (Tanya) (recording):  
+Now what the hell?
 
 [02:28:40] Caller 16 (Tanya):  
 That was it.

@@ -42,7 +42,7 @@ I was also concerned by another movement which was going on simultaneously. That
 
 My writing was editorials, essays, historical feature articles, analysis of current events. It was all nonfiction. It was all pretty serious stuff, and a friend of mine said to me-this was the late Revilo Oliver, who at that time was a professor of classics, the University of Illinois in Urbana-he said to me, " Hey, you know, people just don't read this kind of stuff that you're writing these days. People are interested in serious writing. If you want people to listen to what you have to say, if you want them to think about the ideas that you believe are important, you've got to put it in the form of recreational reading for them. You ought to try writing a novel." He gave me a few examples of novels which had been written in the past that ideas embedded in them.
 
-One of them was Jack London's * The Iron Heel*. Another was Harriet Beecher Stowe's * Uncle Tom's Cabin*. I thought about this, and the more I thought about it, the more it seemed like it might be a good idea, so eventually I thought I would try it, and I did. I made up an adventure story. Actually, I made it up as I went along, because I was publishing a newspaper at the time, and I put one chapter in each month's issue. It was a monthly newspaper. I put one chapter in each issue of the newspaper.
+One of them was Jack London's *The Iron Heel*. Another was Harriet Beecher Stowe's *Uncle Tom's Cabin*. I thought about this, and the more I thought about it, the more it seemed like it might be a good idea, so eventually I thought I would try it, and I did. I made up an adventure story. Actually, I made it up as I went along, because I was publishing a newspaper at the time, and I put one chapter in each month's issue. It was a monthly newspaper. I put one chapter in each issue of the newspaper.
 
 When I started, I didn't know how it was going to finish, but over a three-year period, I wrote the Turner Diaries, and I found that my friend Professor Oliver had been correct. I got a much larger response from the public to this fictional series than I had gotten to the serious nonfiction that I had written previously.
 
@@ -348,10 +348,7 @@ Call Art Bell. He's at one three. This is the CBC Radio Network.
 It was the subject story on sixty. Survey and indeed, his motivation for doing what he did may have been revenge for Waco. I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:39:49] William Pierce:  
-Yeah,
-
-[00:39:50] William Pierce:  
-you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
+Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? Nineteen eighty-four. It was a truck bomb which was used to blow up the the World Trade Center.
 
 [00:40:14] William Pierce:  
 Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building, no question about it.

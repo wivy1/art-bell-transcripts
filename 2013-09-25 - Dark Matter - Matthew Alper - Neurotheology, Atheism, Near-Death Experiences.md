@@ -760,7 +760,7 @@ Yeah.
 [01:19:58] Art Bell:  
 But you also said that when people get damage to their brain-
 
-Matthew Alper:  
+[01:20:04] Matthew Alper:  
 Huh.
 
 [01:20:05] Art Bell:  
@@ -1386,7 +1386,7 @@ Okay, but what about all the religious stuff that happened in Europe? They had t
 [02:17:17] Matthew Alper:  
 We were a community. We were a community. No country in Europe was created the way America was by foundation by founding fathers. Of every American community was made up of zealots escaping persecution, people who were hyperreligious. Imagine that all. Let's say music was condemned.
 
-Caller 2:  
+[02:17:34] Caller 2:  
 All of Europe was governed by class.
 
 [02:17:37] Matthew Alper:  

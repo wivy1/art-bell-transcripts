@@ -273,7 +273,7 @@ Well, you know, you make a good point in the sense that when you look at the typ
 [00:38:57] Art Bell:  
 Gerald, what's the other side of the revolution? What is the revolution going to become?
 
-Gerald Celente:  
+[00:39:02] Gerald Celente:  
 You know these secessionist movements that they talk about. You could look at the former Soviet Union, and you can see what's going to happen to America. We imagine America could be breaking up into smaller sections of, you know, California to Utah, for example, the East Coast, the South. I mean, we could imagine that happening.
 
 [00:39:23] Art Bell:  
@@ -860,13 +860,10 @@ So I would take it. The reason for that is the flight to what people have though
 My guess is that it's really interventions.
 
 [01:41:29] Art Bell:  
-Really,
+Really?
 
-[01:41:29] Unknown Speaker 1:  
-Mike.
-
-[01:41:30] Catherine Austin Fitts:  
-Yeah, there are some commentators who say it's people needing dollars to pay off dollar debts. That may be true, but my guess is we've seen extraordinary interventions. But it's at this point, Art. It's so hard to see what's going on behind the scenes, and there is so much massive intervention by the central banks and treasuries. You know, we're looking at a very managed economy. You know, the.
+[01:41:29] Catherine Austin Fitts:  
+Uh, Mike, yeah, there are some commentators who say it's people needing dollars to pay off dollar debts. That may be true, but my guess is we've seen extraordinary interventions. But it's at this point, Art. It's so hard to see what's going on behind the scenes, and there is so much massive intervention by the central banks and treasuries. You know, we're looking at a very managed economy. You know, the.
 
 [01:41:57] Art Bell:  
 I've heard rumors, Catherine, and I want to specify that's all they are. You said extraordinary interventions, and I've heard rumors of trillions of dollars of intervention that we don't know about. Could that be true?
@@ -1136,7 +1133,7 @@ Yes, what I want to talk about is the food system.
 [02:16:41] Art Bell:  
 Ah, good.
 
-Caller 4 (Larry):  
+[02:16:42] Caller 4 (Larry):  
 Just what you've just said about the grain markets. Now, if the grain markets aren't priced reasonably, I'm not going to sell either. I'm going to sell my product cheaply, quickly, and hoard my money, and I won't buy my inputs to resow a crop. Or, if the value is kept up, I might keep going playing this game. But and that's one question. And the next question is the thought that you can keep feeding North America with cheap food. If you destroy the infrastructure of agriculture, is a fallacy because everybody in agriculture is very, very leveraged.
 
 [02:17:25] Art Bell:  
@@ -1146,10 +1143,7 @@ Right.
 And the thing is, going back and looking to my grandfather's era, that we can take the survive the depression. They had cows, they had chickens, they knew what to do with them. Today, you go to the average farm, you won't find a damn cat.
 
 [02:17:40] Art Bell:  
-That's
-
-[02:17:40] Art Bell:  
-a fact. Larry, listen, hold tight for a moment. I'm going to hold you over, Larry, and Catherine. You hold tight. We've got a break coming up. We'll be back on the other side. I want those questions answered myself from the High Desert. I'm Art Bell.
+That's a fact. Larry, listen, hold tight for a moment. I'm going to hold you over, Larry, and Catherine. You hold tight. We've got a break coming up. We'll be back on the other side. I want those questions answered myself from the High Desert. I'm Art Bell.
 
 Here I am. What an interesting program this has been, and what a scary one at that too. So let us continue. Well, no, let us take a quick break and we'll be right back and continue.
 

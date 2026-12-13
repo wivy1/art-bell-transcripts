@@ -1018,7 +1018,7 @@ Yeah, this is Max from Santa Monica.
 Hi, Max.
 
 [01:14:19] Caller 19 (Max):  
-Yeah, I just want to mention something about Ray Bradbury. He called a local show here, George Putnam's show, and he wrote the book * The Martian Chronicles*.
+Yeah, I just want to mention something about Ray Bradbury. He called a local show here, George Putnam's show, and he wrote the book *The Martian Chronicles*.
 
 [01:14:26] Art Bell:  
 Oh, yes.

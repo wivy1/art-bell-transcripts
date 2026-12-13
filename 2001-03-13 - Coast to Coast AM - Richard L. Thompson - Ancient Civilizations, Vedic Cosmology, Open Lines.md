@@ -1808,7 +1808,7 @@ About 36.5.
 [02:22:58] Art Bell:  
 Which translates to what Fahrenheit?
 
-Caller 10:  
+[02:23:00] Caller 10:  
 To be honest with you, I wouldn't have a clue.
 
 [02:23:04] Art Bell:  

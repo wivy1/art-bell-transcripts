@@ -1490,7 +1490,7 @@ Because he's in the lab, he has your lab slip. He knows where you live. He knows
 Of course.
 
 [01:53:53] Tess Gerritsen:  
-So that was that was the basis for the first serial killer novel, * The Surgeon*, which is about a man who does the same thing that Jack the Ripper did-he cuts open women and removes their sexual organs-but he does it while they're still alive and awake.
+So that was that was the basis for the first serial killer novel, *The Surgeon*, which is about a man who does the same thing that Jack the Ripper did-he cuts open women and removes their sexual organs-but he does it while they're still alive and awake.
 
 [01:54:07] Art Bell:  
 Oh my God!

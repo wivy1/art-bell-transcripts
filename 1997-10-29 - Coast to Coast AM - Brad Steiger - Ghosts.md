@@ -572,7 +572,7 @@ Absolutely, law enforcement said he thought it was because just what you were to
 Yep. Fight or flight thing, that adrenaline causes them to rely on that inner whatever it is that we have. Yeah, I'm sure that's exactly right. All right, here's another question for you. In the last show you did with me on the air, this listener says, " Please ask Brad the following. Don't Eastern religions consider reincarnation a curse? In that it takes so many times or lives, if you will, to work off your sin. This is what I've learned. How does he contrast reincarnation with Christianity? Jesus told parables that indicated we don't. It says it is appointed for a man to die once, then the judgment.
 
 [01:27:11] Brad Steiger:  
-Yeah, there are all kinds of to get into the Bible quoting situation, which I never like to do. There are so many other passages which seem to indicate that we have to remember Christianity is also an Eastern religion. And at the Council of [unclear; probably 553], reincarnation lost by only three votes of being included. If it had passed, we wouldn't be having those questions today.
+Yeah, there are all kinds of to get into the Bible quoting situation, which I never like to do. There are so many other passages which seem to indicate that we have to remember Christianity is also an Eastern religion. And at the Council of [unclear: 553], reincarnation lost by only three votes of being included. If it had passed, we wouldn't be having those questions today.
 
 [01:27:36] Art Bell:  
 So it bothers me that there was a vote by human beings on the matter anyway.

@@ -1244,7 +1244,7 @@ Right to enforce a law that will keep people from taking their civil rights.
 A law that will. I thought that was the the bill of the bill of rights.
 
 [01:17:15] Caller 16 (Paul):  
-Well, true, but this is this is out of the law books, * Crime and Punishment*.
+Well, true, but this is this is out of the law books, *Crime and Punishment*.
 
 [01:17:21] Art Bell:  
 Well, thank you very much, but we don't we don't read on the air. If you want to have a discussion about something, you're welcome to do it. But I have found generally, when people read on the air, it just doesn't work out. I think most people are aware of what rights they have. As a matter of fact, people are very aware of the rights they have, not so aware of the responsibilities that should come with them. First time caller line, you're on the air.

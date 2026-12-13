@@ -748,7 +748,7 @@ Break it here.
 [00:47:46] Caller 7:  
 And I couldn't think of a better place than to do it on the Art Bell show.
 
-Art Bell:  
+[00:47:51] Art Bell:  
 All right, fire away. What have you done?
 
 [00:47:54] Caller 7:  
@@ -838,7 +838,7 @@ Wow! So you're here to testify, Linda, that it really works.
 [00:51:54] Caller 8 (Linda):  
 Oh, it really works. It beyond works.
 
-Caller 7:  
+[00:51:58] Caller 7:  
 There's about 1,800.
 
 [00:51:59] Art Bell:  
@@ -1429,7 +1429,7 @@ There is a karmic god.
 [01:16:50] Caller 5 (Jack W.):  
 Yes, there is, absolutely, sir.
 
-Art Bell:  
+[01:16:52] Art Bell:  
 Well, that's one whale of a story, I must say, and I hope with all my heart that that's true. And I guess that is the stuff of legends. So it's like you stay away from that graveyard.
 
 [01:17:08] Caller 5 (Jack W.):  
@@ -1444,7 +1444,7 @@ Just it'll burn your hand.
 [01:17:17] Art Bell:  
 It'll burn your hand?
 
-Caller 5 (Jack W.):  
+[01:17:21] Caller 5 (Jack W.):  
 Yep.
 
 [01:17:22] Art Bell:  
@@ -1621,7 +1621,7 @@ The piece of paper taped to the clock.
 [01:27:32] Art Bell:  
 Right.
 
-Caller 14 (Mr. Cool):  
+[01:27:32] Caller 14 (Mr. Cool):  
 Which clock? They're talking about the clock that you have.
 
 [01:27:36] Art Bell:  
@@ -2806,7 +2806,7 @@ Some people call those shadow people.
 [02:26:15] Caller 25 (Dave Carr):  
 Actually, yes, yeah, that's right. But I don't know what the origin of the apparition was. You know the true story. All I know is the plot. Down the road, there used to be a local dairy that used to produce the milk. Apparently, somebody died there.
 
-Art Bell:  
+[02:26:34] Art Bell:  
 Well, we know that apparitions frequently come from people who've had like violent deaths.
 
 [02:26:40] Caller 25 (Dave Carr):  
@@ -2815,13 +2815,13 @@ Uh huh. Well, there was a well on the site too, where we used to live. That's pr
 [02:26:55] Art Bell:  
 Well, it could be that somebody you know went into the well. I hate to even suggest that, but it's a possibility. Let's go to the phones. Bakersfield, I think.
 
-Caller 26:  
+[02:27:10] Caller 26:  
 Yep.
 
 [02:27:10] Art Bell:  
 Hi. Hi.
 
-Caller 26:  
+[02:27:12] Caller 26:  
 Can you hear me?
 
 [02:27:15] Art Bell:  
@@ -2875,7 +2875,7 @@ So I what you know I just didn't say anything about it, and the next day one of 
 [02:29:50] Art Bell:  
 Right.
 
-Caller 26:  
+[02:29:50] Caller 26:  
 And I, you know, since my grandmother is probably the most spiritual person, or she was the most spiritual person in my family. I called her up and I gave her the description of you know of the woman that I saw.
 
 [02:30:07] Art Bell:  

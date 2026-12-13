@@ -185,7 +185,7 @@ To give you an idea of a miss, I had predicted that I thought that there was goi
 [00:21:51] Art Bell:  
 All right, I would like to understand the context of your visions. When you have a vision, I take it that it comes after a period of meditation. Is that correct?
 
-Sean David Morton:  
+[00:21:59] Sean David Morton:  
 Yes, yes.
 
 [00:22:00] Art Bell:  
@@ -417,7 +417,7 @@ Okay.
 [00:47:22] Caller 1 (Starla):  
 Yes.
 
-Sean David Morton:  
+[00:47:24] Sean David Morton:  
 Hi.
 
 [00:47:25] Caller 1 (Starla):  
@@ -563,7 +563,7 @@ Kelso, Nevada?
 [00:55:52] Caller 3:  
 Montana.
 
-Art Bell:  
+[00:55:52] Art Bell:  
 Montana.
 
 [00:55:53] Sean David Morton:  
@@ -719,7 +719,7 @@ Well, I'm very interested in that, and I will. Was it? Let's see. Right, Februar
 [01:10:14] Art Bell:  
 1988.
 
-Linda Moulton Howe:  
+[01:10:14] Linda Moulton Howe:  
 Oh, long time.
 
 [01:10:14] Art Bell:  
@@ -832,7 +832,7 @@ We continue now with your calls to Dreamland with Art Bell from the Kingdom of N
 [01:16:46] Art Bell:  
 We do, and this just in, yeah, we're just getting word that there has been a 7.5 earthquake in New Zealand. Says my faxer John. Wow, 7.5 earthquake in New Zealand. Yikes, just in. And I believe that that is an accurate report. I've got it from one other source, though not yet from the networks. So there you have it, ladies and gentlemen. We'll get back to Sean David Morton. More predictions, more questions. Many of them coming in, which we'll get to in just a moment, by fax.
 
-Art Bell:  
+[01:17:20] Art Bell:  
 I'm back now to Sean. And Sean, we too frequently we've got affiliates in Alaska and Hawaii. And here's a fax from John, who wants to know how about some predictions for the states of Alaska and Hawaii from your guests. All we hear about are predictions for the continental U.S.
 
 [01:17:39] Sean David Morton:  
@@ -932,7 +932,7 @@ They can remove what?
 [01:26:23] Caller 5 (Alan):  
 Implants using psychic
 
-Art Bell:  
+[01:26:24] Art Bell:  
 Oh, implants.
 
 [01:26:25] Caller 5 (Alan):  
@@ -1036,16 +1036,16 @@ I'm calling from Oregon, Portland Oregon.
 [01:30:08] Art Bell:  
 All right.
 
-Caller 7:  
+[01:30:11] Caller 7:  
 Miss Moulton talked about the UFOs. It is a large claim, I don't believe in it. But why are they coming to Earth? Why? Why?
 
 [01:30:45] Sean David Morton:  
 I don't know, I've never met any myself. I've never asked them that question. You know, all we can do is speculate and the whole field of UFO investigation is very much like Zen koan, it ultimately doesn't make any sense. You ultimately run into black walls where you, all you can do is speculate what's on the other side of it. I mean I can tell you my theory.
 
-Art Bell:  
+[01:31:03] Art Bell:  
 Go ahead.
 
-Sean David Morton:  
+[01:31:03] Sean David Morton:  
 My theory is that I do believe that not only has the planet been visited since the beginning of recorded history so this is not a recent thing at all. They've been reported in the Bible. I mean, every ancient civilization has a very specific mythology based on this. But there is the possibility that human beings themselves are a star-spanning race of beings that we in fact come from other planets and other star systems and other solar systems and have traveled here through thousands of years and settled on this planet.
 
 It may be now that the Earth itself is a fascinating laboratory. If you look at it from what I believe to be an extraterrestrial point of view, and you look at the fact that on planet Earth human beings live a very short period of time relative to their lifespans. Remember, human beings used to live a thousand to about fifteen hundred years or so back in the bad old days in the Bible. Now we live to be about a hundred or so if we're lucky. We have very short lifespans. We breed very very rapidly and we mutate very favorably under a very harsh, very dirty, radioactive sun. So we are the perfect laboratory for all of these species and beings to come from all over the universe to do experiments on. They pick people up. They'll do an experiment on the person. They'll put a probe on them, very much like a tracking device, like we put on an animal. Put them back, see what their development is like. Pick them up at a number of different points in their lives.
@@ -1060,13 +1060,13 @@ Yeah, I understand. I really like your characterization of us as beings sort of 
 [01:32:57] Caller 8 (Moki):  
 Hi, Art. This is Moki in Machesney Park.
 
-Art Bell:  
+[01:33:00] Art Bell:  
 Where is that?
 
 [01:33:01] Caller 8 (Moki):  
 Illinois.
 
-Art Bell:  
+[01:33:02] Art Bell:  
 Illinois, alright.
 
 [01:33:03] Caller 8 (Moki):  
@@ -1103,7 +1103,7 @@ fan a fire and watch it heat up. Well, [unclear: adding]. Okay, now with respect
 [01:36:29] Sean David Morton:  
 Well, it specifically goes back to what I was saying before: is that this is what's so fun and so fascinating, and yet ultimately frustrating about the entire field
 
-Art Bell:  
+[01:36:37] Art Bell:  
 It's true.
 
 [01:36:38] Sean David Morton:  
@@ -1274,7 +1274,7 @@ Well, there's a couple of books on it that are pretty interesting. There's Morni
 [01:47:29] Caller 13 (Bryce):  
 Uh huh. There's the Spear of Destiny.
 
-Sean David Morton:  
+[01:47:31] Sean David Morton:  
 I'm sorry, the Spear of Destiny.
 
 [01:47:33] Caller 13 (Bryce):  

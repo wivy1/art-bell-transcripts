@@ -937,7 +937,10 @@ Ask every one of them. Oh, yes, it works. And they also all say, but the governm
 I wish there's something I could tell you, but I can't tell you. Something I happen to know about.
 
 [01:53:38] Art Bell:  
-Oh, really? Well,
+Oh, really?
+
+[01:53:40] Paul F. Eno:  
+Well, I...
 
 [01:53:42] Art Bell:  
 Just whisper it in my ear here.
@@ -1286,10 +1289,13 @@ But I'll have to.
 Oh ho! You've got to pick it up. Albert, in Northern California. You're on with Paul Eno.
 
 [02:29:00] Caller 6 (Albert):  
-Hi, thank you. Yeah, I have a kind of a question and comment for your guest. He said a little while ago that the early Christians did not believe in hell, and I want to know where he got that from because I have statements right here from Ignatius of Antioch, Clement [unclear audio from 02:29:14 to 02:30:00]
+Hi, thank you. Yeah, I have a kind of a question and comment for your guest. He said a little while ago that the early Christians did not believe in hell, and I want to know where he got that from because I have statements right here from Ignatius of Antioch, Clement, and Irenaeus. Ignatius and Clement were contemporaries with the apostles. Igna- and Irenaeus was one generation after the Apostle John, and they had- they wrote epistles where they said that there's an everlasting hellfire. So I want to know where your, your guest got that idea that the early Christians did not believe in hell.
+
+[02:29:34] Art Bell:  
+All right, Paul?
 
 [02:29:34] Paul F. Eno:  
-In hell. It's not a literal place. What I'm saying is, they didn't believe in a literal place of fire and brimstone. They believed in in hell, but as a place of separation from God, self-imposed separation from God. Okay, you can't read this stuff in English and think it's what it says in Greek. You just
+Okay. Well, the, the, the people you mention are old friends of mine, okay? You have to under- understand that the, the term hell is, is not what it means today, okay? God is a consuming fire. I mean, somehow people just don't take seriously how hellish it can be to be separated from God. God was described as a consuming fire. If you hate God, if you separate yourself from God, you are in hell. It's not a literal place. What I'm saying is, they didn't believe in a literal place of fire and brimstone. They believed in in hell, but as a place of separation from God, self-imposed separation from God. Okay, you can't read this stuff in English and think it's what it says in Greek. You just
 
 [02:30:18] Art Bell:  
 All right.

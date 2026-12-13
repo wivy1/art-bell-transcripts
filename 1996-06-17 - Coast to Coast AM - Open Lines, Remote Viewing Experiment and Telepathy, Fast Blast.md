@@ -953,16 +953,16 @@ Long distance minutes.
 Yes, sir.
 
 [00:53:19] Art Bell:  
-We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, " Man, you never advertise anything for twenty bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for twenty bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air.
+We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, " Man, you never advertise anything for twenty bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for twenty bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
 
-[00:53:55] Caller (unidentified):  
-Hi.
+[00:54:00] Caller 13:  
+Hello.
 
-[00:53:56] Art Bell:  
-No, you're not. West of the Rockies, you're on the air. Good morning. Hello. Hello. Hello.
+[00:54:00] Art Bell:  
+Hello.
 
 [00:54:01] Caller 13:  
-This is Art.
+This is Art?
 
 [00:54:03] Art Bell:  
 Yes, it is.

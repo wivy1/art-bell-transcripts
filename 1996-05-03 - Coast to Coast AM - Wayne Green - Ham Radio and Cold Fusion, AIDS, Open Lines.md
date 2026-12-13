@@ -2671,7 +2671,7 @@ Using ultraviolet for that, and that is one of the books on my list of books peo
 [02:13:49] Art Bell:  
 All right, east of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:13:53] Caller (unidentified):  
+[02:13:53] Caller 11:  
 Hi, Art. Say, Mister Green reminds me of a person who I have done some reading about lately, named Buckminster Fuller. I wonder if Mister Green ever knew Mister Fuller and if he had anything to say about him.
 
 [02:14:03] Wayne Green:  
@@ -2746,55 +2746,55 @@ A filter.
 [02:15:16] Art Bell:  
 First-time caller line, you're on the air with Wayne Green. Hi.
 
-[02:15:21] Caller 11:  
+[02:15:21] Caller 12:  
 Hi.
 
 [02:15:22] Art Bell:  
 Where are you?
 
-[02:15:22] Caller 11:  
+[02:15:22] Caller 12:  
 I'm in North Hills, California.
 
 [02:15:25] Art Bell:  
 All right. Go ahead. Turn your radio off and go.
 
-[02:15:29] Caller 11:  
+[02:15:29] Caller 12:  
 Yes, I'd like to. This is my first-time call here. What I'd like to say is, if I could just have like
 
 [02:15:36] Art Bell:  
 Turn turn your radio off, sir.
 
-[02:15:38] Caller 11:  
+[02:15:38] Caller 12:  
 Yes.
 
 [02:15:38] Art Bell:  
 How's that? Just turn it off.
 
-[02:15:40] Caller 11:  
+[02:15:40] Caller 12:  
 Okay. What I'd like to say is, is First off, if I could just have forty-five seconds just to mention a couple of things. First off, is there an element fifteen, and if so, how is it spelled? Oh, sir, I'm
 
 [02:15:56] Art Bell:  
 I'm going to ask you again to turn your radio off, and it'd be the last time I'm going to ask. Okay.
 
-[02:16:01] Caller 11:  
+[02:16:01] Caller 12:  
 Yes, sir. It's turned off.
 
 [02:16:03] Art Bell:  
 Yeah. Thank. Thank you.
 
-[02:16:04] Caller 11:  
+[02:16:04] Caller 12:  
 Number two, footprints on the moon. Is it regular sand? And if there is, there's no atmosphere there. Would they leave footprints? Number three, the rocket imprints that were left from the rocket leaving. Same thing. It's a regular sand. There's no air. Number four, John Glenn on down.
 
 [02:16:24] Art Bell:  
 Hold on. Look, we can't take a whole laundry list here. Let's take them one at a time. Element fifteen.
 
-[02:16:29] Caller 11:  
+[02:16:29] Caller 12:  
 One fifteen.
 
 [02:16:30] Art Bell:  
 Oh, one fifteen.
 
-[02:16:33] Caller 11:  
+[02:16:33] Caller 12:  
 Is there such a thing?
 
 [02:16:35] Wayne Green:  
@@ -2806,46 +2806,46 @@ Yeah, as far as we know, there's been speculation about one fifteen with Bob Laz
 [02:16:49] Wayne Green:  
 Up in the radioactive
 
-[02:16:50] Caller 11:  
+[02:16:50] Caller 12:  
 Elements
 
 [02:16:51] Art Bell:  
 There, and I'm
 
-[02:16:52] Caller 11:  
+[02:16:52] Caller 12:  
 Working down in the twenties.
 
 [02:16:53] Art Bell:  
 Yeah.
 
-[02:16:54] Caller 11:  
+[02:16:54] Caller 12:  
 Okay, the sun and the shadows.
 
 [02:16:58] Wayne Green:  
 Mm-hmm.
 
-[02:16:59] Caller 11:  
+[02:16:59] Caller 12:  
 If
 
-[02:17:00] Caller 11:  
+[02:17:00] Caller 12:  
 Well, we know what it would be on Earth. What would it be there? Well, if we've never been there, how do you know? How do you know that would cross?
 
 [02:17:08] Wayne Green:  
 Pardon me.
 
-[02:17:09] Caller 11:  
+[02:17:09] Caller 12:  
 How would you know if the shadows would cross, and what angle everything would be at, if we never were there, or we're just going off what you know, from here.
 
 [02:17:16] Wayne Green:  
 Yeah. Well, it's a it's a simple matter of mathematics, and the sun shines straight, and you can measure the angle. It has nothing to do with where it is. Atmosphere doesn't change the angles that the sun shines. Mm-hmm. So if you have two people standing almost side by side, and one has a short shadow, and the other has a long shadow, how do you do that from one radiation from
 
-[02:17:45] Caller 11:  
+[02:17:45] Caller 12:  
 One light source?
 
 [02:17:47] Art Bell:  
 It's a good point.
 
-[02:17:49] Caller 11:  
+[02:17:49] Caller 12:  
 Okay. And as far as the rocket blast on the sand and the footprints, with is it regular sand and no air for both of those questions? There's
 
 [02:17:57] Wayne Green:  
@@ -2854,43 +2854,43 @@ No air, no moisture, whatever.
 [02:18:00] Art Bell:  
 Okay, east of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:18:05] Caller 12:  
+[02:18:05] Caller 13:  
 Hi, I just wanted to tell you this is the best program you've ever had. I love it.
 
 [02:18:09] Art Bell:  
 Where are you, dear?
 
-[02:18:10] Caller 12:  
+[02:18:10] Caller 13:  
 In Oklahoma City.
 
 [02:18:11] Art Bell:  
 Oklahoma City. Yeah. All right.
 
-[02:18:13] Caller 12:  
+[02:18:13] Caller 13:  
 And I'm gonna, I, I have tons of questions. I mean, I could talk to this guy forever. More his, his show.
 
 [02:18:19] Art Bell:  
 All right, I answer everything. All right, we'll go ahead and launch a question.
 
-[02:18:23] Caller 12:  
+[02:18:23] Caller 13:  
 Well, I'm gonna, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is the great, this program you've ever had. I'm just laughing. I love it.
 
 [02:18:34] Art Bell:  
 All right. Well, I'm, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?
 
-[02:18:47] Caller 13:  
+[02:18:47] Caller 14:  
 I'm in
 
 [02:18:48] Art Bell:  
 Salt Lake City. Salt Lake City. All right.
 
-[02:18:51] Caller 13:  
+[02:18:51] Caller 14:  
 I was just curious. They, you used to advertise a an air filter that used ozone, I believe, or
 
 [02:18:59] Art Bell:  
 No, it's it was not an air filter, dear. It it was something that intro introduced ozone into the air, ozone and ions, and it takes particulate matter out of the air, and it works very well. Thank you.
 
-[02:19:11] Caller 13:  
+[02:19:11] Caller 14:  
 Well, I wondered, you know, they talk about ozone damaging the atmosphere and so on. So, I just wondered if Mr. Green had heard of this and if he had an opinion
 
 [02:19:22] Art Bell:  
@@ -2920,43 +2920,43 @@ Yep, it should be up here in about. Well, I can just see it coming over the hori
 [02:21:56] Art Bell:  
 There you are. All right, back to the phones, Wayne. West of the Rockies, you're on the air with Wayne Green. Good evening,
 
-[02:22:02] Caller 14:  
+[02:22:02] Caller 15:  
 Wayne Green.
 
 [02:22:03] Art Bell:  
 Wayne Green.
 
-[02:22:05] Caller 14:  
+[02:22:05] Caller 15:  
 Oh, I thought this was. I've
 
 [02:22:07] Art Bell:  
 Got a guest.
 
-[02:22:08] Caller 14:  
+[02:22:08] Caller 15:  
 Are
 
 [02:22:09] Art Bell:  
 You not listening to your radio, sir?
 
-[02:22:11] Caller 14:  
+[02:22:11] Caller 15:  
 Yes, I
 
 [02:22:12] Art Bell:  
 Am. Well, then you should know.
 
-[02:22:14] Caller 14:  
+[02:22:14] Caller 15:  
 Well, I thought this was the Bell Show.
 
 [02:22:18] Art Bell:  
 Yes, it is. This is Art Bell.
 
-[02:22:20] Caller 14:  
+[02:22:20] Caller 15:  
 Oh, is this you, Art? Yes,
 
 [02:22:22] Art Bell:  
 But I've got a guest.
 
-[02:22:24] Caller 14:  
+[02:22:24] Caller 15:  
 No. Oh, never mind the guest.
 
 Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art. for that question on on the moon or why it leaves prints. Hello. Hello. Oh, the reason being is that all of the moon material is paramagnetic. If you recall.
@@ -2964,76 +2964,76 @@ Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art. for that questi
 [02:22:49] Art Bell:  
 I don't.
 
-[02:22:50] Caller 14:  
+[02:22:50] Caller 15:  
 Yeah, and so it it it kind of acts as if you remember, like if you have a glass table and you put metal on it, you put a magnet underneath it. Now, I hate to tell you this, but I happen to be a specialist on the moon. And why
 
 [02:23:08] Art Bell:  
 Would you hate to tell me that?
 
-[02:23:09] Caller 14:  
+[02:23:09] Caller 15:  
 Well, I I'm a little reticent to say what I know about it. like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
 
 [02:23:22] Art Bell:  
 All right. Well, what are your qualifications? You're an expert.
 
-[02:23:24] Caller 14:  
+[02:23:24] Caller 15:  
 I studied it for over 60 years.
 
 [02:23:27] Art Bell:  
 Okay.
 
-[02:23:28] Caller 14:  
+[02:23:28] Caller 15:  
 And I'm, in fact, I'm applying for 31 Nobel prizes, and I'm not doing.
 
 [02:23:34] Art Bell:  
 You're applying for 31 Nobel prizes.
 
-[02:23:36] Caller 14:  
+[02:23:36] Caller 15:  
 Yeah. I'm not doing thesis. I'm going to do a presentation, and I guarantee you, I'm going to devastate the entire scientific world with the information I have. So
 
 [02:23:49] Art Bell:  
 That's what I like-ambition.
 
-[02:23:50] Caller 14:  
+[02:23:50] Caller 15:  
 Well, there's several other things. A real nice fellow, Doctor Kubrick at Stanford Research Institute has been working on the oh the cold fusion.
 
-[02:24:10] Caller 14:  
+[02:24:10] Caller 15:  
 Yeah, cold fusion.
 
 [02:24:11] Wayne Green:  
 I know Kubrick.
 
-[02:24:12] Caller 14:  
+[02:24:12] Caller 15:  
 Yeah, he's a nice fellow, and you know he lost a fellow down there got killed because they had an explosion.
 
 [02:24:17] Wayne Green:  
 Yep.
 
-[02:24:18] Caller 14:  
+[02:24:18] Caller 15:  
 And that was
 
 [02:24:19] Wayne Green:  
 Early on.
 
-[02:24:20] Caller 14:  
+[02:24:20] Caller 15:  
 Yeah, right.
 
 [02:24:21] Wayne Green:  
 Since then, there's been a couple more explosions, but nobody hurt.
 
-[02:24:26] Caller 14:  
+[02:24:26] Caller 15:  
 Huh. Well,
 
 [02:24:26] Wayne Green:  
 One down here in Winchester, New Hamp. Pardon me, Massachusetts.
 
-[02:24:29] Caller 14:  
+[02:24:29] Caller 15:  
 Uh huh. Well, I'll tell you a little secret. I've already played with something that's far, far more overwhelming than cold fusion.
 
 [02:24:39] Art Bell:  
 What is it?
 
-[02:24:39] Caller 14:  
+[02:24:39] Caller 15:  
 What is that? Well, a friend of mine, an old timer, has already perfected it, and we're sitting on it. What is it? Well, what it is, it's superconductivity at room temperature.
 
 [02:24:50] Art Bell:  
@@ -3063,49 +3063,49 @@ If you can generate it at home, you don't have to have wires anymore.
 [02:25:46] Art Bell:  
 Yeah, that's a very good point. First time caller line, you're on the air with Wayne Green. Where are you, please?
 
-[02:25:51] Caller 15:  
+[02:25:51] Caller 16:  
 Pleasanton, California.
 
 [02:25:52] Art Bell:  
 All right, go ahead.
 
-[02:25:54] Caller 15:  
+[02:25:54] Caller 16:  
 Oh, okay, I got my radio going, so I'm. Well, turn it
 
 [02:25:57] Art Bell:  
 Off.
 
-[02:25:57] Caller 15:  
+[02:25:57] Caller 16:  
 Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as as a phony moon landing, and forty
 
-[02:26:19] Caller 15:  
+[02:26:19] Caller 16:  
 Billion dollars.
 
-[02:26:20] Caller 15:  
+[02:26:20] Caller 16:  
 Pardon me.
 
-[02:26:21] Caller 15:  
+[02:26:21] Caller 16:  
 Four zero forty billion dollars.
 
-[02:26:24] Caller 15:  
+[02:26:24] Caller 16:  
 Yeah, that that makes sense to me. The money does, but I'm looking at maybe some other angles. I realize they have to justify the funds, so they're going to set up a studio somewhere and and shoot it. And I have a very open mind. I haven't decided what I believe yet. And a matter of fact, I'm getting really in my old age here, Art. You're killing me off. I thought I was a strongly convicted person, and all of a sudden I'm the. I am. I have no convictions at all. I change my mind from one minute to the next here with your show.
 
 [02:26:50] Art Bell:  
 Huh.
 
-[02:26:52] Caller 15:  
+[02:26:52] Caller 16:  
 I'm trying to look at what maybe the big picture would be. I know they're they're you know gearing up the nation for all the little things that they're pulling, kind of like you did with your your Rockwell materials. I know the other night you mentioned that someone asked you if you were going to definitely tell us the results from this lab. And
 
 [02:27:10] Art Bell:  
 Yes, I am definitely going to tell the results. What's happened, Wayne? You wouldn't know about this. Somebody anonymously from Charleston, South Carolina, sent me materials supposedly gathered by their grandfather at Roswell. So I have alleged Roswell materials. I've got them off, getting them tested in a lab right now, and we'll see what happens. I I have no idea whether I've got junk or treasure. We'll find out. But that that is what the lady was referring to, west of the Rockies, you're on the air with Wayne Green. Hello.
 
-[02:27:50] Caller 16:  
+[02:27:50] Caller 17:  
 Yes.
 
 [02:27:50] Art Bell:  
 Yes. Hello.
 
-[02:27:51] Caller 16:  
+[02:27:51] Caller 17:  
 Yes.
 
 [02:27:51] Wayne Green:  
@@ -3114,49 +3114,49 @@ Turn off your radio.
 [02:27:54] Art Bell:  
 Yes. Thank you, Wayne.
 
-[02:27:56] Caller 16:  
+[02:27:56] Caller 17:  
 Okay, it's off.
 
 [02:27:57] Art Bell:  
 Good.
 
-[02:27:57] Caller 16:  
+[02:27:57] Caller 17:  
 Yeah, I've been on the road, so I just I've been listening to the program here, and I I haven't had a chance to write anything down. And one of you know I've got a lot of questions, but one of the one of the things I want to know is how can I get a transcript of this because I've been I haven't been able to catch it all.
 
 [02:28:13] Art Bell:  
 All right, sir. Listen to me. For those of you who want copies of this program, and I know there are going to be many, you can get them by calling one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. East of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:28:34] Caller 17:  
+[02:28:34] Caller 18:  
 Hello, Art Bell.
 
 [02:28:35] Art Bell:  
 Hello.
 
-[02:28:36] Caller 17:  
+[02:28:36] Caller 18:  
 Boy, it's been a long time. Wayne Green. Yeah. I'm a sightless ham operator, and I'm wondering if there would be possible for you to somehow or another get your ' 73 magazine recorded for we sightless hams who can't avail ourselves of that.
 
 [02:28:52] Art Bell:  
 It's a good point, Wayne. It's not that hard to do.
 
-[02:28:55] Caller 17:  
+[02:28:55] Caller 18:  
 Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and and and can I just get somebody send you a letter for me and get a list of all this stuff you have available. And you
 
 [02:29:17] Wayne Green:  
 Bet, I've got a list available.
 
-[02:29:19] Caller 17:  
+[02:29:19] Caller 18:  
 Well, let me ask this: How much money would I need to send to cover it all?
 
 [02:29:23] Wayne Green:  
 Well, the list is free, and then from then on, you can pick and choose my World Two World War Two submarine adventures, my travels telling people how they can travel inexpensively all over the world. I have a book out on how to repair all of the major problems of the U.S. government, and oh gosh, I've got a list of books that you're crazy if you haven't read.
 
-[02:29:48] Caller 17:  
+[02:29:48] Caller 18:  
 What's the name of the book that debunks the moon?
 
 [02:29:50] Wayne Green:  
 Oh, that's called NASA Mooned America. How appropriate! right? And the author is being very secretive. His name is Rene, and I have kind of an exclusive arrangement to sell these books for him.
 
-[02:30:11] Caller 17:  
+[02:30:11] Caller 18:  
 Okay, good.
 
 [02:30:11] Wayne Green:  
@@ -3165,133 +3165,133 @@ Most of the books I would say, with one or two exceptions, the books that I reco
 [02:30:24] Art Bell:  
 First time caller line, you're on the air with Wayne Green. Hi. Wayne Garrett. Wayne Green. Oh,
 
-[02:30:30] Caller 18:  
+[02:30:30] Caller 19:  
 Green. Like in red. Red green.
 
 [02:30:34] Art Bell:  
 What's what's on your mind, sir? Turn
 
-[02:30:35] Caller 18:  
+[02:30:35] Caller 19:  
 Off your radio.
 
 [02:30:36] Art Bell:  
 Yeah, turn off. Oh,
 
-[02:30:38] Caller 18:  
+[02:30:38] Caller 19:  
 We have to turn off radio.
 
 [02:30:41] Art Bell:  
 Yes, you do. East of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:30:45] Caller 19:  
+[02:30:45] Caller 20:  
 East Rockies Art Bell.
 
 [02:30:46] Art Bell:  
 Yes.
 
-[02:30:47] Caller 19:  
+[02:30:47] Caller 20:  
 How you doing?
 
 [02:30:48] Art Bell:  
 I'm doing fine. What's on your mind?
 
-[02:30:51] Caller 19:  
+[02:30:51] Caller 20:  
 Got a question. Now, one comment was when Wayne earlier tonight talked about the cold fusion experiment.
 
 [02:30:57] Art Bell:  
 Yes.
 
-[02:30:58] Caller 19:  
+[02:30:58] Caller 20:  
 He said that he used sodium bicarbonate.
 
 [02:31:01] Wayne Green:  
 Yeah. Potassium carbonate is better.
 
-[02:31:05] Caller 19:  
+[02:31:05] Caller 20:  
 Is potassium bicarbonate better?
 
 [02:31:07] Wayne Green:  
 Yeah.
 
-[02:31:07] Caller 19:  
+[02:31:07] Caller 20:  
 Okay. Ah, that's it. Thanks a lot.
 
 [02:31:09] Art Bell:  
 All right. Thank you, West of the Rockies. You're on the air with Wayne Green. Hi.
 
-[02:31:13] Caller 20:  
+[02:31:13] Caller 21:  
 Good morning, Art and Wayne. Dennis from Portland calling.
 
 [02:31:15] Art Bell:  
 Yes, Dennis.
 
-[02:31:16] Caller 20:  
+[02:31:16] Caller 21:  
 I have another celebrity ham operator to add to your list for you.
 
 [02:31:20] Art Bell:  
 All right.
 
-[02:31:20] Caller 20:  
+[02:31:20] Caller 21:  
 Major Jesse Marcel.
 
 [02:31:23] Art Bell:  
 Ah, junior.
 
-[02:31:24] Caller 20:  
+[02:31:24] Caller 21:  
 Senior.
 
 [02:31:24] Art Bell:  
 Senior.
 
-[02:31:25] Caller 20:  
+[02:31:25] Caller 21:  
 As a matter of fact,
 
 [02:31:26] Art Bell:  
 I thought I thought Senior had passed away.
 
-[02:31:29] Caller 20:  
+[02:31:29] Caller 21:  
 Yes, he had, but that is how the Roswell story was broken. A fellow that he used to talk to on the radio very often, a good friend of his, went to a Stanton Friedman lecture, and after the lecture, walked up to Stanton and mentioned what Marcel had told him, and asked him if he'd like to get in contact with him. And within a year, the Unsolved Mysteries special was on the air, and the rest is history.
 
 [02:31:56] Art Bell:  
 I'll be darned! I didn't know that.
 
-[02:31:58] Caller 20:  
+[02:31:58] Caller 21:  
 Yeah, I spent some time with Stanton Friedman, and he relayed that story to me. Pretty interesting how it broke through the ham radio.
 
 [02:32:05] Art Bell:  
 Yeah, fascinating. Well, score one more for ham radio. Thank you. East of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:32:12] Caller 21:  
+[02:32:12] Caller 22:  
 Good morning, Art and Wayne.
 
 [02:32:13] Art Bell:  
 Where are you, sir?
 
-[02:32:14] Caller 21:  
+[02:32:14] Caller 22:  
 I'm in Odessa, Texas.
 
 [02:32:15] Art Bell:  
 All right.
 
-[02:32:16] Caller 21:  
+[02:32:16] Caller 22:  
 And first of all, I wanted to say I don't mean to discredit Mr. Green or anybody in any way, and I'm the one that called and told you. I know that when you get the results back, you're going to report exactly, you know, what you get back. But what is to stop the government from saying, okay, this is what you can say and this is what you can't say, you know?
 
 [02:32:36] Art Bell:  
 Well, me.
 
-[02:32:38] Caller 21:  
+[02:32:38] Caller 22:  
 Well, I don't mean you. I mean Mr. Green.
 
 [02:32:39] Art Bell:  
 I see.
 
-[02:32:40] Caller 21:  
+[02:32:40] Caller 22:  
 Oh, the government, with one exception, has no control over what I say and usually hates it. Amen. Okay. Yeah, I have a simple procedure that Congress could enact, which would make it so that every government bureau would cut itself enthusiastically and cooperatively in half within three years. Great. I have a question for you, Mr. Green. And they would hate it on your book, the mending of the government, fixing what's wrong with the government. Yeah. Why are you not in the running for president? I'm not a good administrator. Ah, well, we'll vote for you. No, you don't want me in there running things. I have ideas. I do a lot of research, a lot of reading, and then I say put it all together and say, okay, here's what the best ideas that I have found anywhere in the world on these things.
 
 [02:33:33] Wayne Green:  
 Right.
 
-[02:33:34] Caller 21:  
+[02:33:34] Caller 22:  
 Those that can teach and those that can't do. Right.
 
 [02:33:38] Art Bell:  
@@ -3303,31 +3303,31 @@ Thank You.
 [02:33:40] Art Bell:  
 Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello. Good
 
-[02:34:00] Caller 22:  
+[02:34:00] Caller 23:  
 Morning, Art. Good morning, Wayne.
 
 [02:34:01] Art Bell:  
 Yes, good morning. Where are you?
 
-[02:34:02] Caller 22:  
+[02:34:02] Caller 23:  
 I'm in Baker, California, right now. I'm Steve from California. I actually live in Victorville. Okay. Truck driver.
 
 [02:34:08] Art Bell:  
 All
 
-[02:34:08] Caller 22:  
+[02:34:08] Caller 23:  
 Right. My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
 Try eight forty KVEG in Las Vegas, or eight ninety from Utah. Okay. Either one of those, or one thousand from Seattle. Okay.
 
-[02:34:28] Caller 22:  
+[02:34:28] Caller 23:  
 All right. Thank you very much.
 
 [02:34:29] Art Bell:  
 Is that it?
 
-[02:34:30] Caller 22:  
+[02:34:30] Caller 23:  
 My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, " Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
@@ -3336,25 +3336,25 @@ Okay. Well, yes, because that that would be the topic for a couple of hours. The
 [02:37:06] Art Bell:  
 All right, good Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:37:13] Caller 23:  
+[02:37:13] Caller 24:  
 Hi. Yes. International Radio.
 
 [02:37:15] Art Bell:  
 Thank you. And tell us where you're calling from.
 
-[02:37:17] Caller 23:  
+[02:37:17] Caller 24:  
 I'm calling from Houston.
 
 [02:37:18] Art Bell:  
 All right.
 
-[02:37:19] Caller 23:  
+[02:37:19] Caller 24:  
 I just wanted to ask. I saw seen a special this evening on TV on Spanish television. I'm not sure if y'all got to see that.
 
 [02:37:28] Art Bell:  
 No.
 
-[02:37:29] Caller 23:  
+[02:37:29] Caller 24:  
 No. It was all regarding UFO conspiracy and a whole bunch of other things. They mentioned something about sacred geometry. I wanted to see Wayne do anything about that.
 
 [02:37:39] Wayne Green:  
@@ -3468,70 +3468,70 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:42:22] Art Bell:  
 Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, " Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want.Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello.
 
-[02:47:56] Caller 24:  
+[02:47:56] Caller 25:  
 This is Andy from 1190 KEX.
 
 [02:47:58] Art Bell:  
 Hello, Andy. What's on your mind?
 
-[02:48:00] Caller 24:  
+[02:48:00] Caller 25:  
 Yeah. Time to play Tooth or Trash?
 
 [02:48:01] Art Bell:  
 No.
 
-[02:48:02] Caller 24:  
+[02:48:02] Caller 25:  
 No.
 
 [02:48:02] Art Bell:  
 No.
 
-[02:48:02] Caller 24:  
+[02:48:02] Caller 25:  
 How about those quick phone calls?
 
 [02:48:04] Art Bell:  
 No, not tonight, Andy. But thanks for the call. East of the Rockies, you're on the air.
 
-[02:48:09] Caller 25:  
+[02:48:09] Caller 26:  
 Good morning, Art.
 
 [02:48:10] Art Bell:  
 Good morning. where are you?
 
-[02:48:12] Caller 25:  
+[02:48:12] Caller 26:  
 Open forum.
 
 [02:48:13] Art Bell:  
 Yes, it is. Where are you?
 
-[02:48:15] Caller 25:  
+[02:48:15] Caller 26:  
 I beg your pardon?
 
 [02:48:15] Art Bell:  
 I said, where are you?
 
-[02:48:16] Caller 25:  
+[02:48:16] Caller 26:  
 Lafayette, Indiana.
 
 [02:48:17] Art Bell:  
 All right.
 
-[02:48:19] Caller 25:  
+[02:48:19] Caller 26:  
 I wanted to ask you a question about
 
-[02:48:20] Caller 25:  
+[02:48:20] Caller 26:  
 Your geo metros.
 
 [02:48:21] Art Bell:  
 All right.
 
-[02:48:21] Caller 25:  
+[02:48:21] Caller 26:  
 What was the longest trip you've ever taken?
 
 [02:48:24] Art Bell:  
 Cross country.
 
-[02:48:26] Caller 25:  
+[02:48:26] Caller 26:  
 Cross country. Yeah. Aren't you kind of a big guy?
 
 [02:48:29] Art Bell:  
@@ -3540,325 +3540,325 @@ About six foot one. Six feet.
 [02:48:31] Art Bell:  
 Mm-hmm.
 
-[02:48:33] Caller 25:  
+[02:48:33] Caller 26:  
 You don't have any trouble fitting in there?
 
 [02:48:34] Art Bell:  
 Not at all.
 
-[02:48:37] Caller 25:  
+[02:48:37] Caller 26:  
 Well, you've found a product that works for you.
 
 [02:48:40] Art Bell:  
 Yeah. Seat goes way back. I've got plenty of room. Sounds good. All right, thank you very much for the call. First-time caller line, you're on the air.
 
-[02:48:50] Caller 26:  
+[02:48:50] Caller 27:  
 Yeah, how you doing?
 
 [02:48:51] Art Bell:  
 Yeah, I'm doing fine. Turn your radio off.
 
-[02:48:55] Caller 26:  
+[02:48:55] Caller 27:  
 Turn my radio
 
 [02:48:56] Art Bell:  
 Off. Turn your radio off.
 
-[02:48:58] Caller 26:  
+[02:48:58] Caller 27:  
 Yeah, okay. Yeah,
 
-[02:48:59] Caller 26:  
+[02:48:59] Caller 27:  
 I'm doing fine.
 
 [02:49:00] Art Bell:  
 All right.
 
-[02:49:01] Caller 26:  
+[02:49:01] Caller 27:  
 There it goes.
 
 [02:49:02] Art Bell:  
 Where are you?
 
-[02:49:04] Caller 26:  
+[02:49:04] Caller 27:  
 I'm in Fort Wayne, Indiana.
 
 [02:49:06] Art Bell:  
 All right. What's on your mind?
 
-[02:49:09] Caller 26:  
+[02:49:09] Caller 27:  
 I was gonna call about the occult.
 
 [02:49:13] Art Bell:  
 The occult. You heard the little story I read. What do you want to say about the occult? You want a ticket? No, I
 
-[02:49:22] Caller 26:  
+[02:49:22] Caller 27:  
 Didn't hear the story you
 
 [02:49:24] Art Bell:  
 Read. You didn't. Well, it's it involves some boys in San Luis Obispo who tortured, raped, and murdered a fifteen-year-old girl so they might get a ticket to hell.
 
-[02:49:34] Caller 26:  
+[02:49:34] Caller 27:  
 Well, that's Satanism.
 
 [02:49:35] Art Bell:  
 Yeah,
 
-[02:49:36] Caller 26:  
+[02:49:36] Caller 27:  
 That's not the occult.
 
 [02:49:37] Art Bell:  
 Well, the Satanism is a part of the is an occult part of the occult, I believe.
 
-[02:49:44] Caller 26:  
+[02:49:44] Caller 27:  
 Yeah, part of it.
 
 [02:49:45] Art Bell:  
 Mm-hmm. Are you are you into this sort of thing?
 
-[02:49:48] Caller 26:  
+[02:49:48] Caller 27:  
 Well, I would.
 
 [02:49:50] Art Bell:  
 You were. Yeah. Do you torture and murder anybody?
 
-[02:49:54] Caller 26:  
+[02:49:54] Caller 27:  
 No, I didn't torture or murder anybody.
 
 [02:49:56] Art Bell:  
 That's good point for you.
 
-[02:49:58] Caller 26:  
+[02:49:58] Caller 27:  
 But I did cast a spell one
 
 [02:50:01] Art Bell:  
 Time. On on a person.
 
-[02:50:04] Caller 26:  
+[02:50:04] Caller 27:  
 Yep.
 
 [02:50:05] Art Bell:  
 For what reason?
 
-[02:50:07] Caller 26:  
+[02:50:07] Caller 27:  
 To have her.
 
 [02:50:09] Art Bell:  
 Ooh. Well, did you get her?
 
-[02:50:16] Caller 26:  
+[02:50:16] Caller 27:  
 No, I didn't get her, but
 
 [02:50:18] Art Bell:  
 So it didn't work.
 
-[02:50:20] Caller 26:  
+[02:50:20] Caller 27:  
 Yeah, it worked.
 
 [02:50:22] Art Bell:  
 Well, then why didn't you get her?
 
-[02:50:23] Caller 26:  
+[02:50:23] Caller 27:  
 But I backed down.
 
 [02:50:24] Art Bell:  
 You backed down. She came after you with glassy eyes, staring into the distance, wanting your body, and you turned her down. Is that right? Yeah,
 
-[02:50:33] Caller 26:  
+[02:50:33] Caller 27:  
 Pretty much.
 
 [02:50:34] Art Bell:  
 All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it. My does it work? Does anybody know? Can you can you cast a spell and get somebody? West of the Rockies, you're on the air. Hi. Hi. Hello.
 
-[02:50:56] Caller 27:  
+[02:50:56] Caller 28:  
 Hello, Art.
 
 [02:50:56] Art Bell:  
 Yes.
 
-[02:50:57] Caller 27:  
+[02:50:57] Caller 28:  
 Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KBC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
 
 [02:51:12] Art Bell:  
 Sure. I believe you've got an FM station in the Palm Springs area. Yeah. WZ, right? Yeah. How about that?
 
-[02:51:21] Caller 27:  
+[02:51:21] Caller 28:  
 Does that carry you? Yes. Okay, I'll give it a try. Hey, another thing. In all fairness, Wayne Green calling. Basically, Neil Armstrong, a liar. How don't you have Neil Armstrong on your program?
 
 [02:51:33] Art Bell:  
 I'd love to.
 
-[02:51:35] Caller 27:  
+[02:51:35] Caller 28:  
 Get him on there. Have him give me a call. I don't know him personally, but I.
 
 [02:51:39] Art Bell:  
 Well, that makes two of us. So I can't just call Neil Armstrong up because I don't have his number.
 
-[02:51:45] Caller 27:  
+[02:51:45] Caller 28:  
 But I think that'd only be fair because you know I mean that'd have to be a terrible because all the people involved and you know NASA didn't just
 
 [02:51:53] Art Bell:  
 Well my experience with Wayne Green's statements and Richard C. Hoagland's statements and Edgar Mitchell's statements are if you examine them all carefully without quite saying so they're all calling each other liars, right? So I wrote a letter, a little letter that I put up on my I think it's up on my web page. I don't know if it's up there yet or not. However, I said what I feel about all of this, and that is, I don't call anybody a liar. I give people airtime. I gave Richard C. Hoagland a great deal of airtime, and let him say what he wanted to say. Then I gave Edgar Mitchell time and let him say what he wanted to say. And I just now gave Wayne Green time, and let him say what he wanted to say. And that's the way I do interviews. I don't bring people on here to call them liars. I don't do that. I let them come on and say what they want to say, and let you all determine for yourself what the truth is. And that is my style of interviewing. Somebody called me up and said, " Oh, you ought to call him a liar." Well, I don't do that. I don't do that. That's up to you. I allow airtime for the information to be dispensed, and I allow you all to be the the judges of that information. So, there you are, east of the Rockies. You're on the air. Hello.
 
-[02:53:20] Caller 28:  
+[02:53:20] Caller 29:  
 Hello, Art Bell.
 
 [02:53:21] Art Bell:  
 Yes, sir.
 
-[02:53:22] Caller 28:  
+[02:53:22] Caller 29:  
 It's JB in Central
 
 [02:53:24] Art Bell:  
 Kentucky. Howdy.
 
-[02:53:24] Caller 28:  
+[02:53:24] Caller 29:  
 Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, " Why now?" and " What's going on?" and " Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
 
 [02:53:53] Art Bell:  
 A common threat, a common enemy? Yes, indeed.
 
-[02:53:55] Caller 28:  
+[02:53:55] Caller 29:  
 Yeah.
 
-[02:53:56] Caller 28:  
+[02:53:56] Caller 29:  
 So
 
 [02:53:56] Art Bell:  
 That's true.
 
-[02:53:57] Caller 28:  
+[02:53:57] Caller 29:  
 Now, now, I'm not suggesting that it's happening this way, but I'm suggesting it could be used this way, and a common enemy presented to the world would cause the world to rush together and form the new world order and solidify the whole thing.
 
 [02:54:10] Art Bell:  
 You're right.
 
-[02:54:11] Caller 28:  
+[02:54:11] Caller 29:  
 So I thought about that. I want to pass it along to you. Just bounce it off you, see what you thought.
 
 [02:54:15] Art Bell:  
 All right, thank you. Of course, that's possible. Ronald Reagan made many references to it. Many others have made reference to it, and it could either be real or cooked up. Either way, there would be roughly the same effect, wouldn't there? Common enemy, a fight for survival that required the resources of all, and then some. West of the Rockies, you're on the air. Hello.
 
-[02:54:45] Caller 29:  
+[02:54:45] Caller 30:  
 Hi, Arabelle. How's it going?
 
 [02:54:47] Art Bell:  
 Fine.
 
-[02:54:48] Caller 29:  
+[02:54:48] Caller 30:  
 I had a. Did you have a show not too long ago about Bigfoot?
 
 [02:54:53] Art Bell:  
 Yes.
 
-[02:54:54] Caller 29:  
+[02:54:54] Caller 30:  
 Hey, cool. Yeah, I was. I think I heard that show, and I had to comment on. I've seen a couple footprints when I was a. I don't know, just got my driver's license. I guess at 16, I was up driving with a buddy of mine up on Mount St. Helens.
 
 [02:55:09] Art Bell:  
 And you saw big footprints.
 
-[02:55:11] Caller 29:  
+[02:55:11] Caller 30:  
 Yes. Mm-hmm. I mean, they were so real that I see the bunch of people's, you know, tennis shoe prints.
 
 [02:55:18] Art Bell:  
 Yes.
 
-[02:55:18] Caller 29:  
+[02:55:18] Caller 30:  
 And then I'd say there was probably 10 or 11 prints that were like four or five times the size of a human, the regular ten shoe. that was you could see the toe prints.
 
 [02:55:33] Art Bell:  
 Right,
 
-[02:55:33] Caller 29:  
+[02:55:33] Caller 30:  
 They went from big toe to little toe. They looked like a human print, but it was like maybe a size twenty six.
 
 [02:55:40] Art Bell:  
 Holy mackerel!
 
-[02:55:41] Caller 29:  
+[02:55:41] Caller 30:  
 And
 
 [02:55:41] Art Bell:  
 Can you imagine? Can you imagine what would be attached to that?
 
-[02:55:45] Caller 29:  
+[02:55:45] Caller 30:  
 Yeah, I could just imagine. But I was I was so scared that I I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
 
 [02:55:58] Art Bell:  
 Yeah,
 
-[02:55:58] Caller 29:  
+[02:55:58] Caller 30:  
 And I seen them in the snow.
 
 [02:56:00] Art Bell:  
 Uh huh. Turned around, went back the other way.
 
-[02:56:02] Caller 29:  
+[02:56:02] Caller 30:  
 Oh yeah, real fast.
 
 [02:56:03] Art Bell:  
 I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there east of the Rockies. You're on the air. Hi.
 
-[02:56:19] Caller 30:  
+[02:56:19] Caller 31:  
 Yes, good morning, Art.
 
 [02:56:19] Art Bell:  
 Good morning to you.
 
-[02:56:21] Caller 30:  
+[02:56:21] Caller 31:  
 Good morning. I'm calling from Winnipeg, Manitoba.
 
 [02:56:23] Art Bell:  
 Yes, sir.
 
-[02:56:24] Caller 30:  
+[02:56:24] Caller 31:  
 And my name is Val.
 
 [02:56:25] Art Bell:  
 All right, Val.
 
-[02:56:26] Caller 30:  
+[02:56:26] Caller 31:  
 And that's short for Valentine. How are you?
 
 [02:56:29] Art Bell:  
 I'm fine.
 
-[02:56:29] Caller 30:  
+[02:56:29] Caller 31:  
 Good. Now I have some quickies here. Now four things, inquiries. Now number one, you're talking about the short possibility of being on short wave.
 
 [02:56:39] Art Bell:  
 Yes.
 
-[02:56:40] Caller 30:  
+[02:56:40] Caller 31:  
 Has there been any progress in the
 
 [02:56:42] Art Bell:  
 Yes
 
-[02:56:43] Caller 30:  
+[02:56:43] Caller 31:  
 Area of that venture?
 
 [02:56:45] Art Bell:  
 Yes.
 
-[02:56:47] Caller 30:  
+[02:56:47] Caller 31:  
 Okay. And will there be? Will there be a a target date, or have you set down a target date of when?
 
 [02:56:53] Art Bell:  
 No.
 
-[02:56:53] Caller 30:  
+[02:56:53] Caller 31:  
 You might. Okay.
 
 [02:56:54] Art Bell:  
 No, we'll let you know. We're working on it. We're we're not doing it the slow, slow, painful way, or maybe we are. We're going to do it the right way, and when we come up, it will be with millions of watts.
 
-[02:57:07] Caller 30:  
+[02:57:07] Caller 31:  
 Okay, thank you. Now, number two, there was a pill that you mentioned the other night. I believe it was on the Monday night program, or it could have been on Sunday's repeat about a pill for obese people
 
 [02:57:22] Art Bell:  
 That
 
-[02:57:22] Caller 30:  
+[02:57:22] Caller 31:  
 Tricks the brain. Now, is that has that that that has been approved by FDA? That's
 
 [02:57:28] Unknown Speaker 27:  
@@ -3867,25 +3867,25 @@ Right.
 [02:57:28] Art Bell:  
 I believe FDA has or is in the process of approving it right now. Yes.
 
-[02:57:34] Caller 30:  
+[02:57:34] Caller 31:  
 Huh. So it will be out within a matter of months.
 
 [02:57:37] Art Bell:  
 Yes.
 
-[02:57:37] Caller 30:  
+[02:57:37] Caller 31:  
 Four years. Okay. Now that what is the
 
 [02:57:40] Art Bell:  
 Not not necessarily up there in Manitoba, though the FDA does not approve or disapprove things for for Canada?
 
-[02:57:48] Caller 30:  
+[02:57:48] Caller 31:  
 Yes. Well, it'll be it'll be here. And what what is the name of that bill, please?
 
 [02:57:52] Art Bell:  
 I'm sorry, I have no idea.
 
-[02:57:54] Caller 30:  
+[02:57:54] Caller 31:  
 Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage the transmission into neutral, and then it will engage as soon as you take your foot off the brake.
 
 [02:59:00] Art Bell:  
@@ -3906,370 +3906,370 @@ And I'll tell you, with the surveys coming in the way they are, it's going to be
 [03:00:48] Art Bell:  
 Like a kid's dream come true, you know. It really is. L.A. is the second largest market in the United States, and we cleaned it up, along with so many others. It's great. Thank you all. It's going to be a good reason for me to celebrate. Probably get stinky faced later this weekend, and I don't do that very frequently. And I think this weekend's going to be an exception. East of the Rockies, you're on the air. Hello.
 
-[03:01:20] Caller 31:  
+[03:01:20] Caller 32:  
 Art.
 
 [03:01:21] Art Bell:  
 Yes.
 
-[03:01:22] Caller 31:  
+[03:01:22] Caller 32:  
 This is Rick in Greenville, South Carolina, listening to you on W O R D.
 
 [03:01:25] Art Bell:  
 How you doing, Rick?
 
-[03:01:26] Caller 31:  
+[03:01:26] Caller 32:  
 Oh, just fine. I wanted to ask you about Gordon Michael.
 
 [03:01:30] Art Bell:  
 Sure.
 
-[03:01:30] Caller 31:  
+[03:01:30] Caller 32:  
 I haven't heard you say anything tonight.
 
 [03:01:31] Art Bell:  
 Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air. Oh, I missed. I missed. I was listening on and off through the night. I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
 
-[03:01:46] Caller 31:  
+[03:01:46] Caller 32:  
 Well, don't have a computer, but could you just tell me what basically what his announcement was? Would you mind?
 
 [03:01:51] Art Bell:  
 You mean the part about the end of Greenville?
 
-[03:01:54] Caller 31:  
+[03:01:54] Caller 32:  
 Yeah, whatever. No,
 
 [03:01:55] Art Bell:  
 I really can't go over it all right now. Again, I'm sorry. I'll try and get it on either Dreamland or the show Monday night.
 
-[03:02:04] Caller 31:  
+[03:02:04] Caller 32:  
 Okay, Doug. And I was real curious. The newsletter that came out. A friend of mine gets his newsletter, and he didn't have anything on the thing about the planet that was on the TV show. You know, was the moon that was going to zip out of orbit of Mars and come his way?
 
 [03:02:15] Art Bell:  
 Phobos, yes.
 
-[03:02:17] Caller 31:  
+[03:02:17] Caller 32:  
 Yes.
 
 [03:02:18] Art Bell:  
 All right. Well, yeah. There's nothing in this letter about that. As a matter of fact, though, I've got a request in to Mr. Scallion to find out exactly what it is he said. Actually, in a lot of ways, this is far more important. So, if you'd like to go up to my web page, the Scallion letter is there. If you know somebody with a computer, ask them; they'd be glad to get it for you, I'm sure. And aside from that, it's about a page and a half, and I'll try and get it repeated either Sunday on Dreamland or Monday night, Tuesday morning, when we resume the week. Hey, do you have a cat nearby? Somebody sent me this sound. as a what's called a computer wave file, and I tried it on my cats. I've got a big 17 pounder, you know. And he goes nuts. Absolutely crazy. They sent me email and said, " Try this on your cat." So you know what I did? I put it in Windows. Every time I go into Windows or go out of Windows, I get this cat noise, and it has my cats on the edge of total paranoia. I mean, they are running around from window to window, to area to area, trying to figure out where this sound is coming from. I'm having a blast with it. So get your cat off your lap if you have a cat on your lap right now. Get it off, because here comes the sound once again. Ha ha ha ha! I think that is the sound of a cat getting its tail stepped on. At least that's what it reminds me of. It's severe trauma of some kind or another. One more time. See how your cat responds to that. East of the Rockies, you're on the air.
 
-[03:04:01] Caller (Mike):  
+[03:04:01] Caller 33 (Mike):  
 Hello, Mister Bell. This is Mike in Casper, Wyoming.
 
 [03:04:04] Art Bell:  
 Hello, Mike. Good night. Yes, sir.
 
-[03:04:06] Caller (Mike):  
+[03:04:06] Caller 33 (Mike):  
 Yeah, I've got a question. Have you ever considered putting yourself on a pseudo subcarrier of USSB? I'm sure there's got to be a channel out there with space for you on one of their foreign language broadcasts.
 
 [03:04:19] Art Bell:  
 Of of what? A subcarrier on what?
 
-[03:04:22] Caller (Mike):  
+[03:04:22] Caller 33 (Mike):  
 You know the wonderful people who brought us the 18-inch satellite dishes.
 
 [03:04:25] Art Bell:  
 United
 
-[03:04:26] Caller (Mike):  
+[03:04:26] Caller 33 (Mike):  
 States satellite
 
 [03:04:27] Art Bell:  
 Broadcast. Well, we're we're working on that right now. Funny. You are. sure.
 
-[03:04:30] Caller (Mike):  
+[03:04:30] Caller 33 (Mike):  
 Okay, is there any channel? You have any idea where where you'll be?
 
 [03:04:35] Art Bell:  
 I do, but I I can't say.
 
-[03:04:37] Caller (Mike):  
+[03:04:37] Caller 33 (Mike):  
 Oh, rat.
 
 [03:04:39] Art Bell:  
 Well, well, I will say as soon as we're there and it's a done deal, I'll let you know all about it.
 
-[03:04:43] Caller (Mike):  
+[03:04:43] Caller 33 (Mike):  
 Are you by any chance on C band right now?
 
 [03:04:46] Art Bell:  
 Yes.
 
-[03:04:46] Caller (Mike):  
+[03:04:46] Caller 33 (Mike):  
 Okay. what bird? What transponder?
 
 [03:04:50] Art Bell:  
 All right, satellite F one or C one. F one
 
-[03:04:54] Caller (Mike):  
+[03:04:54] Caller 33 (Mike):  
 Or C one.
 
 [03:04:55] Art Bell:  
 Yeah, whatever you want to call it, they call it. And transponder number five, five point eight wideband audio, and that's in the clear. Okay. All right.
 
-[03:05:06] Caller (Mike):  
+[03:05:06] Caller 33 (Mike):  
 Thank you very much, Art.
 
 [03:05:07] Art Bell:  
 You're welcome. Yeah, you have a good night too. Sorry, didn't mean to cut you off. First time caller line, you're on the air.
 
-[03:05:14] Caller 32:  
+[03:05:14] Caller 34:  
 Hi.
 
 [03:05:14] Art Bell:  
 Hello.
 
-[03:05:15] Caller 32:  
+[03:05:15] Caller 34:  
 I wanted to know first of all, what's the name of that song? It's something that you play. You played a lot in the beginning. You know, it's bomb, bomb, bomb. Could you tell me the name of it?
 
 [03:05:28] Art Bell:  
 I I don't mean to cast aspersions on your singing ability, but bomb, bomb, bomb doesn't get it for me.
 
-[03:05:33] Caller 32:  
+[03:05:33] Caller 34:  
 Well, it it's something you've used a lot.
 
 [03:05:38] Art Bell:  
 Well, I use a lot of things a lot, sir. I've got about fifty songs here, so you're going to have to give me more than bong, bong, bong.
 
-[03:05:46] Caller 32:  
+[03:05:46] Caller 34:  
 Well, it's I wish I could. Okay, the guy that called is talked about the transmission. I'm out of Phoenix.
 
 [03:05:56] Art Bell:  
 Yes, sir.
 
-[03:05:56] Caller 32:  
+[03:05:56] Caller 34:  
 A lot of times you want to if if it's when it's real hot,
 
 [03:06:00] Art Bell:  
 The
 
-[03:06:01] Caller 32:  
+[03:06:01] Caller 34:  
 Transmission is pulling on the engine all the time. A lot of times, you want to shift it into neutral,
 
 [03:06:06] Art Bell:  
 Right?
 
-[03:06:06] Caller 32:  
+[03:06:06] Caller 34:  
 And and I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will will not have a you know a strain on it.
 
 [03:06:34] Art Bell:  
 Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.
 
-[03:07:22] Caller 33:  
+[03:07:22] Caller 35:  
 Hello, this is Charlie from California.
 
 [03:07:25] Art Bell:  
 Now the weekend is complete.
 
-[03:07:26] Caller 33:  
+[03:07:26] Caller 35:  
 Yeah, let me just say one thing real fast. You had some idiot. There was some idiot on another radio talk show that was saying that Ronald Reagan was the greatest president of all time. Let me tell you something. If Bill Clinton is reelected in a landslide, which, to be perfectly honest with you, is something that I think is going to happen.
 
 [03:07:46] Art Bell:  
 Well, I do think it looks that way right now.
 
-[03:07:47] Caller 33:  
+[03:07:47] Caller 35:  
 Yes. If that happens in the second half of his presidency, to say we don't have any major foreign problems and the economy is solid, Bill Clinton should be rated as the third greatest president this century, behind Franklin Roosevelt and Theodore Roosevelt. And I don't see any question about that.
 
 [03:08:04] Art Bell:  
 Oh, I do.
 
-[03:08:05] Caller 33:  
+[03:08:05] Caller 35:  
 Oh, come on. He didn't. He he shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
 
 [03:08:18] Art Bell:  
 Well, I I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
 
-[03:08:41] Caller 33:  
+[03:08:41] Caller 35:  
 Yeah, but here's the bottom line. On every single thing that you rate a great president on, whether it's the ability to deal with Congress, whether it's his communication skills with the American people, whether it's political skills, Bill Clinton scores high on every single one of those. That's not true, as Ronald Reagan. Ronald Reagan had good communication skills. He had a little bit of problems with Congress, but basically the man made some mistakes in there, which Bill Clinton hasn't made yet. Bill Clinton. Well,
 
 [03:09:09] Art Bell:  
 There was a look, Charlie. Be fair. There was a lot of spending that went on in the Reagan administration, and it was at least half of it was due to Congress.
 
-[03:09:16] Caller 33:  
+[03:09:16] Caller 35:  
 It was under his watch, and the bottom line is this: Bill Clinton, by historians, if he gets reelected, by historians, he will. I guarantee you, he will be rated as being a better president than Ronald Reagan.
 
 [03:09:29] Art Bell:  
 Well, historians are like economists, Charlie. You can find one to say about anything.
 
-[03:09:34] Caller 33:  
+[03:09:34] Caller 35:  
 Well, well, you know, I think the bottom line is this: you know, a lot of you conservatives do not want to give Bill Clinton the credit, and I think right now he's beyond being good. He's getting into the president that a hundred years from now, when people think of the twentieth century, they're going to think of maybe four presidents, and that's going to be Kennedy and both Roosevelt and probably Clinton, and not Reagan, which I think is fair. Ronald Reagan was-he wasn't as terrible as people thought he would be, but he wasn't. I do not consider Ronald Reagan to be a great president. I think personally, he was-he was okay. He was okay. You know,
 
 [03:10:08] Art Bell:  
 You were here not more than about a month ago, praising Reagan.
 
-[03:10:14] Caller 33:  
+[03:10:14] Caller 35:  
 You're kidding.
 
 [03:10:15] Art Bell:  
 No, I wouldn't kid you.
 
-[03:10:16] Caller 33:  
+[03:10:16] Caller 35:  
 What did I say?
 
 [03:10:18] Art Bell:  
 I-I don't-I forget now. But you had words of praise for Reagan. Well,
 
-[03:10:22] Caller 33:  
+[03:10:22] Caller 35:  
 You know, the thing about Ronald Reagan is Ronald Reagan was a solid politician, and Ronald Reagan made people feel good about themselves, and he made people feel good about the country again. And I give him, you know, I give him credit for that.
 
 [03:10:34] Art Bell:  
 All right. Well, that was about what you said. That's, I guess, what I'm referring to. I don't completely disagree with you, no matter what I may think personally of Mr. Clinton. There are certain things that you've got to give him, and that is that the majority of his foreign policy forays have worked out moderately well. There has not yet been a disaster in Bosnia. And if you look back at a great deal of what he's done, with the exception perhaps of Somalia, most of it has worked out. A lot of it, thanks to Jimmy Carter, with regard to the economy, there can be no denying that it is on a fairly even keel. Unless you're out of work right now, the economy nationally looks fairly good. Unemployment went from 5.6 to 5.4 yesterday. Gas taxes are on the way to being repealed. Minimum wage may take a moderate rise. It looks like Dole is signing on to that right now. So that much you've got to give him, and if you give him that much, the odds are he's going to be reelected. Mix into that a dour Dole, and you've got almost a sure re-election. Now, what another four years of Bill Clinton, particularly should he bring a a congressional majority with him? For many of us, represent an absolute terror because, of course, then he'll be able to do exactly what he wants to do. And four years of an unfettered Bill Clinton scare the hell out of me. I think a great president is one who is proactive. And I don't think Mr. Clinton can earn the title of a great president basically, you know, by being there while things go okay. A great president is a man who actually does something. Granted, things have been going okay for Bill Clinton.I think Ronald Reagan was a great president, and I can tell you why. For one thing, he solidified and virtually ended the Cold War by, in effect, outbidding the Russians. I give him credit for that. That's something he proactively did. Whether it was real or not, SDI scared the you know what out of the Russians, and they decided they didn't have the money to compete with it, and they didn't. We did have an arms race. It was very costly. Mr. Reagan had to compromise with Congress in order to do it. He restored the military because during the Carter administration it was, and along with the CIA, I might add, gutted and weak. And so I give Mr. Credit, Mr. Reagan credit, for being very proactive, and he did things. To me, that is a great president. A Mr. Clinton so far has, as a doctor is required to do, done no harm, and things have gone okay. So he'll be remembered well if things continue to go okay. But being crowned as a great president, I don't think so. He's not yet earned that title. East of the Rockies, you're on the air.
 
-[03:14:14] Caller 34:  
+[03:14:14] Caller 36:  
 Hi, Art. How you doing?
 
 [03:14:15] Art Bell:  
 Fine.
 
-[03:14:16] Caller 34:  
+[03:14:16] Caller 36:  
 This is Les from Elk River, Minnesota.
 
 [03:14:19] Art Bell:  
 Yes, sir.
 
-[03:14:20] Caller 34:  
+[03:14:20] Caller 36:  
 I just want to compliment you on your Dreamland a couple weeks ago on Bigfoot.
 
 [03:14:24] Art Bell:  
 Oh yes.
 
-[03:14:25] Caller 34:  
+[03:14:25] Caller 36:  
 Awesome. I recorded it.
 
 [03:14:26] Art Bell:  
 Yes. Wasn't that good?
 
-[03:14:27] Caller 34:  
+[03:14:27] Caller 36:  
 Yeah. And I kind of got a request. The reason I recorded it is I wanted to get both of your Bigfoot yells on tape.
 
 [03:14:33] Art Bell:  
 Yes.
 
-[03:14:34] Caller 34:  
+[03:14:34] Caller 36:  
 And I only got the one. I was wondering if you could play the other one for me.
 
-[03:14:39] Caller 34:  
+[03:14:39] Caller 36:  
 That would be awesome, Art.
 
 [03:14:40] Art Bell:  
 It would, huh? All right, I'll do it.
 
-[03:14:43] Caller 34:  
+[03:14:43] Caller 36:  
 Okay. Thanks a lot. All right.
 
 [03:14:44] Art Bell:  
 You're welcome. Hit the button on your recorder. I think this is the one you want. Prepare yourself.Oh, there it is. That is either a Bigfoot or somebody with extreme intestinal distress. First-time caller line, you're on the air. Hello.
 
-[03:15:22] Caller 35:  
+[03:15:22] Caller 37:  
 Oh, hi, Art.
 
 [03:15:23] Art Bell:  
 Hi.
 
-[03:15:23] Caller 35:  
+[03:15:23] Caller 37:  
 Ken from California.
 
 [03:15:25] Art Bell:  
 Yes, sir.
 
-[03:15:26] Caller 35:  
+[03:15:26] Caller 37:  
 With all this talk about UFOs and stuff, I wonder if people know that, you know, the Bible talks about like it's going to be like in the days of Noah, and if you go back and look in the days of Noah, you'll see that the sons of God were taking the daughters of men in marriage, and when it when it's ever used the sons of God, it's always talking about angels.
 
 [03:15:59] Art Bell:  
 Right,
 
-[03:16:00] Caller 35:  
+[03:16:00] Caller 37:  
 And then it talks about
 
 [03:16:02] Art Bell:  
 Angels. You know, were not these well-behaved things you think they are?
 
-[03:16:05] Caller 35:  
+[03:16:05] Caller 37:  
 No, these were the fallen angels.
 
 [03:16:07] Art Bell:  
 Oh yes, I mean some of them were very devilish.
 
-[03:16:11] Caller 35:  
+[03:16:11] Caller 37:  
 And then it talks in Revelations about the devil being thrown back down to earth. So in other words, like I'm saying, very possible that in other words, the Antichrist is not going to be a man.It's going to be the devil himself.
 
 [03:16:32] Art Bell:  
 All right, sir. I appreciate that word of warning. Thank you. Well, that's that's comforting to me, since you know, there are those who call me the Antichrist. Me, the Antichrist. Not east of the Rockies, you're on the air. No, west of the Rockies, you're on the air. Good morning.
 
-[03:16:53] Caller 36:  
+[03:16:53] Caller 38:  
 Yes, Art. Love your program.
 
 [03:16:57] Art Bell:  
 Thank you.
 
-[03:16:57] Caller 36:  
+[03:16:57] Caller 38:  
 I was just introduced to it around December, and a friend of mine gave me a book of yours. Your new book.
 
 [03:17:03] Art Bell:  
 Oh, no kidding.
 
-[03:17:04] Caller 36:  
+[03:17:04] Caller 38:  
 And I haven't had a chance to read it yet.
 
 [03:17:07] Art Bell:  
 Well, I I hope you enjoy it.
 
-[03:17:09] Caller 36:  
+[03:17:09] Caller 38:  
 Oh, I'm sure I will. Your program has been great. Try and catch it as often as I can, and. wanted to talk to you a little bit about zero point energy.
 
 [03:17:20] Art Bell:  
 All right.
 
-[03:17:21] Caller 36:  
+[03:17:21] Caller 38:  
 I am sort of a independent researcher, I guess you'd say.
 
 [03:17:26] Art Bell:  
 Right.
 
-[03:17:26] Caller 36:  
+[03:17:26] Caller 38:  
 And the information that I've, the studies that I've come up with with zero point energy is more like free energy. It comes from the bombardment of just atoms all over the place. It's everywhere.
 
 [03:17:39] Art Bell:  
 Yes.
 
-[03:17:40] Caller 36:  
+[03:17:40] Caller 38:  
 You know, like you say, something you can't just put in a box.
 
 [03:17:43] Art Bell:  
 That's right.
 
-[03:17:43] Caller 36:  
+[03:17:43] Caller 38:  
 But you can put in a box, and it'll be everywhere else too. But I've been able to create just a model that demonstrates that it works. That it's there.
 
 [03:17:55] Art Bell:  
 What kind of model? What what kind of model?
 
-[03:17:57] Caller 36:  
+[03:17:57] Caller 38:  
 Well, I'm very poor. I don't have any money, but I constructed it out of just things I found around the house-just kind of wire components, non-conductive plastic things like that-and actually have come up with more energy than. I mean, I just pulled energy from nowhere. The thing is, I just don't have a way to develop the actual model-the working model-that I need. I've only been able to develop the prototype to show that the theory works.
 
 [03:18:24] Art Bell:  
 Do you want to share the technology?
 
-[03:18:27] Caller 36:  
+[03:18:27] Caller 38:  
 Oh, very much. I'd like to give it to the world.
 
 [03:18:30] Art Bell:  
 Well, why don't you send me a diagram?
 
-[03:18:36] Caller 36:  
+[03:18:36] Caller 38:  
 I would. Yeah, I could do that. The only thing I'm afraid of. I mean, I-I don't know you other than your program, and I'm sure you're a trustworthy person to not just give it to anybody because it's something that could very well be manipulated for very wrong purposes.
 
 [03:18:54] Art Bell:  
 Really,
 
-[03:18:54] Caller 36:  
+[03:18:54] Caller 38:  
 I believe so. I believe the amount of energy we could produce from this. I mean, you think about it. You're also pulling energy from gravitational fields, and if you draw too much power, you're going to screw up the planet.
 
 [03:19:07] Art Bell:  
 You can trust me, sir. Trust me with your invention that would kill the planet.
 
-[03:19:15] Caller 36:  
+[03:19:15] Caller 38:  
 No, no, no. That's one of the things. That's one of my greatest fears. You know about letting anything happen with it. And I've been real reluctant about you know I've heard from your program about people who have invented such things and Disappear.
 
 [03:19:31] Art Bell:  
@@ -4278,67 +4278,67 @@ It's true, and I wouldn't want you to disappear. Well, you think it over, and if
 [03:19:40] Art Bell:  
 Wildcard line, you're on the air. Hello.
 
-[03:19:42] Caller 37:  
+[03:19:42] Caller 39:  
 Yes, sir. Don in Kansas City.
 
 [03:19:44] Art Bell:  
 Hi, Don. How you doing?
 
-[03:19:45] Caller 37:  
+[03:19:45] Caller 39:  
 About the cold fusion thing?
 
 [03:19:46] Art Bell:  
 Yes, sir.
 
-[03:19:47] Caller 37:  
+[03:19:47] Caller 39:  
 Yeah, you must have missed the videotape I sent you. It's a copy of ABC News's Nightline, February seventh.
 
 [03:19:53] Art Bell:  
 No, I
 
-[03:19:54] Caller 37:  
+[03:19:54] Caller 39:  
 It devoted a whole show to Mr. Patterson.
 
 [03:19:56] Art Bell:  
 I saw it.
 
-[03:19:57] Caller 37:  
+[03:19:57] Caller 39:  
 You did.
 
 [03:19:58] Art Bell:  
 Yes, I saw it. I saw it on tape. I appreciate that.
 
-[03:20:00] Caller 37:  
+[03:20:00] Caller 39:  
 Yeah, I I I thought with you know not having heard from you. Well, I'm going to take a trip over to the University of Missouri where they have a working model and try and take a look at this thing.
 
 [03:20:13] Art Bell:  
 I know it's wild, isn't
 
-[03:20:15] Caller 37:  
+[03:20:15] Caller 39:  
 I'll tell you what. Keep stirring the pot. The folks need to know about this kind of energy. Maybe we can cut our power lines to the utilities and tell them where to stick them.
 
 [03:20:24] Art Bell:  
 Well, on that note, I'm going to give you an opportunity to have the honors, and I guess you know what they are.
 
-[03:20:31] Caller 37:  
+[03:20:31] Caller 39:  
 I sure don't, sir.
 
 [03:20:32] Art Bell:  
 You don't?
 
-[03:20:33] Caller 37:  
+[03:20:33] Caller 39:  
 No, I never hear these.
 
 [03:20:34] Art Bell:  
 You don't know what the honors are?
 
-[03:20:35] Caller 37:  
+[03:20:35] Caller 39:  
 KCMO cut you off at 5:30.
 
 [03:20:37] Art Bell:  
 Oh, so you never hear it. All right. Well, then you're going to get a chance from Kansas City. All you've got to say is Good night, America.
 
-[03:20:44] Caller 37:  
+[03:20:44] Caller 39:  
 Good night, America, from Kansas City, KCMO, and Art Bell.
 
 [03:20:48] Art Bell:  

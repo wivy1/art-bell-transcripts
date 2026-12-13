@@ -4283,7 +4283,7 @@ I hope I'm going to be able to get you. That's for sure.
 All right. Thank you. Take care. Very nice. Yes, we're going to be. We've got this arrangement that we're coming to with British Talk Radio, and we're working on that. These things are not easily done. You know, we've got to get signal across the Atlantic and get all kinds of contractual things done. But we're working on that. As an alternative to short wave, because all of a sudden communications and the way of getting signals distributed is changing, and it's mainly by satellite, and so there are better ways to achieve what we want to achieve. I have written one book already, and a lot of people don't know about that. And I always forget to talk about it. It is available and in well into the third printing now, and you can still get it. In fact, it's going to be, I guess, kind of a collector's item. It's about my life. It's a book about my life. It's called The Art of Talk. Cute title, huh?
 
 [03:32:15] Art Bell:  
-By about mid-April, my new book, * The Quickening*, will be out. All right. Let's see. West of the Rockies, you're on the air, hi.
+By about mid-April, my new book, *The Quickening*, will be out. All right. Let's see. West of the Rockies, you're on the air, hi.
 
 [03:33:09] Caller 88 (Tim):  
 Hi, Art. This is Tim in San Diego.

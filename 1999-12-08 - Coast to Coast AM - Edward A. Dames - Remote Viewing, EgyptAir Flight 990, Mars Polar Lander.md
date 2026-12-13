@@ -260,10 +260,7 @@ In terms of this event, so there's an area on Mars that has sort of an air defen
 Of Earth.
 
 [00:32:44] Edward A. Dames:  
-Correct.
-
-[00:32:45] Edward A. Dames:  
-Machines made by by another race. Oh. And they're essentially robots, sentient robots, only in one area of Mars.
+Correct. Machines made by by another race. Oh. And they're essentially robots, sentient robots, only in one area of Mars.
 
 [00:32:54] Art Bell:  
 All right, Ed. Hold it there. We'll be right back. We're at the top of the hour. PsiTech Major Ed Dames Dames is my guest, so there is something on Mars, and there's a forbidden no-fly zone. We're talking about so many remote viewers being out there. Somebody sent me this. Says I've got a question Ed may not wish to answer, but I think it's a good one. Ed, would it be possible for someone to technically remote view another's TRV session? For example, could one remote view your secret information regarding contrails or the spiritual evolution that you hinted at during the last program?
@@ -713,13 +710,16 @@ This was the subject of a report that my company did a long time ago. It appears
 Yes, late. Let's call it latent life, embryonic life. Let's just call it life right now.
 
 [01:25:10] Art Bell:  
-Embryonic life. That's interesting. So you're saying it's relatively young. It's not.
+Embryonic life. That's interesting. So you're saying it's relatively young. It's not an old-
 
 [01:25:16] Edward A. Dames:  
-No, it's ancient. It's oh, it's ancient. Yes, very ancient.
+No, it's ancient.
+
+[01:25:17] Art Bell:  
+It's... Oh, it's ancient.
 
 [01:25:18] Edward A. Dames:  
-Anyway, these machines are let's say assigned to protect this area. Not necessarily protect, but escort vehicles. When a certain type of machine comes in the Martian atmosphere, these vehicles rise up and escort it down. So, I'll get. Let me get technical just for a moment. Sure. There's a certain type of vehicle that occasionally enters the Martian atmosphere. It projects a neutrino beam down into the surface, down into the planet. If you think of a radar corner reflector, there's sort of a reflector that reflects back in response to this neutrino beam. A glide path, like a Loren for a commercial airliner that we have these days and times. Sure. It reflects back a glide path. This machine rides this glide path down to the interior of the planet, but there's at least one type of vehicle, this this sand dollar shaped, very large thing that rises up, and it's actually an emergency type of a vehicle. If anything goes wrong with its inbound vehicle, this emergency vehicle is there to assist.
+Yes, very ancient. Anyway, these machines are let's say assigned to protect this area. Not necessarily protect, but escort vehicles. When a certain type of machine comes in the Martian atmosphere, these vehicles rise up and escort it down. So, I'll get. Let me get technical just for a moment. Sure. There's a certain type of vehicle that occasionally enters the Martian atmosphere. It projects a neutrino beam down into the surface, down into the planet. If you think of a radar corner reflector, there's sort of a reflector that reflects back in response to this neutrino beam. A glide path, like a Loren for a commercial airliner that we have these days and times. Sure. It reflects back a glide path. This machine rides this glide path down to the interior of the planet, but there's at least one type of vehicle, this this sand dollar shaped, very large thing that rises up, and it's actually an emergency type of a vehicle. If anything goes wrong with its inbound vehicle, this emergency vehicle is there to assist.
 
 [01:26:37] Art Bell:  
 So it's like an automated response.
@@ -904,13 +904,10 @@ Major Ed Dames.
 Yeah, yeah. Okay, and and what about it? And the guy asked about whether NASA was aware of that or not, and and if so, yes. How come they're not revealing this, yes, and that kind of got glossed over.
 
 [01:38:19] Art Bell:  
-Well, not exactly. I think Ed more or less said no, but his comment about NASA was that he had never seen such arrogance. Is is that about right, Ed? Here's
+Well, not exactly. I think Ed more or less said no, but his comment about NASA was that he had never seen such arrogance. Is is that about right, Ed?
 
 [01:38:29] Edward A. Dames:  
-The picture.
-
-[01:38:30] Edward A. Dames:  
-Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to to nasa now put yourself in a position of a nasa scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do. But they just keep on keeping on.
+Here's the picture. Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to to nasa now put yourself in a position of a nasa scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do. But they just keep on keeping on.
 
 [01:39:33] Art Bell:  
 Yeah, but obviously somebody then at NASA knows something more.
@@ -981,10 +978,7 @@ I didn't know that.
 Got that through no peewing. All right. The reason why was because it was a enigmatic seismic event there once, and seismologists from around the world could not figure out what kind of thing this was. That's what it was. It was the it was the impact of one of these devices that was being tested.
 
 [01:45:44] Art Bell:  
-God, we're idiots.
-
-[01:45:45] Art Bell:  
-All right, here’s the fax. “Hi, Art. Sorry for the interruption, but I'd like to have a response to this. A couple of years ago, after several days of brainstorming over some of the alleged Martian artifacts, I finally threw in the towel and went to bed, still obsessing. When that twilight state finally started to steal over me, I seemed to see a large, dark space. Comparatively speaking, it was to the space shuttle hangar as that edifice is to an outhouse. Hanging suspended under a truncated funnel-shaped roof is a huge black, a blue-black ball shape, not connected to anything that I can see. In the entrance to the chamber is a pedestal, triangular in shape, made of glass or some clear crystal, with a beveled face tilted at thirty odd degrees. This turned toward the entrance. There's much more, but due to time constraints, I declined to go any further. Could you ask Ed if he has seen anything like this?”
+God, we're idiots. All right, here’s the fax. “Hi, Art. Sorry for the interruption, but I'd like to have a response to this. A couple of years ago, after several days of brainstorming over some of the alleged Martian artifacts, I finally threw in the towel and went to bed, still obsessing. When that twilight state finally started to steal over me, I seemed to see a large, dark space. Comparatively speaking, it was to the space shuttle hangar as that edifice is to an outhouse. Hanging suspended under a truncated funnel-shaped roof is a huge black, a blue-black ball shape, not connected to anything that I can see. In the entrance to the chamber is a pedestal, triangular in shape, made of glass or some clear crystal, with a beveled face tilted at thirty odd degrees. This turned toward the entrance. There's much more, but due to time constraints, I declined to go any further. Could you ask Ed if he has seen anything like this?”
 
 [01:46:53] Edward A. Dames:  
 On Mars?
@@ -1106,10 +1100,10 @@ Saying. No, that isn't what he said. No, I
 Didn't think so, but but I don't know why it is that you leave us hanging. Well, first of all, Ed looking back on his own life and or the potential of Ed's life is not the same as you looking back on yours. So in a sense, so I guess in a sense, if you want to look back on yours using TRV and buying the tapes, yeah, be a good idea, right? But that isn't that is not at all.
 
 [01:56:08] Caller 9:  
-No, he indicated a higher that this would you know he found something that we would be good for all of us.
+No, he indicated a higher that this would you know he found something that we would be good for all of us. I did.
 
-[01:56:14] Unknown Speaker 1:  
-[Overlapping speech. Words unclear from 01:56:14.500 to 01:56:17.000.]
+[01:56:15] Art Bell:  
+Ed?
 
 [01:56:17] Edward A. Dames:  
 Essentially, it's something that I think that individuals sporadically have known throughout history. And if one were to think about what it would be like to to dump their ego completely, all the conceptions of what you think you are, and if you could look and perceive your own soul, just focus on that, your own soul. Get rid of all of your ego and all your preconceived notions about who you think you are. The soul is is an embryo, like a baby. We think that we're this flesh and blood thing, this thinking mind. But the only thing is that's lasting is that soul. And if you expose that soul to its creator, if you can actively do this, using your heart and your mind, so to speak, expose it to the creator's love. We are pure light. We're like a star. We're almost as bright as a star. And I'll leave it at that for right now. But the potential is amazing. Has nothing to do with remote viewing. Has to do with an indomitable will to dump your ego and expose your soul to the creator, God, if you will.

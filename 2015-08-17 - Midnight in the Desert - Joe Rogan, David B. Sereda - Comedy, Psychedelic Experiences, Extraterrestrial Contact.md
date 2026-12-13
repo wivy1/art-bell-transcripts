@@ -580,7 +580,7 @@ Yeah, I mean they have these team fighting sports in Russia now, where they'll h
 [00:40:22] Art Bell:  
 Right.
 
-Joe Rogan:  
+[00:40:22] Joe Rogan:  
 It's like and they're two on one, and it's crazy. It's horrible to watch. And it, but it's what they're doing is they're taking things like people tend to do to the most extreme place.
 
 [00:40:32] Art Bell:  
@@ -1015,7 +1015,7 @@ Exactly.
 [01:21:01] Art Bell:  
 So I'm not.
 
-David B. Sereda:  
+[01:21:02] David B. Sereda:  
 So our DNA would read that frequency, and it shocked the researchers for only one reason: is the wavelength of DNA is so small as a coil. If you look at it as an inductor coil, and we can explain inductance really easily. That inductance is like, and I've done this in my house. So you take one coil, one like copper coil, wind up some wire around a cylinder, and connect it to a signal generator. Generate a frequency and set it in front of your computer speakers, and you'll hear a tone. You'll hear.
 
 [01:21:30] Art Bell:  

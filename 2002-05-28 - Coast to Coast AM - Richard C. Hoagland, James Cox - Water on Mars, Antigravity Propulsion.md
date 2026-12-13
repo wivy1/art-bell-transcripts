@@ -2228,7 +2228,7 @@ Remember when we first started out on the internet? It's been about five or six 
 Oh sure,
 
 [01:57:09] James Cox:  
-[unclear name, heard as Millennial Twain], and many others who actually wound up in Australia. I guess Stan Deyo.
+[unclear: Millennial Twain], and many others who actually wound up in Australia. I guess Stan Deyo.
 
 [01:57:14] Art Bell:  
 Stan Deyo, yes,

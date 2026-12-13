@@ -381,10 +381,7 @@ Well, the big picture is that the Pacific Plate is just moving northward, just l
 All right, let's give it a try. West of the Rockies, you're on the air. Where are you calling from, please?
 
 [00:26:20] Caller 1:  
-Kodiak Island, Alaska.
-
-[00:26:22] Art Bell:  
-All right, how are you doing tonight?
+Kodiak Island, Alaska, Art. How are you doing tonight?
 
 [00:26:23] Art Bell:  
 Fine. Kodiak Island, huh? What? Yeah,
@@ -441,10 +438,7 @@ All right, now I believe that we've got him back again, Charles. Are you there?
 Yes, I am.
 
 [00:30:02] Art Bell:  
-Sorry about that. Every now and then, as I said, the phone company just decides this line is no longer viable. Click. I think I may have somebody else in the Adak chain. Let's find out. West of the Rockies, you're on the air.
-
-[00:30:16] Caller 2:  
-Hi.
+Sorry about that. Every now and then, as I said, the phone company just decides this line is no longer viable. Click. I think I may have somebody else in the Adak chain. Let's find out. West of the Rockies, you're on the air. Hi.
 
 [00:30:16] Caller 2:  
 Hi.
@@ -492,10 +486,7 @@ Well, it's a little bit west of Dutch Harbor, but they're the Fox Islands. I for
 Umnak.
 
 [00:31:08] Art Bell:  
-Umnak,
-
-[00:31:10] Art Bell:  
-Is that right?
+Umnak, is that right?
 
 [00:31:11] Charles Watson:  
 Yeah.
@@ -552,11 +543,12 @@ And that's that's now become almost a weekly report, in which is now available f
 What kind of causal relationship is there? Is there one between volcanic action and earthquakes? Do we know for sure, or do we guess?
 
 [00:32:44] Charles Watson:  
-Well, the most famous one is the Mount St. Helens one, I guess. You know, you have the five three earthquake that causes the landslide,
+Well, the most famous one is the Mount St. Helens one, I guess. You know, you have the five three earthquake that causes the landslide.
+
+[00:32:52] Art Bell:  
+Right.
 
 [00:32:52] Charles Watson:  
-Right?
-
 And boom! And that's probably one of the most famous current earthquakes that shook a volcano into action, the Hawaiian Islands.
 
 [00:33:03] Art Bell:  
@@ -815,6 +807,9 @@ Patriots and Profits.
 [00:47:46] Caller 4:  
 Yes. Yes. Correct.
 
+[00:47:47] Art Bell:  
+Mm-hmm.
+
 [00:47:47] Caller 4:  
 You know, unfortunately, they they I think they kind of missed the point. They they spent so much emphasis on on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
 
@@ -846,10 +841,7 @@ Oh, there I.
 Oh, yes, we did. We
 
 [00:49:25] Caller 5 (Bear Paw):  
-Must not been the people that were there,
-
-[00:49:27] Caller 5 (Bear Paw):  
-Huh? We were.
+Must not been the people that were there, huh? We were.
 
 [00:49:28] Art Bell:  
 Well, obviously, the people who were fighting fire at the time were fighting fire and couldn't call. But we talked to people all over that area who were within, you know, just a few miles of it, or even closer. Well,
@@ -984,10 +976,13 @@ Then someone will call up and say, " Well, maybe I." Then I'm thinking, maybe I 
 Yes. Well.
 
 [00:55:16] Caller 7 (the Reverend):  
-But anyway. So, what do you Want
+But anyway.
+
+[00:55:17] Art Bell:  
+So, what do you want to talk about?
 
 [00:55:18] Caller 7 (the Reverend):  
-To talk about? Well, I just wanted to tell you something that excited more. I've been meaning to write you a letter or a fax or something, just about to tell you how you've influenced and motivated my life, and this is a thank you. I hope you don't-you know how to take compliments, don't you?
+Well, I just wanted to tell you something that excited more. I've been meaning to write you a letter or a fax or something, just about to tell you how you've influenced and motivated my life, and this is a thank you. I hope you don't-you know how to take compliments, don't you?
 
 [00:55:38] Art Bell:  
 Not very well, but well. But let's hear it. I'll try.
@@ -1263,7 +1258,10 @@ In, I don't, I can't see it though. In that taxation of a church would be the st
 All right. Well, that's your argument. That's fine.
 
 [01:14:23] Caller 10 (Paul):  
-You know, I mean, for every single argument he brought up of a church being a a a scam, a scam,
+You know, I mean, for every single argument he brought up of a church being a a a scam, a scam.
+
+[01:14:30] Art Bell:  
+Mm-hmm.
 
 [01:14:31] Caller 10 (Paul):  
 I can run out right now and probably find you. I'm in Seattle. My name is Paul. I can find you 50 churches that are aren't a scam that are doing good for me and the community.
@@ -1733,13 +1731,10 @@ Okay, I'll keep that in mind.
 All right. They've long known about me. East of the Rockies, you're on the air. Oh no, I didn't push the button. There you go. East of the Rockies. Now you're on the air.
 
 [01:35:04] Caller 17:  
-Hello. Hello. Now let me turn this off.
-
-[01:35:07] Art Bell:  
-Fair enough.
+Hello. Hello. Now let me turn this off. Fair enough?
 
 [01:35:09] Art Bell:  
-Got it off.
+Got it off?
 
 [01:35:09] Caller 17:  
 Yeah, it's off.
@@ -1760,12 +1755,34 @@ Right.
 Do I think they're related to what?
 
 [01:35:55] Caller 17:  
-The FBI saying, " Hey, we made a mistake."
+The FBI saying, "Hey, we made a mistake." And this, this soldier requested-
 
-[01:36:45] Art Bell:  
-[Untranscribed passage precedes this turn.]
+[01:36:05] Art Bell:  
+No, no, no, no, no, no, no, no.
 
-the fingerprints. The FBI ought to dust them quick
+[01:36:06] Caller 17:  
+Certain information and-
+
+[01:36:07] Art Bell:  
+No, no, no, no.
+
+[01:36:08] Caller 17:  
+Those papers mysteriously popped up too, you know.
+
+[01:36:10] Art Bell:  
+Yes, but no. These, these two things are, I do not believe are related.
+
+[01:36:14] Caller 17:  
+See, it sounds like to me that all of a sudden a lot of paperwork is suddenly popping up, and that's too coincidental for me. That's what I'm saying.
+
+[01:36:24] Art Bell:  
+Well, this report, this security business, this either enemies list or innocent mistake, whatever you want to call it, was done very early on in the administration, and it has just been found out about. It has no relationship with the Whitewater papers.
+
+[01:36:41] Caller 17:  
+Makes you want to think what else is-
+
+[01:36:43] Art Bell:  
+However, I think they ought to check the fingerprints. The FBI ought to dust them quick.
 
 [01:36:48] Caller 17:  
 Before more fingerprints would certainly on there suddenly pop on there.
@@ -1909,10 +1926,7 @@ I am not.
 Okay,
 
 [01:42:30] Art Bell:  
-What did
-
-[01:42:30] Caller 19 (Lewis):  
-You see, sir?
+What did you see, sir?
 
 [01:42:31] Caller 19 (Lewis):  
 Well, I didn't see this.
@@ -2181,13 +2195,10 @@ About the Freemen thing, where you said that if an average citizen was to try th
 Well, if you wrote a hot check and they came to get you, and you held them off with a gun, you tell me what would happen.
 
 [01:59:13] Caller 26 (Kevin):  
-Well, they would wait for about six hours and then hope that you gave up. And I know that for a fact because here in Kansas City, around eight o'clock last night, somebody well went off and held the police at bay for
+Well, they would wait for about six hours and then hope that you gave up. And I know that for a fact because here in Kansas City, around eight o'clock last night, somebody well went off and held the police at bay for six hours.
 
 [01:59:34] Art Bell:  
-Six hours. Six hours,
-
-[01:59:35] Art Bell:  
-Huh?
+Six hours, huh?
 
 [01:59:36] Caller 26 (Kevin):  
 Yep.
@@ -2668,7 +2679,10 @@ It was exciting at the time, but the moment you see the destruction through town
 I mean,
 
 [02:20:22] Art Bell:  
-Well, we don't want to go through it again.
+Well, we...
+
+[02:20:23] Caller 32 (Scott):  
+You just don't want to go through it again.
 
 [02:20:24] Art Bell:  
 That's right. We think we build very sound structures. The Japanese, as a matter of fact, thought they built very sound structures, and they found out their so-called earthquake-resistant structures were not, and they went down like a house of cards. It depends on the kind of quake you get and the kind of shake it produces, but generally we are pathetic indeed when matched up against the best of Mother Nature. And a seven to eight to point earthquake, you know, not much stands at the end of that. East of the Rockies, you're on the air.

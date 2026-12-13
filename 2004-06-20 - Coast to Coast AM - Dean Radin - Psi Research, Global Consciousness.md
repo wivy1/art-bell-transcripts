@@ -108,7 +108,7 @@ Well, I suppose it's inevitable, but it was only a partial exchange. We didn't t
 [00:14:25] Caller 1 (Daniel):  
 Oh no, the Earth is not destined to die like that.
 
-Art Bell:  
+[00:14:29] Art Bell:  
 All right, all right. Well, that's a that's a good peek into the future, I guess. How does it feel to be an angel?
 
 [00:14:37] Caller 1 (Daniel):  
@@ -129,7 +129,7 @@ Yeah, well, it's lonely because you cannot really have friends unless they're an
 [00:15:05] Art Bell:  
 So have you kind of learned not tell people you're an angel because of the I don't know difficulty it engenders as conversation proceeds from that point?
 
-Caller 1 (Daniel):  
+[00:15:13] Caller 1 (Daniel):  
 Well, I tell you, I hate it. I hate telling people about it. And the only reason I have to tell people about it is because I have a book that I've written, and it's supposed to get out to as many people as possible.
 
 [00:15:27] Art Bell:  
@@ -547,7 +547,7 @@ So and I haven't heard anything else since, and I can't find anybody else either
 [00:37:48] Art Bell:  
 All right. Well, that's how stories develop. Maybe they will now look further into it and find out that in fact that fire was caused by something that crashed through the atmosphere. Something east of the Rockies. You're on the air. Hi.
 
-Caller 7:  
+[00:38:02] Caller 7:  
 Hi, Art.
 
 [00:38:03] Art Bell:  
@@ -891,7 +891,7 @@ Right.
 [01:07:05] Dean Radin:  
 Or we have a new type of random generator, which is based on the decision that a photon makes when it hits a half silvered mirror.
 
-Art Bell:  
+[01:07:16] Art Bell:  
 Huh.
 
 [01:07:16] Dean Radin:  
@@ -1525,7 +1525,7 @@ Well, yes,
 [01:42:07] Dean Radin:  
 But the thing is
 
-Art Bell:  
+[01:42:09] Art Bell:  
 After you finish jumping.
 
 [01:42:10] Dean Radin:  
@@ -1608,7 +1608,7 @@ That they tend to clash, and it creates anxiety, and it creates nervousness. So
 [01:46:55] Art Bell:  
 At the very least, at the very least, hold on, Dean. Dean Radin is my guest, and we're talking about The Conscious Universe. Indeed, we are. That's the name of his book.
 
-Ross Mitchell:  
+[01:47:33] Ross Mitchell:  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:15] Art Bell:  
@@ -2086,7 +2086,7 @@ Yeah,
 [02:22:29] Art Bell:  
 I'm asking you in the real world whether you have any idea or have you wondered?
 
-Dean Radin:  
+[02:22:37] Dean Radin:  
 Do people pay attention to this work? Yes.
 
 [02:22:41] Art Bell:  
@@ -2145,10 +2145,10 @@ Noticeably,
 [02:27:05] Dean Radin:  
 Yeah. It's in other words, I don't think it's as simple as give the person a special drug and suddenly they become miraculous.
 
-Art Bell:  
+[02:27:13] Art Bell:  
 Huh.
 
-Dean Radin:  
+[02:27:13] Dean Radin:  
 It's it doesn't seem to work that way, and in partial with it doesn't seem to work that way because we're dealing with something like with not simply my mind jumping out into the world and describing things, but we're jumping out into something which is not just an objective world. You know, it's that intermediary world. It's an intersubjective world that you are looking into, and in fact, a case can be made that that is really the true nature of the world is intersubjective. It's not just merely objective or subjective. It's some blurring between the two, and that means that when I go out and remote view something, what other people are thinking and doing and believing and so on is mixing into what I see. So I mean, it's quite different than simply taking a snapshot.
 
 [02:28:03] Art Bell:  
@@ -2321,7 +2321,7 @@ Right? No, I've got that, but I mean purely from a scientific point of view, wou
 [02:39:25] Dean Radin:  
 Probably, I mean a case can be made that people who are schizophrenic,
 
-Art Bell:  
+[02:39:30] Art Bell:  
 Huh,
 
 [02:39:30] Dean Radin:  

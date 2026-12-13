@@ -41,7 +41,7 @@ That's correct.
 [00:08:17] Art Bell:  
 This is not an amateur with a radio telescope. This is a professional.
 
-Prudence Calabrese:  
+[00:08:21] Prudence Calabrese:  
 No, this is a professional, another PhD in astrophysics who who does all sorts of radio astronomy.
 
 [00:08:27] Art Bell:  
@@ -386,7 +386,7 @@ Well, there is a big difference, doctor, between a mistake and an intentional fr
 [00:39:37] Olivier Hainaut:  
 Definitely, definitely.
 
-Art Bell:  
+[00:39:38] Art Bell:  
 And this has to be, if it is exactly the same photograph, and you are assuring as it is, then that makes this an intentional fraud.
 
 [00:39:48] Olivier Hainaut:  
@@ -730,7 +730,7 @@ I don't think it was from the beginning. From the beginning, it really did look 
 [00:58:50] Art Bell:  
 Before we get to the idea of motive,
 
-Courtney Brown:  
+[00:58:53] Courtney Brown:  
 Yeah,
 
 [00:58:53] Whitley Strieber:  

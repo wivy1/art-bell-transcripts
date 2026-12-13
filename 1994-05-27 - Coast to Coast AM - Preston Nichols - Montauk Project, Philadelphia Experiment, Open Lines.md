@@ -60,10 +60,10 @@ Well, as far as we know, it traces back to about 1947, when they decided to rest
 
 As we've all heard before, the Philadelphia experiment is where they attempted to make a ship, a navy ship, radar invisible. They got total invisibility, and the thing disappeared. They got sucked into a hole in hyperspace between 1943 and 1983. Excuse me. I have a little bit of an allergy problem right now.
 
-Art Bell:  
+[00:03:43] Art Bell:  
 Yeah, it's bad all over the United States. Allergies are high everywhere.
 
-Preston Nichols:  
+[00:03:48] Preston Nichols:  
 So what actually happened is they did a lot of R and D work. The project split into two. The engineering went to Los Alamos, we believe, and that's where they developed the stealth technology that's on the third level of the stealth aircraft these days.
 
 The other part of the project, which was the human factors project, went to Brookhaven National Laboratories, which was the largest human factors research in the United States. This is now about 1950, we believe. It joined what was known as the Phoenix Project, which was a very large, all-encompassing research project involving research into the human mind, the mind of man, starting back in World War One and World War Two with propaganda, PA systems, leaflets, dropping this sort of thing, has evolved up through chemical research, drug research.
@@ -305,16 +305,16 @@ God, that's incredible.
 [00:18:20] Preston Nichols:  
 You know, wanted to program somebody to be an assassin.
 
-Art Bell:  
+[00:18:20] Art Bell:  
 Yeah, I was just about to say, the latest incident occurred yesterday, and I'm not saying that the two are tied together. I'm not going to say that, but there was an incident in Florida, just like so many that we've had, a long chain of them, Preston, in which individuals, for almost unknowable reasons, get a gun and start shooting people.
 
-Preston Nichols:  
+[00:18:21] Preston Nichols:  
 Yeah, I know. We've been seeing this quite often. I've wondered myself if this is some sort of programming that's being activated. I'm not going to say it is. I really don't know.
 
-Art Bell:  
+[00:18:22] Art Bell:  
 Well, it's a possibility. It's something to wonder about.
 
-Preston Nichols:  
+[00:18:22] Preston Nichols:  
 Yes, that I would agree with.
 
 [00:18:22] Art Bell:  
@@ -353,40 +353,40 @@ Preston Nichols is my guest. He's a man who was involved in the Montauk Project,
 
 Preston, are you there?
 
-Preston Nichols:  
+[00:22:42] Preston Nichols:  
 Yes, I am.
 
-Art Bell:  
+[00:22:43] Art Bell:  
 All right, this is a fax that came. Actually, it's not. It came to me on America Online, on a computer service, Internet, and it was Greg in San Diego. Been listening for a couple of years, loves the show. Tonight's show, if I can't get in, ask your guest about the creature. I say again, the creature that was brought forward in time to the present. Actually, 1983, I think it was. It was some sort of, he said it was some sort of Bigfoot creature. It did a lot of damage at the project, maybe killed some people. I've heard that it might have been 10 to 20 feet high. Please ask him to talk about this. Do you know anything about it?
 
-Preston Nichols:  
+[00:22:58] Preston Nichols:  
 Yes, I was there when the thing was generated. I didn't see it personally. I heard about it. And we believe it was precipitated out of the subconscious of the person sitting at the input of the transmitter named Duncan Cameron, who surfaced a monster out of the subconscious, just like the plot of Forbidden Planet.
 
-Art Bell:  
+[00:23:06] Art Bell:  
 Yeah, the-
 
-Preston Nichols:  
+[00:23:06] Preston Nichols:  
 It can be done, people.
 
-Art Bell:  
+[00:23:06] Art Bell:  
 The monster from the id.
 
-Preston Nichols:  
+[00:23:07] Preston Nichols:  
 Yes, it can be done. And this thing was precipitated. It was big, hairy, hungry, nasty, mean. We have photographs of it. If you go even to the present day, stand on the roof of the radar tower at Montauk and shoot towards a bunker, which is southwest of the radar tower, you'll see a form, a humanoid form, on the bunker.
 
-Art Bell:  
+[00:23:15] Art Bell:  
 Oh?
 
-Preston Nichols:  
+[00:23:15] Preston Nichols:  
 Although it's not there physically, there's enough of a pattern there that photographic equipment picks it up. I saw a tape called the Montauk Tour, where we have shots from the roof, and you can see the monster in motion, moving very fast. He turns around and walks within a frame of a TV picture.
 
-Art Bell:  
+[00:23:22] Art Bell:  
 Is it what others have called Bigfoot?
 
-Preston Nichols:  
+[00:23:23] Preston Nichols:  
 It sure looks like Bigfoot. I really don't know. I did not hear that it killed anybody. I heard it just scared the people.
 
-Art Bell:  
+[00:23:26] Art Bell:  
 Well, it would scare you, all right. Oh, yes. Your guest tonight has remarked that a particular technology had to be reduced to accommodate humans. Could he elaborate on that statement without violating the secrecy agreement with the government? In other words, is there anything at all that you can tell us about the adaptation of the technology to be biologically friendly?
 
 [00:23:34] Preston Nichols:  
@@ -439,22 +439,22 @@ Huh?
 [00:26:18] Preston Nichols:  
 They go from either zero being in our reality or ninety degrees out being in the imaginary reality. That point, the object is gone.
 
-Art Bell:  
+[00:26:21] Art Bell:  
 Where is the object?
 
-Preston Nichols:  
+[00:26:21] Preston Nichols:  
 It exists, we believe, in another reality which parallels ours, which is an orthogonal rotation of 90 degrees, where there's length and width but no height. Now, if you go 180 away, you're in an antimatter reality that parallels us.
 
-Art Bell:  
+[00:26:26] Art Bell:  
 And what is that?
 
-Preston Nichols:  
+[00:26:26] Preston Nichols:  
 We really don't know. I don't know what anyone's doing there.
 
-Art Bell:  
+[00:26:27] Art Bell:  
 And come back, anyway.
 
-Preston Nichols:  
+[00:26:28] Preston Nichols:  
 Yeah.
 
 [00:26:28] Art Bell:  
@@ -947,31 +947,31 @@ All right, let us go to the telephones and see what's out there. For Preston Nic
 [00:50:56] Caller 1:  
 I'm calling from Bourbon, Missouri.
 
-Art Bell:  
+[00:50:56] Art Bell:  
 Bourbon, Missouri. Turn your radio off, sir. You have it? Okay, you got it?
 
-Caller 1:  
+[00:50:58] Caller 1:  
 Yeah.
 
 [00:50:58] Art Bell:  
 All right, you're on the air with Preston Nichols. Go ahead.
 
-Caller 1:  
+[00:50:59] Caller 1:  
 Okay, sure. Hello, Preston?
 
-Preston Nichols:  
+[00:50:59] Preston Nichols:  
 Yes. Excuse me.
 
-Caller 1:  
+[00:50:59] Caller 1:  
 You got the same cold problem I got.
 
-Preston Nichols:  
+[00:51:00] Preston Nichols:  
 Yeah, I know. It's just the late nighttime and the early spring atmosphere.
 
-Caller 1:  
+[00:51:00] Caller 1:  
 Okay. Terrible, isn't it?
 
-Preston Nichols:  
+[00:51:01] Preston Nichols:  
 Yes, it is. Pollen is terrible.
 
 [00:51:01] Caller 1:  
@@ -1087,22 +1087,22 @@ We all had itchy sores and sickness and felt disoriented for a couple of days af
 [00:54:18] Art Bell:  
 All right, on the wild card line, you're on the air with Preston Nichols. Good evening.
 
-Caller 2:  
+[00:54:19] Caller 2:  
 Good evening, sir. I hope you'll bear with me and give me as much time as you did your last caller.
 
-Art Bell:  
+[00:54:19] Art Bell:  
 Well, I don't know. It depends on what you've got to say.
 
-Caller 2:  
+[00:54:20] Caller 2:  
 A couple of questions there. Hey, Preston?
 
-Preston Nichols:  
+[00:54:20] Preston Nichols:  
 Mm-hmm.
 
-Caller 2:  
+[00:54:20] Caller 2:  
 Okay, these things you've been talking about now, okay, it kind of relates back to where the Jews-
 
-Art Bell:  
+[00:54:21] Art Bell:  
 All right, that's it. On the wild card line, you're on the air. Hello. Would have been on the air. Let me see. Let's go to the toll free line. You're on the air. Good morning.
 
 [00:54:22] Caller 3:  
@@ -1337,28 +1337,28 @@ No, that's a new one on me. I've heard of the Order of Twelve and that sort of t
 [01:07:20] Art Bell:  
 But not the nine. All right. Well, that disposes of that quickly. On the wild card line, you're on the air with Preston Nichols. Hello.
 
-Caller 7:  
+[01:07:22] Caller 7:  
 Hello, how's it going tonight?
 
-Art Bell:  
+[01:07:23] Art Bell:  
 Okay, sir. Where are you?
 
-Caller 7:  
+[01:07:23] Caller 7:  
 I am in Kansas City, Missouri, Art.
 
-Art Bell:  
+[01:07:24] Art Bell:  
 Okay.
 
-Caller 7:  
+[01:07:24] Caller 7:  
 Love your show.
 
-Art Bell:  
+[01:07:24] Art Bell:  
 Thank you.
 
-Caller 7:  
+[01:07:24] Caller 7:  
 Just listening, and really don't have too much to say other than enjoying the show. Keep up what you're doing.
 
-Art Bell:  
+[01:07:26] Art Bell:  
 Sir, thank you very much for the call. On the toll-free line, you're on the air with Preston Nichols. Hello.
 
 [01:07:28] Caller 8:  
@@ -1478,58 +1478,58 @@ If you can create interference from one particle to another particle,
 [01:11:49] Art Bell:  
 I've got you. All right, I've got a caller on the wild card line. You're on the air with Preston Nichols. Hello.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 I'm calling for Art Bell.
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes, that's me.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 Art?
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 This is Bob, down here in Santa Maria, California, KSMA, 1240?
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes, sir.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 Good morning, sir. I've been trying to call you. I'm a long-time listener, first-time caller.
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Okay.
 
-Caller 9 (Bob):  
+[01:11:51] Caller 9 (Bob):  
 You got a copy on me, sir?
 
-Art Bell:  
+[01:11:51] Art Bell:  
 I hear you fine.
 
-Caller 9 (Bob):  
+[01:11:51] Caller 9 (Bob):  
 Okay, okay. I had a complaint, but now I don't think I want to complain. I'd just like to talk to you and share a little of my situation with you, if I might.
 
-Art Bell:  
+[01:11:52] Art Bell:  
 Well, I have a guest, sir. Are you calling for my guest?
 
-Caller 9 (Bob):  
+[01:11:52] Caller 9 (Bob):  
 No, I was just calling.
 
-Art Bell:  
+[01:11:52] Art Bell:  
 All right. Well, thank you very much, but please call back at another time. And on the toll free line, you're on the air with Preston Nichols. Good evening.
 
-Caller 10:  
+[01:11:53] Caller 10:  
 Yes. Hello?
 
-Art Bell:  
+[01:11:53] Art Bell:  
 Hello.
 
-Caller 10:  
+[01:11:53] Caller 10:  
 Yeah, I just wondered if you can tell me, he advertised the shortwave radio the other night, and I didn't get the telephone number.
 
-Art Bell:  
+[01:11:53] Art Bell:  
 All right, I'll give it to you. 1-800-522-8863. 1-800-522-8863. On the wild card line, you're on the air with Preston Nichols. Hello.
 
 [01:11:54] Caller 11 (Lance):  
@@ -1645,10 +1645,10 @@ It's actually a virtual state signal.
 [01:15:20] Art Bell:  
 It's what?
 
-Preston Nichols:  
+[01:15:20] Preston Nichols:  
 It's what we call a quantum wave. It does not fully exist in our reality. It exists in the reality that the imaginary solutions in our mathematics, you know, the sine functions, represent.
 
-Art Bell:  
+[01:15:23] Art Bell:  
 You're starting to lose me, Preston. I don't reduce that so I can understand it.
 
 [01:15:24] Preston Nichols:  
@@ -1663,16 +1663,16 @@ Yes. The human emanations are based upon the imaginary functions, not the real. 
 [01:15:51] Art Bell:  
 I certainly am, yes. On the wild card line, you're on the air with Preston Nichols. Hello.
 
-Caller 13:  
+[01:15:52] Caller 13:  
 Marty, what about the nuclear waste? What about the nuclear waste?
 
-Art Bell:  
+[01:15:53] Art Bell:  
 Well, I don't think we're going to deal with that one. On the wild card line, you're on the air with Preston Nichols. Hello.
 
-Caller 14:  
+[01:15:55] Caller 14:  
 Radio Free America.
 
-Art Bell:  
+[01:15:55] Art Bell:  
 Hello.
 
 [01:15:55] Caller 14:  
@@ -1758,34 +1758,34 @@ Oh, about thirty odd people.
 [01:18:11] Art Bell:  
 Thirty odd people. All right. On the toll free line, you're on the air with Preston Nichols. Hello.
 
-Caller 15:  
+[01:18:12] Caller 15:  
 Hi. Mr. Bell?
 
-Art Bell:  
+[01:18:12] Art Bell:  
 Hi. Where are you, please?
 
-Caller 15:  
+[01:18:12] Caller 15:  
 I'm calling from New Orleans.
 
-Art Bell:  
+[01:18:13] Art Bell:  
 New Orleans, Louisiana. Okay.
 
-Caller 15:  
+[01:18:13] Caller 15:  
 I wanted to talk a little bit about the gun issue. Is that okay?
 
-Art Bell:  
+[01:18:13] Art Bell:  
 Well, that's not what we're talking about right now, sir. I've got a guest.
 
-Caller 15:  
+[01:18:14] Caller 15:  
 Oh, I didn't know, because your show is not on yet.
 
-Art Bell:  
+[01:18:15] Art Bell:  
 I see.
 
-Caller 15:  
+[01:18:15] Caller 15:  
 I'm on our radio. All right, I'll check back another time.
 
-Art Bell:  
+[01:18:15] Art Bell:  
 All right, I appreciate it. Thank you. That's New Orleans, Louisiana, about to come on.
 
 [01:18:16] Caller 16 (Sean):  

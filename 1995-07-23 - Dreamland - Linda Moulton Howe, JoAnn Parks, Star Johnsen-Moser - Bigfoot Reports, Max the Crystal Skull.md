@@ -4,9 +4,13 @@
 **Guests:** Linda Moulton Howe, JoAnn Parks, Star Johnsen-Moser  
 **Topics:** Bigfoot Reports, Max the Crystal Skull
 
-Art Bell:  
+[00:00:01] Station announcer:  
+[unclear] Art Bell is recorded for rebroadcast at this time. Please do not call.
+
+[00:00:13] Announcer:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:34] Art Bell:  
 Sunday night in the high desert, Dreamland on the air again. Hi everybody, I'm Art Bell. This is going to be an intriguing program. Linda Moulton Howe, as usual, something about Bigfoot, I think. Remember that horrendous scream. Maybe she's got it one more time. We'll find out. After airing that scream, we've been getting a lot of response, shall we say, people who have heard similar horrendous things. So that'll be Linda Howe coming up in a moment, and then JoAnn Parks, the owner of the ancient Texas crystal skull, Max the crystal skull, along with Star Johnsen-Moser, who's going to in some way back her up. We're going to find out. I think Star has done a lot of work with the skull. Now JoAnn is in Texas, and Star is in Missouri. So all of that is just ahead on Dreamland.
 
 And as I listened to the open, I thought I was hearing phrases of my own, like the air we breathe, and things that can be put in a box and things that can't. I thought, Alpine, that's the air we breathe, and it comes in.
@@ -262,7 +266,7 @@ Do you concur with that, Star?
 [00:25:10] Star Johnsen-Moser:  
 I absolutely do, and I would like to share with you, if I might, a channeling that I received through Max that states very clearly why Max has come to us.
 
-Art Bell:  
+[00:25:25] Art Bell:  
 All right.
 
 [00:25:26] Star Johnsen-Moser:  
@@ -516,7 +520,7 @@ Exactly. They say they feel that the rock before it was carved has picked up ima
 [00:41:16] Art Bell:  
 Hold it right there. Hold it right there. We've got a break. We'll be right back.
 
-Caller 4:  
+[00:41:28] Caller 4:  
 From Phoenix.
 
 [00:41:29] Art Bell:  
@@ -584,7 +588,7 @@ No, I understand that. I'm just trying to figure out. I understand that you're t
 [00:45:15] Star Johnsen-Moser:  
 Oh yeah.
 
-Art Bell:  
+[00:45:16] Art Bell:  
 And I commend you for that. But again, so many people, intuitives, say that we're headed down a very terrible path, and that it does not have to be the future, and that the future is dependent on our behavior.
 
 [00:45:32] Star Johnsen-Moser:  
@@ -790,7 +794,7 @@ Are you within near presence of Max?
 [00:54:55] JoAnn Parks:  
 Yes, I am.
 
-Caller 8 (Robert):  
+[00:54:57] Caller 8 (Robert):  
 Have you ever, or are you able to set up a mental link between him and others?
 
 [00:55:06] Art Bell:  
@@ -865,7 +869,7 @@ East of the Rockies, you're on the air with JoAnn and Star. Hello.
 [00:58:10] Caller 10 (Edward):  
 Oh, hello, Art.
 
-Art Bell:  
+[00:58:10] Art Bell:  
 Hello. Where are you?
 
 [00:58:11] Caller 10 (Edward):  

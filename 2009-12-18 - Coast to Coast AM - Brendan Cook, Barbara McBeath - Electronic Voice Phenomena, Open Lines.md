@@ -258,7 +258,7 @@ If there is any children here? Please speak loud and clear so they may, I may un
 [00:38:26] Unknown Speaker 3:  
 Mama doesn't want you here. Mama doesn't want you here. Mama doesn't want you here.
 
-Art Bell:  
+[00:38:34] Art Bell:  
 Yeah, yeah, yeah. I do you do any investigation? For example, that child's voice saying "Mama doesn't want you here." Assuming Mama was- Was it the child's gravesite or Mama's gravesite?
 
 [00:38:51] Brendan Cook:  
@@ -319,7 +319,7 @@ Hey, did you just stop and and go again?
 [00:43:23] Unknown Speaker 5:  
 What's wrong? What's wrong? What's wrong?
 
-Art Bell:  
+[00:43:25] Art Bell:  
 Okay, that's very easy to hear, but it sounded like he was whispering. What's wrong?
 
 [00:43:29] Brendan Cook:  
@@ -337,7 +337,7 @@ And we record a lot of voices that are whispery. That's very common.
 [00:43:37] Art Bell:  
 Any idea why?
 
-Brendan Cook:  
+[00:43:38] Brendan Cook:  
 You know, I almost wonder if it takes so much energy for them to produce a voice. And again, this goes back to what we've been trying to figure out all this time. We've been doing this. How do they do this? I mean, how are they putting these voices on tapes or recorders or however it's getting recorded? You know, how do they do it? Without
 
 [00:44:00] Barbara McBeath:  
@@ -398,7 +398,7 @@ I can recall.
 [00:47:03] Brendan Cook:  
 Yeah, that's an odd one, but you know, it wouldn't surprise me. I mean, off the top of my head, I can't think of anything that we've recorded that would suggest that. But at the same time, we have recorded things where it seems like the person on the other side is expressing a want for something that's physical. We recorded a voice in a prison saying, "I want a cigarette." I mean, things that you know you wouldn't need on the other side. It's almost like they're carrying physical desires over to the other side, even though they can't do anything about it.
 
-Art Bell:  
+[00:47:41] Art Bell:  
 My God, I hope nicotine doesn't follow you to the other side. I've had enough trouble on this side with it.
 
 Okay, all right, number four, and again, folks, these this particular series was recorded by all of you out there. The first, how many?
@@ -472,7 +472,7 @@ And I don't hear that.
 [00:52:31] Art Bell:  
 All right, let's see what all of us hear. Cut five.
 
-Paulina:  
+[00:52:38] Paulina:  
 Are you ready to go to bed?
 
 Tired. Tired. Talking to us.
@@ -707,7 +707,7 @@ Okay. All right. Cut nine.
 [01:06:45] Unknown Speaker 16:  
 Four, Wednesday, eight, twelve a.m.
 
-Art Bell:  
+[01:06:52] Art Bell:  
 Oh my God! See, if I found that on my answering machine, I would be.
 
 [01:07:12] Barbara McBeath:  
@@ -807,10 +807,10 @@ Can you hear the sign?
 
 Can you find this ten?
 
-Unknown Speaker 18:  
+[01:12:15] Unknown Speaker 18:  
 Why? Why? Why? Why?
 
-Art Bell:  
+[01:12:18] Art Bell:  
 Huh? Again, it's supposed to be saying why because the bullets in it. I don't know if I don't know if I hear that. But I'm going to listen again. Let's again. What we're listening for is why because the bullets in it. Cut ten again. Now, see, the minute I really start listening for what you suggest is there, I do hear it. So, I sometimes wonder if I'm just, you know, the victim of suggestion, or I'm really hearing that. But
 
 [01:13:16] Barbara McBeath:  
@@ -1002,7 +1002,7 @@ Sure. All right. Coming up number twelve. One more thing: when you travel, how m
 [01:23:41] Brendan Cook:  
 As of recently, we haven't been able to do it as much, and that's just mainly because of
 
-[01:23:47] Unknown Speaker 19:  
+[01:23:47] Barbara McBeath:  
 Babies.
 
 [01:23:48] Brendan Cook:  
@@ -1043,7 +1043,7 @@ Why won't you leave?
 
 Why won't you leave?
 
-Art Bell:  
+[01:26:06] Art Bell:  
 That almost doesn't. I'll replay it because we always replay. But I, you know, that was very clear. Why won't you leave? Not good. Not good. And so many of these voices don't sound at all happy. In fact, I would say, of course, maybe you just pick the ones that are, you know, a little creepy. I don't know how you go through the process of picking what to put on the air, but they don't sound happy.
 
 [01:26:43] Barbara McBeath:  
@@ -1120,7 +1120,7 @@ Okay, I'm going to try a and objectively listen to it this time, not necessarily
 [01:30:04] Brendan Cook (recording):  
 Not so bad that you can't see, but dark.
 
-Art Bell:  
+[01:30:09] Art Bell:  
 Boy, I guess the power of suggestion is very very strong because even though I tried to objectively listen, I really heard he's complaining again. So who knows? And again, I think the way these are listened to, you sort of sit us you know, around as a group, and you listen to them, and whoever gets the most votes for what was said is what you put down. But it's interesting to see if somebody wants to fast blast me and tell me what they heard in that one. I'd love to hear it. So onward we go. Cut fourteen.
 
 [01:31:04] Barbara McBeath:  
@@ -1278,7 +1278,7 @@ Okay, all right, number. Well, wait, before we do it, I'm going to let 16 go one
 [01:44:23] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So 8:23, I am now leaving.
 
-Unknown Speaker 21:  
+[01:44:57] Unknown Speaker 21:  
 Get out. Good old, good old.
 
 [01:45:06] Art Bell:  
@@ -1303,7 +1303,7 @@ Hi.
 [01:48:06] Brendan Cook (recording):  
 Okay.
 
-Unknown Speaker 22:  
+[01:48:11] Unknown Speaker 22:  
 Hi.
 
 Hi.
@@ -1547,7 +1547,7 @@ Okay. Well, I've had a similar experience in my house. I have a walk-in closet w
 [02:11:52] Barbara McBeath:  
 Have you recorded? Have you tried to record?
 
-Caller 3 (Marcia):  
+[02:11:56] Caller 3 (Marcia):  
 No.
 
 [02:11:57] Barbara McBeath:  

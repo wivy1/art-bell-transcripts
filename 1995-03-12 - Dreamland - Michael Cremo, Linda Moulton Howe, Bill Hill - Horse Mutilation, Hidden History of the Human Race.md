@@ -177,7 +177,7 @@ Thank you, Art.
 [00:14:08] Art Bell:  
 Take care. Linda Moulton Howe.
 
-Actually, it is "The Hidden History of the Human Race." But my guess is, by the time we're done, we'll find out it is forbidden as well, as in forbidden knowledge. Michael Cremo (or is it Cremo [different pronunciation]? We'll find out in just a second) has written a book called "The Hidden History of the Human Race." And basically, I think he is going to suggest that our history as a human species is not as the scientist would have us believe, perhaps not even close.
+Actually, it is "The Hidden History of the Human Race." But my guess is, by the time we're done, we'll find out it is forbidden as well, as in forbidden knowledge. Michael Cremo (or is it Cremo? We'll find out in just a second) has written a book called "The Hidden History of the Human Race." And basically, I think he is going to suggest that our history as a human species is not as the scientist would have us believe, perhaps not even close.
 
 He is a research associate with Bhaktivedanta, which is an institute that specializes in the history and philosophy of science. His persistent investigation during the eight years of writing his widely acclaimed "Forbidden Archeology" has documented a major scientific cover-up. He's currently researching the companion volume to "Forbidden Archeology," entitled "The Descent of Man Revisited." It is a startling new explanation of human origins.
 
@@ -806,10 +806,7 @@ Michael, when you stick with simple archaeology, when you simply challenge tradi
 That's right.
 
 [01:06:54] Art Bell:  
-When you jump to an explanation that involves extraterrestrials, then you put yourself in exactly the same position as Dr. Mack is now in, and it makes, makes it much easier for the traditional scientific community to throw fertilizer on your whole theory.
-
-[01:07:14] Michael Cremo:  
-Yes.
+When you jump to an explanation that involves extraterrestrials, then you put yourself in exactly the same position as Dr. Mack is now in, and it makes, makes it much easier for the traditional scientific community to throw fertilizer on your whole theory. Yes?
 
 [01:07:16] Michael Cremo:  
 Well, they'll also try to object to the- even the archaeological evidence as you were suggesting earlier.
@@ -1355,11 +1352,14 @@ So it would appear that now we are in a in a condition where these powers, which
 [01:44:36] Art Bell:  
 Okay. Wildcard line, you're on the air with Michael Cremo. Good evening.
 
-[01:44:41] Unknown Speaker 3:  
+[01:44:41] Caller 15 (Roy):  
+Hello.
+
+[01:44:41] Art Bell:  
 Hello.
 
 [01:44:42] Caller 15 (Roy):  
-Hello. This is Roy in Everett.
+This is Roy in Everett.
 
 [01:44:43] Art Bell:  
 Everett, Washington. Hi, Roy.

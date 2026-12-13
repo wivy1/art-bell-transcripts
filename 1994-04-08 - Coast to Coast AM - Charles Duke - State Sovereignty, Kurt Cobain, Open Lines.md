@@ -57,7 +57,7 @@ Top of the morning, welcome in everybody. This is the Coast to Coast AM/PM porti
 Isn't that terrible? That's Ouija board, and actually, it's just a little song I found that was relevant. Stoker Hunt, author of Ouija: The Most Dangerous Game, is going to be here on Sunday.
 
 [00:22:24] Art Bell:  
-And then April seventeenth, it'll be Mark McCandlish on UFO technologies. April twenty fourth, Richard C. Hoagland, author of * Monuments of Mars*. May first, Stanton Friedman, the flying saucer physicist, debating Philip J. Class, of UFO Skeptics Newsletter. That one will be like a fireworks display. Then it's John Ronner, author of * Do You Have a Guardian Angel?* and Mike Rigby, on May fifteenth, publisher of * Life in the World Unseen*, researched scores of near-death experiences and will report to us.
+And then April seventeenth, it'll be Mark McCandlish on UFO technologies. April twenty fourth, Richard C. Hoagland, author of *Monuments of Mars*. May first, Stanton Friedman, the flying saucer physicist, debating Philip J. Class, of UFO Skeptics Newsletter. That one will be like a fireworks display. Then it's John Ronner, author of *Do You Have a Guardian Angel?* and Mike Rigby, on May fifteenth, publisher of *Life in the World Unseen*, researched scores of near-death experiences and will report to us.
 
 Oh, incidentally, this coming Sunday we'll add yet another Dreamland affiliate. That would be KSUB in Cedar City, Utah.
 
@@ -2258,17 +2258,11 @@ Nor, nor that are they going to seize federal assets or anything? They are simpl
 [02:37:09] Caller 31 (Bill):  
 And what will the federal government's response?
 
-[02:37:11] Art Bell:  
-Well, of course, we don't know. This has never happened before.
-
-[02:37:14] Unknown Speaker 4:  
-Apparently, very
+[02:37:11] Caller 31 (Bill):  
+Well, of course, we don't know. This has never happened before, apparently, since the Civil War.
 
 [02:37:14] Art Bell:  
-Good.
-
-[02:37:14] Caller 31 (Bill):  
-Civil War.
+Very good.
 
 [02:37:15] Art Bell:  
 That's right. We don't know.
@@ -2403,11 +2397,14 @@ Thank you.
 [02:41:42] Art Bell:  
 Take care. On the toll-free line, you're on the air. Good morning.
 
-[02:41:46] Unknown Speaker 5:  
-Hello. Hello.
+[02:41:46] Caller 33:  
+Hello.
+
+[02:41:47] Art Bell:  
+Hello.
 
 [02:41:49] Caller 33:  
-Oh, is this art?
+Oh, is this Art?
 
 [02:41:51] Art Bell:  
 Yes, it is.

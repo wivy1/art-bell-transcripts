@@ -1235,10 +1235,7 @@ Yeah.
 I would have thought there would have been at least some private secret code word or contact or something before you just blurted out, you know, a whole thing out publicly. No, huh?
 
 [01:27:19] Edgar Mitchell:  
-Nope.
-
-[01:27:20] Edgar Mitchell:  
-It was considered, as far as I'm concerned, considered such a remote event that it wasn't even discussed. Now, did any of us individually think about it? Sure, and say, well, that would have been curious. That would have been nice.
+Nope. It was considered, as far as I'm concerned, considered such a remote event that it wasn't even discussed. Now, did any of us individually think about it? Sure, and say, well, that would have been curious. That would have been nice.
 
 [01:27:34] Art Bell:  
 All right, you've got a very, very unusual offer for everybody, and you're going to be inundated. Your book, The Way of the Explorer. You're willing to actually Autograph, autograph versions for people, and even dedicate them. Is that correct?
@@ -1793,7 +1790,7 @@ It is indeed. By the way, if you'd like to get a copy of this morning's program 
 Yes, I have my herbal tea and ready to go.
 
 [02:22:54] Art Bell:  
-All right. We have done a number of programs on something called HAARP. I'm sure I bet you're familiar with HAARP. It's up in Alaska, and it is ostensibly a project to heat the ionosphere. In effect, boring a hole through the ionosphere in order to study radio or improve radio propagation, ostensibly, or to look for caverns or bunkers beneath the earth-in other words, to geographically map what's below the surface of the earth-there are a lot of people concerned about HAARP. Dr. Nick Begich in Alaska wrote a book called * Angels Don't Play This HAARP*. Do you know anything about the angelic nature or lack of it of HAARP?
+All right. We have done a number of programs on something called HAARP. I'm sure I bet you're familiar with HAARP. It's up in Alaska, and it is ostensibly a project to heat the ionosphere. In effect, boring a hole through the ionosphere in order to study radio or improve radio propagation, ostensibly, or to look for caverns or bunkers beneath the earth-in other words, to geographically map what's below the surface of the earth-there are a lot of people concerned about HAARP. Dr. Nick Begich in Alaska wrote a book called *Angels Don't Play This HAARP*. Do you know anything about the angelic nature or lack of it of HAARP?
 
 [02:23:39] Edgar Mitchell:  
 I'm sorry, I-you've sprung a new one on me. That one I'm not familiar with.
@@ -1868,7 +1865,7 @@ Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if 
 Very well.
 
 [02:27:40] Unknown Speaker 2:  
-[possibly] But he's not yet...
+But he's not yet...
 
 [02:27:41] Caller 20 (Andy):  
 Oh, really?

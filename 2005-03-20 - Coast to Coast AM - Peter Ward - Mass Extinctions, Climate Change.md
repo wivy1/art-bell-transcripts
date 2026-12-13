@@ -449,7 +449,7 @@ Good. I first time I've spoken to you. Just very quickly, I love your program.
 Thank you.
 
 [00:37:20] Caller 9 (Joe):  
-And what I like most is not just your knowledge, but your insatiable curiosity, which pander[s] night owls like me. Having said that on the case with Terri.
+And what I like most is not just your knowledge, but your insatiable curiosity, which panders night owls like me. Having said that on the case with Terri.
 
 [00:37:30] Art Bell:  
 Yes,
@@ -1691,13 +1691,7 @@ I agree with you. That's pretty frightening. it really kind of argues against an
 There we go. I'm going to get left behind myself. And those guys are selling a few books, aren't they?
 
 [01:56:58] Art Bell:  
-Boy, I got some emails on that one. I'll tell you.
-
-[01:57:00] Art Bell:  
-That's
-
-[01:57:01] Art Bell:  
-My wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you? But
+Boy, I got some emails on that one. I'll tell you. That's my wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you? But
 
 [01:57:23] Peter Ward:  
 We could talk about the good news.
@@ -2222,13 +2216,10 @@ Hello,
 Art and Peter.
 
 [02:26:05] Art Bell:  
-Where
+Where are-
 
 [02:26:05] Caller 16 (Paul):  
-Are you?
-
-[02:26:06] Caller 16 (Paul):  
-This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
+How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
 [02:26:11] Unknown Speaker 41:  
 Okay.

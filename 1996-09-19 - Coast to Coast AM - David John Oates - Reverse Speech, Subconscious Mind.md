@@ -971,7 +971,7 @@ Gee whiz, I don't know offhand. I know my pub, my pub, my publisher's listening 
 Maybe
 
 [00:59:25] David John Oates:  
-I'd like to put up my one eight hundred number if anyone wants to buy the book. By the way, absolutely. Yes, one one eight hundred one one eight hundred two three one seventeen seventy six. That's eight hundred two three one seventeen seventy six, and you can get an advance copy of the book. Also, * A Strange Universe* filmed a special on reverse speech this week.
+I'd like to put up my one eight hundred number if anyone wants to buy the book. By the way, absolutely. Yes, one one eight hundred one one eight hundred two three one seventeen seventy six. That's eight hundred two three one seventeen seventy six, and you can get an advance copy of the book. Also, *A Strange Universe* filmed a special on reverse speech this week.
 
 [00:59:50] Art Bell:  
 Oh, they did.

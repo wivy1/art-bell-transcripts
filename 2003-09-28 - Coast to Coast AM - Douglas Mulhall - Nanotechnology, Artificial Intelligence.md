@@ -431,7 +431,7 @@ That's right, and that's why we need better hurricane shelters, and that's somet
 All right, let's do the quick one-on-one on nanotechnology. There will inevitably be some listeners who don't have a clue about what we're talking about, and can barely even contemplate something the size of a molecule. Most people really can't. So, what is it we're talking about here?
 
 [00:47:44] Douglas Mulhall:  
-Well, I think that's a great place to start, Art, because it's all over the map right now. Ever since Michael Crichton's book * Prey* was published about nanobots taking over the planet, there's been a whole lot of publicity about nanotechnology. Has kind of sprung onto the scene, and you know a lot of people think that they know a lot about it, and most people think they just don't really know what it is, except things that are very small. So let's start like this. There are really two types of nanotechnology. One is the near-term nanotechnology, and the other is the stuff that's just on the horizon. Now, the near-term nanotechnology is really easy to understand if it's explained like this. It means manipulating things at the level of one billionth of a meter.
+Well, I think that's a great place to start, Art, because it's all over the map right now. Ever since Michael Crichton's book *Prey* was published about nanobots taking over the planet, there's been a whole lot of publicity about nanotechnology. Has kind of sprung onto the scene, and you know a lot of people think that they know a lot about it, and most people think they just don't really know what it is, except things that are very small. So let's start like this. There are really two types of nanotechnology. One is the near-term nanotechnology, and the other is the stuff that's just on the horizon. Now, the near-term nanotechnology is really easy to understand if it's explained like this. It means manipulating things at the level of one billionth of a meter.
 
 [00:48:32] Art Bell:  
 One billionth of a meter.
@@ -572,7 +572,7 @@ I would put in the word yet.
 Yet.
 
 [00:57:43] Douglas Mulhall:  
-I I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book * Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, a hundred years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world and landing on the moon,
+I I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book *Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, a hundred years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world and landing on the moon,
 
 [00:58:15] Art Bell:  
 Yes,
@@ -908,19 +908,19 @@ De Beers is not going to is not happy about it, and there there is a journalist 
 Well, let's let's hear a little more about this. I mean, how do you make a diamond? I always thought you just compress coal. You know, if you were Superman, you grabbed a lump coal and there was a diamond, right?
 
 [01:33:35] Douglas Mulhall:  
-Yeah, it's basically a function of of of heat and chemistry
+Yeah, it's basically a function of, of-
+
+[01:33:37] Art Bell:  
+Compression.
+
+[01:33:37] Douglas Mulhall:  
+Of heat and chemistry and pressure.
 
 [01:33:39] Art Bell:  
-And
-
-[01:33:39] Unknown Speaker 3:  
-Pressure.
-
-[01:33:39] Art Bell:  
-Yes, and so and
+Yeah. Yes, and so-
 
 [01:33:41] Douglas Mulhall:  
-And but it's also a function of structure, and this is where we come back to this thing about nanotechnology being as much chemistry as it is physically manipulating things. So, basically, two different companies. And by the way, the Russians did it. It was the Russian military that developed the methodology, the chemical methodology for developing true diamonds. And what happened was an American general went across to Russia and got the rights. And there are now two different technologies. One is out of Florida, and the other is out of the northeast coast of the United States. And they're they're different technologies. One is already operating, and the other is operating at a much smaller level, but has much bigger promise make cheaper diamonds, and that's that's the one on the the northwest coast of the U S.
+And, and, but it's also a function of structure, and this is where we come back to this thing about nanotechnology being as much chemistry as it is physically manipulating things. So, basically, two different companies. And by the way, the Russians did it. It was the Russian military that developed the methodology, the chemical methodology for developing true diamonds. And what happened was an American general went across to Russia and got the rights. And there are now two different technologies. One is out of Florida, and the other is out of the northeast coast of the United States. And they're they're different technologies. One is already operating, and the other is operating at a much smaller level, but has much bigger promise make cheaper diamonds, and that's that's the one on the the northwest coast of the U S.
 
 [01:34:33] Art Bell:  
 Well, how are they doing this? You still haven't told me. I mean, not really. I mean, how are they doing this? What what method creates the diamond? What are you making it out of?
@@ -1420,10 +1420,16 @@ Well, they're better be.
 But they're also saying no comment.
 
 [02:19:48] Art Bell:  
-Also, no comment. All right, first time caller line. You're on the air with Douglas Mulhall.
+Also, no comment. All right, first time caller line. You're on the air with Douglas Mulhall. Hello.
 
 [02:19:55] Caller 8 (Sai):  
-Hello. Hello. Hi. Hi. I'm calling from Wichita, Kansas, and my name is Sai.
+Hello.
+
+[02:19:55] Art Bell:  
+Hi.
+
+[02:19:56] Caller 8 (Sai):  
+Hi. I'm calling from Wichita, Kansas, and my name is Sai.
 
 [02:20:01] Art Bell:  
 Yes, Wichita, Kansas. All right.

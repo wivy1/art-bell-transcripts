@@ -390,7 +390,7 @@ Well, it's a great pleasure for me to be on the pod.
 Peace, long night.
 
 [00:47:57] Bryan Sykes:  
-Well, I'm over here in America because the U.S. edition of * Adam's Curse* just published last week, so that's the fortunate reason that you're able to call me really just down the road rather than across the Atlantic and Pacific or wherever it was.
+Well, I'm over here in America because the U.S. edition of *Adam's Curse* just published last week, so that's the fortunate reason that you're able to call me really just down the road rather than across the Atlantic and Pacific or wherever it was.
 
 [00:48:13] Art Bell:  
 I see. Wonderful. I have a copy of the hardback book here. It is a beautiful book, by the way. Very well done.

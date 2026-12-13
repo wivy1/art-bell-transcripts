@@ -532,7 +532,7 @@ And I'm just you know sick. You know it's phenomenal. A couple of people at work
 [00:29:20] Art Bell:  
 Well, not everybody pays attention. Now, yes, I've seen that. It's on the internet. It's all over the place. East of the Rockies, you're on the air.
 
-Caller 8:  
+[00:29:29] Caller 8:  
 Hi. Hi, Art Bell.
 
 [00:29:30] Art Bell:  
@@ -952,7 +952,7 @@ Well, it wasn't from Wayne Green, no.
 [00:51:33] Caller 13:  
 Because I've been trying to. Well, anyway, the well, I was more I was interested in how you were taking it? So I'm about to do the same thing: go to Mexico and fly.
 
-Art Bell:  
+[00:51:47] Art Bell:  
 Well, all right. Listen on the air. We've got a terrible connection. You're obviously in a truck. Look, I don't think that whatever I caught, I caught in Mexico. I think I caught it on the airplane. As a matter of fact, I'm sure it. I could hear the people, you know, coughing and hacking and sneezing, and sick on the airplane. And I could close my eyes and I could envision those little germs winging their way through the airplane's air distribution, or should I say redistribution system, connecting with me.
 
 Now I thought I was bulletproof because I had been drinking so much colloidal silver, then I should have been turning silver-colored, and I thought I was bulletproof. Wrong, wrong, wrong. I got the flu and I got it good, and I was down for two or three days. That was during the time that some a brilliant mind out there decided to write my obituary on the internet, which a lot of people believed, including a lot of my affiliates. I might add.
@@ -1173,7 +1173,7 @@ Mr. Negative, what are you negative about?
 [01:01:49] Caller 17 (Mr. Negative):  
 Your ads.
 
-Art Bell:  
+[01:01:50] Art Bell:  
 Okay.
 
 [01:01:51] Caller 17 (Mr. Negative):  
@@ -1974,7 +1974,7 @@ All right.
 [01:27:23] Caller 28:  
 I don't know your call sign, but I sure would appreciate if you'd answer me one of these days.
 
-Art Bell:  
+[01:27:28] Art Bell:  
 It's W6OBB.
 
 [01:27:29] Caller 28:  
@@ -2194,7 +2194,7 @@ Yes, Mike. How's Austin?
 [01:32:26] Caller 30 (Mike):  
 Oh, I guess it's getting colder. Got a front coming in.
 
-Art Bell:  
+[01:32:32] Art Bell:  
 Mm-hmm.
 
 [01:32:32] Caller 30 (Mike):  
@@ -2240,7 +2240,7 @@ Really.
 [01:34:17] Tim Cannon:  
 Yeah, that's one of the things the guys.
 
-Art Bell:  
+[01:34:20] Art Bell:  
 Now you do. You really do provide a service. What, by the way, what is your latest affiliate count?
 
 [01:34:27] Tim Cannon:  
@@ -2264,10 +2264,10 @@ Right?
 [01:34:50] Tim Cannon:  
 And the area code is 303.
 
-Art Bell:  
+[01:34:53] Art Bell:  
 303.
 
-Tim Cannon:  
+[01:34:54] Tim Cannon:  
 477.
 
 [01:34:54] Art Bell:  
@@ -2770,7 +2770,7 @@ I agree, especially if the timeline is correct. I mean, how can you believe a go
 [01:51:58] Art Bell:  
 Well, that's right.
 
-Caller 37 (Tom):  
+[01:52:00] Caller 37 (Tom):  
 Anyway, there's four of them, and wasn't that A-10 carrying four bombs also?
 
 [01:52:08] Art Bell:  
@@ -2836,43 +2836,43 @@ Okay. Well, I just wanted your audience there to think about if the missiles are
 [01:54:32] Art Bell:  
 Well, I know, but Flight 800 was a very long time ago. Well, I see what you're saying. You're trying to say the missiles were missing a long time ago, and they're just saying it now, so that in some sort of inventory, they can account for the missing, but not related to Flight 800. I finally see what you're talking about there. Wildcard line, you're on the air. Good morning.
 
-[01:54:55] Caller 38:  
+[01:54:55] Caller 38 (Kenny):  
 Hi, Art.
 
 [01:54:55] Art Bell:  
 Hello.
 
-[01:54:56] Caller 38:  
-This is Candy Cullen from Puyallup, Washington.
+[01:54:56] Caller 38 (Kenny):  
+This is Kenny calling from Puyallup, Washington.
 
 [01:54:58] Art Bell:  
 Yes, sir.
 
-[01:54:58] Caller 38:  
+[01:54:58] Caller 38 (Kenny):  
 I was curious what ever happened with that guy flying the airplane into Area 51.
 
 [01:55:06] Art Bell:  
 Well, it depends on whether you believe it was real or not. It sounded pretty real to me. Well, he's probably dead as a doornail. I guess because he got shot down.
 
-[01:55:17] Caller 38:  
+[01:55:17] Caller 38 (Kenny):  
 You haven't heard anything about it.
 
 [01:55:18] Art Bell:  
 Or he's 32 levels underneath Area 51, with lots of needles and tubes and bottles hanging over him, and they're sweating him. I mean, really what I'm saying is, who knows?
 
-[01:55:37] Caller 38:  
+[01:55:37] Caller 38 (Kenny):  
 I just thought maybe-
 
 [01:55:39] Art Bell:  
 It's not like you can call up an Area 51 information line and ask.
 
-[01:55:42] Caller 38:  
+[01:55:42] Caller 38 (Kenny):  
 Yeah, I thought maybe his girlfriend had, you know, maybe gotten.
 
 [01:55:45] Art Bell:  
 No, I begged her to call me or fax me, but she has not done so yet.
 
-[01:55:52] Caller 38:  
+[01:55:52] Caller 38 (Kenny):  
 Okay.
 
 [01:55:53] Art Bell:  
@@ -3869,7 +3869,7 @@ You think so?
 [02:27:25] Danielle:  
 Well, think about this. The reason that smoking really irritates you is that you really like you're into health, and you know, and you're also a perfectionist. You cannot achieve optimal health while you're smoking, and that irritates you.
 
-Art Bell:  
+[02:27:38] Art Bell:  
 Huh. So. Well.
 
 [02:27:39] Danielle:  
@@ -4079,7 +4079,7 @@ Sure.
 [02:33:12] Caller 53:  
 I got it.
 
-Art Bell:  
+[02:33:13] Art Bell:  
 That's good.
 
 [02:33:14] Caller 53:  

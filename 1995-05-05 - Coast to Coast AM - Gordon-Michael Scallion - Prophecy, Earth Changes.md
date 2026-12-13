@@ -402,8 +402,8 @@ No, it was it was that as as he pressed hard with me, visions started to- And it
 
 It was the same kind of a vision, except this vision was very specific to him. Most of the visions I was seeing, I had no idea what they were. They were just they were ancient cities and future cities, and I just didn't know what I was seeing. In this particular case, it was related directly to him, and I would just I would just say, "This is what I see," and then he would ask me a question, and then I would see a part of a vision about- I would see, like, you know, some herbs, for example, or something and then I would see and I would just say, "Well, I'm seeing some herbs, and, and I see the name on their bottle," and, and then I would just say, "It's this and this and this." And, and then occasionally I would say things that wasn't that I couldn't possibly know from the vision. Like, the vision might show me something for example like the herbs and then I would say, "You need to take this and you need to grind this up and you need to make a poultice out of this and mix this with this."
 
-[00:35:40] Unknown Speaker 2:  
-Wow
+[00:35:40] Art Bell:  
+Wow.
 
 [00:35:41] Gordon-Michael Scallion:  
 And so I don't know how that part of it came out, but, but, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his in his aura at that time and he came I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
@@ -1242,16 +1242,13 @@ Yeah, it's the pattern. You know, we've we've seen it begin with the floods, you
 It is it is a it is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when when when greater changes will will follow with the earth upheaval, and so you know we've we've entered that that that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
 
 [02:01:17] Art Bell:  
-All right, Gordon. I want to start answering some telephone calls. As you know, they've all been full for hours. Let's try it. East of the Rockies. You're on the air with Gordon-Michael Scallion.
-
-[02:01:25] Unknown Speaker 6:  
-Hi. Hi.
+All right, Gordon. I want to start answering some telephone calls. As you know, they've all been full for hours. Let's try it. East of the Rockies. You're on the air with Gordon-Michael Scallion. Hi.
 
 [02:01:26] Caller 1:  
-How you doing? Okay.
+Hi, how you doing?
 
 [02:01:27] Art Bell:  
-Where are you?
+Okay. Where are you?
 
 [02:01:28] Caller 1:  
 I'm in New Orleans.
@@ -1563,10 +1560,7 @@ I see a a buckling in the middle of the country. Anytime we see activity in the 
 I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises above the ground and then it just collapses back down on itself.
 
 [02:28:51] Art Bell:  
-On the wild card line, you're on the air with Gordon-Michael Scallion.
-
-[02:28:54] Unknown Speaker 8:  
-Hi.
+On the wild card line, you're on the air with Gordon-Michael Scallion. Hi.
 
 [02:28:55] Caller 7 (Martin):  
 Hi, Art. This is Martin in Seattle, KOMO Country.
@@ -1669,7 +1663,7 @@ Yes, I do.
 And for a long time, I refused to discuss it on the air. I talked to USGS since some of those predictions, fortunately, have not occurred. I'm going to tell the audience that whole story in the next hour with the remaining moments we have. Tell people how they get the Earth Changes Report, how they get the map, and any other materials. Give the number out again.
 
 [02:34:23] Gordon-Michael Scallion:  
-There's a 24-hour, seven-day-a-week 800 line. They can call toll-free 287493 [partial number]. The items that I think of of the things that we have, the probably the most most important thing to have is is is the Future Map of the United States. It's it's $12 plus a postage charge.
+There's a 24-hour, seven-day-a-week 800 line. They can call toll-free 1-800-628-7493. The items that I think of of the things that we have, the probably the most most important thing to have is is is the Future Map of the United States. It's it's $12 plus a postage charge.
 
 To keep updated on what we're doing, our forecast, and how you can plug into this new network, this phone network, phone network. By the way, will also give daily earthquake activity in the world and a weekly summary. And so you'll be able to keep informed about what's actually happening. And there's other things that it's going to offer. It's going to offer resources and networking, and all you need is a telephone. You don't need a computer or anything.
 
@@ -1706,10 +1700,7 @@ Good night.
 Good night.
 
 [02:36:35] Art Bell:  
-Gordon-Michael Scallion. Well, if that wasn't a classic four hours, there is no-
-
-[02:36:46] Unknown Speaker 9:  
-Is no
+Gordon-Michael Scallion. Well, if that wasn't a classic four hours, there is no such thing.
 
 [02:39:16] Unknown Speaker 10:  
 Oh.

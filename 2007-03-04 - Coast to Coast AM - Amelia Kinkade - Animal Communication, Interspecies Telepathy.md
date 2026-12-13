@@ -799,7 +799,7 @@ Well, another one. I went into her pen, and I said, "Who's your favorite person?
 
 Well, one of the things that happens a lot is that the people will argue with you. All the keepers said we don't know who you're talking about. There's no one here named Bob. But the black and white dog was a sheep dog that she had grown up with, and was actually on the property. And they would put the dog in her pen, and the cheetah would play with the dog. And I was on the way out of the sanctuary, and a guy walked in, and was introduced to me, and it was Bob, and he was a new volunteer, and he only took care of Zaza, this one particular cheetah. Now I'm talking about the cats at Cheetah Outreach in Cape Town. So you asked me what does a cat think about? Well, they think about the same things humans think about.
 
-Art Bell:  
+[01:36:52] Art Bell:  
 Well, and in
 
 [01:36:53] Amelia Kinkade:  
@@ -811,7 +811,7 @@ And they don't file tax returns.
 [01:36:58] Amelia Kinkade:  
 They don't file tax returns, but they think about their relationships. The one cheetah was telling me how much he missed his mate, how much he missed his children, and was worried about them. They were getting relocated. They were getting sent to another sanctuary. He knew that. They're aware of their health problems. They're thinking about that. They're aware of the games and the toys and the things that they play with.
 
-Art Bell:  
+[01:37:25] Art Bell:  
 Huh.
 
 [01:37:25] Amelia Kinkade:  

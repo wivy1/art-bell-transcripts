@@ -126,7 +126,7 @@ Maybe if I get public awareness, I can get my own phone under my name instead of
 [00:15:33] Art Bell:  
 I see. Well, I'm sorry to hear about what you went through, Joe, but you screw with the Bell System, and they have a long, long memory. A very, very long memory. That's the Bell System. God, I love talk radio. All right. Well, anyway, I'm sorry that happened to Joe, but it's not the doing of it, Joe. It's the getting caught part. Anyway, we'll leave it there. I have no idea what otherwise to say to poor Joe, who's- That's like getting your license. That's like getting a bunch of speeding tickets and having them suspend your license, not for a month or a year, but for the rest of your natural life. You will never again ever drive a car, and if you're caught behind the wheel of one, you'll go to jail for the rest of your natural life. Imagine that. It's kind of like that with the telephone, I guess. Anyway, we'll break here. Come right back and go back to open lines once again. Anything you want to talk about on this program, as you know, is fair game. We don't screen calls. We don't know what's coming next, and actually, that's a lot of the fun. We'll be right back.
 
-Ross Mitchell:  
+[00:17:36] Ross Mitchell:  
 This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
 
 [00:17:44] Art Bell:  

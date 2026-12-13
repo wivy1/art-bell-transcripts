@@ -221,7 +221,7 @@ What did you find? You measured radiation. You said, find.
 [00:28:06] Andrew Karam:  
 Yeah, I had a couple different instruments with me. One identified the radioactive nuclides that were present. You know, we all hear about like the radioactive iodines or the radioactive cesiums or whatever, and I measured there was definitely some of the nuclides of iodine that were present and some of cesium, specifically iodine-131, which we also use for nuclear medicine, and then cesium-137, which we use for industrial and medical purposes, and cesium-134, which we normally don't use all that much, but they're definitely there.
 
-Art Bell:  
+[00:28:39] Art Bell:  
 How long will cesium-137 last?
 
 [00:28:41] Andrew Karam:  
@@ -294,7 +294,7 @@ You know, I-I know that there's always a temptation to let standards slide, and 
 [00:36:38] Art Bell:  
 Okay, well let's look at Japan for a second. Now, the Daiichi plant was in an interesting place. Now I don't know what kind of oversight there was there during the, where are we going to put this nuclear plant talks, but obviously they didn't take into account, you know, an earthquake of this the magnitude that they had, and the resulting you know what would happen with the wave, at all because it got destroyed, so, you know, there's a what happened to regulation there.
 
-Andrew Karam:  
+[00:37:11] Andrew Karam:  
 I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every ten thousand years. If the plant lifetime's a hundred years, there's maybe a one percent chance that you'll get a tsunami that size, and a ninety nine percent chance that you'll have wasted money. And it's just a tough decision to make.
 
 [00:37:51] Art Bell:  
@@ -801,10 +801,10 @@ Total science fiction.
 [01:19:43] Andrew Karam:  
 Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for a hundred thousand years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in a hundred thousand years versus a million years.
 
-Art Bell:  
+[01:20:12] Art Bell:  
 Sure.
 
-Andrew Karam:  
+[01:20:12] Andrew Karam:  
 I just can't give you a good answer on that.
 
 [01:20:15] Art Bell:  
@@ -1050,8 +1050,11 @@ There's actually two interesting things in there. One is whether or not the fuel
 [01:40:36] Art Bell:  
 No, Andy, I think what he was doing was suggesting that we have a nuclear detonation at one of these messy sites.
 
-[01:40:43] Unknown Speaker 1:  
-Ah, I was, yes,
+[01:40:43] Andrew Karam:  
+Ah, I, I-
+
+[01:40:44] Art Bell:  
+You know, yes.
 
 [01:40:46] Andrew Karam:  
 I don't think that would be a really good idea because not only would you be setting off a nuclear explosion, which is something I don't think is a good idea to begin with, especially not close to the surface, but what it would probably do would be to not only throw its own fission products into the air, but it would dredge up all the radioactivity and the fuel that is underground now and it would spread that into the atmosphere.
@@ -1216,7 +1219,7 @@ Right. So kind of just you know eliminates the idea of having to store this stuf
 [01:49:07] Art Bell:  
 Yes, you're right. 150 years from now, who knows? And so, 100,000 or a million.
 
-Caller 6 (Jared):  
+[01:49:13] Caller 6 (Jared):  
 Yeah, I can't. I mean, you can't even fathom ideas that far off into the future, but you can see the progression of technology easily getting to that point within the next hundred, hundred fifty years. So your storage problems shorten down dramatically into hundreds of years instead of hundreds of thousands. Art, great, great show, big fan, longtime listener, great guest.
 
 [01:49:39] Art Bell:  
@@ -1234,10 +1237,10 @@ Yeah, and in fact, that's one of the things that I think is good, no matter wher
 [01:50:18] Art Bell:  
 Very good point. I mean, should we decide to reprocess, for example?
 
-Andrew Karam:  
+[01:50:23] Andrew Karam:  
 Mm-hmm.
 
-Art Bell:  
+[01:50:23] Art Bell:  
 Yeah, you're right. Why lock it away? But then, if you don't lock it away, then well, it's not perfectly safe.
 
 [01:50:32] Andrew Karam:  
@@ -1375,7 +1378,7 @@ Well, thank you. Yeah, and if I can just say one thing about the training that y
 [01:59:07] Art Bell:  
 The one thing that we've covered tonight, Andy, that I just can't seem to wrap my mind around is this recycling thing-it just doesn't seem like enough to say. Well, you know, we've got a different kind of yard in psychology over here, and so we're not doing it. I just doesn't seem like enough of an answer about why we're not recycling. What do you think?
 
-Andrew Karam:  
+[01:59:31] Andrew Karam:  
 To tell you the truth, that answer is not all that satisfying to me either. But everything that I've read on it basically comes back to the same thing-that Carter was trying to set a good example for everybody else, and instead of trying to cut back on the proliferation risk through treaties and everything else, he just figured that if we set a good example for everybody, they would follow us. And he-he made a mistake.
 
 [01:59:59] Art Bell:  
@@ -1384,7 +1387,7 @@ Okay, John in Arizona, your turn with Andy.
 [02:00:04] Caller 10 (John):  
 Yeah, Art, Andy, I'm from Paducah, Kentucky, and they're shutting down the Paducah gaseous diffusion plant. And also across the river, Honeywell. Now they do something with nuclear material also in Joplin, Missouri.
 
-Art Bell:  
+[02:00:24] Art Bell:  
 Okay.
 
 [02:00:25] Caller 10 (John):  
@@ -1420,7 +1423,7 @@ Wow.
 [02:02:11] Andrew Karam:  
 Part of the reason that we can say that it's kind of stupid today is because we made these mistakes in the past, you know. Just like I've learned from a lot of the mistakes that I've made, and I don't do those things anymore. Unfortunately, the mistakes that I made only affected me, and whereas the mistakes the Department of Energy made affected the people who are downstream. You know, they to their discredit, they were doing these things that don't make a lot of sense, and they did try to soft sell it or to downplay it for a long time. To their credit, at some point they realized that they had to do things differently, and they are starting to clean it up. But there's no way around it. It's going to take a long time to get the contamination out of there, and it's going to cost a lot of money.
 
-Art Bell:  
+[02:02:56] Art Bell:  
 How long would you guess?
 
 [02:02:57] Andrew Karam:  
@@ -1651,11 +1654,11 @@ Hey, Art, Roswells and 51s, and I guess now we're doing cesium-137 to Andy.
 [02:17:58] Art Bell:  
 137 to Andy, yes.
 
-[02:17:59] Unknown Speaker 2:  
-You
+[02:18:00] Art Bell:  
+Okay.
 
-[02:18:01] Caller 15 (Scott):  
-One statement and then one comment.
+[02:18:00] Caller 15 (Scott):  
+Um, I, I just wanted to give you one statement and then one comment.
 
 [02:18:05] Art Bell:  
 All righty, sure.
@@ -1828,7 +1831,7 @@ Well, and that's a good point. I hadn't really thought about that part of it, bu
 [02:29:58] Art Bell:  
 Rather not, yes. To Louisiana and Charles. Hi.
 
-Caller 19 (Charles):  
+[02:30:03] Caller 19 (Charles):  
 Yes, Mega Half Life Roswell, sir.
 
 [02:30:07] Art Bell:  

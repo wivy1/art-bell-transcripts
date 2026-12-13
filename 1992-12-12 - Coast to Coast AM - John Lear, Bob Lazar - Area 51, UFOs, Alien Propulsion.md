@@ -34,7 +34,7 @@ John, there has been an awful lot of stuff going on, and that's mainly why I had
 
 It was, and I'll tell you why I'm mentioning this, John. It's because I said it on the air, and you wouldn't believe the derogatory mail that I've received. I didn't. I joked around, said it's seed pod or something coming down, but that was just a joke. And for having seen this and reported on it, you can't believe the mail that I've received, John.
 
-Unknown Speaker 2:  
+[00:12:41] Unknown Speaker 2:  
 [unclear: If]
 
 [00:12:42] Art Bell:  
@@ -672,7 +672,7 @@ Yes, it does. Not so much the master planners, but the part that the CIA, the FB
 [01:09:08] Caller 3 (Linda):  
 And it's called the man who knew too much by Prouty.
 
-John Lear:  
+[01:09:11] John Lear:  
 Yeah. No, Fletcher Prouty's book is different. The Man Who Knew Too Much is a separate book.
 
 [01:09:16] Caller 3 (Linda):  
@@ -955,7 +955,7 @@ Yes.
 [01:32:33] Caller 7:  
 No, I saw. I bought the Bob Lazar video, and the last part he goes, "Heat is taken in by the thermal generator."
 
-John Lear:  
+[01:32:46] John Lear:  
 Yes.
 
 [01:32:47] Caller 7:  
@@ -1303,7 +1303,7 @@ How many of these discs did you actually see your own eyes?
 [02:00:25] Bob Lazar:  
 Nine.
 
-Art Bell:  
+[02:00:25] Art Bell:  
 Nine.
 
 [02:00:26] Bob Lazar:  
@@ -1485,7 +1485,7 @@ Wow. Ah, would the power plants inside these disks be capable of that kind of ge
 [02:14:42] Bob Lazar:  
 Yes.
 
-Art Bell:  
+[02:14:43] Art Bell:  
 What was the fuel of these craft, Bob? There had to be some sort of fuel, energy burned, expended, used, right?
 
 [02:14:56] Bob Lazar:  
@@ -1868,7 +1868,7 @@ Well, I, to be honest with you, I don't know a whole lot about the super collide
 [02:41:31] Art Bell:  
 All right, I'm right on top of another break, and gee whiz, there's just not enough time to say goodbye. So I guess you'll have to stay there for a minute. Stand by, both of you. That's known as the one of the tricks of the trade. You're listening to the CBC and BRN network. Right back.
 
-Unknown Speaker 1:  
+[02:45:15] Unknown Speaker 1:  
 KDWN Las Vegas.
 
 [02:45:27] Art Bell:  
@@ -2448,8 +2448,8 @@ All right.
 [03:24:10] Caller 25:  
 Incredibly interesting show tonight.
 
-[Thank] Caller you,:  
-and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like one volt going in and the machine would produce like 1.5 or two volts or 10 volts or whatever.
+[03:24:13] Caller 25:  
+Thank you, and, and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like one volt going in and the machine would produce like 1.5 or two volts or 10 volts or whatever.
 
 [03:24:54] Art Bell:  
 Hadn't he gone on Johnny Carson or something?
@@ -2999,7 +2999,7 @@ Yeah, too bad. Now, I want to take this one step further. You were talking about
 [03:49:38] Art Bell:  
 All right, we've got to hold it there, sir.
 
-Caller 33:  
+[03:49:40] Caller 33:  
 Okay, thank you.
 
 [03:49:40] Art Bell:  

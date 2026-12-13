@@ -1102,79 +1102,79 @@ Yes.
 [01:19:58] Art Bell:  
 Uh huh. All right. Well, I listen. I I appreciate your honesty. See, folks, there you've got it. There is. You just heard a potential warlord. He laid it right on the table. You know, there would be of these survivors, there would be followers and sheep, and there would be people like this last caller who would, ravage across the land, and if you disagreed with him, you would be liquidated with prejudice on the spot. Otherwise, you would join up. Yeah, there'd be there'd be a lot of that. Wildcard line, you're on the air. Hello.
 
-[01:20:40] Caller:  
+[01:20:40] Caller 17:  
 Hey, Art, how you doing?
 
 [01:20:41] Art Bell:  
 Oh, you're on a cell phone on the road, aren't you?
 
-[01:20:44] Caller:  
+[01:20:44] Caller 17:  
 Yeah, but
 
 [01:20:45] Art Bell:  
 Look, back away from your cell phone. Don't shout at me.
 
-[01:20:49] Caller:  
+[01:20:49] Caller 17:  
 Okay.
 
 [01:20:50] Art Bell:  
-Yeah, that's it. Lower your voice even more. All
+Yeah, that's it. Lower your voice even more.
 
-[01:20:52] Caller:  
-Right.
+[01:20:52] Caller 17:  
+All right.
 
 [01:20:53] Art Bell:  
 Is it sounding slightly better? All right, go ahead.
 
-[01:20:55] Caller:  
+[01:20:55] Caller 17:  
 Well, I just wanted to say that I definitely try to survive it, and there's some things that I see in the Bible that says this is going to happen.
 
 [01:21:10] Art Bell:  
 Ah, so well, there'd probably be need for truck drivers.
 
-[01:21:14] Caller:  
+[01:21:14] Caller 17:  
 Yeah, but I believe that,
 
 [01:21:18] Art Bell:  
 Once we got roads again,
 
-[01:21:20] Caller:  
+[01:21:20] Caller 17:  
 There'd definitely be needs for guns. But the the Bible says there'll be these demon things flying around immediately after it the mountains hit through the atmosphere. You know.
 
 [01:21:32] Art Bell:  
 Yes.
 
-[01:21:33] Caller:  
+[01:21:33] Caller 17:  
 And then there'll be two prophets to battle with.
 
 [01:21:36] Art Bell:  
 The guns wouldn't do any good against those. The bullets would go right through them, and the demons wouldn't die. You see, because demons are already dead, so the guns wouldn't help you there. Afraid. East of the Rockies, you're on the air. Hello.
 
-[01:21:53] Caller 17:  
+[01:21:53] Caller 18:  
 Hi.
 
 [01:21:54] Art Bell:  
 Hi. Turn your radio off, please.
 
-[01:21:55] Caller 17:  
+[01:21:55] Caller 18:  
 It's off.
 
 [01:21:56] Art Bell:  
 Good. You're on then.
 
-[01:21:58] Caller 17:  
+[01:21:58] Caller 18:  
 Hi. I want to recommend the book Keys of This Blood by Malachi Martin.
 
 [01:22:02] Art Bell:  
 Oh yes.
 
-[01:22:03] Caller 17:  
+[01:22:03] Caller 18:  
 It's an excellent book. I knew Malachi Martin. I met him about fourteen or fifteen years ago.
 
 [01:22:08] Art Bell:  
 Huh.
 
-[01:22:09] Caller 17:  
+[01:22:09] Caller 18:  
 And I heard him on your show interviewed, but it was usually about spirits and things like that. But I knew Malachi Martin for his political interests.
 
 [01:22:18] Art Bell:  
@@ -1189,331 +1189,331 @@ Midnight bell, night, from west of the Rockies, dial 1-800-618-8255. East of the
 [01:24:37] Art Bell:  
 This song fits so well. This topic, doesn't many that we discuss on this program. Oh, I want to remind you what we're discussing this morning is a scenario, not necessarily known to be scientific fact at all, though thought to be true by certainly many. It is a scenario of Planet X, either a burned-out sun or another planetary body that is inbound toward Earth. Those who believe this say it's coming in 2003, and that soon we will know. Soon the entire world will know, and the question is, if you realized you had about say three months, and that was it. What do you think the world would do? What would you personally do? How would you react? Would you hang around? Would you? Well, Ken in Winnipeg, Canada says, " Do you think it'd be easy living after Planet X knocks out our planet right out of orbit?" No, it would be almost impossible to live. Impossible to grow food. The dead would be lucky. They'd be the lucky ones, indeed. Arch. All right, back into the night we go. What an absolutely fascinating topic. You know, I don't, I don't know anybody else who really has ever done a topic like this before? First-time caller line, you're on the air. Hello.
 
-[01:26:21] Caller 18 (Sam):  
+[01:26:21] Caller 19 (Sam):  
 Hello.
 
 [01:26:22] Art Bell:  
 Yes. Hello.
 
-[01:26:23] Caller 18 (Sam):  
+[01:26:23] Caller 19 (Sam):  
 Hey, this is Sam from Owensboro, Kentucky.
 
 [01:26:27] Art Bell:  
 Yeah, Owensboro, Kentucky. Yes, Sam.
 
-[01:26:29] Caller 18 (Sam):  
+[01:26:29] Caller 19 (Sam):  
 I was just calling about that Planet X thing.
 
 [01:26:33] Art Bell:  
 Yeah, you've been yeah you've been hearing about it. What what do you think? Bunch baloney.
 
-[01:26:38] Caller 18 (Sam):  
+[01:26:38] Caller 19 (Sam):  
 I don't know. It could be out there. If it is, I hope there's life on it.
 
 [01:26:42] Art Bell:  
 Ice.
 
-[01:26:43] Caller 18 (Sam):  
+[01:26:43] Caller 19 (Sam):  
 Life.
 
 [01:26:44] Art Bell:  
 Oh, life, life, life. Well, why why do you hope that? I mean, do you think they would intervene in some way, preventing a catastrophic occurrence here on Earth, or would they would they just chuckle as they roared by?
 
-[01:26:58] Caller 18 (Sam):  
+[01:26:58] Caller 19 (Sam):  
 Well, I mean, you never know. If they got close enough, maybe they might try to communicate with us or something like that. Yeah. I mean, I'm a big believer in all that alien stuff.
 
 [01:27:08] Art Bell:  
 Really? Well, then maybe they just make a big projection in our sky as they got near, prepared to kiss thy butt goodbye.
 
-[01:27:15] Caller 18 (Sam):  
+[01:27:15] Caller 19 (Sam):  
 And yeah, they could.
 
 [01:27:17] Art Bell:  
 And if they said thy butt, then then everybody would think it was a religious thing.
 
-[01:27:21] Caller 18 (Sam):  
+[01:27:21] Caller 19 (Sam):  
 Yeah, that's true. Everybody would. What
 
 [01:27:26] Art Bell:  
 What what would you do?
 
-[01:27:28] Caller 18 (Sam):  
+[01:27:28] Caller 19 (Sam):  
 Ah man, first of all, I get all my affairs in order. You know, everybody everybody cared about them. I cared about them. You know.
 
 [01:27:34] Art Bell:  
 Yes.
 
-[01:27:34] Caller 18 (Sam):  
+[01:27:34] Caller 19 (Sam):  
 And then I just hit the road for a while.
 
 [01:27:36] Art Bell:  
 Would maybe you could go then hit the road and find the people that you know, you didn't like.
 
-[01:27:42] Caller 18 (Sam):  
+[01:27:42] Caller 19 (Sam):  
 That's true.
 
 [01:27:43] Art Bell:  
 Right. Okay. Thank you. I liked our our dictator a little while ago. You know, the fellow form a band, be the general, sweep across the U.S. and knock over everything in his in his wake until he finally got his way. First time caller line, you're on the air. Hello. Hello. Wildcard line, actually.
 
-[01:28:09] Caller 19 (Trevor):  
+[01:28:09] Caller 20 (Trevor):  
 Hey. Hi,
 
 [01:28:10] Art Bell:  
 Art. Hi.
 
-[01:28:11] Caller 19 (Trevor):  
+[01:28:11] Caller 20 (Trevor):  
 It's Trevor from Trevor from the Haunted Hotel in Saskatoon.
 
 [01:28:14] Art Bell:  
 Yes, sir.
 
-[01:28:15] Caller 19 (Trevor):  
+[01:28:15] Caller 20 (Trevor):  
 How are you doing?
 
 [01:28:16] Art Bell:  
 I'm just fine.
 
-[01:28:19] Caller 19 (Trevor):  
+[01:28:19] Caller 20 (Trevor):  
 Quick call. quick call with the last caller.
 
 [01:28:22] Art Bell:  
 Yes.
 
-[01:28:23] Caller 19 (Trevor):  
+[01:28:23] Caller 20 (Trevor):  
 Is it? It is a planet. They say it is a planet X with life on it.
 
 [01:28:26] Art Bell:  
 Yes.
 
-[01:28:26] Caller 19 (Trevor):  
+[01:28:26] Caller 20 (Trevor):  
 And it is coming in.
 
 [01:28:27] Art Bell:  
 Yes.
 
-[01:28:27] Caller 19 (Trevor):  
+[01:28:27] Caller 20 (Trevor):  
 It's not going to be. Hey, how's it going? You ever have an accident on black ice? You can't control what's happening.
 
 [01:28:34] Art Bell:  
 Yeah, your car hits black. Your car hits black ice. You hit the brakes, and you don't even begin to slow down. You just you just keep going at same speed.
 
-[01:28:42] Caller 19 (Trevor):  
+[01:28:42] Caller 20 (Trevor):  
 That's exactly what it'll be. They'll be rolling out the windows, going, " We're having an accident."
 
 [01:28:47] Art Bell:  
 Yeah.
 
-[01:28:47] Caller 19 (Trevor):  
+[01:28:47] Caller 20 (Trevor):  
 But what thing I do is I'll take my son for one, take the girlfriend, go to my buddy's place, and we'll sit there and wait for it to happen. Because with our luck, we'll be that each one of us will be the that tenth person, tenth person out of all the others that are around us.
 
 [01:29:07] Art Bell:  
 Well, a lot of people would do that. I mean, look at what happens when hurricanes come in.
 
-[01:29:11] Caller 19 (Trevor):  
+[01:29:11] Caller 20 (Trevor):  
 That's true.
 
 [01:29:11] Art Bell:  
 They order evacuations, but inevitably there are stubborn people who say, " Go to hell." I've been through a lot of them. I don't care if it kills me; it kills me. I'm sitting right here and not moving. Get off my property.
 
-[01:29:22] Caller 19 (Trevor):  
+[01:29:22] Caller 20 (Trevor):  
 Yep. But the way I'm looking at it, though, is I'm up here in Saskatchewan. I'm two, three, wait, two provinces to the one ocean, so four or five to the other. I got the northwest, northwest territories, and everything else above me, and I got the states below me. Yeah. If there's a big tidal wave that comes in, I'll be fine. I'll have the beachfront property. I'm up on a hill.
 
 [01:29:45] Art Bell:  
 Oh, that's one way to look at it. So, of
 
-[01:29:46] Caller 19 (Trevor):  
+[01:29:46] Caller 20 (Trevor):  
 Course, Planet X comes down on my house.
 
 [01:29:48] Art Bell:  
 Well, yeah, but you know, I I respect your point of view. Just sitting there in the living room, and at last, just sort of see what happens. I'll
 
-[01:29:57] Caller 19 (Trevor):  
+[01:29:57] Caller 20 (Trevor):  
 Just be sitting on my porch like I am now, watching the police pull over the drunks.
 
 [01:30:01] Art Bell:  
 Well, I I doubt you'd be seeing that. The well, there's a hobby sitting on my porch watching the cops pull over the drunks. They wouldn't be doing that. I think most cops, as you got inside the three month period, many would be dedicated and stay on their job or try to. I guess, but many would not. And you couldn't blame them. They have families too. They're not really any basically different than anybody else. There, the cops are generally more cynical, but otherwise they're human. East of the Rockies, you're on the air. Hello.
 
-[01:30:32] Caller 20:  
+[01:30:32] Caller 21:  
 Hello, Art. Just wanted to first say that I really enjoy your show. It's great to hear some really exciting stuff on your show.
 
 [01:30:39] Art Bell:  
 It's different. You've got to admit that.
 
-[01:30:41] Caller 20:  
+[01:30:41] Caller 21:  
 Yeah, it's nice to hear something that's not really out there anywhere else.
 
 [01:30:46] Art Bell:  
 You probably want to hear Rush do a show on what are you going to do at the end of the world, but
 
-[01:30:50] Caller 20:  
+[01:30:50] Caller 21:  
 Yeah.
 
 [01:30:51] Art Bell:  
 Anyway, the question is, what would you do?
 
-[01:30:53] Caller 20:  
+[01:30:53] Caller 21:  
 Well, for me myself, financially, I you know don't have a lot of money, so I just stock up on what foods and I could. And I live in Lakewood, Colorado, so we're pretty close to the mountains. You're close. And I just head up there and hope hope everything would work out okay.
 
 [01:31:12] Art Bell:  
 Maybe you could find a real good burned out area in that fire that's going on right now.
 
-[01:31:18] Caller 20:  
+[01:31:18] Caller 21:  
 And there's plenty
 
 [01:31:19] Art Bell:  
 Of land up there
 
-[01:31:20] Caller 20:  
+[01:31:20] Caller 21:  
 Now,
 
 [01:31:21] Art Bell:  
 Exactly.
 
-[01:31:22] Caller 20:  
+[01:31:22] Caller 21:  
 And I think most of the population of the world would, once this broke, would just be at a point of just absolute panic, it'd be hard to
 
 [01:31:32] Art Bell:  
 Survive that. Yeah, you do. Yeah, you do agree, don't you, that the government would and may be now burrowing down deep in the ground, preparing an area for who knows, maybe a few million people even. And so the government would certainly go down there because they dug the hole, and and then they would invite some of us, huh?
 
-[01:31:51] Caller 20:  
+[01:31:51] Caller 21:  
 Well, I think they'd, you know, scientists, doctors, and maybe they'd do a small lottery for average folks to get a few regular people down in there as well.
 
 [01:32:02] Art Bell:  
 Do you think loose women would go in a category ahead of the lottery?
 
-[01:32:06] Caller 20:  
+[01:32:06] Caller 21:  
 Well, knowing the government, probably.
 
 [01:32:10] Art Bell:  
 All right, thank you very much. West of the Rockies, you're on the air. Good morning,
 
-[01:32:15] Caller 21 (Steve):  
+[01:32:15] Caller 22 (Steve):  
 Steve, from Elverde, Arizona.
 
 [01:32:16] Art Bell:  
 Hey, Steve.
 
-[01:32:17] Caller 21 (Steve):  
+[01:32:17] Caller 22 (Steve):  
 All you know, you got there's a bunch of fat, pasty old men running the government. Less than one percent of the government,
 
 [01:32:25] Art Bell:  
 Yeah,
 
-[01:32:25] Caller 21 (Steve):  
+[01:32:25] Caller 22 (Steve):  
 And ninety nine percent of the weapons, and ninety nine percent of the military, and a hundred percent of the population outside the bunker,
 
 [01:32:31] Art Bell:  
 Yeah.
 
-[01:32:32] Caller 21 (Steve):  
+[01:32:32] Caller 22 (Steve):  
 Which means they're going to have to nuke any population center over fifty thousand in order to maintain control of the bunkers.
 
 [01:32:38] Art Bell:  
 Do you think that they would honestly go that far? In other words, yeah, I understand. In other words, the bunkers would be under siege at the end, right? And and you think both military and civilian?
 
-[01:32:50] Caller 21 (Steve):  
+[01:32:50] Caller 22 (Steve):  
 No doubt about it. And so they would have to be. They'd have to have the bigger guns.
 
-[01:32:54] Caller 21 (Steve):  
+[01:32:54] Caller 22 (Steve):  
 They would have to take them out with a decisive strike before the population realized that it wasn't just passed by; that it wasn't going to be a pretty light show; that it was a very serious emergency.
 
 [01:33:05] Art Bell:  
 Do you honestly think the United States, and we are supposed to be bigger
 
-[01:33:10] Caller 21 (Steve):  
+[01:33:10] Caller 22 (Steve):  
 At that point, there would be no United States to win or take all?
 
 [01:33:14] Art Bell:  
 Well, well, really. So, you think the the whole concept of our government, which is thought to be so good, would just go right out the door right away?
 
-[01:33:23] Caller 21 (Steve):  
+[01:33:23] Caller 22 (Steve):  
 Well, it's already doing that under peace time. So, what makes you think it wouldn't under a crisis? You know, I have a suggestion. I
 
 [01:33:29] Art Bell:  
 Have no good argument. I have no good argument for that.
 
-[01:33:32] Caller 21 (Steve):  
+[01:33:32] Caller 22 (Steve):  
 Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y two K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January second, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
 
 [01:33:56] Art Bell:  
 That
 
-[01:33:56] Caller 21 (Steve):  
+[01:33:56] Caller 22 (Steve):  
 Never got reported.
 
 [01:33:57] Art Bell:  
 I know, I know. Listen, all I know. Look, first of all, again to revisit that, a lot of Y2K was overhyped, but the overhype caused them to spend billions of dollars that did remediate a whole lot of trouble that would have would no absolutely would have occurred, and there was a lot of unreported trouble, but it didn't turn out to be as big a disaster as some were forecasting. Gary North and others, good, I say good. That's great. And by the way, those of you who have saved stuff for Y two K probably can keep it in good shape because here comes Planet X maybe or here comes some people from the Middle East somewhere with bombs and dirty bombs and you know Captain Trips and all the rest of it. I mean, here we are. Either way you look at it, being prepared right now sounds like pretty good idea, doesn't it? First time caller line, you are on the air.
 
-[01:35:00] Caller 22 (Will):  
+[01:35:00] Caller 23 (Will):  
 Hey Art, how you doing?
 
 [01:35:01] Art Bell:  
 Okay, sir, where are you?
 
-[01:35:02] Caller 22 (Will):  
+[01:35:02] Caller 23 (Will):  
 Will from Houston.
 
 [01:35:04] Art Bell:  
 Yes, sir.
 
-[01:35:04] Caller 22 (Will):  
+[01:35:04] Caller 23 (Will):  
 Yeah, I was just wanting to make a couple comments about this Planet X thing.
 
 [01:35:08] Art Bell:  
 Sure.
 
-[01:35:09] Caller 22 (Will):  
+[01:35:09] Caller 23 (Will):  
 First thing is, I don't quite think that the government's really telling us the truth because they're reporting that they can see a meteorite the size of a mountain out there past the Kuiper Belt or whatever they call it, and they have all the information and you know size, density, mass, and all that trajectory. But they can't see a dwarf star the five times of the Earth and let us know some about it.
 
 [01:35:36] Art Bell:  
 Yeah, there's only been that I know of one mainstream story on it by ABC, which I had posted on the website. Maybe Keith, you want to put up again if you're listening right now, indicating that they do think something's out there. So there is that, but that's about all there is. You know, beyond that, legit observatories and governments aren't saying very much right now at all.
 
-[01:35:57] Caller 22 (Will):  
+[01:35:57] Caller 23 (Will):  
 Right, they they have the information as far as all that is, but when they did admit that they did see something out there, they called it a a big red hunk of something.
 
 [01:36:06] Art Bell:  
 Yeah.
 
-[01:36:06] Caller 22 (Will):  
+[01:36:06] Caller 23 (Will):  
 And if you go on the NASA site where they list all the asteroids and stuff like that, they've assigned it a new number. huh. And as far as their, what is it? I bet it's number ten. No, I can't remember. I wrote it down somewhere. I've been researching this for a little while. Yeah. But like my wife and I, you know, we're we're going to do something. We're going to go and just in case and and find a safe place.
 
 [01:36:30] Art Bell:  
 Well, well, that yeah, but there's the problem when you're talking about you know when worlds collide, right? Which would be the safe place?
 
-[01:36:39] Caller 22 (Will):  
+[01:36:39] Caller 23 (Will):  
 Well, in this scenario, according to what you know the Zetas say and everything else, that it's not actually going to collide, it's going to pass like five million miles.
 
 [01:36:47] Art Bell:  
 Well, it metaphorically, sir.
 
-[01:36:49] Caller 22 (Will):  
+[01:36:49] Caller 23 (Will):  
 Right. If
 
 [01:36:49] Art Bell:  
 Nine out of ten people die, which is what some of the ex people are saying, that's close enough to the end of the world for me.
 
-[01:36:57] Caller 22 (Will):  
+[01:36:57] Caller 23 (Will):  
 True.
 
-[01:36:58] Caller 22 (Will):  
+[01:36:58] Caller 23 (Will):  
 True. I mean, you got to you know toss the cards up on the air and hope that your ace lands face up.
 
 [01:37:03] Art Bell:  
 So, where would you go?
 
-[01:37:05] Caller 22 (Will):  
+[01:37:05] Caller 23 (Will):  
 Well, you know, if you study the geological maps and stuff like that, and the solid plates underneath the crust and everything with the less movement, less earthquakes, volcanic activities, there's a few states that have a pretty good chance they're going to you know suffer some, but not as worse as others. So we're hoping that we get the luck of the draw and pick the right state.
 
 [01:37:25] Art Bell:  
 Would you make sure you had a gun with you?
 
-[01:37:27] Caller 22 (Will):  
+[01:37:27] Caller 23 (Will):  
 Absolutely.
 
 [01:37:28] Art Bell:  
 Uh huh. I appreciate the call, sir. Thank you. Absolutely. Isn't that interesting? People now know, and and and people are saying here one after another, if nine out of ten people died, never would there be a more important time to have a gun. I mean, let's think about the logic of that for a second. Nine out of ten people just died, and there would be never an important, more important time to have guns. So you could kill those who would be left, and trying to take what you had left. That'd be a pretty bad place. All in all, everybody'd have guns. Maybe to be a polite society. Who knows? Wildcard line, you're on the air. Hello.
 
-[01:38:09] Caller 23 (David):  
+[01:38:09] Caller 24 (David):  
 Hello, Art. Yes. Hi. This is David.
 
 [01:38:13] Art Bell:  
@@ -1522,64 +1522,64 @@ Hi, Dave.
 [01:38:14] Art Bell:  
 David, you. What are you doing with your phone there, buddy?
 
-[01:38:17] Caller 23 (David):  
+[01:38:17] Caller 24 (David):  
 Hello,
 
 [01:38:17] Art Bell:  
 David.
 
-[01:38:18] Caller 23 (David):  
+[01:38:18] Caller 24 (David):  
 David, what are you doing
 
 [01:38:19] Art Bell:  
 With your phone?
 
-[01:38:20] Caller 23 (David):  
+[01:38:20] Caller 24 (David):  
 I'm having a little problem here.
 
 [01:38:21] Art Bell:  
 Yeah, sounds like.
 
-[01:38:22] Caller 23 (David):  
+[01:38:22] Caller 24 (David):  
 We'll get through that. I'm calling from Southern California, listening to you on wonderful KFI Talk Radio. Where there's more talk than humans are allowed to have.
 
 [01:38:29] Art Bell:  
 Oh, KFI. Yes.
 
-[01:38:33] Caller 23 (David):  
+[01:38:33] Caller 24 (David):  
 You know, I sent you a email earlier today. I track earthquakes on a casual level, but I kind of look at it daily. And I saw an earthquake up in Yucca Mountain today, and noticed something very unusual.
 
 [01:38:45] Art Bell:  
 Yes.
 
-[01:38:46] Caller 23 (David):  
+[01:38:46] Caller 24 (David):  
 The it was a 4.4.
 
 [01:38:49] Art Bell:  
 That's right.
 
-[01:38:50] Caller 23 (David):  
+[01:38:50] Caller 24 (David):  
 But right before that earthquake, earlier in the day, there were five or six other earthquakes that came in at at one. But if you look at the information from the government geological survey,
 
 [01:39:04] Art Bell:  
 Yes,
 
-[01:39:05] Caller 23 (David):  
+[01:39:05] Caller 24 (David):  
 They're all detonated or take place at zero ground level.
 
 [01:39:11] Art Bell:  
 Well, when they initially report earthquakes, zero ground level. I mean, are you sure? Most most most sir, most earthquakes are initially set at 33 kilometers deep, and they're just automatic 33 kilometers, and then later they do the work and find out how deep it really was. And you're telling me these were all at ground level?
 
-[01:39:35] Caller 23 (David):  
+[01:39:35] Caller 24 (David):  
 It said the depth was zero.
 
-[01:39:38] Caller 23 (David):  
+[01:39:38] Caller 24 (David):  
 And I'll send that to you. And that's the reason I sent it for you to begin with is because it was very interesting. And my note to you was: It looks like they're testing something up there.
 
 [01:39:47] Art Bell:  
 Send it to me, sir.
 
-[01:39:48] Caller 23 (David):  
+[01:39:48] Caller 24 (David):  
 Because they set off these preliminary earthquakes, and then they set off a four point four. Now, what's interesting, if you look at the Geological Survey, there are no known faults in that area, and it was very unusual to have that kind of seismic activity.
 
 [01:40:03] Art Bell:  
@@ -1587,49 +1587,49 @@ I don't think that's right. I think they are. There are newly discovered.
 
 Well, they almost have to be.
 
-[01:40:08] Caller 23 (David):  
+[01:40:08] Caller 24 (David):  
 Well, yeah, they have to be at this point.
 
 [01:40:10] Art Bell:  
 So now we know there's been a four point four earthquake at Yucca Mountain. It was literally zero time right there at Yucca Mountain, from what what I can see. Now, isn't that like a message from God or something? You know, look here. You said solid geography, right? there at Yucca Mountains, very solid, so we can store stuff for tens of thousands of years. And boom, earthquake. Now it's like a message saying, rethink this.
 
-[01:40:41] Caller 23 (David):  
+[01:40:41] Caller 24 (David):  
 Well, there might be another message here.
 
 [01:40:44] Art Bell:  
 Yeah.
 
-[01:40:44] Caller 23 (David):  
+[01:40:44] Caller 24 (David):  
 This was very interesting, and I didn't think about this until tonight, which might have something to do with Planet X. Who knows? That is that if says, well, look, you know, we just we realize that there's some earthquake activity here, and we really can't use this quake or the the cave anymore. So, in the great words of Kreskin, folks, the show is all over. You can all go home now. So, okay, the the press and the media excuse the cave. So the government says we're not going to use this. Forget the whole thing. now what are you going to do with the cave? Well, is there another reason for for building a cave? Maybe it's a bunker.
 
 [01:41:21] Art Bell:  
 Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up up there, making new bunkers. Remember, I told you, and I told the audience, not only is there hum in Kokomo and Taos, but there's been hum here in the valley I live in, which felt that 4.4 earthquake on the west side this morning or yesterday morning now, supposedly at at Yucca Mountain. So, yeah, I mean, who the hell knows what they're doing up there?
 
-[01:41:47] Caller 23 (David):  
+[01:41:47] Caller 24 (David):  
 Well, that that could be the bunker they'll be waving from. But I think if the if the government really wasn't going to tell us, they wouldn't be going into a bunker. They'd be getting on one of their spacecraft that they've made and they'd just be taking off.
 
 [01:41:59] Art Bell:  
 That would be another avenue, I suppose. Do you think that you'd be invited?
 
-[01:42:06] Caller 23 (David):  
+[01:42:06] Caller 24 (David):  
 Well, I would hope so.
 
 [01:42:09] Art Bell:  
 What what a value are you to society to be invited?
 
-[01:42:12] Caller 23 (David):  
+[01:42:12] Caller 24 (David):  
 I can tell a lot of jokes. I keep everybody entertained.
 
 [01:42:15] Art Bell:  
 Do you?
 
-[01:42:16] Caller 23 (David):  
+[01:42:16] Caller 24 (David):  
 Well,
 
 [01:42:16] Art Bell:  
 There would have to be a few of those, but I mean, you'd have to imagine people like Carlin and others would be on before you.
 
-[01:42:22] Caller 23 (David):  
+[01:42:22] Caller 24 (David):  
 Yes. Yes.
 
 [01:42:23] Art Bell:  
@@ -1638,19 +1638,19 @@ Huh. Yeah, there are there are those known comics.
 [01:42:26] Art Bell:  
 So, which tier of comedians do you think you'd be in?
 
-[01:42:29] Caller 23 (David):  
+[01:42:29] Caller 24 (David):  
 Probably the the the the losing tier. Oh yeah, no, that's probably what would happen.
 
 [01:42:39] Art Bell:  
 You know, it's really necessary, you know, to laugh about all of this a little bit. You have to.
 
-[01:42:48] Caller 23 (David):  
+[01:42:48] Caller 24 (David):  
 Well, that's part of that's part of living, and certainly certainly laughing is healthy. Healthy.
 
 [01:42:53] Art Bell:  
 It is. So I guess you could plead your case and say, look, I can keep these survivors, even though even though they're out to just about eat each other up. I can keep them laughing while they're doing it, right?
 
-[01:43:05] Caller 23 (David):  
+[01:43:05] Caller 24 (David):  
 That's it.
 
 [01:43:06] Art Bell:  
@@ -1659,7 +1659,7 @@ Gotcha, sir. All right.
 [01:43:08] Art Bell:  
 Thank you.
 
-[01:43:09] Caller 23 (David):  
+[01:43:09] Caller 24 (David):  
 Thank you. Have a good evening.
 
 [01:43:10] Art Bell:  
@@ -1671,265 +1671,265 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 [01:45:14] Art Bell:  
 It certainly is. We're talking about the end of the world scenario known as Planet X that all kinds of people are talking about right now. I mean, that's all it is on the lines is Planet X. Apparently, a lot of people are buying into this. I personally have not yet bought into it. However, you know enough so that I'm here talking about it. I mean, with the ABC story, with the Panama thing, with all the guests I've had talking about Planet X coming round the bend, folks. Two 2003, they say. So, so you know, I'm taking the opportunity to talk about what we'd all do if it really happened. I mean, you'd have three months solid notice at least, because the amateur astronomers would begin seeing it, and we'd have timetables. We'd know what was going to happen. And if it's the worst case scenario, as they describe, then I just thought tonight we would talk about that and have a conversation about what we would do, what you think the government would do, whether it would be actually announced, withheld, how the people would act, how you would personally act. Just sort of a general bull session about what if this really is true. And I want to remind everybody that it's just what it. This is a big what if. And of course. I would I would issue the the secret plans for Pahrump on KNYE. I would do that. See, we’d blow the roads, you know. We'd blow 160. We'd blow 372. We'd blow the road to the test site, and then that'd be it. Blow three roads, boom, boom, boom, and that's it. You're isolated. But you know, in Mars Attacks, you may recall Pahrump was destroyed anyway. So it'd probably hit us square on. You know, blow the roads. Nobody can get in from California, Vegas, or points north. But you know, still, we'd probably be toast. This whole area, every movie that's made, they destroy this part of Nevada, you know, or Las Vegas, always. So it's like I expected. Still, we'd issue. Speaking of, by the way, if you're in Southern Nevada anywhere, and and you're a little bit of a DXer, I meant to say this. I wanted to remind myself to say this. See if you can hear KNYE. You know, point an antenna toward Pahrump if you're in Southern Nevada, and try it on either 95.1 megahertz or 100.1 megahertz. On any of those two frequencies, take your FM radio and see if you can hear anything on 95.1 megahertz. We love to get reports or 100.1 megahertz on the FM dial. See if you can hear anything, and if you can, fire me some email: artbell at mindspring dot com or artbell at aol dot com, and tell me what you hear. We just absolutely love getting signal reports. Besides, then, you know, you'd be able to get the secret information when I give it out. Directing Pahrumpians to salvation. Okay, stay right where you are, and when we come back, we will continue with Planet X. Well, all right. I just spoke with Keith Rowland, and so many people are fast blasting me. Where's that article? That ABC article on whatever it is that's out there, and ABC did, in fact, do an article on it, and so Keith is going to under what's new in just a few seconds. Go ahead and post it because I know all of a sudden there's going to be a lot of interest to read this article based on what we're talking about tonight. So if you'll wait a few minutes and go to my website `artbell.com` under what's new, the ABC article will be right there, and we'll leave it there for at least you know like 24 hours so that everybody listening tonight who wants to go and read about it will have a chance to. But even that certainly, even even though that article certainly suggests that at the location the people are talking about with regard to Planet X, there does seem to be something. Remember that doesn't mean the rest of the scenario is going to come true. it's just sort of a mainstream news underline to what people are presenting as a scenario they believe firmly. Obviously, is coming. I mean, if you heard Ms. Lieder the other night, she was extremely articulate, and you know, she made a lot of sense in a lot of ways. And I realize a lot of people say, " Oh, what a bunch of BS," and that there'll be attitudes like that right up until, " Whoa, that's bigger than the moon." Hey, Charlie, look at this first-time caller line. You're on the air. Hello.
 
-[01:50:05] Caller 24 (Mary):  
+[01:50:05] Caller 25 (Mary):  
 Hi, Art. Hi. This is Mary from Houston.
 
 [01:50:08] Art Bell:  
 Hey, Mary.
 
-[01:50:09] Caller 24 (Mary):  
+[01:50:09] Caller 25 (Mary):  
 Yeah, a couple of comments on Planet X. I try to have an open mind about it. My husband and I have been doing some research. Him mostly. It really does. It bothers me a lot. Some days I just sit thinking, okay, what would I do?
 
 [01:50:23] Art Bell:  
 What would you do?
 
-[01:50:24] Caller 24 (Mary):  
+[01:50:24] Caller 25 (Mary):  
 I think. Well, I would probably be one the one person that would probably want to survive, but don't know that I would. The way they say it's going to happen, because we live like forty miles off the coast of Galveston, here in Houston, Texas. Oh. So I don't know. Unless I have a boat ready to float, I don't know that I would have a chance. So I would have to prepare.
 
 [01:50:48] Art Bell:  
 Well, I mean, you could move. You could. Right. You could move way up into the center part of the U.S.
 
-[01:50:52] Caller 24 (Mary):  
+[01:50:52] Caller 25 (Mary):  
 Right, and that's exactly what we're looking at right now. What worries me is the government declaring martial law and not giving their and
 
 [01:51:03] Art Bell:  
 Not letting people travel for one
 
-[01:51:04] Caller 24 (Mary):  
+[01:51:04] Caller 25 (Mary):  
 Right. You know how nine eleven within hours everything was shut down.
 
 [01:51:08] Art Bell:  
 It's true.
 
-[01:51:09] Caller 24 (Mary):  
+[01:51:09] Caller 25 (Mary):  
 Now they're saying within three months time we would know. I think that at least everyone should keep an open mind about it, do some research, and try to get out of there at least way before three months. And I believe wasn't it? Is it Nancy that was on the other
 
 [01:51:27] Art Bell:  
 Nancy Lieder? Yes.
 
-[01:51:27] Caller 24 (Mary):  
+[01:51:27] Caller 25 (Mary):  
 Yeah, she was saying next year in May it may hit. I believe.
 
 [01:51:32] Art Bell:  
 Yes.
 
-[01:51:33] Caller 24 (Mary):  
+[01:51:33] Caller 25 (Mary):  
 Around that time.
 
 [01:51:34] Art Bell:  
 Yes.
 
-[01:51:34] Caller 24 (Mary):  
+[01:51:34] Caller 25 (Mary):  
 If people were going to make.
 
 [01:51:36] Art Bell:  
 Well, actually, I think she said that it would be obvious. I'm recalling correctly. It would be obvious to the world then. But then she said she even said by September it would be gigantic in the sky. Right. Right. Yeah.
 
-[01:51:48] Caller 24 (Mary):  
+[01:51:48] Caller 25 (Mary):  
 Well, we're looking at with my family, and unfortunately, everyone in our family thinks we're nuts. Even our own daughters. I love my grandchildren dearly. I stay home to watch them now. Well, you might be.
 
 [01:52:00] Art Bell:  
 Yeah. You know, the whole subject of this thing might be nuts.
 
-[01:52:04] Caller 24 (Mary):  
+[01:52:04] Caller 25 (Mary):  
 Right. And and my daughters, I've got one like nineteen and one twenty-three, and they're thinking, " Oh, mom, you and dad, y'all are so crazy." But I worked out at NASA for two and a half years, and anyone that works for, I guess, a government agency.
 
 [01:52:18] Art Bell:  
 Excuse me. Did you say I worked for NASA?
 
-[01:52:21] Caller 24 (Mary):  
+[01:52:21] Caller 25 (Mary):  
 Right. Well, I was a contractor out there, and I did see a not anything that was. Oh, I I guess hidden from Americans, but they do purposely not report some things.
 
 [01:52:35] Art Bell:  
 Well, did you hear talk?
 
-[01:52:38] Caller 24 (Mary):  
+[01:52:38] Caller 25 (Mary):  
 Yes, I've heard talk about Planet X for a while now, but it's you
 
 [01:52:42] Art Bell:  
 At
 
-[01:52:42] Caller 24 (Mary):  
+[01:52:42] Caller 25 (Mary):  
 That
 
 [01:52:42] Art Bell:  
 You wait. Like
 
-[01:52:43] Caller 24 (Mary):  
+[01:52:43] Caller 25 (Mary):  
 Office talk,
 
 [01:52:44] Art Bell:  
 Office talk at NASA about Planet X.
 
-[01:52:47] Caller 24 (Mary):  
+[01:52:47] Caller 25 (Mary):  
 Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may may be out there. Whether it's an asteroid, and they did notice one that was that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
 
 [01:53:58] Art Bell:  
 Yes,
 
-[01:53:58] Caller 24 (Mary):  
+[01:53:58] Caller 25 (Mary):  
 I think children do too, because they'll be playing sometimes, and they'll come in and they'll say, " You know, I just love to go see heaven." You know, they talk like, " And and I should go to church, but I believe in God dearly. I just don't. Sometimes when we go to church, we get caught up in all the political stuff within the church.
 
 [01:54:19] Art Bell:  
 A lot of that.
 
-[01:54:20] Caller 24 (Mary):  
+[01:54:20] Caller 25 (Mary):  
 I rather do that at my home, pray to God, and you know, I believe in Jesus, but I just I don't go to church like I should. So I don't know where they got the. I talk to them about heaven and angels, and you know where people go when they don't see them no more. So I don't know if it's because of that, or and they they say it like at least once a week. They'll be playing, and all of a sudden they'll say, " Is it time to go to heaven? Right. Right. And and it's just instinctively I try not to think about Planet X too much, but it is there.
 
 [01:54:53] Art Bell:  
 And it well something's there now. Keith has not yet found the right article. There was an article on a mass they found outside, just outside where we are, our solar system. And and so Keith, you haven't found the right article yet. Whoever has that article, would you please email it to Keith? We had it up, oh gosh, several times in the past six months, and apparently Keith hasn't found the right one yet. So if anybody has that particular ABC article, I'd very much appreciate it if you'd send it to webmaster at `artbell.com`. That's webmaster at `artbell.com`. And it's not-it's not the article about the Earth-like possibility planet, the star system like ours. That's the one he's got up there right now. There was another ABC article about something they found just outside our system, sort of lurking. In the way these people are talking about Planet X, and I remember that article because we brought it back about two or three times. Seems so incredible. Wildcard line, you're on the air. Hello.
 
-[01:56:05] Caller 25:  
+[01:56:05] Caller 26:  
 That me?
 
 [01:56:06] Art Bell:  
 That's you.
 
-[01:56:08] Caller 25:  
+[01:56:08] Caller 26:  
 Oh gosh! It's him. It's him, Stephen. He's here. Hey. You're on I listen to Seven Ten and out of Kansas City AM.
 
 [01:56:19] Art Bell:  
 KCMO,
 
-[01:56:20] Caller 25:  
+[01:56:20] Caller 26:  
 Yeah. Yeah, Mike Blasi thing. Only I don't get to hear him all that often because I'm a night worker now.
 
 [01:56:25] Art Bell:  
 Yeah, well, once you become a night person, if you take to it, then you'll be a night person for the rest of your life.
 
-[01:56:33] Caller 25:  
+[01:56:33] Caller 26:  
 Ah, it's like you know, nocturnal thing.
 
 [01:56:35] Art Bell:  
 Yeah, it is.
 
-[01:56:36] Caller 25:  
+[01:56:36] Caller 26:  
 Oh, you're talking about.
 
 [01:56:37] Art Bell:  
 We're like a bunch of we're like a bunch of bats. Human bats. Oh,
 
-[01:56:41] Caller 25:  
+[01:56:41] Caller 26:  
 That's about my eyesight too. Wish I had you know. Well, sometimes my voice does bounce off the walls.
 
 [01:56:50] Art Bell:  
 Anyway, what about Planet X?
 
-[01:56:52] Caller 25:  
+[01:56:52] Caller 26:  
 Well, you were asking, you know, like what would you do?
 
 [01:56:55] Art Bell:  
 Yeah, indeed.
 
-[01:56:56] Caller 25:  
+[01:56:56] Caller 26:  
 Okay, well, I'm not a robust person. I'm a diabetic and an older, heavyset woman. Stephen, what I'm
 
 [01:57:05] Art Bell:  
 Well, I did I did say earlier though that plump people would be looked at perhaps down the line as in a new, very respectful way.
 
-[01:57:13] Caller 25:  
+[01:57:13] Caller 26:  
 Aha.
 
 [01:57:14] Art Bell:  
 But
 
-[01:57:16] Caller 25:  
+[01:57:16] Caller 26:  
 You know, just thinking what options for those robust people who like to, you know, the thought that they'd live off the land and I don't know how much that would be left, as
 
 [01:57:28] Art Bell:  
 Well as their own fat.
 
-[01:57:30] Caller 25:  
+[01:57:30] Caller 26:  
 Well, that would be for a while too. You're supposed to like stay underground for like a week or so.
 
 [01:57:35] Art Bell:  
 Yeah.
 
-[01:57:36] Caller 25:  
+[01:57:36] Caller 26:  
 Well, okay. There are for like civil defense that people don't talk about anymore and haven't since I was a kid. But on old libraries and old banks, they still have the triangle, and there are still stashes.
 
 [01:57:55] Art Bell:  
 Oh, you're talking about the radiation shelters.
 
-[01:57:59] Caller 25:  
+[01:57:59] Caller 26:  
 Yeah. Well, wouldn't they, if they can withstand, you know, an atom bomb, shouldn't they withstand wind?
 
 [01:58:03] Art Bell:  
 Do you know how long it's been since I've seen one of those triangles denoting a shelter? I can't remember the last time that I've seen one of those. I'm sure they still exist, but I cannot remember seeing one. And I've been in a lot of cities lately. Any of you out there remember seeing recently one of these yellow things, the triangles? Back in the Cold War, of course, they were all over the place, and you knew that that's what you're going to run for when they when the flag when a balloon went up. East of the Rockies, you're on the air. Hello. Hello. Hello.
 
-[01:58:42] Caller 26 (Keith):  
+[01:58:42] Caller 27 (Keith):  
 Yes. Yes. Yes. This is Keith, but from Hamilton, Ontario.
 
 [01:58:46] Art Bell:  
 Okay.
 
-[01:58:46] Caller 26 (Keith):  
+[01:58:46] Caller 27 (Keith):  
 If I survive the aftermath of Planet X, I would create pure malevolence on anyone else who survived, except for women, and repopulate the world with myself.
 
 [01:58:59] Art Bell:  
 So you would you would try kill the males.
 
-[01:59:02] Caller 26 (Keith):  
+[01:59:02] Caller 27 (Keith):  
 Yes.
 
 [01:59:03] Art Bell:  
 Basically, plain language, and you would inseminate the females.
 
-[01:59:08] Caller 26 (Keith):  
+[01:59:08] Caller 27 (Keith):  
 Sure.
 
 [01:59:09] Art Bell:  
 And that would be that would be your life.
 
-[01:59:12] Caller 26 (Keith):  
+[01:59:12] Caller 27 (Keith):  
 Ah, yeah.
 
 [01:59:14] Art Bell:  
 And your legacy,
 
-[01:59:16] Caller 26 (Keith):  
+[01:59:16] Caller 27 (Keith):  
 In a sense, yeah.
 
 [01:59:17] Art Bell:  
 So you,
 
-[01:59:18] Caller 26 (Keith):  
+[01:59:18] Caller 27 (Keith):  
 You know, the last man on Earth.
 
 [01:59:20] Art Bell:  
 You would be sort of an Adam Appleseed,
 
-[01:59:24] Caller 26 (Keith):  
+[01:59:24] Caller 27 (Keith):  
 A
 
 [01:59:25] Art Bell:  
 Keith seed, Keith seed, yeah. The world according to Keith,
 
-[01:59:31] Caller 26 (Keith):  
+[01:59:31] Caller 27 (Keith):  
 Yeah. And I was also thinking too. I believe I'm nippied, and anyway, I've talked to you several times about my bad luck. I think God would want me here anyway, just to kick the sand in my face.
 
 [01:59:42] Art Bell:  
 All right, sir. Well, listen, I appreciate the call. Thank you. There's another one, see. He's in the. You'd have to put him in the rape, pillage category. Yes, he threw a few words out about repopulating the Earth, but we all know what he had in mind. West of the Rockies, you're on the air. Hello,
 
-[02:00:03] Caller 27 (Natalie):  
+[02:00:03] Caller 28 (Natalie):  
 Art.
 
 [02:00:03] Art Bell:  
 Yes.
 
-[02:00:04] Caller 27 (Natalie):  
+[02:00:04] Caller 28 (Natalie):  
 Oh, you said east. I'm on the west. My name is Natalie, and I'm calling from Long Beach.
 
 [02:00:09] Art Bell:  
 Okay.
 
-[02:00:10] Caller 27 (Natalie):  
+[02:00:10] Caller 28 (Natalie):  
 And I would have to say that I would travel the last three months. Travel. Yeah, travel and talk to the people and calm them down. Say whatever's going to be is going to be. It's inevitable.
 
 [02:00:21] Art Bell:  
 Don't you think though that travel would be next to impossible? I mean,
 
-[02:00:25] Caller 27 (Natalie):  
+[02:00:25] Caller 28 (Natalie):  
 Backpack.
 
 I don't think.
@@ -1937,157 +1937,157 @@ I don't think.
 [02:00:26] Art Bell:  
 Oh, oh, you mean walking?
 
-[02:00:27] Caller 27 (Natalie):  
+[02:00:27] Caller 28 (Natalie):  
 Yeah.
 
 [02:00:28] Art Bell:  
 Uh huh. So you would you would sort of be on a mission.
 
-[02:00:33] Caller 27 (Natalie):  
+[02:00:33] Caller 28 (Natalie):  
 Yeah, calm people down. Say you know if you're going to die, you're going to die. Why fight it? You know, I mean, really, what can you do?
 
 [02:00:40] Art Bell:  
 Relax and just sort of watch it play out, huh?
 
-[02:00:43] Caller 27 (Natalie):  
+[02:00:43] Caller 28 (Natalie):  
 Yeah. Just kick it like they say here.
 
 [02:00:46] Art Bell:  
 And so you just tell them to hey.
 
-[02:00:48] Caller 27 (Natalie):  
+[02:00:48] Caller 28 (Natalie):  
 Yeah.
 
 [02:00:48] Art Bell:  
 There's nothing to do about it. Don't don't go crazy. Just accept it and.
 
-[02:00:54] Caller 27 (Natalie):  
+[02:00:54] Caller 28 (Natalie):  
 And if you can make one person feel good, then that person in turn might make somebody else feel good.
 
 [02:01:00] Art Bell:  
 Well.
 
-[02:01:00] Caller 27 (Natalie):  
+[02:01:00] Caller 28 (Natalie):  
 And you know the chain will follow.
 
 [02:01:02] Art Bell:  
 What about these guys who have called earlier? The ones who said they'd be raping and pillaging. Don't you think you'd sort of have a rape and pillage here stamped on your forehead?
 
-[02:01:12] Caller 27 (Natalie):  
+[02:01:12] Caller 28 (Natalie):  
 I don't think so. I think that those guys just are more bark than than anything else.
 
 [02:01:18] Art Bell:  
 Think so?
 
-[02:01:19] Caller 27 (Natalie):  
+[02:01:19] Caller 28 (Natalie):  
 Yeah. Either that or you know they're talking from prison somewhere. Crazy looney bins. I mean you can't go around killing people just because you think you're gonna die.
 
 [02:01:28] Art Bell:  
 But it sure. I mean almost everybody said they'd have a gun. Would you have a gun?
 
-[02:01:33] Caller 27 (Natalie):  
+[02:01:33] Caller 28 (Natalie):  
 Probably.
 
 [02:01:34] Art Bell:  
 Oh, you, you, even you would have a gun.
 
-[02:01:37] Caller 27 (Natalie):  
+[02:01:37] Caller 28 (Natalie):  
 Well, the protection, not go around killing people just because I please, you know, because I please.
 
 [02:01:42] Art Bell:  
 But before you'd let them rape, rape and pillage you,
 
-[02:01:45] Caller 27 (Natalie):  
+[02:01:45] Caller 28 (Natalie):  
 Right?
 
 [02:01:45] Art Bell:  
 You'd shoot them.
 
-[02:01:46] Caller 27 (Natalie):  
+[02:01:46] Caller 28 (Natalie):  
 Well, yeah, I mean, you would do that in war.
 
 [02:01:48] Art Bell:  
 Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
 
-[02:02:04] Caller 27 (Natalie):  
+[02:02:04] Caller 28 (Natalie):  
 And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
 
 [02:02:30] Art Bell:  
 Really?
 
-[02:02:31] Caller 27 (Natalie):  
+[02:02:31] Caller 28 (Natalie):  
 Yeah.
 
 [02:02:33] Art Bell:  
 No soul.
 
-[02:02:34] Caller 27 (Natalie):  
+[02:02:34] Caller 28 (Natalie):  
 No soul. How can you go around killing people who have?
 
 [02:02:40] Art Bell:  
 Well, you know, you know what I think the the answer to that seems to be that today there are a lot of people running around who are soulless. I mean, truly, they don't appear to have souls.
 
-[02:02:53] Caller 27 (Natalie):  
+[02:02:53] Caller 28 (Natalie):  
 I agree. I agree.
 
 [02:02:55] Art Bell:  
 So.
 
-[02:02:56] Caller 27 (Natalie):  
+[02:02:56] Caller 28 (Natalie):  
 You know, and that's pretty sad. That because there's like how many of us on on this planet?
 
 [02:03:02] Art Bell:  
 Six billion.
 
-[02:03:03] Caller 27 (Natalie):  
+[02:03:03] Caller 28 (Natalie):  
 There you go.
 
 [02:03:03] Art Bell:  
 And counting.
 
-[02:03:04] Caller 27 (Natalie):  
+[02:03:04] Caller 28 (Natalie):  
 Six billion and counting. And out of all those people, say, what? Two million are dying every day around the world.
 
 [02:03:12] Art Bell:  
 Yeah, at least that many.
 
-[02:03:14] Caller 27 (Natalie):  
+[02:03:14] Caller 28 (Natalie):  
 So and probably half of that are going around murdering other people. You would think, or you know, causing people to die.
 
 [02:03:25] Art Bell:  
 So yeah, so I mean, really, what I'm getting this morning is that mass death, if it occurred, you know, with Planet X or whatever else, would bring on more killing.
 
-[02:03:36] Caller 27 (Natalie):  
+[02:03:36] Caller 28 (Natalie):  
 Yes.
 
 [02:03:38] Art Bell:  
 You know, you would think that one out of ten people somehow would band together and try to do something good, but no, they'd all have guns. They'd be shooting at each other, and and
 
-[02:03:49] Caller 27 (Natalie):  
+[02:03:49] Caller 28 (Natalie):  
 In the last days is when you're supposed to be proving your your worth as having the soul that God supposedly gave us. How how better else to prove that you have what it takes to go to heaven than to help your neighbor, help you know your friend, your your family.
 
 [02:04:06] Art Bell:  
 Oh, that's true. If you believe in heaven, right?
 
-[02:04:09] Caller 27 (Natalie):  
+[02:04:09] Caller 28 (Natalie):  
 Right.
 
 [02:04:09] Art Bell:  
 But what if you don't
 
-[02:04:10] Caller 27 (Natalie):  
+[02:04:10] Caller 28 (Natalie):  
 Believe in God?
 
 [02:04:11] Art Bell:  
 Period. But what? Yeah, I know. But you know, a lot of people call the show. They don't.
 
-[02:04:15] Caller 27 (Natalie):  
+[02:04:15] Caller 28 (Natalie):  
 Well, they don't. Some people don't believe in God. I agree.
 
 [02:04:18] Art Bell:  
 So they would act in an entirely different way, wouldn't they?
 
-[02:04:21] Caller 27 (Natalie):  
+[02:04:21] Caller 28 (Natalie):  
 Yes.
 
 [02:04:22] Art Bell:  
@@ -2102,328 +2102,328 @@ From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-50
 [02:06:27] Art Bell:  
 There'd be a lot of loving going on out there. I can tell you that Planet X approached. If it really did. By the way, Keith has now found the right the right links. Ones I was looking for under what's new. Be my guest from nineteen ninety nine. The BBC, a planet beyond Pluto. Read that article and the one below that from 1999, ABC News, a tenth planet? Question mark. So, if you want a little mainstream injection of fear with regard to this possibility, and that's all it is, is a possibility, then you might want to read these articles. They're up there now under What's New. Knew he'd get the right ones up there. He did. And I've already had about 2,000 emails since the program began about all this. Yikes! There is an intense, incredible interest in this whole Planet X scenario. Maybe too much interest. Maybe way too much interest. I'm starting to think about this myself. I just downloaded about 2,000 emails. that says an awful lot to me now. God, I, I wonder if it's because I mean this is a totally disproportionate response to the program I'm doing right now. Totally disproportionate, and the only reason that I would imagine that might be so is because a lot of people feel it somewhere. You actually feel it. All right. Once again, for those of you who want to read some mainstream stuff about this, I mean it does all piece together in a somewhat worrisome way. We've got it on the website right now, `artbell.com`, under What's New, two important articles from the year 1999: the BBC's " A Planet Beyond Pluto" and from ABC, an article entitled " A Tenth Planet?" Question mark. Be my guest. First-time caller line, you're on the air. Hello.
 
-[02:08:35] Caller 28 (Charlie):  
+[02:08:35] Caller 29 (Charlie):  
 Hey, this is Charlie, a truck driver from Reno, Nevada.
 
 [02:08:38] Art Bell:  
 Hey, Charlie.
 
-[02:08:39] Caller 28 (Charlie):  
+[02:08:39] Caller 29 (Charlie):  
 Hey, I had some theories on Planet X. Maybe like the the Jewish and Chinese started doing a dates.
 
 [02:08:54] Art Bell:  
 They started doing what?
 
-[02:08:55] Caller 28 (Charlie):  
+[02:08:55] Caller 29 (Charlie):  
 Counting the years about 3,600 years or so ago.
 
 [02:09:00] Art Bell:  
 Oh yes, yes.
 
-[02:09:01] Caller 28 (Charlie):  
+[02:09:01] Caller 29 (Charlie):  
 And maybe something catastrophic happened back then. Maybe, maybe it actually is about to happen again.
 
 [02:09:11] Art Bell:  
 Yeah, maybe. The question is, what would you do?
 
-[02:09:13] Caller 28 (Charlie):  
+[02:09:13] Caller 29 (Charlie):  
 Well, I have forty acres out in the Fernley area. Forty, forty acres. Yeah.
 
 [02:09:20] Art Bell:  
 Wow. So you could let a lot of people on,
 
-[02:09:24] Caller 28 (Charlie):  
+[02:09:24] Caller 29 (Charlie):  
 Huh? Sure. Actually, is up a hill too, but there's there's extinct volcanoes around. Hopefully, they don't go off. However.
 
 [02:09:32] Art Bell:  
 Oh, that would ruin your forty acres.
 
-[02:09:35] Caller 28 (Charlie):  
+[02:09:35] Caller 29 (Charlie):  
 Yeah, a little bit.
 
 [02:09:36] Art Bell:  
 Yeah. But I mean, I mean, you would you would let the less fortunate come flocking onto your forty acres. Acres.
 
-[02:09:43] Caller 28 (Charlie):  
+[02:09:43] Caller 29 (Charlie):  
 Sure, absolutely.
 
 [02:09:44] Art Bell:  
 And you would supply them with food and some sort of housing or something.
 
-[02:09:49] Caller 28 (Charlie):  
+[02:09:49] Caller 29 (Charlie):  
 Well, I don't have any; it's nothing but desert land right now. But I can put about five or ten people in the truck. I have.
 
 [02:10:01] Art Bell:  
 Well, first dibs on the truck, huh? Oh,
 
-[02:10:05] Caller 28 (Charlie):  
+[02:10:05] Caller 29 (Charlie):  
 Sure.
 
 [02:10:05] Art Bell:  
 All right. Well, thank you very much. Take care. Forty acres of desert on the international line. You're on the air. Hello.
 
-[02:10:13] Caller 29 (Paul):  
+[02:10:13] Caller 30 (Paul):  
 Hi, early. Happy birthday, Art.
 
 [02:10:15] Art Bell:  
 Oh well, thank you very much.
 
-[02:10:17] Caller 29 (Paul):  
+[02:10:17] Caller 30 (Paul):  
 It's Paul calling from west of Patpong.
 
 [02:10:20] Art Bell:  
 Pat Patpong in in in Bangkok.
 
-[02:10:26] Caller 29 (Paul):  
+[02:10:26] Caller 30 (Paul):  
 You know your kingdom well, Arthur.
 
 [02:10:28] Art Bell:  
 I I know Patpong, and I know Of course, I know Bangkok, and I know the whole country, really.
 
-[02:10:35] Caller 29 (Paul):  
+[02:10:35] Caller 30 (Paul):  
 And the world, and that's why, in this lifetime, your roundtable is more like a spherical, a global table with hundreds of thousands of nights of the global table.
 
 [02:10:48] Art Bell:  
 How hard is it to to get through from from Bangkok?
 
-[02:10:54] Caller 29 (Paul):  
+[02:10:54] Caller 30 (Paul):  
 There's a expense. like this international phone here. you just push a button and it gets AT and T direct.
 
 [02:11:02] Art Bell:  
 Ah, all right. Well, have you? Are you aware of what we're discussing tonight?
 
-[02:11:08] Caller 29 (Paul):  
+[02:11:08] Caller 30 (Paul):  
 You know, I just signed up for that that through video.
 
 [02:11:12] Art Bell:  
 Yeah, we're talking about okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year two thousand and three, tilt the Earth on its axis, and more or less kill nine out of ten people.
 
-[02:11:27] Caller 29 (Paul):  
+[02:11:27] Caller 30 (Paul):  
 Well, I follow some of the predictions that a lot of your guests have been making. Yeah, you know, I signed up for that streaming video, so I heard like the very beginning, but then I couldn't call for a couple hours, and but I knew that you're talking about Planet. I heard the interview with with Mr. Hazlewood.
 
 [02:11:51] Art Bell:  
 And of course, Nancy Lieder in the last few days. So we've had a number of guests on this subject. How do you think Bangkok would fare?
 
-[02:12:04] Caller 29 (Paul):  
+[02:12:04] Caller 30 (Paul):  
 Yeah, like you're like you're mentioning, like like when Ed Dames was talking about the the shot from the bow or the flare from the sun. You know, I guess it would depend. Like maybe like one part of the world would get the. Of course, that that thing with the sun is different than a planet coming. But you know, of course, it's so crowded here. It's like L.A. Like everything's by car and.
 
 [02:12:29] Art Bell:  
 Yeah, I'm curious. The last time I was there in Bangkok, the air was totally obnoxious. You you just could barely breathe the air in downtown Bangkok.
 
-[02:12:42] Caller 29 (Paul):  
+[02:12:42] Caller 30 (Paul):  
 They have a new train and subway system that seems to have made things better. I, I, I haven't been here for about five years. I'm just on vacation, but it seems to me like the air's a lot better or a bit better.
 
 [02:12:53] Art Bell:  
 Well, that's at least a bit better, huh? All right. Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
 
-[02:13:28] Caller 30:  
+[02:13:28] Caller 31:  
 Hi, Art. Hi. Actually, there's another reason I called. But actually, I'm trading in my internet business for a for a large catamaran. I'm sailing to either the Philippines or to Indonesia area. So I might make it up to Thailand.
 
 [02:13:43] Art Bell:  
 So you're going to sell your internet business, get a catamaran, and you're gone,
 
-[02:13:48] Caller 30:  
+[02:13:48] Caller 31:  
 Huh? Mm-hmm. Are you serious? But I had already planned this for two years.
 
 [02:13:53] Art Bell:  
 That's wild. Are you going to be by yourself with your family, or? No,
 
-[02:13:57] Caller 30:  
+[02:13:57] Caller 31:  
 Just by myself. My wife left me about four years ago, and I decided just to retire. I'm 37 years old. Wow,
 
 [02:14:06] Art Bell:  
 That is a trip. How big a catamaran do you think you'll be able to get?
 
-[02:14:12] Caller 30:  
+[02:14:12] Caller 31:  
 Well, I'm hoping at least at least forty to forty forty five forty eight feet.
 
 [02:14:18] Art Bell:  
 Uh huh. So
 
-[02:14:20] Caller 30:  
+[02:14:20] Caller 31:  
 You sleep six or eight people.
 
 [02:14:21] Art Bell:  
 Yeah. So so pretty good size then.
 
-[02:14:24] Caller 30:  
+[02:14:24] Caller 31:  
 But I've been sailing all my life. I I had my first sailboat when I was eight years old.
 
 [02:14:29] Art Bell:  
 You know, that's as good a goal as any. And somehow I can picture you out in the middle of the Pacific. Mm hmm. You know, with a wild, starry night and this big, glowing object bearing down on your catamaran.
 
-[02:14:41] Caller 30:  
+[02:14:41] Caller 31:  
 Hey, and and if all the tidal waves flood everywhere, then hey, at least I'm on top of water.
 
 [02:14:46] Art Bell:  
 There'd be worse ways to go, anyway. Yep. Now you saw The Perfect Storm, right?
 
-[02:14:51] Caller 30:  
+[02:14:51] Caller 31:  
 No.
 
 [02:14:52] Art Bell:  
 Oh, you didn't see that movie?
 
-[02:14:53] Caller 30:  
+[02:14:53] Caller 31:  
 No.
 
 [02:14:54] Art Bell:  
 It was a big, big boat, and it it just you know like a hundred foot wave came along and. Yeah, sure.
 
-[02:15:02] Caller 30:  
+[02:15:02] Caller 31:  
 The reason, a main comment I wanted to make was actually I think would be good for Earth if nine out of ten people died. Good for Earth. Good. Good for Earth. We have such a screwed up society and backward society right now that it's almost irreparable. Irreparable. Yes. Not only that, but no sense even trying to repair it. You've got too many hard entrenched factions, whether it be Christian or Muslim or whatever.
 
 [02:15:30] Art Bell:  
 Yeah.
 
-[02:15:31] Caller 30:  
+[02:15:31] Caller 31:  
 And just get rid of everything.
 
 [02:15:32] Art Bell:  
 Yeah. Well, I mean, some people believe that whether they believe the biblical one third, one third, one third, or they believe Planet X or whatever it is. Maybe it's metaphoric for Planet X, or Planet X is metaphoric for that who knows either way, a lot of people do believe as you do that nine out of ten gone. Hey, better world.
 
-[02:15:51] Caller 30:  
+[02:15:51] Caller 31:  
 I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my second UFO at the age of eleven, I felt no connection to the religion whatsoever.
 
 [02:16:01] Art Bell:  
 Really? Yep. A seeing UFOs destroyed your faith?
 
-[02:16:05] Caller 30:  
+[02:16:05] Caller 31:  
 Well, the first one was seven. I was a little bit too young, but on the second one at eleven, I was able to digest it.
 
 [02:16:12] Art Bell:  
 And that destroyed literally destroyed your faith.
 
-[02:16:15] Caller 30:  
+[02:16:15] Caller 31:  
 Yeah, it was close up, so I got a pretty graphic look.
 
 [02:16:20] Art Bell:  
 But, you know, why do why would your faith be destroyed?
 
-[02:16:26] Caller 30:  
+[02:16:26] Caller 31:  
 Well, at that young of an age, understanding that the parents the parents that raised me were Southern Baptist missionaries.
 
 [02:16:31] Art Bell:  
 I know, but what I'm saying is, even if there are aliens here, and it's certainly possible, I too have seen some inexplicable things. But but but even if they're here, why does that mean there's not a creator?
 
-[02:16:46] Caller 30:  
+[02:16:46] Caller 31:  
 Ah, it depends on how you view the concept of the creator. Yes, do I do I honestly believe that some entity, whether it's extraterrestrial or whatever, created life here on Earth? Absolutely, I believe that part of the races were seeded. I believe that there, part of a couple of the core races are terrestrial, but I also believe that a couple might be.
 
 [02:17:10] Art Bell:  
 Maybe we're nothing but a petri dish that went bad.
 
-[02:17:13] Caller 30:  
+[02:17:13] Caller 31:  
 Well, petri dish someone screwed up.
 
 [02:17:16] Art Bell:  
 All right, sir. I appreciate the call.
 
-[02:17:18] Caller 30:  
+[02:17:18] Caller 31:  
 Take care.
 
 [02:17:20] Art Bell:  
 Yo, yo. See, there's there's some attitudes about all of this out there. This fellow just flat out told us it'd be better if nine out of ten are gone. Maybe ten out of ten. I didn't ask him that. East of the Rockies, you're on the air. Hello.
 
-[02:17:34] Caller 31 (Frank):  
+[02:17:34] Caller 32 (Frank):  
 Hey, all right. This is Frank from Selinsgrove.
 
 [02:17:36] Art Bell:  
 Yo, Frank.
 
-[02:17:36] Caller 31 (Frank):  
+[02:17:36] Caller 32 (Frank):  
 Okay, and judging by the reports, everybody or the analysis, everybody was saying before about it tilting the Earth on its axis, off its axis. Right. All right. If that, if something, if a force was strong enough to do that, it probably pushes way out. Yeah. Into outer space, give us a free voyage around the outer limits of the universe.
 
 [02:17:56] Art Bell:  
 I suppose it could actually take us out of orbit. Yeah. And depending.
 
-[02:18:01] Caller 31 (Frank):  
+[02:18:01] Caller 32 (Frank):  
 And with that in mind, I would probably hop in my brother's ' 79 Caprice, make a beeline to your place, get your autograph, and then run over to England, get a hold of John Landis and some quick funding, make a movie with Neil Diamond and Jackson Browne, so we could have one last laugh before we all went.
 
 [02:18:18] Art Bell:  
 And
 
-[02:18:19] Caller 31 (Frank):  
+[02:18:19] Caller 32 (Frank):  
 Then possibly get Alexandra Paul and euthanasia back together.
 
 [02:18:23] Art Bell:  
 Oh my God, you're a total weirdo. Thank you for calling. Yes, goodbye. West of the Rockies, you're on the air. Hello.
 
-[02:18:30] Caller 32:  
+[02:18:30] Caller 33:  
 Hello.
 
 [02:18:32] Art Bell:  
 How are you?
 
-[02:18:32] Caller 32:  
+[02:18:32] Caller 33:  
 Hi, Mr. Bell. It's a pleasure to speak with you.
 
 [02:18:35] Art Bell:  
 And with you.
 
-[02:18:35] Caller 32:  
+[02:18:35] Caller 33:  
 I'm afraid I have something rather harsh to say to the Pollyanna woman that called in a little while ago. Oh, that
 
 [02:18:42] Art Bell:  
 Was that was the lady who was really nice. She said she would pack a backpack and start walking across the countryside, telling people would be okay. Right? Yeah. What would we want to say to her?
 
-[02:18:51] Caller 32:  
+[02:18:51] Caller 33:  
 I have to say to her, I think she'll last between five and ten minutes before she's gang raped and killed.
 
 [02:18:58] Art Bell:  
 No, I didn't want to say that.
 
-[02:18:59] Caller 32:  
+[02:18:59] Caller 33:  
 To back up that statement, we have. I'm calling you from San Diego. We have a college here, San Diego State University.
 
 [02:19:06] Art Bell:  
 Uh huh.
 
-[02:19:07] Caller 32:  
+[02:19:07] Caller 33:  
 And several years ago, when my sister was a student there, there was a serial rapist loose on the campus, and he managed to rape, if memory serves, eighteen coeds.
 
 [02:19:17] Art Bell:  
 You know, I think I I certainly remember that. Yes.
 
-[02:19:19] Caller 32:  
+[02:19:19] Caller 33:  
 And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately ninety percent of them said yes. Many of them even offered up, " I've already got the girl picked out."
 
 [02:19:50] Art Bell:  
 Really, really.
 
-[02:19:51] Caller 32:  
+[02:19:51] Caller 33:  
 That's telling you that men are not raping because they realize that they'll they'll be scarring another human being for the rest of her life. They're only raping, I mean, not raping because they're afraid they'll have to go to jail.
 
 [02:20:06] Art Bell:  
 Well, there is that. I mean, that does prevent a lot of crime, not just rape. I mean, otherwise, you know, more people would rob banks.
 
-[02:20:14] Caller 32:  
+[02:20:14] Caller 33:  
 That's true, but I would. I'm hoping that
 
 [02:20:17] Art Bell:  
 Somewhere along. It does say something about the male psyche that probably is intrinsically. Exactly. And
 
-[02:20:22] Caller 32:  
+[02:20:22] Caller 33:  
 I think that once this breaks, every animal out there with a penis is going to be running around thinking, " Oh goody, who's next?"
 
 [02:20:31] Art Bell:  
 Yeah. Yeah, there is that. I I I can't sit here and tell you that wouldn't be true.
 
-[02:20:38] Caller 32:  
+[02:20:38] Caller 33:  
 Darn! I was hoping you could tell me I was crazy and that males are wonderful people that wouldn't do something like that.
 
 [02:20:44] Art Bell:  
 I could tell you that if you if you want to hear it.
 
-[02:20:46] Caller 32:  
+[02:20:46] Caller 33:  
 No.
 
-[02:20:47] Caller 32:  
+[02:20:47] Caller 33:  
 I want to hear the truth, and that's why I'm glad we have people like you.
 
 [02:20:50] Art Bell:  
 Thank you very much, Take Care, you know I think that there's truth in what she just said. Most of you guys know that. Now, there's probably also some dark truth about women too. I mean, I've seen them whispering. There's some kind of connection between all the women out there. They've been planning something for years, and some not letting them off scot free either. I mean, they they they have their ways. I mean, look look at how most of them make out, right? Generally, they outlive their men by many years, which means they inherit their money, and they're out there in sports cars running around. I don't know. Yeah, I mean, probably what she said is basically true. First time caller line, you're on the air. Hello.
 
-[02:21:43] Caller 33 (Ray):  
+[02:21:43] Caller 34 (Ray):  
 How you doing, Art? My name's Ray.
 
 I'm calling from Hauser Lake, Idaho.
@@ -2431,97 +2431,97 @@ I'm calling from Hauser Lake, Idaho.
 [02:21:47] Art Bell:  
 Well, hey, Ray.
 
-[02:21:48] Caller 33 (Ray):  
+[02:21:48] Caller 34 (Ray):  
 All right, I have a couple points I'd like to make. I think that Earth Girl from Long Beach, she might get raped or something. But don't forget, she did say she'd carry a gun for defense.
 
 [02:22:01] Art Bell:  
 Yes, she did.
 
-[02:22:02] Caller 33 (Ray):  
+[02:22:02] Caller 34 (Ray):  
 And I think she had a really great attitude.
 
 [02:22:04] Art Bell:  
 But the last girl said she'd last only five or ten minutes.
 
-[02:22:07] Caller 33 (Ray):  
+[02:22:07] Caller 34 (Ray):  
 Yeah, but maybe she didn't hear the part about the gun.
 
 [02:22:10] Art Bell:  
 Well, I did ask about that, and and she did say she'd have a gun. And it seems like everybody. How about you? Would you have a gun?
 
-[02:22:16] Caller 33 (Ray):  
+[02:22:16] Caller 34 (Ray):  
 I'd have at least what I already own.
 
 [02:22:19] Art Bell:  
 I see. There you are. So it it seems like one one truth that's coming out of tonight seems to be, even despite the nice attitude of that one girl, that if nine tenths of the people were to die in a tragedy of that sort, the tenth left would mostly kill each other. Now, what does that say about us?
 
-[02:22:42] Caller 33 (Ray):  
+[02:22:42] Caller 34 (Ray):  
 Oh, it kind of brings to mind that scene from Terminator Two where the kids are playing with guns, and they're pow pow pow, and the young star, the young John Connor, says, " We're not going to make it, are we?"
 
 [02:22:55] Art Bell:  
 Yeah,
 
-[02:22:56] Caller 33 (Ray):  
+[02:22:56] Caller 34 (Ray):  
 But I have a little more faith in people than that.
 
 [02:23:00] Art Bell:  
 You do?
 
-[02:23:01] Caller 33 (Ray):  
+[02:23:01] Caller 34 (Ray):  
 Yeah, I do. I think they will pull together. Look what happened in New York after nine eleven.
 
 [02:23:06] Art Bell:  
 Well, wasn't it Ronald Reagan who said, " Trust but verify"?
 
-[02:23:10] Caller 33 (Ray):  
+[02:23:10] Caller 34 (Ray):  
 Oh, gee, I don't know.
 
 [02:23:11] Art Bell:  
 Yeah, no, that was Ronald Reagan. He was talking about the then Soviet Union, what he called the evil empire, he said, " Trust but verify." So you're in essence, you're saying, " Trust but carry a gun."
 
-[02:23:23] Caller 33 (Ray):  
+[02:23:23] Caller 34 (Ray):  
 It's an equalizer. If there were none out there, and I knew of one, I wouldn't really need one that bad. But fact of the matter is, other people have them.
 
 [02:23:33] Art Bell:  
 So no, it's a realistic attitude.
 
-[02:23:36] Caller 33 (Ray):  
+[02:23:36] Caller 34 (Ray):  
 Yeah, there's real points I'm calling about. Yeah. A gentleman was talking about the Mayan calendar.
 
 [02:23:42] Art Bell:  
 Oh yes.
 
-[02:23:42] Caller 33 (Ray):  
+[02:23:42] Caller 34 (Ray):  
 I believe Nancy Lieder said that this planet would, Planet X would come by, and then slingshot back again, and it would take something like six years. Did I hear that correctly?
 
 [02:23:53] Art Bell:  
 Mmm. I don't remember. She said six years. I'm sorry. She did say, like a pendulum, it would swing back, but I thought it was a longer period than that.
 
-[02:24:03] Caller 33 (Ray):  
+[02:24:03] Caller 34 (Ray):  
 Okay, and
 
 [02:24:04] Art Bell:  
 Anyway, it would be kind of a moot point unless you were one of the ten percent. And oh no, like a hurricane that turns around, hits Florida twice. You know, here it comes.
 
-[02:24:13] Caller 33 (Ray):  
+[02:24:13] Caller 34 (Ray):  
 Right. The the thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.
 
 [02:24:23] Art Bell:  
 That's right. And the Mayans stopped their calendar there for some reason, eh?
 
-[02:24:27] Caller 33 (Ray):  
+[02:24:27] Caller 34 (Ray):  
 Well, it was interesting. They just said it would be the emergence of a new world, and world meaning a new awareness, a new existence, rising of a new culture, kind of thing.
 
 [02:24:39] Art Bell:  
 Yeah.
 
-[02:24:39] Caller 33 (Ray):  
+[02:24:39] Caller 34 (Ray):  
 But it's hard to interpret what they said because I've I've got the book here somewhere that
 
 [02:24:44] Art Bell:  
 You've got to wonder if they weren't talking about the phoenix from the ashes.
 
-[02:24:47] Caller 33 (Ray):  
+[02:24:47] Caller 34 (Ray):  
 Right, like Mary Summer Rain's writings and such.
 
 [02:24:52] Art Bell:  
@@ -2536,415 +2536,415 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [02:27:59] Art Bell:  
 Holy mackerel! David in Bullhead City, Arizona says, and this will underline what that lady said. Is it David in Bullhead writes? Most women I know, Art, wish they could be raped. You know, even though you reject what that lady said and you read what David said here, you're gonna wonder if she might not be absolutely right. Now it was Tom Bodett. You got to wonder what his take on Planet X would be, you know. Hey, we invite you to spend your last day at Motel Six. I don't know. Tom Bodett is an interesting guy up in Alaska. One of these, I'm flirting with the idea of interviewing him, just because he has such an attitude about things, you know. West of the Rockies, you're on the air. Good morning.
 
-[02:28:51] Caller 34:  
+[02:28:51] Caller 35:  
 Hello, Art. Yes. Do you think that planets and heavenly bodies might move in the universe like birds in the sky? The birds are filled with peace and they don't bump into each other. But but if the planets are drawn to another planet or heavenly bodies are drawn to another planet like a magnet to planets or heavenly bodies that have a negative electrical charge, because, for example, of the human beings on this planet that are filled with negativity, draw like a magnet.
 
 [02:29:24] Art Bell:  
 Could be, but there's another thing about birds. You know, occasionally when they go over, they poop on you.
 
-[02:29:31] Caller 34:  
+[02:29:31] Caller 35:  
 Yes, but that doesn't destroy you. We can clean that up. What about cars too? They speed along on the freeway, and most of the time we miss each other. But when we don't, I don't believe there are any accidents. That we are like a magnet drawn to each other because of our thoughts and minds on other things that are stressing us out, and then we pull to something and collide.
 
 [02:29:54] Art Bell:  
 Yeah, I, I, okay, I think of it about somewhat that way. In other words, I've got a pool table in my living room, actually, it's a real cool pool table. It's the old kind where you got to put a quarter in, and the balls roll down. Really a nice piece, and Ramona and I like pool. And if you take, you know, some balls and you put them on the table, then you know, if you if you can imagine the cue ball blasting in, and missing some and hitting others and scattering a few to the wind, then it's probably kind of like that. That's probably a pretty good analogy. It's kind of like sending that cue ball in, you know, scattering the table. First time caller line, you're on the air.
 
-[02:30:42] Caller 35:  
+[02:30:42] Caller 36:  
 All right. Hello. How you doing?
 
 [02:30:43] Art Bell:  
 I'm doing good.
 
-[02:30:44] Caller 35:  
+[02:30:44] Caller 36:  
 I have a little question, really quick. I'm in the United States Air Force.
 
 [02:30:48] Art Bell:  
 Oh.
 
-[02:30:48] Caller 35:  
+[02:30:48] Caller 36:  
 And it's funny, you know, we don't really hear much about this planet X.
 
 [02:30:52] Art Bell:  
 You're active duty now.
 
-[02:30:54] Caller 35:  
+[02:30:54] Caller 36:  
 Yes, I am.
 
 [02:30:55] Art Bell:  
 Okay.
 
-[02:30:56] Caller 35:  
+[02:30:56] Caller 36:  
 And if it's fine, I'll keep my name anonymous.
 
 [02:30:58] Art Bell:  
 By all means.
 
-[02:31:00] Caller 35:  
+[02:31:00] Caller 36:  
 Question: I was wondering, you said this planet is supposed to come in about the year 2003.
 
 [02:31:05] Art Bell:  
 I didn't say that.
 
-[02:31:06] Caller 35:  
+[02:31:06] Caller 36:  
 No.
 
 [02:31:07] Art Bell:  
 Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not not me. I'm just having guests on there talking about it, and I I am looking at these ABC and BBC articles and saying, gee whiz, you know, that what a coincidence, huh? Well,
 
-[02:31:24] Caller 35:  
+[02:31:24] Caller 36:  
 I've been online looking at them, and the thing I was wondering is, for example, if send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and and comparing the satellite going to Mars that takes six months.
 
 [02:31:43] Art Bell:  
 Yeah, but this thing is moving much faster.
 
-[02:31:47] Caller 35:  
+[02:31:47] Caller 36:  
 Okay, so basically a satellite would go about I'm saying eighteen thousand miles an hour.
 
 [02:31:52] Art Bell:  
 Well, that that'd be about the speed that would escape Earth orbit. Who knows what speed it would be going at?
 
-[02:31:58] Caller 35:  
+[02:31:58] Caller 36:  
 Okay, that's what I was looking at, you know, because if it takes that long to get to Mars, and this is outside of the solar system, like have they actually found this planet already?
 
 [02:32:08] Art Bell:  
 Well, if you're reading those articles, they they do see something out there now.
 
-[02:32:13] Caller 35:  
+[02:32:13] Caller 36:  
 So
 
 [02:32:13] Art Bell:  
 I don't know. Okay. That's the answer. I don't know. It would be coming potentially much faster. Believe me, than 18,000 miles an hour escape velocity. Much, much, much faster, if it were true, and it could be true. I mean, we are but a ball in space, and there are a lot of other balls in space, and some of them are rogue. And Sitchin, of course, is talking about a rogue planet, and there could be rogue planets and rogue planets sweeping by. Yeah, yeah. I mean, it absolutely could happen. Is it happening? I don't warrant that at all. I'm just sort of doing a what if. What if it's really true? What if it really happens? What would you do? That's the question. Wildcard line, you're on the air.
 
-[02:33:02] Caller 36:  
+[02:33:02] Caller 37:  
 Happy birthday.
 
 [02:33:03] Art Bell:  
 Well, not quite.
 
-[02:33:04] Caller 36:  
+[02:33:04] Caller 37:  
 I know it's June 17th, and I think it's 1945.
 
 [02:33:09] Art Bell:  
 It is.
 
-[02:33:10] Caller 36:  
+[02:33:10] Caller 37:  
 Okay, that makes you a rooster.
 
 [02:33:12] Art Bell:  
 Yeah.
 
-[02:33:13] Caller 36:  
+[02:33:13] Caller 37:  
 And roosters would almost rather die than lie. Yep. I want to help end your program on a really positive thing. That there are positive things that can be done.
 
 [02:33:28] Art Bell:  
 Let's hear it.
 
-[02:33:28] Caller 36:  
+[02:33:28] Caller 37:  
 And like the lady that called and said, so many negative things are going out from the planet.
 
 [02:33:33] Art Bell:  
 Yes.
 
-[02:33:34] Caller 36:  
+[02:33:34] Caller 37:  
 Many times you, well, not many times, but you've done these experiments and you've had Evelyn Paglini and everything. Yeah,
 
 [02:33:43] Art Bell:  
 You know, actually, you sound like her.
 
-[02:33:45] Caller 36:  
+[02:33:45] Caller 37:  
 I know. I'm deep voice. Anyway, I've been wanting to get a hold of you because I think there is something very positive that can be done, and it can stop raping and pillaging and the whole bit. And back in, I believe it was 1987, under President Reagan, the whole country got together one day and held hands. No. And I was in on route to tour from Dallas, Texas, and it happened at that hour, and everybody got together and holding hands with strangers. It was a magnificent thing.
 
 [02:34:30] Art Bell:  
 Yeah, from coast to coast.
 
-[02:34:31] Caller 36:  
+[02:34:31] Caller 37:  
 And do you do you recall the reason for that?
 
 [02:34:36] Art Bell:  
 Oh God, I you know I I've really got to dig in my memory. Okay,
 
-[02:34:44] Caller 36:  
+[02:34:44] Caller 37:  
 Me too. But two years later, Russia fell. Okay, well.
 
 [02:34:49] Art Bell:  
 Oh yeah, I know where you're going exactly, and I I support what you're saying. I mean, it's part of this collective consciousness thing we're working on.
 
-[02:34:57] Caller 36:  
+[02:34:57] Caller 37:  
 Right, and the the phrases that I would like us to to do this, and you with 23 million listeners, to hold hands, to convert hatred to love, and greed to generosity.
 
 [02:35:12] Art Bell:  
 That'll have to take a lot of hands.
 
-[02:35:15] Caller 36:  
+[02:35:15] Caller 37:  
 Well, Hands Across America, hands across the world. You are international.
 
 [02:35:20] Art Bell:  
 Well, what about and if the planet? Wait a minute, hold on. Wait about the poor people there in the Pacific and the Atlantic. They'd, they'd, they'd be gurgling down as they.
 
-[02:35:31] Caller 36:  
+[02:35:31] Caller 37:  
 No, this is before Planet X. You said you know we'd have maybe three months' notice.
 
 [02:35:36] Art Bell:  
 Yeah,
 
-[02:35:36] Caller 36:  
+[02:35:36] Caller 37:  
 But I'd like to do this now. Oh, I see. Now I want to do this before Planet X is descending on us.
 
 [02:35:42] Art Bell:  
 Yeah,
 
-[02:35:43] Caller 36:  
+[02:35:43] Caller 37:  
 But before this would come, I would like to be able to do this now. Start this across the country, and it gave, I can't tell you the feeling I had. It was magnificent. Strangers, you know, in a strange state. Anyway. if the planet were coming down on us, like this young girl said, she'd go out and try to get people to change. Well, I would be writing letters. I would be calling TV stations, radio stations, to get people to get together and hold hands and pray, because the only one who can stop this is the Creator. And I'd like to see our world stay. It is a gorgeous Earth.
 
 [02:36:24] Art Bell:  
 It is. It it certainly is. It if you look at it from space, it is an oasis, indeed. To our eyes, now it may be that if you're a Martian, Earth looks like trouble. I mean, if you're a Martian and you breathe the thin, nearly non-existent atmosphere of Mars and crawl around up there somehow, eking out a subsistent, possibly thawing ice. I don't know. And you look at Earth; it may not look good at all. From our perspective, we are a blue, green oasis in space of life. And so that lady is certainly correct. East of the Rockies, you're on the air. Hello.
 
-[02:37:04] Caller 37 (Kathy):  
+[02:37:04] Caller 38 (Kathy):  
 Hi, Art. Hi. Real quick, happy birthday.
 
 [02:37:06] Art Bell:  
 Well,
 
-[02:37:08] Caller 37 (Kathy):  
+[02:37:08] Caller 38 (Kathy):  
 Early.
 
 [02:37:09] Art Bell:  
 Thank you.
 
-[02:37:09] Caller 37 (Kathy):  
+[02:37:09] Caller 38 (Kathy):  
 This is Kathy calling from somewhere in Arkansas, listening on XM Radio.
 
 [02:37:14] Art Bell:  
 XM, all right.
 
-[02:37:15] Caller 37 (Kathy):  
+[02:37:15] Caller 38 (Kathy):  
 Yeah. Godsend to be able to listen to you all the time. First of all, my husband had the idea that we'd wait for the government to come out of the bunkers...
 
 [02:37:26] Art Bell:  
 Huh. Yeah.
 
-[02:37:26] Caller 37 (Kathy):  
+[02:37:26] Caller 38 (Kathy):  
 And then take them out.
 
 [02:37:28] Art Bell:  
 Yeah.
 
-[02:37:28] Caller 37 (Kathy):  
+[02:37:28] Caller 38 (Kathy):  
 Frankly, I think they'll have SEALs in there, so I don't really think that we would be able to do that. But...
 
 [02:37:35] Art Bell:  
 Well, wouldn't it be easier to, like, seal them in? I mean, you know...
 
-[02:37:40] Caller 37 (Kathy):  
+[02:37:40] Caller 38 (Kathy):  
 Yeah, I think it would. I think it would.
 
 [02:37:42] Art Bell:  
 Maybe put a big boulder in front of their door or something?
 
-[02:37:45] Caller 37 (Kathy):  
+[02:37:45] Caller 38 (Kathy):  
 Yeah, that would probably work. I'd try to convince my family first of all that it was real. If I became convinced, give them the option to join my husband and myself out on the ten acres we own on pretty high ground in Missouri to try to survive the situation. Probably the next thing I do is try to find David in Bullhead City and take him out. And
 
 [02:38:09] Art Bell:  
 Before David
 
-[02:38:11] Caller 37 (Kathy):  
+[02:38:11] Caller 38 (Kathy):  
 And
 
 [02:38:14] Art Bell:  
 David and Bullhead found you,
 
-[02:38:17] Caller 37 (Kathy):  
+[02:38:17] Caller 38 (Kathy):  
 Yeah, and the other thing I really liked what you said about the the comparison, the Captain Trips to Stephen King's The Stand.
 
 [02:38:26] Art Bell:  
 Yep.
 
-[02:38:27] Caller 37 (Kathy):  
+[02:38:27] Caller 38 (Kathy):  
 Yeah, I think we'd see a lot of the same type of thing go on as as he portrayed in that. I mean, it was fiction, but you know, it would probably come down pretty much the same.
 
 [02:38:36] Art Bell:  
 I agree with
 
-[02:38:38] Caller 37 (Kathy):  
+[02:38:38] Caller 38 (Kathy):  
 You. Yeah, and I'd like to ask if you could to keep those articles on your website for a while, so that when I finally get off the road and get home, I can look at them.
 
 [02:38:46] Art Bell:  
 Oh, you're on the road right now.
 
-[02:38:48] Caller 37 (Kathy):  
+[02:38:48] Caller 38 (Kathy):  
 Yeah.
 
 [02:38:48] Art Bell:  
 All right. I'll tell you. I tell you what we'll do. we'll keep them on there through the weekend. How's that?
 
-[02:38:54] Caller 37 (Kathy):  
+[02:38:54] Caller 38 (Kathy):  
 Oh, that well, I'm not gonna be home till next week.
 
 [02:38:57] Art Bell:  
 Oh, really? I mean, I see. I was ready to stretch it. I said twenty-four hours. I could keep it through the weekend.
 
-[02:39:04] Caller 37 (Kathy):  
+[02:39:04] Caller 38 (Kathy):  
 Yeah, I guess I'll just have to wait for another time then.
 
 [02:39:07] Art Bell:  
 We'll try and leave it on the links page. All right.
 
-[02:39:10] Caller 37 (Kathy):  
+[02:39:10] Caller 38 (Kathy):  
 That would be really cool. All
 
 [02:39:11] Art Bell:  
 Right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as a instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
 
-[02:39:32] Caller 38:  
+[02:39:32] Caller 39:  
 Yeah. All right, Bill.
 
 [02:39:34] Art Bell:  
 Yeah, that's me.
 
-[02:39:36] Caller 38:  
+[02:39:36] Caller 39:  
 Oh well, first of all, if this planet actually comes through, apparently it already has been through this system before, and people are still on the planet, but really, the planet-it obviously isn't bigger than Jupiter, and any planet coming through our solar system would be captured by the sun and become part of our solar system. So maybe, maybe a lot of hysteria. Yeah, could be. As far as you know, people going
 
 [02:40:07] Art Bell:  
 On Mars. However, however, sir. Yeah. However, you got to think about Mars.
 
-[02:40:12] Caller 38:  
+[02:40:12] Caller 39:  
 Mm-hmm.
 
 [02:40:13] Art Bell:  
 Yeah, got to think about Mars. Now you could say it's hysteria, but but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We we just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
 
-[02:40:46] Caller 38:  
+[02:40:46] Caller 39:  
 Well, yeah, but any planet coming through here would be captured by the sun. It would still be part of our solar system. Okay,
 
 [02:40:53] Art Bell:  
 Then what happened to Mars? Which one came by and got captured and did Mars in first?
 
-[02:40:57] Caller 38:  
+[02:40:57] Caller 39:  
 Oh, how would I know that?
 
 [02:40:59] Art Bell:  
 Well, yeah, but what you should know is that it did happen.
 
-[02:41:03] Caller 38:  
+[02:41:03] Caller 39:  
 As far as pillaging go, what makes people think there would even be national borders? You know, if ninety percent of the people are going to die, people with the weapons are going to take over whatever area they could take over.
 
 [02:41:17] Art Bell:  
 That's that's a sad, but it's true, isn't it?
 
-[02:41:19] Caller 38:  
+[02:41:19] Caller 39:  
 Well, you'd have people. Supposing you're in the military, you happen to be on an aircraft carrier, and you survive. You got a lot of weapons. You think they're going to obey the United States government? Of course not. They're going to take over whatever territory they could.
 
 [02:41:32] Art Bell:  
 Yeah, probably so.
 
-[02:41:33] Caller 38:  
+[02:41:33] Caller 39:  
 Be the people with the armament.
 
 [02:41:34] Art Bell:  
 I believe it. Okay.
 
-[02:41:36] Caller 38:  
+[02:41:36] Caller 39:  
 All
 
 [02:41:36] Art Bell:  
 Right. Thanks. Take care, y'all. I believe it. I mean, he's right. There would be there would be a Mad Max scenario, absolutely, for a while. The people with the guns would be the ones in control, of course. Of course, if there is an afterlife, they'd probably be in trouble. that might modify some of their behavior, but I don't think that much, frankly. First time caller line. I've learned a lot tonight. First time caller line, you're on the air.
 
-[02:42:09] Caller 39:  
+[02:42:09] Caller 40:  
 Oh, hi. How you doing?
 
 [02:42:11] Art Bell:  
 I'm doing all right, sir.
 
-[02:42:13] Caller 39:  
+[02:42:13] Caller 40:  
 Art, I talked to Alan some time ago, and hopefully he can hook up with you. But what I wanted to tell you is, I think we're only going to lose at most a quarter, and of the Earth's population,
 
 [02:42:26] Art Bell:  
 One in four. Even that would be, pretty serious.
 
-[02:42:31] Caller 39:  
+[02:42:31] Caller 40:  
 Yes, sir. What a pleasure to talk with you. I can't believe it. I've got a big story for you down the road. Now, other things in the Bible have to take place, which gives me hope that it's not going to be cataclysmic. And aren't they
 
 [02:42:46] Art Bell:  
 Aren't they building that temple on the mount over there?
 
-[02:42:48] Caller 39:  
+[02:42:48] Caller 40:  
 Well, there's that, and there's perhaps the Antichrist and the computer chips and people. And
 
 [02:42:54] Art Bell:  
 I mean, you got to admit a lot of the signs are there. I mean, it's like I see you know a few broken seals on a floor somewhere.
 
-[02:43:02] Caller 39:  
+[02:43:02] Caller 40:  
 Yeah, well, you know, we we can't we can't underreact, we can't overreact. Go ahead, get prepared, take your best shot. But I think. Well,
 
 [02:43:15] Art Bell:  
 Let me ask you this:
 
-[02:43:16] Caller 39:  
+[02:43:16] Caller 40:  
 Yes, sir.
 
 [02:43:16] Art Bell:  
 If you've listened to the majority of the program tonight. Oh,
 
-[02:43:19] Caller 39:  
+[02:43:19] Caller 40:  
 I listen to you all the time,
 
 [02:43:21] Art Bell:  
 And I read every
 
-[02:43:21] Caller 39:  
+[02:43:21] Caller 40:  
 Book I can.
 
 [02:43:22] Art Bell:  
 Okay. Well, then, having listened to the majority of the program, how can you be so hopeful?
 
-[02:43:28] Caller 39:  
+[02:43:28] Caller 40:  
 Well, I've been studying all this stuff for about forty years. I'm somewhat of a person that has vision and perspective, and I believe that certain things have to prevail and certain things have to come up. And there's there's too much on the chalkboard yet, and the whole thing's not going to be over with Planet X. In fact, Planet X could be a diversion for Gog and Magog heading towards Israel.
 
 [02:43:58] Art Bell:  
 It could absolutely be. As in fact, in fact, in fact, if you will look at my website and read what Steven Greer has written, Planet X could even be in that category. It really could. I I really suggest you go to my website and read what Steven Greer has written in light of the everything going around now about Planet X. It's called "Cosmic Deception: Let the Citizen Beware." And that certainly is yet another way of looking at either an alien invasion or the Planet X scenario. Either way, Wildcard Line, you're on the air. Good morning. Hello.
 
-[02:44:39] Caller 40:  
+[02:44:39] Caller 41:  
 Yeah.
 
 [02:44:39] Art Bell:  
 Turn your radio off, sir.
 
-[02:44:41] Caller 40:  
+[02:44:41] Caller 41:  
 Yeah, it's off.
 
 [02:44:42] Art Bell:  
 Okay, you're on.
 
-[02:44:43] Caller 40:  
+[02:44:43] Caller 41:  
 Yeah, I was reading the article on your website about Planet X and the possibility that it may be a brown dwarf.
 
 [02:44:51] Art Bell:  
 Yes.
 
-[02:44:51] Caller 40:  
+[02:44:51] Caller 41:  
 I was just wondering, you know, what you thought about that.
 
 [02:44:55] Art Bell:  
 Oh, okay. What I think about that is that underlines. You see, I had, I've had these guests on about Planet X, and and they've said either it's a planet, or it's a red dwarf. And so when I read the ABC article about the possibility of a tenth planet that might be a red dwarf, I said, Wow, big coincidence. And so while that doesn't cause me to jump into the Planet X, or onto the Planet X bandwagon, it does cause me to give it some thought. East of the Rockies, you're on the air.
 
-[02:45:28] Caller 41:  
+[02:45:28] Caller 42:  
 Hi, I'm calling from State College, Pennsylvania.
 
 [02:45:30] Art Bell:  
 Okay, well you've only got a minute here. The program appears to be ending.
 
-[02:45:34] Caller 41:  
+[02:45:34] Caller 42:  
 Okay, well really quick, back in the early ' 80s when I was a kid, maybe late ' 70s, there was a TV show called Thundarr the Barbarian, and at the beginning of the show, the whole premise was that a runaway planet came between the Earth and the Moon and caused the Earth to like go through all these changes and the the Moon broke apart into a million pieces?
 
 [02:45:53] Art Bell:  
 Sounds just like what they're talking about, doesn't it?
 
-[02:45:55] Caller 41:  
+[02:45:55] Caller 42:  
 Well,
 
 [02:45:56] Art Bell:  
 I don't think you know it's going to be it's big and it's going to come between the Sun and the Earth. They say and but still, I mean, it might toss the Earth into the Atlantic or the Moon into the Atlantic or, you know, who knows? Listen, we're out of time. So from State College, Pennsylvania, tell everybody good night.
 
-[02:46:13] Caller 41:  
+[02:46:13] Caller 42:  
 Good night and God bless everybody.
 
 [02:46:17] Art Bell:  

@@ -3527,7 +3527,7 @@ Well, we're very disorganized here.
 All right.
 
 [03:33:40] Pete Shipley:  
-As you can tell from [unclear, heard as Jason Mawinney] to email us.
+As you can tell from [unclear: Jason Mawinney] to email us.
 
 [03:33:44] Art Bell:  
 All right, west of the Rockies, you're on the air with the group. Hello.

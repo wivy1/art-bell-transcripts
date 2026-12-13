@@ -629,13 +629,16 @@ Well, as a historian, I'll tell you right off, you can't tell the future. But I'
 It certainly seems it. And whether if the aliens are interested in healing our planet, as many people say, the they might be healing it for them as well as for us, or instead of for us. And of course, one of the problems with the idea that that's their basic mission with the abduction phenomenon is that most abductees are not necessarily more environmentally conscious than most non-abductees.
 
 [01:16:05] Art Bell:  
-Well, sticking with David's theory of how things might be, though, they also might be waiting for a vacancy. Follow me. And they were
+Well, sticking with David's theory of how things might be, though, they also might be waiting for a vacancy. You follow me?
 
 [01:16:17] Unknown Speaker 4:  
-Both
+I've never put it that way.
 
-[01:16:17] Art Bell:  
-Talkable. I just I'm not sure what to make out of it. I don't know why. If they saw that we were cascading toward extinction, they they they-you wouldn't think they'd be needing to do this abduction business and all this toying around with reproductive stuff.
+[01:16:17] Unknown Speaker 9:  
+Anything is possible.
+
+[01:16:21] Art Bell:  
+I, I just I'm not sure what to make out of it. I don't know why. If they saw that we were cascading toward extinction, they they they-you wouldn't think they'd be needing to do this abduction business and all this toying around with reproductive stuff.
 
 [01:16:38] David Jacobs:  
 Well, that's a good point, actually, and and and we might in fact be heading towards extinction, extinction, but it might be a million years from now, and so it doesn't really matter for their agenda. But the fact is, though, that you know what what we're dealing, what we're all doing together right now is dealing with the nature of alien intentions.
@@ -752,7 +755,7 @@ Right. Actually, the the way that you what you do to get yourself abducted is yo
 So in other words, it's all in the family.
 
 [01:28:15] David Jacobs:  
-It's all in the family, right? It's intergenerational, and and that's the one thing that all all abductees have in common. But but let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published * Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
+It's all in the family, right? It's intergenerational, and and that's the one thing that all all abductees have in common. But but let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
 
 [01:28:39] Art Bell:  
 That may well be.

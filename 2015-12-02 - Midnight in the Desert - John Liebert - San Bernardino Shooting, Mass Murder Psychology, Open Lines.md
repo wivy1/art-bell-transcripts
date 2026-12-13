@@ -878,7 +878,7 @@ Look, you're a caller, and you're one of the best callers I've ever had. But I'm
 Called last night for the first time in a while, so I'm glad I have played you back on the air. I spoke to you during Todd's visit last night. It was very interesting.
 
 [01:28:21] Art Bell:  
-Thank you, and thank thank you, brother, for calling. I mean that. All right, very quickly, John. Thank you to my producer, John Liebert, MD, PC, is a forensic psychiatrist, and the author of *Suicidal Mass Murderers*, a criminological study of why they kill, * Hearts of Darkness*: Why Kids Are Becoming Mass Murderers, and is a specialist dealing with the homicidally insane terrorist attacks that are going on. And so here he is. If I press the right button, I hope, John, Doctor, welcome to the show.
+Thank you, and thank thank you, brother, for calling. I mean that. All right, very quickly, John. Thank you to my producer, John Liebert, MD, PC, is a forensic psychiatrist, and the author of *Suicidal Mass Murderers*, a criminological study of why they kill, *Hearts of Darkness*: Why Kids Are Becoming Mass Murderers, and is a specialist dealing with the homicidally insane terrorist attacks that are going on. And so here he is. If I press the right button, I hope, John, Doctor, welcome to the show.
 
 [01:29:07] John Liebert:  
 Thank you.

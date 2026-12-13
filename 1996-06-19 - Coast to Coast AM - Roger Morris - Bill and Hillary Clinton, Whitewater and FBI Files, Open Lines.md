@@ -1159,7 +1159,7 @@ Okay. Last question. I'll let you go.
 Yes.
 
 [01:46:40] Caller 17:  
-Have you read * Miss America* by Howard Stern yet?
+Have you read *Miss America* by Howard Stern yet?
 
 [01:46:43] Art Bell:  
 No, and the reviews are so bad that I don't plan to.
@@ -1186,7 +1186,7 @@ When?
 All right, I'm serious now. You you really?
 
 [01:47:03] Art Bell:  
-I know his other book was, but I don't think * Miss America* was. Was it?
+I know his other book was, but I don't think *Miss America* was. Was it?
 
 [01:47:06] Caller 17:  
 I swear to God, Art. I mean, you know, I'm not lying. You check it out. The New York Times bestseller.

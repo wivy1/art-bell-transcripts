@@ -857,7 +857,7 @@ Yeah, I can tell you one that I had to do out of desperation to be sure somebody
 [01:14:46] Art Bell:  
 Oh my, oh my, and so then there are. It is possible to have physical manifestations during an out-of-body experience.
 
-Robert Monroe:  
+[01:14:55] Robert Monroe:  
 What I was doing, I. discovered years later was that I was not pinching her physical body. I was pinching this other body.
 
 [01:15:06] Art Bell:  

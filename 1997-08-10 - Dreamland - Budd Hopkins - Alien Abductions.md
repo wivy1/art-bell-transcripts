@@ -115,7 +115,7 @@ Okay. Did the men who showed you the ID, when you looked at the ID, did you reco
 [00:15:33] David Shealy:  
 It all looked official to me. One of the one had like a badge in his wallet, and the other one had a card. And up in the left-hand top corner, there was a red square.
 
-[00:15:47] Linda Moulton Howe:  
+[00:15:43] Linda Moulton Howe:  
 How big was the square?
 
 [00:15:44] David Shealy:  

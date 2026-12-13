@@ -2859,10 +2859,7 @@ How long have I been around? Since nineteen
 Nineteen. Nineteen nineteen. Mm hmm. And and yet you sound, well, like you might be in your thirties.
 
 [02:39:22] Caller 41:  
-No, I'm
-
-[02:39:24] Caller 41:  
-seventy-seven.
+No, I'm seventy-seven.
 
 [02:39:24] Art Bell:  
 You're seventy-seven.

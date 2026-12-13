@@ -4,7 +4,7 @@
 **Guests:** Pat Murphy, Rodger Skinner  
 **Topics:** Pirate Radio, Open Lines
 
-Ross Mitchell:  
+[00:00:26] Ross Mitchell:  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:01:11] Art Bell:  
@@ -153,7 +153,7 @@ Well, that's an interesting tack to take, but actually, you're fighting the curr
 [00:08:30] Rodger Skinner:  
 Well, I've created in my proposal a way that they can own a radio station for less than the price of a new car. They won't need minority preferences as in the past that ran into some oh constitutional problems.
 
-Art Bell:  
+[00:08:47] Art Bell:  
 Oh, so you're not proposing returning these for the low power arena? You're proposing an across-the-board deal.
 
 [00:08:54] Rodger Skinner:  
@@ -488,7 +488,7 @@ Well, but he can't operate the you know the HF band to
 [00:25:00] Art Bell:  
 That's right.
 
-Caller 2 (Gene):  
+[00:25:01] Caller 2 (Gene):  
 get up there and talk across the whole world.
 
 [00:25:03] Art Bell:  
@@ -1502,7 +1502,7 @@ It turns out that I ran into a friend of mine up here. Him and his family know o
 [01:09:32] Art Bell:  
 Oh.
 
-Caller 14 (Eric):  
+[01:09:32] Caller 14 (Eric):  
 Now I haven't seen this for myself. I'm kind of a skeptic myself. I like to have an open mind, but the stories that I've heard, and I actually went over to this guy's house, and he had about seven or ten family members out there telling stories of these experiences they had with them, and it was it was very interesting. I mean, the looks on the on the faces of these people and the way they were telling the story, it really made you believe that they were really telling you the truth.
 
 [01:09:59] Art Bell:  
@@ -1848,7 +1848,7 @@ Well, but I think that that the proper means of dealing with that would be what 
 [01:30:50] Art Bell:  
 Ah, Howard's funny,
 
-Pat Murphy:  
+[01:30:51] Pat Murphy:  
 But I don't think they should be fining him for the language he uses because you've got a dial on there that turns the radio off. That's not the function of the government to tell us what we can listen to, other than than maybe just to control the property rights.
 
 [01:31:06] Art Bell:  
@@ -2284,7 +2284,7 @@ I think I think in order to make it, you're asking the guy who's the president o
 [01:52:25] Art Bell:  
 That's right. I am.
 
-Pat Murphy:  
+[01:52:26] Pat Murphy:  
 Now, if it was licensed, I wouldn't listen to it.
 
 [01:52:29] Art Bell:  
@@ -2349,7 +2349,7 @@ Well, that unfortunately is true, isn't it?
 [01:54:48] Pat Murphy:  
 That's right. Remember, being that age, and I know I do at least a little bit. My memory is still somewhat-
 
-Art Bell:  
+[01:54:55] Art Bell:  
 Mine's fairly vivid, actually.
 
 I remember it, of course I do, and of course you're right. And that was at a time when that sort of thing really was not talked about, admitted to, or anything else.
@@ -2477,7 +2477,7 @@ But some identifying words that were said or time of broadcast, that kind of thi
 [02:03:08] Pat Murphy:  
 Frequency, time, and then details of the broadcast. I've got one sitting on my wall right here that I got from a Canadian pirate that's on a rubber chicken. That.
 
-Art Bell:  
+[02:03:20] Art Bell:  
 All right,
 
 [02:03:21] Pat Murphy:  
@@ -2515,7 +2515,7 @@ Oh yes.
 [02:04:35] Pat Murphy:  
 These guys are being heard in Germany.
 
-Art Bell:  
+[02:04:38] Art Bell:  
 Yes, I know.
 
 [02:04:39] Pat Murphy:  
@@ -2573,7 +2573,7 @@ Oh yeah.
 [02:06:28] Rodger Skinner:  
 So we started giving out the phone number. My mother couldn't understand why the phone kept ringing and ringing and ringing.
 
-Art Bell:  
+[02:06:36] Art Bell:  
 Were you doing music?
 
 [02:06:37] Rodger Skinner:  
@@ -2751,7 +2751,7 @@ Well, I mean, you always ask for more than you're going to get in a bargaining s
 [02:16:53] Rodger Skinner:  
 Well, they're not separate proposals. They're all they're all in one proposal.
 
-Art Bell:  
+[02:16:59] Art Bell:  
 Oh.
 
 [02:16:59] Rodger Skinner:  

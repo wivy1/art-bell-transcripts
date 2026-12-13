@@ -86,10 +86,13 @@ Ah, exactly. A year ago, March sixteenth of two thousand one, he had sent on beh
 Right.
 
 [00:12:27] Richard C. Hoagland:  
-We sent a letter to headquarters, basically saying, " Look, you know, stop kidding around with Cydonia and the other artifact imagery. Give us what you've got, particularly
+We sent a letter to headquarters, basically saying, " Look, you know, stop kidding around with Cydonia and the other artifact imagery. Give us what you've got."
+
+[00:12:36] Art Bell:  
+Uh-huh.
 
 [00:12:37] Richard C. Hoagland:  
-close-up images of the face, full face view, good lighting, et cetera, et cetera."
+"Particularly close-up images of the face, full face view, good lighting, et cetera, et cetera."
 
 [00:12:41] Art Bell:  
 Right.

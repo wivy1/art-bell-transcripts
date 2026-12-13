@@ -807,7 +807,7 @@ And backwards he says, " You're fired."
 [01:02:13] Unknown Speaker 1:  
 You're fired. You're fired.
 
-[01:02:11] David John Oates:  
+[01:02:14] David John Oates:  
 Hey, old pilot. Ha, ha, ha. Old pilot. Just a classic example. And I've actually got a little audio trick on there. So I'm going to run it forwards again, and then play it backwards, and I've got the reversal repeating over and over again.
 
 [01:02:25] Unknown Speaker 1:  
