@@ -1261,13 +1261,13 @@ I guarantee you, they're not going to close up the DNA databases. Once you're in
 [02:14:13] Art Bell:  
 Probably true, and I don't think they'll erase my fingerprints either. But there you are, wild card line. You're on the air with Roger Tolces. Hi.
 
-[02:14:22] Caller 16 (Jim Callen):  
-Yeah. Hi, Art. This is Jim Callen from Fort Lauderdale, listening to you on WIOD News Radio.
+[02:14:22] Caller 16 (Jim):  
+Yeah. Hi, Art. This is Jim calling from Fort Lauderdale, listening to you on WIOD News Radio.
 
 [02:14:27] Art Bell:  
 Yes, sir.
 
-[02:14:28] Caller 16 (Jim Callen):  
+[02:14:28] Caller 16 (Jim):  
 I usually agree with you pretty much, Art, on most things. But I don't like the idea. Before 9/11, the NSA said there was so much chatter that they knew something was up, but they couldn't interpret it all. So now, if they listen to everybody, they listen to me ordering a cheese pizza that I want extra nuclear palmettos. I mean jalapenos on it. How can they interpret all this information when they couldn't interpret it from a few people beforehand?
 
 [02:15:00] Art Bell:  
@@ -1276,7 +1276,7 @@ I have no idea.
 [02:15:01] Roger Tolces:  
 Well, one of the things that's happening is that the machines are doing the interpretation now.
 
-[02:15:05] Caller 16 (Jim Callen):  
+[02:15:05] Caller 16 (Jim):  
 Uh huh.
 
 [02:15:06] Roger Tolces:  

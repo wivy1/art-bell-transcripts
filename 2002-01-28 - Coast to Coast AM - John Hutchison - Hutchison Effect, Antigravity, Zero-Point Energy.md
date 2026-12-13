@@ -1235,7 +1235,7 @@ On a vacant lot, and this action of them putting all this stuff was tipped the V
 Wow.
 
 [01:07:56] John Hutchison:  
-Yeah. Yeah. It sounds crazy, but it's more [unclear: scree]. Well, I shouldn't use that word, but I was.
+Yeah. Yeah. It sounds crazy, but it's more scree- Well, I shouldn't use that word, but I was.
 
 [01:08:06] Art Bell:  
 East to the Rockies, call toll free 1-800-825-5033. And
@@ -1973,7 +1973,7 @@ Well, what I want to do is introduce it in the entertainment industry. Now, also
 Okay, wildcard line. You're on the air with John Hutchison. Hello.
 
 [01:40:43] Caller 10 (Clark):  
-Hi there. This is Clark Culling from the Cryogenic Center of Canada, Winnipeg.
+Hi there. This is Clark calling from the Cryogenic Center of Canada, Winnipeg.
 
 [01:40:47] Art Bell:  
 Yes, sir.

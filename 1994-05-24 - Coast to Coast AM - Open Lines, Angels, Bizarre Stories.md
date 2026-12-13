@@ -497,7 +497,7 @@ Yes
 That's the ringing the bell of truth in your heart.
 
 [00:39:00] Art Bell:  
-Well, well, maybe. Maybe I'm not sure about that. All right, thank you very much for the call. I'm not sure about that because I've had similar tinglings when I've seen ghost stories. It is a kind of a thing that occurs in me when, to use the street jargon, I'm kind of freaked out a little bit, and it's the familiar tingle of the unknown mixed with a little bit of fear and a lot of other things. So I'm not sure that I agree, and like so many things in my life, I don't know, and so I can't say for sure. I hope that it is true. I hope that I hope there are angels,And I suspect there may be, but I'm not positive. But then I guess that's what it's all about, and that's why we investigate areas like this. And that, by the way, is what Dreamland on Sunday evenings is all about. We'll be back.
+Well, well, maybe. Maybe I'm not sure about that. All right, thank you very much for the call. I'm not sure about that because I've had similar tinglings when I've seen ghost stories. It is a kind of a thing that occurs in me when, to use the street jargon, I'm kind of freaked out a little bit, and it's the familiar tingle of the unknown mixed with a little bit of fear and a lot of other things. So I'm not sure that I agree, and like so many things in my life, I don't know, and so I can't say for sure. I hope that it is true. I hope that I hope there are angels, And I suspect there may be, but I'm not positive. But then I guess that's what it's all about, and that's why we investigate areas like this. And that, by the way, is what Dreamland on Sunday evenings is all about. We'll be back.
 
 [00:40:30] Art Bell:  
 Welcome into the best talk radio in the nighttime, growing like crazy, new affiliates all the time now. Be telling you about some more shortly. Welcome at any rate into open line talk radio. We don't screen calls here; we just take them as they come in. And I don't know too many others that do that, but it's a fun way to do it. They don't know what they're missing. All right, we've got a lot to talk about this morning, and I'll brush you up on it because I know a lot of you are just joining at this hour.
@@ -679,7 +679,7 @@ That's true.
 All right, sir. Thank you very much for the call. That's a good call. And what do the rest of you think? Are we devolving? Is that even a word? Is that a good word? Devolve? Are we devolving from a societal or civilization point of view, I think you could document that. I guess we are. Maybe he's right. Maybe mankind is using less and less of its brain, and we're actually all sort of dumbing down. Gee. On the wild card line, you're on the air. Good morning.
 
 [00:54:39] Caller 8:  
-Hello, Art from Wichita, Kansas.
+Hello, Art, from Wichita, Kansas, here.
 
 [00:54:41] Art Bell:  
 Wichita. Yes, and your radio station there is.
@@ -1059,7 +1059,13 @@ See, I think I think that human life is a gift. I think it's a miracle. And all 
 Well, I don't necessarily believe it nor disbelieve it. I'm trying to figure out what the real truth is. I appreciate your call, though. I've got to run. Okay, all right. Take care. I'm just I'm trying to figure it all out, and so many of us are. And I don't see how anybody can come to any firm conclusions, one way or the other. I mean, either absolutely yes or absolutely no. How can you do that without absolute proof? I can't. On the wild card line, you're on the air. Hello.
 
 [01:13:41] Caller 13:  
-Hi, Art. Hello. This is Salem, Oregon, KEX.
+Hi, Art.
+
+[01:13:42] Art Bell:  
+Hello.
+
+[01:13:42] Caller 13:  
+This is Salem, Oregon, KEX.
 
 [01:13:44] Art Bell:  
 Yes, sir. KEX in Portland.
@@ -1113,7 +1119,7 @@ I have another news flash for you. Since you've been talking about rotten flesh 
 Yeah,
 
 [01:16:26] Caller 14:  
-Yeah, I was the one that called you up and brought it to your attention. This is Reno Koh.
+Yeah, I was the one that called you up and brought it to your attention. This is Reno, KOH.
 
 [01:16:33] Art Bell:  
 Yes, ma'am.
@@ -1419,7 +1425,7 @@ Right
 And he says this city is is like smack dab in the middle like where you'd want it to be to look straight down on us
 
 [01:36:22] Art Bell:  
-All right well we'll we'll all know soon thank you very much for the call and we'll be back in flash.On the wild card line, you're on the air. Hello.
+All right well we'll we'll all know soon thank you very much for the call and we'll be back in flash. On the wild card line, you're on the air. Hello.
 
 [01:36:50] Caller 18 (Bob):  
 Good morning, Art. This is Bob from Sacramento.

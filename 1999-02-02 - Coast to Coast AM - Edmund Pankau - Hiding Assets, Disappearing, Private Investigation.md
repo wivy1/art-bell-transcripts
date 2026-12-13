@@ -2039,19 +2039,19 @@ All kinds of things.
 [01:47:45] Art Bell:  
 Man, Wildcard Line, you're on the air with Ed Pankau. Hi.
 
-[01:47:48] Caller 14 (Ivan Cohn):  
-Hi. Good morning, gentlemen. How? This is Ivan Cohn from New York, and I listen to you on WABC 770 on the AM dial.
+[01:47:48] Caller 14 (Ivan):  
+Hi. Good morning, gentlemen. Uh, this is Ivan calling from New York, and I listen to you on WABC 770 on the AM dial.
 
 [01:47:55] Art Bell:  
 Yes, sir.
 
-[01:47:56] Caller 14 (Ivan Cohn):  
+[01:47:56] Caller 14 (Ivan):  
 Thank you very much, Art. This has been a great show so far. Ed, good morning.
 
 [01:48:00] Edmund Pankau:  
 Good morning.
 
-[01:48:01] Caller 14 (Ivan Cohn):  
+[01:48:01] Caller 14 (Ivan):  
 I apologize for the mercenary aspect of my question, but just how does one become an PI? What schools should one go to? What seminars should one go to, please?
 
 [01:48:09] Edmund Pankau:  
@@ -2072,7 +2072,7 @@ But yeah, I put a lot of stuff on my web page to show people you know where to g
 [01:49:20] Art Bell:  
 You want to become a private investigator, sir?
 
-[01:49:23] Caller 14 (Ivan Cohn):  
+[01:49:23] Caller 14 (Ivan):  
 Well, two things, two aspects: a the money, of course, but another thing that Ed mentioned was to do some good and the way things are going in our beloved republic, we could use some more of the good guys on our side, as it were.
 
 [01:49:36] Art Bell:  

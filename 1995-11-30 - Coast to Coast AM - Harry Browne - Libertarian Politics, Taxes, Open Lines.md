@@ -58,26 +58,35 @@ All right, Harry. Let's talk about how drastically you'd like to reduce them. Yo
 [00:10:00] Harry Browne:  
 I'm not really in a position to speak for them. All libertarians would like to get rid of the income tax. In my book, Why Government Doesn't Work, I present a plan to do that. What I want to do is to reduce the federal government to just those functions that are specified in the Constitution. And there is no constitutional authority for the federal government to be in housing, transportation, education, welfare, crime control, regulation of individuals and companies. And if we get the federal government out of all of these areas, then we can reduce the federal budget enough that we can repeal the income tax without replacing it with any other tax.
 
-[00:10:34] Unknown Speaker 1:  
-All
-
-[00:10:35] Art Bell:  
-Right. The spirit of my question, though, was where ideologically as a libertarian, where do you think you fit in? Are you more of a moderate, for example, than Irwin Schiff on tax?
+[00:10:34] Art Bell:  
+All right. The spirit of my question, though, was where ideologically as a libertarian, where do you think you fit in? Are you more of a moderate, for example, than Irwin Schiff on tax?
 
 [00:10:48] Harry Browne:  
-No. Irwin Schiff says that the income tax is illegal, and he says that there's no reason to talk about abolishing a tax that isn't even legal in the first place. I don't happen to agree with that. Rick Tompkins, I would presume, is against the income tax, although I've never read anything in which he has stated a platform of any kind or a set of proposals of what he would do if he were elected president. I think it's very important that the American people know what we are proposing, and that's why I wrote my book in order that anybody can read. What do I intend to do about welfare? I intend not to reform it to get rid of it completely. What do I intend to do about education? Get the federal government out of it completely. Get the federal government out of all crime control. All
-
-[00:11:30] Unknown Speaker 2:  
-Right,
+No. Irwin Schiff says that the income tax is illegal, and he says that there's no reason to talk about abolishing a tax that isn't even legal in the first place. I don't happen to agree with that. Rick Tompkins, I would presume, is against the income tax, although I've never read anything in which he has stated a platform of any kind or a set of proposals of what he would do if he were elected president. I think it's very important that the American people know what we are proposing, and that's why I wrote my book in order that anybody can read. What do I intend to do about welfare? I intend not to reform it to get rid of it completely. What do I intend to do about education? Get the federal government out of it completely. Get the federal government out of all crime control.
 
 [00:11:30] Art Bell:  
-You're moving very quickly. Let me. I'm sorry. Let's go back. Let's go back. We've got plenty of time. This is radio, not TV. Good. Welfare. You say get rid of it completely. So get
+All right, you're moving very quickly. Let me-
 
-[00:11:41] Unknown Speaker 3:  
-Rid
+[00:11:32] Harry Browne:  
+I'm sorry.
+
+[00:11:33] Art Bell:  
+Let's go back. Let, let's go back. We've got plenty of time. This is radio, not TV.
+
+[00:11:37] Harry Browne:  
+Good.
+
+[00:11:37] Art Bell:  
+Welfare. You say get rid of it completely. So-
 
 [00:11:41] Harry Browne:  
-Of federal welfare. Now, I'm running for president, not for alderman or state legislature. Would you
+Get rid of federal welfare. Now-
+
+[00:11:42] Art Bell:  
+Right.
+
+[00:11:43] Harry Browne:  
+I'm running for president, not for alderman or state legislature. Would you
 
 [00:11:49] Art Bell:  
 See any federal money go back to the states for the purpose of welfare, if DC type welfare?
@@ -140,7 +149,7 @@ So that that was at least a partial victory, and although I personally think we'
 There. You're listening to Art Bell, somewhere in time on Premier Radio Networks. Tonight's an encore presentation of Coast to Coast AM from November 30th, listening to Art Bell, Somewhere in Time, tonight, featuring a replay of Coast to Coast AM from November 30th, 1995.
 
 [00:20:48] Art Bell:  
-Probably take calls next hour. Right now, Harry Browne's libertarian self is mine, and I've got a number of questions. We'll get to them in just a moment.Now, once again, Harry Browne, and Harry, as they say on one of the CNN shows, the big question, the one thing, you know, I've got a lot of libertarian bones in my body, and I share a lot of what you believe, but then it gets to drugs, and that's where generally conservatives and libertarians part ways. I think, and I'm going to give you my position. Then I'm going to let you tear it apart if you wish. That marijuana should not be classed with the other drugs. Marijuana is arguably not good for you, but arguably no worse and perhaps less harmful than alcohol. So we do harm when we lump it in with the harder, more addictive drugs: cocaine, crack, heroin, etc., speed, all the rest of those horrible things that really do addict people terribly. So I would like to separate marijuana by decriminalizing and then having a real war on drugs, not the fake war we've got going on right now, where so much of our resources are devoted to eradication of marijuana. So that's where I am, and I would bet that you would go further down that road. And in fact, your literature here says you would release all non-violent drug offenders from prison. So elaborate.
+Probably take calls next hour. Right now, Harry Browne's libertarian self is mine, and I've got a number of questions. We'll get to them in just a moment. Now, once again, Harry Browne, and Harry, as they say on one of the CNN shows, the big question, the one thing, you know, I've got a lot of libertarian bones in my body, and I share a lot of what you believe, but then it gets to drugs, and that's where generally conservatives and libertarians part ways. I think, and I'm going to give you my position. Then I'm going to let you tear it apart if you wish. That marijuana should not be classed with the other drugs. Marijuana is arguably not good for you, but arguably no worse and perhaps less harmful than alcohol. So we do harm when we lump it in with the harder, more addictive drugs: cocaine, crack, heroin, etc., speed, all the rest of those horrible things that really do addict people terribly. So I would like to separate marijuana by decriminalizing and then having a real war on drugs, not the fake war we've got going on right now, where so much of our resources are devoted to eradication of marijuana. So that's where I am, and I would bet that you would go further down that road. And in fact, your literature here says you would release all non-violent drug offenders from prison. So elaborate.
 
 [00:22:29] Harry Browne:  
 Yes, I think in the first place that the drug war is our domestic Vietnam. It's our domestic Bosnia. It is an unwinnable war that the United States government has been engaged in for 30 years. We didn't have the kinds of crime problems that we have today until the federal government declared war on drugs in the 1960s. As a matter of fact, the murder rate was dropping from the end of prohibition through to the early 1960s until the war on drugs started, and then the murder rate started going back upward again. I can't think of anything that would do more to reduce crime in this country than to end the war on drugs completely and fully, and get the federal government completely out of it. It is one thing to be opposed to things like heroin and crack and all of these other things, and to think that they are terrible-it is another thing to believe that the federal government is going to do anything about it. The federal government cannot keep these drugs out of the country. It cannot keep them out of our schools. It can't even keep them out of their own prisons. So why should we believe that more money, or tougher penalties, or anything is going to change that? It all that has happened is that it has financed tremendous gang warfare in this country. It has run the price of drugs up so much that gangs are fighting over territories, and innocent people are being killed in drive-by shootings. There are rewards for pushers to go onto elementary and high school campuses to try to addict kids at early ages. All of these things would not exist if drugs were legal in before the First World War, a 14-year-old could walk into a drugstore in this country and buy heroin if he wanted to, and yet there was no drug problem as we know it today. Nobody was worried about were kids going to get addicted on heroin. Nobody was worried about drive-by shootings. None of these things existed when drugs were legal. It is drug prohibition that has caused all of the things that we associate with drugs today.
@@ -158,7 +167,7 @@ So then, in Harry Browne's world, a 14-year-old should be able to go into a drug
 Yes, which does not mean that he will will do so, or that your children will. And if if we did not have a war on drugs, your child would be less likely to do so, and you would be able to influence him a lot more than you can today. Today, there are so many things working against your parental guidance with that child. But if this war on drugs didn't exist, and there weren't gangs that were peddling these drugs, Smith Klein doesn't go around the country trying to hook people on their drugs. Bayer doesn't go onto high school campuses and try to get kids to take aspirin. Drug companies, the legal drug companies, don't do that sort of thing. It's only when these things are illegal that we have all of this tremendous pressure on people to try to get them hooked because the rewards are so great for the people doing the hooking. The way this would have a really big effect of on crime is that we would empty the jails of all of the heroin users, all of the crack users, all of the marijuana users, and then there would be room in the jails, in the prisons, and in law enforcement resources, and in the courts for the rapists, the child molesters, the murderers, the thugs that are terrorizing people on the streets today, who are getting out on early releases, who are plea bargaining, and who are are are able to walk the streets because we have to fill up the jails with marijuana smokers and heroin users and people like that. You have to make a decision. There are not enough prisons in this country, and there isn't enough money to build enough prisons to house everybody.
 
 [00:26:51] Art Bell:  
-It's true, and I find it a profound, very profound argument, Harry. But I hear stories.I'm going to be very frank with you. From women who shoot cocaine, they describe that experience as a greater experience than that of sexual orgasm. That's a pretty strong thing. Now,
+It's true, and I find it a profound, very profound argument, Harry. But I hear stories. I'm going to be very frank with you. From women who shoot cocaine, they describe that experience as a greater experience than that of sexual orgasm. That's a pretty strong thing. Now,
 
 [00:27:14] Harry Browne:  
 I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and and it didn't ruin my life. Well,
@@ -211,11 +220,11 @@ Fair
 [00:34:13] Harry Browne:  
 Enough. But realize that this is that if I were elected, it would be an earthshaking event, and we would not be talking about business as usual as it is today. No one would have could possibly think that I had been elected because people thought I could deal better with Boris Yeltsin, or because I was going to make better speeches at the United Nations. They would know that I had been elected because the American people wanted to reduce government dramatically. So the people in Congress who would oppose this would be doing so at their own political peril. Plus, I would assume that I would bring a number of libertarians with me. Now, I know that we are not going to win Congress next year. We will have libertarians running in a majority of congressional districts, and I think this is the first time a third party has done so in this century. But I still know that we are not going to be able to win a majority in Congress. But I would think that if I won, I would take some libertarians in the Congress with me. A number of Republicans and Democrats would probably switch parties, and the rest of them would have to wonder whether they really should oppose me. Now, let's suppose that they do oppose me. It only requires one third of one house, one of the two houses, just one third in one of the two houses, to sustain any veto.
 
-[00:35:24] Unknown Speaker 4:  
-And
+[00:35:24] Art Bell:  
+Hmm.
 
 [00:35:24] Harry Browne:  
-Believe me, I would veto. I would veto as Ronald Reagan never did. I would veto as George Bush never did, and Bill Clinton never has, and and Richard Nixon never did. I would veto everything that didn't conform to the program of getting the government cut in half the first year and continue continue to whittle it down from there until we were down to it was doing nothing but what the Constitution says it's supposed to do.
+And believe me, I would veto. I would veto as Ronald Reagan never did. I would veto as George Bush never did, and Bill Clinton never has, and and Richard Nixon never did. I would veto everything that didn't conform to the program of getting the government cut in half the first year and continue continue to whittle it down from there until we were down to it was doing nothing but what the Constitution says it's supposed to do.
 
 [00:35:47] Art Bell:  
 Harry, of the presidents we've had in your lifetime, who do you favor most?
@@ -229,11 +238,11 @@ Yes, but one might argue he indeed tried. There were other circumstances that ca
 [00:36:39] Harry Browne:  
 But you know, in eight years, Congress overruled his veto only once on a budget bill, so that all of those budgets in all those years, only one of them was passed without his approval,
 
-[00:36:52] Unknown Speaker 4:  
-And
+[00:36:52] Art Bell:  
+Hmm.
 
 [00:36:52] Harry Browne:  
-There were only seven other bills, non-budget bills, that were passed without his approval. Only eight times in eight years did Congress overrule his veto, so he got what he wanted. What has been going on for much too long and is certainly going on today is a game of let's pretend. The Republicans pretend to cut, and the Democrats pretend to think that the Republicans are mean spirited, and the press pretends to worry about the widows and orphans.
+And there were only seven other bills, non-budget bills, that were passed without his approval. Only eight times in eight years did Congress overrule his veto, so he got what he wanted. What has been going on for much too long and is certainly going on today is a game of let's pretend. The Republicans pretend to cut, and the Democrats pretend to think that the Republicans are mean spirited, and the press pretends to worry about the widows and orphans.
 
 [00:37:16] Art Bell:  
 True,
@@ -304,11 +313,11 @@ We pumped what twenty billion dollars or more into the Mexican economy. It didn'
 [00:45:55] Harry Browne:  
 No, of course not. It never does. All of these programs, when they're presented, bail out the Mexican situation. Go to Bosnia, whatever it may be. It always is that there's some precise objective that we are going to accomplish, and then everything is going to be all right. And nobody ever looks back afterward and says, you know, they told us at the beginning that A, B, and C were going to happen, and not one of those things happened. Not one of those things were accomplished.
 
-[00:46:20] Unknown Speaker 5:  
-You
+[00:46:20] Art Bell:  
+Mm-hmm.
 
 [00:46:20] Harry Browne:  
-Spoke earlier about how we saved the Kuwaitis in the Middle East earlier, but the fact of the matter is that all of the buildup before that war was that Saddam Hussein was a madman and that he was a the modern day Hitler and that we had to get rid of Saddam Hussein that he was a threat to the world as long as he existed there. When the war was all over, then everybody congratulated themselves on other goals having been achieved, but not the goals that dragged us into the war in the first place, because government simply doesn't work. Whatever it is that government sets out to do, government never succeeds. All of its promises turn to ashes eventually, and whatever it is you want to see happen, whatever social problem you want to see solved, the last place you want to turn to get it fixed is government. There's got to be a better way, whatever it may be, whatever the problem may be that you want to solve.
+You spoke earlier about how we saved the Kuwaitis in the Middle East earlier, but the fact of the matter is that all of the buildup before that war was that Saddam Hussein was a madman and that he was a the modern day Hitler and that we had to get rid of Saddam Hussein that he was a threat to the world as long as he existed there. When the war was all over, then everybody congratulated themselves on other goals having been achieved, but not the goals that dragged us into the war in the first place, because government simply doesn't work. Whatever it is that government sets out to do, government never succeeds. All of its promises turn to ashes eventually, and whatever it is you want to see happen, whatever social problem you want to see solved, the last place you want to turn to get it fixed is government. There's got to be a better way, whatever it may be, whatever the problem may be that you want to solve.
 
 [00:47:10] Art Bell:  
 Well, you said yourself, Ronald Reagan aspired to reduce the size of government, and I think he tried. A lot of things got in the way. If Harry Browne became president, how could Harry do what Ronald couldn't?
@@ -329,13 +338,10 @@ Do you see it going in the right or wrong direction presently? Obviously, I gues
 It's going in two directions. On an educational level, we have won the war. The the the American people recognize that government doesn't work. All the polls show that three out of every four Americans believe that the federal government is way too big. Not just a little too big. Not just a little oversized. Not just a little bit too much waste and fraud. But way too big and needs to be reduced drastically. Every time the question is asked on that basis, the three out of four say yes. The government must be much much smaller than it is now.
 
 [00:51:44] Art Bell:  
-You're absolutely right, but nine.
-
-[00:51:46] Unknown Speaker 6:  
-But we
+You're absolutely right, but nine out-
 
 [00:51:46] Harry Browne:  
-Are losing the battle politically.
+But we are losing the battle politically.
 
 [00:51:48] Art Bell:  
 You're absolutely right, but nine out of ten incumbents are returned time and time again.
@@ -355,40 +361,46 @@ How are term limits constitutional?
 [00:52:38] Harry Browne:  
 They're not necessarily at the moment, but I think they should be added to the Constitution. I think that they are something that the founding fathers missed, and so they should be added by constitutional amendment.
 
-[00:52:47] Unknown Speaker 7:  
-Good
+[00:52:47] Art Bell:  
+Good answer.
 
 [00:52:48] Harry Browne:  
-Answer. Some people say that's anti-democratic, not to let people elect a congressman to a twentieth term. But the entire Constitution is anti-democratic. The entire Constitution is putting limits on what government can do, on what people can vote the government to do. You can't vote to to take away people's free speech according to the Constitution.
+It's, it's... Some people say that's anti-democratic, not to let people elect a congressman to a twentieth term. But the entire Constitution is anti-democratic. The entire Constitution is putting limits on what government can do, on what people can vote the government to do. You can't vote to to take away people's free speech according to the Constitution.
 
 [00:53:08] Art Bell:  
 All right. Let me do what I promised I would do before they lynch me and go to the audience. East of the Rockies, you're on the air with Harry Browne. Good morning.
 
-[00:53:17] Caller 1:  
-Hi, Harry. This is Brett. I'm from Denver. Got a good question. Got a couple questions for you. Number one, you asked. You said that you want to legalize drugs.
+[00:53:17] Caller 1 (Brett):  
+Hi, Harry. This is Brett. I'm from Denver. Got a good ques-
+
+[00:53:20] Harry Browne:  
+How do you do?
+
+[00:53:21] Caller 1 (Brett):  
+Got a couple questions for you. Number one, you asked. You said that you want to legalize drugs.
 
 [00:53:28] Harry Browne:  
 Yes, I want to end
 
-[00:53:29] Caller 1:  
+[00:53:29] Caller 1 (Brett):  
 The
 
 [00:53:29] Harry Browne:  
 Federal government's war on drugs.
 
-[00:53:31] Caller 1:  
+[00:53:31] Caller 1 (Brett):  
 Okay. Now I have a question for you. Say, my children get addicted on drugs. Now, are is the United States government ready to pay for the rehabilitation? Is it
 
 [00:53:44] Harry Browne:  
 Now? Is it now with the war on drugs?
 
-[00:53:47] Caller 1:  
+[00:53:47] Caller 1 (Brett):  
 Well, through
 
 [00:53:47] Harry Browne:  
 The
 
-[00:53:48] Caller 1:  
+[00:53:48] Caller 1 (Brett):  
 Welfare system at points.
 
 [00:53:50] Harry Browne:  
@@ -400,7 +412,7 @@ He's saying your children's addiction, if it should come, is your problem, not t
 [00:54:17] Harry Browne:  
 And that's the way it is now, and that's the way it would be if the war on drugs were repealed. It wouldn't change that in any way whatsoever. Nobody is going to protect your children from drugs except you. Nobody has an interest in it. Nobody has the same self interest in that that you do. You can't farm this out to the federal government. You can't farm it out to your schools. You can't farm it out to anybody else. But what I'd like to do is to give you the tools to be able to do this. The tools that are being taken away from you now by a terribly oppressive income tax, by regulations that that take away your earning power at work, by hidden taxes that run up the price of everything that you buy, to try to give you control over your life again, so that you have the time to work with your children and to teach them the values that you believe in, and to be able to afford to put them in a private school where they can be reinforced in those values that you want to teach them. These are the tools that you don't have now that have been taken away from you, and I want to give them back to you so that you do have a chance to protect your children.
 
-[00:55:17] Caller 1:  
+[00:55:17] Caller 1 (Brett):  
 Okay, yeah, I agree with a lot of what you're saying. Also, how far are you willing to cut back on government?
 
 [00:55:23] Harry Browne:  
@@ -451,11 +463,11 @@ Well, I don't have a ready answer for that, but it is a very intelligent questio
 [00:58:53] Art Bell:  
 Well, though, even there's some very recent news, Harry, about the 401k plan, which is a private sector kind of, mostly private sector kind of deal,
 
-[00:59:03] Unknown Speaker 7:  
-And
+[00:59:03] Harry Browne:  
+Mm-hmm.
 
 [00:59:03] Art Bell:  
-There's been all kinds of shenanigans with 401k money, and the government has been prosecuting and going after companies that have been dipping into the 401k plans with excuses like, well, we did this so we we didn't have to lay people off. Why would why would the ethics or the morality of of some sort of retirement plan in the private sector be any better and might arguably be worse than they are with Social Security?
+And there's been all kinds of shenanigans with 401k money, and the government has been prosecuting and going after companies that have been dipping into the 401k plans with excuses like, well, we did this so we we didn't have to lay people off. Why would why would the ethics or the morality of of some sort of retirement plan in the private sector be any better and might arguably be worse than they are with Social Security?
 
 [00:59:32] Harry Browne:  
 Well, how would you like to deal with a company that sold you an annuity and sent you a letter that said your money has been put in your own account that is going to be set away for your future, and then you found out that the moment that the company got its hands on your money, it turned around and gave it to somebody else? Which is exactly what the federal government does. If all the stories about the private sector were true, they couldn't be worse than what we're putting up with with Social Security.
@@ -463,11 +475,11 @@ Well, how would you like to deal with a company that sold you an annuity and sen
 [00:59:59] Art Bell:  
 Oh, oh, something is happening our connection, Harry. Well, there you have it, ladies and gentlemen.
 
-[01:00:05] Caller 1:  
+[01:00:05] Caller 1 (Brett):  
 You heard it.
 
 [01:00:07] Art Bell:  
-Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect.Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
+Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect. Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
 
 [01:00:50] Ross Mitchell:  
 You're listening to Art Bell somewhere in time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th,
@@ -481,7 +493,7 @@ Art Bell somewhere in time on Premier Radio Networks. Tonight, an encore present
 [01:02:30] Art Bell:  
 Am. Well, actually, that was kind of cool. It was possible on our end to actually hear the deterioration in the phone line and hear the disconnect tones begin to plague us in the last few moments. Then finally, a crackling, distorted end as we lost Harry Browne. But we have him back, and he will be back in just a moment. Ah, the phone company. Now we are going to Bosnia. I don't want to. Harry Browne doesn't want to, most of you don't want to. Bill Clinton wants to, Bob Dole wants to. We don't, but we're going to go. It's obvious. In fact, really, there are they've already got troops on the ground, preparing the way for many more. The real news, if you're going to get it out of Bosnia, is not going to come from the American press. I guarantee that. I guarantee it. As a matter of fact, we had to wait till earlier today to finally get a poll, and the president's position, by the way, on Bosnia is deteriorating since the speech. ABC reported that last night. But the real news is going to come from Europe. It's going to come from the BBC, it's going to come from Radio Australia, it's going to come from all around the world. And if you want the real news, you've got to have short wave. Okay, Harry Browne. Hopefully you're there.
 
-[01:04:06] Caller 1:  
+[01:04:06] Caller 1 (Brett):  
 Yes,
 
 [01:04:06] Harry Browne:  
@@ -509,19 +521,10 @@ Yes, and but but make sure that the money is there in the hands of the American 
 Okay, I recall Newt Gingrich once saying something I thought very wise. He was talking about eliminating several federal agencies, commerce, and some others, I recall.
 
 [01:06:03] Harry Browne:  
-Oh, those
+Oh, those were good old days.
 
 [01:06:04] Art Bell:  
-Were
-
-[01:06:04] Unknown Speaker 9:  
-Good
-
-[01:06:04] Harry Browne:  
-Old days.
-
-[01:06:04] Art Bell:  
-And he did say, " It's you know to cut it in half and not eliminate it is to equivalent to kind of like taking half the cancer out."
+And, and he did say, " It's you know to cut it in half and not eliminate it is to equivalent to kind of like taking half the cancer out."
 
 [01:06:15] Harry Browne:  
 Sure.
@@ -568,11 +571,11 @@ Let's go back to the core of his question. He says, if you eliminate government,
 [01:11:46] Harry Browne:  
 Well, I think the the only way that we can look at it is to take the most unregulated area of the economy today, and that's the computer industry, and what we have there is giant, cutthroat competition of all kinds of companies making computers, all kinds of companies making software, vying for your attention. People think Microsoft runs the computer business, but they really have only a fraction of the the software industry. They are in fear of Lotus. They're in fear of Novell, of WordPerfect, of all these other companies. And any time you find yourself in a position where you don't like what you're getting, this is an incentive to somebody else to to make a profit by taking this fear away from you, by satisfying whatever it is that you're not getting, by removing the fear. But what he said before was that 99% of the domestic policy is controlled by big business,
 
-[01:12:36] Unknown Speaker 10:  
-And
+[01:12:36] Art Bell:  
+Mm-hmm.
 
 [01:12:38] Harry Browne:  
-I appreciate that fear. What we have to do is to take the power out of Washington so that we don't have to be afraid that somebody else is going to control it. There will be nothing to control as long as that power exists. There, you're going to have lobbyists. The answer is not to pass laws saying lobbyists shouldn't be allowed to do this or shouldn't be allowed to do that. The answer is to take the jackpot away that these lobbyists are fighting over, and then the lobbyists will have to go find something else to do for a living because there will be no point hanging around Washington because there's no money to be doled out.
+And I appreciate that fear. What we have to do is to take the power out of Washington so that we don't have to be afraid that somebody else is going to control it. There will be nothing to control as long as that power exists. There, you're going to have lobbyists. The answer is not to pass laws saying lobbyists shouldn't be allowed to do this or shouldn't be allowed to do that. The answer is to take the jackpot away that these lobbyists are fighting over, and then the lobbyists will have to go find something else to do for a living because there will be no point hanging around Washington because there's no money to be doled out.
 
 [01:13:09] Art Bell:  
 I take it you would eliminate all antitrust legislation.
@@ -584,13 +587,13 @@ Oh yes, the antitrust laws were were created in the first place by large compani
 Are you Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
 
 [01:14:18] Harry Browne:  
-Well, you know it's funny. Everybody was afraid that Microsoft was going to control the the access to networks because they added the one feature to Windows
+Well, you know it's funny. Everybody was afraid that Microsoft was going to control the the access to networks because they added the, the one feature to Windows 95.
 
-[01:14:29] Unknown Speaker 11:  
-95\.
+[01:14:28] Art Bell:  
+That's right. Microsoft Network. Yep.
 
 [01:14:30] Harry Browne:  
-Microsoft network. Yep. And and at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
+And and at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
 
 [01:15:24] Art Bell:  
 Milk, milk, sugar. There's plenty of other examples. Oh my
@@ -601,43 +604,52 @@ Gosh, sugar! The price of sugar is way higher today than it should be because th
 [01:15:35] Art Bell:  
 All right, west of the Rockies, you're on the air with Harry Browne. Hi.
 
-[01:15:39] Caller 3:  
-Hello, Art
+[01:15:39] Caller 3 (Tom):  
+Hello, Art.
 
 [01:15:40] Art Bell:  
-Harry. Where Where are you, sir?
+Hi.
 
-[01:15:42] Caller 3:  
+[01:15:40] Caller 3 (Tom):  
+Harry?
+
+[01:15:41] Harry Browne:  
+Hello.
+
+[01:15:41] Art Bell:  
+Where, where are you, sir?
+
+[01:15:42] Caller 3 (Tom):  
 Eugene, Oregon.
 
 [01:15:43] Art Bell:  
 All right.
 
-[01:15:44] Caller 3:  
+[01:15:44] Caller 3 (Tom):  
 This is Tom, and I was one. I had two quick questions for Mr. Browne. The first one has to do with his predecessor, Mr. Maru from Alaska in 1992. He made the libertarian.
 
 [01:16:01] Harry Browne:  
 He was a libertarian candidate in
 
-[01:16:03] Caller 3:  
+[01:16:03] Caller 3 (Tom):  
 1992\. Yeah, what I was wondering was his his thinking about the FDA was to fold it up and return power to private citizens and doctors. And I was wondering whether your your ideas would mess with that.
 
 [01:16:20] Harry Browne:  
 Oh, I would definitely get rid of the FDA because of the enormous cost in human lives that occurs every year by the drugs that the FDA holds off the market. We have numerous sources available to us that we can choose ourselves who we want to be our regulators. But when the federal government does it, everybody is forced to abide by the one regulator, the FDA. We can rely on our doctors. Our doctors can rely on all kinds of sources like insurance companies, magazines, laboratories, investigators, scientists. All kinds of people are going to be offering advice as to to which drugs are safe and which aren't. And if there's ever a problem with drugs, what's going to happen is that nobody will be able to sell a drug then unless it can guarantee the safety and back it up by an insurance policy or something else. So we have nothing to fear from the free market. The free market will do everything possible to make things safe for us. We have everything in the world to fear from the FDA.
 
-[01:17:17] Caller 3:  
+[01:17:17] Caller 3 (Tom):  
 Mm-hmm. Okay, I had a one last comment. All right. That was I I like a lot with a lot of what you're saying, but the problem I have is that going to Washington, let's go ahead. If you are about a year here and assume that you you got elected, you must assume that there's going to be a great deal of resistance to some of the ideas that you're espousing, even from a conservative Republican.
 
 [01:17:47] Harry Browne:  
 Sure.
 
-[01:17:47] Caller 3:  
+[01:17:47] Caller 3 (Tom):  
 So, and you're trying to go there as Harry Browne, not Mr. Smith, professional politician. And do you really think you can accomplish a lot of what you're talking about within only four years.
 
 [01:18:02] Art Bell:  
 All right, good question.
 
-[01:18:03] Caller 3:  
+[01:18:03] Caller 3 (Tom):  
 Well,
 
 [01:18:04] Harry Browne:  
@@ -650,7 +662,7 @@ All right, Harry. Here's something to run into. You say you would sell off a lot
 Majority
 
 [01:19:26] Art Bell:  
-Possessed by the U.S. government.If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
+Possessed by the U.S. government. If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
 
 [01:19:52] Harry Browne:  
 Yes, of course. The the problem with the environment is that so much of the degradation is taking place on government land. The timber rights, the problems exist when you lease out timberland that is owned by the government. Then the people who are cutting the land, cutting the the trees down, have no interest in the future of that land because they don't own it. The strip mining almost always takes place on government property that's being leased to the miners because the miners have no interest in the future of that land. If it were privately owned, then they would care not only about what they get out of it this year, but what the land is going to be worth next year and five years from now and ten years. Well,
@@ -661,11 +673,11 @@ I wish I believed that were true, but if you're a miner in an individual situati
 [01:20:52] Harry Browne:  
 Well, I'm not talking about an emotional or psychological attachment. I'm talking about a profit-making attachment, a financial attachment that property has value if it isn't despoiled and when they are finished with it, if they have handled it properly, it can be sold and used for other purposes. But if they ruin it, then they lose a great deal of the value that they could have in the land the first place. And when they buy the land, they have to pay for that land based on what the value could be in the future. And if they despoil that value, then they're going to lose money on it when they try to sell it. the The simple question is, which has more litter per square feet, your front lawn or your local park?
 
-[01:21:31] Unknown Speaker 12:  
-The
+[01:21:31] Art Bell:  
+Hmm.
 
 [01:21:31] Harry Browne:  
-Local park is owned by the government and people walk in there and drop anything they want on the property because they don't care. But you certainly make sure that the front yard of your property is not littered. And of course, which is more likely to have a drug deal in it, obviously. The local park that's owned by the government, or somebody who owns the property and has an interest in making sure that it's policed properly.
+The local park is owned by the government and people walk in there and drop anything they want on the property because they don't care. But you certainly make sure that the front yard of your property is not littered. And of course, which is more likely to have a drug deal in it, obviously. The local park that's owned by the government, or somebody who owns the property and has an interest in making sure that it's policed properly.
 
 [01:21:53] Art Bell:  
 That's a really good answer, Harry. We're at the top of the hour, and I am prepared to offer you one more hour if you have the Constitution for it.
@@ -703,11 +715,11 @@ So on. Sure, it is true.
 [01:25:07] Harry Browne:  
 And so, new currency with things like metal strips in it are necessary. Now, what may be done on top of that? If the metal strip may eventually carry information in it as to where the dollar has been
 
-[01:25:23] Unknown Speaker 13:  
-And something like
+[01:25:23] Art Bell:  
+Mm-hmm.
 
 [01:25:23] Harry Browne:  
-That, I can't really say. I wouldn't know. All I can tell you is, elect me president, and I'll see to to it that your money does not have any secret things inside of it. I don't know what else to say. All right.
+And something like that, I can't really say. I wouldn't know. All I can tell you is, elect me president, and I'll see to to it that your money does not have any secret things inside of it. I don't know what else to say. All right.
 
 [01:25:37] Art Bell:  
 Here is kind of an interesting fact from Bill in Seattle. Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much reign he thinks industry should have. Many of the rags over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of two cents an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?
@@ -733,11 +745,11 @@ All right, I have not really asked this directly of you yet. There are three oth
 [01:29:08] Harry Browne:  
 Well, I'm the only one who is actively campaigning to any extent. I've already visited 32 states in my campaign over the last 15 months, we've already raised a half a million dollars, and we are now at the threshold where we're going ready to go public with the publication of my book, Why Government Doesn't Work. We now will have a full-scale national campaign. I'll be on television and radio, and none of the other candidates are conducting that kind of a campaign. And I've been to state conventions all over the country and amassed a tremendous amount of support. I really don't think that there is going to be much of a battle for the nomination. Just this morning, the treasurer of our campaign notified me that we have already qualified for matching funds,
 
-[01:29:52] Unknown Speaker 14:  
-And
+[01:29:52] Art Bell:  
+Mm-hmm.
 
 [01:29:52] Harry Browne:  
-No libertarian candidate in the history of the party has ever qualified for matching funds before. We are not going to accept them, but we are going to make the most of them. If it were possible to receive it in one check and hold it up on television and burn it, that's exactly what I would do to make the point that libertarians do not believe in taking other people's money away from them, even for such a good cause as getting me elected president.
+And no libertarian candidate in the history of the party has ever qualified for matching funds before. We are not going to accept them, but we are going to make the most of them. If it were possible to receive it in one check and hold it up on television and burn it, that's exactly what I would do to make the point that libertarians do not believe in taking other people's money away from them, even for such a good cause as getting me elected president.
 
 [01:30:14] Art Bell:  
 You will not accept matching funds.
@@ -755,13 +767,10 @@ No, it was supposed to be a convention to decide whether they needed a third par
 Right.
 
 [01:31:50] Harry Browne:  
-And so they invited people from the two old parties to come, but they did not invite anybody from any third party to get their perspective on it. And so I was not invited. It was funny that when it was all over, he said, " Well, the Republicans sound so good; we don't need a third party." And then a month later, he said, " We're going to start a third party." And then they qualified to be on the ballot in California. And as soon as they had qualified to be on the ballot, he said, " Well, I hope we don't need this because if the Republicans do what they say they're going to do, then we'll call off our third-party
+And so they invited people from the two old parties to come, but they did not invite anybody from any third party to get their perspective on it. And so I was not invited. It was funny that when it was all over, he said, " Well, the Republicans sound so good; we don't need a third party." And then a month later, he said, " We're going to start a third party." And then they qualified to be on the ballot in California. And as soon as they had qualified to be on the ballot, he said, " Well, I hope we don't need this because if the Republicans do what they say they're going to do, then we'll call off our third-party effort."
 
-[01:32:20] Unknown Speaker 15:  
-effort." Yeah,
-
-[01:32:21] Art Bell:  
-It's vintage Ross Perot.
+[01:32:20] Art Bell:  
+Yeah, it's vintage Ross Perot.
 
 [01:32:23] Harry Browne:  
 So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all fifty states. I have no doubt that the Libertarian Party will be on the ballot in all fifty states, as we were in nineteen ninety-two. We are running a first-class campaign.
@@ -811,7 +820,7 @@ And for Mister Browne, you realize, of course, that you have an army of accounta
 [01:33:56] Harry Browne:  
 True. You know that's interesting. I don't want to interrupt you and take away your question, and we will certainly get to it. But you make a very interesting point. The funny thing is that I would expect exactly that to be true, and yet I have not met a tax accountant or tax attorney yet who hasn't said, " I'm with you 100. I will find something else to do if you can get rid of the income tax because they have to pay the income tax too."
 
-[01:34:21] Unknown Speaker 16:  
+[01:34:21] Art Bell:  
 Yep.
 
 [01:34:22] Caller 4:  
@@ -824,22 +833,16 @@ Oh, but in there, but what they take home, they have to pay tax on, and they wou
 Well, again, they don't pay it; they pass it on. It's hidden in the price of their service, just like anything you buy in America. It's getting to the point where if you can't eat it, it's not made here. And the idea of most people, if they really understood the income tax and how it works and how it's passed on, and how it ends up hidden in the prices of any given product or service, you'd find that if the income tax were eliminated, the prices of products that were made in America would fall fifty to sixty
 
 [01:35:00] Harry Browne:  
-Percent, real easily. And so would the foreign products, because that would be the only way they could compete
+Percent, real easily. And so would the foreign products, because that would be the only way they could compete then.
 
-[01:35:04] Unknown Speaker 17:  
-Then.
-
-[01:35:05] Art Bell:  
-Fascinating. So the price of products would take a real nosedive, along with the price of foreign products.
+[01:35:04] Art Bell:  
+Hmm. Fascinating. So the price of products would take a real nosedive, along with the price of foreign products.
 
 [01:35:14] Harry Browne:  
-Yes, for a lot of for a lot of reasons. First of all, but
-
-[01:35:17] Unknown Speaker 18:  
-Harry, but
+Yes, for a lot of, for a lot of reasons. First of all, first of all, [unclear]-
 
 [01:35:17] Art Bell:  
-Harry, you said the only way that you would raise money is with tariffs.
+But, but, but, but Harry, but Harry, you said the only way that you would raise money is with tariffs.
 
 [01:35:23] Harry Browne:  
 Right, but I'm talking about the existing tariffs and excises that that exist now raise about 150 billion dollars a year. So eventually we would even lower those, but to begin with we would leave them just as they are. But eventually that that would after the first year that would be the sole source of income for the government, except from for the proceeds from the asset sales, which would serve to to fill in the budget a little. The first couple of years, this is laid out. It's a little difficult to explain without my hands waving around. But if you get hold of my book, it's laid out very carefully, and you can study it and decide whether you think this makes sense. I think it makes eminent sense.
@@ -874,11 +877,11 @@ That's a good point, and I really should have followed up on that myself, Harry.
 [01:38:45] Harry Browne:  
 Well, I can't guarantee you a world completely at peace, but I can guarantee you in America that will be much more at peace than the America we have today. For one thing, part of the reason we fear terrorists is because our government is messing around in all kinds of private disputes around the world,
 
-[01:39:01] Unknown Speaker 19:  
-And
+[01:39:01] Art Bell:  
+Hmm.
 
 [01:39:02] Harry Browne:  
-Getting people mad at us. The World Trade Center was bombed up by bombed by people who were upset with our foreign policy in the Middle East. America shouldn't have a foreign policy in the Middle East. We shouldn't be arming Israel Israel's enemies. Because we arm Israel's enemies, we have to arm Israel. Because we get on one side, then necessarily that side gets build up, and we find ourselves on the other side. We have armed over a hundred countries in the world since the end of the Second World War. Over a hundred countries have received arms from the United States government. It's true. It's unbelievable.
+And getting people mad at us. The World Trade Center was bombed up by bombed by people who were upset with our foreign policy in the Middle East. America shouldn't have a foreign policy in the Middle East. We shouldn't be arming Israel Israel's enemies. Because we arm Israel's enemies, we have to arm Israel. Because we get on one side, then necessarily that side gets build up, and we find ourselves on the other side. We have armed over a hundred countries in the world since the end of the Second World War. Over a hundred countries have received arms from the United States government. It's true. It's unbelievable.
 
 [01:39:36] Art Bell:  
 It is true. All right. What about this scenario? We withdraw, in essence, from all foreign adventure. Islamic extremism, which does not need a specific reason to dislike our existence, begins to build and spread throughout the world. Does Harry Browne's government do anything to prevent that, stop it, slow it, or just ignore it until it gets to Toledo or something?
@@ -913,11 +916,11 @@ Yes,
 [01:44:45] Harry Browne:  
 The two you mentioned before, and they are very fine libertarians. And I doubt that we have a great deal of disagreement between us about philosophy or what the government should do or whether or not government works. The difference would be in who is going to campaign aggressively and who is going to to carry the Libertarian Party to victory?
 
-[01:45:04] Unknown Speaker 19:  
-And
+[01:45:04] Art Bell:  
+Mm-hmm.
 
 [01:45:04] Harry Browne:  
-I'm doing it because I don't see that anybody else can do it. But the Libertarian Party, fortunately, is full of a great many people who are articulate and who understand the nature of government and the nature of human freedom and what it can do.
+And I'm doing it because I don't see that anybody else can do it. But the Libertarian Party, fortunately, is full of a great many people who are articulate and who understand the nature of government and the nature of human freedom and what it can do.
 
 [01:45:20] Art Bell:  
 All right. Do you remember the movie Network?
@@ -940,13 +943,13 @@ Tampering with the basic forces of politics. I'm trying to restore the basic for
 [01:46:16] Art Bell:  
 Good, good line, good line, Harry. West of the Rockies, you're on the air with Harry Browne. Hello.
 
-[01:46:21] Caller 6:  
+[01:46:21] Caller 6 (Sean):  
 Ah, yes, this is Sean in Sacramento.
 
 [01:46:23] Art Bell:  
 Hi, Sean.
 
-[01:46:24] Caller 6:  
+[01:46:24] Caller 6 (Sean):  
 Quick questions. As far as selling off government assets, would foreign investors be allowed to buy some of that stuff?
 
 [01:46:33] Harry Browne:  
@@ -1027,19 +1030,19 @@ No, because I don't believe that people elect presidents to to be their how shou
 [01:51:52] Art Bell:  
 All right. At least you seem very, very true to your your values. First time caller line, you're on the air with Harry Browne. Hello.
 
-[01:52:00] Caller 8:  
+[01:52:00] Caller 8 (Rock):  
 Hello. This is Rock from San Diego.
 
 [01:52:02] Art Bell:  
 Yes, sir.
 
-[01:52:04] Caller 8:  
+[01:52:04] Caller 8 (Rock):  
 You mentioned something earlier, Mr. Browne, about the leaping over the canyon.
 
-[01:52:08] Unknown Speaker 21:  
+[01:52:08] Harry Browne:  
 Mm-hmm.
 
-[01:52:10] Caller 8:  
+[01:52:10] Caller 8 (Rock):  
 Partly, I follow what you're talking about, but in the time it takes for the stability to come back in, with all the people being let off from their jobs, the government, such, how do you get past that turmoil?
 
 [01:52:25] Harry Browne:  
@@ -1057,11 +1060,11 @@ Yes, but with reason. With reason. Why? We've got the AM band, the FM band, and 
 [01:55:25] Harry Browne:  
 Well, if I were going to start a radio station, I wouldn't want to start it on a frequency that somebody else already had because nobody would be able to hear me. It wouldn't be in my interest. I wouldn't be able to sell any advertising. I wouldn't be able to accomplish anything. So obviously, I would want a frequency that wasn't in use now. But the point I'm trying to make is that there are millions of frequencies available that the FCC will not allow anybody to use. It doles them out, opens up a few more every year. It opens up some more for cellular phones, then it opens up
 
-[01:55:57] Unknown Speaker 4:  
-Some
+[01:55:57] Art Bell:  
+It's true.
 
 [01:55:57] Harry Browne:  
-More for other technologies and so on. There is no shortage of frequencies. There is no need for two people to be using the same frequency, except for the fact that the FCC has limited it and made these frequencies very, very expensive as a result. This is a typical example of government crippling people and then coming along with a crutch and saying, " Gee, without me, you wouldn't have a crutch. You wouldn't be able to walk." This is what happens over and over and over again in one area after another.
+Some more for other technologies and so on. There is no shortage of frequencies. There is no need for two people to be using the same frequency, except for the fact that the FCC has limited it and made these frequencies very, very expensive as a result. This is a typical example of government crippling people and then coming along with a crutch and saying, " Gee, without me, you wouldn't have a crutch. You wouldn't be able to walk." This is what happens over and over and over again in one area after another.
 
 [01:56:26] Art Bell:  
 All right, I get the idea. East of the Rockies, you're on the air with Harry Browne. Hi.
@@ -1111,47 +1114,47 @@ I don't remember that. It's been several years since I flew on it, and I don't r
 [02:02:07] Art Bell:  
 Oh, indeed. East of the Rockies. Maybe we have time for one more with Harry Browne. Where are you calling from, please?
 
-[02:02:13] Unknown Speaker 22:  
+[02:02:13] Caller 10 (Socialist):  
 Good morning, Mr. Bell. This is socialist from Kansas.
 
 [02:02:17] Art Bell:  
 Oh boy! All right,
 
-[02:02:18] Unknown Speaker 23:  
-Fitting
-
-[02:02:19] Harry Browne:  
-Conclusion to our night.
+[02:02:18] Harry Browne:  
+Fit- fitting conclusion to our night.
 
 [02:02:20] Art Bell:  
 Yeah, that's right. All right, Mr. Socialist, do it quick.
 
-[02:02:23] Unknown Speaker 22:  
-Oh, this guy is all wet. Everything he says, you know, he says he isn't a politician. He sure does blow wind like a politician. And not on-he didn't say he could end death, but my God, he's going to promise us no taxes. You know, this guy. No, I didn't promise you no
+[02:02:23] Caller 10 (Socialist):  
+Oh, this guy is all wet. Everything he says, you know, he says he isn't a politician. He sure does blow wind like a politician. And not on-he didn't say he could end death, but my God, he's going to promise us no taxes. You know, this guy.
 
-[02:02:38] Harry Browne:  
-Taxes. Let's let's at least get the record
+[02:02:37] Harry Browne:  
+No, I didn't promise you no taxes. Let's, let's at least get the record straight.
 
-[02:02:40] Unknown Speaker 22:  
-Straight. He's had too much time on his hands. He's he's got his podium set up, and this lame talk on each of these subjects-anti-government.
+[02:02:40] Caller 10 (Socialist):  
+He's had too much time on his hands. He's he's got his podium set up, and this lame talk on each of these subjects-anti-government.
 
 [02:02:52] Art Bell:  
 It would end everything as you know it, wouldn't it?
 
-[02:02:54] Unknown Speaker 22:  
-If you,
+[02:02:54] Caller 10 (Socialist):  
+If you, if you-
 
-[02:02:55] Art Bell:  
-If you would end your
+[02:02:55] Harry Browne:  
+It would end your workers' paradise, which you've had for the last sixty years in this country.
 
-[02:02:57] Harry Browne:  
-Workers' paradise, which you've had for the last sixty years in this country.
+[02:03:00] Caller 10 (Socialist):  
+Government stopped communism. It stopped fascism. It ended extreme poverty. It's protected our old people. It's saved our farms. It's stopped soil erosion.
 
-[02:03:00] Unknown Speaker 22:  
-Government stopped communism. It stopped fascism. It ended extreme poverty. It's protected our old people. It's saved our farms. It's stopped soil erosion. All right. Well, I can go on and on and
+[02:03:13] Art Bell:  
+All right. Well, look-
+
+[02:03:13] Caller 10 (Socialist):  
+I can go on and on and on.
 
 [02:03:15] Art Bell:  
-On. I'm sure you could if you had the time, but you don't, Harry. That would have been fun had we had more time. It has been a blast. I wish you all the luck in the world. All right, that'll have to do it, Harry Browne. What a pleasure.
+I'm sure you could if you had the time, but you don't, Harry. That would have been fun had we had more time. It has been a blast. I wish you all the luck in the world. All right, that'll have to do it, Harry Browne. What a pleasure.
 
 [02:03:28] Harry Browne:  
 Thank you very very much.
@@ -1176,374 +1179,320 @@ Comes Open Line Talk Radio for the remainder of the program. Good morning, every
 
 The lead story in the Reuters this hour is about Bob Dole, and the headline is Dole backs Bosnia mission. Senate Republican leader Bob Dole has given the Clinton administration Bosnia peace mission a big boost by announcing his support for the planned deployment of twenty thousand U.S. troops. In a speech on, you know, I said this the other day, Bob Dole was going to do this, and somebody called up, no, faxed me and said I'm never going to listen to you again.
 
-[02:06:37] Unknown Speaker 24:  
-Your
-
 [02:06:37] Art Bell:  
-Attacks, your attacks on the Republicans, your attacks on Bob Dole. He's not supporting Bosnia. How can you lie like that? Said the facter. Anyway, to go on, in a speech on the Senate floor, the GOP presidential candidate said he was drafting a resolution of support for the Bosnian mission, hoped it would pass Congress late next week or early the week after. Clinton has said he would send a U.S. contingent with or without congressional support. So, I guess whoever it was who said he wouldn't listen to me anymore because I said Doell was going to support Bosnia, is probably gone and will not hear me saying, you see, that's all right. Our president, meanwhile, in Ireland, where he got the hero's welcome, crowds enthusiastic, like he never sees here. The British still control Northern Ireland, of course, but peace is broken out there. Saturday, the president the president will leave Ireland in all that adoration, which I guess he needs, and he will go to Germany, where he'll talk with the first troops that are going to hit the ground in Bosnia. Baby, it's going to happen. Defense Secretary Perry yesterday said 20,000 U.S. troops will be in place by February. Six months of peacekeeping, six months to get out. Cost to us U.S. dot two billion dollars. Finally, we get a poll on ABC, and the president's speech speech has caused an erosion. Fifty-eight percent of the people now oppose our going to Bosnia, and the speech actually caused an erosion in support. So, go figure. I've got kind of an interesting, eclectic sort of story here. Several of them actually that I want you to hear. You remember the story we did the other night on the magnetic variations that shocked so much people? But I'll tell you why. I've got a Trans World Airlines newspaper article here that confirms runway two two zero is two twenty or two two zero is no more. It has fallen victim to magnetic variation. The designation for Portland International Airport's crosswind runway two two zero has changed to three two one, because each year the magnetic variation between true north and magnetic north shifts a tenth of a degree to the west. Why is it happening? Blame it on the Earth. It just keeps rotating. It's up to the FAA to keep track of such things. So there you have it. There actually has been a shift.So, maybe not as much as some read, but the people that called weren't that far off base. That really did occur. So there you are. And from Peggy down in San Antonio, Texas, Art, I missed the network TV news tonight, but I did listen to network radio news, and I heard nothing of an emergency in Nicaragua. That is until I watched Russian TV news on C-SPAN. There were the pictures, scary ones, of a humongous erupting volcano in that country, meaning Nicaragua. Have you heard of it? Yes, Peggy, I have and reported on it here. I'm telling you, you have got to, you've really got to listen to media outside this country to really know what's going on. That's why I keep trying to push people toward shortwave radio. Dear Art, did you watch Apollo 13 this morning? What did you think? By the way, I think the music during the first four minutes of the closing credits would be a great piece of bumper music. Do you agree? Well, yes. You bet your bippy! I watched, got off the air yesterday and watched Apollo 13, and it awed me. God, that
-
-[02:11:10] Unknown Speaker 7:  
-Was
+Your attacks, your attacks on the Republicans, your attacks on Bob Dole. He's not supporting Bosnia. How can you lie like that? Said the facter. Anyway, to go on, in a speech on the Senate floor, the GOP presidential candidate said he was drafting a resolution of support for the Bosnian mission, hoped it would pass Congress late next week or early the week after. Clinton has said he would send a U.S. contingent with or without congressional support. So, I guess whoever it was who said he wouldn't listen to me anymore because I said Doell was going to support Bosnia, is probably gone and will not hear me saying, you see, that's all right. Our president, meanwhile, in Ireland, where he got the hero's welcome, crowds enthusiastic, like he never sees here. The British still control Northern Ireland, of course, but peace is broken out there. Saturday, the president the president will leave Ireland in all that adoration, which I guess he needs, and he will go to Germany, where he'll talk with the first troops that are going to hit the ground in Bosnia. Baby, it's going to happen. Defense Secretary Perry yesterday said 20,000 U.S. troops will be in place by February. Six months of peacekeeping, six months to get out. Cost to us U.S. dot two billion dollars. Finally, we get a poll on ABC, and the president's speech speech has caused an erosion. Fifty-eight percent of the people now oppose our going to Bosnia, and the speech actually caused an erosion in support. So, go figure. I've got kind of an interesting, eclectic sort of story here. Several of them actually that I want you to hear. You remember the story we did the other night on the magnetic variations that shocked so much people? But I'll tell you why. I've got a Trans World Airlines newspaper article here that confirms runway two two zero is two twenty or two two zero is no more. It has fallen victim to magnetic variation. The designation for Portland International Airport's crosswind runway two two zero has changed to three two one, because each year the magnetic variation between true north and magnetic north shifts a tenth of a degree to the west. Why is it happening? Blame it on the Earth. It just keeps rotating. It's up to the FAA to keep track of such things. So there you have it. There actually has been a shift. So, maybe not as much as some read, but the people that called weren't that far off base. That really did occur. So there you are. And from Peggy down in San Antonio, Texas, Art, I missed the network TV news tonight, but I did listen to network radio news, and I heard nothing of an emergency in Nicaragua. That is until I watched Russian TV news on C-SPAN. There were the pictures, scary ones, of a humongous erupting volcano in that country, meaning Nicaragua. Have you heard of it? Yes, Peggy, I have and reported on it here. I'm telling you, you have got to, you've really got to listen to media outside this country to really know what's going on. That's why I keep trying to push people toward shortwave radio. Dear Art, did you watch Apollo 13 this morning? What did you think? By the way, I think the music during the first four minutes of the closing credits would be a great piece of bumper music. Do you agree? Well, yes. You bet your bippy! I watched, got off the air yesterday and watched Apollo 13, and it awed me.
 
 [02:11:10] Art Bell:  
-A good
+God, that was a good movie. Ooh, that was a good movie. Excellent movie, very well done. Now I've got a couple of other stories here, but I think I'm going to hold them so that we might begin two-way talk radio. What do you say? The rest of the night is all yours. First time caller line, you're on the air. Hello.
 
-[02:11:10] Unknown Speaker 7:  
-Movie. Ooh, that was a good
-
-[02:11:10] Art Bell:  
-Movie. Excellent movie, very well done. Now I've got a couple of other stories here, but I think I'm going to hold them so that we might begin two-way talk radio. What do you say? The rest of the night is all yours. First time caller line, you're on the air. Hello.
-
-[02:11:39] Caller 10:  
+[02:11:39] Caller 11 (Steve):  
 Hi Art.
 
-[02:11:40] Unknown Speaker 25:  
+[02:11:40] Art Bell:  
 Hi.
 
-[02:11:41] Caller 10:  
+[02:11:41] Caller 11 (Steve):  
 This is Steve from Albany, Oregon.
 
 [02:11:43] Art Bell:  
 Yes, Steve.
 
-[02:11:46] Caller 10:  
+[02:11:46] Caller 11 (Steve):  
 KP and W.
 
 [02:11:47] Art Bell:  
 Yes, sir.
 
-[02:11:48] Caller 10:  
+[02:11:48] Caller 11 (Steve):  
 Yeah.
 
 [02:11:49] Art Bell:  
 Are you just regular Steve or a Steve?
 
-[02:11:54] Caller 10:  
+[02:11:54] Caller 11 (Steve):  
 I'm just a Steve.
 
 [02:11:56] Art Bell:  
 I've
 
-[02:11:57] Caller 10:  
+[02:11:57] Caller 11 (Steve):  
 Been listening to you for a few years now, and finally got through. And I was-I just heard that caller from California that was talking about evolution.
 
 [02:12:09] Art Bell:  
 Oh yes.
 
-[02:12:10] Caller 10:  
+[02:12:10] Caller 11 (Steve):  
 And that's exactly what I. One of the reasons why I was wanting to call you too. But anyways, I just want to first say that I agree with you on pretty much 99.9 percent of all your views, and the same thing with this libertarian business. I pretty much-I would consider myself between a conservative
 
 [02:12:34] Art Bell:  
 And a
 
-[02:12:34] Caller 10:  
+[02:12:34] Caller 11 (Steve):  
 Libertarian.
 
 [02:12:36] Art Bell:  
 So would I.
 
-[02:12:37] Caller 10:  
+[02:12:37] Caller 11 (Steve):  
 And
 
 [02:12:37] Art Bell:  
 Anyways, about where I am, and then I've got an odd, eclectic mix of political views. and some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
 
-[02:13:00] Caller 10:  
+[02:13:00] Caller 11 (Steve):  
 Yeah, I I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.
 
 [02:13:09] Art Bell:  
 But I wanted the audience to get a good, fair rendition of what it is Mr. Browne has to say. He is arguably one of the better spokesmen for libertarianism, and he delivered the real thing. So the audience got the real thing. Now, if I'd have sat here as a lot of talk show hosts do, and just beating the guy to death over each issue, the audience in the end would not have heard a good rendition of that philosophy, that ideology, and that's why I don't do that.
 
-[02:13:43] Caller 10:  
+[02:13:43] Caller 11 (Steve):  
 I know, and I'm really glad about that too. That's that's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
 
 [02:14:07] Art Bell:  
 You mean he got religion?
 
-[02:14:09] Caller 10:  
-Pardon
-
-[02:14:09] Unknown Speaker 26:  
-Me.
+[02:14:09] Caller 11 (Steve):  
+Pardon me?
 
 [02:14:09] Art Bell:  
 You mean he got religion?
 
-[02:14:11] Caller 10:  
+[02:14:11] Caller 11 (Steve):  
 He he just accepted the Lord as his Savior.
 
 [02:14:15] Art Bell:  
 Yeah, that's what I just said. All right, thank you very much for the call, and that that is fine. I stand back as I told the caller who called. He was very sincere, very passionate, and I tell this man who obviously was in line with his thinking that I do not find difficulty believing, and I do believe that both are involved. In other words, evolution is a process, and who are we to say it is exclusive of the hand of God?
 
-[02:14:52] Unknown Speaker 7:  
-Who's
-
 [02:14:52] Art Bell:  
-To say it cannot be both? In how many years? What is one second or one year, or one light year to God. I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know. Wildcard line, you're on the air. Good morning.
+Hmm? Who's to say it cannot be both? In how many years? What is one second or one year, or one light year to God. I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know. Wildcard line, you're on the air. Good morning.
 
-[02:15:26] Caller 11:  
-How doin',
+[02:15:26] Caller 12 (Phil):  
+How doin', Art?
 
 [02:15:27] Art Bell:  
-Art? Okay.
+Okay.
 
-[02:15:28] Caller 11:  
+[02:15:28] Caller 12 (Phil):  
 All right. This is Phil from Yakima, K U T I.
 
 [02:15:30] Art Bell:  
 Yes, sir.
 
-[02:15:31] Caller 11:  
+[02:15:31] Caller 12 (Phil):  
 Ah, listen to your guest tonight.
 
 [02:15:34] Art Bell:  
 Didn't
 
-[02:15:35] Caller 11:  
+[02:15:35] Caller 12 (Phil):  
 Have too much use for his politics.
 
 [02:15:37] Art Bell:  
 No.
 
-[02:15:38] Caller 11:  
+[02:15:38] Caller 12 (Phil):  
 I was going to ask you a question about him. Was he proposing that we take the power from the federal government and give it back to the states.
 
 [02:15:50] Art Bell:  
 He was proposing, ah, generally yes, that the power be taken from the federal government. Period.
 
-[02:15:59] Caller 11:  
+[02:15:59] Caller 12 (Phil):  
 Well, I'd like to give you a little personal story of mine. I'm currently disabled at a very young age because of an accident that happened at work by a corporation who was basically ignoring safety regulations to cut corners to make more money.
 
-[02:16:20] Unknown Speaker 27:  
-Yeah.
+[02:16:20] Art Bell:  
+Yeah. Okay.
 
-[02:16:20] Caller 11:  
-Okay. If it wasn't for the federal government, in my case, I'd basically be out on the street. In our state, the regulations and laws dictate that an employee cannot sue an employer if injured on the job.
+[02:16:20] Caller 12 (Phil):  
+If it wasn't for the federal government, in my case, I'd basically be out on the street. In our state, the regulations and laws dictate that an employee cannot sue an employer if injured on the job.
 
 [02:16:39] Art Bell:  
 Right.
 
-[02:16:39] Caller 11:  
+[02:16:39] Caller 12 (Phil):  
 And if it wasn't for the Social Security Administration stepping in and basically allotting me disability income, which is not that much, I'd be in major trouble. And I just like to hear your thoughts on that. I mean.
 
 [02:16:57] Art Bell:  
-All right, then listen. you'll have my thoughts on that. I think Mr. Browne would say that there would be a private sector way of handling what has happened to you,But frankly, I, to some degree, I really do agree with you, and disagree with Mr. Browne. Because I allow a guest to get his message out, should not ever mean to you that I automatically agree with him. It is my style of interviewing. I don't bring people here on the radio to break them into little pieces and pin them on the wall and make them sweat and put a light in their eyes. I let them say what they want to say. So, in answer to your question, I am not a libertarian. East of the Rockies, you're on the air. Top of the morning.
+All right, then listen. you'll have my thoughts on that. I think Mr. Browne would say that there would be a private sector way of handling what has happened to you, But frankly, I, to some degree, I really do agree with you, and disagree with Mr. Browne. Because I allow a guest to get his message out, should not ever mean to you that I automatically agree with him. It is my style of interviewing. I don't bring people here on the radio to break them into little pieces and pin them on the wall and make them sweat and put a light in their eyes. I let them say what they want to say. So, in answer to your question, I am not a libertarian. East of the Rockies, you're on the air. Top of the morning.
 
-[02:17:52] Caller 12:  
+[02:17:52] Caller 13:  
 Yes, Mr. Bell.
 
 [02:17:53] Art Bell:  
 Yes.
 
-[02:17:54] Caller 12:  
+[02:17:54] Caller 13:  
 About your guest, Mr. Browne.
 
 [02:17:56] Art Bell:  
 Harry Browne.
 
-[02:17:56] Caller 12:  
+[02:17:56] Caller 13:  
 Yeah, I thought he was very interesting. Now, mentioned something earlier about Nicaragua.
 
 [02:18:06] Art Bell:  
 Oh yes, well he did. He he mentioned many foreign adventurous things that we have done. Nicaragua was one of them.
 
-[02:18:13] Caller 12:  
+[02:18:13] Caller 13:  
 Okay, but we was not. We was only involved in like covert operations. The United States never sent ground troops there. Do we? We didn't have no actual war in Nicaragua.
 
 [02:18:26] Art Bell:  
 Well, that's pretty much true. We had a lot of CIA types down there.
 
-[02:18:31] Unknown Speaker 28:  
-That's
-
-[02:18:31] Caller 12:  
-It. But no, no, no fighting there. I would never compare it in a million years to ten years of of fighting communism in Southeast Asia.
+[02:18:31] Caller 13:  
+That's it. But no, no, no fighting there. I would never compare it in a million years to ten years of of fighting communism in Southeast Asia.
 
 [02:18:39] Art Bell:  
 How do you feel about Mr. Dole going along with the president on what we're about doing Bosnia?
 
-[02:18:45] Caller 12:  
+[02:18:45] Caller 13:  
 Well, he's compromising. He's he's a lot of the Republicans you see are very liberal. They they pretend to be conservative, but they hit out always at the Democrat conservatives. But way back, like even in the ' 60s, you had very powerful liberal Republicans like Mr. Rockefeller and Jacob Javits, and look at Earl Warren
 
 [02:19:08] Art Bell:  
 As a
 
-[02:19:08] Caller 12:  
+[02:19:08] Caller 13:  
 Supreme Court.
 
 [02:19:09] Art Bell:  
 Well, you know, I I've got to say this. Maybe Bob Dole, you know, really believes that this should be done, and so I guess I will just say he has missed an incredible political opportunity. If he wanted to beat President Clinton, he could have taken this and run with it, and so maybe this is what he believes, and it is very revealing of what he believes, and it really does make Mr. Browne's argument. There's damn little difference.
 
-[02:19:38] Caller 12:  
+[02:19:38] Caller 13:  
 It's going to start World War III, maybe. God forbid! I hope it doesn't. But getting back to Nicaragua, you can never compare Nicaragua to the Iraq War either. That was an
 
 [02:19:47] Art Bell:  
 Right. I
 
-[02:19:48] Caller 12:  
+[02:19:48] Caller 13:  
 No. I all-out war where they bombed Baghdad. Yes. American boys died, and hundreds of thousands of Iraqi died. That's what should I call the big wars that they have? Is always Europe or Asia?
 
 [02:20:00] Art Bell:  
 All right, all right. Thank you. I no. I look. I agree with you. They are not the same. However, it was an official U.S. government commitment to a foreign adventure, even though it although they they did toy with the idea of American troops in Nicaragua, believe me, they had plans, they had maps, they were ready. But the point Mr. Browne was trying to make was whether it was Nicaragua, or Iraq, or Panama, or Somalia, or any of the other adventures. At whatever level, we ought not be involved. Now I'm not saying that's my view. I'm saying that was his view. So whether it was covertly or overtly, I think he was trying to make the point that these foreign adventures cause more trouble than they cure. West of the Rockies, you're on the air.
 
-[02:20:55] Caller 13:  
+[02:20:55] Caller 14:  
 Hi, George. You finally answer the phone before it ran out of time. Let me get this thing turned off here.
 
 [02:21:01] Art Bell:  
 Turned off. Yes, get that turned
 
-[02:21:03] Caller 13:  
+[02:21:03] Caller 14:  
 Off. Oh man, long time. I've I've tried the first time caller line one night and I I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
 
 [02:21:13] Art Bell:  
 You did. Where are you?
 
-[02:21:14] Caller 13:  
+[02:21:14] Caller 14:  
 I'm in California, Contra Costa County. Yes, sir. And I just wanted to talk about the Libertarian for a moment, but first let me ask you, how long since you've heard Pat Buchanan on radio answering questions on TV or radio?
 
 [02:21:30] Art Bell:  
 Mmm. I've seen him on some interview shows. I interviewed him here about
 
-[02:21:38] Unknown Speaker 29:  
-A
-
-[02:21:38] Caller 13:  
-Year ago.
+[02:21:38] Caller 14:  
+A year ago?
 
 [02:21:39] Art Bell:  
 No, no, no, no. About three months ago.
 
-[02:21:42] Caller 13:  
+[02:21:42] Caller 14:  
 Boy, I tell you, I heard him on C-SPAN tonight. I went down to check it. I copy a lot of stuff on C-SPAN, and I'm telling you, he was just absolutely marvelous. An hour and fifteen minutes answering questions, and not a single one did he falter on. He really is the only man in my mind.
 
 [02:22:01] Art Bell:  
 I hit him with all
 
-[02:22:03] Caller 13:  
+[02:22:03] Caller 14:  
 Man for the job.
 
 [02:22:03] Art Bell:  
 Yeah, I hit him with all kinds of rapid fire questions for about an hour. As a matter of fact, you can get a copy of that program, sir.
 
-[02:22:10] Caller 13:  
+[02:22:10] Caller 14:  
 Well, I've got it. I've got this and copied down here on C-SPAN, and I really it was it was everything. All right. I mean, you know, there's so many people say, " Well, yeah, I like Pat," but I don't know if he could win. Well, Mike Gottfried, if all the people who like Pat and know he's the only real man for the job would just get out and vote for him. He couldn't lose. It's that good. I mean, it's that simple. He's the only real man of the thing that hasn't got a flaw in him, as far as I'm concerned, about any doctrine or or any issue that should come up.
 
 [02:22:43] Art Bell:  
-No, I disagree with
+No, I disagree with that.
 
-[02:22:44] Unknown Speaker 30:  
-That.
-
-[02:22:44] Caller 13:  
+[02:22:44] Caller 14:  
 Which one would you think?
 
 [02:22:46] Art Bell:  
 He's too isolationist for me. Oh
 
-[02:22:48] Caller 13:  
+[02:22:48] Caller 14:  
 My goodness, he's not isolationist.
 
 [02:22:51] Art Bell:  
 Oh yes, he is.
 
-[02:22:51] Caller 13:  
+[02:22:51] Caller 14:  
 Oh, I don't know what you mean by that. He certainly doesn't want to.
 
 [02:22:55] Art Bell:  
 Well, that that means, sir. What that means is that you agree with him.
 
-[02:22:58] Caller 13:  
+[02:22:58] Caller 14:  
 No, no, no. I've I've lived long enough to know what an isolationist means. They they called us an isolationist, and Roosevelt got us involved in World War II. I served my time in that conflict, and I ended up in Nagasaki at the end of the war.
 
 [02:23:12] Art Bell:  
 All right, sir. Well, I I have no problem with the fact that you agree with Pat Buchanan. Well,
 
-[02:23:16] Caller 13:  
+[02:23:16] Caller 14:  
 Okay, I really didn't call you to talk about that. I called you to talk about something. The one time I did talk to you for one minute was right at the end of the show when I reached you and I told you that I had the most important topic in the whole world to discuss with you. I'd like to be your guest some night and talk with you about it, and that is the great lying conspiracy of evil that has embroiled the minds of everyone in the world, especially our country, for the last well since they founded the National Liberal Reform League in eighteen seventy.
 
 [02:23:48] Art Bell:  
 Right. What is it?
 
-[02:23:48] Caller 13:  
+[02:23:48] Caller 14:  
 Just eleven years after Darwin
 
 [02:23:51] Art Bell:  
-Finished
+Yes. What-
 
-[02:23:51] Unknown Speaker 31:  
-His
-
-[02:23:52] Caller 13:  
-Book.
+[02:23:51] Caller 14:  
+Finished his book.
 
 [02:23:52] Art Bell:  
-What? What is that?
+What? What, what is that?
 
-[02:23:53] Caller 13:  
+[02:23:53] Caller 14:  
 And that is the scam, the hoax, the evil philosophy of evolutionism being passed off as science without allowing any competition at all in it in the schools throughout the land, whereas all of the great founding fathers of our sciences, from Leonardo da Vinci, Galileo, Sir Isaac Newton, the greatest of all probably, Kepler, Johann Kepler, 115 or 20 others, including Vernor von Braun and Jastrow of the space agency, these are all creationists men. And why we can allow this evil scam to really, I think it, I agree with Doctor Henry Morris, Art, who says, the quote, " Evolutionism is the basis of all harmful philosophies and evil practices in the world today."
 
 [02:24:41] Art Bell:  
 All right, sir.
 
-[02:24:41] Caller 13:  
+[02:24:41] Caller 14:  
 Now that's a heavy statement.
 
 [02:24:42] Art Bell:  
 Don't go away and leave me. I've got to go away and leave you because I have things to do, sir. It's
 
-[02:24:47] Caller 13:  
+[02:24:47] Caller 14:  
 Awfully hard to reach you, but I. I understand. How does how does the socialist get in to us? He got another phone number or something.
 
 [02:24:53] Art Bell:  
 Ah, nobody has another phone number. All my I have no private phone numbers. Period.
 
-[02:24:58] Caller 13:  
+[02:24:58] Caller 14:  
 Just the ones you've given out.
 
 [02:24:59] Art Bell:  
 You got it.
 
 [02:25:01] Caller 14:  
-Boy, you're hard
-
-[02:25:01] Caller 13:  
-To
-
-[02:25:02] Caller 14:  
-Reach.
+Boy, you're hard to reach.
 
 [02:25:02] Art Bell:  
-I understand.
+I, I understand.
 
 [02:25:03] Caller 14:  
-I
+I sure wanted to have it. I sure wanted to talk to you about-
 
-[02:25:03] Caller 13:  
-Sure
+[02:25:05] Art Bell:  
+Well, uh-
 
-[02:25:04] Caller 14:  
-Wanted
-
-[02:25:04] Caller 13:  
-To
-
-[02:25:04] Caller 14:  
-Have
-
-[02:25:04] Caller 13:  
-It. I sure wanted to talk
-
-[02:25:04] Caller 14:  
-To
-
-[02:25:04] Caller 13:  
-You
-
-[02:25:04] Caller 14:  
-About the
+[02:25:05] Caller 14:  
+The scam of evolutionism.
 
 [02:25:07] Art Bell:  
-Scam of evolutionism. The scam of evolutionism. All right, sir. You see, my view is there is not necessarily a conflict between those who believe in evolution and those who believe in creation. And why is it so hard to imagine the hand of God began the process and continues the process of creation?
+The scam of evolutionism. All right, sir. You see, my view is there is not necessarily a conflict between those who believe in evolution and those who believe in creation. And why is it so hard to imagine the hand of God began the process and continues the process of creation?
 
 [02:26:10] Unknown Speaker 32:  
 Midnight at the Oasis.
@@ -1551,437 +1500,407 @@ Midnight at the Oasis.
 [02:27:11] Art Bell:  
 Ah, what a voice! People either love this or hate it. I'm one of people who love it. Probably the probably my desert that does it, and her voice. West of the Rockies, you're on the air. Hello, hello, yes, sir. Turn your radio off. This
 
-[02:27:33] Unknown Speaker 33:  
-Is this Art.
+[02:27:33] Caller 15:  
+This, is this Art?
 
 [02:27:33] Art Bell:  
 Yes, it is.
 
 [02:27:34] Caller 15:  
-Okay, I
-
-[02:27:35] Unknown Speaker 33:  
-Okay okay.
-
-[02:27:36] Caller 15:  
-Yes, Art. This is Bottom from St. Louis.
+Okay, I, how could- okey-doke. Yes, Art. This is [unclear: Bud], I'm from St. Louis.
 
 [02:27:39] Art Bell:  
 Yes, sir.
 
 [02:27:40] Caller 15:  
-You keep referring to Pabu Canada as an isolationist. Could you elaborate elaborate you.
+You keep referring to Pat Buchanan as an isolationist. Could you elaborate elaborate you.
 
 [02:27:45] Art Bell:  
 Yes, Pat Buchanan would arbitrarily raise tariffs so high that he would attempt to force American industry back into manufacturing, or back into the manufacturing sector, back into manufacturing the things that now come from Japan, come from Mexico, come from other parts of the world. And it is my sincere belief that we have passed way beyond. No, let me let me even go further. That that is a simply incorrect and wrong philosophy. That the earth is becoming one economically, and if we choose to stick our economic heads in the sand, then for a short time there'll be a short-term gain. But in the long term, the rest of the world trading back and forth will get up and gallop straight past us. So I am not an economic isolationist. I am to some degree a military isolationist. In other words, I do agree with Pat that the old boogeyman communism is pretty much dead, and we don't need to be doing things like we're about to do in Bosnia. But economically, I do not agree with him. It is approaching a one-world economy, and it's going to do that whether we like it or not, ladies and gentlemen. I've been to China. I've seen what's happening. If we want to ignore it, as opposed to being part of it, it's going to leave us in the dust. I guarantee you that will occur. I guarantee you that will occur. So I am not the economic isolationist. Mister Buchanan is. I hope that explains it to you, sir. Wildcard line, you're on the air. Hi.
 
-[02:29:50] Caller 14:  
+[02:29:50] Caller 16 (Howard):  
 Hi, Art.
 
 [02:29:51] Art Bell:  
 Hello.
 
-[02:29:52] Caller 14:  
-Broadcasting to you, 900 megahertz strong from Seattle. Here, this Howard.
+[02:29:52] Caller 16 (Howard):  
+Broadcasting to you, 900 megahertz strong from Seattle here. This is Howard.
 
 [02:29:56] Art Bell:  
 Hello, Howard. Well, you're a good advertisement. You sound great.
 
-[02:30:00] Caller 14:  
+[02:30:00] Caller 16 (Howard):  
 Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the the government the government out here has decided to give them a stadium.
 
 [02:30:19] Art Bell:  
 How do? How can they do that?
 
-[02:30:21] Caller 14:  
+[02:30:21] Caller 16 (Howard):  
 Well, they they just decided to do it
 
 [02:30:26] Art Bell:  
 With taxpayer money.
 
-[02:30:28] Caller 14:  
+[02:30:28] Caller 16 (Howard):  
 Taxpayer money, yeah.
 
 [02:30:29] Art Bell:  
 Against a taxpayer vote.
 
-[02:30:31] Caller 14:  
+[02:30:31] Caller 16 (Howard):  
 Against the the vote in the in the in the last primary here.
 
 [02:30:36] Art Bell:  
 Well, if it was football, I could understand it, but it's not, right?
 
-[02:30:40] Caller 14:  
+[02:30:40] Caller 16 (Howard):  
 It's not, and it's getting even crazier now. Ken Berry Seattle Seahawks is demanding now that they want a new stadium, and not only that, they want a parking garage.
 
 [02:30:51] Art Bell:  
 Well, the Seahawks deserve it.
 
-[02:30:56] Caller 14:  
+[02:30:56] Caller 16 (Howard):  
 Well, it's getting crazy out here, Art, as it is.
 
 [02:30:58] Art Bell:  
 I know the whole sports thing is getting crazy.
 
-[02:31:03] Caller 14:  
+[02:31:03] Caller 16 (Howard):  
 Well, I think we need to start directing our our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
 
 [02:31:24] Art Bell:  
 Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I I appreciate your call, sir.
 
-[02:31:33] Caller 14:  
+[02:31:33] Caller 16 (Howard):  
 Okay, Art.
 
 [02:31:34] Art Bell:  
 Thank you and good luck to you all up there. Is it wet?
 
-[02:31:36] Caller 14:  
+[02:31:36] Caller 16 (Howard):  
 It is very wet.
 
 [02:31:38] Art Bell:  
-Yeah. All right. Thanks. Yeah, it's really raining up there. Mr. Bell, tonight on your program, you accepted a call from a man claiming to head a Serbian voters' lobby who made some accusations about Senator Dole. You hung up on him, accused accused him of slandering Mr. Dole. I remembered reading this information recently, and I unearthed the source. It was an article written by Alexander Cockburn of the Los Angeles Times. Surely, Mr. Cockburn is not a nut. No, I don't think he is. He is publisher of a magazine called Counterpunch. I'm enclosing the article, which he has done. Maybe you should have given this sir a fair hearing. We never hear their side of this war, and I I would have enjoyed that, by the way. There certainly is one. Yes, I agree. Maybe there is something too, birds of a feather that you so easily discounted in this man's concern of Mr. Dole's relationship with the people in Bosnia and Croatia. George in L.A. George, I absolutely would have enjoyed hearing the Serb side, but the attack on Mr. Dole in the way it was carried out, and I I don't give a rat's patootie who's in his office. It was an absolutely an unfair way to attack Dole, and I'm no buddy of Dole. If you've been listening to me, you know that.But to attack Dole by saying, " Well, look at look at the relatives of the people who work for Dole, or for one person who works for Dole," that is a very unworthy attack, improper in in my opinion, George. Attack, and I would have rather heard this Serb's defense of Serb behavior in Bosnia right now, generally, than I would have an attack based on generations ago, some connection to somebody who works in his office. That's outrageous, George. And even if it is true, it is irrelevant in my opinion. That's why I terminated that call. Wildcard line, you're on the air.
+Yeah. All right. Thanks. Yeah, it's really raining up there. Mr. Bell, tonight on your program, you accepted a call from a man claiming to head a Serbian voters' lobby who made some accusations about Senator Dole. You hung up on him, accused accused him of slandering Mr. Dole. I remembered reading this information recently, and I unearthed the source. It was an article written by Alexander Cockburn of the Los Angeles Times. Surely, Mr. Cockburn is not a nut. No, I don't think he is. He is publisher of a magazine called Counterpunch. I'm enclosing the article, which he has done. Maybe you should have given this sir a fair hearing. We never hear their side of this war, and I I would have enjoyed that, by the way. There certainly is one. Yes, I agree. Maybe there is something too, birds of a feather that you so easily discounted in this man's concern of Mr. Dole's relationship with the people in Bosnia and Croatia. George in L.A. George, I absolutely would have enjoyed hearing the Serb side, but the attack on Mr. Dole in the way it was carried out, and I I don't give a rat's patootie who's in his office. It was an absolutely an unfair way to attack Dole, and I'm no buddy of Dole. If you've been listening to me, you know that. But to attack Dole by saying, " Well, look at look at the relatives of the people who work for Dole, or for one person who works for Dole," that is a very unworthy attack, improper in in my opinion, George. Attack, and I would have rather heard this Serb's defense of Serb behavior in Bosnia right now, generally, than I would have an attack based on generations ago, some connection to somebody who works in his office. That's outrageous, George. And even if it is true, it is irrelevant in my opinion. That's why I terminated that call. Wildcard line, you're on the air.
 
-[02:33:51] Caller 16:  
-Hey, good morning, Art. Hello. I'm not. I don't know much about astronomy, but I was just curious. I'm calling. I guess the KABC, and I'm calling from Manhattan Beach in California.
+[02:33:51] Caller 17:  
+Hey, good morning, Art.
 
-[02:34:03] Unknown Speaker 34:  
-Yes,
+[02:33:52] Art Bell:  
+Hello.
+
+[02:33:53] Caller 17:  
+I'm not, uh, don't know much about astronomy, but I, I was just curious. I'm calling, I listen to KABC, and I'm calling from Manhattan Beach in California.
 
 [02:34:03] Art Bell:  
-Sir.
+Yes, sir.
 
-[02:34:03] Caller 16:  
+[02:34:03] Caller 17:  
 And in there, there's just been lately for the last few months. I've heard people call another talk show about it, but they told them they were crazy. I don't know if you could see satellites or what this is, but it's a blue. It appears to be a star, but it has a bluish color.
 
 [02:34:20] Art Bell:  
 Yes.
 
-[02:34:21] Caller 16:  
+[02:34:21] Caller 17:  
 It's lowest in the horizon. It appears to be low. It's definitely by far the largest star in the sky.
 
 [02:34:28] Harry Browne:  
 Yes.
 
-[02:34:29] Caller 16:  
+[02:34:29] Caller 17:  
 It's to the west. I'm sorry, to the east, kind of to the north, and and it definitely moves. I mean, it definitely moves in short, like jerky motions.
 
 [02:34:40] Art Bell:  
 Venus,
 
-[02:34:41] Caller 16:  
+[02:34:41] Caller 17:  
 Excuse
 
 [02:34:42] Art Bell:  
 Me. You are seeing Venus. That
 
-[02:34:43] Caller 16:  
+[02:34:43] Caller 17:  
 Is Venus.
 
 [02:34:44] Art Bell:  
 Yes, and and it is not actually moving. However, listen to me now.
 
-[02:34:50] Caller 16:  
+[02:34:50] Caller 17:  
 Okay.
 
 [02:34:50] Art Bell:  
 If you stand there and you stare at it,
 
-[02:34:54] Caller 16:  
+[02:34:54] Caller 17:  
 Yeah,
 
 [02:34:54] Art Bell:  
 It sure as hell looks like it's moving. Yeah,
 
-[02:34:57] Caller 16:  
+[02:34:57] Caller 17:  
 Because
 
 [02:34:57] Art Bell:  
 Like it dips down and comes back up. But that is that is sir sir that is an optical conclusion.
 
-[02:35:05] Caller 16:  
+[02:35:05] Caller 17:  
 Thank you very much, Art. You just made me feel a lot better.
 
 [02:35:09] Art Bell:  
 All right. Have a good morning. If you sit there and stare at Venus, really does appear to be moving. There is no question about it. Venus is reported frequently as a a UFO, and and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
 
-[02:35:33] Caller 17:  
+[02:35:33] Caller 18:  
 Hi, Art. This is Apple Valley. Long time no caller.
 
 [02:35:35] Art Bell:  
 Boy, it has been a long time.
 
-[02:35:38] Caller 17:  
+[02:35:38] Caller 18:  
 Yeah, well, it's been a little slower on the second go around on the bypass operation.
 
 [02:35:42] Art Bell:  
 Oh.
 
-[02:35:43] Caller 17:  
+[02:35:43] Caller 18:  
 But what I'm calling about the standard Bosnia problem, two two items. We hear a lot about mission creep and the prevention of.
 
-[02:35:52] Unknown Speaker 35:  
+[02:35:52] Art Bell:  
 Yep.
 
-[02:35:52] Caller 17:  
+[02:35:52] Caller 18:  
 But we hear very very little about the troop strength creep, and I do not believe that twenty thousand.
 
 [02:36:00] Art Bell:  
 Well, they
 
-[02:36:00] Caller 17:  
+[02:36:00] Caller 18:  
 Are
 
 [02:36:00] Art Bell:  
 They are one and the same. When you have mission creep, you have troop strength creep along with it.
 
-[02:36:08] Caller 17:  
+[02:36:08] Caller 18:  
 Well, yeah, but you see, we haven't heard anything about the support force size. I recently heard yesterday. Thing was, we started hearing thirty-eight thousand troops going in.
 
 [02:36:17] Art Bell:  
 Yeah.
 
-[02:36:17] Caller 17:  
+[02:36:17] Caller 18:  
 But the mission creep has already taken place, and by way of what NATO was originally designed to do, I was in NATO for a couple of years, and I don't recall any peace plans that we had or any peace exercises or peace games. Well, NATO needs a mission. Well, that's true, but the treaty that we signed for NATO did not include this.
 
 [02:36:38] Art Bell:  
 Well, yeah, but either either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
 
-[02:36:50] Caller 17:  
+[02:36:50] Caller 18:  
 Well, they know it, but they're not bringing it out very well. In the when we come up with this either or position of if we don't go in, then the whole area will collapse. I I keep hearing echoes of the the Vietnam domino theory.
 
-[02:37:08] Unknown Speaker 36:  
-Oh
-
 [02:37:08] Art Bell:  
-Yeah, that's that's absolute crap.
+Oh yeah, that's that's absolute crap.
 
-[02:37:10] Caller 17:  
-And I would wonder
+[02:37:10] Caller 18:  
+And I would wonder why these people-
 
-[02:37:11] Unknown Speaker 37:  
-Why. We
+[02:37:11] Art Bell:  
+We could, we could, look. We could prevent that war from spreading with air power as we brought them to the table in Dayton with air power. So, you know that's baloney.
 
-[02:37:12] Art Bell:  
-Could we could look. We could prevent that war from spreading with air power as we brought them to the table in Dayton with air power. So, you know that's baloney.
-
-[02:37:21] Caller 17:  
+[02:37:21] Caller 18:  
 Well, it's strange that the people that were so opposed to the very term of the domino theory are now employing it as a basis for justification of another.
 
 [02:37:32] Art Bell:  
 Oh, you're
 
-[02:37:32] Caller 17:  
+[02:37:32] Caller 18:  
 Exactly right, fracas.
 
 [02:37:34] Art Bell:  
 You're exactly right, and they are the identical people that years ago were out marching around saying, " Hell no, we won't go."
 
-[02:37:40] Caller 17:  
+[02:37:40] Caller 18:  
 Yeah.
 
 [02:37:40] Art Bell:  
 Same folks.
 
-[02:37:41] Caller 17:  
+[02:37:41] Caller 18:  
 Yeah.
 
 [02:37:41] Art Bell:  
 Mm-hmm. The mess. and on the bypasser.
 
-[02:37:47] Caller 17:  
+[02:37:47] Caller 18:  
 Well, at second second go round.
 
 [02:37:49] Art Bell:  
 I was going to say it beats the alternative.
 
-[02:37:52] Caller 17:  
+[02:37:52] Caller 18:  
 Yes, it certainly does. It certainly does. I think I've lost half a step, but there are maybe half and half. Well, keep your chin up. I still got a half left, so.
 
 [02:38:00] Art Bell:  
-I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called many years. We'll be right back.First time caller line, you're on the air.
+I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called many years. We'll be right back. First time caller line, you're on the air.
 
-[02:38:18] Caller 18:  
-Good morning, RTX Portland. What a pleasure to get through.
+[02:38:18] Caller 19:  
+Good morning, Art. KEX, Portland. What a pleasure to get through.
 
 [02:38:22] Art Bell:  
 Yes, sir. Boy, I haven't heard your voice in a while.
 
-[02:38:24] Caller 18:  
+[02:38:24] Caller 19:  
 Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any of that, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I pulled the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [02:39:46] Art Bell:  
 I know, I feel the same. I
 
-[02:39:48] Caller 18:  
+[02:39:48] Caller 19:  
 Feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
 
 [02:40:14] Art Bell:  
 Yeah, I'm very pragmatic. I think it's going to be a dull Clinton race, and in such a situation, I have no idea what I'm going to do.
 
-[02:40:20] Caller 18:  
+[02:40:20] Caller 19:  
 Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Doel is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
 
 [02:40:54] Art Bell:  
-Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't
-
-[02:41:23] Unknown Speaker 38:  
-Know
-
-[02:41:23] Art Bell:  
-What the hell I'm going
-
-[02:41:24] Unknown Speaker 38:  
-To
+Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do.
 
 [02:41:24] Art Bell:  
-Do. I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone. East of the Rockies, you're on the air.
+I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone. East of the Rockies, you're on the air.
 
-[02:41:46] Caller 19:  
-Hey, Art Robert, New Orleans.
+[02:41:46] Caller 20 (Robert):  
+Hey, Art. Robert, New Orleans.
 
 [02:41:48] Art Bell:  
 How you doing, Robert?
 
-[02:41:49] Caller 19:  
+[02:41:49] Caller 20 (Robert):  
 I'm doing just fine. I'm kind of curious. Does any of these people actually read your book? They know how you felt about God and stuff.
 
 [02:41:56] Art Bell:  
 Well, some of them obviously have.
 
-[02:41:58] Caller 19:  
+[02:41:58] Caller 20 (Robert):  
 You know, because they say that you like denying them the right to not believe in God? How could you do that?
 
 [02:42:04] Art Bell:  
 I don't.
 
-[02:42:05] Caller 19:  
+[02:42:05] Caller 20 (Robert):  
 That's impossible. I mean, they have the right to believe in whatever they want.
 
 [02:42:08] Art Bell:  
 And they are upset that I am comfortable with what I believe in, Robert.
 
-[02:42:13] Caller 19:  
+[02:42:13] Caller 20 (Robert):  
 By the way, for those people who haven't read the book, if you don't go get the book, you must be insane.
 
-[02:42:17] Art Bell:  
-It
-
-[02:42:18] Unknown Speaker 39:  
-Is
-
-[02:42:19] Caller 19:  
-Absolutely one of the best things I've ever read.
+[02:42:17] Caller 20 (Robert):  
+It, it is absolutely one of the best things I've ever read.
 
 [02:42:21] Art Bell:  
 Thank you.
 
-[02:42:21] Caller 19:  
+[02:42:21] Caller 20 (Robert):  
 And I don't even like books that much, but I did rush out as soon as you put it on sale and got it, and read the entire thing on a flight to San Antonio.
 
 [02:42:28] Art Bell:  
 Oh, no kidding!
 
-[02:42:29] Caller 19:  
+[02:42:29] Caller 20 (Robert):  
 I couldn't stop reading it. Once you started, you got to finish the book.
 
 [02:42:33] Art Bell:  
 Now, listen. I understand you're listening to Hudet, right?
 
-[02:42:35] Caller 19:  
+[02:42:35] Caller 20 (Robert):  
 That is correct.
 
 [02:42:36] Art Bell:  
 Hudet. I understand they had trouble with the show last night, and I take it they've got it back straight tonight.
 
-[02:42:43] Unknown Speaker 7:  
+[02:42:43] Caller 20 (Robert):  
 Oh yeah.
 
 [02:42:43] Art Bell:  
 Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm, I'm, I'm very proud of it. I guess you know the way somebody would be of a child, and it was, it was like birthing a child. It is as close as a man will ever come to birthing a child.
 
-[02:43:02] Caller 19:  
+[02:43:02] Caller 20 (Robert):  
 I believe it must be because you put a lot of things in there I didn't think you would exactly write about.
 
 [02:43:07] Art Bell:  
 Right.
 
-[02:43:07] Caller 19:  
+[02:43:07] Caller 20 (Robert):  
 And you really did put your heart and soul into it. We give you that.
 
 [02:43:10] Art Bell:  
 Thank you.
 
-[02:43:11] Caller 19:  
+[02:43:11] Caller 20 (Robert):  
 All right. You take care.
 
 [02:43:12] Art Bell:  
 Thank you, my friend. I did. So can I, can I refrain from hitting it one more time? No, I can't. It really is what he said. Thank you. And this really is coming toward the tail end, and I'm sorry about it, of the autographed copies. It's a good book, whether you get an autographed copy or not. Okay, but we've got this little Christmas special going on, and I signed my heart away so you could get an autographed copy of the book. It is still available, but please ask the operator when you call if you can get an autographed copy. And as far as I know, right now you can, but it's coming down to the end of it. The number to order the Art of Talk cutesy title, huh? One eight hundred eight six four seven nine nine one. I did put a whole lot of very very personal stuff in there, and that was very intentional. And if you ever wrote a book, you would be confronted with the same problem. You could skip stuff. There is stuff that you could not say, or that you would be a little bit dishonest about. And when I wrote the book, I had a long talk with myself, and I said, " Who cares? I'm 50. I don't care anymore. I'm going to say exactly what I think about talk radio, about my life, about what I've done with my life, and that's what I did. So, I was talking earlier with Mr. Browne, and and he said every woman after she has a baby says never again, and I I am saying never again, and I I really mean it. But of course, I guess all women do too. But I think this is the only book I shall ever write. West of the Rockies, you're on the air.
 
-[02:45:26] Caller 20:  
-On the radio.
+[02:45:26] Caller 21 (Christie):  
+Let me turn off the radio.
 
 [02:45:27] Art Bell:  
 Yes, please.
 
-[02:45:28] Caller 20:  
+[02:45:28] Caller 21 (Christie):  
 Okay. Hi, my name's Christie.
 
 [02:45:30] Art Bell:  
 Hello.
 
-[02:45:30] Unknown Speaker 40:  
-And
-
-[02:45:30] Caller 20:  
-I'm calling from Renton, Washington.
+[02:45:30] Caller 21 (Christie):  
+And I'm calling from Renton, Washington.
 
 [02:45:32] Art Bell:  
 Oh yes.
 
-[02:45:33] Caller 20:  
+[02:45:33] Caller 21 (Christie):  
 And I've been. I'm. I'm still probably don't have very much time, but I wanted to make a comment on the guy who calls from California on disability.
 
 [02:45:42] Art Bell:  
 Yes.
 
-[02:45:42] Caller 20:  
-I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people you mean you
+[02:45:42] Caller 21 (Christie):  
+I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
 
-[02:46:10] Unknown Speaker 41:  
-Make
+[02:46:10] Art Bell:  
+You mean you make, you mean you make too much money by virtue of the Social Security you get
 
-[02:46:11] Art Bell:  
-You mean you make too much money by virtue of the Social Security you get
-
-[02:46:15] Caller 20:  
+[02:46:15] Caller 21 (Christie):  
 Right per month. I make six hundred and four dollars a month, so I'm not entitled to medical coupons. I get forty one dollars in food stamps a month, and if I do decide to get a job, if I make more than two hundred dollars a month, they take away my benefits.
 
 [02:46:32] Art Bell:  
 Boy.
 
-[02:46:33] Caller 20:  
+[02:46:33] Caller 21 (Christie):  
 So what I'm saying here is, is I got into a big dispute with the welfare department because they were telling me that basically, you know, that the people that are on welfare get medical coupons, need it more than I do because I make more money. But in in fact, I pay rent, whereas the people on welfare get housing, right? Right. Okay, so they get their their housing paid for. They get their electricity paid for. They get hundreds of dollars of food stamps a month. I pay that out of my pocket. Well, they're telling me that I have a spend down program, which basically every three months I have to pay a deductible of three hundred fifty dollars.
 
 [02:47:14] Art Bell:  
 All right, listen, dear. I'm we're gonna have to end it. I'm sorry. The clock is the clock.
 
-[02:47:18] Caller 20:  
+[02:47:18] Caller 21 (Christie):  
 I know. I was gonna. I
 
 [02:47:19] Art Bell:  
 Was just gonna
 
-[02:47:20] Caller 20:  
+[02:47:20] Caller 21 (Christie):  
 Kind of comment on
 
 [02:47:21] Art Bell:  
 That. Maybe try to call back tomorrow. Listen, the show is over. So call back tomorrow. Say good night, America.
 
-[02:47:25] Caller 20:  
+[02:47:25] Caller 21 (Christie):  
 Good night, America, and God bless.
 
 [02:47:27] Art Bell:  
 And indeed, from the high desert, good night,
 
-[02:47:30] Caller 20:  
+[02:47:30] Caller 21 (Christie):  
 America.

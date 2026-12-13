@@ -84,7 +84,7 @@ All right. Direct from the PD up there, I guess.
 Have you heard anything about these lights that are flickering up here in the, what is it, the east, east-southeast area? The string of Christmas lights is way up in the sky. And we wondered if you had heard anything about it.
 
 [00:08:05] Recorded caller:  
-Wow, you might [unclear] have somebody take a look. It's different. I've never seen anything like it.
+Wow, you might ought to have somebody take a look. It's different. I've never seen anything like it.
 
 [00:08:11] Recorded caller:  
 I don't know. It's strange, um, but it's right out east-southeast. It's way up, and it's just a circle of a lot of different lights flickering, and it's different than any airplane.
@@ -1319,16 +1319,16 @@ Okay.
 All right. Thank you. There's big temptation for you on the wild card line. You're on the air with Doctor Goldberg. Hi.
 
 [01:54:51] Caller 14 (Jody):  
-This is Jody Koadrino.
+This is Jody, KOH, Reno.
 
 [01:54:53] Art Bell:  
 Hi, Jody.
 
 [01:54:54] Caller 14 (Jody):  
-Hi, Doctor Goldberg. Yes,
+Hi, Doctor Goldberg?
 
 [01:54:56] Bruce Goldberg:  
-Jody.
+Yes, Jody.
 
 [01:54:56] Caller 14 (Jody):  
 Could memories of a past life be just memories of a progenitor or ancestor that have passed down through the DNA, like know, ability

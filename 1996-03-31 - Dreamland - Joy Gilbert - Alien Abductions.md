@@ -896,7 +896,7 @@ I'm Brian.
 Brian, and the reality is that we are a microcosm, and that microcosm is a reflection of the universe. So my, I meditated for like you know 26 years, and that's I really see the correlation between the meditation that I did and these kinds of experiences. And so you know, I know a lot of people go out with flashlight and you know and do that kind of thing. All I did was sit and meditate, and this happened to me. They came to me, and so like it can happen to you too. You have to go within yourself. You have to meditate. You have to focus on yourself. You have to begin to see the beauty in life.
 
 [00:50:57] Art Bell:  
-All right, you two, we're gonna have to hold it there because we have a break. Stand by, Joy. We'll be right back to you. I'll tell you this: every now and then, my wife and I will be out walking. We'll see strange lights. We're nearer Dreamland. There are things in the air out here. I joke, you know, and I'll flash the flashlight up at it and kind of peek at it. Don't bring it over here. I don't want a thing to do with it. Anyway, Joy Gilbert, back on Dreamland in a moment. I'm [unclear].
+All right, you two, we're gonna have to hold it there because we have a break. Stand by, Joy. We'll be right back to you. I'll tell you this: every now and then, my wife and I will be out walking. We'll see strange lights. We're nearer Dreamland. There are things in the air out here. I joke, you know, and I'll flash the flashlight up at it and kind of peek at it. Don't bring it over here. I don't want a thing to do with it. Anyway, Joy Gilbert, back on Dreamland in a moment. I'm Art Bell.
 
 [00:52:08] Art Bell:  
 Well, back now to our guest Joy Gilbert, abducted all her life, though she did not know it until they told her to remember. Joy, you wouldn't believe the range of reactions that I'm getting.
@@ -1488,10 +1488,10 @@ Okay.
 Well, Art, I just have to say one thing to you, and that I understand why people love you so much. It's just who you are. It's just wonderful. Thank you so much. It's been an honor.
 
 [01:27:44] Art Bell:  
-Joy, thanks.
+Joy, thank you.
 
-[01:27:44] Unknown Speaker 2:  
-[unclear: Good]
+[01:27:44] Joy Gilbert:  
+[unclear] your show.
 
 [01:27:45] Art Bell:  
 Good night.

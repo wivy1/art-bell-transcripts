@@ -383,7 +383,10 @@ Well, you know, as you listen to the news, a lot of which I read tonight about w
 Yeah.
 
 [00:41:25] Art Bell:  
-Yeah. Fifth world, huh? It makes you think.
+Yeah. Fifth world, huh?
+
+[00:41:26] Caller 6:  
+It makes you think.
 
 [00:41:27] Art Bell:  
 It makes you think. All right. Thank you very much. That's what we're here for, you know, to make you think. The world, as they've always said, is going to hell in a handbasket, and I don't really know if that's happening, but I do know that things going on around us right now seem to point to what the Hopis, as the gentleman pointed out, have said for a long time. You can come to your own conclusions. Think. We'll be back, and when we are, we'll talk about the small things in life, stay right there.
@@ -716,7 +719,7 @@ Well, this guy also got the right idea. You know, instead of this, the idea was 
 And so, if you think about it, there wouldn't be friction really once this was established. You've got something rotating at the same speed as the Earth. That's what being in geosynchronous orbit means. It means satellite relative to Earth is staying in exactly the same spot. So there wouldn't be any friction because everything's moving together as the Earth turns, as it were, right?
 
 [01:14:11] Douglas Mulhall:  
-That's correct. But you do, of course, have atmospheric friction,And you've got these problems of colliding with you know space objects and all this space junk out there. So well,
+That's correct. But you do, of course, have atmospheric friction, And you've got these problems of colliding with you know space objects and all this space junk out there. So well,
 
 [01:14:21] Art Bell:  
 They've got that trouble now.

@@ -1429,103 +1429,103 @@ And good night. Good night. All right. That's it for now. We've got two hours of
 [01:44:13] Art Bell:  
 All right, here we go. Anything goes, you name it, we'll talk about it. There's a lot of news to talk. Well, by the way, I was talking to Linda Moulton Howe earlier in the evening, and this next Tuesday she's going to do a show with me. And you know what she mentioned? She mentioned the coming effort to drill down into the Antarctic, or maybe the Arctic, but I think the Antarctic, and come up with organisms that existed some 30 to 40 million years ago. My guests' previous guests' views aside on this issue, and go get those organisms. And Linda's a pretty straight shooter, you know, she's science all the way. And I said, "God, Linda, you've got to be kidding!" I said. I was talking about this on the air the other night, and I think it's the dumbest damn idea I've ever heard of. And she laughed. You don't get a laugh from Linda all that frequently, but she laughed. And so I think she's working very hard on that story. And I think we're all going to find that a particularly interesting program that will be next week on Tuesday evening. Linda Moulton Howe, this idea of drilling down to get organisms, and she's also going to do a rather extensive report on the encephalitis situation. And it's worse than you think. We'll have a complete report for you on Tuesday with Linda Moulton Howe. Now tomorrow night on the program, it's going to be Stan and Holly Deyo. Stan Deyo, and this time with his lady in hand on the phone. Stan and Holly Deyo are going to be here, and they've got quite a bit to say. They'll be here there. We call Australia to do this one. First hour, Colm Kelleher from NIDS, the Bigelow organization, and a sponsored organization, I guess I got to say. And then following that tomorrow night will be Stan and Holly Deyo. You don't want to miss that from Australia live. Assuming we can get a good connection. East of the Rockies, you're on the air, Charlie Ho.
 
-[01:46:31] Caller 3 (Mike Conklin):  
+[01:46:31] Caller 3 (Mike):  
 Hi, Art.
 
 [01:46:32] Art Bell:  
 Hello.
 
-[01:46:33] Caller 3 (Mike Conklin):  
-This is Mike Conklin, Philly,
+[01:46:33] Caller 3 (Mike):  
+This is Mike calling from, um, Philly.
 
 [01:46:35] Art Bell:  
 Philly, Philadelphia. Yes, sir.
 
-[01:46:36] Caller 3 (Mike Conklin):  
+[01:46:36] Caller 3 (Mike):  
 I have a question for you, and I hope you don't get pissed off at me.
 
 [01:46:39] Art Bell:  
 All right, I'll try not to.
 
-[01:46:41] Caller 3 (Mike Conklin):  
+[01:46:41] Caller 3 (Mike):  
 I've heard that Masons worship Satan. Is that true?
 
 [01:46:46] Art Bell:  
 I can't answer that.
 
-[01:46:49] Caller 3 (Mike Conklin):  
+[01:46:49] Caller 3 (Mike):  
 Oh, you are you
 
 [01:46:51] Art Bell:  
 Wanted an honest answer, right?
 
-[01:46:53] Caller 3 (Mike Conklin):  
+[01:46:53] Caller 3 (Mike):  
 Yes.
 
 [01:46:53] Art Bell:  
 I can't answer it. I don't know.
 
-[01:46:55] Caller 3 (Mike Conklin):  
+[01:46:55] Caller 3 (Mike):  
 Are you a Mason?
 
 [01:46:57] Art Bell:  
 I refuse to answer that.
 
-[01:46:59] Caller 3 (Mike Conklin):  
+[01:46:59] Caller 3 (Mike):  
 Oh, okay. You're not a mummy, are you?
 
 [01:47:02] Art Bell:  
 A big burden.
 
-[01:47:02] Caller 3 (Mike Conklin):  
+[01:47:02] Caller 3 (Mike):  
 You're not a mummy, a Mason, are you? Not at all. Okay.
 
 [01:47:06] Art Bell:  
 Not at all. Do you think I'm a Mason?
 
-[01:47:09] Caller 3 (Mike Conklin):  
+[01:47:09] Caller 3 (Mike):  
 I think I heard that you were. Yes.
 
 [01:47:11] Art Bell:  
 That's floating around out there, you know.
 
-[01:47:12] Caller 3 (Mike Conklin):  
+[01:47:12] Caller 3 (Mike):  
 Oh.
 
 [01:47:14] Art Bell:  
 I mean, it's really floating around out there.
 
-[01:47:16] Caller 3 (Mike Conklin):  
+[01:47:16] Caller 3 (Mike):  
 I'm sorry.
 
 [01:47:17] Art Bell:  
 Well, don't be so. I'm not sorry. I don't care.
 
-[01:47:19] Caller 3 (Mike Conklin):  
+[01:47:19] Caller 3 (Mike):  
 Okay,
 
 [01:47:20] Art Bell:  
 These sorts of things float around. People like Matt Drudge catch them all the time.
 
-[01:47:25] Caller 3 (Mike Conklin):  
+[01:47:25] Caller 3 (Mike):  
 Yeah.
 
 [01:47:26] Art Bell:  
 Anyway,
 
-[01:47:28] Caller 3 (Mike Conklin):  
+[01:47:28] Caller 3 (Mike):  
 I love your show, and I went on night work so I could hear you every night.
 
 [01:47:32] Art Bell:  
 Did you really?
 
-[01:47:34] Caller 3 (Mike Conklin):  
+[01:47:34] Caller 3 (Mike):  
 Yes.
 
 [01:47:35] Art Bell:  
 Well, then I'm very honored. Thank you very much.
 
-[01:47:37] Caller 3 (Mike Conklin):  
+[01:47:37] Caller 3 (Mike):  
 Okay, thank you.
 
 [01:47:38] Art Bell:  

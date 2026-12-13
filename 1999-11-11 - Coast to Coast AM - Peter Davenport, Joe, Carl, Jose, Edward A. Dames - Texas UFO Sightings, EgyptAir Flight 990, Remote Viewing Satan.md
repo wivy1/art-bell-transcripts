@@ -1822,7 +1822,7 @@ No. And on your show a year and a half ago, I told you what the or the genesis o
 Repeat it.
 
 [02:32:40] Edward A. Dames:  
-[unclear: Pyridostigmine bromide] tablets. [unclear: Pyridostigmine bromide] was supposed to be a prophylaxis for a chemical soup that Saddam Hussein might deliver mustard agent, nerve gas, something that would ameliorate or mitigate used as a prophylaxis against those kinds of things. If someone did not don protective gear immediately, this would save their lives theoretically. Instead, that is, it it caused a unprecedented, unpredicted, terrible tragedy amongst many people. It's called Gulf War Syndrome, and that is essentially the the real genesis of that syndrome. These [unclear: pyridostigmine bromide] tablets that our soldiers and sailors and airmen were forced to take.
+Pyridostigmine bromide tablets. Pyridostigmine bromide was supposed to be a prophylaxis for a chemical soup that Saddam Hussein might deliver mustard agent, nerve gas, something that would ameliorate or mitigate used as a prophylaxis against those kinds of things. If someone did not don protective gear immediately, this would save their lives theoretically. Instead, that is, it it caused a unprecedented, unpredicted, terrible tragedy amongst many people. It's called Gulf War Syndrome, and that is essentially the the real genesis of that syndrome. These pyridostigmine bromine tablets that our soldiers and sailors and airmen were forced to take.
 
 [02:33:35] Art Bell:  
 So it's real.
@@ -1846,7 +1846,7 @@ Think particularly, there seems to be it seems to be particularly aggravated in 
 Yes.
 
 [02:33:58] Edward A. Dames:  
-The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in in combination with the [unclear: period of dimethyl bromide], seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this this tragedy occurred.
+The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in in combination with the pyridostigmine bromide, seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this this tragedy occurred.
 
 [02:34:20] Art Bell:  
 Ed, do you know what MJ five is, or was?
@@ -2196,7 +2196,7 @@ Check it out.
 All right, thank you very much for the call. is right, yes. In fact, I read that story. I don't know how many times, and it just blew me away when I saw it about a fungus, some sort of modified weird fungus.
 
 [03:05:56] Edward A. Dames:  
-[unclear: Slaviseps] [unclear: proporia].
+Claviceps purpurea.
 
 [03:05:58] Art Bell:  
 Yep.
@@ -2429,7 +2429,7 @@ You've already identified
 Where it is. You've already told us where
 
 [03:16:57] Edward A. Dames:  
-A a wing. But we also said we want to go after it. That's becoming difficult because [unclear: Curbar's] where it's at. The off the off the, and you can see the exact site if you go to our website. We we actually have X's on what we say is a wing and an engine on the reefs, just to the west of of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
+A a wing. But we also said we want to go after it. That's becoming difficult because Kiribati's where it's at. The off the off the, and you can see the exact site if you go to our website. We we actually have X's on what we say is a wing and an engine on the reefs, just to the west of of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
 
 [03:17:25] Art Bell:  
 You've got a map up there, then.

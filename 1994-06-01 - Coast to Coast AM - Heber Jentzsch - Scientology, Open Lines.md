@@ -1099,7 +1099,7 @@ Sincerely, Stephen Burns. Thank you, Stephen, San Diego, and the mighty KOGO.
 All right. Back to the telephone lines, and on the wild card line, you're on the air. Hello.
 
 [01:49:25] Caller 16 (Martin):  
-Good morning, Martin.
+Good morning, Art.
 
 [01:49:26] Art Bell:  
 Hello.
@@ -2150,8 +2150,8 @@ Okay. Now, do you actually understand what the abortion issue really is?
 [02:31:28] Art Bell:  
 Well,
 
-[02:31:28] Unknown Speaker 1:  
-Not.
+[02:31:28] Caller 30 (Steve):  
+If not-
 
 [02:31:30] Art Bell:  
 Well, if not, I'm sure you're going to help me to understand.
@@ -2181,7 +2181,7 @@ It's more or less population control.
 Well, Steve, why wouldn't you think that population control could be achieved more reasonably, more inexpensively with birth control?
 
 [02:32:27] Caller 30 (Steve):  
-Well, what's going to happen is in the future you're going to end up with genocide. They're going to taking end up eliminate mass amounts of people because the earth can't take.ing a
+Well, what's going to happen is in the future you're going to end up with genocide. They're going to take and end up eliminating mass amounts of people because the earth can't take and, uh, survive.
 
 [02:32:39] Art Bell:  
 Steve, a lot of us feel that abortion is genocide, and I take the middle ground.

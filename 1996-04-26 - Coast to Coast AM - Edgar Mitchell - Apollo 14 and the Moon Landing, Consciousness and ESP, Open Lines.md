@@ -139,7 +139,7 @@ Dale from Tacoma.
 Yes, sir.
 
 [00:08:01] Caller 3 (Dale):  
-Ed Mitchell and Alan Shepard, when they were descending, their landing radar was out, and I was always curious if they were going to land without it. If you could ask [unclear] that, I'd appreciate it.
+Ed Mitchell and Alan Shepard, when they were descending, their landing radar was out, and I was always curious if they were going to land without it. If you could ask him that, I'd appreciate it.
 
 [00:08:12] Art Bell:  
 You're saying when they were headed down to the moon, the landing radar was out.

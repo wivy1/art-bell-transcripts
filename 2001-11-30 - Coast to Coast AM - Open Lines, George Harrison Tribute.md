@@ -145,13 +145,25 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Hey, listen. Do you remember last night when people were talking about David Blaine? David Blaine is a magician. Only the fellow who called me said he's not a magician. He really does it. Well, I got a million emails about all that today, and I've got a picture. Somebody sent me a picture of David Blaine levitating on a sidewalk with his feet up off the sidewalk, and I'll be damned if that isn't what it looks like. So it's up on the website right now. I just got it up there. Keith did more accurately. I sent it to Keith and got it up there right away. You should see this photo. Man, oh man, this guy is levitating up off the sidewalk. Either that. Well, I don't see what else it could be. This guy is hovering above a sidewalk. Ay, ay, ay! Want to take a look? It's at `artbell.com`, and also the new ghost photo. You got to see that. Everybody's saying that's a real knockdown photo. It's called Ghost in Indonesia. Both of these items are available right now at `artbell.com` under What's New. Take a look, see. I'd like your opinion, actually, on both. And when you call tonight, if you can get to a computer before you call, get a look at these photos: the Blaine photo and the ghost photo. I sure would like your opinion. Open lines. What's going on right now is my first time caller line. You're on the air. Hi there.
 
 [00:23:18] Caller 4:  
-Ah, big fan, New York City. Ah, 77 WABC.
+Art, big fan, New York City.
+
+[00:23:20] Art Bell:  
+Ah, 77 WABC.
+
+[00:23:22] Caller 4:  
+ABC.
 
 [00:23:22] Art Bell:  
 Yes, sir.
 
-[00:23:24] Caller 4:  
-[unclear] You bet. September 11 terrorist attack was launched from within the United States, and we must get serious by deporting all illegal immigrants with a timeout on legal immigration because right now the FBI and the CIA are dealing with a tangled web with all these people inside this country. We do not know who they are, and the easiest way to ease up the pain on the FBI and the CIA is by deporting these people because we have a big problem on our hands in this country, and it will only be settled with deportations of these illegals.
+[00:23:23] Caller 4:  
+A-Beatle-C.
+
+[00:23:24] Art Bell:  
+You bet.
+
+[00:23:25] Caller 4:  
+September 11 terrorist attack was launched from within the United States, and we must get serious by deporting all illegal immigrants with a timeout on legal immigration because right now the FBI and the CIA are dealing with a tangled web with all these people inside this country. We do not know who they are, and the easiest way to ease up the pain on the FBI and the CIA is by deporting these people because we have a big problem on our hands in this country, and it will only be settled with deportations of these illegals.
 
 [00:23:59] Art Bell:  
 Well, I've always wondered why we don't enforce the law. I mean, there's a law against illegally coming to America. Period. And what we do is we gather up several million, many million illegals, and then we give them amnesty and make them citizens. And we say we're never doing this anymore. We pass laws, then we don't follow the laws, and then we have another amnesty for illegal aliens. And now they're talking about another one. It's an insane policy. It means the whole damn thing doesn't work.
@@ -1786,7 +1798,7 @@ Hi. Hi, Art.
 Yes, sir.
 
 [01:55:52] Caller 27 (John):  
-This is John from [inaudible], Minnesota.
+This is John, [unclear] John from [unclear: Goodland], Minnesota.
 
 [01:55:55] Art Bell:  
 Hi, John.

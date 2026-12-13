@@ -526,10 +526,16 @@ Now, why am I not surprised?
 There inside the face, there is a heckload of imagery, Egyptian imagery. I'm sorry, I'm giving too much away.
 
 [00:31:31] Art Bell:  
-I can't believe it. Why? Is there any way? [unclear: Mars.]
+I can't believe it.
+
+[00:31:34] Richard C. Hoagland:  
+Why?
+
+[00:31:35] Art Bell:  
+Is there any way-
 
 [00:31:36] Richard C. Hoagland:  
-Why?
+Art, Art, why?
 
 [00:31:37] Art Bell:  
 Well, we need why. Anyway, well, I don't know why, Richard. The face many people think of as solid. I mean, maybe not after this movie.

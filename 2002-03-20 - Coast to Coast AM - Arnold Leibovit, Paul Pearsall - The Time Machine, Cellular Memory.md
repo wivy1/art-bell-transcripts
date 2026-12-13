@@ -2068,19 +2068,22 @@ Sure is. Wildcard line, you're on the air with Dr. Pearsall. Hi.
 Thanks. This is Susan in the Detroit area.
 
 [02:37:13] Art Bell:  
-Susan in Detroit. You're going to have to kind of yell out this one. You're not too loud. Go ahead.
+Susan in Detroit. You're going to have to kind of yell at us, hon. You're not too loud. Go ahead.
 
 [02:37:17] Caller 3 (Susan):  
 CKLW.
 
 [02:37:17] Art Bell:  
-Right. [unclear: Say] Detroit.
+Right.
 
-[02:37:19] Caller 3 (Susan):  
-Hi there. I'm a WSU person
+[02:37:19] Paul Pearsall:  
+Did you say Detroit?
 
-[02:37:22] Paul Pearsall:  
-Too. Oh, you know, I had my transplant in Detroit.
+[02:37:20] Caller 3 (Susan):  
+Hi there. I'm a WSU person too.
+
+[02:37:23] Paul Pearsall:  
+Oh, you know, I had my transplant in Detroit.
 
 [02:37:26] Caller 3 (Susan):  
 Yeah, you know, I'm confused. This off the... Well, this is not the main question. Was it a bone marrow transplant or a heart transplant?
@@ -2322,10 +2325,10 @@ Yeah, well, that's been suggested too. No, no,
 There's tons. I know that they didn't want to get into the miracle issue today, but the research on miracles again pushes the envelope far beyond this. And
 
 [02:47:24] Art Bell:  
-Well, we should do an entire program on that. Is what I am [unclear: lately] suggesting.
+Well, we should do an entire program on that, is what I am blatantly suggesting.
 
-[02:47:29] Paul Pearsall:  
-Really important follow-up to this show.
+[02:47:28] Paul Pearsall:  
+I, I think it would be a really important follow-up to this show.
 
 [02:47:31] Art Bell:  
 Okay, and so there is contact information if people will go to your books, and your books are on my website, linked, all linked on my website.

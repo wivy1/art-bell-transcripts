@@ -554,13 +554,13 @@ Exactly.
 But it gets absolutely no serious coverage here. It's as if it's not really happening. And why that is, I don't know. But it's going to take Dan Rather, Brokaw, Jennings- when, when, when the Mexico sighting story hits one of the national newscasts or hits the front page of the New York Times, which probably seems unlikely, that's when people are going to pay attention to it. Why that hasn't happened, I don't know. Because it, as you mentioned, it keeps happening on a frequent basis.
 
 [00:54:58] Art Bell:  
-[unclear: That many people to see it.] We'll be right back. George Knapp is my guest. This is Dreamland.
+That many people to see it. We'll be right back. George Knapp is my guest. This is Dreamland.
 
 [00:55:13] Unknown Speaker 3:  
 Issues and ideals, conversation and controversy. You have it all on Talk One and Two.
 
 [00:55:20] Art Bell:  
-[unclear: UFOs, takes.] He nevertheless continues, as do we. If you have questions and would like to ask George a question- he's been into this investigation now for years. Here are the phone numbers, and we're going to open the lines.
+UFOs, uh, takes. He nevertheless continues, as do we. If you have questions and would like to ask George a question- he's been into this investigation now for years. Here are the phone numbers, and we're going to open the lines.
 
 If you have never called the program at all, first-time callers can reach us at area code 702-727-1222, 702-727-1222. The wildcard line's area code 702-727-1295, or 1295. Toll-free west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. East of the Rockies. Anywhere out east of the Rockies, it's 1-800-825-5033. Again, 1-800-825-5033, east of the Rockies. George, are you there?
 

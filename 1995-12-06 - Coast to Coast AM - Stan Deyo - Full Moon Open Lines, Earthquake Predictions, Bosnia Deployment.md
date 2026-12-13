@@ -629,51 +629,51 @@ We're
 Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  
-I know, I know. Are you getting that edge too? Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do.Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words,I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic.How do you feel about that? West of the Rockies, you're on the air. Hello.
+I know, I know. Are you getting that edge too? Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do. Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words, I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic. How do you feel about that? West of the Rockies, you're on the air. Hello.
 
-[01:08:18] Caller 12:  
+[01:08:18] Caller 12 (Joe):  
 Hey, Art, how you doing? This is Joe from L.A.
 
 [01:08:21] Art Bell:  
 Hi, Joe.
 
-[01:08:22] Caller 12:  
+[01:08:22] Caller 12 (Joe):  
 Hey, you know, you got to watch the quickening. You got to watch how many passports to Switzerland go through, and then you'll know that it's the quickening.
 
 [01:08:31] Art Bell:  
 Really?
 
-[01:08:32] Caller 12:  
+[01:08:32] Caller 12 (Joe):  
 Yeah. Because that's where if I ever didn't get any money, I'm gonna go to Switzerland, and live out my life.
 
 [01:08:39] Art Bell:  
 Live out your life in Switzerland.
 
-[01:08:41] Caller 12:  
+[01:08:41] Caller 12 (Joe):  
 Yeah, anyway, you know, because it's a nice country and it's neutral.
 
 [01:08:47] Art Bell:  
 Well, I'm not sure it's exempt. I haven't had a good look at the map. I don't know what the Swiss have to face, but. Yeah.
 
-[01:08:53] Caller 12:  
+[01:08:53] Caller 12 (Joe):  
 Hey, anyway, what about the Bosnia and Bosnia Herzegovina? It's the Mujahideen and the Shiite Muslims over there. How come Bill Clinton's backing a some terrorist organizations there?
 
 [01:09:08] Art Bell:  
 Well, the Mujahideen are supposed to be moving on out.
 
-[01:09:11] Caller 12:  
+[01:09:11] Caller 12 (Joe):  
 Really? Yeah. Where'd you get that from?
 
 [01:09:14] Art Bell:  
 That's part of the peace agreement.
 
-[01:09:15] Caller 12:  
+[01:09:15] Caller 12 (Joe):  
 And what about the the Shiite Muslims that are there? Are they going to
 
 [01:09:20] Art Bell:  
 Calm down? Muslims are. Are they going to come down? How do I know? No, they're not. Is the killing going to stop there? No, it's not. No, the answer is no.
 
-[01:09:29] Caller 12:  
+[01:09:29] Caller 12 (Joe):  
 What about?
 
 Do you think that they'll they'll spread their own terrorists? You know, like maybe mortar their own troops, mortar some of our troops, and then put some Serb scarfs down and braids down and stuff, and blame it on the Serbs?
@@ -916,7 +916,7 @@ On
 The
 
 [01:18:29] Art Bell:  
-Radio. Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back.West of the Rockies, you're on the air.
+Radio. Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.
 
 [01:18:50] Caller 15:  
 Hey, Art, baby, what's happening?
@@ -991,7 +991,7 @@ Yes.
 Really.
 
 [01:20:11] Caller 17:  
-Your theme song.Yeah.
+Your theme song. Yeah.
 
 [01:20:18] Art Bell:  
 You like that?
@@ -1003,7 +1003,7 @@ Oh yes. Art Bell is Cusco.
 Cusco is Art Bell. Art Bell is Cusco. We could chant that. Well, okay, everybody. That marks the marks the end of this hour. We'll be back.
 
 [01:22:10] Art Bell:  
-Live talk radio in the nighttime, because this radio station cares enough to have it on for you. While the competition repeats, regurgitates, recycles relentlessly, again and again and again. I'm Art Bell. Good to be with you. The president has vetoed the Republicans' budget. Says he'll come up with his own. Cut in different places. Still do it in seven years. We'll see. Be interesting to see. That should be, he says, submitted today. Sent all the way down to the Lyndon Baines Johnson Memorial Library to get the pen, the very pen used by Lyndon to do the veto. Then when he pulled it out, by the way, it wouldn't write. Couldn't get any ink to come out of it. And I'll leave that there. They're going after Newt Gingrich. Ten to nothing vote in the ethics committee to go after Gingrich. It'll be a narrow inquiry, special counsel type deal. The Democrats are going after Gingrich big time, vilifying him. His approval rating down, disapproval rating way up. It is payback time. Jim Wright was the one pretty much done in by Newt Gingrich, and this is political payback. There's no doubt about it. Newt's not taking it real well. He said yesterday he's just about had it. Newt has come to that point before, and almost sounding like he's going to quit, you know, walk away. But he didn't do it, and my guess is he will not this time. First time I actually thought he might. He was really discouraged. The big news, such as it is, I'm sorry to say, comes from Gordon Michael Scallion, and there are a lot of radio stations joining at this hour. So I am going to read to you exactly what Gordon sent me earlier today. Okay. Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning in December of 1995. See Earth Changes report published in March of 95. It signals the beginning of my third four quake scenario for 1995. will now progress quickly. On Friday, December 8th, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday the 8th at 9 a.m. Eastern Time. He goes on. I regret my health is such I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update with you for up to an hour via phone at 10 a.m. or 2 p.m. Eastern on the 8th, which is Friday, and I have taken him up on the 2 p.m. Eastern time, 11 o'clock here. So I will record that should it occur and play it back Friday night, Saturday morning, which he suggests I could do. He goes on. I do not wish to alarm anyone, but I now sense we're very close to major geologic events occurring in the U.S. and elsewhere. Since both of my earlier, this is an important line, since both of my earlier four quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas ought to be prepared, no differently than should a hurricane warning be posted. I pray the visions I'm seeing are wrong, and if it should turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael. So there you've got it. I've been the lucky guy who's been chewing on this fax all day long, trying to decide what to do with it. Now, it's only prophecy. It doesn't mean it's going to come true. However, I've been watching and monitoring very carefully the prophecy of Gordon Michael Scallion, and I must tell you it has been terribly accurate. In that time I have been watching, and I could name the Caribbean volcanic action. I could name Mount Vesuvius and Etna. I could name the cycles of quakes he has predicted accurately thus far. He predicted the final cycle would begin should it occur in December of ' 95. He predicted all this back in March. It's documented. Now, your attitude about prophecy is your attitude, and you may consider it pure bunk. I'm not sitting here saying it's going to happen, but I do not consider it pure bunk. Okay. And I say that based on his accuracy record, insofar as I've been able to watch it. number one. Number two, I have a pretty good sense of people. You know, even though I let people come on here and say what they want to say, I generally know when I'm hearing bunk. I leave that up to you to decide when you're hearing bunk. In my private conversations with Gordon Michael, as well as my public ones, there's not a lot of difference, frankly. He is as passionate and devoted and believing in what he says privately as he is publicly. So it is all up to you, and you can dismiss it. But I will do this on Friday, and I will play it back Friday night, Saturday morning for you, and we will ask the appropriate questions.Several other faxes. Art, Susie here, Orange County, Southern California. I'm the gal. I said I feel like a long-tailed cat in a room full of rocking chairs. Couldn't get more nervous than that. Well, I've not been able to listen to you since early last week, but for three days I've been having those headaches and that feeling. Told my husband two days ago, I'm going to the store. I'm going to stock up on cases of canned goods and get more water. Something is going to happen. Can only presume that all of us who have had those feelings are in tune, so to speak. Will you do an interview with Scallion and upload it to us Friday night? Thank you. Yes, assuming it comes off, I certainly will. This from Fairbanks, Alaska. Bob, Linda, and Alex sent it. Aren't the last few days in Fairbanks have been rather cold, ranging from lows of minus 60 degrees Fahrenheit in the low-lying areas to highs in the minus 30 degree Fahrenheit area. Too cold, in fact, to turn the satellite dish to listen to the first two hours of Coast Live. Tonight it's up to 23 below. The temperatures are not unusual, but the shallow snowpack definitely is. If we don't get a lot more snow, the frost, according to the experts, could reach twelve feet into the ground, and that will raise hell with water lines and septic systems. You've got to remember, snow acts as a blanket. As to the latest Clinton approval poll, and it is fifty-one percent now. Don't you think the question asked when something like this-do you want to see peace in Bosnia? It could have. Somebody faxed me and said I was nothing but a dinosaur, referring to what's coming. Art, with respect to the comments about the dinosaurs, sixty-five million years ago. Let's go back to the beginning, shall we? Two to four billion years ago, so the story goes, there was nothing but water and chemicals from dissolved rocks. Did the rocks care? How do you get personality from rocks? In other words, then it don't matter. You might just as well accept the pointlessness of life. I'm glad I have more than this, Bob W. The pointlessness of life. I don't feel that at all. How many of you feel that way? That life is really quite a pointless thing. It is not. There are many validations and reasons for life, and one is consciousness, and one is love, and there are many, many things you could cite as reasons for living, for life. This is interesting, Jim in Custer, Washington. Jim and Don say, " Hey, Art, my reliable sources, plural, say that Texas just declared their sovereignty." Well, I wonder what he means by that. They passed a Tenth Amendment provision, or they-they're leaving the Union, or what exactly, Jim and Don? Do you mean? I hadn't heard about that. First-time caller line, you're on the air.
+Live talk radio in the nighttime, because this radio station cares enough to have it on for you. While the competition repeats, regurgitates, recycles relentlessly, again and again and again. I'm Art Bell. Good to be with you. The president has vetoed the Republicans' budget. Says he'll come up with his own. Cut in different places. Still do it in seven years. We'll see. Be interesting to see. That should be, he says, submitted today. Sent all the way down to the Lyndon Baines Johnson Memorial Library to get the pen, the very pen used by Lyndon to do the veto. Then when he pulled it out, by the way, it wouldn't write. Couldn't get any ink to come out of it. And I'll leave that there. They're going after Newt Gingrich. Ten to nothing vote in the ethics committee to go after Gingrich. It'll be a narrow inquiry, special counsel type deal. The Democrats are going after Gingrich big time, vilifying him. His approval rating down, disapproval rating way up. It is payback time. Jim Wright was the one pretty much done in by Newt Gingrich, and this is political payback. There's no doubt about it. Newt's not taking it real well. He said yesterday he's just about had it. Newt has come to that point before, and almost sounding like he's going to quit, you know, walk away. But he didn't do it, and my guess is he will not this time. First time I actually thought he might. He was really discouraged. The big news, such as it is, I'm sorry to say, comes from Gordon Michael Scallion, and there are a lot of radio stations joining at this hour. So I am going to read to you exactly what Gordon sent me earlier today. Okay. Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning in December of 1995. See Earth Changes report published in March of 95. It signals the beginning of my third four quake scenario for 1995. will now progress quickly. On Friday, December 8th, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday the 8th at 9 a.m. Eastern Time. He goes on. I regret my health is such I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update with you for up to an hour via phone at 10 a.m. or 2 p.m. Eastern on the 8th, which is Friday, and I have taken him up on the 2 p.m. Eastern time, 11 o'clock here. So I will record that should it occur and play it back Friday night, Saturday morning, which he suggests I could do. He goes on. I do not wish to alarm anyone, but I now sense we're very close to major geologic events occurring in the U.S. and elsewhere. Since both of my earlier, this is an important line, since both of my earlier four quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas ought to be prepared, no differently than should a hurricane warning be posted. I pray the visions I'm seeing are wrong, and if it should turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael. So there you've got it. I've been the lucky guy who's been chewing on this fax all day long, trying to decide what to do with it. Now, it's only prophecy. It doesn't mean it's going to come true. However, I've been watching and monitoring very carefully the prophecy of Gordon Michael Scallion, and I must tell you it has been terribly accurate. In that time I have been watching, and I could name the Caribbean volcanic action. I could name Mount Vesuvius and Etna. I could name the cycles of quakes he has predicted accurately thus far. He predicted the final cycle would begin should it occur in December of ' 95. He predicted all this back in March. It's documented. Now, your attitude about prophecy is your attitude, and you may consider it pure bunk. I'm not sitting here saying it's going to happen, but I do not consider it pure bunk. Okay. And I say that based on his accuracy record, insofar as I've been able to watch it. number one. Number two, I have a pretty good sense of people. You know, even though I let people come on here and say what they want to say, I generally know when I'm hearing bunk. I leave that up to you to decide when you're hearing bunk. In my private conversations with Gordon Michael, as well as my public ones, there's not a lot of difference, frankly. He is as passionate and devoted and believing in what he says privately as he is publicly. So it is all up to you, and you can dismiss it. But I will do this on Friday, and I will play it back Friday night, Saturday morning for you, and we will ask the appropriate questions. Several other faxes. Art, Susie here, Orange County, Southern California. I'm the gal. I said I feel like a long-tailed cat in a room full of rocking chairs. Couldn't get more nervous than that. Well, I've not been able to listen to you since early last week, but for three days I've been having those headaches and that feeling. Told my husband two days ago, I'm going to the store. I'm going to stock up on cases of canned goods and get more water. Something is going to happen. Can only presume that all of us who have had those feelings are in tune, so to speak. Will you do an interview with Scallion and upload it to us Friday night? Thank you. Yes, assuming it comes off, I certainly will. This from Fairbanks, Alaska. Bob, Linda, and Alex sent it. Aren't the last few days in Fairbanks have been rather cold, ranging from lows of minus 60 degrees Fahrenheit in the low-lying areas to highs in the minus 30 degree Fahrenheit area. Too cold, in fact, to turn the satellite dish to listen to the first two hours of Coast Live. Tonight it's up to 23 below. The temperatures are not unusual, but the shallow snowpack definitely is. If we don't get a lot more snow, the frost, according to the experts, could reach twelve feet into the ground, and that will raise hell with water lines and septic systems. You've got to remember, snow acts as a blanket. As to the latest Clinton approval poll, and it is fifty-one percent now. Don't you think the question asked when something like this-do you want to see peace in Bosnia? It could have. Somebody faxed me and said I was nothing but a dinosaur, referring to what's coming. Art, with respect to the comments about the dinosaurs, sixty-five million years ago. Let's go back to the beginning, shall we? Two to four billion years ago, so the story goes, there was nothing but water and chemicals from dissolved rocks. Did the rocks care? How do you get personality from rocks? In other words, then it don't matter. You might just as well accept the pointlessness of life. I'm glad I have more than this, Bob W. The pointlessness of life. I don't feel that at all. How many of you feel that way? That life is really quite a pointless thing. It is not. There are many validations and reasons for life, and one is consciousness, and one is love, and there are many, many things you could cite as reasons for living, for life. This is interesting, Jim in Custer, Washington. Jim and Don say, " Hey, Art, my reliable sources, plural, say that Texas just declared their sovereignty." Well, I wonder what he means by that. They passed a Tenth Amendment provision, or they-they're leaving the Union, or what exactly, Jim and Don? Do you mean? I hadn't heard about that. First-time caller line, you're on the air.
 
 [01:32:57] Caller 17:  
 Yes. Good morning, Art.
@@ -1201,7 +1201,7 @@ Yes, yes. To answer your question, I believe that.
 I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other. stuff, you know. You look at, there's going to be three million people in prison in in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
-Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes.Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
+Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes. Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
 
 [01:39:54] Caller 19:  
 Well, hi, Art. How are you doing?
@@ -1303,7 +1303,7 @@ Also. Okay, well, I'm glad you've got us.
 Thank you very much.
 
 [01:44:53] Art Bell:  
-Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KDRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk.You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
+Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KDRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
 
 [01:45:55] Caller 21:  
 Doctor Democrat.
@@ -1826,7 +1826,7 @@ Okay, and also once you have
 Technology,
 
 [02:01:03] Art Bell:  
-No matter how stealthy they tried to make the B two, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B two, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B twos? So maybe maybe it does work. Maybe they don't have the same kind of stealth system.System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you! That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be
+No matter how stealthy they tried to make the B two, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B two, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B twos? So maybe maybe it does work. Maybe they don't have the same kind of stealth system. System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you! That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be
 
 [02:03:09] Art Bell:  
 Right back.
@@ -2021,75 +2021,81 @@ Have a good one, Stan.
 Thanks, Art.
 
 [02:17:47] Art Bell:  
-Bye-bye. Take care. Down under, that's Stan Deyo in Perth, Australia, and oh boy, we'll be right back.West of the Rockies, you're on the air.
+Bye-bye. Take care. Down under, that's Stan Deyo in Perth, Australia, and oh boy, we'll be right back. West of the Rockies, you're on the air.
 
-[02:18:03] Caller 27:  
-Hi, this is Kathy in Landers, California.
+[02:18:03] Caller 27 (Kathy):  
+Hi, this is-
+
+[02:18:04] Art Bell:  
+Hi.
+
+[02:18:05] Caller 27 (Kathy):  
+Kathy in Landers, California.
 
 [02:18:07] Art Bell:  
 Hi, Kathy.
 
-[02:18:07] Caller 27:  
+[02:18:07] Caller 27 (Kathy):  
 I have been wanting to call you for a long time and tried several times.
 
 [02:18:10] Art Bell:  
 Okay, well you've got me now.
 
-[02:18:12] Caller 27:  
+[02:18:12] Caller 27 (Kathy):  
 Well, I like to tell you, I've lived out here for about 18 years now, and went through the Big Landers earthquake out here, and ever since then, including the day that it happened, for about a month after that, we got straight, solid, white haze in our desert, all around us for about
 
 [02:18:33] Art Bell:  
 A month. White haze.
 
-[02:18:35] Caller 27:  
+[02:18:35] Caller 27 (Kathy):  
 White haze. It looked like looked like clouds coming up out of the ground.
 
 [02:18:39] Art Bell:  
 Well, I suppose it was dust, literally kicking up out of the ground.
 
-[02:18:43] Caller 27:  
+[02:18:43] Caller 27 (Kathy):  
 I don't think so for a month.
 
 [02:18:45] Art Bell:  
 What do you think it was?
 
-[02:18:47] Caller 27:  
+[02:18:47] Caller 27 (Kathy):  
 I think it was heat. Heat. Yeah, steam, vapor.
 
 [02:18:54] Art Bell:  
 Well, they should have been able to determine what it was.
 
-[02:18:57] Caller 27:  
+[02:18:57] Caller 27 (Kathy):  
 Well, apparently, I talked to a geophysicist that had come up here to the area.
 
 [02:19:02] Art Bell:  
 Right.
 
-[02:19:03] Caller 27:  
+[02:19:03] Caller 27 (Kathy):  
 And I told him that I was, you know, really shaken up by the earthquake and how I felt about it. And I told him that I thought there was volcanic activity.
 
-[02:19:14] Caller 27:  
+[02:19:14] Caller 27 (Kathy):  
 You said, " Well,
 
-[02:19:15] Caller 27:  
+[02:19:15] Caller 27 (Kathy):  
 What does your paper say?" And I said, " Nothing." And I said, " They won't tell us anything." Well, there's, you know, volcanic rock all around out here.
 
 [02:19:24] Art Bell:  
 Yes.
 
-[02:19:25] Caller 27:  
+[02:19:25] Caller 27 (Kathy):  
 You know, like five miles from my house. The crack, the forty-three mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
 
 [02:19:42] Art Bell:  
 Right
 
-[02:19:43] Caller 27:  
+[02:19:43] Caller 27 (Kathy):  
 Areas that are so deep that you can't see the bottom, and it's starting to get white again out here.
 
 [02:19:49] Art Bell:  
 That's always been one of my biggest fears, Kathy. The earth opening up and falling in. I don't I don't like that.
 
-[02:19:56] Caller 27:  
+[02:19:56] Caller 27 (Kathy):  
 As a kid, I always thought it was you know fantasy when they talked about that. You know, in the dinosaur movies and
 
 [02:20:03] Art Bell:  
@@ -2098,19 +2104,19 @@ Stuff.
 [02:20:04] Art Bell:  
 Sure.
 
-[02:20:04] Caller 27:  
+[02:20:04] Caller 27 (Kathy):  
 I tell you what, it's true. It's real.
 
 [02:20:07] Art Bell:  
 You feel like some future fossil fuel, Kathy?
 
-[02:20:10] Caller 27:  
+[02:20:10] Caller 27 (Kathy):  
 Yeah, I do. You know, ever since then, I slept out in the tent on on the front lawn for well, until I got too cold to sleep out there.
 
 [02:20:19] Art Bell:  
 People who have not been through earthquakes don't understand it. I've been through many, and I understand what you're saying. It is so frightening.
 
-[02:20:28] Caller 27:  
+[02:20:28] Caller 27 (Kathy):  
 I was born and raised in California and never have been afraid of earthquakes, never. But this was worse than anything that I've ever experienced or would want to experience again.
 
 [02:20:38] Art Bell:  
@@ -2432,7 +2438,7 @@ I
 Just got in and I just came through the door.
 
 [02:36:04] Art Bell:  
-I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world.East of the Rockies, you're on the air.
+I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world. East of the Rockies, you're on the air.
 
 [02:36:50] Caller 35:  
 Yes, I have your answer for the for the quickening there.

@@ -398,7 +398,7 @@ Yeah, particularly.
 Oh, I guess I better watch out then, huh?
 
 [00:27:03] Art Bell:  
-[unclear: Can]
+[Laughter]
 
 [00:27:03] Caller 6 (Kelly):  
 I drive feeder for UPS.
@@ -4074,7 +4074,7 @@ Yes, in Eugene, Oregon.
 Sure.
 
 [02:33:10] Art Bell:  
-[unclear: I'll] turn your radio off.
+Uh, turn your radio off.
 
 [02:33:12] Caller 53:  
 I got it.

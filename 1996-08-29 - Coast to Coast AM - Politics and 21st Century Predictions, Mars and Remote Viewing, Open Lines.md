@@ -471,8 +471,8 @@ Well, personally, I do not believe that the USA and the world cannot take anothe
 [00:46:51] Art Bell:  
 Yes, yes, it can.
 
-[00:46:52] Art Bell:  
-Yes, it can.
+[00:46:52] Caller 12 (Larry):  
+Yes, it can?
 
 [00:46:53] Art Bell:  
 Yes, it can. We'll survive, Bill Clinton.
@@ -2666,7 +2666,7 @@ That-that's horrible. Not played. I thought it was just tax code manipulation. T
 No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15 percent right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between four and four and a half trillion dollars, and that's the only only unmortgaged money in the whole country.
 
 [02:40:19] Art Bell:  
-That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order,Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First time caller line, you are on the air.
+That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First time caller line, you are on the air.
 
 [02:40:54] Caller 51 (Vicky):  
 Hi. Hi, Artie.

@@ -470,7 +470,10 @@ Well, and and okay, now I had to tell you, I was at a meeting where this guy was
 So you're open.
 
 [00:37:44] Frances Emma Barwood:  
-I am real curious, and I think if it was something that wanted, you know, to do harm, they would have done it.
+I am real curious, and I think if it was something that wanted, you know, to do harm-
+
+[00:37:49] Art Bell:  
+They, they would have done it.
 
 [00:37:50] Frances Emma Barwood:  
 They would have done it.

@@ -117,7 +117,7 @@ He'll have the Mexicans paying for the lower half. You know, Art. I wanted to sa
 You didn't hurt them, did you?
 
 [00:20:04] Caller 2:  
-No, no. I had to have the Humane Society come pick them up, but they were very they were trained to be very vicious. But I talked to a guy that used them for used another three of them for other dogs. They were all Rottweilers, and he used three females for security with himself. And he said  they never stay alongside him when he patrols in the dark. He said they surround the buildings and keep him in sight. And when he has a confrontation with somebody, the dogs come up secretively and stand around the person, and the person doesn't even know they're there until there's some kind of physical confrontation, and they just unload on the person. So they're very good about patrolling. They don't bark a lot.
+No, no. I had to have the Humane Society come pick them up, but they were very they were trained to be very vicious. But I talked to a guy that used them for used another three of them for other dogs. They were all Rottweilers, and he used three females for security with himself. And he said he, they never, he said they never stay alongside him when he patrols in the dark. He said they surround the buildings and keep him in sight. And when he has a confrontation with somebody, the dogs come up secretively and stand around the person, and the person doesn't even know they're there until there's some kind of physical confrontation, and they just unload on the person. So they're very good about patrolling. They don't bark a lot.
 
 [00:20:49] Art Bell:  
 Okay, you've never been in radio, right?

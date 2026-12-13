@@ -249,10 +249,10 @@ Yeah, people need to understand that originally, in response to the FOIA request
 Yeah.
 
 [00:22:30] Art Bell:  
-Then that was followed up with a second document. [unclear] documents had not been found. They checked the same
+Then that was followed up with a second document that said, "Oh no, documents had not been found." They checked the-
 
 [00:22:36] Peter Gersten:  
-Document.
+Yeah, same document.
 
 [00:22:37] Art Bell:  
 Yeah.

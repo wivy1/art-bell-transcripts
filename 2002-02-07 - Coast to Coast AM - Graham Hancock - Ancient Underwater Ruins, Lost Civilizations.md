@@ -145,67 +145,67 @@ As if he was trying to touch what he was seeing. At that time.
 [00:37:32] Art Bell:  
 That's pretty cool. Yeah. Maybe your son is the heir apparent to John Edward, you know, the crossing over guy. Maybe he's a budding young psychic who will be next in line to be the greatest. Who knows? Sees mom's third eye. East of the Rockies, you're on the air. Hello.
 
-[00:37:53] Caller 3 (Mal Reese):  
+[00:37:53] Caller 3 (Maurice):  
 Hello, Art.
 
 [00:37:54] Art Bell:  
 Hello, sir.
 
-[00:37:55] Caller 3 (Mal Reese):  
-This is Mal Reese calling from St. Louis, listening to Big 550.
+[00:37:55] Caller 3 (Maurice):  
+This is Maurice calling from St. Louis, listening to Big 550.
 
 [00:37:58] Art Bell:  
 Uh huh. Oh, you bet.
 
-[00:38:01] Caller 3 (Mal Reese):  
+[00:38:01] Caller 3 (Maurice):  
 Hey, I have a great animal communicator for you. I don't know if you've had him as a guest yet. His name is Bill Northern.
 
 [00:38:07] Art Bell:  
 No, I don't think so. But I'm after really somebody really good. I really, really, really want to know what animals think and what they're all about. You know, this is what if you study it just a little bit. It's so amazing. It really is. Animals are so amazing. People don't want to study it because they don't want to think about animals having intelligence and souls and all the rest of it.
 
-[00:38:33] Caller 3 (Mal Reese):  
+[00:38:33] Caller 3 (Maurice):  
 Well, I think you will be very, very pleased with this guest, Bill Northern.
 
 [00:38:37] Art Bell:  
 Put me in contact with him.
 
-[00:38:38] Caller 3 (Mal Reese):  
+[00:38:38] Caller 3 (Maurice):  
 I'll send you an email.
 
 [00:38:39] Art Bell:  
 Okay.
 
-[00:38:40] Caller 3 (Mal Reese):  
+[00:38:40] Caller 3 (Maurice):  
 And my question, I really wanted to get to. You seem like a pretty knowledgeable guy. I was wanting to ask you, does how does we're not legally at war with Afghanistan, are we? Congress not legally right. Congress has to declare war.
 
 [00:39:01] Art Bell:  
 We are not constitutionally at war with them. How about that?
 
-[00:39:05] Caller 3 (Mal Reese):  
+[00:39:05] Caller 3 (Maurice):  
 Yeah, right. That's what I was wondering. I was pretty sure we weren't.
 
 [00:39:08] Art Bell:  
 And on the other hand, they're calling it a war, not a police action. So exactly. I guess in today's modern world, you can have wars that aren't constitutional. I don't know how that happens, but what happens because they say it. Yeah, exactly. We are at war, right?
 
-[00:39:23] Caller 3 (Mal Reese):  
+[00:39:23] Caller 3 (Maurice):  
 Pretty much the point I'm trying to get at here is they say we're at war, but we're not officially at war against Afghanistan.
 
 [00:39:30] Art Bell:  
 You know, I'm not. I'm not overly disturbed by it. I mean, right. I mean, look what they did us. So, as far as I'm concerned, screw them. You know, they knocked down two of our big buildings. It's not just an isolated dude or dudes who did this. It's a virtually a criminal element that was running an entire country. So we're going over there and we're kicking their asses, and I think it's entirely proper.
 
-[00:39:57] Caller 3 (Mal Reese):  
+[00:39:57] Caller 3 (Maurice):  
 Yeah. The only thing I'm just a little confused on is if it's not a actually declared war, is I was going to get to the John Walker Lindh or-
 
 [00:40:10] Art Bell:  
 Oh, the American Taliban.
 
-[00:40:12] Caller 3 (Mal Reese):  
+[00:40:12] Caller 3 (Maurice):  
 Right.
 
 [00:40:12] Art Bell:  
 Yes.
 
-[00:40:13] Caller 3 (Mal Reese):  
+[00:40:13] Caller 3 (Maurice):  
 And I was just wondering how you try somebody for treason if we're not officially at war.
 
 [00:40:18] Art Bell:  

@@ -102,7 +102,13 @@ Mm-hmm. As if there was no blood in the capillaries.
 There wasn't no blood, nowhere.
 
 [00:09:17] Linda Moulton Howe:  
-Indeed. And you didn't see signs of struggle or tracks around this heifer in the grass this time, [unclear: Major Watts]. Any signs of struggle or tracks around the heifer?
+Indeed. And you didn't see signs of struggle or tracks around this heifer in the grass this time?
+
+[00:09:27] Dennis Clayborn:  
+[unclear] what?
+
+[00:09:28] Linda Moulton Howe:  
+Any signs of struggle or tracks around the heifer?
 
 [00:09:33] Dennis Clayborn:  
 Not around the heifer. There's just that ring in the grass.
@@ -254,7 +260,7 @@ Did you know that babies need most of their shots by the time they are two years
 It's Talk Radio 102 Central Illinois Spotlight, a look ahead at upcoming not-for-profit organization events or programs and services of community interest.
 
 [00:25:13] Evelyn Franklin:  
-Hi, I'm Evelyn Franklin. I'm with the [unclear: Poodle Provenators] Square Dancers. It's a group of energetic youth and adults that like to have good, clean fun square dancing and doing country lines. You can join in that fun by taking square dance lessons starting Sunday, September 18th, from 2 to 5 in the afternoon at the Masonic Hall at 700 South Fourth Street, Morton. It's only $1 per person per week. The instructor is [unclear: Mavis Franklin]. For more information, call Talk Radio 102 or the instructor at 266-9870.
+Hi, I'm Evelyn Franklin. I'm with the [unclear: Poodle] Promenaders Square Dance Club. It's a group of energetic youth and adults that like to have good, clean fun square dancing and doing country lines. You can join in that fun by taking square dance lessons starting Sunday, September 18th, from 2 to 5 in the afternoon at the Masonic Hall at 700 South Fourth Street, Morton. It's only $1 per person per week. The instructor is [unclear: Mavis Franklin]. For more information, call Talk Radio 102 or the instructor at 266-9870.
 
 [00:25:55] Unknown Speaker 4:  
 What's up in Central Illinois? Just listen for Central Illinois Spotlight from Talk Radio 102 FM.
@@ -306,7 +312,7 @@ But today we have, you know, dozens of first-hand eyewitnesses and many, many ot
 Now, if Roswell happened as we think it happened, then the military is in possession of a substantial amount of legitimate UFO wreckage. That is to say, machinery built by a non-human, technically advanced intelligence. And they are probably- This made the-
 
 [00:31:26] Unknown Speaker 6:  
-[unclear: Rock 106]
+Rock 106
 
 [00:31:27] Michael Lindemann:  
 ...disappeared, was shipped out under unusual circumstances, and later disappeared, never to be seen again. Glenn Dennis says that he was told also, "If you speak a word of what you've seen or heard, someone will be picking your bones out of the sand."
@@ -400,7 +406,7 @@ Now, way back in the '60s, a guy named Erich von Däniken said, you know, he thi
 
 Now, we should say too that these others do not appear to be a single group. There seem to have been- this may have been a crossroads, you know, for this part of the galaxy. From what we know, we hear stories to the effect that this is a fascinating planet because it is replete with so many different life forms that that is somewhat of an anomaly in that respect. Well, I don't know if any of that is true. It's an interesting idea.
 
-The, the idea- the, the fact is, however, that there are all over the world incidences of what we what we call out-of-place artifacts and also out-of-place knowledge. For example, why is it that the Sumerians 5,000 or 6,000 years ago knew the precise dimensions and and structure of the solar system? This is something that we didn't know. We didn't know about the planet Pluto, for example, until 1930. We didn't know about Uranus and Neptune until the latter part of the 19th century. And yet the Sumerians knew these planets. They knew their size. They knew their color. They knew how long it took for these planets to go around the sun. This is a fascinating fact. They wrote it all down, so we know it's true, [unclear: even at diagram].
+The, the idea- the, the fact is, however, that there are all over the world incidences of what we what we call out-of-place artifacts and also out-of-place knowledge. For example, why is it that the Sumerians 5,000 or 6,000 years ago knew the precise dimensions and and structure of the solar system? This is something that we didn't know. We didn't know about the planet Pluto, for example, until 1930. We didn't know about Uranus and Neptune until the latter part of the 19th century. And yet the Sumerians knew these planets. They knew their size. They knew their color. They knew how long it took for these planets to go around the sun. This is a fascinating fact. They wrote it all down, so we know it's true. They even had diagrams.
 
 [00:41:40] Art Bell:  
 Michael, it argues two possibilities, really, it seems to me: one that we were visited long ago and given these technologies, or two - and I have a number of guests that have said this recently - that it's possible that there are periodic polar shifts, and that man on, on this planet comes and goes, and that there may have been prior civilizations.
@@ -1090,14 +1096,17 @@ Yes, sir.
 [01:35:44] Art Bell:  
 Good. I think that we ought to pay a lot of attention to the telephones this hour if we can. So let's, let's try it on the toll-free line. You're on the air with Michael Lindemann. Good evening.
 
-[01:35:53] Unknown Speaker 9:  
-Yes, sir.
+[01:35:53] Caller 7:  
+Yes, sir. Did this have-
 
 [01:36:01] Art Bell:  
 So let's, let's try it on the toll-free line. You're on the air with Michael Lindemann. Good evening.
 
 [01:36:06] Caller 7:  
-Yes, sir. Did this have? I'm from Wisconsin, in Milwaukee.
+Yes, sir. Did this have- I'm from Wisconsin, in Milwaukee.
+
+[01:36:10] Art Bell:  
+In Milwaukee, all right.
 
 [01:36:11] Caller 7:  
 And one night, everybody in Milwaukee saw this one UFO going over the city. It was like it was playing a joke. But me and some friends of mine were given some papers. Do you remember Stephan Schwartz's experiment with the Navy?
@@ -1829,7 +1838,13 @@ Right. Send a stamped address self envelope to - let's say that again. A, a stam
 And when you get the declaration, I would appreciate it if you would read it, sign it, send it in to the address on the declaration. But even better yet, when you get it, if you know people who might want a copy, make copies first, hand them out, and then sign it and send it in.
 
 [02:15:47] Art Bell:  
-So you not only don't object to making copies, [unclear: please don't frigid]. And what about people who will make copies and then fax it to other people? Is that legitimate as well?
+So you not only don't object to making copies, you-
+
+[02:15:50] Michael Lindemann:  
+Please, go do it!
+
+[02:15:51] Art Bell:  
+You encourage it. And what about people who will make copies and then fax it to other people? Is that legitimate as well?
 
 [02:15:57] Michael Lindemann:  
 I see no problem with that. Make sure that they get both sides, however. It's a two-sided document.

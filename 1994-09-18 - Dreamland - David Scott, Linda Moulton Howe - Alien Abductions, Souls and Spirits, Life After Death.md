@@ -1015,11 +1015,11 @@ And I kind of believe that that everybody that was ever around is coming back to
 [01:20:51] Art Bell:  
 All right.
 
-[01:20:52] Unknown Speaker 5:  
-Certainly a possibility that
+[01:20:52] David Scott:  
+It's certainly a possibility.
 
 [01:20:55] Art Bell:  
-That they're going to get everybody back in the pool for the big event?
+That, that they're going to get everybody back in the pool for the big event?
 
 [01:20:59] David Scott:  
 Yeah, it's certainly a possibility, but that's again out of my realm of understanding.
@@ -1318,7 +1318,7 @@ It's a- it's a great question. It's one that the individual who's experiencing t
 All right, David. On the first-time caller line, you're on the air with David Scott. Hi.
 
 [01:42:11] Caller 15 (David):  
-Thank you very much, [word unclear]. David from [town unclear], Utah.
+Thank you very much. Uh, David from Ogden, Utah.
 
 [01:42:14] Art Bell:  
 Yes.

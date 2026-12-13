@@ -1989,16 +1989,10 @@ So, what have you done?
 I mean, are you still?
 
 [01:49:17] Caller 17:  
-No, no, no, no. I've moved out of that place. And the computer. The computer's in storage. All I have is the printout of what what I have. Right now. And we. You
+No, no, no, no. I've moved out of that place. And the computer. The computer's in storage. All I have is the printout of what what I have. Right now. And we-
 
 [01:49:29] Art Bell:  
-Know.
-
-[01:49:30] Unknown Speaker 19:  
-[unclear: the]
-
-[01:49:30] Art Bell:  
-The sequel to what you just told me would be, you die.
+You know, the, the, the sequel to what you just told me would be, you die.
 
 [01:49:34] Caller 17:  
 Oh no no no! I got

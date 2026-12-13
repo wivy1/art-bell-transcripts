@@ -525,10 +525,10 @@ No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear 
 Yeah, they-they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
 
 [00:40:28] Art Bell:  
-Okay, so—
+Okay.
 
 [00:40:29] Caller 8:  
-[unclear: It’s]— you know, Shadowfax, just like it sounds. You might want to try to check them out sometime.
+So it, it's, uh, you know, Shadowfax, just like it sounds. You might want to try to check them out sometime.
 
 [00:40:34] Art Bell:  
 I'll do it.
@@ -730,7 +730,7 @@ Yeah, thank you very much for the call. I can see this is going to be a differen
 Well, happy 50th.
 
 [00:54:05] Art Bell:  
-[unclear: No.] thank you.
+Nah, ha, ha. Thank you.
 
 [00:54:06] Caller 11 (Greg):  
 How's it feel?
@@ -1027,7 +1027,7 @@ Well, that yes, all right. That may be so, and that may be underway right now. T
 Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
 [01:06:03] Art Bell's Mother:  
-Hi, honey. [unclear: Yes.]
+Hi, honey. This is-
 
 [01:06:07] Art Bell:  
 No, no, no, no, no, no, no, no, no, no. That's my mom. I already did that. Where's Maria? Oh, here's Maria. It's great to even hear my mom's voice again. Play that one again. So this had something to do with Maria Muldaur, I think.
@@ -1518,7 +1518,7 @@ Hey Art, this is LTH, better known as Little Tony Howell. If you have any proble
 Happy birthday, dear Art. Happy birthday to you.
 
 [01:28:50] Art Bell:  
-Incredible. [unclear: Absolutely.]
+Incredible. Absolutely.
 
 [01:28:53] Recorded Staff Voice:  
 And many more. You'll keep us employed.
@@ -1819,10 +1819,10 @@ There was a once a program on. It was in a short-lived series, but it was wonder
 Good morning, Art.
 
 [01:45:19] Art Bell:  
-[unclear: Good morning.]
+Good mor-
 
 [01:45:20] Caller 23 (Jeff):  
-Jeff from Columbia, Missouri.
+This is Jeff from Columbia, Missouri.
 
 [01:45:20] Art Bell:  
 Yes, Jeff.
@@ -2501,7 +2501,7 @@ Yes, sir. Now I'm calling you on this 800 line from Billings, Montana.
 Billings, Montana.
 
 [02:13:24] Caller 34:  
-[unclear: This is] my home since 1938. I'm happy to talk to you.
+[unclear] been my home since 1938. I'm happy to talk to you.
 
 [02:13:27] Art Bell:  
 Thank you, my friend, Billings, Montana. That's a long time ago. That's right. It's where it all began for this program a decade ago. We're about a decade now at KDWN Las Vegas. It's where it all began. There will be many stories in the book about KDWN Las Vegas. Oh, there'll be some stories.

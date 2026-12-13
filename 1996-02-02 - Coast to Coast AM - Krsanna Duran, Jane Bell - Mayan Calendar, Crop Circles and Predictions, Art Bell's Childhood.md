@@ -903,13 +903,10 @@ Okay, the address is http
 Colon
 
 [01:02:31] Krsanna Duran:  
-Slash slash www dot blue b l u e w a t e r p period com slash and then a tilde and
-
-[01:02:48] Unknown Speaker 3:  
-Then
+Slash slash www dot blue b l u e w a t e r p period com slash and then a tilde, and then-
 
 [01:02:48] Art Bell:  
-Shish.
+Sheesh.
 
 [01:02:49] Krsanna Duran:  
 I know it's almost over. And then b c r i s s e y.
@@ -1247,7 +1244,7 @@ Steve Biltman, and look, that's
 Not. I don't know what that is. West of the Rockies, you're on the air with Krsanna Duran. Hello. Hello there, going once, going twice, going three times, east to the Rockies. You're on the air with Krsanna Duran.
 
 [01:16:37] Caller 6 (Jeff):  
-Ah yes, it's Jeff Markta.
+Ah yes, it's Jeff from Arkansas.
 
 [01:16:39] Art Bell:  
 Hello, Jeff. How's Arkansas?
@@ -1255,11 +1252,8 @@ Hello, Jeff. How's Arkansas?
 [01:16:41] Caller 6 (Jeff):  
 Cold, very cold.
 
-[01:16:42] Unknown Speaker 6:  
-Yeah,
-
-[01:16:45] Caller 6 (Jeff):  
-I had a question concerning a prediction by Nostradamus. I was wondering, does she foresee anything happening around this time where he predicted? I don't know if this could possibly be a UFO or what have you, but he predicted a destroyer coming out of the sky in November of 1999.
+[01:16:44] Caller 6 (Jeff):  
+Yeah, I had a question concerning a prediction by Nostradamus. I was wondering, does she foresee anything happening around this time where he predicted? I don't know if this could possibly be a UFO or what have you, but he predicted a destroyer coming out of the sky in November of 1999.
 
 [01:17:06] Krsanna Duran:  
 Well, that correlates with the biblical prophecies of Wormwood, Wormwood, and it would be very likely to happen if we were like you know we have had the comets coming in and a lot of asteroid activity and and I don't the Dreamspell postulates an asteroid that we're moving into an asteroid belt it includes the asteroid belt or the asteroid you know between over by Mars
@@ -1753,16 +1747,16 @@ Hello, Trish.
 I was just wondering, Ma Bell, what station do you hear Art on in New York? My friend is there and he can't hear it at all anywhere.
 
 [01:36:23] Jane Bell:  
-Well, I've been listening currently to Rochester, which I think is called WHAM
+Well, I've been listening currently to Rochester, which I think is called, uh-
 
-[01:36:29] Art Bell:  
-In Rochester. Yes. Yes.
+[01:36:28] Art Bell:  
+W-H-A-M in Rochester, yes.
 
-[01:36:31] Unknown Speaker 9:  
-And
+[01:36:30] Jane Bell:  
+Yes, yes.
 
-[01:36:31] Jane Bell:  
-He can't get that either. That's that's odd.
+[01:36:31] Caller 15 (Trish):  
+And he can't get that either. That's, that's odd.
 
 [01:36:33] Art Bell:  
 Well, she has it, so.
@@ -1827,28 +1821,28 @@ Well, the difference is a hole as opposed to a big dent. Yes, I did. I did. I wa
 12\. I think so. And you had to campaign for a long time before your father would let you have it.
 
 [01:37:58] Art Bell:  
-And now I'm still into guns, but I've learned a lot. All right, east of the Rockies, you're on the air with Ma Bell. Hello. Hi,
+And now I'm still into guns, but I've learned a lot. All right, east of the Rockies, you're on the air with Ma Bell. Hello.
 
 [01:38:05] Caller 17 (Paul):  
-Ma Bell.
+Hi, Ma Bell.
 
 [01:38:05] Jane Bell:  
 Hi.
 
 [01:38:06] Caller 17 (Paul):  
-This is Paul Al from Temecula, Texas.
+This is Paul [unclear: Al] from San Marcos, Texas.
 
 [01:38:09] Jane Bell:  
-How do you doing?
+How do you do?
 
 [01:38:09] Caller 17 (Paul):  
-I listen to the Radio WOAI, big station.
+I listen to the mighty W-O-A-I.
 
-[01:38:13] Unknown Speaker 10:  
-Yes, indeed, very big.
+[01:38:12] Art Bell:  
+Big station, yes indeed.
 
-[01:38:14] Caller 17 (Paul):  
-And I wanted to know how was it, or did you ever expect Art being as big as he is?
+[01:38:13] Caller 17 (Paul):  
+Very big. And I wanted to know how was it, or did you ever expect Art being as big as he is?
 
 [01:38:25] Jane Bell:  
 When you say as big, do you mean physically or in radio?
@@ -1956,13 +1950,10 @@ Sure,
 I hate them. All right, and when I was a teenager, he asked about the ladies.
 
 [01:42:56] Jane Bell:  
-He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay attention to them. But about the time he became Boy Scout, I think was about the time he maybe was the uniform. It
+He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay attention to them. But about the time he became Boy Scout, I think was about the time he- maybe it was the uniform.
 
-[01:43:11] Unknown Speaker 13:  
-Was. It
-
-[01:43:11] Art Bell:  
-Was Kathy Jarrett, actually.
+[01:43:10] Art Bell:  
+It was, it was Kathy Jarrett, actually.
 
 [01:43:12] Jane Bell:  
 Well, Kathy was in Maryland.
@@ -2043,13 +2034,16 @@ No.
 No. And if you were able to see her on TV when she said that, there was an expression that went with no. West of the Rockies, you're on the air with Ma Bell. Hello. Goodbye. Wildcard line, you're on the air with Ma Bell. Hi.
 
 [01:45:35] Caller 21 (Charlie the Terrible):  
-Yeah, Art. No offense. This is your mother.
+Yeah, Art. No offense. This is your mother?
 
 [01:45:38] Art Bell:  
 No, absolutely is. Yes, this is Charlie the Terrible.
 
-[01:45:42] Caller 21 (Charlie the Terrible):  
-Hi, Charlie. Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
+[01:45:42] Jane Bell:  
+Hi, Charlie.
+
+[01:45:43] Caller 21 (Charlie the Terrible):  
+Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
 [01:46:02] Unknown Speaker 14:  
 Sure.
@@ -2058,13 +2052,10 @@ Sure.
 I honestly believe that children who grow up and get conservative views really that their parents have been rather mean to them, and that's their psychological way of of taking it out on the rest of society, and that's why they're conservative.
 
 [01:46:20] Art Bell:  
-In other words, meanness. In other words, meanness translates. When did
+In other words, meanness. In other words, meanness translates, is what you're saying.
 
-[01:46:23] Unknown Speaker 15:  
-Something?
-
-[01:46:24] Caller 21 (Charlie the Terrible):  
-When did-when did he first start showing signs of being conservative?
+[01:46:23] Caller 21 (Charlie the Terrible):  
+When did some- when did, uh, when did he first start showing signs of being conservative?
 
 [01:46:30] Art Bell:  
 Oh, that's a good question, actually, from a moron.
@@ -2211,13 +2202,10 @@ Well, you'll get used to that after a while. You told me that it wouldn't be any
 This is remarkable technology.
 
 [01:52:00] Jane Bell:  
-Oh,
+Oh, fascinating!
 
-[01:52:01] Unknown Speaker 17:  
-Fascinating! Going to
-
-[01:52:02] Art Bell:  
-Have to remember not to pick my nose or scratch. First time calling the line. You're on the air with Ma Bell. Hi.
+[01:52:01] Art Bell:  
+Going to have to remember not to pick my nose or scratch. First time calling the line. You're on the air with Ma Bell. Hi.
 
 [01:52:09] Caller 26 (Bob):  
 Hi. How you doing there, Art? All right. I don't think I'd ever get through to you. This is Bob in Tacoma.
@@ -2274,10 +2262,7 @@ Who knows?
 Coming of a just a change. Coming of something.
 
 [01:53:10] Jane Bell:  
-Yes, something big and and scary,
-
-[01:53:13] Unknown Speaker 18:  
-Frightening.
+Yes, something big and, and scary, frightening.
 
 [01:53:14] Art Bell:  
 Big footsteps in the background.
@@ -2411,10 +2396,13 @@ Hi. This is Jeff from Columbia, Missouri.
 Hi, Jeff.
 
 [01:56:26] Caller 29 (Jeff):  
-Yeah, it's a little cold out here too. Good thing we have that global warming, or it might be real cold. Yeah,
+Yeah, it's a little cold out here too. Good thing we have that global warming, or it might be real cold.
 
-[01:56:32] Unknown Speaker 22:  
-That's right.
+[01:56:31] Art Bell:  
+Yeah, that's right.
+
+[01:56:32] Jane Bell:  
+Right.
 
 [01:56:33] Caller 29 (Jeff):  
 My question was, did was Art raised in like one central area, or did did he did he travel the country a bit as a child?
@@ -2655,13 +2643,13 @@ Next hour will be even easier. What the heck? So Ma Bell back for one more hour 
 A rare additional hour with my mom here on the radio, something I will treasure. And that, more of that, coming up in a moment. Ma Bell, I call her, and you can too, I guess. I regard what we're doing now as kind of a once in a lifetime opportunity. You know, after what 12 or 15 years to have you out here, and then to be able to have you on the air is really an honor. So, back to the phones, and if anybody has any questions out there, fire away. Now's the time. East of the Rockies, you're on the air with Art and his mom.
 
 [02:03:07] Caller 33:  
-Yes, I wanted to make a comment about the electromagnetic thing again. Basically, I worked for a company, a hardware company, for a while, and one night my wife was picking me up, and I was coming out late, and through long story, the guard at that company did not like my wife,
+Yes, I wanted to make a comment about the electromagnetic thing again. Basically, I worked for a company, a hardware company, for a while, and one night my wife was picking me up, and I was coming out late, and through long story, the guard at that company did not like my wife.
 
-[02:03:32] Unknown Speaker 2:  
-And
+[02:03:32] Art Bell:  
+Mm.
 
-[02:03:34] Caller 33:  
-One night I was coming out late, she said a guard came out and he was talking on his radio, looking directly at her car,
+[02:03:32] Caller 33:  
+And one night I was coming out late, she said a guard came out and he was talking on his radio, looking directly at her car,
 
 [02:03:43] Art Bell:  
 And
@@ -3201,13 +3189,10 @@ Uh huh.
 Well, I'm very flattered that I sound like a teacher because they usually, you know, they usually have some kind of presence and they usually speak good English.
 
 [02:16:28] Caller 40:  
-Huh. huh.
+Uh-huh. Uh-huh.
 
-[02:16:29] Unknown Speaker 27:  
-So
-
-[02:16:30] Jane Bell:  
-Thank you.
+[02:16:29] Jane Bell:  
+So thank you. I think-
 
 [02:16:30] Caller 40:  
 Well, your trip back east will be fine. Don't worry about it.
@@ -3377,17 +3362,11 @@ Thank you. You're a doll.
 [02:20:52] Caller 43 (Fritz):  
 I like her little story, but I got one for her. You know, I've been thinking about President Clinton. I think of him as a shepherd, and Hillary is a crook on our staff.
 
-[02:21:03] Art Bell:  
-Too bad.
-
-[02:21:03] Unknown Speaker 28:  
-Oh, I'm sorry.
+[02:21:03] Caller 43 (Fritz):  
+Too bad. Oh, I'm sorry.
 
 [02:21:05] Art Bell:  
-All right, we
-
-[02:21:05] Unknown Speaker 29:  
-Appreciate.
+All right, we appreciate-
 
 [02:21:06] Caller 43 (Fritz):  
 I like people with a sense of humor, and you got it.
@@ -3411,37 +3390,31 @@ I. It had something to do with your birth.
 Oh, yeah, yeah, that's right, that's right. Did did that end your
 
 [02:21:32] Jane Bell:  
-Marine career? Yes, it ended my Marine career. I was discharged for the convenience of the government when I knew that I was going to have.
+Marine career? Yes, it ended my Marine career. I was discharged for the convenience of the government when I knew that I was going to have, uh, Art.
 
-[02:21:42] Unknown Speaker 30:  
-Pregnant.
+[02:21:42] Art Bell:  
+Sure. Pregnant. You were pregnant, in other words.
 
-[02:21:43] Art Bell:  
-Pregnant. You were pregnant, in other words, and it was convenient for the government to say goodbye. All right, us too, and we'll be right back.
+[02:21:45] Jane Bell:  
+Yes.
+
+[02:21:46] Art Bell:  
+And it was convenient for the government to say goodbye. All right, us too, and we'll be right back.
 
 [02:23:22] Art Bell:  
-Ah, good morning everybody. Good to be here. I'm Art Bell, and my mom is here. It's the only time I think it's probably ever going to happen.
-
-[02:23:30] Unknown Speaker 2:  
-And
-
-[02:23:31] Art Bell:  
-I just got a call from the network, and they said they had been taping this. So anybody out there who wants a copy of this last two hours actually would be able to get it from the network. And I've got a word or two to say about the publisher of my book and my book in a minute too, because we've got a message here from the publisher. So we'll get to that here in a second. I just got a fax. I'm going to read to you. This is Art and Mom together. It says serious fax from Derek in San Diego. He says just heard on KOGO, it is so cold in the Midwest that ears and tails of farm animals are snapping off. This I've never seen anything like this. And I lived in Alaska, and I saw it once. I think get to about 40 something below zero in Anchorage for a very short time. But this is ridiculous. Ridiculous. Listen, my editor Jennifer, who worked with me and still does, and my mom on my book. I guess sent my mom a nice little fax, didn't she?
+Ah, good morning everybody. Good to be here. I'm Art Bell, and my mom is here. It's the only time I think it's probably ever going to happen. And, um, I just got a call from the network, and they said they had been taping this. So anybody out there who wants a copy of this last two hours actually would be able to get it from the network. And I've got a word or two to say about the publisher of my book and my book in a minute too, because we've got a message here from the publisher. So we'll get to that here in a second. I just got a fax. I'm going to read to you. This is Art and Mom together. It says serious fax from Derek in San Diego. He says just heard on KOGO, it is so cold in the Midwest that ears and tails of farm animals are snapping off. This I've never seen anything like this. And I lived in Alaska, and I saw it once. I think get to about 40 something below zero in Anchorage for a very short time. But this is ridiculous. Ridiculous. Listen, my editor Jennifer, who worked with me and still does, and my mom on my book. I guess sent my mom a nice little fax, didn't she?
 
 [02:24:40] Jane Bell:  
 Yes. Hi, Jennifer. We talked on the phone a couple of times. Just great to get this fax from you, and I want to tell you now. I'm glad I have the opportunity to tell you that I think you did a wonderful job on Trey's book. It really makes fascinating reading.
 
 [02:24:56] Art Bell:  
-All right, even
-
-[02:24:57] Unknown Speaker 31:  
-To his
+All right, and so-
 
 [02:24:57] Jane Bell:  
-Mother who knows all the facts. I'm
+Even to his mother who knows all the facts.
 
 [02:25:00] Art Bell:  
-Scared of this signing, you know, that I'm going to go do. Can't shake your head. You got to say something.
+I'm scared of this signing, you know, that I'm going to go do. Can't shake your head. You got to say something.
 
 [02:25:06] Jane Bell:  
 Oh, I think you'll do beautifully. I don't. One of your people wrote it, faxed me last night, and said, "See if you can get Art to go on the Tom Snyder show."
@@ -3801,16 +3774,16 @@ You were one of those too.
 Oh yeah, no, me and my brother both. Oh yeah, we we'd shoot off gunpowder in one particular part of our flower bed, and after a while, nothing would grow but one tiny little weed. That was all you could get to go in there because of all the nitrates. So Art, you are Art. You and I are soul brothers.
 
 [02:35:38] Jane Bell:  
-I want to tell you something about yes,
+I want to tell you something about-
 
 [02:35:40] Caller 50 (John):  
-Ma'am
+Yes, ma'am.
 
 [02:35:40] Jane Bell:  
-About Art and fireworks. We used to go to Florida once in a while on a visit, and he knew that there were fireworks for sale in Florida, and that it was legal to buy them or something. And if he could have run ahead of the car on the way down, he would have done it. It's
+About Art and fireworks. We used to go to Florida once in a while on a visit, and he knew that there were fireworks for sale in Florida, and that it was legal to buy them or something. And if he could have run ahead of the car on the way down, he would have done it.
 
 [02:35:58] Art Bell:  
-True, really is true. And then there were states. I think in the Carolinas, you could buy them there. And you're right; I'd have been out running ahead of the car. Wildcard line, you're on the air with Ma Bell. Hi.
+It's true. Really is true. And then there were states. I think in the Carolinas, you could buy them there. And you're right; I'd have been out running ahead of the car. Wildcard line, you're on the air with Ma Bell. Hi.
 
 [02:36:09] Caller 51 (Mike):  
 Hi, Art. Hello. This is Mike from KSTE, Sacramento.
@@ -3924,22 +3897,22 @@ Well, you know, there's something about a son's relationship with his mom that t
 No, it is not.
 
 [02:40:04] Jane Bell:  
-Oh, she's she's a doll. I'm very fortunate to have such a lovely daughter-in-law. All
+Oh, she's she's a doll. I'm very fortunate to have such a lovely daughter-in-law.
 
 [02:40:10] Art Bell:  
-Right, sir. Thank thank you very much. Oh,
+All right, sir. Thank, thank you very much.
 
-[02:40:12] Unknown Speaker 37:  
-Thank
-
-[02:40:12] Jane Bell:  
-You,
-
-[02:40:12] Unknown Speaker 38:  
-Art.
+[02:40:12] Caller 52:  
+Oh, thank you, Art.
 
 [02:40:13] Art Bell:  
-Take care. Thank you. Let's see, we're beginning to run very short on time here. Wildcard line, you're on the air. Hello.
+Take care.
+
+[02:40:13] Jane Bell:  
+Thank you.
+
+[02:40:14] Art Bell:  
+Uh, Let's see, we're beginning to run very short on time here. Wildcard line, you're on the air. Hello.
 
 [02:40:19] Caller 53:  
 Hi, Art. Hi. And your mom.

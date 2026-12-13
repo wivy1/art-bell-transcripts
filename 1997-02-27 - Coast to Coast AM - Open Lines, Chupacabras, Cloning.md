@@ -2306,7 +2306,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Call Art Bell toll-free, west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:17:29] Art Bell:  
-Actually, I'm nearly always on the edge of out of control. Huh. Top of the morning, everybody. I'm Art Bell. Great to be with you. I've got financial news for you. After the piano part. I mean, you listen to this guy get down on the [unclear].
+Actually, I'm nearly always on the edge of out of control. Huh. Top of the morning, everybody. I'm Art Bell. Great to be with you. I've got financial news for you. After the piano part. I mean, you listen to this guy get down on the piano. Whoo!
 
 [02:17:59] Art Bell:  
 Oh, I'll tell you if I could play the piano like that, I wouldn't be talking. I love piano. 

@@ -1803,14 +1803,14 @@ So that's another story, and and and certainly the human growth hormone story fi
 [02:29:57] Art Bell:  
 I bet it is. East of the Rockies, you are on the air with Doctor Howard and Doctor Klatz. Hi there.
 
-[02:30:03] Caller 3:  
+[02:30:03] Caller 3 (Ted):  
 Oh, how you doing, Art?
 
 [02:30:04] Art Bell:  
 Oh, all right.
 
 [02:30:04] Caller 3:  
-[unclear: Head] in Houston.
+This is Ted in Houston.
 
 [02:30:05] Art Bell:  
 Yes, sir.

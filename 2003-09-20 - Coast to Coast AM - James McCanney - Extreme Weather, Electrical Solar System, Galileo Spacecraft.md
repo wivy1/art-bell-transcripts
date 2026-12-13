@@ -154,55 +154,55 @@ Ali.
 [00:32:18] Art Bell:  
 Take care. Yeah. So a couple little modifications up there. I think that the the Fast Blast is particularly helpful because I don't think of all good questions, and a lot of you during the course of the event of a guest being here have the opportunity to blast one forth. And you're on the air, Coast to Coast AM, on the international line with Art Bell. Hi.
 
-[00:32:42] Caller 3 (Jeff from the UK):  
+[00:32:42] Caller 3 (Jeff):  
 Hello. Yes, it's Jeff calling from the UK.
 
 [00:32:44] Art Bell:  
 The United Kingdom.
 
-[00:32:46] Caller 3 (Jeff from the UK):  
+[00:32:46] Caller 3 (Jeff):  
 Yes, nice to speak with you again.
 
 [00:32:48] Art Bell:  
 How's everything on the other side?
 
-[00:32:50] Caller 3 (Jeff from the UK):  
+[00:32:50] Caller 3 (Jeff):  
 Oh, well, the sun's come up nice, so it's not too bad.
 
 [00:32:54] Art Bell:  
 Mm-hmm. Good.
 
-[00:32:55] Caller 3 (Jeff from the UK):  
+[00:32:55] Caller 3 (Jeff):  
 Yeah, I was just wondering if you'd heard about the sort of progress that's been made with RF tagging. That's like the replacement to barcodes.
 
 [00:33:03] Art Bell:  
 I, you know what? I just recently heard that there is a, there's this new thing, folks. Instead of barcodes, which we get now on products in stores that can be read, and and then of course there's a magnetic thing, so that if you walk out of the store and it hasn't been swiped, they get you, right? So now there's this new RF tagging thing. This gentleman is talking about. That's a virtual little teeny weeny RF transmitter. So it would potentially allow stores to track what you have purchased, even past getting out in the parking lot. How they profile you home? Yeah, you mean that, right?
 
-[00:33:41] Caller 3 (Jeff from the UK):  
+[00:33:41] Caller 3 (Jeff):  
 That's the one.
 
 [00:33:41] Art Bell:  
 Yeah, I just I just heard about it myself.
 
-[00:33:44] Caller 3 (Jeff from the UK):  
+[00:33:44] Caller 3 (Jeff):  
 Yeah, they're taking a bit of a sinister twist. I mean, Gillette products are having them built in. They're almost like microdots on the products now. They're so small. Yeah, they're active throughout the lifetime of the product, and they're not just like a normal product would be a barcode, which would be the same throughout the whole range. You know, each item, not not individual item, but each like the range of the thing would have the same number. Here, every single individual item has a different number.
 
 [00:34:12] Art Bell:  
 We we really live in a big brother world now, don't we?
 
-[00:34:15] Caller 3 (Jeff from the UK):  
+[00:34:15] Caller 3 (Jeff):  
 Yeah, in the UK, they've even had a situation where it's a bit of a stink because people have been photographed while taking the things off the shelf, just normal purchases. They've been claiming it's an anti-shoplifting measure, but these are completely innocent people being put on videotape.
 
 [00:34:33] Art Bell:  
 And what about what about after they get home?
 
-[00:34:36] Caller 3 (Jeff from the UK):  
+[00:34:36] Caller 3 (Jeff):  
 Well, yeah, you can imagine you go anywhere where there's one of these scanners, and you've got your whole history.
 
 [00:34:42] Art Bell:  
 Wait a minute, better not put that in the bathroom. Okay, all right. Thank you very much.
 
-[00:34:46] Caller 3 (Jeff from the UK):  
+[00:34:46] Caller 3 (Jeff):  
 Thank you.
 
 [00:34:47] Art Bell:  
@@ -2038,15 +2038,15 @@ And then the Big Mother.
 Right, that's right.
 
 [02:42:49] Art Bell:  
-Okay, west of the Rockies, you're on the air with James McCanney. Hello. Hi,
+Okay, west of the Rockies, you're on the air with James McCanney. Hello.
 
-[02:42:53] Caller 12 (Jeff from San Bernardino):  
-Art Jeff from San Bernardino, line to KFI, the line of KNR. Glad your back is back, and therefore so are you.
+[02:42:53] Caller 12 (Jeff):  
+Hi, Art. Jeff from San Bernardino, from the land of KFI, the land of KNR. Glad your back is back, and therefore so are you.
 
 [02:42:59] Art Bell:  
 Yes, well, it's wonderful, isn't it? That because KFI, as program director, I'll make a okay, I as program director, encouraged me to do this. They are now, of course, kind of show throughout the weekend.
 
-[02:43:12] Caller 12 (Jeff from San Bernardino):  
+[02:43:12] Caller 12 (Jeff):  
 Hooray!
 
 Glad you're on in the weekends now.
@@ -2054,19 +2054,19 @@ Glad you're on in the weekends now.
 [02:43:15] Art Bell:  
 Pretty cool.
 
-[02:43:16] Caller 12 (Jeff from San Bernardino):  
+[02:43:16] Caller 12 (Jeff):  
 It is. It's beyond cool. It's.
 
 [02:43:18] Art Bell:  
 Anyway, what's up?
 
-[02:43:19] Caller 12 (Jeff from San Bernardino):  
+[02:43:19] Caller 12 (Jeff):  
 It's mysterious and very reassuring. James, I'd like to know on the American Meteorological Society. I understand they're changing the F rating concerning hurricane severity, and I wonder what your take is on that. Also in relation to El Niño and their claim of that being the engine, so to speak, for the movement of the jet stream and actually fueling the jet stream. And a little aside on the trailer parks: would that make them capacitor parks, transistor parks, diode parks, or something else?
 
 [02:43:55] James McCanney:  
 Okay. Capacitor parks.
 
-[02:43:56] Caller 12 (Jeff from San Bernardino):  
+[02:43:56] Caller 12 (Jeff):  
 There we go.
 
 [02:43:58] James McCanney:  

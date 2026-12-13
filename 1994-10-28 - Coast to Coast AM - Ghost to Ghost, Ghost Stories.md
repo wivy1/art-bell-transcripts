@@ -1385,7 +1385,7 @@ Thank you from Austin, Texas. Well, this will sound silly to you, I suppose, but
 On the wild card line, you're on the air. Hello? Hello there. Going once, going twice, going three times. On the wild card line, let's see, number two, you're on the air.
 
 [01:31:57] Caller 20 (Henry):  
-Yes, all right. This is Henry [unclear: and Cap].
+Yes, Art. This is Henry in Taft.
 
 [01:31:59] Art Bell:  
 Hello, Henry.

@@ -1854,7 +1854,7 @@ Arrive in Israel till next Friday, and maybe by then Israel will pull back its f
 The head of an illustrious Roman Catholic archdiocese, Cardinal Roger Mahony, has been accused of sexual abuse by a California woman who says Mahony abused her when she was a Catholic high school student back in the 1970s, says Flora Mae Hickman.
 
 [02:51:35] Flora Mae Hickman:  
-I had called a few days. It was about a week later after I was at high school, and I went to explain that had a problem that happened at Memorial. And I went to explain to to go back inside. That was it.
+I had called a few days. It was about a week later after I was at high school, and when I went to explain to them, I told them I had a problem that happened at Memorial. And when I went to explain to them, they just told me to go back inside. That was it.
 
 [02:51:50] ABC News Announcer:  
 Cardinal Mahony denies the accusation. He's called for an investigation. But Hickman says...

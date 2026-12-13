@@ -624,10 +624,16 @@ You know, I- you told me at the beginning of the show you were once CIA for a sh
 Don't consider it likely. I consider it possible.
 
 [00:34:03] Bob Shell:  
-Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't I don't really know how likely that scenario is. I think it's pretty low on the likelihood scale [unclear: at this.]
+Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't I don't really know how likely that scenario is. I think it's pretty low on the likelihood scale at this p-
 
 [00:34:18] Art Bell:  
-Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with. Mm-hmm. [unclear: didn't.] Seems to me we wouldn't need alien autopsies. On the first-time caller line, Welcome to the program. You're on the air with Bob.
+Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with.
+
+[00:34:28] Bob Shell:  
+Mm-hmm.
+
+[00:34:29] Art Bell:  
+We didn't- seems to me we wouldn't need alien autopsies. On the first-time caller line, Welcome to the program. You're on the air with Bob.
 
 [00:34:39] Caller 4:  
 Hello.
@@ -740,7 +746,7 @@ Oh, much too late.
 Already come out with another cover story, and their cover stories have so far not gotten them very far. Nobody's believed them anyway.
 
 [00:39:41] Art Bell:  
-Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, wasn't a weather balloon. [unclear: We lied. We admitted it was a weather balloon.] It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
+Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
 
 [00:40:12] Bob Shell:  
 And as of last week, they were, they were thinking about releasing a new story, claiming it was a crashed B-26 carrying an A-bomb.
@@ -1066,7 +1072,7 @@ There's a team of French researchers right at the moment who are attempting to u
 Oh, that's fascinating.
 
 [01:00:32] Bob Shell:  
-It's not [unclear: 100 accurate], but it works fairly well.
+It's not a hundred percent accurate, but it, it, it works fairly well.
 
 [01:00:35] Art Bell:  
 All right, Bob Shell, hold on. We'll be right back to you. Relax for a moment. Bob Shell, a photo analyst from Washington, D.C., he's done work for the FBI. He'll be back.
@@ -1099,7 +1105,7 @@ Oh yes, of course it will be done. Yes.
 What is your relationship now with Mr. Santilli? You've said your relationship with Fox is a little iffy, at best. What about Mr. Santilli regarding any further analysis of the rest of what he's got?
 
 [01:05:06] Bob Shell:  
-I have had complete and full cooperation from Ray Santilli and the other people at his company, [unclear: Merlot].
+I have had complete and full cooperation from Ray Santilli and the other people at his company, Merlin.
 
 [01:05:12] Art Bell:  
 Ah.
@@ -1366,7 +1372,7 @@ And I'm sure it's a concern that some people have come up with. They just haven'
 No, I have no way of knowing what their level of intelligence would be at all. Would you, Bob?
 
 [01:19:24] Bob Shell:  
-No. They came in a highly sophisticated craft, but we don't know if they built the craft [unclear: or pad.]
+No. They came in a highly sophisticated craft, but we don't know if they built the craft or not.
 
 [01:19:32] Caller 7:  
 I see. So maybe they're not that intelligent.
@@ -1753,7 +1759,7 @@ One, one of the problems and one of the possible reasons for all this cover-up a
 We can't do anything about- They like control. Bob, hold on, we'll be right back to you.
 
 [01:44:13] Art Bell:  
-Good morning, everybody. I'm Art Bell. My guest is Bob Shell. This is the final half hour, and I'm going to devote it as much as possible to your calls. Bob Shell is a photo analyst. Has done consulting work for the, the FBI and many other government agencies. Has been in the CIA. Did a short stint, though, not connected to any of this, and has examined the Roswell. Now there I go again. The film, [unclear: the chosen autopsy], that may have been either Roswell or a crash that occurred near Socorro, New Mexico.
+Good morning, everybody. I'm Art Bell. My guest is Bob Shell. This is the final half hour, and I'm going to devote it as much as possible to your calls. Bob Shell is a photo analyst. Has done consulting work for the, the FBI and many other government agencies. Has been in the CIA. Did a short stint, though, not connected to any of this, and has examined the Roswell. Now there I go again. The film, that shows an autopsy, that may have been either Roswell or a crash that occurred near Socorro, New Mexico.
 
 Now, with regard to the last very angry caller, I've got, I've got a pretty good answer, I think, that comes from Grants Pass, Oregon, and we'll get to that in just a second. Right now, let me take care of business, and then we'll fly through the final half hour of what has been three hours of very highly packed information about what I consider to be a darn important topic. We'll be right back.
 
@@ -1796,7 +1802,7 @@ Okay. When you see the photographer, could you ask him if he knows of the Interp
 I'll be happy to ask him. Yes.
 
 [01:48:40] Caller 11 (Clifford):  
-Okay, sir. I believe the colonel from White Sands that told him to [unclear: go take the photographs the project officer] for this geographical location at that time, and I think they'll go a long way in showing that the information is probably still stored in what's called the Blue Room at
+Okay, sir. I believe the colonel from White Sands that told him to go take the photographs was, uh, the project officer for this geographical location at that time, and I think they'll go a long way in showing that the information is probably still stored in what's called the Blue Room at
 
 [01:49:01] Art Bell:  
 The one that Barry Goldwater asked about, right?
@@ -2196,7 +2202,7 @@ So what they do is just ask most people to stay indoors- their shelters. There a
 Even with good construction, are there a lot of people now trying to get out of the Caribbean?
 
 [02:13:16] Caller 17 (Roy):  
-Well, American Airlines is sending a flight direct to Miami this morning. As they announced, [unclear: they stop flight. Some people have stopped flight.] A lot of people. I haven't been to the airport. [unclear: It's not a health scare] that people are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airline we have in here. I think we have a couple others.
+Well, American Airlines is sending a flight direct to Miami this morning. As they announced, they stop flights. Some people have stopped flights. A lot of people. I haven't been to the airport. It's not a, a helter-skelter. People are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airline we have in here. I think we have a couple others.
 
 But all in all, like I said, is most of the people are calm indoors. Most people went shopping Friday- yesterday. Most of the stores were open yesterday, even though it was Labor Day. And we, I would like to commend all the people who came out to work yesterday, so we could get our gas and oil. And
 
@@ -2243,7 +2249,7 @@ Roy, I really want to thank you for giving us an update like this. All right.
 And the reason why I was up, I was sleeping and trying to get some sleep, and the Red Cross called, and I heard you said you were opening the lines. That's right. I just hung up. I just hung up the phone from the people at the Red Cross. They said they're going to come pick me up. So I heard- so I said, let me call at least if I can get through. I can probably let some of the people know. So
 
 [02:15:45] Art Bell:  
-[unclear: words,] the Red Cross is about to evacuate you.
+So in other words, the Red Cross is about to evacuate you.
 
 [02:15:48] Caller 17 (Roy):  
 No, no, I'm going to be a shelter manager.
@@ -2269,7 +2275,7 @@ Thank you very much.
 [02:16:19] Art Bell:  
 I will continue to hold this line open for the Caribbean. That line is now open exclusively for the Caribbean, and I'll tell you, I've got a fax here. This came in at 8 p.m. Pacific time.
 
-Major breaking news at 8 o'clock this evening. [unclear: KNXT AM radio] reports meteorologists are identifying Luis, the present hurricane in the Caribbean, as being the strongest in 50 years. Apparently, it is aimed at Puerto Rico and/or the U.S. Virgin Island area. Also, please an update on Montserrat. I don't have that right now, but this hurricane is a bad one. On my Caribbean line, you're on the air. Hello.
+Major breaking news at 8 o'clock this evening. KNXT AM radio reports meteorologists are identifying Luis, the present hurricane in the Caribbean, as being the strongest in 50 years. Apparently, it is aimed at Puerto Rico and/or the U.S. Virgin Island area. Also, please an update on Montserrat. I don't have that right now, but this hurricane is a bad one. On my Caribbean line, you're on the air. Hello.
 
 [02:17:04] Caller 18:  
 Hello.
@@ -2320,7 +2326,7 @@ No, I'm going to stay here. I wasn't here for Hugo because my daughter born the 
 Oh, you have
 
 [02:17:50] Caller 18:  
-[unclear: to check.]
+So I have to check.
 
 [02:17:50] Art Bell:  
 So you stayed in your home for Hugo?
@@ -2332,7 +2338,7 @@ I was in the hospital for Hugo.
 A hospital. A hospital.
 
 [02:17:56] Caller 18:  
-Yes, I got my baby the day before Hugo. [unclear: So I have to for the whole week] until it's finished. So this is my first time really battling a one like this, and I'm kind of scared. [unclear: What I could handle it.]
+Yes, I got my baby the day before Hugo. So I have to stay for the whole week until it's, um, finished. So this is my first time really battling a one like this, and I'm kind of scared. But I can handle it.
 
 [02:18:11] Art Bell:  
 What are the latest reports? Is this hurricane building and getting stronger? Do they say?
@@ -2340,7 +2346,7 @@ What are the latest reports? Is this hurricane building and getting stronger? Do
 [02:18:16] Caller 18:  
 Well, right now we're moving at 9 miles per hour, and they say that the eye is still coming toward us between Saint Thomas, Saint Croix, and Puerto Rico.
 
-To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at [unclear: ninety ninety four point two]. So it's getting the millibars are going back up. At last evening, it was like [unclear: ninety nine hundred and twenty-eight millibars]. We got right back up, so they say the stronger the millibars, the higher the wind goes.
+To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at ninety, ninety-four point two. So it's getting the millibars are going back up. At last evening, it was like ninety, nine hundred and thirty-eight millibars. We got right back up, so they say the stronger the millibars, the higher the wind goes.
 
 [02:18:52] Art Bell:  
 So they think it is strengthening.
@@ -2445,7 +2451,13 @@ It begins to get like that, it's really strange. All circuits are busy going fro
 Exactly, and, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
 
 [02:22:32] Art Bell:  
-[unclear: That's what I right.] Well, thank you very much. You're very welcome. You have a good morning.
+That's what I, I, uh- right. Well, thank you very much.
+
+[02:22:35] Caller 19 (Diana):  
+You're very welcome.
+
+[02:22:36] Art Bell:  
+You have a good morning.
 
 And that's why I keep preaching to people about battery-operated radios. You don't realize what you need until you need it, and then of course, generally by then it's too late. But you need to have. I don't care where you are, Midwest, East Coast, Hurricane Country, Earthquake Country. You should have some kind of battery- battery-operated radio. You need to have the minimal survival items around the house: water, a portable water. You need to have some sort of emergency medical kit. This is not a guy in fatigues preaching to you about some great war that's coming. It's just that times are changing, and things are quickening, and prudent steps make sense. So take my advice and get yourself a decent radio, decent flashlight, decent emergency power. Do what you can do as you can do it. Be prepared. You know the old Boy Scout thing. On my Caribbean line, you're on the air. Good morning.
 
@@ -2644,7 +2656,7 @@ The
 [02:39:22] Roy Schneider:  
 [unclear: president reads.] [unclear: The honorable William J. President] of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
 
-The Director of FEMA has assured me that the Mobile Emergency Response Team is on the alert, and he is preparing his agency for expedient assistance to the territory. All agencies of all government, including our National Guard, [unclear: is preparedness] and carrying out their functions as per our emergency plan, waiting the arrival of the storm. On behalf of all of the people of the Virgin Islands, I wish to thank you in advance for [unclear: your expedition's declaration, emergency, with the appropriate assistance would be needed.] Roy Schneider, Governor of the Virgin Islands.
+The Director of FEMA has assured me that the Mobile Emergency Response Team is on the alert, and he is preparing his agency for expedient assistance to the territory. All agencies of all government, including our National Guard, [unclear: is preparedness] and carrying out their functions as per our emergency plan, waiting the arrival of the storm. On behalf of all of the people of the Virgin Islands, I wish to thank you in advance for your expeditious declaration [unclear] emergency, with the appropriate assistance would be needed. Roy Schneider, Governor of the Virgin Islands.
 
 [02:40:43] Lee Carle:  
 That was a letter the governor sent to President Clinton asking the- for the declaration of emergency and also telling the people of the Virgin Islands that his agencies were in place and that the thing- the, the storm itself, as it comes to us, we were- we are prepared.

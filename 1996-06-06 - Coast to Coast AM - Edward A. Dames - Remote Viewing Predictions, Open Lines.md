@@ -22,169 +22,169 @@ So, all right, I've got one more item here for you concerning the Antichrist. Th
 [00:19:32] Art Bell:  
 Because of the fact that I've been inundated with requests for a repeat on this, I am going to repeat the nineteen-minute segment done with Major Dames last week. Was it last week? I believe so. So we'll do that at the top of the hour at midnight, and get your recorders ready or whatever because we're not making this available because of its brevity on tape for you to order. So I'm going to replay it for you. It's a case of doing or listening to what all of you are saying. So you will get that segment repeated. I'll issue a warning. It'll scare the hell out of you. And I'll try and give a little bit of. Major Dames is a very interesting man. He was on Nightline. He was involved in the U.S. government remote viewing project. And so, with that and the fact that he's got a company called Psi Tech now, I spoke with him earlier today, and we will do a full blown interview with him, no doubt, sometime next week. Sometime next week, but in the meantime, people were saying, " Well, even if you do it, well, it's not going to be the same thing." So, this was a very frightening segment. We will repeat it for you in about thirty minutes. East of the Rockies, you're on the air. Good morning.
 
-[00:20:58] Caller 1 (Glenn Con):  
-Good morning, Art. This is Glenn Con from Jamestown once again.
+[00:20:58] Caller 1 (Glenn):  
+Good morning, Art. This is Glenn [unclear: calling] from Jamestown once again.
 
 [00:21:02] Art Bell:  
 Well, hi, Glenn.
 
-[00:21:03] Caller 1 (Glenn Con):  
+[00:21:03] Caller 1 (Glenn):  
 I don't know what's going on in this world today, Art. You were talking before the half hour there about burning of black churches.
 
 [00:21:15] Art Bell:  
 Yes.
 
-[00:21:15] Caller 1 (Glenn Con):  
+[00:21:15] Caller 1 (Glenn):  
 Ladies and gentlemen, please, we are all brothers and sisters under God's eyes. And Art, I'm going to ask for a big favor tonight. I need some healing from faith healers. If you would kindly pray for me, Glenn, in Jamestown, New York.
 
 [00:21:37] Art Bell:  
 What is the problem?
 
-[00:21:39] Caller 1 (Glenn Con):  
+[00:21:39] Caller 1 (Glenn):  
 Well, Art, I don't know how to say this on an open radio show, but I have a swollen intestine, and I need God's help. I'm into faith healing myself. I
 
 [00:22:05] Art Bell:  
 Are you under the care of a medical doctor?
 
-[00:22:06] Caller 1 (Glenn Con):  
+[00:22:06] Caller 1 (Glenn):  
 Oh yes, yes, yes, I am.
 
 [00:22:10] Art Bell:  
 Well, I don't know what faith healers can do at a distance, but maybe something.
 
-[00:22:18] Caller 1 (Glenn Con):  
+[00:22:18] Caller 1 (Glenn):  
 Oh yes, if they all get together and you know pray at a certain time, I know that the blessing will come through.
 
 [00:22:28] Art Bell:  
 All right, my friend, you've said it, and if they're out there, I'm sure they'll try. And so maybe your effort was worthwhile.
 
-[00:22:36] Caller 1 (Glenn Con):  
+[00:22:36] Caller 1 (Glenn):  
 Thank you so much, Art.
 
 [00:22:38] Art Bell:  
 Take care.
 
-[00:22:38] Caller 1 (Glenn Con):  
+[00:22:38] Caller 1 (Glenn):  
 Appreciate your show.
 
 [00:22:39] Art Bell:  
 Take care, sir. Jamestown, New York. And maybe there is a way to do that at a distance. Many of the greats claim to be able to do so. So maybe. Wildcard line, you're on the air. Good morning.
 
-[00:22:55] Caller 2 (Rick Meister Gerhart):  
+[00:22:55] Caller 2 (Rittmeister Gerhard):  
 Oh, I wanted the Antichrist line.
 
 [00:22:58] Art Bell:  
 Well, we'll call this the Antichrist line.
 
-[00:23:00] Caller 2 (Rick Meister Gerhart):  
+[00:23:00] Caller 2 (Rittmeister Gerhard):  
 Oh, I was kind of expecting the voice, you know.
 
 [00:23:01] Art Bell:  
 Especially on this day, I mean. Oh, you want the voice?
 
-[00:23:05] Caller 2 (Rick Meister Gerhart):  
+[00:23:05] Caller 2 (Rittmeister Gerhard):  
 Yeah.
 
 [00:23:05] Art Bell:  
 You need the voice?
 
-[00:23:06] Caller 2 (Rick Meister Gerhart):  
+[00:23:06] Caller 2 (Rittmeister Gerhard):  
 Yeah.
 
 [00:23:06] Art Bell:  
 This is the Antichrist line. Go ahead.
 
-[00:23:09] Caller 2 (Rick Meister Gerhart):  
-All right. Hey. This is Rick Meister Gerhart.
+[00:23:09] Caller 2 (Rittmeister Gerhard):  
+All right. Hey. This is, this is Rittmeister Gerhard.
 
 [00:23:13] Art Bell:  
 Yes.
 
-[00:23:14] Caller 2 (Rick Meister Gerhart):  
+[00:23:14] Caller 2 (Rittmeister Gerhard):  
 Conservative in California, expert in history and politics. You know, when we're talking about the chupas, I think that as long as we're talking about blood here, we should focus on the blood that is on Bill Clinton's hands.
 
 [00:23:32] Art Bell:  
 The blood on his hands. All right, what blood would that be?
 
-[00:23:34] Caller 2 (Rick Meister Gerhart):  
+[00:23:34] Caller 2 (Rittmeister Gerhard):  
 Well, we can start with Waco. We've got eighty-two people dead there. Then we can move to Somalia, where Bill Clinton had forty-four American servicemen killed.
 
 [00:23:44] Art Bell:  
 Wait a minute, Janet Reno said that the buck stopped there.
 
-[00:23:47] Caller 2 (Rick Meister Gerhart):  
+[00:23:47] Caller 2 (Rittmeister Gerhard):  
 Yeah, well, I don't see her on death row yet.
 
 [00:23:49] Art Bell:  
 All right, and then we move to Somalia.
 
-[00:23:53] Caller 2 (Rick Meister Gerhart):  
+[00:23:53] Caller 2 (Rittmeister Gerhard):  
 And Somalia, forty-four dead. Haiti, four dead. And don't you know they try to tell us that three of those were suicide. Of course, that's what they said about Vince Foster too. You know.
 
 [00:24:04] Art Bell:  
 Well, do you want to count the circle of death around the president? You got to count that too. How many bodies would you say that would be?
 
-[00:24:09] Caller 2 (Rick Meister Gerhart):  
+[00:24:09] Caller 2 (Rittmeister Gerhard):  
 Ah, forty-two.
 
 [00:24:11] Art Bell:  
 Forty-two. So what are we?
 
-[00:24:12] Caller 2 (Rick Meister Gerhart):  
+[00:24:12] Caller 2 (Rittmeister Gerhard):  
 I have a list of those if you want them, but I wouldn't count them.
 
 [00:24:14] Art Bell:  
 No, no, no, no, that's all right. That's all right.
 
-[00:24:15] Caller 2 (Rick Meister Gerhart):  
+[00:24:15] Caller 2 (Rittmeister Gerhard):  
 And then let's not forget last, if not least, the three and counting from Bosnia. Unless you want to count the five service people that went down on Ron Brown's plane.
 
 [00:24:29] Art Bell:  
 Well, you got to count those.
 
-[00:24:30] Caller 2 (Rick Meister Gerhart):  
+[00:24:30] Caller 2 (Rittmeister Gerhard):  
 Then there would be eight dead as a result of.
 
 [00:24:33] Art Bell:  
 All right. What is the grand total so far of bodies?
 
-[00:24:36] Caller 2 (Rick Meister Gerhart):  
+[00:24:36] Caller 2 (Rittmeister Gerhard):  
 Well, let's see: eighty-two, forty-four, four.
 
 [00:24:39] Art Bell:  
 Thought you had this work done already.
 
-[00:24:41] Caller 2 (Rick Meister Gerhart):  
+[00:24:41] Caller 2 (Rittmeister Gerhard):  
 So I mean, this guy. This guy is. He's got more blood on his hands than.
 
 [00:24:47] Art Bell:  
 What about those who have been killed in automobile accidents during his years in office?
 
-[00:24:52] Caller 2 (Rick Meister Gerhart):  
+[00:24:52] Caller 2 (Rittmeister Gerhard):  
 Well, I wonder about. They ought to be put on the list. Maybe he's arranged some of them, you know, like the people who were the Arkansas medical examiners claim committed suicide, who shot themselves in the back of the head two times.
 
 [00:25:06] Art Bell:  
 And how about the people who have died of AIDS and cancer that should not have on his watch? Had he just put enough money into research into those things?
 
-[00:25:18] Caller 2 (Rick Meister Gerhart):  
+[00:25:18] Caller 2 (Rittmeister Gerhard):  
 Well, I don't think
 
 [00:25:18] Art Bell:  
 I know. I think those bodies, those numbers should be added immediately. Now we're talking tens, if not hundreds of thousands of bodies.
 
-[00:25:26] Caller 2 (Rick Meister Gerhart):  
+[00:25:26] Caller 2 (Rittmeister Gerhard):  
 Now let's just chuck them, and you know he Dole can beat him, especially because.
 
 [00:25:32] Art Bell:  
 What do you think of Dole's change of position today? I'm curious about that.
 
-[00:25:36] Caller 2 (Rick Meister Gerhart):  
+[00:25:36] Caller 2 (Rittmeister Gerhard):  
 I think it's to his advantage.
 
 [00:25:37] Art Bell:  
 You do?
 
-[00:25:38] Caller 2 (Rick Meister Gerhart):  
+[00:25:38] Caller 2 (Rittmeister Gerhard):  
 But you know what? Clinton is not going to take California, and without California, he cannot win. Now you know why he's not going to take California.
 
 [00:25:47] Art Bell:  

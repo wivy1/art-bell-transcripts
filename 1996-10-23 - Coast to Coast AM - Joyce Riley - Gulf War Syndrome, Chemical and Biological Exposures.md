@@ -551,7 +551,7 @@ Back now to Joyce Riley. Joyce, you're back on the air.
 Thank you.
 
 [00:58:53] Art Bell:  
-So, if if you wouldn't mind, I would like to begin to take some calls about all of this. I know there are a million people with questions, and every day there are more revelations from our government about the number of people exposed, what they were exposed to. I've got an article in front of me right now from the Nation entitled " Gulf War Vets Questioned About Nerve Gas."Nerve gas. So, are they beginning to wonder now if nerve gas was used?
+So, if if you wouldn't mind, I would like to begin to take some calls about all of this. I know there are a million people with questions, and every day there are more revelations from our government about the number of people exposed, what they were exposed to. I've got an article in front of me right now from the Nation entitled " Gulf War Vets Questioned About Nerve Gas." Nerve gas. So, are they beginning to wonder now if nerve gas was used?
 
 [00:59:21] Joyce Riley:  
 Well, we know that nerve gas was used because they have admitted to sarin gas having exploded at Kamasia. The bunker that was exploded at Kamasia was quite quite large. It was the one bunker they're referring to was the size of a Walmart. It contained at least we know twenty five thousand pounds of sarin gas, a nerve agent. So, there are some Gulf War veterans who believe that they were exposed as many as forty times to the release of sarin gas. Now, these are not just people who are thinking that. They're NBC NCOs, nuclear, biological, and chemical NCOs, who are in charge of that particular arena that knew that they were exposed to sarin gas. So, this a whole big issue. Plus, it brings in the anti nerve agent pills that they were given, which have turned out to be an absolute fiasco. Also, but yes, in answer to what you're saying, sarin gas was utilized.
@@ -1414,8 +1414,8 @@ And they're geographically spread out everywhere.
 [01:56:14] Joyce Riley:  
 That's correct. But I would submit to you they are being medically separated because I am receiving phone calls from E fours all the way up to lieutenant colonels that are being separated after eighteen years of military service with no retirement, no compensation.
 
-[01:56:29] Unknown Speaker 11:  
-[unclear: Brother.]
+[01:56:29] Art Bell:  
+Brother.
 
 [01:56:30] Joyce Riley:  
 This is not a positive thing to talk about in the military. I will warn you if you're active duty, do not go in and talk to your commander about it tomorrow morning. In fact.

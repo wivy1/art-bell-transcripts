@@ -226,13 +226,13 @@ Right. Right. I understand. Now the device itself. You say it generates white li
 Yeah, pure white light energy.
 
 [00:12:51] Art Bell:  
-White light energy. Or
+White light energy. Uh-
 
-[00:12:53] Unknown Speaker 4:  
-Tachyon.
+[00:12:53] Steven Gibbs:  
+Or tachyons, whichever [unclear].
 
-[00:12:55] Art Bell:  
-Tachyon. Okay. Pardon my ignorance. What's a tachyon?
+[00:12:54] Art Bell:  
+Tachyons. Okay. Uh, pardon my ignorance. What's a tachyon?
 
 [00:13:00] Steven Gibbs:  
 It's a it's a time particle. Is what it is. It's a particle that basically has multidimensional properties, which allows it to move through time.
@@ -1024,17 +1024,18 @@ All right, hold it right there. We'll be right back to you. Steve Gibbs is my gu
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:51:52] Art Bell:  
-Hi, this is Art Bell. I've got a program called Coast to Coast AM. It's all night talk radio. It's spontaneous. It's famous, strange. It's got some rough edges to it, but it's what I think real talk radio is all about. It's right here. It's called Coast to Coast AM. Join me here in the middle of the night. CBC Chancellor Broadcasting Company, Coast to Coast AM with Art Bell. CBC Chancellor
+Hi, this is Art Bell. I've got a program called Coast to Coast AM. It's all night talk radio. It's spontaneous. It's famous, strange. It's got some rough edges to it, but it's what I think real talk radio is all about. It's right here. It's called Coast to Coast AM. Join me here in the middle of the night.
 
-[00:52:27] Art Bell:  
-Broadcasting Company for the and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week, right here on
+[00:52:15] Art Bell:  
+CBC Chancellor Broadcasting Company. Coast to Coast AM with Art Bell.
 
-[00:52:48] Unknown Speaker 8:  
-Dreamland.
+[00:52:26] Art Bell:  
+CBC Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week, right here on Dreamland.
 
-[00:52:52] Art Bell:  
+[00:52:52] Announcer:  
 Now, here again, Art Bell.
 
+[00:52:55] Art Bell:  
 Once again, here I am. Steven Gibbs is my guest. If you want to know about his time machine, there's an article in Strange Strange Magazine. I think that's what it's called, Strange Magazine. And you can get to it by going to my web page right now, and you can read all about it and read all about Steven Gibbs. `www.www.artbell.com` is my website. You'll see the the link to the the Gibbs article right at the top of the page. And we'll get back to Steven Gibbs. And I have so many questions about time travel. Kind of like an earthquake, he said. When you go. All right, Steven Gibbs is my guest, and he is at a farm at a remote location. We may tell you more here shortly. Steven, if I had your mom on the phone right now, can I ask you, Steven, how old are you?
 
 [00:53:48] Steven Gibbs:  
@@ -1573,13 +1574,10 @@ Yep.
 No question about it.
 
 [01:19:37] Art Bell:  
-But but would you come back here and be alive? Maybe with a. Not
-
-[01:19:42] Unknown Speaker 11:  
-If
+But but would you come back here and be alive? Maybe with a-
 
 [01:19:42] Steven Gibbs:  
-You're dead. I mean.
+Not if you're dead, I mean-
 
 [01:19:43] Art Bell:  
 Okay, so in other words, dead is dead. All right, Art. How does Miss Gibbs know that an ICBM, the one you talk about, wasn't being launched to break up, say, a meteor? In other words, how do you know that it was a war that was underway that you saw?
@@ -2273,10 +2271,13 @@ Absolutely fascinating, and so many people are getting lake-effect snow in the n
 Listen, I have heard the following. I cannot confirm it. Maybe you can. Telstar 401, AT and T Satellite, leased out to Fox, ABC, and PBS. It seems, or it has been reported or alleged, that on the morning of Sunday, January twelfth, nineteen ninety-seven, transmission from Telstar four hundred one stopped. Speculation was it was hit by a meteor or space debris. This is still unconfirmed. NORAD was contacted and has confirmed that Telstar four hundred one is still in orbit, but can no longer receive nor transmit. It is dead. Any speculation or comments? No. No, sir. I had three separate messages on Telstar 401. You guys tell me, can anybody out there confirm that? That would be the first time something of this sort has. I mean, satellites have a certain life, then they die. But if this one was either killed, whether by natural causes or murdered, that would be the first time that something like this has occurred. Very, very, very, very interesting. A wild card line. You're on the air. Hello.
 
 [02:02:11] Caller 11 (Mister Wee):  
-Hi,
+Hi, Art Bell.
 
-[02:02:12] Caller 11 (Mister Wee):  
-Hard Bell. Hello. Long time, Mister.
+[02:02:13] Art Bell:  
+Hello.
+
+[02:02:13] Caller 11 (Mister Wee):  
+First-time caller, long-time listener.
 
 [02:02:15] Art Bell:  
 Yes, sir.
@@ -2826,13 +2827,10 @@ That that was such a great movie. I love The Langoliers. I watched it twice.
 I know, but it wouldn't work for time travel because everything would get gobbled up in the past, so you wouldn't be able to go back there, and there would be nothing in the future yet.
 
 [02:34:56] Art Bell:  
-Well, I wasn't suggesting the same thing that Steven was talking about. I just thought the movie as a movie, particularly before the Langoliers showed up, you know, the munching on things, it was so suspenseful, and I had no idea where it was going. It was really good. Oh,
-
-[02:35:10] Unknown Speaker 14:  
-I know.
+Well, I wasn't suggesting the same thing that Steven was talking about. I just thought the movie as a movie, particularly before the Langoliers showed up, you know, the munching on things, it was so suspenseful, and I had no idea where it was going. It was really good.
 
 [02:35:10] Caller 21 (Terry):  
-I recorded the movie.
+Oh, I know. I recorded the movie.
 
 [02:35:11] Art Bell:  
 Oh, so did I. It was great.
@@ -2916,10 +2914,7 @@ I have Lockheed programs.
 Yes, I have.
 
 [02:37:33] Caller 22:  
-Yeah, well, I worked in the Skunk Works for a while, and you know, I was supposed to go out to Area 51, but I didn't go. They sent somebody else.
-
-[02:37:41] Unknown Speaker 15:  
-But
+Yeah, well, I worked in the Skunk Works for a while, and you know, I was supposed to go out to Area 51, but I didn't go. They sent somebody else, but-
 
 [02:37:41] Art Bell:  
 Tell us what you know, all your secrets. What did you do at the Skunk Works?
@@ -3704,13 +3699,10 @@ Yeah. These these things, all they do is they shoot weight up about 40 cycles pe
 Interesting.
 
 [03:03:07] Caller 35:  
-So it kind of shoots it up like CO2 and a and like a motorcycle
+So it kind of shoots it up like CO2 and a and like a motorcycle engine.
 
-[03:03:15] Art Bell:  
-Engine. That's really interesting. I'm going to think about that
-
-[03:03:18] Unknown Speaker 17:  
-One.
+[03:03:14] Art Bell:  
+Huh. That's really interesting. I'm gonna think about that one.
 
 [03:03:19] Caller 35:  
 Yeah, and you know, if you ever want any information, just say it over the radio, and I'll give you a buzz.

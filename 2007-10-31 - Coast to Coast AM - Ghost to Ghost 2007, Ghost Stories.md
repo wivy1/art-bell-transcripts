@@ -202,7 +202,7 @@ Yes,
 And I was wide awake and I was running over these things in my head so I could do good on my advanced test next day. So I wasn't even asleep when this happened. But I
 
 [00:20:11] Art Bell:  
-Got it. All right. Well, listen, we're coming up. We're coming up on a break here.So I appreciate your call, and we'll continue with ghost stories. I've got a number that have been sent in to me, and I'll kind of pepper the program with those. But otherwise, we're depending on all of you non-cell phone people to call in. Ghost to ghost, AM. Actually, unscreened calls. We're just picking them up as we get them tonight. But we do have some rules: one story per caller. Please, folks, don't use cell phones. The last caller was an example of why I'm making that request for a story to be good. You got to be able to understand it, right? And please, only if you will the very scariest of stories. In fact, if it didn't scare you, it probably won't scare us. Those are the numbers. Love to hear from you, and we will continue in a moment. Dear Orin, this is not going to be the scariest story on tonight, but I guarantee every word of it is true. I'm a retired police officer. I've never had a supernatural encounter, seen a UFO, but the following story is the closest I've come to a truly strange experience. Around 1990, at nighttime, a robber held up a small Asian bar, which was tucked into a mostly industrial area of the city. Solo patrol officer happened quickly upon the scene, confronted the robber, who was walking on foot in a nearby alley. The robber turned, smiled, and quickly crouched and reached for his gun in his waistband. In a classic one-on-one Western-style shootout, the type seen on TV but really actually experienced by most police officers, the solo patrolman kept his cool, killed the robber on the spot. I was working that night, was on scene along with several other officers. Within minutes of the shooting, I eventually left to handle other calls. But a short while thereafter, I was dispatched to the hospital, that the robber's body was taken to do a follow-up report and secure evidence. I was in the hospital room where the robber is lying dead, shirtless upon a bed. His arms lay flat upon the bed, palms up, alongside his legs. There was a hospital attendant in the room with me. I had two plastic bags with which I was going to bag the dead suspect's hands for later GSR tests, stands for gunshot residue, to help determine that he had in fact fired a weapon. Well, as I opened the first bag and leaned over him to bag his right hand, the dead man's arm lifted straight up in the air in a perfect ninety-degree angle, with his elbows still on the bed and his right hand now pointed toward the ceiling. The attendant and I both gasped and stared at each other, and the attendant said something that you can't say on coast to coast. Well, that's it, Art. I won't embellish anything. Nothing further happened. Of course, it was a dead man's spasm, right? But it was the only dead man's spasms-a spasm, rather-I ever saw, and the timing of it. In that, I was literally about to reach for the same hand. Was truly eerie, even for a police officer. I figured he was either trying to cooperate in the end, or else he was going for one last desperate grab for his gun. And he goes on to give me the names of those involved in the city, and I won't relate that. Well, to the Rockies, you're on the air. Good morning.
+Got it. All right. Well, listen, we're coming up. We're coming up on a break here. So I appreciate your call, and we'll continue with ghost stories. I've got a number that have been sent in to me, and I'll kind of pepper the program with those. But otherwise, we're depending on all of you non-cell phone people to call in. Ghost to ghost, AM. Actually, unscreened calls. We're just picking them up as we get them tonight. But we do have some rules: one story per caller. Please, folks, don't use cell phones. The last caller was an example of why I'm making that request for a story to be good. You got to be able to understand it, right? And please, only if you will the very scariest of stories. In fact, if it didn't scare you, it probably won't scare us. Those are the numbers. Love to hear from you, and we will continue in a moment. Dear Orin, this is not going to be the scariest story on tonight, but I guarantee every word of it is true. I'm a retired police officer. I've never had a supernatural encounter, seen a UFO, but the following story is the closest I've come to a truly strange experience. Around 1990, at nighttime, a robber held up a small Asian bar, which was tucked into a mostly industrial area of the city. Solo patrol officer happened quickly upon the scene, confronted the robber, who was walking on foot in a nearby alley. The robber turned, smiled, and quickly crouched and reached for his gun in his waistband. In a classic one-on-one Western-style shootout, the type seen on TV but really actually experienced by most police officers, the solo patrolman kept his cool, killed the robber on the spot. I was working that night, was on scene along with several other officers. Within minutes of the shooting, I eventually left to handle other calls. But a short while thereafter, I was dispatched to the hospital, that the robber's body was taken to do a follow-up report and secure evidence. I was in the hospital room where the robber is lying dead, shirtless upon a bed. His arms lay flat upon the bed, palms up, alongside his legs. There was a hospital attendant in the room with me. I had two plastic bags with which I was going to bag the dead suspect's hands for later GSR tests, stands for gunshot residue, to help determine that he had in fact fired a weapon. Well, as I opened the first bag and leaned over him to bag his right hand, the dead man's arm lifted straight up in the air in a perfect ninety-degree angle, with his elbows still on the bed and his right hand now pointed toward the ceiling. The attendant and I both gasped and stared at each other, and the attendant said something that you can't say on coast to coast. Well, that's it, Art. I won't embellish anything. Nothing further happened. Of course, it was a dead man's spasm, right? But it was the only dead man's spasms-a spasm, rather-I ever saw, and the timing of it. In that, I was literally about to reach for the same hand. Was truly eerie, even for a police officer. I figured he was either trying to cooperate in the end, or else he was going for one last desperate grab for his gun. And he goes on to give me the names of those involved in the city, and I won't relate that. Well, to the Rockies, you're on the air. Good morning.
 
 [00:23:37] Caller 5:  
 Hi. Is this coast to coast?
@@ -943,7 +943,7 @@ Well, back in the mid ' 70s, when The Exorcist first came out, I, my husband and
 All by itself.
 
 [01:22:32] Caller 20 (Beverly):  
-All by itself, and I thought, well, maybe it's just the settling of the house and the change of the season. And but night after night, the door would open right around the same time. And then my son, he would say that there was something that was coming into his room, and it was scary. Oh, yeah. And of course, you dismiss these types of activities because it's a new home. And then one evening, my husband and I were asleep, and we both had a vision or a dream at the same time.We saw our daughter being raised up out of her bed and slammed to the floor.
+All by itself, and I thought, well, maybe it's just the settling of the house and the change of the season. And but night after night, the door would open right around the same time. And then my son, he would say that there was something that was coming into his room, and it was scary. Oh, yeah. And of course, you dismiss these types of activities because it's a new home. And then one evening, my husband and I were asleep, and we both had a vision or a dream at the same time. We saw our daughter being raised up out of her bed and slammed to the floor.
 
 [01:23:22] Art Bell:  
 My God! And you both had this dream at the same moment.
@@ -1584,31 +1584,31 @@ And the pots and pans were laying all over the floor, and my dad had seen some, 
 [02:22:20] Art Bell:  
 Okay, well, listen, we've got to hold it right there. I appreciate the recall, and I do recall that story, and so I guess the dream was sort of the end of that. Wild Card Line, you're on the air.
 
-[02:22:32] Caller 37 (Robert Compton):  
-Hi, Art. This is Robert Compton. Larrakee, doing tonight?
+[02:22:32] Caller 37 (Robert):  
+Hi, Art. This is Robert calling from Little Rock. How you doing tonight?
 
 [02:22:35] Art Bell:  
 Hey, Robert.
 
-[02:22:36] Caller 37 (Robert Compton):  
+[02:22:36] Caller 37 (Robert):  
 About ten years ago, I was in my apartment, and I was reading a book. Well, it was The Exorcist by William Peter Blatty, and it was around midnight on a Saturday night, and I had I have I had like a collection of comic book action figures, just kind of lined up on a shelf, you know, like Superman and Batman and so on. And one of them was Morbius, the Living Vampire, which is a good guy in the Marvel Comics Storylines, but he's a pretty sinister-looking character, and they were way up on a shelf above a set of dresser drawers. And so I'm reading the book, and it's midnight, and you know the room doesn't shake, a truck doesn't drive by, there wasn't like a gust of wind or anything, but the Morbius figure, and only that figure, plopped off the shelf and landed into an open drawer of underwear. At the time, it was, it's funny, you know, it's kind of weird, but you know, I don't know if maybe somebody was, you know, like if the spirits were trying to say anything about me, or you know, trying to be funny, but you know, at the time at twelve in the morning, especially when you're reading The Exorcist, it's a little creepy.
 
 [02:24:10] Art Bell:  
 Maybe Morbius just had a big fetish.
 
-[02:24:13] Caller 37 (Robert Compton):  
+[02:24:13] Caller 37 (Robert):  
 Yeah, I guess.
 
 [02:24:15] Art Bell:  
 Thanks. Thanks. Anything more to it?
 
-[02:24:18] Caller 37 (Robert Compton):  
+[02:24:18] Caller 37 (Robert):  
 No, that was
 
 [02:24:18] Art Bell:  
 It. That was it.
 
-[02:24:19] Caller 37 (Robert Compton):  
+[02:24:19] Caller 37 (Robert):  
 Kind of weird.
 
 [02:24:20] Art Bell:  

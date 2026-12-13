@@ -1111,7 +1111,7 @@ There is information there, but interpreting it and turning it into words and ac
 All right, we're so short on time here. We could do hours here. First time caller line, you're on the air with Marc Davenport. Where are you calling from?
 
 [01:42:44] Caller 5:  
-I something about three Thanksgivings ago that really blew my mind. I was traveling to Vegas Thanksgiving.
+I saw something about three Thanksgivings ago that was really- blew my mind. I was traveling to, uh, to Vegas [unclear] before Thanksgiving.
 
 It was on a Wednesday, and I was going past Edwards Air Force Base about three o'clock in the afternoon. Now look up ahead of me, and I saw up in the sky what I thought was a large crow or or raven, something like that, black, kind moving around in the air, and I was driving the my '90 Aerostar van, which has a high windshield. And so as I got closer to this thing, I realized there was something in front of it. It was like a black line in the sky. It's almost a plane pulling a target.
 

@@ -990,7 +990,7 @@ All right, thank you. The Nazis?
 Well,
 
 [01:21:09] Art Bell:  
-[unclear: think you didn't] mention them.
+Think you did mention them.
 
 [01:21:10] Jordan Maxwell:  
 Let me tell you what we do know from actual factual records. We do know that the Vatican provided the passports for all of the leading Nazi officers and generals and all of the leading Nazi officials, so that they could travel once, once they saw that the regime was going down. The Vatican did supply the passports for the Nazis to go to Central and South America. That we know for sure.
@@ -999,7 +999,7 @@ Let me tell you what we do know from actual factual records. We do know that the
 How do they explain that?
 
 [01:21:36] Jordan Maxwell:  
-Well, because the if you remember that Mussolini, the Italian dictator, was connected to politically Adolf Hitler and the Pope of Rome was also very heavily connected to the government in Italy. And consequently, it appears that the Pope was in league with, because he in fact did [unclear: Pope Leo Pope as the] Pius XII did in fact sign two concordances or contracts with Adolf Hitler. I have pictures of him sitting with Adolf Hitler signing these contracts to give both financing and political support to Adolf Hitler, if he would then assure the Church that it would be the only religious institution allowed under the new order of the Nazi Empire.
+Well, because the if you remember that Mussolini, the Italian dictator, was connected to politically Adolf Hitler and the Pope of Rome was also very heavily connected to the government in Italy. And consequently, it appears that the Pope was in league with, because he in fact did- Pope, uh, Leo, Pope, um, uh, as the Pius XII did in fact sign two concordances or contracts with Adolf Hitler. I have pictures of him sitting with Adolf Hitler signing these contracts to give both financing and political support to Adolf Hitler, if he would then assure the Church that it would be the only religious institution allowed under the new order of the Nazi Empire.
 
 And so we know these things are actual factual history. I can send you the documents proving it. You can look in the encyclopedia or a dictionary under the word concordat, and it will tell you it was a contract signed by Adolf Hitler and the Pope of Rome.
 

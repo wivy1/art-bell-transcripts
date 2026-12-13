@@ -2025,10 +2025,7 @@ Hi. Hi. All right. I got a a comment about Mel's hole.
 All right.
 
 [02:49:22] Caller 27:  
-Anybody who understands the Pacific Northwest knows knows it's a geographical maze.
-
-[02:49:26] Unknown Speaker 2:  
-[unclear]
+Anybody who understands the Pacific Northwest knows knows it's a geographical, um, maze. And I-
 
 [02:49:30] Art Bell:  
 Maze?

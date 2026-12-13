@@ -1398,7 +1398,13 @@ Hello, Art. Hello, Mr. Taylor.
 Hello.
 
 [02:06:09] Caller 5:  
-This is [unclear: Fly] from Kennewick, Washington. Yes, sir. This is a great show. I'd like to urge your guest on. I think a few months back or several months back, you had him on one of your shows, and always before that, I'd had the sleep paralysis, but it always scared me awake. I didn't know what to think of it. I
+This is [unclear: Fly] from Kennewick, Washington.
+
+[02:06:11] Art Bell:  
+Yes, sir.
+
+[02:06:12] Caller 5:  
+This is a great show. I'd heard your guest on, I think a few months back or several months back, you had him on one of your shows, and always before that, I'd had the sleep paralysis, but it always scared me awake. I didn't know what to think of it. I
 
 [02:06:24] Art Bell:  
 Hear you.

@@ -1036,7 +1036,7 @@ And you know, if that's his thing and his way, it's really not suicide because h
 Well, could I intercede here a little bit?
 
 [01:06:08] Art Bell:  
-You [unclear: hear and try]
+You, you can try.
 
 [01:06:09] Caller 16:  
 And brilliance and good thinking here. Is there any way that this man could be put in school and and maybe further educated? He said he had gone two years, I think, to some college.

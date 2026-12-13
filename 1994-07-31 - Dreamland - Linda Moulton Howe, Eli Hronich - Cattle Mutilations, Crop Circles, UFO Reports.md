@@ -124,7 +124,7 @@ Other people, sheriffs that I knew and told me this confidentially, would never 
 Boy.
 
 [00:19:41] Linda Moulton Howe:  
-And that's what I'm trying to find out. And when we come back from the commercial break, I will play the comments of this rancher, and we can also discuss more the circumstantial and hard eyewitness and physical evidence that seems to link something out there that is not understood at all, perhaps, to these [unclear: aliens].
+And that's what I'm trying to find out. And when we come back from the commercial break, I will play the comments of this rancher, and we can also discuss more the circumstantial and hard eyewitness and physical evidence that seems to link something out there that is not understood at all, perhaps, to these mutilations.
 
 [00:20:01] Art Bell:  
 All right, Linda Moulton Howe, our guest for the full Dreamland program this week. We'll be talking about this and a lot more. Actually, her knowledge is very wide-ranging, and so stay tuned. There's a lot more to come. You're listening to Dreamland on the CBC Radio Network.
@@ -169,7 +169,7 @@ And these incisions, especially around the scrotum and the- and the anus, I mean
 Is it smooth?
 
 [00:23:56] Eli Hronich:  
-It's actually smooth. This- this [unclear] today looks just like the other ones. I'd bet a thousand dollars that it's been [unclear] too, 'cause I looked at it. You can kind of see that seared edge.
+It's actually smooth. This- this steer today looks just like the other ones. I'd bet a thousand dollars that it's been cut with something hot too, 'cause I looked at it. You can kind of see that seared edge.
 
 [00:24:08] Linda Moulton Howe:  
 That darkened edge.
@@ -184,12 +184,12 @@ Well, we must have now over 40-some animals that Dr. Altshuler has analyzed the 
 Well, you know, I've had friends that had it twenty years ago, and, and they raised quite a stink about it, and the state hired some investigator, and- and after all this, that's what they came up with, is that it was a predator.
 
 [00:25:01] Linda Moulton Howe:  
-Why do you think that that is the conclusion when clearly [unclear] that's not what is responsible?
+Why do you think that that is the conclusion when clearly they- that's not what is responsible?
 
 [00:25:08] Eli Hronich:  
 I don't know. It almost seems like they're trying to not admit the truth. That's what it feels like to me. I mean, somebody, somebody in our government somewhere knows what's going on. I mean, there's been too much of it. It's been too long a time, and somebody knows what's going on, and they just keep kind of brushing it off or trying not to stir public opinion up or whatever.
 
-But, you know, I don't say that I know what it is, but I damn sure know it's not a predator. You know, it's very obvious that somebody or something is working on these animals, and I, I really feel like they're doing it somewhere else because it's just so, so clean of a deal. If you find one right away, like the next morning before [unclear: the cabinet stuff's dropped] around it, there's never no tracks. The animals are clean. It's just, it's almost like they work on them somewhere else and just drop them back in the pasture.
+But, you know, I don't say that I know what it is, but I damn sure know it's not a predator. You know, it's very obvious that somebody or something is working on these animals, and I, I really feel like they're doing it somewhere else because it's just so, so clean of a deal. If you find one right away, like the next morning before the cattle and stuff stomp around it, there's never no tracks. The animals are clean. It's just, it's almost like they work on them somewhere else and just drop them back in the pasture.
 
 [00:26:05] Linda Moulton Howe:  
 Right. And what's puzzling also is, why does anyone or anything bother to return their animals?
@@ -292,7 +292,7 @@ And now I would like to share an excerpt from one of our Dreamland listeners, an
 
 Now, what's interesting is that he uses that term "horseshoe type." That was essentially the drawing that was done by Kenneth Arnold in association with a newspaper reporter back in 1947 of the alleged disks. Only, not disks. They were drawn as looking like more like a horseshoe or like a boomerang flying over the Cascade Mountains. And I thought that was interesting that this security officer is saying that he has seen something similar out over the Palmdale area.
 
-And he goes on to say they, they hover at extremely high altitude and they, they come in fast, glowing red, and then they wobble at a high altitude. And on one occasion in broad daylight, three spherical craft in a V-shaped formation just appeared in the sky and then disappeared after a short run across the airfield. The round discs, when first observed, had bright red leading edges, which indicated that they had arrived, he thought, in the atmosphere at a high rate of speed. But they might have been some light configuration. They appeared to disappear just as quickly as they came, but actually accelerated from a slow speed like a bullet or faster. A fighter pilot encountering such sophisticated craft as these round objects would report that, quote, "[unclear: they them disappear] before their eyes and off their radar." Unquote.
+And he goes on to say they, they hover at extremely high altitude and they, they come in fast, glowing red, and then they wobble at a high altitude. And on one occasion in broad daylight, three spherical craft in a V-shaped formation just appeared in the sky and then disappeared after a short run across the airfield. The round discs, when first observed, had bright red leading edges, which indicated that they had arrived, he thought, in the atmosphere at a high rate of speed. But they might have been some light configuration. They appeared to disappear just as quickly as they came, but actually accelerated from a slow speed like a bullet or faster. A fighter pilot encountering such sophisticated craft as these round objects would report that, quote, "they just see them disappear before their eyes and off their radar." Unquote.
 
 "From June 8, 1993, to the end of October 1993, I watched a mysterious round craft that came and went over the Antelope Valley above the Mojave Desert. I observed this craft in the daytime when clear and partly cloudy, and became very familiar, very familiar with what it could do. In the sense of aeronautics, it hovered at very high altitude most of the time between 1130 to 1300 hours. It wobbled away on one occasion, drifted on others, and on numerous occasions would accelerate to the speed of something like a shooting star, and actually would reverse direction at that speed from a forward motion to reverse."
 
@@ -519,7 +519,7 @@ Yeah, and the other thing. 25 million people have seen UFOs, roughly, something 
 Oh, from the, like, the Roper poll and so forth.
 
 [00:58:23] Caller 3:  
-Something like that. Why is it? How many of those do you believe are true, and how many do you think speculation? I'll take answer off.
+Something like that. Why is it? How many of those do you believe are true, and how many do you think speculation? I'll take my answer off.
 
 [00:58:31] Art Bell:  
 All right, thank you.
@@ -815,7 +815,7 @@ And I had the idea on about the birds or, you know, the other animals eating on 
 Right.
 
 [01:19:51] Caller 8:  
-Right. I think it has everything to do, probably, with [unclear: no fall blood] because, you know, they know that it's not a natural death. Without the blood is not a natural thing.
+Right. I think it has everything to do, probably, with no flow of blood because, you know, they know that it's not a natural death. Without the blood is not a natural thing.
 
 [01:20:00] Art Bell:  
 Yeah, that's a good point, Linda. Had you considered that?
@@ -1043,7 +1043,7 @@ Well, if you're suggesting that anyone could go out into pastures and take tongu
 That's what he's suggesting.
 
 [01:40:59] Linda Moulton Howe:  
-I think any transplant surgeon in the world would tell you, if we can't take the heart from one human and put it in the chest of another human without [unclear: trying to the rejection]. You know, when they have the problems with rejection, you're not going to be able to take parts from cows and use them in humans. I mean, that's just-
+I think any transplant surgeon in the world would tell you, if we can't take the heart from one human and put it in the chest of another human without major, uh, uh, autoimmune reactions or, or trying to- the, the rejection. You know, when they have the problems with rejection, you're not going to be able to take parts from cows and use them in humans. I mean, that's just-
 
 [01:41:26] Art Bell:  
 Makes sense to me too. Wild card line, you're on the air with Linda Moulton Howe. Hello.
@@ -1064,12 +1064,18 @@ Yes, sir.
 Got a- like two questions, actually. I'd like to know if hypnotic regression has been used on any of the folks that have seen the silent black helicopters to see if it is a false memory.
 
 [01:41:49] Linda Moulton Howe:  
-There was one case in which I worked on this one with Budd Hopkins. He was a farmer in the Midwest. [unclear: He was. helicopter land] near some hay that he was going back to bale, and he saw what he thought were blond humanoids around the helicopter.
+There was one case in which I worked on this one with Budd Hopkins. He was a farmer in the Midwest. He was on a tractor. He saw what he thought was a helicopter land near some hay that he was going back to bale, and he saw what he thought were blond humanoids around the helicopter.
 
 And when Budd worked with hypnosis with that farmer, when he got to that part of the scene, I remember the farmer became very, very agitated and surprised in his regression that the helicopter was actually a round silver disc, and that the blond humanoids weren't blond humanoids, but were some other kind of being. That's the one case that I know where I've heard myself the regression, and it involved specifically a helicopter that-
 
 [01:42:58] Art Bell:  
-All right. What I'm going to do is ask you both to hold on. The caller has one more question, so hang on. We'll be back to you in a moment. You're listening to Dreamland on the CBC Radio Network. My guest is Linda Moulton Howe, normally featured at the beginning of each one of these programs on a weekly basis. So stay right where you are. There is more to come. [unclear: Two FM broadcast at this time.]
+All right. What I'm going to do is ask you both to hold on. The caller has one more question, so hang on. We'll be back to you in a moment. You're listening to Dreamland on the CBC Radio Network. My guest is Linda Moulton Howe, normally featured at the beginning of each one of these programs on a weekly basis. So stay right where you are. There is more to come.
+
+[01:43:26] Station ID:  
+...two FM.
+
+[01:43:27] Announcer:  
+...for broadcast at this time.
 
 [01:43:46] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area. Now again, here's Art Bell.
@@ -1124,7 +1130,7 @@ That may not be true. It may be that the human abduction syndrome- the other par
 All right, wild card line, you're on the air with Linda Moulton Howe. Hi.
 
 [01:46:47] Caller 15 (Darkman):  
-Hi, Art, this is Darkman [unclear: KDI].
+Hi, Art, this is Darkman, KVI.
 
 [01:46:49] Art Bell:  
 Yes.

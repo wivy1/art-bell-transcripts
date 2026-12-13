@@ -2239,97 +2239,97 @@ In fact, I'll try and get the number for you. All right. Okay. Okay. Thank you v
 [02:22:31] Art Bell:  
 And I am not going to be over mourning about the loss of BBC for a long time. It's right now their North American service that's going off. The North American service of the BBC. I can never say it the way they do. I'll even miss their gardening shows. Gosh, they have a lot of gardening shows, but there's something about them. Man, I guess it's the beginning of the end, actually, of the BBC on shortwave. Period. They say as much in the article. Shortwave radio, the once ubiquitous voice of the colonial empire, international intrigue, and Cold War propaganda, is falling victim to the rise of the internet, a medium that's cheaper to run and often more convenient for listeners. The BBC follows the Voice of America, which has already ended its shortwave broadcast to the once pivotal ideological battleground of Central Europe. So the mighty are falling of shortwave broadcasters. Now there is an upside to this, and that is, should the trend continue, why the hams are going to have some nice quiet frequencies to operate on. That's about the only bright side of this. But I will really miss the BBC. First time caller line, you're on the air. Hi.
 
-[02:23:49] Caller 13:  
+[02:23:49] Caller 13 (Mars Revealer):  
 Hey Art, how you doing?
 
 [02:23:50] Art Bell:  
 Okay, sir.
 
-[02:23:51] Caller 13:  
-Hey, this is [name unclear] here, man. Long time no talk to.
+[02:23:51] Caller 13 (Mars Revealer):  
+Hey, this is Mars Revealer here, man. Long time no talk to.
 
 [02:23:54] Art Bell:  
 Well, great to have you.
 
-[02:23:56] Caller 13:  
+[02:23:56] Caller 13 (Mars Revealer):  
 All right, thanks a lot. Hey, yeah, I was wanting to talk to a couple aspects regarding the face. Since other people are calling in about it, you know, a lot of people seem to have some misconceptions. And believe it or not, I'm sad to hear that you even do, Art. But in a way, I can see why. And mainly, it's because of that that hominid side that they put out with this new image, compared to that that image strip from April 2001, which was also used for that 3D image. You know what I'm talking about?
 
 [02:24:26] Art Bell:  
 Yes, of course.
 
-[02:24:27] Caller 13:  
+[02:24:27] Caller 13 (Mars Revealer):  
 And that that that is way more detailed in the April image from that segment than what was given in this high res entire image. If we would have that detailed of the image strip onto this new image, it would be a lot more clearer and a lot more perspective, and it would blow more people away. But for some strange reason, it wasn't done. But not only that, Art. You mentioned earlier that you said that you heard on the net that there seemed to be some kind of discrepancies or dilemmas going on regarding the possibilities of this image not being correct entirely.
 
 [02:25:05] Art Bell:  
 No, I haven't heard that.
 
-[02:25:07] Caller 13:  
+[02:25:07] Caller 13 (Mars Revealer):  
 No, you haven't. I guess when you said that kind of thing like that earlier, Rich.
 
 [02:25:11] Art Bell:  
 No, no, no. I haven't heard anybody suggest that there has been any hanky panky with the image. If that's what you're saying, no.
 
-[02:25:19] Caller 13:  
+[02:25:19] Caller 13 (Mars Revealer):  
 Well, well, in a way, well, that's what I've been kind of arising to the possibility, not fact. Now, just because certain individuals on the net think I meant that as total fact, but it's not the discrepancy I have is with this new image and of that hominid side and the hominid side from the April image is that there a difference in details and angles which is off. If we would have put that the image from the April, all right, onto this new image to where it should fit, it does not fit. When I match it up to the details to where it would fit and where it should, it is so far off angle and you know that it is just is bizarre.
 
 [02:26:02] Art Bell:  
 Well, maybe you'll turn out to be right. You're calling from where?
 
-[02:26:05] Caller 13:  
+[02:26:05] Caller 13 (Mars Revealer):  
 I'm calling from Florida right now, Palm Bay.
 
 [02:26:07] Art Bell:  
 All right.
 
-[02:26:08] Caller 13:  
+[02:26:08] Caller 13 (Mars Revealer):  
 And I also like to state that just for the record for everyone, when you look at this, don't think in the hands of Earth terrestrial type thing, dirt, soil. Because of what we're seeing here, is more detailed and edged, like as of like a metallic. And don't forget the eons this thing has on it. It's meant to last through the ages. You know, not something that is built just to erode away. And this is a part of a much larger surface sculpturing than just on the face. It continues onward onto the region, onto the city, as like Richard and Kynthia was speaking about.
 
 [02:26:42] Art Bell:  
 Right.
 
-[02:26:42] Caller 13:  
+[02:26:42] Caller 13 (Mars Revealer):  
 And even.
 
 [02:26:43] Art Bell:  
 First time callers, area code 775-727-1222. I'm going to have to ask you. I had to bleep that out. We don't allow you to give out URLs on the air.
 
-[02:26:55] Caller 13:  
+[02:26:55] Caller 13 (Mars Revealer):  
 Oh no.
 
 [02:26:56] Art Bell:  
 No.
 
-[02:26:56] Caller 13:  
+[02:26:56] Caller 13 (Mars Revealer):  
 Oh, I'm sorry.
 
 [02:26:57] Art Bell:  
 Sorry, I started that policy a long time ago, and somebody gave a URL that resulted in a porn pornography site, and so I ended up sending all these people over to this terrible site.
 
-[02:27:07] Caller 13:  
+[02:27:07] Caller 13 (Mars Revealer):  
 Something ruins it for the rest. I understand.
 
 [02:27:09] Art Bell:  
 Something like that. Anyway, listen, your words are registered, and you know there's going to be a lot of
 
-[02:27:17] Caller 13:  
+[02:27:17] Caller 13 (Mars Revealer):  
 Oh indeed there's going to
 
 [02:27:18] Art Bell:  
 Teeth gnashing about this, and investigation, and you know we're at the very early stages here.
 
-[02:27:24] Caller 13:  
+[02:27:24] Caller 13 (Mars Revealer):  
 Oh, definitely, man, definitely. I'm already working on a study for it, and I already put my other study aside because of the importance of this, and that's why I've wanted to wait this past two days to see what other people are coming up with. That feline side you say you can hardly see, but you do see why you would see a feline, right?
 
 [02:27:41] Art Bell:  
 I can see what I can see is where people's imaginations are required to take off.
 
-[02:27:48] Caller 13:  
+[02:27:48] Caller 13 (Mars Revealer):  
 Right. Well, well, the split art imagery is pretty much definitely. There's no doubt about it. Like Richard said, there it is a factor. Now, in that feline side, there is not just one feline. If you look like, let's say, through segments of that, you know, put together image of the feline as a whole,
 
 [02:28:06] Art Bell:  
 You start seeing more felines.
 
-[02:28:08] Caller 13:  
+[02:28:08] Caller 13 (Mars Revealer):  
 Right. There's like about three or four.
 
 [02:28:12] Art Bell:  

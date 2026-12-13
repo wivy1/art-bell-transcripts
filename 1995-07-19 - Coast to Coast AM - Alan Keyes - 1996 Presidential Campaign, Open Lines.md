@@ -72,10 +72,10 @@ How do you assess? What is your own assessment of the race? When you get very pr
 Not at all. I think this race is wide open, and I don't understand why people are being taken in by early numbers that basically are based on name recognition and pretty much nothing else. I mean, and if I were Bob Dole right now, I'd be seriously worried because his position in the last several months has done nothing but erode. He started out as a front-runner in the mid-fifties. He's now a front-runner tending toward the mid-forties.
 
 [00:08:01] Art Bell:  
-Being
+Being, being an early-
 
 [00:08:01] Alan Keyes:  
-[unclear: being an early look to me like a tendency that's going to last].
+That doesn't look to me like a tendency that's going to last.
 
 [00:08:03] Art Bell:  
 Yeah, being an early front-runner traditionally has not been very lucky.

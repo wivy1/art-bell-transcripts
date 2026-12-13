@@ -140,7 +140,7 @@ So are we all?
 So if people can log on and let us know how our site is loading and how it looks, it would be useful.
 
 [00:08:00] Art Bell:  
-All right. The way to do it is just go to `www.artbell.com` and don't miss that Stonehenge circle. We'll get. If before I leave on my trip, I can get this [unclear: new wheelchair]. Somebody will send it to me one up. I will get it up. It's again three Julia sets, Richard. 194 circles, remarkable. Yeah.
+All right. The way to do it is just go to `www.artbell.com` and don't miss that Stonehenge circle. We'll get. If before I leave on my trip, I can get this new Wiltshire. Somebody will send it to me one up. I will get it up. It's again three Julia sets, Richard. 194 circles, remarkable. Yeah.
 
 Do you have any best guesses? Weather anomaly, magnetic anomaly. As you know, Levengood, Dr. Levengood, has done testing and has found molecular changes.
 

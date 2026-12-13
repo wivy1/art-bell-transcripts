@@ -872,13 +872,10 @@ Of course,
 That's great. Anyways, a couple of other things regarding the Pope's predictions for the year 2000.
 
 [01:02:45] Art Bell:  
-You
+Yes.
 
-[01:02:45] Unknown Speaker 1:  
-Read
-
-[01:02:46] Caller 14:  
-About a year or two ago.
+[01:02:45] Caller 14:  
+You read about a year or two ago.
 
 [01:02:47] Art Bell:  
 Yes.
@@ -1536,7 +1533,7 @@ On the toll-free line, you're on the air. Hello.
 [01:38:08] Caller 27 (Mark):  
 Hello, Art.
 
-This is Mark Hall from across Wisconsin.
+This is Mark calling from La Crosse, Wisconsin.
 
 [01:38:10] Art Bell:  
 Yes, sir. Welcome to the program.
@@ -1624,14 +1621,11 @@ Oh yeah.
 [01:40:43] Caller 28 (Mark):  
 Ah. We had one Republican and eight Democrats, and now we've got seven Republicans and two Democrats.
 
-[01:40:51] Art Bell:  
-The
+[01:40:51] Caller 28 (Mark):  
+The biggest swing of any state in the country.
 
-[01:40:51] Unknown Speaker 3:  
-Biggest
-
-[01:40:52] Caller 28 (Mark):  
-Swing of any state in the country.
+[01:40:52] Art Bell:  
+I know-
 
 [01:40:54] Art Bell:  
 Oh, it's a. That's what I've been continually saying. It's a revolution in Washington.
@@ -2932,19 +2926,13 @@ Good morning, José.
 How are you this morning?
 
 [02:36:17] Art Bell:  
-Just biffy, José.
+Just spiffy, José.
 
 [02:36:18] Caller 48 (José):  
-That
-
-[02:36:19] Caller 48 (José):  
-Absolutely fresh body parts is the second funniest thing I ever heard you say.
-
-[02:36:23] Art Bell:  
-Do
+That absolutely fresh body parts is the second funniest thing I ever heard you say.
 
 [02:36:25] Caller 48 (José):  
-You remember? Used to advertise. I think was some kind of home remedy book or something.
+Do you remember you used to advertise, I think was some kind of home remedy book or something?
 
 [02:36:30] Art Bell:  
 Ah yes.
@@ -3283,13 +3271,10 @@ What money thing?
 Well, the strip.
 
 [02:48:58] Art Bell:  
-Oh yes, sir. People
+Oh yes.
 
 [02:48:59] Caller 53:  
-Talk
-
-[02:48:59] Unknown Speaker 5:  
-About.
+People are talking about?
 
 [02:48:59] Art Bell:  
 Yes.

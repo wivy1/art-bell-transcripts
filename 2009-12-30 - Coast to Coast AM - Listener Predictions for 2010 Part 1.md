@@ -1722,13 +1722,13 @@ Boston gets the big hurricane probably with a girl's name, and if you could have
 [01:55:22] Art Bell:  
 Got it. All right, prediction number thirty-six. A lot of baseball going on, and Boston gets hit by big hurricane. Interesting. Wow. Wildcard, another wild card line. You're on the air. Good morning.
 
-[01:55:40] Caller 39 (Ian Collins):  
-Hi, this is Ian Collins from Glens Falls, New York.
+[01:55:40] Caller 39 (Ian):  
+Hi, this is Ian calling from Glens Falls, New York.
 
 [01:55:43] Art Bell:  
 Okay.
 
-[01:55:44] Caller 39 (Ian Collins):  
+[01:55:44] Caller 39 (Ian):  
 Yeah, I called a couple years ago, and you really got me. I asked if you smoked down there, and you were like, "What's your Social Security number and stuff." But my prediction is that Obama is going to look to use hemp as an industry and be more lenient on that to create jobs in the United States.
 
 [01:56:06] Art Bell:  

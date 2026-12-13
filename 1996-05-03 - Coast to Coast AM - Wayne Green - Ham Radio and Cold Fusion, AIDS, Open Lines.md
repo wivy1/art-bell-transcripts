@@ -278,7 +278,7 @@ Well, the reason it's slipping is because 30 years ago, our blessed, our beloved
 Wow!
 
 [00:29:19] Wayne Green:  
-And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the nineteen fifties. We had over five thousand school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that eighty percent of all newcomers to amateur radio were teenagers. Indeed, fifty percent we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change,And we've never rebuilt it.
+And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the nineteen fifties. We had over five thousand school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that eighty percent of all newcomers to amateur radio were teenagers. Indeed, fifty percent we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change, And we've never rebuilt it.
 
 [00:30:02] Art Bell:  
 All right, it's actually something that was called incentive licensing.
@@ -293,7 +293,7 @@ And I was overseas at the time, Wayne. I was KR6BK on the island of Okinawa.
 Oh yeah, I visited there back in 1949.
 
 [00:30:15] Art Bell:  
-There you are. So I had been operating, you know, I had full privileges. Gee, I could go from the bottom of the CW band on sideband all the way to the top of the American band. And when I came home, I found out I had a general class license at that time. I found out suddenly almost all of my privileges has have dried up. Had dried up, and incentive licensing. And I was so angry, Wayne, that I almost marched on ARRL headquarters.I couldn't believe they had done this to me while I was gone.
+There you are. So I had been operating, you know, I had full privileges. Gee, I could go from the bottom of the CW band on sideband all the way to the top of the American band. And when I came home, I found out I had a general class license at that time. I found out suddenly almost all of my privileges has have dried up. Had dried up, and incentive licensing. And I was so angry, Wayne, that I almost marched on ARRL headquarters. I couldn't believe they had done this to me while I was gone.
 
 [00:30:49] Wayne Green:  
 Well, I was here fighting it every inch of the way, with some of the hams supporting me, and of course the dedicated, devoted ARRL members fighting me and hating me, and that's the way it went.
@@ -344,7 +344,7 @@ Well, we're we're trying. I'm still trying, as I did back when I started the mag
 So people can still do that. I thought that day was almost over. I mean, you open up modern equipment and look at it these days, and number one, you need a magnifying glass to see the parts.
 
 [00:33:16] Wayne Green:  
-Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend, and you get on the air and you make contacts all around the world with it, with ten watts or five watts,And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
+Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend, and you get on the air and you make contacts all around the world with it, with ten watts or five watts, And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
 
 [00:33:58] Art Bell:  
 All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it it it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an eleven year sunspot cycle activity on the sun, is it not?
@@ -1010,7 +1010,7 @@ Oh, by the way, all right. Yes. This is you know this is a brand new field. It i
 All right, Wayne. Here comes here comes a bit of a wrap. Art, thanks to Wayne Green's pushing computers over the years, a great number of young people who might have taken up ham radio as a hobby instead took up computers. The result is ham radio is becoming an old man's hobby. Signed, Charlie, also a ham, ARL life member. So there, there you are. Answer, answer that one.
 
 [01:04:57] Wayne Green:  
-Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARL has done virtually nothing in recent years to promote amateur radio in the general media.Back in the old days, when amateur radio was growing at eleven percent per year, the ARL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and and so forth. But that all stopped.
+Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARL has done virtually nothing in recent years to promote amateur radio in the general media. Back in the old days, when amateur radio was growing at eleven percent per year, the ARL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and and so forth. But that all stopped.
 
 [01:05:41] Art Bell:  
 All right, let's move on a little bit. Last time you were on, you talked to us about I don't know if it's a cure for AIDS. I guess you have to be careful what you say here. But it it well, it
@@ -1100,7 +1100,7 @@ Well, what it does is pass this minute electric current through the blood, and a
 Yes,
 
 [01:14:28] Wayne Green:  
-And this was the unique thing that Bob Beck came up with, and that is he wound a coil of wire about 150 turns on a one-inch spool, and you can take an old spool from a VCR tape and put a couple boards on it to hold the wire, wind the coil, and put that in series with the light and a flash gun, and this gives you a very short, very high voltage zap,And that coil then generates a about a twenty thousand gauss field for a moment, and you put that up near the lymph glands. But first, you work for two or three weeks clearing the blood of anything that's in it. And this is the report. I'm the reporter here, not a doctor. And then once you've done that, you want to get this out of the lymph glands, and you put this coil up there by the lymph glands and shoot it a few times, and you can feel the difference because it makes you a little bit sluggish as these things come out of the lymph glands into the blood, and then your purifier or bioelectrifier, whatever you want to call it,
+And this was the unique thing that Bob Beck came up with, and that is he wound a coil of wire about 150 turns on a one-inch spool, and you can take an old spool from a VCR tape and put a couple boards on it to hold the wire, wind the coil, and put that in series with the light and a flash gun, and this gives you a very short, very high voltage zap, And that coil then generates a about a twenty thousand gauss field for a moment, and you put that up near the lymph glands. But first, you work for two or three weeks clearing the blood of anything that's in it. And this is the report. I'm the reporter here, not a doctor. And then once you've done that, you want to get this out of the lymph glands, and you put this coil up there by the lymph glands and shoot it a few times, and you can feel the difference because it makes you a little bit sluggish as these things come out of the lymph glands into the blood, and then your purifier or bioelectrifier, whatever you want to call it,
 
 [01:15:43] Art Bell:  
 Takes care of it.
@@ -1265,7 +1265,7 @@ All right, well, we'll talk about those things and get calls coming up after the
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:06] Art Bell:  
-Once again, here I am. My guest is Wayne Green, editor in chief of Seventy Three Magazine, to Ham Magazine,And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few facts questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus from Tamra in Los Angeles?
+Once again, here I am. My guest is Wayne Green, editor in chief of Seventy Three Magazine, to Ham Magazine, And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few facts questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus from Tamra in Los Angeles?
 
 [01:24:34] Wayne Green:  
 Yes, it is. And Bob Beck feels that if they would go over there with this unit, that that would be able to be cleaned up very quickly.
@@ -3460,33 +3460,33 @@ All right. Well, we'll leave that for the next show, and we'll find out how we c
 Well, thank you, Art. I've had a wonderful time. Just really enjoyed it. Looking forward to it again.
 
 [02:40:44] Art Bell:  
-73s. See you later, Wayne. Wayne Green. We'll be right back.Hey, out there! Watch that cat! One more time! Hope it wasn't on your lap. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM.
+73s. See you later, Wayne. Wayne Green. We'll be right back. Hey, out there! Watch that cat! One more time! Hope it wasn't on your lap. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:41:58] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:42:22] Art Bell:  
-Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, " Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want.Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello.
+Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, " Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want. Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello.
 
-[02:47:56] Caller 25:  
+[02:47:56] Caller 25 (Andy):  
 This is Andy from 1190 KEX.
 
 [02:47:58] Art Bell:  
 Hello, Andy. What's on your mind?
 
-[02:48:00] Caller 25:  
+[02:48:00] Caller 25 (Andy):  
 Yeah. Time to play Tooth or Trash?
 
 [02:48:01] Art Bell:  
 No.
 
-[02:48:02] Caller 25:  
+[02:48:02] Caller 25 (Andy):  
 No.
 
 [02:48:02] Art Bell:  
 No.
 
-[02:48:02] Caller 25:  
+[02:48:02] Caller 25 (Andy):  
 How about those quick phone calls?
 
 [02:48:04] Art Bell:  
@@ -4114,7 +4114,7 @@ I-I don't-I forget now. But you had words of praise for Reagan. Well,
 You know, the thing about Ronald Reagan is Ronald Reagan was a solid politician, and Ronald Reagan made people feel good about themselves, and he made people feel good about the country again. And I give him, you know, I give him credit for that.
 
 [03:10:34] Art Bell:  
-All right. Well, that was about what you said. That's, I guess, what I'm referring to. I don't completely disagree with you, no matter what I may think personally of Mr. Clinton. There are certain things that you've got to give him, and that is that the majority of his foreign policy forays have worked out moderately well. There has not yet been a disaster in Bosnia. And if you look back at a great deal of what he's done, with the exception perhaps of Somalia, most of it has worked out. A lot of it, thanks to Jimmy Carter, with regard to the economy, there can be no denying that it is on a fairly even keel. Unless you're out of work right now, the economy nationally looks fairly good. Unemployment went from 5.6 to 5.4 yesterday. Gas taxes are on the way to being repealed. Minimum wage may take a moderate rise. It looks like Dole is signing on to that right now. So that much you've got to give him, and if you give him that much, the odds are he's going to be reelected. Mix into that a dour Dole, and you've got almost a sure re-election. Now, what another four years of Bill Clinton, particularly should he bring a a congressional majority with him? For many of us, represent an absolute terror because, of course, then he'll be able to do exactly what he wants to do. And four years of an unfettered Bill Clinton scare the hell out of me. I think a great president is one who is proactive. And I don't think Mr. Clinton can earn the title of a great president basically, you know, by being there while things go okay. A great president is a man who actually does something. Granted, things have been going okay for Bill Clinton.I think Ronald Reagan was a great president, and I can tell you why. For one thing, he solidified and virtually ended the Cold War by, in effect, outbidding the Russians. I give him credit for that. That's something he proactively did. Whether it was real or not, SDI scared the you know what out of the Russians, and they decided they didn't have the money to compete with it, and they didn't. We did have an arms race. It was very costly. Mr. Reagan had to compromise with Congress in order to do it. He restored the military because during the Carter administration it was, and along with the CIA, I might add, gutted and weak. And so I give Mr. Credit, Mr. Reagan credit, for being very proactive, and he did things. To me, that is a great president. A Mr. Clinton so far has, as a doctor is required to do, done no harm, and things have gone okay. So he'll be remembered well if things continue to go okay. But being crowned as a great president, I don't think so. He's not yet earned that title. East of the Rockies, you're on the air.
+All right. Well, that was about what you said. That's, I guess, what I'm referring to. I don't completely disagree with you, no matter what I may think personally of Mr. Clinton. There are certain things that you've got to give him, and that is that the majority of his foreign policy forays have worked out moderately well. There has not yet been a disaster in Bosnia. And if you look back at a great deal of what he's done, with the exception perhaps of Somalia, most of it has worked out. A lot of it, thanks to Jimmy Carter, with regard to the economy, there can be no denying that it is on a fairly even keel. Unless you're out of work right now, the economy nationally looks fairly good. Unemployment went from 5.6 to 5.4 yesterday. Gas taxes are on the way to being repealed. Minimum wage may take a moderate rise. It looks like Dole is signing on to that right now. So that much you've got to give him, and if you give him that much, the odds are he's going to be reelected. Mix into that a dour Dole, and you've got almost a sure re-election. Now, what another four years of Bill Clinton, particularly should he bring a a congressional majority with him? For many of us, represent an absolute terror because, of course, then he'll be able to do exactly what he wants to do. And four years of an unfettered Bill Clinton scare the hell out of me. I think a great president is one who is proactive. And I don't think Mr. Clinton can earn the title of a great president basically, you know, by being there while things go okay. A great president is a man who actually does something. Granted, things have been going okay for Bill Clinton. I think Ronald Reagan was a great president, and I can tell you why. For one thing, he solidified and virtually ended the Cold War by, in effect, outbidding the Russians. I give him credit for that. That's something he proactively did. Whether it was real or not, SDI scared the you know what out of the Russians, and they decided they didn't have the money to compete with it, and they didn't. We did have an arms race. It was very costly. Mr. Reagan had to compromise with Congress in order to do it. He restored the military because during the Carter administration it was, and along with the CIA, I might add, gutted and weak. And so I give Mr. Credit, Mr. Reagan credit, for being very proactive, and he did things. To me, that is a great president. A Mr. Clinton so far has, as a doctor is required to do, done no harm, and things have gone okay. So he'll be remembered well if things continue to go okay. But being crowned as a great president, I don't think so. He's not yet earned that title. East of the Rockies, you're on the air.
 
 [03:14:14] Caller 36:  
 Hi, Art. How you doing?
@@ -4159,40 +4159,40 @@ It would, huh? All right, I'll do it.
 Okay. Thanks a lot. All right.
 
 [03:14:44] Art Bell:  
-You're welcome. Hit the button on your recorder. I think this is the one you want. Prepare yourself.Oh, there it is. That is either a Bigfoot or somebody with extreme intestinal distress. First-time caller line, you're on the air. Hello.
+You're welcome. Hit the button on your recorder. I think this is the one you want. Prepare yourself. Oh, there it is. That is either a Bigfoot or somebody with extreme intestinal distress. First-time caller line, you're on the air. Hello.
 
-[03:15:22] Caller 37:  
+[03:15:22] Caller 37 (Ken):  
 Oh, hi, Art.
 
 [03:15:23] Art Bell:  
 Hi.
 
-[03:15:23] Caller 37:  
+[03:15:23] Caller 37 (Ken):  
 Ken from California.
 
 [03:15:25] Art Bell:  
 Yes, sir.
 
-[03:15:26] Caller 37:  
+[03:15:26] Caller 37 (Ken):  
 With all this talk about UFOs and stuff, I wonder if people know that, you know, the Bible talks about like it's going to be like in the days of Noah, and if you go back and look in the days of Noah, you'll see that the sons of God were taking the daughters of men in marriage, and when it when it's ever used the sons of God, it's always talking about angels.
 
 [03:15:59] Art Bell:  
 Right,
 
-[03:16:00] Caller 37:  
+[03:16:00] Caller 37 (Ken):  
 And then it talks about
 
 [03:16:02] Art Bell:  
 Angels. You know, were not these well-behaved things you think they are?
 
-[03:16:05] Caller 37:  
+[03:16:05] Caller 37 (Ken):  
 No, these were the fallen angels.
 
 [03:16:07] Art Bell:  
 Oh yes, I mean some of them were very devilish.
 
-[03:16:11] Caller 37:  
-And then it talks in Revelations about the devil being thrown back down to earth. So in other words, like I'm saying, very possible that in other words, the Antichrist is not going to be a man.It's going to be the devil himself.
+[03:16:11] Caller 37 (Ken):  
+And then it talks in Revelations about the devil being thrown back down to earth. So in other words, like I'm saying, very possible that in other words, the Antichrist is not going to be a man. It's going to be the devil himself.
 
 [03:16:32] Art Bell:  
 All right, sir. I appreciate that word of warning. Thank you. Well, that's that's comforting to me, since you know, there are those who call me the Antichrist. Me, the Antichrist. Not east of the Rockies, you're on the air. No, west of the Rockies, you're on the air. Good morning.

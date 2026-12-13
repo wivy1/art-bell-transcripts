@@ -469,15 +469,15 @@ I know.
 These are really incredible.
 
 [00:43:39] Art Bell:  
-I know they are, and it's a great teaser for the film, I guess. Yeah,
+I know they are, and it's a great teaser for the film, I guess.
 
 [00:43:45] Caller 6 (Roy):  
-[unclear: come.]
+Yeah, um.
 
 [00:43:45] Art Bell:  
 All right, sir. Thank you very much.
 
-And if any of you want the stills, they're all over [unclear: a cyber space]. They're on internet at various locations, and we have them on the bulletin board. You need a computer and a modem and a little bit of know-how and how to download using some sort of protocol, ZMODEM or whatever. You can call our bulletin board twenty-four hours a day. They are awesome. I mean, there's no other way to explain it. In fact, I found them particularly shocking because to me they look like what an alien ought to look like, kind of a vague image of us, if you will, but enough different so you say, oh my God! You know that's kind of reactions I've been getting universally.
+And if any of you want the stills, they're all over cyberspace. They're on internet at various locations, and we have them on the bulletin board. You need a computer and a modem and a little bit of know-how and how to download using some sort of protocol, ZMODEM or whatever. You can call our bulletin board twenty-four hours a day. They are awesome. I mean, there's no other way to explain it. In fact, I found them particularly shocking because to me they look like what an alien ought to look like, kind of a vague image of us, if you will, but enough different so you say, oh my God! You know that's kind of reactions I've been getting universally.
 
 All right, new affiliate news coming, coming shortly, coming attractions next week. WSTP in Salisbury, North Carolina, will begin carrying Dreamland. Now I thought that was kind of neat because we have KSTP in Minneapolis-St. Paul, and now WSTP, and we have both coming soon. KAGO G O. No, I'm sorry. I should have said Coast to Coast. WSTP will be carrying Coast to Coast from two to five. KAGO in Klamath Falls is the one adding Dreamland beginning August sixth, and also a big pickup. KDXU in St. George, Utah, begins we think about July 24th. Now they're a big one on 890, and I suppose if you're anywhere in Utah or the surrounding states, including I might add here in Nevada, 890 comes in like a bomb. So beginning July 24th, we will be there as well.
 
@@ -564,10 +564,10 @@ Wildcard line, you're on the air. Hi. Hello. Going, going, gone.
 Wildcard line number two, you're on the air. Hi.
 
 [00:54:48] Caller 8 (Wendy):  
-Yes, I- My name's Wendy, and I'm from Oviedo,
+Yes, hi. My name's Wendy, and I'm from Oroville, California.
 
 [00:54:51] Art Bell:  
-[unclear: California.] Wendy, you're going to have to speak up. You're not the hamburger girl, are you?
+Wendy, you're going to have to speak up. You're not the hamburger girl, are you?
 
 [00:54:55] Caller 8 (Wendy):  
 Oh no, I'm not.
@@ -672,7 +672,7 @@ San Diego, KOGO.
 Yes, sir.
 
 [01:00:07] Caller 10 (Wayne):  
-[unclear: really enjoy yourself.]
+Really enjoy your show.
 
 [01:00:08] Art Bell:  
 Thank you.

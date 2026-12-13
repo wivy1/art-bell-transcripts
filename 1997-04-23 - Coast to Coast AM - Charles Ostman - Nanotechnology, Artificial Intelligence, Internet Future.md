@@ -260,7 +260,13 @@ Very powerful tool. Also very dangerous tool, depends on how it's misapplied.
 Yes.
 
 [00:27:03] Charles Ostman:  
-Yes. I want to offer an idea, for instance. Char Davies is the co-founder of Softimage, one of the big software houses that manufactures rendering software for 3D modeling and so forth. Right. A very wonderful woman, very extremely intelligent. I mean, [unclear: this lecture works highly]. She wanted to try an experiment. She wanted to find out where this threshold of surrendering for one's belief there it really occurs. So she developed a virtual world called Osmose. And most virtual reality stuff you see today is still pretty boring and kind of like, oh, how am I? It's just a model something you would see in the real world, a street, a house, a building or something, very mundane stuff. I submit that virtual worlds are infinite, and you could be inside of an atom or sitting inside of an entire universe. In other words, the idea of limiting conveyance engine to something as mundane as a replication of what you've already seen. Okay,
+Yes. I want to offer an idea, for instance. Char Davies is the co-founder of Softimage, one of the big software houses that manufactures rendering software for 3D modeling and so forth.
+
+[00:27:12] Art Bell:  
+Right.
+
+[00:27:12] Charles Ostman:  
+A very wonderful woman, very extremely intelligent. I respect her work highly. She wanted to try an experiment. She wanted to find out where this threshold of surrendering for one's belief there it really occurs. So she developed a virtual world called Osmose. And most virtual reality stuff you see today is still pretty boring and kind of like, oh, how am I? It's just a model something you would see in the real world, a street, a house, a building or something, very mundane stuff. I submit that virtual worlds are infinite, and you could be inside of an atom or sitting inside of an entire universe. In other words, the idea of limiting conveyance engine to something as mundane as a replication of what you've already seen. Okay,
 
 [00:27:49] Art Bell:  
 Hold on, hold on.

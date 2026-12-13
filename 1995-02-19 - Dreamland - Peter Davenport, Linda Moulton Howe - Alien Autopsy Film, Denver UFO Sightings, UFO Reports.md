@@ -1067,7 +1067,7 @@ Oh, I guess the caller is already gone. I'd like to hear it. Go ahead.
 Here we go. This is New Mexico. This is seven o'clock last Friday night, about 50 hours ago. Hang on.
 
 [01:14:28] Unknown Speaker 5:  
-Calling from Albuquerque, New Mexico, the Flight Control Center for the Federal Aviation Administration of Albuquerque, [unclear: and her man gave me this number]. 7:26 this evening on State Highway 44, approximately ten miles west of Bernalillo, New Mexico, approximately forty miles northwest of Albuquerque, New Mexico, on a dark strip of highway.
+Calling from Albuquerque, New Mexico, the Flight Control Center for the Federal Aviation Administration of Albuquerque [unclear: International] gave me this number. 7:26 this evening on State Highway 44, approximately ten miles west of Bernalillo, New Mexico, approximately forty miles northwest of Albuquerque, New Mexico, on a dark strip of highway.
 
 Myself and three other vehicles were paralleled by a dark, unlit flying object that took a bank turn, well enough that we could see it was a circular disk. It banked away from us, then banked back towards us, and shot in front of us. And I would estimate it went from around 50 miles per hour to over a couple hundred miles per hour in the tenth of a second. It left a streamer of a phosphorescent green light behind it. I feel really stupid for reporting this because I've never done this before in my life.
 
@@ -1155,7 +1155,7 @@ All right, that's a good question.
 I'm really not a fair judge. Some of their programs have been very, very interesting to me. The article about the blast over Tunguska in Siberia on the 30th of June, 1908. I've read about it for 26 years now. I have a friend from Seattle who was just there last July on the blast site. He discovered some very interesting things on that particular show that I believe was Sightings, showed. I thought it was an excellent report.
 
 [01:18:11] Art Bell:  
-There was another, Peter, on a similar show [unclear: of Mayben] Sightings, about the UFO that hovered above the Russian ICBM site and actually caused the ICBM to go into its launch sequence.
+There was another, Peter, on a similar show, it may have been Sightings, about the UFO that hovered above the Russian ICBM site and actually caused the ICBM to go into its launch sequence.
 
 [01:18:25] Peter Davenport:  
 Yes, we have here in the state of Washington in our state chapter of MUFON, Mutual UFO Network, a gentleman who's a retired military officer from the U.S. Air Force. He tells a similar story about one or more ICBM silos out in Montana.

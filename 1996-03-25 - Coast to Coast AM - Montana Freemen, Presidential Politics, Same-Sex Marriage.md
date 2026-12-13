@@ -596,10 +596,7 @@ Hi. I I have my own theory about what's causing the sperm count to drop.
 What do you think it is?
 
 [01:09:45] Caller 11:  
-I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is is kind of wearing thin. You know, I mean, used out. So
-
-[01:10:12] Unknown Speaker 3:  
-That.
+I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is is kind of wearing thin. You know, I mean, used out. So that it-
 
 [01:10:13] Art Bell:  
 Well, you know, we we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God.
@@ -871,16 +868,13 @@ Sure.
 And at the beginning of the show, he was playing a song about Kraftwerk. Kraftwerk were vehemently gay homosexual people, and I just I'd like to know you know the view of that.
 
 [01:22:29] Caller 16 (John):  
-Well, see, my thoughts are that if you look at and your point about the Greeks is well taken. Wait
+Well, see, my thoughts are that if you look at and your point about the Greeks is well taken, but-
 
 [01:22:35] Art Bell:  
-A minute. First of all, I don't know what song he's referring to. Secondly, the
-
-[01:22:39] Unknown Speaker 7:  
-Song
+I, uh, wait a minute. I, first of all, I don't know what song he's referring to. Secondly, what-
 
 [01:22:39] Caller 15 (Ryan):  
-I refer to is the song you started out your your show with.
+The, the song I refer to is the song you started out your, your show with.
 
 [01:22:43] Art Bell:  
 No, I started
@@ -1009,19 +1003,16 @@ I'm using your words.
 Yes.
 
 [01:25:15] Art Bell:  
-So then, why can't
+So then, why can't-
 
-[01:25:16] Unknown Speaker 8:  
-Then
+[01:25:15] Caller 15 (Ryan):  
+I realize that.
 
 [01:25:16] Art Bell:  
-Why can't three people make a choice to get married? You said you were against that.
+Then why can't three people make a choice to get married? You said you were against that.
 
 [01:25:24] Caller 15 (Ryan):  
-I I'd like to get back to the craft
-
-[01:25:25] Unknown Speaker 9:  
-Work.
+I, I'd like to get back to the Kraftwerk.
 
 [01:25:26] Art Bell:  
 All right. Well, we're going to end it right here. think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air.
@@ -1078,16 +1069,13 @@ Well, in a perfect world, yeah. As long as we could all say, you know, they need
 Love each other. All right. Well, what about the product of this marriage that has to be taken care of by society because they can't afford it?
 
 [01:27:43] Caller 17 (Anson):  
-Yeah, you start. I I don't know. You know, I the incest issue. That's I I just don't know. I don't have that answer. All right,
+Yeah, you start. I I don't know. You know, I the incest issue. That's I I just don't know. I don't have that answer. I, I-
 
 [01:27:49] Art Bell:  
-Then let's we'll leave that
+All right, then let's, we'll leave that one then.
 
-[01:27:51] Unknown Speaker 11:  
-One
-
-[01:27:51] Caller 17 (Anson):  
-Then. Be out of each other's.
+[01:27:50] Caller 17 (Anson):  
+I do think, I do think we should be out of each other's lives, you know.
 
 [01:27:52] Art Bell:  
 All right, all right, all right, all right, all right. We'll leave that one. What about three people who want to get married?
@@ -1170,7 +1158,7 @@ I'm in Missoula, Montana.
 [01:31:46] Art Bell:  
 All right, the two of you are on the air. Go for it.
 
-[01:31:49] Unknown Speaker 12:  
+[01:31:49] Caller 17 (Anson):  
 Go ahead.
 
 [01:31:52] Caller 18 (Alice):  
@@ -1222,31 +1210,34 @@ However, He did. I, you know, I don't think He just said, " Okay, let that plane
 Evolution.
 
 [01:32:58] Caller 18 (Alice):  
-Right. You you can bring evolution into this, and I can understand how they say evolution, and
+Right. You you can bring evolution into this, and I can understand how they say evolution, and then-
 
-[01:33:04] Unknown Speaker 14:  
-Then
+[01:33:04] Caller 17 (Anson):  
+Okay.
 
 [01:33:05] Caller 18 (Alice):  
-I think it all kind of rolls together. Honestly, myself, but that's not what we're here for.
+I think it all kind of grows together, honestly, myself.
 
-[01:33:10] Unknown Speaker 13:  
+[01:33:08] Caller 17 (Anson):  
+Right. Okay.
+
+[01:33:09] Caller 18 (Alice):  
+But that's not what we're here for.
+
+[01:33:10] Caller 17 (Anson):  
 Right.
 
 [01:33:11] Caller 18 (Alice):  
-Okay. The planet itself-if you take it as this whole process-it-it-it
+Okay. The planet itself-if you take it as this whole process-it, it, it depends on every other thing that's on this planet to, for this planet to keep surviving. You know, I mean, it feeds off of this energy, or the water comes along and it cleanses something and and feeds this and etc. Okay?
 
-[01:33:19] Unknown Speaker 13:  
-Depends
+[01:33:37] Caller 17 (Anson):  
+Sure.
 
-[01:33:20] Caller 18 (Alice):  
-On every other thing that's on this planet for this planet to keep surviving. You know, I mean, it feeds off of this energy, or the water comes along and it cleanses something and and feeds this and etc. Okay. You know, the winds do things; they help to sow the seeds and all this. Okay. I'm
+[01:33:38] Caller 18 (Alice):  
+You know, the winds do things; they help to sow the seeds and all this other stuff.
 
-[01:33:41] Unknown Speaker 12:  
-Pretty versed in
-
-[01:33:42] Unknown Speaker 15:  
-Geology.
+[01:33:41] Caller 17 (Anson):  
+Okay, I'm, I'm pretty versed in geology.
 
 [01:33:43] Caller 18 (Alice):  
 Okay. So everything kind of evolves around one another, but neither of these things are the same. What do I want to say? The same, like the same sex. Okay, they are. They all have their part in life.
@@ -1479,40 +1470,58 @@ Oh, sorry about that. I misunderstood.
 No, I don't want to claim to be something. But didn't you say that you go to a church? Christianity is is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what? The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love. But
 
 [01:43:51] Caller 18 (Alice):  
-That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. sorry, and yes, the church is. There is even says in
+That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
 
-[01:44:19] Unknown Speaker 19:  
-The
+[01:44:17] Caller 17 (Anson):  
+Then why waste your time worrying about why people are gonna get married? If, if this quickening and the apocalypse is coming and God's gonna ride down on a horse and save all the Christians-
 
-[01:44:19] Caller 17 (Anson):  
-Bible that the church is quickening, and the apocalypse is coming, and God's going to write in on the course. And then you kind of let you do something once in a while. Then why worry about who's getting married? God will handle them, won't He, Alice?
+[01:44:23] Caller 18 (Alice):  
+Anson, will you kind of let me [unclear] something once in a while?
+
+[01:44:25] Caller 17 (Anson):  
+Then, then why worry about who's getting married? God'll handle them, won't he, Alice?
 
 [01:44:29] Caller 18 (Alice):  
 Oh yes, I know that.
 
 [01:44:31] Caller 17 (Anson):  
-Then then listen to that. Let them believe what they'll believe, and let you believe what you believe. Let them get married. It doesn't. Why are you on this phone? Why are you on the phone, Art Bell's phone? Willing to take on people to argue with them when you won't even let them have their own freedom? No, I want you to. I want you to have your beliefs, Alice. You are so confused. I
+Then then listen to that. Let them believe what they'll believe, and let you believe what you believe. Let them get married. It doesn't. Why are you on this phone? Why are you on the phone, Art Bell's phone? Willing to take on people to argue with them when you won't even let them have their own freedom? No, I want you to. I want you to have your beliefs, Alice. You are so confused. You can have your beliefs.
 
 [01:44:54] Caller 18 (Alice):  
-Am not
-
-[01:44:54] Unknown Speaker 20:  
-Confused. I
+I am not confused.
 
 [01:44:55] Caller 17 (Anson):  
-Want you to. You need to be, but you have to stop trying to stop other people from having their beliefs, Alice. You're the one that has kind of lost the focus here. I need to lead people wrong. Christians can't go around stuffing Christianity down everyone's throat. I don't need your stamp of approval on my butt to get into heaven. I'll put it there myself, or God will put it there myself.
+I want you to. You need to, but you have to stop trying to stop other people from having their beliefs, Alice.
+
+[01:44:57] Caller 18 (Alice):  
+You are the one that's confused because-
+
+[01:44:59] Caller 17 (Anson):  
+You're the one that, that has lost the focus here. You need to leave people alone.
+
+[01:45:03] Caller 18 (Alice):  
+Boy, you sure can get up in a storm, can't you?
+
+[01:45:05] Caller 17 (Anson):  
+Christians can't go around stuffing Christianity down everyone's throat. I don't need your stamp of approval on my butt to get into heaven. I'll put it there myself, or God will put it there myself.
 
 [01:45:14] Caller 18 (Alice):  
 I don't. I'm not giving you a stamp of approval.
 
 [01:45:16] Caller 17 (Anson):  
-Don't
+Then, Alice, Alice-
 
 [01:45:17] Caller 18 (Alice):  
-You
+Don't you understand?
 
 [01:45:17] Caller 17 (Anson):  
-Understand? You are. You are, Alice. You're giving everyone one. You say it's wrong. For you, it's wrong, Alice, but not for everyone. Just for you and for Christians. So Christians should gather, and they should say, " Okay, this is wrong." And everyone would be like, " Okay, that's cool." The Christians think that's wrong. That's fine. The Christians can. They won't do it. Then they can stick to their own moral beliefs, and they can, and that's good. That's really good for them. That's awesome that they can stay in those ideals. But Christianity cannot, on the same foot, turn around and restrict other people. Christianity should look at it that way too. They should say, " We believe this way, and hey, that's really nice that the gays believe that way. I'm glad they're choosing to love. At least try to look for something nice there. We don't believe that way. We don't think it's right, but you're choosing to love. You know, God will handle you. You have our blessing.
+You are. You are, Alice. You're giving everyone one.
+
+[01:45:20] Caller 18 (Alice):  
+No, I'm not.
+
+[01:45:20] Caller 17 (Anson):  
+You say it's wrong. For you, it's wrong, Alice, but not for everyone. Just for you and for Christians. So Christians should gather, and they should say, " Okay, this is wrong." And everyone would be like, " Okay, that's cool." The Christians think that's wrong. That's fine. The Christians can. They won't do it. Then they can stick to their own moral beliefs, and they can, and that's good. That's really good for them. That's awesome that they can stay in those ideals. But Christianity cannot, on the same foot, turn around and restrict other people. Christianity should look at it that way too. They should say, " We believe this way, and hey, that's really nice that the gays believe that way. I'm glad they're choosing to love. At least try to look for something nice there. We don't believe that way. We don't think it's right, but you're choosing to love. You know, God will handle you. You have our blessing.
 
 [01:46:02] Art Bell:  
 All right, listen, you two. Listen, you two. We're out of time. Thank you both very much. That was a really good debate. And from it, on Anson's side, I seem to detect the theory that for Christianity to survive, it will have to become the biggest tent of all, embracing homosexual marriage, embracing all that it is been taught. It does not believe in. It will have to embrace all that is said to be wrong, and anything that is done in the name of love will have to be embraced, lest Christianity will die. We'll be right back. First time caller line, you're on the air. Hi,
@@ -1977,10 +1986,7 @@ Yes, it is. But I don't think it makes your argument. Doesn't make your argument
 Hello.
 
 [02:08:52] Caller 24 (Shane):  
-This is Shane from Nevada. Very
-
-[02:08:55] Unknown Speaker 22:  
-Good.
+This is, uh, Shane from Neva- uh, Nevada, or Arizona.
 
 [02:08:55] Art Bell:  
 Shane, you're on the wrong line. Then this is the East of the Rockies line. Thank you very much. Line you want to call is 1-800-618-8255. First time caller line, you're on the air. Hi.
@@ -2188,22 +2194,22 @@ Okay, you know the artifacts on the moon and how all the Christians are getting 
 Yeah.
 
 [02:17:27] Caller 27 (Chuck):  
-Nobody's advanced the proposition that perhaps God made the Earth old to confuse us and challenge us with the element of faith. Ah ha
+Nobody's advanced the proposition that perhaps God made the Earth old to confuse us and challenge us with the element of faith. Ah ha ha!
 
-[02:17:37] Unknown Speaker 23:  
-Ha!
-
-[02:17:38] Unknown Speaker 24:  
-Huh.
+[02:17:37] Art Bell:  
+Ah ha ha.
 
 [02:17:38] Caller 27 (Chuck):  
-He would put all these quandaries out there because if God were to come down and say, " Look, I'm the omnipotent being. Worship me, or goes our free will. His gift to us. It's out the window because only a fool would say, ' Oh, heck no, That's right. I've got to because
+Why would he- he would put all these quandaries out there because if God were to come down and say, " Look, I'm the omnipotent being. Worship me." Where goes our free will, his gift to us? It's out the window, because only a fool would say, "Oh, heck no. Uh-uh."
 
-[02:17:50] Unknown Speaker 25:  
-You
+[02:17:49] Art Bell:  
+That's right.
+
+[02:17:50] Caller 27 (Chuck):  
+I've got to, because you've just proven your exis-
 
 [02:17:50] Art Bell:  
-Just from you. That's right. But all right. So then, America, America, if we are the place we say we are, imposes no religion, state-sponsored or otherwise, on anybody. It allows freedom-freedom to either worship or not to worship. Yes.
+Well, that's right. But, uh, all right. So then, America, America, if we are the place we say we are, imposes no religion, state-sponsored or otherwise, on anybody. It allows freedom-freedom to either worship or not to worship. Yes.
 
 [02:18:06] Caller 27 (Chuck):  
 Yes.
@@ -2302,13 +2308,10 @@ Ought to tell people. Yeah. You were on Vidian, right?
 Yeah, exactly. Just a little bit ago. Yeah, America. His thumb is munched. There's like four little bite holes. I was thinking like a little nick.
 
 [02:20:55] Art Bell:  
-No, no, no, no. That
-
-[02:20:56] Unknown Speaker 27:  
-Was
+No, no, no, no, no.
 
 [02:20:56] Caller 27 (Chuck):  
-Savage, right in the meat.
+That was savage, right in the meat.
 
 [02:20:57] Art Bell:  
 Yeah, you should have seen it Saturday.
@@ -2396,13 +2399,13 @@ Well, that's that's actually that's their choice if they don't want to do that. 
 Well, I say again, though, in what in what in what measurable way is a heterosexual relationship, other than than than moral or biblically, which decides not to have offspring, how does that differ from the the homosexual relationship where there is not going to be offspring?
 
 [02:27:15] Caller 29 (Mike):  
-Well, okay, if you're not going to pass on on on children, it would differ in this manner. Usually, and and and okay, let me let me back up two things. Usually, when a let's say a person comes into the office, what this this will tie in. Usually, a counselor who's been trained, you know, to spot certain things, usually finds that a homosexual, either male or female, their first tip off is not sexual preference, but emotional immaturity. Now, if someone is mature enough to relate to someone of the other sex,
+Well, okay, if you're not going to pass on on on children, it would differ in this manner. Usually, and and and okay, let me let me back up two things. Usually, when a let's say a person comes into the office, what this this will tie in. Usually, a counselor who's been trained, you know, to spot certain things, usually finds that a homosexual, either male or female, their first tip off is not sexual preference, but emotional immaturity. Now, if someone is mature enough to relate to someone of the other sex, you know, and be able to enjoy that, and maybe not bear children, maybe they don't, for some reason, they've decided not to do that.
 
-[02:27:54] Unknown Speaker 28:  
-You know,
+[02:28:02] Art Bell:  
+Yes.
 
-[02:27:55] Caller 29 (Mike):  
-And be able to enjoy that, and maybe not bear children, maybe they don't, for some reason, they've decided not to do that. Yes. Whether it be economical or or whatever factor they want to do.
+[02:28:03] Caller 29 (Mike):  
+Whether it be economical or or whatever factor they want to do.
 
 [02:28:05] Art Bell:  
 Yes.

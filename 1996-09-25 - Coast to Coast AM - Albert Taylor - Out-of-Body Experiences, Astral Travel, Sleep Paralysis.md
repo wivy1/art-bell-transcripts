@@ -487,10 +487,10 @@ Now, how God's name do you get from this kind of a background to to soul travele
 Well, like I said, it's been happening to me since I was five years old. I didn't go out to get to have these experiences. They they came to me, and all I wanted to do was understand what was going on. Since it was happening without my control at that time, I just wanted to know. I wanted to make sure it wasn't some type of neurological defect or some type of psychological problem, schizophrenia or something like that. So then I started exploring it, and I only explored it as a researcher. I just wanted to find out, measure it, and and convince myself.
 
 [00:43:27] Art Bell:  
-You know, Dan
+You know, Dan- Dannion.
 
 [00:43:28] Albert Taylor:  
-Dannion. [unclear: Starling proof].
+And I, I came up with startling proof.
 
 [00:43:29] Art Bell:  
 Dannion did exactly the same thing. Before he began to really investigate, he went to every doctor in sight, had every test in sight performed, tried to ensure there was no physical malady whatsoever. And once he was finally satisfied, then he began to explore.
@@ -1188,43 +1188,43 @@ Good morning, everybody. Good to be here. Great to be here, in fact. And we have
 [02:04:23] Art Bell:  
 If you would like to see more about Albert Taylor and about soul travel, and about his book Soul Traveler, you can go to my website, and we've got an immediate link to jump over to his. If you are a computer type, simply go up to my website at `www.artbell.com`. `www.artbell.com`. If you would like to get Mr. Taylor's book, you are not an easy guy to get hold of, and I I really have been trying very very hard to find somebody of your caliber to talk on the subject. It's not easy, and I was sort of panicked over the last few days getting all these calls. And I'm not an expert in this area. You are, and I've already learned a very great deal. Let's take let's take some calls and see what people have to say. All right. Great. Okay, east of the Rockies, you're on the air with Al Taylor. Where are you calling from, please?
 
-[02:05:17] Caller 1:  
-Hi, I'm [unclear: Caitlin] from Minneapolis.
+[02:05:17] Caller 1 (Kim):  
+Hi, I'm Kim. I'm from Minneapolis.
 
 [02:05:19] Art Bell:  
 Minneapolis, all right.
 
-[02:05:20] Caller 1:  
+[02:05:20] Caller 1 (Kim):  
 And about six years, five or six years ago, something similar to what you're talking about happened to me. And for many years up until now, I thought it was like a demonic possession or something.
 
 [02:05:33] Unknown Speaker 2:  
 Sure.
 
-[02:05:34] Caller 1:  
+[02:05:34] Caller 1 (Kim):  
 It was very terrifying and traumatic for me. And it was very late at night, and I was wide awake, just dying to get to sleep. And I felt this. I closed my eyes for a moment, and I felt this immense pressure, like I was being smothered, or like there was a weight on me. But it wasn't physical; it was just no physical touch. But I could feel the pressure.
 
 [02:05:59] Albert Taylor:  
 Right.
 
-[02:05:59] Caller 1:  
+[02:05:59] Caller 1 (Kim):  
 And I could feel my body gasping for air.
 
 [02:06:03] Albert Taylor:  
 Right,
 
-[02:06:03] Caller 1:  
+[02:06:03] Caller 1 (Kim):  
 And I didn't hear any noise. I didn't hear the buzzing that you're talking about. Alls I remember is just desperately struggling to try to come to and gather myself.
 
 [02:06:14] Albert Taylor:  
 Right, well, that's what I spoke about earlier. And some people nickname that that experience the heavies.
 
-[02:06:19] Caller 1:  
+[02:06:19] Caller 1 (Kim):  
 And
 
 [02:06:19] Albert Taylor:  
 I mentioned that you know not everyone's going to get all of the symptoms. Not everyone's going to feel the vibes. Not everyone's going to hear the roaring. Not everyone's going to feel the falling back through the bed or the or the heaviness. But any one of those is a great indication that you're having these experiences. Some people travel out of body and never even experience the paralysis, like the gentleman who studied in Tibet was saying. So, but but do know this that you definitely you can say yes or or yes to one or two or three of the questions that I've asked the people. Know that you are having these experiences and embrace it. It's a wonderful thing and feel lucky about it.
 
-[02:06:57] Caller 1:  
+[02:06:57] Caller 1 (Kim):  
 It's so terrifying. You know, I mean, I my whole life I've been so interested in the OBE thing and all kinds of psychic phenomenon and the whole world of the sixth sense.
 
 [02:07:08] Albert Taylor:  
@@ -1236,7 +1236,7 @@ Yeah, I agree. I agree with this young lady. I'm scared to death of it. And how 
 [02:07:27] Albert Taylor:  
 I like to tell my my little kitten story for those of you who are cat lovers out there, it's just like this. It's like when you bring a cat home from the pound or something like that, and you let it loose in your house, and it runs around your house, and it finally gets very used to being indoors. But one day you have to go out to the curb to wait for the UPS man, and you leave the door open, and you go out there to the curb. You know, cats how curious they are. They're going to come to the door, and they're going to look out the door and think, " Wow, this is a whole new world out there. I didn't know anything about." But when the UPS man drives up, the rumbling of the truck is going to frighten the cat because it's not familiar with it. It's going to run back in, but eventually it's going to come right back to the door and look outside and realize, " Well, there's no threat now. Nothing's hurt me." And it's going to step out onto the porch, and eventually it's going to step out into the shrubbery near the door, and after a few days of doing this, the cat is going to be down the street, and you won't be able to find it. And that's exactly what we do. The more and more I would come to the door, I sometimes I'd hear the rumbling, sometimes I'd see something, and I panic and run back in. But then I'd realize nothing happened to me, so I'd go further and further, and the further I would go, the more I would understand, and the more confidence I would build, so allowed me to even go even further. So just take it a little bit at a time. You don't have to run run into it. And if you feel fear, it's perfectly normal because it's fear of the unknown. But realize that you are safe. Nothing is going to happen to you. You're not going to die. You're not going to be tortured by some demonic beings. You are okay. It's okay.
 
-[02:09:01] Caller 1:  
+[02:09:01] Caller 1 (Kim):  
 I just want to know that I'm not going to have to wake up every night and make a pot of coffee.
 
 [02:09:05] Art Bell:  

@@ -1057,7 +1057,7 @@ Oh, the deputy sheriff, the U.S. marshals. I know there was about ten of them.
 Why did they attack you?
 
 [01:28:10] Caller 10:  
-Well, they said that there was a warrant for my arrest out of [inaudible], which there had not been one because I've been fighting
+Well, they said that there was a warrant for my arrest out of Bozeman, which there had not been one because I've been fighting
 
 [01:28:19] Art Bell:  
 On what charge?

@@ -622,7 +622,7 @@ Oh, really?
 Yeah, that's true. That's true. Let's change that. I can change that.
 
 [01:16:12] Caller 4:  
-Well, hey, if I was, you know, I'm not an ugly male. I consider myself fairly sexy, you know, but  if I could do  what you could do with your body and to get to the top, I would, but my problem is everybody above me is either, you know, male or something, you know, and I'm not going to go quite there to get to the top. You know, but-
+Well, hey, if I was, you know, I'm not an ugly male. I consider myself fairly sexy, you know, but if, if I could do what, uh, what you could do with your body and, uh, to get to the top, I would, but my problem is everybody above me is either, you know, male or something, you know, and I'm not going to go quite there to get to the top. You know, but-
 
 [01:16:32] Art Bell:  
 All right, sir.

@@ -95,7 +95,13 @@ The Air Force, when they closed Blue Book, said UFOs never have been, and are no
 Yes, and this is what is bothering this man who served underground in the missile silos. But on the other hand, if the government of the United States and other governments were up against unknowns that had the ability to not only close down their missile systems, but as my own brother, who was stationed at Malmstrom in 1975, told me, to selectively change targeting information on the tape of the missiles, and they had no way to stop this. I can understand being in the government's position and not wanting to go to the public and say we have something we can't control here. On the other hand, whatever this intelligence is, it does not seem, at least at this point, to be operating with some kind. I do not think of malevolent intent. In fact, this man himself said that in conversation with some other officers later on that he had the impression that there was a distinct that the his other officers had the distinct impression that there was a message here from whatever this intelligence was that we should not be playing around with nuclear warfare and missiles. That is speculation at this point, but nevertheless he made the statement that we have changed radically in the last 15 years.
 
 [00:10:53] Art Bell:  
-We're way out of time. I want you to stay on the line for a moment. All right. [unclear: Sure.] All right. I'm going to keep you on the line, and we'll be right back. The ability to shut down missiles, or in the case of a Russian story, put them into a launch sequence. There certainly is a message there. All right. This is Dreamland. I'm Art Bell. There's more in a moment. Stay right there.
+We're way out of time. I want you to stay on the line for a moment. All right?
+
+[00:10:57] Linda Moulton Howe:  
+Sure.
+
+[00:10:57] Art Bell:  
+All right. I'm going to keep you on the line, and we'll be right back. The ability to shut down missiles, or in the case of a Russian story, put them into a launch sequence. There certainly is a message there. All right. This is Dreamland. I'm Art Bell. There's more in a moment. Stay right there.
 
 [00:12:14] KOMO announcer:  
 KOMO News 1000, get connected early with America in the Morning, weekday mornings at four, right before First Edition America in the Morning on KOMO News 1000.

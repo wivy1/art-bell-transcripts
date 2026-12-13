@@ -1444,7 +1444,7 @@ And they're not aware of what's going on around them.
 I am. I've had that described to me, Peter. Believe me, I've had it described to me.
 
 [02:05:52] Peter Novak:  
-And I think that  their internal experience is that they are in hell. One version, you're looking at them from the outside. The other version, you're having it described to you what they are experiencing inside. It's the same thing.
+And I think that their internal, those, their, their internal experience is that they are in hell. One version, you're looking at them from the outside. The other version, you're having it described to you what they are experiencing inside. It's the same thing.
 
 [02:06:08] Art Bell:  
 But I'm trying to hold out some hope here. Do some of these minds slip through to what we conventionally think of as heaven, or do you think not? In other words,

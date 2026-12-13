@@ -1735,13 +1735,13 @@ Yeah, your hand actually produces that on the paper in stage three, which is our
 [02:25:06] Art Bell:  
 All right, wildcard line. You're on the air with Major Ed Dames. Good morning.
 
-[02:25:09] Caller 12 (Missile Learjet Tim):  
-Good morning. It's Missile Learjet Tim from the land of the snow-covered astronauts.
+[02:25:09] Caller 12 (Missing Learjet Tim):  
+Good morning. It's Missing Learjet Tim from the land of the snow-covered astronauts.
 
 [02:25:16] Art Bell:  
 Right.
 
-[02:25:16] Caller 12 (Missile Learjet Tim):  
+[02:25:16] Caller 12 (Missing Learjet Tim):  
 That was from last night. Yes. The they're heading out tomorrow morning. We're down in the it was wing night here on base tonight, and we're out and they're out for a meal, and then the CBC news crew that was here to film, do some filming, and a bit of documentary. I was talking to Rick Hunter, and I mentioned your name, Art. I said it's about time when we got some Canadian press on the Art Bell show, and he said he'd heard. He said, " Hey, that's that the UFO guy, the alien guy." I said, " Well, that and every other topic." But I said, " Yeah, it's about time that you did a documentary piece on him."
 
 But reason why I'm calling that one fax that came in earlier, the guy was saying about Y2K in the comments.
@@ -1749,31 +1749,31 @@ But reason why I'm calling that one fax that came in earlier, the guy was saying
 [02:25:54] Art Bell:  
 Yes,
 
-[02:25:56] Caller 12 (Missile Learjet Tim):  
+[02:25:56] Caller 12 (Missing Learjet Tim):  
 That was actually my question way back earlier last year when I asked Ed. We're talking about everything from Nostradamus to the solar event that he saw coming.
 
 [02:26:04] Art Bell:  
 Right,
 
-[02:26:04] Caller 12 (Missile Learjet Tim):  
+[02:26:04] Caller 12 (Missing Learjet Tim):  
 DME.
 
 [02:26:05] Art Bell:  
 Yes,
 
-[02:26:05] Caller 12 (Missile Learjet Tim):  
+[02:26:05] Caller 12 (Missing Learjet Tim):  
 And basically, I'd said that it was Y2K wasn't going to be an event because there's a preemptor that that was going to happen. I think it was dealing with the sun, which I think is coming now. I think where our time frame is a little bit out, and we're not very far.
 
 [02:26:21] Art Bell:  
 If you look at what's going on with the sun right now, it'll give you the sweats
 
-[02:26:25] Caller 12 (Missile Learjet Tim):  
+[02:26:25] Caller 12 (Missing Learjet Tim):  
 Big big time.
 
 [02:26:26] Art Bell:  
 Yeah.
 
-[02:26:26] Caller 12 (Missile Learjet Tim):  
+[02:26:26] Caller 12 (Missing Learjet Tim):  
 I wonder though. Did you mention Art? Did you mention to to Ed about this butt kicking photograph you've got of an alien that looks like in a military lockup?
 
 [02:26:39] Art Bell:  

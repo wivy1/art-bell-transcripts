@@ -404,7 +404,7 @@ No, no. As a matter of fact, Joseph Shore is a whole other story. And
 All right, all right. So it was somebody
 
 [00:50:46] Sean David Morton:  
-Else. Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about twelve days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December [unclear: 16th] until December [unclear: 7th].
+Else. Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about twelve days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December 16th until December [unclear: 17th].
 
 [00:51:15] Art Bell:  
 All right, fine. Let us take let's take it point by point. You were given exclusive permission by Zahi Hawass to film the opening. Okay. Originally,

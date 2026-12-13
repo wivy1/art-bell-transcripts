@@ -686,13 +686,13 @@ Of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-82
 That was close. The people at Bally's are very protective, as they ought to be, by the way, of George Carlin. And so, getting through to him was, man, it was really close, like within seconds here. But I think that we have done it. So, coming up in a moment, the Big C, George Carlin. Well, normally I read some sort of bio on my guest, but if you don't know who George Carlin is, then what can I tell you? Everybody knows who George Carlin is, and he just finished a show at Bally's, so here he is, George Carlin. Hi, George.
 
 [00:48:22] George Carlin:  
-Hello, [unclear: I.]
+Hello, Art. How are you?
 
 [00:48:23] Art Bell:  
-How are you?
+Quite well, thank you. I-
 
-[00:48:24] George Carlin:  
-Quite well, thank you. I do cut kind closely on your show.
+[00:48:26] George Carlin:  
+You do cut it kind of closely on your show.
 
 [00:48:28] Art Bell:  
 Oh man, I'll tell you. I I called Bally's, and they are very protective of you, George. I got a lady who said, " Well, I can't do that. Let me get my supervisor." Really? Yeah, they should get a supervisor, and they well, we don't know if we can do that. We'll have to screen that call. Oh
@@ -1937,13 +1937,7 @@ But is he judgmental?
 Well, we didn't get that far with him. I would say there'd be a strong possibility of it. Yes.
 
 [02:01:53] George Carlin:  
-Yeah, I mean it's implied.
-
-[02:01:55] Art Bell:  
-So,
-
-[02:01:55] Unknown Speaker 6:  
-[unclear: Dan and Connery.]
+Yeah, I mean it's implied. So Zan is gone already.
 
 [02:01:56] Art Bell:  
 Okay. Wildcard line, you're on the air with George Carlin and Art Bell. Good morning.

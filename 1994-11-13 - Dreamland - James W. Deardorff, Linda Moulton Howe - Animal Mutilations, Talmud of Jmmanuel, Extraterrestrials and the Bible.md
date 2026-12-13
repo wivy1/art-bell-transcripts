@@ -437,7 +437,7 @@ I see. Well, okay, we're still dealing with a document. At least ninety-five per
 Yeah, half alien from aliens who came from the Pleiades.
 
 [00:35:47] Art Bell:  
-What about motive? I'll tell you what. I'll ask you about that in just a moment. Jim Deardorff, stand by. We'll be right back to you. [unclear: Steal teachings], and he maintains that Christ was actually only half human, the other half alien. Jim, are you there?
+What about motive? I'll tell you what. I'll ask you about that in just a moment. Jim Deardorff, stand by. We'll be right back to you. ...stial Teachings, and he maintains that Christ was actually only half human, the other half alien. Jim, are you there?
 
 [00:36:07] James W. Deardorff:  
 Yes.
@@ -476,10 +476,7 @@ Yeah. You've had, I think, aspects of that on your- from your shows before.
 Absolutely.
 
 [00:37:19] James W. Deardorff:  
-So it won't come as any surprise to your listeners.
-
-[00:37:24] Unknown Speaker 2:  
-But-
+So it won't come as any surprise to your listeners, but-
 
 [00:37:25] Art Bell:  
 No, but it's going to come as a surprise to many that that was actually taught in depth. I mean, what did he teach about it? Can you give us any idea?

@@ -1007,8 +1007,8 @@ George Gordon,
 [01:36:26] Unknown Speaker 6:  
 George Whiting,
 
-[01:36:41] Unknown Speaker 7:  
-From 9 a.m. to 11 for Radio Free DC for George Gordon Social issues both here and what you hear the telephone and the fact
+[01:36:38] G. Gordon Liddy:  
+This is G. Gordon Liddy. Join me every weekday from 9 a.m. till 11 for Radio Free D.C., the G. Gordon Liddy Show. Social issues both here in Wash- the telephone and the fax-
 
 [01:37:07] Rush Limbaugh:  
 One cost of doing business and you base everything on that and when somebody comes along arbitrarily says that's going to cost you an additional whatever it turns out to be you've got to get that money somewhere and a lot of people say well why did the business owner just eat it he makes too much money anyway it's not fair he should have a business and I don't there's still a significant number of people I think who think that way and it's just not the real world.
@@ -1216,11 +1216,11 @@ I think this is the time for prayer.
 [01:58:23] Art Bell:  
 Oh, oh boy!
 
-[01:58:24] Unknown Speaker 9:  
-[unclear: Sorry, I don't say that.]
+[01:58:24] Art Bell:  
+Sorry, I don't mean to laugh.
 
-[01:58:25] Richard Sauder:  
-I don't say that because I think that the cause is lost. [unclear: I say at the time for prayer] because I think it's the time when we, as individuals and as members of society, need to do a spiritual gut check. I think we also need to do more meditation in a quiet, prayerful, reverential way. This is advice, by the way, that I'm trying myself to follow in recent days, weeks, and months.
+[01:58:24] Richard Sauder:  
+I, I, I don't say that. I don't say that because I think that the cause is lost. I say it's a time for prayer because I think it's the time when we, as individuals and as members of society, need to do a spiritual gut check. I think we also need to do more meditation in a quiet, prayerful, reverential way. This is advice, by the way, that I'm trying myself to follow in recent days, weeks, and months.
 
 I agree with you that we are living in a period of seemingly frantic change, when it's hard to understand what is happening, when it's becoming clear to more and more thinking people that so much has been kept secret from us, we have been lied to in so many ways and for so long, by the very people who told us that they had our best interest at heart, and we're beginning to find out that they are, not to put too fine a point on it, duplicitous and just very smooth and practiced liars, and maybe not much more than that.
 

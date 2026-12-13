@@ -871,10 +871,10 @@ Well, good morning. This is Steve. I'm calling from Knoxville, Tennessee.
 Yes, sir.
 
 [01:00:04] Caller 3 (Steve):  
-Yeah, I just wanted to ask Diana. Do you happen to know if there's ever been an instance where a person has successfully sued an airline because perhaps they have had some sort of a medical problem brought on by the poor air quality in the plane? And the reason I ask is obviously because of the recent death of Art Bell.
+Yeah, I just wanted to ask Diana. Do you happen to know if there's ever been an instance where a person has successfully sued an airline because perhaps they have had some sort of a medical problem brought on by the poor air quality in the plane? And the reason I ask is obviously because of the recent death of Art Bell. Thank you.
 
 [01:00:24] Art Bell:  
-Thank you. Yeah, [unclear: that's].
+Yeah, that's [unclear].
 
 [01:00:26] Diana Fairechild:  
 Well, I tried to get workers' comp benefits, and the Hawaii court seems to prefer, you know, the Aloha spirit to human rights. And I've been nine years trying to get my work comp benefits, and just had the latest action from the Hawaii Supreme Court, where they totally dismissed me.

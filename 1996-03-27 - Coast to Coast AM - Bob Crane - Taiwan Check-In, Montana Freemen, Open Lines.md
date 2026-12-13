@@ -2031,25 +2031,49 @@ Hold it. Three levels of authority. Hold it a second. Here's what you can't. Hol
 That we're not there. These people on my plate are sitting out there in the middle of nowhere.
 
 [02:36:52] Caller 18 (Charlie):  
-You're sitting there telling me
+You're sitting there telling me that the majority-
+
+[02:36:53] Caller 19 (David):  
+They set up a township.
+
+[02:36:54] Caller 18 (Charlie):  
+The majority-
 
 [02:36:55] Caller 19 (David):  
-That the majority. They set up a township. They form the government sitting right there. If you look at the signs that have been on TV, the signs say Justice Township, USA. Who
+They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the, the signs say Justice Township, USA.
 
 [02:37:05] Caller 18 (Charlie):  
-That?
+Who the-
 
 [02:37:05] Caller 19 (David):  
-They don't say it's not. You're telling me that the majority of the people of the state of Montana.
+They don't say it's not [unclear] no, no different country.
+
+[02:37:06] Caller 18 (Charlie):  
+You're telling me that the majority of the people of the state of Montana-
+
+[02:37:08] Caller 19 (David):  
+They say Justice Township, USA.
 
 [02:37:11] Caller 18 (Charlie):  
-You're telling me that the majority of the people of the state of Montana want to kill their public officials. Is that what you're telling me? I'm telling
+You're telling me that the majority of the people of the state of Montana want to kill their public officials. Is that what you're telling me?
 
-[02:37:17] Caller 19 (David):  
-You, those people on Justice Township have said that these people are violating the Constitution and they have a right to take them to a common law court and try those people under the Constitution. You swore to uphold guys,
+[02:37:16] Caller 19 (David):  
+I'm telling you those people on Justice Township have said that these people are violating the Constitution.
 
-[02:37:32] Art Bell:  
-One at a time.
+[02:37:17] Caller 18 (Charlie):  
+I don't think so.
+
+[02:37:22] Caller 18 (Charlie):  
+You're out of your stupid mind. What this is is a group- Listen to me.
+
+[02:37:22] Caller 19 (David):  
+And they have a right to take them to a common law court and try those people under the Constitution you swore to uphold.
+
+[02:37:27] Caller 18 (Charlie):  
+This is a group that does not represent the thinking of [unclear].
+
+[02:37:30] Art Bell:  
+All right, all right, all right, all right. Hold it, guys. One at a time.
 
 [02:37:33] Caller 18 (Charlie):  
 This is a group that, in no way, and I dare you, I dare you, get on the radio and say that the majority of the people in the state of Montana are in favor of this type of violent activity. That is a bunch of crap. The majority of

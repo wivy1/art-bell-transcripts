@@ -1958,7 +1958,7 @@ Listen here, Charles. That starts to sound like the creation of life, buddy.
 Well, actually, there is an entire genre of science called artificial life. I've been a part of this community for many, many years. There's actually a conference every year called GECCO, which is the Genetic and Evolutionary Computing Conference, and that's exactly what this is about. It's about using reconfigurable platforms to, in a sense, mimic life-like processes. And if I were go so far as to say, in the near future, when you're going to see neural networks and things like this much more commonplace than they have in the past, the thing that makes that possible is this kind of reconfigurable computing. So yes, you are right. The boundary between living and non-living things is becoming ever more diffuse. And if I may tap back into the bit just before the break with the neural interface,
 
 [02:18:21] Art Bell:  
-The man with the chip in his [inaudible].
+The, the man with the chip in his brain.
 
 [02:18:23] Charles Ostman:  
 Yes, in fact, that company is called Cyberkinetics, and they actually have a website you can go to if you wish. But the point I was hoping to make was, it's not just being able to put a chip in the brain. The next step is to read the brain's signatures from outside the brain. And this has been done for years, actually, using something called the superconductive quantum interference device. That's not like a mouthful, but it's called SQUID detectors for short. The problem with the SQUIDs in the past was they had to be cryogenically cooled in liquid helium to make them useful. And when Wright-Patterson Air Force Base was testing these ideas, probably at the same time the Russians were, you know, you had a device the size of a large trash can filled with liquid helium, you know, with his pilot strap beneath it, so they could read his thoughts. Well, technically it sort of worked, but I mean nobody's going to put that into an aircraft. But you had the idea right that if a pilot could think faster than he can move his hands and feet around, the problem being that the performance of the aircrafts physically exceed the physical ability of the pilot to to sustain those kind of g forces. So if they could buy a few milliseconds of extra time, or shorten the time rather between the responses of a perceived threat and response, that sort of thing. Then all of a sudden, they buy themselves another half a g of force exerted on the pilot. Now, where nanotechnology comes in.
@@ -2266,7 +2266,7 @@ From a grid standpoint. Yeah.
 [02:36:42] Art Bell:  
 All right, back to the phones. First time caller line. You're on the air with Charles Ostman. Morning.
 
-[02:36:48] Caller 22 (Burke):  
+[02:36:48] Caller 22 (Burke Bronson):  
 I'm on the air?
 
 [02:36:49] Art Bell:  
@@ -2276,13 +2276,13 @@ You are.
 Okay. My name is Burke Bronson, and I'm currently an undergraduate.
 
 [02:36:54] Art Bell:  
-Okay. First of all, you're not allowed to use last names on the air. Oh,
+Okay. First of all, you're not allowed to use last names on the air, so-
 
-[02:36:57] Caller 22 (Burke):  
-I do
+[02:36:57] Caller 22 (Burke Bronson):  
+Oh, I do apologize.
 
 [02:36:58] Art Bell:  
-Apologize. I had to take that out. Let us begin again. Your first name is.
+I had to take that out. Let us begin again. Your first name is?
 
 [02:37:01] Caller 22 (Burke):  
 My name is Burke.
@@ -2551,7 +2551,7 @@ Is this me?
 Well, it sounds like you.
 
 [02:48:51] Caller 28 (Charles):  
-Okay, here I go. My name is Charles [inaudible]. I'm calling from Miami, six ten.
+Okay, here I go. My name is Charles also. [unclear] calling from Miami, six ten.
 
 [02:48:57] Art Bell:  
 Yes.

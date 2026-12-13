@@ -582,79 +582,79 @@ Yes, sir. To make it very quickly and short. Two weeks later, I'm coming around 
 [00:31:08] Art Bell:  
 Shades of San Antonio, Texas. All right. Well, that is interesting. Have you ever wondered? Have you ever wondered when you see an accident that's so horrible? You know, a car is totaled. It's mushed. There is nothing, and somehow somebody came through it completely unscathed. It occurs; these things happen, and a lot of times you get stories like the one that man just told. No matter what chaos was around him at the moment, the instant all of this occurred, it does occur, of course, basically in an instant. An accident like that, he kind of gave it to us in slow motion. It may well be that, and who knows why, but there may be some protection. And of course, everybody would say, " Well, then, why doesn't everybody get protected?" I don't know; they just don't. But something that, through it all, won't let you get touched, no matter the mayhem all around you. You hear about these miracles, seeming miracles, all the time. East of the Rockies, you're on the air.
 
-[00:32:18] Caller 7 (Dave and Christopher):  
+[00:32:18] Caller 7 (Dave):  
 Hello, Art. How are you this evening?
 
 [00:32:19] Art Bell:  
 Okay.
 
-[00:32:20] Caller 7 (Dave and Christopher):  
+[00:32:20] Caller 7 (Dave):  
 All right. Well, this was about the middle of last July.
 
 [00:32:24] Art Bell:  
 Where are you, sir?
 
-[00:32:25] Caller 7 (Dave and Christopher):  
-Ah, this is Dave and Christopher.
+[00:32:25] Caller 7 (Dave):  
+Ah, this is Dave in Christopher.
 
 [00:32:27] Art Bell:  
 Dave?
 
-[00:32:27] Caller 7 (Dave and Christopher):  
+[00:32:27] Caller 7 (Dave):  
 Yes.
 
 [00:32:28] Art Bell:  
 Okay. All right.
 
-[00:32:29] Caller 7 (Dave and Christopher):  
+[00:32:29] Caller 7 (Dave):  
 And we were up camping in White Pines, up at the northern end of Illinois. Right. And we had just finished a late dinner, and we were sitting around a roaring campfire, starting to get cool out. And we decided to do what most people do around a campfire: see if we could drum up a few ghost stories. Okay. So we're sitting around, and everybody's trying to think, and all of a sudden, there's a rustling behind us in the dark, in the trees and such, and we look over, and out comes this little black cat.
 
 [00:33:05] Art Bell:  
 Yes.
 
-[00:33:06] Caller 7 (Dave and Christopher):  
+[00:33:06] Caller 7 (Dave):  
 And you know how some cats are very socialized; they come by and they rub up against you. Okay. Well, this little thing came and got up in between the people and the fire, and started. As she walked by, she'd give you the little tail hug, like right.
 
 [00:33:20] Art Bell:  
 Oh yes, yes.
 
-[00:33:21] Caller 7 (Dave and Christopher):  
+[00:33:21] Caller 7 (Dave):  
 Yeah, you know. So she's walking around, and people are just watching her walk and touch and walk and hug. And she gets around to these two girls that are just about the other side of the fire from me. And as she does, she stops for a moment, and the girl who absolutely loves cats reaches over and starts to give her a scratch on the back.
 
 [00:33:41] Art Bell:  
 Right.
 
-[00:33:41] Caller 7 (Dave and Christopher):  
+[00:33:41] Caller 7 (Dave):  
 And the tail goes up, and all of a sudden the girl darts back, screaming, turned completely white, and the girlfriend next to her does the same thing. As it turned out, when she had reached over to scratch the cat, she had actually gone through the cat.
 
 [00:33:56] Art Bell:  
 Her hand went through.
 
-[00:33:57] Caller 7 (Dave and Christopher):  
+[00:33:57] Caller 7 (Dave):  
 Her hand went through the cat.
 
 [00:33:58] Art Bell:  
 Through the cat.
 
-[00:33:59] Caller 7 (Dave and Christopher):  
+[00:33:59] Caller 7 (Dave):  
 After this cat had walked around half the people at the campfire, touching and hugging as she walked by, rubbing their leg, and everybody swears up and down they felt the cat.
 
 [00:34:08] Art Bell:  
 Yes.
 
-[00:34:08] Caller 7 (Dave and Christopher):  
+[00:34:08] Caller 7 (Dave):  
 Felt the fur.
 
 [00:34:09] Art Bell:  
 Yes.
 
-[00:34:11] Caller 7 (Dave and Christopher):  
+[00:34:11] Caller 7 (Dave):  
 And everybody starts looking around for the cat, and the cat's gone. All right, and there's nothing but like a wall of thicket and leaves back where the cat must have gone. Somebody picks up one of these Q-Beams, goes back in the direction of where we thought the cat had gone, and there's nothing there.
 
 [00:34:28] Art Bell:  
 Uh huh. That's fascinating. So, puts her hand right through the cat. Huh?
 
-[00:34:32] Caller 7 (Dave and Christopher):  
+[00:34:32] Caller 7 (Dave):  
 Puts her hand almost right through the cat as she starts to scratch it. It's like it started to-
 
 [00:34:38] Art Bell:  

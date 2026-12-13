@@ -131,7 +131,7 @@ I'm not surprised. That that's an incredible report, absolutely incredible.
 [00:09:17] Linda Moulton Howe:  
 And of course, yeah, and it goes on because Santilli had told me that in the autopsy on the being that we have not seen that is under the control of Volker Spielberg in Germany, that the other humanoid had a sort of blemished and shriveled look to the skin, and Santilli had almost, I guess, he had just inferred that that was an older being.
 
-Well, Bob Shell, in talking about these panels and the individuation of the panels, he said that there is some possible indication that the autopsy that none of us has seen is actually the being that was dead at this crash site when they arrived on the morning of June 3rd, and that what the cameraman photographed in Fort Worth in July of 47, the two beings and the one that we've seen, that the one we've seen would be the wounded humanoid at the site June 3rd. That Spielberg has the autopsy on the first dead creature, which the cameraman said was put on ice in a truck and hauled off to Wright-Patterson. And the doctors who have seen the autopsy on the second one said it could have been preserved on ice and still had that fluid blood come out from the scalpel, [unclear: leaving a two more for a third one to match]. The cameraman said he flew back two years later in 1949 to do an autopsy on another one, leaving in the Bob Shell scenario one being still alive.
+Well, Bob Shell, in talking about these panels and the individuation of the panels, he said that there is some possible indication that the autopsy that none of us has seen is actually the being that was dead at this crash site when they arrived on the morning of June 3rd, and that what the cameraman photographed in Fort Worth in July of 47, the two beings and the one that we've seen, that the one we've seen would be the wounded humanoid at the site June 3rd. That Spielberg has the autopsy on the first dead creature, which the cameraman said was put on ice in a truck and hauled off to Wright-Patterson. And the doctors who have seen the autopsy on the second one said it could have been preserved on ice and still had that fluid blood come out from the scalpel, leaving a- two more, uh, for a third one to match. The cameraman said he flew back two years later in 1949 to do an autopsy on another one, leaving in the Bob Shell scenario one being still alive.
 
 And I now want to play for you a message that was left on my message machine after a Dreamland report that I did about two weeks ago, and until now, talking with Bob Shell, it didn't make sense. Now I'm going to play it just for all of us to think about.
 
@@ -201,7 +201,7 @@ Thank you.
 [00:15:03] Art Bell:  
 Take care. That's Linda Moulton Howe, as I said, acknowledged to be the world's expert on crop circles, animal mutilations, and deeply involved, as you can hear, in this autopsy business.
 
-And by the way, the wreckage photographs-I repeat, the wreckage photographs-to include, listen very carefully now, the panels that Linda just talked about, a very, very good resolution picture of those panels, and the bar with the glyph on it are available on our bulletin board service, which is open now and 24 hours a day. You're welcome to go in there and download one photo. [unclear: Hello Hello there.] Photograph, GIF file, actually, every day, free of charge. That number is area code 702-727-1709. 702-727-1709. Author of more than - I know, it's unbelievable - but a hundred books on the strange and unknown. Here he draws upon his forty years as a psychic researcher to select the eeriest, spookiest, scariest true stories from his own investigations and from his extensive files of paranormal and mysterious. Steiger and his wife Sherry live in Forest City, Iowa, with cats, ghosts, and Scandinavian pixies. We're gonna have to find out what those are. But his latest book, which I do not have a copy of, by the way, is The Awful Thing in the Attic. But you can well imagine that with over 100 books under his belt, that's hard for me to imagine. 100 books under your belt. At any rate, Brad Steiger coming up right after the break.
+And by the way, the wreckage photographs-I repeat, the wreckage photographs-to include, listen very carefully now, the panels that Linda just talked about, a very, very good resolution picture of those panels, and the bar with the glyph on it are available on our bulletin board service, which is open now and 24 hours a day. You're welcome to go in there and download one photo- a pho- photo- hello there. Photograph, GIF file, actually, every day, free of charge. That number is area code 702-727-1709. 702-727-1709. Author of more than - I know, it's unbelievable - but a hundred books on the strange and unknown. Here he draws upon his forty years as a psychic researcher to select the eeriest, spookiest, scariest true stories from his own investigations and from his extensive files of paranormal and mysterious. Steiger and his wife Sherry live in Forest City, Iowa, with cats, ghosts, and Scandinavian pixies. We're gonna have to find out what those are. But his latest book, which I do not have a copy of, by the way, is The Awful Thing in the Attic. But you can well imagine that with over 100 books under his belt, that's hard for me to imagine. 100 books under your belt. At any rate, Brad Steiger coming up right after the break.
 
 Let me just tell you very quickly that my book, The Art of Talk, is hopefully you've got a pen and pencil there now. My book, The Art of Talk, is available to be ordered right now. Will be shipping this week. Shipping this week if you order now. In addition, I poured my heart and soul into that book, and I think you're going to love it. It is of the highest quality. It's a hardcover book, and you can order it right now, throughout the night, if you can get through. The number is 1-800-864-7991. Take it down, 1-800-864-7991. Now, when we come back, it's off to the strange world of Brad Steiger. This is something I've been waiting for some time to do. A large honor indeed to interview Brad Steiger. It is next.
 
@@ -262,7 +262,13 @@ Well, thank you.
 So I can understand why you began writing early.
 
 [00:19:59] Brad Steiger:  
-Yes. The one thing I couldn't, I really had no choice, Art. I, [unclear: they] when I was five, and I've told this in a number of books, but I had a close encounter with what today we commonly think of as an alien being. I didn't know if it was an elf, a fairy, or whatever. This happened just before I was five.
+Yes.
+
+[00:19:59] Art Bell:  
+The one th-
+
+[00:19:59] Brad Steiger:  
+I, I couldn't, I really had no choice, Art. I, um, the, they- when I was five, and I've told this in a number of books, but I had a close encounter with what today we commonly think of as an alien being. I didn't know if it was an elf, a fairy, or whatever. This happened just before I was five.
 
 Interestingly, just only recently, I met a woman who now lives in California, who grew up in the neighboring Iowa town next to mine, who had an experience with the same being at the same time, and we knew it was probably the same or at least a similar being, I should say, because she had an artist commissioned to paint this being. And when I walked into this art gallery, I was overcome because that was the being. I've had several artists try to replicate as I described it, but this was absolutely the closest.
 
@@ -569,7 +575,7 @@ How many?
 Obviously, it wanted to be respected.
 
 [00:44:50] Art Bell:  
-[unclear: How many of respected?] How many of you were lifted into the air?
+How many of- yeah, respected. How many of you were lifted into the air?
 
 [00:44:55] Brad Steiger:  
 Oh, let's see. It must have been three women and four or five men.
@@ -636,7 +642,7 @@ I, I was respectful. I'd learned respect by that time, you see. And I just, but 
 Yes.
 
 [00:49:26] Brad Steiger:  
-[unclear: You just sound them, you know.] You get a really good materialization of that,
+It is seldom, you know, you get a really good materialization of that,
 
 [00:49:30] Art Bell:  
 The physical manifestation.
@@ -648,7 +654,7 @@ Right, right. So again, it paid me no attention. Which again, as I say, I have t
 Did they, Brad?
 
 [00:50:15] Brad Steiger:  
-[unclear: Dead] and burned rubber, getting out of there.
+And, and burned rubber, getting out of there.
 
 [00:50:17] Art Bell:  
 That would have been my reaction, right? Did they make a report on this, or how did they handle this officially?
@@ -712,7 +718,7 @@ I've made a deal with Mr. Steiger. Thirty more minutes, he's all mine. Top of th
 All right, back now to the very much world famous Brad Steiger and Brad. We cut ourselves a little deal here. Your - I absolutely - I'm an animal lover. I love cats and I guess your wife has authored. Did she author or co-author with you a book on animals?
 
 [00:57:17] Brad Steiger:  
-Yes, we have co-authored Strange Powers of Pets or Strange Powers of Pets, and now the new one, The Mystery of Animal Intelligence. And she feels especially proud of this one because this was written for the teenage audience. It is - be a selection of Scholastic books, so you know the kids get that right in the school with their catalogs and so forth. Or it will be on in bookstores as well too. [unclear: The mist] and this is all, 100 scientific research the mystery of animal intelligence, and then part of the deal.
+Yes, we have co-authored Strange Powers of Pets or Strange Powers of Pets, and now the new one, The Mystery of Animal Intelligence. And she feels especially proud of this one because this was written for the teenage audience. It is - be a selection of Scholastic books, so you know the kids get that right in the school with their catalogs and so forth. Or it will be on in bookstores as well too. The myst- and this is all, 100 percent scientific research, The Mystery of Animal Intelligence, and then part of the deal.
 
 [00:57:53] Art Bell:  
 What is the - well, before you leave it? I want to understand a little bit about it. What is the premise? How does it approach trying to understand animal intelligence?
@@ -736,7 +742,13 @@ So, what this book is again is talking to those scientists, those zoologists, bi
 Wonderful.
 
 [00:59:31] Brad Steiger:  
-We were delighted. I mean, they started with the first printing of a nearly 150,000 on it. [unclear: So holy, so the schools are], and this is what her because again, she you know, with her educational background and ministerial background, she was delighted that we're reaching the young people that way too.
+We were delighted. I mean, they started with the first printing of a nearly 150,000 on it. So-
+
+[00:59:38] Art Bell:  
+Holy-
+
+[00:59:38] Brad Steiger:  
+So the, the schools are- and this is what her because again, she you know, with her educational background and ministerial background, she was delighted that we're reaching the young people that way too.
 
 [00:59:49] Art Bell:  
 Indeed, if and the title again,
@@ -748,7 +760,7 @@ The Mystery of Animal Intelligence.
 Mystery of Animal Intelligence, and how would people get that?
 
 [00:59:57] Brad Steiger:  
-Well, it should be in all of the stores. It is excuse me. It is a [unclear: tour] book, and then the Scholastic people are going to feature it in the - in the. We'll be right in the schools where the kids can order it. So the parents can be on the lookout for it and see that their child order it. And then she has her book of inspiration called Seasons of the Soul, and that can be ordered at the same 800 number,
+Well, it should be in all of the stores. It is excuse me. It is a Tor book, and then the Scholastic people are going to feature it in the - in the. We'll be right in the schools where the kids can order it. So the parents can be on the lookout for it and see that their child order it. And then she has her book of inspiration called Seasons of the Soul, and that can be ordered at the same 800 number,
 
 [01:00:23] Art Bell:  
 Which is

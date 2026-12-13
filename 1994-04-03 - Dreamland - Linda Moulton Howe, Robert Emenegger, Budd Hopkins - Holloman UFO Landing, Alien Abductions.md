@@ -47,34 +47,49 @@ Here we go. I want you to know that the cord from my tape recorder and the cord 
 All right, let's try it.
 
 [00:04:04] Robert Emenegger:  
-He said that there was three, three ships, which was filmed by a ground camera and a helicopter. He even gave me the names of the cameramen. But none of them seemed to be in difficulty, or because of the way it sort of.
+He said that there was three, three ships, which was filmed by a ground camera and a helicopter. He even gave me the names of the cameramen. But none of them seemed to be in difficulty, or because of the way it, uh, sort of wobbled down.
+
+[00:04:29] Linda Moulton Howe:  
+Like kind of a falling leaf?
 
 [00:04:30] Robert Emenegger:  
-Yes, kind of a falling leaf, and it landed at the base. But it seemed like there was some understanding ahead of time. I'm not sure about that because they said they dispatched a couple of  flying around it.
+Yes, kind of a falling leaf, and it landed at the base. But it seemed like there was some understanding ahead of time. I'm not sure about that because they said they dispatched a couple of, uh, [unclear] I think it was, big, monstrous [unclear] flying around it.
 
 [00:04:53] Linda Moulton Howe:  
 To guide it down or to secure the area?
 
 [00:04:59] Robert Emenegger:  
-Well, they did have an alert at the base, and I understood that  the commander of the base,  several other people were there as the craft landed and were waiting. And at the opening of the door, and out came, I guess, one, two or three  tight-fitting suits, which did not look quite human. They had, they had those cat eyes,. They had an almost Sumerian-looking hat. As a matter of fact,  design, even a Sumerian-looking face. It looked like that to me.
+Well, they did have an alert at the base, and I understood that the, I was told that the, uh, commander of the base, fire chief, several other people were there as the craft landed and were waiting. And at the opening of the door, and out came, I guess, one, two or three beings in sort of tight-fitting suits, which did not look quite human. They had, uh, they had those cat eyes, uh, look to them.
+
+[00:05:29] Linda Moulton Howe:  
+Right.
+
+[00:05:30] Robert Emenegger:  
+[unclear] thin mouth. They had a, almost like a Sumerian-looking hat. As a matter of fact, [unclear] design, even a Sumerian-looking face. It looked like that to me.
 
 [00:05:42] Linda Moulton Howe:  
-With a very large, almost?
+With a very large, almost beak-like nose?
 
 [00:05:45] Robert Emenegger:  
-Yes. They were met and taken to... There's an area there where the buildings no longer exist. Because when I went there, I asked where these buildings... They said those two  buildings were torn down. There's no significance to that. You know, they're always tearing things down. And the craft, the one that did land, was taken down to the end of Mars Avenue and put in a very small hangar. This is what I was told. They were met by an Alfonso Lorenzo. At least that's the name that's on one of the documents I have.
+Yes. They were met and taken to... There's an area there where the buildings no longer exist. Because when I went there, I asked where these buildings... They said those two particular buildings were torn down. There's no significance to that. You know, they're always tearing things down. And the craft, the one that did land, was taken down to the end of Mars Avenue and put in a very small hangar. This is what I was told. They were met by an Alfonso Lorenzo. At least that's the name that's on one of the documents I have.
 
 [00:06:25] Linda Moulton Howe:  
-Was he supposed to be a biologist or?
+Was he supposed to be a, a biologist or an electrician?
 
 [00:06:28] Robert Emenegger:  
-An X-ray technician or something, radiology. He was in that field. But I never heard that he was really. And he may not have been a tech sergeant at all. But that's what I was told. But he was an attendant to one of these beings, took care of their, whatever their needs were.
+An X-ray technician or something, radiology. He was in that field. But I never heard that he was really on TDY from Foreign Technology. And he, he may not have been a tech sergeant at all. But that's what I was told. But he was an attendant to one of these beings, took care of their, whatever their needs were.
 
 [00:06:56] Linda Moulton Howe:  
 What was his impression of that?
 
 [00:06:58] Robert Emenegger:  
-Well, he, he was somewhat freaked out. And he's the one who contacted his  to be on the alert and look for. And he kept corresponding with.
+Well, he, he was somewhat freaked out. And he's the one who contacted his friend at Norton to be on the alert and look for [unclear]. He said, "I know [unclear]." And he kept corresponding with, uh, uh, [unclear]-
+
+[00:07:18] Linda Moulton Howe:  
+Paul Shartle.
+
+[00:07:19] Robert Emenegger:  
+Paul Shartle.
 
 [00:07:20] Linda Moulton Howe:  
 Did he have any kind of a personal human reaction?
@@ -83,10 +98,16 @@ Did he have any kind of a personal human reaction?
 Yes, he did. His comment was that they, to him, they appeared like scientists. Like educated scientists. Now, I don't know what kind of communication was done, but it seemed like there was no problem with communicating.
 
 [00:07:43] Linda Moulton Howe:  
-In the drawing in your book, there was that staff, which is?
+They held a- in the drawing in your book there was that, uh, rod.
 
-[00:07:50] Robert Emenegger:  
-It looked like a coil around a staff. He did mention that that was a communication, sort of the ability to  paralyze or to do whatever. It was like the leadership role. And it's very interesting that we have, through our military history, we've had the short baton as a power, as a symbol of leadership, of power. And I kept wondering, I wonder if this is something that we, in our ancient past, have copied by, you know, by little humans that we are.
+[00:07:47] Robert Emenegger:  
+That staff, which is a half, uh, caduceus, is it?
+
+[00:07:50] Linda Moulton Howe:  
+It looked like, yeah, a coil around a staff.
+
+[00:07:53] Robert Emenegger:  
+He did mention that that was a communication, sort of the ability to, uh, [unclear] to paralyze or to do whatever. It was like the leadership role. And it's very interesting that we have, through our military history, we've had the short baton as a power, as a symbol of leadership, of power. And I kept wondering, I wonder if this is something that we, in our ancient past, have copied by, you know, by little humans that we are.
 
 [00:08:26] Linda Moulton Howe:  
 All right, I want to double check. Is this coming through at all clearly?
@@ -1534,7 +1555,7 @@ Sacramento, but I they won't publish or they won't broadcast your stations. I go
 All right.
 
 [01:51:36] Caller 16:  
-Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a  letter back. And I tried to give him as many details as I could. They found three bodies in this. About all this craft was about twenty, twenty-five feet diameter. The people were about thirty-six inches high.
+Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a form letter back. And I tried to give him as many details as I could. They found three bodies in this. About all this craft was about twenty, twenty-five feet diameter. The people were about thirty-six inches high.
 
 [01:52:06] Caller 16:  
 That's about it.

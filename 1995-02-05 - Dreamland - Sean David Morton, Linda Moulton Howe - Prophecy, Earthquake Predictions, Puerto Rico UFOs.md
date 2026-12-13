@@ -311,7 +311,7 @@ Yes.
 And the American Indians have always talked about Mount St. Helens being little sister, and that Mount Rainier was big brother, and that it was only a matter of time before Mount Rainier actually blew, and a quake, as I said, of about a 6 to a 6.5 or so in the Seattle area will be a precursor to the eruption of Mount Rainier.
 
 [00:36:24] Art Bell:  
-All right, we're on the air on KVI, of course, in Seattle, and so I'm sure they're listening [unclear: rapidly] to what you're saying, Sean. If you lived in Seattle right now, what would you do?
+All right, we're on the air on KVI, of course, in Seattle, and so I'm sure they're listening- listening, uh, raptly to what you're saying, Sean. If you lived in Seattle right now, what would you do?
 
 [00:36:36] Sean David Morton:  
 Well, the thing about volcanic volcanoes is that unlike earthquake prediction, which is somewhat of an arcane psychic science. There's a great deal of warning that comes before a volcano. They have sensors all over that mountain, and so if now this is of course if the government agrees to actually warn the people in Seattle before something like this occurs, but they knew well in advance before Mount St. Helens blew and were able to evacuate much of the towns of Mount St. Helens there in Washington and Oregon.
@@ -860,7 +860,7 @@ And so I've heard that, but I'm not familiar with hyperbaric pressure.
 [01:20:14] Sean David Morton:  
 Well, that has to do with not only the global warming aspect, but it's the best way I can describe it is quite literally. There's almost a with the assault of this comet on Jupiter, there has been a flux rather substantially in the gravitational field of the entire solar system, and I believe that this is one of the things that is going to lead to these massive hurricanes.
 
-Now, as far as the scientific explanation, I'm at a bit of a loss. All I can tell you is that these hurricanes are going to get bigger and larger and much nastier, and the average hurricane is going to be about the size of Hurricane Hugo. [unclear: Of dawn] are going to be the days we'll have hurricanes of fifty, seventy-five, eighty miles per hour. As I said, on the average worldwide, we'll have hurricanes between 150 and 200 miles per hour. All right, I'll be hitting Florida and Hawaii.
+Now, as far as the scientific explanation, I'm at a bit of a loss. All I can tell you is that these hurricanes are going to get bigger and larger and much nastier, and the average hurricane is going to be about the size of Hurricane Hugo. Uh, gone are going to be the days we'll have hurricanes of fifty, seventy-five, eighty miles per hour. As I said, on the average worldwide, we'll have hurricanes between 150 and 200 miles per hour. All right, I'll be hitting Florida and Hawaii.
 
 [01:21:05] Art Bell:  
 All right, I don't want to leave Alaska out. They've had one large earthquake, as you know.
@@ -966,13 +966,13 @@ Fantastic show tonight, guys.
 Where are you?
 
 [01:27:22] Caller 6:  
-I'm calling. This is [unclear: Security Call] from Albuquerque.
+I'm call- This is [unclear: Security Steve] calling from Albuquerque.
 
 [01:27:24] Art Bell:  
 Yes.
 
 [01:27:25] Caller 6:  
-Got a couple quick questions. You've got me on the edge of my seat tonight. Actually, first question is a two-part question. I'll make it quick. About you said about the [unclear: closest] warning nets, how they're pretty much being taken out.
+Got a couple quick questions. You've got me on the edge of my seat tonight. Actually, first question is a two-part question. I'll make it quick. About you said about the SOSUS warning nets, how they're pretty much being taken out.
 
 [01:27:37] Sean David Morton:  
 Yes.
@@ -1098,7 +1098,7 @@ It is, and I'd like to wish you all good evening from the high desert where it's
 
 And I've got a fax here that I want him to. In fact, I'll read that right now so he can think about it. Sean, I'd like to know your opinion of the chance of UFOs being time travel craft from a technocratic future society where humans have moved underground to escape the environmental disasters and wars prophesized to be coming, I believe this explains one, why they have not contacted us, and two, their knowledge of geologic formations. And so when he returns an answer to that one,
 
-fan a fire and watch it heat up. Well, [unclear: adding]. Okay, now with respect to this fax from Youngstown, Ohio, Sean, time travelers from the future.
+fan a fire and watch it heat up. Well. Adding ox- Okay, now with respect to this fax from Youngstown, Ohio, Sean, time travelers from the future.
 
 [01:36:29] Sean David Morton:  
 Well, it specifically goes back to what I was saying before: is that this is what's so fun and so fascinating, and yet ultimately frustrating about the entire field
@@ -1281,7 +1281,7 @@ I'm sorry, the Spear of Destiny.
 Yeah.
 
 [01:47:33] Sean David Morton:  
-Which talks about the occult influences on Hitler. You know, it was a period or a time of antichrist. It's quite literally of world leaders that were trying to centralize power. You can probably throw Stalin and Churchill and [unclear: Poojo] and FDR. You know, all sort of together in that aspect of these monoliths warring back and forth for control.
+Which talks about the occult influences on Hitler. You know, it was a period or a time of antichrist. It's quite literally of world leaders that were trying to centralize power. You can probably throw Stalin and Churchill and Tojo and FDR. You know, all sort of together in that aspect of these monoliths warring back and forth for control.
 
 I think you're going to see the same type of thing, the same things that made Nazi Germany possible are basically starting today with what's happening with the breakup of the Soviet Union. Each one of those little republics becoming independent, allowing them to possibly be taken over one by one. Certainly the strife in Bosnia, which was a precursor to not only World War II but also World War I as well. I think people, if you go back into our history, back in the 1890s, William McKinley, who was also who was elected in 1890, was shot by a Serbian, assassinated by a Serbian because the United States was involved in the Serbian conflict, exactly the way we are now. So I don't know if that.
 

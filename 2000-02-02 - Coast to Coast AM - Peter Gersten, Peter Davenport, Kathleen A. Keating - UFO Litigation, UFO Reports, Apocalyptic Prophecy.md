@@ -3047,19 +3047,13 @@ I saw him.
 I missed that.
 
 [02:52:44] Kathleen A. Keating:  
-I wish
-
-[02:52:44] Caller 13:  
-I
-
-[02:52:45] Kathleen A. Keating:  
-Had.
+I wish I had.
 
 [02:52:45] Caller 13:  
-Of is this person of an age of
+Of- is this person of, uh, an age, uh, of effect?
 
 [02:52:54] Kathleen A. Keating:  
-[unclear: effect]? He's in his thirties.
+He's in his- I would say he's in his thirties.
 
 [02:52:56] Caller 13:  
 Already?

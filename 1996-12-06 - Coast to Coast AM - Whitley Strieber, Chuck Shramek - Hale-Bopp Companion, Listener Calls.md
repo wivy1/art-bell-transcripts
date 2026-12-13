@@ -121,13 +121,10 @@ It is. I'm to the point now where I'm just kind of sitting back and enjoying it.
 I know from experience that no matter how good your answer, it will never be accepted.
 
 [00:06:27] Chuck Shramek:  
-Well, that's why I finally came to that conclusion. Yeah, it doesn't
+Well, that's what I, I finally came to, to that conclusion.
 
-[00:06:30] Unknown Speaker 1:  
-Really
-
-[00:06:30] Whitley Strieber:  
-Matter. You don't need to answer it.
+[00:06:29] Whitley Strieber:  
+Yeah, yeah. It doesn't really matter. You don't need to answer it.
 
 [00:06:32] Art Bell:  
 All right.
@@ -480,20 +477,17 @@ Hi.
 [00:30:16] Caller 4 (Mark):  
 This is Mark from Illinois on Satcom.
 
-[00:30:18] Unknown Speaker 3:  
-Yes,
+[00:30:18] Art Bell:  
+Yes, sir.
 
 [00:30:19] Caller 4 (Mark):  
-Sir. I have two quick things. With the fear of stirring the story up, I'll bet the the astronomical debunkers won't, Doug and Davis in the media.
+I have two quick things. With the fear of stirring the story up, I'll bet the the astronomical debunkers won't, Doug and Davis in the media.
 
-[00:30:29] Unknown Speaker 4:  
-You
+[00:30:29] Art Bell:  
+Uh, you wanna-
 
-[00:30:30] Art Bell:  
-Want a lot
-
-[00:30:31] Caller 4 (Mark):  
-Of hungry telescopes and binoculars out there.
+[00:30:30] Caller 4 (Mark):  
+There are a lot of hungry telescopes and binoculars out there.
 
 [00:30:33] Whitley Strieber:  
 Well, exactly. They've got an interesting problem this time. The scientific community. This is again why I think it's our old familiar visitors, because they they are very good at creating situations like this. The scientific community has really got to address this. My guess is next spring, maybe the object will be gone when when when when when the comet comes around the sun. I hope not, because then there'll be a situation where the average individual can get a telescope or a pair of binoculars and look at it. So they have to address it. What is it? They can't ignore it.
@@ -616,7 +610,7 @@ And I, I'm not sure when that is. I mean, the the tendency is to want to pin a d
 But I think that if we present the amateur data in a credible manner to the science to the professional community, and it still remains silent, and the debunking becomes obviously irrational, then that's when it's time.
 
 [00:37:58] Art Bell:  
-I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest,You can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. For those who are trying to understand this whole Hale-Bopp business, these particular programs are are certainly very useful. And so there you've got it. One eight hundred nine one seven four two seven eight. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
+I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest, You can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. For those who are trying to understand this whole Hale-Bopp business, these particular programs are are certainly very useful. And so there you've got it. One eight hundred nine one seven four two seven eight. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
 
 [00:39:27] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. Are

@@ -637,7 +637,7 @@ All right, glad you got all that out, and we'll be back to John Rhodes in just o
 
 Here's something that's, in other words:
 
-"[unclear: this prisoner instead of the normal seeing a human] who has small holes on the side of the head near the top of the ear and in slightly toward the temple. I have exactly what I describe on both sides of my head, and have yet to see this on any other human being. If your guest has no such experience, can you refer me to somebody you might know?"
+"this prisoner instead of the normal- seen a human who has small holes on the side of the head near the top of the ear and in slightly toward the temple. I have exactly what I describe on both sides of my head, and have yet to see this on any other human being. If your guest has no such experience, can you refer me to somebody you might know?"
 
 Barbara in Santa Barbara.
 
@@ -1208,7 +1208,7 @@ When we look at the fact that FEMA, as an organization, $10 out of $11, accordin
 Well, all right, here we are underground once again. It seems to me if there were an underground civilization of either creatures related or not related to us, if they had that kind of mobility underground, they might have the ability to manipulate in some way, the tectonic tectonic pressures and releases and so forth and so on. Is that too speculative?
 
 [01:39:52] John Rhodes:  
-Well, no, I believe that that could be utilizing some sort of [unclear: Rayian] or Tesla technology or even other technology that we couldn't even put a name to.
+Well, no, I believe that that could be utilizing some sort of Reichian or Tesla technology or even other technology that we couldn't even put a name to.
 
 [01:40:02] Art Bell:  
 But

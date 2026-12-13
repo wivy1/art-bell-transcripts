@@ -262,67 +262,67 @@ There was a young man who was doing research on the Challenger before it went up
 [00:38:28] Art Bell:  
 Oh, I know there was a great big investigation about the whole thing. I'm very very well aware of it. Obviously, a poor decision, and there were a lot of meetings about that at NASA. And you know, it's funny. I've watched a lot of launches since, and a lot of them have scared me because if you remember the video of the Challenger and you remember the flames that were licking around, do you remember that? I've seen that on subsequent flights, and I've gone, "Oh man." But I guess it's okay, and you know, people see things. But it very much looked like the same sort of flame to me that was certainly the problem, and they showed in great detail in the Challenger footage just prior to the explosion. West of the Rockies, you're on the air. Hello.
 
-[00:39:19] Caller 7 (Reba Caldwell):  
+[00:39:19] Caller 7 (Reba):  
 Yes. Hi, Art.
 
 [00:39:20] Art Bell:  
 Hi.
 
-[00:39:21] Caller 7 (Reba Caldwell):  
-This is Reba Caldwell.
+[00:39:21] Caller 7 (Reba):  
+This is Reba in [unclear: Colville].
 
 [00:39:22] Art Bell:  
 Hi there.
 
-[00:39:23] Caller 7 (Reba Caldwell):  
+[00:39:23] Caller 7 (Reba):  
 Well, since you're talking about the Challenger, I thought I'd add something here. Dick Scobee, when he was very young, taught me how to ride a bike.
 
 [00:39:32] Art Bell:  
 No kidding.
 
-[00:39:33] Caller 7 (Reba Caldwell):  
+[00:39:33] Caller 7 (Reba):  
 Yes. When I was living up in Martin, and his grandfather was on the section crew for the railroad.
 
 [00:39:41] Art Bell:  
 Well, riding bikes is the first time is a very serious matter indeed.
 
-[00:39:46] Caller 7 (Reba Caldwell):  
+[00:39:46] Caller 7 (Reba):  
 Oh, it was.
 
 [00:39:47] Art Bell:  
 I remember myself.
 
-[00:39:48] Caller 7 (Reba Caldwell):  
+[00:39:48] Caller 7 (Reba):  
 So now I have a question.
 
 [00:39:50] Art Bell:  
 Yes.
 
-[00:39:50] Caller 7 (Reba Caldwell):  
+[00:39:50] Caller 7 (Reba):  
 How's it going with getting Shirley MacLaine on?
 
 [00:39:54] Art Bell:  
 Well, I don't know. I actually haven't tried yet.
 
-[00:39:57] Caller 7 (Reba Caldwell):  
+[00:39:57] Caller 7 (Reba):  
 Oh.
 
 [00:39:57] Art Bell:  
 Okay. But I'm sure we'll get her on. I mean, I think she was on. Not too long before I left.
 
-[00:40:04] Caller 7 (Reba Caldwell):  
+[00:40:04] Caller 7 (Reba):  
 Yes, she was.
 
 [00:40:05] Art Bell:  
 So we'll get her on again.
 
-[00:40:06] Caller 7 (Reba Caldwell):  
+[00:40:06] Caller 7 (Reba):  
 And be sure to ask her about her saving seeds, please.
 
 [00:40:11] Art Bell:  
 Saving seeds. All right.
 
-[00:40:12] Caller 7 (Reba Caldwell):  
+[00:40:12] Caller 7 (Reba):  
 Yes. Thank you.
 
 [00:40:13] Art Bell:  

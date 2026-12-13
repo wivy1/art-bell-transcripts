@@ -277,7 +277,7 @@ There's that. Well, six in the truck, yeah.
 Six in the truck and Travis-
 
 [00:10:54] Mike Rogers:  
-[unclear: face]
+[unclear: Made] seven.
 
 [00:10:54] Art Bell:  
 Out there under the craft.

@@ -1302,8 +1302,8 @@ I imagine that must have been a little frustrating. Did the remote viewing team 
 [02:22:59] Lyn Buchanan:  
 Oh yeah, we got quite a bit of that from different customers. Other customers, of course. I mean, there were times when we would be tasked with targets, and the way we would know that we had success was group that asked us would come in and confiscate our records and say we didn't have the clearance to see them. And so, you know, that was our feedback.
 
-[02:23:27] Unknown Speaker 14:  
-[unclear: The]
+[02:23:27] Lyn Buchanan:  
+Um, the, uh-
 
 [02:23:29] Art Bell:  
 I'll bet those guys worried about you. In other words, they could come in, they could confiscate your records. But if you really wanted to know, I mean, they of all people knew that you had a certain level of effectiveness, and you probably scared the hell out of them.

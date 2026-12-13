@@ -194,16 +194,19 @@ And in his research, has he come up with any data?
 Well, they what they what I have is just we had some information about a lake, but he still I still have to wait for the final I guess you'd say final analysis from him.
 
 [00:21:43] Edward A. Dames:  
-Well, you won't get it. Len Buchanan worked for me, and he was my database manager at the unit, my military unit. And he was not a remote viewer. In fact, he he I attempted to train him per his request, but he did not complete the training course because he did not have the discipline to do that. And for him to say that he was a remote viewer is tantamount to saying that for let's say an aircraft mechanic on a flight line saying that he's a pilot. So they may be able to taxi the plane up and down the runway, but they can't take it off and they can't find their way back again too. So what I'm saying is that there is he does not possess the expertise, nor does anyone in the world outside of PSI TECH to use psychically derived data and guarantee the results. So this is the kind of company that we are, and we do guarantee our results. So that when we say not only is your is your brother dead, not only is he the victim of a homicide, and not only is he buried in the state of Montana, but we're going to we're going to provide information about we're going to reconstruct the event. So that
+Well, you won't get it. Len Buchanan worked for me, and he was my database manager at the unit, my military unit. And he was not a remote viewer. In fact, he he I attempted to train him per his request, but he did not complete the training course because he did not have the discipline to do that. And for him to say that he was a remote viewer is tantamount to saying that for let's say an aircraft mechanic on a flight line saying that he's a pilot. So they may be able to taxi the plane up and down the runway, but they can't take it off and they can't find their way back again too. So what I'm saying is that there is he does not possess the expertise, nor does anyone in the world outside of PSI TECH to use psychically derived data and guarantee the results. So this is the kind of company that we are, and we do guarantee our results. So that when we say not only is your is your brother dead, not only is he the victim of a homicide, and not only is he buried in the state of Montana, but we're going to we're going to provide information about we're going to reconstruct the event. And, uh-
 
 [00:22:57] Kathy Kramer:  
-Was,
+So that was, uh-huh.
 
-[00:22:57] Unknown Speaker 1:  
-[unclear: so]
+[00:22:58] Edward A. Dames:  
+Mm-hmm.
 
-[00:22:57] Edward A. Dames:  
-You you can that can be done as well. That can be done. I was the operations and the training officer for that military team, and this is what we did in the military using your tax dollars. And it was a very classified unit, but very effective. And I took that expertise and founded PSI TECH in 1989. This is what these are the. This is the kind of work we've been doing in the technology sector commercially since then.
+[00:22:59] Kathy Kramer:  
+So you, you can, that can be done as well?
+
+[00:23:02] Edward A. Dames:  
+That can be done. I was the operations and the training officer for that military team, and this is what we did in the military using your tax dollars. And it was a very classified unit, but very effective. And I took that expertise and founded PSI TECH in 1989. This is what these are the. This is the kind of work we've been doing in the technology sector commercially since then.
 
 [00:23:22] Art Bell:  
 Ed, can you tell us anything about the manner of the murder?
@@ -1174,8 +1177,11 @@ We can do it at the end.
 [01:59:44] Art Bell:  
 All right. I'll stand by, Ed, and we'll get back to you. We'll be right back.
 
-[01:59:59] Unknown Speaker 4:  
-[unclear: place.]
+[01:59:48] Announcer:  
+You're listening to Art Bell: Somewhere in Time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from March 6th, 1997.
+
+[02:02:02] Announcer:  
+You're listening to Art Bell: Somewhere in Time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from March 6th, 1997.
 
 [02:02:11] Art Bell:  
 And somehow, when Ed is here, this one always seems right on the money, if you know what I mean. Just kind of works, huh? Back now to Major Ed Dames. Major Dames, still here. Still there. Good. Here they come. First time caller line, you're on the air with Major Ed Dames. Good morning.

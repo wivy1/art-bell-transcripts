@@ -939,7 +939,7 @@ And so, I agree. I think Christians need to be taking a stand for Jesus Christ, 
 That's it. All right, Don. Hold on. We're at the bottom of the hour. We'll be right back to you. Don McAlvany is my guest. There will be more.
 
 [01:48:17] Ross Mitchell:  
-From the Kingdom of  - you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:48:25] Art Bell:  
 Good morning. My guest is Don McAlvany. He'll be back in just a moment. And I've got somebody that takes him on in a fax, and we'll get his response to that.

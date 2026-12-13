@@ -1591,8 +1591,8 @@ Yes.
 [01:32:02] Caller 26:  
 And I basically said, hypothetically speaking, if I trapped one of these things, would you guys be the ones interested in it? And what he said, well, yeah. As a matter of fact, that's we would probably come ask any questions undoubtedly.
 
-[01:32:16] Unknown Speaker 10:  
-[unclear: Really,]
+[01:32:16] Art Bell:  
+Really?
 
 [01:32:16] Caller 26:  
 And I went on with my story and I basically told him about the report out of San Antonio and obviously he was stupefied, hadn't heard anything about it, which is you know to be left up to your own judgment I guess.
@@ -2591,25 +2591,22 @@ Take care. There, you know, you've got to understand my sense of humor, and obvi
 Good morning.
 
 [02:03:58] Caller 41:  
-I'm not sure if I'm talking to Harder if I'm talking to this clone, but if it is a clone, you're doing an awfully good job of imitating me.
+I'm not sure if I'm talking to Art or if I'm talking to his clone, but if it is a clone, you're doing an awfully good job of imitating me.
 
 [02:04:04] Art Bell:  
 Well, that then underscores the success of cloning in America already.
 
 [02:04:10] Caller 41:  
-Right, right. Hey, I heard that report about you being a member of all those organizations, and on the last call, you just said, " He said it's morning." I guess some people just don't recognize sarcasm.
+Right, right. Hey, I heard that report about you being a member of all those organizations, and like the last caller just said, he said it for me, I guess. Some people just don't recognize sarcasm.
 
 [02:04:23] Art Bell:  
 Well, they're just not
 
-[02:04:24] Unknown Speaker 19:  
-[unclear: here,]
-
 [02:04:24] Caller 41:  
-Then they'll understand the sense of humor. That's right.
+[unclear] here, then they'll understand the sense of humor.
 
 [02:04:27] Art Bell:  
-And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
+That, that's right. And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
 
 [02:04:40] Caller 41:  
 Hey, I got a newsflash for you. Yeah, what? We have a chupacabra. My daughter has a pet chupacabra.

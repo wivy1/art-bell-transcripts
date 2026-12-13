@@ -664,10 +664,13 @@ Okay.
 Okay. It's like my book. Let me speak. The if you go to `hogueprophecy.com` in two thousand seven March, I described who would be president and how the two people that would run and how one would lose it, Hillary, if she didn't deal with her Iraq war stance and Barack Obama would use that to come to power too soon, and he would be not ready for the job and says his destiny would be president in twenty twelve. Now I've been saying, documented on the thing that I have a very strong feeling that you will see Hillary try again. Although I think that's waning, I do think Jeb Bush has got a greater chance, and I do think it will be a Republican in the next period. I'm just not clear yet. You know, it's like I understand the bias you have; it, everybody has. It's like push a button and give me a prediction. If I were doing this, I could do that for you.
 
 [02:07:08] Art Bell:  
-Well, I like predictions. Everybody doesn't. You know, one thing about Ed Dames, even though he's wrong, wrong, wrong, a lot, lot, lot, he sticks his neck out and he makes the predictions. I guess.
+Well, I like predictions. Everybody doesn't. You know, one thing about Ed Dames, even though he's wrong, wrong, wrong, a lot, lot, lot, he sticks his neck out and he makes the predictions. I guess if you could be-
 
 [02:07:19] John Hogue:  
 Well, so do I.
+
+[02:07:21] Art Bell:  
+If you could be-
 
 [02:07:21] John Hogue:  
 So do I, and I even documented.

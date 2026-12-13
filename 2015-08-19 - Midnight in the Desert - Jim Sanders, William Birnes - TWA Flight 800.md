@@ -209,7 +209,7 @@ All right, hold on, guys, hold on. We're out of break.
 Dark matter news. I'm Leo Ashcraft. Deadly Portuguese man-of-war jellyfish with tentacles as long as five London buses. People have been reporting these sightings all around the English coastline, prompting fears of invasion among conservationists. Normally living far from land in the ocean, experts from the Marine Conservation Society say the society's survey team has received many reports of them near the shoreline this year. The venomous jellyfish, which can reach 160 feet in length can be deadly. Even with their massive size, swimmers and surfers are not always able to spot them before they are stung, and a single touch from these massive monsters can be deadly. Last month, there were 30 reports from locals in the southern English counties of Devon and Cornwall. Experts are saying the data suggests that a significant recent rise in the numbers of some jellyfish species in the UK seas is underway. But why is this happening? Some suggest global warming is to blame. Researchers so far have been baffled. In 2013, there were 1,000 reports involving hundreds of thousands of jellyfish in England. Last year, the number of reports increased again to over 1,400, and by July this year, the survey had already recorded over 1,000 reports. August is usually a peak month for jellyfish sightings, and so 2015 looks to be another record breaker. The creature's venomous tentacles can deliver a painful sting, similar to a cut with a knife, with rash-like symptoms developing immediately. The Marine Conservation Society said the rise in the number of jellyfish around the British coast can be no longer ignored. A rare fire rainbow appeared in the sky over South Carolina on Sunday evening. Social media eagerly shared images of the fire rainbow, which appeared in wispy clouds over the Isle of Palms, South Carolina. Some people on Twitter said the rainbow looked like angels' wings, while others likened it to a whale tail. For a fire rainbow to appear, the sun must be at an altitude of at least 58 degrees above the horizon in order to produce the rainbow colors. The sun's rays must enter the ice crystals at a precise angle to give the prism effect of the color spectrum. Fire rainbows are neither fire nor rainbows, but are so called because of their brilliant pastel colors and flame-like appearance. A circumhorizontal arc is an optical phenomenon, an ice halo formed by the refraction of the sun or moonlight in plate-shaped ice crystals suspended in the atmosphere. These are typically found in cirrus or cirrostratus clouds. In its full form, the arc has the appearance of a large, brightly spectrum-colored band running parallel to the horizon, located below the sun or moon. Dark matter news. A creepy doll, known as the camera shy doll, was previously in one of the most haunted houses in the world, the home of wealthy Captain Jack Geiger and his twelve children, located in Key West, Florida, a number of spooky sightings and weird sensations have been witnessed in this house. But no stories are more terrifying than that of the camera shy doll that lived there. When a cholera epidemic was sweeping town, many sick children were brought to the nursery, where they would spend their last days in this room, hidden away from the fearful residents. The house was opened as a museum in 1960, and that's when this doll was placed in a toy box. Ghost hunters and passerbys have witnessed ghostly children laughing, crying, and playing in the nursery. The captain himself has been seen walking with his daughter Hannah in the gardens. The doll is said to have belonged to Hannah, whose strange, eerie portrait still hangs in the house. The doll is said to have walked out of the house on its own. The museum manager was constantly being called to investigate alarms being tripped by movement in the house. The activity would always be from the doll's room. Security frequently reported seeing something in the window, but when they went to investigate, there was never anyone there. Whenever visitors tried to take photos of the strange-looking doll, they all experienced problems with their cameras. The house is said to be one of the most haunted in the world. I'm Leo Ashcraft for Dark Matter News.
 
 [00:28:16] Art Bell:  
-Well, okay, my guests, Bill Birnes, Jim Sanders. Subject TWA eight hundred seven forty seven jumbo jet two hundred and thirty total passengers, crew on board. After eight o'clock at night, leaving New York about an hour late, headed for Paris. Then we've got the military out in what is described as W one o five, with all kinds of aegis stuff, submarines, destroyers, that kind of thing. We've got drones that are in the air, presumably to do some sort of test with all the W one o five stuff. And we've got this jumbo jet leaving New York about an hour late, and leveling out way below what would ultimately be cruising altitude. Then we seem to have a missile.I think that all of you, before commenting, should go up and look at this video. No question about it. It is a missile, and it's going up, not down. It's a missile. The question is, whose missile is it? Well, gentlemen, welcome back. One shot in the dark here. If this had been somebody else's missile, as in any foreign power anywhere, we would have been all over it immediately, right?
+Well, okay, my guests, Bill Birnes, Jim Sanders. Subject TWA eight hundred seven forty seven jumbo jet two hundred and thirty total passengers, crew on board. After eight o'clock at night, leaving New York about an hour late, headed for Paris. Then we've got the military out in what is described as W one o five, with all kinds of aegis stuff, submarines, destroyers, that kind of thing. We've got drones that are in the air, presumably to do some sort of test with all the W one o five stuff. And we've got this jumbo jet leaving New York about an hour late, and leveling out way below what would ultimately be cruising altitude. Then we seem to have a missile. I think that all of you, before commenting, should go up and look at this video. No question about it. It is a missile, and it's going up, not down. It's a missile. The question is, whose missile is it? Well, gentlemen, welcome back. One shot in the dark here. If this had been somebody else's missile, as in any foreign power anywhere, we would have been all over it immediately, right?
 
 [00:29:53] Jim Sanders:  
 Absolutely correct. Yeah, one thing you have to remember: that is not a little tiny contrail of a shoulder-fired missile that so manpads is what they're called. That's out as soon as the FBI saw that they knew beyond any doubt this was a big stomping missile, and it ends up this is the backstop missile, the second missile that was fired to take out the first missile that was going awry, and we don't know exactly what went wrong. But the test in the test that missile had was supposed to intercept something when there was civilian traffic around, and was supposed to the drone was supposed to come out of a landmass, which it did. We got photos of it over the landmass, and for some reason it locked on to the wrong target, and so this big missile that you see in the video is the backstop missile, the second missile that did all the damage on the front and left front side of the seven forty seven.
@@ -476,7 +476,7 @@ Okay, there is a pix. You know, it pixelizes. Those are yeah pixelized squares. 
 We went to the stills that we lifted off of.
 
 [00:55:20] Art Bell:  
-Well, that's right. It doesn't take anything away from it. You can still clearly see what's going on. I just was curious because this is a gotcha video.It's
+Well, that's right. It doesn't take anything away from it. You can still clearly see what's going on. I just was curious because this is a gotcha video. It's
 
 [00:55:30] Jim Sanders:  
 Gotcha video, so right and there is I can of course I couldn't back in 1997 I couldn't figure out what the government was going to say on the red residue and they obviously couldn't either because it took them about 72 hours before they go well we can't lose it we don't have anything better you know and they ran with it my belief is they were softening up the dominant media to take that line of nonsense but that's just me
@@ -890,7 +890,7 @@ Hello.
 The one comment I've got is that the lesson the government has not learned yet is that no matter who the president is, Republican or Democrat, if they would just tell us the truth, it was a computer error. There was a mistake made. The American people would have made a fuss over it, but they would have realized mistakes happen. Let's not make the mistake again, and that would have been the end of it. Instead, the government covers it up.
 
 [01:31:43] Art Bell:  
-Well, right, right, but it wouldn't have been quite that easy, and they wouldn't been quite that forgiving, frankly. But he's right; it could have been over long ago. You know, there could have been compensation to the victims, all the rest of it, and it could have been over long ago, very quickly, outside the country somewhere. I think it's Mark. Mark, going once,Going twice, Mark. You're not there, huh? Okay. Goodbye. Well, dispense of Mark, and we'll go to somebody on Skype very quickly. Hello. Hello on Skype. No. Somebody named Sushi Dog on Skype. Going once, going twice, going three times. Gone. How about on the phone, Roswell line? You're on. Hold on. Let's correct that and say Illinois. I'm sorry, you're on the air. Hello, Illinois. Going once. This is a lot in a row. Going twice. Go on to Bakersfield. Hello.
+Well, right, right, but it wouldn't have been quite that easy, and they wouldn't been quite that forgiving, frankly. But he's right; it could have been over long ago. You know, there could have been compensation to the victims, all the rest of it, and it could have been over long ago, very quickly, outside the country somewhere. I think it's Mark. Mark, going once, Going twice, Mark. You're not there, huh? Okay. Goodbye. Well, dispense of Mark, and we'll go to somebody on Skype very quickly. Hello. Hello on Skype. No. Somebody named Sushi Dog on Skype. Going once, going twice, going three times. Gone. How about on the phone, Roswell line? You're on. Hold on. Let's correct that and say Illinois. I'm sorry, you're on the air. Hello, Illinois. Going once. This is a lot in a row. Going twice. Go on to Bakersfield. Hello.
 
 [01:33:08] Caller 8:  
 Hello, Art. Good to hear your voice again.
@@ -1144,25 +1144,25 @@ This is a story. This is a story. This is a story that Nick Pope once told me wh
 [01:49:04] Art Bell:  
 Well, that's kind of like on the street. Let me just give you a warning. I'm not going to actually write this up because actually I've got lunch coming up real soon. All right, gentlemen, hold on. We'll be right back. All right, gentlemen, we're back, and we're going to go to somebody in Phoenix, Arizona. Hello.
 
-[01:49:22] Caller 15 (Colin):  
+[01:49:22] Caller 15:  
 Hi, Art. Long first-time caller, long-time listener.
 
 [01:49:26] Art Bell:  
 Thank you. Both counts.
 
-[01:49:28] Caller 15 (Colin):  
+[01:49:28] Caller 15:  
 It's so good to hear you're back. Got a question for your guest.
 
 [01:49:33] Art Bell:  
 Sure.
 
-[01:49:33] Caller 15 (Colin):  
+[01:49:33] Caller 15:  
 In this video, I just got done watching this video. Has anybody ever noticed the beginning is the end, and the end is the beginning? So if you look at the end, you start seeing blue sky, some sunlight, simple stuff. But at the end, it starts getting really dark and hazy.
 
 [01:49:52] Jim Sanders:  
 That's just part of the when they're scanning left and right. What you're getting is kind of a synopsis of what you're going to see. It's almost 20 minutes long. It is incredibly boring. It's and you get most of the way through before the good stuff starts to happen. So the studio in Las Vegas said, well, it would be kind of nice if you could kind of give them what would be a summary of what you're going to see. That's what you're seeing. They're not. You're not seeing the whole video. You're not seeing our original version of it. That's what you're seeing to show you without having to wait through 20 minutes of the worst photography or camera work in the history of the world.
 
-[01:50:32] Caller 15 (Colin):  
+[01:50:32] Caller 15:  
 Sometimes that 20 minutes does make a big difference.
 
 [01:50:35] Jim Sanders:  
@@ -1171,7 +1171,7 @@ Well, the 20 minutes is for the media if they decide they want to get involved i
 [01:50:56] William Birnes:  
 What the videographer was doing. What the videographer was doing was this was right about at sunset, and he's panning from the moon, which is gorgeous, all the way to the setting sun on the other side of the horizon. And he's swinging the camera back and forth, and there's nothing really going on. He'll focus on some lights. He'll he will do a digital close up, and so everything gets defocused because he's focusing on some lamppost somewhere. So it looks like the sun is just coming up into the lens. Then he unfocuses again, and so that's what's going on. Some
 
-[01:51:35] Caller 15 (Colin):  
+[01:51:35] Caller 15:  
 Digitals, some digitals will enhance the light, even if there's a little bit of sun left still out there. Absolutely, light, and you're absolutely right. That sun. But when you start really looking at the end of that video, you start seeing like a sundog in the center.
 
 [01:51:55] William Birnes:  
@@ -1180,19 +1180,19 @@ What you look well, I've seen the whole video, all the twenty minutes of it, as 
 [01:52:24] Jim Sanders:  
 This is a CD-ROM from 1996, too. You got to remember this. This wasn't a professional camera. It wasn't a professional cameraman. It was amateur work and an old technology. That again, whether it was the original or number eleven that they had copied, that I got a copy of. It's the original to us that you're seeing something that the outfit here in Las Vegas thought and I thought was a good idea to get something that kind of shows a summary of what the
 
-[01:52:54] Caller 15 (Colin):  
+[01:52:54] Caller 15:  
 It just kind of looked funny because when you're watching that video, like I said, it looks like the end is the beginning because still you have the blue skies, you still have all that, and the end, the beginning on from the video is the end.
 
 [01:53:10] William Birnes:  
 You're
 
-[01:53:10] Caller 15 (Colin):  
+[01:53:10] Caller 15:  
 Right. That's because he's panning the camera back and forth. Yeah, that's because he's panning the camera. Yeah, because I know it's also been cut so many times, and that's where I thought is kind of funny to actually show that.
 
 [01:53:25] William Birnes:  
 Well, well,
 
-[01:53:25] Caller 15 (Colin):  
+[01:53:25] Caller 15:  
 That's why it looks that way.
 
 [01:53:26] William Birnes:  
@@ -1201,7 +1201,7 @@ Because on the one horizon, it's black; on the other horizon, you see the sun se
 [01:53:31] Jim Sanders:  
 Yeah, right.
 
-[01:53:32] Caller 15 (Colin):  
+[01:53:32] Caller 15:  
 Yeah, and that's where I thought, like I said, that was kind of funny to see it like that set up. Usually, just go, okay, this is the beginning, so let's show the beginning to the end. Instead, go on from the end to the beginning.
 
 [01:53:46] William Birnes:  
@@ -1210,11 +1210,17 @@ Right.
 [01:53:48] Jim Sanders:  
 Right, and on the counter that's on the film, that is not a second. You know, one second, two seconds, three seconds. The video people pointed that out early on, and we didn't go into the detail. We're not going to worry about it till somebody wants to analyze it. That's you know the proper type of people, you know media people to analyze it. We'll figure out what fraction of a second each of those counts is.
 
-[01:54:12] Caller 15 (Colin):  
-Well, if they're listening, our bell arrow buddy's going to analyze
+[01:54:12] Caller 15:  
+Well, if they're listening to Art Bell, everybody's gonna analyze it.
 
 [01:54:16] Art Bell:  
-It. Yeah, they'll analyze it to death. That's right. All right. Thank you very much, Colin. Right, take care. People say, " Are you okay? You sound irritated." I'm not irritated. I just want people to stay in the same universe with us. That's all. If you have a question, you know, nine eleven's a lot later. If you have another question about CERN, that's like another universe, and I'm happy to talk about it, but not at moment. Let's see. You're on the air from somewhere. I have no idea where this is. Hello.
+Yeah, they'll analyze it to death. That's right. All right. All right. Thank you very much, caller.
+
+[01:54:22] Caller 15:  
+Thank you.
+
+[01:54:23] Art Bell:  
+Right, take care. People say, " Are you okay? You sound irritated." I'm not irritated. I just want people to stay in the same universe with us. That's all. If you have a question, you know, nine eleven's a lot later. If you have another question about CERN, that's like another universe, and I'm happy to talk about it, but not at moment. Let's see. You're on the air from somewhere. I have no idea where this is. Hello.
 
 [01:54:53] Caller 16 (Sushi Dog):  
 Hi, Art. This is Sushi Dog from Sacramento, California.

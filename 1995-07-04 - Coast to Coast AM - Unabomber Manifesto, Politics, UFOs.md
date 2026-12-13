@@ -1530,7 +1530,7 @@ But there was one picture I found that I just fell in love with. It's of my dad,
 So that photograph is now on the bulletin board. It is sort of a teaser for some of the ones that are going to be in the book. This is really cool. I think it's cool. So if you want to download a photograph of my dad at Guadalcanal, all you've got to do is dial up the bulletin board, and the name of the file is Dad, D-A-D-M, Dad M. That to me just meant Dad Marines. Dot G-I-F, Dad M. Dot G-I-F. It now is on the bulletin board, and I'd love to get your opinion when you get the photograph. First time caller line, you're on the air.
 
 [02:33:23] Caller 22 (Barb):  
-Hi, this is Barb [unclear: and Feeny].
+Art, this is Barb in Phoenix.
 
 [02:33:25] Art Bell:  
 How you doing?
@@ -1725,7 +1725,7 @@ And also, I wanted to say one thing about the O.J. Simpson case. I feel that no 
 Well, do you think his? Let's try it this way. Are his chances improved by going on the stand, or do you think when Marcia Clark gets hold of him in cross-examination, she'll shred him?
 
 [02:37:55] Caller 24 (Chris):  
-I think she'll shred him because I, my, me, myself, personally, I feel he's guilty. Guilty [unclear: is] sin.
+I think she'll shred him because I, my, me, myself, personally, I feel he's guilty. Guilty as sin.
 
 [02:38:01] Art Bell:  
 Yeah, that makes two of us.

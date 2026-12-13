@@ -1045,10 +1045,10 @@ All right, let's keep moving. Time is short. East of the Rockies, you're on the 
 Good morning, Art and Larry.
 
 [01:10:31] Art Bell:  
-Good
+Hi.
 
-[01:10:31] Unknown Speaker 4:  
-Morning.
+[01:10:31] Larry Wilson:  
+Good morning.
 
 [01:10:32] Caller 7:  
 Hey, I was just wondering how this would fit in with Larry's philosophy here. I have a thing here that talks about the seven tribulations that would occur during the final seven weeks of time, and it begins with the Battle of Jerusalem and ends with the Battle of Armageddon. And in between, in some order, not necessarily this one, there would be the tribulations of blistering heat, destruction of ships, the water made bitter, the sun and moon smitten.
@@ -1435,7 +1435,7 @@ Seems seems like we you know, we put ourselves into, you know, worrying so much 
 Well, then, then go ahead, sir. And say something else.
 
 [01:56:08] Caller 13:  
-Well, that's what I meant. Is that in the, you know, it's the.Yes, the quickening, you know. The
+Well, that's what I meant. Is that in the, you know, it's the. Yes, the quickening, you know. The
 
 [01:56:16] Art Bell:  
 Well, now now here you go.
@@ -1519,10 +1519,10 @@ It does. It does.
 Well, whatever does it for you, sir. Thank you very much for the call. You know, if you've been around for a while in politics, you know what conventions are like. And it is either going to be-I think it's going to be Bob Dole. But now you want to be depressed again. Survey says that Colin Powell could beat Bill Clinton by a much bigger margin than could Bob Dole, who is, by the way, in a statistical tie with Colin Powell for the nomination. Colin Powell would beat Bill Clinton right now, 48 to 33 percent. Imagine that. And if you really want something to worry about, check this out. Over 70 percent of the American people say they don't really know very much about Colin Powell, but they're ready to make him president. We are doomed. Doomed. I tell you, I'll be in a better mood tomorrow. West of the Rockies, you're on the air. Hi.
 
 [02:05:54] Caller 15:  
-Yeah, this is Eagle River,
+Yeah, this is Eagle River, Art.
 
 [02:05:56] Art Bell:  
-Right? Eagle River, Alaska.
+Eagle River, Alaska!
 
 [02:05:58] Caller 15:  
 The river of eagles.

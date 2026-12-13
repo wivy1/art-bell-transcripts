@@ -322,10 +322,10 @@ Our best evidence is that the material originally went to Wright-Patterson Air F
 Well, as you know, I- maybe you don't know. I'm literally almost at Dreamland, not quite at Dreamland. It's just over the hill from me here, and we see a lot of things flying in the skies and for a long time there were very persistent reports, even some eyewitness testimony, of there being discs at an area called S-4, which is a very- just a sort of an adjacent area to Dreamland. Could it have been those?
 
 [00:29:33] Kevin Randle:  
-What- the one thing we have to keep in, keep in mind is that area referring to, of course, is also an area where there's a lot of legitimate experimental aircraft [unclear: that's right tested].
+What- the one thing we have to keep in, keep in mind is that area referring to, of course, is also an area where there's a lot of legitimate experimental aircraft being tested.
 
-[00:29:44] Art Bell:  
-That's right.
+[00:29:43] Art Bell:  
+That's right. That's right.
 
 [00:29:45] Kevin Randle:  
 So, so the sightings might be of nothing more sinister than our own experimentation. Well, there might be something else going on there as well.
@@ -466,7 +466,7 @@ It kind of depends on their persuasion and what they're looking for. But what we
 
 We're in a search for the proper evidence for the scientific community. I don't think we've come up with the evidence the scientific community can take into the laboratory and analyze. But we found the kind of evidence that endorses this sort of of an investigation. So that's kind of where we are.
 
-We've had, we've had colleagues, colleagues [unclear: with the scientific then] take a look at the information. They have suggested ways that we could have improved the work. One of the complaints was the footnotes didn't contain enough data about the- how the interviews were conducted and whether or not they were on audio or videotape. And almost all the interviews we conducted are on either, either or- audio or videotape. So it's not just necessarily you have to take our interpretation of what somebody said to us in a private conversation.
+We've had, we've had colleagues, scien- colleagues with a scientific bent take a look at the information. They have suggested ways that we could have improved the work. One of the complaints was the footnotes didn't contain enough data about the- how the interviews were conducted and whether or not they were on audio or videotape. And almost all the interviews we conducted are on either, either or- audio or videotape. So it's not just necessarily you have to take our interpretation of what somebody said to us in a private conversation.
 
 [00:41:12] Art Bell:  
 Do you have any plans to include those interviews in an audio tape presentation or in a videotape presentation?
@@ -702,7 +702,7 @@ Oh, Art, another good show. This is Dan from the University District, Seattle.
 Yes, Dan.
 
 [00:56:48] Caller 4 (Dan):  
-I have a - one question I had [unclear: was up now]. Did they recover - was one of the aliens alive, and did they have him, kept him alive for a number of years? Is that correct?
+I have a - one question I had was, uh, now, did they recover - was one of the aliens alive, and did they have him, kept him alive for a number of years? Is that correct?
 
 [00:57:00] Kevin Randle:  
 We have heard that information. We have no firsthand corroboration for it. There are a number of secondhand witnesses. Frankie Rowe, for example, whose father was a firefighter in Roswell in 1947, said that her father said one was alive and that they put it, they drove it out of, off the impact site into the base hospital. But I have to stress, we have no firsthand corroboration for that.
@@ -1377,7 +1377,7 @@ Gurgle, gurgle. So there it is. That's Reuters news from London. The, the - it s
 An awful lot to talk about this morning. Before the bottom of the hour, just let's try one call. Wild card line, you're on the air. Good morning.
 
 [01:43:51] Caller 19 (Charlie):  
-Yeah, this is Charlie Libro in California.
+Yeah, this is Charlie Liberal in California.
 
 [01:43:54] Art Bell:  
 Hallelujah.
@@ -2032,7 +2032,7 @@ Say, isn't this fairness doctrine the censorship part?
 It would depend how it's applied. It could turn out to be that. Yes.
 
 [02:18:17] Caller 26:  
-You know, aren't these the same folks on the left that [unclear: decry since] you know, you know, the mention of censorship? You know, they're you know they're appalled at the thought.
+You know, aren't these the same folks on the left that decry cens- you know, you know, the mention of censorship? You know, they're you know they're appalled at the thought.
 
 [02:18:26] Art Bell:  
 Well, by God, they want their right to burn an American flag. You know, that's a- that's your right. Take our flag and burn that sucker, and that's, that's a freedom, that's a freedom of expression of speech.
@@ -2139,7 +2139,7 @@ Congressman. And I think that that I'm sorry, I'm losing my my track here, but I
 All right, how did you read the president's comments yesterday?
 
 [02:23:01] Caller 27 (Nathan):  
-I have to admit, I didn't exactly follow them. I saw the headline that says Clinton lashes out at [unclear: O. Falwell] and Limbaugh.
+I have to admit, I didn't exactly follow them. I saw the headline that says Clinton lashes out at uh, Falwell and Limbaugh.
 
 [02:23:11] Art Bell:  
 Yeah, he actually-
@@ -2168,7 +2168,7 @@ Hello, Mr. Bell.
 Hello.
 
 [02:25:11] Caller 28 (Bob):  
-This is Bob [unclear: Radio off] in Tacoma, Washington.
+This is Bo- Bob, radio off, in Tacoma, Washington.
 
 [02:25:14] Art Bell:  
 Yes.
@@ -2233,7 +2233,7 @@ I love politics. I have a rounded view, but when it comes to my faith, I'm very 
 And I, I just don't understand the mentality the mentality of somebody that will say, "Bible thumper." What do they mean by that?
 
 [02:27:50] Art Bell:  
-Jerry Falwell, [unclear: Leonard], people who are vocal about their faith, and they are as extreme on one side as some of the faith are on the other. That's the way I view it.
+Jerry Falwell, Leonard, people who are vocal about their faith, and they are as extreme on one side as some of the faith are on the other. That's the way I view it.
 
 Look, this is America, damn it. People have a right to say what they want. I'm not a Bible thumper, but I would sure get out and fight to protect the Bible thumpers. You know, if somebody tried to shut them down.
 

@@ -1860,7 +1860,7 @@ I'm calling from Jamesville, Wisconsin.
 All right.
 
 [01:58:31] Caller 6:  
-I've been listening about an hour and a half to your show, and kind of got the impression that the guy, Professor Brown, felt that the remaining rolls of film were probably junk and weren't worth wasting his time on. And then the other thing is, if they find this astronomer was [unclear: a asskick], they won't know that he'd done it because he hasn't given up his name publicly.
+I've been listening about an hour and a half to your show, and kind of got the impression that the guy, Professor Brown, felt that the remaining rolls of film were probably junk and weren't worth wasting his time on. And then the other thing is, if they find this astronomer with his ass kicked, they won't know that he'd done it because he hasn't given up his name publicly.
 
 [01:58:53] Whitley Strieber:  
 Well, yeah, but he has said that he had he had six good prints off of that roll of film, and that means there are at least six negatives and six prints that could go to Hawaii

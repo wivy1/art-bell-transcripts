@@ -185,11 +185,8 @@ Okay.
 [00:19:37] Art Bell:  
 And so stay right there. Doctor Richard Boylan is my guest. Close Extraterrestrial Encounters, his book. More in a moment.
 
-[00:19:47] Unknown Speaker 2:  
-From
-
 [00:20:04] Ross Mitchell:  
-The Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:35] Art Bell:  
 Now again, here I am. Good evening, everybody. I'm Art Bell. My guest is Dr. Richard Boylan.
@@ -580,37 +577,37 @@ Well, I just wanted to, if you'd repeat that Friday night thing about the new mo
 [01:05:25] Art Bell:  
 All right, but not right now, sir. Sorry about that, Doctor Boylan. They seem to have other things going here. On the wild card line, You're on the air with Doctor Boylan. Hello.
 
-[01:05:34] Caller 3 (Mark Palacios):  
-Hello, Eric. This is Mark Palacios. We're listening to you on KQMS
+[01:05:34] Caller 3 (Mark):  
+Hello, Art. This is Mark, Palo Cedro, listening to you on KQMS
 
 [01:05:38] Art Bell:  
 In Redding? Yes.
 
-[01:05:40] Caller 3 (Mark Palacios):  
+[01:05:40] Caller 3 (Mark):  
 1400 in Redding.
 
 [01:05:40] Art Bell:  
 Yes, sir.
 
-[01:05:40] Caller 3 (Mark Palacios):  
+[01:05:40] Caller 3 (Mark):  
 A question for- is it Doctor Boylan?
 
 [01:05:42] Art Bell:  
 Yes.
 
-[01:05:44] Caller 3 (Mark Palacios):  
+[01:05:44] Caller 3 (Mark):  
 Well, I noticed that you talked about some of your patients being in the- or clients being in the Grass Valley area. Well, taking a ride up there, I've had one of-
 
 [01:06:00] Richard Boylan:  
 I don't want to indicate that most of the people I've talked to on this topic have been therapy patients. Most of them have come in under my research project, which is a side effort to report their experiences and let me become more familiar with their story.
 
-[01:06:17] Caller 3 (Mark Palacios):  
+[01:06:17] Caller 3 (Mark):  
 Well, I guess the point I'm coming to is that you said there's been a lot of sightings in the Sacramento area.
 
 [01:06:22] Richard Boylan:  
 Yeah.
 
-[01:06:22] Caller 3 (Mark Palacios):  
+[01:06:22] Caller 3 (Mark):  
 And, of course, last year and the year before, there were a lot of sightings in the Clear Lake area, and prior to that, off Point Arena. I find it interesting that that all these sightings seem to sort of, well, centrally located to a lot of those sightings, or at least along the same latitude as Beale Air Force Base, where there has also been an awful lot of activity.
 
 Yeah, I've personally seen vehicles that were glowing spherical-type craft coming out of that general area within the past four months.
@@ -618,25 +615,25 @@ Yeah, I've personally seen vehicles that were glowing spherical-type craft comin
 [01:06:55] Richard Boylan:  
 No, you thought that at night?
 
-[01:06:57] Caller 3 (Mark Palacios):  
+[01:06:57] Caller 3 (Mark):  
 Yes. Usually right around quarter of eleven.
 
 [01:07:00] Richard Boylan:  
 And night. What about their, their glow or their illumination struck you as different than general military aircraft?
 
-[01:07:07] Caller 3 (Mark Palacios):  
+[01:07:07] Caller 3 (Mark):  
 Well, it was almost like an incandescent bulb floating in the sky, rather than a set of landing lights. And this was fairly large things that appeared to be about 50 feet in diameter.
 
 [01:07:17] Richard Boylan:  
 Now you're talking about light fairly uniformly all the way around the outside skin of this vehicle?
 
-[01:07:23] Caller 3 (Mark Palacios):  
+[01:07:23] Caller 3 (Mark):  
 Yes, as though the entire skin was lit up.
 
 [01:07:25] Richard Boylan:  
 Yeah, or plasma field just right off the skin.
 
-[01:07:27] Caller 3 (Mark Palacios):  
+[01:07:27] Caller 3 (Mark):  
 Yeah.
 
 [01:07:28] Richard Boylan:  

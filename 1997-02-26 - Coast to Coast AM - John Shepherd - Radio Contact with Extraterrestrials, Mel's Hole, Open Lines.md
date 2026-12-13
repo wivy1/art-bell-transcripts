@@ -1810,7 +1810,7 @@ That's correct. Yeah, that's my opinion at least.
 All right, good enough. I I appreciate your opinion, and you could be correct. But wouldn't it be sad and lonely to look at all those stars with all those planets and imagine the only place that life, intelligent life, has evolved would be here? That would be pretty sad, wouldn't it? First time caller line, you're on the air. Hi.
 
 [02:35:52] Caller 24 (Dan):  
-Hi, this is Dan [unclear].
+Hi, Art. This is Dan from Denver.
 
 [02:35:53] Art Bell:  
 Ah, yes, sir.
@@ -1846,7 +1846,7 @@ That's about it. Oh, on the on the BayGen radio. Yeah, I've had one of those for
 I know it's a wonderful radio. I appreciate the call, sir. Thank you. There are a lot of odd things that you will hear on short wave that are very hard to explain, and they are various things. Many of them are codes. Some from the government. Some, no doubt, from drug dealers. All kinds of nefarious, strange sources in all corners of the world. That is part of the adventure of shortwave. West of the Rockies, you're on the air. Hi. Oh, we just missed them. Wildcard line, you're on the air. Good morning.
 
 [02:37:41] Caller 25:  
-Hi, Art. [unclear] here.
+Hi, Art. U District here.
 
 [02:37:43] Art Bell:  
 Hello.
@@ -1996,7 +1996,10 @@ Well, yeah, this is probably actually this is probably ten years ago, and I reme
 Thank you very much.
 
 [02:43:22] Caller 28:  
-[unclear]
+All right, bye-bye.
+
+[02:43:23] Art Bell:  
+Take care.
 
 [02:43:24] Art Bell:  
 The only thing that I have wondered aloud about, and I will wonder aloud about it again right here, is that our planet absolutely is irradiating and has been for many years now, all kinds of RF energy that would easily escape the ionosphere, FM, television, microwave, all kinds of things that would be by now light years and light years out. And one would imagine that many evolved intelligent civilizations would at least go through a period where they would emit RF energy. Now, we should have, it seems to me, received some kind of signal by now. and we have not. Actually, that's not true. SETI has received signals they cannot account for, but nothing that you would expect to receive, for example, from Earth, several light years out. So, I don't know. It just it seems to me we should have heard. West of the Rockies, you're on the air. Hi.
@@ -2052,8 +2055,11 @@ To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art t
 [02:48:27] Art Bell:  
 Guess what, everybody? It is confirmed. I just spoke to the newsroom at KENS in San Antonio. It's confirmed.
 
-[02:48:36] Unknown Speaker 3:  
-[unclear]
+[02:48:45] Art Bell:  
+Maybe not.
+
+[02:48:50] Art Bell:  
+Wait till you hear this.
 
 [02:48:58] Art Bell:  
 Now I'm going to ask you to do me a favor and not call the KENS television newsroom, but I just did on the advice of a listener because they confirmed it. Here is the first report I got. Hello, Art. This is Derek in San Antonio, and I thought you'd want to know that KENS television has obtained photographs of a chupacabra captured in a trap just south of San Antonio. A rancher took photos of the beast and brought them to us. He claims there were three, one in the trap and two others jumping up and down as they ran when he approached. I will try my best to describe the photos for you. The creature is about as long as a human leg, pasty white, has ridges on its back like a dragon. It has two front legs and two rear legs, and at the end of each, two tiny offshoots that I would not call fingers, but I wouldn't call them paws either, almost claw looking. You can see teeth on the thing which is draped across the ground in an arc. The farmer says some men saw him showing the creature, and took it, saying they would have stuffed, he claims to know where the body is, and we are investigating. I'll be happy to send you a copy of our story if you'd like it, or send you a video of the Polaroid pictures. Contact the ad; he gives me a number. I thought you'd like this information. Well, I read that as I do many things I get. Then I got this, Art. I just got off the phone with someone at the K E N S television station, and she confirmed the story. She said the creature has been taken to Austin, so they have it for further analysis. They have the video, but they cannot yet release it. The phone number for the newsroom is blah blah blah. If you want to call them, and I did during the news break. She confirms it, and that's all I can tell you at this hour. They have a chupacabra. They have a chupacabra, folks, and it is presently on its way to Austin to be tested. So there you are. Now please do not call the KENS television newsroom. Take what I have given you as the definitive information. The poor gal there is going nuts taking calls ever since I read that story, and that's all she would be able to tell you what I just told you. So There you have it. When there are further developments, you know me. I will get them to you. If I can get my hands on this photograph, you know me. It'll be up there for you to see. East of the Rockies, you're on the air. Hi.
@@ -2112,7 +2118,7 @@ Right, my friend. Thank you very much for the call.
 Okay, bye.
 
 [02:54:02] Art Bell:  
-Take care. Another thing is, please do not call my publisher. We have a. I have a big book coming out. I'm almost sorry I even said anything about it ahead of time. I probably should not have because it's generating so much discussion and so many calls to a very, very busy publisher. It is a big book. It's about [unclear] pages now. By the time it's done, and it's going to the printer on Monday. That's how close it is. But you can't get it yet. Although I do have a galley copy. Don't forget, folks. We're auctioning off nights in the uplink room. We call it the esteemed uplink room, adjacent to the room where I'm actually doing the program here. Donations. West of the Rockies, you're on the air. Hello.
+Take care. Another thing is, please do not call my publisher. We have a. I have a big book coming out. I'm almost sorry I even said anything about it ahead of time. I probably should not have because it's generating so much discussion and so many calls to a very, very busy publisher. It is a big book. It's about three hundred and thirty or forty pages now. By the time it's done, and it's going to the printer on Monday. That's how close it is. But you can't get it yet. Although I do have a galley copy. Don't forget, folks. We're auctioning off nights in the uplink room. We call it the esteemed uplink room, adjacent to the room where I'm actually doing the program here. Donations. West of the Rockies, you're on the air. Hello.
 
 [02:55:04] Caller 31:  
 Good morning, Art.
@@ -2124,10 +2130,16 @@ Good morning, sir.
 So they finally got one of the little Dickens, huh?
 
 [02:55:10] Art Bell:  
-It would seem so. Yeah. All right. Who's got it?
+It would seem so. Yeah.
+
+[02:55:12] Caller 31:  
+All right. Who's got it?
+
+[02:55:14] Art Bell:  
+Um.
 
 [02:55:15] Caller 31:  
-[unclear: say?]
+[unclear] say?
 
 [02:55:16] Art Bell:  
 No. Well.

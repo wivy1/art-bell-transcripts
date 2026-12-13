@@ -1012,7 +1012,7 @@ And since the first case of, let's say, Marburg, which is the elder sister of al
 All right, caller. We sure, sure appreciate the call. I don't know. There wasn't really a question there. That was just a real worried customer. And Lindsey, I guess you would say he's justified in being worried.
 
 [01:48:55] Lindsey Williams:  
-Oh, very justified in being worried. And I'm so glad that he mentioned the fact that we're not only facing Ebola. There is a multitude of different things out there that have mutated, and the human race is facing them because of the overuse of antibiotics and how [unclear: we can] the immune systems. AIDS. We heard of it prior to 1982.
+Oh, very justified in being worried. And I'm so glad that he mentioned the fact that we're not only facing Ebola. There is a multitude of different things out there that have mutated, and the human race is facing them because of the overuse of antibiotics and our weakened immune systems. AIDS. We heard of it prior to 1982.
 
 [01:49:17] Art Bell:  
 Would we be better off, Lindsey, never to have developed antibiotics? I mean, arguably, they saved millions and millions of lives, and with infections that, one time, killed you, are now with antibiotics. Those infections are are treatable, and yet you're saying, at the price of saving many individuals, all of us may eventually die, or most of us.

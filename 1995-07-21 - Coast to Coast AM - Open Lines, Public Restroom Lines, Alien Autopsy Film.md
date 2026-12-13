@@ -104,7 +104,7 @@ About the Mexicans getting all kinds of aid from the United States and being abl
 No, but I'm very well familiar with the story.
 
 [00:28:57] Caller 1:  
-[unclear: Let me be ill.]
+Let me be ill.
 
 [00:29:02] Art Bell:  
 Well, that's, ma'am. There's just not news that's been going on for a long time. Sure, they can do all kinds of things. They can cross the border and have their baby, and as long as that baby is born on U.S. soil, and my understanding is that at L.A. County Hospital, about 65% of all live births are to illegal aliens. 65%.
@@ -274,7 +274,10 @@ I wanted to talk about something Mr. Santilli said earlier in the week.
 All right.
 
 [00:39:55] Caller 5 (Steve):  
-He said that he was receiving a little bit of friction from the UFO community for the fact that he wasn't being very altruistic with his tape that he had [unclear: exonerations in line for].
+He said that he was receiving a little bit of friction from the UFO community for the fact that he wasn't being very altruistic with his tape that he had economic means in line for it.
+
+[00:40:02] Art Bell:  
+Yeah, that's right.
 
 [00:40:03] Art Bell:  
 No, that's right. And
@@ -392,7 +395,7 @@ And I was thinking, what the finale to his tirade should be: We ought to make th
 [00:49:07] Art Bell:  
 To, to what degree is the question? Thank you.
 
-And the story is to briefly repeat: these two young thugs, black, walked into a gun store with robbery in their little heads. They ended up doing something they didn't have to do. They took a pipe and beat the guy to death. [unclear: The widow is one of the kids.] Punks was given life in prison because he was over the juvenile age. The other was a juvenile, be held until he's 21. But that's not the story in America anymore because that's commonplace. Punks beat somebody to death. That's commonplace.
+And the story is to briefly repeat: these two young thugs, black, walked into a gun store with robbery in their little heads. They ended up doing something they didn't have to do. They took a pipe and beat the guy to death. The widow is, uh, one of the, uh, kids, punks was given life in prison because he was over the juvenile age. The other was a juvenile, be held until he's 21. But that's not the story in America anymore because that's commonplace. Punks beat somebody to death. That's commonplace.
 
 What is not commonplace is that the surviving widow of this man has decided to sue the families of the children for everything they've done, and she's doing it. And there is a bill that would allow it to be done in California on the governor's desk right now. Even, even going beyond allowing a civil suit, almost mandating that it occur.
 

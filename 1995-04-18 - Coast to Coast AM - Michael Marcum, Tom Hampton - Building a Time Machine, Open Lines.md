@@ -169,10 +169,10 @@ Oh.
 Yeah. So I was- let's see. It's probably about, about, tenth of an amp.
 
 [00:08:45] Art Bell:  
-Tenth of an amp. All right. That's-
+Tenth of an amp. All right. Well-
 
 [00:08:46] Michael Marcum:  
-[unclear: consider a melon in twenty thousand volts. On.]
+Yeah. That's a [unclear: considerable amount] when there's twenty thousand volts behind it.
 
 [00:08:48] Art Bell:  
 Oh yeah, that'd knock you right on your butt.
@@ -274,7 +274,7 @@ Yeah, but yeah, but it's, it's like- and normally those are just wavy lines, str
 Right.
 
 [00:11:59] Michael Marcum:  
-But this one, I had the straight-up-and-down ones. That- they were like, kind of like, [unclear: circuit]. It's like, kind of like circular-shaped in the center.
+But this one, I had the straight-up-and-down ones. That- they were like, kind of like, circu- It's like, kind of like circular-shaped in the center.
 
 [00:12:10] Michael Marcum:  
 Huh. And that was like, I was- it's like, I didn't know what the- at first. I didn't know what it was. I'm not 100% certain now. It's why- it's like that's what I'm working on now, trying to-
@@ -878,7 +878,7 @@ That way, not a whole lot of people are, like-
 I see.
 
 [00:32:34] Michael Marcum:  
-At first, when I hooked this thing up, I thought it was- it's a- it's a 5,000-watt spark. [unclear: I figured be well. See these transformers and fish. I first thought it would be.]
+At first, when I hooked this thing up, I thought it was- it's a- it's a 5,000-watt spark. I figured it'd be, well, that's- See, these transformers ain't as efficient as I first thought they would be.
 
 [00:32:46] Art Bell:  
 Uh-huh.
@@ -2405,7 +2405,7 @@ As an air traffic controller, you know, in the post office, you mentioned it. We
 Yeah.
 
 [01:40:57] Art Bell:  
-And, and shoot, shoot people. Now, that was because [unclear: it said] of the pressure in the post office. And now, wait, let me- let me finish. If there's any place that may have more pressure than a post office, it would be your job.
+And, and shoot, shoot people. Now, that was because, it's said, of the pressure in the post office. And now, wait, let me- let me finish. If there's any place that may have more pressure than a post office, it would be your job.
 
 [01:41:10] Caller 17:  
 Right.
@@ -2414,7 +2414,7 @@ Right.
 And yet, I don't know of any air traffic controllers that have gone bonkers and grabbed a gun. Any thoughts on that?
 
 [01:41:17] Caller 17:  
-No, they haven't. I think it's a lot of the problems in the post office [unclear: related through] the supervision of their employees.
+No, they haven't. I think it's a lot of the problems in the post office are related through the supervision of their employees.
 
 [01:41:24] Art Bell:  
 Ah.
@@ -3056,7 +3056,7 @@ Yes, it certainly is. Talk radio of a different cut. I don't even know what we a
 
 And one comment about particles being faster than light. About five years ago, I recall that an Italian astronomer in Italy, and at the same time in England, an English astronomer, observed the same particle shoot from a distant star, and they made the same measurement. The particle had traveled faster than light. And then this:
 
-Art, a woman should be able to walk down the street safely nude if she so chooses, discounting the reactions of the local police. But I get the feeling that some of the really rabid prosecutors of the sexual harassment cases feel that she should be able to do the same without anyone [unclear: read, hear, men] even looking or taking notice. That is just not realistic. While she should be free from assault, physical and verbal, people are just naturally going to look, maybe even stare. Some might even take vocal notice as opposed to propositioning her.
+Art, a woman should be able to walk down the street safely nude if she so chooses, discounting the reactions of the local police. But I get the feeling that some of the really rabid prosecutors of the sexual harassment cases feel that she should be able to do the same without anyone, read here, men, even looking or taking notice. That is just not realistic. While she should be free from assault, physical and verbal, people are just naturally going to look, maybe even stare. Some might even take vocal notice as opposed to propositioning her.
 
 But I guess it's all the same to a feminazi. Do you think the feminazis would be nearly as offended if they were to be leered at by a lesbian, or if they just knew which ladies they walked by were lesbian and the impure thoughts that were having?" Jim in Tupelo, Mississippi.
 

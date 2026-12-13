@@ -1584,7 +1584,7 @@ Question number two, happening almost at the same day as Election Day, November 
 All right, there they are. The first one is an obviously politically charged question. It might be noted here that though Gore, earlier in his political life, seemed very environmentally friendly, in the campaign, it hasn't been quite the same. And there are a lot of us who feel it won't make a whole lot of difference one way or the other. But he's right about what was said, and George Bush is an oil guy,
 
 [02:41:58] Michio Kaku:  
-[unclear: unlike] me take it really quick. If you look at Al Gore's position, they are very close to Clinton's position, and Clinton, unfortunately, is for the Star Wars program. It took a conservative like Nixon to go to China, and it took a liberal like Clinton to give us Star Wars. Reagan could not push Star Wars on the American public, but Clinton is trying to do it. A Democrat, a Trojan horse, basically trying to give us the Star Wars program.
+Well, let me take it really quick. If you look at Al Gore's position, they are very close to Clinton's position, and Clinton, unfortunately, is for the Star Wars program. It took a conservative like Nixon to go to China, and it took a liberal like Clinton to give us Star Wars. Reagan could not push Star Wars on the American public, but Clinton is trying to do it. A Democrat, a Trojan horse, basically trying to give us the Star Wars program.
 
 [02:42:31] Art Bell:  
 Yes.

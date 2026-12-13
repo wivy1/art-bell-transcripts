@@ -37,7 +37,7 @@ Exactly. What happened to me, Art, was that my first case. I had a gentleman who
 [00:03:37] Michael Newton:  
 He he didn't come to me particularly for past lives at all. Or I think I would have rejected him. He came to simply discuss his other problems, which involved depression and so forth, and during the course of my intake interview, this this pain came up, and that that he had been living with since childhood.
 
-[00:03:55] Unknown Speaker 1:  
+[00:03:55] Art Bell:  
 Right.
 
 [00:03:56] Michael Newton:  
@@ -100,8 +100,8 @@ That is so broad in scope, Art, that I would say not. Let me just say to you tha
 [00:11:43] Art Bell:  
 All right, here's a theory I'd like to try out on you. Frequently, when there is an airplane disaster, eight hundred most recently, or somebody dies in Atlanta because of a pipe bomb or whatever happens,
 
-[00:11:55] Unknown Speaker 1:  
-Yeah,
+[00:11:55] Michael Newton:  
+Yeah.
 
 [00:11:55] Art Bell:  
 I will get from atheists a fax which will quickly say, " What kind of God is it you have? What a cruel, mean, miserable, yes, capricious God that would strike down children and the innocent." Now we come to the the question about karma. Is it in fact fair, looking at it from a deity point of view, or looking at it from a sort of a New Age point of view, that we would be punished in this life, in this conscious life, for some act committed in a previous, at least without hypnotherapeutic therapy, we did some long time ago. It seems so unfair.
@@ -115,11 +115,11 @@ No,
 [00:13:16] Michael Newton:  
 But I just want you to understand that I have worked with a lot of people who've been involved with tragedy in this life and who have died tragic deaths in previous lives. And there's one important point that I've learned: all of them knew in advance when and where they were going to die.
 
-[00:13:33] Unknown Speaker 1:  
-They,
+[00:13:33] Art Bell:  
+Right.
 
-[00:13:34] Michael Newton:  
-When they chose this body, they knew very well how much time they were going to have, and they needed the body for certain things. And maybe the tragedy involved one of those lessons. So the key to understanding human tragedy is that every human being has a life track with free will combined with a karmic path of destiny. Now, and let me just bring up one other aspect, and let's use TWA's 800 flight as an example. One could argue, well, Michael, that's all very well, but what about the the babies on that flight, the children?
+[00:13:33] Michael Newton:  
+They ch- when they chose this body, they knew very well how much time they were going to have, and they needed the body for certain things. And maybe the tragedy involved one of those lessons. So the key to understanding human tragedy is that every human being has a life track with free will combined with a karmic path of destiny. Now, and let me just bring up one other aspect, and let's use TWA's 800 flight as an example. One could argue, well, Michael, that's all very well, but what about the the babies on that flight, the children?
 
 [00:14:06] Art Bell:  
 Yes.
@@ -155,28 +155,22 @@ Well, you know, there is there is a little bit of a variable to that. We have fr
 Yes would they making make an interesting study those people who didn't board the flight
 
 [00:17:28] Michael Newton:  
-Yes
+Yes.
 
 [00:17:29] Art Bell:  
-I
+I w-
 
 [00:17:29] Michael Newton:  
-Would
+They would.
 
 [00:17:30] Art Bell:  
-I would think they
+I would think they certainly would.
 
-[00:17:30] Unknown Speaker 2:  
-Certainly they
+[00:17:30] Michael Newton:  
+They would. And mind you, I have. Let me give you an example that we can put our finger on here. I've had many clients, for example, that were in the death camps during the Holocaust of World War Two
 
-[00:17:31] Art Bell:  
-Would
-
-[00:17:31] Michael Newton:  
-And mind you, I have. Let me give you an example that we can put our finger on here. I've had many clients, for example, that were in the death camps during the Holocaust of World War Two
-
-[00:17:42] Unknown Speaker 1:  
-Yes
+[00:17:42] Art Bell:  
+Yes.
 
 [00:17:42] Michael Newton:  
 An awful lot of people died in in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
@@ -224,19 +218,22 @@ Yes, sir.
 I think the bottom line is this, Art, that you are measured by what you do for others, regardless of your pronouncements or what you do on Sundays or however you conduct your life, either in a spiritual or formally religious way or in any other way. It is your conduct towards others, how you treat others. Are you a kind person? Do you try to help others, or are you someone who is very intolerant and jealous and greedy and so forth? So, truthfully, we are measured by our positive attitudes towards life and other people that go far beyond the institutional structures of our society.
 
 [00:21:56] Art Bell:  
-But if those positive attributes you spoke of come from a deep, deep abiding faith in Catholicism or Buddhism, or it's not going, or anything else, it's not going to matter.
+But if those positive attributes you spoke of come from a deep, deep abiding faith in Catholicism or Buddhism, it's, it's not gonna-
+
+[00:22:04] Michael Newton:  
+Or anything else.
+
+[00:22:05] Art Bell:  
+Or anything else. It's not gonna matter.
 
 [00:22:06] Michael Newton:  
-Absolutely,
+Absolutely.
 
 [00:22:07] Art Bell:  
-I
+That-
 
-[00:22:07] Unknown Speaker 3:  
-Mean
-
-[00:22:08] Michael Newton:  
-The fact that it's not, it's not. It's we are measured by our conduct.
+[00:22:07] Michael Newton:  
+I mean, the, the fact that it's not, it's not. It's- we are measured by our conduct.
 
 [00:22:12] Art Bell:  
 All right, you have taken many, many people back into past lives, regressed them. So it is a fair question for you: What do you know about the nature of death? What does it feel like to die?
@@ -262,7 +259,7 @@ Doctor, there's no question. I interviewed Dannion Brinkley. I'm sure you know h
 [00:24:38] Michael Newton:  
 Well, I I believe it very strongly. I've heard it so many thousands of times from people. I'd like to add something more, though, to to to this particular discussion. What happens to people who are grieving very severely at the moment of death? They're perhaps they're ill prepared. Maybe it was an automobile accident or whatever.
 
-[00:24:59] Unknown Speaker 4:  
+[00:24:59] Art Bell:  
 Yes.
 
 [00:24:59] Michael Newton:  
@@ -356,15 +353,12 @@ Don't. And let me just let's talk just for a little bit here, Art, about the val
 Of course, who are wondering about my methods for learning this information. Now, first of all, people don't dream or hallucinate. They report what they see as literal observations. I mean, it would like it would be like I would be giving someone a shot of scopolamine. They do not tell falsehoods in terms of what they believe. In other words, they may misinterpret what they believe to be the truth, but they believe it to be the truth. Now, people don't dream in chronological order, and there's there's many other checks and balances in terms of hypnosis. But but basically, it's a study of human behavior and how strict you want to take on scientific proof or rules of evidence really depends on your willingness to accept or reject self reports as data. And that's what I'm getting is self reports.
 
 [00:34:14] Art Bell:  
-All right, but if you ask somebody specifically, have you ever lived in another dimension or on another planet? Are you not, in effect, suggesting an avenue of flight of
+All right, but if you ask somebody specifically, have you ever lived in another dimension or on another planet? Are you not, in effect, suggesting an avenue of flight of fancy?
 
 [00:34:24] Michael Newton:  
-Fancy or or biasing the findings?
+Mm-hmm. Or, or biasing the findings, yes.
 
 [00:34:27] Art Bell:  
-Yes.
-
-[00:34:27] Unknown Speaker 5:  
 Yes.
 
 [00:34:27] Michael Newton:  
@@ -388,7 +382,7 @@ Are you not a good subject?
 [00:40:20] Michael Newton:  
 Two things, Art. Those of us that are in the field of hypnosis are notoriously bad subjects because we know too much.
 
-[00:40:27] Unknown Speaker 1:  
+[00:40:27] Art Bell:  
 Yeah.
 
 [00:40:28] Michael Newton:  
@@ -400,8 +394,8 @@ Is there a way short of that regression to take at least a calculated guess at t
 [00:41:13] Michael Newton:  
 You know, I think of myself as a beginner. I there's so many things that I I don't know, and I search for truth constantly. Entire life, I've searched for truth. You know, Art, I'd probably be the worst person to answer that question.
 
-[00:41:29] Unknown Speaker 1:  
-Right.
+[00:41:29] Art Bell:  
+All right.
 
 [00:41:29] Michael Newton:  
 But I, you know, I hope I'm making progress. I like to think of myself as a messenger, a teacher, if you will. And I've been a teacher in my life, and I look upon what I do now as a form of teaching. But you know, I don't know where I am, to be honest with you.
@@ -467,7 +461,7 @@ All right. What about those poor, tortured souls in in this life? And I've met s
 Yes.
 
 [00:46:28] Art Bell:  
-Of what happens?What happens to those souls?
+Of what happens? What happens to those souls?
 
 [00:46:31] Michael Newton:  
 Well, in other words, what is the soul doing during the time that you've got somebody sitting on a floor in an institution and surrounded by padded walls because they may injure themselves?
@@ -490,17 +484,17 @@ Yes.
 [00:46:51] Michael Newton:  
 Souls are not restricted. Now, I'm going to offend a few of your listeners, but this is my research.
 
-[00:46:56] Unknown Speaker 6:  
+[00:46:56] Art Bell:  
 Yes.
 
 [00:46:56] Michael Newton:  
 Souls are not restricted to the human mind under those conditions. They may get out. They may leave. They may visit other souls. Can move around. If there's any consciousness that takes place, they're instantly back. As in the case of a person who's hopelessly mired down in a mental situation, or perhaps has a very severe case of Alzheimer's, whatever whatever kind of scenario we want to set up here. Those souls will stay with the body until the bitter end, but that doesn't mean that they have to sit for 27 years inside a brain that's that's being sustained on life support at at an institution, for example, in the case of a coma or whatever. That soul is able to get out, move around, come back, and so forth.
 
-[00:47:41] Unknown Speaker 1:  
-But
+[00:47:41] Art Bell:  
+Hmm.
 
-[00:47:42] Michael Newton:  
-They are here for the duration. I don't want to take away from the fact that that souls stay with the bodies that they have chosen and have been assigned to them. This is a contract now for the duration. So this theory that we hear about occasionally, you know, of walk-ins, you've probably heard this term. I do not believe that. I simply have not. None of my research has borne out the fact that we voluntarily turn ourselves over to another more advanced soul, for example, to quote, " finish our assignment." I just don't see it.
+[00:47:41] Michael Newton:  
+But they are here for the duration. I don't want to take away from the fact that that souls stay with the bodies that they have chosen and have been assigned to them. This is a contract now for the duration. So this theory that we hear about occasionally, you know, of walk-ins, you've probably heard this term. I do not believe that. I simply have not. None of my research has borne out the fact that we voluntarily turn ourselves over to another more advanced soul, for example, to quote, " finish our assignment." I just don't see it.
 
 [00:48:14] Art Bell:  
 All right, this sort of comes out of nowhere, and I, if I could remember the source, I would quote it. Maybe you have heard something about it, or maybe the rumor exists in your field of research. There have been a number of scientists who have actually measured at the moment of death about a three-ounce reduction in weight. Are you familiar with that story, urban legend, or I don't know what it is?
@@ -520,8 +514,8 @@ Is there a great difference between the process of birth and death, or or do the
 [00:49:33] Michael Newton:  
 The process of birth is far more shocking to the soul than death, and let me explain why. You have a soul who comes into the mother's womb and has a chance to contemplate the next life to come. Now, as long as we're going to address this question, let's set up some parameters here. My my, oftentimes my audiences ask me, when does the soul join the human body before birth? And without getting into this, you know, pro life, pro choice thing, I just tell them that I've never had a client join a soul under three months. Most of them come in around six months when they've got a brain to work with. But in any case, they have the months, however many there may be, depending on the proclivity of the soul to join a body at a certain time, some wait till just almost before birth before joining. But the point is that when they come into this life, imagine, if you will, being in a hospital room. Suddenly you have bright lights, pulling and pulling the child out of its mother, all the slapping around and and and tying of the cord. I mean, it's a shock to come into life, as opposed to most of us who die of old age, or if we've got a severe illness, if we're mercifully going into a coma before we die. It is more gentle to die than it is to be born. Also, think of this, Art, if you will: at the time of birth, suddenly a soul is is on the track and running. I mean, he's now he he or she is in a physical body. They've got their whole life in front of them.
 
-[00:51:11] Unknown Speaker 1:  
-Yes,
+[00:51:11] Art Bell:  
+Yes.
 
 [00:51:12] Michael Newton:  
 You know. And compare this to suddenly being disembodied out of human form, taking a beautiful floating route into the spirit world, being guided a spirit guide and going to a place of complete happiness and tranquility and harmony. I mean, you compare the two, and tell me which you think is the easier road.
@@ -541,8 +535,8 @@ Yes, I don't. I don't think I saw that, but I heard about.
 [00:52:37] Art Bell:  
 Well, all right. the The idea was simple that the the end times were upon us, and what was called the Guf, I think, is described as a Guf, was empty. There were no more souls, so things were beginning to come to an end. And it it it's always a subject when you talk about reincarnation. We continually increase our population.
 
-[00:52:57] Unknown Speaker 7:  
-Yes.
+[00:52:57] Michael Newton:  
+Yeah.
 
 [00:52:57] Art Bell:  
 Is there an endless supply of souls?
@@ -553,7 +547,7 @@ Yes. Art, this is a question that I'm asked at almost every lecture that I give.
 [00:53:04] Michael Newton:  
 Of course. And and it makes sense that you you would ask such a question because, after all, let's let's just put this into into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
 
-[00:53:24] Unknown Speaker 1:  
+[00:53:24] Art Bell:  
 Exactly.
 
 [00:53:24] Michael Newton:  
@@ -688,44 +682,41 @@ Wonderful.
 [01:02:47] Art Bell:  
 East of the Rockies. You're on the air with Dr. Michael Newton. Hi.
 
-[01:02:50] Caller 3:  
+[01:02:50] Caller 3 (Dave):  
 Hi, Art. This is Dave from Cape Coral, Florida.
 
 [01:02:52] Art Bell:  
 Hi, Dave.
 
-[01:02:53] Caller 3:  
+[01:02:53] Caller 3 (Dave):  
 I'd like to ask Dr. Newton about two movies I've seen that I enjoyed very much. The first was the reincarnation of Peter Proud. It's probably about 20 years old.
 
 [01:03:03] Michael Newton:  
 Yes, Dave, that was one of the very early ones. An excellent movie, by the way.
 
-[01:03:07] Caller 3:  
+[01:03:07] Caller 3 (Dave):  
 Yes, I enjoyed it very much. The next one was Angel Heart.
 
 [01:03:13] Michael Newton:  
 Huh.
 
-[01:03:13] Caller 3:  
+[01:03:13] Caller 3 (Dave):  
 And want to know what you thought about those movies and if you encountered any similar experiences in your studies?
 
 [01:03:19] Michael Newton:  
 Well, you know, being born and raised in Hollywood, I shouldn't admit this on our show because it may take away from from my credibility. But I do. I am very much aware of Hollywood movies. I love movies, and I have seen a lot of them. I haven't seen the second one you mentioned. The the the Peter Proud movie was very good. Michael Sarrazin, I believe, was in that, and Margot Kidder. They did an excellent job of describing someone who came back, you know, to sort of finish out a karmic debt by being drowned a second time, so to speak. Very. As long as we're talking about movies, Dave, let me give you one movie that I think really I felt hit awfully close to the mark in terms of my own research, and it was called Made in Heaven with Kelly McGillis, Timothy Hutton, and Debra Winger. And it was - it's a movie that I would guess is about ten years old, but it was - it was a very excellent story of what a man who died and then what happened to him in terms of going to the spirit world, meeting his soulmate, and then being reassigned a new body. I thought they did an excellent job. But you know, Dave, there's an awful lot of movies that come out of Hollywood that that really, I think, are very silly. They talk. There, there have been movies that have been that have shown that there's kind of a court of justice that we have to go through, where everything is very punitive, and there are prosecutors and so forth. I find none of that.
 
 [01:04:43] Art Bell:  
-Oh, that's right. What was the name of that? Oh,
-
-[01:04:46] Unknown Speaker 8:  
-That
+Oh, that's right. What was the name of that? Um, uh-
 
 [01:04:46] Michael Newton:  
-Second movie.
+Oh, that second movie?
 
 [01:04:47] Art Bell:  
-No, no, no. The one with the with the prosecutor. I saw that not long ago. Yeah, that
+No, no, no. The one with the, with the prosecutor. I, I saw that not long ago.
 
 [01:04:51] Michael Newton:  
-Was a Rip Torn was in that one, and he and then there was Lee Grant, and I think it's called was called " Defending Your Life."
+Yeah, that was- Rip Torn was in that one, and he and then there was Lee Grant, and I think it's called was called " Defending Your Life."
 
 [01:05:01] Art Bell:  
 That was it. That was it. Defending Your Life.
@@ -820,7 +811,7 @@ Have you ever hypnotized anybody who's been a cat?
 [01:08:36] Michael Newton:  
 That is my next part. The answer to that is no. We're dealing with transmigration here, and I'm going against many of the beliefs of people who come from India.
 
-[01:08:45] Unknown Speaker 9:  
+[01:08:45] Art Bell:  
 Yes.
 
 [01:08:45] Michael Newton:  
@@ -917,33 +908,33 @@ Okay.
 Okay. Thank you.
 
 [01:16:04] Art Bell:  
-Thank you. East of the Rockies, you're on the air with Dr. Michael Newton. Hi. Hello there. No, you're not. First time caller line. You're on the air with Michael Newton, Dr. Michael Newton.
+Thank you. East of the Rockies, you're on the air with Dr. Michael Newton. Hi. Hello there. No, you're not. First time caller line. You're on the air with Michael Newton, Dr. Michael Newton. Hi.
 
-[01:16:15] Caller 7:  
-Hi. Yeah. Hi.
+[01:16:15] Caller 7 (Ron):  
+Yeah, hi.
 
 [01:16:17] Art Bell:  
 Where where are you, sir?
 
-[01:16:18] Caller 7:  
+[01:16:18] Caller 7 (Ron):  
 Oh, I'm sorry. My name is Ron. I live in Murfreesboro, Tennessee.
 
 [01:16:22] Art Bell:  
 Okay.
 
-[01:16:23] Caller 7:  
+[01:16:23] Caller 7 (Ron):  
 I had one question with the the the fact that you might be able to see certain people throughout various lives. I was just curious how you how you deal with perception, how you perceive these people, how you actually visually perceive them.
 
 [01:16:40] Michael Newton:  
 In other words, are you asking me, Ron, if, for example, you meet somebody for the first time, are you wondering if there is some clue that you may have known them before in other lives, or they may be your a spiritual soulmate?
 
-[01:16:53] Caller 7:  
+[01:16:53] Caller 7 (Ron):  
 Well, no, I'm. I'm saying, how do you perceive them in this other in your spiritual realm?
 
 [01:17:00] Michael Newton:  
 Well,
 
-[01:17:01] Caller 7:  
+[01:17:01] Caller 7 (Ron):  
 As you're in your, I call the subspace. Okay, all
 
 [01:17:03] Michael Newton:  

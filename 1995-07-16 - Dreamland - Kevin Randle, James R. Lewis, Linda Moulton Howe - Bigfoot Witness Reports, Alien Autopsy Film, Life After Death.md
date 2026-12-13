@@ -58,7 +58,7 @@ All right, very good.
 [00:03:57] Unknown Speaker 1:  
 For a while, I lived actually in the city of Forks before I moved out here, and there were some unusual happenings, and I became frightened, and I went to stay with my father for a while. And while I was staying with my father, I had an abduction experience, and I quite, quite clearly remember what is typically described as grays coming into my father's home.
 
-I was sitting on a chair and I was dozing, and I suddenly, I felt a [word unclear] or I heard something behind me. I don't know quite what alerted me, and I turned, and there was someone standing behind me. And at the moment, I mean, at that point, I didn't even know it was anything unusual. I thought, I thought there was an intruder in the house because I didn't get a good look, and I ran for the front door to get out of the house because I thought there was an intruder in that house. And between starting up toward the front door and getting to the front door, another one just appeared in front of the door, and I ran into it. I didn't really want to touch it, you know. I just couldn't stop in time because I was getting full tilt.
+I was sitting on a chair and I was dozing, and I suddenly, I felt a presence or I heard something behind me. I don't know quite what alerted me, and I turned, and there was someone standing behind me. And at the moment, I mean, at that point, I didn't even know it was anything unusual. I thought, I thought there was an intruder in the house because I didn't get a good look, and I ran for the front door to get out of the house because I thought there was an intruder in that house. And between starting up toward the front door and getting to the front door, another one just appeared in front of the door, and I ran into it. I didn't really want to touch it, you know. I just couldn't stop in time because I was getting full tilt.
 
 [00:05:08] Linda Moulton Howe:  
 So you ran into something that was very solid.
@@ -76,7 +76,7 @@ After that, I was totally, I mean, I just couldn't move. In fact, I think I lost
 What did the one feel like that you ran into, in terms of temperature and skin and/or clothing or whatever?
 
 [00:05:44] Unknown Speaker 1:  
-[Words unclear.] I never thought of that. I think it was a little cooler than normal. It almost felt kind of plastic-like. But it was like it was wearing some kind of protective something.
+[unclear: How strange.] I never thought of that. I think it was a little cooler than normal. It almost felt kind of plastic-like. But it was like it was wearing some kind of protective something.
 
 [00:05:57] Linda Moulton Howe:  
 Any kind of visible clothes or emblems or anything?
@@ -94,7 +94,7 @@ I would almost compare it to what divers would wear.
 Oh, really?
 
 [00:06:25] Unknown Speaker 1:  
-You know, like some kind of clothing, but it was like protective, too. I'm not absolutely certain. I mean, [words unclear] skin.
+You know, like some kind of clothing, but it was like protective, too. I'm not absolutely certain. I mean, it could have been the skin.
 
 [00:06:33] Linda Moulton Howe:  
 Uh-huh. Anything about the eyes?
@@ -142,7 +142,7 @@ Huh.
 [00:08:17] Unknown Speaker 1:  
 Which was really weird. But, you know, he moved his hand some because, you know, it's not like he could stretch his neck all the way on the other side or something.
 
-And then I walked into the kitchen. I was being escorted, and then I don't remember anything else until I was in a room. Oh, God. And I was, I was either undressing or being undressed. I'm not sure which. I do remember dropping my clothes on the floor and [words unclear] the table because I wanted to be annoying.
+And then I walked into the kitchen. I was being escorted, and then I don't remember anything else until I was in a room. Oh, God. And I was, I was either undressing or being undressed. I'm not sure which. I do remember dropping my clothes on the floor and [unclear: instead of putting them on] the table because I wanted to be annoying.
 
 [00:08:45] Linda Moulton Howe:  
 Annoying?
@@ -839,10 +839,13 @@ And I mean, that raises all kinds all kinds of very strange questions.
 Well, you may recall in the O.J. Simpson trial there was testimony about a dream that O.J. supposedly described to somebody that was supposed to be evidence in helping to convict him of those murders.
 
 [01:02:17] James R. Lewis:  
-Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It it it it makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is maybe this is a new pioneer area for lawyers. Maybe we should. All right, Linda
+Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It it it it makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is maybe this is a new pioneer area for lawyers. Maybe we should-
 
-[01:02:40] Unknown Speaker 4:  
-Law.
+[01:02:40] Art Bell:  
+All right.
+
+[01:02:40] James R. Lewis:  
+New kind of law.
 
 [01:02:42] Art Bell:  
 I do want you to promote your books. Now, you have just written a book on angels, and I here's a kind of a weird thing, doctor, that I'll pass on to you. A lot of people that have been researching UFOs, researching the spirit world, suddenly for some reason have turned angels, and angels are suddenly all the rage. Yeah, all the rage. What's going on with angels?

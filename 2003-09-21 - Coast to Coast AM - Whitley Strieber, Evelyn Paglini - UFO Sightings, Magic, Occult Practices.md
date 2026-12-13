@@ -346,13 +346,16 @@ If the world of the spirit is real, and personally, I'd be very amazed if it was
 Now it's just ordinary. You and I can do it. We're doing it now. But and it's the same with this technology. If the soul exists, can penetrate that level of reality, and maybe in their case that's happened. Maybe they've done that. Maybe they are the barrier that between the worlds. The unknown country is no longer unknown to them.
 
 [00:33:42] Art Bell:  
-Maybe that's all right. I don't know. I don't know that
+Maybe that's all right. I, I don't know. I, I-
 
-[00:33:47] Unknown Speaker 1:  
-Maybe
+[00:33:45] Whitley Strieber:  
+I don't know. I mean-
+
+[00:33:46] Art Bell:  
+That, um-
 
 [00:33:47] Whitley Strieber:  
-It's a maybe it's a fake. Maybe it's deception.
+Maybe it's a, maybe it's a fake. Maybe it's deception.
 
 [00:33:51] Art Bell:  
 Well, now there's a big one.
@@ -1668,10 +1671,10 @@ I mean, people here are. Well, I don't want to say everybody, but a lot of peopl
 Or as you might have them be. All right. Well, thank you so much for the call.
 
 [01:59:48] Caller 1:  
-Thank you. And
+Thank you.
 
 [01:59:49] Art Bell:  
-Take care. And Evelyn, why is it that so many practitioners-this may be an out-of-line question-totally, we're raised as Catholics.
+And take care. And Evelyn, why is it that so many practitioners-this may be an out-of-line question-totally, we're raised as Catholics.
 
 [02:00:01] Evelyn Paglini:  
 It depends on their background, but because just like any other culture, it can be absorbed by that which is in the the power.
@@ -1988,46 +1991,46 @@ But yes, you can take control if you can choose. Also, those opportunities and t
 [02:17:36] Art Bell:  
 That's really interesting. I've always had a feeling that my life was being absolutely directed. I mean, really directed more than I expressed to you here. West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
-[02:17:51] Caller 5 (Tammy from California):  
+[02:17:51] Caller 5 (Tammy):  
 Hello.
 
 [02:17:52] Art Bell:  
 Hi.
 
-[02:17:52] Caller 5 (Tammy from California):  
+[02:17:52] Caller 5 (Tammy):  
 Hi.
 
-[02:17:53] Caller 5 (Tammy from California):  
+[02:17:53] Caller 5 (Tammy):  
 My name's Tammy, and I'm calling from California.
 
 [02:17:55] Art Bell:  
 Tammy, okay.
 
-[02:17:56] Caller 5 (Tammy from California):  
+[02:17:56] Caller 5 (Tammy):  
 And I have a I have a question, but it kind of has a little bit of a story behind it. Do you want? Would you like me to tell you?
 
 [02:18:03] Art Bell:  
 Go ahead.
 
-[02:18:04] Caller 5 (Tammy from California):  
+[02:18:04] Caller 5 (Tammy):  
 I'm 26 years old and just basically cleaned my life and soul of all the negativity and abuse, and I've been healing myself. In the when I started healing myself, I started seeing things and you know coming into contact with people and you know being led on how my inner guidance on how to become a stronger person emotionally. And recently, I've been studying yoga and in my chakras, and I came into contact with my root chakra, and which was very disgusting. But through meditation, I'm trying to heal it and cleanse it. So I'm kind of my window's opening a lot, and my question is, or I have I'm fish sitting for my neighbor, and I had a key to her apartment, and I saw I put the key there. My boyfriend saw it, and the key was missing for about a week. Last night I was walking through my bedroom door, and I saw the key fall halfway down, just halfway from the. It just like appeared in the air and dropped down. After after that, I noticed on my arm, on my upper bicep, I have bruises that look almost like fingertips. I have three deep ones and like two little ones, and I And I've, you know, I, you know, I can see the auras, and I, you know, this is something different, and I wasn't too sure of what this is.
 
 [02:19:39] Evelyn Paglini:  
 You may have invited in a mischievous spirit.
 
-[02:19:45] Caller 5 (Tammy from California):  
+[02:19:45] Caller 5 (Tammy):  
 How did I do that?
 
 [02:19:46] Evelyn Paglini:  
 As far as the keys were concerned, where they were missing, and then an apport or the appearance of them, but the bruises, okay, almost like fingerprints.
 
-[02:19:56] Caller 5 (Tammy from California):  
+[02:19:56] Caller 5 (Tammy):  
 Yeah.
 
 [02:19:57] Evelyn Paglini:  
 That is a spirit or an entity, and normally that has to be watched very carefully because if uninvited, then you must do a banishing.
 
-[02:20:08] Caller 5 (Tammy from California):  
+[02:20:08] Caller 5 (Tammy):  
 How do I do? Yeah, because I didn't ask for anything to come in. I was just trying to heal myself.
 
 [02:20:14] Art Bell:  
@@ -2036,19 +2039,19 @@ Suppose you wanted to banish something. How would you do that?
 [02:20:18] Evelyn Paglini:  
 Well, depending on is she getting manifestation within the home,
 
-[02:20:22] Caller 5 (Tammy from California):  
+[02:20:22] Caller 5 (Tammy):  
 Well,
 
 [02:20:22] Evelyn Paglini:  
 Like the home, or is it also on the outside of the home?
 
-[02:20:25] Caller 5 (Tammy from California):  
+[02:20:25] Caller 5 (Tammy):  
 We'll see. My home is very active. Like I see the fairies. I get like I'll come home. I'm a waitress, and I come home from work at night when the apartment's dark, and I can see the little white light bouncing around the apartment because it scares you.
 
 [02:20:37] Evelyn Paglini:  
 Have any negativity there also?
 
-[02:20:39] Caller 5 (Tammy from California):  
+[02:20:39] Caller 5 (Tammy):  
 No, see, my my home is very positive. But
 
 [02:20:41] Evelyn Paglini:  
@@ -2056,13 +2059,13 @@ All right, then it's only you.
 
 I would do a cleansing and protection on you, and that one on the environment. If you were having things that were happening within the home, then I would have suggested that you first do a cleansing and protection of your environment, followed by a cleansing and protection of yourself. If you will go to my website, Take a look at psychic self-defense.
 
-[02:21:02] Caller 5 (Tammy from California):  
+[02:21:02] Caller 5 (Tammy):  
 Okay.
 
 [02:21:03] Evelyn Paglini:  
 If anything goes on within the home, honey, please understand. You must cleanse the environment before you put up a shield of protection on you. You must cleanse and put up a shield of protection on the house.
 
-[02:21:14] Caller 5 (Tammy from California):  
+[02:21:14] Caller 5 (Tammy):  
 Can I ask you a couple other questions? Do you have a few? Is it okay?
 
 [02:21:18] Art Bell:  
@@ -2071,43 +2074,43 @@ Yeah.
 [02:21:18] Evelyn Paglini:  
 Okay.
 
-[02:21:20] Caller 5 (Tammy from California):  
+[02:21:20] Caller 5 (Tammy):  
 Very quick. If I'm at my where I work at, it is a very active place spiritually, and but there's a lot of negativity in there too.
 
 [02:21:29] Evelyn Paglini:  
 A lot. Rosemary oil, yarrow grass brew, old oles, sprinkle them around. Protection on. Put it around your cubicle, around your domain. If you have problems on a problematic area, use High John the Conqueror to solve problems, but if it's just to remove negativity, I would use Rose Geranium, Rosemary, Verb, Frankincense. Any one of those will put up a shield of protection and will remove negativity and only bring in balance and that which is of the spirit of good.
 
-[02:22:03] Caller 5 (Tammy from California):  
+[02:22:03] Caller 5 (Tammy):  
 Okay, and from from where I work, is that where something could have, like you know, leached
 
 [02:22:09] Evelyn Paglini:  
 Off? Attach itself to you, absolutely, especially while you're blossoming, while you're opening. Yeah.
 
-[02:22:14] Caller 5 (Tammy from California):  
+[02:22:14] Caller 5 (Tammy):  
 So not only what as you're healing yourself, you have to be you have to be more you have to be very careful of what's around.
 
 [02:22:20] Evelyn Paglini:  
 It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you if if you walked outside, you'd catch a cold. so you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
 
-[02:22:39] Caller 5 (Tammy from California):  
+[02:22:39] Caller 5 (Tammy):  
 Well, they don't tell you that, Neola.
 
 [02:22:42] Evelyn Paglini:  
 Put up the shield of protection immediately.
 
-[02:22:45] Caller 5 (Tammy from California):  
+[02:22:45] Caller 5 (Tammy):  
 Okay, thank you so much, and I will.
 
 [02:22:46] Evelyn Paglini:  
 You're welcome.
 
-[02:22:47] Caller 5 (Tammy from California):  
+[02:22:47] Caller 5 (Tammy):  
 What was your website again?
 
 [02:22:49] Evelyn Paglini:  
 Oh, it's `mysticalblend.com`.
 
-[02:22:51] Caller 5 (Tammy from California):  
+[02:22:51] Caller 5 (Tammy):  
 `Mysticalblend.com`. Okay, thank you very much.
 
 [02:22:53] Art Bell:  
@@ -2290,34 +2293,34 @@ It is of her issue, and so therefore it is.
 [02:33:52] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
-[02:33:59] Caller 8 (Michael from Arizona):  
+[02:33:59] Caller 8 (Michael):  
 Did you say west of the Rockies?
 
 [02:34:00] Art Bell:  
 That's you, yes.
 
-[02:34:01] Caller 8 (Michael from Arizona):  
+[02:34:01] Caller 8 (Michael):  
 Oh yeah, hi. Hi.
 
-[02:34:02] Caller 8 (Michael from Arizona):  
+[02:34:02] Caller 8 (Michael):  
 This is Michael. I'm in Arizona.
 
 [02:34:04] Art Bell:  
 Hey, Michael.
 
-[02:34:05] Caller 8 (Michael from Arizona):  
+[02:34:05] Caller 8 (Michael):  
 I say this tongue in cheek all the time. I'm a recovering Catholic and a born again pagan. And I don't know. I missed about an hour of the show, so but this is a specific case. I'd like to ask a question about. There's been this talk about our coast has been talking about the effects, the detrimental effects of the Ouija board, how it's often let unwanted or harmful influences into people's lives, opening
 
 [02:34:39] Art Bell:  
 Doors, yes.
 
-[02:34:40] Caller 8 (Michael from Arizona):  
+[02:34:40] Caller 8 (Michael):  
 And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away. Right, it's understood, I believe, that one should burn the board.
 
 [02:35:24] Evelyn Paglini:  
 Absolutely.
 
-[02:35:25] Caller 8 (Michael from Arizona):  
+[02:35:25] Caller 8 (Michael):  
 Okay. Well, they didn't do that. The board is long gone. All right. The question is, how do you? Right. Evidently, the door is still open. How do you close the door? What would be a good thing for her to do?
 
 [02:35:36] Art Bell:  

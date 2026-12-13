@@ -13,7 +13,13 @@ Dateline Phoenix, Sheriff Joe- and I'm going to have the hardest time- Arpaio ha
 
 So he has- the sheriff, of course, has his detractors as well. But I don't have to tell you about crime, do I? I don't have to tell you how truly awful it is, and a lot of people are, frankly, ready for this kind of a solution. And so here's the deal. I made a call yesterday when I got off the air, thinking, "Now here is an interesting story that it'd be fun to follow up on." And I contacted the sheriff's office, and as you know, it's a very busy night for him because this is the night he's begun all this, this new operation. And I talked to- I talked to his chief, and they're actually out in the field right now, in the sheriff's car, and I guess Tom Jarriel of 20/20 is also with them.
 
-So what I'm going to try to do, no guarantees, folks, is to get hold of the sheriff in his car, and toward that end, I have not yet made the call. I'm actually going to call right now, and we're going to see if we can connect with him. It should be extremely interesting, at the very least. So let me see if we can get through. It'll be a cellular call. Fascinating, Sheriff Arpaio. If he's not chasing a bad guy at this very moment, we'll see if we can do it. Connect straight- connecting straight to a sheriff's car out on patrol. Maybe. [unclear: Tom Bell.] Well, hello there. This is Art Bell, and we're on the air.
+So what I'm going to try to do, no guarantees, folks, is to get hold of the sheriff in his car, and toward that end, I have not yet made the call. I'm actually going to call right now, and we're going to see if we can connect with him. It should be extremely interesting, at the very least. So let me see if we can get through. It'll be a cellular call. Fascinating, Sheriff Arpaio. If he's not chasing a bad guy at this very moment, we'll see if we can do it. Connect straight- connecting straight to a sheriff's car out on patrol. Maybe.
+
+[00:04:18] Unknown Speaker 1:  
+[unclear: Tom Bell.]
+
+[00:04:19] Art Bell:  
+Well, hello there. This is Art Bell, and we're on the air.
 
 [00:04:22] Unknown Speaker 1:  
 Hi, Art. Hang on just a second. Let me get Sheriff Arpaio. Okay.
@@ -76,7 +82,7 @@ Well, you know, their coverage is like a police officer, a deputy sheriff.
 Huh.
 
 [00:06:33] Joe Arpaio:  
-And we have problems in police departments, don't we? So that's just a chance you have to take, but you have to think of the safety of the people first, and you have to balance whether you want to take a risk to protect the people [unclear: we're not doing do anything] and let the people get killed and assaulted and can't even live or walk the streets anymore.
+And we have problems in police departments, don't we? So that's just a chance you have to take, but you have to think of the safety of the people first, and you have to balance whether you want to take a risk to protect the people or not doing- do anything and let the people get killed and assaulted and can't even live or walk the streets anymore.
 
 [00:06:52] Art Bell:  
 All right, Sheriff. The posse- do they wear uniforms or are they in civilian clothes? And what about weapons? What do they carry?
@@ -154,7 +160,7 @@ You mean tonight?
 Well, I mean since the inception, really.
 
 [00:11:03] Joe Arpaio:  
-Well, actually, I'm the only one that's been [unclear: put placed in] the posse into different programs where arrest was capable. You know, they were capable of making arrests. I'm down on Van Buren with the prostitutes. We more or less drove them away. A few were arrested. Tonight we arrested 25 people so far. But we'll see how it plays, and we got good deputies here. And the posses work under the authority of the deputy. They have to be around a deputy to receive their authority to make arrests.
+Well, actually, I'm the only one that's been put- uh, placing the posse into different programs where arrest was capable. You know, they were capable of making arrests. I'm down on Van Buren with the prostitutes. We more or less drove them away. A few were arrested. Tonight we arrested 25 people so far. But we'll see how it plays, and we got good deputies here. And the posses work under the authority of the deputy. They have to be around a deputy to receive their authority to make arrests.
 
 [00:11:34] Art Bell:  
 I understand that you're using- are you using some sort of armored vehicles and helicopters and so forth?
@@ -172,7 +178,7 @@ I made a mistake when I ran for office. I said the sheriff should be an appointe
 Uh-huh. So you're very pleased that you're an elected official, and what about running again, Sheriff?
 
 [00:12:50] Joe Arpaio:  
-I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning. [unclear: I'm politic], and I just got elected. And I put up a thousand people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
+I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning. I'm politic, and I just got elected. And I put up a thousand people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
 
 [00:13:10] Art Bell:  
 Yeah, what is it? What is this, Sheriff, about the tents that you've got set up out there in 110-degree weather? I know it's very hot. We're in Nevada. It's about 110, 115 here every day now, too. What have you got out in the desert? What have you done?
@@ -265,7 +271,13 @@ But you'd be willing and ready.
 I can move this force in one hour anywhere in this county.
 
 [00:16:06] Art Bell:  
-Wow. Sheriff, how are you fixed for time? Do you have to go, or could you take- [unclear: Oh, I'm.] Can you take some calls?
+Wow. Sheriff, how are you fixed for time? Do you have to go, or could you take-
+
+[00:16:10] Joe Arpaio:  
+Oh, I'm-
+
+[00:16:11] Art Bell:  
+Can you take some calls?
 
 [00:16:12] Joe Arpaio:  
 Sure.
@@ -301,7 +313,7 @@ Right, Sheriff. If the governor gives you an order to begin taking weapons from 
 Well, there's a good question.
 
 [00:18:08] Joe Arpaio:  
-Well, I don't, you know, the governor's a friend of mine, but I don't believe he can give me orders. I'm the sheriff elected by the people, and I report to the people. I don't believe [unclear: the sheriff of the governor] could give me that type of order.
+Well, I don't, you know, the governor's a friend of mine, but I don't believe he can give me orders. I'm the sheriff elected by the people, and I report to the people. I don't believe the sher- uh, the governor could give me that type of order.
 
 [00:18:20] Art Bell:  
 So you would regard an order like that as basically unconstitutional?
@@ -312,22 +324,22 @@ Well, I'm not a attorney, but I don't think I would follow that order.
 [00:18:30] Art Bell:  
 All right, on the wild card line, you're on the air with Sheriff Arpaio. Hello there. Where are you calling from, please?
 
-[00:18:35] Caller 2:  
-Yes, this is [unclear: Canon]
+[00:18:35] Caller 2 (Ken):  
+Yes, this is Ken in Phoenix.
 
 [00:18:37] Art Bell:  
-Phoenix. Phoenix. Yes.
+Phoenix. Yes. Hi.
 
-[00:18:38] Caller 2:  
-Hi, Sheriff Arpaio.
+[00:18:38] Caller 2 (Ken):  
+Sheriff Arpaio.
 
 [00:18:39] Joe Arpaio:  
 Yes.
 
-[00:18:41] Caller 2:  
+[00:18:41] Caller 2 (Ken):  
 Congratulations, sir. I applaud you. I'm proud of you. I voted for you. I can honestly say you're one of the few people I have voted for who's done precisely what he said he would do.
 
-[00:18:55] Caller 2:  
+[00:18:55] Caller 2 (Ken):  
 I just wanted to commend you and ask you, too, if you are lending support to Sheriff Mack in his bid to resist the Brady Bill.
 
 [00:19:06] Art Bell:  
@@ -480,7 +492,7 @@ Have they got- Well, describe the conditions in the tents to me. For example, do
 No, we have twenty in the tents. Same thing as a military. They are military tents, double bunking, and it's like the army. I have an American flag right smack in the center of the tents, and I'm going to start a boot camp if I can get some money in two months, and I'll have a hundred people in the tents in the boot camp.
 
 [00:28:52] Art Bell:  
-Wow. [unclear: is] fairly austere conditions. I heard there were some swamp coolers, but no air conditioning. Is that right?
+Wow. Um, is- fairly austere conditions. I heard there were some swamp coolers, but no air conditioning. Is that right?
 
 [00:28:59] Joe Arpaio:  
 Yeah, I have swamp coolers, but, you know, sometimes it's hard in the humidity, but that's okay. I was down there tonight, and some people were complaining, and my answer is just, you know, "If you don't like it when you go, get out. Just don't come back."
@@ -515,7 +527,7 @@ Yet I don't hear anybody say, "Crack down on drugs." I was going to surround the
 Well, if you had your way, your druthers, you could do exactly what you wanted to do with no county attorneys warning you to stop. What would you do, Sheriff?
 
 [00:31:53] Joe Arpaio:  
-Well, I'm not too worried about opinions from lawyers, but I want to work within the framework. Of course, [unclear: I will] the Constitution and legality. But there's a lot of ways to stop the drug problem, legal ways, and I'm going to intensify our efforts of all the highways and dirt roads coming into this area [unclear: and a pain of challenges] to crack down and put these people in jail, or at least send a message: "Don't come into Maricopa County. Drug traffickers, go somewhere else."
+Well, I'm not too worried about opinions from lawyers, but I want to work within the framework. Of course, I will the Constitution and legality. But there's a lot of ways to stop the drug problem, legal ways, and I'm going to intensify our efforts of all the highways and dirt roads coming into this area and obtain intelligence to crack down and put these people in jail, or at least send a message: "Don't come into Maricopa County. Drug traffickers, go somewhere else."
 
 [00:32:24] Art Bell:  
 There's a lot of people these days when they do talk about drugs, Sheriff, talk about the legalization of drugs. I take it your attitude is not very positive on that.
@@ -546,7 +558,7 @@ Thank you.
 I can't go to sleep at night, and, Sheriff, I voted for you too, and I'm so glad I did. I finally feel like I made a decent vote, and keep up the good work. Do you have any women in your posse?
 
 [00:33:58] Joe Arpaio:  
-Yes. Yes, ma'am. Yes, ma'am. And [unclear: if I drop a dime], by the way, you have to go through FBI checks. Those that carry guns, psychological tests, drug tests, and training. So they're not just off the streets, as some critics say.
+Yes. Yes, ma'am. Yes, ma'am. And I- if- can I drop a dime? By the way, you have to go through FBI checks. Those that carry guns, psychological tests, drug tests, and training. So they're not just off the streets, as some critics say.
 
 [00:34:11] Caller 5 (Debbie):  
 I've chased after gang members and stuff like that, so I'm not too afraid.
@@ -590,8 +602,11 @@ Actually, it's a little warmer sometimes in the cell blocks, but it's not nice a
 
 And now everybody gets a haircut. I give them bologna sandwiches now for lunch.
 
-[00:36:44] Joe Arpaio:  
-But [unclear: there's still, you may now]. I have buses. I'm taking them out on the streets, clean up tumbleweeds and other assignments. So they're going to work for their bologna sandwich and their meals.
+[00:36:45] Art Bell:  
+Uh-huh.
+
+[00:36:45] Joe Arpaio:  
+But they're still humane. Now I have buses. I'm taking them out on the streets, clean up tumbleweeds and other assignments. So they're going to work for their bologna sandwich and their meals.
 
 [00:36:56] Art Bell:  
 Well, it actually sounds like jail. All right, on the toll-free line, you're on the air with Sheriff Arpaio. Hello, where are you calling from, please?
@@ -609,7 +624,7 @@ It's a pleasure, Art, to hear an elected leader acknowledge that violent crime i
 Good question.
 
 [00:37:18] Joe Arpaio:  
-Well, Louis Rhodes is [unclear: charged here]. I knew, I know Louis. He jabs me every time I do something. He hit me on this one, but no, I haven't been sued yet. Not that I want to be sued, but I- all these things have happened, and I'm still riding along. But you know, I don't concern what they say. In fact, I like it when they go after me because it means I must be doing the job.
+Well, Louis Rhodes is in charge here. I knew, I know Louis. He jabs me every time I do something. He hit me on this one, but no, I haven't been sued yet. Not that I want to be sued, but I- all these things have happened, and I'm still riding along. But you know, I don't concern what they say. In fact, I like it when they go after me because it means I must be doing the job.
 
 [00:37:44] Caller 6:  
 Well, I hope you end up as governor, senator, or president. All right.
@@ -627,7 +642,7 @@ Well, what I see, no, they can't fire. Well-
 They really can't fire.
 
 [00:38:26] Joe Arpaio:  
-I mean, when election time comes, if they don't like me, [unclear: I cause fire]. Don't vote for me, in the sense they're firing me.
+I mean, when election time comes, if they don't like me, I- I call it fire- Don't vote for me, in the sense they're firing me.
 
 [00:38:32] Art Bell:  
 So, well, yeah, but I guess what I meant was, have you had any sense that they're coming after you? That some of the officials in power are either embarrassed by or upset with what you're doing, and they're kind of coming after you wherever they can?
@@ -657,7 +672,7 @@ First of all, I'd like to say I have to listen to your show every night.
 Well, thank you.
 
 [00:39:35] Caller 7:  
-I just- I actually wait for it to come on. My father-in-law's [unclear: account] there in Roosevelt, Arizona, and I was there recently and really enjoyed it there and everything. But I just, I just think it's really great what he's doing. I mean, I just, I'm amazed by the show, you know, tonight. And I think it's just the best thing.
+I just- I actually wait for it to come on. My father-in-law's a cop there in Roosevelt, Arizona, and I was there recently and really enjoyed it there and everything. But I just, I just think it's really great what he's doing. I mean, I just, I'm amazed by the show, you know, tonight. And I think it's just the best thing.
 
 I wish something like that would come around here. You know, we have, we have the worst problems, you know, in the state that you can ever imagine. You can't even begin to carry a gun. But you know, maybe someday we'll get to where we can.
 
@@ -739,7 +754,7 @@ It's only you. Well, if you have to go suddenly, we'll certainly understand. All
 Okay, I'm here.
 
 [00:45:47] Art Bell:  
-All right. Well, so are we. And on the Wild Card line, [unclear: you're now here]. Where are you calling from, please?
+All right. Well, so are we. And on the Wild Card line, you're now here. Where are you calling from, please?
 
 [00:45:52] Caller 9 (Paavo):  
 Herr Bell.
@@ -958,10 +973,10 @@ And drug problem, and something like we used to have reserves years ago, but the
 Waco? I see.
 
 [00:54:59] Art Bell:  
-Yeah, if, if [unclear: thank would]-
+Yeah, if, if, uh, thank-
 
 [00:55:00] Caller 13 (Bryce):  
-Be your reaction?
+What would be your reaction?
 
 [00:55:01] Art Bell:  
 All right, thank you, thank you, caller. What would be your reaction if the feds were moving in your county, Sheriff?
@@ -1214,76 +1229,76 @@ Yes. More and more people are aware of it, so therefore they're even noticing it
 [01:23:43] Art Bell:  
 On the wild card line, you're on the air. Good evening.
 
-[01:23:46] Caller 18:  
-Good evening, Art Bell, [unclear: standing out here in Cocoa Country].
+[01:23:46] Caller 18 (Stan):  
+Good evening, Art Bell, Stan out here in KOGO country.
 
 [01:23:49] Art Bell:  
 Yes, sir.
 
-[01:23:50] Caller 18:  
+[01:23:50] Caller 18 (Stan):  
 How you doing this evening?
 
 [01:23:51] Art Bell:  
 Fine.
 
-[01:23:52] Caller 18:  
+[01:23:52] Caller 18 (Stan):  
 I was thinking, President Carter sort of saved the day, in a manner of speaking-
 
 [01:24:01] Art Bell:  
 No, I disagree.
 
-[01:24:02] Caller 18:  
+[01:24:02] Caller 18 (Stan):  
 Well, this is the way it looks so far, is what I'm saying. This is the picture it's painted. Unfinished picture. Kim Il Sung, a bad guy, and all the rest of that. But you know, Chinese, very, very traditionalist, very, very staid, stuffy, saving face, and all the rest of that. And here's a young brash- I'm sure he doesn't appreciate Clinton's morals, Kim Il Sung. Okay, from his point of view, I'm sure he-
 
 [01:24:28] Art Bell:  
 I doubt he gives a damn.
 
-[01:24:31] Caller 18:  
+[01:24:31] Caller 18 (Stan):  
 I think he hates his guts. I think he wouldn't even want to meet him.
 
 [01:24:34] Art Bell:  
 I think what Kim Il Sung has for President Clinton can be described in one word, and that's contempt.
 
-[01:24:40] Caller 18:  
+[01:24:40] Caller 18 (Stan):  
 Oh, absolutely.
 
 [01:24:41] Art Bell:  
 Yeah.
 
-[01:24:41] Caller 18:  
+[01:24:41] Caller 18 (Stan):  
 Absolutely. [unclear: Brett, yeah, Brett]. I mean, just arrogant, and he wouldn't want to meet. And Carter recognizes- Carter has had a long-standing invitation. They are buddies. It was during the Carter administration that he reduced the forces in Korea, so he knows him. And Carter's an older guy, folksy kind of a guy, sweet guy.
 
 [01:25:01] Art Bell:  
 You know.
 
-[01:25:01] Caller 18:  
-I mean, they get along. They would get along. I mean, can you imagine? [unclear: It took it.] If somebody would have told you some time ago that this great, great, super, super foreign policy expert Jimmy Carter, graduate of the Neville Chamberlain School of Diplomacy, you know, would save Clinton. I mean, it gets more bizarre. It's almost as bizarre as the O.J. situation.
+[01:25:01] Caller 18 (Stan):  
+I mean, they get along. They would get along. I mean, can you imagine? It took- it- if you- somebody would have told you some time ago that this great, great, super, super foreign policy expert Jimmy Carter, graduate of the Neville Chamberlain School of Diplomacy, you know, would save Clinton. I mean, it gets more bizarre. It's almost as bizarre as the O.J. situation.
 
 [01:25:24] Art Bell:  
 Yeah, well, Jimmy Carter and Bill Clinton have done us no favor, my friend. What they're doing is they're taking the easy way out right now. They're avoiding a confrontation, and maybe they ought to be avoiding confrontation. But they were headed for it, and now-
 
-[01:25:42] Caller 18:  
-That's exactly right. I mean, has avoided. And the truth of the matter is, Kim Il Sung is no different than the Serbian Milošević, who lied every turn to the United Nations, [unclear: said he was going to stop peace treaties].
+[01:25:42] Caller 18 (Stan):  
+That's exactly right. I mean, has avoided. And the truth of the matter is, Kim Il Sung is no different than the Serbian Milošević, who lied every turn to the United Nations, said he was going to stop peace treaties.
 
 [01:25:55] Art Bell:  
 That's right.
 
-[01:25:56] Caller 18:  
+[01:25:56] Caller 18 (Stan):  
 It lasted a couple of days, right?
 
 [01:25:57] Art Bell:  
 Look, communists do it as a way of life. It is their ideology. You delay, you expand, you lie, you do whatever you need to do to get done what you're doing. And in his case, he's building the bomb. So we're talking, we're talking. They're building.
 
-[01:26:13] Caller 18:  
+[01:26:13] Caller 18 (Stan):  
 Oh, there's no question about that. And it's just not going to stop him from doing that. You know, I don't see how it's possible. But it is the same thing. I just remember Milošević, week after week, one lie, one treaty. It was like he'd be laughing behind everybody's back, and the UN would act surprised. I can't understand why he's doing this.
 
-[01:26:29] Caller 18:  
+[01:26:29] Caller 18 (Stan):  
 Isn't it crazy, isn't it?
 
 [01:26:31] Art Bell:  
 Yeah. All right.
 
-[01:26:32] Caller 18:  
+[01:26:32] Caller 18 (Stan):  
 Have a good one.
 
 [01:26:33] Art Bell:  
@@ -1292,7 +1307,7 @@ A good one is what I will have, indeed. Thank you. Yeah, we're talking. They're 
 [01:28:15] Art Bell:  
 Hi, everybody. Do any of you know anything about Nicole Simpson? I say that because of a fax that I've got here. This is from Larry, and I don't know where Larry is. Doesn't matter.
 
-"Greetings from Seattle, Art. Living on an island in the Northwest, one of the advantages is I need a satellite dish. This affords me a diverse view of the news." It's true. "Last night I stumbled on an internal feed, which was of the O.J. case, and in particular the infamous 911 call. This was somewhat different in that it was electronically doctored to allow the listener the ability to hear what O.J. was saying. [unclear: It was even more apparent to his anger], and the crux being that his wife had performed a sex act in the living room of their home. This was what she was referring to, the same thing, when the 911 operator asked if she knew what the problem was. Now there was no inference as to the time frame the act might have occurred, only that it had.
+"Greetings from Seattle, Art. Living on an island in the Northwest, one of the advantages is I need a satellite dish. This affords me a diverse view of the news." It's true. "Last night I stumbled on an internal feed, which was of the O.J. case, and in particular the infamous 911 call. This was somewhat different in that it was electronically doctored to allow the listener the ability to hear what O.J. was saying. It was even more apparent, uh, uh, to his anger, and the crux being that his wife had performed a sex act in the living room of their home. This was what she was referring to, the same thing, when the 911 operator asked if she knew what the problem was. Now there was no inference as to the time frame the act might have occurred, only that it had.
 
 I continued to watch the feed, which then only aired some of the car chase and some of the scenes of the murder site. After it was over, I was lying in bed listening to you. An idea came to mind. I now too have doubts as to the guilt of O.J. Try this scenario. The most apparent thing of the tape was that of anger. He was wrathful, yet he didn't harm her at all. He was jovial during a Chicago trip, yet seemed to take a disoriented demeanor when he returned. It was when A.C. pushed away Jason, his oldest son, upon returning to the home following the chase. It made me think of this. Jason, hearing about the affair, possibly during one of the fights, and seeing his dad who was in deep pain, decided to act. He knows his dad will be out of town, has the use of his dad's Bronco, decides in his young mind to get rid of the competition."
 
@@ -1301,7 +1316,7 @@ Well, I'll let you take it from there. Could that be? Could O.J. be innocent? Di
 So we're talking about that and a whole raft of other things. I had an interview in the first hour and a half of the program this evening, yesterday evening. Now, interviewed Sheriff Arpaio of Maricopa County, who has deputized 2,000 civilians and is cleaning up Maricopa County, and wouldn't mind going on into Phoenix and taking care of the gang problems there. And what an interview it was! On the wild card line, you're on the air. Hello.
 
 [01:31:23] Caller 19 (Sean):  
-Ah, good morning, Art. This is Sean [unclear: Kong] from Big Sky Country.
+Ah, good morning, Art. This is Sean calling from Big Sky Country.
 
 [01:31:26] Art Bell:  
 Hi, Sean.
@@ -1373,7 +1388,7 @@ Hey, this is Mike. I'm listening in New Orleans.
 Hi, Mike.
 
 [01:34:17] Caller 20 (Mike):  
-I was talking to a lieutenant with the New Orleans Police Department tonight. Right. He has a theory about what happened with O.J. He thinks that somebody was following that guy around, you know, like he had some kind of [unclear: love] or something.
+I was talking to a lieutenant with the New Orleans Police Department tonight. Right. He has a theory about what happened with O.J. He thinks that somebody was following that guy around, you know, like he had some kind of lover or something.
 
 [01:34:32] Art Bell:  
 You mean, you mean following Goldman around?
@@ -1424,7 +1439,7 @@ I got you.
 Okay, thanks a lot.
 
 [01:36:17] Art Bell:  
-Thank you, New Orleans, Louisiana, Louisiana. How do you say that? If you're from New Orleans, I guess you say New Orleans, Louisiana. I'm not sure. Anyway, I'll say it again. If you want to talk about taste, I thought this Paula Barbieri was absolutely spectacular. My God, what a beautiful woman she is, and she's O.J.'s friend. [unclear: I think though she may be have some rose, rose color] in front of those beautiful eyes of hers, and see nothing but good about O.J.
+Thank you, New Orleans, Louisiana, Louisiana. How do you say that? If you're from New Orleans, I guess you say New Orleans, Louisiana. I'm not sure. Anyway, I'll say it again. If you want to talk about taste, I thought this Paula Barbieri was absolutely spectacular. My God, what a beautiful woman she is, and she's O.J.'s friend. I think, though, she may be, uh, um, uh, have some, uh, rose, rose color in front of those beautiful eyes of hers, and see nothing but good about O.J.
 
 But, you know, my mind is open. I have not declared him guilty. I've said, well, it looks pretty bad, but in my mind, I have not convicted him. Now there's a good question. Have you convicted him in your mind? Ooh, gee, that's really a good question. Have you convicted O.J. in your mind? Has the press presented you with enough allegation, innuendo, and rumor to convict him in your mind? On the wild card line, you're on the air.
 
@@ -1878,7 +1893,7 @@ Well, this is KKTK.
 I understand.
 
 [01:56:46] Caller 27:  
-Yes, but they call it- well, anyway. That sheriff [unclear: O R]. I'm telling you, this is a true American, a real sheriff, a real- I just couldn't get over- I'm- I was so thrilled to listen to him speak. He has such force about him. Such-
+Yes, but they call it- well, anyway. That sheriff- oh, Art, I'm telling you, this is a true American, a real sheriff, a real- I just couldn't get over- I'm- I was so thrilled to listen to him speak. He has such force about him. Such-
 
 [01:57:01] Art Bell:  
 Yeah, wasn't that great? It was a guy saying, "Look, I'm elected. I'm going to do my job. If you don't like it, tough."
@@ -2425,7 +2440,7 @@ Hi.
 Hi.
 
 [02:19:36] Caller 35:  
-This is [unclear: Nard Rainor]. This is her?
+This is- this isn't Art, right? Or is this Art?
 
 [02:19:39] Art Bell:  
 It is. Yes.
@@ -2995,13 +3010,13 @@ That's right.
 I see.
 
 [02:43:39] Caller 41:  
-You know, I'm just- [unclear: take, you know, take].
+You know, I'm just- take, you know, take-
 
 [02:43:40] Art Bell:  
 Well, I hope somebody presses Mr. Harder real hard to go ahead and play it.
 
 [02:43:45] Caller 41:  
-Well, you think? Well, you think? You know that this Waco deal? I mean, there's a guy now that's coming out with a deal that's saying that he was- they warned the government about putting the CS gas in there, and with [unclear: some isotope in the alcohol] that they were introducing with the CS gas that it would kill them. No, and cause, like, cyanide poisoning, which is what they found on, like, you know, seven, you know, sixty of the [unclear: chip of the] people in there, something like that. So this is a big deal. I mean, I think that there's a possibility that we're going to get some real action on it.
+Well, you think? Well, you think? You know that this Waco deal? I mean, there's a guy now that's coming out with a deal that's saying that he was- they warned the government about putting the CS gas in there, and with some, uh, isotope and, uh, the alcohol that they were introducing with the CS gas that it would kill them. No, and cause, like, cyanide poisoning, which is what they found on, like, you know, seven, you know, sixty of the [unclear: chip of the] people in there, something like that. So this is a big deal. I mean, I think that there's a possibility that we're going to get some real action on it.
 
 [02:44:21] Art Bell:  
 All right, thank you very much.
@@ -3046,13 +3061,13 @@ That's another question. I think he might get the sentence, but I don't think th
 Yeah, yeah, that's what I- and I also agree. I think there's some dope involved too. I do. I think that's going to come out somewhere.
 
 [02:45:38] Art Bell:  
-I just- yeah, I've got some things that I know about that that I can't say. I've got some things that [unclear: have got feelings]. I think dope's really involved. We'll find out.
+I just- yeah, I've got some things that I know about that that I can't say. I- I've got some things that have got feelings. I think dope's really involved. We'll find out.
 
 [02:45:47] Caller 42 (E.G.):  
 Well, you know, I don't know, but I listened to a lot of people last few nights you had on there, and I just- I don't- I think he's guilty. I mean, it's my own opinion. It's not based on anything other than that, but I just- I think the guy's dirty. I think he screwed up in the heat of the moment, passion, whatever you want to call it, and he just went off his nut. He crossed the fine line and he went too far.
 
 [02:46:09] Art Bell:  
-Well, we'll never execute- [unclear: thank you] anybody for that. I mean, if it turns out to be that, there is no jury. In fact, even I would say that for that he should not get the death penalty if he was really provoked, and I guess that's why I'm saying that I want to understand more about Nicole Simpson. None of it justifies or ever will murder, but it does matter with regard to what he will be convicted of.
+Well, we'll never execute- thank you- anybody for that. I mean, if it turns out to be that, there is no jury. In fact, even I would say that for that he should not get the death penalty if he was really provoked, and I guess that's why I'm saying that I want to understand more about Nicole Simpson. None of it justifies or ever will murder, but it does matter with regard to what he will be convicted of.
 
 There is a lot of difference, miles and miles of difference, between a crime of immediate passion and what is charged in his case, which is premeditated, thought about, lurking around, got it planned out, throat-cutting murder. Lot of difference between those two. Net result is about the same, but there's a lot of difference in terms of sentencing.
 
@@ -3097,7 +3112,7 @@ It just seems some of those went back quite a way.
 Way back. Maybe they- well, I'll tell you what they do. They pull out important, important things. In other words, in a 24-hour period, they've got a big tape that runs, and the important things are pulled out and kept.
 
 [02:48:44] Caller 44:  
-But it seems strange that they would have singled out a domestic [unclear: of] assault for being something important.
+But it seems strange that they would have singled out a domestic of assault for being something important.
 
 [02:48:56] Art Bell:  
 You've got a point, and I don't know what the answer to that is. Thank you. That's from Alaska. Can anybody tell us? I can, and I worked in a 911 center. I ought to be able to tell you. But what I do recall is that important segments were picked off. Now, maybe because it was O.J., maybe because there was some sort of pending legal action. For any of these reasons, it may have been saved.
@@ -3129,7 +3144,7 @@ Talking about-
 Yes, yes.
 
 [02:49:38] Caller 45 (the long-haired conservative):  
-When [unclear: the] first heard about it, there was a news report that said that [unclear: the] Central and South America there was a black market for it, and they were doubling and tripling their profits.
+When the- first heard about it, there was a news report that said that, um, the, uh, Central and South America there was a black market for it, and they were doubling and tripling their profits.
 
 [02:49:52] Art Bell:  
 No, yes.

@@ -94,64 +94,64 @@ Okay. Long story short, she discovered in using electro acupuncture and on follo
 [00:25:01] Art Bell:  
 Okay. Well, yeah. Okay. Thank you. I've had that advice from many that acupuncture and it probably works. I think personally that a lot of it is what you think will work. If you believe something will work, then it works. That's of course the placebo effect, and that's why you get so many different pieces of advice from different people. There is this new drug that's supposed to help. Now, as you know, I've cut my smoking down to about four cigarettes a day, except when I'm on the air. Then I slip, and and when the power went out, I slipped under stress, severe stress. When when the power dumped here in the valley and everybody was freezing and we were trying to you know see what equipment had died and it was just a rat race. I smoked, I caved, and I smoked. So under severe stress, or on the radio, and this is not stress for me; it's fun, but it's connected to smoking. Now going back to the very first thing you said in the the conversation regarding weather forecasts, I don't think they're forecasts so much as they are observations. Now, they may get paid a lot of money to make these forecasts, so-called, but they really seem more like observations. In other words, look outside and see what it's doing. Yes, we forecast that it would be clear, but damn, look, it's raining. We better change it and and and say rain because that's what it's doing. First time caller line, J C. Not the J C. I understand, but J C. Nevertheless, in Arizona, you're on the air.
 
-[00:26:43] Caller 3 (J.C. in Arizona):  
+[00:26:43] Caller 3 (J.C.):  
 Yes, Mister Bell. Well, about three weeks ago, I was recruited by J C. As one of his lieutenants, his disciple.
 
 [00:26:57] Art Bell:  
 Well, he
 
-[00:26:57] Caller 3 (J.C. in Arizona):  
+[00:26:57] Caller 3 (J.C.):  
 Needs
 
 [00:26:57] Art Bell:  
 Help,
 
-[00:26:58] Caller 3 (J.C. in Arizona):  
+[00:26:58] Caller 3 (J.C.):  
 Mister Bell.
 
 [00:26:58] Art Bell:  
 Since Ed Edna has left, He needs help.
 
-[00:27:01] Caller 3 (J.C. in Arizona):  
+[00:27:01] Caller 3 (J.C.):  
 Well, right now, currently, he's trying to ask people in the IRS to find out where she is, and I don't want to be part of that. Me personally, I'd like to say on the air that I'd like to quit his organization because his obsession of you and Mr. Noory is doggone pathetic. I remember listening to the show before I was recruited. I mean, one of the very first things he does is making me change my last name.
 
 [00:27:30] Art Bell:  
 Might I know how how you met the infamous J.C.
 
-[00:27:34] Caller 3 (J.C. in Arizona):  
+[00:27:34] Caller 3 (J.C.):  
 Over the internet?
 
 [00:27:35] Art Bell:  
 Over the internet, figures.
 
-[00:27:37] Caller 3 (J.C. in Arizona):  
+[00:27:37] Caller 3 (J.C.):  
 He sent over some documents and everything, saying that this is the way it is. Blah blah blah.
 
 [00:27:43] Art Bell:  
 Well, you must have asked then to be recruited.
 
-[00:27:46] Caller 3 (J.C. in Arizona):  
+[00:27:46] Caller 3 (J.C.):  
 Cue cards.
 
 [00:27:47] Art Bell:  
 Yes, cue cards. No doubt. He must have. He must have. Did you ask to be recruited?
 
-[00:27:55] Caller 3 (J.C. in Arizona):  
+[00:27:55] Caller 3 (J.C.):  
 No, he kept bugging me on my email somehow.
 
 [00:27:58] Art Bell:  
 Oh come on now! He got your email from you know nowhere. You must have given it to him.
 
-[00:28:06] Caller 3 (J.C. in Arizona):  
+[00:28:06] Caller 3 (J.C.):  
 I'm assuming so. Maybe I wanted to be recruited.
 
 [00:28:10] Art Bell:  
 I see.
 
-[00:28:11] Caller 3 (J.C. in Arizona):  
+[00:28:11] Caller 3 (J.C.):  
 But you know what, Mister Bell, you guys and Mr. Noory, you're not the devil. If anyone who's the devil around here is JC.
 
-[00:28:19] Caller 3 (J.C. in Arizona):  
+[00:28:19] Caller 3 (J.C.):  
 JC.
 
 [00:28:22] Art Bell:  

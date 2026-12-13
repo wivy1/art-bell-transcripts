@@ -2843,7 +2843,13 @@ That'd be like mad alien disease, like mad cow or something.
 I don't. Well, once it's widespread down here, then what price a hamburger, huh?
 
 [02:27:08] Caller 3 (Tim):  
-Or chicken? It's [unclear] Tim from Cold Lake, Alberta.
+Or chicken?
+
+[02:27:09] Art Bell:  
+Yeah.
+
+[02:27:09] Caller 3 (Tim):  
+Art, it's, uh, Missing Learjet Tim from Cold Lake, Alberta.
 
 [02:27:12] Art Bell:  
 Yes, sir.

@@ -290,7 +290,7 @@ And he said an asymptomatic person can be traveling from China or from India to 
 How quickly does it spread, Lindsey?
 
 [00:23:50] Lindsey Williams:  
-Oh, it's airborne. Now, the old bubonic - let's see, bubonic plague had to be spread by contact. This new type of plague, which is not called - is called pneumonic plague, is airborne, and the New York Times on September 27, [unclear: nineteen and ninety eight], says pneumonic plague, which affects the respiratory system, is generally regarded as a public health emergency. And then it goes on down to say the startling one: health officials around the world, including those in the United States, have long been known to lie about confirmed outbreaks of communicable diseases. And that's in that tabloid of New York Times.
+Oh, it's airborne. Now, the old bubonic - let's see, bubonic plague had to be spread by contact. This new type of plague, which is not called - is called pneumonic plague, is airborne, and the New York Times on September 27, nineteen and ninety-eight, says pneumonic plague, which affects the respiratory system, is generally regarded as a public health emergency. And then it goes on down to say the startling one: health officials around the world, including those in the United States, have long been known to lie about confirmed outbreaks of communicable diseases. And that's in that tabloid of New York Times.
 
 [00:24:30] Art Bell:  
 I'm sorry, but I believe that, Lindsey. I do believe it. Did you see the Stand movie called The Stand? No, you're not. You're not a television watcher, are you, Lindsey?
@@ -683,10 +683,7 @@ Very true.
 [01:05:52] Art Bell:  
 All right, look, we're going to open the telephone lines, Lindsey. Let me quickly give the numbers out. We're talking about new diseases. If you have questions, here's how to pose them: call.
 
-First-time callers are always welcome at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. If you are east of the Great Rocky Mountains, anywhere east of the Rockies, call us toll free at 1-800-618-8255, 1-800-618-8255 toll-free. All right. Well, that was a lot to get out, Lindsey. But if you're ready, let's go to the lines. You all set? All ready. All right. On the toll free line, you're on the air with Lindsey Williams.
-
-[01:06:54] Unknown Speaker 2:  
-Hi.
+First-time callers are always welcome at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. If you are east of the Great Rocky Mountains, anywhere east of the Rockies, call us toll free at 1-800-618-8255, 1-800-618-8255 toll-free. All right. Well, that was a lot to get out, Lindsey. But if you're ready, let's go to the lines. You all set? All ready. All right. On the toll free line, you're on the air with Lindsey Williams. Hi.
 
 [01:06:55] Caller 1 (Jerry):  
 Hello, Art.
@@ -777,10 +774,7 @@ All right, ma'am. We're going to hold it there, Lindsey. As you well know, we mu
 Yes, I would not give any names out on the air.
 
 [01:10:54] Art Bell:  
-All right, on the toll free line, you're on the air with Lindsey Williams.
-
-[01:10:57] Unknown Speaker 2:  
-Hello.
+All right, on the toll free line, you're on the air with Lindsey Williams. Hello.
 
 [01:10:58] Caller 3 (Sarah):  
 Hello. This is Sarah from Columbia, Missouri.

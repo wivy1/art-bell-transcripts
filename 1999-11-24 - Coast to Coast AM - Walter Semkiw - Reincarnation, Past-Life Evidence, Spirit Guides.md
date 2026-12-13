@@ -2360,10 +2360,16 @@ Yes.
 What call numbers do you know?
 
 [02:52:27] Art Bell:  
-Yeah. My best guess would be 840. forty.
+My best guess would be 840.
 
-[02:52:31] Caller 20:  
-Okay. [unclear: KST]. Well, I I just
+[02:52:30] Caller 20:  
+840? Okay.
+
+[02:52:31] Art Bell:  
+KXNT.
+
+[02:52:32] Caller 20:  
+Well, I, I just caught that-
 
 [02:52:33] Art Bell:  
 We're doing that because the station we're on now was sold and is going to be a Spanish speaking radio station.

@@ -1885,19 +1885,19 @@ That's right. That's right. In many cases they would be. Yep. I would always say
 [01:47:04] Art Bell:  
 Wow. Oh, all right. West of the Rockies, you're on the air with James Van Praagh. Hello.
 
-[01:47:08] Caller 9 (Rick Allen):  
-Good now. Hi, this is Rick Allen from the South Bay of California.
+[01:47:08] Caller 9 (Raquel):  
+Mister Bell, hi. This is Raquel from the South Bay of California.
 
 [01:47:12] Art Bell:  
 Yes.
 
-[01:47:12] Caller 9 (Rick Allen):  
+[01:47:12] Caller 9 (Raquel):  
 And I have a question for your guest tonight. I just came back from Mexico. My mother is 84 years old. And something really rare happened to me. I was down asleep, I thought, and I felt this sort of like deep heaviness that I was trying to wake up, but I couldn't. And then deep in my mind, I felt that I needed to wake up, but I couldn't. So I felt like somebody kicked me in my bottom, and I woke up with my hand on it, and I go, Oh my, that hurts. And I heard my mother's voice. I heard my mother's voice calling
 
 [01:48:00] Art Bell:  
 Maybe she gave you a good whack, huh?
 
-[01:48:01] Caller 9 (Rick Allen):  
+[01:48:01] Caller 9 (Raquel):  
 Yeah, I think so.
 
 [01:48:03] Art Bell:  

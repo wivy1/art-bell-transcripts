@@ -8,7 +8,7 @@
 Turn down my radio, cause I have a few comments about your show tonight. You have gone totally over the line tonight. You have gone over the line. I am disgusted with the idea this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night
 
 [00:00:19] Art Bell:  
-But [unclear] what she wants. [Unclear] what she wants.
+But it's what she wants. It's what- it's what she wants.
 
 [00:00:19] Caller 1 (J. C.):  
 And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this. How can you How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
@@ -17,16 +17,40 @@ And I know this because of the perverted acts that is done not only to women but
 I knew this would get to you. I knew it would get to you.
 
 [00:00:52] Caller 1 (J. C.):  
-You? Now, you wait. Wait a minute. This is just one symptom of [unclear] in our society. [Overlapping speech unclear.]
+You? Now, you wait. Wait a minute.
+
+[00:00:54] Art Bell:  
+Oh, that's what I love.
+
+[00:00:54] Caller 1 (J. C.):  
+This is just one symptom of the, the [unclear: Satan] in our society.
+
+[00:00:57] Art Bell:  
+I just wait for you. I wait for you.
+
+[00:00:58] Caller 1 (J. C.):  
+The fact is-
 
 [00:00:59] Caller 1 (J. C.):  
-The courts in Hawaii have made homosexual marriage, they ruled that that could be recognized and acceptable. It's unacceptable. [Overlapping speech unclear.]
+The courts in Hawaii have made homosexual marriage, they ruled that that could be recognized and acceptable. It is unacceptable. We must stand together as Christians.
 
 [00:01:10] Art Bell:  
-You wait for me every night, don't you? You listen every night.
+I wait for you. You wait for me. You wait for me every night, don't you? You listen every night.
 
 [00:01:12] Caller 1 (J. C.):  
-I [unclear] have a serious conversation here. [Unclear.] You just sit there with your little demonic devil voice.
+[unclear] I'm trying to have a serious conversation here.
+
+[00:01:13] Art Bell:  
+You are compelled.
+
+[00:01:14] Caller 1 (J. C.):  
+You, you just sit there
+
+[00:01:15] Art Bell:  
+You must listen.
+
+[00:01:15] Caller 1 (J. C.):  
+with your little demonic devil voice.
 
 [00:01:17] Art Bell:  
 You love it.
@@ -38,7 +62,19 @@ And you're just, you won't even listen to me.
 You love it.
 
 [00:01:19] Caller 1 (J. C.):  
-And the fact that you threatened to kill me. That doesn't matter either. You did. Why don't you tell them? [Unclear.]
+And the fact that you threatened to kill me.
+
+[00:01:20] Art Bell:  
+Admit it.
+
+[00:01:20] Caller 1 (J. C.):  
+That doesn't matter either.
+
+[00:01:21] Art Bell:  
+Admit it. Admit it.
+
+[00:01:21] Caller 1 (J. C.):  
+You did. Why don't you tell them how you told them that?
 
 [00:01:23] Art Bell:  
 You love it.
@@ -59,7 +95,7 @@ I would never threaten you.
 You were threatening me.
 
 [00:01:31] Art Bell:  
-I [unclear] threaten you. [Overlapping speech unclear.]
+I never threaten you. I just [unclear].
 
 [00:01:33] Caller 1 (J. C.):  
 I am a messenger of the new revelations from the Lord. I am the one who receives the anointing of the new commandments, and you break you break all of them every night. Hear me. You you you are a fornicator and a destroyer, a murderer of America's morals. You are and that woman, the idolatry now. Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons. She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.

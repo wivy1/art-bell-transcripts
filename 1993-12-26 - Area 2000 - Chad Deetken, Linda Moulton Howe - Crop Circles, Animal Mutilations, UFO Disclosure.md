@@ -778,7 +778,7 @@ Hello there. Ah, this is George in Orange, California.
 Hi, George.
 
 [01:23:58] Caller 2 (George):  
-Well, the comment I'd like to make is exactly the same experience that people have who UFOs or who have become abducted by UFOs. They claim that the atmosphere around them became totally still and quiet at the time of their abduction. And it just seems like they're...
+Well, the comment I'd like to make is, um, is that, uh, you know, the eyewitnesses of the crop circles said that, you know, that it was, uh, the atmosphere became very quiet and still. It was exactly the same experience that people have who view UFOs or who have become abducted by UFOs. They claim that the atmosphere around them became totally still and quiet at the time of their abduction. And it just seems like they're...
 
 [01:24:30] Art Bell:  
 You see a relationship there. All right, caller, thank you, Chad. What about that? There is a connection between the two phenomena. A kind of a very still atmosphere just before the event.

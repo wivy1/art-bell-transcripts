@@ -3007,13 +3007,10 @@ You're telling me,
 Yeah.
 
 [02:32:38] Art Bell:  
-What kind of image?
+What kind of image is-
 
-[02:32:39] Unknown Speaker 11:  
-[unclear: This looks.]
-
-[02:32:40] Caller 21:  
-I know this is going to sound nuts. It's kind of funny. It looks exactly like a demon. Just go to your email. It'll say demonic image at Democratic debate, and you click on there. And actually, what happened was right between them. Oh no, Art! I'm telling you, you're going to you are going to love this.
+[02:32:39] Caller 21:  
+It looks ex- I know this is going to sound nuts. It's kind of funny. It looks exactly like a demon. Just go to your email. It'll say demonic image at Democratic debate, and you click on there. And actually, what happened was right between them. Oh no, Art! I'm telling you, you're going to you are going to love this.
 
 [02:33:00] Art Bell:  
 Now, how are we to know that you did not do this up in Photoshop?

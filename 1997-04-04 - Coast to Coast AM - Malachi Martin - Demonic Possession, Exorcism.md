@@ -1019,7 +1019,7 @@ But you actually saw the demon with them?
 Yes, I do that. I do that. I have that second vision when the demon is there. When the demon is in possession, yes, I do.
 
 [01:22:10] Art Bell:  
-How do you feel about having this second vision? This must be some sort of awful burden. [unclear: I'm not going to have time.]
+How do you feel about having this second vision? This must be some sort of awful burden. I'm, I'm not gonna have time.
 
 [01:22:18] Malachi Martin:  
 No, it isn't, because I have a very good guardian angel.

@@ -19,7 +19,7 @@ Doctor Mack, what about - we were talking about the way people are affected by t
 [00:02:19] John Mack:  
 Well, sometimes at first, like there was one man that was raised as a fundamentalist Christian, and initially he thought that these were demons, and the people in his community said that they were demons, and then he realized that they were something else. He wasn't quite sure what, but that it was some kind of actual beings or some kind of actual experience that was occurring in his life, and that he had a relationship with these creatures, and that this was something different than his religious training. A lot of times, when people are not familiar with the abduction syndrome, religious people will say, "Well, this, this is the work of the devil. That, that God would never appear in such strange form of humanoid beings, and they, they get labeled as embodiment of demons."
 
-But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the the phenomenon seems to me to be [unclear: so reveal], so real, and so robust, because [unclear: it it is it kind precedence] over people's religious experience. That may - it doesn't. It's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
+But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the the phenomenon seems to me to be so, uh, reveal-, so real, and so robust, because it, it is- it kind of, um, takes precedence over people's religious experience. That may - it doesn't. It's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
 
 [00:04:02] Art Bell:  
 Is there any indication with all of your research about what these beings want, or what the focus of their attention is during these abductions?
@@ -504,14 +504,8 @@ On somebody that says that there is other intelligence in the universe. Whereas 
 [00:51:56] Art Bell:  
 Well, or at least equally challenged.
 
-[00:51:58] Unknown Speaker 1:  
-Yeah,
-
-[00:51:58] Unknown Speaker 2:  
-Absolutely.
-
-[00:51:59] John Mack:  
-I mean, I think that a-that an 'I don't know' attitude might be the healthiest one.
+[00:51:58] John Mack:  
+Yeah, absolutely. I mean, I think that a- that an 'I don't know' attitude might be the healthiest one.
 
 [00:52:04] Art Bell:  
 On the wild card line, you're on the air with Professor John Mack. Hi.

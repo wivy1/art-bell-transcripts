@@ -1568,7 +1568,7 @@ Have they still got your potential rain or your rains and all that out in Pahrum
 Pahrump, Pahrump, sir, Pahrump. No, it has cleared thankfully, and I hope we get one more day of clear because the ground can't take anymore. So, a day or two of clear and maybe we're out of the woods.
 
 [02:59:44] Caller 9:  
-No, [unclear]. I had a question. Just your opinion on your interview with Mark Fuhrman.
+Know the feeling. I had a question. Just your opinion on your interview with Mark Fuhrman.
 
 [02:59:52] Art Bell:  
 Yes.

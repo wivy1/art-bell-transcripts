@@ -842,7 +842,7 @@ It can be because-
 I mean, these are coming so close together, Gordon, that I can almost imagine the damage visually for you as you visualize it would mix together, and it would be very hard to delineate which quake had done what.
 
 [01:17:32] Gordon-Michael Scallion:  
-It is hard, like some of the the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up [unclear: for for hat for tephritids] in those areas, and it really was one event.
+It is hard, like some of the the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up for, for Hat- for Cape Hatteras in those areas, and it really was one event.
 
 It's possible that this this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This this quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
 

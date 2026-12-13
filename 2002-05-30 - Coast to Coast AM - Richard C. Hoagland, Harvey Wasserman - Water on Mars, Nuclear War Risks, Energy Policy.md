@@ -1277,7 +1277,7 @@ Cause as much death and destruction as they could, as you just pointed out, they
 I have no idea. I couldn't even begin to put myself in the head of these people and why they would do what they did to begin with, and why they didn't do what they didn't do. But the reality is that the maximum. Well, and what's what's so perverse about this, and what makes me so upset, is that these reactors are still operating. I mean, why is it here we are on high alert? We're taking away our civil liberties. We've got the FER, the CIA. We've torn up the Constitution. The Bill of Rights is out the window. You know, we've put another hundred billion dollars into our defense budget, and yet we're continuing to operate commercial nuclear power plants that are essentially ticking time bombs for any terrorist group. Not even necessary to hijack a jetliner. I'm not going to discuss details, but there are hundreds of ways that these people could go after and could subvert a nuclear power plant. They are incredibly vulnerable, and we do not need that power. We get 18% of our electricity from commercial reactors, less than 8%.
 
 [01:17:36] Art Bell:  
-We're not giving anything away to terrorists here. But would a handheld, a shoulder-fired, armor-piercing round get through the containment?s
+We're not giving anything away to terrorists here. But would a handheld, a shoulder-fired, armor-piercing round get through the containments?
 
 [01:17:47] Unknown Speaker 4:  
 It might, but what it could also do, unfortunately, is hit the control room or the backup power supply or the cooling system and achieve the same end. And that's where the real danger is. These reactors are very complicated. They're very vulnerable. They cannot be protected. Certainly not from the air. Barely from the ground. There's nothing to be done with them except shut them down.
@@ -1994,16 +1994,25 @@ Yeah. And anywhere on the planet,
 So-called natural has somehow crept up.
 
 [02:06:18] Caller 1 (Brian):  
-No, that is not somehow. There is natural radioactivity that's coming from from the universe, from cosmic rays, and from the ground, radioactive emitters like uranium and plutonium. That's right.
+No, that is not somehow. There is natural radioactivity that's coming from from the universe, from cosmic rays,
 
-[02:06:29] Harvey Wasserman:  
-But we have added tremendously to the amount of radiation in the atmosphere.
+[02:06:24] Harvey Wasserman:  
+And from the ground-
+
+[02:06:24] Caller 1 (Brian):  
+You have radio- radioactive emitters like uranium and plutonium.
+
+[02:06:27] Harvey Wasserman:  
+That's right. But we have added tremendously to the amount of radiation in the atmosphere.
+
+[02:06:30] Caller 1 (Brian):  
+What's this?
 
 [02:06:31] Harvey Wasserman:  
-We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the 50s and early 60s, and now with commercial atomic power and the accidents there. All
+We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the 50s and early 60s, and now with commercial atomic power and the accidents there.
 
 [02:06:43] Caller 1 (Brian):  
-Right, you tell me then. You tell of the 300 millirams that we get on average anywhere on the planet. What what portion of that 300 millirams comes from old weapons testing material?
+All right, you tell me then. You tell me, of the 300 millirem that we get on average anywhere on the planet. What what portion of that 300 millirems comes from old weapons testing material?
 
 [02:06:53] Harvey Wasserman:  
 No one knows, and

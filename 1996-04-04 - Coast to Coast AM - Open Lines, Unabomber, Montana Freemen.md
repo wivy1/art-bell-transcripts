@@ -12,7 +12,7 @@ Some of us courtesy of the Unabomber. For many, many, many years now, federal au
 
 The California beatings by the Riverside County sheriff's deputies continue to reverberate of the illegal aliens. The videotaped beatings, both defendants, the man and woman beaten have filed lawsuits seeking ten million dollars in damages. I wonder how long the line of lawyers was trying to see them after this. Should such a lawsuit be allowed? After all, they are accused of serious felonies. They are not citizens of the country, and it's a good question: Should such a lawsuit be allowed? It is a civil suit. No doubt they'll go after the deputies involved, their families, the the department itself and the county of Riverside. I'm sure they'll go after that, trying to determine where the deep pockets are, where the money is.
 
-Dear Art, here's the facts. First, the use of force for police is as follows. Remembering that the least amount of force to effect the arrest is all that can be used. In order, verbal, two, a show of force, in other words, numbers, backup. Three, hand to hand fighting. Four, the nightstick. Five, chemical mace, pepper, that sort of thing. Six, taser or dog if at hand, and then finally seven deadly force, including guns. So you see, pulling the guns first would not follow doctrine. Well, I disagree with that. Pulling guns and the use of guns-that would be two different things. I would think that pulling guns in that situation would have been appropriate, and and I would not have winced at that. For all they knew, the people in the truck had shotguns, and I'll tell you this: if I were a cop, I wouldn't be approaching that truck with a gun with the intent to to fire it as soon as I got my target in sight.But I damn sure have it out and ready, wouldn't you? So that's where that stands. Ten million dollars being sought.
+Dear Art, here's the facts. First, the use of force for police is as follows. Remembering that the least amount of force to effect the arrest is all that can be used. In order, verbal, two, a show of force, in other words, numbers, backup. Three, hand to hand fighting. Four, the nightstick. Five, chemical mace, pepper, that sort of thing. Six, taser or dog if at hand, and then finally seven deadly force, including guns. So you see, pulling the guns first would not follow doctrine. Well, I disagree with that. Pulling guns and the use of guns-that would be two different things. I would think that pulling guns in that situation would have been appropriate, and and I would not have winced at that. For all they knew, the people in the truck had shotguns, and I'll tell you this: if I were a cop, I wouldn't be approaching that truck with a gun with the intent to to fire it as soon as I got my target in sight. But I damn sure have it out and ready, wouldn't you? So that's where that stands. Ten million dollars being sought.
 
 Freemen in Montana. No breakthrough yet. The FBI is talking to the Freemen, though. Three Freemen without arms came out to the edge of their property, set up little chairs, and had a sit-down talk with the FBI for about an hour and fifteen minutes yesterday. The message seems to be from the FBI: this does not have to end badly. It doesn't have to be a war here. Let's talk. Now we have no idea how it went, but the officials say the more talk, the less chance of violence. In the end, maybe cooler heads can prevail, and I too think this does not have to end violently. I think that is nearly always sealed once somebody has been shot. I mean, if you've got the loss of life, then then it's probably too late. The people inside know what they're going to be charged with, and they'll fight it to the death. Before something like that happens, you can talk effectively. The Texas Attorney General, get this, says an admitted child molester can be voluntarily castrated before he is released from prison. The ruling by the attorney general could pave the way for Larry Don McQuay, 32, to undergo the procedure. He says will curb his lust for children. And of course, he has said that if he is released without it being done, he will molest and kill again. So it sounds like they're going to grant his wish. I don't know that it's going to do any good. It would be interesting to have a medical opinion on that. I mean, who knows why somebody commits a crime against a child? This inmate seems to feel that it's medical. I don't think so. It can't hurt, but I'm not convinced it will help. But on the other hand, if he's bound and determined to volunteer, it'll make an interesting test case.
 
@@ -110,22 +110,28 @@ Well, we don't. But I cited what they had so far, and that sounds fairly damning
 I mean, a lot of people. I mean, especially out out west here. I mean, we all make bombs to, or I guess you would call, or get dynamite for stumps and this and that. So I mean, you know, you don't really know. I mean, a lot of people have have strong opinions too against the government out here. That doesn't make just because we make something to blow up a stump or or we have anti-government feelings doesn't mean that necessarily that that we're out here killing people.
 
 [00:31:45] Art Bell:  
-How many people blow up stumps with pipe bombs? Well,
-
-[00:31:50] Unknown Speaker 2:  
-I
+How many people blow up stumps with pipe bombs?
 
 [00:31:50] Caller 2 (Frank):  
-Haven't personally, but but I mean, come
+Well, I haven't personally, but, but, uh-
 
-[00:31:53] Art Bell:  
-On,
+[00:31:52] Art Bell:  
+I mean, come on.
 
-[00:31:54] Unknown Speaker 3:  
-I've
+[00:31:53] Caller 2 (Frank):  
+I've made, I've made little bombs myself.
 
-[00:31:54] Caller 2 (Frank):  
-Made I've made little bombs myself. Well, so have I. Do that. So have I. You know, I mean, I have a little bit of chemistry background, and and and I don't know if if what I'm doing is illegal, but I'm not doing it for illegal purposes.
+[00:31:56] Art Bell:  
+Well, so have I.
+
+[00:31:57] Caller 2 (Frank):  
+Do that.
+
+[00:31:58] Art Bell:  
+So have I.
+
+[00:31:59] Caller 2 (Frank):  
+You know, I mean, I have a little bit of chemistry background, and and and I don't know if if what I'm doing is illegal, but I'm not doing it for illegal purposes.
 
 [00:32:08] Art Bell:  
 How many of these people make pipe bombs and then and then construct meticulous notes on how to place them and send them in packages.
@@ -137,34 +143,28 @@ Well, that I don't. I guess you have a point there.
 And then there's the chemical makeup of the bombs, matching the bombs that went off and killed people earlier. Fairly heavy point there, huh?
 
 [00:32:28] Caller 2 (Frank):  
-Oh, they say that.
+Oh, they say that?
 
 [00:32:29] Art Bell:  
-Mm-hmm. They're
+Mm-hmm.
 
 [00:32:30] Caller 2 (Frank):  
-Similar.
+They're similar?
 
 [00:32:31] Art Bell:  
 Yes.
 
 [00:32:32] Caller 2 (Frank):  
-Oh, I didn't know
+Uh-oh, I didn't know that.
 
-[00:32:33] Art Bell:  
-That.
-
-[00:32:34] Unknown Speaker 4:  
+[00:32:34] Art Bell:  
 Uh-huh.
 
 [00:32:35] Caller 2 (Frank):  
-Well, thanks a lot, Art. I appreciate
+Well, thanks a lot, Art. I appreciate your show.
 
-[00:32:36] Unknown Speaker 5:  
-You. Have
-
-[00:32:37] Art Bell:  
-A you bet. Have a good day, sir. I think they've got their man now. Of course, everybody is innocent until proven guilty, but I think they've got their guy. The question is, what would drive somebody to do that? And I think the answer is, to me, fairly obvious. One, the man did live the life that he preached-we already covered that. Two would be this hatred of what I just talked about-the growing web of the internet, computers, telecommunications, modern technology. I had a man who called the show the other night. You may have heard him, and he said all technology is of the devil, Satan. All technology. Now forget the fact that he was using a phone to call me and was himself on the internet and hundreds of radio stations distributed by a geosynchronous satellite and technology that he couldn't possibly even understand. Forget all that, but he said all of this is of the devil. Maybe that's why he or one of his friends called up and said, " I was the Antichrist." West of the Rockies, you're on the air.
+[00:32:36] Art Bell:  
+Have a, have a- You bet. Have a good day, sir. I think they've got their man now. Of course, everybody is innocent until proven guilty, but I think they've got their guy. The question is, what would drive somebody to do that? And I think the answer is, to me, fairly obvious. One, the man did live the life that he preached-we already covered that. Two would be this hatred of what I just talked about-the growing web of the internet, computers, telecommunications, modern technology. I had a man who called the show the other night. You may have heard him, and he said all technology is of the devil, Satan. All technology. Now forget the fact that he was using a phone to call me and was himself on the internet and hundreds of radio stations distributed by a geosynchronous satellite and technology that he couldn't possibly even understand. Forget all that, but he said all of this is of the devil. Maybe that's why he or one of his friends called up and said, " I was the Antichrist." West of the Rockies, you're on the air.
 
 [00:34:00] Caller 3:  
 Hello, Art. Hi. I'm in Clackamas, Oregon.
@@ -235,11 +235,11 @@ Yes, sir.
 [00:35:34] Caller 5 (Mike):  
 But I guess first, I just wanted to make one comment about what you just mentioned on the devil and technology. I think a lot of people sort of suspect that the devil is this actual person or thing out there that makes people do things.
 
-[00:35:47] Unknown Speaker 6:  
-I
+[00:35:47] Art Bell:  
+Mm-hmm.
 
 [00:35:48] Caller 5 (Mike):  
-Really think it's kind of an internal inadequacy in one form or another that basically allows people to lose their self-control in some areas.
+I really think it's kind of an internal inadequacy in one form or another that basically allows people to lose their self-control in some areas.
 
 [00:35:57] Art Bell:  
 You believe in God?
@@ -341,31 +341,19 @@ Oh, yeah. That's that's the this is the chance I'm going to be a star. I'm a sta
 You are a star now. Yes. What would you like to say to the world?
 
 [00:40:02] Caller 6 (Miss Yang):  
-Wow. I don't know. I just I
-
-[00:40:06] Art Bell:  
-Have
-
-[00:40:06] Unknown Speaker 8:  
-No
-
-[00:40:06] Caller 6 (Miss Yang):  
-Idea. No idea at all about your about your radio station. But the first thing I like to say is I like to say hello to my friend in Sacramento. Her name is Beth.
+Wow. I don't know. I just have no idea. No idea at all about your about your radio station. But the first thing I like to say is I like to say hello to my friend in Sacramento. Her name is Beth.
 
 [00:40:18] Art Bell:  
-Okay. Look at
+Okay.
 
-[00:40:19] Unknown Speaker 9:  
-It.
-
-[00:40:20] Caller 6 (Miss Yang):  
-In Central Heights.
+[00:40:19] Caller 6 (Miss Yang):  
+She's located in Citrus Heights.
 
 [00:40:20] Art Bell:  
 Yes, you said hello to Beth in Sacramento.
 
 [00:40:23] Caller 6 (Miss Yang):  
-Yeah, Beth in Sacramento, Central Heights.
+Yeah, Beth in Sacramento, Citrus Heights.
 
 [00:40:26] Art Bell:  
 I also, you know, I was in your city about one year ago.
@@ -581,10 +569,7 @@ Because I know that you're pretty angered by that.
 No, it's not that I get angry. It's that people get confused and sound confused when they have it running in the background because of the delay, and it makes them sound disconnected.
 
 [00:57:18] Caller 9 (Eric):  
-Oh, okay, I
-
-[00:57:19] Unknown Speaker 11:  
-Understand.
+Oh, okay, I understand.
 
 [00:57:20] Art Bell:  
 Okay, good.
@@ -790,29 +775,26 @@ I remember his psychiatrist was going on vacation. He was handled by somebody el
 [01:11:16] Art Bell:  
 All right. Well, I very much listen. I very much appreciate the call, sir. And the I'm not sure what I would do in such a case. I I would think that if it's bothering you, you would want to go to the police. But it's not an easy call for anybody. It wouldn't be an easy call for anybody if it was your own flesh and blood. It's easy enough to sit back and consider it academically. If you're actually able to walk in those shoes, I mean, suppose you did what apparently this brother did. Suppose you did that, went up into the attic. You were moving, leaving Chicago for another place, and suddenly ran into a bunch of writings from a relative of yours that might indicate this relative might be a mad bomber. Would you go to the FBI? Would you talk to your family first? Would you try to contact your brother? Would you not go to the authorities? Not an easy choice. No matter how you crack it up, not an easy choice. And and I also think again that a good subject of of for discussion here would be in effect what the the Unabomber's cry was. It was a cry against technology. And according to what we can see, this man lived the life that he preached. He rode a bicycle, lived in a hand-built cabin, had an outhouse, no running water, no television. I presume no radio, no electricity. Was very intelligent, couple of college degrees, and a total hermit. That's what they know of this man accused of being the, actually not yet accused of being the Unabomber, but thought to be. And the evidence seems pretty heavy. Man is fifty some odd years old, fifty three or fifty four, I forget something like that. West of the Rockies, you're on the air. Hi.
 
-[01:13:36] Unknown Speaker 13:  
-Let
-
-[01:13:37] Caller 12:  
-Me get the radio off.
+[01:13:37] Caller 12 (David):  
+Let me get the radio off.
 
 [01:13:38] Art Bell:  
 Yes, get it off, please.
 
-[01:13:39] Caller 12:  
+[01:13:39] Caller 12 (David):  
 Hey, Art Bell, it's good to talk to you again.
 
 [01:13:41] Art Bell:  
 Ah, good.
 
 [01:13:41] Caller 12:  
-From Merced, California.
+I'm calling from Merced, California.
 
 [01:13:43] Art Bell:  
 Merced, KYOS. Yes, sir.
 
 [01:13:45] Caller 12:  
-David, I remember listening to one of your guests that spoke on the Mayan calendar.
+David. I remember listening to one of your guests that spoke on the Mayan calendar.
 
 [01:13:54] Art Bell:  
 Yes.
@@ -832,11 +814,11 @@ And yet here we are, still.
 [01:14:19] Caller 12:  
 Yes, but so I think it's May twenty fifth is fifty two days from from the lunar eclipse that happened yesterday.
 
-[01:14:29] Caller 12:  
-So I'll
+[01:14:29] Art Bell:  
+Mm-hmm.
 
-[01:14:30] Caller 12:  
-Be I'll be looking for that, and I was just wondering if it if it tied in with any of the predictions that Michael Scallion made.
+[01:14:29] Caller 12 (David):  
+So I'll be, I'll be looking for that, and I was just wondering if it if it tied in with any of the predictions that Michael Scallion made.
 
 [01:14:42] Art Bell:  
 Well, Mister Scallion suggested there could be trouble, or a particular window through April tenth, which means we've got about five days for that particular window. It doesn't automatically mean something's going to occur whenever such a prediction is made, but they just the people who do this kind of thing lay out windows or periods of time where things are more likely than not. And he's been been awfully right on the money so far. So I'll be watching, as I'm sure you all will. April is always a very something's going to happen in April. You don't have to stick your neck out very far to know that April 19th, of course, is the anniversary of the Waco thing. That may bring a problem. I hope not. President, by the way, is going to Oklahoma City today, later on today. So April is always every year something something has occurred in April. Don't ask me why, but it's a month when things happen, and it's been so every year. Anybody have any thoughts on why that might be, or it has been that way for several years to the point where I almost think of April or get ready or brace myself for whatever it is that's going to occur in April.
@@ -947,13 +929,7 @@ Yeah.
 But but but there is a valid argument, don't you think, to be or at least a controversy to be chewed through, about how fast we move, whether we're going too fast, and and there is a downside to it. I mean, I'm in the middle of it, and I know that.
 
 [01:21:57] Caller 14 (Brett):  
-Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up with what's going on,
-
-[01:22:04] Unknown Speaker 15:  
-And
-
-[01:22:05] Caller 14 (Brett):  
-I think it's just a response to the society and changings of the human body and things like that.
+Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up with what's going on, and, um, I think it's just a response to the society and changings of the human body and things like that.
 
 [01:22:12] Art Bell:  
 Okay, try this one out. Are are we evolving intellectually as quickly as science and technology is advancing? In other words, are we keeping up with science?
@@ -985,19 +961,13 @@ Well, well, well, well, we've got an interesting breaking story, and I'll give y
 Déjà vu all over again. Well, well, well. I remember. Oh, how I remember the years of doing talk radio. After, after the the news of Iran Gate. After the shuffling of arms down into and/or monies from arms sales into Central America. My God, I remember the angry vilifying calls about all of that from the left. Now the left is going to have a great quandary. They will either. What will they do on the talk shows? What will Charlie and company say about this? What will they say? It is virtually the same thing. I mean, here we are dealing with a country that we have officially called terrorist, doing the the very same thing, very nearly that was done by the Reagan administration. And all of a sudden, it is revealed to be legal and all okay because a bunch of Clinton appointees investigated their own guy. What could the left possibly say to defend this? Will they come on, ranting and raving about our government doing something like this and our president doing something like this about a government within a government? Will they say all those terrible things they said about Ronald Reagan, or will there be just a crushing, crashing silence? Well, I suspect the latter. But there you have it. That news at this hour, just breaking. I'm telling you, April is going to be a strange month, very strange month, and it is certainly beginning that way. We're talking about the Unabomber. We're talking about technology, the internet, the communications revolution. I guess because, in part, of the possible or probably even capture of the Unabomber, they think they've got their guy. The explosive materials match those used. The writings. They're looking at the typewriters to see if they were the ones that typed the manifesto. Privately, FBI fellows have said we've got our guy. They're convinced he is the one. And we've been spending a lot of time talking about technology. It's all around us. It's all around me right now. From the internet, the web, to telecommunications that have gone absolutely bonkers. I've got people looking at me by calling me. I've got a teleconferencing line going on right now. People can sit here and watch me do my program and do. We've got the first international eight hundred eight hundred line toll free right here. Let me hit that again. We got a call a little while ago from Shenzhen, province, China. He's not called back, and I hope there is no dark reason for that. But he has not yet called back. Nevertheless, we did get that call, and it definitely was from Shenzhen province, the economic province of communist China. So that can be done instantly. from a country that might not want it to occur. I wonder if they thought of that when they set this line up for us-that that could occur. At any rate, here it is. If you would like to call us from any spot in the world, if you're listening to my voice now on the internet, or on a very long distance skip from one of our great 50,000-watt radio stations, you can call the United States toll-free. It will not cost you anything. It is free. You call first and get the AT&T USA direct number, direct access number, and then call eight hundred eight nine three zero nine zero three. That number again is eight hundred eight nine three zero nine zero three.
 
 [01:31:25] Art Bell:  
-Absolutely amazing. Sue, who's on Vidian, tells me her sources tell her the Times is reporting that our President Clinton directly participated in the decision to siphon arms shipments through Iran to the Bosnians. This is this is so remarkable. This is so remarkable. It's almost too much. But I tell you, these days, I'm not really surprised by anything anymore. Are you? Does this surprise you? Shock you? That another president would do what very nearly brought down a president. That caused congressional hearings. Amazing. On our first-time caller line, you're on the air. Hello. Well, we just missed that call. Do you hear the click? Just for a. Said anything west of the Rockies? You're on the air.
-
-[01:32:32] Unknown Speaker 18:  
-Hi.
+Absolutely amazing. Sue, who's on Vidian, tells me her sources tell her the Times is reporting that our President Clinton directly participated in the decision to siphon arms shipments through Iran to the Bosnians. This is this is so remarkable. This is so remarkable. It's almost too much. But I tell you, these days, I'm not really surprised by anything anymore. Are you? Does this surprise you? Shock you? That another president would do what very nearly brought down a president. That caused congressional hearings. Amazing. On our first-time caller line, you're on the air. Hello. Well, we just missed that call. Do you hear the click just before I said anything? Now, west of the Rockies, you're on the air. Hi.
 
 [01:32:33] Caller 15 (Charles):  
 Hi. I think I know what Bill Clinton is going to say. He'll just say I was out of the loop.
 
-[01:32:37] Art Bell:  
-Just
-
 [01:32:39] Caller 15 (Charles):  
-Like everybody else.
+Just like everybody else.
 
 [01:32:41] Art Bell:  
 Yeah. I mean, this is almost too much for my poor little mind to deal with. That that and I and I'm trying to imagine, what. What the left is going to say about this? Now they ought to come out, of course, if they're true to their ideology, which they're not, roaring and screaming and screeching and yelling that this is awful, like they did last time.
@@ -1032,11 +1002,8 @@ Yeah, go figure. Okay, well, this is Charles KSFO, and I'll be listening.
 [01:33:57] Art Bell:  
 San Francisco. All right, Charles. Thank you very much for the call. It is it is astounding. Now there will be those who say, " Well, good, we should have been aiding the Bosnians." And of course, Bob Dole called for a very open program to aid the Bosnians. So it's not so much the fact that it's the Bosnians that were being helped. It's two things. It's one contravention behind the scenes of his own public policy. Two, it is astounding to me that of all the nations they would pick, it would be Iran. I mean, think about that. Of all the nations they could pick, Iran, to get arms to the Bosnians. Well, yes, Iran had certainly connections with the right people, so I guess they couldn't avoid it. But can you imagine that decision in the White House? And they say that the story apparently is going to say that the president participated directly in the decision. Wouldn't you love to have been in on that meeting? I mean, there is President Clinton with his advisers, and his advisers are probably telling him, " Listen, Bill, the only, Mr. President, we'll have it seem formal here, Miss President, the only way that you're going to get arms to the Bosnians is through Iran. The president probably put his head in his hands, and he thought, " But my God, what if this ever gets public? What will they do to me? They'll crucify me. I mean, you do remember, don't you, what they did to President Reagan for the arms deal with Iran? God help us if this should ever get public. I, I imagine they had quite a good round in the White House about this, and yet in the end they went for it. It's, it's cosmic irony, I suppose. Isn't it cosmic irony that Iran would be the only logical choice to get arms to the Bosnians.
 
-[01:36:05] Unknown Speaker 19:  
-Do
-
 [01:36:07] Art Bell:  
-You suppose the operation was run from the basement of the White House, folks? Wildcard line, you're on the air. Hello.
+Do you suppose the operation was run from the basement of the White House, folks? Wildcard line, you're on the air. Hello.
 
 [01:36:14] Caller 16:  
 Yeah. Good morning, Eric.
@@ -1087,37 +1054,37 @@ Yeah. Well, that's the taboo that says that we can't know who and what it is we 
 Are you going to shatter us all?
 
 [01:37:41] Caller 16:  
-No, it's a it's a mild thing, really. What it is is that you are an aperture by which the universe measures itself. Now think that one through for a
-
-[01:37:53] Unknown Speaker 20:  
-Minute.
+No, it's a it's a mild thing, really. What it is is that you are an aperture by which the universe measures itself. Now think that one through for a minute.
 
 [01:37:54] Art Bell:  
 An aperture by which the universe measures itself. All right. Well, I'll have to give that one more than just a moment's thought. I think. All right. Thank you. Thank you very much. How many people out there just fell to their knees and said, " Oh no! Oh my God! That's it! I'm an aperture." I'm a measurement of the entire universe. How many of you fell to your knees with that knowledge? East of the Rockies, you're on the air. Good morning.
 
 [01:38:27] Caller 17:  
-Hello. Hello. Is one of the New Age Antichrist
+Hello.
+
+[01:38:28] Art Bell:  
+Hello.
+
+[01:38:28] Caller 17:  
+Is this one of the New Age Antichrist teachers?
 
 [01:38:31] Art Bell:  
-Teachers? Yeah, that's me.
+Yeah, that's me.
 
 [01:38:33] Caller 17:  
 Did you know that the destiny of this earth is to be burned with fire, like the floods in the day of Noah?
 
 [01:38:41] Art Bell:  
-Well, which is it going to be? Shake,
+Well, which is it going to be? Shake, bake, or drown?
 
-[01:38:43] Caller 17:  
-Bake, or drown? By explosion or by collision, there will be a new heaven and a new earth. Destiny is fire. My army, the army of my Lord, will come with angels of His power, inflaming unquenchable, devouring, eternal flame,
+[01:38:44] Caller 17:  
+By explosion or by collision, there will be a new heaven and a new earth. Destiny is fire. My army, the army of my Lord, will come with angels of His power, inflaming unquenchable, devouring, eternal flame.
 
-[01:39:01] Unknown Speaker 21:  
-And
+[01:39:01] Art Bell:  
+Phew.
 
 [01:39:01] Caller 17:  
-There is only one God, Jesus Christ, the Alpha and Omega, the Great I Am, the Beginning and the End, the Bright and the Morning Star, the Beginning and the End of Lord of Lords and King of Kings, the Highest and Most Almighty. There's no other God,
-
-[01:39:21] Unknown Speaker 22:  
-Mister Bell.
+And there is only one God, Jesus Christ, the Alpha and Omega, the Great I Am, the Beginning and the End, the Bright and the Morning Star, the Beginning and the End of Lord of Lords and King of Kings, the Highest and Most Almighty. There's no other God, Mister Bell.
 
 [01:39:23] Art Bell:  
 Sounds like a. Sounds like a, sort of like a repeat of the Ten Commandments on the phone, doesn't it? The movie. As you listen to that voice talking of fire and brimstone, the Lord's vengeance, the fires, the floods. The only Lord God. Who's seen us worshiping idols of gold and jewels, raining down his wrath on the earth? Somehow or another, crashing a comet into us, crashing the sun into us, causing forty days or forty-one or two days of rain. They almost actually had that up there in the northwest here last month. Wasn't about a month ago. It's like listening to a to a religious movie or something. Listening to that guy. I know who he is. That's guys that I was the Antichrist. I recognize the voice and same line too. West of the Rockies, you're on the air. Good morning.
@@ -1356,14 +1323,14 @@ And then this is a nation who calls us the Great Satan, isn't it?
 [01:59:44] Caller 23 (Jack):  
 But the main thing about Iran-Contra was that they,
 
-[01:59:47] Unknown Speaker 25:  
-But
+[01:59:47] Art Bell:  
+But, but, what- wait, wait a minute.
 
 [01:59:47] Caller 23 (Jack):  
-But wait, wait a minute. The North was trading.
+Ollie North was trading-
 
 [01:59:49] Art Bell:  
-No, that wasn't the main thing. The main thing at the time, the main complaint. Look, I lived through it, sir. I was there. The main complaint was we dealt with a terrorist `nation.Com`e on, jog your memory.
+No, that wasn't the main thing. The main thing at the time, the main complaint. Look, I lived through it, sir. I was there. The main complaint was we dealt with a terrorist nation. Come on, jog your memory.
 
 [02:00:03] Caller 23 (Jack):  
 And like I say, the main thing was weapons for Americans, endangering every American on the planet.

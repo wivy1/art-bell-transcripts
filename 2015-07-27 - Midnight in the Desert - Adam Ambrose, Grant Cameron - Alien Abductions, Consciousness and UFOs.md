@@ -665,7 +665,7 @@ Let me give you a question. Question 185. 413 people replying. The question is, 
 Wow. Well, of course, they're probably on a site that kind of leans that way anyway, right?
 
 [01:07:55] Grant Cameron:  
-A site? Well, no, these are people that are being questioned. What's happened is they've gone to the experiencers to find out  the common elements in the experiencers.
+A site? Well, no, these are people that are being questioned. What's happened is they've, they've gone to the experiencers to find out the para- the, the common elements in the experiencers.
 
 [01:08:05] Art Bell:  
 All right. But what I'm saying is these are experiencers, so you would expect it to be skewed in that direction. For example, if somebody were to ask me a question, I've had a close encounter, and I'm heck yeah, I'm going to answer yes. Yeah, okay, so that's fair. All right, so if you would give me this thing that I'm hearing about with you about Vice President Dick Cheney, incidentally, they just found out where he was hiding. There's something to do with Cheney and UFOs. What's up?

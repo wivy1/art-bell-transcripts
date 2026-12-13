@@ -1475,7 +1475,7 @@ I see.
 Yeah. Well, it sounds like you're using that to achieve an altered state of consciousness.
 
 [02:25:49] Caller 6:  
-Yes, and I would like to collaborate with you about this if we could contact each other. I don't have email [unclear] to really give information, so I don't know what to do.
+Yes, and I would like to collaborate with you about this if we could contact each other. I don't have email to call Art, Art, Art Bell to really give information, so I don't know what to do.
 
 [02:25:59] Art Bell:  
 All right. Albert, is there a way that people can contact you?

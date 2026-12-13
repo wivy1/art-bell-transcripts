@@ -14,7 +14,7 @@ Art Bell, Somewhere in Time tonight, featuring Coast to Coast AM from December f
 From the High Desert and the Great American Southwest, I bid you all good evening and good morning, respectively, across these time zones stretching from the Tahitian and Hawaiian Islands
 
 [00:00:28] Art Bell:  
-And visions of candy canes, all the way across to the Caribbean and the U.S. Virgin Islands. Got it right that time. Down into South America and North, we believe all the way to the pole. This is Coast to Coast AM, and yes, we're live talk radio all night long, and we go eclectic. This morning, my guest is going to be David Kagan. What a great surprise it was! As you know, I'm a great science fiction fan. I guess everybody knows that by now. Only we're going to mix a little science fiction with a little science fact. David wrote a book called Sunstroke that I had read some number of years ago. Is actually one of my favorites in the genre of the Andromeda strain genre. Yes, but certainly a different kind of book. Thing about this book, though, is that this novel you see is based on the true life 19 and one half million dollar alternative energy proposal prepared by NASA and the Department of Energy. The story explores the disastrous potential of this particular project. Someday could certainly be fact, and we'll find out how far they're going with it or intend to go with it, and exactly what it's all about. But I can tell you this much: as you know, we need alternative energy very much, and some people work on cold fusion or zero point zero point energy and you know various machines. Well, this is a real project.To put a satellite in orbit, where of course without without the dense you know atmosphere, why you can collect sunlight in a very very efficient manner and convert it to energy. Then, of course, you've got a problem of how to get it down to the earth. You can't run a cable, so you you what you can do is send it by microwave. And that is how sunstroke begins. He's written another book as well, and we will explore that. So it'll be a science fiction laden, fun kind of morning this morning, and I think you're going to enjoy it. Stay tuned because that is coming up next. it it really is pretty cool, you know, to read a book and be a fan of an author, a book for a long time, and then suddenly get a letter from him with a second copy. Now I have two copies of Sunstroke. This one signed, I might add. You know, it's something that you've really enjoyed years ago, and and then to get a letter and find out he's a fan of the show, has been listening to the show. That's David Kagan. Since 1986, Mr. Kagan has headed the Spectroscan Corporation, that being a consulting firm specializing in metallurgical testing and analysis of ferrous and non-ferrous alloys and composite materials. The company employs various non-destructive inspection techniques, including ultrasonics, radio radiography, radiography, I guess it would be, and eddy current electrical conductivity. Kagan is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. He has been under contract with the quality control research and development department at Northrop, the California-based manufacturer of the Stealth B two bomber. That takes me back to the composite materials part, and the MX missile. Kagan has participated in the nondestructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards Air Force Base. A lot of you know where that is, about 75 miles northeast of LA. Also served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, for the Garrett Auxiliary Power Division in Tempe, Arizona, and for other firms and military bases throughout the state of Arizona. So, he's got the right background. That's for darn sure. and as I told you, I loved his book, Sunstroke. Here he is, David Kagan. David, are you there?
+And visions of candy canes, all the way across to the Caribbean and the U.S. Virgin Islands. Got it right that time. Down into South America and North, we believe all the way to the pole. This is Coast to Coast AM, and yes, we're live talk radio all night long, and we go eclectic. This morning, my guest is going to be David Kagan. What a great surprise it was! As you know, I'm a great science fiction fan. I guess everybody knows that by now. Only we're going to mix a little science fiction with a little science fact. David wrote a book called Sunstroke that I had read some number of years ago. Is actually one of my favorites in the genre of the Andromeda strain genre. Yes, but certainly a different kind of book. Thing about this book, though, is that this novel you see is based on the true life 19 and one half million dollar alternative energy proposal prepared by NASA and the Department of Energy. The story explores the disastrous potential of this particular project. Someday could certainly be fact, and we'll find out how far they're going with it or intend to go with it, and exactly what it's all about. But I can tell you this much: as you know, we need alternative energy very much, and some people work on cold fusion or zero point zero point energy and you know various machines. Well, this is a real project. To put a satellite in orbit, where of course without without the dense you know atmosphere, why you can collect sunlight in a very very efficient manner and convert it to energy. Then, of course, you've got a problem of how to get it down to the earth. You can't run a cable, so you you what you can do is send it by microwave. And that is how sunstroke begins. He's written another book as well, and we will explore that. So it'll be a science fiction laden, fun kind of morning this morning, and I think you're going to enjoy it. Stay tuned because that is coming up next. it it really is pretty cool, you know, to read a book and be a fan of an author, a book for a long time, and then suddenly get a letter from him with a second copy. Now I have two copies of Sunstroke. This one signed, I might add. You know, it's something that you've really enjoyed years ago, and and then to get a letter and find out he's a fan of the show, has been listening to the show. That's David Kagan. Since 1986, Mr. Kagan has headed the Spectroscan Corporation, that being a consulting firm specializing in metallurgical testing and analysis of ferrous and non-ferrous alloys and composite materials. The company employs various non-destructive inspection techniques, including ultrasonics, radio radiography, radiography, I guess it would be, and eddy current electrical conductivity. Kagan is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. He has been under contract with the quality control research and development department at Northrop, the California-based manufacturer of the Stealth B two bomber. That takes me back to the composite materials part, and the MX missile. Kagan has participated in the nondestructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards Air Force Base. A lot of you know where that is, about 75 miles northeast of LA. Also served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, for the Garrett Auxiliary Power Division in Tempe, Arizona, and for other firms and military bases throughout the state of Arizona. So, he's got the right background. That's for darn sure. and as I told you, I loved his book, Sunstroke. Here he is, David Kagan. David, are you there?
 
 [00:05:23] David Kagan:  
 Yes, Mr. Bell, and I want to thank you for having me on your coast to coast show. I'm real proud to be here with you tonight.
@@ -224,16 +224,10 @@ These are the intensities we're talking about. It's frightening. I was horrified
 Well, it's a double-edged sword. It is energy that doesn't exactly pollute or requires to store high-level nuclear waste.
 
 [00:16:25] David Kagan:  
-That's
-
-[00:16:26] Unknown Speaker 2:  
-Absolutely
-
-[00:16:26] David Kagan:  
-Correct.
+That's absolutely correct. Yes.
 
 [00:16:27] Art Bell:  
-So you know there is a good side to this, but I have a million questions. For example, what effect? Now it it will burn through microwave its way through all levels of the atmosphere from space right on down to the very bottom to Earth.
+So, so, you know there is a good side to this, but I have a million questions. For example, what effect? Now it it will burn through microwave its way through all levels of the atmosphere from space right on down to the very bottom to Earth.
 
 [00:16:44] David Kagan:  
 That's correct.
@@ -248,10 +242,19 @@ We will go into this. I'll take it one point at a time. I'm very very glad you a
 This is how radio stations bounce their signals at night. Yes. We bounce it off the ionosphere and back down to Earth, and that's how you can hear long distances at night.
 
 [00:17:24] David Kagan:  
-Right, and you're going to be in big time trouble once the satellite is operational. Because, yes, because it's been established by the EPA by their own studies that the terrestrial radio television communications within a 3,000 square mile radius of the Rectenna site will be affected. They'll be impacted, perhaps severely. Stations will go off the air. What? Yes, and the way to get around that, according to their proposal, is a system of time schedules be arranged where stations will be allotted a certain amount of time in that
+Right, and you're going to be in big time trouble once the satellite is operational. Because, yes, because it's been established by the EPA by their own studies that the terrestrial radio television communications within a 3,000 square mile radius of the Rectenna site will be affected. They'll be impacted, perhaps severely. Stations will go off the air.
 
-[00:18:05] David Kagan:  
-That radius to broadcast. The rest of the time, which will be most of the twenty four hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
+[00:17:52] Art Bell:  
+What?
+
+[00:17:53] David Kagan:  
+Yes, and the way to get around that, according to their proposal, is a system of time schedules be arranged where stations will be allotted a certain amount of time
+
+[00:18:04] Art Bell:  
+What?
+
+[00:18:04] David Kagan:  
+In that, that radius to broadcast. The rest of the time, which will be most of the twenty four hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
 
 [00:18:15] Art Bell:  
 Can't do that.
@@ -440,13 +443,25 @@ You read the book by Eugene Burdick, and you'll understand why I shudder wheneve
 Right.
 
 [00:33:17] David Kagan:  
-I will explain it as in simple terms as I can. The Energy Department says that each of these one hundred and fifty seven thousand klystron tubes within the satellite's microwave transmitter in space, these klystron tubes will be phased, or that means properly adjusted, to provide a uniform power beam and to enable the beam to be aimed to be directed at that retenna. Now, they claim that each crystron, each individual crystron tube, will be automatically adjusted to a high frequency pilot signal, which will be continuously broadcast to the satellite by a ground-based radio transmitter installed in the retenna, the receiving antenna on the ground. Now, they say if the satellite begins to wander for some reason the thrusters don't work, they say if this occurs, this pilot signal will be lost and the crystrons will automatically shut right to a harmless power level. Now,Sure, the I'm sure that'll happen. the The solar power satellite is just too huge, too complex for the so-called fail-safe system to work. Now, what if an object in space, say a large meteoroid or a man-made object, collides with the solar power satellite, causes it to drift while at the same time knocks the fail-safe devices out of whack? Then what? Well, I can assure you, people will die. That's what will happen. And the land and water, the oceans, they'll all be devastated by intense heat. This isn't sunstroke. This is the crux of the book. This. breakdown of the so-called failsafe system occurs in Sunstroke, and this is what makes the book a thriller. This is what causes people to die in the book again and again, when the solar-powered satellite goes out of control, and aims its microwave beam down at the Earth at random. People, of course, aircraft, vessels-they get caught in this beam from time to time, and of course, everybody aboard these craft dies horribly. Sure. That's what Sunstroke
+I will explain it as in simple terms as I can. The Energy Department says that each of these one hundred and fifty seven thousand klystron tubes within the satellite's microwave transmitter in space, these klystron tubes will be phased, or that means properly adjusted, to provide a uniform power beam and to enable the beam to be aimed to be directed at that retenna. Now, they claim that each crystron, each individual crystron tube, will be automatically adjusted to a high frequency pilot signal, which will be continuously broadcast to the satellite by a ground-based radio transmitter installed in the retenna, the receiving antenna on the ground. Now, they say if the satellite begins to wander for some reason the thrusters don't work, they say if this occurs, this pilot signal will be lost and the crystrons will automatically shut right to a harmless power level. Now, Sure, the I'm sure that'll happen. the The solar power satellite is just too huge, too complex for the so-called fail-safe system to work. Now, what if an object in space, say a large meteoroid or a man-made object, collides with the solar power satellite, causes it to drift while at the same time knocks the fail-safe devices out of whack? Then what? Well, I can assure you, people will die. That's what will happen. And the land and water, the oceans, they'll all be devastated by intense heat. This isn't sunstroke. This is the crux of the book. This. breakdown of the so-called failsafe system occurs in Sunstroke, and this is what makes the book a thriller. This is what causes people to die in the book again and again, when the solar-powered satellite goes out of control, and aims its microwave beam down at the Earth at random. People, of course, aircraft, vessels-they get caught in this beam from time to time, and of course, everybody aboard these craft dies horribly.
+
+[00:35:48] Art Bell:  
+Sure.
+
+[00:35:48] David Kagan:  
+That's what Sunstroke-
 
 [00:35:51] Art Bell:  
-Cooks you alive. Yes,
+Cooks you alive.
+
+[00:35:51] David Kagan:  
+Is about.
+
+[00:35:52] Art Bell:  
+Yep.
 
 [00:35:52] David Kagan:  
-Sir. They are people will be roasted to death, just like as I mentioned earlier, a dinner being popped into a microwave oven on high.
+Yes, sir. They are- people will be roasted to death, just like as I mentioned earlier, a dinner being popped into a microwave oven on high.
 
 [00:36:01] Art Bell:  
 All right. This may be utterly and totally unrelated, but let me try it out on you. We have we have a real phenomenon going on all over the world. This thing called crop circles. Yes.
@@ -740,7 +755,7 @@ To make it could make it even hotter quickly. Listen, we've got a break here at 
 You're listening to Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 15th, listening to Art Bell somewhere in time on Premiere Radio Networks tonight, an encore presentation of Costa Costam from December fifteenth, nineteen ninety five.
 
 [01:02:57] Art Bell:  
-Okay, here I am once again, a solar powered satellite, actually being planned for eventual deployment with our shuttle, something that would collect energy, beam it back to Earth in the form of microwaves to be collected by resonant antennas on the ground. And they say nothing can go wrong. And I'm sure they say it wouldn't be a weapon. But how many of us believe that? Hold up your hands out there. We'll get back to David Kagan and his book Sunstroke, and we're going to go beyond here in a few moments. And then, yes, we'll get the lines open.All right, David, are you there?
+Okay, here I am once again, a solar powered satellite, actually being planned for eventual deployment with our shuttle, something that would collect energy, beam it back to Earth in the form of microwaves to be collected by resonant antennas on the ground. And they say nothing can go wrong. And I'm sure they say it wouldn't be a weapon. But how many of us believe that? Hold up your hands out there. We'll get back to David Kagan and his book Sunstroke, and we're going to go beyond here in a few moments. And then, yes, we'll get the lines open. All right, David, are you there?
 
 [01:03:47] David Kagan:  
 Yes, Mister Bell, I'm right here.
@@ -749,7 +764,7 @@ Yes, Mister Bell, I'm right here.
 Okay, Art, your guest presents a contradictory premise. If the satellite is geostationary over a receiving site on the ground, it cannot be in sunlight 24 hours a day because the Earth and the receiving site turn. Please explain.
 
 [01:04:07] David Kagan:  
-Very briefly, a satellite in geosynchronous orbit, whether it's a gigantic solar power satellite or whether it's an RCA Comsat communication satellite, when it's in geosynchronous fixed orbit, it is exposed to sunlight 24 hours a day.There is no question about it. For the simple fact that these satellites are located above the equator of South America,
+Very briefly, a satellite in geosynchronous orbit, whether it's a gigantic solar power satellite or whether it's an RCA Comsat communication satellite, when it's in geosynchronous fixed orbit, it is exposed to sunlight 24 hours a day. There is no question about it. For the simple fact that these satellites are located above the equator of South America,
 
 [01:04:43] Art Bell:  
 It's true.
@@ -824,16 +839,13 @@ Far more intense than normal radar. Now, I've had the exceptional experience of 
 Sure.
 
 [01:08:57] David Kagan:  
-And now I've been there at night on an inspection tour of their T-38, the trainer jets, I've been called in to do some troubleshooting, do some ultrasonic testing, and during the nighttime hours, I've been fortunate enough to observe their large, very large array of radar units. And at night, the elements glow. They glow an ionized gaseous blue color because the the air around them is
+And now I've been there at night on an inspection tour of their T-38, the trainer jets, I've been called in to do some troubleshooting, do some ultrasonic testing, and during the nighttime hours, I've been fortunate enough to observe their large, very large array of radar units. And at night, the elements glow. They glow an ionized gaseous blue color because the the air around them are- is ionized.
 
 [01:09:29] Art Bell:  
-Ionized. Is ionized. Right
-
-[01:09:30] Unknown Speaker 3:  
-Now
+Is ionized. Yes.
 
 [01:09:30] David Kagan:  
-At night, in regards to the receiving antenna, the rectenna for a solar power satellite, if you are observing the rectenna area at night, you will see a considerable bluish glow as the air molecules become ionized from light of micro waves. Yeah, that
+Right. Now at night, in regards to the receiving antenna, the rectenna for a solar power satellite, if you are observing the rectenna area at night, you will see a considerable bluish glow as the air molecules become ionized from light of micro waves. Yeah, that
 
 [01:09:49] Art Bell:  
 Would make sense. But there would not in the actual beam itself.
@@ -869,7 +881,7 @@ Bright
 As a
 
 [01:11:45] David Kagan:  
-Quarter moon. Yes, this is established. This is all in the documents that are available in certain quarters. The this has been written up. Now, something that bright will interfere with optical astronomy.This has been written up. Oh, I'm
+Quarter moon. Yes, this is established. This is all in the documents that are available in certain quarters. The this has been written up. Now, something that bright will interfere with optical astronomy. This has been written up. Oh, I'm
 
 [01:12:01] Art Bell:  
 Sure it would.
@@ -977,7 +989,7 @@ Doom Watch very basically recounts a five-day crisis that begins when a top-secr
 All right.
 
 [01:18:42] David Kagan:  
-As you're well aware of,Atmospheric scientists at UCLA and UC Irvine, they're exploring the idea and proposing a strategy to the government at this time of injecting into the stratosphere two exotic gases. These are chemicals based on the propane, ethane, and pentane molecules, and they're proposing that these exotic gases be released into the atmosphere to combine with the chlorofluorocarbons, which the CFCs, everybody knows, is stripping away the
+As you're well aware of, Atmospheric scientists at UCLA and UC Irvine, they're exploring the idea and proposing a strategy to the government at this time of injecting into the stratosphere two exotic gases. These are chemicals based on the propane, ethane, and pentane molecules, and they're proposing that these exotic gases be released into the atmosphere to combine with the chlorofluorocarbons, which the CFCs, everybody knows, is stripping away the
 
 [01:19:19] Art Bell:  
 Ozone. Ozone, right?
@@ -1157,7 +1169,7 @@ This is the problem. And in regards to using the Schaffy field against the Germa
 So so even if you were shielded, in other words, directly above you, there would be reflections that would be occurring from every angle.
 
 [01:35:00] David Kagan:  
-That's correct, absolutely correct. Oh my! There's no way of escaping it. Basically, sure. If you see, Mr. Bell, if you see a bright, unblinking, fixed light in the night sky above you,Just be advised. Seek shelter in a basement or cellar. Stay there until further notice. Maybe, maybe you will survive.
+That's correct, absolutely correct. Oh my! There's no way of escaping it. Basically, sure. If you see, Mr. Bell, if you see a bright, unblinking, fixed light in the night sky above you, Just be advised. Seek shelter in a basement or cellar. Stay there until further notice. Maybe, maybe you will survive.
 
 [01:35:27] Art Bell:  
 You're referring to if this satellite were to be orbiting. That's
@@ -1225,8 +1237,8 @@ That's correct. That's what happens in sunstroke. That's what happens in doom wa
 [01:39:18] Art Bell:  
 Maybe. Maybe we won't be around. Yeah, to live with it. East of the Rockies, you're on the air with David Kagan. Hi.
 
-[01:39:25] Caller 3:  
-Yeah, my name is Jim. I'm from Fayetteville, Arkansas.
+[01:39:25] Caller 3 (Jim):  
+Yeah, my name is Jim, calling from Fayetteville, Arkansas.
 
 [01:39:28] Art Bell:  
 Fayetteville, Arkansas. Hi, Jim. You're going to have to speak up good and loud for us.
@@ -1340,10 +1352,10 @@ Yes,
 Mr. Bell is in reference to the Arkansas caller. He mentioned about a ball of light. Oh yes. What brings to mind is ball lightning. That's also another possible explanation for his sighting.
 
 [01:49:20] Art Bell:  
-Sure, it could have been anything. East of the Rockies, you're on the air with David Kagan.
+Sure, it could have been anything. East of the Rockies, you're on the air with David Kagan. Hi.
 
 [01:49:25] Caller 5:  
-Hi. Hi, Art. Excellent program tonight.
+Hi, Art. Excellent program tonight.
 
 [01:49:27] Art Bell:  
 Thank you. Where are you?
@@ -1354,20 +1366,14 @@ Austin, Texas.
 [01:49:29] Art Bell:  
 Austin. All right.
 
-[01:49:31] Unknown Speaker 7:  
-Couple of questions. First of all, I'm sure David is aware that these CFC gases, chloro chloro carbons, are actually much heavier than ambient atmospheric air, and that there is no CFC gases up at altitude. And in fact, if you take a can of Freon and put some in a balloon, tie the balloon, it will sink to the floor rather than rise as it would if it had helium in it. So, my question has to do with them spraying those gases from the aircraft, ostensibly, or the excuse that they're giving is to go up there and gobble up the CFCs. But there are no CFCs up there damaging the ozone. All
+[01:49:31] Caller 5:  
+Couple of questions. First of all, I'm sure David is aware that these CFC gases, chloro chloro carbons, are actually much heavier than ambient atmospheric air, and that there is no CFC gases up at altitude. And in fact, if you take a can of Freon and put some in a balloon, tie the balloon, it will sink to the floor rather than rise as it would if it had helium in it. So, my question has to do with them spraying those gases from the aircraft, ostensibly, or the excuse that they're giving is to go up there and gobble up the CFCs. But there are no CFCs up there damaging the ozone.
 
 [01:50:14] Art Bell:  
-Right. Well, that of course is a great controversy, but so
+All right. Well, that of course is a great controversy, but, um, let-
 
-[01:50:17] Unknown Speaker 7:  
-What are they up
-
-[01:50:18] Art Bell:  
-To? Is
-
-[01:50:18] Unknown Speaker 7:  
-Is the first question.
+[01:50:17] Caller 5:  
+So, so what are they up to is, is the first question.
 
 [01:50:20] Art Bell:  
 All right. First, hold on. Stop there, David. Do you agree with that premise regarding CFCs?
@@ -1391,10 +1397,10 @@ Yes, one of the stated purposes of HAARP, the project in Alaska, another black p
 Yes,
 
 [01:51:43] Unknown Speaker 7:  
-Is the actual altering of the ionosphere? They even admit that that is the purpose of
+Is the actual altering of the ionosphere. They even admit that that is the purpose of the-
 
 [01:51:49] Art Bell:  
-Them. Well, they say it heating the ionosphere.
+Well, they say it, heating the ionosphere.
 
 [01:51:51] David Kagan:  
 Yes, turning it into a plasma,
@@ -1523,10 +1529,10 @@ Certainly no.
 Wildcard line, you're on the air with David Kagan. Hi.
 
 [01:57:10] Caller 7:  
-Hello, Art. KABC, Los Angeles. Yes,
+Hello, Art. KABC, Los Angeles.
 
 [01:57:12] Art Bell:  
-Sir.
+Yes, sir.
 
 [01:57:14] Caller 7:  
 Mr. Kagan, in Southwest Texas, there's an optical phenomenon they see. They call the Marfa lights. There's slow moving lights they see in the horizon. Have you ever heard of that, or have any idea what that might be?
@@ -1547,13 +1553,16 @@ There is a possibility that the atmosphere over that area is charged.
 Okay.
 
 [01:57:54] David Kagan:  
+And it is-
+
+[01:57:55] Art Bell:  
 Good answer.
 
-[01:57:55] Unknown Speaker 1:  
-Could
+[01:57:55] Caller 7:  
+Yep.
 
-[01:57:56] Unknown Speaker 8:  
-Be.
+[01:57:56] Art Bell:  
+Could be.
 
 [01:57:56] David Kagan:  
 It is conducting these bursts. It's conducting the electrical charges that are formed when the cosmic ray bursts hit the atmosphere, and or it is actually inducing ball lightning phenomena.
@@ -1643,7 +1652,7 @@ You're listening to Art Bell, somewhere in time, on Premiere Radio Networks. Ton
 Art Bell, somewhere in time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from December fifteenth, nineteen ninety five.
 
 [02:03:47] Art Bell:  
-Morning, everybody. In a moment, we dive into two way talk radio. I'll update the news quickly. We'll spend the next two hours intimately together. Now, the news. There is not much happening in Bosnia. The word is go. The weather says, " Oh no." Actually, nothing has moved. Landed in Tuzla for two days now. Forecast more of the same. There is a system keeping low clouds, fog, whatever you want to call it, down to ground level, and no airplanes can even see the airport there. So, the word is what the military always has: hurry up and wait. All over Europe, men and equipment bottle up and wait. The alternatives, if this weather continues, are not good. Fly into Sarajevo, then drive 900 to 1,000 miles into Tuusula. Not good. I'd rather wait for the weather. Brokaw Tom is also stuck in at Ramstein Air Force Base in Germany, and he has been on the aircraft going in one of the first aircraft going into Tuusula, and he's not been able to get in either. So the nightly report is from Mr. Brokaw is coming from Germany. The budget talks turned ugly, broke off. Government begins partial shutdown or did so at midnight tonight, today. It's not going to be a big deal until Monday. Republicans accuse the president of using phony economic assumptions in his proposal. President says the Republicans' budget is just all wrong. Anyway, they'll begin to lay off the non-essential, or is it non-emergency workers? I really like non-emergency myself, because the clear implication is that when they get the budget straightened out, and they bring the workers back. The emergency resumes. I can't get away from that. Anyway, if they get laid off, I think it's just going to be a big Christmas present for them, because as you recall, they get paid, working or not. They get paid. Now, when you get laid off, how many of you get paid? I got laid off once from ITT, and I recall very well they didn't pay me. So a little extra Christmas time off with pay might not sound so bad to government workers, I am sure. Bad news on the drug war, and this-oh, this is really awful news. I mean, really awful. Try and imagine this. Oh, every we. I think it's every three years we do a big survey. University of Michigan does it, and this is the third survey in a row. Smoking and drug use are way up among teenagers. Now, when I say way up, listen to the numbers. One in three high school seniors smoke cigarettes. It's up twenty percent since 1991. Six hundred and fifty-eight thousand eighth graders smoke cigarettes, up thirty-three percent since 1991, fifty percent or one of every two students, all students, now admit using illegal or illicit drugs, drugs of some sort, before finishing high school. Now, that's the good news. Here comes the bad news. Marijuana use is up fifty-eight percent since 1991. Now, I said fifty-eight percent. Five hundred and forty-four thousand eighth graders admit to using marijuana now. Since last surveyed, that is an increase of one 158 percent. Holy mackerel! Now, in the 80s, we had a sharp decline in drug use among young people. It is now up, not just marginally up, not just a little bit up, but it is up alarmingly. It is up at absolutely epidemic levels. Very perplexing indeed. Could it be related to the quickening or something like that? I don't know, but it is indeed quite perplexing. Whitewater, the nine o'clock in the morning deadline came and went, and nobody from the White House turned over a blessed thing. So the Whitewater committee quickly voted to fight, in other words, to fight the White House. The full Senate will likely follow in voting, and then we we have big trouble. It'll go straight to the courts, and we will have a constitutional crisis, as we had during Watergate. So there you are. That's where Whitewater is, and surely it is going to the courts. Surely, as in Whitewater, it will be delayed until after the election, and then I'm sure, just like Whitewater, it will begin breaking day by day by day. My God, there's a lot of parallels. The Army investigating its ranks for Nazis, white supremacists, skinheads. They are finding connections between the Army and members of militia at Fort Carson, Colorado; Fort Bragg, North Carolina; Fort Benning, Georgia; Fort Devens, Massachusetts. That's kind of worrisome too, huh? And then there was yesterday's story that you may still wish to comment on, because it sure has not left me. It involves the poor 38 year old man who received the baboon white cells. They completely he's got AIDS and he's dying and it's awful. And so they destroyed with radiation his entire immune system. What was left of it gone now, and they injected him with white white cells from a baboon. The hope is the baboon white cells will multiply and create literally a new immune system inside the human being, a baboon one, one that can fight and will fight AIDS. Now he would remain HIV positive, just wouldn't get AIDS. Interesting, interesting media observation. During the program yesterday morning, ABC News ran, and I confirmed so that I'm not called crazy by going to call after call after call after call that there were a number of scientists, medical people, who said this yes does represent a threat or a possible threat to all of mankind. Now, that definitely aired last night, I guarantee. But today, the only news about this man was that he is doing well,And his condition is reasonable, and they will not know for several months what is going to happen here. And that is the only news. Were there any scientists interviewed by anybody who said anything at all about what we heard last night? No. It's like the curtain came down on that part of the news. It is one of the most interesting aspects of the American media that I think I have observed in all my years, and that is that somehow a piece of news can come out, and even if it is absolutely true, the next day it's gone,Just like that, just like it evaporated into thin air. This from Rose in Mesa, Arizona. Art regarding baboon to human bone marrow transplant. Yes, Art, you're right about funny little feeling in the back of your head. I doubt if many animal rights groups will take this on, since they tend to object to animals in research on moral and ethical grounds. Few have the guts to object on medical grounds. This said, animal research hurts animals. Unfortunately, it also maims and kills humans in many instances. The smallpox vaccine was derived from monkey kidney tissue. Later on, Sabon produced a live weakened polio vaccine, also derived from monkey kidney tissue. It was an unfortunate choice, since monkeys are known to harbor more than sixty viruses, some of them dangerous to humans. The SV40 virus from monkey kidney cells has been detected in patients who died of brain cancer. One of the herpes viruses is the is an inconvenience to monkeys but fatal to man. Some scientists fear that a virus originally found in monkey kidney tissue might be linked to multiple sclerosis.I won't bore you at this time with the lengthy list of medicines and procedures that have been discovered without animal research. Animal research retards true science by giving misleading results. So there you are, and that and a part of the story. Now, well, there were two things that bugged me. One, if there really was a risk to all of mankind, nobody bothered to ask us. Nobody allowed us to debate it. Perhaps they consider that we are not sufficiently well informed to engage in a debate that nevertheless involves our possible future. That's point one that bothers me. The second point is that the story, as it broke yesterday morning, quickly sort of evaporated and became nothing more than a condition report on the man during the main news today. Only in America. Now, I think we are ready. Let us begin. Open line talk radio. Anything that's on your mind is fair game. East of the Rockies, you're on the air.
+Morning, everybody. In a moment, we dive into two way talk radio. I'll update the news quickly. We'll spend the next two hours intimately together. Now, the news. There is not much happening in Bosnia. The word is go. The weather says, " Oh no." Actually, nothing has moved. Landed in Tuzla for two days now. Forecast more of the same. There is a system keeping low clouds, fog, whatever you want to call it, down to ground level, and no airplanes can even see the airport there. So, the word is what the military always has: hurry up and wait. All over Europe, men and equipment bottle up and wait. The alternatives, if this weather continues, are not good. Fly into Sarajevo, then drive 900 to 1,000 miles into Tuusula. Not good. I'd rather wait for the weather. Brokaw Tom is also stuck in at Ramstein Air Force Base in Germany, and he has been on the aircraft going in one of the first aircraft going into Tuusula, and he's not been able to get in either. So the nightly report is from Mr. Brokaw is coming from Germany. The budget talks turned ugly, broke off. Government begins partial shutdown or did so at midnight tonight, today. It's not going to be a big deal until Monday. Republicans accuse the president of using phony economic assumptions in his proposal. President says the Republicans' budget is just all wrong. Anyway, they'll begin to lay off the non-essential, or is it non-emergency workers? I really like non-emergency myself, because the clear implication is that when they get the budget straightened out, and they bring the workers back. The emergency resumes. I can't get away from that. Anyway, if they get laid off, I think it's just going to be a big Christmas present for them, because as you recall, they get paid, working or not. They get paid. Now, when you get laid off, how many of you get paid? I got laid off once from ITT, and I recall very well they didn't pay me. So a little extra Christmas time off with pay might not sound so bad to government workers, I am sure. Bad news on the drug war, and this-oh, this is really awful news. I mean, really awful. Try and imagine this. Oh, every we. I think it's every three years we do a big survey. University of Michigan does it, and this is the third survey in a row. Smoking and drug use are way up among teenagers. Now, when I say way up, listen to the numbers. One in three high school seniors smoke cigarettes. It's up twenty percent since 1991. Six hundred and fifty-eight thousand eighth graders smoke cigarettes, up thirty-three percent since 1991, fifty percent or one of every two students, all students, now admit using illegal or illicit drugs, drugs of some sort, before finishing high school. Now, that's the good news. Here comes the bad news. Marijuana use is up fifty-eight percent since 1991. Now, I said fifty-eight percent. Five hundred and forty-four thousand eighth graders admit to using marijuana now. Since last surveyed, that is an increase of one 158 percent. Holy mackerel! Now, in the 80s, we had a sharp decline in drug use among young people. It is now up, not just marginally up, not just a little bit up, but it is up alarmingly. It is up at absolutely epidemic levels. Very perplexing indeed. Could it be related to the quickening or something like that? I don't know, but it is indeed quite perplexing. Whitewater, the nine o'clock in the morning deadline came and went, and nobody from the White House turned over a blessed thing. So the Whitewater committee quickly voted to fight, in other words, to fight the White House. The full Senate will likely follow in voting, and then we we have big trouble. It'll go straight to the courts, and we will have a constitutional crisis, as we had during Watergate. So there you are. That's where Whitewater is, and surely it is going to the courts. Surely, as in Whitewater, it will be delayed until after the election, and then I'm sure, just like Whitewater, it will begin breaking day by day by day. My God, there's a lot of parallels. The Army investigating its ranks for Nazis, white supremacists, skinheads. They are finding connections between the Army and members of militia at Fort Carson, Colorado; Fort Bragg, North Carolina; Fort Benning, Georgia; Fort Devens, Massachusetts. That's kind of worrisome too, huh? And then there was yesterday's story that you may still wish to comment on, because it sure has not left me. It involves the poor 38 year old man who received the baboon white cells. They completely he's got AIDS and he's dying and it's awful. And so they destroyed with radiation his entire immune system. What was left of it gone now, and they injected him with white white cells from a baboon. The hope is the baboon white cells will multiply and create literally a new immune system inside the human being, a baboon one, one that can fight and will fight AIDS. Now he would remain HIV positive, just wouldn't get AIDS. Interesting, interesting media observation. During the program yesterday morning, ABC News ran, and I confirmed so that I'm not called crazy by going to call after call after call after call that there were a number of scientists, medical people, who said this yes does represent a threat or a possible threat to all of mankind. Now, that definitely aired last night, I guarantee. But today, the only news about this man was that he is doing well, And his condition is reasonable, and they will not know for several months what is going to happen here. And that is the only news. Were there any scientists interviewed by anybody who said anything at all about what we heard last night? No. It's like the curtain came down on that part of the news. It is one of the most interesting aspects of the American media that I think I have observed in all my years, and that is that somehow a piece of news can come out, and even if it is absolutely true, the next day it's gone, Just like that, just like it evaporated into thin air. This from Rose in Mesa, Arizona. Art regarding baboon to human bone marrow transplant. Yes, Art, you're right about funny little feeling in the back of your head. I doubt if many animal rights groups will take this on, since they tend to object to animals in research on moral and ethical grounds. Few have the guts to object on medical grounds. This said, animal research hurts animals. Unfortunately, it also maims and kills humans in many instances. The smallpox vaccine was derived from monkey kidney tissue. Later on, Sabon produced a live weakened polio vaccine, also derived from monkey kidney tissue. It was an unfortunate choice, since monkeys are known to harbor more than sixty viruses, some of them dangerous to humans. The SV40 virus from monkey kidney cells has been detected in patients who died of brain cancer. One of the herpes viruses is the is an inconvenience to monkeys but fatal to man. Some scientists fear that a virus originally found in monkey kidney tissue might be linked to multiple sclerosis. I won't bore you at this time with the lengthy list of medicines and procedures that have been discovered without animal research. Animal research retards true science by giving misleading results. So there you are, and that and a part of the story. Now, well, there were two things that bugged me. One, if there really was a risk to all of mankind, nobody bothered to ask us. Nobody allowed us to debate it. Perhaps they consider that we are not sufficiently well informed to engage in a debate that nevertheless involves our possible future. That's point one that bothers me. The second point is that the story, as it broke yesterday morning, quickly sort of evaporated and became nothing more than a condition report on the man during the main news today. Only in America. Now, I think we are ready. Let us begin. Open line talk radio. Anything that's on your mind is fair game. East of the Rockies, you're on the air.
 
 [02:15:28] Caller 9:  
 Hello, Art. Hello. This is the Art Bell for President campaign headquarters in Oklahoma City.
@@ -1697,22 +1706,34 @@ And Clarice would love that. It
 Would. It would be a surprise, and and and you think I I have no comment about that. Goodbye, sir. Before you get me in any more trouble. Goodbye. There in Oklahoma City. Ah, gee. I go have an operation first. Wildcard line, you're on the air. Hello.
 
 [02:17:33] Caller 10:  
-Hello. Hello. Yes, this is Darrell.
+Hello?
 
-[02:17:34] Art Bell:  
+[02:17:33] Art Bell:  
+Hello.
+
+[02:17:34] Caller 10:  
+Yes, this is Art Bell?
+
+[02:17:35] Art Bell:  
 Yes.
 
 [02:17:35] Caller 10:  
 Oh.
 
 [02:17:36] Art Bell:  
-Turn your radio
+Turn your radio off.
 
-[02:17:36] Caller 10:  
-On. Okay. One sec.
+[02:17:37] Caller 10:  
+Okay, one sec.
 
 [02:17:39] Art Bell:  
-Everybody's got to do that. Turn their radio off. We have a delay. This come here. Messes with your mind. Yes, sir. Where are you?
+Everybody's got to do that. Turn their radio off. We have a delay system here.
+
+[02:17:44] Caller 10:  
+Yes.
+
+[02:17:44] Art Bell:  
+Messes with your mind. Yes, sir. Where are you?
 
 [02:17:46] Caller 10:  
 I am in Mountain View, California. Okay. And I think you have a really great show on a very broad variety of subjects.
@@ -1814,16 +1835,16 @@ No, no, no,
 No no. Sorry.
 
 [02:19:31] Art Bell:  
-Numbers count. Eight four nine nine. Nine
+Numbers count. Eight four nine nine.
 
-[02:19:34] Unknown Speaker 10:  
-Nine.
+[02:19:34] Caller 10:  
+Nine nine.
 
 [02:19:34] Art Bell:  
 Yes.
 
 [02:19:35] Caller 10:  
-Okay, it will be up to you in a shortly.
+Okay, it'll be up to you in a- shortly.
 
 [02:19:37] Art Bell:  
 All right, I'll be looking forward to it. Thank you. Maybe I'll build one. East of the Rockies, you're on the air.
@@ -1994,17 +2015,17 @@ Sure. Have
 [02:34:06] Art Bell:  
 A good evening, Art. Yes, thank you very much. There are never father ships. Never father ships. Why not? Why always mother ships? Huh? Never father ships. Seems sexist to me. West of the Rockies, you're on the air, Top of the Morning.
 
-[02:34:27] Caller 14:  
+[02:34:27] Caller 14 (Tom):  
 Hey, Art.
 
 [02:34:28] Art Bell:  
 Hello.
 
 [02:34:29] Caller 14:  
-This is Tom in Eugene, Oregon. Hi,
+This is Tom in Eugene, Oregon.
 
 [02:34:31] Art Bell:  
-Tom.
+Hi, Tom.
 
 [02:34:32] Caller 14:  
 Yeah, I just kind of had a question I wanted you to ponder for a minute.
@@ -2127,7 +2148,7 @@ Well, how can you be a good critic of it without seeing it?
 I guess you can't. But
 
 [02:37:20] Art Bell:  
-Oh, that's that's an irretrievably good point. Take a look at it. Borrow it from a friend. Watch it, and then call back.Sorry for the soup analogy. I could not resist. Wildcard line, you're on the air.
+Oh, that's that's an irretrievably good point. Take a look at it. Borrow it from a friend. Watch it, and then call back. Sorry for the soup analogy. I could not resist. Wildcard line, you're on the air.
 
 [02:37:36] Caller 15:  
 Yes, I have a request of all of the folks out there that consider themselves conservatives would like a good opportunity to vote for a conservative for president next November, but are not registered in the Republican Party. Please register Republican. You can go back to whatever you're doing after the primaries in your state, but please vote for a conservative in the primaries so we can get something besides a Bob Dole running against something like a Bill Clinton, and we at least give us a choice next November. But now's the time to act.
@@ -2153,7 +2174,7 @@ Well, I really, really hope and pray that you are wrong. We've got a conservativ
 [02:39:23] Art Bell:  
 A conservative jihad. The person that we ought to be nominating to run against Clinton is Gingrich, but his numbers are low and so forth and so on. I thank you very much for the call. I understand how you feel. I share your feelings, but I'm pragmatic. Maybe, maybe even manic depressive about it. clearly see what's going on. I'm pretty well connected politically to know how the machines are running, what the numbers are like, and I'm telling you what's going to happen. And I, a wish and a hope you can have, and I would not deny you that, but I don't share it with you. I'm sorry. Wildcard line, you're on the air. Hello.
 
-[02:40:15] Caller 16:  
+[02:40:15] Caller 16 (Mike):  
 Hello, Art. How you doing?
 
 [02:40:16] Art Bell:  
@@ -2213,20 +2234,14 @@ You know, I understand that. But I really don't feel that we should have our tro
 [02:41:47] Art Bell:  
 All right, sir. I've got that. Thank you very much for the call. I don't either. But it is now past that stage, and matter of fact, our forces are bottlenecking now in Germany, Hungary. just waiting for the weather to clear. If it doesn't, then they're really going to go through hell, and hell means landing in Sarajevo, and then trying to make it to Tuzla and that area by ground, about a thousand miles through snow, and slush, and freezing cold, and bad, bad idea. I vote for waiting for the weather to clear. I mean, the peace, after all, if it is a real peace, should hold, shouldn't it? East of the Rockies, you are on the air, huh?
 
-[02:42:37] Caller 17:  
-Hey, this is Mike from the K How control room in Denver.
+[02:42:37] Caller 17 (Mike):  
+Hey, this is Mike from the KHOW control room in Denver.
 
 [02:42:40] Art Bell:  
-K How,
+KHOW. Oh, Mike! Um, you must be my board op there, huh?
 
-[02:42:41] Caller 17:  
-Oh Mike,
-
-[02:42:41] Art Bell:  
-You must be my board up there, huh?
-
-[02:42:43] Caller 17:  
-I am your board up here.
+[02:42:43] Caller 17 (Mike):  
+I am your board op up here.
 
 [02:42:45] Art Bell:  
 Well, son of a gun, in Denver, KHOW, big station. Tell them what frequency you're on.
@@ -2265,19 +2280,22 @@ I have never fallen in.
 I the the thing is, you know,
 
 [02:43:33] Art Bell:  
-I not not one. But I mean, if you've actually been getting up totally every day for eighteen years, I I you know you may have problems. Not
+I not not one. But I mean, if you've actually been getting up totally every day for eighteen years,
 
-[02:43:40] Unknown Speaker 11:  
-Every
+[02:43:37] Caller 17 (Mike):  
+Well, no.
 
-[02:43:40] Caller 17:  
-Not every day,
+[02:43:38] Art Bell:  
+I, I, I, you know, you may have problems.
+
+[02:43:40] Caller 17 (Mike):  
+Not ev- not every day, okay?
 
 [02:43:41] Art Bell:  
-Okay. Okay, well,
+Okay, well, just every night.
 
-[02:43:42] Caller 17:  
-Just every night. But I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they
+[02:43:42] Caller 17 (Mike):  
+But I'm, I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they
 
 [02:43:58] Art Bell:  
 Can do that. I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
@@ -2313,7 +2331,7 @@ I hear
 Them. Well, in let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, Khow Radio, gets the honors tonight. You know how to say it.
 
 [02:44:56] Caller 17:  
-Good night, America, from Khow in Denver.
+Good night, America, from KHOW in Denver.
 
 [02:44:59] Art Bell:  
 Thank you, my friend. That will do it. We'll be here Dreamland with Dreamland on Sunday, at whatever time your local affiliate carries it. Then back with a regular syndicated show Monday night, Tuesday morning. So from the High Desert, an area very near Dreamland. Good night, America.

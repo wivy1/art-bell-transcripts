@@ -1102,10 +1102,16 @@ What was your motivation? Why did you take this tape to him? Did you want-
 I took it to Rocket Video because I had decided that I wanted money, and at the time I had more rationalizations than I have today. But I felt that I was putting myself in danger, putting my career in danger, and that I needed to give myself as much latitude for essentially fleeing as I could, and that I needed money and- money, and when I went to Hollywood, hat in hand, rather foolishly, I it quickly became apparent to me that almost everyone well that almost no one could be trusted to maintain my privacy, not because they particularly you know cared about upending my plans, but simply because they felt that the publicity would be to their benefit, or in some cases in some of the larger organizations, the I didn't get to the point of actually discussing this, but I intuited that they were worried about their reputation. This business with the alien autopsy, I guess, I assume, that to a certain extent Fox Television has suffered some ridicule that they don't seem to be able to-
 
 [01:55:48] Art Bell:  
-But you're honest.
+But you're honest. You're-
 
 [01:55:49] Victor:  
-[unclear: You're] shake off. But at any rate, Rocket Pictures offered me money a deal that I felt I could take that I that still had maintained my anonymity, although they do keep pushing me to make more and more of these statements. This call is the end of it. It was- is the end of the contractual to have happened before the end of last year, not with you, but with whoever they chose as the outside interview, and here we are now, and now they're they have Germans they have I don't know who the British they have innumerable people that they want me to talk to and I and even for money at this point I think it's more dangerous than it's worth.
+To shake off. But at any rate, Rocket Pictures offered me-
+
+[01:55:54] Art Bell:  
+Money.
+
+[01:55:54] Victor:  
+A deal that I felt I could take that I that still had maintained my anonymity, although they do keep pushing me to make more and more of these statements. This call is the end of it. It was- is the end of the contractual to have happened before the end of last year, not with you, but with whoever they chose as the outside interview, and here we are now, and now they're they have Germans they have I don't know who the British they have innumerable people that they want me to talk to and I and even for money at this point I think it's more dangerous than it's worth.
 
 [01:56:42] Art Bell:  
 So you are going to take what money you have been given.

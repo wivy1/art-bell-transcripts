@@ -2287,7 +2287,7 @@ The guest you had on earlier, I think, had the substance of character, something
 Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the, the, the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
 
 [02:17:00] Caller 41:  
-It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains [unclear: State], because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
+It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains states, because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
 
 [02:17:19] Art Bell:  
 Oh, you listen. I feel that way too. And I, you know, I, I could not be an impartial juror. You couldn't bring it here, and you know, I'm out here in Nevada, southern Nevada. You couldn't bring it here. I don't know where you can take it, ma'am. I'm not sure where you could get jurors who would not be prejudiced against this man going in, who could say, "I'll decide based on the evidence, and I, I have no predetermined notions, you know, about his guilt." Where are you going to find those people anywhere in America?
@@ -2494,7 +2494,7 @@ Look, our our country, we feel a lot of us is heading in that oppressive directi
 Yeah.
 
 [02:30:41] Caller 44:  
-Well, yes. We don't have an alternative but to fight it. We're American. We grew up in freedom. We didn't grow up [unclear: like riots].
+Well, yes. We don't have an alternative but to fight it. We're American. We grew up in freedom. We didn't grow up like [unclear: Russians].
 
 [02:30:49] Art Bell:  
 But ma'am, what I'm arguing to you is that the reason this oppression is coming is because the American people are becoming increasingly immoral, committing more illegal acts, committing crimes so bad that we're talking about having to use the National Guard to bring things under control. Riots in L.A., riots everywhere else. We're misbehaving. We're misbehaving, ma'am. So, ma'am, what do you want if you were the government? Let's make you the government, okay? If you were the government and there's a riot going on and people are shooting each other and burning down buildings, and you're the law, what are you going to do?

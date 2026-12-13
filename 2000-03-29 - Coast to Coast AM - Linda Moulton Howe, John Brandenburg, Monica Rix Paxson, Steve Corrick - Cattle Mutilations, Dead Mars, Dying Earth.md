@@ -2531,7 +2531,7 @@ Hello.
 Yes, sir. You're on the air. You're going to have to yell a little bit. You're not too loud.
 
 [03:05:33] Caller 3 (Tom):  
-Okay. Thank you. This is Tom from [unclear: Way Too Warm], Wyoming.
+Okay. Thank you. This is Tom from way too warm Wyoming.
 
 [03:05:37] Art Bell:  
 All right. Hi, Tom.

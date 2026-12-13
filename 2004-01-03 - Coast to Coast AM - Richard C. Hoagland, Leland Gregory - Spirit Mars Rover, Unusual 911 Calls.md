@@ -1988,10 +1988,10 @@ My wife took money out of her. Damn accountant. She's working to pay my insuranc
 If you don't pick this up, sir, I'm going to summon you for littering.
 
 [01:29:48] Caller 13:  
-I'll pick the f**king a hundred. Are you f**king crazy? I wasn't speeding. You damn
+I'll pick the f\*\*king a hundred. Are you f\*\*king crazy? I wasn't speeding. You damn
 
 [01:29:57] Caller 13:  
-A hundred and some dollars?! Jesus f***ing a** Christ! I've never heard of a thing like that in my life! You f***ing a**hole! You f***ing a**hole! Let me get the f*** out of your f***ing f***ing damn miserable f***ing... Jesus Christ!
+A hundred and some dollars?! Jesus f\*\*\*ing a\*\* Christ! I've never heard of a thing like that in my life! You f\*\*\*ing a\*\*hole! You f\*\*\*ing a\*\*hole! Let me get the f\*\*\* out of your f\*\*\*ing f\*\*\*ing damn miserable f\*\*\*ing... Jesus Christ!
 
 [01:30:15] Unknown Speaker 9:  
 We're giving you a warning on the failure to produce insurance. That's expired.
@@ -2732,25 +2732,25 @@ On his finger, and it's wrapped around his arm. Uh huh. Okay, we do have them on
 He's swallowing my finger.
 
 [01:50:55] Art Bell:  
-All right, all right. I heard it. See,
+All right, all right. I heard it.
 
 [01:50:56] Leland Gregory:  
-I was lying there.
+See, I wasn't lying to you, Art.
 
-[01:50:58] Art Bell:  
+[01:50:57] Art Bell:  
+Yeah.
+
+[01:50:58] Leland Gregory:  
 He's swallowing my finger.
 
 [01:50:59] Art Bell:  
-Swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good idea to have a snake as a pet. Although, actually, I'm told, to be fair, they do make good good pets. Except, I guess, you know, when they're swallowing your fingers. Moments like that. Yeah. All right. Well, we accidentally played the the next track, which was a guy stuck while he was breaking into a house. Right.
+He's swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good idea to have a snake as a pet. Although, actually, I'm told, to be fair, they do make good good pets. Except, I guess, you know, when they're swallowing your fingers. Moments like that. Yeah. All right. Well, we accidentally played the the next track, which was a guy stuck while he was breaking into a house. Right.
 
 [01:51:29] Leland Gregory:  
 Right. He was calling nine one one because he was stuck in the window of a house he was breaking into.
 
-[01:51:36] Unknown Speaker 17:  
-I
-
-[01:51:37] Art Bell:  
-I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one.
+[01:51:36] Art Bell:  
+I, I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one.
 
 [01:51:49] Unknown Speaker 14:  
 Police and fire, do you have an emergency?
@@ -3368,13 +3368,13 @@ Hold on.
 Okay, Joe. I need a location. What street are you on?
 
 [02:14:15] Caller 23:  
-I'm in the motherf**ing phone booth at the stop and go. Yeah, I'm in the. That's it. I'm in the motherf**ing stop and go. On on Wayman. How's my motherf**ing? How's my car in in something? At the motherf**ing stop and go. Yo.
+I'm in the motherf\*\*ing phone booth at the stop and go. Yeah, I'm in the. That's it. I'm in the motherf\*\*ing stop and go. On on Wayman. How's my motherf\*\*ing? How's my car in in something? At the motherf\*\*ing stop and go. Yo.
 
 [02:14:35] Unknown Speaker 23:  
 Uh huh. Hello.
 
 [02:14:37] Caller 23:  
-Let me see. I'm in the motherf**ing phone booth. Let me tell you what. I'm in. I'm going down the motherf**ing road, driving my car, minding my own damn business, and a motherf**ing deer jumped out and hit my car.
+Let me see. I'm in the motherf\*\*ing phone booth. Let me tell you what. I'm in. I'm going down the motherf\*\*ing road, driving my car, minding my own damn business, and a motherf\*\*ing deer jumped out and hit my car.
 
 [02:14:54] Unknown Speaker 23:  
 Okay, sir, are you injured?
@@ -3907,13 +3907,16 @@ All right name a track here on yeah
 Growing in my mouth this took place here in Nashville Tennessee and it is track six
 
 [02:33:15] Art Bell:  
-Six huh and this again is a call to nine
+Six, huh? And this again is a call to nine one one.
 
 [02:33:19] Leland Gregory:  
-A call to nine one one from a guy who well it's kind of hard to explain and you'll see why here we go
+A call to nine one one from a guy who, well, it's kind of hard to explain, and you'll see why.
+
+[02:33:24] Art Bell:  
+Here we go.
 
 [02:33:25] Unknown Speaker 27:  
-Nine one one
+Nine one one emergency.
 
 [02:33:27] Caller 26:  
 I don't know what some something is happening to me right now I don't know what is going on it's just it's hard I don't like it's hard to explain just things are just growing on out of my mouth and I am not calling if this is no joke.

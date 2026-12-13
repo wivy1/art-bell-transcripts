@@ -1190,7 +1190,7 @@ Yes, and my grandmother used to scare us. I grew up on a ranch in Colorado. Used
 Yes.
 
 [01:39:59] Caller 13 (Steve):  
-And when he died,  after the ceremony, the gravesite ceremony, they ushered the family away, and she said that the men in black came and they took the brooch from him, and they also he gave his papers to them before he died on what he was working about.
+And when they, when he died, they, they, the, the, after the, the, the ceremony, the gravesite ceremony, they ushered the family away, and she said that the men in black came and they took the brooch from him, and they also he gave his papers to them before he died on what he was working about.
 
 [01:40:32] Art Bell:  
 Are you saying brooch? Do you mean brooch?

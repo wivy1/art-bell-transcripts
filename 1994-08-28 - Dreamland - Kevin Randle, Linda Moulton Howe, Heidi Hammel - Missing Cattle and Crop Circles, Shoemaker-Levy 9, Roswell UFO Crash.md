@@ -494,11 +494,8 @@ Good. Let's see. I guess everybody missed just a tiny bit of the show because of
 [00:41:55] Kevin Randle:  
 My personal opinion, it was CSICOP doing it.
 
-[00:41:57] Unknown Speaker 2:  
-I.
-
 [00:42:00] Art Bell:  
-I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
+I, I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
 
 [00:42:30] Kevin Randle:  
 Of course, naturally. As I say, the best evidence we have in its eyewitness testimony is that the crash took place between 11:17, 11:27 p.m. on July 4th.
@@ -866,7 +863,7 @@ Sure. Where are you calling from?
 I'm calling from Bakersfield, California.
 
 [01:07:09] Art Bell:  
-Bakersfield. All right, [unclear: Kansas]. Kevin, what about it? What about this reluctance? What do you attribute it to? Would it be the social disruption that would be caused?
+Bakersfield. All right, KNZR. Kevin, what about it? What about this reluctance? What do you attribute it to? Would it be the social disruption that would be caused?
 
 [01:07:18] Kevin Randle:  
 I think that's part of it. I think part of it is the natural inertia of the government to declassify anything that has been classified. I think part of it is studies done by the government that suggest that if we announced that there were alien civilizations, there would be some sort of a reaction by the by the people. 
@@ -918,19 +915,22 @@ Oh yes.
 But but comes from outside. But I think the the most logical explanation based on the evidence that we have is as extraterrestrial, meaning interstellar, as opposed to interdimensional or something else.
 
 [01:11:53] Art Bell:  
-All right. Very good. Let's keep moving. There are a lot of people talking about this interdimensional business now, and it seems, frankly, as likely as it does that they, you know, come from someplace else, to me. On the wild card line, you're on the air with Kevin Randle.
+All right. Very good. Let's keep moving. There are a lot of people talking about this interdimensional business now, and it seems, frankly, as likely as it does that they, you know, come from someplace else, to me. On the wild card line, you're on the air with Kevin Randle. Hi.
 
 [01:12:11] Caller 10:  
-Hi. Oh yeah. Hi. I'm calling from [unclear: Kope Land].
+Oh yeah. Hi. I'm calling from KOPE land.
 
 [01:12:15] Art Bell:  
-Yes, up in California.
+Yes, up in-
+
+[01:12:15] Caller 10:  
+Northern California.
 
 [01:12:16] Art Bell:  
-Yes, sir. Okay.
+Yes, sir.
 
 [01:12:17] Caller 10:  
-Now, this thing that happened in Albuquerque last night at the convention center, there's supposed to be- was advertised as an intergalactic reception, kind of, sort of like, perhaps, like if enough of us Earthlings would would call for them to come in. Now, this took place yesterday.
+Okay. Now, this thing that happened in Albuquerque last night at the convention center, there's supposed to be- was advertised as an intergalactic reception, kind of, sort of like, perhaps, like if enough of us Earthlings would would call for them to come in. Now, this took place yesterday.
 
 [01:12:38] Art Bell:  
 Now, are you aware of this, Kevin?
@@ -1442,13 +1442,13 @@ I'm calling from Ellensburg, Washington.
 All right, go right ahead.
 
 [01:47:03] Caller 20:  
-I'd like to ask him,  in 1967 and 1968, or maybe 1966, 1967, in Cut Bank and Sunburst, Montana. Did you ever do any research on any of that?
+I'd like to ask him, [unclear] stand to be corrected, in 1967 and 1968, or maybe 1966, 1967, in Cut Bank and Sunburst, Montana. Did you ever do any research on any of that?
 
 [01:47:19] Kevin Randle:  
 Uh, no, I have not.
 
 [01:47:21] Caller 20:  
-Okay, well then, then it's not worth bringing up. I'm also a private investigator. Been an investigator for about thirty six or thirty seven years, okay? And I was just going to bring up some questions on some of the things that they had there  landing there.
+Okay, well then, then it's not worth bringing up. I'm also a private investigator. Been an investigator for about thirty six or thirty seven years, okay? And I was just going to bring up some questions on some of the things that they had there on the UFO that was supposedly, uh, landing there.
 
 [01:47:42] Art Bell:  
 All right. Well, since we're not familiar with that particular incident, sir, I'm sorry. Right now, we can't follow up on it, but we may have a guest who can shortly. Hello there, on the Wildcard line, you're on the air with Kevin Randle.

@@ -5,7 +5,7 @@
 **Topics:** Space Shuttle Tether, Space-Based Electricity  
 
 [00:00:00] Art Bell:  
-Back now to Richard C. Hoagland with this, an NBC update from Los Angeles. According to Tina, I think it's Tina, who sent this along. She says the space shuttle came within 50 feet of the satellite, according to NBC, and saw it floating in space dust. Still not close enough to get it though. The satellite, she says, according to NBC, is expected [unclear: at] Earth's atmosphere within three weeks and burned up. Richard, there's the latest.
+Back now to Richard C. Hoagland with this, an NBC update from Los Angeles. According to Tina, I think it's Tina, who sent this along. She says the space shuttle came within 50 feet of the satellite, according to NBC, and saw it floating in space dust. Still not close enough to get it though. The satellite, she says, according to NBC, is expected to enter Earth's atmosphere within three weeks and burned up. Richard, there's the latest.
 
 [00:00:29] Richard C. Hoagland:  
 Run that line again. They came within 50

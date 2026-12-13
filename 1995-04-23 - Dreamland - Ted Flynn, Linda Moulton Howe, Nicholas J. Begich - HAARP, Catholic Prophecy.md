@@ -5,7 +5,7 @@
 **Topics:** HAARP, Catholic Prophecy  
 
 [00:00:00] Art Bell:  
-What we do is examine things not so neatly put in a box, and we will do that this evening. My guest, following Linda Moulton Howe, who has a report on HAARP, one that many of us have been waiting for, the HAARP project in Alaska, will be Ted Flynn, and he will help you do an examination of prophecy as the Catholics see it between now and just a little bit after the year 2000. So that's the lineup for this evening. I think you're going to enjoy it. Get a cup of coffee, sit down by the radio, and prepare yourself. We're going to be doing a lot of things this evening, so get yourself set. [unclear: Many of you, how and] I believe she's got something on Project HAARP. Good evening, Linda.
+What we do is examine things not so neatly put in a box, and we will do that this evening. My guest, following Linda Moulton Howe, who has a report on HAARP, one that many of us have been waiting for, the HAARP project in Alaska, will be Ted Flynn, and he will help you do an examination of prophecy as the Catholics see it between now and just a little bit after the year 2000. So that's the lineup for this evening. I think you're going to enjoy it. Get a cup of coffee, sit down by the radio, and prepare yourself. We're going to be doing a lot of things this evening, so get yourself set. Many of you [unclear] Howe, and I believe she's got something on Project HAARP. Good evening, Linda.
 
 [00:00:52] Linda Moulton Howe:  
 Yeah, Art. This past week, Sonoma State College in California announced on National Public Radio the results of its Project Censored, a list of ten most important stories of 1994 that went largely ignored by the general media.

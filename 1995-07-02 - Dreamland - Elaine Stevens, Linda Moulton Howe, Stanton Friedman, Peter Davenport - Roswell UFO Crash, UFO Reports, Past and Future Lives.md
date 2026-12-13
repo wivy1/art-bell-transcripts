@@ -474,7 +474,7 @@ All right, Elaine, we'll have. We've got to hold the story right there.
 Okay,
 
 [00:44:26] Art Bell:  
-Break point. Stay right there, Elaine. Those pictures of ghosts and entities, [unclear: you Seed grain companies' products are up there]. Photographs and descriptions, uploads, programs that'll let you drive your computer about Mars and just the Cydonia study of Mars, the face on Mars. My photograph, a photograph of my wife. You know, zillions of photographs are up there.
+Break point. Stay right there, Elaine. Those pictures of ghosts and entities, [unclear] C. Crane Company's products are up there. Photographs and descriptions, uploads, programs that'll let you drive your computer about Mars and just the Cydonia study of Mars, the face on Mars. My photograph, a photograph of my wife. You know, zillions of photographs are up there.
 
 So if you have a computer, call our bulletin board at area code 702-727-1709. Again, let me give you that number, and it's free to go into at least once every day for every one of you. Area code 702-727-1709. And finally, and we're- I know we're packing an awful lot in here, but there is a midnight tonight deadline.
 

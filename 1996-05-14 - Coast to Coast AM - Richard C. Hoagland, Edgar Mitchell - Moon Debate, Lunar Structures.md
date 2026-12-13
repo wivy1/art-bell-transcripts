@@ -71,13 +71,13 @@ Possibly the Sphinx.
 The Sphinx. Oh, there's the geophysicist. Right, yes. That's the last time we were in the same room, I believe. That's good to see you. Okay.
 
 [00:02:53] Richard C. Hoagland:  
-This is a little difficult for me because there's been a lot of things said in absentia,That I have not said myself, and let me put on record what my thesis is. All right, good. I was with Trunkite, as you're aware. I covered, as part of you know, the First Amendment, this extraordinary effort that this nation underwent. I remember vividly being at the Cape during Urn Shepard's mission and Stu Ruse's mission. When you left that morning, we were wandering through the old museum at the Air Force section of the Cape, and it was I was in the company of Phil Chapman, and it was at that moment, literally a few minutes before you left for the Moon, that Phil and a gal named Sheila Scott and I conceived of the idea of helping her fly across the North Pole, waiting for you to launch, and she eventually went on with a with a Piper Aztec to do that. I believe some months later during the summer of ' 71. So I have a lot of reasons to to remember your mission, not the least of which was because you went where you went, and it is stunning to me to look back in retrospect now, and look at this data which has come to us, these photographs that were sequestered away, in part by one of your own, Ken Johnston, and to discern what I think is some pretty amazing information, before people jump to conclusions, I have not said, nor I do not believe, with absolute certainty, that what we are seeing in these pictures, the Apollo crews themselves at that moment on the moon, could discern. And the reason is that what we have done is to take these original prints, which Ken Johnston has provided, and we have put them through a computer process which involves scanning and enhancement, which is the bringing out of very faint details that are down in the gray levels of these emulsions. And because we don't have absolute standards, because we don't have photometric standards, all I can say is that qualitatively, the things we're seeing in the images, even if you were on the moon, standing there, without helmet or faceplate or anything, would be very faint. And it is totally within the physics, as I understand it, that you could be in the middle of these things and not notice if you were not looking. And that is something that's very important for people to understand. There is no physical reason a priori to automatically assume that Ed and I are on a different page just because he was there and he says he did not notice anything. There are many times in science when discoveries are made after the fact when when years have intervened, when you know the emotions of the moment are not there, when when other techniques and technologies have been developed, where information is discovered in retrospect that was missed by honest, sincere men and women who were there at the time and who were looking for other things. So, with that as the frame, what I am struck by it on these images is the fact that there is discernible geometrical material above the lunar horizon that should not exist. And the most impressive piece of evidence, the most impressive single thing that I sent you a couple days ago, is that panorama, and I sent you four different versions of it, which is up on the on the website. It is a 360 degree series of handheld photographs taken by Shepard when you were out erecting the TV camera north of the antares, stretching completely around the lunar horizon from a position just in front of the front porch of the LM. It was created at the Manned Spacecraft Center by someone in the photo lab, physically cutting the individual prints apart and putting them physically together, pasting them on a board to make one of these 360 panoramas, where you basically turn around in a circle and take a picture, picture, picture, picture, and then it was rephotographed, and that print, we actually have a series of prints of those particular mosaics, was then put away at an archive at the Oklahoma City University by Ken Johnston Jr. roughly 1972, and extracted just about a year ago and given to us to be looked at. It is the scan of that panorama, which shows a rather remarkable brightening and bluish scattering above the horizon in a 360 degree mosaic, and the fact that the brightening is dependent on the angle to the sun. In the down sun position, it is brightest due west of the spacecraft. At 90 degrees north and south, the brightening is much less and falls off dramatically. In fact, it looks on those enhancements even black in some sections. And then toward the sun, behind the lunar module, behind the antares, it brightens up again, which is totally consistent with the scattering scattering functions in some kind of material above the horizon, made created by something on these separate images that were put together, pasted it physically together in this one 360 degree panorama, and without actually having the original photographs to examine, it's difficult I know to come to any absolute conclusion. But I'm just curious, as a physicist, Ed, how apart from you know scattering in a lab, you can explain the the function of the scattering on that panorama, and more important, the geometry of the detail within the scattering above the horizon.
+This is a little difficult for me because there's been a lot of things said in absentia, That I have not said myself, and let me put on record what my thesis is. All right, good. I was with Trunkite, as you're aware. I covered, as part of you know, the First Amendment, this extraordinary effort that this nation underwent. I remember vividly being at the Cape during Urn Shepard's mission and Stu Ruse's mission. When you left that morning, we were wandering through the old museum at the Air Force section of the Cape, and it was I was in the company of Phil Chapman, and it was at that moment, literally a few minutes before you left for the Moon, that Phil and a gal named Sheila Scott and I conceived of the idea of helping her fly across the North Pole, waiting for you to launch, and she eventually went on with a with a Piper Aztec to do that. I believe some months later during the summer of ' 71. So I have a lot of reasons to to remember your mission, not the least of which was because you went where you went, and it is stunning to me to look back in retrospect now, and look at this data which has come to us, these photographs that were sequestered away, in part by one of your own, Ken Johnston, and to discern what I think is some pretty amazing information, before people jump to conclusions, I have not said, nor I do not believe, with absolute certainty, that what we are seeing in these pictures, the Apollo crews themselves at that moment on the moon, could discern. And the reason is that what we have done is to take these original prints, which Ken Johnston has provided, and we have put them through a computer process which involves scanning and enhancement, which is the bringing out of very faint details that are down in the gray levels of these emulsions. And because we don't have absolute standards, because we don't have photometric standards, all I can say is that qualitatively, the things we're seeing in the images, even if you were on the moon, standing there, without helmet or faceplate or anything, would be very faint. And it is totally within the physics, as I understand it, that you could be in the middle of these things and not notice if you were not looking. And that is something that's very important for people to understand. There is no physical reason a priori to automatically assume that Ed and I are on a different page just because he was there and he says he did not notice anything. There are many times in science when discoveries are made after the fact when when years have intervened, when you know the emotions of the moment are not there, when when other techniques and technologies have been developed, where information is discovered in retrospect that was missed by honest, sincere men and women who were there at the time and who were looking for other things. So, with that as the frame, what I am struck by it on these images is the fact that there is discernible geometrical material above the lunar horizon that should not exist. And the most impressive piece of evidence, the most impressive single thing that I sent you a couple days ago, is that panorama, and I sent you four different versions of it, which is up on the on the website. It is a 360 degree series of handheld photographs taken by Shepard when you were out erecting the TV camera north of the antares, stretching completely around the lunar horizon from a position just in front of the front porch of the LM. It was created at the Manned Spacecraft Center by someone in the photo lab, physically cutting the individual prints apart and putting them physically together, pasting them on a board to make one of these 360 panoramas, where you basically turn around in a circle and take a picture, picture, picture, picture, and then it was rephotographed, and that print, we actually have a series of prints of those particular mosaics, was then put away at an archive at the Oklahoma City University by Ken Johnston Jr. roughly 1972, and extracted just about a year ago and given to us to be looked at. It is the scan of that panorama, which shows a rather remarkable brightening and bluish scattering above the horizon in a 360 degree mosaic, and the fact that the brightening is dependent on the angle to the sun. In the down sun position, it is brightest due west of the spacecraft. At 90 degrees north and south, the brightening is much less and falls off dramatically. In fact, it looks on those enhancements even black in some sections. And then toward the sun, behind the lunar module, behind the antares, it brightens up again, which is totally consistent with the scattering scattering functions in some kind of material above the horizon, made created by something on these separate images that were put together, pasted it physically together in this one 360 degree panorama, and without actually having the original photographs to examine, it's difficult I know to come to any absolute conclusion. But I'm just curious, as a physicist, Ed, how apart from you know scattering in a lab, you can explain the the function of the scattering on that panorama, and more important, the geometry of the detail within the scattering above the horizon.
 
 [00:09:34] Edgar Mitchell:  
 Okay, Dick, I can agree with cannot disagree with anything you said, but got to this point. The question now is. looking at those pictures, just exactly what is it you think is there, and what is its configuration? What some description of whatever structuring, whatever you discern, conclusions you come from looking at this?
 
 [00:10:08] Richard C. Hoagland:  
-Well, we know from our models of the moon before you guys even left that nothing like that should be physically above the horizon. Exactly. That you landed on an airless, small world, roughly two thousand miles across. That there isn't sufficient gravity, and that's another one of the interesting, weird disinformation things out there. That lunar gravity is much greater than NASA told us, and all that. And I can say categorically tonight that the numbers, and the calculations, and the observations, and the even even the experiments that were done, unquestionably, categorically refute all of that nonsense. The lunar surface gravity is one sixth that of Earth. Phil Chapman and I, by the way, during your mission, actually it was during yeah it was it it began in your mission. We had we kind of conceived of an experiment, which Dave Scott actually carried out in in July of ' 71, which was the hammer and the feather. Right. So we know that the things fall on the moon at one sixth the rate they do on the Earth. They accelerate.There are some wonderful live TV sequences where the collection bags. I'm thinking on one sequence during Apollo 17, where the collection bags of the rocks is swinging like a pendulum from the ladder of the LM. And there are other ways of measuring lunar gravity. So we know the physics. We know the physics of the moon. We know that it's 1/6 g. Therefore, any atmosphere that it ever had, according to the Jeans theory, left billions of years ago. So it should be absolutely airless. So if we're seeing scattering above the horizon and geometric scattering, we're forced to the conclusion that it's one of two things. It's either an artifact in the camera, in terms of sun reflections within the lens itself, or it was introduced in the laboratory in Underwood's laboratory on Earth when the photos were made, or its real structure above the Moon, photographed by you and Shepard, and the art form. The science here is to discern which of those three alternatives is the correct alternative.
+Well, we know from our models of the moon before you guys even left that nothing like that should be physically above the horizon. Exactly. That you landed on an airless, small world, roughly two thousand miles across. That there isn't sufficient gravity, and that's another one of the interesting, weird disinformation things out there. That lunar gravity is much greater than NASA told us, and all that. And I can say categorically tonight that the numbers, and the calculations, and the observations, and the even even the experiments that were done, unquestionably, categorically refute all of that nonsense. The lunar surface gravity is one sixth that of Earth. Phil Chapman and I, by the way, during your mission, actually it was during yeah it was it it began in your mission. We had we kind of conceived of an experiment, which Dave Scott actually carried out in in July of ' 71, which was the hammer and the feather. Right. So we know that the things fall on the moon at one sixth the rate they do on the Earth. They accelerate. There are some wonderful live TV sequences where the collection bags. I'm thinking on one sequence during Apollo 17, where the collection bags of the rocks is swinging like a pendulum from the ladder of the LM. And there are other ways of measuring lunar gravity. So we know the physics. We know the physics of the moon. We know that it's 1/6 g. Therefore, any atmosphere that it ever had, according to the Jeans theory, left billions of years ago. So it should be absolutely airless. So if we're seeing scattering above the horizon and geometric scattering, we're forced to the conclusion that it's one of two things. It's either an artifact in the camera, in terms of sun reflections within the lens itself, or it was introduced in the laboratory in Underwood's laboratory on Earth when the photos were made, or its real structure above the Moon, photographed by you and Shepard, and the art form. The science here is to discern which of those three alternatives is the correct alternative.
 
 [00:12:21] Edgar Mitchell:  
 Okay, where if it is above the surface, as your proposal,
@@ -344,7 +344,7 @@ All right,
 Gentlemen, indicating it's miles and miles and miles beyond you to the north.
 
 [00:37:04] Art Bell:  
-Richard and Doctor, hold on. We've got a break here. We're at the top of the hour, so we'll pick it up at that point when we come back. We will also talk about what can and cannot be said by those people who went to the moon. We'll get into that topic. Very interesting. Upcoming. Richard C. Hoagland, Doctor Mitchell, back in a few.These two gentlemen and gentlemen, it's all yours once again.
+Richard and Doctor, hold on. We've got a break here. We're at the top of the hour, so we'll pick it up at that point when we come back. We will also talk about what can and cannot be said by those people who went to the moon. We'll get into that topic. Very interesting. Upcoming. Richard C. Hoagland, Doctor Mitchell, back in a few. These two gentlemen and gentlemen, it's all yours once again.
 
 [00:37:37] Edgar Mitchell:  
 I just that might I say to our listeners that dedication. Could you keep it short? Some of the people, folks have been writing
@@ -440,22 +440,19 @@ I can show you other geology papers, including one from up here at Columbia, fro
 Hijacked the thing. I that is not even germane. The point is, any sort of more dense substance on the moon is more likely to cause ringing. You are talking about structure above the moon, which yes, it may be consistent.
 
 [00:47:27] Richard C. Hoagland:  
-Yep.
+Yep. Well, there are other details.
 
 [00:47:28] Edgar Mitchell:  
-Well, there are other data. That isn't
+[unclear] but that isn't the issue.
 
-[00:47:29] Unknown Speaker 2:  
-The
+[00:47:30] Richard C. Hoagland:  
+There are other details.
 
-[00:47:29] Richard C. Hoagland:  
-Issue.
-
-[00:47:30] Edgar Mitchell:  
-There are other data. That's
+[00:47:31] Edgar Mitchell:  
+That's misleading.
 
 [00:47:31] Richard C. Hoagland:  
-Misleading. In the seismic data, there were patterns observed to this ringing. The the the seismometers had an X, Y, and Z axis sensor. It could detect motion up and down, left and right, and back and forth. In terms of looking at the alignment of these sensors from mission to mission to mission, what Layton and his colleagues in a series of papers noted was there appeared to be an alignment to the ringing, consistent with a geometry, and that geometry is reflected and is consistent with what we're seeing in the photographs, particularly the orbital photographs that we looked at and that we presented in Washington at the press conference. Now this is all preliminary. I'm not saying this is conclusive. I'm saying it's purely preliminary. Arthur, and you're
+In the seismic data, there were patterns observed to this ringing. The the the seismometers had an X, Y, and Z axis sensor. It could detect motion up and down, left and right, and back and forth. In terms of looking at the alignment of these sensors from mission to mission to mission, what Layton and his colleagues in a series of papers noted was there appeared to be an alignment to the ringing, consistent with a geometry, and that geometry is reflected and is consistent with what we're seeing in the photographs, particularly the orbital photographs that we looked at and that we presented in Washington at the press conference. Now this is all preliminary. I'm not saying this is conclusive. I'm saying it's purely preliminary. Arthur, and you're
 
 [00:48:21] Edgar Mitchell:  
 Really misleading when you are pushing it in this direction. Consistency is one thing, but claiming that something above the surface is what is affecting this is really pushing your data down the
@@ -467,19 +464,13 @@ Limit. I said it's consistent with.
 Okay, let's go on to something else because we're.
 
 [00:48:38] Richard C. Hoagland:  
-All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in 66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him? I don't remember the name. Okay, there were two, there were two scientists who were looking at the tracking data from the unmanned lunar orbiters before Apollo. Yep. And they noted that there were these funny residuals in the Doppler tracking data, meaning the spacecraft was speeding up and slowing down. Wobbling. Wobbling, and in a funny fashion. And and the consensus was that there were mass concentrations, Mascons, right, under the Maria, yep, that were affecting the gravity field and thereby affecting the motion of spacecraft orbiting close to the moon. really interesting, Ed, is that if we replace the mascon model with a shattered lunar dome model over the Maria, we get the same effect. And what's really striking, and I'm going to bring in another mission, Apollo 10, and I'm going to send you the video, all right? Which we showed to a group of engineers in Houston just a few days ago, and blew their minds. We have a piece of film shot by Apollo 10 of Earthrise over Mare Smythe, which is on
+All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in 66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him? I don't remember the name. Okay, there were two, there were two scientists who were looking at the tracking data from the unmanned lunar orbiters before Apollo. Yep. And they noted that there were these funny residuals in the Doppler tracking data, meaning the spacecraft was speeding up and slowing down. Wobbling. Wobbling, and in a funny fashion. And and the consensus was that there were mass concentrations, Mascons, right, under the Maria, yep, that were affecting the gravity field and thereby affecting the motion of spacecraft orbiting close to the moon. really interesting, Ed, is that if we replace the mascon model with a shattered lunar dome model over the Maria, we get the same effect. And what's really striking, and I'm going to bring in another mission, Apollo 10, and I'm going to send you the video, all right? Which we showed to a group of engineers in Houston just a few days ago, and blew their minds. We have a piece of film shot by Apollo 10 of Earthrise over Mare Smythe, which is on the far-
 
 [00:50:03] Edgar Mitchell:  
-The
+[unclear: Very famous] photograph.
 
-[00:50:03] Unknown Speaker 3:  
-Far edge
-
-[00:50:04] Edgar Mitchell:  
-Of the
-
-[00:50:05] Richard C. Hoagland:  
-Moon. All right, this is actual 16 millimeter Dac motion picture film showing Earthrise tangentially seen from the command from the lunar module, as it was doing that that precursor test for Apollo 11, looking at the Earth over Mare Smyth, and as it rises, the Earth is so incredibly distorted that the only conclusion is there's some optical medium extending above Mare Smyth, like the remains of a shattered dome. And I will send you this, and I want you to go through it frame by frame by frame, because what happens with the DAC cameras is they would turn them off. You would turn them off in the windows, and the and the film would run down through inertia for several more frames, in in effect increasing the exposure length. At the end of the rundown, when the when the film is going through the gate very slowly and the effective exposure is ten times longer than for the normal framing rate, you can actually physically see the remains of the dome structure in on these frames. And this has been shown now to a number of engineers on Apollo, a number of people in Houston, people like Johnson and others. And universally, everyone is dumbfounded by what is visible on this motion picture film. And we're now looking for more motion picture film shot on other missions of similar Earthrise anomalies.
+[00:50:04] Richard C. Hoagland:  
+Edge of the moon. All right, this is actual 16 millimeter Dac motion picture film showing Earthrise tangentially seen from the command from the lunar module, as it was doing that that precursor test for Apollo 11, looking at the Earth over Mare Smyth, and as it rises, the Earth is so incredibly distorted that the only conclusion is there's some optical medium extending above Mare Smyth, like the remains of a shattered dome. And I will send you this, and I want you to go through it frame by frame by frame, because what happens with the DAC cameras is they would turn them off. You would turn them off in the windows, and the and the film would run down through inertia for several more frames, in in effect increasing the exposure length. At the end of the rundown, when the when the film is going through the gate very slowly and the effective exposure is ten times longer than for the normal framing rate, you can actually physically see the remains of the dome structure in on these frames. And this has been shown now to a number of engineers on Apollo, a number of people in Houston, people like Johnson and others. And universally, everyone is dumbfounded by what is visible on this motion picture film. And we're now looking for more motion picture film shot on other missions of similar Earthrise anomalies.
 
 [00:51:34] Edgar Mitchell:  
 Richard, I hear what you're saying. I will agree that there may be anomalies that we need to look at. But you're pushing it when you're really talking about dome structures on the moon, there must be other explanations of it. I'm sure there are other explanations of the phenomena you're looking at, because there are just too many things that legislate. You're stuck on this this theory, and it's just not going to hold water. Well,
@@ -664,17 +655,11 @@ Final answer. And I have signed nothing that suggests that I am aware of that or
 [01:11:29] Richard C. Hoagland:  
 I am quoting from the law, the enabling legislation. That's enabling on page on page 11 in section I. It says the administration, meaning NASA, shall be considered a defense agency of the United States. Now we always operated on the assumption. When I was with CBS, I absolutely would have sworn on a stack of Bibles and Korans that NASA was the civilian agency for space exploration in the government of the United States. Literally a few days ago, when I read this carefully, I was stunned to see in the in the language, the actual act says that NASA shall be considered a defense agency of the United States.
 
-[01:12:14] Unknown Speaker 4:  
-Now, what
+[01:12:14] Richard C. Hoagland:  
+Now, what that implies-
 
 [01:12:14] Edgar Mitchell:  
-That
-
-[01:12:14] Richard C. Hoagland:  
-implies-that's
-
-[01:12:15] Edgar Mitchell:  
-An interesting bit of-I'll have to admit-that's an interesting bit of language,
+[unclear] That's an interesting bit of- I'll have to admit, that's an interesting bit of language.
 
 [01:12:19] Richard C. Hoagland:  
 Isn't it? Now, what that implies is that, in consonance with Brookings, if not you guys, let's let's take the astronauts out of the equation for a minute, because as I said at the top of the show, there are absolutely physical models in which you could have landed in the middle of this stuff and not seen it. I really firmly believe that. So let's take you out of the equation. If there were people in NASA who knew there were interesting things there, and they were specifically looking for further information, and the landing sites were chosen so they could get it, maybe without your knowledge, from the films, from the seismic data, whatever. The administrator with this language can classify all of that, and Golden to this day, does not have to tell us unless Bill Clinton says, " Dan, we want to finally now go public."
@@ -689,28 +674,25 @@ It's
 On the left. Dan, however, in in practice, that simply is not the way it happened. That isn't the way sites were selected. That isn't the way missions were chosen. That sort of knowledge that you're talking about might have existed, simply didn't exist. How it have existed in the first place, simply didn't exist. It didn't operate. So what we're getting awfully close to in this discussion is some more of the great conspiracy theories, which we hear a lot of floating around the country at this point, which simply don't hold water. They they should be looked at. I don't want to dismiss them till they're out of hand. Yes, there are people within government who might hold that point of view, but very frankly, in this particular area, in in going to the moon during the Apollo program, during the entire NASA program, that sort of conspiracy and that sort of cover up simply did not have it. those rules. All right, we didn't. However,
 
 [01:14:16] Art Bell:  
-Gentlemen, I've got to break in. We've got one more hour. If you can both give us one more hour, oh,
+Gentlemen, I've got to break in. We've got one more hour. If you can both give us one more hour-
 
 [01:14:22] Richard C. Hoagland:  
-Why not? All right.
+Oh, why not, Art?
 
-[01:14:23] Art Bell:  
-That we've ruined the night already,
+[01:14:23] Edgar Mitchell:  
+Yeah.
 
-[01:14:25] Edgar Mitchell:  
-Or we've been fighting
+[01:14:23] Richard C. Hoagland:  
+That, that-
 
-[01:14:26] Art Bell:  
-It all. It is gone. He really
+[01:14:24] Edgar Mitchell:  
+We've ruined the night already, or we've [unclear: enlightened the night] already. [unclear]
 
-[01:14:28] Unknown Speaker 5:  
-Destroyed
-
-[01:14:28] Richard C. Hoagland:  
-Both of us.
+[01:14:26] Richard C. Hoagland:  
+It is dawn here on the East Coast for both of us.
 
 [01:14:29] Edgar Mitchell:  
-But we'll stick with it.
+Might as well stick with it.
 
 [01:14:30] Art Bell:  
 Yes. All right. Very good, gentlemen. Stand by. Richard C. Hoagland of the Enterprise mission, Apollo 14 astronaut, Doctor Edgar Mitchell. Back in a moment. We'll tell you how to get their materials. Get a pencil. When we come back, we'll go through all that. I'm Art Bell. This is CBC. Richard
@@ -772,11 +754,11 @@ Hold on. If we have a problem with that, then we should have a problem with Rosw
 [01:17:30] Edgar Mitchell:  
 Oh, I think we do. I think we do. I don't think that all of these are foregone conclusions. I have said over and over and over again in the public domain. We don't have smoking gun evidence that Roswell or any other visitation is absolutely real. We we haven't put all of that to bed yet. I think the probability, the statistics are getting very very high. In my opinion, that yes, these are real physical events, and they have been dramatically covered up.
 
-[01:18:04] Unknown Speaker 6:  
-Is it 100%
+[01:18:04] Edgar Mitchell:  
+But is it a hundred percent events?
 
-[01:18:06] Richard C. Hoagland:  
-Events? Please let me let me say something. This is interesting because for Roswell, and I've studied the Roswell case, obviously not as much as the experts, people like Stanton Friedman and the others, but I certainly looked into it because it's the quintessential, you know, ET land, you know, lost far from home, spaceship vanishes, military men are sworn to secrecy, civilians and civilians. I mean, it stands as the the the pinnacle experience of the so-called field,
+[01:18:04] Richard C. Hoagland:  
+Well, [unclear] let me stop you there. Ed, please let me, let me say something. This is interesting because for Roswell, and I've studied the Roswell case, obviously not as much as the experts, people like Stanton Friedman and the others, but I certainly looked into it because it's the quintessential, you know, ET land, you know, lost far from home, spaceship vanishes, military men are sworn to secrecy, civilians and civilians. I mean, it stands as the the the pinnacle experience of the so-called field,
 
 [01:18:37] Edgar Mitchell:  
 And

@@ -5,7 +5,7 @@
 **Topics:** Witchcraft, Predictions for 2006  
 
 [00:00:01] Art Bell:  
-A couple things I know that I guess I'll pass along to you, and they are that Evelyn Paglini, you know tonight's guest, she's the real thing. She's a real witch. She comes from a very long line of witches and practitioners of the craft. And Ramona was very, very close to her, and also was a practitioner of the craft. And so I can tell you, I just know. I believe me, I know, she's the real thing. Got a real husky voice. Actually, sounds kind of witch-like in a lot of ways. Now that I think about it, but beyond beyond the obvious, she really is the real thing. She really is the real thing. Did I say that? The feared resumption of mass sectarian violence erupted once again Sunday in a Baghdad Shiite slum where bombers blew apart two markets. That's two of them. Shortly before sundown, 44 looks like 44 dead, wounded about 200. The bloody assault on Sadr City came only moments after Iraqi political leaders said the new parliament will convene Thursday. That'll be three days earlier than planned, as the U.S. ambassador pushed to break a stalemate over naming a unity government. So you know, looking at Iraq, it really does look like they're facing the possibility of a civil war, and as I said yesterday, should that occur, I believe that U.S. policy will be to kind of lay back and just let it happen. There's not a whole hell of a lot you can do when a country decides they're going to begin killing each other, as in Kosovo and elsewhere, and they're going to keep doing it until they virtually tire of the slaughter. So I would think U.S. troops pretty much would just back away and thankfully not be part of it. But it sure does look like it's coming. In New Orleans, Louisiana, Billy Graham has returned with a big easy sermon. He had to use a walker to get to the podium, but he was greeted with a standing ovation. What a man, Billy Graham, preaching in New Orleans, the deadly H5N1 strain of bird flu, detected for the first time in poultry in Myanmar and Cameroon, officials in the two nations said. In the latest sign of that disease's expanding range in Africa and Southeast Asia, experts over the weekend confirmed cases in hundreds. Get this, hundreds of dead chickens at a farm outside the second largest city there, Mandalay. My God. The strain of bird flu, although not infectious yet, short of blood contact to human beings, is clearly, clearly spreading around the world. Should it become infectious, something the scientists seem almost sure of. We're in very, very, very serious trouble, and it is indeed spreading. We would expect it fairly shortly here in the U.S. As birds migrate from Asia, that yearly migration will occur and probably arrive in Alaska and then move south. So we're going to get it here too. The big question, of course, the giant question, is whether H5N1 will become transmissible to humans. And again, the scientists certainly seemed think so. Very severe storms ripped across the Midwest, packed winds that knocked over airplanes. No doubt, a lot of antennas came down, ripped off roofs, spawned tornadoes, killed three people. A twister which roared up to, oh my God, a half mile wide, killed a woman seeking shelter in her mobile home. Mobile home, shelter in a mobile home from a half mile wide tornado. Mm mm. Displaced about 150 residents in western Missouri on Sunday night, said officials. So, let's kind of look at the the world news in a moment. We'll look at what else is going on out there.Something to keep an eye on: the Andaman Islands are having a quake swarm. We'll have to watch that closely. Vesuvius, you know that volcano that obliterated Pompeii back in AD 79, apparently has the capacity, according to scientists, that would make that event look like a sideshow. Nearly 4,000 years ago, it erupted far more violently, destroying the area of present-day Naples, sending Bronze Age population fleeing for their lives. Michael Sheridan, of the University of Buffalo, and a group of Italian colleagues investigated the remains of the eruption, called the Catastrophe after a village that bore the brunt of it. Avellino, I believe it is. They studied the well-preserved remains of Nola, another village about ten miles northeast of Vesuvius, where volcanic deposits overwhelmed the settlement, thirty-seven hundred and eighty years ago. They also found evidence that thousands of people fled as the eruption began, leaving footprints solidified in cooling ash. Can you imagine that? Seeing those footprints now, no doubt, in stone, as people were running, most apparently did escape close to Nola. The scientists found skeletons of a man and a woman under a meter-deep bed of volcanic debris. The ground littered with fragments of rock up to four inches in diameter that showed a shower down, rather at about 150 miles an hour. In other words, rocks falling at terminal velocity or near it in a lethal hailstorm. Can you imagine that? And so they're saying that what could happen would make what did happen just look like nothing at all. Something to think about. We we tend to forget what what Mother Nature can do if she wants to. It ain't what you got; it's the way that you use it. Scientists have just discovered humans and other primates may be genetically quite similar, but differences in the activity of individual genes lead to clear differences between the species. Interesting, huh? In other words, we're always told we're that close to an ape, right? Now that was a theory, but until now, little has been known about how gene activity differs in different primates. To find out, Yoav Gilad, a human geneticist at the University of Chicago, and his colleagues measured gene activity in equivalent genes from humans, chimps, orangutans, and rhesus monkeys. They found that between any pair of species, gene activity apparently differed in 12 to 19 percent of the 907 genes for which they obtained good data. In particular, genes coding for transcription factors that would be what actually regulates the activity of other genes tend to be very, very much higher, more active in human beings. They speculate this may be why humans are so different. The analysis also revealed many genes whose activity level has stayed constant over the 70 million years since the four species had a common ancestor. Presumably, these are genes in which a disruption would do most harm. Such genes may be good places, they are saying, to look for disease-causing mutations. The agricultural department I'd like to repeat this evening is looking into a case of possible mad cow disease. Another one you want to keep your eye very closely glued on. A routine test indicates possible presence of mad cow disease. According to John Clifford, U.S. D.A. agency wouldn't say where the animal was from. The cow did not enter the human or animal food chain. We'll see. All right, we're going to do a lot of open lines in this first hour, and I'm going to begin right now. First time caller line, you are on the air. Welcome.
+A couple things I know that I guess I'll pass along to you, and they are that Evelyn Paglini, you know tonight's guest, she's the real thing. She's a real witch. She comes from a very long line of witches and practitioners of the craft. And Ramona was very, very close to her, and also was a practitioner of the craft. And so I can tell you, I just know. I believe me, I know, she's the real thing. Got a real husky voice. Actually, sounds kind of witch-like in a lot of ways. Now that I think about it, but beyond beyond the obvious, she really is the real thing. She really is the real thing. Did I say that? The feared resumption of mass sectarian violence erupted once again Sunday in a Baghdad Shiite slum where bombers blew apart two markets. That's two of them. Shortly before sundown, 44 looks like 44 dead, wounded about 200. The bloody assault on Sadr City came only moments after Iraqi political leaders said the new parliament will convene Thursday. That'll be three days earlier than planned, as the U.S. ambassador pushed to break a stalemate over naming a unity government. So you know, looking at Iraq, it really does look like they're facing the possibility of a civil war, and as I said yesterday, should that occur, I believe that U.S. policy will be to kind of lay back and just let it happen. There's not a whole hell of a lot you can do when a country decides they're going to begin killing each other, as in Kosovo and elsewhere, and they're going to keep doing it until they virtually tire of the slaughter. So I would think U.S. troops pretty much would just back away and thankfully not be part of it. But it sure does look like it's coming. In New Orleans, Louisiana, Billy Graham has returned with a big easy sermon. He had to use a walker to get to the podium, but he was greeted with a standing ovation. What a man, Billy Graham, preaching in New Orleans, the deadly H5N1 strain of bird flu, detected for the first time in poultry in Myanmar and Cameroon, officials in the two nations said. In the latest sign of that disease's expanding range in Africa and Southeast Asia, experts over the weekend confirmed cases in hundreds. Get this, hundreds of dead chickens at a farm outside the second largest city there, Mandalay. My God. The strain of bird flu, although not infectious yet, short of blood contact to human beings, is clearly, clearly spreading around the world. Should it become infectious, something the scientists seem almost sure of. We're in very, very, very serious trouble, and it is indeed spreading. We would expect it fairly shortly here in the U.S. As birds migrate from Asia, that yearly migration will occur and probably arrive in Alaska and then move south. So we're going to get it here too. The big question, of course, the giant question, is whether H5N1 will become transmissible to humans. And again, the scientists certainly seemed think so. Very severe storms ripped across the Midwest, packed winds that knocked over airplanes. No doubt, a lot of antennas came down, ripped off roofs, spawned tornadoes, killed three people. A twister which roared up to, oh my God, a half mile wide, killed a woman seeking shelter in her mobile home. Mobile home, shelter in a mobile home from a half mile wide tornado. Mm mm. Displaced about 150 residents in western Missouri on Sunday night, said officials. So, let's kind of look at the the world news in a moment. We'll look at what else is going on out there. Something to keep an eye on: the Andaman Islands are having a quake swarm. We'll have to watch that closely. Vesuvius, you know that volcano that obliterated Pompeii back in AD 79, apparently has the capacity, according to scientists, that would make that event look like a sideshow. Nearly 4,000 years ago, it erupted far more violently, destroying the area of present-day Naples, sending Bronze Age population fleeing for their lives. Michael Sheridan, of the University of Buffalo, and a group of Italian colleagues investigated the remains of the eruption, called the Catastrophe after a village that bore the brunt of it. Avellino, I believe it is. They studied the well-preserved remains of Nola, another village about ten miles northeast of Vesuvius, where volcanic deposits overwhelmed the settlement, thirty-seven hundred and eighty years ago. They also found evidence that thousands of people fled as the eruption began, leaving footprints solidified in cooling ash. Can you imagine that? Seeing those footprints now, no doubt, in stone, as people were running, most apparently did escape close to Nola. The scientists found skeletons of a man and a woman under a meter-deep bed of volcanic debris. The ground littered with fragments of rock up to four inches in diameter that showed a shower down, rather at about 150 miles an hour. In other words, rocks falling at terminal velocity or near it in a lethal hailstorm. Can you imagine that? And so they're saying that what could happen would make what did happen just look like nothing at all. Something to think about. We we tend to forget what what Mother Nature can do if she wants to. It ain't what you got; it's the way that you use it. Scientists have just discovered humans and other primates may be genetically quite similar, but differences in the activity of individual genes lead to clear differences between the species. Interesting, huh? In other words, we're always told we're that close to an ape, right? Now that was a theory, but until now, little has been known about how gene activity differs in different primates. To find out, Yoav Gilad, a human geneticist at the University of Chicago, and his colleagues measured gene activity in equivalent genes from humans, chimps, orangutans, and rhesus monkeys. They found that between any pair of species, gene activity apparently differed in 12 to 19 percent of the 907 genes for which they obtained good data. In particular, genes coding for transcription factors that would be what actually regulates the activity of other genes tend to be very, very much higher, more active in human beings. They speculate this may be why humans are so different. The analysis also revealed many genes whose activity level has stayed constant over the 70 million years since the four species had a common ancestor. Presumably, these are genes in which a disruption would do most harm. Such genes may be good places, they are saying, to look for disease-causing mutations. The agricultural department I'd like to repeat this evening is looking into a case of possible mad cow disease. Another one you want to keep your eye very closely glued on. A routine test indicates possible presence of mad cow disease. According to John Clifford, U.S. D.A. agency wouldn't say where the animal was from. The cow did not enter the human or animal food chain. We'll see. All right, we're going to do a lot of open lines in this first hour, and I'm going to begin right now. First time caller line, you are on the air. Welcome.
 
 [00:08:45] Caller 1 (Michael):  
 Oh, hi. This is Michael from Maryland.
@@ -67,91 +67,91 @@ Thanks.
 [00:11:00] Art Bell:  
 Take care, buddy. Yeah, somehow we have to keep this hobby alive. There, you know there there are more older people on amateur radio now than certainly when I came in in around 1958, and we have to figure out a way to transfer, to tell people to to let people know that there's this magic involved in as this caller said, you know, throwing a wire up in a tree and transmitting and talking to somebody on the other side of the world, which is wire up in the tree. It's awesome, and we're coming into a sunspot cycle that is really going to be awesome. They say it's going to be the biggest one since ' 58, and so with very low power rigs, people are going to be talking all over the world, even to places where the internet has not yet arrived, islands in the middle of nowhere. Wildcard line, you're on the air. Hello.
 
-[00:11:58] Caller 2:  
+[00:11:58] Caller 2 (Kalum):  
 Hey Art.
 
 [00:11:58] Art Bell:  
 Hey.
 
-[00:11:59] Caller 2:  
+[00:11:59] Caller 2 (Kalum):  
 Are?
 
 [00:12:01] Art Bell:  
 Let's try this. Where are you?
 
-[00:12:03] Caller 2:  
+[00:12:03] Caller 2 (Kalum):  
 I'm up in Winnipeg, which is central province of Canada.
 
 [00:12:07] Art Bell:  
 Oh yes, and your first name?
 
-[00:12:10] Caller 2:  
+[00:12:10] Caller 2 (Kalum):  
 I go by the name of Kalum.
 
 [00:12:12] Art Bell:  
 Kalum.
 
-[00:12:13] Caller 2:  
+[00:12:13] Caller 2 (Kalum):  
 Kalum K A L U M.
 
 [00:12:16] Art Bell:  
 Kalum, pretty exotic. All right, Kalum, what's up?
 
-[00:12:19] Caller 2:  
+[00:12:19] Caller 2 (Kalum):  
 It was a name given to me, significant of the very topic. Interestingly, I would like to talk to you about, which is a lifetime that I became aware of during the height of the Egyptian civilization, and I wanted to share some interesting corollaries to what's going on with our time cycle right now.
 
 [00:12:39] Art Bell:  
 All right, share away.
 
-[00:12:43] Caller 2:  
+[00:12:43] Caller 2 (Kalum):  
 Well, most of the enigma around 2012 was much better understood between those cultures at that time, and I played a role of what only could be considered a priest physicist. And the
 
 [00:12:56] Art Bell:  
 I'm not clear on what you're implying here. Are you implying that you were alive during that time?
 
-[00:13:02] Caller 2:  
+[00:13:02] Caller 2 (Kalum):  
 Correct.
 
 [00:13:03] Art Bell:  
 Are you implying that you have you're either eternally alive or you have reincarnated? Which be it?
 
-[00:13:10] Caller 2:  
+[00:13:10] Caller 2 (Kalum):  
 Reincarnated over seven thousand times on this planet alone.
 
 [00:13:14] Art Bell:  
 Now, see, how do you remember that? Everybody I talk to about reincarnation is clear on one thing, and that is conscious memories don't move from life to life.
 
-[00:13:23] Caller 2:  
+[00:13:23] Caller 2 (Kalum):  
 Usually, that's the the basis or reference of preferential desire to incarnating and somewhat of the agreement of the space-time.
 
 [00:13:36] Art Bell:  
 Well, come on, say it so I can understand it. That's gibberish to me.
 
-[00:13:39] Caller 2:  
+[00:13:39] Caller 2 (Kalum):  
 Okay,
 
 [00:13:39] Art Bell:  
 How do you how do you remember a previous life?
 
-[00:13:44] Caller 2:  
+[00:13:44] Caller 2 (Kalum):  
 Or do you you know how magnetic tapes work, right?
 
 [00:13:46] Art Bell:  
 Yes,
 
-[00:13:47] Caller 2:  
+[00:13:47] Caller 2 (Kalum):  
 You understand that the brain is magnetite, correct?
 
 [00:13:50] Art Bell:  
 I do. We have magnetite in our brains, yes, not a great amount of it, but we do have it.
 
-[00:13:56] Caller 2:  
+[00:13:56] Caller 2 (Kalum):  
 And we're highly influenced by magnetic fields, as we're finding out, and the implications of the changes, or sometimes termed aberrations, of the solar field, which has direct correlations to the magnetic field, is directly indicative of the conscious movement that opens up the availability to access what has been magnetically erased from our holographic brain, as we're starting to realize through physics the holographic nature of how our consciousness exercises itself through nonlocality. Was understood in the ancient days that the sun would directly change the interface to which, or how we operate on, or to, or through the holographic nature that permeates the interface function, of, or between matter, matter and antimatter.
 
 [00:14:43] Art Bell:  
 All right, I you know most of it I get and I understand what you're saying. You're basically saying that the sun, which controls a great deal of the elect or the magnetic activity that's going on, magnetic influences and all the rest is somehow responsible for allowing you to remember, or some activity, allowing you to remember previous lives. Is that basically it?
 
-[00:15:10] Caller 2:  
+[00:15:10] Caller 2 (Kalum):  
 Well, also not only that, but the function of which you are seeing the rise of shadow beings is part of another spectrum of the electromagnetic portion of which multidimensionality exists upon.
 
 [00:15:24] Art Bell:  
@@ -175,43 +175,43 @@ I would like if you would have a guest on that would describe the mechanism that
 [00:17:17] Art Bell:  
 All right. Well, I follow you completely. Thank you. I, I don't know. That's toying an awful lot with Mother Nature. I understand you are fed up with the violent storms. I don't blame you for one second. And it's going to get a lot worse before it gets better. I mean, obviously, I, I really don't think there are that many people who no longer believe that we're not in a very rapid transitional moment with the weather. We obviously are. However, something of that magnitude-he's talking about shading an actual portion of the Earth from the Sun to allow the poles to remain roughly the same, but to cool things off-we don't know enough about doing that kind of thing. I'm not saying we couldn't do it. We probably have the ability, technically, to launch stuff that could actually accomplish that. But I think you know, messing around with Mother Nature in that way might have consequences. It's kind of like the consciousness thing. We really don't know what would happen. Possibly nothing good. West of the Rockies, you're on the air. Hello.
 
-[00:18:23] Caller 4:  
+[00:18:23] Caller 4 (Amos):  
 Hello.
 
 [00:18:24] Art Bell:  
 Hi. Turn your radio off, please.
 
-[00:18:26] Caller 4:  
+[00:18:26] Caller 4 (Amos):  
 It's off.
 
 [00:18:28] Art Bell:  
 Okay. Good. Proceed.
 
-[00:18:29] Caller 4:  
+[00:18:29] Caller 4 (Amos):  
 Oh, Mr. Amos. Amos. Yeah.
 
 [00:18:32] Art Bell:  
 All right, Amos.
 
-[00:18:33] Caller 4:  
+[00:18:33] Caller 4 (Amos):  
 I send you an email last year.
 
 [00:18:37] Art Bell:  
 Yes.
 
-[00:18:38] Caller 4:  
+[00:18:38] Caller 4 (Amos):  
 Yeah, we talk. Yeah, we talk about, but you never see it. And I got a magnetic motor for you.
 
 [00:18:46] Art Bell:  
 You have a motor for me. Yeah. Is this a motor that that runs on nothing?
 
-[00:18:51] Caller 4:  
+[00:18:51] Caller 4 (Amos):  
 Yeah, it went on on magnetic. I I made it half a long time, but now I got the whole thing all, all how you call it, all put in a box and everything waiting to send it, wait to you. All
 
 [00:19:05] Art Bell:  
 Right. The way, okay, sir. Listen very carefully to me. What you're going to have to do is send it to the Premiere Radio Network, and they will get it to me. I'm no longer accepting direct mail here, so you're going to have to send it to Premiere, and I would be, as I've always said, more than happy to examine it if it's a real McCoy.
 
-[00:19:24] Caller 4:  
+[00:19:24] Caller 4 (Amos):  
 Oh, it is. I got the whole thing all put together.
 
 [00:19:27] Art Bell:  
@@ -370,8 +370,11 @@ Yeah, and then talking with people all around the world seems to be a real big a
 [00:23:15] Art Bell:  
 Well, the the problem again is that you know people, young people, will say, " Well, I can do that on my computer," and somehow we've got to we've got to ingrain in today's young people how much fun the magic is of of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
 
-[00:25:00] Unknown Speaker 1:  
-Hello. Hello.
+[00:25:00] Caller 7 (Ellen):  
+Hello?
+
+[00:25:01] Art Bell:  
+Hello.
 
 [00:25:02] Caller 7 (Ellen):  
 Oh, am I on?
@@ -613,55 +616,55 @@ Thank you.
 [00:35:58] Art Bell:  
 All right. So if there's any writers listening out there, you know, if you write, if you write weekly series, please consider that. And I would be glad to consult, or you'll be able to find a very good consultant. But portraying amateur radio as it as it really is would be awesome, and it would do a lot of good. East of the Rockies, you're on the air.
 
-[00:36:21] Caller 11:  
+[00:36:21] Caller 11 (Lisa):  
 Hello, this is Lisa in Pensacola.
 
 [00:36:23] Art Bell:  
 Hi, Lisa.
 
-[00:36:24] Caller 11:  
+[00:36:24] Caller 11 (Lisa):  
 Hi. I feel for the previous caller in Fort Lauderdale.
 
 [00:36:28] Art Bell:  
 Yes.
 
-[00:36:29] Caller 11:  
+[00:36:29] Caller 11 (Lisa):  
 We're awaiting hurricane season too.
 
 [00:36:31] Art Bell:  
 Yeah.
 
-[00:36:31] Caller 11:  
+[00:36:31] Caller 11 (Lisa):  
 And still recovering from Ivan, Dennis, Katrina.
 
 [00:36:35] Art Bell:  
 And I must tell you, the the count so far on tornadoes, which have begun in a very serious way this year, is 82. We've had 82 tornadoes already.
 
-[00:36:45] Caller 11:  
+[00:36:45] Caller 11 (Lisa):  
 It's terrible. I live in a mobile home, so I dread any kind of bad weather. Of course. And luckily, this thing has survived all the hurricanes, the little tornadoes that come through here. So I consider myself blessed. I was going to say, the caller that was talking about, you know, changing the weather or whatever.
 
 [00:37:05] Art Bell:  
 Yes.
 
-[00:37:06] Caller 11:  
+[00:37:06] Caller 11 (Lisa):  
 Don't do it. As bad as it is, don't even consider it, because we need these weather events to avoid the big blowup.
 
 [00:37:18] Art Bell:  
 Well, I'm sorry, but we do. I mean, even even the hurricanes, man, they're nature's air conditioners. You know, they're converting the heat in the oceans, which is too prolific at the moment, into. in into moisture and and just they're they're air conditioning the planet.
 
-[00:37:35] Caller 11:  
+[00:37:35] Caller 11 (Lisa):  
 It's like a pressure cooker. If you don't let the steam out, the thing explodes.
 
 [00:37:39] Art Bell:  
 Yeah,
 
-[00:37:40] Caller 11:  
+[00:37:40] Caller 11 (Lisa):  
 And that's what I fear would happen if people start tampering with the weather, and also on the ham radio the show idea. That's a great one.
 
 [00:37:50] Art Bell:  
 It is. They
 
-[00:37:52] Caller 11:  
+[00:37:52] Caller 11 (Lisa):  
 Need to portray the young people actually as the ham operators, though, to get to get the teenagers interested. Get a late teens, twenty something star of the series. You know, I'm older, so I, you know, would like to see more people my age.
 
 [00:38:08] Art Bell:  
@@ -770,7 +773,7 @@ November the twenty first, two thousand and four.
 Good memory. You issued some very strong warnings, many of which have come true. I think you talked about flooding, gas interruptions, oil prices, interest rate hikes, the housing slowdown, layoffs. You laid all of that out, and by God, it all came true.
 
 [00:47:00] Evelyn Paglini:  
-Yes, Art. Unfortunately, it did, and I was trying to give your audience the edge on the future, so that they can make choices and have some good options.Unfortunately, I have some more warnings.
+Yes, Art. Unfortunately, it did, and I was trying to give your audience the edge on the future, so that they can make choices and have some good options. Unfortunately, I have some more warnings.
 
 [00:47:18] Art Bell:  
 Okay, well, we'll get to those. But I guess I want to go back and ask you, what part of what you do, Evelyn, allows you to see these things?
@@ -842,7 +845,7 @@ Correct.
 Oh, there's going to be life that actually happens. If we have a season of the kind of magnitude you just predicted, there will be many people moving away from the coastline.
 
 [00:52:55] Evelyn Paglini:  
-That's right. Once again, evacuation is going to be necessary in the wake of the coming disasters. I am going to warn Florida, Texas, Louisiana, Alabama to get prepared.There is also going to be major flooding in California. Several disaster areas will be declared by the governor. This is throughout the year, and there will be levees and dams that will be breaking.
+That's right. Once again, evacuation is going to be necessary in the wake of the coming disasters. I am going to warn Florida, Texas, Louisiana, Alabama to get prepared. There is also going to be major flooding in California. Several disaster areas will be declared by the governor. This is throughout the year, and there will be levees and dams that will be breaking.
 
 [00:53:35] Art Bell:  
 If you lived in one of those areas, are you sure enough of what you're saying that you would move?
@@ -1421,7 +1424,7 @@ See, that makes sense to me. You, as in, know your enemy. You, you would have to
 And use the forces in order to combat it. This is one time love isn't going to get it.
 
 [01:23:07] Art Bell:  
-I've always thought of love as the most powerful thing in the universe, but you say no,Love doesn't.
+I've always thought of love as the most powerful thing in the universe, but you say no, Love doesn't.
 
 [01:23:16] Evelyn Paglini:  
 No, not when you are fighting a practitioner on the dark side. Love is not going to win out.
@@ -1454,16 +1457,13 @@ Or negative?
 When you say altar, describe it.
 
 [01:25:25] Evelyn Paglini:  
-I have an altar. That altar has,Let's say candles, an athame, a boline,
+I have an altar. That altar has, Let's say candles, an athame, a boline,
 
 [01:25:34] Art Bell:  
-A
+Oh, wait, wait-
 
-[01:25:34] Unknown Speaker 2:  
-Chafing
-
-[01:25:35] Evelyn Paglini:  
-Dish,
+[01:25:34] Evelyn Paglini:  
+A chafing dish,
 
 [01:25:36] Art Bell:  
 No, no,
@@ -1826,7 +1826,7 @@ Art. There have been many experiments that have been done, but I want to talk ab
 Fire away.
 
 [01:42:05] Evelyn Paglini:  
-Now there are people in England that will know about this. It is documented and can certainly back me up. If you want to know, has mass consciousness ever been used? Yes. One was all of those practitioners in all of the cultures and traditions in England, in Europe, and in the U.S. In 1940, on an August night called Lammas,We, collectively, mass consciously targeted Hitler and affected change and stopped an invasion to England. The second time that it was done was in 1944 on March the 21st, the vernal equinox.
+Now there are people in England that will know about this. It is documented and can certainly back me up. If you want to know, has mass consciousness ever been used? Yes. One was all of those practitioners in all of the cultures and traditions in England, in Europe, and in the U.S. In 1940, on an August night called Lammas, We, collectively, mass consciously targeted Hitler and affected change and stopped an invasion to England. The second time that it was done was in 1944 on March the 21st, the vernal equinox.
 
 [01:43:15] Art Bell:  
 Yes,
@@ -1907,7 +1907,7 @@ Yeah, because I want to do this for those people. They can record it and then th
 All right,
 
 [01:46:02] Evelyn Paglini:  
-But for those who would like to participate, last night, Art, I opened up the altar. I placed a black candle on the left, a white candle on the right for balance, and I opened the portal. I called down a cone of power, and now what I want people to do is to close their eyes. and to visualize a big, beautiful room. This room is going to be very well lit. It's very comfortable, and I want them to now walk into the room. They're going to see a nice, big, comfortable chair. I want them to walk to that chair and sit in it. Once they are comfortable in that chair, they're going to notice on the right side of the arm of the chair there are two buttons.One is a red button, and the other will be a white button. I am asking them, please do not push any of these buttons yet.
+But for those who would like to participate, last night, Art, I opened up the altar. I placed a black candle on the left, a white candle on the right for balance, and I opened the portal. I called down a cone of power, and now what I want people to do is to close their eyes. and to visualize a big, beautiful room. This room is going to be very well lit. It's very comfortable, and I want them to now walk into the room. They're going to see a nice, big, comfortable chair. I want them to walk to that chair and sit in it. Once they are comfortable in that chair, they're going to notice on the right side of the arm of the chair there are two buttons. One is a red button, and the other will be a white button. I am asking them, please do not push any of these buttons yet.
 
 [01:47:28] Art Bell:  
 Several people, because you said that so slowly, are already dead, having pushed the buttons. I might have been one of them. Go ahead.
@@ -1919,7 +1919,7 @@ Okay. First, they're going to notice there is a very special elevator in the cor
 Yes.
 
 [01:50:50] Evelyn Paglini:  
-Then you can push the white button, allow the elevator door to ascend and close again,And when ready, they will again push the red button, allow it slowly to descend, and their second spirit guide will come out.
+Then you can push the white button, allow the elevator door to ascend and close again, And when ready, they will again push the red button, allow it slowly to descend, and their second spirit guide will come out.
 
 [01:51:14] Art Bell:  
 Only natural.
@@ -2008,11 +2008,17 @@ But they're calling upon those elements because that's all part of God and natur
 [01:55:31] Art Bell:  
 Let them argue with that one. All right, wild card line. You're on the air with Evelyn Paglini. Hello.
 
-[01:55:37] Unknown Speaker 3:  
+[01:55:37] Caller 13:  
 Hello.
 
+[01:55:38] Art Bell:  
+Hello.
+
+[01:55:39] Caller 13:  
+Hi.
+
 [01:55:39] Art Bell:  
-Hello. I can barely hear you, ma'am.
+I, I can barely hear you, ma'am.
 
 [01:55:40] Caller 13:  
 I'm sorry. I have a question about the mirror magic. I've done this many times. I wasn't sure what I was doing, but if I stare into the mirror and kind of unfocus my eyes for a long period of time, I see two very distinct faces that kind of superimpose over my face.
@@ -2386,40 +2392,37 @@ Yes.
 [02:12:05] Art Bell:  
 All right. Thank you very much for the call and take care. Wildcard line, you're on the air with Doctor Paglini. Hello.
 
-[02:12:11] Caller 22:  
+[02:12:11] Caller 22 (Robert):  
 Yes. Hi, Art. I'm listening to you guys from 550 KFYI. My name is Robert, and I've got a question for you, Miss Evelyn. Can the craft be hereditary?
 
 [02:12:20] Evelyn Paglini:  
 Absolutely. Most of the time, it is.
 
-[02:12:23] Caller 22:  
-Because the reason why I ask is that I know from listening to my family members that my grandmother and my father's side was really heavy into into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix,And and told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
+[02:12:23] Caller 22 (Robert):  
+Because the reason why I ask is that I know from listening to my family members that my grandmother and my father's side was really heavy into into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix, And and told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
 
 [02:12:58] Evelyn Paglini:  
 Well, because it is hereditary for you, I would start to learn how to become a solitary practitioner. I would get into nature and the elements and learn magic. Not only will you be able to help yourself, but your family, your friends, and your loved ones.
 
-[02:13:17] Caller 22:  
+[02:13:17] Caller 22 (Robert):  
 Because I noticed there there was a somebody had placed a spell on my father that no male member of my family would ever be happy in in love or in marriage. My dad was married four times, and now is on his fifth wife. Myself, I went through various relationships.
 
 [02:13:34] Art Bell:  
 Well, maybe he's been happy five times.
 
-[02:13:36] Caller 22:  
+[02:13:36] Caller 22 (Robert):  
 Well, well, it's funny. Is the the the last psychic counselor I went to gave me a spell, saying that I was powerful enough to to break this spell. And my dad has been married now four years to the same woman. I've been with my wife for going on three years.
 
 [02:13:52] Art Bell:  
 Way to go! And so you you're saying you broke the spell against your family?
 
-[02:13:57] Caller 22:  
-Yes,
+[02:13:57] Caller 22 (Robert):  
+Yes, and, and-
 
-[02:13:57] Unknown Speaker 4:  
-And and
+[02:13:57] Art Bell:  
+Yeah. Okay.
 
-[02:13:58] Art Bell:  
-Okay.
-
-[02:13:59] Caller 22:  
+[02:13:59] Caller 22 (Robert):  
 Is it possible that that spell could ever come back again? Or no, once
 
 [02:14:03] Evelyn Paglini:  
@@ -2483,13 +2486,10 @@ Maybe just bad management. Interestingly enough.
 Okay.
 
 [02:15:20] Caller 23:  
-In
+And she-
 
-[02:15:20] Unknown Speaker 5:  
-Your
-
-[02:15:21] Evelyn Paglini:  
-Second question,
+[02:15:20] Evelyn Paglini:  
+And your second question?
 
 [02:15:22] Caller 23:  
 About angels, and isn't is a guardian angel the same as a spirit guide, and if not, what's the difference?
@@ -2558,7 +2558,7 @@ No, if you are doing mirror magic and you are in front of the mirror, you will s
 Well, what about that age-old question? If reincarnation is reality, Evelyn, then there's more and more people in the world all the time. Where, if there are no new new new souls, then you
 
 [02:17:50] Evelyn Paglini:  
-Know, because not all of the souls are born at once. There will be those spirits that will refrain from reincarnating.Some fifty years, a hundred years, five hundred years. Right now, because we are in a what I call the countdown years, there are so many souls out there, spirits that have reincarnated from times past, like Atlantis, Lemuria, and Mu, because they are once again here to experience the changes that are going to take place. That's why we have so many on Earth at this time.
+Know, because not all of the souls are born at once. There will be those spirits that will refrain from reincarnating. Some fifty years, a hundred years, five hundred years. Right now, because we are in a what I call the countdown years, there are so many souls out there, spirits that have reincarnated from times past, like Atlantis, Lemuria, and Mu, because they are once again here to experience the changes that are going to take place. That's why we have so many on Earth at this time.
 
 [02:18:34] Art Bell:  
 Changes that are coming. Wildcard line, you're on the air with Dr. Paglini. Hello.
@@ -2608,37 +2608,37 @@ You're welcome.
 [02:20:09] Art Bell:  
 All right, onward and upward, west of the Rockies. You're on the air with Dr. Paglini. Good morning.
 
-[02:20:15] Caller 27:  
+[02:20:15] Caller 27 (Val):  
 That's me.
 
 [02:20:15] Art Bell:  
 That's you.
 
-[02:20:16] Caller 27:  
+[02:20:16] Caller 27 (Val):  
 Oh hi.
 
 [02:20:17] Art Bell:  
 Hi. Where are you?
 
-[02:20:18] Caller 27:  
+[02:20:18] Caller 27 (Val):  
 I'm from Oregon. My name is Val.
 
 [02:20:20] Art Bell:  
 Okay.
 
-[02:20:21] Caller 27:  
+[02:20:21] Caller 27 (Val):  
 I was calling Evelyn because when I was 11 years old, my grandmother, my mother, my grandmother came to me and said that they had taken her. She was little, little Hispanic lady, and they had taken her to a white witch because she had my aunt, my great aunt, had been having experiences in the house, and I guess the people had been seeing apparitions, and I had been staying with them. My mother and I had been staying with them for the summer, and they came to me saying that she told my grandmother that they needed to cleanse the house because somebody had put a spell on the house, put a curse on them, so they came to me, and I was 11 years old, and asked me to do it because neither one of them could read very well.
 
 [02:21:06] Art Bell:  
 Here we go again, and you did, huh?
 
-[02:21:08] Caller 27:  
+[02:21:08] Caller 27 (Val):  
 And I did it. I was supposed to do it for seven days. I was supposed to go to, and I will not. I was supposed to. I did it. I went to all of the openings in the house, all the doors, all the windows. I did rose oil. I did candles. I did at seven o'clock every evening. I was supposed to do a reading in the room that my great aunt slept in, and by myself.
 
 [02:21:34] Art Bell:  
 Well, you obviously know that all of this works. There's a large audience. They're obviously not calling in because all of you who know this works are calling in. But would you affirm that for the rest of the audience out there who thinks all this is hogwash, there's there's really something to it. It's real, isn't it?
 
-[02:21:50] Caller 27:  
+[02:21:50] Caller 27 (Val):  
 Well, all I know is that before that, I used to have like a heavy feeling when I went to the back of the house. It was really dark, and I used to go back there really quick and get out really quick. But I was just a normal kid. But after that,
 
 [02:22:00] Art Bell:  
@@ -2647,7 +2647,7 @@ Yeah.
 [02:22:01] Art Bell:  
 But what I'm getting at is, it worked for you.
 
-[02:22:02] Caller 27:  
+[02:22:02] Caller 27 (Val):  
 It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I had angels come to me and
 
 [02:22:18] Art Bell:  

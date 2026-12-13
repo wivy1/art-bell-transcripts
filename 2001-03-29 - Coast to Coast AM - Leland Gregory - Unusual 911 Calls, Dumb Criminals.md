@@ -494,7 +494,7 @@ But I just love that almond, all nut, oh moon, and then he finds it like the nut
 Yeah, you've got. This is very serious. This poor son of a gun is tied up, bound and gagged. Somehow he gets a phone. Just listen to a moment more of it.
 
 [00:33:03] 911 Call (recording):  
-I am a [unclear], gagged and tied up with [unclear]. I need [unclear]. Sir, I can't understand you. Okay, he said that he's a victim of a robbery. He's been tied up and gagged. Where is he at? Can you give us your address? Six hundred [unclear]. Six hundred what? Orange. Walnut? Orange? Yes, orange. Orange? Orange.
+911. I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police. Sir, I can't understand you. Okay, he said that he's a victim of a robbery. He's been tied up and gagged. Where is he at? Can you give us your address? Six hundred [unclear]. Six hundred what? Orange. Walnut? Orange? Yes, orange. Orange? Orange.
 
 [00:33:33] Art Bell:  
 Well, all right, there, all right.

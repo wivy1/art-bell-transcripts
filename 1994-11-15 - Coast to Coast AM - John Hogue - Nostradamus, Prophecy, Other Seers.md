@@ -1016,7 +1016,7 @@ The answer is, he needs to read your book.
 [02:20:52] John Hogue:  
 Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the the the kind of the blinders that every group have.
 
-I mean, I've I've talked to the [unclear: Howlinsies] of of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
+I mean, I've I've talked to the Hal Lindseys of of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
 
 [02:21:39] Art Bell:  
 You could hear the edge of almost anger in his voice.
@@ -1512,13 +1512,13 @@ Well, I'm always concerned in- as we talk about TV, is- is the realm of the soun
 Well, it is, yes.
 
 [03:18:38] John Hogue:  
-And the difficulty is that in the last Ancient Prophecies I did, I I I was filmed for several hours talking about things, and I like on this show. I
+And the difficulty is that in the last Ancient Prophecies I did, I I I was filmed for several hours talking about things, and I, like on this show, I-
 
-[03:18:52] Unknown Speaker 3:  
-And I
+[03:18:52] Art Bell:  
+And I, I, I'm sure you-
 
 [03:18:53] John Hogue:  
-I'm sure I do the half-empty or half-full device.
+Try to do, I, I do the half-empty or half-full device.
 
 [03:18:56] Art Bell:  
 Yeah, I'm sure you thought, 'God, I got a lot of really great stuff in.'
@@ -1872,11 +1872,8 @@ Yes, there are, and also, there are many virgin births. Quetzalcoatl, the Messia
 [03:46:02] Art Bell:  
 Remarkable. On the toll-free line, you're on the air with John Hogue. Hello.
 
-[03:46:06] Unknown Speaker 4:  
-Hi,
-
-[03:46:07] Caller 20 (Tom):  
-Art. This is Tom from Seattle.
+[03:46:06] Caller 20 (Tom):  
+Hi. Hi, Art. This is Tom from Seattle.
 
 [03:46:08] Art Bell:  
 Hello, Tom.

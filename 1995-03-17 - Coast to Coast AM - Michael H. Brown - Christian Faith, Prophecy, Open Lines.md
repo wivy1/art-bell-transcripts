@@ -175,7 +175,7 @@ I, I dreamt that I was on this, like a hospital gurney, and there were these lum
 Really?
 
 [00:16:00] Michael H. Brown:  
-With their hands over me, as if they were like healing me or delivering me or something. And and my feet were towards the door of my apartment. I lived [unclear: the ninetieth and third] on a 12th floor of a luxury apartment building.
+With their hands over me, as if they were like healing me or delivering me or something. And and my feet were towards the door of my apartment. I lived on Ninetieth and Third on a 12th floor of a luxury apartment building.
 
 And I had awakened because they had shown me this face materialize on my door, and it was this elongated face with very pointy chin, stereotypical demonic face, you know, with a goatee, you know, the classic sunken jowls and so forth, staring at me, and it was a very living face and etched face on my door, and it was the most terrifying thing I've ever seen in my life. It made anything like the mafia seem like kids' play.
 
@@ -206,7 +206,7 @@ Yes, yes, but with greater frequency than the movie indicates, and with better s
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
 [00:19:17] Art Bell:  
-[unclear: Nor he made a jump and lived at the end.] Yeah. Do you think that's what you saw in your dream? Was it a manifestation of evil, of the devil, or of yourself, or the evil within you, or what was it?
+[unclear: Nor] he made a jump and lived at the end. Yeah. Do you think that's what you saw in your dream? Was it a manifestation of evil, of the devil, or of yourself, or the evil within you, or what was it?
 
 [00:19:28] Michael H. Brown:  
 Combination. I think it was showing me literally that the devil was at my door. That, you know, when you brush against evil, it leaves something behind. And all of us fool around with evil forces when we basically- I don't want to be preachy. That's that's for others to do. But I'm not very good at it. But that that's that's what happens when we sin. We, we start to- and we do this as a society too. You can become possessed as a society.

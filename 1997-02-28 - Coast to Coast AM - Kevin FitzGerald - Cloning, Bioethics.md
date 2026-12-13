@@ -107,7 +107,13 @@ Yes, yes. So that if then it is possible to use any full genetic. You're going t
 Yeah, genetic. Well, actually, not you because what you would end up with, as I said with the sheep, it's a delayed identical twin. So you know how much identical twins can be different, actually, in personality and likes and desires and all that sort of things. Or triplets or quadruplets, whatever, they can be genetically identical, but we could never, not that this go completely to your head, Art, but we could never make another you.
 
 [00:19:57] Art Bell:  
-Well, these would be differences attributed to environment, or or given an identical environment. I know these questions are getting hard. Right. With twins, do you end up with identical [unclear] beings, or not? Even given an identical environment, which I guess you can't really have,
+Well, these would be differences attributed to environment, or or given an identical environment. I know these questions are getting hard.
+
+[00:20:11] Kevin FitzGerald:  
+Right.
+
+[00:20:12] Art Bell:  
+Uh, with twins, do you end up with identical essential beings, or, or not? Even given an identical environment, which I guess you can't really have,
 
 [00:20:22] Kevin FitzGerald:  
 Right?
@@ -224,7 +230,7 @@ Right. Well, I agree, and I think that this is this is something that we we need
 Of course.
 
 [00:36:11] Kevin FitzGerald:  
-So if you take that into consideration, you have to realize that scientists are not, in a sense, some other entities, you know, out there removed from from the danger or the [unclear].
+So if you take that into consideration, you have to realize that scientists are not, in a sense, some other entities, you know, out there removed from, from the, the, the danger or the present danger.
 
 [00:36:24] Art Bell:  
 Oh, you are absolutely correct. But but in the words of Alan Greenspan, as applied to the market the other day, is it not possible that some scientists have irrational exuberance? It

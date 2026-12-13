@@ -80,13 +80,10 @@ That's what's going to happen. What if if you could say what it was? What do you
 Well, that's a good question. What will be our demise?
 
 [00:22:40] Caller 1:  
-Well, my grandmother saw spacewalks. She saw war. She saw poverty. She saw the depression. She saw so much. I haven't seen a fraction of what she saw. But when I think of I'm only thirty, what am I going to see in my next thirty years? It's scary. The
+Well, my grandmother saw spacewalks. She saw war. She saw poverty. She saw the depression. She saw so much. I haven't seen a fraction of what she saw. But when I think of I'm only thirty, what am I going to see in my next thirty years? It's scary. The digital war?
 
-[00:22:56] Unknown Speaker 1:  
-Digital
-
-[00:22:57] Art Bell:  
-War. Let me turn it around on you. I will think about your question. If we are to have a demise shortly, what do you think it will be?
+[00:22:56] Art Bell:  
+Well, I know, um, let me turn it around on you. I will think about your question. If we are to have a demise shortly, what do you think it will be?
 
 [00:23:05] Caller 1:  
 I think it's going to be the chemical warfare deal that you keep talking about. The disease problem, giving AIDS to the to the monkeys to the what were you calling the chimpanzees now?
@@ -326,19 +323,19 @@ She came out and she she said,
 Now I'm going to be able to air this, right?
 
 [00:31:37] Caller 3 (Joe):  
-Yes. Oh no, this is this is no. It's
+Yes. Oh no, this is, this is, no, it's perfectly-
 
-[00:31:39] Unknown Speaker 2:  
-Perfectly.
+[00:31:39] Art Bell:  
+All right.
 
 [00:31:39] Caller 3 (Joe):  
-It's just
+It's just-
 
 [00:31:40] Art Bell:  
-All right. She
+All right. She said-
 
 [00:31:40] Caller 3 (Joe):  
-Said she came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she she honestly said it, and I don't know if she had been thinking it up for a while or or if it was just like a spur of the thing that she thought would be funny, but it it was really hilarious. I'll try and get a copy of the tape. And
+She came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she she honestly said it, and I don't know if she had been thinking it up for a while or or if it was just like a spur of the thing that she thought would be funny, but it it was really hilarious. I'll try and get a copy of the tape. And
 
 [00:32:01] Art Bell:  
 Well, there are hilarious things that occur on a live radio and television, and that's why I like this program.
@@ -359,9 +356,9 @@ No, Nightline airs here, unfortunately, after I go on the air.
 Oh, okay.
 
 [00:32:41] Art Bell:  
-So I I always get to miss it. Thank you very much for the call, and I I appreciate it. I understand it portrayed Hillary as quite the the shrew. Would that be accurate?I didn't see it, so I don't know. I got a bunch of faxes about it, though.
+So I I always get to miss it. Thank you very much for the call, and I I appreciate it. I understand it portrayed Hillary as quite the the shrew. Would that be accurate? I didn't see it, so I don't know. I got a bunch of faxes about it, though.
 
-What do you think Hillary's like in private with Bill? You think she's a wild one? Think she pushes him around? I suspect so. I mean, you can sort of look at her face, and you can see it in there. It's kind of like you're going to do exactly what I tell you to do, or else. And then you look at Bill Clinton, and you look at his face, and it's kind of like, " Yep, I'm going to do exactly what she says." But I mean, I could be all wrong.East of the Rockies, you're on the air. Hi.
+What do you think Hillary's like in private with Bill? You think she's a wild one? Think she pushes him around? I suspect so. I mean, you can sort of look at her face, and you can see it in there. It's kind of like you're going to do exactly what I tell you to do, or else. And then you look at Bill Clinton, and you look at his face, and it's kind of like, " Yep, I'm going to do exactly what she says." But I mean, I could be all wrong. East of the Rockies, you're on the air. Hi.
 
 [00:33:54] Caller 4 (Catherine):  
 Oh, hello. This is Catherine. I'm from Metairie, Louisiana.
@@ -558,7 +555,7 @@ All right. Thank you, Metairie, Louisiana. Metairie, Louisiana, New Orleans. I w
 [00:39:34] Art Bell:  
 The big political news of the morning is Bob Dole's fading fast. Forbes is about nine points ahead in New Hampshire, catching up rapidly in Iowa, and. I feel sorry for Bob Dole, a man who has served his country well, a man who has devoted his life to public service, and most of it very good.
 
-Despite the art of compromise, he's a good man. But we do not have presidency by ascendancy in this country, thank goodness. And so maybe the natural thing is happening, and maybe that tells us the political process, even in the Republican Party, is still alive and well. I don't know. I don't think Bob Dole can beat Bill Clinton, so I'm not utterly unhappy about it. I certainly expected it, and so I'm just not surprised. But here you go, and so I see it now happening, and I I kind of feel sorry for Bob Dole because in a way he deserves it. But that's an emotional feeling, and my pragmatic knowledge tells me nobody deserves the presidency unless they'll make a good president. We don't just let them ascend through the ranks. That is not how we have president get our president.First-time caller line, you're on the air. Hi. Hello there. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Despite the art of compromise, he's a good man. But we do not have presidency by ascendancy in this country, thank goodness. And so maybe the natural thing is happening, and maybe that tells us the political process, even in the Republican Party, is still alive and well. I don't know. I don't think Bob Dole can beat Bill Clinton, so I'm not utterly unhappy about it. I certainly expected it, and so I'm just not surprised. But here you go, and so I see it now happening, and I I kind of feel sorry for Bob Dole because in a way he deserves it. But that's an emotional feeling, and my pragmatic knowledge tells me nobody deserves the presidency unless they'll make a good president. We don't just let them ascend through the ranks. That is not how we have president get our president. First-time caller line, you're on the air. Hi. Hello there. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [00:41:27] Caller 5 (Ben):  
 Good evening, Mister Bell. This is Ben from Oregon.
@@ -651,13 +648,10 @@ Especially when he when he does that thing where he swallows his upper lip. You 
 But I'm sorry. I think you're wrong.
 
 [00:45:47] Caller 6:  
-I really don't think Clinton can't. And another thing, you guys are doing you too is you say I'm afraid he might win. You know, don't give
-
-[00:45:55] Unknown Speaker 3:  
-It
+I really don't think Clinton can't. And another thing, you guys are doing you too is you say I'm afraid he might win. You know, don't give it to him.
 
 [00:45:55] Art Bell:  
-To it. Who said that?
+Who said that?
 
 [00:45:56] Caller 6:  
 Everybody, a lot of people are saying he's so smart.
@@ -715,7 +709,7 @@ I think you'll find the surge right now by Forbes is going to be validated by th
 The only thing is, we don't know enough about Steve Forbes yet. Yesterday, he came out and said he does not believe in same-sex marriages. They asked him. Somebody the other day said he favored gays in the military. Well, I hadn't heard that, but he came out last night on NBC and said he definitely does. You know, he said, " Look, if two people want to live together, that's their business." But as far as society sanctioning same-sex marriages, no. I think not. So, bit by bit, we're learning about Forbes, and I too do not favor same-sex marriages. I don't think that. Well, if you, if you, what about that? It's really a good question. How many of you think people of the same sex ought to be able to get married, just the way a man and a woman can? I've never been in favor of that, but on the other hand, my attitude is, you know, to leave people alone if they leave me alone. I mean, it's their business what they do in the bedroom is their business. But, but to sanction it with marriage, I'm certainly not ready for that. Are you? Wild line, you're on the air.
 
 [00:49:32] Caller 7 (Charlie):  
-Charlie, Livermore, California.
+Charlie, liberal in California.
 
 [00:49:34] Art Bell:  
 Hello.
@@ -1176,7 +1170,7 @@ Yeah.
 [01:08:09] Art Bell:  
 So I look. There are two segments to the Kennedy-Kassebaum bill. One is portability, and I think that's fine. If you're buying insurance, there is no reason that you should lose it when you change jobs. I'm all for that. Easy to do with legislation, but this this you cannot be turned down. Business removes the whole the very basis of the idea of insurance. And companies will insure you based on risk. In other words, as you get older, insurance costs more. If you are a risky lifestyle, it costs you more, and so forth and so on. And based on that, they can eke out a profit.
 
-But if you if you are allowed to go down and run and get insurance after the fact, then who's going to carry it? Who could afford it? The people who do carry insurance would have such a burden placed on them, premium-wise, to take care of all those people who wouldn't go down and get it till they get sick, that the whole thing would collapse. But it wouldn't, you see, because the government would subsidize it. So then, what would we have? We'd have the Clinton plan right through the back door.East of the Rockies, you're on the air.
+But if you if you are allowed to go down and run and get insurance after the fact, then who's going to carry it? Who could afford it? The people who do carry insurance would have such a burden placed on them, premium-wise, to take care of all those people who wouldn't go down and get it till they get sick, that the whole thing would collapse. But it wouldn't, you see, because the government would subsidize it. So then, what would we have? We'd have the Clinton plan right through the back door. East of the Rockies, you're on the air.
 
 [01:09:50] Caller 12 (Jeff):  
 Yes, Art.
@@ -2198,7 +2192,7 @@ I think everybody will benefit. I think the middle class will pay roughly the sa
 
 No, I'm a fan of the flat tax, and I have yet to have anybody prove to me it is a bad idea. And I've seen people taking shots at Forbes, but also without specific numbers, saying it will not work. West of the Rockies, you're on the air. Hello. East of the Rockies, you're on the air. Good morning.
 
-[01:51:10] Caller 22:  
+[01:51:10] Caller 22 (Jeremiah):  
 Well, good morning, Art. This is Jeremiah from Evans, Colorado.
 
 [01:51:12] Art Bell:  
@@ -2352,13 +2346,13 @@ I guess. I guess, yes.
 Hey, my friend, I wanted to call you because who's going to be on tomorrow night? This Mayan or Mayan? Oh, I got to know because my son is part Mayan, and I want to listen to this.
 
 [01:53:40] Art Bell:  
-Really? Well, yeah. This is not a Mayan person who is going to be on. This is somebody who is going to be talking about. Her name is Krsanna. At least I don't think she's Mayan. What do I know? Maybe she is, and she's going to be talking about the Mayan calendar
+Really? Well, yeah. This is not a Mayan person who is going to be on. This is somebody who is going to be talking about. Her name is Krsanna. At least I don't think she's Mayan. What do I know? Maybe she is, and she's going to be talking about the Mayan calendar,
 
-[01:53:55] Unknown Speaker 9:  
-And
+[01:53:55] Caller 23:  
+Mm.
 
 [01:53:56] Art Bell:  
-About America's future, the world's future, as a matter of fact, and so you don't want to miss that. About eleven o'clock tomorrow night, beginning. No,
+And about America's future, the world's future, as a matter of fact, and so you don't want to miss that. About eleven o'clock tomorrow night, beginning. No,
 
 [01:54:05] Caller 23:  
 I don't. I don't want to miss it. And when I was down in Belize, in Ambergris Caye, we picked up on the skip down there.
@@ -2919,20 +2913,23 @@ Well, a lot of things that are totally illegal in in physical mail are being don
 [02:23:17] Caller 31:  
 But well, they are, but they're also being done illegally in physical mail, and and
 
-[02:23:22] Unknown Speaker 14:  
-And
-
 [02:23:22] Art Bell:  
-People are being prosecuted for it
+And people are being prosecuted for it.
 
 [02:23:24] Caller 31:  
-As they should be. Cover those situations,
+Right.
+
+[02:23:24] Art Bell:  
+As they should be.
+
+[02:23:24] Caller 31:  
+And there are existing laws that cover those situations.
 
 [02:23:27] Art Bell:  
-Sir, as they should be. I don't. I'm
+Sir, as they should be. I don't, I don't-
 
 [02:23:29] Caller 31:  
-Not arguing that point. I agree with you.
+I'm not arguing that point. I agree with you.
 
 [02:23:31] Art Bell:  
 Well, then, then what would you do as the net guru if you were, with regard to these problems? How would you address the problems?

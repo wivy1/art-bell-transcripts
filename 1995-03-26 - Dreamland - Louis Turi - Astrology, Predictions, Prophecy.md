@@ -551,7 +551,7 @@ No, this doesn't work at all.
 All right. East of the Rockies, you're on the air with Dr. Turi. Hello.
 
 [00:36:35] Caller 3:  
-[unclear: Hi,er is Mokey]. I live in Kenosha, Wisconsin.
+Hi, Art. This is [unclear: Mokey]. I live in Kenosha, Wisconsin.
 
 [00:36:35] Art Bell:  
 Yes, sir.

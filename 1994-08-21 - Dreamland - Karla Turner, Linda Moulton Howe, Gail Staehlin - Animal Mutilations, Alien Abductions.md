@@ -51,7 +51,7 @@ Yeah, straight across.
 And very- was it very smooth or ity?
 
 [00:03:33] Gail Staehlin:  
-It was pretty smooth. It didn't look like the buzzards had been on it or anything because the mouth was closed. But the tongue was definitely removed, part of it. I would say this, this [unclear] was maybe eight- eight hundred and fifty pounds. Um, the penis was gone.
+It was pretty smooth. It didn't look like the buzzards had been on it or anything because the mouth was closed. But the tongue was definitely removed, part of it. I would say this, this bull was maybe eight- eight hundred and fifty pounds. Um, the penis was gone.
 
 [00:03:55] Linda Moulton Howe:  
 And how was that removed?
@@ -992,10 +992,10 @@ Fine.
 Kimmyan calling from Portland, KEX.
 
 [01:11:15] Art Bell:  
-Yes, ma'am. Hello.
+Yes, ma'am.
 
 [01:11:15] Caller 3:  
-I just want to make a few calls. Great show tonight. A few comments. I feel that there are answers to these questions. Each weekend on Dreamland, we keep hearing we don't have the answers. We don't have the answers.
+Hello. I just want to make a few calls. Great show tonight. Or a few comments. I feel that there are answers to these questions. Each weekend on Dreamland, we keep hearing we don't have the answers. We don't have the answers.
 
 I had an experience in 1986 so similar to Dr. Turner's. I, too, in Las Vegas, saw a craft in the middle of a busy intersection with my husband at that time, and no one else saw it. And I've often wondered if that's a phenomenon that other people have experienced.
 
@@ -1317,10 +1317,10 @@ Doctor Turner, when will the medical profession that does abduction research, li
 [01:30:19] Karla Turner:  
 I agree with you entirely. There are two things going on in the abduction field right now, as far as I can tell, and one is abductee therapy, which is the major activity going on in the field, which is exactly what you say, helping people who need the help learn better how to cope with the scenario that they cannot change. That's therapy. I agree. I don't do therapy. I'm doing research. That's a totally different thing with a different goal and a different approach, but certainly, yes, you have to learn to cope.
 
-However, I would point this out also: it is the minority, as far as I can tell, of abductees who actually need medically trained mental health professionals to assist them in coping. Most of us have had this since our early childhood. We have already found coping mechanisms, or we wouldn't have reached adulthood. Saneless. It is the minority, or it is at very temporary times, that people go through so much stress or so much discomfort that they need professional help. For the most part, we cope very well. Thank
+However, I would point this out also: it is the minority, as far as I can tell, of abductees who actually need medically trained mental health professionals to assist them in coping. Most of us have had this since our early childhood. We have already found coping mechanisms, or we wouldn't have reached adulthood. Saneless. It is the minority, or it is at very temporary times, that people go through so much stress or so much discomfort that they need professional help. For the most part, we cope very well. Thank you.
 
 [01:31:17] Art Bell:  
-You. It's funny. I'm trying to analyze my own feelings, Doctor Turner, about why this, the scenario, I guess, the way you've laid it out, disturbs me so. And he was talking about fear. I guess a little bit of this to me, if this is true, I feel a little bit of that fear.
+Hmm. It's funny. I'm trying to analyze my own feelings, Doctor Turner, about why this, the scenario, I guess, the way you've laid it out, disturbs me so. And he was talking about fear. I guess a little bit of this to me, if this is true, I feel a little bit of that fear.
 
 [01:31:38] Karla Turner:  
 I understand. I have felt it myself, and I don't know anyone involved in this, even if they think it's the most wonderful thing that happened, has not felt some fear at some point. All I can say is that fear does you no good. You have to get it out of your system. The sooner, the better. Fear impedes you from having the ability to assess things in a rational manner on an intuitive manner.
@@ -1425,7 +1425,13 @@ Not-
 No, no more abductions in this country than in France?
 
 [01:36:43] Karla Turner:  
-I would not. [unclear: For capital], would not think so. There is research going on in various areas in Europe, very intensely and seriously, if quietly and sometimes not so quietly. There is research going on in China and in Russia and the former Soviet Union. There is research going on intensely in Japan. There is ongoing research in South America.
+I would not-
+
+[01:36:44] Art Bell:  
+Per capita.
+
+[01:36:45] Karla Turner:  
+I would not think so. There is research going on in various areas in Europe, very intensely and seriously, if quietly and sometimes not so quietly. There is research going on in China and in Russia and the former Soviet Union. There is research going on intensely in Japan. There is ongoing research in South America.
 
 [01:37:04] Art Bell:  
 I would think the cultural differences would make a great deal of difference in how many are reported.

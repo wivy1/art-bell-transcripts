@@ -9,7 +9,7 @@ From the high desert in the Great American Southwest, I bid you good evening or 
 
 Number one, when I get done with the show tonight, I will hop on board an aircraft and make my way to Portland, Oregon. Saturday is the only book signing I'm ever going to do, mass book signing. It's going to be at the Oregon Convention Center at high noon. High noon. I'll be there at high noon, and for about six hours, I'll sign anything you want me to. Really, if you've already got a copy of the book, bring it along. I'll sign it. You want to buy a copy of the book there? Arrive early, would be my advice. So there you have it. The Oregon Convention Center, Portland, Oregon, 12 noon, Saturday. And I'll be getting on an airplane right after the right after the program, virtually. So I'm looking forward to seeing you all there. Oregon Convention Center, two tall spirals.
 
-Actually, somebody sent me something about directions. Here it is. Art, just in case someone gets lost in Portland, I thought you better give out the exact address of the Oregon Convention Center tonight. Here it is: 777 Northeast Martin Luther King Boulevard, located on the east side of the Willamette River, and at the east end of the, I hope I didn't slaughter that name, the Steel Bridge. The I-5 freeway runs right past the back of the Convention Center building. All you got to do is look for the twin greenish glass towers, with what looks like flagpoles on top, with red airplane warning lights on top of the poles. The center is on the east side, northbound lanes of the freeway. Last night when I called you to impart what Lloyd Center was, shopping center, I guess, I experienced brain lock and forgot to mention that if listeners wanted to try out one of Art Bell's air beds, there is a Sleep Comfort retail center located right there. Oh, really? No kidding. The Lloyd Center Shopping Mall is located about ten blocks east of the Convention Center. Anyone for a sleep-in? I'm glad you enjoyed my Oregon Kevorkian Center Jonestown diatribe, but it doesn't sound like it's going to shorten the long lines. Oh well, I've got all my affairs in order, and I'm ready to imbibe your magnetically wonderful Well Water. I just we'll never have enough for everybody wants Well Water. He said they should be the ensemble jazz ensemble ought to be playing the theme song of M*A*S*H. So that's the Oregon Convention Center, and I'll be there at noon. Probably a little bleary-eyed, so I hope your understanding of that. I will have been up all night doing what I'm about to do here, but it's the one big book signing, and it comes up later today.
+Actually, somebody sent me something about directions. Here it is. Art, just in case someone gets lost in Portland, I thought you better give out the exact address of the Oregon Convention Center tonight. Here it is: 777 Northeast Martin Luther King Boulevard, located on the east side of the Willamette River, and at the east end of the, I hope I didn't slaughter that name, the Steel Bridge. The I-5 freeway runs right past the back of the Convention Center building. All you got to do is look for the twin greenish glass towers, with what looks like flagpoles on top, with red airplane warning lights on top of the poles. The center is on the east side, northbound lanes of the freeway. Last night when I called you to impart what Lloyd Center was, shopping center, I guess, I experienced brain lock and forgot to mention that if listeners wanted to try out one of Art Bell's air beds, there is a Sleep Comfort retail center located right there. Oh, really? No kidding. The Lloyd Center Shopping Mall is located about ten blocks east of the Convention Center. Anyone for a sleep-in? I'm glad you enjoyed my Oregon Kevorkian Center Jonestown diatribe, but it doesn't sound like it's going to shorten the long lines. Oh well, I've got all my affairs in order, and I'm ready to imbibe your magnetically wonderful Well Water. I just we'll never have enough for everybody wants Well Water. He said they should be the ensemble jazz ensemble ought to be playing the theme song of M\*A\*S\*H. So that's the Oregon Convention Center, and I'll be there at noon. Probably a little bleary-eyed, so I hope your understanding of that. I will have been up all night doing what I'm about to do here, but it's the one big book signing, and it comes up later today.
 
 In a moment, Richard C. Hoagland with big news. I want to thank the people up at our new sponsor, Shopsmith. They sent me a door harp. It's called a door harp that they made with that machine, and it's beautiful. It's the duck on a sing. When you close it, these little balls bounce on some strings like guitar strings, and it makes this wonderful melody. And it was made with a Mark V, I guess. So thank you guys. It's beautiful, and we've already got it mounted. That way, I'll tell you. There's a there's a famous saying in China that they told us about when we were up in communist China, and that is when one goes to use the restroom, the facilities in China or Chinese, they don't say that; they're not quite so crass. They say, " I'm going to sing a song," and so appropriately, so a song might be sung. We mounted our new door chime on the bathroom door, the song room.
 
@@ -160,13 +160,10 @@ Yeah. Oh man, it makes me want to be at my computer right now getting. Now
 What you do is, since it's enough resolution, you can really zoom in and see there is corresponding detail. but what's important for people to note on frame number two, the one on the right, the Cook frame, is that in the time between the photo on the left and the one on the right, something happened. Something intervened between the spacecraft window and the lunar surface, and wherever this thing is hanging, about nine miles above the moon. So it looks on the second picture like you're looking through wavy shower glass. You're looking through some kind of geometric obstruction. In fact, this is the little cubical construction elements of the Sinus Medii lunar dome that we have been discussing.
 
 [00:17:07] Art Bell:  
-So you believe they shot that second photograph? The actual
+So you believe they shot that second photograph? Actually-
 
-[00:17:10] Unknown Speaker 1:  
-Has
-
-[00:17:11] Richard C. Hoagland:  
-Nothing to do with this.
+[00:17:10] Richard C. Hoagland:  
+Belief, Art, has nothing to do with this.
 
 [00:17:12] Art Bell:  
 Actually, through an opaque.
@@ -175,10 +172,16 @@ Actually, through an opaque.
 It's not opaque. It is translucent.
 
 [00:17:18] Art Bell:  
-Translucent glass, mostly translucent. You
+Translucent.
+
+[00:17:19] Richard C. Hoagland:  
+It is glass.
+
+[00:17:19] Art Bell:  
+Mostly translucent, you said.
 
 [00:17:21] Richard C. Hoagland:  
-Said it is mostly translucent. Now, what happens is when you when you shoot an object through glass, it distorts because glass has a refractive index.
+It is, it is mostly translucent. Now, what happens is when you when you shoot an object through glass, it distorts because glass has a refractive index.
 
 [00:17:29] Art Bell:  
 That's correct. Yes, of course.
@@ -222,11 +225,11 @@ You mean they missed?
 [00:19:36] Richard C. Hoagland:  
 No, they didn't miss. They did it deliberately, because you can only get to Mars if you launch every two years. This spacecraft built to go to Mars was the only one they had in the shop. All right, and they suddenly needed desperately a spacecraft to go to the moon to take pictures of something, and so they pulled this thing out instead of waiting another year to send it to Mars.
 
-[00:19:58] Unknown Speaker 2:  
-Yes, and
+[00:19:58] Art Bell:  
+Yes.
 
-[00:19:59] Richard C. Hoagland:  
-They sent it to where Mars would be, but they really vectored it past the moon, and they took rather remarkable pictures-twenty-eight pictures-as it went past the moon.
+[00:19:58] Richard C. Hoagland:  
+And they sent it to where Mars would be, but they really vectored it past the moon, and they took rather remarkable pictures-twenty-eight pictures-as it went past the moon.
 
 [00:20:07] Art Bell:  
 And these are the ones you've got.
@@ -621,19 +624,13 @@ Oh.
 In a few minutes here, you'll get to see this shot if I can get it up there. Do if I can do the next thing I need to do, which is to get out of this file.
 
 [00:52:41] Art Bell:  
-All right, I'm going to tell everybody the World Wide Web page again how to get there. Blah blah blah, and then you're going to tell them what's up there. Yep. It is `www.artbell.com` on the web. Go up there because a lot of what we're going to talk about this morning are talking about is there to be viewed. The press release, really, there
+All right, I'm going to tell everybody the World Wide Web page again how to get there. Blah blah blah, and then you're going to tell them what's up there. Yep. It is `www.artbell.com` on the web. Go up there because a lot of what we're going to talk about this morning are talking about is there to be viewed. The press release, the New York-
 
-[00:53:00] Unknown Speaker 4:  
-Are
+[00:52:59] Richard C. Hoagland:  
+Releases. There are three of them that we've released on three successive days.
 
-[00:53:00] Richard C. Hoagland:  
-Three of
-
-[00:53:01] Art Bell:  
-The releases. Excuse me, the three
-
-[00:53:02] Richard C. Hoagland:  
-Consecutive days.
+[00:53:00] Art Bell:  
+Releases, excuse me, the-
 
 [00:53:03] Art Bell:  
 The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned for to prepare for discovery of life in space that civilization would collapse if
@@ -888,16 +885,16 @@ I'm certain of it.
 Yes.
 
 [01:08:20] Art Bell:  
-Of course, it it challenges the entire paradigm, religious
+Of course, it, it, it challenges the entire paradigm, religious-
 
-[01:08:24] Unknown Speaker 6:  
-Paradigm.
-
-[01:08:25] Richard C. Hoagland:  
-Don't want to be challenged.
+[01:08:24] Richard C. Hoagland:  
+And the paradigm don't want to be challenged.
 
 [01:08:26] Art Bell:  
-No, of course it doesn't. Yeah.
+No, of course it doesn't.
+
+[01:08:27] Richard C. Hoagland:  
+Yeah.
 
 [01:08:28] Richard C. Hoagland:  
 Anyway, so Graham is going to be participating in the press conference. Now, ideally, in our first take on it, I wanted to have him fly with Samantha to New York to Washington and stand up there with us, and he was willing to do that. He had a conflict because he and Robert Bauval on the 21st have already planned to be at Giza at the Great Pyramid on the plateau to do some critical astronomical measurements on the equinox to test part of their model, their theory.
@@ -1200,16 +1197,13 @@ We went. We dashed. We we we turned the best and the brightest and the sterling,
 Something so horrible or so important,
 
 [01:31:59] Richard C. Hoagland:  
-Or potentially
+Or potentially changing
 
 [01:32:01] Art Bell:  
-Changing
-
-[01:32:01] Unknown Speaker 7:  
-Of
+Dangerous.
 
 [01:32:01] Richard C. Hoagland:  
-Civilization, and that harkens back to the New York Times headline.
+of civilization, and that harkens back to the New York Times headline.
 
 [01:32:05] Art Bell:  
 That means there had to be. Oh yes, it does. And again, folks, and I've got to bring you back to this one too.
@@ -1298,10 +1292,16 @@ I'm sure that's correct. All right. The New York Times article: Mankind is warne
 Well, let me give you the chronology of how we actually did uncover it. And of course, my first question was, does it really exist?
 
 [01:38:59] Art Bell:  
-That's of
+That's, of course.
 
 [01:38:59] Richard C. Hoagland:  
-Course it does. You know how do we get it? Right. I put my minions. You know my my helpers, the folks that are out there, which have been incredibly helpful to us, and they came up with it. So let me give you the story. It's kind of interesting.
+And if it does, you know, how do we get it?
+
+[01:39:01] Art Bell:  
+Right.
+
+[01:39:01] Richard C. Hoagland:  
+And I've put my minions. You know my my helpers, the folks that are out there, which have been incredibly helpful to us, and they came up with it. So let me give you the story. It's kind of interesting.
 
 [01:39:11] Art Bell:  
 Sure.
@@ -1715,7 +1715,7 @@ Stuck in the
 Richard, west of the Rockies. You're on the air with Richard C. Hoagland.
 
 [02:09:03] Caller 3:  
-Hi,er how you doing?
+Hi, Art, how you doing?
 
 [02:09:04] Art Bell:  
 Okay, where are you?

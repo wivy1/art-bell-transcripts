@@ -244,7 +244,7 @@ This is the information that is given to us by geologists. Now, you could always
 All right. Well, okay. That makes sense, Michael. We're at the bottom of the hour here, and we've got to pause. We've got a lot to do and a long way to go. So stay right where you are, and we'll be back to you in about four minutes.
 
 [00:19:05] Michael Cremo:  
-[unclear: Pause.]
+All right.
 
 [00:19:06] Art Bell:  
 Michael Cremo is my guest. "The Hidden History of the Human Race," his book, and we will probe.
@@ -754,8 +754,8 @@ That's good question.
 [01:03:31] Michael Cremo:  
 Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on, on the air.
 
-[01:03:44] Unknown Speaker 1:  
-All right. [unclear: All righty, Bob.]
+[01:03:44] Art Bell:  
+All right. Already been on.
 
 [01:03:46] Michael Cremo:  
 I will mention, however, that I'm now working on a- as a consultant to- for one of the major networks for a, a television special. I can't reveal too much about it, but it'll be coming out in the fall.
@@ -853,7 +853,7 @@ And then, and then, if that doesn't work, then you get the heavier kinds of supp
 So you're, you're saying traditional science, traditional science will collapse the way communism did, all at once, nearly with no warning. [unclear: Jum] boom, the fences come down. Is that right?
 
 [01:10:10] Michael Cremo:  
-Because there are so many people who do not believe in it anymore. There are so many cracks in the consensus. There are so many independent scholars investigating these things [unclear: and counter.] And as I said, so many organized attempts by scholars who, who are a little bit more independent to investigate these subjects, so I think the combined weight of that will eventually bring about a collapse of the current paradigm, the current consensus.
+Because there are so many people who do not believe in it anymore. There are so many cracks in the consensus. There are so many independent scholars investigating these things and counter- And as I said, so many organized attempts by scholars who, who are a little bit more independent to investigate these subjects, so I think the combined weight of that will eventually bring about a collapse of the current paradigm, the current consensus.
 
 [01:10:40] Art Bell:  
 All right.
@@ -877,7 +877,7 @@ Sarasota, Florida.
 Excellent. Go ahead. You're on the air.
 
 [01:10:57] Caller 5:  
-Okay. What comes to my mind- I admit I missed about half hour of your show here, but I'm thinking about a photograph I saw that claims to be a sandal print with a [unclear: crest trilobite] underneath, which predates most life forms on this planet by several million years.
+Okay. What comes to my mind- I admit I missed about half hour of your show here, but I'm thinking about a photograph I saw that claims to be a sandal print with a crushed trilobite underneath, which predates most life forms on this planet by several million years.
 
 [01:11:25] Michael Cremo:  
 Yes, sir. What you're talking about is the Meister footprint discovered by Robert Meister in Utah. And my co-author Richard Thompson went and visited Mr. Meister. He's no longer living, but at the time he was living, and we obtained photographs, our own photographs of those footprints.

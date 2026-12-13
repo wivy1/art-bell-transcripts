@@ -142,11 +142,11 @@ Thanks. It's Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pen
 [00:13:17] Art Bell:  
 Linda, that's fascinating. Fascinating report. Thank you very much, and we'll talk to you next week. Okay. Take care, Linda Moulton Howe.
 
-And that is fascinating. One, it just begs all kinds of questions, and that is what kind of effect they're trying to have on the ionosphere. How will that affect terrestrial communications? Could it possibly affect the ionosphere permanently in some way? And why, [unclear: God's name], would they be looking for hidden tunnels, trying to map them below the earth? The whole thing is a little odd. Project HAARP. We'll keep our eye on that one.
+And that is fascinating. One, it just begs all kinds of questions, and that is what kind of effect they're trying to have on the ionosphere. How will that affect terrestrial communications? Could it possibly affect the ionosphere permanently in some way? And why, in God's name, would they be looking for hidden tunnels, trying to map them below the earth? The whole thing is a little odd. Project HAARP. We'll keep our eye on that one.
 
 In a moment, Dave Talbott is going to be here, and I think you're going to find what he has to say absolutely fascinating. Velikovsky's work became the exclusive subject of a journal called Pensée, founded and published by our guest, Dave Talbott. Over the following two years, a ten-issue series, Immanuel Reconsidered, helped to bring considerable international attention to the Velikovsky debate. The first issue became the number one bestseller on several college campuses and inspired stories in Reader's Digest, Analog, Time Magazine, Physics Today, Chemistry, Industrial Research, and World Medical Tribune, and numerous other publications. In 1974, portions of the Pensée series were published by Doubleday, the nation's largest publisher, as the book Velikovsky Reconsidered.
 
-In addition to the well-publicized claims of Worlds in Collision, Velikovsky had in [unclear: a brief and unpublished outlines] set forth an extraordinary idea. He suggested that in the earliest age remembered by man, the Earth was a satellite of the planet Saturn, a planet Velikovsky associated with a former golden age. He identified Saturn as the dying god of ancient lore, and he claimed that a disruption of Saturn was responsible for the mythical Deluge. But over the last 25 years of his life, the details of his Saturn research remain sketchy, and nothing more than a few pages were ever published.
+In addition to the well-publicized claims of Worlds in Collision, Velikovsky had in a brief and unpublished outline set forth an extraordinary idea. He suggested that in the earliest age remembered by man, the Earth was a satellite of the planet Saturn, a planet Velikovsky associated with a former golden age. He identified Saturn as the dying god of ancient lore, and he claimed that a disruption of Saturn was responsible for the mythical Deluge. But over the last 25 years of his life, the details of his Saturn research remain sketchy, and nothing more than a few pages were ever published.
 
 In just a moment, we'll bring on Dave Talbott, and he'll talk about old myths, or is it old reality? Velikovsky and Worlds in Collision. Next on Dreamland.
 
@@ -183,7 +183,7 @@ Pardon me?
 What is- what are the discoveries that are supportive of this claim?
 
 [00:20:18] Dave Talbott:  
-You bet. Well, number one, let's just take the Magellan probe of Venus. What we see on the planet Venus today is massive volcanism. We see continental-scale lava flows, where the normal impacting of meteors and so on over extended periods of time would you would think have created substantial substantial scars on the surface. But in major areas of Venus, you find no impact craters at all. There's been an immense catastrophe, [unclear: a planet wide on]. There are many converging lines of evidence that are emphasized now from the Magellan probe, and with leading physicists and astronomers debating each other as to how it could happen that this surface was so recently sculpted.
+You bet. Well, number one, let's just take the Magellan probe of Venus. What we see on the planet Venus today is massive volcanism. We see continental-scale lava flows, where the normal impacting of meteors and so on over extended periods of time would you would think have created substantial substantial scars on the surface. But in major areas of Venus, you find no impact craters at all. There's been an immense catastrophe, uh, planet-wide, on Venus. There are many converging lines of evidence that are emphasized now from the Magellan probe, and with leading physicists and astronomers debating each other as to how it could happen that this surface was so recently sculpted.
 
 You have the whole phenomenon of missing rivers and oceans on Mars. By some force, who knows what, water descended on the planet and then it boiled off.
 
@@ -197,7 +197,7 @@ That's an unknown phenomenon. It was not expected by astronomers, and no one has
 What are we suggesting here? That that planetary close calls or planetary close passes did these these various catastrophic things to the surfaces of these planets? Is that the idea?
 
 [00:21:59] Dave Talbott:  
-That's the basic idea, and that's a fundamental Velikovsky idea, Art. I don't know if anybody in the history of science, let's say in the history of modern science, ever proposed such a thing: that the planetary system itself was unstable in historical times; that planets moved on irregular courses; that planets engaged each other in celestial combat, so to speak, and with devastating results, not just on the surfaces of the planets, but [unclear: in argument], mankind witnessed such cataclysms; civilizations were devastated, and a collective memory of those events was perpetuated in the form of ancient myth.
+That's the basic idea, and that's a fundamental Velikovsky idea, Art. I don't know if anybody in the history of science, let's say in the history of modern science, ever proposed such a thing: that the planetary system itself was unstable in historical times; that planets moved on irregular courses; that planets engaged each other in celestial combat, so to speak, and with devastating results, not just on the surfaces of the planets, but in Velikovsky's argument, mankind witnessed such cataclysms; civilizations were devastated, and a collective memory of those events was perpetuated in the form of ancient myth.
 
 [00:22:44] Art Bell:  
 I was about to ask about ancient myth. In other words, a lot of these planets were assigned myth because we we had very close encounters with them. They had very large effects on the people on Earth. Is that correct?
@@ -858,11 +858,8 @@ All right.
 [01:21:47] Dave Talbott:  
 Doctor Victor Clube will be present. He's the head of the Department of Astrophysics at Oxford University. The very well-known astronomer Tom Van Flandern, the anthropologist head of the Department of Anthropology at Drew University, Roger Wescott, former president of the American Linguistic Association, a leading classicist with an excellent reputation around the world, a professor of classics at Bard College, Bill Mullen will be president- will be present. Doctor Vine Deloria, perhaps the most popular Native American writer in the country.
 
-[01:22:21] Unknown Speaker 2:  
-And the and
-
-[01:22:22] Art Bell:  
-The theme
+[01:22:21] Art Bell:  
+And the, and, and the theme?
 
 [01:22:23] Dave Talbott:  
 And the theme is Velikovsky, Ancient Myth and Modern Science. Now, what am able to bring to this discussion is the ancient mythology.

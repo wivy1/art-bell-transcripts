@@ -811,7 +811,7 @@ Now, I know astronauts said the only thing they could see on Earth that they cou
 Well, in addition, a lot of the original reflectivity is no longer there.
 
 [01:10:29] John Zajac:  
-Well, indeed that's true, but I think the Great Pyramid is probably still one of the few structures that can be seen from the [unclear: north].
+Well, indeed that's true, but I think the Great Pyramid is probably still one of the few structures that can be seen from the moon.
 
 [01:10:33] Art Bell:  
 I'm sure.
@@ -966,7 +966,7 @@ But when we get inside the pyramid, the whole message changes. And we'll do this
 
 Now, when Sir Isaac Newton went into this, very simple little stuff inside the ascending, descending passage in the Grand Gallery, and the angle we talked about. When he got inside, though, he recognized that in the whole pyramid there is only one set of scribe lines. No hieroglyphics, no words. In fact, the Great Pyramid was actually built 500 years before the invention of the spoked wheel, and before the invention of higher hieroglyphics. But the scribe lines coincide with what he called the year 2141 B.C., a time that the original or earlier North Star shone down its very narrow passage. The North Star does not yet shine down that passage. It is due to happen in the future. We probably won't get to talk about it.
 
-In any case, from that point, he says, if I measure in what he called sacred Jewish inches, inches, and call each inch a year, something rather interesting happens. If he goes forward from those scribe lines up to the face of the Great Pyramid, he comes up to the year 2623 B.C., the year that the Great Pyramid was completed. If he goes down the passage, he comes to the point where the ascending and descending passage split, and that happens in the year 1453 B.C., which coincides with the Exodus of the Israelites from Egypt. As he continues going up the ascending passage, he comes to the year 33 A.D., in which case this tiny little passage explodes into this huge room [unclear: of] coincidentally called the Grand Gallery or the Passage of Light and Knowledge, on the year 33 A.D. Most interesting.
+In any case, from that point, he says, if I measure in what he called sacred Jewish inches, inches, and call each inch a year, something rather interesting happens. If he goes forward from those scribe lines up to the face of the Great Pyramid, he comes up to the year 2623 B.C., the year that the Great Pyramid was completed. If he goes down the passage, he comes to the point where the ascending and descending passage split, and that happens in the year 1453 B.C., which coincides with the Exodus of the Israelites from Egypt. As he continues going up the ascending passage, he comes to the year 33 A.D., in which case this tiny little passage explodes into this huge room of tw- with a 28-foot-high ceiling, coincidentally called the Grand Gallery or the Passage of Light and Knowledge, on the year 33 A.D. Most interesting.
 
 [01:27:09] Art Bell:  
 Yes.
@@ -1181,7 +1181,7 @@ So.
 So the Japanese cannot accomplish it. On the toll-free line, you're on the air with John Zajac. Hello.
 
 [01:40:53] Caller 5 (Mike):  
-Art, how you doing? Mike .
+Art, how you doing? Mike in Albuquerque.
 
 [01:40:55] Art Bell:  
 Yes.
@@ -1221,8 +1221,11 @@ All right. Very quickly, on the toll-free line, you're on the air with John Zaja
 [01:42:17] Caller 7:  
 Yeah, I was wondering about a couple of things that I heard about. One was that geologists … is at least 9,000 years old, and the other was, I think, who said that the blocks of the pyramid are not actually stone blocks at all, but they're concrete blocks.
 
-[01:42:37] Unknown Speaker 1:  
-All right. Well,
+[01:42:37] Art Bell:  
+All right. Well-
+
+[01:42:37] John Zajac:  
+It's a good point.
 
 [01:42:38] Art Bell:  
 Yeah, we'll answer those when we come back, John. We're at the bottom of the hour. You're listening to the CBC Radio Network. The program is called Dreamland.
@@ -1247,16 +1250,16 @@ Well, he was suggesting that it was some type of cement.
 Oh, I see.
 
 [01:44:13] Art Bell:  
-Sure, that would entail later technology.  You're on the air with John Zajac.
+Sure, that would entail later technology. Wild card line, you're on the air with John Zajac. Hi.
 
-[01:44:18] Unknown Speaker 2:  
+[01:44:18] Caller 8:  
 Radio Free America.
 
 [01:44:19] Art Bell:  
 Yes.
 
 [01:44:19] Caller 8:  
-Listen, my, my knowledge of the subject is not real big, but I'm wondering if there's any  to the pyramid  the Ten Commandments, or the possibility of the refinding of the Ark of the Covenant  that correlates.
+Listen, my, my knowledge of the subject is not real big, but I'm wondering if there's any [unclear] to the pyramid of, uh, handing [unclear] the Ten Commandments, or the possibility of, uh, the, uh, refinding of the Ark of the Covenant [unclear] pyramid that correlates.
 
 [01:44:34] Art Bell:  
 All right. Do you find any math that coincides with those events?
@@ -1273,7 +1276,7 @@ All right. On the toll-free line, you're on the air with John Zajac. Hi.
 I hope you'll take a skeptical call.
 
 [01:45:17] Art Bell:  
-Of course.  calling, sir?
+Of course. Where are you calling from?
 
 [01:45:19] Caller 9:  
 I live in Sparks.
@@ -1300,7 +1303,7 @@ Absolutely. If I wanted to find my birth date by finding the 77th tier, two inch
 
 However, one must realize that if you want to contrive things, tell me how. All we looked at is the height of the pyramid, its periphery. Period. There's nothing contrived about that. When we got into the pyramid, all we measured was, was the length of the passages, period. And we used the same unit of measure throughout from the outside to the inside. So if you want to contrive things, be my guest. But it's really hard to contrive things.
 
-When you talk about Barney and the number 666, well, 666 is easy to buy. Who said it was Ronald Reagan in his house address? Yeah, that's right. 666 is not an exclusive number, and they tried to get there. The trick is going the other way. If you look at something and only measure its height and its periphery and the length of passages, all in the same measurement, and all these things , that's not being contrived.
+When you talk about Barney and the number 666, well, 666 is easy to buy. Who said it was Ronald Reagan in his house address? Yeah, that's right. 666 is not an exclusive number, and they tried to get there. The trick is going the other way. If you look at something and only measure its height and its periphery and the length of passages, all in the same measurement, and all these things fit in place, that's not being contrived.
 
 [01:47:45] Art Bell:  
 All right, what about graduate student projects that have created pyramids?
@@ -1389,7 +1392,7 @@ And that turned, got to be so, so tiring that I did a video one day, quite by ac
 John, your book is The Delicate Balance. How do people get it?
 
 [01:52:46] John Zajac:  
-Well, it's a whopping $10. [unclear: The ones to get it], I think, at Walden's bookstores, but you probably have to kick them twice to order it. Oddly enough, most Christian bookstores carry it. They can call my office to order an autographed copy of it.
+Well, it's a whopping $10. One could get it, I think, at Walden's bookstores, but you probably have to kick them twice to order it. Oddly enough, most Christian bookstores carry it. They can call my office to order an autographed copy of it.
 
 [01:52:58] Art Bell:  
 Oh.
@@ -1431,16 +1434,22 @@ Well, it could easily be another program, but they all foresaw the future. Georg
 
 George Washington also saw the Revolutionary War and its outcome, the Civil War and its outcome, and the only other war besides those two that threatened America, which is World War Three. And in World War Three he talks about it being the whole world against the United States, where the cities are destroyed by fire before the invading army approaches the shore of America, which can only be what we now describe as atomic warfare, something that is unthinkable during George Washington's time and the technology which existed then.
 
-Miguel de Nostradamus saw pestilence, warfare, [unclear: Greek] plagues, the comet, actually, if you will, for our future and World War Three, he was very explicit about World War Two, naming the countries involved, the leaders of those countries, how and when they would be taken over, the weapons to be used, from submarines shooting torpedoes. And in World War Three, submarines they could fire fish through the air. We still call torpedoes fish to hit enemy cities - cities.
+Miguel de Nostradamus saw pestilence, warfare, great plagues, the comet, actually, if you will, for our future and World War Three, he was very explicit about World War Two, naming the countries involved, the leaders of those countries, how and when they would be taken over, the weapons to be used, from submarines shooting torpedoes. And in World War Three, submarines they could fire fish through the air. We still call torpedoes fish to hit enemy cities - cities.
 
 And of course, John in the Book of Revelation speaks of a time of great heat and drought and, and pestilence worldwide. Earthquake, by the way, we have 6,000% more earthquakes today than we had just 40 years ago. A great one about to happen momentarily in, in Japan that's going to devastate the whole Western banking system. And of course, John in the Book of Revelation talks about the Battle of Armageddon. And if that's not a good description of how World War Three is culminated, then I don't know what is. So they all had common - they all stated it in different words, but they overlap very, very clearly in, in their predictions for the future.
 
 [01:55:21] Art Bell:  
-All right, wildcard line, you're on the air with John. Oops, would have been. On the first-time caller line, you're on the air with John . All right. Well, I guess he's gone.
+All right, wildcard line, you're on the air with John. Oops, would have been. On the first-time caller line, you're on the air with John Zajac. Hi.
+
+[01:55:28] Caller 13:  
+Hi.
+
+[01:55:30] Art Bell:  
+Well, I guess he's gone.
 
 On the toll-free line, you're on the air. Hello.
 
-[01:55:33] Caller 13:  
+[01:55:33] Caller 14:  
 Hello, Carson, California.
 
 [01:55:35] Art Bell:  
@@ -1462,7 +1471,7 @@ If you're going to talk about the waters being poisoned, I can't think of a bett
 [01:56:31] Art Bell:  
 All right. Toll-free, you're on with John. Where are you calling from, please?
 
-[01:56:34] Caller 14 (Martin):  
+[01:56:34] Caller 15 (Martin):  
 Anchorage, Alaska.
 
 [01:56:35] Art Bell:  
@@ -1481,7 +1490,7 @@ A couple of questions. I'm curious. I think that it is possible that there could
 Well, only if that, that, that extraterrestrial being had the desire to promote religion and at the same time had the ability to control events thousands of years in advance. And then, then you'd be right. Then my only question is why is he promoting religion and why is he telling the whole world that these events will occur at these particular times? Particularly, the most significant one is the birth and crucifixion of Jesus Christ.
 
 [01:57:28] Caller 14 (Martin):  
-Well, my real question would be not regarding necessarily religion, but the truth. I mean, that's … my religion, but religion … so many of them false.
+Well, my real question would be not regarding necessarily religion, but the truth. I mean, that's [unclear], and that's my religion, but religion [unclear] beliefs, so many of them false.
 
 [01:57:37] John Zajac:  
 Oh, but what I'm saying is that if this, this Martian, if you want - for want of a better term, not only understood the Earth, but could also control future events on planet Earth with good precision. Why is he doing it with such a obviously religious figure? Except to promote religion. I'm not saying religion is bad, and I'm not saying some religions are not equal to other religions. I'm just saying obviously Jesus Christ is a religious figure.
@@ -1517,13 +1526,13 @@ Do you believe that, you know, planet Earth is the only place that God created l
 No, and nothing that I said here.
 
 [01:58:21] Caller 14 (Martin):  
-Okay, well … life from other places. I mean, he said, we are not of this world, and he had sheep which were not of this flock, and I would interpret it as...
+Okay, well, [unclear] the, uh, um, life from other places. I mean, he said, we are not of this world, and he had sheep which were not of this flock, and I would interpret it as...
 
 [01:58:31] John Zajac:  
 That could certainly be the tribes of the ten tribes of Israel.
 
 [01:58:34] Caller 14 (Martin):  
-But that's what's been assumed .
+But that's what's been assumed, uh, [unclear] years-
 
 [01:58:37] John Zajac:  
 Yeah, but what I'm saying is, even if he created life on other planets, or if life evolved anyway on other planets, my only concern here is, is that could some other life form, regardless how technologically advanced, be able to predict and control the future so well? And if so, why would it be centered around a spiritual figure?
@@ -1531,7 +1540,7 @@ Yeah, but what I'm saying is, even if he created life on other planets, or if li
 [01:58:53] Art Bell:  
 Okay. Wildcard line, wildcard line. You're on the air with John Zajac. Hi.
 
-[01:58:57] Caller 15:  
+[01:58:57] Caller 16:  
 Hi. While we're talking about the asteroids and so forth, how big a piece would it take to hit the Earth with such force that it would sort of like pop and let hot stuff out from the inside?
 
 [01:59:09] John Zajac:  

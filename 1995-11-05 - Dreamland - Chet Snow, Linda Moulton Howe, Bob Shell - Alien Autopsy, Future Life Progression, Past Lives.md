@@ -620,10 +620,10 @@ I've ruminated about this, and at times I thought there are people roaming the p
 Well, there may be something along that line. One of the prophets that our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, ten days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
 
 [00:59:15] Art Bell:  
-Got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow. Hello,
+Got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow.
 
 [00:59:40] Caller 1 (Fritz):  
-[unclear: Dad]. This is Fritz from Phoenix.
+Hello there. This is Fritz from Phoenix.
 
 [00:59:41] Art Bell:  
 Hello, Fritz.

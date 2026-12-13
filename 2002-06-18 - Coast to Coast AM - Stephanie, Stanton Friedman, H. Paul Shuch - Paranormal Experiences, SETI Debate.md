@@ -113,16 +113,13 @@ And the policeman had said that they thought that we had died in the wreck. The 
 Yes. See, I'm already sitting here at this point, listening to your story. You know, thinking this girl opened a door back. You know, when she was 15, and some sort of evil spirit came through.
 
 [00:07:49] Stephanie:  
-Yeah, I
+Yeah, I have the-
 
 [00:07:49] Art Bell:  
-Have
-
-[00:07:49] Unknown Speaker 1:  
-To.
+But, but, but-
 
 [00:07:49] Stephanie:  
-I became a woman a Christian at 19.
+I, I became a born-again Christian at 19.
 
 [00:07:52] Art Bell:  
 But.
@@ -637,13 +634,10 @@ Yes, sir.
 Just wanted to get with you a little bit on today's activities. 5.0, not a whole lot of damage out here, and just minimal damage. And
 
 [00:31:03] Art Bell:  
-Yeah, that's what you would expect with a 5 quake,
-
-[00:31:05] Unknown Speaker 4:  
-But
+Yeah, that's what you would expect with a 5 quake, but-
 
 [00:31:05] Caller 4 (Colin):  
-Right, just just get a little eye opener, I guess you could say.
+Right, just, just kind of an eye opener, I guess you could say.
 
 [00:31:08] Art Bell:  
 Yeah, a little hello there.
@@ -1161,14 +1155,14 @@ I would agree with that. They have stifled the progress with regard to ufology, 
 [01:14:38] Art Bell:  
 Stan,
 
-[01:14:38] Stanton Friedman:  
-Of
-
 [01:14:38] H. Paul Shuch:  
-Course, even if they're not coming here, their technology would be of interest to us.
+Well, of course, even if they're not coming here, their technology would be of interest to us.
+
+[01:14:42] Art Bell:  
+Stan.
 
 [01:14:42] Stanton Friedman:  
-Stan, sure, but they're not going to share it with us if they're not coming here, and they're not sharing it with us now. I don't think.
+Sure, but they're not going to share it with us if they're not coming here, and they're not sharing it with us now. I don't think.
 
 [01:14:47] Art Bell:  
 Stan, if Dr. Shuch or his colleagues found something, I mean, really found something, do you think that they would be allowed to just go to the Washington Post or whatever with their a story, or do you think that they would be met by some fellows in suits? I
@@ -1180,13 +1174,10 @@ Think that it depends what they find. If they find a from the all sky survey tha
 There are some international protocols in place that address this very question. I'm not certain they would actually be followed in the event of a confirmed.
 
 [01:16:12] Stanton Friedman:  
-The governments really haven't had anything to say about those protocols, as you recall. Actually,
+The governments really haven't had anything to say about those protocols, as you recall. That's radio astronomy.
 
-[01:16:17] Unknown Speaker 8:  
-Actually,
-
-[01:16:17] Art Bell:  
-I constantly get an email from people saying that there is a law against contact between U.S. citizens and alien beings.
+[01:16:16] Art Bell:  
+Actually, actually, I constantly get in, uh, email from people saying that there is a law against contact between U.S. citizens and alien beings.
 
 [01:16:25] H. Paul Shuch:  
 Do
@@ -1320,23 +1311,11 @@ How about that? How about that? Yes.
 [01:26:11] Stanton Friedman:  
 How about we're being somebody's colony from a million years ago, I like the idea of us being. I don't like the idea, but of us being a penal colony, where they dropped all the bad boys and girls here. That's why we're so nasty to each other.
 
-[01:26:26] Art Bell:  
-We probably were a penal
+[01:26:25] H. Paul Shuch:  
+Oh, bad, bad microbe. I'm going to send you to Earth.
 
-[01:26:27] Stanton Friedman:  
-Group. I'm going
-
-[01:26:27] Unknown Speaker 7:  
-To send you
-
-[01:26:27] Stanton Friedman:  
-To
-
-[01:26:28] Unknown Speaker 10:  
-Earth.
-
-[01:26:29] Art Bell:  
-We probably were a penal colony. I see signs of it everywhere. Yeah, corporate America, government, everywhere.
+[01:26:25] Art Bell:  
+We probably were a penal- Uh-huh. We probably were a penal colony. I see signs of it everywhere. Yeah, corporate America, government, everywhere.
 
 [01:26:37] Stanton Friedman:  
 I mean, look, Georgia and Australia were settled by prisoners. That's right. Anybody in Georgia listening, please don't worry about it. That's not a personal insult. This
@@ -1473,25 +1452,16 @@ Oh, to the extent that you dilate time when you approach the speed of light, abs
 Yes, yes, but you don't appear younger after you've been staring in the eyepiece for a while.
 
 [01:33:20] H. Paul Shuch:  
-Well,
-
-[01:33:20] Unknown Speaker 11:  
-I'm
+Well, I'm, I'm looking a [unclear] older.
 
 [01:33:21] Stanton Friedman:  
-Looking
+Oh, Art! Wrinkles around the eye. What have you been doing? I've been looking through this telescope.
 
-[01:33:23] Art Bell:  
-A little bit older. Wrinkles
-
-[01:33:24] Stanton Friedman:  
-Around the eye. What have you been doing? I've been looking through
-
-[01:33:28] Art Bell:  
-This telescope. My back hurts tonight. Well,
+[01:33:30] Art Bell:  
+My back hurts tonight.
 
 [01:33:31] H. Paul Shuch:  
-Stan raises an interesting point about the possibility of time travel, and I will accept that the interstellar traveler hypothesis is an interesting one. The time traveler hypothesis is also an interesting one, and I don't believe we really know which, or maybe some alternative hypothesis. There are a lot of unexplained phenomenon out there. That doesn't mean they don't exist. It just means we haven't yet explained them.
+Well, Stan raises an interesting point about the possibility of time travel, and I will accept that the interstellar traveler hypothesis is an interesting one. The time traveler hypothesis is also an interesting one, and I don't believe we really know which, or maybe some alternative hypothesis. There are a lot of unexplained phenomenon out there. That doesn't mean they don't exist. It just means we haven't yet explained them.
 
 [01:33:55] Stanton Friedman:  
 But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on forty years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, six thousand years. That's it. That's the lifespan of Earth.
@@ -1530,16 +1500,13 @@ Is he intelligent, he or she or it? Is an intelligence?
 I think there may well be some form of what I would call super intelligence because I don't know what else to call it. I think one of the things we get sidetracked when we get into UFOs and radio telescopes about the physical world, and I think aliens would know a great deal about the spiritual world. Call it telepathy and reincarnation and the whole business of you know karma and all this kind of stuff. I think when you study biology, you learn to live a long time and you learn to live a long time and have super super computers. You develop wisdom, and then you might find out that there's more to life than the physical hard stuff. You know the chairs we sit on, the people we see.
 
 [01:36:00] H. Paul Shuch:  
-True. Well, I think it's safe to say, Stan, that the majority of our listeners believe in some form of supreme being, intelligent being from beyond Earth. Given that, I think we all believe in extraterrestrial intelligence, and now it's just a question of which manifestation of it we choose to study. Do you
+True. Well, I think it's safe to say, Stan, that the majority of our listeners believe in some form of supreme being, intelligent being from beyond Earth. Given that, I think we all believe in extraterrestrial intelligence, and now it's just a question of which manifestation of it we choose to study.
 
-[01:36:15] Art Bell:  
-Believe
-
-[01:36:15] Unknown Speaker 12:  
-In the
+[01:36:14] Art Bell:  
+Do you believe in, do you believe in-
 
 [01:36:15] H. Paul Shuch:  
-Radio, or perhaps the spiritual?
+Physical, the radio, or perhaps the spiritual?
 
 [01:36:18] Art Bell:  
 Do you, Dr. Shuch, believe in God?
@@ -1584,7 +1551,7 @@ You do know we haven't been sending out signals. In other words, other than the 
 There have been two attempts.
 
 [01:39:33] Art Bell:  
-Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission,Just to to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
+Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission, Just to to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
 
 [01:39:51] H. Paul Shuch:  
 I first of all don't agree that we shouldn't be sending out signals. Now many in the SETI community think that we can't give our position away. I think it's too late to worry about that. Yeah, they know we're here.
@@ -1737,31 +1704,22 @@ Stan.
 And my my approach is that my background leads me, having worked on far out advanced technology systems and worked under security, which Paul has too. So he's not ignorant about security, and he doesn't make some of the strange comments that have been made by SETI specialists about national security. I want to look at the evidence that they're here. I want to look in detail. I've been to nineteen archives. Look at some government documents we have, like the Operation Majestic Twelve documents discussed in *Top Secret/Majic*. M A J.
 
 [01:53:20] H. Paul Shuch:  
-By the way, I have to compliment you on that very fine book, Stan. Thank
+By the way, I have to compliment you on that very fine book, Stan. Nicely done.
 
 [01:53:22] Stanton Friedman:  
-You, thank you. It's still available from me, even if the bookstores don't carry it anymore. Well,
+Well, thank you. Thank you. It's still available from me, even if the bookstores don't carry it anymore. Well,
 
 [01:53:30] Art Bell:  
 Everybody's right about limited resources. Now, Doctor Doctor Shuck, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
 
-[01:54:00] H. Paul Shuch:  
-I think
+[01:54:01] Stanton Friedman:  
+I think he's using his resources for that, aren't you?
 
-[01:54:01] Art Bell:  
-You've got
+[01:54:01] H. Paul Shuch:  
+Although I'm not-
 
-[01:54:02] Unknown Speaker 7:  
-Enough
-
-[01:54:02] Stanton Friedman:  
-Resources for that,
-
-[01:54:03] Unknown Speaker 7:  
-Aren't
-
-[01:54:03] Stanton Friedman:  
-You?
+[01:54:04] Stanton Friedman:  
+Paul?
 
 [01:54:04] H. Paul Shuch:  
 Although I'm not totally convinced, I'm certainly open to the possibility. Why I do not chose to do that search myself for the same reason I do not choose to try to make a killing in Wall Street.
@@ -1839,13 +1797,16 @@ Object to that.
 Would it be a waste of U.S. government money? Well,
 
 [01:58:38] H. Paul Shuch:  
-Congress certainly thought so, and that's why they canceled the NASA SETI program. Yes, I'd like to see a return of government funding to SETI. On the other hand, SETI is doing pretty well, privatized, and maybe it's a good thing because, after all, the minute governments get involved in science, it project ends up taking twice as long, costing twice as much, and working hard
+Congress certainly thought so, and that's why they canceled the NASA SETI program. Yes, I'd like to see a return of government funding to SETI. On the other hand, SETI is doing pretty well, privatized, and maybe it's a good thing because, after all, the minute governments get involved in science, it-
 
-[01:58:56] Unknown Speaker 14:  
-As
+[01:58:53] Art Bell:  
+Okay, well-
 
-[01:58:56] Art Bell:  
-Well. All right, all right, fine. Let's forget about the money, whether it's private or whether it's public. Stan, is it a waste of time?
+[01:58:53] H. Paul Shuch:  
+Project ends up taking twice as long, costing twice as much and working half as well.
+
+[01:58:55] Art Bell:  
+All right, let's- All right. All right. All right. Fine. Let's forget about the money, whether it's private or whether it's public. Stan, is it a waste of time?
 
 [01:59:05] Stanton Friedman:  
 Compared, if you're, if the question is, is there intelligent life besides from Earth? Then I think the money is much better spent on serious ufology, but I think the government's already spending that in one of its black programs. So it's hard to balance these. The government has within its purview all kinds of efforts that we don't know about. The director of Central Intelligence admitted black budget of only twenty six billion dollars that year six years ago. So I think they're already spending a lot of money on that
@@ -1874,17 +1835,11 @@ I wonder how many PhD theses have been done altogether on the two areas, or at l
 [02:00:37] H. Paul Shuch:  
 Been many dissertations written on radio astronomy, but very few on SETI, because in the scientific community, Stan SETI is still somewhat of a four-letter word.
 
-[02:00:46] Unknown Speaker 15:  
-You
-
 [02:00:46] Stanton Friedman:  
-Mean like truth for the government? Well,
+You mean like truth for the government?
 
-[02:00:48] Unknown Speaker 16:  
-I
-
-[02:00:51] H. Paul Shuch:  
-Can't. I can't. I cannot disparage my government too vigorously here because, after all, I am part of the government's conspiracy. After all, I pay taxes. I
+[02:00:52] H. Paul Shuch:  
+Well, I can't. I can't dis- I cannot disparage my government too vigorously here because, after all, I am part of the government's conspiracy. After all, I pay taxes. I
 
 [02:01:00] Stanton Friedman:  
 Live in Canada, so you also
@@ -2025,16 +1980,16 @@ If I were writing
 Before,
 
 [02:11:45] H. Paul Shuch:  
-If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and and stressed parabolas and trusses to pull all this stuff together very very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink. Yeah, it's
+If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and and stressed parabolas and trusses to pull all this stuff together very very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink.
+
+[02:12:15] Art Bell:  
+Yeah.
 
 [02:12:15] Stanton Friedman:  
-Very sad comment,
-
-[02:12:16] Unknown Speaker 18:  
-Isn't
+Yeah, it's a very sad comment, isn't it?
 
 [02:12:18] Art Bell:  
-It? Mm hmm. All right, wild card line. You're on with this dynamic duo here, Stanton Friedman and H. Paul Shuch. Hello.
+Mm-hmm. All right, wild card line. You're on with this dynamic duo here, Stanton Friedman and H. Paul Shuch. Hello.
 
 [02:12:27] Caller 10 (Bob):  
 Hello. Do you hear me?
@@ -2274,19 +2229,16 @@ I don't think we have the resources to do targeted searching with our small dish
 Well, Doctor, if if that's true, and it would be near the top of your list, then why is it not at the top of the SETI Institute's list?
 
 [02:35:44] H. Paul Shuch:  
-You'll have to ask Seth next time he's on the program. I don't know. He
+You'll have to ask Seth next time he's on the program. I don't know.
 
 [02:35:49] Stanton Friedman:  
-Didn't want to debate me, did he, Art? In fact,
+He didn't want to debate me, did he, Art?
 
-[02:35:51] Unknown Speaker 18:  
-I
+[02:35:51] Art Bell:  
+Uh, no.
 
-[02:35:52] Stanton Friedman:  
-Can tell
-
-[02:35:52] H. Paul Shuch:  
-You that from Arecibo, I don't think they can see that Reticuli, and they are renting time on a telescope that has very limited steering. Yes,
+[02:35:51] H. Paul Shuch:  
+In fact, I can tell you that from Arecibo, I don't think they can see that Reticuli, and they are renting time on a telescope that has very limited steering. Yes,
 
 [02:36:00] Art Bell:  
 Yes. However, they have colleagues in down under, indeed.

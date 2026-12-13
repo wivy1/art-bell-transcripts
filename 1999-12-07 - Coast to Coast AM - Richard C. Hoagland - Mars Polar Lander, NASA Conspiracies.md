@@ -257,7 +257,7 @@ It might be useful to ask him about this.
 No, indeed. We're at the bottom of the hour, so hold it right there. Richard C. Hoagland is here, and we'll be right back.
 
 [00:18:44] Unknown Speaker 1:  
-[unclear: World War II, victory depends.]
+In World War II, victory dep-
 
 [00:18:46] Art Bell:  
 NASA Administrator Dan Goldin announced an investigation Tuesday that will examine the space agency's entire Mars program, and could delay upcoming missions. Scientists, again, I'm reading from CBS, presume the spacecraft is on the surface of Mars in a sort of safe mode hibernation. And Richard C. Hoagland just said the fix is in, and obviously, Richard, that's a very provocative statement. People want to know what you mean.
@@ -1426,7 +1426,7 @@ Well, what's happening is that things are becoming so outrageous and these these
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi,
 
 [01:57:07] Caller 3 (Bill):  
-Good morning, [unclear: Mark]. Good morning, Richard. Hi, my name is Bill. I'm calling from West Hartford, Connecticut.
+Good morning, Art. Good morning, Richard. Hi, my name is Bill. I'm calling from West Hartford, Connecticut.
 
 [01:57:11] Art Bell:  
 Hi, Bill.
