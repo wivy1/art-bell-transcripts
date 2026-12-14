@@ -3218,7 +3218,7 @@ Not a bit.
 [02:47:13] Art Bell:  
 And and and and you you'd swear on anything available this is all true.
 
-[02:47:19] Caller 24:  
+[02:47:19] Rodney:  
 Yes, sir.
 
 [02:47:19] Art Bell:  

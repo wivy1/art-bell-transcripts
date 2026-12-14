@@ -1636,7 +1636,7 @@ Are we under a major fault? I know San Andreas is really close. Your quote.
 [01:50:01] Jim Berkland:  
 Now, 1952, on June the 21st, you know, it was summer solstice. You had a 7.7 quake up in the White Wolf Fault at the edge of the Tehachapi, and that's the largest earthquake in the state since 1906. It occurred on the day of the new moon, and one month later we had an eclipse of the sun, and the day after that, Bakersfield had its own separate quake, essentially an aftershock, but it was on a different fault east of Bakersfield and was a 6.0. It did more damage in Bakersfield than the Tehachapi, even though the Tehachapi was 500 times stronger.
 
-[01:50:36] Caller 10:  
+[01:50:36] Caller 9:  
 Yeah.
 
 [01:50:38] Jim Berkland:  

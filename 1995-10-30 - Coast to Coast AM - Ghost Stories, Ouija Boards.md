@@ -2634,301 +2634,301 @@ I I appreciate your call. Thank you, Jacksonville, Florida. I do. I hear you and
 [02:40:47] Art Bell:  
 And if that's your way of handling it, I I don't fault you for that. That's fine. West of the Rockies, you are on the air. Good morning. Where are you calling from, please?
 
-[02:40:56] Caller 26:  
+[02:40:56] Caller 27:  
 Fairbanks, Alaska. Listen to KFAR.
 
 [02:40:59] Art Bell:  
 Way up in Fairbanks, Alaska.
 
-[02:41:01] Caller 26:  
+[02:41:01] Caller 27:  
 Yeah, we're having a heat wave up here.
 
 [02:41:03] Art Bell:  
 Really?
 
-[02:41:04] Caller 26:  
+[02:41:04] Caller 27:  
 Yeah.
 
 [02:41:04] Art Bell:  
 Shouldn't it be getting cold up there now?
 
-[02:41:07] Caller 26:  
+[02:41:07] Caller 27:  
 Well, we've only got maybe two inches, three inches of snow. About thirty-six degrees.
 
 [02:41:12] Art Bell:  
 Real heat wave.
 
-[02:41:13] Caller 26:  
+[02:41:13] Caller 27:  
 Yeah. I just wanted to mention. I don't think anybody's told you, but one of your favorite singers is going to be here this Friday.
 
 [02:41:19] Art Bell:  
 Who?
 
-[02:41:20] Caller 26:  
+[02:41:20] Caller 27:  
 Maria Muldaur. Is going to be in Fairbanks. Fairbanks, Alaska.
 
 [02:41:24] Art Bell:  
 Oh, I hope everybody in Fairbanks says hi. Art said hi to Maria.
 
-[02:41:30] Caller 26:  
+[02:41:30] Caller 27:  
 I wish I could go see her, but I work nights. I just don't work tonight.
 
 [02:41:33] Art Bell:  
 Well, I'm sure that just about everybody who'll be going is listening. So everybody, please tell her Art said hi.
 
-[02:41:39] Caller 26:  
+[02:41:39] Caller 27:  
 Yeah. Quickly, I got a couple real short things, and then I got a story.
 
 [02:41:45] Art Bell:  
 All right.
 
-[02:41:45] Caller 26:  
+[02:41:45] Caller 27:  
 I think God has sent a sign. It's that scream that you are playing. That is a Sasquatch. In Australia, they call the Sasquatch a Yowie, and here in Alaska, they don't call the Sasquatch, but they call it Harry Man.
 
 [02:42:00] Art Bell:  
 What?
 
-[02:42:01] Caller 26:  
+[02:42:01] Caller 27:  
 Harry man.
 
 [02:42:02] Art Bell:  
 Harry man. Well, okay.
 
-[02:42:03] Caller 26:  
+[02:42:03] Caller 27:  
 Harry man, and they've got a good article in the Alaska Magazine, which I should I should put in a envelope and send it to.
 
 [02:42:11] Art Bell:  
 I would I would very much enjoy that.
 
-[02:42:13] Caller 26:  
+[02:42:13] Caller 27:  
 I think you would. Anyway, the story is about a truck, semi, that had been in a wreck and killed the driver, but there was no trailer attached to it, and the truck was repaired and put on lot, and it was sold. Well, every time it was sold, the person that bought it would bring it back and said they couldn't drive it. Something was weird with the truck. They kept bringing it back every time. Finally, one lady bought it. She wanted to get into trucking, and she dealt with it. She just had to prove to her family and everyone around her that she could survive in the trucking industry.
 
 [02:42:49] Art Bell:  
 Right.
 
-[02:42:50] Caller 26:  
+[02:42:50] Caller 27:  
 And I may miss some of this because I read this in a in a little trucking magazine thing. Right. I think it happened in Kentucky, and every time she went by, she'd get a cold feeling over her shoulder. Every time she went through this one area, it was like the truck was beckoning her to go through here or something.
 
 [02:43:06] Art Bell:  
 Right.
 
-[02:43:07] Caller 26:  
+[02:43:07] Caller 27:  
 And as it turned out, the guy that got killed in that truck had left his trailer somewhere, but it was never found. It was never traced. They could never find it. But he had parked it next to a cliff, and somehow the cliff gave way, and it buried the trailer. And every time she went by this area, she got a cold feeling in that truck. And finally the rains or something washed that truck, and it showed it, and she somehow got hooked up to that truck, and she took that truck to its final destination, and ever since then that cold feeling in that truck disappeared.
 
 [02:43:45] Art Bell:  
 Wow.
 
-[02:43:46] Caller 26:  
+[02:43:46] Caller 27:  
 Now, is that a story?
 
 [02:43:48] Art Bell:  
 That's a story.
 
-[02:43:49] Caller 26:  
+[02:43:49] Caller 27:  
 But I was sitting in a semi, I don't remember where, a truck stop, reading this, and I just got cold shivers all over me when I read this.
 
 [02:43:58] Art Bell:  
 I can imagine.
 
-[02:43:58] Caller 26:  
+[02:43:58] Caller 27:  
 And I couldn't wait to get through.
 
 [02:44:00] Art Bell:  
 Well, I'm glad you made it through, sir. Thank you, and again. That's weird. It's like, do you think it was the spirit of the person who originally had that truck? or or our machines and things, energy in the sense that people have energy, or maybe in a different but similar sense. I don't know. So many questions, so few answers, huh? So many questions. On our first time caller line, you're on the air.
 
-[02:44:42] Caller 27:  
+[02:44:42] Caller 28:  
 Oh, Mr. Bell.
 
 [02:44:43] Art Bell:  
 Hi.
 
-[02:44:44] Caller 27:  
+[02:44:44] Caller 28:  
 Oh, I can't believe I got through to you.
 
 [02:44:45] Art Bell:  
 You made it. Where are you?
 
-[02:44:46] Caller 27:  
+[02:44:46] Caller 28:  
 Ah, I'm the unknown caller, but I'm west of the Rockies.
 
 [02:44:51] Art Bell:  
 Okay.
 
-[02:44:53] Caller 27:  
+[02:44:53] Caller 28:  
 All right. Hey, I'm listening to your go show, and I listened to you last year, and I thought it was great. That's why I'm staying up tonight listening
 
 [02:45:00] Art Bell:  
 Sir.
 
-[02:45:01] Caller 27:  
+[02:45:01] Caller 28:  
 I'm an atheist, like Mark.
 
 [02:45:03] Art Bell:  
 Yes.
 
-[02:45:03] Caller 27:  
+[02:45:03] Caller 28:  
 And there's a lot of things I don't believe, and I listen to these ghost stories and I throw them away. But there is something that happened to me, like when I was 20 years old. I had a roommate, and she was a single mother. We lived in a two-bedroom apartment. You know, it was totally platonic and everything like that. And one night in the middle of the night, she comes blasting into my room, crying and screaming that she saw her father, her dead father, standing over her sister's casket, and her sister was just you know like 18 years old.
 
-[02:45:38] Caller 27:  
+[02:45:38] Caller 28:  
 And her sister wasn't dead. And she said her father was telling her, "Your sister's going to be hurt. She's not going to die, but it's going to be close." And so I'm going well anyway. I calm her down, you know, get her back into bed. Anyway, the next day we get a phone call from her mother saying that her sister was seriously injured in a car wreck and go to the hospital and everything and see her, and she's like in ICU, you know, barely hanging on by a thread. And I never gave much thought to it, you know. Okay, her sister pulled through and stuff, but it's always bugged me that that like the day before the accident happened, my roommate came in and screaming and crying that she saw her her deceased father over her sister's casket, yeah, just right there in her bedroom.
 
 [02:46:44] Art Bell:  
 So it it bugs you,
 
-[02:46:46] Caller 27:  
+[02:46:46] Caller 28:  
 Yeah.
 
 [02:46:47] Art Bell:  
 Then you're not an atheist.
 
-[02:46:48] Caller 27:  
+[02:46:48] Caller 28:  
 Well,
 
 [02:46:49] Art Bell:  
 You're an agnostic.
 
-[02:46:52] Caller 27:  
+[02:46:52] Caller 28:  
 No, an agnostic is just a gutless atheist. I've always thought. But I'm listening to your show again, and this is bringing up stuff that there's things I don't know.
 
 [02:47:01] Art Bell:  
 Yeah, that's the whole point. I mean, how can you listen to this? You know, these are serious stories. As you know, I treat it seriously, and so my callers do. And how can you listen to this and not become a gutless atheist.
 
-[02:47:18] Caller 27:  
+[02:47:18] Caller 28:  
 Well, yeah, exactly right. I don't believe everyone calls your show as a liar. They're not. These things are stuff that happen.
 
 [02:47:25] Art Bell:  
 These things do happen.
 
-[02:47:27] Caller 27:  
+[02:47:27] Caller 28:  
 Yeah.
 
 [02:47:27] Art Bell:  
 I appreciate your call, sir. I thank you for the call. I mean, how can you be? How can you listen? And then how can you say there is nothing? When we die, we just simply pass into blackness, into nothingness. That this life all goes for naught. That the energy that is our being beyond our physical bodies is not, does not exist. I don't think so. No, I'm sorry, sir. You sound more like the gutless atheist you described, or put more digestibly, an agnostic. Back to it we go. And on the wild card line, you're on the air. Good morning.
 
-[02:48:19] Caller 28 (Judy):  
+[02:48:19] Caller 29 (Judy):  
 Good morning, Art. This is Judy, and I'm in Oregon.
 
 [02:48:22] Art Bell:  
 Okay.
 
-[02:48:23] Caller 28 (Judy):  
+[02:48:23] Caller 29 (Judy):  
 And I wanted to tell you that we live in a haunted house.
 
 [02:48:26] Art Bell:  
 Oh, now you do.
 
-[02:48:27] Caller 28 (Judy):  
+[02:48:27] Caller 29 (Judy):  
 Oh yes, we do. We have for about eight years.
 
 [02:48:32] Art Bell:  
 Would you turn your radio off for us, please?
 
-[02:48:34] Caller 28 (Judy):  
+[02:48:34] Caller 29 (Judy):  
 Yes, Matt, turn the radio off.
 
 [02:48:36] Art Bell:  
 Yes, Matt, extinguish it.
 
-[02:48:39] Caller 28 (Judy):  
+[02:48:39] Caller 29 (Judy):  
 I'm sorry.
 
 [02:48:39] Art Bell:  
 That's quite all right. All right. So, in what what form of manifestation do you get?
 
-[02:48:44] Caller 28 (Judy):  
+[02:48:44] Caller 29 (Judy):  
 Well, when we bought it, we-it's actually an antique store, and we live upstairs. And when we bought it, I moved in before my husband did to get things straightened out. And the first day I was there, I went and was cleaning and everything. And it's on the second floor, and I went out the back door onto a porch area and was shaking out some rugs, and all of a sudden the door slammed behind me. And it's a very large store, over about eight thousand square feet. So I'm up there all by myself. It's getting dusk, and I couldn't get back in.
 
 [02:49:26] Art Bell:  
 Oh boy!
 
-[02:49:27] Caller 28 (Judy):  
+[02:49:27] Caller 29 (Judy):  
 And it faces the river, so there's. I don't have too many neighbors. Finally, I did notice somebody next door, about 20 minutes later, walking around, and I'm yelling and screaming to him, to come help me get out back inside. So he did come around and jump the fence, and I had left a door open downstairs. Found his way upstairs, and lo and behold, he says, "How did you get out there?" And I says, "Well, I went out through the door. I have a deadbolt on that door, and he had to open the deadbolt to get me in."
 
 [02:50:03] Art Bell:  
 So,
 
-[02:50:05] Caller 28 (Judy):  
+[02:50:05] Caller 29 (Judy):  
 And that was the first of many, many experiences. And
 
 [02:50:10] Art Bell:  
 Well, I've always wanted to ask somebody this, and so I'm going to ask you.
 
-[02:50:13] Caller 28 (Judy):  
+[02:50:13] Caller 29 (Judy):  
 Yes.
 
 [02:50:14] Art Bell:  
 Why, pray tell, are you still there?
 
-[02:50:18] Caller 28 (Judy):  
+[02:50:18] Caller 29 (Judy):  
 Well, it-they're not-they're not anything but pranksters. I don't-I'm not afraid of them.
 
 [02:50:28] Art Bell:  
 So it's more of a sort of a pulling tricks on you kind of deal.
 
-[02:50:31] Caller 28 (Judy):  
+[02:50:31] Caller 29 (Judy):  
 Yes, yes. Because another incident was downstairs. We have things like, you know, the Jim Beam decanter bottles. We sell those as collectibles. And we went down, and it's on a cement floor. And one morning we went down, and there was six of them in a circle on the floor, about four feet from the shelf.
 
-[02:50:54] Caller 28 (Judy):  
+[02:50:54] Caller 29 (Judy):  
 So things like that happen all the time, and people are there when they happen too.
 
 [02:50:59] Art Bell:  
 I wonder in the paranormal world what a circle of booze bottles.
 
-[02:51:02] Caller 28 (Judy):  
+[02:51:02] Caller 29 (Judy):  
 I don't know, but they're young people, and I'm sure they don't have ID cards.
 
 [02:51:12] Art Bell:  
 Thanks for the call.
 
-[02:51:13] Caller 28 (Judy):  
+[02:51:13] Caller 29 (Judy):  
 Thank you, Art.
 
 [02:51:13] Art Bell:  
 You take care. Bye bye. And I'm sure they don't have ID. East of the Rockies, you're on the air on Ghost to Ghost AM. Hi.
 
-[02:51:23] Caller 29 (Angela):  
+[02:51:23] Caller 30 (Angela):  
 Hi, Art. This is Angela in Cheyenne, Wyoming.
 
 [02:51:25] Art Bell:  
 Hello, Angela. How's Cheyenne?
 
-[02:51:27] Caller 29 (Angela):  
+[02:51:27] Caller 30 (Angela):  
 Ah, cold.
 
 [02:51:28] Art Bell:  
 Cold. Yeah, I hear it's starting to get cold up there.
 
-[02:51:32] Caller 29 (Angela):  
+[02:51:32] Caller 30 (Angela):  
 It is. There was a guy that called earlier, and he mentioned something about Effie Warren.
 
 [02:51:37] Art Bell:  
 Yes.
 
-[02:51:38] Caller 29 (Angela):  
+[02:51:38] Caller 30 (Angela):  
 I wanted to say it is haunted. I've heard several stories from out there.
 
 [02:51:42] Art Bell:  
 About the airbase.
 
-[02:51:43] Caller 29 (Angela):  
+[02:51:43] Caller 30 (Angela):  
 Mm-hmm. It's here in Cheyenne, and it is haunted.
 
 [02:51:47] Art Bell:  
 Well, any place where many deaths have occurred, particularly a combative kind of death, is a place where spirits linger.
 
-[02:51:58] Caller 29 (Angela):  
+[02:51:58] Caller 30 (Angela):  
 Yeah. I just wanted to plug that real quick, and then I had a story that I wanted to tell you.
 
 [02:52:03] Art Bell:  
 Okay, real quick.
 
-[02:52:08] Caller 29 (Angela):  
+[02:52:08] Caller 30 (Angela):  
 I guess about six months ago, my little brother came over to my house, and he was telling me that a friend of his, she was a young lady, newlywed, had two really really young children, had just found out she had cancer, and she was going to be passing away soon. The doctor didn't give her more than about two weeks.
 
 [02:52:25] Art Bell:  
 All right, I'll tell you what. That's a good cliffhanger. We're not going to be able to finish, so I'm going to put you on hold, and let you hold. You won't hear anything. Don't let it worry you. And we'll we'll get back to you after the break. All right?
 
-[02:52:36] Caller 29 (Angela):  
+[02:52:36] Caller 30 (Angela):  
 Okay.
 
 [02:52:36] Art Bell:  
@@ -2940,97 +2940,97 @@ We continue with your calls to the Kingdom of Nye and coast to coast AM with Art
 [02:53:27] Art Bell:  
 Hey there, it's Halloween. Have I freaked you out yet? Have they? Well, stay tuned. From the high desert, where the moon hangs by about half, it's kind of eerie out there right now. This is Coast to Coast. Now, Ghost to Ghost AM. And now back to our ghostly young lady. And you're back on the air again. Hello.
 
-[02:54:25] Caller 29 (Angela):  
+[02:54:25] Caller 30 (Angela):  
 Hi. Hi. Okay. My brother was really devastated about this young lady when he found out that she is passing away. He was a friend.
 
 [02:54:35] Art Bell:  
 All right, get get into that telephone and talk up now.
 
-[02:54:38] Caller 29 (Angela):  
+[02:54:38] Caller 30 (Angela):  
 Okay. Anyway, is that better?
 
 [02:54:41] Art Bell:  
 Now it's a little better. You got to stay into it and talk. Project.
 
-[02:54:44] Caller 29 (Angela):  
+[02:54:44] Caller 30 (Angela):  
 Okay. My brother was friends with this lady, but I didn't know her. And my heart really went out to her, though, thinking that she was going to pass away and leave those two young children and her husband behind. And I kept thinking about her, and I just I couldn't get her out of my mind, like day and night, for say four or five days. And I was standing in my bathroom, and I felt something really strange, like almost a a finger or something going across the top of my head. I put my hand up there, and there was some kind of like a sticky goo on the top of my head.
 
 [02:55:22] Art Bell:  
 You'd been slimed.
 
-[02:55:24] Caller 29 (Angela):  
+[02:55:24] Caller 30 (Angela):  
 That my husband said too.
 
 [02:55:27] Art Bell:  
 Well, he's got a good sense of humor.
 
-[02:55:31] Caller 29 (Angela):  
+[02:55:31] Caller 30 (Angela):  
 I don't know if it had anything to do with her, but it was just really weird.
 
 [02:55:34] Art Bell:  
 Well, it might have, but it's good slime story, and I I thank you for bringing it to us. We get one at least one every Halloween. There is something about ghosts or entities or whatever you want to call them that many times involves a kind of strange slime. So when they did Ghostbusters, they kind of did a play on that, but it's nothing to play with. West of the Rockies, you're on the air. Hello.
 
-[02:56:05] Caller 30:  
+[02:56:05] Caller 31:  
 Hello, Art. How are you?
 
 [02:56:06] Art Bell:  
 I'm okay.
 
-[02:56:09] Caller 30:  
+[02:56:09] Caller 31:  
 I don't have an actual story, but I actually wanted to answer kind of a question you asked earlier about Ouija boards, like whether or not one could get them, and you might find this pretty scary. But apparently, it's been it's marketed by Parker Brothers. Actually, not like a couple days ago, I just saw a commercial about a bunch of kids playing Ouija board.
 
 [02:56:30] Art Bell:  
 Really?
 
-[02:56:30] Caller 30:  
+[02:56:30] Caller 31:  
 Yeah.
 
 [02:56:31] Art Bell:  
 Well, I mean that's fine. I guess you can get them if you want to get them. Go ahead. My advice is, don't do it.
 
-[02:56:39] Caller 30:  
+[02:56:39] Caller 31:  
 You don't have to tell me. Actually, I kind of think it's a stupid thing that they're doing. I'm an occultist myself, so I studied this field, and so.
 
 [02:56:48] Art Bell:  
 Okay. Look, it's just a board. If Parker Brothers wants to sell it, that's fine. It's like sitting down. It doesn't matter whether, in my opinion, whether it's a Ouija board or some other instrument that you're inviting, you're concentrating on, and you're consciously inviting an entity to you. You know not what you do. It's not like Monopoly. It's not like playing Monopoly where you're worried about getting a hotel to wipe the other guy out. You're sitting down to consciously invite an entity to direct you. It is not a good idea, whether it's a Ouija board or whether it's a Monopoly board or anything else. If the intent is to invite something in, you be damn sure you think hard about it before you invite something in. You don't want to keep you company. First time caller line, you're on the air. Hello. Hello. Hi.
 
-[02:57:42] Caller 31:  
+[02:57:42] Caller 32:  
 Yeah, I want to speak to Bart.
 
 [02:57:44] Art Bell:  
 This is this is Bart Bart Simpson. Turn your radio off, please.
 
-[02:57:48] Caller 31:  
+[02:57:48] Caller 32:  
 Yes, I just did.
 
 [02:57:48] Art Bell:  
 Okay, go right ahead.
 
-[02:57:50] Caller 31:  
+[02:57:50] Caller 32:  
 Hi, Art.
 
 [02:57:51] Art Bell:  
 Hi.
 
-[02:57:52] Caller 31:  
+[02:57:52] Caller 32:  
 Yeah, I just so weird. I just got. It's not really a ghost story. It's about my brother who died, and he died like maybe about five years ago. And when he was younger, he had a car wreck, and I guess what you'd call a near death experience. He was in the hospital for a long time.
 
 [02:58:17] Art Bell:  
 Yes.
 
-[02:58:20] Caller 31:  
+[02:58:20] Caller 32:  
 And I'm kind of nervous. I'm sorry.
 
 [02:58:23] Art Bell:  
 I can tell. That's all right.
 
-[02:58:24] Caller 31:  
+[02:58:24] Caller 32:  
 Yeah, I can feel his presence now. When he was younger, he had a near death experience, and it's. I think he, and since he lived, I always thought it was special. But he always said, like you know, his his is not special. He thought that like everybody had the power.
 
 [02:58:48] Art Bell:  
 Well, why did you think he was special?
 
-[02:58:52] Caller 31:  
+[02:58:52] Caller 32:  
 He was always interested in kung fu and the things like martial arts and power. The martial arts contribute to like extra strength.
 
 [02:59:02] Art Bell:  
@@ -3040,250 +3040,250 @@ Art, I just got off work, and it took me a while to settle down and a couple of 
 
 West of the Rockies, you're on the air. Hi. Hello there.
 
-[03:01:37] Caller 32 (Dan):  
+[03:01:37] Caller 33 (Dan):  
 Hello. Yes, sir. Art.
 
 [03:01:38] Art Bell:  
 Yes.
 
-[03:01:39] Caller 32 (Dan):  
+[03:01:39] Caller 33 (Dan):  
 Ah, I wanted to give you a little story about my experience with the Ouija board.
 
 [03:01:43] Art Bell:  
 All right. Where are you?
 
-[03:01:44] Caller 32 (Dan):  
+[03:01:44] Caller 33 (Dan):  
 This is Dan from Fairbanks.
 
 [03:01:46] Art Bell:  
 Yes, Dan.
 
-[03:01:47] Caller 32 (Dan):  
+[03:01:47] Caller 33 (Dan):  
 I was about eighteen, just graduated from high school, and this girl and I were playing with the Ouija board one night, and didn't think much of it. And I went home and woke up the next morning, and I had a big antique Chinese mirror that sat on my dresser. It was oh, probably three foot by four foot, probably weighed about sixty or seventy pounds. Mm-hmm.
 
-[03:02:13] Caller 32 (Dan):  
+[03:02:13] Caller 33 (Dan):  
 I I woke up. This mirror was sitting right at the foot of my bed on the floor, face down. I didn't think much of it, except that I had a bunch of model cars that I had collected and built, and bottles of cologne and stuff sitting on top of my dresser, and nothing had been disturbed. Which meant that for this mirror to get where it was, it would have had to been lifted up off of the dresser, over everything that was on the dresser, moved about two feet from the dresser, turned at a 90 degree angle, and laid face down on the floor. Well, and that that that next night we played with the Ouija board again. Went home, went to bed early in the morning, about two or three o'clock in the morning. I hear this big, loud crash. I wake up. The mirror is in the same position on the floor, in the same exact spot, with the mirror broken into a hundred or so little pieces, and everything on the dresser was laying all over the floor.
 
-[03:03:14] Caller 32 (Dan):  
+[03:03:14] Caller 33 (Dan):  
 Needless to say, that was the last time I ever touched a Ouija board.
 
 [03:03:18] Art Bell:  
 Good for you. Thank you very much. Again, you invite things in when you do that, and you don't know what you're inviting in. It's like opening a door to a world where things exist, good and bad. Do you invite strangers into your home? Do you call on the street when somebody passes and invite them into your home, not knowing them? No. Then why would you want to do it with a Ouija? East of the Rockies, you're on the air. Hi.
 
-[03:03:52] Caller 33 (Robert):  
+[03:03:52] Caller 34 (Robert):  
 Hi, Art. This is Robert from New Orleans.
 
 [03:03:53] Art Bell:  
 Hello, Robert.
 
-[03:03:54] Caller 33 (Robert):  
+[03:03:54] Caller 34 (Robert):  
 First, let me say I got your book yesterday.
 
 [03:03:56] Art Bell:  
 Oh, you did.
 
-[03:03:57] Caller 33 (Robert):  
+[03:03:57] Caller 34 (Robert):  
 I am very, very happy.
 
 [03:03:58] Art Bell:  
 I'm. Is is that tell everybody? I've really not been soliciting comment yet, but is that one quality book or what?
 
-[03:04:06] Caller 33 (Robert):  
+[03:04:06] Caller 34 (Robert):  
 Oh yes, there it is. It's much better than I thought it would be.
 
 [03:04:09] Art Bell:  
 Well, there you are. I'm glad to hear it. We'll we'll do a day later this week and solicit comment. Anyway, it is Ghost to Ghost night.
 
-[03:04:17] Caller 33 (Robert):  
+[03:04:17] Caller 34 (Robert):  
 Okay, Art. In New Orleans, I I guess you know we bury people above ground here.
 
 [03:04:22] Art Bell:  
 I've heard.
 
-[03:04:23] Caller 33 (Robert):  
+[03:04:23] Caller 34 (Robert):  
 Right. Well, my grandmother's buried in one of these old cemeteries.
 
 [03:04:28] Art Bell:  
 Yes, sir.
 
-[03:04:28] Caller 33 (Robert):  
+[03:04:28] Caller 34 (Robert):  
 We go when we clean them out every so often, you know, clean up around them and weed them. And me and my younger son will go walking and looking for the dates on each one of these tombs. As we're going through one day, we notice that a couple of them have been broken into. So we start looking into them, and we're seeing that you know the bodies have been disturbed, the caskets are open or broken or chipped out in corners.
 
 [03:04:52] Art Bell:  
 Oh boy!
 
-[03:04:52] Caller 33 (Robert):  
+[03:04:52] Caller 34 (Robert):  
 As we go to one of the oldest ones, which is about a block down from our grandmother, it was an eight-year-old girl who died during the time that there was a bad scarlet fever going around in New Orleans, where thousands of people had died.
 
 [03:05:02] Art Bell:  
 Yes, sir.
 
-[03:05:03] Caller 33 (Robert):  
+[03:05:03] Caller 34 (Robert):  
 As I climb up to look in there, I notice there are two bodies in there, but these are recent bodies, like a day or two.
 
 [03:05:12] Art Bell:  
 You mean like the people who had been desecrating?
 
-[03:05:14] Caller 33 (Robert):  
+[03:05:14] Caller 34 (Robert):  
 Ah, yes, that's exactly who they were. There was two of them, two young men, one face down and one face up. The one face up had an expression on his face like you've never seen in your life. I ran and told the keepers on the ground, and they called the police, and the police came, and everything. And two weeks later, I had called to ask, you know, what had happened to the guys. And he said, as far as they can tell, both guys had died of heart attacks. And the one who I saw, I'm sure, died of fright. And he said the coffin where the little girl had been in was, of course, opened. It was a metal coffin at the time. And they said they guess they were robbing it at the time, and something happened that scared them to death.
 
 [03:05:58] Art Bell:  
 Oh my God! What a story. You-that's a true story.
 
-[03:06:02] Caller 33 (Robert):  
+[03:06:02] Caller 34 (Robert):  
 Oh yes, it's very true. And my my son talks about it all the time. And every Halloween, it's the first thing we start telling the rest of the family about.
 
 [03:06:10] Art Bell:  
 Oh well, thank you for sharing that with us. And no, I really do mean that, thank you. But that is a scary story.
 
-[03:06:16] Caller 33 (Robert):  
+[03:06:16] Caller 34 (Robert):  
 Yep, it was.
 
 [03:06:17] Art Bell:  
 So
 
-[03:06:17] Caller 33 (Robert):  
+[03:06:17] Caller 34 (Robert):  
 Bothers me once in a while.
 
 [03:06:18] Art Bell:  
 We can only imagine what they saw.
 
-[03:06:20] Caller 33 (Robert):  
+[03:06:20] Caller 34 (Robert):  
 I know what they saw. That little girl took her revenge when they tried to break into her coffin.
 
 [03:06:28] Art Bell:  
 Thank you for the call.
 
-[03:06:30] Caller 33 (Robert):  
+[03:06:30] Caller 34 (Robert):  
 All righty, take care, Art.
 
 [03:06:30] Art Bell:  
 Take care. West of the Rockies, you're on the air. Hello.
 
-[03:06:35] Caller 34 (Mary):  
+[03:06:35] Caller 35 (Mary):  
 Oh hi, Art.
 
 [03:06:37] Art Bell:  
 Hello there.
 
-[03:06:37] Caller 34 (Mary):  
+[03:06:37] Caller 35 (Mary):  
 I'm Mary from Bakersfield.
 
 [03:06:38] Art Bell:  
 Hi, Mary. How you doing?
 
-[03:06:40] Caller 34 (Mary):  
+[03:06:40] Caller 35 (Mary):  
 Oh, pretty good. But that one did scare me.
 
 [03:06:42] Art Bell:  
 Oh boy. Oh boy.
 
-[03:06:44] Caller 34 (Mary):  
+[03:06:44] Caller 35 (Mary):  
 I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about eighteen, nineteen. It was about three thirty in the morning, I guess, and it was wintertime.
 
 [03:06:58] Art Bell:  
 Kind of like about now.
 
-[03:07:00] Caller 34 (Mary):  
+[03:07:00] Caller 35 (Mary):  
 Well, no, it's not cold up here yet.
 
 [03:07:02] Art Bell:  
 No, I meant the time. Oh, yeah.
 
-[03:07:05] Caller 34 (Mary):  
+[03:07:05] Caller 35 (Mary):  
 And I was asleep in bed, and I woke up, and I was sleeping on my left side, and all of a sudden I woke up, and I turned over to my right side, and I was facing the door of the bedroom, and being cold, I had the habit of throwing the covers over my head. Well, I did that this time, and all of a sudden, about maybe two, three minutes passed, and I started getting scared, very, very frightened. And I tried to come out from under the covers, and I couldn't pull them off. And I mean, I clawed at them and just pulled, and I couldn't.
 
 [03:07:43] Art Bell:  
 Oh, I wouldn't like that.
 
-[03:07:44] Caller 34 (Mary):  
+[03:07:44] Caller 35 (Mary):  
 And all of a sudden,
 
 [03:07:46] Art Bell:  
 Covers are supposed to protect you.
 
-[03:07:48] Caller 34 (Mary):  
+[03:07:48] Caller 35 (Mary):  
 Well, these didn't.
 
-[03:07:49] Caller 34 (Mary):  
+[03:07:49] Caller 35 (Mary):  
 Since then, I've never slept with the covers on my head ever since then. Ha
 
 [03:07:53] Art Bell:  
 Ha ha ha ha!
 
-[03:07:55] Caller 34 (Mary):  
+[03:07:55] Caller 35 (Mary):  
 But all of a sudden, there was a scream in my ear, just a shrill scream. That my head just-you know how you feel when you've been screamed in your ear when you were small before, you know, kids.
 
 [03:08:08] Art Bell:  
 Sure.
 
-[03:08:08] Caller 34 (Mary):  
+[03:08:08] Caller 35 (Mary):  
 And my head just-I mean, it just vibrated the way that scream. And I tried to call my father, and I'd open my mouth and nothing would come out, and I'd just be open and gasping and trying to call. And finally, I managed to say, "Daddy," just barely got it out.
 
 [03:08:27] Art Bell:  
 Yes.
 
-[03:08:27] Caller 34 (Mary):  
+[03:08:27] Caller 35 (Mary):  
 And when I said that, then the covers came off. I was still trying to take them off, and they came off all of a sudden. And well, like I said, ever since then, I just do not sleep with the covers over my head-not a sheet.
 
 [03:08:43] Art Bell:  
 My dear lady, I have-I've heard a lot of I jumped under the covers story.
 
-[03:08:48] Caller 34 (Mary):  
+[03:08:48] Caller 35 (Mary):  
 Well,
 
 [03:08:48] Art Bell:  
 Stories, but I have never, never, never heard I went under the covers and then tried to get out, and the covers wouldn't come off. They wouldn't.
 
-[03:08:56] Caller 34 (Mary):  
+[03:08:56] Caller 35 (Mary):  
 I know they just would not come off. And like I said, I still do not sleep under with my head under the covers anymore.
 
 [03:09:03] Art Bell:  
 I can't say I blame you, but it's like, gee, there's nowhere to hide.
 
-[03:09:08] Caller 34 (Mary):  
+[03:09:08] Caller 35 (Mary):  
 Well, hide under the bed. There's no place. Get underneath the bed or someplace.
 
 [03:09:14] Art Bell:  
 Well, look, I appreciate your story. It is unlike any I have ever heard, and I'm afraid it's going to have to be the topper for the
 
-[03:09:23] Caller 34 (Mary):  
+[03:09:23] Caller 35 (Mary):  
 Oh
 
 [03:09:24] Art Bell:  
 For the day. I'm afraid. Well,
 
-[03:09:25] Caller 34 (Mary):  
+[03:09:25] Caller 35 (Mary):  
 I'll be.
 
 [03:09:26] Art Bell:  
 You know, the night just kind of flew by, as it were.
 
-[03:09:29] Caller 34 (Mary):  
+[03:09:29] Caller 35 (Mary):  
 Well, I've been trying for quite a few years to get in. This is the first time I managed.
 
 [03:09:34] Art Bell:  
 You've been trying for years.
 
-[03:09:35] Caller 34 (Mary):  
+[03:09:35] Caller 35 (Mary):  
 Well, about four or five years.
 
 [03:09:37] Art Bell:  
 I kind of wish you wouldn't say that. It discourages people.
 
-[03:09:40] Caller 34 (Mary):  
+[03:09:40] Caller 35 (Mary):  
 Oh, it shouldn't, because I finally got through.
 
 [03:09:42] Art Bell:  
 We'll see. There you are. All right. Goodbye. All All right. Well, wait a minute. Wait a minute. Wait a minute. There is there is a tradition here with our last caller.
 
-[03:09:50] Caller 34 (Mary):  
+[03:09:50] Caller 35 (Mary):  
 Oh.
 
 [03:09:51] Art Bell:  
 You get to say, good night, America.
 
-[03:09:54] Caller 34 (Mary):  
+[03:09:54] Caller 35 (Mary):  
 Oh, good. Good night, America.
 
 [03:09:56] Art Bell:  
