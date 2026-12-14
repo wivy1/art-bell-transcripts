@@ -3278,9 +3278,7 @@ The Ra material, R-A.
 Oh yes, yeah. Sure
 
 [04:05:41] Art Bell:  
-He has.
-
-Yes, he has, sir.
+He has. Yes, he has, sir.
 
 [04:05:41] Caller 45:  
 If he could comment, I'll listen off here.
@@ -3357,8 +3355,3 @@ Okay, great.
 
 [04:07:40] Art Bell:  
 All right, bye bye. That's it, folks. I'm sorry, we out of time. We'll see you Monday night, Tuesday morning, with more of whatever it is that we do here, which constantly is changing. It's been a pleasure to be with all of you this week. I'm Art Bell, and I think my weekend has about arrived.
-
-Talk radio continues on the flagship station KDWN. Coming next. Good morning, all.
-
-[04:08:06] Unknown Speaker 1:  
-From Jackie Gaughan's Plaza downtown. This.
