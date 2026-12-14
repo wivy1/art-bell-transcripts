@@ -1088,7 +1088,7 @@ Well, for me, it's a journalistic pursuit. It started off that way. I started ou
 So, in other words, when you know that weather is going to hit or is very likely to hit, what do you do? Start driving? Get on an airplane? What? In other words, how does a photojournalist interested in covering weather disasters? How does he get around?
 
 [01:10:56] Warren Faidley:  
-Well, that's a good question because you almost have to be there with weather. You know, breaking news, you can go to a scene. You either get there too early or too later at the right time, and then you get the shot. With weather, generally requires a little bit of pre-planning. For example, you were talking about Amarillo.
+Well, that's a good question because you almost have to be there with weather. You know, breaking news, you can go to a scene. You either get there too early or too late or at the right time, and then you get the shot. With weather, generally requires a little bit of pre-planning. For example, you were talking about Amarillo.
 
 [01:11:12] Art Bell:  
 Yes.
@@ -1682,7 +1682,7 @@ No, it would have to be something extraordinary, something that had enough posit
 How much does the jet stream have to do with this? Now, I it does seem to follow that where the jet stream curves and twists directly under the jet stream, people seem to have a lot of trouble. Is it the jet stream driving the weather along with it, or how does that work?
 
 [02:12:15] Warren Faidley:  
-Absolutely, the jet stream is one of the most critical elements for the formation of a tornado. You need to have that upper level flow. You need to have varying winds from the surface up through the atmosphere. Very important to get the rotation going in a storm. The jet stream also creates lift in the atmosphere. When you have any body of fast moving currents over an area, you're going to have some upswelling, which will give you some lift. The jet stream also vents storms. Most of us see storms out here in the go up and they look tremendous, but what happens is they collapse on themselves, all that weight, and they just fall and collapse.
+Absolutely, the jet stream is one of the most critical elements for the formation of a tornado. You need to have that upper level flow. You need to have varying winds from the surface up through the atmosphere. Very important to get the rotation going in a storm. The jet stream also creates lift in the atmosphere. When you have any body of fast moving currents over an area, you're going to have some upswelling, which will give you some lift. The jet stream also vents storms. Most of us see storms out here in the desert. They go up and they look tremendous, but what happens is they collapse on themselves, all that weight, and they just fall and collapse.
 
 [02:12:52] Art Bell:  
 Yes.
