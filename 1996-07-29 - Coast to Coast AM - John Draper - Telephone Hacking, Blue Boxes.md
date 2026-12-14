@@ -3282,25 +3282,25 @@ We were all just together at this party, and it was down in L.A.
 [02:16:46] Art Bell:  
 Well, think of these as the good old days, don't you? Yeah. Uh huh. East of the Rockies, here with Captain Crunch. Hello.
 
-[02:16:54] Caller 21:  
+[02:16:54] Caller 20:  
 Yes, Art.
 
 [02:16:55] Art Bell:  
 Yes, where are you, please?
 
-[02:16:56] Caller 21:  
+[02:16:56] Caller 20:  
 Area code six one five six FM.
 
 [02:16:59] Art Bell:  
 Where's that, please?
 
-[02:17:01] Caller 21:  
+[02:17:01] Caller 20:  
 Middle Tennessee.
 
 [02:17:02] Art Bell:  
 All right.
 
-[02:17:03] Caller 21:  
+[02:17:03] Caller 20:  
 Hey, I'd be interested in knowing if the captain can help help us understand what these services like America Online and CompuServe can read back off of your computer, for example.
 
 [02:17:17] Art Bell:  
@@ -3371,25 +3371,25 @@ Yeah. Now the point I'm making now is this: there's this new programming languag
 [02:21:16] Art Bell:  
 All right, leave it there. I've got a lot of callers for you, Captain. Go ahead. First-time caller line. You're on the air with Captain Crunch. Hello.
 
-[02:21:24] Caller 22 (Mark):  
+[02:21:24] Caller 21 (Mark):  
 Hi, Art. My name's Mark. I'm calling from Hilo, Hawaii.
 
 [02:21:27] Art Bell:  
 Hilo, Hawaii, the Big Island.
 
-[02:21:29] Caller 22 (Mark):  
+[02:21:29] Caller 21 (Mark):  
 Yeah, yeah. I'm listening to you on KTH. Can barely pick you up with my sea-paint selected antenna. Where I live here, Hilo. Oh yeah.
 
 [02:21:37] Art Bell:  
 Yeah.
 
-[02:21:38] Caller 22 (Mark):  
+[02:21:38] Caller 21 (Mark):  
 Oh okay. Well, I'm a frequent. I surf the net a lot. Check out Art on his website, and. I was going to ask you about PGP encryption. Yeah, go ahead. You're familiar with. Is the U.S. has they made regulations that have made encryption more or less unsafe, and you should use the international version of PGP? In trying to understand that, I was wondering something else.
 
 [02:22:08] Art Bell:  
 All right, what's safe, in other words?
 
-[02:22:10] Caller 22 (Mark):  
+[02:22:10] Caller 21 (Mark):  
 Well, okay. There are several different versions of PGP. There are U.S. domestic versions which are not allowed to be exported.
 
 [02:22:22] Art Bell:  
@@ -3397,25 +3397,25 @@ Really?
 
 Uh-huh.
 
-[02:22:23] Caller 22 (Mark):  
+[02:22:23] Caller 21 (Mark):  
 That's right. The our government has encryption is classified as a weapon, as a weapon, and a lot of companies that get licenses, export cryptography software for handling credit card transactions and things like that actually have to become a weapons dealer legally in order for them to be able to have the ability to or the permission to sell this kind of technology overseas. Weapons dealer. Now, PGP was originally written and developed overseas, and in that case, a lot of the tight encryption. Now, these are earlier versions of PGP. 2.3, I think, is one of them. Or 2.1 or 2.2. Did not range.
 
 [02:23:12] Art Bell:  
 Do they have varying? Do they have varying degrees of safety. That's really the question.
 
-[02:23:17] Caller 22 (Mark):  
+[02:23:17] Caller 21 (Mark):  
 Yeah, the earlier versions of PGP I would trust more because I would tend to believe they would probably be using the idea cipher method, which was developed in Europe. I would have much more trust in that.
 
 [02:23:30] Art Bell:  
 What you're really saying, when you read between these lines, you're saying that the later versions of PGP, in your opinion, might have been designed to seem safe. Yeah. All right. You're going to love this call, Captain. West of the Rockies, you're on the air with Captain Crunch. Who is this, please?
 
-[02:23:51] Caller 23 (Seven):  
+[02:23:51] Caller 22 (Seven):  
 This is Seven.
 
 [02:23:53] Art Bell:  
 Seven?
 
-[02:23:53] Caller 23 (Seven):  
+[02:23:53] Caller 22 (Seven):  
 My name has been brought up a few times tonight.
 
 [02:23:55] Art Bell:  
@@ -3427,85 +3427,85 @@ Oh, yeah.
 [02:24:01] Art Bell:  
 What, Seven, do you have for the Captain?
 
-[02:24:03] Caller 23 (Seven):  
+[02:24:03] Caller 22 (Seven):  
 Ah, I'm a San Francisco Bay resident. I'm currently on the road, calling out of Denver, Colorado. I don't have access to radio shows at the time.
 
 [02:24:10] Art Bell:  
 Yes, yes, you do. K how in Denver? Six thirty on the dial.
 
-[02:24:14] Caller 23 (Seven):  
+[02:24:14] Caller 22 (Seven):  
 Six thirty on the dial. Yep. I've only been here a few hours.
 
 [02:24:17] Art Bell:  
 All right.
 
-[02:24:17] Caller 23 (Seven):  
+[02:24:17] Caller 22 (Seven):  
 Yeah, I believe there was an issue brought up about a television appearance I made on the Captain's Bay station regarding hackers.
 
 [02:24:24] Art Bell:  
 Ah,
 
-[02:24:25] Caller 23 (Seven):  
+[02:24:25] Caller 22 (Seven):  
 Somebody mentioned it. Yes. Uh huh. And I don't know what that issue was, but I was basically heard about a lot of people as you call in.
 
 [02:24:31] Art Bell:  
 Ah, okay. Well, you're on. So, what did you say on that TV show?
 
-[02:24:36] Caller 23 (Seven):  
+[02:24:36] Caller 22 (Seven):  
 Ah, the television show was produced by Anthony Moore to basically try and give a fair shake to the hacker hysteria that's been covering the press the past couple years. right, and he basically wanted to talk to which people that are on the inside track with the underground, people that've been around a while and stuff and
 
 [02:24:51] Art Bell:  
 Things,
 
-[02:24:51] Caller 23 (Seven):  
+[02:24:51] Caller 22 (Seven):  
 To see if that perception by the public is actually reality, or or if it's a bad deal, a bad shake.
 
 [02:24:59] Art Bell:  
 Yeah.
 
-[02:24:59] Caller 23 (Seven):  
+[02:24:59] Caller 22 (Seven):  
 They wanted to investigate what the underground was like, and he interviewed a little over half a dozen people in the Tampa Bay area. He interviewed one of them and tried to dispel some of the myths by showing them the reality of hacking. Okay, well we aren't all bad people that we don't all out there go read people's email, destroy people's files, steal proprietary information, and well tell me are
 
 [02:25:21] Art Bell:  
 Seven. Tell me, describe the difference between a good hacker and a bad hacker. The bad hacker obviously destroys email, blah blah blah. What What is a good hacker?
 
-[02:25:30] Caller 23 (Seven):  
+[02:25:30] Caller 22 (Seven):  
 Good hacker is someone who understands the technology they have before them, the foundation of the internet, the different tools they have available to them, the programming languages, has a fair understanding of it, has the ability to explore the limits of the technology. In other words, not doing what they're told to do, but exploring the boundaries, maybe finding some new uses for the internet, actually being a productive member of the internet community and designing new uses for the internet, instead of letting it just stay where it is now, hoping that someone else comes along and develops something. For example, a good example of a good hacker that then has created the World Wide Web. That was created by hackers because of their exploration and knowledge of the internet. We're able to put two and two together and come up with a new use for it. Yeah,
 
 [02:26:09] Art Bell:  
 That's
 
-[02:26:09] Caller 23 (Seven):  
+[02:26:09] Caller 22 (Seven):  
 Right. And things continue to happen. There are good hackers out there. There are bad ones, obviously.
 
 [02:26:14] Art Bell:  
 In the same way that I'm a ham operator, and ham operators early in electronics developed a lot of things that contributed to national security and the advancement of electronics generally.
 
-[02:26:25] Caller 23 (Seven):  
+[02:26:25] Caller 22 (Seven):  
 Yes.
 
 [02:26:25] Art Bell:  
 So the amateurs dump it in the laps of the pros.
 
-[02:26:30] Caller 23 (Seven):  
+[02:26:30] Caller 22 (Seven):  
 Amateurs dump it in the laps of pros. Some will have different motivations. It all comes down to the intent of the individual hacker.
 
 [02:26:36] Art Bell:  
 Well, Simon, what is your take on on Captain Crunch as
 
-[02:26:41] Caller 23 (Seven):  
+[02:26:41] Caller 22 (Seven):  
 A
 
 [02:26:42] Art Bell:  
 Legendary beginning hacker?
 
-[02:26:44] Caller 23 (Seven):  
+[02:26:44] Caller 22 (Seven):  
 Captain Crunch, in my opinion, was the one that brought Creakdom basically to the masses. He was the one that originally brought it to the masses. He wasn't by far the first Creak because he was a he was the guy who invented the telephone. No, but one of the grand masters, eh? One of the grand masters, yes, he did bring it out to the masters. He was the one that took the little underground technology, or basically in the hands, just a select few, and showed everyone out there. It's like, hey, look at this. You know, here's something we can learn about, exploit, learn something from. And I mean, I have respect for him in the past, in that past, despite what he may think. I do have respect for him in that aspect that he did bring it to the masters. All right,
 
 [02:27:24] Art Bell:  
 Captain. Do you have any big problem with Seven? He says
 
-[02:27:27] Caller 23 (Seven):  
+[02:27:27] Caller 22 (Seven):  
 Pretty nice things about you. Not a problem. No, I think there's just some communication between us. I don't feel any ill will towards him. Just like the fact that he has kind of a temper that gets out of hand sometimes. Oh,
 
 [02:27:38] Art Bell:  
@@ -3514,55 +3514,55 @@ Really, Captain? Do you have a Do you have a temper?
 [02:27:42] John Draper:  
 Yeah. Hey, Seven. Let's get together in Cisco sometime and we'll talk it over coffee, huh? Yeah,
 
-[02:27:47] Caller 23 (Seven):  
+[02:27:47] Caller 22 (Seven):  
 No problem.
 
 [02:27:47] Art Bell:  
 All right. peace, peace, gentlemen, peace. Okay. All right. Take care, Seven. Thank you. Bye. the famous or infamous-I'm not sure which-Seven. East of the Rockies, you're on the air with Captain Crunch. Hello.
 
-[02:28:01] Caller 24:  
+[02:28:01] Caller 23:  
 Hello, Mr. Bell. Hi. Yes. I had a couple questions for Mr. Crunch.
 
 [02:28:06] Art Bell:  
 Oh, fine. That's Captain.
 
-[02:28:08] Caller 24:  
+[02:28:08] Caller 23:  
 Oh, I'm Captain Crunch.
 
 [02:28:10] Art Bell:  
 Where Where are you?
 
-[02:28:11] Caller 24:  
+[02:28:11] Caller 23:  
 I'm in Duluth, Minnesota. All
 
 [02:28:12] Art Bell:  
 Right.
 
-[02:28:13] Caller 24:  
+[02:28:13] Caller 23:  
 Are you familiar with the so-called K-rad movement? HPAD, all on the internet. The K-rad movement. Not exactly.
 
 [02:28:26] Art Bell:  
 What is that?
 
-[02:28:27] Caller 24:  
+[02:28:27] Caller 23:  
 Well, this is also like my my little theory about the Atlanta bombings. Basically, it's people that believe that you can solve a lot of problems by like blowing stuff up. Mostly, it's like little teenagers running around proclaiming anarchy and all this crap. But I don't know. I'm just wondering if you were like.
 
 [02:28:49] Art Bell:  
 No, but that see that really is the dilemma. Thank you. That really is the dilemma. That is. That's
 
-[02:28:56] Caller 24:  
+[02:28:56] Caller 23:  
 Something I want to be able to
 
 [02:28:57] Art Bell:  
 Hopefully. Yeah, but we do have a lot of these little bastards running around, as he said, thinking that it's cool to blow things up and kill people. And you know, this is going to bring everybody on the net and everybody I'm sure in circles you run in, Captain, is scared to death of the government coming in and slamming down the big hammer of oppression, but you know if things continue the way they are,
 
-[02:29:22] Caller 24:  
+[02:29:22] Caller 23:  
 Yeah, I'm afraid it's going to turn into that.
 
 [02:29:24] Art Bell:  
 So I can't help it. But I'm
 
-[02:29:24] Caller 24:  
+[02:29:24] Caller 23:  
 Afraid of.
 
 [02:29:25] Art Bell:  
@@ -3571,73 +3571,73 @@ Yeah, that's what we all ought to be afraid of. Exactly. And so, I guess to me, 
 [02:29:42] Art Bell:  
 Ah, yeah, yeah. Wildcard line, you're on the air with Captain Crunch. Hi.
 
-[02:29:47] Caller 25:  
+[02:29:47] Caller 24:  
 How you doing, Bart?
 
 [02:29:47] Art Bell:  
 All right. Where are you?
 
-[02:29:48] Caller 25:  
+[02:29:48] Caller 24:  
 Ah, Fresno, California.
 
 [02:29:50] Art Bell:  
 Yes, sir.
 
-[02:29:51] Caller 25:  
+[02:29:51] Caller 24:  
 Well, I was kind of curious. I had a couple questions, but the first one was something that I had heard, and I'm just wondering if you guys had heard anything about it. You were talking about the supercomputer the government might have or is developing, the tap lines, and I had heard that they are preparing some kind of computer that will, or maybe it's even in existence now, that will key in on certain words over all the phones, all the phones in the, well, I don't know, maybe in the country,
 
 [02:30:23] Art Bell:  
 Yeah,
 
-[02:30:24] Caller 25:  
+[02:30:24] Caller 24:  
 And that they'll begin to tape at certain words. No, I think that was already brought up earlier.
 
 [02:30:29] Art Bell:  
 Yeah, and it absolutely must exist because they've got the SETI project. They can look at billions of frequencies, so you can be damn sure they've got something. Well, it's certainly
 
-[02:30:37] Caller 25:  
+[02:30:37] Caller 24:  
 Possible to do.
 
 [02:30:38] Art Bell:  
 Yeah,
 
-[02:30:38] Caller 25:  
+[02:30:38] Caller 24:  
 And then another thing too. A while back, I had heard, well, I was listening to a program, Art, and there was some guy on there, and you gave his phone number out. It was a kid that had the transformer. This is quite some time ago that stole the transformer.
 
 [02:30:50] Art Bell:  
 Madman Markham.
 
-[02:30:52] Caller 25:  
+[02:30:52] Caller 24:  
 Yeah, young kid. Yeah. Anyhow, I-
 
 [02:30:54] Art Bell:  
 You know what? I talked to Madman Marcum earlier today.
 
-[02:30:57] Caller 25:  
+[02:30:57] Caller 24:  
 Are you too?
 
 [02:30:58] Art Bell:  
 No, I'm not kidding. He he has this giant diesel generator now, and I think Madman's getting close to going into another dimension. I'm going to have him on the air. Don't go laugh.
 
-[02:31:10] Caller 25:  
+[02:31:10] Caller 24:  
 Well, I do, but you know he's not going to get in trouble, is he?
 
 [02:31:13] Art Bell:  
 No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's he's right, but I'm sure he's going to he's going to step through it. Escape,
 
-[02:31:24] Caller 25:  
+[02:31:24] Caller 24:  
 Huh?
 
 [02:31:25] Art Bell:  
 So I want to get him on before he, you know.
 
-[02:31:28] Caller 25:  
+[02:31:28] Caller 24:  
 Well, I had called him. You you put his number on the air, and I called him up, and he told me about this. Well, I guess there's a code that can find out if you're being tapped. Do you know about that code?
 
 [02:31:38] Art Bell:  
 Yes, I do, and I I can't discuss it.
 
-[02:31:41] Caller 25:  
+[02:31:41] Caller 24:  
 Oh, really?
 
 [02:31:41] Art Bell:  
@@ -3655,49 +3655,49 @@ Be surprised.
 [02:32:12] Art Bell:  
 I know about something you don't, then. I wouldn't know. I
 
-[02:32:14] Caller 26 (Mike):  
+[02:32:14] Caller 25 (Mike):  
 Star.
 
 [02:32:17] Art Bell:  
 Yeah, there is such a thing. West of the Rockies, you're on the air with Captain Crunch. Hello.
 
-[02:32:22] Caller 26 (Mike):  
+[02:32:22] Caller 25 (Mike):  
 Hello, this is Mike. Area code eight oh eight.
 
 [02:32:25] Art Bell:  
 What does all that mean?
 
-[02:32:26] Caller 26 (Mike):  
+[02:32:26] Caller 25 (Mike):  
 Hawaii.
 
 [02:32:26] Art Bell:  
 Oh, Hawaii.
 
-[02:32:27] Caller 26 (Mike):  
+[02:32:27] Caller 25 (Mike):  
 Yes. I'm sorry. Area code eight. Everybody's giving their area codes tonight. It seems applicable. In honor of the captain.
 
 [02:32:34] Art Bell:  
 Very appropriate.
 
-[02:32:35] Caller 26 (Mike):  
+[02:32:35] Caller 25 (Mike):  
 For the captain, sir. And, and seem-
 
 [02:32:37] Art Bell:  
 What island are you on?
 
-[02:32:39] Caller 26 (Mike):  
+[02:32:39] Caller 25 (Mike):  
 I'm on Oahu, sir. I'm in Oahu.
 
 [02:32:40] Art Bell:  
 Okay.
 
-[02:32:42] Caller 26 (Mike):  
+[02:32:42] Caller 25 (Mike):  
 Very briefly, I work at a small hotel here, and we had a crew we go had a meeting with the general manager, and he was ranting and raving. It's a small hotel, so there's only one person that staffs the front desk and does everything: answers phone, checks people in, checks out, concierge, right? You get real busy. So the gentleman is walking around and he's waving this phone bill in his hand, and he just hit. I mean, he's really mad. And so what he says is that there's a scam going on, and people are calling in and getting to a room in a hotel, and getting talking to the person in the room to taking the phone off the hook, and leaving it off the hook. And he says what happens is at that point they can then call around the world. And he shows us the phone bill, and it was three separate calls on the same day to Vietnam, totaling eight hundred and seventy dollars.
 
 [02:33:37] Art Bell:  
 My God,
 
-[02:33:37] Caller 26 (Mike):  
+[02:33:37] Caller 25 (Mike):  
 You know
 
 [02:33:38] Art Bell:  
@@ -3709,7 +3709,7 @@ Ah, it wouldn't surprise me.
 [02:33:43] Art Bell:  
 Yeah.
 
-[02:33:44] Caller 26 (Mike):  
+[02:33:44] Caller 25 (Mike):  
 Well, he described it as being a box.
 
 [02:33:47] Art Bell:  
@@ -3730,79 +3730,79 @@ Cheese box.
 [02:33:55] John Draper:  
 Yeah, just it just ties two lines together.
 
-[02:33:59] Caller 26 (Mike):  
+[02:33:59] Caller 25 (Mike):  
 Well, we got nailed. Sorry.
 
 [02:34:02] Art Bell:  
 Did the phone company make make good? I mean, or did they?
 
-[02:34:05] Caller 26 (Mike):  
+[02:34:05] Caller 25 (Mike):  
 I actually didn't hear that part. I, I, well, you know, the operator earlier from six oh two said that they don't really know, but you know, I guess if you prove that, I don't know. Yeah, but she,
 
 [02:34:19] Art Bell:  
 Thank you. She did say though that if they suspect, they let it go through, but they turn it over to security. Is what she said. Is that right, John?
 
-[02:34:27] Caller 26 (Mike):  
+[02:34:27] Caller 25 (Mike):  
 Yeah, they well, except Captain said, when when she detects something funny going on, she just punches
 
 [02:34:36] Art Bell:  
 In a code. Yeah, and that nails a line.
 
-[02:34:39] Caller 26 (Mike):  
+[02:34:39] Caller 25 (Mike):  
 I'm sure it identifies the line somehow. Marks it, as it were.
 
 [02:34:45] Art Bell:  
 First time caller line. You're on the air with Captain Crunch. Hello.
 
-[02:34:49] Caller 27 (Dave):  
+[02:34:49] Caller 26 (Dave):  
 Hello.
 
 [02:34:50] Art Bell:  
 Hello. You're on the air, sir.
 
-[02:34:52] Caller 27 (Dave):  
+[02:34:52] Caller 26 (Dave):  
 All good.
 
 [02:34:54] Art Bell:  
 Where are you?
 
-[02:34:55] Caller 27 (Dave):  
+[02:34:55] Caller 26 (Dave):  
 I'm in the Royal Kong Valley. My
 
-[02:34:57] Caller 27 (Dave):  
+[02:34:57] Caller 26 (Dave):  
 Name's
 
-[02:34:58] Caller 27 (Dave):  
+[02:34:58] Caller 26 (Dave):  
 Dave.
 
 [02:34:59] Art Bell:  
 Hi, Dave.
 
-[02:35:00] Caller 27 (Dave):  
+[02:35:00] Caller 26 (Dave):  
 Yeah, I've been trying to to get on Herb Bell's web page from American Online.
 
 [02:35:06] Art Bell:  
 Yes.
 
-[02:35:06] Caller 27 (Dave):  
+[02:35:06] Caller 26 (Dave):  
 And I connected there, first couple, first couple times, and now I'm getting a message back saying that.
 
 [02:35:16] Art Bell:  
 Yes, we understand. Listen, it's a problem with America Online. Our webpage is up, but AOL is having some kind of problem connecting to it.
 
-[02:35:24] Caller 27 (Dave):  
+[02:35:24] Caller 26 (Dave):  
 Oh, they're saying it's you.
 
 [02:35:26] Art Bell:  
 Well, they'll get it worked out. It'll be all okay soon. All right.
 
-[02:35:32] Caller 27 (Dave):  
+[02:35:32] Caller 26 (Dave):  
 Yeah.
 
 [02:35:32] Art Bell:  
 All right, sir.
 
-[02:35:33] Caller 27 (Dave):  
+[02:35:33] Caller 26 (Dave):  
 What about? I've been trying to get you through the corporate server, and then having the same damn problem. I can't get to you.
 
 [02:35:41] Art Bell:  
@@ -3814,13 +3814,13 @@ Well, you know, maybe maybe there's so many people trying to get on the webpage 
 [02:35:54] Art Bell:  
 Yeah, that's entirely possible, Captain. That's happened many times to us. West of the Rockies, you're on the air with Captain Crunch. Hi.
 
-[02:36:01] Caller 28 (Rick):  
+[02:36:01] Caller 27 (Rick):  
 Hey, this is Rick, 602 KFYI in Phoenix.
 
 [02:36:05] Art Bell:  
 Ha ha. Yeah.
 
-[02:36:06] Caller 28 (Rick):  
+[02:36:06] Caller 27 (Rick):  
 Okay. Hey, I'd like to ask, Captain, you always advertise this digital phone. Oh yeah. 900 megahertz. That's right. How does how foolproof is that? How is being tapped
 
 [02:36:20] Art Bell:  
@@ -3850,103 +3850,103 @@ Right.
 [02:37:03] Art Bell:  
 Not even human sounding. Wildcard line, you're on the air with Captain Crunch. Hello.
 
-[02:37:07] Caller 29 (Commander Keyboard):  
+[02:37:07] Caller 28 (Commander Keyboard):  
 Hi, `RMD.com`.
 
 [02:37:09] Art Bell:  
 Ah, yes, sir.
 
-[02:37:10] Caller 29 (Commander Keyboard):  
+[02:37:10] Caller 28 (Commander Keyboard):  
 Alias Commander Keyboard here.
 
 [02:37:12] Art Bell:  
 Commander Keyboard. Where where are you, sir?
 
-[02:37:16] Caller 29 (Commander Keyboard):  
+[02:37:16] Caller 28 (Commander Keyboard):  
 Calling from Las Vegas. All right. All right. And just tried to get through on your video line. Are you still using that?
 
 [02:37:21] Art Bell:  
 I don't have it up at the moment.
 
-[02:37:22] Caller 29 (Commander Keyboard):  
+[02:37:22] Caller 28 (Commander Keyboard):  
 Okay, that was really exciting program. And I'm one of your beta testers out here.
 
 [02:37:26] Art Bell:  
 Yes, sir. We'll get it up again.
 
-[02:37:27] Caller 29 (Commander Keyboard):  
+[02:37:27] Caller 28 (Commander Keyboard):  
 Okay.
 
 [02:37:28] John Draper:  
 Anybody come into my sight yet?
 
-[02:37:29] Caller 29 (Commander Keyboard):  
+[02:37:29] Caller 28 (Commander Keyboard):  
 Yes, I have. I just went there and sent you an email.
 
 [02:37:32] John Draper:  
 Okay, and you're from Las Vegas. Yeah.
 
-[02:37:35] Caller 29 (Commander Keyboard):  
+[02:37:35] Caller 28 (Commander Keyboard):  
 So I hope I'm one of. . . . com.
 
 [02:37:37] Art Bell:  
 Yeah.
 
-[02:37:37] Caller 29 (Commander Keyboard):  
+[02:37:37] Caller 28 (Commander Keyboard):  
 G E E. Uh-huh. I hope I send you an email tomorrow when I check in. Yeah, I hope I'm one of your 20 people that can sign up for your internet service guide and web page construction. Deep. Yeah, good. Well, that's cool. So anyway, Captain, I I feel that you're more of a Colonel now than a Captain.
 
 [02:37:57] Art Bell:  
 He
 
-[02:37:59] Caller 29 (Commander Keyboard):  
+[02:37:59] Caller 28 (Commander Keyboard):  
 Has been promoted. And Art, I did go up to your web page. I couldn't access your web page on AOL and tried chatting with people briefly in the grassy knoll. Got off of AOL and went on. I have five different servers.
 
 [02:38:17] Art Bell:  
 Lucky you.
 
-[02:38:18] Caller 29 (Commander Keyboard):  
+[02:38:18] Caller 28 (Commander Keyboard):  
 I well, I'm trying them out, and I have unlimited access with one. And
 
 [02:38:22] Art Bell:  
 Yeah, I'm hearing the problem is with AOL.
 
-[02:38:24] Caller 29 (Commander Keyboard):  
+[02:38:24] Caller 28 (Commander Keyboard):  
 I use AOL because you can have five email addresses,
 
 [02:38:27] Art Bell:  
 Right?
 
-[02:38:28] Caller 29 (Commander Keyboard):  
+[02:38:28] Caller 28 (Commander Keyboard):  
 And up to two meg's of web storage space for each address.
 
 [02:38:32] Art Bell:  
 If you say any more, it'll constitute an advertisement.
 
-[02:38:35] Caller 29 (Commander Keyboard):  
+[02:38:35] Caller 28 (Commander Keyboard):  
 Okay. Well, we need to start `artbell.com`.
 
 [02:38:39] Art Bell:  
 Yeah, that's that's fair.
 
-[02:38:40] Caller 29 (Commander Keyboard):  
+[02:38:40] Caller 28 (Commander Keyboard):  
 So anyway, I accessed your page art from from my other server. It works just fine.
 
 [02:38:46] Art Bell:  
 Right.
 
-[02:38:47] Caller 29 (Commander Keyboard):  
+[02:38:47] Caller 28 (Commander Keyboard):  
 A little bit slow on some of the pages, you know, with images because I'm using 144.
 
 [02:38:51] Art Bell:  
 Oh.
 
-[02:38:52] Caller 29 (Commander Keyboard):  
+[02:38:52] Caller 28 (Commander Keyboard):  
 But I would suggest that anybody goes to WebCrawler and pull up. Oh, I typed in Captain Crunch for search, and I got because I didn't quite catch the web page address, or I couldn't hyperlink to it.
 
 [02:39:07] Art Bell:  
 Well, a good search engine will find it. We can.
 
-[02:39:09] Caller 29 (Commander Keyboard):  
+[02:39:09] Caller 28 (Commander Keyboard):  
 Oh, found it easily.
 
 [02:39:11] Art Bell:  
@@ -3955,19 +3955,19 @@ Yeah. Okay.
 [02:39:11] John Draper:  
 And so, yeah, I got myself listed in about fifteen or twenty different databases.
 
-[02:39:17] Caller 29 (Commander Keyboard):  
+[02:39:17] Caller 28 (Commander Keyboard):  
 Yeah. So you're the crunch man. Yeah. Right on.
 
 [02:39:19] Art Bell:  
 Yeah, the crunch man.
 
-[02:39:20] Caller 29 (Commander Keyboard):  
+[02:39:20] Caller 28 (Commander Keyboard):  
 And so, browse that page and everything, and
 
 [02:39:25] Art Bell:  
 Pretty good stuff.
 
-[02:39:26] Caller 29 (Commander Keyboard):  
+[02:39:26] Caller 28 (Commander Keyboard):  
 Excellent, excellent. I'm going to go back up there and read the Esquire article right now.
 
 [02:39:30] Art Bell:  
@@ -4108,25 +4108,25 @@ Sure, it's www. Well, w e l l. dot com forward slash user forward slash crunch.
 [02:45:17] Art Bell:  
 That's correct. All right, East of the Rockies, you're on the air with Captain Crunch.
 
-[02:45:21] Caller 30:  
+[02:45:21] Caller 29:  
 Hi. Hey. All right. Oh, fantastic. Hey, Captain. How you doing?
 
 [02:45:25] Art Bell:  
 Where are you, sir?
 
-[02:45:27] Caller 30:  
+[02:45:27] Caller 29:  
 I remember reading about you when I was young. I'm from Youngstown, Ohio.
 
 [02:45:30] Art Bell:  
 Okay.
 
-[02:45:31] Caller 30:  
+[02:45:31] Caller 29:  
 Hey. Fantastic. Hey. My own philosophy with this new anti-terrorism bill is I'm like that guy that gangster boss Goodfellas. I won't even have a phone or computer in my house. that's what I think about it. What's your take on that?
 
 [02:45:49] John Draper:  
 Well, I don't think I'd go that far.
 
-[02:45:51] Caller 30:  
+[02:45:51] Caller 29:  
 I don't know. It gives you a lot of peace and quiet, though.
 
 [02:45:55] Art Bell:  
@@ -4174,13 +4174,13 @@ Yeah, Crunch at Well dot com.
 [02:47:03] Art Bell:  
 Crunch at Well dot com. All right. West of the Rockies, you're on the air with Captain Crunch. Hi, where are you, please?
 
-[02:47:10] Caller 31:  
+[02:47:10] Caller 30:  
 Hi, and in 209 Fresno.
 
-[02:47:14] Caller 31:  
+[02:47:14] Caller 30:  
 All right. have a couple of questions. One, a few years back, they had a crack on the master locks. The master locks. I mean, it's a common thing. Everybody has one. You know, the combination one.
 
-[02:47:26] Caller 31:  
+[02:47:26] Caller 30:  
 Yeah.
 
 [02:47:27] John Draper:  
@@ -4189,7 +4189,7 @@ Yeah. They rebuilt. They had to rebuild all their master locks because somebody 
 [02:47:38] Art Bell:  
 Right.
 
-[02:47:40] Caller 31:  
+[02:47:40] Caller 30:  
 Yeah. I also I also was wondering about the DSS satellite chips that they're hacking with now. Now what's the DSS again?
 
 [02:47:47] Art Bell:  
@@ -4198,25 +4198,25 @@ No, I don't. I don't want to get into that. That'll get us in trouble. I I know 
 [02:47:58] Unknown Speaker 11:  
 Oh,
 
-[02:47:59] Caller 31:  
+[02:47:59] Caller 30:  
 Those are No, no.
 
 [02:48:01] Art Bell:  
 Call us toll free at 1-800-618-8255. I I bleeped that out, Captain.
 
-[02:48:09] Caller 31:  
+[02:48:09] Caller 30:  
 I'm sorry. You're talking about HCO stuff.
 
 [02:48:13] Art Bell:  
 Well, yeah, more or less. That's okay. That's
 
-[02:48:16] Caller 31:  
+[02:48:16] Caller 30:  
 Exactly
 
 [02:48:17] Art Bell:  
 And and deciphering it. Yeah, we don't want to talk about it. No,
 
-[02:48:18] Caller 31:  
+[02:48:18] Caller 30:  
 I agree.
 
 [02:48:19] Art Bell:  
@@ -4225,63 +4225,63 @@ I agree. West of the Rockies, you're on the air with Captain Crunch. Hello.
 [02:48:23] John Draper:  
 Yeah, Captain Crunch. Forget
 
-[02:48:27] Caller 32:  
+[02:48:27] Caller 31 (the Economist):  
 About the. This is four hundred eight. The Economist. Forget about the commercial or forget about the phone company. What's about what about the commercial applications in terms of bypass systems, i.e. ISDN. Okay. I that's a
 
 [02:48:41] Art Bell:  
 Subject we haven't even touched. Well, here's something I'd
 
-[02:48:43] Caller 32:  
+[02:48:43] John Draper:  
 Like to say about that. All all those manufacturers of ISDN equipment out there, or any other kind of network connection out there, we've got to come up with a standard connection, and it's got to have to be everywhere in order for it to really work right.
 
 [02:49:01] Art Bell:  
 Boy, do I agree.
 
-[02:49:02] Caller 32:  
+[02:49:02] John Draper:  
 You got. You're going to have to take your laptop, your portable, and you want to be able to plug it into a high-speed network and from anywhere. Yes. And that's what I want. I'm hoping that all you manufacturers out there get your act together, man.
 
 [02:49:18] Art Bell:  
 Yes, I agree, Captain. You see, the broadcast industry extensively uses ISDN and things like it, and there are so many different lines and so many different protocols,
 
-[02:49:29] Caller 32:  
+[02:49:29] John Draper:  
 Different standard connection jacks and protocols and this and that. I know. I know. You got to come up with a standard, man.
 
 [02:49:37] Art Bell:  
 I think that they're doing it on purpose. It's you know, so you got to keep buying all this different peripheral crap that they sell. Yeah, I'm convinced of it. Wildcard line, you're on the air with Captain Crunch. Hello. Hey. Good morning.
 
-[02:49:50] Caller 33 (Jerry):  
+[02:49:50] Caller 32 (Jerry):  
 My name is
 
 Jerry, and I'm in
 
-[02:49:51] Caller 33 (Jerry):  
+[02:49:51] Caller 32 (Jerry):  
 Colorado here, and I had a
 
-[02:49:52] Caller 33 (Jerry):  
+[02:49:52] Caller 32 (Jerry):  
 Couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like codes and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
 
 [02:50:24] Art Bell:  
 Well, because people are crazy. I mean, it's like you hear somebody sneeze on the phone. Even me, when I hear somebody sneeze, I go, you know, came back a little bit, even though it's on the phone. That's I mean, it's just dumb stuff, sir. There's nothing to it. Obviously, anybody who can catch a cold over a phone is is a psycho case. Western Rockies, you're on the air with Captain Crunch.
 
-[02:50:48] Caller 34:  
+[02:50:48] Caller 33:  
 Ah, yeah, calling from Alaska, Kenai Country.
 
 [02:50:51] Art Bell:  
 Way up in Alaska, yes, sir.
 
-[02:50:53] Caller 34:  
+[02:50:53] Caller 33:  
 Ah, well, you know, I think we're getting a little bit too carried away with this technology stuff. You know, I think we're getting a little too Actually,
 
 [02:51:01] Art Bell:  
 That's a really good question.
 
-[02:51:03] Caller 34:  
+[02:51:03] Caller 33:  
 You know, I went to the gas station the other day, and from the time it took me to pay for my gas to get to the register, the register went down. Well, actually, it's not a register; it's a computer screen. And the lady said she couldn't take my money because she couldn't punch the your finger on the computer screen there to. I
 
 [02:51:19] Art Bell:  
 Hear
 
-[02:51:19] Caller 34:  
+[02:51:19] Caller 33:  
 You. I mean, yeah.
 
 [02:51:21] John Draper:  
@@ -4308,19 +4308,19 @@ Yeah, totally.
 [02:51:51] Art Bell:  
 Something
 
-[02:51:52] Caller 34:  
+[02:51:52] Caller 33:  
 Absolutely totally.
 
 [02:51:53] Art Bell:  
 Yeah.
 
-[02:51:54] Caller 34:  
+[02:51:54] Caller 33:  
 Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12 year old when I take his Nintendo away for a week, kind of dazed and
 
 [02:52:13] Art Bell:  
 Feeling
 
-[02:52:13] Caller 34:  
+[02:52:13] Caller 33:  
 Useless?
 
 [02:52:14] Art Bell:  
@@ -4350,58 +4350,58 @@ Yeah, it's always nice to communicate with people.
 [02:53:41] Art Bell:  
 Of course. All right. Well, here, communicate with this people. West of the Rockies. You're on the air with Captain Crunch.
 
-[02:53:47] Caller 35 (Doctor Kat):  
+[02:53:47] Caller 34 (Doctor Kat):  
 Hi, this is Doctor Kat.
 
 [02:53:49] Art Bell:  
 Doctor, whoever you are, you got to talk up louder because we can't hear you. Where are you calling from?
 
-[02:53:53] Caller 35 (Doctor Kat):  
+[02:53:53] Caller 34 (Doctor Kat):  
 I'm in LA. It's LA. It's LA. Yes, sir.
 
-[02:53:58] Caller 35 (Doctor Kat):  
+[02:53:58] Caller 34 (Doctor Kat):  
 Number one, we're talking about encryption methods.
 
 [02:54:01] Art Bell:  
 Yes. And
 
-[02:54:02] Caller 35 (Doctor Kat):  
+[02:54:02] Caller 34 (Doctor Kat):  
 Reliability. As far as the hacker community is concerned, encryption does not exist because the encryption methods that are in the United States today have been hacked.
 
 [02:54:15] Art Bell:  
 Well, in all probability, yeah. That we talk about that really. In other words, the newer encryption methods, for all we know, there are little doors specifically that were designed with the help of intelligence people. That kind of thing, right?
 
-[02:54:30] Caller 35 (Doctor Kat):  
+[02:54:30] Caller 34 (Doctor Kat):  
 Well, actually, when Phil Zimmermann released PGP, he released it and in source code, which meant that anybody could go into PGP and verify that it was written correctly, did
 
 [02:54:42] Art Bell:  
 Not
 
-[02:54:43] Caller 35 (Doctor Kat):  
+[02:54:43] Caller 34 (Doctor Kat):  
 Have any backdoors.
 
-[02:54:45] Caller 35 (Doctor Kat):  
+[02:54:45] Caller 34 (Doctor Kat):  
 So the source code of PGP is available.
 
 [02:54:48] Art Bell:  
 Yeah, but I'm talking. We're now talking about the later versions. The
 
-[02:54:51] Caller 35 (Doctor Kat):  
+[02:54:51] Caller 34 (Doctor Kat):  
 Later versions of PGP, the commercial versions of PGP, I would tend to not trust as much because usually commercial versions of software do
 
-[02:55:00] Caller 35 (Doctor Kat):  
+[02:55:00] Caller 34 (Doctor Kat):  
 Not provide you with source
 
 [02:55:01] Art Bell:  
 Code. That's right. They don't. All right. First time caller line, you're on the air with Captain Crunch. Hello.
 
-[02:55:07] Caller 36 (Bill):  
+[02:55:07] Caller 35 (Bill):  
 Hi. This is Bill, and I'm calling from area code six hundred two. I love doing that. I have two questions. One is the commercial devices that you can buy in stores that'll tell you if your phone is bugged.
 
 [02:55:20] Art Bell:  
 No, that's one we covered. Oh, Captain. Captain says they are useless.
 
-[02:55:25] Caller 36 (Bill):  
+[02:55:25] Caller 35 (Bill):  
 Oh, okay, good. And also, is there any way you can tell if your line is either being bugged or tape recorded without technology.
 
 [02:55:35] John Draper:  
@@ -4413,7 +4413,7 @@ Really?
 [02:55:37] John Draper:  
 Yeah, actually, Kevin Mitnick did it. It's called social engineering. Talking to the right kind of people, convincing the person at the other end of the telephone that you are who you are, not who you are, but are somebody else. In other words, social engineering. You know, calling the switching office and say, " Hey, I got a box on this phone line. Do you have the phone number?" Say, " Let me go check."
 
-[02:56:01] Caller 37:  
+[02:56:01] Unknown Speaker 12:  
 Ah.
 
 [02:56:02] Art Bell:  
@@ -4434,13 +4434,13 @@ To the book, anyway. Mitnick was
 [02:56:45] John Draper:  
 Actually able to contact contact the phone company's switching office and actually actually got a tap removed from his line and actually put on the FBI line.
 
-[02:56:55] Unknown Speaker 12:  
+[02:56:55] Unknown Speaker 13:  
 Ha
 
 [02:56:56] Art Bell:  
 Ha ha ha ha. Does that answer your question? It does.
 
-[02:57:00] Caller 36 (Bill):  
+[02:57:00] Caller 35 (Bill):  
 Thank you so much.
 
 [02:57:02] Art Bell:  
@@ -4491,19 +4491,19 @@ Somebody different. Yeah, yeah, you got. And so that term could have been derive
 [02:59:10] Art Bell:  
 No, no, I've got it. No, that's that's I've always wanted to know about that. You just told me. Thank you. First time caller line, you're on the air with Captain Crunch. Hi.
 
-[02:59:18] Caller 37:  
+[02:59:18] Caller 36:  
 Hi. I'm calling because I'm one of those phone phreaks from back in the ' 50s. Oh
 
 [02:59:23] Art Bell:  
 Boy. Where Where are you now? Can you tell us?
 
-[02:59:25] Caller 37:  
+[02:59:25] Caller 36:  
 Yeah, I'm in Denver, Colorado.
 
 [02:59:26] Art Bell:  
 Denver, Arnold.
 
-[02:59:27] Caller 37:  
+[02:59:27] Caller 36:  
 And I used to whistle the 2600 cycle tone, and I used to listen to the other tone, and then go home and build oscillators that would duplicate them. Yep. And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened. Yeah, that kind of thing. Yep. But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for? All right, that that is
 
 [03:00:26] Art Bell:  
@@ -4512,19 +4512,18 @@ A fair question. I don't want to get into any freaking modern details because we
 [03:00:50] John Draper:  
 Well, okay, Pac Bell and AT and T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, eighty cents for every call. That's AT and T's rates. At least that's what AT and T's rates were last time I checked. Now they may have changed. And don't quote me
 
-[03:01:12] Caller 37:  
+[03:01:12] Caller 36:  
 On this, please.
 
 [03:01:13] John Draper:  
 Pac Bell also, I believe, charges a smaller surcharge fee, but they're also charged by the minute. You pay for the
 
-[03:01:24] Caller 37:  
+[03:01:24] Caller 36:  
 First minute whether you use it or not.
 
 [03:01:27] John Draper:  
 Now that's
 
-[03:01:27] Caller 37:  
 A very good tactic on the part of the phone companies they're going to make a lot of money doing that because a lot of times calls are very short. Sometimes they're most of the calls I make, for instance, are always less than thirty seconds. I
 
 [03:01:38] John Draper:  
@@ -4551,127 +4550,127 @@ Been a long time. Yeah, my ears have been on here now. How long? Have you had gu
 [03:02:33] Art Bell:  
 Oh yeah, sure, sure. Okay. Yeah, this is. Listen, this is not like other talk shows. And I'll just leave it there. It's not like other talk shows. East of the Rockies, you're on the air with Captain
 
-[03:02:42] Caller 38:  
+[03:02:42] Caller 37:  
 Crunch. Hello. Thank you. Oklahoma City here. Yes, sir. About thirty years ago, I had a problem with the phone company with the telephone call that took place on an
 
 [03:02:53] Art Bell:  
 Old rotary phone.
 
-[03:02:54] Caller 38:  
+[03:02:54] Caller 37:  
 I had called my wife, and the phone-they never picked it up off the cradle, but the line opened up, and I was able to hear everything that was going on inside the house. And I listened long enough until I finally, you know, I hung up and called back and could tell them what was being said. And my my question is about the phone company's ability to say just to eavesdrop. Okay,
 
 [03:03:16] Art Bell:  
 Yeah, we covered that one already, Captain. It is not possible, is it?
 
-[03:03:21] Caller 38:  
+[03:03:21] Caller 37:  
 Well,
 
 [03:03:23] Art Bell:  
 Hope
 
-[03:03:23] Caller 38:  
+[03:03:23] Caller 37:  
 That depends on whether that phone you're using has been modified.
 
 [03:03:29] Art Bell:  
 Yeah, if they if they modified the phone, sir, he says such a thing is possible. So you would want to check and see that if that maybe you want to hire an expert and have somebody come in and look at it.
 
-[03:03:40] Caller 38:  
+[03:03:40] Caller 37:  
 Well, this was like 30 years ago on an old rotary phone. It was just kind of a fluke deal, but you know, it's always kind of bothered me that that ability could exist.
 
 [03:03:49] Art Bell:  
 Well, I guess it can. I thank you for the call, and maybe somebody jostled it at the wrong time or something. Who knows what might have happened? Well, I don't want to think that could be possible. Nobody does. West of the Rockies, you're on the air with Captain Crunch.
 
-[03:04:04] Caller 39:  
+[03:04:04] Caller 38:  
 Hi, I just have a few questions.
 
 [03:04:06] Art Bell:  
 Hi, where are you?
 
-[03:04:07] Caller 39:  
+[03:04:07] Caller 38:  
 I'm in well, 805 to 6.7, but I'm small time, so probably a new recognizer. I just have a few questions. Have you ever heard of the Maus pop? For what pop, Maus? Spell that. M a u v e. Oh, Maus pop. No, I haven't. What
 
 [03:04:26] Art Bell:  
 Is
 
-[03:04:26] Caller 39:  
+[03:04:26] Caller 38:  
 It? Well, it basically says here that it's kind of like a tap without leaving fingerprints. It it's kind of like you when you put soap in water and it repels things. Oh. It let's see it lets your phone transmit to another phone basically and it accomplishes the tap. What call
 
 [03:04:53] Art Bell:  
 It that? Oh, okay. What would that be, Captain? Don't know. Okay, good enough. Wildcard line, you're on the air, Captain Crunch. Hello.
 
-[03:05:02] Caller 40 (Mr. White):  
+[03:05:02] Caller 39 (Mr. White):  
 Good morning. This is Mr. White, area code six zero two. And I basically want to give you a quick analogy and then I'll ask you a question. And this okay, I'm basically a chess player, and sometimes I'll look over the board and analyze a game I played, and I look at the position, and a lot of times I discover that there were opportunities for my opponent, but I didn't realize them either. That's how I ended up winning the game. So my my basic point is is that everything has its weaknesses, and whatever man creates can be deciphered. Yeah. So my question is, when are we going to learn this, and when are we going to understand this, especially concerning computers and security?
 
 [03:05:42] Art Bell:  
 All right, good question.
 
-[03:05:45] Caller 40 (Mr. White):  
+[03:05:45] Caller 39 (Mr. White):  
 Yeah. Well, computers are complicated things. Software is complicated thing. There are many, many, many ways of writing a program, and a program can be written one way and can be written a totally different way, and have a totally different, and have yet the same behavior, but maybe inside have it be totally different. Computers a very complicated thing.
 
 [03:06:09] Art Bell:  
 No matter what we do, our privacy is going to continue to be eroded, isn't it?
 
-[03:06:14] Caller 40 (Mr. White):  
+[03:06:14] Caller 39 (Mr. White):  
 Yeah, and there's going to be some thing inside that computer, or I mean, some program inside that computer that that may not behave right. Maybe some fluke, maybe some glitch, cause that program to branch off to somewhere else.
 
 [03:06:30] Art Bell:  
 Mm-hmm. It happens, yes.
 
-[03:06:32] Caller 40 (Mr. White):  
+[03:06:32] Caller 39 (Mr. White):  
 So it's really hard to have something totally secure.
 
 [03:06:39] Art Bell:  
 Well, and it's going to get increasingly hard. The complexity
 
-[03:06:42] Caller 40 (Mr. White):  
+[03:06:42] Caller 39 (Mr. White):  
 Of machines increase. It's that seems to be the trend. It's going to get worse.
 
 [03:06:48] Art Bell:  
 Chaos theory eventually. Yeah. All right. Wildcat line, you're on the air with Captain Crunch. Hello.
 
-[03:06:55] Caller 41:  
+[03:06:55] Caller 40:  
 Hello.
 
 [03:06:56] Art Bell:  
 Where are you?
 
-[03:06:57] Caller 41:  
+[03:06:57] Caller 40:  
 I'm another one of six oh two for right now. I'm a private citizen. Two years, we've been trying to find out who was on my line, and I just found out this week. And I wondered if you'd like to know how they did it.
 
 [03:07:10] Art Bell:  
 I'd like to know how you found out. Yes.
 
-[03:07:13] Caller 41:  
+[03:07:13] Caller 40:  
 Well, remember you were saying sometimes when you pick up the phone, someone's on
 
 [03:07:18] John Draper:  
 It. Yep.
 
-[03:07:18] Caller 41:  
+[03:07:18] Caller 40:  
 Well, in ' 94, I've been fighting this since ' 93. U.S. West came out did a complete overhaul of my telephone system. This is when my troubles started. Okay,
 
 [03:07:29] Art Bell:  
 But we don't have time for
 
-[03:07:29] Caller 41:  
+[03:07:29] Caller 40:  
 Who was hacking my line moved out of a house in the neighborhood, forgot to take the equipment along. So when I was on the phone, the new owner was Irene. What are you doing on my line? So we
 
 [03:07:45] John Draper:  
 Were told. Oh, do you know what happened?
 
-[03:07:47] Caller 41:  
+[03:07:47] Caller 40:  
 Yeah, tell me.
 
 [03:07:49] John Draper:  
 There's a junction box.
 
-[03:07:50] Caller 41:  
+[03:07:50] Caller 40:  
 Yeah.
 
 [03:07:51] John Draper:  
 Near every home, and all of the wires of every phone line goes inside the junction box.
 
-[03:07:56] Caller 41:  
+[03:07:56] Caller 40:  
 They said there's a hundred fiber optics in each one.
 
 [03:08:00] Art Bell:  
@@ -4689,7 +4688,7 @@ He was just clicking on her line. Yeah.
 [03:08:20] Art Bell:  
 Why? Now that is one.
 
-[03:08:22] Unknown Speaker 13:  
+[03:08:22] Unknown Speaker 14:  
 Type
 
 [03:08:22] John Draper:  
@@ -4704,19 +4703,19 @@ That's correct. Yeah, that that would definitely would indicate that.
 [03:08:34] Art Bell:  
 Interesting. First time caller line, you're on the air with Captain Draper. Hi.
 
-[03:08:38] Caller 42 (Jeff):  
+[03:08:38] Caller 41 (Jeff):  
 Hi. I have a question. I'm Jeff calling from the Seattle area.
 
 [03:08:42] Art Bell:  
 Yes, sir. Two hundred six. Two hundred six.
 
-[03:08:45] Caller 42 (Jeff):  
+[03:08:45] Caller 41 (Jeff):  
 Yeah. I'm curious, Captain. If hackers can use the phone company's billing system to bill things onto my phone and even change the numbers where the call originated, where it went to. Yeah. That's possible. That's possible. It can be done. Yeah, they can certainly. Sometimes they won't tell me that can be done. I would be very surprised if they would admit that that can be done. Yeah, they get very vague and they say, " Well, we'll get back to you and we try to trace this call," and we haven't gotten the call back. Yeah. Well, it's certainly possible. Well, that's what
 
 [03:09:18] John Draper:  
 I
 
-[03:09:19] Caller 42 (Jeff):  
+[03:09:19] Caller 41 (Jeff):  
 Expect. Thank you very much.
 
 [03:09:20] Art Bell:  
@@ -4737,43 +4736,43 @@ The the captain has not fooled with cloning, of course.
 [03:09:55] Art Bell:  
 All right, captain, don't say it. First time callers, area 702-727-1222. No, wait, wait, wait, wait, wait, wait, wait. The one thing you're not allowed to do is give your your last name on the air, sir.
 
-[03:10:09] Caller 43 (Mark):  
+[03:10:09] Caller 42 (Mark):  
 No, I didn't give my last name on the air.
 
 [03:10:10] Art Bell:  
 Oh, you didn’t? I thought you did.
 
-[03:10:12] Caller 43 (Mark):  
+[03:10:12] Caller 42 (Mark):  
 No, Harrison.
 
 [03:10:14] Art Bell:  
 Harrison, all right. And you’re where?
 
-[03:10:16] Caller 43 (Mark):  
+[03:10:16] Caller 42 (Mark):  
 309\. Where is TAZ Country, Art?
 
 [03:10:19] Art Bell:  
 Illinois.
 
-[03:10:19] Caller 43 (Mark):  
+[03:10:19] Caller 42 (Mark):  
 You got it.
 
 [03:10:20] Art Bell:  
 All right.
 
-[03:10:21] Caller 43 (Mark):  
+[03:10:21] Caller 42 (Mark):  
 Hey, just for the record, Art, your your website drops cookies.
 
 [03:10:25] Art Bell:  
 It does not.
 
-[03:10:26] Caller 43 (Mark):  
+[03:10:26] Caller 42 (Mark):  
 Well, it does.
 
 [03:10:27] Art Bell:  
 No, it doesn't.
 
-[03:10:28] Caller 43 (Mark):  
+[03:10:28] Caller 42 (Mark):  
 If you have Keith, I got a question for you.
 
 [03:10:30] Art Bell:  
@@ -4782,19 +4781,19 @@ I did.
 [03:10:31] Art Bell:  
 I did ask Keith, and it was the browser that was falsely detecting cookies.
 
-[03:10:36] Caller 43 (Mark):  
+[03:10:36] Caller 42 (Mark):  
 Well, I don't know, Art.
 
 [03:10:38] Art Bell:  
 I'm telling you.
 
-[03:10:39] Caller 43 (Mark):  
+[03:10:39] Caller 42 (Mark):  
 Can I ask Captain a question?
 
 [03:10:41] Art Bell:  
 Yeah, go ahead.
 
-[03:10:42] Caller 43 (Mark):  
+[03:10:42] Caller 42 (Mark):  
 Captain, would you say that somebody that claims to be on the cutting edge of the internet and computers would be on AOL?
 
 [03:10:49] Art Bell:  
@@ -4812,19 +4811,19 @@ He's right. Yeah, that's true. But I personally, of course, would not use it.
 [03:11:29] Art Bell:  
 Well, once you pass a certain level, I understand that some people move on, but it's still bringing people into the net that otherwise wouldn't be there. Right. It's. It's. I like it. East of the Rockies, you're on the air with Captain Crunch.
 
-[03:11:41] Caller 44:  
+[03:11:41] Caller 43:  
 Good morning, Art. Nine four one area code, Sarasota, Florida.
 
 [03:11:45] Art Bell:  
 Wow. All right.
 
-[03:11:46] Caller 44:  
+[03:11:46] Caller 43:  
 So how you doing?
 
 [03:11:47] Art Bell:  
 Fine.
 
-[03:11:47] Caller 44:  
+[03:11:47] Caller 43:  
 I. My neighbor told me that he had heard that you can actually view someone sitting there watching TV if your TV set is on. That that technology is possible. Has Captain Crunch heard of that? No, I've not heard of that. I don't think it's possible. I'll
 
 [03:12:06] Art Bell:  
@@ -4869,22 +4868,22 @@ Huh, third of the screen.
 [03:12:56] Art Bell:  
 Oh, yes. New technology. West of the Rockies. You're on the air with Captain Crunch.
 
-[03:13:02] Caller 45:  
+[03:13:02] Caller 44:  
 Hello. All right. This is region 909.
 
 [03:13:05] Art Bell:  
 Where is that? And it says
 
-[03:13:06] Caller 45:  
+[03:13:06] Caller 44:  
 Southern California.
 
-[03:13:07] Caller 45:  
+[03:13:07] Caller 44:  
 Okay. You were the news. What I got a problem with? I've got a phone bill for 185 dollars.
 
 [03:13:15] Art Bell:  
 And you didn't make the calls.
 
-[03:13:17] Caller 45:  
+[03:13:17] Caller 44:  
 No, these are collect calls to me. My answering machine and everything picked it up and everything. We called the company in Dallas, Texas, which is in Kansas City, and they said we have to pay the bill.
 
 [03:13:33] Art Bell:  
@@ -4926,58 +4925,58 @@ And that can sometimes be hard to convince them of a flaw in their system, and h
 [03:15:00] Art Bell:  
 Dealing with phone companies is a little like dealing with a government, isn't it?
 
-[03:15:03] Caller 45:  
+[03:15:03] Caller 44:  
 Yeah, yeah, I know.
 
 [03:15:06] Art Bell:  
 I know better than anybody. One more, I guess. West of the Rockies, you're on the air with Captain Crunch. Hello. How you doing, Mister Bill? Okay, where are you? In Portland, Oregon. Yes, sir.
 
-[03:15:18] Caller 46:  
+[03:15:18] Caller 45:  
 KEX.
 
 [03:15:19] Art Bell:  
 Of course.
 
-[03:15:20] Caller 46:  
+[03:15:20] Caller 45:  
 Mighty, mighty, mighty. Anyways, Captain Crunch, I have a question for you.
 
 [03:15:25] John Draper:  
 Yeah. Yes.
 
-[03:15:25] Caller 46:  
+[03:15:25] Caller 45:  
 How do you feel about the legislation pending about computer or internet information flow?
 
 [03:15:35] Art Bell:  
 Information flow. Oh yeah. In other words, the the internet. Remember the they were threatening to, in effect, censor the internet.
 
-[03:15:46] Caller 46:  
+[03:15:46] Caller 45:  
 Oh yeah, yeah, the the the yeah. I mean, I'm kind of glad the bill got shot, you know, got shot down. I mean, that. I mean, the internet is. I mean, how can you police it? Come on, you can't.
 
 [03:16:04] Art Bell:  
 You can't, and and it would have been fun to watch them try. Yeah. Have the bill passed? I mean, it's just really a tangled.
 
-[03:16:11] Caller 46:  
+[03:16:11] Caller 45:  
 I think that with with the software programs out there now that prevent children getting access to certain web pages is the way to go. To prevent that.
 
 [03:16:22] Art Bell:  
 Sure, it's really the only way. It's called personal responsibility.
 
-[03:16:26] Caller 46:  
+[03:16:26] Caller 45:  
 Yeah, exactly, and it should start in the home and with the family, and Listen,
 
-[03:16:33] Caller 46:  
+[03:16:33] Caller 45:  
 I have a question for you, Art.
 
 [03:16:35] Art Bell:  
 All right.
 
-[03:16:35] Caller 46:  
+[03:16:35] Caller 45:  
 What station in the Bay Area carries the program?
 
 [03:16:44] Art Bell:  
 KSFO in San Francisco.
 
-[03:16:44] Caller 46:  
+[03:16:44] Caller 45:  
 Oh, yeah. Okay, five sixty.
 
 [03:16:45] Art Bell:  
