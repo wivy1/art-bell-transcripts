@@ -589,7 +589,7 @@ It gets worse. Wait, the indictment of the media gets heavier and documented. An
 He wrote
 
 [00:38:37] James Collier:  
-On the floor and on the feet beneath the table so anyway we go into the room where the where they're counted after that and this contingency of women and men being paid at that time I think fifty dollars per head per hour to the national coffers out of taxpayers' dollars to be in there tampering with the vote and they're still getting it across America. Anyway, we go into the room where these BMX machines are ballot multiplexers, which is just like a console, like an old radio used to be, stand up.
+On the floor and on the feet beneath the table so anyway we go into the room where the where they're counted after that and this contingency of women and men being paid at that time I think $50 per head per hour to the national coffers out of taxpayers' dollars to be in there tampering with the vote and they're still getting it across America. Anyway, we go into the room where these BMX machines are ballot multiplexers, which is just like a console, like an old radio used to be, stand up.
 
 [00:39:12] Art Bell:  
 Sure.
@@ -1114,7 +1114,7 @@ I'm in Ellensburg, Washington.
 All right.
 
 [01:10:14] Caller 5 (Craig):  
-And my name is Craig, and I've been an election worker. And I guess I got to find out where they're paying fifty dollars an hour because we get about five, a little over five dollars an hour here.
+And my name is Craig, and I've been an election worker. And I guess I got to find out where they're paying $50 an hour because we get about $5, a little over $5 an hour here.
 
 [01:10:26] James Collier:  
 Not too. What kind of equipment do you use? Paper ballots and pencils. Well, you don't have that thing. Yeah, you got an honest election, probably. I think so.
@@ -2036,7 +2036,7 @@ Is. I would say ninety percent.
 Ninety percent. All right. First time caller line. You're on the air with James Collier. Hello.
 
 [01:45:01] Caller 17:  
-Yes, there was another news magazine article that if someone doesn't want to invest the ten dollars up front in the book, which I have read and I think is excellent, there's an article in Science News, October 30, 1993. The title is " Making Votes Count: How to Steal an Election the Modern Way."
+Yes, there was another news magazine article that if someone doesn't want to invest the $10 up front in the book, which I have read and I think is excellent, there's an article in Science News, October 30, 1993. The title is "Making Votes Count: How to Steal an Election the Modern Way."
 
 [01:45:25] Art Bell:  
 All right. Look, since you have read " Votescam,"
@@ -3145,7 +3145,7 @@ They have secret friends in Hollywood.
 Okay, and how do people of my stature, who has no secret friends, get to see these movies? Like these people who get
 
 [02:43:09] Art Bell:  
-They pay anywhere from five to ten dollars and go into the theater and see them. That
+They pay anywhere from $5 to $10 and go into the theater and see them. That
 
 [02:43:13] Caller 34:  
 Doesn't. I'm talking about that doesn't
