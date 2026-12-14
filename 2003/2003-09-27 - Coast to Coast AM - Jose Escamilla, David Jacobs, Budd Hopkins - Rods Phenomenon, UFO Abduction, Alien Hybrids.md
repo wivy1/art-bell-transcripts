@@ -641,7 +641,7 @@ Anything is possible.
 I, I just I'm not sure what to make out of it. I don't know why. If they saw that we were cascading toward extinction, they they they-you wouldn't think they'd be needing to do this abduction business and all this toying around with reproductive stuff.
 
 [01:16:38] David Jacobs:  
-Well, that's a good point, actually, and and and we might in fact be heading towards extinction, extinction, but it might be a million years from now, and so it doesn't really matter for their agenda. But the fact is, though, that you know what what we're dealing, what we're all doing together right now is dealing with the nature of alien intentions.
+Well, that's a good point, actually, and we might in fact be heading towards extinction, extinction, but it might be a million years from now, and so it doesn't really matter for their agenda. But the fact is, though, that you know what we're dealing, what we're all doing together right now is dealing with the nature of alien intentions.
 
 [01:16:59] Art Bell:  
 Yes,
@@ -653,22 +653,22 @@ And this is something that the abduction phenomenon has allowed us to do for the
 Right.
 
 [01:17:06] David Jacobs:  
-When we studied the outside shells of objects for years and years and years and years, any any attempt to figure out exactly who is inside them and what they were doing here, what they wanted was just impossible.
+When we studied the outside shells of objects for years and years and years and years, any attempt to figure out exactly who is inside them and what they were doing here, what they wanted was just impossible.
 
 [01:17:19] Art Bell:  
 Impossible. We've got sightings, we've got physical stuff. We that bar is passed too. They've been up there and they've been up there for as long as we've been alive. And you're right, we can't conclude a damn thing from any of that. But these abductions, that's a different story.
 
 [01:17:33] David Jacobs:  
-That's right. Now, for the first time, you can have excuse me serious discussions about the nature and purposes of of this phenomenon and who these beings are and just exactly what they want with us and why they're doing these things to us. And and and I think that this is this is a huge step forward in UFO research, one that I don't think that people fully understand. I think that a lot of people in UFO research feel that we're just sort treading water that we don't know any more now than we did 30 years ago, and and and there's no no place else to go and all that, and yet at the same time when you take a look at the the abduction phenomenon you realize that that we've pretty much cracked this thing open and we're we're dealing with the details of of of of their intentions and and and the details of their program on a minute basis, and you know it's something that that that I think that more and more people have to realize the evidence has been presented in in almost an avalanche form in the past 20 years especially, and and and now we're beginning to deal with it I hope.
+That's right. Now, for the first time, you can have excuse me serious discussions about the nature and purposes of this phenomenon and who these beings are and just exactly what they want with us and why they're doing these things to us. And I think that this is a huge step forward in UFO research, one that I don't think that people fully understand. I think that a lot of people in UFO research feel that we're just sort treading water that we don't know any more now than we did 30 years ago, and there's no no place else to go and all that, and yet at the same time when you take a look at the abduction phenomenon you realize that we've pretty much cracked this thing open and we're dealing with the details of their intentions and the details of their program on a minute basis, and you know it's something that I think that more and more people have to realize the evidence has been presented in almost an avalanche form in the past 20 years especially, and now we're beginning to deal with it I hope.
 
 [01:18:40] Art Bell:  
-Okay, is there any such thing as a typical abduction? I mean, are are there enough commonalities that you two hear with all the people you talk to to say here are the things in common? Here's a typical type abduction.
+Okay, is there any such thing as a typical abduction? I mean, are there enough commonalities that you two hear with all the people you talk to to say here are the things in common? Here's a typical type abduction.
 
 [01:18:56] David Jacobs:  
 Well, but I found all mine to be completely different. What about you?
 
 [01:19:00] Budd Hopkins:  
-The the similarities are extraordinary. And now this is a very interesting thing, way of looking at it. It's the things that the aliens do when they abduct people, the methods they use, and so forth. And what happens when the person is on the table are extraordinarily similar. And by in a negative way, when you turn it around, there are all these things that they never do. As an example, when the abductee is put on a table, stripped, put on a table, paralyzed, and we used to use the term " examine," but we know actually that these are fixed procedures that they go through. They seem always extraordinarily interested in two aspects of the human body: the reproductive system and that would seem the central nervous system. Over and over again, those are the focuses of their interest in the human body. Now, when we go to a doctor, we worry about our heart and lungs and so forth.
+The similarities are extraordinary. And now this is a very interesting thing, way of looking at it. It's the things that the aliens do when they abduct people, the methods they use, and so forth. And what happens when the person is on the table are extraordinarily similar. And by in a negative way, when you turn it around, there are all these things that they never do. As an example, when the abductee is put on a table, stripped, put on a table, paralyzed, and we used to use the term " examine," but we know actually that these are fixed procedures that they go through. They seem always extraordinarily interested in two aspects of the human body: the reproductive system and that would seem the central nervous system. Over and over again, those are the focuses of their interest in the human body. Now, when we go to a doctor, we worry about our heart and lungs and so forth.
 
 [01:20:02] Art Bell:  
 Oh yes.
@@ -680,7 +680,7 @@ We have no cases, virtually no cases, where there seems to be an interest on the
 All right, then what kind of inference can we draw from that?
 
 [01:20:43] Budd Hopkins:  
-Well, I think we can draw the inference that their interest in us is physical, and and I should also say emotional too, and psychological and how our minds work. They are not not interested in our technology. They don't care about our computers and our weaponry and so forth. They are interested in human beings' physical properties, their DNA, their particular genetic makeup, and they're interested in the way our minds work and our emotions operate, and so forth. This is one reason why, very often, abductees during an abduction, after the physical parts take place, the abductee is shown imagery, virtual imagery, so to speak, as if they're trying to to check what our reactions are emotionally to various things that they can present to us. They seem extremely interested in the way the human mind works.
+Well, I think we can draw the inference that their interest in us is physical, and I should also say emotional too, and psychological and how our minds work. They are not not interested in our technology. They don't care about our computers and our weaponry and so forth. They are interested in human beings' physical properties, their DNA, their particular genetic makeup, and they're interested in the way our minds work and our emotions operate, and so forth. This is one reason why, very often, abductees during an abduction, after the physical parts take place, the abductee is shown imagery, virtual imagery, so to speak, as if they're trying to check what our reactions are emotionally to various things that they can present to us. They seem extremely interested in the way the human mind works.
 
 [01:21:34] Art Bell:  
 What kind of things are they shown typically?
@@ -695,7 +695,7 @@ Well, what people see both on a screen-like device or within their own sort of m
 Yes,
 
 [01:21:45] David Jacobs:  
-Are are sometimes scenes of devastation and destruction. Sometimes scenes of armies fighting, bodies littering the the ground and so forth. Sometimes they're seen, they're they're shown scenes of average everyday life. Sometimes they're shown scenes of verdant, beautiful wilderness areas. There's a variety of things that that people see. Most people are more impressed, of course, by the by the violent scenes.
+Are sometimes scenes of devastation and destruction. Sometimes scenes of armies fighting, bodies littering the ground and so forth. Sometimes they're seen, they're shown scenes of average everyday life. Sometimes they're shown scenes of verdant, beautiful wilderness areas. There's a variety of things that people see. Most people are more impressed, of course, by the violent scenes.
 
 [01:22:11] Budd Hopkins:  
 I one of the interesting cases. I was a man who was after he was examined and the physical procedures take place. He was allowed to walk in the craft independently, which is very very rare, but does happen. And he was in some area which was quite dark, and he looked down at the floor. He saw something on the floor, and there was a apparently dead or dying alien on the floor. And he looked down at it. He could see its face, and he felt this wave of sympathy for it, as a human might for any kind of a dying fellow creature of any sort.
@@ -707,10 +707,10 @@ Yes,
 And he was studying this. He realized, off to one side, there was there were three aliens standing, staring at him, observing him intently, as if they were reading his emotions, and as if what he was seeing was actually something was being staged.
 
 [01:23:03] Art Bell:  
-As if they wanted to understand how we would react to the the prospect of death.
+As if they wanted to understand how we would react to the prospect of death.
 
 [01:23:09] Budd Hopkins:  
-Exactly, and and their deaths say at this point, it's almost like a projective test where they elicit emotions from humans.
+Exactly, and their deaths say at this point, it's almost like a projective test where they elicit emotions from humans.
 
 [01:23:18] Art Bell:  
 Oh, that's fascinating.
@@ -722,13 +722,13 @@ And they seem fascinated in the way our minds work. We have Dave and I have had 
 Well, I'm going to be pushing you to the edge of what you're able to comment on. But then again, the same question. Then, then what is the inference we can draw from that? They want to know what our emotions are about something like death. Why? What? What? Toward? what ultimate end?
 
 [01:24:02] David Jacobs:  
-Well, I tend to look at look at this just a little differently, and and I think that Budd is right. But but I think that that that it's more of a neurological checking, and at least now, and I'm just guessing here, of course. But I think that that this is more of a neurological conditioning for future activity.
+Well, I tend to look at this just a little differently, and I think that Budd is right. But I think that it's more of a neurological checking, and at least now, and I'm just guessing here, of course. But I think that this is more of a neurological conditioning for future activity.
 
 [01:24:27] Budd Hopkins:  
-Well, one one of the things that's interesting on this that I've written about in in Sight Unseen are situations where they seem to be wanting to learn from us what our emotions and feelings are, so that their hybrid beings, these hybrids, know how to behave and perform when they're on Earth.
+Well, one of the things that's interesting on this that I've written about in Sight Unseen are situations where they seem to be wanting to learn from us what our emotions and feelings are, so that their hybrid beings, these hybrids, know how to behave and perform when they're on Earth.
 
 [01:24:50] Art Bell:  
-Ha ha ha! All right, yes, got that. All right, listen, Budd. We're coming to the end of an hour here, Budd. Okay. Your your call. If you want to stick around, we're happy to have you.
+Ha ha ha! All right, yes, got that. All right, listen, Budd. We're coming to the end of an hour here, Budd. Okay. Your call. If you want to stick around, we're happy to have you.
 
 [01:25:00] Budd Hopkins:  
 Well, no, I I think I think that I contributed what I have to contribute, and I really appreciate for the chance to have done it too.
@@ -785,7 +785,7 @@ Yes, yes, yes. Yet I'm extremely confident of the data.
 Highly embarrassed. Why embarrassed? I mean, there's plenty of people that are out on just as narrow a limb on the other side. You know, saying they're here to help us. They're going to save us from some ecological disaster. They're friendly. They're warm and fuzzy. All the rest of it. There's plenty of people out on that limb. So why be embarrassed to be out on this one?
 
 [01:29:23] David Jacobs:  
-Right, and and it's you know that's why I'm writing this book that I've been doing now. At least I've been threatening to do it, but I'm about halfway through it now, which is about methodology. All this boils down to is is is learning how to how to learn about the subject. One of the things we've discovered is that when people remember what happened to them straight out,
+Right, and it's you know that's why I'm writing this book that I've been doing now. At least I've been threatening to do it, but I'm about halfway through it now, which is about methodology. All this boils down to is learning how to learn about the subject. One of the things we've discovered is that when people remember what happened to them straight out,
 
 [01:29:44] Art Bell:  
 Yes,
@@ -809,7 +809,7 @@ That is correct.
 You mean as corrected later by hypnosis or what?
 
 [01:29:56] David Jacobs:  
-Right. What we find is that is that because this is a clandestine phenomenon, and because it's people's memories are blocked neurologically. Obviously, there's no other way to do it. What what when they remember something straight out, they remember bits and pieces of things, and sometimes even those bits and pieces are distorted, and they put them together into a seamless narrative, and it becomes a concrete memory to them, and they stake their life on it. I mean, I've I've had people tell me, absolutely, with with fist in palm, this is what happened to me. I remember it like it was yesterday, and this happened. This happened. This happened. This happened, and then we'll investigate this case, you know, this situation, the the memory in hypnosis, and and they begin to realize it didn't happen that way, and they'll say, you know, I think I was I was wrong about this. This is not what I'm remembering. What I'm remembering now is is something else, which actually suddenly becomes more logical, and they can see the pieces that they had remembered and how it fits into a more complex.
+Right. What we find is that is that because this is a clandestine phenomenon, and because it's people's memories are blocked neurologically. Obviously, there's no other way to do it. What what when they remember something straight out, they remember bits and pieces of things, and sometimes even those bits and pieces are distorted, and they put them together into a seamless narrative, and it becomes a concrete memory to them, and they stake their life on it. I mean, I've had people tell me, absolutely, with fist in palm, this is what happened to me. I remember it like it was yesterday, and this happened. This happened. This happened. This happened, and then we'll investigate this case, you know, this situation, the memory in hypnosis, and and they begin to realize it didn't happen that way, and they'll say, you know, I think I was I was wrong about this. This is not what I'm remembering. What I'm remembering now is is something else, which actually suddenly becomes more logical, and they can see the pieces that they had remembered and how it fits into a more complex.
 
 [01:31:05] Art Bell:  
 Does it suddenly become darker when you do hypnosis? Do you find?
