@@ -305,16 +305,16 @@ God, that's incredible.
 [00:18:20] Preston Nichols:  
 You know, wanted to program somebody to be an assassin.
 
-[00:18:20] Art Bell:  
+Art Bell:  
 Yeah, I was just about to say, the latest incident occurred yesterday, and I'm not saying that the two are tied together. I'm not going to say that, but there was an incident in Florida, just like so many that we've had, a long chain of them, Preston, in which individuals, for almost unknowable reasons, get a gun and start shooting people.
 
-[00:18:21] Preston Nichols:  
+Preston Nichols:  
 Yeah, I know. We've been seeing this quite often. I've wondered myself if this is some sort of programming that's being activated. I'm not going to say it is. I really don't know.
 
-[00:18:22] Art Bell:  
+Art Bell:  
 Well, it's a possibility. It's something to wonder about.
 
-[00:18:22] Preston Nichols:  
+Preston Nichols:  
 Yes, that I would agree with.
 
 [00:18:22] Art Bell:  
@@ -956,22 +956,22 @@ Yeah.
 [00:50:58] Art Bell:  
 All right, you're on the air with Preston Nichols. Go ahead.
 
-[00:50:59] Caller 1:  
+Caller 1:  
 Okay, sure. Hello, Preston?
 
-[00:50:59] Preston Nichols:  
+Preston Nichols:  
 Yes. Excuse me.
 
-[00:50:59] Caller 1:  
+Caller 1:  
 You got the same cold problem I got.
 
-[00:51:00] Preston Nichols:  
+Preston Nichols:  
 Yeah, I know. It's just the late nighttime and the early spring atmosphere.
 
-[00:51:00] Caller 1:  
+Caller 1:  
 Okay. Terrible, isn't it?
 
-[00:51:01] Preston Nichols:  
+Preston Nichols:  
 Yes, it is. Pollen is terrible.
 
 [00:51:01] Caller 1:  
@@ -1645,10 +1645,10 @@ It's actually a virtual state signal.
 [01:15:20] Art Bell:  
 It's what?
 
-[01:15:20] Preston Nichols:  
+Preston Nichols:  
 It's what we call a quantum wave. It does not fully exist in our reality. It exists in the reality that the imaginary solutions in our mathematics, you know, the sine functions, represent.
 
-[01:15:23] Art Bell:  
+Art Bell:  
 You're starting to lose me, Preston. I don't reduce that so I can understand it.
 
 [01:15:24] Preston Nichols:  
