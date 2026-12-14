@@ -2051,7 +2051,7 @@ It'll be necessary.
 I understand, and I appreciate the input. So there's a fellow who says that's exactly what they're planning. Obviously, someone signed on to this NERC plan.
 
 [01:56:22] Stuart H. Rodman:  
-Yes, and people that want to know more about the NERC plan can reach NERC on the web at `www.nerc.Com`, or they can go to my website and there is a link.
+Yes, and people that want to know more about the NERC plan can reach NERC on the web at `www.nerc.com`, or they can go to my website and there is a link.
 
 [01:56:38] Art Bell:  
 There's a link there.

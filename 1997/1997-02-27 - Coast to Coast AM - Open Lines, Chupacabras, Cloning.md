@@ -2888,7 +2888,7 @@ If you close your eyes, you can see the scaly back on it. You can see it beginni
 Okay, thanks.
 
 [02:40:34] Art Bell:  
-Thank you very much for the call. By the way, I'm in my own. I'm on my own website right now, and I'm in one of. I'm in something called the Sneaker Chat Room. Anybody wants to come in? The Sneaker Chat Room. It's on my website. www.Artbell.Com. First time I've ever been in this particular chat room, the Sneaker Chat Room. First time caller line, you're on the air.
+Thank you very much for the call. By the way, I'm in my own. I'm on my own website right now, and I'm in one of. I'm in something called the Sneaker Chat Room. Anybody wants to come in? The Sneaker Chat Room. It's on my website. www.artbell.com. First time I've ever been in this particular chat room, the Sneaker Chat Room. First time caller line, you're on the air.
 
 [02:41:06] Caller 65 (Craig):  
 Hi. Hello, Art.

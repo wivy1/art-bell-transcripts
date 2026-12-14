@@ -2357,7 +2357,7 @@ Well, I would recommend first off, of course, they can go to our website and fin
 Yeah, please.
 
 [02:38:05] Seth Shostak:  
-First off, the the website is www.SETI.Org. Couldn't be simpler. If you type SETI.Org into your browser, you'll come to our website.
+First off, the the website is www.seti.org. Couldn't be simpler. If you type seti.org into your browser, you'll come to our website.
 
 [02:38:16] Art Bell:  
 Got you.

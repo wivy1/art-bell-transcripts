@@ -3122,7 +3122,7 @@ Well, when you get them written down, could you do that?
 Sure.
 
 [02:04:00] Art Bell:  
-All right, because right now we've got to go. This this of course is dedicated to those who are sick of the water and the rain in the northwest. Listen, I'm in my own chat room up on the web page. It's the general topics or daily topics chat room. So if you're on the web, come on up www.Artbell.Com. We'll
+All right, because right now we've got to go. This this of course is dedicated to those who are sick of the water and the rain in the northwest. Listen, I'm in my own chat room up on the web page. It's the general topics or daily topics chat room. So if you're on the web, come on up www.artbell.com. We'll
 
 [02:04:20] Art Bell:  
 See you in there.
