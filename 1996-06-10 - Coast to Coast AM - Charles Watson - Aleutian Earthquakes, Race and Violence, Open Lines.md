@@ -2570,7 +2570,13 @@ Oh yes. I don't know. No doubt, eventually.
 Okay.
 
 [02:17:07] Art Bell:  
-All right. I love your show. Okay. Thank you. West of the Rockies. You're on the air.
+All right.
+
+[02:17:08] Caller 30:  
+I love your show.
+
+[02:17:09] Art Bell:  
+Okay. Thank you. West of the Rockies. You're on the air.
 
 [02:17:12] Caller 31 (Steve):  
 Hi, Art. This is Steve in Boise.

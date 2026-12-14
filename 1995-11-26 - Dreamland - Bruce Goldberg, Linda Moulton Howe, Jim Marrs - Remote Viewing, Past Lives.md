@@ -1273,8 +1273,22 @@ Our first-time caller line, you're on the air with Doctor Goldberg. Hi. Hello. H
 [01:44:28] Art Bell:  
 And
 
-[01:44:28] Caller 11:  
-State where you are and your Social Security number, two, nine. That's right. So where are you calling from? I'm calling from Minneapolis, Minnesota. Okay, good. Doctor, first of all, I'll let you know that I'm in art. I'm enjoying this show tonight. It's incredible, and I want to ask the doctor if you could describe the process as quickly as you could of what goes on between you and the patient.
+State where you are and your Social Security number,
+
+[01:44:32] Caller 11:  
+two, nine. That's right.
+
+[01:44:33] Art Bell:  
+So where are you calling from?
+
+[01:44:36] Caller 11:  
+I'm calling from Minneapolis, Minnesota.
+
+[01:44:38] Art Bell:  
+Okay, good.
+
+[01:44:39] Caller 11:  
+Doctor, first of all, I'll let you know that I'm in art. I'm enjoying this show tonight. It's incredible, and I want to ask the doctor if you could describe the process as quickly as you could of what goes on between you and the patient.
 
 [01:44:52] Bruce Goldberg:  
 Sure.

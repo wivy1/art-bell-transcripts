@@ -664,7 +664,13 @@ Okay. All
 Right, sir. Well, thank you, and have a good evening.
 
 [00:31:56] Art Bell:  
-You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please. Sure. It's always number one. Where are you calling from? How you doing? I'm calling from Cape Cod. Our Cape Cod. All right. Nice to hear from you. well, actually, good to hear from you since you called.
+You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please. Sure. It's always number one. Where are you calling from? How you doing?
+
+[00:32:27] Caller 5:  
+I'm calling from Cape Cod.
+
+[00:32:30] Art Bell:  
+Our Cape Cod. All right. Nice to hear from you. well, actually, good to hear from you since you called.
 
 [00:32:35] Caller 5:  
 Great. Actually, just wanted to comment on the wildfires happening right now.

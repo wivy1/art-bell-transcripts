@@ -1497,8 +1497,11 @@ Hello.
 [02:14:28] Art Bell:  
 Yes,
 
-[02:14:29] Caller 28 (Dorothy):  
-You're on the air. Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
+[02:14:29] Art Bell:  
+You're on the air.
+
+[02:14:30] Caller 28 (Dorothy):  
+Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
 
 [02:15:15] Art Bell:  
 Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please. Turn your. Hi there. Hi. Hang on, let me

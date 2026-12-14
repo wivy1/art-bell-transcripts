@@ -870,7 +870,13 @@ We
 Inhabit these two realities at once.
 
 [01:18:19] Art Bell:  
-All right, hold it right there for a moment. We'll be right back to you. For several months now, we we have been literally preaching to you, Doctor O'Leary. Back to the phone lines for a second. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air with Doctor O'Leary. Hello. Yes, I'm calling from San Diego. San Diego, yes, sir.
+All right, hold it right there for a moment. We'll be right back to you. For several months now, we we have been literally preaching to you, Doctor O'Leary. Back to the phone lines for a second. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
+
+[01:18:37] Caller 7:  
+Yes, I'm calling from San Diego.
+
+[01:18:39] Art Bell:  
+San Diego, yes, sir.
 
 [01:18:41] Caller 7:  
 Yes. Can you expand on the themes of what Neil Armstrong spoke about it a few years back about the universe, and can you tell us about the new comet?
