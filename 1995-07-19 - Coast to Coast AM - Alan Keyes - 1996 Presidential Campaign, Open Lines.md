@@ -493,61 +493,61 @@ Art, have seen the alien photos and caught the interview with the gentleman who 
 
 There is more news, but I guess I better get started on the on the phone lines. Oh, well. God, there's Waco. I need to comment on Waco. We'll get it in. Let me open the phone lines. There's more. Actually, more than Waco. I, I - it's getting to the point where the amount of research I do. Maybe I need to cut down. It seems like I come in, you know, prepared to do about two shows. Wild card line. You're on the air. Hello.
 
-[01:00:58] Caller 1:  
+[01:00:58] Caller 1 (Midiana):  
 Hi. I got through. This is Midiana from Portland.
 
 [01:01:01] Art Bell:  
 Portland.
 
-[01:01:02] Caller 1:  
+[01:01:02] Caller 1 (Midiana):  
 Hi. I hope you got my condolence card on Ghost. I was walking through my bookstore and I saw this beautiful Arizona landscape, and I thought, "Art has to have this." So I trust you and your wife enjoyed it.
 
 [01:01:14] Art Bell:  
 Thank you.
 
-[01:01:14] Caller 1:  
+[01:01:14] Caller 1 (Midiana):  
 Also, I - in one of my letters, I suggested you go see Braveheart, and I hope you did.
 
 [01:01:19] Art Bell:  
 Oh, I have a copy of it, dear.
 
-[01:01:20] Caller 1:  
+[01:01:20] Caller 1 (Midiana):  
 Oh, great! Terrific. Odds and ends tonight. I won't talk about Bosnia because it's just too hard. But on the guest that you interviewed earlier in your program -
 
 [01:01:30] Art Bell:  
 Yes, the Ambassador Keyes.
 
-[01:01:31] Caller 1:  
+[01:01:31] Caller 1 (Midiana):  
 Right. On the drug question, he was absolutely right in terms of you need to deal with demand because supply is always going to find a way. So if you don't deal with demand, it doesn't matter how many fields in Colombia you bomb because it'll always come up.
 
 [01:01:45] Art Bell:  
 Yeah, that, that probably still should not stop you from pursuing both avenues.
 
-[01:01:49] Caller 1:  
+[01:01:49] Caller 1 (Midiana):  
 Well, that's true, you know. But you know, if you if you deal with demand, and supply will dry up economically. Newsweek did have a story about gangs in the military. It's true. Oh yeah,
 
 [01:01:59] Art Bell:  
 I know. I read it.
 
-[01:02:01] Caller 1:  
+[01:02:01] Caller 1 (Midiana):  
 It was, it was really weird. I'm looking for - if I, if I dialed everything correctly, I signed up for your newsletter. I'm looking forward to the Roswell photos.
 
 [01:02:09] Art Bell:  
 Oh, they're unbelievable. Yeah, someone called in the other night and said, you know, there was some flack about why were they all female?
 
-[01:02:16] Caller 1:  
+[01:02:16] Caller 1 (Midiana):  
 Well, even our own Air Force - I realize this is Earth - but they, they did studies on, you know, women would be better pilots because of coordination or something.
 
 [01:02:24] Art Bell:  
 So why would we even assume that their sexual organs, whatever they might have or might not have? In fact, how do we even know they have them?
 
-[01:02:31] Caller 1:  
+[01:02:31] Caller 1 (Midiana):  
 Right. Really.
 
 [01:02:32] Art Bell:  
 Well,
 
-[01:02:32] Caller 1:  
+[01:02:32] Caller 1 (Midiana):  
 Someone called in and said, you know, that.
 
 [01:02:33] Art Bell:  
