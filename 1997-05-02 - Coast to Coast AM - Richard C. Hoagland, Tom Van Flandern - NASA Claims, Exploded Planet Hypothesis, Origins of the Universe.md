@@ -814,7 +814,7 @@ Came in from the cold.
 [01:16:28] Art Bell:  
 All right. Doctor and Richard, I I want to talk for a second about. Actually, I want to cover Europa and Cydonia. Wait a wait a second, Richard. I want to tell my audience that your website and now also Doctor Van Flandern's website is available through my website. 
 
-So folks, when you go up there, you can link over to either one of these gentlemen's websites immediately. That's `www.artbel.com`, and we just got Doctor Van Flandern's website up. We just got the link up. Richard, that
+So folks, when you go up there, you can link over to either one of these gentlemen's websites immediately. That's `www.artbell.com`, and we just got Doctor Van Flandern's website up. We just got the link up. Richard, that
 
 [01:17:00] Richard C. Hoagland:  
 Must be Scotty Rowland's work.

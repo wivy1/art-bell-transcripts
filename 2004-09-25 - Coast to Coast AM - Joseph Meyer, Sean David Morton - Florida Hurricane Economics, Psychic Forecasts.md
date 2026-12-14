@@ -1195,7 +1195,7 @@ Talk about the draft. We'll talk about Iran. We'll talk about Syria. We'll talk 
 The draft. I want to talk about the draft. I want to talk about a change in mission in Iraq. Also, a change in mission. What do you suppose that might be? Saving the Iraqi people, finding those weapons of mass destruction we haven't been able to find yet. Let's see. It's two a.m.
 
 [01:26:10] Ross Mitchell:  
-The official website of Coast to Coast AM is www. Coast `www.coasttocostam.com`. Log on now.
+The official website of Coast to Coast AM is www. Coast `www.coasttocoastam.com`. Log on now.
 
 [01:26:18] Art Bell:  
 What are we gonna do? Say all of a sudden admit it's all about oil.
