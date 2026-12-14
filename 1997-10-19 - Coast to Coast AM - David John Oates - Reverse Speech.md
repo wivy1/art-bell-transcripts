@@ -425,7 +425,7 @@ Right, okay.
 Much better. All right, David. Give everybody a little idea of what reverse speech is, because there are always new listeners, and they're sitting there saying, "What reverse? What? What's this all about?"
 
 [00:15:32] David John Oates:  
-Right, I totally understand where they're coming from. Well, essentially, my theory is that the process of spoken communication is twofold, as the human brain is constructing the sounds of speech is putting those sounds together in such a way that we are delivering two messages at the same time. One is forwards from the conscious mind, and one is in reverse from the unconscious. I maintain this is a natural function of language. All lovers are receiving the reversals of everyone else every time that we speak. It's an unconscious form of communication. Now, the way we study this is by quite literally recording human speech and running that speech backwards. And once every ten or fifteen seconds, embedded amongst the sounds of the backwards gibberish, you can hear these very clear and precise English phrases that my research shows is what the person is thinking and feeling at the time of speaking, and this has been a 14 year research project of mine. It is all I have done for the last 14 years, and I really only went public with this last year for the first time in a major way. And I think your program was one of the very first programs I ever went on with this. And because since that time we've had quite a few adventures. The most significant of which is our house burning down. Our home and offices were burnt to the ground six months ago. I think by someone who was being very threatened by this technology, which is literally has the power of accessing the totality of human thought. Whatever you are thinking and feeling at the time of speaking is embedded backwards into the sounds of your speech.
+Right, I totally understand where they're coming from. Well, essentially, my theory is that the process of spoken communication is twofold, as the human brain is constructing the sounds of speech is putting those sounds together in such a way that we are delivering two messages at the same time. One is forwards from the conscious mind, and one is in reverse from the unconscious. I maintain this is a natural function of language. All of us are receiving the reversals of everyone else every time that we speak. It's an unconscious form of communication. Now, the way we study this is by quite literally recording human speech and running that speech backwards. And once every ten or fifteen seconds, embedded amongst the sounds of the backwards gibberish, you can hear these very clear and precise English phrases that my research shows is what the person is thinking and feeling at the time of speaking, and this has been a 14 year research project of mine. It is all I have done for the last 14 years, and I really only went public with this last year for the first time in a major way. And I think your program was one of the very first programs I ever went on with this. And because since that time we've had quite a few adventures. The most significant of which is our house burning down. Our home and offices were burnt to the ground six months ago. I think by someone who was being very threatened by this technology, which is literally has the power of accessing the totality of human thought. Whatever you are thinking and feeling at the time of speaking is embedded backwards into the sounds of your speech.
 
 [00:17:26] Art Bell:  
 All right, I have a question.
@@ -787,7 +787,7 @@ Okay. So here we have Brother Theron when he first came under your program.
 I am Brother Theron Ali. I am a member of the Nation of Islam.
 
 [00:33:53] David John Oates:  
-Okay, speaking with fairly with some confidence for us, but in reverse he says, "I'll sit in shame."
+Okay, speaking with fairly with some confidence forward, but in reverse he says, "I'll sit in shame."
 
 [00:33:59] Brother Theron (recording):  
 I'll sit in shame. I'll sit in shame. I'll sit in shame.
@@ -970,7 +970,7 @@ All right. We actually we should do a couple of them.
 Yeah, please go right ahead. By all means, I presume from time to time people send you their own.
 
 [00:41:31] David John Oates:  
-Oh yeah, we get quite a few sent to actually. I get many reversals sent to me, and we're gonna pull up a couple of these kids now. Yeah, and you've got to realize while I'm pulling this up that reverse speech as a science is still in its very early stages. It's like the crystal radio set is the closest comparison I can get to it, and I'm sure 20 years from now I'm going to look back at what we've done in this current time, and laugh at the complexity and the labour that we went through. And okay, the first kid I'm going to play actually has a very simple metaphor that may introduce you to this whole concept. And this is a chart I was over the. This is me speaking, and I was over the parents' house talking, and you can hear the kids singing in the background.
+Oh yeah, we get quite a few sent to actually. I get many reversals sent to me, and we're gonna pull up a couple of these kids now. Yeah, and you've got to realize while I'm pulling this up that reverse speech as a science is still in its very early stages. It's like the crystal radio set is the closest comparison I can get to it, and I'm sure 20 years from now I'm going to look back at what we've done in this current time, and laugh at the complexity and the labour that we went through. And okay, the first kid I'm going to play actually has a very simple metaphor that may introduce you to this whole concept. And this is a child. I was over the. This is me speaking, and I was over the parents' house talking, and you can hear the kids singing in the background.
 
 [00:42:30] Art Bell:  
 Okay,
@@ -1203,7 +1203,7 @@ And you are next up on the left, and you're talking about how Las Vegas has chan
 Well, not, but things changed. You know, we Las Vegas became a sort of a combination gambling, gaming town, Disneyland. Politics changed, sheriffs changed, things changed. Now there's gangs.
 
 [00:55:36] David John Oates:  
-Now there's gangs. Yep. And we did this reversal in class, and everyone burst out laughing. It's a fairly long reversal, so you have to listen to it. It's got a slight metaphoric contact, but the reverse is saying, "Then aliens at night, you're making ill maidens share the muck." And ill maidens referring, I guess, to the prostitution business in Las Vegas.
+Now there's gangs. Yep. And we did this reversal in class, and everyone burst out laughing. It's a fairly long reversal, so you have to listen to it. It's got a slight metaphoric context, but the reverse is saying, "Then aliens at night, you're making ill maidens share the muck." And ill maidens referring, I guess, to the prostitution business in Las Vegas.
 
 [00:56:01] Art Bell:  
 Then aliens at night, you're making ill maidens share the muck.
