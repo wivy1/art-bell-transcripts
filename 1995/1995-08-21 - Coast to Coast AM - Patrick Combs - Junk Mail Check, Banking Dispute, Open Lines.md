@@ -21,9 +21,9 @@ Iraq. We believe, of course, Saddam is, we say, preparing to make military moves
 
 They're going after Franklin D. Roosevelt. As you know, Roosevelt is widely seen in profile with the long cigarette holder in his mouth. Well, don't you know? In today's atmosphere, that's going to be a problem. And so they want to remove the cigarette holder from Franklin Roosevelt's a mouth. Should it be removed? Should history be rewritten, revised? I guess that's the way it is these days. If something becomes politically incorrect, you simply erase it so it never happened.
 
-O.J. Simpson, the subject of Brinkley on Sunday, the Fuhrman tapes, central, of course, racist, violent, chilling, even frightening. Johnnie Cochran accused the media of literally being racist because he says it favors the two white victims. F. Lee Bailey was on Brinkley, and I thought he was quite good. And you recall the line, the famous line, F. Lee Bailey, quote, " You say on your oath, Detective Fuhrman, that you have not spoken of black people as the N word in the last ten years." End quote. Well, of course, he claims he didn't know about the tapes when he asked the question. That's hard to believe, but some of the stuff supposedly on the tapes is really, really bad. Now, there's a late problem with the tapes, and I'm not exactly clear on what the story is. Now, I've heard that the most important tape, the first one, has been erased. But then there was somebody on CNN midday who said, " Oh no!" While that tape was erased, the original was not, and we've still got that. Meanwhile, Judge Ito ruled that the whole brief filed to allow the tapes in was incoherent, that he couldn't understand it, and he kicked it back to them. And they're having to rewrite. By the way, the kind of a side note here: the L.A. City Council just paid $100,000 to a plaintiff for a judgment against guess who, Mark Fuhrman, for guess what? You got it, excessive force. By the way, Bailey says if O.J. goes on the stand, it's going to add about a month to the case. Otherwise, look for two or three more weeks of the case. I would say now.
+O.J. Simpson, the subject of Brinkley on Sunday, the Fuhrman tapes, central, of course, racist, violent, chilling, even frightening. Johnnie Cochran accused the media of literally being racist because he says it favors the two white victims. F. Lee Bailey was on Brinkley, and I thought he was quite good. And you recall the line, the famous line, F. Lee Bailey, quote, "You say on your oath, Detective Fuhrman, that you have not spoken of black people as the N word in the last ten years." End quote. Well, of course, he claims he didn't know about the tapes when he asked the question. That's hard to believe, but some of the stuff supposedly on the tapes is really, really bad. Now, there's a late problem with the tapes, and I'm not exactly clear on what the story is. Now, I've heard that the most important tape, the first one, has been erased. But then there was somebody on CNN midday who said, "Oh no!" While that tape was erased, the original was not, and we've still got that. Meanwhile, Judge Ito ruled that the whole brief filed to allow the tapes in was incoherent, that he couldn't understand it, and he kicked it back to them. And they're having to rewrite. By the way, the kind of a side note here: the L.A. City Council just paid $100,000 to a plaintiff for a judgment against guess who, Mark Fuhrman, for guess what? You got it, excessive force. By the way, Bailey says if O.J. goes on the stand, it's going to add about a month to the case. Otherwise, look for two or three more weeks of the case. I would say now.
 
-Got this one over the internet. Hi Art, my name is Randy and I omit the last name. I'm a police officer in the Seattle area, and have been for 15 years. In December, I resigned because of the very things that you've been talking about on your show these past few days. I could go on forever about the problems in Le today, but the essence is this: cops are just people. People who get very little respect anymore are not paid enough, are subject to the corrupt political system, people who are not at all the cream of the crop. They're not usually very well educated. They're usually underachievers, and they have their own self-esteem issues. What I'm saying is there are good ones, bad ones, like everyone else. Just like any other group, we cannot be lumped into any one category. Trust me, the world is not going to come to an end because of a few dirty cops. There have always been a few dirty cops. No, I'm not blase about this. Remember, I quit to get away from it. I spent years trying to fix things and be a good cop. Guess what? No one wanted a good cop. people who do not want to know what the problems are or how to fix them, they just want to pretend they do not exist. You know that's interesting. The second part of his facts appears to, in effect, contradict the first part. In other words, in the beginning he says, " Well, there's only a few good cops." Then he goes on to say, " But I quit because I was one of those few, or a few bad cops, and I quit because I was one of the few." And there are a lot of bad ones, so I don't know what to make out of that.
+Got this one over the internet. Hi Art, my name is Randy and I omit the last name. I'm a police officer in the Seattle area, and have been for 15 years. In December, I resigned because of the very things that you've been talking about on your show these past few days. I could go on forever about the problems in Le today, but the essence is this: cops are just people. People who get very little respect anymore are not paid enough, are subject to the corrupt political system, people who are not at all the cream of the crop. They're not usually very well educated. They're usually underachievers, and they have their own self-esteem issues. What I'm saying is there are good ones, bad ones, like everyone else. Just like any other group, we cannot be lumped into any one category. Trust me, the world is not going to come to an end because of a few dirty cops. There have always been a few dirty cops. No, I'm not blase about this. Remember, I quit to get away from it. I spent years trying to fix things and be a good cop. Guess what? No one wanted a good cop. people who do not want to know what the problems are or how to fix them, they just want to pretend they do not exist. You know that's interesting. The second part of his facts appears to, in effect, contradict the first part. In other words, in the beginning he says, "Well, there's only a few good cops." Then he goes on to say, "But I quit because I was one of those few, or a few bad cops, and I quit because I was one of the few." And there are a lot of bad ones, so I don't know what to make out of that.
 
 Nuclear proliferation-that's a hard word. Proliferation. Senator Lugar on the weekend holding hearings this week said a couple of things that you ought to think about. He said, quote, the gravest threat to the U.S. is the proliferation of nuclear weapons. Okay, a lot of people say that. But then he said, of the Russians that highly enriched uranium is now coming out of Russian labs. The market is there, there are willing buyers. And then he said this, quote, terrorists will use this material, and square miles of American cities will be vaporized. End quote. Now that's pretty rough. That's Senator Lugar over the weekend. Terrorists will use this material, and square miles of American cities are going to be vaporized. What do you think about that? What's to think? Hope it's somebody else's city, I guess, huh? Nothing much you can do about it. The genie is way, and for a long time now, out of the bottle.
 
@@ -39,7 +39,7 @@ Interesting fact about the Citadel in South Carolina: 40 of all the CEOs, heads 
 
 Now to the story of Patrick Combs. This was reported by NBC last night, and I was so amazed that I called Patrick Combs on the phone, got his machine, and you never know. We may hear from Patrick tonight or tomorrow. But here is Patrick's story. You know the junk mail. If you've been living in a place long enough, you begin to get a lot of junk mail. I get it. Most of us get it, you know the kind where you see a check with your name. Usually it shows through a little clear spot in the envelope, and you can just see a check in there, and you go yes. But it's one of those offers, you know, and inside the check says, this could be yours. This could be your check, only in little tiny print somewhere it says non negotiable. It's a big come on. You've all seen them. Well, Patrick Combs of San Francisco thought what the hell, so he took the check just for the fun of it. He says like depositing Monopoly money, he says, and deposited the check in his checking account. Now, bear in mind, he did not sign it. He did not endorse it. He just put it in the deposit envelope, and put it in the First Interstate ATM there in San Francisco. Well, guess what? They honored the check.
 
-He was sure some teller would look at this and laugh. The teller looked at it and put $95,093.35 in his account. He freaked out. He called the bank, but the bank, over a period of several days, apparently insisted that it was in his account, his money. So, in frustration, he drew the money out of the bank And got a cashier's check for $95,000 in change, and put it in a safety deposit box. Then a couple of days later, the bank realized what they had done and went, " Oops!" And they came to him and demanded it back. Well, he's he has not given it back yet. Now he says he might give it back. All he wants is the bank president to call him up and say, " Let's go to go to lunch." Not a big demand, I suppose. Thus far, no comment from First Interstate. Now, I'm not an attorney, but I wonder what an attorney would say. Now, he didn't sign the check. It's the bank's mistake. I suppose legally he's got to give it back. The more I think about it, no way he could keep it, is there? Or could he? Is it the bank's error legally? I I I would I would tend to say he's probably got to give it back, and I would also tend to say that he deserves having lunch with the president of the bank up there at First Interstate. They're a good bank. They're my bank. I wonder how many other people now will try this. I wonder what happened to the teller who put ninety-some odd thousand dollars in somebody's account without looking at the check very carefully, without seeing an endorsement on the back. Why? What a mess, huh?
+He was sure some teller would look at this and laugh. The teller looked at it and put $95,093.35 in his account. He freaked out. He called the bank, but the bank, over a period of several days, apparently insisted that it was in his account, his money. So, in frustration, he drew the money out of the bank And got a cashier's check for $95,000 in change, and put it in a safety deposit box. Then a couple of days later, the bank realized what they had done and went, "Oops!" And they came to him and demanded it back. Well, he's he has not given it back yet. Now he says he might give it back. All he wants is the bank president to call him up and say, "Let's go to go to lunch." Not a big demand, I suppose. Thus far, no comment from First Interstate. Now, I'm not an attorney, but I wonder what an attorney would say. Now, he didn't sign the check. It's the bank's mistake. I suppose legally he's got to give it back. The more I think about it, no way he could keep it, is there? Or could he? Is it the bank's error legally? I I I would I would tend to say he's probably got to give it back, and I would also tend to say that he deserves having lunch with the president of the bank up there at First Interstate. They're a good bank. They're my bank. I wonder how many other people now will try this. I wonder what happened to the teller who put ninety-some odd thousand dollars in somebody's account without looking at the check very carefully, without seeing an endorsement on the back. Why? What a mess, huh?
 
 Anybody catch the Tyson McNeely fight? Not me. 89 seconds it lasted, shorter than the national anthem that preceded it. McNeely gets $500,000, Tyson twenty-five million. The people seem to be very angry. I wonder if this kind of thing will end boxing altogether. All right. Well, there you are. I've got a call in to Patrick Combs, the guy who put the check in the bank, and if we hear from him, we will put him on the air. That would be, I think, fun. In the meantime, here we go. West of the Rockies, you're number one on the air. Hi.
 
@@ -258,7 +258,7 @@ I'm Art Bell. This is live overnight talk radio, and as so many times is the cas
 
 Didn't sign it. Now it's very important, I think. went to a First Interstate ATM. There, my I like First Interstate. Have always been good to me, and I use their ATM here in town. That is our bank, in fact. Well, guess what? First Interstate took the check, $95,093.35, and put it in Patrick's account. Now Patrick said it was like putting Monopoly money in the bank. He thought it'd be funny. I guess he called them though after he figured out the money was in his account and insisted that it be removed. I think. Anyway, they left it in the account. They insisted it was his. It was good. Finally, in frustration, He withdrew the money out, took the money out of the account, and got a cashier's check for $95,000, and put it in a safe deposit box. I wonder if it was at the same bank. Well, we're about to find out.
 
-Anyway, finally, some days later, the bank went, " Oops," and went to get the money back from from Patrick. As of yet, I don't think he's given it back. As a matter of fact, Patrick is out of town. We found him in Kansas City, Missouri. We've got him on the phone. What does Patrick want? Well, the NBC story said he'd just like to have, say, lunch with the bank president. So far, no comment from First Interstate Bank. And I was asking, should the bank get get their money back? I'm not altogether sure. Let's see what Patrick thinks. From Kansas City, here is Patrick Combs. I think Patrick, are you there?
+Anyway, finally, some days later, the bank went, "Oops," and went to get the money back from from Patrick. As of yet, I don't think he's given it back. As a matter of fact, Patrick is out of town. We found him in Kansas City, Missouri. We've got him on the phone. What does Patrick want? Well, the NBC story said he'd just like to have, say, lunch with the bank president. So far, no comment from First Interstate Bank. And I was asking, should the bank get get their money back? I'm not altogether sure. Let's see what Patrick thinks. From Kansas City, here is Patrick Combs. I think Patrick, are you there?
 
 [00:47:28] Patrick Combs:  
 I am, Art. It is really, really a pleasure to be on your show.
@@ -372,7 +372,7 @@ Yes.
 Well, then, then where is the fraud?
 
 [00:51:31] Patrick Combs:  
-Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I was an absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, " Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
+Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I was an absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
 
 [00:51:59] Art Bell:  
 Sure,
@@ -381,7 +381,7 @@ Sure,
 Sure.
 
 [00:52:00] Patrick Combs:  
-And I called the best lawyer in the Bay Area who specializes in bank check fraud, and I told him my story, which is very scary to do because you're like, " What am I going to tell myself here?" And he'll take me to prison. And he laughed and he said, " You didn't commit fraud." He said, " Your bank legally lost the money."
+And I called the best lawyer in the Bay Area who specializes in bank check fraud, and I told him my story, which is very scary to do because you're like, "What am I going to tell myself here?" And he'll take me to prison. And he laughed and he said, "You didn't commit fraud." He said, "Your bank legally lost the money."
 
 [00:52:17] Art Bell:  
 Oh boy.
@@ -477,7 +477,7 @@ Okay.
 Yeah.
 
 [00:55:43] Patrick Combs:  
-Then on on May the twenty-second, it turned on May the twenty-second, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, " This is not for real."
+Then on on May the twenty-second, it turned on May the twenty-second, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, "This is not for real."
 
 [00:56:03] Art Bell:  
 At least somebody's doing their work.
@@ -513,13 +513,13 @@ No. You know, tellers. tell people. People are writing me from all over the worl
 May.
 
 [00:57:31] Patrick Combs:  
-So they can see the check for themselves, and the correspondence from the banks, and they can see the deposit slip, and everything. But tellers have written to me now, and I've written back and asked them, " How do you think this could possibly have happened?"
+So they can see the check for themselves, and the correspondence from the banks, and they can see the deposit slip, and everything. But tellers have written to me now, and I've written back and asked them, "How do you think this could possibly have happened?"
 
 [00:57:44] Unknown Speaker 3:  
 Yes.
 
 [00:57:44] Patrick Combs:  
-And their response is, " I have no idea because, because usually because what tellers talk about in their day, what's exciting to them is if they handle a big check, if they handle an item over $5,000, it's office talk."
+And their response is, "I have no idea because, because usually because what tellers talk about in their day, what's exciting to them is if they handle a big check, if they handle an item over $5,000, it's office talk."
 
 [00:58:00] Art Bell:  
 Really?
@@ -738,7 +738,7 @@ Yeah.
 But this, oh,
 
 [01:11:28] Patrick Combs:  
-They would have a better case too if I had tried to erase the words " non negotiable" in the corner of the check.
+They would have a better case too if I had tried to erase the words "non negotiable" in the corner of the check.
 
 [01:11:34] Art Bell:  
 But they were still clearly printed.
@@ -951,7 +951,7 @@ Patrick. Is somebody else calling Peter? So I'm. Patrick Combs. Patrick. I just 
 Thank you very much.
 
 [01:21:12] Caller 10:  
-I think you started off with exactly what you're saying. You started off doing this because it was something neat, and now the bank's trying to push you around. Exactly. And still, you're holding on to it, saying, " Hey, it's a principle thing. It's not." Right. You're not going to push me around. I think that's pretty neat.
+I think you started off with exactly what you're saying. You started off doing this because it was something neat, and now the bank's trying to push you around. Exactly. And still, you're holding on to it, saying, "Hey, it's a principle thing. It's not." Right. You're not going to push me around. I think that's pretty neat.
 
 [01:21:31] Patrick Combs:  
 Thank you very much. It's not, you know, I really appreciate that because it's not easy for me to stand up against this bank. I live now on a day-to-day basis, wondering if I'm going to be in court for the next two years.
@@ -1059,13 +1059,13 @@ Absolutely.
 On your honor, as a tenth of a millionaire, nearly, you would tell us this began as a prank.
 
 [01:25:12] Patrick Combs:  
-Yeah, on my honor. Yeah, on every bit of my honor, I tell you, it just began as you know a prank based on my confidence that it would hurt no one, that in no way would it take, you know, would would it ever go through or clear. I I just I walked home, saying to my laughing to myself over and over, going, you know, in this age of uncertainty, I have certainty in my life. I know that tomorrow my bank will call me and go, " Silly Mr. Combs, you put a silly, you know, not real check into the account."
+Yeah, on my honor. Yeah, on every bit of my honor, I tell you, it just began as you know a prank based on my confidence that it would hurt no one, that in no way would it take, you know, would would it ever go through or clear. I I just I walked home, saying to my laughing to myself over and over, going, you know, in this age of uncertainty, I have certainty in my life. I know that tomorrow my bank will call me and go, "Silly Mr. Combs, you put a silly, you know, not real check into the account."
 
 [01:25:40] Art Bell:  
 Yeah, very, very cute, Mr. Combs.
 
 [01:25:43] Patrick Combs:  
-Right. Now here's, but here's what my mother said to me in the airport. She's in fear. I'm going back to San Francisco, and she looks me in the eye and she says, " Patrick, I'm not going to tell you not to do things like this in the future or to stop doing this because when you stop taking risks, your life becomes boring."
+Right. Now here's, but here's what my mother said to me in the airport. She's in fear. I'm going back to San Francisco, and she looks me in the eye and she says, "Patrick, I'm not going to tell you not to do things like this in the future or to stop doing this because when you stop taking risks, your life becomes boring."
 
 [01:26:02] Art Bell:  
 Your mother told you that.
@@ -1113,11 +1113,11 @@ And I think I like it. Oh
 Yeah.
 
 [01:28:17] Art Bell:  
-A lot of new stations joining at this hour, so a brief recap. We all get junk mail. You've seen them. NBC covered this last night. You know, the envelope arrives and you look at it, and through the little window you can see what looks like a check made out to you, right? So you rip open the envelope, thinking it's a refund or something, and it's some incredible amount of money offered to you. This could be yours. It will say, " If only you are the grand prize winner." And the check, of course, always says non-negotiable on it. As did this check. The check in question. Patrick Combs of San Francisco got one of these in the amount of $95,093.35, according to NBC. We'll check that out with him in a moment. Because yes, he's our guest.
+A lot of new stations joining at this hour, so a brief recap. We all get junk mail. You've seen them. NBC covered this last night. You know, the envelope arrives and you look at it, and through the little window you can see what looks like a check made out to you, right? So you rip open the envelope, thinking it's a refund or something, and it's some incredible amount of money offered to you. This could be yours. It will say, "If only you are the grand prize winner." And the check, of course, always says non-negotiable on it. As did this check. The check in question. Patrick Combs of San Francisco got one of these in the amount of $95,093.35, according to NBC. We'll check that out with him in a moment. Because yes, he's our guest.
 
-And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, " Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
+And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, "Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
-Now NBC said, " What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalities you can muster, give us the best case once again for the new audience that this money legally may be yours.
+Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalities you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
 [01:30:56] Patrick Combs:  
 In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad, then the money legally becomes yours.
@@ -1186,7 +1186,7 @@ Well.
 So the law doesn't even conform to your own morality.
 
 [01:33:56] Art Bell:  
-There is, you know, the argument I liked best. It is that the laws are used most times for the bank's benefit, and when occasionally the law works the other way around, even though it would be a technicality, I kind of admire you for standing up and saying, " No, wait a minute, here, the law's on my side," and so then if the law is wrong, change the law.
+There is, you know, the argument I liked best. It is that the laws are used most times for the bank's benefit, and when occasionally the law works the other way around, even though it would be a technicality, I kind of admire you for standing up and saying, "No, wait a minute, here, the law's on my side," and so then if the law is wrong, change the law.
 
 [01:34:21] Patrick Combs:  
 Right.
@@ -1243,7 +1243,7 @@ I am without sounding boastful, but I am a 28-year-old self-made millionaire. I 
 All right.
 
 [01:35:48] Caller 11 (Troy):  
-I am completely repulsed by what I'm hearing. Not only the fact that you're encouraging it, but that he is actually buying into his own instant celebrity status. He is having so much fun with this, and is trying so hard to exploit this for every bit he can get. It is just repulsive to me. The only people that I think are rallying around him and are saying, " Oh, great, go for it," you know, stick it to the big guy. He's thinking that the whole world believes, you know, stick it to the big guys, and you'll always be the hero. And that's a bunch of crap. The only people that are telling him good job are the people who would steal the money anyway. So that those are not reputable people to be listened to.
+I am completely repulsed by what I'm hearing. Not only the fact that you're encouraging it, but that he is actually buying into his own instant celebrity status. He is having so much fun with this, and is trying so hard to exploit this for every bit he can get. It is just repulsive to me. The only people that I think are rallying around him and are saying, "Oh, great, go for it," you know, stick it to the big guy. He's thinking that the whole world believes, you know, stick it to the big guys, and you'll always be the hero. And that's a bunch of crap. The only people that are telling him good job are the people who would steal the money anyway. So that those are not reputable people to be listened to.
 
 [01:36:31] Art Bell:  
 All right, all right. The only thing I would say, see, see if you can deal with my argument.
@@ -1315,7 +1315,7 @@ I do 40 speaking engagements a year around the country. I'm self-employed. My fi
 I've done a few dumb things in my life as well. I'm sympathetic at that level, and I suppose that his accusation about you're going through a period of rationalization is probably to some degree accurate. I mean, it's a process of thinking about it as all this has gone on, and it's not as though the bank has contributed to it by being Mr. Nice Guy, or not has in fact contributed to a change in attitude. So, so you know, on the other hand, I do feel sorry for that poor bank teller who may not have a job.
 
 [01:40:58] Patrick Combs:  
-Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, " So you're the guy that did that?" She goes, " No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
+Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
 
 [01:41:27] Art Bell:  
 All right, Patrick. We'll try and get to the bottom line when we get back in just a moment.
@@ -2491,13 +2491,13 @@ First time, Marian from Reno.
 Yes.
 
 [02:41:52] Caller 28 (Marian):  
-And I was in total agreement the minute I heard it. I was going, " That's great," because several years ago, they messed up first Interstate messed up my account and deducted $200 from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
+And I was in total agreement the minute I heard it. I was going, "That's great," because several years ago, they messed up first Interstate messed up my account and deducted $200 from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
 
 [02:42:13] Art Bell:  
 Right.
 
 [02:42:14] Caller 28 (Marian):  
-And the teller said, " Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for $35 an hour." Really? Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
+And the teller said, "Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for $35 an hour." Really? Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
 
 [02:42:36] Art Bell:  
 It is it is poetic justice, eh?
@@ -2734,7 +2734,7 @@ And she gave me X amount of money to go to the store and buy something for. And 
 Right.
 
 [02:52:42] Caller 33:  
-And I put, this was 42 years old, so this is a long time ago. I put in a quarter. And called her and said, " Well, they don't have what you wanted." She goes, " Well, then, then try and get this other thing." And, and then, hung up the phone, and I didn't get any change. And I'll never forget that my entire life.
+And I put, this was 42 years old, so this is a long time ago. I put in a quarter. And called her and said, "Well, they don't have what you wanted." She goes, "Well, then, then try and get this other thing." And, and then, hung up the phone, and I didn't get any change. And I'll never forget that my entire life.
 
 [02:53:05] Art Bell:  
 Well, was it supposed to be a ten cent call?
