@@ -1205,79 +1205,79 @@ It's a pleasure to talk to you, first-time caller, and it's an honor to talk wit
 [01:04:38] Art Bell:  
 Thank you so very much, and take care. Yes, ham radio is even in this modern day and age of iPhones. I've got one; wouldn't be without it. But it's not the same as ham radio. I mean, you can sit down after you get your license. Yes, you have to study a little bit, but you can sit down at a table with a radio and with an antenna outside, and you can talk to people all around the world who have an interest now similar to yours. It is a very, very exciting hobby. So, I can't stress strongly enough: look into it. Really, look into it. Let's go to, I guess, Virginia. Hello.
 
-[01:05:28] Caller 13 (Plasmine):  
-Hi, Art. This is Plasmine. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans.
+[01:05:28] Caller 13 (Plasmon Polariton):  
+Hi, Art. This is Plasmon. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans.
 
 [01:05:34] Art Bell:  
 Way to go,
 
-[01:05:35] Caller 13 (Plasmine):  
+[01:05:35] Caller 13 (Plasmon Polariton):  
 Group.
 
 [01:05:36] Art Bell:  
 Way to go.
 
-[01:05:36] Caller 13 (Plasmine):  
+[01:05:36] Caller 13 (Plasmon Polariton):  
 And I'm listening on WTWW, shortwave, 5085 kilohertz.
 
 [01:05:42] Art Bell:  
 Nice segue.
 
-[01:05:42] Caller 13 (Plasmine):  
+[01:05:42] Caller 13 (Plasmon Polariton):  
 You know, I am really having to rethink how much this program, since it started on July 20th, has got me spatially challenged in trying to assess all the incoming communication. And I think the only way to do it now is to have a lucid dream and go into a out of interplanetary body experience and perfect that so that I have the vision coming from all directions 360 degrees spherical, so I can keep one eye on Tabby's Star. Well, the one eye on all the stars. Actually, I'm the one eye on the source coming from another galaxy that the Parkes Observatory is picking up, and my home star, of course, in the Pleiades star cluster.
 
 [01:06:26] Art Bell:  
 Can you believe your home star in Pleiades? Really?
 
-[01:06:30] Caller 13 (Plasmine):  
+[01:06:30] Caller 13 (Plasmon Polariton):  
 Right. I'm a Libertalian from the Pleiades star cluster. So,
 
 [01:06:36] Art Bell:  
 Okay.
 
-[01:06:36] Caller 13 (Plasmine):  
+[01:06:36] Caller 13 (Plasmon Polariton):  
 The point I'm trying to make here is it is quite not just a coincidence, but astonishing how much stellar traffic we're getting these days.
 
 [01:06:47] Art Bell:  
 Well, consider, consider, sir. Consider, in the last month, we've had two really hot hits in this area that we haven't had in decades and decades. I mean, it is really exciting.
 
-[01:07:03] Caller 13 (Plasmine):  
+[01:07:03] Caller 13 (Plasmon Polariton):  
 It is, and if we're going to have any more of these, we're going to have to start assessing the way we deal with communication traffic among planets and stars.
 
 [01:07:14] Art Bell:  
 Yes.
 
-[01:07:14] Caller 13 (Plasmine):  
+[01:07:14] Caller 13 (Plasmon Polariton):  
 Don't forget, I'm still keeping a very close watch on this Martian crab thing, which has a bellows like lung to compress the CO2 on Mars, which is only one percent of the pressure of Earth.
 
 [01:07:27] Art Bell:  
 Have you, by any chance, sir, seen the dome on Mars that we've got on our website?
 
-[01:07:34] Caller 13 (Plasmine):  
+[01:07:34] Caller 13 (Plasmon Polariton):  
 I haven't looked at that, but I shall now that you've mentioned it.
 
 [01:07:38] Art Bell:  
 Please, by all means. I mean, this thing has got to be artificial. It's got to be.
 
-[01:07:44] Caller 13 (Plasmine):  
+[01:07:44] Caller 13 (Plasmon Polariton):  
 I'm seeing so much, so many car parts and assembled objects that you know you just got to wonder: was there a civilization there before it was impacted, whatever you know, tore up one half of Mars? Was there a whole civilization there?
 
 [01:07:58] Art Bell:  
 Certainly possible.
 
-[01:08:00] Caller 13 (Plasmine):  
+[01:08:00] Caller 13 (Plasmon Polariton):  
 It seems that way, but the fact of the matter of looking at this Martian crab is seeing that it's got bellows for lungs, and then injects the CO2 into an algae reactor where it then makes oxygen, and instead of breathing out CO2 like we would do, it just puts it back and recycles it through the bellows lung.
 
 [01:08:19] Art Bell:  
 Mm-hmm.
 
-[01:08:19] Caller 13 (Plasmine):  
+[01:08:19] Caller 13 (Plasmon Polariton):  
 This is something that really teaches us how to be a Martian.
 
 [01:08:25] Art Bell:  
 Well, it doesn't sound like right now, anyway. Life as Martian, as it were, would be easy. Wouldn't be an easy life.
 
-[01:08:33] Caller 13 (Plasmine):  
+[01:08:33] Caller 13 (Plasmon Polariton):  
 It'd be dreadfully cold, and you know, very low pressure. If you ever lost pressure, it'd be just the same as being out of space. Your blood would just boil. It's only one percent pressure. But maybe terraforming over time is a possibility. We could certainly learn if there is a real if that crab is a real creature and it's a living thing. Observing that could teach us a lot about Martian biology and how maybe to adapt the human species.
 
 [01:08:55] Art Bell:  

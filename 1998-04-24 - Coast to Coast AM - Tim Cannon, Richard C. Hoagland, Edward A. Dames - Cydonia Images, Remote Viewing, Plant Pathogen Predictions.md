@@ -1933,19 +1933,19 @@ I do.
 [03:08:54] Art Bell:  
 Huh. All right. Good answer. So would I. West of the Rockies. You're on the air.
 
-[03:08:58] Caller 13 (Charles McCoy):  
-I'm Charles McCoy. I'm wondering if my energy chip.
+[03:08:58] Caller 13 (Charles):  
+I'm Charles [unclear: from Kauai]. I'm wondering if my energy chip.
 
 [03:09:03] Art Bell:  
 You're in Kauai, Hawaii.
 
-[03:09:06] Caller 13 (Charles McCoy):  
+[03:09:06] Caller 13 (Charles):  
 Yes.
 
 [03:09:06] Art Bell:  
 All right.
 
-[03:09:06] Caller 13 (Charles McCoy):  
+[03:09:06] Caller 13 (Charles):  
 If you see that my energy chip, which I think is revolutionary enough, will appear in the future, Major Dames.
 
 [03:09:15] Edward A. Dames:  

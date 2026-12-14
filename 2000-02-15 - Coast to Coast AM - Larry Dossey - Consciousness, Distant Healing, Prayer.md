@@ -2069,67 +2069,67 @@ Oh, it's steady. It'll have like the little.
 [02:34:08] Art Bell:  
 No, that's not normal at all, and you should immediately apply to an electric company as somebody who can produce electricity. That is not normal. There could be a quick static discharge that would certainly show. Had you acquired that much static, but if you're putting off real juice, then there are a lot of people who would like to talk to you. All we need is a whole bunch of people like you, and we don't need Con Ed anymore in New York. Wildcard line, you're on the air.
 
-[02:34:37] Caller 23 (Jason Prowse):  
-Hi, Art. It's Jason Prowse.
+[02:34:37] Caller 23 (Jason):  
+Hi, Art. It's Jason, [unclear: Pahrump].
 
 [02:34:39] Art Bell:  
 Hello.
 
-[02:34:39] Caller 23 (Jason Prowse):  
+[02:34:39] Caller 23 (Jason):  
 How you doing, man?
 
 [02:34:40] Art Bell:  
 I'm doing.
 
-[02:34:41] Caller 23 (Jason Prowse):  
+[02:34:41] Caller 23 (Jason):  
 You're doing. Hey, that was a real interesting story tonight about the Devil's Hole over there in Ash Meadows.
 
 [02:34:47] Art Bell:  
 Yes.
 
-[02:34:48] Caller 23 (Jason Prowse):  
+[02:34:48] Caller 23 (Jason):  
 Man, that's neat.
 
 [02:34:49] Art Bell:  
 I think so too.
 
-[02:34:50] Caller 23 (Jason Prowse):  
+[02:34:50] Caller 23 (Jason):  
 I've been there once before. I didn't know there was that much history there.
 
 [02:34:53] Art Bell:  
 There is real history there, more ways than one.
 
-[02:34:55] Caller 23 (Jason Prowse):  
+[02:34:55] Caller 23 (Jason):  
 I can imagine. Where would somebody find a book or something like that for that? Was there anything written? Do you know?
 
 [02:35:01] Art Bell:  
 I bet there's a lot on the internet. You know, if you just go up and do a search.
 
-[02:35:06] Caller 23 (Jason Prowse):  
+[02:35:06] Caller 23 (Jason):  
 Huh. Okay, might try to do that.
 
 [02:35:07] Art Bell:  
 All right, Jason.
 
-[02:35:08] Caller 23 (Jason Prowse):  
+[02:35:08] Caller 23 (Jason):  
 One other quick question.
 
 [02:35:09] Art Bell:  
 Yes.
 
-[02:35:10] Caller 23 (Jason Prowse):  
+[02:35:10] Caller 23 (Jason):  
 When we gonna get K nine rolling?
 
 [02:35:12] Art Bell:  
 Well, that is a really good, good question, and the answer to it lies with the Federal Communications Commission. Now, we had some recent action, and we thought it was going to happen right away, but it still hasn't happened. So, it is the way our government moves, sir. Yeah.
 
-[02:35:36] Caller 23 (Jason Prowse):  
+[02:35:36] Caller 23 (Jason):  
 Yeah.
 
 [02:35:36] Art Bell:  
 All I can tell you is, I'll let you know.
 
-[02:35:39] Caller 23 (Jason Prowse):  
+[02:35:39] Caller 23 (Jason):  
 Yeah. Well, I'm sure hoping. I tell you what, this I live closer to you, and most of people that can hear you better in other places.
 
 [02:35:46] Art Bell:  

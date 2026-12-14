@@ -1324,55 +1324,55 @@ He claimed that because the temperature was one degree higher than the average t
 [01:43:56] Art Bell:  
 Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air. Hi.
 
-[01:44:28] Caller 9 (Kaloom):  
-Hi, Art. My name is Kaloom. I'm calling from Manitoba on CJOB.
+[01:44:28] Caller 9 (Kalum):  
+Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.
 
 [01:44:33] Art Bell:  
 Yes, sir.
 
-[01:44:35] Caller 9 (Kaloom):  
+[01:44:35] Caller 9 (Kalum):  
 Interesting documentary I'm doing right now. I'm basically focusing on some pretty key topics to try to explain the very feeling you're feeling in your bones, which to me, I'm going to just try to break down a couple things. I want to make a quick comment on the political aspects of what IPCC is doing, as you know, is the intergovernmental policy on climate control. And when I started this documentary research, slow me down if at all, I'm going too fast on things. When I initially started researching this as a skeptic and a background in science, I started looking for proof or not proof. And what I started seeing is that, for example, with the IPCC recent documents that came out that issued pretty much statistics on the global trends, and they dubbed it the hockey stick effect. I don't know if you're familiar with that, but
 
 [01:45:24] Art Bell:  
 No, I'm not.
 
-[01:45:25] Caller 9 (Kaloom):  
+[01:45:25] Caller 9 (Kalum):  
 Essentially, what it showed was, and they, it was almost like one of, you know, the sense that you get from this type of documentation is it was almost like a pharmaceutical drug being pushed through the doors because I could tell you the people, scientists, and the, I'm we're talking PhDs, some of the first, for example, in climatology and PhDs in Canada that were on panels, and we're talking global panels of climatology experts, some of which who just happen to have issues with these documents and papers and statistics and simulated models. That, of course, you know, you got to take into account. There's fudge factors. Yeah.
 
 [01:46:00] Art Bell:  
 What was their conclusion?
 
-[01:46:02] Caller 9 (Kaloom):  
+[01:46:02] Caller 9 (Kalum):  
 Their conclusion in the hockey stick effect. Oh, you're talking about the scientists that
 
 [01:46:06] Art Bell:  
 This
 
-[01:46:06] Caller 9 (Kaloom):  
+[01:46:06] Caller 9 (Kalum):  
 Group had verbatim against it. Well, coincidentally, if you want to ever smell a bias policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
 
 [01:46:41] Art Bell:  
 Okay, we done a lot of times. So yeah,
 
-[01:46:42] Caller 9 (Kaloom):  
+[01:46:42] Caller 9 (Kalum):  
 So what it all came down to is people ask, " What does this really have to do with me?" Sure, the climate is changing, blah blah blah, but why are your bones feeling the way they are? Why are people getting the vibe? The question becomes one that interrelates into the Schumann frequency, which is now being almost covert in its analysis and real-time data feed.
 
 [01:47:01] Art Bell:  
 Okay, all right,
 
-[01:47:02] Caller 9 (Kaloom):  
+[01:47:02] Caller 9 (Kalum):  
 Interesting.
 
 [01:47:03] Art Bell:  
 That's Schumann Schumann resonance, is what you're talking about frequency, right?
 
-[01:47:07] Caller 9 (Kaloom):  
+[01:47:07] Caller 9 (Kalum):  
 Okay, let let me tie this directly.
 
 [01:47:09] Art Bell:  
 All right, you better do it real quick.
 
-[01:47:11] Caller 9 (Kaloom):  
+[01:47:11] Caller 9 (Kalum):  
 Okay, we've got coronal mass ejections affecting the solar wind, affecting the ionosphere, affecting electromagnetic capacitance effect that directly interfaces through the work of Michael Persinger from Laurentian University and ongoing studies. Neurological behavior is totally directly interrelated. So to say that by affecting the ionosphere, you don't affect climate, you don't affect like the behavioral circumstances.
 
 [01:47:36] Art Bell:  
