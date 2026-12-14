@@ -771,7 +771,7 @@ Ah, I had two points when I first dialed up. In the meantime, I've heard one oth
 All right, go ahead, sir.
 
 [01:38:00] Caller 3 (Jack):  
-Well, when I was in basic training, we graduated and we had an option to go to Fort Detrick, I believe it was, for an extra fifty-five dollars a month for testing. And several people took it. You know.
+Well, when I was in basic training, we graduated and we had an option to go to Fort Detrick, I believe it was, for an extra $55 a month for testing. And several people took it. You know.
 
 [01:38:13] Art Bell:  
 Yes.
