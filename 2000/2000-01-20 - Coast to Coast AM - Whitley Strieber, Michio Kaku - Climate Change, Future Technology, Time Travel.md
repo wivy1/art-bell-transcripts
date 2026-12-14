@@ -414,7 +414,7 @@ Silicon Valley, believe it or not, is 50 foreign born. 50 of the engineers are f
 Do you think in this future that you describe, there will be more happy people or more unhappy people?
 
 [00:33:49] Michio Kaku:  
-Well, I think humans are genetically programmed to be slightly unhappy. We're never satisfied, you know, and that keeps us going. That that keeps us to strive to the next to the next level. So I think that cyberspace will not make people happier. What it will give us is more options. That's what it's going to give us. For example, our news will be able to pick and choose where our news comes from in the morning. That's why the big newspapers are already worried about this, because many people get their news of the internet now. You can pick and choose what kind of stories you want to read, and you're not a slave to the big gigantic media networks. And so choice is going to be tremendous in the future, you'll be able to download any video, and on a date on Saturday night, for example, you can download Casablanca just by talking to the wall, and then you can replace Humphrey Bogart's face and put your face instead of Humphrey Bogart's face. Useful. And put your date's face instead of Ingrid Bergman's face.
+Well, I think humans are genetically programmed to be slightly unhappy. We're never satisfied, you know, and that keeps us going. That keeps us to strive to the next level. So I think that cyberspace will not make people happier. What it will give us is more options. That's what it's going to give us. For example, our news will be able to pick and choose where our news comes from in the morning. That's why the big newspapers are already worried about this, because many people get their news of the internet now. You can pick and choose what kind of stories you want to read, and you're not a slave to the big gigantic media networks. And so choice is going to be tremendous in the future, you'll be able to download any video, and on a date on Saturday night, for example, you can download Casablanca just by talking to the wall, and then you can replace Humphrey Bogart's face and put your face instead of Humphrey Bogart's face. Useful. And put your date's face instead of Ingrid Bergman's face.
 
 [00:34:46] Art Bell:  
 Very useful.
@@ -579,7 +579,7 @@ Then we're going to have some problems. If you ever been to a virtual reality em
 And
 
 [00:47:30] Michio Kaku:  
-So the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't that hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for for mates.
+So the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for mates.
 
 [00:48:01] Art Bell:  
 So we'll
@@ -1243,7 +1243,7 @@ Because
 Instead of 10 percent of the brain, utilize 70, 80 percent, whatever.
 
 [01:38:27] Michio Kaku:  
-Yeah, we realize that a good chunk of the genes in our body handle the nervous system, and there's probably not one smart gene. There are probably hundreds, hundreds of genes which affect our intellectual ability, and so it may take us many, many decades before we can tease apart these genes. At the present time, we can only figure out the purpose of one gene at a time. We knock out one gene, and then we look at what happens. Right? Intelligence may require hundreds, thousands of genes acting in concert, and that's why the mystery of intelligence will be a mystery for for maybe another century, because it'll take a many many decades before we begin to figure out how these genes interact to create the human nervous system.
+Yeah, we realize that a good chunk of the genes in our body handle the nervous system, and there's probably not one smart gene. There are probably hundreds, hundreds of genes which affect our intellectual ability, and so it may take us many, many decades before we can tease apart these genes. At the present time, we can only figure out the purpose of one gene at a time. We knock out one gene, and then we look at what happens. Right? Intelligence may require hundreds, thousands of genes acting in concert, and that's why the mystery of intelligence will be a mystery for maybe another century, because it'll take a many many decades before we begin to figure out how these genes interact to create the human nervous system.
 
 [01:39:13] Art Bell:  
 Gotcha. All right, wildcard line, you're on the air with Professor Kaku. Hello.
@@ -1355,7 +1355,7 @@ Okay. Well, first of all, I'm a physicist, not a psychic, so I don't want to go 
 Now, when I was a child, however, I did read Edgar Cayce, and I read Nostradamus. In fact, I used to spend weeks at a time at the library reading all the psychics and mystics about the future. And one thing though I did notice, reading and spending so many hours in the library, was that there was a certain vagueness about some of their predictions. Now that didn't mean their predictions were wrong. It just meant that Nostradamus's quatrains were on the vague side, so it was hard to understand exactly what he was saying, and that's one reason why I became a scientist. Because I wanted to fill in the dots. I wanted to be as precise as possible about what we might be able to see in the future by visiting the laboratories, by looking at the therapies, by looking at the devices which will propel us into the next century.
 
 [01:46:50] Art Bell:  
-Well, that's a carefully constructed comment. Do you think that that they had abilities that are presently still to this very day inexplicable scientifically?
+Well, that's a carefully constructed comment. Do you think that they had abilities that are presently still to this very day inexplicable scientifically?
 
 [01:47:08] Michio Kaku:  
 Well, it's hard to say. You know, science is based on reproducibility, and things that are not reproducible, we scientists are rather helpless. For example, if if the Big Bang only occurred once, said David Hume, the great philosopher, then how would scientists make any rational statements about it? Because it's not a reproducible event.
@@ -1384,7 +1384,7 @@ It apart,
 Rip that sucker apart, and let's see what makes it tick.
 
 [01:49:37] Michio Kaku:  
-Right. So that that was that was not a very flattering portrayal of scientists in that
+Right. So that was not a very flattering portrayal of scientists in that
 
 [01:49:41] Art Bell:  
 Movie. All right. Here's something that should concern us today. We all talk about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
@@ -1513,7 +1513,7 @@ That's right.
 [01:56:36] Caller 4 (Rob):  
 And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher something wrong with the weather, that was really strange. 
 
-What I did is I was out playing. I was in fourth grade, and I and I went underneath of a tree, and I took the teacher. I said, " Come over here, look at this. I'm under a tree. Last summer, it was it was warm under the tree, and it was sunny and in the sunlight, and I said, now it's cold. It's like 10 degrees difference underneath the tree. It's actually literally cold in the shade, rather than just warm. I said there's something about the weather, and after that, some lady she said I flew all the way across the U.S. to talk to you.
+What I did is I was out playing. I was in fourth grade, and I went underneath of a tree, and I took the teacher. I said, " Come over here, look at this. I'm under a tree. Last summer, it was warm under the tree, and it was sunny and in the sunlight, and I said, now it's cold. It's like 10 degrees difference underneath the tree. It's actually literally cold in the shade, rather than just warm. I said there's something about the weather, and after that, some lady she said I flew all the way across the U.S. to talk to you.
 
 [01:57:54] Art Bell:  
 That's remarkable. That's incredible. Well, I guess children do see things that we have somehow filtered out. You, for example, doctor, you're able to explain things in a way that people really can understand. Why do most physicists, most scientists that I would bring on the air, cause the eyes to glass over? They cannot speak in a language that people understand. Why is that?
