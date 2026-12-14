@@ -29,7 +29,7 @@ Well, several things really. I've got some clients up here, and I've come up her
 Well, good. I was in Anchorage just a few weeks ago, and the weather was beginning to cool. You could sense that autumn was in the air. Has autumn arrived?
 
 [00:01:01] David John Oates:  
-It's probably. I've been told this is probably the best week of the year to be here. The leaves are all yellow and they're falling off, and it just looks really, really gorgeous from where I am. So I'm just covered with autumn filled trees, and it looks fantastic. So, and it's cold, of course, you know, but that's Alaska. And we're going to go and see the glacier tomorrow and have a look around a bit, and then I'm back on Friday for a two-way busy work schedule. So that's what I'm doing, and how's the hum problem now?
+It's probably. I've been told this is probably the best week of the year to be here. The leaves are all yellow and they're falling off, and it just looks really, really gorgeous from where I am. So I'm just covered with autumn filled trees, and it looks fantastic. So, and it's cold, of course, you know, but that's Alaska. And we're going to go and see the glacier tomorrow and have a look around a bit, and then I'm back on Friday for a busy work schedule. So that's what I'm doing, and how's the hum problem now?
 
 [00:01:38] Art Bell:  
 Well, it's there. We will see how it does when we try some reversals.

@@ -182,7 +182,7 @@ Right, he's got a slight lift forwards, and you can actually hear this lift in r
 To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I had made mistakes this far because I had no other way.
 
 [00:14:38] David John Oates:  
-And we'll run the reversal again. Money get our funds. I shall be rewarded. Money get our funds. I shall be rewarded. And again. Money get our funds. I shall be rewarded. Can you hear that when I say?
+And we'll run the reversal again. Money get our funds. I shall be rewarded. Money get our funds. I shall be rewarded. And again. Money get our funds. I shall be rewarded. Can you hear that one?
 
 [00:14:51] Art Bell:  
 I hear it, but it's not clear.
