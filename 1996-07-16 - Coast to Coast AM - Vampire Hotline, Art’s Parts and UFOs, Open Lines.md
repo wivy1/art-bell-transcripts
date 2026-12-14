@@ -897,13 +897,13 @@ East of the Rockies, you're on the air. Hi.
 [01:18:18] Caller 13:  
 Good morning, Art. Or the guy you just had
 
-[01:18:21] Caller 12:  
+[01:18:21] Caller 13:  
 On,
 
 [01:18:22] Caller 13:  
 Claimed to
 
-[01:18:23] Caller 12:  
+[01:18:23] Caller 13:  
 Be a vampire.
 
 [01:18:24] Art Bell:  
@@ -912,31 +912,31 @@ Yes. I
 [01:18:24] Caller 13:  
 Think
 
-[01:18:24] Caller 12:  
+[01:18:24] Caller 13:  
 He's full of malarkey because that was. I saw
 
 [01:18:27] Caller 13:  
 A
 
-[01:18:27] Caller 12:  
+[01:18:27] Caller 13:  
 Movie about ten, eleven years ago that was exact same
 
 [01:18:30] Caller 13:  
 Thing he
 
-[01:18:30] Caller 12:  
+[01:18:30] Caller 13:  
 Said called Life Force.
 
 [01:18:32] Art Bell:  
 Yeah. Do you
 
-[01:18:33] Caller 12:  
+[01:18:33] Caller 13:  
 Ever
 
 [01:18:33] Art Bell:  
 See
 
-[01:18:33] Caller 12:  
+[01:18:33] Caller 13:  
 That movie?
 
 [01:18:34] Art Bell:  

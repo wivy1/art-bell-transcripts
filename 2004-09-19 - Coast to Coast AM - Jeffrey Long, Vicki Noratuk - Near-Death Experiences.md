@@ -2080,55 +2080,55 @@ No, this is just what we hear from near death experiencers, and you know, this i
 [02:39:09] Art Bell:  
 Okay, I'm going to try and fit someone in. I'm sorry, I haven't been better about this. First time caller line, you're on. You can't give your last name, dear. So,
 
-[02:39:15] Caller 15 (Sharon):  
+[02:39:15] Caller 14 (Sharon):  
 Okay,
 
 [02:39:16] Art Bell:  
 Turn your radio off. That's number one. Okay, and I'm going to tell the audience your name is Sharon, and not your last name. Okay, what's up, Sharon?
 
-[02:39:24] Caller 15 (Sharon):  
+[02:39:24] Caller 14 (Sharon):  
 Hi, I was calling because of the near death experience I had in 1974.
 
 [02:39:30] Art Bell:  
 Okay.
 
-[02:39:32] Caller 15 (Sharon):  
+[02:39:32] Caller 14 (Sharon):  
 And I had given birth, and five days after the delivery date, I hemorrhaged and had to go back to surgery for emergency surgery.
 
 [02:39:44] Art Bell:  
 Right.
 
-[02:39:46] Caller 15 (Sharon):  
+[02:39:46] Caller 14 (Sharon):  
 And in the recovery room, I was out of my body, up in the corner, watching them work on my body.
 
 [02:39:58] Unknown Speaker 5:  
 Wow!
 
-[02:39:59] Caller 15 (Sharon):  
+[02:39:59] Caller 14 (Sharon):  
 And I, it was the most peaceful feeling that I had. I had the white light, the tunnel. I was with my mother that had died in 1968, and she had died of MS. And when she left this plane, she was, you know, her body was not whole and well. But at that time, she was whole and well, and like in her prime. And then another woman was with her. And at that time of my experience, I thought that it was my grandmother, my great grandmother, that I was given the choice whether to stay or go back.
 
 [02:40:51] Art Bell:  
 And apparently, you decided to come back to us.
 
-[02:40:54] Caller 15 (Sharon):  
+[02:40:54] Caller 14 (Sharon):  
 I did, and but I had my mother had said to me, " You can come with us or go back."
 
 [02:40:59] Art Bell:  
 Why did you decide to come back?
 
-[02:41:02] Caller 15 (Sharon):  
+[02:41:02] Caller 14 (Sharon):  
 I said, " I want to be with my baby."
 
 [02:41:05] Art Bell:  
 Yes. Well, there you are, Doctor. Did you report this to anybody, like Doctor Long or anybody else?
 
-[02:41:13] Caller 15 (Sharon):  
+[02:41:13] Caller 14 (Sharon):  
 I have never ever told anyone from until like five years after that experience? Did I even tell my family?
 
 [02:41:21] Jeffrey Long:  
 Yeah, yeah, that's hard to share. Sharon, you might try to find a picture of your great grandmother who you believe you saw. Virtually everyone that believes they've seen a deceased relative that they've never even seen before, if they can find pictures, almost invariably it's the individual you saw and knew as your great grandmother.
 
-[02:41:39] Caller 15 (Sharon):  
+[02:41:39] Caller 14 (Sharon):  
 Well, what was really interesting is the five years passed before I told anyone. I kept think I had thought about it that I thought people would think I was crazy if I ever said anything like that.
 
 [02:41:54] Art Bell:  

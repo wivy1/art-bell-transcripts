@@ -1792,25 +1792,25 @@ Yeah, exactly. And another thing, what is this with the mano like mano technolog
 [01:55:20] Art Bell:  
 Those are little tiny, almost cellular size machines that ultimately would be able to be injected into your body, as an example, wild and and go in and fix you, wild. Okay, well, thanks a lot. Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock, first time callers, area 702-727-1222. No, wait, hold it, hold it, hold it, Alan. You just committed a sin. You're not allowed to use your last name on the air. So let's begin again. It's Alan in Honolulu. Right. Turn your radio off, Alan. That's the second deadly sin. Sorry.
 
-[01:56:13] Caller 20 (Alan):  
+[01:56:13] Caller 5 (Alan):  
 Great show you've got.
 
 [01:56:15] Art Bell:  
 Thank you.
 
-[01:56:16] Caller 20 (Alan):  
+[01:56:16] Caller 5 (Alan):  
 I'm sitting with my cat on my sailboat in Kauai Lagoon.
 
 [01:56:19] Art Bell:  
 You're in a sailboat.
 
-[01:56:21] Caller 20 (Alan):  
+[01:56:21] Caller 5 (Alan):  
 Yeah.
 
 [01:56:22] Art Bell:  
 You poor thing, you.
 
-[01:56:24] Caller 20 (Alan):  
+[01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
 [01:56:25] Unknown Speaker 51:  
@@ -1819,103 +1819,103 @@ What is?
 [01:56:26] Art Bell:  
 Yeah,
 
-[01:56:26] Caller 20 (Alan):  
+[01:56:26] Caller 5 (Alan):  
 In Honolulu.
 
 [01:56:28] Art Bell:  
 In a sailboat. Yeah, rough.
 
-[01:56:30] Caller 20 (Alan):  
+[01:56:30] Caller 5 (Alan):  
 I have a cat named Ra.
 
 [01:56:33] Art Bell:  
 You what?
 
-[01:56:34] Caller 20 (Alan):  
+[01:56:34] Caller 5 (Alan):  
 The Egyptian Sun King.
 
 [01:56:36] Art Bell:  
 Oh.
 
-[01:56:37] Caller 20 (Alan):  
+[01:56:37] Caller 5 (Alan):  
 And he's sitting right here.
 
 [01:56:40] Art Bell:  
 Has he? And has he said anything?
 
-[01:56:44] Caller 20 (Alan):  
+[01:56:44] Caller 5 (Alan):  
 Meow.
 
 [01:56:46] Art Bell:  
 Meow.
 
-[01:56:46] Caller 20 (Alan):  
+[01:56:46] Caller 5 (Alan):  
 I'm talking to you on my cell phone.
 
 [01:56:49] Art Bell:  
 I see.
 
-[01:56:50] Caller 20 (Alan):  
+[01:56:50] Caller 5 (Alan):  
 Well, anyway, this is great to talk to you. You've got a great show.
 
 [01:56:54] Art Bell:  
 Well, it's different.
 
-[01:56:55] Caller 20 (Alan):  
+[01:56:55] Caller 5 (Alan):  
 Let me ask you this: Do you believe Richard C. Hoagland?
 
 [01:56:58] Art Bell:  
 Ah, with respect to what? every word he uttered?
 
-[01:57:01] Caller 20 (Alan):  
+[01:57:01] Caller 5 (Alan):  
 Oh, the
 
 [01:57:03] Art Bell:  
 Items on the moon. All right. I think that if you look carefully into it, there is something to what Mr. Hoagland says. He spent hours and hours with regard to the artifacts on the moon, and I think there is something there. Oh, do I believe him with regard to what's on the moon? I believe that he is sincerely convinced by his research. I cannot claim to be as deeply into it, nor as convinced. The Mars research is quite clear and quite compelling, and there's been a lot of scientific backup work done to what Mr. Hoagland has said, he wrote a paper on life on Europa 17 years ago, for which he has been now finally really given credit in the major media. So I guess that would be my answer. Wildcard line, you're on the air. Hello.
 
-[01:58:03] Caller 5 (Les):  
+[01:58:03] Caller 6 (Les):  
 Yeah, hi Art. My name is Les, and I'm calling from Salt Lake City, Utah.
 
 [01:58:06] Art Bell:  
 Yes, sir.
 
-[01:58:07] Caller 5 (Les):  
+[01:58:07] Caller 6 (Les):  
 And I really love the music that you play on your show.
 
 [01:58:10] Art Bell:  
 Thank you.
 
-[01:58:11] Caller 5 (Les):  
+[01:58:11] Caller 6 (Les):  
 And I just wanted to know what was the name of the song that you played at the bottom of the last hour?
 
 [01:58:16] Art Bell:  
 It's called Africa, and it's by Cusco.
 
-[01:58:21] Caller 5 (Les):  
+[01:58:21] Caller 6 (Les):  
 Okay. All right. Is that an older one?
 
 [01:58:26] Art Bell:  
 Yes.
 
-[01:58:27] Caller 5 (Les):  
+[01:58:27] Caller 6 (Les):  
 Okay. now what did you play at the bottom of this hour? Was that also Cusco?
 
 [01:58:32] Art Bell:  
 Ah, yeah, that that was. I'm sure you're referring to this thing, right?
 
-[01:58:37] Caller 5 (Les):  
+[01:58:37] Caller 6 (Les):  
 No, I was talking. I was talking about the one from the hour before that, at the bottom of the hour.
 
 [01:58:41] Art Bell:  
 Now you're talking about the hour before that.
 
-[01:58:43] Caller 5 (Les):  
+[01:58:43] Caller 6 (Les):  
 Yeah, it sounds like. I think it was like from one of those classic rock groups.
 
 [01:58:49] Art Bell:  
 Sing it to me. It
 
-[01:58:50] Caller 5 (Les):  
+[01:58:50] Caller 6 (Les):  
 It it has the, it kind of sounds like water dripping.
 
 [01:58:53] Unknown Speaker 55:  
@@ -1924,58 +1924,58 @@ Do do do do do do.
 [01:58:54] Art Bell:  
 Oh, sure. That's Pink Floyd.
 
-[01:58:56] Caller 5 (Les):  
+[01:58:56] Caller 6 (Les):  
 Pink Floyd, yeah. Okay, what's the name of that song?
 
 [01:59:00] Art Bell:  
 I'm sorry, I can't remember. Somebody will tell us.
 
-[01:59:05] Caller 5 (Les):  
+[01:59:05] Caller 6 (Les):  
 Okay.
 
 [01:59:05] Art Bell:  
 All right.
 
-[01:59:06] Caller 5 (Les):  
+[01:59:06] Caller 6 (Les):  
 Yeah, that was great. Also, I was wondering, do you still deal with the people from Luprina?
 
 [01:59:12] Art Bell:  
 Not at the moment, but they're going to be back.
 
-[01:59:16] Caller 5 (Les):  
+[01:59:16] Caller 6 (Les):  
 Okay, because my wife has arthritis really bad, and she is also diabetic, and we're having really hard problems, you know, finding medications for that, you know, doesn't mess with her stomach. And I was wondering if that Lupron would be good for her.
 
 [01:59:31] Art Bell:  
 Well, I'll give you the number.
 
-[01:59:32] Caller 5 (Les):  
+[01:59:32] Caller 6 (Les):  
 Okay.
 
 [01:59:32] Art Bell:  
 It's one eight hundred. All right. Three zero eight.
 
-[01:59:36] Caller 5 (Les):  
+[01:59:36] Caller 6 (Les):  
 Okay.
 
 [01:59:36] Art Bell:  
 Four five six five.
 
-[01:59:38] Caller 5 (Les):  
+[01:59:38] Caller 6 (Les):  
 Six five. That's great. Okay. Well, I appreciate it.
 
 [01:59:41] Art Bell:  
 All right, sir. Take care. West of the Rockies, you're on the air.
 
-[01:59:44] Caller 6 (Charlie):  
+[01:59:44] Caller 7 (Charlie):  
 Hi.
 
-[01:59:47] Caller 6 (Charlie):  
+[01:59:47] Caller 7 (Charlie):  
 Charlie in Riverside.
 
 [01:59:48] Art Bell:  
 Well, made it back, huh?
 
-[01:59:51] Caller 6 (Charlie):  
+[01:59:51] Caller 7 (Charlie):  
 Let me tell you. Yeah, I was kicking back for a while. Let me tell you about these idiots in Utah and their five lousy electoral votes and how intelligent Bill Clinton is, and Bill Clinton has just grabbed the environmentalist vote today.
 
 [02:00:06] Art Bell:  
@@ -1984,7 +1984,7 @@ Yeah,
 [02:00:07] Unknown Speaker 57:  
 I
 
-[02:00:07] Caller 6 (Charlie):  
+[02:00:07] Caller 7 (Charlie):  
 Know, and helped himself to the Northeast. I know, and you got these idiots in Utah. It's kind of funny. Here they are complaining and threatening Clinton, like we're not going to give you our five lousy electoral votes that we've never given a Democrat in the first thing.
 
 [02:00:21] Art Bell:  
@@ -1996,67 +1996,67 @@ Doesn't give he doesn't give
 [02:00:31] Art Bell:  
 He doesn't give a rat's behind he doesn't give he doesn't give a rat's behind about the people of Utah. What he cares about is votes from California.
 
-[02:00:40] Caller 6 (Charlie):  
+[02:00:40] Caller 7 (Charlie):  
 Well, I think it's a little bit of both. I think it's a little bit of both. I think Al Gore is more of an environmentalist than Clinton, and I think it shows you that Howard does have Clinton's ear. But I think the interesting thing, you know, here's a complaint that a lot of people have about the way American politics works in the Electoral College. Very small states like Utah that only have five electoral votes or six or whatever it is, basically have no voice.
 
 [02:01:04] Art Bell:  
 I know. I live in a state like that. Remember Nevada. Remember the screw Nevada bill. This is simply the screw Utah signature.
 
-[02:01:11] Caller 6 (Charlie):  
+[02:01:11] Caller 7 (Charlie):  
 Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
 
 [02:01:32] Art Bell:  
 I thought you were talking about the president there.
 
-[02:01:34] Caller 6 (Charlie):  
+[02:01:34] Caller 7 (Charlie):  
 Let me say. Let me say. Lastly, though, is that we have to be concerned. You know, and this is this is a major difference between we liberals and you conservatives. We are concerned about the environment and concerned about the future. You guys are concerned with big bucks and making money. Period.
 
 [02:01:52] Art Bell:  
 You know what? I really wish that I thought President Clinton did that for environmental reasons, but you and I both know better, don't we?
 
-[02:01:59] Caller 6 (Charlie):  
+[02:01:59] Caller 7 (Charlie):  
 Well, you know, this is why I love Clinton Gore. Clinton is a political animal, a ruthless political animal.
 
 [02:02:05] Art Bell:  
 Yes, he is. Gore,
 
-[02:02:06] Caller 6 (Charlie):  
+[02:02:06] Caller 7 (Charlie):  
 On the other hand, is a true is a true liberal environmentalist.
 
 [02:02:10] Art Bell:  
 Yes, he is.
 
-[02:02:10] Caller 6 (Charlie):  
+[02:02:10] Caller 7 (Charlie):  
 And they are a terrific team.
 
 [02:02:12] Art Bell:  
 I actually, Charlie, I actually agree with you, but Mr. Clinton's decision to do what he did in Utah didn't have a damn thing to do with anything whispered in his ear by Al Gore. It had to do with raw politics. Here are the votes. I can get them if I do this, and I can do this with my signature. So let me do it. I doubt he even talked to Al Gore about it.
 
-[02:02:34] Caller 6 (Charlie):  
+[02:02:34] Caller 7 (Charlie):  
 You know what? I don't have it. Is this the thing? A problem that I have with you, conservatives? You know what? You're probably 100 percent right, and basically, I could care less about it. Bill Clinton understands that winning re-election is the bottom line, and and as far as I'm concerned, if that if that helps in this end, as far as helping us liberals, that's fine. Because I'll tell you what, he's been very ruthless on the other end. He signed that welfare bill, and he signed a lot of conservative things, also that that made us unhappy on this end. So
 
 [02:03:04] Art Bell:  
 Well, I
 
-[02:03:05] Caller 6 (Charlie):  
+[02:03:05] Caller 7 (Charlie):  
 Hope somebody
 
 [02:03:05] Art Bell:  
 I hope somebody's taping you and they'll come and play you in reverse.
 
-[02:03:09] Caller 6 (Charlie):  
+[02:03:09] Caller 7 (Charlie):  
 Well, well, I I think it's good to have an intelligent because this is one thing I'll give you Republicans credit for. The last twenty years, you guys have had the best politicians. Along finally, we get a a Democrat that happens to be a decent politician, and that's a it's a major major relief. Because I'll tell you what, we've had our Dukakis's, our Mondales, and they've been nice.
 
 [02:03:32] Art Bell:  
 That's like
 
-[02:03:33] Caller 6 (Charlie):  
+[02:03:33] Caller 7 (Charlie):  
 Saying
 
 [02:03:33] Art Bell:  
 When you're talking about a decent politician, those words just don't. It's like saying a decent second story man.
 
-[02:03:40] Caller 6 (Charlie):  
+[02:03:40] Caller 7 (Charlie):  
 Well, it's a you know it's a sad story because the bottom line is that to be a politician, unfortunately, you have to have some ruthlessness to your nature, and a lot of guys who happen to be like Jimmy Carter is a terrific guy, nice guy, but he's soft-hearted as hell. Same thing true with Bob Dole. And to be a good politician, it's unfortunate, but you do have to be somewhat ruthless.
 
 [02:04:02] Art Bell:  
@@ -2065,115 +2065,115 @@ Well, the difference is though, Charles, if you look for example at Ronald Reaga
 [02:05:26] Art Bell:  
 Back to the lines, wildcard line. You're on the air. Good morning.
 
-[02:05:33] Caller 7:  
+[02:05:33] Caller 8:  
 Hi, Eric.
 
 [02:05:34] Art Bell:  
 Yes, sir.
 
-[02:05:34] Caller 7:  
+[02:05:34] Caller 8:  
 Mr. George, you're up here in Edmonton, Alberta, Canada again.
 
 [02:05:37] Art Bell:  
 Here,
 
-[02:05:38] Caller 7:  
+[02:05:38] Caller 8:  
 C A G D. Yeah, but the problem is, is they don't carry you until I think it's two o'clock your time.
 
 [02:05:44] Art Bell:  
 That is correct.
 
-[02:05:45] Caller 7:  
+[02:05:45] Caller 8:  
 Three hours of your show I missed. I didn't get to hear that gentleman talking about reverse speech.
 
 [02:05:50] Art Bell:  
 I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call C H E D if you want to hear more of the program.
 
-[02:06:13] Caller 7:  
+[02:06:13] Caller 8:  
 Yeah. Hey, could I ask you one question?
 
 [02:06:15] Art Bell:  
 Sure.
 
-[02:06:15] Caller 7:  
+[02:06:15] Caller 8:  
 I'm just curious to know what came out when that baby said, " What's that?" To about the video recorder there.
 
 [02:06:23] Art Bell:  
 Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed. It clearly was, what's that, in a child's voice? What's that? You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why call them up and tell them? It sure would be nice if you would carry more of the program. If you hate it, call up and say, " Get that crazy man off our airwaves." West of the Rockies, you're on the air.
 
-[02:07:43] Caller 8 (Dennis):  
+[02:07:43] Caller 9 (Dennis):  
 Hi, Art.
 
 [02:07:45] Art Bell:  
 Yes, sir.
 
-[02:07:45] Caller 8 (Dennis):  
+[02:07:45] Caller 9 (Dennis):  
 Hi, this is Dennis from California.
 
 [02:07:47] Art Bell:  
 Hello,
 
-[02:07:47] Caller 8 (Dennis):  
+[02:07:47] Caller 9 (Dennis):  
 Los Angeles, to be exact.
 
 [02:07:48] Art Bell:  
 Yes, sir. KABC land.
 
-[02:07:50] Caller 8 (Dennis):  
+[02:07:50] Caller 9 (Dennis):  
 Yes, sir. Hey, I wanted to know. Do you know anything about what they sometimes call sleep paralysis?
 
 [02:07:57] Art Bell:  
 Yes.
 
-[02:07:58] Caller 8 (Dennis):  
+[02:07:58] Caller 9 (Dennis):  
 Can you explain some of that? Because I thought I heard you talking about it a while back, and I didn't quite catch everything. What do you know about it?
 
 [02:08:05] Art Bell:  
 Well, only that it it it seems to be a state in which people awaken, or maybe they're in that sort of twilight between sleep and wakefulness, and they they're in a state where they cannot move, they can't budge a muscle. They even forcing themselves to try to move. They are virtually paralyzed.
 
-[02:08:28] Caller 8 (Dennis):  
+[02:08:28] Caller 9 (Dennis):  
 Yes, that's that's something I suffer with probably about three times a month.
 
 [02:08:32] Art Bell:  
 It would be frightening.
 
-[02:08:33] Caller 8 (Dennis):  
+[02:08:33] Caller 9 (Dennis):  
 Oh, it's horrible.
 
 [02:08:34] Art Bell:  
 Yeah.
 
-[02:08:35] Caller 8 (Dennis):  
+[02:08:35] Caller 9 (Dennis):  
 Yeah. It also. I at first I thought it was like the beginnings of an outer body experience.
 
 [02:08:41] Art Bell:  
 Yeah. Do you think that you and when it occurs, you are fully conscious, or do you think you're in some sort of transitional state?
 
-[02:08:48] Caller 8 (Dennis):  
+[02:08:48] Caller 9 (Dennis):  
 Well, Art, I'll tell you, I I am fully conscious because sometimes my eyes will be like a quarter of the way open, and if I'm laying on my side, I can see things in my room. I can see the the window or the the television set or the the pictures on the wall.
 
 [02:09:05] Art Bell:  
 That would be frightening.
 
-[02:09:07] Caller 8 (Dennis):  
+[02:09:07] Caller 9 (Dennis):  
 And there has actually been a time, the last time it happened, where I had gone with the flow, the feeling of it, and I just let it be, and I stopped fighting it.
 
 [02:09:17] Art Bell:  
 And what happened?
 
-[02:09:18] Caller 8 (Dennis):  
+[02:09:18] Caller 9 (Dennis):  
 It's a feeling of excessive acceleration. I felt like my feet were being propelled towards my feet.
 
 [02:09:27] Art Bell:  
 So in other words, you felt that to if you had continued to let it go, something would have happened.
 
-[02:09:32] Caller 8 (Dennis):  
+[02:09:32] Caller 9 (Dennis):  
 Absolutely. And what I'm getting to is, it was the time where my eyes were actually a quarter open, and I could see my hand, and I was trying to move my fingers, trying to move my hand, couldn't do it, couldn't do it, and then I felt like I was moving.
 
 [02:09:45] Art Bell:  
 Listen, I I have a newscast. Would you like to hold on?
 
-[02:09:49] Caller 8 (Dennis):  
+[02:09:49] Caller 9 (Dennis):  
 Absolutely.
 
 [02:09:50] Art Bell:  
@@ -2182,73 +2182,73 @@ All right. Sleep paralysis, huh? We'll be right back.
 [02:11:10] Art Bell:  
 We're kind of in the middle of a conversation with a gentleman, and with respect to the. There's a problem called sleep paralysis. It's very real and it's very frightening, and he has it. And we had not finished the conversation, and so you're going to get to hear that now if you're just joining us. What is your first name again, sir?
 
-[02:11:33] Caller 8 (Dennis):  
+[02:11:33] Caller 9 (Dennis):  
 It's Dennis.
 
 [02:11:35] Art Bell:  
 Dennis, and where are you?
 
-[02:11:36] Caller 8 (Dennis):  
+[02:11:36] Caller 9 (Dennis):  
 I'm in Los Angeles.
 
 [02:11:37] Art Bell:  
 Los Angeles, that's right. Okay, Dennis. This involves waking up in the middle of the night, or sort of waking up. We're not sure which, but generally awake. If you can see items in the room, not being able to move a muscle or even twitch your eye, I suppose. And it's a frightening, frightening feeling, and a lot of people have it. And you said something interesting that one night you decided to just sort of let it go.
 
-[02:12:00] Caller 8 (Dennis):  
+[02:12:00] Caller 9 (Dennis):  
 Right? Because a lot of times you fight it. Because of
 
 [02:12:03] Art Bell:  
 Course, because nobody nobody wants to be out of control. It's a terrible feeling,
 
-[02:12:07] Caller 8 (Dennis):  
+[02:12:07] Caller 9 (Dennis):  
 Right? So one one night I decided, okay, I'm just going to see where it goes. Because there's always some kind of a compelling feeling that there's something else that's going to happen.
 
 [02:12:17] Art Bell:  
 Yep.
 
-[02:12:17] Caller 8 (Dennis):  
+[02:12:17] Caller 9 (Dennis):  
 So I went ahead and just relaxed and went with it, and there was a feeling of propulsion at an incredible rate from my head to my toes, and going, I guess would be to the west, is the way my bed with face. So it felt like I was being propelled. Okay. And once that stopped, there's a buzzing. When this all when the when the onset of this comes, there's a buzzing that the best I can describe it is from your, the top of your head to about the middle of your abdomen, and loud ringing in your ears.
 
 [02:12:53] Art Bell:  
 And
 
-[02:12:55] Caller 8 (Dennis):  
+[02:12:55] Caller 9 (Dennis):  
 So as soon as the the propelling was done, that the buzzing sort of subsided, and I wanted I could see my hand because like I said, sometimes my eyes will be a little bit open.
 
 [02:13:06] Art Bell:  
 Sure.
 
-[02:13:06] Caller 8 (Dennis):  
+[02:13:06] Caller 9 (Dennis):  
 And I could see my hand there on the bed, and I wanted to move it, wanted to move it, trying to move it, can't move it, and then it felt like it was moving, but it was still there. My hand was still there, and the way that I physically felt, I felt like I had raised my hand all the way up and extended my arm.
 
 [02:13:24] Art Bell:  
 Like it was out of your body.
 
-[02:13:26] Caller 8 (Dennis):  
+[02:13:26] Caller 9 (Dennis):  
 Like it was out of my body. Yes.
 
 [02:13:28] Art Bell:  
 Ooh.
 
-[02:13:28] Caller 8 (Dennis):  
+[02:13:28] Caller 9 (Dennis):  
 And I think that what this is is the onset to an outer body experience.
 
 [02:13:33] Art Bell:  
 It may be.
 
-[02:13:34] Caller 8 (Dennis):  
+[02:13:34] Caller 9 (Dennis):  
 Yeah, and and as this was happening, the buzzing in the in the abdomen and up to the head, the ears, the ringing, all that had increased as the arm was being extended. But you know, the physical arm was still there. Now I don't know how this sounds to some of your callers, you know, but with the array of to use
 
 [02:13:51] Art Bell:  
 An earlier caller's phrase, kooky, no doubt. Yeah, kooky. But this is real.
 
-[02:13:56] Caller 8 (Dennis):  
+[02:13:56] Caller 9 (Dennis):  
 Yeah.
 
 [02:13:56] Art Bell:  
 There are thousands and thousands of people who have it.
 
-[02:13:59] Caller 8 (Dennis):  
+[02:13:59] Caller 9 (Dennis):  
 Yeah, and if there's anybody else, I'd love to hear their story.
 
 [02:14:03] Art Bell:  
@@ -2257,325 +2257,325 @@ All right, well that's an interesting one, and I certainly appreciate you tellin
 [02:14:53] Art Bell:  
 All right, well here's another comment on this reverse speech thing. Really grabbed people, Art. This is definitely real. David was correct in saying that reverse speech reveals what you are thinking. I experimented with my own speech, and I was flabbergasted when I found out that when I was talking about my current relationship with a woman that I believe I truly love, I said things in reverse that were not too pleasant. I said, " Right now, I just don't understand. I guess don't want to. Just got upset. Her relatives. Oh boy. Well, it was a very interesting program. We did a program on reverse speech in the first couple of hours of the show this morning, and it was fascinating. We had clips from the likes of Neil Armstrong and O.J. Simpson and all kinds of people, even some children, and those were absolutely astounding. West of the Rockies, you're on the air. Hi.
 
-[02:15:57] Caller 9 (Bill):  
+[02:15:57] Caller 10 (Bill):  
 Hello, this is Bill in Edmonton, Alberta.
 
 [02:16:00] Art Bell:  
 Hello, Bill.
 
-[02:16:01] Caller 9 (Bill):  
+[02:16:01] Caller 10 (Bill):  
 I'm just calling to you to tell you that I took your advice on calling Ted on airing your entire program.
 
 [02:16:07] Art Bell:  
 Oh well, thank you.
 
-[02:16:08] Caller 9 (Bill):  
+[02:16:08] Caller 10 (Bill):  
 And about sleeping paralysis, is it called?
 
 [02:16:11] Art Bell:  
 Yes.
 
-[02:16:12] Caller 9 (Bill):  
+[02:16:12] Caller 10 (Bill):  
 I myself experienced it once in my life and only realized it tonight. I was totally relaxed, lying on my side in my sleep, but I was there, and I sunk through my bed, through my floor, into the basement. But I didn't struggle, and like your fact, someone that faxed you said, if you don't struggle and just relax, you can get up and start moving around. I did that. It was absolutely amazing when I think about it. This was what two years ago it happened.
 
 [02:16:43] Art Bell:  
 Well, maybe I'll think it over, and one of these days I'll muster up the courage. Should it ever occur again, to let it go. I'm just not the kind of person that can let that kind of thing go.
 
-[02:16:52] Caller 9 (Bill):  
+[02:16:52] Caller 10 (Bill):  
 Yeah, just have to relax. It is truly amazing.
 
 [02:16:55] Art Bell:  
 I appreciate the call, sir. Okay. And the word to C H E D. You know they're experimenting with us up there, and who knows what the Canadian people are going to think of us? Crazy Americanos.
 
-[02:17:09] Caller 10:  
+[02:17:09] Art Bell:  
 No
 
 [02:17:10] Art Bell:  
 Doubt. Wildcard line, you're on the air.
 
-[02:17:12] Caller 10:  
+[02:17:12] Caller 11:  
 No, I just want just sleep paralysis.
 
 [02:17:14] Art Bell:  
 Yes,
 
-[02:17:15] Caller 10:  
+[02:17:15] Caller 11:  
 I suffered with this too, and I I thought maybe I was the only one.
 
 [02:17:20] Art Bell:  
 Obviously not.
 
-[02:17:21] Caller 10:  
+[02:17:21] Caller 11:  
 But boy, it it is really something, because you you're conscious, you know what's going on, or I do, but I cannot get up. I can't move.
 
 [02:17:32] Art Bell:  
 Can't even move a finger. And
 
-[02:17:33] Caller 10:  
+[02:17:33] Caller 11:  
 It just it just drives you crazy because you can hear things going on, you know what's going on, but you cannot you cannot move, and it's the honest truth. I just can't believe that so many people have it.
 
 [02:17:46] Art Bell:  
 Obviously so.
 
-[02:17:48] Caller 10:  
+[02:17:48] Caller 11:  
 But anyway, I just wanted to share that, and wanted to say one other thing.
 
 [02:17:52] Art Bell:  
 Well, before you do, have you ever let it go, or have you always fought it?
 
-[02:17:57] Caller 10:  
+[02:17:57] Caller 11:  
 I I I fight it and fight it and try to get up, and I, I, I think well, if I can just get up, it'll go away. So I fight it, but I cannot get up. So I just relax, and and and just try to stay relaxed for a while, and then it seems like after thirty seconds, forty-five seconds, then I can, if I try to move suddenly,
 
 [02:18:25] Art Bell:  
 I can
 
-[02:18:25] Caller 10:  
+[02:18:25] Caller 11:  
 See now. You can snap out of it. I don't know what it is. It's so weird.
 
 [02:18:29] Art Bell:  
 That's very interesting.
 
-[02:18:30] Caller 10:  
+[02:18:30] Caller 11:  
 It is so weird. It is so weird. It's such a weird thing. I feel for anybody that has it because it just drives you crazy.
 
 [02:18:37] Art Bell:  
 I understand. I I appreciate your call. I'll tell you something. I saw a movie, a number of years ago, a lot of years ago, called Johnny Got His Gun. If you ever get a chance to see that movie, if it can be rented, go rent it. It's probably the ultimate horror. It concerned-I'm trying to remember now. I think it was during the Civil War era. But it was a fellow who was wounded, shot almost critically, and went into a coma for all the world to see and know. He was in a coma. Only imagine the nightmare, the horror. He really wasn't in a coma. He could hear everything going on around him. He could hear the doctors and the nurses, and this went on for years. Could hear everybody around him, and it dealt with his inner feelings as he went through this and in the horror of that, to be there and to not be there. To the outside world, you're in an irreversible coma, alive and dead, but in fact, conscious enough so you're hearing everything, unable to move a muscle, unable to open your eyes, unable to communicate in any way with the outside world, and yet to be conscious and to hear what's going on. Imagine the horror of that. I think it was called Johnny Got His Gun. That just came to mind. A kind of a long-term sleep paralysis. Wildcard line, you're on the air. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
 
-[02:20:27] Caller 11:  
+[02:20:27] Caller 12:  
 Hi. Hi. Is this right there?
 
 [02:20:30] Art Bell:  
 It is.
 
-[02:20:32] Caller 11:  
+[02:20:32] Caller 12:  
 Well, oh my goodness, I'm listening to you talking to someone else on the radio.
 
 [02:20:37] Art Bell:  
 Well, now, dear, you know the instruction is to turn your radio off when you don't.
 
-[02:20:41] Caller 11:  
+[02:20:41] Caller 12:  
 Well, I just did, but you were speaking with someone else as I was turning it off.
 
 [02:20:45] Art Bell:  
 That's because we have a time delay, my dear, and that's why you're instructed to turn down the radio because
 
-[02:20:50] Caller 11:  
+[02:20:50] Caller 12:  
 It will confuse you. Okay, well, it's so great to speak with you. I've been trying so long to get a hold of you. And please wish Ramona my very best. I think she's a sweetheart.
 
 [02:21:03] Art Bell:  
 I will.
 
-[02:21:04] Caller 11:  
+[02:21:04] Caller 12:  
 Okay, and God, I was listening to the fellow that you had on the air a while ago. His name David John.
 
 [02:21:19] Art Bell:  
 Yes.
 
-[02:21:20] Caller 11:  
+[02:21:20] Caller 12:  
 And he was talking about playing things backwards and dyslexia.
 
 [02:21:25] Art Bell:  
 Yes.
 
-[02:21:26] Caller 11:  
+[02:21:26] Caller 12:  
 And as a child, from about one to three, I was extremely dyslexic, and everything I said was backwards, and nobody understood me.
 
 [02:21:35] Art Bell:  
 You know, I wonder if dyslexics can hear reverse speech.
 
-[02:21:40] Caller 11:  
+[02:21:40] Caller 12:  
 I don't know. I heard what they said; it made sense to me, but nothing that I said to them made any sense at all.
 
 [02:21:47] Art Bell:  
 But
 
-[02:21:48] Caller 11:  
+[02:21:48] Caller 12:  
 It made perfect sense to me.
 
 [02:21:51] Art Bell:  
 I wonder if a dyslexic speaking could be put into a computer and reversed, and it would make sense.
 
-[02:21:59] Caller 11:  
+[02:21:59] Caller 12:  
 Well, that would be interesting.
 
 [02:22:00] Art Bell:  
 I think
 
-[02:22:01] Caller 11:  
+[02:22:01] Caller 12:  
 Maybe it could.
 
 [02:22:03] Art Bell:  
 You never know.
 
-[02:22:04] Caller 11:  
+[02:22:04] Caller 12:  
 But eventually, I learned to turn it around by myself, by copycatting what they were saying. And I had an interesting story I wanted to share with you.
 
 [02:22:17] Art Bell:  
 Yes.
 
-[02:22:17] Caller 11:  
+[02:22:17] Caller 12:  
 It would probably be more apropos on one of your ghost stories days, but a friend of mine, when we were in California, went to the Tohono Canyon.
 
 [02:22:31] Art Bell:  
 Right.
 
-[02:22:33] Caller 11:  
+[02:22:33] Caller 12:  
 And there were these little flat rocks that sat about oh two feet above this little pool of water, and there was a little stream that went down into the pool and then on you know on its merry way.
 
 [02:22:45] Art Bell:  
 Yuck.
 
-[02:22:46] Caller 11:  
+[02:22:46] Caller 12:  
 And I had just had a very extremely traumatic experience. I had been raped, and I was telling my boyfriend about it, and we both were just very traumatized.
 
 [02:23:05] Art Bell:  
 Of course.
 
-[02:23:06] Caller 11:  
+[02:23:06] Caller 12:  
 And suddenly, every sound stopped. It was like we were in a vacuum.
 
 [02:23:13] Art Bell:  
 Yes.
 
-[02:23:18] Caller 11:  
+[02:23:18] Caller 12:  
 Usually the crickets there are deafening. Nothing. Nothing. No. And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
 
 [02:23:42] Unknown Speaker 67:  
 Huh.
 
-[02:23:42] Caller 11:  
+[02:23:42] Caller 12:  
 And I looked off to my side and I saw two little shoes with little socks rolled neatly in them. And I became extremely frightened and I screamed at George. George, get up, get up! I want to go! I want to go! And he was just like he was just like stuck where he was. He couldn't think or even hear me.
 
 [02:24:05] Art Bell:  
 Was he seeing this too?
 
-[02:24:07] Caller 11:  
+[02:24:07] Caller 12:  
 Yes, but at the time I didn't know that. And then finally I shook him, and he came around. He jumped up and literally picked me up my feet and ran up this little sandy incline, and we jumped into the convertible with the top down, and started driving up out of the canyon. And I said, " Why did you carry me?" And he says, " Because there were snakes and lizards crawling all over your feet." And as we were going up out of the canyon, I heard the first sound. it was a clip clop, clip clop, clip clop, and here came a man on a black horse that looked like Abraham Lincoln, with the hat, cape, all black the whole bit.
 
 [02:25:00] Art Bell:  
 Maybe it was
 
-[02:25:02] Caller 11:  
+[02:25:02] Caller 12:  
 A. And that was the only sound we heard.
 
 [02:25:05] Art Bell:  
 So what do you what do you make out of all that?
 
-[02:25:07] Caller 11:  
+[02:25:07] Caller 12:  
 I don't know. I've talked to a lot of different people, and they said that I'm a sensitive, that I that I may have seen something from the past.
 
 [02:25:19] Art Bell:  
 You weren't pregnant, were you?
 
-[02:25:21] Caller 11:  
+[02:25:21] Caller 12:  
 No.
 
 [02:25:22] Art Bell:  
 So it wasn't something from the future.
 
-[02:25:24] Caller 11:  
+[02:25:24] Caller 12:  
 No, I was only sixteen.
 
 [02:25:26] Art Bell:  
 All right, I I appreciate your call, and I don't know what to make out of that. I don't know what to make out of that, and apparently you don't either. Maybe it was just a result of the trauma that you described. I don't know. What do you say about those things? It's not yet October. West of the Rockies, you're on the air.
 
-[02:25:48] Caller 12:  
+[02:25:48] Caller 13:  
 Good morning, Art.
 
 [02:25:49] Art Bell:  
 Good morning.
 
-[02:25:50] Caller 12:  
+[02:25:50] Caller 13:  
 I enjoyed your guest, David John Oates.
 
 [02:25:52] Art Bell:  
 Yes, wasn't that something? It
 
-[02:25:54] Caller 12:  
+[02:25:54] Caller 13:  
 Really was. It's one of the only guests I've listened to. A lot of your guests they gave me goosebumps.
 
 [02:26:00] Art Bell:  
 It gave me goosebumps too. You know what? You know the one that really got to me. I mean, there was there were many good ones, but the one that really got to me was a child. The child that said, " What's that? "
 
-[02:26:13] Caller 12:  
+[02:26:13] Caller 13:  
 Yeah, and actually the first one, the Bob Dole, it's an honor. Got to me.
 
 [02:26:17] Art Bell:  
 Yeah.
 
-[02:26:20] Caller 12:  
+[02:26:20] Caller 13:  
 The sing-songy portion of it. That's what made me uncomfortable. You can tell the sing-song.
 
 [02:26:28] Art Bell:  
 You can tell when you're getting a reverse speech message. Message, boy, I'm having trouble myself because it is sing-songy, and yes, I clearly heard that.
 
-[02:26:37] Caller 12:  
+[02:26:37] Caller 13:  
 And that made me. It just about had a, I don't know, an evil ring to it. And I and I don't want to. That's only kind of. That's the only words I can come up with. It or an uncomfortable. It it it made the hair on my arms stand up. The sing-songy portion of
 
 [02:26:54] Art Bell:  
 It. Yes, I understand.
 
-[02:26:56] Caller 12:  
+[02:26:56] Caller 13:  
 Very uncomfortable. I wonder if any of the other listeners got that.
 
 [02:26:58] Art Bell:  
 All right, we'll ask. What about it? Did any of the rest of you get the same feeling? I did. I did. I was a little in doubt of doing this interview tonight, frankly. I was a little in doubt, but I was intrigued enough to go ahead with it, and I now feel that I was absolutely correct to have gone ahead with it. No matter what you think of it, it was intriguing, very, very, very intriguing, and there are certain aspects of it that ring true to me. And the one with the baby got to me. I'll tell you, it stood the hair up on my arms too, because that is exactly what you would expect a child to say. What's that? I mean, you're holding a tape recorder in front of its little, little gurgling face, and so if it were to say something, that would be what it would say. The natural curiosity of a child. No, it was absolutely fascinating, and I bet a lot of other people feel just about the same way. You know, it's first exposure to something new. Wildcard line, you're on the air.
 
-[02:28:05] Caller 13 (Mike):  
+[02:28:05] Caller 14 (Mike):  
 Hi, Art. This Mike in Kansas.
 
 [02:28:08] Art Bell:  
 Hi, Mike.
 
-[02:28:09] Caller 13 (Mike):  
+[02:28:09] Caller 14 (Mike):  
 Hi. Great interview there earlier.
 
 [02:28:11] Art Bell:  
 Yeah, thank you.
 
-[02:28:12] Caller 13 (Mike):  
+[02:28:12] Caller 14 (Mike):  
 About this sleep paralysis, I used to suffer from that.
 
 [02:28:16] Art Bell:  
 And was it as he described?
 
-[02:28:20] Caller 13 (Mike):  
+[02:28:20] Caller 14 (Mike):  
 No, my symptoms were somewhat different. Although I, I did some of them were the same. For instance, the, I do think it has something to do with astro projection. I used to hear a hum and be able to actually feel a vibration at the top base of my spine in my head.
 
 [02:28:37] Art Bell:  
 Now you know a medical doctor might say it's a form of sleep sleep apnea that your your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the the humming and the vibration you feel. What do you think?
 
-[02:28:57] Caller 13 (Mike):  
+[02:28:57] Caller 14 (Mike):  
 I don't think so. A couple other different symptoms I had. I wouldn't ever be able to see anything, but I could hear. You know, like if the radio was on, I could you know make out what they were saying and be able to repeat it when I woke up.
 
 [02:29:12] Art Bell:  
 Sure.
 
-[02:29:13] Caller 13 (Mike):  
+[02:29:13] Caller 14 (Mike):  
 And as far as moving goes, I either had a choice I could drift back off into sleep, or I could fight it. You know, and if I really, really concentrated on one body part, I could move that one body part. But it would take everything I had.
 
 [02:29:29] Art Bell:  
 Maybe you just had partial paralysis.
 
-[02:29:32] Caller 13 (Mike):  
+[02:29:32] Caller 14 (Mike):  
 No, the whole. I mean, I try to move my whole body at once, and it won't move. But yet, if I concentrated on just one little body part, I mean, I had to give it everything I had just to concentrate. I could move that one body part.
 
 [02:29:47] Art Bell:  
 That would frighten me. You see, though you were able to do something, he was not. No matter how he tried, you recall he said he couldn't move. And when he finally did get some movement, it wasn't real movement. His hand stayed in place, and it was as though he was lifting his arm or his hand out of its physical structure.
 
-[02:30:07] Caller 13 (Mike):  
+[02:30:07] Caller 14 (Mike):  
 Well, when I first encountered this, it was very scary. But I was able, you know, like if I was laying on a couch next to the edge there.
 
 [02:30:15] Art Bell:  
 Right.
 
-[02:30:15] Caller 13 (Mike):  
+[02:30:15] Caller 14 (Mike):  
 If i concentrate it real, real hard, I mean, you know, it seemed like it would take forever to do it. I could concentrate real hard and say I'm going to throw myself off this couch and catch myself, you know, in order to come out of it. You know, I had to. It was such as I wanted to come out of it so bad, but yet I couldn't, you know, move. You know, if I concentrate real hard, I could throw myself off the couch and, if I catch myself and then wake up.
 
 [02:30:42] Art Bell:  
 Very scary.
 
-[02:30:43] Caller 13 (Mike):  
+[02:30:43] Caller 14 (Mike):  
 One time I didn't remember to catch myself. Landed right on my
 
 [02:30:47] Art Bell:  
@@ -2584,31 +2584,31 @@ Face. All right, my friend. Thank you. I I have not had sleep paralysis, but I h
 [02:33:11] Art Bell:  
 Quickening. This is quickening material, and if you have children in the room, get them out. I'm serious, get children out of the room. I'm going to read this to you because it comes from a legitimate newspaper, the Orange County Register, but it is it's horrible. It's really horrible. And if this doesn't exemplify what we're going through as a society right now, I'll just read it. It's entitled " Woman's Death Caused by explosive in body. A naked woman found lying along a highway near Syracuse, New York, was killed by an explosive device that had been inserted into her body. The district attorney said, " This was a horrible, horrible way to die." William Fitzpatrick said all that on Tuesday. Carol Ryan, 42, of Syracuse, was found September 1st in Jamesville, outside Syracuse. She died at a hospital. An explosive had been inserted into her vagina and then detonated. Emergency workers who treated her were given counseling. Police said they had no suspects and asked for the FBI's help. Now, you tell me that we're not in one sick society. Who would do such a thing? West of the Rockies, you're on the air.
 
-[02:34:53] Caller 14 (Matt):  
+[02:34:53] Caller 15 (Matt):  
 Hello, Arch.
 
 [02:34:54] Art Bell:  
 Hi.
 
-[02:34:55] Caller 14 (Matt):  
+[02:34:55] Caller 15 (Matt):  
 Hey, it's Matt from Idaho Falls.
 
 [02:34:57] Art Bell:  
 Hi, Matt.
 
-[02:34:57] Caller 14 (Matt):  
+[02:34:57] Caller 15 (Matt):  
 KID, man.
 
 [02:34:58] Art Bell:  
 Yes, sir.
 
-[02:35:00] Caller 14 (Matt):  
+[02:35:00] Caller 15 (Matt):  
 A couple things. The reverse beat stuff was fascinating.
 
 [02:35:03] Art Bell:  
 Oh, yes, it was. I
 
-[02:35:06] Caller 14 (Matt):  
+[02:35:06] Caller 15 (Matt):  
 Was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
 
 [02:35:12] Unknown Speaker 70:  
@@ -2617,118 +2617,118 @@ The
 [02:35:12] Art Bell:  
 Masking, yes.
 
-[02:35:13] Caller 14 (Matt):  
+[02:35:13] Caller 15 (Matt):  
 Yeah, that was stairway to heaven. Had a couple interesting things.
 
 [02:35:17] Art Bell:  
 That's right.
 
-[02:35:17] Caller 14 (Matt):  
+[02:35:17] Caller 15 (Matt):  
 That were quite clear.
 
 [02:35:18] Art Bell:  
 Yes.
 
-[02:35:19] Caller 14 (Matt):  
+[02:35:19] Caller 15 (Matt):  
 But that was really interesting. The other thing, the main thing I wanted to touch on was living out here in conservative land. I'm kind of a rarity among a lot of my friends, but I really applauded his his deal to put aside some land in Utah, and I support that. And I also supported the oh, he kept that New World mine from Northern Yellowstone.
 
 [02:35:45] Art Bell:  
 Oh, yep. Look, I'm not totally oblivious to environmental concerns, but I can't say that I know enough about the land in Utah to know that all of that should have been put away.
 
-[02:36:00] Caller 14 (Matt):  
+[02:36:00] Caller 15 (Matt):  
 Yeah,
 
 [02:36:00] Art Bell:  
 I know Bryce is one beautiful place. Oh, I wouldn't want to see it hurt.
 
-[02:36:04] Caller 14 (Matt):  
+[02:36:04] Caller 15 (Matt):  
 And back to the thing about the the reverse speech. Don't you see that that sing-song quality? If you listen to it, doesn't it sound suspiciously like a whale song?
 
 [02:36:14] Art Bell:  
 Yes,
 
-[02:36:15] Caller 14 (Matt):  
+[02:36:15] Caller 15 (Matt):  
 If you listen to it.
 
 [02:36:16] Art Bell:  
 Yes,
 
-[02:36:17] Caller 14 (Matt):  
+[02:36:17] Caller 15 (Matt):  
 It's you know perhaps maybe you know scientists are going to have to look at the origins of speech going back a lot further than.
 
 [02:36:25] Art Bell:  
 I I think this is going to open up a line of research, and I I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion. Mm-hmm. It's there's something about it that rings true.
 
-[02:36:45] Caller 14 (Matt):  
+[02:36:45] Caller 15 (Matt):  
 Well, with the like you said, the ones with the little kids, you know, you know, you listen to it, you think, oh, you know, what a bunch of gibberish. But it was so queer backwards, and yes, again that sing-song equality to it.
 
-[02:36:59] Caller 14 (Matt):  
+[02:36:59] Caller 15 (Matt):  
 Yes, was boy, I, you know, my thought was, boy, that almost sounds like a whale song.
 
 [02:37:04] Art Bell:  
 It's a good observation. It's a good observation, sir. I there's a lot of things. Thank you. and a lot of people who tuned in later aren't going to know what we're talking about, but it was the most remarkable couple of hours. If you don't get the first part of the program, you really need to contact your affiliate, whoever you're listening, whatever radio station you're listening to right now. Contact them and ask them to carry first part of the program because there are many times when we do that kind of thing. And this was one that should not have been missed. So contact your affiliate and politely request they carry more of the program. East of the Rockies, you're on the air. Hi. Hey there, Art.
 
-[02:37:49] Caller 15:  
+[02:37:49] Caller 16:  
 Hi. What's up? I'd like to ask you if you're familiar with two different people and one organization. I'll start with the two different people. One is a guy named Truax a while back that was trying to build his own rocket and put a guy in space, and I never heard from him again.
 
 [02:38:09] Art Bell:  
 Maybe he became his own test subject.
 
-[02:38:12] Caller 15:  
+[02:38:12] Caller 16:  
 Ah, no. I he up in Omni magazine and a couple other publications. He was he was buying used parts from the government.
 
 [02:38:24] Art Bell:  
 I don't think it's lawful to to launch your own spacecraft. You
 
-[02:38:27] Caller 15:  
+[02:38:27] Caller 16:  
 Know, I think I think that's what he ran into. I think that's probably why I never heard of him
 
 [02:38:31] Art Bell:  
 Again. Yeah, I think that NASA actually shut down a couple of efforts like that. Yeah,
 
-[02:38:36] Caller 15:  
+[02:38:36] Caller 16:  
 We were talking about why it has no private enterprise done that. A caller was the other night asking about that.
 
 [02:38:43] Art Bell:  
 Yes.
 
-[02:38:43] Caller 15:  
+[02:38:43] Caller 16:  
 And I just thought I'd mention his name again and see if anybody knew what happened to him.
 
 [02:38:48] Art Bell:  
 All right.
 
-[02:38:48] Caller 15:  
+[02:38:48] Caller 16:  
 The other person is I'm not sure if it's male or female, but there was someone named T. B. Palwicki that wrote a book called How to Build a Flying Saucer.
 
 [02:39:01] Art Bell:  
 Saucer. I've there was an article that appeared on the internet and I've got a copy of it. It's called How to Build a Flying Saucer, and by God it tells you how to build one.
 
-[02:39:09] Caller 15:  
+[02:39:09] Caller 16:  
 Yeah, and I had read it like a long time ago and had stuck the copy away and didn't think very much else about it. It's basically armchair physicist type stuff, but there's some interesting things in there about the pyramids, and there's also some interesting things in there about relating back to the disc and arts parts, the the laminated disc of magnesium and bismuth.
 
 [02:39:38] Art Bell:  
 Really?
 
-[02:39:39] Caller 15:  
+[02:39:39] Caller 16:  
 Well, no, not directly, but he does talk about rotating discs and mass moving in eccentric orbits.
 
 [02:39:50] Art Bell:  
 So, in other words, you related it to what we know about art's parts so far.
 
-[02:39:54] Caller 15:  
+[02:39:54] Caller 16:  
 Yeah. Well, I went and picked it back up and read it again, and I'm not so sure if he knew what he was hitting on. I mean, we as humans with this technology, at least I feel kind of like a gorilla trying to play a
 
 [02:40:09] Art Bell:  
 Violin.
 
-[02:40:09] Caller 15:  
+[02:40:09] Caller 16:  
 But but it did interest me that the eccentric, erratic, supposedly erratic movement on the generator that this with the last test you did.
 
 [02:40:22] Art Bell:  
 Yes, sir.
 
-[02:40:24] Caller 15:  
+[02:40:24] Caller 16:  
 The fact that it, the the motion, she was describing the motion. I'd like to see that video if there's video of it, because I would like to know if, like, perhaps it's doing an eccentric.
 
 [02:40:38] Art Bell:  
@@ -2737,160 +2737,160 @@ All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to
 [02:42:54] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:42:56] Caller 16:  
+[02:42:56] Caller 17:  
 Hi, Art. This is nonpartisan Tim in San Diego.
 
 [02:42:59] Art Bell:  
 How you doing? A
 
-[02:43:00] Caller 16:  
+[02:43:00] Caller 17:  
 Long time no talk.
 
 [02:43:01] Art Bell:  
 It has been a while. I
 
-[02:43:03] Caller 16:  
+[02:43:03] Caller 17:  
 Wanted to discuss the whole thing about marriage, same sex and otherwise.
 
 [02:43:08] Art Bell:  
 All right.
 
-[02:43:08] Caller 16:  
+[02:43:08] Caller 17:  
 I think one of the problems, the main problem that we're running into, is the non-separation of church and state again. And we've got a marriage that's defined by religious definition.
 
 [02:43:23] Art Bell:  
 Holy matrimony.
 
-[02:43:25] Caller 16:  
+[02:43:25] Caller 17:  
 That's right. And I think you said that you felt the courts would have ultimately decide that same-sex marriage should be legal.
 
 [02:43:36] Art Bell:  
 I believe they will. Yes.
 
-[02:43:37] Caller 16:  
+[02:43:37] Caller 17:  
 I think you're probably right. If you look at, if you remember Rod Hudson, who turned out to be gay, and after he died, his partner, you know, was awarded by the courts the same type of settlement that a heterosexual couple would have been awarded.
 
 [02:43:58] Art Bell:  
 Yes.
 
-[02:43:58] Caller 16:  
+[02:43:58] Caller 17:  
 So I don't see how the courts can.
 
 [02:44:00] Art Bell:  
 I well, I think it's obvious. I mean, if you look at what the inability of the court in Hawaii to come up with any reason why it should not be, and their challenge back to the state to either come up with a reason why it should not be, or in effect saying it will be, then I think you're going to see the U.S. Supreme Court with the exact same problem.
 
-[02:44:21] Caller 16:  
+[02:44:21] Caller 17:  
 That's right. That's right. Like it or not, I think ultimately the courts are going to decide that that homosexuals have the same right to yes.
 
 [02:44:30] Art Bell:  
 But but for me, the answer will remain not. I will not like it.
 
-[02:44:35] Caller 16:  
+[02:44:35] Caller 17:  
 No, I won't like it either. I personally don't like the whole idea of of any couple being able to reap all kinds of special benefits because they decide to get married.
 
 [02:44:46] Art Bell:  
 Well, that's what you. But see, really, the academic arguments on their side because they will not receive special benefits. That is to say, not any more special than you receive for being married if you are, or any heterosexual couple receives, they simply want equal benefits, and the academic argument is really on their side, and the lawful argument ultimately may be on their side, and the only arguments against them, frankly, are prejudicial, emotional, conditioned, and very real, but they just don't hold water in court. First time caller line, you're on the air. Hi.
 
-[02:45:33] Caller 17:  
+[02:45:33] Caller 18:  
 Hi, Art.
 
 [02:45:35] Art Bell:  
 Yes.
 
-[02:45:35] Caller 17:  
+[02:45:35] Caller 18:  
 I can't believe I'm talking
 
 [02:45:36] Art Bell:  
 To you. Well, you are. Where are you?
 
-[02:45:38] Caller 17:  
+[02:45:38] Caller 18:  
 In San Diego.
 
 [02:45:39] Art Bell:  
 Okay.
 
-[02:45:39] Caller 17:  
+[02:45:39] Caller 18:  
 First time caller line. K F M
 
 [02:45:41] Art Bell:  
 B.
 
-[02:45:42] Caller 17:  
+[02:45:42] Caller 18:  
 Yes. Yes. About the sleep paralysis.
 
 [02:45:45] Art Bell:  
 Yes.
 
-[02:45:46] Caller 17:  
+[02:45:46] Caller 18:  
 I have suffered from that for as long as I can remember, and within the last year, I decided to experiment with it because I was frozen there anyway.
 
 [02:45:58] Art Bell:  
 Sure.
 
-[02:45:59] Caller 17:  
+[02:45:59] Caller 18:  
 I couldn't do anything else, and I started having that floaty feeling. Well, the the buzz in my head and that. You
 
 [02:46:07] Art Bell:  
 Really? You too? Huh?
 
-[02:46:09] Caller 17:  
+[02:46:09] Caller 18:  
 It's icky, but so I went with it, and I started like leaving my body, and I'd get up to the ceiling of my bedroom floor, and I'd be afraid to go through it, so I pull back. And but then other then I, the next time it happened, I decided to go all the way, and I just went. I don't know where I went, and came back and decided I really didn't like this. So please don't do it to me again. And I really haven't had it.
 
 [02:46:41] Art Bell:  
 Well, that's amazing. I see. I on the one hand, you want to say it's a a kind of a seizure. Some doctors will say that grand mal or whatever. but from what you've just said, I I that's something different. Fascinating. You you say you don't know where you went?
 
-[02:47:02] Caller 17:  
+[02:47:02] Caller 18:  
 No, it was like it was more kind of a dark place, I guess. there were like colored things. I thought that I was just having terrible migraine headaches because that that was the result of it. Afterwards, that that that intense buzzing and vibrations that that felt was just real bad migraine headaches. But listening to people, I've never heard of anyone else having that. I thought this was uniquely my own experience. So I'm like, wow, there's others out there too. It's illuminating to me.
 
 [02:47:40] Art Bell:  
 I I appreciate the call, and I can I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying. I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeins, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date. When, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, " No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
 
-[02:50:01] Caller 18 (Jane):  
+[02:50:01] Caller 19 (Jane):  
 Hey, good morning.
 
 [02:50:02] Art Bell:  
 Good morning.
 
-[02:50:03] Caller 18 (Jane):  
+[02:50:03] Caller 19 (Jane):  
 I'm Jane from Tennessee.
 
 [02:50:05] Art Bell:  
 Well, glad to have you, and I like your accent, Jane.
 
-[02:50:07] Caller 18 (Jane):  
+[02:50:07] Caller 19 (Jane):  
 I want to make two three comments. The reverse speech that was very very interesting, but like a previous caller said, I got goosebumps also.
 
-[02:50:18] Caller 18 (Jane):  
+[02:50:18] Caller 19 (Jane):  
 I missed the first hour, and I want to ask a couple of quick questions.
 
 [02:50:22] Art Bell:  
 All right. Did
 
-[02:50:23] Caller 18 (Jane):  
+[02:50:23] Caller 19 (Jane):  
 He say that his stutter led him into that line of work, like to study speech?
 
 [02:50:30] Art Bell:  
 That's correct. Yes. Obviously, he would be very very interested in speech patterns, and so that's what led him there. Sure.
 
-[02:50:37] Caller 18 (Jane):  
+[02:50:37] Caller 19 (Jane):  
 Yeah. Okay. And did you? And then another caller said something about rock music and backward masking. Did y'all talk about that?
 
 [02:50:44] Art Bell:  
 We did, but it is not the same thing. Not the same thing. Most back masking is done intentionally.
 
-[02:50:50] Caller 18 (Jane):  
+[02:50:50] Caller 19 (Jane):  
 Yes.
 
 [02:50:51] Art Bell:  
 All right.
 
-[02:50:52] Caller 18 (Jane):  
+[02:50:52] Caller 19 (Jane):  
 I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing. Yes. Recently, I heard show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
 
 [02:51:09] Art Bell:  
 Yes,
 
-[02:51:10] Caller 18 (Jane):  
+[02:51:10] Caller 19 (Jane):  
 You're you you are paralyzed. She said because if you didn't, you would get up and act out your dreams. So I don't know if that's the same thing that your other callers are talking about, but maybe they're just dreaming.
 
 [02:51:23] Art Bell:  
@@ -2899,13 +2899,13 @@ I I don't think so.
 [02:51:26] Unknown Speaker 75:  
 I've
 
-[02:51:27] Caller 18 (Jane):  
+[02:51:27] Caller 19 (Jane):  
 Never had it. I hope it never happens to me.
 
 [02:51:29] Art Bell:  
 It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself. Yeah,
 
-[02:51:36] Caller 18 (Jane):  
+[02:51:36] Caller 19 (Jane):  
 That was that was
 
 [02:51:38] Art Bell:  
@@ -2914,13 +2914,13 @@ Interesting.
 [02:51:39] Unknown Speaker 76:  
 Interesting.
 
-[02:51:39] Caller 18 (Jane):  
+[02:51:39] Caller 19 (Jane):  
 And then one other comment about the reverse speech when I think it was a fax. They said, did he ever study animals? Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
 Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You want to record your parrot?
 
-[02:52:02] Caller 18 (Jane):  
+[02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
 [02:52:03] Unknown Speaker 78:  
@@ -2929,43 +2929,43 @@ Okay,
 [02:52:04] Art Bell:  
 That's
 
-[02:52:04] Caller 18 (Jane):  
+[02:52:04] Caller 19 (Jane):  
 All I had this morning, and it was a really good show. Maybe you could have him again.
 
 [02:52:08] Art Bell:  
 Ah, no doubt. Yeah, Pollywanna cracker really means dumb, stupid human. I'm hungry. East of the Rockies, you're on the air.
 
-[02:52:17] Caller 19:  
+[02:52:17] Caller 20:  
 Hi, this is Kristen Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it it helps quite a lot to move your neck if you if you feel the need to want to move much more quickly. But
 
 [02:52:37] Art Bell:  
 Well, a lot of people can't move at all.
 
-[02:52:40] Caller 19:  
+[02:52:40] Caller 20:  
 Well, this has helped, but I've I found that moving my neck doesn't much faster. And the the it said that the energy comes in through your medulla oblongata at the the base of your your spine or the base your neck. I mean. And what did you
 
 [02:52:55] Art Bell:  
 Well, sir? What what did you think of the man who talked about the motor part of your brain and sleepwalking versus the intellectual part of your brain and sleep paralysis?
 
-[02:53:07] Caller 19:  
+[02:53:07] Caller 20:  
 I don't know, but I believe your astral body resynchronizes with your physical body, and you just need to give it time.
 
 [02:53:14] Art Bell:  
 Well, right now my physical body has got to end the program.
 
-[02:53:18] Caller 19:  
+[02:53:18] Caller 20:  
 Oh, thank you.
 
 [02:53:18] Art Bell:  
 Because that's it. So you you know what the honors are?
 
-[02:53:22] Caller 19:  
+[02:53:22] Caller 20:  
 I believe so.
 
 [02:53:24] Art Bell:  
 Well, it’s been a while. All right. Well, let's hear your best shot.
 
-[02:53:27] Caller 19:  
+[02:53:27] Caller 20:  
 Oh, good night, America.
 
 [02:53:30] Art Bell:  

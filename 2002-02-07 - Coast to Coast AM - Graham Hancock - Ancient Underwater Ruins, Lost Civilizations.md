@@ -635,13 +635,13 @@ Yes. All right. Well, I'm not going there. But you might want to, I don't know, 
 [01:11:35] Art Bell:  
 Anomalous line, I guess we'll call it possessed or timeline, whatever. You're on the air.
 
-[01:11:39] Caller 29 (Elvis Presley):  
+[01:11:39] Caller 14 (Elvis Presley):  
 Hello, this is Elvis Presley.
 
 [01:11:41] Art Bell:  
 This is Elvis Presley?
 
-[01:11:43] Caller 29 (Elvis Presley):  
+[01:11:43] Caller 14 (Elvis Presley):  
 That's right, this is Elvis Presley.
 
 [01:12:11] Ross Mitchell:  
@@ -1111,31 +1111,31 @@ Hold it right there for a second. We'll do a short break and be right back.
 [01:59:09] Art Bell:  
 First time caller line, you're on the air. Hello.
 
-[01:59:12] Caller 30:  
+[01:59:12] Caller 15:  
 How are you?
 
 [01:59:12] Art Bell:  
 I'm all right. How old are you?
 
-[01:59:14] Caller 30:  
+[01:59:14] Caller 15:  
 I'm thirteen.
 
 [01:59:15] Art Bell:  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[01:59:25] Caller 30:  
+[01:59:25] Caller 15:  
 I'll get a really high allowance.
 
 [01:59:28] Art Bell:  
 Like, how big?
 
-[01:59:29] Caller 30:  
+[01:59:29] Caller 15:  
 $50 each week.
 
 [01:59:31] Art Bell:  
 $50 a week?
 
-[01:59:33] Caller 30:  
+[01:59:33] Caller 15:  
 Yeah, I do so much around here.
 
 [01:59:54] Ross Mitchell:  
@@ -1350,25 +1350,25 @@ Yeah.
 [02:29:51] Art Bell:  
 Yeah. All right. Well, let's go to the phones. A lot of people want to ask you questions. West of the Rockies, you're on the air with Graham Hancock. Hello.
 
-[02:29:58] Caller 14 (Eileen):  
+[02:29:58] Caller 16 (Eileen):  
 Hi, is it me then?
 
 [02:29:59] Art Bell:  
 Hi. Where are you, even?
 
-[02:30:01] Caller 14 (Eileen):  
+[02:30:01] Caller 16 (Eileen):  
 I am in Idaho. This is Eileen.
 
 [02:30:03] Art Bell:  
 Oh, Eileen. I'm sorry. All right.
 
-[02:30:05] Caller 14 (Eileen):  
+[02:30:05] Caller 16 (Eileen):  
 Okay. I actually have a question, basically in regards to the debunkers of your theory. When I was in high school during my American history class, my history teacher had put to us, "Why does every culture have a flood story?" And then his response to that was because every culture has always been built on a waterfront, and you addressed that a little bit earlier. However, recently on PBS, I saw something that said that after or during one of the ice ages, I want to say it's the Bering Sea. I am probably wrong. There was-
 
 [02:30:41] Graham Hancock:  
 Bering Strait between Alaska and Siberia.
 
-[02:30:45] Caller 14 (Eileen):  
+[02:30:45] Caller 16 (Eileen):  
 Okay, that there was a break in the landmass that caused that did cause a very serious flood that was imprinted into the into humanity's subconscious, and everybody built a story around it, a myth around it. The thing is, is okay. That explains Europe. How does explain the fact that even Native Americans have a flood story?
 
 [02:31:08] Graham Hancock:  
@@ -1383,19 +1383,19 @@ No, no, there would be no incentive for announcing this at all.
 [02:32:35] Art Bell:  
 All right. Quite the opposite. Yeah. First time caller line, you're on the air with Graham Hancock. Hello.
 
-[02:32:40] Caller 15:  
+[02:32:40] Caller 17:  
 Hello. Hi. Hi, Graham.
 
 [02:32:43] Graham Hancock:  
 Hi.
 
-[02:32:44] Caller 15:  
+[02:32:44] Caller 17:  
 I wanted to ask if you could share an area where I could do some research on the biblical flood.
 
 [02:32:52] Graham Hancock:  
 Yeah. I know a gentleman who visits my website quite regularly, who is an expert on the subject and has very intriguing views about it. He's called Ward Sanford, and I suggest you check into my website, into the message board on my website, and have a look there. You'll see his name has come up if you run the search, and follow what he's been saying. I think you could find that very interesting.
 
-[02:33:24] Caller 15:  
+[02:33:24] Caller 17:  
 That's Ward Sanford.
 
 [02:33:26] Graham Hancock:  
@@ -1422,19 +1422,19 @@ Everything changes. The whole face of the Earth changes. One of the best ways to
 [02:36:00] Art Bell:  
 Wildcard line, you're on the air with Graham Hancock. Hello.
 
-[02:36:04] Caller 16 (Cap):  
+[02:36:04] Caller 18 (Cap):  
 Good morning, gentlemen.
 
 [02:36:05] Art Bell:  
 Good morning. Where are you, sir?
 
-[02:36:06] Caller 16 (Cap):  
+[02:36:06] Caller 18 (Cap):  
 This is Cap from near San Francisco.
 
 [02:36:08] Art Bell:  
 Okay.
 
-[02:36:10] Caller 16 (Cap):  
+[02:36:10] Caller 18 (Cap):  
 Graham, I do sincerely believe that perhaps your landslide theory on the city outside of Cuba is perhaps the wrong geological approach.
 
 [02:36:22] Graham Hancock:  
@@ -1461,25 +1461,25 @@ They're wise. They're wise to do so until they can deliver really persuasive pro
 [02:38:30] Art Bell:  
 All right, east of the Rockies, you're on the air with Graham Hancock. Hello.
 
-[02:38:33] Caller 17:  
+[02:38:33] Caller 19:  
 Good morning.
 
 [02:38:34] Art Bell:  
 Good morning, sir. Where are you?
 
-[02:38:35] Caller 17:  
+[02:38:35] Caller 19:  
 I'm down around Corpus Christi.
 
 [02:38:37] Art Bell:  
 Okay.
 
-[02:38:38] Caller 17:  
+[02:38:38] Caller 19:  
 I want to thank you for a great program, doc. You keep these truck drivers awake out here early in the morning.
 
 [02:38:42] Art Bell:  
 You're very welcome.
 
-[02:38:44] Caller 17:  
+[02:38:44] Caller 19:  
 Graham, you're talking about the great flood and everything, and how it covered up the coastal areas, and they're talking about quickening and the climate and the Arctic melt, and that it's going to cover up more coastlines. Does that mean in another ten thousand years, or eventually, the whole Earth is going to be covered with water?
 
 [02:39:03] Graham Hancock:  
@@ -1512,37 +1512,37 @@ Or how it may look. But it can be predictive as well. Absolutely.
 [02:40:50] Art Bell:  
 All right, west of the Rockies, you are on the air with Graham Hancock. Good morning.
 
-[02:40:54] Caller 18 (Jack):  
+[02:40:54] Caller 20 (Jack):  
 Okay, hi Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay. All right. We had a storm come in here of 70 mile an hour winds. It knocked down the poles. I have a 7,600 volt line in the front of my yard. It wasn't that I had emergency power. Well, I probably wouldn't be talking to you right now.
 
 [02:41:17] Art Bell:  
 Yeah, the whole world right now is experiencing-
 
-[02:41:19] Caller 18 (Jack):  
+[02:41:19] Caller 20 (Jack):  
 Yeah, and the weatherman couldn't predict it. It just it came in. You cannot believe it. It was awesome.
 
 [02:41:24] Art Bell:  
 I understand, sir. Do you have a question for Graham?
 
-[02:41:25] Caller 18 (Jack):  
+[02:41:25] Caller 20 (Jack):  
 Anyway, for Graham, yeah, you know, we're about what eleven thousand years past the what's considered the meltdown of the ice age, are we not?
 
 [02:41:36] Graham Hancock:  
 Well, it carried on until about seven thousand years ago. But if you were looking for a central focus of it, that would be roughly between fourteen and eleven thousand years ago.
 
-[02:41:46] Caller 18 (Jack):  
+[02:41:46] Caller 20 (Jack):  
 Yeah. Okay. Well, anyway, the thing is, I sit at sixty-five feet above. I'm on the on an inlet bay, is where I'm at. Anyway, I'm sixty-five feet above the bay. Anyway, but I was looking at this. They talk about if Antarctica melted off, that we'd have a rise of three hundred feet. Well, we've already risen what a hundred and fifty feet, have we not?
 
 [02:42:09] Graham Hancock:  
 Since the end of the ice age-
 
-[02:42:10] Caller 18 (Jack):  
+[02:42:10] Caller 20 (Jack):  
 More.
 
 [02:42:11] Graham Hancock:  
 The sea level rise since the end of the ice age has been 400 feet.
 
-[02:42:15] Caller 18 (Jack):  
+[02:42:15] Caller 20 (Jack):  
 Oh, okay. So the thing is, is I don't, we don't have too much more to go. Is is what you'll be saying?
 
 [02:42:20] Graham Hancock:  
@@ -1557,61 +1557,61 @@ Yeah, if it came a if it came as a slide of a massive quantity of ice at once, t
 [02:43:09] Art Bell:  
 Indeed. Wildcard line, you're on the air with Graham Hancock. Hello.
 
-[02:43:13] Caller 19 (Mike):  
+[02:43:13] Caller 21 (Mike):  
 Hi. This is Mike from Amargosa calling.
 
 [02:43:15] Art Bell:  
 Yes, sir.
 
-[02:43:16] Caller 19 (Mike):  
+[02:43:16] Caller 21 (Mike):  
 I wanted to say something about earthquakes in two of the areas that Graham described in India.
 
 [02:43:23] Graham Hancock:  
 Yeah.
 
-[02:43:24] Caller 19 (Mike):  
+[02:43:24] Caller 21 (Mike):  
 In October, there was a 0.6 earthquake in the ocean, 50 kilometers from Pondicherry.
 
 [02:43:31] Graham Hancock:  
 Yep.
 
-[02:43:32] Caller 19 (Mike):  
+[02:43:32] Caller 21 (Mike):  
 That's in the east on the east coast of India.
 
 [02:43:34] Graham Hancock:  
 Yeah. Yeah, southeast. Yeah.
 
-[02:43:35] Caller 19 (Mike):  
+[02:43:35] Caller 21 (Mike):  
 And it, I happened to be around 150 kilometers from there at the time, so I can tell you for sure there was an earthquake.
 
 [02:43:44] Graham Hancock:  
 Yep.
 
-[02:43:45] Caller 19 (Mike):  
+[02:43:45] Caller 21 (Mike):  
 And the Indian newspaper said that because of this Pondicherry quake, the scientists would have to redraw the earthquake zone map of India because previously they had not considered this to be an earthquake a high risk area.
 
 [02:43:59] Graham Hancock:  
 Yeah, that's very interesting. An earthquake. Now you say this was 200 kilometers offshore.
 
-[02:44:05] Caller 19 (Mike):  
+[02:44:05] Caller 21 (Mike):  
 Oh no, the 50 kilometers in the from Pondicherry towards the ocean. In other words, in the ocean, 50 kilometers from Pondicherry.
 
 [02:44:14] Graham Hancock:  
 I get you. Yeah, yeah. It is unusual. Earthquakes in that area are unusual. It's a stable. It's a stable part of the continent. Up in northern India, different matter, of course. In northwest India, very bad earthquakes as a result of mountain building processes there, but in southeast India no, it's supposed to be stable. So that is interesting.
 
-[02:44:33] Caller 19 (Mike):  
+[02:44:33] Caller 21 (Mike):  
 Yes, the one in the north, of course, was famous being devastating. The one in Gujarat.
 
 [02:44:38] Graham Hancock:  
 That's right. That was one of the worst earthquakes that have occurred for a very long time, and it had catastrophic effects in Gujarat, which can still be seen to this day because I was out there relatively recently. But that's an area where you expect earthquakes.
 
-[02:44:54] Caller 19 (Mike):  
+[02:44:54] Caller 21 (Mike):  
 Yeah.
 
 [02:44:55] Graham Hancock:  
 And
 
-[02:44:55] Caller 19 (Mike):  
+[02:44:55] Caller 21 (Mike):  
 Where they're regular, but in southeast India they're not. Yeah. Well, since with this new information, I guess they can be expected now there also. It would seem that two of these civilizations that are underwater may actually be an earthquake zone. So I thought that might be interesting.
 
 [02:45:09] Graham Hancock:  
@@ -1626,25 +1626,25 @@ And this relates. Sorry.
 [02:45:30] Art Bell:  
 Sorry, no, I'm sorry, Graham. I've got to take a break here. We're at the bottom of the hour. Hold on. Caller, very briefly, you're in Amargosa.
 
-[02:45:36] Caller 19 (Mike):  
+[02:45:36] Caller 21 (Mike):  
 Yeah.
 
 [02:45:37] Art Bell:  
 To what station are you listening?
 
-[02:45:39] Caller 19 (Mike):  
+[02:45:39] Caller 21 (Mike):  
 Well, right now, 95.1. 95.1.
 
 [02:45:44] Art Bell:  
 KNYE, sir.
 
-[02:45:48] Caller 19 (Mike):  
+[02:45:48] Caller 21 (Mike):  
 Oh, sorry.
 
 [02:45:48] Art Bell:  
 Thank you, and good morning.
 
-[02:45:51] Caller 19 (Mike):  
+[02:45:51] Caller 21 (Mike):  
 All righty, bye.
 
 [02:45:52] Art Bell:  
@@ -1665,25 +1665,25 @@ Thank you.
 [02:50:43] Art Bell:  
 Lots and lots of people waiting to speak with you. So here we go. First time caller line, your turn with Graham Hancock. Good morning.
 
-[02:50:51] Caller 20:  
+[02:50:51] Caller 22:  
 Good morning, Art. How are you?
 
 [02:50:53] Art Bell:  
 Just fine. Where are you?
 
-[02:50:54] Caller 20:  
+[02:50:54] Caller 22:  
 I'm calling from Yakima. Listening to 1280 KIT in Washington.
 
 [02:50:59] Art Bell:  
 All right.
 
-[02:51:00] Caller 20:  
+[02:51:00] Caller 22:  
 Hey, Graham, got a question for you. Are you familiar with the Pacific Northwest area?
 
 [02:51:05] Graham Hancock:  
 I'm not extremely familiar with it, of course. I've been to you're talking Seattle and this kind of area. Yeah, I've been there, but not very familiar with it.
 
-[02:51:13] Caller 20:  
+[02:51:13] Caller 22:  
 Not very familiar with it. Okay. Well, my question was on the same topic as the last caller. In the past couple of years, we've had a lot of activity up here with earthquakes and so on and so forth. My curious thought is, what are your predictions within the next couple of years? What do you foresee happening with the Seattle area?
 
 [02:51:32] Graham Hancock:  
@@ -1692,19 +1692,19 @@ You know, I'm not really in the prediction business. I particularly local predic
 [02:51:48] Art Bell:  
 I respect that enormously. We have plenty of people who do make those predictions. Wildcard line, you're on the air with Graham Hancock. Good morning.
 
-[02:51:56] Caller 21:  
+[02:51:56] Caller 23:  
 Good morning, Art. Morning, Graham.
 
 [02:51:58] Graham Hancock:  
 Hi.
 
-[02:51:58] Caller 21:  
+[02:51:58] Caller 23:  
 I'm calling from just outside of Kansas City. I'm listening to 1200 WOAI.
 
 [02:52:03] Art Bell:  
 Yes, sir.
 
-[02:52:03] Caller 21:  
+[02:52:03] Caller 23:  
 Adam Sinsay. My question is: between 1986 and 1990, archaeologist-I now I can't talk-archaeological magazine published an article about some college students from UCLA being in the desert of either Arizona or Nevada, and they found a rock that wasn't indigenous to that area. They took this rock back. They did every test imaginable to it, and they ended up finally cutting it half and finding a spark plug inside. How do you feel this falls in with your theories?
 
 [02:52:38] Graham Hancock:  
@@ -1713,19 +1713,19 @@ Very interesting. I've heard about many many such examples. There's an excellent
 [02:53:54] Art Bell:  
 All right, east of the Rockies, you're on the air with Graham Hancock. Where are you, please?
 
-[02:53:59] Caller 22 (Chris):  
+[02:53:59] Caller 24 (Chris):  
 Oh, hello, gentlemen.
 
 [02:54:00] Art Bell:  
 Yes, hi.
 
-[02:54:01] Caller 22 (Chris):  
+[02:54:01] Caller 24 (Chris):  
 Hi, this is Chris from Chicago. The late Jacques Cousteau, when he was investigating the Bimini Wall, claimed that he had a lot of problems with magnetic compasses, and then they gave out and quit. And I was wondering if you had any such trouble in your investigation.
 
 [02:54:18] Graham Hancock:  
 Well, I've dived at Bimini quite extensively. I've made two quite major expeditions there. I did not notice magnetic anomalies, although I've heard of these. But I do think that you know the Bimini Road, as it's called, was written off by scholars back in the 1970s. A bunch of geologists went over. They looked at it. They concluded that it's a natural formation made up of a thing called beach rock, which indeed does break up into blocky, regular formations. And but I think that the work was done on this in the '70s was way too limited to come to such a conclusion. And there's a great deal of contradiction in the evidence. And what none of the evidence takes into account at Bimini is that Bimini stood on the northwest end of an enormous island during the ice age. The whole of the Grand Bahama Bank was exposed 400 feet above sea level and would have been a much more attractive place to live than the continental United States at that time, which was frozen stiff. So I think when we assess the Bimini Road, we have to assess the ice age history of the area as well, and that so far hasn't been done. I've tried to do it in my new project.
 
-[02:55:39] Caller 22 (Chris):  
+[02:55:39] Caller 24 (Chris):  
 I also think that it's noteworthy that some of these findings off the coast of Cuba and Okinawa coincide with the lost cities of Atlantis and Mu, also the Bermuda Triangle and the Devil's Triangle.
 
 [02:55:54] Graham Hancock:  
@@ -1734,19 +1734,19 @@ Well, we've got a whole range of ideas and thoughts about mysterious parts of th
 [02:56:14] Art Bell:  
 All right, west of the Rockies, you're on the air with Graham Hancock. Good morning. Hello. Good morning. Yes, sir, you're on the air.
 
-[02:56:22] Caller 23 (Ralph):  
+[02:56:22] Caller 25 (Ralph):  
 Okay, my name is Ralph. I'm from Montana.
 
 [02:56:24] Art Bell:  
 Yes, sir.
 
-[02:56:24] Caller 23 (Ralph):  
+[02:56:24] Caller 25 (Ralph):  
 I've got a question regarding the great floods of Missoula. I'm sure you're Missoula flood.
 
 [02:56:31] Graham Hancock:  
 Yes, the Lake Missoula, glacial Lake Missoula.
 
-[02:56:34] Caller 23 (Ralph):  
+[02:56:34] Caller 25 (Ralph):  
 Yeah, and I was wondering how that might relate to your the overall scheme of your discussion.
 
 [02:56:38] Graham Hancock:  
@@ -1761,25 +1761,25 @@ Mm-hmm. It's something to think about, and it should remind us that these floods
 [02:58:25] Art Bell:  
 Hey, hey, hey! First time caller line. You're on the air with Graham Hancock. Hello.
 
-[02:58:29] Caller 24 (Georgia):  
+[02:58:29] Caller 26 (Georgia):  
 Hi, Art. Hi, Graham.
 
 [02:58:31] Art Bell:  
 Hi.
 
-[02:58:31] Caller 24 (Georgia):  
+[02:58:31] Caller 26 (Georgia):  
 I'm Georgia. I'm calling from Birmingham. We're listening to you on WERC.
 
 [02:58:34] Art Bell:  
 Yes, ma'am.
 
-[02:58:35] Caller 24 (Georgia):  
+[02:58:35] Caller 26 (Georgia):  
 And I was wondering, you've touched on the Atlantis theory a few times, but it always puzzled me that Atlantis could be one civilization in one spot, and I always wondered, civilization that advanced would have expanded itself. Well, if you look like now, that's what they're finding out.
 
 [02:58:52] Graham Hancock:  
 It is exactly what's being found out. And of course, if we take Atlantis back to the original, the oldest surviving source of the myth is in the work of Plato, and he does say that the Atlantis empire, as he called it, was widespread. That it was in the Mediterranean as well as in the Atlantic, and that the events that destroyed it took place in the Mediterranean as well as in the Atlantic, and that they took place around 11,500 years ago. There's only one thing that was happening then which fits the bill, and that is this cataclysmic rise in sea level. So, I think it is a much more widespread thing than just one civilization.
 
-[02:59:34] Caller 24 (Georgia):  
+[02:59:34] Caller 26 (Georgia):  
 Well, it always struck me that a civilization that advanced would have just stayed in one spot anyway.
 
 [02:59:38] Graham Hancock:  
@@ -1812,85 +1812,85 @@ It's part of the definition of what a government did, unfortunately. So I'm very
 [03:01:51] Art Bell:  
 All right, wildcard line, you're on the air with Graham Hancock. Hello.
 
-[03:01:55] Caller 25 (David):  
+[03:01:55] Caller 27 (David):  
 Hello there.
 
 [03:01:55] Art Bell:  
 Hi, where are you, sir?
 
-[03:01:56] Caller 25 (David):  
+[03:01:56] Caller 27 (David):  
 I'm in actually Prince George, British Columbia, Canada.
 
 [03:01:59] Art Bell:  
 All right.
 
-[03:02:00] Caller 25 (David):  
+[03:02:00] Caller 27 (David):  
 My name is David, by the way.
 
 [03:02:01] Art Bell:  
 Hi, David.
 
-[03:02:02] Caller 25 (David):  
+[03:02:02] Caller 27 (David):  
 We all know that South America is like ripped away from Africa. We can put together like puzzle pieces.
 
 [03:02:08] Graham Hancock:  
 Long time ago.
 
-[03:02:08] Caller 25 (David):  
+[03:02:08] Caller 27 (David):  
 Yes. And the Mid-Atlantic Ridge rips from North Pole to South Pole, basically.
 
 [03:02:11] Graham Hancock:  
 Sure. Yeah.
 
-[03:02:12] Caller 25 (David):  
+[03:02:12] Caller 27 (David):  
 I've been looking at a globe, and just a theory: if Ayers Rock was a meteor, and you know how when like a meteor hits, the center of it will bubble back up.
 
 [03:02:23] Graham Hancock:  
 Yep.
 
-[03:02:24] Caller 25 (David):  
+[03:02:24] Caller 27 (David):  
 If Ayers Rock did that, created Australia, the other side of the planet would rip open.
 
 [03:02:30] Graham Hancock:  
 Yeah, that's called isostasy. You'd get the effect on the other side of the planet for sure.
 
-[03:02:34] Caller 25 (David):  
+[03:02:34] Caller 27 (David):  
 So I don't know if that's a good theory or bad theory. It just seems to fit the bill.
 
 [03:02:38] Graham Hancock:  
 It's good. It's. I mean, certainly, if you're looking at, let's take an example of a known asteroid strike, which is the so-called KT event, 65 million years ago, where a big asteroid in-
 
-[03:02:48] Caller 25 (David):  
+[03:02:48] Caller 27 (David):  
 The Yucatan.
 
 [03:02:49] Graham Hancock:  
 In the Yucatan hit into the Yucatan. Well, that caused disruption on the antipodal, the opposite side of the Earth, when that happened,
 
-[03:02:58] Caller 25 (David):  
+[03:02:58] Caller 27 (David):  
 But it certainly didn't rip a giant rip down the planet like the Mid-Atlantic Ridge.
 
 [03:03:02] Graham Hancock:  
 No, it didn't. It didn't do that.
 
-[03:03:03] Caller 25 (David):  
+[03:03:03] Caller 27 (David):  
 But the evidence is there of a giant rip down the planet.
 
 [03:03:07] Graham Hancock:  
 Yeah, yeah, not necessarily caused by a collision event, though. I mean, the planet has its own dynamism.
 
-[03:03:13] Caller 25 (David):  
+[03:03:13] Caller 27 (David):  
 No, another thing I was going to get into was in China with the giant pyramid and the pyramid at Giza and various other pyramids around the planet.
 
 [03:03:20] Graham Hancock:  
 Yeah.
 
-[03:03:21] Caller 25 (David):  
+[03:03:21] Caller 27 (David):  
 They seem to attract or concentrate kinetic or magnetic energies. Now, if you knew something was going to happen and you were able, or if the magnetic pull of the planet was in flux and you could lift up a thousand pound block of stone and maneuver it where you wanted to, could this not, if the planet was in flux, when the planet was in flux, could not that centralized magnetic field draw up from the planet? I don't know if you.
 
 [03:03:49] Graham Hancock:  
 I'm getting into an area that's out of my depth here.
 
-[03:03:51] Caller 25 (David):  
+[03:03:51] Caller 27 (David):  
 Yeah. Okay, the Great Wall. Okay, here's one: the Great Wall of China. Could that not have been built as a water break?
 
 [03:03:56] Graham Hancock:  
@@ -1905,37 +1905,37 @@ The topography is too up and down.
 [03:04:03] Art Bell:  
 East of the Rockies, you're on the air with Graham Hancock. Hello.
 
-[03:04:06] Caller 26 (Brandi):  
+[03:04:06] Caller 28 (Brandi):  
 Thank goodness I'm glad to ask this question.
 
 [03:04:09] Art Bell:  
 Okay. Where are you, hon?
 
-[03:04:11] Caller 26 (Brandi):  
+[03:04:11] Caller 28 (Brandi):  
 My name is Brandi. I'm in East Tennessee. I'm the one that called you and told you about the ear candles.
 
 [03:04:14] Art Bell:  
 Oh, thank you, Brandi.
 
-[03:04:16] Caller 26 (Brandi):  
+[03:04:16] Caller 28 (Brandi):  
 Was that yummy or what?
 
 [03:04:17] Art Bell:  
 Well, I was. It was. It was a traumatizing experience. Anyway, do you have a question for Graham?
 
-[03:04:22] Caller 26 (Brandi):  
+[03:04:22] Caller 28 (Brandi):  
 I have. Mr. Hancock, did I hear you? You were talking earlier about radiocarbon dating. How you sometimes get in trouble for discounting it?
 
 [03:04:31] Graham Hancock:  
 Yeah, I've often got into trouble for discounting it. Actually, it's not that I discounted. It's just that I believe that the orthodox academic case is already so well made and so publicly made, and we take it in with our mother's milk. That there was a time when I felt it wasn't my obligation to put the orthodox side of the case more to put the unorthodox and alternative side. But I think it's important to take carbon dating into account.
 
-[03:04:54] Caller 26 (Brandi):  
+[03:04:54] Caller 28 (Brandi):  
 Well, frankly, my question is: if, from what I understand, is it can be that the results can be tainted on the sample in any number of ways?
 
 [03:05:05] Graham Hancock:  
 They can. Carbon dating is very susceptible to contamination.
 
-[03:05:08] Caller 26 (Brandi):  
+[03:05:08] Caller 28 (Brandi):  
 That's why. That is why I do not understand why it's such a rock for archaeology when it can be thrown off all the time by any old thing.
 
 [03:05:20] Graham Hancock:  
@@ -1947,25 +1947,25 @@ That's kind of like a lie detector.
 [03:05:43] Graham Hancock:  
 Yeah. Yeah.
 
-[03:05:45] Caller 26 (Brandi):  
+[03:05:45] Caller 28 (Brandi):  
 Because they don't have anything better. That's why they rely on it so much.
 
 [03:05:48] Graham Hancock:  
 Well, they rely. I mean, they rely on it because it is a good method within its limits. The limits involve contamination first and foremost, and secondly, the fact that the test can only be run on organic materials, and you have to make the assumption that the organic material is as old as the structure you're looking at, and that assumption sometimes is incorrect.
 
-[03:06:09] Caller 26 (Brandi):  
+[03:06:09] Caller 28 (Brandi):  
 Okay.
 
 [03:06:10] Art Bell:  
 All right. All right. Thank you. Thank you very much. West of the Rockies, you're on the air with not a lot of time left with Graham Hancock. Hello.
 
-[03:06:16] Caller 27 (Jim):  
+[03:06:16] Caller 29 (Jim):  
 Hello. This is Jim in Canby, Oregon.
 
 [03:06:18] Art Bell:  
 Ah, yes, sir.
 
-[03:06:19] Caller 27 (Jim):  
+[03:06:19] Caller 29 (Jim):  
 Back to Antarctica now. Antarctica itself is a landmass, correct?
 
 [03:06:23] Graham Hancock:  
@@ -1974,49 +1974,49 @@ It's a couple of landmasses. Yeah.
 [03:06:25] Art Bell:  
 Yes.
 
-[03:06:25] Caller 27 (Jim):  
+[03:06:25] Caller 29 (Jim):  
 Okay. What is the percentage of landmass versus the percentage of ice mass?
 
 [03:06:31] Graham Hancock:  
 I actually don't know. I'm not. I'm honestly not sure.
 
-[03:06:35] Caller 27 (Jim):  
+[03:06:35] Caller 29 (Jim):  
 Okay, because I was curious to hear.
 
 [03:06:36] Graham Hancock:  
 It's an interesting question, and of course, the ice itself. Were you to remove that ice all at once, it wouldn't show the total amount of land because the ice itself presses down on the land underneath it and forces that land down, perhaps as much as half a mile into the Earth's crust. So, when the ice is lifted off, the land would rebound and gradually more land would emerge.
 
-[03:07:00] Caller 27 (Jim):  
+[03:07:00] Caller 29 (Jim):  
 Okay.
 
 [03:07:01] Art Bell:  
 Very interesting. Very interesting. First-time caller line, you're on the air with Graham Hancock. Hello.
 
-[03:07:06] Caller 28:  
+[03:07:06] Caller 30:  
 Hello.
 
 [03:07:07] Art Bell:  
 Hi. Where are you?
 
-[03:07:08] Caller 28:  
+[03:07:08] Caller 30:  
 I'm in Temecula.
 
 [03:07:09] Art Bell:  
 Temecula. All right. Yeah.
 
-[03:07:11] Caller 28:  
+[03:07:11] Caller 30:  
 I had a question for Graham. You had a caller, or Art had a caller. I believe it was last week. He was talking about Hollow Earth.
 
 [03:07:18] Art Bell:  
 Uh huh.
 
-[03:07:18] Caller 28:  
+[03:07:18] Caller 30:  
 And he said that there was a place up there, Crocker Island, up in Arctic, up in the Arctic.
 
 [03:07:24] Art Bell:  
 Yeah.
 
-[03:07:24] Caller 28:  
+[03:07:24] Caller 30:  
 And he says that they were saying sometime, or the Eskimos were saying that the Vikings, sometime during an ice age, had moved north up to that area. Now, if they had done so, and you're talking about advanced civilizations, how advanced would they be today if they were still there?
 
 [03:07:39] Graham Hancock:  

@@ -1390,13 +1390,13 @@ Yes, that is the the course of affairs. It there's too much. There's too much wr
 [01:51:29] Art Bell:  
 All right. Well, let's so let's leave that one alone. We'll have to agree to disagree. Your next question is.
 
-[01:51:35] Unknown Speaker 7:  
+[01:51:35] Caller 5:  
 Yes, one of the stated purposes of HAARP, the project in Alaska, another black project the government has underway.
 
 [01:51:43] Art Bell:  
 Yes,
 
-[01:51:43] Unknown Speaker 7:  
+[01:51:43] Caller 5:  
 Is the actual altering of the ionosphere. They even admit that that is the purpose of the-
 
 [01:51:49] Art Bell:  

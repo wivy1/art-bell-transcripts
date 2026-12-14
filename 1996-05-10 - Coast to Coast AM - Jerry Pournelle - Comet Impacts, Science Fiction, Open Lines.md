@@ -2299,7 +2299,7 @@ And it it was on the Chupa.
 [02:05:19] Art Bell:  
 Yeah. I. Right. Right. Okay. We'll look into it. Thank you very much. On the Chupas. Sounds like the same thing. Chupa copper. Chupas. Five foot egg. I'm still thinking about that five foot egg. You think that could be real? What the hell could lay a five foot egg? Dinosaur maybe. No, dinosaurs laid eggs. What could lay a five foot egg? Can't be true. And if it is true, then then there's definitely something new under the sun. First time caller line. You're on the air. Hello.
 
-[02:05:55] Caller 30:  
+[02:05:55] Caller 31 (Corey):  
 Hi, Art.
 
 [02:05:56] Art Bell:  

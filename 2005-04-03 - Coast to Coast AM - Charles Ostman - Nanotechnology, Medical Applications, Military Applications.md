@@ -2272,7 +2272,7 @@ I'm on the air?
 [02:36:49] Art Bell:  
 You are.
 
-[02:36:50] Caller 22 (Burke):  
+[02:36:50] Caller 22 (Burke Bronson):  
 Okay. My name is Burke Bronson, and I'm currently an undergraduate.
 
 [02:36:54] Art Bell:  
@@ -2284,19 +2284,19 @@ Oh, I do apologize.
 [02:36:58] Art Bell:  
 I had to take that out. Let us begin again. Your first name is?
 
-[02:37:01] Caller 22 (Burke):  
+[02:37:01] Caller 22 (Burke Bronson):  
 My name is Burke.
 
 [02:37:02] Art Bell:  
 And you're a undergraduate student where?
 
-[02:37:05] Caller 22 (Burke):  
+[02:37:05] Caller 22 (Burke Bronson):  
 At the University of Alabama.
 
 [02:37:07] Art Bell:  
 Excellent. Okay.
 
-[02:37:08] Caller 22 (Burke):  
+[02:37:08] Caller 22 (Burke Bronson):  
 I'm currently studying chemistry and biology, and I plan to enter medical school in 2006. But in addition to studying for medical school, I want to conduct research one day as well. I am currently conducting research in nanoscience and nanotechnology, and its possible application into biological entities as an undergraduate student, and I just thought it might be interesting to get Mr. Ostman's reaction to the fact that you know even people as young and inexperienced as undergraduate students are working in this field and working to become experts in this area that y'all have been discussing all night.
 
 [02:37:50] Charles Ostman:  

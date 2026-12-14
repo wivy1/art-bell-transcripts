@@ -640,19 +640,19 @@ Yeah, because there because somewhere along the line, the line, art somewhere in
 [01:23:19] Art Bell:  
 No, no. Let's take a few. Let's let a few people ask you questions. East of the Rockies, someplace or another. You're on the air with Dannion Brinkley. Where are you calling from?
 
-[01:23:28] Caller 2 (Mike):  
+[01:23:28] Caller 1 (Mike):  
 From Minneapolis.
 
 [01:23:29] Art Bell:  
 Minneapolis. Yes. Yes. KSPP.
 
-[01:23:31] Caller 2 (Mike):  
+[01:23:31] Caller 1 (Mike):  
 Yes, sir. Thank you so much, Dannion.
 
 [01:23:34] Art Bell:  
 Your name?
 
-[01:23:35] Caller 2 (Mike):  
+[01:23:35] Caller 1 (Mike):  
 Mike. Hi, Mike. And I cannot wait to buy your book. Ah, thank you very, very much.
 
 I have read the book *Embraced by the Light*, by Betty, Betty, Betty Eadie or Edie. I'm sorry.
@@ -660,7 +660,7 @@ I have read the book *Embraced by the Light*, by Betty, Betty, Betty Eadie or Ed
 [01:23:46] Dannion Brinkley:  
 We're different, Mike. I don't have a lot of religion as I attach to it. Minor, clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is saved by the light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you you understand the spiritual side of yourself as we deal with what the future holds.
 
-[01:24:29] Caller 2 (Mike):  
+[01:24:29] Caller 1 (Mike):  
 Okay, I was just curious on what you did think of the Bible. Are we living revelations?
 
 [01:24:33] Dannion Brinkley:  
@@ -705,19 +705,19 @@ Well, I think they liked me pretty well, but you know, they knew what kind of ki
 [01:28:06] Art Bell:  
 All right, well, good enough. West of the Rockies, you're on the air with Dannion Brinkley. Hi.
 
-[01:28:10] Caller 3 (Paul):  
+[01:28:10] Caller 2 (Paul):  
 I'm on the air?
 
 [01:28:11] Art Bell:  
 On the air, you are. Yes, turn your radio off. Call the Wild Card Line, area 702-727-1295. Well, we've got to do that. The one thing we can't do is give last names on the air, so...
 
-[01:28:23] Caller 3 (Paul):  
+[01:28:23] Caller 2 (Paul):  
 [unclear: I didn't] give my last name.
 
 [01:28:24] Art Bell:  
 Oh, I'm sorry. You're Paul where?
 
-[01:28:26] Caller 3 (Paul):  
+[01:28:26] Caller 2 (Paul):  
 I'm in La Crosse, Wisconsin.
 
 [01:28:28] Art Bell:  
@@ -726,13 +726,13 @@ Oh, La Crosse. Okay. Hi, Paul.
 [01:28:30] Unknown Speaker 1:  
 Right line and all that there. Yes, you're on.
 
-[01:28:33] Caller 3 (Paul):  
+[01:28:33] Caller 2 (Paul):  
 Well, I've been listening. The agent said that he's a practical guy in that. I don't know. He was in the E. If his mind or his consciousness or spirit had been related in any scientific or material insight into the physical universe, he mentions things about the universe, and I was wondering if that came up at all in his insights or anything. Apparently, with
 
 [01:29:01] Dannion Brinkley:  
 The nature army. Yeah. See, listen to this. In the early days of this, I wrote in notebooks. I have notebooks of things that I scribbled down, but I still don't know what it means because I would sit and day after day like this went on. You know, This went on for almost two years where I was learning to walk and to pass it out. There were so many things that happened that I myself still can't comprehend what it means and how it relates because I, I have no sister. Sure, but there was there was a time, Paul, on the other side when I was moving towards the Crystal City. It was as though I could conceive of all things, that I literally could take take a drop of water and break it down from hydrogen into oxygen, you know, H2O, and then break down the molecular bonds and look at how many electrons was around each cell, and I could take and drop that drop of water into the ocean, and like this was knowledge, I could conceive of the entire ocean or in one drop at a time and everything that was in that ocean, and I could do it that fast. Can you conceive of that kind of awareness? Yeah, go ahead.
 
-[01:30:06] Caller 3 (Paul):  
+[01:30:06] Caller 2 (Paul):  
 That is mind-expander here, but history has talked about antimatter, and possibly was detected in England. They thought they had a little bit of it. They have, in fact, created antimatter for a very more than forty meters per second in Switzerland.
 
 Thank you. This has always been a science bug, and I was wondering if you know when you talk about cosmology and astrophysics and they always slip in particle physics. Yes, some strange things are going on there. I was wondering, but they're always
@@ -827,13 +827,13 @@ Thank you very much, Art. Thank everybody for listening. Thanks for going and bu
 [01:39:57] Art Bell:  
 All right, west of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
-[01:40:01] Caller 4 (Barbara):  
+[01:40:01] Caller 3 (Barbara):  
 Hi, Art. This is Barbara in Oregon.
 
 [01:40:02] Art Bell:  
 Barbara in Oregon.
 
-[01:40:05] Caller 4 (Barbara):  
+[01:40:05] Caller 3 (Barbara):  
 Hi, Dannion. Art, I want to thank you for being so open-minded and and and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, " what's the big deal with this book. And it sold a lot of copies. It sold a couple million copies. Yeah, I, I just, I wanted to thank you. There's, there's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the 60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
 
 [01:41:21] Dannion Brinkley:  
@@ -842,16 +842,16 @@ Happens to a lot of us, honey. It took
 [01:41:23] Dannion Brinkley:  
 180,000 volts to get me there.
 
-[01:41:28] Caller 4 (Barbara):  
+[01:41:28] Caller 3 (Barbara):  
 Mine wasn't
 
-[01:41:29] Caller 4 (Barbara):  
+[01:41:29] Caller 3 (Barbara):  
 As drastic as yours.
 
 [01:41:30] Dannion Brinkley:  
 Yeah, thank God. Shows you're a lot smarter than me. Well,
 
-[01:41:33] Caller 4 (Barbara):  
+[01:41:33] Caller 3 (Barbara):  
 It moved me around a little bit, but my question has to do with my kids. What is? I don't know what to tell. I don't know how to prepare my kids.
 
 [01:41:42] Dannion Brinkley:  
@@ -905,7 +905,7 @@ Absolutely, the way it should be. In order for the new to live, the old must sur
 [01:48:09] Art Bell:  
 All right, look, I promise phone calls east of the Rockies. We're on the air with Dannion Brinkley. Hello.
 
-[01:48:15] Caller 5 (Jack):  
+[01:48:15] Caller 4 (Jack):  
 Yes, yes, sir. My name is Jack, and I'm also a baby boomer.
 
 [01:48:19] Art Bell:  
@@ -914,7 +914,7 @@ You're a baby boomer.
 [01:48:20] Art Bell:  
 Where are you?
 
-[01:48:21] Caller 5 (Jack):  
+[01:48:21] Caller 4 (Jack):  
 In Boulder, Colorado.
 
 [01:48:22] Unknown Speaker 1:  
@@ -926,13 +926,13 @@ Hi,
 [01:48:23] Dannion Brinkley:  
 Brother.
 
-[01:48:23] Caller 5 (Jack):  
+[01:48:23] Caller 4 (Jack):  
 Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you you really do agree from what you've been saying on on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
 
 [01:49:03] Dannion Brinkley:  
 Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time. Yeah, I mean, about seventy or eighty years.
 
-[01:49:15] Caller 5 (Jack):  
+[01:49:15] Caller 4 (Jack):  
 Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And and I have one simple question to ask you, basically, and what will help or me.
 
 [01:49:30] Dannion Brinkley:  
@@ -970,13 +970,13 @@ These are the most mag. The next ten or twelve years aren't are they going to be
 [01:55:14] Art Bell:  
 I know. I've not had your experiences, but I I certainly can feel that. That's true. East to the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east to the Rockies. You're on the air with Dannion Brinkley. Hello.
 
-[01:55:28] Caller 6:  
+[01:55:28] Caller 5:  
 Hello, Art.
 
 [01:55:29] Art Bell:  
 Where where are you, sir?
 
-[01:55:30] Caller 6:  
+[01:55:30] Caller 5:  
 I'm calling from Ohio.
 
 [01:55:33] Unknown Speaker 1:  
@@ -988,7 +988,7 @@ Bet. Right.
 [01:55:36] Unknown Speaker 1:  
 Okay. Right.
 
-[01:55:37] Caller 6:  
+[01:55:37] Caller 5:  
 Hello, Dannion. I really enjoyed watching your movie on TV.
 
 [01:55:41] Dannion Brinkley:  
@@ -1006,7 +1006,7 @@ Fairly representative?
 [01:56:00] Dannion Brinkley:  
 Yeah, it was pretty did a pretty good job. I was a lot worse than they they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they.
 
-[01:56:10] Caller 6:  
+[01:56:10] Caller 5:  
 That kind of leads into my question to you, Dannion, is do you think that the way we act is mainly is the effect of past lives that we have lived? And I also wanted to ask you if you were familiar with mental procedures called Avatar.
 
 [01:56:31] Art Bell:  
@@ -1021,43 +1021,43 @@ Over on reincarnation, so that stuff from some past life experiences, uh huh, be
 [01:58:48] Art Bell:  
 All right, west of the Rockies, you're on the air with Dannion Brinkley. Where are you and who are you, please?
 
-[01:58:53] Caller 7 (Peggy):  
+[01:58:53] Caller 6 (Peggy):  
 My name is Peggy. I'm from Altoona.
 
 [01:58:55] Art Bell:  
 All right, Peggy. Hi, Peggy. Speak up, good and loud.
 
-[01:58:58] Caller 7 (Peggy):  
+[01:58:58] Caller 6 (Peggy):  
 Okay, I'm from near the front. I love your show. Thank you. I've got a quick comment and then a question. I'm a nurse and I take care of a lot of hospice type patients, and I would encourage the public, the listening audience, to get involved. There's nothing more rewarding than that.
 
 [01:59:16] Dannion Brinkley:  
 Yay!
 
-[01:59:17] Caller 7 (Peggy):  
+[01:59:17] Caller 6 (Peggy):  
 Yeah, no doubt. See,
 
 [01:59:18] Dannion Brinkley:  
 If we can get people to pay attention to, and when you you look at it from how I see it, that one day you're going to be those people. Can you imagine a guy in 1975 getting to be the people whose lives he brutalized and literally destroyed and some of killed? Then 14 years later, getting to be the person that when they walk, when I walk in that room, they have nobody. Like the children dropped them off at the emergency room. They've been in this nursing home for 10 years, and no one's ever come to see them until I've come to see them, and and I get them because they have three weeks left to live, and to know that I'm going to be that person one day doesn't make me real heroic to do the work that we, we do, Barbara. So it doesn't make us bad. It just makes people understand that we have to get back touching our spiritual selves.
 
-[02:00:07] Caller 7 (Peggy):  
+[02:00:07] Caller 6 (Peggy):  
 Okay. Here's my question. When you had your,
 
 [02:00:10] Dannion Brinkley:  
 Would you agree with that?
 
-[02:00:11] Caller 7 (Peggy):  
+[02:00:11] Caller 6 (Peggy):  
 I do agree with that.
 
 [02:00:12] Dannion Brinkley:  
 Okay, go ahead.
 
-[02:00:13] Caller 7 (Peggy):  
+[02:00:13] Caller 6 (Peggy):  
 I mean, there's nothing. You know, there's death. It's not the worst thing in the world. Oh, it is not. Some of the poor existence. Some of these people have to suffer through. Now, when you had your near death experience, when you talked about seeing the people that you had encountered, now, where what about the people that you had joy with? You know, the happy times.
 
 [02:00:37] Dannion Brinkley:  
 I had that too, but I had both of those. I just didn't have a lot of those the first time. You know, I didn't have a lot of being nice to people in the first near death experience.
 
-[02:00:46] Caller 7 (Peggy):  
+[02:00:46] Caller 6 (Peggy):  
 So, in other words, you saw what was there and what happened there.
 
 [02:00:49] Dannion Brinkley:  
@@ -1086,19 +1086,19 @@ That was excellent. East of the Rockies, you're on the air with Dannion Brinkley
 [02:05:04] Dannion Brinkley:  
 Hello.
 
-[02:05:04] Caller 8 (Manny):  
+[02:05:04] Caller 7 (Manny):  
 This is Manny from Houston, Texas.
 
 [02:05:06] Dannion Brinkley:  
 Hi, Daddy.
 
-[02:05:07] Caller 8 (Manny):  
+[02:05:07] Caller 7 (Manny):  
 Hi, Dannion. Listen, Dannion, I read your book two and a half times, and I think it's very electrifying.
 
 [02:05:12] Dannion Brinkley:  
 Thank you very much.
 
-[02:05:14] Caller 8 (Manny):  
+[02:05:14] Caller 7 (Manny):  
 I just want to point out word. I'm sorry. I just wanted like to point out that Dr. Moody might have had it slightly wrong. He's called them NEDs. Perhaps y'all should label them E N D N. Experience near death. N. Get it?
 
 [02:05:29] Dannion Brinkley:  
@@ -1113,7 +1113,7 @@ Ninety eight points. No, metaphorically
 [02:06:20] Art Bell:  
 Room temperature. Oh, east of the Rockies. You're on the air with Dannion Brinkley. Hello.
 
-[02:06:24] Caller 9 (Pete):  
+[02:06:24] Caller 8 (Pete):  
 Hey, how you doing? This is Pete from Hudot.
 
 [02:06:27] Dannion Brinkley:  
