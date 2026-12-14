@@ -2101,43 +2101,43 @@ Thank you.
 [01:52:33] Art Bell:  
 Right, thank you, and take care. Those are good answers. Those really are good answers. There is somebody with his head on straight. That's nice to hear. First time caller line. You are upon the air. Hello.
 
-[01:52:48] Caller 29:  
-Hi, Art. This is Jr. from San Francisco. First time caller.
+[01:52:48] Caller 29 (J.R.):  
+Hi, Art. This is J.R. from San Francisco. First time caller.
 
 [01:52:52] Art Bell:  
-This isn't the Jr. that got killed so long ago.
+This isn't the J.R. that got killed so long ago.
 
-[01:52:55] Caller 29:  
+[01:52:55] Caller 29 (J.R.):  
 No,
 
 [01:52:56] Art Bell:  
 No. Okay.
 
-[01:52:57] Caller 29:  
+[01:52:57] Caller 29 (J.R.):  
 But I do have some information that might be of interest to you.
 
 [01:53:01] Art Bell:  
 Okay.
 
-[01:53:01] Caller 29:  
+[01:53:01] Caller 29 (J.R.):  
 You mentioned earlier about the possibility that the black boxes may have been discovered and just not disclosed.
 
 [01:53:09] Art Bell:  
 Well, I think that's what I suggested when I said it's not pinging anymore. It had new batteries. Now, why isn't it pinging? One answer might be because it's not there.
 
-[01:53:17] Caller 29:  
+[01:53:17] Caller 29 (J.R.):  
 Right. Well, I just happened to hear something on the news Friday. I don't know if anybody else heard it or mentioned it to you, but about 11:00 a.m. Pacific time on the news on the radio, I heard on I believe CBS that that they had found one of the black boxes. They even said they weren't sure which black box it was, but they had found it.
 
 [01:53:41] Art Bell:  
 And
 
-[01:53:43] Caller 29:  
+[01:53:43] Caller 29 (J.R.):  
 Then I never heard anything else.
 
 [01:53:44] Art Bell:  
 Yeah. Right. Well, there's been a lot of that kind of reporting. You know, flash reporting. One, I think these reporters are talking to each other. If you want to know the truth.
 
-[01:53:53] Caller 29:  
+[01:53:53] Caller 29 (J.R.):  
 No, I can understand that, but I would have expected to hear somebody mention somewhere along the way that someone had made a mistake in reporting that. I never heard that. It's as if it had never been reported, and I know I heard it. I was very surprised when I heard on Larry King later that day that they were still looking for the black boxes, and it just it surprised me that nobody had mentioned that it had been.
 
 [01:54:17] Art Bell:  
