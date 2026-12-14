@@ -487,82 +487,82 @@ Well, we can't take it either.
 [00:43:23] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[00:43:25] Caller 7:  
+[00:43:25] Caller 7 (Kansas Corn Conservative):  
 Well, hello, Art Bell.
 
 [00:43:26] Art Bell:  
 Yes, sir. Where are you?
 
-[00:43:28] Caller 7:  
+[00:43:28] Caller 7 (Kansas Corn Conservative):  
 On the Kansas Corn Conservatives.
 
 [00:43:30] Art Bell:  
 All right.
 
-[00:43:31] Caller 7:  
+[00:43:31] Caller 7 (Kansas Corn Conservative):  
 Maybe I can do something to take people's minds off that nitwit from Southern California.
 
 [00:43:36] Art Bell:  
 Oh, I had that was too much. That was the most fun I had with Charlie in a long time. He was getting real irritated.
 
-[00:43:41] Caller 7:  
+[00:43:41] Caller 7 (Kansas Corn Conservative):  
 Yes, he was. Hey, I heard a really unique theory on what happened to Flight 800.
 
 [00:43:48] Art Bell:  
 All right.
 
-[00:43:48] Caller 7:  
+[00:43:48] Caller 7 (Kansas Corn Conservative):  
 Did a little checking on it myself here. Turns out there's a restricted area, military restricted area, that parallels the coast of Long Island, eight nautical miles.
 
 [00:43:59] Art Bell:  
 That's true.
 
-[00:43:59] Caller 7:  
+[00:43:59] Caller 7 (Kansas Corn Conservative):  
 South of there.
 
-[00:44:00] Caller 7:  
+[00:44:00] Caller 7 (Kansas Corn Conservative):  
 Yep. And there were a lot of eyewitnesses that swear to God they saw what they thought was a flare. I know. Go from down toward up.
 
 [00:44:09] Art Bell:  
 Actually, the most important eyewitnesses, sir, were two military men.
 
-[00:44:13] Caller 7:  
+[00:44:13] Caller 7 (Kansas Corn Conservative):  
 Correct.
 
 [00:44:13] Art Bell:  
 Quoted by ABC, who said that it was a missile. They didn't say flare. They said missile.
 
-[00:44:19] Caller 7:  
+[00:44:19] Caller 7 (Kansas Corn Conservative):  
 And I'm sure they've seen quite a few of those because they were both fighter pilots, as I understand.
 
 [00:44:23] Art Bell:  
 That's that's correct. Yeah.
 
-[00:44:24] Caller 7:  
+[00:44:24] Caller 7 (Kansas Corn Conservative):  
 Okay. Anyhow, I talked to my cousin. He's an airline captain.
 
 [00:44:28] Art Bell:  
 Uh huh.
 
-[00:44:29] Caller 7:  
+[00:44:29] Caller 7 (Kansas Corn Conservative):  
 And he couldn't help but wonder what was that thing doing as far south as it was, because air traffic control generally keeps them well north of that. And there was some kind of an exercise going on out there.
 
 [00:44:41] Art Bell:  
 There was, but wait a minute. Hold on. Okay. Important fact to note here, and I've checked on it. The exercise that was going on that a lot of people think was live fire was not. None of those aircraft, not one, was armed.
 
-[00:44:57] Caller 7:  
+[00:44:57] Caller 7 (Kansas Corn Conservative):  
 No, none of the aircraft were. But this could well have been a a surface-to-air missile that belonged to the United States Navy. In other words, I think it wasn't terrorism. I don't think it was a mechanical accident with the plane. I think it was hit by a missile.
 
 [00:45:12] Art Bell:  
 Yeah.
 
-[00:45:12] Caller 7:  
+[00:45:12] Caller 7 (Kansas Corn Conservative):  
 But I think it was one of our missiles by mistake. Well,
 
 [00:45:15] Art Bell:  
 If it was, then we deserve we deserve to have a new government. And we deserve that, anyhow, Art. In other words, they would know it, sir. There is no missile that's going to be fired from either an aircraft or ground that they are not going to be aware of. Correct. And that would mean the military would be aware of it and would be keeping it secret, and that that that would produce a revolution. I don't believe that, and I I I don't want to believe it.
 
-[00:45:41] Caller 7:  
+[00:45:41] Caller 7 (Kansas Corn Conservative):  
 Well, I don't want to believe it either. But it's just not going to surprise me if that is what it is, because the government has been giving us so many different stories. I mean, Pataki says one thing, and transportation says something else, and it just looks like there's a shook up. They don't know whether to old southern expression scraps or watch or why they're behind right
 
 [00:46:01] Art Bell:  

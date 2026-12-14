@@ -101,67 +101,67 @@ I enjoy your program.
 [00:26:51] Art Bell:  
 Take care, my friend. A call from right here in Pahrump, Nevada. Cool. What are the odds of that? East of the Rockies, you're on the air. Hi.
 
-[00:27:01] Caller 3:  
+[00:27:01] Caller 3 (Stephen):  
 Hi, Mister Bell. How are you?
 
 [00:27:02] Art Bell:  
 Fine. Where are you?
 
-[00:27:03] Caller 3:  
+[00:27:03] Caller 3 (Stephen):  
 Mr. Stephen from Galveston, Texas.
 
 [00:27:05] Art Bell:  
 Yes, sir.
 
-[00:27:06] Caller 3:  
+[00:27:06] Caller 3 (Stephen):  
 Oh well, I just want to call and say hi. I've been to your fair city before. I had a great time out there. I went out to the chicken ranch one night.
 
 [00:27:13] Art Bell:  
 Oh, you did?
 
-[00:27:13] Caller 3:  
+[00:27:13] Caller 3 (Stephen):  
 Yeah, I sure did. Yeah, you got a great town. Yeah, you know, there's a beautiful view coming out on the highway. Oh yes. Coming, and when you get Vegas, you go over that last rise, last hill,
 
 [00:27:24] Art Bell:  
 And you look down over the valley, and it's covered in green, and there's a lot of farming here.
 
-[00:27:28] Caller 3:  
+[00:27:28] Caller 3 (Stephen):  
 Beautiful. Yeah, that's how I found Pahrump. I drove and drove and drove, and I thought I thought I was lost. I thought I passed it up, and I looked over to my left, and there was the green. Somebody was. I saw the farms, and that. There it was, the Ponderosa.
 
 [00:27:43] Art Bell:  
 There it was. The desert. Ponderosa
 
-[00:27:44] Caller 3:  
+[00:27:44] Caller 3 (Stephen):  
 In
 
 [00:27:45] Art Bell:  
 Sir.
 
-[00:27:46] Caller 3:  
+[00:27:46] Caller 3 (Stephen):  
 Well, Mr. Bell, I was wondering-is it if I'm being paranoid, or is it kind of unusual that somebody just-I don't know what their circumstances were-but somebody just thought up to flood the Grand Canyon and did it, or did they have studies to to really consider the ramifications on either end of it, or?
 
 [00:28:08] Art Bell:  
 Do you want a straight answer?
 
-[00:28:10] Caller 3:  
+[00:28:10] Caller 3 (Stephen):  
 Yes, sir.
 
 [00:28:11] Art Bell:  
 You're paranoid.
 
-[00:28:12] Caller 3:  
+[00:28:12] Caller 3 (Stephen):  
 Am I?
 
 [00:28:13] Art Bell:  
 Yeah.
 
-[00:28:13] Caller 3:  
+[00:28:13] Caller 3 (Stephen):  
 It doesn't have anything to do with the quickening or anything.
 
 [00:28:16] Art Bell:  
 No, I'm kidding with you. I-I don't think so. It is ostensibly a scientific experiment to redeposit sediment along the Colorado River banks, going through the Grand Canyon and further on down to restore ecologically what has been lost by the damming. So I don't know. I don't. I don't at this point have a problem with it. I don't see any problem with it.
 
-[00:28:43] Caller 3:  
+[00:28:43] Caller 3 (Stephen):  
 Me either. I was just curious because I didn't hear anything about it prior to it, and all of a sudden it's on the news. It's like somebody just thought it up and did it.
 
 [00:28:50] Art Bell:  

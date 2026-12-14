@@ -252,61 +252,61 @@ About the guns. You know, if they try to take our guns away, I've never committe
 [00:35:32] Art Bell:  
 Right. Well, you and many others, sir, that's right. I I know, and I don't think the American government is dumb enough to try to tell Americans to give up their guns. You might be able to get away with that in in Australia. You might be able to get away with that in other more socialist countries, but not here. Not Americans. No way. Now I know that it's occurred in in certain specific areas, New York City, for example, the San Francisco Bay Area, California, in general, some certain areas, but other than that, I think that any order for Americans to give up their guns would be met with walls of lead. First-time caller line, you're on the air. Hello.
 
-[00:36:21] Caller 9:  
+[00:36:21] Caller 9 (Courtney):  
 Yes. Hello, Art. Yes. Oh yeah. Thanks for taking my call. And Courtney in Mitchell, South Dakota, listening on 1490 KORN.
 
 [00:36:30] Art Bell:  
 Happy to have you. What's up?
 
-[00:36:32] Caller 9:  
+[00:36:32] Caller 9 (Courtney):  
 Yeah, I guess I'm just kind of weighing on the on the gun debate, and I don't
 
 [00:36:37] Art Bell:  
 Even see why it was a debate. What debate?
 
-[00:36:40] Caller 9:  
+[00:36:40] Caller 9 (Courtney):  
 Well, I guess it's more of a comment about. Sorry. Sorry about the the word debate. I'm a little nervous. No, I'm
 
 [00:36:47] Art Bell:  
 Being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and and what did happen in Australia, what I just read you.
 
-[00:36:57] Caller 9:  
+[00:36:57] Caller 9 (Courtney):  
 And I'm agreeing. I'm an NRA member myself, and but I was just going to extrapolate just a little bit and and wonder about. You say you live in a fairly remote area.
 
 [00:37:09] Art Bell:  
 That's right.
 
-[00:37:10] Caller 9:  
+[00:37:10] Caller 9 (Courtney):  
 Now, don't you think that would really make the politicians mad seeing people in remote areas, just because they are isolated and not in a more observable community as a city, where people in cities.
 
 [00:37:27] Art Bell:  
 No, I'm not following you. Make them angry? Why?
 
-[00:37:31] Caller 9:  
+[00:37:31] Caller 9 (Courtney):  
 Well, the people in cities are easier controllable, more easily controlled.
 
 [00:37:38] Art Bell:  
 Oh, I suppose. You know, all of this would be true only if they had designs on us, which I don't really believe they do.
 
-[00:37:47] Caller 9:  
+[00:37:47] Caller 9 (Courtney):  
 And
 
 [00:37:47] Art Bell:  
 But we've got to keep our eyes on them.
 
-[00:37:49] Caller 9:  
+[00:37:49] Caller 9 (Courtney):  
 And just the fact that they keep the media really portrays people in remote areas as backwards type of people.
 
 [00:37:57] Art Bell:  
 Well, the hell does the media know?
 
-[00:38:00] Caller 9:  
+[00:38:00] Caller 9 (Courtney):  
 Well, obviously, look.
 
 [00:38:02] Art Bell:  
 You know what? I've got a couple things to say about that. For example, the kind of thing you just said is an attitude that comes from people, you know, in the Northeast Corridor, for example, in New York City, in those kinds of areas, they they may look down on the rural people as being somewhat less, but here in the rural area, sir, we're bigger than that. We tolerate people from New York. We tolerate people even from Brooklyn and find that they're good souls, and and they need not have such feelings. But I guess living in the city under all that pressure does that to them.
 
-[00:38:37] Caller 9:  
+[00:38:37] Caller 9 (Courtney):  
 Yeah, that's true. I'm just happy to be from the Midwest and just like to thank you for your show and doing a great service, Art.
 
 [00:38:43] Art Bell:  

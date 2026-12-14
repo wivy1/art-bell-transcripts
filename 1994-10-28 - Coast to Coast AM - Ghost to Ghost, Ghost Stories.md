@@ -1289,31 +1289,31 @@ You can get psychologically set up for something like that, which may have happe
 
 On the toll-free line, you're on the air. Hello.
 
-[01:27:01] Caller 19:  
+[01:27:01] Caller 19 (Agile Independent):  
 Art Bell?
 
 [01:27:02] Art Bell:  
 Yes.
 
-[01:27:02] Caller 19:  
+[01:27:02] Caller 19 (Agile Independent):  
 This is the Agile Independent from Austin, Texas, on the mighty WOAI.
 
 [01:27:07] Art Bell:  
 Austin, Texas. Yes, sir.
 
-[01:27:09] Caller 19:  
+[01:27:09] Caller 19 (Agile Independent):  
 When I was a kid, about seven years old, I stayed with my aunt Marie in the country.
 
 [01:27:14] Art Bell:  
 Yes.
 
-[01:27:14] Caller 19:  
+[01:27:14] Caller 19 (Agile Independent):  
 It was a pretty nice thing, except for when we had to go to church, and this is a ghost story. Well, a kind of one.
 
 [01:27:21] Art Bell:  
 Okay.
 
-[01:27:21] Caller 19:  
+[01:27:21] Caller 19 (Agile Independent):  
 We- they were charismatic, and they would run around and act real silly in church, and so they'd make all us kids stay in the back of the church where we couldn't see them be silly, and we'd get really bored. So one day we decided to do something as a group, us kids, to offend them. So we found this pen and this little salamander lizard, and we nailed it to the wall, and we told them that if God didn't accept this sacrifice, we were giving it to Satan. And naturally, they got really upset, and but they didn't do anything terribly bad.
 
 The next night, when I was asleep, for some reason, I bolted straight awake. And when I- and I kept my room really clean. Well, actually, I didn't. My aunt Marie did. And when I looked into my closet, there was a thing sitting there. This thing, I mean, if it- if it weren't for the way this thing looked, I would have thought it was a nightmare.
@@ -1321,61 +1321,61 @@ The next night, when I was asleep, for some reason, I bolted straight awake. And
 [01:28:18] Art Bell:  
 What was it?
 
-[01:28:19] Caller 19:  
+[01:28:19] Caller 19 (Agile Independent):  
 It was- if you can imagine something that's four-dimensional. It's a pitch-black room, and this thing is so dark I can clearly see it. I mean, it's like it was kind of like black light, and along the edges of it was kind of- it- you could see its edges because it's like the very air around it was repelled by it, like- like it found it obscene, and it's like the very matter around it just was repelling from it.
 
 [01:28:50] Art Bell:  
 That'd do it for me.
 
-[01:28:51] Caller 19:  
+[01:28:51] Caller 19 (Agile Independent):  
 Well, it's, it's, it- The only thing about it that actually looked physical was its teeth. It was a triangle with a slit up the center that ended in a little round thing, and when I looked into its eyes, which at first looked like kind of pools of light blood swimming around, it is, it- it got two blue dots that looked just like my eyes, that were in the center of it, and the longer I looked at it, the faster my heart began to beat. I got so scared I tried to yell out and scream for help, and I couldn't. My voice just stopped. I couldn't.
 
 [01:29:28] Art Bell:  
 I understand that kind of fright. So frightening, you cannot scream, not out loud.
 
-[01:29:32] Caller 19:  
+[01:29:32] Caller 19 (Agile Independent):  
 Exactly. So the last thing I did was cried out to God for help in my head. It was all I could do. And the next thing I knew, it was morning, and I was laying down in bed, and I don't remember any time passing between those events.
 
 [01:29:48] Art Bell:  
 Could it have been just a nightmare?
 
-[01:29:50] Caller 19:  
+[01:29:50] Caller 19 (Agile Independent):  
 That's the- that would have been my attitude, except for one thing.
 
 [01:29:55] Art Bell:  
 Yes.
 
-[01:29:55] Caller 19:  
+[01:29:55] Caller 19 (Agile Independent):  
 Nothing on earth could look like this thing. Oh, and in the morning, I looked into where the- the only other antidote to the story was, is I did open the closet because it was closed again when I woke up.
 
 [01:30:09] Art Bell:  
 Yes.
 
-[01:30:10] Caller 19:  
+[01:30:10] Caller 19 (Agile Independent):  
 And my toys were piled end on end.
 
 [01:30:13] Art Bell:  
 Oh.
 
-[01:30:14] Caller 19:  
+[01:30:14] Caller 19 (Agile Independent):  
 And my toys were kept very, very straight and neat. That was the other thing. They were always lined up very neatly on little shelves in the back, and they were totally jumbled, as if someone had deliberately turned them over and upside down, but none of them were broken.
 
 [01:30:30] Art Bell:  
 That'd be it for me, partner.
 
-[01:30:32] Caller 19:  
+[01:30:32] Caller 19 (Agile Independent):  
 Yeah, I mean, but no. Try to imagine something that's four-dimensional, and that the very environment around it just finds it obscene and repels from it.
 
 [01:30:42] Art Bell:  
 I understand.
 
-[01:30:43] Caller 19:  
+[01:30:43] Caller 19 (Agile Independent):  
 Imagine your eyes being sucked into this thing and seeing your own eyes looking back at you.
 
 [01:30:47] Art Bell:  
 No, thank you. I appreciate the story.
 
-[01:30:49] Caller 19:  
+[01:30:49] Caller 19 (Agile Independent):  
 You're welcome.
 
 [01:30:50] Art Bell:  

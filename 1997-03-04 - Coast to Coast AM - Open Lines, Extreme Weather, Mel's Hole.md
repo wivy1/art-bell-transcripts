@@ -5156,25 +5156,25 @@ Goodbye.
 [03:24:44] Art Bell:  
 International line, you're on the air. Hello,
 
-[03:24:47] Caller 74:  
+[03:24:47] Caller 74 (Heavy Barrel):  
 Art Bell. How you doing? It's Heavy Barrel calling you from South Korea.
 
 [03:24:51] Art Bell:  
 South Korea.
 
-[03:24:53] Caller 74:  
+[03:24:53] Caller 74 (Heavy Barrel):  
 Wow. Oh, where you got my got my email there? The just before I left Arizona, I emailed you real quick.
 
 [03:25:00] Art Bell:  
 Yes, I did get your email. Thank you. Where are you in South Korea?
 
-[03:25:04] Caller 74:  
+[03:25:04] Caller 74 (Heavy Barrel):  
 Osan Air Base, 45 miles south of the DMZ.
 
 [03:25:07] Art Bell:  
 Well, look, you know, Korea is one place we're hearing a lot about these days, and I guess there's going to be some kind of conference, but the tension is very high. What's going on?
 
-[03:25:20] Caller 74:  
+[03:25:20] Caller 74 (Heavy Barrel):  
 Don't really know.
 
 [03:25:22] Art Bell:  
@@ -5182,139 +5182,139 @@ Yeah, that's typical. In country, rarely do you know. That's true.
 
 How's it? How's the weather there? It's pretty cold, I imagine.
 
-[03:25:30] Caller 74:  
+[03:25:30] Caller 74 (Heavy Barrel):  
 Not bad. It's about like Arizona was in the early morning. It's about forties, fifties.
 
 [03:25:34] Art Bell:  
 Really? Is
 
-[03:25:35] Caller 74:  
+[03:25:35] Caller 74 (Heavy Barrel):  
 That okay?
 
 [03:25:36] Art Bell:  
 Okay. Well, what are you doing there? What's your career field?
 
-[03:25:41] Caller 74:  
+[03:25:41] Caller 74 (Heavy Barrel):  
 I work in ammo.
 
 [03:25:43] Art Bell:  
 Ammo? Huh? Yep. That's a good field.
 
-[03:25:47] Caller 74:  
+[03:25:47] Caller 74 (Heavy Barrel):  
 I build the munitions that go on the airplanes.
 
 [03:25:50] Art Bell:  
 You actually build the munitions, or, or what?
 
-[03:25:54] Caller 74:  
+[03:25:54] Caller 74 (Heavy Barrel):  
 Well, they come in different components and stuff, and we assemble them.
 
 [03:25:57] Art Bell:  
 Oh, I see. I see. I see. I see. Yes. Yes. Yes. Interesting job.
 
-[03:26:02] Caller 74:  
+[03:26:02] Caller 74 (Heavy Barrel):  
 Yeah, I I enjoy it. I miss calling you and and talking to you every once in a while.
 
 [03:26:07] Art Bell:  
 Well, how do you like? What are your impressions of Korea in general? I mean, it's a pretty big culture shock from Arizona to Korea.
 
-[03:26:15] Caller 74:  
+[03:26:15] Caller 74 (Heavy Barrel):  
 Yeah, it's a lot different. My dad was in the Air Force and we were on Guam for a while, so I had a little bit of Asian experience, not much, kind of an Americanized, you know, experience there. But now that you know I'm here, I've been getting out and you know going down and seeing some of the sights and so forth. Oh,
 
 [03:26:36] Art Bell:  
 Look, Guam Guam is like Kansas compared to Korea.
 
-[03:26:41] Caller 74:  
+[03:26:41] Caller 74 (Heavy Barrel):  
 You got that right, buddy. You definitely got that right.
 
 [03:26:45] Art Bell:  
 How long are you going to be? For how long will you be in Korea?
 
-[03:26:48] Caller 74:  
+[03:26:48] Caller 74 (Heavy Barrel):  
 I'll be here for one year, sir.
 
 [03:26:51] Art Bell:  
 For one year,
 
-[03:26:52] Caller 74:  
+[03:26:52] Caller 74 (Heavy Barrel):  
 Huh?
 
 [03:26:52] Art Bell:  
 No. Well, I can tell you're in the military. Everybody in the military always calls you sir. But you know, I was only an enlisted guy even when I was in.
 
-[03:27:01] Caller 74:  
+[03:27:01] Caller 74 (Heavy Barrel):  
 That's me too. I'm busting my hump trying to make staff right now, Art. Oh, you are. Are you going to?
 
 [03:27:07] Art Bell:  
 Are you going to stay in the service?
 
-[03:27:09] Caller 74:  
+[03:27:09] Caller 74 (Heavy Barrel):  
 Oh yeah, most definitely. I like it.
 
 [03:27:11] Art Bell:  
 So it's a good career.
 
-[03:27:13] Caller 74:  
+[03:27:13] Caller 74 (Heavy Barrel):  
 Absolutely, I highly recommend it.
 
 [03:27:17] Art Bell:  
 Well, listen, I I would hope that you would call us from time to time, and particularly if something begins to come down in Korea. I am not convinced. You know, it's one of the world's hot spots, and so if something happens, we're going to depend on you to call and report.
 
-[03:27:34] Caller 74:  
+[03:27:34] Caller 74 (Heavy Barrel):  
 Well, you know, I can't compromise anything though. I can I can give you the company line. That's about it.
 
 [03:27:39] Art Bell:  
 The company line, huh? Well, that's fine. That's fine. Well, let's do so on twenty meters some night, huh? I'll write you a letter to your P.O. box and we'll set up a schedule. Are you on the air on twenty over there already?
 
-[03:27:51] Caller 74:  
+[03:27:51] Caller 74 (Heavy Barrel):  
 Oh yes. Well, can I give my call? It's protected. it's assigned to a P.O. box. They can't find my yeah. Okay,
 
 [03:27:59] Art Bell:  
 Go ahead and give your call then.
 
-[03:28:00] Caller 74:  
+[03:28:00] Caller 74 (Heavy Barrel):  
 All right. Anybody wishing to look up in an international call book and write to me, it's HL9RK. Hotel Lima Nine, Romeo Kilo.
 
 [03:28:08] Art Bell:  
 HL9RK. Yep, the
 
-[03:28:10] Caller 74:  
+[03:28:10] Caller 74 (Heavy Barrel):  
 Radio kid.
 
 [03:28:11] Art Bell:  
 All right. Well, conditions on twenty have really been lousy lately, but but let's do it. Let's wait till we get some good conditions and put a schedule together. How's that?
 
-[03:28:24] Caller 74:  
+[03:28:24] Caller 74 (Heavy Barrel):  
 It sounds great. I got a guy in California on seventy-five. Believe it or not, running barefoot, a hundred watts into a dipole last Saturday.
 
 [03:28:30] Art Bell:  
 Oh, come on.
 
-[03:28:32] Caller 74:  
+[03:28:32] Caller 74 (Heavy Barrel):  
 No. On seventy-five meters. On seventy-five. I kid you not.
 
 [03:28:37] Art Bell:  
 I'll try that.
 
-[03:28:38] Caller 74:  
+[03:28:38] Caller 74 (Heavy Barrel):  
 That was the hobby you introduced me into into art.
 
 [03:28:40] Art Bell:  
 All right, my friend. We'll try that even on seventy-five if you would like.
 
-[03:28:45] Caller 74:  
+[03:28:45] Caller 74 (Heavy Barrel):  
 Sure.
 
 [03:28:46] Art Bell:  
 Yeah, hell yeah. I can sit here. I can run a kilowatt. I got a big antenna up.
 
-[03:28:50] Caller 74:  
+[03:28:50] Caller 74 (Heavy Barrel):  
 Yep.
 
 [03:28:50] Art Bell:  
 Yep.
 
-[03:28:51] Caller 74:  
+[03:28:51] Caller 74 (Heavy Barrel):  
 All right, I gotta go. Hey, you take care, Bud, and give my best to Ramona and everybody else.
 
 [03:28:56] Art Bell:  
