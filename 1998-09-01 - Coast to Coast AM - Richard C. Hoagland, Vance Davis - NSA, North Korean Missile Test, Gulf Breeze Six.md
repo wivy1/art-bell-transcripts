@@ -1795,7 +1795,7 @@ Mr. Bell.
 Yes.
 
 [01:38:35] Caller 8 (Robert):  
-This is Robert San Joaquin Valley, California. Sir.
+This is Robert, San Joaquin Valley, California. Sir.
 
 [01:38:37] Art Bell:  
 Hello there.

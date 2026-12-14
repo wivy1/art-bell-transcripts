@@ -654,7 +654,7 @@ Ah, yes, I'm in Montana.
 Well, you're on the air with John Anthony West.
 
 [01:15:51] Caller 5 (Transformer):  
-Ah, yeah, John. This is Transformer Montana. I get the Scallion newsletter, and recently he had a thing about the pyramid being a time machine. It was a large crystal bird in the main gallery that was moved up and down to tune it. And I thought I'd ask what what what your impression of this was.
+Ah, yeah, John. This is Transformer from Montana. I get the Scallion newsletter, and recently he had a thing about the pyramid being a time machine. It was a large crystal bird in the main gallery that was moved up and down to tune it. And I thought I'd ask what what what your impression of this was.
 
 [01:16:12] Art Bell:  
 All right.

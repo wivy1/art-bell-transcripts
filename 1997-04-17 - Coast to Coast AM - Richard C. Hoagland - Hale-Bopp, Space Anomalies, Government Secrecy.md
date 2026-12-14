@@ -2069,7 +2069,7 @@ Good morning, sir.
 Good morning. Where are you?
 
 [03:02:13] Caller 1 (Robert):  
-This is Robert San Joaquin Valley, honor to talk with you, sir. And I, I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, is a day in history. Sir, do you, Richard?
+This is Robert, San Joaquin Valley, honor to talk with you, sir. And I, I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, is a day in history. Sir, do you, Richard?
 
 [03:02:36] Richard C. Hoagland:  
 Wednesday, Aug. Oh, of course, of course. That was a NASA press conference.

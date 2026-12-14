@@ -748,7 +748,7 @@ All right, I I I really appreciate your call. Thank you. And that gives me somet
 I never thought so. I thought evil was a real, tangible thing. But I can understand that those who are involved in it, if taking of the essence of another makes you more powerful or immortal, then from his point of view, it is a subjective thing. So he wouldn't likely call it, or a vampire would not likely call it evil, would they? Interesting. All right, listen. My wife, having had a nap, is now up on the internet, trying to help me in my search for a vampire, and so actually she's in she's on AOL, in the chat room. And here's the way you get there: you go on America Online, and she will be using my name. That's how you'll know it's her. She'll be using the name Art Bell. So you go on America Online. Just go hit keyword at the top of the screen and type in Art Bell, A R T B E L L. That'll take you. You'll see a little photograph of me, and then you'll see something that'll say the Grassy Knoll chat room. Check that, and you will go in there, and there she will be, and she will be searching for vampires in there. Meanwhile, we will continue searching for vampires. That that last one that I had on had had the ring of some truth to it. So the vampire line remains open at area code. What other radio show ever does anything like this? Area code seven o two seven two seven one two two two. Vampires only, real ones too. Now east of the Rockies, you're on the air. Hello.
 
 [01:14:39] Caller 13 (Robert):  
-Hey, Art. This is Robert New Orleans.
+Hey, Art. This is Robert, New Orleans.
 
 [01:14:41] Art Bell:  
 Hello, Robert.

@@ -1487,7 +1487,7 @@ I've got a set of red wings on my back.
 You haven't looked yet. You look and you let me know, dear. Thank you. West of the Rockies, you're on the air. Hello.
 
 [01:34:42] Caller 16 (Judge):  
-Hey, this is Judge South of Phoenix.
+Hey, this is Judge, south of Phoenix.
 
 [01:34:44] Art Bell:  
 Hi, Judge.
