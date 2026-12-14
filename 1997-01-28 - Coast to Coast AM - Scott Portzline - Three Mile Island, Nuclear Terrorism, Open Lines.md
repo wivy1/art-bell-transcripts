@@ -274,11 +274,8 @@ Yeah. Also, they're exposed to the elements and acts of sabotage.
 [00:31:18] Art Bell:  
 Well, there was the next question, and I hesitate to ask you publicly, but since you're going to talk about it, I will ask you: If you Scott were a bad guy and you wanted to sabotage a nuclear plant and cause an accident the magnitude of or greater than Three Mile Island. How hard would it be?
 
-[00:31:41] Unknown Speaker 6:  
-It's
-
-[00:31:42] Scott Portzline:  
-Very simple. Using publicly available documents, I could formulate a dozen different plans. Some of them with stealth, some of them with commandos, others with bombs. But maybe the simplest one to do would be to disable the diesel generators and to take down the off-site power supply lines to the plant. And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
+[00:31:41] Scott Portzline:  
+It's very simple. Using publicly available documents, I could formulate a dozen different plans. Some of them with stealth, some of them with commandos, others with bombs. But maybe the simplest one to do would be to disable the diesel generators and to take down the off-site power supply lines to the plant. And in fact, of all the 150 incidents that I know of, only one of those was committed by outsiders. 149 were committed by insiders.
 
 [00:32:16] Art Bell:  
 Insiders.
@@ -589,7 +586,7 @@ All right. Let's try a few phone calls and see what's on the minds of the audien
 [01:04:19] Caller 1:  
 Hello. Hello. Yes, I wanted to ask Scott a couple questions. Go ahead. Where Where are you, sir? I'm in St. Louis. All right. Go Scott? Yeah. Scott? Yeah. Was Governor Thornburgh in Harrisburg on the day
 
-[01:04:38] Unknown Speaker 7:  
+[01:04:38] Unknown Speaker 6:  
 That
 
 [01:04:39] Scott Portzline:  
@@ -631,11 +628,8 @@ Kind of depends which way the wind's blowing at any given moment. But good quest
 [01:07:32] Scott Portzline:  
 Well, in actuality, we are all downwind of some hazard or another, whether it's a toxic waste site or a nuclear plant. The Nuclear Regulatory Commission, for years, has dismissed our need for potassium. I think it's called potassium iodide, and that would prohibit the uptake of radioactive iodine into our thyroid gland.
 
-[01:07:56] Unknown Speaker 8:  
-That's
-
 [01:07:56] Scott Portzline:  
-The only thing that you can do to protect yourself besides running away from the direction of the release.
+That's the only thing that you can do to protect yourself besides running away from the direction of the release.
 
 [01:08:05] Art Bell:  
 Very strange. All right, first time caller line. You're on the air with Scott Portzline. Hi.
@@ -730,7 +724,7 @@ But what do you disagree on?
 [01:14:59] Caller 6 (Lenny):  
 What about the reactor is not stainless steel. It's carbon steel. I've I personally did actually work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island. Right. I went to work at Calvert Cliffs right after Three Mile Island. They instituted well, let's put it this way: there are three
 
-[01:15:24] Unknown Speaker 3:  
+[01:15:24] Caller 6 (Lenny):  
 They instituted three diesel generators as backup. Everything is redundant as I'll get out. Chernobyl proved that the China syndrome is not true. It
 
 [01:15:35] Caller 6 (Lenny):  
@@ -781,7 +775,7 @@ Stainless steel?
 [01:18:14] Caller 6 (Lenny):  
 Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, and that is the emergency backup valves were shut, turned off. Well, you don't do, and also there's also,
 
-[01:18:30] Unknown Speaker 3:  
+[01:18:30] Caller 6 (Lenny):  
 No, no, sir. They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared
 
 [01:18:54] Caller 6 (Lenny):  
@@ -1482,7 +1476,7 @@ Chupacabra? Oh, you mean the, the scream or whatever it was? Ah, no, that isn't 
 [02:13:01] Caller 27:  
 Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
 
-[02:13:31] Unknown Speaker 9:  
+[02:13:31] Unknown Speaker 7:  
 Because it wouldn't just be the wind that took the radiation with the water. The
 
 [02:13:35] Caller 27:  
@@ -1557,11 +1551,8 @@ Yeah, they really are.
 [02:17:14] Caller 30:  
 Well, listen. When you log onto a chat room, how do people not troll you?
 
-[02:17:19] Unknown Speaker 10:  
-Well,
-
-[02:17:20] Art Bell:  
-Because I say so.
+[02:17:19] Art Bell:  
+Well, because I say so.
 
 [02:17:22] Caller 30:  
 Yeah, but there's people who call themselves that, though, and
@@ -1581,7 +1572,7 @@ Well, because they can't make money that way.
 [02:17:47] Caller 30:  
 Make up what they can make money.
 
-[02:17:49] Unknown Speaker 11:  
+[02:17:49] Unknown Speaker 8:  
 There,
 
 [02:17:50] Art Bell:  
@@ -1665,7 +1656,7 @@ Yes, and on that show they showed an actual photograph that was taken at the mom
 [02:20:48] Art Bell:  
 Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They they mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
 
-[02:21:17] Unknown Speaker 12:  
+[02:21:17] Unknown Speaker 9:  
 You're
 
 [02:21:19] Art Bell:  
@@ -1788,7 +1779,7 @@ We got a bad
 [02:30:15] Art Bell:  
 Wire.
 
-[02:30:16] Unknown Speaker 13:  
+[02:30:16] Unknown Speaker 10:  
 All right, that's better. Go
 
 [02:30:16] Caller 9 (Jim):  
@@ -1797,7 +1788,7 @@ Ahead. Yeah, you were talking about toxic waste being released into the atmosphe
 [02:30:50] Art Bell:  
 Price. I'll go, sir. I'll go further than that with you. Listen on the air. In a lot of areas of the country, what we have always known as the mafia, organized crime, has moved from the traditional areas that organized crime was in to the waste and toxic waste disposal business. A lot of you listening know that I'm right. And what do you suppose people in organized crime would do with toxic waste. You think they would dispose of it in a proper manner?
 
-[02:31:45] Unknown Speaker 14:  
+[02:31:45] Unknown Speaker 11:  
 Right.
 
 [02:31:46] Art Bell:  

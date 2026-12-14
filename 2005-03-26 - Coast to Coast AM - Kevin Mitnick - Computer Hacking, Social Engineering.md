@@ -112,11 +112,8 @@ Hello.
 [00:30:05] Art Bell:  
 Hello.
 
-[00:30:05] Unknown Speaker 2:  
-Oh,
-
-[00:30:06] Caller 2 (Jerry):  
-I didn't realize it was my turn.
+[00:30:05] Caller 2 (Jerry):  
+Oh, I didn't realize it was my turn.
 
 [00:30:08] Art Bell:  
 It's your turn.
@@ -364,7 +361,7 @@ Talk with Art Bell, call the Wildcard Line at area code seven seven five seven t
 [00:45:18] Art Bell:  
 Is, and in a moment, the world's most celebrated hacker, Kevin Mitnick. Mitnick, Mitnick, that's what it is. He's quite a guy, and in a moment, we'll try and find out why he's so celebrated. Kevin Mitnick, directly ahead.
 
-[00:45:43] Unknown Speaker 3:  
+[00:45:43] Unknown Speaker 2:  
 Meet.
 
 [00:45:55] Art Bell:  
@@ -445,16 +442,13 @@ Fibonacci.
 [00:51:07] Art Bell:  
 One of those.
 
-[00:51:08] Unknown Speaker 4:  
-Those
-
 [00:51:08] Kevin Mitnick:  
-Are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could I could look into Google, but I I don't even recall what
+Those are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could I could look into Google, but I I don't even recall what
 
 [00:51:18] Kevin Mitnick:  
 The Fibonacci numbers are. But anyway, so in any way, what I did is instead of writing that program, I wrote a program that would actually grab the teacher's password. It was kind of like to pull a prank on him.
 
-[00:51:34] Unknown Speaker 5:  
+[00:51:34] Unknown Speaker 3:  
 Oh.
 
 [00:51:34] Kevin Mitnick:  
@@ -568,11 +562,8 @@ And how old were you at the time?
 [00:55:50] Kevin Mitnick:  
 Mid twenties.
 
-[00:55:51] Unknown Speaker 6:  
-Mid
-
-[00:55:52] Art Bell:  
-Twenties, man! What a life.
+[00:55:51] Art Bell:  
+Mid twenties, man! What a life.
 
 [00:55:54] Kevin Mitnick:  
 Yeah, you
@@ -730,7 +721,7 @@ Take a ride? To talk with Art Bell, call the Wildcard Line at area code seven se
 [01:07:31] Art Bell:  
 It is my guest Kevin Mitnick. Now, when you steal a company's source code and then you pass it around on the internet, you are toying with the force. I mean, you really are toying with the force, messing with the force. In other words, these very large companies with millions of dollars invested in this software, and when you get it and look for vulnerabilities and go after it, you're definitely tampering with the force. And that force has a lot of money, and that force knows the FBI real well, and they go after you. And in Kevin's case, they caught him. The story is kind of what happened afterwards.
 
-[01:08:13] Unknown Speaker 7:  
+[01:08:13] Unknown Speaker 4:  
 Everyone.
 
 [01:08:25] Art Bell:  
@@ -757,7 +748,7 @@ Yeah, yeah. In other words, you're showing you are making them stronger. In effe
 [01:09:24] Kevin Mitnick:  
 Them. Yeah, and and today that's a big market. I mean, in today there's a lot of companies companies that are paying for vulnerability researchers.
 
-[01:09:33] Unknown Speaker 8:  
+[01:09:33] Unknown Speaker 5:  
 Yeah,
 
 [01:09:33] Art Bell:  
@@ -1066,11 +1057,8 @@ What idiot let you into our building?
 [01:26:06] Kevin Mitnick:  
 I wouldn't call him it. No, he's not an idiot. David Hall let me into your building.
 
-[01:26:13] Unknown Speaker 9:  
-David
-
-[01:26:14] Art Bell:  
-Hall. I stand by my statement.
+[01:26:13] Art Bell:  
+David Hall. I stand by my statement.
 
 [01:26:17] Kevin Mitnick:  
 No, but he's a good guy.
@@ -1129,7 +1117,7 @@ Is 128 bit encryption safe? No,
 [01:33:23] Kevin Mitnick:  
 Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a with a program called Etherial or Ethereal was another way of saying it.
 
-[01:33:46] Unknown Speaker 5:  
+[01:33:46] Unknown Speaker 3:  
 Yes.
 
 [01:33:47] Kevin Mitnick:  
@@ -1267,11 +1255,8 @@ Yeah.
 [01:39:46] Kevin Mitnick:  
 Because my court, my case was played up so so much in the media that they didn't want to look like they were being soft. So that I think that was really about it. It was more of a CYA type of position.
 
-[01:40:00] Unknown Speaker 10:  
-All
-
 [01:40:00] Art Bell:  
-Right, now fast forward to today's terribly dangerous atmosphere of terrorism and national security, and oh God, what a mess out there! And of course, yeah,
+All right, now fast forward to today's terribly dangerous atmosphere of terrorism and national security, and oh God, what a mess out there! And of course, yeah,
 
 [01:40:13] Kevin Mitnick:  
 You wouldn't, yeah, you wouldn't believe it. In fact, in in in the in our new book, The Art of Intrusion, I have a story in there because there is always the threat of cyber terrorism being bandied about,
@@ -1336,7 +1321,7 @@ How good are we? How good is the United States? Do you know?
 [01:45:51] Kevin Mitnick:  
 No, I don't know. I don't have that information because I don't know who's on these teams. I don't know what incidents have been investigated, and that's probably extremely confidential. I do know that, and we spoke about we spoke to it in the book. As they had certain public operations, I think it was Operation God. I I'll get for you in a moment, but it was a particular operation. I'm trying to think of the code name. And this operation is where certain government red teams were under instructions that if they use that they could only use off the shelf, off the shelf software, public internet sites that had exploit code. You know, exploit code is programs that exploit vulnerabilities.
 
-[01:46:39] Unknown Speaker 11:  
+[01:46:39] Unknown Speaker 6:  
 Right.
 
 [01:46:40] Kevin Mitnick:  
@@ -1588,7 +1573,7 @@ How does it know that you're not sitting there typing that the packets going out
 [02:00:02] Kevin Mitnick:  
 Well, basically, it it you authorize applications or programs, you give it permission to connect to the internet to use the internet. So basically, let's say you've installed a new mail program, you know, like you know, different mail package other than Outlook.
 
-[02:00:20] Unknown Speaker 5:  
+[02:00:20] Unknown Speaker 3:  
 Okay.
 
 [02:00:20] Kevin Mitnick:  
@@ -1783,11 +1768,8 @@ There you go.
 [02:09:55] Art Bell:  
 So anyway, as I was saying, a lot of my audience is going to want to ask you personal and probably seeming to you to be very simple questions, but but I can understand why after hearing all of this, and I hope you can too. All right.
 
-[02:10:09] Unknown Speaker 12:  
-All
-
 [02:10:09] Kevin Mitnick:  
-Right, Art.
+All right, Art.
 
 [02:10:09] Art Bell:  
 Coming up in the next hour, so relax, get a cup of coffee or whatever keeps you going in the nighttime. By the way, I wanted to ask Kevin. Most hackers they they're night people, aren't they?
@@ -2014,7 +1996,7 @@ All right.
 [02:20:51] Caller 9:  
 And I am paying for it.
 
-[02:20:52] Unknown Speaker 5:  
+[02:20:52] Unknown Speaker 3:  
 No.
 
 [02:20:53] Caller 9:  
@@ -2135,10 +2117,7 @@ I mean, it's just not something where you go www. Say Coronado Public Library.
 No, no, no, no, no.
 
 [02:24:59] Kevin Mitnick:  
-It's
-
-[02:24:59] Unknown Speaker 13:  
-Basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
+It's basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
 
 [02:25:07] Caller 10:  
 Okay.
@@ -2278,7 +2257,7 @@ Okay. Is there anything more secure than WEP that I could do?
 [02:30:24] Kevin Mitnick:  
 Well, that's if you're accessing like sheriff information, I'd be using something like a VPN, which is called a virtual private network over the wireless network.
 
-[02:30:34] Unknown Speaker 5:  
+[02:30:34] Unknown Speaker 3:  
 Okay.
 
 [02:30:34] Kevin Mitnick:  
@@ -2299,10 +2278,10 @@ What the threat is? Let's say, let's imagine Art that you're running an 80 you a
 [02:31:35] Art Bell:  
 I did yes. Well, no,
 
-[02:31:36] Unknown Speaker 14:  
+[02:31:36] Unknown Speaker 7:  
 No,
 
-[02:31:36] Unknown Speaker 15:  
+[02:31:36] Unknown Speaker 8:  
 No.
 
 [02:31:37] Art Bell:  
@@ -2419,11 +2398,8 @@ Issues were compatibility issues with other with other software that the consume
 [02:41:26] Art Bell:  
 Ah, so was it wise to wait a while before putting in Service Pack two?
 
-[02:41:30] Unknown Speaker 16:  
-Yeah,
-
-[02:41:31] Kevin Mitnick:  
-I did. I actually personally waited on one of my Windows machines to to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
+[02:41:30] Kevin Mitnick:  
+Yeah, I did. I actually personally waited on one of my Windows machines to to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
 
 [02:41:53] Art Bell:  
 You know, for all the the nasty stuff said about Microsoft and and Windows and all the rest of it. I love Windows, and I use Windows, and I use Microsoft product, and it's really good stuff. Only, I know from a hacker's point of view, many things are said. I mean, it's sort of looked down on as. Well,

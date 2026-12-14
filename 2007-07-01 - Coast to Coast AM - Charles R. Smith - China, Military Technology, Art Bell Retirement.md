@@ -1345,7 +1345,7 @@ Well, after listening and all this talk about missiles, I don't really think tha
 [02:18:59] Art Bell:  
 That's right.
 
-[02:18:59] Unknown Speaker 2:  
+[02:18:59] Caller 17 (Phil):  
 And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
 
 [02:19:20] Caller 17 (Phil):  
