@@ -1590,7 +1590,7 @@ No, you know I enjoy that. I really enjoy a nice day.
 I really do. You know, I don't enjoy the death and destruction.
 
 [01:29:19] Art Bell:  
-Hold on, bottom of the hour. I was just wondering, what does a full-time photojournalist do on a really nice day? This is coast, and we'll be right back.
+Hold on, we're at the bottom of the hour. I was just wondering, what does a full-time photojournalist do on a really nice day? This is coast, and we'll be right back.
 
 [01:29:43] Art Bell:  
 Now this should be getting to get very interesting. Warren, you mentioned a phrase a little while ago that keyed a memory for me: " Perfect Storm." Of course, it was a movie called " Perfect Storm," and occasionally Storms can sort of come together, can't they? It doesn't happen all that frequently, but large storms can come together and become one.
@@ -1626,7 +1626,7 @@ And yeah,
 Well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
 
 [01:31:32] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll run a really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `StormChaser.com` on the the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the all the data.
+Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `StormChaser.com` on the the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the all the data.
 
 [01:31:57] Art Bell:  
 Where is it? I'm on your page.
@@ -1761,7 +1761,7 @@ I was in the mainstream press.
 Yeah. Again, the the amount of energy that that you would have to expend to create a storm would be fantastic. I mean, it would do to modify it. I think is possible, but to create it, but who knows? You know, it may there may be some method someday. Who knows? It may be one of those situations where where you can start something very small and it it can grow in intensity.
 
 [01:39:33] Art Bell:  
-Yeah, like tickling an elephant or something. There you go. I don't know. And then even more controversial. I've got to at least run this by you. There are, I'm warning thousands of people across the country right now, that believe they are seeing something they have not seen before. Now, we all know what contrails are, you know, the condensation, little wispy condensation things that appear behind airplanes. Sometimes linger for a little while, but most times just sort of fade away. In recent years, on my program and many others, people have begun to talk of what they are calling chemtrails, and they believe that something is. I guess that means that you're not too familiar with this, or it's just too controversial.
+Yeah, like tickling an elephant or something. There you go. I don't know. And then even more controversial. I've got to at least run this by you. There are, Warren, thousands of people across the country right now, that believe they are seeing something they have not seen before. Now, we all know what contrails are, you know, the condensation, little wispy condensation things that appear behind airplanes. Sometimes linger for a little while, but most times just sort of fade away. In recent years, on my program and many others, people have begun to talk of what they are calling chemtrails, and they believe that something is. I guess that means that you're not too familiar with this, or it's just too controversial.
 
 [01:40:26] Warren Faidley:  
 No, I've heard of. I've heard of the donut-shaped contrails, which some people theorize are are pulse type experimental aircraft engines.
