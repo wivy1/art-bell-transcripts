@@ -1699,7 +1699,7 @@ And I was wondering if he could give us some comments about the other two areas 
 All right, we've only got about a minute, John. Can you do it?
 
 [02:02:29] John Lear:  
-I'm not sure whether areas he's talking about. Yes, that they had both of those things there. Once, you know, I told you the stories where the hangar door was open. He walked into the craft to do some work. He was in there about two hours, and when he came out, it was exactly the same same time as before he went in. And when he asked what the explanation was, that they said because the saucer's time-
+I'm not sure whether areas he's talking about. Yes, that they had both of those things there. Once, you know, I told you the stories where the hangar door was open. He walked into the craft to do some work. He was in there about two hours, and when he came out, it was exactly the same same time as before he went in. And when he asked what the explanation was, that they said because the saucer's time shifted.
 
 [02:03:00] Art Bell:  
 Right, we'll have to hold it there. From Youngstown, Ohio, thank you, John. We'll be right back to you.
@@ -3420,7 +3420,7 @@ Hi, Dana. KPNW country.
 [03:20:25] Caller 49 (Dana):  
 Yeah. When I lived in Redmond, Washington, I was over to friends of a friend's house, and there was an Army intelligence guy, who his dad worked with for a lot of years, and this guy sent him, like just a thousands of page document. He was supposedly on the run from the government because they were trying to hunt him down. And he sent like six of these papers out.
 
-And one of the things he said was that Roswell, and he was giving me case file numbers, everything, anything you could possibly want on it.
+And one of the things he said was that Roswell, and he was giving, I mean, case file numbers, everything, anything you could possibly want on it.
 
 I just barely saw the document. But we just sat around and talked about it one day.
 
