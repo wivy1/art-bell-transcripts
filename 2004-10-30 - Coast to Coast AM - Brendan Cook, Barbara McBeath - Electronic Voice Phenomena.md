@@ -1118,7 +1118,10 @@ So I mean, it's just such a weird context of this woman asking me, " Am I alone?
 Here it is.
 
 [01:11:48] Unknown Speaker 1:  
-Are you alone? It's acting weird.
+Are you alone?
+
+[01:11:50] Brendan Cook:  
+It's acting weird.
 
 [01:11:52] Art Bell:  
 Wow. Are you alone? Are you alone? Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, " Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
@@ -1136,7 +1139,13 @@ Not my voice, and it's not Jenny's voice, and we were the only two females in th
 All right, listen closely one more time, folks. Here it is. Now listen closely. The " Are you alone?" Part is coming out of nowhere.
 
 [01:13:13] Unknown Speaker 1:  
-Are you alone? Acting weird. Are you alone? Are you alone?
+Are you alone?
+
+[01:13:14] Brendan Cook:  
+Acting weird.
+
+[01:13:15] Unknown Speaker 1:  
+Are you alone? Are you alone?
 
 [01:13:16] Art Bell:  
 All right, that was Brendan. Just and it's acting weird. Was the electromagnetic monitoring device that he had? And Brendan, how far out from the normal background was this reading.
@@ -1177,13 +1186,13 @@ All right. This was in the same brewery lodge, and we were in the living room ar
 [01:15:54] Art Bell:  
 Oh, the children. Here we go.
 
-[01:15:55] Unknown Speaker 1:  
+[01:15:55] Barbara McBeath:  
 If you can speak, will you speak so I can hear you?
 
 [01:16:06] Art Bell:  
 Yeah. No question about that. That's a child's voice. One more time. Listen very carefully. It say it is saying, " Mother."
 
-[01:16:12] Unknown Speaker 1:  
+[01:16:12] Barbara McBeath:  
 If you can speak, will you speak so I can hear you?
 
 [01:16:23] Art Bell:  
@@ -1261,7 +1270,7 @@ And then you're going to hear a child say, " Help me!"
 [01:22:37] Art Bell:  
 Oh, really? Here we go.
 
-[01:22:41] Unknown Speaker 1:  
+[01:22:41] Barbara McBeath:  
 Is there someone here? Will you make your presence known to us?
 
 [01:22:45] Unknown Speaker 1:  
@@ -1279,7 +1288,7 @@ Oh, jeez! All right, that goes down already as one of the worst. That's definite
 [01:23:13] Brendan Cook:  
 I mean, for me, you really can. It's. I mean, listening to it is self-explanatory. I mean, whether you know really whether you believe it says help me or not, because you know we realize a lot of these voices are subjective, and that by us saying what we think it's saying, then people are going to go, oh, that's what it says. But I mean, especially with that voice, just listening to the tone and the emotion in it, whether you believe it's saying help me or not, it's just not a good voice, and you can tell that it's not happy, and it does sound confused. Here it is again.
 
-[01:23:48] Unknown Speaker 1:  
+[01:23:48] Barbara McBeath:  
 Is there someone here? Will you make your presence known to us?
 
 [01:24:00] Art Bell:  
@@ -1329,13 +1338,13 @@ On this one, you're going to hear Jenny say, " Why did they call it the Brewery 
 [01:30:06] Art Bell:  
 Really? All right. Let's see what we get from the tone of voice here.
 
-[01:30:10] Unknown Speaker 1:  
+[01:30:10] Jenny:  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:19] Art Bell:  
 Yeah. What kind of attitude is that? I mean, really, what kind of attitude is that? One more time.
 
-[01:30:29] Unknown Speaker 1:  
+[01:30:29] Jenny:  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:41] Art Bell:  
@@ -1440,7 +1449,7 @@ And then you're going to hear this man say they sat back to back.
 [01:36:18] Art Bell:  
 They sat back to back. All right, here we go.
 
-[01:36:22] Unknown Speaker 1:  
+[01:36:22] Jenny:  
 He probably did what they deserved. I gave what they deserved.
 
 [01:36:35] Art Bell:  
@@ -1458,7 +1467,7 @@ You know, because obviously we can't come on the radio and say here's a voice th
 [01:37:24] Art Bell:  
 Yeah, I'm with you. All right. Now listen, everybody. Listen to this again. And as you listen to this, see if you pick up something different. I don't know if you can blank your mind of the suggestion already implanted in it by us, but they sat back to back, and it does indeed sound like that. Could it be anything else?
 
-[01:37:45] Unknown Speaker 1:  
+[01:37:45] Jenny:  
 He probably did what they deserved. Probably gave what they deserved.
 
 [01:37:57] Art Bell:  
@@ -1668,7 +1677,7 @@ All right. Now, this one, this was also recorded in Deer Lodge Prison. This was 
 [01:54:32] Art Bell:  
 Ah, oh, here we go.
 
-[01:54:34] Unknown Speaker 1:  
+[01:54:34] Barry:  
 Is anybody
 
 [01:54:53] Art Bell:  
@@ -1707,8 +1716,11 @@ On this one, you're going to hear. Well, I think it was Brendan that recorded th
 [01:57:45] Art Bell:  
 Oh really? All right, here we go.
 
-[01:57:49] Unknown Speaker 1:  
-Did the guards kill you, or did you kill yourself? I want to save the kid. I want to save the kid. I want to save the kid.
+[01:57:49] Barry:  
+Did the guards kill you, or did you kill yourself?
+
+[01:57:55] Unknown Speaker 1:  
+I want to save the kid. I want to save the kid. I want to save the kid.
 
 [01:58:07] Art Bell:  
 You know, that is quite clear to me, but I don't know that it's responsive directly to the question in this case. Agreed?
@@ -1719,8 +1731,11 @@ I agree.
 [01:58:17] Art Bell:  
 Okay, here it is again, folks. Listen carefully.
 
-[01:58:19] Unknown Speaker 1:  
-Did the guards kill you, or did you kill yourself? I want to save the kid. almost had the key.
+[01:58:19] Barry:  
+Did the guards kill you, or did you kill yourself?
+
+[01:58:25] Unknown Speaker 1:  
+I want to save the kid. almost had the key.
 
 [01:58:37] Art Bell:  
 Wow. I want to save the kid. I want to save the kid. I almost had the key. It would be an obvious, I don't know, an obvious thought to an inmate who wanted the key to get the hell out. I almost had the key. Something he'd be thinking, but definitely not a response to what you had just said.
@@ -1854,8 +1869,11 @@ And Brendan responds that he still got it because he makes backups of all of the
 [02:04:55] Art Bell:  
 All right. Here we go.
 
-[02:04:56] Unknown Speaker 1:  
-I still got it. I make backups of all of them? I have to go now. I have to go now. I have to go now.
+[02:04:56] Brendan Cook:  
+I still got it. I make backups of all of them?
+
+[02:05:02] Unknown Speaker 1:  
+I have to go now. I have to go now. I have to go now.
 
 [02:05:14] Art Bell:  
 Oh, gee, I have to go now. I'm dead. That's definitely what's said. That really is what's said. I don't see how anybody can say it's anything else. Although there's a small, at least ray of hope there. I suppose. I mean, as though somebody is realizing that they're not physically there anymore. Exactly. And it also seems to indicate that there's no real time wherever these souls or consciousnesses are residing. There's no real time. I mean, it could be 200 years later, and suddenly they're realizing they're dead. Right.
@@ -1866,7 +1884,7 @@ That's correct. I really don't think that they have a concept of time. I mean, a
 [02:06:22] Art Bell:  
 All right. Here it is. Here it is again, folks.
 
-[02:06:24] Unknown Speaker 1:  
+[02:06:24] Brendan Cook:  
 I still got it. I make backups of all of them.
 
 [02:06:42] Art Bell:  
@@ -2346,8 +2364,11 @@ Yeah, there really isn't one.
 [02:37:21] Art Bell:  
 Right. Listen again, folks. This is a good or a bad one, depending on your point of view.
 
-[02:37:27] Unknown Speaker 1:  
-Can you tell me who you are? My name Barbara and this is Brendan. How old are you?
+[02:37:27] Barbara McBeath:  
+Can you tell me who you are? My name Barbara and this is Brendan.
+
+[02:37:36] Brendan Cook:  
+How old are you?
 
 [02:37:46] Art Bell:  
 God, that's good. That's so good. That's so clear. That's so worrisome. Yeah, I'm three. What would a three-year-old be doing stuck anywhere? All right, next one.
