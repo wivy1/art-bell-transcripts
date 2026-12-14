@@ -1730,7 +1730,7 @@ Okay, well, you got to put the decimal in there, or we don't know what you're ta
 [01:35:42] Caller 25:  
 Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've I've written to the FCC, but they don't seem
 
-[01:35:56] Unknown Speaker 4:  
+[01:35:56] Caller 25:  
 To care. A friend of mine says they've been out there for
 
 [01:35:59] Caller 25:  
@@ -1739,7 +1739,7 @@ Years on that frequency.
 [01:36:00] Art Bell:  
 Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I, I don't know. I think the best thing to do is to sort of just shame them into good behavior. Well,
 
-[01:36:15] Unknown Speaker 5:  
+[01:36:15] Unknown Speaker 4:  
 This is a good way to do it.
 
 [01:36:15] Art Bell:  
@@ -1760,13 +1760,13 @@ All right. All right, sir. Go and take a look. Yeah, I will. Thank you for the c
 [01:37:10] Ross Mitchell:  
 The new version of the Coast to Coast AM app is here now, available for Android as well as iPhone. For coast insiders, it offers the ability to download the most recent shows, so you can listen to them at your leisure. The new app also has listen live and streaming features, plus recaps, contacts, and upcoming show info. Coast insiders with Android System 4.0 and above, or iPhone, check out our new app at the Google Play or iTunes stores, or link from the Coast website. Looking for the truth, you'll find it on Coast to Coast AM.
 
-[01:37:45] Unknown Speaker 6:  
+[01:37:45] Unknown Speaker 5:  
 You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then you know you launch a nuke into the atmosphere, it detonates, and it's history for us technologically, isn't it?
 
-[01:38:00] Unknown Speaker 7:  
+[01:38:00] Unknown Speaker 6:  
 Absolutely. Anybody that's involved in this issue asks, why have we not been thinking about this? I hope we straighten it out before we have to pay a terrible price.
 
-[01:38:08] Unknown Speaker 8:  
+[01:38:08] Unknown Speaker 7:  
 Well, I hope so too.
 
 [01:38:18] Art Bell:  
@@ -2201,7 +2201,7 @@ They do. They do
 [01:58:30] Art Bell:  
 Not.
 
-[01:58:30] Unknown Speaker 9:  
+[01:58:30] Unknown Speaker 8:  
 It's
 
 [01:58:30] Caller 33 (TJ):  
@@ -2834,7 +2834,7 @@ Okay, how's that?
 [02:39:06] Art Bell:  
 That's better.
 
-[02:39:07] Unknown Speaker 10:  
+[02:39:07] Unknown Speaker 9:  
 That's
 
 [02:39:08] Art Bell:  
