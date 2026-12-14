@@ -1279,7 +1279,7 @@ So it was their way of telling you, listen, brother, stay away. Let us do what w
 Mm-hmm, mm-hmm, yeah. So they're clearly letting me know, and my feeling was that they were in control.
 
 [00:51:06] Art Bell:  
-So we got some kind of national security hole now, or is it what?
+So what we got? We got some kind of national security hole now, or is it what?
 
 [00:51:10] Mel Waters:  
 Well, excuse me. I assume by now they've made a lot of determinations about it, and it sounds like it's something they want. Today on my answering machine, I had a message from my real estate agent.
@@ -1906,7 +1906,7 @@ Hey Mel, do we know how long that hole has actually been there? I mean,
 I can probably trace this hole back you know from you know actual recollections you know to for a solid forty years before I got there and the previous owner said it was there the next owner back before that I don't know if anyone owned the property I suppose I could check on that to see you know from the records there if there's been any you know ownership of it or was you know whatever but I can trace it back for a good solid forty years at least you know from you know the verbatim accounts from the previous owner know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.
 
 [01:22:50] Caller 16 (Scott):  
-Well, we should do the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything worth driving back across the mountains to hang out and see.
+Well, we wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything worth driving back across the mountains to hang out and see.
 
 [01:23:00] Mel Waters:  
 Well, you know, I've just been out here for just a couple of years. I decided to retire out here and pursue, you know, my interest in alternative health, and you know, this is what I get.
@@ -3801,7 +3801,7 @@ Well, well, it was just you know I had everything else, and I there was another 
 Yeah,
 
 [02:46:32] Mel Waters:  
-Invented. I used to bend metal and do all kinds of things with it, and made a fashioned a nice belt buckle out of that.
+And bent it. I used to bend metal and do all kinds of things with it, and made a fashioned a nice belt buckle out of that.
 
 [02:46:38] Art Bell:  
 And that was gone.
