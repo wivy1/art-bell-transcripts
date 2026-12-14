@@ -1765,16 +1765,16 @@ Benjamin Baruch is my guest, and he talks to God. God talks to Benjamin, and the
 Well, it's difficult to give a quick overview that would be sufficient to cover the a comprehensive understanding. But in a nutshell, we are experiencing a reflation of the debt bubble, and the bubble has moved from the stock market to the housing market. There are no real jobs being created in America. I read a statistic recently that 60 percent or more of the new jobs that were created in the last two years have been filled by illegal immigrants at basic minimum wages. There's virtually no high-income job creation, and one of the reasons is we are exporting our manufacturing base, and now we're exporting a large number of white-collar jobs to third world countries.
 
 [01:52:24] Art Bell:  
-Absolutely true. Back up a little bit, and we'll take our time with a couple things. One is the housing bubble. There are homes in California right now, Benjamin. That here, where I live, might cost a hundred thousand dollars, and in California, they cost four hundred thousand dollars. So there is a gigantic housing bubble going on. Is it about to burst?
+Absolutely true. Back up a little bit, and we'll take our time with a couple things. One is the housing bubble. There are homes in California right now, Benjamin. That here, where I live, might cost $100,000, and in California, they cost $400,000. So there is a gigantic housing bubble going on. Is it about to burst?
 
 [01:52:48] Benjamin Baruch:  
-There's indications that national demand is slowing. Inside California itself, there's a supply constraint that's pushed prices to unreasonable levels. The frightening statistic is that the percent of new home buyers using adjustable rate mortgages is now above seventy percent, and with record low fixed rates, people are moving to adjustables to afford the price shock. Historically, ARMs or adjustable rate mortgages were used when interest rates began to go up in order to allow people to continue to buy the homes. But in today's marketplace, people have gone to the adjustables out of sticker shock. They're a shock absorber for the price itself, which won't leave us any slack, if you will, in the event or when interest rates finally do begin to rise again. I think there's no question we're in a housing bubble. In the area where I live, basic tract housing is eight hundred thousand. With two percent property taxes, it's a sixteen thousand dollar a year tax to own a home, and that doesn't count the payment. Very few people make that kind of money.
+There's indications that national demand is slowing. Inside California itself, there's a supply constraint that's pushed prices to unreasonable levels. The frightening statistic is that the percent of new home buyers using adjustable rate mortgages is now above 70%, and with record low fixed rates, people are moving to adjustables to afford the price shock. Historically, ARMs or adjustable rate mortgages were used when interest rates began to go up in order to allow people to continue to buy the homes. But in today's marketplace, people have gone to the adjustables out of sticker shock. They're a shock absorber for the price itself, which won't leave us any slack, if you will, in the event or when interest rates finally do begin to rise again. I think there's no question we're in a housing bubble. In the area where I live, basic tract housing is $800,000. With 2% property taxes, it's a $16,000 a year tax to own a home, and that doesn't count the payment. Very few people make that kind of money.
 
 [01:54:03] Art Bell:  
 That's right. So when is how close are we to all this bursting?
 
 [01:54:08] Benjamin Baruch:  
-I would think once we get past the election, we're going to see the slide back down into into the recession, and you can call it whatever you want. We've witnessed over one trillion dollars of stimulus being thrown at the U.S. economy, and as Warren Buffett said recently, "Give me a trillion dollars, and I'll show you a good time." And what he meant by that was, we spent the trillion. I hope you enjoyed it. Just to give you a sense of where the money went in the last 12 months, consumer spending contributed to around 260 billion of gross domestic product growth or GDP growth. We have a 500 billion dollar trade deficit that I'll discuss in further detail. And with the consumers borrowing approximately 1.2 trillion on all of their assets in the last 12 months, all we witnessed in terms of economic growth was 260 billion in additions to GDP. 500 billion leaked out of the country through the trade deficit, and the difference, about 400 billion dollars, apparently was used for debt service to make the payments on all the money we borrowed last year. You cannot create perpetual wealth by geometric debt additions, and that is exactly what's happening to the United States.
+I would think once we get past the election, we're going to see the slide back down into into the recession, and you can call it whatever you want. We've witnessed over $1 trillion of stimulus being thrown at the U.S. economy, and as Warren Buffett said recently, "Give me a trillion dollars, and I'll show you a good time." And what he meant by that was, we spent the trillion. I hope you enjoyed it. Just to give you a sense of where the money went in the last 12 months, consumer spending contributed to around 260 billion of gross domestic product growth or GDP growth. We have a $500 billion trade deficit that I'll discuss in further detail. And with the consumers borrowing approximately 1.2 trillion on all of their assets in the last 12 months, all we witnessed in terms of economic growth was 260 billion in additions to GDP. 500 billion leaked out of the country through the trade deficit, and the difference, about $400 billion, apparently was used for debt service to make the payments on all the money we borrowed last year. You cannot create perpetual wealth by geometric debt additions, and that is exactly what's happening to the United States.
 
 [01:55:35] Art Bell:  
 Do you tell? Do you tell the people you're trying to manage money for all this stuff?
@@ -1878,7 +1878,7 @@ Fire away.
 [01:58:48] Benjamin Baruch:  
 In the mid-1990s, we began to change the way we calculated our economic data for what was called quality adjustments. They use a fancy term; it's called hedonic deflation. It means essentially quality adjustments. And here's an example of this sleight of hand impact on the economic data that's released in this country. Take computer production as an example.
 
-From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of 128 billion, or roughly 49.50 percent increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that 128 billion, the true increase in real dollars was only 16 billion. The imaginary increase was 112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold 12 billion more in computers, because the computers are faster, we're going to count it as 128 billion. Well, that so-called gimmickry is going into all of our economic data.
+From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of 128 billion, or roughly 49.50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that 128 billion, the true increase in real dollars was only 16 billion. The imaginary increase was 112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold 12 billion more in computers, because the computers are faster, we're going to count it as 128 billion. Well, that so-called gimmickry is going into all of our economic data.
 
 [02:00:10] Art Bell:  
 I think most people believe that that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long that they gave up. They gave up and there are no jobs.
@@ -1953,13 +1953,13 @@ Trade deficit is running at a rate of five hundred billion a year, which means w
 I think I get the picture. Let Let may I ask you this? Do you know either from your own knowledge or imparted directly from God, what when this is going to implode?
 
 [02:02:15] Benjamin Baruch:  
-Traditionally, when a nation's trade deficit reached five percent of their economy, the size of their economy,
+Traditionally, when a nation's trade deficit reached 5% of their economy, the size of their economy,
 
 [02:02:23] Art Bell:  
 Yes,
 
 [02:02:23] Benjamin Baruch:  
-It imploded. We are at that level right now in the United States. However, we're in the unique position of having been the leading economic power, and the dollar being the reserve currency for the world. So we can probably press our luck a little bit further. But the five hundred billion dollar deficit that we're financing every year,
+It imploded. We are at that level right now in the United States. However, we're in the unique position of having been the leading economic power, and the dollar being the reserve currency for the world. So we can probably press our luck a little bit further. But the $500 billion deficit that we're financing every year,
 
 [02:02:48] Art Bell:  
 Yes,
@@ -1971,7 +1971,7 @@ Every day,
 Yes,
 
 [02:02:49] Benjamin Baruch:  
-It is absorbing eighty five percent of the world's savings. Now, Art, think about it. The United States is borrowing eighty five percent of all the money saved on the planet, so that we can continue to drive our SUVs and buy their oil and their electronics and their fancy cars, and so we can float it all on more and more credit cards every year. How long do you think this will continue?
+It is absorbing 85% of the world's savings. Now, Art, think about it. The United States is borrowing 85% of all the money saved on the planet, so that we can continue to drive our SUVs and buy their oil and their electronics and their fancy cars, and so we can float it all on more and more credit cards every year. How long do you think this will continue?
 
 [02:03:18] Art Bell:  
 I don't know. I clearly there's a day of reckoning coming. Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day, probably
@@ -2049,7 +2049,7 @@ And what's up with that?
 Well, what's up with the fact that, as far as I know, even through the best of times, we've never been savers. We just there's something about Americans that, you know, culturally, I guess, we're not savers.
 
 [02:07:48] Benjamin Baruch:  
-Well, the United States saved on average eight percent of its national income thirty years ago.
+Well, the United States saved on average 8% of its national income thirty years ago.
 
 [02:07:56] Art Bell:  
 No, I'm talking about yeah. I'm not talking about thirty years ago. I'm talking about today.
