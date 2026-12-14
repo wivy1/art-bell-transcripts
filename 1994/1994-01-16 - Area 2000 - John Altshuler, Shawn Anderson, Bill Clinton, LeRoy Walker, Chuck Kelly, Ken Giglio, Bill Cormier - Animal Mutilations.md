@@ -16,7 +16,7 @@ I can't say I found more than I wanted to find. I simply would put it another wa
 That's probably one of the first examined animal mutilation cases in the country, and that's why I wanted to talk to you a little bit about that. And I'm glad I did. That's a remarkable thing to have done, Doctor. And so now I guess we can move forward a little bit. When did you come back to this whole? In other words, a number of years obviously elapsed when you not only didn't think about it, but actively blocked it out. And then at some point you came back to it again. How did that happen?
 
 [00:02:05] John Altshuler:  
-The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar, apostly involved in extraterrestrial behavior that could account for anything that had happened on on the earth.
+The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar, apostly involved in extraterrestrial behavior that could account for anything that had happened on the earth.
 
 I thought I was involved. I just would say, " Hey, this is crazy."
 
@@ -172,7 +172,7 @@ That also is a is a very difficult question to answer, and the only reason I say
 All right,
 
 [00:19:41] John Altshuler:  
-These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
+These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
 
 Why specific organs are taken around the anogenital area, tongue, and the eye and so on? Why these? I don't really know. The question can come up over and over and over again. Why is this going on?
 
@@ -200,7 +200,7 @@ No, but there's a piece of a cloud, and he said that each cloud that he was caug
 So, probably not the cults then.
 
 [00:24:08] John Altshuler:  
-Well, you know, there may be a number of cases, but what I'm really trying to come down to is how do you explain those that are not explainable? There are those that are killed by by sacrifice. There are those that have been killed by electrocution. There are those animals that have been killed by predators, for sure. There are those animals that die of natural diseases like blight and other infections. There are conditions that occur in cattle. What about those cases where none of these cases?
+Well, you know, there may be a number of cases, but what I'm really trying to come down to is how do you explain those that are not explainable? There are those that are killed by sacrifice. There are those that have been killed by electrocution. There are those animals that have been killed by predators, for sure. There are those animals that die of natural diseases like blight and other infections. There are conditions that occur in cattle. What about those cases where none of these cases?
 
 [00:24:41] Art Bell:  
 Yes. I take it then, in the last few years, you are frequently called when one of these comes up. You mentioned going once to Oklahoma. Do you generally get there far after the fact, too much after the fact, to come to good conclusions? Or
@@ -280,7 +280,7 @@ I think that, but yet I would defy you to find any physician who has had any exp
 Sure, good way to end a career.
 
 [00:33:03] John Altshuler:  
-Well, it it leads to a lack of credibility, and that's why I have persisted, and I have been absolutely dogmatic in my own presentations of saying these are the data, these are the findings. You come to your own conclusions. I'm not going to tell you what they are. Yeah, this is up to you. And I do that tonight, as I have done it every other time.
+Well, it leads to a lack of credibility, and that's why I have persisted, and I have been absolutely dogmatic in my own presentations of saying these are the data, these are the findings. You come to your own conclusions. I'm not going to tell you what they are. Yeah, this is up to you. And I do that tonight, as I have done it every other time.
 
 [00:33:29] Art Bell:  
 Indeed, and I don't blame you a bit, Doctor. We are at the top of an hour, and we're going to do five minutes of news. So I would ask that you relax for five minutes, and we'll be right back to you. All right. All right, Doctor. Take care, Doctor Altshuler from Colorado. Animal mutilations-the subject-and this is some fascinating stuff. We'll be back to it in just a moment. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
@@ -391,7 +391,7 @@ Now, you've obviously been doing some reading. The answer is again very difficul
 
 Now, whether it's due to heat created by microwaves, lasers, unknown cutting apparatuses, electrocautery, doesn't really matter. The changes are the same, and for anyone to come and say this is definitely due to this particular instrument or technique is virtually impossible.
 
-You can, however, make some relatively good conclusions regarding burned areas. They're widespread and superficial. You know that the heat has been applied by a rather widespread form of heating. For example, the boiling of boiling oil, or or the flames from a burning house that burned down, that kind of thing.
+You can, however, make some relatively good conclusions regarding burned areas. They're widespread and superficial. You know that the heat has been applied by a rather widespread form of heating. For example, the boiling of boiling oil, or the flames from a burning house that burned down, that kind of thing.
 
 If you find a very precise line that is cut and sharp and demarcated, and have the changes of high temperature, you would have to conclude that somehow it has been applied by either an apparatus or a pinpoint, dedicated blade or needle or beam that could, in fact, apply heat in a very precise fashion. And that seems to be what I've been finding.
 
@@ -414,7 +414,7 @@ So it appears cyclical.
 Pretty much, yeah.
 
 [00:46:53] Art Bell:  
-Are you getting any help now from from other colleagues, or are you still pretty much out there on your own?
+Are you getting any help now from other colleagues, or are you still pretty much out there on your own?
 
 [00:47:05] John Altshuler:  
 Are you asking if I'm getting help about the thermometer on my car? Well, of course, that's something wrong with your lost air conditioning. am 70 degrees below.
@@ -608,7 +608,7 @@ Is there anything at all being published in this area, Doctor?
 Well, not really. I'm currently writing a technical book to do this and is a labor of intensity a lot of work.
 
 [01:06:19] Art Bell:  
-How do you feel about doing that again from from from the aspect of your career your ongoing career?
+How do you feel about doing that again from the aspect of your career your ongoing career?
 
 [01:06:30] John Altshuler:  
 I if I were to do this under my name I would write the book in a completely honest and objective fashion, which is the way I'm writing it. I'm not going to make speculation. I'm not going to do anything dramatic, I'm certainly not going to appeal to the nothingness of a lot of people that are involved in the field.
@@ -662,7 +662,7 @@ Without asking you for specifics, because when I ask my question, it will be obv
 Yes.
 
 [01:10:36] Art Bell:  
-I had a feeling there might be. Is is this something that would be contained in the in the book, or something that you will hold on to?
+I had a feeling there might be. Is this something that would be contained in the book, or something that you will hold on to?
 
 [01:10:45] John Altshuler:  
 I'll hold on to it.
@@ -792,7 +792,7 @@ Yes, but I really don't know. I'll tell you. I think really that Linda Howe prob
 I know several people that have particularly cited these helicopters, and there's one individual in the Alamosa area actually who's been very involved and who I've been in touch with a great deal, who has seen a lot of them. He's mentioned to me that they're primarily Navy, and I think they may well be. I don't know. They may be military. I don't know who they are.
 
 [01:17:36] Art Bell:  
-There never has been any contact with the with anybody in these helicopters or or known landing of one in the area of one of these mutilations, has there, Doctor?
+There never has been any contact with the with anybody in these helicopters or known landing of one in the area of one of these mutilations, has there, Doctor?
 
 [01:17:46] John Altshuler:  
 Not contact, but I do know ranchers that have shot. In fact, I've met ranchers that have shot at the helicopter and have heard their bullets hit the helicopter, so they know they've hit him, but they've never crashed, and
@@ -909,7 +909,7 @@ Yes. Well, I was wondering if any of these mutilations have happened to any sea 
 Huh? That is a that's a wonderful question. Thank you, doctor. What about that sea animal?
 
 [01:24:20] John Altshuler:  
-I've I've asked the same question, and I have been told by by Linda Moulton Howe that there have been such reports. I don't know of them, and they haven't been brought to my attention. But I understand that they have been.
+I've asked the same question, and I have been told by Linda Moulton Howe that there have been such reports. I don't know of them, and they haven't been brought to my attention. But I understand that they have been.
 
 [01:24:34] Art Bell:  
 Fascinating. So there's really, although there are certain concentrations, there there's there's no specific. of concentration. In other words, in the sea, on land.
@@ -984,7 +984,7 @@ California. All right. Well, do you have any questions for the doctor?
 No, I don't really. I've heard about these mutilations for years, but has anything like that been done to humans?
 
 [01:29:14] Art Bell:  
-All right. Thank you. Well, in a sense, I guess the answer would be yes. We've already commented on some of the scoop marks that have been observed on people who have claimed to be abducted. Is there anything beyond scoop marks that is is to be observed, doctor, about human abductions?
+All right. Thank you. Well, in a sense, I guess the answer would be yes. We've already commented on some of the scoop marks that have been observed on people who have claimed to be abducted. Is there anything beyond scoop marks that is to be observed, doctor, about human abductions?
 
 [01:29:33] John Altshuler:  
 Yes, there are. I'd like to just have one quick editorial comment on the lady comment. I think one of the questions that that has come to her mind is if mutilations have occurred, do humans have a resulted in human death? Because that's more frequently what one would think of.
