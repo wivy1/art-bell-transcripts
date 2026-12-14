@@ -227,7 +227,7 @@ The J.C. interview line.
 Yes, the interview line, so that you can have your listeners call and talk to me. I mean, you do it for for degenerate authors like Tess Gerritsen and and and and no goods like Stephen Hawking.
 
 [00:26:01] Art Bell:  
-That would be Tess Gerritsen and Stephen Hawking. I don't think we've had him on the show yet, J.C.. And actually, actually, J.C., I've done it for you on a number of occasions.
+That would be Tess Gerritsen and Stephen Hawking. I don't think we've had him on the show yet, J.C. And actually, actually, J.C., I've done it for you on a number of occasions.
 
 [00:26:13] Caller 5 (J.C.):  
 Well, yes, but not enough. Hey, it's never enough for the Lord's Word, is it, sir?
@@ -380,7 +380,7 @@ I'm on the air now.
 You are.
 
 [00:31:25] Caller 6 (Phil):  
-I was just listening to J.C..
+I was just listening to J.C.
 
 [00:31:27] Art Bell:  
 Ah, yes, you were.
