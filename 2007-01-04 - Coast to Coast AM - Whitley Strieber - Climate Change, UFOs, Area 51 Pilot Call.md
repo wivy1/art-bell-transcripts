@@ -376,7 +376,7 @@ Hey Art, good to talk to you. That was quite a recording you played.
 Yes, sir, it was.
 
 [00:36:56] Caller 5 (Richard):  
-Welcome back and happy New Year and all that good stuff. I called because I was setting up my little Sea Crane VersaCore to record your program. I usually don't stay up this late, and I know you've been talking a lot about the Chicago lights. You know what they saw.
+Welcome back and happy New Year and all that good stuff. I called because I was setting up my little C. Crane VersaCorder to record your program. I usually don't stay up this late, and I know you've been talking a lot about the Chicago lights. You know what they saw.
 
 [00:37:10] Art Bell:  
 Yes.
@@ -928,7 +928,7 @@ Yes, I. Good evening. As far as the weather goes, you certainly have my attentio
 Don't mean to laugh. That would be quite a website, Whitley.
 
 [02:00:27] Whitley Strieber:  
-Well, you know, anyone who lives in an now this is not a in any kind of an earthquake zone or a zone that is area that is prone to bad weather should certainly have basic emergency supplies. In our place in California, we've got water to last for a week and food supplies. I mean, nothing special-just things we bought at the grocery store. And you know, we have a crank radio. Actually, it's a sea crane radio, to tell you the truth, and that kind of thing here. And everyone should have that. I think anyone who lives in hurricane areas or should have such supplies available in their car in an in an earthquake zone like she is in California, an area in Pacific Northwest West, which now appears to be prone to very severe storms. You should be able to expect to live without power and perhaps without access to water and food, or certainly food for at least four or five days anywhere.
+Well, you know, anyone who lives in an now this is not a in any kind of an earthquake zone or a zone that is area that is prone to bad weather should certainly have basic emergency supplies. In our place in California, we've got water to last for a week and food supplies. I mean, nothing special-just things we bought at the grocery store. And you know, we have a crank radio. Actually, it's a C. Crane radio, to tell you the truth, and that kind of thing here. And everyone should have that. I think anyone who lives in hurricane areas or should have such supplies available in their car in an in an earthquake zone like she is in California, an area in Pacific Northwest West, which now appears to be prone to very severe storms. You should be able to expect to live without power and perhaps without access to water and food, or certainly food for at least four or five days anywhere.
 
 [02:01:33] Caller 6 (Tricia):  
 Wow. Well, what kind?
