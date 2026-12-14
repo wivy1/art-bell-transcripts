@@ -46,13 +46,13 @@ Correct.
 And you heard me all the way back there in New Hampshire.
 
 [00:01:17] Gordon-Michael Scallion:  
-Correct. So I was I was quite surprised, and and it was very clear. And in fact, in a couple of weeks, when next time you do that, I'm going to attempt to to join you.
+Correct. So I was I was quite surprised, and it was very clear. And in fact, in a couple of weeks, when next time you do that, I'm going to attempt to join you.
 
 [00:01:30] Art Bell:  
 Oh no, that'll be fun, and there'll be a lot of people looking forward to that. All right, Gordon, I'm not sure where we begin, but I guess at the beginning there are a lot of new radio stations out there. They don't know who you are and why you can do what you can do. So I guess in the way you want to lay it out, how in the world did all of this happen to you? I mean, how did it come to the point where you could begin to see things, visions? Begin at the beginning.
 
 [00:02:02] Gordon-Michael Scallion:  
-The beginning was 1979. I was living in Florida, and at the time I I was living on a 30-foot sailing sloop, and my vocation vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as as perfect as you can get it.
+The beginning was 1979. I was living in Florida, and at the time I was living on a 30-foot sailing sloop, and my vocation vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as as perfect as you can get it.
 
 [00:02:36] Art Bell:  
 It does sound nice.
@@ -64,7 +64,7 @@ Yeah, was on the Gulf Coast of Florida, and everything about it was wonderful.
 And you were you were in business. I mean, you were regular business. What kind what kind of work?
 
 [00:02:46] Gordon-Michael Scallion:  
-The business was consulting, but my my background is is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps fifty percent technical, and the other fifty percent was was just finding applications for for the technology.
+The business was consulting, but my my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps fifty percent technical, and the other fifty percent was just finding applications for the technology.
 
 [00:03:24] Art Bell:  
 Fascinating.
@@ -73,26 +73,26 @@ Fascinating.
 So very, very, very linear world kind of a job.
 
 [00:03:28] Art Bell:  
-Sure, real world job, and in that regard, our lives, your life, and my life have so many parallels. It's striking in our early life, but but then at some point, and I'm remembering vaguely this story. But you were in the middle of cutting some kind of big business deal, all right? And you were giving an address to a group of businessmen, and that's where it all began, huh?
+Sure, real world job, and in that regard, our lives, your life, and my life have so many parallels. It's striking in our early life, but then at some point, and I'm remembering vaguely this story. But you were in the middle of cutting some kind of big business deal, all right? And you were giving an address to a group of businessmen, and that's where it all began, huh?
 
 [00:03:54] Gordon-Michael Scallion:  
-It began at a at a meeting. I used to work very very hard for short periods of time, trying to put together packages for for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
+It began at a at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
 
-And in the process of a presentation, and the deal was a was well over a quarter of a million dollars of of sales, of which a very large percentage would have gone to me.
+And in the process of a presentation, and the deal was a was well over a quarter of a million dollars of sales, of which a very large percentage would have gone to me.
 
 [00:04:37] Art Bell:  
 And I and and so it's important that people understand. Here you were in right in the middle of something that would have made you a lot of money, put you back sailing where you wanted to be for a long time. So your motivation would have been to finish it big time.
 
 [00:04:51] Gordon-Michael Scallion:  
-Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or or somewhere in the island.
+Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or somewhere in the island.
 
-And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this this was almost this was a shoo-in kind of a of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It it didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
+And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
 
 [00:05:42] Art Bell:  
 Could you even whisper?
 
 [00:05:43] Gordon-Michael Scallion:  
-No, it was there. You could- I couldn't even make a guttural sound or or any anything at all. Trying to bring up, I can remember trying to force air from my lungs up just so I could, you know- I mean, I could. It seems like I could almost cough, but I I couldn't get any kind of a sound out whatsoever.
+No, it was there. You could- I couldn't even make a guttural sound or any anything at all. Trying to bring up, I can remember trying to force air from my lungs up just so I could, you know- I mean, I could. It seems like I could almost cough, but I couldn't get any kind of a sound out whatsoever.
 
 [00:06:03] Art Bell:  
 So obviously, but there was-
@@ -106,7 +106,7 @@ So obviously, the people there would have thought this guy's having a stroke, pr
 [00:06:23] Gordon-Michael Scallion:  
 The person was making the presentation to couldn't deal with it. He had recently gone through a problem in his family with a stroke. Relative had a stroke, and that relative was exhibiting some of the same symptoms. So he immediately said, "You know, let me call, let me call the hospital, let me call the ambulance." You know, and sure, I was making him more nervous because I was, I was going into some kind of a mental shock, not a physical one. I just couldn't understand it.
 
-So, it got to the point after like a few minutes where he did pick up the phone and he called. He made a call to the emergency rescue, and and I told him, you know, I ended up writing a note back and just try to calm him down. And anyways, I ended up at the at the hospital.
+So, it got to the point after like a few minutes where he did pick up the phone and he called. He made a call to the emergency rescue, and I told him, you know, I ended up writing a note back and just try to calm him down. And anyways, I ended up at the at the hospital.
 
 [00:07:22] Art Bell:  
 You were probably having a panic attack as well. What's known as you know increased heart rate, and clammy, sweating, other symptoms. It would have scared the hell out of me, and so that would have been, I'm sure, my response.

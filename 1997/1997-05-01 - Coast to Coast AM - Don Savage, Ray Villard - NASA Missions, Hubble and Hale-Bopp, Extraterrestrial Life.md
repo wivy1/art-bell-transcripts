@@ -128,7 +128,7 @@ All right, one of the one of the questions that Mr. Van Flandern has had, Doctor
 Leaves? As you had read from the letter, that is a very tricky observation, and it does put the entire observatory at risk. And nobody wants to be charged with turning a 1.5 billion dollar telescope into a 1.5 billion dollar solar collector. I think the ceiling among the astronomers had to make the decision was that the risk was not worth the reward. we did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as as had been alluded to, initially we were in the middle of checkout from the last Hubble servicing mission. I don't think people are convinced that by risking Hubble like that, you're going to learn much more than what you are already learning from ground-based telescopes. Certainly, this issue of resolving a flying rubble pile, I'm I'm 99 sure just is not feasible.
 
 [00:14:04] Art Bell:  
-All right. Again, I know this is a very direct, accusatory question, but I'll ask it. That images taken since 1995. for example, one released in October, I believe October 17th of 1996, about seven months ago. If you look very closely, would appear to be deliberately degraded to about the same spatial scale as the first taken in 1995. You you would deny that? These are pictures of
+All right. Again, I know this is a very direct, accusatory question, but I'll ask it. That images taken since 1995. for example, one released in October, I believe October 17th of 1996, about seven months ago. If you look very closely, would appear to be deliberately degraded to about the same spatial scale as the first taken in 1995. You would deny that? These are pictures of
 
 [00:14:35] Ray Villard:  
 The Hale-Bopp nucleus. Is that what you're saying?
@@ -140,7 +140,7 @@ Yes, yes, sir.
 Claiming that we had a sharper picture but we degraded it.
 
 [00:14:45] Ray Villard:  
-Yes, sir. Yeah, no, that's that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are are worked on very hard by Dr. Weaver and other other astronomers, and they represent
+Yes, sir. Yeah, no, that's that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other other astronomers, and they represent
 
 [00:15:09] Ray Villard:  
 Hubble at its at its peak performance.
@@ -197,7 +197,7 @@ Ah,
 Those are things they suggested were you know that that we do other studies and follow up. I don't know if that any studies like that were done, but that was an interesting discussion.
 
 [00:18:39] Art Bell:  
-It was and is. Do you do you know of any other? You just said you you don't really know of any other studies done since Brookings that would tend to confirm or refute those
+It was and is. Do you do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those
 
 [00:18:52] Art Bell:  
 Findings.
@@ -227,7 +227,7 @@ Well, you know, it doesn't really matter, I guess. And in one respect, how we th
 No matter what.
 
 [00:20:17] Don Savage:  
-Yeah, and we we certainly did that back in August.
+Yeah, and we certainly did that back in August.
 
 [00:20:22] Art Bell:  
 Well, you did. 1996. Yeah, you did. I listen, guys. We're at the bottom of the hour, and I've got to break away. Networks demand exact clockwork, so we'll get back to this right after the break. Relax, everybody, and we will be back. Don Savage and Ray Villard, both NASA people, are my guests. There'll be more from the High Desert. This is CBC.
@@ -242,13 +242,13 @@ Now here again, Art Bell.
 Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. A R C, or in numbers, one eight eight eight four six five three five seven two. Back now to Don Savage and Ray Villard, gentlemen. Good
 
 [00:22:00] Art Bell:  
-Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are are not true
+Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true
 
 [00:23:25] Art Bell:  
 Anymore?
 
 [00:23:25] Don Savage:  
-Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they they ran the gamut from you know disruptions and certainly in some societies and cultures would would would react more strongly than than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this this really needs to be studied by sociologists before we really understand.
+Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they ran the gamut from you know disruptions and certainly in some societies and cultures would react more strongly than than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this really needs to be studied by sociologists before we really understand.
 
 [00:24:08] Art Bell:  
 So,
@@ -260,13 +260,13 @@ I think that if I can interject one thing that I think came to light after the a
 That's quite a statement to make. Is it? Just taking a side course, based on what you just said, almost 100 that there is life out there. Do you consider it unusual that we have no evidence of that yet? In other words, our society, for example, right now radiates all kinds of RF energy all across the spectrum known to us, would think that other societies would at least pass through a period of evolution in their evolution, where they would do the very same thing. So is that a very short time? Are you not surprised that we have not received signals that would indicate intelligent life yet? Yeah,
 
 [00:25:44] Don Savage:  
-That's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that that they found some kind of intelligent
+That's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that that they found some kind of intelligent
 
 [00:27:20] Art Bell:  
 Signals coming from outer space. I have heard rumors. Maybe you can confirm or deny them that there are a number of signals that they have considered to be significant, not not ones that they declared, not the " oh my god, here it is" signal, but signals that were very very interesting in terms of possibly Indicating something of irregularity that would indicate life. Have you heard that?
 
 [00:27:49] Don Savage:  
-I've heard that they had something along those lines, but I'm not totally clear on what it is. The the kinds of thing they would be looking for would be, you know, a pattern kind of a signal that would indicate some intelligence behind a pattern. In in the past, patterns have been found, and then they've determined later on that these were actually from natural phenomenon, leading to in fact some very interesting astronomical discoveries. So you know they they try to sort these things out, but they need also to be repeatable over a period of time so that they can go back to it, and it's not just a one, one shot deal, or you know, just something that flashes on, and and that's all you have is just you know a couple of seconds or a couple of data points to go by.
+I've heard that they had something along those lines, but I'm not totally clear on what it is. The kinds of thing they would be looking for would be, you know, a pattern kind of a signal that would indicate some intelligence behind a pattern. In the past, patterns have been found, and then they've determined later on that these were actually from natural phenomenon, leading to in fact some very interesting astronomical discoveries. So you know they try to sort these things out, but they need also to be repeatable over a period of time so that they can go back to it, and it's not just a one, one shot deal, or you know, just something that flashes on, and that's all you have is just you know a couple of seconds or a couple of data points to go by.
 
 [00:28:41] Art Bell:  
 No,
@@ -293,7 +293,7 @@ So we're way out there. I once saw a photograph with an arrow pointing to Earth 
 Fact, we're totally publicly funded.
 
 [00:29:39] Ray Villard:  
-I think you know the scientists I deal with. There's a tremendous interest to want to share their results with the public, and and I think both Don and I find our jobs just so rewarding. I don't think we trade them for a minute. I mean, we live in such a tremendous time. This is a golden age of discovery, and and wondrous things from Hubble and other telescopes are being uncovered daily, weekly almost, and it's wonderful to share this with the public.
+I think you know the scientists I deal with. There's a tremendous interest to want to share their results with the public, and I think both Don and I find our jobs just so rewarding. I don't think we trade them for a minute. I mean, we live in such a tremendous time. This is a golden age of discovery, and wondrous things from Hubble and other telescopes are being uncovered daily, weekly almost, and it's wonderful to share this with the public.
 
 [00:30:08] Art Bell:  
 Was the last repair or replacement of module mission to Hubble a complete success?
