@@ -2337,7 +2337,7 @@ Yep.
 But but I like it. A a chupacabra blowing up into a foul smelling mass of gas. First-time caller line, you're on the air.
 
 [02:38:23] Caller 38 (Terrence):  
-Hello, Art. Hi, Terrence and Eugene.
+Hello, Art. Hi, Terrence in Eugene.
 
 [02:38:25] Art Bell:  
 Hello.
