@@ -1316,7 +1316,7 @@ I saw this in 1964 when it was finally published. We used to talk about it. The 
 I asked you earlier what you would have testified to had you gone back to Washington when the opportunity was there. Now here's somebody in Richmond, Virginia, says, " Art, please ask what more testimony he would have given to Congress that he has not yet spoken about over the air." You did, after all, allude to things that you haven't talked about on the air or anywhere else yet. So,
 
 [01:48:25] Robert O. Dean:  
-Well, I'm going to tell you bluntly, and I may get my ass in a jam over this, but I am in possession of some classified material and some classified documents that have never been downgraded or declassified. Ooh, and I would have taken many of those things with me, and I would have presented them to this congressional group, and them these things, and I probably would be in jail by now. But I do have material, and it's not in my house here, and I make that point very clear.
+Well, I'm going to tell you bluntly, and I may get my ass in a jam over this, but I am in possession of some classified material and some classified documents that have never been downgraded or declassified. Ooh, and I would have taken many of those things with me, and I would have presented them to this congressional group, and I would have shown them these things, and I probably would be in jail by now. But I do have material, and it's not in my house here, and I make that point very clear.
 
 [01:48:56] Art Bell:  
 Good idea.
@@ -1469,7 +1469,7 @@ A Russian probe. Yeah, that picture does exist out there. Well, there's a couple
 You may indeed. You have videos. 1-888-338-8581.
 
 [01:59:48] Robert O. Dean:  
-And I'm told that if you guys order and get a hold of Joseph Bergeron over at Morgana Nanogram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing.
+And I'm told that if you guys order and get a hold of Joseph Bergeron over at Morgana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing.
 
 [02:00:14] Art Bell:  
 All right.

@@ -754,13 +754,13 @@ We're a pretty dysfunctional bunch ourselves down here.
 Yes, there you go.
 
 [00:36:37] Robert O. Dean:  
-But listen, I've got to tell you this, and I would like to put this in, if I may. There's some material out there. A good friend of mine, a Joe Bergeron at Margana Anagram, has put a video together for me, and it's available to people. And if they really want to get the full story of what I try to say and what I've been speaking out about, they can get a copy of this thing. Can I give the 800 number?
+But listen, I've got to tell you this, and I would like to put this in, if I may. There's some material out there. A good friend of mine, a Joe Bergeron at Morgana Anagram, has put a video together for me, and it's available to people. And if they really want to get the full story of what I try to say and what I've been speaking out about, they can get a copy of this thing. Can I give the 800 number?
 
 [00:37:02] Art Bell:  
 Yep.
 
 [00:37:03] Robert O. Dean:  
-The title of this thing is "The Greatest Story Never Told," and it can be obtained through 1-800, 888-338-8581. And Joe Bergeron of Margana Anagram has done what I consider to be a fairly decent job on this matter. It's a color video, 94 minutes. Right. It deals with pretty much what I've been trying to speak to people about for the last four years. There's also a couple of other things that are out there.
+The title of this thing is "The Greatest Story Never Told," and it can be obtained through 1-800, 888-338-8581. And Joe Bergeron of Morgana Anagram has done what I consider to be a fairly decent job on this matter. It's a color video, 94 minutes. Right. It deals with pretty much what I've been trying to speak to people about for the last four years. There's also a couple of other things that are out there.
 
 [00:37:38] Art Bell:  
 What I want to know is how does this video lead you through it? Does it present you with irrefutable evidence that you've been talking about this morning?
@@ -1771,7 +1771,7 @@ The other photograph that the Phobos mission took was of a gigantic shadow on th
 May indeed.
 
 [01:42:00] Robert O. Dean:  
-You have videos. 1-888-338-8581. And I'm told that if you guys order and get a hold of Joseph Bergeron over at Margana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing. All right. So the material is there, and there's another point I want to make, Art. That I don't want anybody tonight to believe a damn thing I've said simply because I've said it. I simply want people to go out and do their own homework. And I want them to inform themselves, and I think that getting a hold of these reading lists and getting a hold of some of these videos might be a good place to start.
+You have videos. 1-888-338-8581. And I'm told that if you guys order and get a hold of Joseph Bergeron over at Morgana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing. All right. So the material is there, and there's another point I want to make, Art. That I don't want anybody tonight to believe a damn thing I've said simply because I've said it. I simply want people to go out and do their own homework. And I want them to inform themselves, and I think that getting a hold of these reading lists and getting a hold of some of these videos might be a good place to start.
 
 [01:42:56] Art Bell:  
 Yeah, it might be. East of the Rockies, you got to bite in somewhere. East of the Rockies, you're on the air with Robert O. Dean. Hello.
