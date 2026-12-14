@@ -537,7 +537,7 @@ The time. We you know I I really didn't have that in mind because we did not kno
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and and try to get you. That they took off. When you hear all of this now, from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
 
 [00:33:16] Travis Walton:  
-Well, you know, I I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, how could you go off and leave your friend like this? You know, so they were really dumping this load of guilt on him, which which really added to the sort of feeling from my family, you know, during the search and things.
+Well, you know, I I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, how could you go off and leave your friend like this? You know, so they were really dumping this load of guilt on him, which which really added to the sort of feelings that he was getting from my family, you know, during the search and things.
 
 [00:33:43] Art Bell:  
 Sure.
@@ -1564,7 +1564,7 @@ Since the movie, I've gotten into into it where I didn't before, and I think Tra
 Would would both of you like for it to come to some conclusion? In other words, for some craft to come back and for you to then understand exactly what happened and what it means in a larger scheme of things?
 
 [01:34:45] Travis Walton:  
-Yeah. In other words, we would like for the mystery to be solved. You know, by by somehow, some maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just assume get on with my life.
+Yeah. In other words, we would like for the mystery to be solved. You know, by by somehow, some maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
 
 [01:35:10] Art Bell:  
 Yeah, I can understand that. Getting wanting to get on with your life. Travis, of your whole experience, of what you remember of it, what was the the worst and most terrifying moment for you? I mean, when you flash back on it and you think of the worst, what was that worst moment?
