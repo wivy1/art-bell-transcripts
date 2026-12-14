@@ -440,7 +440,7 @@ You're against it.
 I feel that it is inherently inherently evil to kill someone, regardless of the reasoning. Taking someone's life is wrong. The whole golden rule: do unto others as you'd have them do unto you. So I would like to know. I
 
 [00:32:16] Art Bell:  
-Feel I feel differently about the golden rule than you do. In other words, argue with this: if I went out and I don't know robbed a Seven Eleven, right, and killed the guy behind the the counter as I left, sort of for good measure.
+Feel I feel differently about the golden rule than you do. In other words, argue with this: if I went out and I don't know robbed a Seven Eleven, right, and killed the guy behind the counter as I left, sort of for good measure.
 
 [00:32:38] Caller 4 (Kawasi):  
 Right.
@@ -521,7 +521,7 @@ All right. I'm going to tell you what I see. I see you. I believe. Do you have a
 I definitely have a green shirt and jeans.
 
 [00:43:29] Art Bell:  
-Okay. That's you. I see you're. I see you from behind, and then I see a lady next to you, in one frame. In the other frame, I see a kind of a. Well, I wouldn't call it a frontal view. I'd call it a kind of a side view, of you, and you look great. And and then I see the lady next to you in a. Oh, what would that be? Kind of a blue coat. It looks like.
+Okay. That's you. I see you're. I see you from behind, and then I see a lady next to you, in one frame. In the other frame, I see a kind of a. Well, I wouldn't call it a frontal view. I'd call it a kind of a side view, of you, and you look great. And then I see the lady next to you in a. Oh, what would that be? Kind of a blue coat. It looks like.
 
 [00:43:54] Seth Shostak:  
 Exactly right.
@@ -680,19 +680,19 @@ It is.
 It is. It is.
 
 [00:51:56] Seth Shostak:  
-Yeah. It it the the original incarnation of this thing, the first telescope they built was made in a fairly simple way with with fairly crude mesh, you know, something like chicken wire. wasn't wasn't chicken wire, but it was you know a better grade of chicken wire.
+Yeah. It it the original incarnation of this thing, the first telescope they built was made in a fairly simple way with fairly crude mesh, you know, something like chicken wire. wasn't wasn't chicken wire, but it was you know a better grade of chicken wire.
 
 [00:52:11] Art Bell:  
 In other words, they were just probably trying to prove the concept at that point.
 
 [00:52:15] Seth Shostak:  
-Yeah, and and and you know, you're a radio amateur. You know that at low frequencies, the surface doesn't have to be that perfect.
+Yeah, and you know, you're a radio amateur. You know that at low frequencies, the surface doesn't have to be that perfect.
 
 [00:52:21] Art Bell:  
 Right.
 
 [00:52:22] Seth Shostak:  
-But it's this telescope has been continually upgraded, and in fact, the the dish now, the the big reflecting surface, the big radio mirror, if you will, is is aluminum panels, 18 acres of them, and they're pretty darn accurate. They're you know you're not allowed to skateboard on this antenna.
+But it's this telescope has been continually upgraded, and in fact, the dish now, the big reflecting surface, the big radio mirror, if you will, is is aluminum panels, 18 acres of them, and they're pretty darn accurate. They're you know you're not allowed to skateboard on this antenna.
 
 [00:52:40] Art Bell:  
 18 acres, did you say?
@@ -701,7 +701,7 @@ But it's this telescope has been continually upgraded, and in fact, the the dish
 18 acres.
 
 [00:52:45] Art Bell:  
-Yep. Yep. That's that's almost impossible for me to comprehend. 18 acres. I really want to come to to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
+Yep. Yep. That's that's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
 
 [00:52:58] Seth Shostak:  
 Well, you should definitely do that. Actually, I I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
@@ -746,7 +746,7 @@ That's right.
 And
 
 [00:54:53] Seth Shostak:  
-And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a one watt transmitter here, it would the the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
+And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a one watt transmitter here, it would the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
 
 [00:55:14] Art Bell:  
 Effective radiated power.
@@ -758,7 +758,7 @@ Right, that's right, exactly right.
 Wow, that is really impressive. So if if if you were to put a serious transmitter up with oh I don't know about a hundred thousand watts say, you would have, you would have a really strong signal, wouldn't you?
 
 [00:55:34] Seth Shostak:  
-Well, that'd be the equivalent of ten billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of of Venus, to to do studies of the upper atmosphere and so forth. So they they have a.
+Well, that'd be the equivalent of ten billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
 
 [00:55:58] Art Bell:  
 You can actually, you can actually, you can actually radar map Venus.
@@ -845,7 +845,7 @@ That's true. Although I have to say, the time on this telescope was granted back
 Yes.
 
 [01:03:45] Seth Shostak:  
-This time had been granted under the the aegis of NASA, and that time was still ours, so we're using it.
+This time had been granted under the aegis of NASA, and that time was still ours, so we're using it.
 
 [01:03:52] Art Bell:  
 I see. Well, maybe he just hasn't gotten around to that part yet.
@@ -869,7 +869,7 @@ And they've written this book. I think it's called Rare Earth. Not to plug their
 Based on what?
 
 [01:05:36] Seth Shostak:  
-Well, if you you know what they did was they they sort of made a laundry list of of things that are special about Earth. For example, I'll give you a couple of of examples. They they point out that Earth has a big moon, something you no doubt noticed.
+Well, if you you know what they did was they they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They they point out that Earth has a big moon, something you no doubt noticed.
 
 [01:05:50] Art Bell:  
 I've seen it. Yes.
@@ -881,7 +881,7 @@ Yeah.
 All right. Well,
 
 [01:05:53] Seth Shostak:  
-And that's a little unusual for for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
+And that's a little unusual for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
 
 [01:06:04] Art Bell:  
 No.
@@ -947,7 +947,7 @@ If you will,
 Right,
 
 [01:09:14] Seth Shostak:  
-And and make itself bigger and bigger. Okay, and if you build a body big enough, it tries to get all of its stuff as close to its center as it can. That's just gravity, and the shape that has all of its stuff closest to its center is a sphere. So anything that's big enough will be spherical.
+And make itself bigger and bigger. Okay, and if you build a body big enough, it tries to get all of its stuff as close to its center as it can. That's just gravity, and the shape that has all of its stuff closest to its center is a sphere. So anything that's big enough will be spherical.
 
 [01:09:35] Art Bell:  
 All right.
@@ -989,7 +989,7 @@ You got plenty of time to adjust. So you know that doesn't strike me as a very v
 So
 
 [01:11:14] Seth Shostak:  
-This is one of the the many arguments they have in the book.
+This is one of the many arguments they have in the book.
 
 [01:11:16] Art Bell:  
 Okay, so yeah, there are many arguments. It would be it would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
@@ -998,7 +998,7 @@ Okay, so yeah, there are many arguments. It would be it would be personally for 
 I haven't got the book yet. No, we we all everybody at the institute ordered it en masse. I
 
 [01:11:41] Art Bell:  
-Think. Yeah, I can imagine. I can imagine. I'm sure in in some future funding hearing that book's going to come out, isn't it?
+Think. Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:50] Seth Shostak:  
 That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. That makes for an interesting discussion, and maybe you could sell a few books about it too.

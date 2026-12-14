@@ -233,7 +233,7 @@ Either it looks, you know, I the words that you use. It's when I look at the arc
 Yeah, I would just my comment was it looks odd, but terrestrial odd, not extraterrestrial odd. That's all.
 
 [00:25:09] Caller 6 (David Sereda):  
-Looks odd, terrestrial to me too. It looks. You also, I when I go into Photoshop, I've taken it into Photoshop. You try to match the color and the reflectivity off the metal with the the colors of the light. You know, the tone of the day, and this guy did a good job. If it's fake, if it's fake, I'm not saying I know it's fake, but the the lighting tones match really well, like in reflectivity. So he's done a really good job. If that if it's fake, but my initial reaction is it's got to be fake, you know, because it's so sharp and it's just. Well,
+Looks odd, terrestrial to me too. It looks. You also, I when I go into Photoshop, I've taken it into Photoshop. You try to match the color and the reflectivity off the metal with the colors of the light. You know, the tone of the day, and this guy did a good job. If it's fake, if it's fake, I'm not saying I know it's fake, but the lighting tones match really well, like in reflectivity. So he's done a really good job. If that if it's fake, but my initial reaction is it's got to be fake, you know, because it's so sharp and it's just. Well,
 
 [00:25:44] Art Bell:  
 That's, that's. Well, thank you very much, David. That's a problem, you know. Most times, people inevitably complain. Oh, it's another foggy UFO photograph. But if it's too clear, then it you know it can't be real. I don't know. I I've seen this photograph now in a number of settings. You know, near the power lines, near the trees, out on its own. It's something, but it seems like a terrestrial something to me, and I, I hope we find out what it is. West of the Rockies, you're on the air.
@@ -485,7 +485,7 @@ How dare you deny me the ability to debate that disgusting Dimond, Mister Bell? 
 No, no, I've never ordered anybody to keep you away. She kept me away. Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
 
 [00:38:40] Caller 13 (J.C.):  
-Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your your fully you've fully ascended into the realm of of food pornography, pizza punch pornography, and I told you to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and and gluttony among ours.
+Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and gluttony among ours.
 
 [00:39:13] Art Bell:  
 Gluttony, huh?
@@ -494,7 +494,7 @@ Gluttony, huh?
 Yes, that's correct.
 
 [00:39:15] Art Bell:  
-And and I suppose you don't eat pizza, huh?
+And I suppose you don't eat pizza, huh?
 
 [00:39:19] Caller 13 (J.C.):  
 I do not eat pizza because that's an Italian food.
@@ -545,7 +545,7 @@ Yeah, CO two came out of solution and killed people. Well, we now know it can ha
 Well, what I don't know what caused the release in Africa, or I don't recall. I think perhaps at the time I knew, or maybe I didn't. Do you know what caused the release in Africa, and can we draw a parallel to any of the world's larger oceans?
 
 [00:44:21] Peter Ward:  
-Sure, I think what happened in Africa-it was a volcanic lake-is a very special case where the the lake itself was sitting in a big crater.
+Sure, I think what happened in Africa-it was a volcanic lake-is a very special case where the lake itself was sitting in a big crater.
 
 [00:44:29] Art Bell:  
 That's right.
@@ -632,7 +632,7 @@ The U.S. has rejected any prospect of a deal on climate change at the G8 summit 
 Yeah, I saw the same thing. And if global warming makes Hades hotter, I hope those those leaders of ours who who have done that get consigned down to that hot place down below.
 
 [00:52:17] Art Bell:  
-Ah, yes, I I don't know. I mean, you call I call on individuals. I try and do what I can. I've got solar panels up. I've got wind power. I even though I've got some nice big cars that are fun to drive, I don't drive them for the most part. They sit in the garage, and I drive a little car, little four banger, and and I guess individuals can do that. But you know the way it's going right now, we love our big cars, we love our SUVs, and we're not changing. And as you point out, China, India, other countries are emerging into. Well, in fact, I'm told China will be ahead of us in another year.
+Ah, yes, I I don't know. I mean, you call I call on individuals. I try and do what I can. I've got solar panels up. I've got wind power. I even though I've got some nice big cars that are fun to drive, I don't drive them for the most part. They sit in the garage, and I drive a little car, little four banger, and I guess individuals can do that. But you know the way it's going right now, we love our big cars, we love our SUVs, and we're not changing. And as you point out, China, India, other countries are emerging into. Well, in fact, I'm told China will be ahead of us in another year.
 
 [00:53:00] Peter Ward:  
 Yeah, I've heard the same thing, Art. And the other aspect that's also troubling is that India by 2050 will be the world's most populous country. They'll have passed China.
@@ -677,7 +677,7 @@ Well, we have a pretty good geological record of past CO two, and the last time 
 How do you propose to convince people who have already sighed a big sigh of relief because you mentioned a thousand years? Why should they worry? They're not going to be around, nor will their children, or even their grandchildren.
 
 [00:58:25] Peter Ward:  
-Yeah, well, I try to spell this out. I hate to sound like I'm plugging a book, but I really in this recently written book of mine, I tried to have a timetable. Try to let people see in step by step fashion. First of all, why the past relates to the future? What can the past tell us, and what do we really need to do? I mean, this is sort of the ground truth, and it's the worst news about global warming comes from the past. By 2050, sea level will have risen at least by a meter. That alone is going to cause enormous and catastrophic changes on this planet, for the simple reason that if sea level rises three feet, the deltas, which now take actually give us about one quarter of our food, deltas are enormously productive. Well, with with a one meter sea level rise, much of the deltaic areas on the planet, the Nile Delta, the Mississippi Delta, all of these rich agricultural regions get injection of salt. The sea doesn't have to cover them to have them turn into wasteland, because as you know, the salt runs up these freshwater estuaries and it kills the soil. So even by 2050, when we're peaking, human population will be heading towards nine billion. We should see a massive reduction in food. So that is our kids and our kids' kids.
+Yeah, well, I try to spell this out. I hate to sound like I'm plugging a book, but I really in this recently written book of mine, I tried to have a timetable. Try to let people see in step by step fashion. First of all, why the past relates to the future? What can the past tell us, and what do we really need to do? I mean, this is sort of the ground truth, and it's the worst news about global warming comes from the past. By 2050, sea level will have risen at least by a meter. That alone is going to cause enormous and catastrophic changes on this planet, for the simple reason that if sea level rises three feet, the deltas, which now take actually give us about one quarter of our food, deltas are enormously productive. Well, with a one meter sea level rise, much of the deltaic areas on the planet, the Nile Delta, the Mississippi Delta, all of these rich agricultural regions get injection of salt. The sea doesn't have to cover them to have them turn into wasteland, because as you know, the salt runs up these freshwater estuaries and it kills the soil. So even by 2050, when we're peaking, human population will be heading towards nine billion. We should see a massive reduction in food. So that is our kids and our kids' kids.
 
 [00:59:43] Art Bell:  
 That's true. It is. I wonder how many billion people we can sustain, or the planet can sustain on the Earth. In fact, that's a very good question for you, which we will ask when we come back. A caller, oh, I don't know, last week or the week before said it last week actually, I believe, and he called up during the open line session and said, " You know what? All right, the real problem, and the real way to solve it, is population. Now, where are we right now? Six billion, headed for nine billion, or you know, I don't know, a lot of billions. Anyway, there really are many of us, and we want cars, we want washing machines and dryers, and you know, all over the world, people pretty much really want the same thing. They see our movies, believe me, they see our movies, and people are pretty much the same the world over. They want the comforts that we enjoy here in the U.S. So, you know, I wonder how many billions of people the planet can actually sustain. We'll ask Professor Ward in a moment. All right, Professor Ward. I know this is not really your area of expertise, but you must have given it some thought. Where are we now? Six billion and climbing.
@@ -695,7 +695,7 @@ Well, some estimates are twenty fifty, others say twenty two hundred, but that's
 Well, okay, let me let me qualify it a little bit. Not just stuff on the planet, professor, but stuff on the planet with the kind of standard of living that they're all going to want.
 
 [01:01:48] Peter Ward:  
-I don't think we can even have six billion people on this planet with the standard of living that we all want. And again, let's go back to carbon, Art. You can see that six billion people now with with a coal fired lifestyle, which is pretty much what India and China are going to have. China, as you know, is putting online two to three coal fired electricity plants per week, and it's all coal because they don't have the oil to run their power plants; they don't have much in the way of nuclear, so coal it is. India is the same thing. So, because of these extra demand with all these new people that we're producing, we are rapidly changing the atmosphere of this planet. So that really is going to impact on our food production because it's not just the lifestyle of a middle class, but can you get your kids enough to eat? That's really going to dictate how the future unfolds.
+I don't think we can even have six billion people on this planet with the standard of living that we all want. And again, let's go back to carbon, Art. You can see that six billion people now with a coal fired lifestyle, which is pretty much what India and China are going to have. China, as you know, is putting online two to three coal fired electricity plants per week, and it's all coal because they don't have the oil to run their power plants; they don't have much in the way of nuclear, so coal it is. India is the same thing. So, because of these extra demand with all these new people that we're producing, we are rapidly changing the atmosphere of this planet. So that really is going to impact on our food production because it's not just the lifestyle of a middle class, but can you get your kids enough to eat? That's really going to dictate how the future unfolds.
 
 [01:02:42] Art Bell:  
 By the way, professor, if your guest is awake and would like a word with the audience, I'd be more than willing to say, put him on, let him have his say.
@@ -722,7 +722,7 @@ We, we've seen it split and we've seen it slow down. We haven't seen it yet turn
 Yeah, turning off. And the other thing that even scares me more than turning off is if it changes position and starts dumping its cargo of water not way up north because way up north, by the time that water sinks down, it's cooled and cool water carries lots of oxygen. But if it shifts to the point where it drops water down that has this warm water, warm water carries no oxygen, and we know that at the end of the Paleocene, which was sixty three million years ago, the, the conveyor belt switched to the point that oxygen-free water gets dumped on the deep ocean. The deep ocean went anoxic, no oxygen, and over time the entire ocean became like the Black Sea. So that's the scenario. When that happens, a whole new type of bacteria can emerge, and these are bacteria that produce the very poisonous gas hydrogen sulfide as a byproduct of metabolism. If these things get to the surface, they can start releasing this hydrogen sulfide as big bubbles that come out, and that we think was caused what caused the Permian extinction, which was the biggest of all mass extinctions. My lab just discovered last week when my grad students finally found evidence that the Triassic-Jurassic mass extinction was caused by these great bubbles of hydrogen sulfide coming out 200 million years ago, and we have 12 others. It can certainly happen again, and and step one of that is removing the ice caps. When that happens, this process starts going.
 
 [01:06:19] Art Bell:  
-All right, let's get down to cases with the the Northern Ice Cap, for example. I've seen photographs, and I think the audience has. It just scares the hell out of you. It looks, you know, in 40 or 50 years, it looks as though 40 percent or better of the ice at the North Pole is gone, just gone.
+All right, let's get down to cases with the Northern Ice Cap, for example. I've seen photographs, and I think the audience has. It just scares the hell out of you. It looks, you know, in 40 or 50 years, it looks as though 40 percent or better of the ice at the North Pole is gone, just gone.
 
 [01:06:41] Peter Ward:  
 Yeah, it's absolutely going very fast, and again, we don't worry too much about ice cap melting in terms of sea level rise because it's already
@@ -749,13 +749,13 @@ Well, let's try San Francisco, Seattle, New York, and Washington, D.C., then.
 Oh well, that that'll raise eyebrows.
 
 [01:08:13] Peter Ward:  
-Yeah. So let's try a six foot to eight foot sea level rise in these coastal cities, and you see what happens. You know, just as a an interesting little sidelight, I started asking myself because I'm writing a book proposal on on what sea level rise would do to America,
+Yeah. So let's try a six foot to eight foot sea level rise in these coastal cities, and you see what happens. You know, just as a an interesting little sidelight, I started asking myself because I'm writing a book proposal on what sea level rise would do to America,
 
 [01:08:31] Art Bell:  
 Right?
 
 [01:08:32] Peter Ward:  
-And just trying to think about you know so much of of cities, of the infrastructure of cities, the subterranean. Think of all the electrical systems and all the sewage systems and all the water systems. So even when we have a slight sea level rise, we start flooding all that stuff. You can't get to it. You can't get to your electricals, and they start shorting out under salt water. Chicago had some major flood some years ago, I remember, that it caused all kinds of havoc. When we have a six-foot sea level rise on the coastal cities of America, I mean parts of those cities will have to be abandoned, not because they're flooded, but because they lose their infrastructure. So
+And just trying to think about you know so much of cities, of the infrastructure of cities, the subterranean. Think of all the electrical systems and all the sewage systems and all the water systems. So even when we have a slight sea level rise, we start flooding all that stuff. You can't get to it. You can't get to your electricals, and they start shorting out under salt water. Chicago had some major flood some years ago, I remember, that it caused all kinds of havoc. When we have a six-foot sea level rise on the coastal cities of America, I mean parts of those cities will have to be abandoned, not because they're flooded, but because they lose their infrastructure. So
 
 [01:09:10] Art Bell:  
 What? What about Manhattan?
@@ -821,13 +821,13 @@ Absolutely.
 So that's what you're operating. Well, what I'm very concerned about this tipping point thing, because to a degree, professor, I'm kind of like everybody else. A thousand years, you know, my children, their children, all will be okay, pretty much. Although you say there'll be trouble around 2050, but a thousand years-that's a long way off. You're not going to get people motivated to change their lifestyles in any way at all with that kind of talk. But if you're saying something is going to happen pretty soon, you might motivate them.
 
 [01:14:10] Peter Ward:  
-Well, it looks like pretty soon is is certainly happening. If we if we look at the number of of hot years, and if we look at the the effect between this heat and the hurricane cycles, again, even though way off in the future the globally warmed world is very calm, getting there is another story. And again, the Atlantic hurricane forecast I just saw coming out is for another bang bang year. I think we got muddled to sleep last year. There were fewer than expected.
+Well, it looks like pretty soon is is certainly happening. If we if we look at the number of hot years, and if we look at the effect between this heat and the hurricane cycles, again, even though way off in the future the globally warmed world is very calm, getting there is another story. And again, the Atlantic hurricane forecast I just saw coming out is for another bang bang year. I think we got muddled to sleep last year. There were fewer than expected.
 
 [01:14:37] Art Bell:  
 That's right.
 
 [01:14:38] Peter Ward:  
-And people say, " Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is is that people want it to be over, and and the press kind of views it as well. We've done that story now. It's time to move on to something else.
+And people say, " Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
 
 [01:14:54] Art Bell:  
 I know that's our breath. A
@@ -836,10 +836,10 @@ I know that's our breath. A
 Wishful thinking is going to go away.
 
 [01:14:58] Art Bell:  
-All right, there have been some pretty wild ideas proposed by some scientists to to technologically cool the planet, to put up some reflectors so not as much sunlight gets in. Perhaps to have a program of spraying to reflect light. Is there anything out there that is tempting, that's interesting, that might work?
+All right, there have been some pretty wild ideas proposed by some scientists to technologically cool the planet, to put up some reflectors so not as much sunlight gets in. Perhaps to have a program of spraying to reflect light. Is there anything out there that is tempting, that's interesting, that might work?
 
 [01:15:23] Peter Ward:  
-Yeah, there's a lot of solutions, and my sense is that what we're going to have to do is is fix this whole thing technologically. You know, the conservation movement is sort of based on let's go back to nature. Well, nature ain't going to fix it because it's so thoroughly broken. I think the survival of the human race is really going to depend on global engineering on massive scales, and we're going to have to get our acts together to coordinate this as a world, not as individual countries, which is why this could be so darn hard to do. But for instance, there's a new program in the Pacific, a pilot program right now, in which they're seeding the Pacific. So much of the ocean out there, the middle oceans, as you know, is a desert. It's a biologically empty place because there's not enough nutrients. So they're seeding it with iron, lots of fine iron pellets into the surface waters, and it's causing plankton blooms, enormous plankton blooms. And this plankton does what? It takes up CO2, and the plankton live for a while. They die, they fall down to the deep bottom, and take that carbon out. It falls into the sediment, and it's out of the system. So this is a hope that we can seed the the world or the big ocean middle parts of the oceans to produce so much plankton that you can reduce carbon dioxide in this way.
+Yeah, there's a lot of solutions, and my sense is that what we're going to have to do is is fix this whole thing technologically. You know, the conservation movement is sort of based on let's go back to nature. Well, nature ain't going to fix it because it's so thoroughly broken. I think the survival of the human race is really going to depend on global engineering on massive scales, and we're going to have to get our acts together to coordinate this as a world, not as individual countries, which is why this could be so darn hard to do. But for instance, there's a new program in the Pacific, a pilot program right now, in which they're seeding the Pacific. So much of the ocean out there, the middle oceans, as you know, is a desert. It's a biologically empty place because there's not enough nutrients. So they're seeding it with iron, lots of fine iron pellets into the surface waters, and it's causing plankton blooms, enormous plankton blooms. And this plankton does what? It takes up CO2, and the plankton live for a while. They die, they fall down to the deep bottom, and take that carbon out. It falls into the sediment, and it's out of the system. So this is a hope that we can seed the world or the big ocean middle parts of the oceans to produce so much plankton that you can reduce carbon dioxide in this way.
 
 [01:16:42] Art Bell:  
 Is the United States actively involved in this?
@@ -896,7 +896,7 @@ Is your visitor of a mind to say a word or two?
 Well, I went down and pounded on the door, and he seems to be snoring away. Maybe not.
 
 [01:20:49] Art Bell:  
-All right. Look, I've invited the audience. The only way I can I I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, " No, no, no, no, I think you're full of it," and here's why. And and so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
+All right. Look, I've invited the audience. The only way I can I I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, " No, no, no, no, I think you're full of it," and here's why. And so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
 
 [01:21:38] Peter Ward:  
 Well, we certainly know that it's melting more rapidly now than any time since people began observing. Some curious stuff going on. It's thinning at the edges. Part of it is thickening in the center, and people have taken some false hope from that, saying, " See, it's right in the middle. It's getting thicker." But this is because it's snowing a little more heavily up there because of the warming going on all around. The thinning itself is what's so scary. It thins to a certain point where then big pieces of it break off, and much more rapid melting takes place. So it's not a straight line. It's a long, slow melt, and then a really rapid disintegration.
