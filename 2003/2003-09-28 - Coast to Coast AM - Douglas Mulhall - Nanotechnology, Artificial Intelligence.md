@@ -191,7 +191,7 @@ Well, now hold on a minute. I'll tell you a little story about it that will make
 It's well, static. We're operating in a big magnet. You know, the magnetic north pole.
 
 [00:31:26] Art Bell:  
-But wait a minute now. If it was static, then you'd have a a recharge time. In other words, you couldn't just sit there going snap, snap, snap, snap. It wouldn't. The rise time would be much longer if it was static.
+But wait a minute now. If it was static, then you'd have a recharge time. In other words, you couldn't just sit there going snap, snap, snap, snap. It wouldn't. The rise time would be much longer if it was static.
 
 [00:31:38] Caller 3:  
 Oh, I understand. I'm talking about there's three different types of electricity: AC, DC, and then static.
@@ -290,7 +290,7 @@ Right. Two places now. Recently, it was across the Blue Danube as well.
 Right. I think it was just light molecules that were moved from one place to another, but hey, it's a beginning.
 
 [00:37:34] Caller 5:  
-Yeah, well, the the usual method for doing teleportation is you use quantum entanglement. That's where you have particles that share a property called entanglement, which unusually separate particles in different locations will react at the same time. When you do one thing to one, it instantly causes a reaction at the other side.
+Yeah, well, the usual method for doing teleportation is you use quantum entanglement. That's where you have particles that share a property called entanglement, which unusually separate particles in different locations will react at the same time. When you do one thing to one, it instantly causes a reaction at the other side.
 
 [00:37:53] Art Bell:  
 Yes, yes, correct.
@@ -308,7 +308,7 @@ Right.
 Which is something to contemplate when you think about it.
 
 [00:38:26] Caller 5:  
-Einstein used to call it spooky action at distance. It's basically this thing happening at the same time. But the thing that you you miss is that if you age one of those particles using the sort of twin's paradox idea, what could happen is that it may no longer be at the same time. It may be in the future or in the past that the other particle reacts. So if you then use those particles as part of a teleporter, you can time teleport.
+Einstein used to call it spooky action at distance. It's basically this thing happening at the same time. But the thing that you miss is that if you age one of those particles using the sort of twin's paradox idea, what could happen is that it may no longer be at the same time. It may be in the future or in the past that the other particle reacts. So if you then use those particles as part of a teleporter, you can time teleport.
 
 [00:38:53] Art Bell:  
 Well, I I believe it's going to happen. I believe that time travel will come to pass, and I don't know why I believe that, but but but I just do. Thank you very much for the call, the way from Britain. It's something I've been giving a great deal of thought to, and if should I ever write another book, that will be the subject: time travel. There have been time travel books written, some good, not some some not so good, but you know I've got a few ideas on the subject, and there is nothing, as most of you know, that fascinates me like the prospect and possibility of time travel. West of the Rockies, you are on the air. Hello.
@@ -446,7 +446,7 @@ One billionth of a meter, and that basically means being able to pick up individ
 How would you possibly do that? I mean, something that you cannot even see. How do you see it, and then how do you manipulate it?
 
 [00:48:52] Douglas Mulhall:  
-Well, that's a very good question because a lot of people think that most of the ways in which you do it is, you know, to sort of physically pick something up and put it somewhere else, which is being done. There, for example, as early as the the early 1980s, IBM succeeded to spell the words IBM in xenon atoms by simply taking physically taking a picking up these atoms and and putting them in a row. And the way that it's done is with something called a, without getting too technical, a scanning tunneling microscope, and that basically has a little tip on it that allows you to-that is so small that you can pick up a single atom and push it around.
+Well, that's a very good question because a lot of people think that most of the ways in which you do it is, you know, to sort of physically pick something up and put it somewhere else, which is being done. There, for example, as early as the early 1980s, IBM succeeded to spell the words IBM in xenon atoms by simply taking physically taking a picking up these atoms and putting them in a row. And the way that it's done is with something called a, without getting too technical, a scanning tunneling microscope, and that basically has a little tip on it that allows you to-that is so small that you can pick up a single atom and push it around.
 
 [00:49:36] Douglas Mulhall:  
 Now that was happening in two dimensions because you know they hadn't figured at that time how to actually pick these things up, and they still have trouble putting them on top of each other. But actually, today, most of the consumer technologies that are using nanotechnologies don't use physical technologies to manipulate atoms; they use chemistry.
@@ -473,7 +473,7 @@ That's exactly it.
 It is.
 
 [00:50:49] Douglas Mulhall:  
-Yep. And a good example of that is a material that is made, a stain resistant material that is now, as we speak, being made and manufactured by Eddie Bauer, a subsidiary called Nano-Tex, and it is a stain-resistant material that's being put into clothing and and sold and is used as well in upholstery. And what happens is that they've been able to chemically get these little groups of molecules to stand on end in thousands and thousands of tiny little hairs that, when they're all stuffed together on a surface, actually prevent stain material, you know, liquids and things like that, from getting a hold onto a material. And it actually sits on top of the material and then just just brushes off. So it's so small.
+Yep. And a good example of that is a material that is made, a stain resistant material that is now, as we speak, being made and manufactured by Eddie Bauer, a subsidiary called Nano-Tex, and it is a stain-resistant material that's being put into clothing and sold and is used as well in upholstery. And what happens is that they've been able to chemically get these little groups of molecules to stand on end in thousands and thousands of tiny little hairs that, when they're all stuffed together on a surface, actually prevent stain material, you know, liquids and things like that, from getting a hold onto a material. And it actually sits on top of the material and then just just brushes off. So it's so small.
 
 [00:51:42] Art Bell:  
 It literally will not allow a stain to take hold. That's hard to contemplate. In other words, you've got a material, whatever it happens to be made out of, but because of the presence of this, a stain won't.
@@ -497,7 +497,7 @@ And because the surface tension of the water just he just won't sink into it.
 Yeah, CNN did a big story on that recently.
 
 [00:52:09] Douglas Mulhall:  
-Think of the opposite, where the water is sitting on the bug, and that's basically what happens. Oh, you've got these thousands and thousands of legs standing up, and they're they're so packed together that the both the surface tension and the chemical makeup of the the liquid doesn't get through to the material. Now that's a simple representation, obviously.
+Think of the opposite, where the water is sitting on the bug, and that's basically what happens. Oh, you've got these thousands and thousands of legs standing up, and they're they're so packed together that the both the surface tension and the chemical makeup of the liquid doesn't get through to the material. Now that's a simple representation, obviously.
 
 [00:52:31] Art Bell:  
 How then does it otherwise change the a composition and make up and reaction of the material that, let's say, the couch is made out of? Otherwise, I mean, is there? Does it feel different when you sit on it? Does it react different?
@@ -593,7 +593,7 @@ Crazy. So the the point is that certain forecasts actually have come true, and o
 Well, with regard to nanotechnology, we can look at what was promised. I can recall talking to people like yourself a few years ago, and at that point, nanotechnology was the gleam in the eye of a person like yourself. And now we have practical application already, so it does look like this is taking off quick.
 
 [00:58:54] Douglas Mulhall:  
-The The manipulation of of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
+The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
 
 [00:59:31] Art Bell:  
 Yes. Yes.
