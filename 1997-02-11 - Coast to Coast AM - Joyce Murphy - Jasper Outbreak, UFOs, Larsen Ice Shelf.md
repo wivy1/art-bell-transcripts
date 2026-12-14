@@ -430,7 +430,6 @@ She pretty much ran the investigation, and the superintendent of schools and sev
 [00:24:32] Art Bell:  
 All right.
 
-[00:24:32] Art Bell:  
 I guess I guess the thinking is that this occurred, whatever it occurred or whatever it was, occurred on the playground or near it.
 
 [00:24:41] Caller 2 (Patty):  
@@ -691,7 +690,6 @@ Well, there are people down there who have actual photos and videos of these sau
 [00:36:54] Art Bell:  
 Into
 
-[00:36:54] Art Bell:  
 The volcano.
 
 [00:36:55] Joyce Murphy:  
@@ -877,7 +875,6 @@ My first name is Alan.
 [00:53:41] Art Bell:  
 Alan.
 
-[00:53:41] Art Bell:  
 All right, Alan. What can you tell us?
 
 [00:53:44] Caller 5 (Alan):  
@@ -1053,7 +1050,6 @@ Oh, not really. I just heard, you know, like the acetone scare, where everybody 
 [01:00:15] Art Bell:  
 Sure.
 
-[01:00:15] Art Bell:  
 That's exactly right. East of the Rockies, you're on the air with Joyce Murphy and Art Bell. Hi.
 
 [01:00:21] Caller 6 (Billy):  
@@ -1761,7 +1757,6 @@ Well, no, wait a minute. I don't mind discussion of the Bible, but what does tha
 [01:39:50] Art Bell:  
 And
 
-[01:39:50] Art Bell:  
 Your involvement? You're going to have to straighten that out.
 
 [01:39:52] Caller 15 (Mary):  
@@ -3507,7 +3502,6 @@ So you think some some gung-ho fighter pilot shot it down?
 [03:02:07] Caller 42:  
 Shot it. I
 
-[03:02:07] Caller 42:  
 Really believe that, and our government will never admit it
 
 [03:02:10] Art Bell:  
@@ -4160,7 +4154,6 @@ Yes. Yes, I understand. I understand. That's a it's a hard thing that someone wo
 [03:24:55] Art Bell:  
 Okay.
 
-[03:24:55] Art Bell:  
 Thank you, my friend. Take care. That's a good, as direct an answer as I can give. West of the Rockies, you're on the air with almost no time. Where are you?
 
 [03:25:04] Caller 53 (Norman):  

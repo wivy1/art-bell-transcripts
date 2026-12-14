@@ -1459,7 +1459,6 @@ Your website tells that story, doesn't it?
 [01:52:31] Tess Gerritsen:  
 Yes.
 
-[01:52:31] Tess Gerritsen:  
 Well, I thought about what is it about medicine itself that kind of bothers me, and what has always given me like a little chill. And I thought, you know, when I go into as a patient and get my blood drawn in a doctor's office, sometimes makes me wonder what happens to that tube of blood. Where does it go? It's the most intimate substance you're going to pass over to somebody, and there are a lot of secrets in blood. Somebody can find out whether you smoked a cigarette, whether you've taken medicines, whether you're diabetic. You know, things you may not want to tell people.
 
 [01:53:02] Art Bell:  

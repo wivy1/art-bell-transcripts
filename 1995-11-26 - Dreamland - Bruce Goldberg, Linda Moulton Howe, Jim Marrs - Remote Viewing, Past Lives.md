@@ -127,7 +127,6 @@ Well, you know, in 1978, the House Committee on Assassinations conceded it was a
 [00:13:22] Bruce Goldberg:  
 The question
 
-[00:13:22] Bruce Goldberg:  
 Is is that you know the evidence has been so tampered and lost brains and and and arrogance of the of the government's you know, claiming national security for their cover-ups, as they had with the UFO research and others, is that we're never going to know. I mean, we can't get to the material till what year, twenty thirty-nine or something.
 
 [00:13:39] Art Bell:  
@@ -253,7 +252,6 @@ I didn't do it, Whitley. I, I ask all the researchers I talk to, what's most lik
 [00:26:28] Whitley Strieber:  
 Well, I'll tell you what
 
-[00:26:28] Whitley Strieber:  
 I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here but essentially from non-human of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating.
 
 [00:26:55] Art Bell:  
@@ -354,7 +352,6 @@ Address that.
 
 That's
 
-[00:31:59] Jim Marrs:  
 Question one. That's one of the things they discovered while working at SRI with this phenomena. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine-honed psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they began to realize, did some other experimentation, and and concluded that this remote viewing ability is not necessarily limited by time. there are several other examples I could give to you, but that was one of the things they determined.
 
 [00:33:04] Art Bell:  
@@ -429,7 +426,6 @@ And so we're all glad to hear. We're trying to track this. Not, not, not that it
 [00:41:00] Bruce Goldberg:  
 Actually,
 
-[00:41:00] Bruce Goldberg:  
 I think this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe, maybe you could do a new book and call it The Art of Expose.
 
 [00:41:16] Art Bell:  
@@ -596,7 +592,6 @@ Where are you calling from, sir?
 [00:59:58] Caller 2 (Mike):  
 This
 
-[00:59:58] Caller 2 (Mike):  
 Is Mike.
 
 [00:59:59] Art Bell:  
@@ -752,10 +747,8 @@ Beg your pardon?
 [01:08:17] Bruce Goldberg:  
 Did you have
 
-[01:08:17] Bruce Goldberg:  
 A
 
-[01:08:17] Bruce Goldberg:  
 Question?
 
 [01:08:19] Caller 5 (Diane):  
@@ -857,7 +850,6 @@ Hi, Art. This is Bonnie from Clear Lake. Hello, Bonnie. I happen to think that B
 [01:09:59] Caller 7 (Bonnie):  
 Charlatan.
 
-[01:09:59] Caller 7 (Bonnie):  
 That's
 
 [01:10:00] Art Bell:  
@@ -1093,7 +1085,6 @@ I hope you weren't the past life of Wyatt Earp. No, I don't believe so. But he l
 [01:26:15] Bruce Goldberg:  
 He lived
 
-[01:26:15] Bruce Goldberg:  
 A bunch
 
 [01:26:15] Caller 8:  
@@ -1333,7 +1324,6 @@ The number is what everybody's going to remember. Okay. It's one eight hundred K
 [01:47:04] Bruce Goldberg:  
 One eight
 
-[01:47:04] Bruce Goldberg:  
 Hundred five two seven six two four eight, which is one eight hundred Karma for you.
 
 [01:47:08] Art Bell:  
@@ -1351,7 +1341,6 @@ Now I do not dream.
 [01:47:23] Bruce Goldberg:  
 Yes, you do. Yes, you do. You
 
-[01:47:23] Bruce Goldberg:  
 Dream for three
 
 [01:47:24] Bruce Goldberg:  
@@ -1363,7 +1352,6 @@ What he means, what doctor, what he means is he doesn't remember dreams.
 [01:47:40] Bruce Goldberg:  
 You
 
-[01:47:40] Bruce Goldberg:  
 Don't remember them, but you go into REM for three hours a night.
 
 [01:47:44] Caller 12:  

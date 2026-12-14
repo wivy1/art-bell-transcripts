@@ -1677,7 +1677,6 @@ Yeah, we talked about that tonight.
 [02:30:52] Caller 22 (Shane):  
 Okay,
 
-[02:30:52] Caller 22 (Shane):  
 I I missed that because I just I just got off work and turned my radio on and I just wanted to get any follow up on it.
 
 [02:30:58] Art Bell:  

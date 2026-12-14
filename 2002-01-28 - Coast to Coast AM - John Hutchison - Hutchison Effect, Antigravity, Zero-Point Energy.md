@@ -579,7 +579,6 @@ TLC. I see it as things fly off the table. That was a glass of something that ju
 [00:32:14] John Hutchison:  
 Spoon in it.
 
-[00:32:14] John Hutchison:  
 I'm trying to think what that one would be. I got so, so many of these things, but they would find the art. Okay, when I do a show for Fox or TLC, I'm interviewed. They use the stock footage, and then they will get a guest on, like Jack Howcan McDonald Douglas or Colonel Alexander, who appeared on my behalf on TLC.
 
 [00:32:36] Art Bell:  

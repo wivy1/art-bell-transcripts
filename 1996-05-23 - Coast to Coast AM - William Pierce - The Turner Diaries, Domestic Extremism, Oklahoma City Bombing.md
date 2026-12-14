@@ -96,7 +96,6 @@ Well, what? How do you delineate between the values? In other words, black peopl
 [00:14:33] William Pierce:  
 Well,
 
-[00:14:33] William Pierce:  
 You know, the values that we have are a product of our history and our genes, and the people who made up this country, or who made up, let's say, white society in this country, had at least a reasonably common background. We all came from Europe. We all went through similar experiences and similar environments over tens of thousands of years, before we came to this country, conquered it, settled it, and began building a new civilization here.
 
 [00:15:09] Art Bell:  
@@ -221,7 +220,6 @@ So that in going far beyond it, we then, in your opinion, weaken the genetic str
 [00:23:55] William Pierce:  
 Yeah,
 
-[00:23:55] William Pierce:  
 We we threaten it with annihilation.
 
 [00:24:00] Art Bell:  
@@ -335,7 +333,6 @@ That may have certainly been the cause within Mr. McVeigh's mind, but the method
 [00:37:49] William Pierce:  
 Well,
 
-[00:37:49] William Pierce:  
 You know, as I said, I try to be realistic,
 
 [00:37:52] Art Bell:  

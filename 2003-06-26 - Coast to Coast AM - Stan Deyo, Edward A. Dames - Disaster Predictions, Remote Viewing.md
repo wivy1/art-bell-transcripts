@@ -1809,7 +1809,6 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [02:31:59] Art Bell:  
 Is
 
-[02:31:59] Art Bell:  
 I good morning everybody. Major Dames is here and we're going to turn the telephones here in a moment. Let you ask him questions. So keep it parked right where you've got it. Good morning. The sun has raced across the continent of Europe and Africa and the Pacific Ocean, and the sun is presently coming up in eastern Canada in the state of Maine, going into the gray area just prior to dawn, probably about now in Maine. And Major Dames is here this morning. And Major, I've got an email here that I should read. Came in during the show from Mike and Juan, I believe it is. Just heard the major say that he'll see the pole shift in his lifetime, but not sure about you. What the heck does he know that you might want to know? And I presume the intent of this email is to suggest that perhaps my lifetime is not consistent with yours in terms of span, a span, ban. But I don't want to know that myself, so I'm going to leave that part of it alone and simply ask you what you know about a pole shift, twelve degrees. You said three hundred mile an hour winds. You said we've already seen.
 
 [02:33:29] Edward A. Dames:  

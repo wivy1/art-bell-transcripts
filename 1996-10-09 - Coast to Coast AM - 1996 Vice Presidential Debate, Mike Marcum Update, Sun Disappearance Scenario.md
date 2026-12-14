@@ -132,7 +132,6 @@ This is Jake.
 [00:24:42] Art Bell:  
 WFTL.
 
-[00:24:42] Art Bell:  
 All right, Jake.
 
 [00:24:43] Caller 2 (Jake):  
@@ -711,7 +710,6 @@ I'll be damned if I know. I'm right now politically. I'm out in the cold, adrift
 [01:05:27] Caller 10 (Radio Free America):  
 So I'll
 
-[01:05:27] Caller 10 (Radio Free America):  
 Keep true to my word.
 
 [01:05:29] Art Bell:  
@@ -1032,7 +1030,6 @@ Okay, it's off.
 [01:21:20] Art Bell:  
 That's good.
 
-[01:21:20] Art Bell:  
 Where are you?
 
 [01:21:22] Caller 15:  
@@ -2100,7 +2097,6 @@ Well, I try not to be
 [02:11:24] Unknown Speaker 50:  
 Rude.
 
-[02:11:24] Unknown Speaker 50:  
 Radio show on the whole world right now at this time, and I saw that debate tonight, and I just, you know, like you, I've been pretty much, you know, dissatisfied from last year when they were talking about putting Dolan there. I think, you know, so much for Dan Quayle. I thought Dan Quayle would, you know, he had problems in the past, but I think he would have done a lot better with Powell in there, him and Powell. But
 
 [02:11:52] Art Bell:  

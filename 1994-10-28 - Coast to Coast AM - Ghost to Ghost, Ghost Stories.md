@@ -818,7 +818,6 @@ And you are the one who said, "That's it, folks. We're out of here."
 [01:00:42] Caller 12:  
 Yep.
 
-[01:00:42] Caller 12:  
 I refused to go back. We went and stayed with relatives till we could move. I refused to spend another night there.
 
 [01:00:47] Art Bell:  

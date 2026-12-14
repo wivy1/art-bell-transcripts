@@ -584,7 +584,6 @@ But I've looked at it. I've analyzed it on the computer. I've blown it up to gia
 [00:31:02] Art Bell:  
 Okay, thank you, sir.
 
-[00:31:02] Art Bell:  
 All right, thank you very much for the call from Las Vegas, west of the Rockies. You're on the air with Bob Shell in Washington, D.C. Hello.
 
 [00:31:10] Caller 3:  

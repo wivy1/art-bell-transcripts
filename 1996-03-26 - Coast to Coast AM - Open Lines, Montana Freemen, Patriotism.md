@@ -762,7 +762,6 @@ All right. My fax number is area code seven o two, seven two seven, eight four n
 [01:06:46] Caller 12 (Kevin):  
 Hello.
 
-[01:06:46] Caller 12 (Kevin):  
 I'm Eternal from Radio.
 
 [01:06:48] Art Bell:  

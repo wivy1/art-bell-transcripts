@@ -508,7 +508,6 @@ Hi, Jim.
 [01:08:41] Caller 1 (Jim):  
 Hi.
 
-[01:08:41] Caller 1 (Jim):  
 I sent you an email about ten days ago, and kind of talked about what I was going through. I pretty much agree with everything that's been said on the show. As far as me, what happened to me was kind of weird. Before I went over there, I took a physical for reenlistment and was in perfect shape. There was no nothing abnormal. When I came back, I was really sick, and they said they'd lost my paperwork and wanted me to redo the blood test. And the weird thing was, I came back. My RPR was reactive for syphilis, and I had no symptoms. hadn't had sex with anybody. There there wasn't really any women over there to have sex with anyway. But and ever since then, I've been really sick. And they they send me down to the hospital about every six months, give me a bunch of antibiotics. They can't seem to cure it. And another thing that's really weird is it stays in really low levels in the blood, but it went straight to the brain within three years.
 
 [01:09:42] Unknown Speaker 4:  

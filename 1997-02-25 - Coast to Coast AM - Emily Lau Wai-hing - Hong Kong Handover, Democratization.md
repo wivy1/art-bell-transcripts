@@ -1065,7 +1065,6 @@ And this, I I think it's a it's almost like going back to the whole thing with w
 [01:58:55] Art Bell:  
 No,
 
-[01:58:55] Art Bell:  
 I don't think it's potential. I think it was absolute fraud.
 
 [01:58:57] Caller 11:  
@@ -1185,7 +1184,6 @@ But it was an interesting an interesting comparison between the two. And I did h
 [02:06:39] Art Bell:  
 Wait, wait a minute. Wait,
 
-[02:06:39] Art Bell:  
 Hold it. One first time callers area 702-727-1222. Oh, don't please don't give out the number.
 
 [02:06:51] Caller 13 (Nelson):  
@@ -1631,7 +1629,6 @@ Well, but you know, being on the receiving end of that, I mean, when I when I di
 [02:29:41] Caller 20:  
 It's
 
-[02:29:41] Caller 20:  
 Hard too. It was funny.
 
 [02:29:47] Art Bell:  
@@ -1694,7 +1691,6 @@ Fairbanks, Alaska. Yes.
 [02:38:11] Caller 21 (Arnie):  
 Oh,
 
-[02:38:11] Caller 21 (Arnie):  
 We can't wait till your cruise hits town.
 
 [02:38:14] Art Bell:  

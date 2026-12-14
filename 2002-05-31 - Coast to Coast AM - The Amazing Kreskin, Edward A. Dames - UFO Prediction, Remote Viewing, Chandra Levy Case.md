@@ -1970,7 +1970,6 @@ Amazing. Thank you, both. Have a good evening.
 [02:25:26] Art Bell:  
 Yeah.
 
-[02:25:26] Art Bell:  
 Yeah. You too. Sounds like a great future. I think that Americans would make truly lousy slaves.
 
 [02:25:34] Edward A. Dames:  

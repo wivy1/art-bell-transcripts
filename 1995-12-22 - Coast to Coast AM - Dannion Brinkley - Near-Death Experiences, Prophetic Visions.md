@@ -167,7 +167,6 @@ You're at a different level of awareness.
 [00:21:27] Dannion Brinkley:  
 It's
 
-[00:21:27] Dannion Brinkley:  
 Unbelievable who we are as the powerful and mighty spiritual beings that we are. And once we lift up out of this body, once we lift up out of it, who we see that we are.
 
 [00:21:39] Art Bell:  

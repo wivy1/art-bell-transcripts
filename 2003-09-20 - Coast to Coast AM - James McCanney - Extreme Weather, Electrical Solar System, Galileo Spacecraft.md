@@ -85,7 +85,6 @@ I'll do it again. Thank you very much. Actually, tonight's guest will shed, I'm 
 [00:30:35] Caller 2 (Lisa):  
 Hi.
 
-[00:30:35] Caller 2 (Lisa):  
 This is Lisa from Norwalk, California.
 
 [00:30:37] Art Bell:  

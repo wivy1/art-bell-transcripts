@@ -201,7 +201,6 @@ How could there be? There would be nothing to respond with. We would, there woul
 [00:19:51] Art Bell:  
 You know,
 
-[00:19:51] Art Bell:  
 Boy, Whitley, we've got a break here at the top. Okay, fascinating area. Stand by, we'll be right back to you. Whitley Strieber is my guest. We began with Warday, and we're way into the future now. Stay right there. [unclear: Rushlip and] Whitley Strieber is my guest. We were talking about apocalypse in a way. His book Warday and his comments on the current situation, CIA, nuclear devices getting loose, the possibility of one detonating in our country, and it's all part of what the apocalypse is not the word I use. I use the word quickening, as you know, many of you, and what it means is the quickening of social, economic events, the monetary events, the movement toward one world, this or that, whatever you want to call it. The quickening events, the Ring of Fire, the volcanoes, the predictions of Scallion and others, events appear to be accelerating, and I wonder if you've noticed that Whitley.
 
 [00:21:00] Whitley Strieber:  

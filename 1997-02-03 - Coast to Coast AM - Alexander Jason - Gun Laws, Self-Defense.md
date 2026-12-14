@@ -1539,7 +1539,6 @@ Well, the question is, did you order the dog to kill him?
 [02:11:26] Art Bell:  
 No, he just did it.
 
-[02:11:26] Art Bell:  
 Yeah.
 
 [02:11:27] Alexander Jason:  

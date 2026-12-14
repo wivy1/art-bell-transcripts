@@ -24,7 +24,6 @@ Let's see if we can get your associate as well. And I see that we just, I think,
 [00:04:34] Fuz Rana:  
 I'm
 
-[00:04:34] Fuz Rana:  
 There.
 
 [00:04:36] Art Bell:  
@@ -210,7 +209,6 @@ Oh, you are there. Okay, good. Fine. And Doctor Ross?
 [00:21:12] Hugh Ross:  
 Yes, I'm
 
-[00:21:12] Hugh Ross:  
 Here too.
 
 [00:21:12] Art Bell:  
@@ -274,7 +272,6 @@ Would not all this be best expressed then with the sign of infinity? No beginnin
 [00:26:56] Hugh Ross:  
 It'd
 
-[00:26:56] Hugh Ross:  
 Be better to describe it as infinity to the infinity power. in other words, in a single line of time, you can have an infinite number of cause and effect events sequentially strung out. But in a plane of time, you can have an infinity of an infinity of those kinds of cause and effect expressions.
 
 [00:27:16] Art Bell:  

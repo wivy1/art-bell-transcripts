@@ -2713,7 +2713,6 @@ With the knowledge that there's other things in this universe and other things t
 [02:40:10] Art Bell:  
 That's right.
 
-[02:40:10] Art Bell:  
 Yeah. Thank you, my friend.
 
 [02:40:11] Caller 35 (Mike):  

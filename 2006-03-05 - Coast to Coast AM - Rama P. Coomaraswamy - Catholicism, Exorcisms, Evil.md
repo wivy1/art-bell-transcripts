@@ -394,7 +394,6 @@ When
 [00:28:21] Caller 7:  
 I went out,
 
-[00:28:21] Caller 7:  
 And
 
 [00:28:23] Caller 7:  
@@ -1861,7 +1860,6 @@ The whole area is difficult because there's this silly free will thing, and I do
 [02:01:00] Art Bell:  
 How
 
-[02:01:00] Art Bell:  
 Do you?
 
 [02:01:00] Rama P. Coomaraswamy:  
@@ -2110,7 +2108,6 @@ What
 [02:09:50] Caller 22:  
 He
 
-[02:09:50] Caller 22:  
 Come up out of his seat and he pointed his fingers at me, and what I saw in his eyes was something I never want to see was pure evil.
 
 [02:10:11] Art Bell:  

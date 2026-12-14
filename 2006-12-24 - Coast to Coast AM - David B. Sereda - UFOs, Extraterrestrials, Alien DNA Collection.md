@@ -1147,7 +1147,6 @@ Are you gentlemen seeing more influence of scalar technology in weaponry or just
 [02:18:46] David B. Sereda:  
 There,
 
-[02:18:46] David B. Sereda:  
 I mean, evidence of. There's no doubt we have it. There's no doubt we have it. I mean, when you look at the velocity on munitions going back from World War II, I did a study on how fast our bullets were. Bullets, you know, back in World War II, traveled at about 1,500 miles an hour tops, some at 1,000 miles an hour. The craft that Ken Arnold saw were doing 1,800 miles an hour, which I don't even believe was anywhere near their top speed. So bullets probably couldn't hit anything back then. But then you get into laser-guided missiles. Some of our missiles can do, especially our nuclear missiles or ICBMs. You know, the Trident. These things can do 18,000 miles an hour, and that's fast enough to hit something that's hovering and you know moving. You know, even a thousand miles an hour, but when you get into trying to shoot things down that are that are very very fast moving, I don't think we have anything other than that could strike these things down, other than plasma weapons, and that would mean that if we believe there is a threat from extraterrestrials, that we would have to be developing them.
 
 [02:19:48] Art Bell:  

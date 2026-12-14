@@ -100,7 +100,6 @@ Another bad idea. Well, there are many who believe that bringing microscopic lif
 [00:34:30] Caller 5:  
 Hey,
 
-[00:34:30] Caller 5:  
 Hey, what's up?
 
 [00:34:31] Art Bell:  

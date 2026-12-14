@@ -2089,7 +2089,6 @@ Are you nauseous?
 [01:59:30] Art Bell:  
 Yep.
 
-[01:59:30] Art Bell:  
 Dizzy, tired, spaced out, generally drugged.
 
 [01:59:37] Caller 31 (Doug):  

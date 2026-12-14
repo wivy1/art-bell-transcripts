@@ -1031,7 +1031,6 @@ All right, then let's look at a couple of technical type things. One, you have e
 [01:31:12] Edward A. Dames:  
 Yes,
 
-[01:31:12] Edward A. Dames:  
 I mentioned to you on a previous program that when the voice recorder is pulled up from the water, you will find that there was an altercation in the cabin.
 
 [01:31:22] Art Bell:  

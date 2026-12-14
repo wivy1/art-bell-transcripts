@@ -30,7 +30,6 @@ Do you have some that are fairly local, Peter?
 [00:03:54] Peter Gersten:  
 Some people, you mean?
 
-[00:03:54] Peter Gersten:  
 Yes, some of the.
 
 [00:03:55] Unknown Speaker 1:  
@@ -588,7 +587,6 @@ Yeah, I know.
 [00:42:05] Kathleen A. Keating:  
 So
 
-[00:42:05] Kathleen A. Keating:  
 Heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
 
 [00:42:42] Art Bell:  
@@ -1523,7 +1521,6 @@ Well, the implication of that is not physical survival. It's
 [01:32:12] Kathleen A. Keating:  
 No.
 
-[01:32:12] Kathleen A. Keating:  
 It's actually, I think they're linked. Our spiritual and physical survival are linked.
 
 [01:32:18] Art Bell:  
@@ -1616,7 +1613,6 @@ No, no, no. This is the warning. You're going to see a cross in the sky seven da
 [01:38:12] Art Bell:  
 Disappearing.
 
-[01:38:12] Art Bell:  
 Disappearing. Something similar, like earthquake behavior, you know, cats cling to the back of the couch.
 
 [01:38:19] Art Bell:  
@@ -1926,7 +1922,6 @@ How are you tonight?
 [01:57:09] Kathleen A. Keating:  
 All
 
-[01:57:09] Kathleen A. Keating:  
 Right. How are you?
 
 [01:57:11] Caller 1 (Chris):  
@@ -2228,7 +2223,6 @@ It is, it is, because what are we going to do? How it's going to be explained in
 [02:13:58] Art Bell:  
 Yeah,
 
-[02:13:58] Art Bell:  
 I usually get flip answers like, " Okay, well, it's party time then."
 
 [02:14:02] Unknown Speaker 5:  
@@ -2617,7 +2611,6 @@ I've heard stories like this before.
 [02:36:11] Caller 9 (Julia):  
 This
 
-[02:36:11] Caller 9 (Julia):  
 Is the truth.
 
 [02:36:12] Art Bell:  

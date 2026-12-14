@@ -2252,7 +2252,6 @@ It's her, right?
 [02:00:57] Caller 30 (Gene):  
 Well.
 
-[02:00:57] Caller 30 (Gene):  
 Yeah.
 
 [02:00:58] Art Bell:  

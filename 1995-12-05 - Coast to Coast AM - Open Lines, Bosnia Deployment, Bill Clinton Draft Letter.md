@@ -1070,7 +1070,6 @@ Clinton, there hasn't made any sense since
 [01:20:12] Caller 17:  
 He's
 
-[01:20:12] Caller 17:  
 Been in in office.
 
 [01:20:14] Art Bell:  

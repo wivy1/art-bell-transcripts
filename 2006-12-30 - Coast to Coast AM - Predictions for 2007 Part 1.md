@@ -468,7 +468,6 @@ I saw nine eleven a nine before it happened. five years I got asked to be a stat
 [00:50:21] Art Bell:  
 All right,
 
-[00:50:21] Art Bell:  
 Well, look if you're if you're that good, then lay it on us. What's going to happen?
 
 [00:50:25] Caller 13 (Tim):  

@@ -942,7 +942,6 @@ And I haven't heard anyone comment on the the use of that metaphor as opposed to
 [01:09:30] Caller 20 (Andy):  
 And
 
-[01:09:30] Caller 20 (Andy):  
 I'm wondering what it is, in fact, that President Clinton wants us to imagine ourselves crossing over.
 
 [01:09:38] Art Bell:  
@@ -1712,13 +1711,11 @@ He voted against the funds to go to the moon in the 1960s. He voted against that
 [01:57:00] Caller 37:  
 And
 
-[01:57:00] Caller 37:  
 According to your remote viewer, our atmosphere is going to be shot in 2012. Bob Dole voted against the Clean Air Act. Was 2012 not soon enough? So wanted to get it shot a little earlier.
 
 [01:57:16] Caller 37:  
 He
 
-[01:57:16] Caller 37:  
 Voted against the Peace Corps in the 1960s. He voted against America Corps.
 
 [01:57:24] Art Bell:  
@@ -2134,7 +2131,6 @@ Because I was only picking up bits and pieces, and I kept on hearing. I guess hi
 [02:21:29] Art Bell:  
 Morris,
 
-[02:21:29] Art Bell:  
 Yes,
 
 [02:21:30] Caller 43:  

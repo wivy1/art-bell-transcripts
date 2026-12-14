@@ -802,7 +802,6 @@ I had a CIA chief on the other day, Dr. Begich. Did you hear any of that?
 [01:27:51] Nicholas J. Begich:  
 No,
 
-[01:27:51] Nicholas J. Begich:  
 I didn't.
 
 [01:27:52] Art Bell:  

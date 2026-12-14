@@ -97,7 +97,6 @@ I've been so blessed. I really have been so blessed.
 [00:30:00] Caller 3 (Tim):  
 You are.
 
-[00:30:00] Caller 3 (Tim):  
 You will be, including your with your cats too.
 
 [00:30:03] Art Bell:  
@@ -235,7 +234,6 @@ Absolutely, I I firmly believe it. I think the evidence expresses it. You know, 
 [00:50:40] Art Bell:  
 All right. Well,
 
-[00:50:40] Art Bell:  
 You and I both know, Doctor, that they're not going to get to a specific battlefield application, for example, until they've damn well tested this. Now, what I'm about to say is a reach out into the fringe, but I'm That's what I do on this program: is reach to the fringe. There have been, I have noted. I said it the other day. It's almost as though some evil has begun propagating, much the way radio waves, I said, and television waves have propagated. Now, HAARP indeed propagates in exactly that way. Now, is there any possibility that they've been testing HAARP and affecting human beings, not just in North America, but perhaps even around the world? We we know that there's a history of our government willing to test on its own people or others.
 
 [00:51:41] Nicholas J. Begich:  
@@ -535,7 +533,6 @@ Well, I mean, very specifically, you know, when you look at the brain, the brain
 [01:54:23] Art Bell:  
 All right, but
 
-[01:54:23] Art Bell:  
 Again, doctor, what I'm asking is, what frequencies that you're aware of are more dangerous to biologic entities than others? I mean, we've got a whole range, virtually from where sound ends and radio emissions begin up to light. Now that's a big area, and some must be more dangerous to others than others, rather in that spectrum,
 
 [01:54:45] Nicholas J. Begich:  
@@ -610,10 +607,8 @@ Okay, hold on.
 [02:09:21] Nicholas J. Begich:  
 Well,
 
-[02:09:21] Nicholas J. Begich:  
 You know, I
 
-[02:09:21] Nicholas J. Begich:  
 Think you you share a minority opinion. Quite frankly, the fact of the matter is, we we look at the issues from the standpoint of what this republic was based on, and it's not based on a controlled and directed society. It's based on free people. The idea of succumbing to the issue of fear and letting that drive this country's entire domestic and foreign policy is ridiculous on its face. The idea that we're sitting in Iraq for four years, shoving democracy down the throats of people who would prefer a theocracy, violates the very essence of self-determination as our founding fathers looked at it, which was to stay out of people's domestic affairs and mind our own business. The idea of international terrorism, I believe, we should deal with them swiftly and rapidly. And the fact of the matter is, we have not been doing that when we oppress American citizens as as sort of the excuse, and that is the excuse. And if you look at the literature, everything we've covered tonight is cited over 1,650 sources. These aren't my words; these are the military words, the mainstream media's words, and the major academics in the world's words as to what is happening with this technology.
 
 [02:10:32] Art Bell:  
@@ -643,7 +638,6 @@ He's made quite a bit, and you know, and Dr. Eastlund, in my last conversations 
 [02:14:58] Nicholas J. Begich:  
 And
 
-[02:14:58] Nicholas J. Begich:  
 So, you know, what what what Dr. Eastlund has turned his attention to is dealing with other anti-terror technologies, things that he can't really get into, and I'm not going to talk about on the air. But things that I think are extremely important to the country, a sort of a redirection, and has opened his eyes to some of the biophysics that he was unfamiliar with in the past. And I think,
 
 [02:15:21] Art Bell:  

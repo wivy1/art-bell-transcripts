@@ -2352,7 +2352,6 @@ Yeah,
 [02:14:04] Barbara McBeath:  
 Yeah.
 
-[02:14:04] Barbara McBeath:  
 We have recorded English-sounding accents on EVP here in the you know in the United States.
 
 [02:14:12] Art Bell:  

@@ -1735,7 +1735,6 @@ Thrives under the conditions, those conditions where mammals and many other many
 [02:34:25] Edward A. Dames:  
 You don't
 
-[02:34:25] Edward A. Dames:  
 Clean it.
 
 [02:34:26] Art Bell:  

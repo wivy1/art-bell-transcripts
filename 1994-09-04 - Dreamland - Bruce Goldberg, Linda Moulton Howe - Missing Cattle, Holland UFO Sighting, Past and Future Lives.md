@@ -17,7 +17,6 @@ Yes.
 [00:01:25] Linda Moulton Howe:  
 Hi.
 
-[00:01:25] Linda Moulton Howe:  
 Can you hear me? All right.
 
 [00:01:27] Art Bell:  

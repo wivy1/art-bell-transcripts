@@ -892,7 +892,6 @@ That doesn't surprise me one bit. East of the Rockies, you're on the air with Wi
 [01:33:49] Caller 3:  
 Good
 
-[01:33:49] Caller 3:  
 Morning.
 
 [01:33:50] Art Bell:  

@@ -915,19 +915,16 @@ Yes. I
 [01:18:24] Caller 14:  
 Think
 
-[01:18:24] Caller 14:  
 He's full of malarkey because that was. I saw
 
 [01:18:27] Caller 14:  
 A
 
-[01:18:27] Caller 14:  
 Movie about ten, eleven years ago that was exact same
 
 [01:18:30] Caller 14:  
 Thing he
 
-[01:18:30] Caller 14:  
 Said called Life Force.
 
 [01:18:32] Art Bell:  

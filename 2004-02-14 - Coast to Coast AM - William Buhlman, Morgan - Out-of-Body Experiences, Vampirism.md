@@ -1240,7 +1240,6 @@ And blood from an animal will suffice with nothing else available, but will not 
 [00:37:37] Art Bell:  
 Brother.
 
-[00:37:37] Art Bell:  
 Did you catch that caller?
 
 [00:37:41] Caller 8 (Fred):  

@@ -291,7 +291,6 @@ About this? How about this scenario? How about like Gene Roddenberry, for instan
 [00:29:53] Art Bell:  
 You
 
-[00:29:53] Art Bell:  
 Mean science fiction writers preparing us for what is coming?
 
 [00:29:58] Caller 6 (Les):  
@@ -720,7 +719,6 @@ Well, I, you know, sort of hope you get it. I thought that you might be interest
 [00:50:34] Caller 12 (Steve):  
 And
 
-[00:50:34] Caller 12 (Steve):  
 I am sort of you know, like imagine you sitting on a throne,
 
 [00:50:39] Art Bell:  
@@ -2478,7 +2476,6 @@ Okay.
 [01:50:48] Art Bell:  
 All
 
-[01:50:48] Art Bell:  
 Right. Thank you. And have a good morning, first time caller line. You're on the air.
 
 [01:50:52] Caller 37:  
@@ -3036,7 +3033,6 @@ Hi, Russ. This is Robert.
 [02:02:55] Art Bell:  
 Robert,
 
-[02:02:55] Art Bell:  
 Yes.
 
 [02:02:55] Caller 33 (Robert):  
@@ -4104,7 +4100,6 @@ But I predict that there's not going to be any major earthquakes in California. 
 [02:40:38] Caller 52 (Mike):  
 You
 
-[02:40:38] Caller 52 (Mike):  
 Know, it's not something that you can just you know call in and then walk away from.
 
 [02:40:42] Art Bell:  
@@ -4152,7 +4147,6 @@ Another Tar Heel
 [02:42:02] Caller 53 (Mike):  
 And
 
-[02:42:02] Caller 53 (Mike):  
 I would like to say happy new year from Toby Missy Callista and Spot Toby is currently fifteen pounds of tuxedo cat sitting in my lap
 
 [02:42:13] Art Bell:  

@@ -286,7 +286,6 @@ Yes, and my room lit up like somebody just took a flash, and I couldn't figure o
 [00:35:07] Art Bell:  
 What
 
-[00:35:07] Art Bell:  
 Did your neighbor say?
 
 [00:35:09] Caller 4 (Ron):  
@@ -1907,7 +1906,6 @@ However, when I close my eyes, I do see a child in your life.
 [02:00:08] Caller 22 (Nadine):  
 Yes,
 
-[02:00:08] Caller 22 (Nadine):  
 There
 
 [02:00:09] Caller 22 (Nadine):  

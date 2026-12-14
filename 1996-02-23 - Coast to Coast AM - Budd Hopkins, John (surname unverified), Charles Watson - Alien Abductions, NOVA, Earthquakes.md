@@ -1068,7 +1068,6 @@ That and that quake was felt in Toronto, Canada. That's right.
 [01:49:58] Art Bell:  
 That's right.
 
-[01:49:58] Art Bell:  
 That's what I remember about it. How can a quake occur that deep in the earth? Now, my understanding, I guess I don't understand. I thought plate tectonics and all the rest of it was fairly close to the surface of the earth. So explain to me, if you can, how quake can occur that far down where they're. Well, I don't even know what's supposed to be in near it that far. What's down there?
 
 [01:50:24] Charles Watson:  
@@ -1257,7 +1256,6 @@ No, that that issue is a really good issue.
 [02:04:18] Art Bell:  
 Oh, I understand.
 
-[02:04:18] Art Bell:  
 I just in terms of volume, you know, not what's doing, but you will. All right, I would like to take calls from the folks since you're kind of like Mister Earthquake, and you can seem to explain things in language that people understand. I'd like to give the audience a chance to ask questions. Are you up for that?
 
 [02:04:36] Charles Watson:  
@@ -1346,7 +1344,6 @@ No,
 [02:09:52] Art Bell:  
 No,
 
-[02:09:52] Art Bell:  
 No. I've given you enough facts already. Look, here's one for you. Does Charles have an opinion about the French bomb tests and quakes? There's a lot of people that talk about French. You know, they were testing like crazy, and
 
 [02:10:04] Charles Watson:  

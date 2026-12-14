@@ -430,7 +430,6 @@ A number of things, not the least of which is that the taxpayers spent a lot of 
 [00:50:27] Art Bell:  
 Did
 
-[00:50:27] Art Bell:  
 We waste our money?
 
 [00:50:29] Edward A. Dames:  
@@ -1868,7 +1867,6 @@ Certainly, kids today have a very nihilistic view of the world. It's almost it's
 [02:37:09] Dr. Rod Lewis:  
 And I think
 
-[02:37:09] Dr. Rod Lewis:  
 What you're seeing manifested in in things like body piercing, self mutilation, drug abuse, a lot of the societal problems that we're seeing in in kids today, there seems to be a rather dearth of hope. No,
 
 [02:37:28] Art Bell:  

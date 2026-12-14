@@ -838,7 +838,6 @@ Oh, Key Biscayne. I'm sorry. Could this be attributed to say possibly air pollut
 [00:58:48] Bill Miller:  
 Well,
 
-[00:58:48] Bill Miller:  
 I understand what you're saying. I I monitor the meteorological conditions very closely when I'm out there. It's a natural part of the job, and I'm very experienced with fog.
 
 [00:58:59] Caller 4:  
@@ -1395,7 +1394,6 @@ All right. We don't have a lot of time here, so
 [01:25:28] Caller 15 (Tim):  
 Okay.
 
-[01:25:28] Caller 15 (Tim):  
 I just got a couple comments on spontaneous human combustion.
 
 [01:25:32] Art Bell:  

@@ -2093,7 +2093,6 @@ I've been all right. Thank you. I've been telling this audience that women make 
 [02:07:30] Caller 53:  
 Yes.
 
-[02:07:30] Caller 53:  
 Hilo.
 
 [02:07:32] Art Bell:  
@@ -3347,7 +3346,6 @@ That is horrible. Is that?
 [02:56:34] Caller 71:  
 Yeah.
 
-[02:56:34] Caller 71:  
 I can't wake up. I'm like, wake up, stupid! Like you can't stand this. You know, if anybody hears you, you'll be so embarrassed.
 
 [02:56:40] Art Bell:  
@@ -3404,7 +3402,6 @@ No, the new, the new one.
 [02:59:29] Art Bell:  
 Oh, the new one.
 
-[02:59:29] Art Bell:  
 Did you know that Linda Moulton Howe was Miss Idaho?
 
 [02:59:33] Caller 72 (Matt):  

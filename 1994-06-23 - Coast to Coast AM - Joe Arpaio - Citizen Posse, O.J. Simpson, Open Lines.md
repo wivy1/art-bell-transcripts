@@ -1621,7 +1621,6 @@ Sure.
 [01:45:51] Caller 24:  
 Sure.
 
-[01:45:51] Caller 24:  
 But I think that must follow prayers for the victims. Would you tell me what's going on when the chaplain of the United States Senate offers a prayer for O.J.?
 
 [01:46:02] Art Bell:  

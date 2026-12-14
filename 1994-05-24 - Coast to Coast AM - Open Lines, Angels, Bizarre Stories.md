@@ -1382,7 +1382,6 @@ That reaches seven miles into the into the sky.
 [01:34:29] Art Bell:  
 Right.
 
-[01:34:29] Art Bell:  
 I believe that he's come up with this based on calculations with regard to reflectivity of some object, rather than a good clear picture of a big old seven mile high crystal building. Is that correct?
 
 [01:34:44] Caller 17 (Greg):  

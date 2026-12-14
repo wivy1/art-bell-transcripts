@@ -3345,7 +3345,6 @@ Hi.
 [02:28:49] Caller 99:  
 Love you.
 
-[02:28:49] Caller 99:  
 Taste the music and happy birthday to you.
 
 [02:28:51] Art Bell:  

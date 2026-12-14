@@ -2817,7 +2817,6 @@ Hello.
 [02:45:36] Art Bell:  
 Hello.
 
-[02:45:36] Art Bell:  
 Turn turn your radio off.
 
 [02:45:38] Caller 47:  

@@ -271,7 +271,6 @@ A very wonderful woman, very extremely intelligent. I respect her work highly. S
 [00:27:49] Art Bell:  
 Hold on, hold on.
 
-[00:27:49] Art Bell:  
 We're talking about causing a person's belief system to be surrendered to whatever material you're streaming toward them, right? And where is how how do you find that threshold, or where is that threshold?
 
 [00:28:05] Charles Ostman:  

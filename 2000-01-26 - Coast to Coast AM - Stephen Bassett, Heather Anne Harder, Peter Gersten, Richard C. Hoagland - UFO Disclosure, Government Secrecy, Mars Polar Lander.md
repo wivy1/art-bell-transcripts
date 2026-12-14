@@ -140,7 +140,6 @@ A lot of snow up there.
 [00:19:09] Heather Anne Harder:  
 Yes.
 
-[00:19:09] Heather Anne Harder:  
 And freezing temperatures.
 
 [00:19:12] Art Bell:  

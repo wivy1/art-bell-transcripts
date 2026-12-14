@@ -286,7 +286,6 @@ And so, you know, we are our biological clocks are set up for you know time. Thi
 [00:28:17] Michael Newton:  
 So
 
-[00:28:17] Michael Newton:  
 You know we're geared to this, Art, but the truth is that when we are spirits and in the in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
 
 [00:28:48] Art Bell:  

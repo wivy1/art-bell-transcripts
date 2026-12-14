@@ -1493,7 +1493,6 @@ Let me out! And he goes, " If you don't want to be here, you don't have to be he
 [01:44:58] Art Bell:  
 Well, see,
 
-[01:44:58] Art Bell:  
 That's the way it would not be in real life. The way it would be in real life is, let me out, let me out. Gas is coming, let me out, let me out, and slow fade to black. Because nobody would be let out. You've had your dinner. You've had your time on the La-Z-Boy and the music, and now it's good night. That's the way it'd be in real life. In dreams you wake up. East of the Rockies, you're on the air. Hello.
 
 [01:45:32] Caller 20:  
@@ -2282,7 +2281,6 @@ I would.
 [02:22:02] Art Bell:  
 You would?
 
-[02:22:02] Art Bell:  
 Just based on the dog story?
 
 [02:22:04] Mel Waters:  
@@ -2510,7 +2508,6 @@ No, no, yeah, then I will. You know, but I mean, you know, for the time being, n
 [02:27:52] Art Bell:  
 I
 
-[02:27:52] Art Bell:  
 Understand. All right, east of the Rockies, you're on the air with Mel.
 
 [02:27:54] Mel Waters:  
@@ -2957,7 +2954,6 @@ I have no idea. I'm just letting that sucker go down. I have not.
 [02:41:44] Caller 36 (Terry):  
 What
 
-[02:41:44] Caller 36 (Terry):  
 If you've already hit the bottom and you got a pound of fishing line on it?
 
 [02:41:48] Mel Waters:  

@@ -2379,7 +2379,6 @@ Good morning.
 [02:31:55] Art Bell:  
 Good morning.
 
-[02:31:55] Art Bell:  
 Hi.
 
 [02:31:56] Caller 37 (Pam):  

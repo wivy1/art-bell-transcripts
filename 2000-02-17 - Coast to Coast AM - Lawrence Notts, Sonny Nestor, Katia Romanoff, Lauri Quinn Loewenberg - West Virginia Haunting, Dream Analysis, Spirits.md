@@ -1702,7 +1702,6 @@ No, they wouldn't want to hear that. Emperor Constantine got rid of reincarnatio
 [01:45:28] Art Bell:  
 How
 
-[01:45:28] Art Bell:  
 Comfortable could she have been doing that, personally? In other words, certainly she might fool some other people down line, but she had to know herself that she was just using her wiles to get this done. It ain't the truth, so.
 
 [01:45:44] Katia Romanoff:  

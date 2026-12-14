@@ -753,7 +753,6 @@ Oh, catastrophic! If this material can be spread by droplet, and I believe, you 
 [01:16:22] Art Bell:  
 Exactly,
 
-[01:16:22] Art Bell:  
 You could potentially infect hundreds of thousands of people in the space of a day.
 
 [01:16:35] Art Bell:  
@@ -798,7 +797,6 @@ And you know it wouldn't have to be a terribly sophisticated biological laborato
 [01:18:47] Art Bell:  
 Was going to be
 
-[01:18:47] Art Bell:  
 My next question: How sophisticated would it have to be?
 
 [01:18:51] Ronald Klatz:  
@@ -1638,7 +1636,6 @@ I have one of your books, The Anti-Aging Revolution. It's pretty good.
 [02:21:58] Ronald Klatz:  
 No,
 
-[02:21:58] Ronald Klatz:  
 Thank you.
 
 [02:22:00] Caller 1:  

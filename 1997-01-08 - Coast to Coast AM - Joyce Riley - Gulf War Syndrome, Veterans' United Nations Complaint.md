@@ -1178,7 +1178,6 @@ Yes, and her physician's assistant questioned me and was going against me, and I
 [01:54:44] Caller 16:  
 Right.
 
-[01:54:44] Caller 16:  
 She did not question me. She put the prescription through instantly. She never said a word. She just said okay. She put it through, and it worked. I mean, my rashes are leaving.
 
 [01:54:59] Art Bell:  

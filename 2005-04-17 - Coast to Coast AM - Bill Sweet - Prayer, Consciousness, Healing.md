@@ -49,7 +49,6 @@ Hi.
 [00:25:05] Caller 2 (Dan):  
 Hi,
 
-[00:25:05] Caller 2 (Dan):  
 My name's Dan. I'm in Worland, Wyoming. I'm listening to you on XM. I used to get you out of Grand Junction, Colorado. I've been listening about eight years.
 
 [00:25:13] Art Bell:  
@@ -305,7 +304,6 @@ I I appreciate the story, sir. It's good one. It's again, isn't the whole relati
 [00:38:55] Caller 8 (John):  
 Hi.
 
-[00:38:55] Caller 8 (John):  
 This is John calling from Wilmington, North Carolina.
 
 [00:38:58] Art Bell:  

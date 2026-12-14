@@ -417,7 +417,6 @@ Yeah,
 [00:39:48] Art Bell:  
 I've got you.
 
-[00:39:48] Art Bell:  
 I think we're doomed. We'll be back.
 
 [00:40:35] Art Bell:  
@@ -549,7 +548,6 @@ Well, they don't want to come out and have a trial.
 [00:53:03] Caller 8 (Bob):  
 Well,
 
-[00:53:03] Caller 8 (Bob):  
 Let's have it inside, and let's let's have officials from both sides go inside that ranch, sit down, and hold a court.
 
 [00:53:11] Caller 9 (Steve):  

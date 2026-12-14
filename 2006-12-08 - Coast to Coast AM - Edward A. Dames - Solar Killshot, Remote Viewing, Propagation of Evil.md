@@ -805,7 +805,6 @@ And it's you know it's just in doing it. You know if you if you follow what he s
 [01:38:15] Art Bell:  
 Okay,
 
-[01:38:15] Art Bell:  
 I don't. I don't think we're able. I don't think we're really able to keep up with his standards. He was the one that was perfect, right? We can model ourselves after him, and we can try and do our very best. And I, I certainly do that. But we are not perfect. Somebody said we're all sinners. Those of us walking the earth right now, and I think that's that's accurate. From Manila in the Philippines, I'm Art Bell. Indeed, here I am. It's your night, open lines. Anything you want to talk about is absolutely fair game. How you doing? It's feels like one of those nights. We'll be right back.
 
 Maybe all of this is wrapped around the number of people that are on the Earth right now. I think we all pretty much understand that there's lots of essentially vacant land out there. That the human race is concentrated into the larger cities, and that there's still a lot of empty land on the Earth. But what the actual supportable level of population on the Earth is is an entire entirely different question, and how the Earth changes are affecting those who walk upon its surface is yet another question. All right, back to the lines we go, and let's try again on the international line for Jose in Guadalajara, Mexico. Are you there, Jose?

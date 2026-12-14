@@ -1378,7 +1378,6 @@ Yeah, yeah. I went to I went across the library, and what's strange is when I I 
 [01:49:18] Neal Sibley:  
 So
 
-[01:49:18] Neal Sibley:  
 She takes me around to the back of this little library in a corner, a dark corner. Reaches down under like this little hidden shelf somewhere, pulls this thing out and hands it to me. Says, Son, I don't know what you're doing with this, but you need to be really, really careful. She said I hear bad things happen to people who play with this, and she said I know that for a fact. And I said, but but but I'm doing it from. And she said, I don't want to know, I don't want to know, and she just went away. You know, she didn't want to talk anymore. She gave the warning that she was gone. I'm thinking, what have I got myself into? And you know, now keep in mind how this all came about. I asked the Lord to give me a script that had a, you know, a biblical theme commercial, something that would, something that had some punch to it because I kind of felt like we need it today. These kids today need something to kind of set them straight. You know what I'm saying? When I was a kid, everybody had some. You know, we didn't always act right, but we knew right from wrong, if you know what I mean.
 
 [01:50:17] Art Bell:  

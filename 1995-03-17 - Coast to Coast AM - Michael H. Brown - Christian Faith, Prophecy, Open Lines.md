@@ -382,7 +382,6 @@ There's always that if. They're conditional prophecies. They they can be changed
 [00:36:42] Art Bell:  
 Yes.
 
-[00:36:42] Art Bell:  
 Although as I, you know, as I look at our present direction, I see no change of course yet. It looks like we're headed straight down the highway to doom.
 
 [00:36:51] Michael H. Brown:  

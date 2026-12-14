@@ -968,7 +968,6 @@ I'm sure they'd make snide remarks, but it doesn't really matter anymore because
 [01:26:38] Art Bell:  
 In
 
-[01:26:38] Art Bell:  
 Other words, you see them about the same way Richard C. Hoagland does.
 
 [01:26:42] Art Bell:  

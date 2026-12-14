@@ -1688,7 +1688,6 @@ And I've got a little bit of a well, my own opinion on what's going on on the we
 [02:48:42] Art Bell:  
 Yep.
 
-[02:48:42] Art Bell:  
 What's your opinion?
 
 [02:48:43] Caller 14 (Brian):  

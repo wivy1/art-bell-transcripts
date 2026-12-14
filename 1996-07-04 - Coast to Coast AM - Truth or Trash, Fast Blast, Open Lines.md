@@ -611,7 +611,6 @@ Okay.
 [00:36:30] Caller 13 (Teresa):  
 Okay.
 
-[00:36:30] Caller 13 (Teresa):  
 So then, about a month later, I was driving to work in the morning again, and I got hit head on by a semi truck, and at the moment of impact, I heard the noise.
 
 [00:36:40] Art Bell:  
@@ -1553,7 +1552,6 @@ Okay.
 [01:09:10] Caller 42 (Reverend):  
 Okay.
 
-[01:09:10] Caller 42 (Reverend):  
 When I was in about eighth grade, eighth grade freshman year, I don't know.
 
 [01:09:15] Art Bell:  

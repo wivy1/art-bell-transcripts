@@ -2072,7 +2072,6 @@ Oh, bless your heart. Tell everybody basically what this appeared in your Nashvi
 [02:15:48] Caller 19 (Don):  
 Right.
 
-[02:15:48] Caller 19 (Don):  
 In other words, in one of the sections, it's the title is " Talk Radio Tuning Out," and it says a razor wire political genre seems to be losing its edge. And actually, Art, this was written by a Ronald D. Elving, and this came from Congressional Quarterly.
 
 [02:16:10] Art Bell:  

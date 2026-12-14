@@ -1119,7 +1119,6 @@ Yeah, Charlie, but that's like saying one person's patriot is another person's t
 [01:36:36] Caller 21 (Charlie):  
 I don't
 
-[01:36:36] Caller 21 (Charlie):  
 Care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
@@ -1158,13 +1157,11 @@ I think it's because the American the American people understand that they want 
 [01:37:57] Caller 21 (Charlie):  
 Let
 
-[01:37:57] Caller 21 (Charlie):  
 Me say. Let me say. Lastly, on the quickening thing,
 
 [01:38:01] Caller 21 (Charlie):  
 You
 
-[01:38:01] Caller 21 (Charlie):  
 Know, something. I had one of my friend. One of my friends was listening to your show, and he became. He he was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they that they cannot stop. Is that correct? Am
 
 [01:38:31] Art Bell:  
@@ -1248,7 +1245,6 @@ That is very interesting. I hadn't thought of that. I thought maybe it was just 
 [01:40:53] Caller 22:  
 Caved
 
-[01:40:53] Caller 22:  
 In.
 
 [01:40:54] Art Bell:  
@@ -1356,7 +1352,6 @@ No, Art. I beg to pardon with you. Or you found him guilty. No, no. They found h
 [01:46:44] Caller 24 (Doctor Democrat):  
 All
 
-[01:46:44] Caller 24 (Doctor Democrat):  
 Right. The other charge.
 
 [01:46:46] Art Bell:  
@@ -1451,7 +1446,6 @@ That? And that is that to balance the budget in seven years, the numbers have go
 [01:49:02] Art Bell:  
 That's
 
-[01:49:02] Art Bell:  
 Right. And wait a minute now. And when our president has to tell the country the way the Republicans already had the guts to do, where he's going to get the money, then there's going to be a problem.
 
 [01:49:11] Caller 24 (Doctor Democrat):  
@@ -1499,7 +1493,6 @@ Well, that's too bad because we did a four-hour interview with him, and you miss
 [01:50:23] Caller 25:  
 Yeah, well, I got his
 
-[01:50:23] Caller 25:  
 Book here anyway. I've been reading it; is fascinating.
 
 [01:50:26] Art Bell:  
@@ -1771,10 +1764,8 @@ You're an anti-extremist. No,
 [01:59:22] Caller 29 (Anti-Extremist):  
 I am
 
-[01:59:22] Caller 29 (Anti-Extremist):  
 The
 
-[01:59:22] Caller 29 (Anti-Extremist):  
 anti-extremist. The
 
 [01:59:24] Art Bell:  
@@ -1789,7 +1780,6 @@ What's
 [01:59:31] Caller 29 (Anti-Extremist):  
 His
 
-[01:59:31] Caller 29 (Anti-Extremist):  
 Name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
 
 [01:59:38] Art Bell:  

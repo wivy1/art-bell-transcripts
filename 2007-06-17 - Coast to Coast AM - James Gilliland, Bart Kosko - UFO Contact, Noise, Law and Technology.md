@@ -826,7 +826,6 @@ Oh. How could that be?
 [01:28:14] Bart Kosko:  
 Yeah.
 
-[01:28:14] Bart Kosko:  
 But you can do it in terms of how you fund. Somebody got a patent on how you fund a certain type of tax shelter involving trusts. It's for rich people, and if you funded that tax shelter with certain types of stock options, well, you know, somebody you have to pretty much get a license. And there's something like fifty or so pending patents have actually been issued on that, and a hundred or so, nearly a hundred pending, to deal with all that. The backlog is huge. It has only increased. There was an effort to speed up patents that might be involved in the war on terrorism, but I don't think it's going very far. It's understaffed. It's underpaid. You know, it is a it is a government bureaucracy. I mean, they mean well. I do think they have a lot of talented people. And when the patents come in, they do assign it to different groups. And you know, in other words, goes to the biotech group or goes to the medical group or the chemistry group. A lot of that overlaps.
 
 [01:29:01] Art Bell:  

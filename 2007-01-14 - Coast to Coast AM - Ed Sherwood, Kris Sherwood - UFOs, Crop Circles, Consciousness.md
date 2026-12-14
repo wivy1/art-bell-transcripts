@@ -1353,7 +1353,6 @@ Sure.
 [02:20:23] Caller 20 (Barb):  
 And then what
 
-[02:20:23] Caller 20 (Barb):  
 I did is I painted the chair all in white oil paint after, and it was really beautiful. And we had it all summer, and then in the fall time, my husband and I came back. I forget where we went, and the chair was gone. And I said to my husband, " Well, holy gee, someone stole our chair." And then we looked around the yard, and then my husband goes, " Honey, nobody stole the chair." And I says, " Well, what do you mean?" And he was standing at his feet was our chair. There was absolutely no wood left. It was just a pile of ash, but it was in a perfect circle. And on top of the circle, it looked like someone took all of the white paint, scraped it because it wasn't melted; it was chipped, and it's like they took the white paint after it was completely ashed and just sprinkled it on top of the ashes. And all the little twist ties that I had were just sitting on top. It was
 
 [02:21:14] Art Bell:  

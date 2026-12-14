@@ -1806,7 +1806,6 @@ You're on the air. Hello. Hi,
 [02:31:48] Caller 36 (Sam):  
 Art.
 
-[02:31:48] Caller 36 (Sam):  
 Hello. Hi, this is Sam from Hawaii again. Yes. I talked to you yesterday. Yes, Sam.
 
 Yeah.

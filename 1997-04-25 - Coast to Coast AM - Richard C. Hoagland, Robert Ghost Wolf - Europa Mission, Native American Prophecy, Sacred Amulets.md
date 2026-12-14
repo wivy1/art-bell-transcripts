@@ -1000,7 +1000,6 @@ I mean, it's just it's overwhelming the epidemic proportions that it's really ac
 [01:51:27] Art Bell:  
 All right.
 
-[01:51:27] Art Bell:  
 When when we come back, we've got a break coming soon.
 
 [01:51:31] Art Bell:  
@@ -1760,7 +1759,6 @@ Okay. Well,
 [03:42:23] Robert Ghost Wolf:  
 Much more.
 
-[03:42:23] Robert Ghost Wolf:  
 There's there's a whole group of pictures there.
 
 [03:42:25] Art Bell:  

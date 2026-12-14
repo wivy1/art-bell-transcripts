@@ -2621,7 +2621,6 @@ Yeah that's right
 [02:20:13] Caller 27:  
 Yeah
 
-[02:20:13] Caller 27:  
 Yeah
 
 [02:20:14] Art Bell:  

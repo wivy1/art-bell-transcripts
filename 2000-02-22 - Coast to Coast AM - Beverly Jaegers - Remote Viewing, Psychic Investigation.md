@@ -849,7 +849,6 @@ Right.
 [00:44:55] Beverly Jaegers:  
 And
 
-[00:44:55] Beverly Jaegers:  
 I gave it back to the officer, and he went back, was late in the evening when we did that. The next morning, she was found exactly where the X was, and they sent a car to bring me over to the site immediately, as soon as they'd taken the body away, to find out more. I had a sketch of the individual. He had long sideburns like Elvis Presley, and his name began with a B. And then they asked me where he lived, and I indicated an area in the town. And then they let me have the socks that had been on the body to take back to the squad. And the next thing that was done was that I told them that he was an individual who'd done something similar to that before. He was going to do it again, but they would catch him in the commission of one of these crimes. About a week later, he took a girl out of a drive-up window at a bank, and the officer in charge of that didn't want to work with the squad, so we had to work under the counter with Chief Beal, who had called us in on the first girl. And about two weeks later, after they found the second body, he took another girl out of a laundromat, but she got away, and she remembered enough of the license plate to describe this individual who was then picked up and thrown in jail. And then the chief, the resemblances, went in and they leaned on him just a little bit, and he eventually admitted that he had committed all of those other crimes. And his name was his name was Bowman.
 
 [00:46:42] Art Bell:  
@@ -2097,7 +2096,6 @@ So something you just haven't looked at?
 [01:52:49] Beverly Jaegers:  
 Yes.
 
-[01:52:49] Beverly Jaegers:  
 No, no, we there is no possible way that we could look at everything later on this year. Perhaps it will come up as a question, but it, as I said, we're not omniscient, we're not omnipotent.
 
 [01:53:05] Art Bell:  
@@ -2676,7 +2674,6 @@ And and and say that I love your show. I've been working the swing shift here in
 [02:21:52] Art Bell:  
 Well,
 
-[02:21:52] Art Bell:  
 It passes the hours, doesn't it?
 
 [02:21:54] Caller 15 (Mike):  
@@ -3063,7 +3060,6 @@ Oh, it's really good.
 [02:33:46] Art Bell:  
 All
 
-[02:33:46] Art Bell:  
 Right, thank you. Really. All right. I will take a look as soon as I get off the air, which is in minutes. Demonic image at the Democrats' debate. East of the Rockies. You're on the air. Hello.
 
 [02:34:06] Caller 22 (Marcus):  
@@ -3096,7 +3092,6 @@ Yeah, it just keeps broadcasting.
 [02:34:22] Art Bell:  
 Yes, it
 
-[02:34:22] Art Bell:  
 Does.
 
 [02:34:22] Unknown Speaker 12:  

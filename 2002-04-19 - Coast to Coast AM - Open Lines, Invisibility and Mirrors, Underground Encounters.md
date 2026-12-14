@@ -1230,7 +1230,6 @@ You've seen them?
 [01:25:32] Caller 17 (Caleb):  
 Yes.
 
-[01:25:32] Caller 17 (Caleb):  
 I looked over to the hall, the hallway, the entrance to the hallway, and I saw these figures standing there. I mean, they were shadows, like black shadows of figures of people.
 
 [01:25:43] Art Bell:  
@@ -2002,7 +2001,6 @@ Hello. Hello.
 [02:15:24] Caller 27:  
 Hello.
 
-[02:15:24] Caller 27:  
 Good morning, Art.
 
 [02:15:25] Art Bell:  
@@ -2335,7 +2333,6 @@ Because you're satanic.
 [02:25:46] Caller 3 (Deborah):  
 That's
 
-[02:25:46] Caller 3 (Deborah):  
 Right.
 
 [02:25:47] Art Bell:  

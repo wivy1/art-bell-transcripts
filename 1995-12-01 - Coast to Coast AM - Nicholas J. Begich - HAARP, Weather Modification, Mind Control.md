@@ -316,7 +316,6 @@ There's been four, or actually three, magnetic shifts in the last say eighty tho
 [00:38:13] Nicholas J. Begich:  
 Right.
 
-[00:38:13] Nicholas J. Begich:  
 Shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
 
 [00:38:28] Art Bell:  
@@ -1113,7 +1112,6 @@ All right. Religious implications?
 [01:58:39] Nicholas J. Begich:  
 Well,
 
-[01:58:39] Nicholas J. Begich:  
 You know, you
 
 [01:58:41] Nicholas J. Begich:  
@@ -1122,7 +1120,6 @@ Know, I've I've read most of the major religions to some degree in terms of of s
 [01:59:01] Nicholas J. Begich:  
 And
 
-[01:59:01] Nicholas J. Begich:  
 Religious quarters, and by psychics, by all kinds of people, and then and then here we are on the science side of that equation, and yet we're we're coming, you know, we're sort of converging on the same sort of conclusions.
 
 [01:59:14] Art Bell:  
@@ -1155,7 +1152,6 @@ With HAARP as it stands, yes. But let's talk about a technology that was develop
 [02:00:56] Art Bell:  
 All
 
-[02:00:56] Art Bell:  
 Right, let's do that right after the break. We've got 30 more minutes with Dr. Begich from Alaska. Angels Don't Play This HAARP is the book he co-authored. Pretty strange stuff, I'm glad, but that's what we do. We'll be right. Angels Don't Play This HAARP. Advances in Tesla technology, co-authored by Dr. Nick Begich, who is my guest. And we've got just blazing phone lines here, so we're going to try to concentrate this last half hour on those. Now, Doctor, we've got a lot of people on the line, so let's try in the last bit here to run through a bunch of calls. How about it?
 
 [02:01:33] Nicholas J. Begich:  

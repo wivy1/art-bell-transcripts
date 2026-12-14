@@ -632,7 +632,6 @@ You can't design a right, but you can't design a by regulation viruses and send 
 [00:31:53] Ken Goddard:  
 Yeah, that's the that's
 
-[00:31:53] Ken Goddard:  
 The problem. I mean, even to regulate a laboratory, it's very hard to know what's going on in a lab. People have made illicit drugs in college chemistry labs while regular experiments are going on. I mean, you know, most things are white powders. Ah, that's a problem. Yeah, you know how much of a police state you want us to be, and where you've got what hundreds of thousands of what FBI agents, my FBI buddies will whack me on the head, going out looking for these things. We don't do that.
 
 [00:32:34] Art Bell:  
@@ -995,7 +994,6 @@ All right, good. Hold it right there. We'll be right back.
 [00:47:36] Art Bell:  
 A bit
 
-[00:47:36] Art Bell:  
 More of a commercial load right now. You're listening to CBC. You hear this music on my show almost every night. It's the awesome music of my favorite group, Cusco, on Higher Octave. Are there tests in biochemistry that will confirm and identify the individual that the AIDS virus was contracted from. In other words, it is genetically specific. Please ask Ken, as a forensic scientist, if someone were to use their AIDS virus as a murder weapon. In other words, transmit it with the intent to kill. Are there any statutes presently on the books that would allow for the individual to be actually charged with and convicted of murder?
 
 [00:48:23] Ken Goddard:  
@@ -1236,7 +1234,6 @@ I just I'm watching Species, the climax Species here. Oh. You know?
 [01:09:18] Art Bell:  
 I haven't
 
-[01:09:18] Art Bell:  
 Seen it yet. I'm dying to see
 
 [01:09:19] Art Bell:  

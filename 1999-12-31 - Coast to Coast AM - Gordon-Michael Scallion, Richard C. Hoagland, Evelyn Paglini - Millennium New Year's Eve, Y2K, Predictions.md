@@ -1043,7 +1043,6 @@ Happy New Year to you both.
 [02:10:33] Caller 1 (Donna):  
 Thank you.
 
-[02:10:33] Caller 1 (Donna):  
 It's a it's a real pleasure and privilege to get through. And my questions are about the visions in the future. by the way, I'm from San Diego.
 
 [02:10:47] Art Bell:  
@@ -2242,7 +2241,6 @@ Well, now that is dated copy. Just a few more days until Y2K. Well, actually, ou
 [03:37:07] Caller 16 (Anthony):  
 Hi, hi.
 
-[03:37:07] Caller 16 (Anthony):  
 This is Anthony in Spokane.
 
 [03:37:09] Art Bell:  
@@ -3674,7 +3672,6 @@ That
 [04:37:15] Caller 33:  
 I had a dream last night. Really?
 
-[04:37:15] Caller 33:  
 That that you were in a hospital
 
 [04:37:16] Caller 33:  
@@ -3934,7 +3931,6 @@ You mean Gordon?
 [04:42:56] Caller 35:  
 No,
 
-[04:42:56] Caller 35:  
 You remember Danyan? Last time he was on, he
 
 [04:42:58] Caller 35:  
@@ -4503,7 +4499,6 @@ Line and everything. I know they do that. All right. Thank you very much for the
 [05:05:05] Art Bell:  
 Now
 
-[05:05:05] Art Bell:  
 I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw fifty-four degrees below zero in Anchorage, and I saw seventy below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
 
 [05:05:48] Caller 42:  

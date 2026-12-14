@@ -758,7 +758,6 @@ Well, I would like to hear more. Yes, absolutely. And he could that address coul
 [01:03:28] Art Bell:  
 Absolutely.
 
-[01:03:28] Art Bell:  
 All right, Bud.
 
 [01:03:29] Budd Hopkins:  

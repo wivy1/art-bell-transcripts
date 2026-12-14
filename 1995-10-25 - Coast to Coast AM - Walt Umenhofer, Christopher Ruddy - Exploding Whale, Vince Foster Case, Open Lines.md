@@ -1568,7 +1568,6 @@ Hello.
 [02:05:57] Art Bell:  
 I
 
-[02:05:57] Art Bell:  
 Can barely hear you, dear. You're going to have to get into the phone and shout at us.
 
 [02:06:00] Caller 17:  

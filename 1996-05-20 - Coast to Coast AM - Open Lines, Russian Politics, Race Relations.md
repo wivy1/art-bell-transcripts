@@ -510,7 +510,6 @@ Yeah, anything's possible. I I appreciate the call, sir. Linda Moulton Howe call
 [00:51:18] Caller 11 (Dave):  
 Hi.
 
-[00:51:18] Caller 11 (Dave):  
 Hi, this is Monterey Dave, the Economist.
 
 [00:51:20] Art Bell:  
@@ -2334,7 +2333,6 @@ No, it can't be that
 [02:17:18] Caller 35 (Leonard):  
 Way.
 
-[02:17:18] Caller 35 (Leonard):  
 Well, it can't be that way. I mean, because it takes all kinds to make this world what it is. I mean, if you look at World War II and what happened with the Allied effort, I mean, there were people down in Solomon Islands, in down in Australia, the Aborigines. I mean, you had people all over. I mean, and doing different things to try and make this place livable for all people, not just one people.
 
 [02:17:54] Caller 36 (Rick):  
@@ -2406,7 +2404,6 @@ Yes, Joe. Yes.
 [02:23:17] Caller 37 (Joe):  
 Yes.
 
-[02:23:17] Caller 37 (Joe):  
 I hope that wasn't a wasted two hours. Somebody got something out of that two hours of debate.
 
 [02:23:27] Art Bell:  
@@ -2487,7 +2484,6 @@ Just didn't think it was out there,
 [02:26:44] Caller 39 (Adrian):  
 Huh?
 
-[02:26:44] Caller 39 (Adrian):  
 Well, a young lady from Kansas or Missouri somewhere. She said.
 
 [02:26:48] Art Bell:  
@@ -2718,7 +2714,6 @@ Hello.
 [02:36:44] Caller 44:  
 Yes.
 
-[02:36:44] Caller 44:  
 Yes.
 
 [02:36:46] Art Bell:  

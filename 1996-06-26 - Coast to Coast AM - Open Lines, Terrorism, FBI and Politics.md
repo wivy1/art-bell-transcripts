@@ -759,7 +759,6 @@ Out of this man for like the last four years.
 [01:00:07] Art Bell:  
 I know.
 
-[01:00:07] Art Bell:  
 What do you figure he's up to?
 
 [01:00:09] Caller 12 (Mark):  

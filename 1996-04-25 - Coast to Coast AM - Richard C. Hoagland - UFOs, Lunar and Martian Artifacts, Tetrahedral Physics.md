@@ -717,7 +717,6 @@ Charles.
 [00:59:31] Art Bell:  
 Charles.
 
-[00:59:31] Art Bell:  
 And you're in Memphis?
 
 [00:59:32] Caller 2 (Charles):  
@@ -2111,7 +2110,6 @@ Yeah, that's exactly right. East of the Rockies, you're on the air with Richard 
 [02:22:55] Caller 5:  
 Hello.
 
-[02:22:55] Caller 5:  
 Yes, hello.
 
 [02:22:58] Art Bell:  

@@ -394,7 +394,6 @@ Okay, Joe, extinguish your radio totally.
 [00:36:48] Caller 8 (Joe):  
 Got
 
-[00:36:48] Caller 8 (Joe):  
 It out.
 
 [00:36:49] Art Bell:  
@@ -412,7 +411,6 @@ That's ' cause one
 [00:36:54] Caller 8 (Joe):  
 Is
 
-[00:36:54] Caller 8 (Joe):  
 The pilot.
 
 [00:36:55] Art Bell:  

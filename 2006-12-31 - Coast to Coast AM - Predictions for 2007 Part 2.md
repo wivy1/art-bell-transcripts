@@ -1914,7 +1914,6 @@ Yes, they would.
 [02:09:33] Art Bell:  
 But it might work.
 
-[02:09:33] Art Bell:  
 I
 
 [02:09:37] Art Bell:  

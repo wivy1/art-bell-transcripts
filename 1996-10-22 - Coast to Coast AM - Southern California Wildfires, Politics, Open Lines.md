@@ -558,7 +558,6 @@ Okay. The title for Frontline was " Why Do Americans
 [00:29:59] Caller 7 (Ken):  
 Hate
 
-[00:29:59] Caller 7 (Ken):  
 The press.
 
 [00:30:01] Art Bell:  
@@ -2616,7 +2615,6 @@ I'm not exactly sure what you're talking about. The Turkish government. I know t
 [01:47:19] Caller 34:  
 No, I'm
 
-[01:47:19] Caller 34:  
 Talking about the Noah's Ark up in Ararat.
 
 [01:47:21] Art Bell:  

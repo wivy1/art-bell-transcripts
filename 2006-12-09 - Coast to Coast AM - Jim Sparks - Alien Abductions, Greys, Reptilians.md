@@ -394,7 +394,6 @@ Jim, you you thought you were having dreams. You thought at this point you thoug
 [00:44:55] Jim Sparks:  
 Just
 
-[00:44:55] Jim Sparks:  
 Dreams, and didn't think much more of it, except that I kept having the same one over and over again, which was not normal for me. Yeah, this is odd.
 
 [00:45:03] Art Bell:  
@@ -760,7 +759,6 @@ Yeah, that's a good way to put it. And as as it, and I don't claim to be an expe
 [01:40:52] Jim Sparks:  
 It's
 
-[01:40:52] Jim Sparks:  
 It's disciplined in this respect. What I believe I'm learning about the the the the ability to communicate via non-verbally, telepathically, is that in our minds, for example, one that's not practicing it would wanna I'd want to hear your thoughts in my head, so to speak, and what I what I've learned is that you take these your your words or your thoughts and you put them into symbols. And I think the brainwaves are are scattered all over in your brain, but it forces them into a symbol. So now you can pick up a strong reading, so to speak. And it's almost like to simplify it would be like Morse code. One who is is is new at learning Morse code would hear dots and dashes, and then we learn how to convert dot dot dash dash whatever into a word. One who is learned at the art would doesn't hear that anymore. They hear sentences, words, and paragraphs. Right.
 
 [01:41:59] Art Bell:  
@@ -784,7 +782,6 @@ And
 [01:43:47] Art Bell:  
 All right, all
 
-[01:43:47] Art Bell:  
 Right, Jim. Look, you're Jim Sparks. You're a real estate guy, a developer, made condos, put together condos, that kind of thing. Why you? Why not? I mean, you're just an average citizen. Why pick on you? Why abduct you? Why not government official, for example?
 
 [01:44:07] Jim Sparks:  
@@ -865,7 +862,6 @@ I went and this was during a period when I was just dead set. The next time they
 [01:58:08] Jim Sparks:  
 And
 
-[01:58:08] Jim Sparks:  
 I'm going to kill you. And I cocked the trigger, and I pointed the gun, and my hand was shaking, and I couldn't do it. And telepathically, he didn't even turn around. His back was towards me. He said, " We know you're not a killer.
 
 [01:58:26] Art Bell:  
@@ -883,7 +879,6 @@ Yeah, that's what's going to lead to that.
 [01:58:36] Art Bell:  
 All
 
-[01:58:36] Art Bell:  
 Right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it. Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment. Jim Sparks, welcome back to the program, Jim. If I need another hour from you, can you give it to me?
 
 [02:00:11] Jim Sparks:  
@@ -1029,13 +1024,11 @@ Is it what is this man now doing? Have you had interaction with this man aside?
 [02:25:02] Jim Sparks:  
 Oh yeah,
 
-[02:25:02] Jim Sparks:  
 He's become a very close friend. He lives in
 
 [02:25:05] Jim Sparks:  
 Florida
 
-[02:25:05] Jim Sparks:  
 Now.
 
 [02:25:06] Art Bell:  
@@ -1149,7 +1142,6 @@ Yeah. I
 [02:37:12] Jim Sparks:  
 I
 
-[02:37:12] Jim Sparks:  
 Hope it is.
 
 [02:37:13] Art Bell:  
@@ -1520,7 +1512,6 @@ Okay, we'll hold that for another show. Stop there. DNA. Have they tampered with
 [03:15:51] Jim Sparks:  
 Yes, from
 
-[03:15:51] Jim Sparks:  
 Day one. Yes.
 
 [03:15:53] Art Bell:  

@@ -1947,7 +1947,6 @@ This is Liza again from Florida.
 [02:41:14] Art Bell:  
 Okay,
 
-[02:41:14] Art Bell:  
 Liza.
 
 [02:41:15] Caller 10 (Liza):  

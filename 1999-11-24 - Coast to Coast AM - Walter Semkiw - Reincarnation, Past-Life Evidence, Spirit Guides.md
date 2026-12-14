@@ -558,7 +558,6 @@ Oh, that's a little hard to believe.
 [00:41:14] Caller 6 (Joe):  
 No,
 
-[00:41:14] Caller 6 (Joe):  
 I'm not kidding you. I'll promise you. I'll pay part of your bill. Forty nine dollars a
 
 [00:41:17] Art Bell:  
@@ -1640,7 +1639,6 @@ Okay, I have a liberal arts degree and a theater degree from a community college
 [02:21:26] Art Bell:  
 Oh
 
-[02:21:26] Art Bell:  
 My.
 
 [02:21:27] Caller 8 (Robert):  

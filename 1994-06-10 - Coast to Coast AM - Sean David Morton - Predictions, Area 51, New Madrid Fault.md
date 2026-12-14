@@ -2574,7 +2574,6 @@ Certainly possible.
 [03:10:30] Caller 26 (Andy):  
 Yeah.
 
-[03:10:30] Caller 26 (Andy):  
 So my question to you is that somebody's mentioned the Illuminati.
 
 [03:10:34] Sean David Morton:  

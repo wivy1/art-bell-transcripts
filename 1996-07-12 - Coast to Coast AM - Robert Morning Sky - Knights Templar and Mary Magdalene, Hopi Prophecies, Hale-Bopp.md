@@ -1735,7 +1735,6 @@ New number for some listeners who have known about it in the past. Our new numbe
 [02:30:26] Art Bell:  
 Okay.
 
-[02:30:26] Art Bell:  
 Is that is that staff during the day or what? It is
 
 [02:30:29] Robert Morning Sky:  

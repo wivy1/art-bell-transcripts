@@ -1996,7 +1996,6 @@ This is Devin in Maui.
 [01:59:13] Art Bell:  
 Maui, Hawaii.
 
-[01:59:13] Art Bell:  
 Devin in Hawaii. Yes.
 
 [01:59:16] Caller 1 (Devin):  

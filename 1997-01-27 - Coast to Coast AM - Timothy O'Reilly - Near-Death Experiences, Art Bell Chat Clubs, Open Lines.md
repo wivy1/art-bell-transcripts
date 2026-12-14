@@ -1834,7 +1834,6 @@ Ah.
 [02:34:18] Caller 23 (Judy):  
 She's only
 
-[02:34:18] Caller 23 (Judy):  
 Four months old. Did he say what book that came out of? And.
 
 [02:34:23] Art Bell:  

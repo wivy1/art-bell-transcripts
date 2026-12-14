@@ -1353,7 +1353,6 @@ Art Bell.
 [02:36:45] Art Bell:  
 Yes, morning,
 
-[02:36:45] Art Bell:  
 Good man? I'm just just fine.
 
 [02:36:47] Caller 12 (Dennis):  
@@ -1610,7 +1609,6 @@ And doesn't mean it's real,
 [02:43:37] Caller 15 (Jess):  
 But
 
-[02:43:37] Caller 15 (Jess):  
 No. But but if if everybody could hear it, like we've probably heard it, they they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in
 
 [02:43:57] Caller 15 (Jess):  

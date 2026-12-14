@@ -2355,7 +2355,6 @@ Okay.
 [01:59:13] Art Bell:  
 And
 
-[01:59:13] Art Bell:  
 They are performing some tests now to try and prove exactly that, and that's where we are.
 
 [01:59:20] Caller 34 (Tracy):  
@@ -2847,7 +2846,6 @@ Well, sir, my my life is not dependent on whether or not you let me off the hook
 [02:22:02] Art Bell:  
 Going to
 
-[02:22:02] Art Bell:  
 Do what my conscience dictates, as I'm sure you are.
 
 [02:22:06] Caller 41 (Jack):  

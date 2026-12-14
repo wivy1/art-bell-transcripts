@@ -659,7 +659,6 @@ This
 [01:14:41] Richard C. Hoagland:  
 Stuff?
 
-[01:14:41] Richard C. Hoagland:  
 Well, we have to complete the story of what we presented
 
 [01:14:43] Ken Johnston:  

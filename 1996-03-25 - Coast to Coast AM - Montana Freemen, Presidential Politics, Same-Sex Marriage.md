@@ -1020,7 +1020,6 @@ All right. Well, we're going to end it right here. think we'll end it right ther
 [01:25:54] Caller 17 (Anson):  
 Hi.
 
-[01:25:54] Caller 17 (Anson):  
 Art, this is Anson from Missoula. I'm so liberal. I'm going to scare everybody tonight. Put me on with that redneck you just had on there a second ago.
 
 [01:26:03] Art Bell:  
@@ -1778,7 +1777,6 @@ Where are you calling from, sir?
 [02:00:36] Caller 22 (Rafael):  
 From
 
-[02:00:36] Caller 22 (Rafael):  
 Bakersfield. My name is Rafael.
 
 [02:00:37] Art Bell:  

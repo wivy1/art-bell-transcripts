@@ -97,7 +97,6 @@ I'd be glad to give you the evolution of my opinion. My opinion originally was t
 [00:31:14] Art Bell:  
 Hello,
 
-[00:31:14] Art Bell:  
 John. John is going once.
 
 [00:31:16] Caller 4 (John):  
@@ -148,7 +147,6 @@ By the length of football fields. okay, and about a little over football field a
 [00:35:36] Caller 5 (Mike):  
 You
 
-[00:35:36] Caller 5 (Mike):  
 Know, or herons. They were a medium brown, long beaks, and they were they were like eating, you know, insects or frogs or something in in the marsh. And they had to have stood at the shoulders at the back, at least six foot tall.
 
 [00:36:00] Art Bell:  
@@ -676,7 +674,6 @@ Well, they did find him in a hole.
 [01:59:44] Bernard Haisch:  
 Good
 
-[01:59:44] Bernard Haisch:  
 Point. Very good point.
 
 [01:59:46] Art Bell:  
@@ -906,7 +903,6 @@ Wait a minute. I'm not even sure about the first one. Slow down. Does God have a
 [02:24:39] Caller 11 (Ben):  
 Yes.
 
-[02:24:39] Caller 11 (Ben):  
 If so, would it make a difference in our existence?
 
 [02:24:44] Art Bell:  

@@ -53,7 +53,6 @@ Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
 [00:07:53] Larry Dossey:  
 No, I did
 
-[00:07:53] Larry Dossey:  
 Not.
 
 [00:07:53] Art Bell:  
@@ -134,7 +133,6 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 [00:21:22] Art Bell:  
 It
 
-[00:21:22] Art Bell:  
 Certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, " Don't ask me about that."
 
 [00:22:20] Larry Dossey:  
@@ -395,7 +393,6 @@ And you know as well as I that the majority of spouses who are left have some so
 [00:47:06] Art Bell:  
 Oh
 
-[00:47:06] Art Bell:  
 Yes.
 
 [00:47:07] Larry Dossey:  
@@ -778,7 +775,6 @@ It really interesting facts from Salt Lake City, dear Art. I had an experience t
 [01:21:33] Larry Dossey:  
 Well,
 
-[01:21:33] Larry Dossey:  
 I take it very seriously. I think that there's a huge spectrum of how non-linear time manifests art, and I think this is a classic example of that. What we have are overlapping events, to the extent that past and present and future just really lose their meaning. I think that the best proof or evidence that this sort of thing can't happen is to have exactly the sort of experience that this person described. This is not rational, and I think that there's no way that you will ever be able to convince somebody who believes in linear time that there's anything to this sort of experience. But for the individual who experiences it, that erases the indecision about it.
 
 [01:22:19] Art Bell:  
@@ -895,7 +891,6 @@ Good. Where are?
 [01:31:12] Caller 3:  
 I'm pleasure
 
-[01:31:12] Caller 3:  
 To listen to you. It's a very stimulating conversation.
 
 [01:31:15] Art Bell:  
@@ -1218,7 +1213,6 @@ My family, even though they tried to, I went to a Catholic school and the nuns t
 [01:56:53] Art Bell:  
 Well,
 
-[01:56:53] Art Bell:  
 You're ranging off topic a little bit here, but I know
 
 [01:56:55] Caller 8:  
@@ -1233,7 +1227,6 @@ I just you know there's so much I've always wanted to say to you.
 [01:57:00] Art Bell:  
 Well,
 
-[01:57:00] Art Bell:  
 Right then, I've got something I'll say back that's also off topic, and that is, I got a fax earlier tonight from a very good source that suggested, in fact, with regard to the contrails, that whatever it is, it appears to be highly corrosive. And what corrosive problems have we had in the air lately? And I'll leave it at that. All right. Thank you very much for the call, Doctor. Let me ask you: We're at the top of the hour. I have one more hour of show, and I always ask guests, depending on their day coming up later, whether they want to stay for the last hour. It can stay, or whether they've got an early get up.
 
 [01:57:39] Larry Dossey:  
@@ -1242,7 +1235,6 @@ Well, it's an early get up for me.
 [01:57:41] Art Bell:  
 All right.
 
-[01:57:41] Art Bell:  
 Okay. Well, it has been really a pleasure having you on the program.
 
 [01:57:45] Larry Dossey:  
@@ -1334,7 +1326,6 @@ Yes.
 [02:04:37] Caller 10 (Mad Max):  
 Yes.
 
-[02:04:37] Caller 10 (Mad Max):  
 This is Mad Max from KSBK again.
 
 [02:04:41] Art Bell:  
@@ -1750,7 +1741,6 @@ This is Richard.
 [02:23:39] Art Bell:  
 Richard,
 
-[02:23:39] Art Bell:  
 Hello. Keep that radio off.
 
 [02:23:41] Caller 18 (Richard):  
@@ -2234,7 +2224,6 @@ Well, it would be repeating what you and I are saying six seconds later, and it 
 [02:39:22] Caller 25 (Larry):  
 No
 
-[02:39:22] Caller 25 (Larry):  
 Feedback loops or anything like that.
 
 [02:39:24] Art Bell:  

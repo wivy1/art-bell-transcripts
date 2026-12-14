@@ -271,7 +271,6 @@ Yeah, in my ear.
 [00:26:50] Art Bell:  
 Yeah.
 
-[00:26:50] Art Bell:  
 And even after an attempt to remove it, of course, I spoke to the doctor who did the work. Right. It moved, and oh, god. So you know.
 
 [00:26:58] Whitley Strieber:  
@@ -1430,7 +1429,6 @@ I had several people ask about photographs of you, and you're right, there aren'
 [01:46:06] Evelyn Paglini:  
 No.
 
-[01:46:06] Evelyn Paglini:  
 Now there can be because, like I said, I shut down that aspect. Sometime we'll talk about the Illuminati.
 
 [01:46:15] Art Bell:  

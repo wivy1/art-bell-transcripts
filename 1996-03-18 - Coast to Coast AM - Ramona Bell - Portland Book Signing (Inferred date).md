@@ -34,7 +34,6 @@ And that is how long people waited six hours. Really,
 [00:03:10] Ramona Bell:  
 Really.
 
-[00:03:10] Ramona Bell:  
 I went outside, took pictures of the crowd out there, and waved a little bit, and walked back in the doors. And as I was coming back down the stairs, I started to encounter people who recognized who I was, and it's kind of hard to believe because I look a little bit different than I did in the picture in the book, but people still recognize me. So I started autographing books, and I noticed that more people were starting to crowd around me to get their books autographed. So security kindly came up and asked everybody to be patient and wait. They would get inside to get their autographs in there and escorted me back in next to Art, and when we when I got back, all of a sudden I started noticing things accumulating on the table, little pile of mints. Picture Barbra Streisand was there before I left the table, but then all of a sudden we started acquiring little things. People brought in little pins for Art to wear, beautiful, beautiful little pins, little kitty pins made out of glass. A lady and her son brought in a genuine handmade sculpted Oregon raindrop,
 
 [00:04:17] Art Bell:  

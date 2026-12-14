@@ -380,7 +380,6 @@ Trainees are not allowed to graduate until they can get it right every single ti
 [00:45:31] Edward A. Dames:  
 Right?
 
-[00:45:31] Edward A. Dames:  
 Scrap electronic parts or something like that.
 
 As project manager, I had many scientists working for me, university professors and industrialists, and they would be making things that I needed on the battlefield in space or somewhere else. And I'd bring pieces of those back to my office. All of us who were in positions similar to I had things like this, gugas and doodads, on our office. Sometimes we'd even bring them home, unless they were radioactive. And many times these projects failed. If a corporation, say the Alcoa Corporation, had a classified contract with the government to build something, to make some new sheet metal, and that didn't work out right because it was penetrated by a tungsten bullet or something like that, then this metal became scrap. I felt that that's what you were dealing with. Another case, something that's interesting to point out: the Russians, the former Soviets, their metallurgy was sometimes far superior to metallurgy,

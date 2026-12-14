@@ -2369,7 +2369,6 @@ Oh no, no, no! Well, I don't know that he ever said he would actually send them 
 [02:19:19] Caller 42 (Malia):  
 Oh,
 
-[02:19:19] Caller 42 (Malia):  
 I was, I was under that impression.
 
 [02:19:21] Art Bell:  

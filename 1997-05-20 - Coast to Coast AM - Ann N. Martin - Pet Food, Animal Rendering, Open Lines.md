@@ -1733,7 +1733,6 @@ My wife's pregnant right now, and I understand that. You know.
 [01:53:51] Art Bell:  
 All right.
 
-[01:53:51] Art Bell:  
 So what? So so so, sir. What, sir, sir? What would you do?
 
 [01:53:55] Caller 15:  

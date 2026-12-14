@@ -1957,7 +1957,6 @@ All right. First time caller line. You're on the air with Wayne Green. Hi.
 [01:49:09] Caller 3:  
 Hi,
 
-[01:49:09] Caller 3:  
 Art. I
 
 [01:49:10] Caller 3:  

@@ -775,7 +775,6 @@ I need you. I need to hang. I need you.
 [01:08:51] Art Bell:  
 I need to hang. I need you. I need to hang.
 
-[01:08:51] Art Bell:  
 You know what I think it says? What's that? I need you. You need to hang me.
 
 [01:08:58] Jimmy Chunga:  

@@ -2035,7 +2035,6 @@ How you doing?
 [02:00:14] Art Bell:  
 First time caller.
 
-[02:00:14] Art Bell:  
 Yes, sir.
 
 [02:00:16] Caller 13 (David):  
@@ -3181,7 +3180,6 @@ All right, my friend, I I appreciate the support. Thank you very much. First tim
 [02:39:55] Caller 38 (John):  
 Hey Art. Hey.
 
-[02:39:55] Caller 38 (John):  
 John in Colorado.
 
 [02:39:56] Art Bell:  

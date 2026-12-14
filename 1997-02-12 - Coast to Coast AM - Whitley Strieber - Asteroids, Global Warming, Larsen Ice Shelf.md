@@ -238,7 +238,6 @@ Whitley, we had something a planet killer, a killer asteroid, something a mile i
 [00:18:24] Whitley Strieber:  
 Oh,
 
-[00:18:24] Whitley Strieber:  
 We don't.
 
 [00:18:25] Art Bell:  
@@ -337,7 +336,6 @@ Yeah, I might try to do some things in Las Vegas that I would not never otherwis
 [00:28:54] Whitley Strieber:  
 Well,
 
-[00:28:54] Whitley Strieber:  
 I mean, I might I might take some some some some pretty heavy odds. Why not?
 
 [00:29:00] Art Bell:  
@@ -683,7 +681,6 @@ No, we actually we've done pretty well, Whitley. But take we have
 [01:11:14] Whitley Strieber:  
 Yeah, yeah,
 
-[01:11:14] Whitley Strieber:  
 But not well enough because there's just too many of them.
 
 [01:11:17] Art Bell:  
@@ -1133,7 +1130,6 @@ He's got a very great deal to say about the environment, and if you listen close
 [01:47:13] Caller 5:  
 Okay,
 
-[01:47:13] Caller 5:  
 And now to Whitley, is is it possible that I know you you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
 
 [01:47:31] Whitley Strieber:  

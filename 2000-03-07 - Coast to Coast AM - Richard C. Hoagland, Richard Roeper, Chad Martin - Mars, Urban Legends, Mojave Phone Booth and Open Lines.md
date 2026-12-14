@@ -3113,7 +3113,6 @@ Go to his website. He's got all the photographs up there, and you can get the te
 [02:59:52] Caller 15:  
 Okay,
 
-[02:59:52] Caller 15:  
 I think I'll check this out. Sounds interesting.
 
 [02:59:56] Art Bell:  
@@ -3463,7 +3462,6 @@ Yeah. Yeah. If you got it, you ought to check it out because man, that that is f
 [03:06:46] Art Bell:  
 You're sure?
 
-[03:06:46] Art Bell:  
 You're certain this is not another urban legend?
 
 [03:06:49] Caller 18 (Adam):  

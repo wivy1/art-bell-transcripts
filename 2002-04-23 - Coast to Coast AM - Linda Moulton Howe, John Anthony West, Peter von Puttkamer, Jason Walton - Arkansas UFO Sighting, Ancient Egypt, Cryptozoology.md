@@ -2197,7 +2197,6 @@ All right. Look, we're going to go and take some phone calls now, and let's see 
 [03:14:03] Caller 14:  
 Hello.
 
-[03:14:03] Caller 14:  
 Hi, Art.
 
 [03:14:04] Caller 14:  

@@ -173,7 +173,6 @@ Yeah, that is west of the Rockies.
 [00:33:59] Art Bell:  
 It is, yes.
 
-[00:33:59] Art Bell:  
 And your telephone is still no better than it was two years ago.
 
 [00:34:04] Caller 3:  
@@ -1505,7 +1504,6 @@ No, no, no! Who can? Who? How did this happen? The Space Needle is the symbol of
 [01:55:20] Caller 22 (Joseph):  
 Hello.
 
-[01:55:20] Caller 22 (Joseph):  
 Yeah, I'm calling Heartbell.
 
 [01:55:22] Art Bell:  
@@ -2149,7 +2147,6 @@ Well, I really appreciate your comments. Thank you. I am past the point of letti
 [02:22:54] Art Bell:  
 Ha ha!
 
-[02:22:54] Art Bell:  
 They're coming to take me away. Ha ha! Remember that one? Got to be old enough for that one too. Wild card line, you're on the air.
 
 [02:23:09] Caller 32:  

@@ -292,7 +292,6 @@ We could balance the budget in 20 minutes if we, if you, if you just pass the la
 [00:23:00] Willie Nelson:  
 Yeah.
 
-[00:23:00] Willie Nelson:  
 Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are are bad for the for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
 
 [00:24:23] Art Bell:  
@@ -1938,7 +1937,6 @@ Well, personally, I feel like that if everybody gets out and votes against the p
 [01:38:44] Willie Nelson:  
 Yeah.
 
-[01:38:44] Willie Nelson:  
 To me, that's the the way to do it. Once it gets to the point where you feel like you have to arm yourself and and fight, then it's too late anyway. Because look at China. Look, you can't beat a tank. I don't care how mad you are or how big your shotgun is. You can't outshoot that tank.
 
 [01:39:06] Art Bell:  

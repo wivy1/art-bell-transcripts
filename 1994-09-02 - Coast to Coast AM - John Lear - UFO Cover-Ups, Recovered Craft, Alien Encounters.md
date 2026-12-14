@@ -2919,7 +2919,6 @@ You, you transported or were about to transport some material to Iran.
 [02:59:39] John Lear:  
 Yes.
 
-[02:59:39] John Lear:  
 Arms and ammunition from Israel to Iran,
 
 [02:59:41] Art Bell:  

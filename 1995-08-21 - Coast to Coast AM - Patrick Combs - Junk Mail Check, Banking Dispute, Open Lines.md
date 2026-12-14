@@ -2422,7 +2422,6 @@ Okay, turn your radio off.
 [02:39:49] Caller 27:  
 I
 
-[02:39:49] Caller 27:  
 Got it off.
 
 [02:39:49] Art Bell:  

@@ -675,7 +675,6 @@ Hi, Art. Sorry about bailing out on you. I had.
 [01:26:09] Art Bell:  
 That's right. You're back.
 
-[01:26:09] Art Bell:  
 So go ahead.
 
 [01:26:11] Caller 6 (Mel):  

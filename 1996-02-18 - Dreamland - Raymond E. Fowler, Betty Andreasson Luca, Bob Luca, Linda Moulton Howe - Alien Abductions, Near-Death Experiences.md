@@ -627,7 +627,6 @@ Thank you. Okay, take care.
 [01:14:16] Betty Andreasson Luca:  
 Okay,
 
-[01:14:16] Betty Andreasson Luca:  
 You too. God bless you. And
 
 [01:14:18] Art Bell:  
@@ -756,7 +755,6 @@ Those people are in the same situation that I and others who try to do our work 
 [01:29:49] Art Bell:  
 Right,
 
-[01:29:49] Art Bell:  
 Linda. We got we got a pause right there. It's a good place to hold it. Linda Moulton Howe is our guest. Back in a moment. still thinking about parakeet legs. That one bothered me.
 
 [01:30:04] Linda Moulton Howe:  
@@ -803,7 +801,6 @@ Mm-hmm.
 [01:36:35] Unknown Speaker 6:  
 And
 
-[01:36:35] Unknown Speaker 6:  
 The saucer hovers.
 
 [01:36:36] Linda Moulton Howe:  

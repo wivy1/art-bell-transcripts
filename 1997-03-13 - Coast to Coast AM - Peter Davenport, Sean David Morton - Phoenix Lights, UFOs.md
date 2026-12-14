@@ -67,7 +67,6 @@ Well, a lot of people, I guess, enjoyed it. I hope they enjoyed it because I got
 [00:17:42] Peter Davenport:  
 Yeah.
 
-[00:17:42] Peter Davenport:  
 One thing I might add, if we have just a second more.
 
 [00:17:44] Art Bell:  
@@ -199,7 +198,6 @@ Absolutely. And as a matter of fact, the the evidence of proof in this particula
 [00:31:04] Art Bell:  
 You do?
 
-[00:31:04] Art Bell:  
 Oh
 
 [00:31:05] Sean David Morton:  

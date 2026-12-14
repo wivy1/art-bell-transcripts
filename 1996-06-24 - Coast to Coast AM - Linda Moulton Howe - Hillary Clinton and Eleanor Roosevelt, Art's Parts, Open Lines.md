@@ -592,7 +592,6 @@ Yeah, that's where you where you have metals that you can essentially keep on st
 [00:50:39] Linda Moulton Howe:  
 Okay,
 
-[00:50:39] Linda Moulton Howe:  
 Now is there a plastic, a superplastic manufacturer I could go to?
 
 [00:50:45] James Payne:  

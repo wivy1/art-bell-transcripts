@@ -308,7 +308,6 @@ Last thing, sir.
 [00:33:15] Art Bell:  
 Yes.
 
-[00:33:15] Art Bell:  
 Here it comes. Here it comes. Yes.
 
 [00:33:17] Caller 4:  
@@ -1066,7 +1065,6 @@ Soon, I know.
 [01:13:06] Art Bell:  
 Soon.
 
-[01:13:06] Art Bell:  
 Yeah, boy, getting close. I'll tell you, Washington D.C. Come Monday.
 
 [01:13:11] Caller 16:  
@@ -1585,7 +1583,6 @@ Liberator. Not not a B-52. I as I said at the time, I didn't think it could poss
 [01:39:44] Caller 23 (Bob):  
 And it wasn't.
 
-[01:39:44] Caller 23 (Bob):  
 Right. I was listening, and I never heard if anybody called in and and explained it or not.
 
 [01:39:50] Art Bell:  
@@ -1615,7 +1612,6 @@ Hey, Art. This is Jake in Columbia, Missouri.
 [01:40:32] Art Bell:  
 Hi, Jake.
 
-[01:40:32] Art Bell:  
 I'm fine.
 
 [01:40:33] Caller 24 (Jake):  

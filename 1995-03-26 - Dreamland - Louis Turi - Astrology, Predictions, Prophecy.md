@@ -174,7 +174,6 @@ All right, let me ask you: How did you make the prediction about, about O. J. Si
 [00:13:21] Louis Turi:  
 O. J.
 
-[00:13:21] Louis Turi:  
 Simpson, I also said. Sudden enough, if this person heard the show, probably call you or call me back. Now -
 
 [00:13:28] Art Bell:  

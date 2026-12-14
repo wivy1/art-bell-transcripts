@@ -606,7 +606,6 @@ Hi, Shelley.
 [00:38:10] Caller 8 (Shelley):  
 Hi.
 
-[00:38:10] Caller 8 (Shelley):  
 I'm 15 years old. Okay, and so maybe people will think that I'm crazy for calling, but I want to. I just I don't understand this. This makes me so mad. How he could possibly justify this with Waco? There were nine floors of that building. I had friends in my school whose parents were killed in this bomb. Okay, you cannot justify this because in Waco they had 51 days to get out. My friend's father worked in the Social Security office. He had nothing to do with that. He had nothing to do with the ATF agents. How could you possibly compare the two? I mean, I'm sorry, sir, but it just it doesn't compare. In my opinion, it really doesn't because there are- there were innocent-
 
 [00:39:01] Art Bell:  

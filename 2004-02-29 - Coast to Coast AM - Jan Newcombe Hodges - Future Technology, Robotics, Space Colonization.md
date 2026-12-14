@@ -1023,7 +1023,6 @@ I've been presently working on these projects since '92.
 [01:03:15] Art Bell:  
 '92.
 
-[01:03:15] Art Bell:  
 If you really have gone this far with so many things, why do you think the government has not yet grabbed you and your stuff up?
 
 [01:03:27] Jan Newcombe Hodges:  
@@ -1799,7 +1798,6 @@ Okay.
 [01:42:29] Jan Newcombe Hodges:  
 Okay.
 
-[01:42:29] Jan Newcombe Hodges:  
 I know you can't think that. I can't even think that. But that is basically the speed between let's say an attosecond, which is almost there, a nanosecond, and a minute is like one hour, and all of the time that's ever been, that's how fast it is. Okay, imagine the things that are happening within the seconds.
 
 [01:42:54] Art Bell:  

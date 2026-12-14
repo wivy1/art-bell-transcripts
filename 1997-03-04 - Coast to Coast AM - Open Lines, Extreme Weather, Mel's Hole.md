@@ -3129,7 +3129,6 @@ I understand. I
 [02:22:52] Caller 47:  
 Understand.
 
-[02:22:52] Caller 47:  
 Actually, I'm employed at
 
 [02:22:54] Caller 47:  
@@ -3177,7 +3176,6 @@ Yes.
 [02:23:31] Caller 47:  
 Wow.
 
-[02:23:31] Caller 47:  
 I know. I'm pretty sure she's got that little, that special something.
 
 [02:23:36] Art Bell:  
@@ -5406,7 +5404,6 @@ Yes, I do.
 [03:30:05] Art Bell:  
 Do
 
-[03:30:05] Art Bell:  
 It.
 
 [03:30:05] Caller 75:  

@@ -2229,7 +2229,6 @@ Don't think so. I don't think thirty-four years, thirty or forty years ago, we h
 [02:29:48] Caller 33:  
 Hi.
 
-[02:29:48] Caller 33:  
 Good morning, Art.
 
 [02:29:50] Art Bell:  

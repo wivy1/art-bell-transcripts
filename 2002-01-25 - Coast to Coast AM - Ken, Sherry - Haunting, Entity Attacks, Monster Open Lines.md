@@ -3101,7 +3101,6 @@ Yes, how did like a you know a large circle of water about three foot, say like 
 [02:46:32] Art Bell:  
 You?
 
-[02:46:32] Art Bell:  
 No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
 
 [02:47:00] Caller 18 (Jenny):  

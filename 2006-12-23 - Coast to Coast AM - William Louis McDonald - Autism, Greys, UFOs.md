@@ -682,7 +682,6 @@ Bill, is there any indication at all that the government, though not publicly sa
 [01:52:51] William Louis McDonald:  
 Yes, yes.
 
-[01:52:51] William Louis McDonald:  
 The Department of Health and Human Services, autism is one of the number one things at the cabinet level. The problem again is budget. You can't pour the kind of money into autism that you'd like to when you're fighting a war on terrorism. And I don't want anybody to get the idea that I'm leaning, you know, toward liberal persuasion. If we don't keep sending our boys overseas, it's going to be our shopping malls where where the suicide bombers turn up. Because I have, you know, documentation of fatwas where they're planning on killing Americans. Because... And they want to do it in cities where American industry produces pornography, where American women get naked, where television is produced. They're not going to stop. They're not
 
 [01:53:48] Art Bell:  

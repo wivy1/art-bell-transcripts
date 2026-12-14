@@ -508,7 +508,6 @@ You bet. You know, we're, we're not going to hold these photos back. We want eve
 [00:43:25] Art Bell:  
 All right.
 
-[00:43:25] Art Bell:  
 What's your, what's your 800 number?
 
 [00:43:27] Randolph Winters:  

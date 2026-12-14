@@ -1441,7 +1441,6 @@ All right. Thank you very, very much. It just goes on and on. So many.
 [02:48:19] Raymond Moody:  
 It does.
 
-[02:48:19] Raymond Moody:  
 I mean, this is just endless sort of, and you know the the studies that have been done. Well, this was many years ago now, but the Gallup poll got interested in this, and they found that at that time, some enormous number of Americans. I think it was about eight million American adults had been through something like this, and this was about 1980, I believe. So you know, we're dealing here with an experience that is really remarkably common.
 
 [02:48:49] Art Bell:  

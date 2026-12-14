@@ -949,7 +949,6 @@ Yes.
 [01:36:45] Caller 16:  
 Yeah,
 
-[01:36:45] Caller 16:  
 It's Russell in Los Angeles.
 
 [01:36:47] Unknown Speaker 10:  

@@ -1645,7 +1645,6 @@ All right, that's that's fastly.
 [02:21:38] Ed Dames:  
 This technique is
 
-[02:21:38] Ed Dames:  
 Very accurate.
 
 [02:21:39] Art Bell:  
@@ -1702,7 +1701,6 @@ Oh. All right.
 [02:25:24] Ed Dames:  
 I'd be
 
-[02:25:24] Ed Dames:  
 Glad to take this three quarter of a mil.
 
 [02:25:26] Art Bell:  
@@ -2671,7 +2669,6 @@ Good morning, Major.
 [03:19:27] Ed Dames:  
 Good
 
-[03:19:27] Ed Dames:  
 Morning.
 
 [03:19:27] Caller 28:  
@@ -2686,7 +2683,6 @@ Yes. Ed.
 [03:20:14] Ed Dames:  
 I
 
-[03:20:14] Ed Dames:  
 Don't know. I just want to qualify one thing. Although there was a flechette fired from close range in the JFK assassination, there was also a high-powered round that came in from the outside. So I'm not discounting that. Marilyn Monroe, don't know. There's just too many things to look at, Art.
 
 [03:20:31] Art Bell:  
@@ -2737,7 +2733,6 @@ Technical remote viewing home study course.
 [03:22:55] Ed Dames:  
 Home
 
-[03:22:55] Ed Dames:  
 Training course.
 
 [03:22:56] Art Bell:  

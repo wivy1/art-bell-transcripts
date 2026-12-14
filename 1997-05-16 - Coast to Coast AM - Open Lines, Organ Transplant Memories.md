@@ -1601,7 +1601,6 @@ All right. I tried to get through to you back in April. I had a, you know, there
 [01:35:54] Art Bell:  
 All
 
-[01:35:54] Art Bell:  
 Right, my friend.
 
 [01:35:55] Caller 20 (John):  
@@ -1910,7 +1909,6 @@ I don't know. Hold on a minute. You're there. I'm not.
 [01:53:29] Caller 23 (Amos):  
 Pretty.
 
-[01:53:29] Caller 23 (Amos):  
 It's pretty. Pretty late.
 
 [01:53:32] Art Bell:  

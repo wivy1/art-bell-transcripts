@@ -3027,7 +3027,6 @@ Hi. I had a question and a comment.
 [02:08:55] Art Bell:  
 All right.
 
-[02:08:55] Art Bell:  
 Where Where are you?
 
 [02:08:56] Caller 17:  
@@ -3144,7 +3143,6 @@ Oh.
 [02:12:31] John Draper:  
 That
 
-[02:12:31] John Draper:  
 You can't get here.
 
 [02:12:32] Caller 19 (Van):  
@@ -3407,7 +3405,6 @@ Well, okay. There are several different versions of PGP. There are U.S. domestic
 [02:22:22] Art Bell:  
 Really?
 
-[02:22:22] Art Bell:  
 Uh-huh.
 
 [02:22:23] Caller 22 (Mark):  

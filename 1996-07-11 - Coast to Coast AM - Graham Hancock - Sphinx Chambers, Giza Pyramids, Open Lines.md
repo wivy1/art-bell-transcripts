@@ -1348,7 +1348,6 @@ It it is a tempting area of investigation, though, and I I thank you. And and I 
 [02:20:15] Caller 21 (Dick):  
 Hi.
 
-[02:20:15] Caller 21 (Dick):  
 Hi. Yeah, this is Dick from Andover, Minnesota.
 
 [02:20:18] Art Bell:  

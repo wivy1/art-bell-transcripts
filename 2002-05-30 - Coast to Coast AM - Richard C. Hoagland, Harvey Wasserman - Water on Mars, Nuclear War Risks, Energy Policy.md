@@ -121,7 +121,6 @@ But this is what the White House always does. Remember, we had presidents.
 [00:11:18] Art Bell:  
 No,
 
-[00:11:18] Art Bell:  
 I mean, I mean NASA.
 
 [00:11:20] Richard C. Hoagland:  
@@ -2507,7 +2506,6 @@ Yes, I'd love some. People can write me at Solar Business at `AOL.com`. S O L A 
 [02:37:53] Art Bell:  
 Oh, that's right.
 
-[02:37:53] Art Bell:  
 This this will do Solar Business at `AOL.com`.
 
 [02:37:57] Harvey Wasserman:  

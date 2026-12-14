@@ -961,7 +961,6 @@ I had called to say how much I enjoyed hearing Ramona on the radio last night.
 [01:15:03] Art Bell:  
 Oh
 
-[01:15:03] Art Bell:  
 Yes, well you know
 
 [01:15:05] Caller 2:  

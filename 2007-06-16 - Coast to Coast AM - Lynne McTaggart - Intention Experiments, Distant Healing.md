@@ -1156,7 +1156,6 @@ Well, there's some animals that have magnetite, I believe, in their brains, or a
 [01:56:28] Lynne McTaggart:  
 Absolutely.
 
-[01:56:28] Lynne McTaggart:  
 Will they find you know? But they find that with with all of us, you know, it may be we have a you know. Some people believe it has to do with our pineal gland, that gland that you know that that has to do with our wake-sleep cycle, and there seems to be definitely a a rhythm that we are involved with that isn't just circadian rhythms, but that all of our it's like the sun is our metronome, and the sun is working with all kinds of things. They find it just on a on a biological level. are there are when when there's a lot of geomagnetic activity, there's twice the number of heart attacks. You know, blood viscosity gets much much thicker. There's a lot more psychiatric admissions. There's a lot more epilepsy. You know, we're definitely biologically tied to the sun.
 
 [01:57:18] Art Bell:  

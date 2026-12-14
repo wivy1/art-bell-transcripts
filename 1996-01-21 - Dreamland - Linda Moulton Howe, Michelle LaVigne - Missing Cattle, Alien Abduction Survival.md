@@ -424,7 +424,6 @@ Who knows? You know, but the people who it's happening to, if they don't realize
 [00:28:21] Art Bell:  
 Sure.
 
-[00:28:21] Art Bell:  
 All right, Michelle. Oh.
 
 [00:28:22] Michelle LaVigne:  

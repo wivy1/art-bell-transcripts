@@ -2321,7 +2321,6 @@ Okay, turn your radio off, please. That's number one. Good, thank you. Bless you
 [02:22:37] Caller 28 (Paul):  
 Hello,
 
-[02:22:37] Caller 28 (Paul):  
 Hello.
 
 [02:22:39] Caller 28 (Paul):  

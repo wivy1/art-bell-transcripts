@@ -502,7 +502,6 @@ A video toaster? It's a it's a piece of equipment that allows you to manipulate 
 [00:44:26] Art Bell:  
 All right. All right.
 
-[00:44:26] Art Bell:  
 What about Phoenix? Phoenix is a good example of that. Sightings over Phoenix were seen by thousands, and they've got videotape as well. Where does that investigation stand?
 
 [00:44:39] Kevin Randle:  
@@ -1460,7 +1459,6 @@ Surely, there was a radio talk show I was listening to in 1979 on WLWL in Cincin
 [02:06:26] Caller 15:  
 Right?
 
-[02:06:26] Caller 15:  
 And a gentleman called in said in the early 1970s at a drive-in theater. I don't know if this was on a Friday or Saturday night, but there was approximately 200 people there, and this flying saucer just all of a sudden appeared out of nowhere and was flying all over the place like it'd go down a block and it'd fly back and then it go back down two blocks and fly back. But thirty minutes. Was you ever aware of this incident?
 
 [02:06:51] Kevin Randle:  

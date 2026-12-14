@@ -174,7 +174,6 @@ So it's real.
 [00:30:30] Caller 3:  
 Okay.
 
-[00:30:30] Caller 3:  
 Okay.
 
 [00:30:31] Caller 3:  

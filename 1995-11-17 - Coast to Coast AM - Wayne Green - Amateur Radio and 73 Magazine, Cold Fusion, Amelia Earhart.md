@@ -1625,7 +1625,6 @@ Oh, good morning, Wayne Green. Good morning, Art.
 [01:36:23] Caller 8 (Jake):  
 This
 
-[01:36:23] Caller 8 (Jake):  
 Jake from out here in Paso Robles, California, at KPRL.
 
 [01:36:26] Art Bell:  

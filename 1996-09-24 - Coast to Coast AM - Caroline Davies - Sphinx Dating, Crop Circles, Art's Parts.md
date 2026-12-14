@@ -1314,7 +1314,6 @@ And I was just calling to,
 [01:14:51] Caller 21 (Patrick):  
 You know,
 
-[01:14:51] Caller 21 (Patrick):  
 The tones that you played yesterday.
 
 [01:14:53] Art Bell:  

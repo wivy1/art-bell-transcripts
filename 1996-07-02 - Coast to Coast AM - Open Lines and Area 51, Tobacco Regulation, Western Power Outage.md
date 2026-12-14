@@ -571,7 +571,6 @@ I see. All right. I will try and get Mad Man Marcum back for you. I've been mean
 [00:53:29] Caller 10:  
 Hi.
 
-[00:53:29] Caller 10:  
 Oh, hi, Art. Let me turn off my radio.
 
 [00:53:31] Art Bell:  
@@ -2472,7 +2471,6 @@ It. That is interesting. Thank you.
 [02:23:41] Caller 45 (Barb):  
 Cats. Cats are
 
-[02:23:41] Caller 45 (Barb):  
 Story with the microphone under the pillow, kind of. You know.
 
 [02:23:44] Art Bell:  

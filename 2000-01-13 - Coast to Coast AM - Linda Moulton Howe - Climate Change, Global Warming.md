@@ -252,7 +252,6 @@ Impregnated, and these aliens-let's assume that they had good intentions. If the
 [00:31:18] Caller 2 (Larry):  
 So
 
-[00:31:18] Caller 2 (Larry):  
 They wanted a woman who was absolutely pure in spirit and and in the physical, not in a moral sense.
 
 [00:31:25] Art Bell:  

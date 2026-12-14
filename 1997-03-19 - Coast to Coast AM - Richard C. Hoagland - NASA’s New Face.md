@@ -928,7 +928,6 @@ Guess.
 [01:17:47] Art Bell:  
 Okay,
 
-[01:17:47] Art Bell:  
 Mr. Cooper.
 
 [01:17:48] Richard C. Hoagland:  

@@ -166,7 +166,6 @@ Really?
 [00:24:10] Caller 5:  
 Really?
 
-[00:24:10] Caller 5:  
 In in vulnerable, confident, but
 
 [00:24:12] Art Bell:  

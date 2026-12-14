@@ -484,7 +484,6 @@ Wait a minute. You have a solution to the question of UFOs?
 [00:40:30] Caller 6 (Charlie):  
 Yes.
 
-[00:40:30] Caller 6 (Charlie):  
 Why the government's keeping them secret?
 
 [00:40:33] Art Bell:  

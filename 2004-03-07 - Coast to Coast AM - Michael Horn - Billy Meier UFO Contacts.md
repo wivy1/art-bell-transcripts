@@ -1744,7 +1744,6 @@ East of the Rockies, you're on the air with Michael Horn. Hello.
 [02:23:20] Caller 4:  
 Hello.
 
-[02:23:20] Caller 4:  
 Well, good morning to both of you.
 
 [02:23:22] Art Bell:  

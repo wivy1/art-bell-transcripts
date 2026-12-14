@@ -279,7 +279,6 @@ The number one, I think Art is very level headed. I enjoy his programs immensely
 [00:09:08] J. C.:  
 Yeah, excepting
 
-[00:09:08] J. C.:  
 That I smoke.
 
 [00:09:08] Caller 2 (Charlie):  
@@ -387,7 +386,6 @@ No hate. I have love. I am trying to save America from the clutches of the devil
 [00:11:12] Caller 2 (Charlie):  
 Oh,
 
-[00:11:12] Caller 2 (Charlie):  
 You're not. You're a one-man losing campaign. You are not personally in touch with God. You're not in personal touch with anybody. You're totally out of touch with the reality of the here and now. You're still living in the dinosaur age with a rock like a people, right? Or a piece of moss. You need to get with it, man, or get out of the program.
 
 [00:11:29] Art Bell:  
@@ -462,7 +460,6 @@ What?
 [00:12:49] J. C.:  
 Well,
 
-[00:12:49] J. C.:  
 What should we do? Should we have a party for you? Your big coming out party on the Art Bell show. I love my preacher. I can't help but look at my preacher and and lust for his body.
 
 [00:13:00] Art Bell:  
@@ -602,7 +599,6 @@ And you want to return to Eden so you can partake of the apple some more?
 [00:15:33] Caller 4 (Bishop Adam):  
 I do.
 
-[00:15:33] Caller 4 (Bishop Adam):  
 No, no, no. This is the innocence. You see, the trouble began when people began wearing clothing.
 
 [00:15:39] J. C.:  

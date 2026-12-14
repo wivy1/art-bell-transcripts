@@ -1201,7 +1201,6 @@ After the break, if that were true, you'd be a part of it. We'll share. I'll sha
 [01:26:31] Art Bell:  
 Oh, great! All
 
-[01:26:31] Art Bell:  
 Right, well, we'll be right back.
 
 [01:28:58] Art Bell:  
@@ -1504,7 +1503,6 @@ Do I have a link up to that
 [01:53:02] Albert Taylor:  
 Yet?
 
-[01:53:02] Albert Taylor:  
 Yes, you
 
 [01:53:03] Art Bell:  
@@ -1970,7 +1968,6 @@ Good
 [02:19:55] Caller 12:  
 Morning,
 
-[02:19:55] Caller 12:  
 Taylor.
 
 [02:19:56] Caller 12:  

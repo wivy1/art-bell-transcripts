@@ -403,7 +403,6 @@ The redshift.
 [00:40:20] Art Bell:  
 Redshift of light from galaxies. It's
 
-[00:40:20] Art Bell:  
 Not due to speed of the object leaving us, in effect, but rather that as the light passes, massive things. That's right.
 
 [00:40:31] Tom Van Flandern:  
@@ -658,7 +657,6 @@ Shouldn't there anyway, Richard, to either rule that in or
 [01:08:26] Richard C. Hoagland:  
 Out?
 
-[01:08:26] Richard C. Hoagland:  
 Well, see, this is what science is. It's a matter under models, trying to think of all possible explanations, and ultimately zeroing in on the only explanation that fits all the observations. Thomas at an enormous disadvantage here because I've seen this video and he hasn't. Right, I agree with that. Very valid first attempt. It would be valid except for other observations of the stuff that's going on in the video.
 
 [01:08:48] Art Bell:  
@@ -1094,13 +1092,11 @@ Right. Tunguska?
 [01:41:33] Richard C. Hoagland:  
 No,
 
-[01:41:33] Richard C. Hoagland:  
 That was that was in 1908,
 
 [01:41:36] Tom Van Flandern:  
 Wasn't it?
 
-[01:41:36] Tom Van Flandern:  
 Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker Levy Nine here on Earth, which happened in 1913.
 
 [01:41:43] Richard C. Hoagland:  
@@ -1123,7 +1119,6 @@ Yeah, in a line. By the way, when I'm using the expression breaking apart loosel
 [01:42:38] Richard C. Hoagland:  
 You
 
-[01:42:38] Richard C. Hoagland:  
 Don't mean breaking apart.
 
 [01:42:40] Tom Van Flandern:  
@@ -1311,7 +1306,6 @@ He extended the idea to the experiment going on at present on Europa. the the th
 [01:52:30] Art Bell:  
 Well
 
-[01:52:30] Art Bell:  
 Then the answer to my question is yes, Richard. In other words, it is the next most likely place where life would be.
 
 [01:52:37] Richard C. Hoagland:  
@@ -1730,7 +1724,6 @@ You never know,
 [02:21:55] Richard C. Hoagland:  
 Of course.
 
-[02:21:55] Richard C. Hoagland:  
 Well, there was an example several years ago of a claim that astronauts were seeing something really extraordinary, and it turned out later it was a hoax. So you must be very cautious about air to ground because you can have all kinds of things happening that is not real.
 
 [02:22:13] Art Bell:  

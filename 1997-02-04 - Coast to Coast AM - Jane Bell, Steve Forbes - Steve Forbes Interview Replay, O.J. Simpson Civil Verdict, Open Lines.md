@@ -702,7 +702,6 @@ No.
 [00:59:01] Caller 9 (Jessie):  
 No.
 
-[00:59:01] Caller 9 (Jessie):  
 Every time OJ comes on, I have to turn the TV off or send him out of the room.
 
 [00:59:06] Art Bell:  
@@ -855,7 +854,6 @@ Now if you want a coincidence, talk about what Mr. Kramer is alleged by his sist
 [01:03:23] Caller 12:  
 Right,
 
-[01:03:23] Caller 12:  
 That is that is incredible.
 
 [01:03:25] Art Bell:  
@@ -2132,7 +2130,6 @@ Oh, God bless both of you.
 [01:43:09] Art Bell:  
 Thank you.
 
-[01:43:09] Art Bell:  
 From where?
 
 [01:43:09] Caller 34 (Fred):  
@@ -2258,7 +2255,6 @@ Good morning, Mrs. Bell.
 [01:45:11] Art Bell:  
 Good
 
-[01:45:11] Art Bell:  
 Morning.
 
 [01:45:12] Caller 36 (John):  
@@ -4078,7 +4074,6 @@ No.
 [02:49:08] Art Bell:  
 All
 
-[02:49:08] Art Bell:  
 Right, there you are. Thank you very much for the call, and have a good morning. First time caller line, you're on the air. Hello.
 
 [02:49:17] Caller 66 (Jim):  

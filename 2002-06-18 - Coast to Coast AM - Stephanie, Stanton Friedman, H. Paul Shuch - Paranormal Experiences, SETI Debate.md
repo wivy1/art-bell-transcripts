@@ -1484,7 +1484,6 @@ Oh, okay,
 [01:34:54] Art Bell:  
 Very well.
 
-[01:34:54] Art Bell:  
 Six thousand total years that everything has been here. I interviewed somebody just like that last week.
 
 [01:34:59] H. Paul Shuch:  

@@ -1374,7 +1374,6 @@ Yeah, thanks, Art. This little story, and I, and it's going to hit maybe a littl
 [01:22:01] Art Bell:  
 That's right. Where
 
-[01:22:01] Art Bell:  
 Are you,
 
 [01:22:02] Caller 12:  

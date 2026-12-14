@@ -502,7 +502,6 @@ Bonuses.
 [00:40:14] Diana Fairechild:  
 Bonuses.
 
-[00:40:14] Diana Fairechild:  
 Mm-hmm.
 
 [00:40:14] Art Bell:  
@@ -957,7 +956,6 @@ Good evening. How are you doing?
 [01:08:04] Art Bell:  
 All right.
 
-[01:08:04] Art Bell:  
 Oh, I'm all right.
 
 [01:08:05] Caller 4:  
@@ -1008,7 +1006,6 @@ Yes, you're in a queue usually.
 [01:10:21] Art Bell:  
 Oh,
 
-[01:10:21] Art Bell:  
 I never thought about that.
 
 [01:10:23] Diana Fairechild:  
@@ -1488,7 +1485,6 @@ You know, he told me that I won't be able to go out there until the accident's b
 [01:37:02] Art Bell:  
 Oh
 
-[01:37:02] Art Bell:  
 No, no, wait a minute! Ooh, you have a sort of lab. What kind of lab?
 
 [01:37:07] Mel Waters:  
@@ -1749,7 +1745,6 @@ Normally they go like seven kilometers per second. These are going like eight ki
 [01:51:46] Art Bell:  
 All
 
-[01:51:46] Art Bell:  
 Right. Well, I don't know anything about that. That's very interesting. All I know is we had all kinds of cool plans. I mean, we were going. I had Mel. I'm telling you, I've got volunteers who are willing to go down in your hole. But now, now that's obviously not going to occur, because they have your hole. I mean, this is outrageous. This is your property.
 
 [01:52:07] Mel Waters:  
@@ -2028,7 +2023,6 @@ Yeah, I couldn't begin to explain it.
 [02:09:41] Mel Waters:  
 I
 
-[02:09:41] Mel Waters:  
 Mean, it was you know the way he described it, it was just.
 
 [02:09:46] Art Bell:  
@@ -2072,7 +2066,6 @@ Well, that's easy to say, you know, from a distance. I'm not sure I'd call their
 [02:10:43] Caller 11 (Philip):  
 I
 
-[02:10:43] Caller 11 (Philip):  
 Would come back with a gun.
 
 [02:10:45] Art Bell:  
@@ -2093,7 +2086,6 @@ Oh, I see.
 [02:10:55] Caller 11 (Philip):  
 You
 
-[02:10:55] Caller 11 (Philip):  
 Know, but they're not going to drag in a bunch of military trailers to to examine a drug lab.
 
 [02:11:05] Art Bell:  
@@ -2315,7 +2307,6 @@ Yeah, that's right. I guess I'm going to have to stay in touch with you, Mel, to
 [02:20:46] Mel Waters:  
 Well,
 
-[02:20:46] Mel Waters:  
 Well, you know, they're working me from both sides here, as far as I can tell.
 
 [02:20:50] Art Bell:  
@@ -2456,7 +2447,6 @@ You know, and and and that that's that's how I view beliefs. You know, is should
 [02:28:08] Art Bell:  
 All
 
-[02:28:08] Art Bell:  
 Right. Look, let me ask you this. You have neighbors.
 
 [02:28:12] Mel Waters:  
@@ -2645,7 +2635,6 @@ Oh, okay. Well, I was just.
 [02:35:41] Art Bell:  
 But
 
-[02:35:41] Art Bell:  
 I mean, if you if you doubt some part of Mel's story, go ahead and say so to Mel. He's here.
 
 [02:35:46] Caller 19:  

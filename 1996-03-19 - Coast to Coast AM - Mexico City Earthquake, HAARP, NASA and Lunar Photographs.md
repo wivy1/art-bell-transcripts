@@ -609,7 +609,6 @@ Hey, Art. This is Rich.
 [00:55:56] Art Bell:  
 Rich.
 
-[00:55:56] Art Bell:  
 Yes, Rich.
 
 [00:55:57] Caller 11 (Rich):  
@@ -672,7 +671,6 @@ Oh, they're really screwed up. I know. Where are you?
 [00:58:10] Caller 12:  
 Ah,
 
-[00:58:10] Caller 12:  
 Omaha.
 
 [00:58:11] Art Bell:  

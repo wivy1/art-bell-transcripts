@@ -349,7 +349,6 @@ I'm listening to you on AM.
 [00:33:20] Art Bell:  
 AM.
 
-[00:33:20] Art Bell:  
 All
 
 [00:33:20] Caller 6 (Bill):  
@@ -845,7 +844,6 @@ How about this? Kilo, kilo, kilo. I'm mad as hell and I'm not going to take it a
 [00:57:17] John A. Nolan:  
 Wing, wing, wing.
 
-[00:57:17] John A. Nolan:  
 Down in the middle of the desert, there he is.
 
 [00:57:20] Art Bell:  
@@ -893,7 +891,6 @@ John,
 [01:03:37] Art Bell:  
 John,
 
-[01:03:37] Art Bell:  
 John, John. Oh, I'm sorry. I don't know. The answer is I'll give you my answer right now. I don't know. I'm thinking about it. I'm. thinking about it. That's my honest answer. I really don't know. I'm not prepared to give you an answer.
 
 [01:03:51] John A. Nolan:  
@@ -2130,7 +2127,6 @@ Yes.
 [02:01:05] Caller 12:  
 Yes.
 
-[02:01:05] Caller 12:  
 I don't know if you saw that.
 
 [02:01:08] Art Bell:  
