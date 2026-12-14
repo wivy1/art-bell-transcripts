@@ -364,73 +364,73 @@ I'll get a copy of the article run off, and I'll mail it off to you then.
 [00:33:23] Art Bell:  
 All right, thank you. Now, one thing I would like to add is, everybody asks me to have this person or that person on. But it really helps if you have any contact information at all. Anything that I can follow up on. Otherwise, it's a pretty rough ride, I'll tell you. On my international line, you are on the air. Hello.
 
-[00:33:43] Caller 6 (Russ Dow):  
-Hello, it's Russ Dow, Australian UFO Hotline.
+[00:33:43] Caller 6 (Ross Dowe):  
+Hello, it's Ross Dowe, Australian UFO Hotline.
 
 [00:33:46] Art Bell:  
 Oh, how are you doing, my friend? And how's everything down under?
 
-[00:33:50] Caller 6 (Russ Dow):  
+[00:33:50] Caller 6 (Ross Dowe):  
 Well, we're starting to get a bit of rain down here. Not a lot, but it's starting to rain, and we might expect rain to increase over Australia. And you'll probably start drying up.
 
 [00:34:00] Art Bell:  
 Well, it's about bloody time.
 
-[00:34:02] Caller 6 (Russ Dow):  
+[00:34:02] Caller 6 (Ross Dowe):  
 I've got three little things for you. Some very interesting reversals from an audio tape of a woman videotaping a an unusual light source in the sky. And when she played it back the next day, she heard an unusual sound on the audio tape and asked us to analyze it. And it does appear to say you are programmed. And when you reverse it says Gray's controlled you or grace, grace control.
 
 [00:34:32] Art Bell:  
 All right, whatever we're going to do, we better do it quick because we're near the top of the hour.
 
-[00:34:36] Caller 6 (Russ Dow):  
+[00:34:36] Caller 6 (Ross Dowe):  
 Okay, just stand by and I'll run it.
 
 [00:34:37] Art Bell:  
 All right.
 
-[00:34:37] Caller 6 (Russ Dow):  
+[00:34:37] Caller 6 (Ross Dowe):  
 Help. Okay, it's only a couple of seconds, so just listen very carefully. That's you are programmed, and I'll run you are programmed and it in reverse. Did you get that?
 
 [00:34:58] Art Bell:  
 Sounded like a machine to me. No, I couldn't hear it very well. There was a lot of background noise.
 
-[00:35:02] Caller 6 (Russ Dow):  
-I do have another one where a fellow called Harry Mason is talking about some scientists breaking ranks in the United States and telling people that they are working on Townsend Brown's electric. And when he says importance for the use of civil aircraft, which was their statement saying they broke ranks because of the importance for the use of civil aircraft, when that's reversed, he actually says, " Oh hell, this is to be used in war." Clear Isabel, I'll play that one. Five seconds.
+[00:35:02] Caller 6 (Ross Dowe):  
+I do have another one where a fellow called Harry Mason is talking about some scientists breaking ranks in the United States and telling people that they are working on Townsend Brown's electric. And when he says importance for the use of civil aircraft, which was their statement saying they broke ranks because of the importance for the use of civil aircraft, when that's reversed, he actually says, " Oh hell, this is to be used in war." Clear as a bell, I'll play that one. Five seconds.
 
 [00:35:41] Art Bell:  
 All right. Importance for the use of civil aircraft. Oh hell, this is to be used in war. I did. Yes, now I heard that.
 
-[00:35:43] Caller 6 (Russ Dow):  
+[00:35:43] Caller 6 (Ross Dowe):  
 And isn't that incredible?
 
 [00:35:45] Art Bell:  
 Yes, but no surprise, I'm afraid.
 
-[00:35:48] Caller 6 (Russ Dow):  
+[00:35:48] Caller 6 (Ross Dowe):  
 While the Australian UFO hotline has put this on our website, and there's a lot of other little interesting things there.
 
 [00:35:56] Art Bell:  
 Wow. So reverse speech has made its way back down to Australia.
 
-[00:36:01] Caller 6 (Russ Dow):  
+[00:36:01] Caller 6 (Ross Dowe):  
 Well, we've been doing it for some time. We call it subliminal reverse recordings.
 
 [00:36:06] Art Bell:  
 Uh huh. Well, as you know, David John Oates is, of course, Australian.
 
-[00:36:11] Caller 6 (Russ Dow):  
+[00:36:11] Caller 6 (Ross Dowe):  
 That's right.
 
 [00:36:13] Art Bell:  
 So he'd be gratified to hear that a lot of it's going on down there. Very interesting. How's everything else otherwise?
 
-[00:36:20] Caller 6 (Russ Dow):  
+[00:36:20] Caller 6 (Ross Dowe):  
 Oh, it's fine. Everything's fine. Things are streaming along as we would expect them.
 
 [00:36:26] Art Bell:  
 All right. Wonderful. I certainly appreciate your call, and we will look forward to continuing to hear your reports since you're stuck down there.
 
-[00:36:33] Caller 6 (Russ Dow):  
+[00:36:33] Caller 6 (Ross Dowe):  
 At the time being.
 
 [00:36:36] Art Bell:  

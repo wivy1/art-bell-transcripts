@@ -250,7 +250,7 @@ I agree with you, but I do believe that many opposing opinions to the mainstream
 All right. Well, I I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He he did it, and even with regard to the freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
 
 [00:36:24] Caller 6 (Lonnie):  
-Yeah, this is Lonnie Wichita. Hi. Hi, I've got some news about the Freeman.
+Yeah, this is Lonnie, Wichita. Hi. Hi, I've got some news about the Freeman.
 
 [00:36:29] Art Bell:  
 All right.

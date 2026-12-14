@@ -1645,37 +1645,37 @@ There wasn't a smiling face in there. It was very depressing. These people just 
 [02:11:28] Art Bell:  
 All right. Well, look, I appreciate your call, but I, I'm sorry, I'm not buying into it's a cult because I didn't see smiles on their faces, or I went to visit and they didn't seem happy. God, that's so dangerous. The reason I had her on was that, so that you could actually hear what the woman believes, whether or not you agree with what she said. I wanted to do what most of the American media does not do, and that's actually allow you to hear what she believes, not to clip up sound bites and serve them up in an effort to shape a story the way you want it to be. Cult, guns, bunkers, that sort of thing. Did you really sense that that's what she was all about as you listened? Did you sense that here was a woman who was going to bring about, as David Koresh did, either by antagonizing the authorities or himself firing the first shot, depending on what you believe about that. He brought on his own apocalypse. Did you sense that from her? No, I don't think so. That's why I had her on. I've had a pretty good taste myself lately of what the American media serves up when it decides it wants a story portrayed in a certain way. It's not fair. A wild card line. You're on the air. Hi.
 
-[02:13:10] Caller 18:  
+[02:13:10] Caller 18 (Bob):  
 Good evening, Art.
 
 [02:13:11] Art Bell:  
 Good evening.
 
-[02:13:12] Caller 18:  
-Yes, we had occasion. Bob and Pocatello. We had occasion to to visit the Church Universal and Triumphant.
+[02:13:12] Caller 18 (Bob):  
+Yes, we had occasion. Bob in Pocatello. We had occasion to to visit the Church Universal and Triumphant.
 
 [02:13:21] Art Bell:  
 You actually went over and visited, huh?
 
-[02:13:23] Caller 18:  
+[02:13:23] Caller 18 (Bob):  
 Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their their ranch is oh, of course their property goes up from Gardner to South Interest. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
 
 [02:13:47] Art Bell:  
 Yeah, I know there's big fight going on about that. They they just sort of wanted to lump her in with that.
 
-[02:13:52] Caller 18:  
+[02:13:52] Caller 18 (Bob):  
 Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and and and I was very concerned for the Church Universal Triumphant when when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
 
 [02:14:44] Art Bell:  
 That's right
 
-[02:14:44] Caller 18:  
+[02:14:44] Caller 18 (Bob):  
 And she has this common belief but anyway on the visit to the ranch we my wife and I were were especially impressed by their teaching of the children they had they're making do the best they can with you know the resources they have and and we had an opportunity to visit there. There, they had converted some mobile homes into classrooms, and and we visited several grades. And they use a Montessori instruction system. Right.
 
 [02:15:18] Art Bell:  
 So you really got a pretty good look.
 
-[02:15:19] Caller 18:  
+[02:15:19] Caller 18 (Bob):  
 Oh yeah, we we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.
 
 [02:15:39] Unknown Speaker 6:  
@@ -1684,7 +1684,7 @@ Well,
 [02:15:39] Art Bell:  
 I'd be in trouble then. I like I like burgers. I like steak. You and
 
-[02:15:43] Caller 18:  
+[02:15:43] Caller 18 (Bob):  
 Me both. I like a good rib steak once
 
 [02:15:45] Art Bell:  

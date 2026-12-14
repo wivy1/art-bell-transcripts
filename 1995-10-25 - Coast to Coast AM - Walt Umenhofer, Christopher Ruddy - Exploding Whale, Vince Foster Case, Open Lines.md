@@ -2148,7 +2148,7 @@ Yell at them.
 You do. You know, there's callers like you that won't turn the radio off when they get on the air. Is that rude? Yeah, it is. Why is that? Well, because it's confusing and it makes the caller sound confused. So I'm not confused. Are you confused? Turn your radio off, sir. Okay, I'll reach it. Or I will cut you off. That's rude. Really? You've got about three seconds. Two, one, zero. You're cut off. So you'll have to live with that. Wildcard line, you're on the air. Hello.
 
 [02:49:58] Caller 25 (Bob):  
-Well, hi, Art Bell. How are you? It's Bob Ockertello.
+Well, hi, Art Bell. How are you? It's Bob, Pocatello.
 
 [02:50:02] Art Bell:  
 How you doing, Bob?

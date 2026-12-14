@@ -1565,7 +1565,7 @@ Hey, Art, how's it going?
 Okay, it's going.
 
 [02:17:36] Caller 16 (Tim):  
-Okay, it's Missy Learjet, Tim from Canada's premier F-18 fighter base, Cold Lake, Alberta, Canada.
+Okay, it's Missing Learjet Tim from Canada's premier F-18 fighter base, Cold Lake, Alberta, Canada.
 
 [02:17:41] Art Bell:  
 Yes, sir.

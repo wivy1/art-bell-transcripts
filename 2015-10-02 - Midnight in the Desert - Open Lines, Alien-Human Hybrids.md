@@ -104,25 +104,25 @@ That was a very interesting show, to say the least. And I actually had one quick
 [00:17:59] Art Bell:  
 No, I haven't, but I'll try, Stephen. Thank you. Yeah, I guess I'm at the age where people begin talking about legacies, right? You're a legend, and all this stuff. I hate it. Actually, I hate that stuff. I really do. I am still creating, so I guess that would be my answer. My legacy is not to be written yet because I am still creating, and I guess I'll be doing that all my life. So I speak not of my legacy at this point, nor the legendary stuff. I appreciate it all; it's very nice, but I am still creating. Let's go back to the phones and say hello there. You are on the air.
 
-[00:18:50] Caller 4 (Plasvon):  
-Hi, Art. This is Plasvon Flarick. I'm listening to shortwave, WTWW, on 5085 kHz. Great signal comes most of the nights, but you know it is nice to get on the computer a couple nights. And when I did that, the sound quality was audio stereo, very nice. And I wish I could do it all the time, but I just don't have internet connection. Where I spend a lot of my time on the Continental Divide doing astronomy, and because of the dark skies and the proximity to the VLA, we don't have very good internet connectivity there. But I have been exploring this Martian cliff dwelling creature, which was photographed by photographs.
+[00:18:50] Caller 4 (Plasmon Polariton):  
+Hi, Art. This is Plasmon Polariton. I'm listening to shortwave, WTWW, on 5085 kHz. Great signal comes most of the nights, but you know it is nice to get on the computer a couple nights. And when I did that, the sound quality was audio stereo, very nice. And I wish I could do it all the time, but I just don't have internet connection. Where I spend a lot of my time on the Continental Divide doing astronomy, and because of the dark skies and the proximity to the VLA, we don't have very good internet connectivity there. But I have been exploring this Martian cliff dwelling creature, which was photographed by photographs.
 
 [00:19:27] Art Bell:  
 Oh, yeah, that's a hell of a photograph. Hold on, sir. If you know what, if that's a rock, then I'll eat it. I don't believe it's a rock at all. That's some kind of creature.
 
-[00:19:40] Caller 4 (Plasvon):  
+[00:19:40] Caller 4 (Plasmon Polariton):  
 I think I knew you'd say that once you studied it. And what we have found, we've been doing bio exo bio analysis, and you know back engineering. In other words, back engineering is analysis. So then we reverse that and say, okay, if we were building a Martian creature, how would we do it? And do forward engineering. And what's what has come from that exercise is we now know how to build a Martian space suit that can take in carbon dioxide, turn it into oxygen for breathing, and just use very simple inputs like water and sunlight.
 
 [00:20:14] Art Bell:  
 Well, that's lovely, but I'm not ready to book a ticket.
 
-[00:20:18] Caller 4 (Plasvon):  
+[00:20:18] Caller 4 (Plasmon Polariton):  
 No, but by looking at the physiology of how this Martian creature works.
 
 [00:20:23] Art Bell:  
 Oh, by the way, let me add one more thing. How to build a Martian alien or a Martian creature? I guess would be home world to the Martian, right? So it seems to me, from almost all the pictures I've looked at of Mars, and I've looked at thousands, the best way to build a Martian creature would be with rocks.
 
-[00:20:45] Caller 4 (Plasvon):  
+[00:20:45] Caller 4 (Plasmon Polariton):  
 Well, there's plenty of that available, but there's also carbon dioxide, and carbon dioxide can be turned into oxygen just the way it's been done on Earth with diatoms. We've got. I think I sent you some links to pictures of diatoms on Mars, as of the creature itself, and the diatoms is what generated the oxygen on Earth. We used to have an atmosphere that was rich in carbon dioxide, just like Mars, and a lot of nitrogen, carbon dioxide-nothing to breathe.
 
 [00:21:13] Art Bell:  

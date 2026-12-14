@@ -3089,7 +3089,7 @@ The process, where it all begins, the process of feeding cards into a computer i
 Yeah. Well, all right. Thank you. I know you're a Collier booster and a vote fraud person. And I know that's a track you keep going down repeatedly in call after call. And I'm only resistant to the degree that I think it is not as widespread as James Collier and obviously yourself feel that it is. It let me repeat, it does not need to be. It simply doesn't need to be. It would be an enormous job in the first place to have the kind of a level of fraud that you are suggesting occurs in elections. But more importantly, as I keep saying, they don't need to. It's all rigged anyway. The system ensures that. International line, you're on the air.
 
 [03:28:31] Caller 18 (Ross):  
-It's Ross Dow, Australia, with another little report for you.
+It's Ross Dowe, Australia, with another little report for you.
 
 [03:28:33] Art Bell:  
 Ah, yes, sir. How's everything down under this morning?

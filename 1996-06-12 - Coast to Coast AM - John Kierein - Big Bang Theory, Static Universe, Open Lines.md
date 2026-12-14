@@ -1046,7 +1046,7 @@ All right.
 All right. Done deal. Thank you very much. First time caller line, you're on the air.
 
 [01:40:02] Caller 18 (Sam):  
-Yeah, Art. That was quick. I'm calling you from Reno. This is Sam Reno, the most boring city west of the Mississippi.
+Yeah, Art. That was quick. I'm calling you from Reno. This is Sam. Reno, the most boring city west of the Mississippi.
 
 [01:40:10] Art Bell:  
 Now, why do you feel that way? Well,

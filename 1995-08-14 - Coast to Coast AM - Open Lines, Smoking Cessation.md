@@ -623,7 +623,7 @@ I was wondering if you ever heard of the fa fa fa we connection.
 No. Call the wildcard lines area 702-727-1295. Our fa fa. I see. On the west of the Rockies line, you're on the air. Good morning.
 
 [00:52:29] Caller 10 (Todd):  
-Good morning, it's Todd Berkley again, KFO. Hello. About the V-chip, somebody called in earlier.
+Good morning, it's Todd, Berkeley again, KFO. Hello. About the V-chip, somebody called in earlier.
 
 [00:52:35] Art Bell:  
 Yes.
