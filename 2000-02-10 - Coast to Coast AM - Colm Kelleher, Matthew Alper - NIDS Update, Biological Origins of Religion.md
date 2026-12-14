@@ -1617,13 +1617,7 @@ Oh, that must be me.
 That's you, all right. Where are you?
 
 [02:15:06] Caller 3:  
-I'm in
-
-[02:15:07] Art Bell:  
-The
-
-[02:15:07] Caller 3:  
-North Woods of Wisconsin.
+I'm in the North Woods of Wisconsin.
 
 [02:15:09] Art Bell:  
 All right.
