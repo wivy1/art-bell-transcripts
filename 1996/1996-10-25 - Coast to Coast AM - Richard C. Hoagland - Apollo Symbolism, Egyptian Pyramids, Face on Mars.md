@@ -5,7 +5,7 @@
 **Topics:** Apollo Symbolism, Egyptian Pyramids, Face on Mars  
 
 [00:00:09] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be across all these many time zones, from the Hawaiian and Tahitian island chain, east all the way across this great land to the Caribbean and the U.S. Virgin Islands, and south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, the Mystery Man, Richard C. Hoagland, Angstrom Science Award winner, advisor to NASA, advisor to Walter Cronkite during the the the good years, when we were sending men into space and to the moon and thinking about Mars, and I don't know what he's going to talk about tonight. He wouldn't. He sort of wouldn't tell me what he's going to talk about tonight. I said, "Well, then, how can we approach this?" He said, "Well, then you'll ask good questions." So we'll try to do that here in a minute. Ask good questions. So we'll get to all that coming right up. The Sanjean ape. Here he comes from Manhattan, where it's a little after two in the morning. But he tells me he's had a nap. Richard C. Hoagland. Hi, Richard. Well, a difficult beginning, to say the least. Poor Richard. So what we're going to do is leap ahead, and let me take care of a little extra business that won't hurt anyway. And well, anyway, here he is from Manhattan. Hi, Richard.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be across all these many time zones, from the Hawaiian and Tahitian island chain, east all the way across this great land to the Caribbean and the U.S. Virgin Islands, and south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, the Mystery Man, Richard C. Hoagland, Angstrom Science Award winner, advisor to NASA, advisor to Walter Cronkite during the good years, when we were sending men into space and to the moon and thinking about Mars, and I don't know what he's going to talk about tonight. He wouldn't. He sort of wouldn't tell me what he's going to talk about tonight. I said, "Well, then, how can we approach this?" He said, "Well, then you'll ask good questions." So we'll try to do that here in a minute. Ask good questions. So we'll get to all that coming right up. The Sanjean ape. Here he comes from Manhattan, where it's a little after two in the morning. But he tells me he's had a nap. Richard C. Hoagland. Hi, Richard. Well, a difficult beginning, to say the least. Poor Richard. So what we're going to do is leap ahead, and let me take care of a little extra business that won't hurt anyway. And well, anyway, here he is from Manhattan. Hi, Richard.
 
 [00:01:41] Richard C. Hoagland:  
 Hi there.
@@ -17,13 +17,13 @@ Well.
 Yeah, you were kind of putting me on hold there, and I was waiting for the music and the news and all that, and then you went away.
 
 [00:01:49] Art Bell:  
-Whoosh, huh? All right. Well, here we are. Anyway, we're on the air, and it you know you've been torturing me with this for the last few days. When you originally called and said yes, I'll be ready to do a show Friday, but but you wouldn't tell me all about it. And as I told the audience, your response to me was was then you'll ask good questions. And I don't know if there'll be good questions or not. I have a feeling. I want to guess. I think it has something to do with Egypt.
+Whoosh, huh? All right. Well, here we are. Anyway, we're on the air, and it you know you've been torturing me with this for the last few days. When you originally called and said yes, I'll be ready to do a show Friday, but you wouldn't tell me all about it. And as I told the audience, your response to me was was then you'll ask good questions. And I don't know if there'll be good questions or not. I have a feeling. I want to guess. I think it has something to do with Egypt.
 
 [00:02:19] Richard C. Hoagland:  
 It has to do with Egypt, Mars, the Moon, NASA, an extraordinary connection between NASA and all of the above, and something that we haven't discussed on this show for quite a while, i.e. Atlantis. Atlantis. Atlantis. Have you ever wondered, Art, why we have a space shuttle named Atlantis?
 
 [00:02:42] Art Bell:  
-You know what I have. Atlantis is a mythical, supposedly land that that once was. Well, there are arguments about where it was actually, but it sank into the ocean and disappeared. That was Atlantis. More, I always thought a myth than a reality.
+You know what I have. Atlantis is a mythical, supposedly land that once was. Well, there are arguments about where it was actually, but it sank into the ocean and disappeared. That was Atlantis. More, I always thought a myth than a reality.
 
 [00:03:01] Richard C. Hoagland:  
 Well, you know, you don't start thinking of these things until you get into the thicket, into the woods, and start lifting up the branches and the rocks, and things start crawling out from under. And then things that you completely ignored or took for granted or assumed on the basis of various authorities suddenly take on a totally different meaning. And the reason I'm starting with that rather tiny datum is because it's real. No one can contest tonight that NASA, you know, the uptight engineering enclave of modern late 20th century America, the personification of the right stuff, of go-get'em engineering. Of if we can go to the moon, why can't we? dot dot dot fill in the blanks?
@@ -44,7 +44,7 @@ Famous other ships named Enterprise. Although the lineage of that one is kind of
 Atlantis.
 
 [00:04:27] Richard C. Hoagland:  
-Atlantis. Now, what in the world in that company do we have a myth that uniformly, if you wake up any historian or Egyptologist tonight, which you probably should anyway, because they should be listening to your show, they will tell you that it's all a myth. It's all Plato made it up. The Egyptian priests kind of food fed him a bunch of, you know, caca long before the the New Age. It ain't real. It doesn't exist. So I always like it.
+Atlantis. Now, what in the world in that company do we have a myth that uniformly, if you wake up any historian or Egyptologist tonight, which you probably should anyway, because they should be listening to your show, they will tell you that it's all a myth. It's all Plato made it up. The Egyptian priests kind of food fed him a bunch of, you know, caca long before the New Age. It ain't real. It doesn't exist. So I always like it.
 
 [00:04:52] Art Bell:  
 What I always thought, Richard, who in NASA or what group in NASA comes up with these names? That's probably something we ought to know.
@@ -56,7 +56,7 @@ Well, offhand, I specifically don't know. I mean, obviously, it's one of those q
 Right.
 
 [00:05:10] Richard C. Hoagland:  
-Who named the Gemini program? There, we actually do have a name. His name was Dr. Abe Silverstein? He was a a very respected, brilliant engineer and official at the Lewis Research Center in Ohio, where coincidentally, I've been invited, you know, years later to speak three times on our investigation. It always amused me that while they were taking potshots at us at other sides of NASA,
+Who named the Gemini program? There, we actually do have a name. His name was Dr. Abe Silverstein? He was a very respected, brilliant engineer and official at the Lewis Research Center in Ohio, where coincidentally, I've been invited, you know, years later to speak three times on our investigation. It always amused me that while they were taking potshots at us at other sides of NASA,
 
 [00:05:38] Art Bell:  
 Yes,
@@ -74,13 +74,13 @@ Or two times you can say that you know the kind of guys invited to the party to 
 Maybe they think there's a reverse conspiracy theory, Richard, and that they know nothing on the inside and we know it all out here, and we're keeping it from them. Sorry, go ahead.
 
 [00:06:30] Richard C. Hoagland:  
-That's all right. So what I want to do this morning, and it's going to take us some time to do this, because we do not have images. The the the one bane of radio is that we don't have images to work with. This is not like television, or even now like the internet.
+That's all right. So what I want to do this morning, and it's going to take us some time to do this, because we do not have images. The one bane of radio is that we don't have images to work with. This is not like television, or even now like the internet.
 
 [00:06:45] Art Bell:  
 Wait a minute! You don't have pictures of Atlantis, and you're going to try and convince us that it's real, right? Okay.
 
 [00:06:51] Richard C. Hoagland:  
-What we do have in radio, which is why is my favorite medium, is we have a a little cherished quality of the human system, the human imagination, called imagination.
+What we do have in radio, which is why is my favorite medium, is we have a little cherished quality of the human system, the human imagination, called imagination.
 
 [00:07:03] Art Bell:  
 Theater of the mind,
@@ -104,7 +104,7 @@ We are launching on the actually at twelve of nine, which is just afternoon, on 
 Right.
 
 [00:08:47] Richard C. Hoagland:  
-In two years from now, in nineteen ninety eight, the second half of this dual mission will be launched, Mars Surveyor two, and it will carry the other half of the instrument component into Mars orbit. In fact, I think it's going to land a a rover, a mini rover on Mars, if I'm not mistaken.
+In two years from now, in nineteen ninety eight, the second half of this dual mission will be launched, Mars Surveyor two, and it will carry the other half of the instrument component into Mars orbit. In fact, I think it's going to land a rover, a mini rover on Mars, if I'm not mistaken.
 
 [00:09:06] Art Bell:  
 So these are both rovers. They'll land.
@@ -122,7 +122,7 @@ Imaging, global climatology, weather, environment sensing. I think magnetic fiel
 Long way. Well, it's not like I don't know anything. I know that it is part of the mission to go back and image Cydonia. I've got that in front of me. Haha.
 
 [00:09:45] Richard C. Hoagland:  
-Yes and no, it depends on who you talk to. It also depends on what time of day you talk to them, whether there's an eclipse when you talk to them, whether they've gotten out of the left side of the bed or the right side of the bed. There are very confusing, contradictory signals coming from NASA regarding the re-imaging of Cydonia, and and they began with the question asked at the Mars rock press conference on August seventh. Remember the major press conference on the microfossil?
+Yes and no, it depends on who you talk to. It also depends on what time of day you talk to them, whether there's an eclipse when you talk to them, whether they've gotten out of the left side of the bed or the right side of the bed. There are very confusing, contradictory signals coming from NASA regarding the re-imaging of Cydonia, and they began with the question asked at the Mars rock press conference on August seventh. Remember the major press conference on the microfossil?
 
 [00:10:14] Art Bell:  
 Of course.
@@ -188,7 +188,7 @@ On on TV.
 Well, what detail are they going to do with it?
 
 [00:13:38] Richard C. Hoagland:  
-Well, we have reporters now asking them what what it means that they are not quite going to do that, and we're going to find out. Obviously, we have a year or more to find out what exactly they are going to do. But this is one of the reasons why I'm going to Cape Kennedy, actually Cape Canaveral is the Kennedy Space Center on Cape Canaveral, with Ken Johnston on the on the third because, the way this came about before the the press conference and before the statement you just read, NASA's position was as it had been over the last several years that there would be no live television, no prioritization of Sidonia, et cetera. Incidentally.
+Well, we have reporters now asking them what what it means that they are not quite going to do that, and we're going to find out. Obviously, we have a year or more to find out what exactly they are going to do. But this is one of the reasons why I'm going to Cape Kennedy, actually Cape Canaveral is the Kennedy Space Center on Cape Canaveral, with Ken Johnston on the on the third because, the way this came about before the press conference and before the statement you just read, NASA's position was as it had been over the last several years that there would be no live television, no prioritization of Sidonia, et cetera. Incidentally.
 
 [00:14:18] Art Bell:  
 All right, listen, Richard. This is going to take a moment to develop, so stay right there. And we'll come back to you. By the way, it launches November six, isn't that what you said?
@@ -221,7 +221,7 @@ Those people have been lying to us for over thirty years. Let me repeat that: th
 Really?
 
 [00:16:49] Richard C. Hoagland:  
-Now, having said that, and I'm going to present hopefully some of that evidence in a form that radio can accommodate. But you really need to see this in terms of the visuals and documentation. So we're going to put it all up on the web in the next several days. Actually, it's probably going to take us a couple of weeks to put it all up there because there is so much, and our schedule is so hectic, and there are meetings on both coasts that I have to be in attendance for. Other things are being pursued in in parallel with with this particular part of the campaign.
+Now, having said that, and I'm going to present hopefully some of that evidence in a form that radio can accommodate. But you really need to see this in terms of the visuals and documentation. So we're going to put it all up on the web in the next several days. Actually, it's probably going to take us a couple of weeks to put it all up there because there is so much, and our schedule is so hectic, and there are meetings on both coasts that I have to be in attendance for. Other things are being pursued in parallel with this particular part of the campaign.
 
 [00:17:18] Art Bell:  
 All right, well I've got to stop you here, Richard. And I listen. I try to listen very carefully to what you say. And in a previous program, you said that NASA was shooting straight, was really a good agency, told the truth up until a certain point. And now you've said you think they've lied since the beginning. You've changed your mind.
@@ -239,7 +239,7 @@ As new information comes to light, as new documents are are given to us, as new 
 Right,
 
 [00:18:30] Richard C. Hoagland:  
-Going back thirty years, carefully socked away in the Oklahoma City University archive and in his own private collection, we would not have the the the mechanism to compare and to converge data sets and analyses against what we've been getting out of NASA's own files.
+Going back thirty years, carefully socked away in the Oklahoma City University archive and in his own private collection, we would not have the mechanism to compare and to converge data sets and analyses against what we've been getting out of NASA's own files.
 
 [00:18:46] Art Bell:  
 All right, I can go along with that. All right, then what data has changed? Ah,
@@ -263,13 +263,13 @@ Morning to go through step by step.
 I
 
 [00:18:53] Richard C. Hoagland:  
-Want to do this in a very orderly way because it's going to be hard to follow without the images. And since most people in America are not going to be able to get to the Cape and and to show up for these demonstrations on both coasts, and I'll get to what I mean by that in a minute.
+Want to do this in a very orderly way because it's going to be hard to follow without the images. And since most people in America are not going to be able to get to the Cape and to show up for these demonstrations on both coasts, and I'll get to what I mean by that in a minute.
 
 [00:19:06] Art Bell:  
 Got a lot of listeners in Florida, so
 
 [00:19:08] Richard C. Hoagland:  
-And and a lot will not be able to get to the web because they don't have computers not on the web. Right. That's changing every day. But when we did a survey in Seattle, as you know, I just came back from there. The the the MC actually asked for a show of hands as to how many people had been aware of what we're doing through advertisements, through newspapers, through television, through radio, through the web, and overwhelmingly are most of the people who came to our seminars listen to the show.
+And a lot will not be able to get to the web because they don't have computers not on the web. Right. That's changing every day. But when we did a survey in Seattle, as you know, I just came back from there. The MC actually asked for a show of hands as to how many people had been aware of what we're doing through advertisements, through newspapers, through television, through radio, through the web, and overwhelmingly are most of the people who came to our seminars listen to the show.
 
 [00:19:35] Art Bell:  
 Sure.
@@ -299,19 +299,19 @@ Well, let me let me see how how we start. All right.
 All right.
 
 [00:21:07] Richard C. Hoagland:  
-You and I have shared this interest in in in Egypt by way of Hancock and Bauval in the last several months.
+You and I have shared this interest in Egypt by way of Hancock and Bauval in the last several months.
 
 [00:21:15] Art Bell:  
 Yes.
 
 [00:21:16] Richard C. Hoagland:  
-I shared it long before because as we looked at the Mars data from Cydonia, the most obvious comparison one can make with the face on Mars is the Sphinx in Egypt. Most of the people who write to me or fax me or or in correspondence note at some point or other this incredible similarity. Sure. It it just looks in those images from NASA like the face of the Sphinx. Now it doesn't look like it in specific detail, but there's this overwhelming impression that is left in people's minds that there's some connection, some relatedness.
+I shared it long before because as we looked at the Mars data from Cydonia, the most obvious comparison one can make with the face on Mars is the Sphinx in Egypt. Most of the people who write to me or fax me or in correspondence note at some point or other this incredible similarity. Sure. It just looks in those images from NASA like the face of the Sphinx. Now it doesn't look like it in specific detail, but there's this overwhelming impression that is left in people's minds that there's some connection, some relatedness.
 
 [00:21:50] Art Bell:  
 I agree.
 
 [00:21:51] Richard C. Hoagland:  
-As we went through our analysis, beginning in 1983, and brought experts on board at SRI and the University of California, and people like Mark Carlato and Errol Toran, and and and and people like Horace Crater came became involved, and many, many, many others that I'm obviously not going to be able to mention all of them tonight. This this perception, this intuitive kind of qualitative, it it it feels like Egypt, it looks like Egypt, face pyramids, Sphinx pyramids, became much more quantitative. I was able to stand at the UN in February of 1992, and this, of course, is part of the UN tape that we have available, and lay out for the audience in the Doug Hammerschill Auditorium, and for all those who have purchased the the video subsequently, a most astonishing point by point connection between the ruins of Sidonia, the monuments of Mars, and this remarkable place on the Giza Plateau, southwest of the city of Cairo, here on Earth. Starting with the fact that in Arabic, El Cairo, the root word for Cairo, means Mars.
+As we went through our analysis, beginning in 1983, and brought experts on board at SRI and the University of California, and people like Mark Carlato and Errol Toran, and people like Horace Crater came became involved, and many, many, many others that I'm obviously not going to be able to mention all of them tonight. This this perception, this intuitive kind of qualitative, it feels like Egypt, it looks like Egypt, face pyramids, Sphinx pyramids, became much more quantitative. I was able to stand at the UN in February of 1992, and this, of course, is part of the UN tape that we have available, and lay out for the audience in the Doug Hammerschill Auditorium, and for all those who have purchased the video subsequently, a most astonishing point by point connection between the ruins of Sidonia, the monuments of Mars, and this remarkable place on the Giza Plateau, southwest of the city of Cairo, here on Earth. Starting with the fact that in Arabic, El Cairo, the root word for Cairo, means Mars.
 
 [00:23:01] Art Bell:  
 Does it?
@@ -407,7 +407,7 @@ One possibility. Now, again, we're going to mix tonight hard fact and informed s
 All right.
 
 [00:31:13] Richard C. Hoagland:  
-The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the in the Independent Mars Investigation ( SMI), we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
+The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the in the Independent Mars Investigation ( SMI), we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
 
 [00:32:16] Art Bell:  
 So you're not claiming to have found Mariner Nine data.
@@ -419,7 +419,7 @@ No, we have not found Mariner Nine Cydonia frames. We have not. But it is logica
 Do we know that Mariner Nine overflew the area? Yes, yes we do. We do.
 
 [00:32:56] Richard C. Hoagland:  
-Mariner Nine overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerids and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Marin or not.
+Mariner Nine overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerids and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Marin or not.
 
 [00:33:22] Art Bell:  
 Okay.
@@ -497,7 +497,7 @@ Yeah. Well, we intend to.
 Okay.
 
 [00:36:46] Richard C. Hoagland:  
-And and what all I'll say is that truth is a moving target. Art, you know the what was it? Who was it that said the consistency is the hobgoblin of small minds?
+And what all I'll say is that truth is a moving target. Art, you know the what was it? Who was it that said the consistency is the hobgoblin of small minds?
 
 [00:36:57] Art Bell:  
 Yeah.
@@ -509,7 +509,7 @@ And it's not that you know we're politicians and we're changing our position, wh
 Sure.
 
 [00:37:13] Richard C. Hoagland:  
-Our data tonight is different and better than it was when you and I did the show with Graham and and and Bovall some weeks ago. We know more. In fact, I know enough tonight that I am going to make a prediction specifically on your show for the first time ever as to when this darn secret chamber is going to be opened on Giza, irrespective of all the machinations, all the politics, all the committees, all the strange Byzantine, you know, Middle East stuff we've been talking about, I'm going to give you a flat prediction of when it's going to happen tonight on your show, based on what we have figured out. That is not out of Egypt; it's out of NASA. It's out of data that is in public domain. All you got to do is know how to put it together, and that's the neat part about science. This is democratic. Anybody can do this, folks. All you got to do is really want to do it and be as determined to get to the bottom of this as I and my colleagues. And you too can have the same kind of fun we're having.
+Our data tonight is different and better than it was when you and I did the show with Graham and Bovall some weeks ago. We know more. In fact, I know enough tonight that I am going to make a prediction specifically on your show for the first time ever as to when this darn secret chamber is going to be opened on Giza, irrespective of all the machinations, all the politics, all the committees, all the strange Byzantine, you know, Middle East stuff we've been talking about, I'm going to give you a flat prediction of when it's going to happen tonight on your show, based on what we have figured out. That is not out of Egypt; it's out of NASA. It's out of data that is in public domain. All you got to do is know how to put it together, and that's the neat part about science. This is democratic. Anybody can do this, folks. All you got to do is really want to do it and be as determined to get to the bottom of this as I and my colleagues. And you too can have the same kind of fun we're having.
 
 [00:38:11] Art Bell:  
 All right, Hawas Zahi Hawas. He is the. antiquities curator. He's the guy who's in charge at Giza. Is that correct?
@@ -551,7 +551,7 @@ Yes.
 It it I mean there is a literally schematic depiction of the Sphinx on a plateau, honeycombed with cavities. And I imagine, you know, given some of the hints we've had from the recent investigations, ground penetrating radar and seismographs and the like, that there are a lot of potential cavities that either could or could not contain interesting or uninteresting artifacts and or records and or stuff.
 
 [00:40:15] Art Bell:  
-How much do we know about that, Richard? The X-ray work that has been done, I think it's University of Florida has been doing and others have done. What do we know? How many chambers or or what have we seen? Can you tell us that?
+How much do we know about that, Richard? The X-ray work that has been done, I think it's University of Florida has been doing and others have done. What do we know? How many chambers or what have we seen? Can you tell us that?
 
 [00:40:26] Richard C. Hoagland:  
 Well, we know there was a rumor some months ago that there were nine chambers discovered.
@@ -572,7 +572,7 @@ No, it's not X-ray. This is ground-penetrating radar. This is microwave waveleng
 All right, radar.
 
 [00:40:45] Richard C. Hoagland:  
-And the way that the the instrument measures cavities versus objects in them is by means of reflectivity. You know, the the wavelengths, the radio waves, go through the ground, through the sand,
+And the way that the instrument measures cavities versus objects in them is by means of reflectivity. You know, the the wavelengths, the radio waves, go through the ground, through the sand,
 
 [00:40:59] Art Bell:  
 Sure,
